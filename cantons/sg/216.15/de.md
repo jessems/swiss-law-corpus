@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/185269/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Statut
 der Pädagogischen Hochschule St.Gallen*
-vom 16. August 2007 (Stand 1. September 2018)
+vom 16. August 2007 (Stand 1. September 2021)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -92,8 +92,8 @@ Art. 4
 Prorektorate
 
 Die Hochschule führt folgende Prorektorate:
-a) Ausbildung Kindergarten- und Primarstufe;
-b)* Ausbildung Sekundarstufe I und II;
+a)* Ausbildung;
+b)* …
 c)* …
 d)* …
 e)* Forschung und Entwicklung;
@@ -104,7 +104,7 @@ Art. 5
 
 Studienbereiche
 
-Die Hochschule führt organisatorisch mehrere Studienbereiche, die den entsprechenden Prorektoraten Ausbildung unterstellt sind.
+Die Hochschule führt organisatorisch mehrere Studienbereiche, die dem Prorektorat Ausbildung unterstellt sind.*
 1
 
 Zweck der Studienbereiche ist es, einen die Zielstufen übergreifenden fachlichen
@@ -723,7 +723,7 @@ Die Wiederwahl ist möglich.*
 
 Art. 45
 
-Aufgaben Prorektorate Ausbildung
+Aufgaben Prorektorat Ausbildung*
 
 Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
 a) Weiterentwicklung der Studiengänge in Zusammenarbeit mit den Studienbereichsleitungen, den Dozierenden und Studierenden;
@@ -1245,12 +1245,15 @@ Art. 1, Abs. 1
 Art. 2, Abs. 1
 Art. 2, Abs. 2
 Art. 3, Abs. 2
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
 Art. 4, Abs. 1, b)
 Art. 4, Abs. 1, c)
 Art. 4, Abs. 1, d)
 Art. 4, Abs. 1, e)
 Art. 4, Abs. 1, e)
 Art. 4, Abs. 1, f)
+Art. 5, Abs. 1
 Art. 6
 Art. 6, Abs. 2
 Art. 6, Abs. 2
@@ -1273,9 +1276,6 @@ Art. 28, Abs. 1, a)
 Art. 30, Abs. 1
 Art. 30, Abs. 2
 Art. 30, Abs. 2
-Art. 30, Abs. 3
-Art. 31
-Art. 39
 
 22
 
@@ -1287,11 +1287,14 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -1314,9 +1317,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-Artikeltitel geändert
 
 nGS-Fundstelle
 42–112
@@ -1325,12 +1325,15 @@ nGS-Fundstelle
 2013-012
 2013-012
 2013-012
+2020-089
 2013-012
+2020-089
 2013-012
 2013-012
 2013-012
 2018-045
 2018-045
+2020-089
 2018-045
 
 Erlassdatum
@@ -1340,12 +1343,15 @@ Erlassdatum
 19.06.2013
 19.06.2013
 19.06.2013
+02.09.2020
 19.06.2013
+02.09.2020
 19.06.2013
 19.06.2013
 19.06.2013
 22.09.2017
 22.09.2017
+02.09.2020
 22.09.2017
 
 Vollzugsbeginn
@@ -1355,12 +1361,15 @@ Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
+01.09.2021
 01.09.2013
+01.09.2021
 01.09.2013
 01.09.2013
 01.09.2013
 01.09.2018
 01.09.2018
+01.09.2021
 01.09.2018
 
 2013-012
@@ -1418,9 +1427,6 @@ Vollzugsbeginn
 2013-012
 2013-012
 2014-065
-2013-012
-2013-012
-2013-012
 
 19.06.2013
 19.06.2013
@@ -1429,9 +1435,6 @@ Vollzugsbeginn
 19.06.2013
 19.06.2013
 18.06.2014
-19.06.2013
-19.06.2013
-19.06.2013
 
 01.09.2013
 01.09.2013
@@ -1440,17 +1443,18 @@ Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2014
-01.09.2013
-01.09.2013
-01.09.2013
 
 216.15
 Bestimmung
+Art. 30, Abs. 3
+Art. 31
+Art. 39
 Art. 39, Abs. 1, d)
 Art. 39, Abs. 3
 Art. 39, Abs. 4
 Art. 41, Abs. 1
 Art. 44, Abs. 1
+Art. 45
 Art. 46
 Art. 47
 Art. 47a
@@ -1476,10 +1480,14 @@ Art. 72, Abs. 1
 
 Änderungstyp
 geändert
+aufgehoben
+Artikeltitel geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+Artikeltitel geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1507,30 +1515,48 @@ nGS-Fundstelle
 2013-012
 2013-012
 2013-012
-2018-045
-2018-045
-2013-012
-2013-012
-2013-012
-2018-045
 
 Erlassdatum
 19.06.2013
 19.06.2013
 19.06.2013
-22.09.2017
-22.09.2017
-19.06.2013
-19.06.2013
-19.06.2013
-22.09.2017
 
 Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
+
+2013-012
+2013-012
+2013-012
+2018-045
+2018-045
+2020-089
+
+19.06.2013
+19.06.2013
+19.06.2013
+22.09.2017
+22.09.2017
+02.09.2020
+
+01.09.2013
+01.09.2013
+01.09.2013
 01.09.2018
 01.09.2018
+01.09.2021
+
+2013-012
+2013-012
+2013-012
+2018-045
+
+19.06.2013
+19.06.2013
+19.06.2013
+22.09.2017
+
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1599,22 +1625,10 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
 
 nGS-Fundstelle
 42–112
 47–40
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
-2013-012
 2013-012
 2013-012
 2013-012
@@ -1626,22 +1640,10 @@ Erlassdatum
 19.06.2013
 19.06.2013
 19.06.2013
-19.06.2013
-19.06.2013
-19.06.2013
-19.06.2013
-19.06.2013
-19.06.2013
 
 Vollzugsbeginn
 01.09.2007
 keine Angabe
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
 01.09.2013
 01.09.2013
 01.09.2013
@@ -1652,12 +1654,6 @@ Art. 56a
 Erlasstitel
 Art. 1, Abs. 1
 Art. 2, Abs. 1
-Art. 2, Abs. 2
-Art. 3, Abs. 2
-Art. 4, Abs. 1, b)
-Art. 4, Abs. 1, c)
-Art. 4, Abs. 1, d)
-Art. 4, Abs. 1, e)
 
 23
 
@@ -1672,6 +1668,12 @@ Erlassdatum
 19.06.2013
 19.06.2013
 19.06.2013
+19.06.2013
+19.06.2013
+19.06.2013
+19.06.2013
+19.06.2013
+19.06.2013
 
 Vollzugsbeginn
 01.09.2013
@@ -1683,8 +1685,20 @@ Vollzugsbeginn
 01.09.2013
 01.09.2013
 01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
 
 Bestimmung
+Art. 2, Abs. 2
+Art. 3, Abs. 2
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 4, Abs. 1, e)
 Art. 6, Abs. 2
 Art. 10, Abs. 1
 Art. 10, Abs. 1, a)
@@ -1774,37 +1788,22 @@ Art. 4, Abs. 1, f)
 Art. 6
 
 22.09.2017
-22.09.2017
 
-01.09.2018
 01.09.2018
 
 Art. 6, Abs. 2
-Art. 7
-
-22.09.2017
-22.09.2017
-22.09.2017
-22.09.2017
-22.09.2017
-
-01.09.2018
-01.09.2018
-01.09.2018
-01.09.2018
-01.09.2018
-
-Art. 7, Abs. 1
-Art. 7, Abs. 3
-Art. 41, Abs. 1
-Art. 44, Abs. 1
-Art. 47a
 
 24
 
 Änderungstyp
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1837,14 +1836,14 @@ geändert
 eingefügt
 Artikeltitel geändert
 geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
+2013-012
 2013-012
 2013-012
 2013-012
@@ -1879,45 +1878,66 @@ nGS-Fundstelle
 2018-045
 2018-045
 2018-045
-2018-045
-2018-045
-2018-045
-2018-045
-2018-045
-2018-045
 
 216.15
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 22.09.2017
-22.09.2017
-22.09.2017
-22.09.2017
-22.09.2017
-22.09.2017
-22.09.2017
-22.09.2017
+01.09.2018
+Art. 7
 22.09.2017
 22.09.2017
 22.09.2017
 22.09.2017
 22.09.2017
 
-Vollzugsbeginn
-01.09.2018
-01.09.2018
-01.09.2018
-01.09.2018
-01.09.2018
-01.09.2018
-01.09.2018
-01.09.2018
 01.09.2018
 01.09.2018
 01.09.2018
 01.09.2018
 01.09.2018
 
-Bestimmung
+Art. 7, Abs. 1
+Art. 7, Abs. 3
+Art. 41, Abs. 1
+Art. 44, Abs. 1
+Art. 47a
+
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+22.09.2017
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2018
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+
 Art. 47a, Abs. 1, a)
 Art. 47a, Abs. 1, b)
 Art. 47a, Abs. 1, c)
@@ -1931,8 +1951,18 @@ Art. 49, Abs. 2, h)
 Art. 51, Abs. 1, c)
 Art. 51, Abs. 1, cbis)
 Art. 58, Abs. 1, b)
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 5, Abs. 1
+Art. 45
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
 geändert
 geändert
 aufgehoben
@@ -1946,6 +1976,10 @@ aufgehoben
 geändert
 eingefügt
 geändert
+geändert
+aufgehoben
+geändert
+Artikeltitel geändert
 
 nGS-Fundstelle
 2018-045
@@ -1961,5 +1995,15 @@ nGS-Fundstelle
 2018-045
 2018-045
 2018-045
+2018-045
+2018-045
+2018-045
+2018-045
+2018-045
+2018-045
+2020-089
+2020-089
+2020-089
+2020-089
 
 25
