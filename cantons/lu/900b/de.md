@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-19"
-source: "https://www.lexfind.ch/tolv/206879/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über Härtefallmassnahmen für Luzerner
 Unternehmen im Zusammenhang mit der Covid-19Epidemie *
 (Kantonale Härtefallverordnung Covid-19)
-vom 9. Dezember 2020 (Stand 19. Juni 2021)
+vom 9. Dezember 2020 (Stand 1. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 12 Absatz 1 des Covid-19-Gesetzes vom 25. September 2020 1, Artikel 12 Absatz 1 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 20202 und § 9 Absatz 1a des
@@ -219,9 +219,8 @@ festgesetzten Betrag,
 f. * am 15. März 2020 laufendes Betreibungsverfahren für Sozialversicherungsbeiträge, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte
 Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen,
 g. * Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration,
-h. * am 15. März 2020 laufendes Betreibungsverfahren oder Verlustscheine für Steuerschulden gegenüber Bund, Kantonen oder Gemeinden, es sei denn, zum Zeitpunkt
-der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das
-Verfahren ist durch Zahlung abgeschlossen.
+h. * am 15. März 2020 laufendes Betreibungsverfahren oder Verlustscheine für Steuerschulden gegenüber Bund, Kantonen oder Gemeinden, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor
+oder das Verfahren ist durch Zahlung abgeschlossen.
 i. * …
 4
 Die Unternehmen bestätigen im Gesuch, dass sie keines der Ausschlusskriterien erfüllen, andernfalls wird das Gesuch nicht weiterbearbeitet. Ein Ausschluss wird den Unternehmen mit summarisch begründetem Entscheid durch das Finanzdepartement eröffnet. *
@@ -265,7 +264,9 @@ Der Regierungsrat setzt für den Entscheid über die Gesuche eine Expertengruppe
 
 2
 
-Die Expertengruppe besteht aus je einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft und aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, einem unabhängigen externen Juristen oder einer unabhängigen externen Juristin, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen hat als Beisitzerin beratende Funktion.
+Die Expertengruppe besteht aus einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft oder aus der Treuhandbranche, einem Vertreter oder
+einer Vertreterin einer gemeinnützigen Organisation, Vertreterinnen und Vertretern der
+Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen und der Rechtsdienst des Finanzdepartementes haben als Beisitzende beratende Funktion. *
 3
 
 Die Expertengruppe entscheidet gestützt auf den Antrag des externen Wirtschaftsprüfungsunternehmens frei.
@@ -285,8 +286,9 @@ Unternehmen) und dem 31. Dezember 2021 definitiv zugesichert oder ausbezahlt. *
 § 10
 
 Kredit
-Die gestützt auf diese Verordnung durch den Kanton abgesicherten Kredite werden von
-der Luzerner Kantonalbank gewährt und müssen innert zehn Jahren vollständig amortisiert werden.
+Die gestützt auf diese Verordnung durch den Kanton abgesicherten Kredite werden
+von der Luzerner Kantonalbank gewährt und müssen innert zehn Jahren vollständig
+amortisiert werden.
 1
 
 2
@@ -511,6 +513,7 @@ Erlasstitel
 § 8 Abs. 3bis
 § 8 Abs. 3bis
 § 9 Abs. 1
+§ 9 Abs. 2
 § 9 Abs. 4
 § 9 Abs. 5
 § 9 Abs. 6
@@ -567,6 +570,7 @@ Beschlussdatum
 19.01.2021
 20.04.2021
 18.05.2021
+31.08.2021
 18.05.2021
 18.05.2021
 19.01.2021
@@ -623,6 +627,7 @@ Inkrafttreten
 20.01.2021
 21.04.2021
 19.05.2021
+01.09.2021
 19.05.2021
 19.05.2021
 20.01.2021
@@ -678,6 +683,7 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -735,6 +741,7 @@ G 2021-033
 G 2021-008
 G 2021-033
 G 2021-034
+G 2021-057
 G 2021-034
 G 2021-034
 G 2021-008
@@ -805,6 +812,7 @@ Beschlussdatum
 18.06.2021
 18.06.2021
 18.06.2021
+31.08.2021
 
 Inkrafttreten
 01.12.2020
@@ -861,6 +869,7 @@ Inkrafttreten
 19.06.2021
 19.06.2021
 19.06.2021
+01.09.2021
 
 Element
 Erlass
@@ -917,6 +926,7 @@ Erlasstitel
 § 3a Abs. 1bis
 § 3b Abs. 1
 § 18c
+§ 9 Abs. 2
 
 Änderung
 Erstfassung
@@ -973,6 +983,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2020-097
@@ -1029,3 +1040,4 @@ G 2021-044
 G 2021-044
 G 2021-044
 G 2021-044
+G 2021-057
