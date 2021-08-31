@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/97959/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Rebbau und den Wein
 (VRW)
-vom 17.03.2004 (Stand 01.08.2017)
+vom 17.03.2004 (Stand 01.09.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Landwirtschaft vom 29. April 1998
@@ -1315,8 +1315,8 @@ Dôle
 
 Der Dôle ist ein Walliser AOC-Wein, der aus reinem Pinot noir oder einer
 Mischung von roten Rebsorten stammt. Diese Mischung muss mindestens
-85 Prozent Pinot noir und Gamay enthalten. In diesen 85 Prozent muss der
-Pinot noir überwiegen.
+51 Prozent Pinot noir und Gamay enthalten. In diesen 51 Prozent muss der
+Pinot noir überwiegen. *
 1
 
 2
@@ -1349,10 +1349,11 @@ Weissburgunder verschnitten werden. *
 Art. 57a * Weisser Dôle
 Der weisse Dôle ist ein Walliser AOC-Roséwein, der aus reinem Pinot noir
 oder einer Mischung von roten Rebsorten stammt. Diese Mischung muss
-mindestens 85 Prozent Pinot noir und Gamay enthalten. In diesen 85 Prozent muss der Pinot noir überwiegen.
+mindestens 51 Prozent Pinot noir und Gamay enthalten. In diesen 51 Prozent muss der Pinot noir überwiegen. *
 1
 
-Er muss der Definition der Roséweine gemäss Artikel 4 Absatz 2 der Bundesverordnung über alkoholische Getränke (VaG) entsprechen.
+Er muss der Definition der Roséweine gemäss Artikel 27a Absatz 2 der
+Bundesweinverordnung entsprechen. *
 2
 
 Der weisse Dôle kann bis zu 10 Prozent mit Walliser AOC-Weissweinen
@@ -3790,6 +3791,9 @@ Beschluss
 27.04.2016
 09.08.2017
 09.08.2017
+18.08.2021
+18.08.2021
+18.08.2021
 
 Inkrafttreten
 01.01.2017
@@ -3811,6 +3815,9 @@ Inkrafttreten
 01.01.2017
 01.08.2017
 01.08.2017
+01.09.2021
+01.09.2021
+01.09.2021
 
 Element
 Art. 96 Abs. 6
@@ -3832,6 +3839,9 @@ Art. 113b
 Art. 114 Abs. 3
 Art. 114 Abs. 4
 Art. 114 Abs. 5
+Art. 55 Abs. 1
+Art. 57a Abs. 1
+Art. 57a Abs. 2
 
 Änderung
 geändert
@@ -3853,6 +3863,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 19/2016
@@ -3874,6 +3887,9 @@ BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 34/2017
 BO/Abl. 34/2017
+RO/AGS 2021-108
+RO/AGS 2021-108
+RO/AGS 2021-108
 
 49
 
@@ -4655,11 +4671,14 @@ BO/Abl. 19/2016
 Element
 Art. 54a
 Art. 54b
+Art. 55 Abs. 1
 Art. 55 Abs. 2
 Art. 56
 Art. 57 Abs. 1
 Art. 57 Abs. 2
 Art. 57a
+Art. 57a Abs. 1
+Art. 57a Abs. 2
 Art. 57a Abs. 4
 Art. 58 Abs. 1
 Art. 58 Abs. 2
@@ -4706,31 +4725,31 @@ Art. 79 Abs. 3
 Art. 79 Abs. 3
 Art. 79 Abs. 4
 Art. 80 Abs. 1
-Art. 80 Abs. 2
-Art. 81 Abs. 1
-Art. 81 Abs. 1
 
 Beschluss
 20.06.2007
 19.06.2013
+18.08.2021
 27.04.2016
 18.06.2014
 18.06.2014
 18.06.2014
 18.06.2014
+18.08.2021
+18.08.2021
 27.04.2016
-18.06.2014
-18.06.2014
-23.09.2009
-18.06.2014
-27.04.2016
-18.06.2014
-18.06.2014
-27.04.2016
-23.09.2009
 18.06.2014
 18.06.2014
 23.09.2009
+18.06.2014
+27.04.2016
+18.06.2014
+18.06.2014
+27.04.2016
+23.09.2009
+18.06.2014
+18.06.2014
+23.09.2009
 27.04.2016
 18.06.2014
 27.04.2016
@@ -4763,32 +4782,32 @@ Beschluss
 18.06.2014
 27.04.2016
 27.04.2016
-27.04.2016
-27.04.2016
-18.06.2014
 27.04.2016
 
 Inkrafttreten
 01.07.2007
 01.06.2013
+01.09.2021
 01.01.2017
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
+01.09.2021
+01.09.2021
 01.01.2017
-01.07.2014
-01.07.2014
-01.09.2009
-01.07.2014
-01.01.2017
-01.07.2014
-01.07.2014
-01.01.2017
-01.09.2009
 01.07.2014
 01.07.2014
 01.09.2009
+01.07.2014
+01.01.2017
+01.07.2014
+01.07.2014
+01.01.2017
+01.09.2009
+01.07.2014
+01.07.2014
+01.09.2009
 01.01.2017
 01.07.2014
 01.01.2017
@@ -4821,19 +4840,19 @@ Inkrafttreten
 01.07.2014
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
-01.07.2014
 01.01.2017
 
 Änderung
 eingefügt
 eingefügt
 geändert
+geändert
 totalrevidiert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4880,31 +4899,31 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-aufgehoben
 
 Quelle Publikation
 BO/Abl. 26/2007
 BO/Abl. 26/2013
+RO/AGS 2021-108
 BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+RO/AGS 2021-108
+RO/AGS 2021-108
 BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 40/2009
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 40/2009
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 40/2009
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 40/2009
+BO/Abl. 26/2014
+BO/Abl. 26/2014
+BO/Abl. 40/2009
 BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 19/2016
@@ -4937,15 +4956,15 @@ BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 26/2014
 BO/Abl. 19/2016
 
 53
 
 916.142
 Element
+Art. 80 Abs. 2
+Art. 81 Abs. 1
+Art. 81 Abs. 1
 Art. 81 Abs. 2
 Art. 81 Abs. 2
 Art. 81 Abs. 3
@@ -4999,13 +5018,13 @@ Art. 101
 Art. 101
 Art. 102 Abs. 1
 Art. 102 Abs. 1
-Art. 102 Abs. 2
-Art. 102 Abs. 2
-Art. 102 Abs. 3
 
 54
 
 Beschluss
+27.04.2016
+18.06.2014
+27.04.2016
 18.06.2014
 27.04.2016
 27.04.2016
@@ -5025,6 +5044,9 @@ Beschluss
 18.06.2014
 
 Inkrafttreten
+01.01.2017
+01.07.2014
+01.01.2017
 01.07.2014
 01.01.2017
 01.01.2017
@@ -5044,6 +5066,9 @@ Inkrafttreten
 01.07.2014
 
 Änderung
+eingefügt
+geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -5063,6 +5088,9 @@ geändert
 geändert
 
 Quelle Publikation
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 19/2016
@@ -5117,9 +5145,6 @@ BO/Abl. 26/2014
 27.04.2016
 18.06.2014
 27.04.2016
-18.06.2014
-27.04.2016
-18.06.2014
 
 01.07.2014
 01.01.2017
@@ -5141,9 +5166,6 @@ BO/Abl. 26/2014
 01.01.2017
 01.07.2014
 01.01.2017
-01.07.2014
-01.01.2017
-01.07.2014
 
 geändert
 geändert
@@ -5165,9 +5187,6 @@ totalrevidiert
 aufgehoben
 geändert
 geändert
-geändert
-aufgehoben
-geändert
 
 BO/Abl. 26/2014
 BO/Abl. 19/2016
@@ -5189,12 +5208,12 @@ BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 26/2014
 
 916.142
 Element
+Art. 102 Abs. 2
+Art. 102 Abs. 2
+Art. 102 Abs. 3
 Art. 102 Abs. 3
 Art. 102 Abs. 4
 Art. 103
@@ -5218,6 +5237,9 @@ Art. 114 Abs. 4
 Art. 114 Abs. 5
 
 Beschluss
+18.06.2014
+27.04.2016
+18.06.2014
 27.04.2016
 27.04.2016
 27.04.2016
@@ -5241,6 +5263,9 @@ Beschluss
 09.08.2017
 
 Inkrafttreten
+01.07.2014
+01.01.2017
+01.07.2014
 01.01.2017
 01.01.2017
 01.01.2017
@@ -5264,6 +5289,9 @@ Inkrafttreten
 01.08.2017
 
 Änderung
+geändert
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5287,6 +5315,9 @@ eingefügt
 eingefügt
 
 Quelle Publikation
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016

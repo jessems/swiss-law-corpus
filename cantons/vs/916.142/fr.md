@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/97959/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/208269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la vigne et le vin
 (OVV)
-du 17.03.2004 (état 01.08.2017)
+du 17.03.2004 (état 01.09.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur l'agriculture du 29 avril 1998 (Loi sur l'agriculture,
@@ -1334,8 +1334,8 @@ Art. 55
 
 Dôle
 
-La Dôle est un vin AOC du Valais issu de Pinot noir pur ou d'un assem blage de cépages rouges comprenant au moins 85 pour cent de Pinot noir
-et de Gamay, part dans laquelle le Pinot noir domine.
+La Dôle est un vin AOC du Valais issu de Pinot noir pur ou d'un assem blage de cépages rouges comprenant au moins 51 pour cent de Pinot noir
+et de Gamay, part dans laquelle le Pinot noir domine. *
 1
 
 2
@@ -1362,12 +1362,12 @@ Il peut être coupé uniquement avec du Pinot gris AOC du Valais ou du Pinot bla
 
 Art. 57a * Dôle blanche
 La Dôle blanche est un vin rosé AOC du Valais issu de Pinot noir pur ou
-d’un assemblage de cépages rouges comprenant au moins 85 pour cent de
-Pinot noir et de Gamay, part dans laquelle le Pinot noir domine.
+d’un assemblage de cépages rouges comprenant au moins 51 pour cent de
+Pinot noir et de Gamay, part dans laquelle le Pinot noir domine. *
 1
 
-Elle doit répondre à la définition des vins rosés selon l’article 4 alinéa 2 de
-l’ordonnance fédérale sur les boissons alcooliques.
+Elle doit répondre à la définition des vins rosés selon l’article 27a alinéa 2
+de l'ordonnance fédérale sur le vin. *
 2
 
 La Dôle blanche peut être coupée avec des vins blancs AOC du Valais à
@@ -3929,18 +3929,27 @@ BO/Abl. 19/2016
 27.04.2016
 09.08.2017
 09.08.2017
+18.08.2021
+18.08.2021
+18.08.2021
 
 01.01.2017
 01.01.2017
 01.01.2017
 01.08.2017
 01.08.2017
+01.09.2021
+01.09.2021
+01.09.2021
 
 Art. 113a
 Art. 113b
 Art. 114 al. 3
 Art. 114 al. 4
 Art. 114 al. 5
+Art. 55 al. 1
+Art. 57a al. 1
+Art. 57a al. 2
 
 modifié
 modifié
@@ -3986,6 +3995,9 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
 
 48
 
@@ -3994,6 +4006,9 @@ BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 34/2017
 BO/Abl. 34/2017
+RO/AGS 2021-108
+RO/AGS 2021-108
+RO/AGS 2021-108
 
 916.142
 
@@ -4787,6 +4802,7 @@ Art. 53 al. 1
 Art. 53 al. 2
 Art. 54a
 Art. 54b
+Art. 55 al. 1
 Art. 55 al. 2
 Art. 56
 
@@ -4803,6 +4819,7 @@ Art. 56
 27.04.2016
 20.06.2007
 19.06.2013
+18.08.2021
 27.04.2016
 18.06.2014
 
@@ -4821,12 +4838,15 @@ vigueur
 01.01.2017
 01.07.2007
 01.06.2013
+01.09.2021
 01.01.2017
 01.07.2014
 
 Art. 57 al. 1
 Art. 57 al. 2
 Art. 57a
+Art. 57a al. 1
+Art. 57a al. 2
 Art. 57a al. 4
 Art. 58 al. 1
 Art. 58 al. 2
@@ -4841,6 +4861,8 @@ Art. 61
 18.06.2014
 18.06.2014
 18.06.2014
+18.08.2021
+18.08.2021
 27.04.2016
 18.06.2014
 18.06.2014
@@ -4855,6 +4877,8 @@ Art. 61
 01.07.2014
 01.07.2014
 01.07.2014
+01.09.2021
+01.09.2021
 01.01.2017
 01.07.2014
 01.07.2014
@@ -4912,9 +4936,6 @@ Art. 70 al. 7
 Art. 71 al. 1, h)
 Art. 72 al. 1
 Art. 76 al. 4
-Art. 76 al. 4
-Art. 77 al. 2
-Art. 77 al. 2
 
 27.04.2016
 27.04.2016
@@ -4926,9 +4947,6 @@ Art. 77 al. 2
 27.04.2016
 27.04.2016
 18.06.2014
-27.04.2016
-18.06.2014
-27.04.2016
 
 01.01.2017
 01.01.2017
@@ -4940,9 +4958,6 @@ Art. 77 al. 2
 01.01.2017
 01.01.2017
 01.07.2014
-01.01.2017
-01.07.2014
-01.01.2017
 
 52
 
@@ -4964,11 +4979,14 @@ introduit
 introduit
 introduit
 modifié
+modifié
 révisé
 totalement
 modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5002,9 +5020,6 @@ introduit
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
 
 BO/Abl. 26/2014
 BO/Abl. 19/2016
@@ -5019,11 +5034,14 @@ BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 26/2007
 BO/Abl. 26/2013
+RO/AGS 2021-108
 BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+RO/AGS 2021-108
+RO/AGS 2021-108
 BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 26/2014
@@ -5053,16 +5071,16 @@ BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 19/2016
 
 916.142
 Elément
 
 Décision
 
+Art. 76 al. 4
 Art. 77 al. 2
+Art. 77 al. 2
+Art. 77 al. 2bis
 Art. 77 al. 4
 Art. 78 al. 1
 Art. 78 al. 1
@@ -5086,6 +5104,9 @@ Art. 81 al. 4
 Art. 81 al. 4
 Art. 83
 
+27.04.2016
+18.06.2014
+27.04.2016
 27.04.2016
 27.04.2016
 18.06.2014
@@ -5113,11 +5134,6 @@ Art. 83
 Entrée en
 vigueur
 01.01.2017
-01.01.2017
-01.07.2014
-01.01.2017
-01.01.2017
-01.07.2014
 01.07.2014
 01.01.2017
 01.01.2017
@@ -5125,6 +5141,14 @@ vigueur
 01.07.2014
 01.01.2017
 01.01.2017
+01.07.2014
+01.07.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.07.2014
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.07.2014
@@ -5135,6 +5159,79 @@ vigueur
 01.07.2014
 01.01.2017
 01.07.2014
+
+Modification
+
+Source publication
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 26/2014
+
+01.07.2014
+01.07.2014
+
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+révisé
+totalement
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+révisé
+totalement
+modifié
+modifié
 
 Titre 10.6
 Art. 84
@@ -5184,52 +5281,9 @@ Tableau, "Cornalin
 du Valais, Gamay,
 Humagne rouge,
 Syrah"
-Art. 90 al. 2
-Art. 91 al. 1, a)
-Art. 91 al. 1, b)
 
 18.06.2014
 18.06.2014
-
-01.07.2014
-01.07.2014
-
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-révisé
-totalement
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-révisé
-totalement
-modifié
-modifié
 
 18.06.2014
 
@@ -5247,50 +5301,6 @@ renommé
 
 BO/Abl. 26/2014
 
-18.06.2014
-27.04.2016
-27.04.2016
-
-01.07.2014
-01.01.2017
-01.01.2017
-
-modifié
-modifié
-modifié
-
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-
-bis
-
-Modification
-
-Source publication
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 26/2014
-BO/Abl. 19/2016
-BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 26/2007
@@ -5310,6 +5320,9 @@ Elément
 
 Décision
 
+Art. 90 al. 2
+Art. 91 al. 1, a)
+Art. 91 al. 1, b)
 Art. 91 al. 1, c)
 Art. 91 al. 2
 Art. 91 al. 3
@@ -5325,6 +5338,9 @@ Art. 100
 Art. 100 al. 2
 Art. 101
 
+18.06.2014
+27.04.2016
+27.04.2016
 27.04.2016
 27.04.2016
 27.04.2016
@@ -5342,6 +5358,9 @@ Art. 101
 
 Entrée en
 vigueur
+01.07.2014
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -5454,6 +5473,9 @@ Modification
 Source publication
 
 modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -5498,6 +5520,9 @@ modifié
 introduit
 introduit
 
+BO/Abl. 26/2014
+BO/Abl. 19/2016
+BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016
