@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/3701/show_as_json"
+version: "2021-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/3802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.01.2021)
+vom 13.09.2005 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -524,7 +524,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 - e. regelt er die Zugriffsrechte auf Personendaten,
 - f. stellt er die Evaluation des Modellversuchs sicher.
 
-<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^16] sind einzuhalten.
+<sup>4</sup> Die Bestimmungen des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^16] sind einzuhalten. \*
 
 # 7 Massnahmen gegen übertragbare Krankheiten
 
@@ -742,6 +742,7 @@ K 2005 2263 | G 2005 445
 | § 53g | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | Titel 6.2 | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | § 53h | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
+| § 53h Abs. 4 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 56 Abs. 3 | 18.06.2007 | 01.01.2008 | eingefügt | G 2007 309 |
 | § 58 Abs. 2 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 58 Abs. 2, a. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
@@ -870,6 +871,7 @@ K 2005 2263 | G 2005 445
 | 26.10.2020 | 01.01.2021 | § 61 Abs. 1 | geändert | G 2021-004 |
 | 26.10.2020 | 01.01.2021 | § 61a | eingefügt | G 2021-004 |
 | 26.10.2020 | 01.01.2021 | § 64a | eingefügt | G 2021-004 |
+| 10.05.2021 | 01.09.2021 | § 53h Abs. 4 | geändert | G 2021-054 |
 
 [^1]: GR 2005 1069
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
