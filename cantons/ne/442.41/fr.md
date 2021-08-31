@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.41"
 title: "Loi concernant l'aide à la lecture publique et aux bibliothèques"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54432/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/225919/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10232"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'aide à la lecture publique et aux
 bibliothèques
 
 Etat au
-er
-1 août 2013
+1er septembre 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -43,7 +42,7 @@ Il reconnaît le rôle spécifique des bibliothèques des villes de Neuchâtel e
 La Chaux-de-Fonds dans la vie culturelle et scientifique du canton.
 3
 
-Il agit par le Département de la justice, de la sécurité et de la culture.
+Il agit par le Département de l’économie, de la sécurité et de la culture.
 
 CHAPITRE 2
 Lecture publique
@@ -57,9 +56,9 @@ Elle est gratuite.
 
 Aide au bibliobus
 
-Art. 3 1L'Etat participe aux frais d'équipement et de fonctionnement du
-service ambulant, dont la gestion est assumée par l'association neuchâteloise
-pour le développement de la lecture par bibliobus.
+Art. 3 1L'Etat participe aux frais d'équipement et de fonctionnement du service
+ambulant, dont la gestion est assumée par l'association neuchâteloise pour le
+développement de la lecture par bibliobus.
 2
 
 Il peut favoriser la création de bibliothèques alimentées par le bibliobus, dans
@@ -73,12 +72,10 @@ CHAPITRE 3
 Bibliothèques urbaines
 
 RLN VIII 221
-1)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La
-désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+1) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation
+du département a été adaptée en application de l'article 40a de la L portant modification de la
+L sur l'organisation du Conseil d'État et de l'administration cantonale, du 29 juin 2021 (FO 2021
+N° 27), avec effet au 1er septembre 2021.
 
 1
 
@@ -98,8 +95,8 @@ L'Etat crée à cet effet une commission cantonale, dont la composition et les
 compétences sont fixées par le Conseil d'Etat.
 Financement
 
-Art. 5 1L'Etat contribue au développement et au financement des
-bibliothèques de Neuchâtel et de La Chaux-de-Fonds par voie de convention.
+Art. 5 1L'Etat contribue au développement et au financement des bibliothèques
+de Neuchâtel et de La Chaux-de-Fonds par voie de convention.
 2
 
 Il peut accorder un subside à d'autres bibliothèques.
@@ -107,17 +104,16 @@ Il peut accorder un subside à d'autres bibliothèques.
 Conventions
 
 Art. 6 Le Conseil d'Etat est autorisé à signer à cette fin:
-a) Une convention avec la ville de Neuchâtel, relative à la création et à la
-gestion de la fondation "Bibliothèque publique et universitaire de
-Neuchâtel".
+a) Une convention avec la ville de Neuchâtel, relative à la création et à la gestion
+de la fondation "Bibliothèque publique et universitaire de Neuchâtel".
 b) Une convention avec la ville de La Chaux-de-Fonds.
 
 CHAPITRE 4
 Dispositions finales
 Abrogation
 
-Art. 7 La présente loi abroge le décret destiné à favoriser le développement
-de la lecture et portant octroi d'un crédit de 300.000 francs pour l'achat et
+Art. 7 La présente loi abroge le décret destiné à favoriser le développement de
+la lecture et portant octroi d'un crédit de 300.000 francs pour l'achat et
 l'équipement d'un bibliobus, du 9 octobre 1972.
 
 Référendum,
