@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193608/de"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/237142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 Nr. 800
 Gesundheitsgesetz
 (GesG)
-vom 13. September 2005 (Stand 1. Januar 2021)
+vom 13. September 2005 (Stand 1. September 2021)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 20041,
 beschliesst:
 
 1 Geltungsbereich, Ziel und Zweck
@@ -26,8 +26,7 @@ Dieses Gesetz regelt das öffentliche Gesundheitswesen.
 
 2
 
-Es bezweckt unter Berücksichtigung der Eigenverantwortung und der Wirtschaftlichkeit die Förderung, den Schutz, die Erhaltung und die Wiederherstellung der Gesundheit.
-Gesundheit ist der Zustand des vollständigen körperlichen, seelischen und sozialen
+Es bezweckt unter Berücksichtigung der Eigenverantwortung und der Wirtschaftlichkeit die Förderung, den Schutz, die Erhaltung und die Wiederherstellung der Gesundheit. Gesundheit ist der Zustand des vollständigen körperlichen, seelischen und sozialen
 Wohlbefindens und nicht nur das Freisein von Krankheit oder Gebrechen.
 3
 
@@ -201,8 +200,7 @@ Die zuständige Behörde kann dem Gemeindearzt oder der Gemeindeärztin die Funk
 
 Lebensmittelkontrolle
 Der Regierungsrat kann den Gemeinden durch Verordnung einzelne Aufgaben und Befugnisse der Lebensmittelkontrolle, insbesondere die Wahl und die Entschädigung der
-Lebensmittelkontrolleurinnen und -kontrolleure sowie der Fleischkontrolleurinnen und
--kontrolleure, übertragen.
+Lebensmittelkontrolleurinnen und -kontrolleure sowie der Fleischkontrolleurinnen und kontrolleure, übertragen.
 1
 
 Nr. 800
@@ -229,7 +227,7 @@ d. * Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen ist die Anwe
 e. * eine Tätigkeit ausübt, die mit einem eidgenössischen Diplom in Naturheilpraktik
 geregelt ist.
 2
-Bewilligungspflichtig sind die Berufe, die nach dem Medizinalberufegesetz 4, dem Gesundheitsberufegesetz5 oder dem Psychologieberufegesetz6 des Bundes einer Bewilligung bedürfen, sowie die anderen bewilligungspflichtigen Berufe gemäss § 36. *
+Bewilligungspflichtig sind die Berufe, die nach dem Medizinalberufegesetz4, dem Gesundheitsberufegesetz5 oder dem Psychologieberufegesetz6 des Bundes einer Bewilligung bedürfen, sowie die anderen bewilligungspflichtigen Berufe gemäss § 36. *
 1
 
 3
@@ -336,8 +334,8 @@ d.
 ein Verbot der selbständigen Berufsausübung in eigener fachlicher Verantwortung
 für längstens sechs Jahre (befristetes Verbot),
 e.
-ein definitives Verbot der Berufsausübung in eigener fachlicher Verantwortung für
-das ganze oder einen Teil des Tätigkeitsspektrums.
+ein definitives Verbot der Berufsausübung in eigener fachlicher Verantwortung
+für das ganze oder einen Teil des Tätigkeitsspektrums.
 2
 Für die Verletzung der Berufspflichten nach § 24 Absatz 1b können nur Disziplinarmassnahmen gemäss Absatz 1a–c verhängt werden.
 1
@@ -506,7 +504,8 @@ und Apotheker sowie Tierärztinnen und Tierärzte.
 2
 
 Bezeichnet der Bund weitere Berufe im Gesundheitswesen als universitäre Medizinalberufe, führt der Regierungsrat sie in einer Verordnung auf und regelt nötigenfalls die
-besonderen Rechte und Pflichten bei der Berufsausübung, insbesondere den Tätigkeitsbereich oder die Verpflichtung, ihre Leistungen der Öffentlichkeit zur Verfügung zu stellen.
+besonderen Rechte und Pflichten bei der Berufsausübung, insbesondere den Tätigkeitsbereich oder die Verpflichtung, ihre Leistungen der Öffentlichkeit zur Verfügung zu
+stellen.
 
 § 31
 
@@ -528,7 +527,8 @@ lediglich für den eigenen Praxisbedarf gestattet. Der Handverkauf und die Belie
 von Wiederverkäuferinnen und -verkäufern sind verboten.
 5
 
-Die Patientinnen und Patienten sowie die Tierhalterinnen und Tierhalter können verlangen, dass sie die Arzneimittel in einer öffentlichen Apotheke oder in einem anderen Detailhandelsgeschäft beziehen können. Sie sind darüber in geeigneter Weise zu informieren.
+Die Patientinnen und Patienten sowie die Tierhalterinnen und Tierhalter können verlangen, dass sie die Arzneimittel in einer öffentlichen Apotheke oder in einem anderen
+Detailhandelsgeschäft beziehen können. Sie sind darüber in geeigneter Weise zu informieren.
 
 § 32
 
@@ -575,8 +575,7 @@ Assistenten bewilligen. *
 1
 
 Der Regierungsrat regelt die besonderen Rechte und Pflichten der Personen, die einen
-universitären Medizinalberuf in eigener fachlicher Verantwortung ausüben, insbesondere
-den Tätigkeitsbereich, durch Verordnung. *
+universitären Medizinalberuf in eigener fachlicher Verantwortung ausüben, insbesondere den Tätigkeitsbereich, durch Verordnung. *
 
 3.3 Andere Berufe im Gesundheitswesen
 § 36
@@ -620,8 +619,7 @@ b.
 über das Fachpersonal verfügt, das für die Erbringung der Leistungen notwendig
 ist,
 c. * für die Erbringung der angebotenen Leistungen eingerichtet ist,
-d. * Gewähr für eine vorschriftsgemässe Betriebsführung bietet, zweckmässig organisiert ist und die fachliche Unabhängigkeit derjenigen Personen sicherstellt, die
-eine bewilligungspflichtige Tätigkeit in eigener fachlicher Verantwortung ausüben,
+d. * Gewähr für eine vorschriftsgemässe Betriebsführung bietet, zweckmässig organisiert ist und die fachliche Unabhängigkeit derjenigen Personen sicherstellt, die eine bewilligungspflichtige Tätigkeit in eigener fachlicher Verantwortung ausüben,
 e. * über ein zweckmässiges System für die Qualitätssicherung verfügt.
 2
 Für die Spitalapotheken gelten zudem die Voraussetzungen von § 31 sinngemäss.
@@ -641,9 +639,9 @@ kantonalen Behörde bewilligt. *
 
 2
 
-8
-
 Die bewilligungspflichtigen Betriebe unterstehen der Aufsicht der Bewilligungsinstanz.
+
+8
 
 SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -695,9 +693,9 @@ Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Urspr
 § 44 *
 9
 
-SR 810.21
-
 …
+
+SR 810.21
 
 14
 
@@ -714,12 +712,10 @@ Der Kanton kann zur Erhöhung der Qualität und der Wirtschaftlichkeit der Gesun
 
 Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG)10.
 
-§ 44b *
-
-Palliativversorgung
-Der Kanton und die Gemeinden sorgen im Rahmen ihrer Zuständigkeiten für ein angemessenes Angebot an Palliativgrundversorgung.
+§ 44b * Palliativversorgung
 1
 
+Der Kanton und die Gemeinden sorgen im Rahmen ihrer Zuständigkeiten für ein angemessenes Angebot an Palliativgrundversorgung.
 2
 
 Sie betreiben gemeinsam einen spezialisierten mobilen Dienst für Palliative Care. Sie
@@ -737,8 +733,8 @@ Einzelnen und der Gesamtbevölkerung sowie von bestimmten Personengruppen.
 
 2
 
-Die Prävention bezweckt die Verhütung von bestimmten Krankheiten und Unfällen und
-soll deren Häufigkeit und Schwere vermindern. Sie umfasst Massnahmen zur Früherkennung von Krankheiten und zur Abschwächung von Krankheits- und Unfallfolgen.
+Die Prävention bezweckt die Verhütung von bestimmten Krankheiten und Unfällen
+und soll deren Häufigkeit und Schwere vermindern. Sie umfasst Massnahmen zur Früherkennung von Krankheiten und zur Abschwächung von Krankheits- und Unfallfolgen.
 
 § 46 *
 
@@ -772,8 +768,7 @@ ergreifen.
 § 47
 
 Rauchverbot
-Das Rauchen in Innenräumen öffentlicher Einrichtungen ist gemäss den Bestimmungen
-des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 2008 13 verboten. *
+Das Rauchen in Innenräumen öffentlicher Einrichtungen ist gemäss den Bestimmungen des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 200813 verboten. *
 1
 
 2
@@ -807,18 +802,12 @@ Der Kanton sorgt für eine umfassende Schwangerschaftsberatung. Er kann diese Au
 2
 
 Personen, die in der Schwangerschaftsberatung gemäss Absatz 1 tätig sind, unterstehen
-in Bezug auf Tatsachen, die sie bei der Erfüllung ihrer Aufgabe wahrnehmen, dem Amtsgeheimnis nach Artikel 320 des Schweizerischen Strafgesetzbuches.
+in Bezug auf Tatsachen, die sie bei der Erfüllung ihrer Aufgabe wahrnehmen, dem
+Amtsgeheimnis nach Artikel 320 des Schweizerischen Strafgesetzbuches.
 3
 
 Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches über
 das Berufsgeheimnis.
-
-§ 51
-
-Schulärztlicher Dienst
-Die Gemeinden sorgen für die regelmässige schulärztliche Untersuchung aller Kinder
-in der Kindergartenstufe und im primar- und sekundarschulpflichtigen Alter.
-1
 
 12
 13
@@ -829,6 +818,13 @@ SR 818.31
 16
 
 Nr. 800
+
+§ 51
+
+Schulärztlicher Dienst
+Die Gemeinden sorgen für die regelmässige schulärztliche Untersuchung aller Kinder
+in der Kindergartenstufe und im primar- und sekundarschulpflichtigen Alter.
+1
 
 2
 
@@ -894,17 +890,15 @@ systematisch erfasst, insbesondere alle Neuerkrankungen, die Stadien und Verläu
 Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqualität.
 1
 
-§ 53b *
-
-Betreiber
-Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann
-diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 200514 sind zu beachten.
+§ 53b * Betreiber
 1
 
+Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann
+diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 200514 sind zu beachten.
 2
 
 Der Betreiber des kantonalen Krebsregisters muss über die generelle Bewilligung der
-Sachverständigenkommission zur Offenbarung des Berufsgeheimnisses für die Forschung im Bereich der Medizin oder des Gesundheitswesens im Sinn von Artikel 321 bis
+Sachverständigenkommission zur Offenbarung des Berufsgeheimnisses für die Forschung im Bereich der Medizin oder des Gesundheitswesens im Sinn von Artikel 321bis
 des Schweizerischen Strafgesetzbuches verfügen.
 3
 
@@ -917,7 +911,7 @@ Betrieb *
 Die Registrierung von Krebserkrankungen im kantonalen Krebsregister richtet sich
 nach dem Bundesgesetz über die Registrierung von Krebserkrankungen (Krebsregistrierungsgesetz) vom 18. März 201615 und seinen Ausführungserlassen. Soweit diese keine
 besonderen Bestimmungen über den Datenschutz enthalten, hat der Betreiber bei der Bearbeitung von Personendaten die allgemeinen Datenschutzbestimmungen des Kantons
-sowie jene der generellen Bewilligung gemäss Artikel 321 bis des Schweizerischen Strafgesetzbuches einzuhalten. *
+sowie jene der generellen Bewilligung gemäss Artikel 321bis des Schweizerischen Strafgesetzbuches einzuhalten. *
 1
 
 2
@@ -934,10 +928,7 @@ SR 818.33
 
 Nr. 800
 
-§ 53d *
-
-…
-
+§ 53d * …
 § 53e *
 
 …
@@ -987,11 +978,11 @@ f.
 stellt er die Evaluation des Modellversuchs sicher.
 
 Nr. 800
-4
 
 19
 
-Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990 16 sind einzuhalten.
+Die Bestimmungen des Kantonalen Datenschutzgesetzes vom 2. Juli 199016 sind einzuhalten. *
+4
 
 7 Massnahmen gegen übertragbare Krankheiten
 § 54
@@ -1109,8 +1100,8 @@ Sie können Betriebe oder Räumlichkeiten, die einer verbotenen oder gesundheits
 1ter
 
 Zur Erfüllung ihrer Aufgaben ist ihnen jederzeit der Zugang zu den Räumlichkeiten,
-Einrichtungen und Aufzeichnungen zu gewähren und Auskunft zu erteilen. Personen, die
-zur Geheimhaltung verpflichtet sind, sind gegenüber der zuständigen Behörde vom
+Einrichtungen und Aufzeichnungen zu gewähren und Auskunft zu erteilen. Personen,
+die zur Geheimhaltung verpflichtet sind, sind gegenüber der zuständigen Behörde vom
 Berufsgeheimnis befreit. *
 2
 
@@ -1123,9 +1114,9 @@ Heilmittelgesetzgebung des Bundes und der Strafbehörden.
 § 61
 
 Strafbestimmungen
-Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1, 4 und 5, 32 Absätze 1 und 2, 34, 37, 42, 43, 48, 58 Absatz 2 oder 60 Absatz 1ter dieses Gesetzes oder die
-entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet,
-wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. *
+Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1, 4 und 5, 32 Absätze 1 und 2, 34, 37, 42, 43, 48, 58 Absatz 2 oder 60 Absatz 1ter dieses Gesetzes oder
+die entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe
+leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. *
 1
 
 § 61a *
@@ -1137,8 +1128,8 @@ ist die Verwaltungsgerichtsbeschwerde zulässig.
 
 2
 
-Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom
-3. Juli 197218.
+Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege
+vom 3. Juli 197218.
 
 § 62
 
@@ -1199,11 +1190,11 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 22
+Der Regierungsrat bestimmt das Inkrafttreten.22
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 23
+Das Gesetz unterliegt dem fakultativen Referendum.23
 
 21
 
@@ -1576,6 +1567,7 @@ Titel 6.1
 § 53g
 Titel 6.2
 § 53h
+§ 53h Abs. 4
 § 56 Abs. 3
 § 58 Abs. 2
 § 58 Abs. 2, a.
@@ -1630,6 +1622,7 @@ Beschlussdatum
 15.03.2010
 15.03.2010
 15.03.2010
+10.05.2021
 18.06.2007
 16.06.2008
 26.10.2020
@@ -1683,6 +1676,7 @@ Inkrafttreten
 01.06.2010
 01.06.2010
 01.06.2010
+01.09.2021
 01.01.2008
 01.01.2009
 01.01.2021
@@ -1736,6 +1730,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1789,6 +1784,7 @@ G 2021-004
 G 2010 72
 G 2010 72
 G 2010 72
+G 2021-054
 G 2007 309
 G 2008 333
 G 2021-004
@@ -2170,6 +2166,7 @@ Beschlussdatum
 26.10.2020
 26.10.2020
 26.10.2020
+10.05.2021
 
 Nr. 800
 Inkrafttreten
@@ -2224,6 +2221,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.09.2021
 
 Element
 § 19 Abs. 3
@@ -2277,6 +2275,7 @@ Titel 4.4
 § 61 Abs. 1
 § 61a
 § 64a
+§ 53h Abs. 4
 
 Änderung
 aufgehoben
@@ -2330,6 +2329,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2021-004
@@ -2383,3 +2383,4 @@ G 2021-004
 G 2021-004
 G 2021-004
 G 2021-004
+G 2021-054
