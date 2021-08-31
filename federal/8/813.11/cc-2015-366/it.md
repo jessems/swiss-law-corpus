@@ -5,12 +5,10 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinanza del 5 giugno 2015 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20201215/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20201215-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20210901-it-xml-1.xml"
 format: "akn"
 ---
-
-813.11
 
 813.11
 
@@ -18,7 +16,7 @@ Ordinanza<br>sulla protezione contro le sostanze e i preparati pericolosi
 
 (Ordinanza sui prodotti chimici, OPChim)
 
-del 5 giugno 2015 (Stato 15 dicembre 2020) (Stato 15 dicembre 2020)
+del 5 giugno 2015 (Stato 1° settembre 2021) (Stato 1° settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1428,7 +1426,7 @@ Alla classificazione, all’etichettatura e all’imballaggio di sostanze e prep
 Per determinare le proprietà di sostanze e preparati è necessario eseguire esami:
 
 - a. secondo i metodi di prova stabiliti nel regolamento (CE) n. 440/2008[^143];
-- b. secondo le linee guida sui test per prodotti chimici dell’OCSE (OECD Guidelines for the Testing of Chemicals) nella versione del 26 giugno 2020[^144]; oppure
+- b. secondo le linee guida sui test per prodotti chimici dell’OCSE (OECD Guidelines for the Testing of Chemicals) nella versione del 14 giugno 2021[^144]; oppure
 - c. secondo i metodi di prova del manuale delle Nazioni Unite sui test e i criteri per la classificazione dei pericoli fisici (*UN Manual of Tests and Criteria*)[^145].
 
 ## 3 Requisiti per la scheda di dati di sicurezza
@@ -1479,11 +1477,15 @@ Le sostanze elencate nel regolamento (UE) 2020/217[^157] (14° ATP) e i preparat
 
 11.2 Per le sostanze e i preparati, per i quali è stata redatta una scheda di dati di sicurezza secondo il diritto anteriore prima dell’entrata in vigore della modifica del 19 novembre 2020, deve essere redatta al più tardi entro il 31 dicembre 2022 una scheda di dati di sicurezza secondo le prescrizioni dell’allegato II del regolamento UE‑REACH.
 
+## 12 Disposizione transitoria della modifica del 4 agosto 2021
+
+Le sostanze elencate nel regolamento (UE) 2021/849[^159] (17° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 16 dicembre 2022.
+
 Allegato 3
 
-(art. 70 cpv. 1 e 84 lett. b)
+(art. 5 cpv. 2 e 3, 19 lett. c e d, 70 cpv. 1 e 84 lett. b)
 
-# Elenco delle sostanze estremamente problematiche (elenco delle sostanze candidate)[^159]
+# Elenco delle sostanze estremamente problematiche (elenco delle sostanze candidate)[^160]
 
 Allegato 4
 
@@ -1517,7 +1519,7 @@ Allegato 4
 
 Occorre fornire le seguenti informazioni sulla sostanza:
 
-- a. i dati conformemente all’allegato VI punto 2 del regolamento <br> UE-REACH[^160];
+- a. i dati conformemente all’allegato VI punto 2 del regolamento <br> UE-REACH[^161];
 - b. per i nanomateriali: i dati relativi ai componenti del nucleo e, se disponibili, il rivestimento e la funzionalizzazione di superficie.
 
 ## 4 Informazioni sulla fabbricazione e sull’impiego
@@ -1535,7 +1537,7 @@ Occorre fornire le seguenti informazioni:
 
 Occorre indicare:
 
-- a. la classificazione della sostanza secondo l’articolo 6 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento UE-CLP[^161]; se non è stata effettuata una classificazione per una classe di pericolo o una differenziazione di una classe di pericolo, occorre indicarne i motivi;
+- a. la classificazione della sostanza secondo l’articolo 6 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento UE-CLP[^162]; se non è stata effettuata una classificazione per una classe di pericolo o una differenziazione di una classe di pericolo, occorre indicarne i motivi;
 - b. l’etichettatura della sostanza secondo l’articolo 10;
 - c. gli eventuali limiti di concentrazione specifici risultanti dall’applicazione dell’articolo 10 del regolamento UE-CLP.
 
@@ -1615,14 +1617,14 @@ Allegato 5
 
 # Sostanze e preparati dei gruppi 1 e 2
 
-## 1 Sostanze e preparati etichettati secondo<br>il regolamento UE-CLP[^162]
+## 1 Sostanze e preparati etichettati secondo<br>il regolamento UE-CLP[^163]
 
 ### 1.1 Gruppo 1
 
-| a. | [Bild] in combinazione con | H300[^163]: Letale se ingerito, o H310: Letale a contatto con la pelle, o H330: Letale se inalato, o combinazioni delle suddette indicazioni di pericolo |
+| a. | [Bild] in combinazione con | H300[^164]: Letale se ingerito, o H310: Letale a contatto con la pelle, o H330: Letale se inalato, o combinazioni delle suddette indicazioni di pericolo |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim[^164] etichettati con: |  |
+| c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim[^165] etichettati con: |  |
 |  | [Bild] in combinazione con | H340: Può provocare alterazioni genetiche, o H350: Può provocare il cancro (*se inalato*), o H360: Può nuocere alla fertilità / al feto |
 
 ### 1.2 Gruppo 2
@@ -1640,7 +1642,7 @@ Allegato 5
 
 ### 2.1 Gruppo 1
 
-| a. | [Bild] in combinazione con | R28[^165]: Molto tossico per ingestione, o R27: Molto tossico a contatto con la pelle, o R26: Molto tossico per inalazione, o combinazioni delle suddette frasi R. |
+| a. | [Bild] in combinazione con | R28[^166]: Molto tossico per ingestione, o R27: Molto tossico a contatto con la pelle, o R26: Molto tossico per inalazione, o combinazioni delle suddette frasi R. |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim etichettati con: |  |
@@ -1665,7 +1667,7 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^166]
+...[^167]
 
 [^1]: RS 455
 [^2]: RS 813.1
@@ -1808,9 +1810,9 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^139]: RS 814.82
 [^140]: RS 814.012
 [^141]: RS 941.20
-[^142]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1, modificato da ultimo dal regolamento (UE) 2020/1182, GU L 261 dell’11.8.2020, pag 2.
+[^142]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1, modificato da ultimo dal regolamento (UE) 2021/849, GU L 188 del 28.05.2021, pag. 27.
 [^143]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1390, GU L 247 del 26.9.2019, pag. 1.
-[^144]: Le linee guida dell’OCSE sui test per i prodotti chimici possono essere consultate gratuitamente all’indirizzo: www.oecd.org/chemicalsafety/testing/ oecdguidelinesforthetestingofchemicals.htm
+[^144]: Le linee guida dell’OCSE sui test per i prodotti chimici possono essere consultate gratuitamente all’indirizzo: www.oecd-ilibrary.org/environment/oecd-guidelines-for-the-testing-of-chemicals_72d77764-en
 [^145]: Il manuale (seventh revised edition 2019), è disponibile gratuitamente sul sito web delle Nazioni Unite al seguente indirizzo: www.unece.org/trans/danger/publi/manual/rev7/manrev7-files_e.html.
 [^146]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1, modificato da ultimo dal regolamento (UE) 2020/878, GU L 203 del 26.6.2020, pag. 28.
 [^147]: Regolamento (UE) n. 286/2011 della Commissione, del 10 marzo 2011, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 83 del 30.3.2011, pag. 1.
@@ -1825,11 +1827,12 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^156]: Regolamento (UE) 2018/1480 della Commissione, del 4 ottobre 2018, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele e che corregge il regolamento (UE) 2017/776 della Commissione, versione della GU L 251 del 5.10.2018, pag. 1.
 [^157]: Regolamento delegato (UE) 2020/217 della Commissione, del 4 ottobre 2019 che modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele e che rettifica il regolamento (UE) 2017/776 della Commissione, versione della GU L 44 del 18.2.2020, pag. 1.
 [^158]: Regolamento delegato (UE) 2020/1182 della Commissione del 19 maggio 2020 recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 261 dell’11.8.2020, pag. 2.
-[^159]: Il contenuto dell’elenco delle sostanze candidate non è pubblicato nella RU, ma può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui prodotti chimici (OPChim). Fa stato la versione del 15 dic. 2020, che contiene 209 sostanze e gruppi di sostanze.
-[^160]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE della Commissione, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2017/706, GU L 104 del 20.4.2017, pag. 8.
-[^161]: Cfr. nota a piè di pagina relativa all’all. 2 n. 1.
-[^162]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^163]: Il numero della frase H non deve figurare nell’etichettatura.
-[^164]: RS 814.81
-[^165]: Il numero della frase R non deve figurare nell’etichettatura.
-[^166]: Le mod. possono essere consultate alla RU 2015 1903.
+[^159]: Regolamento delegato (UE) 2021/849 della Commissione, dell’11 marzo 2021, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 188 del 28.5.2021, pag. 27.
+[^160]: Il contenuto dell’elenco delle sostanze candidate non è pubblicato nella RU, ma può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui prodotti chimici (OPChim). Fa stato la versione del 1° set. 2021, che contiene 211 sostanze e gruppi di sostanze.
+[^161]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE della Commissione, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2017/706, GU L 104 del 20.4.2017, pag. 8.
+[^162]: Cfr. nota a piè di pagina relativa all’all. 2 n. 1.
+[^163]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^164]: Il numero della frase H non deve figurare nell’etichettatura.
+[^165]: RS 814.81
+[^166]: Il numero della frase R non deve figurare nell’etichettatura.
+[^167]: Le mod. possono essere consultate alla RU 2015 1903.
