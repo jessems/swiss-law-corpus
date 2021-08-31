@@ -4,28 +4,28 @@ sr: "0.632.316.891.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/308"
 title: "Freihandelsabkommen vom 26. Juni 2002 zwischen den EFTA-Staaten und der Republik Singapur (mit Verständigungsprotokoll und Anhängen)"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/308/20111101/de/xml/fedlex-data-admin-ch-eli-cc-2003-308-20111101-de-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/308/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2003-308-20210901-de-xml-5.xml"
 format: "akn"
 ---
 
 0.632.316.891.1
 
-AS **2003**2019; BBl **2002** 6701
+<sup></sup>AS **2003**2019; BBl **2002** 6701
 
-Übersetzung*[^1]*
+Übersetzung
 
 Freihandelsabkommen <br>zwischen den EFTA-Staaten <br>und der Republik Singapur
 
 Abgeschlossen in Egilsstadir am 26. Juni 2002
 
-Von der Bundesversammlung genehmigt am 10. Dezember 2002[^2]
+Von der Bundesversammlung genehmigt am 10. Dezember 2002[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 24. Dezember 2002
 
 Für die Schweiz in Kraft getreten am 1. Januar 2003
 
-(Stand am 1. November 2011)
+(Stand am 1. September 2021)
 
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen und die Schweizerische Eidgenossenschaft
 
@@ -41,7 +41,7 @@ nachfolgend als «Vertragsparteien» bezeichnet,
 
 eingedenk der zwischen Singapur und den EFTA-Staaten bestehenden wichtigen Bande und des gemeinsamen Willens, diese Bande durch die Schaffung einer Freihandelszone zu festigen und damit enge und dauerhafte Beziehungen herzustellen,
 
-in Bekräftigung ihres Bekenntnisses zu den Grundsätzen der Charta der Vereinten Nationen[^3] und der Allgemeinen Erklärung der Menschenrechte,
+in Bekräftigung ihres Bekenntnisses zu den Grundsätzen der Charta der Vereinten Nationen[^2] und der Allgemeinen Erklärung der Menschenrechte,
 
 mit dem Wunsch, durch die Beseitigung von Handelshemmnissen einen Beitrag zur harmonischen Entwicklung und Ausbreitung des Welthandels zu leisten und eine engere internationale Zusammenarbeit zu fördern, insbesondere zwischen Europa und Asien,
 
@@ -57,7 +57,7 @@ anerkennend, dass die Errungenschaften der Handelsliberalisierung nicht durch pr
 
 in der Überzeugung, dass dieses Abkommen die Voraussetzungen schaffen wird, um die gegenseitigen Beziehungen in den Bereichen Wirtschaft, Handel und Investitionen auszubauen,
 
-aufbauend auf ihren Rechten und Pflichten, welche sich aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^4] und der anderen darunter ausgehandelten Abkommen sowie anderer multilateraler und bilateraler Kooperationsinstrumente ergeben,
+aufbauend auf ihren Rechten und Pflichten, welche sich aus dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^3] und der anderen darunter ausgehandelten Abkommen sowie anderer multilateraler und bilateraler Kooperationsinstrumente ergeben,
 
 anerkennend, dass die Handelsliberalisierung die optimale Nutzung der Weltressourcen in Übereinstimmung mit dem Ziel der nachhaltigen Entwicklung ermöglichen soll, im Bestreben, die Umwelt zu erhalten und zu schützen,
 
@@ -73,10 +73,10 @@ haben zur Erreichung oben genannter Ziele folgendes Abkommen: (nachfolgend als �
 
 Ziele dieses auf Handelsbeziehungen zwischen Marktwirtschaften basierenden Abkommens sind:
 
-- (a) die schrittweise und gegenseitige Liberalisierung des Warenhandels in Übereinstimmung mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens[^5] (General Agreement on Tariffs and Trade, nachstehend als «GATT 1994» bezeichnet);
+- (a) die schrittweise und gegenseitige Liberalisierung des Warenhandels in Übereinstimmung mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens[^4] (General Agreement on Tariffs and Trade, nachstehend als «GATT 1994» bezeichnet);
 - (b) die Förderung des Wettbewerbs in ihren Märkten, insbesondere im Zusammenhang mit den Wirtschaftsbeziehungen zwischen den Vertragsparteien;
 - (c) die Erreichung zusätzlicher, auf Gegenseitigkeit beruhender Liberalisierung der Märkte der Vertragsparteien für öffentliche Beschaffungen;
-- (d) die Liberalisierung des Handels mit Dienstleistungen in Übereinstimmung mit Artikel V des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^6] (General Agreement on Trade in Services, nachstehend als «GATS» bezeichnet);
+- (d) die Liberalisierung des Handels mit Dienstleistungen in Übereinstimmung mit Artikel V des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^5] (General Agreement on Trade in Services, nachstehend als «GATS» bezeichnet);
 - (e) die gegenseitige Förderung von Investitionsmöglichkeiten und die Gewährung eines beständigen Schutzes für Investoren und Investitionen;
 - (f) die Sicherstellung eines angemessenen und wirksamen Schutzes des geistigen Eigentums gemäss internationalen Standards; und
 - (g) auf diese Weise, durch den Abbau von Handels- und Investitionshemmnissen, einen Beitrag zur harmonischen Entwicklung und Ausweitung des Welthandels zu leisten.
@@ -96,7 +96,7 @@ Unbeschadet von Anhang I ist dieses Abkommen anwendbar:
 
 <sup>1.</sup> Die Bestimmungen dieses Abkommens finden Anwendung auf die Wirtschafts- und Handelsbeziehungen zwischen den einzelnen EFTA-Staaten einerseits und Singapur andererseits, nicht aber auf Handelsbeziehungen zwischen den einzelnen EFTA-Staaten, soweit dieses Abkommen keine anders lautenden Bestimmungen enthält.
 
-<sup>2.</sup> Kraft des Vertrags vom 29. März 1923[^7] zwischen der Schweiz und Liechtenstein über die Zollunion vertritt die Schweiz das Fürstentum Liechtenstein in den darunter fallenden Angelegenheiten.
+<sup>2.</sup> Kraft des Vertrags vom 29. März 1923[^6] zwischen der Schweiz und Liechtenstein über die Zollunion vertritt die Schweiz das Fürstentum Liechtenstein in den darunter fallenden Angelegenheiten.
 
 ###### Art. 4 Verhältnis zu anderen Abkommen
 
@@ -114,7 +114,7 @@ Jede Vertragspartei trägt die volle Verantwortung für die Einhaltung sämtlich
 
 Dieses Kapitel gilt für:
 
-- (a) Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems zur Bezeichnung und Kodierung der Waren[^8] (HS) fallen;
+- (a) Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems zur Bezeichnung und Kodierung der Waren[^7] (HS) fallen;
 - (b) die in Anhang III aufgeführten Waren, unter Beachtung der im betreffenden Anhang vorgesehenen Bestimmungen;
 - (c) Fische und andere Meeresprodukte nach Anhang IV.
 
@@ -157,11 +157,11 @@ Die Vertragsparteien gewähren einander die Inländerbehandlung nach Artikel III
 
 <sup>1.</sup> Die Vertragsparteien stellen sicher, dass ihre gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen keine Diskriminierung bewirken; sie führen keine neue Massnahmen ein, die zu einer ungerechtfertigten Beschränkung des internationalen Handels führen.
 
-<sup>2.</sup> Die Anwendung der in Absatz 1 genannten Grundsätze erfolgt nach dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen[^9], welches hiermit zum Bestandteil dieses Abkommens erklärt wird.
+<sup>2.</sup> Die Anwendung der in Absatz 1 genannten Grundsätze erfolgt nach dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen[^8], welches hiermit zum Bestandteil dieses Abkommens erklärt wird.
 
 ###### Art. 13 Technische Vorschriften
 
-<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien im Bereich der technischen Vorschriften, der Normen und der Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über die technischen Handelshemmnisse[^10].
+<sup>1.</sup> Die Rechte und Pflichten der Vertragsparteien im Bereich der technischen Vorschriften, der Normen und der Konformitätsbewertung richten sich nach dem WTO-Übereinkommen über die technischen Handelshemmnisse[^9].
 
 <sup>2.</sup>
 
@@ -171,7 +171,9 @@ Die Vertragsparteien verstärken ihre Zusammenarbeit im Bereich der technischen 
 - (b) der Förderung der Akkreditierung von Konformitätsbewertungsstellen auf der Basis der relevanten ISO/IEC-Normen und -richtlinien; sowie
 - (c) der Förderung der gegenseitigen Akzeptanz von Konformitätsbewertungsergebnissen der erwähnten Stellen, die im Rahmen eines entsprechenden multilateralen Abkommens zwischen ihren jeweiligen Akkreditierungssystemen oder Akkreditierungsstellen anerkannt worden sind.
 
-3. Die Vertragsparteien verpflichten sich im Zusammenhang mit diesem Artikel ohne Verzug:
+<sup>3.</sup>
+
+Die Vertragsparteien verpflichten sich im Zusammenhang mit diesem Artikel ohne Verzug:
 
 - (a) den Informationsaustausch auszuweiten; und
 - (b) jedes schriftliche Gesuch um eine Konsultation wohlwollend in Erwägung zu ziehen.
@@ -180,15 +182,15 @@ Die Vertragsparteien verstärken ihre Zusammenarbeit im Bereich der technischen 
 
 ###### Art. 14 Staatliche Handelsunternehmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf die staatlichen Handelsunternehmen richten sich nach Artikel XVII GATT 1994 sowie nach der Vereinbarung über die Auslegung von Artikel XVII GATT 1994[^11], die hiermit zum Bestandteil dieses Abkommens erklärt werden.
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf die staatlichen Handelsunternehmen richten sich nach Artikel XVII GATT 1994 sowie nach der Vereinbarung über die Auslegung von Artikel XVII GATT 1994[^10], die hiermit zum Bestandteil dieses Abkommens erklärt werden.
 
 ###### Art. 15 Subventionen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf Subventionen und Ausgleichsmassnahmen richten sich nach den Artikeln VI und XVI GATT 1994, dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^12] sowie dem WTO-Übereinkommen über die Landwirtschaft[^13].
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf Subventionen und Ausgleichsmassnahmen richten sich nach den Artikeln VI und XVI GATT 1994, dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^11] sowie dem WTO-Übereinkommen über die Landwirtschaft[^12].
 
 ###### Art. 16 Antidumpingmassnahmen
 
-<sup>1.</sup> Die Vertragsparteien verzichten auf die Anwendung von Antidumpingmassnahmen, die im Übereinkommen zur Durchführung von Artikel VI GATT 1994[^14] bezüglich Waren mit Ursprung in einer anderen Vertragspartei vorgesehen sind.
+<sup>1.</sup> Die Vertragsparteien verzichten auf die Anwendung von Antidumpingmassnahmen, die im Übereinkommen zur Durchführung von Artikel VI GATT 1994[^13] bezüglich Waren mit Ursprung in einer anderen Vertragspartei vorgesehen sind.
 
 <sup>2.</sup> Um Dumpingpraktiken zu verhindern, ergreifen die Vertragsparteien die in Kapitel V vorgesehenen Massnahmen.
 
@@ -205,7 +207,7 @@ Solche Massnahmen bestehen aus einer Zollerhöhung für diese Waren, wobei die Z
 
 <sup>3.</sup> Die Schutzmassnahmen gelten nicht länger als ein Jahr. Unter ganz aussergewöhnlichen Umständen können sie, nach Prüfung durch den Gemischten Ausschuss, bis auf maximal drei Jahre ausgedehnt werden. Ergreift eine Vertragspartei solche Massnahmen, so hat sie einen Zeitplan für deren schrittweise Aufhebung vorzulegen. Schutzmassnahmen werden nicht auf die Einfuhr von Waren angewendet, die innerhalb der letzten fünf Jahre bereits Gegenstand solcher Massnahmen waren.
 
-<sup>4.</sup> Schutzmassnahmen dürfen nur dann ergriffen werden, wenn nach einer Untersuchung gemäss den im WTO-Übereinkommen über Schutzmassnahmen[^15] festgelegten Verfahren klare Beweise vorliegen, dass die erhöhten Importe ernsthaften Schaden angerichtet haben oder anzurichten drohen.
+<sup>4.</sup> Schutzmassnahmen dürfen nur dann ergriffen werden, wenn nach einer Untersuchung gemäss den im WTO-Übereinkommen über Schutzmassnahmen[^14] festgelegten Verfahren klare Beweise vorliegen, dass die erhöhten Importe ernsthaften Schaden angerichtet haben oder anzurichten drohen.
 
 <sup>5.</sup> Die Vertragspartei, welche beabsichtigt, eine Schutzmassnahme nach diesem Artikel zu ergreifen, unterrichtet unverzüglich die anderen Vertragsparteien und den Gemischten Ausschuss hiervon. Sie übermittelt gleichzeitig alle sachdienlichen Informationen wie Beweise für einen entstandenen oder drohenden ernsthaften Schaden infolge des Anstiegs der Einfuhren, eine genaue Beschreibung der fraglichen Ware und der beabsichtigten Massnahme, das beabsichtigte Datum der Einführung sowie die erwartete Geltungsdauer der Massnahme bzw. der Untersuchung. Jeder Vertragspartei, die durch diese Schutzmassnahmen betroffen sein könnte, wird ein Ausgleich durch eine im Wesentlichen gleichwertige Handelsliberalisierung im Verhältnis zu den Einfuhren dieser Vertragspartei angeboten.
 
@@ -221,7 +223,7 @@ Solche Massnahmen bestehen aus einer Zollerhöhung für diese Waren, wobei die Z
 
 <sup>1.</sup> Die Vertragsparteien bemühen sich, aus Zahlungsbilanzgründen keine restriktiven Massnahmen einzuführen.
 
-<sup>2.</sup> Bei bestehenden oder unmittelbar drohenden schwerwiegenden Zahlungsbilanzschwierigkeiten kann eine Vertragspartei unter den Voraussetzungen des GATT 1994 und der WTO-Vereinbarung über die Zahlungsbilanzbestimmungen[^16] Handelsbeschränkungen einführen. Diese dürfen nur vorübergehend gelten, keine Diskriminierungen schaffen und das zur Behebung der Zahlungsbilanzschwierigkeiten notwendige Mass nicht übersteigen. Die relevanten Bestimmungen des GATT 1994 und der WTO-Vereinbarung über die Zahlungsbilanzbestimmungen werden hiermit zum integralen Bestandteil dieses Abkommens erklärt.
+<sup>2.</sup> Bei bestehenden oder unmittelbar drohenden schwerwiegenden Zahlungsbilanzschwierigkeiten kann eine Vertragspartei unter den Voraussetzungen des GATT 1994 und der WTO-Vereinbarung über die Zahlungsbilanzbestimmungen[^15] Handelsbeschränkungen einführen. Diese dürfen nur vorübergehend gelten, keine Diskriminierungen schaffen und das zur Behebung der Zahlungsbilanzschwierigkeiten notwendige Mass nicht übersteigen. Die relevanten Bestimmungen des GATT 1994 und der WTO-Vereinbarung über die Zahlungsbilanzbestimmungen werden hiermit zum integralen Bestandteil dieses Abkommens erklärt.
 
 <sup>3.</sup> Die Vertragspartei, die Massnahmen nach diesem Artikel einführt, unterrichtet unverzüglich die anderen Vertragsparteien und den Gemischten Ausschuss hiervon.
 
@@ -260,11 +262,11 @@ Keine Bestimmung dieses Kapitels soll dahin ausgelegt werden:
 
 <sup>2.</sup>
 
-Dieses Kapitel gilt für alle Massnahmen, die den Dienstleistungsverkehr betreffen, mit Ausnahme von Dienstleistungen im Bereich der Luftfahrt, einschliesslich nationaler und internationaler Transportleistungen im Linien- oder im Nichtlinienverkehr, sowie der damit zusammenhängenden unterstützenden Dienstleistungen mit Ausnahme:
+Bezüglich Luftverkehrsdienstleistungen gilt dieses Kapitel weder für Massnahmen, die bereits gewährte Luftverkehrsrechte betreffen, wie auch immer diese gewährt wurden, noch für Massnahmen, welche Dienstleistungen betreffen, die unmittelbar mit der Ausübung von Luftverkehrsrechten zusammenhängen, sofern sie nicht Folgendes betreffen:
 
-- (a) von Luftfahrzeuginstandsetzungs- und -wartungsdienstleistungen;
-- (b) des Verkaufs und der Vermarktung von Luftverkehrsdienstleistungen;
-- (c) von Dienstleistungen computergestützter Reservationssysteme (CRS)[^17].
+- (a) Luftfahrzeuginstandsetzungs- und -wartungsdienstleistungen;
+- (b) Verkauf und Vermarktung von Luftverkehrsdienstleistungen; oder
+- (c) Dienstleistungen computergestützter Reservierungssysteme[^16].[^17]
 
 <sup>3.</sup> Die EFTA-Staaten und Singapur kommen überein, die Entwicklungen im Luftverkehrssektor zu prüfen, um den Bedarf nach weiterer Zusammenarbeit in diesem Bereich erneut zu beurteilen.
 
@@ -335,7 +337,7 @@ Für die Zwecke dieses Kapitels:
 
 ###### Art. 24 Marktzugang
 
-<sup>1.</sup> Hinsichtlich des Marktzugangs durch die in Artikel 22 Buchstabe (o) definierten Erbringungsarten gewährt jede Vertragspartei den Dienstleistungen und Dienstleistungserbringern einer anderen Vertragspartei eine nicht weniger günstige Behandlung als die, die nach den in ihrer Liste vereinbarten und festgelegten Bestimmungen, Beschränkungen und Bedingungen vorgesehen ist.[^20]
+<sup>1.</sup> Hinsichtlich des Marktzugangs durch die in Artikel 22 Buchstabe (o) definierten Erbringungsarten gewährt jede Vertragspartei den Dienstleistungen und Dienstleistungserbringern einer anderen Vertragspartei eine nicht weniger günstige <br><br><br><br>Behandlung als die, die nach den in ihrer Liste vereinbarten und festgelegten Bestimmungen, Beschränkungen und Bedingungen vorgesehen ist.[^20]
 
 <sup>2.</sup>
 
@@ -988,6 +990,7 @@ Geschehen zu Egilsstadir, am 26. Juni 2002, in einer Originalausfertigung in eng
 |  | Appendix 7 to Annex XI – Reservations by Switzerland |
 | **Annex XII** | Protection of intellectual property |
 |  | ***Joint Committee Decisions*** |
+| *No 1–11* | Amendments to Article 21 of Main Agreement |
 | *No 5–07* | Amendments to Appendices 1-3 to Annex I |
 | *No 4–07* | Amendments to Annex I |
 | *No 3–07* | Amendment to Annex IV |
@@ -996,7 +999,7 @@ Geschehen zu Egilsstadir, am 26. Juni 2002, in einer Originalausfertigung in eng
 | *No 2–04* | Model rules of procedure for the arbitration panel |
 | *No 1–04* | Establishing the rules of procedure of the EFTA-Singapore Joint Committee |
 
-# Geltungsbereich am 1. Januar 2003
+Geltungsbereich am 1. Januar 2003
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1006,23 +1009,23 @@ Geschehen zu Egilsstadir, am 26. Juni 2002, in einer Originalausfertigung in eng
 | Schweiz | 24. Dezember | 2002 | 1. Januar | 2003 |
 | Singapur | 23. August | 2002 | 1. Januar | 2003 |
 
-[^1]: Übersetzung des englischen Originaltextes.
-[^2]: Art. 1 Abs. 1 Bst. a des BB vom 10. Dez. 2002 (AS 2003 2018)
-[^3]: SR 0.120
-[^4]: SR 0.632.20
-[^5]: SR 0.632.20 Anhang 1A.1
-[^6]: SR 0.632.20 Anhang 1.B
-[^7]: SR 0.631.112.514
-[^8]: SR 0.632.11
-[^9]: SR 0.632.20 Anhang 1A.4
-[^10]: SR 0.632.20 Anhang 1A.6
-[^11]: SR 0.632.20 Anhang 1A.1.b
-[^12]: SR 0.632.20 Anhang 1A.13
-[^13]: SR 0.632.20 Anhang 1A.3
-[^14]: SR 0.632.20 Anhang 1A.8
-[^15]: SR 0.632.20 Anhang 1A.14
-[^16]: SR 0.632.20 Anhang 1A.1.c
-[^17]: Die Begriffe «Luftfahrzeuginstandsetzungs- und -wartungsdienstleistungen» und «Dienstleistungen computergestützter Reservationssysteme (CRS)» werden in Abs. 6 des Anhangs über Luftverkehrsdienstleistungen des GATS definiert.
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 10. Dez. 2002 (AS 2003 2018)
+[^2]: SR 0.120
+[^3]: SR 0.632.20
+[^4]: SR 0.632.20 Anhang 1A.1
+[^5]: SR 0.632.20 Anhang 1B
+[^6]: SR 0.631.112.514
+[^7]: SR 0.632.11
+[^8]: SR 0.632.20 Anhang 1A.4
+[^9]: SR 0.632.20 Anhang 1A.6
+[^10]: SR 0.632.20 Anhang 1A.1.b
+[^11]: SR 0.632.20 Anhang 1A.13
+[^12]: SR 0.632.20 Anhang 1A.3
+[^13]: SR 0.632.20 Anhang 1A.8
+[^14]: SR 0.632.20 Anhang 1A.14
+[^15]: SR 0.632.20 Anhang 1A.1.c
+[^16]: Die Begriffsbestimmungen in Absatz 6 des GATS-Anhangs über Luftverkehrsdienstleistungen werden hiermit zu Bestandteilen dieses Kapitels erklärt.
+[^17]: Fassung gemäss Beschluss Nr. 1/2011 des Gemischten Ausschusses EFTA-Singapur vom 23. Nov. 2011, in Kraft getreten für die Schweiz am 1. Sept. 2021 (AS 2021 470).
 [^18]: Wird eine Dienstleistung nicht unmittelbar durch eine juristische Person, sondern durch andere Formen der gewerblichen Niederlassung wie zum Beispiel eine Zweigstelle oder eine Vertretung erbracht, so erhält der Dienstleistungserbringer (d. h. die juristische Person) durch eine solche Niederlassung dennoch die Behandlung, die den Dienstleistungserbringern im Rahmen dieses Abkommens gewährt wird. Eine solche Behandlung wird der Niederlassung zuteil, durch welche die Dienstleistung erbracht wird; sie braucht sonstigen Betriebsteilen des Erbringers, die ausserhalb des Hoheitsgebiets ansässig sind, in dem die Dienstleistung erbracht wird, nicht gewährt zu werden.
 [^19]: Dies schliesst auch juristische Personen ein, welche die Absicht haben, in erheblichem Umfang Geschäfte zu tätigen, wie etwa Start-up-Unternehmen.
 [^20]: Geht eine Vertragspartei eine Marktzugangsverpflichtung in Bezug auf die Erbringung einer Dienstleistung durch die in Art. 22 Bst. (o) Ziff. (i) genannte Erbringungsart ein und stellt der grenzüberschreitende Kapitalverkehr einen wesentlichen Teil der Dienstleistung selbst dar, so ist die Vertragspartei dadurch verpflichtet, diesen Kapitalverkehr zuzulassen. Geht eine Vertragspartei eine Marktzugangsverpflichtung in Bezug auf die Erbringung einer Dienstleistung durch die in Art. 22 Bst. (o) Ziff. (iii) genannte Erbringungsart ein, so ist die Vertragspartei dadurch verpflichtet, entsprechende Vermögensübertragungen in ihr Hoheitsgebiet zuzulassen.
@@ -1031,11 +1034,11 @@ Geschehen zu Egilsstadir, am 26. Juni 2002, in einer Originalausfertigung in eng
 [^23]: Der Begriff «entsprechende internationale Organisationen» bezieht sich auf internationale Gremien, denen die entsprechenden Organe der Vertragsparteien angehören können.
 [^24]: Die blosse Tatsache, dass für natürliche Personen bestimmter Nationalitäten im Gegensatz zu natürlichen Personen anderer Nationalitäten ein Visum gefordert wird, wird nicht als Zunichtemachen oder Schmälern von Vorteilen auf Grund einer spezifischen Verpflichtung betrachtet.
 [^25]: Die Ausnahmeregelung in Bezug auf die öffentliche Ordnung kann nur in Anspruch genommen werden, wenn eine tatsächliche, ausreichend schwerwiegende Bedrohung der Grundwerte der Gesellschaft vorliegt.
-[^26]: Massnahmen, die auf eine gerechte oder tatsächlich wirksame Festsetzung oder Erhebung direkter Steuern abzielen, umfassen Massnahmen einer Vertragspartei im Rahmen ihres Steuersystems, die:
+[^26]: Massnahmen, die auf eine gerechte oder tatsächlich wirksame Festsetzung oder Erhebung direkter Steuern abzielen, umfassen Massnahmen einer Vertragspartei im Rahmen ihres Steuersystems, die: (i) für gebietsfremde Dienstleistungserbringer in Anerkennung der Tatsache gelten, dass sich die Steuerpflicht Gebietsfremder nach den Steuerobjekten richtet, die im Hoheitsgebiet der Vertragspartei ihren Ursprung haben oder dort gelegen sind, oder (ii) für Gebietsfremde gelten, um die Festsetzung oder die Erhebung von Steuern im Hoheitsgebiet der Vertragspartei zu gewährleisten, oder (iii) für Gebietsfremde oder Gebietsansässige gelten, um Steuervermeidung oder ‑hinterziehung zu verhindern, einschliesslich Massnahmen, welche die Einhaltung der Rechtsvorschriften gewährleisten, oder (iv) für Nutzer von Dienstleistungen gelten, die in oder von dem Hoheitsgebiet einer anderen Vertragspartei aus erbracht werden, um die Besteuerung der Nutzer oder die Erhebung von Steuern aus Quellen im Hoheitsgebiet der Vertragspartei zu gewährleisten, oder (v) unterscheiden zwischen Dienstleistungserbringern, die hinsichtlich weltweiter Besteuerungsgrundlagen der Steuer unterliegen, und anderen Dienstleistungserbringern, in Anerkennung des Unterschiedes in der Art der Steuerbemessungsgrundlage zwischen beiden, oder (vi) dazu dienen, Einkommen, Gewinn, Wertzuwachs, Verlust, Abzüge oder anrechenbare Beträge in Bezug auf gebietsansässige Personen oder Zweigstellen oder verbundene Personen oder Zweigstellen derselben Person zu ermitteln, zuzuordnen oder aufzuteilen, um die Steuerbemessungsgrundlage der Vertragspartei zu sichern. Die steuerlichen Bestimmungen oder Begriffe in Art. 33 Bst. (d) und in dieser Fussnote werden in Übereinstimmung mit den steuerlichen Definitionen und Begriffen des innerstaatlichen Rechts oder gleichwertigen oder ähnlichen Definitionen und Begriffen der Vertragspartei, welche die Massnahme trifft, ausgelegt.
 [^27]: Fussnote 26 zu Art. 33 von Kap. III über Dienstleistungen ist auf dieses Kapitel sinngemäss anwendbar.
 [^28]: SR 0.975.2
 [^29]: SR 0.632.231.422
-[^30]: SR 0.632.20 Anhang 1.C
+[^30]: SR 0.632.20 Anhang 1C
 [^31]: Das Wort «solche» bezieht sich auf «eine von der Vertragspartei oder den Vertragsparteien, an die der Antrag gestellt wird, angewendete Massnahme».
 [^32]: SR 0.632.20 Anhang 2
 [^33]: Diese Dokumente (teilweise publiziert in AS 2003 2019) werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433, 2012 1151). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int/free-trade/free-trade-agreements/singapore/
