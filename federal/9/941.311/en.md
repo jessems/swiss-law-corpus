@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/363_375_420"
 title: "Ordinance of 8 May 1934 on the Control of Trade in Precious Metals and Articles of Precious Metals (Precious Metals Control Ordinance, PMCO)"
 short: "PMCO"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20200101/en/xml/fedlex-data-admin-ch-eli-cc-50-363_375_420-20200101-en-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20210901/en/xml/fedlex-data-admin-ch-eli-cc-50-363_375_420-20210901-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on the Control of Trade in Precious Metals and Articles of Precious Metals
 
-(Precious Metals Control Ordinance, PMCO)**[^1]**
+(Precious Metals Control Ordinance, PMCO)[^1]
 
-of 8 May 1934 (Status as of 1 January 2020)
+of 8 May 1934 (Status as of 1 September 2021)
 
 The Swiss Federal Council,
 
@@ -1133,15 +1133,15 @@ This provision has effect subject to the following state treaties:
 - a. Convention of 15 November 1972[^98] on the Control and Marking of Articles of Precious Metals;
 - b. Agreement of 14 February 1972[^99] between the Swiss Confederation and the Republic of Austria on the reciprocal recognition of official hallmarks on watch-cases of precious metals;
 - c. Exchange of Letters of 30 October 1935[^100] between Switzerland and Spain on the hallmarking of precious metals;
-- d. Agreement of 2 June 1987[^101] between the Swiss Federal Council and the Government of the Republic of France on the reciprocal recognition of official hallmarks on precious metal articles;
-- e. Agreement of 15 January 1970[^102] between the Swiss Confederation and the Republic of Italy on the reciprocal recognition of stamps on precious metal articles;
-- f.[^103] Agreement of 14 December 2011[^104] between the Swiss Federal Council and the Government of the Russian Federation on the reciprocal recognition of official hallmarks on watch industry products made of precious metals.
+- d.[^101] Agreement of 19 June 2018[^102] between the Swiss Federal Council and the Government of the Republic of France on the reciprocal recognition of official hallmarks on precious metal and multi-metal articles;
+- d. Agreement of 15 January 1970[^103] between the Swiss Confederation and the Republic of Italy on the reciprocal recognition of stamps on precious metal articles;
+- f.[^104] Agreement of 14 December 2011[^105] between the Swiss Federal Council and the Government of the Russian Federation on the reciprocal recognition of official hallmarks on watch industry products made of precious metals.
 
-###### Art. 127[^105]
+###### Art. 127[^106]
 
 ### 2. Exceptions
 
-###### Art. 128[^106]
+###### Art. 128[^107]
 
 Even if they do not meet the provisions of the Act, the following articles are permitted for import:
 
@@ -1149,7 +1149,7 @@ Even if they do not meet the provisions of the Act, the following articles are p
 - b. personal property transferred when moving residence and acquired by inheritance;
 - c. personal effects;
 - d. gifts, souvenirs, etc., addressed to private individuals by private individuals or sent on behalf of private individuals;
-- e.[^107] articles imported as part of the tourist trade, destined exclusively for the personal use of the importer or as a gift;
+- e.[^108] articles imported as part of the tourist trade, destined exclusively for the personal use of the importer or as a gift;
 - f. awards obtained abroad;
 - g. staff loyalty gifts from firms.
 
@@ -1157,13 +1157,13 @@ Even if they do not meet the provisions of the Act, the following articles are p
 
 #### a. Clearance offices
 
-###### Art. 129[^108]
+###### Art. 129[^109]
 
 The Directorate General of Customs shall decide on the customs offices through which articles governed by the Act may be imported.
 
 #### b. Import declaration
 
-###### Art. 130[^109]
+###### Art. 130[^110]
 
 <sup>1</sup> Articles governed by the Act must be declared on import and reported to the relevant Assay Office.
 
@@ -1171,7 +1171,7 @@ The Directorate General of Customs shall decide on the customs offices through w
 
 #### c. Clearance
 
-###### Art. 131<sup>[^110]</sup>
+###### Art. 131<sup>[^111]</sup>
 
 <sup>1</sup> The Assay Offices may conduct the necessary analytical tests when controlling articles on import. Articles 43 paragraph 6 and 91–96 are applicable.
 
@@ -1181,11 +1181,11 @@ The Directorate General of Customs shall decide on the customs offices through w
 
 <sup>4</sup> Articles that comply with the provisions shall be released immediately and free of charge for forwarding to the recipient.
 
-###### Art. 132–133[^111]
+###### Art. 132–133[^112]
 
 ### 4. Temporary import
 
-###### Art. 134[^112]
+###### Art. 134[^113]
 
 Samples of articles imported temporarily within the meaning of Article 20 paragraph 5 of the Act are not required to comply with the legal provisions. A deposit may be payable as collateral to ensure that they are subsequently exported or brought into order.
 
@@ -1193,7 +1193,7 @@ Samples of articles imported temporarily within the meaning of Article 20 paragr
 
 ### 1. Marking the article
 
-###### Art. 135[^113]
+###### Art. 135[^114]
 
 <sup>1</sup> Articles destined for export may only be given the marks that are prescribed or customary in the destination country if their composition actually matches such marks.
 
@@ -1203,19 +1203,19 @@ Samples of articles imported temporarily within the meaning of Article 20 paragr
 
 #### a. Customs offices
 
-###### Art. 136[^114]
+###### Art. 136[^115]
 
 The Directorate General of Customs shall decide which customs offices are to be used for exporting the articles governed by the Act.
 
 #### b. Export declaration
 
-###### Art. 137<sup>[^115]</sup>
+###### Art. 137<sup>[^116]</sup>
 
 The articles governed by the Act must be declared on export and reported to the relevant Assay Office.
 
 #### c. Export of unstamped watch-cases
 
-###### Art. 138[^116]
+###### Art. 138[^117]
 
 <sup>1</sup> Watch-cases that are sent abroad temporarily in accordance with Article 82 paragraph 4 for assaying and hallmarking are cleared with a free-pass certificate.
 
@@ -1223,7 +1223,7 @@ The articles governed by the Act must be declared on export and reported to the 
 
 #### d. Clearance
 
-###### Art. 139[^117]
+###### Art. 139[^118]
 
 Article 131 applies to the export control of articles governed by the Act.
 
@@ -1233,9 +1233,9 @@ Article 131 applies to the export control of articles governed by the Act.
 
 ###### Art. 140
 
-<sup>1</sup> ...[^118]
+<sup>1</sup> ...[^119]
 
-<sup>2</sup> Articles imported from abroad that are not placed on the open market in Switzerland and have been held under customs supervision, but which are to be forwarded unassessed to another country with Swiss transport papers, may only be released for export if they meet the applicable requirements (Art. 126–128) for import into Switzerland (Art. 22 para. 2 of the Act).[^119]
+<sup>2</sup> Articles imported from abroad that are not placed on the open market in Switzerland and have been held under customs supervision, but which are to be forwarded unassessed to another country with Swiss transport papers, may only be released for export if they meet the applicable requirements (Art. 126–128) for import into Switzerland (Art. 22 para. 2 of the Act).[^120]
 
 <sup>3</sup> To determine their existence, the procedure provided for in Art. 129–132 applies correspondingly.
 
@@ -1243,33 +1243,33 @@ Article 131 applies to the export control of articles governed by the Act.
 
 ###### Art. 141
 
-<sup>1</sup> If articles imported from abroad are stored in a open customs warehouse or in a bonded warehouse, the fineness marks, responsibility marks and stamps required for export in accordance with Article 6–9 of the Act may be applied, or an official assaying and hallmarking be arranged, while in storage.[^120]
+<sup>1</sup> If articles imported from abroad are stored in a open customs warehouse or in a bonded warehouse, the fineness marks, responsibility marks and stamps required for export in accordance with Article 6–9 of the Act may be applied, or an official assaying and hallmarking be arranged, while in storage.[^121]
 
 <sup>2</sup> The provisions of Art. 129–132 apply correspondingly.
 
 # Section 7 ...
 
-###### Art. 142–144[^121]
+###### Art. 142–144[^122]
 
-###### Art. 144a and 144b[^122]
+###### Art. 144a and 144b[^123]
 
-###### Art. 145 and 146[^123]
+###### Art. 145 and 146[^124]
 
-###### Art. 147[^124]
+###### Art. 147[^125]
 
-###### Art. 148–152[^125]
+###### Art. 148–152[^126]
 
-###### Art. 153[^126]
+###### Art. 153[^127]
 
-###### Art. 154–161[^127]
+###### Art. 154–161[^128]
 
-###### Art. 162–163[^128]
+###### Art. 162–163[^129]
 
 # Section 8 Manufacture of Melt Products
 
 ## I. Definition of commercial activity
 
-###### Art. 164[^129]
+###### Art. 164[^130]
 
 <sup>1</sup> The manufacture of melt products for the purpose of reselling or on behalf of third parties in return for payment is deemed commercial.
 
@@ -1279,19 +1279,19 @@ Article 131 applies to the export control of articles governed by the Act.
 
 ### 1. Application
 
-###### Art. 165[^130]
+###### Art. 165[^131]
 
 A melter’s licence must be applied for in writing from the Central Office.
 
 ### 2. Personal requirement
 
-###### Art. 165a[^131]
+###### Art. 165a[^132]
 
 Good standing in accordance with Article 25 paragraphs 2 and 3 of the Act must be proven by means of an extract from the Swiss Register of Criminal Convictions.
 
 ### 3. Supporting documents
 
-###### Art. 165b[^132]
+###### Art. 165b[^133]
 
 <sup>1</sup>
 
@@ -1312,7 +1312,7 @@ Commercial enterprises and cooperatives as well as the Swiss branches of foreign
 
 ### 4. Decision on the application
 
-###### Art. 165c[^133]
+###### Art. 165c[^134]
 
 <sup>1</sup> The Central Office shall ensure that the conditions for issuing a melter's licence are met. It may call on Assay Offices to conduct investigations in this respect.
 
@@ -1320,13 +1320,13 @@ Commercial enterprises and cooperatives as well as the Swiss branches of foreign
 
 ### 5. Renewal of the licence
 
-###### Art. 166[^134]
+###### Art. 166[^135]
 
 For the renewal of the licence, the Central Office may request the same supporting documents as for granting the licence.
 
 ### 6. Withdrawal of the licence
 
-###### Art. 166a[^135]
+###### Art. 166a[^136]
 
 <sup>1</sup> If any one of the requirements for issuing a melter's licence, as set out in Article 25 of the Act, is no longer met, or if the holder has repeatedly breached his obligations under Articles 168–168*c*, the Central Office shall withdraw the melter's licence.
 
@@ -1338,17 +1338,17 @@ For the renewal of the licence, the Central Office may request the same supporti
 
 ### 7. Publication
 
-###### Art. 166b[^136]
+###### Art. 166b[^137]
 
 In the notice of the granting or withdrawal of a melter's licence in the Swiss Official Gazette of Commerce, specific mention must be made of the name of the licence holder and, in the case of commercial enterprises and cooperatives, details of the management bodies and business premises.
 
-###### Art. 167[^137]
+###### Art. 167[^138]
 
 ## III. Compliance with the licence
 
 ### 1. General obligations
 
-###### Art. 168[^138]
+###### Art. 168[^139]
 
 <sup>1</sup> In carrying out its business activities, the holder of a melter’s licence must strictly follow the provisions of the Act, the associated implementing provisions and the special directives of the Central Office and do all in its power to avoid anything that could encourage an offence by third parties.
 
@@ -1356,7 +1356,7 @@ In the notice of the granting or withdrawal of a melter's licence in the Swiss O
 
 ### 2. Acceptance of melt material
 
-###### Art. 168a[^139]
+###### Art. 168a[^140]
 
 <sup>1</sup> The holder of a melter’s licence is permitted to accept melt material only from persons who can prove their lawful acquisition.
 
@@ -1364,13 +1364,13 @@ In the notice of the granting or withdrawal of a melter's licence in the Swiss O
 
 <sup>3</sup> If there is any doubt concerning the origin of the goods or if the offer originates from unknown parties, it is the licence holder’s duty to clarify in detail the origin of the melt material.
 
-<sup>4</sup> In relation to the requirement of the holder of a melter’s licence to report any offences against cantonal criminal laws that come to his attention, the provisions of the cantonal laws apply. Any offences against federal provisions that come to its attention must be reported to the Central Office or to the relevant Assay Office or the nearest customs office. In addition, the provisions of the Anti-Money Laundering Act of 10 October 1997[^140] apply.
+<sup>4</sup> In relation to the requirement of the holder of a melter’s licence to report any offences against cantonal criminal laws that come to his attention, the provisions of the cantonal laws apply. Any offences against federal provisions that come to its attention must be reported to the Central Office or to the relevant Assay Office or the nearest customs office. In addition, the provisions of the Anti-Money Laundering Act of 10 October 1997[^141] apply.
 
 <sup>5</sup> If there is any suspicion that the articles on offer have been unlawfully acquired, the relevant police authorities must be informed immediately and their instructions obtained.
 
 ### 3. Organisational measures
 
-###### Art. 168b[^141]
+###### Art. 168b[^142]
 
 <sup>1</sup> The licence holder shall take the necessary organisational measures in its firm to prevent the melting of melt material of unlawful origin. It shall oversee the performance of controls and ensure the existence of appropriate internal supervision and appropriate staff training.
 
@@ -1380,7 +1380,7 @@ In the notice of the granting or withdrawal of a melter's licence in the Swiss O
 
 ## IV. Bookkeeping
 
-###### Art. 168c[^142]
+###### Art. 168c[^143]
 
 <sup>1</sup> The holder of a melter’s licence must keep records of his purchases of melt material and melt products.
 
@@ -1398,11 +1398,11 @@ The bookkeeping must include at least the following details:
 
 <sup>3</sup> The provisions set out in Article 33 also apply in the case of trade assayers who hold a melter’s licence.
 
-<sup>4</sup> The above provisions do not affect the obligation to keep commercial accounts as stipulated in the Code of Obligations[^143].
+<sup>4</sup> The above provisions do not affect the obligation to keep commercial accounts as stipulated in the Code of Obligations[^144].
 
 ## V. Supervision
 
-###### Art. 168d[^144]
+###### Art. 168d[^145]
 
 <sup>1</sup> The Central Office shall maintain a register of the holders of melter’s licences and periodically publish the content of this.
 
@@ -1410,9 +1410,9 @@ The bookkeeping must include at least the following details:
 
 <sup>3</sup> The supervisory bodies must be permitted to inspect the business documents, commercial accounts and goods storage.
 
-## VI. Melter’s mark[^145]
+## VI. Melter’s mark[^146]
 
-###### Art. 169[^146]
+###### Art. 169[^147]
 
 <sup>1</sup> The melter’s mark comprises the holder’s name, in full or abbreviated form, framed and accompanied by the word «Melter». If the melter also holds an assayer licence, he can apply for a combined assayer/melter’s mark.
 
@@ -1420,21 +1420,21 @@ The bookkeeping must include at least the following details:
 
 <sup>3</sup> The application to register a melter’s mark must be submitted at the same time as the application for the melter’s licence. The applicant may apply to register two or more melter’s marks.
 
-###### Art. 170[^147]
+###### Art. 170[^148]
 
 ## VII. Individual melter’s licence
 
-### 1. Licence[^148]
+### 1. Licence[^149]
 
-###### Art. 171[^149]
+###### Art. 171[^150]
 
 <sup>1</sup> Manufacturers who themselves melt down their manufacturing waste for sale must hold an individual melter’s licence. They may not perform melting for third parties.
 
 <sup>2</sup> Melt products destined for assaying or for sale which originate from holders of an individual melter’s licence must be stamped with the individual melter’s mark.
 
-### 2. Individual melter’s mark[^150]
+### 2. Individual melter’s mark[^151]
 
-###### Art. 172[^151]
+###### Art. 172[^152]
 
 <sup>1</sup> The individual melter’s mark may not contain the word «Melter».
 
@@ -1444,13 +1444,13 @@ The bookkeeping must include at least the following details:
 
 <sup>4</sup> The individual melter’s mark is valid for a period of 20 years; for holders of a responsibility mark, its validity is limited for the same period as the corresponding responsibility mark.
 
-## VIII. Determination of the fineness of melt products[^152]
+## VIII. Determination of the fineness of melt products[^153]
 
 ### 1. Requirement
 
 ###### Art. 173
 
-<sup>1</sup> Melt products destined for resale must be tested for their fineness and, as proof thereof, bear the stamp of an Assay Office (Number 4 of the Annex) or a sworn trade assayer.[^153]
+<sup>1</sup> Melt products destined for resale must be tested for their fineness and, as proof thereof, bear the stamp of an Assay Office (Number 4 of the Annex) or a sworn trade assayer.[^154]
 
 <sup>2</sup> The holder of the melter’s licence may only apply the fineness mark himself if he also holds an assayer licence as trade assayer.
 
@@ -1458,9 +1458,9 @@ The bookkeeping must include at least the following details:
 
 ###### Art. 174
 
-<sup>1</sup> The purpose of such testing is to determine the actual fineness of the melt product (Art. 32 para. 2 of the Act).[^154]
+<sup>1</sup> The purpose of such testing is to determine the actual fineness of the melt product (Art. 32 para. 2 of the Act).[^155]
 
-<sup>2</sup> For the manner in which the test is conducted, Articles 91, 93 and 95 apply correspondingly.[^155]
+<sup>2</sup> For the manner in which the test is conducted, Articles 91, 93 and 95 apply correspondingly.[^156]
 
 <sup>3</sup> The fineness determined must be stated in parts per thousand and fractions thereof.
 
@@ -1470,7 +1470,7 @@ The bookkeeping must include at least the following details:
 
 #### a. Test of origin
 
-###### Art. 175[^156]
+###### Art. 175[^157]
 
 <sup>1</sup> When melt products are submitted to an Assay Office or a trade assayer for testing, the articles must be immediately recorded in the business control or accounting system. The person submitting the article is given a receipt.
 
@@ -1486,11 +1486,11 @@ The bookkeeping must include at least the following details:
 
 <sup>2</sup> The assaying and stamping shall be carried out in accordance with Article 174.
 
-<sup>3</sup> ...[^157]
+<sup>3</sup> ...[^158]
 
 #### c. Second opinion
 
-###### Art. 177<sup>[^158]</sup>
+###### Art. 177<sup>[^159]</sup>
 
 <sup>1</sup> If the owner of the melt product does not agree with the stamped fineness mark, he may request a second opinion from the Central Office.
 
@@ -1504,7 +1504,7 @@ The bookkeeping must include at least the following details:
 
 ### 4. Recognition of foreign determinations of the fineness
 
-###### Art. 178[^159]
+###### Art. 178[^160]
 
 <sup>1</sup> Determinations of the fineness made abroad on melt products are only recognised in Switzerland if they have been made by recognised assayer/melters or if the melt products constitute banking precious metals.
 
@@ -1526,25 +1526,25 @@ Banking precious metals are:
 
 ## I. Filing a criminal complaint in the case of an offence
 
-### 1. By holders of melter’s licences and trade assayers[^160]
+### 1. By holders of melter’s licences and trade assayers[^161]
 
 ###### Art. 179
 
-<sup>1</sup> Holders of melter’s licences and sworn trade assayers are obliged to report to the nearest Assay Office any offence against the provisions of the Act that comes to their attention.[^161]
+<sup>1</sup> Holders of melter’s licences and sworn trade assayers are obliged to report to the nearest Assay Office any offence against the provisions of the Act that comes to their attention.[^162]
 
 <sup>2</sup> Their report must contain as much detail as possible and refer to any evidence that may exist. They are given printed forms for the reporting of offences.
 
 <sup>3</sup> Any offences against other criminal laws must be reported to the competent cantonal police and judicial authorities.
 
-### 2. By Assay Offices and customs offices[^162]
+### 2. By Assay Offices and customs offices[^163]
 
 ###### Art. 180
 
 <sup>1</sup> The Assay Offices are obliged to report to the Central Office any offence against the provisions of the Act that comes to their attention. Article 179 applies correspondingly.
 
-<sup>2</sup> Complaints filed by holders of a melter’s licence and by sworn trade assayers are verified by the Assay Office, supplemented as far as possible, and forwarded to the Central Office.[^163]
+<sup>2</sup> Complaints filed by holders of a melter’s licence and by sworn trade assayers are verified by the Assay Office, supplemented as far as possible, and forwarded to the Central Office.[^164]
 
-<sup>3</sup> The obligation to report offences within the meaning of paragraph 1 also applies to customs offices.[^164]
+<sup>3</sup> The obligation to report offences within the meaning of paragraph 1 also applies to customs offices.[^165]
 
 ## II. Determining and investigating offences
 
@@ -1554,7 +1554,7 @@ Banking precious metals are:
 
 <sup>2</sup> The Central Office shall proceed similarly if it is made aware of offences against other criminal laws.
 
-###### Art. 182[^165]
+###### Art. 182[^166]
 
 # Section 10 Appeals
 
@@ -1562,29 +1562,29 @@ Banking precious metals are:
 
 ###### Art. 183
 
-<sup>1</sup> ...[^166]
+<sup>1</sup> ...[^167]
 
-<sup>2</sup> An appeal is not permissible against the decisions of Assay Offices and trade assayers that also hold melter’s licences in relation to melting carried out for third parties or the actions of holders of a melter’s licence. Disputes in such cases shall be settled by the competent civil courts by way of civil proceedings.[^167]
+<sup>2</sup> An appeal is not permissible against the decisions of Assay Offices and trade assayers that also hold melter’s licences in relation to melting carried out for third parties or the actions of holders of a melter’s licence. Disputes in such cases shall be settled by the competent civil courts by way of civil proceedings.[^168]
 
 ## II. ...
 
-###### Art. 184–185[^168]
+###### Art. 184–185[^169]
 
-# Section 11 Fees[^169]
+# Section 11 Fees[^170]
 
 ## I. Fees
 
-###### Art. 186[^170]
+###### Art. 186[^171]
 
 <sup>1</sup> The Central Office and the Assay Offices shall charge fees for their services and orders.
 
 <sup>2</sup> The trade assayers charge fees for conducting fineness tests.
 
-<sup>3</sup> The fees are based on the Ordinance of 17 August 2005[^171] on Fees for Precious Metal Controls.[^172]
+<sup>3</sup> The fees are based on the Ordinance of 17 August 2005[^172] on Fees for Precious Metal Controls.[^173]
 
 <sup>4</sup> The cantonal Assay Offices and trade assayers shall keep the fees they charge.
 
-###### Art. 187–189[^173]
+###### Art. 187–189[^174]
 
 ## II. Commencement and repeal of previous provisions
 
@@ -1594,37 +1594,37 @@ Banking precious metals are:
 
 <sup>2</sup> At this point, all enactments in contradiction hereto shall be repealed, specifically the following decrees and regulations:
 
-Implementing Ordinance of 15 November 1892[^174] on the Control and Guarantee of the Fineness of Gold and Silver Articles;
+Implementing Ordinance of 15 November 1892[^175] on the Control and Guarantee of the Fineness of Gold and Silver Articles;
 
-Federal Council Decree of 25 November 1892[^175] on the Organisation and Powers of the Federal Office for Gold and Silver Articles;
+Federal Council Decree of 25 November 1892[^176] on the Organisation and Powers of the Federal Office for Gold and Silver Articles;
 
-Federal Council Decree of 8 June 1896[^176] on the Stamping of Watch-Cases destined for Russia;
+Federal Council Decree of 8 June 1896[^177] on the Stamping of Watch-Cases destined for Russia;
 
-Federal Council Decree of 23 October 1906[^177] on the Control of Gold Watch-Cases with a Fineness of 14 carats destined for Austria-Hungary;
+Federal Council Decree of 23 October 1906[^178] on the Control of Gold Watch-Cases with a Fineness of 14 carats destined for Austria-Hungary;
 
-Federal Council Decree of 10 February 1914[^178] on the Control of Platinum Articles;
+Federal Council Decree of 10 February 1914[^179] on the Control of Platinum Articles;
 
-Federal Council Decree of 8 September 1916[^179] on the Implementation of Article 1 of the Federal Act on the Control and Guarantee of the Fineness of Gold and Silver Articles;
+Federal Council Decree of 8 September 1916[^180] on the Implementation of Article 1 of the Federal Act on the Control and Guarantee of the Fineness of Gold and Silver Articles;
 
-Federal Council Decree of 2 February 1917[^180] on the Mandatory Control of Platinum Articles;
+Federal Council Decree of 2 February 1917[^181] on the Mandatory Control of Platinum Articles;
 
-Federal Council Decree of 16 June 1917[^181] on the Control of Gold, Silver and Platinum Articles presented for Import;
+Federal Council Decree of 16 June 1917[^182] on the Control of Gold, Silver and Platinum Articles presented for Import;
 
-Federal Council Decree of 2 July 1918[^182] on Fees for Assaying and Controlling Gold, Silver and Platinum Articles;
+Federal Council Decree of 2 July 1918[^183] on Fees for Assaying and Controlling Gold, Silver and Platinum Articles;
 
-Federal Council Decree of 31 March 1924[^183] on the Optional Hallmarking of Gold Watch-Cases below the Legal Standard of Fineness;
+Federal Council Decree of 31 March 1924[^184] on the Optional Hallmarking of Gold Watch-Cases below the Legal Standard of Fineness;
 
-Federal Council Decree of 15 February 1929[^184] on Fees for Stamping Gold, Silver and Platinum Articles manufactured abroad presented for Import;
+Federal Council Decree of 15 February 1929[^185] on Fees for Stamping Gold, Silver and Platinum Articles manufactured abroad presented for Import;
 
-Federal Council Decree of 2 July 1929[^185] on Gold-Plated or Doubl*é* Articles;
+Federal Council Decree of 2 July 1929[^186] on Gold-Plated or Doubl*é* Articles;
 
-Federal Council Decree of 29 November 1932[^186] on Gold-Plated or Doublé Watch-Cases;
+Federal Council Decree of 29 November 1932[^187] on Gold-Plated or Doublé Watch-Cases;
 
-Implementing Ordinance of 29 October 1886[^187] to the Federal Act of 17 June 1886 on the Trade in Gold and Silver Waste and Scrap;
+Implementing Ordinance of 29 October 1886[^188] to the Federal Act of 17 June 1886 on the Trade in Gold and Silver Waste and Scrap;
 
-Federal Council Decree of 13 March 1916[^188] on the Trade in Gold, Silver and Platinum Waste and Scrap.
+Federal Council Decree of 13 March 1916[^189] on the Trade in Gold, Silver and Platinum Waste and Scrap.
 
-# Final Provision of 19 June 1995<sup>[^189]</sup>
+# Final Provision of 19 June 1995<sup>[^190]</sup>
 
 Precious metal articles that satisfy the new conditions but are still stamped with the old official hallmark may continue to be placed on the market.
 
@@ -1813,92 +1813,93 @@ Cantonal Assay Offices:
 [^98]: SR 0.941.31
 [^99]: SR 0.941.316.3
 [^100]: SR 0.941.333.2
-[^101]: SR 0.941.334.91
-[^102]: SR 0.941.345.4
-[^103]: Inserted by No I of the O of 2 Nov. 2011, in force since 2 Aug. 2013 (AS 2013 2345).
-[^104]: SR 0.941.366.5
-[^105]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^106]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^107]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^108]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^101]: Amended by No I of the O of 18 April 2018, in force since 1 Sept. 2021 (AS 2021 472).
+[^102]: SR 0.941.334.91
+[^103]: SR 0.941.345.4
+[^104]: Inserted by No I of the O of 2 Nov. 2011, in force since 2 Aug. 2013 (AS 2013 2345).
+[^105]: SR 0.941.366.5
+[^106]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^107]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^108]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
 [^109]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
 [^110]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^111]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^112]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^111]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^112]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
 [^113]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^114]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^115]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^114]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^115]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
 [^116]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
 [^117]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^118]: Repealed by No I of the O of 17 Feb. 1993, with effect from 1 Apr. 1995 (AS 1993 984).
-[^119]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^118]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^119]: Repealed by No I of the O of 17 Feb. 1993, with effect from 1 Apr. 1995 (AS 1993 984).
 [^120]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^121]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
-[^122]: Inserted by No I of the O of 19 June 1995 (AS 1995 3113). Repealed by No I of the O of 26 May, with effect from 1 July 2010 (AS 2010 2219).
-[^123]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
-[^124]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^125]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
-[^126]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^127]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
-[^128]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^129]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^130]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^131]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^121]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^122]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^123]: Inserted by No I of the O of 19 June 1995 (AS 1995 3113). Repealed by No I of the O of 26 May, with effect from 1 July 2010 (AS 2010 2219).
+[^124]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^125]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^126]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^127]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^128]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^129]: Repealed No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^130]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^131]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
 [^132]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
 [^133]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^134]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^135]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^134]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^135]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
 [^136]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^137]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
-[^138]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^139]: Inserted by No I of the O of 19 June 1995 (AS 1995 3113). Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^140]: SR 955.0
-[^141]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^137]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^138]: Repealed by No I of the O of 26 May 2010, with effect from 1 July 2010 (AS 2010 2219).
+[^139]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^140]: Inserted by No I of the O of 19 June 1995 (AS 1995 3113). Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^141]: SR 955.0
 [^142]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^143]: SR 220
-[^144]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^145]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^146]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^147]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^148]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^149]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^150]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^151]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^152]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^153]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^154]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^155]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^143]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^144]: SR 220
+[^145]: Inserted by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^146]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^147]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^148]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^149]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^150]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^151]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^152]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^153]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^154]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^155]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
 [^156]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^157]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^158]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^159]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^157]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^158]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^159]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
 [^160]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
 [^161]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^162]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 Mai 2007 (AS 2007 1469).
-[^163]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^164]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^165]: Repealed by the O of 25 Nov. 1974, with effect from 1 Jan. 1975 (AS 1974 1984).
-[^166]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^167]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
-[^168]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^169]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^162]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^163]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 Mai 2007 (AS 2007 1469).
+[^164]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^165]: Amended by Annex 4 No 62 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^166]: Repealed by the O of 25 Nov. 1974, with effect from 1 Jan. 1975 (AS 1974 1984).
+[^167]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^168]: Amended by No I of the O of 26 May 2010, in force since 1 July 2010 (AS 2010 2219).
+[^169]: Repealed by No I of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
 [^170]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
-[^171]: [AS 2005 4317, 2010 2219 II. AS 2019 3771 art. 16]. Now the O of 6 Nov. 2010 (SR 941.319).
-[^172]: Amended by Art. 21 of the O of 17 Aug. 2005 on Fees for Precious Metal Controls (AS 2005 4317).
-[^173]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
-[^174]: [AS 13 146, 15 462, 24 11 184]
-[^175]: [AS 13 174]
-[^176]: [AS 15 462]
-[^177]: [AS 22 639]
-[^178]: [AS 30 56]
-[^179]: [AS 32 333]
-[^180]: [AS 33 35]
-[^181]: [AS 33 378]
-[^182]: [AS 34 713]
-[^183]: [AS 40 101]
-[^184]: [AS 45 38]
-[^185]: [AS 45 321]
-[^186]: [AS 48 712]
-[^187]: [AS 9 291, 37 19]
-[^188]: [AS 32 85]
-[^189]: AS 1995 3113
+[^171]: Amended by No I of the O of 19 June 1995, in force since 1 Aug. 1995 (AS 1995 3113).
+[^172]: [AS 2005 4317, 2010 2219 II. AS 2019 3771 art. 16]. Now the O of 6 Nov. 2010 (SR 941.319).
+[^173]: Amended by Art. 21 of the O of 17 Aug. 2005 on Fees for Precious Metal Controls (AS 2005 4317).
+[^174]: Repealed by No 1 of the O of 19 June 1995, with effect from 1 Aug. 1995 (AS 1995 3113).
+[^175]: [AS 13 146, 15 462, 24 11 184]
+[^176]: [AS 13 174]
+[^177]: [AS 15 462]
+[^178]: [AS 22 639]
+[^179]: [AS 30 56]
+[^180]: [AS 32 333]
+[^181]: [AS 33 35]
+[^182]: [AS 33 378]
+[^183]: [AS 34 713]
+[^184]: [AS 40 101]
+[^185]: [AS 45 38]
+[^186]: [AS 45 321]
+[^187]: [AS 48 712]
+[^188]: [AS 9 291, 37 19]
+[^189]: [AS 32 85]
+[^190]: AS 1995 3113
