@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210601-it-xml-1.xml"
+version: "2021-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210901-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 1° giugno 2021) (Stato 1° giugno 2021)
+del 29 aprile 2015 (Stato 1° settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -669,24 +669,25 @@ Possono essere considerati con priorità in particolare:
 
 <sup>1</sup>
 
-La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate dai farmacisti su persone appartenenti a una delle categorie seguenti:[^12]
+La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate dai farmacisti sulle seguenti persone:[^12]
 
 - a. persone assicurate secondo l’articolo 3 della legge federale del 18 marzo 1994[^13] sull’assicurazione malattie (LAMal);
 - b. persone assicurate contro le malattie secondo la legge federale del 19 giugno 1992[^14] sull’assicurazione militare (LAM);
-- c.
-  persone che non appartengono a nessuna delle categorie di cui alle lettere a e b, ma:
-  - 1. hanno domicilio o dimora abituale in Svizzera, oppure
-  - 2. esercitano un’attività lucrativa in Svizzera come frontalieri e a causa della loro attività sono soggette a un rischio di esposizione a microrganismi.[^15]
+- c.[^15]
+  persone non assicurate secondo l’articolo 3 LAMal né assicurate contro le malattie secondo la LAM, che però appartengono a una delle seguenti categorie:
+  - 1. persone che hanno domicilio o dimora abituale in Svizzera,
+  - 2. persone che esercitano un’attività lucrativa in Svizzera come frontalieri,
+  - 3. Svizzeri all’estero e loro familiari stretti senza cittadinanza svizzera che vivono nella stessa economia domestica.[^16]
 
 <sup>2</sup>
 
 I farmacisti devono:
 
-- a. aver conseguito un certificato nel quadro del programma di formazione complementare FPH Vaccinazione e prelievo di sangue del 1° dicembre 2011[^16];
+- a. aver conseguito un certificato nel quadro del programma di formazione complementare FPH Vaccinazione e prelievo di sangue del 1° dicembre 2011[^17];
 - b. essere stati incaricati dal Cantone di effettuare vaccinazioni anti-COVID-19; e
 - c. adempiere le prescrizioni del Cantone sull’impiego del software prescritto per la fissazione degli appuntamenti, la registrazione dei dati, la documentazione e la stesura dei rapporti per il monitoraggio della vaccinazione.
 
-<sup>3</sup> La Confederazione assume un importo forfettario di 24.50 franchi per ogni vaccinazione effettuata secondo il capoverso 1.[^17]
+<sup>3</sup> La Confederazione assume un importo forfettario di 24.50 franchi per ogni vaccinazione effettuata secondo il capoverso 1.[^18]
 
 <sup>4</sup>
 
@@ -696,9 +697,9 @@ Con l’importo di cui al capoverso 3 sono indennizzate tutte le prestazioni for
 - b. la verifica dello stato vaccinale e l’anamnesi vaccinale;
 - c. la verifica delle controindicazioni;
 - d. la documentazione;
-- e.[^18] il rilascio dell’attestato di vaccinazione e del certificato di vaccinazione COVID-19.
+- e.[^19] il rilascio dell’attestato di vaccinazione e del certificato di vaccinazione COVID-19.
 
-<sup>4bis</sup> Per le vaccinazioni di cui al capoverso 1 effettuate sino al 30 giugno 2021, la Confederazione assume un importo forfettario di 8.30 franchi per ogni certificato di vaccinazione COVID-19 secondo l’ordinanza sui certificati COVID-19 del 4 giugno 2021[^19] rilasciato a posteriori da un farmacista. Con questo importo sono indennizzate tutte le prestazioni fornite in relazione al rilascio del certificato.[^20]
+<sup>4bis</sup> ...[^20]
 
 <sup>5</sup> I farmacisti non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
 
@@ -722,7 +723,7 @@ Alla fine dei mesi di febbraio, aprile, giugno, settembre e dicembre, i farmacis
 
 <sup>6</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative in base all’onere effettivo. L’aliquota oraria è di 95 franchi e comprende le spese salariali, le prestazioni sociali e le spese infrastrutturali. Le spese per eventuali revisioni e adeguamenti del sistema e gli interessi negativi non compresi nelle spese amministrative vengono rimborsati in base ai costi effettivi.
 
-<sup>7</sup> Alla procedura per l’assunzione dei costi secondo l’articolo 64*a* capoverso 4<sup>bis</sup> si applicano per analogia i capoversi 1–6.[^24]
+<sup>7</sup> ...[^24]
 
 ###### Art. 64c[^25] Assunzione dei costi delle vaccinazioni anti-COVID-19 effettuate su persone senza assicurazione malattie secondo la LAMal o la LAM
 
@@ -731,14 +732,15 @@ Alla fine dei mesi di febbraio, aprile, giugno, settembre e dicembre, i farmacis
 La Confederazione assume i costi delle vaccinazioni anti-COVID-19 effettuate sulle seguenti persone:
 
 - a. persone che hanno domicilio o dimora abituale in Svizzera;
-- b. persone che esercitano un’attività lucrativa in Svizzera come frontalieri e a causa della loro attività sono soggette a un rischio di esposizione a microrganismi.
+- b. persone che esercitano un’attività lucrativa in Svizzera come frontalieri;
+- c. Svizzeri all’estero e loro familiari stretti senza cittadinanza svizzera che vivono nella stessa economia domestica.[^26]
 
 <sup>2</sup>
 
 Assume i costi soltanto se le persone di cui al capoverso 1:
 
-- a. non sono assicurate contro le malattie né secondo l’articolo 3 LAMal[^26] né secondo la LAM[^27];
-- b.[^28] ...
+- a. non sono assicurate contro le malattie né secondo l’articolo 3 LAMal[^27] né secondo la LAM[^28];
+- b.[^29] ...
 
 <sup>3</sup>
 
@@ -752,7 +754,7 @@ Assume i costi soltanto se i fornitori di prestazioni:
 Assume i seguenti importi forfettari per ogni vaccinazione effettuata secondo il capoverso 1:
 
 - a. 14.50 franchi per le vaccinazioni effettuate in centri di vaccinazione, in ospedali o da équipe mobili;
-- b. 24.50 franchi per le vaccinazioni effettuate in studi medici.[^29]
+- b. 24.50 franchi per le vaccinazioni effettuate in studi medici.[^30]
 
 <sup>5</sup>
 
@@ -764,7 +766,7 @@ Con l’importo di cui al capoverso 4 sono indennizzate tutte le prestazioni for
 - d. la documentazione;
 - e. il rilascio dell’attestato di vaccinazione.
 
-<sup>5bis</sup> Per le vaccinazioni di cui al capoverso 1 effettuate sino al 30 giugno 2021, la Confederazione assume un importo forfettario di 8.30 franchi per ogni certificato di vaccinazione COVID-19 secondo l’ordinanza sui certificati COVID-19 del 4 giugno 2021[^30] rilasciato a posteriori da uno studio medico. Con questo importo sono indennizzate tutte le prestazioni fornite in relazione al rilascio del certificato.[^31]
+<sup>5bis</sup> ...[^31]
 
 <sup>6</sup> I fornitori di prestazioni non possono addebitare alle persone vaccinate ulteriori costi nell’ambito della vaccinazione.
 
@@ -1228,25 +1230,25 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 [^9]: RS 0.818.103
 [^10]: RS 0.818.103
 [^11]: Introdotto dal n. I dell’O del 27 gen. 2021, in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 53).
-[^12]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 (RU 2021 377).
+[^12]: Nuovo testo giusta l’all. n. 2 dell’O del 17 set. 2021, in vigore dal 1° set. 2021 al 31 dicembre 2021 (RU 2021 563).
 [^13]: RS 832.10
 [^14]: RS 833.1
-[^15]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 4 feb. 2021 al 31 dic. 2021 (RU 2021 66).
-[^16]: Consultabile su www.fphch.org/impfen-und-blutentnahme
-[^17]: Nuovo testo giusta il n. I dell’O del 19 mar. 2021, in vigore dal 1° mar. 2021 (RU 2021 156).
-[^18]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 (RU 2021 377).
-[^19]: RS 818.102.2
+[^15]: Nuovo testo giusta l’all. n. 2 dell’O del 17 set. 2021, in vigore dal 1° set. 2021 al 31 dicembre 2021 (RU 2021 563).
+[^16]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 4 feb. 2021 al 31 dic. 2021 (RU 2021 66).
+[^17]: Consultabile su www.fphch.org/impfen-und-blutentnahme
+[^18]: Nuovo testo giusta il n. I dell’O del 19 mar. 2021, in vigore dal 1° mar. 2021 (RU 2021 156).
+[^19]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 (RU 2021 377).
 [^20]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 al 31 ago. 2021 (RU 2021 377).
 [^21]: Introdotto dal n. I dell’O del 27 gen. 2021, in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 53).
 [^22]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 (RU 2021 377).
 [^23]: RS 832.10
 [^24]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 al 31 ago. 2021 (RU 2021 377).
 [^25]: Introdotto dal n. I dell’O del 3 feb. 2021, in vigore dal 4 gen. 2021 al 31 dic. 2021, cpv. 7 in vigore il 4 feb. 2021 al 31 dic. 2021 (RU 2021 66).
-[^26]: RS 832.10
-[^27]: RS 833.1
-[^28]: Abrogata dal n. I dell’O del 23 giu. 2021, con effetto dal 1° giu. 2021 (RU 2021 377).
-[^29]: Nuovo testo giusta il n. I dell’O del 19 mar. 2021, in vigore dal 1° mar. 2021 (RU 2021 156).
-[^30]: RS 818.102.2
+[^26]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° set. 2021 al 31 dic. 2021 (RU 2021 506).
+[^27]: RS 832.10
+[^28]: RS 833.1
+[^29]: Abrogata dal n. I dell’O del 23 giu. 2021, con effetto dal 1° giu. 2021 (RU 2021 377).
+[^30]: Nuovo testo giusta il n. I dell’O del 19 mar. 2021, in vigore dal 1° mar. 2021 (RU 2021 156).
 [^31]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 al 31 ago. 2021 (RU 2021 377).
 [^32]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 (RU 2021 377).
 [^33]: RS 0.818.61
