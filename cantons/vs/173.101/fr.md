@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/99588/fr"
+version: "2021-09-01"
+source: "https://www.lexfind.ch/tolv/211041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "pdf"
 ---
@@ -13,14 +13,14 @@ format: "pdf"
 
 Règlement
 du ministère public du canton du Valais
-du 03.01.2011 (état 01.06.2017)
+du 03.01.2011 (état 01.09.2021)
 
 Le bureau du ministère public du canton du Valais
 vu l'article 2 de la loi sur l'organisation des conseils et les rapports entre les
 pouvoirs du 28 mars 1996 (LOCRP);
 vu la loi sur l'organisation de la justice du 11 février 2009 (LOJ);
-vu la législation cantonale relative à l'application du Code pénal suisse et
-du Code de procédure pénale suisse,
+vu la législation cantonale relative à l'application du Code pénal suisse et du
+Code de procédure pénale suisse,
 arrête:
 
 1 Dispositions générales
@@ -49,7 +49,8 @@ Art. 2
 
 Terminologie
 
-Dans ce règlement, toute désignation de personne, de statut ou de fonction vise sans distinction l'homme et la femme.
+Dans ce règlement, toute désignation de personne, de statut ou de fonction
+vise sans distinction l'homme et la femme.
 1
 
 * Tableaux des modifications à la fin du document
@@ -62,11 +63,11 @@ procureur général adjoint, le premier procureur, le procureur, le substitut et
 le procureur extraordinaire.
 2
 
-Sauf disposition contraire, les termes office ou ministère public visent l'of fice central et les offices régionaux du ministère public.
+Sauf disposition contraire, les termes office ou ministère public visent l'office central et les offices régionaux du ministère public.
 3
 
-Sauf disposition contraire, le terme direction de l'office vise le procureur
-général et le procureur général adjoint pour l'ensemble des offices du canton, ainsi que le premier procureur pour l'office régional concerné.
+Sauf disposition contraire, le terme direction de l'office vise le procureur général et le procureur général adjoint pour l'ensemble des offices du canton,
+ainsi que le premier procureur pour l'office régional concerné.
 4
 
 Art. 2a *
@@ -77,10 +78,10 @@ Le bureau du Ministère public procède à toutes les nominations qui ne relève
 1
 
 Il met, en principe, au concours les postes vacants dans le Bulletin officiel.
-Il peut, en outre, procéder à la mise au concours par d'autres moyens notamment par une publication dans les principaux quotidiens. Si le résultat
-de la mise au concours est insuffisant, il peut être renoncé à repourvoir le
-poste ou celui-ci peut être repourvu par voie d'appel d'offres ou par une
-nouvelle mise au concours.
+Il peut, en outre, procéder à la mise au concours par d'autres moyens notamment par une publication dans les principaux quotidiens. Si le résultat de
+la mise au concours est insuffisant, il peut être renoncé à repourvoir le poste
+ou celui-ci peut être repourvu par voie d'appel d'offres ou par une nouvelle
+mise au concours.
 2
 
 Lors d'une modification du taux d'activité ou pour un engagement limité
@@ -96,8 +97,7 @@ Art. 2b *
 Renominations
 
 Dans la mesure où il n'y a pas de motifs de refus de nouvelle nomination,
-les procureurs, procureurs extraordinaires et substituts nommés sont reconduits dans leur fonction pour une durée de quatre ans avec effet au 1 er
-janvier suivant la réélection du bureau du Ministère public.
+les procureurs, procureurs extraordinaires et substituts nommés sont reconduits dans leur fonction pour une durée de quatre ans avec effet au 1er janvier suivant la réélection du bureau du Ministère public.
 1
 
 En cas de refus de renomination, une décision écrite et motivée doit être
@@ -115,8 +115,8 @@ après chaque renomination.
 2
 
 173.101
-La direction de l'office instruit le personnel administratif et les stagiaires
-sur le secret de fonction lors de leur entrée en fonction.
+La direction de l'office instruit le personnel administratif et les stagiaires sur
+le secret de fonction lors de leur entrée en fonction.
 2
 
 Art. 2d *
@@ -124,8 +124,8 @@ Art. 2d *
 Démission des magistrats
 
 Les procureurs et substituts peuvent présenter leur démission en tout
-temps auprès de l'autorité de nomination. Ils observent un préavis de six
-mois pour la fin d'un mois.
+temps auprès de l’autorité de nomination. Ils observent un préavis de 6 mois
+pour la fin d’un mois. *
 1
 
 2
@@ -156,8 +156,9 @@ Art. 4
 
 Répartition du travail entre les procureurs
 
-La direction de l'office décide de l'attribution des causes conformément
-aux directives générales ou particulières du procureur général et aux instructions des premiers procureurs pour leur office respectif.
+La direction de l'office décide de l'attribution des causes conformément aux
+directives générales ou particulières du procureur général et aux instructions
+des premiers procureurs pour leur office respectif.
 1
 
 En principe, les procureurs traitent les causes qui relèvent de l'ensemble
@@ -172,8 +173,7 @@ Le procureur général peut désigner des procureurs du ministère public
 spécialisés.
 1
 
-La direction de l'office peut attribuer des domaines spécifiques du droit
-pénal en priorité à des procureurs spécialisés.
+La direction de l'office peut attribuer des domaines spécifiques du droit pénal en priorité à des procureurs spécialisés.
 2
 
 3
@@ -183,15 +183,15 @@ Le procureur général peut nommer un coordinateur cantonal pour des domaines sp
 3
 
 Le bureau du ministère public désigne les procureurs qui assument les
-tâches du ministère public des mineurs (art. 21 de la procédure pénale applicable aux mineurs; art. 26 al. 2 let. c LOJ).
+tâches du ministère public des mineurs (art. 21 de la loi fédérale sur la procédure pénale applicable aux mineurs et 26b al. 2 LOJ). *
 4
 
 Art. 6
 
 Remplacements
 
-Les procureurs peuvent se remplacer de cas en cas pour certains actes
-de procédure.
+Les procureurs peuvent se remplacer de cas en cas pour certains actes de
+procédure.
 1
 
 La direction de l'office est autorisée à confier à un remplaçant un dossier,
@@ -212,22 +212,21 @@ La représentation du ministère public vis-à-vis de l'extérieur en particulie
 envers le Grand Conseil, le Conseil d'Etat et le Tribunal cantonal est assurée par le procureur général.
 1
 
-S'il y a lieu de traiter des questions de portée générale, le procureur géné ral peut recueillir l'opinion des procureurs.
+S'il y a lieu de traiter des questions de portée générale, le procureur général peut recueillir l'opinion des procureurs.
 2
 
 Art. 8
 
 Organisation interne et exercice de la fonction de procureur
 
-Le procureur général arrête les directives concernant l'organisation interne des offices et l'exercice de la fonction de procureur, en particulier la
-définition des compétences, l'ouverture et à la clôture d'une procédure,
-l'instruction pénale en général et dans des cas particuliers, les informations
-et obligations d'aviser, l'entraide judiciaire, les auditions, les mesures de
-contrainte et le recours à des experts.
+Le procureur général arrête les directives concernant l'organisation interne
+des offices et l'exercice de la fonction de procureur, en particulier la définition des compétences, l'ouverture et à la clôture d'une procédure, l'instruction pénale en général et dans des cas particuliers, les informations et obligations d'aviser, l'entraide judiciaire, les auditions, les mesures de contrainte
+et le recours à des experts.
 1
 
 Suivant les besoins, la direction des offices du ministère public réunit les
-procureurs pour discuter notamment des questions relatives à l'organisation, à la pratique et à l'attribution des cas.
+procureurs pour discuter notamment des questions relatives à l'organisation,
+à la pratique et à l'attribution des cas.
 2
 
 Au moins une fois par année, le procureur général réunit sous sa direction
@@ -247,7 +246,7 @@ collaboration des procureurs avec la police.
 
 Art. 10
 
-Permanence (Service de piquet)
+Permanence (service de piquet) *
 
 Les procureurs des offices régionaux assument la permanence à tour de
 rôle. Le procureur général peut également ordonner une permanence de
@@ -262,16 +261,17 @@ Art. 11
 
 Entraide judiciaire internationale
 
-Le procureur général arrête les directives relatives aux exigences prévalant dans les commissions rogatoires en matière d'entraide judiciaire internationale (art. 16 LACP et art. 354 ss CPP).
+Le procureur général arrête les directives relatives aux exigences prévalant
+dans les commissions rogatoires en matière d'entraide judiciaire internationale (art. 16 LACPP et 54 ss CPP). *
 1
 
 Art. 12
 
 Entraide judiciaire nationale
 
-Les requêtes d'entraide judiciaire nationales se font en principe par voie
-de communication directe entre les ministères publics concernés (art. 15
-al.1 LACCP et art. 46 CPP).
+Les requêtes d'entraide judiciaire nationales se font en principe par voie de
+communication directe entre les ministères publics concernés (art. 15 al. 1
+LACPP et 46 CPP). *
 1
 
 2
@@ -292,8 +292,8 @@ Art. 14
 
 Administration et tenue des dossiers, comptabilité
 
-Le procureur général arrête des directives relatives à l'administration et à
-la tenue des dossiers. Il arrête les directives sur la comptabilité dans les offices.
+Le procureur général arrête des directives relatives à l'administration et à la
+tenue des dossiers. Il arrête les directives sur la comptabilité dans les offices.
 1
 
 5
@@ -308,11 +308,11 @@ chaque office et auprès de chaque procureur en vue d'établir le rapport sur
 l'administration et la gestion du ministère public.
 1
 
-Le procureur inspecté doit rendre compte de façon complète de son activité (traitement et liquidation des causes, tenue des dossiers, collaboration
-interne, direction de l'office etc.).
+Le procureur inspecté doit rendre compte de façon complète de son activité (traitement et liquidation des causes, tenue des dossiers, collaboration interne, direction de l'office etc.).
 2
 
-Le procureur général peut opérer ou ordonner d'autres contrôles généraux ou ponctuels.
+Le procureur général peut opérer ou ordonner d'autres contrôles généraux
+ou ponctuels.
 3
 
 Art. 16
@@ -335,12 +335,11 @@ Art. 17
 
 Indépendance et crédibilité
 
-Les procureurs évitent tout comportement de nature à porter atteinte à
-l'indépendance et au crédit de leur fonction.
+Les procureurs évitent tout comportement de nature à porter atteinte à l'indépendance et au crédit de leur fonction.
 1
 
-Ils s'abstiennent d'user de leur fonction dans leur intérêt personnel ou
-dans celui de personnes qui leur sont proches.
+Ils s'abstiennent d'user de leur fonction dans leur intérêt personnel ou dans
+celui de personnes qui leur sont proches.
 2
 
 Il leur est en particulier interdit, dans l'exercice de leur fonction, d'accepter
@@ -366,15 +365,14 @@ L'autorisation ne saurait être accordée si la réputation de l'institution
 souffre de l'activité en question.
 3
 
-Un mandat de conseil permanent en faveur de corporations de droit public, d'entreprises privées ou de personnes privées ne saurait être autorisé.
+Un mandat de conseil permanent en faveur de corporations de droit public,
+d'entreprises privées ou de personnes privées ne saurait être autorisé.
 4
 
-Une autorisation peut être accordée notamment pour la participation à
-des projets scientifiques, pour un travail accessoire rémunéré en faveur de
-corporations de droit public, pour la collaboration au sein de commissions
-publiques ou dans le cadre d'enquêtes particulières dans l'intérêt de la collectivité telle que l'exercice de la fonction de procureur extraordinaire dans
-un autre canton ou pour la Confédération, pour autant que le travail au sein
-de l'office ne s'en trouve pas entravé.
+Une autorisation peut être accordée notamment pour la participation à des
+projets scientifiques, pour un travail accessoire rémunéré en faveur de corporations de droit public, pour la collaboration au sein de commissions publiques ou dans le cadre d'enquêtes particulières dans l'intérêt de la collectivité telle que l'exercice de la fonction de procureur extraordinaire dans un
+autre canton ou pour la Confédération, pour autant que le travail au sein de
+l'office ne s'en trouve pas entravé.
 5
 
 L'autorisation pour des travaux importants ou de longue durée peut toutefois dépendre d'une réduction du temps de travail, de l'octroi d'un congé ou
@@ -388,15 +386,13 @@ que des activités privées de type artistique ou scientifique. Toutefois, de
 telles activités ne sauraient entraver le travail de la fonction.
 7
 
-Si l'indemnité annuelle nette provenant des activités accessoires est supérieure au montant représentant les 20 pour cent du revenu annuel de travail, l'excédent devra être versé à la caisse de l'Etat. Cette obligation de
-cession ne vaut pas pour l'indemnité de travaux qui sont fournis durant le
-temps libre en cas d'emploi à temps partiel ou durant le congé octroyé ni
-pour celle provenant de droits d'auteur ou de licence qui découlent d'une
-activité artistique ou scientifique privée.
+Si l'indemnité annuelle nette provenant des activités accessoires est supérieure au montant représentant les 20 pour cent du revenu annuel net de travail, l'excédent devra être versé à la caisse de l'Etat. Cette obligation de cession ne vaut pas pour l'indemnité de travaux qui sont fournis durant le temps
+libre en cas d'emploi à temps partiel ou durant le congé octroyé ni pour celle
+provenant de droits d'auteur ou de licence qui découlent d'une activité artistique ou scientifique privée. *
 8
 
-Art. 18a * Registre des liens d'intérêt
-Le registre des liens d'intérêt des magistrats du Ministère public comprend:
+Art. 18a * Registre des liens d'intérêts *
+Le registre des liens d'intérêts des magistrats du ministère public comprend: *
 1
 
 a)
@@ -406,8 +402,10 @@ c)
 
 son appartenance aux organes de direction ou de surveillance de corporations, entreprises, établissements ou fondations de droit privé ou
 de droit public;
-les fonctions qu'il occupe au sein de commissions ou d'autres organes de la Confédération, du canton et des communes;
+les fonctions qu'il occupe au sein de commissions ou d'autres organes
+de la Confédération, du canton et des communes;
 les activités accessoires.
+
 7
 
 173.101
@@ -430,8 +428,7 @@ Lors des actes de procédure, les procureurs revêtent un costume de ville,
 la robe ou tout autre vêtement adapté aux circonstances.
 1
 
-Les dispositions des autorités judiciaires relatives à la tenue demeurent
-réservées.
+Les dispositions des autorités judiciaires relatives à la tenue demeurent réservées.
 2
 
 Art. 20
@@ -448,16 +445,14 @@ actes de procédure ainsi qu'aux autres tâches que la direction de l'office lui
 attribue. Le taux d'activité sera en principe d'au moins 40 pour cent.
 2
 
-Le secrétariat de l'office central du ministère public assiste le procureur
-général notamment dans les domaines de l'administration générale, du personnel, des locaux, de l'équipement, de l'informatique, de la comptabilité et
-de la préparation du budget.
+Le secrétariat de l'office central du ministère public assiste le procureur général notamment dans les domaines de l'administration générale, du personnel, des locaux, de l'équipement, de l'informatique, de la comptabilité et de
+la préparation du budget.
 3
 
 Le procès-verbal des actes de procédure est en principe établi par le personnel de secrétariat sous la responsabilité du procureur.
 4
 
-Le procureur peut aussi faire appel aux agents de police en charge du
-dossier pour établir le procès-verbal.
+Le procureur peut aussi faire appel aux agents de police en charge du dossier pour établir le procès-verbal.
 5
 
 La direction de l'office peut confier la direction du secrétariat à un membre
@@ -484,7 +479,7 @@ employés de l'Etat du Valais s'appliquent au personnel administratif.
 3 Surveillance et lutte uniforme contre la criminalité
 Art. 21
 
-Contrôle préalable des ordonnances de classement, de nonentrée en matière et de suspension ainsi que des ordonnances
+Contrôle préalable des ordonnances de classement, de non-entrée en matière et de suspension ainsi que des ordonnances
 pénales
 
 L'approbation par la direction de l'office des ordonnances de classement,
@@ -495,8 +490,7 @@ de non-entrée en matière et de suspension ainsi que des ordonnances pénales d
 
 L'approbation est documentée au dossier.
 
-Les ordonnances de classement, de non-entrée en matière et de suspension ainsi que les ordonnances pénales ne peuvent être notifiées que si
-l'approbation a été donnée.
+Les ordonnances de classement, de non-entrée en matière et de suspension ainsi que les ordonnances pénales ne peuvent être notifiées que si l'approbation a été donnée.
 3
 
 Art. 22
@@ -508,8 +502,8 @@ le droit des étrangers, la pornographie sur internet, etc.
 1
 
 Il s'inspire pour ce faire notamment des recommandations relatives à la
-fixation de la peine de la Conférence des autorités de poursuite pénale de
-la Suisse (CAPS) et de la Conférence des directeurs de département cantonaux de justice et de police (CCDJP).
+fixation de la peine de la Conférence des procureurs de Suisse (CPS) et de
+la Conférence des directeurs de département cantonaux de justice et de police (CCDJP). *
 2
 
 Le procureur général peut fixer des priorités en matière de poursuite pénale.
@@ -525,14 +519,13 @@ Art. 23
 Consultation des dossiers, informations des autorités de surveillance sur les cas de surveillance
 
 Le ministère public peut attirer l'attention des autorités, qui doivent pouvoir
-accéder au dossier pénal pour exercer leur devoir de surveillance légale,
-de leur droit de consulter le dossier au sens de l'article 101 alinéa 2 CPP.
+accéder au dossier pénal pour exercer leur devoir de surveillance légale, de
+leur droit de consulter le dossier au sens de l'article 101 alinéa 2 CPP.
 1
 
-La décision relative à la consultation des dossiers (art. 102/108 CPP) ou à
-l'information d'autorités (art. 75 CPP, art. 22 al. 2 de la loi sur l'information
-du public, la protection des données et l'archivage du 9 octobre 2008; LIPDA) revêt en règle générale la forme d'une décision sujette à recours (art.
-80 et 393 CPP).
+La décision relative à la consultation des dossiers (art. 102 et 108 CPP) ou
+à l'information d'autorités (art. 75 CPP et 22 al. 3 de la loi sur l'information du
+public, la protection des données et l'archivage; LIPDA) revêt en règle générale la forme d'une décision sujette à recours (art. 80 et 393 CPP). *
 2
 
 Art. 24
@@ -546,11 +539,12 @@ en ce qui concerne l'information faite à des parties du public et à des tiers
 déterminés.
 1
 
-En règle générale, l'information se fait par les débats publics et par le prononcé public du jugement. Dans des cas particuliers, lorsqu'un intérêt public l'exige, une communication à l'ensemble des médias peut être faite.
+En règle générale, l'information se fait par les débats publics et par le prononcé public du jugement. Dans des cas particuliers, lorsqu'un intérêt public
+l'exige, une communication à l'ensemble des médias peut être faite.
 2
 
-Le procureur général est responsable de l'information. Il peut la déléguer
-à un premier procureur ou à la direction de la procédure.
+Le procureur général est responsable de l'information. Il peut la déléguer à
+un premier procureur ou à la direction de la procédure.
 3
 
 Si la cause a été transmise au tribunal pénal ou à l'instance de recours ou
@@ -562,8 +556,8 @@ Si les circonstances l'exigent, il incombe en principe au ministère public
 d'informer du renvoi de la cause devant le tribunal (art. 327 CPP). Le ministère public transmet la communication faite aux médias au tribunal saisi.
 5
 
-Le procureur général édicte des directives spécifiques pour l'information
-du public et les relations avec les médias.
+Le procureur général édicte des directives spécifiques pour l'information du
+public et les relations avec les médias.
 6
 
 10
@@ -578,7 +572,8 @@ Les offices du ministère public archivent les dossiers des causes pénales
 liquidées ainsi que les dossiers administratifs utiles pour l'historique du ministère public et dont ce dernier n'a plus besoin de façon continue.
 1
 
-Les dispositions réglementaires du Tribunal cantonal demeurent réservées pour l'archivage des causes transmises aux tribunaux.
+Les dispositions réglementaires du Tribunal cantonal demeurent réservées
+pour l'archivage des causes transmises aux tribunaux.
 2
 
 Les données enregistrées sur des supports électroniques sont réglées
@@ -595,56 +590,80 @@ Le procureur général:
 
 a)
 b)
-c)
+c) *
 
 contrôle l'application des dispositions relatives à l'archivage;
 arrête les directives nécessaires pour la mise en oeuvre de l'archivage;
-consulte, en cas de besoin, les archives cantonales en leur qualité
-d'organe spécialisé.
+consulte, en cas de besoin, les archives de l'Etat du Valais en leur
+qualité d'organe spécialisé.
 
 Art. 26
 
-Dossiers ayant valeur archivistique et durée de conservation
+Durée de conservation des dossiers *
 
-Les dossiers pénaux suivants sont conservés dans les archives du ministère public pendant dix ans à compter à partir de la liquidation définitive de
-la procédure (art. 369 CP et 103 al. 1 CPP):
+En principe, les dossiers pénaux sont conservés au moins jusqu'à l'expiration des délais de prescription de l'action pénale et de la peine (art. 103 al. 1
+CPP). *
 1
 
-a)
-
-b)
-c)
-
-les dossiers des procédures liquidées par décision de non-entrée en
-matière, par décision de classement ou par ordonnance pénale, qui
-ne sont pas restitués aux parties (art. 103 al. 2 CPP);
-les dossiers relatifs aux décisions ultérieures indépendantes (art. 363
-al. 2 CPP);
-les dossiers constitués dans des procédures relatives à la délimitation
-de la compétence et à la fixation du for ainsi qu'en matière d'entraide
-judiciaire;
-
-Les dossiers administratifs importants pour l'historique et l'évolution du ministère public sont archivés dans la mesure où ils ont valeur archivistique.
+a) * …
+b) * …
+c) * …
+Les dossiers pénaux suivants sont toutefois conservés dans les archives
+du ministère public pendant 20 ans à compter de la liquidation définitive de
+la procédure: *
 2
 
-Les demandes tendant à obtenir la consultation des dossiers sont également archivées.
-3
+a) * les dossiers des procédures liquidées par ordonnances de non-entrée
+en matière, par ordonnances de classement ou par ordonnances pénales, qui ne sont pas restitués aux parties (art. 103 al. 2 CPP);
+b) * les dossiers relatifs aux ordonnances ultérieures indépendantes (art.
+363 al. 2 CPP);
 
 11
 
 173.101
+c) *
+
+les dossiers constitués dans des procédures relatives à la délimitation
+de la compétence et à la fixation du for ainsi qu’en matière d’entraide
+judiciaire.
+
+Dans la mesure où ils ont une valeur archivistique, les dossiers pénaux
+présentant un intérêt historique ou scientifique sont conservés pendant 30
+ans. Ont une valeur archivistique notamment les dossiers d’homicide, ainsi
+que ceux dans lesquels la prescription est de 30 ans. *
+3
+
+Les dossiers imprescriptibles font l’objet d’un traitement archivistique spécifique. Ils ont une durée de conservation indéterminée afin de permettre une
+éventuelle reprise de la procédure. *
+4
+
+Les dossiers administratifs importants pour l’historique et l’évolution du ministère public sont archivés dans la mesure où ils ont une valeur archivistique. *
+5
+
 Art. 27
 
-Destruction ou transfert aux archives cantonales
+Destruction ou transfert aux archives de l’Etat du Valais *
 
-Le délai de conservation de l'article 26 alinéa 1 du présent règlement
-écoulé, le dossier concerné sera détruit.
+Le délai de conservation de l’article 26 écoulé, les dossiers ne devant pas
+être versés aux archives de l’Etat du Valais sont détruits. *
 1
 
-Les dossiers qui ont une valeur historique ou qui présentent un intérêt
-scientifique seront proposés, après l'écoulement du délai de conservation,
-aux archives cantonales (art. 42 LIPDA).
+A l’exception des dossiers liquidés par ordonnances pénales, ceux qui ont
+une valeur archivistique sont versés, après l’écoulement du délai de conservation de 30 ans, aux archives de l’Etat du Valais (art. 42 LIPDA). *
 2
+
+Les dossiers liquidés par ordonnances pénales sont détruits après le délai
+de conservation de 20 ans pour les cas ordinaires et de 30 ans pour ceux
+qui ont une valeur archivistique. *
+3
+
+La destruction de tout dossier est soumise à l’autorisation préalable des archives de l’Etat du Valais. *
+4
+
+A des fins historiques, un échantillonnage de dossiers est, en outre, versé
+aux archives de l’Etat du Valais après le délai de conservation de l’article 26.
+Il comprend les 5 premiers dossiers liquidés chaque mois dans chaque office indépendamment du type d’affaires. Les causes transmises aux tribunaux ne sont pas comprises dans cet échantillonnage. *
+5
 
 Art. 28
 
@@ -657,13 +676,16 @@ Les dispositions des articles 369 CP et 103 CPP, ainsi que celles de la loi
 sur l'information du public, la protection des données et l'archivage s'appliquent à la consultation des dossiers archivés du 9 octobre 2008.
 2
 
+12
+
+173.101
 6 Entrée en vigueur
 Art. 29
 1
 
-12
-
 Le présent règlement entre en vigueur le 3 janvier 2011.
+
+13
 
 173.101
 
@@ -691,18 +713,105 @@ BO/Abl. 2/2011
 01.06.2017
 01.06.2017
 01.06.2017
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Art. 2a
 Art. 2b
 Art. 2c
 Art. 2d
 Art. 18a
+Art. 2d al. 1
+Art. 5 al. 4
+Art. 10
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 18 al. 8
+Art. 18a
+Art. 18a al. 1
+Art. 22 al. 2
+Art. 23 al. 2
+Art. 25 al. 5, c)
+Art. 26
+Art. 26 al. 1
+Art. 26 al. 1, a)
+Art. 26 al. 1, b)
+Art. 26 al. 1, c)
+Art. 26 al. 2
+Art. 26 al. 2, a)
+Art. 26 al. 2, b)
+Art. 26 al. 2, c)
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 27 al. 4
+Art. 27 al. 5
 
 première
 version
@@ -711,14 +820,72 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+
+14
 
 BO/Abl. 24/2017
 BO/Abl. 24/2017
 BO/Abl. 24/2017
 BO/Abl. 24/2017
 BO/Abl. 24/2017
-
-13
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
 
 173.101
 
@@ -739,21 +906,106 @@ Art. 2a
 Art. 2b
 Art. 2c
 Art. 2d
+Art. 2d al. 1
+Art. 5 al. 4
+Art. 10
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 18 al. 8
 Art. 18a
+Art. 18a
+Art. 18a al. 1
+Art. 22 al. 2
+Art. 23 al. 2
+Art. 25 al. 5, c)
+Art. 26
+Art. 26 al. 1
+Art. 26 al. 1, a)
+Art. 26 al. 1, b)
+Art. 26 al. 1, c)
+Art. 26 al. 2
+Art. 26 al. 2, a)
+Art. 26 al. 2, b)
+Art. 26 al. 2, c)
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 27 al. 4
+Art. 27 al. 5
 
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 01.06.2017
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 01.06.2017
-
-14
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Modification
 
@@ -765,6 +1017,35 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
 introduit
 
 BO/Abl. 2/2011
@@ -772,4 +1053,35 @@ BO/Abl. 24/2017
 BO/Abl. 24/2017
 BO/Abl. 24/2017
 BO/Abl. 24/2017
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
 BO/Abl. 24/2017
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+RO/AGS 2021-154
+
+15
