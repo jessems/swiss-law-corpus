@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Verordnung des BLV vom 6. August 2021 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2021-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20210810/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20210810-de-xml-1.xml"
+version: "2021-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20210902/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20210902-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen gegen die Verschleppung <br>der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen
 
-vom 6. August 2021 (Stand am 10. August 2021)
+vom 6. August 2021 (Stand am 2. September 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -46,8 +46,8 @@ Sie regelt die Einfuhr der folgenden Tiere und Tierprodukte aus Mitgliedstaaten 
 
 Die Einfuhr von lebenden Tieren und Tierprodukten nach Artikel 1 Absatz 2 aus den folgenden Gebieten der betroffenen Mitgliedstaaten ist verboten:
 
-- a. aus den in der Durchführungsverordnung (EU) 2021/605[^4] geregelten Sperrzonen;
-- b. aus den gestützt auf die Delegierte Verordnung (EU) 2020/687[^5] festgelegten infizierten Zonen und Sperrzonen.
+- a.[^4] aus den in der Durchführungsverordnung (EU) 2021/605[^5] geregelten Sperrzonen;
+- b. aus den gestützt auf die Delegierte Verordnung (EU) 2020/687[^6] festgelegten infizierten Zonen und Sperrzonen.
 
 <sup>2</sup> Die Einfuhr von lebenden Wildschweinen aus dem gesamten Hoheitsgebiet von Mitgliedstaaten der EU, Island und Norwegen ist verboten.
 
@@ -55,20 +55,20 @@ Die Einfuhr von lebenden Tieren und Tierprodukten nach Artikel 1 Absatz 2 aus de
 
 Die betroffenen Mitgliedstaaten sind im Anhang festgelegt. Im Anhang werden zudem die Verweise auf die EU-Erlasse aufgeführt, in denen die Gebiete nach Artikel 2 Absatz 1 Buchstaben a und b festgelegt sind.
 
-###### Art. 4 Einfuhr aus in der Durchführungsverordnung (EU) 2021/605[^6] geregelten Gebieten
+###### Art. 4 Einfuhr aus in der Durchführungsverordnung (EU) 2021/605[^7] geregelten Gebieten
 
 Abweichend von Artikel 2 Absatz 1 Buchstabe a ist die Einfuhr von lebenden Tieren und von Tierprodukten aus den in der Durchführungsverordnung (EU) 2021/605 geregelten Sperrzonen erlaubt, wenn:
 
 - a. die Bedingungen nach der Durchführungsverordnung (EU) 2021/605 für die Ausfuhr in von Afrikanischer Schweinepest nicht betroffene Mitgliedstaaten erfüllt sind; und
 - b. die zuständige Behörde des betroffenen Mitgliedstaates die Ausfuhr genehmigt hat.
 
-###### Art. 5 Einfuhr aus infizierten Zonen nach der Delegierten <br>Verordnung (EU) 2020/687[^7]
+###### Art. 5 Einfuhr aus infizierten Zonen nach der Delegierten <br>Verordnung (EU) 2020/687[^8]
 
-Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus infizierten Zonen, die ausserhalb der in der Durchführungsverordnung (EU) 2021/605[^8] geregelten Sperrzonen liegen, erlaubt, wenn sie die infizierte Zone nach der Delegierten Verordnung (EU) 2020/687 für den innergemeinschaftlichen Handel verlassen dürfen.
+Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus infizierten Zonen, die ausserhalb der in der Durchführungsverordnung (EU) 2021/605[^9] geregelten Sperrzonen liegen, erlaubt, wenn sie die infizierte Zone nach der Delegierten Verordnung (EU) 2020/687 für den innergemeinschaftlichen Handel verlassen dürfen.
 
-###### Art. 6 Einfuhr aus Sperrzonen nach der Delegierten <br>Verordnung (EU) 2020/687[^9]
+###### Art. 6 Einfuhr aus Sperrzonen nach der Delegierten <br>Verordnung (EU) 2020/687[^10]
 
-Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus Sperrzonen, die ausserhalb der in der Durchführungsverordnung (EU) 2021/605[^10] geregelten Gebiete liegen, erlaubt, wenn sie die Sperrzone nach der Delegierten Verordnung (EU) 2020/687 für den innergemeinschaftlichen Handel verlassen dürfen.
+Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus Sperrzonen, die ausserhalb der in der Durchführungsverordnung (EU) 2021/605[^11] geregelten Gebiete liegen, erlaubt, wenn sie die Sperrzone nach der Delegierten Verordnung (EU) 2020/687 für den innergemeinschaftlichen Handel verlassen dürfen.
 
 ###### Art. 7 Durchfuhr und Ausfuhr von freilebenden Wildschweinen
 
@@ -78,7 +78,7 @@ Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten 
 
 ###### Art. 8 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 18. Dezember 2017[^11] über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen wird aufgehoben.
+Die Verordnung des BLV vom 18. Dezember 2017[^12] über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen wird aufgehoben.
 
 ###### Art. 9 Inkrafttreten
 
@@ -96,17 +96,17 @@ Die Mitgliedstaaten der EU und die dort geltenden Sperrzonen nach Artikel 2 Absa
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsverordnung (EU) 2021/605 | Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/1268, ABl. L 277 vom 2.8.2021, S. 99. |
+| Durchführungsverordnung (EU) 2021/605 | Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/1371, ABl. L 294 vom 17.8.2021, S. 14. |
 
-In Anhang I der obengenannten Durchführungsverordnung werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des Virus der Afrikanischen Schweinepest in die folgenden drei Teile eingeteilt:
+Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des Virus der Afrikanischen Schweinepest in die folgenden drei Teile eingeteilt:
 
 - Teil I Gebiet geregelt aufgrund des Risikos, das von einem nahegelegenen Gebiet mit infizierter Wildschweinpopulation (Teil II) ausgeht.
 - Teil II Gebiet geregelt aufgrund der infizierten Wildschweinpopulation.
 - Teil III Gebiet geregelt aufgrund von infizierten Schweinehaltungen und infizierter Wildschweinpopulation.
 
-### Mitgliedstaaten mit Sperrzonen in Teil I
+### Mitgliedstaaten mit Gebieten in Teil I
 
-In folgenden Mitgliedstaaten der EU bestehen Sperrzonen nach Anhang I Teil I der Durchführungsverordnung (EU) 2021/605:
+In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang I Teil I der Durchführungsverordnung (EU) 2021/605:
 
 Deutschland
 
@@ -124,9 +124,9 @@ Slowakei
 
 Ungarn
 
-### Mitgliedstaaten mit Sperrzonen in Teil II
+### Mitgliedstaaten mit Gebieten in Teil II
 
-In folgenden Mitgliedstaaten der EU bestehen Sperrzonen nach Anhang I Teil II der Durchführungsverordnung (EU) 2021/605:
+In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang I Teil II der Durchführungsverordnung (EU) 2021/605:
 
 Bulgarien
 
@@ -144,9 +144,9 @@ Slowakei
 
 Ungarn
 
-### Mitgliedstaaten mit Sperrzonen in Teil III
+### Mitgliedstaaten mit Gebieten in Teil III
 
-In folgenden Mitgliedstaaten der EU bestehen Sperrzonen nach Anhang I Teil III der Durchführungsverordnung (EU) 2021/605:
+In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang I Teil III der Durchführungsverordnung (EU) 2021/605:
 
 Bulgarien
 
@@ -166,11 +166,11 @@ Slowakei
 
 ## 2 Andere infizierte Zonen
 
-Es gibt keine Mitgliedstaaten der EU mit infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687[^12], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+Es gibt keine Mitgliedstaaten der EU mit infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687[^13], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
 ## 3 Andere Sperrzonen
 
-Die Mitgliedstaaten der EU sowie die Sperrzonen nach der Delegierten Verordnung (EU) 2020/687[^13], die zusätzlich zu den unter Ziffer 1 genannten Gebieten gelten, sind im folgenden Durchführungsbeschluss festgelegt:
+Die Mitgliedstaaten der EU sowie die Sperrzonen nach der Delegierten Verordnung (EU) 2020/687[^14], die zusätzlich zu den unter Ziffer 1 genannten Gebieten gelten, sind im folgenden Durchführungsbeschluss festgelegt:
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
@@ -183,13 +183,14 @@ Estland
 [^1]: SR 916.40
 [^2]: SR 916.443.11
 [^3]: SR 817.190
-[^4]: Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/1268, ABl. L 277 vom 2.8.2021, S. 99.
-[^5]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
-[^6]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
-[^7]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
-[^8]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
-[^9]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
-[^10]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
-[^11]: [AS 2017 7647; 2018 2327, 3455, 3901; 2020 6405; 2021 200]
-[^12]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^4]: Fassung gemäss Ziff. I der V des BLV vom 31. Aug. 2021, in Kraft seit 2. Sept. 2021 (AS 2021 516).
+[^5]: Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/1371, ABl. L 294 vom 17.8.2021, S. 14.
+[^6]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
+[^7]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
+[^8]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^9]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
+[^10]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^11]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
+[^12]: [AS 2017 7647; 2018 2327, 3455, 3901; 2020 6405; 2021 200]
 [^13]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^14]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
