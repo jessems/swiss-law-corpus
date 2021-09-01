@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210701-fr-xml-1.xml"
+version: "2021-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210902/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210902-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> juillet 2021)
+du 25 septembre 2020 (Etat le 2 septembre 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -469,7 +469,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^6]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^7]: Introduit par le ch. I de la LF du 18 juin 2021 (Allocations pour perte de gain, sport et restrictions de capacité), en vigueur du 19 juin au 31 déc. 2021 (RO 2021 354; FF 2021 1093).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
-[^9]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285). Erratum de la Commission de rédaction de l’Ass. féd. du 25 août 2021, publié le 2 sept. 2021 (RO 2021 527).
 [^10]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^11]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^12]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
@@ -482,7 +482,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^19]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^20]: RS 142.20
 [^21]: RS 142.31
-[^22]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285).
+[^22]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285). Erratum de la Commission de rédaction de l’Ass. féd. du 25 août 2021 publié le 2 sept. 2021 (RO 2021 527).
 [^23]: A effet jusqu’à la date de l’entrée en vigueur des dispositions relatives au déroulement de l’assemblée générale prévues par la modification du 19 juin 2020 du code des obligations (droit de la société anonyme) mais au plus tard jusqu’au 31 décembre 2023 (RO 2021 354; FF 2021 1093).
 [^24]: RS 210
 [^25]: RS 220
@@ -494,7 +494,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^31]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^32]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^33]: Phrase introduite par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
-[^34]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 30 avr. 2022 (RO 2021 153; FF 2021 285).
+[^34]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 30 avr. 2022 (RO 2021 153; FF 2021 285). Erratum de la Commission de rédaction de l’Ass. féd. du 25 août 2021 publié le 2 sept. 2021 (RO 2021 527).
 [^35]: RS 172.056.1
 [^36]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
 [^37]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
@@ -540,7 +540,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^77]: Introduite par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2022 (RO 2021 153; FF 2021 285).
 [^78]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2023 (RO 2021 153; FF 2021 285).
 [^79]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars 2021 au 31 déc. 2023 (RO 2021 153; FF 2021 285).
-[^80]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 31 déc. 2021 (RO 2020 5821; 2021 145, 354; FF 2020 8505; 2021 285, 1093).
+[^80]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 31 déc. 2021 (RO 2020 5821; 2021 145, 354; FF 2020 8505; 2021 285, 1093). Erratum de la Commission de rédaction de l’Ass. féd. du 25 août 2021 publié le 2 sept. 2021 (RO 2021 527).
 [^81]: RS 837.0
 [^82]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021, sous réserve de l’al. 1, en vigueur du 1er sept. 2020 au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^83]: RS 837.0
