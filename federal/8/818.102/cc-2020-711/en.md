@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Federal Act of 25 September 2020 on the Statutory Principles for Federal Council Ordinances on Combating the COVID-19 Epidemic (COVID-19 Act)"
 lang: "en"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210701/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210701-en-xml-1.xml"
+version: "2021-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210902/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210902-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act<br>on the Statutory Principles <br>for Federal Council Ordinances on
 
 (COVID-19 Act)
 
-of 25 September 2020 (Status as of 1 July 2021)
+of 25 September 2020 (Status as of 2 September 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -373,7 +373,7 @@ The Federal Council may issue provisions on:
 
 <sup>4</sup> The Federal Council shall ensure that compensation is paid on the basis of the self-declared loss of earnings. The accuracy of the information shall in particular be verified by means of random tests.
 
-<sup>5</sup> The Federal Council may declare the provisions of the GSSLA to be applicable. It may provide for derogations from Article 24 paragraph 1 GSSLA relating to the expiry of the right to claim and Article 49 paragraph 1 GSSLA relating to the application of the informal procedure.[^73]
+<sup>5</sup> The Federal Council may declare the provisions of the GSSLA to be applicable. It may provide for derogations from Article 24 paragraph 1 GSSLA relating to the expiry of the right to claim and Article 49 paragraph 1 GSSLA relating to the application of the informal procedure.
 
 ###### Art. 16 Measure in relation to occupational pension schemes
 
@@ -383,24 +383,24 @@ In order to overcome cash flow problems, the Federal Council may authorise emplo
 
 <sup>1</sup>
 
-The Federal Council may issue provisions in derogation from the Unemployment Insurance Act of 25 June 1982[^74] (UIA) on:
+The Federal Council may issue provisions in derogation from the Unemployment Insurance Act of 25 June 1982[^73] (UIA) on:
 
 - a. the right to and payment of the short-time work compensation for vocational trainers who supervise apprentices;
-- b.[^75] the non-consideration of accounting periods from 1 March 2020 in which the person concerned was unable to work for more than 85 per cent of normal working hours (Art. 35 para. 1<sup>bis</sup> UIA);
+- b.[^74] the non-consideration of accounting periods from 1 March 2020 in which the person concerned was unable to work for more than 85 per cent of normal working hours (Art. 35 para. 1<sup>bis</sup> UIA);
 - c. the extension of the period for claiming payments and of the contribution period for insured persons who between 1 March 2020 and 31 August 2020 were entitled to claim a maximum of 120 additional daily allowance payments;
 - d. the procedure for giving advance notice of short-time work and for paying short-time work compensation, as well as the form in which it is paid;
 - e. the right to and payment of short-time work compensation for employees on call in permanent employment;
-- f.[^76] the right to and payment of short-time work compensation for persons pursuant to Article 33 paragraph 1 letter e UIA;
-- g.[^77] the waiting time under Article 32 paragraph 2 UIA;
-- h.[^78] the maximum duration of short-time work compensation under Article 35 paragraph 2 UIA.
+- f.[^75] the right to and payment of short-time work compensation for persons pursuant to Article 33 paragraph 1 letter e UIA;
+- g.[^76] the waiting time under Article 32 paragraph 2 UIA;
+- h.[^77] the maximum duration of short-time work compensation under Article 35 paragraph 2 UIA.
 
-<sup>2</sup> All persons entitled to claim under the UIA shall receive a maximum of 66 additional daily allowance payments for March, April and May 2021. The current right to the maximum number of daily allowances under Article 27 UIA shall not be reduced thereby.[^79]
+<sup>2</sup> All persons entitled to claim under the UIA shall receive a maximum of 66 additional daily allowance payments for March, April and May 2021. The current right to the maximum number of daily allowances under Article 27 UIA shall not be reduced thereby.[^78]
 
-<sup>3</sup> For insured persons who are entitled to additional daily allowance payments under paragraph 2, the timeframe for claiming payment shall be extended for as long as the additional daily allowance is paid. The timeframe for the contribution period shall be extended by the same duration if required.[^80]
+<sup>3</sup> For insured persons who are entitled to additional daily allowance payments under paragraph 2, the timeframe for claiming payment shall be extended for as long as the additional daily allowance is paid. The timeframe for the contribution period shall be extended by the same duration if required.[^79]
 
-###### Art. 17a[^81] Amount of short-time work compensation for persons on low incomes
+###### Art. 17a[^80] Amount of short-time work compensation for persons on low incomes
 
-In derogation from the UIA[^82], short-time work compensation is calculated as follows:
+In derogation from the UIA[^81], short-time work compensation is calculated as follows:
 
 - a.
   where the monthly income of a person working full-time:
@@ -409,15 +409,15 @@ In derogation from the UIA[^82], short-time work compensation is calculated as f
   - 3. exceeds 4340 francs, Article 34 paragraph 1 UIA applies unchanged;
 - b. in the case of part-time work, the income and the minimum amount for the short-time work compensation in accordance with letter a is calculated in proportion to the full-time equivalent.
 
-###### Art. 17b[^83] Advance notice, duration and retroactive authorisation of short-time work
+###### Art. 17b[^82] Advance notice, duration and retroactive authorisation of short-time work
 
-<sup>1</sup> In derogation from Article 36 paragraph 1 UIA[^84], there shall be no deadline for giving advance notice of short-time work. Notice must be given if the short-time work lasts for longer than six months. From 1 July 2021, short-time work with a duration of more than three months may be authorised until 31 December 2021 at the latest. An application for retroactive amendments to an existing advance notice must be submitted to the official cantonal body by 30 April 2021.
+<sup>1</sup> In derogation from Article 36 paragraph 1 UIA[^83], there shall be no deadline for giving advance notice of short-time work. Notice must be given if the short-time work lasts for longer than six months. From 1 July 2021, short-time work with a duration of more than three months may be authorised until 31 December 2021 at the latest. An application for retroactive amendments to an existing advance notice must be submitted to the official cantonal body by 30 April 2021.
 
 <sup>2</sup> Businesses that have been affected by short-time work since the official measures were adopted on 18 December 2020 shall on application and in derogation from Article 36 paragraph 1 UIA be retroactively authorised to introduce short-time work from the time at which the relevant measure came into effect. The application must be submitted to the official cantonal body by 30 April 2021.
 
 <sup>3</sup> In derogation from Article 38 paragraph 1 UIA, rights to payment that have been newly created paragraphs 1 and 2 must be claimed by 30 April 2021 from the responsible unemployment insurance fund.
 
-###### Art. 17c[^85] Measures for publicly run extra-familial childcare facilities
+###### Art. 17c[^84] Measures for publicly run extra-familial childcare facilities
 
 <sup>1</sup> The Confederation shall grant financial assistance to cantons that have compensated publicly run extra-familial childcare institutions for a reduction in the childcare fees paid by parents as a result of the measures to combat the COVID-19 epidemic.
 
@@ -425,7 +425,7 @@ In derogation from the UIA[^82], short-time work compensation is calculated as f
 
 <sup>3</sup> The Federal Council shall regulate the details in an ordinance.
 
-###### Art. 17d[^86] Advance payments
+###### Art. 17d[^85] Advance payments
 
 If an application for COVID-19 assistance (short-time work payments, hardship cases, sectoral support) cannot be processed within 30 days because calculating the value of the claim is difficult because of the activities of the person concerned, the responsible authorities may make advance payments under a simplified procedure.
 
@@ -441,7 +441,7 @@ The Federal Council shall regulate the implementation of the measures under this
 
 ###### Art. 20 Amendment of other legislation
 
-...[^87]
+...[^86]
 
 ###### Art. 21 Referendum, commencement and duration
 
@@ -455,15 +455,15 @@ The Federal Council shall regulate the implementation of the measures under this
 
 <sup>5</sup> Article 15 applies until 30 June 2021.
 
-<sup>6</sup> The term of application of Article 1 pursuant to paragraph 4 is extended until 31 December 2031.[^88]
+<sup>6</sup> The term of application of Article 1 pursuant to paragraph 4 is extended until 31 December 2031.[^87]
 
-<sup>7</sup> The term of application of Article 17 letters a and c pursuant to paragraph 4 is extended until 31 December 2023.[^89]
+<sup>7</sup> The term of application of Article 17 letters a and c pursuant to paragraph 4 is extended until 31 December 2023.[^88]
 
-<sup>8</sup> The term of application of Article 9 letter c is extended until 31 December 2031.[^90]
+<sup>8</sup> The term of application of Article 9 letter c is extended until 31 December 2031.[^89]
 
-<sup>9</sup> In derogation from paragraph 2, Article 17 letter e comes into force with retrospective effect on 1 September 2020 and applies until 31 December 2021.[^91]
+<sup>9</sup> In derogation from paragraph 2, Article 17 letter e comes into force with retrospective effect on 1 September 2020 and applies until 31 December 2021.[^90]
 
-<sup>10</sup> The term of application of Article 15 in accordance with paragraph 5 is extended until 31 December 2021.[^92]
+<sup>10</sup> The term of application of Article 15 in accordance with paragraph 5 is extended until 31 December 2021.[^91]
 
 [^1]: SR 101
 [^2]: BBl 2020 6563
@@ -473,7 +473,7 @@ The Federal Council shall regulate the implementation of the measures under this
 [^6]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
 [^7]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
 [^8]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^9]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
+[^9]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
 [^10]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
 [^11]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
 [^12]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
@@ -486,7 +486,7 @@ The Federal Council shall regulate the implementation of the measures under this
 [^19]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
 [^20]: SR 142.20
 [^21]: SR 142.31
-[^22]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
+[^22]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
 [^23]: Art. 8 applies until the provisions on the conduct of general meetings in the Amendment of 19 June 2020 to the Swiss Code of Obligations (Company Law) comes into force, but at the latest until 31 Dec. 2023 (AS 2021 354).
 [^24]: SR 210
 [^25]: SR 220
@@ -498,7 +498,7 @@ The Federal Council shall regulate the implementation of the measures under this
 [^31]: Second sentence amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
 [^32]: Third sentence amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
 [^33]: Third sentence inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^34]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 30 April 2022 (AS 2021 153; BBl 2021 285).
+[^34]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 30 April 2022 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
 [^35]: SR 172.056.1
 [^36]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
 [^37]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
@@ -535,25 +535,24 @@ The Federal Council shall regulate the implementation of the measures under this
 [^68]: SR 783.0
 [^69]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
 [^70]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^71]: Second sentence amended by No I of the FA of 19 March 2021 Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 April 2021 to 30 June 2021 (AS 2021 153; BBl 2021 285).
+[^71]: Second sentence amended by No I of the FA of 19 March 2021 Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 April 2021 to 31 dic. 2021 (AS 2021 153 354; BBl 2021 285).
 [^72]: SR 830.1
-[^73]: In force until 31 Dec. 2021 (Art. 21 para. 10).
-[^74]: SR 837.0
-[^75]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Sept. 2020 to 31 Dec. 2023 (AS 2020 5821; BBl 2020 8819).
-[^76]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^77]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^78]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
+[^73]: SR 837.0
+[^74]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Sept. 2020 to 31 Dec. 2023 (AS 2020 5821; BBl 2020 8819).
+[^75]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
+[^76]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
+[^77]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
+[^78]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
 [^79]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
-[^80]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
-[^81]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Dec. 2020 to 31 Dic 2021 (AS 2020 5821, 2021 153 354; BBl 2020 8819, 2021 285 1093).
-[^82]: SR 837.0
-[^83]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021, para. 1 in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2021 153, 2021 354; BBl 2021 285. 2021 1935).
-[^84]: SR 837.0
-[^85]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
-[^86]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^87]: The amendments may be consulted under AS 2020 3835.
+[^80]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285 1093). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
+[^81]: SR 837.0
+[^82]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021, para. 1 in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2021 153 354; BBl 2021 285).
+[^83]: SR 837.0
+[^84]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
+[^85]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
+[^86]: The amendments may be consulted under AS 2020 3835.
+[^87]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
 [^88]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
 [^89]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
 [^90]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^91]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^92]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
+[^91]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
