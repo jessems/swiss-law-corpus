@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "453.210"
 title: "Verordnung über die öffentliche Statistik"
 lang: "de"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/206182/de"
+version: "2021-09-02"
+source: "https://www.lexfind.ch/tolv/210101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5213"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Statistikverordnung
 
 Verordnung über die öffentliche Statistik
 (Statistikverordnung)
-Vom 12. Mai 2015 (Stand 31. Dezember 2015)
+Vom 12. Mai 2015 (Stand 2. September 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die öffentliche Statistik (StatG) vom 21. Mai 2014 1),
 beschliesst:
@@ -54,6 +54,9 @@ kantonale Ergänzungen von Erhebungen des Bundes.
 2
 Ist nicht die zentrale Statistikstelle für die Durchführung oder Koordination einer Bundeserhebung
 zuständig, informiert das zuständige öffentliche Organ die zentrale Statistikstelle.
+3
+Die zentrale Statistikstelle ist die kantonal zuständige Stelle gemäss Art. 9 des Bundesgesetzes über
+die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) vom 23. Juni 2006. 2)
 1
 
 § 4
@@ -72,30 +75,31 @@ bereitstellt und individuelle Auswertungen durchführt, oder indem sie für die 
 Sie führt das Gebäude- und Wohnungsregister (GWR) des Kantons Basel-Stadt.
 1
 
-§ 5
-
-Statistikprogramm
-
-Das Statistikprogramm enthält die Ziele und Prioritäten der öffentlichen Statistik im Kanton. Es berücksichtigt angemessen die Informationsbedürfnisse der öffentlichen Organe, der Wissenschaft, der
-Sozialpartner sowie der Privaten.
-1
-
 1)
+2)
 
 SG 453.200.
+Eingefügt am 24. August 2021, in Kraft seit 2. September 2021 (KB 28.08.2021)
 
 1
 
 Statistikverordnung
 
+§ 5
+
 453.210
 
+Statistikprogramm
+
+Das Statistikprogramm enthält die Ziele und Prioritäten der öffentlichen Statistik im Kanton. Es berücksichtigt angemessen die Informationsbedürfnisse der öffentlichen Organe, der Wissenschaft, der
+Sozialpartner sowie der Privaten.
+2
 Es unterteilt die Aufgaben der zentralen Statistikstelle in Leistungen, die innerhalb des gesetzlichen
 Grundauftrags erbracht werden sowie in Leistungen, die den öffentlichen Organen in Rechnung gestellt werden können.
 3
 Es wird jeweils Ende Jahr für das kommende Jahr durch die zentrale Statistikstelle erarbeitet und
 vom Regierungsrat genehmigt.
-2
+1
 
 III. Datengewinnung, Mitwirkungs- und Konsultationspflicht
 § 6
@@ -163,19 +167,15 @@ d)
 Jugendbefragung: Befragung eines repräsentativen Ausschnitts von Schülerinnen und
 Schülern im Alter zwischen 12 und 17 Jahren zu jugendspezifischen Schwerpunkten des
 Legislaturplans alle vier Jahre, beginnend 2017;
-e)
-Wanderungsbefragung: Befragung von Personen, die im gewählten Zeitraum aus dem
-Kanton Basel-Stadt weggezogen oder in diesen zugezogen sind zu den Motiven ihres
-Weg- oder Zuzugs alle zehn Jahre, beginnend 2018;
-f)
-Gesundheitsbefragung: Befragung eines repräsentativen Ausschnitts der Bevölkerung zu
-gesundheitsspezifischen Themenpunkten alle zehn Jahre, beginnend nicht vor 2019;
 1
 
 2
 
 Statistikverordnung
 
+e)
+
+f)
 g)
 
 h)
@@ -195,6 +195,11 @@ o)
 
 453.210
 
+Wanderungsbefragung: Befragung von Personen, die im gewählten Zeitraum aus dem
+Kanton Basel-Stadt weggezogen oder in diesen zugezogen sind zu den Motiven ihres
+Weg- oder Zuzugs alle zehn Jahre, beginnend 2018;
+Gesundheitsbefragung: Befragung eines repräsentativen Ausschnitts der Bevölkerung zu
+gesundheitsspezifischen Themenpunkten alle zehn Jahre, beginnend nicht vor 2019;
 Mietpreisbefragung: Befragung von natürlichen und juristischen Personen, die Eigentum
 an Mietwohnungen im Kanton Basel-Stadt besitzen zu Eigenschaften der Mietobjekte
 viermal jährlich, beginnend 2015;
@@ -219,7 +224,8 @@ a)
 Stadtteilbefragungen: Befragungen im Rahmen von Stadtteilentwicklungsprojekten von
 ausgewählten natürlichen und juristischen Personen zu Fragen, welche die Auswirkungen
 von Stadtteilentwicklungsprojekten betreffen nach Bedarf.
-b) 2)
+3)
+b)
 Kulturpublikumsbefragung: Befragung von Nutzerinnen und Nutzern von Kulturinstitutionen zu ihrem Nutzungsverhalten nach Bedarf.
 
 § 8
@@ -236,7 +242,17 @@ Der Regierungsrat kann auf begründeten Antrag des betroffenen Departements Ausn
 Anbietepflicht an die zentrale Statistikstelle beschliessen.
 1
 
+3)
+
+Eingefügt am 22. Dezember 2015, wirksam seit 31. Dezember 2015 (KB 30.12.2015)
+
+3
+
+Statistikverordnung
+
 § 9
+
+453.210
 
 Datenlieferungen
 
@@ -247,17 +263,7 @@ Die Kosten für die Bereitstellung und die Lieferung der erforderlichen Daten tr
 Bereitstellung der Informatikschnittstelle übernehmen.
 1
 
-2)
-
-Eingefügt am 22. Dezember 2015, wirksam seit 31. Dezember 2015 (KB 30.12.2015)
-
-3
-
-Statistikverordnung
-
 § 10
-
-453.210
 
 Informations- und Konsultationspflicht für öffentliche Organe
 
@@ -295,7 +301,7 @@ Spätestens nach Ablauf einer Frist von 12 Jahren nach der Erstellung eines Stat
 die zugrundeliegenden Rohdaten aus den Beständen der zentralen Statistikstelle gelöscht.
 4
 Spätestens nach Ablauf einer Frist von 30 Jahren nach Erstellung eines Statistikproduktes werden die
-Indikatoren der zugrundeliegenden Basisdaten aus den Beständen der zentralen Statistikstelle gelöscht.
+Identifikatoren der zugrundeliegenden Basisdaten aus den Beständen der zentralen Statistikstelle ge löscht. 4)
 5
 In begründeten Einzelfällen kann die Vorsteherin oder der Vorsteher des Präsidialdepartements nach
 Anhörung der oder des Datenschutzbeauftragten des Kantons Basel-Stadt die in Abs. 3 und 4 genann ten Fristen verlängern.
@@ -311,7 +317,17 @@ auf diese Publikation von der zentralen Statistikstelle aufbereitet wurde, hat d
 Publikation unaufgefordert ein Belegexemplar abzuliefern.
 1
 
+4)
+
+Fassung vom 24. August 2021, in Kraft seit 2. September 2021 (KB 28.08.2021)
+
+4
+
+Statistikverordnung
+
 § 14
+
+453.210
 
 Diffusion von Statistikergebnissen
 
@@ -326,12 +342,6 @@ b)
 ein zentrales Online-Diffusionssystem, das statistische Ergebnisse und Metadaten aus den
 damit verbundenen Datenbanken in Ausprägungen für verschiedene Zielgruppen zugänglich macht.
 1
-
-4
-
-Statistikverordnung
-
-453.210
 
 Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die öffentliche Statis tik (StatG) vom 21. Mai 2014 auf den 1. Juli 2015 wirksam.
 
