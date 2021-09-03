@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "453.100"
 title: "Verordnung über das kantonale Gebäude- und Wohnungsregister und das kantonale Gebäudemodell"
 lang: "de"
-version: "2021-09-02"
-source: "https://www.lexfind.ch/tolv/210100/de"
+version: "2021-09-04"
+source: "https://www.lexfind.ch/tolv/240689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4688"
 format: "pdf"
 ---
@@ -99,9 +99,9 @@ Die zentrale Statistikstelle führt das GWR-BS basierend auf dem Merkmalskatalog
 Für die zusätzlichen Informationen gemäss § 4 Abs. 2 führt die zentrale Statistikstelle einen eigenen
 Merkmalskatalog. Sie aktualisiert den Merkmalskatalog jährlich und publiziert ihn auf ihrer Internetseite.
 3
-Merkmale, die Daten eines anderen öffentlichen Organs betreffen, werden nach Anhörung ebendes sen durch die Vorsteherin oder den Vorsteher des Präsidialdepartements beschlossen.
+Merkmale, die Daten eines anderen öffentlichen Organs betreffen, werden nach Anhörung ebendessen durch die Vorsteherin oder den Vorsteher des Präsidialdepartements beschlossen.
 4
-Die zentrale Statistikstelle arbeitet bezüglich der zusätzlichen Informationen und deren Spezifizierun gen mit den unter § 6 aufgeführten Stellen zusammen und legt nach deren Anhörung die Qualitätsanforderungen fest.
+Die zentrale Statistikstelle arbeitet bezüglich der zusätzlichen Informationen und deren Spezifizierungen mit den unter § 6 aufgeführten Stellen zusammen und legt nach deren Anhörung die Qualitätsanforderungen fest.
 1
 2
 
@@ -214,8 +214,7 @@ Wohnungsidentifikatoren von Dritten.
 3
 
 Eine Information nach den Abs. 1-3 kann in Merkmale unterteilt werden.
-Die Merkmale und Ausprägungen, Nomenklaturen und Kodierungen der gemäss Art. 8 Abs. 1-3
-VGWR zu führenden Informationen richten sich nach dem Merkmalskatalog des Bundesamtes für Statistik gemäss Art. 3 Abs. 1 VGWR.
+Die Merkmale und Ausprägungen, Nomenklaturen und Kodierungen der gemäss Art. 8 Abs. 1-3 VGWR zu führenden Informationen richten sich nach dem Merkmalskatalog des Bundesamtes für Statistik gemäss Art. 3 Abs. 1 VGWR.
 6
 Die Merkmale und Ausprägungen, Nomenklaturen und Kodierungen der zusätzlichen Informationen
 in den Abs. 1-3 richten sich nach dem Merkmalskatalog der zentralen Statistikstelle gemäss § 5 Abs. 2
@@ -324,7 +323,7 @@ Registerharmonisierungsverordnung
 
 Zuständigkeiten
 
-Die Konferenz für Organisation und Informatik (KOI) beschliesst den Inhalt des kantonalen Gebäu demodells.
+Die Konferenz für Organisation und Informatik (KOI) beschliesst den Inhalt des kantonalen Gebäudemodells.
 2
 Das Grundbuch- und Vermessungsamt des Bau- und Verkehrsdepartements ist als zuständige Stelle
 für die Koordination und Weiterentwicklung des kantonalen Gebäudemodells zuständig.
@@ -362,9 +361,63 @@ Gebäudemodells von einem öffentlichen Organ im Rahmen seiner gesetzlichen Aufg
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am fünften Tag nach der Publikation in Kraft. Auf den
-gleichen Zeitpunkt wird die Verordnung über die Einführung des Bundesgesetzes über die Harmoni sierung der Einwohnerregister und anderer amtlicher Personenregister im Kanton Basel-Stadt (Regis terharmonisierungsverordnung, EV RHG) vom 23. Dezember 2008 aufgehoben.
+gleichen Zeitpunkt wird die Verordnung über die Einführung des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister im Kanton Basel-Stadt (Regis terharmonisierungsverordnung, EV RHG) vom 23. Dezember 2008 aufgehoben.
 
 5
+
+453.100
+
+Registerharmonisierungsverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+24.08.2021
+
+02.09.2021
+
+Erlass
+
+Erstfassung
+
+KB 28.08.2021
+
+6
+
+453.100
+
+Registerharmonisierungsverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+24.08.2021
+
+02.09.2021
+
+Erstfassung
+
+KB 28.08.2021
+
+7
 
 VGWR BS
 
