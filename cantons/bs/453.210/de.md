@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "453.210"
 title: "Verordnung über die öffentliche Statistik"
 lang: "de"
-version: "2021-09-02"
-source: "https://www.lexfind.ch/tolv/210101/de"
+version: "2021-09-04"
+source: "https://www.lexfind.ch/tolv/241028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5213"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Ist nicht die zentrale Statistikstelle für die Durchführung oder Koordination 
 zuständig, informiert das zuständige öffentliche Organ die zentrale Statistikstelle.
 3
 Die zentrale Statistikstelle ist die kantonal zuständige Stelle gemäss Art. 9 des Bundesgesetzes über
-die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) vom 23. Juni 2006. 2)
+die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) vom 23. Juni 2006. *
 1
 
 § 4
@@ -70,16 +70,14 @@ Sie sorgt für die zahlenbasierte Dokumentation der gesellschaftlichen, wirtscha
 Aufbereitung und Vermittlung.
 3
 Sie unterstützt öffentliche Organe bei deren Aufgabenerfüllung, indem sie statistische Informationen
-bereitstellt und individuelle Auswertungen durchführt, oder indem sie für die öffentlichen Organe wei tere Dienstleistungen erbringt wie Beratung oder Stichprobenziehungen.
+bereitstellt und individuelle Auswertungen durchführt, oder indem sie für die öffentlichen Organe weitere Dienstleistungen erbringt wie Beratung oder Stichprobenziehungen.
 4
 Sie führt das Gebäude- und Wohnungsregister (GWR) des Kantons Basel-Stadt.
 1
 
 1)
-2)
 
 SG 453.200.
-Eingefügt am 24. August 2021, in Kraft seit 2. September 2021 (KB 28.08.2021)
 
 1
 
@@ -224,8 +222,7 @@ a)
 Stadtteilbefragungen: Befragungen im Rahmen von Stadtteilentwicklungsprojekten von
 ausgewählten natürlichen und juristischen Personen zu Fragen, welche die Auswirkungen
 von Stadtteilentwicklungsprojekten betreffen nach Bedarf.
-3)
-b)
+b) *
 Kulturpublikumsbefragung: Befragung von Nutzerinnen und Nutzern von Kulturinstitutionen zu ihrem Nutzungsverhalten nach Bedarf.
 
 § 8
@@ -242,26 +239,23 @@ Der Regierungsrat kann auf begründeten Antrag des betroffenen Departements Ausn
 Anbietepflicht an die zentrale Statistikstelle beschliessen.
 1
 
-3)
-
-Eingefügt am 22. Dezember 2015, wirksam seit 31. Dezember 2015 (KB 30.12.2015)
-
-3
-
-Statistikverordnung
-
 § 9
-
-453.210
 
 Datenlieferungen
 
 Öffentliche Organe liefern der zentralen Statistikstelle sämtliche Daten, die für die Tätigkeitsgebiete
 der öffentlichen Statistik im Kanton erforderlich sind und im Statistikprogramm aufgeführt sind.
-2
+1
+
+3
+
+Statistikverordnung
+
+453.210
+
 Die Kosten für die Bereitstellung und die Lieferung der erforderlichen Daten trägt das öffentliche Organ selbst. In besonderen Fällen kann sich die zentrale Statistikstelle an den Kosten beteiligen oder die
 Bereitstellung der Informatikschnittstelle übernehmen.
-1
+2
 
 § 10
 
@@ -269,8 +263,7 @@ Informations- und Konsultationspflicht für öffentliche Organe
 
 Öffentliche Organe informieren die zentrale Statistikstelle frühzeitig, wenn sie einen Neu- oder Umbau von systematischen Datensammlungen planen.
 2
-Öffentliche Organe konsultieren die zentrale Statistikstelle frühzeitig, wenn sie eine Umfrage oder
-eine Kundenbefragung planen.
+Öffentliche Organe konsultieren die zentrale Statistikstelle frühzeitig, wenn sie eine Umfrage oder eine Kundenbefragung planen.
 3
 Die zentrale Statistikstelle kann im Rahmen des Konsultationsverfahrens gemäss Abs. 2 Empfehlungen abgeben.
 1
@@ -301,7 +294,7 @@ Spätestens nach Ablauf einer Frist von 12 Jahren nach der Erstellung eines Stat
 die zugrundeliegenden Rohdaten aus den Beständen der zentralen Statistikstelle gelöscht.
 4
 Spätestens nach Ablauf einer Frist von 30 Jahren nach Erstellung eines Statistikproduktes werden die
-Identifikatoren der zugrundeliegenden Basisdaten aus den Beständen der zentralen Statistikstelle ge löscht. 4)
+Identifikatoren der zugrundeliegenden Basisdaten aus den Beständen der zentralen Statistikstelle gelöscht. *
 5
 In begründeten Einzelfällen kann die Vorsteherin oder der Vorsteher des Präsidialdepartements nach
 Anhörung der oder des Datenschutzbeauftragten des Kantons Basel-Stadt die in Abs. 3 und 4 genann ten Fristen verlängern.
@@ -317,35 +310,146 @@ auf diese Publikation von der zentralen Statistikstelle aufbereitet wurde, hat d
 Publikation unaufgefordert ein Belegexemplar abzuliefern.
 1
 
-4)
-
-Fassung vom 24. August 2021, in Kraft seit 2. September 2021 (KB 28.08.2021)
-
-4
-
-Statistikverordnung
-
 § 14
-
-453.210
 
 Diffusion von Statistikergebnissen
 
 Die zentrale Statistikstelle veröffentlicht die wichtigsten statistischen Ergebnisse und Grundlagen
 über geeignete Kanäle wie Elektronische Medien, Pressemitteilungen, Print-Publikationen, maschinell
 lesbare Datenträger und Datenbanken.
+1
+
+4
+
+Statistikverordnung
 2
+
+453.210
+
 Sie führt:
 a)
 eine integrierte und strukturierte Sammlung statistischer und georeferenzierter Daten (Datawarehouse);
 b)
 ein zentrales Online-Diffusionssystem, das statistische Ergebnisse und Metadaten aus den
 damit verbundenen Datenbanken in Ausprägungen für verschiedene Zielgruppen zugänglich macht.
-1
 
 Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die öffentliche Statis tik (StatG) vom 21. Mai 2014 auf den 1. Juli 2015 wirksam.
 
 5
+
+453.210
+
+Statistikverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.05.2015
+
+01.07.2015
+
+Erlass
+
+Erstfassung
+
+KB 23.05.2015
+
+22.12.2015
+
+31.12.2015
+
+§ 7 Abs. 3, lit. b)
+
+eingefügt
+
+KB 30.12.2015
+
+24.08.2021
+
+02.09.2021
+
+§ 3 Abs. 3
+
+eingefügt
+
+KB 28.08.2021
+
+24.08.2021
+
+02.09.2021
+
+§ 12 Abs. 4
+
+geändert
+
+KB 28.08.2021
+
+6
+
+453.210
+
+Statistikverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+12.05.2015
+
+01.07.2015
+
+Erstfassung
+
+KB 23.05.2015
+
+§ 3 Abs. 3
+
+24.08.2021
+
+02.09.2021
+
+eingefügt
+
+KB 28.08.2021
+
+§ 7 Abs. 3, lit. b)
+
+22.12.2015
+
+31.12.2015
+
+eingefügt
+
+KB 30.12.2015
+
+§ 12 Abs. 4
+
+24.08.2021
+
+02.09.2021
+
+geändert
+
+KB 28.08.2021
+
+7
 
 Statistikverordnung
 
