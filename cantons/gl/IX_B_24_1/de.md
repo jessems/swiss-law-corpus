@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/24/1"
 title: "Kantonales Geldspielgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/24/1/versions/2200/show_as_json"
+version: "2021-09-05"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/24/1/versions/2245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6868"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonales Geldspielgesetz
 
 (KGG)
 
-Vom 23.09.2020 (Stand 01.01.2021)
+Vom 05.09.2021 (Stand 05.09.2021)
 
-Der Landrat,
+Die Landsgemeinde,
 
-gestützt auf Artikel 89 Absatz 1 Buchstabe f in Verbindung mit Artikel 69 Absatz 1 der Verfassung des Kantons Glarus[^1], Artikel 28, 32 Absatz 1, 41 Absatz 1, 85, 107 Absatz 2, 122 Absatz 1 und 125 ff. des Bundesgesetzes über Geldspiele (BGS)[^2],
+gestützt auf Artikel 69 Absatz 1 der Verfassung des Kantons Glarus[^1], Artikel 28, 32 Absatz 1, 41 Absatz 1, 85, 107 Absatz 2, 122 Absatz 1 und 125 ff. des Bundesgesetzes über Geldspiele (BGS)[^2],
 
 erlässt:
 
@@ -176,7 +176,7 @@ erlässt:
 
 # 7. Rechtsschutz
 
-###### Art. 20 Entscheide über die Verwendung der Reingewinne von Gross- spielen
+###### Art. 20 Entscheide über die Verwendung der Reingewinne von Grossspielen
 
 <sup>1</sup> Der Rechtsschutz richtet sich vorbehältlich Absatz 2 nach dem Gesetz über die Verwaltungsrechtspflege[^3].
 
@@ -190,19 +190,19 @@ erlässt:
 
 <sup>2</sup> Die Rückerstattung von Mitteln aus den Fonds richtet sich nach neuem Recht.
 
-SBE 2020 43
+SBE 2021 20
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 23.09.2020 | 01.01.2021 | Erlass | Erstfassung | SBE 2020 43 |
+| 05.09.2021 | 05.09.2021 | Erlass | Erstfassung | SBE 2021 20 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 23.09.2020 | 01.01.2021 | Erstfassung | SBE 2020 43 |
+| Erlass | 05.09.2021 | 05.09.2021 | Erstfassung | SBE 2021 20 |
 
 [^1]: GS I A/1/1
 [^2]: SR 935.51
