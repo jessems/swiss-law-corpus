@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-07-10"
-source: "https://www.lexfind.ch/tolv/207629/de"
+version: "2021-09-06"
+source: "https://www.lexfind.ch/tolv/208565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 13. Oktober 2020 (Stand 10. Juli 2021)
+vom 13. Oktober 2020 (Stand 6. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 20212 und § 54 Absatz 1
@@ -74,9 +74,17 @@ Einrichtungen und Betriebe *
 
 …*
 
+§ 3abis *
+
+Schutzkonzept in Bildungseinrichtungen
+Die Bildungseinrichtungen der obligatorischen Schule und der Sekundarstufe II müssen ein Schutzkonzept gemäss Artikel 10 der Covid-19-Verordnung besondere Lage
+vom 23. Juni 20214 erarbeiten und umsetzen. Für die öffentlichen Schulen regelt das
+Bildungs- und Kulturdepartement das Nähere in einer Weisung.
+1
+
 § 3b *
 
-Bildungseinrichtungen
+Testen in Bildungseinrichtungen *
 Die kommunalen Sekundarschulen, die kantonalen Gymnasien und Fachmittelschulen
 sowie das Fach- und Wirtschaftsmittelschulzentrum Luzern sind verpflichtet, für Lernende und Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2
 durchzuführen.
@@ -89,6 +97,27 @@ Die Teilnahme an den Tests ist für die Lernenden und die Lehrpersonen freiwilli
 3
 
 Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
+
+§ 3c *
+
+Maskenpflicht in Bildungseinrichtungen
+Die Lernenden der 5. und 6. Klassen der Primarschule und die Lernenden der Sekundarstufe I und II, die Lehrpersonen und Fachpersonen der schulischen Dienste sowie
+Dritte müssen in den Innenräumen der Bildungseinrichtungen eine Gesichtsmaske tragen.
+1
+
+4
+
+SR 818.101.26
+
+Nr. 835a
+
+3
+
+2
+
+Von der Pflicht zum Tragen einer Gesichtsmaske ausgenommen sind Personen, die
+nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe gilt Artikel
+5 Absatz 1b Covid-19-Verordnung besondere Lage5.
 
 § 4*
 
@@ -115,10 +144,6 @@ Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
 
 …
 
-Nr. 835a
-
-3
-
 § 7*
 
 …
@@ -137,8 +162,15 @@ und Arbeitnehmern *
 § 9
 1
 
+5
+
 Strafbarkeit
 Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
+SR 818.101.26
+
+4
+
+Nr. 835a
 
 § 10
 1
@@ -156,9 +188,9 @@ Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
 
 Der § 3b gilt bis 1. Oktober 2021. *
 
-4
-
 Nr. 835a
+
+5
 
 Änderungstabelle - nach Paragraf
 Element
@@ -206,7 +238,10 @@ Titel 2
 § 3a
 § 3a Abs. 1
 § 3a Abs. 2
+§ 3abis
 § 3b
+§ 3b
+§ 3c
 §4
 § 4a
 § 4a
@@ -228,9 +263,6 @@ Titel 3a
 § 8a
 § 8a
 § 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 2
-§ 10 Abs. 2bis
 
 06.07.2021
 20.10.2020
@@ -265,7 +297,10 @@ Titel 3a
 28.05.2021
 29.10.2020
 29.10.2020
+02.09.2021
 15.04.2021
+02.09.2021
+02.09.2021
 20.10.2020
 11.12.2020
 06.07.2021
@@ -287,9 +322,6 @@ Titel 3a
 11.12.2020
 19.01.2021
 11.12.2020
-23.10.2020
-29.10.2020
-11.12.2020
 
 10.07.2021
 21.10.2020
@@ -324,7 +356,10 @@ Titel 3a
 01.06.2021
 31.10.2020
 31.10.2020
+06.09.2021
 01.05.2021
+06.09.2021
+06.09.2021
 21.10.2020
 12.12.2020
 10.07.2021
@@ -346,9 +381,6 @@ Titel 3a
 12.12.2020
 23.01.2021
 12.12.2020
-24.10.2020
-31.10.2020
-12.12.2020
 
 geändert
 geändert
@@ -384,6 +416,9 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+eingefügt
+Titel geändert
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -405,9 +440,6 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
-eingefügt
-aufgehoben
-eingefügt
 
 Fundstelle G
 K 2020 3305 | G 2020074
@@ -444,7 +476,10 @@ G 2020-080
 G 2021-038
 G 2020-080
 G 2020-080
+G 2021-059
 G 2021-030
+G 2021-059
+G 2021-059
 G 2020-075
 G 2020-098
 G 2021-052
@@ -466,23 +501,26 @@ G 2020-098
 G 2020-098
 G 2021-009
 G 2020-098
-G 2020-076
-G 2020-080
-G 2020-098
+
+6
+Element
+§ 10 Abs. 2
+§ 10 Abs. 2
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2bis
+§ 10 Abs. 2ter
+§ 10 Abs. 2ter
 
 Nr. 835a
-Element
-§ 10 Abs. 2bis
-§ 10 Abs. 2bis
-§ 10 Abs. 2bis
-§ 10 Abs. 2bis
-§ 10 Abs. 2bis
-§ 10 Abs. 2bis
-§ 10 Abs. 2ter
-§ 10 Abs. 2ter
-
-5
 Beschlussdatum
+23.10.2020
+29.10.2020
+11.12.2020
 19.01.2021
 25.02.2021
 30.03.2021
@@ -493,6 +531,9 @@ Beschlussdatum
 06.07.2021
 
 Inkrafttreten
+24.10.2020
+31.10.2020
+12.12.2020
 23.01.2021
 01.03.2021
 01.04.2021
@@ -503,6 +544,9 @@ Inkrafttreten
 10.07.2021
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -513,6 +557,9 @@ eingefügt
 geändert
 
 Fundstelle G
+G 2020-076
+G 2020-080
+G 2020-098
 G 2021-009
 G 2021-012
 G 2021-019
@@ -522,9 +569,9 @@ G 2021-052
 G 2021-030
 G 2021-052
 
-6
-
 Nr. 835a
+
+7
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -836,7 +883,7 @@ G 2021-032
 G 2021-038
 G 2021-038
 
-Nr. 835a
+8
 Beschlussdatum
 28.05.2021
 28.05.2021
@@ -846,8 +893,11 @@ Beschlussdatum
 06.07.2021
 06.07.2021
 06.07.2021
+02.09.2021
+02.09.2021
+02.09.2021
 
-7
+Nr. 835a
 Inkrafttreten
 01.06.2021
 01.06.2021
@@ -857,6 +907,9 @@ Inkrafttreten
 10.07.2021
 10.07.2021
 10.07.2021
+06.09.2021
+06.09.2021
+06.09.2021
 
 Element
 § 3a
@@ -867,6 +920,9 @@ Ingress
 §5
 § 10 Abs. 2bis
 § 10 Abs. 2ter
+§ 3abis
+§ 3b
+§ 3c
 
 Änderung
 aufgehoben
@@ -877,6 +933,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+Titel geändert
+eingefügt
 
 Fundstelle G
 G 2021-038
@@ -887,3 +946,6 @@ G 2021-052
 G 2021-052
 G 2021-052
 G 2021-052
+G 2021-059
+G 2021-059
+G 2021-059
