@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Internationales Übereinkommen vom 20. Dezember 2006 zum Schutz aller Personen vor dem Verschwindenlassen"
 lang: "de"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20200504/de/xml/fedlex-data-admin-ch-eli-cc-2016-757-20200504-de-xml-1.xml"
+version: "2021-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20210906/de/xml/fedlex-data-admin-ch-eli-cc-2016-757-20210906-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 2. Dezember 2016
 
 In Kraft getreten für die Schweiz am 1. Januar 2017
 
-(Stand am 4. Mai 2020)
+(Stand am 6. September 2021)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -487,14 +487,14 @@ Dieses Übereinkommen lässt die Bestimmungen des humanitären Völkerrechts ein
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 4. Mai 2020
+Geltungsbereich am 6. September 2021
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 8. November | 2007 | 23. Dezember | 2010 |
 | Argentinien | 14. Dezember | 2007 | 23. Dezember | 2010 |
 | Armenien | 24. Januar | 2011 | 23. Februar | 2011 |
-| Belgien | 2. Juni | 2011 | 2. Juli | 2011 |
+| Belgien** | 2. Juni | 2011 | 2. Juli | 2011 |
 | Belize | 14. August | 2015 B | 13. September | 2015 |
 | Benin | 2. November | 2017 | 2. Dezember | 2017 |
 | Bolivien | 17. Dezember | 2008 | 23. Dezember | 2010 |
@@ -503,11 +503,11 @@ Geltungsbereich am 4. Mai 2020
 | Burkina Faso | 3. Dezember | 2009 | 23. Dezember | 2010 |
 | Chile | 8. Dezember | 2009 | 23. Dezember | 2010 |
 | Costa Rica | 16. Februar | 2012 | 17. März | 2012 |
-| Deutschland* | 24. September | 2009 | 23. Dezember | 2010 |
+| Deutschland* ** | 24. September | 2009 | 23. Dezember | 2010 |
 | Dominica | 13. Mai | 2019 B | 12. Juni | 2019 |
 | Ecuador | 20. Oktober | 2009 | 23. Dezember | 2010 |
 | Fidschi* | 19. August | 2019 B | 18. September | 2019 |
-| Frankreich | 23. September | 2008 | 23. Dezember | 2010 |
+| Frankreich** | 23. September | 2008 | 23. Dezember | 2010 |
 | Gabun | 19. Januar | 2011 | 18. Februar | 2011 |
 | Gambia | 28. September | 2018 | 28. Oktober | 2018 |
 | Griechenland | 9. Juli | 2015 | 8. August | 2015 |
@@ -529,33 +529,35 @@ Geltungsbereich am 4. Mai 2020
 | Mexiko | 18. März | 2008 | 23. Dezember | 2010 |
 | Mongolei | 12. Februar | 2015 | 14. März | 2015 |
 | Montenegro | 20. September | 2011 | 20. Oktober | 2011 |
-| Niederlande | 23. März | 2011 | 22. April | 2011 |
+| Niederlande** | 23. März | 2011 | 22. April | 2011 |
 | Aruba | 21. Dezember | 2017 | 21. Dezember | 2017 |
 | Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 23. März | 2011 | 22. April | 2011 |
 | Niger | 24. Juli | 2015 | 23. August | 2015 |
 | Nigeria | 27. Juli | 2009 B | 23. Dezember | 2010 |
 | Norwegen* | 22. August | 2019 | 21. September | 2019 |
+| Oman* | 12. Juni | 2020 B | 12. Juli | 2020 |
 | Österreich | 7. Juni | 2012 | 7. Juli | 2012 |
 | Panama | 24. Juni | 2011 | 24. Juli | 2011 |
 | Paraguay | 3. August | 2010 | 23. Dezember | 2010 |
 | Peru | 26. September | 2012 B | 26. Oktober | 2012 |
-| Portugal | 27. Januar | 2014 | 26. Februar | 2014 |
+| Portugal** | 27. Januar | 2014 | 26. Februar | 2014 |
 | Sambia | 4. April | 2011 | 4. Mai | 2011 |
 | Samoa | 27. November | 2012 | 27. Dezember | 2012 |
-| Schweiz* | 2. Dezember | 2016 | 1. Januar | 2017 |
+| Schweiz* ** | 2. Dezember | 2016 | 1. Januar | 2017 |
 | Senegal | 11. Dezember | 2008 | 23. Dezember | 2010 |
 | Serbien | 18. Mai | 2011 | 17. Juni | 2011 |
 | Seychellen | 18. Januar | 2017 B | 17. Februar | 2017 |
 | Slowakei | 15. Dezember | 2014 | 14. Januar | 2015 |
 | Spanien | 24. September | 2009 | 23. Dezember | 2010 |
 | Sri Lanka | 25. Mai | 2016 | 24. Juni | 2016 |
+| Sudan* | 10. August | 2021 B | 9. September | 2021 |
 | Togo | 21. Juli | 2014 | 20. August | 2014 |
 | Tschechische Republik | 8. Februar | 2017 | 10. März | 2017 |
 | Tunesien | 29. Juni | 2011 | 29. Juli | 2011 |
 | Ukraine* | 14. August | 2015 B | 13. September | 2015 |
 | Uruguay | 4. März | 2009 | 23. Dezember | 2010 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 B | 10. November | 2016 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärungen
 
@@ -567,7 +569,7 @@ Erklärungen
 
 # Staaten, die nach Artikel 31 und 32 des Übereinkommens erklärt haben, die Zuständigkeit des Ausschusses zur Entgegennahme und Prüfung von Mitteilungen anzuerkennen
 
-| Albanien Argentinien Belgien Bosnien und Herzegowina Chile Deutschland Ecuador Frankreich Japan (Art. 32) Litauen Mali Montenegro | Niederlande und Karibische Gebiete <br> (Bonaire, Sint Eustatius und Saba) Österreich Peru (Art. 31) Portugal Schweiz Serbien Slowakei Spanien Sri Lanka (Art. 32) Ukraine Uruguay |
+| Albanien Argentinien Belgien Bosnien und Herzegowina Chile Deutschland Ecuador Frankreich Japan (Art. 32) Litauen Mali Mexiko (Art. 31) Montenegro | Niederlande und Karibische Gebiete <br> (Bonaire, Sint Eustatius und Saba) Österreich Peru (Art. 31) Portugal Schweiz Serbien Slowakei Spanien Sri Lanka (Art. 32) Tschechische Republik Ukraine Uruguay |
 |---|---|
 
 [^1]: AS 2016 4687

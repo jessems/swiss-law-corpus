@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Convenzione internazionale del 20 dicembre 2006 per la protezione di tutte le persone dalla sparizione forzata"
 lang: "it"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20200504/it/xml/fedlex-data-admin-ch-eli-cc-2016-757-20200504-it-xml-1.xml"
+version: "2021-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20210906/it/xml/fedlex-data-admin-ch-eli-cc-2016-757-20210906-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 2 dicembre 2016
 
 Entrata in vigore per la Svizzera il 1° gennaio 2017
 
-(Stato 4 maggio 2020)
+(Stato 6 settembre 2021)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -485,17 +485,17 @@ La presente Convenzione non pregiudica le disposizioni del diritto internazional
 
 <sup>2.</sup> Il Segretario generale delle Nazioni Unite trasmette una copia certificata conforme della presente Convenzione a tutti gli Stati menzionati nell’articolo 38.
 
-*(Seguono le firme)*
+(Seguono le firme)
 
-Campo d’applicazione il 4 maggio 2020
+Campo d’applicazione il 6 settembre 2021
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 8 novembre | 2007 | 23 dicembre | 2010 |
 | Argentina | 14 dicembre | 2007 | 23 dicembre | 2010 |
 | Armenia | 24 gennaio | 2011 | 23 febbraio | 2011 |
 | Austria | 7 giugno | 2012 | 7 luglio | 2012 |
-| Belgio | 2 giugno | 2011 | 2 luglio | 2011 |
+| Belgio*<sup>*</sup> | 2 giugno | 2011 | 2 luglio | 2011 |
 | Belize | 14 agosto | 2015 A | 13 settembre | 2015 |
 | Benin | 2 novembre | 2017 | 2 dicembre | 2017 |
 | Bolivia | 17 dicembre | 2008 | 23 dicembre | 2010 |
@@ -511,10 +511,10 @@ Campo d’applicazione il 4 maggio 2020
 | Dominica | 13 maggio | 2019 A | 12 giugno | 2019 |
 | Ecuador | 20 ottobre | 2009 | 23 dicembre | 2010 |
 | Figi<sup>*</sup> | 19 agosto | 2019 A | 18 settembre | 2019 |
-| Francia | 23 settembre | 2008 | 23 dicembre | 2010 |
+| Francia** | 23 settembre | 2008 | 23 dicembre | 2010 |
 | Gabon | 19 gennaio | 2011 | 18 febbraio | 2011 |
 | Gambia | 28 settembre | 2018 | 28 ottobre | 2018 |
-| Germania<sup>*</sup> | 24 settembre | 2009 | 23 dicembre | 2010 |
+| Germania* ** | 24 settembre | 2009 | 23 dicembre | 2010 |
 | Giappone | 23 luglio | 2009 | 23 dicembre | 2010 |
 | Grecia | 9 luglio | 2015 | 8 agosto | 2015 |
 | Honduras | 1° aprile | 2008 | 23 dicembre | 2010 |
@@ -534,13 +534,14 @@ Campo d’applicazione il 4 maggio 2020
 | Niger | 24 luglio | 2015 | 23 agosto | 2015 |
 | Nigeria | 27 luglio | 2009 A | 23 dicembre | 2010 |
 | Norvegia<sup>*</sup> | 22 agosto | 2019 | 21 settembre | 2019 |
-| Paesi Bassi | 23 marzo | 2011 | 22 aprile | 2011 |
+| Oman* | 12 giugno | 2020 A | 12 luglio | 2020 |
+| Paesi Bassi** | 23 marzo | 2011 | 22 aprile | 2011 |
 | Aruba | 21 dicembre | 2017 | 21 dicembre | 2017 |
 | Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 23 marzo | 2011 | 22 aprile | 2011 |
 | Panama | 24 giugno | 2011 | 24 luglio | 2011 |
 | Paraguay | 3 agosto | 2010 | 23 dicembre | 2010 |
 | Perù | 26 settembre | 2012 A | 26 ottobre | 2012 |
-| Portogallo | 27 gennaio | 2014 | 26 febbraio | 2014 |
+| Portogallo** | 27 gennaio | 2014 | 26 febbraio | 2014 |
 | Rep. Centrafricana | 11 ottobre | 2016 A | 10 novembre | 2016 |
 | Samoa | 27 novembre | 2012 | 27 dicembre | 2012 |
 | Seicelle | 18 gennaio | 2017 A | 17 febbraio | 2017 |
@@ -549,13 +550,14 @@ Campo d’applicazione il 4 maggio 2020
 | Slovacchia | 15 dicembre | 2014 | 14 gennaio | 2015 |
 | Spagna | 24 settembre | 2009 | 23 dicembre | 2010 |
 | Sri Lanka | 25 maggio | 2016 | 24 giugno | 2016 |
-| Svizzera<sup>*</sup> | 2 dicembre | 2016 | 1 gennaio | 2017 |
+| Sudan* | 10 agosto | 2021 A | 9 settembre | 2021 |
+| Svizzera* ** | 2 dicembre | 2016 | 1° gennaio | 2017 |
 | Togo | 21 luglio | 2014 | 20 agosto | 2014 |
 | Tunisia | 29 giugno | 2011 | 29 luglio | 2011 |
 | Ucraina<sup>*</sup> | 14 agosto | 2015 A | 13 settembre | 2015 |
 | Uruguay | 4 marzo | 2009 | 23 dicembre | 2010 |
 | Zambia | 4 aprile | 2011 | 4 maggio | 2011 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org <br>o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 Dichiarazioni
 
@@ -565,7 +567,7 @@ Dichiarazioni
 
 2. Conformemente all’articolo 32 della Convenzione, la Svizzera riconosce la competenza del Comitato sulle sparizioni forzate a ricevere ed esaminare comunicazioni in cui uno Stato parte lamenta che un altro Stato parte non sta adempiendo agli obblighi derivanti dalla Convenzione.
 
-# Stati che hanno dichiarato di riconoscere la competenza del Comitato sulle sparizioni forzate, conformemente agli articoli 31 e 32 della Convenzione
+Stati che hanno dichiarato di riconoscere la competenza del Comitato sulle sparizioni forzate, conformemente agli articoli 31 e 32 della Convenzione
 
 Albania
 
@@ -591,6 +593,8 @@ Lituania
 
 Mali
 
+Messico (art. 31)
+
 Montenegro
 
 Paesi Bassi e Parte caraibica (Bonaire, Sant’Eustachio e Saba)
@@ -598,6 +602,8 @@ Paesi Bassi e Parte caraibica (Bonaire, Sant’Eustachio e Saba)
 Perù (art. 31)
 
 Portogallo
+
+Repubblica Ceca
 
 Serbia
 
