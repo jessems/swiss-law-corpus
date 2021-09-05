@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-07-10"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3764/show_as_json"
+version: "2021-09-06"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 10.07.2021)
+vom 13.10.2020 (Stand 06.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,13 +47,23 @@ beschliesst:
 
 ###### § 3a \* … \*
 
-###### § 3b \* Bildungseinrichtungen
+###### § 3a<sup>bis</sup> \* Schutzkonzept in Bildungseinrichtungen
+
+<sup>1</sup> Die Bildungseinrichtungen der obligatorischen Schule und der Sekundarstufe II müssen ein Schutzkonzept gemäss Artikel 10 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^4] erarbeiten und umsetzen. Für die öffentlichen Schulen regelt das Bildungs- und Kulturdepartement das Nähere in einer Weisung.
+
+###### § 3b \* Testen in Bildungseinrichtungen \*
 
 <sup>1</sup> Die kommunalen Sekundarschulen, die kantonalen Gymnasien und Fachmittelschulen sowie das Fach- und Wirtschaftsmittelschulzentrum Luzern sind verpflichtet, für Lernende und Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2 durchzuführen.
 
 <sup>2</sup> Die Teilnahme an den Tests ist für die Lernenden und die Lehrpersonen freiwillig.
 
 <sup>3</sup> Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
+
+###### § 3c \* Maskenpflicht in Bildungseinrichtungen
+
+<sup>1</sup> Die Lernenden der 5. und 6. Klassen der Primarschule und die Lernenden der Sekundarstufe I und II, die Lehrpersonen und Fachpersonen der schulischen Dienste sowie Dritte müssen in den Innenräumen der Bildungseinrichtungen eine Gesichtsmaske tragen.
+
+<sup>2</sup> Von der Pflicht zum Tragen einer Gesichtsmaske ausgenommen sind Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe gilt Artikel 5 Absatz 1b Covid-19-Verordnung besondere Lage[^5].
 
 ###### § 4 \* …
 
@@ -133,7 +143,10 @@ K 2020 3305 | G 2020-074
 | § 3a | 28.05.2021 | 01.06.2021 | aufgehoben | G 2021-038 |
 | § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 | § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
+| § 3a<sup>bis</sup> | 02.09.2021 | 06.09.2021 | eingefügt | G 2021-059 |
 | § 3b | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
+| § 3b | 02.09.2021 | 06.09.2021 | Titel geändert | G 2021-059 |
+| § 3c | 02.09.2021 | 06.09.2021 | eingefügt | G 2021-059 |
 | § 4 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 4a | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 4a | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
@@ -238,7 +251,12 @@ K 2020 3305 | G 2020-074
 | 06.07.2021 | 10.07.2021 | § 5 | aufgehoben | G 2021-052 |
 | 06.07.2021 | 10.07.2021 | § 10 Abs. 2<sup>bis</sup> | aufgehoben | G 2021-052 |
 | 06.07.2021 | 10.07.2021 | § 10 Abs. 2<sup>ter</sup> | geändert | G 2021-052 |
+| 02.09.2021 | 06.09.2021 | § 3a<sup>bis</sup> | eingefügt | G 2021-059 |
+| 02.09.2021 | 06.09.2021 | § 3b | Titel geändert | G 2021-059 |
+| 02.09.2021 | 06.09.2021 | § 3c | eingefügt | G 2021-059 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SRL Nr. 800
+[^4]: SR 818.101.26
+[^5]: SR 818.101.26
