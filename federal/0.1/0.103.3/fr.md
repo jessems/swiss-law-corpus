@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Convention internationale du 20 décembre 2006 pour la protection de toutes les personnes contre les disparitions forcées"
 lang: "fr"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20200504/fr/xml/fedlex-data-admin-ch-eli-cc-2016-757-20200504-fr-xml-1.xml"
+version: "2021-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20210906/fr/xml/fedlex-data-admin-ch-eli-cc-2016-757-20210906-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 2 décembre 2016
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2017
 
-(Etat le 4 mai 2020)
+(Etat le 6 septembre 2021)
 
 Les États Parties à la présente Convention,
 
@@ -485,16 +485,16 @@ La présente Convention est sans préjudice des dispositions du droit internatio
 
 (Suivent les signatures)
 
-Champ d’application le 4 mai 2020
+Champ d’application le 6 septembre 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 8 novembre | 2007 | 23 décembre | 2010 |
-| Allemagne* | 24 septembre | 2009 | 23 décembre | 2010 |
+| Allemagne* ** | 24 septembre | 2009 | 23 décembre | 2010 |
 | Argentine | 14 décembre | 2007 | 23 décembre | 2010 |
 | Arménie | 24 janvier | 2011 | 23 février | 2011 |
 | Autriche | 7 juin | 2012 | 7 juillet | 2012 |
-| Belgique | 2 juin | 2011 | 2 juillet | 2011 |
+| Belgique** | 2 juin | 2011 | 2 juillet | 2011 |
 | Belize | 14 août | 2015 A | 13 septembre | 2015 |
 | Bénin | 2 novembre | 2017 | 2 décembre | 2017 |
 | Bolivie | 17 décembre | 2008 | 23 décembre | 2010 |
@@ -510,7 +510,7 @@ Champ d’application le 4 mai 2020
 | Équateur | 20 octobre | 2009 | 23 décembre | 2010 |
 | Espagne | 24 septembre | 2009 | 23 décembre | 2010 |
 | Fidji* | 19 août | 2019 A | 18 septembre | 2019 |
-| France | 23 septembre | 2008 | 23 décembre | 2010 |
+| France** | 23 septembre | 2008 | 23 décembre | 2010 |
 | Gabon | 19 janvier | 2011 | 18 février | 2011 |
 | Gambie | 28 septembre | 2018 | 28 octobre | 2018 |
 | Grèce | 9 juillet | 2015 | 8 août | 2015 |
@@ -532,12 +532,13 @@ Champ d’application le 4 mai 2020
 | Niger | 24 juillet | 2015 | 23 août | 2015 |
 | Nigéria | 27 juillet | 2009 A | 23 décembre | 2010 |
 | Norvège* | 22 août | 2019 | 21 septembre | 2019 |
+| Oman* | 12 juin | 2020 A | 12 juillet | 2020 |
 | Panama | 24 juin | 2011 | 24 juillet | 2011 |
 | Paraguay | 3 août | 2010 | 23 décembre | 2010 |
-| Pays-Bas | 23 mars | 2011 | 22 avril | 2011 |
+| Pays-Bas** | 23 mars | 2011 | 22 avril | 2011 |
 | Aruba | 21 décembre | 2017 | 21 décembre | 2017 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 23 mars | 2011 | 22 avril | 2011 |
-| Portugal | 27 janvier | 2014 | 26 février | 2014 |
+| Portugal** | 27 janvier | 2014 | 26 février | 2014 |
 | Pérou | 26 septembre | 2012 A | 26 octobre | 2012 |
 | République centrafricaine | 11 octobre | 2016 A | 10 novembre | 2016 |
 | République tchèque | 8 février | 2017 | 10 mars | 2017 |
@@ -547,13 +548,14 @@ Champ d’application le 4 mai 2020
 | Sri Lanka | 25 mai | 2016 | 24 juin | 2016 |
 | Sénégal | 11 décembre | 2008 | 23 décembre | 2010 |
 | Seychelles | 18 janvier | 2017 A | 17 février | 2017 |
-| Suisse* | 2 décembre | 2016 | 1 janvier | 2017 |
+| Soudan* | 10 août | 2021 A | 9 septembre | 2021 |
+| Suisse* ** | 2 décembre | 2016 | 1 janvier | 2017 |
 | Togo | 21 juillet | 2014 | 20 août | 2014 |
 | Tunisie | 29 juin | 2011 | 29 juillet | 2011 |
 | Ukraine* | 14 août | 2015 A | 13 septembre | 2015 |
 | Uruguay | 4 mars | 2009 | 23 décembre | 2010 |
 | Zambie | 4 avril | 2011 | 4 mai | 2011 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations
 
@@ -563,7 +565,7 @@ Déclarations
 
 2. Conformément à l’art. 32 de la Convention, la Suisse reconnaît la compétence du Comité des disparitions forcées pour recevoir et examiner des communications par lesquelles un État Partie prétend qu’un autre État partie ne s’acquitte pas de ses obligations au titre de la Convention.
 
-# États ayant déclaré reconnaître la compétence du Comité des disparitions forcées, conformément aux art. 31 et 32 de la Convention
+# États ayant déclarés reconnaître la compétence du Comité des disparitions forcées, conformément aux art. 31 et 32 de la Convention
 
 Albanie
 
@@ -591,6 +593,8 @@ Lituanie
 
 Mali
 
+Mexique (art. 31)
+
 Monténégro
 
 Pays-Bas et Partie caraïbe (Bonaire, Sint Eustatius et Saba)
@@ -598,6 +602,8 @@ Pays-Bas et Partie caraïbe (Bonaire, Sint Eustatius et Saba)
 Pérou (art. 31)
 
 Portugal
+
+République tchèque
 
 Serbie
 
