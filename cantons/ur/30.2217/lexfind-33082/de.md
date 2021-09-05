@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-08-16"
-source: "https://www.lexfind.ch/tolv/208075/de"
+version: "2021-09-06"
+source: "https://www.lexfind.ch/tolv/208576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 9. August 20211; Stand am 16. August 2021)
+(vom 9. August 20211; Stand am 6. September 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -51,19 +51,16 @@ RB 30.2215
 1
 
 30.2217
-Artikel 2
+Artikel 27
 
 Repetitives Testen an Schulen
 
-1 Die obligatorischen Schulen und die Schulen der Sekundarstufe II sind
-
-verpflichtet, ihren Lehrpersonen und Mitarbeitenden einmal wöchentlich die
-Möglichkeit des repetitiven Testens auf SARS-CoV-2 mittels gepoolten
-Speichel-PCR-Tests unentgeltlich zur Verfügung zu stellen.
-2 Die Schulen der Sekundarstufe I (Oberstufe) und II (Obergymnasium
-
-sowie Berufs- und Weiterbildungszentrum Uri) sind verpflichtet, ihren Schülerinnen und Schülern einmal wöchentlich die Möglichkeit des repetitiven
-Testens auf SARS-CoV-2 mittels gepoolten Speichel-PCR-Tests unentgeltlich zur Verfügung zu stellen.
+Die obligatorischen Schulen und die Schulen der Sekundarstufe II sind
+verpflichtet, ihren Schülerinnen und Schülern, ihren Lehrpersonen und
+weiteren in diesen Schulen während der Unterrichtszeit tätigen Personen
+einmal wöchentlich die Möglichkeit des repetitiven Testens auf SARS-CoV-2
+mittels gepoolten Speichel-PCR-Tests unentgeltlich zur Verfügung zu
+stellen.
 Artikel 3
 
 Freiwilligkeit der Teilnahme an repetitiven Tests
@@ -89,6 +86,29 @@ Sie orientieren sich dabei insbesondere an den Vorgaben und Empfehlungen des Bun
 dass Bewohnerinnen und Bewohner, die vollständig geimpft oder genesen
 sind, von der Pflicht zum Tragen einer Gesichtsmaske in den öffentlich
 zugänglichen Bereichen ihrer Institution ausgenommen sind.
+Artikel 4a8
+
+Maskentragpflicht für Erwachsene in den obligatorischen
+Schulen
+
+1 In Innenräumen von Schulen der obligatorischen Schule sowie von zuge-
+
+hörigen Einrichtungen der Tagesstrukturen gilt für alle erwachsenen
+Personen eine Maskentragpflicht.
+
+2 Davon ausgenommen sind Personen, die nachweisen können, dass sie
+
+aus besonderen Gründen, insbesondere aus medizinischen, keine
+
+Fassung gemäss RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
+8
+Eingefügt durch RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
+7
+
+2
+
+30.2217
+Gesichtsmaske tragen können. Als Ersatz sind anderen, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen.
 Artikel 5
 
 Strafbestimmung
@@ -101,10 +121,6 @@ Inkrafttreten
 
 Dieses Reglement tritt am 16. August 2021 in Kraft. Es gilt bis zum
 14. November 2021.
-
-2
-
-30.2217
 Im Auftrag des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
