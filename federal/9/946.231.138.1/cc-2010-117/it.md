@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2010-117-20200825-it-xml-1.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20210907/it/xml/fedlex-data-admin-ch-eli-cc-2010-117-20210907-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Guinea
 
-del 24 febbraio 2010 (Stato 25 agosto 2020)
+del 24 febbraio 2010 (Stato 7 settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -94,7 +94,7 @@ Allegato 2
 
 (art. 2 e 4)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^10]
 
 [^1]: RS 946.231
 [^2]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° dic. 2014 (RU 2014 3709).
@@ -105,3 +105,4 @@ Allegato 2
 [^7]: Nuovo testo giusta il n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^8]: Introdotto dal n. I 13 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^9]: [RU 2009 6863]
+[^10]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.

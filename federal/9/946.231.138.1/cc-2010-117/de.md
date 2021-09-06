@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20200825/de/xml/fedlex-data-admin-ch-eli-cc-2010-117-20200825-de-xml-1.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20210907/de/xml/fedlex-data-admin-ch-eli-cc-2010-117-20210907-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Guinea
 
-vom 24. Februar 2010 (Stand am 25. August 2020)
+vom 24. Februar 2010 (Stand am 7. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -94,7 +94,7 @@ Anhang 2
 
 (Art. 2 und 4)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten
+# Natürliche Personen, gegen die sich die Finanzsanktionen <br>und das Ein- und Durchreiseverbot richten, sowie <br>Unternehmen und Organisationen, gegen die sich die <br>Finanzsanktionen richten[^10]
 
 [^1]: SR 946.231
 [^2]: Aufgehoben gemäss Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Dez. 2014 (AS 2014 3709).
@@ -105,3 +105,4 @@ Anhang 2
 [^7]: Fassung gemäss Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [^8]: Eingefügt durch Ziff. I 13 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [^9]: [AS 2009 6863]
+[^10]: In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussen-wirtschaft > Sanktionen/Embargos eingesehen werden.
