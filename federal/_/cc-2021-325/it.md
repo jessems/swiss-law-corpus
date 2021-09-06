@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210830/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210830-it-xml-1.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210907/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210907-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 30 agosto 2021) (Stato 30 agosto 2021)
+del 4 giugno 2021 (Stato 7 settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -247,25 +247,25 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di te
 
 <sup>1</sup> I certificati riconosciuti attestanti l’avvenuta vaccinazione, la guarigione o l’esecuzione di test che sono stati emessi da uno Stato membro dell’Unione europea (UE) o dell’Associazione di libero scambio (AELS) figurano nell’allegato 5.
 
-<sup>2</sup> Previa consultazione del Dipartimento federale dell’interno (DFI) e del Dipartimento federale degli affari esteri (DFAE), il Dipartimento federale delle finanze (DFF) aggiorna costantemente l’allegato 5.
+<sup>2</sup> Previa consultazione del Dipartimento federale delle finanze (DFF) e del Dipartimento federale degli affari esteri (DFAE), il Dipartimento federale dell’interno (DFI) aggiorna costantemente l’allegato 5.[^10]
 
-<sup>3</sup> Il DFF inserisce nell’allegato i certificati emessi conformemente alle disposizioni applicabili nell’UE e i cui Stati di origine accordano la reciprocità. Può tuttavia rinunciare a inserirvi i certificati per i vaccini che non hanno ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali conformemente al Regolamento (CE) n. 726/2004[^10].
+<sup>3</sup> Il DFF inserisce nell’allegato i certificati emessi conformemente alle disposizioni applicabili nell’UE e i cui Stati di origine accordano la reciprocità. Può tuttavia rinunciare a inserirvi i certificati per i vaccini che non hanno ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali conformemente al Regolamento (CE) n. 726/2004[^11].
 
 ###### Art. 23 Riconoscimento di altri certificati esteri
 
 <sup>1</sup> I certificati esteri riconosciuti attestanti l’avvenuta vaccinazione, la guarigione o l’esecuzione di test, che non sono stati emessi da uno Stato membro dell’UE o dell’AELS, figurano nell’allegato 5.
 
-<sup>2</sup> Non appena la Commissione europea riconosce l’equivalenza di uno o più certificati interoperabili di Stati terzi, il DFF aggiorna di conseguenza l’allegato 5.
+<sup>2</sup> Non appena la Commissione europea riconosce l’equivalenza di uno o più certificati interoperabili di Stati terzi, il DFI aggiorna di conseguenza l’allegato 5.[^12]
 
 <sup>3</sup>
 
-Il DFF può inserirvi i certificati di altri Stati se sono soddisfatte le seguenti condizioni:
+Il DFI può inserirvi i certificati di altri Stati se sono soddisfatte le seguenti condizioni:[^13]
 
 - a. il certificato estero contiene le informazioni di cui all’articolo 12 e all’articolo 14, 17 o 20 in combinato disposto con i pertinenti allegati;
 - b. l’autenticità, l’integrità e la validità delle informazioni di cui alla lettera a possono essere verificate elettronicamente;
 - c. le condizioni per l’emissione dei relativi certificati sono equivalenti a quelle stabilite nella presente ordinanza.
 
-<sup>4</sup> Il DFF cancella dall’elenco i certificati che non soddisfano più le condizioni.
+<sup>4</sup> Il DFI cancella dall’elenco i certificati che non soddisfano più le condizioni.[^14]
 
 ###### Art. 24 Importanza del riconoscimento
 
@@ -294,7 +294,7 @@ L’UFIT gestisce in un sistema d’informazione i certificati di firma utilizza
 
 <sup>2</sup> L’elenco degli identificativi dei certificati revocati è messo a disposizione delle applicazioni per la verifica e la conservazione dei certificati COVID-19.
 
-###### Art. 28 Applicazione per la conservazione: aspetti generali[^11]
+###### Art. 28 Applicazione per la conservazione: aspetti generali[^15]
 
 <sup>1</sup> L’UFIT mette a disposizione un software che i titolari di certificati COVID-19 possono installare sul proprio cellulare o su un dispositivo analogo e utilizzare per trasmettere in modo sicuro e conservare in forma elettronica i certificati.
 
@@ -306,7 +306,7 @@ Per il software si applicano i seguenti principi:
 - b. il contenuto dei certificati deve essere protetto attraverso misure adeguate da ogni accesso non autorizzato;
 - c. l’UFIT pubblica il codice sorgente e le specifiche tecniche dei software che mette a disposizione.
 
-###### Art. 28a[^12] Applicazione per la conservazione: creazione di certificati contenenti soltanto i dati strettamente necessari
+###### Art. 28a[^16] Applicazione per la conservazione: creazione di certificati contenenti soltanto i dati strettamente necessari
 
 <sup>1</sup> L’applicazione per la conservazione permette di ricevere un certificato contenente soltanto i dati strettamente necessari utilizzabile in Svizzera.
 
@@ -324,7 +324,7 @@ Il certificato contenente soltanto i dati strettamente necessari comprende le se
 
 ###### Art. 29 Applicazione per la verifica
 
-<sup>1</sup> L’UFIT mette a disposizione uno o più software che possono essere installati su cellulari o dispositivi analoghi e utilizzati per la verifica elettronica dell’autenticità, dell’integrità e della validità dei certificati COVID-19, compresi i certificati contenenti soltanto i dati strettamente necessari, nonché dei certificati esteri riconosciuti.[^13]
+<sup>1</sup> L’UFIT mette a disposizione uno o più software che possono essere installati su cellulari o dispositivi analoghi e utilizzati per la verifica elettronica dell’autenticità, dell’integrità e della validità dei certificati COVID-19, compresi i certificati contenenti soltanto i dati strettamente necessari, nonché dei certificati esteri riconosciuti.[^17]
 
 <sup>2</sup>
 
@@ -343,7 +343,7 @@ Per i software si applicano i seguenti principi:
 
 ###### Art. 30 Accesso ai sistemi per l’emissione di certificati COVID-19 e la comparazione con i certificati COVID-19 revocati
 
-<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^14] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
+<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^18] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
 
 <sup>2</sup> L’UFIT può collegare ai sistemi IAM della Confederazione, oltre a quelli di cui all’articolo 21 OIAM, altri sistemi IAM esterni a condizione che questi ultimi permettano un’identificazione sicura.
 
@@ -364,9 +364,9 @@ L’UFIT è l’organo federale responsabile degli aspetti legali di protezione 
 
 # Sezione 9: Disposizioni finali
 
-###### Art. 33 Aggiornamento degli allegati 1–4
+###### Art. 33[^19] Aggiornamento degli allegati 1–4
 
-Previa consultazione del DFI e del DFAE, il DFF aggiorna gli allegati 1–4 secondo le norme armonizzate a livello internazionale al fine di ottenere l’interoperabilità con i certificati di un numero possibilmente elevato di Stati e il riconoscimento internazionale dei certificati emessi secondo la presente ordinanza.
+Previa consultazione del DFF e del DFAE, il DFI aggiorna gli allegati 1–4 secondo le norme armonizzate a livello internazionale al fine di ottenere l’interoperabilità con i certificati di un numero possibilmente elevato di Stati e il riconoscimento internazionale dei certificati emessi secondo la presente ordinanza.
 
 ###### Art. 34 Conclusione di trattati internazionali legati allo sviluppo e all’attuazione del «certificato digitale COVID dell’UE»
 
@@ -480,7 +480,7 @@ Allegato 5
 
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
 
-- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^15] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
+- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^20] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
 - 1.2
   I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che:
   - a. ha ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali; o
@@ -501,9 +501,14 @@ Allegato 5
 [^7]: Nuovo testo giusta il n. IV dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
 [^8]: RS 818.101.24
 [^9]: Introdotto dal n. I dell’O del 30 giu. 2021 (RU 2021 410). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^10]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
-[^11]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
-[^12]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
-[^13]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
-[^14]: RS 172.010.59
-[^15]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
+[^10]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
+[^11]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
+[^12]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
+[^13]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
+[^14]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
+[^15]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^16]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^17]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^18]: RS 172.010.59
+[^19]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
+[^20]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
