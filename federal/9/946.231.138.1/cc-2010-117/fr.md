@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-2010-117-20200825-fr-xml-1.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20210907/fr/xml/fedlex-data-admin-ch-eli-cc-2010-117-20210907-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Guinée
 
-du 24 février 2010 (Etat le 25 août 2020)
+du 24 février 2010 (Etat le 7 septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -94,7 +94,7 @@ Annexe 2
 
 (art. 2 et 4)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^10]
 
 [^1]: RS 946.231
 [^2]: Abrogé par le ch. I de l’O du 5 nov. 2014, avec effet au 1er déc. 2014 (RO 2014 3709).
@@ -105,3 +105,4 @@ Annexe 2
 [^7]: Nouvelle teneur selon le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [^8]: Introduit par le ch. I 13 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [^9]: [RO 2009 6863]
+[^10]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne, ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
