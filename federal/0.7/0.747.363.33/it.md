@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convenzione internazionale del 1<sup>o</sup> novembre 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2019-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20190320/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20190320-it-xml-1.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20210907/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20210907-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificata con strumenti scambiati dalla Svizzera il 1<sup>o</sup> ottobre 1981
 
 Entrata in vigore per la Svizzera il 1<sup>o</sup> gennaio 1982
 
-(Stato 20 marzo 2019)
+(Stato 7 settembre 2021)
 
 I Governi contraenti,
 
@@ -161,7 +161,7 @@ Fatto a Londra il primo novembre millenovecentosettantaquattro.
 
 (Si omettono le firme)
 
-Campo d’applicazione il 20 marzo 2019
+Campo d’applicazione il 7 settembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -315,6 +315,7 @@ Campo d’applicazione il 20 marzo 2019
 | Saint Vincent e Grenadine | 28 ottobre | 1983 A | 28 gennaio | 1984 |
 | Salomone, Isole | 30 giugno | 2004 A | 30 settembre | 2004 |
 | Samoa | 14 marzo | 1997 A | 14 giugno | 1997 |
+| San Marino | 19 aprile | 2021 A | 19 luglio | 2021 |
 | São Tomé e Príncipe | 29 ottobre | 1998 A | 29 gennaio | 1999 |
 | Seicelle | 10 maggio | 1988 A | 10 agosto | 1988 |
 | Senegal | 16 gennaio | 1997 A | 16 aprile | 1997 |
@@ -342,14 +343,14 @@ Campo d’applicazione il 20 marzo 2019
 | Turkmenistan | 4 febbraio | 2009 A | 4 maggio | 2009 |
 | Tuvalu | 22 agosto | 1985 A | 22 novembre | 1985 |
 | Ucraina | 1° novembre | 1974 F | 25 maggio | 1980 |
+| Uganda | 3 aprile | 2019 A | 3 luglio | 2019 |
 | Ungheria | 9 gennaio | 1980 | 25 maggio | 1980 |
 | Uruguay | 30 aprile | 1979 A | 25 maggio | 1980 |
 | Vanuatu | 28 luglio | 1982 A | 28 ottobre | 1982 |
 | Venezuela | 29 marzo | 1983 | 29 giugno | 1983 |
 | Vietnam | 18 dicembre | 1990 A | 18 marzo | 1991 |
 | Yemen | 6 marzo | 1979 A | 25 maggio | 1980 |
-| * Riserve e dichiarazioni. |  |  |  |  |
-| Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (IMO): www.imo.org > fr > Qui nous sommes > Conventions > Liste des conventions oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni. <br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 | <sup>b</sup> Dal 24 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, la Convenzione è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 | <sup>c</sup> La Conv. non si applica a Tokelau |  |  |  |  |
@@ -357,5 +358,5 @@ Campo d’applicazione il 20 marzo 2019
 
 [^1]: RU 1982 125
 [^2]: RS 0.747.363.32
-[^3]: Testo non pubblicato nella RU. Si possono ottenere degli esemplari a parte presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna.
+[^3]: Testo non pubblicato nella RU (RU 1984 256; 1985 1606; 1987 1050; 1990 595 596; 1993 2513; 1997 464). Si possono ottenere degli esemplari a parte presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna.
 [^4]: RS 0.120
