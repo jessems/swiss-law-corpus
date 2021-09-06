@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocole de 1978 du 17 février 1978 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20170101-fr-xml-3.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20210907/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20210907-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Protocole de 1978<br>relatif à la Convention internationale de 1974<br>pour la 
 
 Conclu à Londres le 17 février 1978<br>Instrument d’adhésion déposé par la Suisse le 1<sup>er</sup> avril 1982<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 1982
 
-(État le 1<sup>er</sup> janvier 2017)
+(État le 7 septembre 2021)
 
 Les Parties au présent Protocole,
 
@@ -106,7 +106,7 @@ Fait à Londres ce dix-sept février mil neuf cent soixante-dix-huit.
 
 (Suivent les signatures)
 
-Champ d’application le 11 août 2016
+Champ d’application le 7 septembre 2021
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -205,6 +205,7 @@ Champ d’application le 11 août 2016
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 8 juillet | 1980 | 1<sup>er</sup> mai | 1981 |
 | Sint Maarten | 8 juillet | 1980 | 1<sup>er</sup> mai | 1981 |
 | Pérou | 16 juillet | 1982 A | 16 octobre | 1982 |
+| Philippines | 24 avril | 2018 A | 24 juillet | 2018 |
 | Pologne | 15 mars | 1984 | 15 juin | 1984 |
 | Portugal<sup>*</sup> | 7 novembre | 1983 A | 7 février | 1984 |
 | République tchèque | 19 octobre | 1993 S | 1<sup>er</sup> janvier | 1993 |
@@ -217,6 +218,7 @@ Champ d’application le 11 août 2016
 | Russie | 12 mai | 1981 A | 12 août | 1981 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 septembre | 2004 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
+| Saint-Marin | 21 avril | 2021 A | 21 juillet | 2021 |
 | Saint-Vincent-et-les Grenadines | 13 juillet | 1987 A | 13 octobre | 1987 |
 | Samoa | 14 mars | 1997 A | 14 juin | 1997 |
 | Sao Tomé-et-Principe | 29 octobre | 1998 A | 29 janvier | 1999 |
