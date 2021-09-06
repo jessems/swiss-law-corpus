@@ -4,24 +4,28 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocollo del 1978 del 17 febbraio 1978 relativo alla Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20170101/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20170101-it-xml-3.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20210907/it/xml/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20210907-it-xml-4.xml"
 format: "akn"
 ---
 
 0.747.363.331
 
-Traduzione[^1]
+Traduzione
 
 Protocollo del 1978<br>relativo alla Convenzione internazionale del 1974<br>per la salvaguardia della vita umana in mare
 
-Conchiuso a Londra il 17 febbraio 1978<br>Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982<br>Entrato in vigore per la Svizzera il 1° luglio 1982
+Conchiuso a Londra il 17 febbraio 1978
 
-(Stato 1° gennaio 2017)
+Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982
+
+Entrato in vigore per la Svizzera il 1° luglio 1982
+
+(Stato 7 settembre 2021)
 
 Le Parti contraenti del presente Protocollo,
 
-Essendo Parti contraenti della Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare, stipulata a Londra il 1° novembre 1974,[^2]
+Essendo Parti contraenti della Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare, stipulata a Londra il 1° novembre 1974,[^1]
 
 Riconoscendo il significativo contributo che può essere dato, dalla suddetta Convenzione, alla sicurezza delle navi e delle proprietà in mare ed alla salvaguardia delle vite umane a bordo,
 
@@ -33,7 +37,7 @@ hanno convenuto quanto segue:
 
 ###### Art. I Obblighi generali
 
-Le Parti contraenti del presente Protocollo si impegnano a dar effetto alle disposizioni del presente Protocollo e del suo Annesso[^3] che ne costituisce parte integrante. Qualsiasi riferimento al presente Protocollo deve considerarsi riferimento anche al suo Annesso.
+Le Parti contraenti del presente Protocollo si impegnano a dar effetto alle disposizioni del presente Protocollo e del suo Annesso[^2] che ne costituisce parte integrante. Qualsiasi riferimento al presente Protocollo deve considerarsi riferimento anche al suo Annesso.
 
 ###### Art. II Applicazione
 
@@ -94,7 +98,7 @@ Il Depositario deve:
   - iii) ogni deposito di strumento di denuncia del presente Protocollo insieme con la data in cui esso è stato ricevuto e la data alla quale la denuncia ha effetto;
 - (b) trasmettere copie autentiche legalizzate del presente Protocollo a tutti gli Stati che hanno firmato il presente Protocollo od hanno ad esso aderito.
 
-<sup>3.</sup> Appena il presente Protocollo entrerà in vigore, una copia autentica legalizzata di esso sarà trasmessa dal Depositario al Segretariato delle Nazioni Unite per registrazione e pubblicazione secondo l’Articolo 102 della Carta delle Nazioni Unite[^4].
+<sup>3.</sup> Appena il presente Protocollo entrerà in vigore, una copia autentica legalizzata di esso sarà trasmessa dal Depositario al Segretariato delle Nazioni Unite per registrazione e pubblicazione secondo l’Articolo 102 della Carta delle Nazioni Unite[^3].
 
 ###### Art. VIII Lingue
 
@@ -106,7 +110,7 @@ Fatto a Londra il diciassette febbraio millenovecentosettantotto.
 
 (Si omettono le firme)
 
-Campo d’applicazione l’11 agosto 2016
+Campo d’applicazione il 7 settembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -131,8 +135,8 @@ Campo d’applicazione l’11 agosto 2016
 | Ceca, Repubblica | 19 ottobre | 1993 S | 1° gennaio | 1993 |
 | Cile | 15 luglio | 1992 A | 15 ottobre | 1992 |
 | Cina | 17 dicembre | 1982 A | 17 marzo | 1983 |
-| Hong Kong<sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
-| Macao<sup>b</sup> | 10 dicembre | 1999 | 20 dicembre | 1999 |
+| Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
+| Macao <sup>b</sup> | 10 dicembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 11 ottobre | 1985 A | 11 gennaio | 1986 |
 | Colombia | 31 ottobre | 1980 A | 1° maggio | 1981 |
 | Comore | 22 novembre | 2000 A | 22 febbraio | 2001 |
@@ -151,6 +155,7 @@ Campo d’applicazione l’11 agosto 2016
 | Estonia | 16 dicembre | 1991 A | 16 marzo | 1992 |
 | Etiopia | 3 gennaio | 1986 A | 3 aprile | 1986 |
 | Figi | 28 luglio | 2004 A | 28 ottobre | 2004 |
+| Filippine | 24 aprile | 2018 A | 24 luglio | 2018 |
 | Finlandia | 30 aprile | 1981 A | 1° maggio | 1981 |
 | Francia | 21 dicembre | 1979 | 1° maggio | 1981 |
 | Germania<sup>*</sup> | 6 giugno | 1980 | 1° maggio | 1981 |
@@ -215,6 +220,7 @@ Campo d’applicazione l’11 agosto 2016
 | Saint Lucia | 20 maggio | 2004 A | 20 agosto | 2004 |
 | Saint Vincent e Grenadine | 13 luglio | 1987 A | 13 ottobre | 1987 |
 | Samoa | 14 marzo | 1997 A | 14 giugno | 1997 |
+| San Marino | 21 aprile | 2021 A | 21 luglio | 2021 |
 | São Tomé e Príncipe | 29 ottobre | 1998 A | 29 gennaio | 1999 |
 | Seicelle | 10 maggio | 1988 A | 10 agosto | 1988 |
 | Senegal | 16 gennaio | 1997 A | 16 aprile | 1997 |
@@ -240,13 +246,12 @@ Campo d’applicazione l’11 agosto 2016
 | Uruguay | 30 aprile | 1979 A | 1° maggio | 1981 |
 | Vanuatu | 28 luglio | 1982 A | 28 ottobre | 1982 |
 | Vietnam | 12 ottobre | 1992 A | 12 gennaio | 1993 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): http://www.imo.org (vedi 'Legal') oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 25 nov. 1981 al 30 giu. 1997, il protocollo era applicabile a Hong Kong in base a una<br>dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è <br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, il protocollo è applicabile anche alla<br>RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 | <sup>b</sup> Dal 24 ago. 1999 al 19 dic. 1999, il protocollo era applicabile a Macao in base a una <br>dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è <br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 dic. 1999, il Protocollo è applicabile anche alla<br>RAS Macao dal 20 dic. 1999. |  |  |  |  |
 
 - [tab]
 
-[^1]: RU 1982 1321 Dal testo originale francese.
-[^2]: RS 0.747.363.33
-[^3]: Questo all. ed i suoi emendamenti, non sono pubblicati nella RU (RU 1987 930; 1993 2514; 2024 618). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
-[^4]: RS 0.120
+[^1]: RU 1982 1321 RS 0.747.363.33
+[^2]: Questo allegato e i suoi emendamenti non sono pubblicati nella RU (RU 1987 930; 1993 2514; 2024 618). Può essere consultato in inglese sul sito Internet dell’Organizzazione marittima internazionale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx. Il testo in francese e una versione consolidata in inglese sono disponibili per la consultazione presso l’Ufficio svizzero della navigazione marittima, Elisabethenstrasse 31, 4010 Basilea.
+[^3]: RS 0.120
