@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2019-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20190320/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20190320-fr-xml-1.xml"
+version: "2021-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20210907/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20210907-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale de 1974<br>pour la sauvegarde de la vie humaine en mer
 
 Conclue à Londres le 1<sup>er</sup> novembre 1974<br>Approuvée par l’Assemblée fédérale le 9 juin 1981[^1]<br>Instrument de ratification déposé par la Suisse le 1<sup>er</sup> octobre 1981<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1982
 
-(Etat le 20 mars 2019)
+(Etat le 7 septembre 2021)
 
 Les Gouvernements contractants,
 
@@ -37,7 +37,7 @@ b) Les Gouvernements contractants s’engagent à promulguer toutes lois, tous d
 
 ###### Art. II Champ d’application
 
-La présente Convention s’applique aux navires qui sont autorisés à battre le pavillon d’un Etat dont le gouvernement est un Gouvernement contractant.
+La présente Convention s’applique aux navires qui sont autorisés à battre le pavillon d’un État dont le gouvernement est un Gouvernement contractant.
 
 ###### Art. III Lois, règlements
 
@@ -86,7 +86,7 @@ b) Amendements après examen par l’Organisation:
 
 - i) tout amendement proposé par un Gouvernement contractant est soumis au Secrétaire général de l’Organisation et diffusé par celui-ci à tous les Membres de l’Organisation et à tous les Gouvernements contractants six mois au moins avant son examen;
 - ii) tout amendement proposé et diffusé suivant la procédure ci-dessus est soumis au Comité de la sécurité maritime de l’Organisation pour examen;
-- iii) les Gouvernement contractants des Etats, qu’ils soient ou non Membres de l’Organisation, sont autorisés à participer aux délibérations du Comité de la sécurité maritime aux fins de l’examen et de l’adoption des amendements;
+- iii) les Gouvernement contractants des États, qu’ils soient ou non Membres de l’Organisation, sont autorisés à participer aux délibérations du Comité de la sécurité maritime aux fins de l’examen et de l’adoption des amendements;
 - iv) les amendements sont adoptés à la majorité des deux tiers des Gouvernements contractants présents et votants au sein du Comité de la sécurité maritime élargi conformément à l’al. iii) du présent paragraphe (ci-après dénommé «Comité de la sécurité maritime élargi») à condition qu’un tiers au moins des Gouvernements contractants soient présents au moment du vote;
 - v) s’ils sont adoptés conformément à l’al. iv) du présent paragraphe, les amendements sont communiqués par le Secrétaire général de l’Organisation à tous les Gouvernements contractants, aux fins d’acceptation;
 - vi) 1) un amendement à un article de la Convention ou au chap. I de son Annexe est réputé avoir été accepté à la date à laquelle il a été accepté par les deux tiers des Gouvernements contractants;
@@ -103,8 +103,8 @@ c) Amendement par une conférence:
 - i) à la demande d’un Gouvernement contractant appuyée par un tiers au moins des Gouvernements contractants, l’Organisation convoque une conférence des Gouvernements contractants pour examiner les amendements à la présente Convention;
 - ii) tout amendement adopté par cette conférence à la majorité des deux tiers des Gouvernements contractants présents et votants est communiqué par le Secrétaire général de l’Organisation à tous les Gouvernements contractants aux fins d’acceptation;
 - iii) à moins que la conférence n’en décide autrement, l’amendement est réputé avoir été accepté et entre en vigueur selon les procédures prévues respectivement aux alinéas vi) et vii) du paragraphe b) du présent article, à condition que les références au Comité de la sécurité maritime élargi dans ces alinéas soient considérées comme des références à la conférence.
-- d) i) Un Gouvernement contractant ayant accepté un amendement à l’Annexe qui est entré en vigueur n’est pas tenu d’étendre le bénéfice de la présente Convention pour ce qui est d’un certificat délivré à un navire habilité à battre le pavillon d’un Etat dont le gouvernement a, conformément au sous-alinéa vi) 2) du par. b) du présent article, élevé une objection contre ledit amendement, et n’a pas retiré cette objection, mais seulement dans la mesure où ce certificat s’applique à des points qui sont visés par l’amendement en question.
-- ii) Un Gouvernement contractant ayant accepté un amendement à l’Annexe qui est entré en vigueur doit étendre le bénéfice de la présente Convention pour ce qui est d’un certificat délivré à un navire habilité à battre le pavillon d’un Etat dont le gouvernement a notifié au Secrétaire général de l’Organisation, conformément au sous-alinéa vii 2) du par. b) du présent article, qu’il se dispense de donner effet à l’amendement.
+- d) i) Un Gouvernement contractant ayant accepté un amendement à l’Annexe qui est entré en vigueur n’est pas tenu d’étendre le bénéfice de la présente Convention pour ce qui est d’un certificat délivré à un navire habilité à battre le pavillon d’un État dont le gouvernement a, conformément au sous-alinéa vi) 2) du par. b) du présent article, élevé une objection contre ledit amendement, et n’a pas retiré cette objection, mais seulement dans la mesure où ce certificat s’applique à des points qui sont visés par l’amendement en question.
+- ii) Un Gouvernement contractant ayant accepté un amendement à l’Annexe qui est entré en vigueur doit étendre le bénéfice de la présente Convention pour ce qui est d’un certificat délivré à un navire habilité à battre le pavillon d’un État dont le gouvernement a notifié au Secrétaire général de l’Organisation, conformément au sous-alinéa vii 2) du par. b) du présent article, qu’il se dispense de donner effet à l’amendement.
 
 e) Sauf disposition expresse contraire, tout amendement à la présente Convention fait en application du présent article et qui a trait à la structure du navire n’est applicable qu’aux navires dont la quille a été posée ou qui se trouvaient à un stade d’avancement équivalent à la date d’entrée en vigueur de cet amendement, ou après cette date.
 
@@ -114,7 +114,7 @@ g) Le Secrétaire général de l’Organisation informe tous les Gouvernements c
 
 ###### Art. IX Signature, ratification, acceptation, approbation et adhésion
 
-a) La présente Convention reste ouverte à la signature, au siège de l’Organisation, du 1<sup>er</sup> novembre 1974 au 1<sup>er</sup> juillet 1975, et reste ensuite ouverte à l’adhésion. Les Etats peuvent devenir Parties à la présente Convention par:
+a) La présente Convention reste ouverte à la signature, au siège de l’Organisation, du 1<sup>er</sup> novembre 1974 au 1<sup>er</sup> juillet 1975, et reste ensuite ouverte à l’adhésion. Les États peuvent devenir Parties à la présente Convention par:
 
 - i) signature sans réserve quant à la ratification, l’acceptation ou l’approbation; ou
 - ii) signature sous réserve de ratification, d’acceptation ou d’approbation suivie de ratification, d’acceptation ou d’approbation; ou
@@ -122,11 +122,11 @@ a) La présente Convention reste ouverte à la signature, au siège de l’Organ
 
 b) La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt d’un instrument à cet effet auprès du Secrétaire général de l’Organisation.
 
-c) Le Secrétaire général de l’Organisation informe les gouvernements de tous les Etats ayant signé la présente Convention ou y ayant adhéré de toute signature ou du dépôt de tout instrument de ratification, d’acceptation d’approbation ou d’adhésion et de la date de ce dépôt.
+c) Le Secrétaire général de l’Organisation informe les gouvernements de tous les États ayant signé la présente Convention ou y ayant adhéré de toute signature ou du dépôt de tout instrument de ratification, d’acceptation d’approbation ou d’adhésion et de la date de ce dépôt.
 
 ###### Art. X Entrée en vigueur
 
-a) La présente Convention entre en vigueur douze mois après la date à laquelle au moins vingt-cinq Etats dont les flottes marchandes représentent au total 50 p. 100 au moins du tonnage brut de la flotte mondiale des navires de commerce sont devenus Parties à la Convention conformément aux dispositions de l’art. IX.
+a) La présente Convention entre en vigueur douze mois après la date à laquelle au moins vingt-cinq États dont les flottes marchandes représentent au total 50 p. 100 au moins du tonnage brut de la flotte mondiale des navires de commerce sont devenus Parties à la Convention conformément aux dispositions de l’art. IX.
 
 b) Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après la date d’entrée en vigueur de la présente Convention prend effet trois mois après la date du dépôt.
 
@@ -142,7 +142,7 @@ c) La dénonciation prend effet un an après la date à laquelle le Secrétaire 
 
 ###### Art. XII Dépôt et enregistrement
 
-a) La présente Convention est déposée auprès du Secrétaire général de l’Organisation qui en adresse des copies certifiées conformes aux gouvernements de tous les Etats qui ont signé la Convention ou qui y adhèrent.
+a) La présente Convention est déposée auprès du Secrétaire général de l’Organisation qui en adresse des copies certifiées conformes aux gouvernements de tous les États qui ont signé la Convention ou qui y adhèrent.
 
 b) Dès l’entrée en vigueur de la présente Convention, son texte est transmis par le Secrétaire général de l’Organisation au Secrétaire général de l’Organisation des Nations Unies pour être enregistré et publié conformément à l’Art. 102 de la Charte des Nations Unies[^4].
 
@@ -156,9 +156,9 @@ Fait à Londres ce premier novembre mil neuf cent soixante-quatorze.
 
 (Suivent les signatures)
 
-Champ d’application de la convention le 20 mars 2019
+Champ d’application de la convention le 7 septembre 2021
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification<br>(Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification<br>(Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 23 mai | 1980 A | 25 mai | 1980 |
 | Albanie | 7 juin | 2004 A | 7 septembre | 2004 |
@@ -205,14 +205,14 @@ Champ d’application de la convention le 20 mars 2019
 | Danemark | 8 mars | 1978 | 25 mai | 1980 |
 | Djibouti | 1<sup>er</sup> mars | 1984 A | 1<sup>er</sup> juin | 1984 |
 | Dominique | 21 juin | 2000 A | 21 septembre | 2000 |
-| Egypte | 4 septembre | 1981 | 4 décembre | 1981 |
-| Emirats arabes unis | 15 décembre | 1983 A | 15 mars | 1984 |
-| Equateur | 28 mai | 1982 A | 28 août | 1982 |
-| Erythrée | 22 avril | 1996 A | 22 juillet | 1996 |
+| Égypte | 4 septembre | 1981 | 4 décembre | 1981 |
+| Émirats arabes unis | 15 décembre | 1983 A | 15 mars | 1984 |
+| Équateur | 28 mai | 1982 A | 28 août | 1982 |
+| Érythrée | 22 avril | 1996 A | 22 juillet | 1996 |
 | Espagne | 5 septembre | 1978 | 25 mai | 1980 |
 | Estonie | 16 décembre | 1991 A | 16 mars | 1992 |
-| Etats-Unis | 7 septembre | 1978 | 25 mai | 1980 |
-| Ethiopie | 18 juillet | 1985 A | 18 octobre | 1985 |
+| États-Unis | 7 septembre | 1978 | 25 mai | 1980 |
+| Éthiopie | 18 juillet | 1985 A | 18 octobre | 1985 |
 | Fidji | 4 mars | 1983 A | 4 juin | 1983 |
 | Finlande | 21 novembre | 1980 A | 21 février | 1981 |
 | France* | 25 mai | 1977 | 25 mai | 1980 |
@@ -230,8 +230,8 @@ Champ d’application de la convention le 20 mars 2019
 | Haïti | 6 avril | 1989 A | 6 juillet | 1989 |
 | Honduras | 24 septembre | 1985 A | 24 décembre | 1985 |
 | Hongrie | 9 janvier | 1980 | 25 mai | 1980 |
-| Iles Cook | 30 juin | 2003 A | 30 septembre | 2003 |
-| Iles Marshall | 26 avril | 1988 A | 26 juillet | 1988 |
+| Îles Cook | 30 juin | 2003 A | 30 septembre | 2003 |
+| Îles Marshall | 26 avril | 1988 A | 26 juillet | 1988 |
 | Inde | 16 juin | 1976 A | 25 mai | 1980 |
 | Indonésie | 17 février | 1981 | 17 mai | 1981 |
 | Iran | 17 octobre | 1994 | 17 janvier | 1995 |
@@ -276,6 +276,7 @@ Champ d’application de la convention le 20 mars 2019
 | Norvège | 15 février | 1977 | 25 mai | 1980 |
 | Nouvelle-Zélande <sup>c</sup> | 23 février | 1990 A | 23 mai | 1990 |
 | Oman | 25 avril | 1985 A | 25 juillet | 1985 |
+| Ouganda | 3 avril | 2019 A | 3 juillet | 2019 |
 | Pakistan | 10 avril | 1985 A | 10 juillet | 1985 |
 | Palaos | 29 septembre | 2011 | 29 décembre | 2011 |
 | Panama | 9 mars | 1978 A | 25 mai | 1980 |
@@ -300,19 +301,20 @@ Champ d’application de la convention le 20 mars 2019
 | [tab]Bermudes | 8 juin | 1988 | 23 juin | 1988 |
 | [tab]Gibraltar | 1<sup>er</sup> novembre | 1988 | 1<sup>er</sup> décembre | 1988 |
 | [tab]Guernesey | 30 janvier | 2004 | 30 janvier | 2004 |
-| [tab]Ile de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
-| [tab]Iles Cayman | 9 mai | 1988 | 23 juin | 1988 |
-| [tab]Iles Falkland | 30 janvier | 2004 | 30 janvier | 2004 |
-| [tab]Iles Turques et Caïques | 7 juillet | 2004 | 7 juillet | 2004 |
-| [tab]Iles Vierges britanniques | 10 juin | 2004 | 10 juin | 2004 |
+| [tab]Île de Man | 9 avril | 1985 | 1<sup>er</sup> juillet | 1985 |
+| [tab]Îles Cayman | 9 mai | 1988 | 23 juin | 1988 |
+| [tab]Îles Falkland | 30 janvier | 2004 | 30 janvier | 2004 |
+| [tab]Îles Turques et Caïques | 7 juillet | 2004 | 7 juillet | 2004 |
+| [tab]Îles Vierges britanniques | 10 juin | 2004 | 10 juin | 2004 |
 | [tab]Jersey | 30 janvier | 2004 | 30 janvier | 2004 |
 | [tab]Montserrat | 19 mai | 2004 | 19 mai | 2004 |
 | [tab]Sainte-Hélène | 10 juin | 2004 | 10 juin | 2004 |
 | Russie | 9 janvier | 1980 | 25 mai | 1980 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 septembre | 2004 |
+| Saint-Marin | 19 avril | 2021 A | 19 juillet | 2021 |
 | Saint-Vincent-et-les Grenadines | 28 octobre | 1983 A | 28 janvier | 1984 |
-| Salomon, Iles | 30 juin | 2004 A | 30 septembre | 2004 |
+| Salomon, Îles | 30 juin | 2004 A | 30 septembre | 2004 |
 | Samoa | 14 mars | 1997 A | 14 juin | 1997 |
 | Sao Tomé-et-Principe | 29 octobre | 1998 A | 29 janvier | 1999 |
 | Sénégal | 16 janvier | 1997 A | 16 avril | 1997 |
@@ -344,12 +346,12 @@ Champ d’application de la convention le 20 mars 2019
 | Vietnam | 18 décembre | 1990 A | 18 mars | 1991 |
 | Yémen | 6 mars | 1979 A | 25 mai | 1980 |
 | * | Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation maritime internationale: www.imo.org > fr > Qui nous sommes > Conventions > Liste des conventions ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Du 25 mai 1980 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base <br>d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
-| <sup>b</sup> | Du 24 août 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |
+| <sup>a</sup> | Du 25 mai 1980 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base <br>d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
+| <sup>b</sup> | Du 24 août 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 10 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |
 | <sup>c</sup> | La conv. n’est pas applicable à Tokelau. |  |  |  |
 | <sup>d</sup> | La conv. s’applique au Royaume en Europe. |  |  |  |
 
 [^1]: RO 1982 127
 [^2]: RS 0.747.363.32
-[^3]: Non publiés au RO, le texte de cette annexe et ses modifications ne figurent pas dans le présent recueil. (Voir RO 1984 256, 1985 1606, 1987 1050, 1990 595 596, 1993 2513, 1997 464). On peut en obtenir des exemplaires tirés à part, auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
+[^3]: Non publiés au RO, le texte de cette annexe et ses modifications ne figurent pas dans le présent recueil (voir RO 1984 256; 1985 1606; 1987 1050; 1990 595, 596; 1993 2513; 1997 464). On peut en obtenir des exemplaires tirés à part, auprès de l’OFCL, Vente des publications fédérales, 3003 Berne.
 [^4]: RS 0.120
