@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Übereinkommen von Minamata vom 10. Oktober 2013 über Quecksilber"
 lang: "de"
-version: "2021-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210226/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210226-de-xml-1.xml"
+version: "2021-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210908/de/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210908-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 25. Mai 2016[^2]
 
 In Kraft getreten für die Schweiz am 16. August 2017
 
-(Stand am 26. Februar 2021)
+(Stand am 8. September 2021)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -975,7 +975,7 @@ Bei Uneinigkeit darüber, ob die Vergleichskommission für die Prüfung einer ih
 
 Die Kosten der Vergleichskommission werden von den Streitparteien zu gleichen Teilen getragen, wenn sie nichts anderes vereinbaren. Die Kommission führt über alle ihre Kosten Buch und legt den Parteien eine Schlussabrechnung vor.
 
-Geltungsbereich am 26. Februar 2021
+Geltungsbereich am 8. September 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -986,6 +986,7 @@ Geltungsbereich am 26. Februar 2021
 | Argentinien<sup>*</sup> | 25. September | 2017 | 24. Dezember | 2017 |
 | Armenien<sup>*</sup> | 13. Dezember | 2017 | 13. März | 2018 |
 | Bahamas | 12. Februar | 2020 B | 12. Mai | 2020 |
+| Bahrain | 6. Juli | 2021 B | 4. Oktober | 2021 |
 | Benin | 7. November | 2016 | 16. August | 2017 |
 | Belgien | 26. Februar | 2018 | 27. Mai | 2018 |
 | Bolivien | 26. Januar | 2016 | 16. August | 2017 |
@@ -993,13 +994,15 @@ Geltungsbereich am 26. Februar 2021
 | Brasilien | 8. August | 2017 | 6. November | 2017 |
 | Bulgarien | 18. Mai | 2017 | 16. August | 2017 |
 | Burkina Faso | 10. April | 2017 | 16. August | 2017 |
+| Burundi | 26. März | 2021 | 24. Juni | 2021 |
 | Chile | 27. August | 2018 | 25. November | 2018 |
 | China | 31. August | 2016 | 16. August | 2017 |
 | Hongkong | 31. August | 2016 | 16. August | 2017 |
 | Macau | 31. August | 2016 | 16. August | 2017 |
 | Costa Rica | 19. Januar | 2017 | 16. August | 2017 |
 | Côte d’Ivoire | 1. Oktober | 2019 | 30. Dezember | 2019 |
-| Dänemark <sup>a</sup> | 18. Mai | 2017 | 16. August | 2017 |
+| Dänemark | 18. Mai | 2017 | 16. August | 2017 |
+| Grönland | 10. Februar | 2021 | 10. Februar | 2021 |
 | Deutschland<sup>*</sup> | 15. September | 2017 | 14. Dezember | 2017 |
 | Dominikanische Republik | 20. März | 2018 | 18. Juni | 2018 |
 | Dschibuti | 23. September | 2014 | 16. August | 2017 |
@@ -1027,6 +1030,8 @@ Geltungsbereich am 26. Februar 2021
 | Jamaika<sup>*</sup> | 19. Juli | 2017 | 17. Oktober | 2017 |
 | Japan | 2. Februar | 2016 | 16. August | 2017 |
 | Jordanien | 12. November | 2015 | 16. August | 2017 |
+| Kambodscha | 8. April | 2021 | 7. Juli | 2021 |
+| Kamerun | 10. März | 2021 | 8. Juni | 2021 |
 | Kanada* | 7. April | 2017 | 16. August | 2017 |
 | Katar | 4. November | 2020 B | 2. Februar | 2021 |
 | Kiribati | 28. Juli | 2017 B | 26. Oktober | 2017 |
@@ -1057,13 +1062,14 @@ Geltungsbereich am 26. Februar 2021
 | Montenegro | 10. Juni | 2019 | 8. September | 2019 |
 | Namibia<sup>*</sup> | 6. September | 2017 B | 5. Dezember | 2017 |
 | Nicaragua | 29. Oktober | 2014 | 16. August | 2017 |
-| Niederlande* <sup>b</sup> | 18. Mai | 2017 | 16. August | 2017 |
+| Niederlande* <sup>a</sup> | 18. Mai | 2017 | 16. August | 2017 |
 | Niger | 9. Juni | 2017 | 7. September | 2017 |
 | Nigeria | 1. Februar | 2018 | 2. Mai | 2018 |
 | Nordmazedonien | 12. März | 2020 | 10. Juni | 2020 |
 | Norwegen* | 12. Mai | 2017 | 16. August | 2017 |
 | Oman | 23. Juni | 2020 B | 21. September | 2020 |
 | Österreich* | 12. Juni | 2017 | 10. September | 2017 |
+| Pakistan | 16. Dezember | 2020 | 16. März | 2021 |
 | Palästina | 18. März | 2019 B | 16. Juni | 2019 |
 | Palau | 21. Juni | 2017 | 19. September | 2017 |
 | Panama | 29. September | 2015 | 16. August | 2017 |
@@ -1082,6 +1088,7 @@ Geltungsbereich am 26. Februar 2021
 | Senegal | 3. März | 2016 | 16. August | 2017 |
 | Seychellen* | 13. Januar | 2015 | 16. August | 2017 |
 | Sierra Leone | 1. November | 2016 | 16. August | 2017 |
+| Simbabwe | 19. August | 2021 | 17. November | 2021 |
 | Singapur | 22. September | 2017 | 21. Dezember | 2017 |
 | Slowakei | 31. Mai | 2017 | 29. August | 2017 |
 | Slowenien | 23. Juni | 2017 | 21. September | 2017 |
@@ -1091,6 +1098,7 @@ Geltungsbereich am 26. Februar 2021
 | Südafrika | 29. April | 2019 | 28. Juli | 2019 |
 | Suriname | 2. August | 2018 B | 31. Oktober | 2018 |
 | Syrien | 26. Juli | 2017 | 24. Oktober | 2017 |
+| Tansania | 5. Oktober | 2020 | 3. Januar | 2021 |
 | Thailand* | 22. Juni | 2017 B | 20. September | 2017 |
 | Togo | 3. Februar | 2017 | 16. August | 2017 |
 | Tonga | 22. Oktober | 2018 B | 20. Januar | 2019 |
@@ -1104,8 +1112,9 @@ Geltungsbereich am 26. Februar 2021
 | Vereinigtes Königreich | 23. März | 2018 | 21. Juni | 2018 |
 | Vereinigte Staaten* | 6. November | 2013 | 16. August | 2017 |
 | Vietnam | 23. Juni | 2017 | 21. September | 2017 |
+| Zentralafrikanische Republik | 31. März | 2021 | 29. Juni | 2021 |
 | Zypern | 25. Februar | 2020 | 25. Mai | 2020 |
-| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 18. Dez. 2015 (AS 2017 3915).
 [^2]: Berichtigung vom 5. Nov. 2019 (AS 2019 3439).
