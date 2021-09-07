@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2021-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210226/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210226-fr-xml-1.xml"
+version: "2021-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20210908/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20210908-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 mai 2016[^2]
 
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(Etat le 26 février 2021)
+(Etat le 8 septembre 2021)
 
 Les Parties à la présente Convention,
 
@@ -975,7 +975,7 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission de conciliation sont supportés par les parties au différend à parts égales, à moins qu’elles n’en conviennent autrement. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 26 février 2021
+Champ d’application le 8 septembre 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -989,6 +989,7 @@ Champ d’application le 26 février 2021
 | Arménie<sup>*</sup> | 13 décembre | 2017 | 13 mars | 2018 |
 | Autriche* | 12 juin | 2017 | 10 septembre | 2017 |
 | Bahamas | 12 février | 2020 A | 12 mai | 2020 |
+| Bahreïn | 6 juillet | 2021 A | 4 octobre | 2021 |
 | Belgique | 26 février | 2018 | 27 mai | 2018 |
 | Bénin | 7 novembre | 2016 | 16 août | 2017 |
 | Bolivie | 26 janvier | 2016 | 16 août | 2017 |
@@ -996,6 +997,9 @@ Champ d’application le 26 février 2021
 | Brésil | 8 août | 2017 | 6 novembre | 2017 |
 | Bulgarie | 18 mai | 2017 | 16 août | 2017 |
 | Burkina Faso | 10 avril | 2017 | 16 août | 2017 |
+| Burundi | 26 mars | 2021 | 24 juin | 2021 |
+| Cambodge | 8 avril | 2021 | 7 juillet | 2021 |
+| Cameroun | 10 mars | 2021 | 8 juin | 2021 |
 | Canada* | 7 avril | 2017 | 16 août | 2017 |
 | Chili | 27 août | 2018 | 25 novembre | 2018 |
 | Chine | 31 août | 2016 | 16 août | 2017 |
@@ -1010,7 +1014,8 @@ Champ d’application le 26 février 2021
 | Côte d’Ivoire | 1<sup>er</sup> octobre | 2019 | 30 décembre | 2019 |
 | Croatie | 25 septembre | 2017 | 24 décembre | 2017 |
 | Cuba<sup>*</sup> | 30 janvier | 2018 A | 30 avril | 2018 |
-| Danemark <sup>a</sup> | 18 mai | 2017 | 16 août | 2017 |
+| Danemark | 18 mai | 2017 | 16 août | 2017 |
+| Groenland | 10 février | 2021 | 10 février | 2021 |
 | Djibouti | 23 septembre | 2014 | 16 août | 2017 |
 | El Salvador | 20 juin | 2017 A | 18 septembre | 2017 |
 | Émirats arabes unis | 27 avril | 2015 | 16 août | 2017 |
@@ -1066,15 +1071,17 @@ Champ d’application le 26 février 2021
 | Nigéria | 1<sup>er</sup> février | 2018 | 2 mai | 2018 |
 | Norvège* | 12 mai | 2017 | 16 août | 2017 |
 | Oman | 23 juin | 2020 A | 21 septembre | 2020 |
+| Pakistan | 16 décembre | 2020 | 16 mars | 2021 |
 | Palaos | 21 juin | 2017 | 19 septembre | 2017 |
 | Palestine | 18 mars | 2019 A | 16 juin | 2019 |
 | Panama | 29 septembre | 2015 | 16 août | 2017 |
 | Paraguay | 26 juin | 2018 | 24 septembre | 2018 |
-| Pays-Bas* <sup>b</sup> | 18 mai | 2017 | 16 août | 2017 |
+| Pays-Bas* <sup>a</sup> | 18 mai | 2017 | 16 août | 2017 |
 | Pérou* | 21 janvier | 2016 | 16 août | 2017 |
 | Philippines | 8 juillet | 2020 | 6 octobre | 2020 |
 | Portugal | 28 août | 2018 A | 26 novembre | 2018 |
 | Qatar | 4 novembre | 2020 A | 2 février | 2021 |
+| République centrafricaine | 31 mars | 2021 | 29 juin | 2021 |
 | République dominicaine | 20 mars | 2018 | 18 juin | 2018 |
 | République tchèque* | 19 juin | 2017 | 17 septembre | 2017 |
 | Roumanie | 18 mai | 2017 | 16 août | 2017 |
@@ -1095,6 +1102,7 @@ Champ d’application le 26 février 2021
 | Suède | 18 mai | 2017 | 16 août | 2017 |
 | Suriname | 2 août | 2018 A | 31 octobre | 2018 |
 | Syrie | 26 juillet | 2017 | 24 octobre | 2017 |
+| Tanzanie | 5 octobre | 2020 | 3 janvier | 2021 |
 | Tchad | 24 septembre | 2015 | 16 août | 2017 |
 | Thaïlande* | 22 juin | 2017 A | 20 septembre | 2017 |
 | Togo | 3 février | 2017 | 16 août | 2017 |
@@ -1105,7 +1113,8 @@ Champ d’application le 26 février 2021
 | Vanuatu | 16 octobre | 2018 A | 14 janvier | 2019 |
 | Vietnam | 23 juin | 2017 | 21 septembre | 2017 |
 | Zambie | 11 mars | 2016 | 16 août | 2017 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| Zimbabwe | 19 août | 2021 | 17 novembre | 2021 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2017 3915
 [^2]: Erratum du 5 nov. 2019 (RO 2019 3439).
