@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2021-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210224/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210224-fr-xml-1.xml"
+version: "2021-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210909/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210909-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(Etat le 24 février 2021)
+(Etat le 9 septembre 2021)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 24 février 2021
+Champ d’application le 9 septembre 2021
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -338,13 +338,20 @@ Champ d’application le 24 février 2021
 | Bénin | 19 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Bhoutan | 27 septembre | 2019 | 26 décembre | 2019 |
 | Bolivie | 9 octobre | 2020 | 7 janvier | 2021 |
+| Bosnie et Herzégovine | 26 mai | 2021 | 24 août | 2021 |
 | Botswana | 19 septembre | 2020 | 18 décembre | 2020 |
 | Bulgarie | 1<sup>er</sup> mai | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Burkina Faso | 26 juillet | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Burundi | 26 mars | 2021 | 24 juin | 2021 |
+| Cambodge | 8 avril | 2021 | 7 juillet | 2021 |
+| Cameroun | 24 août | 2021 | 22 novembre | 2021 |
 | Canada | 3 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Cap-Vert | 28 octobre | 2020 | 26 janvier | 2021 |
 | Chili | 19 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Chine<sup>*</sup> | 17 juin | 2021 | 15 septembre | 2021 |
+| Macao | 17 juin | 2021 | 15 septembre | 2021 |
 | Chypre | 22 juillet | 2019 | 20 octobre | 2019 |
+| Colombie | 25 février | 2021 | 26 mai | 2021 |
 | Comores | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Corée (Nord) | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Costa Rica | 23 mai | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -360,6 +367,7 @@ Champ d’application le 24 février 2021
 | Finlande | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | France | 29 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Gabon | 28 février | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Gambie | 5 mai | 2021 | 3 août | 2021 |
 | Ghana | 2 août | 2019 | 31 octobre | 2019 |
 | Grèce | 5 octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Grenade | 29 mai | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -407,10 +415,12 @@ Champ d’application le 24 février 2021
 | Pérou | 7 août | 2019 | 5 novembre | 2019 |
 | Pologne | 7 janvier | 2019 | 7 avril | 2019 |
 | Portugal | 17 juillet | 2018 | 1<sup>er</sup> janvier | 2019 |
+| République dominicaine | 14 avril | 2021 | 13 juillet | 2021 |
 | République tchèque | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Roumanie | 1<sup>er</sup> juillet | 2020 | 29 septembre | 2020 |
 | Royaume-Uni | 14 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Gibraltar | 18 octobre | 2019 | 18 octobre | 2019 |
+| Île de Man | 25 février | 2021 | 25 février | 2021 |
 | Russie | 3 octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Rwanda | 23 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Samoa | 23 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -425,16 +435,19 @@ Champ d’application le 24 février 2021
 | Sri Lanka | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Suisse | 7 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Suède | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Syrie | 5 avril | 2021 | 4 juillet | 2021 |
 | Tchad | 26 mars | 2019 | 24 juin | 2019 |
 | Togo | 8 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Tonga | 17 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Trinité-et-Tobago | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Tunisie | 27 août | 2021 | 25 novembre | 2021 |
 | Turkménistan | 31 août | 2020 | 29 novembre | 2020 |
 | Tuvalu | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Union européenne* | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Uruguay | 12 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Vanuatu | 20 avril | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Vietnam | 27 septembre | 2019 | 26 décembre | 2019 |
+| Zambie | 15 mars | 2021 | 13 juin | 2021 |
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.<sup>b</sup> L’Amendement au Protocole de Montréal ne s’applique pas aux Tokélaou. |  |  |  |  |
 
 [^1]: RS 0.814.021
