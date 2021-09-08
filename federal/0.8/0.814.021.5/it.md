@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2021-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210224/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210224-it-xml-1.xml"
+version: "2021-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210909/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210909-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 24 febbraio 2021)
+(Stato 9 settembre 2021)
 
 Traduzione
 
@@ -321,7 +321,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 24 febbraio 2021
+Campo d’applicazione il 9 settembre 2021
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -338,15 +338,22 @@ Campo d’applicazione il 24 febbraio 2021
 | Benin | 19 marzo | 2018 | 1° gennaio | 2019 |
 | Bhutan | 27 settembre | 2019 | 26 dicembre | 2019 |
 | Bolivia | 9 ottobre | 2020 | 7 gennaio | 2021 |
+| Bosnia ed Erzegovina | 26 maggio | 2021 | 24 agosto | 2021 |
 | Botswana | 19 settembre | 2020 | 18 dicembre | 2020 |
 | Bulgaria | 1° maggio | 2018 | 1° gennaio | 2019 |
 | Burkina Faso | 26 luglio | 2018 | 1° gennaio | 2019 |
-| Capo Verde | 28 ottobre | 2020 | 26 gennaio | 2021 |
+| Burundi | 26 marzo | 2021 | 24 giugno | 2021 |
+| Cambogia | 8 aprile | 2021 | 7 luglio | 2021 |
+| Camerun | 24 agosto | 2021 | 22 novembre | 2021 |
 | Canada | 3 novembre | 2017 | 1° gennaio | 2019 |
+| Capo Verde | 28 ottobre | 2020 | 26 gennaio | 2021 |
 | Ceca, Repubblica | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Ciad | 26 marzo | 2019 | 24 giugno | 2019 |
 | Cile | 19 settembre | 2017 | 1° gennaio | 2019 |
+| Cina<sup>*</sup> | 17 giugno | 2021 | 15 settembre | 2021 |
+| Macao | 17 giugno | 2021 | 15 settembre | 2021 |
 | Cipro | 22 luglio | 2019 | 20 ottobre | 2019 |
+| Colombia | 25 febbraio | 2021 | 26 maggio | 2021 |
 | Comore | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Cook, Isole | 22 agosto | 2019 | 20 novembre | 2019 |
 | Corea (Nord) | 21 settembre | 2017 | 1° gennaio | 2019 |
@@ -363,6 +370,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Finlandia | 14 novembre | 2017 | 1° gennaio | 2019 |
 | Francia | 29 marzo | 2018 | 1° gennaio | 2019 |
 | Gabon | 28 febbraio | 2018 | 1° gennaio | 2019 |
+| Gambia | 5 maggio | 2021 | 3 agosto | 2021 |
 | Germania | 14 novembre | 2017 | 1° gennaio | 2019 |
 | Ghana | 2 agosto | 2019 | 31 ottobre | 2019 |
 | Giappone | 18 dicembre | 2018 | 1° gennaio | 2019 |
@@ -410,6 +418,8 @@ Campo d’applicazione il 24 febbraio 2021
 | Portogallo | 17 luglio | 2018 | 1° gennaio | 2019 |
 | Regno Unito | 14 novembre | 2017 | 1° gennaio | 2019 |
 | Gibilterra | 18 ottobre | 2019 | 18 ottobre | 2019 |
+| Isola di Man | 25 febbraio | 2021 | 25 febbraio | 2021 |
+| Repubblica Dominicana | 14 aprile | 2021 | 13 luglio | 2021 |
 | Romania | 1° luglio | 2020 | 29 settembre | 2020 |
 | Ruanda | 23 maggio | 2017 | 1° gennaio | 2019 |
 | Russia | 3 ottobre | 2020 | 1o gennaio | 2021 |
@@ -420,6 +430,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Seicelle | 20 agosto | 2019 | 18 novembre | 2019 |
 | Senegal | 31 agosto | 2018 | 1° gennaio | 2019 |
 | Sierra Leone | 15 giugno | 2020 | 13 settembre | 2020 |
+| Siria | 5 aprile | 2021 | 4 luglio | 2021 |
 | Slovacchia | 16 novembre | 2017 | 1° gennaio | 2019 |
 | Slovenia | 7 dicembre | 2018 | 1° gennaio | 2019 |
 | Sri Lanka | 28 settembre | 2018 | 1° gennaio | 2019 |
@@ -429,6 +440,7 @@ Campo d’applicazione il 24 febbraio 2021
 | Togo | 8 marzo | 2018 | 1° gennaio | 2019 |
 | Tonga | 17 settembre | 2018 | 1° gennaio | 2019 |
 | Trinidad e Tobago | 17 novembre | 2017 | 1° gennaio | 2019 |
+| Tunisia | 27 agosto | 2021 | 25 novembre | 2021 |
 | Turkmenistan | 31 agosto | 2020 | 29 novembre | 2020 |
 | Tuvalu | 21 settembre | 2017 | 1° gennaio | 2019 |
 | Uganda | 21 giugno | 2018 | 1° gennaio | 2019 |
@@ -437,7 +449,8 @@ Campo d’applicazione il 24 febbraio 2021
 | Uruguay | 12 settembre | 2018 | 1° gennaio | 2019 |
 | Vanuatu | 20 aprile | 2018 | 1° gennaio | 2019 |
 | Vietnam | 27 settembre | 2019 | 26 dicembre | 2019 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Protocollo di Montreal non si applica a Tokelau. |  |  |  |  |
+| Zambia | 15 marzo | 2021 | 13 giugno | 2021 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Emendamento al Prot. di Montreal non si applica alla Groenlandia.<sup>b</sup> L’Emendamento al Prot. di Montreal non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RS 0.814.021
 [^2]: RS 0.814.021.4
