@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2021-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210224/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210224-de-xml-1.xml"
+version: "2021-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210909/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210909-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 24. Februar 2021)
+(Stand am 9. September 2021)
 
 Übersetzung
 
@@ -318,7 +318,7 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 24. Februar 2021
+Geltungsbereich am 9. September 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -335,15 +335,20 @@ Geltungsbereich am 24. Februar 2021
 | Benin | 19. März | 2018 | 1. Januar | 2019 |
 | Bhutan | 27. September | 2019 | 26. Dezember | 2019 |
 | Bolivien | 9. Oktober | 2020 | 7. Januar | 2021 |
+| Bosnien und Herzegowina | 26. Mai | 2021 | 24. August | 2021 |
 | Botsuana | 19. September | 2020 | 18. Dezember | 2020 |
 | Bulgarien | 1. Mai | 2018 | 1. Januar | 2019 |
 | Burkina Faso | 26. Juli | 2018 | 1. Januar | 2019 |
+| Burundi | 26. März | 2021 | 24. Juni | 2021 |
 | Chile | 19. September | 2017 | 1. Januar | 2019 |
+| China<sup>*</sup> | 17. Juni | 2021 | 15. September | 2021 |
+| Macau | 17. Juni | 2021 | 15. September | 2021 |
 | Cook-Inseln | 22. August | 2019 | 20. November | 2019 |
 | Costa Rica | 23. Mai | 2018 | 1. Januar | 2019 |
 | Côte d’Ivoire | 29. November | 2017 | 1. Januar | 2019 |
 | Dänemark <sup>a</sup> | 6. Dezember | 2018 | 1. Januar | 2019 |
 | Deutschland | 14. November | 2017 | 1. Januar | 2019 |
+| Dominikanische Republik | 14. April | 2021 | 13. Juli | 2021 |
 | Ecuador | 22. Januar | 2018 | 1. Januar | 2019 |
 | Estland | 27. September | 2018 | 1. Januar | 2019 |
 | Eswatini | 24. November | 2020 | 22. Februar | 2021 |
@@ -352,6 +357,7 @@ Geltungsbereich am 24. Februar 2021
 | Finnland | 14. November | 2017 | 1. Januar | 2019 |
 | Frankreich | 29. März | 2018 | 1. Januar | 2019 |
 | Gabun | 28. Februar | 2018 | 1. Januar | 2019 |
+| Gambia | 5. Mai | 2021 | 3. August | 2021 |
 | Ghana | 2. August | 2019 | 31. Oktober | 2019 |
 | Grenada | 29. Mai | 2018 | 1. Januar | 2019 |
 | Griechenland | 5. Oktober | 2018 | 1. Januar | 2019 |
@@ -362,10 +368,13 @@ Geltungsbereich am 24. Februar 2021
 | Island | 25. Januar | 2021 | 25. April | 2021 |
 | Japan | 18. Dezember | 2018 | 1. Januar | 2019 |
 | Jordanien | 16. Oktober | 2019 | 14. Januar | 2020 |
+| Kambodscha | 8. April | 2021 | 7. Juli | 2021 |
+| Kamerun | 24. August | 2021 | 22. November | 2021 |
 | Kanada | 3. November | 2017 | 1. Januar | 2019 |
 | Kap Verde | 28. Oktober | 2020 | 26. Januar | 2021 |
 | Kirgisistan | 8. September | 2020 | 7. Dezember | 2020 |
 | Kiribati | 26. Oktober | 2018 | 1. Januar | 2019 |
+| Kolumbien | 25. Februar | 2021 | 26. Mai | 2021 |
 | Komoren | 16. November | 2017 | 1. Januar | 2019 |
 | Korea (Nord-) | 21. September | 2017 | 1. Januar | 2019 |
 | Kroatien | 6. Dezember | 2018 | 1. Januar | 2019 |
@@ -407,6 +416,7 @@ Geltungsbereich am 24. Februar 2021
 | Ruanda | 23. Mai | 2017 | 1. Januar | 2019 |
 | Rumänien | 1. Juli | 2020 | 29. September | 2020 |
 | Russland | 3. Oktober | 2020 | 1. Januar | 2021 |
+| Sambia | 15. März | 2021 | 13. Juni | 2021 |
 | Samoa | 23. März | 2018 | 1. Januar | 2019 |
 | San Marino | 20. Oktober | 2020 | 18. Januar | 2021 |
 | São Tomé und Príncipe | 4. Oktober | 2019 | 2. Januar | 2020 |
@@ -419,11 +429,13 @@ Geltungsbereich am 24. Februar 2021
 | Slowenien | 7. Dezember | 2018 | 1. Januar | 2019 |
 | Sri Lanka | 28. September | 2018 | 1. Januar | 2019 |
 | Südafrika | 1. August | 2019 | 30. Oktober | 2019 |
+| Syrien | 5. April | 2021 | 4. Juli | 2021 |
 | Togo | 8. März | 2018 | 1. Januar | 2019 |
 | Tonga | 17. September | 2018 | 1. Januar | 2019 |
 | Trinidad und Tobago | 17. November | 2017 | 1. Januar | 2019 |
 | Tschad | 26. März | 2019 | 24. Juni | 2019 |
 | Tschechische Republik | 27. September | 2018 | 1. Januar | 2019 |
+| Tunesien | 27. August | 2021 | 25. November | 2021 |
 | Turkmenistan | 31. August | 2020 | 29. November | 2020 |
 | Tuvalu | 21. September | 2017 | 1. Januar | 2019 |
 | Uganda | 21. Juni | 2018 | 1. Januar | 2019 |
@@ -432,6 +444,7 @@ Geltungsbereich am 24. Februar 2021
 | Vanuatu | 20. April | 2018 | 1. Januar | 2019 |
 | Vereinigtes Königreich | 14. November | 2017 | 1. Januar | 2019 |
 | Gibraltar | 18. Oktober | 2019 | 18. Oktober | 2019 |
+| Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
 | Vietnam | 27. September | 2019 | 26. Dezember | 2019 |
 | Zypern | 22. Juli | 2019 | 20. Oktober | 2019 |
 | * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten <br>Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
