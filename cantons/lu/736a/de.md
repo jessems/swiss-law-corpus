@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2021-06-15"
-source: "https://www.lexfind.ch/tolv/207266/de"
+version: "2021-09-10"
+source: "https://www.lexfind.ch/tolv/208834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 15. Juni 2021)
+vom 4. Juli 2017 (Stand 10. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -89,6 +89,7 @@ Sursee *
 Escholzmatt-Marbach *
 Inwil *
 Hochdorf *
+Nebikon *
 
 4. März 2018
 9. März 2018
@@ -100,6 +101,7 @@ Hochdorf *
 27. August 2019
 27. Mai 2019
 29. November 2020
+24. August 2020
 
 3. Juli 2018
 19. März 2019
@@ -111,6 +113,7 @@ Hochdorf *
 11. Februar 2020
 24. März 2020
 15. Juni 2021
+10. September 2021
 
 Nr. 736a
 
@@ -151,6 +154,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Inwil"
 Ziff. 1 Abs. 1, Tabelle,
 "Hochdorf"
+Ziff. 1 Abs. 1, Tabelle,
+"Nebikon"
 
 21.11.2017
 
@@ -241,6 +246,14 @@ G 2020-020
 eingefügt
 
 G 2021-043
+
+10.09.2021
+
+10.09.2021
+
+eingefügt
+
+G 2021-060
 
 4
 
@@ -341,6 +354,14 @@ G 2020-020
 
 15.06.2021
 
+eingefügt
+
+G 2021-043
+
+10.09.2021
+
+10.09.2021
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -363,6 +384,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Inwil"
 Ziff. 1 Abs. 1, Tabelle,
 "Hochdorf"
+Ziff. 1 Abs. 1, Tabelle,
+"Nebikon"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -370,4 +393,4 @@ G 2017-103
 
 eingefügt
 
-G 2021-043
+G 2021-060
