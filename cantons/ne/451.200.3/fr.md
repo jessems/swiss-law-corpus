@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.3"
 title: "Règlement définissant les écolages et les émoluments du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2017-08-21"
-source: "https://www.lexfind.ch/tolv/63409/fr"
+version: "2021-09-10"
+source: "https://www.lexfind.ch/tolv/210238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12081"
 format: "pdf"
 ---
@@ -19,14 +19,14 @@ définissant les écolages et les émoluments du
 Conservatoire de musique neuchâtelois
 
 Etat au
-21 août 2017
+10 septembre 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 4 de la loi sur le Conservatoire de musique neuchâtelois (LCMN), du
 27 juin 20061);
 vu la loi concernant les émoluments, du 10 novembre 19202);
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation et de la famille,
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation
+et de la famille,
 arrête:
 
 Objet
@@ -38,7 +38,7 @@ fixation et les émoluments, tels que les frais d’immatriculation ou d’exame
 Définitions et
 abréviations
 
-Art. 2 Au sens du présent règlement, on entend par:
+Art. 23) Au sens du présent règlement, on entend par:
 a) CMNE: Conservatoire de musique neuchâtelois;
 b) Ecolage de base: Ecolage correspondant à une capacité contributive de
 120'000 francs;
@@ -47,69 +47,74 @@ c) Elève: Elève jusqu’à 20 ans ou jusqu’à 29 ans s’il est en cours de 
 d) Elève adulte: Elève du CMNE qui n’entre pas dans la définition de l'élève au
 sens du présent règlement;
 e) Cursus école de musique (ci-après: Cursus EM): Toutes les prestations du
-CMNE, hormis le cursus fanfare, le cursus préprofessionnel (ci-après:
-Cursus PP) et le cursus adultes;
-f) ForCom: Formations complémentaires (ensembles, stages et ateliers);
-g) EI: Enseignement individuel;
-h) IM: Initiation musicale;
-i) LM: Langage musical;
-j) MuCh: Musique de chambre;
-k) Taxation fiscale récente: Taxation fiscale définitive dont l’écart n’excède pas
-deux ans entre l’année fiscale concernée et l’année scolaire pour laquelle
-l’écolage doit être déterminé.
+CMNE, hormis le cursus fanfare, le cursus préprofessionnel (ci-après: Cursus
+PP) et le cursus adultes;
+f) ACMN: Association Cantonale des Musiques Neuchâteloises;
+g) AAAJu: Association des Accordéonistes de l’Arc Jurassien;
+h) CCI: Cours collectifs instrumentaux;
+i) EC: Ensembles et chœurs;
+j) EI: Enseignement instrumental et vocal - cours individuels;
+k) IM: Initiation musicale – cours collectifs;
+l) IPE: Initiation parent-enfant;
+m) II: Initiation instrumentale;
 
-o
-
-FO 2015 N 18
-1)
-RSN 451.20
-2)
-RSN 152.150
+FO 2015 No 18
+1) RSN 451.20
+2) RSN 152.150
+3) Teneur selon A du 8 septembre 2021 (FO 2021 N° 36) avec effet au 10 septembre 2021
 
 1
 
 451.200.3
+n) FV: Formation vocale initiale;
+o) PP: Préprofessionnel;
+p) SO: Solfège – cours collectifs.
 Immatriculation et
 émoluments
 
-Art. 3 1Les émoluments demandés pour l’immatriculation, l’inscription à un
+Art. 34) 1Les émoluments demandés pour l’immatriculation, l’inscription à un
 examen et la délivrance d’un titre sont définis dans le chapitre 2 de l’annexe au
 présent règlement.
+L’émolument d’immatriculation au CMNE est dû une seule fois. Il est néanmoins
+dû une deuxième fois en cas:
 2
 
-L’émolument d’immatriculation au CMNE est dû une seule fois sauf en cas
-d’interruption des études de plus de quatre semestres, auquel cas il est à
-nouveau dû.
-3
-
+a) de nouvelle immatriculation après une interruption des études de plus de
+quatre semestres;
+b) d’immatriculation dans un nouveau cours suite à une demande de
+changement de cours collectif durant l’année.
 L’émolument d'immatriculation est dû en cas de retrait de l'inscription après le
 15 juin, respectivement après le 31 août pour les cours collectifs.
-4
+3
 
 L’immatriculation entraîne, après un délai de deux semaines suivant le début
 des cours, l’obligation de s’acquitter de l’écolage pour une année, même si par
 la suite, l’élève est empêché de suivre les cours. En cas d'absence sans faute,
-l'article 7 du règlement des études et des examens du Conservatoire de
-musique neuchâtelois, du 19 décembre 20073), est réservé.
-5
+l'article 7 du règlement des études et des examens du Conservatoire de musique
+neuchâtelois, du 19 décembre 20075), est réservé.
+4
 
 Les finances d’examen sont payables d’avance.
+
+5
 
 Ecolages
 1. Fixation
 
-Art. 44) 1Les écolages de base semestriels sont définis dans le chapitre
-premier de l’annexe au présent règlement.
+Art. 46) 1Les écolages de base semestriels sont définis dans le chapitre premier
+de l’annexe au présent règlement.
 2
 
-Les écolages, à l'exception de ceux du cursus fanfare et du cursus PP, font
-l’objet d’une indexation en fonction de la capacité contributive des élèves
-adultes, des élèves financièrement indépendants ou, à défaut, des parents ou
-des personnes légalement tenues à l'entretien pour les autres élèves.
+Pour chaque année scolaire, les écolages, à l'exception de ceux des cursus
+ACMN et AAAJu, des ensembles et chœurs et du cursus PP, font l’objet d’une
+indexation en fonction de la capacité contributive des élèves adultes, des élèves
+financièrement indépendants ou, à défaut, des parents ou des personnes
+légalement tenues à l'entretien pour les autres élèves.
+Pour l’ensemble de l’année scolaire en cours, le calcul de l’écolage est établi
+au mois de septembre, en fonction de la capacité contributive qui est déterminée
+par le chiffre 2.6 de la taxation fiscale définitive la plus récente.
 3
 
-La capacité contributive est déterminée par le chiffre 2.6 de la taxation fiscale
-la plus récente.
 4
 
 Pour les élèves, cette indexation correspond à une variation progressive et
@@ -117,36 +122,41 @@ linéaire, en fonction des éléments suivants:
 Capacité contributive
 50.000 francs et moins (limite minimale)
 Dès 50.001 francs et jusqu'à 119.999 francs
+120.000 francs
+
+4)
+5)
+6)
+
+2
 
 Effet sur l’écolage
 Ecolage de base réduit de
 20% de sa valeur
 Ecolage de base réduit
 proportionnellement
-
-120.000 francs
-
 Ecolage de base
 
+Teneur selon A du 8 septembre 2021 (FO 2021 N° 36) avec effet au 10 septembre 2021
+RSN 451.200.2
+Teneur selon A du 28 septembre 2015 (FO 2015 N° 39) avec effet au 1 er octobre 2015 et A du
+8 septembre 2021 (FO 2021 N° 36) avec effet au 10 septembre 2021
+
+451.200.3
 Dès 120.001 francs et jusqu'à 189.999
 francs
+190.000 francs et plus (limite maximale)
 
 Ecolage de base augmenté
 proportionnellement
 Ecolage de base augmenté
 de 20% de sa valeur
 
-190.000 francs et plus (limite maximale)
 5
 
 Pour les élèves adultes, cette indexation correspond à une augmentation
 progressive et linéaire, en fonction des éléments suivants:
 Capacité contributive
-
-3)
-4)
-
-2
 
 Ecolage
 
@@ -164,36 +174,31 @@ proportionnellement
 
 Ecolage de base x 2
 
-RSN 451.200.2
-er
-Teneur selon A du 28 septembre 2015 (FO 2015 N° 39) avec effet au 1 octobre 2015
-
-451.200.3
 6
 
 En cas d'autorité parentale conjointe et de garde commune ou alternée, la
-capacité contributive est déterminée par les revenus cumulés des
-représentants légaux.
+capacité contributive est déterminée par les revenus cumulés des représentants
+légaux.
 7
 
-Les écolages de base des élèves incluent la possibilité de bénéficier de la
-voie de formation rapide Cursus+ sans majoration.
+Les écolages de base des élèves incluent la possibilité de bénéficier de la voie
+de formation rapide Cursus+ sans majoration.
+Les représentants légaux ou les élèves qui viennent d’arriver dans le canton et
+qui ne sont pas en mesure de fournir une taxation fiscale récente sont mis au
+bénéfice de l’écolage de base pendant une année.
 8
 
-Les représentants légaux ou les élèves qui viennent d’arriver dans le canton
-et qui ne sont pas en mesure de fournir une taxation fiscale récente sont mis
-au bénéfice de l’écolage de base pendant une année.
 9
 
 Lorsque la taxation fiscale n'est pas disponible dans le délai requis, l'écolage
 concerné est soumis à l’indexation maximale pendant une année au moins.
+Les élèves ou les élèves adultes qui n’ont pas leur domicile légal dans le
+canton sont soumis à un écolage correspondant au coût effectif de
+l’enseignement lorsque cela est prévu dans l’annexe du présent règlement. En
+cas de départ du canton en cours d’année scolaire, l’écolage au tarif cantonal
+est appliquée jusqu’à la fin de celle-ci.
 10
 
-Les élèves ou les élèves adultes qui ne sont pas domiciliés dans le canton
-sont soumis à un écolage correspondant au coût effectif de l’enseignement
-établi au début de chaque année scolaire par le CMNE et validé par le service
-de l'enseignement obligatoire sur la base d'une moyenne des deux années
-précédentes.
 11
 
 Le Conservatoire est autorisé à consulter la base de données du système
@@ -216,26 +221,41 @@ Cursus adultes.
 3. Indexation
 à l’IPC
 
-Art. 6 1A partir de l’année 2021, au début de chaque législature, les écolages
-sont indexés au renchérissement annuel moyen positif des quatre dernières
-années de l'indice suisse des prix à la consommation (IPC).
+Art. 67) 1Au début de chaque législature, les écolages sont indexés, avec effet
+une année scolaire plus tard, au renchérissement des quatre dernières années
+de l'indice suisse des prix à la consommation (IPC).
+
+7)
+
+Teneur selon A du 8 septembre 2021 (FO 2021 N° 36) avec effet au 10 septembre 2021
+
+3
+
+451.200.3
 2
 
 Les montants des écolages indexés sont arrondis au franc ou au demi-franc
 directement inférieur.
+Défaut de
+paiement
+
+Art. 6a8) En cas de défaut de paiement des frais d’écolage, d’émolument ou
+d’immatriculation, après deux rappels sans effet, l’élève peut être exmatriculé-e
+et de ce fait, ne plus avoir accès aux cours du CMNE.
+
 Abrogation
 
 Art. 7 Le règlement concernant les frais d’immatriculation, les émoluments
-administratifs et les écolages du Conservatoire de musique neuchâtelois, du
-27 juin 20115), est abrogé.
+administratifs et les écolages du Conservatoire de musique neuchâtelois, du 27
+juin 20119), est abrogé.
 
 Disposition
 transitoire
 
 Art. 8 Les élèves ou les élèves adultes qui ne sont pas domiciliés dans le
-canton et qui ont été admis en formation terminale ou supérieure avant la
-rentrée 2015-2016 peuvent terminer leur formation aux mêmes conditions que
-les élèves neuchâtelois.
+canton et qui ont été admis en formation terminale ou supérieure avant la rentrée
+2015-2016 peuvent terminer leur formation aux mêmes conditions que les
+élèves neuchâtelois.
 
 Entrée en vigueur
 et publication
@@ -250,194 +270,209 @@ Le présent règlement entre en vigueur au 17 août 2015.
 
 Il est publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
-5)
 
+8)
+9)
+
+4
+
+Introduit par A du 8 septembre 2021 (FO 2021 N° 36) avec effet au 10 septembre 2021
 FO 2011 N° 26
 
-3
-
 451.200.3
+A.
 Annexe au règlement définissant les écolages et les émoluments du
-Conservatoire de musique neuchâtelois
+Conservatoire de musique neuchâtelois10)
 
 CHAPITRE PREMIER
-Ecolages de base (en francs et par semestre)6)
-Cursus « Ecole de musique »
+Ecolages de base (en francs et par semestre)
+Cursus école de musique*
 Forfait Jeunes années
 
-de 3 à 6* ans
+Initiation parent-enfant
+collectif (3 ans)
+Initiation musicale collectif
+(4 à 6 ans 1ère – 3ème année
+primaire)
+Initiation instrumentale
+collectif – guitare, harpe (4 à
+6 ans)
+Préparatoire instrumental
+(4 à 6 ans)
+Préparatoire tutti (4-6 ans)
 
-Initiation P/E (Initiation parents-enfants 45')
+Forfait Classique / Jazz’n’Roll*
+
+Dès 3 ans
+Canton
+
+Hors
+canton
+
+IPE 45’
 
 150.-
 
-Initiation musicale 45 (IM 45' + ForCom)
+280.-
+
+IM 45’ + EC
 
 105.-
 
-Préparatoire 30 (EI 30' + ForCom)
+295.-
+
+II 45’ + EC
+
+150.-
+
+295.-
+
+EI 30’ + EC
 
 415.-
 
-Préparatoire tutti (EI 30' + IM 45' + ForCom)
-ème
+1'455.-
 
-505.e
+EI 30’ + IM
+45’ + EC
 
-*Les élèves de la 3
-année de la scolarité obligatoire ayant leur 7 anniversaire après le 31 juillet
-peuvent également suivre l'initiation musicale.
+505.-
 
-Cursus « Ecole de musique »
-Forfait Classique / Jazz /
-spécialisée
+1'735.-
 
-Selon l’âge
+Dès 7
+ans, 4ème
+primaire
+(selon âge
 défini dans le
-Pédagogie règlement
-des études
-du CMNE
+règlement
+des études)
 
-à partir de 30
-ans et plus
+À partir de
+30 ans et
+plus
 
-Elémentaire 30 (EI 30' + LM 50' + ForCom)
+Canton
+Élémentaire /
+Moyen
+Élémentaire /
+Moyen
+Secondaire I /
+Secondaire II
+Secondaire I /
+Secondaire II
+Terminal
+Supérieur
+
+10)
+
+EI 30' + SO
+45’ + EC
+EI 45' + SO
+45’ + EC
+EI 45' + SO
+60’ + EC
+EI 60' + SO
+60’ + EC
+EI 60' + SO
+60’+ EC
+EI 60' + EC
+
+Hors
+canton
 
 555.-
 
-Moyen 30 (EI 30' + LM 50' + ForCom)
-
-555.-
-
-Elémentaire 45 (EI 45' + LM 50' + ForCom)
+1'765.-
 
 775.-
 
-Moyen 45 (EI 45' + LM 50' + ForCom)
-
-775.-
-
-Secondaire I 45 (EI 45' + LM 60' + ForCom)
+2'485.-
 
 795.-
 
-Secondaire II 45 (EI 45' + LM 60' + ForCom)
-
-795.-
-
-Secondaire I 60 (EI 60' + LM 60' + ForCom)
+2'545.-
 
 1'015.-
 
-Secondaire II 60 (EI 60' + LM 60' + ForCom)
-
-1'015.-
-
-Terminal 60 (EI 60' + LM 60' + ForCom)
+3'265.-
 
 1'015.-
 
 1'825.-
 
-CSup 60 (EI 60' + ForCom)
+3'265.-
 
 895.-
 
 1'610.-
 
-CSup 90 (EI 90' + ForCom)
+2'895.-
+
+Teneur selon A du 8 septembre 2021 (FO 2021 N° 36) avec effet au 10 septembre 2021
+
+5
+
+Supérieur
+
+EI 90' + EC
 
 1'335.-
 
 2'405.-
 
-Cursus « Ecole de musique »
-Forfait Langage musical
+4'335.-
 
-jusqu'à
+Canton
+
+Hors
+canton
+
+Formation vocale initiale (8-12 ans)*
+
+Formation vocale
+initiale collectif
+
+FV 45’+ SO +
+EC
+
+380.-/200.**
+
+720.-
+
+*L’âge est calculé au 31 juillet
+**En plus, en cas d’inscription à un cours individuel
+
+Solfège à la carte
+(dès 7 ans)*
+
+De 7 à
 17 ans
 
-de 18 à
+De 18 à
 29 ans
 
-Elémentaire 1 (LM 45' + ForCom)
-
-180.-
-
-215.-
-
-6)
-
-à partir
-de 30
+De 30
 ans et
 plus
 
-Teneur selon A du 27 mars 2017 (FO 2017 N° 13) avec effet au 21 août 2017
+Pour
+tous les
+âges
+Hors
+canton
 
-4
+Canton
+Élémentaire
+/ Moyen
+Secondaire
+/ Terminal –
+Jazz’n’Roll
+Secondaire
+/ Terminal Modules
 
-451.200.3
-
-Elémentaire 2 (LM 45' + ForCom)
-
-180.-
-
-Moyen 1 (LM 45' + ForCom)
-
-180.-
-
-215.-
-
-Moyen 2 (LM 45' + ForCom)
-
-180.-
-
-215.-
-
-Secondaire 1 (LM 60' + ForCom)
-
-215.-
-
-260.-
-
-Secondaire 2 (LM 60' + ForCom)
-
-215.-
-
-260.-
-
-Terminal 1 (LM 60' + ForCom)
-
-215.-
-
-260.-
-
-385.-
-
-Terminal 2 (LM 60' + ForCom)
-
-215.-
-
-260.-
-
-385.-
-
-Cursus « Adulte »
-Forfait Langage musical à la carte
-
-jusqu'à
-17 ans
-
-de 18 à
-29 ans
-
-à partir
-de 30
-ans et
-plus
-
-LM 45 (LM 45' + ForCom)
+SO 45'
++ EC
 
 180.-
 
@@ -445,7 +480,10 @@ LM 45 (LM 45' + ForCom)
 
 325.-
 
-LM 60 (LM 60' + ForCom)
+325.-
+
+SO 60'
++ EC
 
 215.-
 
@@ -453,70 +491,122 @@ LM 60 (LM 60' + ForCom)
 
 385.-
 
-Cursus « Adulte »
-Forfait « individuel » ou « complet » (avec
-LM)
+385.-
 
-215.-
+SO 60’
 
-de 18 à 29
-ans
+Formation aux adultes*
 
-à partir de 30
-ans et plus
+50.- par module
 
-Libre 30 (EI 30' + ForCom)
+De 18 à
+29 ans
+
+À partir
+30 ans et
+plus
+
+Canton
+
+6
+
+Pour tous
+les âges
+Hors canton
+
+Libre 30
+
+EI 30'+ EC
 
 545.-
 
 820.-
 
-Libre 45 (EI 45' + ForCom)
+1'455.-
+
+Libre 45
+
+EI 45' + EC
 
 810.-
 
 1'215.-
 
-Libre 60 (EI 60' + ForCom)
+2'175.-
+
+Libre 60
+
+EI 60' + EC
 
 1'075.-
 
 1'615.-
 
-Libre 30 (EI 30' + LM 60' + ForCom)
+2'895.-
+
+Libre 30 +
+SO
+Libre 45 +
+SO
+Libre 60 +
+SO
+
+EI 30'+ SO
++ EC
+EI 45' + SO
++ EC
+EI 60' + SO
++ EC
 
 690.-
 
 1'035.-
 
-Libre 45 (EI 45' + LM 60' + ForCom)
+1'825.-
 
 955.-
 
 1'435.-
 
-Libre 60 (EI 60' + LM 60' + ForCom)
+2'545.-
 
 1'220.-
 
 1'830.-
 
-Cursus « Ecole de musique »
-Musique de chambre duo/octuor
+3'265.-
 
-jusqu'à
-17 ans
+451.200.3
+Cours collectifs
+instrumentaux
+(groupes de 2 à 4
+élèves – écolage non
+compris dans le
+*
+forfait)
 
-de 18 à
+De 7 à
+17
+ans
+
+De 18 à
 29 ans
 
-à partir
-de 30
+De 30
 ans et
 plus
 
-MuCh 15
-(Musique de chambre 15'/pers. min. 2 pers)
+Pour tous
+les âges
+Hors
+canton
+
+Canton
+Musique de
+chambre – 15’ par
+personne
+Ukulélé – 15’ par
+personne
 
 200.-
 
@@ -524,50 +614,97 @@ MuCh 15
 
 360.-
 
-Cursus « Ecole de musique »
-Formation vocale initiale (7 à 17 ans)
-Formation vocale initiale 30' (2 pers.) ou 45' (3 pers.)
+720.-
 
-380.-
+Ensembles, orchestres et chœurs
+Inclus dans le forfait pour les élèves inscrits à un cours individuel
 
-Pratique d'ensemble – Musiciens externes au Conservatoire
-ForCom
+Ensembles et chœurs
 
 200.-
 
-5
+*L’âge est calculé au 31 juillet
 
-Forfait « Cursus préprofessionnel »
-PP (Formation complète)
-PP (Formation théorique seule)
+Formation préprofessionnelle
 
-2'000.500.-
+Formation complète
 
-Forfait « Fanfare »
-(selon les modalités définies par voie de concordat avec les fanfares)
+Canton
 
-Fanfare (EI 30' + IM 45'/LM 50' + ForCom)
+Hors canton***
+
+2’000.-
+
+24'000.-
+
+***Les étudiant-e-s hors canton ayant été accepté-e-s en formation PP comédie musicale
+
+bénéficient du tarif cantonal
+
+Cursus ACMN et AAAJU
+(selon les modalités définies par voie de concordat avec l’ACMN et l’AAAJU)
+
+Élémentaire et Moyen
+
+EI 30 min + SO 45’ +
+EC
 
 400.-
 
+Essai
+Bon pour une leçon de 30 minutes
+
+40.-
+
+Carte multicours pour les jeunes (30 min) / Cours instrumentaux et
+chant, individuels
+Canton
+
+Hors canton
+
+5 cours
+
+200.-
+
+400.-
+
+10 cours
+
+390.-
+
+790.-
+
+Carte multicours pour les adultes (45 min)
+
+7
+
+Canton
+
+Hors canton
+
+5 cours
+
+400.-
+
+900.-
+
+10 cours
+
+780.-
+
+1'700.-
+
 CHAPITRE 2
-Emoluments (en francs)
-
-6
-
+Émoluments (en francs)
 Immatriculation
-
-50.-
-
-Inscription aux examens finaux des degrés terminal,
-supérieur et préprofessionnel
-
-250.-
-
+Inscription aux examens finaux des
+degrés terminal, supérieur et
+préprofessionnel
 Désinscription tardive aux examens
-
-50.-
-
 Délivrance d’un titre
+Immatriculation dans un nouveau
+cours collectif
+
+8
 
 50.-
