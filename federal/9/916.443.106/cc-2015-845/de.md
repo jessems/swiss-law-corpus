@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2021-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210824/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210824-de-xml-1.xml"
+version: "2021-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210911/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210911-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-DS-EDI)
 
-vom 18. November 2015 (Stand am 24. August 2021) (Stand am 24. August 2021)
+vom 18. November 2015 (Stand am 11. September 2021) (Stand am 11. September 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -109,7 +109,7 @@ Anhang 1
 | 10. Richtlinie 96/22/EG | Richtlinie 96/22/EG des Rates vom 29. April 1996 über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von β-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG, ABl. L 125 vom 23.5.1996, S. 3; zuletzt geändert durch Richtlinie 2008/97/EG, ABl. L 318 vom 28.11.2008, S. 9. |
 | 11. ... |  |
 | 12. Entscheidung 2000/572/EG | Entscheidung 2000/572/EG der Kommission vom 8. September 2000 zur Festlegung der Veterinärbedingungen und der Veterinärbescheini-gungen für die Einfuhr von Hackfleisch/Faschiertem und Fleischzu-bereitungen aus Drittländern und zur Aufhebung der Entscheidung 97/29/EG, ABl. L 240 vom 23.9.2000, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/622, ABl. L 89 vom 1.4.2017, S. 11. |
-| 13. Verordnung (EG) Nr. 999/2001 | Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) 2021/1176, ABl. L 256 vom 19.7.2021, S. 56. |
+| 13. Verordnung (EG) Nr. 999/2001 | Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch Verordnung (EU) 2021/1372, ABl. L 295 vom 18.8.2021, S. 1. |
 | [tab]14. Verordnung (EG) Nr. 178/2002 | Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. L 31 vom 1.2.2002, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1. |
 | 15. Entscheidung 2002/805/EG | Entscheidung 2002/805/EG der Kommission vom 15. Oktober 2002 über Schutzmassnahmen betreffend für die Tierernährung bestimmte und aus der Ukraine eingeführte Erzeugnisse tierischen Ursprungs, Fassung gemäss ABl. L 278 vom 16.10.2002, S. 24. |
 | 16. Richtlinie 2002/99/EG | Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt geändert durch Durchführungsbeschluss 2013/417/EU, ABl. L 206 vom 2.8.2013, S. 13. |
@@ -125,7 +125,7 @@ Anhang 1
 | 26. Entscheidung 2004/225/EG | Entscheidung 2004/225/EG der Kommission vom 2. März 2004 über Schutzmassnahmen im Zusammenhang mit bestimmten lebenden Tieren und tierischen Erzeugnissen mit Ursprung in oder Herkunft aus Albanien, Fassung gemäss ABl. L 68 vom 6.3.2004, S. 34. |
 | 27. Richtlinie 2004/68/EG | Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur Festlegung der Veterinärbedingungen für die Einfuhr und die Durchfuhr bestimmter lebender Huftiere in bzw. durch die Gemeinschaft, zur Änderung der Richtlinien 90/426/EWG und 92/65/EWG und zur Aufhebung der Richtlinie 72/462/EWG, ABl. L 139 vom 30.4.2004, S. 321; zuletzt geändert durch Durchführungsbeschluss Nr. 2012/253/EU, ABl. L 125 vom 12.5.2012, S. 51. |
 | 28. Verordnung (EG) Nr. 852/2004 | Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über Lebensmittelhygiene, ABl. L 139 vom 30.4.2004, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109. |
-| 29. Verordnung (EG) Nr. 853/2004 | Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55; zuletzt geändert durch Verordnung (EU) 2019/1243, ABl. L 198 vom 25.7.2019, S. 241. |
+| 29. Verordnung (EG) Nr. 853/2004 | Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55; zuletzt geändert durch Delegierte Verordnung (EU) 2021/1374, ABl. L 297 vom 20.8.2021, S. 1. |
 | 30. ... |  |
 | [tab]30*a*.Verordnung (EG) Nr. 1/2005 | Verordnung (EG) Nr. 1/2005 des Rates vom 22. Dezember 2004 über den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sowie zur Änderung der Richtlinien 64/432/EWG und 93/119/EG und der Verordnung (EG) Nr. 1255/97, ABl. L 3 vom 5.1.2005, S. 1; geändert durch Verordnung (EU) 2017/625, ABl. L 95 vom 7.4.2017, S. 1. |
 | 31. ... |  |
