@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2021-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210824/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210824-it-xml-1.xml"
+version: "2021-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210911/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210911-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 24 agosto 2021) (Stato 24 agosto 2021)
+del 18 novembre 2015 (Stato 11 settembre 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -109,7 +109,7 @@ Allegato 1
 | 10. Direttiva 96/22/CE | Direttiva 96/22/CE del Consiglio, del 29 aprile 1996, concernente il divieto d’utilizzazione di talune sostanze ad azione ormonica, tireostatica e delle sostanze β-agoniste nelle produzioni animali e che abroga le direttive 81/602/CEE, 88/146/CEE e 88/299/CEE, GU L 125 del 23.5.1996, pag. 3; modificata da ultimo dalla direttiva 2008/97/CE, GU L 318 del 28.11.2008, pag. 9. |
 | 11. ... |  |
 | 12. Decisione 2000/572/CE | Decisione 2000/572/CE della Commissione, dell’8 settembre 2000, che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’importazione da paesi terzi di carni macinate e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240 del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2017/622, GU L 89 del 1.4.2017, pag. 11. |
-| 13. Regolamento (CE) n. 999/2001 | Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal regolamento (UE) 2021/1176, GU L 256 del 19.7.2021, pag. 56 |
+| 13. Regolamento (CE) n. 999/2001 | Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal regolamento (UE) 2021/1372, GU L 295 del 18.8.2021, pag. 1. |
 | 14. Regolamento (CE) n. 178/2002 | Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l’Autorità europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare, GU L 31 del 1.2.2002, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1381, GU L 231 del 6.9.2019, pag. 1. |
 | 15. Decisione 2002/805/CE | Decisione 2002/805/CE della Commissione, del 15 ottobre 2002, recante misure di protezione applicabili a taluni prodotti di origine animale destinati all’alimentazione animale e importati dall’Ucraina, versione della GU L 278 del 16.10.2002, pag. 24. |
 | 16. Direttiva 2002/99/CE | Direttiva 2002/99/CE del Consiglio, del 16 dicembre 2002, direttiva del Consiglio che stabilisce norme di polizia sanitaria per la produzione, la trasformazione, la distribuzione e l’introduzione di prodotti di origine animale destinati al consumo umano, GU L 18 del 23.1.2003, pag. 11; modificata da ultimo dalla decisione 2013/417/UE, GU L 206 del 2.8.2013, pag. 13. |
@@ -125,7 +125,7 @@ Allegato 1
 | 26. Decisione 2004/225/CE | Decisione 2004/225/CE della Commissione, del 2 marzo 2004, recante misure di protezione per quanto riguarda alcuni animali vivi e prodotti animali originari o provenienti dall’Albania, versione della GU L 68 del 6.3.2004, pag. 34. |
 | 27. Direttiva 2004/68/CE | Direttiva 2004/68/CE del Consiglio, del 26 aprile 2004, che stabilisce norme di polizia sanitaria per le importazioni e il transito nella Comunità di determinati ungulati vivi, che modifica le direttive 90/426/CEE e 92/65/CEE e che abroga la direttiva 72/462/CEE, GU L 139 del 30.4.2004, pag. 321; modificata da ultimo dalla decisione di esecuzione 2012/253/UE, GU L 125 del 12.5.2012, pag. 51. |
 | 28. Regolamento (CE) n. 852/2004 | Regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, sull’igiene dei prodotti alimentari, GU L 139 del 30.4.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag. 109. |
-| 29. Regolamento (CE) n. 853/2004 | Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.4.2004, pag. 55; modificato da ultimo dal regolamento (UE) 2019/1243, GU L 198 del 25.7.2019, pag. 241. |
+| 29. Regolamento (CE) n. 853/2004 | Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in materia di igiene per gli alimenti di origine animale, GU L 139 del 30.4.2004, pag. 55; modificato da ultimo dal regolamento delegato (UE) 2021/1374, GU L 297 del 20.8.2021, pag. 1. |
 | 30. ... |  |
 | 30*a*. Regolamento (CE) n. 1/2005 | Regolamento (CE) n. 1/2005 del Consiglio, del 22 dicembre 2004, sulla protezione degli animali durante il trasporto e le operazioni correlate che modifica le direttive 64/432/CEE e 93/119/CE e il regolamento (CE) n. 1255/97, GU L 3 del 5.1.2005, pag. 1; modificato dal regolamento (UE) 2017/625, GU L 95 del 7.4.2017, pag. 1. |
 | 31. ... |  |

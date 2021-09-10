@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2021-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210824/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210824-fr-xml-1.xml"
+version: "2021-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210911/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210911-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (Etat le 24 août 2021)
+du 18 novembre 2015 (Etat le 11 septembre 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -109,7 +109,7 @@ Annexe 1
 | 10. Directive 96/22/CE | Directive 96/22/CE du Conseil, du 29 avril 1996, concernant l’interdiction d’utilisation de certaines substances à effet hormonal ou thyréostatique et des substances β-agonistes dans les spéculations animales et abrogeant les directives 81/602/CEE, 88/146/CEE et 88/299/CEE, JO L 125 du 23.5.1996, p. 3; modifiée en dernier lieu par la directive 2008/97/CE, JO L 318 du 28.11.2008, p. 9 |
 | 11. ... |  |
 | 12. Décision 2000/572/CE | Décision 2000/572/CE de la Commission du 8 septembre 2000 définissant les conditions de police sanitaire, les conditions sanitaires et la certification vétérinaire pour les importations de viande hachée et de préparations de viandes en provenance de pays tiers et abrogeant la décision 97/29/CE, JO L 240 du 23.9.2000, p. 19; modifiée en dernier lieu par la décision d’exécution (UE) 2017/622, JO L 89 du 1.4.2017, p. 11 |
-| 13. Règlement (CE) <br>n<sup>o</sup> 999/2001 | Règlement (CE) no 999/2001 du Parlement européen et du Conseil du 22 mai 2001 fixant des règles pour la prévention, le contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le règlement (UE) 2021/1176, JO L 256 du 19.7.2021, p. 56 |
+| 13. Règlement (CE) n<sup>o</sup> 999/2001 | Règlement (CE) n<sup>o</sup> 999/2001 du Parlement européen et du Conseil du 22 mai 2001 fixant des règles pour la prévention, le contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le règlement (UE) 2021/1372, JO L 295 du 18.8.2021, p. 1 |
 | 14. Règlement (CE) n<sup>o</sup> 178/2002 | Règlement (CE) n<sup>o</sup> 178/2002 du Parlement européen et du Conseil du 28 janvier 2002 établissant les principes généraux et les prescriptions générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant des procédures relatives à la sécurité des denrées alimentaires, JO L 31 du 1.2.2002, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1381, JO L 231 du 6.9.2019, p. 1 |
 | 15. Décision 2002/805/CE | Décision 2002/805/CE de la Commission du 15 octobre 2002 relative à certaines mesures de protection à l’égard de certains produits d’origine animale destinés à l’alimentation animale et importés d’Ukraine, version du JO L 278 du 16.10.2002, p. 24 |
 | 16. Directive 2002/99/CE | Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003, p. 11 ; modifiée en dernier lieu par la décision d’exécution 2013/417/UE, JO L 206 du 2.8.2013, p. 13 |
@@ -125,7 +125,7 @@ Annexe 1
 | 26. Décision 2004/225/CE | Décision 2004/225/CE de la Commission du 2 mars 2004 relative à des mesures de protection à l’égard de certains animaux vivants et produits animaux originaires ou en provenance d’Albanie, version du JO L 68 du 6.3.2004, p. 34 |
 | 27. Directive 2004/68/CE | Directive 2004/68/CE du Conseil du 26 avril 2004 établissant les règles de police sanitaire relatives à l’importation et au transit, dans la Communauté, de certains ongulés vivants, modifiant les directives 90/426/CEE et 92/65/CEE et abrogeant la directive 72/462/CEE; JO L 139 du 30.4.2004, p. 321; modifiée en dernier lieu par la décision d’exécution 2012/253/UE, JO L 125 du 12.5.2012, p. 51 |
 | 28. Règlement (CE) n<sup>o</sup> 852/2004 | Règlement (CE) n<sup>o</sup> 852/2004 du Parlement européen et du Conseil du 29 avril 2004 relatif à l’hygiène des denrées alimentaires, JO L 139 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (CE) n<sup>o</sup> 219/2009, JO L 87 du 31.3.2009, p. 109 |
-| 29. Règlement (CE) n<sup>o</sup> 853/2004 | Règlement (CE) n<sup>o</sup> 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55; modifié en dernier lieu par le règlement (UE) 2019/1243, JO L 198 du 25.7.2019, p. 241 |
+| 29. Règlement (CE) n<sup>o</sup> 853/2004 | Règlement (CE) n<sup>o</sup> 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale, JO L 139 du 30.4.2004, p. 55; modifié en dernier lieu par le règlement délégué (UE) 2021/1347, JO L 297 du 20.8.2021, p. 1 |
 | 30. ... |  |
 | 30*a*. Règlement (CE) n<sup>o</sup> 1/2005 | Règlement (CE) n<sup>o</sup> 1/2005 du Conseil du 22 décembre 2004 relatif <br>à la protection des animaux pendant le transport et les opérations annexes et modifiant les directives 64/432/CEE et 93/119/CE <br>et le règlement (CE) n<sup>o</sup> 1255/97, JO L 3 du 5.1.2005, p. 1; modifié <br>par le règlement (UE) 2017/625, JO L 95 du 7.4.2017, p. 1 |
 | 31. ... |  |
