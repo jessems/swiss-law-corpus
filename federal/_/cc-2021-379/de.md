@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20210626-de-xml-1.xml"
+version: "2021-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20210913/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20210913-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 23. Juni 2021 (Stand am 26. Juni 2021)
+vom 23. Juni 2021 (Stand am 13. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -78,20 +78,10 @@ Von der Pflicht nach Absatz 1 ausgenommen sind folgende Personen:
 - c. Personen in Institutionen der familienergänzenden Kinderbetreuung oder in Bildungseinrichtungen, sofern das Tragen einer Gesichtsmaske die Betreuung oder den Unterricht wesentlich erschwert;
 - d. Personen, die eine medizinische oder kosmetische Dienstleistung im Gesicht in Anspruch nehmen;
 - e. auftretende Personen, namentlich Rednerinnen und Redner;
-- f.
-  Personen, die gestützt auf eine Vorgabe in dieser Verordnung von der Maskenpflicht ausgenommen sind:
-  - 1. in den Bereichen Sport, Kultur, Freizeit und Unterhaltung,
-  - 2. in Restaurations-, Bar und Clubbetrieben,
-  - 3. an Veranstaltungen.
+- f.[^8] Personen, die gestützt auf eine Vorgabe in dieser Verordnung in den Bereichen Sport und Kultur von der Maskenpflicht ausgenommen sind;
+- g.[^9] Personen in öffentlich zugänglichen Einrichtungen und Betrieben oder an Veranstaltungen, zu denen der Zugang auf Personen mit einem Zertifikat beschränkt ist.
 
-<sup>3</sup> Badeanstalten einschliesslich Thermalbäder sowie Wellnesseinrichtungen können in ihren Schutzkonzepten Ausnahmen von der Pflicht nach Absatz 1 vorsehen.
-
-<sup>4</sup>
-
-Ist zu öffentlich zugänglichen Einrichtungen und Betrieben oder zu Veranstaltungen der Zugang auf Personen mit einem Zertifikat beschränkt, so müssen die Betreiber und Organisatoren vorsehen, dass die vor Ort tätigen Personen, die Kontakt haben zu Gästen, Kundinnen und Kunden oder Besucherinnen und Besuchern:
-
-- a. selber ein Zertifikat vorweisen können; oder
-- b. falls nicht alle ein Zertifikat vorweisen können: alle in Innenbereichen eine Gesichtsmaske tragen.
+<sup>3</sup> und <sup>4</sup> ...[^10]
 
 <sup>5</sup>
 
@@ -129,7 +119,7 @@ Von der Kontaktquarantäne während der Ausübung der beruflichen Tätigkeit und
 
 - a. Das Konzept gewährleistet den Mitarbeitenden einen einfachen Zugang zu Tests und sieht vor, dass sie regelmässig über die Vorteile der Tests informiert werden.
 - b. Die Mitarbeitenden können sich mindestens einmal pro Woche testen lassen.
-- c. Die Voraussetzungen für die Übernahme der Kosten der Tests durch den Bund nach Anhang 6 Ziffern 3.1 und 3.2 der Covid-19-Verordnung 3 vom 19. Juni 2020[^8] sind erfüllt.
+- c. Die Voraussetzungen für die Übernahme der Kosten der Tests durch den Bund nach Anhang 6 Ziffern 3.1 und 3.2 der Covid-19-Verordnung 3 vom 19. Juni 2020[^11] sind erfüllt.
 
 <sup>5</sup> Die Personen nach Absatz 4 müssen sich ausserhalb der beruflichen Tätigkeit und des Arbeitswegs an die Kontaktquarantäne halten.
 
@@ -215,57 +205,57 @@ Wird bei Personen über 16 Jahren der Zugang nicht auf Personen mit einem Zertif
 
 Für Restaurations-, Bar- und Clubbetriebe, in denen die Konsumation vor Ort erfolgt, gilt Folgendes:
 
-- a.
-  In Innenbereichen:
-  - 1. muss zwischen den Gästegruppen entweder der erforderliche Abstand eingehalten oder müssen wirksame Abschrankungen angebracht werden;
-  - 2. gilt für die Gäste eine Sitzpflicht; namentlich dürfen Speisen und Getränke nur sitzend konsumiert werden;
-  - 3. müssen die Gäste eine Gesichtsmaske tragen, wenn sie nicht an ihrem Tisch sitzen;
-  - 4. müssen die Betreiber die Kontaktdaten von einer Person pro Gästegruppe erheben.
-- b. In Aussenbereichen muss zwischen den Gästegruppen entweder der erforderliche Abstand eingehalten oder müssen wirksame Abschrankungen angebracht werden.
+- a. Die Betriebe müssen bei Personen ab 16 Jahren den Zugang zu Innenbereichen auf Personen mit einem Zertifikat beschränken.
+- b. Den Zugang zu Aussenbereichen können die Betriebe für Personen ab 16 Jahren auf Personen mit einem Zertifikat beschränken; vorbehalten bleibt Artikel 15 Absatz 1<sup>bis</sup>. Sieht ein Betrieb im Aussenbereich keine Beschränkung des Zugangs vor, so muss zwischen den Gästegruppen entweder der erforderliche Abstand eingehalten oder müssen wirksame Abschrankungen angebracht werden.[^12]
 
-<sup>2</sup> Wird bei Personen ab 16 Jahren der Zugang auf Personen mit einem Zertifikat beschränkt, so gilt Absatz 1 nicht.
+<sup>2</sup> ...[^13]
 
-<sup>3</sup>
-
-Für Betriebskantinen gilt einzig Folgendes:
-
-- a. Für die Konsumation im Restaurationsbereich gilt eine Sitzpflicht.
-- b. In Innenbereichen muss der erforderliche Abstand zwischen allen Gästen eingehalten werden.
-- c. Es dürfen ausschliesslich die im betreffenden Betrieb arbeitenden Personen verköstigt werden.
+<sup>3</sup> Betriebskantinen, Restaurationsbetriebe im Transitbereich von Flughäfen sowie in sozialen Einrichtungen, namentlich Anlaufstellen, können auf die Beschränkung des Zugangs für Personen ab 16 Jahren auf Personen mit einem Zertifikat verzichten. Sie müssen diesfalls geeignete Schutzmassnahmen vorsehen, namentlich die Einhaltung des erforderlichen Abstands zwischen den Gästen oder Gästegruppen und die Sitzpflicht während der Konsumation.[^14]
 
 <sup>4</sup> Für Diskotheken und Tanzlokale gilt einzig Artikel 13.
 
-###### Art. 13 Besondere Bestimmungen für Diskotheken und Tanzlokale und andere Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport mit einer Zugangsbeschränkung auf Personen mit einem Zertifikat
+###### Art. 13[^15] Besondere Bestimmungen für Diskotheken und Tanzlokale und andere Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
-<sup>1</sup> Diskotheken und Tanzlokale müssen für Personen ab 16 Jahren den Zugang auf Personen mit einem Zertifikat beschränken.
+<sup>1</sup> Diskotheken und Tanzlokale müssen bei Personen ab 16 Jahren den Zugang auf Personen mit einem Zertifikat beschränken und die Kontaktdaten der Gäste erheben.
 
-<sup>2</sup> In öffentlich zugänglichen Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und Sport, zu denen bei Personen ab 16 Jahren der Zugang auf Personen mit Zertifikat beschränkt ist, gelten ausser der Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10 Absatz 3 keine Einschränkungen nach dieser Verordnung.
+<sup>2</sup> Öffentlich zugängliche Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport, in denen den Besucherinnen und Besuchern nicht ausschliesslich Aussenbereiche offenstehen, müssen bei Personen ab 16 Jahren den Zugang auf Personen mit einem Zertifikat beschränken. Artikel 20 bleibt vorbehalten.
 
-###### Art. 14 Veranstaltungen ohne Zugangsbeschränkung auf Personen mit einem Zertifikat
+###### Art. 14[^16] Veranstaltungen im Freien ohne Zugangsbeschränkung auf Personen mit einem Zertifikat
 
 <sup>1</sup>
 
-Für Veranstaltungen, zu denen der Zugang nicht auf Personen mit einem Zertifikat beschränkt wird, gilt Folgendes:
+Für Veranstaltungen im Freien kann darauf verzichtet werden, den Zugang für Personen ab 16 Jahren auf Personen mit einem Zertifikat zu beschränken, wenn folgende Voraussetzungen erfüllt sind:
 
 - a.
   Die maximale Anzahl Personen, seien es Besucherinnen und Besucher oder Teilnehmende, beträgt 1000; dabei gilt:
-  - 1. besteht für die Besucherinnen und Besucher eine Sitzpflicht, so dürfen höchstens 1000 Besucherinnen und Besucher eingelassen werden;
-  - 2. stehen den Besucherinnen und Besuchern Stehplätze zur Verfügung <br> oder können sie sich frei bewegen, so dürfen in Innenräumen höchstens 250 und im Freien höchstens 500 Besucherinnen und Besucher eingelassen werden.
-- b. Die Einrichtungen dürfen höchstens zu zwei Dritteln ihrer Kapazität besetzt werden.
-- c. Die Durchführung von Veranstaltungen, an denen die Besucherinnen und Besucher tanzen, ist verboten.
+  - 1. Besteht für die Besucherinnen und Besucher eine Sitzpflicht, so dürfen höchstens 1000 Besucherinnen und Besucher eingelassen werden.
+  - 2. Stehen den Besucherinnen und Besuchern Stehplätze zur Verfügung oder können sie sich frei bewegen, so dürfen höchstens 500 Besucherinnen und Besucher eingelassen werden.
+- b. Die Einrichtung ist höchstens zu zwei Dritteln ihrer Kapazität besetzt.
+- c. Die Besucherinnen und Besucher tanzen nicht.
 
-<sup>2</sup>
+<sup>2</sup> Für Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen) mit höchstens 50 Personen, die im Freien, aber nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, gilt einzig Artikel 4; die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.
 
-Für Veranstaltungen in Innenräumen gilt zusätzlich zu Absatz 1 Folgendes:
+###### Art. 14a[^17] Veranstaltungen in Innenräumen ohne Zugangsbeschränkung auf Personen mit einem Zertifikat
 
-- a. Die Pflicht zum Tragen einer Gesichtsmaske richtet sich nach Artikel 6; zudem muss der erforderliche Abstand nach Möglichkeit eingehalten werden.
-- b. Die Konsumation von Speisen und Getränken ist nur in Restaurationsbetrieben erlaubt. Sie ist auch am Sitzplatz ausserhalb eines Restaurationsbetriebs erlaubt, sofern die Kontaktdaten erhoben werden.
+<sup>1</sup>
 
-<sup>3</sup> An Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen), die nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, dürfen in Innenräumen höchstens 30 Personen und im Freien höchstens 50 Personen teilnehmen. Es gilt einzig Artikel 4; die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.
+Für Veranstaltungen in Innenräumen kann darauf verzichtet werden, den Zugang für Personen ab 16 Jahren auf Personen mit einem Zertifikat zu beschränken, wenn folgende Voraussetzungen erfüllt sind:
+
+- a. Die maximale Anzahl Personen, seien es Besucherinnen und Besucher oder Teilnehmende, beträgt 30.
+- b. Es handelt sich um eine Veranstaltung eines Vereins oder einer anderen beständigen Gruppe, deren Mitglieder dem Organisator bekannt sind.
+- c. Die Einrichtung ist höchstens zu zwei Dritteln ihrer Kapazität besetzt.
+- d. Die Pflicht zum Tragen einer Gesichtsmaske nach Artikel 6 wird befolgt; zudem wird der erforderliche Abstand nach Möglichkeit eingehalten.
+- e. Es werden keine Speisen und Getränke konsumiert.
+
+<sup>2</sup> Für religiöse Veranstaltungen, Bestattungsfeiern, Veranstaltungen im Rahmen der üblichen Tätigkeit und der Dienstleistungen von Behörden, Veranstaltungen zur politischen Meinungsbildung sowie Treffen etablierter Selbsthilfegruppen in den Bereichen der Suchtbekämpfung und der psychischen Gesundheit gelten die Vorgaben nach Absatz 1 Buchstaben c–e; zudem müssen die Kontaktdaten der anwesenden Personen erhoben werden. Die maximale Anzahl Personen, seien es Besucherinnen und Besucher oder Teilnehmende, beträgt 50.
+
+<sup>3</sup> Für private Veranstaltungen mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, gilt einzig Artikel 4; die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.
 
 ###### Art. 15 Veranstaltungen mit einer Zugangsbeschränkung auf Personen mit einem Zertifikat
 
 <sup>1</sup> Für Veranstaltungen, zu denen bei Personen ab 16 Jahren der Zugang auf Personen mit einem Zertifikat beschränkt wird, gelten unter Vorbehalt von Absatz 2 ausser der Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10 Absatz 3 keine Einschränkungen nach dieser Verordnung.
+
+<sup>1bis</sup> Für Veranstaltungen im Freien, zu denen der Zugang für Personen ab 16 Jahren auf Personen mit einem Zertifikat beschränkt wird, gilt diese Beschränkung auch für die Aussenbereiche von zur Veranstaltung gehörigen Restaurations-, Bar- und Clubbetrieben.[^18]
 
 <sup>2</sup> Für Veranstaltungen mit mehr als 1000 Personen gelten die Artikel 16 und 17.
 
@@ -301,12 +291,13 @@ Der Kanton widerruft eine Bewilligung oder erlässt zusätzliche Einschränkunge
 
 <sup>2</sup> Die Kantone können bei Freiluftveranstaltungen im Sportbereich, die auf längeren Wegstrecken oder auf Strecken im freien Gelände stattfinden und bei denen aufgrund örtlicher Gegebenheiten weder Zugangskontrollen noch Absperrungen möglich sind, Ausnahmen von der Zugangsbeschränkung nach Absatz 1 erlauben.
 
-###### Art. 18 Besondere Bestimmungen für Fach- und Publikumsmessen
+###### Art. 18[^19] Besondere Bestimmungen für Fach- und Publikumsmessen
 
-Fach- und Publikumsmessen müssen ein Schutzkonzept nach Artikel 10 erarbeiten und umsetzen. Zudem gilt Folgendes:
+Für Fach- und Publikumsmessen gilt Folgendes:
 
-- a. Sind pro Tag mehr als 1000 Personen anwesend, seien es Besucherinnen und Besuchern oder Teilnehmende, so bedürfen die Messen einer Bewilligung durch die zuständige kantonale Behörde; die Bewilligungs- und die Widerrufsvoraussetzungen nach Artikel 16 Absätze 2, 4 und 5 sind anwendbar.
-- b. Wird bei Personen ab 16 Jahren der Zugang auf Personen mit einem Zertifikat eingeschränkt, so gelten ausser der Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts und der Bewilligungspflicht nach Buchstabe a keine Einschränkungen nach dieser Verordnung.
+- a. Findet die Messe nicht ausschliesslich im Freien statt, so muss bei Personen ab 16 Jahren der Zugang auf Personen mit einem Zertifikat beschränkt werden.
+- b. Der Organisator muss ein Schutzkonzept nach Artikel 10 erarbeiten und umsetzen.
+- c. Sind pro Tag mehr als 1000 Personen anwesend, seien es Besucherinnen und Besuchern oder Teilnehmende, so bedürfen die Messen einer Bewilligung durch die zuständige kantonale Behörde; die Bewilligungs- und die Widerrufsvoraussetzungen nach Artikel 16 Absätze 2, 4 und 5 sind anwendbar.
 
 ###### Art. 19 Besondere Bestimmungen für Versammlungen politischer Körperschaften, politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen
 
@@ -316,27 +307,38 @@ Folgende Veranstaltungen unterliegen keinen Beschränkungen der Personenzahl:
 
 - a. Versammlungen der Legislativen auf eidgenössischer, kantonaler und kommunaler Ebene;
 - b. unaufschiebbare Versammlungen öffentlich-rechtlicher Körperschaften;
-- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^9] notwendig sind.
+- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^20] notwendig sind.
 
 <sup>2</sup> Für politische und zivilgesellschaftliche Kundgebungen und für Unterschriftensammlungen sind die Artikel 10 und 11 nicht anwendbar.
 
 <sup>3</sup> Für Veranstaltungen nach den Absätzen 1 und 2 sind die Artikel 14–17 nicht anwendbar.
+
+###### Art. 19a[^21] Besondere Bestimmungen für Bildungseinrichtungen im Hochschulbereich
+
+<sup>1</sup> Beschränkt der Kanton oder eine Institution des Hochschulbereichs den Zugang zu Lehr- und Forschungsaktivitäten des Bachelor- und des Masterstudiums sowie des Doktorats auf Personen mit einem Zertifikat, so gelten ausser der Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10 Absatz 3 keine Einschränkungen nach dieser Verordnung.
+
+<sup>2</sup>
+
+Wird der Zugang zu Lehr- und Forschungsaktivitäten nach Absatz 1 nicht beschränkt, so gilt Folgendes:
+
+- a. Die Räumlichkeit darf höchstens zu zwei Dritteln ihrer Kapazität besetzt werden.
+- b. Die Pflicht zum Tragen einer Gesichtsmaske richtet sich nach Artikel 6; zudem muss der erforderliche Abstand nach Möglichkeit eingehalten werden.
 
 ###### Art. 20 Besondere Bestimmungen für Personen, die sportliche oder kulturelle Aktivitäten ausüben
 
 Für Personen, die sportliche oder kulturelle Aktivitäten ausüben, gilt Folgendes:
 
 - a. Es gilt weder eine Pflicht zum Tragen einer Gesichtsmaske noch zur Einhaltung des erforderlichen Abstands.
-- b. Werden die Aktivitäten im Rahmen von Veranstaltungen ausgeübt, so gelten betreffend die Personenzahl- und die Kapazitätsbeschränkungen die Artikel 14 und 15.
+- b.[^22] Werden die Aktivitäten im Rahmen von Veranstaltungen ausgeübt, so gelten betreffend die Zugangs-, die Personenzahl- und die Kapazitätsbeschränkungen die Artikel 14–15.
 - c. Ein Schutzkonzept muss nur erarbeitet und umgesetzt werden, wenn die Aktivitäten in Gruppen von mehr als 5 Personen ausgeübt werden; bei Personen, die die Aktivitäten in einem Anstellungsverhältnis ausüben, gelten die Vorgaben nach Artikel 25.
-- d.
-  Bei Aktivitäten in Innenräumen:
-  - 1. müssen die Kontaktdaten erhoben werden, es sei denn, in einer Einrichtung oder einem Betrieb wird bei Personen ab 16 Jahren der Zugang auf Personen mit Zertifikat beschränkt;
-  - 2. muss eine wirksame Lüftung vorhanden sein.
+- d.[^23]
+  Bei Aktivitäten in Innenräumen muss zudem:
+  - 1. bei Personen ab 16 Jahren der Zugang auf Personen mit einem Zertifikat beschränkt werden; davon ausgenommen sind Aktivitäten, die in abgetrennten Räumlichkeiten in einem Verein oder in einer anderen beständigen Gruppe von höchstens 30 Personen, die dem Organisator bekannt sind, regelmässig gemeinsam ausgeübt werden, namentlich Trainings oder Proben;
+  - 2. eine wirksame Lüftung vorhanden sein.
 
-###### Art. 21 Besondere Bestimmungen für die Kinder- und Jugendarbeit
+###### Art. 21[^24] Besondere Bestimmungen für die Kinder- und Jugendarbeit
 
-Für Aktivitäten von Organisationen und Institutionen der offenen Kinder- und Jugendarbeit mit Kindern und Jugendlichen mit Jahrgang 2001 oder jünger gilt einzig die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10. Das Schutzkonzept bezeichnet die zulässigen Aktivitäten.
+Für Aktivitäten von Organisationen und Institutionen der offenen Kinder- und Jugendarbeit mit Kindern und Jugendlichen unter 16 Jahren gilt einzig die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10. Das Schutzkonzept bezeichnet die zulässigen Aktivitäten.
 
 ###### Art. 22 Erleichterungen durch die Kantone
 
@@ -378,11 +380,15 @@ Die Betreiber und Organisatoren müssen:
 
 <sup>2</sup> Die Arbeitgeber treffen weitere Massnahmen gemäss dem STOP-Prinzip (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung), namentlich die Möglichkeit von Homeoffice, die physische Trennung, getrennte Teams, regelmässiges Lüften oder das Tragen von Gesichtsmasken.
 
-<sup>3</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^10].
+<sup>2bis</sup> Sie sind berechtigt, das Vorliegen eines Zertifikats nach Artikel 3 bei ihren Arbeitnehmerinnen und Arbeitnehmern zu überprüfen, wenn dies der Festlegung angemessener Schutzmassnahmen oder der Umsetzung des Testkonzepts nach Artikel 7 Absatz 4 dient. Das Ergebnis der Überprüfung darf nicht für andere Zwecke verwendet werden.[^25]
+
+<sup>2ter</sup> Sieht der Arbeitgeber die Überprüfung des Vorliegens eines Zertifikats nach Absatz 2<sup>bis</sup> vor, so hat er dies und die daraus abgeleiteten Massnahmen schriftlich festzuhalten. Die Arbeitnehmerinnen und Arbeitnehmer oder deren Vertretung sind vorgängig anzuhören.[^26]
+
+<sup>3</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^27].
 
 ###### Art. 26 Vollzug, Kontrollen und Mitwirkungspflichten
 
-<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^11] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^12] über die Unfallversicherung.
+<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^28] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^29] über die Unfallversicherung.
 
 <sup>2</sup> Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten jederzeit unangemeldet Kontrollen durchführen.
 
@@ -409,12 +415,14 @@ Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Fo
 
 Mit Busse wird bestraft, wer:
 
-- a. als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach einer der folgenden Bestimmungen nicht einhält: Artikel 10 Absätze 1–3, Artikel 12, 13 Absatz 1, 14 Absätze 1 und 2, 15 Absatz 1, 17 Absatz 1 sowie 20;
+- a.[^30] als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach einer der folgenden Bestimmungen nicht einhält: Artikel 10 Absätze 1–3, 12, 13, 14 Absatz 1, 14*a* Absätze 1 und 2, 15 Absätze 1 und 1<sup>bis</sup>, 17 Absatz 1, 18 Buchstaben a und b sowie 20;
 - b. als Betreiber oder Organisator vorsätzlich oder fahrlässig die nach Artikel 11 erhobenen Kontaktdaten entgegen Artikel 11 Absatz 3 zu anderen Zwecken bearbeitet oder länger als 14 Tage nach der Teilnahme an der Veranstaltung oder dem Besuch der Einrichtung oder des Betriebs aufbewahrt;
-- c. vorsätzlich eine Veranstaltung mit mehr Personen durchführt, als nach Artikel 14 Absätze 1 Buchstaben a und b und 3 zulässig sind;
-- d. vorsätzlich eine Grossveranstaltung nach Artikel 16 Absatz 1 oder eine Fach- oder Publikumsmesse nach Artikel 18 Buchstabe a ohne die dafür erforderliche Bewilligung oder abweichend vom bewilligten Schutzkonzept durchführt;
-- e. entgegen Artikel 5 Absatz 1, 6 Absatz 1 oder 14 Absatz 2 Buchstabe a in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 5 Absatz 1 oder 6 Absatz 2 oder 4 gegeben ist;
-- f. als Gast eines Restaurations-, Bar- oder Clubbetriebs vorsätzlich gegen die Sitzpflicht nach Artikel 12 Absatz 1 Buchstabe a Ziffer 2 verstösst.
+- c.[^31] vorsätzlich eine Veranstaltung mit mehr Personen durchführt, als nach den Artikeln 14 Absätze 1 Buchstabe a und 2 sowie 14*a* Absätze 1 Buchstabe a, 2 und 3 zulässig sind;
+- d.[^32] vorsätzlich eine Grossveranstaltung nach Artikel 16 Absatz 1 oder eine Fach- oder Publikumsmesse nach Artikel 18 Buchstabe c ohne die dafür erforderliche Bewilligung oder abweichend vom bewilligten Schutzkonzept durchführt;
+- e.[^33] entgegen Artikel 5 Absatz 1, 6 Absatz 1 oder 14*a* Absatz 1 Buchstabe d in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 5 Absatz 1 oder 6 Absatz 2 gegeben ist;
+- f.[^34] ...
+- g.[^35] als Besucherin oder Besucher einer Veranstaltung im Freien ohne Zugangsbeschränkung vorsätzlich gegen die Sitzpflicht nach Artikel 14 Absatz 1 Buchstabe a Ziffer 1 verstösst;
+- h.[^36] sich als Person über 16 Jahren ohne gültiges Zertifikat im Sinne von Artikel 3 vorsätzlich zu einer Einrichtung, einem Betrieb oder einer Veranstaltung Zutritt verschafft, für den ein solches Zertifikat verlangt wird.
 
 # 8. Abschnitt: Nachführung der Anhänge
 
@@ -428,7 +436,7 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^13] wird aufgehoben.
+Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^37] wird aufgehoben.
 
 ###### Art. 31 Änderung anderer Erlasse
 
@@ -436,7 +444,7 @@ Die Änderung anderer Erlasse ist in Anhang 3 geregelt.
 
 ###### Art. 32 Übergangsbestimmung
 
-Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^14] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
+Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^38] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
 
 ###### Art. 33 Inkrafttreten und Geltungsdauer
 
@@ -498,6 +506,12 @@ Anhang 1
 Das Schutzkonzept enthält Massnahmen in Bezug auf:
 
 - a. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals;
+- a<sup>bis</sup>. die Überprüfung der Identität der Personen im Rahmen der Zugangskontrolle nach Buchstabe a; diese muss anhand eines geeigneten Identitätsnachweises mit Foto erfolgen;
+- a<sup>ter</sup>.
+  die Bearbeitung von Personendaten im Rahmen der Zugangskontrolle nach Buchstabe a; dabei gilt Folgendes:
+  - 1. Der Betreiber beziehungsweise der Organisator muss die betroffenen Personen frühzeitig über die Datenbearbeitung informieren.
+  - 2. Die Daten dürfen zu keinen anderen Zwecken bearbeitet werden.
+  - 3. Die Daten dürfen nur dann aufbewahrt werden, wenn dies zur Sicherstellung der Zugangskontrolle erforderlich ist; diesfalls müssen sie spätestens zwölf Stunden nach Abschluss der Veranstaltungen vernichtet werden.
 - b. die Information der Besucherinnen und Besucher sowie der Teilnehmenden über das Erfordernis eines Zertifikats sowie über geltende Hygiene- und Verhaltensmassnahmen;
 - c. die Hygiene, insbesondere die Bereitstellung von Desinfektionsmitteln, periodische Reinigungen, Lüftung;
 - d. eine allfällige Pflicht zum Tragen einer Gesichtsmaske für Arbeitnehmerinnen und Arbeitnehmer und weitere an der Veranstaltung tätige Personen, die vor Ort Kontakt haben zu Besucherinnen und Besuchern.
@@ -519,7 +533,7 @@ Anhang 2
 
 ## 2 Genesene Personen
 
-Die Dauer, während der genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) und genesene Personen von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen sind, beträgt 6 Monate ab dem 11. Tag nach der Bestätigung der Ansteckung.
+Die Zeit, während der genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) und genesene Personen von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen sind, beginnt am 11. Tag nach der Bestätigung der Ansteckung und dauert 6 Monate ab Bestätigung der Ansteckung.
 
 Anhang 3
 
@@ -529,7 +543,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^15]
+...[^39]
 
 [^1]: SR 818.101
 [^2]: SR 818.102.2
@@ -538,11 +552,35 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: SR 935.81
 [^6]: SR 745.1
 [^7]: SR 748.0
-[^8]: SR 818.101.24
-[^9]: SR 192.12
-[^10]: SR 818.101.24
-[^11]: SR 822.11
-[^12]: SR 832.20
-[^13]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^14]: AS 2021 297
-[^15]: Die Änderungen können unter AS 2021 379 konsultiert werden.
+[^8]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^9]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^10]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^11]: SR 818.101.24
+[^12]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^13]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^14]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^15]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542 547).
+[^16]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^17]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^18]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^19]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^20]: SR 192.12
+[^21]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^22]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^23]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^24]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^25]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^26]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^27]: SR 818.101.24
+[^28]: SR 822.11
+[^29]: SR 832.20
+[^30]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^31]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^32]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^33]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^34]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^35]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^36]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^37]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^38]: AS 2021 297
+[^39]: Die Änderungen können unter AS 2021 379 konsultiert werden.
