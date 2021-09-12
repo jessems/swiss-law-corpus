@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207998/fr"
+version: "2021-09-13"
+source: "https://www.lexfind.ch/tolv/208845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,12 +16,13 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 01.08.2021)
+du 04.11.2020 (état au 13.09.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme
-(loi sur les épidémies, LEp)1), les articles 2, 22, 23 et 24, alinéas 2 et 3 de l'ordonnance fédérale du 23 juin 2021 sur les mesures destinées à lutter contre
+(loi sur les épidémies, LEp)1), les articles 2, 19a, 22, 23 et 24, alinéas 2 et 3 de
+l'ordonnance fédérale du 23 juin 2021 sur les mesures destinées à lutter contre
 l'épidémie de COVID-19 en situation particulière (ordonnance COVID-19 situation particulière)2), ainsi que l'article 25, alinéas 1 et 2 de l'ordonnance fédérale
 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (ordonnance 3 COVID-19)3),
 sur proposition de la Chancellerie d'Etat, *
@@ -42,7 +43,7 @@ Les mesures de la présente ordonnance visent à enrayer la propagation du
 coronavirus (Sars-CoV-2).
 
 2 Mesures cantonales
-2.1 Etablissements de restauration, bars et boîtes de nuit *
+2.1 Collecte des coordonnées *
 Art. 2–2a * …
 1)
 
@@ -61,8 +62,8 @@ RS 818.101.24
 Art. 3
 Coordonnées de la clientèle *
 1
-La collecte de coordonnées dans les établissements de restauration, les bars
-et les boîtes de nuit est régie par l’ordonnance COVID-19 situation particulière. *
+La collecte de coordonnées est régie par l’ordonnance COVID-19 situation
+particulière. *
 2
 
 Les coordonnées suivantes doivent être collectées:
@@ -83,6 +84,9 @@ données centrale au sens de l'article 3a. *
 
 La transmission au sens de l'alinéa 3 doit être automatique ou intervenir au
 moins une fois dans les 24 heures. Par ailleurs, la Direction de la santé, des affaires sociales et de l’intégration détermine la forme de la transmission. *
+5
+
+L'obligation au titre de l'alinéa 3 ne s'applique pas à la collecte des coordonnées au sens de l'article 14a, alinéa 2 de l'ordonnance COVID-19 situation particulière. *
 Art. 3a *
 Base de données centrale
 1
@@ -93,7 +97,7 @@ base de données centrale dans laquelle les coordonnées doivent être enregistr
 La base de données centrale sert au traitement des coordonnées à des fins
 d'identification et d'information des personnes présumées infectées conformément à l'article 33 LEp (traçage des contacts).
 Art. 3b *
-Traitement des coordonées
+Traitement des coordonnées *
 1
 Les coordonnées collectées ne doivent être traitées à aucune autre fin que
 celle du traçage des contacts au sens de l'article 3a, alinéa 2.
@@ -145,9 +149,8 @@ le contrat de prestations, la personne privée ou l'organisation à fournir une 
 Art. 4
 Coordonnées du personnel de l'établissement *
 1
-Les exploitants et exploitantes d'établissements de restauration, de bars et de
-boîtes de nuit sont tenus de recenser les personnes qui travaillent dans leur
-établissement respectif. *
+Les exploitants et exploitantes d'établissements soumis à l'obligation de collecter les coordonnées sont tenus de recenser les personnes qui travaillent
+dans leur établissement respectif. *
 2
 
 Les coordonnées doivent être conservées dans une liste électronique ordonnée indiquant les heures de présence dans l'établissement et regroupées par
@@ -168,13 +171,7 @@ Les exploitants et exploitantes d'établissements de restauration, de bars et de
 boîtes de nuit sont tenus de recommander à leur clientèle l'utilisation de l'application SwissCovid par des affiches, des dépliants ou tout autre moyen approprié. *
 
 2.2 Manifestations
-Art. 6–6a * …
-Art. 6b *
-Coordonnées des visiteurs et visiteuses
-1
-L'article 3 s'applique par analogie à la collecte des coordonnées des visiteurs
-et visiteuses de manifestations, dans la mesure où il y est possible de consommer comme dans un établissement de restauration.
-Art. 7–8 *
+Art. 6–8 *
 
 …
 
@@ -186,6 +183,42 @@ Art. 8a–8d *
 
 2.3 Institutions de formation
 Art. 9–12 * …
+Art. 12a * Obligation de porter un masque
+1
+En complément de l'article 6 de l'ordonnance COVID-19 situation particulière,
+toute personne est tenue de porter un masque dans tous les espaces clos des
+écoles.
+2
+
+Cette obligation s’applique aux écoles visées par la législation sur les écoles
+moyennes et la législation sur la formation professionnelle, la formation continue et l’orientation professionnelle.
+3
+
+a
+b
+
+Cette obligation ne vaut pas pour
+les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, notamment médicales, pour autant
+que d’autres mesures de protection appropriées soient prises;
+toutes les personnes se trouvant dans une situation dans laquelle le port
+d'un masque facial entrave considérablement l’enseignement, pour autant
+que d’autres mesures de protection appropriées soient prises.
+
+Art. 12b * Obligation de présenter un certificat
+1
+En vertu de la législation sur l'université, de la législation sur la Haute Ecole
+spécialisée bernoise et de la législation sur la Haute Ecole pédagogique germanophone, les hautes écoles sont compétentes pour limiter l'accès aux activités d'enseignement et de recherche conformément à l'article 19a de l'ordonnance COVID-19 situation particulière.
+
+5
+
+815.123
+
+2
+
+L'Université de Berne, la Haute Ecole spécialisée bernoise et la Haute Ecole
+pédagogique de Berne sont habilitées à enregistrer les nom, prénom et date de
+naissance ainsi que la date d'expiration du certificat afin d'éviter des vérifications répétées. Ces données doivent être supprimées immédiatement à l'expiration du certificat.
 
 2.4 … *
 Art. 13–15 *
@@ -206,10 +239,6 @@ Art. 16a *
 Art. 16b–16c *
 
 …
-
-5
-
-815.123
 
 Art. 16d * Visites
 1
@@ -232,6 +261,17 @@ aux mesures de protection. *
 
 L'établissement d'exécution peut diminuer le contingent de visites découlant
 de l'article 68, alinéa 1 OEJ pour des raisons d'organisation. *
+
+1)
+2)
+
+RSB 341.11
+RS 818.102.2
+
+815.123
+
+6
+
 3
 
 Afin de compenser une diminution du contingent de visites, l'Office de l'exécution judiciaire prévoit des mesures de remplacement comme la visioconférence
@@ -257,17 +297,6 @@ Art. 16e1 * Procédure à suivre après une sortie ou un congé
 1
 Après leur retour au sein de l'établissement d'exécution, les personnes détenues sont soumises à un test de dépistage du coronavirus. Les personnes détenues qui disposent d'un certificat COVID au sens de l'ordonnance COVID-19
 certificats sont dispensées de test de dépistage. *
-
-1)
-2)
-
-RSB 341.11
-RS 818.102.2
-
-815.123
-
-6
-
 2
 
 Immédiatement après leur retour, elles peuvent être interrogées par le personnel au sujet des contacts qu'elles ont eu en dehors de l'établissement
@@ -288,11 +317,13 @@ Art. 16g *
 Art. 16h * Mesures organisationnelles supplémentaires
 1
 L'Office de l'exécution judiciaire prend des mesures organisationnelles supplémentaires pour
-a*
+a* …
 b
-
-…
 empêcher les contaminations dues à l'extérieur.
+
+7
+
+815.123
 
 3 Compétences et exécution
 3.1 Généralités
@@ -312,11 +343,6 @@ Les compétences de la Direction de la santé, des affaires sociales et de l’i
 
 Les services cantonaux chargés de l'exécution peuvent en tout temps effectuer des contrôles sans préavis et, si nécessaire, exiger d'accéder aux locaux
 et aux lieux.
-
-7
-
-815.123
-
 5
 
 Les préfets et les préfètes coordonnent le contrôle de la mise en œuvre des
@@ -344,6 +370,11 @@ préfet ou la préfète.
 
 Le préfet ou la préfète adopte la mesure par voie de décision dans les
 48 heures, sans quoi elle devient caduque.
+
+815.123
+
+8
+
 5
 
 Avant de décider de lever la mesure, le préfet ou la préfète consulte la Direction de la santé, des affaires sociales et de l’intégration au sujet du plan de protection de l’exploitant, de l'exploitante, de l’organisateur ou de l’organisatrice.
@@ -364,39 +395,35 @@ Il incombe à la Direction de la santé, des affaires sociales et de l’intégr
 
 …*
 
-815.123
-
-8
-
 Art. 19
 Prescription de mesures supplémentaires
 1
 Sont compétents pour préparer et prescrire des mesures supplémentaires au
 titre de l’article 23 de l'ordonnance COVID-19 situation particulière: *
-a*
+a * l'Office de la santé (ODS) si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et limitées dans le temps;
 b
-
-l'Office de la santé (ODS) si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et limitées dans le temps;
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
-
 Art. 20
 Capacités sanitaires dans les hôpitaux et les cliniques
 1
 Les compétences pour la prescription de mesures destinées à garantir des
 capacités suffisantes dans les hôpitaux et les cliniques pour les personnes atteintes de COVID-19 ainsi que pour d’autres examens et traitements urgents
 selon l’article 25, alinéas 1 et 2 de l’ordonnance 3 COVID-19 sont les suivantes:
-a*
-
-b
-
-L’ODS peut obliger certains hôpitaux et certaines cliniques
+a * L’ODS peut obliger certains hôpitaux et certaines cliniques
 1. à mettre à disposition leurs capacités dans le domaine hospitalier ou
 à les libérer sur demande, et
 2. à limiter ou suspendre les examens et traitements non urgents.
+b
 Le Conseil-exécutif peut obliger tous les hôpitaux et toutes les cliniques
 1. à mettre à disposition leurs capacités dans le domaine hospitalier ou
 à les libérer sur demande, et
-2. à limiter ou suspendre les examens et traitements non urgents.
+
+9
+
+815.123
+2.
+
+à limiter ou suspendre les examens et traitements non urgents.
 
 Art. 20a–20c *
 
@@ -412,11 +439,6 @@ particulière. *
 
 Il ou elle doit se tenir à l'évaluation, faite par la Direction de la santé, des affaires sociales et de l’intégration, de la situation épidémiologique, des capacités nécessaires à l'identification et à l’information des personnes présumées infectées, ainsi que des capacités nécessaires à la couverture de soins (art. 16,
 al. 2, lit. a et b de l'ordonnance COVID-19 situation particulière). *
-
-9
-
-815.123
-
 3
 
 Les demandes d’octroi d’une autorisation pour l’organisation d’une grande
@@ -435,6 +457,14 @@ santé dès 16 ans contre le COVID-19 dans les pharmacies.
 
 Ils peuvent déléguer l’administration du vaccin contre le COVID-19 à des assistants et assistantes en pharmacie placés sous leur surveillance et leur responsabilité, pour autant que ces personnes aient suivi une formation continue
 appropriée. *
+1)
+
+RSB 811.111
+
+815.123
+
+10
+
 Art. 20d1 * Certificats COVID-19
 1
 La Direction de la santé, des affaires sociales et de l'intégration est l'autorité
@@ -450,18 +480,10 @@ b
 c
 d
 
-1)
-
 l’édiction des plans de protection,
 la mise en œuvre et le respect des plans de protection,
 le respect de l’obligation du port du masque,
 le respect d’autres prescriptions légales destinées à lutter contre l’épidémie de COVID-19.
-
-RSB 811.111
-
-815.123
-
-10
 
 Art. 22
 Etendue
@@ -488,6 +510,11 @@ Déclaration
 1
 Les communes déclarent chaque semaine à la Police cantonale les contrôles
 effectués et les éventuelles contestations.
+
+11
+
+815.123
+
 2
 
 La Police cantonale transmet les déclarations des communes au secrétariat
@@ -505,10 +532,6 @@ Art. 25
 1
 Quiconque enfreint les prescriptions de la présente ordonnance s'expose à
 des poursuites pénales au sens de l’article 83, alinéa 1, lettre j et alinéa 2 LEp.
-
-11
-
-815.123
 
 5 Dispositions finales
 Art. 26
@@ -547,13 +570,23 @@ L'article 6a est valable jusqu'au 31 mai 2021. *
 
 2c
 
-Les articles 3 à 5, 6b et 16d à 16h sont valables jusqu'au 31 août 2021. *
-
+Les articles 3 à 5, 12a, 12b et 16d à 16h sont valables jusqu'au 24 janvier
+2022. *
 2d
 
 …*
 
+1)
+
+RSB 815.123
+RSB 815.124
+
+2)
+
+815.123
 2e
+
+12
 
 L'article 20c2 est valable jusqu'au 30 juin 2021. *
 
@@ -572,18 +605,18 @@ Art. T1-1 * Base de données centrale
 1
 La modification de l'article 3 ainsi que les articles 3a à 3d sont applicables à
 partir du 10 mai 2021.
-1)
-2)
-3)
 
-RSB 815.123
-RSB 815.124
-RSB 103.1
+T2 Disposition transitoire de la modification du 15.09.2021 *
+Art. T2-1 * Obligation de porter un masque
+1
+La modification de l'article 12a est applicable à partir du 20 septembre 2021.
 
-815.123
 Berne, le 4 novembre 2020
 
-12
+3)
+
+RSB 103.1
+
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
@@ -1318,6 +1351,15 @@ Décision
 24.06.2021
 30.06.2021
 30.06.2021
+25.08.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
 
 16
 Entrée en vigueur
@@ -1356,6 +1398,15 @@ Entrée en vigueur
 26.06.2021
 01.08.2021
 01.08.2021
+26.08.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
 
 Elément
 
@@ -1398,6 +1449,15 @@ Art. 28 al. 2d
 Art. 28 al. 2e
 Art. 19 al. 1, a
 Art. 20 al. 1, a
+Art. 28 al. 2c
+Préambule
+Titre 2.1
+Art. 3 al. 1
+Art. 3 al. 5
+Art. 3b
+Art. 4 al. 1
+Art. 6b
+Art. 12a
 
 introduit
 abrogé
@@ -1434,6 +1494,15 @@ abrogé
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+introduit
 
 21-054
 21-054
@@ -1470,10 +1539,54 @@ modifié
 21-054
 21-057
 21-057
+21-064
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
 
 17
+Décision
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
 
 815.123
+Entrée en vigueur
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 12b
+Art. 28 al. 2c
+Titre T2
+Art. T2-1
+
+introduit
+modifié
+introduit
+introduit
+
+21-071
+21-071
+21-071
+21-071
+
+815.123
+
+18
 
 Tableau des modifications par disposition
 Elément
@@ -1483,6 +1596,8 @@ Décision
 Texte législatif
 Préambule
 Préambule
+Préambule
+Titre 2.1
 Titre 2.1
 Art. 2
 Art. 2 al. 1
@@ -1492,15 +1607,19 @@ Art. 2a al. 2
 Art. 3
 Art. 3 al. 1
 Art. 3 al. 1
+Art. 3 al. 1
 Art. 3 al. 2, d
 Art. 3 al. 3
 Art. 3 al. 3
 Art. 3 al. 4
+Art. 3 al. 5
 Art. 3a
+Art. 3b
 Art. 3b
 Art. 3c
 Art. 3d
 Art. 4
+Art. 4 al. 1
 Art. 4 al. 1
 Art. 5
 Art. 5 al. 1
@@ -1512,20 +1631,16 @@ Art. 6a al. 1
 Art. 6a al. 1
 Art. 6a al. 1
 Art. 6b
+Art. 6b
 Art. 7
 Art. 8
-Titre 2.2a
-Art. 8a
-Art. 8b
-Art. 8c
-Art. 8d
-Art. 9
-Art. 10
 
 04.11.2020
 28.04.2021
 24.06.2021
+15.09.2021
 24.06.2021
+15.09.2021
 16.04.2021
 27.11.2020
 27.11.2020
@@ -1534,16 +1649,20 @@ Art. 10
 16.04.2021
 28.04.2021
 24.06.2021
+15.09.2021
 16.04.2021
 28.04.2021
 24.06.2021
 28.04.2021
+15.09.2021
 28.04.2021
 28.04.2021
+15.09.2021
 28.04.2021
 28.04.2021
 16.04.2021
 24.06.2021
+15.09.2021
 16.04.2021
 24.06.2021
 11.12.2020
@@ -1554,21 +1673,17 @@ Art. 10
 25.02.2021
 16.04.2021
 24.06.2021
+15.09.2021
 11.12.2020
 16.04.2021
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-24.06.2021
-24.06.2021
 
 Entrée en vigueur
 05.11.2020
 01.05.2021
 26.06.2021
+13.09.2021
 26.06.2021
+13.09.2021
 19.04.2021
 30.11.2020
 30.11.2020
@@ -1577,16 +1692,20 @@ Entrée en vigueur
 19.04.2021
 01.05.2021
 26.06.2021
+13.09.2021
 19.04.2021
 01.05.2021
 26.06.2021
 01.05.2021
+13.09.2021
 01.05.2021
 01.05.2021
+13.09.2021
 01.05.2021
 01.05.2021
 19.04.2021
 26.06.2021
+13.09.2021
 19.04.2021
 26.06.2021
 12.12.2020
@@ -1597,15 +1716,9 @@ Entrée en vigueur
 01.03.2021
 19.04.2021
 26.06.2021
+13.09.2021
 12.12.2020
 19.04.2021
-19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-26.06.2021
-26.06.2021
 
 Modification
 
@@ -1615,6 +1728,8 @@ première version
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 introduit
@@ -1623,15 +1738,19 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
-introduit
 introduit
 introduit
 introduit
 introduit
 titre modifié
+introduit
+introduit
+titre modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -1644,19 +1763,15 @@ modifié
 modifié
 introduit
 abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
 abrogé
 abrogé
 
 20-113
 21-035
 21-054
+21-071
 21-054
+21-071
 21-034
 20-128
 20-128
@@ -1665,16 +1780,20 @@ abrogé
 21-034
 21-035
 21-054
+21-071
 21-034
 21-035
 21-054
 21-035
+21-071
 21-035
 21-035
+21-071
 21-035
 21-035
 21-034
 21-054
+21-071
 21-034
 21-054
 20-136
@@ -1685,29 +1804,32 @@ abrogé
 21-015
 21-034
 21-054
+21-071
 20-136
 21-034
-20-138
-20-138
-20-138
-20-138
-20-138
-21-054
-21-054
+
+19
 
 815.123
-
-18
 
 Elément
 
 Décision
 
+Titre 2.2a
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 8d
+Art. 9
+Art. 10
 Art. 10 al. 2, a
 Art. 11
 Art. 11 al. 1
 Art. 12
 Art. 12 al. 1
+Art. 12a
+Art. 12b
 Titre 2.4
 Art. 13
 Art. 14
@@ -1738,6 +1860,200 @@ Art. 16c
 Art. 16c al. 1
 Art. 16c al. 2a
 Art. 16c al. 3
+
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+24.06.2021
+24.06.2021
+03.02.2021
+16.04.2021
+03.02.2021
+16.04.2021
+03.02.2021
+15.09.2021
+15.09.2021
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+20.01.2021
+20.01.2021
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+25.11.2020
+25.11.2020
+24.06.2021
+20.01.2021
+20.01.2021
+24.06.2021
+20.01.2021
+24.06.2021
+28.04.2021
+28.04.2021
+03.03.2021
+
+Entrée en vigueur
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+26.06.2021
+26.06.2021
+10.02.2021
+19.04.2021
+10.02.2021
+19.04.2021
+10.02.2021
+13.09.2021
+13.09.2021
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+21.01.2021
+21.01.2021
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+25.11.2020
+25.11.2020
+26.06.2021
+21.01.2021
+21.01.2021
+26.06.2021
+21.01.2021
+26.06.2021
+01.05.2021
+01.05.2021
+11.03.2021
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+introduit
+introduit
+abrogé
+introduit
+introduit
+abrogé
+introduit
+abrogé
+modifié
+introduit
+introduit
+
+20-138
+20-138
+20-138
+20-138
+20-138
+21-054
+21-054
+21-010
+21-034
+21-010
+21-034
+21-010
+21-071
+21-071
+20-136
+20-136
+20-136
+20-136
+21-004
+21-004
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-123
+20-123
+21-054
+21-004
+21-004
+21-054
+21-004
+21-054
+21-035
+21-035
+21-022
+
+815.123
+
+20
+
+Elément
+
+Décision
+
 Art. 16d
 Art. 16d al. 1
 Art. 16d al. 1
@@ -1747,200 +2063,6 @@ Art. 16d al. 1a
 Art. 16d al. 1b
 Art. 16d al. 2
 Art. 16d al. 3
-
-03.02.2021
-16.04.2021
-03.02.2021
-16.04.2021
-03.02.2021
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-20.01.2021
-20.01.2021
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-25.11.2020
-25.11.2020
-24.06.2021
-20.01.2021
-20.01.2021
-24.06.2021
-20.01.2021
-24.06.2021
-28.04.2021
-28.04.2021
-03.03.2021
-20.01.2021
-03.03.2021
-28.04.2021
-24.06.2021
-28.04.2021
-24.06.2021
-24.06.2021
-03.03.2021
-03.03.2021
-
-Entrée en vigueur
-10.02.2021
-19.04.2021
-10.02.2021
-19.04.2021
-10.02.2021
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-21.01.2021
-21.01.2021
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-25.11.2020
-25.11.2020
-26.06.2021
-21.01.2021
-21.01.2021
-26.06.2021
-21.01.2021
-26.06.2021
-01.05.2021
-01.05.2021
-11.03.2021
-21.01.2021
-11.03.2021
-01.05.2021
-26.06.2021
-01.05.2021
-26.06.2021
-26.06.2021
-11.03.2021
-11.03.2021
-
-Modification
-
-Référence ROB
-
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-introduit
-introduit
-abrogé
-introduit
-introduit
-abrogé
-introduit
-abrogé
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-abrogé
-introduit
-modifié
-modifié
-
-21-010
-21-034
-21-010
-21-034
-21-010
-20-136
-20-136
-20-136
-20-136
-21-004
-21-004
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-123
-20-123
-21-054
-21-004
-21-004
-21-054
-21-004
-21-054
-21-035
-21-035
-21-022
-21-004
-21-022
-21-035
-21-054
-21-035
-21-054
-21-054
-21-022
-21-022
-
-19
-
-815.123
-
-Elément
-
-Décision
-
 Art. 16e
 Art. 16e
 Art. 16e al. 1
@@ -1976,16 +2098,16 @@ Art. 19 al. 1
 Art. 19 al. 1, a
 Art. 20 al. 1, a
 Art. 20a
-Art. 20a
-Art. 20b
-Art. 20b
-Art. 20c
-Art. 20c
-Art. 20c1
-Art. 20c1 al. 1
-Art. 20c1 al. 2
-Art. 20c2
 
+20.01.2021
+03.03.2021
+28.04.2021
+24.06.2021
+28.04.2021
+24.06.2021
+24.06.2021
+03.03.2021
+03.03.2021
 20.01.2021
 28.04.2021
 28.04.2021
@@ -2021,18 +2143,18 @@ Art. 20c2
 30.06.2021
 30.06.2021
 10.12.2020
-24.06.2021
-10.12.2020
-24.06.2021
-10.12.2020
-24.06.2021
-27.05.2021
-24.06.2021
-24.06.2021
-27.05.2021
 
 Entrée en vigueur
 21.01.2021
+11.03.2021
+01.05.2021
+26.06.2021
+01.05.2021
+26.06.2021
+26.06.2021
+11.03.2021
+11.03.2021
+21.01.2021
 01.05.2021
 01.05.2021
 01.05.2021
@@ -2067,20 +2189,20 @@ Entrée en vigueur
 01.08.2021
 01.08.2021
 11.12.2020
-26.06.2021
-11.12.2020
-26.06.2021
-11.12.2020
-26.06.2021
-28.05.2021
-26.06.2021
-26.06.2021
-28.05.2021
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
 introduit
 titre modifié
 abrogé
@@ -2116,16 +2238,16 @@ modifié
 modifié
 modifié
 introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-modifié
-modifié
-introduit
 
+21-004
+21-022
+21-035
+21-054
+21-035
+21-054
+21-054
+21-022
+21-022
 21-004
 21-035
 21-035
@@ -2161,24 +2283,24 @@ introduit
 21-057
 21-057
 20-134
-21-054
-20-134
-21-054
-20-134
-21-054
-21-047
-21-054
-21-054
-21-047
+
+21
 
 815.123
-
-20
 
 Elément
 
 Décision
 
+Art. 20a
+Art. 20b
+Art. 20b
+Art. 20c
+Art. 20c
+Art. 20c1
+Art. 20c1 al. 1
+Art. 20c1 al. 2
+Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d al. 2
@@ -2200,6 +2322,8 @@ Art. 28 al. 2b
 Art. 28 al. 2b
 Art. 28 al. 2c
 Art. 28 al. 2c
+Art. 28 al. 2c
+Art. 28 al. 2c
 Art. 28 al. 2d
 Art. 28 al. 2d
 Art. 28 al. 2e
@@ -2212,9 +2336,16 @@ Art. 28 al. 3a
 Art. 28 al. 3a
 Art. 28 al. 3a
 Art. 28 al. 3a
-Titre T1
-Art. T1-1
 
+24.06.2021
+10.12.2020
+24.06.2021
+10.12.2020
+24.06.2021
+27.05.2021
+24.06.2021
+24.06.2021
+27.05.2021
 03.02.2021
 16.04.2021
 16.04.2021
@@ -2236,6 +2367,8 @@ Art. T1-1
 27.05.2021
 27.05.2021
 24.06.2021
+25.08.2021
+15.09.2021
 27.05.2021
 24.06.2021
 24.06.2021
@@ -2248,10 +2381,17 @@ Art. T1-1
 25.02.2021
 19.03.2021
 16.04.2021
-28.04.2021
-28.04.2021
 
 Entrée en vigueur
+26.06.2021
+11.12.2020
+26.06.2021
+11.12.2020
+26.06.2021
+28.05.2021
+26.06.2021
+26.06.2021
+28.05.2021
 10.02.2021
 19.04.2021
 19.04.2021
@@ -2273,6 +2413,8 @@ Entrée en vigueur
 28.05.2021
 28.05.2021
 26.06.2021
+26.08.2021
+13.09.2021
 28.05.2021
 26.06.2021
 26.06.2021
@@ -2285,13 +2427,20 @@ Entrée en vigueur
 01.03.2021
 22.03.2021
 19.04.2021
-01.05.2021
-01.05.2021
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
 introduit
 titre modifié
 introduit
@@ -2313,6 +2462,8 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
@@ -2325,9 +2476,16 @@ modifié
 modifié
 modifié
 abrogé
-introduit
-introduit
 
+21-054
+20-134
+21-054
+20-134
+21-054
+21-047
+21-054
+21-054
+21-047
 21-010
 21-034
 21-034
@@ -2349,6 +2507,8 @@ introduit
 21-047
 21-047
 21-054
+21-064
+21-071
 21-047
 21-054
 21-054
@@ -2361,5 +2521,41 @@ introduit
 21-015
 21-025
 21-034
+
+815.123
+
+22
+
+Elément
+
+Décision
+
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+
+28.04.2021
+28.04.2021
+15.09.2021
+15.09.2021
+
+Entrée en vigueur
+01.05.2021
+01.05.2021
+13.09.2021
+13.09.2021
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+
 21-035
 21-035
+21-071
+21-071
