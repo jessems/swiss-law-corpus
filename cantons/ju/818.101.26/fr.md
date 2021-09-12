@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208470/fr"
+version: "2021-09-13"
+source: "https://www.lexfind.ch/tolv/208886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -99,7 +99,7 @@ c) article 6, alinéa 5 : (institutions médico-sociales dans le domaine de l’
 sociale) : Département de l’intérieur;
 d) articles 16 et 17 : (grandes manifestations dans les domaines de la culture
 et du sport) : Département de la formation, de la culture et des sports;
-e) articles 7 à 9, et 11, alinéa 2 : Service de la santé publique. 16)
+e) articles 7 à 9, et 11, alinéa 2 : Service de la santé publique.16)
 2 Pour le surplus, le Département de l’économie et de la santé est compétent
 
 pour prendre les autres décisions et délivrer les autorisations prévues par
@@ -112,31 +112,10 @@ COVID-19 en situation particulière2).
 
 Règles
 cantonales
-a) Etablissements publics
+a) …
 
-Art. 69)11) 1 En complément aux dispositions figurant dans l’ordonnance
-fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
-situation particulière2) (notamment art. 12, al. 1, lettre a, ch. 4), les
-établissements de restauration, les bars et les boîtes de nuit doivent prévoir un
-dispositif d’identification permettant, de manière électronique 14)16) :
-a) d’identifier formellement les clients;
-b) de vérifier l’exactitude des numéros de téléphone portable, ou à défaut des
-numéros de téléphone fixe, donnés par les clients;
-c) de collecter les heures d’arrivée et de départ des clients, ainsi que le numéro
-de table.
-2
+Art. 620)
 
-Les coordonnées vérifiées et les autres données collectées doivent être
-regroupées par jour, conservées sous format électronique, traitées et détruites
-conformément à l’article 11, alinéa 3, de l’ordonnance fédérale sur les mesures
-destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).16)
-3 Les exploitants doivent veiller à ce qu'une personne de contact soit joignable
-
-chaque jour entre 8h00 à 20h00.
-4 Ils doivent être en mesure de transmettre les listes de coordonnées au Service
-
-de la santé publique deux heures au plus tard après une demande de sa part,
-de manière regroupée par jour sous forme électronique.
 Art. 717)
 Art. 817)
 b) Grandes
@@ -151,31 +130,22 @@ que pour les grandes foires spécialisées et tout public doivent être adressé
 leur tenue.
 
 c) Mesures de
-protection à
-l’égard des
-personnes prises
-en charge dans
-des institutions
-
 Art. 109)18) 1 Sont soumis à des mesures particulières les établissements
+protection à
 hospitaliers publics et privés, les services publics ou privés d’aide ou de soins
-liés au maintien à domicile, les centres de jour, les appartements protégés, les
+l’égard des
+personnes prises liés au maintien à domicile, les centres de jour, les appartements protégés, les
+en charge dans
 établissements médico-sociaux, les unités de vie de psychogériatrie, ainsi que
+des institutions
 les institutions sociales prenant en charge des personnes vulnérables.
-
 1. Institutions et
 personnes
+2 Sont soumis à des mesures particulières le personnel et les personnes
 concernées
 
-2
-
-Sont soumis à des mesures particulières le personnel et les personnes
 externes intervenant dans les institutions visées à l’alinéa 1, qui sont en contact
 étroit avec les personnes prises en charge par lesdites institutions.
-
-3
-
-818.101.26
 Est considérée comme un contact étroit l’activité qui ne permet pas de
 conserver une distance de 1,50 m avec la personne prise en charge.
 3
@@ -198,6 +168,10 @@ test de dépistage du COVID-19.
 
 aux services d’un professionnel habilité à procéder aux dépistages et à émettre
 un certificat COVID-19.
+
+3
+
+818.101.26
 5 Si
 
 la procédure de test n’est pas réalisée sur site, l’institution libère les
@@ -228,12 +202,8 @@ l’article 29 de l’ordonnance COVID-19 certificats19).
 Art. 137)18) Les institutions visées par l’article 10, alinéa 1, peuvent exiger des
 visiteurs la présentation d’un certificat COVID-19 valide au sens de
 l’ordonnance COVID-19 certificats19), ainsi que d’une pièce d’identité.
-
-4
-
-818.101.26
-
 Art. 147)
+
 Abrogation
 
 Art. 15
@@ -250,6 +220,10 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
 3 Les articles 6 à 13 déploient leurs effets jusqu’au 21 janvier 2021 à minuit.
+
+4
+
+818.101.26
 4 Les articles 10 à 13 déploient leurs effets jusqu’au 31 mars 2022. 18)
 
 Delémont, le 21 décembre 2020
@@ -281,18 +255,18 @@ vigueur immédiatement.
 14) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai
 2021
 15) Introduit par le ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai 2021
+16) Nouvelle teneur selon ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin
+2021
+17) Abrogé par le ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin 2021
+18) Introduit par le ch. I de l’ordonnance du 17 août 2021, en vigueur depuis le 1 er septembre
+2021
+19) RS 818.102.2
+20) Abrogé par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
+13 septembre 2021
 2)
 
 5
 
 818.101.26
-16) Nouvelle teneur selon ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin
-
-2021
-17) Abrogé par le ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin 2021
-18) Introduit par le ch. I de l’ordonnance du 17 août 2021, en vigueur depuis le 1er septembre
-
-2021
-19) RS 818.102.2
 
 6
