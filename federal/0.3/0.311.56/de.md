@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption"
 lang: "de"
-version: "2018-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20180803/de/xml/fedlex-data-admin-ch-eli-cc-2009-666-20180803-de-xml-1.xml"
+version: "2021-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20210913/de/xml/fedlex-data-admin-ch-eli-cc-2009-666-20210913-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2009** 5467; BBl **2007** 7349
 
 Abgeschlossen in New York am 31. Oktober 2003 <br>Von der Bundesversammlung genehmigt am 20. März 2009[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009 <br>In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 3. August 2018)
+(Stand am 13. September 2021)
 
 *Präambel*
 
@@ -989,7 +989,7 @@ Das Sekretariat:
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. August 2018
+Geltungsbereich am 13. September 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1003,7 +1003,7 @@ Geltungsbereich am 3. August 2018
 | Argentinien | 28. August | 2006 | 27. September | 2006 |
 | Armenien | 8. März | 2007 B | 7. April | 2007 |
 | Aserbaidschan* | 1. November | 2005 | 1. Dezember | 2005 |
-| Äthiopien* | 26. November | 2007 | 26. Dezember | 2007 |
+| Äthiopien | 26. November | 2007 | 26. Dezember | 2007 |
 | Australien | 7. Dezember | 2005 | 6. Januar | 2006 |
 | Bahamas* | 10. Januar | 2008 B | 9. Februar | 2008 |
 | Bahrain* | 5. Oktober | 2010 | 4. November | 2010 |
@@ -1036,6 +1036,7 @@ Geltungsbereich am 3. August 2018
 | Ecuador | 15. September | 2005 | 14. Dezember | 2005 |
 | El Salvador* | 1. Juli | 2004 | 14. Dezember | 2005 |
 | Estland | 12. April | 2010 B | 12. Mai | 2010 |
+| Eswatini | 24. September | 2012 | 24. Oktober | 2012 |
 | Europäische Union* | 12. November | 2008 | 12. Dezember | 2008 |
 | Fidschi | 14. Mai | 2008 B | 13. Juni | 2008 |
 | Finnland | 20. Juni | 2006 | 20. Juli | 2006 |
@@ -1101,7 +1102,6 @@ Geltungsbereich am 3. August 2018
 | Marshallinseln | 17. November | 2011 B | 17. Dezember | 2011 |
 | Mauretanien | 25. Oktober | 2006 B | 24. November | 2006 |
 | Mauritius | 15. Dezember | 2004 | 14. Dezember | 2005 |
-| Mazedonien | 13. April | 2007 | 13. Mai | 2007 |
 | Mexiko | 20. Juli | 2004 | 14. Dezember | 2005 |
 | Mikronesien | 21. März | 2012 B | 20. April | 2012 |
 | Moldau* | 1. Oktober | 2007 | 31. Oktober | 2007 |
@@ -1119,6 +1119,7 @@ Geltungsbereich am 3. August 2018
 | Niger | 11. August | 2008 B | 10. September | 2008 |
 | Nigeria | 14. Dezember | 2004 | 14. Dezember | 2005 |
 | Niue | 3. Oktober | 2017 B | 2. November | 2017 |
+| Nordmazedonien | 13. April | 2007 | 13. Mai | 2007 |
 | Norwegen | 29. Juni | 2006 | 29. Juli | 2006 |
 | Oman | 9. Januar | 2014 B | 8. Februar | 2014 |
 | Österreich | 11. Januar | 2006 | 10. Februar | 2006 |
@@ -1150,18 +1151,19 @@ Geltungsbereich am 3. August 2018
 | Singapur* | 6. November | 2009 | 6. Dezember | 2009 |
 | Slowakei | 1. Juni | 2006 | 1. Juli | 2006 |
 | Slowenien | 1. April | 2008 B | 1. Mai | 2008 |
+| Somalia | 11. August | 2021 B | 10. September | 2021 |
 | Spanien* | 19. Juni | 2006 | 19. Juli | 2006 |
 | Sri Lanka | 31. März | 2004 | 14. Dezember | 2005 |
 | St. Lucia | 18. November | 2011 B | 18. Dezember | 2011 |
 | Südafrika* | 22. November | 2004 | 14. Dezember | 2005 |
 | Sudan | 5. September | 2014 | 5. Oktober | 2014 |
 | Südsudan | 23. Januar | 2015 B | 22. Februar | 2015 |
-| Swasiland | 24. September | 2012 | 24. Oktober | 2012 |
 | Tadschikistan | 25. September | 2006 B | 25. Oktober | 2006 |
 | Tansania | 25. Mai | 2005 | 14. Dezember | 2005 |
 | Thailand* | 1. März | 2011 | 31. März | 2011 |
 | Timor-Leste | 27. März | 2009 | 26. April | 2009 |
 | Togo | 6. Juli | 2005 | 14. Dezember | 2005 |
+| Tonga | 6. Februar | 2020 B | 7. März | 2020 |
 | Trinidad und Tobago | 31. Mai | 2006 | 30. Juni | 2006 |
 | Tschad | 26. Juni | 2018 B | 26. Juli | 2018 |
 | Tschechische Republik | 29. November | 2013 | 29. Dezember | 2013 |
@@ -1184,10 +1186,11 @@ Geltungsbereich am 3. August 2018
 | Guernsey | 9. November | 2009 | 9. November | 2009 |
 | Insel Man | 9. November | 2009 | 9. November | 2009 |
 | Jersey | 9. November | 2009 | 9. November | 2009 |
+| Kaimaninseln | 14. Dezember | 2020 | 14. Dezember | 2020 |
 | Vietnam* | 19. August | 2009 | 18. September | 2009 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 | 5. November | 2006 |
 | Zypern | 23. Februar | 2009 | 25. März | 2009 |
-| * Vorbehalte und Erklärungen.(Die Erklärungen der Vertragsstaaten gemäss Artikel 6 Absatz 3, 44 Absatz 6 Buchstabe a und 46 Absatz 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.(Die Erklärungen der Vertragsstaaten gemäss Artikel 6 Absatz 3, 44 Absatz 6 Buchstabe a und 46 Absatz 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärungen der Schweiz
 
