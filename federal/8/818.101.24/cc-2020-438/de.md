@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210901-de-xml-1.xml"
+version: "2021-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210913/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210913-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 1. September 2021)
+vom 19. Juni 2020 (Stand am 13. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -520,21 +520,16 @@ Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 - – Heiliger Stuhl
 - – Hongkong
 - – Irland
-- – Israel
 - – Japan
 - – Jordanien
 - – Kanada
 - – Katar
 - – Korea (Süd-)
-- – Kosovo
 - – Kroatien
-- – Libanon
 - – Macau
 - – Moldova
 - – Monaco
-- – Montenegro
 - – Neuseeland
-- – Nordmazedonien
 - – Rumänien
 - – San Marino
 - – Saudi-Arabien
@@ -542,10 +537,9 @@ Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 - – Singapur
 - – Taiwan
 - – Ukraine
-- – Vereinigte Staaten
 - – Zypern
 
-## 2. Risikoländer und -regionen mit einer Variante des <br>Virus Sars-CoV-2, von der im Vergleich zu der im Schengen-Raum verbreiteten Virusvariante eine höhere Gefahr der Ansteckung oder eines schweren Krankheitsverlaufs ausgeht (Art. 3 Abs. 2 Bst. b)
+## 2. Risikoländer und -regionen mit einer Variante des<br>Virus Sars-CoV-2, von der im Vergleich zu der im Schengen-Raum verbreiteten Virusvariante eine höhere Gefahr der Ansteckung oder eines schweren Krankheitsverlaufs ausgeht (Art. 3 Abs. 2 Bst. b)
 
 - [tab]
 
