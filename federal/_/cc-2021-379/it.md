@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20210626/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20210626-it-xml-1.xml"
+version: "2021-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20210913/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20210913-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia di COVID-19 nella sit
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 26 giugno 2021)
+del 23 giugno 2021 (Stato 13 settembre 2021) (Stato 13 settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -78,20 +78,10 @@ Sono esentati dall’obbligo di cui al capoverso 1:
 - c. le persone in istituzioni di custodia di bambini complementare alla famiglia o in istituti di formazione, se l’uso della mascherina complica notevolmente la custodia o lo svolgimento della lezione;
 - d. le persone che seguono un trattamento medico o cosmetico al viso;
 - e. le persone che si esibiscono, segnatamente gli oratori;
-- f.
-  le persone che, in virtù di una prescrizione della presente ordinanza, sono esentate dall’obbligo della mascherina:
-  - 1. nei settori dello sport, della cultura, del tempo libero e dell’intrattenimento,
-  - 2. in strutture della ristorazione, bar e club,
-  - 3. a manifestazioni.
+- f.[^8] le persone che, in virtù di una prescrizione della presente ordinanza, sono esentate dall’obbligo della mascherina nei settori dello sport e della cultura;
+- g.[^9] le persone che frequentano strutture accessibili al pubblico o partecipano a manifestazioni il cui accesso è limitato alle persone con un certificato.
 
-<sup>3</sup> Gli stabilimenti balneari, compresi i bagni termali e i centri wellness, possono prevedere nei loro piani di protezione esenzioni dall’obbligo di cui al capoverso 1.
-
-<sup>4</sup>
-
-Se l’accesso a strutture accessibili al pubblico o a manifestazioni è limitato alle persone con un certificato, i gestori e gli organizzatori devono prevedere che le persone che lavorano sul posto che hanno contatti con gli ospiti, i clienti o i visitatori:
-
-- a. possano presentare a loro volta un certificato; o
-- b. se non possono presentare un certificato: portino tutti una mascherina facciale nei luoghi chiusi.
+<sup>3</sup> e <sup>4</sup> ...[^10]
 
 <sup>5</sup>
 
@@ -129,7 +119,7 @@ Sono esentate dalla quarantena dei contatti durante l’esercizio dell’attivit
 
 - a. il piano garantisce ai dipendenti un accesso semplice ai test e prevede d’informarli regolarmente sui vantaggi dei test;
 - b. i dipendenti possono sottoporsi a un test almeno una volta alla settimana;
-- c. sono soddisfatte le condizioni per l’assunzione delle spese dei test da parte della Confederazione secondo l’allegato 6 numeri 3.1 e 3.2 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^8].
+- c. sono soddisfatte le condizioni per l’assunzione delle spese dei test da parte della Confederazione secondo l’allegato 6 numeri 3.1 e 3.2 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^11].
 
 <sup>5</sup> Al di fuori dell’attività professionale e lungo il tragitto per andare al lavoro, le persone di cui al capoverso 4 devono attenersi alla quarantena dei contatti.
 
@@ -215,57 +205,57 @@ Se l’accesso delle persone a partire dai 16 anni non è limitato alle persone 
 
 Alle strutture della ristorazione, ai bar e ai club in cui la consumazione avviene sul posto si applica quanto segue:
 
-- a.
-  nei luoghi chiusi:
-  - 1. tra i gruppi di ospiti deve essere mantenuta la distanza obbligatoria o devono essere installate barriere efficaci,
-  - 2. per gli ospiti vige l’obbligo di stare seduti, segnatamente i cibi e le bevande possono essere consumati soltanto stando seduti,
-  - 3. gli ospiti devono sempre portare una mascherina facciale se non sono seduti al loro tavolo,
-  - 4. i gestori devono registrare i dati di contatto di una persona per gruppo di ospiti;
-- b. nelle aree esterne, tra i gruppi di ospiti deve essere mantenuta la distanza obbligatoria o devono essere installate barriere efficaci.
+- a. nei luoghi chiusi, le strutture devono limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato;
+- b. nelle aree esterne, possono limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato; è fatto salvo l’articolo 15 capoverso 1<sup>bis</sup>. Se una struttura non prevede la limitazione dell’accesso nelle aree esterne, tra i gruppi di ospiti deve essere rispettata la distanza obbligatoria o devono essere installate barriere efficaci.[^12]
 
-<sup>2</sup> Il capoverso 1 non si applica se l’accesso delle persone a partire dai 16 anni è limitato alle persone con un certificato.
+<sup>2</sup> *...*[^13]
 
-<sup>3</sup>
-
-Alle mense aziendali si applica unicamente quanto segue:
-
-- a. per la consumazione nel settore della ristorazione vige l’obbligo di stare seduti;
-- b. nei luoghi chiusi deve essere mantenuta la distanza obbligatoria tra tutti gli ospiti;
-- c. possono essere servite esclusivamente le persone che lavorano nell’azienda.
+<sup>3</sup> Le mense aziendali, le strutture della ristorazione nella zona di transito degli aeroporti nonché in strutture sociali, in particolare nei centri di consulenza, possono rinunciare a limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato. In questo caso devono prevedere misure di protezione adeguate, segnatamente il rispetto della distanza obbligatoria tra gli ospiti o gruppi di ospiti e l’obbligo di stare seduti durante la consumazione.[^14]
 
 <sup>4</sup> Alle discoteche e alle sale da ballo si applica unicamente l’articolo 13.
 
-###### Art. 13 Disposizioni particolari per le discoteche e le sale da ballo e per le strutture culturali, ricreative, per il tempo libero e sportive per le quali l’accesso è limitato alle persone con un certificato
+###### Art. 13[^15] Disposizioni particolari per le discoteche e le sale da ballo e per le strutture culturali, ricreative, per il tempo libero e sportive
 
-<sup>1</sup> Le discoteche e le sale da ballo devono limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato.
+<sup>1</sup> Le discoteche e le sale da ballo devono limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato e registrare i dati di contatto degli ospiti.
 
-<sup>2</sup> Alle strutture culturali, ricreative, per il tempo libero e sportive accessibili al pubblico per le quali l’accesso delle persone a partire dai 16 anni è limitato alle persone con un certificato, a parte l’obbligo di elaborare e attuare un piano di protezione secondo l’articolo 10 capoverso 3, non si applicano altre limitazioni secondo la presente ordinanza.
+<sup>2</sup> Le strutture culturali, ricreative, per il tempo libero e sportive accessibili al pubblico che aprono ai visitatori non soltanto le aree esterne devono limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato. È fatto salvo l’articolo 20.
 
-###### Art. 14 Manifestazioni per le quali l’accesso non è limitato alle persone con un certificato
+###### Art. 14[^16] Manifestazioni all’aperto per le quali l’accesso non è limitato alle persone con un certificato
 
 <sup>1</sup>
 
-Alle manifestazioni per le quali l’accesso non è limitato alle persone con un certificato si applica quanto segue:
+Alle manifestazioni all’aperto si può rinunciare a limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato se sono soddisfatte le seguenti condizioni:
 
 - a.
-  il numero di persone, visitatori o partecipanti, è limitato a 1000; si applica quanto segue:
-  - 1. se per i visitatori vige l’obbligo di stare seduti, non possono essere ammessi più di 1000 visitatori,
-  - 2. se ai visitatori sono messi a disposizione posti in piedi o se i visitatori possono muoversi liberamente, non possono essere ammessi più di 250 visitatori nei luoghi chiusi e non più di 500 visitatori all’aperto;
-- b. possono essere utilizzati al massimo due terzi della capienza delle strutture;
-- c. lo svolgimento di manifestazioni nelle quali i visitatori ballano è vietato.
+  il numero di persone, siano esse visitatori o partecipanti, è limitato a 1000; in tal caso si applica quanto segue:
+  - 1. se per i visitatori vige l’obbligo di stare seduti, non possono essere ammessi più di 1000 visitatori;
+  - 2. se ai visitatori sono messi a disposizione posti in piedi o se i visitatori possono muoversi liberamente, non possono essere ammessi più di 500 visitatori;
+- b. sono utilizzati al massimo due terzi della capienza della struttura;
+- c. i visitatori non ballano.
 
-<sup>2</sup>
+2 Alle manifestazioni nella cerchia familiare e di amici (manifestazioni private) a cui partecipano al massimo 50 persone e che si svolgono all’aperto e non in strutture accessibili al pubblico si applica unicamente l’articolo 4; non vige l’obbligo di elaborare e attuare un piano di protezione.
 
-Alle manifestazioni svolte in luoghi chiusi si applica, oltre a quanto previsto nel capoverso 1, quanto segue:
+###### Art. 14a[^17] Manifestazioni in luoghi chiusi per le quali l’accesso non è limitato alle persone con un certificato
 
-- a. l’obbligo di portare una mascherina facciale è retto dall’articolo 6; deve inoltre essere mantenuta nel limite del possibile la distanza obbligatoria;
-- b. la consumazione di cibi e bevande è ammessa soltanto nelle strutture della ristorazione. È inoltre ammessa al posto a sedere al di fuori di una struttura della ristorazione se sono registrati i dati di contatto.
+<sup>1</sup>
 
-<sup>3</sup> Alle manifestazioni nella cerchia familiare e di amici (manifestazioni private) che non si svolgono in strutture accessibili al pubblico possono partecipare al massimo 30 persone nei luoghi chiusi e al massimo 50 persone all’aperto. Si applica unicamente l’articolo 4; non vige l’obbligo di elaborare e attuare un piano di protezione.
+Alle manifestazioni in luoghi chiusi si può rinunciare a limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato se sono soddisfatte le seguenti condizioni:
+
+- a. il numero di persone, visitatori o partecipanti, è limitato a 30;
+- b. si tratta di una manifestazione di un’associazione o di un altro gruppo fisso, i cui membri sono conosciuti dall’organizzatore;
+- c. sono utilizzati al massimo due terzi della capienza della struttura;
+- d. è osservato l’obbligo di portare una mascherina facciale secondo l’articolo 6; inoltre, è rispettata nel limite del possibile la distanza obbligatoria;
+- e. non si consumano cibi e bevande.
+
+<sup>2</sup> Alle manifestazioni religiose, ai funerali, alle manifestazioni svolte nel quadro delle ordinarie attività e prestazioni delle autorità, alle manifestazioni per la formazione dell’opinione politica nonché agli incontri di gruppi di autoaiuto attivi nei settori della lotta alle dipendenze e della salute psichica si applicano le prescrizioni di cui al capoverso 1 lettere c–e; devono inoltre essere registrati i dati di contatto delle persone presenti. Il numero massimo di persone, siano esse visitatori o partecipanti, è limitato a 50.
+
+<sup>3</sup> Alle manifestazioni private a cui partecipano al massimo 30 persone e che si svolgono in luoghi chiusi di strutture non accessibili al pubblico si applica unicamente l’articolo 4; non vige l’obbligo di elaborare e attuare un piano di protezione.
 
 ###### Art. 15 Manifestazioni per le quali l’accesso è limitato alle persone con un certificato
 
 <sup>1</sup> Fatti salvi il capoverso 2 e l’obbligo di elaborare e attuare un piano di protezione secondo l’articolo 10 capoverso 3, alle manifestazioni per le quali l’accesso delle persone a partire dai 16 anni è limitato alle persone con un certificato non si applicano altre limitazioni secondo la presente ordinanza.
+
+<sup>1bis</sup> Alle manifestazioni all’aperto per le quali l’accesso delle persone a partire dai 16 anni è limitato alle persone con un certificato, questa limitazione si applica anche alle aree esterne delle strutture della ristorazione, dei bar e dei club utilizzate per la manifestazione.[^18]
 
 <sup>2</sup> Alle manifestazioni con più di 1000 persone si applicano gli articoli 16 e 17.
 
@@ -301,12 +291,13 @@ Il Cantone revoca un’autorizzazione o emana ulteriori restrizioni se:
 
 <sup>2</sup> I Cantoni possono accordare deroghe alla limitazione dell’accesso di cui al capoverso 1 per manifestazioni sportive all’aperto che si svolgono su percorsi più lunghi o su percorsi in terreno aperto e per le quali, a causa delle peculiarità locali, non sono possibili né controlli all’ingresso né sbarramenti.
 
-###### Art. 18 Disposizioni particolari per le fiere specialistiche e le fiere aperte al pubblico
+###### Art. 18[^19] Disposizioni particolari per le fiere specialistiche e le fiere aperte al pubblico
 
-Le fiere specialistiche e le fiere aperte al pubblico devono elaborare e attuare un piano di protezione secondo l’articolo 10. Si applica inoltre quanto segue:
+Alle fiere specialistiche e alle fiere aperte al pubblico si applica quanto segue:
 
-- a. se al giorno sono presenti più di 1000 persone, siano esse visitatori o partecipanti, le fiere necessitano di un’autorizzazione dell’autorità cantonale competente; si applicano le condizioni di autorizzazione e di revoca di cui all’articolo 16 capoversi 2, 4 e 5;
-- b. se per le persone a partire dai 16 anni l’accesso è limitato alle persone con un certificato, fatto salvo l’obbligo di elaborare e attuare un piano di protezione e l’obbligo di autorizzazione di cui alla lettera a, non si applicano altre limitazioni secondo la presente ordinanza.
+- a. se la fiera non si svolge esclusivamente all’aperto, si deve limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato;
+- b. l’organizzatore deve elaborare e attuare un piano di protezione secondo l’articolo 10;
+- c. se al giorno sono presenti più di 1000 persone, siano esse visitatori o partecipanti, le fiere necessitano di un’autorizzazione dell’autorità cantonale competente; si applicano le condizioni di autorizzazione e di revoca di cui all’articolo 16 capoversi 2, 4 e 5.
 
 ###### Art. 19 Disposizioni particolari per le assemblee di enti politici, le manifestazioni politiche e della società civile e la raccolta di firme
 
@@ -316,11 +307,22 @@ Le seguenti manifestazioni non sono soggette ad alcuna limitazione del numero di
 
 - a. le assemblee degli organi legislativi federali, cantonali e comunali;
 - b. le assemblee inderogabili di enti di diritto pubblico;
-- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^9] sullo Stato ospite.
+- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^20] sullo Stato ospite.
 
 <sup>2</sup> Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono applicabili gli articoli 10 e 11.
 
 <sup>3</sup> Alle manifestazioni di cui ai capoversi 1 e 2 non si applicano gli articoli 14–17.
+
+###### Art. 19a[^21] Disposizioni particolari destinate a istituzioni di formazione del settore universitario
+
+<sup>1</sup> Se il Cantone o un’istituzione del settore universitario limita lʼaccesso ad attività di insegnamento e ricerca degli studi di bachelor e master nonché del dottorato alle persone con un certificato, non si applicano altre limitazioni secondo la presente ordinanza tranne lʼobbligo di elaborare e attuare un piano di protezione secondo lʼarticolo 10 capoverso 3.
+
+<sup>2</sup>
+
+Se l’accesso alle attività di insegnamento e ricerca di cui al capoverso 1 non è limitato, si applica quanto segue:
+
+- a. possono essere utilizzati al massimo due terzi della capienza del locale;
+- b. l’obbligo di portare una mascherina facciale è retto dall’articolo 6; deve inoltre essere rispettata nel limite del possibile la distanza obbligatoria.
 
 ###### Art. 20 Disposizioni particolari per le persone che svolgono attività sportive o culturali
 
@@ -328,18 +330,18 @@ Alle persone che svolgono attività sportive o culturali si applica quanto segue
 
 a. non vige l’obbligo né di portare una mascherina facciale né di rispettare la distanza obbligatoria;
 
-b. se le attività sono svolte nel quadro di manifestazioni, si applicano gli articoli 14 e 15 per quanto riguarda le limitazioni del numero di persone e della capienza;
+b.[^22] se le attività sono svolte nel quadro di manifestazioni, si applicano gli articoli 14–15 per quanto riguarda le limitazioni dell’accesso, del numero di persone e della capienza;
 
 c. deve essere elaborato e attuato un piano di protezione soltanto se le attività in gruppo sono svolte da più di cinque persone; alle persone che svolgono le attività in un rapporto d’impiego si applicano le prescrizioni di cui all’articolo 25;
 
-d. se le attività sono svolte in luoghi chiusi:
+- d.[^23]
+  se le attività sono svolte in luoghi chiusi:
+  - 1. si deve limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato; sono esentate da quest’obbligo le regolari attività collettive che si svolgono in locali separati in un’associazione o in un altro gruppo fisso di al massimo 30 persone conosciute dall’organizzatore, in particolare allenamenti o prove,
+  - 2. deve essere garantita un’aerazione efficace.
 
-- 1. devono essere registrati i dati di contatto, a meno che per le persone a partire dai 16 anni l’accesso a una struttura non sia limitato alle persone con un certificato,
-- 2. deve essere garantita un’aerazione efficace.
+###### Art. 21[^24] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
 
-###### Art. 21 Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
-
-Per le attività di organizzazioni o istituzioni di animazione socioculturale dell’infanzia e della gioventù svolte con bambini e giovani nati del 2001 o dopo vige unicamente l’obbligo di elaborare e attuare un piano di protezione secondo l’articolo 10. Nel piano di protezione sono definite le attività ammesse.
+Per le attività di organizzazioni o istituzioni di animazione socioculturale dell’infanzia e della gioventù svolte con bambini e giovani al di sotto di 16 anni vige unicamente l’obbligo di elaborare e attuare un piano di protezione secondo l’articolo 10. Nel piano di protezione sono definite le attività consentite.
 
 ###### Art. 22 Agevolazioni da parte dei Cantoni
 
@@ -381,11 +383,15 @@ I gestori e gli organizzatori devono:
 
 <sup>2</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la possibilità del telelavoro, la separazione fisica, squadre separate, la regolare aerazione o l’uso di mascherine.
 
-<sup>3</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^10]</sup>.
+<sup>2bis</sup> Sono autorizzati a verificare se i loro lavoratori possiedono un certificato di cui all’articolo 3, se questo serve a stabilire misure di protezione opportune o all’attuazione del piano di test di cui all’articolo 7 capoverso 4. Il risultato della verifica non può essere utilizzato per altri scopi.[^25]
+
+<sup>2ter</sup> Se il datore di lavoro prevede la verifica del possesso di un certificato secondo il capoverso 2<sup>bis</sup>, questa deve essere documentata per scritto così come le misure da essa scaturite. I lavoratori o i loro rappresentanti devono essere preventivamente sentiti.[^26]
+
+<sup>3</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^27]</sup>.
 
 ###### Art. 26 Esecuzione, controlli e obblighi di collaborazione
 
-<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^11] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^12] sull’assicurazione contro gli infortuni.
+<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^28] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^29] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Le autorità esecutive competenti possono effettuare in ogni momento e senza preavviso controlli nelle strutture e nei luoghi.
 
@@ -412,12 +418,14 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 È punito con la multa chi:
 
-- a. in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta una delle seguenti disposizioni: articolo 10 capoversi 1–3, 12, 13 capoverso 1, 14 capoversi 1 e 2, 15 capoverso 1, 17 capoverso 1 e 20;
+- a.[^30] in qualità di gestore o organizzatore intenzionalmente o per negligenza non ri-spetta una delle seguenti disposizioni: articoli 10 capoversi 1–3, 12, 13, 14 capoverso 1, 14*a* capoversi 1 e 2, 15 capoversi 1 e 1<sup>bis</sup>, 17 capoverso 1, 18 lettere a e b e 20;
 - b. in qualità di gestore o organizzatore intenzionalmente o per negligenza tratta i dati di contatto rilevati secondo l’articolo 11 per altri scopi o li conserva per più di 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura in violazione dell’articolo 11 capoverso 3;
-- c. intenzionalmente svolge una manifestazione con un numero di persone superiore a quello ammesso secondo l’articolo 14 capoversi 1 lettere a e b e 3;
-- d. intenzionalmente svolge una grande manifestazione di cui all’articolo 16 capoverso 1 oppure svolge una fiera specialistica o una fiera aperta al pubblico di cui all’articolo 18 lettera a senza essere in possesso dell’autorizzazione necessaria o in deroga al piano di protezione autorizzato;
-- e. in violazione degli articoli 5 capoverso 1, 6 capoverso 1 o 14 capoverso 2 lettera a, in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di strutture o a manifestazioni intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile la deroga di cui all’articolo 5 capoverso 1 o 6 capoverso 2 o 4;
-- f. in qualità di ospite di una struttura della ristorazione, di un bar o di un club intenzionalmente viola l’obbligo di stare seduti di cui all’articolo 12 capoverso 1 lettera a numero 2.
+- c.[^31] intenzionalmente svolge una manifestazione con un numero di persone superiore a quello ammesso secondo gli articoli 14 capoversi 1 lettera a e 2 nonché 14*a* capoversi 1 lettera a, 2 e 3;
+- d.[^32] intenzionalmente svolge una grande manifestazione di cui all’articolo 16 capoverso 1 oppure svolge una grande fiera specialistica o una grande fiera aperta al pubblico di cui all’articolo 18 lettera c senza essere in possesso dell’autorizzazione necessaria o in deroga al piano di protezione autorizzato;
+- e.[^33] in violazione degli articoli 5 capoverso 1, 6 capoverso 1 o 14*a* capoverso 1 lettera d, in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di strutture o a manifestazioni intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile la deroga di cui all’articolo 5 capoverso 1 o 6 capoverso 2;
+- f.[^34] *...*
+- g.[^35] intenzionalmente viola, in qualità di visitatore di una manifestazione all’aperto senza limitazione dell’accesso, l’obbligo di stare seduti secondo l’articolo 14 capoverso 1 lettera a numero 1;
+- h.[^36] intenzionalmente accede come persona con più di 16 anni senza un certificato valido ai sensi dell’articolo 3 a una struttura o a una manifestazione per le quali l’accesso è limitato alle persone con un simile certificato.
 
 # Sezione 8: Aggiornamento degli allegati
 
@@ -431,7 +439,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 ###### Art. 30 Modifica di un altro atto normativo
 
-L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^13] è abrogata.
+L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^37] è abrogata.
 
 ###### Art. 31 Modifica di altri atti normativi
 
@@ -439,7 +447,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 3.
 
 ###### Art. 32 Disposizione transitoria
 
-Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^14]</sup> restano valide sino al 30 giugno 2021.
+Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^38]</sup> restano valide sino al 30 giugno 2021.
 
 ###### Art. 33 Entrata in vigore
 
@@ -447,7 +455,7 @@ La presente ordinanza entra in vigore il 26 giugno 2021 alle ore 00.00.
 
 Allegato 1
 
-(art. 10 cpv. 4, 11 cpv. 1 e 29)
+(art. 10 cpv. 4, 11 cpv. 1 nonché 29)
 
 # Prescrizioni relative ai piani di protezione
 
@@ -500,13 +508,19 @@ Allegato 1
 
 - [tab] Il piano di protezione prevede misure per quanto riguarda:
 - a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale;
+- a<sup>bis</sup>. la verifica dell’identità di persone nel quadro dei controlli all’ingresso secondo la lettera a; questa deve avvenire mediante un documento d’identità appropriato con foto;
+- a<sup>ter</sup>.
+  il trattamento di dati personali nel quadro dei controlli all’ingresso secondo la lettera a; in questo caso si applica quanto segue:
+  - 1. i gestori o gli organizzatori devono informare anticipatamente le persone interessate del trattamento dei dati,
+  - 2. i dati non possono essere trattati per nessun altro scopo,
+  - 3. i dati possono essere conservati solo se servono a garantire i controlli all’ingresso; in questo caso devono essere distrutti al più tardi 12 ore dopo la fine della manifestazione;
 - b. l’informazione di visitatori e partecipanti sulla necessità di presentare un certificato e sulle misure di igiene e di comportamento in vigore;
 - c. l’igiene, in particolare la messa a disposizione di disinfettanti, le pulizie periodiche, l’aerazione;
 - d. un eventuale obbligo per i lavoratori e per le altre persone che lavorano per la manifestazione che hanno contatti sul posto con i visitatori di portare una mascherina facciale.
 
 Allegato 2
 
-(art. 6 cpv. 5 e 6, 7 cpv. 2 e 3 e 29)
+(art. 6 cpv. 5 e 6, 7 cpv. 2 e 3 nonché 29)
 
 # Prescrizioni relative all’esenzione delle persone vaccinate o guarite dall’obbligo della mascherina e della quarantena dei contatti
 
@@ -521,7 +535,7 @@ Allegato 2
 
 ## 2 Persone guarite
 
-Il lasso di tempo durante il quale gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b) è di sei mesi a partire dall’undicesimo giorno dalla conferma del contagio.
+Il lasso di tempo durante il quale gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b) inizia l’undicesimo giorno dopo la conferma del contagio e dura sei mesi dalla conferma del contagio.
 
 Allegato 3
 
@@ -531,7 +545,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^15]
+...[^39]
 
 [^1]: RS 818.101
 [^2]: RS 818.102.2
@@ -540,11 +554,35 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^5]: RS 935.81
 [^6]: RS 745.1
 [^7]: RS 748.0
-[^8]: RS 818.101.24
-[^9]: RS 192.12
-[^10]: RS 818.101.24
-[^11]: RS 822.11
-[^12]: RS 832.20
-[^13]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^14]: RU 2021 297
-[^15]: Le mod. possono essere consultate alla RU 2021 379.
+[^8]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^9]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^10]: Abrogati dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^11]: RS 818.101.24
+[^12]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^13]: Abrogato dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^14]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^15]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542, 547).
+[^16]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^17]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^18]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^19]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^20]: RS 192.12
+[^21]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^22]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^23]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^24]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^25]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^26]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^27]: RS 818.101.24
+[^28]: RS 822.11
+[^29]: RS 832.20
+[^30]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^31]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^32]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^33]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^34]: Abrogata dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^35]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^36]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^37]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^38]: RU 2021 297
+[^39]: Le mod. possono essere consultate alla RU 2021 379.
