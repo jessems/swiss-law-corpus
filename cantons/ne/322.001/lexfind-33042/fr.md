@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.001"
 title: "Directive complémentaire du procureur général sur les dénonciations au service de la justice en matière d’infractions aux règles relatives à l’épidémie de COVID-19"
 lang: "fr"
-version: "2021-07-16"
-source: "https://www.lexfind.ch/tolv/208643/fr"
+version: "2021-09-13"
+source: "https://www.lexfind.ch/tolv/210234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33042"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ d’infractions aux règles relatives à l’épidémie de
 COVID-19
 
 État au
-16 juillet 2021
+13 septembre 2021
 
 Le procureur général de la République et Canton de Neuchâtel,
 vu l’article 5 de la loi d’introduction du code de procédure pénale suisse (LI-CPP)
@@ -76,14 +76,13 @@ neuchâteloise.
 2
 
 322.001
-Annexe 1
+Annexe 16)
 29. Infractions aux règles relatives à l’épidémie de COVID-19
 COVID-19.01.
 
 Bases légales
 
-Exploitant d’installations et d’établissements
-Art. 10, 15 al. 1,
+Exploitant d’installations et d’établissements Art. 10, 15 al. 1, 18,
 accessibles au public ou organisateur de 28 let. a OCovid-19
 manifestation n’ayant pas élaboré ou mis en
 œuvre un plan de protection au sens de l’annexe
@@ -120,11 +119,16 @@ Bases légales
 
 Tarif
 
-Exploitant de restaurant, de bar ou de boîte de nuit
-ne collectant pas les coordonnées d’au moins un
-client par groupe
+COVID-19.03.1
 
-Art. 12, 28 let. a
+Bases légales
+
+Tarif
+
+Exploitant de discothèque ou de salle de danse
+ne collectant pas les coordonnées des clients
+
+Art. 13, 28 let. a
 OCovid-19
 
 100.00
@@ -163,15 +167,19 @@ Bases légales
 
 Tarif
 
-Organisation d’une manifestation rassemblant Art. 13, 14, 28 let. a 500.00
-plus de personnes que le nombre autorisé ou ne
-et c OCovid-19
-respectant pas les règles y relatives (exigence
-d’un certificat, respect de la capacité d’accueil,
-danse)
+Abrogé
+
+Exploitant d’un établissement public, d’une Art. 12, 13, 14,14a, 500.00
+installation accessible au public ou organisateur
+18, 28 let. a et c
+d’une manifestation ne respectant pas les règles
+OCovid-19
+y relatives (exigence d’un certificat, respect de la
+capacité d’accueil et du nombre de personnes,
+danse et consommation interdites)
 Pour rappel, organisation d’une manifestation
-AO 16001
 200.00
+AO 16001
 privée
 COVID-19.07.
 
@@ -188,9 +196,14 @@ Art. 2, 6 ACECovid-19
 Dénonciation
 MP
 
+6)
+
+Teneur selon A du 13 septembre 2021 (FO 2021 N° 37) avec effet immédiat
+
 3
 
 322.001
+
 COVID-19.08.
 
 Bases légales
