@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione"
 lang: "it"
-version: "2018-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20180803/it/xml/fedlex-data-admin-ch-eli-cc-2009-666-20180803-it-xml-1.xml"
+version: "2021-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20210913/it/xml/fedlex-data-admin-ch-eli-cc-2009-666-20210913-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 24 settembre 2009
 
 Entrata in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 3 agosto 2018)
+(Stato 13 settembre 2021)
 
 Preambolo
 
@@ -993,7 +993,7 @@ La segreteria:
 
 (Seguono le firme)
 
-Campo d’applicazione il 3 agosto 2018
+Campo d’applicazione il 13 settembre 2021
 
 | Stati Parte | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1052,7 +1052,8 @@ Campo d’applicazione il 3 agosto 2018
 | El Salvador* | 1° luglio | 2004 | 14 dicembre | 2005 |
 | Emirati Arabi Uniti* | 22 febbraio | 2006 | 24 marzo | 2006 |
 | Estonia | 12 aprile | 2010 A | 12 maggio | 2010 |
-| Etiopia* | 26 novembre | 2007 | 26 dicembre | 2007 |
+| Eswatini | 24 settembre | 2012 | 24 ottobre | 2012 |
+| Etiopia | 26 novembre | 2007 | 26 dicembre | 2007 |
 | Figi | 14 maggio | 2008 A | 13 giugno | 2008 |
 | Filippine | 8 novembre | 2006 | 8 dicembre | 2006 |
 | Finlandia | 20 giugno | 2006 | 20 luglio | 2006 |
@@ -1097,7 +1098,7 @@ Campo d’applicazione il 3 agosto 2018
 | Liechtenstein | 8 luglio | 2010 | 7 agosto | 2010 |
 | Lituania | 21 dicembre | 2006 | 20 gennaio | 2007 |
 | Lussemburgo | 6 novembre | 2007 | 6 dicembre | 2007 |
-| Macedonia | 13 aprile | 2007 | 13 maggio | 2007 |
+| Macedonia del Nord | 13 aprile | 2007 | 13 maggio | 2007 |
 | Madagascar | 22 settembre | 2004 | 14 dicembre | 2005 |
 | Malawi | 4 dicembre | 2007 | 3 gennaio | 2008 |
 | Maldive | 22 marzo | 2007 A | 21 aprile | 2007 |
@@ -1140,6 +1141,7 @@ Campo d’applicazione il 3 agosto 2018
 | Regno Unito** | 9 febbraio | 2006 | 11 marzo | 2006 |
 | Bermuda | 4 giugno | 2018 | 4 giugno | 2018 |
 | Guernesey | 9 novembre | 2009 | 9 novembre | 2009 |
+| Isole Caimane | 14 dicembre | 2020 | 14 dicembre | 2020 |
 | Isole vergini britanniche | 12 ottobre | 2006 | 12 ottobre | 2006 |
 | Jersey | 9 novembre | 2009 | 9 novembre | 2009 |
 | Man, Isola di | 9 novembre | 2009 | 9 novembre | 2009 |
@@ -1160,6 +1162,7 @@ Campo d’applicazione il 3 agosto 2018
 | Singapore* | 6 novembre | 2009 | 6 dicembre | 2009 |
 | Slovacchia | 1° giugno | 2006 | 1° luglio | 2006 |
 | Slovenia | 1° aprile | 2008 A | 1° maggio | 2008 |
+| Somalia | 11 agosto | 2021 A | 10 settembre | 2021 |
 | Spagna* | 19 giugno | 2006 | 19 luglio | 2006 |
 | Sri Lanka | 31 marzo | 2004 | 14 dicembre | 2005 |
 | Stati Uniti* | 30 ottobre | 2006 | 30 novembre | 2006 |
@@ -1168,12 +1171,12 @@ Campo d’applicazione il 3 agosto 2018
 | Sudan del Sud | 23 gennaio | 2015 A | 22 febbraio | 2015 |
 | Svezia | 25 settembre | 2007 | 25 ottobre | 2007 |
 | Svizzera | 24 settembre | 2009 | 24 ottobre | 2009 |
-| Swaziland | 24 settembre | 2012 | 24 ottobre | 2012 |
 | Tagikistan | 25 settembre | 2006 A | 25 ottobre | 2006 |
 | Tanzania | 25 maggio | 2005 | 14 dicembre | 2005 |
 | Thailandia* | 1° marzo | 2011 | 31 marzo | 2011 |
 | Timor Est | 27 marzo | 2009 | 26 aprile | 2009 |
 | Togo | 6 luglio | 2005 | 14 dicembre | 2005 |
+| Tonga | 6 febbraio | 2020 A | 7 marzo | 2020 |
 | Trinidad e Tobago | 31 maggio | 2006 | 30 giugno | 2006 |
 | Tunisia* | 23 settembre | 2008 | 23 ottobre | 2008 |
 | Turchia | 9 novembre | 2006 | 9 dicembre | 2006 |
@@ -1191,7 +1194,7 @@ Campo d’applicazione il 3 agosto 2018
 | Yemen* | 7 novembre | 2005 | 14 dicembre | 2005 |
 | Zambia | 7 dicembre | 2007 | 6 gennaio | 2008 |
 | Zimbabwe | 8 marzo | 2007 | 7 aprile | 2007 |
-| * Riserve e dichiarazioni.** Obiezioni.(Gli * del campo d’applicazione di cui sopra non comprendono le dichiarazioni degli Stati Parte concernenti gli art. 6 par. 3, 44 par. 6 lett. a e 46 par. 13 e 14). Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faroe né alla Groenlandia.<sup>b</sup> La Conv. non si applica a Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.(Gli * del campo d’applicazione di cui sopra non comprendono le dichiarazioni degli Stati Parte concernenti gli art. 6 par. 3, 44 par. 6 lett. a e 46 par. 13 e 14). Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faroe né alla Groenlandia.<sup>b</sup> La Conv. non si applica a Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 Dichiarazioni della Svizzera
 
