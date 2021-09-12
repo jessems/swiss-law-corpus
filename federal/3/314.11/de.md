@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210626-de-xml-1.xml"
+version: "2021-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210913/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210913-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 26. Juni 2021)
+vom 16. Januar 2019 (Stand am 13. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -692,15 +692,11 @@ Anhang 2
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. ... |  |
 | XVI. Covid-19-Verordnung besondere Lage vom 23. Juni 2021**<sup>[^38]</sup>** |  |
-| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 28 Bst. c i.V.m. Art. 14 Abs. 3 Covid-19-Verordnung besondere Lage) | [tab]200 |
-| 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 14 Abs. 2 Bst. a Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16003. Verstoss als Gast gegen die Sitzpflicht in Restaurations-, Bar- und Clubbetrieben (Art. 28 Bst. f i.V.m. Art. 12 Abs. 1 Bst. a Ziff. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
-| [tab] | [tab] |
-| [tab] | [tab] |
-| [tab] | [tab] |
-| [tab] | [tab] |
-| [tab] | [tab] |
-| [tab] | [tab] |
+| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 28 Bst. c i.V.m. Art. 14 Abs. 2 oder 14*a* Abs. 3 Covid-19-Verordnung besondere Lage) | [tab]200 |
+| 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 14*a* Abs. 1 Bst. d Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16003. ... | [tab] |
+| 16004. Verstoss als Besucherin oder Besucher gegen die Sitzpflicht bei Veranstaltungen im Freien ohne Zugangsbeschränkung (Art. 28 Bst. g i.V.m. Art. 14 Abs. 1 Bst. a Ziff. 1 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16005. Unberechtigter Zutritt ohne gültiges Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein solches Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage) | [tab]100 |
 | **XVII.****Epidemiengesetz vom 28. September 2012**[^39]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^40] | [tab] |
 | 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf <br>Sars-Cov-2 mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 7 Abs. 1 Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]200 |
 | [tab]17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 und 2 <br>Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]100 |

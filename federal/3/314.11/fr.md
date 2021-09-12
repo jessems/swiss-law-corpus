@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210626/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210626-fr-xml-1.xml"
+version: "2021-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210913/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210913-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 26 juin 2021)
+du 16 janvier 2019 (Etat le 13 septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -686,9 +686,11 @@ Annexe 2
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
 | **XV.****...** |  |
 | XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière**[^38]** | [tab] |
-| 16001. Organisation d’une manifestation privée interdite (art. 28, let. c, en relation avec l’art. 14, al. 3, de l’ordonnance COVID-19 situation particulière) | [tab]200 |
-| 16002. Infractions à l’obligation de porter un masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public des installations et des établissements, ou lors de manifestations (art. 28, let. e, en relation avec l’art. 5, al. 1, 6, al. 1, ou 14, al. 2, let. a, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| 16003. Infractions en tant que client à l’obligation de rester assis dans les établissements de restauration, les bars et les boîtes de nuit (art. 28, let. f, en relation avec l’art. 12, al. 1, let. a, ch. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16001. Organisation d’une manifestation privée interdite (art. 28, let. c, en rel. avec les art. 14, al. 2, ou 14*a*, al. 3, de l’ordonnance COVID-19 situation particulière) | [tab]200 |
+| 16002. Infractions à l’obligation de porter un masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public des installations et des établissements, ou lors de manifestations (art. 28, let. e, en rel. avec les art. 5, al. 1, 6, al. 1, ou 14*a*, al. 1, let. d, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16003. ... | [tab] |
+| 16004. Infractions en tant que visiteur à l’obligation de s’asseoir dans les manifestations à l’extérieur sans restrictions d’accès (art. 28, let. g, en rel. avec l’art. 14, al. 1, let. a, ch. 1, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16005. Accès non autorisé sans certificat valide à un lieu ou à une manifestation pour lesquels les personnes de 16 ans et plus doivent disposer d’un tel certificat (art. 28, let. h, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | **XVII.****Loi du 28 septembre 2012 sur les épidémies (LEp)**[^39]**, en relation avec l’ordonnance COVID-19 du 27 janvier 2021 mesures dans <br>****le domaine du transport international de voyageurs**[^40] | [tab] |
 | 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 7, al. 1, de l’ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs) | [tab]200 |
 | [tab]17002. Fournir des coordonnées incomplètes ou erronées lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp et 3, al. 1 et 2, de l’ordonnance COVID-19 mesures dans le domaine du transport international de <br>voyageurs) | [tab]100 |
