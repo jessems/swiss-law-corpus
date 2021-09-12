@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207998/de"
+version: "2021-09-13"
+source: "https://www.lexfind.ch/tolv/208845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,14 +15,15 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 01.08.2021)
+vom 04.11.2020 (Stand 13.09.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1, Artikel 33, Artikel 40 Absatz 1 und 2, Artikel 58
 und Artikel 59 Bundesgesetzes vom 28. September 2012 über die Bekämpfung
 übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) 1), Artikel 2,
-Artikel 22, Artikel 23 und Artikel 24 Absatz 2 und 3 der eidgenössischen Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) 2) sowie Artikel 25 Absatz 1 und 2 der eidgenössischen Verordnung 3 vom 19. Juni
-2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19-Verordnung 3)3),
+Artikel 19a, Artikel 22, Artikel 23 und Artikel 24 Absatz 2 und 3 der eidgenössi schen Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen
+Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)2) sowie Artikel 25 Absatz 1 und 2 der eidgenössischen Verordnung 3
+vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19-Verordnung 3)3),
 auf Antrag der Staatskanzlei, *
 beschliesst:
 
@@ -39,7 +40,7 @@ Sie legt die Zuständigkeiten fest und regelt den Vollzug.
 Die Massnahmen in dieser Verordnung bezwecken, die Ausbreitung des Coronavirus (Sars-CoV-2) einzudämmen.
 
 2 Kantonale Massnahmen
-2.1 Restaurations-, Bar- und Clubbetriebe *
+2.1 Erhebung von Kontaktdaten *
 Art. 2–2a * …
 
 1)
@@ -59,8 +60,7 @@ SR 818.101.24
 Art. 3
 Kontaktdaten von Gästen *
 1
-Die Erhebung von Kontaktdaten in Restaurations-, Bar- und Clubbetrieben
-richtet sich grundsätzlich nach der Covid-19-Verordnung besondere Lage. *
+Die Erhebung von Kontaktdaten richtet sich grundsätzlich nach der Covid-19Verordnung besondere Lage. *
 2
 
 Es sind folgende Angaben zu erheben:
@@ -82,6 +82,10 @@ Artikel 3a zu übermitteln. *
 Die Übermittlung gemäss Absatz 3 hat automatisch oder mindestens einmal
 innert 24 Stunden zu erfolgen. Im Übrigen legt die Gesundheits-, Sozial- und
 Integrationsdirektion die Form der Übermittlung fest. *
+5
+
+Die Pflicht gemäss Absatz 3 gilt nicht für Kontaktdatenerhebungen gemäss
+Artikel 14a Absatz 2 Covid-19-Verordnung besondere Lage. *
 Art. 3a *
 Zentrale Datenbank
 1
@@ -91,7 +95,7 @@ Die Gesundheits-, Sozial- und Integrationsdirektion betreibt eine zentrale Daten
 Die Datenbank dient der Bearbeitung von Kontaktdaten zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33
 EpG (Contact Tracing).
 Art. 3b *
-Bearbeitung von Kontaktdaten
+Bearbeitung von Kontaktdaten *
 1
 Die erhobenen Kontaktdaten dürfen zu keinem anderen Zweck als dem Contact Tracing gemäss Artikel 3a Absatz 2 bearbeitet werden.
 2
@@ -143,8 +147,7 @@ gemäss Absatz 3.
 Art. 4
 Kontaktdaten von im Betrieb arbeitenden Personen *
 1
-Die Betreiberinnen und Betreiber von Restaurations-, Bar- und Clubbetrieben
-müssen eine Liste der im jeweiligen Betrieb arbeitenden Personen führen. *
+Die Betreiberinnen und Betreiber von Betrieben, die der Kontaktdatenerhebung unterliegen, müssen eine Liste der im jeweiligen Betrieb arbeitenden Personen führen. *
 2
 
 Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen geführten elektronischen Liste mit den jeweiligen Einsatzzeiten im Betrieb aufzubewahren.
@@ -153,7 +156,6 @@ Empfehlung der Verwendung der SwissCovid-App *
 1
 Die Betreiberinnen und Betreiber von Restaurations-, Bar- und Clubbetrieben
 müssen auf die Empfehlung zur Verwendung der SwissCovid-App mittels Aushang, Flyern oder anderen geeigneten Medien hinweisen. *
-
 1)
 
 BSG 152.04
@@ -163,13 +165,7 @@ BSG 152.04
 4
 
 2.2 Veranstaltungen
-Art. 6–6a * …
-Art. 6b *
-Kontaktdaten von Besucherinnen und Besuchern
-1
-Für die Erhebung der Kontaktdaten von Besucherinnen und Besuchern von
-Veranstaltungen gilt Artikel 3 sinngemäss, sofern ein mit einem Restaurationsbetrieb vergleichbares Konsumationsangebot besteht.
-Art. 7–8 *
+Art. 6–8 *
 
 …
 
@@ -180,6 +176,38 @@ Art. 8a–8d *
 
 2.3 Bildungseinrichtungen
 Art. 9–12 * …
+Art. 12a * Maskentragpflicht
+1
+In Ergänzung zu Artikel 6 der Covid-19-Verordnung besondere Lage muss
+jede Person in allen Innenräumen von Schulen eine Gesichtsmaske tragen.
+2
+
+Diese Pflicht gilt in Schulen gemäss der Mittelschulgesetzgebung und der Gesetzgebung über die Berufsbildung, die Weiterbildung und die Berufsberatung.
+3
+
+a
+
+b
+
+Diese Pflicht gilt nicht
+für Personen, die nachweisen können, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Gesichtsmasken tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
+für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den Unterricht wesentlich erschwert, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
+
+Art. 12b * Zertifikatspflicht
+1
+Die Hochschulen sind gemäss der Gesetzgebung über die Universität, der
+Gesetzgebung über die Berner Fachhochschule und der Gesetzgebung über
+die deutschsprachige Pädagogische Hochschule zuständig für die Beschränkung des Zugangs zu den Lehr- und Forschungsaktivitäten gemäss Artikel 19a
+Covid-19-Verordnung besondere Lage.
+2
+
+Die Universität Bern, die Berner Fachhochschule und die Pädagogische
+Hochschule Bern sind berechtigt, Name, Vorname, Geburtsdatum und Ablaufdatum des Zertifikats zu registrieren, um wiederholte Überprüfungen zu vermeiden. Nach Ablauf der Gültigkeitsdauer des Zertifikats sind die Daten unverzüglich zu löschen.
+
+5
+
+815.123
 
 2.4 … *
 Art. 13–15 *
@@ -209,14 +237,6 @@ Verordnung vom 22. August 2018 über den Justizvollzug (Justizvollzugsverordnung
 
 …*
 
-1)
-
-BSG 341.11
-
-5
-
-815.123
-
 1b
 
 Bei Besucherinnen und Besuchern, die über ein Covid-Zertifikat gemäss der
@@ -238,6 +258,16 @@ Gewährung von Ausgang und Urlaub *
 
 Die Gewährung von Ausgängen und Urlauben kann aus organisatorischen
 Gründen eingeschränkt werden. *
+1)
+2)
+
+BSG 341.11
+SR 818.102.2
+
+815.123
+
+6
+
 2
 
 Ausgenommen sind Ausgänge und Urlaube aus unaufschiebbaren Gründen
@@ -263,23 +293,14 @@ Eingewiesene Personen, die infolge der Massnahmen zur Bekämpfung der
 Covid-19-Epidemie nicht oder nur reduziert arbeiten können, haben Anspruch
 auf ihr bisheriges Arbeitsentgelt. *
 Art. 16g *
-2)
 
 …
-
-SR 818.102.2
-
-815.123
-
-6
 
 Art. 16h * Weitere organisatorische Massnahmen
 1
 Das Amt für Justizvollzug ergreift weitere notwendige organisatorische Massnahmen, um
-a*
+a* …
 b
-
-…
 zu verhindern, dass das Coronavirus von aussen eindringt.
 
 3 Zuständigkeiten und Vollzug
@@ -294,6 +315,11 @@ Unter Vorbehalt von Artikel 26 Absatz 1 der Covid-19-Verordnung besondere
 Lage ist der Fachbereich Sicherheit und Gesundheit am Arbeitsplatz der
 Wirtschafts-, Energie- und Umweltdirektion verantwortlich für die Kontrollen in
 nichtöffentlichen Betrieben. *
+
+7
+
+815.123
+
 3
 
 Vorbehalten bleiben die Zuständigkeiten der Gesundheits-, Sozial- und Integrationsdirektion im Gesundheitswesen sowie weiterer kantonaler Stellen.
@@ -318,11 +344,6 @@ die Anordnung von Massnahmen nach Artikel 24 Absatz 3 der Covid-19-Verordnung be
 
 Die Kantonspolizei ordnet die Massnahmen nach Artikel 24 Absatz 3 der Covid-19-Verordnung besondere Lage anstelle der Regierungsstatthalterinnen
 oder des Regierungsstatthalters an, wenn die Anordnung keinen Aufschub duldet. *
-
-7
-
-815.123
-
 3
 
 Ordnet die Kantonspolizei eine Massnahme an, erstattet sie der Regierungsstatthalterinnen oder dem Regierungsstatthalter umgehend Meldung.
@@ -341,6 +362,11 @@ Art. 17c * Kontaktquarantäne und Absonderung
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion ist die zuständige Behörde für Massnahmen betreffend die Kontaktquarantäne und die Absonderung
 gemäss Abschnitt 3 der Covid-19-Verordnung besondere Lage. *
+
+815.123
+
+8
+
 Art. 18
 Erleichterungen
 1
@@ -354,18 +380,11 @@ Anordnung zusätzlicher Massnahmen
 1
 Für die Vorbereitung und Anordnung zusätzlicher Massnahmen gestützt auf
 Artikel 23 der Covid-19-Verordnung besondere Lage gelten die folgenden Zuständigkeiten: *
-a*
-b
-
-das Gesundheitsamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
+a * das Gesundheitsamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
 sowie zeitlich befristet sind,
+b
 der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
 Sozial- und Integrationsdirektion.
-
-815.123
-
-8
-
 Art. 20
 
 Sicherstellung ausreichender Kapazitäten in Spitälern und Kliniken
@@ -373,22 +392,22 @@ Sicherstellung ausreichender Kapazitäten in Spitälern und Kliniken
 Für Anordnungen zur Sicherstellung ausreichender Kapazitäten in Spitälern
 und Kliniken für Covid-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und Behandlungen nach Artikel 25
 Absatz 1 und 2 der Covid-19-Verordnung 3 gelten die folgenden Zuständigkeiten:
-a*
-
-b
-
-Das Gesundheitsamt ist zuständig, einzelne Spitäler und Kliniken zu verpflichten,
+a * Das Gesundheitsamt ist zuständig, einzelne Spitäler und Kliniken zu verpflichten,
 1. ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen
 oder auf Abruf bereitzuhalten, und
 2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
+b
 Der Regierungsrat ist zuständig, alle Spitäler und Kliniken zu verpflichten,
 1. ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen
 oder auf Abruf bereitzuhalten, und
 2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
-
 Art. 20a–20c *
 
 …
+
+9
+
+815.123
 
 Art. 20c1 * Bewilligung für Grossveranstaltungen sowie Fach- und Publikumsmessen
 1
@@ -400,11 +419,6 @@ Widerruf einer erteilten Bewilligung oder den Erlass zusätzlicher Einschränkun
 
 Sie oder er ist dabei an die Beurteilung der epidemiologischen Lage, der notwendigen Kapazitäten für die erforderliche Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen sowie der notwendigen Kapazitäten
 in der Gesundheitsversorgung durch die Gesundheits-, Sozial- und Integrationsdirektion gebunden (Art. 16 Abs. 2 Bst. a und b Covid-19-Verordnung besondere Lage). *
-
-9
-
-815.123
-
 3
 
 Bei Gesuchen um Erteilung einer Bewilligung zur Durchführung einer Grossveranstaltung mit internationalem Charakter sowie für deren Widerruf ist vor
@@ -423,6 +437,15 @@ Personen ab 16 Jahren Covid-19-Impfungen in der Apotheke vorzunehmen.
 
 Sie können die Durchführung der Covid-19-Impfungen unter ihrer fachlichen
 Aufsicht und Verantwortung an Pharma-Assistentinnen und Pharma-Assistenten übertragen, sofern diese über eine entsprechende Weiterbildung verfügen. *
+
+1)
+
+BSG 811.111
+
+815.123
+
+10
+
 Art. 20d1 * Covid-19-Zertifikate
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion ist die zuständige kantonale Behörde für den Vollzug der Covid-19-Verordnung Zertifikate.
@@ -438,17 +461,10 @@ b
 c
 d
 
-1)
-
 den Erlass der Schutzkonzepte,
 die Umsetzung und Einhaltung der Schutzkonzepte,
 die Einhaltung der Maskentragpflicht,
 die Einhaltung weiterer rechtlicher Vorgaben zur Bekämpfung der Covid19-Epidemie.
-BSG 811.111
-
-815.123
-
-10
 
 Art. 22
 Umfang
@@ -462,8 +478,9 @@ weiteren Kontrollbehörden ab.
 Art. 23
 Kontrolltätigkeit
 1
-Die Gemeinden sind berechtigt, gemäss Artikel 26 Absatz 2 der Covid-19 Verordnung besondere Lage jederzeit unangemeldet zwecks Kontrollen der Massnahmen alle öffentlich zugänglichen Betriebsräume zu betreten, die Umsetzung der rechtlichen Vorgaben zu überprüfen und die relevanten Kontaktdaten
-einzusehen. *
+Die Gemeinden sind berechtigt, gemäss Artikel 26 Absatz 2 der Covid-19
+Verordnung besondere Lage jederzeit unangemeldet zwecks Kontrollen der
+Massnahmen alle öffentlich zugänglichen Betriebsräume zu betreten, die Umsetzung der rechtlichen Vorgaben zu überprüfen und die relevanten Kontaktdaten einzusehen. *
 2
 
 Stellen die Gemeinden fest, dass Massnahmen zur Bekämpfung der Covid19-Epidemie nicht umgesetzt oder eingehalten werden, weisen sie die betroffenen oder verantwortlichen Personen auf die geltenden Vorschriften hin und fordern diese auf, die Massnahmen korrekt umzusetzen. Hierzu setzen sie eine
@@ -477,6 +494,11 @@ Meldung
 1
 Die Gemeinden melden der Kantonspolizei wöchentlich die durchgeführten
 Kontrollen und allfällige Beanstandungen.
+
+11
+
+815.123
+
 2
 
 Die Kantonspolizei leitet der Geschäftsstelle der Regierungsstatthalterämter
@@ -493,10 +515,6 @@ Art. 25
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
 Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich geahndet werden.
-
-11
-
-815.123
 
 5 Schlussbestimmungen
 Art. 26
@@ -532,7 +550,17 @@ Artikel 6a gilt bis zum 31. Mai 2021. *
 
 2c
 
-Die Artikel 3 bis 5, 6b, 16d bis 16h gelten bis zum 31. August 2021. *
+Die Artikel 3 bis 5, 12a und 12b sowie 16d bis 16h gelten bis zum 24. Januar
+2022. *
+1)
+2)
+
+BSG 815.123
+BSG 815.124
+
+815.123
+
+12
 
 2d
 
@@ -549,26 +577,25 @@ Artikel 20c2 gilt bis zum 30. Juni 2021. *
 Art. 29
 Ausserordentliche Veröffentlichung
 1
-Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 3) amtlich zu veröffentlichen (ausserordentliche
-Veröffentlichung).
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG)3) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 T1 Übergangsbestimmung der Änderung vom 28.04.2021 *
 Art. T1-1 * Zentrale Datenbank
 1
 Die Änderung von Artikel 3 sowie die Artikel 3a bis 3d sind ab 10. Mai 2021
 anwendbar.
-1)
-2)
-3)
 
-BSG 815.123
-BSG 815.124
-BSG 103.1
+T2 Übergangsbestimmung der Änderung vom 15.09.2021 *
+Art. T2-1 * Maskentragpflicht
+1
+Die Änderung von Artikel 12a ist ab 20. September 2021 anwendbar.
 
-815.123
 Bern, 4. November 2020
 
-12
+3)
+
+BSG 103.1
+
 Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
@@ -1306,6 +1333,19 @@ Beschluss
 24.06.2021
 30.06.2021
 30.06.2021
+25.08.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
+15.09.2021
 
 16
 Inkrafttreten
@@ -1341,6 +1381,19 @@ Inkrafttreten
 26.06.2021
 01.08.2021
 01.08.2021
+26.08.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
+13.09.2021
 
 Element
 Art. 16a
@@ -1375,6 +1428,19 @@ Art. 28 Abs. 2d
 Art. 28 Abs. 2e
 Art. 19 Abs. 1, a
 Art. 20 Abs. 1, a
+Art. 28 Abs. 2c
+Ingress
+Titel 2.1
+Art. 3 Abs. 1
+Art. 3 Abs. 5
+Art. 3b
+Art. 4 Abs. 1
+Art. 6b
+Art. 12a
+Art. 12b
+Art. 28 Abs. 2c
+Titel T2
+Art. T2-1
 
 Änderung
 aufgehoben
@@ -1409,6 +1475,19 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-054
@@ -1443,6 +1522,19 @@ BAG-Fundstelle
 21-054
 21-057
 21-057
+21-064
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
+21-071
 
 17
 
@@ -1453,6 +1545,8 @@ Element
 Erlass
 Ingress
 Ingress
+Ingress
+Titel 2.1
 Titel 2.1
 Art. 2
 Art. 2 Abs. 1
@@ -1462,15 +1556,19 @@ Art. 2a Abs. 2
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 3 Abs. 2, d
 Art. 3 Abs. 3
 Art. 3 Abs. 3
 Art. 3 Abs. 4
+Art. 3 Abs. 5
 Art. 3a
+Art. 3b
 Art. 3b
 Art. 3c
 Art. 3d
 Art. 4
+Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 5
 Art. 5 Abs. 1
@@ -1482,22 +1580,18 @@ Art. 6a Abs. 1
 Art. 6a Abs. 1
 Art. 6a Abs. 1
 Art. 6b
+Art. 6b
 Art. 7
 Art. 8
 Titel 2.2a
-Art. 8a
-Art. 8b
-Art. 8c
-Art. 8d
-Art. 9
-Art. 10
-Art. 10 Abs. 2, a
 
 Beschluss
 04.11.2020
 28.04.2021
 24.06.2021
+15.09.2021
 24.06.2021
+15.09.2021
 16.04.2021
 27.11.2020
 27.11.2020
@@ -1506,16 +1600,20 @@ Beschluss
 16.04.2021
 28.04.2021
 24.06.2021
+15.09.2021
 16.04.2021
 28.04.2021
 24.06.2021
 28.04.2021
+15.09.2021
 28.04.2021
 28.04.2021
+15.09.2021
 28.04.2021
 28.04.2021
 16.04.2021
 24.06.2021
+15.09.2021
 16.04.2021
 24.06.2021
 11.12.2020
@@ -1526,22 +1624,18 @@ Beschluss
 25.02.2021
 16.04.2021
 24.06.2021
+15.09.2021
 11.12.2020
 16.04.2021
 18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-24.06.2021
-24.06.2021
-03.02.2021
 
 Inkrafttreten
 05.11.2020
 01.05.2021
 26.06.2021
+13.09.2021
 26.06.2021
+13.09.2021
 19.04.2021
 30.11.2020
 30.11.2020
@@ -1550,16 +1644,20 @@ Inkrafttreten
 19.04.2021
 01.05.2021
 26.06.2021
+13.09.2021
 19.04.2021
 01.05.2021
 26.06.2021
 01.05.2021
+13.09.2021
 01.05.2021
 01.05.2021
+13.09.2021
 01.05.2021
 01.05.2021
 19.04.2021
 26.06.2021
+13.09.2021
 19.04.2021
 26.06.2021
 12.12.2020
@@ -1570,22 +1668,18 @@ Inkrafttreten
 01.03.2021
 19.04.2021
 26.06.2021
+13.09.2021
 12.12.2020
 19.04.2021
 19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-26.06.2021
-26.06.2021
-10.02.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1594,15 +1688,19 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -1616,20 +1714,16 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
-aufgehoben
-geändert
+eingefügt
 
 BAG-Fundstelle
 20-113
 21-035
 21-054
+21-071
 21-054
+21-071
 21-034
 20-128
 20-128
@@ -1638,16 +1732,20 @@ BAG-Fundstelle
 21-034
 21-035
 21-054
+21-071
 21-034
 21-035
 21-054
 21-035
+21-071
 21-035
 21-035
+21-071
 21-035
 21-035
 21-034
 21-054
+21-071
 21-034
 21-054
 20-136
@@ -1658,23 +1756,26 @@ BAG-Fundstelle
 21-015
 21-034
 21-054
+21-071
 20-136
 21-034
 20-138
-20-138
-20-138
-20-138
-20-138
-21-054
-21-054
-21-010
 
 815.123
 Element
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 8d
+Art. 9
+Art. 10
+Art. 10 Abs. 2, a
 Art. 11
 Art. 11 Abs. 1
 Art. 12
 Art. 12 Abs. 1
+Art. 12a
+Art. 12b
 Titel 2.4
 Art. 13
 Art. 14
@@ -1707,6 +1808,198 @@ Art. 16c Abs. 2a
 Art. 16c Abs. 3
 Art. 16d
 Art. 16d Abs. 1
+
+18
+Beschluss
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+24.06.2021
+24.06.2021
+03.02.2021
+16.04.2021
+03.02.2021
+16.04.2021
+03.02.2021
+15.09.2021
+15.09.2021
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+20.01.2021
+20.01.2021
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+25.11.2020
+25.11.2020
+24.06.2021
+20.01.2021
+20.01.2021
+24.06.2021
+20.01.2021
+24.06.2021
+28.04.2021
+28.04.2021
+03.03.2021
+20.01.2021
+03.03.2021
+
+Inkrafttreten
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+26.06.2021
+26.06.2021
+10.02.2021
+19.04.2021
+10.02.2021
+19.04.2021
+10.02.2021
+13.09.2021
+13.09.2021
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+21.01.2021
+21.01.2021
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+25.11.2020
+25.11.2020
+26.06.2021
+21.01.2021
+21.01.2021
+26.06.2021
+21.01.2021
+26.06.2021
+01.05.2021
+01.05.2021
+11.03.2021
+21.01.2021
+11.03.2021
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+20-138
+20-138
+20-138
+20-138
+21-054
+21-054
+21-010
+21-034
+21-010
+21-034
+21-010
+21-071
+21-071
+20-136
+20-136
+20-136
+20-136
+21-004
+21-004
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-123
+20-123
+21-054
+21-004
+21-004
+21-054
+21-004
+21-054
+21-035
+21-035
+21-022
+21-004
+21-022
+
+19
+Element
 Art. 16d Abs. 1
 Art. 16d Abs. 1
 Art. 16d Abs. 1a
@@ -1716,198 +2009,6 @@ Art. 16d Abs. 2
 Art. 16d Abs. 3
 Art. 16e
 Art. 16e
-
-18
-Beschluss
-16.04.2021
-03.02.2021
-16.04.2021
-03.02.2021
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-20.01.2021
-20.01.2021
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-25.11.2020
-25.11.2020
-24.06.2021
-20.01.2021
-20.01.2021
-24.06.2021
-20.01.2021
-24.06.2021
-28.04.2021
-28.04.2021
-03.03.2021
-20.01.2021
-03.03.2021
-28.04.2021
-24.06.2021
-28.04.2021
-24.06.2021
-24.06.2021
-03.03.2021
-03.03.2021
-20.01.2021
-28.04.2021
-
-Inkrafttreten
-19.04.2021
-10.02.2021
-19.04.2021
-10.02.2021
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-21.01.2021
-21.01.2021
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-25.11.2020
-25.11.2020
-26.06.2021
-21.01.2021
-21.01.2021
-26.06.2021
-21.01.2021
-26.06.2021
-01.05.2021
-01.05.2021
-11.03.2021
-21.01.2021
-11.03.2021
-01.05.2021
-26.06.2021
-01.05.2021
-26.06.2021
-26.06.2021
-11.03.2021
-11.03.2021
-21.01.2021
-01.05.2021
-
-Änderung
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-
-BAG-Fundstelle
-21-034
-21-010
-21-034
-21-010
-20-136
-20-136
-20-136
-20-136
-21-004
-21-004
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-136
-20-123
-20-123
-21-054
-21-004
-21-004
-21-054
-21-004
-21-054
-21-035
-21-035
-21-022
-21-004
-21-022
-21-035
-21-054
-21-035
-21-054
-21-054
-21-022
-21-022
-21-004
-21-035
-
-19
-Element
 Art. 16e Abs. 1
 Art. 16e Abs. 1a
 Art. 16e1
@@ -1944,19 +2045,19 @@ Art. 20a
 Art. 20a
 Art. 20b
 Art. 20b
-Art. 20c
-Art. 20c
-Art. 20c1
-Art. 20c1 Abs. 1
-Art. 20c1 Abs. 2
-Art. 20c2
-Art. 20d
-Art. 20d
-Art. 20d Abs. 2
 
 815.123
 Beschluss
 28.04.2021
+24.06.2021
+28.04.2021
+24.06.2021
+24.06.2021
+03.03.2021
+03.03.2021
+20.01.2021
+28.04.2021
+28.04.2021
 28.04.2021
 28.04.2021
 24.06.2021
@@ -1992,18 +2093,18 @@ Beschluss
 24.06.2021
 10.12.2020
 24.06.2021
-10.12.2020
-24.06.2021
-27.05.2021
-24.06.2021
-24.06.2021
-27.05.2021
-03.02.2021
-16.04.2021
-16.04.2021
 
 Inkrafttreten
 01.05.2021
+26.06.2021
+01.05.2021
+26.06.2021
+26.06.2021
+11.03.2021
+11.03.2021
+21.01.2021
+01.05.2021
+01.05.2021
 01.05.2021
 01.05.2021
 26.06.2021
@@ -2039,36 +2140,8 @@ Inkrafttreten
 26.06.2021
 11.12.2020
 26.06.2021
-11.12.2020
-26.06.2021
-28.05.2021
-26.06.2021
-26.06.2021
-28.05.2021
-10.02.2021
-19.04.2021
-19.04.2021
 
 Änderung
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
 geändert
 geändert
 eingefügt
@@ -2076,27 +2149,55 @@ aufgehoben
 eingefügt
 geändert
 geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
 eingefügt
 Titel geändert
+aufgehoben
 eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
+21-035
+21-054
+21-035
+21-054
+21-054
+21-022
+21-022
+21-004
+21-035
 21-035
 21-035
 21-035
@@ -2133,18 +2234,18 @@ BAG-Fundstelle
 21-054
 20-134
 21-054
-20-134
-21-054
-21-047
-21-054
-21-054
-21-047
-21-010
-21-034
-21-034
 
 815.123
 Element
+Art. 20c
+Art. 20c
+Art. 20c1
+Art. 20c1 Abs. 1
+Art. 20c1 Abs. 2
+Art. 20c2
+Art. 20d
+Art. 20d
+Art. 20d Abs. 2
 Art. 20d1
 Art. 22 Abs. 1
 Art. 23 Abs. 1
@@ -2163,6 +2264,8 @@ Art. 28 Abs. 2b
 Art. 28 Abs. 2b
 Art. 28 Abs. 2c
 Art. 28 Abs. 2c
+Art. 28 Abs. 2c
+Art. 28 Abs. 2c
 Art. 28 Abs. 2d
 Art. 28 Abs. 2d
 Art. 28 Abs. 2e
@@ -2177,9 +2280,20 @@ Art. 28 Abs. 3a
 Art. 28 Abs. 3a
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 
 20
 Beschluss
+10.12.2020
+24.06.2021
+27.05.2021
+24.06.2021
+24.06.2021
+27.05.2021
+03.02.2021
+16.04.2021
+16.04.2021
 24.06.2021
 10.12.2020
 24.06.2021
@@ -2198,6 +2312,8 @@ Beschluss
 27.05.2021
 27.05.2021
 24.06.2021
+25.08.2021
+15.09.2021
 27.05.2021
 24.06.2021
 24.06.2021
@@ -2212,8 +2328,19 @@ Beschluss
 16.04.2021
 28.04.2021
 28.04.2021
+15.09.2021
+15.09.2021
 
 Inkrafttreten
+11.12.2020
+26.06.2021
+28.05.2021
+26.06.2021
+26.06.2021
+28.05.2021
+10.02.2021
+19.04.2021
+19.04.2021
 26.06.2021
 11.12.2020
 26.06.2021
@@ -2232,6 +2359,8 @@ Inkrafttreten
 28.05.2021
 28.05.2021
 26.06.2021
+26.08.2021
+13.09.2021
 28.05.2021
 26.06.2021
 26.06.2021
@@ -2246,9 +2375,20 @@ Inkrafttreten
 19.04.2021
 01.05.2021
 01.05.2021
+13.09.2021
+13.09.2021
 
 Änderung
 eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2266,6 +2406,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -2278,10 +2420,21 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+20-134
+21-054
+21-047
+21-054
+21-054
+21-047
+21-010
+21-034
+21-034
 21-054
 20-134
 21-054
@@ -2300,6 +2453,8 @@ BAG-Fundstelle
 21-047
 21-047
 21-054
+21-064
+21-071
 21-047
 21-054
 21-054
@@ -2314,3 +2469,9 @@ BAG-Fundstelle
 21-034
 21-035
 21-035
+21-071
+21-071
+
+21
+
+815.123
