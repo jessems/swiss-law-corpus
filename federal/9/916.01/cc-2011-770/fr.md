@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210901-fr-xml-1.xml"
+version: "2021-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210915/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210915-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (Etat le 1<sup>er</sup> septembre 2021)
+du 26 octobre 2011 (Etat le 15 septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -2727,6 +2727,7 @@ Annexe 3
 | 14 | Pommes de terre et produits à base de pommes de terre, dont: | <br>23 750 |
 | 14.1 | Pommes de terre de semence | **4 000** |
 | 14.2 | Pommes de terre destinées à la transformation | **9 250** |
+| 14.2.1 | Augmentation temporaire du contingent tarifaire partiel pour 2021: du 15 septembre au 31 décembre 2021 | **20 000** |
 | 14.3 | Pommes de terre de table | **6 500** |
 | 14.3.1 | Augmentation temporaire du contingent tarifaire <br>partiel pour 2021: dès le 15 mai jusqu’au 30 juin | 5 000 |
 | 14.3.2 | Augmentation temporaire du contingent tarifaire partiel pour 2021: du 1<sup>er</sup> au 31 juillet 2021 | 5 000 |
