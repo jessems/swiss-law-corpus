@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210901-it-xml-1.xml"
+version: "2021-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210915/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210915-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° settembre 2021)
+del 26 ottobre 2011 (Stato 15 settembre 2021) (Stato 15 settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -2741,6 +2741,7 @@ Allegato 3
 | 14 | Patate e prodotti a base di patate, di cui: | **23 750** |
 | 14.1 | Patate da semina | 4 000 |
 | 14.2 | Patate destinate alla valorizzazione | 9 250 |
+| 14.2.1 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 15 settembre al 31 dicembre 2021 | **20 000** |
 | 14.3 | Patate da tavola | 6 500 |
 | 14.3.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2021: dal 15 maggio al 30 giugno 2021 | 5 000 |
 | 14.3.2 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 1° al 31 luglio 2021 | 5 000 |
