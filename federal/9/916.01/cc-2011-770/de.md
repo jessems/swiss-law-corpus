@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210901-de-xml-1.xml"
+version: "2021-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210915/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210915-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. September 2021)
+vom 26. Oktober 2011 (Stand am 15. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -2756,6 +2756,7 @@ Anhang 3
 | 14 | Kartoffeln und Kartoffelprodukte, davon: | **23 750** |
 | 14.1 | Saatkartoffeln | **4 000** |
 | 14.2 | Veredelungskartoffeln | **9 250** |
+| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: 15. September bis 31. Dezember 2021 | **20 000** |
 | 14.3 | Speisekartoffeln | **6 500** |
 | 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: 15. Mai bis 30. Juni 2021 | 5 000 |
 | 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2021: 1. bis 31. Juli 2021 | 5 000 |
