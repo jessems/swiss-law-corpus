@@ -4,24 +4,24 @@ sr: "0.672.924.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/623"
 title: "Convenzione del 25 settembre 2013 tra il Consiglio federale svizzero e il Governo della Repubblica popolare Cinese per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo)"
 lang: "it"
-version: "2014-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20141115/it/xml/fedlex-data-admin-ch-eli-cc-2014-623-20141115-it-xml-1.xml"
+version: "2021-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20210917/it/xml/fedlex-data-admin-ch-eli-cc-2014-623-20210917-it-xml-1.xml"
 format: "akn"
 ---
 
 0.672.924.91
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>tra il Consiglio federale svizzero <br>e il Governo della Repubblica popolare Cinese per evitare le doppie<br>imposizioni in materia di imposte sul reddito e sul patrimonio
 
 Conclusa il 25 settembre 2013
 
-Approvata dall’Assemblea federale il 20 giugno 2014[^2]
+Approvata dall’Assemblea federale il 20 giugno 2014[^1]
 
 Entrata in vigore attraverso uno scambio di note il 15 novembre 2014
 
-(Stato 15 novembre 2014)
+(Stato 17 settembre 2021)
 
 Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica popolare Cinese,
 
@@ -48,6 +48,8 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
   - (i) l’imposta sul reddito delle persone fisiche («individual income tax»), e
   - (ii) le imposte sugli utili delle imprese («enterprise income tax»)
   - [tab] (qui di seguito indicate quali «imposta cinese»);
+- [tab]
+- [tab]
 - b) per quanto concerne la Svizzera:
 - le imposte federali, cantonali e comunali
   - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi), e
@@ -185,7 +187,7 @@ e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerci
 
 Tuttavia, tali dividendi sono imponibili anche nello Stato contraente di cui la società che paga i dividendi è residente e in conformità alla legislazione di detto Stato contraente, ma, se la persona che riceve i dividendi ne è il beneficiario effettivo, l’imposta così applicata non può eccedere:
 
-- a) il 5 per cento dell’importo lordo dei dividendi, se il beneficiario effettivo è una società (diversa da una società di persone) che detiene direttamente almeno il 10 per cento del capitale della società che paga i dividendi;
+- a)[^2] il 5 per cento dell’importo lordo dei dividendi, se il beneficiario effettivo è una società (diversa da una società di persone) che detiene direttamente almeno il 25 per cento del capitale della società che paga i dividendi;
 - b) 10 per cento dell’importo lordo dei dividendi, in tutti gli altri casi.
 
 Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità di applicazione di dette limitazioni.
@@ -464,6 +466,6 @@ Fatto a Pechino, il 25 settembre 2013, in due esemplari in lingua tedesca, cines
 | Per il<br>Consiglio federale Svizzero: Jacques de Watteville | Per il<br>Governo della Repubblica popolare di Cina: Zhang Zhiyong |
 |---|---|
 
-[^1]: RU 2014 3583; FF 2014 45 Dal testo originale tedesco.
-[^2]: RU 2014 3581
+[^1]: RU 2014 3581
+[^2]: Correzione della Segreteria di Stato per le questioni finanziarie internazionali del 17 set. 2021, pubblicata il 23 set. 2021 (RU 2021 575).
 [^3]: [RU 1991 2175]

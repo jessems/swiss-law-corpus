@@ -4,8 +4,8 @@ sr: "0.672.924.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/623"
 title: "Abkommen vom 25. September 2013 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2014-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20141115/de/xml/fedlex-data-admin-ch-eli-cc-2014-623-20141115-de-xml-1.xml"
+version: "2021-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/623/20210917/de/xml/fedlex-data-admin-ch-eli-cc-2014-623-20210917-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2014** 3583; BBl **2014** 47
 
 Originaltext
 
-Abkommen<br>zwischen dem Schweizerischen Bundesrat und der <br>Regierung der Volksrepublik China zur Vermeidung der <br>Doppelbesteuerung auf dem Gebiet der Steuern vom<br>Einkommen und vom Vermögen
+Abkommen<br>zwischen dem Schweizerischen Bundesrat und der <br>Regierung der Volksrepublik China zur Vermeidung der <br>Doppelbesteuerung auf dem Gebiet der Steuern vom <br>Einkommen und vom Vermögen
 
 Abgeschlossen am 25. September 2013
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 2014[^1]
 
 In Kraft getreten durch Notenaustausch am 15. November 2014
 
-(Stand am 15. November 2014)
+(Stand am 17. September 2021)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Volksrepublik China,
 
@@ -188,7 +188,7 @@ und in diesen Fällen beide Unternehmen in ihren kaufmännischen oder finanziell
 
 Diese Dividenden können jedoch auch in dem Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn die zur Nutzung der Dividenden berechtigte Person im anderen Vertragsstaat ansässig ist, nicht übersteigen:
 
-- a) 5 Prozent des Bruttobetrags der Dividenden, wenn die zur Nutzung berechtigte Person eine Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar über mindestens 25 Prozent des Kapitals der die Dividenden zahlenden Gesellschaft verfügt;
+- a)[^2] 5 Prozent des Bruttobetrags der Dividenden, wenn die zur Nutzung berechtigte Person eine Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar über mindestens 25 Prozent des Kapitals der die Dividenden zahlenden Gesellschaft verfügt;
 - b) 10 Prozent des Bruttobetrags der Dividenden in allen anderen Fällen.
 
 Die zuständigen Behörden der Vertragsstaaten regeln die Durchführung dieser Begrenzungen in gegenseitigem Einvernehmen.
@@ -406,7 +406,7 @@ Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vert
 
 <sup>1.</sup> Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses Abkommens erfüllt sind. Das Abkommen tritt am 30. Tag nach Eingang der späteren dieser beiden Notifikationen in Kraft. Das Abkommen findet Anwendung hinsichtlich aller Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Kalenderjahres beginnen.
 
-<sup>2.</sup> Das am 6. Juli 1990[^2] in Peking unterzeichnete Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen mit dem dazugehörigen Protokoll ist nicht mehr anwendbar auf Steuern ab dem Tag, an dem dieses Abkommen Anwendung auf diese Steuern in Übereinstimmung mit Absatz 1 findet.
+<sup>2.</sup> Das am 6. Juli 1990[^3] in Peking unterzeichnete Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen mit dem dazugehörigen Protokoll ist nicht mehr anwendbar auf Steuern ab dem Tag, an dem dieses Abkommen Anwendung auf diese Steuern in Übereinstimmung mit Absatz 1 findet.
 
 ###### Art. 30 Kündigung
 
@@ -416,9 +416,8 @@ Dieses Abkommen bleibt in Kraft, solange es nicht von einem Vertragsstaat gekün
 
 Geschehen zu Peking, am 25. September 2013, im Doppel in deutscher, chinesischer und englischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich ist. Bei unterschiedlicher Auslegung ist der englische Wortlaut massgebend.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die <br>Regierung der Volksrepublik China: |
+| Für den <br>Schweizerischen Bundesrat: Jacques de Watteville | Für die <br>Regierung der Volksrepublik China: Zhang Zhiyong |
 |---|---|
-| Jacques de Watteville | Zhang Zhiyong |
 
 Protokoll
 
@@ -465,9 +464,9 @@ haben anlässlich der Unterzeichnung dieses Abkommens zwischen den beiden Staate
 
 Geschehen zu Peking, am 25. September 2013, im Doppel in deutscher, chinesischer und englischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich ist. Bei unterschiedlicher Auslegung ist der englische Wortlaut massgebend.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die <br>Regierung der Volksrepublik China: |
+| Für den <br>Schweizerischen Bundesrat: Jacques de Watteville | Für die <br>Regierung der Volksrepublik China: Zhang Zhiyong |
 |---|---|
-| Jacques de Watteville | Zhang Zhiyong |
 
 [^1]: AS 2014 3581
-[^2]: [AS 1991 2175]
+[^2]: Die Berichtigung des Staatssekretariats für internationale Finanzfragen vom 17. Sept. 2021, publiziert am 23. Sept. 2021, betrifft nur den italienischen Text (AS 2021 575).
+[^3]: [AS 1991 2175]
