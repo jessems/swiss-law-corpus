@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2021-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/3011/show_as_json"
+version: "2021-09-20"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/3024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Si
 
 (SonderV 20-1)
 
-Vom 01.04.2020 (Stand 01.08.2021)
+Vom 01.04.2020 (Stand 20.09.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -107,6 +107,14 @@ beschliesst:
 
 <sup>4</sup> Steuerpflichtige, die mit dem Auto anstatt mit öffentlichen Verkehrsmitteln an den Arbeitsplatz gefahren sind, können hierfür die Autokosten zum Abzug bringen (Maximalbetrag Fr. 7'000.–), wenn bei ihnen aufgrund der behördlichen Massnahmen eine Nutzung des öffentlichen Verkehrs nicht als zumutbar erachtet werden kann. Das Steueramt kann eine Arbeitgeberbestätigung verlangen, um zu prüfen, ob die Arbeitnehmerin oder der Arbeitnehmer während dieser Zeit am bisherigen Arbeitsort tätig war.
 
+# 6<sup>bis</sup> Massnahmen im Bereich des öffentlich-rechtlichen Personalrechts \*
+
+###### § 9b \* Überprüfung des Covid-Zertifikats durch den Arbeitgeber
+
+<sup>1</sup> Die Arbeitgeber sind berechtigt, das Vorliegen eines Covid-Zertifikats gemäss Art. 3 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 23. Juni 2021[^7] bei ihren Mitarbeitenden zu überprüfen, wenn dies der Festlegung angemessener Schutzmassnahmen oder der Umsetzung eines Testkonzepts dient. Das Ergebnis der Überprüfung darf nicht für andere Zwecke verwendet werden.
+
+<sup>2</sup> Sieht der Arbeitgeber die Überprüfung des Vorliegens eines Zertifikats gemäss Absatz 1 vor, hat er dies und die daraus abgeleiteten Massnahmen schriftlich festzuhalten. Die Mitarbeitenden oder deren Vertretung sind vorgängig anzuhören.
+
 # 7. Massnahmen im Bereich des Bau-, Planungs- und Umweltrechts
 
 ###### § 10 Öffentliche Auflage von Akten und Akteneinsicht
@@ -127,7 +135,7 @@ beschliesst:
 
 ###### § 11a \* Einsatz von mobilen Heizungen im Freien
 
-<sup>1</sup> In Abänderung von § 25 Abs. 1 lit. c der Energieverordnung (EnergieV) vom 4. Juli 2012[^7] ist es den Restaurant- und Barbetrieben gestattet, mobile Heizungen im Freien einzusetzen.
+<sup>1</sup> In Abänderung von § 25 Abs. 1 lit. c der Energieverordnung (EnergieV) vom 4. Juli 2012[^8] ist es den Restaurant- und Barbetrieben gestattet, mobile Heizungen im Freien einzusetzen.
 
 # 8. Massnahmen auf kommunaler Ebene
 
@@ -168,7 +176,7 @@ beschliesst:
 
 ###### § 17 Dringliche Verpflichtungskredite
 
-<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^8] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
+<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^9] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
 
 ###### § 18 \* …
 
@@ -191,6 +199,8 @@ beschliesst:
 <sup>7</sup> Die Massnahmen gemäss den §§ 4a, 6a, 10–12b und 17 gelten bis zum 30. Juni 2021. \*
 
 <sup>8</sup> Die Massnahmen gemäss den §§ 8a und 9a gelten bis 31. Dezember 2021. \*
+
+<sup>9</sup> Die Massnahmen gemäss § 9b gelten bis 24. Januar 2022. Der Regierungsrat hebt sie ganz oder teilweise auf, sobald sie nicht mehr nötig sind. \*
 
 Aarau, 1. April 2020
 
@@ -260,6 +270,9 @@ Trivigno
 | 30.06.2021 | 01.08.2021 | Titel 5<sup>bis</sup> | eingefügt | 2021/08-01 |
 | 30.06.2021 | 01.08.2021 | § 8a | eingefügt | 2021/08-01 |
 | 30.06.2021 | 01.08.2021 | § 19 Abs. 8 | geändert | 2021/08-01 |
+| 15.09.2021 | 20.09.2021 | Titel 6<sup>bis</sup> | eingefügt | 2021/10-01 |
+| 15.09.2021 | 20.09.2021 | § 9b | eingefügt | 2021/10-01 |
+| 15.09.2021 | 20.09.2021 | § 19 Abs. 9 | eingefügt | 2021/10-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -293,6 +306,8 @@ Trivigno
 | § 8a | 30.06.2021 | 01.08.2021 | eingefügt | 2021/08-01 |
 | § 9 | 09.12.2020 | 01.01.2021 | aufgehoben | AGS 2020/15-27 |
 | § 9a | 17.02.2021 | 18.02.2021 | eingefügt | AGS 2021/02-08 |
+| Titel 6<sup>bis</sup> | 15.09.2021 | 20.09.2021 | eingefügt | 2021/10-01 |
+| § 9b | 15.09.2021 | 20.09.2021 | eingefügt | 2021/10-01 |
 | § 11 Abs. 2 | 09.12.2020 | 18.12.2020 | geändert | 2020/15-27 |
 | § 11a | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 | § 12 Abs. 1 | 09.12.2020 | 18.12.2020 | geändert | 2020/15-27 |
@@ -315,6 +330,7 @@ Trivigno
 | § 19 Abs. 7 | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 | § 19 Abs. 8 | 17.02.2021 | 18.02.2021 | eingefügt | AGS 2021/02-08 |
 | § 19 Abs. 8 | 30.06.2021 | 01.08.2021 | geändert | 2021/08-01 |
+| § 19 Abs. 9 | 15.09.2021 | 20.09.2021 | eingefügt | 2021/10-01 |
 
 [^1]: SAR 331.215
 [^2]: SAR 851.200
@@ -322,5 +338,6 @@ Trivigno
 [^4]: SAR 970.100
 [^5]: SAR 651.100
 [^6]: SR 642.118.1
-[^7]: SAR 773.211
-[^8]: SAR 171.100
+[^7]: SR 818.101.26
+[^8]: SAR 773.211
+[^9]: SAR 171.100
