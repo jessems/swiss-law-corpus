@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-09-06"
-source: "https://www.lexfind.ch/tolv/208576/de"
+version: "2021-09-20"
+source: "https://www.lexfind.ch/tolv/208874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 9. August 20211; Stand am 6. September 2021)
+(vom 9. August 20211; Stand am 20. September 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -61,17 +61,11 @@ weiteren in diesen Schulen während der Unterrichtszeit tätigen Personen
 einmal wöchentlich die Möglichkeit des repetitiven Testens auf SARS-CoV-2
 mittels gepoolten Speichel-PCR-Tests unentgeltlich zur Verfügung zu
 stellen.
-Artikel 3
+Artikel 38
 
-Freiwilligkeit der Teilnahme an repetitiven Tests
+Teilnahme an repetitiven Tests
 
-1 Die Teilnahme an den repetitiven Tests wird Personen nach Artikel 1 und
-
-2 empfohlen, ist jedoch freiwillig.
-
-2 Personen, die vollständig geimpft oder genesen sind, wird die Teilnahme
-
-an den repetitiven Tests nicht empfohlen.
+Personen, die in Institutionen und Organisationen nach Artikel 1 Buchstabe a bis c tätig sind, sind verpflichtet, an den repetitiven Tests teilzunehmen. Davon ausgenommen sind Personen, die mittels Zertifikat nachweisen können, dass sie geimpft oder genesen sind.
 Artikel 4
 
 Schutzkonzepte für das Kantonsspital und die sozialmedizinischen Institutionen
@@ -86,7 +80,7 @@ Sie orientieren sich dabei insbesondere an den Vorgaben und Empfehlungen des Bun
 dass Bewohnerinnen und Bewohner, die vollständig geimpft oder genesen
 sind, von der Pflicht zum Tragen einer Gesichtsmaske in den öffentlich
 zugänglichen Bereichen ihrer Institution ausgenommen sind.
-Artikel 4a8
+Artikel 4a9
 
 Maskentragpflicht für Erwachsene in den obligatorischen
 Schulen
@@ -102,6 +96,8 @@ aus besonderen Gründen, insbesondere aus medizinischen, keine
 
 Fassung gemäss RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
 8
+Fassung gemäss RRB vom 14. September 2021, in Kraft gesetzt auf den 20. September 2021 (AB vom 17. September 2021).
+9
 Eingefügt durch RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
 7
 
