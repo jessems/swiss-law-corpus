@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210913/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210913-de-xml-1.xml"
+version: "2021-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210920/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210920-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 13. September 2021)
+vom 16. Januar 2019 (Stand am 20. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -697,9 +697,11 @@ Anhang 2
 | 16003. ... | [tab] |
 | 16004. Verstoss als Besucherin oder Besucher gegen die Sitzpflicht bei Veranstaltungen im Freien ohne Zugangsbeschränkung (Art. 28 Bst. g i.V.m. Art. 14 Abs. 1 Bst. a Ziff. 1 Covid-19-Verordnung besondere Lage) | [tab]100 |
 | 16005. Unberechtigter Zutritt ohne gültiges Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein solches Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage) | [tab]100 |
-| **XVII.****Epidemiengesetz vom 28. September 2012**[^39]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^40] | [tab] |
-| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf <br>Sars-Cov-2 mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 7 Abs. 1 Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]200 |
-| [tab]17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 und 2 <br>Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]100 |
+| **XVII.****Epidemiengesetz vom 28. September 2012**[^39]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^40] | [tab] |
+| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 200 |
+| 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
+| 17003. Nichtdurchführung eines Tests zwischen dem vierten und siebten Tag nach der Einreise (Art. 83 Abs. 1 Bst. k EpG und Art. 8 Abs. 3 Covid-19-Verordnung internationaler Personenverkehr) | 200 |
+| 17004. Fehlende Meldung eines Testergebnisses des zwischen dem vierten und siebten Tag nach der Einreise durchgeführten Tests (Art. 83 <br>Abs. 1 Bst. k EpG und Art. 10 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
 
 Anhang 3
 
