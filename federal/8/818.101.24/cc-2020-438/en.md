@@ -4,20 +4,20 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210913/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210913-en-xml-1.xml"
+version: "2021-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210920/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210920-en-xml-1.xml"
 format: "akn"
 ---
 
 818.101.24
 
-English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only, has no legal force and may not be relied on in legal proceedings.
 
 Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 13 September 2021)
+of 19 June 2020 (Status as of 20 September 2021)
 
 The Swiss Federal Council,
 
@@ -552,14 +552,16 @@ Annex 1a
 - 1
   Persons who have been vaccinated are persons who have been vaccinated with a vaccine that:
   - a. is authorised in Switzerland and which has been administered in full in accordance with the FOPH recommendations;
-  - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
-  - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered.
+  - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
+  - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
+  - d. has been shown to have the same composition as a vaccine licensed under letters a, b or c, but marketed by the licence holder under another name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
 - 2 The period during which persons who have been vaccinated are exempt from the ban on entry under Article 4 paragraph 1 amounts to 12 months from the date of vaccination in full; the Janssen vaccine is regarded as being effective for 12 months from the 22nd day after it was administered in full.
 - 3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^98] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
 - 4
   Proof may also be provided in a different form from that in number 3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
   - b. the vaccine used.
+  - [tab]
 
 Annex 2
 
@@ -750,7 +752,7 @@ Annex 6
   - a. persons who have symptoms;
   - b. contact persons who are in quarantine;
   - c. persons who wish to leave contact quarantine under Article 3*e* of the COVID-19 Special Situation Ordinance of 19 June 2020[^101] within 10 days;
-  - d. persons who wish to leave quarantine on entry under Article 7 paragraph 4 of the COVID-19 Ordinance on International Passenger Transport Measures of 27 January 2021[^102] within 10 days;
+  - d. ...
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test that is carried out at the earliest on the fifth day following notification by the SwissCovid app;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;
@@ -765,16 +767,16 @@ Annex 6
   - a.
     when taking a sample, by:
     - 1.
-      the following service providers under the HIA<sup>[^103]</sup>:
+      the following service providers under the HIA<sup>[^102]</sup>:
       - – doctors
       - – pharmacists
       - – hospitals
-      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^104] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
+      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^103] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
       - – care homes
       - – organisations that provide nursing services and other assistance at home,
     - 2. test centres operated by or on behalf of a canton,
     - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment,
-    - 4. assistants as defined in the InvIA[^105];
+    - 4. assistants as defined in the InvIA[^104];
   - b. when an analysis is conducted, by laboratories under Article 54 paragraph 3 HIO and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA.
 - 1.1.3
   It shall pay a maximum of 153.50 francs of the cost of molecular-biological analyses for Sars-CoV-2. This amount covers the following services and cost components:
@@ -903,13 +905,13 @@ Annex 6
   - a. persons who have symptoms;
   - b. contact persons who are in quarantine;
   - c. persons who wish to leave contact quarantine under Article 3*e* of the COVID-19 Special Situation Ordinance within 10 days;
-  - d. persons who wish to leave quarantine on entry under Article 7 paragraph 4 of the COVID-19 Ordinance on International Passenger Transport Measures within 10 days;
+  - d. ...
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test that is carried out at the earliest on the fifth day following notification by the SwissCovid app;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;
   - h. following a positive result from a pooled molecular-biological analysis;
   - i. as part of outbreak investigation and control procedures ordered by a doctor;
-  - j.[^106] any persons who do not fall within letters a–i.
+  - j.[^105] any persons who do not fall within letters a–i.
 - 1.4.2 ...
 - 1.4.3
   It shall pay the costs only if the services are provided:
@@ -1074,7 +1076,7 @@ Annex 6
   - a. where targeted and repetitive testing is carried out in hospitals, homes for the elderly and care homes and other socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment;
   - b. where targeted and repetitive testing is carried out in businesses and clubs, provided the responsible authority or organisation in the canton submits a plan to the FOPH;
   - c. where a contact person is in quarantine and targeted and repetitive testing is carried in the business where the contact person works, with at least one test per week;
-  - d. in the case of events with entry restrictions in accordance with Article 15 of the COVID-19 Special Situation Ordinance of 23 June 2021[^107] or, if applicable, Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020 in its version following the Amendment of 26 May 2021[^108].
+  - d. in the case of events with entry restrictions in accordance with Article 15 of the COVID-19 Special Situation Ordinance of 23 June 2021[^106] or, if applicable, Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020 in its version following the Amendment of 26 May 2021[^107].
 - 3.1.2 ...
 - 3.1.3
   It shall pay the costs of Sars-CoV-2 rapid tests for specialist use under section 3.1.1 only if the services are provided by:
@@ -1115,9 +1117,9 @@ Annex 6
 | If conducted without being requested by another service provider, comprising: | 255 Fr. |
 | – analysis with a minimum pool size of 4 | 82 Fr. |
 | – order processing, overheads and sampling materials | 5 Fr. |
-| – surcharge for additional sampling up to a maximum pool size of 25– for conducting a centralised pool in cases under number 3.2.1 letters b and c for the creation of each pool[tab] | 8 Fr. 18.50 Fr. |
+| – surcharge for additional sampling up to a maximum pool size of 25– for conducting a centralised pool in cases under number 3.2.1 letters b and c for the creation of each pool | 8 Fr. 18.50 Fr. |
 
-### 3.3[^109] Sars-CoV-2 self-tests
+### 3.3[^108] Sars-CoV-2 self-tests
 
 - 3.3.1 The Confederation shall pay the costs of a maximum of five Sars-CoV-2 self-tests per person within any period of 30 days, provided they are supplied by pharmacies.
 - 3.3.2 The Confederation shall pay a maximum of 7.20 francs for a Sars-CoV-2 self-test. The amount covers the following services and cost components:
@@ -1129,7 +1131,7 @@ Annex 6
 
 - 3.3.3
   The following persons are not entitled to have the costs of Sars-CoV-2 self-tests covered:
-  - a. persons who have been vaccinated as defined in Annex 2 number 1.1 of the COVID-19 Special Situation Ordinance of 23 June 2021[^110], provided the final dose of the vaccine was administered less than 365 days prior to the test; in the case of the Janssen vaccine, the period is 365 days from the 22 day after the vaccine is administered in full;
+  - a. persons who have been vaccinated as defined in Annex 2 number 1.1 of the COVID-19 Special Situation Ordinance of 23 June 2021[^109], provided the final dose of the vaccine was administered less than 365 days prior to the test; in the case of the Janssen vaccine, the period is 365 days from the 22 day after the vaccine is administered in full;
   - b. persons who have been infected with Sars-CoV-2 and who have recovered, for 6 months from the 11th day after confirmation of the infection.
 
 ## 4 Limitations
@@ -1329,7 +1331,7 @@ According to the current state of science, a high risk can only be assumed for c
 [^80]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^81]: SR 832.112.31
 [^82]: Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^83]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 30 Sept. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507).
+[^83]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 Oct. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563).
 [^84]: SR 830.31
 [^85]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
 [^86]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
@@ -1348,12 +1350,11 @@ According to the current state of science, a high risk can only be assumed for c
 [^99]: SR 812.213
 [^100]: SR 930.115
 [^101]: SR 818.101.26
-[^102]: SR 818.101.27
-[^103]: SR 832.10
-[^104]: SR 832.102
-[^105]: SR 831.20
-[^106]: In force until 30 Sept. 2021 (AS 2021 145, 507).
-[^107]: SR 818.101.26
-[^108]: AS 2021 297
-[^109]: In force until 30 Sept. 2021 (AS 2021 507).
-[^110]: SR 818.101.26
+[^102]: SR 832.10
+[^103]: SR 832.102
+[^104]: SR 831.20
+[^105]: In force until 30 Sept. 2021 (AS 2021 145, 507).
+[^106]: SR 818.101.26
+[^107]: AS 2021 297
+[^108]: In force until 30 Sept. 2021 (AS 2021 507).
+[^109]: SR 818.101.26
