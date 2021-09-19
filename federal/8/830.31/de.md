@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Verordnung vom 20. März 2020 über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Erwerbsausfall)"
 lang: "de"
-version: "2021-08-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210830/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210830-de-xml-1.xml"
+version: "2021-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210920/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210920-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coron
 
 (Covid-19-Verordnung Erwerbsausfall)[^1]
 
-vom 20. März 2020 (Stand am 30. August 2021)
+vom 20. März 2020 (Stand am 20. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -238,8 +238,8 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^17]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^18]: Eingefügt durch Ziff. I der V vom 1. Juli 2020 (AS 2020 2729). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 183).
 [^19]: SR 818.101.24
-[^20]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Sept. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507).
-[^21]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Sept. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507).
+[^20]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Okt. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563).
+[^21]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Okt. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563).
 [^22]: SR 221.229.1
 [^23]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^24]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
@@ -248,8 +248,8 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^27]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^28]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^29]: SR 818.101.24
-[^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Sept. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507).
-[^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Sept. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507).
+[^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Okt. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563).
+[^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Okt. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563).
 [^32]: SR 834.1
 [^33]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
 [^34]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
@@ -257,7 +257,7 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^36]: Eingefügt durch Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
 [^37]: SR 830.1
 [^38]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^39]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. Sept. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507).
+[^39]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Okt. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563).
 [^40]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
 [^41]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
 [^42]: SR 830.1
