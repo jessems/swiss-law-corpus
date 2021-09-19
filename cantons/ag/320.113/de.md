@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207849/de"
+version: "2021-09-20"
+source: "https://www.lexfind.ch/tolv/208859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Sonderverordnung 1 zur Begegnung von Störungen der
 öffentlichen Ordnung und Sicherheit sowie sozialen
 Notständen infolge des Coronavirus (SonderV 20-1)
-Vom 1. April 2020 (Stand 1. August 2021)
+Vom 1. April 2020 (Stand 20. September 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung,
@@ -168,6 +168,14 @@ SAR 651.100
 SR 642.118.1
 
 320.113
+6bis Massnahmen im Bereich des öffentlich-rechtlichen
+Personalrechts *
+§ 9b * Überprüfung des Covid-Zertifikats durch den Arbeitgeber
+1 Die Arbeitgeber sind berechtigt, das Vorliegen eines Covid-Zertifikats gemäss Art. 3
+der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 23. Juni 2021 1) bei
+ihren Mitarbeitenden zu überprüfen, wenn dies der Festlegung angemessener Schutzmassnahmen oder der Umsetzung eines Testkonzepts dient. Das Ergebnis der Überprüfung darf nicht für andere Zwecke verwendet werden.
+2 Sieht der Arbeitgeber die Überprüfung des Vorliegens eines Zertifikats gemäss Absatz 1 vor, hat er dies und die daraus abgeleiteten Massnahmen schriftlich festzuhalten. Die Mitarbeitenden oder deren Vertretung sind vorgängig anzuhören.
+
 7. Massnahmen im Bereich des Bau-, Planungs- und
 Umweltrechts
 § 10
@@ -189,18 +197,19 @@ Verlängerung von Fristen in den Bereichen Jagd, Wald und Naturschutz
 1 Die zuständigen Behörden gemäss den jagd-, wald- und naturschutzrechtlichen Bestimmungen können einzelfallweise Fristen für die Erbringung von Nachweisen und für
 die Ausführung von Vorhaben verlängern.
 2 Die in der Jagdgesetzgebung verlangten Treffsicherheitsnachweise, die am 31. Dezember 2019 abgelaufen sind, bleiben bis 30. Juni 2021 gültig. *
+
+1)
+
+SR 818.101.26
+
+5
+
+320.113
 § 11a * Einsatz von mobilen Heizungen im Freien
 1 In Abänderung von § 25 Abs. 1 lit. c der Energieverordnung (EnergieV) vom 4. Juli
 2012 1) ist es den Restaurant- und Barbetrieben gestattet, mobile Heizungen im Freien
 einzusetzen.
 
-1)
-
-SAR 773.211
-
-5
-
-320.113
 8. Massnahmen auf kommunaler Ebene
 § 12
 Sicherstellung politischer Entscheide
@@ -222,6 +231,14 @@ keine geeigneten Räumlichkeiten zur Verfügung stehen, in welchen die Gemeindev
 Schutzmassnahmen durchgeführt werden kann, oder aus anderen epidemiologischen Gründen die Durchführung der Gemeindeversammlung nicht angezeigt
 ist.
 2 In den Erläuterungen zu den Wahlen hat der Gemeinderat die Gründe für die Urnenabstimmung darzulegen.
+
+1)
+
+6
+
+SAR 773.211
+
+320.113
 § 12b * Einbürgerungen
 1 Der Gemeinderat kann über Einbürgerungen, für welche die Gemeindeversammlung
 oder der Einwohnerrat zuständig ist, direkt beschliessen, wenn
@@ -232,10 +249,6 @@ b)
 keine geeigneten Räumlichkeiten zur Verfügung stehen, in welchen die Gemeinde- oder Einwohnerratsversammlung unter Einhaltung der geltenden epidemiologischen Schutzmassnahmen durchgeführt werden kann, oder aus anderen epidemiologischen Gründen die Durchführung der Gemeinde- oder Einwohnerratsversammlung nicht angezeigt ist.
 2 Der Gemeinderat hat in seinen Erwägungen die Gründe für den direkten Beschluss
 darzulegen.
-
-6
-
-320.113
 § 13 *
 
 …
@@ -260,15 +273,8 @@ mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet
 sich nach § 90d GG.
 § 18 *
 
-1)
-
 …
 
-SAR 171.100
-
-7
-
-320.113
 9. Schlussbestimmung
 § 19
 Inkrafttreten und Geltungsdauer
@@ -278,11 +284,21 @@ Inkrafttreten und Geltungsdauer
 die Massnahmen nicht mehr nötig sind.
 3…*
 4…*
+1)
+
+SAR 171.100
+
+7
+
+320.113
 5 Die Massnahmen gemäss den §§ 9 und 13 gelten bis zum 31. Dezember 2020. *
 6…*
 7 Die Massnahmen gemäss den §§ 4a, 6a, 10–12b und 17 gelten bis zum 30. Juni
+
 2021. *
 8 Die Massnahmen gemäss den §§ 8a und 9a gelten bis 31. Dezember 2021. *
+9 Die Massnahmen gemäss § 9b gelten bis 24. Januar 2022. Der Regierungsrat hebt
+sie ganz oder teilweise auf, sobald sie nicht mehr nötig sind. *
 
 Aarau, 1. April 2020
 
@@ -346,6 +362,9 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+15.09.2021
+15.09.2021
+15.09.2021
 
 Inkrafttreten
 16.04.2020
@@ -397,6 +416,9 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+20.09.2021
+20.09.2021
+20.09.2021
 
 Element
 § 4 Abs. 3
@@ -448,6 +470,9 @@ Titel 4ter
 Titel 5bis
 § 8a
 § 19 Abs. 8
+Titel 6bis
+§ 9b
+§ 19 Abs. 9
 
 Änderung
 geändert
@@ -499,6 +524,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2020/4-01
@@ -550,6 +578,9 @@ AGS 2021/02-08
 2021/08-01
 2021/08-01
 2021/08-01
+2021/10-01
+2021/10-01
+2021/10-01
 
 9
 
@@ -583,6 +614,8 @@ Titel 5bis
 § 8a
 §9
 § 9a
+Titel 6bis
+§ 9b
 § 11 Abs. 2
 § 11a
 § 12 Abs. 1
@@ -605,6 +638,7 @@ Titel 5bis
 § 19 Abs. 7
 § 19 Abs. 8
 § 19 Abs. 8
+§ 19 Abs. 9
 
 10
 
@@ -636,6 +670,8 @@ Beschluss
 30.06.2021
 09.12.2020
 17.02.2021
+15.09.2021
+15.09.2021
 09.12.2020
 09.12.2020
 09.12.2020
@@ -658,6 +694,7 @@ Beschluss
 09.12.2020
 17.02.2021
 30.06.2021
+15.09.2021
 
 Inkrafttreten
 25.06.2020
@@ -687,6 +724,8 @@ Inkrafttreten
 01.08.2021
 01.01.2021
 18.02.2021
+20.09.2021
+20.09.2021
 18.12.2020
 18.12.2020
 18.12.2020
@@ -709,6 +748,7 @@ Inkrafttreten
 18.12.2020
 18.02.2021
 01.08.2021
+20.09.2021
 
 Änderung
 aufgehoben
@@ -738,13 +778,15 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-geändert
-eingefügt
-geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
@@ -760,6 +802,7 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 AGS Fundstelle
 2020/10-01
@@ -789,6 +832,8 @@ AGS Fundstelle
 2021/08-01
 AGS 2020/15-27
 AGS 2021/02-08
+2021/10-01
+2021/10-01
 2020/15-27
 2020/15-27
 2020/15-27
@@ -811,3 +856,4 @@ AGS 2020/15-27
 2020/15-27
 AGS 2021/02-08
 2021/08-01
+2021/10-01
