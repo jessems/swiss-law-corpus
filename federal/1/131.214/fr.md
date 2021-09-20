@@ -4,18 +4,18 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Constitution du canton d'Uri, du 28 octobre 1984"
 lang: "fr"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20200311-fr-xml-1.xml"
+version: "2021-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20210921/fr/xml/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20210921-fr-xml-5.xml"
 format: "akn"
 ---
 
 131.214
 
-Traduction*[^1]*
+Traduction[^1]
 
 Constitution <br>du canton d’Uri
 
-du 28 octobre 1984 (Etat le 11 mars 2020)[^2]
+du 28 octobre 1984 (État le 21 septembre 2021)[^2]
 
 Au nom de Dieu tout-puissant!
 
@@ -669,6 +669,8 @@ Les 64 sièges sont répartis entre les communes municipales selon leur populati
 
 <sup>2</sup> En ce qui concerne les autres prescriptions, le Grand Conseil édicte des ordonnances, sauf si la compétence de légiférer sur la matière en question appartient à une autre autorité.
 
+<sup>3</sup> Le Conseil d’État édicte des arrêtés de nécessité d’une durée limitée; ceux-ci doivent être soumis dès que possible au Grand Conseil qui décide s’ils doivent rester en vigueur et pour quelle durée.[^39]
+
 ###### Art. 91 Compétences <br>b. Décisions en matière financière
 
 Le Grand Conseil:
@@ -683,10 +685,10 @@ Le Grand Conseil désigne:
 
 - a. les chefs des directions du Conseil d’État et leurs Suppléants, sur proposition de ce dernier;
 - b. le Conseil de l’éducation, à l’exception du président;
-- c.[^39] …
+- c.[^40] …
 - d. le commandant du bataillon d’Uri, conformément aux prescriptions fédérales;
-- e.[^40] les employés du canton, dans la mesure où leur nomination n’est pas du ressort du Conseil d’État;
-- f.[^41] le conseil de banque.
+- e.[^41] les employés du canton, dans la mesure où leur nomination n’est pas du ressort du Conseil d’État;
+- f.[^42] le conseil de banque.
 
 ###### Art. 93 Compétences <br>d. Autres compétences
 
@@ -694,8 +696,8 @@ Le Grand Conseil:
 
 - a. approuve les concordats normatifs;
 - b. approuve les rapports de gestion du Conseil d’État et du Tribunal supérieur;
-- c. exerce les droits de participation, sur le plan fédéral, accordés aux cantons par la constitution fédérale (art. 86, 89, 89<sup>bis</sup> et 93 de la constitution fédérale[^42]);
-- d.[^43] ...
+- c. exerce les droits de participation, sur le plan fédéral, accordés aux cantons par la constitution fédérale (art. 86, 89, 89<sup>bis</sup> et 93 de la constitution fédérale[^43]);
+- d.[^44] …
 - e. exerce le droit de grâce;
 - f. statue sur les conflits de compétences, dans la mesure où ce n’est pas du ressort du Tribunal supérieur;
 - g. prend connaissance des plans établis par le Conseil d’État;
@@ -735,7 +737,7 @@ En outre, le Conseil d’État:
 - c. entretient les relations avec les autorités fédérales et celles d’autres cantons;
 - d. conclut, dans les limites de sa compétence, des concordats normatifs et des concordats d’exécution;
 - e. prend les décisions, dans la mesure où cette prérogative n’a pas été déléguée à d’autres organes;
-- f.[^44] accorde, dans les limites de la législation, le droit de cité cantonal;
+- f.[^45] accorde, dans les limites de la législation, le droit de cité cantonal;
 - g. soumet régulièrement au Grand Conseil le budget, les comptes de l’État et le rapport de gestion sur les activités du gouvernement et de l’administration;
 - h. règle toutes les affaires de l’État et rend toutes les décisions qui font partie des tâches d’un gouvernement et qui ne sont pas expressément attribuées à une autre autorité.
 
@@ -767,7 +769,7 @@ Le Conseil d’État soumet au Grand Conseil des projets de modifications de la 
 
 ### Sous-section 3 Les autorités judiciaires
 
-###### Art. 102[^45] Principe
+###### Art. 102[^46] Principe
 
 <sup>1</sup> Les autorités judiciaires sont indépendantes. Elles sont tenues de respecter la loi.
 
@@ -775,38 +777,38 @@ Le Conseil d’État soumet au Grand Conseil des projets de modifications de la 
 
 <sup>3</sup> Les autorités administratives remplissent les tâches judiciaires qui leur sont déléguées par la loi.
 
-###### Art. 103[^46] Organisation, tâches et procédure
+###### Art. 103[^47] Organisation, tâches et procédure
 
 <sup>1</sup> La loi règle l’organisation et la composition des autorités judiciaires. Elle peut créer, pour des tribunaux déterminés, des sections et des commissions.
 
-<sup>2</sup> Pour autant que la loi n’en dispose pas autrement, les compétences et les procédures sont réglées par voie d’ordonnance.[^47]
+<sup>2</sup> Pour autant que la loi n’en dispose pas autrement, les compétences et les procédures sont réglées par voie d’ordonnance.[^48]
 
-###### Art. 104[^48] Juridiction civile
+###### Art. 104[^49] Juridiction civile
 
 <sup>1</sup>
 
 La justice civile est rendue par:
 
 - a. l’autorité de conciliation;
-- b.[^49] les présidents du Tribunal de première instance;
-- c.[^50] le Tribunal de première instance;
-- d. le Tribunal supérieur.[^51]
+- b.[^50] les présidents du Tribunal de première instance;
+- c.[^51] le Tribunal de première instance;
+- d. le Tribunal supérieur.[^52]
 
 <sup>2</sup> La loi peut attribuer des affaires civiles déterminées à des organes particuliers.
 
-<sup>3</sup> ...[^52]
+<sup>3</sup> …[^53]
 
-###### Art. 105[^53] Juridiction pénale
+###### Art. 105[^54] Juridiction pénale
 
 <sup>1</sup>
 
 La justice pénale est rendue par:
 
 - a. le procureur dans la procédure du mandat de répression;
-- b.[^54] le président du Tribunal de première instance;
-- c.[^55] …
-- d.[^56] le Tribunal de première instance;
-- e. le Tribunal supérieur.[^57]
+- b.[^55] le président du Tribunal de première instance;
+- c.[^56] …
+- d.[^57] le Tribunal de première instance;
+- e. le Tribunal supérieur.[^58]
 
 <sup>2</sup>
 
@@ -818,7 +820,7 @@ Les organes chargés de la justice pénale des mineurs sont:
 
 <sup>3</sup> La loi peut habiliter les autorités et les services administratifs cantonaux et communaux à prononcer des amendes de peu d’importance. Est réservé le droit de les déférer à un tribunal.
 
-###### Art. 105a[^58] Juridiction administrative
+###### Art. 105a[^59] Juridiction administrative
 
 La justice administrative est rendue par:
 
@@ -831,13 +833,13 @@ La justice administrative est rendue par:
 
 ###### Art. 106 Autonomie
 
-<sup>1</sup> Dans les limites de la constitution et de la législation, les communes sont habilitées à s’organiser elles-mêmes, à choisir leurs autorités et leurs employés, à remplir librement leurs tâches et à administrer de manière autonome les choses publiques communales.[^59]
+<sup>1</sup> Dans les limites de la constitution et de la législation, les communes sont habilitées à s’organiser elles-mêmes, à choisir leurs autorités et leurs employés, à remplir librement leurs tâches et à administrer de manière autonome les choses publiques communales.[^60]
 
 <sup>2</sup> Les communes sont placées sous la surveillance du Conseil d’État.
 
 ###### Art. 107 Tâches
 
-<sup>1</sup> Les tâches des communes municipales sont régies par la loi sur les communes.[^60]
+<sup>1</sup> Les tâches des communes municipales sont régies par la loi sur les communes.[^61]
 
 <sup>2</sup> Les paroisses accomplissent les tâches ecclésiastiques d’une commune telles qu’elles résultent de la constitution cantonale et de la constitution ecclésiastique.
 
@@ -845,9 +847,9 @@ La justice administrative est rendue par:
 
 <sup>4</sup> Les tâches des communes corporatives sont déterminées par le droit des corporations.
 
-<sup>5</sup> Dans les limites de la constitution, les différentes communes ont la faculté de conclure des conventions relatives à la répartition des tâches. Ces conventions requièrent l’approbation du Conseil d’État si elles sont conclues entre des communes de différents types.[^61]
+<sup>5</sup> Dans les limites de la constitution, les différentes communes ont la faculté de conclure des conventions relatives à la répartition des tâches. Ces conventions requièrent l’approbation du Conseil d’État si elles sont conclues entre des communes de différents types.[^62]
 
-Disposition transitoire à l'art. 107
+Disposition transitoire à l’art. 107
 
 <sup>1</sup> Tout patrimoine à affectation spéciale doit être transféré à la commune qui, à l’avenir, accomplira les tâches correspondantes. Les conventions en la matière doivent être conclues au plus tard cinq années après l’entrée en vigueur de la constitution. Après l’écoulement de ce délai, le Conseil d’État peut lui-même prendre les mesures de substitution appropriées.
 
@@ -855,9 +857,9 @@ Disposition transitoire à l'art. 107
 
 ###### Art. 108 Organisation
 
-<sup>1</sup> Le corps électoral est l’organe communal suprême.[^62]
+<sup>1</sup> Le corps électoral est l’organe communal suprême.[^63]
 
-<sup>2</sup> Toute commune municipale doit élire un conseil municipal, toute paroisse un conseil paroissial et toute commune bourgeoise un conseil bourgeoisial. D’autres autorités peuvent être élues pour accomplir des tâches particulières, telles une commission d’école ou une commission des affaires sociales.[^63]
+<sup>2</sup> Toute commune municipale doit élire un conseil municipal, toute paroisse un conseil paroissial et toute commune bourgeoise un conseil bourgeoisial. D’autres autorités peuvent être élues pour accomplir des tâches particulières, telles une commission d’école ou une commission des affaires sociales.[^64]
 
 <sup>3</sup> L’organisation des communes corporatives est déterminée par le droit des corporations.
 
@@ -865,43 +867,43 @@ Disposition transitoire à l'art. 107
 
 Dans la mesure où la constitution ou la loi n’en disposent autrement, le conseil municipal, le conseil paroissial et le conseil bourgeoisial sont habilités à agir, dans leurs domaines respectifs, au nom de la commune.
 
-###### Art. 109a[^64] Dispositions d’exécution
+###### Art. 109a[^65] Dispositions d’exécution
 
 La loi sur les communes fixe les modalités d’exécution.
 
 ### Sous-section 2 La commune municipale
 
-###### Art. 110 Compétences du corps électoral[^65]
+###### Art. 110 Compétences du corps électoral[^66]
 
 <sup>1</sup>
 
-Le corps électoral est compétent pour:[^66]
+Le corps électoral est compétent pour:[^67]
 
 - a. voter des prescriptions juridiques;
 - b. approuver le budget et les comptes de la commune;
 - c. arrêter les impôts communaux;
-- d.[^67] ...
-- e.[^68] élire les membres du Grand Conseil, le Conseil municipal, la commission d’école et la commission des affaires sociales ainsi que, s’il n’existe pas de paroisse, le curé ou le pasteur du lieu;
+- d.[^68] …
+- e.[^69] élire les membres du Grand Conseil, le Conseil municipal, la commission d’école et la commission des affaires sociales ainsi que, s’il n’existe pas de paroisse, le curé ou le pasteur du lieu;
 - f. voter les décrets de classification;
 - g. approuver les conventions relatives à la répartition des tâches et au partage des biens selon l’art. 107.
 
-<sup>2</sup> Les compétences énumérées à l’al. 1 ne peuvent être déléguées, sauf disposition contraire de la législation spéciale.[^69]
+<sup>2</sup> Les compétences énumérées à l’al. 1 ne peuvent être déléguées, sauf disposition contraire de la législation spéciale.[^70]
 
-<sup>3</sup> …[^70]
+<sup>3</sup> …[^71]
 
-###### Art. 111[^71] Le conseil municipal
+###### Art. 111[^72] Le conseil municipal
 
 <sup>1</sup> Le Conseil municipal comprend le président et au moins quatre autres membres. Le règlement communal fixe le nombre de membres.
 
 <sup>2</sup> La loi sur les communes et la législation spéciale fixent les modalités d’exécution.
 
-###### Art. 112[^72] La commission d’école
+###### Art. 112[^73] La commission d’école
 
 <sup>1</sup> Si la commune institue une commission d’école, celle-ci comprend le président et au moins quatre autres membres. Le règlement communal fixe le nombre de membres.
 
 <sup>2</sup> La loi sur les communes et la législation spéciale fixent les modalités d’exécution
 
-###### Art. 113[^73] La commission des affaires sociales
+###### Art. 113[^74] La commission des affaires sociales
 
 <sup>1</sup> Si la commune institue une commission des affaires sociales, celle-ci comprend le président et au moins quatre autres membres. Le règlement communal fixe le nombre de membres.
 
@@ -909,7 +911,7 @@ Le corps électoral est compétent pour:[^66]
 
 ### Sous-section 3 La paroisse
 
-###### Art. 114[^74] Compétences du corps électoral
+###### Art. 114[^75] Compétences du corps électoral
 
 <sup>1</sup> Le corps électoral a les mêmes prérogatives que celui de la commune municipale, mais limitées aux seules affaires ecclésiastiques.
 
@@ -923,7 +925,7 @@ Le corps électoral est compétent pour:[^66]
 
 ### Sous-section 4 La commune bourgeoise
 
-###### Art. 116[^75] Compétences du corps électoral
+###### Art. 116[^76] Compétences du corps électoral
 
 <sup>1</sup> Le corps électoral a les mêmes prérogatives que celui de la commune municipale, mais limitées aux seules affaires de la commune bourgeoise.
 
@@ -969,7 +971,7 @@ Le Conseil d’État peut adapter le texte des initiatives populaires qui sont p
 
 ###### Art. 122 Abrogation de la constitution antérieure
 
-La constitution du canton d’Uri du 6 mai 1888[^76] est abrogée.
+La constitution du canton d’Uri du 6 mai 1888[^77] est abrogée.
 
 ###### Art. 123 Entrée en vigueur
 
@@ -1125,6 +1127,7 @@ Conseil de l’éducation
 
 Conseil d’État
 
+- – arrêtés de nécessité 90<sup>3</sup>
 - – activités gouvernementale 97
 - – direction de l’administration 99
 - – élection 21, 95
@@ -1197,7 +1200,7 @@ Droit de vote
 
 **Écoles privées**39
 
-**Écoles professionnelles et écoles sup****é****rieures** 38
+**Écoles professionnelles et écoles supérieures** 38
 
 Écoles publiques
 
@@ -1343,7 +1346,7 @@ Landesstatthalter
 
 **Objectifs de l’État** 2
 
-**Obligation d’exercer certaines fon****c****tions** 85
+**Obligation d’exercer certaines fonctions** 85
 
 **Obligations légales**16
 
@@ -1439,9 +1442,9 @@ Votations, Votes
 [^1]: Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
 [^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
 [^3]: Accepté en votation populaire du 5 mars 1989, en vigueur depuis le 5 mars 1989. Garantie de l’Ass. féd. du 4 déc. 1989 (FF 1989 III 1627 art. 1 ch. 1, 696).
-[^4]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « d. les juges du Tribunal supérieur. »
+[^4]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «d. les juges du Tribunal supérieur.»
 [^5]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801).
-[^6]: Abrogé en votation populaire du 25 novembre 2018, avec effet au 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « Élections obligatoires b. Sur le plan des arrondissements judiciaires Les citoyens actifs de l’arrondissement judiciaire d’Uri élisent les juges du Tribunal d’Uri, ceux de l’arrondissement judiciaire d’Ursern, les juges du Tribunal d’Ursern. »
+[^6]: Abrogé en votation populaire du 25 novembre 2018, avec effet au 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «Élections obligatoires b. Sur le plan des arrondissements judiciaires Les citoyens actifs de l’arrondissement judiciaire d’Uri élisent les juges du Tribunal d’Uri, ceux de l’arrondissement judiciaire d’Ursern, les juges du Tribunal d’Ursern.»
 [^7]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
 [^8]: Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994. Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
 [^9]: Acceptée en votation populaire du 28 nov. 1993. Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
@@ -1450,7 +1453,7 @@ Votations, Votes
 [^12]: Acceptée en votation populaire du 28 nov. 1993, en vigueur depuis le 1er janv. 1994. Garantie de l’Ass. féd. du 14 déc. 1994 (FF 1995 I 10 art. 1 ch. 2, 1994 II 1373).
 [^13]: Abrogé en votation populaire du 21 mai 2017, avec effet au 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 [^14]: Accepté en votation populaire du 8 juin 1997, en vigueur depuis le 1er oct. 1997. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
-[^15]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « Les élections et les votations dans le canton et les arrondissements judiciaires ont lieu aux urnes. »
+[^15]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «Les élections et les votations dans le canton et les arrondissements judiciaires ont lieu aux urnes.»
 [^16]: Abrogée en votation populaire du 21 mai 2017, avec effet au 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 [^17]: Accepté en votation populaire du 24 sept. 1989, en vigueur depuis le 24 sept. 1989. Garantie de l’Ass. féd. du 14 déc. 1990 (FF 1990 III 1723 art. 1 ch. 2, II 437).
 [^18]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
@@ -1474,41 +1477,42 @@ Votations, Votes
 [^36]: Phrase acceptée en votation populaire du 19 mai 2019, en vigueur depuis le 1er oct. 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 1 al. 2 139).
 [^37]: Accepté en votation populaire du 24 sept. 1989, en vigueur depuis le 24 sept. 1989. Garantie de l’Ass. féd. du 14 déc. 1990 (FF 1990 III 1723 art. 1 ch. 2, II 437).
 [^38]: Voir disp. trans. de cet al. à la fin du texte.
-[^39]: Abrogée en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-[^40]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-[^41]: Acceptée en votation populaire du 2 déc. 2001, en vigueur depuis le 1er sept. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 2, 2002 6213).
-[^42]: [RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999 (RS 101).
-[^43]: Abrogée en votation fédérale du 28 nov. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
-[^44]: Acceptée en votation fédérale du 28 nov. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
-[^45]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+[^39]: Accepté en votation populaire du 29 nov. 2020, en vigueur depuis le 15 déc. 2020. Garantie de l’Ass. féd. du 21 sept. 2021 (FF 2021 2340 art. 1, 1414).
+[^40]: Abrogée en votation populaire du 21 mai 2000, avec effet au 1er juin 2000. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+[^41]: Acceptée en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+[^42]: Acceptée en votation populaire du 2 déc. 2001, en vigueur depuis le 1er sept. 2003. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 2, 2002 6213).
+[^43]: [RS 1 3; RO 1949 614, 1977 807 2228]. Aux disp. mentionnées correspondent actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999 (RS 101).
+[^44]: Abrogée en votation fédérale du 28 nov. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
+[^45]: Acceptée en votation fédérale du 28 nov. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
 [^46]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
-[^47]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
-[^48]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
-[^49]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « b. les présidents des tribunaux de première instance d’Uri et d’Ursern; »
-[^50]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « c. les Tribunaux de première instance d’Uri et d’Ursern; »
-[^51]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
-[^52]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
-[^53]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
-[^54]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « b. le vice-président du tribunal de première instance d’Uri; »
-[^55]: Abrogé en votation populaire du 25 novembre 2018, avec effet au 31.05.2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « c. le président du tribunal de première instance d’Ursern; »
-[^56]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: « d. les Tribunaux de première instance d’Uri et d’Ursern; »
-[^57]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
-[^58]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
-[^59]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
-[^60]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-[^61]: Phrase acceptée en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-[^62]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-[^63]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 1er janv. 1998. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
-[^64]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^47]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+[^48]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
+[^49]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+[^50]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «b. les présidents des tribunaux de première instance d’Uri et d’Ursern;»
+[^51]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «c. les Tribunaux de première instance d’Uri et d’Ursern;»
+[^52]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
+[^53]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
+[^54]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+[^55]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «b. le vice-président du tribunal de première instance d’Uri;»
+[^56]: Abrogé en votation populaire du 25 novembre 2018, avec effet au 31.05.2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «c. le président du tribunal de première instance d’Ursern;»
+[^57]: Accepté en votation populaire du 25 novembre 2018, en vigueur depuis le 1er juin 2023. Garantie de l’Ass. féd. du 16 sept. 2019 (FF 2019 6511 art. 1 3801). Jusqu’au 31.05.2023: «d. les Tribunaux de première instance d’Uri et d’Ursern;»
+[^58]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 2, 4149).
+[^59]: Accepté en votation populaire du 17 mai 1992, en vigueur depuis le 1er juin 1995. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 2, 2000 4851).
+[^60]: Accepté en votation populaire du 21 mai 2000, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 2, 2000 4851).
+[^61]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^62]: Phrase acceptée en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^63]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^64]: Accepté en votation populaire du 28 sept. 1997, en vigueur depuis le 1er janv. 1998. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
 [^65]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 [^66]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-[^67]: Abrogée en votation fédérale du 28 nov. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
-[^68]: Acceptée en votation populaire du 28 sept. 1997, en vigueur depuis le 1er janv. 1998. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
-[^69]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-[^70]: Abrogé en votation populaire du 21 mai 2017, avec effet au 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-[^71]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^67]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^68]: Abrogée en votation fédérale du 28 nov. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 1, 2011 7403).
+[^69]: Acceptée en votation populaire du 28 sept. 1997, en vigueur depuis le 1er janv. 1998. Garantie de l’Ass. féd. du 3 déc. 1998 (FF 1999 232 art. 1 ch. 1, 1998 3441).
+[^70]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^71]: Abrogé en votation populaire du 21 mai 2017, avec effet au 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 [^72]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 [^73]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 [^74]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
 [^75]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
-[^76]: [Feuille officielle du canton d’Uri, AB 1888 108]
+[^76]: Accepté en votation populaire du 21 mai 2017, en vigueur depuis le 1er juin 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 1 1161).
+[^77]: [Feuille officielle du canton d’Uri, AB 1888 108]
