@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997"
 lang: "it"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20200311/it/xml/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20200311-it-xml-1.xml"
+version: "2021-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20210921/it/xml/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20210921-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Costituzione<br>della Repubblica e Cantone Ticino
 
-del 14 dicembre 1997 (Stato 11 marzo 2020) (Stato 11 marzo 2020)
+del 14 dicembre 1997 (Stato 21 settembre 2021)[^1]
 
 **Preambolo**
 
@@ -31,7 +31,7 @@ si dà la seguente Costituzione
 
 <sup>1</sup> Il Cantone Ticino è una repubblica democratica di cultura e lingua italiane.
 
-<sup>2</sup> Il Cantone è membro della Confederazione svizzera e la sua sovranità è limitata soltanto dalla Costituzione federale[^1].
+<sup>2</sup> Il Cantone è membro della Confederazione svizzera e la sua sovranità è limitata soltanto dalla Costituzione federale[^2].
 
 ## Sovranità
 
@@ -53,11 +53,13 @@ Lo stemma del Cantone è il seguente:
 
 ###### Art. 4
 
-<sup>1</sup> Il Cantone garantisce e attua la libertà e i diritti individuali e sociali di chi vive sul suo territorio, promuove la cultura, la solidarietà e il benessere economico e salvaguarda la propria identità e i valori ambientali. Vigila che i trattati internazionali conclusi dalla Confederazione e le leggi straniere da questi eventualmente richiamate siano applicati senza ledere i diritti individuali e sociali di chi vive sul suo territorio e nel pieno rispetto del criterio di reciprocità fra Stati.[^2]
+<sup>1</sup> Il Cantone garantisce e attua la libertà e i diritti individuali e sociali di chi vive sul suo territorio, promuove la cultura, la solidarietà e il benessere economico e salvaguarda la propria identità e i valori ambientali. Vigila che i trattati internazionali conclusi dalla Confederazione e le leggi straniere da questi eventualmente richiamate siano applicati senza ledere i diritti individuali e sociali di chi vive sul suo territorio e nel pieno rispetto del criterio di reciprocità fra Stati.[^3]
 
 <sup>2</sup> Gli interessi comuni sono perseguiti con la partecipazione di tutti.
 
-<sup>3</sup> Il Cantone promuove le pari opportunità per i cittadini.[^3]
+<sup>3</sup> Il Cantone promuove le pari opportunità per i cittadini.[^4]
+
+<sup>4</sup> Lo Stato persegue i suoi scopi nel rispetto del principio della sussidiarietà.[^5]
 
 ## Capitale
 
@@ -127,7 +129,7 @@ Sono in particolare garantiti:
 
 ## Divieto di dissimulazione del proprio viso
 
-###### Art. 9a[^4]
+###### Art. 9a[^6]
 
 <sup>1</sup> Nessuno può dissimulare o nascondere il proprio viso nelle vie pubbliche e nei luoghi aperti al pubblico (ad eccezione dei luoghi di culto) o destinati ad offrire un servizio pubblico.
 
@@ -173,7 +175,7 @@ Ognuno è tenuto ad adempiere ai doveri previsti dalla Costituzione e dalle legg
 
 <sup>3</sup> Ogni persona ha diritto ad un salario minimo che le assicuri un tenore di vita dignitoso.
 
-Se un salario minimo non è garantito da un contratto collettivo di lavoro (d’obbligatorietà generale o con salario minimo obbligatorio), esso è stabilito dal Consiglio di Stato e corrisponde a una percentuale del salario mediano nazionale per mansione e settore economico interessati.[^5]
+Se un salario minimo non è garantito da un contratto collettivo di lavoro (d’obbligatorietà generale o con salario minimo obbligatorio), esso è stabilito dal Consiglio di Stato e corrisponde a una percentuale del salario mediano nazionale per mansione e settore economico interessati.[^7]
 
 ## Obiettivi sociali
 
@@ -183,7 +185,7 @@ Se un salario minimo non è garantito da un contratto collettivo di lavoro (d’
 
 Il Cantone provvede affinché:
 
-- a)[^6] ognuno possa sopperire ai suoi bisogni con un lavoro svolto in condizioni adeguate e venga protetto dalle conseguenze della disoccupazione che non può essergli imputata e possa beneficiare di vacanze pagate;
+- a)[^8] ognuno possa sopperire ai suoi bisogni con un lavoro svolto in condizioni adeguate e venga protetto dalle conseguenze della disoccupazione che non può essergli imputata e possa beneficiare di vacanze pagate;
 - b) sul mercato del lavoro venga privilegiato a pari qualifiche professionali chi vive sul suo territorio per rapporto a chi proviene dall’estero (attuazione del principio di preferenza agli Svizzeri);
 - c) nessuno Stato estero ostacoli l’accesso di persone fisiche o giuridiche svizzere al suo mercato interno in modo contrario allo spirito dei trattati internazionali conclusi con la Confederazione;
 - d) ognuno possa trovare un’abitazione adeguata a condizioni economicamente sopportabili;
@@ -195,7 +197,7 @@ Il Cantone provvede affinché:
 - j) nessun cittadino del suo territorio venga licenziato a seguito di una decisione discriminatoria di sostituzione della manodopera indigena con quella straniera (effetto di sostituzione) oppure debba accettare sensibili riduzioni di salario a causa dell’afflusso indiscriminato della manodopera estera (dumping salariale);
 - k) sia promossa una sana complementarietà professionale tra lavoratori svizzeri e stranieri;
 - l) ogni persona bisognosa di aiuto per ragioni di età, di infermità, di malattia o di handicap possa ricevere le cure necessarie e disporre di un sufficiente sostegno;
-- m) l’ambiente naturale sia protetto dagli effetti nocivi e pregiudizievoli e preservato per le generazioni future.[^7]
+- m) l’ambiente naturale sia protetto dagli effetti nocivi e pregiudizievoli e preservato per le generazioni future.[^9]
 
 <sup>2</sup> Il Cantone facilita l’informazione e ne assicura il pluralismo e promuove l’espressione artistica e la ricerca scientifica.
 
@@ -209,7 +211,7 @@ Il Cantone provvede affinché:
 
 <sup>2</sup> Il Cantone promuove la collaborazione e la solidarietà fra i Comuni e favorisce uno sviluppo equilibrato fra le varie regioni.
 
-<sup>3</sup> Nell’assolvimento dei compiti pubblici, Cantone e Comuni forniscono solidalmente il loro contributo affinché alla popolazione sia garantita la giusta dotazione di servizi pubblici, in particolare in materia di strutture scolastiche e di prestazioni sociosanitarie.[^8]
+<sup>3</sup> Nell’assolvimento dei compiti pubblici, Cantone e Comuni forniscono solidalmente il loro contributo affinché alla popolazione sia garantita la giusta dotazione di servizi pubblici, in particolare in materia di strutture scolastiche e di prestazioni sociosanitarie.[^10]
 
 ## Comune
 
@@ -259,13 +261,13 @@ Il Cantone provvede affinché:
 
 ###### Art. 20
 
-<sup>1</sup> I Comuni non possono fondersi con altri Comuni o dividersi senza il consenso dei loro cittadini e l’approvazione del Gran Consiglio.[^9]
+<sup>1</sup> I Comuni non possono fondersi con altri Comuni o dividersi senza il consenso dei loro cittadini e l’approvazione del Gran Consiglio.[^11]
 
 <sup>2</sup> Il Cantone favorisce la fusione dei Comuni.
 
-<sup>3</sup> Il Gran Consiglio può decidere la fusione e la separazione dei Comuni, alle condizioni previste dalla legge.[^10]
+<sup>3</sup> Il Gran Consiglio può decidere la fusione e la separazione dei Comuni, alle condizioni previste dalla legge.[^12]
 
-<sup>4</sup> Le rettifiche di confine e le cessioni di territorio di piccola entità sono convenute direttamente dai Comuni fatta salva la ratifica del Consiglio di Stato.[^11]
+<sup>4</sup> Le rettifiche di confine e le cessioni di territorio di piccola entità sono convenute direttamente dai Comuni fatta salva la ratifica del Consiglio di Stato.[^13]
 
 ## Distretti
 
@@ -327,7 +329,7 @@ Il Cantone riconosce la funzione sociale dei sindacati e delle organizzazioni ec
 
 <sup>1</sup> Il diritto di voto è il diritto di partecipare alle votazioni ed elezioni cantonali e comunali.
 
-<sup>2</sup> Esso comprende il diritto di sottoscrivere le domande di iniziativa, di referendum, di revoca del Consiglio di Stato e di revoca del Municipio.[^12]
+<sup>2</sup> Esso comprende il diritto di sottoscrivere le domande di iniziativa, di referendum, di revoca del Consiglio di Stato e di revoca del Municipio.[^14]
 
 <sup>3</sup> Il diritto di voto si esercita nel Comune di domicilio, salvo eccezioni stabilite dalla legge.
 
@@ -345,7 +347,7 @@ Il Cantone riconosce la funzione sociale dei sindacati e delle organizzazioni ec
 
 ### 4. Ineleggibilità e destituzione
 
-###### Art. 29a[^13]
+###### Art. 29a[^15]
 
 <sup>1</sup> È ineleggibile alla carica di membro del Gran Consiglio, del Consiglio di Stato e di membro e supplente del Municipio il cittadino condannato alla pena detentiva o alla pena pecuniaria per crimini o delitti contrari alla dignità della carica.
 
@@ -353,7 +355,7 @@ Il Cantone riconosce la funzione sociale dei sindacati e delle organizzazioni ec
 
 ### 5. ticinesi all’estero
 
-###### Art. 30[^14]
+###### Art. 30[^16]
 
 La legge definisce i casi in cui il cittadino ticinese all’estero acquista i diritti politici e ne stabilisce l’esercizio.
 
@@ -387,7 +389,7 @@ La partecipazione alle votazioni e alle elezioni è un dovere civico.
 
 <sup>2</sup> L’esercizio del diritto di voto deve essere agevolato.
 
-# Titolo V<sup>bis</sup>:[^15] Regime finanziario
+# Titolo V<sup>bis</sup>:[^17] Regime finanziario
 
 ## Principi generali
 
@@ -415,7 +417,7 @@ La partecipazione alle votazioni e alle elezioni è un dovere civico.
 
 <sup>6</sup> Per decidere l’aumento del coefficiente d’imposta cantonale è necessaria la maggioranza qualificata di almeno 2/3 dei votanti in Gran Consiglio.
 
-# Titolo VI: Elezioni, iniziativa popolare, referendum e revoca[^16]
+# Titolo VI: Elezioni, iniziativa popolare, referendum e revoca[^18]
 
 ## Elezioni popolari
 
@@ -431,7 +433,7 @@ Sono eletti dal popolo in un unico circondario costituito dall’intero Cantone:
 - d) i deputati al Consiglio degli Stati;
 - e) i deputati al Consiglio nazionale.
 
-<sup>2</sup> Il giudice di pace è eletto dal popolo nel circondario elettorale corrispondente alla giurisdizione; è ineleggibile il cittadino condannato alla pena detentiva o alla pena pecuniaria per crimini o delitti contrari alla dignità della carica.[^17]
+<sup>2</sup> Il giudice di pace è eletto dal popolo nel circondario elettorale corrispondente alla giurisdizione; è ineleggibile il cittadino condannato alla pena detentiva o alla pena pecuniaria per crimini o delitti contrari alla dignità della carica.[^19]
 
 <sup>3</sup>
 
@@ -456,7 +458,7 @@ Sono eletti dal Gran Consiglio:
 - e) i Presidenti e i membri dei Tribunali delle espropriazioni;
 - f) il Magistrato dei minorenni;
 - g) i membri di sua competenza del Consiglio della magistratura;
-- h)[^18] i giurati cantonali.
+- h)[^20] i giurati cantonali.
 
 <sup>2</sup> Per le funzioni previste al cpv. 1, lett. da a) a f), l’elezione avviene previo concorso e dopo che una Commissione di esperti indipendenti, nominata dal Gran Consiglio, ha esaminato e preavvisato le nuove candidature.
 
@@ -470,7 +472,7 @@ Sono eletti dal Gran Consiglio:
 
 <sup>2</sup> Con la domanda di iniziativa si può proporre al Gran Consiglio l’accettazione, l’elaborazione, la modificazione o l’abrogazione di una legge o di un decreto legislativo.
 
-<sup>3</sup> La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio ufficiale della domanda di iniziativa.[^19]
+<sup>3</sup> La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio ufficiale della domanda di iniziativa.[^21]
 
 ### 2. ricevibilità
 
@@ -484,9 +486,9 @@ Se il numero di firme è raggiunto, il Gran Consiglio esamina preliminarmente la
 
 <sup>1</sup> La domanda di iniziativa popolare può essere presentata in forma elaborata o generica.
 
-<sup>2</sup> Nel secondo caso, il Gran Consiglio è tenuto a elaborare il progetto nel senso della domanda.[^20]
+<sup>2</sup> Nel secondo caso, il Gran Consiglio è tenuto a elaborare il progetto nel senso della domanda.[^22]
 
-<sup>2bis</sup> In entrambi i casi, se la domanda non è accolta dal Gran Consiglio, il progetto viene sottoposto al voto popolare.[^21]
+<sup>2bis</sup> In entrambi i casi, se la domanda non è accolta dal Gran Consiglio, il progetto viene sottoposto al voto popolare.[^23]
 
 <sup>3</sup> Il Gran Consiglio può sottoporre contemporaneamente un controprogetto sulla stessa materia. In ogni caso l’iniziativa può essere ritirata.
 
@@ -508,7 +510,7 @@ Se all’iniziativa popolare il Gran Consiglio contrappone un proprio progetto, 
 
 ###### Art. 42
 
-Sottostanno al voto popolare se richiesto nei sessanta giorni dalla pubblicazione nel Foglio ufficiale da almeno settemila cittadini aventi diritto di voto oppure da un quinto dei Comuni:[^22]
+Sottostanno al voto popolare se richiesto nei sessanta giorni dalla pubblicazione nel Foglio ufficiale da almeno settemila cittadini aventi diritto di voto oppure da un quinto dei Comuni:[^24]
 
 - a) le leggi e i decreti legislativi di carattere obbligatorio generale;
 - b) gli atti che comportano una spesa unica superiore a
@@ -536,7 +538,7 @@ Sottostanno al voto popolare se richiesto nei sessanta giorni dalla pubblicazion
 
 ## Revoca del Municipio
 
-###### Art. 44a[^23]
+###### Art. 44a[^25]
 
 <sup>1</sup> I cittadini del Comune aventi diritto di voto possono presentare al Consiglio di Stato la domanda di revoca del Municipio.
 
@@ -546,7 +548,7 @@ Sottostanno al voto popolare se richiesto nei sessanta giorni dalla pubblicazion
 
 ## Norme di <br>applicazione
 
-###### Art. 45[^24]
+###### Art. 45[^26]
 
 La legge stabilisce le norme di applicazione in materia di votazioni ed elezioni, di iniziativa, di referendum, di revoca del Consiglio di Stato e di revoca del Municipio.
 
@@ -558,7 +560,7 @@ La legge stabilisce le norme di applicazione in materia di votazioni ed elezioni
 
 <sup>2</sup> La votazione popolare deve aver luogo in ogni caso al più tardi entro due anni dalla pubblicazione nel Foglio ufficiale del risultato della domanda di iniziativa.
 
-<sup>3</sup> La votazione in materia di revoca del Municipio deve avere luogo entro sessanta giorni dalla pubblicazione all’albo comunale del risultato della domanda.[^25]
+<sup>3</sup> La votazione in materia di revoca del Municipio deve avere luogo entro sessanta giorni dalla pubblicazione all’albo comunale del risultato della domanda.[^27]
 
 # Titolo VII: Relazioni con la Confederazione, i Cantoni e i Paesi limitrofi
 
@@ -576,23 +578,23 @@ La legge stabilisce le norme di applicazione in materia di votazioni ed elezioni
 
 <sup>1</sup> I deputati al Consiglio degli Stati sono eletti ogni quattro anni contemporaneamente ai deputati al Consiglio nazionale, con la maggioranza assoluta al primo turno.
 
-<sup>2</sup> È ineleggibile il cittadino condannato alla pena detentiva o alla pena pecuniaria per crimini o delitti contrari alla dignità della carica.[^26]
+<sup>2</sup> È ineleggibile il cittadino condannato alla pena detentiva o alla pena pecuniaria per crimini o delitti contrari alla dignità della carica.[^28]
 
 ## Cooperazione transfrontaliera
 
-###### Art. 49 Cooperazione transfrontaliera e principio dello standard minima[^27]
+###### Art. 49 Cooperazione transfrontaliera e principio dello standard minima[^29]
 
 <sup>1</sup> Il Cantone agevola e promuove la cooperazione transfrontaliera.
 
-<sup>2</sup> Qualora lo Stato estero limiti con regolamenti interni o sistemi di attuazione disincentivanti l’esecuzione al suo interno dei trattati internazionali conclusi con la Confederazione, il Cantone applicherà i medesimi standard minima nel rispetto del criterio di reciprocità nell’attuazione.[^28]
+<sup>2</sup> Qualora lo Stato estero limiti con regolamenti interni o sistemi di attuazione disincentivanti l’esecuzione al suo interno dei trattati internazionali conclusi con la Confederazione, il Cantone applicherà i medesimi standard minima nel rispetto del criterio di reciprocità nell’attuazione.[^30]
 
 ## Mandato alle autorità
 
-###### Art. 50 Mandato alle autorità e lotta contro il dumping salariale[^29]
+###### Art. 50 Mandato alle autorità e lotta contro il dumping salariale[^31]
 
 <sup>1</sup> Nelle relazioni con la Confederazione, con gli altri Cantoni e con i Paesi limitrofi, le autorità devono promuovere e tutelare l’identità, l’autonomia, gli obiettivi sociali e l’interesse economico del Cantone.
 
-<sup>2</sup> Nelle relazioni con i Paesi limitrofi le autorità modulano il mercato del lavoro in base alle necessità di chi vive sul territorio del Cantone, promuovendo la sana complementarietà professionale tra lavoratori svizzeri e stranieri, evitando la sostituzione della manodopera indigena con quella straniera (effetto di sostituzione) e la corsa al ribasso dei salari (dumping salariale).[^30]
+<sup>2</sup> Nelle relazioni con i Paesi limitrofi le autorità modulano il mercato del lavoro in base alle necessità di chi vive sul territorio del Cantone, promuovendo la sana complementarietà professionale tra lavoratori svizzeri e stranieri, evitando la sostituzione della manodopera indigena con quella straniera (effetto di sostituzione) e la corsa al ribasso dei salari (dumping salariale).[^32]
 
 # Titolo VIII: Autorità
 
@@ -620,7 +622,7 @@ La legge regola l’organizzazione dei tre poteri e i rapporti tra Gran Consigli
 
 ###### Art. 54
 
-<sup>1</sup> Nessuno può essere contemporaneamente Consigliere di Stato, deputato al Gran Consiglio, magistrato dell’ordine giudiziario cantonale o federale.[^31]
+<sup>1</sup> Nessuno può essere contemporaneamente Consigliere di Stato, deputato al Gran Consiglio, magistrato dell’ordine giudiziario cantonale o federale.[^33]
 
 <sup>2</sup> I Consiglieri di Stato e i magistrati dell’ordine giudiziario non possono essere contemporaneamente membri del Consiglio degli Stati o del Consiglio nazionale, né membri di un Municipio. I Consiglieri di Stato non possono inoltre essere membri di un Consiglio comunale.
 
@@ -679,11 +681,11 @@ Il Gran Consiglio:
 - i) autorizza o ratifica l’alienazione e la concessione dei beni cantonali, in quanto la legge non le demandi al Consiglio di Stato;
 - l) fissa la retribuzione ai magistrati e ai dipendenti;
 - m) procede alle nomine che gli sono attribuite dalla Costituzione e dalle leggi;
-- n)[^32] destituisce dalla carica il membro del Gran Consiglio o del Consiglio di Stato che si trova in condizioni di ineleggibilità;
+- n)[^34] destituisce dalla carica il membro del Gran Consiglio o del Consiglio di Stato che si trova in condizioni di ineleggibilità;
 - o) esercita il diritto di amnistia e di grazia;
 - p) esercita i compiti giurisdizionali attribuitigli dalla legge;
 - q) approva le convenzioni di diritto pubblico di carattere legislativo e quelle che comportano una spesa soggetta a referendum;
-- r)[^33] esercita i diritti di iniziativa e referendum che la Costituzione federale attribuisce al Cantone.
+- r)[^35] esercita i diritti di iniziativa e referendum che la Costituzione federale attribuisce al Cantone.
 
 <sup>2</sup> A ciascun membro del Gran Consiglio spetta il diritto di iniziativa in materia di revisione parziale della Costituzione e in materia legislativa.
 
@@ -752,7 +754,7 @@ I seggi restanti sono ripartiti dividendo il numero dei voti ottenuti da ogni gr
 
 <sup>5</sup> La legge regola le modalità dell’elezione nel caso di una vacanza durante il periodo amministrativo, in particolare se un gruppo non propone il subentrante quando la lista dei candidati è esaurita.
 
-###### Art. 67[^34]
+###### Art. 67[^36]
 
 ### Sedute
 
@@ -864,7 +866,7 @@ La giurisdizione amministrativa è esercitata:
 - b) dal Tribunale delle assicurazioni;
 - c) dal Tribunale fiscale;
 - d) dal Tribunale delle espropriazioni;
-- e) [^35] ...
+- e) [^37] ...
 
 <sup>2</sup> Le decisioni di prima istanza possono essere affidate ad autorità amministrative.
 
@@ -894,7 +896,7 @@ La legge stabilisce l’organizzazione giudiziaria, le competenze, le procedure,
 
 ###### Art. 81
 
-<sup>1</sup> Il periodo di nomina dei magistrati è di dieci anni.[^36]
+<sup>1</sup> Il periodo di nomina dei magistrati è di dieci anni.[^38]
 
 <sup>2</sup> I giudici di pace sono eletti con il sistema maggioritario nei circondari uninominali e con il sistema proporzionale negli altri casi.
 
@@ -908,7 +910,7 @@ La legge stabilisce l’organizzazione giudiziaria, le competenze, le procedure,
 
 <sup>1</sup> La Costituzione può essere modificata in ogni tempo totalmente o parzialmente.
 
-<sup>2</sup> I progetti di revisione totale proposti dal Consiglio di Stato e dal Gran Consiglio possono contenere su singoli oggetti al massimo due varianti.[^37]
+<sup>2</sup> I progetti di revisione totale proposti dal Consiglio di Stato e dal Gran Consiglio possono contenere su singoli oggetti al massimo due varianti.[^39]
 
 <sup>3</sup> Ogni revisione della Costituzione deve essere approvata in votazione popolare.
 
@@ -926,7 +928,7 @@ La revisione totale della Costituzione può essere proposta:
 - b) dal Gran Consiglio, con il voto della maggioranza dei suoi membri;
 - c) da almeno diecimila cittadini aventi diritto di voto.
 
-<sup>2</sup> La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio ufficiale della domanda di iniziativa.[^38]
+<sup>2</sup> La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio ufficiale della domanda di iniziativa.[^40]
 
 ### 2. Procedura
 
@@ -936,13 +938,13 @@ La revisione totale della Costituzione può essere proposta:
 
 <sup>2</sup> L’iniziativa popolare per la revisione totale può essere ritirata sino allo svolgimento della votazione preliminare.
 
-<sup>3</sup> La Costituente viene eletta entro sei mesi nei modi stabiliti per la nomina del Gran Consiglio, con uguale numero di deputati, e resta in carica al massimo cinque anni.[^39]
+<sup>3</sup> La Costituente viene eletta entro sei mesi nei modi stabiliti per la nomina del Gran Consiglio, con uguale numero di deputati, e resta in carica al massimo cinque anni.[^41]
 
 <sup>4</sup> Consiglio di Stato e Gran Consiglio applicano la procedura prevista per la legislazione cantonale.
 
 ## Revisione parziale
 
-### 1. Proposta[^40]<br>2. ...
+### 1. Proposta[^42]<br>2. ...
 
 ###### Art. 85
 
@@ -952,7 +954,7 @@ La revisione totale della Costituzione può essere proposta:
 
 <sup>3</sup> La revisione parziale deve limitarsi ad un campo normativo unitario; può comprendere più disposizioni.
 
-<sup>4</sup> La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio ufficiale della domanda di iniziativa.[^41]
+<sup>4</sup> La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio ufficiale della domanda di iniziativa.[^43]
 
 ### 3. Ricevibilità
 
@@ -984,7 +986,7 @@ Se all’iniziativa popolare per la revisione parziale il Gran Consiglio contrap
 
 <sup>1</sup> Nel caso di revisione totale, l’autorità designata deve allestire il progetto entro cinque anni dalla pubblicazione nel Foglio ufficiale dei risultati della votazione preliminare.
 
-<sup>2</sup> Nel caso di revisione parziale, il Gran Consiglio deve concludere le deliberazioni entro 18 mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda d’iniziativa popolare o dalla presentazione del messaggio relativo del Consiglio di Stato.[^42]
+<sup>2</sup> Nel caso di revisione parziale, il Gran Consiglio deve concludere le deliberazioni entro 18 mesi dalla pubblicazione nel Foglio ufficiale del risultato della domanda d’iniziativa popolare o dalla presentazione del messaggio relativo del Consiglio di Stato.[^44]
 
 ## Votazione
 
@@ -1036,11 +1038,11 @@ Il vecchio diritto regola la durata in carica di autorità e magistrati nonché 
 
 ## Disposizione transitoria dell’art. 9a
 
-###### Art 96[^43]
+###### Art 96[^45]
 
 L’art. 9*a* entra in vigore contemporaneamente alla nuova legge di applicazione.
 
-# Norma transitoria[^44]
+# Norma transitoria[^46]
 
 L’adeguamento delle Leggi a seguito della modifica dell’art. 13 cpv. 3 e 14 cpv. 1 lett. a) della Costituzione dovrà entrare in vigore al più tardi il 1° gennaio 2016.
 
@@ -1483,6 +1485,8 @@ Revoca
 
 **Stemma**3
 
+**Sussidiarietà**4<sup>4</sup>
+
 Ticinesi all’estero 30
 
 Trattati internazionali 4, 14, 49
@@ -1533,47 +1537,49 @@ Voto
 
 v. anche Elezioni, Iniziativa, Referendum
 
-[^1]: RS 101
-[^2]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
-[^3]: Accettato nella votazione popolare del 5 giu. 2011, in vigore dal 28 giu. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^4]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 1° lug. 2016. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^5]: Accettato in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307). Vedi anche la disp. trans. di questa mod. alla fine del presente testo.
-[^6]: Accettata in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307). Vedi anche la disp. trans. di questa mod. alla fine del presente testo.
-[^7]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
-[^8]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° nov. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 4 3161).
-[^9]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-[^10]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^1]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^2]: RS 101
+[^3]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
+[^4]: Accettato nella votazione popolare del 5 giu. 2011, in vigore dal 28 giu. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^5]: Accettato nella votazione popolare del 20 feb. 2020, in vigore dal 20 feb. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 4, 1414).
+[^6]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 1° lug. 2016. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^7]: Accettato in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307). Vedi anche la disp. trans. di questa mod. alla fine del presente testo.
+[^8]: Accettata in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307). Vedi anche la disp. trans. di questa mod. alla fine del presente testo.
+[^9]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
+[^10]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° nov. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 4 3161).
 [^11]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-[^12]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^13]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^14]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^15]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^16]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^17]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^18]: Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-[^19]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^20]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 1° apr. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^21]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 1° apr. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^22]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^23]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^24]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^12]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^13]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^14]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^15]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^16]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
+[^17]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^18]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^19]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^20]: Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^21]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
+[^22]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 1° apr. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
+[^23]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 1° apr. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
+[^24]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
 [^25]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^26]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^27]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
-[^28]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
+[^26]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^27]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^28]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
 [^29]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
 [^30]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
-[^31]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^32]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^33]: Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-[^34]: Abrogato nella votazione popolare del 9 feb. 2014, con effetto dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^35]: Abrogata nella votazione popolare del 25 set. 2005, in vigore dal 14 lug. 2006. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-[^36]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 1° giu. 2006. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-[^37]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^38]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^39]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^31]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
+[^32]: Accettato nella votazione popolare del 25 set. 2016, in vigore dal 1° apr. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 2, 2017 4997).
+[^33]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^34]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^35]: Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^36]: Abrogato nella votazione popolare del 9 feb. 2014, con effetto dal 1° mar. 2015. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^37]: Abrogata nella votazione popolare del 25 set. 2005, in vigore dal 14 lug. 2006. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^38]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 1° giu. 2006. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^39]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
 [^40]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^41]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
-[^42]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-[^43]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 1° lug. 2016. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-[^44]: Accettata in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307).
+[^41]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^42]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
+[^43]: Accettato nella votazione popolare del 10 feb. 2019, in vigore dal 15 mar. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 2, 2020 137).
+[^44]: Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+[^45]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 1° lug. 2016. Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+[^46]: Accettata in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307).
