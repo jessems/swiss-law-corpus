@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.81"
 title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)"
 lang: "de"
-version: "2020-09-22"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/6605/show_as_json"
+version: "2021-09-21"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/7024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6580"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)
 
-vom 05.07.2010 (Fassung in Kraft getreten am 22.09.2020)
+vom 05.07.2010 (Fassung in Kraft getreten am 21.09.2021)
 
 # 1 Name und Sitz
 
@@ -23,13 +23,22 @@ vom 05.07.2010 (Fassung in Kraft getreten am 22.09.2020)
 
 <sup>2</sup> Die Vereinigung hat ihren Sitz in Freiburg.
 
-# 2 Zweck
+# 2 Zweck und Mitglieder
 
 ###### Art. 2
 
 <sup>1</sup> Die Vereinigung fördert die Berufsbildung im Kanton Freiburg durch den Bau, den Unterhalt und den Betrieb der Räumlichkeiten und Einrichtungen, die für die Berufsbildung bestimmt sind.
 
 <sup>2</sup> Sie legt vor allem die Ausgaben im Sinne von Artikel 66 Abs. 1 des Gesetzes vom 13. Dezember 2007 über die Berufsbildung (BBiG) fest.
+
+###### Art. 2a Mitglieder (Art. 11 BBiG)
+
+<sup>1</sup> Die in Anwendung von Artikel 11 Abs. 1 des Gesetzes vom 13. Dezember 2007 über die Berufsbildung (BBiG) paritätisch bezeichneten Organisationen der Arbeitswelt sind:
+
+- a) die Handels- und Industriekammer des Kantons Freiburg (HIKF);
+- b) der Freiburger Arbeitgeberverband (FAV);
+- c) die Gewerkschaft Syna, Region Freiburg;
+- d) die Gewerkschaft Unia, Region Freiburg.
 
 # 3 Organe der Vereinigung
 
@@ -47,14 +56,16 @@ vom 05.07.2010 (Fassung in Kraft getreten am 22.09.2020)
 
 <sup>1</sup> …
 
-<sup>1a</sup> Die Delegiertenversammlung (die Versammlung) setzt sich aus 26 Delegierten zusammen, die von den Vertreterinnen und Vertretern des Staats sowie von den Mitgliedern des Freiburger Gemeindeverbands, der Arbeitgeberverbände und der Arbeitnehmerverbände gewählt werden.
+<sup>1a</sup> Die Delegiertenversammlung (die Versammlung) setzt sich aus mindestens einer gewählten Person (die/der Delegierte) pro Mitglied der Vereinigung zusammen. Die Vertreterinnen und Vertreter der Freiburger Gemeinden werden vom Freiburger Gemeindeverband (FGV) gewählt.
 
 <sup>1b</sup> Die Delegierten üben ihr Stimmrecht im Namen ihrer jeweiligen Organisation aus. Die Stimmen werden wie folgt verteilt:
 
 - a) 6 Stimmen für den Staat;
-- b) 12 Stimmen für den Freiburger Gemeindeverband;
-- c) 6 Stimmen für die Arbeitgeberverbände;
-- d) 2 Stimmen für die Arbeitnehmerverbände.
+- b) 12 Stimmen für den FGV;
+- c) 6 Stimmen für die Arbeitgeberverbände, wobei jeder Verband 3 Stimmen hat;
+- d) 2 Stimmen für die Arbeitnehmerverbände, wobei jeder Verband eine Stimme hat.
+
+Falls die Mitglieder bei den Abstimmungen durch mehrere Personen vertreten sind, kündigen sie die Stimmverteilung koordiniert an.
 
 <sup>2</sup> Sie wird von Amtes wegen von der Staatsrätin oder vom Staatsrat geleitet, deren oder dessen Direktion für die Berufsbildung zuständig ist, oder gegebenenfalls von einer Person, die den Staat vertritt.
 
@@ -152,6 +163,8 @@ Diese Statuten sind vom Staatsrat am 17.08.2010 genehmigt worden.
 
 Die Änderungen vom 17.06.2020 sind vom Staatsrat am 22.09.2020 genehmigt worden.
 
+Die Änderungen vom 16.06.2021 sind vom Staatsrat am 21.09.2021 genehmigt worden.
+
 2010_084
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -187,6 +200,13 @@ Die Änderungen vom 17.06.2020 sind vom Staatsrat am 22.09.2020 genehmigt worden
 | 17.06.2020 | Art. 8 Abs. 2 | geändert | 22.09.2020 | 2020_117 |
 | 17.06.2020 | Art. 10 Abs. 1 | geändert | 22.09.2020 | 2020_117 |
 | 17.06.2020 | Art. 10a | eingefügt | 22.09.2020 | 2020_117 |
+| 16.06.2021 | Abschnitt 2 | geändert | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 2a | eingefügt | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 Abs. 1a | geändert | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 Abs. 1b | geändert | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 Abs. 1b, b) | geändert | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 Abs. 1b, c) | geändert | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 Abs. 1b, d) | geändert | 21.09.2021 | 2021_174 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -195,12 +215,19 @@ Die Änderungen vom 17.06.2020 sind vom Staatsrat am 22.09.2020 genehmigt worden
 | Erlass | Grunderlass | 05.07.2010 | 17.08.2010 | 2010_084 |
 | Erlasstitel | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 1 Abs. 1 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Abschnitt 2 | geändert | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 2a | eingefügt | 16.06.2021 | 21.09.2021 | 2021_174 |
 | Art. 3 Abs. 1, a) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 3 Abs. 1, c) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Abschnitt 4 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 4 Abs. 1 | aufgehoben | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 4 Abs. 1a | eingefügt | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 Abs. 1a | geändert | 16.06.2021 | 21.09.2021 | 2021_174 |
 | Art. 4 Abs. 1b | eingefügt | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 Abs. 1b | geändert | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 4 Abs. 1b, b) | geändert | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 4 Abs. 1b, c) | geändert | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 4 Abs. 1b, d) | geändert | 16.06.2021 | 21.09.2021 | 2021_174 |
 | Art. 4 Abs. 3 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 5 Abs. 1 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 5 Abs. 2 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
