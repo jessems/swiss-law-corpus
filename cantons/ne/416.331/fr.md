@@ -1,362 +1,344 @@
 ---
 jurisdiction: "NE"
 number: "416.331"
-title: "Règlement du doctorat en faculté des sciences économiques"
+title: "Règlement du doctorat en Faculté des sciences économiques"
 lang: "fr"
-version: "2015-09-14"
-source: "https://www.lexfind.ch/tolv/62967/fr"
+version: "2021-09-21"
+source: "https://www.lexfind.ch/tolv/210245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11970"
 format: "pdf"
 ---
 
 416.331
-15
-novembre
-2005
+22
+juin
+2020
 
 Règlement
-du doctorat en faculté des sciences économiques
+du doctorat en Faculté des sciences économiques
 
-Etat au
-14 septembre 2015
-
-Le Conseil de faculté,
-vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du
-5 novembre 20021),
-arrête:
+Le Conseil de faculté de la Faculté des sciences économiques (FSE),
+vu les articles 32, alinéa 2, et 71, alinéa 2, de la loi sur l’Université (LUNE), du 2
+novembre 20161) ;
+arrête :
 
 Objet
 
-Article premier2) 1L’Université de Neuchâtel décerne par la faculté des
-sciences économiques les doctorats suivants:
-a) doctorat en finance (PhD in Finance);
-b) doctorat en informatique (PhD in Computer Science);
-c) doctorat en science économique (PhD in Economics);
-d) doctorat en management (PhD in Management);
-e) abrogée;
-f) doctorat en statistique (PhD in Statistics);
-g) doctorat en comptabilité financière (PhD in Financial Accounting);
-h) doctorat en journalisme et médias (PhD in Journalism and Media).
+Article premier L’Université de Neuchâtel décerne par la Faculté des sciences
+économiques les doctorats suivants :
+a) doctorat en finance (PhD in Finance) ;
+b) doctorat en informatique (PhD in Computer Science) ;
+c) doctorat en science économique (PhD in Economics) ;
+d) doctorat en management (PhD in Management) ;
+e) doctorat en statistique (PhD in Statistics) ;
+f) doctorat en comptabilité financière (PhD in Financial Accounting) ;
+g) doctorat en journalisme et communication (PhD in Journalism and
+Communication) ;
+h) doctorat en systèmes d’information (PhD in Information Systems) ;
+i) doctorat en travail social (PhD in Social Work), délivré en partenariat avec les
+Hautes Écoles Spécialisées (HES) au sens de la LEHE.
 
 Objectifs du
 doctorat
 
-Art. 2 La filière du doctorat doit permettre au candidat de démontrer sa
-capacité de mener de manière autonome des recherches scientifiques
-étendues et approfondies.
+Art. 2 La formation doctorale doit permettre au candidat-e de démontrer sa
+capacité de mener de manière autonome des recherches scientifiques étendues
+et approfondies.
 
 Conditions
 d’admission
 
-Art. 3 1Peut être doctorant, toute personne immatriculée à l'Université de
-Neuchâtel, titulaire d’un Master ou d'une licence, décerné par une haute école
-universitaire suisse, ou d'un titre jugé équivalent. Dans ce dernier cas, le
-candidat doit présenter une demande de reconnaissance de son titre lors de
-son immatriculation. La faculté décide de la reconnaissance du titre présenté.
+Art. 3 1Peut être doctorant-e, toute personne immatriculée à l'Université de
+Neuchâtel, titulaire d’un master décerné par une haute école universitaire
+suisse, ou d'un titre jugé équivalent. Dans ce dernier cas, la ou le candidat-e
+doit présenter une demande de reconnaissance de son titre lors de son
+immatriculation.
+L’admission au doctorat en travail social fait l’objet d’une directive spécifique du
+décanat, soumise à l’approbation du rectorat.
 2
 
-Le candidat ne doit pas avoir déjà été éliminé d'une filière de doctorat à
-l'Université de Neuchâtel ou dans une autre université.
+3
+
+La ou le candidat-e ne doit pas avoir déjà été éliminé-e d'une formation
+doctorale à l'Université de Neuchâtel ou dans une autre haute école
+universitaire.
 Procédure
 
-Art. 43) 1Le candidat au doctorat s’immatricule à l’université en règle générale
-dès le début de ses démarches, et notamment de ses contacts avec la faculté
-et les professeurs. L'immatriculation ne préjuge pas de l’acceptation de la
-candidature aux étapes ultérieures définies par le présent règlement, mais elle
-s’accompagne des droits et devoirs des étudiants régulièrement immatriculés à
-l’université.
-
-o
-
-FO 2006 N 64
-1)
-RSN 416.10
-2)
-Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011, A du 25
-mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du 26 mars 2015 (FO
-2015 N° 40) avec effet au 14 septembre 2015
-3)
-Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007
+Art. 4 1La ou le candidat-e au doctorat s’immatricule à l’Université en règle
+générale dès le début de ses démarches, et notamment de ses contacts avec la
+FO 2021 No 39
+1) RSN 416.100
 
 1
 
 416.331
+Faculté et les professeur-e-s. L'immatriculation ne préjuge pas de l’acceptation
+de la candidature aux étapes ultérieures définies par le présent règlement, mais
+elle s’accompagne des droits et devoirs des étudiant-e-s régulièrement
+immatriculé-e-s à l’Université.
 2
 
-Le candidat au doctorat doit être accepté par un directeur de thèse dans un
-délai qui ne peut excéder une année à compter de la date d’immatriculation. Le
-directeur de thèse en informe par écrit le décanat.
+La ou le candidat-e au doctorat doit être accepté-e par une directrice ou un
+directeur de thèse dans un délai qui ne peut excéder une année à compter de
+la date d’immatriculation. Celle-ci ou celui-ci en informe par écrit le décanat, qui
+compose alors le comité de thèse, proposé par la directrice ou le directeur de
+thèse en accord avec la ou le candidat-e. Ledit comité comprend au minimum
+un membre supplémentaire, qui doit être un-e professeur-e ou un-e MER mais
+au maximum deux membres supplémentaires, l’éventuel second pouvant être
+choisi parmi les membres du personnel scientifique de la Faculté détenteurs
+d’un doctorat (professeur-e-s, MER, MA, assistant-e-s post-doctorant-e-s et
+chargé-e-s de cours).
+La ou le candidat-e remet son curriculum vitae et l’exposé de son projet de
+thèse au comité de thèse pour transmission au Conseil des professeurs dans
+un délai qui ne peut excéder trois semestres à compter de la date
+d’immatriculation. Le Conseil des professeurs peut imposer un examen
+préliminaire écrit ou oral sur la discipline dont relève le projet de thèse, fixer
+l'objet et le délai dans lequel l'examen doit être passé et désigner les professeure-s qui en sont responsables. La ou le candidat-e est éliminé-e de la formation
+doctorale si elle ou il échoue à l’examen ou si elle ou il ne le passe pas dans le
+délai fixé. Elle ou il ne peut s'y présenter une seconde fois.
 3
 
-Le candidat remet son curriculum vitae et l’exposé de son projet de thèse au
-directeur de thèse pour transmission au Conseil des professeurs dans un délai
-qui ne peut excéder deux ans à compter de la date d’immatriculation. Le
-Conseil des professeurs peut imposer un examen préliminaire écrit ou oral sur
-la discipline dont relève le projet de thèse, fixer l'objet et le délai dans lequel
-l'examen doit être passé et désigner les professeurs qui en sont responsables.
-Le candidat est éliminé de la filière du doctorat s’il échoue à l’examen ou s'il ne
-le passe pas dans le délai fixé. Il ne peut s'y présenter une seconde fois.
 4
 
-Le Conseil des professeurs, sur préavis du décanat et du directeur de thèse,
-peut imposer l’acquisition de crédits dans le cadre d’une école doctorale. Le
-cas échéant, ceux-ci doivent être obtenus dans un délai de trois ans à partir de
-l'immatriculation du candidat, sous peine d'élimination de la filière de doctorat.
-Elimination de la
-filière de doctorat
+Le comité de thèse veille au bon déroulement du doctorat. Il se réunit
+régulièrement, au moins une fois par année pour se prononcer sur les
+documents et explications qui lui sont remises. Un bref procès-verbal est dressé
+à chaque rencontre du comité de thèse. En cas de désaccord majeur entre les
+membres du comité, le procès-verbal mentionne les positions respectives et est
+transmis au décanat au cas où une décision devrait être tranchée.
+5
 
-Art. 54)
+Le Conseil des professeurs, sur préavis du décanat et du comité de thèse, peut
+imposer l’acquisition de crédits dans le cadre d’une école doctorale. Le cas
+échéant, ceux-ci doivent être obtenus dans un délai de trois ans à partir de
+l’immatriculation de la ou du candidat-e, sous peine d'élimination de la formation
+doctorale.
+Élimination de la
+formation
+doctorale
+
+Art. 5
 
 1
 
-Est éliminé de la filière de doctorat, le candidat:
+Est éliminé-e de la formation doctorale, la ou le candidat-e :
 
-a) qui n'est pas accepté par un directeur de thèse dans l'année à compter de
-son immatriculation;
+a) qui n'est pas accepté-e par une directrice ou un directeur de thèse dans
+l'année à compter de son immatriculation ;
 b) dont le sujet de thèse n'est pas accepté par le Conseil des professeurs
-dans les deux ans à compter de son immatriculation;
-c) qui échoue à l'examen préliminaire au sens de l'article 4, alinéa 3;
-d) ne satisfait pas aux exigences de l'article 4, alinéa 4;
-e) qui n’a pas remis à son directeur de thèse un manuscrit dans un délai
-maximum de cinq ans à partir de son immatriculation;
-f) qui n’a pas remis à son directeur de thèse un manuscrit révisé au terme du
-délai supplémentaire accordé au sens de l’article 8, alinéa 3;
-g) dont le manuscrit a fait l’objet d’un préavis négatif par le directeur de thèse
-sans qu’un délai supplémentaire au sens de l’article 8, alinéa 3, lui ait été
-accordé.
-2
-
-L'élimination de la filière de doctorat ne permet plus au candidat de viser un
-autre doctorat, tel que prévu à l'article premier du présent règlement.
-3
-
-Avant de prononcer une élimination au sens des lettres a, b, d, e, f et g cidessus, le décanat entend le candidat.
-Directeur de thèse
-
-Art. 65) Le directeur de thèse doit être choisi parmi les professeurs ordinaires,
-les professeurs extraordinaires, les professeurs assistants ou les directeurs de
-recherches de l’Université de Neuchâtel. Le Conseil des professeurs, sur
-préavis du décanat, peut autoriser une personne n’appartenant pas à l’une de
-ces catégories à fonctionner comme directeur ou co-directeur de thèse.
-
-Langue de la
-thèse
-
-Art. 7 En principe, la thèse est rédigée en français. Toutefois, sur accord
-entre le candidat et le directeur de thèse, elle peut être rédigée dans l’une des
-autres langues officielles suisses (allemand ou italien) ou en anglais.
-4)
-
-5)
+dans les trois semestres à compter de son immatriculation ;
+c) qui échoue à l'examen préliminaire au sens de l'article 4, alinéa 3 ;
+d) ne satisfait pas aux exigences de l'article 4, alinéa 5 ;
+e) qui n’a pas présenté, 18 mois après l’acceptation de son projet de thèse par
+le Conseil des professeur-e-s, l’évolution de son projet à son comité de
+thèse ;
+f) qui n’a pas acquis, 18 mois après son immatriculation, l’ensemble des ECTS
+imposés par son contrat de passerelle (doctorat en Travail social) ;
+g) qui n’a pas remis à son comité de thèse un manuscrit dans un délai maximum
+de cinq ans à partir de son immatriculation ;
 
 2
-
-Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007 et A du
-24 février 2009 (FO 2009 N° 23)
-Teneur selon A du 29 mars 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
-27 septembre 2012 (FO 2012 N° 51) avec effet rétroactif au 18 septembre 2012
 
 416.331
+h) qui n’a pas remis à son comité de thèse un manuscrit révisé au terme du délai
+supplémentaire accordé au sens de l’article 8, alinéa 3 ;
+i) dont le manuscrit a fait l’objet d’un préavis négatif par le comité de thèse sans
+qu’un délai supplémentaire au sens de l’article 8, alinéa 3, lui ait été accordé ;
+j) la ou le candidat-e qui n’aura pas soutenu et/ou déposé la version définitive
+de sa thèse dans un délai d’un an après la remise du manuscrit.
+2
+
+L'élimination de la formation doctorale ne permet plus à la ou au candidat-e de
+viser un autre doctorat, tel que prévu à l'article premier du présent règlement.
+3
+
+Sauf dans le cas prévu à la lettre c ci-dessus, le décanat entend la ou le
+candidat-e avant de prononcer son élimination.
+Direction de thèse
+
+Art. 6 La directrice ou le directeur de thèse doit être choisi-e parmi les
+professeur-e-s ordinaires, les professeur-e-s assistant-e-s ou les maîtres
+d’enseignement et de recherche de l’Université de Neuchâtel. Le Conseil des
+professeurs, sur préavis du décanat, peut autoriser une personne n’appartenant
+pas à l’une de ces catégories à fonctionner comme directrice ou directeur ou codirectrice ou co-directeur de thèse.
+
+Langue de lathèse Art. 7
+
+En principe, la thèse est rédigée en français. Toutefois, sur accord
+entre la ou le candidat-e et le comité de thèse, elle peut être rédigée dans l’une
+des autres langues officielles suisses (allemand ou italien) ou en anglais.
+
 Remise du
 manuscrit et jury
 de thèse
 
-Art. 86) 1Dans un délai maximum de cinq ans à partir de son immatriculation,
-le doctorant doit remettre au directeur de thèse un manuscrit qui peut être ou
-bien un texte entièrement original, ou bien un résumé de résultats de ses
-travaux de recherche, accompagné dans ce cas d’articles prêts à la
-soumission, en cours d'évaluation, déjà publiés ou acceptés pour publication.
-Dans l’un ou l’autre cas, on parle ci-dessous du «manuscrit».
+Art. 8 1Dans un délai maximum de cinq ans à partir de son immatriculation, la
+ou le doctorant-e doit remettre au comité de thèse un manuscrit qui peut être ou
+bien un texte entièrement original, ou bien un résumé de résultats de ses travaux
+de recherche, accompagné dans ce cas d’articles prêts à la soumission, en
+cours d'évaluation, déjà publiés ou acceptés pour publication. Dans l’un ou
+l’autre cas, on parle ci-dessous du « manuscrit ».
 2
 
-Le directeur de thèse transmet au décanat un préavis sur l'achèvement du
-travail.
+Le comité de thèse transmet au décanat un préavis sur l'achèvement du travail.
+
 3
 
-Si le préavis est négatif, le candidat est éliminé de la filière de doctorat.
-Toutefois et pour autant que le directeur de thèse ne s’y oppose pas, un délai
-supplémentaire peut être accordé par le décanat.
+Si le préavis est négatif, la ou le candidat-e est éliminé-e de la formation
+doctorale. Toutefois et pour autant que le directeur de thèse ne s’y oppose pas,
+un délai supplémentaire peut être accordé par le décanat.
 4
 
-Si le préavis est positif, le directeur de thèse propose au Conseil des
-professeurs la composition du jury de thèse qui comprend quatre membres au
-moins, dont le directeur de thèse, un autre membre au moins du corps
-professoral de la faculté (qui endosse la fonction de président du jury), et au
-moins deux experts externes reconnus dans le domaine sur lequel porte la
-thèse. En principe, les experts externes doivent être titulaires d’un doctorat. A
-titre exceptionnel, le Conseil des professeurs peut donner le droit à une
+Si le préavis est positif, le comité de thèse propose au Conseil des professeurs
+la composition du jury de thèse qui comprend quatre membres au moins, dont
+la directrice ou le directeur de thèse, un autre membre au moins du corps
+professoral de la Faculté (qui endosse la fonction de président-e du jury), et au
+moins deux expert-e-s externes reconnu-e-s dans le domaine sur lequel porte
+la thèse. En principe, les expert-e-s externes doivent être titulaires d’un doctorat.
+À titre exceptionnel, le Conseil des professeurs peut donner le droit à une
 personne qui n’est pas titulaire d’un doctorat d’être membre du jury.
 Convocation et
 tâches du jury
 
-Art. 97) 1Le président du jury transmet le manuscrit aux membres du jury au
-minimum trois semaines avant la soutenance et désigne trois membres du jury
-au moins comme rapporteurs. Il doit y avoir au moins un rapport d’un membre
-interne à la faculté et au moins deux rapports de membres externes.
+Art. 9 1La ou le président-e du jury transmet le manuscrit aux membres de
+celui-ci au minimum trois semaines avant la soutenance et désigne trois
+membres du jury au moins comme rapporteurs. Il doit y avoir au moins un
+rapport d’un membre interne à la Faculté et au moins deux rapports de membres
+externes.
+La ou le président-e du jury décide de la date de la soutenance, d’entente avec
+la ou le candidat-e et les autres membres du jury. Elle ou il transmet l’information
+au secrétariat de la Faculté.
 2
 
-Le président du jury décide de la date de la soutenance, d’entente avec le
-candidat et les autres membres du jury. Il transmet l’information au secrétariat
-de la faculté.
 3
 
-Les membres du jury désignés rapporteurs font parvenir leur rapport au
-président du jury avant la soutenance.
+416.331
+3
+
+Les membres du jury désignés rapportrices ou rapporteurs font parvenir leur
+rapport à la ou au président-e du jury avant la soutenance.
 Soutenance de
-Art. 108) 1La soutenance de thèse est fixée seulement lorsque les rapports
+Art. 10 1La soutenance de thèse est fixée seulement lorsque les rapports
 thèse, manuscrit et permettent de conclure qu’il n’y a pas de modifications majeures à apporter au
 présentation
 manuscrit. Elle consiste en un examen oral, partant du manuscrit et s'étendant
 publique
 
-au domaine de travail du candidat. Elle est présidée par le président du jury et
-se déroule en présence de trois membres du jury au moins.
+au domaine de travail de la ou du candidat-e. Elle est présidée par la ou le
+président-e du jury et se déroule en présence de trois membres du jury au moins.
+
+Avec l’approbation du décanat, la doyenne ou le doyen peut dispenser un
+expert externe à l'Université d'être présent-e à la soutenance, mais aussi un ou
+plusieurs membre-s du jury. Elle ou il peut désigner alors un-e suppléant-e
+choisi-e dans le corps professoral de la Faculté et/ou accorder l’autorisation à
+un ou plusieurs membre-s du jury d’être présent-s par visioconférence.
 2
 
-Avec l'approbation du décanat, le doyen peut dispenser un expert externe à
-l'université d'être présent à la soutenance. Il peut désigner alors un suppléant
-choisi dans le corps professoral de la faculté.
 3
 
-A la suite de la soutenance, le président du jury fait parvenir au doyen, dans le
-délai d'une semaine, les rapports des membres du jury ainsi que le rapport
-relatif à la soutenance elle-même. Dans ce rapport, approuvé par tous les
-membres du jury, figure une appréciation du travail du candidat et de la
-soutenance de thèse. Le décanat autorise la présentation publique de la thèse,
-si le jury propose d’accepter le travail et considère la soutenance comme
-6)
-
-7)
-8)
-
-Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011, A du 25
-mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du 26 mars 2015 (FO
-2015 N° 40) avec effet au 14 septembre 2015
-Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
-Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du
-25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
-
-3
-
-416.331
-réussie. Si le jury juge la soutenance insuffisante, il peut demander au
-candidat de présenter des compléments au manuscrit. Le président du jury
-fixe, d’entente avec le directeur de thèse et le candidat, une date limite pour
-soumettre le manuscrit modifié et veille à ce que cette limite soit respectée. A
-défaut, les dispositions de l’article 5, alinéa 3 s’appliquent.
+À la suite de la soutenance, la ou le président-e du jury fait parvenir à la
+doyenne ou au doyen, dans le délai d'une semaine, les rapports des membres
+du jury ainsi que le rapport relatif à la soutenance elle-même. Dans ce rapport,
+approuvé par tous les membres du jury, figure une appréciation du travail de la
+ou du candidat-e et de la soutenance de thèse. Le décanat autorise la
+présentation publique de la thèse, si le jury propose d’accepter le travail et
+considère la soutenance comme réussie. Si le jury juge la soutenance
+insuffisante, il peut demander à la ou au candidat-e de présenter des
+compléments au manuscrit. La ou le président-e du jury fixe, d’entente avec la
+directrice ou le directeur de thèse et la ou le candidat-e, une date limite pour
+soumettre le manuscrit modifié et veille à ce que cette limite soit respectée. À
+défaut, l’article 5, alinéa 3, lettre j, s’applique.
 4
 
-Un exemplaire au moins du manuscrit corrigé doit être remis par le candidat
-au secrétariat de faculté et à l'institut dont il dépend.
+Un exemplaire au moins du manuscrit corrigé doit être remis par la ou le
+candidat-e au secrétariat de faculté et à l'institut dont elle ou il dépend.
 5
 
-Sur proposition du directeur de thèse, le doyen fixe la date de la présentation
-publique, présidée par lui-même ou par un membre du décanat.
+Sur proposition de la directrice ou du directeur de thèse, la doyenne ou le doyen
+fixe la date de la présentation publique, présidée par elle-même ou lui-même ou
+par un membre du décanat.
 Imprimatur
 
-Art. 119) 1A l’issue de la soutenance, le jury propose l'octroi de l'imprimatur,
-puis il adresse un bref rapport écrit au Conseil des professeurs pour décision.
+Art. 11 1À l’issue de la soutenance, le jury propose l'octroi de l'imprimatur, puis
+il adresse un bref rapport écrit au Conseil des professeurs pour décision.
 2
 
 Si la thèse est publiée in extenso, l'imprimatur doit apparaître sur chaque
-exemplaire de la thèse. Si la thèse est publiée sous forme d'articles,
-l'imprimatur doit être apposé au verso de la première page de couverture et la
-liste des publications doit apparaître au recto de la deuxième page de
-couverture, avec une mention de l'endroit où le texte complet de la thèse est
-déposé.
+exemplaire de la thèse. Si la thèse est publiée sous forme d'articles, l'imprimatur
+doit être apposé au verso de la première page de couverture et la liste des
+publications doit apparaître au recto de la deuxième page de couverture, avec
+une mention de l'endroit où le texte complet de la thèse est déposé.
 Forme et nombre
 d’exemplaires
 requis
 
 Art. 12 1La forme et le nombre d’exemplaires requis sont réglés par les
-dispositions sur le dépôt des thèses en vigueur dans l’université.
+dispositions sur le dépôt des thèses en vigueur dans l’Université.
 2
 
 L'impression peut être effectuée in extenso sur support papier, numérique,
 électronique ou sous forme d'un ou de plusieurs articles. Ces articles doivent
-représenter l'essentiel du travail de thèse. Le directeur de thèse est
-responsable du choix des articles.
+représenter l'essentiel du travail de thèse. La directrice ou le directeur de thèse
+est responsable du choix des articles.
+Les tirés à part sont réunis dans un dossier qui porte le titre, le nom de l’autrice
+ou de l'auteur et une note mentionnant qu'il s'agit d'une forme réduite de la thèse
+pour l'obtention du grade de docteur de l'Université de Neuchâtel.
 3
 
-Les tirés à part sont réunis dans un dossier qui porte le titre, le nom de
-l'auteur et une note mentionnant qu'il s'agit d'une forme réduite de la thèse
-pour l'obtention du grade de docteur de l'Université de Neuchâtel.
-Art. 12bis10) Le diplôme de doctorat est conféré après le dépôt de la thèse
-selon les modalités en vigueur. Il porte la date de l’imprimatur.
-Doctorat en
-cotutelle
-
-Art. 13 Les doctorats en cotutelle font l’objet d’une convention.
-
-Voie de recours
-
-Art. 14 Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours au rectorat, conformément à l'article 80 de la loi sur
-l'Université, du 5 novembre 2002.
-
-Entrée en vigueur, Art. 1511) 1Le présent règlement entre en vigueur le 1er juillet 2006.
-abrogation du droit
-2
-en vigueur,
-Le présent règlement abroge les articles 44 à 47 du règlement des examens
-dispositions
-de la faculté de droit et des sciences économiques, du 1er juillet 199912).
-transitoires et
-publication
-
-9)
-
-Teneur selon A du 24 février 2009 (FO 2009 N° 23) et A du 25 mars 2014 (FO 2014 N° 52)
-avec effet au 15 septembre 2014
-10)
-Introduit par A du 24 février 2009 (FO 2009 N° 23)
-11)
-Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011, A du 25
-mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du 26 mars 2015 (FO
-2015 N° 40) avec effet au 14 septembre 2015
-12)
-FO 1999 N° 85
+Octroi du diplôme
 
 4
 
 416.331
+Art. 13 Le diplôme de doctorat est conféré après le dépôt de la thèse selon les
+modalités en vigueur. Il porte la date de l’imprimatur.
+Doctorat en
+cotutelle
+
+Art. 14 Les doctorats en cotutelle font l’objet d’une convention.
+
+Voie de recours
+
+Art. 15 Les décisions prises en application du présent règlement peuvent faire
+l'objet d'un recours au sens des articles 98 et 99 de la LUNE.
+
+Entrée en vigueur, Art. 16 1Le présent règlement entre en vigueur le jour de la rentrée
+abrogation du droit académique 2021-2022, soit le 21 septembre 2021.
+en vigueur,
+2
+dispositions
+Il abroge le règlement du doctorat en Faculté des sciences économiques du 15
+transitoires et
+novembre
+20052).
+publication
 3
 
-Le présent règlement s’applique avec effet immédiat à tous les doctorants
-inscrits en faculté des sciences économiques.
-3bis
-
-Abrogé.
-
-3ter
-
-Les candidats immatriculés en doctorat en management avant la rentrée
-académique 2014-2015 peuvent choisir le nouveau titre dans la mesure où le
-sujet de thèse porte sur le journalisme et les médias, conformément à l’article
-1, alinéa 1, lettre h.
-3quater
-
-Les candidats immatriculés au doctorat en faculté des sciences
-économiques à la rentrée académique 2013-2014 peuvent prétendre à
-l’obtention d’une mention qui sera attribuée par le jury à l’issue de la
-soutenance (bien, très bien, très bien avec félicitations du jury), conformément
-à l’article 10, alinéa 3, du règlement du 15 novembre 2005 (Etat au 18
-septembre 2012). Ils doivent informer la faculté de leur choix au plus tard à la
-date de la soutenance de thèse.
+Les candidates et candidats immatriculé-e-s avant la rentrée académique 20182019 et avant la rentrée académique 2020-2021 peuvent choisir un nouveau
+titre dans la mesure où leur sujet de thèse porte, respectivement, sur les
+systèmes d’information ou sur journalisme et communication.
 4
+
+Les doctorant-e-s immatriculé-e-s avant le 21 septembre 2021 peuvent
+terminer leur cursus avec leur seul-e directrice ou directeur de thèse, soit avec
+un comité de thèse. Leur décision doit être communiquée, en accord avec la
+directrice ou le directeur de thèse en fonction, dès l’entrée en vigueur du
+nouveau règlement.
+5
+
+Les délais prévus aux articles 4, alinéa 3 et 5, alinéa 1, lettres b, e et f ne sont
+pas applicables aux doctorant-e-s immatriculé-e-s avant le 21 septembre 2021,
+qui restent soumis-e-s aux délais de 24 mois prévus par règlement du 15
+novembre 2015.
+6
 
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-Ratifié par le rectorat le 10 juillet 2006.
+Approuvé par le rectorat, le 27 septembre 2021
 
-Disposition transitoire à la modification du 26 mars 201513)
-Ce règlement s’applique aux doctorants en psychologie qui ont souhaité rester
-inscrits à la Faculté des sciences économiques et y obtenir le titre du doctorat
-en psychologie.
+2)
 
-13)
-
-FO 2015 N° 40
+FO 2006 N° 64
 
 5
