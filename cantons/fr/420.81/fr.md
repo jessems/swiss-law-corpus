@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.81"
 title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)"
 lang: "fr"
-version: "2020-09-22"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/6605/show_as_json"
+version: "2021-09-21"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/7024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6580"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statuts de l'Association du Centre professionnel cantonal (ACPC)
 
-du 05.07.2010 (version entrée en vigueur le 22.09.2020)
+du 05.07.2010 (version entrée en vigueur le 21.09.2021)
 
 # 1 Nom et siège
 
@@ -23,13 +23,22 @@ du 05.07.2010 (version entrée en vigueur le 22.09.2020)
 
 <sup>2</sup> L'Association a son siège à Fribourg.
 
-# 2 But
+# 2 But et membres
 
 ###### Art. 2
 
 <sup>1</sup> L'Association a pour but d'aider au développement de la formation professionnelle dans le canton de Fribourg, par la construction, l'entretien et l'exploitation des locaux et installations destinés à la formation professionnelle.
 
 <sup>2</sup> Elle détermine en particulier les dépenses visées à l'article 66 al. 1 de la loi du 13 décembre 2007 sur la formation professionnelle (ci-après: LFP).
+
+###### Art. 2a Membres (art. 11 LFP)
+
+<sup>1</sup> Les organisations du monde du travail désignées paritairement en application de l'article 11 alinéa 1 de la loi du 13 décembre 2007 sur la formation professionnelle (LFP) sont:
+
+- a) la Chambre de commerce et d'industrie du canton de Fribourg (CCIF);
+- b) l'Union patronale du canton de Fribourg (UPCF);
+- c) le Syndicat Syna, région Fribourg;
+- d) le Syndicat Unia, région Fribourg.
 
 # 3 Organes de l'Association
 
@@ -47,14 +56,16 @@ du 05.07.2010 (version entrée en vigueur le 22.09.2020)
 
 <sup>1</sup> …
 
-<sup>1a</sup> L'assemblée des délégué‑e‑s (ci-après: l'assemblée) se compose de vingt-six personnes élues par les représentants et représentantes de l'Etat ainsi que par les membres de l'Association des communes fribourgeoises, des associations patronales et des associations de travailleurs et travailleuses.
+<sup>1a</sup> L'assemblée des délégué‑e‑s (ci-après: l'assemblée) se compose d'au moins une personne nommée ou élue (ci-après: les délégué-e-s) par membre de l'Association. Le-a ou les représentant-e-s de l'ensemble des communes fribourgeoises sont élu-e-s par l'Association des communes fribourgeoises (ACF).
 
 <sup>1b</sup> Les délégué‑e‑s exercent le droit de vote au nom de leurs associations respectives. Les voix sont réparties de la manière suivante:
 
 - a) 6 voix pour l'Etat;
-- b) 12 voix pour l'Association des communes fribourgeoises;
-- c) 6 voix pour les associations patronales;
-- d) 2 voix pour les associations de travailleurs et travailleuses.
+- b) 12 voix pour l'ACF;
+- c) 6 voix pour les associations patronales, à raison de 3 chacune;
+- d) 2 voix pour les associations de travailleurs et travailleuses, à raison de 1 chacune.
+
+Si les membres sont représentés par plusieurs personnes lors des votes, ils annoncent la répartition de leur voix de manière coordonnée.
 
 <sup>2</sup> Elle est présidée d'office par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice dont dépend la formation professionnelle ou, à défaut, par une personne représentant l'Etat.
 
@@ -152,6 +163,8 @@ Les présents statuts ont été approuvés par le Conseil d'Etat le 17.08.2010.
 
 Les modifications du 17.06.2020 ont été approuvées par le Conseil d'Etat le 22.09.2020.
 
+Les modifications du 16.06.2021 ont été approuvées par le Conseil d'Etat le 21.09.2021.
+
 2010_084
 
 # Tableau des modifications – Par date d'adoption
@@ -187,6 +200,13 @@ Les modifications du 17.06.2020 ont été approuvées par le Conseil d'Etat le 2
 | 17.06.2020 | Art. 8 al. 2 | modifié | 22.09.2020 | 2020_117 |
 | 17.06.2020 | Art. 10 al. 1 | modifié | 22.09.2020 | 2020_117 |
 | 17.06.2020 | Art. 10a | introduit | 22.09.2020 | 2020_117 |
+| 16.06.2021 | Section 2 | modifié | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 2a | introduit | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 al. 1a | modifié | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 al. 1b | modifié | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 al. 1b, b) | modifié | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 al. 1b, c) | modifié | 21.09.2021 | 2021_174 |
+| 16.06.2021 | Art. 4 al. 1b, d) | modifié | 21.09.2021 | 2021_174 |
 
 # Tableau des modifications – Par article
 
@@ -195,12 +215,19 @@ Les modifications du 17.06.2020 ont été approuvées par le Conseil d'Etat le 2
 | Acte | acte de base | 05.07.2010 | 17.08.2010 | 2010_084 |
 | Titre de l'acte | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 1 al. 1 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Section 2 | modifié | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 2a | introduit | 16.06.2021 | 21.09.2021 | 2021_174 |
 | Art. 3 al. 1, a) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 3 al. 1, c) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Section 4 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 4 al. 1 | abrogé | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 4 al. 1a | introduit | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 al. 1a | modifié | 16.06.2021 | 21.09.2021 | 2021_174 |
 | Art. 4 al. 1b | introduit | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 al. 1b | modifié | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 4 al. 1b, b) | modifié | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 4 al. 1b, c) | modifié | 16.06.2021 | 21.09.2021 | 2021_174 |
+| Art. 4 al. 1b, d) | modifié | 16.06.2021 | 21.09.2021 | 2021_174 |
 | Art. 4 al. 3 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 5 al. 1 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
 | Art. 5 al. 2 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
