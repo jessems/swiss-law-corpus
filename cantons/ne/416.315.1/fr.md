@@ -1,293 +1,237 @@
 ---
 jurisdiction: "NE"
 number: "416.315.1"
-title: "Règlement d'études et d'examens du certificat d'études françaises et du diplôme pour l'enseignement du français langue étrangère de l'Université de Neuchâtel"
+title: "Règlement d’études et d’examens du Certificat de langue et civilisation françaises et du Diplôme de langue et civilisation françaises de l’Université de Neuchâtel"
 lang: "fr"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/61603/fr"
+version: "2021-09-21"
+source: "https://www.lexfind.ch/tolv/210241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11640"
 format: "pdf"
 ---
 
 416.315.1
-13
-juin
-2007
+26
+août
+2021
 
 Règlement
-d'études et d'examens du certificat d'études françaises
-et du diplôme pour l'enseignement du français
-langue étrangère de l'Université de Neuchâtel
+d’études et d’examens du Certificat de langue et
+civilisation françaises et du Diplôme de langue et
+civilisation françaises de l’Université de Neuchâtel
 
-Le Conseil de faculté de la faculté des lettres et sciences humaines,
-vu l’article 36, alinéa 2, lettre c, de la loi sur l’Université (LU), du 5 novembre
-20021);
-vu le règlement de l'Institut de langue et civilisation françaises (ILCF) de
-l'Université de Neuchâtel, du 13 juin 20072),
+État au
+21 septembre 2021
+
+Le Conseil de faculté de la Faculté des lettres et sciences humaines,
+vu l’article 32, alinéa 2, lettre c et 71, alinéa 2 de la loi sur l’Université de
+Neuchâtel (LUNE), du 2 novembre 20161),
 arrête:
 
-CHAPTIRE PREMIER
+CHAPITRE PREMIER
 Dispositions générales
 Objet
 
-Article premier
-d'obtention du:
+Article premier Le présent règlement fixe les conditions et la procédure
+d'obtention du :
+a) Certificat de langue et civilisation françaises (60 ECTS, niveau équivalent
+B2), intitulé ci-après « Certificat » ;
+b) Diplôme de langue et civilisation françaises (60 ECTS, niveau équivalent C1),
+intitulé ci-après « Diplôme ».
 
-1
-
-Le présent règlement fixe les conditions et la procédure
-
-a) certificat d'études françaises (ci-après: certificat);
-b) diplôme pour l'enseignement du français langue étrangère (ci-après:
-diplôme), consécutif à l'obtention du certificat.
 Organisation
 
-Art. 2 1Les cours préparant à l'obtention du certificat et du diplôme sont
+Art. 2 1Les cours préparant à l'obtention du Certificat et du Diplôme sont
 dispensés par l'Institut de langue et civilisation françaises (ILCF) et sont
-organisés annuellement, avec entrée au semestre d'automne et au semestre
-de printemps.
+organisés semestriellement, avec entrée au semestre d'automne ou au
+semestre de printemps.
 2
 
 Des tests de classement ont lieu en début de semestre. Ils permettent
 d'organiser l'enseignement.
 3
 
-Les autres cours organisés par l'ILCF, débouchant sur l'octroi de crédits
-ECTS sans être toutefois sanctionnés par l'un des titres susmentionnés, font
-l'objet de règlements particuliers.
+Les autres cours organisés par l'ILCF, débouchant sur l'octroi de crédits ECTS
+sans être toutefois sanctionnés par l'un des titres susmentionnés, font l'objet de
+règlements particuliers.
 Conditions
 d'admission
 
-Art. 3 1Sauf cas exceptionnel, dont le directeur de l'ILCF est juge, les
-étudiants de langue maternelle française ne sont admis ni au certificat, ni au
-diplôme.
+Art. 3 1Sauf cas exceptionnel, dont le directeur de l'ILCF est juge, les étudiante-s de langue maternelle française ne sont admis-e-s ni au Certificat, ni au
+Diplôme.
 2
 
-Pour être admis au certificat, le candidat doit:
+Pour être admis au Certificat, la candidate ou le candidat doit remplir les
+conditions d’admission à l’UniNE selon l’article 65, alinéa 1 LUNE ou être en
+possession d’une maturité professionnelle et attester un niveau B1 en français.
+3
 
-a) être en possession du titre requis pour l'admission à l'université, selon
-l'article 65, alinéa. 1, LU, ou d'un baccalauréat professionnel suisse ou
-étranger, ou titre jugé équivalent;
-b) avoir de bonnes notions de base en français oral et écrit de manière à
-comprendre et assimiler un enseignement donné exclusivement en français.
-FO 2008 No 14
-1)
-RSN 416.10
-2)
-RSN 416.315
+Pour être admis au Diplôme, la candidate ou le candidat doit remplir les
+conditions d’admission à l’UniNE selon l’article 65, alinéa 1 LUNE ou être en
+possession d’une maturité professionnelle et attester un niveau B2 en français.
+
+FO 2021 No 37
+1) RSN 416.100
 
 1
 
 416.315.1
-Il faut pouvoir justifier de plusieurs années d’études du français à l’école ou
-de connaissances équivalentes: le directeur est juge. Les débutants ne sont
-pas admis.
-3
-
-Pour être admis au diplôme, le candidat doit être titulaire du certificat ou d'un
-titre jugé équivalent. En outre, il doit être en possession du titre requis pour
-l'admission à l'Université. Une maturité professionnelle suisse ou un titre
-étranger jugé équivalent n'est pas suffisant.
-
 CHAPITRE 2
 Programme des études et des examens
 Durée des études
 et crédits ECTS
 
-Art. 4 1Le certificat comporte 60 crédits ECTS et se déroule sur deux
+Art. 4 1Le certificat est doté de 60 crédits ECTS et se déroule sur deux
 semestres.
 2
 
-Le diplôme comporte 60 crédits ECTS et se déroule sur deux semestres
-complémentaires après l'obtention du certificat.
+Le diplôme est doté de 60 crédits ECTS et se déroule sur deux semestres.
+
 Plans d'études
 
-Art. 5 Un plan d'études est adopté pour le certificat et le diplôme par le
-Conseil de faculté et soumis à ratification du rectorat. Les plans d'études
-précisent les conditions générales d'obtention du certificat et du diplôme, et
-déterminent notamment:
-a) les enseignements pour chacun des semestres, avec leur dotation en
-heures d'enseignement et en crédits ECTS;
-b) la forme et les modalités des examens ou des autres modes d'évaluation
-des connaissances et des compétences.
-
-Présence aux
-cours
-
-Art. 6
-
-1
-
-Une présence régulière aux cours est requise.
-
-2
-
-Pour pouvoir s'inscrire aux examens, une présence de 80% à tous les cours
-est nécessaire et est attestée par des contrôles de présence. Une présence
-inférieure ne pourrait être tolérée que pour de justes motifs présentés sans
-délai au directeur de l'ILCF.
+Art. 5 Un plan d'études est adopté pour le Certificat et le Diplôme par le Conseil
+de faculté et soumis au rectorat pour approbation. Les plans d'études précisent
+les conditions générales d'obtention du Certificat et du Diplôme, et déterminent
+notamment :
+a) les enseignements pour chacun des semestres, avec leur dotation en heures
+d'enseignement et en crédits ECTS ;
+b) la forme et les modalités des évaluations (examen de session oral ou écrit ou
+évaluation interne au sens du règlement d’études et d’examens de la
+Faculté).
 
 CHAPITRE 3
-Evaluations: organisation et conditions de réussite ou d’échec
+Modes d’évaluations, inscription aux cours et aux évaluations
 Modes
 d'évaluation
 
-Art. 7 1Pour chacun des enseignements prévus par les plans d'études, les
-connaissances et les compétences font l'objet d'une évaluation en principe
-sous forme d'un examen, écrit ou oral.
-L'évaluation peut également s'opérer, conformément aux plans d'études, par
-d'autres modes d'évaluation, comme des contrôles continus ou une attestation
-de participation à un séminaire, ou encore l’appréciation d'un travail de
-recherche rédigé par l’étudiant.
-
+Art. 6 1Chaque enseignement fait l’objet d’une évaluation (examen de session
+oral ou écrit ou évaluation interne) dont la forme est précisée dans les plans
+d’études et dans le descriptif des cours. Plusieurs enseignements peuvent faire
+l’objet d’une seule évaluation.
 2
+
+Tout examen est sanctionné par une note.
 
 3
 
-En principe, toute prestation d’études est sanctionnée par une note.
+Les évaluations internes sont organisées en cours de semestre et peuvent être
+sanctionnées par une note ou une appréciation « réussi » ou « échec ».
+Nombre de
+tentatives
 
-Contrôles continus Art. 8
+Art. 7 Une évaluation peut être passée trois fois au maximum, sous peine
+d’élimination.
 
-1
+Inscriptions aux
+enseignements et
+aux évaluations
 
-Les contrôles continus sont des tests intermédiaires d'évaluation,
-notés, effectués en cours de semestre. Les plans d'études précisent quels
-enseignements sont concernés.
+Art. 8 1L’inscription aux enseignements est obligatoire et doit avoir été
+effectuée au plus tard durant la quatrième semaine suivant le début de
+l’enseignement concerné.
+L’inscription à un enseignement engendre une inscription automatique à
+l’évaluation correspondante (évaluation interne ou examen de session).
+2
+
+L’examen est généralement passé à la session qui suit la fin de l’enseignement
+concerné mais peut l’être aussi à une session ultérieure, avec la possibilité de
+suivre à nouveau l’enseignement concerné.
+3
+
+Retrait d’un
+enseignement
+
+Art. 9 1Le retrait d’un enseignement est possible moyennant un avis écrit qui
+doit parvenir au secrétariat de l’ILCF au plus tard 21 jours avant la fin des cours.
+Le retrait d’un enseignement entraîne le retrait de l’évaluation correspondante,
+qui n’est possible que si aucune évaluation n’a encore été passée.
+2
+
+Répétition d’une
+évaluation
 
 2
 
-La note 1 est délivrée à l'étudiant absent à un contrôle continu, sans justes
-motifs. En cas de justes motifs acceptés par le directeur de l'ILCF, le contrôle
-2
+Art. 10 1La répétition d’un examen de session a lieu lors d’une session
+d’examens ultérieure.
 
 416.315.1
-continu concerné n'est pas compté dans le calcul de la moyenne au sens de
-l'article 12, alinéa 3.
-Examens et
-sessions
-d'examens
-
-Art. 9 1Les sessions d’examens ont lieu deux fois par année, au terme des
-semestres d’automne et de printemps. En outre, une session de rattrapage est
-organisée en septembre. Elle est destinée uniquement aux étudiants qui ont
-échoué à la session de la fin du semestre de printemps.
+La répétition d’une évaluation interne a lieu selon les modalités fixées dans les
+plans d’études (ou descriptif des cours).
 2
 
-Les examens du certificat doivent être passés au cours de la même session. Il
-en va de même pour les examens du diplôme.
+Absences pour
+justes motifs
+
+Art. 11 1Toute absence pour justes motifs à un examen de session ou à une
+évaluation interne doit être justifiée sans délai auprès du secrétariat de l’ILCF,
+sous peine d’échec.
+Seuls les justes motifs, tels que par ex. maladie, accident, décès d’un proche
+peuvent être admis.
+2
+
+Lorsque l’absence pour justes motifs à une évaluation interne est admise,
+l’enseignant-e fixe une nouvelle date d’évaluation d’entente avec l’étudiant-e.
 3
 
-Les demandes d’inscriptions aux examens doivent être présentées dans les
-délais et selon les modalités fixés par le directeur de l'ILCF, accompagnées
-des documents requis. Elles peuvent être refusées pour les raisons indiquées
-à l'article 6, alinéa 2.
-Travail de
-recherche
-
-Art. 10 Tout candidat au diplôme doit avoir déposé un travail de recherche au
-moment de son inscription aux examens. Le travail de recherche est considéré
-comme un examen écrit.
-
-Jury d’examens
-
-Art. 11 1Le jury des examens est constitué du titulaire de l’enseignement ou
-de son remplaçant ainsi que d’un membre du corps enseignant de l’ILCF
-2
-
-En cas de nécessité, des collaborateurs de l’enseignement et de la recherche
-peuvent faire partie du jury des examens.
-Notes
-
-Art. 12 1Les examens et les autres modes d'évaluation, notamment les
-contrôles continus, sont évalués par une note allant de 1 (minimum) à 6
-(maximum). La seule fraction admise est le demi-point.
-2
-
-Lorsque le présent règlement parle de moyennes de notes, celles-ci
-s'entendent au centième et sont, à l'exception de l'article 13, alinéas 2 et 3,
-arrondies au demi-point supérieur ou inférieur.
-3
-
-Pour les enseignements comportant un contrôle continu, une note finale est
-attribuée, correspondant à la moyenne obtenue aux contrôles continus durant
-l'année pour l'enseignement concerné. Cette note fait partie de la moyenne
-générale du certificat ou du diplôme.
 Conditions de
 réussite
 
-Art. 13 1Pour être admis aux examens oraux du certificat ou du diplôme, il
-faut obtenir la moyenne de 4 au moins à l'examen ou aux examens écrit(s).
+Art. 12 1Le Certificat et le Diplôme comprennent chacun six modules
+regroupant plusieurs enseignements.
+Toute évaluation au sein d’un module ayant obtenu une note inférieure à 4 ou
+la mention « échec » doit être répétée conformément à l’article 10. La meilleure
+des deux notes ainsi obtenue devient définitive et est prise en compte pour le
+calcul de la moyenne du module.
 2
 
-Pour obtenir le certificat, il faut atteindre la moyenne générale de 4 au moins
-pour l’ensemble des épreuves (écrites, orales et contrôles continus), la note de
-l'examen écrit étant affectée du coefficient 3.
+En dérogation à l’alinéa précédent, si le module peut être réussi au sens de
+l’alinéa 4, la dernière note insuffisante obtenue au sein du module ne doit pas
+nécessairement être répétée.
 3
 
-Pour obtenir le diplôme, il faut atteindre la moyenne générale de 4 au moins
-pour l’ensemble des épreuves (écrites, orales et contrôles continus).
 4
 
-Même si la moyenne générale requise par les alinéas 2 et 3 est atteinte, le
-candidat au certificat ou au diplôme échoue s’il obtient plus de deux fois la
-note 3 ou une seule note inférieure à 3.
+Un module est réussi si la moyenne des notes définitives qui le composent,
+pondérée par le nombre de crédits attribués aux enseignements, est de 4 au
+moins et si aucune évaluation n’a obtenu une note inférieure à 3 ou la mention
+« échec ». La moyenne d’un module est calculée au centième et n’est pas
+arrondie.
+5
+
+Le Certificat ou le Diplôme est obtenu lorsque les six modules sont réussis.
+
 Mention
 
-Art. 14 Le certificat ou le diplôme porte la mention «très bien» si la moyenne
-générale est d’au moins 5,5, la mention «bien» si elle est d’au moins 5.
+Art. 13 Le titre délivré porte la mention « excellent » si la moyenne générale
+est de 5,75 au moins, la mention « très bien » si la moyenne est de 5,5 au moins
+et la mention « bien » si la moyenne générale est de 5 au moins. Aucune
+mention n'est accordée si la moyenne est inférieure à 5.
 
-3
-
-416.315.1
 Validation des
 crédits
 
-Art. 15 Les crédits ECTS de chaque prestation d'études ne sont acquis
-qu'une fois remplies les conditions de réussite du ou des modes d'évaluation
-prévus pour cet enseignement.
+Art. 14 Les crédits ECTS de chaque prestation d'études ne sont acquis qu'une
+fois remplies les conditions de réussite prévues pour le module.
 
-Echec aux
-sessions
-d'examens du
-certificat ou du
-diplôme
+Obtention de la
+mention « échec »
 
-Art. 16 1En cas d’échec aux examens écrits ou oraux du certificat ou du
-diplôme, toute note égale ou supérieure à 5 reste acquise au candidat.
+Art. 15 Obtient la mention « échec » la ou le candidat-e qui :
+a) ne se présente pas, sans justes motifs, à une évaluation à laquelle elle ou il
+est inscrit-e ;
+b) ne réussit pas une évaluation non notée ;
+c) se rend coupable de fraude ou de plagiat.
 
-Situation d’échec
+Élimination de la
+formation
 
-Art. 17
-
-2
-
-Les notes obtenues par contrôle continu restent acquises au candidat, s'il le
-désire. Pour repasser les tests de contrôle continu, l'enseignement doit être
-suivi à nouveau.
-1
-
-Est en situation d’échec le candidat qui:
-
-a) n'a pas satisfait aux conditions de réussite indiquées à l'article 13;
-b) retire son inscription aux examens ou ne se présente pas à un examen
-sans raison impérieuse;
-c) se retire en cours de session sans raison impérieuse.
-2
-
-En cas de fraude, le candidat est réputé avoir échoué à tous les examens de
-la session. Tout cas de fraude, notamment le plagiat, doit être signalé au
-rectorat. Des sanctions supplémentaires allant jusqu’à l’exclusion du candidat
-peuvent être proposées par la faculté et décidées par le rectorat.
-Situation d’échec
-définitif
-
-Art. 18 Un candidat qui échoue 3 fois aux mêmes examens est considéré en
-situation d’échec définitif.
+Art. 16 Est éliminé-e de la formation la ou le candidat-e qui échoue 3 fois à la
+même évaluation ou qui ne satisfait pas aux conditions de l’article 12.
 
 Communication
 des résultats
 
-Art. 19
+Art. 17
 
 1
 
@@ -299,66 +243,53 @@ Chaque candidat aux examens reçoit communication de ses résultats sous
 forme d’un procès-verbal signé par le directeur.
 3
 
-Les procès-verbaux d’examens valent dans tous les cas décision au sens de
-la loi sur la procédure et la juridiction administratives (LPJA), du 21 juin 19793).
+416.315.1
+Les procès-verbaux d’examens valent dans tous les cas décision au sens de la
+loi cantonale sur la procédure et la juridiction administratives (LPJA)2).
+3
+
 Remise du titre
 
-Art. 20 Le certificat et le diplôme sont signés par le recteur de l’Université,
-par le doyen de la faculté et par le directeur de l'ILCF.
+Art. 18 Le Certificat et le Diplôme sont signés par le recteur de l’Université, par
+le doyen de la Faculté et par le directeur de l'ILCF.
 
 Attestations
 
-Art. 21 1Tout étudiant peut demander à passer un examen après un ou deux
-semestres. Il obtient alors une attestation du cours suivi.
+Art. 19 1Tout-e étudiant-e peut demander à passer l’un ou l’autre des examens
+et renoncer à l’obtention du titre.
+L’étudiant-e obtient une attestation qui mentionne la note obtenue à l'examen
+et le nombre de crédits dont est doté l'enseignement évalué. L'attestation est
+signée par le directeur de l'ILCF et le doyen de la Faculté.
 2
-
-L'attestation mentionne la note obtenue à l'examen et le nombre de crédits
-dont est doté l'enseignement évalué. L'attestation est signée par le directeur
-de l'ILCF et le doyen de la faculté.
-
-CHAPITRE 4
-Reconnaissances des titres
-Certificat et
-diplôme
-
-Art. 22 A la faculté des lettres et sciences humaines de l'Université de
-Neuchâtel, le certificat est reconnu comme pilier secondaire «français langue
-étrangère» à 40 crédits ECTS et le diplôme comme pilier principal renforcé
-«français langue étrangère» à 90 crédits ECTS du Baccalauréat universitaire
-
-3)
-
-4
-
-RSN 152.130
-
-416.315.1
-(Bachelor of Arts), pour autant que les conditions d'immatriculation à
-l'Université soient par ailleurs satisfaites.
-Avenant
-
-Art. 23 Les certifications reconnues sur le plan international auxquelles
-donne accès l'enseignement dispensé à l'Institut font l'objet d'un avenant.
 
 CHAPITRE 5
 Dispositions finales et transitoires
 Recours
 
-Art. 24 Les décisions prises en vertu du présent règlement peuvent faire
-l’objet d’un recours au rectorat conformément à l’article 80 de la loi sur
-l’Université, du 5 novembre 2002.
+Art. 20 1Les mesures prises en application du présent règlement font l’objet
+d’une décision du décanat.
+2
+
+Les décisions prises en application du présent règlement sont considérées
+comme des décisions de faculté au sens des articles 98 et 99 LUNE.
+Droit supplétif
+
+Art. 21 Les dispositions du règlement d’études et d’examens de la Faculté des
+lettres et sciences humaines s’appliquent à titre de droit supplétif.
 
 Abrogation
 
-Art. 25 Le présent règlement abroge et remplace le règlement d'études et
-d'examens de l'Institut de langue et civilisation françaises (ILCF) de l'Université
-de Neuchâtel, du 21 janvier 20054).
+Art. 22 Le présent règlement abroge et remplace le règlement du 13 juin
+20073).
 
 Entrée en vigueur
 et publication
 
-Art. 26 1Le présent règlement entre en vigueur au début de l'année
-académique 2007-2008, sous réserve de ratification par le rectorat.
+Art. 23 1Le présent règlement entre en vigueur au début de l'année
+académique 2021-2022, soit le 21 septembre 2021, sous réserve d’approbation
+par le rectorat. Il s’applique aussi aux étudiant-e-s qui ont entamé leur formation
+au semestre de printemps 2021 pour tous les enseignements non encore suivis
+avant son entrée en vigueur, sous réserve des dispositions transitoires ci-après.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -366,20 +297,17 @@ neuchâteloise.
 Dispositions
 transitoires
 
-Art. 27 1Les étudiants qui ont suivi deux semestres de cours ou plus selon les
-plans d'études en vigueur avant l'année académique 2007-2008 passent la
-session d'examens de décembre 2007 selon lesdits plans d'études. Il en va de
-même pour les étudiants qui ont suivi les cours durant le semestre d'été 20062007 et le semestre d'automne 2007-2008.
-2
+Art. 24 Les étudiant-e-s qui ont entamé leur formation au semestre de
+printemps 2021 sont soumis-e-s aux dispositions transitoires liées aux
+modifications des plans d’études de l’Institut ILCF, du 30 juin 2021, pour les
+enseignements déjà suivis avant l’entrée en vigueur du présent règlement.
 
-Dès la session d'examens de juin 2008, tous les étudiants passent les
-examens selon les nouveaux plans d'études en vigueur pour l'année
-académique 2007-2008.
+Approuvé par le rectorat, le 6 septembre 2021
 
-Règlement ratifié par le rectorat le 10 décembre 2007.
+2)
+3)
 
-4)
+4
 
-FO 2006 N° 8
-
-5
+RSN 152.130
+FO 2008 N° 14
