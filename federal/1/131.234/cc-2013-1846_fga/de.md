@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE)"
 short: "KV-GE"
 lang: "de"
-version: "2020-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20200917/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20200917-de-xml-1.xml"
+version: "2021-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20210921/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20210921-de-xml-2.xml"
 format: "akn"
 ---
 
 131.234
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Verfassung <br>der Republik und des Kantons Genf
 
 (KV-GE)
 
-vom 14. Oktober 2012 (Stand am 17. September 2020)[^2]
+vom 14. Oktober 2012 (Stand am 21. September 2021)[^2]
 
 **Präambel**
 
@@ -362,7 +362,7 @@ Das Recht auf unentgeltliche Nutzung des öffentlichen Grunds zur Sammlung von U
 
 <sup>3</sup> Berechtigt, in kommunalen Angelegenheiten zu wählen, abzustimmen sowie Initiativen und Referendumsbegehren zu unterzeichnen, sind die Personen mit ausländischem Bürgerrecht, die ihr achtzehntes Lebensjahr zurückgelegt haben und ihren rechtmässigen Wohnsitz seit mindestens acht Jahren in der Schweiz haben.
 
-<sup>4</sup> Die politischen Rechte von dauernd urteilsunfähigen Personen können durch Verfügung einer richterlichen Behörde entzogen werden.
+<sup>4</sup> …[^3]
 
 ###### Art. 49 Vorbereitung auf das Bürgerrecht
 
@@ -421,13 +421,13 @@ Die Stimmberechtigten der Gemeinde wählen:
 
 <sup>4</sup> Bei einer Vakanz während der Amtszeit wird innert kürzester Frist eine Ergänzungswahl durchgeführt. Das Gesetz kann Ausnahmen vorsehen.
 
-<sup>5</sup> Entspricht die Anzahl der Kandidierenden der Anzahl zu besetzender Sitze, so erfolgt die Besetzung in stiller Wahl. Diese Regel gilt nicht für den ersten Wahlgang der Wahlen für den Staatsrat und die Genfer Deputation in den Ständerat.[^3]
+<sup>5</sup> Entspricht die Anzahl der Kandidierenden der Anzahl zu besetzender Sitze, so erfolgt die Besetzung in stiller Wahl. Diese Regel gilt nicht für den ersten Wahlgang der Wahlen für den Staatsrat und die Genfer Deputation in den Ständerat.[^4]
 
 ## 3. Kapitel: Kantonale Volksinitiative
 
 ###### Art. 56 Verfassungsinitiative
 
-<sup>1</sup> Drei Prozent der Stimmberechtigten können dem Grossen Rat einen Vorschlag auf Totalrevision oder Teilrevision der Verfassung unterbreiten.[^4]
+<sup>1</sup> Drei Prozent der Stimmberechtigten können dem Grossen Rat einen Vorschlag auf Totalrevision oder Teilrevision der Verfassung unterbreiten.[^5]
 
 <sup>2</sup> Der Vorschlag kann die Form eines ausgearbeiteten Entwurfs (ausformulierte Initiative) oder einer allgemeinen Anregung haben, die nach der Formulierung für eine Verfassungsrevision geeignet sein kann (nicht ausformulierte Initiative). Eine teilweise formulierte Initiative gilt als nicht ausformulierte Initiative.
 
@@ -435,7 +435,7 @@ Die Stimmberechtigten der Gemeinde wählen:
 
 ###### Art. 57 Gesetzesinitiative
 
-<sup>1</sup> Zwei Prozent der Stimmberechtigten können dem Grossen Rat einen Gesetzesvorschlag in all jenen Bereichen unterbreiten, die in die Kompetenz seiner Mitglieder fallen.[^5]
+<sup>1</sup> Zwei Prozent der Stimmberechtigten können dem Grossen Rat einen Gesetzesvorschlag in all jenen Bereichen unterbreiten, die in die Kompetenz seiner Mitglieder fallen.[^6]
 
 <sup>2</sup> Die Gesetzesinitiative kann als ausformulierte oder nicht ausformulierte Initiative eingereicht werden. Eine teilweise formulierte Initiative gilt als nicht ausformulierte Initiative.
 
@@ -507,7 +507,7 @@ Verfassungsrevisionen sind den Stimmberechtigten obligatorisch zur Abstimmung zu
 
 ###### Art. 67 Fakultatives Referendum
 
-<sup>1</sup> Gesetze sowie andere Erlasse des Grossen Rates, die Ausgaben vorsehen, werden den Stimmberechtigten zur Abstimmung unterbreitet, wenn zwei Prozent der Stimmberechtigten das Referendum ergreifen.[^6]
+<sup>1</sup> Gesetze sowie andere Erlasse des Grossen Rates, die Ausgaben vorsehen, werden den Stimmberechtigten zur Abstimmung unterbreitet, wenn zwei Prozent der Stimmberechtigten das Referendum ergreifen.[^7]
 
 <sup>2</sup>
 
@@ -544,7 +544,7 @@ Vom Gemeinderat die Beratung eines bestimmten Gegenstands verlangen können:
 
 - a. 16 Prozent der Stimmberechtigten in den Gemeinden mit weniger als 5000 Stimmberechtigten;
 - b. 8 Prozent, aber mindestens 800 der Stimmberechtigten in den Gemeinden mit 5000 bis 30 000 Stimmberechtigten;
-- c. 4 Prozent, aber mindestens 2400 und höchstens 3200 der Stimmberechtigten in den Gemeinden mit mehr als 30 000 Stimmberechtigten.[^7]
+- c. 4 Prozent, aber mindestens 2400 und höchstens 3200 der Stimmberechtigten in den Gemeinden mit mehr als 30 000 Stimmberechtigten.[^8]
 
 <sup>2</sup> Das Gesetz bestimmt die Bereiche, in denen das Initiativrecht ausgeübt werden kann.
 
@@ -600,7 +600,7 @@ Beschlüsse der Gemeinderäte sind den Stimmberechtigten der Gemeinde zur Abstim
 
 - a. 16 Prozent der Stimmberechtigten in den Gemeinden mit weniger als 5000 Stimmberechtigten;
 - b. 8 Prozent, aber mindestens 800 der Stimmberechtigten in den Gemeinden mit 5000 bis 30 000 Stimmberechtigten;
-- c. 4 Prozent, aber mindestens 2400 und höchstens 3200 der Stimmberechtigten in den Gemeinden mit mehr als 30 000 Stimmberechtigten.[^8]
+- c. 4 Prozent, aber mindestens 2400 und höchstens 3200 der Stimmberechtigten in den Gemeinden mit mehr als 30 000 Stimmberechtigten.[^9]
 
 <sup>2</sup> Artikel 68 ist anwendbar.
 
@@ -800,7 +800,9 @@ Die Mitglieder des Staatsrats üben ihr Mandat frei aus. Sie legen ihre Verbindu
 
 <sup>1</sup> Der Staatsrat ist eine Kollegialbehörde.
 
-<sup>2</sup> Er ernennt eines seiner Mitglieder für die Legislaturperiode zur Präsidentin oder zum Präsidenten.
+<sup>2</sup> Er ernennt jedes Jahr eines seiner Mitglieder zur Präsidentin oder zum Präsidenten und zur Vizepräsidentin oder zum Vizepräsidenten.[^10]
+
+<sup>3</sup> Die Wiederwahl für das Folgejahr ist ausgeschlossen. Die abtretende Präsidentin oder der abtretende Präsident kann nicht für das Folgejahr zur Vizepräsidentin oder zum Vizepräsidenten gewählt werden.[^11]
 
 ###### Art. 106 Departemente
 
@@ -808,7 +810,7 @@ Die Mitglieder des Staatsrats üben ihr Mandat frei aus. Sie legen ihre Verbindu
 
 <sup>2</sup> Jede Änderung der Zusammensetzung der Departemente ist dem Grossen Rat zur Genehmigung zu unterbreiten. Dieser fasst seinen Entscheid durch Resolution an der auf den Vorschlag des Staatsrats folgenden Sitzung.
 
-<sup>3</sup> Die Präsidentin oder der Präsident des Staatsrats leitet das Präsidialdepartement. Dieses Departement ist namentlich zuständig für die auswärtigen Beziehungen, die Beziehungen zum «Genève internationale» und die Kohärenz der Regierungstätigkeit.
+<sup>3</sup> …[^12]
 
 ### 4. Abschnitt: Zuständigkeiten
 
@@ -1190,7 +1192,17 @@ Der Staat beschafft seine Mittel namentlich aus:
 
 <sup>3</sup> Die Steuern der juristischen Personen sind so auszugestalten, dass die Wettbewerbsfähigkeit gewahrt wird und die Anstrengungen zur Sicherung und zum Ausbau der Vollbeschäftigung berücksichtigt werden.
 
-<sup>4</sup> Der Staat bekämpft den Steuerbetrug und die Steuerhinterziehung.
+<sup>4</sup> Der Staat handelt zugunsten einer Verringerung des interkantonalen Steuerwettbewerbs.[^13]
+
+<sup>5</sup> Der Staat bekämpft den Steuerbetrug und die Steuerhinterziehung.[^14]
+
+<sup>6</sup>
+
+Die kantonale Umsetzung der Steuerreformen des Bundes gehorcht folgenden Grundsätzen:
+
+- a. Aufrechterhaltung der Finanzierung des Service public und der Leistungen an die Bevölkerung;
+- b. Erhalt des kantonalen und kommunalen Steueraufkommens;
+- c. Verstärkung der Steuerprogression.[^15]
 
 ###### Art. 156 Schuldenbremse
 
@@ -1330,6 +1342,12 @@ Die kantonalen Behörden wenden sich mit allen ihnen zur Verfügung stehenden Mi
 
 <sup>2</sup> Das Betriebsdefizit der öffentlich-rechtlichen medizinischen Einrichtungen wird durch eine jährlich im Staatsbudget auszuweisende Subvention gedeckt.
 
+###### Art. 174A[^16] Genfer Institution zur häuslichen Pflege[^17]
+
+<sup>1</sup> Die Genfer Institution des öffentlichen Rechts zur häuslichen Pflege stellt Leistungen im Bereich der Hauspflege und der Selbstständigkeit von Personen sicher.
+
+<sup>2</sup> Das Betriebsdefizit der Institution wird durch eine jährliche Subvention zulasten des Staatsbudgets getragen.
+
 ###### Art. 175 Wahlfreiheit
 
 Der Staat gewährleistet die freie Wahl der medizinischen Fachperson.
@@ -1418,11 +1436,11 @@ Der Staat gewährleistet die Sicherheit und die öffentliche Ordnung.
 
 <sup>1</sup> Der Staat fördert eine qualitativ hochstehende, vielfältige, umweltverträgliche Landwirtschaft in nächster Nähe.
 
-<sup>2</sup> Er ergreift Massnahmen, um die Risiken, die mit der Verwendung von Pflanzenschutzmitteln verbunden sind, zu reduzieren. Er fördert die Entwicklung alternativer Methoden, mit denen die Verwendung dieser Mittel begrenzt werden kann, insbesondere durch eine wirtschaftliche oder technische Unterstützung.[^9]
+<sup>2</sup> Er ergreift Massnahmen, um die Risiken, die mit der Verwendung von Pflanzenschutzmitteln verbunden sind, zu reduzieren. Er fördert die Entwicklung alternativer Methoden, mit denen die Verwendung dieser Mittel begrenzt werden kann, insbesondere durch eine wirtschaftliche oder technische Unterstützung.[^18]
 
-<sup>3</sup> Er fördert landwirtschaftliche Produkte aus dem Kanton.[^10]
+<sup>3</sup> Er fördert landwirtschaftliche Produkte aus dem Kanton.[^19]
 
-<sup>4</sup> Er unterstützt die Ausbildung und Beschäftigung in der Landwirtschaft.[^11]
+<sup>4</sup> Er unterstützt die Ausbildung und Beschäftigung in der Landwirtschaft.[^20]
 
 ###### Art. 188 Konsumentenschutz
 
@@ -1456,7 +1474,7 @@ Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsu
 
 <sup>4</sup> Eine selbstständige öffentlich-rechtliche Anstalt führt die öffentlichen Verkehrsbetriebe.
 
-###### Art. 191A[^12] Luftverkehr
+###### Art. 191A[^21] Luftverkehr
 
 <sup>1</sup> Der internationale Flughafen Genf ist eine öffentlich-rechtliche Anstalt.
 
@@ -1474,7 +1492,7 @@ Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsu
 
 <sup>3</sup> Der Staat kann Partnerschaften mit der Privatwirtschaft abschliessen.
 
-###### Art. 192A[^13] Seequerung
+###### Art. 192A[^22] Seequerung
 
 <sup>1</sup> Zur Bekämpfung der Verkehrsüberlastung, zur Förderung des Wohlstands der Region und zur Verbesserung der Lebensqualität verwirklicht der Kanton eine Seequerung, welche die Umfahrung von Genf vollendet.
 
@@ -1640,7 +1658,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 ### 13. Abschnitt: Kultur, kulturelles Erbe und Freizeit
 
-###### Art. 216[^14] Kunst und Kultur
+###### Art. 216[^23] Kunst und Kultur
 
 <sup>1</sup> Der Staat fördert das künstlerische und das kulturelle Schaffen. Er gewährleistet deren Vielfalt, Zugänglichkeit und Unterrichtung. Er fördert den kulturellen Austausch.
 
@@ -1688,7 +1706,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 <sup>1</sup> Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
 
-<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^15]
+<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^24]
 
 ###### Art. 223 Amtsgeheimnis
 
@@ -1731,6 +1749,8 @@ Artikel 131 gilt sinngemäss für die interne Kontrolle und Revision sowie für 
 <sup>1</sup> Bis zum Erlass eines Ausführungsgesetzes kann die für den Erwachsenenschutz zuständige richterliche Behörde die politischen Rechte gestützt auf Artikel 48 Absatz 4 entziehen. Sie entscheidet über den Umfang des Entzugs.
 
 <sup>2</sup> Personen, denen die politischen Rechte vor dem Inkrafttreten dieser Verfassung entzogen worden sind, bleiben bis zu einer Verfügung einer richterlichen Behörde, aber längstens während drei Jahren ohne politische Rechte. Sie können sich jederzeit an die Behörde nach dem vorangehenden Absatz oder an die im Ausführungsgesetz bestimmte richterliche Behörde wenden, die über den weiteren Entzug der politischen Rechte und gegebenenfalls dessen Umfang entscheiden wird.
+
+<sup>3</sup> Personen, denen die politischen Rechte bei Inkrafttreten des Verfassungsgesetzes vom 29. November 2020 entzogen waren, erhalten diese unverzüglich zurück.[^25]
 
 ###### Art. 229 Übergangsbestimmung zu Art. 56–64 und 71–76 <br>(Volksinitiativen)
 
@@ -2221,6 +2241,11 @@ Petition 33
 
 Pflanzenschutzmittel 187<sup>2</sup>
 
+Pflege
+
+- – medizinische Einrichtungen 174
+- – Hauspflege 174A
+
 Planung 134, 135, 152, 171
 
 Polizei 112
@@ -2536,16 +2561,26 @@ Zusammenarbeit
 
 [^1]: Der Text in der französischen Originalsprache findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 [^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-[^3]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 22. Okt. 2016. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 4, 2017 5849).
-[^4]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
+[^3]: Aufgehoben in der Volksabstimmung vom 29. Nov. 2020, mit Wirkung seit 19. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 2, 1414).
+[^4]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 22. Okt. 2016. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 4, 2017 5849).
 [^5]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
 [^6]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
 [^7]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
 [^8]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
-[^9]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^10]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^11]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^12]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^13]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
-[^14]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5 147).
-[^15]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
+[^9]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
+[^10]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^11]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^12]: Aufgehoben in der Volksabstimmung vom 27. Sept. 2020, mit Wirkung seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^13]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^14]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^15]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^16]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^17]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^18]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^19]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^20]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^21]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^22]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
+[^23]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5 147).
+[^24]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
+[^25]: Angenommen in der Volksabstimmung vom 29. Nov. 2020, in Kraft seit 19. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 2, 1414).
