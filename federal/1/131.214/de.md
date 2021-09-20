@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Verfassung des Kantons Uri, vom 28. Oktober 1984"
 lang: "de"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20200311/de/xml/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20200311-de-xml-1.xml"
+version: "2021-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20210921/de/xml/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20210921-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Uri
 
-vom 28. Oktober 1984 (Stand am 11. März 2020)[^1]
+vom 28. Oktober 1984 (Stand am 21. September 2021)[^1]
 
 Im Namen Gottes!
 
@@ -23,7 +23,7 @@ das sich in seiner grossen Mehrheit zum christlichen Glauben bekennt, gibt sich,
 
 die folgende Verfassung:
 
-# 1 1. Kapitel: Grundsätze
+# 1. Kapitel: Grundsätze
 
 ###### Art. 1 Souveränität
 
@@ -33,7 +33,7 @@ die folgende Verfassung:
 
 ###### Art. 2 Staatsziele
 
-Der Kanton und die Gemeinden streben insbesondere an,
+Der Kanton und die Gemeinden streben insbesondere an:
 
 - a. eine gerechte Ordnung für das friedliche Zusammenleben der Menschen zu schaffen;
 - b. Rechte und Freiheiten des Einzelnen und der Familie zu schützen und Grundlagen für deren Verwirklichung bereitzustellen;
@@ -61,7 +61,7 @@ Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körperschafte
 
 Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, sind voll zu entschädigen.
 
-# 2 2. Kapitel: Staat und Kirche
+# 2. Kapitel: Staat und Kirche
 
 ###### Art. 7 Landeskirchen
 
@@ -87,7 +87,7 @@ Jede Landeskirche hat innert fünf Jahren dem Regierungsrat ein Organisationssta
 
 Die Landeskirchen oder ihre Kirchgemeinden sind befugt, im Rahmen der kantonalen Gesetzgebung Steuern zu erheben.
 
-# 3 3. Kapitel: Grundrechte und Pflichten
+# 3. Kapitel: Grundrechte und Pflichten
 
 ###### Art. 10 Menschenwürde
 
@@ -139,9 +139,9 @@ Grundrechte verpflichten alle Organe des Kantons, der Gemeinden und der übrigen
 
 Jeder hat seine gesetzlichen Pflichten dem Staat und der Allgemeinheit gegenüber zu erfüllen.
 
-# 4 4. Kapitel: Politische Rechte und Pflichten
+# 4. Kapitel: Politische Rechte und Pflichten
 
-## 4.1 1. Abschnitt: Stimmrecht
+## 1. Abschnitt: Stimmrecht
 
 ###### Art. 17 Stimm- und Wahlrecht. <br>a. allgemein
 
@@ -167,7 +167,7 @@ Das Stimmrecht in Angelegenheiten der Korporationen und der Korporationsbürgerg
 
 Die Teilnahme an den Abstimmungen und Wahlen und an den Gemeindeversammlungen ist Bürgerpflicht.
 
-## 4.2 2. Abschnitt: Volkswahlen
+## 2. Abschnitt: Volkswahlen
 
 ###### Art. 21 Obligatorische Volkswahl. <br>a. kantonale
 
@@ -179,13 +179,13 @@ Die Stimmberechtigten wählen:
 - d.[^3] das Landgericht;
 - e.[^4] das Obergericht.
 
-###### Art. 22[^5] b. ...
+###### Art. 22[^5] b. …
 
 ###### Art. 23[^6] Obligatorische Volkswahl. <br>c. in der Gemeinde
 
 Die Stimmberechtigten der Gemeinde wählen die Landräte, ihre verfassungsmässigen Organe sowie die in der Gemeindeordnung[^7] vorgesehenen Behörden und Angestellten.
 
-## 4.3 3. Abschnitt: Volksabstimmungen
+## 3. Abschnitt: Volksabstimmungen
 
 ###### Art. 24 Obligatorische Volksabstimmung des Kantons
 
@@ -241,19 +241,19 @@ Volksreferenden sind zulässig gegen:
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen für kantonale Volksinitiativen.
 
-## 4.4 4. Abschnitt: Abstimmungsordnung
+## 4. Abschnitt: Abstimmungsordnung
 
 ###### Art. 30 Wahlen und Abstimmungen
 
 <sup>1</sup> Wahlen und Abstimmungen des Kantons werden an der Urne getroffen.[^15]
 
-<sup>2</sup> ...[^16] Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.[^17]
+<sup>2</sup> …[^16] Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.[^17]
 
 <sup>3</sup> Das Gemeindegesetz regelt die Abstimmungen und Wahlen der Gemeinden.[^18]
 
-# 5 5. Kapitel: Öffentliche Aufgaben
+# 5. Kapitel: Öffentliche Aufgaben
 
-## 5.1 1. Abschnitt: Grundsätze
+## 1. Abschnitt: Grundsätze
 
 ###### Art. 31 Zusammenarbeit
 
@@ -265,7 +265,7 @@ Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körperschafte
 
 <sup>2</sup> Das Enteignungsrecht steht dem Kanton, den Gemeinden, den Gemeindeverbänden und den Korporationen zu.
 
-## 5.2 2. Abschnitt: Bildungswesen und Kulturpflege
+## 2. Abschnitt: Bildungswesen und Kulturpflege
 
 ###### Art. 33 Öffentliche Schulen
 
@@ -315,7 +315,7 @@ Der Kanton und die Gemeinden pflegen das heimatliche Kulturgut und fördern kün
 
 Die Gesetzgebung führt die Grundsätze über das Bildungswesen und insbesondere über die Dauer der obligatorischen Schulpflicht sowie über die Kulturpflege näher aus.
 
-## 5.3 3. Abschnitt: Sozialhilfe
+## 3. Abschnitt: Sozialhilfe
 
 ###### Art. 44 Aufgabenteilung
 
@@ -325,7 +325,7 @@ Die Gesetzgebung führt die Grundsätze über das Bildungswesen und insbesondere
 
 <sup>3</sup> Der Kanton kann eigene Sozialversicherungseinrichtungen schaffen.
 
-## 5.4 4. Abschnitt: Gesundheitswesen
+## 4. Abschnitt: Gesundheitswesen
 
 ###### Art. 45 Grundsatz
 
@@ -339,7 +339,7 @@ Die Gesetzgebung führt die Grundsätze über das Bildungswesen und insbesondere
 
 <sup>2</sup> Der Kanton gewährleistet den Betrieb des Kantonsspitals. Er kann weitere Kranken- und Pflegeheime unterstützen.
 
-## 5.5 5. Abschnitt: Lebensraum
+## 5. Abschnitt: Lebensraum
 
 ###### Art. 47 Raumplanung
 
@@ -369,7 +369,7 @@ Die Gesetzgebung führt die Grundsätze über das Bildungswesen und insbesondere
 
 <sup>4</sup> Wasserkräfte, die dem Kanton gehören, dürfen nur zur Nutzung verliehen werden, wenn sich der Kanton am Unternehmen des Beliehenen erheblich beteiligen kann.
 
-## 5.6 6. Abschnitt: Wirtschaft
+## 6. Abschnitt: Wirtschaft
 
 ###### Art. 51 Wirtschaftspolitik
 
@@ -407,7 +407,7 @@ Dem Kanton stehen das Salzregal, das Jagdregal und das Fischereiregal zu.
 
 <sup>3</sup> Die Gesetzgebungshoheit über das Bergregal verbleibt dem Kanton.
 
-## 5.7 7. Abschnitt: Finanzordnung
+## 7. Abschnitt: Finanzordnung
 
 ###### Art. 58 Finanzhaushalt
 
@@ -419,7 +419,9 @@ Dem Kanton stehen das Salzregal, das Jagdregal und das Fischereiregal zu.
 
 ###### Art. 59 Mittelbeschaffung
 
-<sup>1</sup> Der Kanton und die Gemeinden beschaffen sich die notwendigen Mittel durch
+<sup>1</sup>
+
+Der Kanton und die Gemeinden beschaffen sich die notwendigen Mittel durch:
 
 - a. die Erhebung von Steuern, Gebühren und Beiträgen;
 - b. die Erträgnisse des Vermögens und der Regalrechte;
@@ -443,9 +445,9 @@ Dem Kanton stehen das Salzregal, das Jagdregal und das Fischereiregal zu.
 
 Der Kanton stellt den Finanzausgleich zwischen den Einwohnergemeinden sicher. Diese können verpflichtet werden, Finanzausgleichsbeiträge zu leisten.
 
-# 6 6. Kapitel: Gliederung des Staates
+# 6. Kapitel: Gliederung des Staates
 
-## 6.1 1. Abschnitt: Kanton
+## 1. Abschnitt: Kanton
 
 ###### Art. 62 Gebiet
 
@@ -459,7 +461,7 @@ Der Kanton stellt den Finanzausgleich zwischen den Einwohnergemeinden sicher. Di
 
 <sup>2</sup> Der Landrat, der Regierungsrat und die obersten kantonalen Gerichte haben ihren Sitz in Altdorf.
 
-## 6.2 2. Abschnitt: Gemeinden
+## 2. Abschnitt: Gemeinden
 
 ###### Art. 64 Gemeindearten
 
@@ -518,7 +520,7 @@ Das Gemeindegesetz und die besondere Gesetzgebung regeln die Zweckverbände.
 
 Bestehende Zweckverbände gelten als genehmigt und anerkannt.
 
-## 6.3 3. Abschnitt: Korporationen
+## 3. Abschnitt: Korporationen
 
 ###### Art. 72 Rechtsnatur
 
@@ -538,9 +540,9 @@ Das Korporationsvermögen bleibt gewährleistet.
 
 Die Korporationen unterstützen den Kanton und die Gemeinden in deren Aufgabenerfüllung und helfen mit, die Staatsziele zu erreichen.
 
-# 7 7. Kapitel: Organisation und Zuständigkeiten des Staates
+# 7. Kapitel: Organisation und Zuständigkeiten des Staates
 
-## 7.1 1. Abschnitt: Grundsätze
+## 1. Abschnitt: Grundsätze
 
 ###### Art. 75 Gewaltenteilung
 
@@ -550,7 +552,9 @@ Rechtsetzende, vollziehende und rechtsprechende Gewalten sind getrennt.
 
 <sup>1</sup> Niemand darf gleichzeitig Mitglied des Landrates und des Regierungsrates sein. Landräte und Regierungsräte dürfen keinem Gericht angehören. Kein Richter darf gleichzeitig Mitglied zweier ordentlicher Gerichte sein.
 
-<sup>2</sup> Den Mitgliedern des Regierungsrates ist es untersagt,
+<sup>2</sup>
+
+Den Mitgliedern des Regierungsrates ist es untersagt:
 
 - a. Mitglied einer Gemeindebehörde zu sein;
 - b. dem Engeren Rat einer Korporation anzugehören;
@@ -623,9 +627,9 @@ Die Gesetzgebung regelt den Amtszwang.
 
 Die Behörden unterrichten die Öffentlichkeit über wichtige Probleme, Vorhaben und Beschlüsse, sofern nicht entgegenstehende Interessen überwiegen.
 
-## 7.2 2. Abschnitt: Der Kanton
+## 2. Abschnitt: Der Kanton
 
-### 7.2.1 1. Unterabschnitt: Der Landrat
+### 1. Unterabschnitt: Der Landrat
 
 ###### Art. 87 Stellung und Zusammensetzung
 
@@ -663,9 +667,11 @@ Die 64 Sitze verteilen sich auf die Einwohnergemeinden nach ihrer schweizerische
 
 <sup>2</sup> Für andere Vorschriften erlässt der Landrat Verordnungen, soweit die Gesetzgebung in der Sache nicht einer anderen Behörde zusteht.
 
+<sup>3</sup> Der Regierungsrat erlässt zeitlich befristete Noterlasse; diese sind so bald als möglich dem Landrat zu unterbreiten, der über ihre weitere Geltung und Befristung entscheidet.[^38]
+
 ###### Art. 91 Zuständigkeiten. <br>b. Finanzbeschlüsse
 
-Der Landrat
+Der Landrat:
 
 - a. beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue Ausgaben;
 - b. beschliesst den jährlichen Voranschlag;
@@ -677,26 +683,26 @@ Der Landrat wählt:
 
 - a. die Vorsteher und Stellvertreter der regierungsrätlichen Direktionen, auf Vorschlag des Regierungsrates;
 - b. den Erziehungsrat, ausser dem Präsidenten;
-- c.[^38] ...
+- c.[^39] …
 - d. den Kommandanten des Urner Bataillons nach den Bundesvorschriften;
-- e.[^39] die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat vorbehalten ist;
-- f.[^40] den Bankrat.
+- e.[^40] die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat vorbehalten ist;
+- f.[^41] den Bankrat.
 
 ###### Art. 93 Zuständigkeiten. <br>d. weitere Zuständigkeiten
 
-Der Landrat
+Der Landrat:
 
 - a. genehmigt rechtsetzende Konkordate;
 - b. genehmigt die Rechenschaftsberichte des Regierungsrates und des Obergerichtes;
-- c. übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89<sup>bis</sup> und 93 Bundesverfassung[^41]);
-- d.[^42] ...
+- c. übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89<sup>bis</sup> und 93 Bundesverfassung[^42]);
+- d.[^43] …
 - e. übt das Begnadigungsrecht aus;
 - f. entscheidet Kompetenzkonflikte, soweit dafür nicht das Obergericht zuständig ist;
 - g. nimmt von regierungsrätlichen Planungen Kenntnis;
 - h. bewilligt Anleihen;
 - i. erfüllt weitere Aufgaben, die ihm die Gesetzgebung überträgt.
 
-### 7.2.2 2. Unterabschnitt: Der Regierungsrat und die Verwaltung
+### 2. Unterabschnitt: Der Regierungsrat und die Verwaltung
 
 ###### Art. 94 Regierungsrat. <br>a. Stellung und Zusammensetzung
 
@@ -720,14 +726,16 @@ Der Landrat
 
 <sup>1</sup> Der Regierungsrat bestimmt die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 
-<sup>2</sup> Der Regierungsrat hat im weitern
+<sup>2</sup>
+
+Der Regierungsrat hat im weitern:
 
 - a. den Kanton nach innen und aussen zu vertreten;
 - b. die öffentliche Ruhe, Ordnung und Sicherheit zu wahren;
 - c. die Beziehungen mit den Behörden des Bundes und anderer Kantone zu pflegen;
 - d. im Rahmen seiner Zuständigkeit rechtsgeschäftliche und vollziehende Konkordate abzuschliessen;
 - e. Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen sind;
-- f.[^43] im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen;
+- f.[^44] im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen;
 - g. dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit vorzulegen;
 - h. alle Staatsgeschäfte zu erledigen und alle Verfügungen zu treffen, die zu den Aufgaben einer Regierung gehören und nicht ausdrücklich einer anderen Behörde zugewiesen sind.
 
@@ -757,9 +765,9 @@ Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen, Gesetzen
 
 <sup>3</sup> Ausnahmsweise können privatrechtliche Organisationen mit der Erfüllung öffentlicher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der Rechtsschutz der Bürger sowie die Aufsicht durch den Regierungsrat sichergestellt sind.
 
-### 7.2.3 3. Unterabschnitt: Die richterlichen Behörden
+### 3. Unterabschnitt: Die richterlichen Behörden
 
-###### Art. 102[^44] Grundsatz
+###### Art. 102[^45] Grundsatz
 
 <sup>1</sup> Die richterlichen Behörden sind unabhängig und dem Gesetz und Recht verpflichtet.
 
@@ -767,38 +775,38 @@ Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen, Gesetzen
 
 <sup>3</sup> Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung soweit die Gesetzgebung ihnen solche überträgt.
 
-###### Art. 103[^45] Organisation, Aufgaben und Verfahren
+###### Art. 103[^46] Organisation, Aufgaben und Verfahren
 
 <sup>1</sup> Das Gesetz regelt die Organisation und die Zusammensetzung der richterlichen Behörden. Es kann für einzelne Gerichte Abteilungen und Kommissionen vorsehen.
 
-<sup>2</sup> Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und Verfahren in einer Verordnung zu regeln.[^46]
+<sup>2</sup> Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und Verfahren in einer Verordnung zu regeln.[^47]
 
-###### Art. 104[^47] Zivilgerichtsbarkeit
+###### Art. 104[^48] Zivilgerichtsbarkeit
 
 <sup>1</sup>
 
 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
 - a. die Schlichtungsbehörde;
-- b.[^48] die Landgerichtspräsidien;
-- c.[^49] das Landgericht;
-- d. das Obergericht.[^50]
+- b.[^49] die Landgerichtspräsidien;
+- c.[^50] das Landgericht;
+- d. das Obergericht.[^51]
 
 <sup>2</sup> Die Gesetzgebung kann bestimmte Zivilstreitigkeiten besonderen Organen zuweisen.
 
-<sup>3</sup> ...[^51]
+<sup>3</sup> …[^52]
 
-###### Art. 105[^52] Strafgerichtsbarkeit
+###### Art. 105[^53] Strafgerichtsbarkeit
 
 <sup>1</sup>
 
 Die Strafgerichtsbarkeit wird ausgeübt durch:
 
 - a. die Staatsanwaltschaft im Strafbefehlsverfahren;
-- b.[^53] Landgerichtspräsidium;
-- c.[^54] ...
-- d.[^55] das Landgericht;
-- e. das Obergericht.[^56]
+- b.[^54] Landgerichtspräsidium;
+- c.[^55] …
+- d.[^56] das Landgericht;
+- e. das Obergericht.[^57]
 
 <sup>2</sup>
 
@@ -810,26 +818,26 @@ Organe der Jugendstrafrechtspflege sind:
 
 <sup>3</sup> Die Gesetzgebung kann kantonale oder gemeindliche Behörden und Verwaltungsstellen ermächtigen, geringfügige Bussen auszufällen. Der Weiterzug an ein Gericht bleibt gewährleistet.
 
-###### Art. 105a[^57] Verwaltungsgerichtsbarkeit
+###### Art. 105a[^58] Verwaltungsgerichtsbarkeit
 
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
 - a. das Obergericht;
 - b. weitere Behörden und Organe, denen die Gesetzgebung Aufgaben der Verwaltungsrechtsprechung überträgt.
 
-## 7.3 3. Abschnitt: Die Gemeinden
+## 3. Abschnitt: Die Gemeinden
 
-### 7.3.1 1. Unterabschnitt: Allgemeine Bestimmungen
+### 1. Unterabschnitt: Allgemeine Bestimmungen
 
 ###### Art. 106 Selbständigkeit
 
-<sup>1</sup> Im Rahmen der Verfassung und der Gesetzgebung sind die Gemeinden befugt, sich selber zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten.[^58]
+<sup>1</sup> Im Rahmen der Verfassung und der Gesetzgebung sind die Gemeinden befugt, sich selber zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten.[^59]
 
 <sup>2</sup> Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 ###### Art. 107 Aufgaben
 
-<sup>1</sup> Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeindegesetz.[^59]
+<sup>1</sup> Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeindegesetz.[^60]
 
 <sup>2</sup> Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde, wie sie sich aus der Verfassung und dem Organisationsstatut ergeben.
 
@@ -837,7 +845,7 @@ Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
 <sup>4</sup> Die Aufgaben der Korporationsbürgergemeinden richten sich nach dem Recht der Korporationen.
 
-<sup>5</sup> Im Rahmen der Verfassung können die verschiedenen Gemeinden vertragliche Vereinbarungen über die Aufgabenteilung treffen. Solche Verträge bedürfen der Genehmigung des Regierungsrats, sofern es sich nicht um gleichartige Gemeinden handelt.[^60]
+<sup>5</sup> Im Rahmen der Verfassung können die verschiedenen Gemeinden vertragliche Vereinbarungen über die Aufgabenteilung treffen. Solche Verträge bedürfen der Genehmigung des Regierungsrats, sofern es sich nicht um gleichartige Gemeinden handelt.[^61]
 
 Übergangsbestimmung
 
@@ -847,9 +855,9 @@ Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
 ###### Art. 108 Organisation
 
-<sup>1</sup> Oberstes Organ der Gemeinde sind die Stimmberechtigen.[^61]
+<sup>1</sup> Oberstes Organ der Gemeinde sind die Stimmberechtigen.[^62]
 
-<sup>2</sup> Jede Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde einen Kirchenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat, gewählt werden.[^62]
+<sup>2</sup> Jede Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde einen Kirchenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat, gewählt werden.[^63]
 
 <sup>3</sup> Die Organisation der Korporationsbürgergemeinden richtet sich nach dem Recht der Korporationen.
 
@@ -857,51 +865,51 @@ Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
 Soweit weder die Verfassung noch die Gesetzgebung etwas anderes bestimmt, ist der Gemeinderat beziehungsweise der Kirchenrat oder der Ortsbürgerrat zuständig, für die Gemeinde zu handeln.
 
-###### Art. 109a[^63] Ausführungsrecht
+###### Art. 109a[^64] Ausführungsrecht
 
 Das Nähere bestimmt das Gemeindegesetz
 
-### 7.3.2 2. Unterabschnitt: Die Einwohnergemeinde
+### 2. Unterabschnitt: Die Einwohnergemeinde
 
-###### Art. 110 Zuständigkeit der Stimmberechtigten[^64]
+###### Art. 110 Zuständigkeit der Stimmberechtigten[^65]
 
 <sup>1</sup>
 
-Die Stimmberechtigten sind zuständig:[^65]
+Die Stimmberechtigten sind zuständig:[^66]
 
 - a. Rechtsvorschriften zu beschliessen;
 - b. den Voranschlag und die Rechnung der Gemeinde zu verabschieden;
 - c. die Abgaben der Gemeinde festzulegen;
-- d.[^66] ...
-- e.[^67] die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
+- d.[^67] …
+- e.[^68] die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
 - f. Ausscheidungsdekrete zu beschliessen;
 - g. Verträge über die Aufgabenteilung und die Vermögensausscheidung nach Artikel 107 zu beschliessen.
 
-<sup>2</sup> Die Befugnisse nach Absatz 1 sind nicht übertragbar, soweit die besondere Gesetzgebung nichts anderes bestimmt.[^68]
+<sup>2</sup> Die Befugnisse nach Absatz 1 sind nicht übertragbar, soweit die besondere Gesetzgebung nichts anderes bestimmt.[^69]
 
-<sup>3</sup> ...[^69]
+<sup>3</sup> …[^70]
 
-###### Art. 111[^70] Gemeinderat
+###### Art. 111[^71] Gemeinderat
 
 <sup>1</sup> Der Gemeinderat besteht aus dem Präsidium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 
 <sup>2</sup> Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-###### Art. 112[^71] Schulrat
+###### Art. 112[^72] Schulrat
 
 <sup>1</sup> Sofern die Gemeinde einen Schulrat einsetzt, besteht er aus dem Präsidium und <br>mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 
 <sup>2</sup> Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-###### Art. 113[^72] Sozialrat
+###### Art. 113[^73] Sozialrat
 
 <sup>1</sup> Sofern die Gemeinde einen Sozialrat einsetzt, besteht er aus dem Präsidium und <br>mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 
 <sup>2</sup> Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-### 7.3.3 3. Unterabschnitt: Die Kirchgemeinde
+### 3. Unterabschnitt: Die Kirchgemeinde
 
-###### Art. 114[^73] Zuständigkeit der Stimmberechtigten
+###### Art. 114[^74] Zuständigkeit der Stimmberechtigten
 
 <sup>1</sup> Die Stimmberechtigten haben die gleichen Befugnisse wie jene der Einwohnergemeinde, jedoch beschränkt auf kirchliche Angelegenheiten.
 
@@ -913,9 +921,9 @@ Die Stimmberechtigten sind zuständig:[^65]
 
 <sup>2</sup> Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
 
-### 7.3.4 4. Unterabschnitt: Die Ortsbürgergemeinde
+### 4. Unterabschnitt: Die Ortsbürgergemeinde
 
-###### Art. 116[^74] Zuständigkeit der Stimmberechtigten
+###### Art. 116[^75] Zuständigkeit der Stimmberechtigten
 
 <sup>1</sup> Die Stimmberechtigten haben die gleichen Befugnisse wie jene der Einwohnergemeinde, jedoch beschränkt auf die Angelegenheiten der Ortsbürgergemeinde.
 
@@ -927,7 +935,7 @@ Die Stimmberechtigten sind zuständig:[^65]
 
 <sup>2</sup> Er erfüllt die ihm durch das Ausscheidungsdekret zugewiesenen Aufgaben.
 
-## 7.4 4. Abschnitt: Die Korporationen
+## 4. Abschnitt: Die Korporationen
 
 ###### Art. 118 Selbständigkeit
 
@@ -935,7 +943,7 @@ Die Stimmberechtigten sind zuständig:[^65]
 
 <sup>2</sup> Das Handeln der Korporationen untersteht der Rechtskontrolle des Kantons.
 
-# 8 8. Kapitel: Verfassungsrevision
+# 8. Kapitel: Verfassungsrevision
 
 ###### Art. 119 Grundsatz
 
@@ -957,11 +965,11 @@ Der Regierungsrat kann Volksinitiativen, die zur Zeit des Inkrafttretens dieser 
 
 <sup>3</sup> Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
 
-# 9 9. Kapitel: Schluss- und Übergangsbestimmungen
+# 9. Kapitel: Schluss- und Übergangsbestimmungen
 
 ###### Art. 122 Aufhebung bisherigen Rechts
 
-Die Verfassung des Kantons Uri vom 6. Mai 1888[^75] wird aufgehoben.
+Die Verfassung des Kantons Uri vom 6. Mai 1888[^76] wird aufgehoben.
 
 ###### Art. 123 Inkrafttreten
 
@@ -979,7 +987,7 @@ Diese Verfassung tritt am 1. Januar 1985 in Kraft. Sie unterliegt der Gewährlei
 
 <sup>2</sup> Bestehende Behörden, die sich nicht mehr auf eine Verfassungsgrundlage stützen können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
 
-# 10 Sachregister
+# Sachregister
 
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
 
@@ -1233,6 +1241,8 @@ Landrat
 
 **Naturgewalten** Einrichtungen zum Schutz 48<sup>2</sup>
 
+**Noterlasse** 90<sup>3</sup>
+
 Obergericht
 
 - – als Strafgericht 105
@@ -1484,41 +1494,42 @@ Zweckverbände 71, 101<sup>2</sup>
 [^35]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 [^36]: Zweiter Satz angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 1. Okt. 2019 . Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 1 Abs. 2 147).
 [^37]: Angenommen in der Volksabstimmung vom 24. Sept. 1989, in Kraft seit 24. Sept. 1989. Gewährleistungsbeschluss vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
-[^38]: Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-[^39]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-[^40]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
-[^41]: [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999 (SR 101).
-[^42]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
-[^43]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
-[^44]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+[^38]: Angenommen in der Volksabstimmung vom 29. Nov. 2020, in Kraft seit 15. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 1, 1414).
+[^39]: Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+[^40]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+[^41]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
+[^42]: [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999 (SR 101).
+[^43]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+[^44]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
 [^45]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-[^46]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-[^47]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-[^48]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «b. die Landgerichtspräsidien Uri und Ursern;»
-[^49]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «c. die Landgerichte Uri und Ursern;»
-[^50]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-[^51]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-[^52]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-[^53]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «b. das Landgerichtsvizepräsidium Uri;»
-[^54]: Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «c. das Landgerichtspräsidium Ursern;»
-[^55]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «d. die Landgerichte Uri und Ursern;»
-[^56]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-[^57]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-[^58]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-[^59]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-[^60]: Zweiter Satz angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-[^61]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-[^62]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-[^63]: Eingefügt durch die Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^46]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+[^47]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+[^48]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+[^49]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «b. die Landgerichtspräsidien Uri und Ursern;»
+[^50]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «c. die Landgerichte Uri und Ursern;»
+[^51]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+[^52]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+[^53]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+[^54]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «b. das Landgerichtsvizepräsidium Uri;»
+[^55]: Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «c. das Landgerichtspräsidium Ursern;»
+[^56]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 1 3929). Bis zum 31.05.2023: «d. die Landgerichte Uri und Ursern;»
+[^57]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+[^58]: Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+[^59]: Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+[^60]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^61]: Zweiter Satz angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^62]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^63]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 [^64]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 [^65]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-[^66]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
-[^67]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-[^68]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-[^69]: Aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-[^70]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^66]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^67]: Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+[^68]: Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998. Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+[^69]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^70]: Aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 [^71]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 [^72]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 [^73]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
 [^74]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
-[^75]: [AB 1888 nach 108]
+[^75]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Juni 2017. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 1 1207).
+[^76]: [AB 1888 nach 108]

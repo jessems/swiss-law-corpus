@@ -4,18 +4,18 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Costituzione del Cantone di Uri, del 28 ottobre 1984"
 lang: "it"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20200311/it/xml/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20200311-it-xml-1.xml"
+version: "2021-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20210921/it/xml/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20210921-it-xml-5.xml"
 format: "akn"
 ---
 
 131.214
 
-Traduzione*[^1]*
+Traduzione[^1]
 
 Costituzione <br>del Cantone di Uri
 
-del 28 ottobre 1984 (Stato 11 marzo 2020) (Stato 11 marzo 2020)
+del 28 ottobre 1984 (Stato 21 settembre 2021)[^2]
 
 Nel nome di Dio!
 
@@ -147,7 +147,7 @@ Ognuno deve adempiere i suoi doveri legali nei confronti dello Stato e della col
 
 ###### Art. 17 Diritto di voto e eleggibilità.<br>a. in genere
 
-<sup>1</sup> Hanno diritto di voto gli Svizzeri d’ambo i sessi che hanno compiuto i 18 anni, risiedono nel Cantone di Uri e non sono interdetti per infermità o debolezza mentali.[^2]
+<sup>1</sup> Hanno diritto di voto gli Svizzeri d’ambo i sessi che hanno compiuto i 18 anni, risiedono nel Cantone di Uri e non sono interdetti per infermità o debolezza mentali.[^3]
 
 <sup>2</sup> In materia ecclesiale hanno diritto di voto soltanto i membri delle Chiese, in questioni di competenza dei Comuni patriziali, soltanto i patrizi.
 
@@ -178,12 +178,12 @@ Gli aventi diritto di voto eleggono:
 - a. i deputati al Consiglio degli Stati;
 - b. i membri del Consiglio di Stato;
 - c. il presidente (« landamano ») e il vicepresidente del Consiglio di Stato;
-- d.[^3] il Tribunale di primo grado;
-- e.[^4] i giudici del Tribunale d’appello.
+- d.[^4] il Tribunale di primo grado;
+- e.[^5] i giudici del Tribunale d’appello.
 
-###### Art. 22[^5] b. ...
+###### Art. 22[^6] b. ...
 
-###### Art. 23[^6] Elezione popolare obbligatoria.<br>c. a livello comunale
+###### Art. 23[^7] Elezione popolare obbligatoria.<br>c. a livello comunale
 
 Gli aventi diritto di voto del Comune eleggono i membri del Gran Consiglio e gli organi comunali previsti dalla Costituzione, nonché le autorità e gli impiegati previsti nel regolamento comunale.
 
@@ -195,15 +195,15 @@ Sottostanno obbligatoriamente a votazione popolare cantonale:
 
 - a. le modifiche della Costituzione;
 - b. le leggi cantonali;
-- c.[^7] le nuove spese del Cantone superiori a un milione di franchi;
-- d.[^8] le nuove spese del Cantone superiori a 100 000 franchi, se ricorrenti per almeno dieci anni;
+- c.[^8] le nuove spese del Cantone superiori a un milione di franchi;
+- d.[^9] le nuove spese del Cantone superiori a 100 000 franchi, se ricorrenti per almeno dieci anni;
 - e. le iniziative popolari cantonali sotto forma di progetto elaborato;
 - f. le iniziative popolari cantonali generiche non condivise dal Gran Consiglio. Le iniziative popolari per la revisione totale della Costituzione cantonale sono sempre sottoposte al voto del Popolo;
 - g. le iniziative popolari cantonali che chiedono la destituzione di un’autorità.
 
 ###### Art. 25 Votazione popolare facoltativa a livello cantonale
 
-<sup>1</sup> I referendum popolari sono sottoposti a votazione popolare a livello cantonale se sottoscritti da almeno 450 persone il cui diritto di voto sia stato accertato ufficialmente.[^9]
+<sup>1</sup> I referendum popolari sono sottoposti a votazione popolare a livello cantonale se sottoscritti da almeno 450 persone il cui diritto di voto sia stato accertato ufficialmente.[^10]
 
 <sup>2</sup>
 
@@ -211,15 +211,15 @@ Il referendum popolare è ammissibile contro:
 
 - a. le ordinanze;
 - b. i concordati del Gran Consiglio;
-- c.[^10] le nuove spese del Cantone superiori a 500 000 franchi;
-- d.[^11] le nuove spese del Cantone superiori a 50 000 franchi, se ricorrenti per almeno dieci anni;
+- c.[^11] le nuove spese del Cantone superiori a 500 000 franchi;
+- d.[^12] le nuove spese del Cantone superiori a 50 000 franchi, se ricorrenti per almeno dieci anni;
 - e. la concessione di importanti diritti d’acqua da parte del Cantone.
 
 <sup>3</sup> Il referendum popolare dev’essere depositato entro 90 giorni dalla pubblicazione del progetto contestato.
 
 <sup>4</sup> Il Gran Consiglio può, di moto proprio, sottoporre al voto del Popolo qualsiasi altra decisione.
 
-###### Art. 26[^12]
+###### Art. 26[^13]
 
 ###### Art. 27 Iniziativa popolare cantonale.<br>a. oggetto
 
@@ -231,7 +231,7 @@ Il referendum popolare è ammissibile contro:
 
 <sup>1</sup> Le iniziative popolari cantonali devono rivestire la forma di progetto elaborato o di proposta generica. Quelle che chiedono la revisione totale della Costituzione cantonale sono ammissibili soltanto sotto forma di proposta generica.
 
-<sup>2</sup> Le iniziative popolari cantonali devono rispettare l’unità della materia e non devono essere contrarie al diritto di rango superiore né, per ragioni obiettive, essere inattuabili o contenutisticamente indeterminate. Devono essere sottoscritte da almeno 600 persone il cui diritto di voto sia stato accertato ufficialmente.[^13]
+<sup>2</sup> Le iniziative popolari cantonali devono rispettare l’unità della materia e non devono essere contrarie al diritto di rango superiore né, per ragioni obiettive, essere inattuabili o contenutisticamente indeterminate. Devono essere sottoscritte da almeno 600 persone il cui diritto di voto sia stato accertato ufficialmente.[^14]
 
 <sup>3</sup> Le iniziative popolari cantonali devono essere sottoposte al voto del Popolo il più tardi un anno e mezzo dopo il loro deposito. Il Gran Consiglio può contrapporre loro un controprogetto.
 
@@ -247,11 +247,11 @@ Il referendum popolare è ammissibile contro:
 
 ###### Art. 30 Elezioni e votazioni
 
-<sup>1</sup> Le elezioni e le votazioni del Cantone si svolgono alle urne.[^14]
+<sup>1</sup> Le elezioni e le votazioni del Cantone si svolgono alle urne.[^15]
 
-<sup>2</sup> ...[^15] Le elezioni al Gran Consiglio secondo il sistema proporzionale si svolgono alle urne.[^16]
+<sup>2</sup> ...[^16] Le elezioni al Gran Consiglio secondo il sistema proporzionale si svolgono alle urne.[^17]
 
-<sup>3</sup> La legge comunale disciplina le votazioni e le elezioni dei Comuni.[^17]
+<sup>3</sup> La legge comunale disciplina le votazioni e le elezioni dei Comuni.[^18]
 
 # Capitolo 5: Compiti pubblici
 
@@ -273,7 +273,7 @@ Il Cantone, i Comuni e gli altri enti e istituti di diritto pubblico collaborano
 
 Il Cantone e i Comuni provvedono affinché tutti i fanciulli e gli adolescenti possano, secondo le loro capacità, ricevere un’istruzione adeguata in scuole pubbliche di base, medie superiori e professionali.
 
-###### Art. 34[^18] Scuole di base.<br>a. frequentazione
+###### Art. 34[^19] Scuole di base.<br>a. frequentazione
 
 La frequentazione della scuola di base è gratuita e obbligatoria, per quanto la legislazione non disponga altrimenti.
 
@@ -287,7 +287,7 @@ La frequentazione della scuola di base è gratuita e obbligatoria, per quanto la
 
 Il Cantone gestisce o sostiene scuole speciali e centri di accoglienza. Può esigere dai Comuni adeguate prestazioni.
 
-###### Art. 37[^19] Scuole materne
+###### Art. 37[^20] Scuole materne
 
 I Comuni gestiscono scuole materne.
 
@@ -359,7 +359,7 @@ La legislazione specifica i principi in materia di istruzione, in particolare ri
 
 <sup>1</sup> Nelle loro attività, il Cantone e i Comuni provvedono a proteggere l’essere umano, il suo ambiente e il suo spazio vitale.
 
-<sup>2</sup> Il Cantone emana prescrizioni sulla protezione dai grandi predatori e sulla limitazione e regolazione dei loro effettivi. È vietato favorire gli effettivi dei grandi predatori.[^20]
+<sup>2</sup> Il Cantone emana prescrizioni sulla protezione dai grandi predatori e sulla limitazione e regolazione dei loro effettivi. È vietato favorire gli effettivi dei grandi predatori.[^21]
 
 ###### Art. 50 Cose pubbliche
 
@@ -387,7 +387,7 @@ Il Cantone e i Comuni creano condizioni quadro favorevoli per l’agricoltura e 
 
 Il Cantone emana disposizioni per assicurare un esercizio ordinato delle attività economiche.
 
-###### Art. 54[^21] Banca cantonale
+###### Art. 54[^22] Banca cantonale
 
 <sup>1</sup> Il Cantone può gestire una banca cantonale. Ne garantisce gli impegni.
 
@@ -482,13 +482,13 @@ Nei limiti fissati dalla Costituzione, sono riconosciuti i seguenti tipi di Comu
 
 I Comuni sono enti autonomi di diritto pubblico.
 
-###### Art. 66 Modifiche territoriali e rettifiche di confine[^22]
+###### Art. 66 Modifiche territoriali e rettifiche di confine[^23]
 
-<sup>1</sup> Le modifiche territoriali e le rettifiche di confine sono rette dalla legge comunale.[^23]
+<sup>1</sup> Le modifiche territoriali e le rettifiche di confine sono rette dalla legge comunale.[^24]
 
 <sup>2</sup> Per le parrocchie fa stato lo Statuto ecclesiastico della Chiesa nazionale, per i Comuni corporativi, il diritto delle corporazioni.
 
-###### Art. 67[^24] Comuni politici
+###### Art. 67[^25] Comuni politici
 
 <sup>1</sup> Il Cantone di Uri è suddiviso in Comuni politici la cui esistenza è garantita nei limiti fissati dalla Costituzione e dalla legislazione.
 
@@ -504,7 +504,7 @@ Le parrocchie sono istituite e si organizzano secondo lo Statuto ecclesiastico d
 
 <sup>2</sup> I decreti istitutivi, che richiedono l’approvazione del Consiglio di Stato, devono indicare le linee fondamentali dell’organizzazione e i compiti dei Comuni patriziali.
 
-<sup>3</sup> Se un Comune politico è soppresso o si aggrega a un altro Comune politico, la soppressione o l’aggregazione valgono anche per i Comuni patriziali.[^25]
+<sup>3</sup> Se un Comune politico è soppresso o si aggrega a un altro Comune politico, la soppressione o l’aggregazione valgono anche per i Comuni patriziali.[^26]
 
 Disposizione transitoria
 
@@ -514,7 +514,7 @@ I decreti istitutivi esistenti sono riconosciuti come tali secondo il capoverso 
 
 I Comuni corporativi sono istituiti e si organizzano secondo il diritto delle corporazioni.
 
-###### Art. 71[^26] Consorzi
+###### Art. 71[^27] Consorzi
 
 La legge comunale e la legislazione particolare disciplinano i consorzi.
 
@@ -560,10 +560,10 @@ I membri del Consiglio di Stato non possono:
 
 - a. essere membri di un’autorità comunale;
 - b. appartenere al Consiglio esecutivo di una corporazione comunale;
-- c. [^27] essere dipendenti a tempo pieno del Cantone o di un Comune;
+- c. [^28] essere dipendenti a tempo pieno del Cantone o di un Comune;
 - d. fungere da avvocato dinanzi a un tribunale urano.
 
-<sup>3</sup> I dipendenti a tempo pieno del Cantone non possono essere membri del Gran Consiglio.[^28]
+<sup>3</sup> I dipendenti a tempo pieno del Cantone non possono essere membri del Gran Consiglio.[^29]
 
 ###### Art. 77 Incompatibilità per parentela
 
@@ -573,11 +573,11 @@ Non possono appartenere alla stessa autorità cantonale o comunale:
 
 - a. i coniugi, i partner registrati e le persone che convivono durevolmente in comunione di vita;
 - b. i parenti di primo e secondo grado;
-- c. i coniugi di parenti di primo o secondo grado, i partner registrati di parenti di primo o secondo grado e le persone che convivono durevolmente in comunione di vita con parenti di primo o secondo grado.[^29]
+- c. i coniugi di parenti di primo o secondo grado, i partner registrati di parenti di primo o secondo grado e le persone che convivono durevolmente in comunione di vita con parenti di primo o secondo grado.[^30]
 
 <sup>2</sup> La presente disposizione non si applica al Gran Consiglio.
 
-###### Art. 78[^30] Astensione obbligatoria
+###### Art. 78[^31] Astensione obbligatoria
 
 I membri delle autorità e i pubblici dipendenti devono astenersi nelle pratiche che li concernono direttamente.
 
@@ -591,7 +591,7 @@ I membri delle autorità e i pubblici dipendenti devono astenersi nelle pratiche
 
 <sup>1</sup> Un’autorità è in numero legale se più della metà dei suoi membri, ma almeno tre sono presenti.
 
-<sup>2</sup> Sono salve le disposizioni della legge sull’organizzazione giudiziaria, nonché i casi di astensione o ricusazione previsti dalla legge.[^31]
+<sup>2</sup> Sono salve le disposizioni della legge sull’organizzazione giudiziaria, nonché i casi di astensione o ricusazione previsti dalla legge.[^32]
 
 ###### Art. 81 Decisioni
 
@@ -599,15 +599,15 @@ I membri delle autorità e i pubblici dipendenti devono astenersi nelle pratiche
 
 <sup>2</sup> I presidenti non votano, tranne nelle elezioni. In caso di parità di voti, decidono. Nelle elezioni, in caso di parità di voti decide la sorte.
 
-###### Art. 82[^32] Giuramento
+###### Art. 82[^33] Giuramento
 
 Di regola, le autorità e i pubblici dipendenti cantonali devono prestare giuramento.
 
 ###### Art. 83 Durata delle funzioni
 
-<sup>1</sup> La durata delle funzioni delle autorità cantonali è di quattro anni, quella del landamano e del suo vice di due. La durata delle funzioni dei pubblici dipendenti cantonali eletti dal Popolo è pure di quattro anni, eccetto che il Gran Consiglio disponga altrimenti.[^33]
+<sup>1</sup> La durata delle funzioni delle autorità cantonali è di quattro anni, quella del landamano e del suo vice di due. La durata delle funzioni dei pubblici dipendenti cantonali eletti dal Popolo è pure di quattro anni, eccetto che il Gran Consiglio disponga altrimenti.[^34]
 
-<sup>2</sup> Per le autorità e i pubblici dipendenti comunali la durata delle funzioni è di due anni, eccetto che il regolamento comunale disponga altrimenti. Per certe categorie di dipendenti, il regolamento comunale può in particolare rinunciare alla rielezione periodica.[^34]
+<sup>2</sup> Per le autorità e i pubblici dipendenti comunali la durata delle funzioni è di due anni, eccetto che il regolamento comunale disponga altrimenti. Per certe categorie di dipendenti, il regolamento comunale può in particolare rinunciare alla rielezione periodica.[^35]
 
 <sup>3</sup> Sono fatti salvi i provvedimenti disciplinari.
 
@@ -641,7 +641,7 @@ Le autorità informano il pubblico su problemi, progetti e decisioni importanti,
 
 ###### Art. 88 Elezione
 
-<sup>1</sup> Ogni Comune politico elegge tanti deputati quanti gli spettano. Nei Comuni cui spettano cinque o più deputati, si applica il sistema proporzionale, negli altri, il sistema maggioritario.[^35] La legge disciplina i particolari.[^36]
+<sup>1</sup> Ogni Comune politico elegge tanti deputati quanti gli spettano. Nei Comuni cui spettano cinque o più deputati, si applica il sistema proporzionale, negli altri, il sistema maggioritario.[^36] La legge disciplina i particolari.[^37]
 
 Disposizione transitoria
 
@@ -669,6 +669,8 @@ I 64 seggi sono ripartiti fra i Comuni politici secondo la loro popolazione sviz
 
 <sup>2</sup> Per prescrizioni d’altro genere, il Gran Consiglio emana ordinanze, eccetto che la legislazione in materia non competa a un’altra autorità.
 
+<sup>3</sup> Il Consiglio di Stato emana atti normativi di emergenza, di durata limitata; essi devono essere sottoposti appena possibile al Gran Consiglio, che decide se e fin quando occorra mantenerli in vigore.[^38]
+
 ###### Art. 91 Competenze.<br>b. decisioni in materia finanziaria
 
 Il Gran Consiglio:
@@ -683,10 +685,10 @@ Il Gran Consiglio elegge:
 
 - a. i capi delle direzioni del Consiglio di Stato e i loro supplenti, su proposta del Consiglio di Stato;
 - b. il Consiglio dell’educazione, eccettuato il presidente;
-- c.[^37] ...
+- c.[^39] ...
 - d. il comandante del battaglione urano, conformemente alle prescrizioni federali;
-- e.[^38] i pubblici dipendenti del Cantone, per quanto non ne sia competente il Consiglio di Stato;
-- f.[^39] il Consiglio della Banca.
+- e.[^40] i pubblici dipendenti del Cantone, per quanto non ne sia competente il Consiglio di Stato;
+- f.[^41] il Consiglio della Banca.
 
 ###### Art. 93 Competenze.<br>d. altre competenze
 
@@ -694,8 +696,8 @@ Il Gran Consiglio:
 
 - a. approva i concordati che contengano norme di diritto;
 - b. approva i rendiconti del Consiglio di Stato e del Tribunale d’appello;
-- c. esercita i diritti di partecipazione che la Costituzione federale accorda ai Cantoni a livello federale (art. 86, 89, 89<sup>bis</sup> e 93 Cost.[^40]);
-- d.[^41] ...
+- c. esercita i diritti di partecipazione che la Costituzione federale accorda ai Cantoni a livello federale (art. 86, 89, 89<sup>bis</sup> e 93 Cost.[^42]);
+- d.[^43] ...
 - e. esercita il diritto di grazia;
 - f. risolve i conflitti di competenza, per quanto la decisione non competa al Tribunale d’appello;
 - g. prende atto delle pianificazioni del Consiglio di Stato;
@@ -735,7 +737,7 @@ Inoltre, il Consiglio di Stato:
 - c. cura i rapporti con le autorità federali e con quelle degli altri Cantoni;
 - d. conclude, nei limiti della sua competenza, concordati negoziali e concordati d’esecuzione;
 - e. procede a elezioni, per quanto non ne siano incaricati altri organi;
-- f.[^42] nei limiti fissati dalla legislazione, conferisce la cittadinanza cantonale,
+- f.[^44] nei limiti fissati dalla legislazione, conferisce la cittadinanza cantonale,
 - g. sottopone regolarmente al Gran Consiglio il bilancio preventivo, il conto di Stato e il rendiconto sull’attività governativa e amministrativa;
 - h. sbriga tutti gli affari di Stato e prende tutte le decisioni che rientrino nei compiti governativi e non siano espressamente assegnati a un’altra autorità.
 
@@ -767,7 +769,7 @@ Il Consiglio di Stato sottopone al Gran Consiglio disegni di modifica della Cost
 
 ### Sottosezione 3: Autorità giudiziarie
 
-###### Art. 102[^43] Principio
+###### Art. 102[^45] Principio
 
 <sup>1</sup> Le autorità giudiziarie sono indipendenti e tenute a rispettare la legge e il diritto.
 
@@ -775,38 +777,38 @@ Il Consiglio di Stato sottopone al Gran Consiglio disegni di modifica della Cost
 
 <sup>3</sup> Le autorità amministrative svolgono i compiti giudiziari affidati loro dalla legislazione.
 
-###### Art. 103[^44] Organizzazione, compiti e procedura
+###### Art. 103[^46] Organizzazione, compiti e procedura
 
 <sup>1</sup> La legge disciplina l’organizzazione e la composizione delle autorità giudiziarie. Per singoli tribunali può prevedere sezioni e commissioni.
 
-<sup>2</sup> Per quanto la legislazione non disponga altrimenti, le competenze e le procedure sono disciplinate mediante ordinanza.[^45]
+<sup>2</sup> Per quanto la legislazione non disponga altrimenti, le competenze e le procedure sono disciplinate mediante ordinanza.[^47]
 
-###### Art. 104[^46] Giurisdizione civile
+###### Art. 104[^48] Giurisdizione civile
 
 <sup>1</sup>
 
 La giustizia civile è amministrata da:
 
 - a. l’autorità di conciliazione;
-- b.[^47] le presidenze dei tribunali di primo grado;
-- c.[^48] il tribunale di primo grado;
-- d. il Tribunale d’appello.[^49]
+- b.[^49] le presidenze dei tribunali di primo grado;
+- c.[^50] il tribunale di primo grado;
+- d. il Tribunale d’appello.[^51]
 
 <sup>2</sup> La legge può attribuire a organi speciali il giudizio su determinate cause civili.
 
-<sup>3</sup> ... [^50]
+<sup>3</sup> ... [^52]
 
-###### Art. 105[^51] Giurisdizione penale
+###### Art. 105[^53] Giurisdizione penale
 
 <sup>1</sup>
 
 La giustizia penale è amministrata da:
 
 - a. il pubblico ministero, nella procedura del decreto d’accusa;
-- b.[^52] la presidenza del tribunale di primo grado;
-- c.[^53] ...
-- d.[^54] il tribunale di primo grado;
-- e. il Tribunale d’appello.[^55]
+- b.[^54] la presidenza del tribunale di primo grado;
+- c.[^55] ...
+- d.[^56] il tribunale di primo grado;
+- e. il Tribunale d’appello.[^57]
 
 <sup>2</sup>
 
@@ -818,7 +820,7 @@ Gli organi incaricati della giustizia penale minorile sono:
 
 <sup>3</sup> La legislazione può abilitare le autorità e i servizi amministrativi cantonali o comunali a infliggere multe di lieve entità. Permane garantito il diritto d’impugnazione in giudizio.
 
-###### Art. 105a[^56] Giurisdizione amministrativa
+###### Art. 105a[^58] Giurisdizione amministrativa
 
 La giustizia amministrativa è amministrata da:
 
@@ -831,13 +833,13 @@ La giustizia amministrativa è amministrata da:
 
 ###### Art. 106 Autonomia
 
-<sup>1</sup> Nei limiti fissati dalla Costituzione e dalla legislazione, i Comuni hanno facoltà di organizzarsi da sé, di scegliere le proprie autorità e i propri dipendenti, di adempiere a discrezione i propri compiti e di amministrare autonomamente le cose pubbliche comunali.[^57]
+<sup>1</sup> Nei limiti fissati dalla Costituzione e dalla legislazione, i Comuni hanno facoltà di organizzarsi da sé, di scegliere le proprie autorità e i propri dipendenti, di adempiere a discrezione i propri compiti e di amministrare autonomamente le cose pubbliche comunali.[^59]
 
 <sup>2</sup> I Comuni sottostanno alla vigilanza del Consiglio di Stato.
 
 ###### Art. 107 Compiti
 
-<sup>1</sup> I compiti dei Comuni politici sono retti dalla legge comunale.[^58]
+<sup>1</sup> I compiti dei Comuni politici sono retti dalla legge comunale.[^60]
 
 <sup>2</sup> Le parrocchie adempiono i compiti ecclesiastici comunali quali risultano dalla presente Costituzione e dallo Statuto ecclesiastico.
 
@@ -845,7 +847,7 @@ La giustizia amministrativa è amministrata da:
 
 <sup>4</sup> I compiti dei Comuni corporativi sono retti dal diritto delle corporazioni.
 
-<sup>5</sup> Nei limiti fissati dalla presente Costituzione, i diversi Comuni possono concludere accordi contrattuali relativi alla ripartizione dei compiti. Tali contratti richiedono l’approvazione del Consiglio di Stato, sempre che non si tratti di Comuni dello stesso tipo.[^59]
+<sup>5</sup> Nei limiti fissati dalla presente Costituzione, i diversi Comuni possono concludere accordi contrattuali relativi alla ripartizione dei compiti. Tali contratti richiedono l’approvazione del Consiglio di Stato, sempre che non si tratti di Comuni dello stesso tipo.[^61]
 
 Disposizione transitoria
 
@@ -855,9 +857,9 @@ Disposizione transitoria
 
 ###### Art. 108 Organizzazione
 
-<sup>1</sup> L’organo comunale supremo è costituito dagli aventi diritto di voto.[^60]
+<sup>1</sup> L’organo comunale supremo è costituito dagli aventi diritto di voto.[^62]
 
-<sup>2</sup> Ogni Comune politico ha un Municipio, ogni parrocchia un Consiglio parrocchiale e ogni Comune patriziale un Consiglio patriziale. Per compiti particolari possono essere elette altre autorità, segnatamente un Consiglio scolastico e un Consiglio sociale.[^61]
+<sup>2</sup> Ogni Comune politico ha un Municipio, ogni parrocchia un Consiglio parrocchiale e ogni Comune patriziale un Consiglio patriziale. Per compiti particolari possono essere elette altre autorità, segnatamente un Consiglio scolastico e un Consiglio sociale.[^63]
 
 <sup>3</sup> L’organizzazione dei Comuni corporativi è retta dal diritto delle corporazioni.
 
@@ -865,43 +867,43 @@ Disposizione transitoria
 
 Per quanto né la Costituzione né la legislazione dispongano altrimenti, il Municipio, il Consiglio parrocchiale e il Consiglio patriziale sono competenti ad agire in nome rispettivamente del Comune politico, della parrocchia e del Comune patriziale.
 
-###### Art. 109a[^62] Disposizioni d’esecuzione
+###### Art. 109a[^64] Disposizioni d’esecuzione
 
 La legge comunale disciplina i dettagli.
 
 ### Sottosezione 2: Comune politico
 
-###### Art. 110 Competenza degli aventi diritto di voto[^63]
+###### Art. 110 Competenza degli aventi diritto di voto[^65]
 
 <sup>1</sup>
 
-Gli aventi diritto di voto sono competenti per:[^64]
+Gli aventi diritto di voto sono competenti per:[^66]
 
 - a. deliberare norme di diritto;
 - b. approvare il bilancio preventivo e i conti del Comune;
 - c. stabilire i tributi del Comune;
-- d.[^65] ...
-- e.[^66] eleggere i membri del Gran Consiglio, il Municipio, il Consiglio scolastico e il Consiglio sociale nonché, se non vi è una parrocchia, il parroco o pastore locale;
+- d.[^67] ...
+- e.[^68] eleggere i membri del Gran Consiglio, il Municipio, il Consiglio scolastico e il Consiglio sociale nonché, se non vi è una parrocchia, il parroco o pastore locale;
 - f. deliberare i decreti istitutivi;
 - g. approvare gli accordi contrattuali relativi alla ripartizione dei compiti e al trasferimento di beni secondo l’articolo 107.
 
-<sup>2</sup> Le competenze di cui al capoverso 1 non possono essere delegate, per quanto la legislazione particolare non disponga altrimenti.[^67]
+<sup>2</sup> Le competenze di cui al capoverso 1 non possono essere delegate, per quanto la legislazione particolare non disponga altrimenti.[^69]
 
-<sup>3</sup> ...[^68]
+<sup>3</sup> ...[^70]
 
-###### Art. 111[^69] Municipio
+###### Art. 111[^71] Municipio
 
 <sup>1</sup> Il Municipio si compone del presidente e di almeno altri quattro membri. Il regolamento comunale precisa il numero dei membri.
 
 <sup>2</sup> La legge comunale e la legislazione particolare disciplinano i dettagli.
 
-###### Art. 112[^70] Consiglio scolastico
+###### Art. 112[^72] Consiglio scolastico
 
 <sup>1</sup> Sempre che il Comune istituisca un Consiglio scolastico, questo si compone del presidente e di almeno altri quattro membri. Il regolamento comunale determina il numero dei membri.
 
 <sup>2</sup> La legge comunale e la legislazione particolare disciplinano i dettagli.
 
-###### Art. 113[^71] Consiglio sociale
+###### Art. 113[^73] Consiglio sociale
 
 <sup>1</sup> Sempre che il Comune istituisca un Consiglio sociale, questo si compone del presidente e di almeno altri quattro membri. Il regolamento comunale precisa il numero dei membri.
 
@@ -909,7 +911,7 @@ Gli aventi diritto di voto sono competenti per:[^64]
 
 ### Sottosezione 3: Parrocchia
 
-###### Art. 114[^72] Competenza degli aventi diritto di voto
+###### Art. 114[^74] Competenza degli aventi diritto di voto
 
 <sup>1</sup> Gli aventi diritto di voto hanno le stesse attribuzioni del Comune politico, ma limitate alle questioni ecclesiastiche.
 
@@ -923,7 +925,7 @@ Gli aventi diritto di voto sono competenti per:[^64]
 
 ### Sottosezione 4: Comune patriziale
 
-###### Art. 116[^73] Competenza degli aventi diritto di voto
+###### Art. 116[^75] Competenza degli aventi diritto di voto
 
 <sup>1</sup> Gli aventi diritto di voto hanno le stesse attribuzioni del Comune politico, ma limitate alle questioni del Comune patriziale.
 
@@ -969,7 +971,7 @@ Il Consiglio di Stato può adattare redazionalmente al testo della presente Cost
 
 ###### Art. 122 Diritto previgente: abrogazione
 
-La Costituzione del Cantone di Uri del 6 maggio 1888[^74] è abrogata.
+La Costituzione del Cantone di Uri del 6 maggio 1888[^76] è abrogata.
 
 ###### Art. 123 Entrata in vigore
 
@@ -1523,6 +1525,10 @@ Elezioni 30 ss
 - – popolari 21 ss
 - – suppletive 84
 
+**Emergenza** 90
+
+- – atti normativi di 90
+
 **Entrata in funzione** 84
 
 **Espropriazione**
@@ -1917,77 +1923,79 @@ Voto
 - – elezione di 21 ss
 - – votazioni popolari 24 ss
 
-[^1]: Accettata nella votazione popolare del 28 ott. 1984, in vigore dal 1° gen. 1985 (Raccolta sistematica del diritto del Canton Uri, RB 1.1101). Garanzia dell’AF del 3 ott. 1985 (FF 1985 II 1216 art. 1 II 589). Dal testo originale tedesco.
-[^2]: Accettato nella votazione popolare del 5 mar. 1989, in vigore dal 5 mar. 1989. Garanzia dell’AF del 4 dic. 1989 (FF 1989 III 1516 art. 1 n. 1 III 644).
-[^3]: Accettata nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: lett. «d. i giudici del Tribunale d’appello.».
-[^4]: Accettata nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251).
-[^5]: Abrogato dalla votazione popolare del 25 nov. 2018, con effetto dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023 «b. a livello distrettuale. Gli aventi diritto di voto del distretto giudiziario di Uri eleggono i giudici del Tribunale di primo grado di Uri, quelli del distretto giudiziario di Ursern, i giudici del Tribunale di primo grado di Ursern.».
-[^6]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^7]: Accettata nella votazione popolare del 28 nov. 1993, in vigore dal 1° gen. 1994. Garanzia dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
+[^1]: Accettata nella votazione popolare del 28 ott. 1984, in vigore dal 1° gen. 1985 (Raccolta sistematica del diritto del Canton Uri, RB 1.1101). Garanzia dell’AF del 3 ott. 1985 (FF 1985 II 1216 art. 1 II 589). Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^3]: Accettato nella votazione popolare del 5 mar. 1989, in vigore dal 5 mar. 1989. Garanzia dell’AF del 4 dic. 1989 (FF 1989 III 1516 art. 1 n. 1 III 644).
+[^4]: Accettata nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: lett. «d. i giudici del Tribunale d’appello.».
+[^5]: Accettata nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251).
+[^6]: Abrogato dalla votazione popolare del 25 nov. 2018, con effetto dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023 «b. a livello distrettuale. Gli aventi diritto di voto del distretto giudiziario di Uri eleggono i giudici del Tribunale di primo grado di Uri, quelli del distretto giudiziario di Ursern, i giudici del Tribunale di primo grado di Ursern.».
+[^7]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 [^8]: Accettata nella votazione popolare del 28 nov. 1993, in vigore dal 1° gen. 1994. Garanzia dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
-[^9]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dal 1° ott. 1997. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-[^10]: Accettata nella votazione popolare del 28 nov. 1993, in vigore dal 1° gen. 1994. Garanzia dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
+[^9]: Accettata nella votazione popolare del 28 nov. 1993, in vigore dal 1° gen. 1994. Garanzia dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
+[^10]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dal 1° ott. 1997. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
 [^11]: Accettata nella votazione popolare del 28 nov. 1993, in vigore dal 1° gen. 1994. Garanzia dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
-[^12]: Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^13]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dal 1° ott. 1997. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-[^14]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «Le elezioni e le votazioni del Cantone e dei distretti giudiziari si svolgono alle urne.».
-[^15]: Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^16]: Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
-[^17]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^18]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° ago. 2016. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 1 3267).
-[^19]: Accettato nella votazione popolare del 2 mar. 1997, in vigore dal 1° ago. 1998. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-[^20]: Accettato nella votazione popolare del 10 feb. 2019, non ancora entrato in vigore. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 1 n. 1 137).
-[^21]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
-[^22]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^12]: Accettata nella votazione popolare del 28 nov. 1993, in vigore dal 1° gen. 1994. Garanzia dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 2, 1994 II 1241).
+[^13]: Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^14]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dal 1° ott. 1997. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+[^15]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «Le elezioni e le votazioni del Cantone e dei distretti giudiziari si svolgono alle urne.».
+[^16]: Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^17]: Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
+[^18]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^19]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° ago. 2016. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 1 3267).
+[^20]: Accettato nella votazione popolare del 2 mar. 1997, in vigore dal 1° ago. 1998. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+[^21]: Accettato nella votazione popolare del 10 feb. 2019, non ancora entrato in vigore. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 1 n. 1 137).
+[^22]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
 [^23]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^24]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
+[^24]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
 [^25]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
-[^26]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^27]: Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^28]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^29]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 1, 2007 6913).
-[^30]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^31]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-[^32]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+[^26]: Accettato nella votazione popolare del 22 set. 2013, in vigore dal 23 set. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 2, 2014 7845).
+[^27]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^28]: Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+[^29]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+[^30]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 1, 2007 6913).
+[^31]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+[^32]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
 [^33]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 [^34]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^35]: Per. accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° ott. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 1 n. 2 137).
-[^36]: Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
-[^37]: Abrogata nella votazione popolare del 21 mag. 2000, con effetto dal 1° giu. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^38]: Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^39]: Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
-[^40]: [RS 1 3, RU 1949 614 ediz. franc., 1977 807 2228]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999 (RS 101).
-[^41]: Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
-[^42]: Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
-[^43]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-[^44]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-[^45]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+[^35]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+[^36]: Per. accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° ott. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 1 n. 2 137).
+[^37]: Accettato nella votazione popolare del 24 set. 1989, in vigore dal 24 set. 1989. Garanzia dell’AF del 14 dic. 1990 (FF 1990 III 1541 art. 1 n. 2, II 353).
+[^38]: Accettato nella votazione popolare del 29 nov. 2020, in vigore dal 15 dic. 2020. Garanzia dell’AF del 21 set. 2021 (FF 2021 2340 art. 1, 1414).
+[^39]: Abrogata nella votazione popolare del 21 mag. 2000, con effetto dal 1° giu. 2000. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+[^40]: Accettata nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
+[^41]: Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 1° set. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 2, 2002 5948).
+[^42]: [RS 1 3, RU 1949 614 ediz. franc., 1977 807 2228]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999 (RS 101).
+[^43]: Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
+[^44]: Accettata nella votazione popolare del 28 nov. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
+[^45]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
 [^46]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-[^47]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «b. le presidenze dei tribunali di primo grado di Uri e di Ursern;».
-[^48]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «c. i tribunali di primo grado di Uri e di Ursern;».
-[^49]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
-[^50]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
-[^51]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-[^52]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «b. la vicepresidenza del tribunale di primo grado di Uri;».
-[^53]: Abrogato nella votazione popolare del 25 nov. 2018, con effetto dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «c. la presidenza del tribunale di primo grado di Ursern;».
-[^54]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «d. i tribunali di primo grado di Uri e di Ursern;».
-[^55]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
-[^56]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
-[^57]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
-[^58]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^59]: Per. accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^47]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+[^48]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+[^49]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «b. le presidenze dei tribunali di primo grado di Uri e di Ursern;».
+[^50]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «c. i tribunali di primo grado di Uri e di Ursern;».
+[^51]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+[^52]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+[^53]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+[^54]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «b. la vicepresidenza del tribunale di primo grado di Uri;».
+[^55]: Abrogato nella votazione popolare del 25 nov. 2018, con effetto dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «c. la presidenza del tribunale di primo grado di Ursern;».
+[^56]: Accettato nella votazione popolare del 25 nov. 2018, in vigore dal 1° giu. 2023. Garanzia dell’AF del 16 set. 2019 (FF 2019 5687 art. 1 3251). Fino al 31.05.2023: «d. i tribunali di primo grado di Uri e di Ursern;».
+[^57]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 2 4015).
+[^58]: Accettato nella votazione popolare del 17 mag. 1992, in vigore dal 1° giu. 1995. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 2, 2000 4567).
+[^59]: Accettato nella votazione popolare del 21 mag. 2000, in vigore dal 1° gen. 2001. Garanzia dell’AF del 20 mar. 2001 (FF 2001 1203 art. 1 n. 2, 2000 4567).
 [^60]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^61]: Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
+[^61]: Per. accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
 [^62]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^63]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^63]: Accettato nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
 [^64]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^65]: Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
-[^66]: Accettata nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
-[^67]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^68]: Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^65]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^66]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^67]: Abrogata nella votazione popolare del 28 nov. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 1, 2011 7145).
+[^68]: Accettata nella votazione popolare del 28 set. 1997, in vigore dal 1° gen. 1998. Garanzia dell’AF del 3 dic. 1998 (FF 1999 I 207 art. 1 n. 1, 1998 IV 3095).
 [^69]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^70]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^70]: Abrogato nella votazione popolare del 21 mag. 2017, con effetto dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
 [^71]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
 [^72]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
 [^73]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
-[^74]: [Foglio ufficiale del Canton Uri, AB 1888 108]
+[^74]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^75]: Accettato nella votazione popolare del 21 mag. 2017, in vigore dal 1° giu. 2017. Garanzia dell’AF del 6 giu. 2018 (FF 2018 3272 art. 1 979).
+[^76]: [Foglio ufficiale del Canton Uri, AB 1888 108]
