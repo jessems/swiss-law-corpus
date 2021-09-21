@@ -4,8 +4,8 @@ sr: "0.311.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/135_138_138"
 title: "Zusatzübereinkommen vom 7. September 1956 über die Abschaffung der Sklaverei, des Sklavenhandels und sklavereiähnlicher Einrichtungen und Praktiken"
 lang: "de"
-version: "2017-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20170404/de/xml/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20170404-de-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20210922/de/xml/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20210922-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,13 @@ format: "akn"
 
 AS **1965** 135; BBl **1963**II 1523
 
-Übersetzung*[^1]*
+Übersetzung
 
 Zusatzübereinkommen <br>über die Abschaffung der Sklaverei, <br>des Sklavenhandels <br>und sklavereiähnlicher Einrichtungen und Praktiken
 
-Abgeschlossen in Genf am 7. September 1956
+Abgeschlossen in Genf am 7. September 1956<br>Von der Bundesversammlung genehmigt am 17. Juni 1964[^1]<br>Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1964<br>In Kraft getreten für die Schweiz am 28. Juli 1964
 
-Von der Bundesversammlung genehmigt am 17. Juni 1964[^2]
-
-Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1964
-
-In Kraft getreten für die Schweiz am 28. Juli 1964
-
-(Stand am 4. April 2017)
+(Stand am 22. September 2021)
 
 *Präambel*
 
@@ -33,13 +27,13 @@ Die Vertragsstaaten dieses Übereinkommens
 
 In der Erwägung, dass die Freiheit das angeborene Recht jedes Menschen ist,
 
-Eingedenk der Tatsache, dass die Völker der Vereinten Nationen in der Satzung[^3] ihren Glauben an die Würde und den Wert der menschlichen Person erneut bekräftigt haben,
+Eingedenk der Tatsache, dass die Völker der Vereinten Nationen in der Satzung[^2] ihren Glauben an die Würde und den Wert der menschlichen Person erneut bekräftigt haben,
 
 In der Erwägung, dass in der von der Generalversammlung der Vereinten Nationen als das von allen Völkern und Nationen zu erreichende gemeinsame Ideal verkündeten Allgemeinen Erklärung der Menschenrechte festgestellt wird, dass niemand in Sklaverei oder Knechtschaft gehalten werden darf und dass Sklaverei und Sklavenhandel in jeder Form verboten sein sollen,
 
-In Anerkennung der Tatsache, dass seit dem Abschluss des am 25. September 1926[^4] in Genf unterzeichneten Sklavereiabkommens, durch welches die Abschaffung der Sklaverei und des Sklavenhandels sichergestellt werden sollte, weitere Fortschritte zur Erreichung dieses Ziels gemacht worden sind,
+In Anerkennung der Tatsache, dass seit dem Abschluss des am 25. September 1926[^3] in Genf unterzeichneten Sklavereiabkommens, durch welches die Abschaffung der Sklaverei und des Sklavenhandels sichergestellt werden sollte, weitere Fortschritte zur Erreichung dieses Ziels gemacht worden sind,
 
-In Anbetracht des Übereinkommens über Zwangs- oder Pflichtarbeit von 1930[^5] und weiterer, von der Internationalen Arbeitsorganisation in bezug auf Zwangsoder Pflichtarbeit unternommener Schritte,
+In Anbetracht des Übereinkommens über Zwangs- oder Pflichtarbeit von 1930[^4] und weiterer, von der Internationalen Arbeitsorganisation in bezug auf Zwangsoder Pflichtarbeit unternommener Schritte,
 
 jedoch in dem Bewusstsein, dass Sklaverei, Sklavenhandel und sklavereiähnliche Einrichtungen und Praktiken noch nicht in allen Teilen der Welt beseitigt sind,
 
@@ -162,7 +156,7 @@ Geschehen am Europäischen Sitz der Vereinten Nationen in Genf, am siebten Septe
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 4. April 2017
+Geltungsbereich am 22. September 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -211,7 +205,7 @@ Geltungsbereich am 4. April 2017
 | Iran | 30. Dezember | 1959 B | 30. Dezember | 1959 |
 | Irland | 18. September | 1961 B | 18. September | 1961 |
 | Island | 17. November | 1965 B | 17. November | 1965 |
-| Israel | 23. Oktober | 1957 | 23. Oktober | 1957 |
+| Israel* | 23. Oktober | 1957 | 23. Oktober | 1957 |
 | Italien | 12. Februar | 1958 | 12. Februar | 1958 |
 | Jamaika | 30. Juli | 1964 N | 6. August | 1962 |
 | Jordanien | 27. September | 1957 B | 27. September | 1957 |
@@ -238,7 +232,6 @@ Geltungsbereich am 4. April 2017
 | Marokko | 11. Mai | 1959 B | 11. Mai | 1959 |
 | Mauretanien | 6. Juni | 1986 B | 6. Juni | 1986 |
 | Mauritius | 18. Juli | 1969 N | 12. März | 1968 |
-| Mazedonien | 18. Januar | 1994 N | 17. November | 1991 |
 | Mexiko | 30. Juni | 1959 | 30. Juni | 1959 |
 | Mongolei | 20. Dezember | 1968 B | 20. Dezember | 1968 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
@@ -255,9 +248,11 @@ Geltungsbereich am 4. April 2017
 | Sint Maarten | 3. Dezember | 1957 | 3. Dezember | 1957 |
 | Niger | 22. Juli | 1963 B | 22. Juli | 1963 |
 | Nigeria | 26. Juni | 1961 N | 1. Oktober | 1960 |
+| Nordmazedonien | 18. Januar | 1994 N | 17. November | 1991 |
 | Norwegen | 3. Mai | 1960 | 3. Mai | 1960 |
 | Österreich | 7. Oktober | 1963 B | 7. Oktober | 1963 |
 | Pakistan | 20. März | 1958 | 20. März | 1958 |
+| Palästina | 22. März | 2018 B | 22. März | 2018 |
 | Paraguay | 27. September | 2007 B | 27. September | 2007 |
 | Philippinen | 17. November | 1964 B | 17. November | 1964 |
 | Polen | 10. Januar | 1963 | 10. Januar | 1963 |
@@ -298,7 +293,7 @@ Geltungsbereich am 4. April 2017
 | Ungarn | 26. Februar | 1958 | 26. Februar | 1958 |
 | Uruguay | 7. Juni | 2001 B | 7. Juni | 2001 |
 | Vereinigte Arabische Emirate | 17. April | 1958 B | 17. April | 1958 |
-| Vereinigte Staaten | 6. Dezember | 1967 B | 6. Dezember | 1967 |
+| Vereinigte Staaten* | 6. Dezember | 1967 B | 6. Dezember | 1967 |
 | Alle Gebiete, deren <br> internationale Beziehungen von <br> den Vereinigten Staaten <br> wahrgenommen werden | 6. Dezember | 1967 | 6. Dezember | 1967 |
 | Vereinigtes Königreich | 30. April | 1957 | 30. April | 1957 |
 | Bermudas | 6. September | 1957 | 6. September | 1957 |
@@ -310,9 +305,7 @@ Geltungsbereich am 4. April 2017
 | St. Helena | 6. September | 1957 | 6. September | 1957 |
 | Zentralafrikanische Republik | 30. Dezember | 1970 B | 30. Dezember | 1970 |
 | Zypern | 11. Mai | 1962 N | 16. August | 1960 |
-| <sup>a</sup>Vom 6. Sept. 1957 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 10. Juni 1999 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>b</sup>Vom 27. April 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
-| <sup>c</sup>Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 6. Sept. 1957 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 10. Juni 1999 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 27. April 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erkl. vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande. |  |  |  |  |
 
 Erweiterung des territorialen Geltungsbereiches
 
@@ -321,21 +314,20 @@ Erklärungen gemäss Artikel 12 des Zusatzübereinkommens
 | Erweiterung | Erklärung |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Australien |  |  |  |  |
-| Alle nicht unter Selbstregierung stehenden, alle treuhänderisch verwalteten und anderen Gebiete ausserhalb des Mutterlandes, die Australien in den internationalen Beziehungen vertritt | <br><br><br><br><br> 6. Januar | <br><br><br><br><br>1958 | <br><br><br><br><br> 6. Januar | <br><br><br><br><br>1958 |
+| Alle nicht unter Selbstregierung stehenden, alle treuhänderisch verwalteten und anderen Gebiete ausserhalb des Mutterlandes, die Australien in den internationalen Beziehungen vertritt | 6. Januar | 1958 | 6. Januar | 1958 |
 | Frankreich |  |  |  |  |
-| Alle Gebiete der Französischen Republik (französisches Mutterland, überseeische<br>Departemente und Gebiete) | <br><br><br>26. Mai | <br><br><br>1964 | <br><br><br>26. Mai | <br><br><br>1964 |
+| Alle Gebiete der Französischen Republik (französisches Mutterland, überseeische<br>Departemente und Gebiete) | 26. Mai | 1964 | 26. Mai | 1964 |
 | Neuseeland |  |  |  |  |
-| Cook‑Inseln, Niue- und <br>Tokelau‑Inseln | <br>26. April | <br>1962 | <br>26. April | <br>1962 |
+| Cook‑Inseln, Niue- und <br>Tokelau‑Inseln | 26. April | 1962 | 26. April | <br>962 |
 | Niederlande |  |  |  |  |
 | Niederl. Antillen | 3. Dezember | 1957 | 3. Dezember | 1957 |
 | Vereinigte Staaten |  |  |  |  |
-| Alle Gebiete, deren auswärtige Beziehungen von den Vereinigten Staaten wahrgenommen werden | <br><br> 6. Dezember | <br><br>1967 | <br><br> 6. Dezember | <br><br>1967 |
+| Alle Gebiete, deren auswärtige Beziehungen von den Vereinigten Staaten wahrgenommen werden | 6. Dezember | 1967 | 6. Dezember | 1967 |
 | Vereinigtes Königreich |  |  |  |  |
 | Anglonormannische Inseln, <br>Insel Man | 30. April | 1957 | 30. April | 1957 |
-| Bermudas, Brunei, Falkland‑Inseln, Gibraltar, Belize, Hongkong, <br>Montserrat, St. Kitts und Nevis, <br>St. Helena, Jungfern‑Inseln | <br><br><br> 6. September | <br><br><br>1957 | <br><br><br> 6. September | <br><br><br>1957 |
+| Bermudas, Brunei, Falkland‑Inseln, Gibraltar, Belize, Hongkong, <br>Montserrat, St. Kitts und Nevis, <br>St. Helena, Jungfern‑Inseln | 6. September | 1957 | 6. September | 1957 |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: AS 1965 133
-[^3]: SR 0.120
-[^4]: SR 0.311.37
-[^5]: SR 0.822.713.9
+[^1]: AS 1965 133
+[^2]: SR 0.120
+[^3]: SR 0.311.37
+[^4]: SR 0.822.713.9
