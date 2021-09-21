@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2021-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20210325/de/xml/fedlex-data-admin-ch-eli-cc-2014-486-20210325-de-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20210922/de/xml/fedlex-data-admin-ch-eli-cc-2014-486-20210922-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen zur Vermeidung der Umgehung <br>internationaler Sanktionen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 27. August 2014 (Stand am 25. März 2021)
+vom 27. August 2014 (Stand am 22. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -376,19 +376,19 @@ Anhang 2
 
 (Art. 5)
 
-# Banken und andere Unternehmen und Organisationen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen
+# Banken und andere Unternehmen und Organisationen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^30]
 
 Anhang 3
 
 (Art. 8)
 
-# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzmassnahmen richten
+# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzmassnahmen richten[^31]
 
 Anhang 4
 
 (Art. 1)
 
-# Unternehmen und Organisationen, die Auflagen bezüglich <br>doppelt verwendbarer und besonderer militärischer Güter <br>unterliegen
+# Unternehmen und Organisationen, die Auflagen bezüglich <br>doppelt verwendbarer und besonderer militärischer Güter <br>unterliegen[^32]
 
 [^1]: SR 101
 [^2]: SR 946.231
@@ -419,3 +419,6 @@ Anhang 4
 [^27]: Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
 [^28]: Fassung gemäss Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1953).
 [^29]: Eingefügt durch Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1953).
+[^30]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^31]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^32]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Expertkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
