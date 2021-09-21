@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Protocollo di firma facoltativa del 18 aprile 1961 alla Convenzione di Vienna sulle relazioni diplomatiche, concernente il regolamento obbligatorio delle controversie"
 lang: "it"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20160721/it/xml/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20160721-it-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20210922/it/xml/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20210922-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 RU **1964** 447; FF **1963** 1241 ediz. ted. 245 ediz. franc.
 
-Traduzione*[^1]*
+Traduzione
 
-Protocollo di firma facoltativa<br>alla Convenzione di Vienna sulle relazioni diplomatiche,<br>concernente il regolamento obbligatorio<br>delle controversie
+Protocollo di firma facoltativa <br>alla Convenzione di Vienna sulle relazioni diplomatiche, <br>concernente il regolamento obbligatorio <br>delle controversie
 
-Conchiuso a Vienna il 18 aprile 1961<br>Approvato dall’Assemblea federale il 21 giugno 1963[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 22 novembre 1963<br>Entrato in vigore per la Svizzera il 24 aprile 1964
+Conchiuso a Vienna il 18 aprile 1961<br>Approvato dall’Assemblea federale il 21 giugno 1963[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 22 novembre 1963 <br>Entrato in vigore per la Svizzera il 24 aprile 1964
 
-(Stato 21 luglio 2016)
+(Stato 22 settembre 2021)
 
-Gli Stati parte al presente Protocollo e alla Convenzione di Vienna sulle relazioni diplomatiche*[^3]*,
+Gli Stati parte al presente Protocollo e alla Convenzione di Vienna sulle relazioni diplomatiche[^2],
 
 chiamata appresso «Convenzione», approvata dalla Conferenza delle Nazioni Unite tenuta a Vienna dal 2 marzo al 14 aprile 1961,
 
@@ -83,9 +83,9 @@ Fatto a Vienna, il diciotto aprile millenovecentosessantuno.
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 luglio 2016
+Campo d’applicazione il 22 settembre 2021
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 26 gennaio | 1968 A | 25 febbraio | 1968 |
 | Austria | 28 aprile | 1966 | 28 maggio | 1966 |
@@ -124,7 +124,7 @@ Campo d’applicazione il 21 luglio 2016
 | Liechtenstein | 8 maggio | 1964 | 7 giugno | 1964 |
 | Lituania | 26 settembre | 2012 A | 26 ottobre | 2012 |
 | Lussemburgo | 17 agosto | 1966 | 16 settembre | 1966 |
-| Macedonia<sup>*</sup> | 18 agosto | 1993 S | 17 novembre | 1991 |
+| Macedonia del Nord<sup>*</sup> | 18 agosto | 1993 S | 17 novembre | 1991 |
 | Madagascar | 31 luglio | 1963 A | 24 aprile | 1964 |
 | Malawi | 29 aprile | 1980 A | 29 maggio | 1980 |
 | Malaysia | 9 novembre | 1965 A | 9 dicembre | 1965 |
@@ -140,6 +140,7 @@ Campo d’applicazione il 21 luglio 2016
 | Oman | 31 maggio | 1974 A | 30 giugno | 1974 |
 | Paesi Bassi | 7 settembre | 1984 A | 7 ottobre | 1984 |
 | Pakistan | 29 marzo | 1976 A | 28 aprile | 1976 |
+| Palestina | 22 marzo | 2018 A | 21 aprile | 2018 |
 | Panama | 4 dicembre | 1963 A | 24 aprile | 1964 |
 | Paraguay | 23 dicembre | 1969 A | 22 gennaio | 1970 |
 | Regno Unito | 1° settembre | 1964 | 1° ottobre | 1964 |
@@ -151,14 +152,12 @@ Campo d’applicazione il 21 luglio 2016
 | Slovenia | 6 luglio | 1992 S | 25 giugno | 1991 |
 | Spagna | 21 settembre | 2011 A | 21 ottobre | 2011 |
 | Sri Lanka | 31 luglio | 1978 A | 30 agosto | 1978 |
-| Stati Uniti | 13 novembre | 1972 | 13 dicembre | 1972 |
 | Suriname | 28 ottobre | 1992 A | 27 novembre | 1992 |
 | Svezia | 21 marzo | 1967 | 20 aprile | 1967 |
 | Svizzera | 22 novembre | 1963 | 24 aprile | 1964 |
 | Tanzania | 5 novembre | 1962 | 24 aprile | 1964 |
 | Ungheria | 8 dicembre | 1989 A | 7 gennaio | 1990 |
-| * Riserve e dichiarazioni.<br><sup>Le riserve e le dichiarazioni non sono pubblicate nella RU. <br></sup><sup>Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.</sup> |  |  |  |  |
+| * Riserve e dichiarazioni. <br><sup>Le riserve e le dichiarazioni non sono pubblicate nella RU.</sup><sup><br></sup><sup>Il testo, francese ed inglese, può essere</sup> <sup>consultato sul sito Internet</sup> <sup>dell’Organizzazione delle Nazioni Unite:</sup> http://treaties.un.org <sup>oppure ottenuto presso la</sup> <sup>Direzione del diritto internazionale</sup> <sup>pubblico (DDIP), Sezione Trattati</sup> <sup>internazionali, 3003 Berna.</sup> |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 1964 429
-[^3]: RS 0.191.01
+[^1]: RU 1964 429
+[^2]: RS 0.191.01
