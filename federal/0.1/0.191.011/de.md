@@ -4,24 +4,24 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Fakultativprotokoll vom 18. April 1961 zum Wiener Übereinkommen über diplomatische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten"
 lang: "de"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20160721/de/xml/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20160721-de-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20210922/de/xml/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20210922-de-xml-7.xml"
 format: "akn"
 ---
 
 0.191.011
 
-AS **1964** 451; BBl **1963** I 241
+<sup></sup>AS **1964** 451; BBl **1963** I 241
 
-Übersetzung*[^1]*
+Übersetzung
 
 Fakultativprotokoll <br>zum Wiener Übereinkommen über diplomatische <br>Beziehungen betreffend die obligatorische Beilegung <br>von Streitigkeiten
 
-Abgeschlossen in Wien am 18. April 1961 <br>Von der Bundesversammlung genehmigt am 21. Juni 1963[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. November 1963 <br>In Kraft getreten für die Schweiz am 24. April 1964
+Abgeschlossen in Wien am 18. April 1961 <br>Von der Bundesversammlung genehmigt am 21. Juni 1963[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. November 1963 <br>In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 21. Juli 2016)
+(Stand am 22. September 2021)
 
-Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über diplomatische Beziehungen[^3], im folgenden als «Übereinkommen» bezeichnet, das von der vom 2. März bis zum 14. April 1961 in Wien abgehaltenen Konferenz der Vereinten Nationen angenommen wurde,
+Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über diplomatische Beziehungen[^2], im folgenden als «Übereinkommen» bezeichnet, das von der vom 2. März bis zum 14. April 1961 in Wien abgehaltenen Konferenz der Vereinten Nationen angenommen wurde,
 
 von dem Wunsch geleitet, zur Regelung aller sie betreffenden Streitigkeiten über die Auslegung oder Anwendung des Übereinkommens die obligatorische Gerichtsbarkeit des Internationalen Gerichtshofs in Anspruch zu nehmen, sofern die Parteien sich nicht innerhalb einer angemessenen Frist über eine andere Form der Beilegung geeinigt haben,
 
@@ -81,9 +81,9 @@ Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. Juli 2016
+Geltungsbereich am 22. September 2021
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Äquatorialguinea | 4. November | 2014 B | 4. Dezember | 2014 |
 | Australien | 26. Januar | 1968 B | 25. Februar | 1968 |
@@ -125,7 +125,6 @@ Geltungsbereich am 21. Juli 2016
 | Malaysia | 9. November | 1965 B | 9. Dezember | 1965 |
 | Malta | 7. März | 1967 | 1. Oktober | 1964 |
 | Mauritius | 18. Juli | 1969 N | 12. März | 1968 |
-| Mazedonien* | 18. August | 1993 N | 17. November | 1991 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Nauru | 14. Dezember | 2012 B | 13. Januar | 2013 |
 | Nepal | 28. September | 1965 B | 28. Oktober | 1965 |
@@ -133,10 +132,12 @@ Geltungsbereich am 21. Juli 2016
 | Nicaragua | 9. Januar | 1990 B | 8. Februar | 1990 |
 | Niederlande | 7. September | 1984 B | 7. Oktober | 1984 |
 | Niger | 26. April | 1966 B | 26. Mai | 1966 |
+| Nordmazedonien* | 18. August | 1993 N | 17. November | 1991 |
 | Norwegen | 24. Oktober | 1967 | 23. November | 1967 |
 | Oman | 31. Mai | 1974 B | 30. Juni | 1974 |
 | Österreich | 28. April | 1966 | 28. Mai | 1966 |
 | Pakistan | 29. März | 1976 B | 28. April | 1976 |
+| Palästina | 22. März | 2018 B | 21. April | 2018 |
 | Panama | 4. Dezember | 1963 B | 24. April | 1964 |
 | Paraguay | 23. Dezember | 1969 B | 22. Januar | 1970 |
 | Philippinen | 15. November | 1965 | 15. Dezember | 1965 |
@@ -153,10 +154,8 @@ Geltungsbereich am 21. Juli 2016
 | Tansania | 5. November | 1962 | 24. April | 1964 |
 | Ungarn | 8. Dezember | 1989 B | 7. Januar | 1990 |
 | Vereinigtes Königreich | 01. September | 1964 | 01. Oktober | 1964 |
-| Vereinigte Staaten | 13. November | 1972 | 13. Dezember | 1972 |
 | Zentralafrikanische Republik | 19. März | 1973 | 18. April | 1973 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: AS 1964 433
-[^3]: SR 0.191.01
+[^1]: AS 1964 433
+[^2]: SR 0.191.01

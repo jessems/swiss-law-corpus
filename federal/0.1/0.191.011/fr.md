@@ -4,30 +4,24 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Protocole de signature facultative du 18 avril 1961 à la Convention de Vienne sur les relations diplomatiques, concernant le règlement obligatoire des différends"
 lang: "fr"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20160721/fr/xml/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20160721-fr-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20210922/fr/xml/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20210922-fr-xml-7.xml"
 format: "akn"
 ---
 
 0.191.011
 
-RO **1964** 447; FF **1963** I 245
+<sup></sup>RO **1964** 447; FF **1963** I 245
 
 Texte original
 
 Protocole de signature facultative<br>à la Convention de Vienne<br>sur les relations diplomatiques,<br>concernant le règlement obligatoire des différends
 
-Conclu à Vienne le 18 avril 1961
+Conclu à Vienne le 18 avril 1961<br>Approuvé par l’Assemblée fédérale le 21 juin 1963[^1]<br>Instrument de ratification déposé par la Suisse le 22 novembre 1963<br>Entré en vigueur pour la Suisse le 24 avril 1964
 
-Approuvé par l’Assemblée fédérale le 21 juin 1963[^1]
+(État le 22 septembre 2021)
 
-Instrument de ratification déposé par la Suisse le 22 novembre 1963
-
-Entré en vigueur pour la Suisse le 24 avril 1964
-
-(Etat le 21 juillet 2016)
-
-Les Etats parties au présent Protocole et <br>à la Convention de Vienne sur les relations diplomatiques[^2]
+Les États parties au présent Protocole et <br>à la Convention de Vienne sur les relations diplomatiques[^2]
 
 ci‑après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 2 mars au 14 avril 1961,
 
@@ -51,11 +45,11 @@ Les parties peuvent convenir, dans un délai de deux mois après notification pa
 
 ###### Art. IV
 
-Les Etats parties à la Convention, au Protocole de signature facultative concernant l’acquisition de la nationalité et au présent Protocole peuvent à tout moment déclarer étendre les dispositions du présent Protocole aux différends résultant de l’interprétation ou de l’application du Protocole de signature facultative concernant l’acquisition de la nationalité. Ces déclarations seront notifiées au Secrétaire général de l’Organisation des Nations Unies.
+Les États parties à la Convention, au Protocole de signature facultative concernant l’acquisition de la nationalité et au présent Protocole peuvent à tout moment déclarer étendre les dispositions du présent Protocole aux différends résultant de l’interprétation ou de l’application du Protocole de signature facultative concernant l’acquisition de la nationalité. Ces déclarations seront notifiées au Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. V
 
-Le présent Protocole sera ouvert à la signature de tous les Etats qui deviendront Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1961 au Ministère fédéral des Affaires étrangères d’Autriche, et ensuite, jusqu’au 31 mars 1962, au Siège de l’Organisation des Nations Unies à New York.
+Le présent Protocole sera ouvert à la signature de tous les États qui deviendront Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1961 au Ministère fédéral des Affaires étrangères d’Autriche, et ensuite, jusqu’au 31 mars 1962, au Siège de l’Organisation des Nations Unies à New York.
 
 ###### Art. VI
 
@@ -63,17 +57,17 @@ Le présent Protocole sera ratifié. Les instruments de ratification seront dép
 
 ###### Art. VII
 
-Le présent Protocole restera ouvert à l’adhésion de tous les Etats qui deviendront Parties à la Convention. Les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+Le présent Protocole restera ouvert à l’adhésion de tous les États qui deviendront Parties à la Convention. Les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. VIII
 
 <sup>1.</sup> Le présent Protocole entrera en vigueur le même jour que la Convention ou, si cette seconde date est plus éloignée, le trentième jour suivant la date de dépôt du second instrument de ratification du Protocole ou d’adhésion à ce Protocole auprès du Secrétaire général de l’Organisation des Nations Unies.
 
-<sup>2.</sup> Pour chaque Etat qui ratifiera le présent Protocole ou y adhérera après son entrée en vigueur conformément au par. 1 du présent article, le Protocole entrera en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
+<sup>2.</sup> Pour chaque État qui ratifiera le présent Protocole ou y adhérera après son entrée en vigueur conformément au par. 1 du présent article, le Protocole entrera en vigueur le trentième jour après le dépôt par cet État de son instrument de ratification ou d’adhésion.
 
 ###### Art. IX
 
-Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats qui peuvent devenir Parties à la Convention:
+Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les États qui peuvent devenir Parties à la Convention:
 
 - a. les signatures apposées au présent Protocole et le dépôt des instruments de ratification ou d’adhésion, conformément aux art. V, VI et VII;
 - b. les déclarations faites conformément à l’art. IV du présent Protocole;
@@ -81,7 +75,7 @@ Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous
 
 ###### Art. X
 
-L’original du présent Protocole, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en adressera des copies certifiées conformes à tous les Etats visés à l’art. V.
+L’original du présent Protocole, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en adressera des copies certifiées conformes à tous les États visés à l’art. V.
 
 *En foi de quoi,* les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé le présent Protocole.
 
@@ -89,9 +83,9 @@ Fait à Vienne, le dix‑huit avril mil neuf cent soixante et un.
 
 (Suivent les signatures)
 
-Champ d’application le 21 juillet 2016
+Champ d’application le 22 septembre 2021
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 11 novembre | 1964 | 11 décembre | 1964 |
 | Australie | 26 janvier | 1968 A | 25 février | 1968 |
@@ -107,10 +101,9 @@ Champ d’application le 21 juillet 2016
 | Costa Rica | 9 novembre | 1964 A | 9 décembre | 1964 |
 | Danemark | 2 octobre | 1968 | 1<sup>er</sup> novembre | 1968 |
 | Dominique | 24 mars | 2006 A | 23 avril | 2006 |
-| Equateur | 21 septembre | 1964 | 21 octobre | 1964 |
+| Équateur | 21 septembre | 1964 | 21 octobre | 1964 |
 | Espagne | 21 septembre | 2011 A | 21 octobre | 2011 |
 | Estonie | 21 octobre | 1991 A | 20 novembre | 1991 |
-| Etats-Unis | 13 novembre | 1972 | 13 décembre | 1972 |
 | Fidji | 21 juin | 1971 A | 21 juillet | 1971 |
 | Finlande | 9 décembre | 1969 | 8 janvier | 1970 |
 | France | 31 décembre | 1970 | 30 janvier | 1971 |
@@ -131,7 +124,7 @@ Champ d’application le 21 juillet 2016
 | Liechtenstein | 8 mai | 1964 | 7 juin | 1964 |
 | Lituanie | 26 septembre | 2012 A | 26 octobre | 2012 |
 | Luxembourg | 17 août | 1966 | 16 septembre | 1966 |
-| Macédoine* | 18 août | 1993 S | 17 novembre | 1991 |
+| Macédoine du Nord* | 18 août | 1993 S | 17 novembre | 1991 |
 | Madagascar | 31 juillet | 1963 A | 24 avril | 1964 |
 | Malaisie | 9 novembre | 1965 A | 9 décembre | 1965 |
 | Malawi | 29 avril | 1980 A | 29 mai | 1980 |
@@ -146,6 +139,7 @@ Champ d’application le 21 juillet 2016
 | Nouvelle-Zélande | 23 septembre | 1970 | 23 octobre | 1970 |
 | Oman | 31 mai | 1974 A | 30 juin | 1974 |
 | Pakistan | 29 mars | 1976 A | 28 avril | 1976 |
+| Palestine | 22 mars | 2018 A | 21 avril | 2018 |
 | Panama | 4 décembre | 1963 A | 24 avril | 1964 |
 | Paraguay | 23 décembre | 1969 A | 22 janvier | 1970 |
 | Pays-Bas | 7 septembre | 1984 A | 7 octobre | 1984 |
@@ -163,7 +157,7 @@ Champ d’application le 21 juillet 2016
 | Suisse | 22 novembre | 1963 | 24 avril | 1964 |
 | Suriname | 28 octobre | 1992 A | 27 novembre | 1992 |
 | Tanzanie | 5 novembre | 1962 | 24 avril | 1964 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1964 429
 [^2]: RS 0.191.01
