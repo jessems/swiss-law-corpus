@@ -4,8 +4,8 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Convenzione del 21 novembre 1947 sui privilegi e le immunità delle istituzioni specializzate (con all.)"
 lang: "it"
-version: "2017-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20170203/it/xml/fedlex-data-admin-ch-eli-cc-2012-664-20170203-it-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20210922/it/xml/fedlex-data-admin-ch-eli-cc-2012-664-20210922-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 RU **2012** 5695
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>sui privilegi e le immunità delle istituzioni specializzate
 
@@ -23,7 +23,7 @@ Strumento di adesione depositato dalla Svizzera il 25 settembre 2012
 
 Entrata in vigore per la Svizzera il 25 settembre 2012
 
-(Stato 3 febbraio 2017)
+(Stato 22 settembre 2021)
 
 Considerato che il 13 febbraio 1946 l’Assemblea generale dell’Organizzazione delle Nazioni Unite ha adottato una risoluzione volta a unificare, nella misura del possibile, i privilegi e le immunità di cui godono l’Organizzazione delle Nazioni Unite e le diverse istituzioni specializzate;
 
@@ -49,7 +49,7 @@ Ai fini della presente Convenzione si intende per:
   - g) l’Organizzazione mondiale della Sanità,
   - h) l’Unione postale universale,
   - i) l’Unione internazionale delle telecomunicazioni,
-  - j) qualsiasi altra istituzione collegata all’Organizzazione delle Nazioni Unite ai sensi degli articoli 57 e 63 dello Statuto[^2];
+  - j) qualsiasi altra istituzione collegata all’Organizzazione delle Nazioni Unite ai sensi degli articoli 57 e 63 dello Statuto[^1];
 - iii) «Convenzione»: applicandosi ad una determinata istituzione specializzata, le clausole standard modificate dal testo finale (o riveduto) dell’allegato trasmesso da detta istituzione ai sensi delle sezioni 36 e 38;
 - iv) «beni ed averi»: giusta l’articolo III, anche i beni e i fondi amministrati da un’istituzione specializzata nell’esercizio delle sue mansioni previste dall’atto costitutivo;
 - v) «rappresentanti dei membri»: giusta gli articoli V e VII, tutti i rappresentanti, rappresentanti supplenti, consiglieri, esperti e segretari di delegazione;
@@ -236,7 +236,7 @@ Ogni istituzione specializzata prevede procedure adeguate per comporre:
 
 Sezione 32
 
-Ogni divergenza sull’interpretazione o l’applicazione della presente Convenzione è portata dinanzi alla Corte internazionale di Giustizia, salvo ove le parti abbiano stabilito, per un determinato caso, di ricorrere a una diversa modalità di composizione. Se nasce una controversia tra una delle istituzioni specializzate e uno Stato Membro, è chiesto un parere consultivo su ogni questione giuridica controversa, in conformità con l’articolo 96 dello Statuto delle Nazioni Unite, l’articolo 65 dello Statuto della Corte internazionale di Giustizia del 26 giugno 1945[^3] e le disposizioni corrispondenti degli accordi conclusi tra le Nazioni Unite e l’istituzione specializzata in questione. Il parere della Corte è accettato dalle parti come definitivo.
+Ogni divergenza sull’interpretazione o l’applicazione della presente Convenzione è portata dinanzi alla Corte internazionale di Giustizia, salvo ove le parti abbiano stabilito, per un determinato caso, di ricorrere a una diversa modalità di composizione. Se nasce una controversia tra una delle istituzioni specializzate e uno Stato Membro, è chiesto un parere consultivo su ogni questione giuridica controversa, in conformità con l’articolo 96 dello Statuto delle Nazioni Unite, l’articolo 65 dello Statuto della Corte internazionale di Giustizia del 26 giugno 1945[^2] e le disposizioni corrispondenti degli accordi conclusi tra le Nazioni Unite e l’istituzione specializzata in questione. Il parere della Corte è accettato dalle parti come definitivo.
 
 ###### Art. X Allegati e applicazione della Convenzione a ogni istituzione<br>specializzata
 
@@ -322,9 +322,9 @@ Il Segretario generale trasmette copia della presente Convenzione a ogni istituz
 
 Allegato I
 
-# Organizzazione internazionale del Lavoro[^4]
+# Organizzazione internazionale del Lavoro[^3]
 
-All’Organizzazione internazionale del Lavoro[^5] sono applicate le clausole standard, fatte salve le seguenti disposizioni:
+All’Organizzazione internazionale del Lavoro[^4] sono applicate le clausole standard, fatte salve le seguenti disposizioni:
 
 1. I membri e i membri aggiunti imprenditori e lavoratori del Consiglio di Amministrazione dell’Organizzazione internazionale del Lavoro, così come i loro supplenti, beneficeranno delle disposizioni dell’articolo V (a esclusione della lettera c) della sezione 13) e della sezione 25 paragrafi 1 e 2. i) dell’articolo VII, con l’eccezione che, in virtù della sezione 16, l’immunità di costoro potrà essere revocata solo dal Consiglio.
 
@@ -341,9 +341,9 @@ All’Organizzazione internazionale del Lavoro[^5] sono applicate le clausole st
 
 Allegato II
 
-# Organizzazione delle Nazioni Unite per l’Alimentazione<br>e l’Agricoltura[^6]
+# Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura[^5]
 
-Le clausole «uniformi» entrano in vigore nella loro applicazione all’Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura[^7] (di seguito denominata «l’Organizzazione»), fatte salve le seguenti disposizioni:
+Le clausole «uniformi» entrano in vigore nella loro applicazione all’Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura[^6] (di seguito denominata «l’Organizzazione»), fatte salve le seguenti disposizioni:
 
 1. L’articolo V e la sezione 25 paragrafi 1 e 2. i) dell’articolo VII si applicano al presidente del Consiglio dell’Organizzazione e ai rappresentanti dei membri associati, con l’eccezione che, in virtù della sezione 16, l’immunità del presidente può essere revocata solo dal Consiglio dell’Organizzazione.
 
@@ -360,9 +360,9 @@ Le clausole «uniformi» entrano in vigore nella loro applicazione all’Organiz
 
 Allegato III
 
-# Organizzazione dell’aviazione civile internazionale[^8]
+# Organizzazione dell’aviazione civile internazionale[^7]
 
-All’Organizzazione dell’aviazione civile internazionale[^9] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti disposizioni:
+All’Organizzazione dell’aviazione civile internazionale[^8] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti disposizioni:
 
 1. Il beneficio dei privilegi, immunità, esenzioni, agevolazioni e i vantaggi citati alla sezione 21 delle clausole standard è inoltre concesso al presidente del Consiglio dell’Organizzazione.
 
@@ -377,9 +377,9 @@ All’Organizzazione dell’aviazione civile internazionale[^9] (di seguito deno
 
 Allegato IV
 
-# Organizzazione delle Nazioni Unite per l’educazione,<br>le scienze e la cultura[^10]
+# Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cultura[^9]
 
-All’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cultura[^11] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti disposizioni:
+All’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cultura[^10] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti disposizioni:
 
 1. Il presidente della Conferenza e i membri del Consiglio d’amministrazione dell’Organizzazione, i loro supplenti e consiglieri beneficiano delle disposizioni dell’articolo V e della sezione 25 paragrafo 2. i) dell’articolo VII, con l’eccezione che, in virtù della sezione 16, l’immunità di costoro può essere revocata solo dal Consiglio di amministrazione.
 
@@ -394,9 +394,9 @@ All’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cul
 
 Allegato V
 
-# Fondo monetario internazionale[^12]
+# Fondo monetario internazionale[^11]
 
-La Convenzione (incluso il presente allegato) è applicata al Fondo monetario internazionale[^13] (di seguito denominato «il Fondo»), fatte salve le seguenti disposizioni:
+La Convenzione (incluso il presente allegato) è applicata al Fondo monetario internazionale[^12] (di seguito denominato «il Fondo»), fatte salve le seguenti disposizioni:
 
 1. La sezione 32 delle clausole standard è applicata solo alle contestazioni che vertono sull’interpretazione o applicazione delle disposizioni relative a privilegi e immunità di cui gode il Fondo unicamente in virtù della presente Convenzione e che non fanno parte di quelle che esso può rivendicare in virtù del suo atto costitutivo o di qualsiasi altra disposizione.
 
@@ -404,9 +404,9 @@ La Convenzione (incluso il presente allegato) è applicata al Fondo monetario in
 
 Allegato VI
 
-# Banca Internazionale per la Ricostruzione e lo Sviluppo[^14]
+# Banca Internazionale per la Ricostruzione e lo Sviluppo[^13]
 
-La Convenzione (incluso il presente allegato) è applicata alla Banca Internazionale per la Ricostruzione e lo Sviluppo[^15] (di seguito denominata «la Banca»), fatte salve le seguenti disposizioni:
+La Convenzione (incluso il presente allegato) è applicata alla Banca Internazionale per la Ricostruzione e lo Sviluppo[^14] (di seguito denominata «la Banca»), fatte salve le seguenti disposizioni:
 
 1. Il seguente testo sostituisce quello della sezione 4:
 
@@ -418,9 +418,9 @@ La Convenzione (incluso il presente allegato) è applicata alla Banca Internazio
 
 Allegato VII
 
-# Organizzazione mondiale della Sanità[^16]
+# Organizzazione mondiale della Sanità[^15]
 
-All’Organizzazione mondiale della Sanità[^17] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti disposizioni:
+All’Organizzazione mondiale della Sanità[^16] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti disposizioni:
 
 1. Le persone designate per far parte del Consiglio esecutivo dell’Organizzazione, i loro supplenti e consiglieri beneficiano delle disposizioni dell’articolo V e della sezione 25 paragrafi 1 e 2. i) dell’articolo VII, con l’eccezione che, in virtù della sezione 16, l’immunità di costoro può essere revocata solo dal Consiglio.
 
@@ -440,31 +440,31 @@ All’Organizzazione mondiale della Sanità[^17] (di seguito denominata «l’Or
 
 Allegato VIII
 
-# Unione postale universale[^18]
+# Unione postale universale[^17]
 
-Le clausole standard si applicano senza alcuna modifica[^19].
+Le clausole standard si applicano senza alcuna modifica[^18].
 
 Allegato IX
 
-# Unione internazionale delle telecomunicazioni[^20]
+# Unione internazionale delle telecomunicazioni[^19]
 
-Le clausole standard sono applicate senza alcuna modifica, salvo che l’Unione internazionale delle telecomunicazioni[^21] richieda di beneficiare del trattamento privilegiato previsto nella sezione 11 dell’articolo IV per le «Agevolazioni di comunicazione».
+Le clausole standard sono applicate senza alcuna modifica, salvo che l’Unione internazionale delle telecomunicazioni[^20] richieda di beneficiare del trattamento privilegiato previsto nella sezione 11 dell’articolo IV per le «Agevolazioni di comunicazione».
 
 Allegato X
 
-# Organizzazione internazionale per i rifugiati[^22]
+# Organizzazione internazionale per i rifugiati[^21]
 
 Allegato XI
 
-# Organizzazione meteorologica mondiale[^23]
+# Organizzazione meteorologica mondiale[^22]
 
-Le clausole standard si applicano senza alcuna modifica[^24].
+Le clausole standard si applicano senza alcuna modifica[^23].
 
 Allegato XII
 
-# Organizzazione marittima internazionale[^25]
+# Organizzazione marittima internazionale[^24]
 
-1. Il Segretario generale dell’Organizzazione[^26], il Segretario generale aggiunto, il Segretario del Comitato di sicurezza marittima e i direttori della Divisione amministrativa, della Divisione per la cooperazione tecnica, della Divisione legale e per le relazioni esterne, della Divisione delle conferenze e della Divisione dell’ambiente marino godono dei privilegi, delle immunità, delle esenzioni e delle agevolazioni citati nella sezione 21 dell’articolo VI delle clausole standard, fatto salvo che le disposizioni del presente paragrafo non obblighino lo Stato membro nel cui territorio si trova la sede dell’Organizzazione ad applicare ai suoi cittadini la sezione 21 dell’articolo VI delle clausole standard. Se l’Organizzazione dovesse modificare in un qualsiasi momento il titolo delle cariche direttive, al momento della modifica i titolari di dette cariche continuano a beneficiare dei privilegi, immunità, esenzioni e agevolazioni citati nel presente paragrafo.
+1. Il Segretario generale dell’Organizzazione[^25], il Segretario generale aggiunto, il Segretario del Comitato di sicurezza marittima e i direttori della Divisione amministrativa, della Divisione per la cooperazione tecnica, della Divisione legale e per le relazioni esterne, della Divisione delle conferenze e della Divisione dell’ambiente marino godono dei privilegi, delle immunità, delle esenzioni e delle agevolazioni citati nella sezione 21 dell’articolo VI delle clausole standard, fatto salvo che le disposizioni del presente paragrafo non obblighino lo Stato membro nel cui territorio si trova la sede dell’Organizzazione ad applicare ai suoi cittadini la sezione 21 dell’articolo VI delle clausole standard. Se l’Organizzazione dovesse modificare in un qualsiasi momento il titolo delle cariche direttive, al momento della modifica i titolari di dette cariche continuano a beneficiare dei privilegi, immunità, esenzioni e agevolazioni citati nel presente paragrafo.
 
 - 2. a)
   Gli esperti (diversi dai funzionari elencati nell’articolo VI) che esercitano funzioni presso le commissioni dell’Organizzazione o che si trovano in missione per conto della stessa godono dei seguenti privilegi e immunità nella misura in cui si rendano necessari per l’esercizio effettivo delle loro funzioni, anche durante i viaggi effettuati in occasione dell’esercizio delle loro funzioni presso tali commissioni o durante lo svolgimento di tali missioni:
@@ -478,9 +478,9 @@ Allegato XII
 
 Allegato XIII
 
-# Società finanziaria internazionale[^27]
+# Società finanziaria internazionale[^26]
 
-La Convenzione (incluso il presente allegato) è applicata alla Società finanziaria internazionale[^28] (di seguito denominata «la Società»), fatte salve le seguenti disposizioni:
+La Convenzione (incluso il presente allegato) è applicata alla Società finanziaria internazionale[^27] (di seguito denominata «la Società»), fatte salve le seguenti disposizioni:
 
 1. Il seguente testo sostituisce quello della sezione 4:
 
@@ -496,9 +496,9 @@ La Convenzione (incluso il presente allegato) è applicata alla Società finanzi
 
 Allegato XIV
 
-# Associazione Internazionale di sviluppo[^29]
+# Associazione Internazionale di sviluppo[^28]
 
-La Convenzione (incluso il presente allegato) è applicata all’Associazione Internazionale di sviluppo[^30] (di seguito denominata «l’Associazione»), fatte salve le seguenti disposizioni:
+La Convenzione (incluso il presente allegato) è applicata all’Associazione Internazionale di sviluppo[^29] (di seguito denominata «l’Associazione»), fatte salve le seguenti disposizioni:
 
 1. Il seguente testo sostituisce quello della sezione 4:
 
@@ -510,9 +510,9 @@ La Convenzione (incluso il presente allegato) è applicata all’Associazione In
 
 Allegato XV
 
-# Organizzazione Mondiale della Proprietà Intellettuale[^31]
+# Organizzazione Mondiale della Proprietà Intellettuale[^30]
 
-All’Organizzazione Mondiale della Proprietà Intellettuale[^32] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti modifiche:
+All’Organizzazione Mondiale della Proprietà Intellettuale[^31] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti modifiche:
 
 1. Il beneficio dei privilegi, immunità, esenzioni e agevolazioni citati alla sezione 21 dell’articolo VI delle clausole standard è inoltre concesso ai vicedirettori generali dell’Organizzazione.
 
@@ -528,9 +528,9 @@ All’Organizzazione Mondiale della Proprietà Intellettuale[^32] (di seguito de
 
 Allegato XVI
 
-# Fondo internazionale di sviluppo agricolo[^33]
+# Fondo internazionale di sviluppo agricolo[^32]
 
-Per quanto concerne il Fondo internazionale di sviluppo agricolo[^34] (di seguito designato con il termine «il Fondo»), sono applicate le clausole standard, fatte salve le seguenti disposizioni:
+Per quanto concerne il Fondo internazionale di sviluppo agricolo[^33] (di seguito designato con il termine «il Fondo»), sono applicate le clausole standard, fatte salve le seguenti disposizioni:
 
 1. Il beneficio dei privilegi, immunità, esenzioni, agevolazioni e vantaggi citati alla sezione 21 delle clausole standard è inoltre concesso ai vicepresidenti del Fondo.
 
@@ -545,9 +545,9 @@ Per quanto concerne il Fondo internazionale di sviluppo agricolo[^34] (di seguit
 
 Allegato XVII
 
-# Organizzazione delle Nazioni Unite per lo sviluppo industriale[^35]
+# Organizzazione delle Nazioni Unite per lo sviluppo industriale[^34]
 
-All’Organizzazione delle Nazioni Unite per lo sviluppo industriale[^36] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti modifiche apportate a tali disposizioni:
+All’Organizzazione delle Nazioni Unite per lo sviluppo industriale[^35] (di seguito denominata «l’Organizzazione») sono applicate le clausole standard, fatte salve le seguenti modifiche apportate a tali disposizioni:
 
 - 1. a)
   Gli esperti (diversi dai funzionari elencati nell’articolo VI) che esercitano funzioni presso le commissioni dell’Organizzazione o che si trovano in missione per conto della stessa godono dei seguenti privilegi e immunità nella misura in cui si rendano necessari per l’esercizio effettivo delle loro funzioni, anche durante i viaggi effettuati in occasione dell’esercizio delle loro funzioni presso tali commissioni o durante lo svolgimento di tali missioni:
@@ -563,9 +563,9 @@ All’Organizzazione delle Nazioni Unite per lo sviluppo industriale[^36] (di se
 
 Allegato XVIII
 
-# Organizzazione mondiale del turismo[^37]
+# Organizzazione mondiale del turismo[^36]
 
-All’Organizzazione mondiale del turismo[^38] (di seguito denominata «l’Organizzazione»), sono applicate le clausole standard, fatte salve le seguenti disposizioni:
+All’Organizzazione mondiale del turismo[^37] (di seguito denominata «l’Organizzazione»), sono applicate le clausole standard, fatte salve le seguenti disposizioni:
 
 1. L’articolo V e la sezione 25 paragrafi 1 e 2. i) dell’articolo VII della Convenzione sono estesi ai rappresentanti dei membri associati che partecipano ai lavori dell’Organizzazione in conformità con lo statuto dell’Organizzazione mondiale del turismo (denominato di seguito «lo statuto»).
 
@@ -589,7 +589,7 @@ All’Organizzazione mondiale del turismo[^38] (di seguito denominata «l’Orga
 
 6. Al Segretario generale aggiunto dell’Organizzazione, al suo coniuge e ai suoi figli minorenni sono concessi i privilegi, le immunità, le esenzioni e le agevolazioni di cui alla sezione 21 delle clausole standard.
 
-Campo d’applicazione il 3 febbraio 2017
+Campo d’applicazione il 22 settembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -665,7 +665,7 @@ Campo d’applicazione il 3 febbraio 2017
 | Libia | 30 aprile | 1958 A | 30 aprile | 1958 |
 | Lituania* | 10 febbraio | 1997 A | 10 febbraio | 1997 |
 | Lussemburgo | 20 settembre | 1950 A | 20 settembre | 1950 |
-| Macedonia | 11 marzo | 1996 S | 17 novembre | 1991 |
+| Macedonia del Nord | 11 marzo | 1996 S | 17 novembre | 1991 |
 | Madagascar* | 3 gennaio | 1966 A | 3 gennaio | 1966 |
 | Malawi | 2 agosto | 1965 A | 2 agosto | 1965 |
 | Malaysia | 29 marzo | 1962 S | 31 agosto | 1957 |
@@ -687,6 +687,7 @@ Campo d’applicazione il 3 febbraio 2017
 | Tokelau | 25 novembre | 1960 A | 25 novembre | 1960 |
 | Paesi Bassi** | 2 dicembre | 1948 A | 2 dicembre | 1948 |
 | Pakistan* | 23 luglio | 1951 A | 23 luglio | 1951 |
+| Palestina | 29 marzo | 2018 A | 29 marzo | 2018 |
 | Paraguay | 13 gennaio | 2006 A | 13 gennaio | 2006 |
 | Polonia | 19 giugno | 1969 A | 19 giugno | 1969 |
 | Portogallo | 8 novembre | 2012 A | 8 novembre | 2012 |
@@ -722,7 +723,7 @@ Campo d’applicazione il 3 febbraio 2017
 | Vanuatu | 2 gennaio | 2008 A | 2 gennaio | 2008 |
 | Zambia | 16 giugno | 1975 S | 24 ottobre | 1964 |
 | Zimbabwe | 5 marzo | 1991 A | 5 marzo | 1991 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto la dichiarazione della Svizzera. I testi originali possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuti presso il DDIP/DFAE, Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto la dichiarazione della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazione
 
@@ -748,41 +749,40 @@ La Svizzera si impegna di applicare le disposizioni della Convenzione, in confor
 - 16. Organizzazione delle Nazioni Unite per lo sviluppo industriale (ONUSI)
 - 17. Organizzazione mondiale del turismo (OMT).
 
-[^1]: Dal testo originale francese.
-[^2]: RS 0.120
-[^3]: RS 0.193.501
-[^4]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 14 set. 1948.
-[^5]: RS 0.820.1; Cost. dell’Organizzazione internazionale del Lavoro, del 28 giu. 1919.
-[^6]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 28 dic. 1965.
-[^7]: RS 0.910.5; Statuto dell’Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura (FAO), del 16 ott. 1945.
-[^8]: Traduzione dal testo originale inglese ricevuto dal Segretario generale l’11 ago. 1948.
-[^9]: RS 0.748.0;Conv. relativa all’aviazione civile internazionale, del 7 dic. 1944.
-[^10]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 7 feb. 1949.
-[^11]: RS 0.401; Cost. dell’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cultura, del 16 nov. 1945.
-[^12]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 9 mag. 1949.
-[^13]: RS 0.979.1; Statuto del Fondo monetario internazionale, del 22 lug. 1944.
-[^14]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 apr. 1949.
-[^15]: RS 0.979.2; Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del 22 lug. 1944.
-[^16]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 25 lug. 1958.
-[^17]: RS 0.810.1; Cost. dell’Organizzazione mondiale della Sanità, del 22 lug. 1946 .
-[^18]: Traduzione dal testo originale francese ricevuto dal Segretario generale l’11 lug. 1949.
-[^19]: RS 0.783.51; Cost. dell’Unione postale universale, del 10 lug. 1964.
-[^20]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 gen. 1951.
-[^21]: RS 0.784.01; Cost. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992.
-[^22]: L’Organizzazione internazionale per i rifugiati è stata sciolta il 15 feb. 1952.
-[^23]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 dic. 1951.
-[^24]: RS 0.429.01; Conv. per l’Organizzazione meteorologica mondiale, dell’11 ott. 1947.
-[^25]: Traduzione dal testo originale francese ricevuto dal Segretario generale l’8 apr. 2002.
-[^26]: RS 0.747.305.91; Conv. istitutiva dell’Organizzazione marittima internazionale,del 6 mar. 1948.
-[^27]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 22 apr. 1959.
-[^28]: RS 0.979.4; Statuto della Società finanziaria internazionale, del 25 mag. 1955.
-[^29]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 feb. 1962.
-[^30]: RS 0.979.3; Statuto dell’Associazione Internazionale di Sviluppo, del 26 gen. 1960.
-[^31]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 19 ott. 1977.
-[^32]: RS 0.230; Conv. istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale, del 14 lug. 1967.
-[^33]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 dic. 1977.
-[^34]: RS 0.972.0; Acc. per l’istituzione di un Fondo internazionale di sviluppo agricolo, del 13 giu. 1976.
-[^35]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 set. 1987.
-[^36]: RS 0.974.11; Atto costitutivo dell’Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell’8 apr. 1979.
-[^37]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 30 lug. 2008.
-[^38]: RS 0.935.21; Statuti dell’Organizzazione mondiale del turismo (OMT), del 27 set. 1970
+[^1]: RS 0.120
+[^2]: RS 0.193.501
+[^3]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 14 set. 1948.
+[^4]: RS 0.820.1; Cost. dell’Organizzazione internazionale del Lavoro, del 28 giu. 1919.
+[^5]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 28 dic. 1965.
+[^6]: RS 0.910.5; Statuto dell’Organizzazione delle Nazioni Unite per l’Alimentazione e l’Agricoltura (FAO), del 16 ott. 1945.
+[^7]: Traduzione dal testo originale inglese ricevuto dal Segretario generale l’11 ago. 1948.
+[^8]: RS 0.748.0;Conv. relativa all’aviazione civile internazionale, del 7 dic. 1944.
+[^9]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 7 feb. 1949.
+[^10]: RS 0.401; Cost. dell’Organizzazione delle Nazioni Unite per l’educazione, le scienze e la cultura, del 16 nov. 1945.
+[^11]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 9 mag. 1949.
+[^12]: RS 0.979.1; Statuto del Fondo monetario internazionale, del 22 lug. 1944.
+[^13]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 apr. 1949.
+[^14]: RS 0.979.2; Statuto della Banca Internazionale per la Ricostruzione e lo Sviluppo, del 22 lug. 1944.
+[^15]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 25 lug. 1958.
+[^16]: RS 0.810.1; Cost. dell’Organizzazione mondiale della Sanità, del 22 lug. 1946 .
+[^17]: Traduzione dal testo originale francese ricevuto dal Segretario generale l’11 lug. 1949.
+[^18]: RS 0.783.51; Cost. dell’Unione postale universale, del 10 lug. 1964.
+[^19]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 gen. 1951.
+[^20]: RS 0.784.01; Cost. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992.
+[^21]: L’Organizzazione internazionale per i rifugiati è stata sciolta il 15 feb. 1952.
+[^22]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 29 dic. 1951.
+[^23]: RS 0.429.01; Conv. per l’Organizzazione meteorologica mondiale, dell’11 ott. 1947.
+[^24]: Traduzione dal testo originale francese ricevuto dal Segretario generale l’8 apr. 2002.
+[^25]: RS 0.747.305.91; Conv. istitutiva dell’Organizzazione marittima internazionale,del 6 mar. 1948.
+[^26]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 22 apr. 1959.
+[^27]: RS 0.979.4; Statuto della Società finanziaria internazionale, del 25 mag. 1955.
+[^28]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 feb. 1962.
+[^29]: RS 0.979.3; Statuto dell’Associazione Internazionale di Sviluppo, del 26 gen. 1960.
+[^30]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 19 ott. 1977.
+[^31]: RS 0.230; Conv. istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale, del 14 lug. 1967.
+[^32]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 16 dic. 1977.
+[^33]: RS 0.972.0; Acc. per l’istituzione di un Fondo internazionale di sviluppo agricolo, del 13 giu. 1976.
+[^34]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 15 set. 1987.
+[^35]: RS 0.974.11; Atto costitutivo dell’Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell’8 apr. 1979.
+[^36]: Traduzione dal testo originale francese ricevuto dal Segretario generale il 30 lug. 2008.
+[^37]: RS 0.935.21; Statuti dell’Organizzazione mondiale del turismo (OMT), del 27 set. 1970

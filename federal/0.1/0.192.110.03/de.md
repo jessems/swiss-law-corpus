@@ -4,8 +4,8 @@ sr: "0.192.110.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/664"
 title: "Übereinkommen vom 21. November 1947 über die Vorrechte und Immunitäten der Sonderorganisationen der Vereinten Nationen (mit Anhängen)"
 lang: "de"
-version: "2017-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20170203/de/xml/fedlex-data-admin-ch-eli-cc-2012-664-20170203-de-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/664/20210922/de/xml/fedlex-data-admin-ch-eli-cc-2012-664-20210922-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **2012** 5695
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen <br>über die Vorrechte und Immunitäten der <br>Sonderorganisationen der Vereinten Nationen
 
@@ -23,7 +23,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 25. September 2012
 
 In Kraft getreten für die Schweiz am 25. September 2012
 
-(Stand am 3. Februar 2017)
+(Stand am 22. September 2021)
 
 Da die Generalversammlung der Vereinten Nationen am 13. Februar 1946 eine Entschliessung angenommen hat, wonach die Vorrechte und Immunitäten, welche die Vereinten Nationen und die verschiedenen Sonderorganisationen geniessen, so weit wie möglich vereinheitlicht werden sollen;
 
@@ -49,7 +49,7 @@ In diesem Übereinkommen bedeuten:
   - g. Weltgesundheitsorganisation,
   - h. Weltpostverein,
   - i. Internationale Fernmeldeunion,
-  - j. jede andere Organisation, die den Vereinten Nationen gemäss den Artikeln 57 und 63 der Charta der Vereinten Nationen[^2] angeschlossen ist;
+  - j. jede andere Organisation, die den Vereinten Nationen gemäss den Artikeln 57 und 63 der Charta der Vereinten Nationen[^1] angeschlossen ist;
 - (iii) Übereinkommen: mit Bezug auf eine bestimmte Sonderorganisation die allgemeinen Bestimmungen, die durch den endgültigen (oder revidierten) Wortlaut des Anhangs abgeändert wurden, den diese Sonderorganisation gemäss den Abschnitten 36 und 38 übermittelt hat;
 - (iv) Vermögenswerte und Guthaben: im Sinne von Artikel III auch Vermögenswerte und Mittel, die durch eine Sonderorganisation in Ausübung ihrer satzungsmässigen Befugnisse verwaltet werden;
 - (v) Vertreter der Mitglieder: im Sinne der Artikel V und VII alle Vertreter, Ersatzmänner, Berater, technischen Sachverständigen und Delegationssekretäre;
@@ -236,7 +236,7 @@ Jede Sonderorganisation sorgt für geeignete Verfahren zur Beilegung:
 
 ## Abschnitt 32
 
-Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens wird dem Internationalen Gerichtshof vorgelegt, sofern nicht die Parteien im Einzelfall ein anderes Beilegungsverfahren vereinbaren. Entsteht zwischen einer Sonderorganisation und einem Mitgliedstaat eine Streitigkeit, so wird ein Gutachten über jede aufgeworfene Rechtsfrage eingeholt, im Einklang mit Artikel 96 der Charta, Artikel 65 des Statuts des Internationalen Gerichtshofs vom 26. Juni 1945[^3] sowie den einschlägigen Bestimmungen der zwischen den Vereinten Nationen und der beteiligten Sonderorganisation geschlossenen Übereinkommen. Das Gutachten des Gerichtshofs wird von den Parteien als bindend anerkannt.
+Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens wird dem Internationalen Gerichtshof vorgelegt, sofern nicht die Parteien im Einzelfall ein anderes Beilegungsverfahren vereinbaren. Entsteht zwischen einer Sonderorganisation und einem Mitgliedstaat eine Streitigkeit, so wird ein Gutachten über jede aufgeworfene Rechtsfrage eingeholt, im Einklang mit Artikel 96 der Charta, Artikel 65 des Statuts des Internationalen Gerichtshofs vom 26. Juni 1945[^2] sowie den einschlägigen Bestimmungen der zwischen den Vereinten Nationen und der beteiligten Sonderorganisation geschlossenen Übereinkommen. Das Gutachten des Gerichtshofs wird von den Parteien als bindend anerkannt.
 
 ###### Art. X Anhänge und Anwendung des Übereinkommens<br>auf die einzelnen Sonderorganisationen
 
@@ -322,9 +322,9 @@ Der Generalsekretär übermittelt eine Abschrift des vorliegenden Übereinkommen
 
 Anhang I
 
-# Internationale Arbeitsorganisation[^4]
+# Internationale Arbeitsorganisation[^3]
 
-Die allgemeinen Bestimmungen finden auf die Internationale Arbeitsorganisation[^5] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Internationale Arbeitsorganisation[^4] (Organisation) wie folgt Anwendung:
 
 1. Artikel V (mit Ausnahme von Abschnitt 13 Buchstabe c) sowie Artikel VII Abschnitt 25 Absätze 1 und 2 Ziffer i finden auf die Arbeitgeber- und Arbeitnehmervertreter und deren Stellvertreter im Verwaltungsrat der Internationalen Arbeitsorganisation sowie auf die sie vertretenden Personen Anwendung; nur der Verwaltungsrat kann die Immunität einer solchen Person nach Abschnitt 16 aufheben.
 
@@ -341,9 +341,9 @@ Die allgemeinen Bestimmungen finden auf die Internationale Arbeitsorganisation[^
 
 Anhang II
 
-# Ernährungs- und Landwirtschaftsorganisation <br>der Vereinten Nationen[^6]
+# Ernährungs- und Landwirtschaftsorganisation <br>der Vereinten Nationen[^5]
 
-Die allgemeinen Bestimmungen finden auf die Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen[^7] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen[^6] (Organisation) wie folgt Anwendung:
 
 1. Artikel V sowie Artikel VII Abschnitt 25 Absätze 1 und 2 Ziffer I finden auf den Vorsitzenden des Rates der Organisation und auf die Vertreter der assoziierten Mitglieder Anwendung; nur der Rat der Organisation kann die Immunität des Vorsitzenden nach Abschnitt 16 aufheben.
 
@@ -360,9 +360,9 @@ Die allgemeinen Bestimmungen finden auf die Ernährungs- und Landwirtschaftsorga
 
 Anhang III
 
-# Internationale Zivilluftfahrt-Organisation[^8]
+# Internationale Zivilluftfahrt-Organisation[^7]
 
-Die allgemeinen Bestimmungen finden auf die Internationale Zivilluftfahrt-Organisation[^9] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Internationale Zivilluftfahrt-Organisation[^8] (Organisation) wie folgt Anwendung:
 
 1. Die Vorrechte, Immunitäten, Befreiungen und Erleichterungen nach Abschnitt 21 werden auch dem Präsidenten des Rats der Organisation gewährt.
 
@@ -377,9 +377,9 @@ Die allgemeinen Bestimmungen finden auf die Internationale Zivilluftfahrt-Organi
 
 Anhang IV
 
-# Organisation der Vereinten Nationen für Erziehung, <br>Wissenschaft und Kultur[^10]
+# Organisation der Vereinten Nationen für Erziehung, <br>Wissenschaft und Kultur[^9]
 
-Die allgemeinen Bestimmungen finden auf die Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur[^11] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur[^10] (Organisation) wie folgt Anwendung:
 
 1. Artikel V sowie Artikel VII Abschnitt 25 Absätze 1 und 2 Ziffer i finden auf den Präsidenten der Konferenz und auf die Mitglieder des Exekutivrats der Organisation, ihre Stellvertreter und Berater Anwendung; nur der Exekutivrat kann die Immunität einer solchen Person nach Abschnitt 16 aufheben.
 
@@ -394,9 +394,9 @@ Die allgemeinen Bestimmungen finden auf die Organisation der Vereinten Nationen 
 
 Anhang V
 
-# Internationaler Währungsfonds[^12]
+# Internationaler Währungsfonds[^11]
 
-Das Übereinkommen (einschliesslich dieses Anhangs) findet auf den Internationalen Währungsfonds[^13] (Fonds) wie folgt Anwendung:
+Das Übereinkommen (einschliesslich dieses Anhangs) findet auf den Internationalen Währungsfonds[^12] (Fonds) wie folgt Anwendung:
 
 1. Abschnitt 32 gilt nur für Streitigkeiten über die Auslegung oder Anwendung derjenigen Vorrechte und Immunitäten, die dem Fonds allein aufgrund dieses Übereinkommens zustehen und nicht zu denjenigen gehören, die er gemäss seiner Gründungsakte oder einer anderen Bestimmung beanspruchen kann.
 
@@ -404,9 +404,9 @@ Das Übereinkommen (einschliesslich dieses Anhangs) findet auf den International
 
 Anhang VI
 
-# Internationale Bank für Wiederaufbau und Entwicklung[^14]
+# Internationale Bank für Wiederaufbau und Entwicklung[^13]
 
-Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die Internationale Bank für Wiederaufbau und Entwicklung[^15] (Bank) wie folgt Anwendung:
+Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die Internationale Bank für Wiederaufbau und Entwicklung[^14] (Bank) wie folgt Anwendung:
 
 1. Abschnitt 4 wird durch folgenden Wortlaut ersetzt:
 
@@ -418,9 +418,9 @@ Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die International
 
 Anhang VII
 
-# Weltgesundheitsorganisation[^16]
+# Weltgesundheitsorganisation[^15]
 
-Die allgemeinen Bestimmungen finden auf die Weltgesundheitsorganisation[^17] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Weltgesundheitsorganisation[^16] (Organisation) wie folgt Anwendung:
 
 1. Artikel V sowie Artikel VII Abschnitt 25 Absätze 1 und 2 Ziffer i finden auf die zu Mitgliedern des Exekutivrats der Organisation ernannten Personen, ihre Stellvertreter und Berater Anwendung; nur der Rat kann die Immunität einer solchen Person nach Abschnitt 16 aufheben.
 
@@ -440,31 +440,31 @@ Die allgemeinen Bestimmungen finden auf die Weltgesundheitsorganisation[^17] (Or
 
 Anhang VIII
 
-# Weltpostverein[^18]
+# Weltpostverein[^17]
 
-Die allgemeinen Bestimmungen finden auf den Weltpostverein[^19] ohne Änderung Anwendung.
+Die allgemeinen Bestimmungen finden auf den Weltpostverein[^18] ohne Änderung Anwendung.
 
 Anhang IX
 
-# Internationale Fernmeldeunion[^20]
+# Internationale Fernmeldeunion[^19]
 
-Die allgemeinen Bestimmungen finden auf die Internationale Fernmeldeunion[^21] ohne Änderung Anwendung; die Internationale Fernmeldeunion nimmt hinsichtlich der Erleichterungen im Nachrichtenverkehr nach Artikel IV Abschnitt 11 keine bevorzugte Behandlung für sich in Anspruch.
+Die allgemeinen Bestimmungen finden auf die Internationale Fernmeldeunion[^20] ohne Änderung Anwendung; die Internationale Fernmeldeunion nimmt hinsichtlich der Erleichterungen im Nachrichtenverkehr nach Artikel IV Abschnitt 11 keine bevorzugte Behandlung für sich in Anspruch.
 
 Anhang X
 
-# Internationale Flüchtlingsorganisation[^22]
+# Internationale Flüchtlingsorganisation[^21]
 
 Anhang XI
 
-# Weltorganisation für Meteorologie[^23]
+# Weltorganisation für Meteorologie[^22]
 
-Die allgemeinen Bestimmungen finden auf die Weltorganisation für Meteorologie[^24] ohne Änderung Anwendung.
+Die allgemeinen Bestimmungen finden auf die Weltorganisation für Meteorologie[^23] ohne Änderung Anwendung.
 
 Anhang XII
 
-# Internationale Seeschifffahrts-Organisation[^25]
+# Internationale Seeschifffahrts-Organisation[^24]
 
-Die allgemeinen Bestimmungen finden auf die Internationale Seeschifffahrts-Organisation[^26] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Internationale Seeschifffahrts-Organisation[^25] (Organisation) wie folgt Anwendung:
 
 1. Die Vorrechte, Immunitäten, Befreiungen und Erleichterungen nach Artikel VI Abschnitt 21 werden dem Generalsekretär der Organisation, dem Stellvertretenden Generalsekretär und dem Sekretär des Schiffssicherheitsausschusses mit der Massgabe gewährt, dass der vorliegende Absatz das Mitglied, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, nicht dazu verpflichtet, Artikel VI Abschnitt 21 auf seine Staatsangehörigen anzuwenden.
 
@@ -480,9 +480,9 @@ Die allgemeinen Bestimmungen finden auf die Internationale Seeschifffahrts-Organ
 
 Anhang XIII
 
-# Internationale Finanz-Corporation[^27]
+# Internationale Finanz-Corporation[^26]
 
-Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die Internationale Finanz-Corporation[^28] (Corporation) wie folgt Anwendung:
+Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die Internationale Finanz-Corporation[^27] (Corporation) wie folgt Anwendung:
 
 1. Abschnitt 4 wird durch folgenden Wortlaut ersetzt:
 
@@ -498,9 +498,9 @@ Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die International
 
 Anhang XIV
 
-# Internationale Entwicklungsorganisation[^29]
+# Internationale Entwicklungsorganisation[^28]
 
-Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die Internationale Entwicklungsorganisation[^30] (Organisation) wie folgt Anwendung:
+Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die Internationale Entwicklungsorganisation[^29] (Organisation) wie folgt Anwendung:
 
 1. Abschnitt 4 wird durch folgenden Wortlaut ersetzt:
 
@@ -512,9 +512,9 @@ Das Übereinkommen (einschliesslich dieses Anhangs) findet auf die International
 
 Anhang XV
 
-# Weltorganisation für geistiges Eigentum[^31]
+# Weltorganisation für geistiges Eigentum[^30]
 
-Die allgemeinen Bestimmungen finden auf die Weltorganisation für geistiges Eigentum[^32] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Weltorganisation für geistiges Eigentum[^31] (Organisation) wie folgt Anwendung:
 
 1. Die Vorrechte, Immunitäten, Befreiungen und Erleichterungen nach Artikel VI Abschnitt 21 werden auch den stellvertretenden Direktoren der Organisation gewährt.
 
@@ -530,9 +530,9 @@ Die allgemeinen Bestimmungen finden auf die Weltorganisation für geistiges Eige
 
 Anhang XVI
 
-# Internationale Fonds für landwirtschaftliche Entwicklung[^33]
+# Internationale Fonds für landwirtschaftliche Entwicklung[^32]
 
-Die allgemeinen Bestimmungen finden auf den Internationalen Fonds für landwirtschaftliche Entwicklung[^34] (Fonds) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf den Internationalen Fonds für landwirtschaftliche Entwicklung[^33] (Fonds) wie folgt Anwendung:
 
 1. Die Vorrechte, Immunitäten, Befreiungen und Erleichterungen nach Abschnitt 21 werden auch jedem stellvertretenden Direktor der Organisation gewährt.
 
@@ -547,9 +547,9 @@ Die allgemeinen Bestimmungen finden auf den Internationalen Fonds für landwirts
 
 Anlage XVII
 
-# Organisation der Vereinten Nationen für industrielle <br>Entwicklung[^35]
+# Organisation der Vereinten Nationen für industrielle <br>Entwicklung[^34]
 
-Die allgemeinen Bestimmungen finden auf die Organisation der Vereinten Nationen für industrielle Entwicklung[^36] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Organisation der Vereinten Nationen für industrielle Entwicklung[^35] (Organisation) wie folgt Anwendung:
 
 - 1. a.
   Sachverständige (mit Ausnahme von Bediensteten im Sinne von Artikel VI), die in Ausschüssen der Organisation tätig sind oder Aufträge für dieselbe erledigen, geniessen die Vorrechte und Immunitäten, die zur wirksamen Wahrnehmung ihrer Aufgaben notwendig sind, und zwar auch auf Reisen, die sie anlässlich ihrer Tätigkeit in Verbindung mit diesen Ausschüssen oder Aufträgen unternehmen. Insbesondere geniessen sie:
@@ -565,9 +565,9 @@ Die allgemeinen Bestimmungen finden auf die Organisation der Vereinten Nationen 
 
 Anlage XVIII
 
-# Weltorganisation für Tourismus[^37]
+# Weltorganisation für Tourismus[^36]
 
-Die allgemeinen Bestimmungen finden auf die Weltorganisation für Tourismus[^38] (Organisation) wie folgt Anwendung:
+Die allgemeinen Bestimmungen finden auf die Weltorganisation für Tourismus[^37] (Organisation) wie folgt Anwendung:
 
 1. Artikel V und Artikel VII Abschnitt 25 Absätze 1 und 2 Ziffer i des Übereinkommens erstrecken sich auf die Vertreter von assoziierten Mitgliedern, die sich im Einklang mit der Satzung der Organisation (Satzung) an der Arbeit der Organisation beteiligen.
 
@@ -591,7 +591,7 @@ Die allgemeinen Bestimmungen finden auf die Weltorganisation für Tourismus[^38]
 
 6. Die Vorrechte und Immunitäten, Befreiungen und Erleichterungen nach Abschnitt 21 werden auch dem stellvertretenden Generalsekretär der Organisation, seinem Ehegatten und minderjährigen Kindern gewährt.
 
-Geltungsbereich am 3. Februar 2017
+Geltungsbereich am 22. September 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -670,7 +670,6 @@ Geltungsbereich am 3. Februar 2017
 | Malta | 27. Juni | 1968 N | 21. September | 1964 |
 | Marokko | 28. April | 1958 B | 28. April | 1958 |
 | Mauritius | 18. Juli | 1969 N | 12. März | 1968 |
-| Mazedonien | 11. März | 1996 N | 17. November | 1991 |
 | Moldau | 2. September | 2011 B | 2. September | 2011 |
 | Mongolei | 3. März | 1970 B | 3. März | 1970 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
@@ -682,9 +681,11 @@ Geltungsbereich am 3. Februar 2017
 | Niederlande** | 2. Dezember | 1948 B | 2. Dezember | 1948 |
 | Niger | 15. Mai | 1968 B | 15. Mai | 1968 |
 | Nigeria | 26. Juni | 1961 N | 1. Oktober | 1960 |
+| Nordmazedonien | 11. März | 1996 N | 17. November | 1991 |
 | Norwegen* | 25. Januar | 1950 B | 25. Januar | 1950 |
 | Österreich | 21. Juli | 1950 B | 21. Juli | 1950 |
 | Pakistan* | 23. Juli | 1951 B | 23. Juli | 1951 |
+| Palästina | 29. März | 2018 B | 29. März | 2018 |
 | Paraguay | 13. Januar | 2006 B | 13. Januar | 2006 |
 | Philippinen | 20. März | 1950 B | 20. März | 1950 |
 | Polen | 19. Juni | 1969 B | 19. Juni | 1969 |
@@ -724,7 +725,7 @@ Geltungsbereich am 3. Februar 2017
 | Vereinigtes Königreich* | 16. August | 1949 B | 16. August | 1949 |
 | Zentralafrikanische Republik | 15. Oktober | 1962 B | 15. Oktober | 1962 |
 | Zypern | 6. Mai | 1964 N | 16. August | 1960 |
-| * Vorbehalte und Erklärungen** EinwendungenDie Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen** EinwendungenDie Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärung
 
@@ -750,41 +751,40 @@ Die Schweiz verpflichtet sich dazu, die Bestimmungen des Übereinkommens gemäss
 - 16. Organisation der Vereinten Nationen für industrielle Entwicklung (UNIDO)
 - 17. Weltorganisation für Tourismus (WTO).
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: SR 0.120
-[^3]: SR 0.193.501
-[^4]: Text in französischer Originalfassung vom Generalsekretär am 14. Sept. 1948 erhalten.
-[^5]: SR 0.820.1; Verfassung vom 28. Juni 1919 der Internationalen Arbeitsorganisation
-[^6]: Text in französischer Originalfassung vom Generalsekretär am 28. Dez. 1965 erhalten.
-[^7]: SR 0.910.5; Satzung der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen vom 16. Okt. 1945
-[^8]: Verbindliche englische Fassung vom Generalsekretär am 11. Aug. 1948 erhalten.
-[^9]: SR 0.748.0; Übereinkommen vom 7. Dez. 1944 über die internationale Zivilluftfahrt
-[^10]: Text in französischer Originalfassung vom Generalsekretär am 7. Febr. 1949 erhalten.
-[^11]: SR 0.401; Verfassung der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur vom 16. Nov. 1945
-[^12]: Text in französischer Originalfassung vom Generalsekretär am 9. Mai 1949 erhalten.
-[^13]: SR 0.979.1; Übereink. vom 22. Juli 1944 über den Internationalen Währungsfonds
-[^14]: Text in französischer Originalfassung vom Generalsekretär am 29. April 1949 erhalten.
-[^15]: SR 0.979.2; Abk. vom 22. Juli 1944 über die Internationale Bank für Wiederaufbau und Entwicklung
-[^16]: Text in französischer Originalfassung vom Generalsekretär am 25. Juli 1958 erhalten.
-[^17]: SR 0.810.1; Verfassung der Weltgesundheitsorganisation vom 22. Juli 1946
-[^18]: Text in französischer Originalfassung vom Generalsekretär am 11. Juli 1949 erhalten.
-[^19]: SR 0.783.51; Satzung des Weltpostvereins vom 10. Juli 1964
-[^20]: Text in französischer Originalfassung vom Generalsekretär am 6. Jan. 1951 erhalten.
-[^21]: SR 0.784.01; Konstitution der Internationalen Fernmeldeunion vom 22. Dez. 1992
-[^22]: Die Internationale Flüchtlingsorganisation wurde am 15. Febr. 1952 aufgelöst.
-[^23]: Text in französischer Originalfassung vom Generalsekretär am 29. Dez. 1951 erhalten.
-[^24]: SR 0.429.01; Übereink. vom 11. Okt. 1947 über die Weltorganisation für Meteorologie
-[^25]: Text in französischer Originalfassung vom Generalsekretär am 8. April 2002 erhalten.
-[^26]: SR 0.747.305.91; Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation
-[^27]: Text in französischer Originalfassung vom Generalsekretär am 22. April 1959 erhalten.
-[^28]: SR 0.979.4; Abk. vom 25. Mai 1955 über die Internationale Finanz-Corporation
-[^29]: Text in französischer Originalfassung vom Generalsekretär am 15. Febr. 1962 erhalten.
-[^30]: SR 0.979.3; Abk. vom 26. Jan. 1960 über die Internationale Entwicklungsorganisation
-[^31]: Text in französischer Originalfassung vom Generalsekretär am 19. Okt. 1977 erhalten.
-[^32]: SR 0.230; Übereink. vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum
-[^33]: Text in französischer Originalfassung vom Generalsekretär am 16. Dez. 1977 erhalten.
-[^34]: SR 0.972.0; Vereinb. vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung
-[^35]: Text in französischer Originalfassung vom Generalsekretär am 15. Sept. 1987 erhalten.
-[^36]: SR 0.974.11; Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung
-[^37]: Text in französischer Originalfassung vom Generalsekretär am 30. Juli 2008 erhalten.
-[^38]: SR 0.935.21;Statuten vom 27. Sept. 1970 der Weltorganisation für Tourismus
+[^1]: SR 0.120
+[^2]: SR 0.193.501
+[^3]: Text in französischer Originalfassung vom Generalsekretär am 14. Sept. 1948 erhalten.
+[^4]: SR 0.820.1; Verfassung vom 28. Juni 1919 der Internationalen Arbeitsorganisation
+[^5]: Text in französischer Originalfassung vom Generalsekretär am 28. Dez. 1965 erhalten.
+[^6]: SR 0.910.5; Satzung der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen vom 16. Okt. 1945
+[^7]: Verbindliche englische Fassung vom Generalsekretär am 11. Aug. 1948 erhalten.
+[^8]: SR 0.748.0; Übereinkommen vom 7. Dez. 1944 über die internationale Zivilluftfahrt
+[^9]: Text in französischer Originalfassung vom Generalsekretär am 7. Febr. 1949 erhalten.
+[^10]: SR 0.401; Verfassung der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur vom 16. Nov. 1945
+[^11]: Text in französischer Originalfassung vom Generalsekretär am 9. Mai 1949 erhalten.
+[^12]: SR 0.979.1; Übereink. vom 22. Juli 1944 über den Internationalen Währungsfonds
+[^13]: Text in französischer Originalfassung vom Generalsekretär am 29. April 1949 erhalten.
+[^14]: SR 0.979.2; Abk. vom 22. Juli 1944 über die Internationale Bank für Wiederaufbau und Entwicklung
+[^15]: Text in französischer Originalfassung vom Generalsekretär am 25. Juli 1958 erhalten.
+[^16]: SR 0.810.1; Verfassung der Weltgesundheitsorganisation vom 22. Juli 1946
+[^17]: Text in französischer Originalfassung vom Generalsekretär am 11. Juli 1949 erhalten.
+[^18]: SR 0.783.51; Satzung des Weltpostvereins vom 10. Juli 1964
+[^19]: Text in französischer Originalfassung vom Generalsekretär am 6. Jan. 1951 erhalten.
+[^20]: SR 0.784.01; Konstitution der Internationalen Fernmeldeunion vom 22. Dez. 1992
+[^21]: Die Internationale Flüchtlingsorganisation wurde am 15. Febr. 1952 aufgelöst.
+[^22]: Text in französischer Originalfassung vom Generalsekretär am 29. Dez. 1951 erhalten.
+[^23]: SR 0.429.01; Übereink. vom 11. Okt. 1947 über die Weltorganisation für Meteorologie
+[^24]: Text in französischer Originalfassung vom Generalsekretär am 8. April 2002 erhalten.
+[^25]: SR 0.747.305.91; Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation
+[^26]: Text in französischer Originalfassung vom Generalsekretär am 22. April 1959 erhalten.
+[^27]: SR 0.979.4; Abk. vom 25. Mai 1955 über die Internationale Finanz-Corporation
+[^28]: Text in französischer Originalfassung vom Generalsekretär am 15. Febr. 1962 erhalten.
+[^29]: SR 0.979.3; Abk. vom 26. Jan. 1960 über die Internationale Entwicklungsorganisation
+[^30]: Text in französischer Originalfassung vom Generalsekretär am 19. Okt. 1977 erhalten.
+[^31]: SR 0.230; Übereink. vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum
+[^32]: Text in französischer Originalfassung vom Generalsekretär am 16. Dez. 1977 erhalten.
+[^33]: SR 0.972.0; Vereinb. vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung
+[^34]: Text in französischer Originalfassung vom Generalsekretär am 15. Sept. 1987 erhalten.
+[^35]: SR 0.974.11; Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung
+[^36]: Text in französischer Originalfassung vom Generalsekretär am 30. Juli 2008 erhalten.
+[^37]: SR 0.935.21;Statuten vom 27. Sept. 1970 der Weltorganisation für Tourismus
