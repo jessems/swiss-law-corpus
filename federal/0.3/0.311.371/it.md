@@ -4,22 +4,22 @@ sr: "0.311.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/135_138_138"
 title: "Accordo addizionale del 7 settembre 1956 concernente l'abolizione della schiavitù, della tratta degli schiavi e delle istituzioni e pratiche analoghe alla schiavitù"
 lang: "it"
-version: "2017-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20170404/it/xml/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20170404-it-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/135_138_138/20210922/it/xml/fedlex-data-admin-ch-eli-cc-1965-135_138_138-20210922-it-xml-8.xml"
 format: "akn"
 ---
 
-0.311.371 (Stato 4 aprile 2017)Nicht löschen bitte "[^1] " !!
-
 0.311.371
 
-Traduzione*[^2]*
+<sup></sup>RU **1965** 138; FF **1963** 1953
 
-Accordo addizionale<br>concernente l’abolizione della schiavitù, della tratta degli schiavi e delle istituzioni e pratiche analoghe alla schiavitù
+Traduzione
 
-Conchiuso a Ginevra il 7 settembre 1956 <br>Approvato dall’Assemblea federale il 17 giugno 1964[^3] <br>Istrumento d’adesione depositato dalla Svizzera il 28 luglio 1964 <br>Entrato in vigore per la Svizzera il 28 luglio 1964
+Accordo addizionale <br>concernente l’abolizione della schiavitù, della tratta degli schiavi e delle istituzioni e pratiche analoghe alla schiavitù
 
-(Stato 4 aprile 2017)
+Conchiuso a Ginevra il 7 settembre 1956<br>Approvato dall’Assemblea federale il 17 giugno 1964[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 28 luglio 1964<br>Entrato in vigore per la Svizzera il 28 luglio 1964
+
+(Stato 22 settembre 2021)
 
 *Preambolo*
 
@@ -27,13 +27,13 @@ Gli Stati partecipanti al presente Accordo,
 
 considerando che la libertà è un diritto che ogni essere umano acquista alla nascita;
 
-coscienti che i popoli delle Nazioni Unite hanno riaffermato nella Carta[^4] la fede nella dignità e nel valore della persona umana;
+coscienti che i popoli delle Nazioni Unite hanno riaffermato nella Carta[^2] la fede nella dignità e nel valore della persona umana;
 
 considerando che la dichiarazione universale dei diritti dell’Uomo, proclamata <br>dall’Assemblea generale un ideale da conseguirsi da ogni popolo e nazione, stabilisce che nessuno può essere tenuto in schiavitù e che la schiavitù e la tratta degli schiavi sono vietati in qualunque forma;
 
-riconoscendo che dopo la conclusione della Convenzione di Ginevra del 25 settembre 1926[^5] concernente la schiavitù, intesa ad abolire la schiavitù e la tratta degli schiavi, sono stati compiuti nuovi progressi su questo cammino;
+riconoscendo che dopo la conclusione della Convenzione di Ginevra del 25 settembre 1926[^3] concernente la schiavitù, intesa ad abolire la schiavitù e la tratta degli schiavi, sono stati compiuti nuovi progressi su questo cammino;
 
-tenendo conto della convenzione del 1930[^6] sul lavoro forzato e di quanto la Organizzazione internazionale del Lavoro ha fatto successivamente circa il lavoro forzato obbligatorio;
+tenendo conto della convenzione del 1930[^4] sul lavoro forzato e di quanto la Organizzazione internazionale del Lavoro ha fatto successivamente circa il lavoro forzato obbligatorio;
 
 riscontrato per altro che la schiavitù, la tratta degli schiavi e le istituzioni e pratiche analoghe alla schiavitù non sono ancora rimosse in ogni regione del mondo;
 
@@ -161,7 +161,7 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 4 aprile 2017
+Campo d’applicazione il 22 settembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -172,7 +172,7 @@ Campo d’applicazione il 4 aprile 2017
 | Arabia Saudita | 5 luglio | 1973 A | 5 luglio | 1973 |
 | Argentina | 13 agosto | 1964 A | 13 agosto | 1964 |
 | Australia | 6 gennaio | 1958 | 6 gennaio | 1958 |
-| [tab]Tutti i territori non autonomi, sotto tutela ed altri territori non metropolitani che l’Australia rappresenta sul piano internazionale | 6 gennaio | 1958 | 6 gennaio | 1958 |
+| Tutti i territori non autonomi,<br> sotto tutela ed altri territori <br> non metropolitani che l’Australia<br> rappresenta sul piano <br> internazionale | 6 gennaio | 1958 | 6 gennaio | 1958 |
 | Austria | 7 ottobre | 1963 A | 7 ottobre | 1963 |
 | Azerbaigian | 16 agosto | 1996 A | 16 agosto | 1996 |
 | Bahamas | 10 giugno | 1976 S | 10 luglio | 1973 |
@@ -209,7 +209,7 @@ Campo d’applicazione il 4 aprile 2017
 | Filippine | 17 novembre | 1964 A | 17 novembre | 1964 |
 | Finlandia | 1° aprile | 1959 A | 1° aprile | 1959 |
 | Francia | 26 maggio | 1964 | 26 maggio | 1964 |
-| [tab]Tutti i territori della Repubblica francese | 26 maggio | 1964 | 26 maggio | 1964 |
+| Tutti i territori della Repubblica<br> francese | 26 maggio | 1964 | 26 maggio | 1964 |
 | Germania | 14 gennaio | 1959 | 14 gennaio | 1959 |
 | Ghana | 3 maggio | 1963 A | 3 maggio | 1963 |
 | Giamaica | 30 luglio | 1964 S | 6 agosto | 1962 |
@@ -224,7 +224,7 @@ Campo d’applicazione il 4 aprile 2017
 | Iraq | 30 settembre | 1963 | 30 settembre | 1963 |
 | Irlanda | 18 settembre | 1961 A | 18 settembre | 1961 |
 | Islanda | 17 novembre | 1965 A | 17 novembre | 1965 |
-| Israele | 23 ottobre | 1957 | 23 ottobre | 1957 |
+| Israele* | 23 ottobre | 1957 | 23 ottobre | 1957 |
 | Italia | 12 febbraio | 1958 | 12 febbraio | 1958 |
 | Kazakistan | 1° maggio | 2008 A | 1° maggio | 2008 |
 | Kirghizistan | 5 settembre | 1997 A | 5 settembre | 1997 |
@@ -234,7 +234,7 @@ Campo d’applicazione il 4 aprile 2017
 | Lettonia | 14 aprile | 1992 A | 14 aprile | 1992 |
 | Libia | 16 maggio | 1989 A | 16 maggio | 1989 |
 | Lussemburgo | 1° maggio | 1967 | 1° maggio | 1967 |
-| Macedonia | 18 gennaio | 1994 S | 17 novembre | 1991 |
+| Macedonia del Nord | 18 gennaio | 1994 S | 17 novembre | 1991 |
 | Madagascar | 29 febbraio | 1972 A | 29 febbraio | 1972 |
 | Malawi | 2 agosto | 1965 A | 2 agosto | 1965 |
 | Malaysia | 18 novembre | 1957 A | 18 novembre | 1957 |
@@ -256,11 +256,12 @@ Campo d’applicazione il 4 aprile 2017
 | Niue | 26 aprile | 1962 | 26 aprile | 1962 |
 | Tokelau | 26 aprile | 1962 | 26 aprile | 1962 |
 | Paesi Bassi | 3 dicembre | 1957 | 3 dicembre | 1957 |
-| [tab]Aruba <sup>c</sup> | 3 dicembre | 1957 | 3 dicembre | 1957 |
-| [tab]Curaçao | 3 dicembre | 1957 | 3 dicembre | 1957 |
-| [tab]Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 3 dicembre | 1957 | 3 dicembre | 1957 |
-| [tab]Sint Maarten | 3 dicembre | 1957 | 3 dicembre | 1957 |
+| Aruba <sup>c</sup> | 3 dicembre | 1957 | 3 dicembre | 1957 |
+| Curaçao | 3 dicembre | 1957 | 3 dicembre | 1957 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 3 dicembre | 1957 | 3 dicembre | 1957 |
+| Sint Maarten | 3 dicembre | 1957 | 3 dicembre | 1957 |
 | Pakistan | 20 marzo | 1958 | 20 marzo | 1958 |
+| Palestina | 22 marzo | 2018 A | 22 marzo | 2018 |
 | Paraguay | 27 settembre | 2007 A | 27 settembre | 2007 |
 | Polonia | 10 gennaio | 1963 | 10 gennaio | 1963 |
 | Portogallo | 10 agosto | 1959 | 10 agosto | 1959 |
@@ -270,7 +271,7 @@ Campo d’applicazione il 4 aprile 2017
 | Isola di Man | 30 aprile | 1957 | 30 aprile | 1957 |
 | Isole del Canale | 30 aprile | 1957 | 30 aprile | 1957 |
 | Isole Falkland | 6 settembre | 1957 | 6 settembre | 1957 |
-| [tab]San Cristoforo e Nevis (Saint-Kitts e Nevis) | 6 settembre | 1957 | 6 settembre | 1957 |
+| San Cristoforo e Nevis <br> (Saint-Kitts e Nevis) | 6 settembre | 1957 | 6 settembre | 1957 |
 | Sant’Elena | 6 settembre | 1957 | 6 settembre | 1957 |
 | Rep. Centrafricana | 30 dicembre | 1970 A | 30 dicembre | 1970 |
 | Romania | 13 novembre | 1957 | 13 novembre | 1957 |
@@ -290,8 +291,8 @@ Campo d’applicazione il 4 aprile 2017
 | Slovenia | 6 luglio | 1992 S | 25 giugno | 1991 |
 | Spagna | 21 novembre | 1967 A | 21 novembre | 1967 |
 | Sri Lanka | 21 marzo | 1958 | 21 marzo | 1958 |
-| Stati Uniti | 6 dicembre | 1967 A | 6 dicembre | 1967 |
-| [tab]Tutti i territori di cui gli Stati Uniti garantiscono le relazioni <br>internazionali | 6 dicembre | 1967 | 6 dicembre | 1967 |
+| Stati Uniti* | 6 dicembre | 1967 A | 6 dicembre | 1967 |
+| Tutti i territori di cui gli Stati <br> Uniti garantiscono le relazioni <br> internazionali | 6 dicembre | 1967 | 6 dicembre | 1967 |
 | Sudan | 9 settembre | 1957 | 9 settembre | 1957 |
 | Suriname | 12 ottobre | 1979 S | 25 novembre | 1975 |
 | Svezia | 28 ottobre | 1959 A | 28 ottobre | 1959 |
@@ -309,9 +310,7 @@ Campo d’applicazione il 4 aprile 2017
 | Uruguay | 7 giugno | 2001 A | 7 giugno | 2001 |
 | Zambia | 26 marzo | 1973 S | 24 ottobre | 1964 |
 | Zimbabwe | 1° dicembre | 1998 S | 18 aprile | 1980 |
-| <sup>a</sup> Dal 6 set. 1957 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una <br>dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 giu. 1999, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
-| <sup>b</sup>Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
-| <sup>c</sup>Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Dal 6 set. 1957 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una <br>dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 giu. 1999, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong.<sup>b</sup> Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.<sup>c</sup> Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
 
 Estensione dell’applicazione territoriale
 
@@ -328,9 +327,7 @@ Dichiarazioni giusta l’articolo 12 dell’accordo addizionale
 | Tonga | 18 ottobre | 1957 | 18 ottobre | 1957 |
 | Stati Uniti Tutti i territori di cui gli Stati Uniti garantiscono le relazioni internazionali | 6 dicembre | 1967 | 6 dicembre | 1967 |
 
-[^1]: RU 1965 138; FF 1963 1953
-[^2]: Dal testo originale francese.
-[^3]: RU 1965 137
-[^4]: RS 0.120
-[^5]: RS 0.311.37
-[^6]: RS 0.822.713.9
+[^1]: RU 1965 137
+[^2]: RS 0.120
+[^3]: RS 0.311.37
+[^4]: RS 0.822.713.9
