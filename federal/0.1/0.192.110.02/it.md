@@ -4,26 +4,24 @@ sr: "0.192.110.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/663"
 title: "Convenzione del 13 febbraio 1946 sui privilegi e le immunità delle Nazioni Unite"
 lang: "it"
-version: "2016-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/663/20160226/it/xml/fedlex-data-admin-ch-eli-cc-2012-663-20160226-it-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/663/20210922/it/xml/fedlex-data-admin-ch-eli-cc-2012-663-20210922-it-xml-6.xml"
 format: "akn"
 ---
 
 0.192.110.02
 
-RU **2012** 5683
+<sup></sup>RU **2012** 5683
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>sui privilegi e le immunità delle Nazioni Unite
 
-Conclusa a New York il 13 febbraio 1946
+Conclusa a New York il 13 febbraio 1946<br>Strumento di adesione depositato dalla Svizzera il 25 settembre 2012<br>Entrata in vigore per la Svizzera il 25 settembre 2012
 
-Strumento di adesione depositato dalla Svizzera il 25 settembre 2012<br>Entrata in vigore per la Svizzera il 25 settembre 2012
+(Stato 22 settembre 2021)
 
-(Stato 26 febbraio 2016)
-
-Considerato che l’articolo 104 dello Statuto delle Nazioni Unite[^2] (Statuto) stabilisce che l’Organizzazione gode, sul territorio di ciascuno dei suoi Membri, della capacità giuridica necessaria per l’esercizio delle sue funzioni e per il conseguimento dei suoi fini;
+Considerato che l’articolo 104 dello Statuto delle Nazioni Unite[^1] (Statuto) stabilisce che l’Organizzazione gode, sul territorio di ciascuno dei suoi Membri, della capacità giuridica necessaria per l’esercizio delle sue funzioni e per il conseguimento dei suoi fini;
 
 considerato che l’articolo 105 dello Statuto stabilisce che l’Organizzazione gode, sul territorio di ciascuno dei suoi Membri, dei privilegi e delle immunità necessari per il conseguimento dei suoi fini e che i rappresentanti dei Membri delle Nazioni Unite ed i funzionari dell’Organizzazione godranno parimenti dei privilegi e delle immunità necessari per l’esercizio indipendente delle loro funzioni inerenti all’Organizzazione,
 
@@ -200,7 +198,7 @@ L’Organizzazione prevede procedure adeguate per comporre:
 
 Sezione 30
 
-Ogni divergenza sull’interpretazione o l’applicazione della presente Convenzione è portata dinanzi alla Corte internazionale di Giustizia, salvo ove le parti abbiano stabilito, per un determinato caso, di ricorrere a una diversa modalità di composizione. Se nasce una controversia tra l’Organizzazione e uno Stato Membro, è chiesto un parere consultivo su ogni questione giuridica controversa, in conformità all’articolo 96 dello Statuto e all’articolo 65 dello Statuto della Corte internazionale di Giustizia del 26 giugno 1945[^3]. Il parere della Corte è accettato dalle parti come definitivo.
+Ogni divergenza sull’interpretazione o l’applicazione della presente Convenzione è portata dinanzi alla Corte internazionale di Giustizia, salvo ove le parti abbiano stabilito, per un determinato caso, di ricorrere a una diversa modalità di composizione. Se nasce una controversia tra l’Organizzazione e uno Stato Membro, è chiesto un parere consultivo su ogni questione giuridica controversa, in conformità all’articolo 96 dello Statuto e all’articolo 65 dello Statuto della Corte internazionale di Giustizia del 26 giugno 1945[^2]. Il parere della Corte è accettato dalle parti come definitivo.
 
 # Articolo finale
 
@@ -230,9 +228,9 @@ Il Segretario generale può concludere, con uno o più Membri, accordi aggiuntiv
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 febbraio 2016
+Campo d’applicazione il 22 settembre 2021
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 5 settembre | 1947 A | 5 settembre | 1947 |
 | Albania* | 2 luglio | 1957 A | 2 luglio | 1957 |
@@ -326,7 +324,7 @@ Campo d’applicazione il 26 febbraio 2016
 | Liechtenstein | 25 marzo | 1993 A | 25 marzo | 1993 |
 | Lituania* | 9 dicembre | 1993 | 9 dicembre | 1993 |
 | Lussemburgo | 14 febbraio | 1949 A | 14 febbraio | 1949 |
-| Macedonia | 18 agosto | 1993 S | 17 novembre | 1991 |
+| Macedonia del Nord | 18 agosto | 1993 S | 17 novembre | 1991 |
 | Madagascar | 23 maggio | 1962 S | 26 giugno | 1960 |
 | Malawi | 17 maggio | 1966 A | 17 maggio | 1966 |
 | Malaysia | 28 ottobre | 1957 S | 31 agosto | 1957 |
@@ -357,7 +355,7 @@ Campo d’applicazione il 26 febbraio 2016
 | Paraguay | 2 ottobre | 1953 A | 2 ottobre | 1953 |
 | Perù | 24 luglio | 1963 A | 24 luglio | 1963 |
 | Polonia | 8 gennaio | 1948 A | 8 gennaio | 1948 |
-| Portogallo* | 14 ottobre | 1998 A | 14 ottobre | 1998 |
+| Portogallo | 14 ottobre | 1998 A | 14 ottobre | 1998 |
 | Qatar* | 26 settembre | 2007 A | 26 settembre | 2007 |
 | Regno Unito | 17 settembre | 1946 A | 17 settembre | 1946 |
 | Romania* | 5 luglio | 1956 A | 5 luglio | 1956 |
@@ -399,8 +397,7 @@ Campo d’applicazione il 26 febbraio 2016
 | Yemen | 23 luglio | 1963 A | 23 luglio | 1963 |
 | Zambia | 16 giugno | 1975 S | 24 ottobre | 1964 |
 | Zimbabwe | 13 maggio | 1991 A | 13 maggio | 1991 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RS 0.120
-[^3]: RS 0.193.501
+[^1]: RS 0.120
+[^2]: RS 0.193.501
