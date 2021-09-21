@@ -4,8 +4,8 @@ sr: "0.192.110.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/663"
 title: "Convention du 13 février 1946 sur les privilèges et immunités des Nations Unies"
 lang: "fr"
-version: "2016-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/663/20160226/fr/xml/fedlex-data-admin-ch-eli-cc-2012-663-20160226-fr-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/663/20210922/fr/xml/fedlex-data-admin-ch-eli-cc-2012-663-20210922-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Texte original
 
 Convention<br>sur les privilèges et immunités des Nations Unies
 
-Conclue à New York le 13 février 1946
+Conclue à New York le 13 février 1946<br>Instrument d'adhésion déposé par la Suisse le 25 septembre 2012<br>Entrée en vigueur pour la Suisse le 25 septembre 2012
 
-Instrument d'adhésion déposé par la Suisse le 25 septembre 2012
-
-Entrée en vigueur pour la Suisse le 25 septembre 2012
-
-(Etat le 26 février 2016)
+(État le 22 septembre 2021)
 
 Considérant que l’art. 104 de la Charte des Nations Unies[^1] (Charte) stipule que l’Organisation jouit, sur le territoire de chacun de ses Membres, de la capacité juridique qui lui est nécessaire pour exercer ses fonctions et atteindre ses buts;
 
@@ -64,7 +60,7 @@ Sans être astreinte à aucun contrôle, réglementation ou moratoire financiers
 
 ## Section 6
 
-Dans l’exercice des droits qui lui sont accordés en vertu de la section 5 ci-dessus, l’Organisation des Nations Unies tiendra compte de toutes représentations du Gouvernement d’un Etat Membre, dans la mesure où elle estimera pouvoir y donner suite sans porter préjudice à ses propres intérêts.
+Dans l’exercice des droits qui lui sont accordés en vertu de la section 5 ci-dessus, l’Organisation des Nations Unies tiendra compte de toutes représentations du Gouvernement d’un État Membre, dans la mesure où elle estimera pouvoir y donner suite sans porter préjudice à ses propres intérêts.
 
 ## Section 7
 
@@ -108,7 +104,7 @@ En vue d’assurer aux représentants des Membres aux organes principaux et subs
 
 ## Section 13
 
-Dans le cas où l’incidence d’un impôt quelconque est subordonnée à la résidence de l’assujetti, les périodes pendant lesquelles les représentants des Membres auprès des organes principaux et subsidiaires des Nations Unies et aux conférences convoquées par l’Organisation des Nations Unies se trouveront sur le territoire d’un Etat Membre pour l’exercice de leurs fonctions ne seront pas considérées comme des périodes de résidence.
+Dans le cas où l’incidence d’un impôt quelconque est subordonnée à la résidence de l’assujetti, les périodes pendant lesquelles les représentants des Membres auprès des organes principaux et subsidiaires des Nations Unies et aux conférences convoquées par l’Organisation des Nations Unies se trouveront sur le territoire d’un État Membre pour l’exercice de leurs fonctions ne seront pas considérées comme des périodes de résidence.
 
 ## Section 14
 
@@ -116,7 +112,7 @@ Les privilèges et immunités sont accordés aux représentants des Membres non 
 
 ## Section 15
 
-Les dispositions des sections 11, 12 et 13 ne sont pas applicables dans le cas d’un représentant vis-à-vis des autorités de l’Etat dont il est ressortissant ou dont il est ou a été le représentant.
+Les dispositions des sections 11, 12 et 13 ne sont pas applicables dans le cas d’un représentant vis-à-vis des autorités de l’État dont il est ressortissant ou dont il est ou a été le représentant.
 
 ## Section 16
 
@@ -146,11 +142,11 @@ Outre les privilèges et immunités prévus à la section 18, le Secrétaire gé
 
 ## Section 20
 
-Les privilèges et immunités sont accordés aux fonctionnaires uniquement dans l’intérêt des Nations Unies et non à leur avantage personnel. Le Secrétaire général pourra et devra lever l’immunité accordée à un fonctionnaire dans tous les cas où, à son avis, cette immunité empêcherait que justice soit faite et pourra être levée sans porter préjudice aux intérêts de l’Organisation. A l’égard du Secrétaire général, le Conseil de Sécurité a qualité pour prononcer la levée des immunités.
+Les privilèges et immunités sont accordés aux fonctionnaires uniquement dans l’intérêt des Nations Unies et non à leur avantage personnel. Le Secrétaire général pourra et devra lever l’immunité accordée à un fonctionnaire dans tous les cas où, à son avis, cette immunité empêcherait que justice soit faite et pourra être levée sans porter préjudice aux intérêts de l’Organisation. À l’égard du Secrétaire général, le Conseil de Sécurité a qualité pour prononcer la levée des immunités.
 
 ## Section 21
 
-L’Organisation des Nations Unies collaborera, en tout temps, avec les autorités compétentes des Etats Membres en vue de faciliter la bonne administration de la justice, d’assurer l’observation des règlements de police et d’éviter tout abus auquel pourraient donner lieu les privilèges, immunités et facilités énumérés dans le présent article.
+L’Organisation des Nations Unies collaborera, en tout temps, avec les autorités compétentes des États Membres en vue de faciliter la bonne administration de la justice, d’assurer l’observation des règlements de police et d’éviter tout abus auquel pourraient donner lieu les privilèges, immunités et facilités énumérés dans le présent article.
 
 ###### Art. VI Experts en mission pour l’Organisation des Nations Unies
 
@@ -173,7 +169,7 @@ Les privilèges et immunités sont accordés aux experts dans l’intérêt de l
 
 ## Section 24
 
-L’Organisation des Nations Unies pourra délivrer des laissez-passer à ses fonctionnaires. Ces laissez-passer seront reconnus et acceptés, par les autorités des Etats Membres, comme titre valable de voyage en tenant compte des dispositions de la section 25.
+L’Organisation des Nations Unies pourra délivrer des laissez-passer à ses fonctionnaires. Ces laissez-passer seront reconnus et acceptés, par les autorités des États Membres, comme titre valable de voyage en tenant compte des dispositions de la section 25.
 
 ## Section 25
 
@@ -232,9 +228,9 @@ Le Secrétaire général pourra conclure, avec un ou plusieurs Membres, des acco
 
 (Suivent les signatures)
 
-Champ d’application le 26 février 2016
+Champ d’application le 22 septembre 2021
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 5 septembre | 1947 A | 5 septembre | 1947 |
 | Afrique du Sud* | 30 août | 2002 A | 30 août | 2002 |
@@ -282,14 +278,14 @@ Champ d’application le 26 février 2016
 | Danemark | 10 juin | 1948 A | 10 juin | 1948 |
 | Djibouti | 6 avril | 1978 S | 27 juin | 1977 |
 | Dominique | 24 novembre | 1987 S | 3 novembre | 1978 |
-| Egypte | 17 septembre | 1948 A | 17 septembre | 1948 |
+| Égypte | 17 septembre | 1948 A | 17 septembre | 1948 |
 | El Salvador | 9 juillet | 1947 A | 9 juillet | 1947 |
-| Emirats arabes unis | 2 juin | 2003 A | 2 juin | 2003 |
-| Equateur | 22 mars | 1956 A | 22 mars | 1956 |
+| Émirats arabes unis | 2 juin | 2003 A | 2 juin | 2003 |
+| Équateur | 22 mars | 1956 A | 22 mars | 1956 |
 | Espagne | 31 juillet | 1974 A | 31 juillet | 1974 |
 | Estonie | 21 octobre | 1991 A | 21 octobre | 1991 |
-| Etats-Unis* | 29 avril | 1970 A | 29 avril | 1970 |
-| Ethiopie | 22 juillet | 1947 A | 22 juillet | 1947 |
+| États-Unis* | 29 avril | 1970 A | 29 avril | 1970 |
+| Éthiopie | 22 juillet | 1947 A | 22 juillet | 1947 |
 | Fidji | 21 juin | 1971 S | 10 octobre | 1970 |
 | Finlande | 31 juillet | 1958 A | 31 juillet | 1958 |
 | France | 18 août | 1947 A | 18 août | 1947 |
@@ -328,7 +324,7 @@ Champ d’application le 26 février 2016
 | Liechtenstein | 25 mars | 1993 A | 25 mars | 1993 |
 | Lituanie* | 9 décembre | 1993 | 9 décembre | 1993 |
 | Luxembourg | 14 février | 1949 A | 14 février | 1949 |
-| Macédoine | 18 août | 1993 S | 17 novembre | 1991 |
+| Macédoine du Nord | 18 août | 1993 S | 17 novembre | 1991 |
 | Madagascar | 23 mai | 1962 S | 26 juin | 1960 |
 | Malaisie | 28 octobre | 1957 S | 31 août | 1957 |
 | Malawi | 17 mai | 1966 A | 17 mai | 1966 |
@@ -360,7 +356,7 @@ Champ d’application le 26 février 2016
 | Pays-Bas | 19 avril | 1948 A | 19 avril | 1948 |
 | Philippines | 28 octobre | 1947 A | 28 octobre | 1947 |
 | Pologne | 8 janvier | 1948 A | 8 janvier | 1948 |
-| Portugal* | 14 octobre | 1998 A | 14 octobre | 1998 |
+| Portugal | 14 octobre | 1998 A | 14 octobre | 1998 |
 | Pérou | 24 juillet | 1963 A | 24 juillet | 1963 |
 | Qatar* | 26 septembre | 2007 A | 26 septembre | 2007 |
 | Roumanie* | 5 juillet | 1956 A | 5 juillet | 1956 |
@@ -401,7 +397,7 @@ Champ d’application le 26 février 2016
 | Yémen | 23 juillet | 1963 A | 23 juillet | 1963 |
 | Zambie | 16 juin | 1975 S | 24 octobre | 1964 |
 | Zimbabwe | 13 mai | 1991 A | 13 mai | 1991 |
-| <sup>*</sup> <sup>Réserves</sup> et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RS 0.120
 [^2]: RS 0.193.501

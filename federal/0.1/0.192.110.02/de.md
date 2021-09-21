@@ -4,16 +4,16 @@ sr: "0.192.110.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/663"
 title: "Übereinkommen vom 13. Februar 1946 über die Vorrechte und Immunitäten der Vereinten Nationen"
 lang: "de"
-version: "2016-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/663/20160226/de/xml/fedlex-data-admin-ch-eli-cc-2012-663-20160226-de-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/663/20210922/de/xml/fedlex-data-admin-ch-eli-cc-2012-663-20210922-de-xml-6.xml"
 format: "akn"
 ---
 
 0.192.110.02
 
-AS **2012** 5683
+<sup></sup>AS **2012** 5683
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen <br>über die Vorrechte und Immunitäten <br>der Vereinten Nationen
 
@@ -21,9 +21,9 @@ Abgeschlossen in New York am 13. Februar 1946
 
 Schweizerische Beitrittsurkunde hinterlegt am 25. September 2012 <br>In Kraft getreten für die Schweiz am 25. September 2012
 
-(Stand am 26. Februar 2016)
+(Stand am 22. September 2021)
 
-Da Artikel 104 der Charta der Vereinten Nationen vom 26. Juni 1945[^2] (Charta) bestimmt, dass die Organisation der Vereinten Nationen (Organisation) im Hoheitsgebiet jedes Mitglieds die Rechts- und Geschäftsfähigkeit geniesst, die zur Wahrnehmung ihrer Aufgaben und zur Verwirklichung ihrer Ziele erforderlich ist;
+Da Artikel 104 der Charta der Vereinten Nationen vom 26. Juni 1945[^1] (Charta) bestimmt, dass die Organisation der Vereinten Nationen (Organisation) im Hoheitsgebiet jedes Mitglieds die Rechts- und Geschäftsfähigkeit geniesst, die zur Wahrnehmung ihrer Aufgaben und zur Verwirklichung ihrer Ziele erforderlich ist;
 
 da Artikel 105 der Charta bestimmt, dass die Organisation im Hoheitsgebiet jedes Mitglieds die Vorrechte und Immunitäten geniesst, die zur Verwirklichung ihrer Ziele erforderlich sind, und dass die Vertreterinnen und Vertreter der Mitglieder der Organisation und die Bediensteten der Organisation ebenfalls die Vorrechte und Immunitäten geniessen, deren sie bedürfen, um ihre mit der Organisation zusammenhängenden Aufgaben in voller Unabhängigkeit wahrnehmen zu können;
 
@@ -200,7 +200,7 @@ Die Organisation sorgt für geeignete Verfahren zur Beilegung:
 
 ## Abschnitt 30
 
-Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens wird dem Internationalen Gerichtshof vorgelegt, sofern nicht die Parteien im Einzelfall ein anderes Beilegungsverfahren vereinbaren. Entsteht zwischen der Organisation und einem Mitglied eine Streitigkeit, so wird ein Gutachten über jede aufgeworfene Rechtsfrage eingeholt, im Einklang mit Artikel 96 der Charta und Artikel 65 des Statuts des Internationalen Gerichtshofs vom 26. Juni 1945[^3]. Das Gutachten des Gerichtshofs wird von den Parteien als bindend anerkannt.
+Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens wird dem Internationalen Gerichtshof vorgelegt, sofern nicht die Parteien im Einzelfall ein anderes Beilegungsverfahren vereinbaren. Entsteht zwischen der Organisation und einem Mitglied eine Streitigkeit, so wird ein Gutachten über jede aufgeworfene Rechtsfrage eingeholt, im Einklang mit Artikel 96 der Charta und Artikel 65 des Statuts des Internationalen Gerichtshofs vom 26. Juni 1945[^2]. Das Gutachten des Gerichtshofs wird von den Parteien als bindend anerkannt.
 
 # Schlussartikel
 
@@ -230,9 +230,9 @@ Der Generalsekretär kann mit einzelnen oder mehreren Mitgliedern Zusatzabkommen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Februar 2016
+Geltungsbereich am 22. September 2021
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 17. September | 1948 B | 17. September | 1948 |
 | Äthiopien | 22. Juli | 1947 B | 22. Juli | 1947 |
@@ -328,7 +328,6 @@ Geltungsbereich am 26. Februar 2016
 | Malta | 27. Juni | 1968 N | 21. September | 1964 |
 | Marokko | 18. März | 1957 B | 18. März | 1957 |
 | Mauritius | 18. Juli | 1969 N | 12. März | 1968 |
-| Mazedonien | 18. August | 1993 N | 17. November | 1991 |
 | Mexiko* | 26. November | 1962 B | 26. November | 1962 |
 | Mikronesien | 5. Dezember | 2008 B | 5. Dezember | 2008 |
 | Moldau | 12. April | 1995 B | 12. April | 1995 |
@@ -345,6 +344,7 @@ Geltungsbereich am 26. Februar 2016
 | Niederlande | 19. April | 1948 B | 19. April | 1948 |
 | Niger | 25. August | 1961 N | 3. August | 1960 |
 | Nigeria | 26. Juni | 1961 N | 1. Oktober | 1960 |
+| Nordmazedonien | 18. August | 1993 N | 17. November | 1991 |
 | Norwegen | 18. August | 1947 B | 18. August | 1947 |
 | Österreich | 10. Mai | 1957 B | 10. Mai | 1957 |
 | Pakistan | 22. September | 1948 B | 22. September | 1948 |
@@ -354,7 +354,7 @@ Geltungsbereich am 26. Februar 2016
 | Peru | 24. Juli | 1963 B | 24. Juli | 1963 |
 | Philippinen | 28. Oktober | 1947 B | 28. Oktober | 1947 |
 | Polen | 8. Januar | 1948 B | 8. Januar | 1948 |
-| Portugal* | 14. Oktober | 1998 B | 14. Oktober | 1998 |
+| Portugal | 14. Oktober | 1998 B | 14. Oktober | 1998 |
 | Ruanda | 15. April | 1964 B | 15. April | 1964 |
 | Rumänien* | 5. Juli | 1956 B | 5. Juli | 1956 |
 | Russland* | 22. September | 1953 B | 22. September | 1953 |
@@ -397,10 +397,8 @@ Geltungsbereich am 26. Februar 2016
 | Vereinigte Staaten* | 29. April | 1970 B | 29. April | 1970 |
 | Vereinigtes Königreich | 17. September | 1946 B | 17. September | 1946 |
 | Vietnam* | 6. April | 1988 B | 6. April | 1988 |
-| Zentralafrikanische Republik | 4. September | 1962 N | 14. August | 1960 |
 | Zypern | 5. November | 1963 N | 16. August | 1960 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: SR 0.120
-[^3]: SR 0.193.501
+[^1]: SR 0.120
+[^2]: SR 0.193.501
