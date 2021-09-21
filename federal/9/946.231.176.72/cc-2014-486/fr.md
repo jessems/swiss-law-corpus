@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2021-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20210325/fr/xml/fedlex-data-admin-ch-eli-cc-2014-486-20210325-fr-xml-1.xml"
+version: "2021-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20210922/fr/xml/fedlex-data-admin-ch-eli-cc-2014-486-20210922-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine
 
-du 27 août 2014 (Etat le 25 mars 2021)
+du 27 août 2014 (Etat le 22 septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -376,19 +376,19 @@ Annexe 2
 
 (art. 5)
 
-# Banques et autres entreprises ou entités soumises à des restrictions sur les marchés monétaire et financier
+# Banques et autres entreprises ou entités soumises à des restrictions sur les marchés monétaire et financier[^30]
 
 Annexe 3
 
 (art. 8)
 
-# Personnes physiques, entreprises et organisations visées par les mesures financières
+# Personnes physiques, entreprises et organisations visées par les mesures financières[^31]
 
 Annexe 4
 
 (art. 1)
 
-# Entreprises et entités soumises à des charges portant sur les biens à double usage et les biens militaires spécifiques
+# Entreprises et entités soumises à des charges portant sur les biens à double usage et les biens militaires spécifiques[^32]
 
 [^1]: RS 101
 [^2]: RS 946.231
@@ -419,3 +419,6 @@ Annexe 4
 [^27]: Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1953).
 [^29]: Introduit par le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1953).
+[^30]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+[^31]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^32]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
