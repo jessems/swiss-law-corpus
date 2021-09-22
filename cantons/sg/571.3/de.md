@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "571.3"
 title: "Gesetz über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-09"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/571.3/versions/3170/show_as_json"
+version: "2021-09-23"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/571.3/versions/3261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33357"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie
 
-vom 18.02.2021 (Stand 09.06.2021)
+vom 18.02.2021 (Stand 23.09.2021)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -27,11 +27,13 @@ als Gesetz:[^2]
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieser Erlass regelt:
+<sup>1</sup> Dieser Erlass regelt:\*
 
 - a) die Ausgestaltung der Härtefallmassnahmen des Kantons St.Gallen auf Grundlage des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie vom 25. September 2020[^3] (nachfolgend Covid-19-Gesetz) und der eidgenössischen Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 2020[^4] (nachfolgend Covid-19-Härtefallverordnung);
+- a<sup>bis</sup>)\* die Ausgestaltung der Massnahmen des Kantons St.Gallen für Publikumsanlässe von überkantonaler Bedeutung auf Grundlage des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie vom 25. September 2020[^5] und der eidgenössischen Verordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie vom 26. Mai 2021[^6];
 - b) die Unterstützung professioneller Sportvereine durch Bereitstellung von Sicherheiten in Zusammenhang mit der Covid-19-Epidemie;
-- c) die Unterstützung von Seilbahnunternehmen durch Darlehen, Solidarbürgschaften und nicht rückzahlbare Beiträge in Zusammenhang mit der Covid-19-Epidemie.
+- c)\* die Unterstützung von Seilbahnunternehmen durch Darlehen, Solidarbürgschaften und nicht rückzahlbare Beiträge in Zusammenhang mit der Covid-19-Epidemie;
+- d)\* die Unterstützung von Tourismusorganisationen durch nicht rückzahlbare Beiträge in Zusammenhang mit der Covid-19-Epidemie.
 
 # (2.) II. Härtefallmassnahmen
 
@@ -157,20 +159,90 @@ als Gesetz:[^2]
 
 ###### Art. 15 Strafbestimmung
 
-<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 1937[^5] vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid-19-Härtefallverordnung verwendet.
+<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 1937[^7] vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid-19-Härtefallverordnung verwendet.
 
 ###### Art. 16 Ausführungsbestimmungen und Vollzug
 
 <sup>1</sup> Das zuständige Departement:
 
 - a) kann Ausführungsbestimmungen erlassen, insbesondere betreffend:
-  -  Berichterstattung an den Bund;[^6]
+  -  Berichterstattung an den Bund;[^8]
   -  Arbeitsweise des Fachgremiums;
 - b) vollzieht diesen Erlass und die Covid-19-Härtefallverordnung, soweit der Kanton zuständig ist und dieser Erlass keine andere Regelung trifft.
 
 ###### Art. 17 Übergangsbestimmung
 
-<sup>1</sup> Auf Gesuche für Härtefallmassnahmen nach der Verordnung über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 2020[^7], die bei Vollzugsbeginn dieses Erlasses hängig sind, werden die Bestimmungen dieses Erlasses angewendet.
+<sup>1</sup> Auf Gesuche für Härtefallmassnahmen nach der Verordnung über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 2020[^9], die bei Vollzugsbeginn dieses Erlasses hängig sind, werden die Bestimmungen dieses Erlasses angewendet.
+
+# (2<sup>bis</sup>.) II<sup>bis</sup>. Massnahmen für Publikumsanlässe von überkantonaler Bedeutung (Schutzschirm)\*
+
+###### Art. 17a\* Anforderungen an die Veranstaltungsunternehmen
+
+<sup>1</sup> Veranstaltungsunternehmen kann für Publikumsanlässe von überkantonaler Bedeutung eine Unterstützung zugesichert werden, wenn:
+
+- a) sie und die Veranstaltung die Anforderungen nach dem 2. Abschnitt der Covid-19-Verordnung Publikumsanlässe erfüllen;
+- b) die Veranstaltung im Kanton St.Gallen durchgeführt wird.
+
+###### Art. 17b\* Ausgestaltung der Unterstützung
+
+<sup>1</sup> Die Ausgestaltung der Unterstützung richtet sich nach den Anforderungen nach dem 3. Abschnitt der Covid-19-Verordnung Publikumsanlässe.
+
+<sup>2</sup> Es besteht kein Rechtsanspruch auf die Zusicherung einer Unterstützung nach diesem Erlass.
+
+###### Art. 17c\* Gesuchsverfahren und Entscheid über die Zusicherung einer Unterstützung
+
+<sup>1</sup> Eine Unterstützung nach diesem Erlass wird auf Gesuch hin gewährt. Gesuche können in der Planungsphase der Veranstaltung bis 28. Februar 2022 beim Kanton eingereicht werden.
+
+<sup>2</sup> Der Kanton prüft im Einzelfall, ob die Voraussetzungen für die Zusicherung einer Unterstützung in Form einer Beteiligung an den ungedeckten Kosten erfüllt sind. Bei Bedarf können externe Expertinnen und Experten für die Beurteilung einzelner Fragen beigezogen werden.
+
+<sup>3</sup> Das zuständige Departement erlässt eine Verfügung über die Zusicherung der Beteiligung an den ungedeckten Kosten.
+
+###### Art. 17d\* Entscheid über die Unterstützungsleistung im Fall der Absage, Verschiebung oder reduzierten Durchführung einer Veranstaltung
+
+<sup>1</sup> Muss eine Veranstaltung aufgrund der Covid-19-Epidemie abgesagt oder verschoben werden oder kann sie im Sinn von Art. 2 Abs. 2 der Covid-19-Verordnung Publikumsanlässe nur reduziert durchgeführt werden, reicht das Veranstaltungsunternehmen die Belege nach Art. 10 der Covid-19-Verordnung Publikumsanlässe ein.
+
+<sup>2</sup> Gestützt auf die Belege und allfällige darüber hinausgehende Auskünfte nach Art. 10 Abs. 2 der Covid-19-Verordnung Publikumsanlässe legt der Kanton den Betrag der zugesicherten Unterstützungsleistung in Form einer Beteiligung an den ungedeckten Kosten fest.
+
+<sup>3</sup> Für die Bemessung der Unterstützungsleistung können externe Expertinnen und Experten beigezogen werden. Die Bemessung richtet sich nach den Vorgaben des Bundes.
+
+<sup>4</sup> Das zuständige Departement erlässt eine Verfügung über die Beteiligung an den ungedeckten Kosten.
+
+###### Art. 17e\* Finanzierung
+
+<sup>1</sup> Die Finanzierung der Unterstützungsleistungen erfolgt aus dem besonderen Eigenkapital.
+
+###### Art. 17f\* Berichterstattung und Rechnungsstellung an den Bund
+
+<sup>1</sup> Die Berichterstattung und die Rechnungsstellung an den Bund richten sich nach dem 6. Abschnitt der Covid-19-Verordnung Publikumsanlässe.
+
+###### Art. 17g\* Entbindung von Geheimhaltungsvorschriften
+
+<sup>1</sup> Mit Einreichung des Gesuchs entbindet die Gesuchstellerin oder der Gesuchsteller die zuständigen Amtsstellen des Bundes, der Kantone und der Gemeinden, mandatierte Dritte, kreditgebende Banken und sämtliche Stellen, die Subventionen oder andere Unterstützungsleistungen für die Veranstaltung erbringen, von den Geheimhaltungsvorschriften, insbesondere vom Bankkunden-, Steuer- und Amtsgeheimnis, soweit dies für die Beurteilung des Gesuchs, die Bemessung der Unterstützungsleistung und die Missbrauchsbekämpfung nötig ist.
+
+<sup>2</sup> Zur Erfüllung der Aufgaben nach diesem Erlass können die zuständigen Amtsstellen des Bundes, der Kantone und der Gemeinden, mandatierte Dritte, kreditgebende Banken und sämtliche Stellen, die Subventionen oder andere Unterstützungsleistungen für die Veranstaltung erbringen, untereinander die notwendigen Daten austauschen. Die Gesuchstellerin oder der Gesuchsteller stimmt diesem Datenaustausch mit Einreichung des Gesuchs zu.
+
+###### Art. 17h\* Missbrauchsbekämpfung
+
+<sup>1</sup> Der Kanton stellt die Missbrauchsbekämpfung mit geeigneten Mitteln sicher und fordert zu Unrecht ausbezahlte Unterstützungsleistungen zurück.
+
+<sup>2</sup> Die zuständigen Departemente treffen je in ihrem Zuständigkeitsbereich die erforderlichen Regelungen.
+
+###### Art. 17i\* Strafbestimmung
+
+<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 1937[^10] vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Unterstützungsleistung nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 11 der Covid-19-Verordnung Publikumsanlässe verwendet.
+
+###### Art. 17j\* Ausführungsbestimmungen und Vollzug
+
+<sup>1</sup> Das zuständige Departement:
+
+- a) kann Ausführungsbestimmungen erlassen;
+- b) vollzieht diesen Erlass sowie die Covid-19-Verordnung Publikumsanlässe, soweit der Kanton zuständig ist und dieser Erlass keine andere Regelung trifft.
+
+###### Art. 17k\* Übergangsbestimmung
+
+<sup>1</sup> Entscheide über die Zusicherung einer Unterstützung oder über die Unterstützungsleistung im Fall der Absage, Verschiebung oder reduzierten Durchführung einer Veranstaltung, die der Kanton gestützt auf die Verordnung des Kantons St.Gallen über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung in Zusammenhang mit der Covid-19-Epidemie (Schutzschirm) vom 15. Juni 2021[^11] getroffen hat, behalten ihre Gültigkeit.
+
+<sup>2</sup> Auf Gesuche nach der Verordnung des Kantons St.Gallen über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung in Zusammenhang mit der Covid-19-Epidemie (Schutzschirm) vom 15. Juni 2021[^12], die bei Vollzugsbeginn dieses Nachtrags hängig sind, werden die Bestimmungen dieses Erlasses angewendet.
 
 # (3.) III. Unterstützung professioneller Sportvereine durch Bereitstellung von Sicherheiten
 
@@ -208,7 +280,7 @@ als Gesetz:[^2]
 
 ###### Art. 20\* Nicht rückzahlbare Beiträge an Tourismusorganisationen
 
-<sup>1</sup> Das zuständige Departement kann in Zusammenhang mit der Covid-19-Epidemie den Tourismusorganisationen nach Art. 2 des Tourismusgesetzes vom 26. November 1995[^8] für ungedeckte Fixkosten nicht rückzahlbare Beiträge gewähren.
+<sup>1</sup> Das zuständige Departement kann in Zusammenhang mit der Covid-19-Epidemie den Tourismusorganisationen nach Art. 2 des Tourismusgesetzes vom 26. November 1995[^13] für ungedeckte Fixkosten nicht rückzahlbare Beiträge gewähren.
 
 <sup>2</sup> Die Höhe der nicht rückzahlbaren Beiträge richtet sich sachgemäss nach Art. 5 dieses Erlasses.
 
@@ -223,6 +295,10 @@ nGS 2021-011
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2021-011 | 18.02.2021 | 18.02.2021 |
+| Art. 1, Abs. 1 | geändert | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 1, Abs. 1, a<sup>bis</sup>) | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 1, Abs. 1, c) | geändert | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 1, Abs. 1, d) | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
 | Art. 3 | Artikeltitel geändert | 2021-045 | 08.06.2021 | 09.06.2021 |
 | Art. 3, Abs. 1 | geändert | 2021-045 | 08.06.2021 | 09.06.2021 |
 | Art. 3, Abs. 1, c) | geändert | 2021-045 | 08.06.2021 | 09.06.2021 |
@@ -230,6 +306,18 @@ nGS 2021-011
 | Art. 4, Abs. 1 | geändert | 2021-045 | 08.06.2021 | 09.06.2021 |
 | Art. 4a | eingefügt | 2021-045 | 08.06.2021 | 09.06.2021 |
 | Art. 5, Abs. 1 | geändert | 2021-045 | 08.06.2021 | 09.06.2021 |
+| Gliederungstitel 2<sup>bis</sup>. | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17a | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17b | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17c | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17d | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17e | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17f | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17g | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17h | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17i | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17j | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
+| Art. 17k | eingefügt | 2021-074 | 22.09.2021 | 23.09.2021 |
 | Art. 19, Abs. 1<sup>bis</sup> | eingefügt | 2021-045 | 08.06.2021 | 09.06.2021 |
 | Gliederungstitel 5. | eingefügt | 2021-045 | 08.06.2021 | 09.06.2021 |
 | Art. 20 | eingefügt | 2021-045 | 08.06.2021 | 09.06.2021 |
@@ -249,12 +337,33 @@ nGS 2021-011
 | 08.06.2021 | 09.06.2021 | Art. 19, Abs. 1<sup>bis</sup> | eingefügt | 2021-045 |
 | 08.06.2021 | 09.06.2021 | Gliederungstitel 5. | eingefügt | 2021-045 |
 | 08.06.2021 | 09.06.2021 | Art. 20 | eingefügt | 2021-045 |
+| 22.09.2021 | 23.09.2021 | Art. 1, Abs. 1 | geändert | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 1, Abs. 1, a<sup>bis</sup>) | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 1, Abs. 1, c) | geändert | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 1, Abs. 1, d) | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Gliederungstitel 2<sup>bis</sup>. | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17a | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17b | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17c | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17d | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17e | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17f | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17g | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17h | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17i | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17j | eingefügt | 2021-074 |
+| 22.09.2021 | 23.09.2021 | Art. 17k | eingefügt | 2021-074 |
 
 [^1]: ABl 2021-00.037.159.
 [^2]: Vom Kantonsrat erlassen am 17. Februar 2021; in Vollzug ab 18. Februar 2021.
 [^3]: SR 818.102.
 [^4]: SR 951.262.
-[^5]: SR 311.0.
-[^6]: Vgl. Art. 18 der Covid-19-Härtefallverordnung.
-[^7]: sGS 571.301.
-[^8]: sGS 575.1.
+[^5]: SR 818.102.
+[^6]: SR 818.101.28; nachfolgend Covid-19-Verordnung Publikumsanlässe.
+[^7]: SR 311.0.
+[^8]: Vgl. Art. 18 der Covid-19-Härtefallverordnung.
+[^9]: sGS 571.301.
+[^10]: SR 312.0.
+[^11]: sGS 571.303.
+[^12]: sGS 571.303.
+[^13]: sGS 575.1.
