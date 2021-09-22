@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "571.3"
 title: "Gesetz über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-09"
-source: "https://www.lexfind.ch/tolv/206806/de"
+version: "2021-09-23"
+source: "https://www.lexfind.ch/tolv/208885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33357"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Gesetz
 über die wirtschaftliche Unterstützung von Unternehmen in
 Zusammenhang mit der Covid-19-Epidemie
-vom 18. Februar 2021 (Stand 9. Juni 2021)
+vom 18. Februar 2021 (Stand 23. September 2021)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 19. Januar 20211 Kenntnis genommen
@@ -31,36 +31,47 @@ Art. 1
 
 Gegenstand
 
-Dieser Erlass regelt:
-a) die Ausgestaltung der Härtefallmassnahmen des Kantons St.Gallen auf
+Dieser Erlass regelt:*
+die Ausgestaltung der Härtefallmassnahmen des Kantons St.Gallen auf
 Grundlage des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie vom
 25. September 20203 (nachfolgend Covid-19-Gesetz) und der eidgenössischen
 Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang
 mit der Covid-19-Epidemie vom 25. November 20204 (nachfolgend Covid-19Härtefallverordnung);
+abis)* die Ausgestaltung der Massnahmen des Kantons St.Gallen für Publikumsanlässe von überkantonaler Bedeutung auf Grundlage des Bundesgesetzes über
+die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie vom 25. September 2020 5 und der eidgenössischen Verordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie vom 26. Mai
+20216;
+1
+
+a)
+
+1
+2
+3
+4
+5
+6
+
+ABl 2021-00.037.159.
+Vom Kantonsrat erlassen am 17. Februar 2021; in Vollzug ab 18. Februar 2021.
+SR 818.102.
+SR 951.262.
+SR 818.102.
+SR 818.101.28; nachfolgend Covid-19-Verordnung Publikumsanlässe.
+
+nGS 2021-011
+
+571.3
 b) die Unterstützung professioneller Sportvereine durch Bereitstellung von Sicherheiten in Zusammenhang mit der Covid-19-Epidemie;
-c) die
+c)* die
 Unterstützung
 von
 Seilbahnunternehmen
 durch
 Darlehen,
 Solidarbürgschaften und nicht rückzahlbare Beiträge in Zusammenhang mit
-der Covid-19-Epidemie.
-1
-
-1
-2
-3
-4
-
-ABl 2021-00.037.159.
-Vom Kantonsrat erlassen am 17. Februar 2021; in Vollzug ab 18. Februar 2021.
-SR 818.102.
-SR 951.262.
-
-nGS 2021-011
-
-571.3
+der Covid-19-Epidemie;
+d)* die Unterstützung von Tourismusorganisationen durch nicht rückzahlbare
+Beiträge in Zusammenhang mit der Covid-19-Epidemie.
 
 II. Härtefallmassnahmen
 Art. 2
@@ -96,6 +107,9 @@ g) sich am 15. März 2020 nicht in einem Betreibungsverfahren für steuerrechtli
 konnte.
 1
 
+2
+
+571.3
 Keine Härtefallmassnahmen werden gewährt, wenn ein Unternehmen gegen behördliche Anordnungen zur Bekämpfung der Covid-19-Epidemie verstösst.
 2
 
@@ -107,11 +121,6 @@ Geschäftstätigkeiten mit Unternehmen aus berechtigten Branchen*
 Mit den Härtefallmassnahmen können Unternehmen mit einem Jahresumsatz
 bis 5 Mio. Franken unterstützt werden, die:*
 a) im Sinn von Art. 5b der Covid-19-Härtefallverordnung als behördlich geschlossen gelten;
-1
-
-2
-
-571.3
 b) von einem Umsatzrückgang nach Art. 5 der Covid-19-Härtefallverordnung
 betroffen sind und insbesondere den folgenden Branchen angehören:
 1. Gastronomie;
@@ -120,6 +129,8 @@ betroffen sind und insbesondere den folgenden Branchen angehören:
 4. Märkte und Messen;
 5. Freizeit und Veranstaltungen;
 6. Tierparks.
+1
+
 Massgebend für die Zuordnung eines Unternehmens nach Abs. 1 Bst. b dieser
 Bestimmung zu einer Branche ist der NOGA-Code der Allgemeinen Systematik
 der Wirtschaftszweige des Bundesamtes für Statistik. Die Regierung legt die
@@ -149,8 +160,14 @@ Die Härtefallmassnahmen können im Rahmen der Anforderungen des Bundesrechts an
 Covid-19-Härtefallverordnung gewährt werden in Form von:*
 a) Solidarbürgschaften;
 b) nicht rückzahlbaren Beiträgen;
-c) einer Kombination der Formen nach Bst. a und Bst. b dieser Bestimmung.
 1
+
+3
+
+571.3
+c)
+
+einer Kombination der Formen nach Bst. a und Bst. b dieser Bestimmung.
 
 2
 
@@ -160,9 +177,6 @@ Für ungedeckte Fixkosten werden nicht rückzahlbare Beiträge gewährt.
 
 Es besteht kein Rechtsanspruch auf die Gewährung von Härtefallmassnahmen.
 
-3
-
-571.3
 Art. 6
 
 Gewährung von Solidarbürgschaften
@@ -213,6 +227,9 @@ Gewährung von nicht rückzahlbaren Beiträgen
 Der Kanton zahlt die Beiträge gemäss Zuspracheentscheid einmalig oder gestaffelt an das Unternehmen aus.
 1
 
+4
+
+571.3
 Art. 10
 
 Finanzierung
@@ -220,9 +237,6 @@ Finanzierung
 Die Finanzierung von Härtefallmassnahmen sowie der Kosten aus der Umsetzung dieses Erlasses erfolgt aus dem besonderen Eigenkapital.
 1
 
-4
-
-571.3
 Art. 11
 
 Gesuchsverfahren
@@ -268,14 +282,14 @@ die Bewirtschaftung der Härtefallmassnahmen und die Missbrauchsbekämpfung
 nötig ist.
 1
 
+5
+
+571.3
 Zur Erfüllung der Aufgaben nach diesem Erlass und nach der Covid-19-Härtefallverordnung können die zuständigen Amtsstellen des Bundes, der Kantone und
 der Gemeinden, mandatierte Dritte, die kreditgebende Bank, die BG OST-SÜD
 und die Schweizerische Nationalbank untereinander die notwendigen Daten austauschen. Die Gesuchstellerin oder der Gesuchsteller stimmt diesem Datenaustausch mit Einreichung des Gesuchs zu.
 2
 
-5
-
-571.3
 Art. 14
 
 Bewirtschaftung und Missbrauchsbekämpfung
@@ -294,7 +308,7 @@ Art. 15
 
 Strafbestimmung
 
-Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 19375 vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid19-Härtefallverordnung verwendet.
+Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 19377 vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid19-Härtefallverordnung verwendet.
 1
 
 Art. 16
@@ -303,7 +317,7 @@ Ausführungsbestimmungen und Vollzug
 
 Das zuständige Departement:
 a) kann Ausführungsbestimmungen erlassen, insbesondere betreffend:
-1. Berichterstattung an den Bund;6
+1. Berichterstattung an den Bund;8
 2. Arbeitsweise des Fachgremiums;
 b) vollzieht diesen Erlass und die Covid-19-Härtefallverordnung, soweit der
 Kanton zuständig ist und dieser Erlass keine andere Regelung trifft.
@@ -315,12 +329,12 @@ Art. 17
 
 Auf Gesuche für Härtefallmassnahmen nach der Verordnung über die
 wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der
-Covid-19-Epidemie vom 15. Dezember 20207, die bei Vollzugsbeginn dieses Erlasses hängig sind, werden die Bestimmungen dieses Erlasses angewendet.
+Covid-19-Epidemie vom 15. Dezember 20209, die bei Vollzugsbeginn dieses Erlasses hängig sind, werden die Bestimmungen dieses Erlasses angewendet.
 1
 
-5
-6
 7
+8
+9
 
 6
 
@@ -329,6 +343,153 @@ Vgl. Art. 18 der Covid-19-Härtefallverordnung.
 sGS 571.301.
 
 571.3
+
+IIbis. Massnahmen für Publikumsanlässe von überkantonaler Bedeutung
+(Schutzschirm)*
+(2bis.)
+Art. 17a*
+
+Anforderungen an die Veranstaltungsunternehmen
+
+Veranstaltungsunternehmen kann für Publikumsanlässe von überkantonaler Bedeutung eine Unterstützung zugesichert werden, wenn:
+a) sie und die Veranstaltung die Anforderungen nach dem 2. Abschnitt der
+Covid-19-Verordnung Publikumsanlässe erfüllen;
+b) die Veranstaltung im Kanton St.Gallen durchgeführt wird.
+1
+
+Art. 17b*
+
+Ausgestaltung der Unterstützung
+
+Die Ausgestaltung der Unterstützung richtet sich nach den Anforderungen nach
+dem 3. Abschnitt der Covid-19-Verordnung Publikumsanlässe.
+1
+
+Es besteht kein Rechtsanspruch auf die Zusicherung einer Unterstützung nach
+diesem Erlass.
+2
+
+Art. 17c*
+
+Gesuchsverfahren und Entscheid über die Zusicherung einer Unterstützung
+
+Eine Unterstützung nach diesem Erlass wird auf Gesuch hin gewährt. Gesuche
+können in der Planungsphase der Veranstaltung bis 28. Februar 2022 beim
+Kanton eingereicht werden.
+1
+
+Der Kanton prüft im Einzelfall, ob die Voraussetzungen für die Zusicherung einer Unterstützung in Form einer Beteiligung an den ungedeckten Kosten erfüllt
+sind. Bei Bedarf können externe Expertinnen und Experten für die Beurteilung
+einzelner Fragen beigezogen werden.
+2
+
+Das zuständige Departement erlässt eine Verfügung über die Zusicherung der
+Beteiligung an den ungedeckten Kosten.
+3
+
+Art. 17d*
+
+Entscheid über die Unterstützungsleistung im Fall der Absage, Verschiebung oder reduzierten Durchführung einer Veranstaltung
+
+Muss eine Veranstaltung aufgrund der Covid-19-Epidemie abgesagt oder verschoben werden oder kann sie im Sinn von Art. 2 Abs. 2 der Covid-19-Verordnung Publikumsanlässe nur reduziert durchgeführt werden, reicht das Veranstaltungsunternehmen die Belege nach Art. 10 der Covid-19-Verordnung Publikumsanlässe ein.
+1
+
+7
+
+571.3
+Gestützt auf die Belege und allfällige darüber hinausgehende Auskünfte nach
+Art. 10 Abs. 2 der Covid-19-Verordnung Publikumsanlässe legt der Kanton den
+Betrag der zugesicherten Unterstützungsleistung in Form einer Beteiligung an den
+ungedeckten Kosten fest.
+2
+
+Für die Bemessung der Unterstützungsleistung können externe Expertinnen und
+Experten beigezogen werden. Die Bemessung richtet sich nach den Vorgaben des
+Bundes.
+3
+
+Das zuständige Departement erlässt eine Verfügung über die Beteiligung an den
+ungedeckten Kosten.
+4
+
+Art. 17e*
+
+Finanzierung
+
+Die Finanzierung der Unterstützungsleistungen erfolgt aus dem besonderen
+Eigenkapital.
+1
+
+Art. 17f*
+
+Berichterstattung und Rechnungsstellung an den Bund
+
+Die Berichterstattung und die Rechnungsstellung an den Bund richten sich nach
+dem 6. Abschnitt der Covid-19-Verordnung Publikumsanlässe.
+1
+
+Art. 17g*
+
+Entbindung von Geheimhaltungsvorschriften
+
+Mit Einreichung des Gesuchs entbindet die Gesuchstellerin oder der Gesuchsteller die zuständigen Amtsstellen des Bundes, der Kantone und der Gemeinden,
+mandatierte Dritte, kreditgebende Banken und sämtliche Stellen, die Subventionen oder andere Unterstützungsleistungen für die Veranstaltung erbringen, von
+den Geheimhaltungsvorschriften, insbesondere vom Bankkunden-, Steuer- und
+Amtsgeheimnis, soweit dies für die Beurteilung des Gesuchs, die Bemessung der
+Unterstützungsleistung und die Missbrauchsbekämpfung nötig ist.
+1
+
+Zur Erfüllung der Aufgaben nach diesem Erlass können die zuständigen Amtsstellen des Bundes, der Kantone und der Gemeinden, mandatierte Dritte, kreditgebende Banken und sämtliche Stellen, die Subventionen oder andere Unterstützungsleistungen für die Veranstaltung erbringen, untereinander die notwendigen
+Daten austauschen. Die Gesuchstellerin oder der Gesuchsteller stimmt diesem Datenaustausch mit Einreichung des Gesuchs zu.
+2
+
+Art. 17h*
+
+Missbrauchsbekämpfung
+
+Der Kanton stellt die Missbrauchsbekämpfung mit geeigneten Mitteln sicher und
+fordert zu Unrecht ausbezahlte Unterstützungsleistungen zurück.
+1
+
+Die zuständigen Departemente treffen je in ihrem Zuständigkeitsbereich die erforderlichen Regelungen.
+2
+
+8
+
+571.3
+Art. 17i*
+
+Strafbestimmung
+
+Sofern keine schwerere strafbare Handlung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 193710 vorliegt, wird mit Busse bis zu Fr. 10'000.– bestraft, wer vorsätzlich mit falschen Angaben eine Unterstützungsleistung nach diesem Erlass erwirkt oder die gewährten Mittel in Abweichung von Art. 11 der
+Covid-19-Verordnung Publikumsanlässe verwendet.
+1
+
+Art. 17j*
+
+Ausführungsbestimmungen und Vollzug
+
+Das zuständige Departement:
+a) kann Ausführungsbestimmungen erlassen;
+b) vollzieht diesen Erlass sowie die Covid-19-Verordnung Publikumsanlässe, soweit der Kanton zuständig ist und dieser Erlass keine andere Regelung trifft.
+1
+
+Art. 17k*
+
+Übergangsbestimmung
+
+Entscheide über die Zusicherung einer Unterstützung oder über die Unterstützungsleistung im Fall der Absage, Verschiebung oder reduzierten Durchführung
+einer Veranstaltung, die der Kanton gestützt auf die Verordnung des Kantons
+St.Gallen über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung
+in Zusammenhang mit der Covid-19-Epidemie (Schutzschirm) vom 15. Juni
+202111 getroffen hat, behalten ihre Gültigkeit.
+1
+
+Auf Gesuche nach der Verordnung des Kantons St.Gallen über Massnahmen für
+Publikumsanlässe von überkantonaler Bedeutung in Zusammenhang mit der
+Covid-19-Epidemie (Schutzschirm) vom 15. Juni 202112, die bei Vollzugsbeginn
+dieses Nachtrags hängig sind, werden die Bestimmungen dieses Erlasses angewendet.
+2
 
 III. Unterstützung professioneller Sportvereine durch Bereitstellung
 von Sicherheiten
@@ -344,6 +505,17 @@ Art. 13 des Covid-19-Gesetzes beziehen, Sicherheiten im Umfang von 25 Prozent
 der Darlehenssumme bereitstellen.
 1
 
+10
+11
+12
+
+SR 312.0.
+sGS 571.303.
+sGS 571.303.
+
+9
+
+571.3
 Über die Bereitstellung der Sicherheiten entscheidet:
 a) bei einem Umfang bis zu 3 Mio. Franken je Klub die Regierung;
 b) bei einem höheren Umfang der Kantonsrat unter Vorbehalt der Volksrechte.
@@ -387,12 +559,13 @@ b) sind gegenüber jenen nach Abschnitt II dieses Erlasses und jenen des Bundes
 subsidiär.
 4
 
-7
-
-571.3
 5
 
 Die Finanzierung erfolgt aus dem besonderen Eigenkapital.
+
+10
+
+571.3
 
 V. Unterstützung von Tourismusorganisationen*
 Art. 20*
@@ -402,7 +575,7 @@ Art. 20*
 Nicht rückzahlbare Beiträge an Tourismusorganisationen
 
 Das zuständige Departement kann in Zusammenhang mit der Covid-19-Epidemie den Tourismusorganisationen nach Art. 2 des Tourismusgesetzes vom
-26. November 19958 für ungedeckte Fixkosten nicht rückzahlbare Beiträge gewähren.
+26. November 199513 für ungedeckte Fixkosten nicht rückzahlbare Beiträge gewähren.
 1
 
 Die Höhe der nicht rückzahlbaren Beiträge richtet sich sachgemäss nach Art. 5
@@ -415,19 +588,23 @@ Kosten von höchstens Fr. 750'000.–.
 
 4
 
-8
-
-8
-
 Die Finanzierung erfolgt aus dem besonderen Eigenkapital.
 
+13
+
 sGS 575.1.
+
+11
 
 571.3
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1
+Art. 1, Abs. 1, abis)
+Art. 1, Abs. 1, c)
+Art. 1, Abs. 1, d)
 Art. 3
 Art. 3, Abs. 1
 Art. 3, Abs. 1, c)
@@ -435,12 +612,28 @@ Art. 4
 Art. 4, Abs. 1
 Art. 4a
 Art. 5, Abs. 1
+Gliederungstitel 2bis.
+Art. 17a
+Art. 17b
+Art. 17c
+Art. 17d
+Art. 17e
+Art. 17f
+Art. 17g
+Art. 17h
+Art. 17i
+Art. 17j
+Art. 17k
 Art. 19, Abs. 1bis
 Gliederungstitel 5.
 Art. 20
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+geändert
+eingefügt
 Artikeltitel geändert
 geändert
 geändert
@@ -448,18 +641,44 @@ Artikeltitel geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
 2021-011
+2021-074
+2021-074
+2021-074
+2021-074
 2021-045
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 18.02.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+08.06.2021
+
+Vollzugsbeginn
 18.02.2021
-08.06.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
 09.06.2021
 
 2021-045
@@ -477,6 +696,18 @@ Erlassdatum Vollzugsbeginn
 2021-045
 2021-045
 2021-045
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
 2021-045
 2021-045
 2021-045
@@ -484,6 +715,18 @@ Erlassdatum Vollzugsbeginn
 08.06.2021
 08.06.2021
 08.06.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
 08.06.2021
 08.06.2021
 08.06.2021
@@ -491,6 +734,18 @@ Erlassdatum Vollzugsbeginn
 09.06.2021
 09.06.2021
 09.06.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
 09.06.2021
 09.06.2021
 09.06.2021
@@ -507,6 +762,8 @@ Art. 3
 08.06.2021
 08.06.2021
 
+12
+
 09.06.2021
 09.06.2021
 09.06.2021
@@ -515,39 +772,12 @@ Art. 3, Abs. 1
 Art. 3, Abs. 1, c)
 Art. 4
 
-08.06.2021
-08.06.2021
-08.06.2021
-08.06.2021
-08.06.2021
-08.06.2021
-
-09.06.2021
-09.06.2021
-09.06.2021
-09.06.2021
-09.06.2021
-09.06.2021
-
-Art. 4, Abs. 1
-Art. 4a
-Art. 5, Abs. 1
-Art. 19, Abs. 1bis
-Gliederungstitel 5.
-Art. 20
-
 Änderungstyp
 Grunderlass
 Artikeltitel geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 2021-011
@@ -555,11 +785,126 @@ nGS-Fundstelle
 2021-045
 2021-045
 2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
-2021-045
 
-9
+571.3
+Erlassdatum
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+
+Vollzugsbeginn
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+23.09.2021
+
+Bestimmung
+Art. 4, Abs. 1
+Art. 4a
+Art. 5, Abs. 1
+Art. 19, Abs. 1bis
+Gliederungstitel 5.
+Art. 20
+Art. 1, Abs. 1
+Art. 1, Abs. 1, abis)
+Art. 1, Abs. 1, c)
+Art. 1, Abs. 1, d)
+Gliederungstitel 2bis.
+Art. 17a
+Art. 17b
+Art. 17c
+Art. 17d
+Art. 17e
+Art. 17f
+Art. 17g
+Art. 17h
+Art. 17i
+Art. 17j
+Art. 17k
+
+Änderungstyp
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+2021-074
+
+13
