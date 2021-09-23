@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convention de Berne pour la protection des œuvres littéraires et artistiques, révisée à Paris le 24 juillet 1971 (avec annexe)"
 lang: "fr"
-version: "2019-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20190627/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20190627-fr-xml-1.xml"
+version: "2021-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20210924/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20210924-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 juin 1993
 
 Entrée en vigueur pour la Suisse le 25 septembre 1993
 
-(Etat le 27 juin 2019)
+(Etat le 24 septembre 2021)
 
 Les pays de l’Union,
 
@@ -678,10 +678,11 @@ Fait à Paris, le 24 juillet 1971.
 
 (Suivent les signatures)
 
-Champ d’application le 27 juin 2019
+Champ d’application le 24 septembre 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afghanistan | 2 mars | 2018 A | 2 juin | 2018 |
 | Afrique du Sud* | 23 décembre | 1974 | 24 mars | 1975<sup>a</sup> |
 | Albanie | 2 décembre | 1993 A | 6 mars | 1994 |
 | Algérie* | 19 janvier | 1998 A | 19 avril | 1998 |
@@ -763,8 +764,8 @@ Champ d’application le 27 juin 2019
 | Honduras | 24 octobre | 1989 A | 25 janvier | 1990 |
 | Hongrie | 11 septembre | 1972 | 15 décembre | 1972<sup>a</sup> |
 |  |  |  | 10 octobre | 1974<sup>b</sup> |
-| Iles Cook | 3 mai | 2017 A | 3 août | 2017 |
-| Iles Salomon | 4 avril | 2019 A | 4 juillet | 2019 |
+| Îles Cook | 3 mai | 2017 | 3 août | 2018 |
+| Îles Salomon | 4 avril | 2019 A | 4 juillet | 2019 |
 | Inde* | 7 octobre | 1974 | 10 janvier | 1975<sup>a</sup> |
 |  |  |  | 6 mai | 1984<sup>b</sup> |
 | Indonésie* | 5 juin | 1997 A | 5 septembre | 1997 |
@@ -805,6 +806,7 @@ Champ d’application le 27 juin 2019
 | Monténégro | 4 décembre | 2006 S | 3 juin | 2006 |
 | Mozambique | 22 août | 2013 A | 22 novembre | 2013 |
 | Namibie | 21 septembre | 1993 A | 24 décembre | 1993 |
+| Nauru | 11 février | 2020 A | 11 mai | 2020 |
 | Népal | 11 octobre | 2005 A | 11 janvier | 2006 |
 | Nicaragua | 23 mai | 2000 A | 23 août | 2000 |
 | Niger | 18 février | 1975 A | 21 mai | 1975 |
@@ -836,10 +838,12 @@ Champ d’application le 27 juin 2019
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 9 juin | 1998 | 9 septembre | 1998 |
 | Royaume-Uni* | 29 septembre | 1989 | 2 janvier | 1990 |
-| Ile de Man | 13 décembre | 1995 | 18 mars | 1996 |
+| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Île de Man | 13 décembre | 1995 | 18 mars | 1996 |
 | Russie | 9 décembre | 1994 A | 13 mars | 1995 |
 | Rwanda | 3 novembre | 1983 A | 1<sup>er</sup> mars | 1984 |
 | Sainte-Lucie* | 21 mai | 1993 A | 24 août | 1993 |
+| Saint-Marin | 2 juin | 2020 A | 2 septembre | 2020 |
 | Saint-Kitts-et-Nevis | 3 janvier | 1995 A | 9 avril | 1995 |
 | Saint-Siège | 20 janvier | 1975 | 24 avril | 1975 |
 | Saint-Vincent-et-les Grenadines | 29 mai | 1995 A | 29 août | 1995 |

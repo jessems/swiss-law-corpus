@@ -4,12 +4,14 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Paris am 24. Juli 1971 (mit Anhang)"
 lang: "de"
-version: "2019-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20190627/de/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20190627-de-xml-1.xml"
+version: "2021-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20210924/de/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20210924-de-xml-2.xml"
 format: "akn"
 ---
 
 0.231.15
+
+AS **1993** 2659
 
 Amtlicher deutscher Text gemäss Artikel 37 Absatz 1 Buchstabe b)
 
@@ -17,7 +19,7 @@ Berner Übereinkunft <br>zum Schutz von Werken der Literatur und Kunst <br>revid
 
 Abgeschlossen in Paris am 24. Juli 1971 <br>Von der Bundesversammlung genehmigt am 4. Juni 1992[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. Juni 1993 <br>In Kraft getreten für die Schweiz am 25. September 1993
 
-(Stand am 27. Juni 2019)
+(Stand am 24. September 2021)
 
 Die Verbandsländer,
 
@@ -663,10 +665,11 @@ Geschehen zu Paris am 24. Juli 1971.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 27. Juni 2019
+Geltungsbereich am 24. September 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 2. März | 2018 B | 2. Juni | 2018 |
 | Ägypten* | 2. März | 1977 B | 7. Juni | 1977 |
 | Albanien | 2. Dezember | 1993 B | 6. März | 1994 |
 | Algerien* | 19. Januar | 1998 B | 19. April | 1998 |
@@ -699,7 +702,7 @@ Geltungsbereich am 27. Juni 2019
 | China* | 10. Juli | 1992 B | 15. Oktober | 1992 |
 | Hongkong | 7. Juli | 1997 | 1. Juli | 1997 |
 | Macau | 1. November | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln* | 3. Mai | 2017 B | 3. August | 2017 |
+| Cook-Inseln | 3. Mai | 2017 | 3. August | 2018 |
 | Costa Rica | 3. März | 1978 B | 10. Juni | 1978 |
 | Côte d’Ivoire | 1. Februar | 1974 | 4. Mai | 1974<sup>a</sup> |
 |  |  |  | 10. Oktober | 1974<sup>b</sup> |
@@ -782,6 +785,7 @@ Geltungsbereich am 27. Juni 2019
 | Montenegro | 4. Dezember | 2006 N | 3. Juni | 2006 |
 | Mosambik | 22. August | 2013 B | 22. November | 2013 |
 | Namibia | 21. September | 1993 B | 24. Dezember | 1993 |
+| Nauru | 11. Februar | 2020 B | 11. Mai | 2020 |
 | Nepal | 11. Oktober | 2005 B | 11. Januar | 2006 |
 | Neuseeland | 17. Dezember | 2018 B | 17. März | 2019 |
 | Tokelau | 17. Dezember | 2018 B | 17. März | 2019 |
@@ -814,6 +818,7 @@ Geltungsbereich am 27. Juni 2019
 | Salomoninseln | 4. April | 2019 B | 4. Juli | 2019 |
 | Sambia | 13. September | 1991 B | 2. Januar | 1992 |
 | Samoa* | 21. April | 2006 B | 21. Juli | 2006 |
+| San Marino | 2. Juni | 2020 B | 2. September | 2020 |
 | São Tomé und Príncipe | 14. März | 2016 B | 14. Juni | 2016 |
 | Saudi-Arabien | 11. Dezember | 2003 B | 11. März | 2004 |
 | Schweden | 14. Juni | 1973 | 20. September | 1973<sup>a</sup> |
@@ -858,6 +863,7 @@ Geltungsbereich am 27. Juni 2019
 | Vereinigte Arabische Emirate* | 14. April | 2004 B | 14. Juli | 2004 |
 | Vereinigte Staaten | 16. November | 1988 B | 1. März | 1989 |
 | Vereinigtes Königreich* | 29. September | 1989 | 2. Januar | 1990 |
+| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
 | Insel Man | 13. Dezember | 1995 | 18. März | 1996 |
 | Vietnam* | 26. Juni | 2004 B | 26. Oktober | 2004 |
 | Zentralafrikanische Republik | 31. Mai | 1977 B | 3. September | 1977 |
@@ -877,8 +883,8 @@ Geltungsbereich am 27. Juni 2019
 [^9]: SR 0.231.13
 [^10]: SR 0.231.14
 [^11]: SR 0.230
-[^12]: [AS 10 219, 16 611; BS 11 931 945]
-[^13]: [AS 10 219, 16 611, BS 11 931 945]
+[^12]: [AS 10 219; 16 611; BS 11 931, 945]
+[^13]: [AS 10 219; 16 611, BS 11 931, 945]
 [^14]: SR 0.231.12/.14
 [^15]: SR 0.231.14
 [^16]: SR 0.231.14
