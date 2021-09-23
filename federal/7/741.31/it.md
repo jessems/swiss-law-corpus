@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordinanza del 20 novembre 1959 sull'assicurazione dei veicoli (OAV)"
 short: "OAV"
 lang: "it"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20190201/it/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20190201-it-xml-1.xml"
+version: "2021-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20210924/it/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20210924-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione dei veicoli
 
 (OAV)**[^1]**
 
-del 20 novembre 1959 (Stato 1° febbraio 2019)
+del 20 novembre 1959 (Stato 24 settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -352,8 +352,8 @@ Licenze di circolazione collettive unitamente a targhe professionali sono rilasc
 
 Oltre che ai veicoli giusta il capoverso 1, possono essere applicate:[^70]
 
-- a.[^71] targhe professionali per autoveicoli a tutti i veicoli a motore con ruote gemellate disposte simmetricamente che non sono motoveicoli;
-- b.[^72] targhe professionali per motoleggere a tutti i veicoli a motore che non sono autoveicoli;
+- a.[^71] targhe professionali per autoveicoli a tutti i veicoli a motore pluritraccia che non sono motoveicoli;
+- b.[^72] targhe professionali per motoveicoli a tutti i veicoli a motore che non sono autoveicoli;
 - c.[^73] targhe professionali per motoleggere ai quadricicli leggeri a motore e ai ciclomotori;
 - d. tutte le targhe professionali a veicoli speciali della corrispondente categoria di veicoli;
 - e.[^74] targhe professionali per veicoli a motore agricoli e forestali a rimorchi e autotreni agricoli e forestali.[^75]
@@ -1712,8 +1712,8 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^68]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
 [^69]: Nuova espressione giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 249). Di detta mod. è tenuto conto in tutto il presente testo.
 [^70]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
-[^71]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^72]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^71]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425). Correzione del 24 set. 2021 (RU 2021 578).
+[^72]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425). Correzione del 24 set. 2021 (RU 2021 578).
 [^73]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^74]: Introdotta dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
 [^75]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
