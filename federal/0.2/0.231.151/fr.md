@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Traité de l'OMPI du 20 décembre 1996 sur le droit d'auteur (WCT) (avec décl.)"
 short: "WCT"
 lang: "fr"
-version: "2019-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20190627/fr/xml/fedlex-data-admin-ch-eli-cc-2008-358-20190627-fr-xml-1.xml"
+version: "2021-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20210924/fr/xml/fedlex-data-admin-ch-eli-cc-2008-358-20210924-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 31 mars 2008
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2008
 
-(Etat le 27 juin 2019)
+(Etat le 24 septembre 2021)
 
 Les Parties contractantes,
 
@@ -246,10 +246,11 @@ Il est entendu que l’expression «atteinte à un droit prévu par le présent 
 
 Il est entendu en outre que les Parties contractantes ne se fonderont pas sur cet article pour concevoir ou mettre en œuvre un régime des droits qui ait pour effet d’imposer des formalités non permises en vertu de la Convention de Berne ou du présent traité, interdisant le libre mouvement des marchandises ou empêchant la jouissance des droits reconnus par le présent traité.
 
-Champ d’application le 27 juin 2019
+Champ d’application le 24 septembre 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afghanistan | 9 novembre | 2020 A | 9 février | 2021 |
 | Albanie | 6 mai | 2005 A | 6 août | 2005 |
 | Algérie | 31 octobre | 2013 A | 31 janvier | 2014 |
 | Allemagne | 14 décembre | 2009 | 14 mars | 2010 |
@@ -259,6 +260,7 @@ Champ d’application le 27 juin 2019
 | Autriche | 14 décembre | 2009 | 14 mars | 2010 |
 | Azerbaïdjan | 11 janvier | 2006 A | 11 avril | 2006 |
 | Bahreïn | 15 septembre | 2005 A | 15 décembre | 2005 |
+| Barbade | 13 septembre | 2019 A | 13 décembre | 2019 |
 | Bélarus | 15 juillet | 1998 | 6 mars | 2002 |
 | Belgique | 30 mai | 2006 | 30 août | 2006 |
 | Belize | 9 novembre | 2018 A | 9 février | 2019 |
@@ -276,11 +278,12 @@ Champ d’application le 27 juin 2019
 | Hong Kong | 23 septembre | 2008 | 1<sup>er</sup> octobre | 2008 |
 | Chypre | 4 août | 2003 A | 4 novembre | 2003 |
 | Colombie | 29 novembre | 2000 | 6 mars | 2002 |
+| Comores | 25 janvier | 2021 A | 25 avril | 2021 |
 | Corée (Sud) | 24 mars | 2004 A | 24 juin | 2004 |
 | Costa Rica | 23 mai | 2000 | 6 mars | 2002 |
 | Croatie | 3 juillet | 2000 | 6 mars | 2002 |
 | Danemark | 14 décembre | 2009 | 14 mars | 2010 |
-| Iles Féroé | 30 janvier | 2018 | 30 avril | 2018 |
+| Îles Féroé | 30 janvier | 2018 | 30 avril | 2018 |
 | El Salvador | 20 octobre | 1998 A | 6 mars | 2002 |
 | Émirats arabes unis | 14 avril | 2004 A | 14 juillet | 2004 |
 | Équateur | 21 juin | 2000 | 6 mars | 2002 |
@@ -306,6 +309,7 @@ Champ d’application le 27 juin 2019
 | Jordanie | 27 janvier | 2004 A | 27 avril | 2004 |
 | Kazakhstan | 12 août | 2004 | 12 novembre | 2004 |
 | Kirghizistan | 10 septembre | 1998 | 6 mars | 2002 |
+| Kiribati | 22 mars | 2021 A | 22 juin | 2021 |
 | Lettonie | 22 mars | 2000 A | 6 mars | 2002 |
 | Liechtenstein | 30 janvier | 2007 A | 30 avril | 2007 |
 | Lituanie | 18 juin | 2001 A | 6 mars | 2002 |
@@ -320,6 +324,7 @@ Champ d’application le 27 juin 2019
 | Moldova | 13 mars | 1998 | 6 mars | 2002 |
 | Mongolie | 25 juillet | 2002 | 25 octobre | 2002 |
 | Monténégro | 4 décembre | 2006 S | 3 juin | 2006 |
+| Nauru | 11 mai | 2020 A | 11 août | 2020 |
 | Nicaragua | 6 décembre | 2002 A | 6 mars | 2003 |
 | Nigéria | 4 octobre | 2017 | 4 janvier | 2018 |
 | Nouvelle-Zélande | 17 décembre | 2018 A | 17 mars | 2019 |
@@ -337,8 +342,12 @@ Champ d’application le 27 juin 2019
 | République tchèque | 10 octobre | 2001 A | 6 mars | 2002 |
 | Roumanie | 1<sup>er</sup> février | 2001 | 6 mars | 2002 |
 | Royaume-Uni | 14 décembre | 2009 | 14 mars | 2010 |
+| Guernesey | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
+| Île de Man | 1<sup>er</sup> janvier | 2021 | 1<sup>er</sup> janvier | 2021 |
 | Russie | 5 novembre | 2008 A | 5 février | 2009 |
+| Saint-Marin | 2 juin | 2020 A | 2 septembre | 2020 |
 | Sainte-Lucie | 24 novembre | 1999 A | 6 mars | 2002 |
+| Sao Tomé-et-Principe | 27 janvier | 2020 A | 27 avril | 2020 |
 | Sénégal | 18 février | 2002 | 18 mai | 2002 |
 | Serbie | 13 mars | 2003 A | 13 juin | 2003 |
 | Singapour | 17 janvier | 2005 A | 17 avril | 2005 |
@@ -353,6 +362,7 @@ Champ d’application le 27 juin 2019
 | Ukraine | 29 novembre | 2001 A | 6 mars | 2002 |
 | Union européenne | 14 décembre | 2009 | 14 mars | 2010 |
 | Uruguay | 5 mars | 2009 | 5 juin | 2009 |
+| Vanuatu | 6 mai | 2020 A | 6 août | 2020 |
 | <sup>a</sup>Le traité ne s’applique pas à Macao. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 5 oct. 2007 (RO 2008 2497).
