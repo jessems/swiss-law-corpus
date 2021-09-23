@@ -4,8 +4,8 @@ sr: "0.231.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659"
 title: "Convenzione di Berna per la protezione delle opere letterarie e artistiche, riveduta a Parigi il 24 luglio 1971 (con annesso)"
 lang: "it"
-version: "2019-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20190627/it/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20190627-it-xml-1.xml"
+version: "2021-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2659_2659_2659/20210924/it/xml/fedlex-data-admin-ch-eli-cc-1993-2659_2659_2659-20210924-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione di Berna<br>per la protezione delle opere letterarie<br>e artistiche
 
 Conclusa a Parigi il 24 luglio 1971<br>Approvata dall’Assemblea federale il 4 giugno 1992[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 25 giugno 1993<br>Entrata in vigore per la Svizzera il 25 settembre 1993
 
-(Stato 27 giugno 2019)
+(Stato 24 settembre 2021)
 
 I Paesi dell’Unione,
 
@@ -659,10 +659,11 @@ Fatto a Parigi, il 24 luglio 197 1.
 
 (Seguono le firme)
 
-Campo d’applicazione il 27 giugno 2019
+Campo d’applicazione il 24 settembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 2 marzo | 2018 A | 2 giugno | 2018 |
 | Albania | 2 dicembre | 1993 A | 6 marzo | 1994 |
 | Algeria<sup>*</sup> | 19 gennaio | 1998 A | 19 aprile | 1998 |
 | Andorra | 2 marzo | 2004 A | 2 giugno | 2004 |
@@ -706,7 +707,7 @@ Campo d’applicazione il 27 giugno 2019
 | Comore | 17 gennaio | 2005 A | 17 aprile | 2005 |
 | Congo (Brazzaville) | 2 settembre | 1975 | 5 dicembre | 1975 |
 | Congo (Kinshasa) | 28 ottobre | 1974 A | 31 gennaio | 1975 |
-| Cook, Isole | 3 maggio | 2017 A | 3 agosto | 2017 |
+| Cook, Isole | 3 maggio | 2017 | 3 agosto | 2018 |
 | Corea del Nord | 28 gennaio | 2003 A | 28 aprile | 2003 |
 | Corea del Sud | 21 maggio | 1996 A | 21 agosto | 1996 |
 | Costa Rica | 3 marzo | 1978 A | 10 giugno | 1978 |
@@ -784,6 +785,7 @@ Campo d’applicazione il 27 giugno 2019
 | Montenegro | 4 dicembre | 2006 S | 3 giugno | 2006 |
 | Mozambico | 22 agosto | 2013 A | 22 novembre | 2013 |
 | Namibia | 21 settembre | 1993 A | 24 dicembre | 1993 |
+| Nauru | 11 febbraio | 2020 A | 11 maggio | 2020 |
 | Nepal | 11 ottobre | 2005 A | 11 gennaio | 2006 |
 | Nicaragua | 23 maggio | 2000 A | 23 agosto | 2000 |
 | Niger | 18 febbraio | 1975 A | 21 maggio | 1975 |
@@ -808,11 +810,13 @@ Campo d’applicazione il 27 giugno 2019
 | Portogallo<sup>*</sup> | 10 ottobre | 1978 A | 12 gennaio | 1979 |
 | Qatar | 5 aprile | 2000 A | 5 luglio | 2000 |
 | Regno Unito<sup>*</sup> | 29 settembre | 1989 | 2 gennaio | 1990 |
+| Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
 | Man, Isola di | 13 dicembre | 1995 | 18 marzo | 1996 |
 | Romania | 9 giugno | 1998 | 9 settembre | 1998 |
 | Ruanda | 3 novembre | 1983 A | 1° marzo | 1984 |
 | Russia | 9 dicembre | 1994 A | 13 marzo | 1995 |
 | Saint Kitts e Nevis | 3 gennaio | 1995 A | 9 aprile | 1995 |
+| San Marino | 2 giugno | 2020 A | 2 settembre | 2020 |
 | Santa Lucia<sup>*</sup> | 21 maggio | 1993 A | 24 agosto | 1993 |
 | Saint Vincent e Grenadine | 29 maggio | 1995 A | 29 agosto | 1995 |
 | Salomone, Isole | 4 aprile | 2019 A | 4 luglio | 2019 |
