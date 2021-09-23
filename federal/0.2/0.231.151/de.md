@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "WIPO-Urheberrechtsvertrag vom 20. Dezember 1996 (WCT) (mit Erkl.)"
 short: "WCT"
 lang: "de"
-version: "2019-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20190627/de/xml/fedlex-data-admin-ch-eli-cc-2008-358-20190627-de-xml-1.xml"
+version: "2021-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20210924/de/xml/fedlex-data-admin-ch-eli-cc-2008-358-20210924-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 27. Juni 2019)
+(Stand am 24. September 2021)
 
 Die Vertragsparteien,
 
@@ -246,10 +246,11 @@ Der Verweis auf die «Verletzung eines durch diesen Vertrag oder die Berner Übe
 
 Die Vertragsparteien können sich nicht auf diesen Artikel berufen, um Verwertungssysteme zu entwerfen oder einzuführen, die Förmlichkeiten vorschreiben, die nach der Berner Übereinkunft oder diesem Vertrag nicht zulässig sind und den freien Warenverkehr unterbinden oder den Genuss von Rechten verhindern, die dieser Vertrag gewährleistet.
 
-Geltungsbereich am 27. Juni 2019
+Geltungsbereich am 24. September 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 9. November | 2020 B | 9. Februar | 2021 |
 | Albanien | 6. Mai | 2005 B | 6. August | 2005 |
 | Algerien | 31. Oktober | 2013 B | 31. Januar | 2014 |
 | Argentinien | 19. November | 1999 | 6. März | 2002 |
@@ -257,6 +258,7 @@ Geltungsbereich am 27. Juni 2019
 | Aserbaidschan | 11. Januar | 2006 B | 11. April | 2006 |
 | Australien | 26. April | 2007 B | 26. Juli | 2007 |
 | Bahrain | 15. September | 2005 B | 15. Dezember | 2005 |
+| Barbados | 13. September | 2019 B | 13. Dezember | 2019 |
 | Belarus | 15. Juli | 1998 | 6. März | 2002 |
 | Belgien | 30. Mai | 2006 | 30. August | 2006 |
 | Belize | 9. November | 2018 B | 9. Februar | 2019 |
@@ -300,7 +302,9 @@ Geltungsbereich am 27. Juni 2019
 | Kasachstan | 12. August | 2004 | 12. November | 2004 |
 | Katar | 28. Juli | 2005 B | 28. Oktober | 2005 |
 | Kirgisistan | 10. September | 1998 | 6. März | 2002 |
+| Kiribati | 22. März | 2021 B | 22. Juni | 2021 |
 | Kolumbien | 29. November | 2000 | 6. März | 2002 |
+| Komoren | 25. Januar | 2021 B | 25. April | 2021 |
 | Korea (Süd-) | 24. März | 2004 B | 24. Juni | 2004 |
 | Kroatien | 3. Juli | 2000 | 6. März | 2002 |
 | Lettland | 22. März | 2000 B | 6. März | 2002 |
@@ -316,6 +320,7 @@ Geltungsbereich am 27. Juni 2019
 | Moldau | 13. März | 1998 | 6. März | 2002 |
 | Mongolei | 25. Juli | 2002 | 25. Oktober | 2002 |
 | Montenegro | 4. Dezember | 2006 N | 3. Juni | 2006 |
+| Nauru | 11. Mai | 2020 B | 11. August | 2020 |
 | Neuseeland | 17. Dezember | 2018 B | 17. März | 2019 |
 | Tokelau | 17. Dezember | 2018 | 17. März | 2019 |
 | Nicaragua | 6. Dezember | 2002 B | 6. März | 2003 |
@@ -332,6 +337,8 @@ Geltungsbereich am 27. Juni 2019
 | Portugal | 14. Dezember | 2009 | 14. März | 2010 |
 | Rumänien | 1. Februar | 2001 | 6. März | 2002 |
 | Russland | 5. November | 2008 B | 5. Februar | 2009 |
+| San Marino | 2. Juni | 2020 B | 2. September | 2020 |
+| São Tomé und Príncipe | 27. Januar | 2020 B | 27. April | 2020 |
 | Schweden | 14. Dezember | 2009 | 14. März | 2010 |
 | Schweiz | 31. März | 2008 | 1. Juli | 2008 |
 | Senegal | 18. Februar | 2002 | 18. Mai | 2002 |
@@ -349,9 +356,12 @@ Geltungsbereich am 27. Juni 2019
 | Ukraine | 29. November | 2001 B | 6. März | 2002 |
 | Ungarn | 27. November | 1998 | 6. März | 2002 |
 | Uruguay | 5. März | 2009 | 5. Juni | 2009 |
+| Vanuatu | 6. Mai | 2020 B | 6. August | 2020 |
 | Vereinigte Arabische Emirate | 14. April | 2004 B | 14. Juli | 2004 |
 | Vereinigte Staaten | 14. September | 1999 | 6. März | 2002 |
 | Vereinigtes Königreich | 14. Dezember | 2009 | 14. März | 2010 |
+| Guernsey | 1. Januar | 2021 | 1. Januar | 2021 |
+| Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
 | Zypern | 4. August | 2003 B | 4. November | 2003 |
 | <sup>a</sup> Dieser Vertrag gilt nicht für Macau. |  |  |  |  |
 
