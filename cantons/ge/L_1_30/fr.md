@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2020-11-28"
-source: "https://www.lexfind.ch/tolv/201748/fr"
+version: "2021-09-25"
+source: "https://www.lexfind.ch/tolv/247143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 
-Texte en vigueur
-Dernières modifications au 28 novembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 25 septembre 2021
 
 Loi d’application de la loi fédérale
 sur l’aménagement du territoire
@@ -76,10 +77,10 @@ pour l'organisation future du territoire cantonal ainsi que les objectifs retenu
 particuliers pour chaque domaine d'étude. A cet effet, il tient compte des concepts et des planifications
 d’importance cantonale relevant de ces autres domaines. Les principes sont accompagnés de propositions de
 mesures d'application.
-Projet de schéma directeur cantonal
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+Projet de schéma directeur cantonal
 4 Se fondant sur le concept de l'aménagement cantonal et les études de base, le département établit des cartes
 
 et des fiches de mesures dont l'ensemble constitue le schéma directeur cantonal.
@@ -135,14 +136,15 @@ Art. 6(48) Modification du plan directeur cantonal
 1 Les communes peuvent en tout temps, si les conditions de l’article 9, alinéa 2, de la loi fédérale sont remplies,
 proposer des modifications du plan directeur cantonal en s’adressant à cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
-3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa
-2. Il publie la décision dans la Feuille d’avis officielle et la communique pour approbation à l’office fédéral
-compétent.
-silgeneve, 2
+
+Source SILGENEVE PUBLIC, 2
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
-4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la
+3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa
 
+2. Il publie la décision dans la Feuille d’avis officielle et la communique pour approbation à l’office fédéral
+compétent.
+4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la
 modification importante.
 Art. 7(48) Réexamen
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
@@ -199,16 +201,15 @@ modifications non conformes.
 Effets
 8 Le plan directeur localisé adopté par une commune et approuvé par le Conseil d'Etat a force obligatoire pour
 ces autorités. Il ne produit aucun effet juridique à l’égard des particuliers, lesquels ne peuvent former aucun
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 recours à son encontre, ni à titre principal, ni à titre préjudiciel. (48) Pour autant que cela soit compatible avec les
 exigences de l'aménagement cantonal, les autorités cantonales, lors de l'adoption des plans d'affectation du
 sol relevant de leur compétence, veillent à ne pas s'écarter sans motifs des orientations retenues par le plan
 directeur localisé.(45)
-silgeneve, 3
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Révision
 9 Le plan directeur localisé peut être réexaminé et, si nécessaire, adapté selon la même procédure. Le plan
-
 directeur communal doit faire l’objet d’un nouvel examen au plus tard trois ans après l’approbation d’un nouveau
 plan directeur cantonal par le Conseil fédéral.
 Subvention cantonale
@@ -237,17 +238,17 @@ d’affectation du sol n’est pas subordonnée à celle, préalable, d’un pla
 2 Les autorités cantonales et communales veillent à une utilisation judicieuse des zones à bâtir existantes. Au
 vu des réserves limitées de terrain à bâtir aux fins de construction de logements collectifs répondant aux besoins
 prépondérants d'intérêt général, elles prennent les mesures nécessaires afin de promouvoir une utilisation
-rationnelle des réserves de terrains en 5 e zone de construction (zone résidentielle destinée aux villas).
+rationnelle des réserves de terrains en 5e zone de construction (zone résidentielle destinée aux villas).
 3 Hors du périmètre d’une zone à protéger ou d’un plan de site, en application de l’alinéa précédent, le
 département(43) peut suspendre l’instruction de toute demande d’autorisation préalable ou définitive de construire
 portant sur une ou plusieurs parcelles situées en 5e zone dans un périmètre peu ou pas bâti de plus de 5 000 m2,
 afin d’examiner, en collaboration avec la commune, si une mesure de densification est envisageable. Dans
-l'hypothèse où les terrains concernés par l'autorisation sollicitée sont régis par une 5e zone résidentielle adoptée
+l'hypothèse où les terrains concernés par l'autorisation sollicitée sont régis par une 5 e zone résidentielle adoptée
 depuis moins de 10 ans au moment du dépôt de la demande d'autorisation, la présente disposition n'est
 applicable que si la majorité des propriétaires, en nombre et en surface, a donné son accord préalable à
 l’éventualité d’une modification du régime des zones.
 4 Lorsqu’une mesure de densification n’est manifestement pas envisageable, notamment pour des motifs
-d’isolement du périmètre, d’arborisation ou de protection du patrimoine, le département(43) peut toutefois
+d’isolement du périmètre, d’arborisation ou de protection du patrimoine, le département (43) peut toutefois
 renoncer à suspendre l’instruction de la demande d’autorisation de construire. Il en informe alors le requérant
 dans un délai de 30 jours à compter du dépôt de celle-ci.
 5 Après consultation de la commission d’urbanisme et de la commune, le département, dans le délai de
@@ -267,14 +268,14 @@ provisoirement la délivrance de l’autorisation de construire sollicitée. Le 
 la mise à l’enquête publique du projet de plan d’affectation reste inchangé.
 7 Est réputé peu ou pas bâti au sens de l’alinéa 3 un périmètre dont l’indice d’utilisation du sol n'excède pas
 0,07.
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+
 Art. 12(1) Plans de zones
 1 Pour déterminer l’affectation du sol sur l’ensemble du territoire cantonal, celui-ci est réparti en zones, dont les
 périmètres sont fixés par des plans annexés à la présente loi.
-silgeneve, 4
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 2 Les zones instituées à l’alinéa 1 sont de 3 types :
-
 a) les zones ordinaires;
 b) les zones de développement;
 c) les zones protégées.
@@ -287,7 +288,7 @@ de développement, dits zones de développement, dont il fixe le régime d’aff
 créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles
 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la
 délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant
-de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue. (60)
+de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(60)
 Zones protégées
 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de
 développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers
@@ -316,7 +317,7 @@ g) les plans d’utilisation du sol et leur règlement d’application visés pa
 communication et l’aménagement des quartiers ou localités, du 9 mars 1929;
 h) les plans localisés de chemin pédestre visés par la loi d’application de la loi fédérale sur les chemins pour
 piétons et les chemins de randonnée pédestre, du 4 décembre 1998;(25)
-i) les plans d’extraction visés par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999; (28)
+i) les plans d’extraction visés par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999;(28)
 j) les plans de réservation de site routier visés par la loi sur les routes, du 28 avril 1967; (32)
 k) les zones de danger lié aux crues visées dans la loi sur les eaux, du 5 juillet 1961;(34)
 l) les plans localisés agricoles visés par l’article 20, alinéa 5, de la présente loi; (37)
@@ -324,21 +325,19 @@ m) les plans localisés de quartier « Praille-Acacias-Vernets » visés par la 
 l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des
 Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci; (54)
 n) les plans de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux
-d’excavation non pollués visés par la loi sur la gestion des déchets, du 20 mai 1999. (57)
+d’excavation non pollués visés par la loi sur la gestion des déchets, du 20 mai 1999.(57)
 2 (33)
 3 Les plans localisés de quartier visés à l’alinéa 1, lettre a, comprennent les programmes d’équipement au sens
 
 de l’article 19 de la loi fédérale, à savoir le type d’équipements à réaliser, soit les voies d’accès et les conduites
 auxquelles il est possible de se raccorder sans frais disproportionnés pour l’alimentation en eau et en énergie
+Source SILGENEVE PUBLIC, 5
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 ainsi que pour l’évacuation des eaux usées. Ils prévoient également le délai de réalisation de ces
 équipements.(31)
 Art. 13A(40) Réexamen d’un plan d’affectation du sol
-silgeneve, 5
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
-1 Lorsque
-
-les circonstances se sont sensiblement modifiées, les plans d'affectation sont réexaminés et, si
+1 Lorsque les circonstances se sont sensiblement modifiées, les plans d'affectation sont réexaminés et, si
 nécessaire, adaptés.
 2 Tout propriétaire peut demander au Conseil d’Etat le réexamen d’un plan d’affectation du sol au sens de
 l'article 13, alinéa 1, lettres a et b, 10 ans au moins après son entrée en vigueur, une nouvelle demande ne
@@ -393,21 +392,19 @@ loi sur les constructions et les installations diverses, du 14 avril 1988.
 Chapitre II
 
 Procédure de modification des limites de zones
+Source SILGENEVE PUBLIC, 6
 
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Art. 15(12) Compétence du Grand Conseil
 1 Toute modification des limites des zones définies à l’article 12 est soumise à l’approbation du Grand Conseil
 conformément aux dispositions des articles 15A et 16.
-silgeneve, 6
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Compétence du Conseil d’Etat
-2 Toutefois, le Conseil d'Etat est compétent pour délimiter des zones de gravières ou de décharges contrôlées
-
-pour matériaux inertes destinées exclusivement à accueillir des matériaux d'excavation non pollués au sens
-des articles 21A et 21B ou des plans localisés agricoles au sens de l'article 20, alinéa 4, ou des zones portant
-sur des surfaces de peu d'importance, mais au maximum de 1 000 m2. Dans cette dernière hypothèse, la
-procédure prévue pour l'adoption des plans localisés de quartier par l'article 6 de la loi générale sur les zones
-de développement, du 29 juin 1957, est applicable par analogie.(57)
+2 Toutefois, le Conseil d’Etat est compétent pour délimiter des zones de gravières ou de décharges contrôlées
+pour matériaux inertes destinées exclusivement à accueillir des matériaux d’excavation non pollués au sens
+des articles 21A et 21B ou des plans localisés agricoles au sens de l’article 20, alinéa 5, ou des zones portant
+sur des surfaces de peu d’importance, mais au maximum de 1 000 m2. Dans cette dernière hypothèse, la
+procédure prévue pour l’adoption des plans localisés de quartier par l’article 6 de la loi générale sur les zones
+de développement, du 29 juin 1957, est applicable par analogie.(79)
 Art. 15A(12) Proposition du Conseil d’Etat
 1 A cet effet, un avant-projet de loi est élaboré par le département de sa propre initiative ou sur demande du
 Conseil d’Etat, du Grand Conseil ou d’une commune. La demande du Grand Conseil est exprimée sous la
@@ -456,12 +453,12 @@ préavis dans un délai de 60 jours à compter de la réception des observations
 sans réserve.(71)
 Projet de loi
 5 Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un
-délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil
-d’Etat procède au préalable à l’audition du conseil administratif ou du maire de la commune. Si le projet de
-modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer
-silgeneve, 7
+délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuiSource SILGENEVE PUBLIC, 7
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+ci pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil
+d’Etat procède au préalable à l’audition du conseil administratif ou du maire de la commune. Si le projet de
+modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer
 un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication
 dans la Feuille d’avis officielle et d’affichage dans la commune.(71)
 Opposition
@@ -515,7 +512,7 @@ dans la mesure où il ne lèse aucun intérêt prépondérant de l’agriculture
 3 La 5e zone est une zone résidentielle destinée aux villas; des exploitations agricoles peuvent également y
 trouver place. Le propriétaire, l’ayant droit ou le locataire d’une villa peut, à condition que celle-ci constitue sa
 résidence principale, utiliser une partie de cette villa aux fins d’y exercer des activités professionnelles, pour
-autant qu’elles n’entraînent pas de nuisances graves pour le voisinage.(19)
+autant qu’elles n’entraînent pas de nuisances graves pour le voisinage. (19)
 Zones industrielles et artisanales
 4 Les zones industrielles et artisanales sont destinées aux constructions industrielles, artisanales et ferroviaires.
 L’affectation à des activités industrielles comportant, notamment dans les domaines chimique et nucléaire, un
@@ -524,11 +521,11 @@ Zone ferroviaire
 5 La zone ferroviaire est destinée aux installations, voies de chemin de fer, gares et activités liées à l’exploitation
 ferroviaire. La construction de bâtiments et d’installations qui ne sont pas liés à l’exploitation ferroviaire,
 notamment ceux situés en dessus des voies de chemin de fer, est subordonnée à l’adoption préalable d’un plan
-localisé de quartier au sens de l’article 3 de la loi sur l’extension des voies de communication et l’aménagement
-des quartiers ou localités, du 9 mars 1929. Dans cette hypothèse, et pour tenir compte du régime des zones
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+localisé de quartier au sens de l’article 3 de la loi sur l’extension des voies de communication et l’aménagement
+des quartiers ou localités, du 9 mars 1929. Dans cette hypothèse, et pour tenir compte du régime des zones
 limitrophes au périmètre du plan localisé de quartier, ce dernier peut, toutefois, soumettre les constructions qu’il
 prévoit à l’application d’autres normes que celles applicables à la 3 e zone.(17)
 Zone aéroportuaire
@@ -553,7 +550,7 @@ fondations de droit public. Sauf disposition contraire de la loi de modification
 les constructions édifiées dans les zones affectées à de l’équipement public sont soumises aux dispositions
 applicables à la 3e zone. Les biens-fonds compris dans ces zones sont grevés d’un droit de préemption au profit
 de l’Etat ou des communes intéressées, lequel est mentionné au registre foncier et s’exerce conformément aux
-modalités prévues par les articles 30A, alinéa 2, et 30B de la présente loi. (70)
+modalités prévues par les articles 30A, alinéa 2, et 30B de la présente loi.(70)
 
 Section 2(1)
 
@@ -571,33 +568,36 @@ viticulture, du 17 mars 2000. Elle est destinée à l’exploitation de la vigne
 pérenne, ainsi qu’aux constructions et installations nécessaires à cette exploitation.(29)
 3 Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire,
 le département veille à ce que les terres propices à l’agriculture ne soient pas affectées à un usage autre que
-l’exploitation agricole ou horticole et, sur préavis de l’office cantonal de l'agriculture et de la nature (74), prend les
-mesures de sauvegarde à cet effet.(69)
+l’exploitation agricole ou horticole et, sur préavis de l’office cantonal de l’agriculture et de la nature, prend les
+mesures de sauvegarde à cet effet.(79)
+4 Le canton renonce à participer à tout échange intercantonal des surfaces d’assolement.(79)
 Plans localisés agricoles
-4 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les
+5 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les
 principes fixés par ce document, la délivrance d’autorisations de construire portant sur des constructions et
 installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale,
 est subordonnée à l’adoption préalable, par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre
-l'édification de telles constructions et installations.(57)
-5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations
+l'édification de telles constructions et installations.(79)
+6 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations
 excédant les limites d’un développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, le
 département s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des
 périmètres désignés à cet effet par le plan directeur cantonal. Dans cette hypothèse et en cas de préavis
 favorable de l’office cantonal de l'agriculture et de la nature (74), le département est tenu d’élaborer, dans les
 meilleurs délais suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête
-publique sans tarder.(69)
-6 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2, le plan visé
-à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces constructions et installations, en dérogeant au
-besoin aux normes de la 5e zone.(57)
-7 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension
-des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des
-silgeneve, 9
+publique sans tarder.(79)
+
+Source SILGENEVE PUBLIC, 9
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+7 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2, le plan visé
+
+à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces constructions et installations, en dérogeant au
+besoin aux normes de la 5e zone.(79)
+8 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension
+des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des
 plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil
 administratif de la commune concernée. La commune doit communiquer son préavis dans un délai de 30 jours
 à compter de la réception des observations qui lui sont transmises par le département dès l’issue de l’enquête
-publique. Le silence de la commune vaut approbation sans réserve.(57)
+publique. Le silence de la commune vaut approbation sans réserve.(79)
 Art. 21(1) Constructions
 1 Les bâtiments d’habitation et les bâtiments d’exploitation doivent, en principe, être groupés.
 2 Sont considérés comme bâtiments d’habitation ceux nécessaires à l’exploitant, à sa proche famille ainsi qu’à
@@ -641,7 +641,7 @@ des façades, sauf situation particulière résultant d'éléments naturels ou c
 protection des hameaux. La délivrance d'une autorisation de construire est subordonnée à l'adoption d'un plan
 de site, dont la procédure se déroule en principe simultanément à celle relative à la création de cette zone de
 hameaux.
-3 Sauf dispositions particulières fixées par le plan de site, les normes de la 4 e zone rurale sont applicables.
+3 Sauf dispositions particulières fixées par le plan de site, les normes de la 4e zone rurale sont applicables.
 
 Section 4(38)
 
@@ -655,18 +655,15 @@ forêts, du 20 mai 1999.(26)
 Section 5(38)
 
 Zones de verdure et de délassement
+Source SILGENEVE PUBLIC, 10
 
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Art. 24(1) Zone de verdure
 1 La zone de verdure comprend les terrains ouverts à l’usage public et destinés au délassement, ainsi que les
 cimetières.
 2 Les constructions, installations et défrichements sont interdits s’ils ne servent l’aménagement de lieux de
 délassement de plein air, respectivement de cimetières.
-silgeneve, 10
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
-3 Toutefois,
-
-si la destination principale est respectée, le département(43) peut exceptionnellement, après
+3 Toutefois, si la destination principale est respectée, le département(43) peut exceptionnellement, après
 consultation de la commission d’urbanisme, autoriser des constructions d’utilité publique dont l’emplacement
 est imposé par leur destination, et des exploitations agricoles.
 Zones sportives
@@ -719,15 +716,14 @@ transformation
 Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont
 autorisés en application de l'article 24a de la loi fédérale et aux conditions fixées par cette disposition.
 Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
+Source SILGENEVE PUBLIC, 11
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Les activités accessoires non agricoles hors de la zone à bâtir sont autorisées en application des articles 24b
 de la loi fédérale et 40 de l’ordonnance fédérale et aux conditions fixées par ces dispositions.
 Art. 27C(36) Constructions et installations existantes sises hors de la zone à bâtir et devenues non
 conformes à l’affectation de la zone
-silgeneve, 11
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 1 Le département(43) peut autoriser la rénovation, la transformation partielle, l’agrandissement mesuré ou la
-
 reconstruction de constructions ou installations qui ont été érigées ou transformées conformément au droit
 matériel en vigueur à l’époque, mais qui sont devenues contraires à l’affectation de la zone à la suite d’une
 modification de la législation ou des plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi
@@ -790,6 +786,9 @@ plan d'affectation du sol au sens de l'article 13 de la présente loi, portant s
 en fonction notamment de l'état d'avancement de projets de protection contre les crues.(34)
 4 Lorsque les zones de danger dû aux crues n'ont pas été fixées par un plan d'affectation du sol, le Conseil
 d'Etat peut les fixer par un plan d'affectation spécial visant spécifiquement cet objectif. L'article 5 de la loi sur
+Source SILGENEVE PUBLIC, 12
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, est
 applicable par analogie.(34)
 
@@ -800,9 +799,6 @@ Chapitre VI
 Zones de développement
 
 Art. 30(59) Zones de développement
-silgeneve, 12
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Les zones de développement sont régies, selon leur affectation, par la loi générale sur les zones de
 développement, du 29 juin 1957, et par la loi générale sur les zones de développement industriel ou d’activités
 mixtes, du 13 décembre 1984.
@@ -830,7 +826,7 @@ Art. 30B(11) Procédure
 Avis
 1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un droit d’emption un bien-fonds soumis au droit
 de préemption en vertu de l’article 30A est tenu d’en aviser immédiatement le Conseil d’Etat et la commune du
-lieu de situation au plus tard dès le dépôt de l’acte à l'office du registre foncier(75). Il leur communique
+lieu de situation au plus tard dès le dépôt de l’acte à l'office du registre foncier (75). Il leur communique
 simultanément une copie certifiée conforme à cet acte.
 Dépôt
 2 L’avis institué en vertu de l’alinéa 1 ouvre le droit de préemption qui doit être exercé par son bénéficiaire selon
@@ -855,18 +851,17 @@ commence à courir qu’après réception de cet avis et de la copie de l’acte
 5 Dans le cas prévu à l’alinéa 4, lettre a, le préempteur avise la collectivité publique intéressée à titre subsidiaire
 en même temps que les intéressés. Celle-ci, dans un délai de 30 jours suivant cette notification, notifie à son
 tour aux parties liées par l’acte :
+Source SILGENEVE PUBLIC, 13
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de
 cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément
 à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933.
-silgeneve, 13
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Remboursement des frais
 6 Les droits d’enregistrement de l’acte, les émoluments de l'office du registre foncier (75), les honoraires de notaire
-
 relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par suite de l’exercice du droit de
 préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut
 être pris en considération si l’équité l’exige.
@@ -874,7 +869,7 @@ Intérêts courus
 7 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé
 et le paiement effectif du prix de vente par le préempteur, au taux usuel d’une hypothèque en premier rang.
 Voie de recours
-8 Le recours à la chambre administrative de la Cour de justice (53) contre la décision de l’Etat ou de la commune
+8 Le recours à la chambre administrative de la Cour de justice(53) contre la décision de l’Etat ou de la commune
 d’exercer son droit de préemption est réservé.(27)
 
 Titre IIIA
@@ -888,7 +883,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 territoire font l’objet d’une compensation, selon les articles 30D à 30P.
 Art. 30D(51) Fonds de compensation
 1 Sous la dénomination de « Fonds de compensation des mesures d’aménagement », il est créé un fonds
-affecté, qui recueille le produit des taxes perçues en vertu des articles 30E et suivants. (76) Son but est de financer,
+affecté, qui recueille le produit des taxes perçues en vertu des articles 30E et suivants.(76) Son but est de financer,
 dans la mesure de ses possibilités :(76)
 a) les équipements communaux, à l'exception des équipements visés à l’article 19 de la loi fédérale, en
 fonction de la capacité financière de la commune concernée;
@@ -917,17 +912,16 @@ l’Etat.
 d’aménagement, le calcul s’opère sur l’ensemble de ces parcelles.(76)
 Exemption
 4 L'Etat et les communes sont exemptés de la taxe sur la plus-value.(76)
+Source SILGENEVE PUBLIC, 14
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 Art. 30H(51) Calcul de la plus-value
 1 La plus-value équivaut à la différence de la valeur du bien-fonds, considérée avant et après l’adoption de la
 mesure d’aménagement au sens de l’article 30E. Elle est calculée sur la base des éléments déterminants
 existant au moment où la mesure d’aménagement est adoptée.
-2 Avant la mesure d’aménagement, la valeur du bien-fonds est égale au prix payé pour l’acquisition du bien
-augmenté des impenses ou, à défaut de prix, à sa valeur vénale. (76)
-silgeneve, 14
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+2 Avant la mesure d’aménagement, la valeur du bien-fonds agricole est calculée en fonction du prix moyen de
+terrain agricole au m 2 pour la même région au cours des 5 dernières années.(79)
 3 Après la mesure d’aménagement, la valeur du bien-fonds pour les zones à bâtir ordinaires tient notamment
-
 compte de l’affectation et de l’indice d’utilisation du sol. Pour les zones de développement, elle tient compte
 des normes généralement appliquées dans les plans financiers, au titre des conditions particulières applicables
 aux projets de construction au sens de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de
@@ -972,19 +966,19 @@ naissance, sans inscription, en même temps que la créance qu’elle garantit. 
 concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62),
 accompagnée du bordereau de taxation.
-3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe. (64)
+3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe.(64)
 Art. 30N(51) Recouvrement
+Source SILGENEVE PUBLIC, 15
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 1 Les bordereaux relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des
+
 jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11
 avril 1889. Le recouvrement est poursuivi à la requête du département chargé des finances, conformément aux
 dispositions de ladite loi.(76)
 2 Les dispositions de l'article 86A de la loi générale sur les contributions publiques, du 9 novembre 1887, sont,
 le cas échéant, applicables au recouvrement de la taxe.
-silgeneve, 15
-
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 3 Le paiement de la taxe prévue au présent titre constitue, le cas échéant, une impense déductible au sens de
-
 l'article 82, alinéa 8, de la loi générale sur les contributions publiques, du 9 novembre 1887, et son acquittement
 ne dispense pas l’aliénateur ou ses ayants cause de tous autres impôts prévus par cette loi.
 Art. 30O(51) Règlement
@@ -1018,7 +1012,7 @@ installations diverses, du 25 mars 1961, ayant force de loi au moment de l’ent
 constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5e zone résidentielle (5e zone A) et à la 5e zone agricole (5e zone B) telles que définies par la loi originale
 sur les constructions et les installations diverses, du 25 mars 1961, correspondent dorénavant les périmètres
-désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
+désignés respectivement sous les vocables de 5 e zone (art. 19, al. 3) et la zone agricole (art. 20).
 Art. 33(1) Plans communaux
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant,
 à plus grand échelle, les limites exactes des zones figurant aux plans de zones pour l’ensemble du territoire
@@ -1041,13 +1035,14 @@ plans visés à l’article 13 ou dès la publication de l’arrêté de promulg
 leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la
 protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour
 recourir.(27)
+Source SILGENEVE PUBLIC, 16
+
+rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
 4 Le recours n’est recevable que si la voie de l’opposition a été préalablement épuisée.
 5 La loi sur la procédure administrative, du 12 septembre 1985, est applicable.
 6 Le recours contre les plans d’utilisation du sol et leurs règlements d’application est régi par l’article 15F de la
-loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929.
-silgeneve, 16
 
-rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929.
 Art. 35A(56) Demandes d'indemnité
 Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au
 Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur
@@ -1061,7 +1056,7 @@ plan directeur communal.
 Modifications du 1er juillet 2010
 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées
 avant le 1er janvier 2005.(51)
-3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1er janvier 2011, seuls sont assujettis
+3 Pour les mesures d’aménagement adoptées entre le 1er janvier 2005 et le 1er janvier 2011, seuls sont assujettis
 les propriétaires qui, à cette dernière date, n’ont pas aliéné leur terrain ou ne sont pas au bénéfice d’une
 autorisation définitive de construire entrée en force.(51)
 Modification du 4 octobre 2013
@@ -1074,7 +1069,7 @@ Modification du 12 mai 2017
 adoptées selon la procédure visée à l’article 13C, alinéa 4.(72)
 Modification du 22 novembre 2019
 6 Les modifications apportées par la loi 12492, du 22 novembre 2019, ne s’appliquent qu’aux biens-fonds faisant
-l’objet de mesures d’aménagement du territoire adoptées dès la date de son entrée en vigueur. (76)
+l’objet de mesures d’aménagement du territoire adoptées dès la date de son entrée en vigueur.(76)
 
 RSG
 L 1 30
@@ -1084,29 +1079,24 @@ Intitulé
 L d’application de la loi fédérale
 sur l’aménagement du territoire
 Modifications et commentaire :
-1. n. : chap. III du titre III (18-27),
-chap. IV du titre III, 28,
+1. n. : chap. III du titre III, 18, 19, 20, 21, 22,
+23, 24, 25, 26, 27, chap. IV du titre III, 28,
 chap. V du titre III, 29, chap. VI du titre
-III, 30, titre IV, 31, titre V (32-33);
+III, 30, titre IV, 31, titre V, 32, 33;
 n.t. : 12
 2. n.t. : 19/3
 3. n. : 34;
-n.t. : 13/1, 14, 17/1, 19/2b, 29/c-f, 32,
-titre V
+n.t. : 13/1, 14, 17/1, 19/2b, 29/c, 29/d,
+29/e, 29/f, 32, titre V
 a. ad 32/1 : plans à disposition au service
 des plans de zones et de l’information du
 département de l’aménagement, de
 l’équipement et du logement
 4. n. : 29/h
-5. n. : 22/2-3
+5. n. : 22/2, 22/3
 6. n. : 26A; n.t. : 22/1; a. : 26/3
 7. n.t. : dénomination du département
 (20/3)
-8. n.t. : 17/2
-9. n. : 29/i
-10. n.t. : 22/1
-11. n. : 30A-30B; a. : 19/6
-12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6
 
 Date
 d'adoption
@@ -1137,28 +1127,21 @@ vigueur
 02.12.1989
 02.12.1989
 24.03.1990
-
-14.09.1990
-04.12.1992
-15.01.1993
-11.02.1993
-29.04.1993
-
-10.11.1990
-27.02.1993
-13.03.1993
-17.04.1993
-26.06.1993
-silgeneve, 17
+Source SILGENEVE PUBLIC, 17
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
-13. n. : 19/6; n.t. : 19/1-2
+8. n.t. : 17/2
+9. n. : 29/i
+10. n.t. : 22/1
+11. n. : 30A, 30B; a. : 19/6
+12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6
+13. n. : 19/6; n.t. : 19/1, 19/2
 14. n.t. : 22/3
 15. n.t. : dénomination du département (2/4,
 4/2a, 34)
-16. n.t. : 22/1-2
-17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; n.t. :
-24/4
+16. n.t. : 22/1, 22/2
+17. n. : (d. : 19/5-6 >> 19/6-7) 19/5;
+n.t. : 24/4
 18. n.t. : 28
 19. n.t. : 19/3
 20. n.t. : 19/2
@@ -1167,7 +1150,7 @@ rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du te
 23. n. : 3/3; n.t. : 3/1, 13
 24. n. : 16/7, 35; n.t. : 13, 34
 25. n. : 13/1h, 13/2; n.t. : 13/1e
-26. n.t. : 23/1-2; a. : 23/3-4
+26. n.t. : 23/1, 23/2; a. : 23/3, 23/4
 27. n.t. : 16/5, 30B/8, 35/3
 28. n. : 13/I, 15/2, 20/4; n.t. : 35/1
 29. n.t. : 20/2
@@ -1175,18 +1158,21 @@ rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du te
 31. n. : 13/3
 32. n. : 13/1j
 33. n. : 11A; a. : 13/2
-34. n. : 13/1k, 29/2-4
-35. n. : chap. I-II du titre II, 11bis, 36;
+34. n. : 13/1k, 29/2, 29/3, 29/4
+35. n. : chap. I du titre II, chap. II du titre II,
+11bis, 36;
 n.t. : titre II
-36. n. : 2° cons., 27A-27D;
+36. n. : 2°cons., 27A, 27B, 27C, 27D;
 n.t. : 22/1, 26, 27;
 a. : 26A
-37. n. : 13/1l, 20/1c, 20/5-9; n.t. : 15/2
+37. n. : 13/1l, 20/1c, 20/5, 20/6, 20/7, 20/8,
+20/9;
+n.t. : 15/2
 38. n. : (d. : section 3-5 du chap. III du titre III
 >> section 4-6 du chap. III du titre III)
 section 3 du chap. III du titre III
 39. n. : 29/k
-40. n. : 13A-13B; n.t. : 34; a. : 17
+40. n. : 13A, 13B; n.t. : 34; a. : 17
 41. a. : 27D/2d
 42. n.t. : 13/1e
 43. n.t. : rectification selon 7C/1, B 2 05 (2,
@@ -1200,19 +1186,21 @@ section 3 du chap. III du titre III
 48. n.t. : 3, 4/1, 5, 6, 7, 8, 10/8 phr. 2,
 11/1 phr. 2;
 a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
-49. n.t. : 15/2
-50. n.t. : rectification selon 7C/1, B 2 05 (2/4)
-51. n. : titre IIIA, 30C, 30D, 30E, 30F, 30G,
-30H, 30I, 30J, 30K, 30L, 30M, 30N, 30O,
-34/2, 35A, 36/2, 36/3
-52. n.t. : 4/3 phr. 1
-53. n.t. : rectification selon 7C/1, B 2 05
-(13A/4, 30B/8, 35/1)
 
+14.09.1990
+04.12.1992
+15.01.1993
+11.02.1993
+29.04.1993
 17.09.1993
 18.02.1994
 28.04.1994
 
+10.11.1990
+27.02.1993
+13.03.1993
+17.04.1993
+26.06.1993
 13.11.1993
 23.04.1994
 25.06.1994
@@ -1266,9 +1254,11 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 24.05.2003
 
 28.03.2003
-27.06.2003
 
 24.05.2003
+
+27.06.2003
+
 23.08.2003
 
 05.12.2003
@@ -1297,22 +1287,17 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 28.04.2009
 09.06.2009
 
-18.09.2009
-18.05.2010
-01.07.2010
-
-24.11.2009
-18.05.2010
-01.01.2011
-
-02.07.2010
-01.01.2011
-
-31.08.2010
-01.01.2011
-silgeneve, 18
+Source SILGENEVE PUBLIC, 18
 
 rsGE L 1 30: Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT)
+49. n.t. : 15/2
+50. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+51. n. : titre IIIA, 30C, 30D, 30E, 30F, 30G,
+30H, 30I, 30J, 30K, 30L, 30M, 30N, 30O,
+34/2, 35A, 36/2, 36/3
+52. n.t. : 4/3 phr. 1
+53. n.t. : rectification selon 7C/1, B 2 05
+(13A/4, 30B/8, 35/1)
 54. n. : 10/11, 13/1m
 55. n.t. : rectification selon 7C/1, B 2 05
 (34/2)
@@ -1355,6 +1340,22 @@ n.t. : 30C, 30D/1 phr. 1, 30D/1 phr. 2,
 a. : 30D/3 (d. : 30D/4 >> 30D/3)
 77. n. : 12A
 78. n.t. : 10/3
+79. n. : (d. : 20/4-7 >> 20/5-8) 20/4;
+n.t. : 15/2, 20/3, 30H/2
+
+18.09.2009
+18.05.2010
+01.07.2010
+
+24.11.2009
+18.05.2010
+01.01.2011
+
+02.07.2010
+01.01.2011
+
+31.08.2010
+01.01.2011
 
 23.06.2011
 06.09.2011
@@ -1426,8 +1427,10 @@ a. : 30D/3 (d. : 30D/4 >> 30D/3)
 
 24.11.2019
 01.10.2020
+01.07.2021
 
 21.12.2019
 28.11.2020
+25.09.2021
 
-silgeneve, 19
+Source SILGENEVE PUBLIC, 19
