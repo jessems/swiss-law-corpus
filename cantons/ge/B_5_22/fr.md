@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/201140/fr"
+version: "2021-09-25"
+source: "https://www.lexfind.ch/tolv/209095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31923"
 format: "pdf"
 ---
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 25 septembre 2021
 
 Loi instituant la Caisse de
 prévoyance de l'Etat de Genève
@@ -74,10 +75,10 @@ la législation cantonale;
 b) les établissements publics médicaux du canton;
 c) les établissements publics pour l'intégration du canton;
 d) la Caisse;
-e) les institutions externes affiliées conventionnellement ou de par la loi.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+e) les institutions externes affiliées conventionnellement ou de par la loi.
 Art. 8
 Institutions externes et convention d'affiliation
 1 Les institutions externes sont les personnes morales de droit public ou de droit privé, affiliées à la Caisse par
@@ -124,7 +125,8 @@ Assurance des membres salariés
 2 La loi ou le règlement de la Caisse définit les catégories de personnes qui, pour des motifs particuliers, sont
 admises ou exclues de l'assurance, notamment en raison d'un engagement pour une durée limitée dans le
 temps.
-3 La Caisse ne pratique pas l'assurance facultative prévue par la loi fédérale.
+3 La Caisse ne pratique pas l’assurance facultative au sens des articles 44 à 47 de la loi fédérale. La Caisse
+définit les conditions du maintien d’assurance selon l’article 47a de la loi fédérale.(5)
 Art. 12
 Membres pensionnés
 Les retraités et les invalides ont la qualité de membres pensionnés.
@@ -138,15 +140,14 @@ d) des pensions d'enfant de retraité et d'invalide;
 e) des pensions d'orphelin;
 f) des capitaux retraite et décès.
 2 Les personnes liées par un partenariat enregistré selon le droit fédéral sont considérées comme des conjoints.
+Source SILGENEVE PUBLIC, 2
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 Art. 14
 Début et fin de l'assurance
 1 L'assurance commence en même temps que les rapports de service. La date d'entrée est fixée au premier
 jour du mois, même si l'entrée a lieu en cours de mois.
-silgeneve, 2
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 2 Les membres salariés âgés de plus de 20 ans révolus sont assurés pour la retraite et contre les risques de
-
 décès et d'invalidité. Auparavant, l'assurance s'étend uniquement à la couverture des risques de décès et
 d'invalidité.
 3 L'affiliation à la Caisse prend fin le jour où cessent les rapports de service, pour une cause autre que l'invalidité
@@ -207,15 +208,15 @@ Art. 22
 Règlement de prestations
 La Caisse fixe les dispositions générales, communes et particulières s'appliquant aux prestations, dans le cadre
 du financement fixé par l'Etat.
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 Art. 23
 Activités à pénibilité physique
 1 Pour les membres salariés exerçant une activité à pénibilité physique, l’âge pivot est inférieur de 3 ans à l’âge
 pivot ordinaire pour la retraite.
-silgeneve, 3
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 2 La pénibilité physique concerne exclusivement les membres salariés de la classe 4 à la classe 17 y comprise
-
 de l'échelle des traitements selon la loi concernant le traitement et les diverses prestations alloués aux membres
 du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973. (1)
 3 La pénibilité physique s'apprécie en fonction des critères de sollicitation physique, d'influences
@@ -223,7 +224,7 @@ environnementales et de temps de travail irrégulier. Ces critères sont mesuré
 reconnue d'évaluation des fonctions mise en œuvre par l'office du personnel de l'Etat.(1)
 4 Le Conseil d'Etat, après consultation de la commission des finances, fixe par règlement les principes et critères
 d’évaluation de la pénibilité. La pénibilité des activités est réévaluée périodiquement, notamment selon
-l’évolution des techniques et des conditions d’exécution du métier.(1)
+l’évolution des techniques et des conditions d’exécution du métier. (1)
 5 Lorsqu’un membre salarié cesse l’activité à pénibilité physique, la durée d’assurance acquise dans ces
 conditions lui est reconnue par un calcul actuariel.(1)
 
@@ -257,7 +258,7 @@ l'institution de prévoyance, ainsi que pour les engagements envers les membres 
 capitalisation complète;
 c) de financer intégralement toute augmentation des prestations par la capitalisation.
 3 Si les taux de couverture intermédiaires prescrits à la lettre c des dispositions transitoires de la modification
-du 17 décembre 2010 de la loi fédérale, soit 60% à partir du 1er janvier 2020 et 75% à partir du 1er janvier 2030,
+du 17 décembre 2010 de la loi fédérale, soit 60% à partir du 1 er janvier 2020 et 75% à partir du 1er janvier 2030,
 ne sont pas atteints, l'Etat de Genève s'acquitte d'un intérêt égal au taux minimum selon l’article 15, alinéa 2,
 de la loi fédérale sur la part du découvert inférieur au palier.
 4 Le plan de financement de la Caisse selon la capitalisation partielle doit permettre d’atteindre un taux de
@@ -276,13 +277,13 @@ secteur Praille-Acacias-Vernets (PAV) et destinés au logement (hors HBM) sont e
 une fois rendus disponibles pour la construction de logements, sous réserve des terrains et des droits à bâtir
 que l’Etat souhaite attribuer à des maîtres d’ouvrage d’utilité publique ou équivalents. La loi générale sur les
 zones de développement, du 29 juin 1957, la loi générale sur le logement et la protection des locataires, du 4
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 décembre 1977, les lois de modification des limites de zone des secteurs concernés et les autres lois cantonales
 ainsi que le droit fédéral demeurent réservés.
 4 Si la cession a lieu par l’intermédiaire de la Fondation PAV ou de toute entité publique, celle-ci peut transférer
 à la Caisse les charges, impenses et frais résultant de son activité. Dans ce cas, le transfert peut avoir lieu à
-silgeneve, 4
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 titre onéreux, à la valeur inscrite au bilan de l’Etat. Cette valeur et ces charges, impenses et frais viennent en
 déduction de la valeur nette valant remboursement du prêt prévu à l’article 72, alinéa 1, de la présente loi.
 5 Tant qu’il n’existe pas suffisamment de terrains constructibles ou de droits à bâtir pour atteindre la
@@ -316,7 +317,7 @@ Taux
 Art. 28
 Equilibre financier à long terme
 1 La Caisse est tenue d'assurer son équilibre financier à long terme, par une approche prospective sur 20 ans,
-en tenant compte d’un objectif de taux de couverture à 80% d'ici au 1 er janvier 2052 et, dans ce cadre, de
+en tenant compte d’un objectif de taux de couverture à 80% d'ici au 1er janvier 2052 et, dans ce cadre, de
 maintenir les taux des couverture acquis et de respecter les taux de couverture prescrits par la présente loi.
 2 Les calculs prospectifs sont effectués à partir de projections des budgets annuels selon la technique de la
 caisse ouverte. Les calculs doivent montrer que le degré d’équilibre de la Caisse, fixé au début de la période
@@ -338,14 +339,13 @@ Art. 28A Chemin de croissance
 La Caisse est tenue d’atteindre un taux de couverture d'au minimum :
 a) 60% d’ici au 1er janvier 2020;
 b) 63% d’ici au 1er janvier 2025;
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 c) 66% d’ici au 1er janvier 2030;
 d) 69% d’ici au 1er janvier 2035;
 e) 72% d’ici au 1er janvier 2040;
 f) 76% d’ici au 1er janvier 2045.
-silgeneve, 5
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
-
 Art. 29
 Mesures en cas de découvert temporaire
 1 La Caisse est en découvert temporaire lorsque la fortune de prévoyance est inférieure aux provisions
@@ -394,7 +394,7 @@ bénéfice de la cotisation employeur. Dans ce cas, l’alinéa 5 ne s’appliqu
 Art. 31
 Perception des cotisations et autres prélèvements
 1 La cotisation annuelle est perçue tant que le membre salarié est en fonction. Elle cesse de l'être en cas
-d'invalidité, de retraite ou de décès, mais au plus tard au premier jour du mois qui suit le 65 e anniversaire. Les
+d'invalidité, de retraite ou de décès, mais au plus tard au premier jour du mois qui suit le 65e anniversaire. Les
 années rachetées sont considérées comme des années de cotisation.
 2 La cotisation et les rappels de cotisations sont prélevés par l'employeur et versés par ce dernier à la Caisse.
 3 La perception des cotisations annuelles, des rappels de cotisations et des autres prélèvements périodiques
@@ -404,15 +404,17 @@ prestations de la Caisse en cas de démission, d'invalidité, de retraite ou de 
 rachat actuariel et/ou d'un rappel actuariel n'est pas exigé en cas d'invalidité totale ou de décès. Lors d'une
 invalidité partielle, ce solde est réduit proportionnellement au degré d'invalidité.
 Art. 32
+
 Rappels de cotisations
-1 Les membres salariés peuvent effectuer, à leur charge, un rappel de cotisations total ou partiel en cas
-d’augmentation du traitement déterminant résultant d’un changement de classe ou d'une réévaluation de la
-fonction.
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
-2 En l’absence de versement d’un rappel ou en cas d’un versement de rappel partiel, la durée d’assurance
+1 Les
 
+membres salariés peuvent effectuer, à leur charge, un rappel de cotisations total ou partiel en cas
+d’augmentation du traitement déterminant résultant d’un changement de classe ou d'une réévaluation de la
+fonction.
+2 En l’absence de versement d’un rappel ou en cas d’un versement de rappel partiel, la durée d’assurance
 acquise est réduite proportionnellement sur la base d’un calcul actuariel.
 3 N’est pas soumise à rappel de cotisations l’augmentation du traitement déterminant résultant de l’indexation
 au coût de la vie ou de l’octroi d’une annuité à l’intérieur d’une classe de traitement.
@@ -467,18 +469,17 @@ notamment fiscales, doivent être respectées.
 versé au pensionné, respectivement à ses survivants ou, à défaut, aux ayants droit du capital-décès.
 
 Section 3
+Art. 36
 
 Placements et comptabilité
 
-Art. 36
 Placements
+Source SILGENEVE PUBLIC, 7
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 La fortune de la Caisse est placée de manière à garantir la sécurité des placements, à obtenir un rendement
 correspondant au moins au taux technique ainsi qu'une répartition appropriée des risques et la couverture des
 besoins prévisibles en liquidités.
-silgeneve, 7
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
-
 Art. 37
 Comptabilité
 1 La Caisse établit un rapport annuel de gestion, avec les comptes annuels qui se composent du bilan, du
@@ -505,13 +506,10 @@ Groupes
 a) groupe A : enseignement;
 b) groupe B : administration;
 c) groupe C : établissements publics médicaux et employeurs analogues;
-d) groupe D : cadres;
-e) groupe E : pensionnés.
+d) groupe D : pensionnés.(4)
 2 Les membres salariés des institutions externes sont répartis dans les groupes en fonction de la nature de leur
 activité professionnelle.
-3 Sont considérés comme cadres les cadres intermédiaires ayant une responsabilité d'encadrement du
-personnel et les cadres supérieurs.
-4 La Caisse règle les modalités d'attribution à un groupe dans les cas particuliers.
+3 La Caisse règle les modalités d'attribution à un groupe dans les cas particuliers. (4)
 
 Section 2
 
@@ -532,12 +530,10 @@ Section 3
 
 Comité
 
-Art. 42
-Composition
-1 Le comité est composé de 20 membres, dont 1 pensionné.
+Art. 42(4) Composition
+1 Le comité est composé de 22 membres, dont 2 pensionnés ayant voix consultative.
 2 Membres salariés et employeurs ont chacun le droit de désigner 10 représentants au comité.
-3 L’assemblée des délégués désigne le représentant des pensionnés.
-4 La Caisse fixe la durée du mandat de membre et les modalités de son remplacement en cas de démission.
+3 La Caisse fixe la durée du mandat de membre et les modalités de son remplacement en cas de démission.
 Art. 43
 Représentants des membres salariés
 1 Chacun des groupes de membres salariés compte au minimum un représentant.
@@ -547,14 +543,15 @@ précédant la date des élections.
 Art. 44
 Représentants des employeurs
 Le Conseil d'Etat désigne les représentants des employeurs.
-Art. 45
+Art. 44A(4) Représentant des pensionnés
+Les représentants du groupe D à l’assemblée des délégués élisent les représentants des pensionnés au comité.
 
-Présidence et vice-présidence
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+Art. 45
+Présidence et vice-présidence
 1 Le comité est présidé en alternance par un membre du comité représentant l'employeur Etat de Genève ou
-
 par un membre du comité représentant les membres salariés. Le changement intervient à mi-législature.
 2 L'un ou l'autre sont en fonction pour la durée de la législature.
 3 Ces mêmes personnes assument la vice-présidence en alternance.
@@ -608,7 +605,7 @@ Assemblée des délégués
 Art. 48
 Composition
 1 L'assemblée des délégués est élue périodiquement, au même rythme que le comité.
-2 Elle compte 200 membres, dont au maximum 40 représentants des pensionnés.
+2 Elle compte 100 membres, dont au maximum 20 représentants des pensionnés.(4)
 3 Les sièges sont répartis entre les groupes selon le système de la représentation proportionnelle.
 4 Les effectifs pris en compte pour la répartition des sièges de l'assemblée des délégués sont ceux arrêtés au
 31 décembre précédant la date des élections.
@@ -616,10 +613,10 @@ Composition
 6 L’assemblée des délégués est dirigée par le membre du comité, le président ou le vice-président représentant
 les membres salariés.
 7 Les autres membres du comité assistent à l'assemblée.
-8 Les procédures électorales sont fixées par le comité.
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+8 Les procédures électorales sont fixées par le comité.
 
 Art. 49
 Compétence
@@ -633,8 +630,8 @@ règlement général.
 e) débattre de la politique générale des placements;
 f) être informée du rapport et des comptes annuels;
 g) élire les représentants des membres salariés au comité, chaque groupe constituant un cercle électoral;
-h) élire les représentants des membres pensionnés rattachés à la délégation des membres salariés au
-comité.
+h) élire les représentants des membres pensionnés au comité, le groupe D constituant le cercle électoral, à
+l’exclusion des autres groupes.(4)
 2 L'assemblée peut en tout temps nommer une commission chargée de l'étude d'un problème particulier; cette
 commission lui fait rapport dans un délai imparti.
 3 La Caisse veille à assurer une formation adéquate aux délégués.
@@ -688,14 +685,14 @@ et offrir toutes les garanties d'une activité irréprochable. Elles sont tenues
 fiduciaire et de servir les intérêts des membres salariés de la Caisse dans l'accomplissement de leurs tâches.
 A cette fin, elles veillent à ce que leurs situations personnelle et professionnelle n'entraînent aucun conflit
 d'intérêts.
-2 Les règles de récusation selon la loi sur la procédure administrative, du 12 septembre 1985, sont applicables
-par analogie aux membres du comité et de l'administration.
-silgeneve, 10
+
+Source SILGENEVE PUBLIC, 10
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
-3 Si la Caisse passe des
+2 Les règles de récusation selon la loi sur la procédure administrative, du 12 septembre 1985, sont applicables
 
-actes juridiques avec des personnes proches, ceux-ci doivent se conformer aux
+par analogie aux membres du comité et de l'administration.
+3 Si la Caisse passe des actes juridiques avec des personnes proches, ceux-ci doivent se conformer aux
 conditions usuelles du marché, garantir les intérêts de la Caisse et doivent être annoncés à l'organe de révision
 dans le cadre du contrôle des comptes annuels.
 
@@ -738,7 +735,7 @@ Art. 58
 
 Election de la première assemblée des délégués et des représentants des membres salariés
 au premier comité
-1 Il est procédé à l'élection de l'assemblée des délégués à compter du 1er octobre de l'année 2013, au plus tard.
+1 Il est procédé à l'élection de l'assemblée des délégués à compter du 1 er octobre de l'année 2013, au plus tard.
 L'assemblée des délégués élit les représentants des membres salariés et pensionnés au comité avec effet, au
 plus tard, le 1er janvier 2014.
 2 Le Conseil d’Etat édicte le règlement électoral de l’assemblée des délégués et des représentants des
@@ -763,14 +760,12 @@ droits et obligations, en particulier les rapports de prévoyance en faveur des 
 rapports d'affiliation avec les employeurs, découlant de la loi ou des conventions d'affiliation, sont transférés à
 la Caisse, par succession universelle.
 3 La fusion entraîne la dissolution de la CIA et de la CEH.
-Art. 61
-
-Institutions externes et résiliation extraordinaire d'affiliation
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+Art. 61
+Institutions externes et résiliation extraordinaire d'affiliation
 1 La CIA et la CEH procèdent à l'annonce préalable en vertu de l'article 53f de la loi fédérale, au plus tard le 30
-
 juin 2013.
 2 Les institutions externes affiliées conventionnellement sont autorisées à résilier leurs conventions d'affiliation
 moyennant un préavis écrit d'un mois, pour le 31 décembre 2013, en vertu de l’article 53f, alinéa 2, de la loi
@@ -833,10 +828,10 @@ Art. 67
 Augmentation progressive des cotisations
 1 La cotisation prélevée sur le traitement cotisant du cercle collectif des personnes assurées antérieurement
 par la CIA est augmentée progressivement selon le calendrier suivant :
-a) dès le 1er janvier 2014 : 23,4%;
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+a) dès le 1er janvier 2014 : 23,4%;
 b) dès le 1er janvier 2015 : 24,8%;
 c) dès le 1er janvier 2016 : 26%;
 d) dès le 1er janvier 2017 : 27%.
@@ -896,8 +891,7 @@ du comité de la Caisse sont réservées. Si la part de l’immobilier dans la f
 45% ou si le taux de vacance des logements, dans toutes les catégories de logements jusqu’à 7 pièces dans
 le canton est supérieur à 2%, le remboursement s’effectue par d’autres apports en nature ou des apports en
 espèces.
-
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 3 Le taux d’intérêt du prêt est fixé conformément aux exigences du droit fédéral mais au minimum au taux
@@ -1037,7 +1031,7 @@ Fondation de la cité universitaire
 0
 400 476
 
-silgeneve, 14
+Source SILGENEVE PUBLIC, 14
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 
@@ -1174,7 +1168,7 @@ TIMELAB – Fondation du laboratoire d’horlogerie et de microtechnique
 de Genève
 Union du corps enseignant secondaire genevois
 
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 
@@ -1183,15 +1177,20 @@ B 5 22
 
 Intitulé
 
-L instituant la Caisse de prévoyance
-de l'Etat de Genève
+L instituant la Caisse de
+prévoyance de l'Etat de Genève
 Modifications :
 1. n. : (d. : 23/2-4 >> 23/3-5) 23/2
-2. n.t. : rectification selon 7C/1, B 2 05 (55/2)
-3. n. : 25A, 30/4, 30/5, 30/6, 30/7, section 1 du
-chap. XIII, section 2 du chap. XIII, (d. : 70 >>
-74) 70, 71, 72, 73, section 3 du chap. XIII,
-annexe II
+2. n.t. : rectification selon 7C/1, B 2 05
+(55/2)
+3. n. : 25A, 30/4, 30/5, 30/6, 30/7, section 1
+du chap. XIII, section 2 du chap. XIII, (d. :
+70 >> 74) 70, 71, 72, 73, section 3 du
+chap. XIII, annexe II
+4. n. : 44A;
+n.t. : 39/1, 42, 48/2, 49/1h;
+a. : 39/3 (d. : 39/4 >> 39/3)
+5. n.t. : 11/3
 
 Date
 d'adoption
@@ -1205,10 +1204,20 @@ vigueur
 
 29.11.2013
 04.09.2018
-14.12.2018
 
 01.02.2014
 04.09.2018
+
+14.12.2018
+
 01.01.2020
 
-silgeneve, 16
+02.07.2021
+
+25.09.2021
+
+02.07.2021
+
+25.09.2021
+
+Source SILGENEVE PUBLIC, 16
