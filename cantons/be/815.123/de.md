@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-09-13"
-source: "https://www.lexfind.ch/tolv/208845/de"
+version: "2021-09-25"
+source: "https://www.lexfind.ch/tolv/209585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 13.09.2021)
+vom 04.11.2020 (Stand 25.09.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1, Artikel 33, Artikel 40 Absatz 1 und 2, Artikel 58
@@ -232,16 +232,17 @@ Art. 16b–16c *
 Art. 16d * Besuche
 1
 Besuche in den Vollzugseinrichtungen gemäss Artikel 6 bis 10 und 13 der
-Verordnung vom 22. August 2018 über den Justizvollzug (Justizvollzugsverordnung, JVV)1) sind unter Einhaltung von Schutzmassnahmen, namentlich Trennscheiben, Hygienemasken und Abstandsregeln, zulässig. *
+Verordnung vom 22. August 2018 über den Justizvollzug (Justizvollzugsverordnung, JVV)1) sind mit gültigem Covid-Zertifikat gemäss der eidgenössischen
+Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)2) oder unter Einhaltung von Schutzmassnahmen,
+namentlich Trennscheiben, Hygienemasken und Abstandsregeln, zulässig. *
 1a
 
 …*
 
 1b
 
-Bei Besucherinnen und Besuchern, die über ein Covid-Zertifikat gemäss der
-eidgenössischen Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis
-einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)2) verfügen, kann auf die Einhaltung der Schutzmassnahmen verzichtet werden. *
+Bei Besucherinnen und Besuchern, die über ein Covid-Zertifikat verfügen,
+kann auf die Einhaltung der Schutzmassnahmen verzichtet werden. *
 2
 
 Das Besuchskontingent gemäss Artikel 68 Absatz 1 JVV kann aus organisatorischen Gründen von der Vollzugseinrichtung eingeschränkt werden. *
@@ -1537,8 +1538,30 @@ BAG-Fundstelle
 21-071
 
 17
+Beschluss
+22.09.2021
+22.09.2021
 
 815.123
+Inkrafttreten
+25.09.2021
+25.09.2021
+
+Element
+Art. 16d Abs. 1
+Art. 16d Abs. 1b
+
+Änderung
+geändert
+geändert
+
+BAG-Fundstelle
+21-076
+21-076
+
+815.123
+
+18
 
 Änderungstabelle - nach Artikel
 Element
@@ -1761,7 +1784,7 @@ BAG-Fundstelle
 21-034
 20-138
 
-815.123
+19
 Element
 Art. 8a
 Art. 8b
@@ -1809,7 +1832,7 @@ Art. 16c Abs. 3
 Art. 16d
 Art. 16d Abs. 1
 
-18
+815.123
 Beschluss
 18.12.2020
 18.12.2020
@@ -1998,12 +2021,14 @@ BAG-Fundstelle
 21-004
 21-022
 
-19
+815.123
 Element
 Art. 16d Abs. 1
 Art. 16d Abs. 1
+Art. 16d Abs. 1
 Art. 16d Abs. 1a
 Art. 16d Abs. 1a
+Art. 16d Abs. 1b
 Art. 16d Abs. 1b
 Art. 16d Abs. 2
 Art. 16d Abs. 3
@@ -2043,16 +2068,16 @@ Art. 19 Abs. 1, a
 Art. 20 Abs. 1, a
 Art. 20a
 Art. 20a
-Art. 20b
-Art. 20b
 
-815.123
+20
 Beschluss
 28.04.2021
 24.06.2021
+22.09.2021
 28.04.2021
 24.06.2021
 24.06.2021
+22.09.2021
 03.03.2021
 03.03.2021
 20.01.2021
@@ -2089,17 +2114,17 @@ Beschluss
 24.06.2021
 30.06.2021
 30.06.2021
-10.12.2020
-24.06.2021
 10.12.2020
 24.06.2021
 
 Inkrafttreten
 01.05.2021
 26.06.2021
+25.09.2021
 01.05.2021
 26.06.2021
 26.06.2021
+25.09.2021
 11.03.2021
 11.03.2021
 21.01.2021
@@ -2138,15 +2163,15 @@ Inkrafttreten
 01.08.2021
 11.12.2020
 26.06.2021
-11.12.2020
-26.06.2021
 
 Änderung
+geändert
 geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2185,15 +2210,15 @@ geändert
 geändert
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
 
 BAG-Fundstelle
 21-035
 21-054
+21-076
 21-035
 21-054
 21-054
+21-076
 21-022
 21-022
 21-004
@@ -2232,11 +2257,11 @@ BAG-Fundstelle
 21-057
 20-134
 21-054
-20-134
-21-054
 
-815.123
+21
 Element
+Art. 20b
+Art. 20b
 Art. 20c
 Art. 20c
 Art. 20c1
@@ -2280,11 +2305,11 @@ Art. 28 Abs. 3a
 Art. 28 Abs. 3a
 Titel T1
 Art. T1-1
-Titel T2
-Art. T2-1
 
-20
+815.123
 Beschluss
+10.12.2020
+24.06.2021
 10.12.2020
 24.06.2021
 27.05.2021
@@ -2328,10 +2353,10 @@ Beschluss
 16.04.2021
 28.04.2021
 28.04.2021
-15.09.2021
-15.09.2021
 
 Inkrafttreten
+11.12.2020
+26.06.2021
 11.12.2020
 26.06.2021
 28.05.2021
@@ -2375,10 +2400,10 @@ Inkrafttreten
 19.04.2021
 01.05.2021
 01.05.2021
-13.09.2021
-13.09.2021
 
 Änderung
+eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -2422,10 +2447,10 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+20-134
+21-054
 20-134
 21-054
 21-047
@@ -2469,9 +2494,25 @@ BAG-Fundstelle
 21-034
 21-035
 21-035
-21-071
-21-071
-
-21
 
 815.123
+Element
+Titel T2
+Art. T2-1
+
+22
+Beschluss
+15.09.2021
+15.09.2021
+
+Inkrafttreten
+13.09.2021
+13.09.2021
+
+Änderung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-071
+21-071
