@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-09-13"
-source: "https://www.lexfind.ch/tolv/208845/fr"
+version: "2021-09-25"
+source: "https://www.lexfind.ch/tolv/209585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 13.09.2021)
+du 04.11.2020 (état au 25.09.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
@@ -244,19 +244,16 @@ Art. 16d * Visites
 1
 Les visites au sein des établissements d'exécution au sens des articles 6 à 10
 et 13 de l'ordonnance du 22 août 2018 sur l'exécution judiciaire (ordonnance
-sur l'exécution judiciaire, OEJ)1) sont admises dans le respect de mesures de
-protection, notamment vitres de séparation, masques d'hygiène et règles de
-distance. *
+sur l'exécution judiciaire, OEJ)1) sont admises sur présentation d'un certificat
+COVID valable au sens de l'ordonnance fédérale du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou
+la réalisation d’un test de dépistage du COVID-19 (ordonnance COVID-19 certificats)2) ou dans le respect de mesures de protection, notamment vitres de séparation, masques d'hygiène et règles de distance. *
 1a
 
 …*
 
 1b
 
-Les visiteurs et les visiteuses qui disposent d'un certificat COVID au sens de
-l'ordonnance fédérale du 4 juin 2021 sur les certificats attestant la vaccination
-contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (ordonnance COVID-19 certificats) 2) peuvent renoncer
-aux mesures de protection. *
+Les visiteurs et les visiteuses qui disposent d'un certificat COVID peuvent renoncer aux mesures de protection. *
 2
 
 L'établissement d'exécution peut diminuer le contingent de visites découlant
@@ -1555,6 +1552,8 @@ Décision
 15.09.2021
 15.09.2021
 15.09.2021
+22.09.2021
+22.09.2021
 
 815.123
 Entrée en vigueur
@@ -1562,6 +1561,8 @@ Entrée en vigueur
 13.09.2021
 13.09.2021
 13.09.2021
+25.09.2021
+25.09.2021
 
 Elément
 
@@ -1573,16 +1574,22 @@ Art. 12b
 Art. 28 al. 2c
 Titre T2
 Art. T2-1
+Art. 16d al. 1
+Art. 16d al. 1b
 
 introduit
 modifié
 introduit
 introduit
+modifié
+modifié
 
 21-071
 21-071
 21-071
 21-071
+21-076
+21-076
 
 815.123
 
@@ -2058,8 +2065,10 @@ Art. 16d
 Art. 16d al. 1
 Art. 16d al. 1
 Art. 16d al. 1
+Art. 16d al. 1
 Art. 16d al. 1a
 Art. 16d al. 1a
+Art. 16d al. 1b
 Art. 16d al. 1b
 Art. 16d al. 2
 Art. 16d al. 3
@@ -2096,16 +2105,16 @@ Art. 18 al. 2
 Art. 18 al. 2
 Art. 19 al. 1
 Art. 19 al. 1, a
-Art. 20 al. 1, a
-Art. 20a
 
 20.01.2021
 03.03.2021
 28.04.2021
 24.06.2021
+22.09.2021
 28.04.2021
 24.06.2021
 24.06.2021
+22.09.2021
 03.03.2021
 03.03.2021
 20.01.2021
@@ -2141,17 +2150,17 @@ Art. 20a
 20.01.2021
 24.06.2021
 30.06.2021
-30.06.2021
-10.12.2020
 
 Entrée en vigueur
 21.01.2021
 11.03.2021
 01.05.2021
 26.06.2021
+25.09.2021
 01.05.2021
 26.06.2021
 26.06.2021
+25.09.2021
 11.03.2021
 11.03.2021
 21.01.2021
@@ -2187,8 +2196,6 @@ Entrée en vigueur
 21.01.2021
 26.06.2021
 01.08.2021
-01.08.2021
-11.12.2020
 
 Modification
 
@@ -2198,9 +2205,11 @@ introduit
 modifié
 modifié
 modifié
+modifié
 introduit
 abrogé
 introduit
+modifié
 modifié
 modifié
 introduit
@@ -2236,16 +2245,16 @@ introduit
 abrogé
 modifié
 modifié
-modifié
-introduit
 
 21-004
 21-022
 21-035
 21-054
+21-076
 21-035
 21-054
 21-054
+21-076
 21-022
 21-022
 21-004
@@ -2281,8 +2290,6 @@ introduit
 21-004
 21-054
 21-057
-21-057
-20-134
 
 21
 
@@ -2292,6 +2299,8 @@ Elément
 
 Décision
 
+Art. 20 al. 1, a
+Art. 20a
 Art. 20a
 Art. 20b
 Art. 20b
@@ -2334,9 +2343,9 @@ Art. 28 al. 3
 Art. 28 al. 3a
 Art. 28 al. 3a
 Art. 28 al. 3a
-Art. 28 al. 3a
-Art. 28 al. 3a
 
+30.06.2021
+10.12.2020
 24.06.2021
 10.12.2020
 24.06.2021
@@ -2379,10 +2388,10 @@ Art. 28 al. 3a
 18.12.2020
 20.01.2021
 25.02.2021
-19.03.2021
-16.04.2021
 
 Entrée en vigueur
+01.08.2021
+11.12.2020
 26.06.2021
 11.12.2020
 26.06.2021
@@ -2425,13 +2434,13 @@ Entrée en vigueur
 19.12.2020
 21.01.2021
 01.03.2021
-22.03.2021
-19.04.2021
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
 abrogé
 introduit
 abrogé
@@ -2474,9 +2483,9 @@ abrogé
 introduit
 modifié
 modifié
-modifié
-abrogé
 
+21-057
+20-134
 21-054
 20-134
 21-054
@@ -2519,8 +2528,6 @@ abrogé
 20-138
 21-004
 21-015
-21-025
-21-034
 
 815.123
 
@@ -2530,17 +2537,23 @@ Elément
 
 Décision
 
+Art. 28 al. 3a
+Art. 28 al. 3a
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
 
+19.03.2021
+16.04.2021
 28.04.2021
 28.04.2021
 15.09.2021
 15.09.2021
 
 Entrée en vigueur
+22.03.2021
+19.04.2021
 01.05.2021
 01.05.2021
 13.09.2021
@@ -2550,11 +2563,15 @@ Modification
 
 Référence ROB
 
+modifié
+abrogé
 introduit
 introduit
 introduit
 introduit
 
+21-025
+21-034
 21-035
 21-035
 21-071
