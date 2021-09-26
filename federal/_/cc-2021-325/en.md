@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210920/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210920-en-xml-1.xml"
+version: "2021-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210927/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210927-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove <br>COVID-19 Vaccination, COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 20 September 2021)
+of 4 June 2021 (Status as of 27 September 2021)
 
 The Swiss Federal Council,
 
@@ -548,10 +548,23 @@ Annex 5
   - b. is authorised in accordance with the WHO emergency use listing procedure; or
   - c. has been shown to have the same composition as a vaccine licensed under letter a or b but is marketed by a licence holder under a different name and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
 
-### 2 Other recognised foreign certificates
+### Other recognised certificates
 
-| State |  | Vaccination certificates | Recovery certificates | Test certificates |
-|---|---|---|---|---|
+- 2.1
+  Vaccination, recovery and test certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following countries are recognised:
+  - – Albania
+  - – Andorra
+  - – Faroe Islands
+  - – Holy See
+  - – Israel
+  - – Morocco
+  - – Monaco
+  - – North Macedonia
+  - – Panama
+  - – San Marino
+  - – Turkey
+  - – Ukraine
+- 2.2 Vaccination certificates are only recognised if they have been issued for vaccinations with a vaccine that meets the requirements of number 1.2.
 
 [^1]: SR 818.102
 [^2]: Inserted by No I of the O of 30 June 2021, in force since 3 July 2021 (AS 2021 410).

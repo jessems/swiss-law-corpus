@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210920/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210920-it-xml-1.xml"
+version: "2021-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210927/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210927-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 20 settembre 2021) (Stato 20 settembre 2021)
+del 4 giugno 2021 (Stato 27 settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -544,11 +544,23 @@ Allegato 5
   - b. è autorizzato conformemente all’elenco per l’uso di emergenza dell’OMS; o
   - c. presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo la lettera a o b, ma è immesso in commercio da un licenziatario con un altro nome ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione.
 
-### 2 Altri certificati esteri riconosciuti
+## 2 Altri certificati esteri riconosciuti
 
-| Stato |  | Certificati di <br>vaccinazione | Certificati di guarigione | Certificati di test |
-|---|---|---|---|---|
-| ... |  | ; |  |  |
+- 2.1
+  Sono riconosciuti i certificati di vaccinazione, di guarigione e di test che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi in uno dei seguenti Paesi:
+  - – Albania
+  - – Andorra
+  - – Isole Färöer
+  - – Israele
+  - – Macedonia del Nord
+  - – Marocco
+  - – Monaco
+  - – Panama
+  - – San Marino
+  - – Santa Sede (Città del Vaticano)
+  - – Turchia
+  - – Ucraina
+- 2.2 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
 
 [^1]: RS 818.102
 [^2]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
