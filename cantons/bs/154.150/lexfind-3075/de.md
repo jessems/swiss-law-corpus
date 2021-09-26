@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.150"
 title: "Organisationsreglement des Appellationsgerichts"
 lang: "de"
-version: "2018-10-04"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.150/versions/4583/show_as_json"
+version: "2021-09-27"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.150/versions/5341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3075"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Organisationsreglement des Appellationsgerichts
 
-Vom 14. März 2017 (Stand 4. Oktober 2018)
+Vom 14. März 2017 (Stand 27. September 2021)
 
 Das Appellationsgericht des Kantons Basel-Stadt,
 
@@ -44,6 +44,7 @@ beschliesst:
 - e) die Abteilungskonferenzen;
 - f) die Abteilungspräsidien;
 - g) die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber;
+- g<sup>bis</sup>) \* die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber;
 - h) die Verwaltungschefin oder der Verwaltungschef.
 
 ###### § 3 Allgemeine Grundsätze
@@ -91,7 +92,7 @@ beschliesst:
 
 <sup>1</sup> Der Präsidienkonferenz gehören alle Präsidentinnen und Präsidenten des Appellationsgerichts an.
 
-<sup>2</sup> Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber und die Verwaltungschefin oder der Verwaltungschef gehören der Präsidienkonferenz mit beratender Stimme an. Auf Beschluss der Präsidienkonferenz können weitere Mitarbeitende des Appellationsgerichts mit beratender Stimme in die Präsidienkonferenz aufgenommen werden.
+<sup>2</sup> Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber, die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber und die Verwaltungschefin oder der Verwaltungschef gehören der Präsidienkonferenz mit beratender Stimme an. Auf Beschluss der Präsidienkonferenz können weitere Mitarbeitende des Appellationsgerichts mit beratender Stimme in die Präsidienkonferenz aufgenommen werden. \*
 
 <sup>3</sup> Die Präsidienkonferenz fasst ihre Beschlüsse nach Anordnung der Vorsitzenden Präsidentin oder des Vorsitzenden Präsidenten entweder in einer Sitzung oder auf dem Zirkulationsweg.
 
@@ -108,7 +109,7 @@ beschliesst:
 - a) über die Zuteilung der einzelnen Präsidentinnen und Präsidenten an die Abteilungen des Appellationsgerichts (§ 89 Abs. 3 GOG) und über die Aushilfe von Präsidentinnen und Präsidenten in anderen Abteilungen;
 - b) über den Abtausch von Pensen der Präsidiumsmitglieder untereinander (§ 38 Abs. 1 GOG);
 - c) über die Übertragung der Funktion einer Präsidentin oder eines Präsidenten für einzelne Fälle an eine Richterin oder einen Richter (§ 39 GOG);
-- d) über besondere Entschädigungen für Richterinnen und Richter, die mit besonderen Funktionen beauftragt oder die über das übliche Mass in Anspruch genommen werden (§ 61 Abs. 4 GOG);
+- d) \* …
 - e) über unverzüglich notwendige Massnahmen im Rahmen von Amtsenthebungsverfahren, welche das Appellationsgericht, das Zivil-, Straf- oder Jugendgericht sowie die Präsidentin oder den Präsidenten des Gerichts für fürsorgerische Unterbringungen betreffen (§ 65 Abs. 3 GOG);
 - f) über den Bestand einer Pflicht zur Offenlegung einer Interessenbindung, wenn diese von einem Mitglied des Präsidiums oder einer Richterin oder einem Richter bestritten wird (§ 60 Abs. 5 GOG).
 
@@ -209,7 +210,7 @@ beschliesst:
 
 ###### § 16 Aufgaben der Kanzlei
 
-<sup>1</sup> Die Mitarbeitenden der Kanzlei des Appellationsgerichts sind verantwortlich für sämtliche administrativen Aufgaben, die bei der Rechtsprechung anfallen, insbesondere für die Erstellung der Falldossiers und die Zuordnung von Eingaben, die technische Verarbeitung und den Versand von Verfügungen und Entscheiden, die Organisation und Durchführung der Gerichtsverhandlungen, die Aktenzirkulation und die ordnungsgemässe Archivierung nach Abschluss der Prozesse.
+<sup>1</sup> Die Mitarbeitenden der Kanzlei des Appellationsgerichts sind verantwortlich für sämtliche administrativen Aufgaben, die bei der Rechtsprechung anfallen, insbesondere für die Erstellung der Falldossiers und die Zuordnung von Eingaben, die technische Verarbeitung und den Versand von Verfügungen und Entscheiden, die Organisation und Durchführung der Gerichtsverhandlungen und die Aktenzirkulation. Die Kanzleileiterin oder der Kanzleileiter ist für die geordnete Verwaltung und Aufbewahrung der Unterlagen verantwortlich. \*
 
 <sup>2</sup> Die Kanzlei gewährleistet den Schalter- und Weibeldienst. Ferner ist sie zuständig für die Beschaffung von Büromaterial und alle weiteren administrativen Belange, welche für das Funktionieren des Gerichtsbetriebs massgeblich sind.
 
@@ -217,7 +218,7 @@ beschliesst:
 
 ###### § 17 Rechnungswesen
 
-<sup>1</sup> Das Rechnungswesen ist verantwortlich für die Buchhaltung und das Controlling aller Gerichtsbetriebe mit den angeschlossenen Ämtern sowie die finanzielle Abwicklung der Gerichtsverfahren, insbesondere des Inkassowesens, soweit nicht einzelne dieser Aufgaben durch Beschluss des Gerichtsrats oder der Präsidienkonferenz des Appellationsgerichts einer anderen Amtsstelle übertragen worden sind. Es ist ausserdem zuständig zur Betreuung des elektronischen Systems zur Erfassung der Arbeitszeit der Mitarbeitenden und zur Eingabe der dabei notwendigen Mutationen. Ferner können ihm weitere Aufgaben im Finanzbereich zugewiesen werden.
+<sup>1</sup> Das Rechnungswesen ist verantwortlich für die Buchhaltung und das Controlling aller Gerichtsbetriebe mit den angeschlossenen Ämtern sowie die finanzielle Abwicklung der Gerichtsverfahren, insbesondere des Inkassowesens, soweit nicht einzelne dieser Aufgaben durch Beschluss des Gerichtsrats oder der Präsidienkonferenz des Appellationsgerichts einer anderen Amtsstelle übertragen worden sind. Ferner können ihm weitere Aufgaben im Finanzbereich zugewiesen werden. \*
 
 <sup>2</sup> Zudem bedient das Rechnungswesen den Schalterdienst und die Kasse.
 
@@ -293,7 +294,7 @@ beschliesst:
 
 ###### § 26 Öffentliche Verhandlungen
 
-<sup>1</sup> Das Appellationsgericht informiert die Öffentlichkeit über die Termine öffentlicher Verhandlungen auf seiner Internetseite oder per E-Mail an die akkreditierten Medienschaffenden.
+<sup>1</sup> Das Appellationsgericht informiert die Öffentlichkeit über die Termine öffentlicher Verhandlungen auf seiner Internetseite. \*
 
 <sup>2</sup> Die Spruchkörper verhandeln grundsätzlich im Gerichtssaal des Appellationsgerichts. Die Verfahrensleitung kann im Einzelfall Ausnahmen beschliessen, etwa um einem besonderen Publikumsinteresse Rechnung zu tragen.
 
@@ -326,14 +327,26 @@ KB 15.07.2017
 | 14.03.2017 | 14.03.2017 | Erlass | Erstfassung | KB 15.07.2017 |
 | 30.08.2018 | 04.10.2018 | § 21 Abs. 1 | geändert | KB 29.09.2018 |
 | 30.08.2018 | 04.10.2018 | § 21a | eingefügt | KB 29.09.2018 |
+| 10.09.2021 | 27.09.2021 | § 2 Abs. 1, lit. g<sup>bis</sup>) | eingefügt | KB 22.09.2021 |
+| 10.09.2021 | 27.09.2021 | § 6 Abs. 2 | geändert | KB 22.09.2021 |
+| 10.09.2021 | 27.09.2021 | § 7 Abs. 1, lit. d) | aufgehoben | KB 22.09.2021 |
+| 10.09.2021 | 27.09.2021 | § 16 Abs. 1 | geändert | KB 22.09.2021 |
+| 10.09.2021 | 27.09.2021 | § 17 Abs. 1 | geändert | KB 22.09.2021 |
+| 10.09.2021 | 27.09.2021 | § 26 Abs. 1 | geändert | KB 22.09.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2017 | 14.03.2017 | Erstfassung | KB 15.07.2017 |
+| § 2 Abs. 1, lit. g<sup>bis</sup>) | 10.09.2021 | 27.09.2021 | eingefügt | KB 22.09.2021 |
+| § 6 Abs. 2 | 10.09.2021 | 27.09.2021 | geändert | KB 22.09.2021 |
+| § 7 Abs. 1, lit. d) | 10.09.2021 | 27.09.2021 | aufgehoben | KB 22.09.2021 |
+| § 16 Abs. 1 | 10.09.2021 | 27.09.2021 | geändert | KB 22.09.2021 |
+| § 17 Abs. 1 | 10.09.2021 | 27.09.2021 | geändert | KB 22.09.2021 |
 | § 21 Abs. 1 | 30.08.2018 | 04.10.2018 | geändert | KB 29.09.2018 |
 | § 21a | 30.08.2018 | 04.10.2018 | eingefügt | KB 29.09.2018 |
+| § 26 Abs. 1 | 10.09.2021 | 27.09.2021 | geändert | KB 22.09.2021 |
 
 [^1]: SG 154.100.
 [^2]: SG 153.260.
