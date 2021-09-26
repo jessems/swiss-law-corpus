@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210920/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210920-de-xml-1.xml"
+version: "2021-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210927/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210927-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 20. September 2021)
+vom 4. Juni 2021 (Stand am 27. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -545,10 +545,23 @@ Anhang 5
   - b. gemäss dem «WHO Emergency Use Listing» zugelassen ist; oder
   - c. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a oder b zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
 
-### 2 Weitere anerkannte ausländische Zertifikate
+## 2 Weitere anerkannte Zertifikate
 
-| Staat |  | Impfzertifikate | Genesungszertifikate | Testzertifikate |
-|---|---|---|---|---|
+- 2.1
+  Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von einem der folgenden Länder ausgestellt wurden:
+  - – Albanien
+  - – Andorra
+  - – Färöer-Inseln
+  - – Heiliger Stuhl
+  - – Israel
+  - – Marokko
+  - – Monaco
+  - – Nordmazedonien
+  - – Panama
+  - – San Marino
+  - – Türkei
+  - – Ukraine
+- 2.2 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
 
 [^1]: SR 818.102
 [^2]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).

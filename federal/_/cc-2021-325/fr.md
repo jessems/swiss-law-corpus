@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210920/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210920-fr-xml-1.xml"
+version: "2021-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210927/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210927-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 20 septembre 2021)
+du 4 juin 2021 (Etat le 27 septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -544,11 +544,23 @@ Annexe 5
   - b. les vaccins ayant obtenu une autorisation sur la base de la liste des situations d’urgence de l’OMS;
   - c. les vaccins dont il peut être prouvé qu’ils ont la même composition que des vaccins autorisés en vertu des let. a ou b mais qui sont mis en circulation par un preneur de licence sous un autre nom et qui ont été entièrement administrés conformément aux prescriptions ou aux recommandations du pays dans lequel ils ont été administrés.
 
-### 2 Autres certificats étrangers reconnus
+## 2 Autres certificats reconnus
 
-| État |  | Certificats <br>de vaccination | Certificats de guérison | Certificats de test |
-|---|---|---|---|---|
-|  |  | ; |  |  |
+- 2.1
+  Sont reconnus les certificats de vaccination, de guérison ou de test qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par l’un des États suivants:
+  - – Albanie
+  - – Andorre
+  - – Îles Féroé
+  - – Israël
+  - – Macédoine du Nord
+  - – Maroc
+  - – Monaco
+  - – Panama
+  - – Saint-Marin
+  - – Saint-Siège
+  - – Turquie
+  - – Ukraine
+- 2.2 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
 
 [^1]: RS 818.102
 [^2]: Introduit par le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
