@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207615/de"
+version: "2021-09-27"
+source: "https://www.lexfind.ch/tolv/209583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit der Covid-19-Epidemie (Kantonale
 Härtefallverordnung)
-vom 18.12.2020 (Stand 01.07.2021)
+vom 18.12.2020 (Stand 27.09.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -77,9 +77,7 @@ letzten zwei Geschäftsjahre, die vor dem 1. März 2020 geendet haben. *
 2
 
 Ist das Unternehmen zwischen dem 31. Dezember 2017 und dem 29. Februar 2020 gegründet worden, so wird der massgebende Umsatz wie folgt berechnet: *
-a*
-
-Der zwischen der Gründung und dem 29. Februar 2020 erwirtschaftete
+a * Der zwischen der Gründung und dem 29. Februar 2020 erwirtschaftete
 Umsatz, berechnet auf zwölf Monate, oder
 b * der zwischen der Gründung und dem 31. Dezember 2020 erwirtschaftete
 Umsatz, berechnet auf zwölf Monate.
@@ -104,10 +102,7 @@ Fixkosten *
 Als Fixkosten zur Berechnung der Sofortunterstützung für kleine und grosse
 Unternehmen gelten alle vom Umsatz unabhängigen Kosten exklusive
 Abschreibungen, Löhne und Beiträge für AHV, IV, EO und ALV, insbesondere *
-a*
-
-Arbeitgeberbeiträge für die berufliche Vorsorge sowie für Familienzulagen,
-Krankentaggeldversicherung und Unfallversicherung,
+a * Arbeitgeberbeiträge für die berufliche Vorsorge sowie für Familienzulagen, Krankentaggeldversicherung und Unfallversicherung,
 b * Miete, Pacht und Leasing,
 c * Gebühren,
 d * Wartungskosten,
@@ -138,9 +133,7 @@ Art. 5
 Formelle Voraussetzungen
 1
 Das Unternehmen hat nachzuweisen, dass es
-a*
-
-die Rechtsform eines Einzelunternehmens, einer Personengesellschaft
+a * die Rechtsform eines Einzelunternehmens, einer Personengesellschaft
 oder einer juristischen Person hat,
 
 901.112
@@ -157,38 +150,28 @@ Generelle Voraussetzungen
 1
 Das Unternehmen hat nachzuweisen, dass
 a
-b*
-c
-
 seine Lohnkosten überwiegend in der Schweiz anfallen,
-es in der Schweiz eine Geschäftstätigkeit ausübt oder eigenes Personal
+b * es in der Schweiz eine Geschäftstätigkeit ausübt oder eigenes Personal
 im Umfang von mindestens einer Vollzeitstelle beschäftigt,
+c
 Bund, Kantone oder Gemeinden mit über 12'000 Einwohnerinnen und
 Einwohnern gesamthaft keine Beteiligung von über zehn Prozent aufweisen.
-
 Art. 7
 Voraussetzungen für Sofortunterstützung
 1
 Das Unternehmen hat für den Erhalt der Sofortunterstützung (à-fonds-perdu)
 nachzuweisen, dass es *
-a*
-
-einen Umsatz gemäss Artikel 3 von mindestens 50'000 Franken erzielt
+a * einen Umsatz gemäss Artikel 3 von mindestens 50'000 Franken erzielt
 hat,
 b
 profitabel oder überlebensfähig im Sinne von Absatz 2 ist.
 2
 Als profitables oder überlebensfähiges Unternehmen gilt, wer
-a*
+a* …
 b
-c*
-d*
-
-…
 sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet,
-sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat,
-vor dem 15. März 2020 in Betreibung gesetzte Sozialversicherungsbeiträge bezahlt oder hierfür eine Abzahlungsvereinbarung abgeschlossen hat.
-
+c * sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat,
+d * vor dem 15. März 2020 in Betreibung gesetzte Sozialversicherungsbeiträge bezahlt oder hierfür eine Abzahlungsvereinbarung abgeschlossen hat.
 Art. 8 *
 
 …
@@ -203,17 +186,13 @@ Subsidiarität der Härtefallmassnahmen
 
 Das Unternehmen hat nachzuweisen, dass *
 
-a*
-
-es die Massnahmen, die zum Schutz seiner Liquidität und seiner Kapitalbasis nötig sind, ergriffen hat,
+a * es die Massnahmen, die zum Schutz seiner Liquidität und seiner Kapitalbasis nötig sind, ergriffen hat,
 
 5
 
 901.112
 
-b*
-
-es keinen Anspruch auf bestehende oder zukünftige branchenspezifische
+b * es keinen Anspruch auf bestehende oder zukünftige branchenspezifische
 Covid-19-Finanzhilfen des Bundes namentlich in den Bereichen Kultur,
 Sport, öffentlicher Verkehr oder Medien hat,
 c * sein Umsatz in zwölf aufeinanderfolgenden Monaten im Zeitraum vom 1.
@@ -243,9 +222,7 @@ Art. 10
 Bestätigung
 1
 Das gesuchstellende Unternehmen hat zu bestätigen, dass
-a*
-
-es im Geschäftsjahr, in dem die Sofortunterstützung ausgerichtet wird sowie in den drei darauffolgenden Jahren oder bis zu deren freiwilligen
+a * es im Geschäftsjahr, in dem die Sofortunterstützung ausgerichtet wird sowie in den drei darauffolgenden Jahren oder bis zu deren freiwilligen
 Rückzahlung keine Dividenden oder Tantiemen beschliesst oder ausschüttet oder Kapitaleinlagen rückerstattet und keine Darlehen an seine
 Eigentümerinnen und Eigentümer vergibt,
 b
@@ -257,7 +234,7 @@ ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer
 Gruppenstruktur,
 d * ihm aus dem Umsatzrückgang erhebliche ungedeckte Fixkosten resultierten.
 2
-Besonders betroffene Unternehmen gemäss Artikel 4a müssen die Bestätigung gemäss Absatz 1 Buchstabe b und d nicht erbringen. *
+Besonders betroffene kleine Unternehmen gemäss Artikel 4a müssen die Bestätigung gemäss Absatz 1 Buchstabe b und d nicht erbringen. *
 
 901.112
 
@@ -292,8 +269,9 @@ sowie der Dauer der angeordneten Schliessung gemäss Artikel 4a und beträgt
 höchstens 20 Prozent des Umsatzes gemäss Artikel 3 und höchstens eine Million Franken pro Unternehmen. *
 1b
 
-Kleine Unternehmen, die kumulativ Sofortunterstützung gemäss den Absätzen 1 und 1a beantragen, müssen die Periode gemäss Artikel 9 Absatz 2 Buchstabe c sowie die Fixkosten gemäss Absatz 1a auf den Zeitraum von 1. Januar
-2020 bis 31. Dezember 2020 festlegen. *
+Kleine Unternehmen, die kumulativ Sofortunterstützung gemäss den Absätzen 1 und 1a beantragen, müssen die Periode gemäss Artikel 9 Absatz 2
+Buchstabe c sowie die Fixkosten gemäss Absatz 1a auf den Zeitraum von 1.
+Januar 2020 bis 31. Dezember 2020 festlegen. *
 1c
 
 Die Sofortunterstützung gemäss Absatz 1 erhöht sich um 50 Prozent, wenn
@@ -403,23 +381,54 @@ Jahresrechnungen eingereicht werden.
 Art. 12d * Ergänzende Unterstützung
 1
 Die zuständige Stelle kann die Unterstützung mit den Mitteln der Bundesratsreserve über die Beschränkungen gemäss den Artikeln 9 Absatz 2 Buchstabe
-b, 12 Absätze 1,1a und 1c sowie 12a Absätze 4 und 5 hinaus ergänzen,
-wenn das Unternehmen Anspruch auf eine Sofortunterstützung gemäss Artikel
-12 oder 12a hat und
-a
+b und 12a Absätze 3 bis 5 hinaus ergänzen, wenn das Unternehmen Anspruch
+auf eine Sofortunterstützung gemäss Artikel 12a hat sowie *
+a–b *
+…
+c * eine Umsatzeinbusse von mehr als 40 Prozent erlitten hat,
 1)
 
-es oder seine Branche überdurchschnittlich betroffen ist oder
 SR 642.11
 
 9
 
 901.112
 
+d * im Durchschnitt der Stichtage 31. Dezember 2020 und 30. Juni 2021 in
+der Schweiz Personal im Umfang von mindestens 50 Vollzeitäquivalenten
+beschäftigt, und
+e * sein Verlust gemäss Absatz 1a mindestens 50 Prozent des Eigenkapitals
+per 31. Dezember 2019 beträgt.
+1a
+Als Verlust im Sinne der ergänzenden Unterstützung gilt der Unternehmensverlust des Jahres 2020 und des ersten Halbjahres 2021 ohne Berücksichtigung *
+a
 b
 
-seine ergänzende Unterstützung im volkswirtschaftlichen Interesse des
-Kantons liegt.
+von ausserordentlichen Abschreibungen oder Wertberichtigungen,
+von über dem Durchschnitt der letzten drei Jahre liegenden Aufwendungen für Unterhalt,
+c
+der bereits erhaltenen Härtefallentschädigungen gemäss dieser Verordnung.
+1b
+Die ergänzende Unterstützung entspricht *
+a
+
+den anrechenbaren Fixkosten gemäss Artikel 4 abzüglich der bereits erhaltenen Härtefallentschädigung oder
+b
+50 Prozent des Verlusts gemäss Absatz 1a.
+1c
+Sie darf den Betrag von drei Millionen Franken nicht überschreiten und kann
+anteilsmässig gekürzt werden, wenn die vorhandenen Mittel für die Berücksichtigung aller Gesuche nicht ausreichen. *
+1d
+
+Für Unternehmen, deren Geschäftsjahr sich nicht mit dem Kalenderjahr
+deckt, gilt *
+a
+
+als Verlust gemäss Absatz 1a der Verlust des Geschäftsjahres, das mehrheitlich innerhalb des Zeitraums vom 1. Januar 2020 und dem 30. Juni
+2021 liegt, berechnet auf 18 Monate,
+b
+für die Beurteilung gemäss Absatz 1 Buchstabe e das Eigenkapital am
+Ende des Geschäftsjahres, das dem Geschäftsjahr nach Buchstabe a vorangegangen ist.
 2
 Hat ein Unternehmen bereits eine branchenspezifische Covid-19-Finanzhilfe
 des Bundes erhalten, so ist dieser Betrag von der ergänzenden Unterstützung
@@ -431,6 +440,10 @@ Es besteht kein Rechtsanspruch auf ergänzende Unterstützung.
 Art. 13 *
 
 …
+
+901.112
+
+10
 
 4 Zuständigkeiten und Vollzug
 Art. 14
@@ -451,6 +464,14 @@ der zuständigen Stelle vorgegebenen Verfahrensweg einzureichen.
 
 Gesuche für Sofortunterstützung sind bis zum 31. August 2021 einzureichen.
 Massgebend ist das Datum der elektronischen Empfangsbestätigung. *
+2a
+
+Gesuche für ergänzende Unterstützung gemäss Artikel 12d sind bis zum 31.
+Oktober 2021 einzureichen. Massgebend ist das Datum der elektronischen
+Empfangsbestätigung. *
+2b
+
+Gesuche für eine Wiedererwägung sind bis zum 31. Oktober 2021 einzureichen. Massgebend ist das Datum der elektronischen Empfangsbestätigung. *
 3
 
 …*
@@ -469,11 +490,6 @@ Bund und Kantonen Daten zum betreffenden Unternehmen einholen.
 2
 
 Die zuständige Stelle und beauftragte Dritte sind befugt, den Amtsstellen gemäss Absatz 1 Daten bekannt zu geben, soweit dies zur Erfüllung der Aufgaben nach dieser Verordnung erforderlich ist.
-
-901.112
-
-10
-
 Art. 17
 Rechtspflege
 1
@@ -482,7 +498,11 @@ kann Einsprache bei der zuständigen Stelle erhoben werden.
 2
 
 Beschwerden gegen Einspracheentscheide beurteilt die Wirtschafts-, Energie- und Umweltdirektion.
+
+11
 3
+
+901.112
 
 Im Übrigen gelten die Vorschriften des VRPG. *
 
@@ -502,8 +522,7 @@ Sie gilt längstens bis am 31. Dezember 2021.
 Art. 19
 Ausserordentliche Veröffentlichung
 1
-Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) 1) amtlich zu veröffentlichen (ausserordentliche
-Veröffentlichung).
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) 1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 T1 Übergangsbestimmung der Änderung vom 15.01.2021 *
 Art. T1-1 *
@@ -522,19 +541,19 @@ Art. T3-1 *
 1
 Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
 zu behandeln.
-1)
-
-BSG 103.1
-
-11
-
-901.112
 
 T4 Übergangsbestimmung der Änderung vom 07.04.2021 *
 Art. T4-1 *
 1
 Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
 zu behandeln.
+1)
+
+BSG 103.1
+
+901.112
+
+12
 
 T5 Übergangsbestimmung der Änderung vom 05.05.2021 *
 Art. T5-1 *
@@ -548,15 +567,21 @@ Art. T6-1 *
 Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
 zu behandeln.
 
+T7 Übergangsbestimmung der Änderung vom 24.09.2021 *
+Art. T7-1 *
+1
+Bei Inkrafttreten dieser Änderung hängige Gesuche sind nach neuem Recht
+zu behandeln.
+
 Bern, 18. Dezember 2020
 
 Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-901.112
+13
 
-12
+901.112
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -779,9 +804,9 @@ geändert
 21-003
 21-011
 
-13
-
 901.112
+
+14
 
 Beschluss
 03.02.2021
@@ -1018,7 +1043,7 @@ geändert
 21-041
 21-041
 
-901.112
+15
 Beschluss
 05.05.2021
 05.05.2021
@@ -1046,8 +1071,23 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
 
-14
+901.112
 Inkrafttreten
 06.05.2021
 06.05.2021
@@ -1075,6 +1115,21 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
 
 Element
 Art. 5 Abs. 1, c
@@ -1103,6 +1158,21 @@ Art. 12a Abs. 6
 Art. 12d
 Titel T6
 Art. T6-1
+Art. 10 Abs. 2
+Art. 12d Abs. 1
+Art. 12d Abs. 1, a
+Art. 12d Abs. 1, b
+Art. 12d Abs. 1, c
+Art. 12d Abs. 1, d
+Art. 12d Abs. 1, e
+Art. 12d Abs. 1a
+Art. 12d Abs. 1b
+Art. 12d Abs. 1c
+Art. 12d Abs. 1d
+Art. 15 Abs. 2a
+Art. 15 Abs. 2b
+Titel T7
+Art. T7-1
 
 Änderung
 geändert
@@ -1126,6 +1196,21 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1159,10 +1244,25 @@ BAG-Fundstelle
 21-055
 21-055
 21-055
-
-15
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
 
 901.112
+
+16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1385,7 +1485,7 @@ BAG-Fundstelle
 21-003
 21-003
 
-901.112
+17
 Element
 Art. 7 Abs. 2, d
 Art. 8
@@ -1412,6 +1512,7 @@ Art. 10 Abs. 1, a,
 Art. 10 Abs. 1, d
 Art. 10 Abs. 2
 Art. 10 Abs. 2
+Art. 10 Abs. 2
 Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 1
@@ -1431,9 +1532,8 @@ Art. 12 Abs. 1c
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 4
-Art. 12a
 
-16
+901.112
 Beschluss
 15.01.2021
 07.04.2021
@@ -1529,6 +1629,7 @@ aufgehoben
 15.01.2021
 15.01.2021
 03.02.2021
+24.09.2021
 15.01.2021
 03.02.2021
 07.04.2021
@@ -1548,11 +1649,11 @@ aufgehoben
 05.05.2021
 07.04.2021
 30.06.2021
-05.05.2021
 
 18.01.2021
 18.01.2021
 04.02.2021
+27.09.2021
 18.01.2021
 04.02.2021
 08.04.2021
@@ -1572,10 +1673,10 @@ aufgehoben
 06.05.2021
 08.04.2021
 01.07.2021
-06.05.2021
 
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1596,11 +1697,11 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
 
 21-003
 21-003
 21-011
+21-077
 21-003
 21-011
 21-031
@@ -1620,20 +1721,32 @@ eingefügt
 21-041
 21-031
 21-055
-21-041
 
-17
+901.112
 Element
+Art. 12a
 Art. 12a Abs. 3
 Art. 12a Abs. 3a
 Art. 12a Abs. 6
 Art. 12b
 Art. 12c
 Art. 12d
+Art. 12d Abs. 1
+Art. 12d Abs. 1, a
+Art. 12d Abs. 1, b
+Art. 12d Abs. 1, c
+Art. 12d Abs. 1, d
+Art. 12d Abs. 1, e
+Art. 12d Abs. 1a
+Art. 12d Abs. 1b
+Art. 12d Abs. 1c
+Art. 12d Abs. 1d
 Art. 13
 Art. 13 Abs. 1
 Art. 15 Abs. 2
 Art. 15 Abs. 2
+Art. 15 Abs. 2a
+Art. 15 Abs. 2b
 Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 17 Abs. 3
@@ -1650,19 +1763,34 @@ Titel T5
 Art. T5-1
 Titel T6
 Art. T6-1
+Titel T7
+Art. T7-1
 
-901.112
+18
 Beschluss
+05.05.2021
 30.06.2021
 30.06.2021
 30.06.2021
 05.05.2021
 05.05.2021
 30.06.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
+24.09.2021
 07.04.2021
 15.01.2021
 15.01.2021
 05.05.2021
+24.09.2021
+24.09.2021
 15.01.2021
 07.04.2021
 03.02.2021
@@ -1679,18 +1807,33 @@ Beschluss
 05.05.2021
 30.06.2021
 30.06.2021
+24.09.2021
+24.09.2021
 
 Inkrafttreten
+06.05.2021
 01.07.2021
 01.07.2021
 01.07.2021
 06.05.2021
 06.05.2021
 01.07.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
+27.09.2021
 08.04.2021
 18.01.2021
 18.01.2021
 06.05.2021
+27.09.2021
+27.09.2021
 18.01.2021
 08.04.2021
 04.02.2021
@@ -1707,9 +1850,22 @@ Inkrafttreten
 06.05.2021
 01.07.2021
 01.07.2021
+27.09.2021
+27.09.2021
 
 Änderung
+eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1719,9 +1875,13 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 aufgehoben
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1737,16 +1897,29 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+21-041
 21-055
 21-055
 21-055
 21-041
 21-041
 21-055
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
+21-077
 21-031
 21-003
 21-003
 21-041
+21-077
+21-077
 21-003
 21-031
 21-011
@@ -1763,3 +1936,5 @@ BAG-Fundstelle
 21-041
 21-055
 21-055
+21-077
+21-077
