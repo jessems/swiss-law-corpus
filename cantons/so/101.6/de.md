@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.6"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5083/show_as_json"
+version: "2021-09-29"
+source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33160"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid
 
 (Härtefallverordnung-SO)
 
-Vom 07.12.2020 (Stand 01.06.2021)
+Vom 07.12.2020 (Stand 29.09.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung bezweckt die Bereitstellung von finanziellen Mitteln zur Unterstützung von Unternehmen, welche aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den vom Bund angeordneten Massnamen zur Bekämpfung von Covid-19 im Sinne eines Härtefalls oder in anderer Weise besonders betroffen sind.\*
+<sup>1</sup> Diese Verordnung bezweckt die Bereitstellung von finanziellen Mitteln zur Unterstützung von Unternehmen, welche aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den vom Bund angeordneten Massnamen zur Bekämpfung von Covid-19 im Sinne eines Härtefalls oder in anderer Weise besonders betroffen sind sowie die Sicherstellung der Missbrauchsbekämpfung mit geeigneten Mitteln.\*
 
 ###### § 2 Verhältnis zu den Massnahmen des Bundes
 
@@ -43,13 +43,16 @@ beschliesst:
 - b)\* den Entscheid über die Gewährung von Härtefallmassnahmen und kantonalen Härtefallbeiträgen namens des Departements;
 - c) die Durchführung von Rückerstattungsverfahren gemäss § 20;
 - d) die angemessene Bewirtschaftung der ausstehenden Forderungen selber oder durch die Bürgschaftsorganisation;
-- e) die Ergreifung geeigneter Massnahmen zur Wiedereinbringung des Forderungsbetrages bei Eintritt von Bürgschaftsverlusten selber oder durch die Bürgschaftsorganisation.
+- e)\* die Ergreifung geeigneter Massnahmen zur Wiedereinbringung des Forderungsbetrages bei Eintritt von Bürgschaftsverlusten selber oder durch die Bürgschaftsorganisation;
+- f)\* die Missbrauchskontrolle betreffend Härtefallmassnahmen, kantonale Unterstützungsbeiträge und kantonale Härtefallbeiträge.
 
-<sup>2</sup> Die Fachstelle Standortförderung wird insbesondere unterstützt vom Steueramt, vom Amt für Wirtschaft und Arbeit betreffend Arbeitslosenkasse und Arbeitsinspektorat, vom Amt für Finanzen betreffend kantonales Einwohnerregister und Auszahlung, von der Bürgschaftsorganisation, vom kantonalen Konkursamt und von den Betreibungsämtern für Abklärungen und Datenbekanntgaben im Rahmen der Gesuchsprüfung.
+<sup>2</sup> Die Fachstelle Standortförderung wird bei der Erfüllung ihrer Aufgaben gemäss dieser Verordnung insbesondere unterstützt vom Steueramt, vom Amt für Wirtschaft und Arbeit betreffend Arbeitslosenkasse und Arbeitsinspektorat, vom Amt für Finanzen betreffend kantonales Einwohnerregister, Auszahlung und Rechtsinkasso, von der Bürgschaftsorganisation, vom kantonalen Konkursamt und von den Betreibungsämtern für Abklärungen und Datenbekanntgaben.\*
 
 <sup>3</sup> Die Fachstelle Standortförderung, das Steueramt, das Amt für Wirtschaft und Arbeit, das Amt für Finanzen, die Bürgschaftsorganisation, das kantonale Konkursamt und die Betreibungsämter können sämtliche Personendaten bearbeiten, die sie zur Erfüllung der Aufgaben gemäss dieser Verordnung benötigen.
 
-<sup>4</sup> Die Fachstelle Standortförderung darf zur Gesuchsprüfung Dritte beiziehen. Die Absätze 2 und 3 sowie § 17 sind analog anwendbar.
+<sup>4</sup> Die Fachstelle Standortförderung darf zur Gesuchsprüfung sowie zur Missbrauchskontrolle Dritte beiziehen und mit diesen Leistungsvereinbarungen abschliessen. Die Absätze 2 und 3 sowie § 17 sind analog anwendbar.\*
+
+<sup>5</sup> In den Leistungsvereinbarungen gemäss Absatz 4 sind die Aufgaben, die Entschädigung sowie die Kontrolle und Auswertung der Aufgabendelegation zu regeln.\*
 
 ###### § 3<sup>bis</sup>\* Zuständigkeit für kantonale Miet- und Pachtzinsbeiträge
 
@@ -57,13 +60,16 @@ beschliesst:
 
 - a) die Entgegennahme und Prüfung von Gesuchen für kantonale Miet- und Pachtzinsbeiträge;
 - b) den Entscheid über die Gewährung von kantonalen Miet- und Pachtzinsbeiträgen namens des Departements;
-- c) die Durchführung von Rückerstattungsverfahren gemäss § 20<sup>septies</sup>.
+- c)\* die Durchführung von Rückerstattungsverfahren gemäss § 20<sup>septies</sup>;
+- d)\* die Missbrauchskontrolle.
 
-<sup>2</sup> Das Departementssekretariat des Volkswirtschaftsdepartements wird insbesondere unterstützt vom Steueramt, von der Fachstelle Standortförderung betreffend Härtefallmassnahmen, vom Amt für Finanzen betreffend kantonales Einwohnerregister und Auszahlung, vom kantonalen Konkursamt, von den Betreibungsämtern, von der zuständigen Ausgleichskasse und von den Zivilstandsämtern für Abklärungen und Datenbekanntgaben im Rahmen der Gesuchsprüfung gemäss § 20<sup>quinquies</sup>.
+<sup>2</sup> Das Departementssekretariat des Volkswirtschaftsdepartements wird bei der Erfüllung seiner Aufgaben gemäss dieser Verordnung insbesondere unterstützt vom Steueramt, von der Fachstelle Standortförderung betreffend Härtefallmassnahmen, vom Amt für Finanzen betreffend kantonales Einwohnerregister, Auszahlung und Rechtsinkasso, vom kantonalen Konkursamt, von den Betreibungsämtern, von der zuständigen Ausgleichskasse und von den Zivilstandsämtern für Abklärungen und Datenbekanntgaben.\*
 
 <sup>3</sup> Das Departementssekretariat des Volkswirtschaftsdepartements, das Steueramt, die Fachstelle Standortförderung, das Amt für Finanzen, das kantonale Konkursamt, die Betreibungsämter, die zuständige Ausgleichskasse und die Zivilstandsämter können sämtliche Personendaten bearbeiten, die sie zur Erfüllung der Aufgaben gemäss § 20<sup>quinquies</sup> dieser Verordnung benötigen.
 
-<sup>4</sup> Das Departementssekretariat des Volkswirtschaftsdepartements darf zur Gesuchsprüfung Dritte beiziehen. Die Absätze 2 und 3 sowie § 17<sup>bis</sup> sind analog anwendbar.
+<sup>4</sup> Das Departementssekretariat des Volkswirtschaftsdepartements darf zur Gesuchsprüfung sowie zur Missbrauchskontrolle Dritte beiziehen und mit diesen Leistungsvereinbarungen abschliessen. Die Absätze 2 und 3 sowie § 17<sup>bis</sup> sind analog anwendbar.\*
+
+<sup>5</sup> In den Leistungsvereinbarungen gemäss Absatz 4 sind die Aufgaben, die Entschädigung sowie die Kontrolle und Auswertung der Aufgabendelegation zu regeln.\*
 
 # 2. Arten und Höchstgrenzen von Härtefallmassnahmen
 
@@ -113,6 +119,8 @@ beschliesst:
 ###### § 7<sup>bis</sup>\* Anforderungen und Einschränkung der Verwendung von Härtefallmassnahmen
 
 <sup>1</sup> Die Anforderungen, unter denen der Kanton Härtefallmassnahmen gewähren kann, sowie die Einschränkung der Verwendung dieser erhaltenen Härtefallmassnahmen, richten sich, soweit diese Verordnung nichts anderes vorsieht, nach der Covid-19-Härtefallverordnung des Bundes.
+
+<sup>2</sup> Für die Gewährung von Härtefallmassnahmen an Unternehmen mit einem Jahresumsatz über 5 Millionen Franken gelten die besonderen Bestimmungen des Bundesrechts unverändert.\*
 
 ###### § 7a\* …
 
@@ -167,7 +175,7 @@ beschliesst:
 
 ###### § 17<sup>bis</sup>\* Datenüberprüfung für kantonale Miet- und Pachtzinsbeiträge
 
-<sup>1</sup> Das Departementssekretariat des Volkswirtschaftsdepartements kann zur Überprüfung der Voraussetzungen gemäss § 20<sup>quinquies</sup> vom Steueramt, von der Fachstelle Standortförderung betreffend Härtefallmassnahmen, vom Amt für Finanzen betreffend kantonales Einwohnerregister und Auszahlung, vom kantonalen Konkursamt, von den Betreibungsämtern, von der zuständigen Ausgleichskasse und den Zivilstandsämtern Auskünfte einholen.
+<sup>1</sup> Das Departementssekretariat des Volkswirtschaftsdepartements kann zur Überprüfung der Voraussetzungen gemäss § 20<sup>quinquies</sup> sowie zur Missbrauchskontrolle vom Steueramt, von der Fachstelle Standortförderung betreffend Härtefallmassnahmen, vom Amt für Finanzen betreffend kantonales Einwohnerregister, Auszahlung und Rechtsinkasso, vom kantonalen Konkursamt, von den Betreibungsämtern, von der zuständigen Ausgleichskasse und den Zivilstandsämtern Auskünfte einholen.\*
 
 <sup>2</sup> Das Steueramt kann dem Departementssekretariat des Volkswirtschaftsdepartements die für die Erfüllung seiner Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
 
@@ -192,6 +200,23 @@ beschliesst:
 
 <sup>2</sup> Die Abweisung oder das Nichteintreten erfolgt durch einfache Mitteilung an das Unternehmen. Ist ein Unternehmen mit der einfachen Mitteilung nicht einverstanden, kann es bei der Fachstelle Standortförderung eine anfechtbare Verfügung verlangen.\*
 
+# 5<sup>bis</sup> Missbrauchskontrolle\*
+
+###### § 19<sup>bis</sup>\* Kontrollinstrumente
+
+<sup>1</sup> Die Fachstelle Standortförderung und das Departementssekretariat des Volkswirtschaftsdepartements können für die Missbrauchskontrolle
+
+- a) die eingereichten Unterlagen und Selbstdeklarationen prüfen;
+- b) weitere Unterlagen einverlangen;
+- c) im Rahmen der Amtshilfe zusätzliche Informationen einholen;
+- d) vor Ort das Vorhandensein, die Vollständigkeit und die Richtigkeit der von den Unternehmen gemachten Angaben überprüfen.
+
+<sup>2</sup> Soweit für die Missbrauchskontrolle Dritte beigezogen werden, stehen diesen alle Kontrollinstrumente gemäss Absatz 1 zur Verfügung.
+
+###### § 19<sup>ter</sup>\* Meldung des Steueramtes
+
+<sup>1</sup> Das Steueramt ist berechtigt, der Fachstelle Standortförderung und dem Departementssekretariat des Volkswirtschaftsdepartements über vermutlich zu Unrecht bezogene Leistungen gemäss dieser Verordnung von sich aus Meldung zu erstatten.
+
 ###### § 20 Rückforderung von Härtefallmassnahmen
 
 <sup>1</sup> Leistungen gemäss dieser Verordnung werden von einem Unternehmen ganz oder teilweise zurückgefordert,
@@ -199,7 +224,13 @@ beschliesst:
 - a) falls nachträglich Tatsachen bekannt werden, die das Unternehmen im Zusammenhang mit der Beantragung einer Härtefallmassnahme gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer die gewährte Härtefallmassnahme hätte verweigert werden müssen;
 - b)\* falls die Einschränkung der Verwendung von Härtefallmassnahmen gemäss § 7<sup>bis</sup> nicht eingehalten wird.
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^8].
+<sup>1<sup>bis</sup></sup> Leistungen gemäss dieser Verordnung, die ohne Rechtsgrundlage ausbezahlt oder zu viel ausbezahlt werden, werden ganz oder teilweise zurückgefordert.\*
+
+<sup>1<sup>ter</sup></sup> Die Fachstelle Standortförderung kann namens des Departements auf Gesuch hin auf die Rückforderung von Leistungen gemäss dieser Verordnung ganz oder teilweise verzichten, wenn ein Unternehmen aufgrund der vom Bund angeordneten Massnamen zur Bekämpfung von Covid-19 in seiner Zahlungsfähigkeit weiterhin stark beeinträchtigt ist und die Rückzahlung der Leistungen zu einer grossen Härte führen würde.\*
+
+<sup>1<sup>quater</sup></sup> Der Verzugszins für Rückforderungen richtet sich nach § 9 des Gebührentarifs (GT) vom 8. März 2016[^8]\*
+
+<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^9].
 
 # 6. Kantonale Unterstützungsmassnahmen\*
 
@@ -211,7 +242,7 @@ beschliesst:
 
 ###### § 20<sup>ter</sup>\* Erlass der Gebühr für die gastwirtschaftliche Betriebsbewilligung 2021
 
-<sup>1</sup> Die Gebühren nach § 92 des Wirtschafts- und Arbeitsgesetzes vom 8. März 2015[^9], die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen Betriebsbewilligungen gemäss § 9 Absatz 1 WAG erhoben werden, werden für das Jahr 2021 vollumfänglich erlassen.
+<sup>1</sup> Die Gebühren nach § 92 des Wirtschafts- und Arbeitsgesetzes vom 8. März 2015[^10], die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen Betriebsbewilligungen gemäss § 9 Absatz 1 WAG erhoben werden, werden für das Jahr 2021 vollumfänglich erlassen.
 
 <sup>2</sup> Das Amt für Wirtschaft und Arbeit ist für den Vollzug zuständig.
 
@@ -265,13 +296,17 @@ beschliesst:
 
 <sup>5</sup> Auf die Gewährung eines kantonalen Miet- und Pachtzinsbeitrags besteht kein Rechtsanspruch.\*
 
-<sup>6</sup> Gegen Verfügungen des Departements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^10].\*
+<sup>6</sup> Gegen Verfügungen des Departements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^11].\*
 
 ###### § 20<sup>septies</sup>\* Kantonaler Miet- und Pachtzinsbeitrag; Rückforderung
 
 <sup>1</sup> Geldleistungen können ganz oder teilweise zurückgefordert werden, wenn nachträglich Tatsachen bekannt werden, aufgrund derer der kantonale Miet- und Pachtzinsbeitrag hätte verweigert werden müssen.
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970 [^11]
+<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970 [^12]
+
+###### § 20<sup>octies</sup>\* Bundesratsreserven
+
+<sup>1</sup> Der Regierungsrat regelt die Verwendung des dem Kanton Solothurn zustehenden Anteils an den Bundesratsreserven gemäss Artikel 15 der Covid-19-Härtefallverordnung durch Beschluss.
 
 ###### § 21 Befristung
 
@@ -388,6 +423,26 @@ GS 2020, 79
 | 25.05.2021 | 01.06.2021 | § 20<sup>sexies</sup> Abs. 2 | geändert | GS 2021, 18 |
 | 25.05.2021 | 01.06.2021 | § 20<sup>sexies</sup> Abs. 5 | geändert | GS 2021, 18 |
 | 25.05.2021 | 01.06.2021 | § 20<sup>sexies</sup> Abs. 6 | eingefügt | GS 2021, 18 |
+| 28.09.2021 | 29.09.2021 | § 1 Abs. 1 | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3 Abs. 1, e) | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3 Abs. 1, f) | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3 Abs. 2 | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3 Abs. 4 | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3 Abs. 5 | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3<sup>bis</sup> Abs. 1, c) | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3<sup>bis</sup> Abs. 1, d) | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3<sup>bis</sup> Abs. 2 | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3<sup>bis</sup> Abs. 4 | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 3<sup>bis</sup> Abs. 5 | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 7<sup>bis</sup> Abs. 2 | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 17<sup>bis</sup> Abs. 1 | geändert | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | Titel 5<sup>bis</sup> | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 19<sup>bis</sup> | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 19<sup>ter</sup> | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 20 Abs. 1<sup>bis</sup> | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 20 Abs. 1<sup>ter</sup> | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 20 Abs. 1<sup>quater</sup> | eingefügt | GS 2021, 45 |
+| 28.09.2021 | 29.09.2021 | § 20<sup>octies</sup> | eingefügt | GS 2021, 45 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -395,11 +450,22 @@ GS 2020, 79
 |---|---|---|---|---|
 | Erlass | 07.12.2020 | 01.01.2021 | Erstfassung | GS 2020, 79 |
 | § 1 Abs. 1 | 27.04.2021 | 01.05.2021 | geändert | GS 2021, 17 |
+| § 1 Abs. 1 | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
 | § 2 Abs. 2 | 24.12.2020 | 01.01.2021 | geändert | GS 2020, 94 |
 | § 3 Abs. 1 | 27.04.2021 | 01.05.2021 | geändert | GS 2021, 17 |
 | § 3 Abs. 1, a) | 27.04.2021 | 01.05.2021 | geändert | GS 2021, 17 |
 | § 3 Abs. 1, b) | 27.04.2021 | 01.05.2021 | geändert | GS 2021, 17 |
+| § 3 Abs. 1, e) | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
+| § 3 Abs. 1, f) | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
+| § 3 Abs. 2 | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
+| § 3 Abs. 4 | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
+| § 3 Abs. 5 | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
 | § 3<sup>bis</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
+| § 3<sup>bis</sup> Abs. 1, c) | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
+| § 3<sup>bis</sup> Abs. 1, d) | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
+| § 3<sup>bis</sup> Abs. 2 | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
+| § 3<sup>bis</sup> Abs. 4 | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
+| § 3<sup>bis</sup> Abs. 5 | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
 | § 4 | 11.03.2021 | 12.03.2021 | Sachüberschrift geändert | GS 2021, 10 |
 | § 4 Abs. 1 | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
 | § 4 Abs. 1 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
@@ -428,6 +494,7 @@ GS 2020, 79
 | § 7 Abs. 1, b) | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 7 Abs. 1, c) | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 7<sup>bis</sup> | 11.03.2021 | 12.03.2021 | eingefügt | GS 2021, 10 |
+| § 7<sup>bis</sup> Abs. 2 | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
 | § 7a | 24.12.2020 | 01.01.2021 | eingefügt | GS 2020, 94 |
 | § 7a | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 8 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
@@ -474,9 +541,16 @@ GS 2020, 79
 | § 16 Abs. 1, j) | 15.02.2021 | 16.02.2021 | aufgehoben | GS 2021, 8 |
 | § 16 Abs. 1, k) | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 17<sup>bis</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
+| § 17<sup>bis</sup> Abs. 1 | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
 | § 18 Abs. 2 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
 | § 19 Abs. 2 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
+| Titel 5<sup>bis</sup> | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
+| § 19<sup>bis</sup> | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
+| § 19<sup>ter</sup> | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
 | § 20 Abs. 1, b) | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
+| § 20 Abs. 1<sup>bis</sup> | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
+| § 20 Abs. 1<sup>ter</sup> | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
+| § 20 Abs. 1<sup>quater</sup> | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
 | Titel 6. | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 20<sup>bis</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 20<sup>ter</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
@@ -488,6 +562,7 @@ GS 2020, 79
 | § 20<sup>sexies</sup> Abs. 5 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
 | § 20<sup>sexies</sup> Abs. 6 | 25.05.2021 | 01.06.2021 | eingefügt | GS 2021, 18 |
 | § 20<sup>septies</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
+| § 20<sup>octies</sup> | 28.09.2021 | 29.09.2021 | eingefügt | GS 2021, 45 |
 
 [^1]: SR 818.102.
 [^2]: SR 951.262.
@@ -496,7 +571,8 @@ GS 2020, 79
 [^5]: SR 818.102.
 [^6]: SR 951.262.
 [^7]: BGS 124.11.
-[^8]: BGS 124.11.
-[^9]: BGS 940.11.
-[^10]: BGS 124.11.
+[^8]: BGS 615.11.
+[^9]: BGS 124.11.
+[^10]: BGS 940.11.
 [^11]: BGS 124.11.
+[^12]: BGS 124.11.
