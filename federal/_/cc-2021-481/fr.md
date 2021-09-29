@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/481"
 title: "Ordonnance du 11 août 2021 instituant des mesures à l’encontre du Bélarus"
 lang: "fr"
-version: "2021-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210811/fr/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210811-fr-xml-1.xml"
+version: "2021-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210930/fr/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210930-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Bélarus
 
-du 11 août 2021 (Etat le 11 août 2021)
+du 11 août 2021 (Etat le 30 septembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -365,7 +365,7 @@ Annexe 6
 
 | N<sup>o</sup> du tarif | Désignation |
 |---|---|
-| 3104.2000 | Chlorure de potassium |
+| ex 3104.2000 | Chlorure de potassium d’une teneur en potassium évalué en K<sub>2</sub>O n’excédant pas 40 % ou excédant 62 % en poids du produit anhydre à l’état sec |
 | 3105.2000 | Engrais minéraux ou chimiques contenant les trois éléments fertilisants: azote, phosphore et potassium |
 | 3105.6000 | Engrais minéraux ou chimiques contenant les deux éléments fertilisants: phosphore et potassium |
 | ex 3105.9000 | Autres engrais contenant du chlorure de potassium |
