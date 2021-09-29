@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2021-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210122/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210122-fr-xml-1.xml"
+version: "2021-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210930/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210930-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -35,7 +35,7 @@ Amendements adoptés le 25 septembre 2015
 
 Entrés en vigueur le 14 septembre 2017
 
-(Etat le 22 janvier 2021)
+(Etat le 30 septembre 2021)
 
 *Préambule*
 
@@ -1538,6 +1538,42 @@ Mis en application par la Suisse le 22 janvier 2021
 Prescriptions uniformes relatives à l’homologation des véhicules <br>en ce qui concerne leur système automatisé de maintien dans la voie
 
 Mis en application par la Suisse le 22 janvier 2021
+
+# Règlement n<sup>o</sup> 158 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des dispositifs d’aide <br>à la vision lors des manœuvres en marche arrière et des véhicules à moteur en ce qui concerne la détection par le conducteur d’usagers de la route vulnérables derrière le véhicule
+
+Mis en application par la Suisse le 10 juin 2021
+
+# Règlement n<sup>o</sup> 159 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne les systèmes de détection de piétons et de cyclistes au démarrage
+
+Mis en application par la Suisse le 10 juin 2021
+
+# Règlement n<sup>o</sup> 160 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur en ce qui concerne l’enregistreur de données de route
+
+Mis en application par la Suisse le 30 septembre 2021
+
+# Règlement n<sup>o</sup> 161 annexé à l’Accord
+
+Prescriptions uniformes relatives à la protection des véhicules à moteur contre une utilisation non autorisée et à l’homologation de leurs dispositifs de protection contre une utilisation non autorisée (au moyen d’un système de verrouillage)
+
+Mis en application par la Suisse le 30 septembre 2021
+
+# Règlement n<sup>o</sup> 162 annexé à l’Accord
+
+Prescriptions techniques uniformes relatives à l’homologation des dispositifs d’immobilisation et à l’homologation d’un véhicule en ce qui concerne son dispositif d’immobilisation
+
+Mis en application par la Suisse le 30 septembre 2021
+
+# Règlement n<sup>o</sup> 163 annexé à l’Accord
+
+Prescriptions uniformes concernant un régime d’homologation des systèmes d’alarme pour véhicules et à l’homologation d’un véhicule en ce qui concerne son système d’alarme
+
+Mis en application par la Suisse le 30 septembre 2021
 
 [^1]: RO 1973 1468
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305
