@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/481"
 title: "Ordinanza dell’11 agosto 2021 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2021-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210811/it/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210811-it-xml-1.xml"
+version: "2021-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210930/it/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210930-it-xml-1.xml"
 format: "akn"
 ---
 
 946.231.116.9
 
-Ordinanza <br>che istituisce provvedimenti nei confronti <br>della Bielorussia
+Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Bielorussia
 
-dell’11 agosto 2021 (Stato 11 agosto 2021)
+dell’11 agosto 2021 (Stato 30 settembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -374,7 +374,7 @@ Allegato 6
 
 | Voce di tariffa doganale | Designazione |
 |---|---|
-| 3104.2000 | Cloruro di potassio |
+| ex 3104.2000 | Cloruro di potassio con tenore in potassio calcolato come K<sub>2</sub>O, in peso, inferiore o uguale a 40 % o superiore a 62 % del prodotto anidro allo stato secco |
 | 3105.2000 | Concimi minerali o chimici contenenti i tre elementi fertilizzanti azoto, fosforo e potassio |
 | 3105.6000 | Concimi minerali o chimici contenenti i due elementi fertilizzanti fosforo e potassio |
 | ex 3105.9000 | Altri concimi contenenti cloruro di potassio |

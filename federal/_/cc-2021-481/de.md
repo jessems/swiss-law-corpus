@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/481"
 title: "Verordnung vom 11. August 2021 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2021-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210811/de/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210811-de-xml-1.xml"
+version: "2021-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210930/de/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210930-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Belarus
 
-vom 11. August 2021 (Stand am 11. August 2021)
+vom 11. August 2021 (Stand am 30. September 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -378,7 +378,7 @@ Anhang 6
 
 | Zolltarif-Nr. | Bezeichnung |
 |---|---|
-| 3104.2000 | Kaliumchlorid |
+| ex 3104.2000 | Kaliumchlorid mit einem Gehalt an Kalium, berechnet als K<sub>2</sub>O, von 40 GHT oder weniger oder von mehr als 62 GHT, bezogen auf den wasserfreien Stoff |
 | 3105.2000 | Düngemittel, mineralische oder chemische, die drei düngenden Stoffe Stickstoff, Phosphor und Kalium enthaltend |
 | 3105.6000 | Düngemittel, mineralische oder chemische, die zwei düngenden Stoffe Phosphor und Kalium enthaltend |
 | ex 3105.9000 | andere Düngemittel, Kaliumchlorid enthaltend |
