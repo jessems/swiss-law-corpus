@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2021-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210122/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210122-it-xml-1.xml"
+version: "2021-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210930/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210930-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -33,7 +33,7 @@ Emendamenti adottati il 25 settembre 2015
 
 Entrata in vigore il 14 settembre 2017
 
-(Stato 22 gennaio 2021)
+(Stato 30 settembre 2021)
 
 *Preambolo*
 
@@ -1532,6 +1532,42 @@ Applicato dalla Svizzera dal 22 gennaio 2021
 Disposizioni uniformi relative all’omologazione dei veicoli per quanto riguarda il sistema automatizzato di mantenimento della corsia
 
 Applicato dalla Svizzera dal 22 gennaio 2021
+
+# Regolamento n. 158 allegato all’Accordo
+
+Condizioni uniformi relative all’omologazione dei dispositivi di ausilio <br>alla visione in retromarcia e dei veicoli a motore per quanto riguarda <br>il rilevamento, da parte del conducente, di utenti della strada vulnerabili dietro il veicolo
+
+Applicato dalla Svizzera dal 10 giugno 2021
+
+# Regolamento n. 159 allegato all’Accordo
+
+Condizioni uniformi relative all’omologazione dei veicoli a motore <br>per quanto riguarda il sistema di informazione sull’avviamento <br>per il rilevamento di pedoni e ciclisti
+
+Applicato dalla Svizzera dal 10 giugno 2021
+
+# Regolamento n. 160 allegato all’Accordo
+
+Condizioni uniformi relative all’omologazione dei veicoli a motore <br>per quanto riguarda il registratore di dati di evento
+
+Applicato dalla Svizzera dal 30 settembre 2021
+
+# Regolamento n. 161 allegato all’Accordo
+
+Condizioni uniformi riguardanti la protezione dei veicoli a motore contro l’uso non autorizzato e l’omologazione dei loro dispositivi di protezione contro l’uso non autorizzato (per mezzo di un sistema di chiusura)
+
+Applicato dalla Svizzera dal 30 settembre 2021
+
+# Regolamento n. 162 allegato all’Accordo
+
+Condizioni tecniche uniformi riguardanti l’omologazione degli immobilizzatori e l’omologazione di un veicolo per quanto riguarda il suo immobilizzatore
+
+Applicato dalla Svizzera dal 30 settembre 2021
+
+# Regolamento n. 163 allegato all’Accordo
+
+Condizioni uniformi riguardanti un sistema di omologazione per i sistemi <br>di allarme dei veicoli e l’omologazione di un veicolo per quanto riguarda <br>il suo sistema di allarme
+
+Applicato dalla Svizzera dal 30 settembre 2021
 
 [^1]: RU 2017 5085 RU 1973 1465
 [^2]: RU 1973 1468, 1978 518; FF 1972 II 205

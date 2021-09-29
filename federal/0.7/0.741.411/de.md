@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2021-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210122/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210122-de-xml-1.xml"
+version: "2021-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210930/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210930-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1996** 2158
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 22. Januar 2021)
+(Stand am 30. September 2021)
 
 *Präambel*
 
@@ -1527,6 +1527,42 @@ Angewendet durch die Schweiz seit dem 22. Januar 2021
 Einheitliche Vorschriften für die Genehmigung von Fahrzeugen <br>hinsichtlich des automatisierten Spurhaltesystems
 
 Angewendet durch die Schweiz seit dem 22. Januar 2021
+
+# Reglement Nr. 158 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Einrichtungen zur Unterstützung der Sicht beim Rückwärtsfahren, und von Motorfahrzeugen im Hinblick auf das Erkennen ungeschützter Verkehrsteilnehmer hinter dem Fahrzeug, durch den Fahrer
+
+Angewendet durch die Schweiz seit dem 10. Juni 2021
+
+# Reglement Nr. 159 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen im Hinblick auf das Anfahr-Informationssystem zur Erkennung von Fussgängern und Radfahrern
+
+Angewendet durch die Schweiz seit dem 10. Juni 2021
+
+# Reglement Nr. 160 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen im Hinblick auf den Ereignisdatenspeicher (Unfalldatenschreiber)
+
+Angewendet durch die Schweiz seit dem 30. September 2021
+
+# Reglement Nr. 161 zum Übereinkommen
+
+Einheitliche Vorschriften über den Schutz von Motorfahrzeugen gegen unbefugte Benutzung und die Genehmigung der Schutzeinrichtung gegen unbefugte Benutzung (mittels einer Schließanlage)
+
+Angewendet durch die Schweiz seit dem 30. September 2021
+
+# Reglement Nr. 162 zum Übereinkommen
+
+Einheitliche technische Vorschriften für die Genehmigung von Wegfahrsperren und für die Genehmigung eines Fahrzeugs hinsichtlich seiner Wegfahrsperre
+
+Angewendet durch die Schweiz seit dem 30. September 2021
+
+# Reglement Nr. 163 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugalarmanlagen und die Genehmigung eines Fahrzeugs hinsichtlich seiner Alarmanlage
+
+Angewendet durch die Schweiz seit dem 30. September 2021
 
 [^1]: AS 1973 1465
 [^2]: AS 1973 1468, 1978 518; BBl 1972 II 315
