@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.422"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190102/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/236797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13893"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Personalverordnung der Hochschule Luzern, FH
 Zentralschweiz
 (PVo-HSLU)
-vom 6. Juli 2016 (Stand 1. September 2020)
+vom 6. Juli 2016 (Stand 1. Oktober 2021)
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 13 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111),
 beschliesst:
@@ -29,7 +29,8 @@ Assistierenden und wissenschaftlichen Mitarbeitenden der Hochschule
 Luzern.
 2
 
-Die Artikel 2–7, 12–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden. *
+Die Artikel 2-7, 12-14, 17-19, 21, 21a, 23 und 23a gelten zusätzlich für
+die technischen und administrativen Mitarbeitenden. *
 Art. 2
 
 Verhältnis zum kantonalen Personalrecht
@@ -95,7 +96,9 @@ Ausführungsbestimmungen
 Die Fachhochschulleitung
 Vollzug des Personalrechts.
 
-erlässt Ausführungsbestimmungen
+erlässt
+
+Ausführungsbestimmungen
 
 zum
 
@@ -117,7 +120,8 @@ das durch einen Wahlakt begründet wird. Vorbehalten bleibt Absatz 3.
 415.422
 3
 
-Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des Personalgesetzes des Kantons Luzern vom 26. Juni 2001 2) ist im Rahmen
+Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des
+Personalgesetzes des Kantons Luzern vom 26. Juni 20012) ist im Rahmen
 von § 4 der Personalverordnung des Kantons Luzern vom 24. September
 20023) möglich.
 3.2. Befristete Arbeitsverhältnisse
@@ -195,7 +199,7 @@ spätestens am Monatsende beziehungsweise Semesterende nach der Erfüllung des 7
 3
 
 In Ausnahmefällen können Mitarbeitende auch nach der Erfüllung des
-70. Altersjahres beschäftigt werden. In diesem Fall ist eine erneute befris tete Anstellung möglich. *
+70. Altersjahres beschäftigt werden. In diesem Fall ist eine erneute befristete Anstellung möglich. *
 4
 
 Die Anstellungen gemäss Absätze 2 und 3 müssen von der Rektorin
@@ -243,8 +247,7 @@ Ein positiver Arbeitszeitsaldo ist grundsätzlich durch Verkürzung der täglich
 kompensieren.
 2
 
-Ein negativer Arbeitszeitsaldo ist innerhalb eines Jahres zu kompensieren, soweit er bei einem Vollzeitpensum 30 Stunden übersteigt. In begründeten Fällen können Ausnahmen oder eine entsprechende Lohnkürzung
-bewilligt werden.
+Ein negativer Arbeitszeitsaldo ist innerhalb eines Jahres zu kompensieren, soweit er bei einem Vollzeitpensum 30 Stunden übersteigt. In begründeten Fällen können Ausnahmen oder eine entsprechende Lohnkürzung bewilligt werden.
 3
 
 Die Vergütung eines positiven Arbeitszeitsaldos für Mitarbeitende bis
@@ -276,8 +279,8 @@ Ein positiver oder negativer Arbeitszeitsaldo, das heisst geleistete Mehroder Mi
 2
 
 Dozierende können von einem Studienjahr auf das nächste bei einem
-Vollzeitpensum einen positiven Arbeitszeitsaldo von maximal 350 Stunden
-übertragen. Ein darüber hinausgehender positiver Arbeitszeitsaldo ist weder auf das nächste Studienjahr übertragbar noch wird er ausbezahlt.
+Vollzeitpensum einen positiven Arbeitszeitsaldo von maximal 350 Stunden übertragen. Ein darüber hinausgehender positiver Arbeitszeitsaldo ist
+weder auf das nächste Studienjahr übertragbar noch wird er ausbezahlt.
 3
 
 Der negative Arbeitszeitsaldo darf bei einem Vollzeitpensum Ende Studienjahr 200 Stunden nicht überschreiten.
@@ -327,7 +330,8 @@ Mitarbeitende nach Erfüllung des 65. Altersjahres *
 
 1
 
-Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Mitarbeitende nach Erfüllung des 65. Altersjahres während einer allfälligen Probezeit einen Monat und danach maximal 120 Kalendertage. *
+Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Mitarbeitende nach Erfüllung des 65. Altersjahres während einer allfälligen
+Probezeit einen Monat und danach maximal 120 Kalendertage. *
 Art. 19
 
 Vaterschaftsurlaub
@@ -364,12 +368,34 @@ spricht die Hochschule Luzern den Mitarbeitenden eine angemessene
 Vergütung zu oder überträgt ihnen die Erfindung zum Eigentum.
 2
 
-Für urheberrechtlich geschützte Werke, welche die Mitarbeitenden während der Ausübung der dienstlichen Tätigkeit schaffen, steht ihnen das Urheberrecht zu. Der Hochschule Luzern steht daran ein zeitlich unbeschränktes, unentgeltliches und umfassendes Verwendungsrecht zu. Dasselbe gilt für Werke, welche die Mitarbeitenden nur teilweise im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit geschaffen haben.
-Die Verwendungsaktivitäten sind im Sinne der Interessen der Hochschule
-Luzern und der Treuepflichten mit der oder dem Vorgesetzten zu vereinbaren.
+Für urheberrechtlich geschützte Werke, welche die Mitarbeitenden während der Ausübung der dienstlichen Tätigkeit schaffen, steht ihnen das
+Urheberrecht zu. Der Hochschule Luzern steht daran ein zeitlich unbeschränktes, unentgeltliches und umfassendes Verwendungsrecht zu.
+Dasselbe gilt für Werke, welche die Mitarbeitenden nur teilweise im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit geschaffen
+haben. Die Verwendungsaktivitäten sind im Sinne der Interessen der
+Hochschule Luzern und der Treuepflichten mit der oder dem Vorgesetzten zu vereinbaren.
 3
 
 Die Mitarbeitenden sind verpflichtet, auf geistiges Eigentum Dritter, welches sie im Rahmen ihrer Tätigkeit verwenden, hinzuweisen
+Art. 21a *
+
+Massnahmen zum Schutz der Mitarbeitenden im Zusammenhang mit COVID-19
+
+1
+
+Die Fachhochschulleitung kann für Mitarbeitende im Zusammenhang mit
+der Bekämpfung der Covid-19-Epidemie die Teilnahme an repetitiven
+Pool-Tests anordnen. Die vorgesetzte Person oder die zuständige HRverantwortliche Person darf die Teilnahme überprüfen. Das Ergebnis der
+Überprüfung darf einzig zur Umsetzung von angemessenen Schutzmassnahmen verwendet werden.
+2
+
+Für Mitarbeitende, welche in zertifikatspflichtigen Lehrveranstaltungen
+tätig sind, kann die Fachhochschulleitung das Vorliegen eines gültigen
+Covid-Zertifikats (3G: «getestet», «geimpft», «genesen») anordnen. Allfällige Testkosten werden übernommen. Die Überprüfung der Zertifikate darf
+an Dritte delegiert werden. Wenn möglich ist das datenminimierte Zertifikat ohne Gesundheitsdaten («Zertifikat Light») zu benutzen.
+
+8
+
+415.422
 6. SCHLUSSBESTIMMUNGEN
 Art. 22
 
@@ -381,17 +407,24 @@ Anstellungsverhältnisse aus der Zeit vor Inkrafttreten dieser Verordnung
 sind an die gemäss Artikel 8 und 9 geltende Höchstdauer von befristeten
 Arbeitsverhältnissen anrechenbar.
 Art. 23
-1
 
 Übergangsbestimmung zur Arbeitszeit
+
+1
 
 Ist im Zeitpunkt des Inkrafttretens der Artikel 13 und 15 die Höchstgrenze des übertragbaren positiven Arbeitszeitsaldos überschritten, muss der
 Abbau oder Ausgleich auf das zulässige Maximum für Assistierende, wissenschaftliche, technische und administrative Mitarbeitende bis spätestens 31. Dezember 2017 und für Dozierende bis spätestens 31. August
 2018 erfolgen.
+Art. 23a *
 
-8
+Befristung Massnahmen zum Schutz der Mitarbeitenden im
+Zusammenhang mit COVID-19
 
-415.422
+1
+
+Artikel 21a tritt am 1. Oktober 2021 in Kraft und gilt längstens bis zum
+24. Januar 2022. Wird die Zertifikatspflicht für Arbeitnehmerinnen und
+Arbeitnehmern nach Artikel 25 Absätze 2bis und 2ter der Covid-19-Verordnung besondere Lage (SR 818.101.26) vom Bundesrat früher aufgehoben, entfällt Artikel 21a auf denselben früheren Zeitpunkt.
 Art. 24
 
 Aufhebung bisheriges Recht
@@ -406,9 +439,15 @@ Inkrafttreten
 
 1
 
-Die Verordnung tritt am 1. September 2016 in Kraft. Sie ist zu veröffentli chen.
+Die Verordnung tritt am 1. September 2016 in Kraft. Sie ist zu veröffentlichen.
 
-,Informationen zum Erlass
+5)
+
+OGS 2012, 85
+9
+
+415.422
+Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2016, 47
 Ursprüngliches Inkrafttreten: 1. September 2016
 Aufgehobener Erlass: Personalverordnung der Hochschule Luzern, FH
@@ -417,11 +456,10 @@ Die Zwischentitel wurden aus technischen Gründen umnummeriert.
 geändert durch:
 - Nachtrag vom 8. Mai 2020, in Kraft seit 1. September 2020 (OGS 2020,
 21)
+- Nachtrag vom 1. Oktober 2021, in Kraft seit 1. Oktober 2021, befristet
+bis längstens 14. Februar 2021 (siehe Art. 23a; OGS 2021, 32)
 
-5)
-
-OGS 2012, 85
-9
+10
 
 415.422
 
@@ -444,6 +482,9 @@ Fundstelle
 08.05.2020
 08.05.2020
 08.05.2020
+01.10.2021
+01.10.2021
+01.10.2021
 
 01.09.2016
 01.09.2020
@@ -453,6 +494,9 @@ Fundstelle
 01.09.2020
 01.09.2020
 01.09.2020
+01.10.2021
+01.10.2021
+01.10.2021
 
 Erlass
 Art. 1 Abs. 2
@@ -462,6 +506,9 @@ Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 18
 Art. 18 Abs. 1
+Art. 1 Abs. 2
+Art. 21a
+Art. 23a
 
 Erstfassung
 geändert
@@ -471,6 +518,9 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 OGS 2016, 47
 OGS 2020, 21
@@ -480,8 +530,11 @@ OGS 2020, 21
 OGS 2020, 21
 OGS 2020, 21
 OGS 2020, 21
+OGS 2021, 32
+OGS 2021, 32
+OGS 2021, 32
 
-10
+11
 
 415.422
 
@@ -498,32 +551,42 @@ Fundstelle
 
 Erlass
 Art. 1 Abs. 2
+Art. 1 Abs. 2
 Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 18
 Art. 18 Abs. 1
+Art. 21a
+Art. 23a
 
 06.07.2016
 08.05.2020
+01.10.2021
 08.05.2020
 08.05.2020
 08.05.2020
 08.05.2020
 08.05.2020
 08.05.2020
+01.10.2021
+01.10.2021
 
 01.09.2016
 01.09.2020
+01.10.2021
 01.09.2020
 01.09.2020
 01.09.2020
 01.09.2020
 01.09.2020
 01.09.2020
+01.10.2021
+01.10.2021
 
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -531,14 +594,19 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
+eingefügt
+eingefügt
 
 OGS 2016, 47
 OGS 2020, 21
+OGS 2021, 32
 OGS 2020, 21
 OGS 2020, 21
 OGS 2020, 21
 OGS 2020, 21
 OGS 2020, 21
 OGS 2020, 21
+OGS 2021, 32
+OGS 2021, 32
 
-11
+12
