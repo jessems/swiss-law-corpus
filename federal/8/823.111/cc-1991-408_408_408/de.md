@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV)"
 short: "AVV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20210701-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20211001/de/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20211001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arbeitsvermittlung<br>und den Personalverleih
 
 (Arbeitsvermittlungsverordnung, AVV)
 
-vom 16. Januar 1991 (Stand am 1. Juli 2021)
+vom 16. Januar 1991 (Stand am 1. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -640,13 +640,11 @@ Der meldepflichtige Arbeitgeber muss der zuständigen Amtsstelle folgende Angabe
 
 ## 3. Abschnitt:[^53] Stellenmeldepflicht bei über dem Durchschnitt liegender Arbeitslosigkeit
 
-###### Art. 53a Schwellenwert und Liste der betroffenen Berufe (Art. 21a Abs. 3 AIG)
+###### Art. 53a[^54] Schwellenwert (Art. 21a Abs. 3 AIG)
 
-<sup>1</sup> Die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 AIG gilt in denjenigen Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert von 5 Prozent erreicht oder überschreitet. Der Schwellenwert gilt als erreicht oder überschritten, wenn die Arbeitslosenquote ihn im Durchschnitt des vierten Quartals des Vorjahres und der ersten drei Quartale des laufenden Jahres erreicht oder überschritten hat.[^54]
+<sup>1</sup> Die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 AIG gilt in denjenigen Berufsarten nach der Schweizer Berufsnomenklatur[^55], in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert von 5 Prozent erreicht oder überschreitet. Der Schwellenwert gilt als erreicht oder überschritten, wenn die Arbeitslosenquote ihn im Durchschnitt des vierten Quartals des Vorjahres und der ersten drei Quartale des laufenden Jahres erreicht oder überschritten hat.
 
-<sup>2</sup> Die Berechnung der Arbeitslosenquote basiert auf der Arbeitsmarktstatistik des SECO. Die Arbeitslosenquote errechnet sich aus dem Quotienten aus der Anzahl der bei der öffentlichen Arbeitsvermittlung registrierten Arbeitslosen und der Anzahl der Erwerbstätigen.
-
-<sup>3</sup> Die Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert erreicht oder überschreitet, werden vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung jährlich im vierten Quartal für das Folgejahr festgelegt.[^55]
+<sup>2</sup> Die Arbeitslosenquote basiert auf der Arbeitsmarktstatistik des SECO. Sie entspricht dem Quotienten aus der Anzahl der bei der öffentlichen Arbeitsvermittlung registrierten Arbeitslosen und der Anzahl der Erwerbstätigen.
 
 ###### Art. 53b Stellenmeldung und Informationsbeschränkung (Art. 21a Abs. 3 AIG)
 
@@ -698,15 +696,22 @@ Zusätzlich zur Ausnahme nach Artikel 21*a* Absatz 5 AIG müssen offene Stellen 
 
 <sup>2</sup> Absatz 1 Buchstabe a gilt nicht für Verleiher.
 
-###### Art. 53e Antragsrecht der Kantone (Art. 21a Abs. 7 AIG)
+###### Art. 53e[^60] Antragsrecht der Kantone (Art.21a Abs. 7 AIG)
 
-<sup>1</sup> Ein Kanton kann für sein Kantonsgebiet Antrag stellen auf Einführung der Stellenmeldepflicht nach den Artikeln 53*a*–53*d* in einer Berufsart, in der die Arbeitslosenquote in seinem Kantonsgebiet den Schwellenwert erreicht oder überschreitet.
+<sup>1</sup> Ein Kanton kann beim Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) beantragen, dass eine Berufsart, in der die Arbeitslosenquote den Schwellenwert auf seinem Kantonsgebiet erreicht oder überschreitet, ebenfalls der Stellenmeldepflicht unterstellt wird.
 
-<sup>2</sup> Die Kantone können Anträge nach Absatz 1 gemeinsam stellen, wenn auf ihren Kantonsgebieten die Voraussetzungen dafür erfüllt sind.
+<sup>2</sup> Mehrere Kantone können gemeinsam einen Antrag stellen, wenn auf ihren Kantonsgebieten die Voraussetzungen dafür erfüllt sind.
 
 <sup>3</sup> Die Stellenmeldepflicht wird jeweils auf ein Jahr befristet.
 
-## 4. Abschnitt: Ausbildung und Zusammenarbeit[^60]
+###### Art. 53f[^61] Liste der Berufsarten
+
+Das WBF legt jährlich im vierten Quartal für das Folgejahr fest:
+
+- a. die Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert erreicht oder überschreitet;
+- b. die Berufsarten, in denen die kantonale Arbeitslosenquote den Schwellenwert erreicht oder überschreitet und für die das WBF den entsprechenden Antrag nach Artikel 53*e*gutgeheissen hat.
+
+## 4. Abschnitt: Ausbildung und Zusammenarbeit[^62]
 
 ###### Art. 54 Ausbildung (Art. 31 Abs. 4 AVG)
 
@@ -714,31 +719,31 @@ Zusätzlich zur Ausnahme nach Artikel 21*a* Absatz 5 AIG müssen offene Stellen 
 
 <sup>2</sup> Das SECO kann entsprechende Kurse ganz oder teilweise finanzieren. Als Kurskosten gelten auch Auslagen für die Projektierung der Kurse.
 
-###### Art. 55[^61]
+###### Art. 55[^63]
 
 ###### Art. 56 Zusammenarbeit der Arbeitsmarktbehörden mit anderen Amtsstellen (Art. 33 Abs. 1 und 3 AVG)
 
-<sup>1</sup> Alle auf dem Gebiet der Arbeitsvermittlung tätigen Amtsstellen koordinieren ihre Tätigkeit mit den Arbeitsmarktbehörden. Insbesondere wirken sie darauf hin, dass sich auf dem Arbeitsmarkt vermittlungsfähige und vermittlungswillige Arbeitslose auch bei der dafür zuständigen Amtsstelle melden.[^62]
+<sup>1</sup> Alle auf dem Gebiet der Arbeitsvermittlung tätigen Amtsstellen koordinieren ihre Tätigkeit mit den Arbeitsmarktbehörden. Insbesondere wirken sie darauf hin, dass sich auf dem Arbeitsmarkt vermittlungsfähige und vermittlungswillige Arbeitslose auch bei der dafür zuständigen Amtsstelle melden.[^64]
 
-<sup>2</sup> Die zuständige Amtsstelle entscheidet über die Vermittlungsfähigkeit in Zusammenwirkung mit den andern Amtsstellen. Konflikte betreffend die Zuständigkeit der Arbeitsmarktbehörden oder der Organe der Invalidenversicherung werden den zuständigen Bundesämtern zum Entscheid unterbreitet.[^63]
+<sup>2</sup> Die zuständige Amtsstelle entscheidet über die Vermittlungsfähigkeit in Zusammenwirkung mit den andern Amtsstellen. Konflikte betreffend die Zuständigkeit der Arbeitsmarktbehörden oder der Organe der Invalidenversicherung werden den zuständigen Bundesämtern zum Entscheid unterbreitet.[^65]
 
 <sup>3</sup> Die kantonalen Amtsstellen, welche in der Arbeitsvermittlung tätig sind, organisieren ihre Zusammenarbeit im Einvernehmen mit den entsprechenden Bundesämtern.
 
-## 5. Abschnitt: Datenbearbeitung und Berichterstattung[^64]
+## 5. Abschnitt: Datenbearbeitung und Berichterstattung[^66]
 
-###### Art. 57[^65] Datenbekanntgabe (Art. 34a AVG)
+###### Art. 57[^67] Datenbekanntgabe (Art. 34a AVG)
 
 Die Arbeitsmarktbehörden dürfen Stellensuchenden von Arbeitgebern gemeldete offene Stellen auch ohne deren ausdrückliche Einwilligung bekannt geben.
 
-###### Art. 57a[^66] Kosten der Bekanntgabe und Publikation von Daten (Art. 34a AVG)
+###### Art. 57a[^68] Kosten der Bekanntgabe und Publikation von Daten (Art. 34a AVG)
 
-<sup>1</sup> In den Fällen nach Artikel 34*a* Absatz 4 AVG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Es gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^67].[^68]
+<sup>1</sup> In den Fällen nach Artikel 34*a* Absatz 4 AVG wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Es gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^69].[^70]
 
 <sup>2</sup> Für Publikationen nach Artikel 34*a* Absatz 3 AVG wird eine kostendeckende Gebühr erhoben.
 
 <sup>3</sup> Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus anderen wichtigen Gründen ermässigt oder erlassen werden.
 
-###### Art. 58[^69] Auskunftsrecht der betroffenen Person (Art. 34a, 34b und 35 AVG)
+###### Art. 58[^71] Auskunftsrecht der betroffenen Person (Art. 34a, 34b und 35 AVG)
 
 <sup>1</sup>
 
@@ -760,7 +765,7 @@ Eine betroffene Person kann von den Stellen, welche die Daten bearbeiten, verlan
 
 <sup>4</sup> Eine Berichtigung, Ergänzung oder Vernichtung von Daten ist auch denjenigen Stellen mitzuteilen, an welche die Daten weitergegeben werden, sowie weiteren Stellen, wenn es die betroffene Person wünscht.
 
-###### Art. 58a[^70] Datenbekanntgabe an private Arbeitsvermittler (Art. 35a Abs. 2 AVG)
+###### Art. 58a[^72] Datenbekanntgabe an private Arbeitsvermittler (Art. 35a Abs. 2 AVG)
 
 Den privaten Arbeitsvermittlern dürfen aus dem Informationssystem keine Daten im Sinne von Artikel 33*a* Absatz 2 AVG zur Verfügung gestellt werden.
 
@@ -770,7 +775,7 @@ Den privaten Arbeitsvermittlern dürfen aus dem Informationssystem keine Daten i
 
 <sup>2</sup> Die kantonalen Arbeitsämter leiten die Resultate an das SECO weiter. Dieses stellt ein einheitliches Vorgehen sicher und publiziert die Resultate.
 
-###### Art. 59a[^71] Verzeichnis der bewilligten, privaten Vermittlungs- und <br>Verleihbetriebe (Art. 35b AVG)
+###### Art. 59a[^73] Verzeichnis der bewilligten, privaten Vermittlungs- und <br>Verleihbetriebe (Art. 35b AVG)
 
 Mit Ausnahme der Daten nach Artikel 35*b* Absatz 2 AVG kann das Verzeichnis der Öffentlichkeit über Internet oder als Druckerzeugnis bekannt gegeben werden.
 
@@ -785,7 +790,7 @@ Die kantonalen Arbeitsämter berichten dem SECO:
 
 <sup>2</sup> Das SECO erlässt Richtlinien über die Berichterstattung.
 
-###### Art. 61[^72]
+###### Art. 61[^74]
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -793,11 +798,11 @@ Die kantonalen Arbeitsämter berichten dem SECO:
 
 Das SECO beaufsichtigt den Vollzug dieser Verordnung.
 
-###### Art. 63[^73] Übergangsbestimmung zur Änderung vom 8. Dezember 2017
+###### Art. 63[^75] Übergangsbestimmung zur Änderung vom 8. Dezember 2017
 
 Vom 1. Juli 2018 bis zum 31. Dezember 2019 gilt abweichend von Artikel 53*a* Absatz 1 die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 AIG in denjenigen Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert von 8 Prozent erreicht oder überschreitet.
 
-###### Art. 63a[^74] Übergangsbestimmung zur Änderung vom 23. Mai 2018
+###### Art. 63a[^76] Übergangsbestimmung zur Änderung vom 23. Mai 2018
 
 Die Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert nach Artikel 53*a* Absatz 1 erreicht oder überschreitet, werden für die Dauer vom 1. Juli 2018 bis zum 31. Dezember 2019 in Abweichung von Artikel 53*a* Absatz 3 im zweiten Quartal 2018 festgelegt.
 
@@ -858,24 +863,26 @@ Diese Verordnung tritt am 1. Juli 1991 in Kraft.
 [^51]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
 [^52]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
 [^53]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841 1387).
-[^54]: Fassung gemäss Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
-[^55]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
+[^54]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 402).
+[^55]: www.statistik.admin.ch > Statistiken finden > 03 Arbeit und Erwerb > Nomenklaturen > Schweizer Berufsnomenklatur CH-ISCO-19.
 [^56]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^57]: Eingefügt durch Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^58]: Aufgehoben durch Anhang der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
 [^59]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^60]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^61]: Aufgehoben durch Ziff. I der V vom 8. Dez. 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 841).
-[^62]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
-[^63]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
-[^64]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^65]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^66]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^67]: SR 172.041.1
-[^68]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
-[^69]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^70]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^71]: Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^72]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006 (AS 2006 5).
-[^73]: Fassung gemäss Ziff. I der V des vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^74]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
+[^60]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 402).
+[^61]: Eingefügt durch Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 402).
+[^62]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^63]: Aufgehoben durch Ziff. I der V vom 8. Dez. 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 841).
+[^64]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
+[^65]: Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999 (AS 1999 2711).
+[^66]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^67]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^68]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^69]: SR 172.041.1
+[^70]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
+[^71]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^72]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^73]: Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^74]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006 (AS 2006 5).
+[^75]: Fassung gemäss Ziff. I der V des vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^76]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
