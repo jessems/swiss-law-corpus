@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.10"
 title: "Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201880/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17636"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Krankenversicherung (TG KVV)
-vom 20. Dezember 2011 (Stand 1. Januar 2021)
+vom 20. Dezember 2011 (Stand 1. Oktober 2021)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -374,7 +374,7 @@ TG KVV
 Festlegung der Normkostenbeiträge
 
 Für die Abgeltung der Pflegerestkosten im Pflegeheim gelten die pauschalierten
-Normkostenbeiträge gemäss Anhang. *
+Normkostenbeiträge gemäss Anhang 1. *
 1
 
 § 31
@@ -984,6 +984,22 @@ Fehlendes Bedarfserfassungssystem
 1 Leistungserbringer ohne zugelassenes Bedarfsabklärungssystem sind bis zu dessen
 Einführung nicht zur Geltendmachung der Restkostenfinanzierung berechtigt.
 § 75–76 * …
+§ 77 *
+
+Übergangsbestimmung zur Aufhebung der Normkostenbeiträge für die
+Abgeltung von ärztlich verordneten und durch Pflegefachpersonen in
+Pflegeheimen angewendeten Mitteln und Gegenstände (Anhang 2)
+1 Die effektiven Aufwendungen für von der Ärztin oder dem Arzt verordnete Mittel
+und Gegenstände, die der Untersuchung oder Behandlung dienen und für die noch
+keine Vergütung in der Mittel- und Gegenständeliste festgelegt ist, werden bis zum
+30. September 2022 im Rahmen der Restfinanzierung der Pflegekosten getragen.
+2 Aufwendungen für in einem Pflegeheim einer kantonalen Pflegeheimliste angewendete Mittel und Gegenstände gemäss Absatz 1 können nach Kostengutsprache
+durch das Amt für Gesundheit gemäss den Regeln der Pflegefinanzierung bei der
+kantonalen Ausgleichskasse bis zum 30. September 2022 geltend gemacht werden.
+3 Für durch Pflegefachpersonen in der ambulanten Pflege angewendete Mittel und
+Gegenstände gemäss Absatz 1 können die effektiven Aufwendungen zusammen mit
+den Restkosten der Pflegeleistungen bei der Wohngemeinde bis zum 30. September
+2022 geltend gemacht werden.
 
 25
 
@@ -1499,6 +1515,7 @@ Titel 4.1.
 § 29
 § 29 Abs. 1
 § 30 Abs. 1
+§ 30 Abs. 1
 § 31 Abs. 3
 § 39
 § 39
@@ -1517,7 +1534,6 @@ Titel 4.1.
 § 44 Abs. 3
 § 44 Abs. 4
 § 44 Abs. 5
-§ 44a
 
 28
 
@@ -1551,6 +1567,7 @@ Beschluss
 11.12.2018
 11.12.2018
 05.12.2017
+05.10.2021
 24.10.2017
 02.10.2012
 30.06.2015
@@ -1569,7 +1586,6 @@ Beschluss
 03.12.2019
 03.12.2019
 03.12.2019
-30.06.2015
 
 Inkrafttreten
 01.04.2019
@@ -1599,6 +1615,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2018
+01.10.2021
 01.01.2018
 01.01.2013
 01.07.2015
@@ -1617,7 +1634,6 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.07.2015
 
 Änderung
 aufgehoben
@@ -1649,21 +1665,21 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -1695,6 +1711,7 @@ Amtsblatt
 50/2018
 50/2018
 49/2017
+40/2021
 43/2017
 40/2012
 27/2015
@@ -1713,13 +1730,13 @@ Amtsblatt
 49/2019
 49/2019
 49/2019
-27/2015
 
 832.10
 
 TG KVV
 
 Element
+§ 44a
 § 44b
 § 44c
 § 47 Abs. 1
@@ -1745,9 +1762,11 @@ Element
 § 69 Abs. 2
 § 75
 § 76
+§ 77
 Anhang 1
 
 Beschluss
+30.06.2015
 03.12.2019
 03.12.2019
 24.10.2017
@@ -1773,9 +1792,11 @@ Beschluss
 18.11.2014
 03.12.2019
 03.12.2019
+05.10.2021
 27.11.2012
 
 Inkrafttreten
+01.07.2015
 01.01.2020
 01.01.2020
 01.01.2018
@@ -1801,6 +1822,7 @@ Inkrafttreten
 01.01.2015
 01.01.2020
 01.01.2020
+01.10.2021
 01.01.2013
 
 Anhang 1
@@ -1863,6 +1885,7 @@ Anhang 2
 Änderung
 eingefügt
 eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -1886,6 +1909,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 Name und Inhalt
 geändert
 Name und Inhalt
@@ -1908,6 +1932,7 @@ geändert
 Inhalt geändert
 
 Amtsblatt
+27/2015
 49/2019
 49/2019
 43/2017
@@ -1933,6 +1958,7 @@ Amtsblatt
 47/2014
 49/2019
 49/2019
+40/2021
 48/2012
 39/2013
 39/2014
@@ -1948,6 +1974,26 @@ Amtsblatt
 36/2020
 
 29
+
+832.10
+Element
+Anhang 2
+
+30
+
+TG KVV
+
+Beschluss
+05.10.2021
+
+Inkrafttreten
+01.10.2021
+
+Änderung
+aufgehoben
+
+Amtsblatt
+40/2021
 
 832.10
 
@@ -2098,121 +2144,5 @@ Pflegeheimen stationär erbracht werden
 
 1) Entspricht der Einteilung gemäss Art. 7a Abs. 3 lit. a bis lit. l KLV.
 2) Entspricht den Beiträgen gemäss Art. 7a Abs. 3 KLV.
-
-1
-
-832.10
-
-TG KVV
-
-Anhang 2
-
-Normkostenbeitrag
-für Mittel und Gegenstände in Fr.
-
-Eigenanteil Versicherte an Mittel
-und Gegenstände
-in Fr.
-
-bis 20
-21 bis 40
-41 bis 60
-61 bis 80
-
-Anrechenbarer
-Beitrag für Mittel
-und Gegenstände
-in Fr.
-
-Pflegebedarf in Minuten1)
-RAI/RUG NH und
-BESA LK 2010
-kalibriert
-
-1
-2
-3
-4
-
-RAI/RUG NHStufe
-
-Stufe 1)
-
-Normkostenbeiträge gemäss § 30 für die Abgeltung von ärztlich
-verordneten und durch Pflegefachpersonen in Pflegeheimen angewendeten Mitteln und Gegenständen
-
-PA0
-0.50
-0.50
-0.00
-PA1
-0.50
-0.00
-0.50
-BA1; PA2
-1.60
-0.00
-1.60
-IA1; BA2; PB1;
-1.60
-0.00
-1.60
-PB2
-5
-81 bis 100 BB1; CA1; IB1;
-2.30
-0.00
-2.30
-PC1
-6
-101 bis 120
-BB2; PC2; IA2
-2.30
-0.00
-2.30
-7
-121 bis 140
-IB2; CA2; PD1
-2.70
-0.00
-2.70
-8
-141 bis 160 PD2; CB1; RMA;
-3.00
-0.00
-3.00
-RLA; CB2; SSA
-9
-161 bis 180 RMB; CC1; SSB;
-3.00
-0.00
-3.00
-PE1; RLB; CC2
-10
-181 bis 200
-PE2; SE1
-3.00
-0.00
-3.00
-11
-201 bis 220
-SSC
-3.00
-0.00
-3.00
-12
-mehr als 220
-RMC; SE2; SE3
-3.00
-0.00
-3.00
-Die effektiven Aufwendungen für von der Ärztin oder vom Arzt verordnete Mittel
-und Gegenstände ausserhalb der MiGeL-Gruppen 2) 03, 14, 15, 35 sowie 99 können
-von den Pflegeheimen zusätzlich zum MiGeL-Höchstpreis2) abzüglich 20 % abgerechnet werden. In der Rechnung sind die MiGeL-Nummer, die Bezeichnung, die
-Menge und der Betrag aufzuführen.
-
-1) Entspricht der Einteilung gemäss Art. 7a Abs. 3 lit. a bis lit. l KLV.
-
-2) Entspricht der Einteilung der Mittel- und Gegenständeliste (MiGeL) gemäss Anhang 2 KLV.
 
 1
