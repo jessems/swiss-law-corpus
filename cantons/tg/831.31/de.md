@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192930/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/211103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung * (TG ELV)
-vom 11. Dezember 2007 (Stand 1. Januar 2021)
+vom 11. Dezember 2007 (Stand 1. Oktober 2021)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -22,8 +22,9 @@ Zeitlich massgebende Kosten
 1 Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem
 die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt
 sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
-2 Die kantonale Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen. Vorbehalten bleibt Absatz 3.
-3 Fällt die jährliche Ergänzungsleistung (EL) für Berechtigte oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Absatz 1 zu erfolgen.
+2 Die kantonale Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen. Vorbehalten bleibt Abs. 3.
+3 Fällt die jährliche Ergänzungsleistung (EL) für Berechtigte oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Abs. 1
+zu erfolgen.
 § 2
 Kosten im Ausland
 1 Im Ausland entstandene Krankheits- und Behinderungskosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder
@@ -33,11 +34,9 @@ können.
 § 3
 Kostenbeteiligung in der Krankenversicherung
 1 Ungeachtet der gewählten Franchise wird höchstens eine Kostenbeteiligung im
-Rahmen von Artikel 103 der Verordnung über die Krankenversicherung (KVV) 1)
-vergütet.
+Rahmen von Art. 103 der Verordnung über die Krankenversicherung (KVV) 1) vergütet.
 2 Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach
-Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung (KVG) 2)
-nicht vergütet. *
+Art. 64 Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) 2) nicht vergütet. *
 
 1)
 2)
@@ -63,7 +62,7 @@ für einen Notfalltransport in der Schweiz;
 für eine notwendige Verlegung;
 3. * für den Transport zum nächstgelegenen medizinischen Behandlungsort;
 4. * für den Transport zur nächstgelegenen Tagesstruktur nach § 12.
-2 Für den Transport nach Absatz 1 Ziffern 3 und 4 werden nur die Kosten vergütet,
+2 Für den Transport nach Abs. 1 Ziff. 3 und Ziff. 4 werden nur die Kosten vergütet,
 die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. *
 3 Ist der versicherten Person wegen ihrer Krankheit oder Behinderung die Benützung
 der öffentlichen Transportmittel nicht möglich, werden die Kosten eines anderen,
@@ -92,7 +91,7 @@ TG ELV
 2. Heim-, Spital- oder Kuraufenthalte
 § 5b *
 Anerkannte Heime
-1 Anerkannte Heime im Kanton Thurgau im Sinne von Artikel 25a Absatz 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)1) sind:
+1 Anerkannte Heime im Kanton Thurgau im Sinne von Art. 25a Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)1) sind:
 1.
 Einrichtungen, die auf der Spitalliste gemäss § 29 TG KVG 2) und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über
 die Krankenversicherung3) aufgeführt sind;
@@ -102,10 +101,9 @@ Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffe
 Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss
 § 6c SHG;
 4.
-Einrichtungen mit Betriebsbewilligung gemäss Artikel 13 Absatz 1 Buchstabe
-a der Verordnung über die Aufnahme von Pflegekindern (PAVO)5);
+Einrichtungen mit Betriebsbewilligung gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (PAVO)5);
 5.
-Pflegefamilien mit Bewilligung gemäss Artikel 4 PAVO;
+Pflegefamilien mit Bewilligung gemäss Art. 4 PAVO;
 6.
 Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des
 Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung,
@@ -172,7 +170,7 @@ stand.
 § 8
 Verpflegungsbeitrag
 1 Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die
-Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung1).
+Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung1).
 
 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
 § 9
@@ -241,13 +239,14 @@ TG ELV
 Tagesstätten und andere anerkannte ambulante Organisationen *
 
 Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von
-Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zu sammenhängenden Stunden mit höchstens Fr. 50 und ab fünf zusammenhängenden
-Stunden mit höchstens Fr. 100 pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist. *
+Art. 3 Abs. 1 lit. c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50 und ab fünf zusammenhängenden Stunden mit
+höchstens Fr. 100 pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung im
+Einzelfall ärztlich bescheinigt ist. *
 2 Keine Kosten werden vergütet:
 1.
 bei Beschäftigung mit einer Entlöhnung von über Fr. 100 pro Monat;
 2.
-bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2).
+bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2).
 1
 
 § 12a * Anerkannte gemeinnützige Entlastungsdienste
@@ -295,14 +294,13 @@ Menschen (Pflegeheime) erfüllt und
 die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist.
 § 15
 Anrechnung der Hilflosenentschädigung
-1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG1), so
-wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den
-Pflege- und Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag
-nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
+1 Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG1), so wird die
+Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflegeund Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag nach
+Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten werden.
 2 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
 angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
 von den Kosten abgezogen.
-3 Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2 sinngemäss.
+3 Bei Anwendung von Art. 14 Abs. 5 ELG gelten Abs. 1 und Abs. 2 sinngemäss.
 
 4. Hilfsmittel
 § 16
@@ -323,6 +321,7 @@ die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
 Altersversicherung aufgeführt sind und
 2.
 an welche die AHV einen Kostenbeitrag geleistet hat.
+
 1)
 
 SR 831.30
@@ -330,16 +329,38 @@ SR 831.30
 7
 
 831.31
-§ 17
+§ 16a *
 
 TG ELV
 
-Leihweise Abgabe
+Mittel und Gegenstände
 
-Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
-von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
+Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem
+Höchstvergütungsbetrag Pflege (HVB Pflege) von ärztlich angeordneten Mitteln und
+Gegenständen, die
+1.
+Untersuchungen und Behandlungen dienen,
+2.
+in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 der Krankenpflege-Leistungsverordnung [KLV]1)) gelistet sind und
+3.
+durch anerkannte ambulante Organisationen im Sinne von § 9 oder Pflegeheime im Sinne der kantonalen Pflegeheimliste abgegeben oder durch Pflegefachpersonen in ihrer beruflichen Tätigkeit angewendet werden.
+2 Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem
+Höchstvergütungsbetrag Selbstanwendung (HVB Selbstanwendung) von ärztlich
+angeordneten Mitteln und Gegenständen, die
+1.
+Untersuchungen und Behandlungen dienen,
+2.
+in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 KLV) gelistet sind
+und
+3.
+durch eine Abgabestelle nach Art. 55 KVV zur Selbstanwendung abgegeben
+werden.
 1
 
+§ 17
+Leihweise Abgabe
+1 Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
+von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
 § 18
 Reparaturen, Anpassungen und Erneuerungen
 1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten
@@ -348,6 +369,16 @@ sinngemäss die Vorschriften der Invalidenversicherung.
 Verhältnis zu Leistungen anderer Versicherungen
 1 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
 aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden.
+
+1)
+
+8
+
+SR 832.112.31
+
+831.31
+
+TG ELV
 
 5. Andere Vergütungen
 § 20
@@ -366,20 +397,10 @@ Diäten
 weder in einem Heim noch Spital leben, werden mit höchstens Fr. 2'400 pro Jahr
 vergütet.
 
-8
+6. … *
+§ 22 *
 
-TG ELV
-
-831.31
-
-6. Schlussbestimmung
-§ 22
-Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 2008 in Kraft.1)
-
-1)
-
-vom Bund genehmigt am 10. März 2008.
+…
 
 9
 
@@ -667,6 +688,9 @@ Element
 § 14 Abs. 2
 § 14 Abs. 2
 § 14a
+§ 16a
+Titel 6.
+§ 22
 
 Beschluss
 27.11.2012
@@ -734,6 +758,9 @@ eingefügt
 14.12.2010
 05.12.2017
 05.12.2017
+05.10.2021
+05.10.2021
+05.10.2021
 
 01.01.2013
 01.01.2016
@@ -769,6 +796,9 @@ eingefügt
 01.01.2011
 01.01.2018
 01.01.2018
+01.10.2021
+01.10.2021
+01.10.2021
 
 eingefügt
 geändert
@@ -804,6 +834,9 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 48/2012
 46/2015
@@ -839,5 +872,8 @@ eingefügt
 50/2010
 49/2017
 49/2017
+40/2021
+40/2021
+40/2021
 
 11
