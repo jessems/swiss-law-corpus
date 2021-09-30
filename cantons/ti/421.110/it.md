@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "421.110"
 title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli istituti di ricerca"
 lang: "it"
-version: "2020-10-16"
-source: "https://www.lexfind.ch/tolv/191489/it"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209084/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
@@ -28,6 +28,11 @@ Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipar
 competente per l’applicazione della legge sull’Università della Svizzera italiana, sulla Scuola
 universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 3 ottobre 1995 (di
 seguito legge) e del presente regolamento.
+Autorizzazione insegnamenti in altre lingue
+Art. 1a1 L’Università della Svizzera italiana e la Scuola universitaria professionale della Svizzera
+italiana sono tenute a presentare al Consiglio di Stato la richiesta di autorizzazione per corsi di
+laurea bachelor e master che prevedono più di 1/3 dei crediti ECTS erogati in lingue diverse
+dall’italiano. Il Consiglio di Stato risponde entro due mesi dalla richiesta.
 Capitolo secondo
 Università della Svizzera italiana (USI) e Scuola universitaria professionale
 della Svizzera italiana (SUPSI)
@@ -55,22 +60,21 @@ membri e coordina le linee strategiche della politica universitaria cantonale, n
 competenze e dell’autonomia dei rispettivi organi decisionali.
 2La Divisione della cultura e degli studi universitari (di seguito DCSU) ne assume i compiti di
 segretariato.
-Rettore USI1
-Art. 3a2 Il rettore dell’USI viene designato dal Consiglio di Stato nel Consiglio dell’USI tra i membri
-di nomina governativa.
-Capitolo terzo
-Nota marginale modificata dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica:
-BU 2016, 340.
-2 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU 2016,
-340.
+
 1
 
+Art. introdotto dal R 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278.
 1
 
 421.110
+Art. 3a
+
+…2
+Capitolo terzo
 Affiliazione e associazione di enti terzi3
-Procedura di affiliazione4
-Art. 3b5 1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
+
+Procedura di affiliazione
+Art. 3b4 1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
 in prima istanza dal Consiglio dell’USI o dal Consiglio della SUPSI. In tale procedura il consiglio
 tiene conto dei requisiti di cui agli art. 13 e 16 della legge.
 2L’accordo di affiliazione per essere valido deve essere approvato preliminarmente dal Consiglio di
@@ -81,7 +85,7 @@ attraverso i contratti di prestazioni della scuola affiliante, che devono essere
 I contributi cantonali sono versati in modo integrale dall’ente affiliante all’ente affiliato secondo
 quanto specificato nell’accordo di affiliazione.
 Procedura di associazione
-Art. 3c6 1L’associazione di un istituto pubblico o privato all’USI o alla SUPSI è valutata in prima
+Art. 3c5 1L’associazione di un istituto pubblico o privato all’USI o alla SUPSI è valutata in prima
 istanza dal Consiglio dell’USI o dal Consiglio della SUPSI tenendo conto dei requisiti di cui all’art.
 16 della legge o di requisiti equivalenti.
 2La proposta di associazione viene comunicata dal Consiglio dell’USI o dal Consiglio della SUPSI
@@ -90,7 +94,7 @@ al Consiglio di Stato, al quale spetta la ratifica definitiva.
 4Eventuali contributi cantonali vengono versati direttamente all’ente associato attraverso un
 contratto di prestazioni specifico.
 Capitolo quarto
-Protezione della denominazione7
+Protezione della denominazione6
 Denominazioni tutelate
 Art. 4
 Le denominazioni tutelate che necessitano di autorizzazione, inclusi i casi di declinazioni
@@ -102,7 +106,7 @@ c) ateneo;
 d) politecnico (sostantivo e aggettivo);
 e) alta scuola (o altre accezioni corrispondenti ai termini «Hochschule» oppure «haute école»);
 f) facoltà;
-g) …8
+g) …7
 Effetti dell’autorizzazione
 1È vietato usare le denominazioni tutelate senza autorizzazione da parte delle scuole e
 Art. 5
@@ -115,21 +119,21 @@ a) nella definizione principale;
 b) nelle definizioni secondarie;
 c) nel testo che definisce lo scopo nell’iscrizione a Registro di commercio;
 d) negli atti ufficiali e nella comunicazione a terzi (pubblicazioni, internet ecc.).
-Autorizzazione provvisoria
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-Nota marginale modificata dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica:
-BU 2016, 340.
-5 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU 2016,
+Art. abrogato dal R 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278; precedenti modifiche: BU 2016,
+340 e 415.
+3 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+4 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU 2016,
 340.
-6 Art. introdotto dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415.
-7 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-8 Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
-3
-4
+5 Art. introdotto dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415.
+6 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+7 Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
+2
 
 2
 
 421.110
+
+Autorizzazione provvisoria
 1L’autorizzazione provvisoria è concessa dal Consiglio di Stato quando l’autorità di
 Art. 6
 accreditamento o l’ente da essa delegato stabilisce l’entrata in materia dichiarando superato l’esame
@@ -139,7 +143,6 @@ motivi. A tal fine il titolare informa il Consiglio di Stato sullo stato della p
 3L’autorizzazione provvisoria è revocata se la decisione di accreditamento è negativa.
 4L’autorizzazione provvisoria deve essere esplicitamente dichiarata come tale nella comunicazione
 a terzi secondo la formulazione indicata nella decisione del Consiglio di Stato.
-
 Autorizzazione definitiva
 1L’autorizzazione definitiva è concessa dal Consiglio di Stato quando l’autorità di
 Art. 7
@@ -191,11 +194,12 @@ status di accreditamento;
 c) chiede alle scuole o agli istituti l’immediata rettifica delle informazioni non chiare, errate o
 ingannevoli fornite a terzi;
 d) segnala all’autorità penale i casi di cui all’art. 14 cpv. 10 della legge.
-Capitolo quinto
 3
 
 421.110
-Istituti di ricerca9
+
+Capitolo quinto
+Istituti di ricerca8
 Modalità per i contributi
 1I contributi di cui all’art. 16 cpv. 3 della legge possono essere erogati:
 Art. 13
@@ -205,7 +209,7 @@ possibile definire un contributo di gestione annuo;
 c) come capitale di avvio per un progetto di polo di competenza definito dal Consiglio di Stato.
 2I contributi di cui al cpv. 1 lett. a) e b) sono riservati agli istituti che adempiono ai requisiti dell’art.
 16 cpv. 2 della legge e che non ricevono altri finanziamenti cantonali. La verifica compete alla DCSU.
-3…10
+3…9
 Sviluppo della ricerca e di poli scientifici di competenze
 Art. 14
 Per finanziare i contributi previsti all’art. 13 cpv. 1 lett. a) e c) il Cantone può avvalersi di
@@ -215,14 +219,13 @@ Art. 15
 La valorizzazione dei risultati della ricerca deve essere prevista espressamente dallo
 statuto dell’Istituto che richiede i contributi cantonali.
 Capitolo sesto
-Contenzioso11
-Autorità di ricorso
+…10
 Art. 16
-Oltre a quanto previsto dagli art. 11a e 14 della legge, contro tutte le decisioni emanate
-in ultima istanza dagli organi o dalle autorità dell’USI o della SUPSI nonché dal Consiglio di Stato in
-applicazione della legge e del regolamento, è dato ricorso al Tribunale cantonale amministrativo.
+
+…11
 Capitolo settimo
 Contributi cantonali ai cantoni universitari12
+
 Pagamento dei contributi
 Art. 16a13 I pagamenti ai Cantoni universitari dei contributi del Cantone Ticino previsti dall’accordo
 intercantonale sulle università e dall’accordo intercantonale sulle scuole universitarie professionali
@@ -244,16 +247,17 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 ed entra immediatamente in vigore.15
 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
 Cpv. abrogato dal R 14.10.2020; in vigore dal 16.10.2020 - BU 2020, 304.
-11 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+10 Titolo abrogato dal R 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278; precedente modifica: BU 2016,
+340.
+11 Art. abrogato dal 30.9.2021; in vigore dal 1.10.2021 - BU 2021, 278.
 12 Titolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80; precedente modifica: BU 2016,
 340.
 13 Art. modificato dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 281; precedente modifica: BU 2017,
 80.
 14 Capitolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80.
 15 Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
+8
 9
-
-10
 
 4
 
