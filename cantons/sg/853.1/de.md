@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.1"
 title: "Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/185050/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15318"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Gesetz
 über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel
 sowie deren Lebensräume (Jagdgesetz)
-vom 17. November 1994 (Stand 1. April 2016)
+vom 17. November 1994 (Stand 1. Oktober 2021)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 6. Juli 19931 Kenntnis genommen
@@ -732,22 +732,82 @@ Wildernde Hunde und verwilderte Hauskatzen können beseitigt werden.
 
 Die Regierung regelt die Einzelheiten durch Verordnung. 12
 
-Art. 41
+Art. 41*
 
-b) Anlagen
-
-Anlagen, insbesondere unnötige Zäune, werden verboten oder beseitigt, wenn sie
-den Lebensraum unverhältnismässig stören.*
-1
-
-Bei Anlagen, die im Wald liegen oder die Zugänglichkeit des Waldes für die Allgemeinheit einschränken, verfügt die für den Wald zuständige Stelle des Kantons.*
-2
+…
 
 Art. 41bis*
 
 …
 
 Art. 41quater* …
+Art. 41quinquies* b) Zäune
+1. Zulässigkeit im Allgemeinen
+Zäune im Lebensraum wildlebender Tiere sind unzulässig, wenn sie den Lebensraum unverhältnismässig stören.
+1
+
+Wird ein Zaun dauerhaft nicht mehr benötigt, gilt er ungeachtet einer früher erteilten Bewilligung als unzulässig.
+2
+
+Art. 41sexies* 2. Anforderungen im Allgemeinen
+Der Zaun:
+a) ist für wildlebende Tiere gut sichtbar;
+b) wird ausreichend unterhalten;
+c) steht nur unter Strom, solange sich in der eingezäunten Fläche Nutztiere befinden oder solange Spezialkulturen oder Ackerkulturen vor Schädigungen
+geschützt werden;
+d) wird abgeräumt, sobald er dauerhaft nicht mehr benötigt wird.
+1
+
+Schränkt der Zaun die Zugänglichkeit des Waldes dauerhaft ein, werden Durchgänge für wildlebende Tiere eingerichtet.
+2
+
+Die Pflichten nach Abs. 1 und 2 dieser Bestimmung erfüllt, wer den Zaun nutzt
+oder wer Eigentümerin oder Eigentümer des Grundstücks ist, auf dem sich der
+Zaun befindet.
+3
+
+12
+
+12
+
+JV, sGS 853.11.
+
+853.1
+Art. 41septies* 3. zusätzliche Bestimmungen für Zäune aus Stacheldraht
+Neuanlagen aus Stacheldraht und ähnlichen spitzen oder scharfkantigen Materialien sind verboten.
+1
+
+Zäune und Absperrungen aus Stacheldraht und ähnlichen spitzen oder scharfkantigen Materialien sind ausserhalb des Sömmerungsgebietes verboten.
+2
+
+Ausgenommen sind Zäune und Absperrungen zu polizeilichen oder militärischen Zwecken und zum Schutz von Einzelobjekten.
+3
+
+Zäune aus Stacheldraht oder ähnlichen spitzen oder scharfkantigen Materialien
+sind ausserhalb der Sömmerungszeit abzulegen.
+4
+
+Im Sömmerungsgebiet sind Zäune aus Stacheldraht und ähnlichen spitzen oder
+scharfkantigen Materialien nur für die Einzäunung oder Sicherung von Rindviehweiden zulässig.
+5
+
+Art. 41octies* 4. zusätzliche Bestimmungen für flexible Weidenetze
+Wer ein flexibles Weidenetz nutzt:
+a) kontrolliert regelmässig, ob sich ein wildlebendes Tier im Weidenetz verfangen hat, und meldet ein verfangenes Tier unverzüglich der Jagdgesellschaft
+oder der Wildhut;
+b) stellt das Weidenetz frühestens acht Tage vor Weidebeginn auf und räumt es
+ab, sobald es nicht mehr genutzt wird, spätestens acht Tage nach der letzten
+Beweidung der eingezäunten Fläche.
+1
+
+Art. 41nonies* 5. Vollzug
+Die zuständige Stelle des Kantons ordnet die Beseitigung eines unzulässigen oder
+verbotenen Zauns an.
+1
+
+Sie kann bei einem Zaun, der die Zugänglichkeit des Waldes einschränkt, das
+Einrichten von Durchgängen für wildlebende Tiere anordnen.
+2
 
 VII. Jagdplanung und Jagdbetrieb
 Art. 42*
@@ -763,6 +823,9 @@ Die zuständige Stelle des Kantons erlässt in regelmässigen Abständen die Jag
 Die Jagdplanung hat zum Ziel, den Wildbestand quantitativ und qualitativ zu regulieren sowie eine angemessene jagdliche Nutzung sicherzustellen.*
 2
 
+13
+
+853.1
 Sie orientiert sich an wildbiologischen Grundsätzen, an der Lebensraumkapazität, an der Wildschadensituation und am Tierschutz.*
 3
 
@@ -777,13 +840,6 @@ b) Grundsätze der Bestandesbewirtschaftung;
 c) Jagdbetrieb und Jagdzeiten.
 1
 
-12
-
-12
-
-JV, sGS 853.11.
-
-853.1
 Art. 44*
 
 2. Vorschriften für Revier und Hegegebiet
@@ -835,6 +891,9 @@ Einrichtung bewilligen, soweit diese für die Jagdausübung unerlässlich und de
 Eingriff in das Grundeigentum verhältnismässig ist.*
 2
 
+14
+
+853.1
 3
 
 Vorbehalten bleiben erforderliche weitere Bewilligungen.*
@@ -845,10 +904,6 @@ Art. 48bis*
 d) am öffentlichen Ruhetag
 
 Am öffentlichen Ruhetag ist die Jagd untersagt.
-
-13
-
-853.1
 
 VIII. Wildschaden
 …*
@@ -901,9 +956,9 @@ Art. 51*
 
 13
 
-14
-
 Art. 2, 5 und 7 des eidg Jagdgesetzes vom 20. Juni 1986, SR 922.0.
+
+15
 
 853.1
 …*
@@ -973,7 +1028,7 @@ Stelle des Kantons, ihre oder seine Stellvertretung sowie die weiteren Mitarbeit
 Wildhüterinnen und die Wildhüter.*
 1
 
-15
+16
 
 853.1
 2
@@ -1015,6 +1070,7 @@ Die Aufsichtsorgane erfüllen die Aufgaben nach eidgenössischer und kantonaler
 Jagdgesetzgebung, soweit keine anderen Vorschriften gelten, insbesondere:
 a) Beobachtung und Schutz des Lebensraumes, der Lebensgemeinschaft und der
 Wildbestände;
+abis)* Kontrolle von Zäunen im Lebensraum wildlebender Tiere und Meldung unzulässiger oder verbotener Zäune an die zuständige Stelle des Kantons;
 b) Kontrolle der Jagd;
 c) Bestandesregulierung nach Weisung der zuständigen Stelle des Kantons;
 d)* Abschuss von Tieren in dringenden Fällen durch die kantonale Wildhut oder
@@ -1031,7 +1087,7 @@ Die Aufsichtsorgane können bei begründetem Verdacht der Widerhandlung gegen ja
 Lebensräumen Personen anhalten und ihre Personalien feststellen.
 1
 
-16
+17
 
 853.1
 Den Organen der kantonalen Wildhut und den von der zuständigen Stelle des
@@ -1093,10 +1149,10 @@ der Jagd, der Forstwirtschaft, der Landwirtschaft, der politischen Gemeinden sow
 14
 15
 
+18
+
 Art. 12 Abs. 3 Satz 2 des eidg Jagdgesetzes vom 20. Juni 1986, SR 922.0.
 Volkswirtschaftsdepartement; Art. 21 Bst. bter GeschR, sGS 141.3.
-
-17
 
 853.1
 Art. 64*
@@ -1138,8 +1194,23 @@ Handel treibt;
 g)* gegen eine Bestimmung der Verordnung der Regierung oder der Jagdvorschriften der zuständigen Stelle des Kantons verstösst, wenn die Verordnung
 oder die Jagdvorschriften einen Verstoss gegen die Bestimmung ausdrücklich
 als strafbar bezeichnen.
+h)* einen verbotenen Zaun oder eine verbotene Absperrung aus Stacheldraht oder
+ähnlichen spitzen oder scharfkantigen Materialien erstellt oder nutzt;
+i)* einen Zaun oder eine Absperrung aus Stacheldraht oder ähnlichen spitzen
+oder scharfkantigen Materialien ausserhalb der Sömmerungszeit nicht ablegt;
+j)* als dinglich oder obligatorisch Berechtigte oder Berechtigter des Grundstücks,
+auf dem sich ein verbotener Zaun oder eine verbotene Absperrung befindet,
+nicht für die Beseitigung des Zauns oder der Absperrung sorgt;
+k)* als Nutzerin oder Nutzer eines flexiblen Weidenetzes ein verfangenes Tier
+nicht unverzüglich der Jagdgesellschaft oder der Wildhut meldet;
+l)* ein flexibles Weidenetz zu früh aufstellt oder zu spät abräumt;
 1
 
+19
+
+853.1
+m)* einen elektrischen Zaun entgegen Art. 41sexies Abs. 1 Bst. c dieses Erlasses unter
+Strom stehen lässt.
 2
 
 Versuch und Gehilfenschaft sind strafbar.
@@ -1152,16 +1223,6 @@ Strafurteile, die sich auf die eidgenössische oder kantonale Jagdgesetzgebung 1
 stützen, werden dem zuständigen Departement 17 mitgeteilt.
 1
 
-16
-17
-
-18
-
-Art. 17 und 18 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel
-(Jagdgesetz) vom 20. Juni 1986, SR 922.0, sowie Art. 65 dieses G.
-Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-
-853.1
 Art. 67*
 
 Einziehung
@@ -1210,6 +1271,26 @@ werden ab Neuvergabe der Reviere angewendet, ausgenommen beim Wechsel von
 Pächtern.
 2
 
+16
+17
+18
+19
+20
+21
+22
+
+20
+
+Art. 17 und 18 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel
+(Jagdgesetz) vom 20. Juni 1986, SR 922.0, sowie Art. 65 dieses G.
+Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+SR 311.0.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 14–33 (sGS 853.1).
+
+853.1
 3
 
 Die Pachtzinse werden auf Vollzugsbeginn dieses Gesetzes23 neu festgesetzt.
@@ -1226,25 +1307,6 @@ Die Jagdkasse wird bei Vollzugsbeginn dieses Gesetzes 24 aufgelöst.
 
 Der Kassabestand wird der Jagdrechnung gutgeschrieben.
 
-18
-19
-20
-21
-22
-23
-24
-
-SR 311.0.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 14–33 (sGS 853.1).
-1. Juni 1996.
-1. Juni 1996.
-
-19
-
-853.1
 Art. 74
 
 c) Jagdplanung
@@ -1277,17 +1339,30 @@ Die Regierung kann die am 31. März 2016 ablaufende Pachtdauer um höchstens
 zwei Jahre verlängern.
 3
 
+Art. 77*
+
+Übergangsbestimmungen des IV. Nachtrags vom 15. Juni 2021
+
+Der bei Vollzugsbeginn dieses Erlasses bestehende Zaun, der nach Art. 41 quinquies
+Abs. 2 und Art. 41septies dieses Erlasses verboten ist, muss innerhalb von vier Jahren
+ab Vollzugsbeginn dieses Erlasses abgeräumt werden.
+1
+
+23
+24
 25
 26
 27
 28
 
-20
-
+1. Juni 1996.
+1. Juni 1996.
 Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
 1. Juni 1996.
 1. Juni 1996.
 853.1.
+
+21
 
 853.1
 
@@ -1330,6 +1405,8 @@ Art. 11, Abs. 1
 Art. 11, Abs. 1, a)
 Art. 11, Abs. 1, b)
 Art. 11, Abs. 2
+
+22
 
 Änderungstyp
 Grunderlass
@@ -1499,8 +1576,6 @@ keine Angabe
 01.07.2015
 01.07.2015
 
-21
-
 853.1
 Bestimmung
 Art. 11, Abs. 3
@@ -1543,8 +1618,6 @@ Art. 25, Abs. 1
 Art. 25, Abs. 2
 Art. 25, Abs. 3
 Art. 26
-
-22
 
 Änderungstyp
 eingefügt
@@ -1726,6 +1799,8 @@ keine Angabe
 01.04.2016
 keine Angabe
 
+23
+
 853.1
 Bestimmung
 Art. 26
@@ -1767,6 +1842,8 @@ Art. 34
 Art. 34, Abs. 1
 Art. 34, Abs. 1, a)
 Art. 34, Abs. 1, b)
+
+24
 
 Änderungstyp
 Artikeltitel geändert
@@ -1948,8 +2025,6 @@ keine Angabe
 01.04.2016
 01.04.2016
 
-23
-
 853.1
 Bestimmung
 Art. 35
@@ -1969,11 +2044,17 @@ Art. 39, Abs. 1
 Art. 39, Abs. 1, d)
 Art. 39bis
 Art. 40
+Art. 41
 Art. 41, Abs. 1
 Art. 41, Abs. 2
 Art. 41bis
 Art. 41bis
 Art. 41quater
+Art. 41quinquies
+Art. 41sexies
+Art. 41septies
+Art. 41octies
+Art. 41nonies
 Art. 42
 Art. 42, Abs. 2
 Art. 42, Abs. 3
@@ -1989,14 +2070,6 @@ Art. 48bis
 Gliederungstitel 8.1.
 Art. 48ter
 Art. 49
-Art. 49
-Art. 49, Abs. 1
-Art. 49, Abs. 2
-Art. 49, Abs. 2, a)
-Art. 49, Abs. 2, b)
-Art. 49, Abs. 2, c)
-
-24
 
 Änderungstyp
 aufgehoben
@@ -2016,11 +2089,17 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2036,12 +2115,6 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 2015-063
@@ -2061,11 +2134,17 @@ nGS-Fundstelle
 2015-063
 2015-063
 39–123
+2021-056
 2015-063
 2015-063
 39–123
 2015-063
 39–123
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
 39–123
 2015-063
 2015-063
@@ -2081,7 +2160,6 @@ nGS-Fundstelle
 2015-063
 2015-063
 39–123
-2015-063
 
 Erlassdatum
 18.11.2014
@@ -2101,11 +2179,17 @@ Erlassdatum
 18.11.2014
 18.11.2014
 29.06.2004
+15.06.2021
 18.11.2014
 18.11.2014
 29.06.2004
 18.11.2014
 29.06.2004
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 29.06.2004
 18.11.2014
 18.11.2014
@@ -2121,7 +2205,6 @@ Erlassdatum
 18.11.2014
 18.11.2014
 29.06.2004
-18.11.2014
 
 Vollzugsbeginn
 01.04.2016
@@ -2141,11 +2224,17 @@ keine Angabe
 01.04.2016
 01.04.2016
 keine Angabe
+01.10.2021
 01.04.2016
 01.04.2016
 keine Angabe
 01.04.2016
 keine Angabe
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 keine Angabe
 01.04.2016
 01.04.2016
@@ -2161,28 +2250,17 @@ keine Angabe
 01.04.2016
 01.04.2016
 keine Angabe
-01.04.2016
 
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
+25
 
 853.1
 Bestimmung
+Art. 49
+Art. 49, Abs. 1
+Art. 49, Abs. 2
+Art. 49, Abs. 2, a)
+Art. 49, Abs. 2, b)
+Art. 49, Abs. 2, c)
 Art. 49, Abs. 2, 1.
 Art. 49, Abs. 2, 2.
 Art. 50
@@ -2217,197 +2295,199 @@ Art. 59
 Art. 59, Abs. 1
 Art. 59, Abs. 2
 Art. 59, Abs. 3
+
+26
+
+Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Artikeltitel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+2015-063
+
+Erlassdatum Vollzugsbeginn
+18.11.2014
+01.04.2016
+
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+39–123
+2015-063
+39–123
+2015-063
+2015-063
+39–123
+2015-063
+
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+29.06.2004
+18.11.2014
+29.06.2004
+18.11.2014
+18.11.2014
+29.06.2004
+18.11.2014
+
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+keine Angabe
+01.04.2016
+keine Angabe
+01.04.2016
+01.04.2016
+keine Angabe
+01.04.2016
+
+2015-063
+2015-063
+2015-063
+39–123
+2015-063
+2015-063
+
+18.11.2014
+18.11.2014
+18.11.2014
+29.06.2004
+18.11.2014
+18.11.2014
+
+01.04.2016
+01.04.2016
+01.04.2016
+keine Angabe
+01.04.2016
+01.04.2016
+
+2015-063
+39–123
+2015-063
+39–123
+2015-063
+39–123
+2015-063
+39–123
+2015-063
+2015-063
+39–123
+2015-063
+
+18.11.2014
+29.06.2004
+18.11.2014
+29.06.2004
+18.11.2014
+29.06.2004
+18.11.2014
+29.06.2004
+18.11.2014
+18.11.2014
+29.06.2004
+18.11.2014
+
+01.04.2016
+keine Angabe
+01.04.2016
+keine Angabe
+01.04.2016
+keine Angabe
+01.04.2016
+keine Angabe
+01.04.2016
+01.04.2016
+keine Angabe
+01.04.2016
+
+2015-063
+2015-063
+39–123
+2015-063
+
+18.11.2014
+18.11.2014
+29.06.2004
+18.11.2014
+
+01.04.2016
+01.04.2016
+keine Angabe
+01.04.2016
+
+2015-063
+2015-063
+2015-063
+
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.04.2016
+01.04.2016
+01.04.2016
+
+853.1
+Bestimmung
 Art. 60
 Art. 60, Abs. 1
 Art. 60, Abs. 2
 Art. 61
+Art. 61, Abs. 1, abis)
 Art. 61, Abs. 1, d)
 Art. 62
-
-Änderungstyp
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-Artikeltitel geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2015-063
-2015-063
-39–123
-2015-063
-39–123
-2015-063
-2015-063
-39–123
-2015-063
-
-Erlassdatum
-18.11.2014
-18.11.2014
-29.06.2004
-18.11.2014
-29.06.2004
-18.11.2014
-18.11.2014
-29.06.2004
-18.11.2014
-
-Vollzugsbeginn
-01.04.2016
-01.04.2016
-keine Angabe
-01.04.2016
-keine Angabe
-01.04.2016
-01.04.2016
-keine Angabe
-01.04.2016
-
-2015-063
-2015-063
-2015-063
-39–123
-2015-063
-2015-063
-
-18.11.2014
-18.11.2014
-18.11.2014
-29.06.2004
-18.11.2014
-18.11.2014
-
-01.04.2016
-01.04.2016
-01.04.2016
-keine Angabe
-01.04.2016
-01.04.2016
-
-2015-063
-39–123
-2015-063
-39–123
-2015-063
-39–123
-2015-063
-39–123
-2015-063
-2015-063
-39–123
-2015-063
-
-18.11.2014
-29.06.2004
-18.11.2014
-29.06.2004
-18.11.2014
-29.06.2004
-18.11.2014
-29.06.2004
-18.11.2014
-18.11.2014
-29.06.2004
-18.11.2014
-
-01.04.2016
-keine Angabe
-01.04.2016
-keine Angabe
-01.04.2016
-keine Angabe
-01.04.2016
-keine Angabe
-01.04.2016
-01.04.2016
-keine Angabe
-01.04.2016
-
-2015-063
-2015-063
-39–123
-2015-063
-
-18.11.2014
-18.11.2014
-29.06.2004
-18.11.2014
-
-01.04.2016
-01.04.2016
-keine Angabe
-01.04.2016
-
-2015-063
-2015-063
-2015-063
-39–123
-2015-063
-2015-063
-39–123
-2015-063
-39–123
-
-18.11.2014
-18.11.2014
-18.11.2014
-29.06.2004
-18.11.2014
-18.11.2014
-29.06.2004
-18.11.2014
-29.06.2004
-
-01.04.2016
-01.04.2016
-01.04.2016
-keine Angabe
-01.04.2016
-01.04.2016
-keine Angabe
-01.04.2016
-keine Angabe
-
-25
-
-853.1
-Bestimmung
 Art. 62, Abs. 2
 Art. 62, Abs. 2, b)
 Art. 62, Abs. 2, c)
@@ -2427,11 +2507,25 @@ Art. 65, Abs. 1, b)
 Art. 65, Abs. 1, e)
 Art. 65, Abs. 1, f)
 Art. 65, Abs. 1, g)
+Art. 65, Abs. 1, h)
+Art. 65, Abs. 1, i)
+Art. 65, Abs. 1, j)
+Art. 65, Abs. 1, k)
+Art. 65, Abs. 1, l)
+Art. 65, Abs. 1, m)
 Art. 67
 Art. 75
 Art. 76
+Art. 77
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -2451,11 +2545,25 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
 
 nGS-Fundstelle
+39–123
+2015-063
+2015-063
+39–123
+2021-056
+2015-063
+39–123
 2015-063
 2015-063
 2015-063
@@ -2463,6 +2571,13 @@ nGS-Fundstelle
 2015-063
 
 Erlassdatum
+29.06.2004
+18.11.2014
+18.11.2014
+29.06.2004
+15.06.2021
+18.11.2014
+29.06.2004
 18.11.2014
 18.11.2014
 18.11.2014
@@ -2470,6 +2585,13 @@ Erlassdatum
 18.11.2014
 
 Vollzugsbeginn
+keine Angabe
+01.04.2016
+01.04.2016
+keine Angabe
+01.10.2021
+01.04.2016
+keine Angabe
 01.04.2016
 01.04.2016
 01.04.2016
@@ -2490,9 +2612,16 @@ keine Angabe
 2015-063
 2015-063
 2015-063
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
 39–123
 39–123
 2015-063
+2021-056
 
 18.11.2014
 18.11.2014
@@ -2508,9 +2637,16 @@ keine Angabe
 18.11.2014
 18.11.2014
 18.11.2014
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 29.06.2004
 29.06.2004
 18.11.2014
+15.06.2021
 
 01.04.2016
 01.04.2016
@@ -2526,102 +2662,35 @@ keine Angabe
 01.04.2016
 01.04.2016
 01.04.2016
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 keine Angabe
 keine Angabe
 01.04.2016
+01.10.2021
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
 31–50
 35–9
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
-39–123
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 17.11.1994
-29.11.1998
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-29.06.2004
-
-26
-
-Vollzugsbeginn
 01.06.1996
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Erlass
+29.11.1998
+keine Angabe
 Art. 39
-Art. 1
-Art. 2
-Art. 7
-Art. 8
-Art. 15
-Art. 20
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 28
-Art. 29
-Art. 31
+
+27
 
 853.1
 Erlassdatum
@@ -2654,20 +2723,22 @@ Erlassdatum
 29.06.2004
 29.06.2004
 29.06.2004
-21.11.2006
-21.11.2006
-16.11.2010
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+29.06.2004
+
+28
 
 Vollzugsbeginn
 keine Angabe
@@ -2702,19 +2773,33 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.04.2016
-01.04.2016
-01.04.2016
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 1
+Art. 2
+Art. 7
+Art. 8
+Art. 15
+Art. 20
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 28
+Art. 29
+Art. 31
 Art. 32
 Art. 38
 Art. 38bis
@@ -2744,24 +2829,24 @@ Art. 63
 Art. 64
 Art. 67
 Art. 75
-Art. 37
-Art. 65
-Art. 45
-Art. 1, Abs. 1
-Art. 1, Abs. 1, f)
-Art. 1, Abs. 2
-Art. 3, Abs. 1
-Art. 3, Abs. 2
-Gliederungstitel 2.1.
-Art. 5, Abs. 1
-Art. 5, Abs. 2
-Art. 5, Abs. 3
-Art. 6
-Art. 7, Abs. 1
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -2788,23 +2873,23 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 nGS-Fundstelle
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
+39–123
 39–123
 39–123
 39–123
@@ -2834,37 +2919,63 @@ nGS-Fundstelle
 39–123
 39–123
 39–123
-42–30
-42–30
-47–82
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-
-27
 
 853.1
 Erlassdatum
+21.11.2006
+21.11.2006
+16.11.2010
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 18.11.2014
 18.11.2014
 18.11.2014
 18.11.2014
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+01.04.2016
+01.04.2016
+01.04.2016
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 
 Bestimmung
+Art. 37
+Art. 65
+Art. 45
+Art. 1, Abs. 1
+Art. 1, Abs. 1, f)
+Art. 1, Abs. 2
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Gliederungstitel 2.1.
+Art. 5, Abs. 1
+Art. 5, Abs. 2
+Art. 5, Abs. 3
+Art. 6
+Art. 7, Abs. 1
 Art. 7, Abs. 2, abis)
 Art. 7, Abs. 3
 Gliederungstitel 2.1bis
@@ -2944,16 +3055,104 @@ Art. 12
 
 18.11.2014
 18.11.2014
-18.11.2014
 
-01.07.2015
 01.07.2015
 01.07.2015
 
 Art. 12, Abs. 1
 Art. 13, Abs. 2
-Art. 14
 
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+
+nGS-Fundstelle
+42–30
+42–30
+47–82
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+
+29
+
+853.1
+Erlassdatum Vollzugsbeginn Bestimmung
+18.11.2014
+01.07.2015
+Art. 14
 18.11.2014
 18.11.2014
 18.11.2014
@@ -2990,104 +3189,18 @@ Art. 16
 Art. 16bis
 Art. 17
 
-28
-
-Änderungstyp
-eingefügt
-aufgehoben
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Artikeltitel geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-Artikeltitel geändert
-
-nGS-Fundstelle
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-
-853.1
-Erlassdatum
 18.11.2014
 18.11.2014
 18.11.2014
 18.11.2014
 18.11.2014
 
-Vollzugsbeginn
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 
-Bestimmung
 Art. 17, Abs. 1
 Art. 17, Abs. 1, a)
 Art. 17, Abs. 1, b)
@@ -3157,11 +3270,7 @@ Art. 27
 18.11.2014
 18.11.2014
 18.11.2014
-18.11.2014
-18.11.2014
 
-01.04.2016
-01.04.2016
 01.04.2016
 01.04.2016
 01.04.2016
@@ -3175,43 +3284,22 @@ Art. 27, Abs. 1, b)
 Art. 27, Abs. 1, c)
 Art. 27, Abs. 1, d)
 Art. 27, Abs. 2
-Art. 27, Abs. 3
-Art. 28
 
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-
-Art. 28, Abs. 1
-Art. 28, Abs. 1, a)
-Art. 28, Abs. 1, b)
-Art. 29
-
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-
-Art. 29, Abs. 1
-Art. 29, Abs. 2
-Art. 29, Abs. 3
-Gliederungstitel 5.
-Art. 30, Abs. 1
+30
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
 geändert
 eingefügt
 eingefügt
@@ -3239,17 +3327,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 
 nGS-Fundstelle
@@ -3292,14 +3369,52 @@ nGS-Fundstelle
 2015-063
 2015-063
 2015-063
-
-29
+2015-063
 
 853.1
 Erlassdatum Vollzugsbeginn Bestimmung
 18.11.2014
 01.04.2016
+Art. 27, Abs. 3
+18.11.2014
+01.04.2016
+Art. 28
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+
+Art. 28, Abs. 1
+Art. 28, Abs. 1, a)
+Art. 28, Abs. 1, b)
+Art. 29
+
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+
+Art. 29, Abs. 1
+Art. 29, Abs. 2
+Art. 29, Abs. 3
+Gliederungstitel 5.
+Art. 30, Abs. 1
 Art. 31
+
 18.11.2014
 18.11.2014
 18.11.2014
@@ -3347,23 +3462,7 @@ Art. 34
 18.11.2014
 18.11.2014
 18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
 
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
 01.04.2016
 01.04.2016
 01.04.2016
@@ -3405,33 +3504,19 @@ Art. 41, Abs. 2
 Art. 41bis
 Art. 42, Abs. 2
 Art. 42, Abs. 3
-Art. 46, Abs. 1
-Art. 47, Abs. 1
-Art. 48, Abs. 1
-Art. 48, Abs. 2
-Art. 48, Abs. 3
-Gliederungstitel 8.1.
-Art. 48ter
-Art. 49
-
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-
-Art. 49, Abs. 1
-Art. 49, Abs. 2
-Art. 49, Abs. 2, a)
-Art. 49, Abs. 2, b)
-
-30
 
 Änderungstyp
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -3461,18 +3546,6 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 2015-063
@@ -3515,10 +3588,12 @@ nGS-Fundstelle
 2015-063
 2015-063
 2015-063
-2015-063
+
+31
 
 853.1
 Erlassdatum
+18.11.2014
 18.11.2014
 18.11.2014
 18.11.2014
@@ -3535,8 +3610,46 @@ Vollzugsbeginn
 01.04.2016
 01.04.2016
 01.04.2016
+01.04.2016
 
 Bestimmung
+Art. 46, Abs. 1
+Art. 47, Abs. 1
+Art. 48, Abs. 1
+Art. 48, Abs. 2
+Art. 48, Abs. 3
+Gliederungstitel 8.1.
+Art. 48ter
+Art. 49
+
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+
+Art. 49, Abs. 1
+Art. 49, Abs. 2
+Art. 49, Abs. 2, a)
+Art. 49, Abs. 2, b)
 Art. 49, Abs. 2, c)
 Art. 49, Abs. 2, 1.
 Art. 49, Abs. 2, 2.
@@ -3605,15 +3718,7 @@ Art. 59
 18.11.2014
 18.11.2014
 18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
 
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
 01.04.2016
 01.04.2016
 01.04.2016
@@ -3627,6 +3732,107 @@ Art. 59, Abs. 3
 Art. 60, Abs. 1
 Art. 60, Abs. 2
 Art. 61, Abs. 1, d)
+
+32
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Artikeltitel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+
+853.1
+Erlassdatum
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+Vollzugsbeginn
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+
+Bestimmung
 Art. 62, Abs. 2
 Art. 62, Abs. 2, b)
 Art. 62, Abs. 2, c)
@@ -3640,6 +3846,24 @@ Art. 62bis
 18.11.2014
 18.11.2014
 18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 
 01.04.2016
 01.04.2016
@@ -3649,6 +3873,24 @@ Art. 62bis
 01.04.2016
 01.04.2016
 01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.04.2016
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
 Art. 62bis, Abs. 1
 Art. 62bis, Abs. 1, a)
@@ -3658,117 +3900,54 @@ Art. 62bis, Abs. 4
 Art. 63, Abs. 2
 Art. 65, Abs. 1, a)
 Art. 65, Abs. 1, b)
-
-Änderungstyp
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Artikeltitel geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-2015-063
-
-31
-
-853.1
-Erlassdatum
-18.11.2014
-18.11.2014
-18.11.2014
-18.11.2014
-
-32
-
-Vollzugsbeginn
-01.04.2016
-01.04.2016
-01.04.2016
-01.04.2016
-
-Bestimmung
 Art. 65, Abs. 1, e)
 Art. 65, Abs. 1, f)
 Art. 65, Abs. 1, g)
 Art. 76
+Art. 41
+Art. 41quinquies
+Art. 41sexies
+Art. 41septies
+Art. 41octies
+Art. 41nonies
+Art. 61, Abs. 1, abis)
+Art. 65, Abs. 1, h)
+Art. 65, Abs. 1, i)
+Art. 65, Abs. 1, j)
+Art. 65, Abs. 1, k)
+Art. 65, Abs. 1, l)
+Art. 65, Abs. 1, m)
+Art. 77
 
 Änderungstyp
 geändert
 geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -3777,3 +3956,31 @@ nGS-Fundstelle
 2015-063
 2015-063
 2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2015-063
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+2021-056
+
+33
