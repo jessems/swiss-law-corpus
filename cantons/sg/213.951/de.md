@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.951"
 title: "Verordnung über die Anerkennung und Finanzierung von privaten Sonderschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.951/versions/1831/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.951/versions/3226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14710"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Anerkennung und Finanzierung von privaten Sonderschulen (Sonderschulverordnung)
 
-vom 03.02.2015 (Stand 01.01.2015)
+vom 03.02.2015 (Stand 01.10.2021)
 
 Die Regierung des Kantons St.Gallen erlässt
 
@@ -319,7 +319,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Ersatzinvestitionen, die durch die Pauschale Infrastruktur oder den Infrastrukturfonds finanziert werden und den Betrag von Fr. 100 000.– je Objekt übersteigen, unterliegen der Genehmigung des Bildungsdepartementes.
 
-<sup>2</sup> Das Bildungsdepartement prüft unter Beizug des Baudepartementes die Betriebsnotwendigkeit und Zweckmässigkeit der Ersatzinvestitionen. Es verfügt Anpassungen am Bauprojekt, soweit dies zur Erfüllung der Leistungsvereinbarung nötig ist.
+<sup>2</sup> Das Bildungsdepartement prüft unter Beizug des Bau- und Umweltdepartementes die Betriebsnotwendigkeit und Zweckmässigkeit der Ersatzinvestitionen. Es verfügt Anpassungen am Bauprojekt, soweit dies zur Erfüllung der Leistungsvereinbarung nötig ist.\*
 
 ## (3.4) 4. Darlehen
 
@@ -364,12 +364,14 @@ nGS 2015-020
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-020 | 03.02.2015 | 01.01.2015 |
+| Art. 35, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 03.02.2015 | 01.01.2015 | Erlass | Grunderlass | 2015-020 |
+| 29.06.2021 | 01.10.2021 | Art. 35, Abs. 2 | geändert | 2021-066 |
 
 [^1]: sGS 213.1; abgekürzt VSG.
 [^2]: Abgekürzt SOV. Im Amtsblatt veröffentlicht am 16. Februar 2015, ABl 2015, 409 ff.; in Vollzug ab 1. Januar 2015.
