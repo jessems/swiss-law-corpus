@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.15"
 title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2021-07-01"
-source: "https://zh.odat.ch/cc/182.15-113.html"
+version: "2021-10-01"
+source: "https://zh.odat.ch/cc/182.15-114.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,26 +24,23 @@ beschliesst folgendes Entschädigungsreglement:
 
 ## I. Entschädigung und Spesen der Synodalen
 
-###### Art. 1 Bezugsberechtigung
+###### Art. 1 Bezugsberechtigung – Grundentschädigung
 
 <sup>1</sup> Die Synodalen erhalten für die Teilnahme an den Sitzungen der Synode, der Geschäftsleitung, der Kommissionen und der Fraktionen eine Grundentschädigung und ein Sitzungsgeld.
 
-<sup>2</sup> Die Geschäftsleitung regelt den Auszahlungsmodus der Entschädigungen.
-
-*Grundentschädigung*
-
-| Art. 2 Es werden folgende Grundentschädigungen ausgerichtet: |  |
+| <sup>2</sup>Die Geschäftsleitung regelt den Auszahlungsmodus der Entschädigungen. Art. 2 Es werden folgende Grundentschädigungen ausgerichtet: |  |
 |---|---|
 | a. für die Synodalen | Fr. 500 pro Jahr |
 | b. für die Präsidentin oder den Präsidenten der ständigen Kommissionen | Fr. 1000 pro Jahr |
-| c. für die Mitglieder der Geschäftsleitung | Fr. 1000 pro Jahr |
-| d. für die Präsidentin oder den Präsidenten der Synode | Fr. 8000 pro Jahr |
+| c.<sup>[^4]</sup> für die Präsidentin oder den Präsidenten der Fraktionen | Fr. 1000 pro Jahr |
+| d. für die Mitglieder der Geschäftsleitung | Fr. 1000 pro Jahr |
+| e. für die Präsidentin oder den Präsidenten der Synode | Fr. 8000 pro Jahr |
 | Sitzungsgeld Art. 3 <sup>1</sup>Das Sitzungsgeld beträgt |  |
 | a. für Sitzungen bis zu 2 Stunden Dauer (einfaches Sitzungsgeld) | Fr. 100 |
 | b. für Sitzungen bis 4 Stunden (Halbtagessitzungen der Synode) | Fr. 150 |
 
 - c. für Sitzungen über 4 Stunden (Ganztagessitzungen der Synode) Fr. 250
-- d. [^4] für die Teilnahme an Fraktionssitzungen Fr. 150
+- d. [^5] für die Teilnahme an Fraktionssitzungen Fr. 150
 
 <sup>2</sup> Für die Berechnung der Sitzungsdauer ist das Protokoll massgebend.
 
@@ -70,7 +67,7 @@ Der oder dem Vorsitzenden der Sitzungen der Synode, der Geschäftsleitung und de
 
 <sup>3</sup> Finden am gleichen Tag mehrere Sitzungen statt, wird der Zuschlag nur einmal ausgerichtet.
 
-###### Art. 6a[^5] IT-Entschädigung
+###### Art. 6a[^6] IT-Entschädigung
 
 Für die Bereitstellung der IT-Infrastruktur wird den Synodalen eine jährliche Entschädigung von Fr. 250 ausgerichtet.
 
@@ -82,11 +79,9 @@ Für die Bereitstellung der IT-Infrastruktur wird den Synodalen eine jährliche 
 
 ## II. Entschädigung der Fraktionen
 
-###### Art. 8 Entschädigung der Fraktionspräsidentin oder des Fraktionspräsidenten
+###### Art. 8[^7] Entschädigung für den Vorsitz der Sitzungen der Fraktionen
 
-<sup>1</sup> Die Fraktionspräsidentin oder der Fraktionspräsident erhalten eine Pauschalentschädigung von Fr. 1000 pro Jahr.
-
-<sup>2</sup> Der oder dem Vorsitzenden der Sitzungen der Fraktionen wird das doppelte Sitzungsgeld ausgerichtet.
+Der oder dem Vorsitzenden der Sitzungen der Fraktionen wird das doppelte Sitzungsgeld ausgerichtet.
 
 ###### Art. 9 Spesen bei Fraktionssitzungen
 
@@ -104,7 +99,7 @@ Den ständigen Kommissionen steht für besondere Auslagen ein freier Kredit von 
 
 # B. Synodalrat und Kommissionen[^1]
 
-## I. Entschädigung Synodalrat[^6]
+## I. Entschädigung Synodalrat[^8]
 
 ###### Art. 12 Präsidentin oder Präsident
 
@@ -122,27 +117,27 @@ Die übrigen Mitglieder des Synodalrates erhalten eine Jahresentschädigung in d
 
 Der Spesenersatz der Mitglieder des Synodalrates richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-## II. Entschädigung Kommissionen[^6]
+## II. Entschädigung Kommissionen[^8]
 
-###### Art. 15a[^7] Präsidentin oder Präsident der Aufsichtskommission über Kirchgemeinden und Zweckverbände
+###### Art. 15a[^9] Präsidentin oder Präsident der Aufsichtskommission über Kirchgemeinden und Zweckverbände
 
-<sup>1</sup> Die Entschädigung der Präsidentin oder des Präsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 21, Leistungsstufe 12, gemäss Anstellungsordnung[^8].
+<sup>1</sup> Die Entschädigung der Präsidentin oder des Präsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 21, Leistungsstufe 12, gemäss Anstellungsordnung[^10].
 
 <sup>2</sup> Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
-###### Art. 15b[^7] Vizepräsidentinnen oder Vizepräsidenten der Aufsichtskommission über Kirchgemeinden und Zweckverbände
+###### Art. 15b[^9] Vizepräsidentinnen oder Vizepräsidenten der Aufsichtskommission über Kirchgemeinden und Zweckverbände
 
 <sup>1</sup> Die Entschädigung der Vizepräsidentinnen oder Vizepräsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 20, Leistungsstufe 12, gemäss Anstellungsordnung.
 
 <sup>2</sup> Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
-###### Art. 15c[^7] Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände
+###### Art. 15c[^9] Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände
 
 <sup>1</sup> Die Entschädigung der Mitglieder bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 19, Leistungsstufe 12, gemäss Anstellungsordnung.
 
 <sup>2</sup> Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
-###### Art. 15d[^9] Spesenersatz der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände
+###### Art. 15d[^11] Spesenersatz der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände
 
 Der Spesensatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
@@ -175,9 +170,11 @@ Für den Synodalrat beträgt die Jahresentschädigung ab dem 1. Januar 2010 bis 
 [^1]: Fassung gemäss B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
 [^2]: OS 64, 811.
 [^3]: LS 182.10.
-[^4]: Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
-[^5]: Eingefügt durch B vom 10. September 2020 (OS 75, 479; ABl 2020-09-25). In Kraft seit 1. Januar 2021.
-[^6]: Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
-[^7]: Fassung gemäss B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
-[^8]: LS 182.41.
-[^9]: Eingefügt durch B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
+[^4]: Eingefügt durch B vom 15. April 2021 (OS 76, 306; ABl 2021-04-30). In Kraft seit 1. Oktober 2021.
+[^5]: Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
+[^6]: Eingefügt durch B vom 10. September 2020 (OS 75, 479; ABl 2020-09-25). In Kraft seit 1. Januar 2021.
+[^7]: Fassung gemäss B vom 15. April 2021 (OS 76, 306; ABl 2021-04-30). In Kraft seit 1. Oktober 2021.
+[^8]: Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
+[^9]: Fassung gemäss B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
+[^10]: LS 182.41.
+[^11]: Eingefügt durch B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
