@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.111"
 title: "Ausführungsbestimmungen über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton"
 lang: "de"
-version: "2018-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/1287/show_as_json"
+version: "2021-10-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.111/versions/1723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13325"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Vollzug des Finanzhaushaltsgesetzes durch den Kanton
 
-vom 27.11.2012 (Stand 01.07.2018)
+(AB FHG)
+
+vom 27.11.2012 (Stand 01.10.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -224,15 +226,9 @@ beschliesst:
 
 <sup>4</sup> Die Departemente legen die weitergehenden Kennzahlen und ihre Verwendung selbstständig fest.
 
-# 5. Internes Kontrollsystem (IKS)
+# 5. … \*
 
-###### Art. 20 Umfang
-
-<sup>1</sup> Das Interne Kontrollsystem (IKS) des Kantons umfasst die Steuerungs- und Kontrollaktivitäten in den Bereichen der Amts- und Personalführung, der Leistungen und Finanzen sowie von amtsspezifischen Bereichen.
-
-###### Art. 21 Verantwortlichkeiten
-
-<sup>1</sup> Die Amtsleitungen sowie die Departementssekretariate tragen die Gesamtverantwortung für die Einführung, den Einsatz, die Umsetzung und die Überwachung des IKS in ihrem Bereich. Sie sind primär für die operative Ausgestaltung und Steuerung des IKS zuständig.
+###### Art. 20–21 \* …
 
 ###### Art. 22 Aufhebung bisherigen Rechts
 
@@ -255,7 +251,8 @@ Ursprüngliches Inkrafttreten: 1. Januar 2013
 Geändert durch:
 
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
-- Nachtrag vom 10. April 2018, in Kraft seit 1. Juli 2018 (OGS 2018, 6)
+- Nachtrag vom 10. April 2018, in Kraft seit 1. Juli 2018 (OGS 2018, 6),
+- AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31)
 
 OGS 2012, 71
 
@@ -266,6 +263,9 @@ OGS 2012, 71
 | 27.11.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 71 |
 | 08.11.2016 | 01.01.2017 | Art. 12 Abs. 3 | geändert | OGS 2016, 64 |
 | 10.04.2018 | 01.07.2018 | Art. 16 Abs. 3 | geändert | OGS 2018, 6 |
+| 21.09.2021 | 01.10.2021 | Titel 5. | aufgehoben | OGS 2021, 31 |
+| 21.09.2021 | 01.10.2021 | Art. 20 | aufgehoben | OGS 2021, 31 |
+| 21.09.2021 | 01.10.2021 | Art. 21 | aufgehoben | OGS 2021, 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -274,6 +274,9 @@ OGS 2012, 71
 | Erlass | 27.11.2012 | 01.01.2013 | Erstfassung | OGS 2012, 71 |
 | Art. 12 Abs. 3 | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
 | Art. 16 Abs. 3 | 10.04.2018 | 01.07.2018 | geändert | OGS 2018, 6 |
+| Titel 5. | 21.09.2021 | 01.10.2021 | aufgehoben | OGS 2021, 31 |
+| Art. 20 | 21.09.2021 | 01.10.2021 | aufgehoben | OGS 2021, 31 |
+| Art. 21 | 21.09.2021 | 01.10.2021 | aufgehoben | OGS 2021, 31 |
 
 [^1]: GDB 610.1
 [^2]: OGS 2000, 29, OGS 2007, 26 und 35
