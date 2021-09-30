@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Verordnung des BASPO vom 12. Juli 2012 über «Jugend und Sport» (J+S-V-BASPO)"
 short: "J+S-V-BASPO"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-463-20180101-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2012-463-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BASPO<br>über «Jugend und Sport»
 
 (J+S-V-BASPO)
 
-vom 12. Juli 2012 (Stand am 1. Januar 2018)
+vom 12. Juli 2012 (Stand am 1. Oktober 2021)
 
 Das Bundesamt für Sport (BASPO),
 
@@ -30,21 +30,21 @@ verordnet:
 
 ###### Art. 2 Zuteilung der Sportarten zu den Nutzergruppen
 
-<sup>1</sup> Sportarten der Nutzergruppe 1 sind Allround, Badminton, Baseball/Softball, Basketball, Curling, Eishockey, Eislauf, Fechten, Fussball, Golf, Gymnastik und Tanz, Handball, Hornussen, Judo, Ju-Jitsu, Karate, Landhockey, Leichtathletik, Nationalturnen, Orientierungslauf, Pferdesport, Radsport, Ringen, Rollsport, Rugby, Schwimmsport, Schwingen, Sportschiessen, Squash, Streethockey, Tanzsport, Tchoukball, Tennis, Tischtennis, Triathlon, Turnsport, Unihockey und Volleyball.
+<sup>1</sup> Sportarten der Nutzergruppe 1 sind Akrobatik, Allround, American Football, Armbrust, Artistic Swimming, Badminton, Bahnradsport, Baseball/Softball, Basketball, BMX, Bogenschiessen, Curling, Einrad, Eishockey, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Fussball, Geräteturnen, Gewehr, Golf, Gymnastik und Tanz, Handball, Hornussen, Inlinehockey, Judo, Ju-Jitsu, Karate, Korbball, Kunstradfahren, Kunstturnen, Landhockey, Leichtathletik, Light Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Pistole, Radball, Radquer, Reiten, Rettungsschwimmen, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollhockey, Rollkunstlauf, Rugby, Schwimmen, Schwingen, Speedskating, Squash, Standardtanz/Latein, Strassenradsport, Streethockey, Synchronized Skating, Tchoukball, Tennis, Tischtennis, Trialradsport, Trampolin, Triathlon, Turnen, Unihockey, Volleyball, Voltigieren, Wasserball und Wasserspringen.[^6]
 
-<sup>2</sup> Sportarten der Nutzergruppe 2 sind Bergsport, Kanusport, Rudern, Segeln, Skifahren, Skilanglauf, Skispringen, Snowboard und Windsurfen.[^6]
+<sup>2</sup> Sportarten der Nutzergruppe 2 sind Bergsteigen, Biathlon, Kanusport, Rudern, Segeln, Skifahren, Skilanglauf, Skispringen, Skitouren, Snowboard, Sportklettern und Windsurfen.[^7]
 
 <sup>3</sup> Sportart der Nutzergruppe 3 ist Lagersport/Trekking.
 
 <sup>4</sup> Sportarten der Nutzergruppen 4 und 5 sind die Sportarten nach den Absätzen 1–3.
 
-<sup>5</sup> …[^7]
+<sup>5</sup> …[^8]
 
 # 2. Abschnitt: J+S-Angebote
 
 ###### Art. 3 Inhalte von J+S-Kursen und -Lagern
 
-<sup>1</sup> Die inhaltliche Gestaltung der J+S-Kurse und -Lager, die Wettkämpfe, für die Beiträge ausgerichtet werden, und die Sicherheitsbestimmungen sind in den J+S-Ausbildungsunterlagen und den J+S-Dokumentationen zu den einzelnen Sportarten und Disziplinen festgelegt. Diese werden laufend aktualisiert und veröffentlicht.
+<sup>1</sup> Die inhaltliche Gestaltung der J+S-Kurse und -Lager, die Wettkämpfe, für die Beiträge ausgerichtet werden, und die Sicherheitsbestimmungen sind in den J+S-Ausbildungsunterlagen und den J+S-Dokumentationen zu den einzelnen Sportarten festgelegt. Diese werden laufend aktualisiert und veröffentlicht.[^9]
 
 <sup>2</sup> In J+S-Kursen der Nutzergruppen 1, 2, 4 und 5 darf pro Tag höchstens eine Aktivität abgerechnet werden.
 
@@ -56,8 +56,8 @@ verordnet:
 
 Folgende J+S-Aktivitäten müssen vor ihrer Durchführung durch eine J+S-Expertin oder einen J+S-Experten der entsprechenden Sportart bewilligt werden:
 
-- a.[^8] in den Disziplinen Bergsteigen und Skitouren der Sportart Bergsport: jede Tour;
-- b.[^9] …
+- a.[^10] in den Sportarten Bergsteigen und Skitouren: jede Tour;
+- b.[^11] …
 - c.
   in der Sportart Lagersport/Trekking: jede Aktivität in den folgenden Bereichen mit besonderen Sicherheitsanforderungen (Sicherheitsbereiche):
   - 1. «Berg»,
@@ -68,11 +68,11 @@ Folgende J+S-Aktivitäten müssen vor ihrer Durchführung durch eine J+S-Experti
 
 ###### Art. 5 Mindestteilnehmerzahl bei J+S-Kursen
 
-<sup>1</sup> Ein Kurs wird in einem J+S-Angebot angerechnet, wenn die Mindestteilnehmerzahl von 3 Kindern oder Jugendlichen im J+S-Alter gemäss den nach Artikel 8 Absatz 2 und Artikel 9 Absatz 4 VSpoFöP mindestens durchzuführenden J+S-Aktivitäten erreicht wird.[^10]
+<sup>1</sup> Ein Kurs wird in einem J+S-Angebot angerechnet, wenn die Mindestteilnehmerzahl von 3 Kindern oder Jugendlichen im J+S-Alter gemäss den nach Artikel 8 Absatz 2 und Artikel 9 Absatz 4 VSpoFöP mindestens durchzuführenden J+S-Aktivitäten erreicht wird.[^12]
 
-<sup>2</sup> …[^11]
+<sup>2</sup> …[^13]
 
-###### Art. 6[^12] Beiträge beim vorzeitigen Abbruch eines J+S-Lagers
+###### Art. 6[^14] Beiträge beim vorzeitigen Abbruch eines J+S-Lagers
 
 Muss ein Lager wegen Gefährdung der Sicherheit oder der Gesundheit der Teilnehmerinnen und Teilnehmer vorzeitig abgebrochen werden, ohne dass die Mindestdauer nach Artikel 14 VSpoFöP erreicht worden ist, oder wird wegen Erkrankung oder Unfall von Teilnehmerinnen und Teilnehmern die minimale Teilnehmerzahl unterschritten, so legt das BASPO die Beiträge nach Artikel 22 SpoFöV im Einzelfall fest.
 
@@ -80,17 +80,17 @@ Muss ein Lager wegen Gefährdung der Sicherheit oder der Gesundheit der Teilnehm
 
 Der Organisator darf eine Gruppe, die üblicherweise gemeinsam trainiert oder Wettkämpfe bestreitet, nicht aufteilen und als selbstständigen J+S-Kurs anmelden, nur damit er zusätzliche Beiträge erhält.
 
-###### Art. 8[^13] Verbot der Teilnahme von Kindern
+###### Art. 8[^15] Verbot der Teilnahme von Kindern
 
 In der Sportart Lagersport/Trekking dürfen keine Kinder an Aktivitäten in den Sicherheitsbereichen «Berg», «Wasser» und «Winter» teilnehmen.
 
 # 3. Abschnitt: J+S-Kaderbildung
 
-###### Art. 9[^14] Aus- und Weiterbildungsstruktur
+###### Art. 9[^16] Aus- und Weiterbildungsstruktur
 
 Die Struktur für die Aus- und Weiterbildung der J+S-Leiterinnen und -Leiter, der J+S-Expertinnen und -Experten sowie der J+S-Coaches ist in Anhang 1 festgelegt.
 
-###### Art. 10[^15] Dauer der Kaderbildung
+###### Art. 10[^17] Dauer der Kaderbildung
 
 <sup>1</sup> Die Dauer der Aus- und Weiterbildungen ist wie folgt geregelt:
 
@@ -129,7 +129,7 @@ Die Struktur für die Aus- und Weiterbildung der J+S-Leiterinnen und -Leiter, de
 
 <sup>4</sup> Die Unterrichtszeit pro Ausbildungstag beträgt mindestens 6 Stunden, pro Halbtag mindestens 3 Stunden.
 
-###### Art. 11 Angebote unterschiedlicher Sportarten und Disziplinen
+###### Art. 11 Angebote unterschiedlicher Sportarten[^18]
 
 Die Organisatoren verschiedener Angebote der Kaderbildung können einzelne Teile davon gemeinsam durchführen.
 
@@ -177,11 +177,11 @@ Es werden folgende Einschätzungen abgegeben:
 
 <sup>3</sup> Sind die übrigen Zulassungsvoraussetzungen erfüllt, so berechtigen die Einschätzungen nach Absatz 2 Buchstaben a und b zur Teilnahme an den weiterführenden Angeboten der Kaderbildung.
 
-<sup>4</sup> Liegt eine Einschätzung nach Absatz 2 Buchstabe c vor, so entscheidet die Leitung J+S des BASPO, ob eine Teilnahme an den weiterführenden Angeboten der Kaderbildung von weiteren Bedingungen und Auflagen abhängig gemacht wird.[^16]
+<sup>4</sup> Liegt eine Einschätzung nach Absatz 2 Buchstabe c vor, so entscheidet die Leitung J+S des BASPO, ob eine Teilnahme an den weiterführenden Angeboten der Kaderbildung von weiteren Bedingungen und Auflagen abhängig gemacht wird.[^19]
 
 # 4. Abschnitt: J+S-Leiterinnen und -Leiter
 
-###### Art. 15[^17] Anerkennung von J+S-Leiterinnen und -Leitern
+###### Art. 15[^20] Anerkennung von J+S-Leiterinnen und -Leitern
 
 <sup>1</sup>
 
@@ -191,19 +191,19 @@ Die Anerkennungen der J+S-Leiterinnen und -leiter werden erteilt:
 - b. im Schulsport: bezogen auf die Zielgruppe Kinder oder Jugendliche; oder
 - c. im Kindersport.
 
-<sup>2</sup> In den Sportarten nach Anhang 1*a* VSpoFöP wird die Anerkennung zusätzlich nach Disziplinen erteilt.
+<sup>2</sup> ...[^21]
 
 <sup>3</sup> In der Sportart Allround wird keine Anerkennung erteilt.
 
-<sup>4</sup> In den Disziplinen Sportklettern Fels und Sportklettern Kletterwand der Sportart Bergsport wird nur die Anerkennung Sportklettern erteilt.
+<sup>4</sup> ...[^22]
 
-###### Art. 16[^18] Leiteranerkennung Schulsport
+###### Art. 16[^23] Leiteranerkennung Schulsport
 
-<sup>1</sup> Die Leiteranerkennung Schulsport berechtigt zur Durchführung von Aktivitäten in den A-Sportarten nach Anhang 1 VSpoFöP sowie in den Sportarten Schwimmsport und Triathlon.
+<sup>1</sup> Die Leiteranerkennung Schulsport berechtigt zur Durchführung von Aktivitäten in den A-Sportarten nach Anhang 1 VSpoFöP sowie in den Sportarten Artistic Swimming, Rettungsschwimmen, Schwimmen, Triathlon, Wasserball und Wasserspringen.
 
-<sup>2</sup> Anerkannte J+S-Leiterinnen und -Leiter Schulsport, die eine J+S-Leitertätigkeit ausserhalb der Nutzergruppen 4 und 5 in einer A-Sportart nach Anhang 1 VSpoFöP oder in der Sportart Schwimmsport oder Triathlon ausüben wollen, können die J+S-Leiteranerkennung in der entsprechenden Sportart in ihrer Zielgruppe beantragen, sofern sie die Voraussetzungen für die Teilnahme am entsprechenden Leiterkurs erfüllen.
+<sup>2</sup> Anerkannte J+S-Leiterinnen und -Leiter Schulsport, die eine J+S-Leitertätigkeit ausserhalb der Nutzergruppen 4 und 5 in einer A-Sportart nach Anhang 1 VSpoFöP oder in der Sportart Artistic Swimming, Rettungsschwimmen, Schwimmen, Triathlon, Wasserball oder Wasserspringen ausüben wollen, können die J+S-Leiteranerkennung in der entsprechenden Sportart in ihrer Zielgruppe beantragen, sofern sie die Voraussetzungen für die Teilnahme am entsprechenden Leiterkurs erfüllen.
 
-###### Art. 17[^19] Leiteranerkennung Kindersport
+###### Art. 17[^24] Leiteranerkennung Kindersport
 
 <sup>1</sup>
 
@@ -214,17 +214,17 @@ Die J+S-Leiteranerkennung Kindersport wird erworben durch:
 
 <sup>2</sup> Sie berechtigt zur Durchführung von Aktivitäten mit Kindern in sämtlichen A‑Sportarten nach Anhang 1 VSpoFöP.
 
-###### Art. 18[^20] Zusätzliche Anerkennung als Militärsportleiterin und -leiter
+###### Art. 18[^25] Zusätzliche Anerkennung als Militärsportleiterin und -leiter
 
-<sup>1</sup> Anerkannte Militärsportleiterinnen und -leiter nach Anhang 2, die eine J+S-Leitertätigkeit ausüben wollen, können in den A-Sportarten nach Anhang 1 VSpoFöP sowie in den J+S-Sportarten Schwimmsport und Triathlon eine J+S-Leiteranerkennung in der Zielgruppe Jugendliche beantragen.
+<sup>1</sup> Anerkannte Militärsportleiterinnen und -leiter nach Anhang 2, die eine J+S-Leitertätigkeit ausüben wollen, können in den A-Sportarten nach Anhang 1 VSpoFöP sowie in den J+S-Sportarten Artistic Swimming, Rettungsschwimmen, Schwimmen, Triathlon, Wasserball oder Wasserspringen eine J+S-Leiteranerkennung in der Zielgruppe Jugendliche beantragen.
 
-<sup>2</sup> Die Gesuche sind durch den J+S-Coach des Organisators, für den die Leiterin oder der Leiter in der zusätzlichen Sportart oder Disziplin tätig sein wird, der für die Durchführung von J+S zuständigen kantonalen Behörde einzureichen. Diese leitet sie an das BASPO zum Entscheid weiter.
+<sup>2</sup> Der J+S-Coach des Organisators, für den die Leiterin oder der Leiter in der zusätzlichen Sportart tätig sein wird, reicht den Antrag der für die Durchführung von J+S zuständigen kantonalen Behörde ein. Diese leitet sie an das BASPO zum Entscheid weiter.
 
-###### Art. 19[^21] Anerkennung von J+S-Expertinnen und -Experten als J+S‑Leiterinnen und -Leiter
+###### Art. 19[^26] Anerkennung von J+S-Expertinnen und -Experten als J+S‑Leiterinnen und -Leiter
 
-Anerkannte J+S-Expertinnen und -Experten sind in ihrer jeweiligen Sportart oder Disziplin und in ihrer jeweiligen Zielgruppe als J+S-Leiterinnen und -Leiter anerkannt.
+Anerkannte J+S-Expertinnen und -Experten sind in ihrer jeweiligen Sportart und in ihrer jeweiligen Zielgruppe als J+S-Leiterinnen und -Leiter anerkannt.
 
-###### Art. 20[^22] Anforderungen für die Leitung von J+S-Aktivitäten
+###### Art. 20[^27] Anforderungen für die Leitung von J+S-Aktivitäten
 
 <sup>1</sup> Zur Leitung von Aktivitäten in J+S-Kursen und J+S-Lagern müssen die eingesetzten J+S-Leiterinnen und J+S-Leiter über eine Ausbildung nach Anhang 3 für die jeweilige Zielgruppe verfügen. Vorbehalten bleibt Artikel 17 Absatz 2.
 
@@ -234,25 +234,25 @@ Anerkannte J+S-Expertinnen und -Experten sind in ihrer jeweiligen Sportart oder 
 
 <sup>4</sup> Die nach Absatz 2 oder 3 erforderlichen weiteren J+S-Leiterinnen und J+S-Leiter werden nicht als zusätzliche Leiterinnen und Leiter nach Anhang 2 VSpoFöP gerechnet und es wird für sie kein Grundbetrag nach Anhang 3 Buchstabe A VSpoFöP ausgerichtet.
 
-###### Art. 21[^23] Lager- und Kursleiterinnen und -leiter
+###### Art. 21[^28] Lager- und Kursleiterinnen und -leiter
 
 <sup>1</sup> Zur Durchführung eines Lagers in der Sportart Lagersport/Trekking muss zumindest eine eingesetzte Leiterin oder ein eingesetzter Leiter über eine Zusatzausbildung «Lagerleiter/in» verfügen.
 
-<sup>2</sup> Zur Durchführung von Touren in den Disziplinen Bergsteigen, Skitouren und Sportklettern Fels der Sportart Bergsport muss zumindest eine eingesetzte Leiterin oder ein eingesetzter Leiter über eine Zusatzausbildung «Kursleiter/in» verfügen.
+<sup>2</sup> Zur Durchführung von Touren in den Sportarten Bergsteigen und Skitouren sowie von Aktivitäten am Fels in der Sportart Sportklettern muss zumindest eine eingesetzte Leiterin oder ein eingesetzter Leiter über eine Zusatzausbildung «Kursleiter/in» verfügen.[^29]
 
-###### Art. 22[^24] Ergänzende Konditions- und Mentaltrainings
+###### Art. 22[^30] Ergänzende Konditions- und Mentaltrainings
 
 Ergänzende Konditions- und Mentaltrainings können in J+S-Kursen erteilt werden von:
 
 - a. J+S-Leiterinnen und -Leitern mit einer spezifischen Weiterbildung;
 - <sup>b.</sup> J+S-Leiterinnen und -Leitern ohne spezifische Weiterbildung in den J+S-Sportarten, in denen sie über eine Leiteranerkennung verfügen;
-- c.[^25] …
+- c.[^31] …
 
-###### Art. 23 und 24[^26]
+###### Art. 23 und 24[^32]
 
 # 5. Abschnitt: …
 
-###### Art. 25 und 26[^27]
+###### Art. 25 und 26[^33]
 
 # 6. Abschnitt: J+S-Expertinnen und -Experten
 
@@ -262,16 +262,16 @@ Ergänzende Konditions- und Mentaltrainings können in J+S-Kursen erteilt werden
 
 <sup>2</sup> J+S-Expertinnen und -Experten erfüllen mit ihrem Einsatz in einer J+S-Expertenaus- und -weiterbildung auch ihre Weiterbildungspflicht in Bezug auf die J+S-Expertenanerkennung.
 
-<sup>3</sup> …[^28]
+<sup>3</sup> …[^34]
 
 ###### Art. 28 Experteneinsatz in der Aus- und Weiterbildung von J+S-Leiterinnen und -Leitern
 
 <sup>1</sup>
 
-Für folgende Angebote der Aus- und Weiterbildung von J+S-Leiterinnen und -Leitern gelten Ausnahmen von der maximalen Teilnehmerzahl je J+S-Expertin oder -Experte:
+Für folgende Angebote der Aus- und Weiterbildung von J+S-Leiterinnen und <br>-Leitern gelten Ausnahmen von der maximalen Teilnehmerzahl je J+S-Expertin oder -Experte:
 
-- a. in den Sportarten Lagersport/Trekking, Kanusport, Rudern, Segeln, Skifahren, Snowboard und Windsurfen sowie in der Disziplin Sportklettern der Sportart Bergsport: maximal 12 Teilnehmerinnen und Teilnehmer je J+S-Expertin oder -Experte;
-- b. in den Disziplinen Bergsteigen und Skitouren der Sportart Bergsport: maximal 6 Teilnehmerinnen und Teilnehmer je J+S-Expertin oder -Experte.[^29]
+- a. in den Sportarten Lagersport/Trekking, Kanusport, Rudern, Segeln, Skifahren, Snowboard, Sportklettern und Windsurfen maximal 12 Teilnehmerinnen und Teilnehmer je J+S-Expertin oder -Experte;
+- b. in den Sportarten Bergsteigen und Skitouren: maximal 6 Teilnehmerinnen und Teilnehmer je J+S-Expertin oder -Experte.[^35]
 
 <sup>2</sup> J+S-Expertinnen und -Experten, die in einem Angebot der Kaderbildung eingesetzt werden, dürfen ergänzend in einem anderen, zeitgleich stattfindenden oder sich zeitlich überschneidenden Angebot für die Durchführung einzelner Lektionen eingesetzt werden. Ihre Tätigkeit wird gesamthaft nur einmal durch Beiträge unterstützt.
 
@@ -281,11 +281,11 @@ Für folgende Angebote der Aus- und Weiterbildung von J+S-Leiterinnen und -Leite
 
 <sup>1</sup>
 
-Eine Entschädigung nach Artikel 1*a* Absatz 4 des Erwerbsersatzgesetzes vom 25. September 1952[^30] wird für die Teilnahme an folgenden Kursen und Modulen der J+S-Kaderbildung ausgerichtet:
+Eine Entschädigung nach Artikel 1*a* Absatz 4 des Erwerbsersatzgesetzes vom 25. September 1952[^36] wird für die Teilnahme an folgenden Kursen und Modulen der J+S-Kaderbildung ausgerichtet:
 
 - a. J+S-Leiterkurse, die vom BASPO oder von den Kantonen durchgeführt werden;
 - b. J+S-Coachkurse, die vom BASPO oder von den Kantonen durchgeführt werden;
-- c.[^31] …
+- c.[^37] …
 - d. J+S-Expertenkurse, die vom BASPO durchgeführt werden;
 - e. Kaderkurse nach Artikel 43 Absatz 4 VSpoFöP während maximal 5 Tagen je Kalenderjahr.
 - f. Weiterbildungsmodule für J+S-Kader, die vom BASPO oder von den Kantonen durchgeführt werden, während maximal 30 Tagen je Kalenderjahr;
@@ -342,79 +342,93 @@ Anhang 3
 
 ## 1. Ausbildungsanforderungen
 
-Zur Leitung von Aktivitäten in den folgenden Sportarten und Disziplinen muss jede eingesetzte J+S-Leiterin oder jeder eingesetzte J+S-Leiter über eine der aufgeführten Ausbildungen verfügen:
+Zur Leitung von Aktivitäten in den folgenden Sportarten muss jede eingesetzte J+S-Leiterin oder jeder eingesetzte J+S-Leiter über eine der aufgeführten Ausbildungen verfügen:
 
-| Sportart/Disziplin | Erforderliche Ausbildung |
+| Sportart | Erforderliche Ausbildung |
 |---|---|
-| Armbrust | Armbrust (Sportschiessen), Bogensport (Sportschiessen), Gewehr (Sportschiessen), Pistole (Sportschiessen) |
+| Akrobatik | Akrobatik |
+| Allround | Anerkennung nach Art. 15 Abs. 1 bezogen auf die Zielgruppe Kinder |
+| American Football | American Football |
+| Armbrust | Armbrust, Bogenschiessen, Gewehr, Pistole |
+| Artistic Swimming | Artistic Swimming, Gymnastik und Tanz, Rettungsschwimmen, Rhythmische Gymnastik, Schwimmen, Wasserball, Wasserspringen |
 | Badminton | Badminton |
+| Bahnradsport | Bahnradsport, BMX, Einrad, Kunstradfahren, Mountainbike, Radball, Radquer, Strassenradsport, Trialradsport, |
 | Baseball/Softball | Baseball/Softball |
-| Basketball | Basketball |
-| Bergsteigen | Bergsteigen (Bergsport), Skitouren (Bergsport), Sportklettern (Bergsport) |
-| Bogensport | Armbrust (Sportschiessen), Bogensport (Sportschiessen), Gewehr (Sportschiessen), Pistole (Sportschiessen) |
+| Basketball | Basketball, Korbball |
+| Bergsteigen | Bergsteigen, Skitouren, Sportklettern |
+| Biathlon | Biathlon |
+| BMX | BMX, Bahnradsport, Einrad, Kunstradfahren, Mountainbike, Radball, Radquer, Strassenradsport, Trialradsport |
+| Bogenschiessen | Bogenschiessen, Armbrust, Gewehr, Pistole |
 | Curling | Curling |
-| Eishockey | Eishockey |
-| Eiskunstlauf | Eiskunstlauf (Eislauf), Gymnastik und Tanz, Synchronized Skating (Eislauf) |
-| Eisschnelllauf | Eisschnelllauf (Eislauf), Speedskating (Rollsport) |
-| Faustball | Faustball (Turnsport), Geräteturnen (Turnsport), Korbball (Turnsport), Kunstturnen (Turnsport), Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Trampolin (Turnsport), Turnen (Turnsport) |
+| Einrad | Einrad, Bahnradsport, BMX, Kunstradfahren, Mountainbike, Radball, Radquer, Strassenradsport, Trialradsport |
+| Eishockey | Eishockey, Eiskunstlauf, Eisschnelllauf, Inlinehockey, Rollhockey, Streethockey, Synchronized Skating |
+| Eiskunstlauf | Eishockey, Eiskunstlauf, Gymnastik und Tanz, Synchronized Skating |
+| Eisschnelllauf | Eishockey, Eisschnelllauf, Speedskating |
+| Faustball | Faustball, Korbball, Volleyball, Turnen |
 | Fechten | Fechten |
-| Freitauchen | Freitauchen (Schwimmsport), Rettungsschwimmen (Schwimmsport), Schwimmen (Schwimmsport), Synchronschwimmen (Schwimmsport), Wasserball (Schwimmsport), Wasserspringen (Schwimmsport) |
 | Fussball | Fussball |
-| Geräteturnen | Faustball (Turnsport), Geräteturnen (Turnsport), Korbball (Turnsport), Kunstturnen (Turnsport), Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Trampolin (Turnsport), Turnen (Turnsport) |
-| Gewehr | Armbrust (Sportschiessen), Bogensport (Sportschiessen), Gewehr (Sportschiessen), Pistole (Sportschiessen) |
+| Geräteturnen | Geräteturnen, Gymnastik und Tanz, Kunstturnen, Rhönrad, Rhythmische Gymnastik, Trampolin, Turnen |
+| Gewehr | Armbrust, Bogenschiessen, Gewehr, Pistole |
 | Golf | Golf |
-| Gymnastik und Tanz | Gymnastik und Tanz, Tanzsport, Rhythmische Gymnastik (Turnsport), Turnen (Turnsport) |
-| Handball | Handball |
+| Gymnastik und Tanz | Gymnastik und Tanz, Eiskunstlauf, Geräteturnen, Kunstturnen, Rhythmische Gymnastik, Rhönrad, Rock’n’Roll, Standardtanz/Latein, Synchronized Skating, Turnen |
+| Handball | Handball, Korbball |
 | Hornussen | Hornussen |
-| Inlinehockey | Eishockey, Inlinehockey (Rollsport), Rollhockey (Rollsport), Rollkunstlauf (Rollsport), Speedskating (Rollsport) |
+| Inlinehockey | Inlinehockey, Eishockey, Rollhockey, Rollkunstlauf, Speedskating, Streethockey |
 | Judo | Judo, Ju-Jitsu |
 | Ju-Jitsu | Judo, Ju-Jitsu |
 | Kanusport | Kanusport |
 | Karate | Karate |
-| Korbball | Faustball (Turnsport), Geräteturnen (Turnsport), Korbball (Turnsport), Kunstturnen (Turnsport), Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Trampolin (Turnsport), Turnen (Turnsport) |
-| Kunstturnen | Faustball (Turnsport), Geräteturnen (Turnsport), Korbball (Turnsport), Kunstturnen (Turnsport), Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Trampolin (Turnsport), Turnen (Turnsport) |
+| Korbball | Korbball, Basketball, Faustball, Handball, Turnen |
+| Kunstradfahren | Kunstradfahren, Bahnradsport, BMX, Einrad, Mountainbike, Radball, Radquer, Strassenradsport, Trialradsport |
+| Kunstturnen | Kunstturnen, Geräteturnen, Gymnastik und Tanz, Rhönrad, Rhythmische Gymnastik, Trampolin, Turnen |
 | Lagersport/Trekking | Lagersport/Trekking |
 | Landhockey | Landhockey |
-| Leichtathletik | Leichtathletik, Turnen (Turnsport) |
-| Nationalturnen | Nationalturnen, Ringen, Schwingen, Turnen (Turnsport) |
-| Orientierungslauf | Orientierungslauf, Skilanglauf, Radsport |
-| Pistole | Armbrust (Sportschiessen), Bogensport (Sportschiessen), Gewehr (Sportschiessen), Pistole (Sportschiessen) |
-| Radsport | Radsport |
-| Reiten | Reiten (Pferdesport) |
-| Rettungsschwimmen | Freitauchen (Schwimmsport), Rettungsschwimmen (Schwimmsport), Schwimmen (Schwimmsport), Synchronschwimmen (Schwimmsport), Wasserball (Schwimmsport), Wasserspringen (Schwimmsport) |
-| Rhönrad | Faustball (Turnsport), Geräteturnen (Turnsport), Korbball (Turnsport), Kunstturnen (Turnsport), Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Trampolin (Turnsport), Turnen (Turnsport) |
-| Rhythmische Gymnastik | Faustball (Turnsport), Geräteturnen (Turnsport), Gymnastik und Tanz, Korbball (Turnsport), Kunstturnen (Turnsport), Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Tanzsport, Trampolin (Turnsport), Turnen (Turnsport) |
-| Ringen | Ringen |
-| Rollhockey | Inlinehockey (Rollsport), Rollhockey (Rollsport), Rollkunstlauf (Rollsport), Speedskating (Rollsport) |
-| Rollkunstlauf | Inlinehockey (Rollsport), Rollhockey (Rollsport), Rollkunstlauf (Rollsport), Speedskating (Rollsport) |
+| Leichtathletik | Leichtathletik, Triathlon, Turnen |
+| Light Contact Boxing | Light Contact Boxing |
+| Mountainbike | Mountainbike, Bahnradsport, BMX, Einrad, Kunstradfahren, Radball, Radquer, Strassenradsport, Trialradsport |
+| Nationalturnen | Nationalturnen, Ringen, Schwingen, Turnen |
+| Orientierungslauf | Orientierungslauf, Mountainbike, Strassenradsport, Radquer, Skilanglauf |
+| Parkour | Parkour |
+| Pistole | Armbrust, Bogenschiessen, Gewehr, Pistole |
+| Radball | Radball, Bahnradsport, BMX, Einrad, Kunstradfahren, Mountainbike, Radquer, Strassenradsport, Trialradsport |
+| Radquer | Radquer, Bahnradsport, BMX, Einrad, Kunstradfahren, Mountainbike, Radball, Strassenradsport, Trialradsport |
+| Reiten | Reiten, Voltigieren |
+| Rettungsschwimmen | Rettungsschwimmen, Artistic Swimming, Schwimmen, Wasserball, Wasserspringen |
+| Rhönrad | Rhönrad, Geräteturnen, Gymnastik und Tanz, Kunstturnen, Rhythmische Gymnastik, Trampolin, Turnen |
+| Rhythmische Gymnastik | Rhythmische Gymnastik, Geräteturnen, Gymnastik und Tanz, Kunstturnen, Rhönrad, Trampolin, Turnen |
+| Ringen | Ringen, Nationalturnen |
+| Rock’n’Roll | Rock’n’Roll, Gymnastik und Tanz, Rhythmische Gymnastik, Standardtanz/Latein |
+| Rollhockey | Rollhockey, Eishockey, Inlinehockey, Rollkunstlauf, Speedskating, Streethockey |
+| Rollkunstlauf | Rollkunstlauf, Inlinehockey, Rollhockey, Speedskating |
 | Rudern | Rudern |
 | Rugby | Rugby |
-| Schwimmen | Freitauchen (Schwimmsport), Rettungsschwimmen (Schwimmsport), Schwimmen (Schwimmsport), Synchronschwimmen (Schwimmsport), Wasserball (Schwimmsport), Wasserspringen (Schwimmsport) |
+| Schwimmen | Schwimmen, Artistic Swimming, Rettungsschwimmen, Triathlon, Wasserball, Wasserspringen |
 | Schwingen | Schwingen, Nationalturnen |
 | Segeln | Segeln |
 | Skifahren | Skifahren, Snowboard |
-| Skilanglauf | Skilanglauf |
+| Skilanglauf | Skilanglauf, Orientierungslauf |
 | Skispringen | Skispringen |
-| Skitouren | Bergsteigen (Bergsport), Skitouren (Bergsport), Sportklettern (Bergsport) |
-| Snowboard | Snowboard, Skifahren |
-| Speedskating | Inlinehockey (Rollsport), Rollhockey (Rollsport), Rollkunstlauf (Rollsport), Speedskating (Rollsport) |
-| Sportklettern | Bergsteigen (Bergsport), Skitouren (Bergsport), Sportklettern (Bergsport) |
+| Skitouren | Bergsteigen, Skitouren, Sportklettern |
+| Snowboard | Skifahren, Snowboard |
+| Speedskating | Speedskating, Eisschnelllauf, Inlinehockey, Rollhockey, Rollkunstlauf |
+| Sportklettern | Sportklettern, Bergsteigen, Skitouren |
 | Squash | Squash |
-| Streethockey | Streethockey |
-| Synchronized Skating | Eiskunstlauf (Eislauf), Gymnastik und Tanz, Synchronized Skating (Eislauf) |
-| Synchronschwimmen | Freitauchen (Schwimmsport), Rettungsschwimmen (Schwimmsport), Schwimmen (Schwimmsport), Synchronschwimmen (Schwimmsport, Wasserball (Schwimmsport), Wasserspringen (Schwimmsport) |
-| Tanzsport | Gymnastik und Tanz, Rhythmische Gymnastik (Turnsport), Tanzsport, Turnen (Turnsport) |
+| Standardtanz/Latein | Standardtanz/Latein, Gymnastik und Tanz, Rhythmische Gymnastik, Rock’n’Roll |
+| Strassenradsport | Strassenradsport, Bahnradsport, BMX, Einrad, Kunstradfahren, Mountainbike, Radball, Radquer, Trialradsport, Triathlon |
+| Streethockey | Streethockey, Eishockey, Inlinehockey, Rollhockey |
+| Synchronized Skating | Synchronized Skating, Eishockey, Eiskunstlauf, Gymnastik und Tanz |
 | Tchoukball | Tchoukball |
 | Tennis | Tennis |
 | Tischtennis | Tischtennis |
-| Trampolin | Trampolin (Turnsport), eine J+S-Anerkennung mit dem Zusatz Trampolin |
-| Triathlon | Triathlon, Leichtathletik, Radsport, Schwimmen (Schwimmsport) |
-| Turnen | Baseball/Softball, Basketball, Faustball (Turnsport), Fussball, Geräteturnen (Turnsport), Gymnastik und Tanz, Handball, Korbball (Turnsport), Kunstturnen (Turnsport), Leichtathletik, Nationalturnen, Rhönrad (Turnsport), Rhythmische Gymnastik (Turnsport), Tanzsport, Tchoukball Trampolin (Turnsport), Turnen (Turnsport), Unihockey, Volleyball |
-| Unihockey | Unihockey |
-| Volleyball | Volleyball |
-| Voltigieren | Reiten (Pferdesport), Voltigieren (Pferdesport) |
-| Wasserball | Freitauchen (Schwimmsport), Rettungsschwimmen (Schwimmsport), Schwimmen (Schwimmsport), Synchronschwimmen (Schwimmsport), Wasserball (Schwimmsport), Wasserspringen (Schwimmsport) |
-| Wasserspringen | Freitauchen (Schwimmsport), Rettungsschwimmen (Schwimmsport), Schwimmen (Schwimmsport), Synchronschwimmen Schwimmsport), Wasserball (Schwimmsport), Wasserspringen (Schwimmsport) |
+| Trampolin | Trampolin, J+S-Anerkennung mit dem Zusatz Trampolin |
+| Trialradsport | Trialradsport, Bahnradsport, BMX, Einrad, Kunstradfahren, Mountainbike, Radball, Radquer, Strassenradsport |
+| Triathlon | Triathlon, Bahnradsport, Leichtathletik, Mountainbike, Schwimmen, Strassenradsport, Triathlon |
+| Turnen | Turnen, Baseball/Softball, Basketball, Faustball, Fussball, Geräteturnen, Gymnastik und Tanz, Handball, Korbball, Kunstturnen, Leichtathletik, Nationalturnen, Rhönrad, Rhythmische Gymnastik, Rock’n’Roll, Standardtanz/Latein, Tchoukball, Trampolin, Unihockey, Volleyball |
+| Unihockey | Unihockey, Turnen |
+| Volleyball | Volleyball, Turnen, Faustball |
+| Voltigieren | Voltigieren, Reiten |
+| Wasserball | Wasserball, Artistic Swimming, Rettungsschwimmen, Schwimmen, Wasserspringen |
+| Wasserspringen | Wasserspringen, Artistic Swimming, Rettungsschwimmen, Schwimmen, Wasserball, Trampolin |
 | Windsurfen | Windsurfen |
 
 ## 2. Erforderliche Zusatzausbildungen
@@ -428,37 +442,41 @@ Zur Leitung von spezifischen Aktivitäten in den folgenden Sportarten muss zumin
 | Lagersport/Trekking | Wanderungen mit Übernachtung im Biwak oberhalb der Waldgrenze, die im Bereich bis und mit T3 stattfinden | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Berg» |
 | Lagersport/Trekking | – Aktivitäten auf Fliessgewässern mit Schwierigkeitsgrad bis Wildwasser II mit offenen Booten oder einem Floss– Anspruchsvolle Bach- und Flusstrekkings– Anspruchsvolles Flussschwimmen– Flusssurfen | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Wasser» |
 | Lagersport/Trekking | – Winterlager, in einer abgelegenen Gegend ohne wintersichere Zufahrt– Winterübernachtungen, die im Zelt, Iglu usw. stattfinden, ohne dass ein Lagerhaus mit wintersicherer Zufahrt schnell erreicht werden kann– Anspruchsvolle oder lange Schneeschuhwanderungen | Lagersport/Trekking mit Zusatz Sicherheitsbereich «Winter» |
-| Segeln | Führen einer Gruppe von Jollensegler/innen | Segeln mit Zusatz Jolle |
-| Segeln | Führen einer Gruppe auf der Yacht | Segeln mit Zusatz Yacht |
 
 [^1]: SR 415.01
 [^2]: SR 415.011
 [^3]: SR 834.11
 [^4]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
 [^5]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
-[^6]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^7]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
-[^8]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^9]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
-[^10]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^11]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^6]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^7]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^8]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^9]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^10]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^11]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
 [^12]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^13]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^14]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
-[^15]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
+[^13]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^14]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
+[^15]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
 [^16]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
-[^17]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^18]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^19]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
+[^17]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
+[^18]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^19]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
 [^20]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^21]: Fassung gemäss Ziff. I der V des BASPO vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6595).
-[^22]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^23]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
+[^21]: Aufgehoben durch Ziff. I der V des BASPO vom 8. April 2020, mit Wirkung seit 1. Okt. 2021 (AS 2020 1537).
+[^22]: Aufgehoben durch Ziff. I der V des BASPO vom 8. April 2020, mit Wirkung seit 1. Okt. 2021 (AS 2020 1537).
+[^23]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
 [^24]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^25]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
-[^26]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
-[^27]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
-[^28]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
-[^29]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
-[^30]: SR 834.1
+[^25]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^26]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^27]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
+[^28]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
+[^29]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^30]: Fassung gemäss Ziff. I der V des BASPO vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4129).
 [^31]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^32]: Aufgehoben durch Ziff. I der V des BASPO vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4129).
+[^33]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^34]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
+[^35]: Fassung gemäss Ziff. I der V des BASPO vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1537).
+[^36]: SR 834.1
+[^37]: Aufgehoben durch Ziff. I der V des BASPO vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6595).
