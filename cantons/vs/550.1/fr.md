@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208271/fr"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/210074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la police cantonale
 (LPol)
-du 11.11.2016 (état 01.09.2021)
+du 11.11.2016 (état 01.10.2021)
 
 Le Grand Conseil du canton du Valais
 vu l'article 57 de la Constitution fédérale;
@@ -23,7 +23,7 @@ vu l'article 39 de la loi sur l'organisation des Conseils et les rapports entre
 les pouvoirs du 28 mars 1996;
 vu l’article 6 lettre b de la loi sur les communes du 5 février 2004;
 sur proposition du Conseil d’Etat,
-ordonne: 1)
+ordonne:1)
 
 1 Dispositions générales
 Art. 1
@@ -52,10 +52,9 @@ a)
 
 les autres lois cantonales prévoyant une intervention de police;
 
-1)
-
 Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
 * Tableaux des modifications à la fin du document
+1)
 
 1
 
@@ -92,14 +91,17 @@ Art. 3
 
 Mission générale
 
-La police cantonale a pour mission générale d'assurer la sécurité publique, le maintien de l'ordre ainsi que le respect des institutions démocra tiques en veillant à l'observation des lois.
+La police cantonale a pour mission générale d'assurer la sécurité publique,
+le maintien de l'ordre ainsi que le respect des institutions démocratiques en
+veillant à l'observation des lois.
 1
 
-Elle exerce sa mission générale par des actions préventives et répressives.
 2
 
-Elle recherche le renseignement, maintient et développe les réseaux
-utiles à ses missions.
+Elle exerce sa mission générale par des actions préventives et répressives.
+
+Elle recherche le renseignement, maintient et développe les réseaux utiles
+à ses missions.
 3
 
 4
@@ -122,7 +124,8 @@ a)
 Missions spécifiques
 a) Sécurité
 
-d'écarter les dangers concrets pour la sécurité publique et de réprimer les troubles à l'ordre;
+d'écarter les dangers concrets pour la sécurité publique et de réprimer
+les troubles à l'ordre;
 
 550.1
 b)
@@ -131,8 +134,8 @@ d)
 
 de porter assistance aux personnes directement menacées dans leur
 vie ou leur intégrité corporelle;
-de mettre en œuvre l'alarme et les mesures d'urgence dans toutes
-les situations de protection de la population;
+de mettre en œuvre l'alarme et les mesures d'urgence dans toutes les
+situations de protection de la population;
 de remplir les missions qui lui sont dévolues par la loi sur la protection
 de la population et la gestion des situations particulières et extraordinaires.
 
@@ -150,7 +153,9 @@ de procédure pénale suisse (CPP) et sa législation d'application.
 1
 
 Plus particulièrement, elle recherche les infractions, recueille les indices,
-met en sûreté et analyse les traces et les preuves, établit les faits, re cherche les suspects, au besoin les appréhende, établit leur identité, les interroge et les défère à l'autorité compétente.
+met en sûreté et analyse les traces et les preuves, établit les faits, recherche
+les suspects, au besoin les appréhende, établit leur identité, les interroge et
+les défère à l'autorité compétente.
 2
 
 Art. 6
@@ -158,7 +163,8 @@ Art. 6
 c) Proximité
 
 La police cantonale entretient un contact régulier avec la population et les
-partenaires de la société civile et politique dans le but de lutter contre la délinquance et de réduire le sentiment d'insécurité. La mission de police locale demeure réservée (art. 73).
+partenaires de la société civile et politique dans le but de lutter contre la délinquance et de réduire le sentiment d'insécurité. La mission de police locale
+demeure réservée (art. 73).
 1
 
 2
@@ -175,9 +181,8 @@ Art. 7
 
 d) Circulation
 
-La police cantonale accomplit les tâches relevant de la surveillance et de
-la régulation de la circulation routière selon la législation sur la circulation
-routière.
+La police cantonale accomplit les tâches relevant de la surveillance et de la
+régulation de la circulation routière selon la législation sur la circulation routière.
 1
 
 3
@@ -187,8 +192,8 @@ Art. 8
 
 e) Prévention
 
-La police cantonale veille à renforcer la sécurité de l’Etat, des personnes
-et des biens par une présence préventive, par des campagnes de sensibilisation et par d'autres mesures de prévention.
+La police cantonale veille à renforcer la sécurité de l’Etat, des personnes et
+des biens par une présence préventive, par des campagnes de sensibilisation et par d'autres mesures de prévention.
 1
 
 Dans un but éducatif et préventif, elle collabore avec d'autres organismes
@@ -246,17 +251,15 @@ Conseil d'Etat arrête:
 
 a)
 b)
+c)
 4
 
 l'organisation générale des unités, leur implantation territoriale, leurs
 missions et leur désignation;
 l'échelle des grades;
-
-550.1
-c)
-
 l'effectif du corps en policiers.
 
+550.1
 Art. 11
 
 Unité de la force publique
@@ -265,8 +268,8 @@ La police cantonale exerce l'ensemble de ses tâches sur tout le territoire
 cantonal.
 1
 
-Ses agents sont seuls habilités à opérer des actes de police et à recourir
-à la force, sous réserve des pouvoirs expressément attribués par la loi à
+Ses agents sont seuls habilités à opérer des actes de police et à recourir à
+la force, sous réserve des pouvoirs expressément attribués par la loi à
 d’autres agents.
 2
 
@@ -287,8 +290,7 @@ b)
 
 au ministère public ou au tribunal saisi de l'affaire en cas de poursuite
 dirigée contre une personne adulte;
-au tribunal des mineurs ou au tribunal saisi de l'affaire en cas de
-poursuite dirigée contre une personne mineure.
+au tribunal des mineurs ou au tribunal saisi de l'affaire en cas de poursuite dirigée contre une personne mineure.
 
 Si un membre de la police cantonale est impliqué dans une affaire pénale,
 le ministère public désigne les personnes chargées de l'enquête, en veillant
@@ -317,16 +319,16 @@ le Conseil d'Etat,
 2.
 le Chef du Département.
 
+Les autorités administratives cantonales et communales ne peuvent requérir, par l'intermédiaire du Chef du Département, l'intervention de la police
+cantonale que pour la mise en œuvre d'un moyen de contrainte et en démontrant que cette intervention est nécessaire à l'accomplissement d'une
+tâche qui leur est dévolue par la loi.
+2
+
 5
 
 550.1
-Les autorités administratives cantonales et communales ne peuvent requérir, par l'intermédiaire du Chef du Département, l'intervention de la police cantonale que pour la mise en œuvre d'un moyen de contrainte et en
-démontrant que cette intervention est nécessaire à l'accomplissement
-d'une tâche qui leur est dévolue par la loi.
-2
-
-Demeurent réservées les lois cantonales prescrivant une intervention de
-la police cantonale en matière administrative.
+Demeurent réservées les lois cantonales prescrivant une intervention de la
+police cantonale en matière administrative.
 3
 
 Art. 14
@@ -339,7 +341,8 @@ publique. Elle exécute notamment les tâches de la police de sécurité, de
 proximité ainsi que de circulation.
 1
 
-Elle exerce les tâches d'enquête qui n'exigent pas l'intervention de la police judiciaire.
+Elle exerce les tâches d'enquête qui n'exigent pas l'intervention de la police
+judiciaire.
 2
 
 Elle exerce les tâches de police administrative qui sont attribuées à la police cantonale par la législation spéciale.
@@ -366,8 +369,8 @@ Bas-Valais;
 des sections spécialisées.
 
 Chaque arrondissement se subdivise en bases territoriales et postes dont
-le nombre, l'importance et l'emplacement sont fixés par voie d'ordonnance
-et selon les besoins du service.
+le nombre, l'importance et l'emplacement sont fixés par voie d'ordonnance et
+selon les besoins du service.
 2
 
 3
@@ -377,27 +380,25 @@ La gendarmerie assure la permanence d’intervention 24h/24.
 Art. 16
 1
 
-La police judiciaire:
-
-a)
-
-6
-
 Police judiciaire
 a) Tâches
 
-exerce les tâches d'enquête dans les affaires dont l'importance, la
-complexité ou la nature particulière exigent son intervention;
+La police judiciaire:
 
-550.1
+a)
 b)
 
+exerce les tâches d'enquête dans les affaires dont l'importance, la
+complexité ou la nature particulière exigent son intervention;
 coordonne l'activité dans le domaine judiciaire.
 
 La répartition des tâches entre gendarmerie et police judiciaire fait l'objet
 d'une instruction de service interne à la police cantonale.
 2
 
+6
+
+550.1
 Art. 17
 1
 
@@ -425,13 +426,12 @@ Art. 18
 
 Délégation de compétence - Voie de service - Documents internes
 
-Le commandant organise son remplacement et désigne les officiers
-d'état-major qui assument la permanence opérationnelle en qualité d'officiers de service.
+Le commandant organise son remplacement et désigne les officiers d'étatmajor qui assument la permanence opérationnelle en qualité d'officiers de
+service.
 1
 
 Sauf instruction contraire du commandant, chaque officier d'état-major est
-investi d'une délégation générale de compétence pour toutes les affaires
-ordinaires dont il a la responsabilité. Celui-ci peut déléguer, sous sa responsabilité, une partie de ses pouvoirs à son remplaçant.
+investi d'une délégation générale de compétence pour toutes les affaires ordinaires dont il a la responsabilité. Celui-ci peut déléguer, sous sa responsabilité, une partie de ses pouvoirs à son remplaçant.
 2
 
 3
@@ -451,19 +451,19 @@ Les modes d'intervention de la police cantonale en matière de poursuite
 pénale (art. 5) sont régis par le CPP et sa législation d'application.
 1
 
+Les modes d'intervention de la police cantonale en matière de sécurité (art.
+4) sont régis par le présent chapitre. Les lois spéciales sont réservées.
+2
+
 7
 
 550.1
-Les modes d'intervention de la police cantonale en matière de sécurité
-(art. 4) sont régis par le présent chapitre. Les lois spéciales sont réservées.
-2
-
 Art. 20
 
 Principe de légalité
 
-Dans ses interventions, la police cantonale se conforme à la Constitution
-et se fonde sur la loi.
+Dans ses interventions, la police cantonale se conforme à la Constitution et
+se fonde sur la loi.
 1
 
 Elle peut prendre, même en l'absence de base légale, les mesures indispensables pour préserver l'ordre public d'un danger grave, direct et imminent ou pour rétablir l'ordre public si celui-ci a été troublé.
@@ -492,7 +492,7 @@ que le but recherché ne peut être atteint par une mesure moins
 contraignante, et
 qu'il existe un rapport raisonnable entre ce but et les intérêts compromis par la mesure.
 
-Elle met fin à la mesure lorsque le but est atteint ou qu'il se révèle impos sible à atteindre.
+Elle met fin à la mesure lorsque le but est atteint ou qu'il se révèle impossible à atteindre.
 2
 
 Art. 23
@@ -505,21 +505,19 @@ Lorsqu'il s’agit de réprimer un trouble grave ou d'écarter un danger imminen
 a)
 b)
 
+c)
+
 8
 
 le perturbateur ou la personne responsable du comportement du perturbateur;
 le propriétaire ou la personne qui en a la maîtrise effective à un autre
 titre, si le trouble ou la menace pour la sécurité publique émane d'un
 objet ou d'un animal;
-
-550.1
-c)
-
 d'autres personnes, lorsqu'il existe une impossibilité de mettre fin à la
 perturbation ou d'écarter le danger par un autre moyen, à condition
-que l'intervention à l'encontre du non-perturbateur ne porte pas une
-atteinte importante à ses droits et soit limitée dans le temps.
+que l'intervention à l'encontre du non-perturbateur ne porte pas une atteinte importante à ses droits et soit limitée dans le temps.
 
+550.1
 Art. 24
 1
 
@@ -546,14 +544,16 @@ dans un délai de 30 jours, auprès du Département pour autant qu’aucune
 voie de recours ne soit ouverte.
 1
 
-La décision du Département peut faire l’objet d’un recours auprès d’un
-juge du Tribunal cantonal.
+La décision du Département peut faire l’objet d’un recours auprès d’un juge
+du Tribunal cantonal.
 2
 
 La procédure est régie par la loi sur la procédure et la juridiction administratives (LPJA).
 3
 
-Demeure réservé le recours contre les décisions et les actes de procédure de la police cantonale dans les affaires judiciaires selon les dispositions du CPP.
+Demeure réservé le recours contre les décisions et les actes de procédure
+de la police cantonale dans les affaires judiciaires selon les dispositions du
+CPP.
 4
 
 Art. 26
@@ -573,9 +573,6 @@ La décision du tribunal est sujette à recours auprès d’un juge du Tribunal
 cantonal. Les articles 379 à 397 CPP s’appliquent par analogie.
 3
 
-9
-
-550.1
 4.2 Mesures de police
 Art. 27
 
@@ -586,9 +583,12 @@ qu’ils interpellent dans l’exercice de leurs fonctions, qu’elle justifie d
 identité.
 1
 
+9
+
+550.1
 Le contrôle d’identité doit être effectué pour des raisons objectives minimales. Il doit viser au maintien de l’ordre ou à la sauvegarde de la sécurité
-publique, ou encore s’inscrire dans le cadre d’une recherche de personne.
-Il ne doit pas aller au-delà de ce qui est indispensable à la vérification de
+publique, ou encore s’inscrire dans le cadre d’une recherche de personne. Il
+ne doit pas aller au-delà de ce qui est indispensable à la vérification de
 l’identité.
 2
 
@@ -607,9 +607,8 @@ Art. 28
 
 Mesures d’identification
 
-Lorsque les procédés ordinaires de vérification de l’identité d’une personne n’ont pas donné de résultat satisfaisant, celle-ci peut être soumise
-par la police cantonale à des mesures d’identification telles que la prise de
-photographies, d’empreintes digitales ou palmaires, ou d’autres données signalétiques biométriques propres à établir l’identité.
+Lorsque les procédés ordinaires de vérification de l’identité d’une personne
+n’ont pas donné de résultat satisfaisant, celle-ci peut être soumise par la police cantonale à des mesures d’identification telles que la prise de photographies, d’empreintes digitales ou palmaires, ou d’autres données signalétiques biométriques propres à établir l’identité.
 1
 
 Si la personne s’oppose aux mesures, la décision est prise par l’officier de
@@ -631,15 +630,15 @@ L’identification au moyen de profils d’ADN est régie par la loi fédérale 
 les profils d’ADN.
 1
 
-10
-
-550.1
 L’officier de service est compétent pour ordonner les mesures d’identification en dehors d’une procédure pénale, prévues à l’article 6 de la loi sur les
 profils d’ADN. Un recours auprès d’un juge du Tribunal cantonal peut être
 formé contre cette décision. Il n’a pas d’effet suspensif sauf décision
 contraire du juge saisi. La LPJA s’applique pour le surplus.
 2
 
+10
+
+550.1
 Le prélèvement invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité sont ordonnés par le tribunal des mesures de
 contrainte.
 3
@@ -669,8 +668,10 @@ Art. 31
 
 Surveillance de la correspondance par poste et télécommunication
 
-En dehors d’une procédure pénale, l’officier de service est compétent
-pour ordonner, en cas d’urgence, une surveillance au sens de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication en vue de retrouver une personne disparue. *
+En dehors d’une procédure pénale, l’officier de service est compétent pour
+ordonner, en cas d’urgence, une surveillance au sens de la loi fédérale sur
+la surveillance de la correspondance par poste et télécommunication en vue
+de retrouver une personne disparue. *
 1
 
 Le tribunal des mesures de contrainte est compétent pour autoriser la surveillance.
@@ -690,21 +691,20 @@ lieu, respectivement d’un périmètre, ou leur en interdire l’accès:
 1
 
 a)
-
-si elles sont menacées d’un danger grave et imminent;
-
-11
-
-550.1
 b)
 
 c)
 
-d)
-
-s’il y a de sérieuses raisons de soupçonner qu’elles ou d’autres personnes faisant manifestement partie du même attroupement menacent ou troublent la sécurité publique;
+si elles sont menacées d’un danger grave et imminent;
+s’il y a de sérieuses raisons de soupçonner qu’elles ou d’autres personnes faisant manifestement partie du même attroupement menacent
+ou troublent la sécurité publique;
 si elles peuvent mettre en danger la vie ou l’intégrité corporelle, psychique ou sexuelle d’une ou plusieurs autres personnes, ou peuvent
 menacer sérieusement d’y attenter;
+11
+
+550.1
+d)
+
 si elles gênent les interventions visant au maintien de l’ordre ou au rétablissement de la sécurité publique, en particulier les interventions
 des forces de police, des services de défense contre l’incendie ou des
 services de sauvetage.
@@ -736,9 +736,10 @@ Art. 34
 
 Privation de liberté aux fins de sécurité
 
-La police cantonale peut retenir une personne dans des locaux appropriés, aux fins de sécurité, notamment lorsque sa protection ou celle d’un
-tiers contre un danger menaçant son intégrité psychique, physique ou
-sexuelle l’exige.
+La police cantonale peut retenir une personne dans des locaux appropriés,
+aux fins de sécurité, notamment lorsque sa protection ou celle d’un tiers
+contre un danger menaçant son intégrité psychique, physique ou sexuelle
+l’exige.
 1
 
 Sur demande de la police cantonale, le service spécialisé en matière de
@@ -747,7 +748,7 @@ détention doit mettre à disposition les locaux appropriés.
 
 La personne retenue est informée sans délai des motifs de sa privation de
 liberté. Elle doit pouvoir contacter au plus vite un proche ou une personne
-de confiance, à condition que le but de la mesure ne s’en trouve pas com promis.
+de confiance, à condition que le but de la mesure ne s’en trouve pas compromis.
 3
 
 Sauf en cas de soustraction à l’exécution d’une mesure privative de liberté
@@ -755,23 +756,21 @@ exécutoire, pénale ou administrative, elle est libérée:
 4
 
 a)
+b)
+
+dès que le motif de la privation de liberté a disparu;
+dans tous les cas après 24 heures, si la prolongation de la privation de
+liberté n’a pas été ordonnée par décision judiciaire.
+
+Dès le commencement de la privation de liberté, la personne concernée
+peut saisir le tribunal des mesures de contrainte afin qu’il examine la légalité
+de la mesure prise à son encontre. La requête n’a pas d’effet suspensif. La
+décision du tribunal est sujette à recours auprès d’un juge du Tribunal cantonal. Pour le surplus, le CPP s’applique par analogie.
+5
 
 12
 
-dès que le motif de la privation de liberté a disparu;
-
 550.1
-b)
-
-dans tous les cas après 24 heures, si la prolongation de la privation
-de liberté n’a pas été ordonnée par décision judiciaire.
-
-Dès le commencement de la privation de liberté, la personne concernée
-peut saisir le tribunal des mesures de contrainte afin qu’il examine la légalité de la mesure prise à son encontre. La requête n’a pas d’effet suspensif.
-La décision du tribunal est sujette à recours auprès d’un juge du Tribunal
-cantonal. Pour le surplus, le CPP s’applique par analogie.
-5
-
 6
 
 Les dispositions relatives à la protection de la personne sont réservées.
@@ -789,8 +788,8 @@ Art. 36
 
 Fouille de personnes
 
-La police cantonale peut procéder à la fouille d’une personne, y compris
-de ses effets et de ses bagages:
+La police cantonale peut procéder à la fouille d’une personne, y compris de
+ses effets et de ses bagages:
 1
 
 a)
@@ -801,19 +800,19 @@ pour assurer sa propre sécurité, notamment en cas d’interpellation de
 la personne;
 pour prévenir, en un lieu déterminé, un risque concret d’atteinte à la
 sécurité de personnes ou de biens;
-pour établir l’identité de la personne, si elle est inconsciente, en état
-de détresse ou décédée.
+pour établir l’identité de la personne, si elle est inconsciente, en état de
+détresse ou décédée.
 
 Les dispositions du CPP s’appliquent par analogie pour l’exécution de la
 fouille de personnes.
 2
 
 Art. 37
+1
 
 Fouille d’objets mobiliers
 
 La police cantonale peut fouiller des véhicules ou d’autres objets mobiliers:
-1
 
 a)
 b)
@@ -825,11 +824,8 @@ s’il y a des raisons de soupçonner qu’une personne doit être placée
 sous la garde de la police cantonale;
 s’il y a des raisons de soupçonner que ces objets contiennent euxmêmes des objets qui doivent être mis en sûreté.
 
-13
-
-550.1
-La fouille est, dans la mesure du possible, effectuée en présence de la
-personne qui a la maîtrise de l’objet. En son absence, il est dressé un rapport de la fouille.
+La fouille est, dans la mesure du possible, effectuée en présence de la personne qui a la maîtrise de l’objet. En son absence, il est dressé un rapport
+de la fouille.
 2
 
 Art. 38
@@ -840,10 +836,14 @@ La police cantonale peut pénétrer, au besoin par la force, dans un immeuble:
 1
 
 a)
+
+lorsqu’on appelle au secours de l’intérieur;
+13
+
+550.1
 b)
 2
 
-lorsqu’on appelle au secours de l’intérieur;
 en cas de danger grave et imminent pour des personnes s’y trouvant.
 
 Un rapport doit être établi.
@@ -852,7 +852,10 @@ Art. 39
 
 Accès aux propriétés privées et aux chemins ou sentiers publics
 
-La police cantonale a le droit de passer, au besoin par la force, nonobstant toute interdiction, par tout chemin ou sentier public ou privé ou au travers des propriétés lorsqu’elle le juge utile ou nécessaire à l’accomplissement de ses tâches.
+La police cantonale a le droit de passer, au besoin par la force, nonobstant
+toute interdiction, par tout chemin ou sentier public ou privé ou au travers
+des propriétés lorsqu’elle le juge utile ou nécessaire à l’accomplissement de
+ses tâches.
 1
 
 Art. 40
@@ -871,19 +874,14 @@ pour protéger la personne qui en est propriétaire ou possesseur légitime cont
 
 La personne dont l’objet ou l’animal a été saisi est informée du motif de
 cette mesure. Les objets saisis sont pourvus d’une marque distinctive,
-conservés par l’autorité et consignés dans un inventaire; des mesures analogues sont prises à l’égard des animaux. Les personnes concernées en
-reçoivent une copie sur demande.
+conservés par l’autorité et consignés dans un inventaire; des mesures analogues sont prises à l’égard des animaux. Les personnes concernées en reçoivent une copie sur demande.
 2
 
-Dès que les conditions préalables à la saisie provisoire ont disparu, les
-objets ou animaux sont restitués à la personne à laquelle ils ont été enlevés, sauf s’il subsiste un doute quant au droit de cette personne sur lesdits
-objets ou si l’objet ou l’animal constitue une menace pour la sécurité des
-personnes (al. 7 et 8).
+Dès que les conditions préalables à la saisie provisoire ont disparu, les objets ou animaux sont restitués à la personne à laquelle ils ont été enlevés,
+sauf s’il subsiste un doute quant au droit de cette personne sur lesdits objets
+ou si l’objet ou l’animal constitue une menace pour la sécurité des personnes (al. 7 et 8).
 3
 
-14
-
-550.1
 4
 
 Un objet provisoirement saisi peut être réalisé:
@@ -900,19 +898,24 @@ si l’objet perd rapidement de la valeur, ou
 si la conservation ou l’entretien de l’objet entraîne des frais ou des difficultés disproportionnés.
 
 Les dépenses engendrées par la saisie, la conservation d’un objet ou le
-placement d’un animal, ainsi que les frais liés à la réalisation des objets
-sont à la charge du perturbateur.
+placement d’un animal, ainsi que les frais liés à la réalisation des objets sont
+à la charge du perturbateur.
 5
 
+14
+
+550.1
 La restitution de l’objet ou du produit de sa réalisation peut être liée au règlement des frais. Si le paiement n’intervient pas dans le délai raisonnable
 qui a été imparti, l’objet peut être réalisé.
 6
 
-La police cantonale ordonne la destruction de l’objet saisi qui constitue
-une menace pour la sécurité des personnes. Sa décision est sujette à recours auprès d’un juge du Tribunal cantonal.
+La police cantonale ordonne la destruction de l’objet saisi qui constitue une
+menace pour la sécurité des personnes. Sa décision est sujette à recours
+auprès d’un juge du Tribunal cantonal.
 7
 
-Les mesures prévues aux alinéas 4 à 7 s’appliquent par analogie à l’animal provisoirement saisi.
+Les mesures prévues aux alinéas 4 à 7 s’appliquent par analogie à l’animal
+provisoirement saisi.
 8
 
 4.3 Mesures de surveillance secrète
@@ -920,7 +923,8 @@ Art. 41
 
 Surveillance discrète et contrôle ciblé
 
-Pour prévenir les risques pour la sécurité publique ou préserver la sécurité intérieure ou extérieure de la Suisse, la police cantonale peut, aux conditions prévues aux articles 33 et 34 de l’ordonnance fédérale N-SIS, signaler
+Pour prévenir les risques pour la sécurité publique ou préserver la sécurité
+intérieure ou extérieure de la Suisse, la police cantonale peut, aux conditions prévues aux articles 33 et 34 de l’ordonnance fédérale N-SIS, signaler
 dans le système d’information de Schengen des personnes et des objets
 aux fins de surveillance discrète ou de contrôle ciblé.
 1
@@ -931,24 +935,20 @@ Observation préventive
 
 Afin d’empêcher la commission de crimes ou de délits, la police cantonale
 peut, avant l’ouverture d’une procédure pénale, observer secrètement des
-personnes et des choses dans des lieux librement accessibles, effectuer
-des enregistrements audio et vidéo, utiliser des moyens techniques de localisation, aux conditions suivantes:
+personnes et des choses dans des lieux librement accessibles, effectuer des
+enregistrements audio et vidéo, utiliser des moyens techniques de localisation, aux conditions suivantes:
 1
 
 a)
+b)
 
 elle dispose d’indices sérieux laissant présumer que des crimes ou
 des délits pourraient être commis, et
-15
-
-550.1
-b)
-
 d’autres formes d’investigation n’auraient aucune chance d’aboutir ou
 seraient excessivement difficiles.
 
-La poursuite d’une observation préventive au-delà d’un mois est soumise
-à l’autorisation du ministère public.
+La poursuite d’une observation préventive au-delà d’un mois est soumise à
+l’autorisation du ministère public.
 2
 
 3
@@ -959,6 +959,9 @@ Les personnes qui ont fait l’objet d’une observation préventive peuvent int
 397 CPP s’appliquent par analogie.
 4
 
+15
+
+550.1
 Art. 43
 
 Recherches préliminaires secrètes
@@ -979,9 +982,9 @@ La poursuite de recherches préliminaires secrètes au-delà d’un mois est
 soumise à l’autorisation du ministère public.
 2
 
-L’agent affecté aux recherches préliminaires secrètes n’est pas muni
-d’une identité d’emprunt. Sa véritable identité ainsi que sa fonction figurent
-dans les dossiers de la procédure et sont divulgués lors des auditions.
+L’agent affecté aux recherches préliminaires secrètes n’est pas muni d’une
+identité d’emprunt. Sa véritable identité ainsi que sa fonction figurent dans
+les dossiers de la procédure et sont divulgués lors des auditions.
 3
 
 4
@@ -1003,8 +1006,6 @@ b)
 c)
 2
 
-16
-
 des soupçons suffisants laissent penser qu’une infraction au sens de
 l’article 286 alinéa 2 CPP pourrait être commise;
 cette mesure se justifie au regard de la gravité de l’infraction, et
@@ -1013,7 +1014,6 @@ seraient excessivement difficiles.
 
 Le commandant dote l’agent infiltré d’une identité d’emprunt.
 
-550.1
 L’intervention d’un agent infiltré requiert l’autorisation du tribunal des mesures de contrainte. La police cantonale adresse sa demande au plus tard
 24 heures après que l’investigation préliminaire secrète ait été ordonnée.
 3
@@ -1030,7 +1030,11 @@ Le commandant effectue les démarches pour l’obtention des titres fictifs
 nécessaires et pour fournir un crédit financier en cas de besoin.
 2
 
-Il est interdit à l’agent infiltré d’utiliser à d’autres fins les identités d’emprunt fournies pour la pratique de son activité ciblée.
+16
+
+550.1
+Il est interdit à l’agent infiltré d’utiliser à d’autres fins les identités d’emprunt
+fournies pour la pratique de son activité ciblée.
 3
 
 Le commandant, l’agent infiltré concerné et le tribunal des mesures de
@@ -1041,8 +1045,8 @@ contrainte ne divulguent sous aucun prétexte les identités d’emprunt.
 
 L’agent infiltré conserve l’ensemble des pièces relatives à son activité.
 
-Les informations recueillies au cours d’une investigation préliminaire secrète ne peuvent servir de preuve ou être exploitées pour d’autres investigations que si la personne qui les a recueillies a été désignée comme
-agent infiltré et que sa désignation a été autorisée par le tribunal des me sures de contrainte.
+Les informations recueillies au cours d’une investigation préliminaire secrète ne peuvent servir de preuve ou être exploitées pour d’autres investigations que si la personne qui les a recueillies a été désignée comme agent infiltré et que sa désignation a été autorisée par le tribunal des mesures de
+contrainte.
 6
 
 7
@@ -1063,9 +1067,6 @@ une ordonnance les instruments appropriés à l’exercice de la contrainte et
 les conditions de leur utilisation.
 2
 
-17
-
-550.1
 Art. 47
 1
 
@@ -1079,11 +1080,15 @@ b)
 c)
 
 si la personne concernée oppose une résistance violente, qu’elle
-adopte un comportement permettant de soupçonner qu’elle va
-prendre la fuite ou qu’elle paraît de quelque autre manière dangereuse ou qu’elle est réputée telle;
+adopte un comportement permettant de soupçonner qu’elle va prendre
+la fuite ou qu’elle paraît de quelque autre manière dangereuse ou
+qu’elle est réputée telle;
 si plusieurs personnes sont transportées ensemble;
 pour la conduite de prévenus ou de détenus.
 
+17
+
+550.1
 Art. 48
 
 Usage de l’arme à feu avec munition létale
@@ -1099,8 +1104,7 @@ b)
 c)
 
 si ses membres ou d’autres personnes font l’objet d’une attaque sérieuse ou que celle-ci est imminente;
-si une personne veut prendre la fuite alors qu’elle a commis ou est
-fortement soupçonnée d’avoir commis une infraction grave, révélant
+si une personne veut prendre la fuite alors qu’elle a commis ou est fortement soupçonnée d’avoir commis une infraction grave, révélant
 qu’elle présente un danger particulier pour la vie, l’intégrité corporelle
 ou la santé d’autrui, et conduisant à redouter qu’elle n’use de violences similaires aussi dans la fuite;
 pour empêcher la commission d’un crime ou d’un délit grave imminent
@@ -1126,22 +1130,19 @@ Art. 49
 
 Tir ultime
 
-Le tir ultime, ou tir mortel ordonné, est autorisé dans un but de légitime
-défense d’autrui ou d’état de nécessité pour autrui.
+Le tir ultime, ou tir mortel ordonné, est autorisé dans un but de légitime défense d’autrui ou d’état de nécessité pour autrui.
 1
 
-18
-
-550.1
 Le Conseil d’Etat désigne, par décision préalable, les personnes habilitées
 à autoriser le tir ultime.
 2
 
-Le tir ultime ne doit survenir que lorsqu’il représente le seul moyen de
-neutraliser l’agresseur et lorsque tous les autres moyens moins incisifs font
-défaut ou n’entrent pas en considération selon les circonstances.
+Le tir ultime ne doit survenir que lorsqu’il représente le seul moyen de neutraliser l’agresseur et lorsque tous les autres moyens moins incisifs font défaut ou n’entrent pas en considération selon les circonstances.
 3
 
+18
+
+550.1
 5 Traitement des données de police
 Art. 50
 
@@ -1154,10 +1155,9 @@ La loi sur l’information du public, la protection des données et l’archivag
 s’applique pour le surplus (LIPDA).
 2
 
-Le traitement des données servant ou ayant servi à l’accomplissement
-des tâches de la police judiciaire est réglé dans le CPP, la loi d’application
-du CPP, le concordat réglant la coopération en matière de police en Suisse
-romande et dans la loi concernant les dossiers de police judiciaire.
+Le traitement des données servant ou ayant servi à l’accomplissement des
+tâches de la police judiciaire est réglé dans le CPP, la loi d’application du
+CPP, le concordat réglant la coopération en matière de police en Suisse romande et dans la loi concernant les dossiers de police judiciaire.
 3
 
 Art. 51
@@ -1165,8 +1165,8 @@ Art. 51
 Données de police
 
 On entend par données de police les données personnelles ou sensibles
-nécessaires à la police cantonale dans l’accomplissement des tâches qui
-lui incombent en vertu de la présente loi.
+nécessaires à la police cantonale dans l’accomplissement des tâches qui lui
+incombent en vertu de la présente loi.
 1
 
 Art. 52
@@ -1181,17 +1181,12 @@ Art. 53
 
 Systèmes d’information
 
-La police cantonale exploite des systèmes d’information pour l’accomplissement de ses tâches légales, en particulier pour ses tâches de sécurité
-publique et de police administrative.
+La police cantonale exploite des systèmes d’information pour l’accomplissement de ses tâches légales, en particulier pour ses tâches de sécurité publique et de police administrative.
 1
 
-Elle exploite en outre des systèmes d’information à des fins de gestion
-administrative.
+Elle exploite en outre des systèmes d’information à des fins de gestion administrative.
 2
 
-19
-
-550.1
 Art. 54
 
 Obligation de renseigner
@@ -1200,9 +1195,13 @@ Les services de l’administration cantonale et communale fournissent, gratuitem
 1
 
 Les services de l’administration cantonale fournissent, gratuitement, à la
-police municipale, tous les renseignements nécessaires à l’accomplissement de ses missions.
+police municipale, tous les renseignements nécessaires à l’accomplissement
+de ses missions.
 2
 
+19
+
+550.1
 Art. 55
 
 Communication de données - Limites
@@ -1223,14 +1222,11 @@ Art. 56
 
 Droit d’accès - Limites
 
-Le droit d’accès de la personne concernée à ses données de police, la
-procédure applicable et les voies de droit sont prévus par la LIPDA, sous
-réserve de l’alinéa 2.
+Le droit d’accès de la personne concernée à ses données de police, la procédure applicable et les voies de droit sont prévus par la LIPDA, sous réserve de l’alinéa 2.
 1
 
-Outre les motifs prévus par la LIPDA, l’accès aux données de police est
-refusé ou restreint à l’égard du particulier qui en fait la demande lorsque
-cela est nécessaire pour:
+Outre les motifs prévus par la LIPDA, l’accès aux données de police est refusé ou restreint à l’égard du particulier qui en fait la demande lorsque cela
+est nécessaire pour:
 2
 
 a)
@@ -1253,12 +1249,9 @@ Les données traitées dans les systèmes d’information de police sont
 conservées aussi longtemps que le but poursuivi l’exige.
 1
 
-20
-
-550.1
 Le Conseil d’Etat définit, dans une ordonnance, la durée de conservation
-des différentes données de police en tenant compte de leur nature et du
-but de la conservation. Cette durée ne peut toutefois excéder 50 ans.
+des différentes données de police en tenant compte de leur nature et du but
+de la conservation. Cette durée ne peut toutefois excéder 50 ans.
 2
 
 3
@@ -1268,9 +1261,12 @@ A l’échéance du délai de conservation, les données de police sont:
 a)
 b)
 
+20
+
 versées aux archives de l’Etat selon les prescriptions de la LIPDA ou
 détruites.
 
+550.1
 Art. 58
 
 Vidéo et audio-surveillance
@@ -1279,8 +1275,8 @@ Les mesures de vidéo et d’audio-surveillance doivent être dictées par un
 motif d’intérêt public et être conformes au principe de proportionnalité.
 1
 
-Les mesures de vidéo et d’audio-surveillance peuvent être mises en
-œuvre dans l’espace public:
+Les mesures de vidéo et d’audio-surveillance peuvent être mises en œuvre
+dans l’espace public:
 2
 
 a)
@@ -1320,41 +1316,69 @@ vidéo-surveillance des lieux et bâtiments publics.
 Les communes doivent mettre gratuitement à disposition de la police cantonale leurs enregistrements.
 5
 
+Art. 59
+
+Recherche automatisée de véhicules *
+
+La police cantonale peut enregistrer de manière automatisée (optiquement)
+les véhicules et leurs plaques d'immatriculation à des fins de recherche de
+personnes ou de biens et pour la prévention, la détection et la poursuite de
+crimes et de délits. *
+1
+
+Elle peut comparer automatiquement les données avec des bases de données, les analyser et les utiliser pour créer des profils de mouvements. La
+comparaison automatisée des données est admissible: *
+2
+
+a)
+
+avec les systèmes de recherches informatisées de personnes et d’objets;
 21
 
 550.1
-Art. 59
-
-Recherche automatisée de véhicules et de personnes
-
-La police cantonale peut procéder à la saisie automatisée de plaques de
-contrôle de véhicules aux fins de comparaison dans des bases de données.
-1
-
-2
-
-La comparaison automatisée des données est admissible:
-
-a)
-b)
+b) * avec les avis de recherche de la police cantonale;
+c) * avec des informations sur les plaques d’immatriculation de véhicules
+dont le détenteur s'est vu retirer ou refuser son permis de conduire.
 3
 
-Les données saisies automatiquement sont effacées:
+Les données enregistrées automatiquement sont effacées: *
 
-a)
-b)
-
+a) * dans un délai de 100 jours maximum dans les cas où la comparaison
+avec les bases de données n’a donné aucun résultat;
+b) * dans les délais prévus par les dispositions applicables de la procédure
+administrative ou pénale concernée lorsqu’une concordance est établie.
+La police cantonale peut, dans un délai de 100 jours au maximum, utiliser
+les données enregistrées automatiquement à des fins: *
 4
 
-avec les systèmes de recherches informatisées de personnes et d’objets;
-avec les avis de recherche de la police cantonale.
-immédiatement dans les cas où la comparaison avec les bases de
-données n’a donné aucun résultat;
-dans les délais prévus par les dispositions applicables de la procédure administrative ou pénale concernée lorsqu’une concordance est
-établie.
+a) * d’enquête sur les crimes et les délits;
+b) * de recherche de personnes disparues ou évadées.
+5
 
-L’article 58 alinéa 3 lettres b à e s’applique pour le surplus par analogie
+L’article 58 alinéa 3 lettres b à e s’applique pour le surplus par analogie. *
 
+Art. 59a * Echange de données dans le cadre de la procédure d'appel
+Aux fins mentionnées à l’article 59 alinéa 1, la police cantonale peut, par le
+biais d’une procédure d’appel en ligne, obtenir des données relatives à la recherche automatisée de véhicules auprès d'autres autorités de police fédérales, cantonales et communales, de la police nationale du Liechtenstein, de
+l'Office fédéral des routes (OFROU) et de l'Office fédéral de la douane et de
+la sécurité des frontières (OFDF) et traiter les données ainsi collectées
+conformément à l'article 59 alinéa 3.
+1
+
+Aux fins prévues à l'article 59 alinéa 1, la police cantonale peut, par le biais
+d’une procédure d’appel en ligne, communiquer les données issues de la recherche automatisée de véhicules à d'autres autorités de police fédérales,
+cantonales et communales, à la police nationale du Liechtenstein et à
+l'OFDF.
+2
+
+A cette fin, elle peut mettre en place des interfaces d’échange avec les
+systèmes respectifs de ces autorités en matière de détection automatisée de
+véhicules.
+3
+
+22
+
+550.1
 6 Statut des membres de la police cantonale
 Art. 60
 
@@ -1365,7 +1389,8 @@ de police.
 1
 
 Le policier est un agent de la force publique, titulaire du brevet fédéral
-d’aptitude ou d’un titre jugé équivalent, qui a pour fonction de faire respec ter ou d’appliquer les règles de police.
+d’aptitude ou d’un titre jugé équivalent, qui a pour fonction de faire respecter
+ou d’appliquer les règles de police.
 2
 
 On entend par force publique l’ensemble des agents armés, placés sous
@@ -1376,9 +1401,6 @@ besoin par la force, le maintien de l’ordre, la sauvegarde de la sécurité pu
 L’auxiliaire de police est un collaborateur civil remplissant des tâches administratives, techniques ou de sécurité ne nécessitant pas un statut de policier.
 4
 
-22
-
-550.1
 Art. 61
 
 Droit applicable
@@ -1387,8 +1409,7 @@ Les auxiliaires de police sont soumis à la législation sur le personnel de
 l’Etat.
 1
 
-Les policiers sont soumis à la législation sur le personnel de l’Etat, sous
-réserve des dispositions du présent chapitre (art. 62 à 71).
+Les policiers sont soumis à la législation sur le personnel de l’Etat, sous réserve des dispositions du présent chapitre (art. 62 à 71).
 2
 
 Art. 62
@@ -1412,6 +1433,9 @@ Les autres conditions d’admission sont définies dans une ordonnance du
 Conseil d’Etat.
 2
 
+23
+
+550.1
 Art. 63
 
 Recrutement
@@ -1421,8 +1445,7 @@ la base d’une décision d’autorisation d’ouverture de campagne délivrée 
 le Conseil d’Etat.
 1
 
-Les conditions d’admission à l’école d’aspirants sont arrêtées dans une
-ordonnance.
+Les conditions d’admission à l’école d’aspirants sont arrêtées dans une ordonnance.
 2
 
 Au terme de la procédure, la décision d’engagement en qualité d’aspirant
@@ -1433,34 +1456,32 @@ Art. 64
 
 Formation
 
-Les aspirants policiers sont astreints à suivre la formation de base certifiée par le brevet fédéral de policier.
+Les aspirants policiers sont astreints à suivre la formation de base certifiée
+par le brevet fédéral de policier.
 1
 
 L’engagement des aspirants policiers au sein du corps de la police cantonale est conditionné par la réussite de ce brevet.
 2
 
 Les policiers sont astreints à suivre des formations continues définies par
-le commandement de la police cantonale leur permettant de maintenir un
-niveau de capacité en adéquation avec leurs missions.
+le commandement de la police cantonale leur permettant de maintenir un niveau de capacité en adéquation avec leurs missions.
 3
 
-23
-
-550.1
 Art. 65
 
 Serment
 
-Lors de leur entrée en fonction, les policiers prêtent le serment suivant
-devant le représentant du Conseil d’Etat:
+Lors de leur entrée en fonction, les policiers prêtent le serment suivant devant le représentant du Conseil d’Etat:
 1
 
-"Je jure, par le nom de Dieu, ou je promets solennellement, d’être fidèle à
-la Constitution, d’obéir à mes chefs en tout ce qui concerne le service auquel je suis appelé, de remplir fidèlement tous les devoirs qui me sont im posés par les lois et règlements relatifs à mon service, de garder les secrets qui me sont confiés, de faire preuve d’une intégrité absolue dans
-l’exercice de mes fonctions et de ne faire usage de la force qui m’est
-confiée que pour le maintien de l’ordre et l’exécution des lois."
-Les auxiliaires de police peuvent, selon leurs missions, être appelés à
-prêter serment.
+"Je jure, par le nom de Dieu, ou je promets solennellement, d’être fidèle à la
+Constitution, d’obéir à mes chefs en tout ce qui concerne le service auquel
+je suis appelé, de remplir fidèlement tous les devoirs qui me sont imposés
+par les lois et règlements relatifs à mon service, de garder les secrets qui
+me sont confiés, de faire preuve d’une intégrité absolue dans l’exercice de
+mes fonctions et de ne faire usage de la force qui m’est confiée que pour le
+maintien de l’ordre et l’exécution des lois."
+Les auxiliaires de police peuvent, selon leurs missions, être appelés à prêter serment.
 2
 
 Art. 66
@@ -1468,10 +1489,13 @@ Art. 66
 Indemnité lors de la cessation des rapports de service
 
 Tout agent qui démissionne ou qui est licencié par sa faute avant d’avoir
-accompli cinq années de service est redevable à l’Etat d’une indemnité
-fixée dans l’ordonnance à raison de la formation reçue.
+accompli cinq années de service est redevable à l’Etat d’une indemnité fixée
+dans l’ordonnance à raison de la formation reçue.
 1
 
+24
+
+550.1
 Art. 67
 
 Secret de fonction
@@ -1481,38 +1505,35 @@ fonction pour toutes les informations dont ils ont connaissance dans l’exercic
 communiquer à autrui.
 1
 
-Cette obligation subsiste même après la cessation des rapports de service.
 2
+
+Cette obligation subsiste même après la cessation des rapports de service.
 
 Art. 68
 
 Déposition en justice
 
-Les membres de la police cantonale ne peuvent déposer en justice
-comme partie, témoin ou expert, sur les constatations se rapportant à leurs
-obligations ou faites en raison de leurs fonctions ou dans l’accomplissement de leur service, qu’avec l’autorisation du commandant de la police
-cantonale, respectivement du Chef du Département si l’autorisation
-concerne le commandant.
+Les membres de la police cantonale ne peuvent déposer en justice comme
+partie, témoin ou expert, sur les constatations se rapportant à leurs obligations ou faites en raison de leurs fonctions ou dans l’accomplissement de
+leur service, qu’avec l’autorisation du commandant de la police cantonale,
+respectivement du Chef du Département si l’autorisation concerne le commandant.
 1
 
 Cette autorisation est nécessaire, même après la cessation des rapports
 de service.
 2
 
-24
-
-550.1
 Art. 69
 
 Assistance d’un avocat
 
-Lorsqu’un membre de la police cantonale est impliqué dans une procédure civile, pénale ou administrative en raison d’un acte survenu dans
-l’exercice de ses fonctions, l’Etat lui garantit, en principe, l’assistance d’un
-avocat.
+Lorsqu’un membre de la police cantonale est impliqué dans une procédure
+civile, pénale ou administrative en raison d’un acte survenu dans l’exercice
+de ses fonctions, l’Etat lui garantit, en principe, l’assistance d’un avocat.
 1
 
-Demeure réservée l’indemnité prévue par le CPP en cas d’acquittement
-ou d’ordonnance de classement.
+Demeure réservée l’indemnité prévue par le CPP en cas d’acquittement ou
+d’ordonnance de classement.
 2
 
 Art. 70
@@ -1533,11 +1554,13 @@ L’exercice d’activités accessoires compatibles peut être autorisé, le cas
 3
 
 Les membres de la police cantonale peuvent être mis sur pied en tout
-temps pour la gestion d’événements graves mettant en cause la sécurité
-publique et ce indépendamment de l’exercice de leurs charges publiques
-ou activités accessoires.
+temps pour la gestion d’événements graves mettant en cause la sécurité publique et ce indépendamment de l’exercice de leurs charges publiques ou
+activités accessoires.
 4
 
+25
+
+550.1
 Art. 71
 1
 
@@ -1559,9 +1582,6 @@ des indemnités;
 des congés;
 des mesures administratives.
 
-25
-
-550.1
 7 Police municipale - Statut, missions et collaboration
 Art. 72
 
@@ -1593,6 +1613,8 @@ g)
 h)
 i)
 
+26
+
 les tâches de compétence communale se rapportant à l’ordre, la sécurité, la tranquillité, la moralité, la santé et la salubrité publics;
 la police des habitants;
 la police des animaux;
@@ -1603,6 +1625,7 @@ la police du domaine public;
 la police des cimetières;
 la police des spectacles et des manifestations.
 
+550.1
 Art. 74
 1
 
@@ -1624,9 +1647,6 @@ En cas d’urgence, la police municipale intervient d’office pour le maintien
 de la sécurité publique au sens de l’article 4 alinéa 1 lettres a et b.
 2
 
-26
-
-550.1
 Art. 75
 
 Collaboration au maintien de l’ordre et de la sécurité publique
@@ -1636,8 +1656,7 @@ La police municipale peut être amenée à collaborer avec la police cantonale d
 
 Au sens de cette disposition, on entend par police municipale un corps de
 police organisé hiérarchiquement, constitué d’agents détenteurs du brevet
-fédéral et d’assistants de sécurité publique, assurant une présence sécuritaire permanente ou un service de piquet dans un secteur d’intervention
-clairement délimité géographiquement et cohérent du point de vue opérationnel.
+fédéral et d’assistants de sécurité publique, assurant une présence sécuritaire permanente ou un service de piquet dans un secteur d’intervention clairement délimité géographiquement et cohérent du point de vue opérationnel.
 2
 
 3
@@ -1659,18 +1678,24 @@ Art. 76
 
 Prestations de la police cantonale pour les communes
 
-Dans les communes ne disposant pas d’une convention au sens de l’article 75 alinéa 4, la police cantonale peut effectuer, sur demande des autorités communales, les prestations sécuritaires suivantes:
+Dans les communes ne disposant pas d’une convention au sens de l’article
+75 alinéa 4, la police cantonale peut effectuer, sur demande des autorités
+communales, les prestations sécuritaires suivantes:
 1
 
 a)
 b)
-c)
-d)
-2
 
 veiller au respect des dispositions du règlement de police visant à garantir l’ordre et la sécurité publique;
 assurer un service d’ordre lors d’une manifestation autorisée par la
 commune, après préavis positif de la police cantonale;
+27
+
+550.1
+c)
+d)
+2
+
 assurer un service d’intervention lors d’événements imprévisibles;
 assurer un service de prévention dans les zones à risque, ainsi qu’un
 service de prévention routière.
@@ -1681,16 +1706,12 @@ a)
 b)
 
 d’office en cas d’urgence ou si la gravité de la situation le justifie;
-en fonction de ses disponibilités et de ses autres engagements, sur
-requête de la commune ou du groupement de communes.
+en fonction de ses disponibilités et de ses autres engagements, sur requête de la commune ou du groupement de communes.
 
 Elle ne peut pas être engagée pour veiller au respect des autres dispositions du règlement de police, notamment celles mentionnées à l’article 73
 alinéa 2.
 3
 
-27
-
-550.1
 8 Coopération policière intercantonale et internationale
 Art. 77
 
@@ -1704,8 +1725,9 @@ Art. 78
 Conventions opérationnelles
 
 Le Conseil d’Etat est compétent pour conclure avec la Confédération et
-avec les cantons des conventions de coopération policière ou d’interventions de police extracantonales ou intercantonales. Il en informe le Grand
-Conseil dans son rapport d’activité annuel.
+avec les cantons des conventions de coopération policière ou d’interventions
+de police extracantonales ou intercantonales. Il en informe le Grand Conseil
+dans son rapport d’activité annuel.
 1
 
 Demeurent réservées les dispositions constitutionnelles et législatives traitant des compétences pour l’adoption de concordats ou conventions renfermant des règles de droit.
@@ -1726,6 +1748,9 @@ En cas d’urgence, le commandant est compétent; il informe le Conseil
 d’Etat des décisions prises.
 3
 
+28
+
+550.1
 Le Conseil d’Etat informe le Grand Conseil des activités déployées par la
 police cantonale aux niveaux fédéral et intercantonal dans son rapport d’activité annuel.
 4
@@ -1740,9 +1765,6 @@ Les décisions administratives rendues par la police cantonale donnent lieu
 frais et dépens devant les autorités judiciaires ou administratives.
 1
 
-28
-
-550.1
 Art. 81
 
 Interventions de la police cantonale
@@ -1764,9 +1786,10 @@ Art. 83
 
 Participation aux frais en cas de manifestation
 
-Le service d’ordre de la police cantonale en raison d’une manifestation
-non autorisée ou d’une manifestation autorisée pour laquelle les prescriptions de sécurité n’ont pas été observées donne lieu au paiement d’un
-émolument forfaitaire dû:
+Le service d’ordre de la police cantonale en raison d’une manifestation non
+autorisée ou d’une manifestation autorisée pour laquelle les prescriptions de
+sécurité n’ont pas été observées donne lieu au paiement d’un émolument
+forfaitaire dû:
 1
 
 a)
@@ -1776,10 +1799,14 @@ par l’organisateur de la manifestation non autorisée;
 par l’organisateur de la manifestation qui a contrevenu à ses obligations dans le domaine de la sécurité.
 
 Le service d’ordre de la police cantonale pour rétablir la sécurité publique
-lors d’une manifestation autorisée par la commune malgré le préavis négatif de la police cantonale donne lieu au paiement d’un émolument forfaitaire
-dû par la commune.
+lors d’une manifestation autorisée par la commune malgré le préavis négatif
+de la police cantonale donne lieu au paiement d’un émolument forfaitaire dû
+par la commune.
 2
 
+29
+
+550.1
 Le Conseil d’Etat arrête dans une ordonnance le montant de l’émolument
 forfaitaire conformément au principe de la couverture des frais et de l’équivalence des prestations.
 3
@@ -1788,24 +1815,17 @@ Art. 84
 
 Engagement de la police cantonale à titre préventif
 
-Pour tout événement organisé dans un but économique, sportif, culturel
-ou autres nécessitant, à titre préventif, un service d’ordre ou un dispositif
-de maintien de l’ordre, la police cantonale perçoit auprès de l’organisateur
-un émolument forfaitaire.
+Pour tout événement organisé dans un but économique, sportif, culturel ou
+autres nécessitant, à titre préventif, un service d’ordre ou un dispositif de
+maintien de l’ordre, la police cantonale perçoit auprès de l’organisateur un
+émolument forfaitaire.
 1
 
-Le Conseil d’Etat peut renoncer tout ou en partie à la perception d’un
-émolument dans un cas particulier, spécialement lorsque l’engagement de
-la police cantonale s’impose en raison d’un risque accru pour la sécurité
-des personnes et des biens.
+Le Conseil d’Etat peut renoncer tout ou en partie à la perception d’un émolument dans un cas particulier, spécialement lorsque l’engagement de la police cantonale s’impose en raison d’un risque accru pour la sécurité des personnes et des biens.
 2
 
-29
-
-550.1
 Le Conseil d’Etat arrête dans une ordonnance le montant de l’émolument
-forfaitaire conformément aux principes de la couverture des frais et de
-l’équivalence des prestations.
+forfaitaire conformément aux principes de la couverture des frais et de l’équivalence des prestations.
 3
 
 Art. 85
@@ -1837,6 +1857,9 @@ cantonale dans l’accomplissement de ses tâches a droit à la réparation du
 préjudice qu’il a subi de ce fait.
 2
 
+30
+
+550.1
 Le tiers qui a prêté assistance à la police cantonale est assuré en responsabilité civile par l’Etat.
 3
 
@@ -1855,9 +1878,6 @@ privé dans l’accomplissement de sa mission a droit à la réparation du préj
 Il en va de même pour un membre de la police municipale en cas de collaboration avec la police cantonale (art. 75).
 2
 
-30
-
-550.1
 Art. 88
 
 Récompense
@@ -1874,9 +1894,8 @@ Art. 89
 
 Entreprises de sécurité
 
-Pour l’exercice de certaines tâches, telles que définies par le concordat
-sur les entreprises de sécurité, il peut être fait appel à des entreprises de
-sécurité privées.
+Pour l’exercice de certaines tâches, telles que définies par le concordat sur
+les entreprises de sécurité, il peut être fait appel à des entreprises de sécurité privées.
 1
 
 Toute délégation de tâches de droit public, notamment celles qui impliquent le pouvoir de sanctionner, est exclue.
@@ -1885,6 +1904,8 @@ Toute délégation de tâches de droit public, notamment celles qui impliquent l
 Art. 90
 1
 
+Contraventions à des prescriptions ou mesures de police
+
 Est passible d’une amende, quiconque:
 
 a)
@@ -1892,22 +1913,20 @@ b)
 
 c)
 
+n’aura pas obtempéré à l’ordre ou à la sommation d’un agent de la police cantonale agissant dans les limites de ses compétences;
+requis par un agent de la police cantonale dans l’exercice de ses fonctions et agissant dans les limites de ses compétences, aura refusé de
+donner des indications sur son identité, son état civil ou d’autres qualités personnelles, ou aura donné des indications fausses;
+requis par un agent de la police cantonale de lui prêter assistance en
+cas d’urgence, aura refusé, sans motif valable, d’obtempérer à cette
+réquisition;
+31
+
+550.1
 d)
 e)
 
 f)
 
-Contraventions à des prescriptions ou mesures de police
-
-n’aura pas obtempéré à l’ordre ou à la sommation d’un agent de la
-police cantonale agissant dans les limites de ses compétences;
-requis par un agent de la police cantonale dans l’exercice de ses
-fonctions et agissant dans les limites de ses compétences, aura refusé de donner des indications sur son identité, son état civil ou
-d’autres qualités personnelles, ou aura donné des indications
-fausses;
-requis par un agent de la police cantonale de lui prêter assistance en
-cas d’urgence, aura refusé, sans motif valable, d’obtempérer à cette
-réquisition;
 aura empêché un tiers requis de prêter assistance, ou l’aura entravé
 dans l’accomplissement de ce devoir;
 aura contrevenu aux prescriptions et mesures prises par un agent de
@@ -1919,12 +1938,9 @@ L’alinéa 1 s’applique par analogie lorsqu’il est contrevenu à des prescr
 avec la police cantonale (art. 75).
 2
 
-31
-
-550.1
-La procédure relève de la police cantonale et du ministère public lorsque
-la prescription ou la mesure est ordonnée par un agent de la police cantonale et en cas d’intervention commune de la police cantonale et de la police
-municipale dans le cadre d’une collaboration (art. 75).
+La procédure relève de la police cantonale et du ministère public lorsque la
+prescription ou la mesure est ordonnée par un agent de la police cantonale
+et en cas d’intervention commune de la police cantonale et de la police municipale dans le cadre d’une collaboration (art. 75).
 3
 
 Pour le surplus, le droit pénal cantonal est applicable à la répression de
@@ -1945,8 +1961,8 @@ Le Conseil d'Etat édicte les dispositions d'exécution de la présente loi.
 
 T1 Disposition transitoire de la modification du 09.05.2019 *
 Art. T1-1 * Procédures pendantes
-Les procédures pendantes lors de l’entrée en vigueur de la modification
-de la présente loi sont poursuivies conformément à l’ancien droit.
+Les procédures pendantes lors de l’entrée en vigueur de la modification de
+la présente loi sont poursuivies conformément à l’ancien droit.
 1
 
 32
@@ -2004,6 +2020,110 @@ Art. 31 al. 1
 
 modifié
 
+10.06.2021
+
+01.10.2021
+
+Art. 59
+
+titre modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 1
+
+modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 2
+
+modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 2, b)
+
+modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 2, c)
+
+introduit
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 3
+
+modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 3, a)
+
+modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 3, b)
+
+modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 4
+
+modifié
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 4, a)
+
+introduit
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 4, b)
+
+introduit
+
+10.06.2021
+
+01.10.2021
+
+Art. 59 al. 5
+
+introduit
+
+10.06.2021
+
+01.10.2021
+
+Art. 59a
+
+introduit
+
 BO/Abl. 49/2016,
 49/2017
 RO/AGS 2020-007,
@@ -2014,6 +2134,32 @@ RO/AGS 2020-007,
 2020-008
 RO/AGS 2021-101,
 2021-102
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
 
 33
 
@@ -2032,19 +2178,6 @@ Entrée en
 vigueur
 01.01.2018
 
-Art. 31 al. 1
-
-08.06.2021
-
-Art. 71 al. 1, f)
-
-09.05.2019
-
-Titre T1
-Art. T1-1
-
-34
-
 Modification
 
 Source publication
@@ -2055,15 +2188,125 @@ première
 version
 modifié
 
+10.06.2021
+
+01.10.2021
+
+titre modifié
+
+Art. 59 al. 1
+
+10.06.2021
+
+01.10.2021
+
+modifié
+
+Art. 59 al. 2
+
+10.06.2021
+
+01.10.2021
+
+modifié
+
+Art. 59 al. 2, b)
+
+10.06.2021
+
+01.10.2021
+
+modifié
+
+Art. 59 al. 2, c)
+
+10.06.2021
+
+01.10.2021
+
+introduit
+
+Art. 59 al. 3
+
+10.06.2021
+
+01.10.2021
+
+modifié
+
+Art. 59 al. 3, a)
+
+10.06.2021
+
+01.10.2021
+
+modifié
+
+Art. 59 al. 3, b)
+
+10.06.2021
+
+01.10.2021
+
+modifié
+
+Art. 59 al. 4
+
+10.06.2021
+
+01.10.2021
+
+modifié
+
+Art. 59 al. 4, a)
+
+10.06.2021
+
+01.10.2021
+
+introduit
+
+Art. 59 al. 4, b)
+
+10.06.2021
+
+01.10.2021
+
+introduit
+
+Art. 59 al. 5
+
+10.06.2021
+
+01.10.2021
+
+introduit
+
+Art. 59a
+
+10.06.2021
+
+01.10.2021
+
+introduit
+
+Art. 71 al. 1, f)
+
+09.05.2019
+
 01.01.2020
 
 modifié
+
+Titre T1
 
 09.05.2019
 
 01.01.2020
 
 introduit
+
+Art. T1-1
 
 09.05.2019
 
@@ -2075,9 +2318,43 @@ BO/Abl. 49/2016,
 49/2017
 RO/AGS 2021-101,
 2021-102
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
+RO/AGS 2021-141,
+2021-142
 RO/AGS 2020-007,
 2020-008
 RO/AGS 2020-007,
 2020-008
 RO/AGS 2020-007,
 2020-008
+
+Art. 31 al. 1
+
+08.06.2021
+
+Art. 59
+
+34
