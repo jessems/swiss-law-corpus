@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-09-06"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3820/show_as_json"
+version: "2021-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3829/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 06.09.2021)
+vom 13.10.2020 (Stand 01.10.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -101,7 +101,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> … \*
 
-<sup>2<sup>ter</sup></sup> Der § 3b gilt bis 1. Oktober 2021. \*
+<sup>2<sup>ter</sup></sup> … \*
 
 K 2020 3305 | G 2020-074
 
@@ -179,6 +179,7 @@ K 2020 3305 | G 2020-074
 | § 10 Abs. 2<sup>bis</sup> | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
 | § 10 Abs. 2<sup>ter</sup> | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 | § 10 Abs. 2<sup>ter</sup> | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
+| § 10 Abs. 2<sup>ter</sup> | 28.09.2021 | 01.10.2021 | aufgehoben | G 2021-063 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -254,6 +255,7 @@ K 2020 3305 | G 2020-074
 | 02.09.2021 | 06.09.2021 | § 3a<sup>bis</sup> | eingefügt | G 2021-059 |
 | 02.09.2021 | 06.09.2021 | § 3b | Titel geändert | G 2021-059 |
 | 02.09.2021 | 06.09.2021 | § 3c | eingefügt | G 2021-059 |
+| 28.09.2021 | 01.10.2021 | § 10 Abs. 2<sup>ter</sup> | aufgehoben | G 2021-063 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
