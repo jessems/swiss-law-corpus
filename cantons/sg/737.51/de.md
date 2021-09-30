@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "737.51"
 title: "Vollzugsverordnung zum Grossratsbeschluss über Massnahmen zur Förderung des Wohnungsbaues"
 lang: "de"
-version: "1973-01-30"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/737.51/versions/931/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/737.51/versions/3247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16476"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Grossratsbeschluss über Massnahmen zur Förderung des Wohnungsbaues
 
-vom 02.05.1967 (Stand 30.01.1973)
+vom 02.05.1967 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -27,7 +27,7 @@ als Verordnung:[^2]
 
 ###### Art. 1 Zuständigkeit
 
-<sup>1</sup> Zuständig für die Gewährung von Staatsbeiträgen an die Kosten von Orts- und Regionalplanungen ist das Baudepartement.
+<sup>1</sup> Zuständig für die Gewährung von Staatsbeiträgen an die Kosten von Orts- und Regionalplanungen ist das Bau- und Umweltdepartement.\*
 
 ###### Art. 2 Gesuche
 
@@ -37,7 +37,7 @@ als Verordnung:[^2]
 
 ###### Art. 3 Beitragszusicherung
 
-<sup>1</sup> Das Baudepartement entscheidet, ob die Voraussetzungen für die Zusicherung eines Staatsbeitrages erfüllt sind und stellt Antrag auf Gewährung eines Bundesbeitrages.
+<sup>1</sup> Das Bau- und Umweltdepartement entscheidet, ob die Voraussetzungen für die Zusicherung eines Staatsbeitrages erfüllt sind und stellt Antrag auf Gewährung eines Bundesbeitrages.\*
 
 # (2.) II. Wohnungsbau[^4]
 
@@ -75,7 +75,7 @@ als Verordnung:[^2]
 
 ###### Art. 8 Einreichung
 
-<sup>1</sup> Gesuche um Kapitalzinsbeiträge sind dem Gemeinderat einzureichen, der sie mit schriftlicher Begründung und Zusicherung des Gemeindebeitrages an die Zentralstelle für Wohnungsbau zuhanden des Baudepartementes weiterleitet.
+<sup>1</sup> Gesuche um Kapitalzinsbeiträge sind dem Gemeinderat einzureichen, der sie mit schriftlicher Begründung und Zusicherung des Gemeindebeitrages an die Zentralstelle für Wohnungsbau zuhanden des Bau- und Umweltdepartementes weiterleitet.\*
 
 <sup>2</sup> Dem Gesuch sind alle für die Beurteilung wesentlichen, insbesondere die in Art. 39 der eidgenössischen Vollziehungsverordnung II zum Bundesgesetz über Massnahmen zur Förderung des Wohnungsbaues[^11] erwähnten Unterlagen beizufügen.
 
@@ -89,7 +89,7 @@ als Verordnung:[^2]
 
 ###### Art. 10 Zusicherung
 
-<sup>1</sup> Über die Zusicherung von Staatsbeiträgen entscheidet das Baudepartement.
+<sup>1</sup> Über die Zusicherung von Staatsbeiträgen entscheidet das Bau- und Umweltdepartement.\*
 
 ###### Art. 11 Definitiver Entscheid
 
@@ -99,7 +99,7 @@ als Verordnung:[^2]
 
 ###### Art. 12 Beiträge Dritter
 
-<sup>1</sup> Die öffentlich-rechtlichen Körperschaften, Arbeitgeber, Stiftungen und gemeinnützigen Organisationen, die eine Leistung gemäss Art. 3 Abs. 2 des Grossratsbeschlusses über Massnahmen zur Förderung des Wohnungsbaues[^13] übernehmen[^14], haben dies zuhanden des Baudepartementes schriftlich zu erklären.
+<sup>1</sup> Die öffentlich-rechtlichen Körperschaften, Arbeitgeber, Stiftungen und gemeinnützigen Organisationen, die eine Leistung gemäss Art. 3 Abs. 2 des Grossratsbeschlusses über Massnahmen zur Förderung des Wohnungsbaues[^13] übernehmen[^14], haben dies zuhanden des Bau- und Umweltdepartementes schriftlich zu erklären.\*
 
 ###### Art. 13 Auszahlung
 
@@ -164,8 +164,13 @@ nGS 5, 135
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 5, 135 | 02.05.1967 | 15.05.1967 |
+| Art. 1, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 3, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 5, Abs. 1 | geändert | 9, 45 | 30.01.1973 | *keine Angabe* |
 | Art. 5, Abs. 3 | aufgehoben | 9, 45 | 30.01.1973 | *keine Angabe* |
+| Art. 8, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 10, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 12, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -174,6 +179,11 @@ nGS 5, 135
 | 02.05.1967 | 15.05.1967 | Erlass | Grunderlass | 5, 135 |
 | 30.01.1973 | *keine Angabe* | Art. 5, Abs. 1 | geändert | 9, 45 |
 | 30.01.1973 | *keine Angabe* | Art. 5, Abs. 3 | aufgehoben | 9, 45 |
+| 29.06.2021 | 01.10.2021 | Art. 1, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 3, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 8, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 10, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 12, Abs. 1 | geändert | 2021-066 |
 
 [^1]: sGS 737.5.
 [^2]: nGS 5, 135. In Vollzug ab 15. Mai 1967.
