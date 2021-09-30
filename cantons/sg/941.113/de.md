@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.113/versions/2294/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.113/versions/3258/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation der Verwaltungsrekurskommission
 
-vom 02.12.2010 (Stand 01.10.2017)
+vom 02.12.2010 (Stand 01.10.2021)
 
 Das Verwaltungsgericht des Kantons St.Gallen
 
@@ -176,7 +176,7 @@ als Verordnung:[^2]
 - h) Verfügungen der für die Festlegung der Wasserwehrpflicht zuständigen Behörde;
 - i)\* Einspracheentscheide der Wehrpflichtersatzverwaltung;
 - j)\* Verfügungen des zuständigen Departementes über Perimeterbeiträge an das Rheinunternehmen;
-- k) Verfügungen des Baudepartementes über die Beiträge der Gemeinden nach dem Linthgesetz vom 4. April 2002;
+- k)\* Verfügungen des Bau- und Umweltdepartementes über die Beiträge der Gemeinden nach dem Linthgesetz vom 4. April 2002;
 - l) Verfügungen der Eidgenössischen Spielbankenkommission über die Kursaalabgabe.
 
 ### (3.2.2.) b) Abteilung II
@@ -354,6 +354,7 @@ nGS 46–41
 | Art. 14, Abs. 2 | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 17, Abs. 1, i) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 17, Abs. 1, j) | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
+| Art. 17, Abs. 1, k) | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 19, Abs. 1 | geändert | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 19, Abs. 2, d) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
 | Art. 19, Abs. 2, i) | aufgehoben | 2017-028 | 04.04.2017 | 01.06.2017 |
@@ -420,6 +421,7 @@ nGS 46–41
 | 04.04.2017 | 01.06.2017 | Gliederungstitel 3.2.7. | eingefügt | 2017-028 |
 | 04.04.2017 | 01.06.2017 | Art. 29a | eingefügt | 2017-028 |
 | 27.06.2017 | 01.10.2017 | Art. 20, Abs. 2, b) | geändert | 2017-050 |
+| 29.06.2021 | 01.10.2021 | Art. 17, Abs. 1, k) | geändert | 2021-066 |
 
 [^1]: sGS 941.1.
 [^2]: Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3958 ff.; in Vollzug ab 1. Januar 2011.
