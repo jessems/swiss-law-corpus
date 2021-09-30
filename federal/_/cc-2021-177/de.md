@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Reglement vom 15. Februar 2021 der Aufsichtsbehörde über die Bundesanwaltschaft"
 lang: "de"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20210415/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20210415-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Reglement <br>der Aufsichtsbehörde <br>über die Bundesanwaltschaft
 
-vom 15. Februar 2021 (Stand am 15. April 2021)
+vom 15. Februar 2021 (Stand am 1. Oktober 2021)
 
 Die Aufsichtsbehörde über die Bundesanwaltschaft (Aufsichtsbehörde)
 
@@ -41,7 +41,7 @@ Zu diesen Zweck kann sie insbesondere:
 
 <sup>1</sup> Die Aufsichtsbehörde ist eine Kollegialbehörde, die aus den von der Bundesversammlung gewählten Mitgliedern besteht und vom Präsidenten oder der Präsidentin geleitet wird.
 
-<sup>2</sup> Die Mitglieder der Aufsichtsbehörde arbeiten im Nebenamt; der Präsident oder die Präsidentin übt ein Pensum von 35 Prozent aus.
+<sup>2</sup> Die Mitglieder der Aufsichtsbehörde arbeiten im Nebenamt.[^3]
 
 <sup>3</sup> Die Mitglieder der Aufsichtsbehörde wählen den Präsidenten oder die Präsidentin sowie den Vizepräsidenten oder die Vizepräsidentin. Sie ernennen den Leiter oder die Leiterin des Sekretariats der Behörde.
 
@@ -82,11 +82,11 @@ Für die Untersuchung von Einzelfragen kann die Aufsichtsbehörde bei der Bundes
 
 ###### Art. 7 Administrativuntersuchungen
 
-Für die Durchführung von Administrativuntersuchungen gelten die Artikel 27*a*–27*d* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^3] und subsidiär das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^4] sinngemäss.
+Für die Durchführung von Administrativuntersuchungen gelten die Artikel 27*a*–27*d* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^4] und subsidiär das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^5] sinngemäss.
 
 ###### Art. 8 Disziplinarverfahren
 
-Für das Disziplinarverfahren nach Artikel 31 Absatz 2 StBOG gelten die Artikel 16–19 der Verordnung der Bundesversammlung vom 1. Oktober 2010 über die Organisation und die Aufgaben der Aufsichtsbehörde über die Bundesanwaltschaft und subsidiär sinngemäss das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^5].
+Für das Disziplinarverfahren nach Artikel 31 Absatz 2 StBOG gelten die Artikel 16–19 der Verordnung der Bundesversammlung vom 1. Oktober 2010 über die Organisation und die Aufgaben der Aufsichtsbehörde über die Bundesanwaltschaft und subsidiär sinngemäss das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^6].
 
 ###### Art. 9 Auskunftserteilung
 
@@ -138,7 +138,7 @@ Der Präsident oder die Präsidentin nimmt folgende Aufgaben wahr:
 
 <sup>2</sup> Der Leiter oder die Leiterin Sekretariat gewährleistet den Geschäftsgang der Aufsichtsbehörde.
 
-<sup>3</sup> Die Aufsichtsbehörde stellt auf Vorschlag des Leiters oder der Leiterin Sekretariat das weitere Personal an und entscheidet über die Anstellungsbedingungen. Massgebend dafür sind das Bundespersonalgesetz vom 24. März 2000[^6] und dessen Ausführungsbestimmungen.
+<sup>3</sup> Die Aufsichtsbehörde stellt auf Vorschlag des Leiters oder der Leiterin Sekretariat das weitere Personal an und entscheidet über die Anstellungsbedingungen. Massgebend dafür sind das Bundespersonalgesetz vom 24. März 2000[^7] und dessen Ausführungsbestimmungen.
 
 ###### Art. 14 Aufgaben
 
@@ -215,7 +215,7 @@ Es hat insbesondere folgende Aufgaben:
 
 <sup>2</sup> Wird ein Ausstandsgrund bestritten, so entscheidet die Aufsichtsbehörde unter Ausschluss des betroffenen Mitglieds.
 
-<sup>3</sup> Im Übrigen sind die Artikel 56–60 der Strafprozessordnung[^7] sinngemäss anwendbar.
+<sup>3</sup> Im Übrigen sind die Artikel 56–60 der Strafprozessordnung[^8] sinngemäss anwendbar.
 
 # 6. Abschnitt: Information
 
@@ -229,7 +229,7 @@ Es hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Das Reglement vom 4. November 2010[^8] der Aufsichtsbehörde über die Bundesanwaltschaft wird aufgehoben.
+Das Reglement vom 4. November 2010[^9] der Aufsichtsbehörde über die Bundesanwaltschaft wird aufgehoben.
 
 ###### Art. 24
 
@@ -237,9 +237,10 @@ Dieses Reglement tritt am 15. April 2021 in Kraft.
 
 [^1]: SR 173.71
 [^2]: SR 173.712.24
-[^3]: SR 172.010.1
-[^4]: SR 172.021
+[^3]: Fassung gemäss Ziff. I des Beschlusses der Aufsichtsbehörde vom 1. Sept. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 532).
+[^4]: SR 172.010.1
 [^5]: SR 172.021
-[^6]: SR 172.220.1
-[^7]: SR 312.0
-[^8]: [AS 2010 5801]
+[^6]: SR 172.021
+[^7]: SR 172.220.1
+[^8]: SR 312.0
+[^9]: [AS 2010 5801]

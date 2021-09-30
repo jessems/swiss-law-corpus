@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Règlement du 15 février 2021 de l’autorité de surveillance du Ministère public de la Confédération"
 lang: "fr"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20210415/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20210415-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20211001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Règlement<br>de l’autorité de surveillance du Ministère <br>public de la Confédération
 
-du 15 février 2021 (Etat le 15 avril 2021)
+du 15 février 2021 (Etat le 1<sup>er</sup> octobre 2021)
 
 L’autorité de surveillance du Ministère public de la Confédération <br>(autorité de surveillance),
 
@@ -41,7 +41,7 @@ arrête:
 
 <sup>1</sup> L’autorité de surveillance est une autorité collégiale composée de membres élus par l’Assemblée fédérale et dirigée par le président.
 
-<sup>2</sup> Les membres de l’autorité de surveillance exercent leur activité à titre accessoire ; le président exerce une activité à temps partiel de 35 %.
+<sup>2</sup> Les membres de l’autorité de surveillance exercent leur activité à titre accessoire.[^3]
 
 <sup>3</sup> Les membres de l’autorité de surveillance élisent le président et le vice-président. Ils nomment le chef du secrétariat de l’autorité de surveillance.
 
@@ -82,11 +82,11 @@ Dans le cadre d’enquêtes sur des questions spécifiques, l’autorité de sur
 
 ###### Art. 7 Enquêtes administratives
 
-La réalisation d’enquêtes administratives est régie par les art. 27*a* à 27*d*de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^3] et, subsidiairement, par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^4].
+La réalisation d’enquêtes administratives est régie par les art. 27*a* à 27*d*de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^4] et, subsidiairement, par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5].
 
 ###### Art. 8 Procédures disciplinaires
 
-La procédure disciplinaire prévue à l’art. 31, al. 2, LOAP est régie par les art. 16 à 19 de l’ordonnance du 1<sup>er</sup> octobre 2010 de l’Assemblée fédérale concernant l’organisation et les tâches de l’autorité de surveillance du Ministère public de la Confédération et, subsidiairement, par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^5].
+La procédure disciplinaire prévue à l’art. 31, al. 2, LOAP est régie par les art. 16 à 19 de l’ordonnance du 1<sup>er</sup> octobre 2010 de l’Assemblée fédérale concernant l’organisation et les tâches de l’autorité de surveillance du Ministère public de la Confédération et, subsidiairement, par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^6].
 
 ###### Art. 9 Communication de renseignements
 
@@ -138,7 +138,7 @@ Le président est chargé des tâches suivantes:
 
 <sup>2</sup> Le chef veille à la bonne marche des affaires de l’autorité de surveillance.
 
-<sup>3</sup> L’autorité de surveillance engage les autres collaborateurs sur proposition du chef du secrétariat et décide des conditions d’engagement. La loi du 24 mars 2000 sur le personnel de la Confédération[^6] et ses dispositions s’appliquent.
+<sup>3</sup> L’autorité de surveillance engage les autres collaborateurs sur proposition du chef du secrétariat et décide des conditions d’engagement. La loi du 24 mars 2000 sur le personnel de la Confédération[^7] et ses dispositions s’appliquent.
 
 ###### Art. 14 Tâches
 
@@ -215,7 +215,7 @@ Il est chargé notamment des tâches suivantes:
 
 <sup>2</sup> Si une récusation est contestée, la décision est prise par l’autorité de surveillance en l’absence du membre concerné.
 
-<sup>3</sup> Pour le reste, les art. 56 à 60 du code de procédure pénale[^7] s’appliquent par analogie.
+<sup>3</sup> Pour le reste, les art. 56 à 60 du code de procédure pénale[^8] s’appliquent par analogie.
 
 # Section 6 Information
 
@@ -229,7 +229,7 @@ Il est chargé notamment des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-Le règlement du 4 novembre 2010 de l’autorité de surveillance du Ministère public de la Confédération[^8] est abrogé.
+Le règlement du 4 novembre 2010 de l’autorité de surveillance du Ministère public de la Confédération[^9] est abrogé.
 
 ###### Art. 24
 
@@ -237,9 +237,10 @@ Le présent règlement entre en vigueur le 15 avril 2021.
 
 [^1]: RS 173.71
 [^2]: RS 173.712.24
-[^3]: RS 172.010.1
-[^4]: RS 172.021
+[^3]: Nouvelle teneur selon le ch. I de la D de l’autorité de surveillance du 1er sept. 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 532).
+[^4]: RS 172.010.1
 [^5]: RS 172.021
-[^6]: RS 172.220.1
-[^7]: RS 312.0
-[^8]: [RO 2010 5801]
+[^6]: RS 172.021
+[^7]: RS 172.220.1
+[^8]: RS 312.0
+[^9]: [RO 2010 5801]

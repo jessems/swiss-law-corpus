@@ -3,16 +3,18 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Regolamento du 15 février 2021 dell’autorità di vigilanza sul Ministero pubblico della Confederazione"
 lang: "it"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20210415/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20210415-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
 173.712.243
 
+173.712.243
+
 Regolamento<br>dell’autorità di vigilanza sul Ministero pubblico<br>della Confederazione
 
-del 15 febbraio 2021 (Stato 15 aprile 2021)
+del 15 febbraio 2021 (Stato 1° ottobre 2021)
 
 L’autorità di vigilanza sul Ministero pubblico della Confederazione <br>(autorità di vigilanza),
 
@@ -41,11 +43,11 @@ A tale scopo può, in particolare:
 
 <sup>1</sup> L’autorità di vigilanza è un’autorità collegiale, formata dai membri eletti dall’Assemblea federale e diretta dal presidente.
 
-<sup>2</sup> I membri dell’autorità di vigilanza operano a titolo accessorio; il presidente ha un tasso d’occupazione del 35 per cento.
+<sup>2</sup> I membri dell’autorità di vigilanza operano a titolo accessorio.[^3]
 
 <sup>3</sup> I membri dell’autorità di vigilanza eleggono il presidente e il vicepresidente. Nominano il responsabile della segreteria dell’autorità.
 
-- [tab] <sup>4</sup> Se un membro dell’autorità di vigilanza viene a conoscenza di informazioni potenzialmente rilevanti per il diritto di vigilanza, informa tempestivamente il presidente
+<sup>4</sup> Se un membro dell’autorità di vigilanza viene a conoscenza di informazioni potenzialmente rilevanti per il diritto di vigilanza, informa tempestivamente il presidente
 
 ###### Art. 3 Delega di compiti
 
@@ -82,11 +84,11 @@ Per le inchieste su singole questioni l’autorità di vigilanza può svolgere a
 
 ###### Art. 7 Inchieste amministrative
 
-Lo svolgimento delle inchieste amministrative è retto per analogia dagli articoli 27*a*–27*d* dell’ordinanza del 25 novembre 1998[^3] sull’organizzazione del Governo e dell’Amministrazione e sussidiariamente dalla legge federale del 20 dicembre 1968[^4] sulla procedura amministrativa.
+Lo svolgimento delle inchieste amministrative è retto per analogia dagli articoli 27*a*–27*d* dell’ordinanza del 25 novembre 1998[^4] sull’organizzazione del Governo e dell’Amministrazione e sussidiariamente dalla legge federale del 20 dicembre 1968[^5] sulla procedura amministrativa.
 
 ###### Art. 8 Procedimenti disciplinari
 
-Il procedimento disciplinare di cui all’articolo 31 capoverso 2 LOAP è retto dagli articoli 16–19 dell’ordinanza dell’Assemblea federale del 1° ottobre 2010 sull’organizzazione e i compiti dell’autorità di vigilanza sul Ministero pubblico della Confederazione e sussidiariamente, per analogia, dalla legge federale del 20 dicembre 1968[^5] sulla procedura amministrativa.
+Il procedimento disciplinare di cui all’articolo 31 capoverso 2 LOAP è retto dagli articoli 16–19 dell’ordinanza dell’Assemblea federale del 1° ottobre 2010 sull’organizzazione e i compiti dell’autorità di vigilanza sul Ministero pubblico della Confederazione e sussidiariamente, per analogia, dalla legge federale del 20 dicembre 1968[^6] sulla procedura amministrativa.
 
 ###### Art. 9 Comunicazione di informazioni
 
@@ -138,7 +140,7 @@ Il presidente adempie i seguenti compiti:
 
 <sup>2</sup> Il responsabile della segreteria garantisce la gestione degli affari dell’autorità di vigilanza.
 
-<sup>3</sup> L’autorità di vigilanza assume su proposta del responsabile della segreteria gli altri collaboratori e decide in merito alle condizioni di impiego. Sono determinanti la legge del 24 marzo 2000[^6] sul personale federale e le sue disposizioni esecutive.
+<sup>3</sup> L’autorità di vigilanza assume su proposta del responsabile della segreteria gli altri collaboratori e decide in merito alle condizioni di impiego. Sono determinanti la legge del 24 marzo 2000[^7] sul personale federale e le sue disposizioni esecutive.
 
 ###### Art. 14 Compiti
 
@@ -215,7 +217,7 @@ La segreteria adempie in particolare i seguenti compiti:
 
 <sup>2</sup> Se il motivo di ricusazione è contestato, la decisione è presa dall’autorità di vigilanza in assenza del membro interessato.
 
-<sup>3</sup> Per il rimanente sono applicabili per analogia gli articoli 56–60 del Codice di procedura penale[^7].
+<sup>3</sup> Per il rimanente sono applicabili per analogia gli articoli 56–60 del Codice di procedura penale[^8].
 
 # Sezione 6: Informazione
 
@@ -229,7 +231,7 @@ La segreteria adempie in particolare i seguenti compiti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-Il regolamento del 4 novembre 2010<sup>[^8]</sup> dell’autorità di vigilanza sul Ministero pubblico della Confederazione è abrogato.
+Il regolamento del 4 novembre 2010<sup>[^9]</sup> dell’autorità di vigilanza sul Ministero pubblico della Confederazione è abrogato.
 
 ###### Art. 24
 
@@ -237,9 +239,10 @@ Il presente regolamento entra in vigore il 15 aprile 2021.
 
 [^1]: RS 173.71
 [^2]: RS 173.712.24
-[^3]: RS 172.010.1
-[^4]: RS 172.021
+[^3]: Nuovo testo giusta il n. I della dec. dell’autorità di vigilanza sul Ministero pubblico della Confederazione del 1° set. 2021, in vigore dal 1° ott. 2021 (RU 2021 532).
+[^4]: RS 172.010.1
 [^5]: RS 172.021
-[^6]: RS 172.220.1
-[^7]: RS 312.0
-[^8]: [RU 2010 5801]
+[^6]: RS 172.021
+[^7]: RS 172.220.1
+[^8]: RS 312.0
+[^9]: [RU 2010 5801]
