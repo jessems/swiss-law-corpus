@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111"
 title: "Anmeldungs- und Registergesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/111/versions/2603/show_as_json"
+version: "2021-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/111/versions/3649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Anmeldungs- und Registergesetz
 
 (ARG)
 
-Vom 19.06.2008 (Stand 01.07.2016)
+Vom 19.06.2008 (Stand 01.10.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -31,7 +31,8 @@ beschliesst:[^2]
 
 - a. den Vollzug des Bundesgesetzes vom 23. Juni 2006[^3] über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden Bundeserlasse;
 - b. die An-, Um- und Abmeldungspflicht natürlicher Personen bei Niederlassung oder Aufenthalt in der Einwohnergemeinde;
-- c. die Führung eines kantonalen Personenregisters.
+- c. \* die Führung eines kantonalen Personenregisters;
+- d. \* die Führung eines kantonalen Gebäude- und Wohnungsregisters.
 
 ###### § 2 Einwohnerregister
 
@@ -209,29 +210,83 @@ beschliesst:[^2]
 
 <sup>3</sup> Die Abfrage von Daten des kantonalen Personenregisters ist unentgeltlich.
 
+# 3a Kantonales Gebäude- und Wohnungsregister \*
+
+###### § 17a \* Register, Zweck
+
+<sup>1</sup> Der Kanton führt ein kantonales Gebäude- und Wohnungsregister («kGWR») gemäss den Bedingungen von Art. 6 Abs. 1 der Verordnung vom 9. Juni 2017[^7] über das eidgenössische Gebäude- und Wohnungsregister (VGWR).
+
+<sup>2</sup> Im kGWR sind alle Gebäude und Wohnungen im Kantonsgebiet erfasst.
+
+<sup>3</sup> Es hat zum Zweck:
+
+- a. kantonalen Stellen, kantonalen öffentlich-rechtlichen Institutionen, Einwohnergemeinden und Dritten aktuelle Gebäude- und Wohnungsdaten bereitzustellen;
+- b. der zuständigen eidgenössischen Stelle die vom Bund verlangten Gebäude- und Wohnungsdaten zu liefern.
+
+###### § 17b \* Inhalt
+
+<sup>1</sup> Das kGWR enthält die vom Bund verlangten Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen sowie zusätzlich kantonale Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen.
+
+<sup>2</sup> Der Regierungsrat legt in der Verordnung die kantonalen Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen fest.
+
+###### § 17c \* Zuständige Stellen
+
+<sup>1</sup> Das Amt für Daten und Statistik ist für den Vollzug der Gesetzgebung über das kGWR zuständig.
+
+<sup>2</sup> Es wird vom Amt für Geoinformation unterstützt.
+
+<sup>3</sup> Der Leiter oder die Leiterin des Amts für Daten und Statistik regelt die betriebstechnisch bedingten Zugriffsrechte auf das kGWR.
+
+###### § 17d \* Datenmeldungen an das kGWR
+
+<sup>1</sup> Kantonale Stellen, kantonale öffentlich-rechtliche Institutionen sowie Einwohnergemeinden, die Gebäude- und Wohnungsdaten gemäss diesem Gesetz erheben, melden diese elektronisch und unentgeltlich an das kGWR.
+
+<sup>2</sup> Der Regierungsrat legt in der Verordnung insbesondere fest:
+
+- a. die meldepflichtigen Institutionen gemäss Abs. 1;
+- b. die Periodizität der Datenmeldungen;
+- c. die Anforderungen an die elektronischen Datenmeldungen.
+
+###### § 17e \* Datenmeldungen des kGWR
+
+<sup>1</sup> Der Kanton meldet der eidgenössischen Stelle die vom Bund verlangten Daten aus dem kGWR.
+
+###### § 17f \* Datenabfragen aus dem kGWR
+
+<sup>1</sup> Die öffentlich zugängliche Datenabfrage ist gewährleistet und unentgeltlich.
+
+<sup>2</sup> Kantonale Stellen, kantonale öffentlich-rechtliche Institutionen, Einwohnergemeinden sowie Dritte, welchen die Erfüllung einer öffentlichen Aufgabe übertragen ist, können unentgeltlich aus dem kGWR Daten abfragen oder sich Daten systematisch melden lassen, sofern sie diese für die Erfüllung ihres gesetzlichen Auftrags benötigen.
+
+<sup>3</sup> Die Stellen und Dritten gemäss Art. 15 Abs. 1 der Verordnung über das eidgenössische Gebäude- und Wohnungsregister (VGWR)[^8] sowie Dritte für Forschungs- und Planungszwecke können auf Gesuch hin Daten aus dem kGWR abfragen.
+
+<sup>4</sup> Der Regierungsrat legt in der Verordnung insbesondere fest:
+
+- a. die Details der Datenabfragen;
+- b. die Gebühren für Abfragen gemäss Abs. 3.
+
 # 4 Schlussbestimmungen
 
 ###### § 18 Strafbestimmung
 
 <sup>1</sup> Wer die fristgerechte An-, Um- oder Abmeldung unterlässt, wer die Mitteilung gemäss § 7 Abs. 1 unterlässt, wer die Auskunft gemäss § 7 Abs. 2 oder 3 trotz schriftlicher Mahnung verweigert oder wer bei den Meldungen, Mitteilungen oder Auskünften vorsätzlich falsche Angaben macht, wird mit Busse bis CHF 5'000.– bestraft. Versuch und Gehilfenschaft sind strafbar.
 
-<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz[^7].
+<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz[^9].
 
 ###### § 19 Änderung des Gesetzes über die politischen Rechte
 
-<sup>1</sup> Das Gesetz vom 7. September 1981[^8] über die politischen Rechte wird wie folgt geändert: ...[^9]
+<sup>1</sup> Das Gesetz vom 7. September 1981[^10] über die politischen Rechte wird wie folgt geändert: ...[^11]
 
 ###### § 20 Änderung des Datenschutzgesetzes
 
-<sup>1</sup> Das Gesetz vom 7. März 1991[^10] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^11]
+<sup>1</sup> Das Gesetz vom 7. März 1991[^12] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^13]
 
 ###### § 21 Änderung des Begräbnisgesetzes
 
-<sup>1</sup> Das Gesetz vom 19. Oktober 1931[^12] über das Begräbniswesen wird wie folgt geändert: ...[^13]
+<sup>1</sup> Das Gesetz vom 19. Oktober 1931[^14] über das Begräbniswesen wird wie folgt geändert: ...[^15]
 
 ###### § 22 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 20. März 1972[^14] über Niederlassung und Aufenthalt wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 20. März 1972[^16] über Niederlassung und Aufenthalt wird aufgehoben.
 
 ###### § 23 Übergangsregelungen
 
@@ -249,7 +304,7 @@ GS 36.0752
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6829)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16766)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -295,12 +350,24 @@ GS 36.0752
 | 03.12.2015 | 01.07.2016 | § 15 Abs. 1 | geändert | GS 2016.005 |
 | 03.12.2015 | 01.07.2016 | § 15 Abs. 2 | eingefügt | GS 2016.005 |
 | 03.12.2015 | 01.07.2016 | Anhang 1 | Name und Inhalt geändert | GS 2016.005 |
+| 20.05.2021 | 01.10.2021 | § 1 Abs. 1, Bst. c. | geändert | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 1 Abs. 1, Bst. d. | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | Titel 3a | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17a | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17b | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17c | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17d | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17e | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17f | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | Anhang 1 | Inhalt geändert | GS 2021.069 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 19.06.2008 | 01.01.2009 | Erstfassung | GS 36.0752 |
+| § 1 Abs. 1, Bst. c. | 20.05.2021 | 01.10.2021 | geändert | GS 2021.069 |
+| § 1 Abs. 1, Bst. d. | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
 | § 2 Abs. 3, Bst. a. | 10.02.2011 | 01.01.2013 | aufgehoben | wg. GS 37.1165 |
 | § 2 Abs. 3, Bst. a. | 03.12.2015 | 01.07.2016 | geändert | GS 2016.005 |
 | § 2 Abs. 3, Bst. b. | 03.12.2015 | 01.07.2016 | geändert | GS 2016.005 |
@@ -339,7 +406,15 @@ GS 36.0752
 | § 15 | 03.12.2015 | 01.07.2016 | Titel geändert | GS 2016.005 |
 | § 15 Abs. 1 | 03.12.2015 | 01.07.2016 | geändert | GS 2016.005 |
 | § 15 Abs. 2 | 03.12.2015 | 01.07.2016 | eingefügt | GS 2016.005 |
+| Titel 3a | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
+| § 17a | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
+| § 17b | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
+| § 17c | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
+| § 17d | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
+| § 17e | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
+| § 17f | 20.05.2021 | 01.10.2021 | eingefügt | GS 2021.069 |
 | Anhang 1 | 03.12.2015 | 01.07.2016 | Name und Inhalt geändert | GS 2016.005 |
+| Anhang 1 | 20.05.2021 | 01.10.2021 | Inhalt geändert | GS 2021.069 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. August 2008.
@@ -347,11 +422,13 @@ GS 36.0752
 [^4]: SR 431.02
 [^5]: SR 831.10
 [^6]: SGS 162
-[^7]: SGS 180
-[^8]: SGS 120
-[^9]: GS 36.757
-[^10]: GS 30.625, SGS 162
+[^7]: SR 431.841
+[^8]: SR 431.841
+[^9]: SGS 180
+[^10]: SGS 120
 [^11]: GS 36.757
-[^12]: GS 17.532, SGS 904
-[^13]: GS 36.758
-[^14]: GS 24.744, SGS 111
+[^12]: GS 30.625, SGS 162
+[^13]: GS 36.757
+[^14]: GS 17.532, SGS 904
+[^15]: GS 36.758
+[^16]: GS 24.744, SGS 111
