@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Ordinanza del DDPS del 25 maggio 2012 su programmi e progetti per la promozione dello sport (OPPSpo)"
 short: "OPPSpo"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-462-20210101-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2012-462-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DDPS<br>su programmi e progetti per la promozione dello sport
 
 (OPPSpo)
 
-del 25 maggio 2012 (Stato 1° gennaio 2021)
+del 25 maggio 2012 (Stato 1° ottobre 2021) (Stato 1° ottobre 2021)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e <br>dello sport (DDPS),
 
@@ -51,7 +51,7 @@ Nella presente ordinanza, s’intende per:
 - d. *scuole*: la scuola obbligatoria secondo l’articolo 48 OPSpo e le scuole di livello secondario II;
 - e. *attività:*un’occupazione singola, limitata nel tempo, di carattere sportivo (lezione, allenamento, escursione o competizione).
 
-###### Art. 3 Discipline sportive e specialità[^3]
+###### Art. 3 Discipline sportive[^3]
 
 <sup>1</sup> Le offerte G+S possono essere svolte nelle discipline sportive elencate nell’allegato 1.
 
@@ -143,9 +143,9 @@ Un corso G+S comprende attività nelle discipline sportive G+S svolte regolarmen
 
 <sup>4</sup> I campi cui partecipano soltanto bambini possono essere svolti anche senza pernottamento.
 
-###### Art. 12 Direzione
+###### Art. 12[^13] Direzione
 
-Per lo svolgimento di un campo G+S sono necessari almeno due monitori G+S riconosciuti nella corrispondente disciplina sportiva o specialità e per il gruppo di destinatari «bambini» o «giovani».
+Per lo svolgimento di un campo G+S sono necessari almeno due monitori G+S riconosciuti nella corrispondente disciplina sportiva e per il gruppo di destinatari «bambini» o «giovani».
 
 ###### Art. 13 Numero di partecipanti e grandezza dei gruppi
 
@@ -159,7 +159,7 @@ Per lo svolgimento di un campo G+S sono necessari almeno due monitori G+S ricono
 
 <sup>2</sup> Un campo del gruppo di utenti 3 può durare tre giorni se nella medesima offerta G+S si svolge anche un campo secondo il capoverso 1.
 
-<sup>3</sup> Per ogni giorno di campo si devono svolgere almeno due unità di attività G+S, una al mattino e una al pomeriggio, o una al mattino e una alla sera, o una al pomeriggio e una alla sera. In totale le attività G+S devono durare almeno quattro ore.[^13]
+<sup>3</sup> Per ogni giorno di campo si devono svolgere almeno due unità di attività G+S, una al mattino e una al pomeriggio, o una al mattino e una alla sera, o una al pomeriggio e una alla sera. In totale le attività G+S devono durare almeno quattro ore.[^14]
 
 <sup>4</sup> Il giorno dell’arrivo e il giorno della partenza sono considerati insieme come un giorno intero di campo se in questi due giorni si svolgono complessivamente almeno quattro ore di attività G+S.
 
@@ -175,7 +175,7 @@ Per lo svolgimento di un campo G+S sono necessari almeno due monitori G+S ricono
 
 ## Sezione 4: ...
 
-###### Art. 16 a 20[^14]
+###### Art. 16 a 20[^15]
 
 ## Sezione 5: Formazione dei quadri in generale
 
@@ -189,7 +189,7 @@ Sono ammessi alla formazione dei quadri i candidati:
 
 - a. cittadini svizzeri o del Liechtenstein o cittadini stranieri domiciliati in Svizzera;
 - b. che nell’anno in cui frequentano il corso hanno compiuto 18 anni;
-- c.[^15] che soddisfano le condizioni di ammissione particolari per la partecipazione alle offerte della formazione dei quadri (art. 30, 33 e 42).
+- c.[^16] che soddisfano le condizioni di ammissione particolari per la partecipazione alle offerte della formazione dei quadri (art. 30, 33 e 42).
 
 <sup>1bis</sup>
 
@@ -197,7 +197,7 @@ Sono ammessi alla formazione di monitori G+S di sport scolastico:
 
 - a. gli studenti e i diplomati presso un’alta scuola pedagogica che seguono o hanno seguito un ciclo di studi con un indirizzo nell’insegnamento dell’educazione fisica e sportiva;
 - b. gli studenti e i diplomati presso una scuola universitaria che seguono o hanno seguito un ciclo di studi in scienze dello sport o in una disciplina affine;
-- c. gli specialisti che hanno compiuto una formazione pedagogica e che svolgono compiti di assistenza parascolastica.[^16]
+- c. gli specialisti che hanno compiuto una formazione pedagogica e che svolgono compiti di assistenza parascolastica.[^17]
 
 <sup>2</sup> Gli stranieri non domiciliati in Svizzera sono ammessi se attivi regolarmente per un organizzatore di offerte G+S o della formazione dei quadri.
 
@@ -231,7 +231,7 @@ L’UFSPO sorveglia la formazione dei quadri dei Cantoni e delle organizzazioni 
 
 ###### Art. 24 Revoca e sospensione dei riconoscimenti quale quadro
 
-<sup>1</sup> Nei casi di cui all’articolo 10 capoverso 2 della legge federale del 17 giugno 2011[^17] sulla promozione dello sport e dell’attività fisica (LPSpo) l’UFSPO, su denuncia o d’ufficio, sospende con effetto immediato il riconoscimento quale quadro.
+<sup>1</sup> Nei casi di cui all’articolo 10 capoverso 2 della legge federale del 17 giugno 2011[^18] sulla promozione dello sport e dell’attività fisica (LPSpo) l’UFSPO, su denuncia o d’ufficio, sospende con effetto immediato il riconoscimento quale quadro.
 
 <sup>2</sup> Nei casi di cui all’articolo 10 capoverso 3 LPSpo l’UFSPO decide se il riconoscimento deve essere revocato a tempo determinato o indeterminato. Il periodo di sospensione è computato nella durata della revoca temporanea.
 
@@ -252,13 +252,13 @@ Per lo svolgimento dei moduli del perfezionamento o per l’insegnamento di sing
 
 ###### Art. 27 Formazione
 
-<sup>1</sup> La formazione di monitore G+S avviene nell’ambito di corsi per monitori G+S specifici alle diverse discipline sportive e specialità e in considerazione delle esigenze dei gruppi di destinatari «bambini» o «giovani».
+<sup>1</sup> La formazione di monitore G+S avviene nell’ambito di corsi per monitori G+S specifici alle diverse discipline sportive in considerazione delle esigenze dei gruppi di destinatari «bambini» o «giovani».[^19]
 
 <sup>2</sup> Nei corsi per monitori G+S sono insegnate conoscenze di base in materia di pedagogia, motricità sportiva e metodologia.
 
 <sup>3</sup> L’UFSPO offre formazioni abbreviate sotto forma di corsi di introduzione a persone che dispongono di una formazione equiparabile al corso per monitori.
 
-###### Art. 28[^18] Perfezionamento
+###### Art. 28[^20] Perfezionamento
 
 <sup>1</sup> Nel perfezionamento si ampliano e approfondiscono le competenze dei monitori. Il perfezionamento è modulare.
 
@@ -327,7 +327,7 @@ I coach G+S sono responsabili dello svolgimento conforme alle prescrizioni delle
 
 ## Sezione 8: ...
 
-###### Art. 35 a 39[^19]
+###### Art. 35 a 39[^21]
 
 ## Sezione 9: Esperti G+S (art. 19 OPSpo)
 
@@ -335,7 +335,7 @@ I coach G+S sono responsabili dello svolgimento conforme alle prescrizioni delle
 
 <sup>1</sup> La formazione per esperti G+S o esperti abilitati a svolgere la formazione dei quadri G+S avviene nell’ambito dei relativi corsi per esperti G+S.
 
-<sup>2</sup> La formazione è specifica alle discipline sportive e alle specialità per i gruppi di destinatari «bambini» e «giovani»; la formazione di esperti coach G+S avviene in corsi dedicati a temi specifici.
+<sup>2</sup> La formazione è specifica a ciascuna disciplina sportiva; la formazione di esperti coach G+S avviene in corsi dedicati a temi specifici.[^22]
 
 <sup>3</sup> L’UFSPO svolge la formazione. Può incaricare dello svolgimento i Cantoni o le federazioni sportive o associazioni giovanili.
 
@@ -366,11 +366,11 @@ Sono ammessi alla formazione o al perfezionamento i candidati che:
 
 <sup>1</sup> Gli esperti G+S svolgono la formazione dei quadri nelle relative discipline sportive o per i relativi gruppi di destinatari.
 
-<sup>2</sup> In discipline sportive, specialità o attività che presuppongono particolari prescrizioni di sicurezza gli esperti G+S possono essere impiegati come specialisti della sicurezza nella valutazione dei programmi di corsi o campi.
+<sup>2</sup> In discipline sportive o attività che presuppongono particolari prescrizioni di sicurezza gli esperti G+S possono essere impiegati come specialisti della sicurezza nella valutazione dei programmi di corsi o campi.[^23]
 
-<sup>3</sup> …[^20]
+<sup>3</sup> …[^24]
 
-<sup>4</sup> L’UFSPO può svolgere con gli esperti G+S corsi per i quadri destinati a preparare o sviluppare la formazione dei quadri G+S.[^21]
+<sup>4</sup> L’UFSPO può svolgere con gli esperti G+S corsi per i quadri destinati a preparare o sviluppare la formazione dei quadri G+S.[^25]
 
 ## Sezione 10: Concessione dei contributi (art. 22–26 OPSpo)
 
@@ -380,7 +380,7 @@ Sono ammessi alla formazione o al perfezionamento i candidati che:
 
 <sup>2</sup> Per i corsi G+S con i bambini nel gruppo di utenti 5 sono versati contributi maggiorati.
 
-<sup>3</sup> e <sup>4</sup> ...[^22]
+<sup>3</sup> e <sup>4</sup> ...[^26]
 
 <sup>5</sup> I contributi massimi sono stabiliti nell’allegato 3.
 
@@ -392,7 +392,7 @@ Sono ammessi alla formazione o al perfezionamento i candidati che:
 
 <sup>3</sup> Per i campi G+S svolti a norma dell’articolo 11 capoversi 3 o 4, i contributi sono ridotti della metà.
 
-<sup>4</sup> ...[^23]
+<sup>4</sup> ...[^27]
 
 ###### Art. 46 Contributi per la partecipazione a competizioni
 
@@ -400,17 +400,17 @@ Sono ammessi alla formazione o al perfezionamento i candidati che:
 
 <sup>2</sup> Nei corsi del gruppo di utenti 2 le competizioni contano come periodo di allenamento se i bambini e i giovani interessati vi partecipano in aggiunta alle attività di cui all’articolo 9 capoverso 4.
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^28]
 
 <sup>4</sup> L’UFSPO può prevedere limitazioni alla partecipazione di bambini a competizioni.
 
-###### Art. 47[^25]
+###### Art. 47[^29]
 
-###### Art. 48[^26] Contributi per le guide alpine
+###### Art. 48[^30] Contributi supplementari per le guide alpine[^31]
 
 Per l’impiego di guide alpine con attestato professionale federale nella disciplina sportiva sport di montagna, agli organizzatori delle offerte G+S e delle offerte di formazione dei quadri può essere concesso un contributo supplementare secondo l’allegato 5.
 
-###### Art. 49[^27] Contributi supplementari per partecipanti G+S disabili
+###### Art. 49[^32] Contributi supplementari per partecipanti G+S disabili
 
 <sup>1</sup>
 
@@ -432,13 +432,13 @@ Se a un corso o a un campo G+S partecipa almeno una persona che, in quanto affet
 Se Cantoni o federazioni sportive o giovanili svolgono su incarico dell’UFSPO moduli per la formazione e il perfezionamento di esperti G+S, l’UFSPO stipula con essi un accordo in cui sono stabiliti:
 
 - a. l’indennizzo dovuto al Cantone o alla federazione per le spese da essi sostenute per l’alloggio, il vitto e l’uso di infrastrutture sportive e di trasporto che comunque non deve superare un massimo di 200 franchi al giorno per partecipante;
-- b. l’eventuale partecipazione dei partecipanti ai costi per l’uso di infrastrutture sportive e di trasporto.[^28]
+- b. l’eventuale partecipazione dei partecipanti ai costi per l’uso di infrastrutture sportive e di trasporto.[^33]
 
-<sup>3</sup> Non sono concessi contributi e non sono messi a disposizione buoni per il viaggio di andata e ritorno dei partecipanti verso il luogo del corso se un’istituzione attiva nel campo della formazione svolge la formazione dei quadri come parte integrante di un ciclo di formazione e la frequenza a detta formazione dei quadri è obbligatoria.[^29]
+<sup>3</sup> Non sono concessi contributi e non sono messi a disposizione buoni per il viaggio di andata e ritorno dei partecipanti verso il luogo del corso se un’istituzione attiva nel campo della formazione svolge la formazione dei quadri come parte integrante di un ciclo di formazione e la frequenza a detta formazione dei quadri è obbligatoria.[^34]
 
-<sup>4</sup> La formazione dei quadri organizzata dalle associazioni giovanili è indennizzata secondo la legge federale del 6 ottobre 1989[^30] per la promozione delle attività giovanili extrascolastiche.
+<sup>4</sup> La formazione dei quadri organizzata dalle associazioni giovanili è indennizzata secondo la legge federale del 6 ottobre 1989<sup>[^35]</sup> per la promozione delle attività giovanili extrascolastiche.
 
-###### Art. 51[^31] Contributi alle federazioni sportive nazionali per le prestazioni nel campo della formazione dei quadri G+S
+###### Art. 51[^36] Contributi alle federazioni sportive nazionali per le prestazioni nel campo della formazione dei quadri G+S
 
 <sup>1</sup> I contributi alle federazioni sportive e giovanili nazionali per le prestazioni nel campo della formazione dei quadri G+S coprono al massimo il 50 per cento delle indennità soggette all’AVS versate dalla federazione alle persone responsabili della formazione nella rispettiva disciplina sportiva G+S; i contributi ammontano tuttavia a un massimo di 200 000 franchi.
 
@@ -486,7 +486,7 @@ Le offerte G+S, i corsi e i moduli della formazione dei quadri sono amministrate
 
 ###### Art. 57 Designazione di un coach G+S
 
-<sup>1</sup> Gli organizzatori di offerte G+S designano per ogni offerta un coach G+S responsabile come rappresentante dell’organizzazione nei confronti degli uffici cantonali G+S e dell’UFSPO.[^32]
+<sup>1</sup> Gli organizzatori di offerte G+S designano per ogni offerta un coach G+S responsabile come rappresentante dell’organizzazione nei confronti degli uffici cantonali G+S e dell’UFSPO.[^37]
 
 <sup>2</sup> Il coach G+S rappresenta l’organizzazione in tutte le questioni attinenti a G+S.
 
@@ -494,7 +494,14 @@ Le offerte G+S, i corsi e i moduli della formazione dei quadri sono amministrate
 
 <sup>1</sup> Il coach G+S annuncia un’offerta G+S al più tardi 30 giorni prima dell’inizio del primo corso o campo G+S. Lo stesso termine si applica per l’aggiunta a posteriori di corsi e campi all’offerta già annunciata.
 
-<sup>2</sup> ...[^33]
+<sup>2</sup>
+
+L’annuncio deve contenere almeno le seguenti indicazioni:
+
+- a. le discipline sportive G+S oggetto dell’offerta G+S;
+- b. la denominazione dei singoli corsi con indicazione della durata, nonché delle date e degli orari delle attività pianificate;
+- c. la dimensione prevista dei gruppi;
+- d. i monitori G+S che si prevede di impiegare.[^38]
 
 <sup>3</sup> L’autorità competente decide in merito all’approvazione delle offerte prima del loro inizio.
 
@@ -649,7 +656,7 @@ Nel quadro dei crediti stanziati l’UFSPO versa agli organizzatori della formaz
 Non sono versati contributi:
 
 - a. per gli esperti in formazione che assistono a corsi di perfezionamento diretti da esperti;
-- b. per i corsi di formazione e perfezionamento che si svolgono integrati in altre offerte di formazione e perfezionamento dell’organizzatore.[^34]
+- b. per i corsi di formazione e perfezionamento che si svolgono integrati in altre offerte di formazione e perfezionamento dell’organizzatore.[^39]
 
 <sup>4</sup> L’UFSPO stabilisce i contributi nel caso concreto. Al riguardo considera segnatamente la frequenza delle offerte di corsi ESA nelle singole regioni o discipline sportive.
 
@@ -679,7 +686,7 @@ L’UFSPO finanzia i corsi della formazione dei quadri ESA che svolge.
 
 La Confederazione può mettere a disposizione stampati, materiale per l’insegnamento, media didattici e distintivi. L’UFSPO stabilisce la quota di partecipazione alle spese a carico dei destinatari di stampati, materiale didattico e distintivi.
 
-# Capitolo 3a:[^35] Giornata svizzera dello sport scolastico (art. 40 cpv. 4 OPSpo)
+# Capitolo 3a:[^40] Giornata svizzera dello sport scolastico (art. 40 cpv. 4 OPSpo)
 
 ###### Art. 78a
 
@@ -720,7 +727,7 @@ A un impianto sportivo è attribuita importanza nazionale se:
 
 L’UFSPO può fornire contributi alla costruzione di un impianto sportivo di importanza nazionale o alla trasformazione di un impianto sportivo allo scopo di conferirgli importanza nazionale se:
 
-- a. l’impianto in questione è inserito nel catalogo CISIN[^36];
+- a. l’impianto in questione è inserito nel catalogo CISIN[^41];
 - b. la gestione dell’impianto e in particolare il finanziamento dell’esercizio, inclusa la manutenzione corrente e periodica, sono assicurati a lungo termine da un ente responsabile;
 - c. l’utilizzazione dell’impianto per attività sportive di importanza nazionale è garantito a lungo termine tramite contratti fra l’ente responsabile e le federazioni sportive nazionali o gli organizzatori di manifestazioni sportive interessati;
 - d. il finanziamento del progetto di costruzione è assicurato, tenendo conto di eventuali contributi federali.
@@ -775,11 +782,11 @@ Sono considerati contributi computabili ai sensi dell’articolo 72 capoverso 2 
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 21 gennaio 1992[^37] che regola le indennità dei corsi delle federazioni di ginnastica e sport e altre organizzazioni sportive;
-- 2. ordinanza del DDPS del 31 ottobre 2001[^38] sui prodotti e sui metodi dopanti;
-- 3. ordinanza del DDPS del 7 novembre 2002[^39] concernente Gioventù e Sport;
-- 4. ordinanza del 15 dicembre 1998[^40] concernente le prestazioni della Confederazione a favore dello sport per gli anziani;
-- 5. ordinanza dell’11 gennaio 1989[^41] concernente l’attribuzione di sussidi all’Associazione Olimpica Svizzera, alle federazioni sportive e ad altre organizzazioni sportive.
+- 1. ordinanza del 21 gennaio 1992[^42] che regola le indennità dei corsi delle federazioni di ginnastica e sport e altre organizzazioni sportive;
+- 2. ordinanza del DDPS del 31 ottobre 2001[^43] sui prodotti e sui metodi dopanti;
+- 3. ordinanza del DDPS del 7 novembre 2002[^44] concernente Gioventù e Sport;
+- 4. ordinanza del 15 dicembre 1998[^45] concernente le prestazioni della Confederazione a favore dello sport per gli anziani;
+- 5. ordinanza dell’11 gennaio 1989[^46] concernente l’attribuzione di sussidi all’Associazione Olimpica Svizzera, alle federazioni sportive e ad altre organizzazioni sportive.
 
 ###### Art. 84 Entrata in vigore
 
@@ -793,29 +800,13 @@ Allegato 1
 
 ## A. Discipline sportive in generale (discipline sportive A)
 
-Allround, atletica leggera, badminton, baseball/softball, calcio, ciclismo, corsa d’orientamento, curling, danza sportiva, ginnastica e danza, giochi nazionali, golf, hockey su ghiaccio, hockey su prato, hornuss, judo, ju-jitsu, karate, lotta, lotta svizzera, pallacanestro, pallamano, pallavolo, pattinaggio su ghiaccio, rugby, scherma, sci di fondo, sport ginnici, sport su rotelle, squash, streethockey, tchoukball, tennis, tennistavolo, unihockey.
+Acrobatica, allround, american football, atletica leggera, badminton, baseball/softball, BMX, calcio, ciclismo artistico, ciclismo su pista, ciclismo su strada, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, ginnastica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, judo, ju-jitsu, karate, light contact boxing, lotta, lotta svizzera, monociclo, pallacanestro, pallacesto, pallamano, pallapugno, pallavolo, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità, pattinaggio sincronizzato, rampichino, rock’n’roll, rugby, ruota di Rhön, scherma, sci di fondo, speedskating, squash, streethockey, tchoukball, tennis, tennistavolo, trampolino, trial in bicicletta, unihockey.
 
 ## B. Discipline sportive con disposizioni di sicurezza particolari (discipline sportive B)
 
-Sport di montagna, canoismo, canottaggio, sport equestri, sport natatori, sci, salto con gli sci, snowboard, sport di campo/trekking, tavola a vela, tiro sportivo, triathlon, vela.
+Alpinismo, artistic swimming, arrampicata sportiva, balestra, biathlon, canoismo, canottaggio, carabina, equitazione, nuoto, nuoto di salvataggio, pallanuoto, pistola, salto con gli sci, sci, sci escursionismo, snowboard, sport di campo/trekking, tavola a vela, tiro con l’arco, triathlon, tuffi, vela, volteggio.
 
 Allegato 1a
-
-(art. 3 cpv. 1<sup>bis</sup>)
-
-# Specialità G+S
-
-Le seguenti discipline sportive G+S si suddividono nelle specialità elencate di seguito:
-
-| Discipline sportive | Specialità |
-|---|---|
-| Pattinaggio su ghiaccio | Pattinaggio artistico, pattinaggio sincronizzato, pattinaggio di velocità |
-| Sport equestri | Equitazione, volteggio |
-| Sport ginnici | Ginnastica, ginnastica agli attrezzi, ginnastica artistica, ginnastica ritmica, pallapugno, pallacesto, ruota di Rhön, trampolino |
-| Sport di montagna | Alpinismo, sci escursionismo, arrampicata sportiva su roccia, arrampicata sportiva su parete artificiale |
-| Sport natatori | Nuoto, nuoto di salvataggio, nuoto sincronizzato, immersione libera, pallanuoto, tuffi |
-| Sport su rotelle | Hockey inline, hockey a rotelle, pattinaggio artistico a rotelle, pattinaggio di velocità a rotelle (speedskating) |
-| Tiro sportivo | Balestra, tiro con l’arco, carabina, pistola |
 
 Allegato 2
 
@@ -825,15 +816,15 @@ Allegato 2
 
 ## A. Disposizioni per le discipline sportive A
 
-- 1. Nelle discipline sportive baseball/softball, calcio, hockey su ghiaccio, hornuss, hockey su prato, pallacanestro, pallamano, pallavolo, rugby, sport su rotelle street-hockey, tchoukball e unihockey non è consentito che i gruppi siano formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
-- 2. Nelle discipline sportive allround, atletica leggera, badminton, ciclismo, corsa d’orientamento, curling, danza sportiva, ginnastica e danza, golf, giochi nazionali, judo, ju-jitsu, karate, lotta, lotta svizzera, pattinaggio su ghiaccio, scherma, sci di fondo, sport ginnici, squash, tennis, tennistavolo, non è consentito che i gruppi siano formati da più di 16 partecipanti per monitore. A partire da 17 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
-- 3. Se nell’ambito di un corso o di un campo o nella pratica di una disciplina sportiva si svolge una delle attività di cui alla lettera B, valgono le disposizioni di sicurezza ivi fissate.
+- 1. Nelle discipline sportive american football, baseball/softball, calcio, hockey a rotelle, hockey inline, hockey su ghiaccio, hockey su prato, hornuss, pallacanestro, pallamano, pallavolo, rugby, streethockey, tchoukball e unihockey non è consentito che i gruppi siano formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
+- 2. Nelle discipline sportive acrobatica, allround, atletica leggera, badminton, BMX, ciclismo su pista, ciclismo su strada, ciclismo artistico, ciclocross, ciclopalla, corsa d’orientamento, curling, danze standard/latine, ginnastica, ginnastica agli attrezzi, ginnastica artistica, ginnastica e danza, ginnastica ritmica, giochi nazionali, golf, judo, ju-jitsu, karate, light contact boxing, lotta, lotta svizzera, monociclo, pallacesto, pallapugno, parkour, pattinaggio artistico, pattinaggio artistico a rotelle, pattinaggio di velocità, pattinaggio sincronizzato, rampichino, rock’n’roll, ruota di Rhön, scherma, sci di fondo, speedskating, squash, tennis, tennistavolo, trampolino, trial in bicicletta non è consentito che i gruppi siano formati da più di 16 partecipanti per monitore. A partire da 17 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
+- 3. Se nell’ambito di un corso o di un campo o nella pratica di una disciplina sportiva si svolge un’attività di una delle discipline sportive di cui alla lettera B, valgono le disposizioni di sicurezza ivi fissate.
 
 ## B. Disposizioni di sicurezza particolari per le discipline sportive B
 
-- 1. Nelle specialità alpinismo, arrampicata sportiva su roccia e sci escursionismo della disciplina sportiva sport di montagna non è consentito che i gruppi siano formati da più di 6 partecipanti per monitore. A partire da 7 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 6 partecipanti al massimo.
-- 2. Nella specialità arrampicata sportiva su parete artificiale della disciplina sportiva sport di montagna e nelle discipline sportive canoismo, canottaggio, equitazione, salto con gli sci, sci, snowboard, tavola a vela e vela non è consentito che i gruppi siano formati da più di 12 partecipanti per monitore. A partire da 13 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
-- 3. Nelle discipline sportive sport natatori, tiro sportivo e triathlon non è consentito che i gruppi siano formati da più di 16 partecipanti per monitore. A partire da 17 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
+- 1. Nelle discipline sportive alpinismo e sci escursionismo, come pure nelle attività su roccia della disciplina arrampicata sportiva non è consentito che i gruppi siano formati da più di 6 partecipanti per monitore. A partire da 7 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 6 partecipanti al massimo.
+- 2. Nelle discipline sportive canoismo, canottaggio, equitazione, vela, sci, salto con gli sci, snowboard, volteggio e tavola a vela come pure nelle attività su parete artificiale di arrampicata della disciplina arrampicata sportiva non è consentito che i gruppi siano formati da più di 12 partecipanti per monitore. A partire da 13 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
+- 3. Nelle discipline sportive artistic swimming, balestra, biathlon, carabina, nuoto, nuoto di salvataggio, pallanuoto, pistola, tiro con l’arco, triathlon e tuffi non è consentito che i gruppi siano formati da più di 16 partecipanti per monitore. A partire da 17 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo.
 - 4. Nelle offerte G+S Sport di campo/Trekking non è consentito che i gruppi siano formati da più di 24 partecipanti ogni 2 monitori. A partire da 25 partecipanti, una ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti al massimo. Nei campi G+S è consentito impiegare persone maggiorenni e capaci di discernimento senza riconoscimento G+S al posto di monitori G+S. Esse non vengono però considerate ai fini del conteggio dei contributi.
 
 ## C. Disposizioni speciali per il gruppo di utenti 5
@@ -842,15 +833,15 @@ Allegato 2
 - 2. In tutte le attività delle discipline sportive di cui alla lettera B si applicano le disposizioni di sicurezza delle singole discipline.
 - 3. Se per lo svolgimento di un’attività sono necessari più di due monitori, come monitore supplementare è consentito impiegare persone maggiorenni e capaci di discernimento senza riconoscimento quale monitore G+S. Esse non sono però considerate ai fini del conteggio dei contributi.
 
-## D. Disposizioni particolari per l’allenamento della condizione fisica e mentale
+## D. Disposizioni particolari per l’allenamento della condizione fisica<br>e mentale
 
 Nell’allenamento della condizione fisica e in quello mentale per ogni disciplina sportiva non sono consentiti gruppi di più di 24 partecipanti per monitore. A partire da 25 partecipanti, per ciascun gruppo supplementare di 12 persone al massimo è impiegata una ulteriore persona autorizzata a dirigere l’attività.
 
-## E. Numero insufficiente di monitori G+S nelle attività di cui alla lettera A
+## E. Numero insufficiente di monitori G+S nelle attività di cui<br>alla lettera A
 
 Se nelle attività di discipline sportive di cui alla lettera A o nell’allenamento della condizione fisica e in quello mentale di cui alla lettera D non è impiegato un numero sufficiente di monitori G+S, l’importo dei contributi si calcola sulla base della grandezza massima del gruppo che i monitori presenti impiegati sono autorizzati a dirigere.
 
-## F. Numero insufficiente di monitori G+S nelle attività di cui alla lettera B
+## F. Numero insufficiente di monitori G+S nelle attività di cui<br>alla lettera B
 
 Se nelle attività di discipline sportive di cui alla lettera B non è impiegato un numero sufficiente di monitori G+S, tale attività non è considerata ai fini del calcolo dei contributi.
 
@@ -896,15 +887,15 @@ Allegato 5
 
 (art. 48)
 
-# Indennità per guide alpine con attestato professionale federale e riconoscimento G+S
+# Contributi supplementari per le guide alpine con attestato professionale federale e riconoscimento G+S
 
 - 1.
   Agli organizzatori viene corrisposta un’indennità forfettaria giornaliera di 260 franchi al massimo per l’impiego di guide alpine con attestato professionale federale, a condizione che:
-  - a. siano attive come monitori G+S nelle specialità alpinismo, sci escursionismo e arrampicata sportiva su roccia della disciplina sport di montagna e abbiano la responsabilità globale per la sicurezza nelle rispettive attività;
-  - b. siano attive come esperti G+S nella formazione dei quadri della disciplina sportiva sport di montagna.
+  - a. siano attive come monitori G+S nelle discipline sportive alpinismo e sci escursionismo, come pure nelle attività su roccia nella disciplina arrampicata sportiva e abbiano la responsabilità globale per la sicurezza nelle rispettive attività;
+  - b. siano attive come esperti G+S nella formazione dei quadri delle discipline sportive alpinismo, arrampicata sportiva e sci escursionismo.
 - 2. Nei corsi e nei campi G+S viene corrisposto un importo forfettario per ogni 45 ore/partecipante. Sono considerate le ore di attività G+S svolte sotto la responsabilità di una guida alpina e a cui la guida ha partecipato. Le frazioni delle unità di 45 ore/partecipante vengono arrotondate all’unità superiore.
-- 3. Nelle offerte della formazione dei quadri della specialità arrampicata sportiva della disciplina sportiva sport di montagna è corrisposta un’indennità forfettaria giornaliera ogni 12 partecipanti per le offerte in cui la guida effettivamente insegna. Le frazioni dell’unità di 12 partecipanti vengono arrotondate all’unità superiore.
-- 4. Nelle offerte della formazione dei quadri delle specialità sci escursionismo e alpinismo della disciplina sportiva sport di montagna è corrisposta un’indennità forfettaria giornaliera ogni 6 partecipanti per le offerte in cui la guida effettivamente insegna. Le frazioni dell’unità di 6 partecipanti vengono arrotondate all’unità superiore.
+- 3. Nelle offerte della formazione dei quadri nella disciplina arrampicata sportiva è corrisposta un’indennità forfettaria giornaliera ogni 12 partecipanti per le offerte in cui la guida effettivamente insegna. Le frazioni dell’unità di 12 partecipanti vengono arrotondate all’unità superiore.
+- 4. Nelle offerte della formazione dei quadri delle discipline sportive alpinismo e sci escursionismo è corrisposta un’indennità forfettaria giornaliera ogni 6 partecipanti per le offerte in cui la guida effettivamente insegna. Le frazioni dell’unità di 6 partecipanti vengono arrotondate all’unità superiore.
 
 Allegato 6
 
@@ -924,7 +915,7 @@ Allegato 7
 ## 1 Formazione dei quadri organizzata dalla Confederazione
 
 - La Confederazione mette a disposizione dei partecipanti buoni per il viaggio gratuito di andata e di ritorno in seconda classe dal domicilio al luogo del corso con i mezzi di trasporto pubblici.
-- Versa inoltre indennità secondo la legge federale del 25 settembre 1952[^42] sulle indennità di perdita di guadagno.
+- Versa inoltre indennità secondo la legge federale del 25 settembre 1952[^47] sulle indennità di perdita di guadagno.
 
 ## 2 Formazione dei quadri organizzata dagli uffici cantonali G+S
 
@@ -965,8 +956,8 @@ Allegato 8
 
 [^1]: RS 415.01
 [^2]: Abrogata dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
-[^3]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^4]: Introdotto dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^3]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^4]: Introdotto dal n. I dell’O del DDPS del 26 ott. 2015 (RU 2015 4119). Abrogato dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° ott. 2021 (RU 2020 1521 1883).
 [^5]: RS 935.911
 [^6]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
 [^7]: Per. abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
@@ -975,33 +966,38 @@ Allegato 8
 [^10]: Nuovo testo giusta il n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2843).
 [^11]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
 [^12]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^13]: Nuovo testo giusta il n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2843).
-[^14]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^15]: Nuovo testo giusta il n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6591).
-[^16]: Introdotto dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^17]: RS 415.0
-[^18]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° gen.. 2021, il cpv. 2 entra in vigore il 1° ott. 2021 (RU 2020 1521 1883).
-[^19]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^20]: Abrogato dal n. I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4119).
-[^21]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^22]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^23]: Introdotto dal n. I dell’O del DDPS del 5 set. 2014 (RU 2014 2843). Abrogato dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
-[^24]: Abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^25]: Abrogato dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
-[^26]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^27]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^28]: Introdotto dal n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7377).
-[^29]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^30]: RS 446.1
-[^31]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^32]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
-[^33]: Abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
-[^34]: Introdotto dal n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^35]: Introdotto dal n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^36]: Concezione degli impianti sportivi di importanza nazionale
-[^37]: [RU 1992 494]
-[^38]: [RU 2001 3319, 2002 4033, 2003 4279, 2005 259, 2007 6711]
-[^39]: [RU 2002 4040, 2004 4667, 2011 5627]
-[^40]: [RU 1999 587]
-[^41]: [RU 1989 193]
-[^42]: RS 834.1
+[^13]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^14]: Nuovo testo giusta il n. I dell’O del DDPS del 5 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2843).
+[^15]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^16]: Nuovo testo giusta il n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6591).
+[^17]: Introdotto dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^18]: RS 415.0
+[^19]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^20]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° gen. 2021, il cpv. 2 entra in vigore il 1° ott. 2021 (RU 2020 1521 1883).
+[^21]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^22]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^23]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^24]: Abrogato dal n. I dell’O del DDPS del 26 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4119).
+[^25]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^26]: Abrogati dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^27]: Introdotto dal n. I dell’O del DDPS del 5 set. 2014 (RU 2014 2843). Abrogato dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
+[^28]: Abrogato dal n. I dell’O del DDPS del 16 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6591).
+[^29]: Abrogato dal n. I dell’O del DDPS dell’8 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1521).
+[^30]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^31]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^32]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^33]: Introdotto dal n. I dell’O del DDPS del 16 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7377).
+[^34]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^35]: RS 446.1
+[^36]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^37]: Nuovo testo giusta il n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4119).
+[^38]: Nuovo testo giusta il n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° ott. 2021 (RU 2020 1521 1883).
+[^39]: Introdotto dal n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^40]: Introdotto dal n. I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
+[^41]: Concezione degli impianti sportivi di importanza nazionale
+[^42]: [RU 1992 494]
+[^43]: [RU 2001 3319, 2002 4033, 2003 4279, 2005 259, 2007 6711]
+[^44]: [RU 2002 4040, 2004 4667, 2011 5627]
+[^45]: [RU 1999 587]
+[^46]: [RU 1989 193]
+[^47]: RS 834.1
