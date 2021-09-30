@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les Etats partenaires de libre-échange (excepté les Etats membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20210801-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20211001-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance<br>sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l’UE et de l’AELE)
 
-(Ordonnance sur le libre-échange 2)**[^1]**
+(Ordonnance sur le libre-échange 2)[^1]
 
-du 27 juin 1995 (Etat le 1<sup>er</sup> août 2021)
+du 27 juin 1995 (État le 1<sup>er</sup> octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -88,7 +88,7 @@ Annexe 1
 
 # Liste des accords et des arrangements sous forme d’un échange de lettres
 
-- 1. accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie[^32] (art. 3 à 6), et arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la Confédération suisse et la Turquie relatif au commerce des produits agricoles[^33],
+- 1. accord de libre-échange du 25 juin 2018 entre les États de l’AELE et la Turquie[^32] (art. 2.3 à 2.6) et accord agricole du 25 juin 2018 entre la Suisse et la Turquie[^33],
 - 2. accord du 17 septembre 1992 entre les États de l’AELE et Israël[^34] (art. 3 à 6), et accord agricole du 22 novembre 2018 entre la Suisse et Israël[^35],
 - 3. accord du 12 janvier 1994 entre le Gouvernement suisse, d’une part, et le Gouvernement du Danemark et le Gouvernement autonome des Iles Féroé, d’autre part, sur le libre-échange entre la Suisse et les Iles Féroé[^36] (art. 3 et 4),
 - 4. accord du 19 juin 1997 entre les États de l’AELE et le Royaume du Maroc[^37] (art. 3 à 7), et arrangement du 19 juin 1997 sous la forme d’un échange de lettres entre la Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles[^38],
@@ -131,7 +131,7 @@ Annexe 2
 
 | N<sup>o</sup> du tarif | Taux préférentiel | Pays bénéficiaires (code ISO 2 ou sigle) | Contingents tarifaires; dispositions particulières |  |  |
 |---|---|---|---|---|---|
-|  |  | applicable | Taux normal moins |  |  |
+|  |  | applicable | Taux nor-mal moins |  |  |
 | 0101. | 2110 | exempt |  | CL, CN, CO, CR, GCC, GE, JP, KR, PE, SACU |  |
 |  | 2911 | 80.— |  | CL, CN, CO, CR, GE, KR, LB, PE, SACU |  |
 |  | 2991 | exempt |  | CL, CN, CO, CR, GCC, GE, JP, KR, LB, PE, SACU |  |
@@ -175,7 +175,7 @@ Annexe 2
 | 0106. | 1100 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 1200 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GE, HK, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 1300 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 1400 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG |  |
+|  | 1400 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 1900 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 2000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 3100 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
@@ -310,19 +310,19 @@ Annexe 2
 |  | 9010 |  | 10.— | CL, CO, CR, EC, GE, GT, JP, KR, PE, SACU |  |
 |  |  | exempt |  | CN |  |
 |  |  |  | 3.— | PA |  |
-| 0207. | 1110 |  | 6.— | BA, CL, CN, CO, EG, JO, KR, LB, PE, UA |  |
+| 0207. | 1110 |  | 6.— | BA, CL, CN, CO, EG, JO, KR, LB, PE, TR, UA |  |
 |  |  |  | 15.— | GE, SACU |  |
-|  | 1210 |  | 15.— | BA, CL, CO, CR, GT, JO, KR, LB, PE, SACU |  |
+|  | 1210 |  | 15.— | BA, CL, CO, CR, GT, JO, KR, LB, PE, SACU, TR |  |
 |  |  |  | 10.— | EG |  |
 |  |  |  | 22.— | GE, UA |  |
 |  |  |  | 6.— | CN |  |
 |  |  |  | 7.50 | PA |  |
 |  | 1321 |  | 3.— | CN |  |
-|  | 1481 |  | 15.— | BA, CL, CO, CR, GT, JO, KR, LB, PE, SACU |  |
+|  | 1481 |  | 15.— | BA, CL, CO, CR, GT, JO, KR, LB, PE, SACU, TR |  |
 |  |  |  | 22.— | GE, UA |  |
 |  |  |  | 7.50 | PA |  |
 |  | 1491 |  | 15.— | BA, CL, CO, CR, GT, JO, KR, PE |  |
-|  |  |  | 15.— | TR | foies |
+|  |  | exempt |  | TR |  |
 |  |  |  | 30.— | SACU | foies |
 |  |  |  | 15.— | SACU | autres que les foies |
 |  |  |  | 22.— | GE, UA |  |
@@ -333,7 +333,7 @@ Annexe 2
 |  | 2621 |  | 3.— | CN |  |
 |  | 2781 |  | 15.— | BA, CL, CO, CR, EC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 6.— | CN |  |
-|  | 2791 |  | 15.— | TR | foies |
+|  | 2791 | exempt |  | TR | foies |
 |  |  |  | 15.— | UA |  |
 |  |  |  | 30.— | BA, CL, CO, CR, EC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 6.— | CN |  |
@@ -341,8 +341,8 @@ Annexe 2
 |  | 4210 |  | 15.— | CL, CO, CR, JP, KR, PE, SACU |  |
 |  |  |  | 22.— | EC, GE, UA |  |
 |  |  |  | 6.— | CN |  |
-|  | 4300 |  | 22.50 | CL, TR |  |
-|  |  | 9.50 |  | CO, CR, JP, KR, PE, SACU |  |
+|  | 4300 |  | 22.50 | CL |  |
+|  |  | 9.50 |  | CO, CR, JP, KR, PE, SACU, TR |  |
 |  |  | 8.— |  | EC, GE, UA |  |
 |  |  |  | 3.20 | CN |  |
 |  | 4411 |  | 3.— | CN |  |
@@ -350,15 +350,14 @@ Annexe 2
 |  | 4510 | exempt |  | TR |  |
 |  |  |  | 36.33 | CL, CO, GE, JP, KR, PE, SACU |  |
 |  |  |  | 3.65 | CN |  |
-|  | 4591 |  | 15.— | TR | foies |
-|  |  |  | 15.— | CN, JP, KR |  |
+|  | 4591 |  | 15.— | CN, JP, KR |  |
 |  |  |  | 30.— | CL, CO, CR, EC, PE, SACU |  |
-|  |  | exempt |  | GE |  |
+|  |  | exempt |  | GE, TR |  |
 |  | 5110 |  | 6.— | CL, CN, CO, CR, EC, GE, JP, KR, PE, SACU, UA |  |
 |  | 5210 |  | 15.— | CL, CO, CR, EC, GE, KR, PE, SACU, UA |  |
 |  |  |  | 6.— | CN |  |
-|  | 5300 |  | 22.50 | CL, TR |  |
-|  |  | 9.50 |  | CO, CR, JP, KR, PE, SACU |  |
+|  | 5300 |  | 22.50 | CL |  |
+|  |  | 9.50 |  | CO, CR, JP, KR, PE, SACU, TR |  |
 |  |  | 8.— |  | EC, GE, UA |  |
 |  |  |  | 3.20 | CN |  |
 |  | 5411 |  | 3.— | CN |  |
@@ -366,23 +365,21 @@ Annexe 2
 |  | 5510 | exempt |  | TR |  |
 |  |  |  | 36.33 | CL, CO, GE, JP, KR, PE, SACU |  |
 |  |  |  | 3.65 | CN |  |
-|  | 5591 |  | 15.— | TR | foies |
-|  |  |  | 15.— | CN, JP, KR |  |
+|  | 5591 |  | 15.— | CN, JP, KR |  |
 |  |  |  | 30.— | CL, CO, CR, EC, PE, SACU |  |
-|  |  | exempt |  | GE |  |
+|  |  | exempt |  | GE, TR |  |
 |  | 6011 |  | 6.— | CL, CN, CO, CR, EC, GE, JP, KR, PE, SACU, UA |  |
 |  | 6021 |  | 15.— | CL, CO, CR, EC, GE, KR, PE, SACU, UA |  |
 |  |  |  | 6.— | CN |  |
 |  | 6041 |  | 3.— | CN |  |
 |  | 6051 |  | 3.— | CN |  |
-|  | 6091 |  | 15.— | TR | foies |
-|  |  |  | 15.— | CN, JP, KR |  |
+|  | 6091 |  | 15.— | CN, JP, KR |  |
 |  |  |  | 30.— | CL, CO, CR, EC, PE, SACU |  |
-|  |  | exempt |  | GE |  |
+|  |  | exempt |  | GE, TR |  |
 | 0208. | 1000 | 11.— |  | CO, EC, GE, JP, KR, PE, SACU |  |
 |  |  | 20.80 |  | CN |  |
 |  | 3000 | exempt |  | CN, CO, EC, GCC, GE, JP, KR, PE, SACU |  |
-|  | 4000 | exempt |  | AL, BA, CA, CAS, CL, CO, GCC, HK, JO, KR, LB, MA, ME, MK, MX, PE, PS, RS, SG, TN, UA | de baleine |
+|  | 4000 | exempt |  | AL, BA, CA, CAS, CL, CO, GCC, HK, JO, KR, LB, MA, ME, MK, MX, PE, PS, RS, SG, TN, TR, UA | de baleines |
 |  |  | exempt |  | CN, GE, SACU |  |
 |  | 5000 | exempt |  | CN, CO, PE |  |
 |  | 6000 | exempt |  | CN, EC, GCC, GE, KR, SACU, TN |  |
@@ -393,8 +390,7 @@ Annexe 2
 |  |  | exempt |  | CO, PE |  |
 |  |  | 5.40 |  | CN |  |
 |  | 9090 | exempt |  | KR, SACU | autres que les cuisses de grenouilles |
-|  |  |  | 15.— | TR | cuisses de grenouilles |
-|  |  | 6.— |  | SACU | cuisses de grenouilles |
+|  |  | 6.— |  | SACU, TR | cuisses de grenouilles |
 |  |  | exempt |  | CN, GCC, IL |  |
 | 0209. | 9000 | exempt |  | CN |  |
 | 0210. | 1110 | exempt |  | BA, CL, CN, CO, EC, GE, KR, PE, SACU |  |
@@ -409,10 +405,10 @@ Annexe 2
 |  |  | 135.— |  | CN |  |
 |  |  | 180.— |  | CR |  |
 |  | 2010 | 238.— |  | AL, BA, GE, RS |  |
-|  |  | exempt |  | SACU | contingent tarifaire annuel de 20 t (n<sup>os</sup> du tarif 0210.2010 et ex9990) |
+|  |  | exempt |  | SACU | contingent tarifaire annuel de 20 t <br>(n<sup>os</sup> du tarif 0210.2010 et ex9990) |
 |  |  | 225.— |  | CN |  |
 |  | 9100 | exempt |  | CN |  |
-|  | 9200 | exempt |  | CN | de baleines, de dauphins et de marsouins (mammifères de l’ordre des cétacés); de lamantins et <br>de dugongs (mammifères de l’ordre des siréniens) |
+|  | 9200 | exempt |  | CN | de baleines, de dauphins et de marsouins <br>(mammifères de l’ordre des cétacés); de lamantins <br>et de dugongs (mammifères de l’ordre des siréniens) |
 |  | 9300 | exempt |  | CN |  |
 |  | 9911 | exempt |  | CN |  |
 |  | 9912 | exempt |  | CN |  |
@@ -426,81 +422,83 @@ Annexe 2
 |  |  | 45.— |  | CN |  |
 |  | 2911 | 45.— |  | CN |  |
 |  | 9110 |  | 5.— | CO, PE |  |
-| 0403. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+| 0403. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 1020 | 100.— |  | JO, MA, TN |  |
-|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 1091 | 16.20 |  | CN |  |
-|  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 9041 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 9049 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+|  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 9041 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 9049 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9051 | 10.80 |  | CN |  |
-|  | 9061 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+|  | 9061 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9069 | 1211.40 |  | CN |  |
-|  | 9072 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 9079 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+|  | 9072 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 9079 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 | 0404. | 9081 | 15.— |  | CN |  |
-| 0405. | 2011 | em |  | CA, TR |  |
+| 0405. | 2011 | em |  | CA |  |
+|  |  |  | 10.— | TR |  |
 |  |  | 18.— |  | CN |  |
 |  | 2019 | 18.— |  | CN |  |
-|  | 2091 | em |  | CA, TR |  |
+|  | 2091 | em |  | CA |  |
+|  |  |  | 50.— | TR |  |
 |  | 9010 | 27.— |  | CN |  |
 | 0406. | 1010 | 19.50 |  | LB, SACU |  |
-|  |  | exempt |  | CO, GE, PE |  |
+|  |  | exempt |  | CO, GE, PE, TR |  |
 |  | 1020 | 256.— |  | LB, SACU |  |
-|  |  | exempt |  | CO, GE, PE |  |
+|  |  | exempt |  | CO, GE, PE, TR |  |
 |  | 1090 | 279.— |  | SACU |  |
-|  |  | exempt |  | CO, GE, PE, RS |  |
+|  |  | exempt |  | CO, GE, PE, RS, TR |  |
 |  | 2010 | 392.— |  | SACU |  |
-|  |  | exempt |  | BA, CO, GE, PE |  |
+|  |  | exempt |  | BA, CO, GE, PE, TR |  |
 |  | 2090 | 299.— |  | SACU |  |
-|  |  | exempt |  | BA, CO, GE, PE |  |
-|  | 3010 | exempt |  | BA, CO, GE, PE |  |
+|  |  | exempt |  | BA, CO, GE, PE, TR |  |
+|  | 3010 | exempt |  | BA, CO, GE, PE, TR |  |
 |  | 3090 | 426.— |  | LB, SACU |  |
-|  |  | exempt |  | BA, CO, GE, PE |  |
-|  | 4010 | exempt |  | BA, CO, GE, PE |  |
+|  |  | exempt |  | BA, CO, GE, PE, TR |  |
+|  | 4010 | exempt |  | BA, CO, GE, PE, TR |  |
 |  |  | 12.80 |  | CN |  |
-|  | 4021 | exempt |  | BA, CO, GE, PE |  |
+|  | 4021 | exempt |  | BA, CO, GE, PE, TR |  |
 |  |  | 51.— |  | CN |  |
-|  | 4029/9021 | exempt |  | BA, CO, GE, PE |  |
-|  | 9031 | exempt |  | BA, CO, GE, PE, RS |  |
+|  | 4029/9021 | exempt |  | BA, CO, GE, PE, TR |  |
+|  | 9031 | exempt |  | BA, CO, GE, PE, RS, TR |  |
 |  |  | 57.50 |  | CN |  |
-|  | 9039 | exempt |  | BA, CO, GE, PE, RS |  |
+|  | 9039 | exempt |  | BA, CO, GE, PE, RS, TR |  |
 |  |  | 10.50 |  | CN |  |
-|  | 9051 | exempt |  | BA, CO, GE, PE, RS |  |
+|  | 9051 | exempt |  | BA, CO, GE, PE, RS, TR |  |
 |  |  | 191.50 |  | CN |  |
-|  | 9059 | exempt |  | BA, CO, GE, PE, RS |  |
+|  | 9059 | exempt |  | BA, CO, GE, PE, RS, TR |  |
 |  |  | 144.50 |  | CN |  |
-|  | 9060 | exempt |  | BA, CO, GE, PE, RS |  |
+|  | 9060 | exempt |  | BA, CO, GE, PE, RS, TR |  |
 |  |  | 25.50 |  | CN |  |
 |  | 9091/9099 | exempt |  | SACU | destinés à la consommation directe: contingent tarifaire annuel de 200 t (n<sup>os</sup> du tarif 0406.9091 et 9099) |
 |  |  |  | 75 % | EG | destinés à la consommation directe: contingent tarifaire annuel de 200 t (n<sup>os</sup> du tarif 0406.9091 et 9099) |
-|  |  | exempt |  | BA, CO, GE, PE, RS |  |
+|  |  | exempt |  | BA, CO, GE, PE, RS, TR |  |
 | 0407. | 1110 |  | 3.— | MK, MX |  |
-|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, UA |  |
+|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, TR, UA |  |
 |  |  | 45.— |  | CN |  |
 |  |  | exempt |  | MX | œufs indemnes de pathogènes, pour la fabrication de produits pharmaceutiques, la recherche et l’utilisation dans les laboratoires |
 |  | 1910 |  | 3.— | MK, MX |  |
-|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, UA |  |
+|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, TR, UA |  |
 |  |  | 45.— |  | CN |  |
 |  |  | exempt |  | MX | œufs indemnes de pathogènes, pour la fabrication de produits pharmaceutiques, la recherche et l’utilisation dans les laboratoires |
 |  | 2110 |  | 3.— | MK, MX |  |
-|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, UA |  |
+|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, TR, UA |  |
 |  |  | 45.— |  | CN |  |
 |  |  | exempt |  | MX | œufs indemnes de pathogènes, pour la fabrication de produits pharmaceutiques, la recherche et l’utilisation dans les laboratoires |
 |  | 2910 |  | 3.— | MK, MX |  |
-|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, UA |  |
+|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, TR, UA |  |
 |  |  | 45.— |  | CN |  |
 |  |  | exempt |  | MX | œufs indemnes de pathogènes, pour la fabrication de produits pharmaceutiques, la recherche et l’utilisation dans les laboratoires |
 |  | 9010 |  | 3.— | MK, MX |  |
-|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, UA |  |
+|  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, TR, UA |  |
 |  |  | 45.— |  | CN |  |
 |  |  | exempt |  | MX | œufs indemnes de pathogènes, pour la fabrication de produits pharmaceutiques, la recherche et l’utilisation dans les laboratoires |
 | 0408. | 9110 |  | 16.— | MX | sans addition de sucre ou d’autres édulcorants |
@@ -510,8 +508,7 @@ Annexe 2
 |  | 9910 |  | 8.— | MX | sans addition de sucre ou d’autres édulcorants |
 |  |  | 71.— |  | CL, CN, CO, CR, EC, GE, PE, SACU |  |
 |  |  | 71.— |  | KR, UA | sans addition de sucre ou d’autres édulcorants |
-| 0409. | 0000 |  | 5.— | TR |  |
-|  |  |  | 12.— | MK |  |
+| 0409. | 0000 |  | 12.— | MK |  |
 |  |  | 19.— |  | PS | en récipients de céramique n’excédant pas 1 kg |
 |  |  | 38.— |  | PS |  |
 |  |  | 19.— |  | AL, BA, CL, CN, CO, CR, EC, EG, KR, LB, ME, MX, PA, PE, RS, SACU, UA |  |
@@ -533,13 +530,13 @@ Annexe 2
 | 0507. | 1000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0508. | 0010 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 0091 |  | 10.— | CO, TR |  |
+|  | 0091 |  | 10.— | CO |  |
 |  |  | exempt |  | KR |  |
 |  | 0099 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0510. | 0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0511. | 1010 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
-|  | 9190 | exempt |  | CA, CAS, CL, CN, EC, GCC, GE, KR, MX, PH, PS, SACU, SG, TR, UA |  |
-|  |  | exempt |  | AL, BA, CO, HK, JP, ME, MK, PE, RS | non destinés à l’alimentation des animaux |
+|  | 9190 | exempt |  | CA, CAS, CL, CN, EC, GCC, GE, KR, MX, PH, PS, SACU, SG, UA |  |
+|  |  | exempt |  | AL, BA, CO, HK, JP, ME, MK, PE, RS, TR | non destinés à l’alimentation des animaux |
 |  | 9911 |  | 2.— | CN |  |
 |  | 9919 |  | 2.— | CN |  |
 |  | 9980 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
@@ -551,15 +548,13 @@ Annexe 2
 |  | 2010 |  | 1.40 | AL, BA, CL, CO, EC, EG, GCC, GE, GT, JP, KR, ME, PE, RS, SACU |  |
 |  |  |  | 0.70 | CN |  |
 |  |  | exempt |  | CR, HK |  |
-|  | 2020 |  | 20.— | TR |  |
-|  |  | 11.— |  | CN |  |
-|  |  | exempt |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MX, PE, RS, SACU |  |
+|  | 2020 | 11.— |  | CN |  |
+|  |  | exempt |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
 |  | 2091 | exempt |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MK, PE, RS, SACU, TR, UA |  |
 |  |  | 36.50 |  | CN |  |
 |  | 2099 | exempt |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MK, MX, PE, PH, RS, SACU, TR, UA |  |
 |  |  | 19.50 |  | CN |  |
-| 0602. | 1000 |  | 0.04 | TR |  |
-|  |  | exempt |  | AL, BA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU |  |
+| 0602. | 1000 | exempt |  | AL, BA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR |  |
 |  |  | 3.40 |  | CN |  |
 |  | 2011 | exempt |  | SACU | contingent tarifaire annuel de 30 000 plantes (n<sup>os</sup> du tarif 0602.2011, 2039, 2071, 2072, 2081 et 2082) |
 |  |  | exempt |  | JP | bonsaïs pour l’ornement |
@@ -605,15 +600,14 @@ Annexe 2
 |  |  | exempt |  | EC |  |
 |  | 9011 |  | 1.40 | EC, IL, JP, KR, PH, SACU |  |
 |  |  |  | 0.70 | CN |  |
-|  |  | exempt |  | GE |  |
+|  |  | exempt |  | GE, TR |  |
 |  | 9012 |  | 0.20 | AL, BA, CR, EC, JP, KR, ME, RS, SACU |  |
 |  |  |  | 0.10 | CN |  |
 |  |  | exempt |  | GE, HK, IL |  |
 |  | 9019 |  | 5.20 | CO, CR, EC, IL, JP, KR, PE, SACU |  |
 |  |  |  | 2.60 | CN |  |
-|  |  | exempt |  | GE, GT |  |
-|  | 9091 |  | 18.— | MK, TR | plantes d’ornement |
-|  |  |  | 4.— | TR | autres que les plantes d’ornement |
+|  |  | exempt |  | GE, GT, TR |  |
+|  | 9091 |  | 18.— | MK | plantes d’ornement |
 |  |  | 2.— |  | CL, CO, EG, PE, SACU | plantes d’ornement |
 |  |  | 15.— |  | CL, CO, EG, PE, SACU | autres que les plantes d’ornement |
 |  |  | 4.— |  | LB | plantes d’ornement |
@@ -622,13 +616,13 @@ Annexe 2
 |  |  | exempt |  | JP | bonsaïs pour l’ornement |
 |  |  | exempt |  | EC, GT, IL |  |
 |  |  | 13.20 |  | CN |  |
+|  |  | 4.— |  | TR |  |
 |  |  | 10.— |  | CR | plantes d’ornement |
 |  |  | 20.— |  | CR | autres que les plantes d’ornement |
 |  | 9099 |  | 15.— | MK |  |
-|  |  |  | 3.— | TR |  |
 |  |  | 4.60 |  | AL, BA, CL, CO, CR, EG, GE, KR, LB, ME, PE, RS, SACU |  |
 |  |  | exempt |  | JP | bonsaïs pour l’ornement |
-|  |  | exempt |  | CN, EC, GT, PH |  |
+|  |  | exempt |  | CN, EC, GT, PH, TR |  |
 | 0603. | 1110 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  |  |  | 12.50 | CL |  |
 |  | 1120 |  | 25 % | PE |  |
@@ -696,21 +690,18 @@ Annexe 2
 |  |  | exempt |  | TN | contingent tarifaire annuel de 1500 t |
 |  |  |  | 6.— | EG | contingent tarifaire annuel de 2690 t |
 |  |  | exempt |  | CN, IL |  |
-| 0702. | 0010 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
-|  | 0011 | exempt |  | GE, IL, ME |  |
+| 0702. | 0010 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  | 0011 | exempt |  | GE, IL, ME, TR |  |
 |  |  | 3.— |  | CN |  |
-|  | 0020 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
+|  | 0020 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  | 0021 | exempt |  | GE, IL, ME |  |
 |  |  | 3.— |  | CN |  |
-|  | 0030 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
+|  | 0030 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  | 0031 | exempt |  | GE, IL, ME |  |
 |  |  | 3.— |  | CN |  |
-|  | 0090 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, UA |  |
+|  | 0090 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  | 0091 | 3.— |  | CN |  |
+|  |  | exempt |  | TR |  |
 | 0703. | 1011/1013 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 1020/1021 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
 |  | 1030/1031 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
@@ -824,62 +815,46 @@ Annexe 2
 |  |  | exempt |  | CN, EC, EG, GE, IL |  |
 |  | 9090 | 5.— |  | AL, BA, CL, CO, CR, EC, EG, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
 |  |  | exempt |  | CN, GE, IL |  |
-| 0707. | 0010/0011 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR |  |
-|  |  | exempt |  | CN, EC, EG, GE |  |
-|  | 0020/0021 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR |  |
-|  |  | exempt |  | CN, EC, EG, GE |  |
-|  | 0030 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, TN, TR |  |
-|  |  | exempt |  | CN, CO, EC, EG, GE |  |
-|  | 0031 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PS, RS, TN, TR |  |
-|  |  | exempt |  | CN, CO, EC, EG, GE, PE |  |
-|  | 0040 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, TN, TR |  |
-|  |  | exempt |  | CN, CO, EC, EG, GE |  |
-|  | 0041 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PS, RS, TN, TR |  |
-|  |  | exempt |  | CN, CO, EC, EG, GE, PE |  |
-|  | 0050 |  | 5.— | IL, MA, MK, TR |  |
+| 0707. | 0010/0011 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN |  |
+|  |  | exempt |  | CN, EC, EG, GE, TR |  |
+|  | 0020/0021 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN |  |
+|  |  | exempt |  | CN, EC, EG, GE, TR |  |
+|  | 0030 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, TN |  |
+|  |  | exempt |  | CN, CO, EC, EG, GE, TR |  |
+|  | 0031 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PS, RS, TN |  |
+|  |  | exempt |  | CN, CO, EC, EG, GE, PE, TR |  |
+|  | 0040 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, TN |  |
+|  |  | exempt |  | CN, CO, EC, EG, GE, TR |  |
+|  | 0041 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PS, RS, TN |  |
+|  |  | exempt |  | CN, CO, EC, EG, GE, PE, TR |  |
+|  | 0050 |  | 5.— | IL, MA, MK |  |
 |  |  | 3.50 |  | AL, BA, CR, JO, JP, KR, LB, ME, PE, RS |  |
-|  |  | exempt |  | CN, CO, EC, EG, GE |  |
-| 0708. | 1010 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, RS, SACU, UA |  |
+|  |  | exempt |  | CN, CO, EC, EG, GE, TR |  |
+| 0708. | 1010 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, RS, SACU, TR, UA |  |
 |  | 1011 | 5.— |  | AL, BA, CL, JP, KR, MA, ME, RS, SACU |  |
 |  |  | exempt |  | CN, CO, EC, EG, GE, GT, PE, UA |  |
-|  | 1020 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, RS, SACU, TN, UA |  |
+|  | 1020 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, RS, SACU, TN, TR, UA |  |
 |  | 1021 | 5.— |  | AL, BA, CL, CO, JP, KR, MA, ME, RS, SACU, TN |  |
 |  |  | exempt |  | CN, EC, EG, GE, GT, PE, UA |  |
-|  | 2010 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2021 | exempt |  | TR | 16.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2028 | exempt |  | TR | 1.11.–15.11. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2031 | exempt |  | TR | 16.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2038 | exempt |  | TR | 1.11.–15.11. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2041 | exempt |  | TR | 16.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2048 | exempt |  | TR | 1.11.–15.11. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2091 | exempt |  | TR | 16.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 2098 | exempt |  | TR | 1.11.–15.11. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  | 9010 |  | 10.— | TR | 1.11.–31.3. |
-|  |  |  | 10.— | CO, MA |  |
-|  | 9080 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
+|  | 2010 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2021 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2028 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2031 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2038 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2041 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2048 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2091 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2098 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 9010 |  | 10.— | CO, MA |  |
+|  | 9080 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
 |  | 9081 | 5.— |  | AL, BA, CL, CO, JP, KR, LB, MA, ME, PE, RS, SACU, TN |  |
 |  |  | exempt |  | CN, EC, EG, GE, GT, UA |  |
-|  | 9090 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
+|  | 9090 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
 | 0709. | 2010/2011 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 2090 |  | 3.50 | MA |  |
 |  |  | 2.50 |  | AL, BA, CL, CO, GT, JO, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  | exempt |  | CN, EC, EG, GE, IL |  |
-|  | 3010 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | 5.— |  | TR | 1.4.–31.5./16.10.–31.10. |
+|  | 3010 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
 |  |  | 5.— |  | PS |  |
 |  | 3011 | 5.— |  | AL, BA, CAS, CL, CO, JO, KR, LB, MA, ME, PE, PS, RS, SACU, TR, UA |  |
 |  |  | exempt |  | CN, EC, EG, GE, IL, PH |  |
@@ -896,15 +871,14 @@ Annexe 2
 |  | 6012 | 5.— |  | AL, BA, CAS, CO, JO, JP, MA, ME, MK, MX, RS |  |
 |  |  |  | 8.60 | EC, GE, PH, UA |  |
 |  |  |  | 5.— | PE |  |
-|  |  | exempt |  | CN, IL |  |
+|  |  | exempt |  | CN, IL, TR |  |
 |  | 6090 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 7010/7011 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  |  | exempt |  | CN, EC, EG, GE, IL, PH |  |
 |  | 7090 |  | 5.— | MA |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  | exempt |  | CN, EC, EG, GE, IL, PH |  |
-|  | 9110 | exempt |  | TR | 1.11.–31.3. |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
+|  | 9110 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
 |  | 9120 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
 |  |  | exempt |  | CN, EC, EG, GE, IL |  |
 |  | 9200 |  | 5.— | MA, TN, TR |  |
@@ -919,9 +893,9 @@ Annexe 2
 |  | 9931 | exempt |  | CN |  |
 |  | 9940/9941 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
 |  |  | exempt |  | CN, EC, EG, GE, IL, PH |  |
-|  | 9950/9951 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, TR, UA |  |
+|  | 9950/9951 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, UA |  |
 |  |  | exempt |  | JO | de type Baladi |
-|  |  | exempt |  | CN, EC, EG, GE, GT, IL, PH |  |
+|  |  | exempt |  | CN, EC, EG, GE, GT, IL, PH, TR |  |
 |  | 9960/9961 | exempt |  | CN |  |
 |  | 9970/9971 | exempt |  | CN |  |
 |  | 9980 |  | 5.— | MA |  |
@@ -944,7 +918,7 @@ Annexe 2
 |  | 8011 | 49.50 |  | CN |  |
 |  |  | 27.50 |  | EC |  |
 |  |  | 22.50 |  | EC | choux-brocolis |
-|  | 8090 | 27.50 |  | PE | asperges, artichauts, piments du genre Capsicum ou du genre Pimenta |
+|  | 8090 | 27.50 |  | PE, TR | asperges, artichauts, piments du genre Capsicum ou du genre Pimenta |
 |  |  | exempt |  | ME | champignons; olives |
 |  |  | exempt |  | BA | piments du genre Capsicum ou du genre Pimenta, champignons |
 |  |  | 33.— |  | CN |  |
@@ -991,15 +965,12 @@ Annexe 2
 |  | 1099 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
 |  | 2012/2013 | exempt |  | CN |  |
 |  | 2019 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 2091 |  | 2.25 | TR |  |
 |  | 2092 |  | 2.25 | TR |  |
 |  |  | exempt |  | CN |  |
-|  | 2099 |  | 2.25 | TR |  |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
+|  | 2099 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
 |  | 3112 | exempt |  | CN, EC |  |
 |  | 3113 | exempt |  | CN |  |
 |  | 3119 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 3191 |  | 4.50 | TR |  |
 |  | 3192 |  | 4.50 | TR, UA |  |
 |  |  | exempt |  | CN |  |
 |  | 3199 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
@@ -1028,7 +999,6 @@ Annexe 2
 |  | 3999 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, PH, RS, SACU, UA |  |
 |  | 4012/4013 | exempt |  | CN |  |
 |  | 4019 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, PE, RS, SACU, SG, UA |  |
-|  | 4091 |  | 2.25 | TR |  |
 |  | 4092 |  | 2.25 | TR |  |
 |  |  | exempt |  | CN |  |
 |  | 4099 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
@@ -1046,31 +1016,26 @@ Annexe 2
 |  | 9029 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 9082 | exempt |  | CN |  |
 |  | 9089 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, PH, RS, SACU, UA |  |
-| 0714. | 1010 |  | 0.15 | TR |  |
-|  |  |  | 0.75 | MA |  |
+| 0714. | 1010 |  | 0.75 | MA |  |
 |  | 1090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | MA |  |
 |  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
 |  | 2010 |  | 0.75 | MA |  |
 |  | 2090 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  |  | 0.75 | MA, PS |  |
-|  | 3010 |  | 0.15 | TR |  |
-|  |  |  | 0.75 | MA |  |
+|  | 3010 |  | 0.75 | MA |  |
 |  | 3090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
-|  | 4010 |  | 0.15 | TR |  |
-|  |  |  | 0.75 | MA |  |
+|  | 4010 |  | 0.75 | MA |  |
 |  | 4090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  | 5010 |  | 0.15 | TR |  |
-|  |  |  | 0.75 | MA |  |
+|  | 5010 |  | 0.75 | MA |  |
 |  | 5090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  | 9020 |  | 0.15 | TR |  |
-|  |  |  | 0.75 | MA |  |
+|  | 9020 |  | 0.75 | MA |  |
 |  | 9080 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
 |  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
@@ -1085,20 +1050,18 @@ Annexe 2
 |  | 1200 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, PS, RS, SACU, TN, TR, UA |  |
 |  |  | exempt |  | MA | pour l’alimentation humaine |
 |  | 2120 | exempt |  | CN |  |
-|  | 2190 | exempt |  | CL | contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 0802.2190 et 2290) |
-|  |  | exempt |  | SACU | contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 0802.2190 et 2290) |
-|  |  | exempt |  | BA, CN |  |
-|  | 2210 |  | 12.— | TR |  |
+|  | 2190 | exempt |  | CL | contingent tarifaire annuel de 100 t <br>(n<sup>os</sup> du tarif 0802.2190 et 2290) |
+|  |  | exempt |  | SACU | contingent tarifaire annuel de 100 t <br>(n<sup>os</sup> du tarif 0802.2190 et 2290) |
+|  |  | exempt |  | BA, CN, TR |  |
 |  | 2220 |  | 12.— | TR |  |
 |  |  | exempt |  | CN |  |
 |  | 2290 | exempt |  | BA, CN, CO, EC, GE, PE, PH, TR |  |
 |  |  | exempt |  | MA, SG | pour l’alimentation humaine |
-|  |  | exempt |  | CL | contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 0802.2190 et 2290) |
-|  |  | exempt |  | SACU | contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 0802.2190 et 2290) |
+|  |  | exempt |  | CL | contingent tarifaire annuel de 100 t <br>(n<sup>os</sup> du tarif 0802.2190 et 2290) |
+|  |  | exempt |  | SACU | contingent tarifaire annuel de 100 t <br>(n<sup>os</sup> du tarif 0802.2190 et 2290) |
 |  | 3120 | exempt |  | CN |  |
 |  | 3190 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  | exempt |  | MA, SG | pour l’alimentation humaine |
-|  | 3210 |  | 4.— | TR |  |
 |  | 3220 |  | 4.— | TR |  |
 |  |  | exempt |  | CN |  |
 |  | 3290 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
@@ -1116,25 +1079,26 @@ Annexe 2
 |  | 3000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 4000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 5000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-| 0805. | 1000 |  | 5.— | MA, PS, TR |  |
+| 0805. | 1000 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 2100 |  | 5.— | MA, PS, TR |  |
+|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  | 2100 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 2200 |  | 5.— | MA, PS, TR |  |
+|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  | 2200 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 2900 |  | 5.— | MA, PS, TR |  |
+|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  | 2900 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN |  |
-|  | 4000 |  | 1.50 | PS, TR |  |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  | 4000 |  | 1.50 | PS |  |
+|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 5000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
 |  | 9000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
 | 0806. | 1011 | 10.— |  | PS |  |
 |  |  | exempt |  | ME | 15.7.–31.8.: contingent tarifaire annuel de 100 t |
 |  |  | exempt |  | JP | «fruits-cadeaux»: contingent tarifaire annuel de 50 t |
+|  |  | exempt |  | TR | contingent tarifaire annuel de 500 t |
 |  |  | exempt |  | CO, EC, IL |  |
 |  |  | 6.— |  | CN |  |
 |  | 1012 | 15.— |  | PS |  |
@@ -1148,6 +1112,7 @@ Annexe 2
 |  |  | exempt |  | PE | 1.12.–14.7. |
 |  |  | exempt |  | CO, EC, IL |  |
 |  |  | exempt |  | ME | 1.6.–14.7.: contingent tarifaire annuel de 100 t |
+|  |  | exempt |  | TR | contingent tarifaire annuel de 1000 t |
 |  |  | exempt |  | BA | contingent tarifaire annuel de 500 t |
 |  |  | 9.— |  | CN |  |
 |  | 1021 | exempt |  | CN |  |
@@ -1184,22 +1149,22 @@ Annexe 2
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
 |  | 1091/1098 | exempt |  | AL, BA, CAS, CL, CN, GE, HK, IL, JP, MA, ME, MK, MX, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  |  | 5.— | CO, EC, EG, KR, LB, PE |  |
-|  | 2110 | exempt |  | AL, BA, CA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, UA |  |
+|  | 2110 | exempt |  | AL, BA, CA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
-|  | 2111 | exempt |  | AL, BA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, UA |  |
+|  | 2111 | exempt |  | AL, BA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
-|  | 2910 | exempt |  | AL, BA, CA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, UA |  |
+|  | 2910 | exempt |  | AL, BA, CA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
-|  | 2911 | exempt |  | AL, BA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, UA |  |
+|  | 2911 | exempt |  | AL, BA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
-|  | 3010 | exempt |  | EG | contingent tarifaire annuel de 500 t (n<sup>os</sup> du tarif 0809.3010 et 3020) |
-|  |  | exempt |  | BA, ME | contingent tarifaire annuel de 200 t (n<sup>os</sup> du tarif 0809.3010 et 3020) |
+|  | 3010 | exempt |  | EG | contingent tarifaire annuel de 500 t <br>(n<sup>os</sup> du tarif 0809.3010 et 3020) |
+|  |  | exempt |  | BA, ME | contingent tarifaire annuel de 200 t <br>(n<sup>os</sup> du tarif 0809.3010 et 3020) |
 |  |  | exempt |  | JP | «fruits-cadeaux»: contingent tarifaire annuel de 50 t |
-|  |  | exempt |  | CN, IL |  |
-|  | 3020 | exempt |  | EG | contingent tarifaire annuel de 500 t (n<sup>os</sup> du tarif 0809.3010 et 3020) |
-|  |  | exempt |  | BA, ME | contingent tarifaire annuel de 200 t (n<sup>os</sup> du tarif 0809.3010 et 3020) |
+|  |  | exempt |  | CN, IL, TR |  |
+|  | 3020 | exempt |  | EG | contingent tarifaire annuel de 500 t <br>(n<sup>os</sup> du tarif 0809.3010 et 3020) |
+|  |  | exempt |  | BA, ME | contingent tarifaire annuel de 200 t <br>(n<sup>os</sup> du tarif 0809.3010 et 3020) |
 |  |  | exempt |  | JP | «fruits-cadeaux»: contingent tarifaire annuel de 50 t |
-|  |  | exempt |  | CN, EC, IL |  |
+|  |  | exempt |  | CN, EC, IL, TR |  |
 |  | 4012/4013 | exempt |  | AL, BA, CAS, CL, CN, GE, HK, IL, JO, JP, MA, ME, MK, MX, PS, RS, SACU, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, GCC, KR, LB, PE |  |
 |  | 4015 | exempt |  | AL, BA, CAS, CL, CN, GE, HK, IL, JO, JP, MA, ME, MK, MX, PS, RS, SACU, TR, UA |  |
@@ -1222,10 +1187,10 @@ Annexe 2
 |  | 4000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 5000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, UA |  |
 |  | 6000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 7000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG |  |
+|  | 7000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 9092 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
 |  | 9098 | exempt |  | TN | grenades |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG |  |
+|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR |  |
 | 0811. | 1000 |  | 22.50 | MA, MX | pour la mise en œuvre industrielle, sans addition de sucre ou d’autres édulcorants |
 |  |  | 15.50 |  | BA, CL, RS | pour la mise en œuvre industrielle, sans addition de sucre ou d’autres édulcorants |
 |  |  | 15.50 |  | CO, CR, JP, KR, PE, SACU |  |
@@ -1246,7 +1211,7 @@ Annexe 2
 |  | 9010 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, PH, RS, SACU |  |
 |  | 9021/9029 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9090 | exempt |  | MA, MK, SG | pour la mise en œuvre industrielle, sans addition de sucre ou d’autres édulcorants |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, ME, MX, PE, PH, RS, SACU |  |
+|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, ME, MX, PE, PH, RS, SACU, TR |  |
 | 0812. | 1000 | exempt |  | CN |  |
 |  | 9010 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 9080 |  | 2.— | MA, MX | fraises |
@@ -1267,7 +1232,6 @@ Annexe 2
 |  | 4019 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 4020 | exempt |  | CN |  |
 |  | 4089 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
-|  | 4092 |  | 8.— | TR | fruits tropicaux |
 |  | 4099 |  | 8.— | MK, TR | fruits tropicaux |
 |  |  | exempt |  | JP, KR | kakis (persimmon) |
 |  |  | 2.— |  | CO, EG, KR, LB, PE, SACU | fruits tropicaux |
@@ -1277,7 +1241,7 @@ Annexe 2
 |  |  | 1.— |  | AL, RS |  |
 |  |  | exempt |  | PE | contenant des fruits tropicaux |
 |  |  | exempt |  | CN, EC, GE |  |
-|  | 5021 |  | 2.— | JP, TR | contenant des fruits tropicaux |
+|  | 5021 |  | 2.— | JP | contenant des fruits tropicaux |
 |  | 5029 |  | 2.— | TR | contenant des fruits tropicaux |
 |  |  |  | 2.40 | MK |  |
 |  |  | 1.— |  | CO, EG, JP, KR, LB, SACU | contenant des fruits tropicaux |
@@ -1291,7 +1255,7 @@ Annexe 2
 |  | 1200 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2100 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2200 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9011 | exempt |  | AL, CA, CL, GCC, JP, KR, PS, RS, SACU, SG, TR |  |
+|  | 9011 | exempt |  | AL, CA, CL, GCC, JP, KR, PS, RS, SACU, SG |  |
 |  | 9019 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9020 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 0902. | 1000/4000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
@@ -1344,19 +1308,15 @@ Annexe 2
 |  | 9090 | exempt |  | AL, BA, CN, CO, EC, GE, HK, KR, ME, PE, PH, RS, UA |  |
 | 1006. | 1010 |  | 0.60 | TR |  |
 |  |  | exempt |  | CN |  |
-|  | 1021/1029 |  | 0.60 | TR |  |
 |  | 1090 | exempt |  | AL, BA, CN, EC, EG, GE, HK, KR, LB, ME, PH, RS, SACU, TR |  |
 |  | 2010 |  | 0.60 | TR |  |
 |  |  | exempt |  | CN |  |
-|  | 2021/2029 |  | 0.60 | TR |  |
 |  | 2090 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, KR, LB, ME, PE, RS, SACU, TR |  |
 |  | 3010 |  | 3.— | CO, PE, TR |  |
 |  |  | exempt |  | CN |  |
-|  | 3021/3029 |  | 3.— | TR |  |
 |  | 3090 | exempt |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, LB, ME, MK, PA, PE, PH, RS, SACU, TR |  |
 |  | 4010 |  | 3.— | CO, PE, TR |  |
 |  |  | exempt |  | CN |  |
-|  | 4021/4029 |  | 3.— | TR |  |
 |  | 4090 | exempt |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, LB, ME, PA, PE, PH, RS, SACU, TR |  |
 | 1007. | 1000 | exempt |  | CN, CO, CR, GE, JP, KR, PE, UA |  |
 |  | 9010 | exempt |  | CN |  |
@@ -1393,7 +1353,7 @@ Annexe 2
 |  | 9040 | exempt |  | CN |  |
 |  | 9090 | exempt |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, MA, ME, PE, RS, UA |  |
 | 1101. | 0041 | exempt |  | CN |  |
-|  | 0090 | exempt |  | AL, BA, CN, EC, GE, HK, KR, ME, PH, RS, UA |  |
+|  | 0090 | exempt |  | AL, BA, CN, EC, GE, HK, KR, ME, PH, RS, TR, UA |  |
 | 1102. | 2090 | exempt |  | AL, BA, CAS, CN, CO, EC, GE, HK, KR, ME, PE, RS, UA |  |
 |  | 9018 | exempt |  | AL, BA, CN, EC, GE, HK, KR, ME, RS, UA |  |
 |  | 9048 | exempt |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, RS, UA |  |
@@ -1409,7 +1369,6 @@ Annexe 2
 |  | 1921 | exempt |  | CN |  |
 |  | 1931 |  | 0.50 | TR |  |
 |  |  | exempt |  | CN |  |
-|  | 1932 |  | 0.50 | TR |  |
 |  | 1939 |  | 6.50 | CN |  |
 |  | 1991 | exempt |  | CN |  |
 |  | 2011 | exempt |  | CN |  |
@@ -1438,10 +1397,8 @@ Annexe 2
 |  | 2011 | 27.— |  | CN |  |
 |  | 2090 | 45.90 |  | CN |  |
 | 1106. | 1090 | exempt |  | CN, CO, EC, GE, PE, SACU |  |
-|  | 2010 |  | 1.— | TR |  |
 |  | 2090 | exempt |  | AL, BA, CAS, CN, CO, EC, GE, HK, KR, ME, PE, RS, SACU, TR |  |
-|  | 3090 | exempt |  | TR | farine de bananes; de noisettes |
-|  |  | exempt |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
+|  | 3090 | exempt |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, TR |  |
 | 1107. | 1011 | exempt |  | CN |  |
 |  | 1019 | exempt |  | CN, CO, CR, PE |  |
 |  | 1091 | exempt |  | CN |  |
@@ -1450,39 +1407,32 @@ Annexe 2
 |  | 2019 | exempt |  | CN, CO, CR, PE |  |
 |  | 2091 | exempt |  | CN |  |
 |  | 2099 | exempt |  | CN |  |
-| 1108. | 1110 |  | 5.— | CO, PE, TR, UA |  |
+| 1108. | 1110 |  | 5.— | CO, PE, UA |  |
 |  |  | exempt |  | CN |  |
-|  | 1120 |  | 5.— | TR |  |
-|  | 1190 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 1190 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | 2.40 |  | CN |  |
-|  | 1210 |  | 5.— | CO, PE, TR, UA |  |
+|  | 1210 |  | 5.— | CO, PE, UA |  |
 |  |  | exempt |  | CN |  |
-|  | 1220 |  | 5.— | TR |  |
-|  | 1290 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
-|  | 1310 |  | 3.— | CO, PE, TR, UA |  |
+|  | 1290 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, UA |  |
+|  | 1310 |  | 3.— | CO, PE, UA |  |
 |  |  | exempt |  | CN |  |
-|  | 1320 |  | 3.— | TR |  |
-|  | 1390 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 1390 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | 1.60 |  | CN |  |
-|  | 1410 |  | 6.— | CO, PE, TR |  |
+|  | 1410 |  | 6.— | CO, PE |  |
 |  |  | exempt |  | CN |  |
-|  | 1420 |  | 6.— | TR |  |
-|  | 1490 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR |  |
+|  | 1490 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 1.60 |  | CN |  |
-|  | 1911 |  | 3.— | CO, PE, TR |  |
+|  | 1911 |  | 3.— | CO, PE |  |
 |  |  | exempt |  | CN |  |
-|  | 1912 |  | 3.— | TR |  |
-|  | 1919 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR |  |
+|  | 1919 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 1.60 |  | CN |  |
-|  | 1991 |  | 5.— | CO, PE, TR |  |
+|  | 1991 |  | 5.— | CO, PE |  |
 |  |  | exempt |  | CN |  |
-|  | 1992 |  | 5.— | TR |  |
-|  | 1999 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR |  |
+|  | 1999 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 2.40 |  | CN |  |
-|  | 2010 |  | 5.— | CO, PE, TR, UA |  |
+|  | 2010 |  | 5.— | CO, PE, UA |  |
 |  |  | exempt |  | CN |  |
-|  | 2020 |  | 5.— | TR |  |
-|  | 2090 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 2090 | exempt |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | 2.40 |  | CN |  |
 | 1109. | 0000 | 1.20 |  | CN |  |
 | 1201. | 1000 |  | 0.10 | CO, CR, GT, PE |  |
@@ -1502,10 +1452,14 @@ Annexe 2
 |  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 4223 | exempt |  | CN |  |
+|  |  |  | 0.10 | TR |  |
 |  | 4224 |  | 5.70 | CN |  |
+|  |  |  | 0.10 | TR |  |
 |  | 4226/4227 |  | 0.05 | CN |  |
+|  |  |  | 0.10 | TR |  |
 |  | 4291 | exempt |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 4299 | exempt |  | AL, BA, CA, CAS, EG, ME, RS, SG, TR, UA |  |
+|  | 4299 | exempt |  | AL, BA, CA, CAS, EG, ME, RS, SG, UA |  |
+|  |  | 0.08 |  | TR |  |
 |  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 | 1203. | 0023 |  | 8.30 | CN |  |
@@ -1620,7 +1574,6 @@ Annexe 2
 |  |  |  | 0.05 | CN |  |
 | 1208. | 1090 | exempt |  | AL, BA, CO, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
 |  |  | 0.50 |  | CN |  |
-|  | 9010 |  | 0.50 | TR |  |
 |  | 9090 |  | 0.50 | TR |  |
 |  |  | exempt |  | AL, BA, CO, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
 |  |  | 0.50 |  | CN |  |
@@ -1654,10 +1607,10 @@ Annexe 2
 |  | 9299 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
 |  | 9390 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 9490 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 9990 | exempt |  | MA, TN, TR | noyaux et amandes d’abricots, de pêches (y compris les brugnons et nectarines) ou de prunes |
+|  | 9990 | exempt |  | MA, TN | noyaux et amandes d’abricots, de pêches <br>(y compris les brugnons et nectarines) ou de prunes |
 |  |  | exempt |  | JO | feuilles de vigne fraîches pour l’alimentation humaine |
 |  |  | exempt |  | SG | autres que les noyaux et amandes d’abricots, de pêches (y compris les brugnons et nectarines) ou de prunes |
-|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
+|  |  | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 | 1213. | 0010 | exempt |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, MX, RS |  |
 |  | 0091/0099 | exempt |  | CN |  |
 | 1214. | 1090 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
@@ -1671,10 +1624,10 @@ Annexe 2
 |  | 1400 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, IL, JP, KR, LB, ME, MK, MX, PE, PS, RS, SACU, SG, TR, UA |  |
 |  | 1900 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  | exempt |  | MA | de pyrèthre ou de racines de plantes à roténone |
-|  | 2011 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
+|  | 2011 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2019 |  | 26.— | MX |  |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  | 2021/2029 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2021/2029 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2090 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 3100/3900 | exempt |  | JO, MA, TN | modifiés chimiquement |
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
@@ -1706,19 +1659,18 @@ Annexe 2
 | 1505. | 0019 | exempt |  | CN, EC, EG, GCC, GE, JP, KR, SACU, TR, UA |  |
 |  | 0099 | exempt |  | EG, GCC, GE, JP, KR, SACU, TR, UA |  |
 |  |  | 1.50 |  | CN |  |
-| 1506. | 0091 | exempt |  | CO, GE, JP, KR, PE, UA | pour usages techniques |
-|  |  | exempt |  | CR, TR | huile de pied de bœuf, graisse d’os et huile d’os, pour usages techniques |
+| 1506. | 0091 | exempt |  | CO, GE, JP, KR, PE, TR, UA | pour usages techniques |
+|  |  | exempt |  | CR | huile de pied de bœuf, graisse d’os et huile d’os, pour usages techniques |
 |  |  |  | 148.— | EG, LB | pour usages techniques |
 |  |  |  | 14.15 | CN |  |
-|  | 0099 | exempt |  | CO, GE, JP, KR, PE, UA | pour usages techniques |
-|  |  | exempt |  | TR | huile de pied de bœuf, graisse d’os et huile d’os, pour usages techniques |
+|  | 0099 | exempt |  | CO, GE, JP, KR, PE, TR, UA | pour usages techniques |
 |  |  |  | 158.20 | EG, LB | pour usages techniques |
 |  |  |  | 15.70 | CN |  |
 | 1508. | 1090 | exempt |  | AL, BA, CO, CR, GE, KR, ME, PE, RS, TR | pour usages techniques |
 |  | 9018/9019 | exempt |  | AL, BA, CO, CR, GE, HK, KR, ME, PE, RS, TR | pour usages techniques |
 |  | 9098 | exempt |  | AL, BA, CO, CR, GE, HK, KR, ME, PE, RS, TR | pour usages techniques |
 |  | 9099 | exempt |  | AL, BA, CO, CR, EC, GE, HK, KR, ME, PE, RS, TR | pour usages techniques |
-| 1509. | 1010 |  | 5.50 | JO, JP, MA, PS, TR |  |
+| 1509. | 1010 |  | 5.50 | JO, JP, MA, PS |  |
 |  | 1091 | exempt |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | pour usages techniques |
 |  |  | exempt |  | JO | pour l’alimentation humaine: contingent tarifaire annuel de 200 t |
 |  |  | exempt |  | AL | pour l’alimentation humaine: contingent tarifaire annuel de 500 t |
@@ -1726,7 +1678,8 @@ Annexe 2
 |  |  | exempt |  | LB | autre que pour usages techniques: contingent tarifaire annuel de 500 t |
 |  |  | exempt |  | EG | contingent tarifaire annuel de 500 t |
 |  |  | exempt |  | ME | pour l’alimentation humaine: contingent tarifaire annuel de 100 t |
-|  |  |  | 5.50 | IL, JO, MA, TR | autre que pour usages techniques |
+|  |  | exempt |  | TR | contingent tarifaire annuel de 2000 t <br>(n<sup>os</sup> du tarif 1509.1091 et 1099) |
+|  |  |  | 5.50 | IL, JO, MA | autre que pour usages techniques |
 |  |  |  | 5.50 | PS |  |
 |  |  | 60.60 |  | CL |  |
 |  |  |  | 40.60 | GE, JP, KR, PH, SACU |  |
@@ -1735,21 +1688,24 @@ Annexe 2
 |  | 1099 | exempt |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | pour usages techniques |
 |  |  | exempt |  | EG | autre que pour usages techniques: contingent tarifaire annuel de 500 t |
 |  |  | exempt |  | AL | pour l’alimentation humaine: contingent tarifaire annuel de 500 t |
-|  |  |  | 5.50 | IL, JO, LB, MA, TN, TR | autre que pour usages techniques |
+|  |  | exempt |  | TR | contingent tarifaire annuel de 2000 t <br>(n<sup>os</sup> du tarif 1509.1091 et 1099) |
+|  |  |  | 5.50 | IL, JO, LB, MA, TN | autre que pour usages techniques |
 |  |  |  | 5.50 | PS |  |
 |  |  | 86.70 |  | CL |  |
 |  |  |  | 57.30 | GE, JP, KR, PH, SACU |  |
 |  |  | 87.— |  | CO, PE |  |
 |  |  |  | 28.30 | CN |  |
-|  | 9010 |  | 5.50 | JO, JP, MA, PS, TR |  |
+|  | 9010 |  | 5.50 | JO, JP, MA, PS |  |
 |  | 9091 | exempt |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | pour usages techniques |
-|  |  |  | 5.50 | EG, IL, JO, LB, MA, TN, TR | autre que pour usages techniques |
+|  |  | exempt |  | TR | pour l’alimentation humaine: contingent tarifaire annuel de 200 t |
+|  |  |  | 5.50 | EG, IL, JO, LB, MA, TN | autre que pour usages techniques |
 |  |  |  | 5.50 | PS |  |
 |  |  | 60.60 |  | CL, CO, PE |  |
 |  |  |  | 40.60 | GE, JP, KR, SACU |  |
 |  |  |  | 19.40 | CN |  |
 |  | 9099 | exempt |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR | pour usages techniques |
-|  |  |  | 5.50 | EG, IL, JO, LB, MA, TN, TR | autre que pour usages techniques |
+|  |  | exempt |  | TR | pour l’alimentation humaine: contingent tarifaire annuel de 200 t |
+|  |  |  | 5.50 | EG, IL, JO, LB, MA, TN | autre que pour usages techniques |
 |  |  |  | 5.50 | PS |  |
 |  |  | 86.70 |  | CL |  |
 |  |  |  | 57.30 | GE, JP, KR, SACU |  |
@@ -1767,7 +1723,7 @@ Annexe 2
 |  | 9098 | exempt |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | pour usages techniques |
 |  | 9099 | exempt |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | pour usages techniques |
 | 1512. | 1190 | exempt |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR, UA | pour usages techniques |
-|  |  | exempt |  | UA | pour l’alimentation humaine, en bouteille d’une contenance n’excédant pas 2 l, prêtes à la consommation: contingent tarifaire annuel de 200 t |
+|  |  | exempt |  | UA | pour l’alimentation humaine, en bouteilles d’une contenance n’excédant pas 2 l, prêtes à la consommation: contingent tarifaire annuel de 200 t |
 |  |  | exempt |  | BA, UA | pour la fabrication industrielle de produits du n<sup>o</sup> 2103.9000 du tarif |
 |  | 1918/1919 | exempt |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR | pour usages techniques |
 |  | 1998 | exempt |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR | pour usages techniques |
@@ -1852,34 +1808,34 @@ Annexe 2
 |  |  | exempt |  | CA | entièrement fabriquées à partir de poissons ou de mammifères marins, pour usages techniques ou pour l’alimentation humaine, sous forme de gélules conditionnées pour la vente au détail |
 |  |  | exempt |  | JP | pour usages techniques, entièrement fabriquées à partir de poissons |
 |  |  |  | 17.60 | CN |  |
-|  | 2010 | exempt |  | AL, CA, CAS, CL, CO, GCC, HK, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, TR, UA | huile de ricin hydrogénée («opalwax») |
+|  | 2010 | exempt |  | AL, CA, CAS, CL, CO, GCC, HK, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, UA | huile de ricin hydrogénée («opalwax») |
 |  | 2092 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 2093 | exempt |  | AL, BA, CAS, CO, EC, EG, GE, JP, KR, LB, ME, PE, PH, RS, TR, UA | pour usages techniques |
 |  | 2097 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 2098 | exempt |  | AL, BA, CAS, CO, EC, EG, GE, JP, KR, LB, ME, PE, PH, RS, TR, UA | pour usages techniques |
 |  |  | exempt |  | KR | huile de périlla, sous forme galénique |
-| 1517. | 1062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1072 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1077 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1082 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1087 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1097 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+| 1517. | 1062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1072 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1077 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1082 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1087 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1097 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9020 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+|  | 9062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9063 |  | 24.50 | CN, EC |  |
-|  | 9067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+|  | 9067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9068 |  | 24.45 | CN, EC |  |
 |  |  | exempt |  | EC | pour usages techniques |
 |  | 9071 |  | 22.55 | CN, EC |  |
@@ -1894,20 +1850,16 @@ Annexe 2
 |  |  | exempt |  | EC | pour usages techniques |
 |  | 9099 |  | 19.15 | CN, EC, PH |  |
 |  |  | exempt |  | EC | pour usages techniques |
-| 1518. | 0011 |  | 2.— | TR |  |
-|  | 0019 | exempt |  | AL, BA, CAS, CO, EG, JP, KR, LB, ME, PE, RS, SG, TR, UA | pour usages techniques |
+| 1518. | 0019 | exempt |  | AL, BA, CAS, CO, EG, JP, KR, LB, ME, PE, RS, SG, TR, UA | pour usages techniques |
 |  |  | 9.— |  | CN |  |
-|  | 0081 |  | 5.— | TR |  |
 |  | 0089 | exempt |  | AL, BA, CO, EG, GE, JP, KR, LB, ME, PE, RS, TR, UA |  |
 |  |  | 2.— |  | CN |  |
 |  | 0092 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 0093 |  | 40.— | TR |  |
 |  | 0097 | exempt |  | GE, TR |  |
 |  |  | 27.20 |  | CN |  |
 | 1520. | 0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1521. | 1010/9020 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1522. | 0000 | exempt |  | TR | dégras |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, UA |  |
+| 1522. | 0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1601. | 0021 | 110.— |  | AL, CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  | 0031 |  | 15.— | CL, CN, CO, EC, GE, PE, RS, UA |  |
 |  |  | 60.— |  | AL, KR, LB, ME, SACU |  |
@@ -1921,7 +1873,7 @@ Annexe 2
 |  |  |  | 25.— | CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  | 3210 |  | 25.— | CL, CO, EC, GE, IL, KR, LB, ME, PA, PE, PH, RS, SACU, UA |  |
 |  |  |  | 10.— | CN |  |
-|  | 3910 | exempt — |  | IL |  |
+|  | 3910 | exempt |  | IL |  |
 |  |  |  | 25.— | CL, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  |  | 10.— | CN |  |
 |  | 4111 |  | 52.— | CO, EC, GE, KR, LB, ME, PE, SACU, UA |  |
@@ -1932,12 +1884,15 @@ Annexe 2
 |  |  | 90.— |  | GE, PA, UA |  |
 |  | 5091 |  | 40.— | GE, ME, SACU, UA |  |
 |  | 9011 | 90.— |  | CN |  |
-| 1603. | 0000 | exempt |  | CN, EC, GE, HK, KR, MX, PH, TR |  |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, IL, JO, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, UA | extraits et jus de viande de baleines, de poissons, de crustacés, de mollusques ou d’autres invertébrés aquatiques |
+| 1603. | 0000 | exempt |  | CN, EC, GE, HK, KR, MX, PH |  |
+|  |  | exempt |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, IL, JO, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, TR, UA | extraits et jus de viande de baleines, de poissons, de crustacés, de mollusques ou d’autres invertébrés aquatiques |
 |  |  | exempt |  | JP | entièrement fabriqués à partir de poissons |
 | 1604. | 1100/ 1605.6900 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 1701. | 1200 |  | 22.— | KR, SACU, TR |  |
-|  | 1300/1400 |  | 22.— | KR, MX, SACU, TR |  |
+|  | 1300 |  | 22.— | KR, MX, SACU, TR |  |
+|  |  | exempt |  | PH | «Muscovado» sucre de canne brun, non destiné au raffinage, pour l’alimentation humaine, non granulé, en emballages de vente au détail d’un poids n’excédant pas 1 kg: contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 1701.1300 et 1400) |
+|  |  | exempt |  | EC | «Panela» sucre de canne brun, non destiné au raffinage, pour l’alimentation humaine, non granulé et granulé, en emballages de vente au détail d’un poids n’excédant pas 2 kg: contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 1701.1300 et 1400) |
+|  | 1400 |  | 22.— | KR, MX, SACU |  |
 |  |  | exempt |  | PH | «Muscovado» sucre de canne brun, non destiné au raffinage, pour l’alimentation humaine, non granulé, en emballages de vente au détail d’un poids n’excédant pas 1 kg: contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 1701.1300 et 1400) |
 |  |  | exempt |  | EC | «Panela» sucre de canne brun, non destiné au raffinage, pour l’alimentation humaine, non granulé et granulé, en emballages de vente au détail d’un poids n’excédant pas 2 kg: contingent tarifaire annuel de 100 t (n<sup>os</sup> du tarif 1701.1300 et 1400) |
 |  | 9190 | 76.50 |  | CN |  |
@@ -1961,158 +1916,243 @@ Annexe 2
 |  |  | exempt |  | AL, BA, CA, CO, GCC, GE, HK, IL, LB, ME, MK, PE, PH, PS, RS, SACU, UA | non destinés à l’alimentation des animaux |
 |  |  |  | 9.35 | CN |  |
 |  | 9028 |  | 18.70 | CO, CR, EC, GCC, GE, PE, PH, SACU |  |
-| 1704. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 41.— | MX |  |
+| 1704. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 41.— | MX, TR |  |
 |  |  |  | 49.— | CN |  |
-|  | 1020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 41.— | MX |  |
 |  |  |  | 48.— | CN |  |
-|  | 1030 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 46.10 | TR |  |
+|  | 1030 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 41.— | MX |  |
 |  |  |  | 47.— | CN |  |
-|  | 9010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 53.— | CN |  |
-|  | 9020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 46.10 | TR |  |
+|  | 9010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 53.— | CN, TR |  |
+|  | 9020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 58.— | CN |  |
-|  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 53.— | CN |  |
-|  | 9032 | exempt |  | TR |  |
-|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 1.— | CN |  |
-|  | 9041 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 56.35 | TR |  |
+|  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 53.— | CN, TR |  |
+|  | 9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 1.— | CN, TR |  |
+|  | 9041 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 61.— | CN |  |
-|  | 9042 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 57.85 | TR |  |
+|  | 9042 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 9043 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 59.40 | TR |  |
+|  | 9043 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 58.— | CN |  |
-|  | 9050 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 58.65 | TR |  |
+|  | 9050 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 66.— | CN |  |
-|  | 9060 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 58.75 | TR |  |
+|  | 9060 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 53.— | CN |  |
-|  | 9091 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 58.85 | TR |  |
+|  | 9091 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 62.— | CN |  |
-|  | 9092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 56.60 | TR |  |
+|  | 9092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 53.— | CN |  |
-|  | 9093 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 55.70 | TR |  |
+|  | 9093 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 57.— | CN |  |
+|  |  |  | 54.80 | TR |  |
 | 1801. | 0000 | exempt |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 | 1802. | 0090 | exempt |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR, UA |  |
 | 1803. | 1000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1804. | 0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1805. | 0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1806. | 1010/1020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1806. | 1010/1020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 2011/2019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 1.— | CN, TR |  |
+|  | 2071/2085 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 2089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 3111/3121 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 3129 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 3211 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 13.35 | TR |  |
 |  |  |  | 10.— | CN |  |
-|  | 2011/2019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 1.— | CN |  |
-|  | 2071/9069 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3212 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 13.45 | TR |  |
 |  |  |  | 10.— | CN |  |
-| 1901. | 1011/1019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3213 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 3290 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 12.40 | TR |  |
 |  |  |  | 10.— | CN |  |
-|  | 1021/1022 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 20.— | CN |  |
-|  | 2011/2019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 5.— | CN |  |
-|  | 2081/2089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 12.65 | TR |  |
 |  |  |  | 10.— | CN |  |
-|  | 2091/2098 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 20.— | CN |  |
-|  | 9011/9019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 5.— | CN |  |
-|  | 9021/9022 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 20.— | CN |  |
-|  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 1.35 | CN |  |
-|  | 9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 3.— | CN |  |
-|  | 9033 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 25.— | CN |  |
-|  | 9034 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 37.— | CN |  |
-|  | 9035 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 31.— | CN |  |
-|  | 9036 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 41.— | CN |  |
-|  | 9037 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 1.— | CN |  |
-|  | 9041/9047 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
-|  | 9081/9089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 12.65 | TR |  |
 |  |  |  | 10.— | CN |  |
-|  | 9091/9096 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 20.— | CN |  |
+|  | 9033 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 12.65 | TR |  |
+|  |  |  | 10.— | CN |  |
+|  | 9049 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 12.70 | TR |  |
+|  |  |  | 10.— | CN |  |
+|  | 9051 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 13.05 | TR |  |
+|  |  |  | 10.— | CN |  |
+|  | 9052 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 9053 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 9069 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 12.05 | TR |  |
+|  |  |  | 10.— | CN |  |
+| 1901. | 1011/1019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1021/1022 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, TR |  |
+|  | 2011/2019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 5.— | CN, TR |  |
+|  | 2081/2089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 2091/2098 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, TR |  |
+|  | 9011/9019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 5.— | CN, TR |  |
+|  | 9021/9022 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, TR |  |
+|  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 1.35 | CN, TR |  |
+|  | 9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 3.— | CN, TR |  |
+|  | 9033 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 25.— | CN, TR |  |
+|  | 9034 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 37.— | CN, TR |  |
+|  | 9035 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 31.— | CN, TR |  |
+|  | 9036 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 41.— | CN, TR |  |
+|  | 9037 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 1.— | CN, TR |  |
+|  | 9041/9047 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
+|  | 9081/9089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 9091/9096 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, TR |  |
 |  | 9099 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 1902. | 1110/1910 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1902. | 1110 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 3.— | CN, TR |  |
+|  | 1190 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 3.— | CN, TR |  |
+|  | 1910 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 13.25 | TR |  |
 |  |  |  | 3.— | CN |  |
-|  | 1990 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1990 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 7.05 | TR |  |
 |  |  |  | 9.— | CN |  |
 |  | 2000 | em |  | CAS, EC, GE, JO, MA, PH, TN |  |
-|  |  | em |  | AL, BA, CA, CL, CO, GCC, HK, IL, KR, LB, ME, MK, PE, PS, RS, SACU, SG, TR, UA | ne contenant pas plus de 20 % de saucisse, <br>de saucisson, de viande, d’abats, de sang ou <br>d’une combinaison de ces produits |
-|  |  |  | 44.— | CN |  |
-|  | 3000 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  | em |  | AL, BA, CA, CL, CO, GCC, HK, IL, KR, LB, ME, MK, PE, PS, RS, SACU, SG, UA | ne contenant pas plus de 20 % de saucisse, de saucisson, de viande, d’abats, de sang ou <br>d’une combinaison de ces produits |
+|  |  |  | 44.— | CN, TR |  |
+|  | 3000 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | TR |  |
 |  |  |  | 55.— | CN |  |
-|  | 4011 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 3.— | CN |  |
-|  | 4019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 3.— | CN |  |
-|  | 4090 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
+|  | 4011 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 3.— | CN, TR |  |
+|  | 4019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 3.— | CN, TR |  |
+|  | 4090 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
 | 1903. | 0000 | 1.80 |  | JO, MA, TN |  |
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1904. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
+| 1904. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
 |  | 1090 | 18.— |  | JO, MA, TN |  |
-|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 9.85 | TR |  |
 |  |  |  | 4.— | CN |  |
-|  | 2000 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
+|  | 2000 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
 |  | 3000 | 110.— |  | JO, MA, TN |  |
-|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 17.05 | TR |  |
 |  |  |  | 10.— | CN |  |
-|  | 9010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 5.— | CN |  |
+|  | 9010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 5.— | CN, TR |  |
 |  | 9020 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9090 | 4.80 |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits similaires |
-|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | autres que les grains de céréales, concassés et préparés pour la fabrication de corn-flakes et produits similaires |
+|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA | autres que les grains de céréales, concassés <br>et préparés pour la fabrication de corn-flakes <br>et produits similaires |
 |  |  |  | 50.— | CN |  |
-| 1905. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 15.— | CN |  |
-|  | 1020/3194 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 49.45 | TR | autres que les grains de céréales, concassés <br>et préparés pour la fabrication de corn-flakes <br>et produits similaires |
+| 1905. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 15.— | CN, TR |  |
+|  | 1020/2013 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 2020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 2030/3112 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 3113 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 62.— | TR |  |
 |  |  |  | 60.— | CN |  |
-|  | 3210 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 27.— | CN |  |
-|  | 3220 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3114 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 3191 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 4010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 27.— | CN |  |
-|  | 4021/4029 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 62.— | TR |  |
+|  | 3192 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 60.— | CN |  |
-|  | 9025/9029 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 1.— | CN |  |
-|  | 9031/9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 15.— | CN |  |
-|  | 9039 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 62.— | TR |  |
+|  | 3193/3194 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 3210 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 27.— | CN, TR |  |
+|  | 3220 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 62.10 | TR |  |
+|  |  |  | 60.— | CN |  |
+|  | 4010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 27.— | CN, TR |  |
+|  | 4021/4029 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 9025/9029 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 1.— | CN, TR |  |
+|  | 9031/9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 15.— | CN, TR |  |
+|  | 9039 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 31.— | CN |  |
+|  |  |  | 15.— | TR |  |
 |  | 9040 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9071/9078 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 5.— | CN |  |
-|  | 9079 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL,JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9071/9078 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 5.— | CN, TR |  |
+|  | 9079 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 5.— | TR |  |
 |  |  |  | 20.— | CN |  |
-|  | 9081 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 27.— | CN |  |
-|  | 9082 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9081 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 27.— | CN, TR |  |
+|  | 9082 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 27.— | TR |  |
 |  |  |  | 47.— | CN |  |
-|  | 9083 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9083 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 62.65 | TR |  |
 |  |  |  | 84.— | CN |  |
-|  | 9084 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 60.— | CN |  |
-|  | 9085 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9084 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 9085 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 62.70 | TR |  |
 |  |  |  | 80.— | CN |  |
-|  | 9086 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 60.— | CN |  |
-|  | 9089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9086 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, TR |  |
+|  | 9089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | TR |  |
 |  |  |  | 71.— | CN |  |
-| 2001. | 9011 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 2001. | 1010 | 15.— |  | TR | cornichons et concombres d’une longueur n’excédant pas 6 cm ou excédant 12 cm |
+|  | 1020 | 21.— |  | TR | cornichons et concombres d’une longueur n’excédant pas 6 cm ou excédant 12 cm |
+|  | 9011 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9019 | 28.80 |  | CN |  |
 |  |  | exempt |  | PH |  |
 |  |  | 16.— |  | EC |  |
@@ -2124,22 +2164,21 @@ Annexe 2
 |  |  | exempt |  | AL, BA, CA, CL, GCC, HK, IL, LB, ME, MK, PS, RS, SACU, SG, TR, UA | cœurs de palmier; ignames, patates douces et parties comestibles similaires de plantes dont la teneur en fécule est de 5 % en poids ou plus |
 |  |  | exempt |  | JP | cœurs de palmiers |
 |  | 9098 | exempt |  | JO, PS | olives |
-|  |  | exempt |  | MA, TR | olives et câpres |
+|  |  | exempt |  | MA | olives et câpres |
 |  |  | exempt |  | MK, SACU | olives et câpres; champignons |
 |  |  | exempt |  | JP | gingembre et échalotes |
-|  |  |  | 25.— | TR | piments du genre Capsicum ou du genre Pimenta; champignons |
 |  |  |  | 25.— | MA, MX | piments du genre Capsicum ou du genre Pimenta |
 |  |  |  | 25.— | PS | piments du genre Capsicum |
 |  |  | 17.50 |  | KR, RS | piments du genre Capsicum ou du genre Pimenta |
 |  |  | exempt |  | CO, PE | piments du genre Capsicum ou du genre Pimenta, olives, câpres et artichauts |
 |  |  | 17.50 |  | BA | piments du genre Capsicum ou du genre Pimenta, champignons et olives |
-|  |  | exempt |  | CN, EC, GE, IL, PH |  |
-| 2002. | 1010 |  | 6.50 | MA, MK, TR |  |
+|  |  | exempt |  | CN, EC, GE, IL, PH, TR |  |
+| 2002. | 1010 |  | 6.50 | MA, MK |  |
 |  |  | 2.50 |  | AL, BA, CO, EC, JO, JP, ME, PE, RS, SACU, UA |  |
-|  |  | exempt |  | CN, GE, IL |  |
-|  | 1020 |  | 11.50 | IL, MA, MK, TR |  |
+|  |  | exempt |  | CN, GE, IL, TR |  |
+|  | 1020 |  | 11.50 | IL, MA, MK |  |
 |  |  | 4.50 |  | AL, BA, CO, EC, JO, JP, ME, PE, RS, SACU, UA |  |
-|  |  | exempt |  | CN, GE |  |
+|  |  | exempt |  | CN, GE, TR |  |
 |  | 9010 |  | 6.50 | MA |  |
 |  |  | 2.50 |  | JO |  |
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
@@ -2150,14 +2189,14 @@ Annexe 2
 | 2003. | 1000 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
 |  | 9010 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, UA |  |
 |  | 9090 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
-| 2004. | 1012 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1014 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-|  | 1094 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+| 2004. | 1012 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1014 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 1094 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9011 |  | 8.40 | MA, MX |  |
 |  |  | 20.60 |  | AL, JP, KR, ME, RS, SACU |  |
 |  |  | 21.— |  | CO, PE, PH |  |
@@ -2170,7 +2209,7 @@ Annexe 2
 |  |  | exempt |  | GE | piments du genre Capsicum ou du genre Pimenta, carottes, aulx, betteraves rouges, choux, choux-brocolis |
 |  | 9028 | 45.— |  | CN |  |
 |  | 9039 |  | 10.— | MA | pois, haricots et oignons |
-|  |  |  | 10.— | MK | pois, haricots et oignons; mélanges de tomates et poivrons «Ajvar» |
+|  |  |  | 10.— | MK | pois, haricots et oignons; mélanges de tomates <br>et poivrons «Ajvar» |
 |  |  | 32.50 |  | AL, CO, JP, KR, ME, PE, PH, RS |  |
 |  |  | 25.50 |  | CN, EC, GE |  |
 |  | 9041 |  | 6.— | MA, MX, TR |  |
@@ -2184,13 +2223,13 @@ Annexe 2
 |  |  | 45.50 |  | AL, CO, JP, KR, ME, PE, PH, RS |  |
 |  |  | 35.70 |  | CN, EC, GE |  |
 |  | 9069 |  | 14.— | MA | pois, haricots et oignons |
-|  |  |  | 14.— | MK | pois, haricots et oignons; mélanges de tomates et poivrons «Ajvar» |
+|  |  |  | 14.— | MK | pois, haricots et oignons; mélanges de tomates <br>et poivrons «Ajvar» |
 |  |  | 45.50 |  | AL, CO, JP, KR, ME, PE, RS |  |
 |  |  | 35.70 |  | CN, EC, GE, PH |  |
 | 2005. | 1000 | exempt |  | CO, EC, PH |  |
 |  |  | 44.10 |  | CN |  |
-|  | 2011/2012 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 10.— | CN |  |
+|  | 2011/2012 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 2021 | 45.— |  | CN, EC, PH |  |
 |  | 2092 | 45.— |  | CN, EC, PH |  |
 |  | 4090 |  | 14.— | MA, MK |  |
@@ -2212,7 +2251,7 @@ Annexe 2
 |  |  | exempt |  | CN |  |
 |  | 9190 | 24.50 |  | CO, EC, GE, PE |  |
 |  |  | exempt |  | CN, PH |  |
-|  | 9911 |  | 25.— | MK, PS, TR | piments du genre Capsicum, câpres et artichauts |
+|  | 9911 |  | 25.— | MK, PS | piments du genre Capsicum, câpres et artichauts |
 |  |  |  | 25.— | MA | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
 |  |  |  | 25.— | MX | piments du genre Capsicum ou du genre Pimenta |
 |  |  | 17.50 |  | KR | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
@@ -2220,6 +2259,7 @@ Annexe 2
 |  |  | 17.50 |  | BA, CO | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | 10.— |  | PE | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | exempt |  | GE | piments du genre Capsicum ou du genre Pimenta, carottes, aulx, choux, choux-brocolis |
+|  |  | exempt |  | TR | piments du genre Capsicum, câpres et artichauts |
 |  |  | exempt |  | IL | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | 17.50 |  | IL | autres que piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | 21.25 |  | CN |  |
@@ -2227,8 +2267,7 @@ Annexe 2
 |  |  | 10.— |  | EC |  |
 |  | 9921 | 45.— |  | CN, EC |  |
 |  |  | 40.— |  | PH |  |
-|  | 9939 |  | 25.— | TR | piments du genre Capsicum, câpres et artichauts |
-|  |  |  | 25.— | MA | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
+|  | 9939 |  | 25.— | MA | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
 |  |  |  | 25.— | MK | mélanges de tomates et poivrons «Ajvar»; piments du genre Capsicum, câpres et artichauts |
 |  |  | 17.50 |  | KR | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
 |  |  | 17.50 |  | LB | piments du genre Capsicum ou du genre Pimenta |
@@ -2238,25 +2277,26 @@ Annexe 2
 |  |  | 10.— |  | PE | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | exempt |  | BA | mélanges de tomates et poivrons «Ajvar» |
 |  |  | exempt |  | GE | piments du genre Capsicum ou du genre Pimenta, tomates, concombres, carottes, aulx, betteraves rouges, choux, sans autres légumes |
+|  |  | exempt |  | TR | piments du genre Capsicum, câpres et artichauts |
 |  |  | 21.25 |  | CN |  |
 |  |  | 17.50 |  | EC, GE, PH |  |
-|  | 9941 |  | 35.— | MK, PS, TR | piments du genre Capsicum, câpres et artichauts |
+|  | 9941 |  | 35.— | MK, PS | piments du genre Capsicum, câpres et artichauts |
 |  |  |  | 35.— | MA | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
 |  |  |  | 35.— | MX | piments du genre Capsicum ou du genre Pimenta |
 |  |  | 24.50 |  | KR | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
 |  |  | 24.50 |  | LB | piments du genre Capsicum ou du genre Pimenta |
 |  |  | 24.50 |  | BA, CO | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | exempt |  | IL | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
-|  |  | 24.50 |  | IL | autre que piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
+|  |  | 24.50 |  | IL | autres que piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | 24.50 |  | GT | piments du genre Capsicum ou du genre Pimenta, cœurs de palmiers, aulx et pacaya |
 |  |  | 15.— |  | PE | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts |
 |  |  | exempt |  | GE | piments du genre Capsicum ou du genre Pimenta, concombres, carottes, aulx, choux |
+|  |  | exempt |  | TR | piments du genre Capsicum, câpres et artichauts |
 |  |  | 29.75 |  | CN |  |
 |  |  | 24.50 |  | GE, PH |  |
 |  |  | 15.— |  | EC |  |
 |  | 9951 | 63.— |  | CN, EC |  |
-|  | 9969 |  | 35.— | TR | piments du genre Capsicum, câpres et artichauts |
-|  |  |  | 35.— | MK | mélanges de tomates et poivrons «Ajvar»; piments du genre Capsicum, câpres et artichauts |
+|  | 9969 |  | 35.— | MK | mélanges de tomates et poivrons «Ajvar»; piments du genre Capsicum, câpres et artichauts |
 |  |  |  | 35.— | MA | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
 |  |  |  | 35.— | MX | piments du genre Capsicum ou du genre Pimenta |
 |  |  | 24.50 |  | KR | piments du genre Capsicum ou du genre Pimenta, câpres et artichauts (sans autres légumes) |
@@ -2269,6 +2309,7 @@ Annexe 2
 |  |  | exempt |  | KR | choux ou radis fermentés et assaisonnés («Kimchi»), conditionnés pour la vente au détail |
 |  |  | exempt |  | BA | mélanges de tomates et poivrons «Ajvar» |
 |  |  | exempt |  | GE | piments du genre Capsicum ou du genre Pimenta, tomates, carottes, aulx, betteraves rouges, choux, sans autres légumes |
+|  |  | exempt |  | TR | piments du genre Capsicum, câpres et artichauts |
 |  |  | 29.75 |  | CN |  |
 |  |  | 24.50 |  | EC, GE, PH |  |
 | 2006. | 0010 | exempt |  | AL, BA, CL, CN, CO, CR, EC, GCC, GE, GT, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
@@ -2283,33 +2324,31 @@ Annexe 2
 |  |  | exempt |  | CO, SACU | ananas |
 |  |  | exempt |  | PE | autres que les pommes et les poires |
 |  |  | exempt |  | CN, EC, GE, PH |  |
-| 2007. | 1000 | exempt |  | TR | d’ananas ou de fruits tropicaux |
-|  |  | exempt |  | CL, EG, LB | de fruits tropicaux |
+| 2007. | 1000 | exempt |  | CL, EG, LB | de fruits tropicaux |
 |  |  | em |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  | em |  | CL, LB | autres que de fruits tropicaux |
-|  |  |  | 10.— | CN |  |
-|  | 9110 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+|  | 9110 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9120 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9911 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9919 | exempt |  | TR | pâtes de châtaigne et de noisette, fruits de la passion, litchis et jackfruits |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  | 9921 | exempt |  | CL, EG, JO, LB, MK, SG, TR |  |
+|  | 9919 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9921 | exempt |  | CL, EG, JO, LB, MK, SG |  |
 |  |  | em |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, PS, RS, SACU, UA |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, TR |  |
 |  | 9929 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 14.— | CN |  |
-|  |  | exempt |  | TR | ananas |
-| 2008. | 1110 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | MX |  |
+|  |  |  | 10.— | TR |  |
+| 2008. | 1110 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | MX, TR |  |
 |  |  |  | 59.— | CN |  |
 |  | 1190 | exempt |  | CAS, CL, CN, EC, EG, GCC, GE, IL, JP, KR, LB, MA, MK, MX, PH, SACU, SG, TR, UA |  |
 |  |  | exempt |  | AL, BA, CA, CO, HK, ME, PE, PS, RS | arachides grillées |
 |  | 1910 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 1990 |  | 7.50 | MA, MK, TR | noisettes, pistaches |
+|  | 1990 |  | 7.50 | MA, MK | noisettes, pistaches |
 |  |  |  | 7.50 | MX |  |
 |  |  | 3.50 |  | AL, BA, CL, CO, EC, EG, GT, JP, KR, LB, ME, PE, RS, SACU |  |
-|  |  | exempt |  | CN, GE, PH |  |
+|  |  | exempt |  | CN, GE, PH, TR |  |
 |  |  | exempt |  | IL | noisettes, pistaches |
 |  | 2000 |  | 10.— | MA, MX, TR |  |
 |  |  | 8.— |  | UA |  |
@@ -2363,113 +2402,113 @@ Annexe 2
 |  |  | 69.30 |  | CN |  |
 |  |  | 61.60 |  | PH |  |
 |  |  | 50.— |  | EC |  |
-| 2009. | 1110 | exempt |  | AL, BA, CAS, GCC, JO, JP, KR, MA, ME, PS, RS, SG, TR, UA | concentrés |
-|  |  | exempt |  | CL, CN, CO, EC, EG, GE, IL, LB, MX, PE, SACU |  |
+| 2009. | 1110 | exempt |  | AL, BA, CAS, GCC, JO, JP, KR, MA, ME, PS, RS, SG, UA | concentrés |
+|  |  | exempt |  | CL, CN, CO, EC, EG, GE, IL, LB, MX, PE, SACU, TR |  |
 |  | 1120 |  | 14.— | MA, PS | concentrés |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | JO, KR, UA | concentrés |
 |  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, IL, LB, ME, PE, RS, SACU |  |
-|  |  | exempt |  | BA, CN |  |
-|  | 1210 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JP, LB, ME, MX, PE, PH, RS, SACU |  |
+|  |  | exempt |  | BA, CN, TR |  |
+|  | 1210 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JP, LB, ME, MX, PE, PH, RS, SACU, TR |  |
 |  | 1220 |  | 14.— | MX |  |
 |  |  | 35.— |  | AL, CAS, CO, EG, GE, IL, LB, ME, PE, RS, SACU |  |
-|  |  | exempt |  | BA, CN, EC, PH |  |
+|  |  | exempt |  | BA, CN, EC, PH, TR |  |
 |  | 1930 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 1940 |  | 14.— | MA, PS | concentrés |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | JO, KR | concentrés |
 |  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, IL, LB, ME, PE, RS, SACU |  |
-|  |  | exempt |  | BA, CN, PH |  |
-|  | 2110 | exempt |  | BA, CN, IL |  |
+|  |  | exempt |  | BA, CN, PH, TR |  |
+|  | 2110 | exempt |  | BA, CN, IL, TR |  |
 |  | 2120 |  | 14.— | MX |  |
 |  |  | 35.— |  | AL, CO, EC, EG, GE, GT, IL, JO, KR, LB, ME, PA, PE, RS, SACU |  |
-|  |  | exempt |  | BA, CN |  |
+|  |  | exempt |  | BA, CN, TR |  |
 |  | 2910 | exempt |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 2920 |  | 14.— | MA | concentrés |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | AL, CO, EC, EG, GE, GT, IL, JO, KR, LB, ME, PA, PE, RS, SACU |  |
-|  |  | exempt |  | BA, CN, PH |  |
-|  | 3111 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, UA |  |
+|  |  | exempt |  | BA, CN, PH, TR |  |
+|  | 3111 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 3119 |  | 14.— | MX |  |
 |  |  | 6.— |  | AL, CO, IL, ME, RS, SACU |  |
 |  |  | exempt |  | PE | jus de citron et jus de lime |
-|  |  | exempt |  | BA, CN, EC, GE |  |
-|  | 3120 | exempt |  | BA, CN, EC |  |
+|  |  | exempt |  | BA, CN, EC, GE, TR |  |
+|  | 3120 | exempt |  | BA, CN, EC, TR |  |
 |  | 3911 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
-|  | 3919 |  | 14.— | MA, MX, TR |  |
+|  | 3919 |  | 14.— | MA, MX |  |
 |  |  | 6.— |  | AL, CA, CAS, CO, EG, JO, KR, LB, ME, RS, SACU, UA |  |
 |  |  | exempt |  | PE | jus de citron et jus de lime |
-|  |  | exempt |  | BA, CN, EC, GE, IL, PH |  |
-|  | 3920 | exempt |  | BA, CN, EC |  |
-|  | 4110 |  | 11.— | MA, TR |  |
+|  |  | exempt |  | BA, CN, EC, GE, IL, PH, TR |  |
+|  | 3920 | exempt |  | BA, CN, EC, TR |  |
+|  | 4110 |  | 11.— | MA |  |
 |  |  | 3.— |  | GT, UA |  |
-|  |  | exempt |  | AL, BA, CA, CL, CN, CO, CR, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG |  |
-|  | 4120 |  | 28.— | MA, TR |  |
+|  |  | exempt |  | AL, BA, CA, CL, CN, CO, CR, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG, TR |  |
+|  | 4120 |  | 28.— | MA |  |
 |  |  | 7.— |  | UA |  |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PE, PH, RS, SACU |  |
-|  | 4910 |  | 11.— | MA, TR |  |
+|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR |  |
+|  | 4910 |  | 11.— | MA |  |
 |  |  | 3.— |  | UA |  |
-|  |  | exempt |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG |  |
+|  |  | exempt |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG, TR |  |
 |  |  | 5.— |  | CR, GT |  |
-|  | 4920 |  | 28.— | MA, TR |  |
+|  | 4920 |  | 28.— | MA |  |
 |  |  | 7.— |  | UA |  |
-|  |  | exempt |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, GT, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU |  |
+|  |  | exempt |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, GT, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, TR |  |
 |  |  | 10.— |  | CR |  |
 |  | 5000 |  | 10.— | IL, MA, MK |  |
 |  |  | 4.— |  | JO |  |
-|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, GT, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-|  | 6111 | 27.— |  | BA |  |
+|  |  | exempt |  | AL, BA, CN, CO, EC, EG, GE, GT, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
+|  | 6111 | 27.— |  | BA, TR |  |
 |  |  | 20.40 |  | CN |  |
-|  | 6122 | 40.— |  | BA |  |
+|  | 6122 | 40.— |  | BA, TR |  |
 |  |  | 30.— |  | CN |  |
-|  | 6910 | 50.— |  | AL, CAS, CL, CN, CO, EG, GE, KR, LB, MA, ME, MK, PE, PS, RS, SACU, TR, UA |  |
-|  |  | exempt |  | BA, EC, IL |  |
+|  | 6910 | 50.— |  | AL, CAS, CL, CN, CO, EG, GE, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
+|  |  | exempt |  | BA, EC, IL, TR |  |
 |  | 7111 | 18.— |  | CN |  |
 |  | 7121 | 30.— |  | CN |  |
 |  | 7910 | 50.— |  | CN |  |
 |  | 8110 |  | 5.60 | MK, MX |  |
 |  |  | 14.40 |  | EG, LB |  |
 |  |  | 14.— |  | CO, PE |  |
-|  |  | exempt |  | AL, BA, EC, GE, ME, RS, UA |  |
+|  |  | exempt |  | AL, BA, EC, GE, ME, RS, TR, UA |  |
 |  |  | 10.— |  | CN |  |
 |  | 8120 |  | 14.— | MK, MX |  |
 |  |  | 45.50 |  | AL, BA, CO, EC, EG, LB, ME, PE, RS |  |
 |  |  | 47.60 |  | CN |  |
 |  |  | 20.— |  | GE |  |
+|  |  | exempt |  | TR |  |
 |  | 8910 |  | 4.— | MA, MK, MX |  |
 |  |  | 10.— |  | AL, CO, CR, EG, JP, KR, LB, ME, PA, PE, PH, RS, SACU, UA |  |
-|  |  | exempt |  | BA, EC, GE |  |
+|  |  | exempt |  | BA, EC, GE, TR |  |
 |  |  | 8.40 |  | CN |  |
 |  | 8921 | 18.— |  | CN |  |
 |  | 8931 | 30.— |  | CN |  |
 |  | 8941 | 50.— |  | CN |  |
 |  | 8981 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 8989 | exempt |  | MA, SACU, TR | de dattes |
+|  | 8989 | exempt |  | MA, SACU | de dattes |
 |  |  |  | 5.60 | MK, MX |  |
 |  |  | 14.40 |  | EG, LB |  |
 |  |  | 14.— |  | CO, PE |  |
-|  |  | exempt |  | AL, BA, EC, GE, ME, PH, RS, UA |  |
+|  |  | exempt |  | AL, BA, EC, GE, ME, PH, RS, TR, UA |  |
 |  |  | 10.— |  | CN |  |
 |  | 8991 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 8999 | exempt |  | MA, SACU, TR | de dattes |
+|  | 8999 | exempt |  | MA, SACU | de dattes |
 |  |  |  | 14.— | MK, MX |  |
 |  |  | 45.50 |  | AL, BA, CO, EG, GE, LB, ME, PA, PE, PH, RS |  |
 |  |  | exempt |  | RS | de framboises ou de cerises acides (griottes) |
 |  |  | 47.60 |  | CN |  |
-|  |  | exempt |  | EC |  |
+|  |  | exempt |  | EC, TR |  |
 |  | 9011 |  | 4.— | MA, MK |  |
 |  |  | 16.— |  | AL, BA, CN, CR, EC, EG, KR, LB, ME, PA, PH, RS, SACU, UA |  |
 |  |  | 6.— |  | CO, GE, PE |  |
 |  | 9029 |  | 4.— | MA, MK, MX |  |
 |  |  | 13.— |  | AL, CO, CR, EG, JP, KR, LB, ME, PA, PE, RS, SACU |  |
-|  |  | exempt |  | BA, CN, EC, GE, PH |  |
+|  |  | exempt |  | BA, CN, EC, GE, PH, TR |  |
 |  | 9030 | 469.20 |  | CN |  |
 |  | 9031 | 50.— |  | CN |  |
 |  | 9041 | 14.— |  | CN |  |
 |  | 9051 | 25.20 |  | CN |  |
 |  | 9061 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9069 | exempt |  | TR | à base d’ananas |
-|  |  | exempt |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS |  |
+|  | 9069 | exempt |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS, TR |  |
 |  |  | exempt |  | SACU | de dattes |
 |  |  | exempt |  | PE | ne contenant pas de jus de raisin ni de jus de fraises |
 |  |  |  | 5.60 | MK |  |
@@ -2477,76 +2516,76 @@ Annexe 2
 |  | 9071 | 35.— |  | CN |  |
 |  | 9081 | 63.— |  | CN |  |
 |  | 9098 | exempt |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9099 | exempt |  | TR | à base d’ananas |
-|  |  | exempt |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS |  |
+|  | 9099 | exempt |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS, TR |  |
 |  |  | exempt |  | SACU | de dattes |
 |  |  | exempt |  | PE | ne contenant pas de jus de raisin ni de jus de fraises |
 |  |  |  | 14.— | MK |  |
 |  |  | 14.40 |  | CN |  |
 | 2101. | 1100 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1211 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA | CL maximum 127.50 |
-|  |  |  | 44.— | CN |  |
+|  | 1211 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA | CL maximum 127.50 |
+|  |  |  | 44.— | CN, TR |  |
 |  | 1219 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1291 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
+|  | 1291 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
 |  | 1299 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | em |  | EC |  |
-|  | 2011 | exempt |  | CL, MX, SG, TR |  |
+|  | 2011 | exempt |  | CL, MX, SG |  |
 |  |  | em |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  |  |  | 44.— | CN |  |
+|  |  |  | 44.— | CN, TR |  |
 |  | 2019 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2091 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
+|  | 2091 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
 |  | 2099 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 3000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  | exempt |  | JO, MA, TN | autres que chicorée torréfiée et ses extraits, essences et concentrés |
-| 2102. | 1091 |  | 10.— | TR |  |
-|  | 1099 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2011 |  | 6.— | TR | levures naturelles, mortes |
+| 2102. | 1099 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2019 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  | exempt |  | JO, MA, TN | levures naturelles, mortes |
 |  | 2029 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 3000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2103. | 1000/2000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 3011 |  | 5.— | JP, TR |  |
+|  | 3011 |  | 5.— | JP |  |
 |  | 3018/3019 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | exempt |  | JP | autres que le chutney de mangue liquide |
 | 2104. | 1000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 2000 | exempt |  | LB, MX |  |
-|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 2.— | CN |  |
-| 2105. | 0010/0053 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 10.— | CN |  |
-| 2106. | 1011 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 2.— | CN, TR |  |
+| 2105. | 0010/0053 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, TR |  |
+| 2106. | 1011 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 72.— | CN |  |
+|  |  |  | 44.— | TR |  |
 |  | 1019 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9010 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9021/9023 | em |  | CAS, CL, EC, GE, IL, JO, JP, MA, PH, TN |  |
-|  |  | em |  | AL, BA, CA, CO, GCC, HK, KR, LB, ME, MK, PE, PS, RS, SACU, SG, TR, UA | autres que les sirops de sucre additionnés de colorants ou aromatisés |
-|  |  |  | 120.— | CN |  |
+|  |  | em |  | AL, BA, CA, CO, GCC, HK, KR, LB, ME, MK, PE, PS, RS, SACU, SG, UA | autres que les sirops de sucre additionnés de colorants ou aromatisés |
+|  |  |  | 120.— | CN, TR |  |
 |  | 9024 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9029 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9030 | 20.— |  | JO, MA, TN |  |
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9040 | em |  | IL, JO, JP, MA, TN |  |
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9050 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  |  |  | 44.— | CN |  |
-|  | 9060/9073 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
-|  | 9074 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
-|  | 9075 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
-|  | 9076 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
-|  | 9094 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9050 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 44.— | CN, TR |  |
+|  | 9060/9073 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
+|  | 9074 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
+|  | 9075 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
+|  | 9076 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
+|  | 9094 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 46.55 | TR |  |
 |  |  | exempt |  | CN |  |
-|  | 9095 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9095 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 44.— | CN |  |
-|  | 9096 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  |  |  | 44.— | CN |  |
+|  |  |  | 48.30 | TR |  |
+|  | 9096 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 44.— | CN, TR |  |
 |  | 9099 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2201. | 1000/9000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2202. | 1000 | 2.— |  | JO, MA, TN |  |
@@ -2577,27 +2616,25 @@ Annexe 2
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 0039 | 8.— |  | MA, TN |  |
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2204. | 1000 |  | 26.— | IL, MA, MK, TR |  |
-|  |  | 65.— |  | AL, BA, CA, CO, GE, JP, KR, ME, PE, RS, SACU, TN |  |
+| 2204. | 1000 |  | 26.— | IL, MA, MK |  |
+|  |  | 65.— |  | AL, BA, CA, CO, GE, JP, KR, ME, PE, RS, SACU, TN, TR |  |
 |  |  | 72.80 |  | CN |  |
 |  | 2150 |  | 17.50 | MA, MK |  |
 |  |  | 7.50 |  | BA, CA, CO, JP, KR, PE, TN |  |
 |  |  | exempt |  | GE, IL, ME, RS, SACU |  |
 |  |  | 20.— |  | CN |  |
 |  | 2241/2242 | exempt |  | GE, IL, ME, SACU |  |
-|  | 2250 |  | 15.— | TR |  |
-|  |  |  | 17.50 | MA, MK |  |
+|  | 2250 |  | 17.50 | MA, MK |  |
 |  |  | 10.— |  | UA |  |
 |  |  | 7.50 |  | AL, BA, CO, PE |  |
-|  |  | 8.— |  | CA, JP, KR, TN |  |
+|  |  | 8.— |  | CA, JP, KR, TN, TR |  |
 |  |  | exempt |  | GE, IL, ME, RS, SACU |  |
 |  |  | 20.40 |  | CN |  |
 |  | 2943/2944 | exempt |  | GE, IL, ME, SACU |  |
-|  | 2960 |  | 15.— | TR |  |
-|  |  |  | 17.50 | MA, MK |  |
+|  | 2960 |  | 17.50 | MA, MK |  |
 |  |  | 10.— |  | UA |  |
 |  |  | 7.50 |  | AL, BA, CO, PE |  |
-|  |  | 8.— |  | CA, JP, KR, TN |  |
+|  |  | 8.— |  | CA, JP, KR, TN, TR |  |
 |  |  | exempt |  | GE, IL, ME, RS, SACU |  |
 |  |  | 20.40 |  | CN |  |
 |  | 3000 | exempt |  | CN, CO, GE, JP, KR, PE, SACU |  |
@@ -2614,15 +2651,15 @@ Annexe 2
 |  | 5011/6020 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 7000 | exempt |  | MA, TN | sucrées ou contenant des œufs |
 |  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9010/9022 | exempt |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, JP, KR, LB, ME, MK, MX, PA, PE, PS, RS, SACU, SG, TR, UA |  |
-|  | 9091 | 451.80 |  | CN |  |
-|  | 9099 | exempt |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PA, PE, PS, RS, SACU, SG, TR, UA |  |
+|  | 9010/9022 | exempt |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, MX, PA, PE, PS, RS, SACU, SG, TR, UA |  |
+|  | 9091 | 451.80 |  | CN, ID |  |
+|  | 9099 | exempt |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, PA, PE, PS, RS, SACU, SG, TR, UA |  |
 |  |  | 45.— |  | MA, TN | boissons distillées, édulcorées, même aromatisées: sucrées ou contenant des œufs |
 | 2209. | 0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2301. | 1090 | exempt |  | CA, CR, FO, GT, JO, LB, MA, MK, PS, TN, TR, UA | de baleines |
 |  |  | exempt |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, KR, ME, MX, PA, PE, RS, SACU, SG |  |
 |  |  | exempt |  | JP | entièrement fabriqués à partir de poissons |
-|  | 2090 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  | 2090 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2302. | 1090 | exempt |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
 |  | 3010 | 81.— |  | CN |  |
 |  | 3090 | exempt |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
@@ -2659,7 +2696,7 @@ Annexe 2
 |  |  | 8.40 |  | CN |  |
 |  | 9020 | exempt |  | AL, BA, CN, CO, EC, FO, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
 |  | 9030 | exempt |  | CN, JP, KR, MX, SG |  |
-|  | 9049 | exempt |  | AL, CA, CAS, CL, EG, GCC, HK, JO, KR, LB, MA, ME, MK, MX, PH, PS, RS, SACU, SG, TN, UA | solubles de poissons |
+|  | 9049 | exempt |  | AL, CA, CAS, CL, EG, GCC, HK, JO, KR, LB, MA, ME, MK, MX, PH, PS, RS, SACU, SG, TN, TR, UA | solubles de poissons |
 |  |  | exempt |  | BA, CN, CO, EC, GE, JP, PE |  |
 |  | 9082 | exempt |  | CO, EC |  |
 |  |  |  | 12.— | PE |  |
@@ -2692,7 +2729,7 @@ Annexe 2
 |  |  | 884.— |  | CN |  |
 |  | 9920 | exempt |  | CN, CO, GCC, GE, JP, KR, PE, SACU |  |
 |  | 9930 | exempt |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, SG |  |
-|  | 9940 | exempt |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9940 | exempt |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 9990 | 497.70 |  | CN |  |
 | 2501. | 0010/ 2904.9900 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2905. | 1110/4200 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -2700,7 +2737,7 @@ Annexe 2
 |  | 4910/5990 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 2906. | 1110/ 3215.9090 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3301. | 1200/ 3302.1000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3302 | 9000/ 3407.0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3302. | 9000/ 3407.0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3501. | 1010 | exempt |  | GE, JP, SACU |  |
 |  |  | 3.20 |  | CN |  |
 |  | 1090 | em |  | JP |  |
@@ -2718,8 +2755,8 @@ Annexe 2
 |  | 1910 | exempt |  | FO, JO, MA | impropre ou rendue impropre à la consommation humaine |
 |  |  | exempt |  | GE, SACU |  |
 |  | 1990 |  | 80.— | FO, JO, MA | impropre ou rendue impropre à la consommation humaine |
-|  | 2000 | exempt |  | FO, JO, MA, TR | impropre ou rendue impropre à la consommation humaine |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  | 2000 | exempt |  | FO, JO, MA | impropre ou rendue impropre à la consommation humaine |
+|  |  | exempt |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | 1.60 |  | CN |  |
 |  | 9000 | exempt |  | AL, BA, CA, CAS, CL, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | 1.60 |  | CN |  |
@@ -2734,8 +2771,8 @@ Annexe 2
 |  | 1090 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9100/9300 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3810. | 1000/ 3822.0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3823. | 1190 |  | 1.— | IL, TR |  |
-|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+| 3823. | 1190 |  | 1.— | IL |  |
+|  |  | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 1290 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 1300 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 1990/7000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
@@ -2753,16 +2790,14 @@ Annexe 2
 | 4101. | 2000/ 4103.9000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4104. | 1100/ 4206.0090 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 4301. | 1000/9000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4302. | 1100/ 4421.9900 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4501. | 1000/9090 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-| 4502. | 0000/ 4911.9990 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4302. | 1100/ 4911.9990 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5001. | 0000/ 5003.0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5004. | 0010/ 5007.9030 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5101. | 1100/ 5103.3000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5104. | 0000/ 5113.0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5201. | 0010/ 5203.0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5204. | 1100/ 5212.2500 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5301. | 1000/ 5302.9000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+| 5301. | 1000/ 5302.9000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 5303. | 1000/ 9706.0000 | exempt |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 
 Annexe 3
@@ -3014,7 +3049,7 @@ Annexe 6
 [^32]: RS 0.632.317.631
 [^33]: RS 0.632.317.631.1
 [^34]: RS 0.632.314.491
-[^35]: RS 0.632.314.491.1; RO 2021 435
+[^35]: RS 0.632.314.491.1
 [^36]: RS 0.946.293.142
 [^37]: RS 0.632.315.491
 [^38]: RS 0.632.315.491.1
