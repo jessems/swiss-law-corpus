@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50709/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208999/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. Januar 2018)
+Vom 14. September 2003 (Stand 1. Oktober 2021)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -37,7 +37,7 @@ Der Kanton Graubünden ist ein eigenständiger Kanton der Schweizerischen Eidgen
 2
 Er unterstützt den Bund in der Erfüllung seiner Aufgaben.
 3
-Er arbeitet mit den anderen Kantonen und mit dem benachbarten Ausland zusam men.
+Er arbeitet mit den anderen Kantonen und mit dem benachbarten Ausland zusammen.
 4
 Er fördert die Verständigung und den Austausch zwischen den Landesteilen und
 den Sprachgemeinschaften der Schweiz.
@@ -61,7 +61,7 @@ Kanton und Gemeinden unterstützen und ergreifen die erforderlichen Massnahmen
 zur Erhaltung und Förderung der rätoromanischen und der italienischen Sprache. Sie
 fördern die Verständigung und den Austausch zwischen den Sprachgemeinschaften.
 3
-Die Gemeinden bestimmen ihre Amts- und Schulsprachen im Rahmen ihrer Zu ständigkeiten und im Zusammenwirken mit dem Kanton. Sie achten dabei auf die
+Die Gemeinden bestimmen ihre Amts- und Schulsprachen im Rahmen ihrer Zuständigkeiten und im Zusammenwirken mit dem Kanton. Sie achten dabei auf die
 herkömmliche sprachliche Zusammensetzung und nehmen Rücksicht auf die angestammten sprachlichen Minderheiten. *
 Art. 4
 Gewaltenteilung und Gewaltenhemmung
@@ -113,9 +113,8 @@ Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vors
 3
 Das Gesetz regelt das Stimm- und Wahlrecht der Auslandschweizerinnen und Auslandschweizer in kantonalen Angelegenheiten.
 4
-Die Gemeinden können nach Massgabe des kommunalen Rechts Auslandschweizerinnen und Auslandschweizern beziehungsweise Ausländerinnen und Ausländern das
-Stimmrecht sowie das aktive und passive Wahlrecht in Gemeindeangelegenheiten
-erteilen.
+Die Gemeinden können nach Massgabe des kommunalen Rechts Auslandschweizerinnen und Auslandschweizern beziehungsweise Ausländerinnen und Ausländern
+das Stimmrecht sowie das aktive und passive Wahlrecht in Gemeindeangelegenheiten erteilen.
 Art. 10
 Wahl- und Abstimmungsgrundsätze
 1
@@ -184,8 +183,9 @@ Art. 15
 Verfahren
 1
 Eine Volksinitiative und ein gestützt auf eine allgemeine Anregung ausgearbeiteter
-Entwurf müssen innert zwei Jahren seit Einreichung dem Volk zur Abstimmung vorgelegt oder dem fakultativen Referendum unterstellt werden. Die Frist kann durch
-den Grossen Rat um sechs Monate verlängert werden.
+Entwurf müssen innert zwei Jahren seit Einreichung dem Volk zur Abstimmung
+vorgelegt oder dem fakultativen Referendum unterstellt werden. Die Frist kann
+durch den Grossen Rat um sechs Monate verlängert werden.
 2
 Der Grosse Rat kann jeder Initiative einen Gegenvorschlag gegenüberstellen.
 3
@@ -205,7 +205,8 @@ Der Volksabstimmung werden unterstellt:
 2.
 Abschluss, Änderung oder Kündigung von interkantonalen und internationalen Verträgen mit verfassungsänderndem Inhalt;
 3.
-Volksinitiativen, denen der Grosse Rat nicht zustimmt oder denen er einen Gegenvorschlag gegenüberstellt;
+Volksinitiativen, denen der Grosse Rat nicht zustimmt oder denen er einen
+Gegenvorschlag gegenüberstellt;
 4.
 Beschlüsse des Grossen Rates über neue einmalige Ausgaben von mehr als
 zehn Millionen Franken und über neue jährlich wiederkehrende Ausgaben von
@@ -216,7 +217,7 @@ Beschlüsse des Grossen Rates über Grundsatzfragen gemäss Artikel 19 Absatz 1.
 Art. 17
 Fakultatives Referendum
 1
-Wenn 1500 Stimmberechtigte oder ein Zehntel der Gemeinden es verlangen, wer den der Volksabstimmung unterstellt:
+Wenn 1500 Stimmberechtigte oder ein Zehntel der Gemeinden es verlangen, werden der Volksabstimmung unterstellt:
 1.
 Erlass, Änderung oder Aufhebung von Gesetzen;
 2.
@@ -231,8 +232,8 @@ dem fakultativen Referendum unterstellen. Nicht referendumsfähig sind Beschlüs
 über den Steuerfuss, das Budget und die Jahresrechnung sowie Justizgeschäfte und
 Wahlen.
 3
-Das Begehren um Durchführung der Volksabstimmung ist innert 90 Tagen nach der
-amtlichen Veröffentlichung des Beschlusses zu stellen.
+Das Begehren um Durchführung der Volksabstimmung ist innert 90 Tagen nach
+der amtlichen Veröffentlichung des Beschlusses zu stellen.
 Art. 18
 Dringlichkeitsrecht
 1
@@ -269,7 +270,7 @@ demokratischen und rechtsstaatlichen Grundsätzen entsprechen.
 Art. 21
 Wählbarkeit
 1
-In die kantonalen Behörden und Gerichte sowie in den Ständerat sind die Stimmbe rechtigten des Kantons wählbar. Das Gesetz kann vorsehen, dass die Wählbarkeitsvoraussetzung erst bei Amtsantritt erfüllt sein muss. *
+In die kantonalen Behörden und Gerichte sowie in den Ständerat sind die Stimmberechtigten des Kantons wählbar. Das Gesetz kann vorsehen, dass die Wählbarkeitsvoraussetzung erst bei Amtsantritt erfüllt sein muss. *
 2
 Weitere Wählbarkeitsvoraussetzungen für die kantonalen Behörden und Gerichte
 sowie die Anstellungsvoraussetzungen für das Staatspersonal werden durch Gesetz
@@ -314,8 +315,9 @@ Art. 26
 Staatshaftung
 1
 Der Kanton, die Regionen und Gemeinden sowie die übrigen öffentlichrechtlichen
-Körperschaften und selbständigen Anstalten haften unabhängig vom Verschulden für
-Schäden, welche ihre Organe und die in ihrem Dienst stehenden Personen in Ausübung dienstlicher Tätigkeiten rechtswidrig verursacht haben. *
+Körperschaften und selbständigen Anstalten haften unabhängig vom Verschulden
+für Schäden, welche ihre Organe und die in ihrem Dienst stehenden Personen in
+Ausübung dienstlicher Tätigkeiten rechtswidrig verursacht haben. *
 2
 Das Gesetz kann Ausnahmen sowie eine Billigkeitshaftung für Schädigungen
 durch rechtmässiges Handeln vorsehen.
@@ -327,25 +329,24 @@ Zusammensetzung und Wahl
 1
 Der Grosse Rat besteht aus 120 Mitgliedern.
 2
-Die Wahl erfolgt nach dem Mehrheitswahlverfahren.
+Die Wahl erfolgt nach dem Verhältniswahlverfahren. Das Gesetz kann Mindestquoren und eine Majorzbedingung vorsehen. *
 3
-Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zuge hörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise. *
+Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise. *
 4
 Die Sitze werden entsprechend der schweizerischen Wohnbevölkerung auf die
 Wahlkreise verteilt.
 5
 Das Gesetz regelt die Stellvertretung.
+
+7
+
+110.100
 Art. 28
 Stellung der Ratsmitglieder
 1
 Die Mitglieder des Grossen Rates beraten und stimmen ohne Instruktionen.
-7
-
-110.100
 2
-
-Sie müssen unter Vorbehalt des Berufsgeheimnisses ihre Interessenbindungen offen
-legen.
+Sie müssen unter Vorbehalt des Berufsgeheimnisses ihre Interessenbindungen offen legen.
 3
 Sie verfügen gegenüber der Verwaltung über die durch Gesetz bezeichneten besonderen Auskunfts- und Einsichtsrechte.
 Art. 29
@@ -364,7 +365,8 @@ Gesetzgebung
 1
 Alle wichtigen Bestimmungen sind durch den Grossen Rat in der Form des Gesetzes zu erlassen.
 2
-Wichtige Bestimmungen sind insbesondere jene, für welche die Verfassung das Gesetz vorsieht, sowie solche betreffend:
+Wichtige Bestimmungen sind insbesondere jene, für welche die Verfassung das
+Gesetz vorsieht, sowie solche betreffend:
 1.
 Zweck und Umfang von Grundrechtsbeschränkungen;
 2.
@@ -385,13 +387,12 @@ Gesetze auf ihre Wirksamkeit zu prüfen.
 Art. 32
 Weitere Rechtsetzungskompetenzen
 1
-Soweit nicht die Form des Gesetzes vorgeschrieben ist, kann der Grosse Rat Ver ordnungen erlassen, wenn er durch Gesetz ausdrücklich dazu ermächtigt wird.
+Soweit nicht die Form des Gesetzes vorgeschrieben ist, kann der Grosse Rat Verordnungen erlassen, wenn er durch Gesetz ausdrücklich dazu ermächtigt wird.
 2
 Er genehmigt die interkantonalen und internationalen Verträge, soweit nicht die
 Regierung zum alleinigen Abschluss befugt ist.
 3
 Der Grosse Rat ist in geeigneter Form an der Vorbereitung wichtiger interkantonaler und internationaler Verträge zu beteiligen.
-
 8
 
 110.100
@@ -469,9 +470,8 @@ Nebenbeschäftigung und Interessenvertretung
 1
 Mitgliedern der Regierung ist jede Nebenbeschäftigung untersagt.
 2
-Die Vertretung des Kantons in Organen von Unternehmungen oder Organisationen,
-an denen der Kanton beteiligt ist oder welche er unterstützt, ist mit Zustimmung der
-Regierung zulässig. Das Gesetz kann weitere Ausnahmen vorsehen.
+Die Vertretung des Kantons in Organen von Unternehmungen oder Organisationen, an denen der Kanton beteiligt ist oder welche er unterstützt, ist mit Zustimmung
+der Regierung zulässig. Das Gesetz kann weitere Ausnahmen vorsehen.
 
 4.3.2. Aufgaben
 Art. 42
@@ -526,7 +526,7 @@ Grossen Rates;
 2.
 Wahlen, soweit diese nicht anderen Organen übertragen worden sind;
 3.
-die jährliche Berichterstattung über die Tätigkeit von Regierung und Verwal tung zuhanden des Grossen Rates;
+die jährliche Berichterstattung über die Tätigkeit von Regierung und Verwaltung zuhanden des Grossen Rates;
 4.
 die Wahrung der öffentlichen Ordnung und Sicherheit;
 5.
@@ -546,8 +546,7 @@ Departemente und Standeskanzlei
 1
 Die kantonale Verwaltung wird nach Geschäftsbereichen in Departemente gegliedert. Die Regierung regelt die Aufgabenbereiche der Departemente durch Verordnung.
 2
-Die Standeskanzlei ist die allgemeine Stabs-, Koordinations- und Verbindungsstelle
-von Grossem Rat, Regierung und Verwaltung.
+Die Standeskanzlei ist die allgemeine Stabs-, Koordinations- und Verbindungsstelle von Grossem Rat, Regierung und Verwaltung.
 
 11
 
@@ -656,8 +655,7 @@ Standesinitiative
 1
 Der Grosse Rat oder die Regierung kann im Namen des Kantons der Bundesversammlung eine Standesinitiative einreichen.
 2
-Die Einreichung einer Standesinitiative kann auch mit einer Volksinitiative verlangt
-werden.
+Die Einreichung einer Standesinitiative kann auch mit einer Volksinitiative verlangt werden.
 
 5. Gliederung des Kantons
 5.1. GEMEINDEN UND INTERKOMMUNALE
@@ -710,7 +708,8 @@ Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch das
 kantonale Recht bestimmt.
 2
 Die Gemeinden sind insbesondere befugt, ihre Organisation zu bestimmen, ihre
-Behörden und Verwaltung einzusetzen sowie ihre finanziellen Angelegenheiten selbständig zu ordnen.
+Behörden und Verwaltung einzusetzen sowie ihre finanziellen Angelegenheiten
+selbständig zu ordnen.
 Art. 66
 Organe
 1
@@ -732,7 +731,7 @@ Die Regierung übt die Aufsicht über die Gemeinden und die Träger der interkom
 2
 Die Aufsicht beschränkt sich auf die Rechtskontrolle, soweit nicht durch Gesetz etwas anderes bestimmt wird.
 3
-Bei schwerwiegenden Missständen kann eine Gemeinde unter Kuratel gestellt wer den.
+Bei schwerwiegenden Missständen kann eine Gemeinde unter Kuratel gestellt werden.
 
 15
 
@@ -790,9 +789,9 @@ Art. 73 *
 Art. 74
 Aufsicht
 1
-Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regionen aus. Davon ausgenommen ist die Justizaufsicht. *
+Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regio nen aus. Davon ausgenommen ist die Justizaufsicht. *
 2
-Im Bereich von Aufgaben, die den Regionen von den Gemeinden übertragen wor den sind, beschränkt sich die Aufsicht auf die Rechtskontrolle, soweit nicht durch
+Im Bereich von Aufgaben, die den Regionen von den Gemeinden übertragen worden sind, beschränkt sich die Aufsicht auf die Rechtskontrolle, soweit nicht durch
 Gesetz etwas anderes bestimmt wird. *
 
 6. Öffentliche Aufgaben
@@ -812,8 +811,7 @@ schonen.
 Art. 76
 Zuständigkeit und Zusammenarbeit
 1
-Kanton und Gemeinden erfüllen Aufgaben, die im öffentlichen Interesse liegen, soweit das private Angebot nicht ausreicht. Die Aufgaben richten sich nach Verfassung
-und Gesetz.
+Kanton und Gemeinden erfüllen Aufgaben, die im öffentlichen Interesse liegen, soweit das private Angebot nicht ausreicht. Die Aufgaben richten sich nach Verfassung und Gesetz.
 2
 Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben
 zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben. *
@@ -935,7 +933,8 @@ Sie fördern die soziale und berufliche Eingliederung von Menschen, die wegen ei
 3
 Sie setzen sich im Rahmen des wirtschaftlich Zumutbaren dafür ein, dass Behinderungen angemessen berücksichtigt werden.
 4
-Sie sorgen im Rahmen ihrer Möglichkeiten für behindertengerechten Zugang zu öffentlichen Bauten und Anlagen.
+Sie sorgen im Rahmen ihrer Möglichkeiten für behindertengerechten Zugang zu
+öffentlichen Bauten und Anlagen.
 Art. 87
 Gesundheit
 1
@@ -1006,7 +1005,7 @@ Art. 95
 Grundsätze der Besteuerung
 1
 Soweit es die Art der Steuer zulässt, sind bei der Ausgestaltung der Steuern die
-Grundsätze der Allgemeinheit, der Gleichheit und der wirtschaftlichen Leistungsfä higkeit zu beachten.
+Grundsätze der Allgemeinheit, der Gleichheit und der wirtschaftlichen Leistungsfähigkeit zu beachten.
 2
 Die Steuern sind so zu bemessen, dass die wirtschaftlich Schwachen geschont werden, der Leistungswille erhalten bleibt, die Selbstvorsorge gefördert wird und die
 Wettbewerbsfähigkeit gewahrt bleibt.
@@ -1038,7 +1037,7 @@ Landeskirchen und Kirchgemeinden
 1
 Die evangelisch-reformierte Kirche und die römisch-katholische Kirche sind öffentlichrechtlich anerkannt.
 2
-Die Evangelisch-reformierte Landeskirche und ihre Kirchgemeinden sowie die Katholische Landeskirche und ihre Kirchgemeinden sind Körperschaften des öffentli chen Rechts.
+Die Evangelisch-reformierte Landeskirche und ihre Kirchgemeinden sowie die Katholische Landeskirche und ihre Kirchgemeinden sind Körperschaften des öffentlichen Rechts.
 3
 Durch Gesetz können weitere Religionsgemeinschaften öffentlichrechtlich anerkannt werden.
 Art. 99
@@ -1072,8 +1071,8 @@ Eine Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich zusammenh�
 Das Volk entscheidet aufgrund einer Volksinitiative oder eines Beschlusses des
 Grossen Rates, ob eine Totalrevision der Verfassung einzuleiten sei.
 4
-Bei einer Totalrevision kann die Verfassungsvorlage anstelle einer Variante gemäss
-Artikel 19 eine oder mehrere Varianten enthalten, über die vorgängig oder gleichzeitig gesondert abzustimmen ist.
+Bei einer Totalrevision kann die Verfassungsvorlage anstelle einer Variante gemäss Artikel 19 eine oder mehrere Varianten enthalten, über die vorgängig oder
+gleichzeitig gesondert abzustimmen ist.
 
 10. Schlussbestimmungen
 Art. 102
@@ -1102,7 +1101,7 @@ Art. 39 Abs. 4
 Art. 40 Abs. 5 Satz 2 und 3 sowie Abs. 6
 4
 Bis längstens 31. Dezember 2008 gilt Artikel 38 Absatz 2 der Verfassung für den
-Kanton Graubünden vom 2. Oktober 1892 weiter: 3)
+Kanton Graubünden vom 2. Oktober 1892 weiter:3)
 1)
 2)
 
@@ -1130,7 +1129,7 @@ Behörden und Gerichte
 Die Mitglieder der Behörden und Gerichte bleiben unter Vorbehalt der folgenden
 Ausnahmen bis zum Ablauf der Amtsperiode nach bisherigem Recht im Amt:
 1.
-Die Amtsdauer der Mitglieder des Grossen Rates und deren Stellvertreterin nen und Stellvertreter wird bis 31. Juli 2006 verlängert;
+Die Amtsdauer der Mitglieder des Grossen Rates und deren Stellvertreterinnen und Stellvertreter wird bis 31. Juli 2006 verlängert;
 2.
 Die Amtsdauer der Kreispräsidentinnen und Kreispräsidenten sowie deren
 Stellvertreterinnen und Stellvertreter wird bis 31. Juli 2006 verlängert;
@@ -1139,10 +1138,12 @@ Die Amtsdauer der bündnerischen Mitglieder des Ständerates wird bis 25. Novemb
 2
 Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser Verfassung.
 3
-Vollamtliche Mitglieder einer richterlichen Behörde bedürfen bis zum Erlass ent sprechender gesetzlicher Bestimmungen der Bewilligung der Justizkommission des
+Vollamtliche Mitglieder einer richterlichen Behörde bedürfen bis zum Erlass entsprechender gesetzlicher Bestimmungen der Bewilligung der Justizkommission des
 Grossen Rates für jegliches Ausüben einer Nebenbeschäftigung. Diese Tätigkeiten
 dürfen die uneingeschränkte Erfüllung der Amtspflichten, die Unabhängigkeit und
-das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine angemessene Reduktion des Arbeitsumfanges oder eine Abgabepflicht der für die Ausübung der Nebenbeschäftigung bezogenen Entschädigung festlegen. Die Bestimmungen für vollamtliche Mitglieder einer richterlichen Behörde bleiben anwendbar.
+das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine
+angemessene Reduktion des Arbeitsumfanges oder eine Abgabepflicht der für die
+Ausübung der Nebenbeschäftigung bezogenen Entschädigung festlegen. Die Bestimmungen für vollamtliche Mitglieder einer richterlichen Behörde bleiben anwendbar.
 4
 Für das verfassungsgerichtliche Verfahren sind bis zum Erlass entsprechender gesetzlicher Bestimmungen die Vorschriften über das Verwaltungsgerichtsverfahren
 sinngemäss anwendbar.
@@ -1158,15 +1159,15 @@ Die bei In-Kraft-Treten dieser Verfassung vom Grossen Rat verabschiedeten Vorlag
 Volksinitiativen auf Teilrevision der bisherigen Verfassung, die bis zur Annahme
 der neuen Verfassung eingereicht werden, wandelt der Grosse Rat in Vorlagen zur
 Teilrevision der neuen Verfassung um.
+
+24
+
+110.100
 Art. 107
 Regionalverbände
 1
 Regionale Organisationen der interkommunalen Zusammenarbeit, die beim InKraft-Treten der neuen Verfassung noch keine Regionalverbände im Sinne der Verfassung sind, werden bis 31. Dezember 2006 wie Regionalverbände behandelt.
-24
-
-110.100
 2
-
 Dem Vorstand der Regionalverbände obliegt es, den zuständigen Organen und
 Gemeinden bis 31. Dezember 2004 Vorschläge für die künftige Ausgestaltung eines
 Regionalverbandes zu unterbreiten.
@@ -1182,8 +1183,8 @@ Bis Ende 2016 bilden die Bezirke Gerichtssprengel für die Zivil- und Strafgeric
 Ab Inkrafttreten der Einteilung des Kantons in Regionen dürfen den Kreisen und
 Regionalverbänden keine Aufgaben mehr zugewiesen werden. *
 4
-Die Staatshaftung für sowie die Aufsicht über die Kreise, Bezirke und Regionalver bände sind für die gesamte Dauer ihres Bestehens in dem Masse gewährleistet, wie
-dies die Verfassung des Kantons Graubünden vom 18. Mai 2003/14. September
+Die Staatshaftung für sowie die Aufsicht über die Kreise, Bezirke und Regionalverbände sind für die gesamte Dauer ihres Bestehens in dem Masse gewährleistet,
+wie dies die Verfassung des Kantons Graubünden vom 18. Mai 2003/14. September
 2003 vorsah. *
 
 25
@@ -1243,6 +1244,7 @@ Beschluss
 13.01.2015
 13.01.2015
 14.06.2015
+13.06.2021
 
 26
 
@@ -1298,6 +1300,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.11.2016
+01.10.2021
 
 Element
 Erlass
@@ -1351,6 +1354,7 @@ Art. 108 Abs. 2
 Art. 108 Abs. 3
 Art. 108 Abs. 4
 Art. 83a
+Art. 27 Abs. 2
 
 Änderung
 Erstfassung
@@ -1404,6 +1408,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2015-001
@@ -1445,6 +1450,7 @@ AGS Fundstelle
 2015-001
 2015-001
 2016-023
+2021-031
 
 110.100
 
@@ -1461,6 +1467,7 @@ Art. 16 Abs. 1, 6.
 Art. 21 Abs. 1
 Art. 21 Abs. 3
 Art. 26 Abs. 1
+Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 35 Abs. 1
 Art. 50 Abs. 3
@@ -1514,6 +1521,7 @@ Beschluss
 26.11.2006
 26.11.2006
 13.01.2015
+13.06.2021
 13.01.2015
 26.09.2004
 24.09.2006
@@ -1567,6 +1575,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2016
+01.10.2021
 01.01.2016
 01.01.2005
 01.01.2007
@@ -1622,6 +1631,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1668,6 +1678,7 @@ AGS Fundstelle
 2015-001
 2015-001
 2015-001
+2021-031
 2015-001
 2015-001
 2015-001
