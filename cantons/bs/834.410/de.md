@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207346/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Krankenversicherung: Verordnung
 
 Verordnung über die Krankenversicherung im Kanton Basel-Stadt
 (KVO)
-Vom 25. November 2008 (Stand 1. Juli 2021)
+Vom 25. November 2008 (Stand 1. Oktober 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 3) sowie das Bundesgesetz über die Krankenversicherung (KVG)
 vom 18. März 1994 4),
@@ -527,7 +527,7 @@ Pflegekosten pro Tag in Fr.
 
 …
 
-1.bis Zusätzlich zum Wert gemäss Ziff. 1 erster Satz werden 35 Rappen pro Pflegestufe als Pflegenormkosten anerkannt. 39)
+1.bis 39)
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen den anerkannten Pflegekosten
 und den Leistungen der Krankenversicherer gemäss Art. 7a der Krankenpflege-Leistungsverordnung
 (KLV) sowie dem maximalen Eigenbeitrag der versicherten Person gemäss § 8. Die Restfinanzierung
@@ -571,7 +571,7 @@ Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
 Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
 Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
 Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-Fassung vom 25. September 2018, in Kraft seit 1. Januar 2018 (KB 20.03.2019). Aus softwaretechnischen Gründen als formlose Änderung ein gefügt.
+aufgehoben am 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
 Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
 
 6
@@ -599,15 +599,15 @@ Bedarfsabklärung
 
 Behandlungspflege
 
-93.35 43)
+90 43)
 
-83.35 44)
+80 44)
 
 Grundpflege
 
-80.50 45)
+80 45)
 
-70.50 46)
+70 46)
 
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen den anerkannten Pflegekosten
 und den Leistungen der Krankenversicherer gemäss Art. 7a KLV sowie dem maximalen Eigenbeitrag
@@ -617,8 +617,9 @@ Stelle elektronisch in Rechnung zu stellen. Diese kann Ausnahmen von der Pflicht
 Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 47)
 3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten
 Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen. 48)
-4. Sofern die Kosten für Mittel und Gegenstände, welche durch die Pflegefachperson appliziert wer den, über einen längeren Zeitraum oder die gesamte Pflegedauer durchschnittlich mehr als zehn Prozent der höchsten vom Regierungsrat im Bereich der Behandlungspflege anerkannten Pflegekosten gemäss Ziffer 1 betragen, werden diese zusätzlich anerkannt. Das Gesundheitsdepartement regelt die
-Einzelheiten in einem Reglement. 49)
+4. Für die Dauer der Übergangsbestimmung zur Änderung des Bundesgesetzes über die Krankenversicherung vom 18. Dezember 2020 (Vergütung des Pflegematerials) werden während eines Jahres ab Inkrafttreten der Änderung, sofern die Kosten für Mittel und Gegenstände, welche durch die Pflegefachperson appliziert werden, über einen längeren Zeitraum oder die gesamte Pflegedauer durchschnittlich
+mehr als zehn Prozent der höchsten vom Regierungsrat im Bereich der Behandlungspflege anerkann ten Pflegekosten gemäss Ziffer 1 betragen, diese zusätzlich anerkannt. Das Gesundheitsdepartement
+regelt die Einzelheiten in einem Reglement. 49)
 § 8e 50)
 
 Zuständigkeit für die Restfinanzierung (Art. 25a Abs. 5 KVG)
@@ -651,13 +652,13 @@ Spital- und Pflegeheimtaxen, der Beiträge an die Kosten der ambulanten Pflege u
 
 Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
+Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
+Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
+Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
 Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
 § 8d Abs. 2 Ziff. 3 in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
-§ 8d Abs. 2 Ziff. 4 in der Fassung des RRB vom 12. 2. 2019 (in Kraft seit 1. 1. 2018, publiziert am 16. 2. 2019). Aus softwaretechnischen Grün den als formlose Änderung eingefügt.
+Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021
 § 8e eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
 Aufgehoben am 2. April 2019, in Kraft seit 1. Januar 2019 (KB 06.04.2019)
 Aufgehoben am 2. April 2019, in Kraft seit 1. Januar 2019 (KB 06.04.2019)
