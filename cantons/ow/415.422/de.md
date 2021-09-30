@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.422"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2020-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/415.422/versions/1433/show_as_json"
+version: "2021-10-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/415.422/versions/1534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung der Hochschule Luzern, FH Zentralschweiz
 
 (PVo-HSLU)
 
-vom 06.07.2016 (Stand 01.09.2020)
+vom 06.07.2016 (Stand 01.10.2021)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Dieser Personalverordnung unterstehen die Dozierenden sowie die Assistierenden und wissenschaftlichen Mitarbeitenden der Hochschule Luzern.
 
-<sup>2</sup> Die Artikel 2–7, 12–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden. \*
+<sup>2</sup> Die Artikel 2-7, 12-14, 17-19, 21, 21a, 23 und 23a gelten zusätzlich für die technischen und administrativen Mitarbeitenden. \*
 
 ###### Art. 2 Verhältnis zum kantonalen Personalrecht
 
@@ -194,6 +194,12 @@ beschliesst:
 
 <sup>3</sup> Die Mitarbeitenden sind verpflichtet, auf geistiges Eigentum Dritter, welches sie im Rahmen ihrer Tätigkeit verwenden, hinzuweisen
 
+###### Art. 21a \* Massnahmen zum Schutz der Mitarbeitenden im Zusammenhang mit COVID-19
+
+<sup>1</sup> Die Fachhochschulleitung kann für Mitarbeitende im Zusammenhang mit der Bekämpfung der Covid-19-Epidemie die Teilnahme an repetitiven Pool-Tests anordnen. Die vorgesetzte Person oder die zuständige HR-verantwortliche Person darf die Teilnahme überprüfen. Das Ergebnis der Überprüfung darf einzig zur Umsetzung von angemessenen Schutzmassnahmen verwendet werden.
+
+<sup>2</sup> Für Mitarbeitende, welche in zertifikatspflichtigen Lehrveranstaltungen tätig sind, kann die Fachhochschulleitung das Vorliegen eines gültigen Covid-Zertifikats (3G: «getestet», «geimpft», «genesen») anordnen. Allfällige Testkosten werden übernommen. Die Überprüfung der Zertifikate darf an Dritte delegiert werden. Wenn möglich ist das datenminimierte Zertifikat ohne Gesundheitsdaten («Zertifikat Light») zu benutzen.
+
 # 6. SCHLUSSBESTIMMUNGEN
 
 ###### Art. 22 Übergangsbestimmung für befristete Arbeitsverhältnisse
@@ -204,6 +210,10 @@ beschliesst:
 
 <sup>1</sup> Ist im Zeitpunkt des Inkrafttretens der Artikel 13 und 15 die Höchstgrenze des übertragbaren positiven Arbeitszeitsaldos überschritten, muss der Abbau oder Ausgleich auf das zulässige Maximum für Assistierende, wissenschaftliche, technische und administrative Mitarbeitende bis spätestens 31. Dezember 2017 und für Dozierende bis spätestens 31. August 2018 erfolgen.
 
+###### Art. 23a \* Befristung Massnahmen zum Schutz der Mitarbeitenden im Zusammenhang mit COVID-19
+
+<sup>1</sup> Artikel 21a tritt am 1. Oktober 2021 in Kraft und gilt längstens bis zum 24. Januar 2022. Wird die Zertifikatspflicht für Arbeitnehmerinnen und Arbeitnehmern nach Artikel 25 Absätze 2bis und 2ter der Covid-19-Verordnung besondere Lage (SR 818.101.26) vom Bundesrat früher aufgehoben, entfällt Artikel 21a auf denselben früheren Zeitpunkt.
+
 ###### Art. 24 Aufhebung bisheriges Recht
 
 <sup>1</sup> Die Personalverordnung der Hochschule Luzern vom 14. Dezember 2012[^5] wird aufgehoben.
@@ -212,7 +222,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 1. September 2016 in Kraft. Sie ist zu veröffentlichen.
 
-**,Informationen zum Erlass**
+**Informationen zum Erlass**
 
 Ursprüngliche Fundstelle: OGS 2016, 47
 
@@ -225,6 +235,7 @@ Die Zwischentitel wurden aus technischen Gründen umnummeriert.
 geändert durch:
 
 - Nachtrag vom 8. Mai 2020, in Kraft seit 1. September 2020 (OGS 2020, 21)
+- Nachtrag vom 1. Oktober 2021, in Kraft seit 1. Oktober 2021, befristet bis längstens 14. Februar 2021 (siehe Art. 23a; OGS 2021, 32)
 
 OGS 2016, 47
 
@@ -240,6 +251,9 @@ OGS 2016, 47
 | 08.05.2020 | 01.09.2020 | Art. 12 Abs. 4 | eingefügt | OGS 2020, 21 |
 | 08.05.2020 | 01.09.2020 | Art. 18 | Titel geändert | OGS 2020, 21 |
 | 08.05.2020 | 01.09.2020 | Art. 18 Abs. 1 | geändert | OGS 2020, 21 |
+| 01.10.2021 | 01.10.2021 | Art. 1 Abs. 2 | geändert | OGS 2021, 32 |
+| 01.10.2021 | 01.10.2021 | Art. 21a | eingefügt | OGS 2021, 32 |
+| 01.10.2021 | 01.10.2021 | Art. 23a | eingefügt | OGS 2021, 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -247,12 +261,15 @@ OGS 2016, 47
 |---|---|---|---|---|
 | Erlass | 06.07.2016 | 01.09.2016 | Erstfassung | OGS 2016, 47 |
 | Art. 1 Abs. 2 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
+| Art. 1 Abs. 2 | 01.10.2021 | 01.10.2021 | geändert | OGS 2021, 32 |
 | Art. 12 Abs. 1 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
 | Art. 12 Abs. 2 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
 | Art. 12 Abs. 3 | 08.05.2020 | 01.09.2020 | eingefügt | OGS 2020, 21 |
 | Art. 12 Abs. 4 | 08.05.2020 | 01.09.2020 | eingefügt | OGS 2020, 21 |
 | Art. 18 | 08.05.2020 | 01.09.2020 | Titel geändert | OGS 2020, 21 |
 | Art. 18 Abs. 1 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
+| Art. 21a | 01.10.2021 | 01.10.2021 | eingefügt | OGS 2021, 32 |
+| Art. 23a | 01.10.2021 | 01.10.2021 | eingefügt | OGS 2021, 32 |
 
 [^1]: GDB 415.42
 [^2]: SRL Nr. 51
