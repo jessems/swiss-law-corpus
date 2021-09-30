@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188583/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/238169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14094"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur eidgenössischen
 Umweltschutzgesetzgebung
-vom 13. Dezember 2011 (Stand 1. Juni 2020)
+vom 13. Dezember 2011 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -169,7 +169,6 @@ Die politischen Gemeinden vollziehen die Vorschriften zum Schutz vor Erschütter
 6
 
 Der Kanton unterstützt die politischen Gemeinden fachlich.
-
 SR 814.012.
 
 3
@@ -238,7 +237,8 @@ Art. 14
 Interventionsstufe 1
 a) Auslösung
 
-Das Baudepartement löst in Absprache mit den Nachbarkantonen die Interventionsstufe 1 aus, wenn:
+Das Bau- und Umweltdepartement löst in Absprache mit den Nachbarkantonen
+die Interventionsstufe 1 aus, wenn:*
 a) wenigstens zwei Standorte des Ostschweizer Immissionsmessnetzes 24Stunden-Mittelwerte über 100 µg/m³ Feinstaub (PM10) verzeichnen;
 b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 1
@@ -247,7 +247,7 @@ Art. 15
 
 b) Massnahmen
 
-Das Baudepartement ordnet an:
+Das Bau- und Umweltdepartement ordnet an:*
 a) Signalisation von Tempo 80 auf Autobahnen und -strassen, gekoppelt mit einem Überholverbot für schwere Nutzfahrzeuge (LKW);
 b) Betriebsverbot für mit Feststoff befeuerte Zweitheizungen, wie Cheminées
 und Cheminéeöfen. Ausgenommen sind Anlagen mit Filtern zur Feinstaubreduktion;
@@ -263,7 +263,8 @@ Art. 16
 Interventionsstufe 2
 a) Auslösung
 
-Das Baudepartement löst in Absprache mit den Nachbarkantonen die Interventionsstufe 2 aus, wenn:
+Das Bau- und Umweltdepartement löst in Absprache mit den Nachbarkantonen
+die Interventionsstufe 2 aus, wenn:*
 a) wenigstens zwei Standorte des Ostschweizer Immissionsmessnetzes 24Stunden-Mittelwerte über 150 µg/m³ Feinstaub (PM10) verzeichnen;
 b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 1
@@ -272,7 +273,7 @@ Art. 17
 
 b) Massnahmen
 
-Das Baudepartement ordnet an:
+Das Bau- und Umweltdepartement ordnet an:*
 a) Fortdauer der mit Interventionsstufe 1 angeordneten Massnahmen;
 b) Einsatzverbot für dieselbetriebene Baumaschinen ohne Partikelfilter;
 c) Einsatzverbot für dieselbetriebene land- und forstwirtschaftliche Geräte, Maschinen und Fahrzeuge in Wald und Flur ohne Partikelfilter.
@@ -289,7 +290,8 @@ Art. 18
 
 Aufhebung der Massnahmen
 
-Das Baudepartement hebt die Massnahmen in Absprache mit den Nachbarkantonen vollständig auf, wenn:
+Das Bau- und Umweltdepartement hebt die Massnahmen in Absprache mit den
+Nachbarkantonen vollständig auf, wenn:*
 a) die gemessenen Immissionen aller Standorte des Ostschweizer Immissionsmessnetzes den 24-Stunden-Mittelwert für Feinstaub (PM10) von 50 µg/m³
 wieder einhalten;
 b) für die nächsten Tage keine neue Belastungssituation zu erwarten ist.
@@ -299,16 +301,16 @@ Art. 19
 
 Information von Bevölkerung und Behörden
 
-Das Baudepartement informiert Bevölkerung und Behörden über angeordnete
-und aufgehobene Massnahmen.
+Das Bau- und Umweltdepartement informiert Bevölkerung und Behörden über
+angeordnete und aufgehobene Massnahmen.*
 1
 
 Art. 20
 
 Vorbereitungsmassnahmen
 
-Das Baudepartement trifft Vorbereitungsmassnahmen mit den Nachbarkantonen
-und arbeitet mit diesen zusammen.
+Das Bau- und Umweltdepartement trifft Vorbereitungsmassnahmen mit den
+Nachbarkantonen und arbeitet mit diesen zusammen.*
 1
 
 Art. 21
@@ -477,6 +479,13 @@ Art. 10, Abs. 1
 Art. 11, Abs. 1
 Art. 12, Abs. 1
 Art. 13, Abs. 1
+Art. 14, Abs. 1
+Art. 15, Abs. 1
+Art. 16, Abs. 1
+Art. 17, Abs. 1
+Art. 18, Abs. 1
+Art. 19, Abs. 1
+Art. 20, Abs. 1
 Art. 22
 Art. 22, Abs. 1
 Art. 22, Abs. 2
@@ -500,6 +509,13 @@ geändert
 Artikeltitel geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -568,6 +584,13 @@ Vollzugsbeginn
 2020-044
 2020-044
 2020-044
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
 2020-044
 
 27.09.2016
@@ -576,6 +599,13 @@ Vollzugsbeginn
 26.05.2020
 26.05.2020
 26.05.2020
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
 26.05.2020
 
 01.11.2016
@@ -584,6 +614,13 @@ Vollzugsbeginn
 01.06.2020
 01.06.2020
 01.06.2020
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 01.06.2020
 
 2020-044
@@ -616,12 +653,18 @@ Vollzugsbeginn
 
 01.07.2017
 
+9
+
+672.11
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 13.12.2011
 24.11.2015
 27.09.2016
 27.09.2016
+16.05.2017
+16.05.2017
+16.05.2017
 16.05.2017
 
 Vollzugsbeginn
@@ -630,6 +673,9 @@ Vollzugsbeginn
 01.11.2016
 01.11.2016
 01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Bestimmung
 Erlass
@@ -637,35 +683,6 @@ Art. 6, Abs. 1, e)
 Gliederungstitel 1.3.
 Art. 9a
 Art. 1, Abs. 1
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-eingefügt
-geändert
-
-nGS-Fundstelle
-47–22
-2016-014
-2016-096
-2016-096
-2017-041
-
-9
-
-672.11
-Erlassdatum
-16.05.2017
-16.05.2017
-16.05.2017
-
-Vollzugsbeginn
-01.07.2017
-01.07.2017
-01.07.2017
-
-Bestimmung
 Art. 2, Abs. 1
 Art. 2a
 Art. 3
@@ -739,9 +756,38 @@ Art. 24
 Art. 26, Abs. 3
 Anhang 1
 
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+
+Art. 14, Abs. 1
+Art. 15, Abs. 1
+Art. 16, Abs. 1
+Art. 17, Abs. 1
+Art. 18, Abs. 1
+Art. 19, Abs. 1
+Art. 20, Abs. 1
+
 10
 
 Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 eingefügt
 Artikeltitel geändert
@@ -762,8 +808,20 @@ geändert
 aufgehoben
 geändert
 Name und Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+47–22
+2016-014
+2016-096
+2016-096
+2017-041
 2017-041
 2017-041
 2017-041
@@ -784,6 +842,13 @@ nGS-Fundstelle
 2020-044
 2020-044
 2020-044
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
 
 672.11
 Anhang 1
