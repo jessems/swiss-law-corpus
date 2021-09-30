@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.2"
 title: "Arrêté fixant la liste des hôpitaux admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal))"
 lang: "fr"
-version: "2020-07-06"
-source: "https://www.lexfind.ch/tolv/190952/fr"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/226258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11780"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ l'assurance obligatoire des soins (loi fédérale sur
 l'assurance-maladie (LAMal))
 
 Etat au
-6 juillet 2020
+1er octobre 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -33,10 +33,9 @@ cantonaux de la santé (CDS) sur la planification hospitalière, du 14 mai 2009;
 vu le rapport du Conseil d'Etat concernant la planification hospitalière
 neuchâteloise 2016, 1ère partie: évaluation des besoins, du 29 octobre 2014;
 vu l'arrêté fixant les conditions à remplir pour un hôpital pour figurer sur la liste
-hospitalière cantonale pour les années 2016 et suivantes, du 17 décembre
-2014, et le rapport explicatif y relatif du Conseil d'Etat concernant la
-planification hospitalière neuchâteloise 2016, 2ème partie: conditions-cadres,
-du même jour;
+hospitalière cantonale pour les années 2016 et suivantes, du 17 décembre 2014,
+et le rapport explicatif y relatif du Conseil d'Etat concernant la planification
+hospitalière neuchâteloise 2016, 2ème partie: conditions-cadres, du même jour;
 vu le rapport du Conseil d'Etat concernant la planification hospitalière
 neuchâteloise 2016, 3ème partie: liste hospitalière cantonale, du 28 septembre
 2015;
@@ -47,8 +46,8 @@ arrête:
 
 But
 
-Article premier Le présent arrêté fixe la liste des hôpitaux admis à pratiquer
-à charge de l'assurance obligatoire des soins.
+Article premier Le présent arrêté fixe la liste des hôpitaux admis à pratiquer à
+charge de l'assurance obligatoire des soins.
 
 Soins somatiques
 aigus
@@ -58,6 +57,7 @@ soins somatiques aigus:
 – Réseau hospitalier neuchâtelois (RHNe), à Neuchâtel;
 – Hôpital de la Providence (Neuchâtel) et Clinique Montbrillant (La Chaux-deFonds), Swiss Medical Network Hospitals SA (SMNH), à Fribourg;
 – Maison de naissance Tilia (TILIA), à Neuchâtel;
+
 FO 2015 No 39
 1) RS 832.10
 2) RSN 800.1
@@ -126,7 +126,7 @@ Il est dépourvu d’effet suspensif.
 Abrogation
 
 Art. 8 L'arrêté fixant la liste des hôpitaux neuchâtelois admis à pratiquer à
-charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-
+charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie
 
 6)
 7)
@@ -139,16 +139,16 @@ Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 2
 
 821.121.2
-maladie (LAMal)), du 21 décembre 20119) et l'arrêté fixant la liste des hôpitaux
-sis en dehors du canton de Neuchâtel, du 21 décembre 201110), sont abrogés.
+(LAMal)), du 21 décembre 20119) et l'arrêté fixant la liste des hôpitaux sis en
+dehors du canton de Neuchâtel, du 21 décembre 201110), sont abrogés.
 Entrée en vigueur
 
 Art. 9 Le présent arrêté entre en vigueur le 1er janvier 2016.
 
 Publication
 
-Art. 11 Le présent arrêté est publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Art. 11 Le présent arrêté est publié dans la Feuille officielle et inséré au Recueil
+de la législation neuchâteloise.
 
 9)
 10)
@@ -206,7 +206,6 @@ HNO1.3.1
 
 Neurochirurgie
 
-Neurologie
 11)
 
 HNO1.3.2
@@ -224,14 +223,6 @@ Neurochirurgie crânienne
 Neurochirurgie spécialisée
 Neurochirurgie spinale
 Neurochirurgie périphérique
-
-NEU1
-
-Neurologie
-
-Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
-
-4
 
 INSEL
 
@@ -281,7 +272,6 @@ Liste hospitalière pour les soins somatiques aigus, valable dès le 1er janvier
 1
 
 *
-
 
   
   
@@ -290,12 +280,23 @@ Liste hospitalière pour les soins somatiques aigus, valable dès le 1er janvier
 
  
 
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat et A du 14 septembre 2022 (FO 2022 N° 37) avec effet rétroactif au 17 septembre 2021, date de la
+décision du Tribunal administratif fédéral
+
+4
+
 821.121.2
-*
+NEU1
+
+Neurologie
+
+
 
 NEU2
 
 Tumeur maligne secondaire du système nerveux
+
+*
 
 NEU2.1
 NEU3
@@ -377,7 +378,10 @@ Affections myéloprolifératives et syndromes myélodysplasiques
 
 HAE4
 
-Transplantation autologue de cellules souches hématopoïétiques
+Transplantation autologue de cellules souches
+hématopoïétiques
+
+Neurologie
 
 Ophthalmologie
 
@@ -385,8 +389,51 @@ Hématologie
 
 HAE1.1
 
-HAE5
-Vaisseaux
+
+
+
+
+
+
+  
+
+
+
+
+
+
+1
+1
+1
+1
+
+ 
+-
+
+1
+1
+
+-
+
+-
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+5
+
+821.121.2
 
 GEF1
 
@@ -394,51 +441,8 @@ Transplantation allogénique de cellules souches
 hématopoïétiques (CIMHS)
 Chirurgie vasculaire périphérique (artérielle)
 
-
-
-
-  
-
-
-
 
 
-
-
-*1
-*1
-*1
-*1
-
- 
--
-
-*1
-*1
-
--
-
--
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-5
-
-821.121.2
 ANG1
 
 Interventions sur les vaisseaux périphériques (artérielles)
@@ -465,8 +469,8 @@ Interventions sur les vaisseaux intracrâniens (interventions
 
 RAD1
 
-Radiologie interventionnelle (ou seulement diagnostique pour les
-vaisseaux)
+Radiologie interventionnelle (ou seulement diagnostique pour
+les vaisseaux)
 
 
 
@@ -498,6 +502,9 @@ Chirurgie cardiaque et chirurgie vasculaire avec machine cœurpoumons (sans chir
 
 
 
+HAE5
+Vaisseaux
+
 GEF4
 ANG4
 
@@ -513,6 +520,15 @@ KAR1.1
 KAR1.1.1
 KAR1.2
 KAR1.3
+Néphrologie
+
+NEP1
+
+Urologie
+
+URO1
+
+6
 
 Chirurgie coronarienne (PAC)
 Chirurgie cardiaque congénitale complexe
@@ -525,6 +541,10 @@ Cardiologie interventionnelle (interventions spéciales)
 Electrophysiologie (ablations)
 Défibrillateur implantable (ICD) / Pacemaker biventriculaire
 (CRT)
+Néphrologie (défaillance rénale aiguë et insuffisance rénale
+chronique terminale)
+Urologie sans titre de formation approfondie ‘Urologie
+opératoire'
 
   
   
@@ -534,43 +554,8 @@ Défibrillateur implantable (ICD) / Pacemaker biventriculaire
 
 
 
-
-Néphrologie
-
-NEP1
-
-Néphrologie (défaillance rénale aiguë et insuffisance rénale
-chronique terminale)
-
-* *
-
-Urologie
-
-URO1
-
-Urologie sans titre de formation approfondie ‘Urologie opératoire'
-
-1
-
-URO1.1
-
-Urologie avec titre de formation approfondie ‘Urologie opératoire'
-
-1
-
-URO1.1.1
-
-Prostatectomie radicale
-
-1
-
-URO1.1.2
-
-Cystectomie radicale
-
-*1
-
-6
+* 
+1 1
 
 
 
@@ -588,11 +573,27 @@ Cystectomie radicale
   
 
 821.121.2
+URO1.1
+
+Urologie avec titre de formation approfondie ‘Urologie
+opératoire'
+
+1 1
+
+URO1.1.1
+
+Prostatectomie radicale
+
 1
+
+URO1.1.2
+
+*1
 
 URO1.1.4
 URO1.1.5
 
+Cystectomie radicale
 Chirurgie complexe des reins (néphrectomie pour tumeur et
 résection partielle du rein)
 Surrénalectomie isolée
@@ -628,6 +629,10 @@ Polysomnographie
 
 
 
+THO1
+
+
+
 THO1.2
 TPL1
 TPL2
@@ -649,27 +654,17 @@ Transplantations rénales (CIMHS)
 Transplantations intestinales
 Transplantation de rate
 
-
-
 BEW1
 BEW2
 BEW3
 BEW4
 BEW5
-BEW6
-BEW7
-BEW8
-BEW8.1
 
 Chirurgie de l'appareil locomoteur
 Orthopédie
 Chirurgie de la main
 Arthroscopie de l'épaule et du coude
 Arthroscopie du genou
-Reconstruction de membres supérieurs
-Reconstruction de membres inférieurs
-Chirurgie de la colonne vertébrale
-Chirurgie spécialisée de la colonne vertébrale
 
 URO1.1.3
 
@@ -677,13 +672,12 @@ Pneumologie
 
 Chirurgie thoracique
 
-THO1
 THO1.1
-
 Transplantations
 
 Orthopédie
 
+1
 1
 1
 
@@ -707,15 +701,17 @@ Orthopédie
 
  
  
-1 *1
-1 *1
-1 *1
-1 *1
-1 *1
-1 *1
-1 *1
-1 *1
-  
+1
+1
+1
+1
+1
+
+1
+1
+1
+1
+1
 
 7
 
@@ -726,9 +722,25 @@ Gynécologie
 
 Obstétrique
 
+BEW6
+BEW7
+BEW8
+BEW8.1
+BEW9
+BEW10
+BEW11
+
+Reconstruction de membres supérieurs
+Reconstruction de membres inférieurs
+Chirurgie de la colonne vertébrale
+Chirurgie spécialisée de la colonne vertébrale
 Tumeurs osseuses
 Chirurgie du plexus
 Réimplantations
+
+1 1
+1 1
+1 1
 
 RHE1
 RHE2
@@ -764,9 +776,11 @@ Néoplasmes malins de la glande mammaire
 1
 
 PLC1
-GEBH
 
 Interventions liées à la transsexualité
+
+GEBH
+
 Maisons de naissance (à partir de la 37e sem.)
 Soins de base en obstétrique (à partir de la 34e semaine et >=
 2000g)
@@ -776,6 +790,11 @@ GEB1
 Nouveau-nés
 
 8
+
+
+
+
+
 
 *
 
@@ -792,8 +811,8 @@ Obstétrique spécialisée
 
 NEO1
 
-Soins de base aux nouveau-nés (dès âge gestationnel 34 0/7 SA
-et PN 2000g)
+Soins de base aux nouveau-nés (dès âge gestationnel 34 0/7
+SA et PN 2000g)
 
 
 
@@ -802,29 +821,21 @@ NEO1.1
 Néonatologie (dès âge gestationnel 32 0/7 SA et PN 1250g)
 
 
-*
-
-ONK1
-RAO1
-NUK1
-UNF1
 
 Néonatologie spécialisée (dès âge gestationnel 28 0/7 SA et PN
 1000g)
 Néonatologie très spécialisée (âge gestationnel <28 0/7 SA et
-PN <1000g)
-Oncologie
-Radio-oncologie
-Médecine nucléaire
-Chirurgie d’urgence (polytraumatismes)
-
-UNF1.1
-
-Chirurgie d’urgence spécialisée (traumatismes cranio-cérébraux)
-
 NEO1.1.1.1
+PN <1000g)
+ONK1
+Oncologie
+RAO1
+Radio-oncologie
 
-Traumatismes graves
+
+
+
+
 
 
 
@@ -834,26 +845,22 @@ NEO1.1.1
 
 (Radio-)oncologie
 
-  
-  
- 
 
-
-BEW9
-BEW10
-BEW11
+
+
+
 
 
 
   
 
   
-  
 
+*
+
+  
 
 *
-
-
 
 
 
@@ -861,15 +868,19 @@ BEW11
 
 
 
-
-  
 
 821.121.2
 
-Domaines pluridisciplinaires
+Traumatismes graves
+
+
+
 
 UNF2
 
+Médecine nucléaire
+Chirurgie d’urgence (polytraumatismes)
+Chirurgie d’urgence spécialisée (traumatismes craniocérébraux)
 Brûlures étendues (CIMHS)
 
 KINM
@@ -883,21 +894,30 @@ Chirurgie pédiatrique
 
 
 
-GER
+
+
 
 Centre de compétence en gériatrie aiguë
 
 
 
 
-
+
+NUK1
+UNF1
+UNF1.1
+
+Domaines pluridisciplinaires
+
+GER
+
+  
 
 
 
 
 
   
-
 
 * mandat attribué sous conditions
 1 mandat attribué avec une limitation des volumes d'activité
@@ -911,45 +931,36 @@ Réadaptation musculo-squelettique
 
 
 
-Réadaptation neurologique
-
 CSP
 
 REHAB
 
 BET
-
-
-
-
-
-Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
-
-10
 
 HJU
-
-
-
-* mandat attribué sous conditions
-
-12)
-
-
-
-*
-
-Réadaptation paraplégique et tétraplégique
-Réadaptation générale et polyvalente
-gériatrique
 
 CRR
 
 
 
 
+
+
 Réadaptation cardiovasculaire
 Réadaptation pulmonaire
+
+* *
+
+Réadaptation neurologique
+
+
+
+
+
+
+Réadaptation paraplégique et tétraplégique
+Réadaptation générale et polyvalente
+gériatrique
 
 NMT
 
@@ -962,10 +973,21 @@ RHNe
 Liste hospitalière pour les soins de réadaptation et les soins palliatifs,
 valable dès le 1er janvier 201612)
 
+
+
 
 
  
 
+
+* mandat attribué sous conditions
+
+12)
+
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat et A du 19 mai 2021 (FO
+2021 N° 20) avec effet au 1er octobre 2021
+
+10
 
 821.121.2
 Annexe 3
