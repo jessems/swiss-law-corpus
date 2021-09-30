@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.4"
 title: "Organisationsverordnung der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/133399/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/210534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23775"
 format: "pdf"
 ---
@@ -37,11 +37,12 @@ der Direktion vorbehalten sind.
 § 2. 1 Die Direktion gliedert sich in folgende Verwaltungseinheiten: Gliederung
 der Direktion
 a. Generalsekretariat,
-b. Ämter: Amt für Verkehr (AFV) und Amt für Wirtschaft und Arbeit
-(AWA).
+12
+b. Ämter: Amt für Mobilität (AFM) und Amt für Wirtschaft und
+Arbeit (AWA).
 2 Die Direktion des Zürcher Verkehrsverbundes (ZVV) ist administrativ angegliedert.
 
-1. 7. 13 - 81
+1. 1. 22 - 115
 
 1
 
@@ -93,11 +94,10 @@ Organisationsverordnung der Volkswirtschaftsdirektion
 
 e. leitet die direktionsinternen Koordinationsgremien in den Querschnittbereichen,
 f. übt die Aufsicht in den der Volkswirtschaftsdirektion von der Rechtsordnung zugewiesenen Sachgebieten aus.
-2 Das Generalsekretariat gliedert sich in Fachstelle für grenzüberschreitende Zusammenarbeit (FGZ), Fach- und Rechtsdienst (FRD),
-Finanzen und Controlling (F&C), Informatik (VDI), Kommunikation
-(KOM) und Personal (PER). Deren Leiterinnen oder Leiter bilden
-zusammen mit der Generalsekretärin oder dem Generalsekretär die
-Geschäftsleitung des Generalsekretariats.10
+2 Das Generalsekretariat gliedert sich in die Abteilungen Fach- und
+Rechtsdienst, Finanzen und Controlling, Digitalisierung Information
+und Logistik, Kommunikation und Personal. Deren Leiterinnen und
+Leiter bilden zusammen mit der Generalsekretärin oder dem Generalsekretär die Geschäftsleitung des Generalsekretariats.12
 § 6. 1 Die Generalsekretärin oder der Generalsekretär unter- Generalstützt die Direktionsvorsteherin oder den Direktionsvorsteher, leitet sekretärin oder
 das Generalsekretariat und koordiniert die direktionsinterne sowie die Generalsekretär
 direktionsübergreifende Zusammenarbeit. Sie oder er wird durch das
@@ -122,7 +122,7 @@ direktionsinternen Projekten und Arbeitsgruppen.
 4 Sie oder er kann ihrer oder seiner Stellvertretung im Einvernehmen mit der Direktionsvorsteherin oder dem Direktionsvorsteher
 eigene Aufgaben zur selbstständigen Erledigung übertragen.
 
-1. 7. 13 - 81
+1. 1. 22 - 115
 
 3
 
@@ -138,32 +138,17 @@ Generalsekretärin oder
 stellvertretender
 Generalsekretär
 
-§ 7. Die stellvertretende Generalsekretärin oder der stellvertretende Generalsekretär leitet den Fach- und Rechtsdienst (FRD), übernimmt von der Generalsekretärin oder dem Generalsekretär nach
-Absprache feste Stellvertretungsaufgaben und vertritt die Generalsekretärin oder den Generalsekretär bei deren oder dessen Verhinderung oder Abwesenheit.
-
-Fachstelle
-für grenzüberschreitende
-Zusammenarbeit (FGZ)
-
-§ 8. Die Fachstelle für grenzüberschreitende Zusammenarbeit
-erfüllt insbesondere folgende Aufgaben:10
-a. Kompetenzzentrum für europarechtliche und -politische Fragen,
-b. Führungsunterstützung direktionsintern bei Kontakten auf Direktionsebene mit dem Bund, den Kantonen, den Regionen und dem
-Ausland,
-c. Vertretung der grenzüberschreitenden Interessen des Kantons Zürich im Flughafendossier auf Fachebene,
-d. systematische Beobachtung der gesellschaftlichen, rechtlichen und
-politischen Entwicklungen in Europa, soweit sie die Direktion betreffen,
-e. Vertretung der Interessen des Kantons Zürich im Europa Institut
-Zürich (EIZ),
-f. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
-direktionsinternen Projekten und Arbeitsgruppen.
+§ 7.12 Die stellvertretende Generalsekretärin oder der stellvertretende Generalsekretär leitet den Fach- und Rechtsdienst sowie das Sekretariat des Generalsekretariats, übernimmt von der Generalsekretärin
+oder dem Generalsekretär nach Absprache feste Stellvertretungsaufgaben und vertritt die Generalsekretärin oder den Generalsekretär bei
+deren bzw. dessen Verhinderung oder Abwesenheit.
+§ 8.13
 
 Fach- und
 Rechtsdienst
 (FRD)
 
-§ 9. 1 Der Fach- und Rechtsdienst erfüllt insbesondere folgende
-Aufgaben:
+§ 9. 1 Die Abteilung Fach- und Rechtsdienst erfüllt insbesondere
+folgende Aufgaben:12
 a. formelle und materielle Vorprüfung der Direktionsgeschäfte,
 b. systematische Beobachtung der gesellschaftlichen, rechtlichen und
 politischen Entwicklungen, soweit sie die Direktion betreffen,
@@ -177,40 +162,45 @@ direktionsinternen Projekten und Arbeitsgruppen.
 die Sachbearbeitung zuständigen Person anfechtbare Verfügungen in
 den Aufgabenbereichen gemäss Abs. 1 lit. d im Namen der Direktion.
 Prozessleitende Anordnungen von untergeordneter Bedeutung unterzeichnen die Sachbearbeitenden im Namen der Direktion.
+3 Die einzelnen Politikfelder werden durch Fachreferentinnen oder
+Fachreferenten betreut. Diese gewährleisten den Informationsaustausch
+zwischen den Ämtern und der Direktion. Sie beraten, erteilen Auskünfte, geben Empfehlungen ab, bearbeiten Direktionsgeschäfte mit
+Schnittstellen zu mehreren Verwaltungseinheiten sowie Rekurse.
+
+Finanzen und
+Controlling
+(F&C)
+
+§ 10.12 1 Die Abteilung Finanzen und Controlling erfüllt insbesondere folgende Aufgaben:
+a. Koordination des Rechnungswesens und des Controllings auf Stufe
+Direktion,
+b. Führung des Rechnungswesens für das Generalsekretariat,
+c. Beratung und fachliche Unterstützung der Direktionsvorsteherin
+oder des Direktionsvorstehers sowie der Verwaltungseinheiten in
+finanzrechtlichen und finanzpolitischen Fragen,
 4
 
 Organisationsverordnung der Volkswirtschaftsdirektion
 
 172.110.4
 
-3 Die einzelnen Politikfelder werden durch Fachreferentinnen oder
-Fachreferenten betreut. Diese gewährleisten den Informationsaustausch
-zwischen den Ämtern und der Direktion. Sie beraten, erteilen Auskünfte, geben Empfehlungen ab, bearbeiten Direktionsgeschäfte mit
-Schnittstellen zu mehreren Verwaltungseinheiten sowie Rekurse.
-
-§ 10. 1 Finanzen und Controlling erfüllt insbesondere folgende Finanzen und
-Controlling
-Aufgaben:
-(F&C)
-a. Koordination des Rechnungswesens und des Controllings auf Stufe
-Direktion,
-b. Führung des Rechnungswesens für das Generalsekretariat,
-c. Beratung und fachliche Unterstützung der Direktion in finanzrechtlichen Fragen,
 d. Führungsunterstützung in allen Belangen des Controllings auf
 Direktionsstufe sowie Unterhalt und Weiterentwicklung des Controllingssystems der Direktion einschliesslich eines Führungsinformationssystems im strategischen und operativen Bereich,
-e. Führungsunterstützung in finanzrechtlichen und finanzpolitischen
-Fragen,
-f. Finanzbuchungen,
+e. Koordination, Überprüfung und Berichterstattung im Zusammenhang mit dem Risikomanagement und dem Internen Kontrollsystem
+auf Stufe Direktion,
+13
+f.
 g. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
 direktionsinternen Projekten und Arbeitsgruppen.
 2 Finanzen und Controlling kann für die Aufgabenerfüllung den
 Ämtern Aufträge mit Erledigungsvorgaben erteilen.
-§ 11. 1 Die Kommunikation erfüllt insbesondere folgende Aufga- Kommunikation
+§ 11.12 1 Die Abteilung Kommunikation erfüllt insbesondere fol- Kommunikation
 (KOM)
-ben:
+gende Aufgaben:
 a. Erarbeitung und Umsetzung der Kommunikationsstrategie,
-b. Beratung und Begleitung der Direktionsvorsteherin oder des Direktionsvorstehers in allen Belangen, die mit den Medien zu tun haben,
-einschliesslich Kommunikationsplanung,
+b. Beratung und fachliche Unterstützung der Direktionsvorsteherin
+oder des Direktionsvorstehers in allen Belangen, die mit den Medien
+zu tun haben, einschliesslich Kommunikationsplanung,
 c. Betreuung der Medien (Medienmitteilungen, Sprachregelungen,
 Medienkonferenzen und Mediengespräche, Erstellung eines Pressespiegels),
 d. Verfassen, Koordinieren und Redigieren von Referaten, Grussworten, Artikeln sowie anderen Beiträgen,
@@ -219,8 +209,17 @@ f. Beratung und Unterstützung der Direktion in kommunikativen
 und medialen Angelegenheiten,
 g. Gestaltung und Aktualisierung der Internet- und Intranetseite der
 Direktion,
-
-1. 7. 13 - 81
+h.13
+i. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
+direktionsinternen Projekten und Arbeitsgruppen.
+2 Die Leiterin oder der Leiter ist Kommunikationsbeauftragte bzw.
+Kommunikationsbeauftragter der Direktion. Zur Erfüllung der Aufgaben für die Direktion kann sie oder er den Ämtern Aufträge mit
+Erledigungsvorgaben erteilen.
+§ 12.12 1 Die Abteilung Personal nimmt insbesondere folgende Auf- Personal (PER)
+gaben wahr:
+a. Beratung und fachliche Unterstützung der Direktionsvorsteherin
+oder des Direktionsvorstehers und der Verwaltungseinheiten in personalrechtlichen und personalpolitischen Belangen,
+1. 1. 22 - 115
 
 5
 
@@ -228,16 +227,6 @@ Direktion,
 
 Organisationsverordnung der Volkswirtschaftsdirektion
 
-h. Organisation von internen Anlässen,
-i. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
-direktionsinternen Projekten und Arbeitsgruppen.
-2 Die Leiterin oder der Leiter ist Kommunikationsbeauftragte bzw.
-Kommunikationsbeauftragter der Direktion. Zur Erfüllung der Aufgaben für die Direktion kann sie oder er den Ämtern Aufträge mit
-Erledigungsvorgaben erteilen.
-Personal (PER)
-
-§ 12. 1 Personal erfüllt insbesondere folgende Aufgaben:
-a. Führungsunterstützung in personalrechtlichen und personalpolitischen Belangen,
 b. Entwicklung und Führungsunterstützung bei der Umsetzung der
 Personalmanagementstrategie der Direktion,
 c. Entwicklung und Führungsunterstützung bei der Umsetzung von
@@ -248,33 +237,38 @@ f. Begleitung personalrechtlicher Konflikte einschliesslich Rechtsmittelverfahre
 g. Support für die Personaldienste in der Direktion,
 h. Personaladministration und operatives Personalmanagement für
 das Generalsekretariat,
-i. Unterstützung und Beratung von Führungskräften,
+i. Unterstützung und Beratung von Vorgesetzten,
 j. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
-direktionsinternen Projekten und Arbeitsgruppen.
+direktionsinternen Projekten und Arbeitsgruppen,
+k. Sicherstellung eines einheitlichen Vollzugs der personalrechtlichen
+Bestimmungen.
 2 Die Leiterin oder der Leiter ist Personalbeauftragte bzw. Personalbeauftragter der Direktion. Sie oder er regelt Zuständigkeiten und
 Kompetenzen im Personalbereich in Absprache mit der Direktionsvorsteherin oder dem Direktionsvorsteher schriftlich.
-3 Sie oder er erstattet der Direktionsvorsteherin oder dem Direktionsvorsteher vierteljährlich Bericht über die wesentlichen Geschäftsfälle und holt zu diesem Zweck in der Direktion Informationen ein.
+3 . . .13
+4 Die Zuständigkeiten bei Personalgeschäften werden in einer Direktionsverfügung geregelt.
+Digitalisierung
+Informatik und
+Logistik (DIL)
 
-VD-Informatik
-(VDI)
-
-§ 13. 1 VD-Informatik erfüllt insbesondere folgende Aufgaben:
-a. Gesamtsteuerung der Informatik der Direktion (Organisation der
-Informatikfunktionen, Budgets und Finanzielles, Technik, Hardware, Software, Tools und Informatiksicherheit),
-b. Erbringung, Vermittlung und Verwaltung von operativen Informatikdienstleistungen für die Direktion,
-
+§ 13.12 1 Die Abteilung Digitalisierung Informatik und Logistik
+erfüllt insbesondere folgende Aufgaben:
+a. Gesamtsteuerung der Digitalisierung der Direktion (wie Entwicklung und Pflege der Digitalisierungsstrategie sowie Organisation,
+Information und Kommunikation zur Digitalisierung, Wahrnehmen
+von Vertretungsaufgaben im Zusammenhang mit der Digitalisierung),
+b. Gesamtsteuerung der Informatik der Direktion (wie Entwicklung
+und Pflege der Informatikstrategie, Organisation der Informatikfunktionen und Informatiksicherheit, Controlling der Leistungsvereinbarung mit dem Amt für Informatik),
+c. Koordination der Logistik der Direktion insbesondere bezüglich
+Raum, Immobilienwesen, Sicherheit und Beschaffung,
+d. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
+direktionsinternen Projekten und Arbeitsgruppen, projektbezogene
+Unterstützung für die Organisationseinheiten der Direktion.
 6
 
 Organisationsverordnung der Volkswirtschaftsdirektion
 
 172.110.4
 
-c. Erbringung und Vermittlung von Informatikdienstleistungen für die
-kantonale Verwaltung im Auftrag des KITT,
-d. Bereitstellung von Büro- und Betriebsräumlichkeiten sowie weiterer Infrastruktur für die Direktion (insbesondere Raum- und Sicherheitskoordination),
-e. Einsitznahme in bzw. Leitung von direktionsübergreifenden und
-direktionsinternen Projekten und Arbeitsgruppen.
-2 VD-Informatik kann für die Aufgabenerfüllung den Ämtern Aufträge mit Erledigungsvorgaben erteilen.
+2 Die Leiterin oder der Leiter der Abteilung Digitalisierung Informatik und Logistik kann für die Aufgabenerfüllung den Ämtern Aufträge mit Erledigungsvorgaben erteilen.
 
 C. Ämter
 § 14. 1 Die Gliederung der Ämter ergibt sich aus Anhang 1.
@@ -302,7 +296,8 @@ b. Unterstellungsverhältnisse und Stellvertretungen,
 c. Delegation von Aufgaben und Entscheidkompetenzen,
 d. Zeichnungsbefugnisse und Kompetenzen der Mitarbeitenden,
 e. Zuständigkeiten für die Kommunikation.
-1. 7. 13 - 81
+
+1. 1. 22 - 115
 
 7
 
@@ -315,30 +310,28 @@ A. Führungsinstrumente der Direktion
 Amtsrapporte
 und Direktionsgespräch ZVV
 
-§ 16. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
-führt mit den Ämtern periodische Rapporte durch. Sie dienen der
-Festlegung der Rahmenbedingungen für die eigenverantwortliche Aufgabenerfüllung der Ämter und beinhalten insbesondere folgende Themenbereiche:
+§ 16.12 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
+führt mit den Ämtern periodische Rapporte durch. Sie dienen der Festlegung der Rahmenbedingungen für die eigenverantwortliche Aufgabenerfüllung der Ämter und beinhalten insbesondere folgende Themenbereiche:
 a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
 b. Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Informationsmanagement und Kommunikation,
-c. Berichterstattung über die Ämter anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht, Personalcontrolling usw.),
+c. Berichterstattung über die Ämter anhand von Führungskennzahlen des Controllings,
 d. Orientierung über wichtige Projekte, Entwicklungen, besondere
-Vorfälle und Personalia aus den Ämtern und ihrem Umfeld.
+Vorfälle und Personalia aus den Ämtern und ihrem Umfeld,
+e. parlamentarische Geschäfte.
 2 Sie oder er führt mit der Direktorin oder dem Direktor des ZVV
-periodische Direktionsgespräche durch. Sie beinhalten insbesondere
-folgende Themen aus dem Zuständigkeitsbereich des ZVV:
+periodische Direktionsgespräche durch. Sie beinhalten insbesondere folgende Themen aus dem Zuständigkeitsbereich des ZVV:
 a. Geschäfte des Verkehrsrats und des ZVV,
 b. strategische und politische Projekte im Bereich Infrastruktur,
 c. Rahmenbedingungen und politisches Umfeld,
 d. parlamentarische Geschäfte,
 e. Geschäfte gemäss Zielvereinbarung zwischen der Direktionsvorsteherin oder dem Direktionsvorsteher mit der Direktorin oder
 dem Direktor des ZVV,
-f. Orientierung über wichtige Projekte, Entwicklungen, besondere
-Vorfälle und Personalia aus den Ämtern und ihrem Umfeld.
+f. Orientierung über wichtige Projekte, Entwicklungen, besondere Vorfälle und Personalia aus seinem Umfeld.
 3 Neben der Direktionsvorsteherin oder dem Direktionsvorsteher
 nehmen die Generalsekretärin oder der Generalsekretär, die Leiterin
 oder der Leiter des Amtes bzw. die Direktorin oder der Direktor ZVV,
-die Fachreferentin oder der Fachreferent sowie nach Bedarf weitere
-Personen teil.
+Vertreterinnen und Vertreter der Abteilungen Fach- und Rechtsdienst
+und Kommunikation sowie nach Bedarf weitere Personen teil.
 4 Die Ämter und der ZVV erstellen rechtzeitig eine Traktandenliste. Sie nehmen die Traktandenwünsche der Direktionsvorsteherin
 oder des Direktionsvorstehers sowie des Generalsekretariats auf. Sie
 übermitteln die Sitzungsunterlagen den Teilnehmenden rechtzeitig. Entscheidungsgrundlagen enthalten einen Antrag und eine Begründung.
@@ -362,28 +355,26 @@ Chef-Gespräche durch.
 2 Die Termine werden für das ganze Jahr frühzeitig festgelegt. Nach
 Bedarf können zusätzliche Besprechungen vereinbart werden.
 § 18. 1 Geschäfte werden zwischen den Verwaltungseinheiten und Dienstweg
-der Direktionsleitung in beide Richtungen in der Regel auf dem
-Dienstweg übermittelt. Er führt über das Generalsekretariat und die
-Leitungen der Verwaltungseinheiten. Die Abläufe werden von der
-Generalsekretärin oder dem Generalsekretär im Einvernehmen mit
-den Verfahrensbeteiligten festgelegt.
+der Direktionsleitung in beide Richtungen auf dem Dienstweg übermittelt. Er führt über das Generalsekretariat und die Leitungen der Verwaltungseinheiten. Die Abläufe werden von der Generalsekretärin oder
+dem Generalsekretär im Einvernehmen mit den Verfahrensbeteiligten
+festgelegt.12
 2 Bei besonderer Dringlichkeit ist die Direktübermittlung an die
 Letztadressatin oder den Letztadressaten zulässig. Die übersprungenen Stufen werden umgehend informiert und mit Kopien bedient.
 3 Wichtige Entscheidungen, insbesondere solche mit wesentlichen
 rechtlichen oder finanziellen Auswirkungen, werden nach dem MehrAugen-Prinzip vorbereitet.
 
 B. Zuständigkeiten
-§ 19. 1 Die folgenden Geschäfte fallen ausschliesslich in die Zu- Zuständigkeit
-ständigkeit der Direktionsvorsteherin oder des Direktionsvorstehers der Direktionsoder
-und im Abwesenheitsfall deren bzw. dessen Stellvertretung im Regie- vorsteherin
-des Direktionsrungsrat:
+§ 19. 1 Die folgenden Geschäfte fallen grundsätzlich in die Zustän- Zuständigkeit
+digkeit der Direktionsvorsteherin oder des Direktionsvorstehers und der Direktionsoder
+im Abwesenheitsfall in die von deren bzw. dessen Stellvertretung im vorsteherin
+des DirektionsRegierungsrat:12
 vorstehers
 a. Verkehr mit dem kantonalen oder eidgenössischen Parlament (einschliesslich Kommissionen),
 b. Verkehr mit Regierungsmitgliedern des Bundes und anderer Kantone,
 c. Verkehr mit den anderen Mitgliedern des Regierungsrates,
 d. Verkehr mit dem Staatsschreiber oder der Staatsschreiberin,
 
-1. 7. 13 - 81
+1. 1. 22 - 115
 
 9
 
@@ -393,8 +384,7 @@ Organisationsverordnung der Volkswirtschaftsdirektion
 
 e. Verkehr mit Verbänden und anderen politisch wichtigen Gremien
 und Organisationen aus dem In- und Ausland,
-f. Verkehr mit den Verwaltungseinheiten, soweit die zu behandelnden Themen den Mitgliedern des Regierungsrates vorbehalten
-sind,
+f. Verkehr mit den Verwaltungseinheiten, soweit die zu behandelnden Themen den Mitgliedern des Regierungsrates vorbehalten sind,
 g. Abschluss von Verträgen mit Abschlussermächtigung des Regierungsrates,
 h. Verfügungen und generelle Anweisungen von besonderer Tragweite an die Verwaltungseinheiten.
 2 Für den ZVV gelten Abs. 1 lit. b, c, d, f und g sinngemäss. Über
@@ -416,16 +406,10 @@ der Direktion getroffen haben, im Namen der Direktion.
 der Vorbereitung des Entscheids beauftragt, trifft die sachlich zuständige Verwaltungseinheit die Anordnungen gemäss § 4 Abs. 1 der Verordnung über das Rekursverfahren vor dem Regierungsrat4 im Namen
 der Direktion.
 
-C. Ausgaben
-Ausgabenkompetenzen
+Verkehrsfonds
 
-§ 21. 1 Die Ausgabenkompetenzen werden wie folgt geregelt
-(vgl. auch Anhang 3):
-a. neue oder gebundene einmalige Ausgaben:
-bis Fr. 250 000:
-Verwaltungseinheiten
-darüber bis 1 Mio. Franken:
-Direktionsvorsteherin oder Direktionsvorsteher
+§ 20 a.11 Die Planung und Bewirtschaftung des Verkehrsfonds erfolgt durch die Direktion des ZVV. Für die Ausgabenkompetenzen betreffend Verpflichtungskredite zulasten des Verkehrsfonds gelten die
+Ausgabenkompetenzen gemäss § 21 analog.
 
 10
 
@@ -433,6 +417,14 @@ Organisationsverordnung der Volkswirtschaftsdirektion
 
 172.110.4
 
+C. Ausgaben
+§ 21. 1 Die Ausgabenkompetenzen werden wie folgt geregelt Ausgabenkompetenzen
+(vgl. auch Anhang 3):
+a. neue oder gebundene einmalige Ausgaben:
+bis Fr. 250 000:
+Verwaltungseinheiten
+darüber bis 1 Mio. Franken:
+Direktionsvorsteherin oder Direktionsvorsteher
 b. neue oder gebundene wiederkehrende Ausgaben:
 bis jährlich Fr. 50 000:
 Verwaltungseinheiten
@@ -464,15 +456,24 @@ Verwaltungseinheiten
 darüber bis 3 Mio. Franken:
 Direktionsvorsteherin oder Direktionsvorsteher
 
-g. Entscheid über die Führung eines Prozesses oder über den Abschluss eines Vergleichs bei einem Streitwert bzw. einer Verpflichtung des Kantons:
-bis Fr. 50 000:
+g.12 Entscheid über die Führung eines Prozesses oder über den Abschluss eines Vergleichs bei einem Streitwert bzw. einer Verpflichtung des Kantons:
+bis Fr. 250 000:
 Verwaltungseinheiten
-darüber bis Fr. 400 000:
+darüber bis 1 Mio. Franken:
 Direktionsvorsteherin oder Direktionsvorsteher
 
 h.8 Für die Zustimmung zu Erwerb und Veräusserung von Grundstücken des Strassenfonds bis 1 Mio. Franken ist das Amt für Verkehr zuständig. Es stellt sicher,
 dass die Zustimmung ab Fr. 500 000 durch die Leiterin oder den Leiter des
 Amtes erfolgt.
+
+1. 1. 22 - 115
+
+11
+
+172.110.4
+
+Organisationsverordnung der Volkswirtschaftsdirektion
+
 2 In die ausschliessliche Zuständigkeit der Direktionsvorsteherin
 oder des Direktionsvorstehers fallen Beteiligungen an Gesellschaften
 bis zu 1 Mio. Franken sowie Übertragungen ins Finanzvermögen oder
@@ -480,14 +481,6 @@ Veräusserungen von nicht mehr benötigten Vermögenswerten des Verwaltungsverm�
 3 Vorbehalten bleiben Ausgabenkompetenzen der Verwaltungseinheiten gemäss Spezialbestimmungen.
 4 Im Abwesenheitsfall wird die Direktionsvorsteherin oder der
 Direktionsvorsteher durch die Generalsekretärin oder den Generalsekretär vertreten.
-
-1. 7. 13 - 81
-
-11
-
-172.110.4
-
-Organisationsverordnung der Volkswirtschaftsdirektion
 
 Regelung der
 Ausgabenkompetenzen in den
@@ -525,22 +518,27 @@ an die Finanzkontrolle weiter.
 4. Teil: Kommunikation und Öffentlichkeitsprinzip
 Grundsatz
 
-§ 26. 1 Die Verwaltungseinheiten nehmen die Öffentlichkeitsarbeit in ihrem Aufgabengebiet vorbehältlich abweichender Bestimmungen in dieser Verordnung selbst wahr. Sie erfüllen und regeln ihre
-Öffentlichkeitsarbeit nach den Vorgaben des Öffentlichkeitsprinzips
-sowie im Rahmen der Leitlinien des Regierungsrates. Die Kommunikation erfolgt aktiv, transparent und sachlich. Die Verwaltungseinheiten informieren die Kommunikationsbeauftragte oder den Kommunikationsbeauftragten der Direktion mündlich und zeitgerecht über
-eingegangene Medienanfragen oder anstehende Öffentlichkeitsarbeiten. Die oder der Kommunikationsbeauftragte kann zur Sicherstellung
-einer kohärenten Kommunikation Weisungen erteilen.
-2 Für Geschäfte von besonderer Tragweite ist die Direktionsvorsteherin oder der Direktionsvorsteher zuständig. Eine Absprache mit der
-oder dem Kommunikationsbeauftragten der Direktion ist deshalb
-zwingend notwendig, wenn Auskünfte:
-a. über das eigene Fachgebiet hinausgehen,
-b. eine politische Komponente beinhalten,
+§ 26. 1 Die Verwaltungseinheiten nehmen die Öffentlichkeitsarbeit
+in ihrem Aufgabengebiet vorbehältlich abweichender Bestimmungen
+in dieser Verordnung selbst wahr. Sie erfüllen und regeln ihre Öffentlichkeitsarbeit nach den Vorgaben des Öffentlichkeitsprinzips sowie im
+Rahmen der Leitlinien des Regierungsrates. Die Kommunikation erfolgt
+aktiv, transparent und sachlich. Die Verwaltungseinheiten informieren
 12
 
 Organisationsverordnung der Volkswirtschaftsdirektion
 
 172.110.4
 
+die Kommunikationsbeauftragte oder den Kommunikationsbeauftragten
+der Direktion zeitgerecht über eingegangene Medienanfragen, welche die
+Direktion und insbesondere die Direktionsvorsteherin oder den Direktionsvorsteher betreffen oder eine politische Komponente haben, sowie
+über anstehende Öffentlichkeitsarbeiten. Der oder die Kommunikationsbeauftragte kann zur Sicherstellung einer kohärenten Kommunikation
+Weisungen erteilen.12
+2 Für Geschäfte von besonderer Tragweite ist die Direktionsvorsteherin oder der Direktionsvorsteher zuständig. Eine Absprache mit der
+oder dem Kommunikationsbeauftragten der Direktion ist deshalb
+zwingend notwendig, wenn Auskünfte:
+a. über das eigene Fachgebiet hinausgehen,
+b. eine politische Komponente beinhalten,
 c. nicht eingeschätzt werden können (politische oder fachliche Bedeutung),
 d. Interviews und grössere Publikationen betreffen,
 e. in Krisensituationen erfolgen.
@@ -550,18 +548,29 @@ den Direktionsvorsteher bzw. in ihrem oder seinem Auftrag. Entsprechende Kontakt
 Direktionsvorsteher weiterzuleiten.
 4 Für die Kommunikation zum Thema «Flughafen» ist die Direktionsvorsteherin oder der Direktionsvorsteher zuständig. Alle diesbezüglichen Anfragen sind an die Kommunikationsbeauftragte oder
 den Kommunikationsbeauftragten weiterzuleiten.
-§ 27. 1 Medienmitteilungen werden durch die Kommunikations- Medienbeauftragte oder den Kommunikationsbeauftragten verfasst oder visiert. mitteilungen
-MedienSie werden über die Kommunikationsabteilung des Regierungsrates und
+§ 27.12 1 Medienmitteilungen der Direktion werden durch die Kom- Medienmunikationsbeauftragte oder den Kommunikationsbeauftragten ver- mitteilungen
+Medienfasst oder freigegeben. Sie werden über die Kommunikationsabteilung und
 konferenzen
-verbreitet.
-2 Medienkonferenzen zu Themen der Volkswirtschaftsdirektion
-werden durch die Kommunikationsbeauftragte oder den Kommunikationsbeauftragten organisiert. Medienkonferenzen zu anderen Themen sind mit der oder dem Kommunikationsbeauftragten vorgängig
-abzusprechen. Über Inhalte und Teilnehmende entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher. Unterlagen für die
-Medienkonferenzen sind eine Woche vor der Konferenz der oder dem
-Kommunikationsbeauftragten zum Visum zuzustellen. Die Einladung
-erfolgt durch die Staatskanzlei.
-§ 28. 1 Logo, Bezeichnung der Verwaltungseinheit, Briefkopf und ErscheinungsSchriftbild sind einheitlich. Ausgenommen sind die Logos der Regio- bild
-nalen Arbeitsvermittlungszentren (RAV).
+des Regierungsrates verbreitet.
+2 Medienkonferenzen zu Themen der Volkswirtschaftsdirektion werden durch die Kommunikationsbeauftragte oder den Kommunikationsbeauftragten organisiert. Medienkonferenzen zu anderen Themen sind
+mit der oder dem Kommunikationsbeauftragten vorgängig abzusprechen.
+Über Inhalte und Teilnehmende entscheidet die Direktionsvorsteherin
+oder der Direktionsvorsteher. Unterlagen für die Medienkonferenzen
+sind vorgängig der oder dem Kommunikationsbeauftragten zuzustellen.
+Die Einladung erfolgt durch die Staatskanzlei.
+
+1. 1. 22 - 115
+
+13
+
+172.110.4
+
+Organisationsverordnung der Volkswirtschaftsdirektion
+
+Erscheinungsbild
+
+§ 28. 1 Logo, Bezeichnung der Verwaltungseinheit, Briefkopf und
+Schriftbild sind einheitlich. Ausgenommen sind die Logos der Regionalen Arbeitsvermittlungszentren (RAV).
 2 Bei der Gestaltung von Internet- und Intranetauftritten sind die
 Vorgaben des Regierungsrates zu beachten.
 3 Präsentationen werden auf der Grundlage von Formatvorlagen
@@ -569,14 +578,6 @@ der Direktion erstellt.
 4 Treten Mitarbeitende in der Öffentlichkeit auf, haben Inhalt und
 Erscheinung ihres Auftritts der Bedeutung der Angelegenheit und der
 Funktion der oder des Mitarbeitenden zu entsprechen.
-
-1. 7. 13 - 81
-
-13
-
-172.110.4
-
-Organisationsverordnung der Volkswirtschaftsdirektion
 
 ZVV
 
@@ -605,13 +606,16 @@ Informationen den Wert von Effekten und Devisen in unvorhersehbarer Weise beeinf
 5. Teil: Schlussbestimmungen
 Umsetzung
 
-§ 31. Die Verwaltungseinheiten erlassen die Regelungen gemäss
-dieser Verordnung bis 31. Dezember 2010. Sie veröffentlichen diese im
-Internet.
+§ 31.12 Die Verwaltungseinheiten erlassen die Regelungen gemäss
+dieser Verordnung und veröffentlichen diese im Internet.
 
-Inkrafttreten
+14
 
-§ 32. Diese Verordnung tritt am 1. Mai 2010 in Kraft. Sie ersetzt
+Organisationsverordnung der Volkswirtschaftsdirektion
+
+172.110.4
+
+§ 32. Diese Verordnung tritt am 1. Mai 2010 in Kraft. Sie ersetzt Inkrafttreten
 alle Weisungen, die Bereiche regeln, die auch in dieser Verordnung
 geregelt werden.
 
@@ -624,23 +628,20 @@ LS 172.1.
 5 LS 611.2.
 6 LS 740.1.
 7 LS 740.4.
+8 Fassung gemäss Vfg. vom 10. März 2011 (OS 66, 356; ABl 2011, 901). In Kraft
+seit 1. Mai 2011.
+9 Eingefügt durch Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In Kraft
+seit 1. Juli 2013.
+10 Fassung gemäss Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In Kraft
+seit 1. Juli 2013.
+11 Eingefügt durch Vfg. vom 23. September 2021 (OS 76, 456; ABl 2021-10-01).
+In Kraft seit 1. Oktober 2021.
+12 Fassung gemäss Vfg. vom 23. September 2021 (OS 76, 456; ABl 2021-10-01).
+In Kraft seit 1. Oktober 2021.
+13 Aufgehoben durch Vfg. vom 23. September 2021 (OS 76, 456; ABl 2021-1001). In Kraft seit 1. Oktober 2021.
 2
 
-14
-
-Organisationsverordnung der Volkswirtschaftsdirektion
-
-172.110.4
-
-8
-
-Fassung gemäss Vfg. vom 10. März 2011 (OS 66, 356; ABl 2011, 901). In Kraft
-seit 1. Mai 2011.
-9 Eingefügt durch Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In
-Kraft seit 1. Juli 2013.
-10 Fassung gemäss Vfg. vom 15. März 2013 (OS 68, 217; ABl 2013-03-28). In
-Kraft seit 1. Juli 2013.
-1. 7. 13 - 81
+1. 1. 22 - 115
 
 15
 
@@ -648,38 +649,39 @@ Kraft seit 1. Juli 2013.
 
 Organisationsverordnung der Volkswirtschaftsdirektion
 
-Anhang 1: Gliederung der Ämter
+Anhang 1: Gliederung der Ämter12
 § 14 OV VD
 Amt
 
 Zuständigkeitsbereich
 
-Amt für Verkehr (AFV)
+Amt für Mobilität (AFM)
 
 – Amtsleitung
 – Stab
-– Personal
-– Finanzen und Controlling
-– Gesamtverkehr
-– Flughafen/Luftverkehr
-– Infrastrukturplanung
+– Personal und Dienste
+– Kommunikation
+– Mobilitätsentwicklungund -steuerung
+– Gesamtmobilität
+– Verkehrsplanung
+– Flughafen
+und Luftverkehr
 
 Amt für Wirtschaft und Arbeit (AWA) – Amtsleitung
 – Stab
-– Finanzen und Controlling
+– Personal und Organisation
+– Kommunikation
 – Standortförderung
 – Arbeitsbedingungen
 – Arbeitsmarkt
-– Leistungen der
-Arbeitslosenversicherung
-– Personal und Dienste
-– Fachstelle Wohnbauförderung
-– Wirtschaftliche Landesversorgung
+– Arbeitslosenversicherung
+und Arbeitslosenkasse
 
 Anhang 2: Unselbstständige Entscheidkompetenzen
 § 20 OV VD
-1 Das Amt für Verkehr (AFV) entscheidet über Baulinien in folgenden Fällen im Namen der Direktion (§ 38 Abs. 4 OG RR2):
-a. vorbehaltlose Genehmigung von kommunalen Bau- und Niveaulinien (Aufhebung und Neuvorlagen),
+1 Das Amt für Mobilität (AFM) entscheidet über Baulinien in folgenden Fällen im Namen der Direktion (§ 38 Abs. 4 OG RR2):12
+a. Genehmigung von kommunalen Bau- und Niveaulinien (Aufhebung
+und Neuvorlagen),
 b. ersatzlose Aufhebung von Bau- und Niveaulinien an bestehenden
 Staatsstrassen,
 c. ersatzlose Aufhebung von Bau- und Niveaulinien infolge Löschung
@@ -693,7 +695,7 @@ oder der Direktionsvorsteher.
 
 Organisationsverordnung der Volkswirtschaftsdirektion
 
-Anhang 3: Übersicht Ausgabenkompetenzen
+Anhang 3: Übersicht Ausgabenkompetenzen12
 §§ 21 ff. OV VD
 
 Ausgabenbereich
@@ -725,7 +727,7 @@ wiederkehrend
 
 울 50 000
 
-—
+–
 
 > 50 000
 (nach oben
@@ -739,12 +741,12 @@ unbegrenzt) unbegrenzt)
 
 Gebundene wiederkehrende
 Ausgaben zulasten eines
-—
-der im Anhang 1 FCV5
+–
+der in Anhang 1 FCV5
 aufgeführten Konten
 Gebundene einmalige
 und gebundene wiederkehrende Ausgaben, sofern
-sie aufgrund einer der im
+sie aufgrund einer der in
 Anhang 2 FCV5 aufgeführten 울 1,5 Mio.
 Bestimmungen bewilligt
 werden
@@ -759,23 +761,23 @@ Bauten des Kantons
 
 울 3 Mio.
 
-울 50 000
+울 250 000
 
-> 50 000
-울 400 000
+> 250 000
+울 1 Mio.
 
 Beteiligungen an
 Gesellschaften
 (z. B. Aktiengesellschaften)
 
-—
+–
 
 울 1 Mio.
 
 Übertragung ins Finanzvermögen oder Veräusserung von nicht mehr
 benötigten Vermögenswerten des Verwaltungsvermögens
 
-—
+–
 
 울 1 Mio.
 
@@ -784,14 +786,14 @@ und zur Veräusserung
 von Grundstücken
 des Strassenfonds
 
-울 1 Mio.8
+울 250 000
 
-—8
+울 1 Mio.
 
 Prozesse führen und
 Vergleiche abschliessen
 bis zum Streitwert von
 
-1. 7. 13 - 81
+1. 1. 22 - 115
 
 17
