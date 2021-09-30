@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.22"
 title: "Geschäftsordnung des Kirchenrates"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191953/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/214035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23123"
 format: "pdf"
 ---
@@ -40,23 +40,29 @@ Amtsdauern das gleiche Ressort zu übernehmen.
 wirtschaftliche sowie ziel- und auftragsorientierte Erfüllung der Aufgaben des Kirchenrates und der Gesamtkirchlichen Dienste gewährleistet
 ist.
 2 Er weist jedem Ressort die zu verantwortenden Themen- und Aufgabenbereiche zu.
-3 Die Ressorts des Kirchenrates sind:
-a. Präsidiales – Kirchliche Identität und Beziehungen,
-b. Bildung und Theologie,
-c. Gemeinde und Region,
 
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 1
 
 181.22
+
+Geschäftsordnung des Kirchenrates (GO KR)
+
+3
+
+a.
+b.
+c.
 d.
 e.
 f.
 g.
 
-Geschäftsordnung des Kirchenrates (GO KR)
-
+Die Ressorts des Kirchenrates sind:
+Präsidiales – Kirchliche Identität und Beziehungen,
+Bildung und Theologie,
+Gemeinde und Region,
 Kirche und Gesellschaft,
 Mitgliedschaft und Lebenswelten,
 Diakonie und Soziales,
@@ -98,17 +104,14 @@ legt in Absprache mit dem Kirchenrat dessen Geschäftsplanung fest.
 kann. Sie umfasst die wichtigsten Geschäfte und Themenschwerpunkte
 und erstreckt sich über ein Semester oder ein Kalenderjahr.
 
-Leitungskonvent
-
-§ 11. Der Kirchenrat zieht nach Bedarf und in Absprache mit der
-Kirchenratsschreiberin oder dem Kirchenratsschreiber den Leitungskonvent in seine Beratungen bei.
-
 2
 
 Geschäftsordnung des Kirchenrates (GO KR)
 
 181.22
 
+§ 11.10 Der Kirchenrat zieht nach Bedarf und in Absprache mit der GeschäftsKirchenratsschreiberin oder dem Kirchenratsschreiber die Geschäfts- leitung
+leitung in seine Beratungen bei.
 § 12. 1 Die Mitglieder des Kirchenrates und die Kirchenratsschrei- Offenlegung
 berin oder der Kirchenratsschreiber unterrichten die Kirchenratskanz- von Interessenbindungen
 lei beim Amtsantritt und zu Beginn jeden Jahres schriftlich über:
@@ -117,7 +120,7 @@ Gremien und Kommissionen von Körperschaften, Anstalten, Stiftungen, Vereinen un
 b. Beteiligungen an Unternehmen des privaten Rechts, die mindestens 5% des Gesellschaftskapitals oder der Stimmrechte umfassen.
 2 Die Kirchenratskanzlei veröffentlicht die Angaben.
 
-B. Sitzungen
+B. Sitzngen
 § 13. 1 Der Kirchenrat versammelt sich, so oft es die Geschäfte Einberufung
 erfordern.
 2 Er wird im Auftrag der Kirchenratspräsidentin oder des Kirchenratspräsidenten durch die Kirchenratsschreiberin oder den Kirchenratsschreiber einberufen.
@@ -129,19 +132,22 @@ berin oder der Kirchenratsschreiber sind zur Teilnahme an den Sitzungen verpflic
 einzelnen Geschäften beiziehen. Sofern der Kirchenrat nichts anderes
 bestimmt, treten die beigezogenen Personen bei Abstimmungen in den
 Ausstand.
-§ 15. 1 Die Sitzungen des Kirchenrates finden in der Regel mitt- Sitzungsordnung
-wochs statt.
-2 Der Kirchenrat führt Klausurtagungen durch, an denen er insbesondere grundlegende Fragestellungen mit weitreichender Bedeutung
-berät.
 
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 3
 
 181.22
-Einladung
 
 Geschäftsordnung des Kirchenrates (GO KR)
+
+Sitzungsordnung
+
+§ 15. 1 Die Sitzungen des Kirchenrates finden in der Regel mittwochs statt.
+2 Der Kirchenrat führt Klausurtagungen durch, an denen er insbesondere grundlegende Fragestellungen mit weitreichender Bedeutung
+berät.
+
+Einladung
 
 § 16. 1 Die Kirchenratspräsidentin oder der Kirchenratspräsidenten erstellt in Absprache mit der Kirchenratsschreiberin oder dem Kirchenratsschreiber die Sitzungseinladung mit der Angabe der traktandierten Geschäfte.
 2 Die Kirchenratsschreiberin oder der Kirchenratsschreiber sorgt
@@ -178,19 +184,17 @@ Gebet
 § 21. Die Sitzungen des Kirchenrates werden mit einem Gebet oder
 einer kurzen Besinnung eröffnet.
 
-Geschäftsbehandlung
-a. Reihenfolge
-
-§ 22. 1 Jedes Mitglied des Kirchenrates und die Kirchenratsschreiberin oder der Kirchenratsschreiber können Änderungen der Traktandenliste betragen. Im Übrigen werden die Geschäfte in der festgelegten Reihenfolge behandelt.
-2 Geschäfte, die nicht traktandiert sind, können behandelt werden,
-wenn kein Mitglied Einspruch erhebt.
-
 4
 
 Geschäftsordnung des Kirchenrates (GO KR)
 
 181.22
 
+§ 22. 1 Jedes Mitglied des Kirchenrates und die Kirchenratsschrei- Geschäftsberin oder der Kirchenratsschreiber können Änderungen der Traktan- behandlung
+denliste betragen. Im Übrigen werden die Geschäfte in der festgeleg- a. Reihenfolge
+ten Reihenfolge behandelt.
+2 Geschäfte, die nicht traktandiert sind, können behandelt werden,
+wenn kein Mitglied Einspruch erhebt.
 § 23. Für die Beratungen des Kirchenrates gilt:
 b. Beratung
 a. Der Kirchenrat entscheidet unter Vorbehalt von §§ 30 und 31 nach
@@ -219,18 +223,20 @@ eine abweichende Meinung im Protokoll vermerken lassen.
 begründen. § 5 Abs. 2 gilt ungeachtet eines solchen Begehrens.
 4 Ein Minderheitsantrag und eine abweichende Meinung werden
 unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Es erfolgt keine Eröffnung gemäss § 35 Abs. 2.
-§ 27. 1 Der Kirchenrat fasst seine Beschlüsse namentlich als Zwi- Beschlüsse
-schenentscheide, Endentscheide, Vorentscheide und Kenntnisnahmen.
-2 Vorentscheide sind als solche zu bezeichnen. Sie sind für die weitere Geschäftsbehandlung verbindlich, sofern sich keine wesentlichen
-neuen Gesichtspunkte ergeben.
 
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 5
 
 181.22
 
 Geschäftsordnung des Kirchenrates (GO KR)
+
+Beschlüsse
+
+§ 27. 1 Der Kirchenrat fasst seine Beschlüsse namentlich als Zwischenentscheide, Endentscheide, Vorentscheide und Kenntnisnahmen.
+2 Vorentscheide sind als solche zu bezeichnen. Sie sind für die weitere Geschäftsbehandlung verbindlich, sofern sich keine wesentlichen
+neuen Gesichtspunkte ergeben.
 
 Aussprache
 
@@ -270,9 +276,6 @@ Genehmigung
 
 § 32. 1 Über die Verhandlungen des Kirchenrates wird ein Protokoll geführt.
 2 Die von der Kirchenratsschreiberin oder vom Kirchenratsschreiber bezeichnete Person führt das Protokoll.
-3 Das Protokoll wird den Mitgliedern des Kirchenrates in der Regel
-binnen sieben Arbeitstagen nach der Sitzung zur Einsichtnahme bereitgestellt.
-4 Es wird dem Kirchenrat in der nächstfolgenden Sitzung zur Genehmigung vorgelegt.
 
 6
 
@@ -280,19 +283,32 @@ Geschäftsordnung des Kirchenrates (GO KR)
 
 181.22
 
+3 Das Protokoll wird den Mitgliedern des Kirchenrates in der Regel
+binnen sieben Arbeitstagen nach der Sitzung zur Einsichtnahme bereitgestellt.
+4 Es wird dem Kirchenrat in der nächstfolgenden Sitzung zur Genehmigung vorgelegt.
+
+a.
+b.
+
+c.
+
+d.
+e.
+
 § 33. 1 Das Protokoll enthält insbesondere:
 b. Inhalt
-a. die genaue Bezeichnung aller Geschäfte,
-b. Beschlüsse gemäss § 27, Minderheitsanträge gemäss § 26, Zirkularbeschlüsse gemäss § 30 und Präsidialverfügungen gemäss § 31, je mit
+die genaue Bezeichnung aller Geschäfte,
+Beschlüsse gemäss § 27, Minderheitsanträge gemäss § 26, Zirkularbeschlüsse gemäss § 30 und Präsidialverfügungen gemäss § 31, je mit
 den entsprechenden Erwägungen,
-c. zu jedem Beschluss und jeder Präsidialverfügung die Feststellung,
+zu jedem Beschluss und jeder Präsidialverfügung die Feststellung,
 ob
 1. der Informationszugang gemäss dem Gesetz über die Information und den Datenschutz vom 12. Februar 2007 (IDG)4 ohne
 Weiteres gewährt werden kann,
 2. der Kirchenrat die Öffentlichkeit informiert,
-d. die wesentlichen Ergebnisse von Aussprachen,
-e. die Informationen aus der Umfrage.
+die wesentlichen Ergebnisse von Aussprachen,
+die Informationen aus der Umfrage.
 2 Das Stimmenverhältnis wird nicht angegeben.
+
 § 34. 1 Das Protokoll steht allen Mitgliedern des Kirchenrates und c. Zugang
 der Kirchenratsschreiberin oder dem Kirchenratsschreiber zur Verfügung.
 2 Der Kirchenrat bezeichnet die Mitarbeitenden der Gesamtkirchlichen Dienste, denen das Protokoll zugänglich gemacht wird.
@@ -305,19 +321,20 @@ von dieser unterzeichnet.
 3 Jedes Mitglied des Kirchenrates kann in der Sitzung verlangen,
 dass die redaktionelle Fassung eines Beschlusses vor der Ausfertigung
 dem Kirchenrat zur Genehmigung vorgelegt wird.
-4 Beschlüsse gestützt auf schriftliche Anträge, die der Kirchenrat
-nicht abändert, werden nach der Sitzung unverzüglich ausgefertigt. Im
-Übrigen werden Beschlüsse unverzüglich ausgefertigt, sobald sie der
-Kirchenrat oder die von ihm bezeichnete Person freigibt. Vorbehalten
-bleiben abweichende Weisungen des Kirchenrates.
 
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 7
 
 181.22
 
 Geschäftsordnung des Kirchenrates (GO KR)
+
+4 Beschlüsse gestützt auf schriftliche Anträge, die der Kirchenrat
+nicht abändert, werden nach der Sitzung unverzüglich ausgefertigt. Im
+Übrigen werden Beschlüsse unverzüglich ausgefertigt, sobald sie der
+Kirchenrat oder die von ihm bezeichnete Person freigibt. Vorbehalten
+bleiben abweichende Weisungen des Kirchenrates.
 
 D. Mitglieder des Kirchenrates
 Aufgaben
@@ -342,26 +359,21 @@ e. schlichtet in strittigen Fragen zwischen den Mitgliedern des Kirchenrates,
 f. wacht darüber, dass die Aufsicht des Kirchenrates über die Gesamtkirchlichen Dienste zweckmässig organisiert und ausgeübt wird.
 3 Die Kirchenratspräsidentin oder der Kirchenratspräsident ist direkte Vorgesetzte oder direkter Vorgesetzter der Kirchenratsschreiberin oder des Kirchenratsschreibers.
 
-E. Kirchenratsschreiberin oder Kirchenratsschreiber
-Funktion
-und Stellung
-
-§ 38. 1 Die Kirchenratsschreiberin oder der Kirchenratsschreiber
-bildet zusammen mit den Stabsdiensten die allgemeine Stabsstelle der
-Kirchenratspräsidentin oder des Kirchenratspräsidenten und des Kirchenrates.
-2 Die Kirchenratsschreiberin oder der Kirchenratsschreiber ist direkte Vorgesetzte oder direkter Vorgesetzter der Abteilungsleiterinnen
-und Abteilungsleiter der Gesamtkirchlichen Dienste.
-3 Sie oder er hat gegenüber den Stabsdiensten die Stellung einer Abteilungsleiterin oder eines Abteilungsleiters.
-
 8
 
 Geschäftsordnung des Kirchenrates (GO KR)
 
 181.22
 
+E. Kirchenratsschreiberin oder Kirchenratsschreiber
+§ 38. 1 Die Kirchenratsschreiberin oder der Kirchenratsschreiber Funktion
+bildet zusammen mit den Stabsdiensten die allgemeine Stabsstelle der und Stellung
+Kirchenratspräsidentin oder des Kirchenratspräsidenten und des Kirchenrates.
+2 Die Kirchenratsschreiberin oder der Kirchenratsschreiber ist direkte Vorgesetzte oder direkter Vorgesetzter der Abteilungsleiterinnen
+und Abteilungsleiter der Gesamtkirchlichen Dienste.
+3 Sie oder er hat gegenüber den Stabsdiensten die Stellung einer Abteilungsleiterin oder eines Abteilungsleiters.
 4 Die Kirchenratsschreiberin oder der Kirchenratsschreiber verfügt
 gegenüber den Mitarbeitenden der Gesamtkirchlichen Dienste im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte.
-
 § 39. 1 Der Kirchenrat bezeichnet auf Vorschlag der Kirchenrats- Stellvertretung
 schreiberin oder des Kirchenratsschreibers für diese oder diesen mindestens eine Stellvertreterin oder einen Stellvertreter.
 2 Sind die Kirchenratsschreiberin oder der Kirchenratsschreiber
@@ -371,7 +383,7 @@ Kirchenratspräsidentin oder der Kirchenratspräsident das Erforderliche.
 leitet die Gesamtkirchlichen Dienste unter Beachtung der Grundsätze
 einer zeitgemässen Verwaltungsführung und insbesondere des Grundsatzes der Übereinstimmung von Aufgaben, Zuständigkeiten und Verantwortung. Sie oder er leitet, steuert und koordiniert die Tätigkeiten
 der Gesamtkirchlichen Dienste und fördert deren Leistungs- und Erneuerungsfähigkeit.
-2 Die Kirchenratsschreiberin oder der Kirchenratsschreiber
+2 Die Kirchenratsschreiberin oder der Kirchenratsschreiber10
 a. unterstützt den Kirchenrat und dessen Mitglieder in der Wahrnehmung der Aufgaben,
 b. vollzieht die Beschlüsse des Kirchenrates,
 c. gewährleistet den Informationsfluss zwischen dem Kirchenrat und
@@ -379,32 +391,32 @@ den Gesamtkirchlichen Diensten,
 d. entscheidet über die Zuteilung von Geschäften innerhalb der Gesamtkirchlichen Dienste,
 e. regelt unter Vorbehalt der Befugnisse des Kirchenrates die organisatorischen und administrativen Belange der Gesamtkirchlichen
 Dienste,
-f. leitet die Sitzungen des Leitungskonvents,
-g. legt für die Sitzungen des Leitungskonvents die Geschäfte und deren
-Reihenfolge fest,
-h. sorgt dafür, dass der Leitungskonvent seine Aufgaben rechtzeitig,
-zweckmässig und koordiniert an die Hand nimmt und abschliesst,
-i. leitet die Stabsdienste,
-j. schlichtet in strittigen Fragen zwischen den Stabsdiensten und den
-Abteilungen sowie zwischen den Abteilungen untereinander,
-k. leitet das Sekretariat der Kirchensynode,
-l. nimmt die weiteren gemäss dieser Verordnung und vom Kirchenrat
-zugewiesenen Aufgaben wahr.
 
-1. 1. 21 - 111
+1. 10. 21 - 114
 
 9
 
 181.22
-Erlass von
-Verfügungen
 
 Geschäftsordnung des Kirchenrates (GO KR)
+
+f. leitet die Sitzungen der Geschäftsleitung,
+g. legt für die Sitzungen der Geschäftsleitung die Geschäfte und deren
+Reihenfolge fest,
+h. sorgt dafür, dass die Geschäftsleitung ihre Aufgaben rechtzeitig,
+zweckmässig und koordiniert an die Hand nimmt und abschliesst,
+i. leitet die Stabsdienste,
+j. schlichtet in strittigen Fragen zwischen den Stabsdiensten und den
+Abteilungen sowie zwischen den Abteilungen untereinander,
+k. nimmt die weiteren gemäss dieser Verordnung und vom Kirchenrat
+zugewiesenen Aufgaben wahr.
+Erlass von
+Verfügungen
 
 § 41. 1 Die Kirchenratsschreiberin oder der Kirchenratsschreiber
 verfügt in den in Anhang 1 zu dieser Verordnung aufgeführten Bereichen gemäss Art. 223 Abs. 1 KO selbstständig.
 2 Überträgt der Kirchenrat der Kirchenratsschreiberin oder dem Kirchenratsschreiber gemäss Art. 223 Abs. 1 KO selbstständige Entscheidungsbefugnisse, entscheidet sie oder er im eigenen Namen.
-3 Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers werden in das Protokoll des Leitungskonvents aufgenommen.
+3 Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers werden in das Protokoll der Geschäftsleitung aufgenommen.10
 4 Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers werden durch Protokollauszug und ausnahmsweise durch
 besondere Mitteilung eröffnet. Sie tragen den Namen der zuständigen
 Person der Kirchenratskanzlei und werden von dieser unterzeichnet.
@@ -418,16 +430,6 @@ Ausschüsse
 Diese bestehen aus höchstens drei Mitgliedern.
 2 Ausschüsse bereiten Beratungen und Entscheidungen des Kirchenrates vor, begleiten einzelne Geschäfte des Kirchenrates oder führen für
 den Kirchenrat Verhandlungen mit anderen Behörden oder mit Privaten.
-3 Im Übrigen bestimmt der Kirchenrat die Aufträge und Zuständigkeiten seiner Ausschüsse. Er kann weitere Personen mit beratender
-Stimme beiziehen.
-
-Kommissionen
-
-§ 43. 1 Der Kirchenrat kann für bestimmte Sachbereiche Kommissionen bestellen.
-2 Ein Mitglied des Kirchenrates, die Kirchenratsschreiberin oder der
-Kirchenratsschreiber nimmt Einsitz in eine solche Kommission.
-3 Der Kirchenrat setzt die Mitgliederzahl fest und ernennt unter Vorbehalt von Abs. 2 in freier Wahl die Mitglieder der Kommission und aus
-deren Mitte die Präsidentin oder den Präsidenten. Er bestimmt die Aufträge, Zuständigkeiten und Organisation von Kommissionen.
 
 10
 
@@ -435,6 +437,15 @@ Geschäftsordnung des Kirchenrates (GO KR)
 
 181.22
 
+3 Im Übrigen bestimmt der Kirchenrat die Aufträge und Zuständigkeiten seiner Ausschüsse. Er kann weitere Personen mit beratender
+Stimme beiziehen.
+
+§ 43. 1 Der Kirchenrat kann für bestimmte Sachbereiche Kommis- Kommissionen
+sionen bestellen.
+2 Ein Mitglied des Kirchenrates, die Kirchenratsschreiberin oder der
+Kirchenratsschreiber nimmt Einsitz in eine solche Kommission.
+3 Der Kirchenrat setzt die Mitgliederzahl fest und ernennt unter Vorbehalt von Abs. 2 in freier Wahl die Mitglieder der Kommission und aus
+deren Mitte die Präsidentin oder den Präsidenten. Er bestimmt die Aufträge, Zuständigkeiten und Organisation von Kommissionen.
 § 44. 1 Für die Sitzungen von Ausschüssen und Kommissionen gel- Gemeinsame
 ten §§ 13–31 sinngemäss, soweit der Kirchenrat nichts anderes bestimmt. Bestimmungen
 2 Entscheidungsbefugnisse des Kirchenrates können nicht auf Ausschüsse und Kommissionen übertragen werden.
@@ -449,6 +460,15 @@ und von der Kirchenratsschreiberin oder vom Kirchenratsschreiber unterzeichnet. 
 der Kirchenratsschreiberin oder dem Kirchenratsschreiber und Mitarbeitenden der Gesamtkirchlichen Dienste im Einzelfall oder für bestimmte
 Aufgaben besondere Vollmachten.
 2 Anträge, Berichte und Antworten des Kirchenrates an die Kirchensynode tragen die Namen der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der Kirchenratsschreiberin oder des Kirchenratsschreibers.
+
+1. 10. 21 - 114
+
+11
+
+181.22
+
+Geschäftsordnung des Kirchenrates (GO KR)
+
 3 Verträge über wiederkehrende Verpflichtungen benötigen eine
 Doppelunterschrift. Unter Vorbehalt von Abs. 1 unterzeichnen je in
 ihrem Zuständigkeitsbereich:
@@ -462,14 +482,7 @@ Kirchenratsschreiberin oder dem Kirchenratsschreiber.
 Kirchenrates, der Kirchenratsschreiberin oder des Kirchenratsschreibers und von Mitarbeitenden der Gesamtkirchlichen Dienste nach den
 Ausgabenbefugnissen gemäss § 46.
 
-1. 1. 21 - 111
-
-11
-
-181.22
 Ausgaben
-
-Geschäftsordnung des Kirchenrates (GO KR)
 
 § 46. Die Befugnis der Kirchenratspräsidentin oder des Kirchenratspräsidenten, der Mitglieder des Kirchenrates, der Kirchenratsschreiberin oder des Kirchenratsschreibers und von Mitarbeitenden der Gesamtkirchlichen Dienste, in eigener Zuständigkeit Ausgaben zu tätigen, richtet sich im Rahmen der Zuständigkeit des Kirchenrates gemäss
 Art. 221 Abs. 1 und 2 KO nach Anhang 2 dieser Verordnung. Der Kirchenrat kann im Einzelfall und befristet Ausnahmen beschliessen.
@@ -480,17 +493,23 @@ H. Geschäftsverwaltungssystem
 a. der Erfassung und Behandlung der beim Kirchenrat und bei den
 Gesamtkirchlichen Dienste eingegangenen Geschäfte,
 b. der Führung einer Geschäftskontrolle,
-c. der Abwicklung der Geschäfte des Kirchenrates, der Kirchenratsschreiberin oder des Kirchenratsschreibers, des Leitungskonvents
+c.10 der Abwicklung der Geschäfte des Kirchenrates, der Kirchenratsschreiberin oder des Kirchenratsschreibers, der Geschäftsleitung
 und der Gesamtkirchlichen Dienste sowie der Kirchensynode.
 3 Die Kirchenratsschreiberin oder der Kirchenratsschreiber regelt
 den Zugriff auf das Geschäftsverwaltungssystem, den Prozess der Datenaufbewahrung und in Absprache mit dem Staatsarchiv die langfristige
 Archivierung der Daten.
 
-I. Übergangsbestimmung
-Ausschüsse und
-Kommissionen
+12
 
-§ 48. Ausschüsse und Kommissionen des Kirchenrates, die im Zeitpunkt des Inkrafttretens dieser Verordnung bestehen, sowie deren Aufträge, Zuständigkeiten und Organisation bleiben bis zu einer Neuregelung durch den Kirchenrat gemäss §§ 42–44 unverändert.
+Geschäftsordnung des Kirchenrates (GO KR)
+
+181.22
+
+I. Übergangsbestimmung
+§ 48. Ausschüsse und Kommissionen des Kirchenrates, die im Zeit- Ausschüsse und
+punkt des Inkrafttretens dieser Verordnung bestehen, sowie deren Auf- Kommissionen
+träge, Zuständigkeiten und Organisation bleiben bis zu einer Neuregelung durch den Kirchenrat gemäss §§ 42–44 unverändert.
+
 1
 
 OS 75, 407; Begründung siehe ABl 2020-06-19.
@@ -502,13 +521,17 @@ Inkrafttreten: 1. November 2020.
 7 LS 181.40.
 8 LS 181.401.
 9 LS 181.402.
+10 Fassung gemäss B vom 16. Juni 2021 (OS 76, 283; ABl 2021-06-25). In Kraft seit
+1. Oktober 2021.
 2
 
-12
+1. 10. 21 - 114
 
-Geschäftsordnung des Kirchenrates (GO KR)
+13
 
 181.22
+
+Geschäftsordnung des Kirchenrates (GO KR)
 
 Anhang 1
 Selbstständige Verfügungsbefugnisse der Kirchenratsschreiberin
@@ -538,27 +561,27 @@ KO).
 11. Abordnung von Stellvertreterinnen und Stellvertretern (Art. 121
 KO).
 
-1. 1. 21 - 111
-
-13
-
-181.22
+14
 
 Geschäftsordnung des Kirchenrates (GO KR)
+
+181.22
 
 12. Bewilligung von Nebenbeschäftigungen und der Übernahme von
 öffentlichen Ämtern einschliesslich des Entscheids über den Ausgleich von beanspruchter Arbeitszeit und über die Ablieferung von
 Einkünften (§§ 93 ff. Personalverordnung).
 13. Befreiung von Pfarrerinnen und Pfarrern von der Wohnsitzpflicht
 für längstens sechs Monate (Art. 122 Abs. 3 KO).
-14. Gewährung von bezahltem und unbezahltem Urlaub (§§ 96 ff. Vollzugsverordnung zur Personalverordnung).
+14. Gewährung von bezahltem und unbezahltem Urlaub (§§ 92 ff. Vollzugsverordnung zur Personalverordnung).
 15. Gewährung von Urlaub bei Elternschaft (§§ 104 ff. Vollzugsverordnung zur Personalverordnung).
 
-14
+1. 10. 21 - 114
 
-Geschäftsordnung des Kirchenrates (GO KR)
+15
 
 181.22
+
+Geschäftsordnung des Kirchenrates (GO KR)
 
 Anhang 2
 Ausgabenbefugnisse gemäss § 46 GO KR
@@ -588,13 +611,11 @@ a. Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben oder entsprec
 – gebundene Ausgaben.
 b. Im eigenen Verantwortungsbereich Freigabe von in Rechnung
 gestellten Ausgaben im Rahmen der bewilligten Verpflichtungskredite.
-1. 1. 21 - 111
-
-15
-
-181.22
+16
 
 Geschäftsordnung des Kirchenrates (GO KR)
+
+181.22
 
 4. Bereichsleiterinnen und Bereichsleiter der Gesamtkirchlichen
 Dienste
@@ -606,4 +627,6 @@ Delegation der Zuständigkeit schriftlich erfolgt und von der Kirchenratsschreib
 6. Geschäftsführerin oder Geschäftsführer von Kloster Kappel
 Im Rahmen des Budgets und bewilligter Nachtragskredite Ausgaben oder entsprechende Einnahmeausfälle im eigenen Verantwortungsbereich gemäss dem Leistungsauftrag des Kirchenrates.
 
-16
+1. 10. 21 - 114
+
+17
