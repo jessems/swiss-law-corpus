@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20190301/it/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20190301-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20211001/it/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli Uffici centrali di polizia giudiziaria della <br>Confede
 
 (LUC)**[^2]**
 
-del 7 ottobre 1994 (Stato 1° marzo 2019)
+del 7 ottobre 1994 (Stato 1° ottobre 2021) (Stato 1° ottobre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -32,6 +32,12 @@ decreta:
 
 <sup>2</sup> Gli uffici centrali lavorano in collaborazione con le autorità preposte al procedimento penale e con i servizi di polizia cantonali ed esteri.
 
+###### Art. 1a[^7] Trattati internazionali sulla cooperazione con autorità di polizia estere
+
+<sup>1</sup> Il Consiglio federale può concludere autonomamente trattati internazionali nell’ambito della cooperazione di polizia.
+
+<sup>2</sup> L’Ufficio federale di polizia (fedpol) può concludere autonomamente accordi concernenti aspetti operativi, tecnici e amministrativi con autorità di polizia estere.
+
 ###### Art. 2 Compiti
 
 Gli uffici centrali giusta la presente legge:
@@ -43,6 +49,17 @@ Gli uffici centrali giusta la presente legge:
 - e. insediano gli agenti di collegamento all’estero;
 - f. conducono inchieste di polizia giudiziaria nei settori di competenza della Confederazione.
 
+###### Art. 2a[^8] Compiti
+
+Gli uffici centrali assolvono i seguenti compiti:
+
+- a. elaborano le informazioni provenienti dalla Svizzera e dall’estero e rientranti nelle loro competenze;
+- b. coordinano le indagini intercantonali e internazionali;
+- c. redigono rapporti sulla situazione e sulla valutazione della minaccia a destinazione del Dipartimento federale di giustizia e polizia e delle autorità preposte al perseguimento penale;
+- d. garantiscono lo scambio nazionale e internazionale delle informazioni di polizia giudiziaria e collaborano alla prestazione di assistenza giudiziaria in caso di domanda proveniente dall’estero;
+- e. insediano gli agenti di collegamento all’estero;
+- f. conducono indagini di polizia giudiziaria prima dell’apertura di un procedimento penale, sempreché sottostiano alla giurisdizione federale o se non è ancora stato stabilito se il procedimento penale competa alla Confederazione o a un Cantone, segnatamente nel settore della cibercriminalità.
+
 ###### Art. 3 Ricerca di informazioni
 
 Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei loro compiti nel modo seguente:
@@ -53,6 +70,33 @@ Gli uffici centrali raccolgono le informazioni necessarie all’adempimento dei 
 - d. ricevono e valutano informazioni;
 - e. ricercano l’identità delle persone e il loro soggiorno;
 - f. interpretano informazioni risultanti dall’osservazione diretta.
+
+###### Art. 3a[^9] Indagini in incognito su Internet o nei media elettronici
+
+<sup>1</sup> Per smascherare e combattere crimini e gravi delitti, gli uffici centrali possono, nell’ambito delle indagini di polizia giudiziaria di cui all’articolo 2*a* lettera f, impiegare su Internet e nei media elettronici agenti di polizia in qualità di agenti in incognito, la cui vera identità e funzione non sono riconoscibili. La persona impiegata non è autorizzata a utilizzare una falsa identità attestata da documenti.
+
+<sup>2</sup>
+
+Il capo della Polizia giudiziaria federale può disporre indagini in incognito se:
+
+- a. esistono indizi sufficienti che possa essere commesso un crimine o un grave delitto; e
+- b. altre misure non hanno dato esito positivo oppure se altrimenti le indagini risulterebbero vane o eccessivamente difficili.
+
+<sup>3</sup> Se le indagini in incognito si protraggono per più di un mese, il giudice dei provvedimenti coercitivi del luogo in cui si svolge l’inchiesta decide se prorogare la misura. All’indennizzo del Cantone si applica per analogia l’articolo 65 capoverso 4 della legge federale del 19 marzo 2010[^10] sull’organizzazione delle autorità penali della Confederazione. Le decisioni del giudice dei provvedimenti coercitivi sono impugnabili mediante ricorso dinanzi al Tribunale amministrativo federale. Fedpol è legittimato a ricorrere.
+
+<sup>4</sup> I requisiti delle persone impiegate sono retti dall’articolo 287 del Codice di procedura penale (CPP)[^11]. L’impiego di persone secondo l’articolo 287 capoverso 1 lettera b CPP è escluso. Alla funzione, ai compiti e agli obblighi degli agenti in incognito e delle persone di contatto competenti si applicano per analogia gli articoli 291–294 CPP.
+
+<sup>5</sup>
+
+Il capo della Polizia giudiziaria federale pone fine senza indugio alle indagini in incognito se:
+
+- a. le condizioni non sono più soddisfatte;
+- b. il giudice dei provvedimenti coercitivi rifiuta di approvare la continuazione delle indagini; o
+- c. la persona impiegata o la persona di contatto competente non si attiene alle istruzioni concernenti le indagini oppure non rispetta i suoi obblighi in qualsivoglia altra maniera, segnatamente fornendo scientemente false informazioni agli uffici centrali o cercando di influenzare in modo illecito la persona oggetto delle indagini.
+
+<sup>6</sup> La fine delle indagini in incognito va predisposta in modo tale da non esporre inutilmente a pericolo la persona impiegata.
+
+<sup>7</sup> Il CPP si applica non appena nell’ambito di indagini in incognito emergono indizi concreti di reato nei confronti di una determinata persona. Le informazioni ottenute nell’ambito di indagini in incognito possono essere utilizzate in un procedimento penale.
 
 ###### Art. 4 Collaborazione con autorità e uffici
 
@@ -66,13 +110,13 @@ Per ogni ufficio centrale il Consiglio federale disciplina mediante ordinanza a 
 - d. autorità competenti per le relazioni diplomatiche e consolari;
 - e. altre autorità competenti per il rilascio dei permessi nell’ambito della circolazione di determinati beni.
 
-<sup>2</sup> In merito alle controversie che sorgono nell’Amministrazione federale decide l’autorità preposta; in merito alle controversie tra organi della Confederazione e organi dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.[^7]
+<sup>2</sup> In merito alle controversie che sorgono nell’Amministrazione federale decide l’autorità preposta; in merito alle controversie tra organi della Confederazione e organi dei Cantoni, la Corte dei reclami penali del Tribunale penale federale.[^12]
 
 ###### Art. 5 Agenti di collegamento
 
 <sup>1</sup> Gli agenti di collegamento distaccati presso determinate rappresentanze svizzere all’estero o presso organizzazioni internazionali appoggiano le autorità penali nel perseguimento dei reati penali che rientrano nelle competenze degli uffici centrali. Essi operano, nel quadro delle disposizioni che seguono, come addetti dell’ufficio centrale direttamente con le autorità competenti dello Stato ospitante e di determinati Stati terzi.
 
-<sup>1bis</sup> L’Ufficio federale di polizia (fedpol), d’intesa con l’Amministrazione federale delle dogane (AFD), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’AFD. Nel quadro dei compiti delegati da fedpol, gli agenti di collegamento dell’AFD sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, purché ciò sia necessario per l’adempimento dei compiti.[^8]
+<sup>1bis</sup> L’Ufficio federale di polizia (fedpol), d’intesa con l’Amministrazione federale delle dogane (AFD), può delegare compiti dei propri agenti di collegamento agli agenti di collegamento dell’AFD. Nel quadro dei compiti delegati da fedpol, gli agenti di collegamento dell’AFD sono equiparati a quelli di fedpol per quanto riguarda l’accesso ai sistemi d’informazione e il diritto di trattare i dati, purché ciò sia necessario per l’adempimento dei compiti.[^13]
 
 <sup>2</sup> Gli agenti di collegamento possono intervenire anche in caso di ricerche e indagini per il perseguimento di crimini e delitti per i quali la Svizzera può concedere assistenza giudiziaria.
 
@@ -86,7 +130,7 @@ Per ogni ufficio centrale il Consiglio federale disciplina mediante ordinanza a 
 
 <sup>2</sup> Il Consiglio federale può, per analogia, disciplinare mediante ordinanza le modalità d’applicazione della legge.
 
-###### Art. 6a[^9] Centri comuni di cooperazione di polizia e doganale con altri Stati
+###### Art. 6a[^14] Centri comuni di cooperazione di polizia e doganale con altri Stati
 
 <sup>1</sup> La Confederazione può partecipare all’istituzione di centri comuni di cooperazione di polizia e doganale situati sul territorio di una delle Parti contraenti in prossimità della frontiera comune.
 
@@ -98,15 +142,15 @@ Per ogni ufficio centrale il Consiglio federale disciplina mediante ordinanza a 
 
 ###### Art. 7 Compiti
 
-<sup>1</sup> L’Ufficio centrale per la lotta contro la criminalità organizzata è segnatamente incaricato di smascherare le organizzazioni criminali ai sensi dell’articolo 260<sup>ter</sup> del Codice penale[^10] nonché di lottare contro i reati commessi da dette organizzazioni.
+<sup>1</sup> L’Ufficio centrale per la lotta contro la criminalità organizzata è segnatamente incaricato di smascherare le organizzazioni criminali ai sensi dell’articolo 260<sup>ter</sup> del Codice penale[^15] nonché di lottare contro i reati commessi da dette organizzazioni.
 
-<sup>2</sup> È inoltre incaricato di smascherare e di combattere i reati di ordine economico, riguardo ai quali il pubblico ministero della Confederazione può aprire una procedura preliminare (art. 24 del Codice di procedura penale del 5 ott. 2007[^11], CPP).[^12]
+<sup>2</sup> È inoltre incaricato di smascherare e di combattere i reati di ordine economico, riguardo ai quali il pubblico ministero della Confederazione può aprire una procedura preliminare (art. 24 del Codice di procedura penale del 5 ott. 2007[^16], CPP).[^17]
 
-<sup>3</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove è svolta secondo le disposizioni del CPP.[^13]
+<sup>3</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove è svolta secondo le disposizioni del CPP.[^18]
 
 ###### Art. 8 Obblighi d’informazione
 
-<sup>1</sup> Le autorità federali e cantonali preposte al perseguimento penale comunicano all’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260<sup>ter</sup> numero 1 primo comma del Codice penale[^14] o un reato ai sensi dell’articolo 24 CPP[^15], riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta.[^16] Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta. [^17]
+<sup>1</sup> Le autorità federali e cantonali preposte al perseguimento penale comunicano all’Ufficio centrale le informazioni che permettono di concludere che esiste un’organizzazione ai sensi dell’articolo 260<sup>ter</sup> numero 1 primo comma del Codice penale[^19] o un reato ai sensi dell’articolo 24 CPP[^20], riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta.[^21] Esse comunicano segnatamente i motivi concreti di sospetto nonché l’apertura e l’archiviazione di un’inchiesta nell’ambito delle quali è dato un sospetto di partecipazione a organizzazioni criminali o di presenza di un reato ai sensi dell’articolo 340<sup>bis</sup> del Codice penale, riguardo al quale il procuratore generale della Confederazione può aprire un’inchiesta. [^22]
 
 <sup>2</sup> L’Ufficio centrale informa le autorità della Confederazione e dei Cantoni preposte al perseguimento penale in merito a tutti i fatti che concernono le procedure annunciate.
 
@@ -116,25 +160,25 @@ Per ogni ufficio centrale il Consiglio federale disciplina mediante ordinanza a 
 
 <sup>1</sup> L’Ufficio centrale per la lotta contro il traffico illegale di stupefacenti sostiene le autorità della Confederazione e dei Cantoni nonché di altri Stati nella prevenzione e nella lotta contro il traffico illegale di stupefacenti.
 
-<sup>2</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove si svolge secondo le disposizioni del CPP[^18].[^19]
+<sup>2</sup> Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria; tale raccolta di prove si svolge secondo le disposizioni del CPP[^23].[^24]
 
-<sup>3</sup> …[^20]
+<sup>3</sup> …[^25]
 
 ###### Art. 10 Obblighi d’informazione
 
-I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 1951[^21] sugli stupefacenti.
+I Cantoni devono comunicare tempestivamente all’Ufficio centrale tutti i procedimenti penali intentati per infrazioni alla legge federale del 3 ottobre 1951[^26] sugli stupefacenti.
 
 # Sezione 4: Trattamento dei dati personali
 
-###### Art. 11 e 12[^22]
+###### Art. 11 e 12[^27]
 
 ###### Art. 13 Comunicazione di dati personali
 
 <sup>1</sup> L’Ufficio centrale comunica dati personali alle autorità nell’ambito dell’obbligo di collaborazione. Il Consiglio federale disciplina mediante ordinanza a quali altri destinatari l’Ufficio centrale può trasmettere dati personali, nel caso particolare, ai fini di un procedimento.
 
-<sup>2</sup> La comunicazione di dati personali nel quadro della cooperazione di polizia con le autorità straniere preposte al perseguimento penale è retta dagli articoli 349*a*–349*h* del Codice penale[^23].[^24]
+<sup>2</sup> La comunicazione di dati personali nel quadro della cooperazione di polizia con le autorità straniere preposte al perseguimento penale è retta dagli articoli 349*a*–349*h* del Codice penale[^28].[^29]
 
-###### Art. 14[^25]
+###### Art. 14[^30]
 
 # Sezione 5: Disposizioni finali
 
@@ -152,7 +196,7 @@ Il Consiglio federale disciplina mediante ordinanza:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 marzo 1995[^26]
+Data dell’entrata in vigore: 15 marzo 1995[^31]
 
 [^1]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
 [^2]: Abbreviazione introdotta dal n. I della LF del 18 giu. 1999, in vigore dal 15 giu. 2000 (RU 2000 1367 1368; FF 1997 IV 1029).
@@ -160,23 +204,28 @@ Data dell’entrata in vigore: 15 marzo 1995[^26]
 [^4]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
 [^5]: FF 1994 I 953
 [^6]: Nuovo testo giusta l’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
-[^7]: Nuovo testo giusta il n. 16 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
-[^8]: Introdotto dal n. 2 dell’all. al DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 ago. 2018 (RU 2018 3161; FF 2017 3561).
-[^9]: Introdotto dall’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
-[^10]: RS 311.0
+[^7]: Introdotto dal n. I 8 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° ott. 2021 (RU 2021 565; FF 2019 3935).
+[^8]: Introdotto dal n. I 8 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° ott. 2021 (RU 2021 565; FF 2019 3935).
+[^9]: Introdotto dal n. I 8 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° ott. 2021 (RU 2021 565; FF 2019 3935).
+[^10]: RS 173.71
 [^11]: RS 312.0
-[^12]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^13]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica (RU 2001 3071; FF 1998 1095). Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^14]: RS 311.0
-[^15]: RS 312.0
-[^16]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^17]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
-[^18]: RS 312.0
-[^19]: Nuovo testo giusta il n. II 15 dell’all. 1 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^20]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), con effetto dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
-[^21]: RS 812.121
-[^22]: Abrogati dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^23]: RS 311.0
-[^24]: Nuovo testo dal n. II 7 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
-[^25]: Abrogato dal n. 8 dell’all. 1 alla LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^26]: DCF del 22 feb. 1995.
+[^12]: Nuovo testo giusta l’all. n. 16 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
+[^13]: Introdotto dall’all. n. 2 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 ago. 2018 (RU 2018 3161; FF 2017 3561).
+[^14]: Introdotto dall’art. 3 del DF del 21 mar. 2014 che approva l’Accordo tra la Svizzera, l’Austria e il Liechtenstein sulla cooperazione transfrontaliera in materia di polizia, in vigore dal 1° ago. 2014 (RU 2014 2297; FF 2013 663).
+[^15]: RS 311.0
+[^16]: RS 312.0
+[^17]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica) (RU 2001 3071; FF 1998 1095). Nuovo testo giusta l’all. 1 n. II 15 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^18]: Introdotto dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica (RU 2001 3071; FF 1998 1095). Nuovo testo giusta l’all. 1 n. II 15 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^19]: RS 311.0
+[^20]: RS 312.0
+[^21]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^22]: Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
+[^23]: RS 312.0
+[^24]: Nuovo testo giusta l’all. 1 n. II 15 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^25]: Abrogato dal n. II 2 del DF del 22 dic. 1999 (Sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità economica), con effetto dal 1° gen. 2002 (RU 2001 3071; FF 1998 1095).
+[^26]: RS 812.121
+[^27]: Abrogati dall’all. 1 n. 8 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^28]: RS 311.0
+[^29]: Nuovo testo dal n. II 7 della LF del 28 set. 2018 che attua la direttiva (UE) 2016/680 relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, in vigore dal 1° mar. 2019 (RU 2019 625; FF 2017 5939).
+[^30]: Abrogato dall’all. 1 n. 8 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^31]: DCF del 22 feb. 1995.

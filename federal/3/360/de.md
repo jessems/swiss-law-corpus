@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20190301/de/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20190301-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20211001/de/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die kriminalpolizeilichen Zentralstellen<br>des Bundes und
 
 (ZentG)**[^2]**
 
-vom 7. Oktober 1994 (Stand am 1. März 2019)
+vom 7. Oktober 1994 (Stand am 1. Oktober 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -32,6 +32,12 @@ beschliesst:
 
 <sup>2</sup> Die Zentralstellen arbeiten mit den Strafverfolgungs- und Polizeibehörden der Kantone und des Auslandes zusammen.
 
+###### Art. 1a[^7] Völkerrechtliche Verträge über die Zusammenarbeit <br>mit ausländischen Polizeibehörden
+
+<sup>1</sup> Der Bundesrat kann selbstständig völkerrechtliche Verträge im Bereich der Polizeikooperation abschliessen.
+
+<sup>2</sup> Das Bundesamt für Polizei (fedpol) kann mit ausländischen Polizeibehörden selbstständig Vereinbarungen über operative, technische oder administrative Inhalte abschliessen.
+
 ###### Art. 2 Aufgaben
 
 Die Zentralstellen nach diesem Gesetz:
@@ -43,6 +49,17 @@ Die Zentralstellen nach diesem Gesetz:
 - e. setzen die Polizeiverbindungsleute im Ausland ein;
 - f. führen gerichtspolizeiliche Ermittlungen durch, wenn der Bund dafür zuständig ist.
 
+###### Art. 2a[^8] Aufgaben
+
+Die Zentralstellen nehmen folgende Aufgaben wahr:
+
+- a. Sie bearbeiten die Informationen aus dem In- und Ausland in ihrem Zuständigkeitsbereich.
+- b. Sie koordinieren die interkantonalen und internationalen Ermittlungen.
+- c. Sie erstellen Lage- und Bedrohungsberichte zuhanden des Eidgenössischen Justiz- und Polizeidepartements und der Strafverfolgungsbehörden.
+- d. Sie stellen den nationalen und internationalen kriminalpolizeilichen Informationsaustausch sicher und wirken bei der Leistung der Rechtshilfe bei einem Ersuchen des Auslands mit.
+- e. Sie setzen die Polizeiverbindungsleute im Ausland ein.
+- f. Sie führen kriminalpolizeiliche Ermittlungen im Vorfeld eines Strafverfahrens durch, wenn Bundesgerichtsbarkeit gegeben ist oder wenn die Zuständigkeit des Bundes oder eines Kantons noch nicht feststeht, insbesondere im Bereich der Cyberkriminalität.
+
 ###### Art. 3 Informationsbeschaffung
 
 Die Zentralstellen beschaffen die Informationen, die zur Erfüllung der Aufgaben nach diesem Gesetz notwendig sind, indem sie:
@@ -53,6 +70,33 @@ Die Zentralstellen beschaffen die Informationen, die zur Erfüllung der Aufgaben
 - d. Meldungen entgegennehmen und auswerten;
 - e. nach der Identität oder dem Aufenthalt von Personen forschen;
 - f. Informationen aus Observationen auswerten.
+
+###### Art. 3a[^9] Verdeckte Fahndung im Internet und in elektronischen Medien
+
+<sup>1</sup> Zur Erkennung und Bekämpfung von Verbrechen und schweren Vergehen können die Zentralstellen im Rahmen der kriminalpolizeilichen Ermittlungen nach Artikel 2*a* Buchstabe f Angehörige der Polizei, deren wahre Identität und Funktion nicht erkennbar ist, im Internet und in elektronischen Medien als verdeckte Fahnder oder Fahnderinnen einsetzen. Die eingesetzte Person darf dabei keine durch Urkunden abgesicherte falsche Identität verwenden.
+
+<sup>2</sup>
+
+Der Chef oder die Chefin der Bundeskriminalpolizei kann eine verdeckte Fahndung anordnen, wenn:
+
+- a. hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder einem schweren Vergehen kommen könnte; und
+- b. andere Massnahmen erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>3</sup> Dauert die verdeckte Fahndung länger als einen Monat, so entscheidet das Zwangsmassnahmengericht am Ort, an dem das Ermittlungsverfahren geführt wird, über die Fortsetzung der Massnahme. Für die Entschädigung des Kantons ist Artikel 65 Absatz 4 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^10] sinngemäss anwendbar. Gegen Entscheide des Zwangsmassnahmengerichts ist die Beschwerde an das Bundesverwaltungsgericht zulässig. Fedpol ist zur Beschwerde berechtigt.
+
+<sup>4</sup> Die Anforderungen an eingesetzte Personen richten sich nach Artikel 287 der Strafprozessordnung (StPO)[^11]. Der Einsatz von Personen nach Artikel 287 Absatz 1 Buchstabe b StPO ist ausgeschlossen. Betreffend die Stellung, die Aufgaben und die Pflichten der verdeckten Fahnder und Fahnderinnen sowie der zuständigen Führungsperson gelten sinngemäss die Artikel 291–294 StPO.
+
+<sup>5</sup>
+
+Der Chef oder die Chefin der Bundeskriminalpolizei beendet die verdeckte Fahndung unverzüglich, wenn:
+
+- a. die Voraussetzungen nicht mehr erfüllt sind;
+- b. das Zwangsmassnahmengericht die Genehmigung zur Fortsetzung der Ermittlungen verweigert; oder
+- c. die eingesetzte Person oder die zuständige Führungsperson Anweisungen betreffend die Ermittlung nicht befolgt oder in anderer Weise ihre Pflichten nicht erfüllt, indem sie insbesondere die Zentralstellen wissentlich falsch informiert oder die Zielperson in unzulässiger Weise zu beeinflussen versucht.
+
+<sup>6</sup> Bei der Beendigung der verdeckten Fahndung ist sicherzustellen, dass die eingesetzte Person keiner abwendbaren Gefahr ausgesetzt wird.
+
+<sup>7</sup> Sobald sich im Rahmen einer verdeckten Fahndung ein konkreter Tatverdacht gegen eine bestimmte Person ergibt, gilt die StPO. Die im Rahmen einer verdeckten Fahndung gewonnenen Erkenntnisse können in einem Strafverfahren verwendet werden.
 
 ###### Art. 4 Zusammenarbeit mit Behörden und Amtsstellen
 
@@ -66,13 +110,13 @@ Der Bundesrat regelt für jede Zentralstelle durch Verordnung, unter welchen Vor
 - d. Behörden, die für den diplomatischen und konsularischen Verkehr zuständig sind;
 - e. andere Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bestimmten Gütern zuständig sind.
 
-<sup>2</sup> Über Anstände innerhalb der Bundesverwaltung entscheidet die übergeordnete Behörde, über Anstände zwischen Organen des Bundes und der Kantone die Beschwerdekammer des Bundesstrafgerichts.[^7]
+<sup>2</sup> Über Anstände innerhalb der Bundesverwaltung entscheidet die übergeordnete Behörde, über Anstände zwischen Organen des Bundes und der Kantone die Beschwerdekammer des Bundesstrafgerichts.[^12]
 
 ###### Art. 5 Polizeiverbindungsleute
 
 <sup>1</sup> Polizeiverbindungsleute in ausgewählten schweizerischen Vertretungen im Ausland oder bei internationalen Organisationen unterstützen die Strafverfolgungsbehörden bei der Verfolgung von Straftaten im Zuständigkeitsbereich der Zentralstellen. Sie arbeiten im Rahmen der nachfolgenden Bestimmungen als Angehörige der Zentralstelle direkt mit den zuständigen Behörden des Empfangsstaates und bestimmter Drittländer zusammen.
 
-<sup>1bis</sup> Das Bundesamt für Polizei (fedpol) kann im Einvernehmen mit der Eidgenössischen Zollverwaltung (EZV) Aufgaben der Polizeiverbindungsleute an die Verbindungsleute der EZV delegieren. Soweit dies für die Aufgabenerfüllung erforderlich ist, sind die Verbindungleute der EZV im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt.[^8]
+<sup>1bis</sup> Das Bundesamt für Polizei (fedpol) kann im Einvernehmen mit der Eidgenössischen Zollverwaltung (EZV) Aufgaben der Polizeiverbindungsleute an die Verbindungsleute der EZV delegieren. Soweit dies für die Aufgabenerfüllung erforderlich ist, sind die Verbindungleute der EZV im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt.[^13]
 
 <sup>2</sup> Die Polizeiverbindungsleute können auch bei Fahndungen und Ermittlungen zur Verfolgung von Verbrechen und Vergehen, bei denen die Schweiz Rechtshilfe gewähren kann, eingesetzt werden.
 
@@ -86,7 +130,7 @@ Der Bundesrat regelt für jede Zentralstelle durch Verordnung, unter welchen Vor
 
 <sup>2</sup> Der Bundesrat kann auf dem Verordnungsweg die Einzelheiten der sinngemässen Gesetzesanwendung regeln.
 
-###### Art. 6a[^9] Gemeinsame Zentren für Polizei- und Zollzusammenarbeit<br>mit anderen Staaten
+###### Art. 6a[^14] Gemeinsame Zentren für Polizei- und Zollzusammenarbeit<br>mit anderen Staaten
 
 <sup>1</sup> Der Bund kann sich an der Errichtung gemeinsamer Zentren für Polizei- und Zollzusammenarbeit beteiligen, die in der Nähe der gemeinsamen Grenze auf dem Gebiet einer der Vertragsparteien errichtet werden.
 
@@ -98,15 +142,15 @@ Der Bundesrat regelt für jede Zentralstelle durch Verordnung, unter welchen Vor
 
 ###### Art. 7 Aufgaben
 
-<sup>1</sup> Die Zentralstelle für die Bekämpfung des organisierten Verbrechens hat insbesondere die Aufgabe, kriminelle Organisationen im Sinne von Artikel 260<sup>ter</sup> des Strafgesetzbuches[^10] zu erkennen und die von solchen Organisationen begangenen Straftaten zu bekämpfen.
+<sup>1</sup> Die Zentralstelle für die Bekämpfung des organisierten Verbrechens hat insbesondere die Aufgabe, kriminelle Organisationen im Sinne von Artikel 260<sup>ter</sup> des Strafgesetzbuches[^15] zu erkennen und die von solchen Organisationen begangenen Straftaten zu bekämpfen.
 
-<sup>2</sup> Sie hat zudem die Aufgabe, Wirtschaftsstraftaten, für welche die Staatsanwaltschaft des Bundes ein Vorverfahren eröffnen kann (Art. 24 der Strafprozessordnung vom 5. Okt. 2007[^11], StPO), zu erkennen und zu bekämpfen.[^12]
+<sup>2</sup> Sie hat zudem die Aufgabe, Wirtschaftsstraftaten, für welche die Staatsanwaltschaft des Bundes ein Vorverfahren eröffnen kann (Art. 24 der Strafprozessordnung vom 5. Okt. 2007[^16], StPO), zu erkennen und zu bekämpfen.[^17]
 
-<sup>3</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden; diese führt sie nach den Bestimmungen der StPO durch.[^13]
+<sup>3</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden; diese führt sie nach den Bestimmungen der StPO durch.[^18]
 
 ###### Art. 8 Informationspflichten
 
-<sup>1</sup> Die Strafverfolgungsbehörden von Bund und Kantonen erstatten der Zentralstelle die Meldungen, die schliessen lassen auf das Vorliegen einer Organisation im Sinne von Artikel 260<sup>ter</sup> Ziffer 1 Absatz 1 des Strafgesetzbuches[^14] oder einer in Artikel 24 StPO[^15] umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Vorverfahren eröffnen kann.[^16] Sie melden insbesondere konkrete Verdachtsgründe sowie die Eröffnung und Einstellung von Ermittlungsverfahren, bei denen ein Verdacht besteht auf Mitwirkung krimineller Organisationen oder auf das Vorliegen einer in Artikel 340<sup>bis</sup> des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann.[^17]
+<sup>1</sup> Die Strafverfolgungsbehörden von Bund und Kantonen erstatten der Zentralstelle die Meldungen, die schliessen lassen auf das Vorliegen einer Organisation im Sinne von Artikel 260<sup>ter</sup> Ziffer 1 Absatz 1 des Strafgesetzbuches[^19] oder einer in Artikel 24 StPO[^20] umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Vorverfahren eröffnen kann.[^21] Sie melden insbesondere konkrete Verdachtsgründe sowie die Eröffnung und Einstellung von Ermittlungsverfahren, bei denen ein Verdacht besteht auf Mitwirkung krimineller Organisationen oder auf das Vorliegen einer in Artikel 340<sup>bis</sup> des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann.[^22]
 
 <sup>2</sup> Die Zentralstelle informiert die Strafverfolgungsbehörden von Bund und Kantonen über alle Vorgänge, welche die gemeldeten Verfahren betreffen.
 
@@ -116,25 +160,25 @@ Der Bundesrat regelt für jede Zentralstelle durch Verordnung, unter welchen Vor
 
 <sup>1</sup> Die Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs unterstützt die Behörden des Bundes und der Kantone sowie anderer Staaten bei der Verhinderung und Bekämpfung des unerlaubten Betäubungsmittelverkehrs.
 
-<sup>2</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden; diese führt sie nach den Bestimmungen der StPO[^18] durch.[^19]
+<sup>2</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden; diese führt sie nach den Bestimmungen der StPO[^23] durch.[^24]
 
-<sup>3</sup> …[^20]
+<sup>3</sup> ...[^25]
 
 ###### Art. 10 Informationspflichten
 
-Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bundesgesetz vom 3. Oktober 1951[^21] über die Betäubungsmittel eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen.
+Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bundesgesetz vom 3. Oktober 1951[^26] über die Betäubungsmittel eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen.
 
 # 4. Abschnitt: Bearbeitung von Personendaten
 
-###### Art. 11 und 12[^22]
+###### Art. 11 und 12[^27]
 
 ###### Art. 13 Weitergabe von Personendaten
 
 <sup>1</sup> Die Zentralstelle gibt Personendaten den Behörden im Rahmen der Zusammenarbeitspflicht bekannt. Der Bundesrat bestimmt durch Verordnung, an welche weiteren Empfänger in der Schweiz die Zentralstelle im Einzelfall Personendaten für ein Verfahren weitergeben kann.
 
-<sup>2</sup> Die Bekanntgabe von Personendaten im Rahmen der Polizeizusammenarbeit mit ausländischen Strafverfolgungsbehörden richtet sich nach den Artikeln 349*a*–349*h* des Strafgesetzbuchs[^23].[^24]
+<sup>2</sup> Die Bekanntgabe von Personendaten im Rahmen der Polizeizusammenarbeit mit ausländischen Strafverfolgungsbehörden richtet sich nach den Artikeln 349*a*–349*h* des Strafgesetzbuchs[^28].[^29]
 
-###### Art. 14[^25]
+###### Art. 14[^30]
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -152,7 +196,7 @@ Der Bundesrat regelt durch Verordnung:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. März 1995[^26]
+Datum des Inkrafttretens: 15. März 1995[^31]
 
 [^1]: Fassung gemäss Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 755).
 [^2]: Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367; BBl 1997 IV 1293).
@@ -160,23 +204,28 @@ Datum des Inkrafttretens: 15. März 1995[^26]
 [^4]: Fassung gemäss Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 755).
 [^5]: BBl 1994 I 1145
 [^6]: Fassung gemäss Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 755).
-[^7]: Fassung gemäss Anhang Ziff. 16 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133; BBl 2001 4202).
-[^8]: Eingefügt durch Anhang Ziff. 2 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^9]: Eingefügt durch Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 755).
-[^10]: SR 311.0
+[^7]: Eingefügt durch Ziff. I 8 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Okt. 2021 (AS 2021 565; BBl 2019 4751).
+[^8]: Eingefügt durch Ziff. I 8 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Okt. 2021 (AS 2021 565; BBl 2019 4751).
+[^9]: Eingefügt durch Ziff. I 8 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Okt. 2021 (AS 2021 565; BBl 2019 4751).
+[^10]: SR 173.71
 [^11]: SR 312.0
-[^12]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrens-kompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschafts-kriminalität)(AS 2001 3071; BBl 1998 1529). Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^13]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrens-kompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschafts-kriminalität)(AS 2001 3071; BBl 1998 1529). Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^14]: SR 311.0
-[^15]: SR 312.0
-[^16]: Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^17]: Fassung gemäss Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071; BBl 1998 1529).
-[^18]: SR 312.0
-[^19]: Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^20]: Aufgehoben durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenkompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), mit Wikrung seit 1. Jan. 2002 (AS 2001 3071; BBl 1998 1529).
-[^21]: SR 812.121
-[^22]: Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^23]: SR 311.0
-[^24]: Fassung gemäss Ziff. II 7 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, in Kraft seit 1. März 2019 (AS 2019 625; BBl 2017 6941).
-[^25]: Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^26]: BRB vom 22. Febr. 1995
+[^12]: Fassung gemäss Anhang Ziff. 16 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (AS 2003 2133; BBl 2001 4202).
+[^13]: Eingefügt durch Anhang Ziff. 2 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^14]: Eingefügt durch Art. 3 des BB vom 21. März 2014 über die Genehmigung des Vertrags zwischen der Schweiz, Österreich und Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit, in Kraft seit 1. Aug. 2014 (AS 2014 2297; BBl 2013 755).
+[^15]: SR 311.0
+[^16]: SR 312.0
+[^17]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrens-kompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschafts-kriminalität)(AS 2001 3071; BBl 1998 1529). Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^18]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrens-kompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschafts-kriminalität)(AS 2001 3071; BBl 1998 1529). Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^19]: SR 311.0
+[^20]: SR 312.0
+[^21]: Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^22]: Fassung gemäss Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071; BBl 1998 1529).
+[^23]: SR 312.0
+[^24]: Fassung gemäss Anhang 1 Ziff. II 15 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^25]: Aufgehoben durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenkompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), mit Wikrung seit 1. Jan. 2002 (AS 2001 3071; BBl 1998 1529).
+[^26]: SR 812.121
+[^27]: Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^28]: SR 311.0
+[^29]: Fassung gemäss Ziff. II 7 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, in Kraft seit 1. März 2019 (AS 2019 625; BBl 2017 6941).
+[^30]: Aufgehoben durch Anhang 1 Ziff. 8 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^31]: BRB vom 22. Febr. 1995
