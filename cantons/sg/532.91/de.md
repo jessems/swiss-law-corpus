@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "532.91"
 title: "Vollzugsverordnung zum Grossratsbeschluss über die Förderung der Erneuerung von Altwohnungen"
 lang: "de"
-version: "1976-11-01"
-source: "https://www.lexfind.ch/tolv/184965/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/242925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14136"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zum Grossratsbeschluss über die Förderung der Erneuerung von
 Altwohnungen
-vom 5. Oktober 1976 (Stand 1. November 1976)
+vom 5. Oktober 1976 (Stand 1. Oktober 2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -34,7 +34,7 @@ Art. 2
 
 Zustand vor der Erneuerung
 
-Vor der Erneuerung muss die Baute folgende Voraussetzungen 3 erfüllen:
+Vor der Erneuerung muss die Baute folgende Voraussetzungen3 erfüllen:
 a) gesunde und grösstenteils einwandfreie Konstruktion;
 b) zweckmässige Stockwerkeinteilung;
 c) die Lage des Gebäudes darf die Einrichtung von Wohnungen, die den gesundheitspolizeilichen Erfordernissen entsprechen, nicht verunmöglichen.
@@ -85,19 +85,19 @@ Art. 5
 
 Beitragsgesuche
 
-Gesuche um Staatsbeiträge sind auf dem vom Baudepartement herausgegebenen
-Formular dem Gemeinderat einzureichen.
+Gesuche um Staatsbeiträge sind auf dem vom Bau- und Umweltdepartement herausgegebenen Formular dem Gemeinderat einzureichen.*
 1
 
-Der Gemeinderat prüft die Gesuche und leitet sie mit seinem Antrag und mit seinem Entscheid über die Gewährung eines Gemeindebeitrages 4 an das Baudepartement weiter.
+Der Gemeinderat prüft die Gesuche und leitet sie mit seinem Antrag und mit seinem Entscheid über die Gewährung eines Gemeindebeitrages 4 an das Bau- und
+Umweltdepartement weiter.*
 2
 
 Art. 6
 
 Beitragsverfügung
 
-Die Verfügung des Baudepartementes über die Gewährung eines Staatsbeitrages
-wird dem Gesuchsteller und dem Gemeinderat eröffnet.
+Die Verfügung des Bau- und Umweltdepartementes über die Gewährung eines
+Staatsbeitrages wird dem Gesuchsteller und dem Gemeinderat eröffnet.*
 1
 
 Art. 7
@@ -111,13 +111,12 @@ zur Prüfung einzureichen.
 Der Gemeinderat veranlasst die Prüfung der Bauabrechnung und die Besichtigung der ausgeführten Bauarbeiten.
 2
 
+Er leitet die geprüfte Bauabrechnung an das Bau- und Umweltdepartement weiter.*
 3
 
 4
 
 2
-
-Er leitet die geprüfte Bauabrechnung an das Baudepartement weiter.
 
 Art. 6 Abs. 2 des GRB über die Förderung der Erneuerung von Altwohnungen, sGS 532.9.
 
@@ -151,27 +150,73 @@ Art. 15 ff. des GRB über die Förderung der Erneuerung von Altwohnungen, sGS 53
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 5, Abs. 1
+Art. 5, Abs. 2
+Art. 6, Abs. 1
+Art. 7, Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 11–86
+2021-066
+2021-066
+2021-066
+2021-066
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 05.10.1976
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+
+Vollzugsbeginn
 01.11.1976
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+11–86
+2021-066
+2021-066
+2021-066
+2021-066
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 05.10.1976
-01.11.1976
-Erlass
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
 
 4
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+01.11.1976
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
-nGS-Fundstelle
-11–86
+Bestimmung
+Erlass
+Art. 5, Abs. 1
+Art. 5, Abs. 2
+Art. 6, Abs. 1
+Art. 7, Abs. 3
