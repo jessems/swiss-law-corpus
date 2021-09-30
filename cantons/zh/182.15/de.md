@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.15"
 title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207309/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "pdf"
 ---
@@ -29,23 +29,29 @@ I. Entschädigung und Spesen der Synodalen
 Art. 1 1 Die Synodalen erhalten für die Teilnahme an den Sitzun- Bezugsgen der Synode, der Geschäftsleitung, der Kommissionen und der berechtigung
 Fraktionen eine Grundentschädigung und ein Sitzungsgeld.
 2 Die Geschäftsleitung regelt den Auszahlungsmodus der Entschädigungen.
-Art. 2 Es werden folgende Grundentschädigungen ausgerichtet: Grunda. für die Synodalen
+Art. 2 Es werden folgende Grundentschädigungen ausgerichtet: Grundfür die Synodalen
 Fr. 500 pro Jahr entschädigung
-b. für die Präsidentin oder den Präsidenten
+für die Präsidentin oder den Präsidenten
 der ständigen Kommissionen
 Fr. 1000 pro Jahr
-c. für die Mitglieder der Geschäftsleitung
+c.10 für die Präsidentin oder den Präsidenten
+der Fraktionen
 Fr. 1000 pro Jahr
-d. für die Präsidentin oder den Präsidenten
+d. für die Mitglieder der Geschäftsleitung
+Fr. 1000 pro Jahr
+e. für die Präsidentin oder den Präsidenten
 der Synode
 Fr. 8000 pro Jahr
+a.
+b.
+
 Art. 3 1 Das Sitzungsgeld beträgt
 a. für Sitzungen bis zu 2 Stunden Dauer
 (einfaches Sitzungsgeld)
 b. für Sitzungen bis 4 Stunden
 (Halbtagessitzungen der Synode)
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 Sitzungsgeld
 
@@ -111,12 +117,12 @@ Entschädigungsreglement, ER
 182.15
 
 II. Entschädigung der Fraktionen
-Art. 8 1 Die Fraktionspräsidentin oder der Fraktionspräsident Entschädigung
-der Fraktionserhalten eine Pauschalentschädigung von Fr. 1000 pro Jahr.
-präsidentin oder
-2 Der oder dem Vorsitzenden der Sitzungen der Fraktionen wird
-des Fraktionspräsidenten
-das doppelte Sitzungsgeld ausgerichtet.
+Art. 811 Der oder dem Vorsitzenden der Sitzungen der Fraktio- Entschädigung
+für den Vorsitz
+nen wird das doppelte Sitzungsgeld ausgerichtet.
+der Sitzungen
+der Fraktionen
+
 Art. 9 Bei Fraktionssitzungen werden das Essen und die Getränke Spesen bei Fraktionssitzungen
 nach Abrechnung vergütet.
 
@@ -145,7 +151,7 @@ tungsstufe 12, gemäss Anstellungsordnung.
 Art. 15 Der Spesenersatz der Mitglieder des Synodalrates richtet Spesenersatz
 sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 3
 
@@ -239,8 +245,12 @@ Kraft seit 1. Januar 2021.
 seit 1. Juli 2021.
 9 Fassung gemäss B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft
 seit 1. Juli 2021.
+10 Eingefügt durch B vom 15. April 2021 (OS 76, 306; ABl 2021-04-30). In Kraft
+seit 1. Oktober 2021.
+11 Fassung gemäss B vom 15. April 2021 (OS 76, 306; ABl 2021-04-30). In Kraft
+seit 1. Oktober 2021.
 2
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 5
