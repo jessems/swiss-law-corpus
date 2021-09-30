@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.104"
 title: "Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden"
 lang: "fr"
-version: "2015-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/142.104/versions/1371/show_as_json"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/142.104/versions/2978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19312"
 format: "lexwork"
 ---
@@ -13,21 +13,21 @@ format: "lexwork"
 
 Règlement<br>fixant les taxes de police des étrangers et leur mode de répartition entre l'Etat et les communes
 
-du 18.12.2002 (état 01.09.2015)
+du 18.12.2002 (état 01.10.2021)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la loi fédérale sur le séjour et l'établissement des étrangers du 26 mars 1931;
+vu la loi fédérale sur les étrangers et l'intégration du 16 décembre 2005 (LEI);
 
-vu l'accord entre la Communauté européenne et ses Etats membres d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes du 21 juin 1999;
+vu l'accord entre la Communauté européenne et ses Etats membres d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes du 21 juin 1999 (ALCP);
 
-vu l'ordonnance sur l'introduction progressive de la libre circulation des personnes entre la Confédération suisse et la Communauté européenne ainsi que ses Etats membres du 22 mai 2002;
+vu l'ordonnance sur la libre circulation des personnes du 22 mai 2002 (OLCP);
 
-vu l'ordonnance du Conseil fédéral sur les taxes perçues en application de la loi fédérale sur le séjour et l'établissement des étrangers du 20 mai 1987;
+vu l'ordonnance sur les émoluments perçus en application de la loi sur les étrangers et l'intégration du 24 octobre 2007 (Oem-LEI);
 
-vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 14 mai 1998;
+vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009 (LTar);
 
-sur la proposition du Département de l'économie, des institutions et de la sécurité,
+sur la proposition du département en charge de la sécurité, \*
 
 arrête:
 
@@ -57,9 +57,10 @@ arrête:
 
 <sup>2</sup> Pour les enfants célibataires de moins de 18 ans, la taxe selon la lettre a s'élève à 30 francs et la taxe selon la lettre c s'élève à 12 francs 50.
 
-<sup>3</sup> Est aussi perçu, sous réserve des situations visées à l'article 8 alinéa 4 de l'Oem-LEtr, l'émolument suivant qui s'élève à: \*
+<sup>3</sup> Est aussi perçu, sous réserve des situations visées à l'article 8 alinéa 4 de l'Oem-LEI, les émoluments suivants qui s'élèvent à: \*
 
 - a) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique
+- b) \* pour le relevé et la saisie de la photographie et de la signature destinées au titre de séjour non biométrique
 
 ###### Art. 5 Taxes réparties entre l'Etat et les communes
 
@@ -71,12 +72,12 @@ arrête:
 - c<sup>bis</sup>) \* prolongation du délai de contrôle de l'autorisation d'établissement
 - d) \* autre modification d'un titre de séjour ou établissement d'un duplicata de titre de séjour
 - e) \* changement d'adresse dans le système d'information central sur la migration (SYMIC)
-- f) changement d'adresse à l'étranger et de l'adresse de correspondance pour les frontaliers
+- f) \* changement d'adresse à l'étranger et de l'adresse de correspondance pour les frontaliers
 - g) assentiment
 
-<sup>2</sup> Pour les enfants célibataires de moins de 18 ans, la taxe selon les lettres a, b, c, c<sup>bis</sup>, d et g s'élève à 30 francs et la taxe selon les lettres e et f s'élève à 12 francs 50. \*
+<sup>2</sup> Pour les enfants célibataires de moins de 18 ans, la taxe selon les lettres a, b, c, c<sup>bis</sup>, d et g s'élève à 30 francs et la taxe selon les lettres e et f s'élève à 20 francs. \*
 
-<sup>3</sup> Les montants ci-dessus sont répartis entre l'Etat et les communes à raison de 50 pour cent pour l'Etat et 50 pour cent pour les communes, après déduction de la taxe de l'Office fédéral des migrations pour le traitement des données dans SYMIC qui s'élève à 6 francs par prestation. \*
+<sup>3</sup> Les montants ci-dessus sont répartis entre l'Etat et les communes à raison de 50 pour cent pour l'Etat et 50 pour cent pour les communes, après déduction de la taxe du Secrétariat d'Etat aux migrations pour le traitement des données dans SYMIC qui s'élève à 6 francs par prestation. \*
 
 ###### Art. 6 Taxes revenant aux communes
 
@@ -94,7 +95,8 @@ arrête:
 - d) autorisation de séjour de courte durée CE/AELE non contingentée
 - e) autorisation frontalière
 - f) …
-- g) refus
+- g) \* refus
+- h) \* assentiment
 
 <sup>2</sup> La taxe est due par l'employeur dès la notification de la décision préalable positive ou du refus. Elle revient à l'Etat.
 
@@ -107,13 +109,13 @@ arrête:
 - a) \* assurance d'autorisation de séjour, autorisation habilitant une représentation suisse à l'étranger à délivrer un visa, autorisation d'entrée pour frontaliers, assurance interne d'une première autorisation de travail
 - b) \* …
 - c) prolongation du délai pendant lequel l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable
-- d) \* visa de retour ou modification d'un visa délivré par l'Office fédéral des migrations ou par une représentation diplomatique ou consulaire suisse
+- d) \* visa de retour ou modification d'un visa délivré par le Secrétariat d'Etat aux migrations ou par une représentation diplomatique ou consulaire suisse
 - e) \* examen et approbation d'une déclaration de prise en charge
 - f) octroi d'un sauf-conduit
 
-<sup>2</sup> Pour les enfants célibataires de moins de 18 ans, la taxe selon la lettre a s'élève à 60 francs. \*
+<sup>2</sup> Pour les enfants célibataires de moins de 18 ans, la taxe selon la lettre a s'élève à 60 francs. Pour les enfants de 6 à 12 ans, la taxe selon la lettre d s'élève à 40 euros. \*
 
-<sup>3</sup> Les montants ci-dessus reviennent à l'Etat, le cas échéant après déduction de la taxe de l'Office fédéral des migrations pour le traitement des données dans SYMIC qui s'élève à six francs par prestation. \*
+<sup>3</sup> Les montants ci-dessus reviennent à l'Etat, le cas échéant après déduction de la taxe du Secrétariat d'Etat aux migrations pour le traitement des données dans SYMIC qui s'élève à 6 francs par prestation. \*
 
 <sup>4</sup> Sont aussi perçus, cas échéant, les émoluments suivants:Un émolument pour l'établissement et la production de titres de séjour qui s'élève à: \*
 
@@ -133,13 +135,13 @@ arrête:
 - f) \* autre modification d'un titre de séjour ou établissement d'un duplicata de titre de séjour
 - g) \* changement d'adresse dans le système d'information central sur la migration (SYMIC)
 - h) \* changement d'employeur ou de lieu de travail pour les frontaliers
-- i) changement d'adresse à l'étranger pour les frontaliers
-- j) prolongation de l'admission provisoire
+- i) \* changement d'adresse à l'étranger pour les frontaliers
+- j) \* prolongation de l'admission provisoire
 - k) \* …
 
-<sup>2</sup> Pour les enfants célibataires de moins de 18 ans, la taxe selon les lettres a, b, d et h s'élève à 60 francs et la taxe selon les lettres e, f et j s'élève à 30 francs. \*
+<sup>2</sup> Pour les enfants célibataires de moins de 18 ans, la taxe selon les lettres a, b, d et h s'élève à 60 francs, la taxe selon les lettres e, f et j s'élève à 30 francs et la taxe selon les lettres g et i s'élève à 20 francs. \*
 
-<sup>3</sup> Les montants ci-dessus sont répartis entre l'Etat et les communes à raison de 50 pour cent pour l'Etat et 50 pour cent pour les communes, après déduction de la taxe de l'Office fédéral des migrations pour le traitement des données dans SYMIC qui s'élève à six francs par prestation. \*
+<sup>3</sup> Les montants ci-dessus sont répartis entre l'Etat et les communes à raison de 50 pour cent pour l'Etat et 50 pour cent pour les communes, après déduction de la taxe du Secrétariat d'Etat aux migrations pour le traitement des données dans SYMIC qui s'élève à 6 francs par prestation. \*
 
 ###### Art. 10 Taxes revenant aux communes
 
@@ -161,8 +163,9 @@ arrête:
 - f) …
 - g) prolongation d'autorisation
 - h) …
-- i) requérants d'asile, personnes admises à titre provisoire et personnes à protéger
-- j) refus
+- i) \* requérants d'asile et personnes à protéger
+- j) \* refus
+- k) \* assentiment
 
 <sup>2</sup> La taxe est due par l'employeur dès la notification de la décision préalable positive ou du refus. Elle revient à l'Etat.
 
@@ -181,7 +184,7 @@ arrête:
 
 <sup>1</sup> Toutes les dispositions contraires au présent règlement, en particulier l'arrêté fixant les taxes de police des étrangers du 29 mai 2002 et le règlement d'exécution fixant le mode de répartition des taxes perçues en matière de police des étrangers du 10 octobre 1967, sont abrogées.
 
-<sup>2</sup> Le département de l'économie, des institutions et de la sécurité est chargé de son application.
+<sup>2</sup> Le département en charge de la sécurité est chargé de son application. \*
 
 <sup>3</sup> Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur le 1<sup>er</sup> janvier 2003.
 
@@ -232,33 +235,66 @@ RCV BO/Abl. 52/2002
 | 26.01.2011 | 24.01.2011 | Art. 9 al. 3 | modifié | BO/Abl. 5/2011 |
 | 17.06.2015 | 01.09.2015 | Art. 7 | révisé totalement | BO/Abl. 26/2015 |
 | 17.06.2015 | 01.09.2015 | Art. 11 | révisé totalement | BO/Abl. 26/2015 |
+| 10.11.2021 | 05.07.2021 | Préambule | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 05.07.2021 | Art. 4 al. 3 | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 05.07.2021 | Art. 4 al. 3, b) | introduit | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 al. 1, e) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 al. 1, f) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 al. 2 | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 al. 3 | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 7 al. 1, g) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 7 al. 1, h) | introduit | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 8 al. 1, d) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 8 al. 2 | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 8 al. 3 | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 al. 1, g) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 al. 1, i) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 al. 1, j) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 al. 2 | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 al. 3 | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 11 al. 1, i) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 11 al. 1, j) | modifié | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 11 al. 1, k) | introduit | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 14 al. 2 | modifié | RO/AGS 2021-148 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 18.12.2002 | 01.01.2003 | première version | BO/Abl. 52/2002 |
+| Préambule | 10.11.2021 | 05.07.2021 | modifié | RO/AGS 2021-148 |
 | Art. 3 al. 1 | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
 | Art. 4 al. 3 | 26.01.2011 | 24.01.2011 | introduit | BO/Abl. 5/2011 |
+| Art. 4 al. 3 | 10.11.2021 | 05.07.2021 | modifié | RO/AGS 2021-148 |
+| Art. 4 al. 3, b) | 10.11.2021 | 05.07.2021 | introduit | RO/AGS 2021-148 |
 | Art. 5 al. 1, c) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 5 al. 1, c<sup>bis</sup>) | 09.01.2008 | 01.01.2008 | introduit | BO/Abl. 2/2008 |
 | Art. 5 al. 1, d) | 14.01.2009 | 01.01.2009 | modifié | BO/Abl. 6/2009 |
 | Art. 5 al. 1, d) | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
 | Art. 5 al. 1, e) | 14.01.2009 | 01.01.2009 | modifié | BO/Abl. 6/2009 |
+| Art. 5 al. 1, e) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
+| Art. 5 al. 1, f) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 5 al. 2 | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 5 al. 2 | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
+| Art. 5 al. 2 | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 5 al. 3 | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
+| Art. 5 al. 3 | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 7 | 06.12.2006 | 01.11.2006 | révisé totalement | BO/Abl. 52/2006 |
 | Art. 7 | 17.06.2015 | 01.09.2015 | révisé totalement | BO/Abl. 26/2015 |
+| Art. 7 al. 1, g) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
+| Art. 7 al. 1, h) | 10.11.2021 | 01.10.2021 | introduit | RO/AGS 2021-148 |
 | Art. 8 al. 1, a) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 8 al. 1, b) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 8 al. 1, b) | 14.01.2009 | 01.01.2009 | abrogé | BO/Abl. 6/2009 |
 | Art. 8 al. 1, d) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 8 al. 1, d) | 14.01.2009 | 01.01.2009 | modifié | BO/Abl. 6/2009 |
+| Art. 8 al. 1, d) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 8 al. 1, e) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 8 al. 2 | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 8 al. 2 | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
+| Art. 8 al. 2 | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 8 al. 3 | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
+| Art. 8 al. 3 | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 8 al. 4 | 26.01.2011 | 24.01.2011 | introduit | BO/Abl. 5/2011 |
 | Art. 9 al. 1, a) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 9 al. 1, a) | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
@@ -269,12 +305,21 @@ RCV BO/Abl. 52/2002
 | Art. 9 al. 1, f) | 14.01.2009 | 01.01.2009 | modifié | BO/Abl. 6/2009 |
 | Art. 9 al. 1, f) | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
 | Art. 9 al. 1, g) | 14.01.2009 | 01.01.2009 | modifié | BO/Abl. 6/2009 |
+| Art. 9 al. 1, g) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 9 al. 1, h) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
+| Art. 9 al. 1, i) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
+| Art. 9 al. 1, j) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 9 al. 1, k) | 26.01.2011 | 24.01.2011 | abrogé | BO/Abl. 5/2011 |
 | Art. 9 al. 2 | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 9 al. 2 | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
+| Art. 9 al. 2 | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 9 al. 3 | 14.01.2009 | 01.01.2009 | modifié | BO/Abl. 6/2009 |
 | Art. 9 al. 3 | 26.01.2011 | 24.01.2011 | modifié | BO/Abl. 5/2011 |
+| Art. 9 al. 3 | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
 | Art. 10 al. 1, c) | 09.01.2008 | 01.01.2008 | modifié | BO/Abl. 2/2008 |
 | Art. 11 | 06.12.2006 | 01.11.2006 | révisé totalement | BO/Abl. 52/2006 |
 | Art. 11 | 17.06.2015 | 01.09.2015 | révisé totalement | BO/Abl. 26/2015 |
+| Art. 11 al. 1, i) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
+| Art. 11 al. 1, j) | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |
+| Art. 11 al. 1, k) | 10.11.2021 | 01.10.2021 | introduit | RO/AGS 2021-148 |
+| Art. 14 al. 2 | 10.11.2021 | 01.10.2021 | modifié | RO/AGS 2021-148 |

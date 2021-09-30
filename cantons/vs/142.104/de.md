@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.104"
 title: "Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden"
 lang: "de"
-version: "2015-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/142.104/versions/1371/show_as_json"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/142.104/versions/2978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19312"
 format: "lexwork"
 ---
@@ -13,21 +13,21 @@ format: "lexwork"
 
 Reglement<br>über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden
 
-vom 18.12.2002 (Stand 01.09.2015)
+vom 18.12.2002 (Stand 01.10.2021)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen das Bundesgesetz über Aufenthalt und Niederlassung der Ausländer vom 26. März 1931;
+eingesehen das Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005 (AIG);
 
-eingesehen das Übereinkommen zwischen der Europäischen Gemeinschaft und deren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über den freien Personenverkehr vom 21. Juni 1999;
+eingesehen das Übereinkommen zwischen der Europäischen Gemeinschaft und deren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über den freien Personenverkehr vom 21. Juni 1999 (FZA);
 
-eingesehen die Verordnung über die schrittweise Einführung des freien Personenverkehrs zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft und deren Mitgliedstaaten vom 22. Mai 2002;
+eingesehen die Verordnung über den freien Personenverkehr vom 22. Mai 2002 (VFP);
 
-eingesehen die Bundesratsverordnung über die Gebührenverordnung in Anwendung des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer vom 20. Mai 1987;
+eingesehen die Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz vom 24. Oktober 2007 (GebV-AIG);
 
-eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 14. Mai 1998;
+eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
 
-auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit,
+auf Antrag des für die Sicherheit zuständigen Departements, \*
 
 beschliesst:
 
@@ -57,9 +57,10 @@ beschliesst:
 
 <sup>2</sup> Für ledige Kinder unter 18 Jahren beläuft sich die unter Buchstabe a aufgeführte Gebühr auf 30 Franken und die unter Buchstabe aufgeführte Gebühr auf 12 Franken 50.
 
-<sup>3</sup> Es wird auch erhoben, unter Vorbehalt der in Artikel 8 Absatz 4 GebV-AuG vorgesehenen Fälle, folgende Gebühr, die beträgt: \*
+<sup>3</sup> Es wird auch erhoben, unter Vorbehalt der in Artikel 8 Absatz 4 GebV-AIG vorgesehenen Fälle, folgende Gebühr, die beträgt: \*
 
 - a) für das Ausstellen, das Ersetzen und jede andere Abänderung eines nicht-biometrischen Aufenthaltstitels
+- b) \* für die Abnahme und Erfassung der Fotografie und der Unterschrift für den nicht biometrischen Ausländerausweis
 
 ###### Art. 5 Zwischen Kanton und Gemeinden zu verteilende Gebühren
 
@@ -71,12 +72,12 @@ beschliesst:
 - c<sup>bis</sup>) \* Verlängerung der Kontrollfrist der Niederlassungsbewilligung
 - d) \* andere Abänderung eines Aufenthaltstitels oder Ausstellen eines Duplikats eines Aufenthaltstitels
 - e) \* Adresswechsel im Zentralen Migrationsinformationssystem (ZEMIS)
-- f) Adresswechsel im Ausland oder Wechsel der Postadresse für Grenzgänger
+- f) \* Adresswechsel im Ausland oder Wechsel der Postadresse für Grenzgänger
 - g) Einverständnis
 
-<sup>2</sup> Für ledige Kinder unter 18 Jahren beläuft sich die unter Buchstaben a, b, c, c<sup>bis</sup>, d und g aufgeführte Gebühr auf 30 Franken und die Gebühr gemäss Buchstaben e und f auf 12 Franken 50. \*
+<sup>2</sup> Für ledige Kinder unter 18 Jahren beläuft sich die unter Buchstaben a, b, c, c<sup>bis</sup>, d und g aufgeführte Gebühr auf 30 Franken und die Gebühr gemäss Buchstaben e und f auf 20 Franken. \*
 
-<sup>3</sup> Obenstehende Gebühren werden nach Abzug der vom Bundesamt für Migration für die Behandlung der Angaben im ZEMIS erhobenen Taxe, welche pro Fall sechs Franken betragen, unter dem Kanton und den Gemeinden im Verhältnis 50 Prozent Staat und 50 Prozent Gemeinde aufgeteilt. \*
+<sup>3</sup> Obenstehende Gebühren werden nach Abzug der vom Staatssekretariat für Migration für die Behandlung der Angaben im ZEMIS erhobenen Taxe, welche pro Fall sechs Franken betragen, unter dem Kanton und den Gemeinden im Verhältnis 50 Prozent Staat und 50 Prozent Gemeinde aufgeteilt. \*
 
 ###### Art. 6 Den Gemeinden zukommenden Gebühren
 
@@ -94,7 +95,8 @@ beschliesst:
 - d) nicht kontingentierte Kurzaufenthaltsbewilligung EG/EFTA
 - e) Grenzgängerbewilligung
 - f) …
-- g) Verweigerung
+- g) \* Verweigerung
+- h) \* Zustimmung
 
 <sup>2</sup> Der Arbeitgeber schuldet die Gebühr bei Erhalt des positiven Vorentscheids oder der Verweigerung. Die Gebühr kommt dem Kanton zu.
 
@@ -107,13 +109,13 @@ beschliesst:
 - a) \* Zusicherung einer Aufenthaltsbewilligung, Ermächtigung zur Visaerteilung, Einreisebewilligung für Grenzgänger, interne Zusicherung der Bewilligung bei erstmaliger Arbeitsaufnahme
 - b) \* …
 - c) Verlängerung der Frist, während der die Niederlassungsbe willigung bei Auslandabwesenheit bestehen bleibt
-- d) \* Rückreisevisa oder Änderung eines Visums, welches vom Bundesamt für Migration oder durch eine diplomatische oder konsularische Schweizervertretung im Ausland erteiltworden ist
+- d) \* Rückreisevisa oder Änderung eines Visums, welches vom Staatssekretariat für Migration oder durch eine diplomatische oder konsularische Schweizervertretung im Ausland erteiltworden ist
 - e) \* Überprüfung und Zustimmung einer Verpflichtungserklärung
 - f) Erteilung eines Passierscheines
 
-<sup>2</sup> Für ledige Kinder unter 18 Jahren beläuft sich die Gebühr gemäss Buchstabe a auf 60 Franken. \*
+<sup>2</sup> Für ledige Kinder unter 18 Jahren beläuft sich die Gebühr gemäss Buchstabe a auf 60 Franken. Für Kinder von 6 bis 12 Jahren beläuft sich die Gebühr gemäss Buchstabe d auf 40 Euro. \*
 
-<sup>3</sup> Obenstehende Gebühren werden nach Abzug der vom Bundesamt für Migration für die Behandlung der Angaben im ZEMIS erhobenen Taxe in der Höhe von sechs Franken pro Fall dem Kanton überwiesen. \*
+<sup>3</sup> Obenstehende Gebühren werden nach Abzug der vom Staatssekretariat für Migration für die Behandlung der Angaben im ZEMIS erhobenen Taxe in der Höhe von 6 Franken pro Fall dem Kanton überwiesen. \*
 
 <sup>4</sup> Gegebenenfalls werden auch folgende Gebühren erhoben: \*
 
@@ -133,13 +135,13 @@ beschliesst:
 - f) \* andere Abänderungen eines Aufenthaltstitels oder Ausstellung eines Duplikats eines Aufenthaltstitels
 - g) \* Adresswechsel im Zentralen Migrationsinformationssystem (ZEMIS)
 - h) \* Änderung des Arbeitgebers oder des Arbeitsortes für Grenzgänger
-- i) Adresswechsel im Ausland für Grenzgänger
-- j) Verlängerung der vorläufigen Aufnahme
+- i) \* Adresswechsel im Ausland für Grenzgänger
+- j) \* Verlängerung der vorläufigen Aufnahme
 - k) \* …
 
-<sup>2</sup> Für ledige Kinder unter 18 Jahren beläuft sich die unter Buchstaben a, b, d, und h aufgeführte Gebühr auf 60 Franken und die unter Buchstaben e, f und j aufgeführte Gebühr auf 30 Franken. \*
+<sup>2</sup> Für ledige Kinder unter 18 Jahren beläuft sich die unter Buchstaben a, b, d, und h aufgeführte Gebühr auf 60 Franken, die unter Buchstaben e, f und j aufgeführte Gebühr auf 30 Franken und die unter Buchstaben g und i aufgeführte Gebühr auf 20 Franken. \*
 
-<sup>3</sup> Obenstehende Gebühren werden nach Abzug der vom Bundesamt für Migration erhobenen Gebühren für die Behandlung der im ZEMIS vorhandenen Angaben, welche pro Fall sechs Franken betragen, im Verhältnis 50 Prozent für den Kanton und 50 Prozent für die Gemeinden aufgeteilt. \*
+<sup>3</sup> Obenstehende Gebühren werden nach Abzug der vom Staatsekretariat für Migration erhobenen Gebühren für die Behandlung der im ZEMIS vorhandenen Angaben, welche pro Fall 6 Franken betragen, im Verhältnis 50 Prozent für den Kanton und 50 Prozent für die Gemeinden aufgeteilt. \*
 
 ###### Art. 10 Den Gemeinden zukommende Gebühren
 
@@ -161,8 +163,9 @@ beschliesst:
 - f) …
 - g) Verlängerung der Bewilligung
 - h) …
-- i) Asylsuchende, vorläufig Aufgenommene, schutzbedürftige Personen
-- j) Verweigerung
+- i) \* Asylsuchende und schutzbedürftige Personen
+- j) \* Verweigerung
+- k) \* Zustimmung
 
 <sup>2</sup> Der Arbeitgeber schuldet die Gebühr bei Erhalt des positiven Vorentscheids. Die Gebühr kommt dem Kanton zu.
 
@@ -181,7 +184,7 @@ beschliesst:
 
 <sup>1</sup> Alle vorliegendem Reglement entgegen lautende Bestimmungen, namentlich der Beschluss über die Feststellung der fremdenpolizeilichen Gebühren vom 29. Mai 2002 und des Ausführungsreglements betreffend den Verteilungsmodus der zwischen Kanton und Gemeinden zu erhebenden fremdenpolizeilichen Gebühren vom 10. Oktober 1967 sind aufgehoben.
 
-<sup>2</sup> Das Departement für Volkswirtschaft, Institutionen und Sicherheit ist mit der Anwendung dieses Reglements beauftragt.
+<sup>2</sup> Das für die Sicherheit zuständige Departement ist mit der Anwendung dieses Reglements beauftragt. \*
 
 <sup>3</sup> Vorliegendes Reglement wird im kantonalen Amtsblatt veröffentlicht und tritt am 1. Januar 2003 in Kraft.
 
@@ -232,33 +235,66 @@ CSW BO/Abl. 52/2002
 | 26.01.2011 | 24.01.2011 | Art. 9 Abs. 3 | geändert | BO/Abl. 5/2011 |
 | 17.06.2015 | 01.09.2015 | Art. 7 | totalrevidiert | BO/Abl. 26/2015 |
 | 17.06.2015 | 01.09.2015 | Art. 11 | totalrevidiert | BO/Abl. 26/2015 |
+| 10.11.2021 | 05.07.2021 | Ingress | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 05.07.2021 | Art. 4 Abs. 3 | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 05.07.2021 | Art. 4 Abs. 3, b) | eingefügt | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 Abs. 1, e) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 Abs. 1, f) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 Abs. 2 | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 5 Abs. 3 | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 7 Abs. 1, g) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 7 Abs. 1, h) | eingefügt | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 8 Abs. 1, d) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 8 Abs. 2 | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 8 Abs. 3 | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 Abs. 1, g) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 Abs. 1, i) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 Abs. 1, j) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 Abs. 2 | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 9 Abs. 3 | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 11 Abs. 1, i) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 11 Abs. 1, j) | geändert | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 11 Abs. 1, k) | eingefügt | RO/AGS 2021-148 |
+| 10.11.2021 | 01.10.2021 | Art. 14 Abs. 2 | geändert | RO/AGS 2021-148 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 18.12.2002 | 01.01.2003 | Erstfassung | BO/Abl. 52/2002 |
+| Ingress | 10.11.2021 | 05.07.2021 | geändert | RO/AGS 2021-148 |
 | Art. 3 Abs. 1 | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
 | Art. 4 Abs. 3 | 26.01.2011 | 24.01.2011 | eingefügt | BO/Abl. 5/2011 |
+| Art. 4 Abs. 3 | 10.11.2021 | 05.07.2021 | geändert | RO/AGS 2021-148 |
+| Art. 4 Abs. 3, b) | 10.11.2021 | 05.07.2021 | eingefügt | RO/AGS 2021-148 |
 | Art. 5 Abs. 1, c) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 5 Abs. 1, c<sup>bis</sup>) | 09.01.2008 | 01.01.2008 | eingefügt | BO/Abl. 2/2008 |
 | Art. 5 Abs. 1, d) | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 6/2009 |
 | Art. 5 Abs. 1, d) | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
 | Art. 5 Abs. 1, e) | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 6/2009 |
+| Art. 5 Abs. 1, e) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
+| Art. 5 Abs. 1, f) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 5 Abs. 2 | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 5 Abs. 2 | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
+| Art. 5 Abs. 2 | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 5 Abs. 3 | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
+| Art. 5 Abs. 3 | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 7 | 06.12.2006 | 01.11.2006 | totalrevidiert | BO/Abl. 52/2006 |
 | Art. 7 | 17.06.2015 | 01.09.2015 | totalrevidiert | BO/Abl. 26/2015 |
+| Art. 7 Abs. 1, g) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
+| Art. 7 Abs. 1, h) | 10.11.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-148 |
 | Art. 8 Abs. 1, a) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 8 Abs. 1, b) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 8 Abs. 1, b) | 14.01.2009 | 01.01.2009 | aufgehoben | BO/Abl. 6/2009 |
 | Art. 8 Abs. 1, d) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 8 Abs. 1, d) | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 6/2009 |
+| Art. 8 Abs. 1, d) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 8 Abs. 1, e) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 8 Abs. 2 | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 8 Abs. 2 | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
+| Art. 8 Abs. 2 | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 8 Abs. 3 | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
+| Art. 8 Abs. 3 | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 8 Abs. 4 | 26.01.2011 | 24.01.2011 | eingefügt | BO/Abl. 5/2011 |
 | Art. 9 Abs. 1, a) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 9 Abs. 1, a) | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
@@ -269,12 +305,21 @@ CSW BO/Abl. 52/2002
 | Art. 9 Abs. 1, f) | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 6/2009 |
 | Art. 9 Abs. 1, f) | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
 | Art. 9 Abs. 1, g) | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 6/2009 |
+| Art. 9 Abs. 1, g) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 9 Abs. 1, h) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
+| Art. 9 Abs. 1, i) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
+| Art. 9 Abs. 1, j) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 9 Abs. 1, k) | 26.01.2011 | 24.01.2011 | aufgehoben | BO/Abl. 5/2011 |
 | Art. 9 Abs. 2 | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 9 Abs. 2 | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
+| Art. 9 Abs. 2 | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 9 Abs. 3 | 14.01.2009 | 01.01.2009 | geändert | BO/Abl. 6/2009 |
 | Art. 9 Abs. 3 | 26.01.2011 | 24.01.2011 | geändert | BO/Abl. 5/2011 |
+| Art. 9 Abs. 3 | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
 | Art. 10 Abs. 1, c) | 09.01.2008 | 01.01.2008 | geändert | BO/Abl. 2/2008 |
 | Art. 11 | 06.12.2006 | 01.11.2006 | totalrevidiert | BO/Abl. 52/2006 |
 | Art. 11 | 17.06.2015 | 01.09.2015 | totalrevidiert | BO/Abl. 26/2015 |
+| Art. 11 Abs. 1, i) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
+| Art. 11 Abs. 1, j) | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
+| Art. 11 Abs. 1, k) | 10.11.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-148 |
+| Art. 14 Abs. 2 | 10.11.2021 | 01.10.2021 | geändert | RO/AGS 2021-148 |
