@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/732"
 title: "Verordnung vom 15. November 2017 über die Gebühren des Bundesamts für Sport (GebV-BASPO)"
 short: "GebV-BASPO"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-732-20180101-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2017-732-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Gebühren des Bundesamts für Sport
 
 (GebV-BASPO)
 
-vom 15. November 2017 (Stand am 1. Januar 2018)
+vom 15. November 2017 (Stand am 1. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 30 Absatz 1 des Sportförderungsgesetzes vom 17. Juni 2011[^1] (SpoFöG) und<br>auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],
+gestützt auf Artikel 30 Absatz 1 des Sportförderungsgesetzes vom 17. Juni 2011[^1] (SpoFöG) und <br>auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],
 
 verordnet:
 
@@ -94,7 +94,7 @@ Die Verordnung des VBS vom 14. September 2012[^4] über die Gebühren des Bundes
 
 ###### Art. 10 Änderung eines anderen Erlasses
 
-…[^5]
+...[^5]
 
 ###### Art. 11 Inkrafttreten
 
@@ -132,6 +132,7 @@ Anhang
 | J+S-Handbuch Lagersport/Trekking beim Bezug durch Jugendverbände, die mit der Kaderbildung beauftragt sind | 25 | je Exemplar |
 | Handbuch ESA | 50 | je Exemplar |
 | Leihmaterial J+S | 0,60 | je Kilogramm (brutto) |
+| Kurse und Module der Trainerbildung (je nach Umfang und Aufwand) | 50–250 | je Kurstag |
 | 5. Leistungsdiagnostik |  |  |
 | Ausdauertests, insbesondere Laktatstufentest, Höhenabklärung, VO<sub>2max</sub>-Test und Blutvolumenmessung (je nach Ausgestaltung) | 120–400 | je Person/Test |
 | Krafttests, insbesondere Muskelleistungs- und Grundkrafttest (je nach Ausgestaltung) | 80–240 | je Person/Test |
@@ -157,6 +158,6 @@ Anhang
 [^1]: SR 415.0
 [^2]: SR 172.010
 [^3]: SR 172.041.1
-[^4]: [AS 2012 4901, 2015 4139]
+[^4]: [AS 2012 4901; 2015 4139]
 [^5]: Die Änderung kann unter AS 2017 6601 konsultiert werden.
 [^6]: SR 172.041.11

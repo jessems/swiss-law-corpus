@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/732"
 title: "Ordinanza del 15 novembre 2017 sugli emolumenti dell'Ufficio federale dello sport (OEm UFSPO)"
 short: "OEm UFSPO"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-732-20180101-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2017-732-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dello sport
 
 (OEm UFSPO)
 
-del 15 novembre 2017 (Stato 1° gennaio 2018)
+del 15 novembre 2017 (Stato 1° ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -134,6 +134,7 @@ Allegato
 | Manuale G+S Sport di campo/Trekking, se ritirato presso le federazioni giovanili incaricate della formazione dei quadri | 25 | a esemplare |
 | Manuale ESA | 50 | a esemplare |
 | Materiale G+S in prestito | 0,60 | al chilo (lordo) |
+| Corsi e moduli della formazione degli allenatori (a seconda di dimensioni e tempo) | 50–250 | per giorno<br> di corso |
 | 5. Diagnostica delle prestazioni |  |  |
 | Test della resistenza, in particolare test del lattato, accertamenti in altitudine, misurazione del VO<sub>2max</sub> e misurazione del volume sanguigno | 120–400 | a persona/test |
 | Test della forza, in particolare delle prestazioni muscolari e della forza di base (a seconda delle prove) | 80–240 | a persona/test |
