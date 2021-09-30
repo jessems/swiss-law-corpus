@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207812/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/219269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17040"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.11
 
 Personalverordnung
-vom 13. Dezember 2011 (Stand 1. August 2021)
+vom 13. Dezember 2011 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -29,7 +29,8 @@ Art. 1
 Geltungsbereich
 a) Grundsatz
 
-Dieser Erlass gilt für die Mitarbeiterinnen und Mitarbeiter nach Art. 2 des Personalgesetzes.3
+Dieser Erlass gilt für die Mitarbeiterinnen und Mitarbeiter nach Art. 2 des Personalgesetzes. Als selbständige öffentlich-rechtliche Anstalten nach Art. 2 Abs. 2 des
+Personalgesetzes3 gelten auch die interkantonalen und interstaatlichen selbständigen öffentlich-rechtlichen Anstalten nach Anhang 4 dieses Erlasses.*
 1
 
 Die Mitarbeiterinnen und Mitarbeiter der Spitalverbunde und der Psychiatrieverbunde sowie des Zentrums für Labormedizin sind mit Ausnahme der Mitarbeiterinnen und Mitarbeiter, die eine höhere leitende Tätigkeit ausüben 4, der eidgenössischen Arbeitsgesetzgebung5 unterstellt.*
@@ -1642,7 +1643,7 @@ in Form eines Lohnzuschlags nach Anhang 3 zu diesem Erlass ausgerichtet.
 27
 
 143.11
-Das Baudepartement regelt im Einvernehmen mit dem Personalamt die Inkonvenienzentschädigungen nach Abs. 1 Bst. b und c dieser Bestimmung.
+Das Bau- und Umweltdepartement regelt im Einvernehmen mit dem Personalamt die Inkonvenienzentschädigungen nach Abs. 1 Bst. b und c dieser Bestimmung.*
 3
 
 Art. 91*
@@ -3040,6 +3041,7 @@ sGS 143.1.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1
 Art. 1, Abs. 2
 Art. 1, Abs. 3
 Art. 2, Abs. 1, a1)
@@ -3074,12 +3076,12 @@ Art. 37, Abs. 1
 Art. 41
 Art. 41, Abs. 1
 Art. 41, Abs. 2
-Art. 41, Abs. 2, a)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3112,10 +3114,10 @@ geändert
 Artikeltitel geändert
 geändert
 geändert
-aufgehoben
 
 nGS-Fundstelle
 47–32
+2022-033
 2014-046
 2014-046
 2014-059
@@ -3125,6 +3127,7 @@ nGS-Fundstelle
 
 Erlassdatum
 13.12.2011
+24.05.2022
 28.01.2014
 28.01.2014
 07.10.2014
@@ -3134,6 +3137,7 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2013
+01.09.2020
 01.01.2014
 01.01.2014
 01.01.2014
@@ -3233,13 +3237,10 @@ Vollzugsbeginn
 
 2018-050
 2018-050
-2018-050
 
 14.08.2018
 14.08.2018
-14.08.2018
 
-01.01.2019
 01.01.2019
 01.01.2019
 
@@ -3247,6 +3248,7 @@ Vollzugsbeginn
 
 143.11
 Bestimmung
+Art. 41, Abs. 2, a)
 Art. 41, Abs. 2, b)
 Art. 41, Abs. 2, c)
 Art. 41, Abs. 3
@@ -3289,13 +3291,13 @@ Art. 70
 Art. 71
 Art. 72
 Art. 73
-Art. 73a
 
 52
 
 Änderungstyp
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -3336,9 +3338,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
 
 nGS-Fundstelle
+2018-050
 2018-050
 2018-050
 2018-050
@@ -3381,9 +3383,9 @@ nGS-Fundstelle
 2017-055
 2017-055
 2017-055
-2017-055
 
 Erlassdatum
+14.08.2018
 14.08.2018
 14.08.2018
 14.08.2018
@@ -3426,9 +3428,9 @@ Erlassdatum
 04.07.2017
 04.07.2017
 04.07.2017
-04.07.2017
 
 Vollzugsbeginn
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3471,10 +3473,10 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2019
 
 143.11
 Bestimmung
+Art. 73a
 Art. 73b
 Art. 73c
 Art. 73d
@@ -3501,6 +3503,7 @@ Art. 87, Abs. 3
 Art. 89
 Art. 89, Abs. 2
 Art. 90, Abs. 1, a)
+Art. 90, Abs. 3
 Art. 91
 Art. 91, Abs. 1
 Art. 91, Abs. 1
@@ -3514,53 +3517,52 @@ Art. 100, Abs. 3
 Art. 104, Abs. 1
 Art. 104, Abs. 2
 Art. 105, Abs. 2
-Art. 105, Abs. 2
-Art. 106a
 
 Änderungstyp
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Artikeltitel geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 Artikeltitel geändert
-eingefügt
-eingefügt
 geändert
 geändert
-eingefügt
 aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
+2017-055
 2017-055
 2017-055
 2017-055
@@ -3573,8 +3575,10 @@ Erlassdatum
 04.07.2017
 04.07.2017
 04.07.2017
+04.07.2017
 
 Vollzugsbeginn
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3643,6 +3647,7 @@ Vollzugsbeginn
 
 2014-046
 2021-064
+2021-066
 2021-064
 2014-059
 2017-055
@@ -3654,6 +3659,7 @@ Vollzugsbeginn
 
 28.01.2014
 22.06.2021
+29.06.2021
 22.06.2021
 07.10.2014
 04.07.2017
@@ -3665,6 +3671,7 @@ Vollzugsbeginn
 
 01.01.2014
 01.08.2021
+01.10.2021
 01.08.2021
 01.01.2015
 01.01.2019
@@ -3679,29 +3686,25 @@ Vollzugsbeginn
 2014-059
 2014-059
 2018-050
-2021-064
-2021-064
 
 22.06.2021
 22.06.2021
 07.10.2014
 07.10.2014
 14.08.2018
-22.06.2021
-22.06.2021
 
 01.08.2021
 01.08.2021
 01.01.2015
 01.01.2015
 01.01.2019
-01.08.2021
-01.08.2021
 
 53
 
 143.11
 Bestimmung
+Art. 105, Abs. 2
+Art. 106a
 Art. 108, Abs. 2
 Art. 108a
 Art. 111a
@@ -3738,8 +3741,13 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 3
+Anhang 4
+
+54
 
 Änderungstyp
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3776,8 +3784,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 nGS-Fundstelle
+2021-064
+2021-064
 2018-050
 2018-050
 2019-060
@@ -3793,6 +3804,8 @@ nGS-Fundstelle
 2018-050
 
 Erlassdatum
+22.06.2021
+22.06.2021
 14.08.2018
 14.08.2018
 03.09.2019
@@ -3808,6 +3821,8 @@ Erlassdatum
 14.08.2018
 
 Vollzugsbeginn
+01.08.2021
+01.08.2021
 01.01.2019
 01.01.2019
 01.10.2019
@@ -3850,6 +3865,7 @@ Vollzugsbeginn
 2019-061
 2020-110
 2014-059
+2022-033
 
 10.09.2019
 10.09.2019
@@ -3873,6 +3889,7 @@ Vollzugsbeginn
 10.09.2019
 15.12.2020
 07.10.2014
+24.05.2022
 
 01.01.2020
 01.01.2020
@@ -3896,23 +3913,12 @@ Vollzugsbeginn
 01.01.2020
 01.01.2021
 01.01.2015
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-13.12.2011
-01.01.2013
-Erlass
-
-54
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-47–32
+01.09.2020
 
 143.11
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+13.12.2011
 28.01.2014
 28.01.2014
 28.01.2014
@@ -3926,6 +3932,7 @@ Erlassdatum
 28.01.2014
 
 Vollzugsbeginn
+01.01.2013
 01.01.2014
 01.01.2014
 01.01.2014
@@ -3939,6 +3946,7 @@ Vollzugsbeginn
 01.01.2014
 
 Bestimmung
+Erlass
 Art. 1, Abs. 2
 Art. 1, Abs. 3
 Art. 27, Abs. 2, c)
@@ -3980,9 +3988,6 @@ Art. 89
 04.07.2017
 04.07.2017
 04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
 
 01.01.2014
 01.01.2014
@@ -4013,9 +4018,6 @@ Art. 89
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2019
-01.01.2019
 
 Art. 89, Abs. 2
 Art. 2, Abs. 1, a1)
@@ -4046,11 +4048,9 @@ Art. 69
 Art. 70
 Art. 71
 Art. 72
-Art. 73
-Art. 73a
-Art. 73b
 
 Änderungstyp
+Grunderlass
 geändert
 geändert
 geändert
@@ -4091,11 +4091,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+47–32
 2014-046
 2014-046
 2014-046
@@ -4130,9 +4128,6 @@ nGS-Fundstelle
 2014-059
 2014-059
 2014-059
-2017-055
-2017-055
-2017-055
 2017-055
 2017-055
 2017-055
@@ -4148,14 +4143,23 @@ Erlassdatum
 04.07.2017
 04.07.2017
 04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
 
 Vollzugsbeginn
+01.01.2018
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 
 Bestimmung
+Art. 73
+Art. 73a
+Art. 73b
 Art. 73c
 Art. 73d
 Art. 73e
@@ -4255,9 +4259,7 @@ Art. 12
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
 
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4273,20 +4275,13 @@ Art. 34
 Art. 35, Abs. 1
 Art. 35, Abs. 2
 Art. 37, Abs. 1
-Art. 41
-
-14.08.2018
-14.08.2018
-
-01.01.2019
-01.01.2019
-
-Art. 41, Abs. 1
-Art. 41, Abs. 2
 
 56
 
 Änderungstyp
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4323,9 +4318,6 @@ aufgehoben
 geändert
 geändert
 geändert
-Artikeltitel geändert
-geändert
-geändert
 
 nGS-Fundstelle
 2017-055
@@ -4343,9 +4335,9 @@ nGS-Fundstelle
 2017-055
 2017-055
 2017-055
-2018-050
-2018-050
-2018-050
+2017-055
+2017-055
+2017-055
 2018-050
 2018-050
 2018-050
@@ -4369,7 +4361,12 @@ nGS-Fundstelle
 2018-050
 
 143.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+14.08.2018
+01.01.2019
+Art. 41
+14.08.2018
+14.08.2018
 14.08.2018
 14.08.2018
 14.08.2018
@@ -4403,7 +4400,8 @@ Erlassdatum
 14.08.2018
 14.08.2018
 
-Vollzugsbeginn
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4437,7 +4435,8 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 
-Bestimmung
+Art. 41, Abs. 1
+Art. 41, Abs. 2
 Art. 41, Abs. 2, a)
 Art. 41, Abs. 2, b)
 Art. 41, Abs. 2, c)
@@ -4482,32 +4481,23 @@ Art. 127
 14.08.2018
 14.08.2018
 09.10.2018
-03.09.2019
-03.09.2019
-03.09.2019
-10.09.2019
 
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.01.2020
 
 Art. 132, Abs. 1, d)
 Art. 141, Abs. 3
 Art. 159a
 Art. 176
 Anhang 1
-Art. 78a
-Art. 111a
-Art. 136, Abs. 2
-Art. 78b
 
 Änderungstyp
+Artikeltitel geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4546,12 +4536,11 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 nGS-Fundstelle
+2018-050
+2018-050
+2018-050
 2018-050
 2018-050
 2018-050
@@ -4590,15 +4579,15 @@ nGS-Fundstelle
 2018-050
 2018-050
 2018-060
-2019-060
-2019-060
-2019-060
-2019-061
 
 57
 
 143.11
 Erlassdatum
+03.09.2019
+03.09.2019
+03.09.2019
+10.09.2019
 10.09.2019
 10.09.2019
 10.09.2019
@@ -4625,6 +4614,10 @@ Erlassdatum
 22.06.2021
 
 Vollzugsbeginn
+01.10.2019
+01.10.2019
+01.10.2019
+01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -4651,6 +4644,10 @@ Vollzugsbeginn
 01.08.2021
 
 Bestimmung
+Art. 78a
+Art. 111a
+Art. 136, Abs. 2
+Art. 78b
 Art. 78c
 Art. 78d
 Art. 82a
@@ -4683,6 +4680,9 @@ Art. 97
 22.06.2021
 22.06.2021
 22.06.2021
+29.06.2021
+24.05.2022
+24.05.2022
 
 01.08.2021
 01.08.2021
@@ -4691,6 +4691,9 @@ Art. 97
 01.08.2021
 01.08.2021
 01.08.2021
+01.10.2021
+01.09.2020
+01.09.2020
 
 Art. 97, Abs. 3
 Art. 100, Abs. 3
@@ -4699,10 +4702,17 @@ Art. 106a
 Art. 116, Abs. 1
 Art. 116, Abs. 1, e)
 Art. 119a, Abs. 2
+Art. 90, Abs. 3
+Art. 1, Abs. 1
+Anhang 4
 
 58
 
 Änderungstyp
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4734,8 +4744,15 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
+2019-060
+2019-060
+2019-060
+2019-061
 2019-061
 2019-061
 2019-061
@@ -4767,6 +4784,9 @@ nGS-Fundstelle
 2021-064
 2021-064
 2021-064
+2021-066
+2022-033
+2022-033
 
 143.11
 Anhang 1: Referenzfunktionen (Art. 73b)
@@ -5980,3 +6000,17 @@ Fr.
 2.40
 
 1	Fassung gemäss II. Nachtrag vom 7. Oktober 2014, nGS 2014-059.
+
+143.11
+Anhang 4: Interkantonale und interstaatliche öffentlich-rechtliche
+Anstalten (Art. 1)
+Folgende interkantonalen und interstaatlichen selbständigen öffentlich-rechtlichen
+Anstalten gelten als selbständige öffentlich-rechtliche Anstalten nach Art. 2 Abs. 2
+des Personalgesetzes1:
+a) Ost – Ostschweizer Fachhochschule
+
+1
+
+sGS 143.1.
+
+1
