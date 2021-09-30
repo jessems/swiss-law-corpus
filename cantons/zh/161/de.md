@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207306/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 1
 
@@ -150,7 +150,7 @@ welche Aufgaben des Regierungsrates durch die Direktion wahrgenommen werden.
 § 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreiswahl- Kreiswahlvorsteherschaft
 vorsteherschaften die wahlleitende Behörde.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 3
 
@@ -239,7 +239,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 5
 
@@ -316,7 +316,7 @@ oder den Datenschutzbeauftragten gegenüber jedem anderen Amt
 und jeder anderen Anstellung auf der Ebene des Kantons, eines
 Bezirks oder einer Gemeinde,
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 7
 
@@ -402,7 +402,7 @@ die Mitglieder der übrigen Organe vier Jahre.25
 mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 9
 
@@ -506,7 +506,7 @@ Präsident),
 4. Rechnungsprüfungskommission in Versammlungsgemeinden
 (Mitglieder und Präsidentin oder Präsident),
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 11
 
@@ -596,7 +596,7 @@ Vertretung
 2 Jede Person kann nur einen Wahlvorschlag unterzeichnen. Die
 Unterzeichnung kann nicht zurückgezogen werden.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 13
 
@@ -686,7 +686,7 @@ b. von eidgenössischen oder kantonalen Abstimmungen einerseits
 und Erneuerungswahlen des Kantonsrates und des Regierungsrates anderseits.
 4 Für zweite Wahlgänge gelten diese Ausschlüsse nicht.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 15
 
@@ -782,7 +782,7 @@ oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1
 lit. b beauftragen.30
 4 Bei kantonalen Vorlagen kann der Kantonsrat überdies den Beleuchtenden Bericht der Genehmigung durch die Geschäftsleitung des
 Kantonsrates unterstellen.
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 17
 
@@ -876,7 +876,7 @@ a. sie nicht amtlich sind,
 Stimmzettel
 b. sie nicht abgestempelt sind, sofern bei einer Wahl mehrere Stimmzettel zur Verfügung stehen,
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 19
 
@@ -963,7 +963,7 @@ Protokoll festgehalten, das von der Präsidentin oder dem Präsidenten
 und von der Sekretärin oder dem Sekretär der wahlleitenden Behörde
 unterzeichnet wird.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 21
 
@@ -1079,7 +1079,7 @@ die im betreffenden Wahlkreis zu vergeben sind.
 2 Der Zuteilungs-Divisor wird so festgelegt, dass beim Verfahren
 nach Abs. 1 genau 180 Sitze vergeben werden.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 23
 
@@ -1176,7 +1176,7 @@ als Rest, der massgebenden Stimmen,
 b. unter den massgebenden Stimmen: die Zahl der Stimmen, die jede
 kandidierende Person erhalten hat (Kandidatenstimmen), und die
 Zahl der Zusatzstimmen jeder Liste,
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 25
 
@@ -1208,9 +1208,8 @@ b. ihre Listen zusammen mindestens 3% aller Parteistimmen im ganzen Kanton erhal
 c. Oberzuteilung
 auf die Listengruppen
 
-§ 103.15 1 Die Parteistimmenzahl einer Liste wird durch die Zahl
-der im betreffenden Wahlkreis zu vergebenden Sitze geteilt und zur
-nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
+§ 103. 1 Die Parteistimmenzahl einer Liste wird durch die Zahl
+der im betreffenden Wahlkreis zu vergebenden Sitze geteilt. Das ungerundete Ergebnis heisst Wählerzahl der Liste.48
 2 In jeder Listengruppe werden die Wählerzahlen der Listen
 zusammengezählt. Die Summe wird durch den Kantons-Wahlschlüssel
 geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis
@@ -1230,6 +1229,7 @@ a.28 jeder Wahlkreis die ihm von der Direktion zugewiesene Zahl von
 Sitzen erhält,
 b. jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl
 von Sitzen erhält.
+
 26
 
 Gesetz über die politischen Rechte (GPR)
@@ -1272,7 +1272,7 @@ ihrer Vereidigung.
 § 110. 1 Für die Wahl der Zürcher Mitglieder des Nationalrates Nationalrat
 sind die Wahlvorschläge bis spätestens am elften Donnerstag vor dem
 Wahltag (73. Tag) der Direktion einzureichen.
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 27
 
@@ -1358,7 +1358,7 @@ Amtsblatt.
 2 Mit der Veröffentlichung beginnt die Frist zur Einreichung der
 Unterschriften gemäss Art. 27 KV5.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 29
 
@@ -1437,7 +1437,7 @@ beschlossen hat, einen Gegenvorschlag ausarbeiten zu lassen,
 b. innert 30 Monaten nach Einreichung der Initiative in den übrigen
 Fällen.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 31
 
@@ -1528,7 +1528,7 @@ des Kantonsrates in schriftlicher Form begründen.
 Initiativkomitee
 2 Die vorberatende Kommission kann eine Vertretung des Initiativkomitees zur Begründung der Initiative anhören. Sie kann der Vertretung einen allfälligen Gegenvorschlag zur Stellungnahme unterbreiten.44
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 33
 
@@ -1634,7 +1634,7 @@ Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestech
 2 Die Unterzeichnung der Unterschriftenliste richtet sich nach den
 entsprechenden Bestimmungen über die Volksinitiative.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 35
 
@@ -1726,7 +1726,7 @@ Gemeindevorstand, an die Stelle des Kantonsrates das Gemeindeparlament.
 b. An die Stelle des Amtsblattes tritt das Publikationsorgan der
 Gemeinde.
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 37
 
@@ -1821,7 +1821,7 @@ Stelle des Kantonsrates das Gemeindeparlament.
 b. An die Stelle des Kantonsratsreferendums tritt das Parlamentsreferendum.
 c. An die Stelle eines Kantonsratsbeschlusses tritt ein Beschluss des
 Gemeindeparlaments.
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 39
 
@@ -1920,7 +1920,7 @@ Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .13
 Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .13
 Das Landwirtschaftsgesetz vom 2. September 1979: . . .13
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 41
 
@@ -2005,7 +2005,7 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009,
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 7
 
-1. 7. 21 - 113
+1. 10. 21 - 114
 
 43
 
@@ -2049,5 +2049,7 @@ seit 1. Mai 2020.
 Kraft seit 1. Juli 2021.
 47 Fassung gemäss G vom 30. November 2020 (OS 76, 193; ABl 2018-07-13). In
 Kraft seit 1. Juli 2021.
+48 Fassung gemäss G vom 22. März 2021 (OS 76, 281; ABl 2020-02-21). In Kraft
+seit 1. Oktober 2021.
 
 44
