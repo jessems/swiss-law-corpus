@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Verordnung des VBS vom 25. Mai 2012 über Sportförderungsprogramme und -projekte (VSpoFöP)"
 short: "VSpoFöP"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2012-462-20210101-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2012-462-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS<br>über Sportförderungsprogramme und -projekte
 
 (VSpoFöP)
 
-vom 25. Mai 2012 (Stand am 1. Januar 2021)
+vom 25. Mai 2012 (Stand am 1. Oktober 2021)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS),
 
@@ -51,11 +51,11 @@ In dieser Verordnung bedeuten:
 - d. *Schulen*: die obligatorische Schule nach Artikel 48 SpoFöV sowie die Schulen der Sekundarstufe II;
 - e. *Aktivität:*eine einzelne, zeitlich beschränkte, sportliche Tätigkeit (Lektion, Training, Tour oder Wettkampf).
 
-###### Art. 3 Sportarten und Disziplinen[^3]
+###### Art. 3 Sportarten[^3]
 
 <sup>1</sup> J+S-Angebote können in den Sportarten nach Anhang 1 durchgeführt werden.
 
-<sup>1bis</sup> Anhang 1*a* legt fest, welche Sportarten in welche Disziplinen unterteilt sind.[^4]
+<sup>1bis</sup> ...[^4]
 
 <sup>2</sup> Die Sportart Allround darf ausschliesslich für Kinder angeboten werden.
 
@@ -143,9 +143,9 @@ Ein J+S-Kurs umfasst Aktivitäten in den J+S-Sportarten, die regelmässig durchg
 
 <sup>4</sup> Lager, an denen ausschliesslich Kinder teilnehmen, dürfen auch ohne gemeinsame Übernachtung durchgeführt werden.
 
-###### Art. 12 Leitung
+###### Art. 12[^13] Leitung
 
-Zur Durchführung eines J+S-Lagers braucht es mindestens zwei J+S-Leiterinnen und -Leiter, die in der entsprechenden Sportart oder Disziplin und der Zielgruppe Kinder oder Jugendliche anerkannt sind.
+Zur Durchführung eines J+S-Lagers braucht es mindestens zwei J+S-Leiterinnen und -Leiter, die in der entsprechenden Sportart und der Zielgruppe Kinder oder Jugendliche anerkannt sind.
 
 ###### Art. 13 Teilnehmerzahl und Gruppengrösse
 
@@ -159,7 +159,7 @@ Zur Durchführung eines J+S-Lagers braucht es mindestens zwei J+S-Leiterinnen un
 
 <sup>2</sup> Ein Lager in der Nutzergruppe 3 darf drei Tage dauern, wenn innerhalb des gleichen J+S-Angebots zusätzlich ein Lager nach Absatz 1 durchgeführt wird.
 
-<sup>3</sup> Pro Lagertag sind mindestens zwei Einheiten J+S-Aktivitäten durchzuführen, je eine am Vormittag und am Nachmittag oder je eine am Vormittag und am Abend oder je eine am Nachmittag und am Abend. Insgesamt müssen die J+S-Aktivitäten mindestens vier Stunden dauern.[^13]
+<sup>3</sup> Pro Lagertag sind mindestens zwei Einheiten J+S-Aktivitäten durchzuführen, je eine am Vormittag und am Nachmittag oder je eine am Vormittag und am Abend oder je eine am Nachmittag und am Abend. Insgesamt müssen die J+S-Aktivitäten mindestens vier Stunden dauern.[^14]
 
 <sup>4</sup> An- und Abreisetag gelten zusammen als ein Lagertag, wenn an diesen beiden Tagen zusammen mindestens vier Stunden J+S-Aktivitäten durchgeführt werden.
 
@@ -175,7 +175,7 @@ Zur Durchführung eines J+S-Lagers braucht es mindestens zwei J+S-Leiterinnen un
 
 ## 4. Abschnitt: ...
 
-###### Art. 16–20[^14]
+###### Art. 16–20[^15]
 
 ## 5. Abschnitt: Kaderbildung allgemein (Art. 14 Abs. 1 SpoFöV)
 
@@ -187,7 +187,7 @@ Zur Kaderbildung werden Kandidatinnen und Kandidaten zugelassen, die:
 
 - a. Schweizer oder Liechtensteiner Staatsangehörige sind oder die ausländische Staatsangehörige sind und ihren Wohnsitz in der Schweiz haben;
 - b. im Kursjahr das 18. Altersjahr vollendet haben;
-- c.[^15] die besonderen Zulassungsvoraussetzungen für die Teilnahme an den Angeboten der Kaderbildung erfüllen (Art. 30, 33 und 42).
+- c.[^16] die besonderen Zulassungsvoraussetzungen für die Teilnahme an den Angeboten der Kaderbildung erfüllen (Art. 30, 33 und 42).
 
 <sup>1bis</sup>
 
@@ -195,7 +195,7 @@ Zur Ausbildung als J+S-Leiterin oder J+S-Leiter Schulsport werden zugelassen:
 
 - a. Studierende und Absolventinnen und Absolventen eines Studiengangs an einer pädagogischen Hochschule mit einer Ausrichtung auf den Sport- und Bewegungsunterricht;
 - b. Studierende und Absolventinnen und Absolventen eines sportwissenschaftlichen Studiengangs oder einer verwandten Disziplin an einer universitären Hochschule;
-- c. pädagogisch ausgebildete Fachpersonen, die schulnahe Betreuungsaufgaben erfüllen.[^16]
+- c. pädagogisch ausgebildete Fachpersonen, die schulnahe Betreuungsaufgaben erfüllen.[^17]
 
 <sup>2</sup> Ausländische Staatsangehörige ohne Wohnsitz in der Schweiz werden zugelassen, wenn sie regelmässig für einen Organisator von J+S-Angeboten oder von Angeboten der Kaderbildung tätig sind.
 
@@ -229,7 +229,7 @@ Das BASPO beaufsichtigt die Kaderbildung der Kantone und der beauftragten Verbä
 
 ###### Art. 24 Entzug und Sistierung von Kaderanerkennungen
 
-<sup>1</sup> In Fällen nach Artikel 10 Absatz 2 des Sportförderungsgesetzes vom 17. Juni 2011[^17] (SpoFöG) sistiert das BASPO auf Anzeige oder von Amtes wegen die Kaderanerkennung ohne Verzug.
+<sup>1</sup> In Fällen nach Artikel 10 Absatz 2 des Sportförderungsgesetzes vom 17. Juni 2011[^18] (SpoFöG) sistiert das BASPO auf Anzeige oder von Amtes wegen die Kaderanerkennung ohne Verzug.
 
 <sup>2</sup> In Fällen nach Artikel 10 Absatz 3 SpoFöG entscheidet das BASPO, ob die Kaderanerkennung befristet oder unbefristet entzogen werden soll. Die Zeit der Sistierung wird an die Dauer des befristeten Entzugs angerechnet.
 
@@ -250,17 +250,17 @@ Für die Durchführung von Modulen der Weiterbildung oder für die Vermittlung v
 
 ###### Art. 27 Ausbildung
 
-<sup>1</sup> Die Ausbildung zur J+S-Leiterin oder zum J+S-Leiter erfolgt in J+S-Leiterkursen sportarten- und disziplinenspezifisch für die Zielgruppen Kinder oder Jugendliche.
+<sup>1</sup> Die Ausbildung zur J+S-Leiterin oder zum J+S-Leiter erfolgt in J+S-Leiterkursen sportartenspezifisch für die Zielgruppen Kinder oder Jugendliche.[^19]
 
 <sup>2</sup> In den J+S-Leiterkursen werden pädagogische, sportmotorische und methodische Grundkenntnisse vermittelt.
 
 <sup>3</sup> Das BASPO bietet Personen, die über eine dem Leiterkurs gleichwertige Ausbildung verfügen, verkürzte Ausbildungen in der Form von Einführungskursen an.
 
-###### Art. 28[^18] Weiterbildung
+###### Art. 28[^20] Weiterbildung
 
 <sup>1</sup> In der Weiterbildung werden die Leiter-Kompetenzen vertieft und erweitert. Die Weiterbildung ist modular aufgebaut.
 
-<sup>2</sup> Mit der Absolvierung von zielgruppenspezifischen Weiterbildungsmodulen erfüllen J+S-Leiterinnen und Leiter die Weiterbildungspflicht für alle Sportarten oder Disziplinen in der jeweiligen Zielgruppe, in denen sie anerkannt sind.
+<sup>2</sup> Mit der Absolvierung von Weiterbildungsmodulen oder mit der Absolvierung eines J+S-Leiterkurses erfüllen J+S-Leiterinnen und -Leiter die Weiterbildungspflicht in allen Sportarten, in denen sie anerkannt sind.
 
 <sup>3</sup> Weiterbildungsmodule, deren Ziele über den blossen Erhalt der Leiteranerkennung hinausgehen, müssen zur Erfüllung der Weiterbildungspflicht mindestens so weit absolviert werden, wie Weiterbildungsmodule dauern, die ausschliesslich dem Erhalt der Leiteranerkennung dienen.
 
@@ -325,7 +325,7 @@ J+S-Coaches sind verantwortlich für die vorschriftsgemässe Durchführung der J
 
 ## 8. Abschnitt: ...
 
-###### Art. 35–39[^19]
+###### Art. 35–39[^21]
 
 ## 9. Abschnitt: J+S-Expertinnen und -Experten (Art. 19 SpoFöV)
 
@@ -333,7 +333,7 @@ J+S-Coaches sind verantwortlich für die vorschriftsgemässe Durchführung der J
 
 <sup>1</sup> Die Ausbildung zur J+S-Expertin oder zum J+S-Experten für die Durchführung der J+S-Kaderbildung erfolgt in entsprechenden J+S-Expertenkursen.
 
-<sup>2</sup> Die Ausbildung erfolgt sportarten- und disziplinenspezifisch für die Zielgruppen Kinder oder Jugendliche; die Ausbildung von J+S-Coachexpertinnen und -experten erfolgt in themenspezifischen Kursen.
+<sup>2</sup> Die Ausbildung erfolgt sportartenspezifisch; die Ausbildung von J+S-Coachexpertinnen und -experten erfolgt in themenspezifischen Kursen.[^22]
 
 <sup>3</sup> Das BASPO führt die Ausbildung durch. Es kann Kantone oder Sport- und Jugendverbände mit der Durchführung beauftragen.
 
@@ -364,11 +364,11 @@ Zur Aus- und Weiterbildung werden Kandidatinnen und Kandidaten zugelassen, welch
 
 <sup>1</sup> J+S-Expertinnen und -Experten führen die Kaderbildung in der entsprechenden Sportart oder für die entsprechende Zielgruppe durch.
 
-<sup>2</sup> In Sportarten, Disziplinen oder bei Aktivitäten mit besonderen Sicherheitsvorschriften können J+S-Expertinnen und ‑Experten als Sicherheitsfachleute für die Beurteilung von Kurs- oder Lagerprogrammen eingesetzt werden.
+<sup>2</sup> In Sportarten oder bei Aktivitäten mit besonderen Sicherheitsvorschriften können J+S-Expertinnen und ‑Experten als Sicherheitsfachleute für die Beurteilung von Kurs- oder Lagerprogrammen eingesetzt werden.[^23]
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> ...[^24]
 
-<sup>4</sup> Das BASPO kann mit J+S-Expertinnen und -Experten Kaderkurse zur Vorbereitung oder Weiterentwicklung der J+S-Kaderbildung durchführen.[^21]
+<sup>4</sup> Das BASPO kann mit J+S-Expertinnen und -Experten Kaderkurse zur Vorbereitung oder Weiterentwicklung der J+S-Kaderbildung durchführen.[^25]
 
 ## 10. Abschnitt: Beitragsgewährung (Art. 22–26 SpoFöV)
 
@@ -378,7 +378,7 @@ Zur Aus- und Weiterbildung werden Kandidatinnen und Kandidaten zugelassen, welch
 
 <sup>2</sup> Für J+S-Kurse mit Kindern in der Nutzergruppe 5 werden erhöhte Beiträge ausgerichtet.
 
-<sup>3 und 4</sup> ...[^22]
+<sup>3 und 4</sup> ...[^26]
 
 <sup>5</sup> Die Maximalbeiträge sind in Anhang 3 festgelegt.
 
@@ -390,7 +390,7 @@ Zur Aus- und Weiterbildung werden Kandidatinnen und Kandidaten zugelassen, welch
 
 <sup>3</sup> Für J+S-Lager, die nach Artikel 11 Absatz 3 oder 4 durchgeführt werden, reduzieren sich die Beiträge um die Hälfte.
 
-<sup>4</sup> ...[^23]
+<sup>4</sup> ...[^27]
 
 ###### Art. 46 Beiträge für die Teilnahme an Wettkämpfen
 
@@ -398,17 +398,17 @@ Zur Aus- und Weiterbildung werden Kandidatinnen und Kandidaten zugelassen, welch
 
 <sup>2</sup> In Kursen der Nutzergruppe 2 gelten Wettkämpfe als Trainingsstunden, sofern die betreffenden Kinder und Jugendlichen an den Wettkämpfen zusätzlich zu den Aktivitäten nach Artikel 9 Absatz 4 teilnehmen.
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^28]
 
 <sup>4</sup> Das BASPO kann Einschränkungen für die Teilnahme von Kindern an Wettkämpfen festlegen.
 
-###### Art. 47[^25]
+###### Art. 47[^29]
 
-###### Art. 48[^26] Beiträge für Bergführerinnen und Bergführer
+###### Art. 48[^30] Zusätzliche Beiträge für Bergführerinnen und Bergführer[^31]
 
 Für den Einsatz von Bergführerinnen und Bergführern mit eidgenössischem Fachausweis in der Sportart Bergsport kann den Organisatoren der J+S-Angebote und der Angebote der J+S-Kaderbildung ein zusätzlicher Beitrag nach Anhang 5 ausgerichtet werden.
 
-###### Art. 49[^27] Zusätzliche Beiträge für J+S-Teilnehmerinnen und -Teilnehmer mit Behinderungen
+###### Art. 49[^32] Zusätzliche Beiträge für J+S-Teilnehmerinnen und -Teilnehmer mit Behinderungen
 
 <sup>1</sup>
 
@@ -430,13 +430,13 @@ Nimmt an einem J+S-Kurs oder -Lager mindestens eine Person teil, die als Folge e
 Führen Kantone oder Sport- oder Jugendverbände im Auftrag des BASPO Module der Aus- und Weiterbildung von J+S-Expertinnen und -Experten durch, so schliesst das BASPO mit ihnen eine Vereinbarung ab und legt darin fest:
 
 - a. die Abgeltung des Kantons oder Verbands für dessen Aufwand für Unterkunft, Verpflegung und Nutzung von Sport- und Transportinfrastrukturen, wobei die Abgeltung 200 Franken pro Tag und für jede Teilnehmerin und jeden Teilnehmer nicht übersteigen darf;
-- b. die allfällige Beteiligung der Teilnehmerinnen und Teilnehmer an den Kosten für die Nutzung von Sport- und Transportinfrastrukturen.[^28]
+- b. die allfällige Beteiligung der Teilnehmerinnen und Teilnehmer an den Kosten für die Nutzung von Sport- und Transportinfrastrukturen.[^33]
 
-<sup>3</sup> Es werden keine Beiträge ausgerichtet und keine Gutscheine für die An- und Rückreise der Teilnehmerinnen und Teilnehmer zum Kursort zur Verfügung gestellt, wenn eine Bildungsinstitution die Kaderbildung als integrierten Teil eines Ausbildungslehrgangs durchführt und die Teilnahme an dieser Kaderbildung obligatorisch ist.[^29]
+<sup>3</sup> Es werden keine Beiträge ausgerichtet und keine Gutscheine für die An- und Rückreise der Teilnehmerinnen und Teilnehmer zum Kursort zur Verfügung gestellt, wenn eine Bildungsinstitution die Kaderbildung als integrierten Teil eines Ausbildungslehrgangs durchführt und die Teilnahme an dieser Kaderbildung obligatorisch ist.[^34]
 
-<sup>4</sup> Die von Jugendverbänden organisierte Kaderbildung wird nach dem Bundesgesetz vom 6. Oktober 1989[^30] über die Förderung der ausserschulischen Jugendarbeit entschädigt.
+<sup>4</sup> Die von Jugendverbänden organisierte Kaderbildung wird nach dem Bundesgesetz vom 6. Oktober 1989[^35] über die Förderung der ausserschulischen Jugendarbeit entschädigt.
 
-###### Art. 51[^31] Beiträge an nationale Verbände für deren Leistungen <br>in der J+S-Kaderbildung
+###### Art. 51[^36] Beiträge an nationale Verbände für deren Leistungen <br>in der J+S-Kaderbildung
 
 <sup>1</sup> Die Beiträge an nationale Sport- und Jugendverbände für deren Leistungen in der J+S-Kaderbildung decken höchstens 50 Prozent der AHV-pflichtigen Entschädigungen, die der Verband den für die Ausbildung in der jeweiligen J+S-Sportart verantwortlichen Personen entrichtet hat; sie betragen jedoch höchstens 200 000 Franken.
 
@@ -484,7 +484,7 @@ J+S-Angebote sowie Kurse und Module der Kaderbildung werden im Nationalen Inform
 
 ###### Art. 57 Bezeichnung eines J+S-Coach
 
-<sup>1</sup> Die Organisatoren von J+S-Angeboten bezeichnen für jedes Angebot einen verantwortlichen J+S-Coach als Vertreterin oder Vertreter der Organisation gegenüber den kantonalen Amtsstellen für J+S und dem BASPO.[^32]
+<sup>1</sup> Die Organisatoren von J+S-Angeboten bezeichnen für jedes Angebot einen verantwortlichen J+S-Coach als Vertreterin oder Vertreter der Organisation gegenüber den kantonalen Amtsstellen für J+S und dem BASPO.[^37]
 
 <sup>2</sup> Der J+S-Coach vertritt die Organisation in allen Belangen von J+S.
 
@@ -492,7 +492,14 @@ J+S-Angebote sowie Kurse und Module der Kaderbildung werden im Nationalen Inform
 
 <sup>1</sup> Der J+S-Coach meldet ein J+S-Angebot spätestens 30 Tage vor Beginn des ersten J+S-Kurses oder ‑Lagers an. Die gleiche Frist gilt für die Nachmeldung von Kursen und Lagern zu einem bereits angemeldeten Angebot.
 
-<sup>2</sup> ...[^33]
+<sup>2</sup>
+
+Die Anmeldung muss mindestens die folgenden Angaben enthalten:
+
+- a. die J+S-Sportarten, die Gegenstand des J+S-Angebots sind;
+- b. die Bezeichnung der einzelnen Kurse mit Angabe der Dauer sowie den geplanten Aktivitätsdaten und -zeiten;
+- c. die voraussichtliche Gruppengrösse;
+- d. die voraussichtlich eingesetzten J+S-Leiterinnen und -Leiter.[^38]
 
 <sup>3</sup> Die zuständige Behörde entscheidet über die Bewilligung der Angebote vor deren Beginn.
 
@@ -645,7 +652,7 @@ Das BASPO richtet den Organisatoren der Aus- und Weiterbildung für ESA-Leiterin
 Keine Beiträge werden ausgerichtet:
 
 - a. für angehende Expertinnen und Experten, die in Weiterbildungskursen bei Expertinnen und Experten hospitieren;
-- b. für Aus- und Weiterbildungskurse, die in andere Aus-oder Weiterbildungsangebote des Organisators integriert stattfinden.[^34]
+- b. für Aus- und Weiterbildungskurse, die in andere Aus-oder Weiterbildungsangebote des Organisators integriert stattfinden.[^39]
 
 <sup>4</sup> Das BASPO legt die Beiträge im Einzelfall fest. Es berücksichtigt dabei namentlich die Dichte des Angebots an ESA-Kursen in den einzelnen Regionen oder Sportarten.
 
@@ -675,7 +682,7 @@ Das BASPO finanziert die von ihm durchgeführten Kurse der ESA-Kaderbildung.
 
 Der Bund kann Drucksachen, Lehr- und Lernmedien und Auszeichnungen zur Verfügung stellen. Das BASPO bestimmt den Anteil der Kosten, den die Empfänger von Drucksachen, Lehr- und Lernmedien zu übernehmen haben.
 
-# 3a. Kapitel:[^35] Schweizerischer Schulsporttag (Art. 40 Abs. 4 SpoFöV)
+# 3a. Kapitel:[^40] Schweizerischer Schulsporttag (Art. 40 Abs. 4 SpoFöV)
 
 ###### Art. 78a
 
@@ -716,7 +723,7 @@ Einer Sportanlage kommt nationale Bedeutung zu, wenn:
 
 Das BASPO kann an die Neuerstellung einer Sportanlage von nationaler Bedeutung oder den Umbau einer Sportanlage in eine solche von nationaler Bedeutung Beiträge leisten, wenn:
 
-- a. die betreffende Anlage im NASAK[^36]-Katalog aufgeführt ist;
+- a. die betreffende Anlage im NASAK[^41]-Katalog aufgeführt ist;
 - b. der Betrieb der Anlage und insbesondere die Finanzierung des Betriebs, inklusive des laufenden und periodischen Unterhalts durch die Trägerschaft langfristig gesichert ist;
 - c. die Benützung der Anlage für Sportaktivitäten von nationaler Bedeutung durch Verträge zwischen der Trägerschaft und den betreffenden Sportverbänden und Organisatoren von Sportveranstaltungen langfristig gewährleistet ist;
 - d. die Finanzierung des Bauvorhabens unter Einrechnung allfälliger Bundesbeiträge gesichert ist.
@@ -771,11 +778,11 @@ Folgende Leistungen von Kantonen und Gemeinden gelten als anrechenbare Beträge 
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. Januar 1992[^37] über die Entschädigungsansätze für Kurse der Sportverbände und weiteren Sportorganisationen;
-- 2. Verordnung des VBS vom 31. Oktober 2001[^38] über Dopingmittel und ‑methoden;
-- 3. Verordnung des VBS vom 7. November 2002[^39] über Jugend+Sport;
-- 4. Verordnung vom 15. Dezember 1998[^40] über Bundesleistungen im Seniorensport;
-- 5. Verordnung vom 11. Januar 1989[^41] über Bundesleistungen an den Schweizerischen Olympischen Verband, an Sportverbände und an weitere Sportorganisationen.
+- 1. Verordnung vom 21. Januar 1992[^42] über die Entschädigungsansätze für Kurse der Sportverbände und weiteren Sportorganisationen;
+- 2. Verordnung des VBS vom 31. Oktober 2001[^43] über Dopingmittel und ‑methoden;
+- 3. Verordnung des VBS vom 7. November 2002[^44] über Jugend+Sport;
+- 4. Verordnung vom 15. Dezember 1998[^45] über Bundesleistungen im Seniorensport;
+- 5. Verordnung vom 11. Januar 1989[^46] über Bundesleistungen an den Schweizerischen Olympischen Verband, an Sportverbände und an weitere Sportorganisationen.
 
 ###### Art. 84 Inkrafttreten
 
@@ -789,29 +796,13 @@ Anhang 1
 
 ## A. Allgemeine Sportarten (A-Sportarten)
 
-Allround, Badminton, Baseball/Softball, Basketball, Curling, Eishockey, Eislauf, Fechten, Fussball, Golf, Gymnastik und Tanz, Handball, Hornussen, Judo, Ju-Jitsu, Karate, Landhockey, Leichtathletik, Nationalturnen, Orientierungslauf, Radsport, Ringen, Rollsport, Rugby, Schwingen, Skilanglauf, Squash, Streethockey, Tanzsport, Tchoukball, Tennis, Tischtennis, Turnsport, Unihockey, Volleyball.
+Allround, Akrobatik, American Football, Badminton, Bahnradsport, Baseball/Softball, Basketball, BMX, Curling, Einrad, Eishockey, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Fussball, Geräteturnen, Golf, Gymnastik und Tanz, Handball, Hornussen, Inlinehockey, Judo, Ju-Jitsu, Karate, Korbball, Kunstradfahren, Kunstturnen, Landhockey, Leichtathletik, Light Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Radball, Radquer, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollhockey, Rollkunstlauf, Rugby, Schwingen, Skilanglauf, Speedskating, Squash, Standardtanz/Latein, Strassenradsport, Streethockey, Synchronized Skating, Tchoukball, Tennis, Tischtennis, Trampolin, Trialradsport, Turnen, Unihockey, Volleyball.
 
 ## B. Sportarten mit besonderen Sicherheitsbestimmungen (B-Sportarten)
 
-Bergsport, Kanusport, Lagersport/Trekking, Pferdesport, Rudern, Schwimmsport, Segeln, Skifahren, Skispringen, Snowboard, Sportschiessen, Triathlon, Windsurfen.
+Armbrust, Artistic Swimming, Bergsteigen, Biathlon, Bogenschiessen, Gewehr, Kanusport, Lagersport/Trekking, Pistole, Reiten, Rettungsschwimmen, Rudern, Schwimmen, Segeln, Skifahren, Skispringen, Skitouren, Snowboard, Sportklettern, Triathlon, Voltigieren, Wasserball, Wasserspringen, Windsurfen.
 
 Anhang 1a
-
-(Art. 3 Abs. 1<sup>bis</sup>)
-
-# J+S-Disziplinen
-
-Die folgenden J+S-Sportarten sind in folgende Disziplinen unterteilt:
-
-| Sportart | Disziplinen |
-|---|---|
-| Bergsport | Bergsteigen, Skitouren, Sportklettern Fels, Sportklettern Kletterwand |
-| Eislauf | Eiskunstlauf, Eisschnelllauf, Synchronized Skating |
-| Pferdesport | Reiten, Voltigieren |
-| Rollsport | Inlinehockey, Rollhockey, Rollkunstlauf, Speedskating |
-| Schwimmsport | Freitauchen, Rettungsschwimmen, Schwimmen, Synchronschwimmen, Wasserball, Wasserspringen |
-| Sportschiessen | Armbrust, Bogensport, Gewehr, Pistole |
-| Turnsport | Faustball, Geräteturnen, Korbball, Kunstturnen, Rhönrad, Rhythmische Gymnastik, Trampolin, Turnen |
 
 Anhang 2
 
@@ -823,34 +814,34 @@ Anhang 2
 
 Bestimmungen für A-Sportarten:
 
-- 1. In den Sportarten Baseball/Softball, Basketball, Eishockey, Fussball, Handball, Hornussen, Landhockey, Rollsport, Rugby, Streethockey, Tchoukball, Unihockey und Volleyball darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für maximal 12 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
-- 2. In den Sportarten Allround, Badminton, Curling, Eislauf, Fechten, Golf, Gymnastik und Tanz, Judo, Ju-Jitsu, Karate, Leichtathletik, Nationalturnen, Orientierungslauf, Radsport, Ringen, Schwingen, Skilanglauf, Squash, Tanzsport, Tennis, Tischtennis und Turnsport darf die Gruppengrösse von 16 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 17 Teilnehmerinnen und Teilnehmern muss jeweils für maximal 12 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+- 1. In den Sportarten American Football, Baseball/Softball, Basketball, Eishockey, Fussball, Handball, Hornussen, Inlinehockey, Landhockey, Rollhockey, Rugby, Streethockey, Tchoukball, Unihockey und Volleyball darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für höchstens 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+- 2. In den Sportarten Allround, Akrobatik, Badminton, Bahnradsport, BMX, Curling, Einrad, Eiskunstlauf, Eisschnelllauf, Faustball, Fechten, Geräteturnen, Golf, Gymnastik und Tanz, Judo, Ju-Jitsu, Karate, Korbball, Kunstradfahren, Kunstturnen, Leichtathletik, Light Contact Boxing, Mountainbike, Nationalturnen, Orientierungslauf, Parkour, Radball, Radquer, Rhönrad, Rhythmische Gymnastik, Ringen, Rock’n’Roll, Rollkunstlauf, Schwingen, Skilanglauf, Speedskating, Squash, Standardtanz/Latein, Strassenradsport, Synchronized Skating, Tennis, Tischtennis, Trampolin, Trialradsport und Turnen darf die Gruppengrösse von 16 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 17 Teilnehmerinnen und Teilnehmern muss jeweils für höchstens 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
 - 3. Wird im Rahmen eines Kurses oder Lagers oder bei der Ausübung einer Sportart eine Aktivität aus einer Sportart nach Buchstabe B ausgeübt, so gelten die dort festgeschriebenen Sicherheitsbestimmungen.
 
 ## B.
 
 Spezielle Sicherheitsbestimmungen für B-Sportarten:
 
-- 1. In den Disziplinen Bergsteigen, Skitouren und Sportklettern Fels der Sportart Bergsport darf die Gruppengrösse von 6 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 7 Teilnehmerinnen und Teilnehmern muss jeweils für 6 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
-- 2. In der Disziplin Sportklettern Kletterwand der Sportart Bergsport und in den Sportarten Kanusport, Pferdesport, Rudern, Skifahren, Skispringen, Snowboard, Segeln, Windsurfen darf die Gruppengrösse von 12 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 13 Teilnehmerinnen und Teilnehmern muss jeweils für 12 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
-- 3. In den Sportarten Schwimmsport, Sportschiessen und Triathlon darf die Gruppengrösse von 16 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 17 Teilnehmerinnen und Teilnehmer muss jeweils für 12 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
-- 4. In J+S-Angeboten Lagersport/Trekking darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern je 2 Leiterinnen oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für maximal 12 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden. In den J+S-Lagern können anstelle von zusätzlichen J+S-Leiterinnen und -Leitern mündige und urteilsfähige Personen ohne J+S-Anerkennung eingesetzt werden. Sie werden für die Beitragsberechnung nicht berücksichtigt.
+- 1. In den Sportarten Bergsteigen und Skitouren sowie bei Aktivitäten am Fels in der Sportart Sportklettern darf die Gruppengrösse von 6 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 7 Teilnehmerinnen und Teilnehmern muss jeweils für 6 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+- 2. In den Sportarten Kanusport, Reiten, Rudern, Segeln, Skifahren, Skispringen, Snowboard, Voltigieren und Windsurfen sowie bei Aktivitäten an der Kletterwand in der Sportart Sportklettern darf die Gruppengrösse von 12 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 13 Teilnehmerinnen und Teilnehmern muss jeweils für 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+- 3. In den Sportarten Armbrust, Artistic Swimming, Biathlon, Bogenschiessen, Gewehr, Pistole, Rettungsschwimmen, Schwimmen, Triathlon, Wasserball und Wasserspringen darf die Gruppengrösse von 16 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 17 Teilnehmerinnen und Teilnehmer muss jeweils für 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+- 4. In J+S-Angeboten Lagersport/Trekking darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern je 2 Leiterinnen oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für höchstens 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden. In den J+S-Lagern können anstelle von zusätzlichen J+S-Leiterinnen und -Leitern mündige und urteilsfähige Personen ohne J+S-Anerkennung eingesetzt werden. Sie werden für die Beitragsberechnung nicht berücksichtigt.
 
-## C. Spezielle Bestimmungen für die Nutzergrupe 5
+## C. Spezielle Bestimmungen für die Nutzergruppe 5
 
-- 1. In allen Aktivitäten von Sportarten nach Buchstabe A darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für maximal 12 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+- 1. In allen Aktivitäten von Sportarten nach Buchstabe A darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für höchstens 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
 - 2. In allen Aktivitäten von Sportarten nach Buchstabe B gelten die jeweiligen Bestimmungen der einzelnen Sportarten.
 - 3. Sind für die Durchführung einer Aktivität mehr als 2 Leiterinnen oder Leiter erforderlich, darf als zusätzliche Leiterin oder zusätzlicher Leiter eine mündige und urteilsfähige Person eingesetzt werden, auch wenn diese nicht über eine Anerkennung als J+S-Leiterin oder -Leiter verfügt. Sie wird für die Beitragsberechnung nicht berücksichtigt.
 
 ## D. Spezielle Bestimmungen für Konditions- und Mentaltrainings
 
-In Konditions- und Mentaltrainings aller Sportarten darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für maximal 12 weitere Teilnehmende eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+In Konditions- und Mentaltrainings aller Sportarten darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für höchstens 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
 
-## E. Ungenügende Anzahl J+S-Leiterinnen oder J+S-Leiter <br>in Aktivitäten nach Buchstabe A
+## E. Ungenügende Anzahl J+S-Leiterinnen und J+S-Leiter in Aktivitäten nach Buchstabe A
 
 Werden in Aktivitäten von Sportarten nach Buchstabe A sowie in konditionellen und mentalen Trainings nach Buchstabe D nicht genügend berechtigte J+S-Leiterinnen oder J+S-Leiter eingesetzt, so berechnet sich die Beitragshöhe nach der maximalen Gruppengrösse, zu deren Leitung die eingesetzten Leiterinnen und Leiter berechtigt sind.
 
-## F. Ungenügende Anzahl J+S-Leiterinnen oder J+S Leiter in Aktivitäten nach Buchstabe B
+## F. Ungenügende Anzahl J+S-Leiterinnen und J+S Leiter in Aktivitäten nach Buchstabe B
 
 Werden in Aktivitäten von Sportarten nach Buchstabe B nicht genügend berechtige J+S-Leiterinnen oder J+S-Leiter eingesetzt, so wird diese Aktivität für die Beitragsberechnung nicht berücksichtigt.
 
@@ -896,21 +887,21 @@ Anhang 5
 
 (Art. 48)
 
-# Entschädigung für Bergführerinnen und Bergführer mit eidgenössischem Fachausweis und J+S-Anerkennung
+# Zusätzliche Beiträge für Bergführerinnen und Bergführer mit eidgenössischem Fachausweis und J+S-Anerkennung
 
 - 1.
-  Den Organisatoren wird eine Pauschale von maximal 260 Franken ausgerichtet für den Einsatz von Bergführerinnen und Bergführern mit eidgenössischem Fachausweis, sofern diese als:
-  - a. J+S-Leiterinnen und -Leiter in den Disziplinen Bergsteigen, Skitouren, und Sportklettern Fels der Sportart Bergsport aktiv sind und die Gesamtverantwortung für die Sicherheit der jeweiligen Aktivitäten übernehmen;
-  - b. als J+S-Expertinnen und -Experten in der Kaderbildung in der Sportart Bergsport tätig sind.
+  Den Organisatoren wird eine Pauschale von höchstens 260 Franken ausgerichtet für den Einsatz von Bergführerinnen und Bergführern mit eidgenössischem Fachausweis, sofern diese als:
+  - a. J+S-Leiterinnen und -Leiter in den Sportarten Bergsteigen und Skitouren sowie bei Aktivitäten am Fels in der Sportart Sportklettern aktiv sind und die Gesamtverantwortung für die Sicherheit der jeweiligen Aktivitäten übernehmen;
+  - b. J+S-Expertinnen und -Experten in der Kaderbildung in den Sportarten Bergsteigen, Skitouren und Sportklettern tätig sind.
 - 2. In J+S-Kursen und -Lagern wird jeweils für 45 Teilnehmerstunden eine Pauschale ausgerichtet. Berücksichtigt werden die Stunden derjenigen J+S-Aktivitäten, die unter der Verantwortung der Bergführerin oder des Bergführers stattgefunden haben und an denen die Bergführerin oder der Bergführer selber teilgenommen hat. Angebrochene Einheiten von 45 Teilnehmerstunden werden aufgerundet.
-- 3. In Angeboten der Kaderbildung der Disziplin Sportklettern der Sportart Bergsport wird für jeweils 12 Teilnehmerinnen und Teilnehmer eine Pauschale je Tag ausgerichtet, an dem die Bergführerin oder der Bergführer effektiv unterrichtet. Angebrochene Einheiten von 12 Teilnehmerinnen und Teilnehmern werden aufgerundet.
-- 4. In Angeboten der Kaderbildung wird in den Disziplinen Skitouren und Bergsteigen der Sportart Bergsport für jeweils 6 Teilnehmerinnen und Teilnehmer eine Pauschale je Tag ausgerichtet, an dem die Bergführerin oder der Bergführer effektiv unterrichtet. Angebrochene Einheiten von 6 Teilnehmerinnen und Teilnehmern werden aufgerundet.
+- 3. In Angeboten der Kaderbildung in der Sportart Sportklettern wird für jeweils 12 Teilnehmerinnen und Teilnehmer eine Pauschale je Tag ausgerichtet, an dem die Bergführerin oder der Bergführer effektiv unterrichtet. Angebrochene Einheiten von 12 Teilnehmerinnen und Teilnehmern werden aufgerundet.
+- 4. In Angeboten der Kaderbildung wird in den Sportarten Bergsteigen und Skitouren für jeweils 6 Teilnehmerinnen und Teilnehmer eine Pauschale je Tag ausgerichtet, an dem die Bergführerin oder der Bergführer effektiv unterrichtet. Angebrochene Einheiten von 6 Teilnehmerinnen und Teilnehmern werden aufgerundet.
 
 Anhang 6
 
 (Art. 49 Abs. 1)
 
-# Zusätzliche Beiträge für J+S-Angebote mit Teilnehmerinnen <br>und Teilnehmern mit Behinderungen
+# Zusätzliche Beiträge für J+S-Angebote mit Teilnehmerinnen und Teilnehmern mit Behinderungen
 
 - 1. Den Organisatoren von Lagern wird eine Pauschale von höchstens 60 Franken je Lagertag und Teilnehmerin und Teilnehmer mit Behinderung ausgerichtet. Der Gesamtbeitrag für das Lager darf jedoch höchstens doppelt so hoch sein, wie sie für ein Lager mit gleicher Dauer und Teilnehmerzahl, jedoch ohne Teilnehmerinnen und Teilnehmer mit Behinderung ausgerichtet würde.
 - 2. Den Organisatoren von Kursen wird eine Pauschale von höchstens 10 Franken je Stunde und Teilnehmerin und Teilnehmer mit Behinderung ausgerichtet. Der Gesamtbeitrag für den Kurs darf jedoch höchstens doppelt so hoch sein, wie sie für einen Kurs mit gleicher Dauer und Teilnehmerzahl, jedoch ohne Teilnehmerinnen und Teilnehmer mit Behinderung ausgerichtet würde.
@@ -924,7 +915,7 @@ Anhang 7
 ## 1 Kaderbildung des Bundes
 
 - Der Bund stellt den Teilnehmerinnen und Teilnehmern Gutscheine für die unentgeltliche An- und Rückreise vom Wohnort zum Kursort mit öffentlichen Verkehrsmitteln in der 2. Klasse zur Verfügung.
-- Er richtet Entschädigungen nach dem Erwerbsersatzgesetz vom 25. September 1952[^42] aus.
+- Er richtet Entschädigungen nach dem Erwerbsersatzgesetz vom 25. September 1952[^47] aus.
 
 ## 2 Kaderbildung der kantonalen Amtsstellen für J+S
 
@@ -951,7 +942,7 @@ Anhang 8
 
 (Art. 51 Abs. 3)
 
-# Beiträge an nationale Verbände für deren Leistungen <br>in der J+S-Kaderbildung: Aufgabenkatalog der für <br>die Ausbildung verantwortlichen Personen
+# Beiträge an nationale Verbände für deren Leistungen in der J+S-Kaderbildung: Aufgabenkatalog der für die Ausbildung verantwortlichen Personen
 
 - 1. Sicherstellen einer genügenden Anzahl von Ausbildungsplätzen in den Angeboten der J+S-Kaderbildung der jeweiligen J+S-Sportart gestützt auf eine jährliche Bedarfserhebung.
 - 2. Aktive Teilnahme an den vom BASPO geforderten Sitzungen und Fachkonferenzen.
@@ -965,8 +956,8 @@ Anhang 8
 
 [^1]: SR 415.01
 [^2]: Aufgehoben durch Ziff. I der V des VBS vom 8. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1521).
-[^3]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
-[^4]: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
+[^3]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^4]: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015 (AS 2015 4119). Aufgehoben durch Ziff. I der V des VBS vom 8. April 2020, mit Wirkung seit 1. Okt. 2021 (AS 2020 1521 1883).
 [^5]: SR 935.911
 [^6]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
 [^7]: Satz aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
@@ -975,33 +966,38 @@ Anhang 8
 [^10]: Fassung gemäss Ziff. I der V des VBS vom 5. Sept. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2843).
 [^11]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
 [^12]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
-[^13]: Fassung gemäss Ziff. I der V des VBS vom 5. Sept. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2843).
-[^14]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
-[^15]: Fassung gemäss Ziff. I der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6591).
-[^16]: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
-[^17]: SR 415.0
-[^18]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Jan. 2021, mit Ausnahme von Abs. 2, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
-[^19]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
-[^20]: Aufgehoben durch Ziff. I der V des VBS vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4119).
-[^21]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
-[^22]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
-[^23]: Eingefügt durch Ziff. I der V des VBS vom 5. Sept. 2014 (AS 2014 2843). Aufgehoben durch Ziff. I der V des VBS vom 8. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1521).
-[^24]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
-[^25]: Aufgehoben durch Ziff. I der V des VBS vom 8. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1521).
-[^26]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
-[^27]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
-[^28]: Eingefügt durch Ziff. I der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7377).
-[^29]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
-[^30]: SR 446.1
-[^31]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
-[^32]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
-[^33]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
-[^34]: Eingefügt durch Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
-[^35]: Eingefügt durch Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
-[^36]: Nationales Sportanlagenkonzept
-[^37]: [AS 1992 494]
-[^38]: [AS 2001 3319, 2002 4033, 2003 4279, 2005 259, 2007 6711]
-[^39]: [AS 2002 4040, 2004 4667, 2011 5627]
-[^40]: [AS 1999 587]
-[^41]: [AS 1989 193]
-[^42]: SR 834.1
+[^13]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^14]: Fassung gemäss Ziff. I der V des VBS vom 5. Sept. 2014, in Kraft seit 1. Okt. 2014 (AS 2014 2843).
+[^15]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
+[^16]: Fassung gemäss Ziff. I der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6591).
+[^17]: Eingefügt durch Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
+[^18]: SR 415.0
+[^19]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^20]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Jan. 2021, mit Ausnahme von Abs. 2, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^21]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
+[^22]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^23]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^24]: Aufgehoben durch Ziff. I der V des VBS vom 26. Okt. 2015, mit Wirkung seit 1. Dez. 2015 (AS 2015 4119).
+[^25]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
+[^26]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
+[^27]: Eingefügt durch Ziff. I der V des VBS vom 5. Sept. 2014 (AS 2014 2843). Aufgehoben durch Ziff. I der V des VBS vom 8. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1521).
+[^28]: Aufgehoben durch Ziff. I der V des VBS vom 16. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6591).
+[^29]: Aufgehoben durch Ziff. I der V des VBS vom 8. April 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1521).
+[^30]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
+[^31]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^32]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
+[^33]: Eingefügt durch Ziff. I der V des VBS vom 16. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7377).
+[^34]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
+[^35]: SR 446.1
+[^36]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
+[^37]: Fassung gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4119).
+[^38]: Fassung gemäss Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Okt. 2021 (AS 2020 1521 1883).
+[^39]: Eingefügt durch Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
+[^40]: Eingefügt durch Ziff. I der V des VBS vom 8. April 2020, in Kraft seit 1. Juli 2020 (AS 2020 1521).
+[^41]: Nationales Sportanlagenkonzept
+[^42]: [AS 1992 494]
+[^43]: [AS 2001 3319, 2002 4033, 2003 4279, 2005 259, 2007 6711]
+[^44]: [AS 2002 4040, 2004 4667, 2011 5627]
+[^45]: [AS 1999 587]
+[^46]: [AS 1989 193]
+[^47]: SR 834.1
