@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "313.2"
-title: "Vollzugsverordnung zu den eidgenössischen Covid-19-Verordnungen besondere Lage und Massnahmen im Bereich des internationalen Personenverkehrs"
+title: "Vollzugsverordnung zu den eidgenössischen Covid-19-Verordnungen besondere Lage und internationaler Personenverkehr"
 lang: "de"
-version: "2021-06-30"
-source: "https://www.lexfind.ch/tolv/207378/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -15,9 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Vollzugsverordnung
 zu den eidgenössischen Covid-19-Verordnungen besondere Lage
-und Massnahmen im Bereich des internationalen
-Personenverkehrs
-vom 29. Juni 2021 (Stand 30. Juni 2021)
+und internationaler Personenverkehr*
+vom 29. Juni 2021 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -42,9 +41,11 @@ Art. 2
 Öffentlich-rechtliche Träger von Einrichtungen und Betrieben
 
 Öffentlich-rechtliche Körperschaften, Unternehmen und Anstalten kontrollieren
-das Vorhandensein eines ausreichenden Schutzkonzepts und dessen Umsetzung
-in den von ihnen geführten öffentlich zugänglichen Einrichtungen und Betrieben,
-einschliesslich Märkten.
+in den von ihnen geführten öffentlich zugänglichen Einrichtungen und Betrieben
+sowie an Veranstaltungen mit höchstens 1 000 Personen, die von ihnen organisiert
+werden:*
+a)* das Vorhandensein eines ausreichenden Schutzkonzepts und dessen Umsetzung;
+b)* die Umsetzung von Zugangsbeschränkungen.
 1
 
 1
@@ -84,7 +85,9 @@ Art. 4
 
 Amt für Wirtschaft und Arbeit
 
-Das Amt für Wirtschaft und Arbeit kontrolliert das Vorhandensein eines ausreichenden Schutzkonzepts und dessen Umsetzung in öffentlich zugänglichen Einrichtungen und Betrieben.
+Das Amt für Wirtschaft und Arbeit kontrolliert in öffentlich zugänglichen Einrichtungen und Betrieben:*
+a)* das Vorhandensein eines ausreichenden Schutzkonzepts und dessen Umsetzung;
+b)* die Umsetzung von Zugangsbeschränkungen.
 1
 
 Ausgenommen sind:
@@ -94,37 +97,49 @@ b) stationäre Einrichtungen zur Betreuung und Pflege von Betagten;
 c) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen
 Menschen mit Behinderung;
 d) Gesundheitseinrichtungen sowie Praxen und Einrichtungen von Gesundheitsfachpersonen;
-e) Einrichtungen und Betriebe nach Art. 2 dieses Erlasses.
+e)* Einrichtungen und Betriebe nach Art. 2 dieses Erlasses;
+f)* Veranstaltungen sowie Fach- und Publikumsmessen.
 2
 
+4
+
+2
+
+sGS 553.1.
+
+313.2
 Art. 5
 
 Amt für Soziales
 
 Das Amt für Soziales kontrolliert das Vorhandensein eines ausreichenden
-Schutzkonzepts und dessen Umsetzung in:
+Schutzkonzepts und dessen Umsetzung sowie die Umsetzung von Zugangsbeschränkungen in:
+*
 a) stationären Einrichtungen zur Betreuung und Pflege von Betagten nach
 Art. 33 Abs. 1 Satz 2 des Sozialhilfegesetzes vom 27. September 1998 5;
-1
-
-4
-5
-
-2
-
-sGS 553.1.
-sGS 381.1.
-
-313.2
 b) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen
 Menschen mit Behinderung nach Art. 8 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 2012 6.
+1
+
+Art. 5a*
+
+Betagten- und Pflegeheime
+
+Betagten- und Pflegeheime, die auf der kantonalen Pflegeheimliste 7 aufgeführt
+sind:
+a) erheben die Kontaktdaten von Besuchenden, namentlich Name, Vorname,
+Geburtsdatum, E-Mail-Adresse und Mobiltelefonnummer. Diese werden
+während zwei Wochen aufbewahrt und danach gelöscht;
+b) melden dem Amt für Soziales Infektionen von Mitarbeitenden und Bewohnenden mit Covid-19 sowie entsprechende Todesfälle.
+1
+
 Art. 6
 
 Kantonsarztamt
 
 Das Kantonsarztamt kontrolliert das Vorhandensein eines ausreichenden
-Schutzkonzepts und dessen Umsetzung in Gesundheitseinrichtungen und Praxen
-und Einrichtungen von Gesundheitsfachpersonen.
+Schutzkonzepts und dessen Umsetzung sowie die Umsetzung von Zugangsbeschränkungen in Gesundheitseinrichtungen und Praxen und Einrichtungen von
+Gesundheitsfachpersonen.*
 1
 
 Es ist zudem zuständig für:
@@ -139,9 +154,23 @@ Art. 7
 Strafverfolgungsbehörden
 
 Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom
-28. September 20127 von Amtes wegen an.
+28. September 20128 von Amtes wegen an.
 1
 
+5
+6
+7
+8
+
+sGS 381.1.
+sGS 381.4.
+Anhang zum Regierungsbeschluss über die Pflegeheimliste vom 20. Dezember 2011,
+sGS 381.181.
+SR 818.101.
+
+3
+
+313.2
 Sie koordinieren ihr Vorgehen mit den übrigen Organen, die für den Vollzug
 dieses Erlasses und der Covid-19-Verordnung besondere Lage zuständig sind.
 2
@@ -154,48 +183,188 @@ Art. 8
 
 Zuständige kantonale Behörde
 
-Vorbehältlich von Abs. 2 dieser Bestimmung ist das Kantonsarztamt die zuständige kantonale Behörde für den Vollzug der Covid-19-Verordnung Massnahmen
-im Bereich des internationalen Personenverkehrs.
+Vorbehältlich von Abs. 2 dieser Bestimmung ist das Kantonsarztamt die zuständige kantonale Behörde für den Vollzug der Covid-19-Verordnung internationaler
+Personenverkehr.*
 1
 
 Das Gesundheitsdepartement bewilligt Erleichterungen und Ausnahmen von der
-Test- und Quarantänepflicht nach Art. 8 Abs. 5 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs.
+Test- und Quarantänepflicht nach Art. 9a Abs. 4 der Covid-19-Verordnung internationaler Personenverkehr.*
 2
 
-6
-7
-
-sGS 381.4.
-SR 818.101.
-
-3
+4
 
 313.2
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Erlasstitel
+Art. 2, Abs. 1
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 1, b)
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 2, e)
+Art. 4, Abs. 2, f)
+Art. 5, Abs. 1
+Art. 5a
+Art. 6, Abs. 1
+Art. 8, Abs. 1
+Art. 8, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2021-062
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 29.06.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+
+Vollzugsbeginn
 30.06.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2021-062
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 29.06.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+
+Vollzugsbeginn
 30.06.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+
+Bestimmung
 Erlass
+Erlasstitel
+Art. 2, Abs. 1
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 1, b)
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 2, e)
+Art. 4, Abs. 2, f)
+Art. 5, Abs. 1
+Art. 5a
+Art. 6, Abs. 1
+Art. 8, Abs. 1
+Art. 8, Abs. 2
 
-4
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2021-062
+5
