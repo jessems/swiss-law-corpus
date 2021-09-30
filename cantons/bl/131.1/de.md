@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2021-07-23"
-source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/3072/show_as_json"
+version: "2021-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/3096/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation und die Geschäftsführung des Landr
 
 (Geschäftsordnung des Landrats)
 
-Vom 21.11.1994 (Stand 23.07.2021)
+Vom 21.11.1994 (Stand 01.10.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -619,7 +619,7 @@ beschliesst:
 - b. die Vorlage zur Änderung oder Prüfung zurückzuweisen ist;
 - c. die Vorlage durch Nichteintreten zu erledigen ist.
 
-<sup>1<sup>bis</sup></sup> Ist der Kommissionsantrag ohne Gegenstimme erfolgt und ist Eintreten unbestritten, findet eine Eintretensdebatte nur statt, wenn sie vom Landrat mit 2/3-Mehr beschlossen wird. Über den Antrag auf Durchführung einer Eintretensdebatte wird keine Diskussion geführt. \*
+<sup>1<sup>bis</sup></sup> Ist der Kommissionsantrag ohne Gegenstimme erfolgt und ist Eintreten unbestritten, findet eine Eintretensdebatte nur statt auf einstimmigen Beschluss der vorberatenden Kommission oder wenn sie vom Landrat auf Antrag mit 2/3-Mehr beschlossen wird. Über den Antrag auf Durchführung einer Eintretensdebatte wird keine Diskussion geführt. \*
 
 <sup>2</sup> Wird kein Antrag auf Nichteintreten oder Rückweisung gestellt, so gilt Eintreten als beschlossen.
 
@@ -894,7 +894,7 @@ GS 32.77
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10362)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10618)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1137,6 +1137,8 @@ GS 32.77
 | 13.02.2020 | 01.07.2020 | Anhang 1 | Inhalt geändert | GS 2020.015 |
 | 20.05.2021 | 23.07.2021 | § 86a | eingefügt | GS 2021.068 |
 | 20.05.2021 | 23.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.068 |
+| 16.09.2021 | 01.10.2021 | § 64 Abs. 1<sup>bis</sup> | geändert | GS 2021.079 |
+| 16.09.2021 | 01.10.2021 | Anhang 1 | Inhalt geändert | GS 2021.079 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1303,6 +1305,7 @@ GS 32.77
 | § 63 Abs. 5 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 64 Abs. 1<sup>bis</sup> | 15.06.2017 | 01.07.2017 | eingefügt | GS 2017.035 |
 | § 64 Abs. 1<sup>bis</sup> | 13.09.2018 | 01.10.2018 | geändert | GS 2018.061 |
+| § 64 Abs. 1<sup>bis</sup> | 16.09.2021 | 01.10.2021 | geändert | GS 2021.079 |
 | § 64 Abs. 2<sup>bis</sup> | 01.12.2005 | 01.01.2006 | eingefügt | GS 35.762 |
 | § 65 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 66 Abs. 1<sup>bis</sup> | 25.01.2001 | 01.03.2001 | eingefügt | GS 34.40 |
@@ -1379,6 +1382,7 @@ GS 32.77
 | Anhang 1 | 29.08.2019 | 01.07.2019 | Inhalt geändert | GS 2019.046 |
 | Anhang 1 | 13.02.2020 | 01.07.2020 | Inhalt geändert | GS 2020.015 |
 | Anhang 1 | 20.05.2021 | 23.07.2021 | Inhalt geändert | GS 2021.068 |
+| Anhang 1 | 16.09.2021 | 01.10.2021 | Inhalt geändert | GS 2021.079 |
 
 [^1]: SGS 100
 [^2]: SGS 160
