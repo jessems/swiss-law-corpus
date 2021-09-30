@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-09-06"
-source: "https://www.lexfind.ch/tolv/208565/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 13. Oktober 2020 (Stand 6. September 2021)
+vom 13. Oktober 2020 (Stand 1. Oktober 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 20212 und § 54 Absatz 1
@@ -186,7 +186,7 @@ Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
 
 2ter
 
-Der § 3b gilt bis 1. Oktober 2021. *
+…*
 
 Nr. 835a
 
@@ -515,6 +515,7 @@ Element
 § 10 Abs. 2bis
 § 10 Abs. 2ter
 § 10 Abs. 2ter
+§ 10 Abs. 2ter
 
 Nr. 835a
 Beschlussdatum
@@ -529,6 +530,7 @@ Beschlussdatum
 06.07.2021
 15.04.2021
 06.07.2021
+28.09.2021
 
 Inkrafttreten
 24.10.2020
@@ -542,6 +544,7 @@ Inkrafttreten
 10.07.2021
 01.05.2021
 10.07.2021
+01.10.2021
 
 Änderung
 eingefügt
@@ -555,6 +558,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 
 Fundstelle G
 G 2020-076
@@ -568,6 +572,7 @@ G 2021-038
 G 2021-052
 G 2021-030
 G 2021-052
+G 2021-063
 
 Nr. 835a
 
@@ -896,6 +901,7 @@ Beschlussdatum
 02.09.2021
 02.09.2021
 02.09.2021
+28.09.2021
 
 Nr. 835a
 Inkrafttreten
@@ -910,6 +916,7 @@ Inkrafttreten
 06.09.2021
 06.09.2021
 06.09.2021
+01.10.2021
 
 Element
 § 3a
@@ -923,6 +930,7 @@ Ingress
 § 3abis
 § 3b
 § 3c
+§ 10 Abs. 2ter
 
 Änderung
 aufgehoben
@@ -936,6 +944,7 @@ geändert
 eingefügt
 Titel geändert
 eingefügt
+aufgehoben
 
 Fundstelle G
 G 2021-038
@@ -949,3 +958,4 @@ G 2021-052
 G 2021-059
 G 2021-059
 G 2021-059
+G 2021-063
