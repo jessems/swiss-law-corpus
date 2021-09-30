@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50709/rm"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208999/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-dals 14-09-2003 (versiun dals 01-01-2018)
+dals 14-09-2003 (versiun dals 01-10-2021)
 
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la
@@ -364,16 +364,18 @@ Cumposiziun ed elecziun
 1
 Il cussegl grond sa cumpona da 120 commembras e commembers.
 2
-L'elecziun succeda tenor la procedura electorala da maiorz.
-3
-Il chantun è dividì en maximalmain 39 circuls electorals. La lescha regla, a tge
-circul electoral che las vischnancas appartegnan, sco er las consequenzas da fusiuns
-da vischnancas per il dumber dals circuls electorals. *
+L'elecziun succeda tenor la procedura electorala da proporz. La lescha po prevair
+quorums minimals ed ina cundiziun da maiorz. *
+
 7
 
 110.100
-4
+3
 
+Il chantun è dividì en maximalmain 39 circuls electorals. La lescha regla, a tge
+circul electoral che las vischnancas appartegnan, sco er las consequenzas da fusiuns
+da vischnancas per il dumber dals circuls electorals. *
+4
 Ils mandats vegnan repartids sin ils circuls electorals correspundentamain a lur
 populaziun svizra.
 5
@@ -423,16 +425,18 @@ vischnancas;
 5.
 ils princips da l'organisaziun e da las incumbensas da las autoritads e da las
 dretgiras;
+
+8
+
+110.100
 6.
+
 il gener e la dimensiun dal transferiment d'incumbensas suveranas e d'autras
 incumbensas publicas impurtantas a purtadras ed a purtaders ordaifer
 l'administraziun chantunala.
 3
 La valaivladad da las leschas po vegnir limitada. Avant che prolungar sto vegnir
 examinada l'efficacitad da las leschas.
-8
-
-110.100
 Art. 32
 Ulteriuras cumpetenzas legislativas
 1
@@ -481,19 +485,23 @@ Il cussegl grond elegia:
 ses organs e sias cumissiuns;
 2.
 il presidi da la regenza;
+
+9
+
+110.100
 3.
+4.
+
 las commembras ed ils commembers da la dretgira chantunala e da la dretgira
 administrativa;
-4.
 ulteriuras titularas ed ulteriurs titulars d'in uffizi a norma da la legislaziun.
+
 Art. 37
 Grazia
 1
 Il cussegl grond decida davart dumondas da grazia. La lescha po delegar a la
 regenza la decisiun davart dumondas da grazia.
-9
 
-110.100
 4.3. LA REGENZA
 4.3.1. Organisaziun
 Art. 38
@@ -532,12 +540,17 @@ Incumbensas da la regenza
 La regenza planisescha, fixescha e coordinescha las finamiras ed ils meds da l'agir
 dal stadi cun resalva da las cumpetenzas da las persunas cun dretg da votar e dal
 cussegl grond.
+10
+
+110.100
 2
+
 Ella fa regularmain in program da la regenza.
-3
 Ella exequescha las leschas e las ordinaziuns sco er ils conclus dal cussegl grond.
 4
 Ella represchenta il chantun vers l'intern e vers l'extern.
+3
+
 Art. 43
 Direcziun da l'administraziun
 1
@@ -545,9 +558,6 @@ La regenza dirigia l'administraziun chantunala.
 2
 Ella procura per l'activitad legala ed efficazia da l'administraziun e fixescha
 l'organisaziun da quella en il rom dal dretg chantunal.
-10
-
-110.100
 Art. 44
 Cooperaziun en il cussegl grond
 1
@@ -589,6 +599,10 @@ il mantegniment da l'urden public e da la segirezza publica;
 5.
 la surveglianza da corporaziuns da dretg public sco er d'autras purtadras e
 d'auters purtaders d'incumbensas publicas dal chantun.
+
+11
+
+110.100
 Art. 48
 Situaziuns extraordinarias
 1
@@ -599,9 +613,6 @@ segirezza publica sco er per far frunt a crisas socialas.
 Talas ordinaziuns e tals conclus ston vegnir approvads dal cussegl grond e scrodan
 il pli tard in onn suenter l'entrada en vigur.
 
-11
-
-110.100
 4.3.3. Administraziun
 Art. 49
 Departaments e chanzlia chantunala
@@ -618,8 +629,8 @@ Ulteriuras purtadras ed ulteriurs purtaders d'incumbensas publicas
 Il chantun po delegar l'adempliment d'incumbensas publicas a purtadras ed a
 purtaders ordaifer l'administraziun chantunala.
 2
-La surveglianza tras la regenza, ina cooperaziun commensurada dal cussegl grond
-e la protecziun legala ston esser garantidas.
+La surveglianza tras la regenza, ina cooperaziun commensurada dal cussegl grond e
+la protecziun legala ston esser garantidas.
 3
 Uschenavant che la furma da la lescha n'è betg prescritta, pon instituts autonoms
 dal dretg public chantunal relaschar ordinaziuns, sch'els vegnan autorisads
@@ -640,6 +651,10 @@ partidas davant l'atgna instanza.
 4
 A commembras ed a commembers en uffizi cumplain d'ina autoritad giudiziala è
 scumandada tutta occupaziun accessorica. La lescha po prevair excepziuns.
+
+12
+
+110.100
 Art. 51a *
 Finanzas, cooperaziun en il cussegl grond e legislaziun
 1
@@ -654,9 +669,6 @@ Uschenavant che la furma da la lescha n'è betg prescritta, pon la dretgira
 chantunala e la dretgira administrativa relaschar ordinaziuns en il sectur da
 l'administraziun giudiziala e da la surveglianza da la giustia, sch'ellas vegnan
 autorisadas explicitamain tras la lescha da far quai.
-12
-
-110.100
 Art. 52
 Surveglianza da la giustia
 1
@@ -697,15 +709,16 @@ corporaziuns da dretg public sco er da las baselgias chantunalas.
 3
 En la procedura dal dretg constituziunal pon leschas ed ordinaziuns vegnir
 contestadas directamain sco er vegnir examinadas en il cas d'applicaziun.
+
+13
+
+110.100
 Art. 56
 Ulteriuras autoritads giudizialas sco er autoritads extragiudizialas
 1
 Tras la lescha pon vegnir instituidas ulteriuras autoritads giudizialas sco er
 extragiudizialas.
 
-13
-
-110.100
 4.5. DIEVER DALS DRETGS DA COOPERAZIUN EN LA
 CONFEDERAZIUN
 Art. 57
@@ -743,6 +756,10 @@ en il territori communal.
 2
 Ellas èn responsablas per tut ils fatgs locals che na cumpetan betg a las vischnancas
 burgaisas.
+
+14
+
+110.100
 Art. 61
 Vischnancas burgaisas
 1
@@ -751,9 +768,7 @@ burgais communals cun domicil en la vischnanca.
 2
 Il status giuridic, las incumbensas e l'organisaziun da las vischnancas burgaisas sco
 er la fusiun cun las vischnancas politicas sa drizzan tenor la lescha.
-14
 
-110.100
 5.1.2. Collavuraziun intercommunala e fusiun da vischnancas
 Art. 62
 Collavuraziun intercommunala
@@ -796,7 +811,12 @@ politics a la radunanza communala u a l'urna;
 la suprastanza communala;
 3.
 ulteriuras autoritads a norma da la legislaziun.
+
+15
+
+110.100
 2
+
 Las vischnancas pon remplazzar u cumplettar la radunanza communala cun in
 parlament communal.
 Art. 67
@@ -804,12 +824,7 @@ Surveglianza
 1
 La regenza ha la surveglianza da las vischnancas sco er da las purtadras e dals
 purtaders da la collavuraziun intercommunala.
-
-15
-
-110.100
 2
-
 La surveglianza sa restrenscha sin la controlla giuridica, uschenavant che la lescha
 na dispona betg autramain.
 3
@@ -850,15 +865,17 @@ Las regiuns èn corporaziuns dal dretg public chantunal ed adempleschan unicamai
 las incumbensas che las vegnan delegadas dal chantun u da las vischnancas. *
 2
 L'organisaziun da las regiuns sco er ils dretgs politics sa drizzan tenor la lescha. *
-3
-Las regiuns furman ils circuls da dretgira per las dretgiras regiunalas. *
-Art. 72 *
-
 16
+
+110.100
+3
+
+Las regiuns furman ils circuls da dretgira per las dretgiras regiunalas. *
+
+Art. 72 *
 
 …
 
-110.100
 5.2.3. Organisaziun e surveglianza
 Art. 73 *
 
@@ -899,16 +916,16 @@ tenor la constituziun e tenor las leschas.
 Il chantun, las regiuns e las vischnancas coopereschan per ademplir las
 incumbensas publicas. Tenor pussaivladad duai vegnir cuntanschida la collavuraziun
 cun persunas privatas. *
+
+17
+
+110.100
 Art. 77
 Adempliment decentral da las incumbensas
 1
 Il chantun ademplescha incumbensas publicas a moda decentrala, oravant tut sch'il
 gener da l'incumbensa, il diever economic dals meds u l'adempliment efficazi da las
 incumbensas permettan quai.
-
-17
-
-110.100
 Art. 78
 Examinaziun da las incumbensas
 1
@@ -953,16 +970,16 @@ telecommunicaziun.
 2
 Els promovan in provediment segir, suffizient ed ecologic cun energia, il consum
 spargnus e raziunal da quella sco er l'utilisaziun da las energias regenerablas.
+18
+
+110.100
 3
+
 Els procuran per in urden da traffic confurm al basegn, ecologic ed economic e
 promovan il traffic public.
 4
 Il chantun promova la collavuraziun intercommunala e regiunala e garantescha la
 gulivaziun da finanzas.
-
-18
-
-110.100
 Art. 83
 Auas
 1
@@ -1013,12 +1030,13 @@ las vischnancas pon profitar sezs da quests dretgs u als surdar a terzas persuna
 4
 Tras la lescha po il chantun fundar u pratitgar monopols, sche l'interess da la
 publicitad pretenda quai.
-5
-Dretgs privats existents restan resalvads.
-
 19
 
 110.100
+5
+
+Dretgs privats existents restan resalvads.
+
 6.5. FATGS SOCIALS, SANADAD E FAMIGLIA
 Art. 86
 Integraziun
@@ -1067,7 +1085,6 @@ furmaziun supplementara professiunala sco er per l'access a scolas spezialisadas
 superiuras ed a scolas autas. Per quest intent po el manar u sustegnair scolas. El fa
 attenziun d'avair ina purschida decentrala da scolas medias e professiunalas e
 promova scolas spezialisadas superiuras e scolas autas en il chantun.
-
 20
 
 110.100
@@ -1080,8 +1097,8 @@ particularitads regiunalas dal chantun.
 Art. 91
 Organisaziun dal temp liber e sport
 1
-Il chantun e las vischnancas sustegnan l'organisaziun raschunaivla dal temp liber, la
-lavur da giuventetgna ed il sport.
+Il chantun e las vischnancas sustegnan l'organisaziun raschunaivla dal temp liber,
+la lavur da giuventetgna ed il sport.
 
 6.7. COLLAVURAZIUN INTERNAZIUNALA
 Art. 92
@@ -1392,6 +1409,7 @@ Conclus
 13-01-2015
 13-01-2015
 14-06-2015
+13-06-2021
 
 26
 
@@ -1447,6 +1465,7 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-11-2016
+01-10-2021
 
 Element
 relasch
@@ -1500,6 +1519,7 @@ Art. 108 al. 2
 Art. 108 al. 3
 Art. 108 al. 4
 Art. 83a
+Art. 27 al. 2
 
 Modificaziun
 emprima versiun
@@ -1553,6 +1573,7 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2015-001
@@ -1594,6 +1615,7 @@ Publicaziun en la CUL
 2015-001
 2015-001
 2016-023
+2021-031
 
 110.100
 
@@ -1610,6 +1632,7 @@ Art. 16 al. 1, 6.
 Art. 21 al. 1
 Art. 21 al. 3
 Art. 26 al. 1
+Art. 27 al. 2
 Art. 27 al. 3
 Art. 35 al. 1
 Art. 50 al. 3
@@ -1663,6 +1686,7 @@ Conclus
 26-11-2006
 26-11-2006
 13-01-2015
+13-06-2021
 13-01-2015
 26-09-2004
 24-09-2006
@@ -1716,6 +1740,7 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-01-2016
+01-10-2021
 01-01-2016
 01-01-2005
 01-01-2007
@@ -1771,6 +1796,7 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 integraziun
 midada
@@ -1817,6 +1843,7 @@ Publicaziun en la CUL
 2015-001
 2015-001
 2015-001
+2021-031
 2015-001
 2015-001
 2015-001
