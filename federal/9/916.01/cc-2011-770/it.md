@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2021-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210915/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210915-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 15 settembre 2021) (Stato 15 settembre 2021)
+del 26 ottobre 2011 (Stato 1° ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -56,7 +56,12 @@ Le aliquote di dazio che divergono dalla tariffa generale di cui all’articolo 
 
 <sup>1</sup> Le aliquote di dazio sulle voci di tariffa 1701 e 1702 (allegato 1 n. 18) sono stabilite dall’UFAG.[^8]
 
-<sup>2</sup> L’UFAG verifica mensilmente le aliquote di dazio e le stabilisce in modo che i prezzi dello zucchero importato, compresi le aliquote di dazio e il contributo al fondo di garanzia (art. 16 della legge del 17 giugno 2016[^9] sull’approvvigionamento del Paese; LAP), corrispondano ai prezzi di mercato praticati nell’Unione europea, ma ammontino almeno a 7 franchi al quintale.[^10]
+<sup>2</sup>
+
+L’UFAG verifica mensilmente le aliquote di dazio e le stabilisce in modo che:
+
+- a. i prezzi dello zucchero importato, compresi le aliquote di dazio e i contributi al fondo di garanzia (art. 16 della legge del 17 giugno 2016[^9] sull’approvvigionamento del Paese; LAP), corrispondano ai prezzi di mercato praticati nell’Unione europea; e
+- b. unitamente ai contributi al fondo di garanzia ammontino almeno a 7 franchi per 100 kg lordi.[^10]
 
 <sup>3</sup> Se i prezzi, compresi le aliquote di dazio e il contributo al fondo di garanzia, variano all’interno di una determinata fascia di fluttuazione, non è necessario adeguare le aliquote di dazio. La fascia di fluttuazione è superata se i prezzi si scostano dai prezzi di mercato praticati nell’Unione europea di oltre 3 franchi il quintale verso l’alto o verso il basso.
 
@@ -2161,9 +2166,9 @@ Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli a
 |---|---|---|---|---|---|
 | 1001.1921 | **1.00** |  | [15-2] | 26 |  |
 | 1001.1929 | **30.00** |  | PGI non necessario |  |  |
-| 1001.9921 | **19.00** |  | [15-4] | 27 | [15-1] |
+| 1001.9921 | **14.60** |  | [15-4] | 27 | [15-1] |
 | 1001.9929 | **40.00** |  | PGI non necessario |  |  |
-| 1002.9021 | **19.00** |  | [15-4] | 27 | [15-1] |
+| 1002.9021 | **14.60** |  | [15-4] | 27 | [15-1] |
 | 1002.9029 | **40.00** |  | PGI non necessario |  |  |
 | 1003.9041 | Allegato 2 |  | 0 | 28 | [15-1] |
 | 1003.9049 | **20.00** |  | PGI non necessario |  |  |
@@ -2171,53 +2176,53 @@ Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli a
 | 1004.9029 | **20.00** |  | PGI non necessario |  |  |
 | 1005.9021 | Allegato 2 |  | 0 | 28 | [15-1] |
 | 1005.9029 | **20.00** |  | PGI non necessario |  |  |
-| 1007.9021 | **19.00** |  | [15-4] | 27 | [15-1] |
-| 1008.1021 | **19.00** |  | [15-4] | 27 | [15-1] |
-| 1008.2921 | **19.00** |  | [15-4] | 27 | [15-1] |
-| 1008.4021 | **19.00** |  | [15-4] | 27 | [15-1] |
-| 1008.5021 | **19.00** |  | [15-4] | 27 | [15-1] |
-| 1008.6031 | **19.00** |  | [15-4] | 27 | [15-1] |
+| 1007.9021 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1008.1021 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1008.2921 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1008.4021 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1008.5021 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1008.6031 | **14.60** |  | [15-4] | 27 | [15-1] |
 | 1008.6039 | **40.00** |  | PGI non necessario |  |  |
-| 1008.9023 | **19.00** |  | [15-4] | 27 | [15-1] |
-| 1101.0043 | **63.80** |  | PGI non necessario |  | [15-1] |
-| 1101.0048 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1008.9023 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1101.0043 | **55.40** |  | PGI non necessario |  | [15-1] |
+| 1101.0048 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1102.2010 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1102.9011 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1102.9044 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1102.9011 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1102.9044 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1102.9051 | **25.60** |  | PGI non necessario |  | [15-1] |
-| 1102.9061 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1103.1119 | **66.90** |  | PGI non necessario |  |  |
-| 1103.1199 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1102.9061 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.1119 | **23.40** |  | PGI non necessario |  |  |
+| 1103.1199 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1103.1390 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1103.1919 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1103.1919 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1103.1929 | Allegato 2 |  | PGI non necessario |  | [15-1] |
 | 1103.1939 | **26.10** |  | PGI non necessario |  | [15-1] |
-| 1103.1992 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1103.1999 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1103.2019 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1103.2029 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1103.2099 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1103.1992 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.1999 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.2019 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.2029 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.2099 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1104.1290 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.1919 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1104.1919 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1104.1929 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.1992 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1104.1999 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1104.1992 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1104.1999 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1104.2220 | Allegato 2 |  | PGI non necessario |  | [15-1] |
 | 1104.2390 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.2913 | **52.90** |  | PGI non necessario |  | [15-1] |
-| 1104.2918 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1104.2922 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1104.2913 | **46.60** |  | PGI non necessario |  | [15-1] |
+| 1104.2918 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1104.2922 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1104.2932 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.2992 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1104.2999 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1104.3089 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1107.1012 | **50.70** |  | [15-2] |  | [15-1] |
-| 1107.1092 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1107.1093 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1107.2012 | **50.70** |  | [15-2] |  | [15-1] |
-| 1107.2092 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1107.2093 | **50.70** |  | PGI non necessario |  | [15-1] |
-| 1107.2099 | **50.70** |  | PGI non necessario |  | [15-1] |
+| 1104.2992 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1104.2999 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1104.3089 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1107.1012 | **44.80** |  | [15-2] |  | [15-1] |
+| 1107.1092 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1107.1093 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1107.2012 | **44.80** |  | [15-2] |  | [15-1] |
+| 1107.2092 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1107.2093 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1107.2099 | **44.80** |  | PGI non necessario |  | [15-1] |
 | 1201.9099 | **0.10** |  | PGI non necessario |  |  |
 | 1202.4199 | **0.10** |  | PGI non necessario |  |  |
 | 1202.4299 | **0.10** |  | PGI non necessario |  |  |
@@ -2505,48 +2510,48 @@ Allegato 2
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |
 | 0505.9011 | 5.70 |  | 0508.0091 | 5.70 |  | 0511.9110 | 0.00 |  | 0511.9911 | 4.70 |  |
-| 0511.9919 | 4.70 |  | 0708.9010 | 2.00 | * | 0709.9991 | 1.00 | * | 0712.9070 | 1.00 | * |
-| 0713.1011 | 1.00 | * | 0713.1012 | 0.10 | * | 0713.1091 | 1.00 | * | 0713.2011 | 1.00 | * |
-| 0713.2012 | 0.10 | * | 0713.2091 | 1.00 | * | 0713.3111 | 2.00 | * | 0713.3112 | 0.20 | * |
-| 0713.3191 | 2.00 | * | 0713.3211 | 2.00 | * | 0713.3212 | 0.20 | * | 0713.3291 | 2.00 | * |
-| 0713.3311 | 2.00 | * | 0713.3312 | 0.20 | * | 0713.3391 | 2.00 | * | 0713.3411 | 1.00 | * |
-| 0713.3412 | 0.10 | * | 0713.3491 | 1.00 | * | 0713.3511 | 2.00 | * | 0713.3512 | 0.20 | * |
-| 0713.3591 | 2.00 | * | 0713.3911 | 2.00 | * | 0713.3912 | 0.20 | * | 0713.3991 | 2.00 | * |
-| 0713.4011 | 2.00 | * | 0713.4012 | 0.20 | * | 0713.4091 | 2.00 | * | 0713.5012 | 2.00 | * |
-| 0713.5013 | 0.20 | * | 0713.5091 | 2.00 | * | 0713.6011 | 1.00 | * | 0713.6012 | 0.10 | * |
-| 0713.6091 | 1.00 | * | 0713.9021 | 2.00 | * | 0713.9022 | 0.20 | * | 0713.9081 | 2.00 | * |
+| 0511.9919 | 4.70 |  | 0708.9010 | 2.00 |  | 0709.9991 | 1.00 |  | 0712.9070 | 1.00 |  |
+| 0713.1011 | 1.00 |  | 0713.1012 | 0.10 |  | 0713.1091 | 1.00 |  | 0713.2011 | 1.00 |  |
+| 0713.2012 | 0.10 |  | 0713.2091 | 1.00 |  | 0713.3111 | 2.00 |  | 0713.3112 | 0.20 |  |
+| 0713.3191 | 2.00 |  | 0713.3211 | 2.00 |  | 0713.3212 | 0.20 |  | 0713.3291 | 2.00 |  |
+| 0713.3311 | 2.00 |  | 0713.3312 | 0.20 |  | 0713.3391 | 2.00 |  | 0713.3411 | 1.00 |  |
+| 0713.3412 | 0.10 |  | 0713.3491 | 1.00 |  | 0713.3511 | 2.00 |  | 0713.3512 | 0.20 |  |
+| 0713.3591 | 2.00 |  | 0713.3911 | 2.00 |  | 0713.3912 | 0.20 |  | 0713.3991 | 2.00 |  |
+| 0713.4011 | 2.00 |  | 0713.4012 | 0.20 |  | 0713.4091 | 2.00 |  | 0713.5012 | 2.00 |  |
+| 0713.5013 | 0.20 |  | 0713.5091 | 2.00 |  | 0713.6011 | 1.00 |  | 0713.6012 | 0.10 |  |
+| 0713.6091 | 1.00 |  | 0713.9021 | 2.00 |  | 0713.9022 | 0.20 |  | 0713.9081 | 2.00 |  |
 | 0714.1010 | 0.00 |  | 0714.2010 | 0.00 |  | 0714.3010 | 0.00 |  | 0714.4010 | 0.00 |  |
 | 0714.5010 | 0.00 |  | 0714.9020 | 0.00 |  | 0802.2110 | 0.00 |  | 0802.2120 | 0.00 |  |
 | 0802.2210 | 1.70 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 1.70 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 4.70 |  | 0813.5021 | 4.70 |  | 0813.5081 | 0.00 |  | 0813.5092 | 4.70 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 9.00 |  | 1001.1939 | 8.00 | * |
-| 1001.1940 | 0.80 | * | 1001.9100 | 40.00 |  | 1001.9931 | 9.00 |  | 1001.9939 | 8.00 | * |
-| 1001.9940 | 0.80 | * | 1002.1000 | 55.00 |  | 1002.9031 | 9.00 |  | 1002.9039 | 8.00 |  |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 9.00 |  | 1001.1939 | 8.00 |  |
+| 1001.1940 | 0.80 |  | 1001.9100 | 40.00 |  | 1001.9931 | 9.00 |  | 1001.9939 | 8.00 |  |
+| 1001.9940 | 0.80 |  | 1002.1000 | 55.00 |  | 1002.9031 | 9.00 |  | 1002.9039 | 8.00 |  |
 | 1002.9040 | 0.80 |  | 1003.1000 | 51.50 |  | 1003.9020 | 4.00 |  | 1003.9030 | 0.25 |  |
 | 1003.9041 | 1.85 |  | 1003.9051 | 9.00 |  | 1003.9059 | 8.00 |  | 1003.9060 | 1.20 |  |
 | 1004.1000 | 42.00 |  | 1004.9021 | 0.20 |  | 1004.9031 | 9.00 |  | 1004.9039 | 1.00 |  |
-| 1004.9040 | 0.25 |  | 1005.1000 | 43.00 |  | 1005.9021 | 0.25 | * | 1005.9031 | 9.00 |  |
-| 1005.9039 | 1.00 | * | 1005.9040 | 0.10 | * | 1006.1021 | 9.00 |  | 1006.1029 | 0.00 |  |
+| 1004.9040 | 0.25 |  | 1005.1000 | 43.00 |  | 1005.9021 | 0.25 |  | 1005.9031 | 9.00 |  |
+| 1005.9039 | 1.00 |  | 1005.9040 | 0.10 |  | 1006.1021 | 9.00 |  | 1006.1029 | 0.00 |  |
 | 1006.2021 | 9.00 |  | 1006.2029 | 0.00 |  | 1006.3021 | 9.00 |  | 1006.3029 | 0.00 |  |
 | 1006.4021 | 9.00 |  | 1006.4029 | 0.00 |  | 1007.9031 | 9.00 |  | 1007.9039 | 8.00 |  |
 | 1007.9040 | 0.25 |  | 1008.1031 | 9.00 |  | 1008.1039 | 4.00 |  | 1008.1040 | 0.10 |  |
 | 1008.2931 | 9.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 9.00 |  |
-| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 9.00 |  | 1008.4039 | 8.00 | * |
-| 1008.4040 | 0.25 | * | 1008.5031 | 9.00 |  | 1008.5039 | 8.00 | * | 1008.5040 | 0.25 | * |
+| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 9.00 |  | 1008.4039 | 8.00 |  |
+| 1008.4040 | 0.25 |  | 1008.5031 | 9.00 |  | 1008.5039 | 8.00 |  | 1008.5040 | 0.25 |  |
 | 1008.6010 | 57.00 |  | 1008.6041 | 9.00 |  | 1008.6049 | 9.00 |  | 1008.6050 | 0.90 |  |
-| 1008.9035 | 9.00 |  | 1008.9037 | 8.00 | * | 1008.9040 | 0.25 | * | 1101.0051 | 15.00 | * |
-| 1101.0059 | 19.00 | * | 1102.2010 | 20.35 | * | 1102.2020 | 7.00 | * | 1102.9013 | 20.00 |  |
-| 1102.9045 | 14.00 |  | 1102.9046 | 12.00 |  | 1102.9052 | 2.70 |  | 1102.9062 | 19.00 | * |
-| 1103.1112 | 18.00 | * | 1103.1192 | 16.00 | * | 1103.1320 | 8.00 | * | 1103.1390 | 20.50 | * |
+| 1008.9035 | 9.00 |  | 1008.9037 | 8.00 |  | 1008.9040 | 0.25 |  | 1101.0051 | 15.00 |  |
+| 1101.0059 | 19.00 |  | 1102.2010 | 20.35 |  | 1102.2020 | 7.00 |  | 1102.9013 | 20.00 |  |
+| 1102.9045 | 14.00 |  | 1102.9046 | 12.00 |  | 1102.9052 | 2.70 |  | 1102.9062 | 19.00 |  |
+| 1103.1112 | 18.00 |  | 1103.1192 | 16.00 |  | 1103.1320 | 8.00 |  | 1103.1390 | 20.50 |  |
 | 1103.1912 | 17.00 |  | 1103.1922 | 19.00 |  | 1103.1929 | 20.30 |  | 1103.1932 | 0.70 |  |
-| 1103.1993 | 16.00 | * | 1103.2012 | 15.00 | * | 1103.2022 | 14.00 |  | 1103.2092 | 15.00 | * |
-| 1104.1220 | 20.00 |  | 1104.1290 | 20.35 |  | 1104.1912 | 16.00 | * | 1104.1922 | 17.00 |  |
-| 1104.1929 | 22.65 |  | 1104.1993 | 16.00 | * | 1104.2220 | 20.30 |  | 1104.2230 | 19.00 |  |
-| 1104.2320 | 10.00 |  | 1104.2390 | 20.70 | * | 1104.2912 | 16.00 | * | 1104.2923 | 1.70 |  |
-| 1104.2932 | 22.65 |  | 1104.2933 | 16.00 |  | 1104.2993 | 14.00 | * | 1104.3070 | 3.70 |  |
+| 1103.1993 | 16.00 |  | 1103.2012 | 15.00 |  | 1103.2022 | 14.00 |  | 1103.2092 | 15.00 |  |
+| 1104.1220 | 20.00 |  | 1104.1290 | 20.35 |  | 1104.1912 | 16.00 |  | 1104.1922 | 17.00 |  |
+| 1104.1929 | 22.65 |  | 1104.1993 | 16.00 |  | 1104.2220 | 20.30 |  | 1104.2230 | 19.00 |  |
+| 1104.2320 | 10.00 |  | 1104.2390 | 20.70 |  | 1104.2912 | 16.00 |  | 1104.2923 | 1.70 |  |
+| 1104.2932 | 22.65 |  | 1104.2933 | 16.00 |  | 1104.2993 | 14.00 |  | 1104.3070 | 3.70 |  |
 | 1104.3081 | 3.70 |  | 1104.3093 | 0.00 |  | 1105.1021 | 9.70 |  | 1105.2021 | 11.70 |  |
-| 1106.1010 | 4.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
+| 1106.1010 | 4.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
 | 1107.1094 | 2.70 |  | 1107.2013 | 2.70 |  | 1107.2094 | 2.70 |  | 1108.1120 | 0.00 |  |
 | 1108.1220 | 0.00 |  | 1108.1320 | 0.00 |  | 1108.1420 | 2.70 |  | 1108.1912 | 4.70 |  |
 | 1108.1992 | 4.70 |  | 1108.2020 | 5.70 |  | 1201.9010 | 0.00 |  | 1201.9021 | 0.10 |  |
@@ -2608,12 +2613,12 @@ Allegato 2
 | 2102.2021 | 0.00 |  | 2103.3011 | 9.70 |  | 2301.1011 | 0.00 |  | 2301.1019 | 0.00 |  |
 | 2301.2010 | 0.00 |  | 2302.1010 | 16.00 |  | 2302.3020 | 4.00 |  | 2302.4030 | 5.00 |  |
 | 2302.4091 | 5.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  | 2303.1012 | 2.00 |  |
-| 2303.1018 | 0.00 |  | 2303.2010 | 0.00 |  | 2303.3010 | 0.00 |  | 2304.0010 | 0.00 |  |
+| 2303.1018 | 0.00 |  | 2303.2010 | 2.00 | * | 2303.3010 | 0.00 |  | 2304.0010 | 0.00 |  |
 | 2305.0010 | 0.00 |  | 2306.1010 | 0.70 |  | 2306.2010 | 0.00 |  | 2306.3010 | 0.00 |  |
 | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  | 2306.6010 | 0.00 |  |
 | 2306.9011 | 12.70 |  | 2306.9021 | 0.00 |  | 2308.0020 | 3.70 |  | 2308.0030 | 0.00 |  |
-| 2308.0040 | 9.70 |  | 2308.0050 | 3.00 |  | 2308.0060 | 0.00 |  | 2309.9011 | 3.50 | * |
-| 2309.9041 | 0.00 |  | 2309.9081 | 162.00 | * | 2309.9082 | 3.50 | * | 2309.9089 | 3.50 | * |
+| 2308.0040 | 9.70 |  | 2308.0050 | 6.00 | * | 2308.0060 | 0.00 |  | 2309.9011 | 3.50 |  |
+| 2309.9041 | 0.00 |  | 2309.9081 | 162.00 |  | 2309.9082 | 3.50 |  | 2309.9089 | 3.50 |  |
 | 3505.1010 | 0.00 |  | 3505.2010 | 12.70 |  | 3809.1010 | 18.70 |  | 3823.1110 | 0.00 |  |
 | 3823.1210 | 4.70 |  | 3823.1910 | 0.00 |  |  |  |  |  |  |  |
 | **[1]** Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio sono contrassegnate con «*». |  |  |  |  |  |  |  |  |  |  |  |
@@ -2718,6 +2723,7 @@ Allegato 3
 | **[1]** | **[1]** | **[1]** |
 | 09 | Uova di volatili, in guscio, di cui | 33 735 |
 | 09.1 | Uova di consumo | **17 428** |
+| 09.1.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2021: dal 1° ottobre fino al 31 dicembre 2021 | 3500 |
 | 09.2 | Uova di trasformazione destinate all’industria alimentare | **16 307** |
 | 10 | Prodotti di uova essiccate | 977 |
 |  |  | **[2]** |
@@ -2740,13 +2746,14 @@ Allegato 3
 | **[1]** | **[1]** | **[1]** |
 | 14 | Patate e prodotti a base di patate, di cui: | **23 750** |
 | 14.1 | Patate da semina | 4 000 |
+| 14.1.1 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 1° ottobre al 31 dicembre 2021 | **2000** |
 | 14.2 | Patate destinate alla valorizzazione | 9 250 |
 | 14.2.1 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 15 settembre al 31 dicembre 2021 | **20 000** |
 | 14.3 | Patate da tavola | 6 500 |
 | 14.3.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2021: dal 15 maggio al 30 giugno 2021 | 5 000 |
 | 14.3.2 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 1° al 31 luglio 2021 | 5 000 |
 | 14.4 | Prodotti a base di patate | 4 000 |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle****zone****franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non sono computate sul contingente da ripartire.** |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non sono computate sul contingente da ripartire.** |  |  |
 
 ## 8. Disciplinamento del mercato: ortaggi o legumi freschi
 
@@ -2863,7 +2870,7 @@ Allegato 7
 [^7]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^8]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^9]: RS 531
-[^10]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 al 30 set. 2021 (RU 2018 4693).
+[^10]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 al 31 dic. 2021 (RU 2021 513).
 [^11]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2017.
 [^13]: RS 531
