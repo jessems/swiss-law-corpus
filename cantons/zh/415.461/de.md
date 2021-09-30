@@ -3,18 +3,22 @@ jurisdiction: "ZH"
 number: "415.461"
 title: "Organisationsreglement der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2017-08-01"
-source: "https://zh.odat.ch/cc/415.461-098.html"
+version: "2021-10-01"
+source: "https://zh.odat.ch/cc/415.461-114.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22852"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Organisationsreglement der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich
+Organisationsreglement der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich (OrgR MNF)[^1]
 
-(vom 25. April 2017)[^1][^2]
+(vom 25. April 2017)[^2][^3]
 
-Die Erweiterte Universitätsleitung beschliesst:
+Die Fakultätsversammlung,
+
+gestützt auf § 34 Abs. 3 Ziff. 3 des Universitätsgesetzes vom 15. März 1998 (UniG)[^4] und § 79 der Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)[^5][^1]
+
+beschliesst:
 
 # 1. Teil: Gliederung der Fakultät, Fakultätsorgane und weitere fakultäre Gremien
 
@@ -30,9 +34,9 @@ Die Mathematisch-naturwissenschaftliche Fakultät gliedert sich in Fachbereiche 
 
 <sup>1</sup> Die Fakultätsversammlung setzt sich aus den ordentlichen und ausserordentlichen Professorinnen und Professoren, den Assistenzprofessorinnen und -professoren sowie den Förderungsprofessorinnen und -professoren und den Delegierten der Stände zusammen. Die Anzahl Delegierter der Stände entspricht je 5% der Anzahl Professorinnen und Professoren, umfasst aber mindestens zwei Delegierte jeden Standes. An der Fakultätsversammlung nehmen die Leiterin oder der Leiter der Stabsstelle des Dekanats und die oder der Kommunikationsbeauftragte mit beratender Stimme teil.
 
-<sup>2</sup> Dozierenden anderer Fakultäten der Universität Zürich sowie Leiterinnen und Leitern von Forschungsgruppen der eigenen Fakultät, die über das Promotionsrecht an der Mathematisch-naturwissenschaftlichen Fakultät verfügen, wird das volle Mitwirkungs- und Stimmrecht an der Fakultätsversammlung bei der Verleihung von Auszeichnungen an ihre eigenen Studierenden gewährt. Sie werden bei der Behandlung dieser Geschäfte entsprechend eingeladen.
+<sup>2</sup> Der Fakultätsvorstand kann nach Rücksprache mit der Fakultätsversammlung ständige Gäste mit beratender Stimme in der Fakultätsversammlung ernennen. Die Einzelheiten werden in der Richtlinie der Fakultätsversammlung geregelt.[^1]
 
-###### § 3 Zuständigkeiten
+###### § 3[^1] Zuständigkeiten
 
 <sup>1</sup> Der Fakultätsversammlung obliegt die Antragstellung zuhanden der Universitätsleitung in folgenden Bereichen:
 
@@ -41,84 +45,97 @@ Die Mathematisch-naturwissenschaftliche Fakultät gliedert sich in Fachbereiche 
 - 3. Entlassung von Professorinnen und Professoren,
 - 4. Vereinbarungen über fakultätsübergreifende Zusammenschlüsse.
 
-<sup>2</sup> Sie stellt Antrag zuhanden der Erweiterten Universitätsleitung auf
+<sup>2</sup> Die Fakultätsversammlung stellt Antrag zuhanden der Erweiterten Universitätsleitung auf:
 
-- 1. Erlass und Änderung der Verordnung über die Promotion und der Rahmenverordnung für das Studium in den Bachelor- und Masterstudiengängen an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich (Promotionsverordnung),
-- 2. Erlass und Änderung der Studienordnung und der Promotionsordnung,
-- 3. Erteilung und Entzug der Venia Legendi,
-- 4. Verleihung und Entzug des Titels einer Titularprofessorin oder eines Titularprofessors,
-- 5. Verleihung von anderen akademischen Titeln,
-- 6. Bewilligung zur Weiterführung des Titels einer Professorin oder eines Professors bei vorzeitigem Rücktritt,
-- 7. Genehmigung des Organisationsreglements der Fakultät.
+- 1. Erlass der Rahmenverordnungen für Studien in den Bachelor- und Masterstudiengängen und der Promotionsverordnungen der Mathematisch-naturwissenschaftlichen Fakultät,
+- 2. Genehmigung der Studienordnungen, der Verordnungen über die Weiterbildungsstudiengänge, der Habilitationsordnung und der Verordnung über die Titularprofessur an der Mathematisch-naturwissenschaftlichen Fakultät,
+- 3. Genehmigung des Organisationsreglements der Fakultät,
+- 4. Erteilung und Entzug der Venia Legendi, Verleihung und Entzug des Titels einer Titularprofessorin oder eines Titularprofessors sowie weiterer vom Universitätsrat bezeichneter akademischer Titel,
+- 5. Bewilligung zur Weiterführung des Titels einer Professorin oder eines Professors bei vorzeitigem Rücktritt.
 
 <sup>3</sup> Sie ist abschliessend zuständig für die
 
-- 1. Wahl der Dekanin oder des Dekans und der Prodekaninnen oder Prodekane,
-- 2. Verleihung des Promotionsrechts,
-- 3. Verleihung des Doktortitels und anderer akademischer Grade nach Massgabe der Verordnung über die Promotion und der Rahmenverordnung für das Studium in Bachelor- und Masterstudiengängen,
-- 4. Verleihung von Auszeichnungen und Preisen,
-- 5. Wahl der Mitglieder des Fakultätsausschusses,
-- 6. Wahl der Mitglieder der fakultären Kommissionen und Gremien mit Ausnahme der Struktur-, Berufungs-, Ernennungs- und Beförderungskommissionen,
-- 7. Wahl der Delegierten der Fakultät in gesamtuniversitäre und ausseruniversitäre Kommissionen und Gremien,
-- 8. Schaffung ständiger und nichtständiger Kommissionen und Gremien sowie Festlegung von deren Aufgaben,
-- 9. Genehmigung der universitären Weiterbildung und Erlass der entsprechenden Studienordnungen,
-- 10. Genehmigung von Richtlinien und Reglementen,
-- 11. Genehmigung der Fachbereichsreglemente.
-
-<sup>4</sup> Die Dekanin oder der Dekan kann ausnahmsweise die Beschlussfassung auf dem Zirkularweg anordnen. Für das Zustandekommen von Zirkularbeschlüssen ist die Zustimmung der Mehrheit der Mitglieder der Fakultätsversammlung erforderlich.
+- 1. Einsetzung der Findungskommission zur Vorbereitung der Wahl der Dekanin oder des Dekans sowie Wahl der Fakultätsmitglieder in die Findungskommission,
+- 2. Wahl der Dekanin oder des Dekans,
+- 3. Wahl der Prodekaninnen und Prodekane,
+- 4. Wahl der Mitglieder des Fakultätsausschusses,
+- 5. Wahl der Mitglieder der fakultären Kommissionen und Gremien mit Ausnahme der Struktur-, Berufungs-, Ernennungs- und Beförderungskommissionen,
+- 6. Wahl der Delegierten der Fakultät in gesamtuniversitäre und ausseruniversitäre Kommissionen und Gremien unter Vorbehalt der von den jeweiligen Ständen zu bestimmenden Delegierten,
+- 7. Verleihung des Promotionsrechts,
+- 8. Verleihung des Doktortitels und anderer akademischer Grade nach Massgabe der Verordnung über die Promotion an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich (Promotionsverordnung)[^6] und den Rahmenverordnungen für das Studium in Bachelor- und Masterstudiengängen.
+- 9. Schaffung ständiger und nichtständiger Kommissionen und Gremien sowie Festlegung von deren Aufgaben,
+- 10. Genehmigung von fakultären Richtlinien und Reglementen, insbesondere von Fachbereichsreglementen.
 
 ## 3. Abschnitt: Leitung der Fakultät
 
-###### § 4 Dekanin oder Dekan
+###### § 4[^1] Dekanin oder Dekan
 
 <sup>1</sup> Die Dekanin oder der Dekan leitet die Fakultät und vertritt sie gegen aussen.
 
 <sup>2</sup> Ihr oder ihm obliegt die Antragstellung zuhanden der Universitätsleitung in folgenden Bereichen:
 
 - 1. Fakultätsbudget, konsolidiert aus den Budgets der Institute und weiterer Organisationseinheiten,
-- 2. Entwicklungs-, Finanz- und Lehrstuhlplanung der Fakultät.
+- 2. Budget für die Löhne der Professorinnen und Professoren zuzüglich der Arbeitgeberbeiträge,
+- 3. Entwicklungs-, Finanz- und Lehrstuhlplanung der Fakultät,
+- 4. Fakultätsbudget für Räume und Infrastruktur.
 
 <sup>3</sup> Sie oder er ist zuständig für die Vorbereitung, Einberufung und Leitung der Fakultätsversammlung und die Antragstellung zu ihren Händen gemäss den in § 3 aufgeführten Bereichen.
 
-<sup>4</sup> Sie oder er ist im Weiteren zuständig für die
+<sup>4</sup> Ihr oder ihm obliegen insbesondere
 
-- 1. Vorbereitung, Einberufung und Leitung von Sitzungen des Fakultätsausschusses sowie der Struktur-, Berufungs-, Ernennungs- und Beförderungskommissionen,
-- 2. Aufsicht über die Institute, die weiteren Organisationseinheiten und die Kommissionen,
-- 3. Stellungnahme zu den Institutionsordnungen,
-- 4. Bewirtschaftung der Ressourcen der Fakultät und deren Zuweisung an die Institute und weiteren Organisationseinheiten,
-- 5. jährliche Berichterstattung,
-- 6. Förderung der tatsächlichen Gleichstellung der Geschlechter,
-- 7. Zuteilung der Aufgaben und Zuständigkeiten der Prodekaninnen und Prodekane.
+- 1. Vertretung der Interessen der Fakultät in der Erweiterten Universitätsleitung sowie gegenüber der Universitätsleitung,
+- 2. Entwicklung und Umsetzung der fakultären Strategie,
+- 3. Aufsicht über die Institute, die weiteren Organisationseinheiten und die Kommissionen,
+- 4. Mitwirkung in den Berufungsverhandlungen,
+- 5. Bewirtschaftung der Ressourcen der Fakultät und deren Zuweisung an die Institute und weiteren Organisationseinheiten,
+- 6. Leitung des Fakultätsvorstands, des Fakultätsausschusses, der Fakultätsversammlung sowie der Struktur-, Berufungs-, Ernennungs- und Beförderungskommissionen,
+- 7. Stellungnahme zu den Institutsordnungen,
+- 8. Führungsverantwortung gegenüber Professorinnen und Professoren im Rahmen der universitären Vorgaben,
+- 9. Bewirtschaftung der Löhne der Professorinnen und Professoren zuzüglich der Arbeitgeberbeiträge,
+- 10. Bewirtschaftung der Räume und Infrastruktur der Fakultät,
+- 11. Zuteilung der Aufgaben und Zuständigkeiten der Prodekaninnen und Prodekane,
+- 12. jährliche Berichterstattung,
+- 13. Förderung der tatsächlichen Gleichstellung der Geschlechter.
 
 <sup>5</sup> Sie oder er nimmt die Kompetenzen wahr, die ihr oder ihm durch andere universitäre Erlasse übertragen wurden, und ist für alle Angelegenheiten der Fakultät zuständig, die keinem anderen Organ übertragen sind.
 
-###### § 5 Fakultätsvorstand, Prodekaninnen und Prodekane
+###### § 5[^1] Fakultätsvorstand, Prodekaninnen und Prodekane
 
 <sup>1</sup> Die Dekanin oder der Dekan sowie die Prodekaninnen oder Prodekane bilden den Fakultätsvorstand.
 
-<sup>2</sup> Die Prodekaninnen oder Prodekane unterstützen die Dekanin oder den Dekan. Die Dekanin oder der Dekan kann sich in den in § 4 Abs. 4 aufgeführten Bereichen durch die Prodekaninnen oder Prodekane vertreten lassen.
+<sup>2</sup> Die Prodekaninnen oder Prodekane unterstützen die Dekanin oder den Dekan. Die Dekanin oder der Dekan kann Aufgaben an sie delegieren. Die Dekanin oder der Dekan bestimmt eine Stellvertretung aus dem Kreis der Prodekaninnen und Prodekane.
 
 <sup>3</sup> Die Prodekanin oder der Prodekan Lehre ist für den Bereich der Lehre zuständig sowie für die Gewährleistung der Beratung der Studierenden in Fragen der Studiengestaltung.
 
-<sup>4</sup> Die Prodekanin oder der Prodekan Forschung und Nachwuchsförderung ist für den Bereich der Forschung und Nachwuchsförderung zuständig. Sie oder er übernimmt bei Bedarf die Stellvertretung der Dekanin oder des Dekans.
+<sup>4</sup> Weitere Prodekaninnen oder Prodekane können den Fakultätsvorstand ergänzen, wobei die Zahl der Prodekaninnen oder Prodekane auf vier begrenzt ist.
 
-<sup>5</sup> Weitere Prodekaninnen oder Prodekane können den Fakultätsvorstand ergänzen, wobei die Zahl der Prodekaninnen oder Prodekane auf vier begrenzt ist.
+<sup>5</sup> Der Fakultätsvorstand definiert die weiteren Aufgaben der Prodekaninnen und Prodekane.
 
-<sup>6</sup> Der Fakultätsvorstand definiert die weiteren Aufgaben der Prodekaninnen und Prodekane.
+<sup>6</sup> Er stellt bei der Universitätsleitung nach Einholung einer Stellungnahme des Fakultätsausschusses einen Antrag auf Zusammensetzung der Struktur-, Ernennungs-, Berufungs- und Beförderungskommissionen.
 
-<sup>7</sup> Er stellt bei der Universitätsleitung nach Einholung einer Stellungnahme des Fakultätsausschusses einen Antrag auf Zusammensetzung der Struktur-, Ernennungs-, Berufungs- und Beförderungskommissionen.
-
-###### § 6 Wahl, Amtsdauer und Amtsantritt der Dekanin oder des Dekans und der Prodekaninnen und Prodekane
+###### § 6 Amtsdauer und Amtsantritt der Dekanin oder des Dekans und der Prodekaninnen und Prodekane
 
 <sup>1</sup> Die Mitglieder des Fakultätsvorstands werden durch die Fakultätsversammlung auf eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist möglich.
 
 <sup>2</sup> Sie treten ihr Amt in der Regel auf Beginn des Herbstsemesters an.
 
-###### § 7 Ablösung der Dekanin oder des Dekans und der Prodekaninnen und Prodekane
+<sup>3</sup> Spätestens drei Semester vor Ablauf der Amtszeit gibt die Dekanin oder der Dekan der Fakultätsversammlung bekannt, ob sie oder er sich für eine Wiederwahl zur Verfügung stellen wird. Die Prodekaninnen oder Prodekane geben spätestens zwei Semester vor Ablauf der Amtszeit bekannt, ob sie sich für eine Wiederwahl zu Verfügung stellen.[^7]
 
-<sup>1</sup> Spätestens zwei Semester vor Ablauf der Amtszeit geben die Mitglieder des Fakultätsvorstands der Fakultätsversammlung bekannt, ob sie sich für eine Wiederwahl zur Verfügung stellen.
+###### § 6a[^7] Vorbereitung der Wahl der Dekanin oder des Dekans
 
-<sup>2</sup> Stellt sich ein Mitglied des Fakultätsvorstands für die Wiederwahl nicht mehr zur Verfügung, schlägt der Fakultätsvorstand Kandidatinnen oder Kandidaten zur Wahl vor. Daneben ist jedes weitere Mitglied der Fakultätsversammlung berechtigt, Kandidatinnen und Kandidaten vorzuschlagen.
+<sup>1</sup> Für die Vorbereitung der Wahl setzt die Fakultät jeweils eine Findungskommission ein. Diese besteht aus mindestens zwei Vertreterinnen oder Vertretern der Professorenschaft, die von der Fakultätsversammlung gewählt werden, mindestens einer Vertretung der Stände sowie einem Mitglied der Universitätsleitung.
+
+<sup>2</sup> Den Vorsitz führt das Mitglied der Universitätsleitung.
+
+<sup>3</sup> Die Findungskommission ergänzt oder spezifiziert das Amtsprofil zuhanden des Fakultätsvorstands. Sie schlägt der Fakultätsversammlung Kandidatinnen und Kandidaten zur Wahl vor.
+
+<sup>4</sup> Jedes stimmberechtigte Mitglied der Fakultät kann gegenüber der Findungskommission Kandidatinnen und Kandidaten vorschlagen.
+
+<sup>5</sup> Bei einer Wiederwahl kann die Fakultät im Einvernehmen mit der Universitätsleitung auf die Einsetzung einer Findungskommission verzichten.
+
+###### § 7[^1] Vorbereitung der Wahl der Prodekaninnen und Prodekane
+
+Stellt sich eine Prodekanin oder ein Prodekan für die Wiederwahl nicht mehr zur Verfügung, schlägt der Fakultätsvorstand Kandidatinnen oder Kandidaten zur Wahl vor.
 
 ###### § 8 Ersatzwahl der Dekanin oder des Dekans und der Prodekaninnen und Prodekane vor Ablauf der Amtszeit
 
@@ -126,11 +143,11 @@ Die Mathematisch-naturwissenschaftliche Fakultät gliedert sich in Fachbereiche 
 
 <sup>2</sup> Die Ersatzwahl kann unterbleiben, sofern innert sechs Monaten ordentliche Neuwahlen durchzuführen sind. In diesem Fall führt ein anderes Mitglied des Fakultätsvorstands die Geschäfte als Stellvertreterin oder Stellvertreter weiter.
 
-###### § 9 Freistellung
+###### § 9 Freistellung und weitere Rahmenbedingungen
 
 <sup>1</sup> Während ihrer Amtsdauer werden die Dekanin oder der Dekan und die Prodekaninnen oder Prodekane in angemessenem Rahmen von Verpflichtungen in Forschung, Lehre und Dienstleistungen freigestellt.
 
-<sup>2</sup> Die Universitätsleitung entscheidet über den Umfang der Freistellung.
+<sup>2</sup> Die Universitätsleitung entscheidet über den Umfang der Freistellung der Prodekaninnen und Prodekane sowie über die Rahmenbedingungen zur Aufrechterhaltung der Professur der Dekanin oder des Dekans.[^1]
 
 ###### § 10 Dekanat und Studiendekanat
 
@@ -158,8 +175,7 @@ Der Fakultätsausschuss setzt sich zusammen aus der Dekanin oder dem Dekan als V
 - 6. Bewilligung zur Weiterführung des Titels einer Professorin oder eines Professors bei vorzeitigem Rücktritt,
 - 7. Schaffung von Kommissionen und fakultären Gremien sowie Festlegung von deren Aufgaben,
 - 8. Genehmigung von fakultären Reglementen,
-- 9. Genehmigung der Organisationsreglemente der Fachbereiche,
-- 10. Verleihung von Auszeichnungen und Preisen.
+- 9. Genehmigung der Organisationsreglemente der Fachbereiche. 10.[^8]
 
 <sup>3</sup> Er wird vom Fakultätsvorstand bei der Zusammensetzung der Struktur-, Berufungs-, Ernennungs- und Beförderungskommissionen sowie zu allen Berufungs-, Ernennungs- und Beförderungsgeschäften der Fakultät konsultiert. Er kann zu den Anträgen der Struktur-, Berufungs-, Ernennungs- und Beförderungskommissionen an die Universitätsleitung Stellung nehmen.
 
@@ -225,7 +241,7 @@ Für wichtige Aufgaben werden ständige Kommissionen eingesetzt. Ihre Mitglieder
 
 ###### § 19 Kommission für Kommunikation
 
-<sup>1</sup> Die Kommission für Kommunikation setzt sich zusammen aus der Dekanin oder dem Dekan und der oder dem Beauftragten für Kommunikation, höchstens neun weiteren Mitgliedern der Fakultätsversammlung aus allen Fachbereichen, die angemessen vertreten sein müssen, einer oder einem Delegierten der Museen der Fakultät und des Botanischen Gartens sowie einer oder einem Delegierten jedes Standes.
+<sup>1</sup> Die Kommission für Kommunikation setzt sich zusammen aus dem Fakultätsvorstand, der oder dem Beauftragten für Kommunikation der Fakultät, höchstens neun weiteren Mitgliedern der Fakultätsversammlung aus allen Fachbereichen, die angemessen vertreten sein müssen, einer oder einem Delegierten der Museen der Fakultät und des Botanischen Gartens sowie einer oder einem Delegierten jedes Stan- des. Ein Mitglied des Fakultätsvorstands leitet die Kommission für Kommunikation.[^1]
 
 <sup>2</sup> Sie berät die Fakultätsversammlung, den Fakultätsvorstand und andere Kommissionen in Fragen der internen und externen Kommunikation.
 
@@ -238,6 +254,16 @@ Für wichtige Aufgaben werden ständige Kommissionen eingesetzt. Ihre Mitglieder
 - 5. Vernetzung und Koordination der Öffentlichkeitsarbeit der Fakultät.
 
 <sup>4</sup> Die Kommission organisiert sich selbst.
+
+###### § 19a[^7] Kommission für Auszeichnungen und Preise
+
+<sup>1</sup> Die Kommission für Auszeichnungen und Preise setzt sich zusammen aus der Prodekanin oder dem Prodekan Lehre als Vorsitzender oder Vorsitzendem sowie aus mindestens sechs weiteren Mitgliedern der Fakultätsversammlung. Jeder Fachbereich ist berechtigt, eine Vertretung zu entsenden.
+
+<sup>2</sup> Sie ist abschliessend für die Verleihung von Auszeichnungen und Preisen im Rahmen der Studienordnungen und der Promotionsverordnungen der Mathematisch-naturwissenschaftlichen Fakultät zuständig.
+
+<sup>3</sup> Sie erstellt zuhanden der entsprechenden universitären Gremien Antrag auf Auszeichnungen und Preise, die gesamtuniversitär vergeben werden.
+
+<sup>4</sup> Sie organisiert sich selbst.
 
 ### B. Nichtständige Kommissionen
 
@@ -330,6 +356,12 @@ Einladungen und Tagesordnung für die Fakultätsversammlung, den Fakultätsaussc
 - 1. Bei Struktur-, Ernennungs-, Berufungs- und Beförderungskommissionen: Das abwesende Mitglied kann mittels schriftlicher Vollmacht ein anderes Kommissionsmitglied zur Stimmabgabe ermächtigen. Ein Kommissionsmitglied kann nur eine zusätzliche Stimme vertreten.
 - 2. Bei allen anderen Kommissionen: Das abwesende Mitglied kann eine Stellvertreterin oder einen Stellvertreter delegieren.
 
+###### § 31a[^7] Schriftliche oder elektronische Durchführung von Versammlungen und Sitzungen
+
+<sup>1</sup> Die schriftliche und elektronische Durchführung von Versammlungen und Sitzungen der Organe und Gremien nach diesem Reglement richtet sich nach § 82 b UniO.
+
+<sup>2</sup> Die Stimmberechtigten werden bei der elektronischen Wahl oder Abstimmung vorgängig in geeigneter Weise über die Handhabung instruiert.
+
 ## 3. Abschnitt: Schweigepflicht, Informationsrecht und Archivierung
 
 ###### § 32 Schweigepflicht
@@ -356,5 +388,11 @@ Einladungen und Tagesordnung für die Fakultätsversammlung, den Fakultätsaussc
 
 Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über Dozierende und Studierende sowie wichtige Korrespondenz während zehn Jahren auf. Anschliessend übergibt es die Akten dem Universitätsarchiv.
 
-[^1]: OS 72, 406; Begründung siehe ABl 2017-06-30.
-[^2]: Inkrafttreten: 1. August 2017.
+[^1]: Fassung gemäss B vom 3. Juni 2021 (OS 76, 318; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
+[^2]: OS 72, 406; Begründung siehe ABl 2017-06-30.
+[^3]: Inkrafttreten: 1. August 2017.
+[^4]: LS 415.11.
+[^5]: LS 415.111.
+[^6]: LS 415.463.
+[^7]: Eingefügt durch B vom 3. Juni 2021 (OS 76, 318; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
+[^8]: Aufgehoben durch B vom 3. Juni 2021 (OS 76, 318; ABl 2021-07-23). In Kraft seit 1. Oktober 2021.
