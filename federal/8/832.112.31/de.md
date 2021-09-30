@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20210701-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20211001/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. Juli 2021)
+vom 29. September 1995 (Stand am 1. Oktober 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -745,17 +745,24 @@ Die Versicherung übernimmt die Kosten der Allgemeinnarkose zur Durchführung vo
 
 ###### Art. 20[^162] Grundsatz
 
-Die Versicherung leistet eine Vergütung an Mittel und Gegenstände, die der Behandlung oder der Untersuchung im Sinne einer Überwachung der Behandlung einer Krankheit und ihrer Folgen dienen, die auf ärztliche Anordnung von einer Abgabestelle nach Artikel 55 KVV abgegeben werden und von der versicherten Person selbst oder mit Hilfe einer nichtberuflich an der Untersuchung oder der Behandlung mitwirkenden Person angewendet werden.
+<sup>1</sup>
 
-###### Art. 20a[^163] Liste der Mittel und Gegenstände
+Die Versicherung leistet eine Vergütung an Mittel und Gegenstände, die der Behandlung oder der Untersuchung im Sinne einer Überwachung der Behandlung einer Krankheit und ihrer Folgen dienen und die:
 
-<sup>1</sup> Die Mittel und Gegenstände sind in Anhang 2 nach Arten und Produktgruppen aufgeführt.
+- a. auf Anordnung eines Arztes oder einer Ärztin oder, sofern es sich um Mittel und Gegenstände nach Artikel 4 Buchstabe c handelt, auf Anordnung eines Chiropraktors oder einer Chiropraktorin von einer Abgabestelle nach Artikel 55 KVV abgegeben und von der versicherten Person selbst oder mit Hilfe einer nichtberuflich an der Untersuchung oder der Behandlung mitwirkenden Person angewendet werden; oder
+- b. auf Anordnung eines Arztes oder einer Ärztin im Rahmen der Pflegeleistungen nach Artikel 25*a* KVG[^163] angewendet werden.
 
-<sup>2</sup> Mittel und Gegenstände, die in den Körper implantiert werden oder von Leistungserbringern nach Artikel 35 Absatz 2 KVG[^164] im Rahmen ihrer Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung verwendet werden, sind in der Liste nicht aufgeführt. Die Vergütung wird mit der entsprechenden Untersuchung oder Behandlung in den Tarifverträgen geregelt.
+<sup>2</sup> Die Vergütung von Mitteln und Gegenständen, die durch Leistungserbringer nach Artikel 35 Absatz 2 KVG im Rahmen ihrer Tätigkeit nicht nach Absatz 1 Buchstabe b angewendet werden, wird mit der entsprechenden Untersuchung oder Behandlung in den Tarifverträgen geregelt.
 
-<sup>3</sup> Die Liste der Mittel und Gegenstände wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^165].[^166]
+###### Art. 20a[^164] Liste der Mittel und Gegenstände
 
-###### Art. 21[^167] Anmeldung
+<sup>1</sup> Die Mittel und Gegenstände, die nach Artikel 20 Absatz 1 vergütet werden, sind in der Liste nach Anhang 2 nach Produktgruppen aufgeführt.[^165]
+
+<sup>2</sup> ...[^166]
+
+<sup>3</sup> Die Liste der Mittel und Gegenstände wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^167].[^168]
+
+###### Art. 21[^169] Anmeldung
 
 Vorschläge für die Aufnahme von neuen Mitteln und Gegenständen in die Liste sowie für den Umfang der Vergütung sind beim BAG einzureichen. Das BAG prüft den Vorschlag und unterbreitet ihn der Eidgenössischen Kommission für Analysen, Mittel und Gegenstände.
 
@@ -767,15 +774,24 @@ Die Aufnahme in die Liste kann mit einer Limitierung verbunden werden. Die Limit
 
 Von den in der Liste aufgeführten Arten von Mitteln und Gegenständen dürfen sämtliche Produkte abgegeben werden, welche nach der Gesetzgebung des Bundes oder der Kantone in Verkehr gebracht werden dürfen. Massgebend ist die Gesetzgebung des Kantons, in welchem sich die Abgabestelle befindet.
 
-###### Art. 24 Vergütung
+###### Art. 24[^170] Höhe der Vergütung
 
-<sup>1</sup> Die Mittel und Gegenstände werden höchstens zu dem Betrag vergütet, der in der Liste für die entsprechende Art von Mitteln und Gegenständen angegeben ist.
+<sup>1</sup> Die Höchstvergütungsbeträge sind nach Produktbezeichnung in Anhang 2 festgelegt.
 
-<sup>2</sup> Liegt für ein Produkt der von der Abgabestelle in Rechnung gestellte Betrag über dem in der Liste angegebenen Betrag, so geht die Differenz zu Lasten der versicherten Person.
+<sup>2</sup>
 
-<sup>3</sup> Die Vergütung kann als Kauf- oder als Mietpreis umschrieben sein. Kostspielige und durch andere Patienten und Patientinnen wieder verwendbare Mittel und Gegenstände werden in der Regel in Miete abgegeben.
+Falls für Produkte, die sowohl nach Artikel 20 Absatz 1 Buchstabe a als auch nach Artikel 20 Absatz 1 Buchstabe b angewendet werden können, in der Liste neben dem Höchstvergütungsbetrag nach Absatz 1 ein reduzierter Höchstvergütungsbetrag festgelegt ist, so gilt dieser für die Vergütung von Produkten, die:
 
-<sup>4</sup> Die Versicherung übernimmt die Kosten nach Anhang 2 nur für Mittel und Gegenstände in gebrauchsfertigem Zustand. Bei Mitteln und Gegenständen, die durch Kauf erworben werden, kann in der Liste eine Vergütung an die Kosten für die notwendige Anpassung und den Unterhalt vorgesehen werden. Bei Miete sind Unterhalts- und Anpassungskosten im Mietpreis inbegriffen.
+- a. während des Aufenthalts der versicherten Person im Pflegeheim angewendet werden; oder
+- b. durch Pflegefachfrauen und Pflegefachmänner oder durch Organisationen der Krankenpflege und Hilfe zu Hause in Rechnung gestellt werden.
+
+<sup>3</sup> Die Versicherung übernimmt die Kosten nur bis zum anwendbaren Höchstvergütungsbetrag nach Absatz 1 oder 2. Übersteigt der Preis eines Produkts diesen Höchstvergütungsbetrag, so geht die Differenz zulasten der versicherten Person.
+
+<sup>4</sup> Die Vergütung kann als Kauf- oder als Mietpreis umschrieben sein. Kostspielige und durch andere Patienten und Patientinnen wieder verwendbare Mittel und Gegenstände werden in der Regel in Miete abgegeben.
+
+<sup>5</sup> Die Versicherung übernimmt die Kosten im Rahmen des anwendbaren Höchstvergütungsbetrags nach Absatz 1 oder 2 nur für Mittel und Gegenstände in gebrauchsfertigem Zustand. Bei Mitteln und Gegenständen, die durch Kauf erworben werden, übernimmt die Versicherung die Kosten für die notwendige Anpassung und den Unterhalt, sofern dies in der Liste vorgesehen ist. Bei Miete sind Unterhalts- und Anpassungskosten im Mietpreis inbegriffen.
+
+<sup>6</sup> Die Versicherer können für Mittel und Gegenstände, die in der Liste aufgeführt sind, mit den Pflegefachfrauen und Pflegefachmännern, den Organisationen der Krankenpflege und Hilfe zu Hause oder den Pflegeheimen Tarife nach Artikel 46 KVG[^171] vereinbaren. In diesem Fall richtet sich die Vergütung für die Leistungserbringer, die dem Tarifvertrag beigetreten sind, nach dem Tarifvertrag.
 
 ## 7. Kapitel: Beitrag an die Kosten von Badekuren sowie an Transport- und <br>Rettungskosten
 
@@ -799,17 +815,19 @@ Die Versicherung übernimmt für Rettungen in der Schweiz 50 Prozent der Rettung
 
 ###### Art. 28
 
-<sup>1</sup> Die in Artikel 52 Absatz 1 Buchstabe a Ziffer 1 KVG[^168] vorgesehene Liste gehört unter dem Titel Analysenliste (abgekürzt «AL») als Anhang 3 zu dieser Verordnung.[^169]
+<sup>1</sup> Die in Artikel 52 Absatz 1 Buchstabe a Ziffer 1 KVG[^172] vorgesehene Liste gehört unter dem Titel Analysenliste (abgekürzt «AL») als Anhang 3 zu dieser Verordnung.[^173]
 
-<sup>2</sup> Die Analysenliste wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^170].[^171]
+<sup>2</sup> Die Analysenliste wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^174].[^175]
+
+<sup>3</sup> Für die Vergütung der Analysen, die nach Anhang 3 im ärztlichen Praxislaboratorium durchgeführt werden dürfen, können Tarife nach den Artikeln 46 und 48 KVG festgesetzt werden.[^176]
 
 ### 2. Abschnitt: Arzneimittelliste mit Tarif
 
-###### Art. 29[^172]
+###### Art. 29[^177]
 
-<sup>1</sup> Die Liste nach Artikel 52 Absatz 1 Buchstabe a Ziffer 2 KVG[^173] gehört unter dem Titel Arzneimittelliste mit Tarif (abgekürzt «ALT») als Anhang 4 zu dieser Verordnung.
+<sup>1</sup> Die Liste nach Artikel 52 Absatz 1 Buchstabe a Ziffer 2 KVG[^178] gehört unter dem Titel Arzneimittelliste mit Tarif (abgekürzt «ALT») als Anhang 4 zu dieser Verordnung.
 
-<sup>2</sup> Die Arzneimittelliste mit Tarif wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^174].[^175]
+<sup>2</sup> Die Arzneimittelliste mit Tarif wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^179].[^180]
 
 ### 3. Abschnitt: Spezialitätenliste
 
@@ -817,38 +835,38 @@ Die Versicherung übernimmt für Rettungen in der Schweiz 50 Prozent der Rettung
 
 <sup>1</sup>
 
-Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:[^176]
+Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:[^181]
 
-- a.[^177] seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen sind;
-- b.[^178] die Zulassung des Schweizerischen Heilmittelinstituts (Swissmedic) vorliegt.
+- a.[^182] seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen sind;
+- b.[^183] die Zulassung des Schweizerischen Heilmittelinstituts (Swissmedic) vorliegt.
 
-<sup>2</sup> ...[^179]
+<sup>2</sup> ...[^184]
 
-###### Art. 30a[^180] Aufnahmegesuch
+###### Art. 30a[^185] Aufnahmegesuch
 
 <sup>1</sup>
 
 Ein Gesuch um Aufnahme in die Spezialitätenliste hat insbesondere zu enthalten:
 
-- a.[^181] für Gesuche nach Artikel 31 Absatz 1 Buchstaben a und c: die Voranzeige der Swissmedic mit deren Mitteilung über die beabsichtigte Zulassung und der Angabe der zuzulassenden Indikationen und Dosierungen, sowie, falls diese vorliegen, die Zulassungsverfügung und die Zulassungsbescheinigung von Swissmedic sowie die definitive Fachinformation;
-- a<sup>bis</sup>.[^182] für Gesuche nach Artikel 31 Absatz 2: die Zulassungsverfügung und die Zulassungsbescheinigung von Swissmedic sowie die definitive Fachinformation;
+- a.[^186] für Gesuche nach Artikel 31 Absatz 1 Buchstaben a und c: die Voranzeige der Swissmedic mit deren Mitteilung über die beabsichtigte Zulassung und der Angabe der zuzulassenden Indikationen und Dosierungen, sowie, falls diese vorliegen, die Zulassungsverfügung und die Zulassungsbescheinigung von Swissmedic sowie die definitive Fachinformation;
+- a<sup>bis</sup>.[^187] für Gesuche nach Artikel 31 Absatz 2: die Zulassungsverfügung und die Zulassungsbescheinigung von Swissmedic sowie die definitive Fachinformation;
 - b. die der Swissmedic eingereichte Fachinformation;
-- b<sup>bis</sup>.[^183] bei Originalpräparaten mit Patentschutz: die Nummern der Patente und der ergänzenden Schutzzertifikate sowie deren Ablaufdaten;
-- c.[^184] falls das Arzneimittel im Ausland bereits zugelassen ist: die genehmigten Indikationen im Ausland;
+- b<sup>bis</sup>.[^188] bei Originalpräparaten mit Patentschutz: die Nummern der Patente und der ergänzenden Schutzzertifikate sowie deren Ablaufdaten;
+- c.[^189] falls das Arzneimittel im Ausland bereits zugelassen ist: die genehmigten Indikationen im Ausland;
 - d. die der Swissmedic eingereichte Zusammenfassung der klinischen Dokumentation;
 - e. die wichtigsten klinischen Studien;
-- f.[^185] die Fabrikabgabepreise in allen Vergleichsländern nach Artikel 34*a*<sup>bis</sup> Absatz 1;
-- g.[^186] ...
+- f.[^190] die Fabrikabgabepreise in allen Vergleichsländern nach Artikel 34*a*<sup>bis</sup> Absatz 1;
+- g.[^191] ...
 
 <sup>2</sup> Zusammen mit der Zulassungsverfügung und der Zulassungsbescheinigung sind die definitive Fachinformation mit Angabe allfälliger Änderungen und der definitive Zielpreis für die Europäische Gemeinschaft nachzureichen.
 
-###### Art. 31[^187] Aufnahmeverfahren
+###### Art. 31[^192] Aufnahmeverfahren
 
 <sup>1</sup>
 
 Das BAG entscheidet nach Konsultation der Eidgenössischen Arzneimittelkommission (EAK) über:
 
-- a.[^188] Gesuche um Aufnahme von Originalpräparaten in die Spezialitätenliste;
+- a.[^193] Gesuche um Aufnahme von Originalpräparaten in die Spezialitätenliste;
 - b. Gesuche um Preiserhöhungen nach Artikel 67 Absatz 2 KVV;
 - c. Gesuche und die Folgen von Meldungen nach Artikel 65*f* KVV.
 
@@ -856,42 +874,42 @@ Das BAG entscheidet nach Konsultation der Eidgenössischen Arzneimittelkommissio
 
 Es entscheidet ohne Konsultation der EAK über:
 
-- a.[^189] Gesuche um Aufnahme neuer galenischer Formen von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
-- a<sup>bis</sup>.[^190] Gesuche um Aufnahme neuer Packungsgrössen oder Dosisstärken von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
-- b. Gesuche um Aufnahme von Arzneimitteln, die nach Artikel 12 des Heilmittelgesetzes vom 15. Dezember 2000[^191] bei der Swissmedic zweitangemeldet wurden und deren Originalpräparat bereits in der Spezialitätenliste aufgeführt ist;
+- a.[^194] Gesuche um Aufnahme neuer galenischer Formen von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
+- a<sup>bis</sup>.[^195] Gesuche um Aufnahme neuer Packungsgrössen oder Dosisstärken von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
+- b. Gesuche um Aufnahme von Arzneimitteln, die nach Artikel 12 des Heilmittelgesetzes vom 15. Dezember 2000[^196] bei der Swissmedic zweitangemeldet wurden und deren Originalpräparat bereits in der Spezialitätenliste aufgeführt ist;
 - c. Gesuche um Aufnahme von Co-Marketing-Arzneimitteln, deren Basispräparat bereits in der Spezialitätenliste aufgeführt ist.
 
 <sup>3</sup> Es kann Aufnahmegesuche nach Absatz 2 der EAK zur Konsultation unterbreiten, wenn die Stellungnahme der EAK von besonderem Interesse ist.
 
 <sup>4</sup> Die EAK gibt dem BAG eine Empfehlung zu den Gesuchen ab, zu denen sie konsultiert wird.
 
-###### Art. 31a[^192] Beschleunigtes Aufnahmeverfahren
+###### Art. 31a[^197] Beschleunigtes Aufnahmeverfahren
 
-<sup>1</sup> Hat die Swissmedic die Durchführung eines beschleunigten Zulassungsverfahrens gemäss Artikel 7 der der Arzneimittelverordnung vom 21. September 2018[^193] bewilligt, so führt das BAG ein beschleunigtes Aufnahmeverfahren durch.
+<sup>1</sup> Hat die Swissmedic die Durchführung eines beschleunigten Zulassungsverfahrens gemäss Artikel 7 der der Arzneimittelverordnung vom 21. September 2018[^198] bewilligt, so führt das BAG ein beschleunigtes Aufnahmeverfahren durch.
 
 <sup>2</sup> Im beschleunigten Aufnahmeverfahren kann die Zulassungsinhaberin ein Gesuch bis 30 Tage vor der Sitzung der EAK, an der es behandelt werden soll, einreichen.
 
-###### Art. 31b[^194] Dauer des Verfahrens zur Aufnahme in die Spezialitätenliste
+###### Art. 31b[^199] Dauer des Verfahrens zur Aufnahme in die Spezialitätenliste
 
 Sind die Voraussetzungen für das Eintreten auf das Gesuch gemäss Artikel 69 Absatz 4 KVV vor der definitiven Zulassung durch die Swissmedic erfüllt, so entscheidet das BAG in der Regel innert 60 Tagen ab der definitiven Zulassung.
 
-###### Art. 32[^195] Wirksamkeit
+###### Art. 32[^200] Wirksamkeit
 
 Das BAG stützt sich für die Beurteilung der Wirksamkeit auf die Unterlagen, die für die Registrierung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.
 
-###### Art. 33[^196] Zweckmässigkeit
+###### Art. 33[^201] Zweckmässigkeit
 
 <sup>1</sup> Die Zweckmässigkeit eines Arzneimittels in Bezug auf seine Wirkung und Zusammensetzung wird nach klinisch-pharmakologischen und galenischen Erwägungen, nach unerwünschten Wirkungen sowie nach der Gefahr missbräuchlicher Verwendung beurteilt.
 
-<sup>2</sup> Das BAG stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen, die für die Zulassung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.[^197]
+<sup>2</sup> Das BAG stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen, die für die Zulassung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.[^202]
 
-###### Art. 34[^198]
+###### Art. 34[^203]
 
-###### Art. 34a[^199] Aufnahme neuer Packungsgrössen oder Dosisstärken
+###### Art. 34a[^204] Aufnahme neuer Packungsgrössen oder Dosisstärken
 
 Bei einem Gesuch nach Artikel 31 Absatz 2 Buchstabe a<sup>bis</sup> erfolgt die Beurteilung der Wirtschaftlichkeit ausschliesslich durch einen therapeutischen Quervergleich mit den bereits in der Spezialitätenliste aufgeführten Packungsgrössen oder Dosisstärken dieses Arzneimittels.
 
-###### Art. 34a<sup>bis</sup>[^200] Auslandpreisvergleich: Referenzländer und Gegenstand <br>des Vergleichs
+###### Art. 34a<sup>bis</sup>[^205] Auslandpreisvergleich: Referenzländer und Gegenstand <br>des Vergleichs
 
 <sup>1</sup> Die Wirtschaftlichkeit wird aufgrund eines Vergleichs mit den Preisen in Deutschland, Dänemark, Grossbritannien, den Niederlanden, Frankreich, Österreich, Belgien, Finnland und Schweden beurteilt. Der Vergleich kann mit weiteren Ländern mit wirtschaftlich vergleichbaren Strukturen im Pharmabereich vorgenommen werden, sofern der Fabrikabgabepreis, der Apothekeneinstandspreis oder der Grosshandelspreis öffentlich zugänglich sind.
 
@@ -899,7 +917,7 @@ Bei einem Gesuch nach Artikel 31 Absatz 2 Buchstabe a<sup>bis</sup> erfolgt die 
 
 <sup>3</sup> Unterschiedliche Indikationen in der Schweiz und in den Referenzländern werden nicht berücksichtigt.
 
-###### Art. 34b[^201] Auslandpreisvergleich: Grosshandelsmargen und Herstellerrabatt
+###### Art. 34b[^206] Auslandpreisvergleich: Grosshandelsmargen und Herstellerrabatt
 
 <sup>1</sup>
 
@@ -916,17 +934,17 @@ Vom Apothekeneinstandspreis oder vom Grosshandelspreis werden beim Auslandpreisv
 Vom Fabrikabgabepreis in Deutschland werden beim Auslandpreisvergleich die folgenden Herstellerrabatte gemäss Artikel 65*b* Absatz 4 KVV abgezogen:
 
 - a. bei Originalpräparaten: 7 Prozent abzüglich der Umsatzsteuer;
-- b. bei Generika und Originalpräparaten, deren Patentschutz abgelaufen ist: 16 Prozent abzüglich der Umsatzsteuer.[^202]
+- b. bei Generika und Originalpräparaten, deren Patentschutz abgelaufen ist: 16 Prozent abzüglich der Umsatzsteuer.[^207]
 
 <sup>3</sup> Kann die Zulassungsinhaberin belegen, dass die effektive Grosshandelsmarge von der Marge nach Absatz 1 beziehungsweise der effektive Herstellerrabatt vom Herstellerrabatt nach Absatz 2 abweicht, so wird die effektive Grosshandelsmarge beziehungsweise der effektive Herstellerrabatt abgezogen.
 
-###### Art. 34c[^203] Auslandpreisvergleich: Berechnung und Meldung des Fabrikabgabepreises der Referenzländer
+###### Art. 34c[^208] Auslandpreisvergleich: Berechnung und Meldung des Fabrikabgabepreises der Referenzländer
 
 <sup>1</sup> Die Zulassungsinhaberin muss dem BAG den Fabrikabgabepreis der Referenzländer mitteilen. Sie muss der Mitteilung eine Bestätigung des Preises durch die Zulassungsinhaberin des Referenzlandes, eine Behörde oder einen Verband beilegen. Das BAG legt in Weisungen die massgeblichen Informationsquellen fest, falls der Fabrikabgabepreis, der Apothekeneinstandspreis oder der Grosshandelspreis nicht eindeutig bestimmbar ist oder die Zulassungsinhaberin die Bekanntgabe der Preise an das BAG verweigert.
 
 <sup>2</sup> Der Fabrikabgabepreis in den Referenzländern wird gestützt auf einen vom BAG ermittelten durchschnittlichen Wechselkurs über zwölf Monate in Schweizerfranken umgerechnet.
 
-###### Art. 34d[^204] Überprüfung der Aufnahmebedingungen alle drei Jahre: Einteilung der Arzneimittel[^205]
+###### Art. 34d[^209] Überprüfung der Aufnahmebedingungen alle drei Jahre: Einteilung der Arzneimittel[^210]
 
 <sup>1</sup> Das BAG führt die Überprüfung der Fabrikabgabepreise der Arzneimittel nach Artikel 65*d* Absatz 1 KVV einmal pro Kalenderjahr durch. Es überprüft dabei Arzneimittel, die sich in der gleichen therapeutischen Gruppe (IT-Gruppe) der Spezialitätenliste befinden, gleichzeitig.
 
@@ -940,7 +958,7 @@ Die IT-Gruppen werden in folgende Einheiten nach Artikel 65*d* Absatz 1 KVV eing
   - 2. Stoffwechsel (07),
   - 3. Antidota (15),
   - 4. Kationenaustauscher (16),
-  - 5.[^206] ...
+  - 5.[^211] ...
   - 6. Gastroenterologika Komplementärmedizin (54),
   - 7. Stoffwechsel Komplementärmedizin (57);
 - b.
@@ -963,22 +981,22 @@ Die IT-Gruppen werden in folgende Einheiten nach Artikel 65*d* Absatz 1 KVV eing
   - 4. Gynaecologika (09),
   - 5. Ophtalmologika (11),
   - 6. Oto-Rhinolaryngologika (12),
-  - 6*a*.[^207] Weitere Arzneimittel Komplementärmedizin (20),
+  - 6*a*.[^212] Weitere Arzneimittel Komplementärmedizin (20),
   - 7. Herz und Kreislauf Komplementärmedizin (52),
   - 8. Lunge und Atmung Komplementärmedizin (53),
   - 9. Infektionskrankheiten Komplementärmedizin (58),
   - 10. Gynaecologika Komplementärmedizin (59),
   - 11. Ophtalmologika Komplementärmedizin (61),
-  - 12. Oto-Rhinolaryngologika Komplementärmedizin (62).[^208]
+  - 12. Oto-Rhinolaryngologika Komplementärmedizin (62).[^213]
 
 <sup>2</sup>
 
 Von der Überprüfung nach Absatz 1 ausgenommen sind Originalpräparate, die:
 
-- a.[^209] seit der letzten Überprüfung ihrer Wirtschaftlichkeit einer Preisüberprüfung aufgrund einer Indikationserweiterung oder einer Änderung oder Aufhebung einer Limitierung nach Artikel 65*f* Absatz 4 KVV unterzogen wurden; das BAG führt die nächste Überprüfung dieser Originalpräparate frühestens im zweiten Jahr nach der letzten Preisüberprüfung durch;
+- a.[^214] seit der letzten Überprüfung ihrer Wirtschaftlichkeit einer Preisüberprüfung aufgrund einer Indikationserweiterung oder einer Änderung oder Aufhebung einer Limitierung nach Artikel 65*f* Absatz 4 KVV unterzogen wurden; das BAG führt die nächste Überprüfung dieser Originalpräparate frühestens im zweiten Jahr nach der letzten Preisüberprüfung durch;
 - b. am 1. Januar des Überprüfungsjahres seit weniger als 13 Monaten in der Spezialitätenliste gelistet sind.
 
-###### Art. 34e[^210] Überprüfung der Aufnahmebedingungen alle drei Jahre: <br>Auslandpreisvergleich
+###### Art. 34e[^215] Überprüfung der Aufnahmebedingungen alle drei Jahre: <br>Auslandpreisvergleich
 
 <sup>1</sup> Die Zulassungsinhaberin muss dem BAG bis zum 15. Februar des Überprüfungsjahres die am 1. Januar des Überprüfungsjahres geltenden Fabrikabgabepreise aller Referenzländer sowie aktualisierte Daten mit Angabe der gegenüber der vorhergehenden Überprüfung veränderten Informationen zum Arzneimittel bekannt geben.
 
@@ -991,9 +1009,9 @@ Auf Verlangen des BAG muss die Zulassungsinhaberin dem BAG folgende Unterlagen e
 
 <sup>3</sup> Für die Ermittlung der Preise nach Absatz 1 muss die Zulassungsinhaberin, die das Originalpräparat vertreibt, dem BAG die umsatzstärkste Packung sämtlicher Handelsformen desselben Wirkstoffs während der letzten zwölf Monate in der Schweiz bekannt geben. Das BAG kann die entsprechenden Umsatzzahlen einfordern.
 
-<sup>4</sup> ...[^211]
+<sup>4</sup> ...[^216]
 
-###### Art. 34f[^212] Überprüfung der Aufnahmebedingungen alle drei Jahre: therapeutischer Quervergleich
+###### Art. 34f[^217] Überprüfung der Aufnahmebedingungen alle drei Jahre: therapeutischer Quervergleich
 
 <sup>1</sup> Beim therapeutischen Quervergleich nach Artikel 65*b* Absatz 2 Buchstabe b KVV werden diejenigen Originalpräparate berücksichtigt, die zum Zeitpunkt der Überprüfung in der Spezialitätenliste aufgeführt sind und zur Behandlung derselben Krankheit eingesetzt werden.
 
@@ -1001,7 +1019,7 @@ Auf Verlangen des BAG muss die Zulassungsinhaberin dem BAG folgende Unterlagen e
 
 <sup>3</sup> Das BAG berücksichtigt Änderungen der für den therapeutischen Quervergleich notwendigen Daten sowie der gültigen Fabrikabgabepreise der Vergleichspräparate bis zum 1. Juli des Überprüfungsjahres.
 
-###### Art. 34g[^213] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Generika
+###### Art. 34g[^218] Überprüfung der Aufnahmebedingungen alle drei Jahre: Überprüfung der Wirtschaftlichkeit von Generika
 
 Im Zuge der Überprüfung nach Artikel 34*d* Absatz 1 gelten Generika als wirtschaftlich, wenn ihre Fabrikabgabepreise mindestens um die folgenden Prozentsätze tiefer sind als die am 1. Dezember des Überprüfungsjahres geltenden Fabrikabgabepreise der entsprechenden Originalpräparate:
 
@@ -1011,39 +1029,39 @@ Im Zuge der Überprüfung nach Artikel 34*d* Absatz 1 gelten Generika als wirtsc
 - d. 30 Prozent, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel und Generika je Handelsform während drei Jahren vor dem Überprüfungsjahr im Durchschnitt pro Jahr zwischen 16 Millionen und 25 Millionen Franken liegt;
 - e. 35 Prozent, sofern das Schweizer Marktvolumen des Originalpräparates und von dessen Co-Marketing-Arzneimittel und Generika je Handelsform während drei Jahren vor dem Überprüfungsjahr im Durchschnitt pro Jahr 25 Millionen Franken übersteigt.
 
-###### Art. 34h[^214] Überprüfung der Aufnahmebedingungen alle drei Jahre: Umfang und Zeitpunkt der Senkung des Fabrikabgabepreises
+###### Art. 34h[^219] Überprüfung der Aufnahmebedingungen alle drei Jahre: Umfang und Zeitpunkt der Senkung des Fabrikabgabepreises
 
 <sup>1</sup> Ergibt sich aufgrund der Überprüfung der Aufnahmebedingungen alle drei Jahre eine Preissenkung, so wird der ermittelte Senkungssatz auf die Fabrikabgabepreise sämtlicher Handelsformen desselben Wirkstoffes angewendet.
 
-<sup>2</sup> Das BAG senkt den Fabrikabgabepreis eines Arzneimittels mit Wirkung per 1. Dezember des Überprüfungsjahres.[^215]
+<sup>2</sup> Das BAG senkt den Fabrikabgabepreis eines Arzneimittels mit Wirkung per 1. Dezember des Überprüfungsjahres.[^220]
 
-###### Art. 35[^216] Ausserordentliche Massnahme zur Eindämmung <br>der Kostenentwicklung
+###### Art. 35[^221] Ausserordentliche Massnahme zur Eindämmung <br>der Kostenentwicklung
 
 Preiserhöhungen nach Artikel 67 Absatz 2 KVV sind ausgeschlossen. Das BAG kann ausnahmsweise Preiserhöhungen gewähren, wenn die Versorgung der Schweizer Bevölkerung sichergestellt werden muss und therapeutische Alternativen fehlen.
 
-###### Art. 35a[^217]
+###### Art. 35a[^222]
 
-###### Art. 35b[^218]
+###### Art. 35b[^223]
 
-###### Art. 35c[^219]
+###### Art. 35c[^224]
 
-###### Art. 36 Wirtschaftlichkeitsbeurteilung während der ersten 15 Jahre[^220]
+###### Art. 36 Wirtschaftlichkeitsbeurteilung während der ersten 15 Jahre[^225]
 
-<sup>1</sup> Arzneimittel, für die ein Preiserhöhungsgesuch gestellt wird, werden vom BAG daraufhin überprüft, ob sie die Voraussetzungen nach Artikel 67 Absatz 2 KVV noch erfüllen.[^221]
+<sup>1</sup> Arzneimittel, für die ein Preiserhöhungsgesuch gestellt wird, werden vom BAG daraufhin überprüft, ob sie die Voraussetzungen nach Artikel 67 Absatz 2 KVV noch erfüllen.[^226]
 
 <sup>2</sup> Ergibt die Überprüfung, dass der ersuchte Preis zu hoch ist, lehnt das BAG das Gesuch ab.
 
-<sup>3</sup> Die EAK kann dem BAG beantragen, den Innovationszuschlag ganz oder teilweise zu streichen, wenn die Voraussetzungen dafür nicht mehr erfüllt sind.[^222]
+<sup>3</sup> Die EAK kann dem BAG beantragen, den Innovationszuschlag ganz oder teilweise zu streichen, wenn die Voraussetzungen dafür nicht mehr erfüllt sind.[^227]
 
-###### Art. 37[^223] Überprüfung der Aufnahmebedingungen nach Patentablauf
+###### Art. 37[^228] Überprüfung der Aufnahmebedingungen nach Patentablauf
 
 Für die Überprüfung eines Originalpräparates nach Artikel 65*e* KVV muss die Zulassungsinhaberin dem BAG spätestens sechs Monate vor Ablauf des Patentschutzes unaufgefordert die Preise in allen Referenzländern und die Umsatzzahlen der letzten drei Jahre vor Patentablauf nach Artikel 65*c* Absätze 2–4 KVV angeben.
 
-###### Art. 37a[^224] Indikationserweiterung und Limitierungsänderung: einzureichende Unterlagen
+###### Art. 37a[^229] Indikationserweiterung und Limitierungsänderung: einzureichende Unterlagen
 
 Beantragt die Zulassungsinhaberin eine Änderung der Limitierung oder meldet sie eine Indikationsänderung eines Originalpräparates nach Artikel 65*f* KVV, so muss sie für die Überprüfung dem BAG die Unterlagen nach Artikel 30*a* einreichen.
 
-###### Art. 37b[^225] Indikationseinschränkung
+###### Art. 37b[^230] Indikationseinschränkung
 
 <sup>1</sup>
 
@@ -1054,17 +1072,17 @@ Für die Überprüfung eines Originalpräparates aufgrund einer Einschränkung d
 - c. die definitive Fachinformation;
 - d. die Unterlagen mit Informationen und klinischen Daten, aufgrund deren die Swissmedic eine Änderung der Zulassung verfügt hat.
 
-<sup>2</sup> Das BAG kann die EAK über die Einschränkungen einer Indikation informieren und von der Zulassungsinhaberin weitere Unterlagen einfordern.[^226]
+<sup>2</sup> Das BAG kann die EAK über die Einschränkungen einer Indikation informieren und von der Zulassungsinhaberin weitere Unterlagen einfordern.[^231]
 
-###### Art. 37c[^227]
+###### Art. 37c[^232]
 
-###### Art. 37d[^228] Umfang und Zeitpunkt der Überprüfungen
+###### Art. 37d[^233] Umfang und Zeitpunkt der Überprüfungen
 
 <sup>1</sup> Die Überprüfungen nach den Artikeln 37–37*c* umfassen alle Packungsgrössen, Dosierungen und galenischen Formen des Originalpräparates.
 
-<sup>2</sup> ...[^229]
+<sup>2</sup> ...[^234]
 
-###### Art. 37e[^230] Rückerstattung der Mehreinnahmen
+###### Art. 37e[^235] Rückerstattung der Mehreinnahmen
 
 <sup>1</sup>
 
@@ -1095,11 +1113,11 @@ Bei der Überprüfung nach Absatz 1 Buchstabe c werden die Mehreinnahmen aufgrun
 
 <sup>6</sup> Hat das BAG begründete Zweifel an der Richtigkeit der von der Zulassungsinhaberin gemachten Angaben, so kann es von ihr für das betroffene Arzneimittel eine Bestätigung dieser Angaben durch ihre externe Revisionsstelle verlangen.
 
-<sup>7</sup> Senkt die Zulassungsinhaberin vor dem 1. Dezember des Überprüfungsjahres den Fabrikabgabepreis ihres Originalpräparates freiwillig auf den nach Artikel 65*b* KVV ermittelten Fabrikabgabepreis, so hat sie dem BAG die Fabrikabgabepreise der Referenzländer zum Zeitpunkt des Antrags auf freiwillige Preissenkung einzureichen. Erfolgt diese Senkung innerhalb der ersten 18 Monate seit der Aufnahme des Originalpräparates in die Spezialitätenliste, so ist die Zulassungsinhaberin nicht zur Rückerstattung der Mehreinnahmen nach Artikel 67*a* Absatz 1 KVV verpflichtet.[^231]
+<sup>7</sup> Senkt die Zulassungsinhaberin vor dem 1. Dezember des Überprüfungsjahres den Fabrikabgabepreis ihres Originalpräparates freiwillig auf den nach Artikel 65*b* KVV ermittelten Fabrikabgabepreis, so hat sie dem BAG die Fabrikabgabepreise der Referenzländer zum Zeitpunkt des Antrags auf freiwillige Preissenkung einzureichen. Erfolgt diese Senkung innerhalb der ersten 18 Monate seit der Aufnahme des Originalpräparates in die Spezialitätenliste, so ist die Zulassungsinhaberin nicht zur Rückerstattung der Mehreinnahmen nach Artikel 67*a* Absatz 1 KVV verpflichtet.[^236]
 
 <sup>8</sup> Das BAG legt in der Rückerstattungsverfügung die Höhe der Mehreinnahmen und die Frist fest, innert deren sie der gemeinsamen Einrichtung zu bezahlen sind.
 
-###### Art. 38[^232] Vertriebsanteil
+###### Art. 38[^237] Vertriebsanteil
 
 <sup>1</sup>
 
@@ -1124,9 +1142,9 @@ Der Zuschlag je Packung für verschreibungspflichtige Arzneimittel beträgt bei 
 
 <sup>4</sup> Der Vertriebsanteil wird für alle Leistungserbringer gleich bemessen. Das BAG kann besondere Vertriebsverhältnisse berücksichtigen.
 
-### 4. Abschnitt:[^233] Selbstbehalt bei Arzneimitteln
+### 4. Abschnitt:[^238] Selbstbehalt bei Arzneimitteln
 
-###### Art. 38a[^234]
+###### Art. 38a[^239]
 
 <sup>1</sup> Für Arzneimittel, deren Fabrikabgabepreis den Durchschnitt der Fabrikabgabepreise des günstigsten Drittels aller Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste um mindestens 10 Prozent übersteigt, beträgt der Selbstbehalt 20 Prozent der die Franchise übersteigenden Kosten.
 
@@ -1146,17 +1164,17 @@ Der Zuschlag je Packung für verschreibungspflichtige Arzneimittel beträgt bei 
 
 ## 1. Kapitel: ...
 
-###### Art. 39[^235]
+###### Art. 39[^240]
 
 ## 2. Kapitel: Schulen für Chiropraktik
 
-###### Art. 40[^236]
+###### Art. 40[^241]
 
-Die nach Artikel 44 Absatz 1 Buchstabe a KVV anerkannten Schulen für Chiropraktik werden in Artikel 1 der Verordnung des EDI vom 20. August 2007[^237] über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen bestimmt.
+Die nach Artikel 44 Absatz 1 Buchstabe a KVV anerkannten Schulen für Chiropraktik werden in Artikel 1 der Verordnung des EDI vom 20. August 2007[^242] über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen bestimmt.
 
 ## 3. Kapitel: ...
 
-###### Art. 41[^238]
+###### Art. 41[^243]
 
 ## 4. Kapitel: Laboratorien
 
@@ -1171,20 +1189,20 @@ Als höhere Fachausbildung im Sinne von Artikel 54 Absatz 2 KVV gilt:
 - a. ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten Ausbildungsstätte mit dem Titel «Dipl. medizinische Laborantin mit höherer Fachausbildung SRK» oder «Dipl. medizinischer Laborant mit höherer Fachausbildung SRK»;
 - b. ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten Ausbildungsstätte mit dem Titel «Dipl. biomedizinische Analytikerin HF mit Höherer Fach- und Führungsausbildung SRK» oder «Dipl. biomedizinischer Analytiker mit Höherer Fach- und Führungsausbildung SRK»;
 - c. ein Äquivalenzattest für Cheflaborantinnen und Cheflaboranten des Schweizerischen Roten Kreuzes;
-- d. ein eidgenössisches Diplom «Expertin in biomedizinischer Analytik und Labormanagement» oder «Experte in biomedizinischer Analytik und Labormanagement» oder ein als gleichwertig anerkanntes Diplom.[^239]
+- d. ein eidgenössisches Diplom «Expertin in biomedizinischer Analytik und Labormanagement» oder «Experte in biomedizinischer Analytik und Labormanagement» oder ein als gleichwertig anerkanntes Diplom.[^244]
 
-<sup>3</sup> Als Weiterbildungstitel im Sinne von Artikel 54 Absatz 3 Buchstabe b KVV gilt ein Weiterbildungstitel in Labormedizin in den Fachgebieten Hämatologie, klinische Chemie, klinische Immunologie und medizinische Mikrobiologie.[^240]
+<sup>3</sup> Als Weiterbildungstitel im Sinne von Artikel 54 Absatz 3 Buchstabe b KVV gilt ein Weiterbildungstitel in Labormedizin in den Fachgebieten Hämatologie, klinische Chemie, klinische Immunologie und medizinische Mikrobiologie.[^245]
 
-<sup>4</sup> ...[^241]
+<sup>4</sup> ...[^246]
 
-###### Art. 43[^242] Weitergehende Anforderungen im Bereich der medizinischen Genetik
+###### Art. 43[^247] Weitergehende Anforderungen im Bereich der medizinischen Genetik
 
 <sup>1</sup>
 
 Die Analysen des Kapitels Genetik der Analysenliste dürfen nur in Laboratorien durchgeführt werden:
 
 - a. deren Leiterin oder Leiter sich über einen Weiterbildungstitel in Labormedizin im Fachgebiet medizinische Genetik (Genetik des Menschen mit Ausrichtung auf Gesundheit und Krankheit) nach Artikel 54 Absatz 3 Buchstabe b KVV ausweist;
-- b. die für die entsprechenden Untersuchungen über eine Bewilligung nach Artikel 8 GUMG[^243] verfügen.
+- b. die für die entsprechenden Untersuchungen über eine Bewilligung nach Artikel 8 GUMG[^248] verfügen.
 
 <sup>2</sup>
 
@@ -1199,48 +1217,48 @@ Einzelne Analysen des Kapitels Genetik der Analysenliste dürfen auch in Laborat
 
 Es werden aufgehoben:
 
-- a. die Verordnung 2 des EDI vom 16. Februar 1965[^244] über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der zur Erkennung und Behandlung der Tuberkulose notwendigen Massnahmen;
-- b. die Verordnung 3 des EDI vom 5. Mai 1965[^245] über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
-- c. die Verordnung 4 des EDI vom 30. Juli 1965[^246] über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur Aufnahme Minderjähriger;
-- d. die Verordnung 6 des EDI vom 10. Dezember 1965[^247] über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
-- e. die Verordnung 7 des EDI vom 13. Dezember 1965[^248] über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
-- f. die Verordnung 8 des EDI vom 20. Dezember 1985[^249] über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
-- g. die Verordnung 9 des EDI vom 18. Dezember 1990[^250] über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
-- h. die Verordnung 10 des EDI vom 19. November 1968[^251] über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
-- i. die Verordnung des EDI vom 28. Dezember 1989[^252] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
-- k. die Verordnung des EDI vom 23. Dezember 1988[^253] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
+- a. die Verordnung 2 des EDI vom 16. Februar 1965[^249] über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der zur Erkennung und Behandlung der Tuberkulose notwendigen Massnahmen;
+- b. die Verordnung 3 des EDI vom 5. Mai 1965[^250] über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
+- c. die Verordnung 4 des EDI vom 30. Juli 1965[^251] über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur Aufnahme Minderjähriger;
+- d. die Verordnung 6 des EDI vom 10. Dezember 1965[^252] über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
+- e. die Verordnung 7 des EDI vom 13. Dezember 1965[^253] über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
+- f. die Verordnung 8 des EDI vom 20. Dezember 1985[^254] über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
+- g. die Verordnung 9 des EDI vom 18. Dezember 1990[^255] über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
+- h. die Verordnung 10 des EDI vom 19. November 1968[^256] über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
+- i. die Verordnung des EDI vom 28. Dezember 1989[^257] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
+- k. die Verordnung des EDI vom 23. Dezember 1988[^258] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
 
-###### Art. 45[^254]
+###### Art. 45[^259]
 
-###### Art. 46 Inkrafttreten[^255]
+###### Art. 46 Inkrafttreten[^260]
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-<sup>2</sup> ...[^256]
+<sup>2</sup> ...[^261]
 
-<sup>3</sup> ...[^257]
+<sup>3</sup> ...[^262]
 
-# Schlussbestimmung der Änderung vom 17. November 2003[^258]
+# Schlussbestimmung der Änderung vom 17. November 2003[^263]
 
-Laboratorien, deren Leiter oder Leiterin sich über eine von der FAMH anerkannte Weiterbildung ohne Einschluss der medizinischen Genetik ausweist und die vor dem Inkrafttreten dieser Verordnungsänderung bereits Analysen nach Artikel 43 Absatz 2 durchgeführt haben, können diese weiterhin durchführen, sofern der Leiter oder die Leiterin über eine Bestätigung der FAMH über Erfahrung in medizinischer Genetik nach Punkt 8.4 der Übergangsbestimmungen des Reglements und Weiterbildungsprogramms zum Spezialisten für labormedizinische Analytik FAMH in der Fassung vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt[^259].
+Laboratorien, deren Leiter oder Leiterin sich über eine von der FAMH anerkannte Weiterbildung ohne Einschluss der medizinischen Genetik ausweist und die vor dem Inkrafttreten dieser Verordnungsänderung bereits Analysen nach Artikel 43 Absatz 2 durchgeführt haben, können diese weiterhin durchführen, sofern der Leiter oder die Leiterin über eine Bestätigung der FAMH über Erfahrung in medizinischer Genetik nach Punkt 8.4 der Übergangsbestimmungen des Reglements und Weiterbildungsprogramms zum Spezialisten für labormedizinische Analytik FAMH in der Fassung vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt[^264].
 
-# Schlussbestimmung der Änderung vom 12. Dezember 2005[^260]
+# Schlussbestimmung der Änderung vom 12. Dezember 2005[^265]
 
 Die Versicherer setzen die in Artikel 38*a* vorgesehene Selbstbehaltsregelung bis spätestens zum 1. April 2006 um.
 
-# Schlussbestimmungen der Änderung vom 3. Juli 2006[^261]
+# Schlussbestimmungen der Änderung vom 3. Juli 2006[^266]
 
-<sup>1</sup> Für die Zeit vom 1. Juli bis zum 30. September 2006 erfolgt die Kostenübernahme für die Positron-Emissions-Tomographie (PET) gemäss Anhang 1 Ziffer 9.2 der Fassung vom 9. November 2005[^262].[^263]
+<sup>1</sup> Für die Zeit vom 1. Juli bis zum 30. September 2006 erfolgt die Kostenübernahme für die Positron-Emissions-Tomographie (PET) gemäss Anhang 1 Ziffer 9.2 der Fassung vom 9. November 2005[^267].[^268]
 
-<sup>2</sup> ...[^264]
+<sup>2</sup> ...[^269]
 
-# Schlussbestimmungen zur Änderung vom 4. April 2007[^265]
+# Schlussbestimmungen zur Änderung vom 4. April 2007[^270]
 
 <sup>1</sup> Laborleiter und Laborleiterinnen, die die Anforderungen nach Artikel 42 Absatz 3 nicht erfüllen und bereits nach bisherigem Recht für die Durchführung von bestimmten Spezialanalysen zugelassen waren, bleiben nach Inkrafttreten der Änderung vom 4. April 2007 weiterhin zugelassen.
 
 <sup>2</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 4. April 2007 hängigen Gesuche wird das bisherige Recht angewendet.
 
-# Schlussbestimmungen zur Änderung vom 21. September 2007[^266]
+# Schlussbestimmungen zur Änderung vom 21. September 2007[^271]
 
 <sup>1</sup> Das BAG überprüft die Fabrikabgabepreise der Originalpräparate, die zwischen dem 1. Januar 1993 und dem 31. Dezember 2002 in die Spezialitätenliste aufgenommen wurden, und der entsprechenden Generika.
 
@@ -1257,31 +1275,31 @@ Die Versicherer setzen die in Artikel 38*a* vorgesehene Selbstbehaltsregelung bi
 
 <sup>6</sup> Setzt das BAG den Preis eines Originalpräparates aufgrund der Überprüfung neu fest, so passt es auch die Preise der entsprechenden Generika nach den geltenden Bestimmungen an.
 
-# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^267]
+# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^272]
 
-# Übergangsbestimmungen zur Änderung vom 2. Februar 2011[^268]
+# Übergangsbestimmungen zur Änderung vom 2. Februar 2011[^273]
 
 <sup>1</sup> In Abweichung von Artikel 38*a* Absatz 3 erfolgt die Festlegung des günstigsten durchschnittlichen Drittels im Jahr 2011 nur auf den 1. Juli und im Jahr 2012 auf den 1. Januar und auf den 1. November.
 
 <sup>2</sup> Bei allen Originalpräparaten und Co-Marketing-Arzneimitteln, deren Fabrikabgabepreise nach Patentablauf in einem Schritt vor dem 1. Juli 2009 auf das bei Patentablauf geltende Generikapreisniveau gesenkt wurden, wird der Selbstbehalt per 1. Juli 2011 nach Artikel 38*a* Absatz 1 festgelegt.
 
-# Übergangsbestimmungen zur Änderung vom 21. März 2012[^269]
+# Übergangsbestimmungen zur Änderung vom 21. März 2012[^274]
 
-# Übergangsbestimmungen zur Änderung vom 29. April 2015[^270]
+# Übergangsbestimmungen zur Änderung vom 29. April 2015[^275]
 
-<sup>1</sup> Im Jahr 2016 findet keine Überprüfung der Aufnahmebedingungen nach den Artikeln 34*d*–34*h* statt.[^271]
+<sup>1</sup> Im Jahr 2016 findet keine Überprüfung der Aufnahmebedingungen nach den Artikeln 34*d*–34*h* statt.[^276]
 
 <sup>2</sup> Die Bestimmungen der Änderung vom 29. April 2015 gelten auch für Gesuche, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
 <sup>3</sup> Die Rückerstattung von Mehreinnahmen bei Arzneimitteln, die vor dem Inkrafttreten der Änderung vom 29. April 2015 in die Spezialitätenliste aufgenommen und bis dahin noch nicht nach Artikel 65*d* KVV überprüft wurden, wird bei der nächsten Überprüfung der Aufnahmebedingungen alle drei Jahre nach Artikel 35*c* in der bisherigen Fassung beurteilt.
 
-# Übergangsbestimmungen zur Änderung vom 21. Oktober 2015[^272]
+# Übergangsbestimmungen zur Änderung vom 21. Oktober 2015[^277]
 
-<sup>1</sup> ...[^273]
+<sup>1</sup> ...[^278]
 
 <sup>2</sup> Für die Rückerstattung von Mehreinnahmen bei Arzneimitteln, die vor dem 1. Juni 2015 in die Spezialitätenliste aufgenommen wurden, gilt Absatz 3 der Übergangsbestimmung zur Änderung vom 29. April 2015.
 
-# Übergangsbestimmungen zur Änderung vom 1. Februar 2017[^274]
+# Übergangsbestimmungen zur Änderung vom 1. Februar 2017[^279]
 
 <sup>1</sup> Die Bestimmungen der Änderung vom 1. Februar 2017 gelten auch für Gesuche, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
@@ -1291,9 +1309,11 @@ Die Versicherer setzen die in Artikel 38*a* vorgesehene Selbstbehaltsregelung bi
 
 <sup>4</sup> Im Jahr 2017 sind Preiserhöhungen nach Artikel 67 Absatz 2 KVV ausgeschlossen. Das BAG kann ausnahmsweise Preiserhöhungen gewähren, wenn die Versorgung der Schweizer Bevölkerung sichergestellt werden muss und therapeutische Alternativen fehlen.
 
-# Übergangsbestimmung zur Änderung vom 2. Juli 2019[^275]
+# Übergangsbestimmung zur Änderung vom 2. Juli 2019[^280]
 
-Die Bedarfsermittlung in Pflegeheimen kann bis zum 31. Dezember 2021 nach bisherigen Recht durchgeführt werden*.*
+<sup>1</sup> Die Bedarfsermittlung in Pflegeheimen kann bis zum 31. Dezember 2021 nach bisherigen Recht durchgeführt werden*.*
+
+<sup>2</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2023 verlängert.[^281]
 
 Anhang 1
 
@@ -1486,117 +1506,123 @@ Anhang 4
 [^159]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
 [^160]: Eingefügt durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923). Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
 [^161]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2539).
-[^162]: Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3581).
-[^163]: Eingefügt durch Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3581).
-[^164]: SR 832.10
-[^165]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Liste der Mittel und Gegenstände (MiGeL)
-[^166]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
-[^167]: Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3581).
-[^168]: SR 832.10
-[^169]: Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2546).
-[^170]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL)
-[^171]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
-[^172]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
-[^173]: SR 832.10
-[^174]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Arzneimittel > Arzneimittelliste mit Tarif (ALT)
+[^162]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
+[^163]: SR 832.10
+[^164]: Eingefügt durch Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3581).
+[^165]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
+[^166]: Aufgehoben durch Ziff. I der V des EDI vom 4. Juni 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 347).
+[^167]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Liste der Mittel und Gegenstände (MiGeL)
+[^168]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
+[^169]: Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3581).
+[^170]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
+[^171]: SR 832.10
+[^172]: SR 832.10
+[^173]: Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2546).
+[^174]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL)
 [^175]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
-[^176]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
-[^177]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
-[^178]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
-[^179]: Aufgehoben durch Ziff. II 2 der V des EDI vom 26. Okt. 2001, mit Wirkung seit 1. Jan. 2002 (AS 2001 3397).
-[^180]: Eingefügt durch Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013). Siehe auch die UeB Änd. 21.3.2012 am Schluss dieses Textes.
-[^181]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^182]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^183]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
-[^184]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^185]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^186]: Aufgehoben durch Ziff. I der V des EDI vom 8. Mai 2013, mit Wirkung seit 1. Juni 2013 (AS 2013 1357).
-[^187]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^188]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^176]: Eingefügt durch Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
+[^177]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
+[^178]: SR 832.10
+[^179]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Arzneimittel > Arzneimittelliste mit Tarif (ALT)
+[^180]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
+[^181]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
+[^182]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
+[^183]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
+[^184]: Aufgehoben durch Ziff. II 2 der V des EDI vom 26. Okt. 2001, mit Wirkung seit 1. Jan. 2002 (AS 2001 3397).
+[^185]: Eingefügt durch Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013). Siehe auch die UeB Änd. 21.3.2012 am Schluss dieses Textes.
+[^186]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^187]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^188]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
 [^189]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^190]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^191]: SR 812.21
-[^192]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^193]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^194]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^195]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
-[^196]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
-[^197]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
-[^198]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
-[^199]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015 (AS 2015 4189). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^200]: Ursprünglich: Art. 34a. Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359).
-[^201]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^202]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^203]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^204]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB Änd. 29.4. Änd. 21.10.2015 und Änd. 1.2.2017 am Ende dieses Textes.
-[^205]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^206]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
-[^207]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
-[^208]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015, in Kraft seit 15. Nov. 2015 (AS 2015 4189). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^209]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^210]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB der Änd. 29.4.15 und 1.2.2017 am Ende dieses Textes.
+[^190]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^191]: Aufgehoben durch Ziff. I der V des EDI vom 8. Mai 2013, mit Wirkung seit 1. Juni 2013 (AS 2013 1357).
+[^192]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^193]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^194]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^195]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^196]: SR 812.21
+[^197]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^198]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^199]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^200]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
+[^201]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
+[^202]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
+[^203]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
+[^204]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015 (AS 2015 4189). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^205]: Ursprünglich: Art. 34a. Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359).
+[^206]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^207]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^208]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^209]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB Änd. 29.4. Änd. 21.10.2015 und Änd. 1.2.2017 am Ende dieses Textes.
+[^210]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
 [^211]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
-[^212]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^213]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^214]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^215]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^216]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2020 6327).
-[^217]: Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^218]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^219]: Eingefügt durch Ziff. I der V des EDI vom 30. Juni 2010 (AS 2010 3249). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^220]: Fassung gemäss Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
-[^221]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^222]: Fassung gemäss Ziff. I der V des EDI vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1357).
-[^223]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^224]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^225]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^212]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
+[^213]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015, in Kraft seit 15. Nov. 2015 (AS 2015 4189). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^214]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^215]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB der Änd. 29.4.15 und 1.2.2017 am Ende dieses Textes.
+[^216]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
+[^217]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^218]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^219]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^220]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^221]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2020 6327).
+[^222]: Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^223]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^224]: Eingefügt durch Ziff. I der V des EDI vom 30. Juni 2010 (AS 2010 3249). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^225]: Fassung gemäss Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
 [^226]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^227]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Aufgehoben durch Ziff. I der V des EDI vom 24. Sept. 2007, mit Wirkung seit 1. Okt. 2007 (AS 2007 4443 4633).
-[^228]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
-[^229]: Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^230]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^227]: Fassung gemäss Ziff. I der V des EDI vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1357).
+[^228]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^229]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^230]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
 [^231]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^232]: Ursprünglich: Art. 35a. Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4251).
-[^233]: Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005 (AS 2006 23). Fassung gemäss Ziff. I der V des EDI vom 2. Febr. 2011, in Kraft seit 1. März 2011 (AS 2011 657).
-[^234]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^235]: Aufgehoben durch Ziff. I der V vom 2. Juli 2002, mit Wirkung seit 1. Juli 2002 (AS 2002 3013).
-[^236]: Fassung gemäss Art. 2 der V des EDI vom 20. Aug. 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen, in Kraft seit 1. Sept. 2007 (AS 2007 4085).
-[^237]: SR 811.115.4
-[^238]: Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2517).
-[^239]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
-[^240]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
-[^241]: Aufgehoben durch Ziff. I der V des EDI vom 4. April 2007, mit Wirkung seit 1. April 2007 (AS 2007 1367).
-[^242]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
-[^243]: SR 810.12
-[^244]: [AS 1965 127, 1970 949, 1971 1714, 1986 1487 Ziff. II]
-[^245]: [AS 1965 425, 1968 1012, 1974 688, 1986 891]
-[^246]: [AS 1965 613, 1986 1487 Ziff. II]
-[^247]: [AS 1965 1199, 1986 1487 Ziff. II, 1988 973]
-[^248]: [AS 1965 1201, 1968 798, 1971 1262, 1986 1487 Ziff. II, 1988 2012, 1993 349, 1995 890]
-[^249]: [AS 1986 87]
-[^250]: [AS 1991 519, 1995 891]
-[^251]: [AS 1968 1496, 1986 1487]
-[^252]: [AS 1990 127, 1991 959, 1994 765]
-[^253]: [AS 1989 374, 1995 750 3688]
-[^254]: Aufgehoben durch Ziff. I der V des EDI vom 27. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 3088).
-[^255]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
-[^256]: Aufgehoben durch Ziff. I der V des EDI vom 15. Jan. 1996, mit Wirkung seit 1. Mai 1996 (AS 1996 909).
-[^257]: Aufgehoben durch Ziff. I der V des EDI vom 26. Febr. 1996, mit Wirkung seit 1. Juni 1996 (AS 1996 1232).
-[^258]: AS 2003 5283
-[^259]: In der AS nicht veröffentlicht. Das Reglement kann beim Bundesamt für Gesundheit eingesehen werden.
-[^260]: AS 2006 21
-[^261]: AS 2006 2957
-[^262]: AS 2006 23
-[^263]: In Kraft seit 1. Juli 2006.
-[^264]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 6487).
-[^265]: AS 2007 1367
-[^266]: AS 2007 4443
-[^267]: AS 2010 3249
-[^268]: AS 2011 657
-[^269]: Anwendbar vom 1. Mai 2012 bis zum 31. Dez. 2014 (AS 2012 1769 Ziff. III Abs. 2).
-[^270]: AS 2015 1359
-[^271]: Fassung gemäss Ziff. I der V des EDI vom 21. März 2016, in Kraft seit 1. Mai 2016 (AS 2016 1177).
-[^272]: AS 2015 4189
-[^273]: Aufgehoben durch Ziff. I der V des EDI vom 21. März 2016, mit Wirkung seit 1. Mai 2016 (AS 2016 1177).
-[^274]: AS 2017 633
-[^275]: AS 2019 2145
+[^232]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Aufgehoben durch Ziff. I der V des EDI vom 24. Sept. 2007, mit Wirkung seit 1. Okt. 2007 (AS 2007 4443 4633).
+[^233]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
+[^234]: Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^235]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^236]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^237]: Ursprünglich: Art. 35a. Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4251).
+[^238]: Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005 (AS 2006 23). Fassung gemäss Ziff. I der V des EDI vom 2. Febr. 2011, in Kraft seit 1. März 2011 (AS 2011 657).
+[^239]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^240]: Aufgehoben durch Ziff. I der V vom 2. Juli 2002, mit Wirkung seit 1. Juli 2002 (AS 2002 3013).
+[^241]: Fassung gemäss Art. 2 der V des EDI vom 20. Aug. 2007 über die anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen, in Kraft seit 1. Sept. 2007 (AS 2007 4085).
+[^242]: SR 811.115.4
+[^243]: Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2517).
+[^244]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
+[^245]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
+[^246]: Aufgehoben durch Ziff. I der V des EDI vom 4. April 2007, mit Wirkung seit 1. April 2007 (AS 2007 1367).
+[^247]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
+[^248]: SR 810.12
+[^249]: [AS 1965 127, 1970 949, 1971 1714, 1986 1487 Ziff. II]
+[^250]: [AS 1965 425, 1968 1012, 1974 688, 1986 891]
+[^251]: [AS 1965 613, 1986 1487 Ziff. II]
+[^252]: [AS 1965 1199, 1986 1487 Ziff. II, 1988 973]
+[^253]: [AS 1965 1201, 1968 798, 1971 1262, 1986 1487 Ziff. II, 1988 2012, 1993 349, 1995 890]
+[^254]: [AS 1986 87]
+[^255]: [AS 1991 519, 1995 891]
+[^256]: [AS 1968 1496, 1986 1487]
+[^257]: [AS 1990 127, 1991 959, 1994 765]
+[^258]: [AS 1989 374, 1995 750 3688]
+[^259]: Aufgehoben durch Ziff. I der V des EDI vom 27. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 3088).
+[^260]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
+[^261]: Aufgehoben durch Ziff. I der V des EDI vom 15. Jan. 1996, mit Wirkung seit 1. Mai 1996 (AS 1996 909).
+[^262]: Aufgehoben durch Ziff. I der V des EDI vom 26. Febr. 1996, mit Wirkung seit 1. Juni 1996 (AS 1996 1232).
+[^263]: AS 2003 5283
+[^264]: In der AS nicht veröffentlicht. Das Reglement kann beim Bundesamt für Gesundheit eingesehen werden.
+[^265]: AS 2006 21
+[^266]: AS 2006 2957
+[^267]: AS 2006 23
+[^268]: In Kraft seit 1. Juli 2006.
+[^269]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 6487).
+[^270]: AS 2007 1367
+[^271]: AS 2007 4443
+[^272]: AS 2010 3249
+[^273]: AS 2011 657
+[^274]: Anwendbar vom 1. Mai 2012 bis zum 31. Dez. 2014 (AS 2012 1769 Ziff. III Abs. 2).
+[^275]: AS 2015 1359
+[^276]: Fassung gemäss Ziff. I der V des EDI vom 21. März 2016, in Kraft seit 1. Mai 2016 (AS 2016 1177).
+[^277]: AS 2015 4189
+[^278]: Aufgehoben durch Ziff. I der V des EDI vom 21. März 2016, mit Wirkung seit 1. Mai 2016 (AS 2016 1177).
+[^279]: AS 2017 633
+[^280]: AS 2019 2145
+[^281]: Eingefügt durch Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
