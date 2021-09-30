@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2007-797-20200101-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2007-797-20211001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Verwendung der zweckgebundenen Mineralölsteuer und wei
 
 (MinVV)
 
-vom 7. November 2007 (Stand am 1. Januar 2020)
+vom 7. November 2007 (Stand am 1. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -222,17 +222,21 @@ Das UVEK legt die Anforderungen an die Agglomerationsprogramme fest und regelt i
 - b. die Kriterien für die Prüfung der Agglomerationsprogramme;
 - c. die Rechte und Mitwirkungspflichten der Trägerschaften.
 
-###### Art. 19 Beitragsberechtigte Städte und Agglomerationen
+###### Art. 19[^19] Beitragsberechtigte Städte und Agglomerationen <br>und dazugehörige Gemeinden
 
 <sup>1</sup> Die beitragsberechtigten Städte und Agglomerationen nach Artikel 17*b* Absatz 2 MinVG sind in Anhang 4 festgelegt.
 
-<sup>2</sup> Beitragsberechtigt sind auch ganz oder teilweise ausserhalb einer Stadt oder Agglomeration liegende Teile von Massnahmen beziehungsweise von Massnahmenpaketen, wenn deren Nutzen grösstenteils innerhalb der angrenzenden Agglomeration oder Agglomerationen anfällt.
+<sup>2</sup> Das UVEK legt die Gemeinden fest, die zu einer beitragsberechtigten Stadt oder Agglomeration gehören (beitragsberechtigte Gemeinden). Es dürfen nur Gemeinden als beitragsberechtigt festgelegt werden, die das Erfordernis der räumlichen Kohärenz mit einer beitragsberechtigten Stadt oder Agglomeration erfüllen.
 
-<sup>3</sup> Fusionieren mehrere Gemeinden, die alle in Anhang 4 aufgeführt sind, zu einer neuen Gemeinde, so gilt die neu gebildete Gemeinde als beitragsberechtigt. Fusioniert eine Gemeinde, die in Anhang 4 aufgeführt ist, mit einer Gemeinde, die nicht in Anhang 4 aufgeführt ist, so entscheidet das UVEK darüber, ob die neu gebildete Gemeinde beitragsberechtigt ist, und passt Anhang 4 entsprechend an.[^19]
+<sup>3</sup> Beitragsberechtigte Städte und Agglomerationen erhalten Beiträge auch für ganz oder teilweise ausserhalb von ihnen liegende Teile von Massnahmen oder Massnahmenpaketen, wenn deren Nutzen grösstenteils innerhalb der angrenzenden Stadt oder Agglomeration anfällt und diese ebenfalls beitragsberechtigt ist.
 
-<sup>4</sup> Fusioniert eine Gemeinde, die in Anhang 4 aufgeführt ist, während der Erarbeitung oder Prüfung eines Agglomerationsprogramms mit einer Gemeinde, die nicht in Anhang 4 aufgeführt ist, so bleibt die Beitragsberechtigung für dieses Agglomerationsprogramm bestehen.[^20]
+<sup>4</sup> Fusionieren mehrere beitragsberechtigte Gemeinden zu einer neuen Gemeinde, so gilt die neu gebildete Gemeinde als beitragsberechtigt.
 
-###### Art. 20[^21] Gesuche
+<sup>5</sup> Fusioniert eine beitragsberechtigte Gemeinde mit einer nicht beitragsberechtigten Gemeinde, so legt das UVEK fest, ob die neu gebildete Gemeinde als beitragsberechtigt gilt.
+
+<sup>6</sup> Fusioniert eine beitragsberechtigte Gemeinde während der Erarbeitung oder Prüfung eines Agglomerationsprogramms mit einer nicht beitragsberechtigten Gemeinde, so bleibt die Gemeinde für dieses Agglomerationsprogramm beitragsberechtigt.
+
+###### Art. 20[^20] Gesuche
 
 Die Gesuche um Beiträge an Verkehrsinfrastrukturen in Städten und Agglomerationen sind im Rahmen des Agglomerationsprogramms dem Bundesamt für Raumentwicklung einzureichen.
 
@@ -255,7 +259,7 @@ Nicht anrechenbar sind:
 - b. Entschädigungen an Behörden und Kommissionen;
 - c. die Kosten der Beschaffung und die Verzinsung von Baukrediten.
 
-###### Art. 21a[^22] Pauschale Bundesbeiträge
+###### Art. 21a[^21] Pauschale Bundesbeiträge
 
 <sup>1</sup>
 
@@ -272,7 +276,7 @@ In den folgenden Massnahmenkategorien werden für Massnahmen mit Investitionskos
 
 <sup>4</sup> In begründeten Fällen kann das UVEK auf die Pauschalisierung verzichten und den Bundesbeitrag nach Artikel 21 berechnen.
 
-###### Art. 22[^23] Höhe der Beteiligung
+###### Art. 22[^22] Höhe der Beteiligung
 
 Die Beteiligung des Bundes an den Agglomerationsprogrammen beträgt, abhängig von deren Gesamtwirkung, 30–50 Prozent der Summe der nachgewiesenen anrechenbaren Kosten nach Artikel 21 und des vom Bund festgelegten Gesamtbetrags für die Massnahmen nach Artikel 21*a*, überschreitet jedoch nicht den von der Bundesversammlung festgelegten Höchstbeitrag.
 
@@ -288,24 +292,24 @@ Die Beteiligung des Bundes an den Agglomerationsprogrammen beträgt, abhängig v
 
 <sup>2</sup> In der Leistungsvereinbarung sind insbesondere zu regeln: umzusetzende Massnahmen und Massnahmenpakete, Zeitplan, Bundesbeitrag, Anforderungen an die Berichterstattung, Zuständigkeiten und Verantwortlichkeiten, Anpassungsmodalitäten, Regelungen bei Nichterfüllung der Vereinbarung sowie Geltungsdauer.
 
-<sup>3</sup> …[^24]
+<sup>3</sup> ...[^23]
 
-<sup>4</sup> Gestützt auf die Leistungsvereinbarung vereinbart das zuständige Bundesamt mit der Trägerschaft die Auszahlungsmodalitäten für die baureifen Massnahmen in der Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft). Die Massnahmen mit pauschalem Bundesbeitrag müssen zum Zeitpunkt des Abschlusses der Finanzierungsvereinbarung noch nicht baureif sein.[^25]
+<sup>4</sup> Gestützt auf die Leistungsvereinbarung vereinbart das zuständige Bundesamt mit der Trägerschaft die Auszahlungsmodalitäten für die baureifen Massnahmen in der Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft). Die Massnahmen mit pauschalem Bundesbeitrag müssen zum Zeitpunkt des Abschlusses der Finanzierungsvereinbarung noch nicht baureif sein.[^24]
 
-<sup>5</sup> Geht die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom 20. Dezember 1957[^26], so können bedingt rückzahlbare, zinslose Darlehen gewährt werden.
+<sup>5</sup> Geht die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom 20. Dezember 1957[^25], so können bedingt rückzahlbare, zinslose Darlehen gewährt werden.
 
-<sup>6</sup> …[^27]
+<sup>6</sup> ...[^26]
 
-###### Art. 24a[^28] Vorfinanzierung durch die Trägerschaft
+###### Art. 24a[^27] Vorfinanzierung durch die Trägerschaft
 
 <sup>1</sup>
 
 Die Vorfinanzierung durch die Trägerschaft kann vereinbart werden, wenn:
 
-- a.[^29] das Agglomerationsprogramm im entsprechenden Bundesbeschluss zum Programm Agglomerationsverkehr die Massnahme enthält;
+- a.[^28] das Agglomerationsprogramm im entsprechenden Bundesbeschluss zum Programm Agglomerationsverkehr die Massnahme enthält;
 - b. die Vorfinanzierung den Bundesbeitrag für eine einzelne Massnahme oder ein Massnahmenpaket betrifft;
 - c. die Massnahme oder das Massnahmenpaket den Grundgedanken des Agglomerationsprogramms und insbesondere die im Agglomerationsprogramm festgehaltene Prioritätensetzung respektiert;
-- d.[^30] die Finanzierungsvereinbarung vorsieht, dass sich der Termin für die Auszahlung des Bundesbeitrags nach den finanziellen Rahmenbedingungen des Fonds für die Nationalstrassen und den Agglomerationsverkehr richtet; und
+- d.[^29] die Finanzierungsvereinbarung vorsieht, dass sich der Termin für die Auszahlung des Bundesbeitrags nach den finanziellen Rahmenbedingungen des Fonds für die Nationalstrassen und den Agglomerationsverkehr richtet; und
 - e. die Finanzierungsvereinbarung vorsieht, dass die Zinsen, die der Trägerschaft durch die Vorfinanzierung entstehen, vom Bund nicht übernommen werden.
 
 <sup>2</sup> Das zuständige Bundesamt bestimmt den Termin für die Ausrichtung des Bundesbeitrags. Der Termin wird in der Finanzierungsvereinbarung festgelegt.
@@ -352,7 +356,7 @@ Massgebend für die Strassenlängen sind die neuesten Angaben über:
 
 ###### Art. 30 Strassenlasten
 
-<sup>1</sup> Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantonsstrassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie die Ausgaben der Kantone nach Anhang 1 NSV[^31] für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die statistische Daten verfügbar sind.
+<sup>1</sup> Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantonsstrassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie die Ausgaben der Kantone nach Anhang 1 NSV[^30] für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die statistische Daten verfügbar sind.
 
 <sup>2</sup> Als Ausgaben gelten die gemäss Strassenrechnung geleisteten Aufwendungen für Personal, Verwaltung, Bau und Ausbau, Betrieb und Unterhalt, Verkehrssignalisation und Verkehrsregelung.
 
@@ -386,17 +390,17 @@ Der Anteil für Beiträge an Kantone ohne Nationalstrassen wird wie folgt vertei
 
 <sup>2</sup> Es erlässt Weisungen insbesondere über die Einzelheiten des Zahlungsverkehrs, der Buchhaltung und der Finanzübersichten im Rahmen der Bestimmungen über den Kassen-, Zahlungs- und Buchhaltungsdienst in der Bundesverwaltung.
 
-<sup>3</sup> Es verwaltet den Fonds für die Nationalstrassen und den Agglomerationsverkehr und bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung den Index, das Verfahren und den Nachweis der Teuerung.[^32]
+<sup>3</sup> Es verwaltet den Fonds für die Nationalstrassen und den Agglomerationsverkehr und bestimmt im Einvernehmen mit der Eidgenössischen Finanzverwaltung den Index, das Verfahren und den Nachweis der Teuerung.[^31]
 
 <sup>4</sup> Es erlässt im Einvernehmen mit dem Eidgenössischen Finanzdepartement und der Eidgenössischen Finanzkontrolle die zur Ausführung der Finanzaufsicht erforderlichen Weisungen und sorgt für die Koordination der Kontrolltätigkeit.
 
-<sup>5</sup> Das Bundesamt für Raumentwicklung prüft die Agglomerationsprogramme, bereitet die Leistungsvereinbarungen vor und überprüft periodisch deren Einhaltung.[^33]
+<sup>5</sup> Das Bundesamt für Raumentwicklung prüft die Agglomerationsprogramme, bereitet die Leistungsvereinbarungen vor und überprüft periodisch deren Einhaltung.[^32]
 
 ###### Art. 33 Übergangsbestimmungen
 
 <sup>1</sup>
 
-Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3 und 4 NSV[^34] gilt bezüglich Entschädigung folgende Regelung:
+Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3 und 4 NSV[^33] gilt bezüglich Entschädigung folgende Regelung:
 
 - a. Bei Grundstücken ist der Bund in der Höhe seines Anteils beim Erwerb des Grundstücks zu entschädigen.
 - b. Bei Bauwerken erfolgt die Entschädigung anteilsmässig aufgrund des seinerzeitigen prozentualen Anteils an den Baukosten des Bauwerks. Massgebend ist der Zeitwert des Bauwerks.
@@ -414,7 +418,7 @@ Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3 u
 
 <sup>7</sup> Die Beteiligung des Bundes an den Sozialplänen der Kantone beträgt 50 Prozent der Kosten der Kantone, maximal jedoch 50 Prozent des Jahresgrundlohnes pro betroffene Person. Bei vorzeitiger Pensionierung beträgt die Beteiligung maximal 50 Prozent des doppelten Jahresgrundlohnes. Für Kosten, welche vor dem 1. Juli 2007 und nach dem 1. Januar 2011 anfallen, entfällt die Beteiligung.
 
-###### Art. 33a[^35] Übergangsbestimmung zur Änderung vom 22. November 2017
+###### Art. 33a[^34] Übergangsbestimmung zur Änderung vom 22. November 2017
 
 Für die Begleitung von Projekten des Schienenverkehrs beziehungsweise Projekten des öffentlichen Verkehrs, für die der Bund die Freigabe der Mittel vor dem 1. Januar 2016 beschlossen hat, bleibt das Bundesamt für Verkehr zuständig.
 
@@ -422,15 +426,15 @@ Für die Begleitung von Projekten des Schienenverkehrs beziehungsweise Projekten
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 9. November 1965[^36] betreffend die Aufsicht über Bau und Unterhalt der Nationalstrassen;
-- 2. Verordnung vom 8. April 1987[^37] über die Hauptstrassen;
-- 3. Verordnung vom 25. April 1990[^38] über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung;
-- 4. Verordnung vom 9. Dezember 1985[^39] über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
-- 5. Verkehrstrennungsverordnung vom 6. November 1991[^40].
+- 1. Verordnung vom 9. November 1965[^35] betreffend die Aufsicht über Bau und Unterhalt der Nationalstrassen;
+- 2. Verordnung vom 8. April 1987[^36] über die Hauptstrassen;
+- 3. Verordnung vom 25. April 1990[^37] über Beiträge an strassenverkehrsbedingte Massnahmen gemäss Luftreinhalte-Verordnung;
+- 4. Verordnung vom 9. Dezember 1985[^38] über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
+- 5. Verkehrstrennungsverordnung vom 6. November 1991[^39].
 
 ###### Art. 35 Änderung bisherigen Rechts
 
-…[^41]
+...[^40]
 
 ###### Art. 36 Inkrafttreten
 
@@ -482,7 +486,7 @@ Legende:
 - H = Hauptstrasse
 - (#) = Landesgrenze/Kantonsgrenze #
 - (N1//H4) = Verzweigung/Anschluss Nationalstrasse//Knoten Hauptstrasse
-- (…) = Streckenunterbruch
+- (...) = Streckenunterbruch
 - g (S/V) = Durchschnittliches Gewicht Verkehrsstärke
 - g (T/H) = Durchschnittliches Gewicht Höhenlage und Bergstrassencharakter
 
@@ -496,8 +500,8 @@ Legende:
 |  |  | Prozentualer Anteil |  |  |  | 2.10 |
 | BE | 1 | Kirchberg (N1)–Langenthal–Aegerten– (AG). | 29,68 | 2,22 | 4,47 | 198,59 |
 |  | 6 | Unterbach (N8)–Meiringen (H226)–Innertkirchen (H11)–Handegg–Grimselpass–(VS). | 39,01 | 2,00 | 10,46 | 486,11 |
-|  | 10 | Ins (N20)–Müntschemier–(FR)–(…)–Muri (N6)–Langnau–Trubschachen–(LU)–(…)–(LU)–Kröschenbrunnen–(LU). | 39,78 | 2,24 | 5,10 | 291.91 |
-|  | 11 | (VD)–Saanen–Zweisimmen–Boltingen (H219)–Reidenbach Wimmis (N6)–(…)–Innertkirchen (H6)–Gadmen–Sustenpass–(UR). | 74,12 | 2,04 | 10,45 | 926,20 |
+|  | 10 | Ins (N20)–Müntschemier–(FR)–(...)–Muri (N6)–Langnau–Trubschachen–(LU)–(...)–(LU)–Kröschenbrunnen–(LU). | 39,78 | 2,24 | 5,10 | 291.91 |
+|  | 11 | (VD)–Saanen–Zweisimmen–Boltingen (H219)–Reidenbach Wimmis (N6)–(...)–Innertkirchen (H6)–Gadmen–Sustenpass–(UR). | 74,12 | 2,04 | 10,45 | 926,20 |
 |  | 219 | Boltigen (H11)–Jaunpass–(FR). | 10,57 | 2,00 | 12,53 | 153,66 |
 |  | 226 | Brünigpass (N8)–Hausen–Meiringen (H6). | 6,62 | 2,00 | 7,47 | 62,69 |
 |  | 18 | (NE)–La Cibourg–(JU). | 4,30 | 2,03 | 8,71 | 46,22 |
@@ -506,20 +510,20 @@ Legende:
 |  |  | Prozentualer Anteil |  |  |  | 10,89 |
 | LU | 2 | Luzern-Kriens (N2)–Luzern-Pilatusplatz (H4)–Meggen–(SZ). | 10,44 | 3.07 | 4.32 | 77,20 |
 |  | 4 | Luzern-Zentrum (N2)–Luzern-Pilatusplatz (H2). | 0,30 | 2,80 | 4,00 | 2,05 |
-|  | 10 | (BE)–Dürrenbach–(BE)–(…)–(BE)–Wiggen–Schüpfheim–Wohlhusen–Werthenstein–Malters–Emmen-Süd (N2). | 48,51 | 2,26 | 5,45 | 374,03 |
+|  | 10 | (BE)–Dürrenbach–(BE)–(...)–(BE)–Wiggen–Schüpfheim–Wohlhusen–Werthenstein–Malters–Emmen-Süd (N2). | 48,51 | 2,26 | 5,45 | 374,03 |
 |  | 2b | (SZ)–Greppen–Weggis–Vitznau–(SZ). | 12,19 | 2,00 | 5,64 | 93,04 |
 |  |  |  | 71,43 |  |  | 546,32 |
 |  |  | Prozentualer Anteil |  |  |  | 2,50 |
 | UR | 2 | Flüelen (N4)–Altdorf–Erstfeld (N2). | 8,01 | 2,20 | 4,71 | 55,34 |
 |  | 11 | (BE)–Färnigen–Wassen (N2). | 18,40 | 2,00 | 15,69 | 325,57 |
 |  | 17 | (GL)–Klausenpass–Unterschächen–Altdorf (H2). | 36,59 | 2,00 | 12,51 | 530,82 |
-|  | 19 | (VS)–Realp–Hospental (N2)–(…)–Andermatt-Nord (N2)–(GR). | 29,01 | 2,00 | 15,65 | 511,96 |
+|  | 19 | (VS)–Realp–Hospental (N2)–(...)–Andermatt-Nord (N2)–(GR). | 29,01 | 2,00 | 15,65 | 511,96 |
 |  |  |  | 92,00 |  |  | 1 423,69 |
 |  |  | Prozentualer Anteil |  |  |  | 6,52 |
 | SZ | 2 | (LU)–Küssnacht–Küssnacht (N4). | 6,25 | 2,83 | 5,29 | 50,76 |
-|  | 8 | (SG)–Hurden–Pfäffikon (N3)–(…)–Schindellegi (N3)–Biberbrugg–Rothenthurm–Sattel–Chaltbach–Schwyz (N4). | 30,18 | 2,98 | 7,14 | 305,47 |
+|  | 8 | (SG)–Hurden–Pfäffikon (N3)–(...)–Schindellegi (N3)–Biberbrugg–Rothenthurm–Sattel–Chaltbach–Schwyz (N4). | 30,18 | 2,98 | 7,14 | 305,47 |
 |  | 388 | (ZH)–Schindellegi (H8). | 2,49 | 2,29 | 6,12 | 20,94 |
-|  | 2b | Küssnacht (H2)–(LU)–(…)–(LU)–Gersau–Brunnen-Nord (N4). | 15,20 | 2,07 | 7,03 | 138,36 |
+|  | 2b | Küssnacht (H2)–(LU)–(...)–(LU)–Gersau–Brunnen-Nord (N4). | 15,20 | 2,07 | 7,03 | 138,36 |
 |  | 371 | Goldau (N4)–Steinerberg–Sattel (H8). | 11,47 | 2,06 | 5,25 | 83,84 |
 |  |  |  | 65,60 |  |  | 599,37 |
 |  |  | Prozentualer Anteil |  |  |  | 2,75 |
@@ -543,7 +547,7 @@ Legende:
 |  |  |  | 50,71 |  |  | 540,81 |
 |  |  | Prozentualer Anteil |  |  |  | 2,48 |
 | SO | 2 | Olten (H5)–(AG). | 0,89 | 4,98 | 4,01 | 7,98 |
-|  | 5 | Egerkingen (N2)–Hägendorf–Olten (H2)–(…)–Olten (H2)–Schönenwerd–Wöschnau–(AG). | 20,52 | 3,52 | 4,97 | 174,30 |
+|  | 5 | Egerkingen (N2)–Hägendorf–Olten (H2)–(...)–Olten (H2)–Schönenwerd–Wöschnau–(AG). | 20,52 | 3,52 | 4,97 | 174,30 |
 |  | 5a | Solothurn-West (N5)–Kreisel Bielstrasse. | 1,69 | 5.18 | 15,10 | 34,33 |
 |  |  |  | 23,10 |  |  | 216,61 |
 |  |  | Prozentualer Anteil |  |  |  | 0,99 |
@@ -553,7 +557,7 @@ Legende:
 | BL | 2 | Sissach (N2)–Umfahrung Sissach. | 2,67 | 6.09 | 19,38 | 68.00 |
 |  |  |  | 2.67 |  |  | 68.00 |
 |  |  | Prozentualer Anteil |  |  |  | 0.31 |
-| SH | 13 | Schaffhausen-Süd (N4)–(ZH)–(…)–(TG)–Stein a. Rhein–(TG). | 1,82 | 2,26 | 5,10 | 13,42 |
+| SH | 13 | Schaffhausen-Süd (N4)–(ZH)–(...)–(TG)–Stein a. Rhein–(TG). | 1,82 | 2,26 | 5,10 | 13,42 |
 |  | 332 | (D)–Ramsen–Hemishofen–(TG). | 4,72 | 2,00 | 4,58 | 31,01 |
 |  | 4 | (D)–Bargen–Merishausen–Schaffhausen-Schweizerbild(N4). | 11.36 | 2.00 | 5.08 | 80.47 |
 |  |  |  | 17,90 |  |  | 124,89 |
@@ -561,15 +565,15 @@ Legende:
 | AR | 470 | (SG)–Herisau (H8). | 1,27 | 3,70 | 5,78 | 12,05 |
 |  | 8 | (N25)–Waldstatt–(SG). | 6.05 | 2,00 | 7,16 | 55,41 |
 |  | 447 | (SG)–Teufen–Gais (H448). | 11,14 | 2,22 | 8,74 | 122,09 |
-|  | 448 | (SG)–Schwägalp–Urnäsch (H462)– (AI)–(…)–(AI)–Gais (H447). | 12,94 | 2,00 | 8,96 | 141,76 |
+|  | 448 | (SG)–Schwägalp–Urnäsch (H462)– (AI)–(...)–(AI)–Gais (H447). | 12,94 | 2,00 | 8,96 | 141,76 |
 |  | 462 | Urnäsch (H448)–Waldstatt (H8). | 6,23 | 2,00 | 6,88 | 55,37 |
 |  |  |  | 37,63 |  |  | 386,67 |
 |  |  | Prozentualer Anteil |  |  |  | 1,77 |
 | AI | 448 | (AR)–Gonten–Appenzell–(AR). | 13,25 | 2,01 | 7,00 | 119,42 |
 |  |  |  | 13,25 |  |  | 119,42 |
 |  |  | Prozentualer Anteil |  |  |  | 0,55 |
-| SG | 8 | (AR)–St. Peterzell–Lichtensteig (H16)–(…)–(H16)–Neuhaus–Eschenbach (N15)–(…)–Jona (N15)–Rapperswil–(SZ). | 34,17 | 2,58 | 5,86 | 288,35 |
-|  | 16 | Wil (N1)–(TG)–(…)–(TG)–Bütschwil– Lichtensteig–Neu St. Johann–Wildhaus –Gams–Buchs–Buchs (N13). | 65,34 | 2,31 | 7,20 | 621,22 |
+| SG | 8 | (AR)–St. Peterzell–Lichtensteig (H16)–(...)–(H16)–Neuhaus–Eschenbach (N15)–(...)–Jona (N15)–Rapperswil–(SZ). | 34,17 | 2,58 | 5,86 | 288,35 |
+|  | 16 | Wil (N1)–(TG)–(...)–(TG)–Bütschwil– Lichtensteig–Neu St. Johann–Wildhaus –Gams–Buchs–Buchs (N13). | 65,34 | 2,31 | 7,20 | 621,22 |
 |  | 17 | (ZH)–Kempraten–Rapperswil (N15). | 3,99 | 3,84 | 4,07 | 31,58 |
 |  | 433 | Gams (H16)–Haag (N13)–(FL). | 3,97 | 2,16 | 4,38 | 25,99 |
 |  | 447 | St. Gallen-Kreuzbleiche (N1)–(AR). | 2,29 | 2,75 | 6,03 | 20,07 |
@@ -577,10 +581,10 @@ Legende:
 |  | 470 | Gossau (N1)–(AR). | 3,36 | 4,00 | 5,03 | 30,30 |
 |  |  |  | 123,72 |  |  | 1 132,75 |
 |  |  | Prozentualer Anteil |  |  |  | 5,19 |
-| GR | 3 | Chur-Süd (N13)–Lenzerheide–Tiefencastel (N29)–(…)–Silvaplana (H27)–Malojapass–Castasegna–(I). | 61,64 | 2,00 | 12,40 | 887,67 |
+| GR | 3 | Chur-Süd (N13)–Lenzerheide–Tiefencastel (N29)–(...)–Silvaplana (H27)–Malojapass–Castasegna–(I). | 61,64 | 2,00 | 12,40 | 887,67 |
 |  | 19 | (UR)–Disentis–Flims–Reichenau (N13). | 71,71 | 2,02 | 11,69 | 983,20 |
 |  | 27 | Silvaplana (H3)–Punt Muragl–Samedan–Zernez–Martina–(A). | 89,39 | 2,01 | 14,06 | 1436.86 |
-|  | 28 | Klosters–Davos–Flüelapass–Susch (H27)–(…)–Zernez (H27)–Ofenpass–Müstair–(I). | 74,30 | 2,00 | 15,17 | 1275,44 |
+|  | 28 | Klosters–Davos–Flüelapass–Susch (H27)–(...)–Zernez (H27)–Ofenpass–Müstair–(I). | 74,30 | 2,00 | 15,17 | 1275,44 |
 |  | 29 | Punt Muragl (H27)–Passo del Bernina– Poschiavo–Campocologno–(I). | 49,62 | 2,00 | 12,84 | 736,48 |
 |  | 416 | Disentis (H19)–Lukmanierpass–(TI). | 19,96 | 2,00 | 16,05 | 360,38 |
 |  | 417 | Tiefencastel (N29)–Wiesen–Davos (H28). | 33,51 | 2,00 | 13,97 | 535,05 |
@@ -588,20 +592,20 @@ Legende:
 |  |  | Prozentualer Anteil |  |  |  | 28,48 |
 | AG | 1 | (BE)–Murgenthal–Rothrist (N1). | 7,83 | 2,98 | 4,18 | 56,10 |
 |  | 2 | (SO)–Aarburg–Rothrist (N1). | 3,46 | 4,40 | 11,68 | 55,63 |
-|  | 5 | (SO)–Aarau–Rohr–(…)–Aarau-Ost (N1)–Brugg–Untersiggenthal–Döttingen–(D). | 32,49 | 3,09 | 4,88 | 258,78 |
-|  | 7 | Eiken (N3)–Laufenburg–Koblenz (H5)–(…)–Koblenz (H5)–Bad Zurzach–Kaiserstuhl–(ZH). | 39,92 | 2,26 | 5,21 | 298,34 |
+|  | 5 | (SO)–Aarau–Rohr–(...)–Aarau-Ost (N1)–Brugg–Untersiggenthal–Döttingen–(D). | 32,49 | 3,09 | 4,88 | 258,78 |
+|  | 7 | Eiken (N3)–Laufenburg–Koblenz (H5)–(...)–Koblenz (H5)–Bad Zurzach–Kaiserstuhl–(ZH). | 39,92 | 2,26 | 5,21 | 298,34 |
 |  | 24 | Aarau-West (N1)–Unterentfelden–Aarau (H5). | 6,35 | 4,05 | 4,45 | 54,00 |
 |  | 295 | Station Siggenthal (H5)–Untersiggenthal–Baden–Neuenhof (N1). | 10.02 | 3,44 | 4,88 | 83,32 |
 |  |  |  | 100,07 |  |  | 806,17 |
 |  |  | Prozentualer Anteil |  |  |  | 3,69 |
-| TG | 13 | (ZH)–Neuparadies–Diessenhofen–Rheinklingen–Wagenhausen–(SH)–(…) –(SH)–Eschenz–Steckborn–Kreuzlingen–Romanshorn–Arbon-West (N23). | 63,75 | 2,32 | 4,17 | 413,87 |
+| TG | 13 | (ZH)–Neuparadies–Diessenhofen–Rheinklingen–Wagenhausen–(SH)–(...) –(SH)–Eschenz–Steckborn–Kreuzlingen–Romanshorn–Arbon-West (N23). | 63,75 | 2,32 | 4,17 | 413,87 |
 |  | 16 | (SG)–Rickenbach–(SG). | 0,59 | 4,64 | 7,29 | 7,05 |
 |  | 332 | (SH)–Wagenhausen (H13). | 0,94 | 2,00 | 7,21 | 8,61 |
 |  |  |  | 65,28 |  |  | 429,54 |
 |  |  | Prozentualer Anteil |  |  |  | 1,97 |
 | TI | 13 | Ascona (N13)–Brissago–(I). | 9,69 | 3,10 | 10,71 | 133,88 |
 |  | 398 | (I)–Agno (H399). | 4,88 | 4,40 | 5,69 | 49,23 |
-|  | 399 | Agno (H398)–Lugano Nord (N2)–(…)– Lugano Nord (N2)–Lugano (Cassarate). | 7,31 | 3,97 | 11,57 | 113,53 |
+|  | 399 | Agno (H398)–Lugano Nord (N2)–(...)– Lugano Nord (N2)–Lugano (Cassarate). | 7,31 | 3,97 | 11,57 | 113,53 |
 |  | 405 | (I)–Dirinella–Gerra–Gambarogno–Bivio di Quartino (N13). | 12,47 | 2,05 | 6,22 | 103,11 |
 |  | 416 | (GR)–Passo del Lucomagno–Olivone– Biasca (N2). | 41,06 | 2,00 | 9,72 | 481,42 |
 |  | 560 | (I)–Camedo–Intragna–Tegna–Ascona (N13). | 18,28 | 2,17 | 8,77 | 199,91 |
@@ -618,7 +622,7 @@ Legende:
 |  |  | Prozentualer Anteil |  |  |  | 5,68 |
 | VS | 6 | (BE)–Gletsch (H19). | 6,02 | 2,00 | 16,43 | 110,87 |
 |  | 19 | Brig-Glis (N9)–Fiesch–Münster–Gletsch–(UR). | 59,42 | 2,00 | 12,78 | 878,32 |
-|  | 21 | (F)–Bouveret–Les Evouettes (H144)–(…)–Monthey (H201)–(VD)–(…)–Portal du tunnel du Gd-St-Bernhard (N21)–Col du Grand-St-Bernard–(I). | 15,38 | 2.34 | 10.19 | 192,74 |
+|  | 21 | (F)–Bouveret–Les Evouettes (H144)–(...)–Monthey (H201)–(VD)–(...)–Portal du tunnel du Gd-St-Bernhard (N21)–Col du Grand-St-Bernard–(I). | 15,38 | 2.34 | 10.19 | 192,74 |
 |  | 144 | (VD)–Les Evouettes (H21). | 0,32 | 2,00 | 20,46 | 7,18 |
 |  | 201 | Pas de Morgins (F)–Monthey (H21). | 18.37 | 2.22 | 10.62 | 235,79 |
 |  | 203 | Martigny-Croix (N21)–La Forclaz–Trient–(F). | 21,52 | 2,00 | 13,27 | 328,64 |
@@ -631,9 +635,9 @@ Legende:
 |  | 18 | La Chaux-de-Fonds (N20)–(BE). | 6,78 | 2,10 | 8,98 | 75,15 |
 |  |  |  | 45,83 |  |  | 458,87 |
 |  |  | Prozentualer Anteil |  |  |  | 2,10 |
-| GE | 101 | (F)–Meyrin (N1)–(…)–Meyrin (N1)–Genève-Cornavin (H105/106). | 7,45 | 5,21 | 6,03 | 83,80 |
+| GE | 101 | (F)–Meyrin (N1)–(...)–Meyrin (N1)–Genève-Cornavin (H105/106). | 7,45 | 5,21 | 6,03 | 83,80 |
 |  | 105 | Genève-Cornavin (H101/106)–Vésenaz–La Pallanterie–Maisons Neuves–(F). | 11,72 | 5,18 | 5,40 | 124,03 |
-|  | 106 | Genève-Cornavin (H101/105)–Aéroport (N1)–(…)–Aéroport (N1)–(F). | 5,47 | 3,70 | 6,17 | 53,98 |
+|  | 106 | Genève-Cornavin (H101/105)–Aéroport (N1)–(...)–Aéroport (N1)–(F). | 5,47 | 3,70 | 6,17 | 53,98 |
 |  | 111 | La Praille (N1)–Carouge–Pont d’Arve–Florissant–Thônex–(F). | 7,62 | 4,00 | 5,63 | 73,43 |
 |  |  |  | 32,26 |  |  | 335,25 |
 |  |  | Prozentualer Anteil |  |  |  | 1,54 |
@@ -670,261 +674,123 @@ Anhang 4
 
 # Beitragsberechtigte Städte und Agglomerationen
 
-## Aarau
+Aarau
 
-*Gemeinden:*Aarau, Biberstein, Buchs (AG), Eppenberg‑Wöschnau, Erlinsbach (AG), Erlinsbach (SO), Gretzenbach, Gränichen, Hirschthal, Küttigen, Muhen, Niedergösgen, Oberentfelden, Schöftland, Schönenwerd, Suhr, Unterentfelden
+Altdorf
 
-## Altdorf
+Amriswil–Romanshorn
 
-*Gemeinden:*Altdorf (UR), Attinghausen, Bürglen (UR), Erstfeld, Flüelen, Schattdorf, Seedorf (UR), Silenen
+Appenzell
 
-## Amriswil–Romanshorn
+Arbon–Rorschach
 
-*Gemeinden:*Amriswil, Hefenhofen, Romanshorn, Salmsach, Uttwil
+Baden–Brugg
 
-## Appenzell
+Basel
 
-*Gemeinde:*Appenzell, Rüte, Schwendi
+Bellinzona
 
-## Arbon–Rorschach
+Bern
 
-*Gemeinden:*Arbon, Goldach, Horn, Lutzenberg, Rheineck, Rorschach, Rorschacherberg, Steinach, Thal, Tübach
+Biel/Bienne
 
-## Baden–Brugg
+Brig–Visp
 
-*Gemeinden:*Baden, Birmenstorf (AG), Birr, Birrhard, Brugg, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Hausen (AG), Lupfig, Mellingen, Mülligen, Neuenhof, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remigen, Riniken, Turgi, Untersiggenthal, Wettingen, Windisch, Würenlingen
+Buchs
 
-## Basel
+Bulle
 
-*Gemeinden:*Aesch (BL), Allschwil, Arboldswil, Arisdorf, Arlesheim, Augst, Basel, Bettingen, Biel‑Benken, Binningen, Birsfelden, Blauen, Bottmingen, Breitenbach, Brislach, Bubendorf, Buckten, Buus, Bättwil, Böckten, Büren (SO), Büsserach, Diegten, Diepflingen, Dornach, Duggingen, Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Gempen, Giebenach, Grellingen, Hellikon, Hersberg, Himmelried, Hochwald, Hofstetten‑Flüh, Hölstein, Itingen, Kaiseraugst, Kleinlützel, Känerkinden, Lampenberg, Laufen, Lausen, Liestal, Lupsingen, Magden, Maisprach, Mumpf, Muttenz, Möhlin, Münchenstein, Nenzlingen, Niederdorf, Nuglar‑St. Pantaleon, Nunningen, Nusshof, Oberdorf (BL), Obermumpf, Oberwil (BL), Olsberg, Ormalingen, Pfeffingen, Pratteln, Ramlinsburg, Reigoldswil, Reinach (BL), Rheinfelden, Rickenbach (BL), Riehen, Rodersdorf, Röschenz, Rümlingen, Rünenberg, Schönenbuch, Seewen, Seltisberg, Sissach, Tecknau, Tenniken, Therwil, Thürnen, Wahlen, Wegenstetten, Wenslingen, Wintersingen, Witterswil, Wittinsburg, Zeiningen, Ziefen, Zullwil, Zunzgen, Zuzgen, Zwingen
+Burgdorf
 
-*Ausländische Gemeinden:*Attenschwiller, Bad Bellingen, Bartenheim, Berentzwiller, Binzen, Blotzheim, Brinckheim, Buschwiller, Durmenach, Efringen‑Kirchen, Eimeldingen, Ferrette, Fischingen, Folgensbourg, Grenzach‑Wyhlen, Hagenthal‑le‑Bas, Hagenthal‑le‑Haut, Hasel, Hausen im Wiesental, Helfrantzkirch, Huningue, Hégenheim, Hésingue, Inzlingen, Kandern, Kappelen, Kembs, Knoeringue, Koetzingue, Leymen, Lörrach, Magstatt‑le‑Bas, Maulburg, Michelbach‑le‑Bas, Michelbach‑le‑Haut, Muespach, Muespach‑le‑Haut, Neuwiller, Niffer, Oberdorf, Ranspach‑le‑Bas, Ranspach‑le‑Haut, Rantzwiller, Rheinfelden (Baden), Riespach, Roppentzwiller, Rosenau, Rümmingen, Saint‑Louis, Schallbach, Schliengen, Schopfheim, Schwörstadt, Sierentz, Steinen, Stetten, Uffheim, Vieux‑Ferrette, Village‑Neuf, Waldighofen, Waltenheim, Weil am Rhein, Wentzwiller, Wittlingen, Zell im Wiesental
+Chiasso–Mendrisio
 
-## Bellinzona
+Chur
 
-*Gemeinden:*Arbedo‑Castione, Bellinzona, Cadenazzo, Lumino, San Vittore, Sant’Antonino
+Davos
 
-## Bern
+Delémont
 
-*Gemeinden:*Allmendingen, Belp, Bern, Biglen, Bolligen, Bremgarten bei Bern, Bäriswil, Bösingen, Diemerswil, Fraubrunnen, Frauenkappelen, Grosshöchstetten, Hindelbank, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Konolfingen, Köniz, Laupen, Mattstetten, Meikirch, Moosseedorf, Muri bei Bern, Mühlethurnen, Münchenbuchsee, Münsingen, Neuenegg, Oppligen, Ostermundigen, Rubigen, Schlosswil, Schmitten (FR), Schüpfen, Stettlen, Toffen, Urtenen‑Schönbühl, Uttigen, Vechigen, Wichtrach, Wohlen bei Bern, Worb, Wünnewil‑Flamatt, Zollikofen, Zäziwil
+Einsiedeln
 
-## Biel/Bienne
+Frauenfeld
 
-*Gemeinden:*Aegerten, Bellmund, Biel/Bienne, Brügg, Evilard, Ipsach, Jens, Meinisberg, Mörigen, Nidau, Orpund, Orvin, Pieterlen, Port, Péry-La Heutte, Safnern, Sauge, Scheuren, Schwadernau, Studen (BE), Sutz‑Lattrigen, Twann‑Tüscherz, Worben
+Fribourg
 
-## Brig–Visp
+Genève
 
-*Gemeinden:*Ausserberg, Baltschieder, Bitsch, Brig‑Glis, Bürchen, Eggerberg, Lalden, Mörel‑Filet, Naters, Niedergesteln, Raron, Ried‑Brig, Termen, Visp, Zeneggen
+Glarus
 
-## Buchs
+Grenchen
 
-*Gemeinden:*Buchs (SG), Gams, Grabs, Sevelen
+Interlaken
 
-*Ausländische Gemeinden:*Balzers, Eschen, Gamprin, Mauren, Ruggell, Schaan, Schellenberg, Triesen, Triesenberg, Vaduz
+Kreuzlingen
 
-## Bulle
+La Chaux-de-Fonds–Le Locle
 
-*Gemeinden:*Broc, Bulle, Echarlens, Le Pâquier (FR), Marsens, Morlon, Riaz, Vuadens
+Lachen
 
-## Burgdorf
+Langenthal
 
-*Gemeinden:*Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, Rüdtligen‑Alchenflüh
+Lausanne
 
-## Chiasso–Mendrisio
+Lenzburg
 
-*Gemeinden:*Balerna, Breggia, Brusino Arsizio, Castel San Pietro, Chiasso, Coldrerio, Mendrisio, Morbio Inferiore, Novazzano, Riva San Vitale, Stabio, Vacallo
+Locarno
 
-*Ausländische Gemeinden:*Albavilla, Albese con Cassano, Albiolo, Alserio, Alzate Brianza, Anzano del Parco, Beregazzo con Figliaro, Binago, Bizzarone, Blevio, Brienno, Brunate, Bulgarograsso, Cagno, Capiago Intimiano, Carate Urio, Casnate con Bernate, Cassina Rizzardi, Cavallasca, Cernobbio, Clivio, Como, Drezzo, Faggeto Lario, Faloppio, Fino Mornasco, Gironico, Grandate, Laglio, Lipomo, Luisago, Lurate Caccivio, Maslianico, Moltrasio, Montano Lucino, Montorfano, Nesso, Olgiate Comasco, Oltrona di San Mamette, Orsenigo, Parè, Pognana Lario, Rodero, Ronago, Saltrio, San Fermo della Battaglia, Senna Comasco, Solbiate, Tavernerio, Torno, Uggiate‑Trevano, Valmorea, Viggiù, Villa Guardia
+Lugano
 
-## Chur
+Luzern
 
-*Gemeinden:*Bonaduz, Chur, Churwalden, Domat/Ems, Felsberg, Haldenstein, Landquart, Malans, Rhäzüns, Tamins, Trimmis, Trin, Untervaz, Zizers
+Lyss
 
-## Davos
+Martigny
 
-*Gemeinde:* Davos
+Monthey
 
-## Delémont
+Neuchâtel
 
-*Gemeinden:*Boécourt, Courrendlin, Courroux, Courtételle, Delémont, Develier, Rossemaison, Soyhières, Val Terbi
+Olten–Zofingen
 
-## Einsiedeln
+Rapperswil-Jona–Rüti
 
-*Gemeinde:*Einsiedeln
+Rheintal
 
-## Frauenfeld
+Sarnen
 
-*Gemeinden:*Felben‑Wellhausen, Frauenfeld, Gachnang
+Schaffhausen
 
-## Fribourg
+Schwyz
 
-*Gemeinden:*Arconciel, Avry, Belfaux, Corminboeuf, Cottens (FR), Courtepin, Düdingen, Ependes (FR), Ferpicloz, Fribourg, Giffers, Givisiez, Granges‑Paccot, Grolley, Hauterive (FR), La Brillaz, La Sonnaz, Le Gibloux, Le Mouret, Marly, Matran, Misery‑Courtion, Neyruz (FR), Prez‑vers‑Noréaz, Senèdes, Tafers, Tentlingen, Villars‑sur‑Glâne, Villarsel‑sur‑Marly
+Sierre
 
-## Genève
+Sion
 
-*Gemeinden:*Aire‑la‑Ville, Anières, Arnex‑sur‑Nyon, Arzier, Avully, Avusy, Bardonnex, Bassins, Begnins, Bellevue, Bernex, Bogis‑Bossey, Borex, Bursinel, Bursins, Carouge (GE), Cartigny, Chancy, Chavannes‑de‑Bogis, Chavannes‑des‑Bois, Choulex, Chéserex, Chêne‑Bougeries, Chêne‑Bourg, Coinsins, Collex‑Bossy, Collonge‑Bellerive, Cologny, Commugny, Confignon, Coppet, Corsier (GE), Crans‑près‑Céligny, Crassier, Céligny, Dardagny, Duillier, Dully, Eysins, Founex, Genolier, Genthod, Genève, Gilly, Gingins, Givrins, Gland, Grens, Gy, Hermance, Jussy, La Rippe, Laconnex, Lancy, Le Grand‑Saconnex, Le Vaud, Meinier, Meyrin, Mies, Mont‑sur‑Rolle, Nyon, Onex, Perly‑Certoux, Plan‑les‑Ouates, Prangins, Pregny‑Chambésy, Presinge, Puplinge, Rolle, Russin, Saint‑Cergue, Satigny, Signy‑Avenex, Soral, Tannay, Thônex, Troinex, Trélex, Vandoeuvres, Vernier, Versoix, Veyrier, Vich
+Solothurn
 
-*Ausländische Gemeinden:*Ambilly, Andilly, Annemasse, Arbusigny, Archamps, Arthaz‑Pont‑Notre‑Dame, Ballaison, Beaumont, Bonne, Bons‑en‑Chablais, Bossey, Boëge, Cessy, Challex, Chens‑sur‑Léman, Chevry, Clarafond‑Arcine, Collonges‑sous‑Salève, Contamine‑sur‑Arve, Cornier, Cranves‑Sales, Crozet, Divonne‑les‑Bains, Douvaine, Feigères, Ferney‑Voltaire, Fillinges, Gaillard, Gex, Grilly, Habère‑Poche, Jonzier‑Épagny, Juvigny, La Tour, Loisin, Lucinges, Machilly, Marcellaz, Messery, Monnetier‑Mornex, Nangy, Nernier, Neydens, Ornex, Peillonnex, Pers‑Jussy, Présilly, Prévessin‑Moëns, Reignier‑Esery, Saint‑Blaise, Saint‑Cergues, Saint‑Genis‑Pouilly, Saint‑Jean‑de‑Gonville, Saint‑Jean‑de‑Tholome, Saint‑Julien‑en‑Genevois, Sauverny, Scientrier, Sergy, Ségny, Thoiry, Valleiry, Veigy‑Foncenex, Vers, Versonnex, Villard, Ville‑en‑Sallaz, Ville‑la‑Grand, Viry, Viuz‑en‑Sallaz, Vulbens, Vétraz‑Monthoux, Yvoire, Échenevex, Étrembières
+St. Gallen
 
-## Glarus
+St. Moritz
 
-*Gemeinden:*Glarus, Glarus Nord
+Stans
 
-## Grenchen
+Stein
 
-*Gemeinden:*Bettlach, Grenchen, Lengnau (BE)
+Thun
 
-## Interlaken
+Vevey–Montreux
 
-*Gemeinden:*Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg (BE), Unterseen, Wilderswil
+Wil
 
-## Kreuzlingen
+Winterthur
 
-*Gemeinden:*Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
+Wohlen
 
-*Ausländische Gemeinden:*Allensbach, Konstanz, Universitätsstadt, Reichenau
+Yverdon-les-Bains
 
-## La Chaux‑de‑Fonds–Le Locle
+Zug
 
-*Gemeinden:*La Chaux‑de‑Fonds, Le Locle, Les Brenets
-
-*Ausländische Gemeinden:*Les Fins, Montlebon, Morteau, Villers‑le‑Lac
-
-## Lachen
-
-*Gemeinden:*Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen, Wangen (SZ)
-
-## Langenthal
-
-Gemeinden: Langenthal
-
-## Lausanne
-
-*Gemeinden:*Aclens, Apples, Assens, Aubonne, Belmont‑sur‑Lausanne, Bercher, Bioley‑Orjulaz, Bottens, Bourg‑en‑Lavaux, Boussens, Bremblens, Bretigny‑sur-Morrens, Buchillon, Bussigny‑près‑Lausanne, Bussy‑Chardonney, Chavannes‑près-Renens, Chavornay, Cheseaux‑sur‑Lausanne, Chexbres, Chigny, Cossonay, Crissier, Cugy (VD), Daillens, Denens, Denges, Echallens, Echandens, Echichens, Eclépens, Ecublens (VD), Epalinges, Etagnières, Etoy, Froideville, Gollion, Jorat‑Menthue, Jorat-Mézières, Jouxtens‑Mézery, La Sarraz, Lausanne, Le Mont‑sur‑Lausanne, Lonay, Lully (VD), Lussy‑sur‑Morges, Lutry, Mex (VD), Montilliez, Montpreveyres, Montricher, Morges, Morrens (VD),, Pampigny, Paudex, Penthalaz, Penthaz, Poliez‑Pittet, Prilly, Préverenges, Pully, Renens (VD), Rivaz, Romanel‑sur-Lausanne, Romanel‑sur‑Morges, Saint‑Barthélemy (VD), Saint‑Prex, Saint‑Sulpice (VD), Savigny, Servion, Sullens, Tolochenaz, Villars‑Sainte‑Croix, Villars‑le-Terroir, Villars‑sous‑Yens, Vuarrens, Vufflens‑la‑Ville, Vufflens‑le‑Château, Yens
-
-## Lenzburg
-
-*Gemeinden:*Holderbank (AG), Hunzenschwil, Lenzburg, Möriken‑Wildegg, Niederlenz, Rupperswil, Schafisheim, Staufen
-
-## Locarno
-
-*Gemeinden:*Ascona, Avegno Gordevio, Brione sopra Minusio, Centovalli, Cugnasco‑Gerra, Gambarogno, Gordola, Lavertezzo, Locarno, Losone, Maggia, Minusio, Muralto, Orselina, Ronco sopra Ascona, Tenero‑Contra, Terre di Pedemonte
-
-## Lugano
-
-*Gemeinden:*Agno, Alto Malcantone, Aranno, Bedano, Bedigliora, Bioggio, Bissone, Cademario, Cadempino, Canobbio, Capriasca, Caslano, Collina d’Oro, Comano, Croglio, Cureglia, Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso, Manno, Maroggia, Massagno, Melano, Melide, Mezzovico‑Vira, Monteceneri, Monteggio, Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte Tresa, Porza, Pura, Rovio, Savosa, Sorengo, Torricella‑Taverne, Vernate, Vezia, Vico Morcote
-
-*Ausländische Gemeinden:*Bene Lario, Cadegliano‑Viconago, Campione d’Italia, Carlazzo, Corrido, Cremenaga, Cugliate‑Fabiasco, Lavena Ponte Tresa, Marchirolo, Porlezza, San Bartolomeo Val Cavargna, Valsolda
-
-## Luzern
-
-*Gemeinden:*Adligenswil, Buchrain, Dierikon, Ebikon, Emmen, Eschenbach (LU), Gisikon, Hergiswil (NW), Hildisrieden, Honau, Horw, Inwil, Kriens, Küssnacht (SZ), Luzern, Malters, Meggen, Neuenkirch, Rain, Root, Rothenburg, Udligenswil
-
-## Lyss
-
-*Gemeinde:* Lyss
-
-## Martigny
-
-*Gemeinden:*Martigny, Martigny‑Combe
-
-## Monthey
-
-*Gemeinden:*Aigle, Bex, Collombey‑Muraz, Massongex, Monthey, Ollon, Troistorrents
-
-## Neuchâtel
-
-*Gemeinden:*Bevaix, Boudry, Corcelles‑Cormondrèche, Cornaux, Cortaillod, Cressier (NE), Hauterive (NE), La Tène, Le Landeron, Milvignes, Neuchâtel, Peseux, Rochefort, Saint‑Blaise, Val‑de‑Ruz, Valangin
-
-## Olten–Zofingen
-
-*Gemeinden:*Aarburg, Boningen, Brittnau, Dulliken, Däniken, Egerkingen, Gunzgen, Hägendorf, Härkingen, Kappel (SO), Lostorf, Neuendorf, Niederbuchsiten, Oberbuchsiten, Obergösgen, Oftringen, Olten, Rickenbach (SO), Rothrist, Starrkirch‑Wil, Strengelbach, Trimbach, Wangen bei Olten, Wikon, Winznau, Zofingen
-
-## Rapperswil‑Jona–Rüti
-
-*Gemeinden:*Dürnten, Eschenbach (SG), Rapperswil‑Jona, Rüti (ZH), Schmerikon, Uznach
-
-## Rheintal
-
-*Gemeinden:*Altstätten, Au (SG), Balgach, Berneck, Diepoldsau, Eichberg, Marbach (SG), Rebstein, St. Margrethen, Widnau
-
-*Ausländische Gemeinden:*Alberschwende, Altach, Bildstein, Bregenz, Dornbirn, Eichenberg, Feldkirch, Frastanz, Fraxern, Fußach, Gaißau, Göfis, Götzis, Hard, Hohenems, Hohenweiler, Höchst, Hörbranz, Kennelbach, Klaus, Koblach, Krumbach, Langenegg, Lauterach, Lingenau, Lochau, Lustenau, Meiningen, Mäder, Rankweil, Röthis, Satteins, Schwarzach, Sulz, Sulzberg, Viktorsberg, Weiler, Wolfurt, Zwischenwasser
-
-## Sarnen
-
-*Gemeinde:* Sarnen
-
-## Schaffhausen
-
-*Gemeinden:*Beringen, Büttenhardt, Dachsen, Dörflingen, Feuerthalen, Flurlingen, Laufen‑Uhwiesen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall, Schaffhausen, Siblingen, Stetten (SH), Thayngen
-
-*Ausländische Gemeinde:*Büsingen am Hochrhein
-
-## Schwyz
-
-*Gemeinden:*Ingenbohl, Schwyz, Steinen
-
-## Sierre
-
-*Gemeinden:*Chalais, Chippis, Crans-Montana, Miège, Sierre, Venthône, Veyras
-
-## Sion
-
-*Gemeinden:*Arbaz, Ardon, Ayent, Conthey, Grimisuat, Grône, Saint‑Léonard, Savièse, Sion, Vex, Veysonnaz, Vétroz
-
-## Solothurn
-
-*Gemeinden:*Balm bei Günsberg, Bellach, Biberist, Deitingen, Derendingen, Feldbrunnen‑St. Niklaus, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf, Kriegstetten, Langendorf, Lohn‑Ammannsegg, Lommiswil, Luterbach, Oberdorf (SO), Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Solothurn, Subingen, Zielebach, Zuchwil
-
-## St. Gallen
-
-*Gemeinden:*Andwil (SG), Berg (SG), Eggersriet, Flawil, Gaiserwald, Gossau (SG), Herisau, Mörschwil, Roggwil (TG), Speicher, St. Gallen, Teufen (AR), Untereggen, Waldstatt, Wittenbach
-
-## St. Moritz
-
-*Gemeinden:*Bever, Celerina/Schlarigna, La Punt‑Chamues‑ch, Pontresina, Samedan, Sils im Engadin/Segl, Silvaplana, St. Moritz
-
-## Stans
-
-*Gemeinden:*Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans, Stansstad
-
-## Stein
-
-*Gemeinden:*Münchwilen (AG), Stein (AG), Wallbach
-
-*Ausländische Gemeinde:*Bad Säckingen
-
-## Thun
-
-*Gemeinden:*Heimberg, Hilterfingen, Oberhofen am Thunersee, Seftigen, Spiez, Steffisburg, Thierachern, Thun, Uetendorf
-
-## Vevey–Montreux
-
-*Gemeinden:*Attalens, Blonay, Bossonnens, Chardonne, Châtel‑Saint‑Denis, Corseaux, Corsier‑sur‑Vevey, Jongny, La Tour‑de‑Peilz, Montreux, Noville, Remaufens, Rennaz, Saint‑Légier‑La Chiésaz, Vevey, Veytaux, Villeneuve (VD)
-
-## Wil
-
-*Gemeinden:*Eschlikon, Jonschwil, Münchwilen (TG), Oberbüren, Oberuzwil, Rickenbach (TG), Sirnach, Uzwil, Wil (SG), Wilen (TG), Zuzwil (SG)
-
-## Winterthur
-
-*Gemeinden:*Dinhard, Elgg, Elsau, Henggart, Hettlingen, Neftenbach, Rickenbach (ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
-
-## Wohlen
-
-*Gemeinden:*Villmergen, Waltenschwil, Wohlen (AG)
-
-## Yverdon‑les‑Bains
-
-*Gemeinden:*Chamblon, Cheseaux‑Noréaz, Grandson, Montagny‑près‑Yverdon, Treycovagnes, Valeyres‑sous‑Montagny, Yverdon‑les‑Bains, Yvonand
-
-## Zug
-
-*Gemeinden:*Arth, Baar, Cham, Hünenberg, Knonau, Meierskappel, Neuheim, Oberrüti, Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil, Zug
-
-## Zürich
-
-*Gemeinden:*Adliswil, Aesch (ZH), Aeugst am Albis, Affoltern am Albis, Arni (AG), Bachenbülach, Bassersdorf, Bellikon, Bergdietikon, Berikon, Birmensdorf (ZH), Bonstetten, Boppelsen, Bremgarten (AG), Brütten, Bubikon, Buchberg, Buchs (ZH), Bäretswil, Bülach, Dielsdorf, Dietikon, Dietlikon, Dällikon, Dänikon, Dättlikon, Dübendorf, Egg, Eggenwil, Eglisau, Ehrendingen, Embrach, Erlenbach (ZH), Fehraltorf, Feusisberg, Fischbach‑Göslikon, Freienbach, Freienstein‑Teufen, Fällanden, Geroldswil, Glattfelden, Gossau (ZH), Greifensee, Grüningen, Hausen am Albis, Hedingen, Herrliberg, Hinwil, Hittnau, Hochfelden, Hombrechtikon, Horgen, Höri, Hüntwangen, Hüttikon, Illnau‑Effretikon, Islisberg, Jonen, Kaiserstuhl, Kappel am Albis, Kilchberg (ZH), Killwangen, Kloten, Künten, Küsnacht (ZH), Langnau am Albis, Lindau, Lufingen, Maschwanden, Maur, Meilen, Mettmenstetten, Männedorf, Mönchaltorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Nürensdorf, Oberembrach, Oberengstringen, Oberglatt, Oberlunkhofen, Oberrieden, Oberweningen, Oberwil‑Lieli, Obfelden, Oetwil am See, Oetwil an der Limmat, Opfikon, Otelfingen, Ottenbach, Pfungen, Pfäffikon, Rafz, Regensberg, Regensdorf, Remetschwil, Richterswil, Rifferswil, Rorbas, Rottenschwil, Rudolfstetten‑Friedlisberg, Russikon, Rümlang, Rüschlikon, Schleinikon, Schlieren, Schneisingen, Schwerzenbach, Schöfflisdorf, Seegräben, Spreitenbach, Stadel, Stallikon, Steinmaur, Stäfa, Thalwil, Uetikon am See, Uitikon, Unterengstringen, Unterlunkhofen, Urdorf, Uster, Volketswil, Wallisellen, Wangen‑Brüttisellen, Wasterkingen, Weiach, Weiningen (ZH), Weisslingen, Wettswil am Albis, Wetzikon (ZH), Widen, Wil (ZH), Winkel, Wollerau, Wädenswil, Würenlos, Zollikon, Zufikon, Zumikon, Zürich
+Zürich
 
 Anhang 5
 
@@ -940,7 +806,7 @@ Anhang 5
 | LU | 501 452 |  | 5 361 676 |  | 352 664 |  | 473.97 |  | 79.67 |  | 4 271 577 |  | 3 933 945 |
 | UR | 76 620 |  | 819 241 |  | 34 683 |  | 736.38 |  | 123.78 |  | 1 014 041 |  | 933 890 |
 | SZ | 217 703 |  | 2 327 746 |  | 133 505 |  | 543.56 |  | 91.37 |  | 2 126 774 |  | 1 958 671 |
-| … | … |  | … |  | … |  | … |  | … |  | … |  | … |
+| ... | ... |  | ... |  | ... |  | ... |  | ... |  | ... |  | ... |
 | CH | 13 208 516 |  | 141 229 360 |  | 7 400 715 |  | ø 594.92 |  | 100.00 |  | 153 350 402 |  | 141 229 360 |
 | <sup>1</sup> Berechnung: Einzelwert «Strassenlasten im Mittel» * 100/ø «Strassenlasten im Mittel»<sup>2</sup> Berechnung: Einzelwert «Summe zu verteilen» * Einzelwert «Index»/100<sup>3</sup> Berechnung: Einzelwert «Masszahl»/Total «Masszahl» * Total «Summe zu verteilen» |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -989,26 +855,25 @@ Anhang 6
 [^16]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
 [^17]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
 [^18]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^19]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^20]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^21]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^22]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^23]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^24]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
-[^25]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^26]: SR 742.101
-[^27]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
-[^28]: Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 491).
+[^19]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 512).
+[^20]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^21]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^22]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^23]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
+[^24]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^25]: SR 742.101
+[^26]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6801).
+[^27]: Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 491).
+[^28]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
 [^29]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^30]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^31]: SR 725.111
-[^32]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^33]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^34]: SR 725.111
-[^35]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
-[^36]: [AS 1965 1009]
-[^37]: [AS 1987 725 1278, 1996 2243 3393 Anhang Ziff. 6 Bst. a, 1999 2204 Ziff. II 2387 Ziff. I 3]
-[^38]: [AS 1990 695, 1996 3393 Anhang Ziff. 6 Bst. b, 1997 1586, 2004 4623 Ziff. II]
-[^39]: [AS 1985 1967, 1995 1327, 1996 3393 Anhang Ziff. 6 Bst. c]
-[^40]: [AS 1991 2404, 1996 3393 Anhang Ziff. 6 Bst. d, 1997 1599, 2004 4625]
-[^41]: Die Änd. kann unter AS 2007 5987 konsultiert werden.
+[^30]: SR 725.111
+[^31]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^32]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^33]: SR 725.111
+[^34]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
+[^35]: [AS 1965 1009]
+[^36]: [AS 1987 725, 1278; 1996 2243, 3393 Anhang Ziff. 6 Bst. a; 1999 2204 Ziff. II, 2387 Ziff. I 3]
+[^37]: [AS 1990 695; 1996 3393 Anhang Ziff. 6 Bst. b; 1997 1586; 2004 4623 Ziff. II]
+[^38]: [AS 1985 1967; 1995 1327; 1996 3393 Anhang Ziff. 6 Bst. c]
+[^39]: [AS 1991 2404; 1996 3393 Anhang Ziff. 6 Bst. d; 1997 1599; 2004 4625]
+[^40]: Die Änd. kann unter AS 2007 5987 konsultiert werden.

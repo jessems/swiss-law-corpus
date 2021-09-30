@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin)"
 short: "OUMin"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2007-797-20200101-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2007-797-20211001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’utilizzazione dell’imposta sugli oli minerali a d
 
 (OUMin)**[^1]**
 
-del 7 novembre 2007 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 7 novembre 2007 (Stato 1° ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -222,17 +222,21 @@ Il DATEC stabilisce i requisiti dei programmi d’agglomerato e disciplina in pa
 - b. i criteri per l’esame dei programmi;
 - c. i diritti e gli obblighi di collaborazione degli enti responsabili.
 
-###### Art. 19 Città e agglomerati aventi diritto ai contributi
+###### Art. 19[^19] Città e agglomerati aventi diritto ai contributi e rispettivi Comuni
 
 <sup>1</sup> Le città e gli agglomerati aventi diritto a contributi conformemente all’articolo 17*b* capoverso 2 LUMin sono designati nell’allegato 4.
 
-<sup>2</sup> Hanno diritto a contributi anche parti di provvedimento o pacchetti di provvedimenti che parzialmente o completamente non concernono città o agglomerati, se i loro benefici riguardano prevalentemente l’agglomerato o gli agglomerati confinanti.
+<sup>2</sup> Il DATEC designa i Comuni che fanno parte di una città o di un agglomerato avente diritto ai contributi (Comuni aventi diritto ai contributi). Possono essere designati come aventi diritto ai contributi solo Comuni che soddisfano il requisito della coerenza territoriale con una città o con un agglomerato avente diritto ai contributi.
 
-<sup>3</sup> Se più Comuni elencati nell’allegato 4 si aggregano per costituire un nuovo Comune, questo ha diritto ai contributi. Se un Comune elencato si aggrega con un Comune non elencato nell’allegato 4, il DATEC decide se il nuovo Comune costituito ha diritto ai contributi e adegua di conseguenza l’allegato 4. [^19]
+<sup>3</sup> Le città e gli agglomerati aventi diritto ai contributi ricevono contributi anche per parti di provvedimento o pacchetti di provvedimenti che sono parzialmente o completamente al di fuori di essi, se i loro benefici riguardano prevalentemente la città o l’agglomerato confinante e se anche quest’ultimo ha diritto ai contributi.
 
-<sup>4</sup> Se durante l’elaborazione o l’esame di un programma d’agglomerato un Comune elencato nell’allegato 4 si aggrega con un Comune non elencato nell’allegato 4, il diritto ai contributi per il programma d’agglomerato in questione è mantenuto.[^20]
+<sup>4</sup> Se più Comuni aventi diritto ai contributi si aggregano per costituire un nuovo Comune, questo ha diritto ai contributi.
 
-###### Art. 20[^21] Richieste
+<sup>5</sup> Se un Comune avente diritto ai contributi si aggrega con un Comune che non ha diritto ai contributi, il DATEC decide se il nuovo Comune costituito ha diritto ai contributi.
+
+<sup>6</sup> Se durante l’elaborazione o l’esame di un programma d’agglomerato un Comune avente diritto ai contributi si aggrega con un Comune che non ha diritto ai contributi, il Comune mantiene il diritto ai contributi per il programma d’agglomerato in questione.
+
+###### Art. 20[^20] Richieste
 
 Le richieste di contributi per infrastrutture di trasporto nelle città e negli agglomerati devono essere presentate all’Ufficio federale dello sviluppo territoriale nel quadro del programma d’agglomerato.
 
@@ -255,7 +259,7 @@ Non sono computabili:
 - b. indennità versate ad autorità e commissioni;
 - c. i costi d’acquisto e gli interessi dei crediti edilizi.
 
-###### Art. 21a[^22] Contributi federali forfetari
+###### Art. 21a[^21] Contributi federali forfetari
 
 <sup>1</sup>
 
@@ -272,7 +276,7 @@ Nelle seguenti categorie, i contributi federali per provvedimenti con costi d’
 
 <sup>4</sup> In casi giustificati, il DATEC può rinunciare alla forfetizzazione e calcolare il contributo federale secondo l’articolo 21.
 
-###### Art. 22[^23] Entità dei contributi
+###### Art. 22[^22] Entità dei contributi
 
 La partecipazione della Confederazione ai programmi d’agglomerato ammonta, in funzione della loro efficacia globale, al 30–50 per cento della somma dei costi computabili documentati secondo l’articolo 21 e dell’importo complessivo stabilito dalla Confederazione per i provvedimenti secondo l’articolo 21*a*, ma non supera il contributo massimo fissato dall’Assemblea federale.
 
@@ -288,24 +292,24 @@ La partecipazione della Confederazione ai programmi d’agglomerato ammonta, in 
 
 <sup>2</sup> Nella convenzione sulle prestazioni vanno disciplinati in particolare: i provvedimenti e i pacchetti di provvedimenti da realizzare, lo scadenzario, il contributo federale, le esigenze per l’allestimento dei rapporti, le competenze e le responsabilità, le modalità d’adeguamento, le composizioni in caso di mancato adempimento della convenzione, come anche la durata di validità.
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^23]
 
-<sup>4</sup> In base alla convenzione sulle prestazioni, l’Ufficio federale competente stabilisce con l’ente responsabile, nell’accordo sul finanziamento, le modalità di pagamento dei provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile che quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in un secondo tempo (prefinanziamento da parte dell’ente responsabile). Al momento della conclusione dell’accordo sul finanziamento non è necessario che i provvedimenti con contributo federale forfetario siano già pronti per essere realizzati.[^25]
+<sup>4</sup> In base alla convenzione sulle prestazioni, l’Ufficio federale competente stabilisce con l’ente responsabile, nell’accordo sul finanziamento, le modalità di pagamento dei provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile che quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in un secondo tempo (prefinanziamento da parte dell’ente responsabile). Al momento della conclusione dell’accordo sul finanziamento non è necessario che i provvedimenti con contributo federale forfetario siano già pronti per essere realizzati.[^24]
 
-<sup>5</sup> Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicembre 1957[^26] sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
+<sup>5</sup> Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicembre 1957[^25] sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
 
-<sup>6</sup> ...[^27]
+<sup>6</sup> ...[^26]
 
-###### Art. 24a[^28] Prefinanziamento da parte dell’ente responsabile
+###### Art. 24a[^27] Prefinanziamento da parte dell’ente responsabile
 
 <sup>1</sup>
 
 Il prefinanziamento da parte dell’ente responsabile può essere convenuto se:
 
-- a.[^29] il provvedimento da realizzare è previsto nel corrispondente decreto federale relativo al programma Traffico d’agglomerato;
+- a.[^28] il provvedimento da realizzare è previsto nel corrispondente decreto federale relativo al programma Traffico d’agglomerato;
 - b. il prefinanziamento concerne il contributo federale per un solo provvedimento o un pacchetto di provvedimenti;
 - c. il provvedimento o il pacchetto di provvedimenti rispetta i principi di base del programma d’agglomerato, in particolare l’ordine di priorità ivi previsto;
-- d.[^30] l’accordo sul finanziamento prevede che il termine di versamento del contributo federale dipenda dalle condizioni quadro finanziarie del Fondo per le strade nazionali e il traffico d’agglomerato; e
+- d.[^29] l’accordo sul finanziamento prevede che il termine di versamento del contributo federale dipenda dalle condizioni quadro finanziarie del Fondo per le strade nazionali e il traffico d’agglomerato; e
 - e. l’accordo sul finanziamento prevede che gli interessi che ne risultano per l’ente responsabile non siano assunti dalla Confederazione.
 
 <sup>2</sup> L’Ufficio federale competente stabilisce il termine di versamento del contributo federale. Il termine è fissato nell’accordo sul finanziamento.
@@ -351,7 +355,7 @@ Per la lunghezza delle strade sono determinanti i dati più recenti su:
 
 ###### Art. 30 Oneri stradali
 
-<sup>1</sup> Per oneri stradali s’intendono le spese sostenute dai Cantoni per le strade principali e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN[^31] per il completamento della rete delle strade nazionali approvata. Sono determinanti gli ultimi tre anni per i quali sono disponibili dati statistici.
+<sup>1</sup> Per oneri stradali s’intendono le spese sostenute dai Cantoni per le strade principali e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN[^30] per il completamento della rete delle strade nazionali approvata. Sono determinanti gli ultimi tre anni per i quali sono disponibili dati statistici.
 
 <sup>2</sup> Per spese s’intendono le spese di personale, d’amministrazione, di costruzione, d’esercizio e di manutenzione, di segnaletica e di regolazione del traffico secondo il conto stradale.
 
@@ -385,17 +389,17 @@ I contributi ai Cantoni privi di strade nazionali sono ripartiti come segue:
 
 <sup>2</sup> Emana istruzioni segnatamente sui particolari del traffico dei pagamenti, della contabilità e dei bilanci nel quadro delle disposizioni sui servizi di cassa, pagamento e contabilità nell’Amministrazione federale.
 
-<sup>3</sup> Amministra il Fondo per le strade nazionali e il traffico d’agglomerato e, d’intesa con l’Amministrazione federale delle finanze, fissa l’indice, la procedura e la prova del rincaro.[^32]
+<sup>3</sup> Amministra il Fondo per le strade nazionali e il traffico d’agglomerato e, d’intesa con l’Amministrazione federale delle finanze, fissa l’indice, la procedura e la prova del rincaro.[^31]
 
 <sup>4</sup> D’intesa con il Dipartimento federale delle finanze e il Controllo federale delle finanze emana le istruzioni necessarie per l’esecuzione della vigilanza finanziaria e provvede al coordinamento dell’attività di controllo.
 
-<sup>5</sup> L’Ufficio federale dello sviluppo territoriale esamina i programmi d’agglomerato, prepara le convenzioni sulle prestazioni e ne verifica periodicamente il rispetto.[^33]
+<sup>5</sup> L’Ufficio federale dello sviluppo territoriale esamina i programmi d’agglomerato, prepara le convenzioni sulle prestazioni e ne verifica periodicamente il rispetto.[^32]
 
 ###### Art. 33 Disposizioni transitorie
 
 <sup>1</sup>
 
-Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3 e 4 OSN[^34] si applica, riguardo all’indennizzo, il seguente disciplinamento:
+Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3 e 4 OSN[^33] si applica, riguardo all’indennizzo, il seguente disciplinamento:
 
 - a. per i fondi, la Confederazione è risarcita secondo l’entità della sua partecipazione all’acquisto;
 - b. per le opere, il risarcimento avviene in funzione della partecipazione percentuale ai loro costi di costruzione. È determinante il valore venale dell’opera;
@@ -413,7 +417,7 @@ Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3
 
 <sup>7</sup> La partecipazione della Confederazione ai piani sociali dei Cantoni si eleva al 50 per cento dei costi sostenuti dai Cantoni, tuttavia al massimo al 50 per cento del salario annuo di base per persona interessata. In caso di pensionamento anticipato, la partecipazione è pari al massimo al 50 per cento del doppio del salario annuo di base. Non vi è alcuna partecipazione ai costi relativi al periodo precedente il 1° luglio 2007 e successivo al 1° gennaio 2011.
 
-###### Art. 33a[^35] Disposizione transitoria della modifica del 22 novembre 2017
+###### Art. 33a[^34] Disposizione transitoria della modifica del 22 novembre 2017
 
 L’Ufficio federale dei trasporti rimane competente per l’accompagnamento dei progetti ferroviari e dei progetti dei trasporti pubblici per i quali la Confederazione ha deciso lo sblocco dei crediti prima del 1° gennaio 2016.
 
@@ -421,15 +425,15 @@ L’Ufficio federale dei trasporti rimane competente per l’accompagnamento dei
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. Ordinanza del 9 novembre 1965[^36] sulla costruzione e manutenzione delle strade nazionali;
-- 2. Ordinanza dell’8 aprile 1987[^37] sulle strade principali;
-- 3. Ordinanza del 25 aprile 1990[^38] sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
-- 4. Ordinanza del 9 dicembre 1985[^39] sulla ripartizione delle quote dell’imposta sugli oli minerali non direttamente vincolate alle opere;
-- 5. Ordinanza del 6 novembre 1991[^40] sulla separazione dei modi di traffico.
+- 1. Ordinanza del 9 novembre 1965[^35] sulla costruzione e manutenzione delle strade nazionali;
+- 2. Ordinanza dell’8 aprile 1987[^36] sulle strade principali;
+- 3. Ordinanza del 25 aprile 1990[^37] sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
+- 4. Ordinanza del 9 dicembre 1985[^38] sulla ripartizione delle quote dell’imposta sugli oli minerali non direttamente vincolate alle opere;
+- 5. Ordinanza del 6 novembre 1991[^39] sulla separazione dei modi di traffico.
 
 ###### Art. 35 Modifica del diritto vigente
 
-…[^41]
+…[^40]
 
 ###### Art. 36 Entrata in vigore
 
@@ -669,261 +673,123 @@ Allegato 4
 
 # Città e agglomerati aventi diritto ai contributi
 
-## Aarau
+Aarau
 
-*Comuni:*Aarau, Biberstein, Buchs (AG), Eppenberg‑Wöschnau, Erlinsbach (AG), Erlinsbach (SO), Gretzenbach, Gränichen, Hirschthal, Küttigen, Muhen, Niedergösgen, Oberentfelden, Schöftland, Schönenwerd, Suhr, Unterentfelden
+Altdorf
 
-## Altdorf
+Amriswil–Romanshorn
 
-*Comuni:*Altdorf (UR), Attinghausen, Bürglen (UR), Erstfeld, Flüelen, Schattdorf, Seedorf (UR), Silenen
+Appenzell
 
-## Amriswil–Romanshorn
+Arbon–Rorschach
 
-*Comuni:*Amriswil, Hefenhofen, Romanshorn, Salmsach, Uttwil
+Baden–Brugg
 
-## Appenzell
+Basel
 
-*Comune:*Appenzell, Rüte, Schwendi
+Bellinzona
 
-## Arbon–Rorschach
+Bern
 
-*Comuni:*Arbon, Goldach, Horn, Lutzenberg, Rheineck, Rorschach, Rorschacherberg, Steinach, Thal, Tübach
+Biel/Bienne
 
-## Baden–Brugg
+Brig–Visp
 
-*Comuni:*Baden, Birmenstorf (AG), Birr, Birrhard, Brugg, Ennetbaden, Fislisbach, Freienwil, Gebenstorf, Hausen (AG), Lupfig, Mellingen, Mülligen, Neuenhof, Niederrohrdorf, Oberrohrdorf, Obersiggenthal, Remigen, Riniken, Turgi, Untersiggenthal, Wettingen, Windisch, Würenlingen
+Buchs
 
-## Basel
+Bulle
 
-*Comuni:*Aesch (BL), Allschwil, Arboldswil, Arisdorf, Arlesheim, Augst, Basel, Bettingen, Biel‑Benken, Binningen, Birsfelden, Blauen, Bottmingen, Breitenbach, Brislach, Bubendorf, Buckten, Buus, Bättwil, Böckten, Büren (SO), Büsserach, Diegten, Diepflingen, Dornach, Duggingen, Ettingen, Frenkendorf, Füllinsdorf, Gelterkinden, Gempen, Giebenach, Grellingen, Hellikon, Hersberg, Himmelried, Hochwald, Hofstetten‑Flüh, Hölstein, Itingen, Kaiseraugst, Kleinlützel, Känerkinden, Lampenberg, Laufen, Lausen, Liestal, Lupsingen, Magden, Maisprach, Mumpf, Muttenz, Möhlin, Münchenstein, Nenzlingen, Niederdorf, Nuglar‑St. Pantaleon, Nunningen, Nusshof, Oberdorf (BL), Obermumpf, Oberwil (BL), Olsberg, Ormalingen, Pfeffingen, Pratteln, Ramlinsburg, Reigoldswil, Reinach (BL), Rheinfelden, Rickenbach (BL), Riehen, Rodersdorf, Röschenz, Rümlingen, Rünenberg, Schönenbuch, Seewen, Seltisberg, Sissach, Tecknau, Tenniken, Therwil, Thürnen, Wahlen, Wegenstetten, Wenslingen, Wintersingen, Witterswil, Wittinsburg, Zeiningen, Ziefen, Zullwil, Zunzgen, Zuzgen, Zwingen
+Burgdorf
 
-*Comuni esteri:*Attenschwiller, Bad Bellingen, Bartenheim, Berentzwiller, Binzen, Blotzheim, Brinckheim, Buschwiller, Durmenach, Efringen‑Kirchen, Eimeldingen, Ferrette, Fischingen, Folgensbourg, Grenzach‑Wyhlen, Hagenthal‑le‑Bas, Hagenthal‑le‑Haut, Hasel, Hausen im Wiesental, Helfrantzkirch, Huningue, Hégenheim, Hésingue, Inzlingen, Kandern, Kappelen, Kembs, Knoeringue, Koetzingue, Leymen, Lörrach, Magstatt‑le‑Bas, Maulburg, Michelbach‑le‑Bas, Michelbach‑le‑Haut, Muespach, Muespach‑le‑Haut, Neuwiller, Niffer, Oberdorf, Ranspach‑le‑Bas, Ranspach‑le‑Haut, Rantzwiller, Rheinfelden (Baden), Riespach, Roppentzwiller, Rosenau, Rümmingen, Saint‑Louis, Schallbach, Schliengen, Schopfheim, Schwörstadt, Sierentz, Steinen, Stetten, Uffheim, Vieux‑Ferrette, Village‑Neuf, Waldighofen, Waltenheim, Weil am Rhein, Wentzwiller, Wittlingen, Zell im Wiesental
+Chiasso–Mendrisio
 
-## Bellinzona
+Chur
 
-*Comuni:*Arbedo‑Castione, Bellinzona, Cadenazzo, Lumino, San Vittore, Sant’Antonino
+Davos
 
-## Bern
+Delémont
 
-*Comuni:*Allmendingen, Belp, Bern, Biglen, Bolligen, Bremgarten bei Bern, Bäriswil, Bösingen, Diemerswil, Fraubrunnen, Frauenkappelen, Grosshöchstetten, Hindelbank, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Kirchlindach, Konolfingen, Köniz, Laupen, Mattstetten, Meikirch, Moosseedorf, Muri bei Bern, Mühlethurnen, Münchenbuchsee, Münsingen, Neuenegg, Oppligen, Ostermundigen, Rubigen, Schlosswil, Schmitten (FR), Schüpfen, Stettlen, Toffen, Urtenen‑Schönbühl, Uttigen, Vechigen, Wichtrach, Wohlen bei Bern, Worb, Wünnewil‑Flamatt, Zollikofen, Zäziwil
+Einsiedeln
 
-## Biel/Bienne
+Frauenfeld
 
-*Comuni:*Aegerten, Bellmund, Biel/Bienne, Brügg, Evilard, Ipsach, Jens, Meinisberg, Mörigen, Nidau, Orpund, Orvin, Pieterlen, Port, Péry-La Heutte, Safnern, Sauge, Scheuren, Schwadernau, Studen (BE), Sutz‑Lattrigen, Twann‑Tüscherz, Worben
+Fribourg
 
-## Brig–Visp
+Genève
 
-*Comuni:*Ausserberg, Baltschieder, Bitsch, Brig‑Glis, Bürchen, Eggerberg, Lalden, Mörel‑Filet, Naters, Niedergesteln, Raron, Ried‑Brig, Termen, Visp, Zeneggen
+Glarus
 
-## Buchs
+Grenchen
 
-*Comuni:*Buchs (SG), Gams, Grabs, Sevelen
+Interlaken
 
-*Comuni esteri:*Balzers, Eschen, Gamprin, Mauren, Ruggell, Schaan, Schellenberg, Triesen, Triesenberg, Vaduz
+Kreuzlingen
 
-## Bulle
+La Chaux-de-Fonds–Le Locle
 
-*Comuni:*Broc, Bulle, Echarlens, Le Pâquier (FR), Marsens, Morlon, Riaz, Vuadens
+Lachen
 
-## Burgdorf
+Langenthal
 
-*Comuni:*Aefligen, Burgdorf, Kirchberg (BE), Lyssach, Oberburg, Rüdtligen-Alchenflüh
+Lausanne
 
-## Chiasso–Mendrisio
+Lenzburg
 
-*Comuni:*Balerna, Breggia, Brusino Arsizio, Castel San Pietro, Chiasso, Coldrerio, Mendrisio, Morbio Inferiore, Novazzano, Riva San Vitale, Stabio, Vacallo
+Locarno
 
-*Comuni esteri:*Albavilla, Albese con Cassano, Albiolo, Alserio, Alzate Brianza, Anzano del Parco, Beregazzo con Figliaro, Binago, Bizzarone, Blevio, Brienno, Brunate, Bulgarograsso, Cagno, Capiago Intimiano, Carate Urio, Casnate con Bernate, Cassina Rizzardi, Cavallasca, Cernobbio, Clivio, Como, Drezzo, Faggeto Lario, Faloppio, Fino Mornasco, Gironico, Grandate, Laglio, Lipomo, Luisago, Lurate Caccivio, Maslianico, Moltrasio, Montano Lucino, Montorfano, Nesso, Olgiate Comasco, Oltrona di San Mamette, Orsenigo, Parè, Pognana Lario, Rodero, Ronago, Saltrio, San Fermo della Battaglia, Senna Comasco, Solbiate, Tavernerio, Torno, Uggiate‑Trevano, Valmorea, Viggiù, Villa Guardia
+Lugano
 
-## Chur
+Luzern
 
-*Comuni:*Bonaduz, Chur, Churwalden, Domat/Ems, Felsberg, Haldenstein, Landquart, Malans, Rhäzüns, Tamins, Trimmis, Trin, Untervaz, Zizers
+Lyss
 
-## Davos
+Martigny
 
-*Comune:* Davos
+Monthey
 
-## Delémont
+Neuchâtel
 
-*Comuni:*Boécourt, Courrendlin, Courroux, Courtételle, Delémont, Develier, Rossemaison, Soyhières, Val Terbi
+Olten–Zofingen
 
-## Einsiedeln
+Rapperswil-Jona–Rüti
 
-*Comune:*Einsiedeln
+Rheintal
 
-## Frauenfeld
+Sarnen
 
-*Comuni:*Felben‑Wellhausen, Frauenfeld, Gachnang
+Schaffhausen
 
-## Fribourg
+Schwyz
 
-*Comuni:*Arconciel, Avry, Belfaux, Corminboeuf, Cottens (FR), Courtepin, Düdingen, Ependes (FR), Ferpicloz, Fribourg, Giffers, Givisiez, Granges‑Paccot, Grolley, Hauterive (FR), La Brillaz, La Sonnaz, Le Gibloux, Le Mouret, Marly, Matran, Misery‑Courtion, Neyruz (FR), Prez‑vers‑Noréaz, Senèdes, Tafers, Tentlingen, Villars‑sur‑Glâne, Villarsel‑sur‑Marly
+Sierre
 
-## Genève
+Sion
 
-*Comuni:*Aire‑la‑Ville, Anières, Arnex‑sur‑Nyon, Arzier, Avully, Avusy, Bardonnex, Bassins, Begnins, Bellevue, Bernex, Bogis‑Bossey, Borex, Bursinel, Bursins, Carouge (GE), Cartigny, Chancy, Chavannes‑de‑Bogis, Chavannes‑des‑Bois, Choulex, Chéserex, Chêne‑Bougeries, Chêne‑Bourg, Coinsins, Collex‑Bossy, Collonge‑Bellerive, Cologny, Commugny, Confignon, Coppet, Corsier (GE), Crans‑près‑Céligny, Crassier, Céligny, Dardagny, Duillier, Dully, Eysins, Founex, Genolier, Genthod, Genève, Gilly, Gingins, Givrins, Gland, Grens, Gy, Hermance, Jussy, La Rippe, Laconnex, Lancy, Le Grand‑Saconnex, Le Vaud, Meinier, Meyrin, Mies, Mont‑sur‑Rolle, Nyon, Onex, Perly‑Certoux, Plan‑les‑Ouates, Prangins, Pregny‑Chambésy, Presinge, Puplinge, Rolle, Russin, Saint‑Cergue, Satigny, Signy‑Avenex, Soral, Tannay, Thônex, Troinex, Trélex, Vandoeuvres, Vernier, Versoix, Veyrier, Vich
+Solothurn
 
-*Comuni esteri:*Ambilly, Andilly, Annemasse, Arbusigny, Archamps, Arthaz‑Pont-Notre‑Dame, Ballaison, Beaumont, Bonne, Bons‑en‑Chablais, Bossey, Boëge, Cessy, Challex, Chens‑sur‑Léman, Chevry, Clarafond‑Arcine, Collonges‑sous-Salève, Contamine‑sur‑Arve, Cornier, Cranves‑Sales, Crozet, Divonne‑les‑Bains, Douvaine, Feigères, Ferney‑Voltaire, Fillinges, Gaillard, Gex, Grilly, Habère‑Poche, Jonzier‑Épagny, Juvigny, La Tour, Loisin, Lucinges, Machilly, Marcellaz, Messery, Monnetier‑Mornex, Nangy, Nernier, Neydens, Ornex, Peillonnex, Pers‑Jussy, Présilly, Prévessin‑Moëns, Reignier‑Esery, Saint‑Blaise, Saint‑Cergues, Saint‑Genis-Pouilly, Saint‑Jean‑de‑Gonville, Saint‑Jean‑de‑Tholome, Saint‑Julien‑en‑Genevois, Sauverny, Scientrier, Sergy, Ségny, Thoiry, Valleiry, Veigy‑Foncenex, Vers, Versonnex, Villard, Ville‑en‑Sallaz, Ville‑la‑Grand, Viry, Viuz‑en‑Sallaz, Vulbens, Vétraz‑Monthoux, Yvoire, Échenevex, Étrembières
+St. Gallen
 
-## Glarus
+St. Moritz
 
-*Comuni:*Glarus, Glarus Nord
+Stans
 
-## Grenchen
+Stein
 
-*Comuni:*Bettlach, Grenchen, Lengnau (BE)
+Thun
 
-## Interlaken
+Vevey–Montreux
 
-*Comuni:*Bönigen, Gsteigwiler, Interlaken, Matten bei Interlaken, Ringgenberg (BE), Unterseen, Wilderswil
+Wil
 
-## Kreuzlingen
+Winterthur
 
-*Comuni:*Bottighofen, Gottlieben, Kreuzlingen, Münsterlingen, Tägerwilen
+Wohlen
 
-*Comuni esteri:*Allensbach, Konstanz, Universitätsstadt, Reichenau
+Yverdon-les-Bains
 
-## La Chaux‑de‑Fonds – Le Locle
+Zug
 
-*Comuni:*La Chaux‑de‑Fonds, Le Locle, Les Brenets
-
-*Comuni esteri:*Les Fins, Montlebon, Morteau, Villers‑le‑Lac
-
-## Lachen
-
-*Comuni:*Altendorf, Galgenen, Lachen, Reichenburg, Schübelbach, Tuggen, Wangen (SZ)
-
-## Langenthal
-
-*Comune:*Langenthal
-
-## Lausanne
-
-*Comuni:*Aclens, Apples, Assens, Aubonne, Belmont‑sur‑Lausanne, Bercher, Bioley‑Orjulaz, Bottens, Bourg‑en‑Lavaux, Boussens, Bremblens, Bretigny‑sur-Morrens, Buchillon, Bussigny‑près‑Lausanne, Bussy‑Chardonney, Chavannes‑près-Renens, Chavornay, Cheseaux‑sur‑Lausanne, Chexbres, Chigny, Cossonay, Crissier, Cugy (VD), Daillens, Denens, Denges, Echallens, Echandens, Echichens, Eclépens, Ecublens (VD), Epalinges, Etagnières, Etoy, Froideville, Gollion, Jorat‑Menthue, Jorat-Mézières, Jouxtens‑Mézery, La Sarraz, Lausanne, Le Mont‑sur‑Lausanne, Lonay, Lully (VD), Lussy‑sur‑Morges, Lutry, Mex (VD), Montilliez, Montpreveyres, Montricher, Morges, Morrens (VD), Pampigny, Paudex, Penthalaz, Penthaz, Poliez‑Pittet, Prilly, Préverenges, Pully, Renens (VD), Rivaz, Romanel‑sur-Lausanne, Romanel‑sur‑Morges, Saint‑Barthélemy (VD), Saint‑Prex, Saint‑Sulpice (VD), Savigny, Servion, Sullens, Tolochenaz, Villars‑Sainte‑Croix, Villars‑le-Terroir, Villars‑sous‑Yens, Vuarrens, Vufflens‑la‑Ville, Vufflens‑le‑Château, Yens
-
-## Lenzburg
-
-*Comuni:*Holderbank (AG), Hunzenschwil, Lenzburg, Möriken‑Wildegg, Niederlenz, Rupperswil, Schafisheim, Staufen
-
-## Locarno
-
-*Comuni:*Ascona, Avegno Gordevio, Brione sopra Minusio, Centovalli, Cugnasco‑Gerra, Gambarogno, Gordola, Lavertezzo, Locarno, Losone, Maggia, Minusio, Muralto, Orselina, Ronco sopra Ascona, Tenero‑Contra, Terre di Pedemonte
-
-## Lugano
-
-*Comuni:*Agno, Alto Malcantone, Aranno, Bedano, Bedigliora, Bioggio, Bissone, Cademario, Cadempino, Canobbio, Capriasca, Caslano, Collina d’Oro, Comano, Croglio, Cureglia, Curio, Grancia, Gravesano, Lamone, Lugano, Magliaso, Manno, Maroggia, Massagno, Melano, Melide, Mezzovico‑Vira, Monteceneri, Monteggio, Morcote, Muzzano, Neggio, Novaggio, Origlio, Paradiso, Ponte Capriasca, Ponte Tresa, Porza, Pura, Rovio, Savosa, Sorengo, Torricella‑Taverne, Vernate, Vezia, Vico Morcote
-
-*Comuni esteri:*Bene Lario, Cadegliano‑Viconago, Campione d’Italia, Carlazzo, Corrido, Cremenaga, Cugliate‑Fabiasco, Lavena Ponte Tresa, Marchirolo, Porlezza, San Bartolomeo Val Cavargna, Valsolda
-
-## Luzern
-
-*Comuni:*Adligenswil, Buchrain, Dierikon, Ebikon, Emmen, Eschenbach (LU), Gisikon, Hergiswil (NW), Hildisrieden, Honau, Horw, Inwil, Kriens, Küssnacht (SZ), Luzern, Malters, Meggen, Neuenkirch, Rain, Root, Rothenburg, Udligenswil
-
-## Lyss
-
-*Comune:* Lyss
-
-## Martigny
-
-*Comuni:*Martigny, Martigny‑Combe
-
-## Monthey
-
-*Comuni:*Aigle, Bex, Collombey‑Muraz, Massongex, Monthey, Ollon, Troistorrents
-
-## Neuchâtel
-
-*Comuni:*Bevaix, Boudry, Corcelles‑Cormondrèche, Cornaux, Cortaillod, Cressier (NE), Hauterive (NE), La Tène, Le Landeron, Milvignes, Neuchâtel, Peseux, Rochefort, Saint‑Blaise, Val‑de‑Ruz, Valangin
-
-## Olten–Zofingen
-
-*Comuni:*Aarburg, Boningen, Brittnau, Dulliken, Däniken, Egerkingen, Gunzgen, Hägendorf, Härkingen, Kappel (SO), Lostorf, Neuendorf, Niederbuchsiten, Oberbuchsiten, Obergösgen, Oftringen, Olten, Rickenbach (SO), Rothrist, Starrkirch‑Wil, Strengelbach, Trimbach, Wangen bei Olten, Wikon, Winznau, Zofingen
-
-## Rapperswil‑Jona–Rüti
-
-*Comuni:*Dürnten, Eschenbach (SG), Rapperswil‑Jona, Rüti (ZH), Schmerikon, Uznach
-
-## Rheintal
-
-*Comuni:*Altstätten, Au (SG), Balgach, Berneck, Diepoldsau, Eichberg, Marbach (SG), Rebstein, St. Margrethen, Widnau
-
-*Comuni esteri:*Alberschwende, Altach, Bildstein, Bregenz, Dornbirn, Eichenberg, Feldkirch, Frastanz, Fraxern, Fußach, Gaißau, Göfis, Götzis, Hard, Hohenems, Hohenweiler, Höchst, Hörbranz, Kennelbach, Klaus, Koblach, Krumbach, Langenegg, Lauterach, Lingenau, Lochau, Lustenau, Meiningen, Mäder, Rankweil, Röthis, Satteins, Schwarzach, Sulz, Sulzberg, Viktorsberg, Weiler, Wolfurt, Zwischenwasser
-
-## Sarnen
-
-*Comune:* Sarnen
-
-## Schaffhausen
-
-*Comuni:*Beringen, Büttenhardt, Dachsen, Dörflingen, Feuerthalen, Flurlingen, Laufen‑Uhwiesen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall, Schaffhausen, Siblingen, Stetten (SH), Thayngen
-
-*Comune estere:*Büsingen am Hochrhein
-
-## Schwyz
-
-*Comuni:*Ingenbohl, Schwyz, Steinen
-
-## Sierre
-
-*Comuni:*Chalais, Chippis, Crans-Montana, Miège, Sierre, Venthône, Veyras
-
-## Sion
-
-*Comuni:*Arbaz, Ardon, Ayent, Conthey, Grimisuat, Grône, Saint‑Léonard, Savièse, Sion, Vex, Veysonnaz, Vétroz
-
-## Solothurn
-
-*Comuni:*Balm bei Günsberg, Bellach, Biberist, Deitingen, Derendingen, Feldbrunnen‑St. Niklaus, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf, Kriegstetten, Langendorf, Lohn‑Ammannsegg, Lommiswil, Luterbach, Oberdorf (SO), Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Solothurn, Subingen, Zielebach, Zuchwil
-
-## St. Gallen
-
-*Comuni:*Andwil (SG), Berg (SG), Eggersriet, Flawil, Gaiserwald, Gossau (SG), Herisau, Mörschwil, Roggwil (TG), Speicher, St. Gallen, Teufen (AR), Untereggen, Waldstatt, Wittenbach
-
-## St.Moritz
-
-*Comuni:*Bever, Celerina/Schlarigna, La Punt‑Chamues‑ch, Pontresina, Samedan, Sils im Engadin/Segl, Silvaplana, St. Moritz
-
-## Stans
-
-*Comuni:*Beckenried, Buochs, Ennetbürgen, Ennetmoos, Oberdorf (NW), Stans, Stansstad
-
-## Stein
-
-*Comuni:*Münchwilen (AG), Stein (AG), Wallbach
-
-*Comune estere:*Bad Säckingen
-
-## Thun
-
-*Comuni:*Heimberg, Hilterfingen, Oberhofen am Thunersee, Seftigen, Spiez, Steffisburg, Thierachern, Thun, Uetendorf
-
-## Vevey–Montreux
-
-*Comuni:*Attalens, Blonay, Bossonnens, Chardonne, Châtel‑Saint‑Denis, Corseaux, Corsier‑sur‑Vevey, Jongny, La Tour‑de‑Peilz, Montreux, Noville, Remaufens, Rennaz, Saint‑Légier‑La Chiésaz, Vevey, Veytaux, Villeneuve (VD)
-
-## Wil
-
-*Comuni:*Eschlikon, Jonschwil, Münchwilen (TG), Oberbüren, Oberuzwil, Rickenbach (TG), Sirnach, Uzwil, Wil (SG), Wilen (TG), Zuzwil (SG)
-
-## Winterthur
-
-*Comuni:*Dinhard, Elgg, Elsau, Henggart, Hettlingen, Neftenbach, Rickenbach (ZH), Seuzach, Wiesendangen, Winterthur, Zell (ZH)
-
-## Wohlen
-
-*Comuni:*Villmergen, Waltenschwil, Wohlen (AG)
-
-## Yverdon‑les‑Bains
-
-*Comuni:*Chamblon, Cheseaux‑Noréaz, Grandson, Montagny‑près‑Yverdon, Treycovagnes, Valeyres‑sous‑Montagny, Yverdon‑les‑Bains, Yvonand
-
-## Zug
-
-*Comuni:*Arth, Baar, Cham, Hünenberg, Knonau, Meierskappel, Neuheim, Oberrüti, Oberägeri, Risch, Steinhausen, Unterägeri, Walchwil, Zug
-
-## Zürich
-
-*Comuni:*Adliswil, Aesch (ZH), Aeugst am Albis, Affoltern am Albis, Arni (AG), Bachenbülach, Bassersdorf, Bellikon, Bergdietikon, Berikon, Birmensdorf (ZH), Bonstetten, Boppelsen, Bremgarten (AG), Brütten, Bubikon, Buchberg, Buchs (ZH), Bäretswil, Bülach, Dielsdorf, Dietikon, Dietlikon, Dällikon, Dänikon, Dättlikon, Dübendorf, Egg, Eggenwil, Eglisau, Ehrendingen, Embrach, Erlenbach (ZH), Fehraltorf, Feusisberg, Fischbach‑Göslikon, Freienbach, Freienstein‑Teufen, Fällanden, Geroldswil, Glattfelden, Gossau (ZH), Greifensee, Grüningen, Hausen am Albis, Hedingen, Herrliberg, Hinwil, Hittnau, Hochfelden, Hombrechtikon, Horgen, Höri, Hüntwangen, Hüttikon, Illnau‑Effretikon, Islisberg, Jonen, Kaiserstuhl, Kappel am Albis, Kilchberg (ZH), Killwangen, Kloten, Künten, Küsnacht (ZH), Langnau am Albis, Lindau, Lufingen, Maschwanden, Maur, Meilen, Mettmenstetten, Männedorf, Mönchaltorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Nürensdorf, Oberembrach, Oberengstringen, Oberglatt, Oberlunkhofen, Oberrieden, Oberweningen, Oberwil‑Lieli, Obfelden, Oetwil am See, Oetwil an der Limmat, Opfikon, Otelfingen, Ottenbach, Pfungen, Pfäffikon, Rafz, Regensberg, Regensdorf, Remetschwil, Richterswil, Rifferswil, Rorbas, Rottenschwil, Rudolfstetten‑Friedlisberg, Russikon, Rümlang, Rüschlikon, Schleinikon, Schlieren, Schneisingen, Schwerzenbach, Schöfflisdorf, Seegräben, Spreitenbach, Stadel, Stallikon, Steinmaur, Stäfa, Thalwil, Uetikon am See, Uitikon, Unterengstringen, Unterlunkhofen, Urdorf, Uster, Volketswil, Wallisellen, Wangen‑Brüttisellen, Wasterkingen, Weiach, Weiningen (ZH), Weisslingen, Wettswil am Albis, Wetzikon (ZH), Widen, Wil (ZH), Winkel, Wollerau, Wädenswil, Würenlos, Zollikon, Zufikon, Zumikon, Zürich
+Zürich
 
 Allegato 5
 
@@ -990,26 +856,25 @@ Allegato 6
 [^16]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^17]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^18]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^19]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^20]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^21]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^22]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^23]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^24]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
-[^25]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^26]: RS 742.101
-[^27]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
-[^28]: Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
+[^19]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 512).
+[^20]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^21]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^22]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^23]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
+[^24]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^25]: RS 742.101
+[^26]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6801).
+[^27]: Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
+[^28]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^29]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^30]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^31]: RS 725.111
-[^32]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^33]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^34]: RS 725.111
-[^35]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
-[^36]: [RU 1965 1007]
-[^37]: [RU 1987 725 1278, 1996 2243 3393 app. n. 6 lett. a, 1999 2204 n. II 2387 n. I 3]
-[^38]: [RU 1990 695, 1996 3393 app. n. 6 lett. b, 1997 1586, 2004 4623 n. II]
-[^39]: [RU 1985 1967, 1995 1327, 1996 3393 app. n. 6 lett. c]
-[^40]: [RU 1991 2404, 1996 3393 app. n. 6 lett. d, 1997 1599, 2004 4625]
-[^41]: La mod. può essere consultata alla RU 2007 5987.
+[^30]: RS 725.111
+[^31]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^32]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^33]: RS 725.111
+[^34]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
+[^35]: [RU 1965 1007]
+[^36]: [RU 1987 725 1278, 1996 2243 3393 app. n. 6 lett. a, 1999 2204 n. II 2387 n. I 3]
+[^37]: [RU 1990 695, 1996 3393 app. n. 6 lett. b, 1997 1586, 2004 4623 n. II]
+[^38]: [RU 1985 1967, 1995 1327, 1996 3393 app. n. 6 lett. c]
+[^39]: [RU 1991 2404, 1996 3393 app. n. 6 lett. d, 1997 1599, 2004 4625]
+[^40]: La mod. può essere consultata alla RU 2007 5987.
