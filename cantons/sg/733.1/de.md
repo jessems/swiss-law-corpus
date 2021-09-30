@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "733.1"
 title: "Immobilienverordnung"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/733.1/versions/2059/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/733.1/versions/3243/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17265"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Immobilienverordnung
 
 (ImmoV)
 
-vom 15.12.2015 (Stand 01.02.2016)
+vom 15.12.2015 (Stand 01.10.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -56,7 +56,7 @@ als Verordnung:[^1]
 
 ###### Art. 4 Zuständigkeit
 
-<sup>1</sup> Das Baudepartement ist zuständiges Departement für das Immobilienmanagement, soweit dieser Erlass nichts anderes bestimmt.
+<sup>1</sup> Das Bau- und Umweltdepartement ist zuständiges Departement für das Immobilienmanagement, soweit dieser Erlass nichts anderes bestimmt.\*
 
 <sup>2</sup> Die Regierung ist zuständig für den Beschluss über Immobilienstandards, insbesondere Flächen-, Bau- und Bewirtschaftungsstandards.
 
@@ -163,7 +163,7 @@ als Verordnung:[^1]
 - a) bei Vorhaben zur Deckung des Erhaltungsbedarfs unter Federführung des Hochbauamtes mit Einbezug des betroffenen Departementes, der Staatskanzlei oder der Gerichte;
 - b) bei Vorhaben zur Deckung des Nutzerbedarfs unter Federführung des betroffenen Departementes, der Staatskanzlei oder der Gerichte mit Unterstützung durch das Hochbauamt.
 
-<sup>2</sup> Die Projektskizze bedarf der Genehmigung durch die Regierung. Im Rahmen der Genehmigung beauftragt die Regierung das Baudepartement mit der Ausarbeitung einer Projektdefinition und bestellt einen Lenkungsausschuss.
+<sup>2</sup> Die Projektskizze bedarf der Genehmigung durch die Regierung. Im Rahmen der Genehmigung beauftragt die Regierung das Bau- und Umweltdepartement mit der Ausarbeitung einer Projektdefinition und bestellt einen Lenkungsausschuss.\*
 
 <sup>3</sup> Art. 11 dieses Erlasses wird sachgemäss angewendet.
 
@@ -221,7 +221,7 @@ als Verordnung:[^1]
 
 ###### Art. 23 Erarbeitung
 
-<sup>1</sup> Das Baudepartement erarbeitet zuhanden der zuständigen Stellen:
+<sup>1</sup> Das Bau- und Umweltdepartement erarbeitet zuhanden der zuständigen Stellen:\*
 
 - a) die Entwürfe von Kreditbeschlüssen zu priorisierten Vorhaben, die im Hochbautenprogramm enthalten sind und für die noch kein Kreditbeschluss vorliegt;
 - b) im Rahmen des Budgets die Entwürfe von Kreditbeschlüssen zu Kleinvorhaben.
@@ -254,9 +254,9 @@ als Verordnung:[^1]
 
 ###### Art. 26 Zuständigkeit
 
-<sup>1</sup> Die Regierung beschliesst auf Antrag des Baudepartementes den Kauf von Immobilien.
+<sup>1</sup> Die Regierung beschliesst auf Antrag des Bau- und Umweltdepartementes den Kauf von Immobilien.\*
 
-<sup>2</sup> Das Baudepartement sorgt für den Vollzug des Kaufvertrags.
+<sup>2</sup> Das Bau- und Umweltdepartement sorgt für den Vollzug des Kaufvertrags.\*
 
 ## (3.3.) 3. Vermietung und Anmietung
 
@@ -344,7 +344,7 @@ als Verordnung:[^1]
 - b) Kündigung;
 - c) Rückbau.
 
-<sup>2</sup> Die Regierung entscheidet vorbehältlich von Abs. 3 dieser Bestimmung über Verwertungsmassnahmen. Das Baudepartement ist für die Planung, Budgetierung und Realisierung zuständig.
+<sup>2</sup> Die Regierung entscheidet vorbehältlich von Abs. 3 dieser Bestimmung über Verwertungsmassnahmen. Das Bau- und Umweltdepartement ist für die Planung, Budgetierung und Realisierung zuständig.\*
 
 <sup>3</sup> Das Hochbauamt ist für die Kündigung von Verträgen zur Anmietung von Immobilien zuständig.
 
@@ -405,12 +405,24 @@ nGS 2016-033
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2016-033 | 15.12.2015 | 01.02.2016 |
+| Art. 4, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 16, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 23, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 26, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 26, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 37, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 15.12.2015 | 01.02.2016 | Erlass | Grunderlass | 2016-033 |
+| 29.06.2021 | 01.10.2021 | Art. 4, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 16, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 23, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 26, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 26, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 37, Abs. 2 | geändert | 2021-066 |
 
 [^1]: Abgekürzt ImmoV. Im Amtsblatt veröffentlicht am 18. Januar 2016, ABl 2016, 104 ff.; in Vollzug ab 1. Februar 2016.
 [^2]: sGS 732.1.
