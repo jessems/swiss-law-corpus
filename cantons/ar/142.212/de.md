@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/191422/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 1. Januar 2017)
+vom 20. November 2007 (Stand 1. Oktober 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
@@ -95,7 +95,8 @@ besondere Sorgfalt bei der Besetzung der vorgesetzten Stelle;
 Unterstützung und Förderung des Angebots von Ausbildungsplätzen;
 Berücksichtigung und Unterstützung der Übernahme von Verantwortung in Familie und Gesellschaft;
 Gleichbehandlung von Frauen und Männern;
-Schutz der Gesundheit der Angestellten sowie Förderung der Arbeitssicherheit und der Gesundheitsprävention;
+Schutz der Gesundheit der Angestellten sowie Förderung der
+Arbeitssicherheit und der Gesundheitsprävention;
 Treffen von Vorkehrungen zum Schutz vor Diskriminierung und sexueller Belästigung am Arbeitsplatz.
 Sozialpartnerkonferenz
 a) Zusammensetzung *
@@ -162,8 +163,9 @@ h)
 RAV.
 2
 
-Soweit keine abweichende Regelung besteht, erfolgen Anstellung und Kündigung von Angestellten der Departemente durch die Vorsteherin oder den
-Vorsteher des Departements. *
+Soweit keine abweichende Regelung besteht, erfolgen Anstellung und
+Kündigung von Angestellten der Departemente durch die Vorsteherin oder
+den Vorsteher des Departements. *
 Art. 7a *
 
 Aufgabendelegation
@@ -345,7 +347,8 @@ fest. Er teilt den Entscheid sowie den angepassten Lohn spätestens
 einen Monat vor Schuljahresbeginn der oder dem Lehrenden schriftlich mit. Die Bandbreite beträgt unabhängig vom Beschäftigungsgrad
 maximal:
 1.
-Vier Lektionen für Lehrende, die nach Anhang 3 bei einem vollen Pensum 23 oder 25 Wochenlektionen unterrichten;
+Vier Lektionen für Lehrende, die nach Anhang 3 bei einem
+vollen Pensum 23 oder 25 Wochenlektionen unterrichten;
 2.
 Sechs Lektionen für Lehrende, die nach Anhang 3 bei einem
 vollen Pensum 29 Wochenlektionen unterrichten;
@@ -509,8 +512,9 @@ a) Im Allgemeinen *
 
 1
 
-Die individuelle Ausbildung ist notwendig für die Ausübung einer bestimmten Funktion. Sie wird gemeinsam mit der oder dem Angestellten, der Anstellungsbehörde und in Absprache mit dem Personalamt vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet die Kostenübernahme durch
-den Kanton sowie die Rückzahlungspflicht der oder des Angestellten. *
+Die individuelle Ausbildung ist notwendig für die Ausübung einer bestimmten Funktion. Sie wird gemeinsam mit der oder dem Angestellten, der Anstellungsbehörde und in Absprache mit dem Personalamt vereinbart und
+schriftlich festgehalten. Die Vereinbarung beinhaltet die Kostenübernahme
+durch den Kanton sowie die Rückzahlungspflicht der oder des Angestellten. *
 2
 
 Fortbildung ist obligatorisch und der Kanton trägt die Kosten. Es besteht
@@ -535,7 +539,6 @@ b)
 
 im ersten Jahr nach Abschluss der Aus- oder Weiterbildung zu 3/3;
 im zweiten Jahr nach Abschluss der Aus- oder Weiterbildung zu 2/3;
-
 9
 
 142.212
@@ -634,15 +637,15 @@ c) Erfassung der Arbeitszeit
 
 1
 
-Die Angestellten erfassen ihre Arbeitszeit. Die vorgesetzte Stelle überwacht
-die Arbeitszeiterfassung (Art. 8).
+Die Angestellten erfassen ihre Arbeitszeit. Die vorgesetzte Stelle überwacht die Arbeitszeiterfassung (Art. 8).
 Art. 30
 
 d) Arbeitszeitmodelle
 
 1
 
-Die zulässigen Arbeitszeitmodelle oder die Einzelheiten zur Arbeitszeit werden geregelt im:
+Die zulässigen Arbeitszeitmodelle oder die Einzelheiten zur Arbeitszeit
+werden geregelt im:
 a)
 Anhang 1 für die kantonale Verwaltung;
 b)–c) * …
@@ -660,9 +663,8 @@ e) Vertrauensarbeitszeit *
 
 1
 
-Angestellte mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit
-befreit. Sie bestimmen aufgrund der ihnen übertragenen Aufgaben selbst
-über Umfang und Lage der Arbeitszeit. *
+Angestellte mit Vertrauensarbeitszeit sind von der Erfassung der Arbeitszeit befreit. Sie bestimmen aufgrund der ihnen übertragenen Aufgaben
+selbst über Umfang und Lage der Arbeitszeit. *
 2
 
 Kaderangestellte mit Vertrauensarbeitszeit sind: *
@@ -681,8 +683,42 @@ Leiterinnen und Leiter von unselbständigen Anstalten und Betrieben.
 
 Für Abteilungsleiterinnen und Abteilungsleiter, stellvertretende Departementssekretärinnen und Departementssekretäre sowie Prorektorinnen und
 Prorektoren kann Vertrauensarbeitszeit im Arbeitsvertrag vereinbart werden. *
+Art. 31a * Homeoffice
+1
+
+Angestellte können ihre Arbeitspflicht mit Bewilligung der Anstellungsbehörde im Homeoffice erfüllen, sofern
+a)
+b)
+c)
+d)
+
+sie die notwendigen persönlichen Voraussetzungen mitbringen,
+die betreffenden Aufgaben fürs Homeoffice geeignet sind,
+die betrieblichen Gegebenheiten die Arbeit im Homeoffice zulassen
+und
+der Arbeitsplatz im Homeoffice den betrieblichen Anforderungen entspricht.
+
+2
+
+Auf die Ermöglichung von Homeoffice besteht kein Rechtsanspruch. Die
+Anstellungsbehörde kann die Bewilligung jederzeit widerrufen.
+3
+
+Die Nutzung privater Infrastruktur für das Homeoffice wird nicht entschädigt. Vorbehalten bleiben abweichende Regelungen, wenn kein fester
+Arbeitsplatz zur Verfügung steht.
+4
+
+Das Personalamt erlässt Richtlinien zum Homeoffice in der kantonalen
+Verwaltung. Die betroffenen Anstellungsbehörden sind vorgängig anzuhören.
+
+12
+
+Ausserrhodische Gesetzessammlung
+
 Art. 32
 1
+
+142.212
 
 Meldepflichten *
 
@@ -707,20 +743,15 @@ Art. 32a * Ärztliches Zeugnis
 1
 
 Dauert eine krankheits- oder unfallbedingte Arbeitsverhinderung länger als
-drei Arbeitstage, ist in der Regel ein ärztliches Zeugnis zu verlangen; in jedem Fall aber, wenn die Arbeitsverhinderung länger als fünf Arbeitstage dauert.
+drei Arbeitstage, ist in der Regel ein ärztliches Zeugnis zu verlangen; in jedem Fall aber, wenn die Arbeitsverhinderung länger als fünf Arbeitstage
+dauert.
 Art. 33
-1
 
 Vertrauensärztliche Untersuchung *
 
+1
+
 Die Vertrauensärztin oder der Vertrauensarzt ist gegenüber dem Personalamt im notwendigen Umfang vom Arztgeheimnis befreit.
-
-12
-
-Ausserrhodische Gesetzessammlung
-
-142.212
-
 Art. 33a * Gesundheitsmanagement
 1
 
@@ -734,6 +765,13 @@ Art. 33b * Case Management
 
 Das Departement Finanzen stellt sicher, dass für Angestellte mit gesundheitlichen Beeinträchtigungen ein Case Management zur Verfügung steht.
 Es kann zu diesem Zweck Leistungsvereinbarungen mit Dritten abschliessen.
+
+13
+
+142.212
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Das Case Management leistet Unterstützung und Beratung im Sozial-, Gesundheits- und Versicherungsbereich. Es orientiert sich dabei an fachlichen
@@ -765,13 +803,6 @@ alle Nebentätigkeiten, mit denen ein Nebenerwerb erzielt wird.
 2
 
 Bei Ausübung eines öffentlichen Amtes wird in der Regel ein bezahlter Urlaub bis maximal 10 Arbeitstage pro Kalenderjahr gewährt. Für die Festlegung der Dauer des Urlaubes sowie für den entsprechenden Besoldungsanspruch sind die effektive zeitliche Beanspruchung und die Höhe der Entschädigung, die der Amtsperson ausgerichtet wird, zu berücksichtigen. Zusätzliche Urlaubstage für öffentliche Ämter werden nicht besoldet.
-
-13
-
-142.212
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Bei Nebentätigkeiten ist die nicht geleistete Arbeitszeit vollumfänglich zu
@@ -790,15 +821,21 @@ Gehör zu gewähren.
 …*
 
 Art. 35
+1
 
 Besondere Verpflichtungen *
 
-1
-
 Ist im Arbeitsvertrag die besondere Pflicht der Verwendung bestimmter Geräte, Arbeitskleider oder Sicherheitsvorrichtungen vorgesehen, so ist der
 Arbeitgeber für deren zur Verfügungstellung und Instandhaltung zuständig.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
 Art. 36
 1
+
+142.212
 
 Einschränkung des Streikrechts *
 
@@ -827,13 +864,6 @@ dem Kanton übertragen ist. *
 
 Die Anstellungsbehörden, das Personalamt, das Amt für Finanzen und die
 für den technischen Support zuständigen Stellen haben Zugriff auf das Personalinformationssystem, soweit es für die Erfüllung ihrer Aufgaben notwendig ist. Sie sind für den Schutz der Daten verantwortlich. *
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-142.212
-
 Art. 37a * Personaldossier
 1
 
@@ -849,6 +879,12 @@ ist. Vorbehalten bleiben die Bestimmungen des Archivgesetzes.
 3
 
 Das Personaldossier kann zum Zweck der Personal-, Lohn- und Versicherungsbewirtschaftung im Personalinformationssystem bearbeitet werden. Es ist vor unberechtigtem Zugriff zu schützen.
+
+15
+
+142.212
+
+Ausserrhodische Gesetzessammlung
 
 VIII. Massnahmen bei ungenügender Leistung oder
 Pflichtverletzung *
@@ -871,17 +907,10 @@ Zur Beilegung von Streitigkeiten aus dem Arbeitsverhältnis können die Beteilig
 
 Haben sich die Beteiligten über Durchführung und Person verständigt, organisiert das Personalamt das weitere Verfahren. Das Ergebnis des Verfahrens ist schriftlich festzuhalten.
 
-15
-
-142.212
-
-Ausserrhodische Gesetzessammlung
-
 …*
+Art. 39 *
 
 (9.)
-
-Art. 39 *
 
 …
 
@@ -904,8 +933,14 @@ und informiert die Anstellungsbehörde. *
 
 Die Anstellungsbehörde legt das Weitere nach Art. 43 Abs. 1 lit. a-e fest
 und teilt es der oder dem Angestellten schriftlich mit. *
+16
+
+Ausserrhodische Gesetzessammlung
+
 Art. 43
 1
+
+142.212
 
 Kündigung durch die Anstellungsbehörde *
 
@@ -935,26 +970,20 @@ g)
 …*
 
 Art. 44
-1
 
 Kündigungstermin für kantonale Lehr- und Fachpersonen *
 
+1
+
 Für kantonale Lehr- und Fachpersonen gilt als Kündigungstermin das Semesterende.
-16
-
-Ausserrhodische Gesetzessammlung
-
 Art. 45
-
-142.212
 
 Sozialplan *
 
 1
 
-Eine erhebliche Zahl von Kündigungen liegt vor, wenn innerhalb von 60 Kalendertagen 10 Angestellten aus dem gleichen Grund gekündigt werden.
-Ausgenommen sind Kündigungen, die aus personenbezogenen Gründen
-ausgesprochen wurden.
+Eine erhebliche Zahl von Kündigungen liegt vor, wenn innerhalb von
+60 Kalendertagen 10 Angestellten aus dem gleichen Grund gekündigt werden. Ausgenommen sind Kündigungen, die aus personenbezogenen Gründen ausgesprochen wurden.
 2
 
 Der Regierungsrat erlässt in Zusammenarbeit mit der Vertretung der Angestellten einen Mustersozialplan.
@@ -968,6 +997,12 @@ Ein grundloses Nichtantreten oder Verlassen des Arbeitsplatzes durch die
 oder den Angestellten ist von der vorgesetzten Stelle in jedem Fall innert
 nützlicher Frist an die Anstellungsbehörde und das Personalamt zu melden. *
 
+17
+
+142.212
+
+Ausserrhodische Gesetzessammlung
+
 XI. Schlussbestimmungen
 Art. 47
 
@@ -978,8 +1013,8 @@ Pensionierung *
 
 1
 
-Angestellte des Kantons, die bis zum 31. Dezember 2010 das 63. Altersjahr vollenden und mit der Vollendung des 63. Altersjahres in den Ruhestand
-treten wollen, haben dies dem Arbeitgeber sechs Monate im Voraus mitzuteilen; vorbehalten bleibt Absatz 2.
+Angestellte des Kantons, die bis zum 31. Dezember 2010 das 63. Altersjahr vollenden und mit der Vollendung des 63. Altersjahres in den Ruhestand treten wollen, haben dies dem Arbeitgeber sechs Monate im Voraus
+mitzuteilen; vorbehalten bleibt Absatz 2.
 2
 
 Angestellte des Kantons, die bis zum 31. Juli 2008 in den Ruhestand treten
@@ -993,13 +1028,6 @@ Art. 47a * Übergangsbestimmung betreffend Vertrauensarbeitszeit
 
 Für Angestellte nach Art. 31 Abs. 2, die bis anhin noch keine Vertrauensarbeitszeit leisteten, sind die Arbeitsverträge unter Einhaltung der Kündigungsfrist bis zum 30. September 2017 anzupassen. Überzeitsaldi sind vorgängig
 zu kompensieren. Abgeltungen sind nicht möglich.
-
-17
-
-142.212
-
-Ausserrhodische Gesetzessammlung
-
 Art. 48
 1
 
@@ -1576,6 +1604,7 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+07.09.2021
 
 Inkrafttreten
 01.01.2017
@@ -1593,6 +1622,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.10.2021
 
 Element
 Art. 40
@@ -1610,6 +1640,7 @@ Art. 47
 Art. 47a
 Anhang 1
 Anhang 2
+Art. 31a
 
 Änderung
 aufgehoben
@@ -1627,6 +1658,7 @@ Titel geändert
 eingefügt
 Inhalt geändert
 aufgehoben
+eingefügt
 
 142.212
 Lf. Nr. / Abl.
@@ -1645,6 +1677,7 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
+1436 / 10.09.2021
 
 21
 
@@ -1940,6 +1973,7 @@ Art. 31 Abs. 2, b)
 Art. 31 Abs. 2, c)
 Art. 31 Abs. 2, d)
 Art. 31 Abs. 3
+Art. 31a
 Art. 32
 Art. 32 Abs. 1, e)
 Art. 32 Abs. 1, f)
@@ -1966,7 +2000,6 @@ Art. 38 Abs. 2
 Art. 38a
 Titel 9.
 Art. 39
-Art. 40
 
 Beschluss
 06.12.2016
@@ -1996,7 +2029,7 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
-06.12.2016
+07.09.2021
 06.12.2016
 06.12.2016
 06.12.2016
@@ -2052,7 +2085,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
+01.10.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2108,6 +2141,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -2132,7 +2166,6 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -2165,7 +2198,7 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
-1326 / 2016, S. 1621
+1436 / 10.09.2021
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
@@ -2197,6 +2230,7 @@ Lf. Nr. / Abl.
 
 142.212
 Element
+Art. 40
 Art. 41
 Art. 42 Abs. 1
 Art. 42 Abs. 2
@@ -2232,9 +2266,11 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+06.12.2016
 09.12.2014
 
 Inkrafttreten
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2253,6 +2289,7 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
 geändert
 geändert
 Titel geändert
@@ -2269,6 +2306,7 @@ aufgehoben
 aufgehoben
 
 Lf. Nr. / Abl.
+1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
