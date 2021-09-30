@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.110"
 title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191191/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5104"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BaB 152.110
 
 Ausführungsbestimmungen zur Geschäftsordnung des
 Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Oktober 2020)
+Vom 9. September 1986 (Stand 1. Oktober 2021)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 42 seiner Geschäftsordnung vom 9. September 1986 1) folgende Ausführungsbestimmungen:
 
@@ -125,7 +125,8 @@ Der Anspruch auf das Sitzungsgeld entfällt für Mitglieder, die bei Namensaufru
 nicht anwesend waren oder nicht innerhalb einer Viertelstunde nach Eröffnung der Sitzung eingetroffen sind, sowie für Mitglieder, die bei einem Namensaufruf gemäss § 10 Abs. 2 der Geschäftsordnung
 nicht anwesend sind.
 3
-Dauert eine Sitzung länger als 2 Stunden, wird das Sitzungsgeld um 50% erhöht. 8)
+Dauert eine Sitzung länger als zwei Stunden, wird für jede weitere angebrochene Stunde ein Sitzungsgeld von CHF 50 ausgerichtet. Auf dieses Sitzungsgeld erhält die Präsidentin oder der Präsident
+einen Zuschlag von 50 %. 8)
 4
 Die Mitglieder des Bürgergemeinderates und der von ihm gewählten Kommissionen erhalten pro
 Jahr einen Grundbetrag von CHF 300. 9)
@@ -154,16 +155,6 @@ Den Vertretern der Medien wird die Berichterstattung über die Verhandlungen des
 gewährt werden, regelt das Büro.
 1
 
-II. Behandlung der Geschäfte
-§ 11
-
-Versand der Berichte
-
-Die Berichte und Anträge des Bürgerrates und der Kommissionen müssen mindestens zehn Tage vor
-ihrer Behandlung an die Mitglieder des Bürgergemeinderates versandt werden. In dringenden Fällen
-kann der Bürgergemeinderat mit einer Mehrheit von zwei Dritteln der Stimmen auch dann die Behandlung eines Geschäftes beschliessen, wenn diese Frist nicht eingehalten worden ist.
-1
-
 4)
 5)
 6)
@@ -175,7 +166,7 @@ Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
 Eingefügt am 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
 Eingefügt am 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
 § 7 Abs. 1 in der Fassung des BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
-§ 7 Abs. 3 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
+Fassung vom 22. Juni 2021, in Kraft seit 1. Oktober 2021 (KB 26.06.2021)
 § 7 Abs. 4 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013). Ziff. II des BGB enthält folgende Übergangsbestimmung: Die
 Ausrichtung des Grundbetrags erfolgt erstmals für das Kalenderjahr 2012.
 
@@ -183,9 +174,19 @@ Ausrichtung des Grundbetrags erfolgt erstmals für das Kalenderjahr 2012.
 
 Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
 
-§ 12
-
 BaB 152.110
+
+II. Behandlung der Geschäfte
+§ 11
+
+Versand der Berichte
+
+Die Berichte und Anträge des Bürgerrates und der Kommissionen müssen mindestens zehn Tage vor
+ihrer Behandlung an die Mitglieder des Bürgergemeinderates versandt werden. In dringenden Fällen
+kann der Bürgergemeinderat mit einer Mehrheit von zwei Dritteln der Stimmen auch dann die Behandlung eines Geschäftes beschliessen, wenn diese Frist nicht eingehalten worden ist.
+1
+
+§ 12
 
 Beratung
 
@@ -249,7 +250,13 @@ Die Mitglieder des Bürgerrates sind, soweit keine besonderen Regelungen gelten,
 des Bürgergemeinderates bezüglich Worterteilung, Antragstellung und Redezeit gleichgestellt.
 1
 
+3
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
 § 19
+
+BaB 152.110
 
 Stimmabgabe
 
@@ -264,13 +271,7 @@ Schlussabstimmungen über Vorlagen sowie Abstimmungen über Bürgeraufnahmen sin
 durch Abmehrung durchzuführen.
 1
 
-3
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
 § 20
-
-BaB 152.110
 
 Wahlen
 
@@ -325,15 +326,6 @@ Auftrag
 Ein Auftrag ist schriftlich einzureichen.
 Wird der Auftrag mindestens 20 Tage vor einer Sitzung eingereicht, so wird er in dieser Sitzung behandelt. Er ist gemäss § 3 auf die vorgeschlagene Tagesordnung zu setzen und sein Wortlaut binnen
 der Frist von § 11 den Mitgliedern des Bürgergemeinderates zur Kenntnis zu bringen.
-3
-Wird der Auftrag später oder während einer Sitzung eingereicht, so gibt der Präsident/die Präsidentin
-dem Plenum unverzüglich Kenntnis vom Wortlaut des Auftrags. Die Behandlung erfolgt in der folgenden Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der Stimmen Behandlung in der gleichen Sitzung beschliessen.
-4
-Nach der Einreichung darf ein Auftrag materiell nicht mehr abgeändert werden. Zieht ihn der Erstunterzeichner vor oder während der Beratung zurück, so kann er von einem andern Ratsmitglied aufgenommen werden.
-5
-Eine Diskussion findet nur statt, wenn der Auftrag bestritten ist. Nach einer Diskussion hat der Erst unterzeichner bzw. das vom Büro oder einer Kommission zur Vertretung des Auftrags bestimmte Mitglied das Schlusswort.
-6
-Der Auftrag ist erledigt, wenn er vom Bürgergemeinderat abgeschrieben worden ist.
 1
 2
 
@@ -345,9 +337,19 @@ Der Auftrag ist erledigt, wenn er vom Bürgergemeinderat abgeschrieben worden is
 
 Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
 
-§ 25
-
 BaB 152.110
+
+Wird der Auftrag später oder während einer Sitzung eingereicht, so gibt der Präsident/die Präsidentin
+dem Plenum unverzüglich Kenntnis vom Wortlaut des Auftrags. Die Behandlung erfolgt in der folgenden Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der Stimmen Behandlung in der gleichen Sitzung beschliessen.
+4
+Nach der Einreichung darf ein Auftrag materiell nicht mehr abgeändert werden. Zieht ihn der Erstunterzeichner vor oder während der Beratung zurück, so kann er von einem andern Ratsmitglied aufgenommen werden.
+5
+Eine Diskussion findet nur statt, wenn der Auftrag bestritten ist. Nach einer Diskussion hat der Erst unterzeichner bzw. das vom Büro oder einer Kommission zur Vertretung des Auftrags bestimmte Mitglied das Schlusswort.
+6
+Der Auftrag ist erledigt, wenn er vom Bürgergemeinderat abgeschrieben worden ist.
+3
+
+§ 25
 
 Kleine Anfrage
 
@@ -392,6 +394,29 @@ Eine Petition ist zuhanden des Bürgergemeinderates an den Präsidenten/die Prä
 schriftlicher Eingabe zu richten. Dieser/Diese bringt die Petition dem Bürgergemeinderat zur Kenntnis.
 1
 
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+
+Fassung vom 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+§ 26 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+§ 28 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2.
+1993).
+
+5
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
+BaB 152.110
+
 IV. Kommissionen
 § 30
 
@@ -414,30 +439,7 @@ Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
 1
 2
 
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-
-Fassung vom 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
-Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
-§ 26 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 28 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2.
-1993).
-
-5
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
 § 32
-
-BaB 152.110
 
 Teilnahme von Mitgliedern des Bürgerrates
 
@@ -485,7 +487,19 @@ Die Protokolle von ständigen und Spezialkommissionen sind auch den Zentralen Di
 welchen sie eingeladen worden sind. 19)
 1
 
+18)
+19)
+
+§ 32 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+§ 35 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+
+6
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
 § 36
+
+BaB 152.110
 
 Zwischenberichte
 
@@ -500,27 +514,14 @@ Anträge an den Bürgergemeinderat; Berichterstattung
 
 Die Berichte von ständigen und Spezialkommissionen, welche die Anträge der Kommissionen und
 eventuelle Minderheitsanträge samt Abstimmungsergebnissen zu enthalten haben, sind dem Präsidenten/der Präsidentin des Bürgergemeinderates schriftlich einzureichen.
-1
-
-18)
-19)
-
-§ 32 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 35 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-
-6
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
-BaB 152.110
-
+2
 Wenn die Kommission keinen andern Referenten bestimmt, erstattet der Präsident/die Präsidentin
 dem Bürgergemeinderat Bericht. Eine Minderheit von mindestens zwei Kommissionsmitgliedern kann
 einen eigenen Bericht vorlegen und durch einen von ihr bestimmten Referenten vertreten lassen.
 3
 Nur mündliche Berichterstattung ist in dringenden Fällen, sonst mit Zustimmung des Präsidenten/der
 Präsidentin des Bürgergemeinderates, zulässig.
-2
+1
 
 § 38 20)
 
