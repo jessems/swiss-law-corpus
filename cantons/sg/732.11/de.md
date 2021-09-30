@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.11"
 title: "Strassenverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.11/versions/1447/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.11/versions/3241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14924"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassenverordnung
 
 (StrV)
 
-vom 22.11.1988 (Stand 30.10.2007)
+vom 22.11.1988 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -107,7 +107,7 @@ als Verordnung:[^2]
 
 ###### Art. 11\* Kontrolle
 
-<sup>1</sup> Das Baudepartement überprüft:
+<sup>1</sup> Das Bau- und Umweltdepartement überprüft:\*
 
 - a) die Längen der Kantonsstrassen zweiter Klasse innerhalb der Bauzonen;
 - b) die Längen der Geh- und Radwege entlang den Kantonsstrassen.
@@ -149,6 +149,7 @@ nGS 23-82
 | Art. 9 | geändert | 43–39 | 30.10.2007 | *keine Angabe* |
 | Art. 10 | aufgehoben | 43–39 | 30.10.2007 | *keine Angabe* |
 | Art. 11 | geändert | 43–39 | 30.10.2007 | *keine Angabe* |
+| Art. 11, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -162,6 +163,7 @@ nGS 23-82
 | 30.10.2007 | *keine Angabe* | Art. 9 | geändert | 43–39 |
 | 30.10.2007 | *keine Angabe* | Art. 10 | aufgehoben | 43–39 |
 | 30.10.2007 | *keine Angabe* | Art. 11 | geändert | 43–39 |
+| 29.06.2021 | 01.10.2021 | Art. 11, Abs. 1 | geändert | 2021-066 |
 
 [^1]: sGS 732.1.
 [^2]: Abgekürzt StrV. nGS 23–82. Im Amtsblatt veröffentlicht am 5. Dezember 1988, ABl 1988, 2739 ff.; in Vollzug ab 1. Januar 1989.
