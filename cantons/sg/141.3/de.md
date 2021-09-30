@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207810/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. August 2021)
+vom 7. Dezember 1951 (Stand 1. Oktober 2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -123,7 +123,7 @@ b) Departement des Innern;
 c) Bildungsdepartement;
 d) …
 e) Finanzdepartement;
-f) Baudepartement;
+f)* Bau- und Umweltdepartement;
 g) Sicherheits- und Justizdepartement;
 h) Gesundheitsdepartement.
 1
@@ -265,10 +265,10 @@ betreffen. Vorbehalten bleiben die Zuständigkeiten nach der Finanzhaushaltsvero
 
 Art. 25*
 
-Baudepartement
+Bau- und Umweltdepartement*
 
-In den Geschäftskreis des Baudepartementes fallen:
-a) öffentliche Strassen;
+In den Geschäftskreis des Bau- und Umweltdepartementes fallen:*
+a)* öffentliche Strassen und öffentliche Gewässer;
 abis) Orts-, Regional- und kantonale Planung;
 ater) …
 aquater) Geoinformation und Vermessung;
@@ -276,14 +276,13 @@ b) Baupolizei;
 c) Wasserpolizei, Flusskorrektionen und Wildbachverbauungen;
 d) Wasserrecht;
 dbis) Umweltschutz, einschliesslich Gewässerschutz;
+dter)* Energierecht;
 e)* Immobilienmanagement;
-f) Eisenbahnen, Seilbahnen und Skilifte (Konzessionen, Bauvorlagen usw.);
+f)* Eisenbahnen, Seilbahnen und Skilifte, Gewässernutzungsanlagen (Konzessionen, Bauvorlagen usw.);
 g) Verwaltung des Strandbodens an den Seeufern;
 h) Bau und Unterhalt von Schifffahrtsanlagen;
 i) Badanstalten in Bad Ragaz und Pfäfers;
 k) Bergbau;
-l) Arbeitsbeschaffung;
-m)* Enteignungen zugunsten des Kantons;
 1
 
 5
@@ -293,10 +292,13 @@ sGS 831.1.
 5
 
 141.3
+l)* …
+m)* Enteignungen zugunsten des Kantons;
 n)* Energieversorgung und -nutzung;
-o)* Bau und Unterhalt von Flugplätzen;
+o)* …
 p)* Abschluss und Vollzug der Grundbuchgeschäfte für die Regierung und die
-Departemente im Bereich des Finanz- und Verwaltungsvermögens.
+Departemente im Bereich des Finanz- und Verwaltungsvermögens;
+q)* Klima und Nachhaltigkeit.
 Art. 26*
 
 Sicherheits- und Justizdepartement
@@ -330,6 +332,9 @@ k) …
 l)* kantonale Gebäudeversicherung und Feuerschutz.
 1
 
+6
+
+141.3
 Art. 26bis*
 
 Gesundheitsdepartement
@@ -338,11 +343,6 @@ In den Geschäftskreis des Gesundheitsdepartementes fallen:
 a) Spitäler, psychiatrische Kliniken und stationäre Einrichtungen der Suchthilfe;
 b) Kantonsapotheke, Zentrum für Labormedizin;
 c) medizinische Berufe und andere Berufe der Gesundheitspflege;
-1
-
-6
-
-141.3
 d) …
 dbis) medizinische Laboratorien und medizinische Institute;
 dter) Rettungs- und Transportdienste;
@@ -360,6 +360,8 @@ l) Heilmittel, Betäubungsmittel und Gifte;
 m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 n) Gerichtsmedizin;
 o) Krankenversicherung.
+1
+
 Art. 27*
 
 …
@@ -392,13 +394,12 @@ Art. 32*
 
 …
 
-Art. 33*
-
-…
-
 7
 
 141.3
+Art. 33*
+
+…
 
 IV. Staatskanzlei
 Art. 34*
@@ -441,12 +442,6 @@ esepties)* die Unterstützung der Regierung bei der Pflege der Aussenbeziehungen
 und die Koordination der nationalen, interkantonalen, grenzüberschreitenden
 und internationalen Zusammenarbeit des Kantons;
 f)* …
-fbis)*die fachliche Verantwortung für Einführung, Wartung und Pflege für die
-elektronische Geschäftsverwaltung von Departementen, Regierung und
-Kantonsrat. Ausgenommen sind die Zuständigkeiten des Staatsarchivs in der
-Aktenführung und Archivierung;
-fter)* der Postdienst für die Departemente, die Staatskanzlei und die Gerichte;
-g) die Beglaubigung von Unterschriften;
 1
 
 6
@@ -461,6 +456,12 @@ Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
 Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
 
 141.3
+fbis)*die fachliche Verantwortung für Einführung, Wartung und Pflege für die
+elektronische Geschäftsverwaltung von Departementen, Regierung und
+Kantonsrat. Ausgenommen sind die Zuständigkeiten des Staatsarchivs in der
+Aktenführung und Archivierung;
+fter)* der Postdienst für die Departemente, die Staatskanzlei und die Gerichte;
+g) die Beglaubigung von Unterschriften;
 h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
 Art. 36*
 
@@ -541,6 +542,7 @@ Art. 17
 Art. 18
 Art. 19
 Art. 20
+Art. 20, Abs. 1, f)
 Art. 21
 Art. 21, Abs. 1, m)
 Art. 21, Abs. 1, n)
@@ -556,7 +558,6 @@ Art. 23bis
 Art. 23bis
 Art. 24
 Art. 24, Abs. 1, f)
-Art. 24, Abs. 1, l)
 
 10
 
@@ -587,6 +588,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -600,7 +602,6 @@ eingefügt
 aufgehoben
 geändert
 geändert
-aufgehoben
 
 nGS-Fundstelle
 GS 20, 74
@@ -627,6 +628,7 @@ GS 20, 74
 32–38
 32–38
 42–101
+2021-066
 42–101
 2017-023
 2017-023
@@ -642,7 +644,6 @@ GS 20, 74
 33–1
 42–101
 2016-055
-2017-023
 
 Erlassdatum
 07.12.1951
@@ -669,6 +670,7 @@ Erlassdatum
 05.05.1997
 05.05.1997
 30.10.2007
+29.06.2021
 30.10.2007
 14.03.2017
 14.03.2017
@@ -684,7 +686,6 @@ Erlassdatum
 16.12.1997
 30.10.2007
 17.05.2016
-14.03.2017
 
 Vollzugsbeginn
 01.01.1952
@@ -711,6 +712,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2021
 keine Angabe
 01.04.2017
 01.04.2017
@@ -726,10 +728,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.06.2016
-01.04.2017
 
 141.3
 Bestimmung
+Art. 24, Abs. 1, l)
 Art. 24, Abs. 1, n)
 Art. 24, Abs. 1, n)
 Art. 24, Abs. 1, o)
@@ -737,11 +739,20 @@ Art. 24, Abs. 1, p)
 Art. 24, Abs. 1, q)
 Art. 24, Abs. 2
 Art. 25
+Art. 25
+Art. 25, Abs. 1
+Art. 25, Abs. 1, a)
+Art. 25, Abs. 1, dter)
 Art. 25, Abs. 1, e)
+Art. 25, Abs. 1, f)
+Art. 25, Abs. 1, l)
 Art. 25, Abs. 1, m)
 Art. 25, Abs. 1, n)
 Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, o)
 Art. 25, Abs. 1, p)
+Art. 25, Abs. 1, p)
+Art. 25, Abs. 1, q)
 Art. 26
 Art. 26, Abs. 1, d)
 Art. 26, Abs. 1, l)
@@ -763,59 +774,54 @@ Art. 35, Abs. 1, esexies)
 Art. 35, Abs. 1, esepties)
 Art. 35, Abs. 1, f)
 Art. 35, Abs. 1, fbis)
-Art. 35, Abs. 1, fter)
-Art. 36
-Art. 36
-Art. 36, Abs. 1
-Art. 36, Abs. 2
-Art. 36, Abs. 3
-Art. 36bis
-Art. 37
 
 Änderungstyp
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
 aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
 eingefügt
 eingefügt
 geändert
 Artikeltitel geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
+2017-023
 2021-009
 2021-068
 2021-068
@@ -823,11 +829,43 @@ nGS-Fundstelle
 2021-068
 2021-068
 42–101
+2021-066
+
+Erlassdatum
+14.03.2017
+26.01.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+30.10.2007
+29.06.2021
+
+Vollzugsbeginn
+01.04.2017
+01.02.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+keine Angabe
+01.10.2021
+
+2021-066
+2021-066
+2021-066
 2016-033
+2021-066
+2021-066
 2021-009
 2021-009
 2016-033
+2021-066
 2016-033
+2021-066
+2021-066
 46–46
 2016-084
 2016-055
@@ -849,23 +887,20 @@ nGS-Fundstelle
 2020-099
 2020-099
 2017-054
-2020-099
-42–101
-2020-099
 
-Erlassdatum
-26.01.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-30.10.2007
+29.06.2021
+29.06.2021
+29.06.2021
 15.12.2015
+29.06.2021
+29.06.2021
 26.01.2021
 26.01.2021
 15.12.2015
+29.06.2021
 15.12.2015
+29.06.2021
+29.06.2021
 23.11.2010
 06.09.2016
 17.05.2016
@@ -887,23 +922,20 @@ Erlassdatum
 08.12.2020
 08.12.2020
 04.04.2017
-08.12.2020
-30.10.2007
-08.12.2020
 
-Vollzugsbeginn
-01.02.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-keine Angabe
+01.10.2021
+01.10.2021
+01.10.2021
 01.02.2016
+01.10.2021
+01.10.2021
 01.02.2021
 01.02.2021
 01.02.2016
+01.10.2021
 01.02.2016
+01.10.2021
+01.10.2021
 keine Angabe
 01.10.2016
 01.06.2016
@@ -925,6 +957,41 @@ keine Angabe
 01.01.2021
 01.01.2021
 01.01.2018
+
+11
+
+141.3
+Bestimmung
+Art. 35, Abs. 1, fter)
+Art. 36
+Art. 36
+Art. 36, Abs. 1
+Art. 36, Abs. 2
+Art. 36, Abs. 3
+Art. 36bis
+Art. 37
+
+Änderungstyp
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+2020-099
+42–101
+2020-099
+
+Erlassdatum
+08.12.2020
+30.10.2007
+08.12.2020
+
+Vollzugsbeginn
 01.01.2021
 keine Angabe
 01.01.2021
@@ -947,9 +1014,70 @@ keine Angabe
 01.10.2014
 keine Angabe
 
-11
+Änderungstyp
+Grunderlass
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 
-141.3
+nGS-Fundstelle
+GS 20, 74
+7, 57
+9, 881
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32-38
+33–1
+33–1
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 07.12.1951
@@ -982,18 +1110,6 @@ Erlassdatum
 05.05.1997
 16.12.1997
 16.12.1997
-16.12.1997
-16.12.1997
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-25.08.2009
-25.08.2009
-23.11.2010
 
 12
 
@@ -1028,18 +1144,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.09.2009
-01.09.2009
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1072,109 +1176,21 @@ Art. 33
 Art. 37
 Erlasstitel
 Ingress
-Gliederungstitel 2.
-Art. 23bis
-Art. 20
-Art. 21
-Art. 23
-Art. 24
-Art. 25
-Art. 28
-Art. 36
-Art. 34
-Art. 35
-Art. 26
-
-Änderungstyp
-Grunderlass
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-GS 20, 74
-7, 57
-9, 881
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32-38
-33–1
-33–1
-33–1
-33–1
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-44–100
-44–100
-46–46
 
 141.3
 Erlassdatum
+16.12.1997
+16.12.1997
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+25.08.2009
+25.08.2009
+23.11.2010
 14.12.2010
 21.06.2011
 11.12.2012
@@ -1206,6 +1222,18 @@ Erlassdatum
 Vollzugsbeginn
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.09.2009
+01.09.2009
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.10.2014
@@ -1233,6 +1261,18 @@ keine Angabe
 01.01.2021
 
 Bestimmung
+Gliederungstitel 2.
+Art. 23bis
+Art. 20
+Art. 21
+Art. 23
+Art. 24
+Art. 25
+Art. 28
+Art. 36
+Art. 34
+Art. 35
+Art. 26
 Art. 22
 Art. 26bis
 Art. 22
@@ -1265,42 +1305,30 @@ Art. 36
 08.12.2020
 08.12.2020
 26.01.2021
-26.01.2021
-26.01.2021
-27.04.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
-06.07.2021
 
 01.01.2021
 01.01.2021
 01.01.2021
 01.02.2021
-01.02.2021
-01.02.2021
-01.01.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
 
 Art. 36, Abs. 1
 Art. 36, Abs. 2
 Art. 36, Abs. 3
 Art. 24, Abs. 1, n)
-Art. 25, Abs. 1, m)
-Art. 25, Abs. 1, n)
-Art. 26, Abs. 1, l)
-Art. 24, Abs. 1, n)
-Art. 24, Abs. 1, o)
-Art. 24, Abs. 1, p)
-Art. 24, Abs. 1, q)
-Art. 24, Abs. 2
 
 Änderungstyp
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1332,16 +1360,20 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+33–1
+33–1
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+44–100
+44–100
+46–46
 46–8
 46–95
 48–38
@@ -1373,13 +1405,111 @@ nGS-Fundstelle
 2020-099
 2020-099
 2021-009
+
+13
+
+141.3
+Erlassdatum
+26.01.2021
+26.01.2021
+27.04.2021
+29.06.2021
+29.06.2021
+
+Vollzugsbeginn
+01.02.2021
+01.02.2021
+01.01.2021
+01.10.2021
+01.10.2021
+
+Bestimmung
+Art. 25, Abs. 1, m)
+Art. 25, Abs. 1, n)
+Art. 26, Abs. 1, l)
+Art. 20, Abs. 1, f)
+Art. 25
+
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+06.07.2021
+
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+
+Art. 25, Abs. 1
+Art. 25, Abs. 1, a)
+Art. 25, Abs. 1, dter)
+Art. 25, Abs. 1, f)
+Art. 25, Abs. 1, l)
+Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, p)
+Art. 25, Abs. 1, q)
+Art. 24, Abs. 1, n)
+Art. 24, Abs. 1, o)
+Art. 24, Abs. 1, p)
+Art. 24, Abs. 1, q)
+Art. 24, Abs. 2
+
+14
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
 2021-009
 2021-009
 2021-037
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
+2021-066
 2021-068
 2021-068
 2021-068
 2021-068
 2021-068
-
-13
