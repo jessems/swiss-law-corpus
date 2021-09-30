@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.512"
 title: "Regierungsratsbeschluss über das Naturschutzgebiet Fleuben in Altstätten"
 lang: "de"
-version: "1984-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.512/versions/1012/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.512/versions/3235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15449"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss über das Naturschutzgebiet Fleuben in Altstätten
 
-vom 13.07.1971 (Stand 29.05.1984)
+vom 13.07.1971 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -34,7 +34,7 @@ als Beschluss:[^3]
 - c) Ostgrenze: Güterstrasse;
 - d) Nordgrenze: Alter Widenbachdamm.
 
-<sup>2</sup> Massgebend für die genaue Umgrenzung ist die Eintragung auf dem beim Baudepartement verwahrten, Bestandteil des Dienstbarkeitsvertrages bildenden Situationsplan 1:2000, der von jedermann, in Fotokopie auch beim Grundbuchamt Altstätten, eingesehen werden kann.\*
+<sup>2</sup> Massgebend für die genaue Umgrenzung ist die Eintragung auf dem beim Bau- und Umweltdepartement verwahrten, Bestandteil des Dienstbarkeitsvertrages bildenden Situationsplan 1:2000, der von jedermann, in Fotokopie auch beim Grundbuchamt Altstätten, eingesehen werden kann.\*
 
 ###### Art. 2 Pflanzen- und Tierschutz
 
@@ -46,7 +46,7 @@ als Beschluss:[^3]
 
 ###### Art. 3 Orientierung der Öffentlichkeit
 
-<sup>1</sup> Das Baudepartement sorgt dafür, dass die Bestimmungen dieses Beschlusses, die sich an die Öffentlichkeit wenden, zusammen mit einer orientierenden Kartenskizze an den wichtigsten Zugängen zum Schutzgebiet wiedergegeben werden.\*
+<sup>1</sup> Das Bau- und Umweltdepartement sorgt dafür, dass die Bestimmungen dieses Beschlusses, die sich an die Öffentlichkeit wenden, zusammen mit einer orientierenden Kartenskizze an den wichtigsten Zugängen zum Schutzgebiet wiedergegeben werden.\*
 
 ###### Art. 4 Vollzug und Kosten
 
@@ -64,7 +64,9 @@ nGS 7, 752
 |---|---|---|---|---|
 | Erlass | Grunderlass | 7, 752 | 13.07.1971 | 23.10.1971 |
 | Art. 1, Abs. 2 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 1, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 3, Abs. 1 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -73,6 +75,8 @@ nGS 7, 752
 | 13.07.1971 | 23.10.1971 | Erlass | Grunderlass | 7, 752 |
 | 29.05.1984 | *keine Angabe* | Art. 1, Abs. 2 | geändert | 19–42 |
 | 29.05.1984 | *keine Angabe* | Art. 3, Abs. 1 | geändert | 19–42 |
+| 29.06.2021 | 01.10.2021 | Art. 1, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 3, Abs. 1 | geändert | 2021-066 |
 
 [^1]: nGS 2, 62, ersetzt durch NSV, sGS 671.1.
 [^2]: nGS 7, 111, ersetzt durch NSV, sGS 671.1.
