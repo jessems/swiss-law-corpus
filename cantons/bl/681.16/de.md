@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.16"
 title: "Verordnung über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung"
 lang: "de"
-version: "2020-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/2687/show_as_json"
+version: "2021-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/3103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1879"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Organisation und Durchführung der Qualifikationsverfahr
 
 (Prüfungsverordnung)
 
-Vom 17.03.2009 (Stand 01.07.2020)
+Vom 17.03.2009 (Stand 01.10.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Abs. 1 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2], \*
 
 beschliesst:
 
@@ -48,7 +48,7 @@ beschliesst:
 <sup>3</sup> Das AfBB hat insbesondere folgende Aufgaben:
 
 - a. Es erstellt das Prüfungsprogramm und bringt dieses der Kommission für Qualifikationsverfahren der beruflichen Grundbildung (Prüfungskommission) zur Kenntnis.
-- b. Es bietet die Kandidatinnen und Kandidaten auf und ist besorgt für die Durchführung korrekter Qualifikationsverfahren gemäss den Vorschriften des Bundesamtes für Berufsbildung und Technologie (BBT) und den Beschlüssen der kantonalen Prüfungskommission.
+- b. \* Es bietet die Kandidatinnen und Kandidaten auf und ist besorgt für die Durchführung korrekter Qualifikationsverfahren gemäss den Vorschriften des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) und den Beschlüssen der kantonalen Prüfungskommission.
 - c. Es delegiert Qualifikationsverfahren in zahlenmässig schwach vertretenen Berufen an andere Kantone oder führt nach Absprache mit anderen Kantonen regionale Qualifikationsverfahren durch.
 - d. Es entscheidet über die Zulassung zu Qualifikationsverfahren.
 - e. Es stellt nach den Bestimmungen der betreffenden Verordnung über die berufliche Grundbildung oder des entsprechenden eidg. Qualifikations- oder Kompetenzenprofils fest, ob das Qualifikationsverfahren als bestanden oder als nicht bestanden gilt und stellt eidg. Fähigkeitszeugnisse, eidg. Berufsatteste und Notenausweise aus.
@@ -93,7 +93,10 @@ beschliesst:
 
 ###### § 7 Chefexpertinnen und Chefexperten
 
-<sup>1</sup> Für jeden Beruf oder jede Berufsgruppe sowie für das Fach Allgemeinbildung erfolgt die Ernennung einer Expertin oder eines Experten zur Chefexpertin oder zum Chefexperten auf Vorschlag des Expertengremiums der einzelnen Berufe oder der einzelnen Berufsfachschulen durch die Prüfungskommission.
+<sup>1</sup> Die Prüfungskommission wählt die Chefexpertinnen und Chefexperten: \*
+
+- a. \* für jeden Beruf oder jede Berufsgruppe auf Vorschlag des entsprechenden Expertengremiums, der zuständigen Organisationen der Arbeitswelt oder des AfBB;
+- b. \* für den Qualifikationsbereich «Allgemeinbildung» auf Vorschlag der zuständigen Berufsfachschule.
 
 ###### § 8 \* …
 
@@ -101,11 +104,11 @@ beschliesst:
 
 ###### § 9 Anmeldung
 
-<sup>1</sup> Die Berufsbildungsverantwortlichen haben ihre Lernenden bis spätestens 15. September des Vorjahres zu den Qualifikationsverfahren anzumelden.
+<sup>1</sup> Die Berufsbildungsverantwortlichen haben ihre Lernenden bis spätestens 31. August des Vorjahres zu den Qualifikationsverfahren beim AfBB anzumelden. \*
 
-<sup>2</sup> Gesuche um Verschiebung des Qualifikationsverfahrens, um Ablegung in einem andern Kanton oder um Prüfungserleichterung wegen einer Behinderung sind mit der Anmeldung schriftlich und begründet, spätestens aber bis 31. Dezember des der Prüfung vorangehenden Jahres, an das AfBB zu richten.
+<sup>2</sup> Gesuche um Verschiebung des Qualifikationsverfahrens, um Ablegung in einem andern Kanton oder um Nachteilsausgleich wegen einer Behinderung sind mit der Anmeldung schriftlich und begründet bis spätestens 31. August des Prüfungsvorjahres an das AfBB zu richten. \*
 
-<sup>3</sup> Kandidatinnen oder Kandidaten nach Art. 31 und Art. 32 BBV melden sich bis spätestens 31. August des Vorjahres beim AfBB zum Qualifikationsverfahren an.
+<sup>3</sup> Kandidatinnen oder Kandidaten nach Art. 31 und Art. 32 BBV und Repetierende ohne Lehrvertrag melden sich selber bis spätestens 31. August des Prüfungsvorjahres beim AfBB zum Qualifikationsverfahren an. \*
 
 ###### § 10 Aufgebot zum Qualifikationsverfahren
 
@@ -141,9 +144,9 @@ beschliesst:
 
 <sup>1</sup> Die Qualifikationsverfahren sind nicht öffentlich.
 
-<sup>2</sup> Zutritt haben die Expertinnen und Experten, die Mitglieder der Prüfungskommission, die zuständigen Bundesbehörden, die Vertreterinnen oder Vertreter des AfBB und die Mitglieder der Schulleitungen der Berufsfachschulen.
+<sup>2</sup> Zutritt haben die Expertinnen und Experten, die Mitglieder der Prüfungskommission, die zuständigen Bundesbehörden, die Lehraufsicht des AfBB und die Schulleitungen der Berufsfachschulen. \*
 
-<sup>3</sup> Das AfBB kann weiteren interessierten Personen auf Gesuch hin den Zutritt zu den Qualifikationsverfahren bewilligen.
+<sup>3</sup> Die Prüfungsleitung kann weiteren interessierten Personen auf Gesuch hin den Zutritt zu den Qualifikationsverfahren bewilligen. \*
 
 ###### § 14 Nichterscheinen
 
@@ -181,9 +184,9 @@ beschliesst:
 
 ###### § 17 Aushändigung der Prüfungsarbeiten
 
-<sup>1</sup> Das AfBB entscheidet über die Aushändigung der Prüfungsarbeiten nach Absprache mit den Chefexpertinnen oder Chefexperten und der Prüfungskommission.
+<sup>1</sup> Das AfBB entscheidet über die Freigabe und Aushändigung der Prüfungsarbeiten in Absprache mit den Chefexpertinnen oder Chefexperten. \*
 
-<sup>2</sup> Das Prüfungsstück im Fach Praktische Arbeiten oder die individuelle Prüfungsarbeit gehört in der Regel den betrieblichen Berufsbildungsverantwortlichen.
+<sup>2</sup> Prüfungsstücke, bei welchen Infrastruktur und Material vom Kanton Basel-Landschaft finanziert wurden, bleiben in dessen Eigentum. Prüfungsstücke und Produkte, die im Rahmen der individuellen Prüfungsarbeit (IPA) erstellt wurden, sind Eigentum des Ausbildungsbetriebs. \*
 
 # 4 Rechtsmittel
 
@@ -224,13 +227,33 @@ GS 36.1015
 | 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>ter</sup> | eingefügt | GS 2015.042 |
 | 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>quater</sup> | eingefügt | GS 2015.042 |
 | 16.06.2020 | 01.07.2020 | § 12 Abs. 3 | aufgehoben | GS 2020.059 |
+| 28.09.2021 | 01.10.2021 | Ingress | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 3 Abs. 3, Bst. b. | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 7 Abs. 1 | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 7 Abs. 1, Bst. a. | eingefügt | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 7 Abs. 1, Bst. b. | eingefügt | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 9 Abs. 1 | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 9 Abs. 2 | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 9 Abs. 3 | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 13 Abs. 2 | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 13 Abs. 3 | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 17 Abs. 1 | geändert | GS 2021.085 |
+| 28.09.2021 | 01.10.2021 | § 17 Abs. 2 | geändert | GS 2021.085 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.03.2009 | 01.01.2009 | Erstfassung | GS 36.1015 |
+| Ingress | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 3 Abs. 3, Bst. b. | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 7 Abs. 1 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 7 Abs. 1, Bst. a. | 28.09.2021 | 01.10.2021 | eingefügt | GS 2021.085 |
+| § 7 Abs. 1, Bst. b. | 28.09.2021 | 01.10.2021 | eingefügt | GS 2021.085 |
 | § 8 | 12.03.2013 | 01.06.2013 | aufgehoben | wg. GS 38.81 |
+| § 9 Abs. 1 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 9 Abs. 2 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 9 Abs. 3 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
 | § 12 | 30.06.2015 | 01.01.2016 | Titel geändert | GS 2015.042 |
 | § 12 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | GS 2015.042 |
 | § 12 Abs. 2 | 30.06.2015 | 01.01.2016 | aufgehoben | GS 2015.042 |
@@ -238,6 +261,10 @@ GS 36.1015
 | § 12 Abs. 2<sup>ter</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
 | § 12 Abs. 2<sup>quater</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
 | § 12 Abs. 3 | 16.06.2020 | 01.07.2020 | aufgehoben | GS 2020.059 |
+| § 13 Abs. 2 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 13 Abs. 3 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 17 Abs. 1 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 17 Abs. 2 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
 
 [^1]: SGS 100
 [^2]: SGS 640
