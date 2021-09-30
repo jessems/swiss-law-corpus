@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/207254/it"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208995/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,89 +12,54 @@ format: "pdf"
 170.100
 
 Legge sul Gran Consiglio (LGC)
-del 8 dicembre 2005 (stato 1 aprile 2021)
+del 8 dicembre 2005 (stato 1 ottobre 2021)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
-visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione cantonale2);
+visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione canto nale2);
 visto il rapporto della Conferenza dei presidenti del 19 settembre 2005,
 decide:
 
 1. Elezione e costituzione
-Art. 1
-Base di ripartizione
+Art. 1 *
+
+…
+
+Art. 2 *
+
+…
+
+Art. 3 *
+
+…
+
+Art. 4 *
+
+…
+
+Art. 5 *
+
+…
+
+Art. 6
+Sessioni
 1
-Per la ripartizione tra i circondari elettorali dei seggi in Gran Consiglio è determinante la popolazione svizzera residente dei circondari elettorali in base alla statistica
-federale dello stato annuale della popolazione pubblicata nell'anno che precede le
-elezioni. *
+Il Gran Consiglio si riunisce per le sessioni fissate nel regolamento organico 3).
 2
-L'attribuzione dei comuni ai circondari elettorali è disciplinata nell'appendice. *
-3
-L'appartenenza al circondario elettorale di comuni in fase di aggregazione va disci plinata nell'accordo di aggregazione. Se a questa regolamentazione si oppongono
-motivi gravi oppure i comuni non riescono a trovare un'intesa, decide il Governo in
-via definitiva. Se ne è interessata più di una regione, esse vanno previamente sentite. *
+Sessioni straordinarie hanno luogo su decisione del Gran Consiglio o della Conferenza dei presidenti o su istanza di almeno 20 membri del Gran Consiglio.
 
 1)
 2)
+3)
 
 PGC 2005/2006, 818
 CSC 110.100
+CSC 170.140
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 170.100
-Art. 2
-Metodo di ripartizione
-1
-I 120 seggi del Gran Consiglio sono ripartiti tra i circondari elettorali nel modo seguente: *
-a)
-Ripartizione preliminare:
-1. * Il totale della popolazione svizzera residente è diviso per 120. Il quoziente arrotondato all'intero immediatamente superiore è quello determinante per la ripartizione preliminare. Ogni circondario elettorale la cui
-popolazione sia inferiore a questo quoziente, ottiene un seggio ed è
-escluso dalla ripartizione successiva.
-2. * Il totale della popolazione svizzera residente dei rimanenti circondari
-elettorali è diviso per il numero dei seggi restanti. Il quoziente arrotondato all'intero immediatamente superiore è quello determinante per la
-seconda ripartizione. Ogni circondario elettorale la cui popolazione sia
-inferiore a questo quoziente, ottiene un seggio ed è escluso dalla ripartizione successiva.
-3. * L'operazione viene ripetuta fino a quando i circondari elettorali rimanenti raggiungono l'ultimo quoziente di ripartizione.
-b) * Ripartizione principale: Ogni circondario elettorale rimanente ottiene tanti
-seggi quante volte l'ammontare della sua popolazione contiene l'ultimo quoziente.
-c) * Ripartizione completiva: I seggi rimanenti sono ripartiti tra i circondari elettorali che ottengono i resti maggiori. Se più circondari elettorali ottengono resti
-uguali, sono dapprima esclusi quelli che hanno ottenuto i resti minori dalla divisione della loro popolazione per il primo quoziente determinante. Se vi è ancora parità si procede a sorteggio.
-Art. 3
-Pubblicazione
-1
-Prima delle elezioni il Governo pubblica nel Foglio ufficiale cantonale il numero
-dei deputati da eleggersi in ogni circondario elettorale. *
-Art. 4
-Supplenti
-1
-Ogni circondario elettorale elegge un numero di supplenti uguale a quello dei suoi
-deputati, ma al massimo dieci supplenti. *
-Art. 5
-Ricorsi contro elezioni
-1
-La Segreteria del Gran Consiglio sottopone immediatamente al presidente dell'ufficio elettorale per parere il ricorso pervenuto alla Cancelleria dello Stato, ordina se
-necessario ulteriori accertamenti e presenta gli atti alla Commissione di giustizia e
-sicurezza.
-2
-Questa presenta al Gran Consiglio, in occasione della sua prima seduta, una proposta di decisione motivata.
-
-2
-
-170.100
-3
-
-I deputati, la cui nomina è contestata, possono prendere parte alle sedute fino
-all'evasione del ricorso da parte del Gran Consiglio. Al momento della trattazione
-essi sono tenuti a ricusarsi.
-Art. 6
-Sessioni
-1
-Il Gran Consiglio si riunisce per le sessioni fissate nel regolamento organico 1).
-2
-Sessioni straordinarie hanno luogo su decisione del Gran Consiglio o della Conferenza dei presidenti o su istanza di almeno 20 membri del Gran Consiglio.
 Art. 7 *
 Inizio del periodo di carica
 1
@@ -134,15 +99,7 @@ Ogni membro, al momento della sua entrata in Gran Consiglio, informa per iscritt
 la Conferenza dei presidenti circa:
 a)
 la sua attività professionale;
-1)
-
-CSC 170.140
-
-3
-
-170.100
 b)
-
 la sua attività in seno a comitati di direzione e di vigilanza di corporazioni,
 istituti e fondazioni di diritto privato e pubblico;
 c)
@@ -151,6 +108,10 @@ grigionesi, svizzeri e internazionali.
 2
 I cambiamenti vengono rilevati dalla Segreteria del Gran Consiglio all'inizio di
 ogni anno di carica. Il registro sulle attività dei membri del Gran Consiglio è pubblico.
+
+2
+
+170.100
 Art. 12
 Segreto d'ufficio
 1
@@ -181,10 +142,6 @@ Fanno parte d'ufficio della Conferenza dei presidenti il presidente del Gran Con
 2
 Il Cancelliere ed il capo della Segreteria del Gran Consiglio partecipano alle sedute
 con voto consultivo.
-
-4
-
-170.100
 Art. 15
 Funzione
 1
@@ -197,7 +154,9 @@ Costituzione e compiti
 Cinque o più membri del Gran Consiglio possono costituirsi in frazione.
 2
 Le frazioni esaminano in via preliminare gli affari della sessione.
+3
 
+170.100
 2.4. COMMISSIONI
 Art. 17
 Attività in generale
@@ -230,9 +189,6 @@ Commissioni non permanenti
 Il Gran Consiglio può istituire commissioni non permanenti per l'esame preliminare di affari, in particolare se l'affare non rientra nell'ambito di competenza di una
 commissione permanente o per raggiungere una ripartizione equilibrata degli incarichi tra le commissioni permanenti. Le commissioni non permanenti si costituiscono
 autonomamente.
-5
-
-170.100
 Art. 20
 Commissione parlamentare d'inchiesta
 1
@@ -242,6 +198,10 @@ dopo aver udito il Governo risp. le massime autorità giudiziarie, istituire una
 2
 La Commissione parlamentare d'inchiesta accerta le fattispecie e fornisce ulteriori
 criteri di giudizio. Essa riferisce al Gran Consiglio e formula proposte.
+
+4
+
+170.100
 Art. 21
 Rapporti tra le commissioni
 1
@@ -271,11 +231,8 @@ Diarie, rimborsi spese e indennità delle frazioni
 1
 Il Gran Consiglio fissa tramite ordinanza l'ammontare delle diarie e dei rimborsi
 spese del presidente e dei deputati, nonché di volta in volta il contributo alle spese
-delle frazioni per i lavori di segretariato e di preparazione degli affari del Gran Consiglio.
+delle frazioni per i lavori di segretariato e di preparazione degli affari del Gran Con siglio.
 
-6
-
-170.100
 3. Diritti d'informazione e segreto d'ufficio
 3.1. MEMBRI DEL GRAN CONSIGLIO
 Art. 26
@@ -283,7 +240,12 @@ Diritto all'informazione e alla visione degli atti
 1
 Nei confronti dell'Amministrazione i membri del Gran Consiglio hanno il diritto di
 chiedere informazioni, nell'ambito della loro attività parlamentare e fatto salvo il se greto d'ufficio.
+
+5
+
+170.100
 2
+
 Essi possono prendere visione della documentazione relativa agli affari del Gran
 Consiglio, nella misura in cui questi non sottostanno al segreto d'ufficio.
 3
@@ -323,12 +285,7 @@ Commissione della gestione
 1
 Alla Commissione della gestione spettano tutti i diritti d'informazione necessari
 all'adempimento dei compiti ad essa attribuiti.
-
-7
-
-170.100
 2
-
 La Commissione della gestione gode di diritti d'informazione nei confronti di tutti
 gli uffici dell'Amministrazione cantonale e di tutte le istituzioni cantonali di diritto
 pubblico, nella misura in cui esse sottostanno alla supervisione del Cantone.
@@ -338,6 +295,10 @@ Per le altre istituzioni i diritti d'informazione si limitano a quegli affari ch
 Nell'ambito della giustizia la vigilanza della Commissione della gestione si limita
 agli aspetti finanziari. In questo ambito la Commissione della gestione dispone dei
 medesimi diritti d'informazione speciali della Commissione di giustizia e sicurezza. *
+
+6
+
+170.100
 Art. 30
 2. Documentazione di verifica e diritto alla visione degli atti
 1
@@ -374,10 +335,6 @@ può avvenire anche senza la presenza di un superiore.
 2
 Gli interrogati non devono subire alcun pregiudizio conseguente a dichiarazioni
 conformi alla verità.
-
-8
-
-170.100
 Art. 34
 
 Commissione di giustizia e sicurezza;
@@ -394,9 +351,13 @@ convocare i presidenti alle deliberazioni e interrogarli in merito ai rapporti d
 gestione;
 c)
 esigere la consegna di atti e visionare tutti gli atti;
+7
+
+170.100
 d)
-effettuare ispezioni, di regola previa comunicazione al presidente competente;
 e)
+
+effettuare ispezioni, di regola previa comunicazione al presidente competente;
 ascoltare, di regola previa comunicazione al presidente competente, ogni persona dell'amministrazione della giustizia o dell'autorità, anche in assenza del
 superiore o del presidente.
 2
@@ -414,7 +375,7 @@ richiedere informazioni verbali o scritte ad uffici, membri delle autorità e pe
 d)
 consultare esperti;
 e)
-esigere la consegna di tutti gli atti ufficiali necessari all'adempimento del proprio incarico;
+esigere la consegna di tutti gli atti ufficiali necessari all'adempimento del pro prio incarico;
 f)
 effettuare sopralluoghi.
 2
@@ -430,21 +391,22 @@ Il Governo può sciogliere dal vincolo del segreto d'ufficio per il rilascio di 
 alla consegna di atti ufficiali sottostanti al segreto d'ufficio. A tale scopo per quanto
 riguarda giudici e persone dell'amministrazione della giustizia sono competenti le
 massime autorità giudiziarie.
-1)
-
-CSC 320.000
-
-9
-
-170.100
 Art. 37
 2. Nei confronti di commissioni
 1
-Se l'autorità mantiene il segreto d'ufficio, essa motiva la propria decisione a desti nazione della commissione. Al posto del rilascio di informazioni o della consegna di
+Se l'autorità mantiene il segreto d'ufficio, essa motiva la propria decisione a destinazione della commissione. Al posto del rilascio di informazioni o della consegna di
 atti essa può stendere un rapporto speciale.
 2
 Se dopo la decisione dell'autorità una commissione mantiene la sua domanda di
 consegna di atti, questi le devono essere trasmessi.
+
+1)
+
+8
+
+CSC 320.000
+
+170.100
 Art. 38
 3. Nei confronti della Commissione parlamentare d'inchiesta
 1
@@ -480,12 +442,7 @@ Ricusa
 I deputati devono ricusarsi in Gran Consiglio e nelle commissioni in occasione della trattazione di affari, ai quali essi stessi, il loro coniuge, il partner registrato, una
 persona con la quale vivono in una convivenza di fatto, oppure un loro parente o af fine fino al secondo grado hanno un interesse privato immediato. Nel caso di atti
 normativi e di decreti di obbligatorietà generale non esiste un obbligo di ricusa.
-
-10
-
-170.100
 2
-
 I membri di commissioni di vigilanza devono inoltre ricusarsi se:
 a)
 sono parenti ai sensi dell'ordinanza di ricusa generale di una persona, il cui
@@ -495,7 +452,12 @@ fanno parte dell'organo di un'istituzione sottoposta alla supervisione del Gran
 Consiglio, in tutte le questioni che interessano questa istituzione.
 3
 L'ordinanza di ricusa per i deputati al Gran Consiglio viene applicata anche al responsabile del protocollo.
+
+9
+
+170.100
 4
+
 Le questioni di ricusa vengono decise dal Gran Consiglio e dalle commissioni
 escludendo gli interessati.
 Art. 44
@@ -526,10 +488,6 @@ Queste obbligano l'organo competente a pianificare o a trovare soluzioni nella d
 3
 Decisioni di principio possono essere proposte solo da commissioni, frazioni e dal
 Governo.
-
-11
-
-170.100
 Art. 47
 Incarico
 1
@@ -541,6 +499,10 @@ a prendere autonomamente provvedimenti.
 L'incarico ai sensi della lettera a ha l'effetto di un'istruzione, quello ai sensi della lettera b ha l'effetto di una direttiva.
 2
 Possono presentare un incarico le commissioni, le frazioni o almeno 20 deputati.
+
+10
+
+170.100
 Art. 48
 Interpellanza
 1
@@ -575,17 +537,16 @@ Stampa degli atti
 1
 La decisione impugnata, il ricorso al Gran Consiglio e le prese di posizione in me rito vengono stampate o riprodotte a spese delle parti e inviate ai membri del Gran
 Consiglio.
-
-12
-
-170.100
 2
-
 Al momento dell'addebito delle spese di stampa il Gran Consiglio può in casi particolari concedere una riduzione di al massimo la metà a carico del Cantone.
 Art. 54
 Decisione
 1
 Udito il parere della commissione, il Gran Consiglio decide sulla base degli atti.
+
+11
+
+170.100
 Art. 55
 Spese
 1
@@ -607,9 +568,6 @@ Gran Consiglio per la successiva sessione un rapporto e una proposta.
 Alla procedura si applicano per analogia le disposizioni della legge sulla giustizia
 amministrativa. *
 
-13
-
-170.100
 5.4. ELEZIONI
 Art. 57
 Competenze d'elezione
@@ -626,6 +584,13 @@ Le elezioni ai sensi dell'articolo 57 si svolgono per iscritto e a scrutinio seg
 2
 Sono escluse dal principio dello scrutinio scritto e segreto le elezioni nelle commis sioni del Gran Consiglio. Esse si svolgono per alzata di mano, per quanto non vi siano più proposte di candidati che seggi da occupare.
 
+1)
+
+12
+
+CSC 110.100
+
+170.100
 5.5. RISOLUZIONE
 Art. 59
 Presupposti e procedura
@@ -645,14 +610,6 @@ Il Gran Consiglio ed il Governo cooperano nelle pianificazioni politiche e strat
 Le basi vengono elaborate e utilizzate in comune e le pianificazioni vengono coordinate dal punto di vista del contenuto.
 3
 Sono salvaguardate le competenze dei singoli organi.
-
-1)
-
-14
-
-CSC 110.100
-
-170.100
 Art. 61
 
 Strumenti
@@ -678,6 +635,9 @@ Art. 62a *
 1
 Il piano dei compiti e delle finanze integrato (PCFI) viene elaborato sulla base del
 programma di Governo e del piano finanziario. Esso unisce compiti e finanze ai sensi di un quadro globale e quale pianificazione continua viene riveduto annualmente.
+13
+
+170.100
 Art. 63 *
 4. Efficacia
 1
@@ -701,9 +661,7 @@ una prevista ordinanza governativa di esecuzione.
 2
 Per quanto possibile, il Governo sottopone il progetto di ordinanza governativa di
 esecuzione per informazione alla Commissione competente.
-15
 
-170.100
 6.2. RAPPORTI SPECIALI
 Art. 65
 Tipi
@@ -728,6 +686,9 @@ su singole parti.
 2
 Il Gran Consiglio prende atto di tali rapporti, approvandoli, rifiutandoli, sotto forma di una dichiarazione oppure senza presa di posizione.
 
+14
+
+170.100
 6.3. RAPPORTI CON L'ESTERNO
 Art. 67
 Informazione
@@ -749,13 +710,6 @@ Art. 69
 Regolamento organico
 1
 Il Gran Consiglio emana un regolamento organico 1) relativo all'attività del Parlamento e all'attuazione dettagliata delle disposizioni contenute nella presente legge.
-1)
-
-16
-
-CSC 170.140
-
-170.100
 Art. 70
 
 Disposizioni transitorie
@@ -774,9 +728,21 @@ eletto.
 Art. 72
 Abrogazione e modifica del diritto previgente *
 1
-Con l'entrata in vigore della presente legge viene abrogata la legge sulla rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del 4 giugno 1972 1).
-2 2)
+Con l'entrata in vigore della presente legge viene abrogata la legge sulla rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del 4 giugno 1972 2).
+
+1)
+2)
+
+CSC 170.140
+AGS 1972, 141 e AGS 1995, 3426
+
+15
+
+170.100
+2 3)
+
 *
+
 Art. 73
 Referendum ed entrata in vigore
 1
@@ -786,13 +752,11 @@ La presente legge entra in vigore il 1° agosto 2006 fatto salvo il sottostante 
 3
 L'articolo 71 entra in vigore il 1° giugno 2006.
 
-1)
-2)
+3)
 
-AGS 1972, 141 e AGS 1995, 3426
+16
+
 Le modifiche del diritto previgente non vengono indicate.
-
-17
 
 170.100
 
@@ -836,8 +800,12 @@ Decisione
 19.04.2016
 09.12.2020
 09.12.2020
-
-18
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
 
 Entrata in vigore
 01.08.2006
@@ -878,6 +846,12 @@ Entrata in vigore
 01.11.2016
 01.04.2021
 01.04.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
 Elemento
 atto normativo
@@ -918,6 +892,12 @@ Art. 56 cpv. 1
 Art. 12 cpv. 1
 Titolo 6.1.a
 Art. 64a
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Allegato 1
 
 Cambiamento
 prima versione
@@ -958,6 +938,12 @@ modifica
 modifica
 introduzione
 introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 
 Rimando AGS
 2006, 4571
@@ -980,23 +966,36 @@ Rimando AGS
 2016-019
 2021-013
 2021-013
+2021-032
+2021-032
+2021-032
+2021-032
+2021-032
+2021-032
+
+17
 
 170.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1
 Art. 1 cpv. 1
 Art. 1 cpv. 2
 Art. 1 cpv. 3
+Art. 2
 Art. 2 cpv. 1
 Art. 2 cpv. 1, a), 1.
 Art. 2 cpv. 1, a), 2.
 Art. 2 cpv. 1, a), 3.
 Art. 2 cpv. 1, b)
 Art. 2 cpv. 1, c)
+Art. 3
 Art. 3 cpv. 1
+Art. 4
 Art. 4 cpv. 1
+Art. 5
 Art. 7
 Art. 10 cpv. 1
 Art. 10 cpv. 2
@@ -1023,20 +1022,28 @@ Art. 64a
 Art. 72
 Art. 72 cpv. 2
 Allegato 1
+Allegato 1
+
+18
 
 Decisione
 08.12.2005
+16.02.2021
+13.01.2015
+13.01.2015
+13.01.2015
+16.02.2021
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
+16.02.2021
 13.01.2015
+16.02.2021
 13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
+16.02.2021
 18.04.2012
 18.04.2012
 18.04.2012
@@ -1063,20 +1070,26 @@ Decisione
 18.04.2012
 18.04.2012
 13.01.2015
+16.02.2021
 
 Entrata in vigore
 01.08.2006
+01.10.2021
+01.01.2016
+01.01.2016
+01.01.2016
+01.10.2021
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.10.2021
 01.01.2016
+01.10.2021
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.10.2021
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1103,20 +1116,26 @@ Entrata in vigore
 01.08.2012
 01.08.2012
 01.01.2016
+01.10.2021
 
 Cambiamento
 prima versione
+abrogazione
 modifica
 introduzione
 introduzione
+abrogazione
 modifica
 modifica
 modifica
 modifica
 modifica
 modifica
+abrogazione
 modifica
+abrogazione
 modifica
+abrogazione
 revisione totale
 modifica
 modifica
@@ -1143,19 +1162,25 @@ introduzione
 modifica titolo
 introduzione
 introduzione
+abrogazione
 
 Rimando AGS
+2021-032
+2015-005
+2015-005
+2015-005
+2021-032
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
+2021-032
 2015-005
+2021-032
 2015-005
-2015-005
-2015-005
-2015-005
+2021-032
 2016-019
 2006, 4571
 2016-001
@@ -1165,111 +1190,4 @@ Rimando AGS
 2021-013
 2021-013
 2015-005
-
-19
-
-170.100-A1
-
-Allegato 1: art. 1 cpv. 2
-(Stato 1° gennaio 2021)
-
-I comuni sono attribuiti ai circondari elettorali come segue1:
-Circondario elettorale
-Alvaschein
-Avers
-Belfort
-Bergün
-Bregaglia
-Brusio
-Calanca
-Coira
-Churwalden
-Davos
-Disentis
-Domleschg
-Fünf Dörfer
-Ilanz
-Jenaz
-Klosters
-Küblis
-Lumnezia/Lugnez
-Luzein
-Maienfeld
-Mesocco
-Engadina Alta
-
-Poschiavo
-Ramosch
-1
-
-Comuni
-Albula/Alvra, Vaz/Obervaz
-Avers
-Lantsch/Lenz, Schmitten
-Bergün Filisur
-Bregaglia
-Brusio
-Buseno, Calanca, Castaneda, Rossa, Sta.
-Maria i.C.
-Coira
-Churwalden, Tschiertschen-Praden
-Davos
-Disentis/Mustér, Medel (Lucmagn),
-Sumvitg, Trun, Tujetsch
-Domleschg, Fürstenau, Rothenbrunnen,
-Scharans, Sils i.D.
-Landquart, Trimmis, Untervaz, Zizers
-Falera, Ilanz/Glion, Laax, Obersaxen
-Mundaun, Sagogn, Schluein
-Fideris, Furna, Jenaz
-Klosters
-Conters i.P., Küblis
-Lumnezia, Vals
-Luzein
-Fläsch, Jenins, Maienfeld, Malans
-Lostallo, Mesocco, Soazza
-Bever, Celerina/Schlarigna, Madulain,
-Pontresina, La Punt Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
-Silvaplana, Zuoz
-Poschiavo
-Samnaun, Valsot
-
-Lo stato e le designazioni dei comuni vengono adeguati ogni anno in modo informale conformemente alle aggregazioni di comuni.
-
-1
-
-170.100-A1
-Rhäzüns
-Rheinwald
-Roveredo
-Ruis
-Safien
-Schams
-Schanfigg
-Schiers
-Seewis
-Suot Tasna
-Sur Tasna
-Surses
-Thusis
-Trins
-Val Müstair
-
-2
-
-Bonaduz, Domat/Ems, Rhäzüns
-Rheinwald, Sufers
-Cama, Grono, Roveredo, San Vittore
-Breil/Brigels
-Safiental
-Andeer, Ferrera, Muntogna da Schons,
-Rongellen, Zillis-Reischen
-Arosa
-Grüsch, Schiers
-Seewis
-Scuol
-Zernez
-Surses
-Cazis, Flerden, Masein, Thusis, Tschappina, Urmein
-Felsberg, Flims, Tamins, Trin
-Val Müstair
+2021-032
