@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Verordnung vom 25. November 2020 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung 2020, HFMV 20)"
 short: "HFMV 20"
 lang: "de"
-version: "2021-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210619/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210619-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Härtefallmassnahmen für Unternehmen <br>im Zusammenhang mi
 
 (Covid-19-Härtefallverordnung)
 
-vom 25. November 2020 (Stand am 19. Juni 2021)
+vom 25. November 2020 (Stand am 1. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -281,6 +281,8 @@ Der Vertrag hält insbesondere fest:
 - c. die Pflichten des Kantons;
 - d.[^34] ...
 
+<sup>3</sup> Beansprucht ein Kanton Zusatzbeiträge nach Artikel 15, so schliesst er mit dem SECO bis spätestens am 30. April 2022 einen Vertragszusatz über deren Verwendung ab.[^35]
+
 ###### Art. 17 Zahlungszeitpunkt, Wiedereinbringung und Rückerstattungen
 
 <sup>1</sup> Die Kantone finanzieren den Unternehmen den gesamten zugesicherten Betrag und stellen dem Bund nachträglich Rechnung.
@@ -293,9 +295,9 @@ Beiträge des Bundes werden dem Kanton ausbezahlt:
 - b. bei Bürgschaften, wenn sie gezogen, oder bei Garantien, wenn sie eingefordert werden;
 - c. bei nicht rückzahlbaren Beiträgen: im Jahr 2021 und für Restzahlungen im Jahr 2022.
 
-<sup>3</sup> Wiedereinbringungserträge aus Darlehen und Bürgschaften abzüglich der Kosten für die Wiedereinbringung fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^35]
+<sup>3</sup> Wiedereinbringungserträge aus Darlehen und Bürgschaften abzüglich der Kosten für die Wiedereinbringung fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^36]
 
-<sup>4</sup> Rückerstattungen von Unternehmen infolge missbräuchlicher Angaben und freiwillige Rückzahlungen von nicht rückzahlbaren Beiträgen fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^36]
+<sup>4</sup> Rückerstattungen von Unternehmen infolge missbräuchlicher Angaben und freiwillige Rückzahlungen von nicht rückzahlbaren Beiträgen fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^37]
 
 ###### Art. 18 Berichterstattung und Rechnungsstellung
 
@@ -303,21 +305,21 @@ Beiträge des Bundes werden dem Kanton ausbezahlt:
 
 Die Berichterstattung der Kantone über die geleisteten und die zugesicherten Unterstützungsmassnahmen umfasst mindestens folgende Informationen:
 
-- a.[^37] UID-Nummern, Namen und Umsatzzahlen der unterstützten Unternehmen;
+- a.[^38] UID-Nummern, Namen und Umsatzzahlen der unterstützten Unternehmen;
 - b. Betrag und Form der Unterstützung pro Unternehmen;
 - c. Bestätigung der Einzelfallprüfung und der Einhaltung der Anspruchsvoraussetzungen gemäss dieser Verordnung;
 - d. Berichterstattung über den Stand der offenen rückzahlbaren Darlehen, Bürgschaften und Garantien;
 - e. Berichterstattung über Vorkehrungen zur Missbrauchsbekämpfung.
 
-<sup>1bis</sup> Der Kanton stellt dem SECO auf Anfrage für jede geleistete Unterstützung alle Belege zur Verfügung. Mindestens die Belege zum Gründungszeitpunkt und zum Umsatz des Unternehmens und zur Bestätigung, dass sich das Unternehmen nicht in einem Konkurs- oder Liquidationsverfahren befindet, dürfen nicht auf blosser Selbstdeklaration beruhen.[^38]
+<sup>1bis</sup> Der Kanton stellt dem SECO auf Anfrage für jede geleistete Unterstützung alle Belege zur Verfügung. Mindestens die Belege zum Gründungszeitpunkt und zum Umsatz des Unternehmens und zur Bestätigung, dass sich das Unternehmen nicht in einem Konkurs- oder Liquidationsverfahren befindet, dürfen nicht auf blosser Selbstdeklaration beruhen.[^39]
 
-<sup>2</sup> Die Berichterstattung erfolgt über eine durch das SECO zur Verfügung gestellte Informatiklösung. Sie erfolgt im Jahr 2021 monatlich, ab 2022 halbjährlich. Bis zum 30. Juni 2021 wird sie ergänzt durch wöchentliche Reportings zu den erfolgten Zusicherungen.[^39]
+<sup>2</sup> Die Berichterstattung erfolgt über eine durch das SECO zur Verfügung gestellte Informatiklösung. Sie erfolgt im Jahr 2021 monatlich, ab 2022 halbjährlich. Bis zum 30. Juni 2021 wird sie ergänzt durch wöchentliche Reportings zu den erfolgten Zusicherungen.[^40]
 
 <sup>3</sup> Die Kantone stellen die Rechnungen nach Artikel 17 Absatz 1 dem SECO für ein Jahr gesamthaft zu. Für nicht rückzahlbare Beiträge kann der Kanton dem Bund halbjährlich Rechnung stellen.
 
 <sup>4</sup> Das WBF kann weitere Einzelheiten festlegen.
 
-###### Art. 19[^40] Rückforderung
+###### Art. 19[^41] Rückforderung
 
 Der Bund kann Auszahlungen an Kantone zurückhalten oder geleistete Zahlungen von einem Kanton zurückfordern, wenn sich herausstellt, dass die Anforderungen dieser Verordnung oder des Vertrags nach Artikel 16 nicht eingehalten worden sind.
 
@@ -327,7 +329,7 @@ Der Bund kann Auszahlungen an Kantone zurückhalten oder geleistete Zahlungen vo
 
 <sup>1</sup>
 
-Abweichend von den Artikeln 293 Buchstabe a und 293*a* des Bundesgesetzes vom 11. April 1889[^41] über Schuldbetreibung und Konkurs (SchKG) bewilligt das Nachlassgericht einem Unternehmen auf Gesuch die provisorische Nachlassstundung, wenn das Unternehmen glaubhaft macht, dass es:
+Abweichend von den Artikeln 293 Buchstabe a und 293*a* des Bundesgesetzes vom 11. April 1889[^42] über Schuldbetreibung und Konkurs (SchKG) bewilligt das Nachlassgericht einem Unternehmen auf Gesuch die provisorische Nachlassstundung, wenn das Unternehmen glaubhaft macht, dass es:
 
 - a. die Anforderungen an Unternehmen gemäss dem 2. Abschnitt erfüllt; und
 - b. Härtefallmassnahmen bereits beantragt hat oder so bald als möglich beantragen wird.
@@ -341,7 +343,7 @@ In den Fällen von Absatz 1 gilt Folgendes:
 
 ###### Art. 21 Kapitalverlust und Überschuldung
 
-Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz 1 des Obligationenrechts (OR)[^42] und für die Berechnung einer Überschuldung nach Artikel 725 Absatz 2 OR werden nicht als Fremdkapital berücksichtigt:
+Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz 1 des Obligationenrechts (OR)[^43] und für die Berechnung einer Überschuldung nach Artikel 725 Absatz 2 OR werden nicht als Fremdkapital berücksichtigt:
 
 - a. Darlehen, die der Kanton als Härtefallmassnahme im Einklang mit dieser Verordnung gewährt;
 - b. Kredite, die er als Härtefallmassnahme im Einklang mit dieser Verordnung verbürgt oder garantiert.
@@ -352,7 +354,7 @@ Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz
 
 Für den Vollzug dieser Verordnung auf Seite des Bundes ist das SECO zuständig.
 
-###### Art. 22a[^43] Übergangsbestimmungen zur Änderung vom 31. März 2021
+###### Art. 22a[^44] Übergangsbestimmungen zur Änderung vom 31. März 2021
 
 <sup>1</sup> Das Dividendenverbot nach Artikel 6 Buchstabe a in der Fassung der Änderung vom 31. März 2021 gilt für Unternehmen, denen Härtefallhilfen ab dem 1. April 2021 zugesichert werden.
 
@@ -404,7 +406,7 @@ Verteilschlüssel nach Artikel 15 Absatz 1
 | 24 | NE | 2,04 % |
 | 25 | GE | 7,11 % |
 | 26 | JU | 0,70 % |
-| **Total** |  | **100 %** |
+| Total |  | **100 %** |
 
 [^1]: SR 818.102
 [^2]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
@@ -440,12 +442,13 @@ Verteilschlüssel nach Artikel 15 Absatz 1
 [^32]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 19. Juni 2021 (AS 2021 356).
 [^33]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
 [^34]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. April 2021 (AS 2021 184).
-[^35]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^35]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Okt. 2021 bis zum 30. April 2022 (AS 2021 884).
 [^36]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^37]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^38]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
-[^39]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^38]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^39]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
 [^40]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^41]: SR 281.1
-[^42]: SR 220
-[^43]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^41]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^42]: SR 281.1
+[^43]: SR 220
+[^44]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
