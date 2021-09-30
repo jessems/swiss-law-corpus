@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2934/show_as_json"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la police cantonale
 
 (LPol)
 
-du 11.11.2016 (état 01.09.2021)
+du 11.11.2016 (état 01.10.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -618,21 +618,35 @@ ordonne:[^1]
 
 <sup>5</sup> Les communes doivent mettre gratuitement à disposition de la police cantonale leurs enregistrements.
 
-###### Art. 59 Recherche automatisée de véhicules et de personnes
+###### Art. 59 Recherche automatisée de véhicules \*
 
-<sup>1</sup> La police cantonale peut procéder à la saisie automatisée de plaques de contrôle de véhicules aux fins de comparaison dans des bases de données.
+<sup>1</sup> La police cantonale peut enregistrer de manière automatisée (optiquement) les véhicules et leurs plaques d'immatriculation à des fins de recherche de personnes ou de biens et pour la prévention, la détection et la poursuite de crimes et de délits. \*
 
-<sup>2</sup> La comparaison automatisée des données est admissible:
+<sup>2</sup> Elle peut comparer automatiquement les données avec des bases de données, les analyser et les utiliser pour créer des profils de mouvements. La comparaison automatisée des données est admissible: \*
 
 - a) avec les systèmes de recherches informatisées de personnes et d’objets;
-- b) avec les avis de recherche de la police cantonale.
+- b) \* avec les avis de recherche de la police cantonale;
+- c) \* avec des informations sur les plaques d’immatriculation de véhicules dont le détenteur s'est vu retirer ou refuser son permis de conduire.
 
-<sup>3</sup> Les données saisies automatiquement sont effacées:
+<sup>3</sup> Les données enregistrées automatiquement sont effacées: \*
 
-- a) immédiatement dans les cas où la comparaison avec les bases de données n’a donné aucun résultat;
-- b) dans les délais prévus par les dispositions applicables de la procédure administrative ou pénale concernée lorsqu’une concordance est établie.
+- a) \* dans un délai de 100 jours maximum dans les cas où la comparaison avec les bases de données n’a donné aucun résultat;
+- b) \* dans les délais prévus par les dispositions applicables de la procédure administrative ou pénale concernée lorsqu’une concordance est établie.
 
-<sup>4</sup> L’article 58 alinéa 3 lettres b à e s’applique pour le surplus par analogie
+<sup>4</sup> La police cantonale peut, dans un délai de 100 jours au maximum, utiliser les données enregistrées automatiquement à des fins: \*
+
+- a) \* d’enquête sur les crimes et les délits;
+- b) \* de recherche de personnes disparues ou évadées.
+
+<sup>5</sup> L’article 58 alinéa 3 lettres b à e s’applique pour le surplus par analogie. \*
+
+###### Art. 59a \* Echange de données dans le cadre de la procédure d'appel
+
+<sup>1</sup> Aux fins mentionnées à l’article 59 alinéa 1, la police cantonale peut, par le biais d’une procédure d’appel en ligne, obtenir des données relatives à la recherche automatisée de véhicules auprès d'autres autorités de police fédérales, cantonales et communales, de la police nationale du Liechtenstein, de l'Office fédéral des routes (OFROU) et de l'Office fédéral de la douane et de la sécurité des frontières (OFDF) et traiter les données ainsi collectées conformément à l'article 59 alinéa 3.
+
+<sup>2</sup> Aux fins prévues à l'article 59 alinéa 1, la police cantonale peut, par le biais d’une procédure d’appel en ligne, communiquer les données issues de la recherche automatisée de véhicules à d'autres autorités de police fédérales, cantonales et communales, à la police nationale du Liechtenstein et à l'OFDF.
+
+<sup>3</sup> A cette fin, elle peut mettre en place des interfaces d’échange avec les systèmes respectifs de ces autorités en matière de détection automatisée de véhicules.
 
 # 6 Statut des membres de la police cantonale
 
@@ -925,6 +939,19 @@ RCV BO/Abl. 49/2016, 49/2017
 | 09.05.2019 | 01.01.2020 | Titre T1 | introduit | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Art. T1-1 | introduit | RO/AGS 2020-007, 2020-008 |
 | 08.06.2021 | 01.09.2021 | Art. 31 al. 1 | modifié | RO/AGS 2021-101, 2021-102 |
+| 10.06.2021 | 01.10.2021 | Art. 59 | titre modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 1 | modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 2 | modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 2, b) | modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 2, c) | introduit | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 3 | modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 3, a) | modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 3, b) | modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 4 | modifié | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 4, a) | introduit | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 4, b) | introduit | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 al. 5 | introduit | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59a | introduit | RO/AGS 2021-141, 2021-142 |
 
 # Tableau des modifications par disposition
 
@@ -932,6 +959,19 @@ RCV BO/Abl. 49/2016, 49/2017
 |---|---|---|---|---|
 | Acte législatif | 11.11.2016 | 01.01.2018 | première version | BO/Abl. 49/2016, 49/2017 |
 | Art. 31 al. 1 | 08.06.2021 | 01.09.2021 | modifié | RO/AGS 2021-101, 2021-102 |
+| Art. 59 | 10.06.2021 | 01.10.2021 | titre modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 1 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 2 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 2, b) | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 2, c) | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 3 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 3, a) | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 3, b) | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 4 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 4, a) | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 4, b) | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 5 | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
+| Art. 59a | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
 | Art. 71 al. 1, f) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
 | Titre T1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
 | Art. T1-1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2021-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2934/show_as_json"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/2974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Kantonspolizei
 
 (PolG)
 
-vom 11.11.2016 (Stand 01.09.2021)
+vom 11.11.2016 (Stand 01.10.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -618,21 +618,35 @@ verordnet:[^1]
 
 <sup>5</sup> Die Gemeinden stellen ihre Aufnahmen der Kantonspolizei kostenlos zur Verfügung.
 
-###### Art. 59 Automatisierte Fahrzeug- und Personenfahndung
+###### Art. 59 Automatisierte Fahrzeugfahndung \*
 
-<sup>1</sup> Die Kantonspolizei kann Kontrollschilder von Fahrzeugen automatisiert erfassen, um sie mit Datenbanken abzugleichen.
+<sup>1</sup> Die Polizei kann zur Fahndung nach Personen oder Sachen sowie zur Verhinderung, Entdeckung und Verfolgung von Verbrechen und Vergehen Fahrzeuge sowie Kontrollschilder von Fahrzeugen automatisiert (optisch) erfassen. \*
 
-<sup>2</sup> Der automatisierte Abgleich ist zulässig:
+<sup>2</sup> Sie kann die Daten mit Datenbanken automatisiert abgleichen, analysieren und zur Erstellung von Bewegungsprofilen nutzen. Der automatisierte Abgleich ist zulässig: \*
 
 - a) mit den elektronischen Personen- und Sachfahndungsregistern;
-- b) mit den Ausschreibungen der Kantonspolizei.
+- b) \* mit den Ausschreibungen der Kantonspolizei;
+- c) \* mit Angaben zu Kontrollschildern von Fahrzeugen, deren Haltern der Führerausweis entzogen oder verweigert worden ist.
 
-<sup>3</sup> Die automatisch erfassten Daten werden wie folgt gelöscht:
+<sup>3</sup> Die automatisch erfassten Daten werden wie folgt gelöscht: \*
 
-- a) sofort in den Fällen ohne Übereinstimmung mit einer Datenbank;
-- b) im Falle einer Übereinstimmung mit einer Datenbank gemäss den Bestimmungen des betreffenden Verwaltungs- oder Strafverfahrens.
+- a) \* innert einer Frist von maximal 100 Tagen in den Fällen ohne Übereinstimmung mit einer Datenbank;
+- b) \* innert den Fristen gemäss den Bestimmungen des betreffenden Verwaltungs- oder Strafverfahrens im Falle einer Übereinstimmung mit einer Datenbank.
 
-<sup>4</sup> Artikel 58 Absatz 3 Buchstaben b bis e sind zudem analog anwendbar.
+<sup>4</sup> Die Kantonspolizei darf die automatisch erfassten Daten während höchstens 100 Tagen verwenden zur: \*
+
+- a) \* Aufklärung von Verbrechen und Vergehen;
+- b) \* Fahndung nach vermissten oder entwichenen Personen.
+
+<sup>5</sup> Artikel 58 Absatz 3 Buchstaben b bis e sind zudem analog anwendbar. \*
+
+###### Art. 59a \* Datenaustausch im Abrufverfahren
+
+<sup>1</sup> Die Kantonspolizei kann Daten der automatisierten Fahrzeugfahndung bei anderen Polizeibehörden des Bundes, der Kantone und der Gemeinden, der Landespolizei Liechtenstein, dem Bundesamt für Strassen (ASTRA) sowie dem Bundesamt für Zoll und Grenzsicherheit (BAZG) zu den in Artikel 59 Absatz 1 genannten Zwecken im Abrufverfahren beschaffen und erhobene Daten gemäss Artikel 59 Absatz 3 bearbeiten.
+
+<sup>2</sup> Die Kantonspolizei kann Daten der automatisierten Fahrzeugfahndung anderen Polizeibehörden des Bundes, der Kantone und der Gemeinden, der Landespolizei Liechtenstein sowie dem BAZG zu den in Artikel 59 Absatz 1 genannten Zwecken im Abrufverfahren bekanntgeben.
+
+<sup>3</sup> Dazu kann sie Schnittstellen mit den Systemen zur automatisierten Fahrzeugerfassung dieser Behörden einrichten.
 
 # 6 Status der Mitglieder der Kantonspolizei
 
@@ -925,6 +939,19 @@ CSW BO/Abl. 49/2016, 49/2017
 | 09.05.2019 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | 08.06.2021 | 01.09.2021 | Art. 31 Abs. 1 | geändert | RO/AGS 2021-101, 2021-102 |
+| 10.06.2021 | 01.10.2021 | Art. 59 | Titel geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 1 | geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 2 | geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 2, b) | geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 2, c) | eingefügt | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 3 | geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 3, a) | geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 3, b) | geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 4 | geändert | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 4, a) | eingefügt | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 4, b) | eingefügt | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59 Abs. 5 | eingefügt | RO/AGS 2021-141, 2021-142 |
+| 10.06.2021 | 01.10.2021 | Art. 59a | eingefügt | RO/AGS 2021-141, 2021-142 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -932,6 +959,19 @@ CSW BO/Abl. 49/2016, 49/2017
 |---|---|---|---|---|
 | Erlass | 11.11.2016 | 01.01.2018 | Erstfassung | BO/Abl. 49/2016, 49/2017 |
 | Art. 31 Abs. 1 | 08.06.2021 | 01.09.2021 | geändert | RO/AGS 2021-101, 2021-102 |
+| Art. 59 | 10.06.2021 | 01.10.2021 | Titel geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 1 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 2 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 2, b) | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 2, c) | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 3 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 3, a) | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 3, b) | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 4 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 4, a) | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 4, b) | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 5 | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
+| Art. 59a | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
 | Art. 71 Abs. 1, f) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
 | Titel T1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | Art. T1-1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
