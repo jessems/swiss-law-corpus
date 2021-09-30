@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.112"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2020-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/317.112/versions/567/show_as_json"
+version: "2021-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/317.112/versions/1023/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13563"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung der Hochschule Luzern, FH Zentralschweiz
 
 (PVo-HSLU)
 
-vom 06.07.2016 (Stand 01.09.2020)
+vom 06.07.2016 (Stand 01.10.2021)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Dieser Personalverordnung unterstehen die Dozierenden sowie die Assistierenden und wissenschaftlichen Mitarbeitenden der Hochschule Luzern.
 
-<sup>2</sup> Die Artikel 2–7, 12–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden. \*
+<sup>2</sup> Die Artikel 2–7, 12–14, 17–19, 21, 21a, 23 und 23a gelten zusätzlich für die technischen und administrativen Mitarbeitenden. \*
 
 ###### Art. 2 Verhältnis zum kantonalen Personalrecht
 
@@ -194,6 +194,12 @@ beschliesst:
 
 <sup>3</sup> Die Mitarbeitenden sind verpflichtet, auf geistiges Eigentum Dritter, welches sie im Rahmen ihrer Tätigkeit verwenden, hinzuweisen.
 
+###### Art. 21a \* Massnahmen zum Schutz der Mitarbeitenden im Zusammenhang mit COVID-19
+
+<sup>1</sup> Die Fachhochschulleitung kann für Mitarbeitende im Zusammenhang mit der Bekämpfung der Covid-19-Epidemie die Teilnahme an repetitiven Pool-Tests anordnen. Die vorgesetzte Person oder die zuständige HR-verantwortliche Person darf die Teilnahme überprüfen. Das Ergebnis der Überprüfung darf einzig zur Umsetzung von angemessenen Schutzmassnahmen verwendet werden.
+
+<sup>2</sup> Für Mitarbeitende, welche in zertifikatspflichtigen Lehrveranstaltungen tätig sind, kann die Fachhochschulleitung das Vorliegen eines gültigen Covid-Zertifikats (3G: «getestet», «geimpft», «genesen») anordnen. Allfällige Testkosten werden übernommen. Die Überprüfung der Zertifikate darf an Dritte delegiert werden. Wenn möglich ist das datenminimierte Zertifikat ohne Gesundheitsdaten («Zertifikat Light») zu benutzen.
+
 # 6 Schlussbestimmungen
 
 ###### Art. 22 Übergangsbestimmung für befristete Arbeitsverhältnisse
@@ -203,6 +209,10 @@ beschliesst:
 ###### Art. 23 Übergangsbestimmung zur Arbeitszeit
 
 <sup>1</sup> Ist im Zeitpunkt des Inkrafttretens der Artikel 13 und 15 die Höchstgrenze des übertragbaren positiven Arbeitszeitsaldos überschritten, muss der Abbau oder Ausgleich auf das zulässige Maximum für Assistierende, wissenschaftliche, technische und administrative Mitarbeitende bis spätestens 31. Dezember 2017 und für Dozierende bis spätestens 31. August 2018 erfolgen.
+
+###### Art. 23a \* Befristung Massnahmen zum Schutz der Mitarbeitenden im Zusammenhang mit COVID-19
+
+<sup>1</sup> Artikel 21a tritt am 1. Oktober 2021 in Kraft und gilt längstens bis zum 24. Januar 2022. Wird die Zertifikatspflicht für Arbeitnehmerinnen und Arbeitnehmern nach Artikel 25 Absätze 2<sup>bis</sup> und 2<sup>ter</sup> der Covid-19-Verordnung besondere Lage (SR 818.101.26) vom Bundesrat früher aufgehoben, entfällt Artikel 21a auf denselben früheren Zeitpunkt.
 
 ###### Art. 24 Aufhebung bisheriges Recht
 
@@ -222,6 +232,9 @@ A 2016, 1314
 | 08.05.2020 | 01.09.2020 | Art. 1 Abs. 2 | geändert | A 2020, 1524 |
 | 08.05.2020 | 01.09.2020 | Art. 12 | totalrevidiert | A 2020, 1524 |
 | 08.05.2020 | 01.09.2020 | Art. 18 | totalrevidiert | A 2020, 1524 |
+| 01.10.2021 | 01.10.2021 | Art. 1 Abs. 2 | geändert | A 2021, 1866 |
+| 01.10.2021 | 01.10.2021 | Art. 21a | eingefügt | A 2021, 1866 |
+| 01.10.2021 | 01.10.2021 | Art. 23a | eingefügt | A 2021, 1866 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -229,8 +242,11 @@ A 2016, 1314
 |---|---|---|---|---|
 | Erlass | 06.07.2016 | 01.09.2016 | Erstfassung | A 2016, 1314 |
 | Art. 1 Abs. 2 | 08.05.2020 | 01.09.2020 | geändert | A 2020, 1524 |
+| Art. 1 Abs. 2 | 01.10.2021 | 01.10.2021 | geändert | A 2021, 1866 |
 | Art. 12 | 08.05.2020 | 01.09.2020 | totalrevidiert | A 2020, 1524 |
 | Art. 18 | 08.05.2020 | 01.09.2020 | totalrevidiert | A 2020, 1524 |
+| Art. 21a | 01.10.2021 | 01.10.2021 | eingefügt | A 2021, 1866 |
+| Art. 23a | 01.10.2021 | 01.10.2021 | eingefügt | A 2021, 1866 |
 
 [^1]: NG 317.11
 [^2]: SRL Nr. 52
