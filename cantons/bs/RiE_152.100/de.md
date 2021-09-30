@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2018-06-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/4449/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/5326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen
 
-Vom 24. Oktober 2002 (Stand 14. Juni 2018)
+Vom 24. Oktober 2002 (Stand 1. Oktober 2021)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -89,7 +89,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 11 Konstituierende Sitzung
 
-<sup>1</sup> Zu Beginn einer Amtsperiode versammelt sich der Einwohnerrat zur konstituierenden Sitzung. Diese wird bis zur Wahl der Präsidentin oder des Präsidenten vom an Lebensjahren ältesten Mitglied geleitet.
+<sup>1</sup> Zu Beginn einer neuen Amtsperiode versammelt sich der Einwohnerrat zur konstituierenden Sitzung. Diese wird bis und mit der Wahl der Präsidentin oder des Präsidenten gemeinsam vom an Lebensjahren ältesten sowie an Lebensjahren jüngsten anwesenden Mitglied geleitet. Sie halten ihre Ansprache in alphabetischer Reihenfolge. Das Mitglied, das als zweites gesprochen hat, führt die Wahl der Präsidentin oder des Präsidenten durch. \*
 
 ###### § 12 Präsidium und Statthalteramt
 
@@ -648,6 +648,7 @@ KB 20.11.2002
 | 25.04.2018 | 14.06.2018 | § 53 Abs. 3 | geändert | KB 05.05.2018 |
 | 25.04.2018 | 14.06.2018 | § 54 Abs. 3 | geändert | KB 05.05.2018 |
 | 25.04.2018 | 14.06.2018 | § 55 Abs. 1 | geändert | KB 05.05.2018 |
+| 28.04.2021 | 01.10.2021 | § 11 Abs. 1 | geändert | KB 05.05.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -660,6 +661,7 @@ KB 20.11.2002
 | § 4 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 5 Abs. 1 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 9 Abs. 3 | 27.08.2014 | 03.10.2014 | eingefügt | - |
+| § 11 Abs. 1 | 28.04.2021 | 01.10.2021 | geändert | KB 05.05.2021 |
 | § 14 Abs. 2 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
 | § 15 | 25.04.2018 | 14.06.2018 | Titel geändert | KB 05.05.2018 |
 | § 15 Abs. 1 | 25.04.2018 | 14.06.2018 | geändert | KB 05.05.2018 |
