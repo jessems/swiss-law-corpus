@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "752.21"
 title: "Verordnung zum Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/185374/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/238253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15663"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Vollzugsgesetz zur eidgenössischen
 Gewässerschutzgesetzgebung
-vom 21. Januar 1997 (Stand 1. Oktober 2017)
+vom 21. Januar 1997 (Stand 1. Oktober 2021)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -84,12 +84,12 @@ Bergbau vom 7. April 19195 erforderlich ist, einschliesslich aller Nebenbauten
 und -anlagen; davon ausgenommen sind damit in Verbindung stehende
 Kleinkläranlagen zur Reinigung des häuslichen Abwassers;
 g) Abfallanlagen, ausgenommen bei zentralen Abwasserreinigungsanlagen;
-h) belasteten Standorten nach der Bundesgesetzgebung über den Umweltschutz 6;
+h) belasteten Standorten nach der Bundesgesetzgebung über den Umweltschutz6;
 i) Terrainveränderungen und Bodenverbesserungen;
 j) Aushubmaterialexporten;
 k) Anlagen mit wassergefährdenden Flüssigkeiten, ausgenommen bei zentralen
 Abwasserreinigungsanlagen;
-l) Rohrleitungen nach der Bundesgesetzgebung über Rohrleitungsanlagen 7;
+l) Rohrleitungen nach der Bundesgesetzgebung über Rohrleitungsanlagen7;
 m) Antennenanlagen, insbesondere Mobilfunkantennen und -anlagen;
 n) Windenergieanlagen;
 o) Solaranlagen;
@@ -133,10 +133,9 @@ a) Vorhaben, die einer Bewilligung, Konzession oder Plangenehmigung des
 Bundes bedürfen;
 b)* Vorprüfungen und Genehmigungen von kommunalen Rahmennutzungsund Sondernutzungsplänen im Bereich des Gewässerschutzes;
 c) Gesuchen um Vorprüfung von kommunalen Abwasserreglementen;
-d) Vorprüfungen und Genehmigungen von Vereinbarungen über Zweckverbände und Gemeindeverbände; 11
+d) Vorprüfungen und Genehmigungen von Vereinbarungen über Zweckverbände und Gemeindeverbände;11
 e) Rechtsmittelverfahren im Bereich des Gewässerschutzes, einschliesslich aufsichtsrechtlicher Verfahren;
-f) der Wahrung der Parteirechte des Baudepartementes bei Widerhandlungen
-gegen Bestimmungen des Umweltschutzes 12.
+f)* der Wahrung der Parteirechte des Bau- und Umweltdepartementes bei Widerhandlungen gegen Bestimmungen des Umweltschutzes12.
 5
 
 Art. 3*
@@ -191,11 +190,11 @@ Für das Einreichen von Gesuchen um globale Abgeltungen an die Finanzierung
 von Gewässerschutzanlagen oder -massnahmen beim zuständigen Bundesamt und
 den Abschluss von Programmvereinbarungen mit dem Bund sind zuständig:
 a) das Volkswirtschaftsdepartement für Massnahmen der Landwirtschaft zur
-Verhinderung der Abschwemmung und Auswaschung von Stoffen; 18
-b) das Baudepartement in den übrigen Fällen.
+Verhinderung der Abschwemmung und Auswaschung von Stoffen;18
+b)* das Bau- und Umweltdepartement in den übrigen Fällen.
 1
 
-Art. 3quater* bquater) Zusicherung und Ausrichtung von Kantonsbeiträgen 19
+Art. 3quater* bquater) Zusicherung und Ausrichtung von Kantonsbeiträgen19
 Für die Zusicherung und Ausrichtung von Kantonsbeiträgen an die Finanzierung
 von Gewässerschutzanlagen oder -massnahmen sind zuständig:
 a) das Landwirtschaftsamt für Massnahmen der Landwirtschaft zur Verhinderung der Abschwemmung und Auswaschung von Stoffen;20
@@ -204,7 +203,7 @@ b)* das Amt für Wasser und Energie in den übrigen Fällen.
 
 Art. 3quinquies* bquinquies) Verfahren
 1. Anrechenbare Kosten
-Die anrechenbaren Kosten bestimmen sich nach dem Bundesrecht 21 und der Programmvereinbarung.
+Die anrechenbaren Kosten bestimmen sich nach dem Bundesrecht21 und der Programmvereinbarung.
 1
 
 13
@@ -277,9 +276,8 @@ Art. 4
 c) Gewässerschutzrechtliche Bewilligungen und Verfügungen bei
 Wasserrechtsverleihungen23*
 
-Das Baudepartement vollzieht die gewässerschutzrechtlichen Vorschriften bei
-Verleihungen nach dem Gesetz über die Gewässernutzung vom 5. Dezember
-1960.24
+Das Bau- und Umweltdepartement vollzieht die gewässerschutzrechtlichen Vorschriften bei Verleihungen nach dem Gesetz über die Gewässernutzung vom
+5. Dezember 1960.24*
 1
 
 22
@@ -299,7 +297,7 @@ d) Gewässerraum
 
 Das Amt für Raumentwicklung und Geoinformation ist die zuständige Stelle des
 Kantons für die Beratung und Unterstützung der Gemeinden beim Vollzug der
-Vorschriften über die Festlegung des Raumbedarfs der Gewässer und die Berücksichtigung dieser Vorschriften bei der Richt- und Nutzungsplanung. 25
+Vorschriften über die Festlegung des Raumbedarfs der Gewässer und die Berücksichtigung dieser Vorschriften bei der Richt- und Nutzungsplanung.25
 1
 
 Art. 5*
@@ -315,7 +313,7 @@ Gewässerschutz und die getroffenen Massnahmen.26*
 1
 
 Das Amt für Verbraucherschutz und Veterinärwesen informiert über Badeplätze,
-bei denen die Voraussetzungen für das Baden nicht erfüllt sind. 27
+bei denen die Voraussetzungen für das Baden nicht erfüllt sind.27
 2
 
 Art. 6*
@@ -330,8 +328,8 @@ Art. 7*
 
 Richtlinien und Weisungen
 
-Das Baudepartement kann Richtlinien und Weisungen erlassen, insbesondere
-über:
+Das Bau- und Umweltdepartement kann Richtlinien und Weisungen erlassen,
+insbesondere über:*
 a) das Versickernlassen und das Einleiten von nicht verschmutztem Abwasser;
 b) die Führung des Abwasserkatasters;
 c) die Erstellung des Finanzplans;
@@ -417,7 +415,8 @@ Gesuche
 
 (2.)
 
-Für Gesuche werden die von der zuständigen Stelle zur Verfügung gestellten Formulare verwendet.
+Für Gesuche werden die von der zuständigen Stelle zur Verfügung gestellten
+Formulare verwendet.
 1
 
 28
@@ -505,7 +504,7 @@ Art. 16ter*
 Anforderungen an den Stand der Technik32
 
 Die Anforderungen an den bei der Herstellung von Anlageteilen einzuhaltenden
-Stand der Technik richten sich nach den Richtlinien und Normen des Schweizeri schen Vereins für technische Inspektionen (SVTI).
+Stand der Technik richten sich nach den Richtlinien und Normen des Schweizerischen Vereins für technische Inspektionen (SVTI).
 1
 
 Art. 16quater* Kontrollen durch die zuständigen Stellen33
@@ -522,7 +521,7 @@ Die bewilligungspflichtigen und meldepflichtigen Lageranlagen mit wassergefährd
 
 Art. 17*
 
-Register der Lageranlagen mit wassergefährdenden Flüssigkeiten 34
+Register der Lageranlagen mit wassergefährdenden Flüssigkeiten34
 
 Das kantonale und die kommunalen Register der bewilligungs- und meldepflichtigen Lagerbehälter mit wassergefährdenden Flüssigkeiten enthalten insbesondere:
 a) die Anlagekennzeichnung (Tanknummer);
@@ -557,9 +556,9 @@ Art. 17bis*
 Verfügungen der zuständigen Stellen
 
 Kommt der Inhaber einer bewilligungspflichtigen Anlage oder eines regelmässig
-zu kontrollierenden Leckanzeigesystems 35 seinen Pflichten bezüglich periodischer
+zu kontrollierenden Leckanzeigesystems35 seinen Pflichten bezüglich periodischer
 Kontrolle oder Behebung von festgestellten Mängeln nicht innert angemessener
-Frist nach, so erlässt die für die Bewilligung der Anlage zuständige Stelle 36 die erforderlichen Verfügungen.
+Frist nach, so erlässt die für die Bewilligung der Anlage zuständige Stelle36 die erforderlichen Verfügungen.
 1
 
 Art. 17ter*
@@ -577,7 +576,7 @@ Die schriftliche Meldung erfolgt auf dem amtlichen Formular.
 Die politische Gemeinde übermittelt die Meldung nach Abs. 2 dieser Bestimmung dem Amt für Umwelt, wenn der Kanton zuständig ist.*
 3
 
-Für Meldungen von Ausserbetriebnahmen bewilligungspflichtiger Anlagen 38
+Für Meldungen von Ausserbetriebnahmen bewilligungspflichtiger Anlagen38
 werden diese Vorschriften sachgemäss angewendet.
 4
 
@@ -725,6 +724,7 @@ Art. 2
 Art. 2, Abs. 1
 Art. 2bis
 Art. 2bis, Abs. 5, b)
+Art. 2bis, Abs. 5, f)
 Art. 3
 Art. 3
 Art. 3, Abs. 2
@@ -732,6 +732,7 @@ Art. 3bis
 Art. 3bis, Abs. 2
 Art. 3bis, Abs. 3
 Art. 3ter
+Art. 3ter, Abs. 1, b)
 Art. 3quater
 Art. 3quater, Abs. 1, b)
 Art. 3quinquies
@@ -740,6 +741,7 @@ Art. 3septies
 Art. 3octies
 Art. 3novies
 Art. 4
+Art. 4, Abs. 1
 Art. 4bis
 Art. 5
 Art. 5bis
@@ -747,13 +749,10 @@ Art. 5bis, Abs. 1
 Art. 6
 Art. 6, Abs. 1
 Art. 7
+Art. 7, Abs. 1
 Art. 9
 Art. 9, Abs. 1
 Gliederungstitel 1.3.
-Art. 9ter
-Art. 10
-Art. 11
-Art. 13, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -765,12 +764,14 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 Artikeltitel geändert
 aufgehoben
 Artikeltitel geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -779,19 +780,17 @@ eingefügt
 eingefügt
 eingefügt
 Artikeltitel geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
@@ -803,6 +802,7 @@ nGS-Fundstelle
 2017-043
 2017-043
 2017-050
+2021-066
 42–101
 2017-043
 
@@ -815,6 +815,7 @@ Erlassdatum
 16.05.2017
 16.05.2017
 27.06.2017
+29.06.2021
 30.10.2007
 16.05.2017
 
@@ -827,6 +828,7 @@ keine Angabe
 01.07.2017
 01.07.2017
 01.10.2017
+01.10.2021
 keine Angabe
 01.07.2017
 
@@ -842,6 +844,7 @@ keine Angabe
 2017-043
 2017-043
 46–31
+2021-066
 46–31
 2017-043
 46–31
@@ -854,6 +857,7 @@ keine Angabe
 16.05.2017
 16.05.2017
 07.12.2010
+29.06.2021
 07.12.2010
 16.05.2017
 07.12.2010
@@ -866,6 +870,7 @@ keine Angabe
 01.07.2017
 01.07.2017
 keine Angabe
+01.10.2021
 keine Angabe
 01.07.2017
 keine Angabe
@@ -875,6 +880,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+2021-066
 2017-043
 2017-043
 46–90
@@ -882,14 +888,12 @@ keine Angabe
 42–101
 2017-043
 46–31
+2021-066
 42–101
 2017-043
 37–97
-37–97
-34–13
-37–97
-2017-050
 
+29.06.2021
 16.05.2017
 16.05.2017
 21.06.2011
@@ -897,14 +901,12 @@ keine Angabe
 30.10.2007
 16.05.2017
 07.12.2010
+29.06.2021
 30.10.2007
 16.05.2017
 02.07.2002
-02.07.2002
-24.11.1998
-02.07.2002
-27.06.2017
 
+01.10.2021
 01.07.2017
 01.07.2017
 keine Angabe
@@ -912,18 +914,19 @@ keine Angabe
 keine Angabe
 01.07.2017
 keine Angabe
+01.10.2021
 keine Angabe
 01.07.2017
 01.01.2003
-01.01.2003
-keine Angabe
-01.01.2003
-01.10.2017
 
 13
 
 752.21
 Bestimmung
+Art. 9ter
+Art. 10
+Art. 11
+Art. 13, Abs. 1
 Art. 14
 Art. 14, Abs. 1
 Art. 15
@@ -955,6 +958,10 @@ Art. 22
 Anhang 1
 
 Änderungstyp
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -986,6 +993,10 @@ geändert
 Inhalt geändert
 
 nGS-Fundstelle
+37–97
+34–13
+37–97
+2017-050
 42–101
 2017-043
 42–101
@@ -1017,6 +1028,10 @@ nGS-Fundstelle
 2017-043
 
 Erlassdatum
+02.07.2002
+24.11.1998
+02.07.2002
+27.06.2017
 30.10.2007
 16.05.2017
 30.10.2007
@@ -1048,6 +1063,10 @@ Erlassdatum
 16.05.2017
 
 Vollzugsbeginn
+01.01.2003
+keine Angabe
+01.01.2003
+01.10.2017
 keine Angabe
 01.07.2017
 keine Angabe
@@ -1085,10 +1104,6 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
 32–23
@@ -1097,10 +1112,6 @@ nGS-Fundstelle
 37–97
 37–97
 37–97
-37–97
-37–97
-37–97
-42–101
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1110,19 +1121,11 @@ Erlassdatum
 02.07.2002
 02.07.2002
 02.07.2002
-02.07.2002
-02.07.2002
-02.07.2002
-30.10.2007
 
 14
 
 Vollzugsbeginn
 01.03.1997
-keine Angabe
-01.01.2003
-01.01.2003
-01.01.2003
 keine Angabe
 01.01.2003
 01.01.2003
@@ -1136,23 +1139,31 @@ Gliederungstitel 1.3.
 Art. 9ter
 Art. 11
 Art. 18
-Art. 19
-Art. 19bis
-Art. 22
-Art. 1
 
 752.21
 Erlassdatum
+02.07.2002
+02.07.2002
+02.07.2002
+30.10.2007
 30.10.2007
 30.10.2007
 30.10.2007
 
 Vollzugsbeginn
+01.01.2003
+01.01.2003
+01.01.2003
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 19
+Art. 19bis
+Art. 22
+Art. 1
 Art. 2
 Art. 3
 Art. 3bis
@@ -1263,25 +1274,17 @@ Art. 2bis
 Art. 3
 
 16.05.2017
-16.05.2017
-16.05.2017
-16.05.2017
-16.05.2017
 
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
 01.07.2017
 
 Art. 3, Abs. 2
-Art. 3bis, Abs. 2
-Art. 3bis, Abs. 3
-Art. 3quater, Abs. 1, b)
-Art. 4bis
 
 Änderungstyp
 geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 Artikeltitel geändert
 geändert
@@ -1318,12 +1321,12 @@ geändert
 eingefügt
 Artikeltitel geändert
 aufgehoben
-geändert
-geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
+37–97
+37–97
+37–97
+42–101
 42–101
 42–101
 42–101
@@ -1361,10 +1364,6 @@ nGS-Fundstelle
 2017-043
 2017-043
 2017-043
-2017-043
-2017-043
-2017-043
-2017-043
 
 15
 
@@ -1383,8 +1382,16 @@ Erlassdatum
 16.05.2017
 16.05.2017
 16.05.2017
+16.05.2017
+16.05.2017
+16.05.2017
+16.05.2017
 27.06.2017
 27.06.2017
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
 
 16
 
@@ -1402,10 +1409,22 @@ Vollzugsbeginn
 01.07.2017
 01.07.2017
 01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 01.10.2017
 01.10.2017
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
 Bestimmung
+Art. 3bis, Abs. 2
+Art. 3bis, Abs. 3
+Art. 3quater, Abs. 1, b)
+Art. 4bis
 Art. 5
 Art. 5bis, Abs. 1
 Art. 6, Abs. 1
@@ -1421,8 +1440,16 @@ Art. 21, Abs. 1
 Anhang 1
 Art. 2bis, Abs. 5, b)
 Art. 13, Abs. 1
+Art. 2bis, Abs. 5, f)
+Art. 3ter, Abs. 1, b)
+Art. 4, Abs. 1
+Art. 7, Abs. 1
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1436,6 +1463,10 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1453,8 +1484,16 @@ nGS-Fundstelle
 2017-043
 2017-043
 2017-043
+2017-043
+2017-043
+2017-043
+2017-043
 2017-050
 2017-050
+2021-066
+2021-066
+2021-066
+2021-066
 
 752.21
 Anhang1
