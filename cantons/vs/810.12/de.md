@@ -1,370 +1,176 @@
 ---
 jurisdiction: "VS"
 number: "810.12"
-title: "Verordnung über die Betriebsbewilligungen für Krankenanstalten und -institutionen"
+title: "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen"
 lang: "de"
-version: "1996-12-01"
-source: "https://www.lexfind.ch/tolv/97694/de"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.12/versions/2953/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19176"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.12
 
-Verordnung
-über die Betriebsbewilligungen für
-Krankenanstalten und -institutionen
-vom 26.03.1997 (Stand 01.12.1996)
+Verordnung<br>über die Betriebsbewilligungen für Gesundheitsinstitutionen
+
+vom 01.09.2021 (Stand 01.10.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesundheitsgesetz vom 9. Februar 1996, namentlich den
-sechsten Abschnitt;
-auf Antrag des Gesundheitsdepartements,
-beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+eingesehen das Kapitel 5 des Gesundheitsgesetzes vom 12. März 2020 (GG);
 
-Zweck
-
-Mit dieser Verordnung werden die gesetzlichen Bestimmungen betreffend
-die Voraussetzungen für die Erteilung einer Betriebsbewilligung für Krankenanstalten und -institutionen näher ausgeführt.
-1
-
-Das Departement kann, nach Anhörung der beteiligten Kreise und nötigenfalls mit Hilfe von Experten, für jede Kategorie von Krankenanstalten
-und -institutionen Richtlinien erlassen, die die technischen und evolutiven
-Kriterien der Voraussetzungen für die Erteilung von Bewilligungen präzisieren. Dies betrifft namentlich die Zweckbestimmung und die Bezeichnung
-der Anstalt, die berufliche Qualifikation der Verantwortlichen und des Personals und die Anforderungen betreffend Räumlichkeiten und Ausrüstung sowie betreffend Hygiene, Qualität und Sicherheit.
-2
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
+eingesehen das Gesetz über die Eingliederung behinderter Menschen vom 31. Januar 1991;
 
-810.12
-Art. 2
+auf Antrag des für die Gesundheit zuständigen Departements,
 
-Bewilligungspflicht
+verordnet:
 
-Die Errichtung, die Erweiterung, der Umbau sowie der Betrieb einer öffentlichen oder privaten Krankenanstalt oder -institution, die der Förderung,
-Verbesserung, Erhaltung oder Wiederherstellung der Gesundheit dient, und
-deren Leistungen namentlich die Bereiche der Prävention, der Diagnose,
-der Hilfe und Pflege, der Behandlung, der Rehabilitation, des Transports,
-der Beherbergung und der Betreuung der Patienten umfassen, unterliegen
-der Bewilligungspflicht.
-1
+# 1 Allgemeine Bestimmungen
 
-Art. 3
+###### Art. 1 Zweck
 
-Kategorien
+<sup>1</sup> Die vorliegende Verordnung bezweckt die Klarstellung der Bestimmungen, die die Voraussetzungen für die Bewilligung des Betriebs von Gesundheitsinstitutionen festlegen.
 
-Die Krankenanstalten und -institutionen werden in folgende Kategorien
-unterteilt:
-1
-
-a)
-b)
+###### Art. 2 Betriebsbewilligung
 
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+<sup>1</sup> Die Schaffung, die Erweiterung, der Umbau und der Betrieb aller öffentlichen oder privaten Gesundheitsinstitutionen, die die Förderung, die Verbesserung, die Erhaltung oder die Wiederherstellung der Gesundheit bezwecken und deren Leistungen namentlich in den Bereichen Prävention, Diagnose, Unterstützung, kurative Versorgung, Palliative Care, Behandlung, Rehabilitation sowie Transport, Unterbringung und Betreuung der Patienten erbracht werden, bedürfen einer Bewilligung des für das Gesundheitswesen verantwortlichen Departements (nachfolgend: das Departement).
 
-Spitäler und spitalähnliche Anstalten;
-Institutionen, die ambulante Leistungen im Bereich der Diagnose und
-der Behandlung anbieten, mit Ausnahme der Arztpraxen und der Privatpraxen anderer Gesundheitsfachpersonen;
-Pflegeheime für Betagte und analoge Institutionen;
-Spitälern angegliederte medizinisch-technische Institute;
-Laboratorien für medizinische Analysen;
-Forschungszentren;
-Sozialmedizinische Zentren und analoge Institutionen oder Anstalten;
-Heilbäder;
-Gesundheitsligen und andere spezialisierte Institutionen;
-andere, analoge Anstalten oder Institutionen, oder solche, die als Zwischenformen der vorstehend erwähnten zu qualifizieren sind.
+###### Art. 3 Liste der Institutionen, die einer Bewilligung bedürfen
 
-Der Betrieb von Apotheken und Drogerien sowie der Grosshandel mit Arzneimitteln sind in der Verordnung über die Arzneimittelkontrolle vom 20. November 1996 geregelt.
-2
+<sup>1</sup> Die folgenden Gesundheitsinstitutionen sind bertiebsbewilligungspflichtig:
 
-Die Bestimmungen zum Betrieb von Rettungsunternehmen und -institutionen finden sich im Gesetz über die Organisation des Rettungswesens vom
-27. März 1996 sowie in der Ausführungsverordnung vom 20. November
-1996.
-3
+- a) Spitäler;
+- b) Alten- und Pflegeheime (APH), einschliesslich Hospize für Palliative Care;
+- c) Organisationen der Krankenpflege und Hilfe zu Hause (Spitex);
+- d) Tages- und Nachtpflegestrukturen;
+- e) bestimmte ambulante Pflegestrukturen: Gesundheitshäuser, Zentren für Chirurgie, andere Strukturen, die eine gemeinsame Abrechnungsnummer verwenden, je nach Komplexität der Betreuung und Organisation;
+- f) medizinisch-technische Institute, insbesondere: Labor, Apotheke, Radiologie, bildgebende Verfahren, Infusionszentrum;
+- g) Institutionen, die den Patienten im Kanton telemedizinische Mittel im Sinne von Artikel 106 GG anbieten.
 
-Die Bestimmungen zum Betrieb von Anstalten und Institutionen für Suchtkranke finden sich in der Verordnung über den Suchtmittelmissbrauch vom
-20. November 1996.
-4
+###### Art. 4 Bedingungen
 
-Die Bestimmungen über den Betrieb von Bluttransfusionszentren finden
-sich in der entsprechenden Bundesgesetzgebung.
-5
+<sup>1</sup> Die Bewilligung wird denjenigen Gesundheitsinstitutionen erteilt, die je nach Zweckbestimmung, angebotenen Leistungen und gegebenenfalls vorgesehener Aufnahmekapazität:
 
-2
+- a) von einem oder mehreren Verantwortlichen im Besitz der notwendigen Ausbildung und der erforderlichen Titel geleitet werden;
+- b) über genügend qualifiziertes Personal verfügen;
+- c) über eine zweckmässige Organisation zur Erreichung der angestrebten Ziele verfügen;
+- d) über die notwendige Ausrüstung verfügen;
+- e) über geeignete Räumlichkeiten verfügen, die den hygienischen Anforderungen genügen und die Sicherheit gewährleisten;
+- f) über eine Berufshaftpflichtversicherung verfügen, die ihnen eine angemessene Deckung in Bezug auf die Art der mit der entsprechenden Tätigkeit verbundenen Risiken bietet;
+- g) einen Geschäftsplan vorlegen, der die langfristige Fortführung der Betreuung gewährleistet.
 
-810.12
-Die Bestimmungen über den Betrieb von Einrichtungen, die ionisierende
-Strahlen aussenden, finden sich in der Gesetzgebung des Bundes über
-den Strahlenschutz.
-6
+<sup>2</sup> Das Departement kann für jede Kategorie von Gesundheitsinstitutionen Richtlinien verfassen, in denen die technischen und veränderlichen Aspekte der Bewilligungsvoraussetzungen klargestellt werden, insbesondere in Bezug auf die Definition und Bezeichnung der Institution, die Berufsqualifikationen der Verantwortlichen und des Personals, die Anforderungen an die Räumlichkeiten und Geräte sowie die Hygiene-, Qualitäts- und Sicherheitsanforderungen.
 
-Die Bestimmungen über den Betrieb von Laboratorien für Mikrobiologie
-und Serologie finden sich in der entsprechenden Bundesgesetzgebung.
-7
+<sup>3</sup> Bewilligte Institutionen haben der Dienststelle für Gesundheitswesen kostenlos und binnen der festgelegten Fristen die statistischen Daten zur Verfügung zu stellen, die insbesondere für die Überprüfung der Umsetzung der Bestimmungen dieser Verordnung notwendig sind.
 
-Art. 4
+###### Art. 5 Verfahren
 
-Voraussetzungen
+<sup>1</sup> Natürliche oder juristische Personen, die eine Gesundheitsinstitution betreiben wollen, müssen ein schriftliches Gesuch an die Dienststelle für Gesundheitswesen richten.
 
-Die Betriebsbewilligung wird denjenigen Krankenanstalten und -institutionen erteilt, die je nach Zweckbestimmung, angebotenen Leistungen und allenfalls der vorgesehenen Aufnahmekapazität:
-1
+<sup>2</sup> Diesem Gesuch sind folgende Informationen und Dokumente beizulegen:
 
-a)
+- a) der Lebenslauf der für den Betrieb verantwortlichen Person oder Personen sowie ein Strafregisterauszug oder im Falle einer juristischen Person die Statuten oder die Gründungsurkunde;
+- b) die Angabe, welche Person oder Personen für den Betrieb verantwortlich sind;
+- c) eine Beschreibung der Art der Institution sowie ggf. eine Angabe zur Anzahl der Betten;
+- d) Angaben zu den für den Betrieb vorgesehenen Posten für medizinisches und Pflegepersonal sowie für technisches oder Verwaltungspersonal;
+- e) eine Beschreibung der technischen Ausstattung, die den Richtlinien des Departements für die jeweilige Institutionskategorie entsprechen muss;
+- f) Grundrisse des Gebäudes oder der Gebäude sowie eine Beschreibung;
+- g) der "Businessplan";
+- h) allfällige andere Dokumente und Angaben, die das Departement je nach den Eigenheiten jeder Institution anfordert.
 
-b)
-c)
-d)
-e)
+<sup>3</sup> Im Falle der Erweiterung oder des Umbaus einer bereits bewilligten Institution sind nur Informationen über die vorgenommenen Änderungen erforderlich.
 
-von einer oder mehreren verantwortlichen Person(en) geleitet werden, die über die notwendige Ausbildung und die erforderlichen Titel
-verfügt beziehungsweise verfügen;
-über genügend qualifiziertes Personal verfügen;
-über eine zweckmässige Organisation verfügen;
-über die notwendige Ausrüstung verfügen;
-über geeignete Räumlichkeiten verfügen, die den hygienischen Anforderungen genügen und die die Qualität und die Sicherheit gewährleisten.
+<sup>4</sup> Ausgestellte Bewilligungen sind nicht übertragbar.
 
-Art. 5
+###### Art. 6 Betriebsbezeichnung
 
-Erteilung der Bewilligung
+<sup>1</sup> Das Departement legt fest, wie sich eine Institution nennen darf.
 
-Natürliche oder juristische Personen, die eine Krankenanstalt oder -institution betreiben wollen, müssen ein schriftliches Gesuch beim Departement
-einreichen.
-1
+<sup>2</sup> Ausdrücke wie „Spital, Klinik, Präventorium, Sanatorium, medizinische oder Pflegeeinrichtung oder -institution, Poliklinik, Bereitschaftsdienst, Zentrum, Institut“ dürfen nur verwendet werden, wenn die Bewilligung dies ausdrücklich erlaubt.
 
-Folgende Angaben und Unterlagen müssen zusammen mit dem Gesuch
-eingereicht werden:
-2
+###### Art. 7 Ablehnung, Einschränkung oder Entzug der Betriebsbewilligung
 
-a)
+<sup>1</sup> Das Gesuch wird abgelehnt, wenn die für den Betrieb erforderlichen Voraussetzungen nicht erfüllt sind.
 
-b)
-c)
-d)
+<sup>2</sup> Die Bewilligung kann eingeschränkt oder entzogen werden, wenn namentlich:
 
-ein Lebenslauf der Person(en), die für den Betrieb verantwortlich ist
-(sind), mit einem Auszug aus dem Strafregister, beziehungsweise die
-Statuten oder der Gründungsakt, wenn es sich um eine juristische
-Person handelt;
-den oder die Namen der für den Betrieb verantwortlichen Person(en);
-eine Beschreibung der Anstalt und Institution sowie gegebenenfalls
-die Angabe der Anzahl Betten;
-die Angabe der für den Betrieb vorgesehenen Arbeitsstellen für medizinisches Personal, Pflegepersonal und administratives oder technisches Personal;
+- a) eine der Bewilligungsvoraussetzungen nicht oder nicht mehr erfüllt ist;
+- b) der Verantwortliche seine oder die Verantwortlichen ihre Pflichten gemäss Gesundheitsgesetz in schwerwiegender Weise oder wiederholt missachtet oder missachten;
+- c) schwere oder wiederholte Mängel in Bezug auf die Verwaltung oder Organisation der Gesundheitsinstitution, die deren Auftrag beeinträchtigen, festgestellt werden;
+- d) schwere oder wiederholte Mängel in Bezug auf die Versorgungsqualität festgestellt werden.
 
-3
+<sup>3</sup> Der Entzug der Bewilligung wird veröffentlicht. Die Einschränkung kann veröffentlicht werden.
 
-810.12
-e)
+###### Art. 8 Dauer und Erneuerung der Betriebsbewilligung
 
-f)
-g)
+<sup>1</sup> Die Bewilligung wird grundsätzlich für eine Dauer von 5 Jahren erteilt.
 
-eine Beschreibung der technischen Einrichtungen, die den internen
-Richtlinien entsprechen müssen, welche das Departement nach Anhörung der beteiligten Kreise für jede Kategorie von Anstalten und Institutionen erlässt;
-die Gebäudepläne mit einer näheren Beschreibung;
-sämtliche weiteren Dokumente, die vom Departement je nach Eigenheiten der Anstalt oder Institution eingefordert werden.
+<sup>2</sup> Die Bewilligung wird stillschweigend erneuert, sofern die erforderlichen Bewilligungsvoraussetzungen noch immer erfüllt sind.
 
-Beim Aus- oder Umbau einer Krankenanstalt oder -institution, die bereits
-im Besitz einer Bewilligung ist, müssen lediglich diejenigen Angaben eingereicht werden, die sich auf die vorzunehmenden Änderungen beziehen.
-3
+###### Art. 9 Meldepflicht
 
-4
+<sup>1</sup> Jede Änderung in Bezug auf die Voraussetzungen, die zur Erteilung der Bewilligung geführt haben, ist unverzüglich der Dienststelle für Gesundheitswesen zu melden, die überprüft, ob die Bewilligungsvoraussetzungen weiterhin eingehalten werden.
 
-Die Bewilligung ist unübertragbar.
+###### Art. 10 Aufsicht und Inspektion
 
-Art. 6
+<sup>1</sup> Das Departement und die Dienststelle für Gesundheitswesen können in den Gesundheitsinstitutionen jederzeit und ohne Vorankündigung Inspektionen durchführen, um sicherzustellen, dass die erforderlichen Bewilligungsvoraussetzungen erfüllt sind.
 
-Betriebsbezeichnung - Werbung
+<sup>2</sup> Bei Bedarf können sie Sachverständige oder öffentliche oder private Organisationen und Institutionen heranziehen.
 
-Das Departement erlässt Richtlinien für die Namengebung der Anstalten
-und Institutionen.
-1
+# 2 Besondere Bestimmungen
 
-Bezeichnungen wie ''Spital, Klinik, Präventorium, Sanatorium, Anstalt oder
-Institution mit medizinischem oder sozialmedizinischem Charakter, Polyklinik, Bereitschaftsdienst, Zentrum, Institut'' können nur verwendet werden,
-wenn dies in der Bewilligung ausdrücklich vorgesehen ist.
-2
+###### Art. 11 Medizinisch-analytische Labore
 
-Krankenanstalten und -institutionen können grundsätzlich keine Werbung
-betreiben. Vorbehalten bleiben die üblichen Usanzen, namentlich was die
-Öffnungszeiten der Anstalten und -institutionen, die angebotenen Leistungen sowie die Namen und Titel der verantwortlichen Personen betrifft. Die
-Aufsichtskommission der Gesundheitsberufe erlässt hierüber Richtlinien,
-die vom Departement zu genehmigen sind.
-3
+<sup>1</sup> Privatemedizinische Labore und Spitallabore, in denen Analysen durchgeführt werden, bedürfen einer Bewilligung und müssen von Personen geleitet werden, die über die laut eidgenössischer Gesetzgebung erforderliche Ausbildung verfügen. Weiterhin bleiben die Richtlinien des Departements vorbehalten.
 
-Art. 7
+<sup>2</sup> Labore in Arztpraxen und Apotheken bedürfen keiner Bewilligung.
 
-Abweisung des Gesuchs - Einschränkung oder Entzug der Bewilligung
+###### Art. 12 Apotheken, Drogerien und Arzneimittelgrosshändler
 
-Das Gesuch um Erteilung der Bewilligung wird abgewiesen, wenn die Voraussetzungen für die Aufnahme des Betriebs nicht erfüllt sind.
-1
+<sup>1</sup> Die Bestimmungen für den Betrieb von Apotheken, Drogerien und Arzneimittelgrosshändlern sind in der Heilmittelverordnung geregelt.
 
-Aus Gründen des öffentlichen Interesses kann die Bewilligung eingeschränkt oder entzogen werden, namentlich wenn die Bedingungen für ihre
-Erteilung nicht mehr gegeben sind, wenn verantwortliche Personen sich
-eine schwere Verletzung ihrer Berufspflichten zuschulden lassen kommen,
-oder wenn die Aufsichtsbehörde andere schwere Verfehlungen in der Führung der Anstalt oder Institution oder in der Qualität der Leistungen feststellt.
-2
+###### Art. 13 Rettungsunternehmen und -institutionen
 
-4
+<sup>1</sup> Die Bestimmungen für den Betrieb von Rettungsunternehmen und -institutionen sind im Gesetz über die Organisation des sanitätsdienstlichen Rettungswesens und seiner Ausführungsverordnung geregelt.
 
-810.12
-3
+###### Art. 14 Blutspendezentren
 
-Der Entzug und die Einschränkung der Bewilligung werden veröffentlicht.
+<sup>1</sup> Die Bestimmungen für den Betrieb von Blutspendezentren sind in der einschlägigen eidgenössischen Gesetzgebung geregelt.
 
-Art. 8
-1
+###### Art. 15 Anlagen, die ionisierende Strahlung erzeugen
 
-Dauer der Bewilligung - Erneuerung
+<sup>1</sup> Die Bestimmungen für den Betrieb von Anlagen, die ionisierende Strahlung erzeugen, sind in der eidgenössischen Gesetzgebung zum Strahlenschutz geregelt.
 
-Die Bewilligung wird grundsätzlich für eine Dauer von fünf Jahren erteilt.
+###### Art. 16 Mikrobiologische und serologische Laboratorien
 
-Auf Gesuch der Anstalt oder Institution kann die Bewilligung erneuert werden, sofern die Voraussetzungen für ihre Erteilung weiterhin erfüllt sind.
-2
+<sup>1</sup> Die Bestimmungen für den Betrieb von mikrobiologischen und serologischen Laboratorien sind in der einschlägigen eidgenössischen Gesetzgebung geregelt.
 
-Art. 9
+# 3 Gebühren, Sanktionen und Beschwerden
 
-Meldepflicht
+###### Art. 17 Gebühren
 
-Ändern sich die Verhältnisse bezüglich der Bedingungen, die zur Erteilung
-der Bewilligung geführt haben, so ist diese Änderung unverzüglich der
-Dienststelle für Gesundheitswesen mitzuteilen.
-1
+<sup>1</sup> Bewilligungen und andere in Anwendung der vorliegenden Verordnung getroffene Entscheide werden gegen eine auf dem Beschlussweg bestimmte Gebühr erteilt.
 
-Art. 10
+###### Art. 18 Sanktionen und Beschwerden
 
-Aufsicht - Inspektion
+<sup>1</sup> Bei Verletzung der Bestimmungen der vorliegenden Verordnung sind die Artikel 154 bis 159 GG anwendbar.
 
-Das Departement kann in den Krankenanstalten und -institutionen Inspektionen durchführen und prüfen, ob die für die Erteilung der Bewilligung erforderlichen Bedingungen eingehalten werden. Es kann hierfür Sachverständige oder spezialisierte Organe beiziehen.
-1
+# 4 Schlussbestimmung
 
-2 Besondere Bestimmungen
-Art. 11
+###### Art. 19
 
-Liste der Anstalten, die der Bewilligungspflicht unterliegen
+<sup>1</sup> Das Departement ist für den Vollzug der vorliegenden Verordnung zuständig.
 
-Das Departement erstellt eine Liste der Anstalten und Institutionen, die für
-ihren Betrieb zwingend eine Bewilligung benötigen, wie etwa die Spitäler
-und die spitalähnlichen Einrichtungen, die Spitälern angegliederten medizinisch-technischen Institute, die Institutionen, die ambulante Leistungen im
-Bereich der Diagnose und der Behandlung anbieten, die sozialmedizinischen Einrichtungen, die Laboratorien für medizinische Analysen, die Forschungszentren oder die Heilbäder.
-1
+CSW RO/AGS 2021-114
 
-Andere medizinische Anstalten und Institutionen benötigen für ihren
-Betrieb nur dann eine Bewilligung, wenn das Departement, nach Anhörung
-der beteiligten Kreise und nötigenfalls nach Anhörung von Sachverständigen, die Bewilligungspflicht für gerechtfertigt erachtet.
-2
+# Änderungstabelle - Nach Beschluss
 
-5
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 01.09.2021 | 01.10.2021 | Erlass | Erstfassung | RO/AGS 2021-114 |
 
-810.12
-Gegebenenfalls erlässt das Departement Richtlinien, worin die Bedingungen für die Erteilung der Bewilligung näher umschrieben werden. Es berücksichtigt dabei die allgemeinen Bedingungen dieser Verordnung sowie
-die Art der angebotenen Leistungen. Es kann des weiteren zwischen privaten Anstalten und Institutionen einerseits und subventionierten Anstalten
-und Institutionen, die bereits einer staatlichen Kontrolle unterliegen, andererseits unterscheiden.
-3
+# Änderungstabelle - Nach Artikel
 
-Art. 12
-
-Laboratorien für medizinische Analysen
-
-Private und spitaleigene Laboratorien, die medizinische Analysen durchführen, bedürfen hierfür einer Bewilligung. Sie müssen von Personen geleitet werden, die die von der Bundesgesetzgebung vorgeschriebene Ausbildung absolviert haben. Im übrigen bleiben die Richtlinien des Departementes vorbehalten.
-1
-
-Laboratorien, die im Rahmen einer Arztpraxis betrieben werden sowie Offizinen, die einer Apotheke angeschlossen sind, benötigen keine Bewilligung.
-2
-
-Art. 13
-
-Gebühren
-
-Für Bewilligungen und andere Entscheide, die gestützt auf diese Verordnung erteilt werden bzw. ergehen, wird eine Gebühr erhoben, deren Höhe
-in einem Beschluss festgesetzt wird.
-1
-
-Art. 14
-
-Sanktionen und Rechtsmittel
-
-Werden Bestimmungen dieser Verordnung verletzt, so kommen die Artikel
-153 bis 157 des Gesundheitsgesetzes zur Anwendung.
-1
-
-Art. 15
-
-Übergangsbestimmungen
-
-Bestehende Krankenanstalten und -institutionen verfügen für die Anpassung an die Anforderungen dieser Verordnung über eine Frist von zwei
-Jahren.
-1
-
-Für diese Übergangszeit erlässt das Departement nötigenfalls besondere
-Bestimmungen über die Erteilung von Bewilligungen.
-2
-
-6
-
-810.12
-Art. 16
-
-Schlussbestimmung
-
-Diese Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit
-dem Gesetz in Kraft. Sie ersetzt alle Bestimmungen, die ihr widersprechen,
-namentlich das Reglement betreffend die notwendigen Bedingungen um
-die Bewilligung zu erteilen für die Schaffung, den Betrieb oder die Umänderung einer medizinischen Anstalt, sowie für die Änderung des Betriebszieles
-vom 25. Juni 1975.
-1
-
-7
-
-810.12
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-26.03.1997
-
-8
-
-Inkrafttreten
-01.12.1996
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1997 f 114,
-521 | d 122, 528
-
-810.12
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-26.03.1997
-
-Inkrafttreten
-01.12.1996
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1997 f 114,
-521 | d 122, 528
-
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 01.09.2021 | 01.10.2021 | Erstfassung | RO/AGS 2021-114 |

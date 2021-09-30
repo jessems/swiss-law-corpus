@@ -1,365 +1,176 @@
 ---
 jurisdiction: "VS"
 number: "810.12"
-title: "Verordnung über die Betriebsbewilligungen für Krankenanstalten und -institutionen"
+title: "Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen"
 lang: "fr"
-version: "1996-12-01"
-source: "https://www.lexfind.ch/tolv/97694/fr"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.12/versions/2953/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19176"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.12
 
-Ordonnance
-sur les autorisations d'exploiter un
-établissement ou une institution sanitaire
-du 26.03.1997 (état 01.12.1996)
+Ordonnance<br>sur les autorisations d'exploiter une institution sanitaire
+
+du 01.09.2021 (état 01.10.2021)
 
 Le Conseil d'Etat du canton du Valais,
-vu la loi sur la santé du 9 février 1996, notamment le titre sixième;
-sur la proposition du Département de la santé publique,
-ordonne
 
-1 Dispositions générales
-Art. 1
+vu le chapitre 5 de la loi sur la santé du 12 mars 2020 (LS);
 
-But
+vu la loi sur l'intégration des personnes handicapées du 31 janvier 1991;
 
-La présente ordonnance a pour but de préciser les dispositions légales
-qui fixent les conditions auxquelles l'exploitation d'un établissement ou
-d'une institution sanitaire peut être autorisée.
-1
-
-Pour chaque catégorie d'établissements ou d'institutions sanitaires, le Département de la santé publique (ci-après: le Département), après consultation des milieux concernés et, au besoin, d'experts, peut rédiger des directives précisant les aspects techniques et évolutifs des conditions d'autorisation portant notamment sur la définition et la dénomination de l'établissement, les qualifications professionnelles des responsables et du personnel,
-les exigences concernant les locaux et les équipements ainsi que sur les
-exigences d'hygiène, de qualité et de sécurité.
-2
+sur la proposition du département en charge de la santé,
 
-* Tableaux des modifications à la fin du document
+ordonne:
 
-1
+# 1 Dispositions générales
 
-810.12
-Art. 2
+###### Art. 1 But
 
-Régime d'autorisation
+<sup>1</sup> La présente ordonnance a pour but de préciser les dispositions qui fixent les conditions auxquelles l'exploitation d'une institution sanitaire peut être autorisée.
 
-La création, l'extension, la transformation et l'exploitation de tout établissement, ou institution sanitaire, public ou privé, ayant pour but la promotion, l'amélioration, la conservation ou le rétablissement de la santé dont les
-prestations relèvent notamment du domaine de la prévention, du diagnostic, de l'aide et des soins, du traitement, de la réadaptation, du transport, de
-l'hébergement et de l'encadrement des patients sont soumis à autorisation
-du Département.
-1
+###### Art. 2 Régime d'autorisation
 
-Art. 3
+<sup>1</sup> La création, l'extension, la transformation et l'exploitation de toute institution sanitaire, publique ou privée, ayant pour but la promotion, l'amélioration, la conservation ou le rétablissement de la santé dont les prestations relèvent notamment du domaine de la prévention, du diagnostic, de l'aide et des soins curatifs et palliatifs, du traitement, de la réadaptation, du transport, de l'hébergement et de l'encadrement des patients sont soumis à autorisation du Département en charge de la santé publique (ci-après: le département).
 
-Catégories
+###### Art. 3 Liste des institutions soumises à autorisation
 
-Les établissements et institutions sanitaires se répartissent dans les catégories suivantes:
-1
+<sup>1</sup> Les institutions sanitaires suivantes sont soumises à autorisation:
 
-a)
-b)
+- a) hôpitaux;
+- b) établissements médicaux-sociaux (EMS), y compris les hospices de soins palliatifs;
+- c) organisations de soins et d'aide à domicile (OSAD);
+- d) structure de soins de jour et de nuit;
+- e) certaines structures de soins ambulatoires: maisons de santé, centres chirurgicaux, autres structures utilisant un numéro de facturation collectif selon le degré de complexité de prise en charge ou organisationnelle;
+- f) instituts médico-techniques, notamment: laboratoire, pharmacie, radiologie, imagerie médicale, centre de transfusion;
+- g) institutions mettant à disposition des patients des moyens de télémédecine dans le canton au sens de l’article 106 LS.
 
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+###### Art. 4 Conditions
 
-établissements hospitaliers et semi-hospitaliers;
-établissements offrant des prestations diagnostiques et thérapeutiques en ambulatoire, à l'exclusion des cabinets médicaux et des cabinets privés d'autres professionnels de la santé;
-établissements médico-sociaux pour personnes âgées et autres établissements analogues;
-instituts médico-techniques liés aux hôpitaux;
-laboratoires d'analyses médicales;
-centres de recherche;
-centres médico-sociaux et autres établissements ou institutions analogues;
-établissements de cure balnéaire;
-ligues de santé et autres institutions spécialisées.
-autres établissements ou institutions analogues aux catégories précitées ou intermédiaires.
+<sup>1</sup> L'autorisation est délivrée à l'institution sanitaire qui, en fonction des buts poursuivis, des prestations offertes et, le cas échéant, de la capacité d'accueil prévue:
 
-Les dispositions concernant l'exploitation des pharmacies, drogueries et
-commerces en gros de médicaments sont prévues dans l'ordonnance sur
-le contrôle des médicaments du 20 novembre 1996.
-2
+- a) est dirigé par un ou des responsables qui possèdent la formation et les titres nécessaires;
+- b) dispose du personnel qualifié en nombre suffisant;
+- c) est organisé de manière à atteindre les buts poursuivis;
+- d) dispose de l'équipement nécessaire;
+- e) dispose de locaux fonctionnels qui répondent aux exigences d'hygiène et de sécurité des patients;
+- f) dispose d'une assurance en responsabilité civile pour couvrir les risques encourus en fonction du type d'activité considéré;
+- g) présente un "business plan" permettant de garantir la pérennité de la prise en charge.
 
-Les dispositions concernant l'exploitation des entreprises et institutions de
-secours sont prévues dans la loi sur l'organisation des secours du 27 mars
-1996 et son ordonnance d'application du 20 novembre 1996.
-3
+<sup>2</sup> Pour chaque catégorie d'institutions sanitaires, le département peut rédiger des directives précisant les aspects techniques et évolutifs des conditions d'autorisation portant notamment sur la définition et la dénomination de l’institution, les qualifications professionnelles des personnes responsables et du personnel, les exigences concernant les locaux et les équipements ainsi que sur les exigences d'hygiène, de qualité et de sécurité.
 
-Les dispositions concernant l'exploitation des établissements ou institutions pour toxicomanes sont prévues dans l'ordonnance sur les toxicomanies du 20 novembre 1996.
-4
+<sup>3</sup> Les institutions autorisées doivent fournir gratuitement et dans les délais impartis par le Service de la santé publique les données statistiques nécessaires notamment au contrôle de la mise en œuvre des dispositions de la présente ordonnance.
 
-2
+###### Art. 5 Procédure
 
-810.12
-Les dispositions concernant l'exploitation de centres de transfusion sanguine sont prévues dans la législation fédérale en la matière.
-5
+<sup>1</sup> La personne physique ou morale qui souhaite exploiter une institution sanitaire doit adresser une demande écrite au Service de la santé publique.
 
-Les dispositions concernant l'exploitation d'installations émettant des
-rayons ionisants sont prévues dans la législation fédérale en matière de radioprotection.
-6
+<sup>2</sup> Elle doit y joindre les informations et documents suivants:
 
-Les dispositions concernant l'exploitation de laboratoires de microbiologie
-et de sérologie sont prévues dans la législation fédérale en la matière.
-7
+- a) curriculum vitae de la (ou des) personne(s) responsable(s) de l'exploitation accompagné d'un extrait du casier judiciaire, ou ses statuts ou son acte constitutif s'il s'agit d'une personne morale;
+- b) la désignation de la (ou des) personne(s) responsable(s) de l'exploitation;
+- c) une description du genre d'institution ainsi que, le cas échéant, une indication du nombre de lits;
+- d) l'indication des postes de personnel médical, de personnel soignant et de personnel administratif ou technique prévus pour l'exploitation;
+- e) une présentation de l'équipement technique, qui doit répondre aux directives émises par le département pour chaque catégorie d'institution;
+- f) les plans du(des) immeuble(s), accompagnés d'un état descriptif;
+- g) le "business plan";
+- h) tout autre document ou renseignement requis par le département, en fonction des caractéristiques de chaque institution.
 
-Art. 4
+<sup>3</sup> En cas d'extension ou de transformation d'une institution déjà autorisée, seules les informations relatives aux modifications apportées sont nécessaires.
 
-Conditions
+<sup>4</sup> L'autorisation n'est pas transmissible.
 
-L'autorisation est délivrée à l'établissement ou l'institution sanitaire qui, en
-fonction des buts poursuivis, des prestations offertes et, le cas échéant, de
-la capacité d'accueil prévue:
-1
+###### Art. 6 Dénomination
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Le département détermine de quelle manière l'institution peut s'intituler.
 
-est dirigé par un ou des responsables qui possèdent la formation et
-les titres nécessaires;
-dispose du personnel qualifié en nombre suffisant;
-est organisé de manière à atteindre les buts poursuivis;
-dispose de l'équipement nécessaire;
-dispose de locaux fonctionnels qui répondent aux exigences d'hygiène, de qualité et de sécurité.
+<sup>2</sup> Les expressions telles que "hôpital, clinique, préventorium, sanatorium, établissement ou institution à caractère médical ou médico-social, policlinique, permanence, centre, institut" ne peuvent être employées que si l'autorisation en admet expressément l'usage.
 
-Art. 5
+###### Art. 7 Refus, limitation et retrait de l'autorisation
 
-Délivrance
+<sup>1</sup> La demande est refusée si les conditions posées pour l'exploitation ne sont pas remplies.
 
-La personne physique ou morale qui souhaite exploiter un établissement
-ou une institution sanitaire doit adresser une demande écrite au Département.
-1
+<sup>2</sup> Elle peut être limitée ou retirée notamment:
 
-2
+- a) si l’une des conditions de sa délivrance n’est pas ou plus réalisée;
+- b) si la ou les personnes responsables ne respectent pas, de manière grave ou répétée, leurs devoirs découlant de la loi sur la santé;
+- c) en cas de manquements graves ou répétés, dans la gestion ou l'organisation de l'institution sanitaire, qui en compromettent la mission;
+- d) en cas de manquements graves ou répétés dans la qualité de la prise en charge.
 
-Elle doit y joindre les informations et documents suivants:
+<sup>3</sup> Le retrait de l'autorisation est rendu public; la limitation peut l'être.
 
-a)
+###### Art. 8 Durée de l'autorisation et renouvellement
 
-b)
-c)
-d)
+<sup>1</sup> L'autorisation est délivrée en principe pour 5 ans.
 
-curriculum vitae de la (ou des) personne(s) responsable(s) de l'exploitation accompagné d'un extrait du casier judiciaire, ou ses statuts ou
-son acte constitutif s'il s'agit d'une personne morale;
-la désignation de la (ou des) personne(s) responsable(s) de l'exploitation;
-une description du genre d'établissement ou d'institution ainsi que, le
-cas échéant, une indication du nombre de lits;
-l'indication des postes de personnel médical, de personnel soignant et
-de personnel administratif ou technique prévus pour l'exploitation;
+<sup>2</sup> Le renouvellement se fait tacitement, à condition que les exigences requises pour son octroi soient encore respectées.
 
-3
+###### Art. 9 Devoir d'information
 
-810.12
-e)
+<sup>1</sup> Toute modification relative aux conditions d'octroi de l'autorisation doit être communiquée sans retard au Service de la santé publique, qui examine si les conditions de délivrance sont toujours respectées.
 
-f)
-g)
+###### Art. 10 Surveillance et inspection
 
-une présentation de l'équipement technique, qui doit répondre aux directives émises par le Département pour chaque catégorie d'établissement ou d'institution après consultation des milieux concernés:
-les plans du(des) immeuble(s), accompagnés d'un état descriptif;
-tout autre document ou renseignement requis par le Département, en
-fonction des caractéristiques de chaque établissement ou institution.
+<sup>1</sup> Le département et le Service de la santé publique sont habilités à inspecter en tout temps et de manière inopinée les institutions sanitaires afin de s'assurer que les conditions requises pour leur autorisation sont respectées.
 
-En cas d'extension ou de transformation d'un établissement ou d'une institution déjà autorisée, seules les informations relatives aux modifications apportées sont nécessaires.
-3
+<sup>2</sup> Au besoin, ils peuvent faire appel à des experts ou à des organismes et institutions publics ou privés.
 
-4
+# 2 Dispositions spécifiques
 
-L'autorisation n'est pas transmissible.
+###### Art. 11 Laboratoires d'analyses médicales
 
-Art. 6
+<sup>1</sup> Les laboratoires médicaux privés et les laboratoires d'hôpitaux qui effectuent des analyses sont soumis à autorisation et doivent être dirigés par des personnes qui possèdent la formation requise par la législation fédérale. Demeurent en outre réservées les directives du département.
 
-Dénomination - Publicité
+<sup>2</sup> Les laboratoires de cabinets médicaux et d'officines de pharmaciens ne sont pas soumis à autorisation.
 
-Le Département détermine de quelle manière l'établissement ou l'institution peut s'intituler.
-1
+###### Art. 12 Pharmacies, drogueries et commerces en gros médicaments
 
-Les expressions telles que "hôpital, clinique, préventorium, sanatorium,
-établissement ou institution à caractère médical ou médico-social, policlinique, permanence, centre, institut" ne peuvent être employées que si l'autorisation en admet expressément l'usage.
-2
+<sup>1</sup> Les dispositions concernant l'exploitation des pharmacies, drogueries et commerces en gros de médicaments sont prévues dans l'ordonnance sur les produits thérapeutiques.
 
-En principe, les établissements et institutions sanitaires ne peuvent pas
-faire de la publicité. Les usages en vigueur, notamment concernant l'ouverture et la fermeture d'établissements ou d'institutions, les prestations offertes, ainsi que le nom et les titres du ou des responsables sont exceptés;
-ils font l'objet de directives, rédigées par la Commission de surveillance des
-professions de la santé et approuvées par le Département.
-3
+###### Art. 13 Entreprises et institutions de secours
 
-Art. 7
+<sup>1</sup> Les dispositions concernant l'exploitation des entreprises et institutions de secours sont prévues dans la loi sur l'organisation des secours et son ordonnance.
 
-Refus, limitation et retrait de l'autorisation
+###### Art. 14 Centres de transfusion sanguine
 
-La demande est refusée si les conditions posées pour l'exploitation ne
-sont pas remplies.
-1
+<sup>1</sup> Les dispositions concernant l'exploitation de centres de transfusion sanguine sont prévues dans la législation fédérale en la matière.
 
-Elle peut être limitée ou retirée pour des motifs d'intérêt public, en particulier si les conditions de son octroi ne sont plus réalisées, si le ou les res ponsables manquent gravement à leurs devoirs professionnels ou si la surveillance révèle d'autres manquements graves dans la gestion de l'établissement ou de l'institution ou dans la qualité des prestations offertes.
-2
+###### Art. 15 Installations émettant des rayons ionisants
 
-3
+<sup>1</sup> Les dispositions concernant l'exploitation d'installations émettant des rayons ionisants sont prévues dans la législation fédérale en matière de radioprotection.
 
-4
+###### Art. 16 Laboratoires de microbiologie et de sérologie
 
-Le retrait ou la limitation de l'autorisation sont rendus publics.
+<sup>1</sup> Les dispositions concernant l'exploitation de laboratoires de microbiologie et de sérologie sont prévues dans la législation fédérale en la matière.
 
-810.12
-Art. 8
-1
+# 3 Emoluments, sanctions et recours
 
-Durée de l'autorisation - Renouvellement
+###### Art. 17 Emoluments
 
-L'autorisation est délivrée en principe pour cinq ans.
+<sup>1</sup> Les autorisations et autres décisions prises en application de la présente ordonnance sont délivrées contre un émolument fixé par voie d'arrêté.
 
-Sur demande de l'établissement ou de l'institution sanitaire, l'autorisation
-peut être renouvelée si les conditions de son octroi sont toujours remplies.
-2
+###### Art. 18 Sanctions et recours
 
-Art. 9
+<sup>1</sup> En cas de violation des dispositions de la présente ordonnance sont applicables les articles 154 à 159 LS.
 
-Devoir d'information
+# 4 Disposition finale
 
-Toute modification relative aux conditions d'octroi de l'autorisation doit être
-communiquée sans retard au service de la santé publique.
-1
+###### Art. 19
 
-Art. 10
+<sup>1</sup> Le département est chargé de l'application de la présente ordonnance.
 
-Surveillance - Inspection
+RCV RO/AGS 2021-114
 
-Le Département est habilité à inspecter les établissements et institutions
-sanitaires afin de s'assurer que les conditions requises pour leur autorisation sont respectées. Au besoin, il peut faire appel à des experts ou à des
-organismes spécialisés.
-1
+# Tableau des modifications par date de décision
 
-2 Dispositions spécifiques
-Art. 11
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 01.09.2021 | 01.10.2021 | Acte législatif | première version | RO/AGS 2021-114 |
 
-Liste des établissements soumis à autorisation
+# Tableau des modifications par disposition
 
-Le Département établit la liste des établissements ou institutions dont l'exploitation est dans tous les cas soumise à autorisation comme les établissements hospitaliers ou semi-hospitaliers, les institutions médico-techniques liées aux hôpitaux, les établissements offrant des prestations diagnostiques et thérapeutiques en ambulatoire, les établissements médico-sociaux, les laboratoires d'analyses, les centres de recherche ou les établissements de cure balnéaire.
-1
-
-L'exploitation d'autres catégories d'établissements ou d'institutions sanitaires est soumise à autorisation uniquement dans les cas où, après
-consultation des milieux concernés et, au besoin, d'experts, le Département
-décide que celle-ci est justifiée.
-2
-
-Le cas échéant, le Département précise, par voie de directives, les conditions d'autorisation en prenant en compte notamment les conditions générales de la présente ordonnance et les prestations spécifiques offertes par
-ces établissements ou institutions. Il peut également faire une distinction
-entre établissements et institutions subventionnées, faisant déjà l'objet de
-contrôles de l'Etat, et établissements et institutions privées.
-3
-
-5
-
-810.12
-Art. 12
-
-Laboratoires d'analyses médicales
-
-Les laboratoires médicaux privés et les laboratoires d'hôpitaux qui effectuent des analyses sont soumis à autorisation et doivent être dirigés par
-des personnes qui possèdent la formation requise par la législation fédérale. Demeurent en outre réservées les directives du Département.
-1
-
-Les laboratoires de cabinets médicaux et d'officines de pharmaciens ne
-sont pas soumis à autorisation.
-2
-
-Art. 13
-
-Emoluments
-
-Les autorisations et autres décisions prises en application de la présente
-ordonnance sont délivrées contre un émolument fixé par voie d'arrêté.
-1
-
-Art. 14
-
-Sanctions et recours
-
-En cas de violation des dispositions de la présente ordonnance sont applicables les articles 153 à 157 de la loi sur la santé.
-1
-
-Art. 15
-
-Dispositions transitoires
-
-Les établissements et institutions sanitaires existants ont un délai de deux
-ans pour s'adapter aux exigences de la présente ordonnance.
-1
-
-Pendant cette période transitoire, le Département décide, au besoin, des
-modalités particulières d'autorisation.
-2
-
-Art. 16
-
-Dispositions finales
-
-La présente ordonnance sera publiée au Bulletin officiel; elle entre en vigueur en même temps que la loi et abroge à cette date toutes les dispositions contraires, notamment le règlement fixant les conditions nécessaires
-à l'octroi de l'autorisation de créer, exploiter, agrandir ou modifier un établissement sanitaire ainsi que de changer le but de son exploitation du 25 juin
-1975.
-1
-
-6
-
-810.12
-
-Tableau des modifications par date de décision
-Décision
-26.03.1997
-
-Entrée en
-vigueur
-01.12.1996
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-RO/AGS 1997 f 114,
-521 | d 122, 528
-
-7
-
-810.12
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-26.03.1997
-
-8
-
-Entrée en
-vigueur
-01.12.1996
-
-Modification
-
-Source publication
-
-première
-version
-
-RO/AGS 1997 f 114,
-521 | d 122, 528
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 01.09.2021 | 01.10.2021 | première version | RO/AGS 2021-114 |
