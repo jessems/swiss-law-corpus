@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres Etats (LOC)"
 short: "LOC"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20190301/fr/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20190301-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20211001-fr-xml-1.xml"
 format: "akn"
 ---
 
 360
 
-Loi fédérale<br>sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres Etats**[^1]**
+Loi fédérale<br>sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres États**[^1]**
 
 (LOC)**[^2]**
 
-du 7 octobre 1994 (Etat le 1<sup>er</sup> mars 2019)
+du 7 octobre 1994 (Etat le 1<sup>er</sup> octobre 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -32,6 +32,12 @@ arrête:
 
 <sup>2</sup> Les offices centraux travaillent en collaboration avec les autorités de poursuite pénale et les services de police des cantons et de l’étranger.
 
+###### Art. 1a[^7] Traités internationaux de coopération avec des autorités <br>de police étrangères
+
+<sup>1</sup> Le Conseil fédéral peut conclure seul des traités internationaux de coopération policière.
+
+<sup>2</sup> L’Office fédéral de la police (fedpol) peut conclure seul des conventions d’ordre opérationnel, technique ou administratif avec des autorités de police étrangères.
+
 ###### Art. 2 Tâches
 
 Au sens de la présente loi, les offices centraux:
@@ -43,6 +49,17 @@ Au sens de la présente loi, les offices centraux:
 - e. détachent des agents de liaison à l’étranger;
 - f. mènent des enquêtes de police judiciaire dans les domaines de compétence de la Confédération.
 
+###### Art. 2a[^8] Tâches
+
+Les offices centraux ont les tâches suivantes:
+
+- a. traiter les informations qui relèvent de leur domaine de compétences, qu’elles émanent de Suisse ou d’un pays étranger;
+- b. coordonner les investigations menées aux échelons intercantonal ou international;
+- c. établir des rapports de situation et dresser un bilan de la menace à l’intention du Département fédéral de justice et police et des autorités de poursuite pénale;
+- d. garantir l’échange national et international des informations de police criminelle et participer à l’entraide judiciaire en cas de demande émanant de pays étrangers;
+- e. détacher des agents de liaison à l’étranger;
+- f. mener des enquêtes de police criminelle dans la phase préparatoire des procédures pénales, pour autant qu’elles soient placées sous la juridiction fédérale ou si la compétence de la Confédération ou d’un canton n’a pas encore été définie, notamment dans le domaine de la cybercriminalité.
+
 ###### Art. 3 Recherche d’informations
 
 Les offices centraux se procurent les informations nécessaires à l’exécution des tâches définies par la présente loi comme suit:
@@ -53,6 +70,33 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 - d. ils enregistrent et exploitent des communications;
 - e. ils enquêtent sur l’identité ou le lieu de séjour de personnes;
 - f. ils exploitent des informations obtenues par observation.
+
+###### Art. 3a[^9] Recherches secrètes sur Internet et sur les médias électroniques
+
+<sup>1</sup> Pour découvrir et combattre les crimes et les délits graves, les offices centraux peuvent, dans le cadre des enquêtes de police criminelle visées à l’art. 2*a*, let. f, faire intervenir des membres des corps de police en tant qu’agents affectés aux recherches secrètes sur Internet et sur les médias électroniques, dont la véritable identité et la fonction ne sont pas reconnaissables. Dans ce contexte, les agents ne sont pas autorisés à utiliser une fausse identité attestée par un titre.
+
+<sup>2</sup>
+
+Le chef de la Police judiciaire fédérale peut ordonner des recherches secrètes aux conditions suivantes:
+
+- a. il existe des indices suffisants laissant présumer qu’un crime ou un délit grave pourrait être commis;
+- b. les autres mesures prises n’ont pas abouti ou l’investigation, à défaut de recherches secrètes, n’aurait aucune chance d’aboutir ou serait excessivement difficile.
+
+<sup>3</sup> Si les recherches secrètes durent plus d’un mois, il revient au tribunal des mesures de contrainte compétent à raison du lieu de décider du maintien, ou non, de la mesure. L’art. 65, al. 4, de la loi du 19 mars 2010 sur l’organisation des autorités pénales[^10] s’applique par analogie pour ce qui est de l’indemnisation du canton. Les décisions du tribunal des mesures de contrainte peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. Fedpol a qualité pour recourir.
+
+<sup>4</sup> Les qualités requises des agents affectés aux recherches secrètes se fondent sur l’art. 287 du code de procédure pénale (CPP)[^11]. L’engagement de personnes au sens de l’art. 287, al. 1, let. b, CPP est interdit. Les art. 291 à 294 CPP s’appliquent par analogie au rapport de subordination, aux tâches et aux obligations des agents affectés aux recherches secrètes et aux personnes de contact.
+
+<sup>5</sup>
+
+Le chef de la Police judiciaire fédérale met immédiatement fin aux recherches secrètes dans l’un des cas suivants:
+
+- a. les conditions ne sont plus remplies;
+- b. le tribunal des mesures de contrainte refuse de donner son autorisation à la poursuite des recherches secrètes;
+- c. l’agent affecté aux recherches secrètes ou la personne de contact responsable ne suit pas les directives concernant l’enquête ou ne respecte pas ses obligations, notamment en induisant sciemment en erreur les offices centraux ou en tentant d’influencer de manière illicite la personne visée.
+
+<sup>6</sup> Il s’assure, lorsque les recherches secrètes sont terminées, que l’agent ne soit pas exposé inutilement à des dangers.
+
+<sup>7</sup> Le CPP s’applique dès que des soupçons concrets à l’encontre d’une personne déterminée ressortent des recherches secrètes. Les informations obtenues dans le cadre des recherches secrètes peuvent être utilisées dans une procédure pénale.
 
 ###### Art. 4 Collaboration avec les autorités et les offices
 
@@ -66,17 +110,17 @@ Le Conseil fédéral règle par voie d’ordonnance les modalités et l’ampleu
 - d. les autorités compétentes en matière de relations diplomatiques et consulaires;
 - e. les autres autorités compétentes en matière d’autorisation pour la circulation de certains biens.
 
-<sup>2</sup> L’autorité supérieure hiérarchiquement arbitre les différends au sein de l’administration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les différends entre autorités de la Confédération et autorités des cantons.[^7]
+<sup>2</sup> L’autorité supérieure hiérarchiquement arbitre les différends au sein de l’administration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les différends entre autorités de la Confédération et autorités des cantons.[^12]
 
 ###### Art. 5 Agents de liaison
 
-<sup>1</sup> Les agents de liaison détachés auprès de certaines représentations suisses à l’étranger ou d’organisations internationales apportent leur soutien aux autorités chargées de la poursuite pénale des infractions qui sont de la compétence des offices centraux. Ils collaborent directement, en tant que membres de l’office central et dans les limites des dispositions suivantes, avec les autorités compétentes de l’Etat de résidence et de certains Etats tiers.
+<sup>1</sup> Les agents de liaison détachés auprès de certaines représentations suisses à l’étranger ou d’organisations internationales apportent leur soutien aux autorités chargées de la poursuite pénale des infractions qui sont de la compétence des offices centraux. Ils collaborent directement, en tant que membres de l’office central et dans les limites des dispositions suivantes, avec les autorités compétentes de l’État de résidence et de certains États tiers.
 
-<sup>1bis</sup> L’Office fédéral de la police (fedpol) peut, en accord avec l’Administration fédérale des douanes (AFD), déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’AFD. Dans le cadre des tâches déléguées par fedpol, les agents de liaison de l’AFD sont assimilés aux agents de liaison de fedpol en ce qui concerne l’accès aux systèmes d’information et le droit de traiter les données pour autant que cela soit nécessaire à l’accomplissement des tâches.[^8]
+<sup>1bis</sup> L’Office fédéral de la police (fedpol) peut, en accord avec l’Administration fédérale des douanes (AFD), déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’AFD. Dans le cadre des tâches déléguées par fedpol, les agents de liaison de l’AFD sont assimilés aux agents de liaison de fedpol en ce qui concerne l’accès aux systèmes d’information et le droit de traiter les données pour autant que cela soit nécessaire à l’accomplissement des tâches.[^13]
 
 <sup>2</sup> Les agents de liaison peuvent aussi être engagés dans des investigations et des enquêtes concernant des crimes et des délits pour lesquels la Suisse peut accorder l’entraide judiciaire.
 
-<sup>3</sup> Le Conseil fédéral définit la mission des agents de liaison d’entente avec l’Etat de résidence.
+<sup>3</sup> Le Conseil fédéral définit la mission des agents de liaison d’entente avec l’État de résidence.
 
 <sup>4</sup> Le Conseil fédéral est habilité à convenir avec les autorités étrangères compétentes de l’établissement d’agents de liaison étrangers en Suisse.
 
@@ -86,9 +130,9 @@ Le Conseil fédéral règle par voie d’ordonnance les modalités et l’ampleu
 
 <sup>2</sup> Le Conseil fédéral peut régler par voie d’ordonnance les modalités d’application de la loi.
 
-###### Art. 6a[^9] Centres communs de coopération policière et douanière avec d’autres Etats
+###### Art. 6a[^14] Centres communs de coopération policière et douanière avec d’autres États
 
-<sup>1</sup> La Confédération peut participer à la mise en place de centres communs de coopération policière et douanière sur le territoire d’un des Etats contractants à proximité de la frontière commune.
+<sup>1</sup> La Confédération peut participer à la mise en place de centres communs de coopération policière et douanière sur le territoire d’un des États contractants à proximité de la frontière commune.
 
 <sup>2</sup> Elle coordonne la conduite et l’exploitation de la partie suisse de ces centres.
 
@@ -98,15 +142,15 @@ Le Conseil fédéral règle par voie d’ordonnance les modalités et l’ampleu
 
 ###### Art. 7 Tâches
 
-<sup>1</sup> L’Office central de lutte contre le crime organisé est notamment chargé de démasquer les organisations criminelles telles qu’elles sont définies à l’art. 260<sup>ter</sup> du code pénal[^10] et de lutter contre les infractions commises par ces organisations.
+<sup>1</sup> L’Office central de lutte contre le crime organisé est notamment chargé de démasquer les organisations criminelles telles qu’elles sont définies à l’art. 260<sup>ter</sup> du code pénal[^15] et de lutter contre les infractions commises par ces organisations.
 
-<sup>2</sup> Il a également pour tâche de découvrir et de combattre les infractions relevant de la criminalité économique sur lesquelles le Ministère public de la Confédération peut ouvrir une procédure préliminaire (art. 24 du code de procédure pénale du 5 oct. 2007, CPP[^11]).[^12]
+<sup>2</sup> Il a également pour tâche de découvrir et de combattre les infractions relevant de la criminalité économique sur lesquelles le Ministère public de la Confédération peut ouvrir une procédure préliminaire (art. 24 du code de procédure pénale du 5 oct. 2007, CPP[^16]).[^17]
 
-<sup>3</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP.[^13]
+<sup>3</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP.[^18]
 
 ###### Art. 8 Obligation d’informer
 
-<sup>1</sup> Les autorités de poursuite pénale de la Confédération et des cantons communiquent à l’office central les informations permettant d’inférer l’existence d’une organisation au sens de l’art. 260<sup>ter</sup>, ch. 1, al. 1, du code pénal[^14] ou la commission d’une des infractions visées à l’art. 24 CPP[^15], pour lesquelles le Ministère public de la Confédération peut ouvrir une procédure préliminaire.[^16] Elles annoncent en particulier les soupçons précis, ainsi que l’ouverture et le classement d’enquêtes relatives à des affaires qui impliquent des organisations criminelles ou à l’une des infractions visées à l’art. 340<sup>bis</sup> du code pénal, pour lesquelles le procureur général de la Confédération peut ouvrir une enquête.[^17]
+<sup>1</sup> Les autorités de poursuite pénale de la Confédération et des cantons communiquent à l’office central les informations permettant d’inférer l’existence d’une organisation au sens de l’art. 260<sup>ter</sup>, ch. 1, al. 1, du code pénal[^19] ou la commission d’une des infractions visées à l’art. 24 CPP[^20], pour lesquelles le Ministère public de la Confédération peut ouvrir une procédure préliminaire.[^21] Elles annoncent en particulier les soupçons précis, ainsi que l’ouverture et le classement d’enquêtes relatives à des affaires qui impliquent des organisations criminelles ou à l’une des infractions visées à l’art. 340<sup>bis</sup> du code pénal, pour lesquelles le procureur général de la Confédération peut ouvrir une enquête.[^22]
 
 <sup>2</sup> L’office central informe les autorités de poursuite pénale de la Confédération et des cantons de tous les faits relatifs aux enquêtes annoncées.
 
@@ -114,27 +158,27 @@ Le Conseil fédéral règle par voie d’ordonnance les modalités et l’ampleu
 
 ###### Art. 9 Tâches
 
-<sup>1</sup> L’Office central de lutte contre le trafic illicite des stupéfiants soutient les autorités de la Confédération, des cantons et des autres Etats dans la prévention et la lutte contre le trafic illicite des stupéfiants.
+<sup>1</sup> L’Office central de lutte contre le trafic illicite des stupéfiants soutient les autorités de la Confédération, des cantons et des autres États dans la prévention et la lutte contre le trafic illicite des stupéfiants.
 
-<sup>2</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP[^18].[^19]
+<sup>2</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP[^23].[^24]
 
-<sup>3</sup> …[^20]
+<sup>3</sup> …[^25]
 
 ###### Art. 10 Obligation d’informer
 
-Les cantons doivent signaler à temps à l’office central toute poursuite pénale engagée pour réprimer une infraction à la loi du 3 octobre 1951[^21] sur les stupéfiants.
+Les cantons doivent signaler à temps à l’office central toute poursuite pénale engagée pour réprimer une infraction à la loi du 3 octobre 1951[^26] sur les stupéfiants.
 
 # Section 4 Traitement de données personnelles
 
-###### Art. 11 et 12[^22]
+###### Art. 11 et 12[^27]
 
 ###### Art. 13 Communication de données personnelles
 
 <sup>1</sup> En vertu de l’obligation de collaborer, l’office central porte à la connaissance des autorités des données personnelles. Le Conseil fédéral règle par voie d’ordonnance à quels autres destinataires en Suisse l’office central peut transmettre, de cas en cas, des données personnelles relatives à une procédure.
 
-<sup>2</sup> La communication de données personnelles dans le cadre de la coopération policière avec des autorités étrangères de poursuite pénale est régie par les art. 349*a* à 349*h* du code pénal[^23].[^24]
+<sup>2</sup> La communication de données personnelles dans le cadre de la coopération policière avec des autorités étrangères de poursuite pénale est régie par les art. 349*a* à 349*h* du code pénal[^28].[^29]
 
-###### Art. 14[^25]
+###### Art. 14[^30]
 
 # Section 5 Dispositions finales
 
@@ -152,7 +196,7 @@ Le Conseil fédéral règle par voie d’ordonnance:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 1995[^26]
+Date de l’entrée en vigueur: 15 mars 1995[^31]
 
 [^1]: Nouvelle teneur selon l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’Ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691).
 [^2]: Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367; FF 1997 IV 1149).
@@ -160,23 +204,28 @@ Date de l’entrée en vigueur: 15 mars 1995[^26]
 [^4]: Nouvelle teneur selon l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’Ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691).
 [^5]: FF 1994 I 1125
 [^6]: Nouvelle teneur selon l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’Ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691).
-[^7]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133; FF 2001 4000).
-[^8]: Introduit par le ch. 2 de l’annexe à l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
-[^9]: Introduit par l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691).
-[^10]: RS 311.0
+[^7]: Introduit par le ch. I 8 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er oct. 2021 (RO 2021 565; FF 2019 4541).
+[^8]: Introduit par le ch. I 8 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er oct. 2021 (RO 2021 565; FF 2019 4541).
+[^9]: Introduit par le ch. I 8 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er oct. 2021 (RO 2021 565; FF 2019 4541).
+[^10]: RS 173.71
 [^11]: RS 312.0
-[^12]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^13]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^14]: RS 311.0
-[^15]: RS 312.0
-[^16]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^17]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
-[^18]: RS 312.0
-[^19]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^20]: Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), avec effet au 1er janv. 2002 (RO 2001 3071; FF 1998 1253).
-[^21]: RS 812.121
-[^22]: Abrogés par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^23]: RS 311.0
-[^24]: Nouvelle teneur selon le ch. II 7 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
-[^25]: Abrogé par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
-[^26]: ACF du 22 fév. 1995.
+[^12]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133; FF 2001 4000).
+[^13]: Introduit par le ch. 2 de l’annexe à l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
+[^14]: Introduit par l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691).
+[^15]: RS 311.0
+[^16]: RS 312.0
+[^17]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^18]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^19]: RS 311.0
+[^20]: RS 312.0
+[^21]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^22]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253).
+[^23]: RS 312.0
+[^24]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^25]: Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), avec effet au 1er janv. 2002 (RO 2001 3071; FF 1998 1253).
+[^26]: RS 812.121
+[^27]: Abrogés par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^28]: RS 311.0
+[^29]: Nouvelle teneur selon le ch. II 7 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1er mars 2019 (RO 2019 625; FF 2017 6565).
+[^30]: Abrogé par le ch. 8 de l’annexe 1 à la LF du 13 juin 2008 sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4989; FF 2006 4819).
+[^31]: ACF du 22 fév. 1995.
