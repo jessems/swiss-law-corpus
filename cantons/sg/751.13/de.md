@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.13"
 title: "Verordnung über den Materialbezug aus öffentlichen Gewässern"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.13/versions/2248/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.13/versions/3250/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13946"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Materialbezug aus öffentlichen Gewässern
 
-vom 12.12.1960 (Stand 01.07.2017)
+vom 12.12.1960 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -29,7 +29,7 @@ als Verordnung:[^2]
 
 ###### Art. 2\* Zuständigkeit
 
-<sup>1</sup> Das Baudepartement bewilligt den Materialbezug aus dem Rhein.
+<sup>1</sup> Das Bau- und Umweltdepartement bewilligt den Materialbezug aus dem Rhein.\*
 
 <sup>2</sup> Das Rheinunternehmen bewilligt den Materialbezug an den Binnenkanälen und am alten Rheinlauf für Bezüge bis 500 Kubikmeter.
 
@@ -91,6 +91,7 @@ nGS 1, 435
 |---|---|---|---|---|
 | Erlass | Grunderlass | 1, 435 | 12.12.1960 | 01.01.1961 |
 | Art. 2 | geändert | 31–31 | 15.01.1996 | *keine Angabe* |
+| Art. 2, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 2, Abs. 3 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 8 | aufgehoben | 3, 339 | 08.06.1965 | *keine Angabe* |
 | Art. 9 | aufgehoben | 31–31 | 15.01.1996 | *keine Angabe* |
@@ -104,6 +105,7 @@ nGS 1, 435
 | 15.01.1996 | *keine Angabe* | Art. 2 | geändert | 31–31 |
 | 15.01.1996 | *keine Angabe* | Art. 9 | aufgehoben | 31–31 |
 | 16.05.2017 | 01.07.2017 | Art. 2, Abs. 3 | geändert | 2017-043 |
+| 29.06.2021 | 01.10.2021 | Art. 2, Abs. 1 | geändert | 2021-066 |
 
 [^1]: sGS 751.1.
 [^2]: nGS 1, 435; nGS 11–104. In Vollzug ab 1 . Januar 1961.
