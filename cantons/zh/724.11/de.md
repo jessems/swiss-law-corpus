@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/128463/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ dauernd oder regelmässig von Wasser überdeckten Landoberfläche.
 zur Quelle im Sinne von Art. 704 ZGB5, sobald es auf natürliche Weise
 an die Oberfläche tritt.
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 1
 
@@ -130,7 +130,7 @@ Ersatzvornahme auf Kosten der Pflichtigen an.
 4 Die Direktion koordiniert die Hochwasserschutz- und Sanierungsmassnahmen aufgrund eines Gesamtkonzeptes, das auf die Gegebenheiten der einzelnen Gewässer, ihrer Zuflüsse und Vorfluter Rücksicht
 nimmt.13
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 3
 
@@ -157,10 +157,10 @@ Interessierten übertragen.13
 Förderung
 a. Grundsatz
 
-§ 15.17 1 Der Staat kann Hochwasserschutzmassnahmen, Ausdolungen von Gewässern sowie Massnahmen zur Renaturierung von
-Gewässern mit Subventionen bis zu 30% der anrechenbaren Kosten
-fördern.
-2 Der Regierungsrat regelt die Einzelheiten.
+§ 15.23 1 Der Staat kann Hochwasserschutzmassnahmen, Ausdolungen von Gewässern sowie Massnahmen zur Renaturierung von Gewässern unabhängig von Bundesbeiträgen mit Subventionen bis zu 30% der
+anrechenbaren Kosten fördern.
+2 Für Massnahmen zur Renaturierung von Gewässern kann er zudem Subventionen aus dem Natur- und Heimatschutzfonds ausrichten.
+3 Der Regierungsrat regelt die Einzelheiten.
 
 b. Rahmenkredit für
 Gewässerrenaturierungen
@@ -177,21 +177,16 @@ Gemeinden übertragen.
 3 Wasserbaubehörde der Gemeinde ist der Gemeindevorstand22,
 sofern die Gemeinde nicht ein anderes Organ als zuständig erklärt.
 
-Wasserbaupolizeiliche
-Bewilligung
-a. Allgemein
-
-§ 18. 1 Bauliche Veränderungen von Oberflächengewässern und
-in deren Abstandsbereich bedürfen einer Bewilligung der Direktion13,
-sofern damit nicht eine konzessionspflichtige Nutzung im Sinne von
-§ 36 Abs. 1 verbunden ist.
-
 4
 
 Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
+§ 18. 1 Bauliche Veränderungen von Oberflächengewässern und Wasserbauin deren Abstandsbereich bedürfen einer Bewilligung der Direktion13, polizeiliche
+sofern damit nicht eine konzessionspflichtige Nutzung im Sinne von Bewilligung
+a. Allgemein
+§ 36 Abs. 1 verbunden ist.
 2 Die Bewilligung kann befristet werden. Sie wird verweigert, wenn
 der Hochwasserschutz beeinträchtigt oder ein anderes öffentliches
 Interesse erheblich verletzt würde.
@@ -199,7 +194,6 @@ Interesse erheblich verletzt würde.
 4 Projekte des Staates für bauliche Veränderungen von Oberflächengewässern werden vom Regierungsrat festgesetzt. Die Direktion13 ist
 zuständig, wenn die Kreditbewilligung in ihrer Kompetenz liegt. Sie
 setzt überdies Projekte von Gemeinden fest. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.9
-
 § 18 a.9 1 Der Gemeindevorstand22 legt staatliche und kommunale abis. Verfahren
 Projekte für bauliche Veränderungen von Oberflächengewässern vor
 ihrer Festsetzung während 30 Tagen öffentlich auf und macht die Planauflage öffentlich bekannt. Die Projekte sind soweit darstellbar auszustecken.
@@ -219,18 +213,19 @@ erhoben werden müssen.
 5 Über Einsprachen wird mit der Festsetzung entschieden. Wer es
 unterlassen hat, Einsprache zu erheben, kann den Entscheid nicht
 anfechten.20
-6 Bei Bauvorhaben von untergeordneter Bedeutung kann auf das
-Einspracheverfahren verzichtet werden. In diesen Fällen sind Begehren um Projektänderung im Enteignungsverfahren zulässig.
-7 Der Regierungsrat kann die Einzelheiten des Verfahrens durch
-Verordnung regeln.
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 5
 
 724.11
 
 Wasserwirtschaftsgesetz (WWG)
+
+6 Bei Bauvorhaben von untergeordneter Bedeutung kann auf das
+Einspracheverfahren verzichtet werden. In diesen Fällen sind Begehren um Projektänderung im Enteignungsverfahren zulässig.
+7 Der Regierungsrat kann die Einzelheiten des Verfahrens durch
+Verordnung regeln.
 
 b. Übertragung
 der Unterhaltspflicht
@@ -264,14 +259,14 @@ obliegt den kommunalen Baubehörden.
 wasserbauliche Bedürfnisse dies erfordern, oder eine Ausnahme zur
 Unterschreitung des Mindestabstandes gewähren, wenn besondere
 Verhältnisse dies rechtfertigen.
-3 Ausnahmebewilligungen dürfen nicht gegen Sinn und Zweck von
-Abs. 1 verstossen und auch sonst keine öffentlichen Interessen verletzen, es sei denn, es würde die Erfüllung einer dem Gemeinwesen gesetzlich obliegenden Aufgabe verunmöglicht oder übermässig erschwert.
-
 6
 
 Wasserwirtschaftsgesetz (WWG)
 
 724.11
+
+3 Ausnahmebewilligungen dürfen nicht gegen Sinn und Zweck von
+Abs. 1 verstossen und auch sonst keine öffentlichen Interessen verletzen, es sei denn, es würde die Erfüllung einer dem Gemeinwesen gesetzlich obliegenden Aufgabe verunmöglicht oder übermässig erschwert.
 
 § 22. 1 Gefahrenbereiche sind jene Gebiete, in welchen mit häufi- Bauvorhaben
 gen oder stark schädigenden Hochwassern zu rechnen ist und die im GefahrenHochwassersicherheit im Sinne von § 12 kurzfristig nicht mit verhält- bereich
@@ -300,10 +295,8 @@ die Direktion13.
 3 Sie üben die Aufsicht über die privaten Wasserversorgungsunternehmen aus.
 4 Sie treffen die notwendigen Massnahmen für die Trinkwasserversorgung in Notlagen.
 5 Sie erlassen ein Reglement über die Wasserversorgung.
-§ 28. 1 Die Aufgaben der Gemeinden gemäss § 27 Abs. 1 und 2 Private Wasserkönnen von privaten Wasserversorgungsunternehmen wahrgenommen versorgungsunternehmen
-werden.
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 7
 
@@ -311,6 +304,11 @@ werden.
 
 Wasserwirtschaftsgesetz (WWG)
 
+Private Wasserversorgungsunternehmen
+
+§ 28. 1 Die Aufgaben der Gemeinden gemäss § 27 Abs. 1 und 2
+können von privaten Wasserversorgungsunternehmen wahrgenommen
+werden.
 2 Die privaten Wasserversorgungsunternehmen können vom Regierungsrat öffentlich erklärt werden. Öffentlich erklärte Wasserversorgungsunternehmen handeln hoheitlich. Die Gemeinden werden vor der
 Öffentlicherklärung angehört.
 
@@ -346,7 +344,6 @@ Wassermangel
 
 § 31. Bei drohendem Wassermangel kann die Direktion13 über
 die Verteilung des Wassers aus den Wasserversorgungsanlagen einschliesslich der Kostenregelung die notwendigen Massnahmen anordnen.
-
 8
 
 Wasserwirtschaftsgesetz (WWG)
@@ -381,7 +378,7 @@ sind, können Vorentscheide eingeholt werden. Mit dem Gesuch sind
 die Unterlagen einzureichen, die zur Beurteilung der gestellten Fragen
 nötig sind.
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 9
 
@@ -482,7 +479,7 @@ Anlage während der Konzessionsdauer ist die einmalige Verleihungsgebühr nur f�
 6 Bei erheblichen öffentlichen Interessen können Gebühren reduziert oder es kann ganz darauf verzichtet werden.
 7 Gebühren verjähren innert fünf Jahren seit ihrer Fälligkeit.
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 11
 
@@ -585,7 +582,7 @@ Interessen eingeschränkt werden.
 von Nutzungsrechten
 a. Im öffentlichen Interesse
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 13
 
@@ -636,23 +633,22 @@ Wasserzins
 3 Bei Veränderungen am Gewässer oder am Wasserhaushalt, die zu
 einer erheblichen Änderung der Bruttoleistung führen, ist der Wasserzins neu zu berechnen.
 
-Berechnung der
-Bruttoleistung
-
-§ 67. Die Bruttoleistung berechnet sich nach der Bundesgesetzgebung über die Nutzung der Gewässer und der Wasserkraft.
-
 14
 
 Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
+§ 67. Die Bruttoleistung berechnet sich nach der Bundesgesetz- Berechnung der
+Bruttoleistung
+gebung über die Nutzung der Gewässer und der Wasserkraft.
 § 68. Rechte, für die seit 1816 kein Zins bezahlt worden ist oder Zinsfreie
 Wasserrechte
 der Zins seither losgekauft worden ist, bleiben zinsfrei.
 § 69. Der Konzessionär ist verpflichtet, das Rechengut auf eigene Rechengut
 Kosten einer Aufbereitungs- oder Verbrennungsanlage oder einem
 geeigneten Ablagerungsplatz zuzuführen.
+
 2. Grundwasserentnahmen und Eingriffe in den Grundwasserleiter
 § 70.13 1 Grundwasserentnahmen sowie nachhaltige Eingriffe und KonzessionsVeränderungen innerhalb des Grundwasserleiters bedürfen einer Kon- und
 Bewilligungszession der Direktion.
@@ -674,17 +670,23 @@ staatlichen Bewilligung.
 die Gebühren nach § 47 bis auf das Doppelte erhöht werden. Davon
 ausgenommen sind Nutzungen für die Wasserversorgung.
 
-3. Übrige Nutzungen
-§ 73. Die Nutzung von Wasser zu Wärme- oder Kühlzwecken, zur KonzessionsWasserversorgung, für Bewässerungen, zur Speisung von Weihern und und Bewilliweiteren Nutzungen bedarf je nach Art einer Konzession oder einer gungspflicht
-Bewilligung der Direktion13.
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 15
 
 724.11
-Wassermangel
 
 Wasserwirtschaftsgesetz (WWG)
+
+3. Übrige Nutzungen
+Konzessionsund Bewilligungspflicht
+
+§ 73. Die Nutzung von Wasser zu Wärme- oder Kühlzwecken, zur
+Wasserversorgung, für Bewässerungen, zur Speisung von Weihern und
+weiteren Nutzungen bedarf je nach Art einer Konzession oder einer
+Bewilligung der Direktion13.
+
+Wassermangel
 
 § 74. 1 Bei akutem Wassermangel kann die Direktion13 die Gemeinden ermächtigen, vorübergehende Wasserentnahmen zu Bewässerungszwecken befristet zu bewilligen.
 2 Sie verfügt die erforderlichen Auflagen zugunsten der Wasserlebewesen.
@@ -722,22 +724,18 @@ Staates.
 2 Die durch Bauten und Anlagen beanspruchten Gewässer bleiben
 öffentlicher Grund.
 
-VI. Rechtsschutz19
-Rekursinstanz
-
-§ 78 a.19 1 Anordnungen, die in Anwendung dieses Gesetzes ergehen, können mit Rekurs beim Baurekursgericht angefochten werden.
-2 Ausgenommen sind Akte des Regierungsrates.
-
-Rechtsmittellegitimation
-
-§ 78 b.19 1 Die Legitimation zur Erhebung von Rekurs und Beschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz vom
-24. Mai 19592.
 16
 
 Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
+VI. Rechtsschutz19
+§ 78 a.19 1 Anordnungen, die in Anwendung dieses Gesetzes erge- Rekursinstanz
+hen, können mit Rekurs beim Baurekursgericht angefochten werden.
+2 Ausgenommen sind Akte des Regierungsrates.
+§ 78 b.19 1 Die Legitimation zur Erhebung von Rekurs und Be- Rechtsmittelschwerde bestimmt sich nach dem Verwaltungsrechtspflegegesetz vom legitimation
+24. Mai 19592.
 2 Rekurs- und beschwerdeberechtigt gegen Massnahmen im Sinne
 von § 12 und Bewilligungen in Anwendung von § 18 sind sodann
 Natur-, Heimat-, Umwelt- und Fischereiorganisationen sowie andere
@@ -766,17 +764,20 @@ b. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .8
 c. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974: . . .8
 d. Das Einführungsgesetz zum Zivilgesetzbuch (EG zum ZGB) vom
 2. April 1911: . . .8
-§ 82. Die aufgrund bisherigen Rechts erlassenen kantonalen Ver- Übergangsordnungen bleiben, soweit sie nicht unmittelbar anwendbaren Bestim- bestimmungen
-mungen dieses Gesetzes widersprechen, so lange in Kraft, bis sie durch a. Verordnungen
-neue Verordnungen ersetzt oder aufgehoben werden.
 
-1. 1. 18 - 99
+1. 10. 21 - 114
 
 17
 
 724.11
 
 Wasserwirtschaftsgesetz (WWG)
+
+Übergangsbestimmungen
+a. Verordnungen
+
+§ 82. Die aufgrund bisherigen Rechts erlassenen kantonalen Verordnungen bleiben, soweit sie nicht unmittelbar anwendbaren Bestimmungen dieses Gesetzes widersprechen, so lange in Kraft, bis sie durch
+neue Verordnungen ersetzt oder aufgehoben werden.
 
 b. Anwendbarkeit auf noch
 nicht erteilte
@@ -814,9 +815,6 @@ LS 175.2.
 5 SR 210.
 6 SR 711.
 7 In Kraft seit 1. Januar 1993 (OS 52, 255).
-8 Text siehe OS 51, 719.
-9 Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54,
-268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 2
 
 18
@@ -825,9 +823,12 @@ Wasserwirtschaftsgesetz (WWG)
 
 724.11
 
-10
+8
 
-Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268).
+Text siehe OS 51, 719.
+Eingefügt durch Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54,
+268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+10 Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268).
 In Kraft seit 1. Januar 1998 (OS 54, 290).
 11 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
@@ -853,6 +854,11 @@ ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 21 Aufgehoben durch Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69,
 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 22 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
-1. 1. 18 - 99
+23 Fassung gemäss G über die Finanzierung von Massnahmen für den Natur- und
+Heimatschutz und für Erholungsgebiete vom 14. Dezember 2020 (OS 76, 331;
+ABl 2019-11-29). In Kraft seit 1. Oktober 2021.
+9
+
+1. 10. 21 - 114
 
 19
