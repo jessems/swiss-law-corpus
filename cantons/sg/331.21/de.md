@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207642/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Pflegefinanzierung
-vom 14. Dezember 2010 (Stand 1. Juli 2021)
+vom 14. Dezember 2010 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -87,54 +87,54 @@ Franken je
 Tag*
 bis 20
 13.–*
-1.–
+…
 21–40
 38.–*
-1.–
+…
 41–60
 63.–*
-1.–
+…
 61–80
 88.–*
-1.50
+…
 81–100
 113.–*
-1.50
+…
 101–120
 138.–*
-1.50
+…
 121–140
 163.–*
-2.50
+…
 141–160
 188.–*
-2.50
+…
 161–180
 213.–*
-2.50
+…
 181–200
 238.–*
-2.50
+…
 201–220
 263.–*
-2.50
+…
 über 220
 288.–*
-2.50
+…
 
 Gesamt Franken je Tag*
-14.–*
-39.–*
-64.–*
-89.50*
-114.50*
-139.50*
-165.50*
-190.50*
-215.50*
-240.50*
-265.50*
-290.50*
+…*
+…*
+…*
+…*
+…*
+…*
+…*
+…*
+…*
+…*
+…*
+…*
 
 Die Höchstansätze der Pflegekosten nach Abs. 1 dieser Bestimmung werden für
 Einrichtungen, die auf der Pflegeheimliste8 als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.*
@@ -467,10 +467,14 @@ Art. 2, Abs. 1, Tabelle,
 Art. 2, Abs. 1, Tabelle,
 "Produkte auf der MiGeL in Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
+"Produkte auf der MiGeL in Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
 "Gesamt Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
 "1" / "Gesamt Franken je
 Tag"
+Art. 2, Abs. 1, Tabelle,
+"Gesamt Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
 "2" / "Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
@@ -498,11 +502,6 @@ Art. 2, Abs. 1, Tabelle,
 Tag"
 Art. 2, Abs. 1, Tabelle,
 "7" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"7" / "Gesamt Franken je
-Tag"
-Art. 2, Abs. 1, Tabelle,
-"8" / "Franken je Tag"
 
 8
 
@@ -538,6 +537,14 @@ eingefügt
 
 01.01.2018
 
+aufgehoben
+
+2021-078
+
+28.09.2021
+
+01.10.2021
+
 eingefügt
 
 2018-020
@@ -554,21 +561,13 @@ geändert
 
 01.01.2019
 
-geändert
+aufgehoben
 
-2018-041
+2021-078
 
-03.04.2018
+28.09.2021
 
-01.01.2019
-
-geändert
-
-2018-041
-
-03.04.2018
-
-01.01.2019
+01.10.2021
 
 geändert
 
@@ -661,6 +660,11 @@ geändert
 331.21
 Bestimmung
 Art. 2, Abs. 1, Tabelle,
+"7" / "Gesamt Franken je
+Tag"
+Art. 2, Abs. 1, Tabelle,
+"8" / "Franken je Tag"
+Art. 2, Abs. 1, Tabelle,
 "8" / "Gesamt Franken je
 Tag"
 Art. 2, Abs. 1, Tabelle,
@@ -701,10 +705,6 @@ Art. 8, Abs. 1bis
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
-Art. 8, Abs. 2, b)
-Art. 8, Abs. 3
-Art. 8a
-Art. 10, Abs. 1, e)
 
 Änderungstyp
 geändert
@@ -714,6 +714,22 @@ nGS-Fundstelle
 
 Erlassdatum Vollzugsbeginn
 03.04.2018
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
+01.01.2019
+
+geändert
+
+2018-041
+
+03.04.2018
+
 01.01.2019
 
 geändert
@@ -798,10 +814,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
 
 2018-041
 2014–029
@@ -855,33 +867,25 @@ geändert
 2021-010
 2014–029
 2014–029
-2014–029
-2014–029
-2014–029
-2021-043
 
 17.12.2013
 09.02.2021
 17.12.2013
 17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-25.05.2021
 
 01.01.2014
 01.01.2021
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.07.2021
 
 9
 
 331.21
 Bestimmung
+Art. 8, Abs. 2, b)
+Art. 8, Abs. 3
+Art. 8a
+Art. 10, Abs. 1, e)
 Art. 10, Abs. 1, h)
 Art. 10, Abs. 1, i)
 Art. 10, Abs. 1, j)
@@ -891,6 +895,10 @@ Art. 10, Abs. 2
 Art. 10a
 
 Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -900,6 +908,10 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+2014–029
+2014–029
+2014–029
+2021-043
 2021-043
 2021-043
 2021-043
@@ -909,6 +921,10 @@ nGS-Fundstelle
 2021-043
 
 Erlassdatum
+17.12.2013
+17.12.2013
+17.12.2013
+25.05.2021
 25.05.2021
 25.05.2021
 25.05.2021
@@ -918,6 +934,10 @@ Erlassdatum
 25.05.2021
 
 Vollzugsbeginn
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -950,26 +970,6 @@ nGS-Fundstelle
 46–8
 2014–029
 2014–029
-
-eingefügt
-
-2018-020
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1042,14 +1042,6 @@ Art. 8
 
 01.01.2019
 
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
@@ -1059,16 +1051,14 @@ Art. 8a
 Art. 2, Abs. 1, Tabelle,
 "Produkte auf der MiGeL in Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
+eingefügt
 "Gesamt Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
+geändert
 "1" / "Franken je Tag"
 Art. 2, Abs. 1, Tabelle,
+geändert
 "1" / "Gesamt Franken je
-Tag"
-Art. 2, Abs. 1, Tabelle,
-"2" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"2" / "Gesamt Franken je
 Tag"
 
 10
@@ -1088,9 +1078,21 @@ Tag"
 2014–029
 2014–029
 2018-020
+2018-020
+2018-041
+2018-041
 
 331.21
 Erlassdatum Vollzugsbeginn Bestimmung
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"2" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"2" / "Gesamt Franken je
+Tag"
 03.04.2018
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
@@ -1171,15 +1173,6 @@ Art. 2, Abs. 1, Tabelle,
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
 "11" / "Gesamt Franken
-je Tag"
-03.04.2018
-01.01.2019
-Art. 2, Abs. 1, Tabelle,
-"12" / "Franken je Tag"
-03.04.2018
-01.01.2019
-Art. 2, Abs. 1, Tabelle,
-"12" / "Gesamt Franken
 je Tag"
 
 Änderungstyp
@@ -1267,60 +1260,82 @@ geändert
 11
 
 331.21
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"12" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"12" / "Gesamt Franken
+je Tag"
+03.04.2018
+01.07.2018
+Art. 2, Abs. 2
 09.02.2021
+01.01.2021
+Art. 6, Abs. 2
 09.02.2021
+01.01.2021
+Art. 7, Abs. 2
 09.02.2021
+01.01.2021
+Art. 7, Abs. 3
 09.02.2021
+01.01.2021
+Art. 8, Abs. 1bis
 25.05.2021
+01.07.2021
+Art. 1, Abs. 1
 25.05.2021
+01.07.2021
+Art. 1, Abs. 2
 25.05.2021
+01.07.2021
+Art. 10, Abs. 1, e)
 25.05.2021
+01.07.2021
+Art. 10, Abs. 1, h)
 25.05.2021
+01.07.2021
+Art. 10, Abs. 1, i)
 25.05.2021
+01.07.2021
+Art. 10, Abs. 1, j)
 25.05.2021
+01.07.2021
+Art. 10, Abs. 1, k)
 25.05.2021
+01.07.2021
+Art. 10, Abs. 1, l)
 25.05.2021
+01.07.2021
+Art. 10, Abs. 2
 25.05.2021
+01.07.2021
+Art. 10a
+28.09.2021
+01.10.2021
+Art. 2, Abs. 1, Tabelle,
+"Produkte auf der MiGeL in Franken je Tag"
+28.09.2021
+01.10.2021
+Art. 2, Abs. 1, Tabelle,
+"Gesamt Franken je Tag"
 
 12
 
-Vollzugsbeginn
-01.07.2018
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-
-Bestimmung
-Art. 2, Abs. 2
-Art. 6, Abs. 2
-Art. 7, Abs. 2
-Art. 7, Abs. 3
-Art. 8, Abs. 1bis
-Art. 1, Abs. 1
-Art. 1, Abs. 2
-Art. 10, Abs. 1, e)
-Art. 10, Abs. 1, h)
-Art. 10, Abs. 1, i)
-Art. 10, Abs. 1, j)
-Art. 10, Abs. 1, k)
-Art. 10, Abs. 1, l)
-Art. 10, Abs. 2
-Art. 10a
-
 Änderungstyp
+geändert
+
+nGS-Fundstelle
+2018-041
+
+geändert
+
+2018-041
+
 eingefügt
 aufgehoben
 geändert
@@ -1336,8 +1351,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
-nGS-Fundstelle
 2018-041
 2021-010
 2021-010
@@ -1353,3 +1368,8 @@ nGS-Fundstelle
 2021-043
 2021-043
 2021-043
+2021-078
+
+aufgehoben
+
+2021-078
