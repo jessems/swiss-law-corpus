@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.514"
 title: "Regierungsratsbeschluss über das Naturschutzgebiet Dürrenmoos in Hemberg und St.Peterzell"
 lang: "de"
-version: "1984-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.514/versions/91/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.514/versions/3236/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15799"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss über das Naturschutzgebiet Dürrenmoos in Hemberg und St.Peterzell
 
-vom 05.11.1974 (Stand 29.05.1984)
+vom 05.11.1974 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -29,7 +29,7 @@ als Beschluss:[^3]
 
 <sup>1</sup> Die Grundstücke der katholischen Kirchgemeinde St.Peterzell beidseits des Neckers im Halte von 165,60 Aren auf Gemeindegebiet Hemberg (Parzelle Nr. 330) und von ca. 244 Aren auf Gemeindegebiet St.Peterzell (unvermessen), genannt Dürrenmoos oder Brunau, werden als Naturschutzgebiet erklärt.
 
-<sup>2</sup> Massgebend für die genaue Umgrenzung ist die Eintragung auf der beim Baudepartement verwahrten Skizze 1:2000, fussend auf fotografischer Vergrösserung des Übersichtsplanes 1:10 000, auf Feldaufnahme und auf dem Privatwaldverzeichnis des zuständigen Revierforstamtes.\*
+<sup>2</sup> Massgebend für die genaue Umgrenzung ist die Eintragung auf der beim Bau- und Umweltdepartement verwahrten Skizze 1:2000, fussend auf fotografischer Vergrösserung des Übersichtsplanes 1:10 000, auf Feldaufnahme und auf dem Privatwaldverzeichnis des zuständigen Revierforstamtes.\*
 
 ###### Art. 2 Pflanzen- und Tierschutz
 
@@ -41,7 +41,7 @@ als Beschluss:[^3]
 
 ###### Art. 3 Orientierung der Öffentlichkeit
 
-<sup>1</sup> Das Baudepartement sorgt dafür, dass die Bestimmungen dieses Beschlusses, die sich an die Öffentlichkeit wenden, zusammen mit einer orientierenden Planskizze an den wichtigsten Zugängen zum Schutzgebiet wiedergegeben werden.\*
+<sup>1</sup> Das Bau- und Umweltdepartement sorgt dafür, dass die Bestimmungen dieses Beschlusses, die sich an die Öffentlichkeit wenden, zusammen mit einer orientierenden Planskizze an den wichtigsten Zugängen zum Schutzgebiet wiedergegeben werden.\*
 
 ###### Art. 4 Vollzug und Kosten
 
@@ -49,7 +49,7 @@ als Beschluss:[^3]
 
 ###### Art. 5 Vollzugsbeginn
 
-<sup>1</sup> Dieser Beschluss wird angewendet, sobald das Schutzgebiet markiert ist und das Baudepartement die Öffentlichkeit im Sinn von Art. 3 dieses Beschlusses orientiert hat.\*
+<sup>1</sup> Dieser Beschluss wird angewendet, sobald das Schutzgebiet markiert ist und das Bau- und Umweltdepartement die Öffentlichkeit im Sinn von Art. 3 dieses Beschlusses orientiert hat.\*
 
 nGS 10–106
 
@@ -59,8 +59,11 @@ nGS 10–106
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10–106 | 05.11.1974 | 05.11.1974 |
 | Art. 1, Abs. 2 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 1, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 3, Abs. 1 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 5, Abs. 1 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 5, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -70,6 +73,9 @@ nGS 10–106
 | 29.05.1984 | *keine Angabe* | Art. 1, Abs. 2 | geändert | 19–42 |
 | 29.05.1984 | *keine Angabe* | Art. 3, Abs. 1 | geändert | 19–42 |
 | 29.05.1984 | *keine Angabe* | Art. 5, Abs. 1 | geändert | 19–42 |
+| 29.06.2021 | 01.10.2021 | Art. 1, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 3, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 5, Abs. 1 | geändert | 2021-066 |
 
 [^1]: nGS 2, 62; aufgehoben, siehe nunmehr Art. 12 der NSV, sGS 671.1.
 [^2]: nGS 7, 111; aufgehoben, siehe nunmehr Art. 12 der NSV, sGS 671.1.
