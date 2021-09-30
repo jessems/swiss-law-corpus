@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "413.11"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188458/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15771"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
 Zivilschutz
-vom 1. Oktober 1996 (Stand 1. Juni 2020)
+vom 1. Oktober 1996 (Stand 1. Oktober 2021)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -506,7 +506,7 @@ Art. 26*
 Projektierung und Bauausführung
 
 Projektierung und Überwachung der Bauausführung von sanitätsdienstlichen
-Anlagen obliegen dem Baudepartement im Einvernehmen mit:
+Anlagen obliegen dem Bau- und Umweltdepartement im Einvernehmen mit:*
 a) der Spitalträgerschaft bei geschützten Spitälern;
 b) der Spitalträgerschaft und der Standortgemeinde bei Sanitätsstellen.
 1
@@ -1006,11 +1006,11 @@ Art. 24, Abs. 1bis
 Art. 25
 Art. 25, Abs. 1, c)
 Art. 26
+Art. 26, Abs. 1
 Art. 27
 Art. 28
 Art. 29
 Art. 30
-Art. 30, Abs. 2
 
 Änderungstyp
 geändert
@@ -1049,9 +1049,9 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 Artikeltitel geändert
 aufgehoben
-geändert
 geändert
 geändert
 
@@ -1128,6 +1128,7 @@ keine Angabe
 47–56
 2019-011
 42–17
+2021-066
 42–17
 
 20.11.2018
@@ -1152,6 +1153,7 @@ keine Angabe
 06.03.2012
 20.11.2018
 14.11.2006
+29.06.2021
 14.11.2006
 
 01.01.2019
@@ -1176,27 +1178,26 @@ keine Angabe
 keine Angabe
 01.01.2019
 keine Angabe
+01.10.2021
 keine Angabe
 
 42–17
 42–17
 42–17
-2019-011
 
 14.11.2006
 14.11.2006
 14.11.2006
-20.11.2018
 
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2019
 
 15
 
 413.11
 Bestimmung
+Art. 30, Abs. 2
 Art. 31
 Art. 32
 Art. 33
@@ -1235,7 +1236,10 @@ Art. 41ter, Abs. 1
 Anhang 2
 Anhang 3
 
+16
+
 Änderungstyp
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1275,6 +1279,7 @@ eingefügt
 eingefügt
 
 nGS-Fundstelle
+2019-011
 42–17
 42–17
 42–17
@@ -1311,6 +1316,7 @@ nGS-Fundstelle
 2019-011
 
 Erlassdatum
+20.11.2018
 14.11.2006
 14.11.2006
 14.11.2006
@@ -1347,6 +1353,7 @@ Erlassdatum
 20.11.2018
 
 Vollzugsbeginn
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1394,22 +1401,10 @@ keine Angabe
 01.01.2019
 01.01.2019
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-01.10.1996
-01.01.1997
-Erlass
-
-16
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-44–83
-
 413.11
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+01.10.1996
 26.06.2001
 26.06.2001
 26.06.2001
@@ -1444,6 +1439,7 @@ Erlassdatum
 14.11.2006
 
 Vollzugsbeginn
+01.01.1997
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1478,6 +1474,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Erlass
 Art. 1
 Art. 8
 Art. 12
@@ -1519,13 +1516,7 @@ Art. 27
 14.11.2006
 14.11.2006
 14.11.2006
-14.11.2006
-30.10.2007
-30.10.2007
 
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1543,11 +1534,9 @@ Art. 32
 Art. 33
 Art. 34
 Art. 35
-Art. 41
-Art. 2
-Art. 10
 
 Änderungstyp
+Grunderlass
 geändert
 geändert
 geändert
@@ -1588,11 +1577,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+44–83
 36–69
 36–69
 36–69
@@ -1633,14 +1620,14 @@ nGS-Fundstelle
 42–17
 42–17
 42–17
-42–17
-42–101
-42–101
 
 17
 
 413.11
 Erlassdatum
+14.11.2006
+30.10.2007
+30.10.2007
 30.10.2007
 30.10.2007
 30.10.2007
@@ -1679,6 +1666,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1695,6 +1685,9 @@ keine Angabe
 01.01.2019
 
 Bestimmung
+Art. 41
+Art. 2
+Art. 10
 Art. 15bis
 Art. 15ter
 Art. 22
@@ -1762,21 +1755,12 @@ Art. 15bis
 
 20.11.2018
 20.11.2018
-20.11.2018
 
-01.01.2019
 01.01.2019
 01.01.2019
 
 Art. 15bis, Abs. 1
 Art. 15bis, Abs. 2
-Art. 15ter
-
-20.11.2018
-
-01.01.2019
-
-Art. 15ter, Abs. 1
 
 18
 
@@ -1789,6 +1773,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1819,14 +1806,15 @@ aufgehoben
 eingefügt
 Artikeltitel geändert
 geändert
-geändert
-Artikeltitel geändert
 geändert
 
 nGS-Fundstelle
+42–17
 42–101
 42–101
 42–101
+42–101
+42–101
 47–56
 47–56
 47–56
@@ -1835,8 +1823,6 @@ nGS-Fundstelle
 47–56
 47–56
 47–56
-2019-011
-2019-011
 2019-011
 2019-011
 2019-011
@@ -1867,7 +1853,11 @@ nGS-Fundstelle
 2019-011
 
 413.11
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+20.11.2018
+01.01.2019
+Art. 15ter
+20.11.2018
 20.11.2018
 20.11.2018
 20.11.2018
@@ -1897,7 +1887,7 @@ Erlassdatum
 20.11.2018
 20.11.2018
 
-Vollzugsbeginn
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1927,7 +1917,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 
-Bestimmung
+Art. 15ter, Abs. 1
 Art. 17, Abs. 1
 Art. 19, Abs. 1
 Art. 20, Abs. 1, b)
@@ -1961,18 +1951,23 @@ Art. 41ter
 20.11.2018
 20.11.2018
 24.03.2020
+29.06.2021
 
 01.01.2019
 01.01.2019
 01.01.2019
 01.06.2020
+01.10.2021
 
 Art. 41ter, Abs. 1
 Anhang 2
 Anhang 3
 Art. 41, Abs. 1
+Art. 26, Abs. 1
 
 Änderungstyp
+Artikeltitel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2004,6 +1999,7 @@ Artikeltitel geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 nGS-Fundstelle
@@ -2038,7 +2034,10 @@ nGS-Fundstelle
 2019-011
 2019-011
 2019-011
+2019-011
+2019-011
 2020-017
+2021-066
 
 19
 
