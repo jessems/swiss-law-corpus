@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50709/it"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208999/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 gennaio 2018)
+del 14 settembre 2003 (stato 1 ottobre 2021)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -57,7 +57,7 @@ Lingue
 Il tedesco, il romancio e l'italiano sono le lingue cantonali e ufficiali equivalenti dei
 Grigioni.
 2
-Il Cantone e i comuni sostengono e prendono i provvedimenti necessari per la salvaguardia e l'incentivazione delle lingue romancia e italiana. Essi promuovono la
+Il Cantone e i comuni sostengono e prendono i provvedimenti necessari per la sal vaguardia e l'incentivazione delle lingue romancia e italiana. Essi promuovono la
 comprensione e gli scambi fra le comunità linguistiche.
 3
 I comuni determinano le loro lingue ufficiali e scolastiche nel quadro delle loro
@@ -69,7 +69,7 @@ Separazione e limitazione dei poteri
 La struttura dello Stato e l'esercizio del potere statale si basano sui principi della
 separazione e della limitazione dei poteri.
 2
-Le autorità cooperano, nei limiti delle proprie competenze, ai fini dell'adempimen to degli obiettivi dello Stato.
+Le autorità cooperano, nei limiti delle proprie competenze, ai fini dell'adempimento degli obiettivi dello Stato.
 Art. 5
 Stato di diritto
 1
@@ -240,7 +240,7 @@ Art. 18
 Diritto d'urgenza
 1
 Le leggi, la cui entrata in vigore non può essere ritardata, possono essere dichiarate
-immediatamente in vigore, se il Gran Consiglio ne decreta l'urgenza con una mag gioranza di due terzi dei suoi membri.
+immediatamente in vigore, se il Gran Consiglio ne decreta l'urgenza con una maggioranza di due terzi dei suoi membri.
 2
 Esse sottostanno al referendum facoltativo susseguente.
 Art. 19
@@ -331,7 +331,8 @@ Composizione ed elezione
 1
 Il Gran Consiglio è composto di 120 membri.
 2
-L'elezione avviene secondo il sistema maggioritario.
+L'elezione avviene secondo il sistema proporzionale. La legge può prevedere dei
+quorum e una clausola maggioritaria. *
 3
 Il Cantone è suddiviso in al massimo 39 circondari elettorali. La legge disciplina
 l'appartenenza dei comuni ai circondari elettorali, nonché le conseguenze di aggregazioni di comuni sul numero di circondari elettorali. *
@@ -390,7 +391,7 @@ esaminate circa la loro efficacia.
 Art. 32
 Ulteriori competenze normative
 1
-Qualora non sia prescritto un atto legislativo sotto forma di legge, il Gran Consi glio può emanare ordinanze nella misura in cui vi sia espressamente autorizzato dalla legge.
+Qualora non sia prescritto un atto legislativo sotto forma di legge, il Gran Consi glio può emanare ordinanze nella misura in cui vi sia espressamente autorizzato dal la legge.
 2
 Approva tutte le convenzioni intercantonali e internazionali, sempre che la loro approvazione non sia di esclusiva competenza del Governo.
 3
@@ -533,11 +534,11 @@ nazioni limitrofe, tenendo conto di eventuali prese di posizione del Gran Consig
 2.
 le nomine che non sono state delegate ad altre autorità;
 3.
-il resoconto annuale, all'attenzione del Gran Consiglio, sull'attività del Gover no e dell'Amministrazione;
+il resoconto annuale, all'attenzione del Gran Consiglio, sull'attività del Governo e dell'Amministrazione;
 4.
 la tutela dell'ordine e della sicurezza pubblici;
 5.
-la vigilanza sulle corporazioni di diritto pubblico nonché su altri enti che svol gono compiti pubblici di carattere cantonale.
+la vigilanza sulle corporazioni di diritto pubblico nonché su altri enti che svolgono compiti pubblici di carattere cantonale.
 Art. 48
 Situazioni straordinarie
 1
@@ -560,7 +561,7 @@ Il Cantone può affidare compiti pubblici a enti esterni all'Amministrazione can
 2
 Devono essere garantiti la vigilanza da parte del Governo, una cooperazione appro priata del Gran Consiglio e l'accesso ai rimedi giuridici.
 3
-Qualora non sia prescritto un atto legislativo sotto forma di legge, gli istituti auto nomi di diritto pubblico cantonale possono emanare ordinanze, nella misura in cui vi
+Qualora non sia prescritto un atto legislativo sotto forma di legge, gli istituti autonomi di diritto pubblico cantonale possono emanare ordinanze, nella misura in cui vi
 siano espressamente autorizzati dalla legge. *
 
 11
@@ -596,7 +597,7 @@ Vigilanza sulla giustizia
 Il Tribunale cantonale esercita la vigilanza su tutti i settori della giustizia civile e
 penale.
 2
-Il Gran Consiglio esercita la vigilanza sul Tribunale cantonale, sul Tribunale ammi nistrativo come pure l'alta vigilanza sugli altri settori della giustizia.
+Il Gran Consiglio esercita la vigilanza sul Tribunale cantonale, sul Tribunale amministrativo come pure l'alta vigilanza sugli altri settori della giustizia.
 3
 La vigilanza e l'alta vigilanza si limitano alla gestione delle pratiche e all'amministrazione della giustizia.
 Art. 53
@@ -678,7 +679,7 @@ Comuni patriziali
 I comuni patriziali sono costituiti dalle cittadine e dai cittadini originari del comune
 e ivi domiciliati.
 2
-Lo stato giuridico, i compiti e l'organizzazione dei comuni patriziali nonché l'unione con il comune politico sono stabiliti dalla legge.
+Lo stato giuridico, i compiti e l'organizzazione dei comuni patriziali nonché l'unio ne con il comune politico sono stabiliti dalla legge.
 
 5.1.2. Collaborazione e aggregazione fra comuni
 Art. 62
@@ -706,7 +707,7 @@ Autonomia comunale
 1
 L'autonomia dei comuni è garantita. Il diritto cantonale ne fissa i limiti.
 2
-I comuni sono in particolare legittimati a definire la propria organizzazione, a isti tuire le proprie autorità e la propria amministrazione come pure a regolare in modo
+I comuni sono in particolare legittimati a definire la propria organizzazione, a istituire le proprie autorità e la propria amministrazione come pure a regolare in modo
 autonomo il proprio assetto finanziario.
 Art. 66
 Organi
@@ -725,7 +726,7 @@ una forma di parlamento comunale.
 Art. 67
 Vigilanza
 1
-Il Governo esercita la vigilanza sui comuni e sugli organi responsabili della colla borazione fra comuni.
+Il Governo esercita la vigilanza sui comuni e sugli organi responsabili della collaborazione fra comuni.
 2
 La vigilanza si limita al controllo della legalità, salvo diversa disposizione di legge.
 3
@@ -830,8 +831,8 @@ Il Cantone e i comuni garantiscono l'ordine e la sicurezza pubblici.
 2
 Adottano misure per la protezione della popolazione da catastrofi e per il mantenimento delle funzioni importanti dello Stato in situazioni di emergenza.
 
-6.3. PIANIFICAZIONE TERRITORIALE, AMBIENTE, ENERGIA,
-TRASPORTI E TELECOMUNICAZIONI
+6.3. PIANIFICAZIONE TERRITORIALE, AMBIENTE,
+ENERGIA, TRASPORTI E TELECOMUNICAZIONI
 Art. 80
 Pianificazione territoriale
 1
@@ -841,7 +842,7 @@ Art. 81
 Protezione dell'ambiente nonché protezione della natura e del patrimonio culturale
 1
 Il Cantone disciplina l'esecuzione del diritto federale sulla protezione dell'uomo e
-del suo ambiente naturale da effetti nocivi e molesti. I costi di prevenzione e di eli minazione sono a carico di chi li provoca.
+del suo ambiente naturale da effetti nocivi e molesti. I costi di prevenzione e di eliminazione sono a carico di chi li provoca.
 
 17
 
@@ -870,7 +871,7 @@ Il Cantone promuove la collaborazione fra i comuni e le regioni e garantisce la 
 Art. 83
 Acque
 1
-Il Cantone esercita la vigilanza sulle acque pubblice e private. Disciplina lo sfrutta mento delle acque nonché della forza idrica.
+Il Cantone esercita la vigilanza sulle acque pubblice e private. Disciplina lo sfruttamento delle acque nonché della forza idrica.
 2
 La sovranità sulle acque pubbliche spetta ai comuni.
 Art. 83a *
@@ -883,7 +884,7 @@ a carbone.
 Art. 84
 Politica economica
 1
-Il Cantone e i comuni creano condizioni quadro favorevoli ad un'economia effi ciente e sostenibile. Promuovono attivamente l'economia.
+Il Cantone e i comuni creano condizioni quadro favorevoli ad un'economia efficiente e sostenibile. Promuovono attivamente l'economia.
 2
 Promuovono gli sforzi dell'economia in vista della creazione e del mantenimento di
 posti di lavoro.
@@ -957,8 +958,7 @@ formativa adeguata, l'integrazione sociale di bambini handicappati.
 3
 Il Cantone provvede all'insegnamento medio, alla formazione e al perfezionamento
 professionale nonché all'accesso alle scuole universitarie professionali e alle scuole
-superiori. A tale scopo può gestire o sostenere scuole. Bada ad un'offerta decentralizzata di scuole medie e professionali e promuove le scuole universitarie professionali
-e le scuole superiori nel Cantone.
+superiori. A tale scopo può gestire o sostenere scuole. Bada ad un'offerta decentralizzata di scuole medie e professionali e promuove le scuole universitarie professionali e le scuole superiori nel Cantone.
 Art. 90
 Cultura e ricerca
 1
@@ -1151,10 +1151,10 @@ Costituzione cantonale.
 Fino all'emanazione delle relative disposizioni legali, i membri impiegati a tempo
 pieno di un'autorità giudiziaria necessitano di un'autorizzazione della Commissione
 di giustizia del Gran Consiglio per l'esercizio di un'attività accessoria. Queste attività
-non devono pregiudicare l'adempimento illimitato dei doveri d'ufficio, l'indipendenza e la reputazione del Tribunale. La Commissione di giustizia può stabilire una ri duzione adeguata del volume d'impiego o un obbligo di consegnare la retribuzione
+non devono pregiudicare l'adempimento illimitato dei doveri d'ufficio, l'indipendenza e la reputazione del Tribunale. La Commissione di giustizia può stabilire una riduzione adeguata del volume d'impiego o un obbligo di consegnare la retribuzione
 percepita per l'esercizio di un'attività accessoria. Le disposizioni per i membri impiegati a tempo pieno di un'autorità giudiziaria rimangono applicabili.
 4
-Fino all'emanazione delle relative disposizioni legali, per la procedura di diritto costituzionale vengono applicate per analogia le norme concernenti la procedura dinanzi al Tribunale amministrativo.
+Fino all'emanazione delle relative disposizioni legali, per la procedura di diritto costituzionale vengono applicate per analogia le norme concernenti la procedura di nanzi al Tribunale amministrativo.
 Art. 106
 Diritti politici
 1
@@ -1256,6 +1256,7 @@ Decisione
 13.01.2015
 13.01.2015
 14.06.2015
+13.06.2021
 
 26
 
@@ -1311,6 +1312,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.11.2016
+01.10.2021
 
 Elemento
 atto normativo
@@ -1364,6 +1366,7 @@ Art. 108 cpv. 2
 Art. 108 cpv. 3
 Art. 108 cpv. 4
 Art. 83a
+Art. 27 cpv. 2
 
 Cambiamento
 prima versione
@@ -1417,6 +1420,7 @@ introduzione
 introduzione
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2015-001
@@ -1458,6 +1462,7 @@ Rimando AGS
 2015-001
 2015-001
 2016-023
+2021-031
 
 110.100
 
@@ -1474,6 +1479,7 @@ Art. 16 cpv. 1, 6.
 Art. 21 cpv. 1
 Art. 21 cpv. 3
 Art. 26 cpv. 1
+Art. 27 cpv. 2
 Art. 27 cpv. 3
 Art. 35 cpv. 1
 Art. 50 cpv. 3
@@ -1527,6 +1533,7 @@ Decisione
 26.11.2006
 26.11.2006
 13.01.2015
+13.06.2021
 13.01.2015
 26.09.2004
 24.09.2006
@@ -1580,6 +1587,7 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2016
+01.10.2021
 01.01.2016
 01.01.2005
 01.01.2007
@@ -1635,6 +1643,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 introduzione
 modifica
@@ -1681,6 +1690,7 @@ Rimando AGS
 2015-001
 2015-001
 2015-001
+2021-031
 2015-001
 2015-001
 2015-001
