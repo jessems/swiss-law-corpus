@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.11/versions/3184/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.11/versions/3245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15289"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbauverordnung
 
 (WBV)
 
-vom 10.11.2009 (Stand 01.07.2021)
+vom 10.11.2009 (Stand 01.10.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -29,13 +29,13 @@ als Verordnung:[^2]
 
 ###### Art. 1 Hoheit und Aufsicht (Art. 6 und 8 WBG)
 
-<sup>1</sup> Das Baudepartement übt die wasserbaupolizeiliche Hoheit und die Aufsicht über die kantonalen Gewässer aus.
+<sup>1</sup> Das Bau- und Umweltdepartement übt die wasserbaupolizeiliche Hoheit und die Aufsicht über die kantonalen Gewässer aus.\*
 
 ###### Art. 2 Zuständige Stelle
 
 <sup>1</sup> Das Amt für Wasser und Energie ist zuständige Stelle des Kantons, soweit die Gesetzgebung über den Wasserbau nichts anderes bestimmt.\*
 
-<sup>2</sup> Das Baudepartement ist zuständige Stelle des Kantons bei der Prüfung der Umweltverträglichkeit von Vorhaben an kantonalen Gewässern[^3].\*
+<sup>2</sup> Das Bau- und Umweltdepartement ist zuständige Stelle des Kantons bei der Prüfung der Umweltverträglichkeit von Vorhaben an kantonalen Gewässern[^3].\*
 
 ###### Art. 3 Gewässerplan (Art. 4 und 5 WBG)
 
@@ -65,7 +65,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Material aus Kiesfängen ist so weit als möglich in das Gewässersystem zurückzuführen.
 
-<sup>2</sup> Das Baudepartement erlässt Richtlinien.
+<sup>2</sup> Das Bau- und Umweltdepartement erlässt Richtlinien.\*
 
 ###### Art. 7 d) Unterhaltsmassnahmen an Schutzbauten und Durchlässen (Art. 9 Abs. 2 Bst. e WBG)
 
@@ -115,7 +115,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die politische Gemeinde prüft die Notwendigkeit des Gewässerausbaus vor Vergabe der Projektierungsarbeiten für das Auflageprojekt.
 
-<sup>2</sup> Sie lässt die Beitragsberechtigung vom Baudepartement klären.
+<sup>2</sup> Sie lässt die Beitragsberechtigung vom Bau- und Umweltdepartement klären.\*
 
 <sup>3</sup> Die Entschädigung für die Projektleitung oder die Unterstützung der Bauherrschaft durch die zuständige kantonale Stelle wird vor Beginn der Arbeiten vereinbart.\*
 
@@ -231,19 +231,23 @@ nGS 45–18
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 45–18 | 10.11.2009 | 01.01.2010 |
+| Art. 1, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 2, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 2, Abs. 2 | eingefügt | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 2, Abs. 2 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 2, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 3, Abs. 1 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 3, Abs. 3 | aufgehoben | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 4, Abs. 1, a) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 4, Abs. 1, b) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 6, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 9, Abs. 1, b) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 10, Abs. 1 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 10, Abs. 1, a) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 10, Abs. 1, b) | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 10, Abs. 2 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 10, Abs. 3 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
+| Art. 12, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 12, Abs. 3 | geändert | 2021-051 | 15.06.2021 | 01.07.2021 |
 | Art. 13 | Artikeltitel geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 13 | aufgehoben | 2021-051 | 15.06.2021 | 01.07.2021 |
@@ -281,6 +285,10 @@ nGS 45–18
 | 15.06.2021 | 01.07.2021 | Art. 16 | Artikeltitel geändert | 2021-051 |
 | 15.06.2021 | 01.07.2021 | Art. 16a | eingefügt | 2021-051 |
 | 15.06.2021 | 01.07.2021 | Art. 17, Abs. 1 | geändert | 2021-051 |
+| 29.06.2021 | 01.10.2021 | Art. 1, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 2, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 6, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 12, Abs. 2 | geändert | 2021-066 |
 
 [^1]: sGS 734.1.
 [^2]: Abgekürzt WBV. Im Amtsblatt veröffentlicht am 23. November 2009, ABl 2009, 3253; in Vollzug ab 1. Januar2010.
