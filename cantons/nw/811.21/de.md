@@ -3,386 +3,260 @@ jurisdiction: "NW"
 number: "811.21"
 title: "Vollzugsverordnung zum Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen"
 lang: "de"
-version: "2021-04-06"
-source: "https://www.lexfind.ch/tolv/207233/de"
+version: "2021-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/811.21/versions/652/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33152"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.21
-Vollzugsverordnung
-zum Landratsbeschluss über den Rahmenkredit zur
-Finanzierung von Härtefallmassnahmen für
-Unternehmen
-(kantonale Covid-19-Härtefallverordnung)
-vom 22. Dezember 20201
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für
-Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie
-(Covid-19-Gesetz)2 und Ziff. 5 des Landratsbeschlusses vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen3,
-bes c h l ies s t:
-§1
+Vollzugsverordnung<br>zum Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen
 
-Gegenstand
+(Kantonale Covid-19-Härtefallverordnung)
 
-Diese Verordnung ergänzt die Verordnung über Härtefallmassnahmen für
-Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19Härtefallverordnung)4 und regelt die erforderlichen Bestimmungen zum
-Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen3; insbesondere Verschärfungen der
-bundesrechtlichen Mindestvoraussetzungen für die Berechtigung auf
-Härtefallmassnahmen, die Priorisierung der Gesuche sowie Verfahrensund Vollzugvorschriften.
-§2
-1
+vom 22.12.2020 (Stand 01.10.2021)
 
-1.
-2.
+Der Regierungsrat von Nidwalden,
 
-Berechtigte Unternehmen
-1. Grundsatz
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)[^1] und Ziff. 5 des Landratsbeschlusses vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen[^2],
 
-Härtefallmassnahmen werden nur Unternehmen gewährt, welche:
-die Anforderungen gemäss Bundesrecht; und
-die zusätzlichen kantonalen Voraussetzungen gemäss dieser Verordnung erfüllen.
+beschliesst:
 
-2 Die Anforderungen an Unternehmen mit einem Jahresumsatz über
-5 Millionen Franken richten sich ausschliesslich nach Bundesrecht.9
+###### § 1 Gegenstand
 
-Stand: 6. April 2021
+<sup>1</sup> Diese Verordnung ergänzt die Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung)[^3] und regelt die erforderlichen Bestimmungen zum Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen[^4]; insbesondere Verschärfungen der bundesrechtlichen Mindestvoraussetzungen für die Berechtigung auf Härtefallmassnahmen, die Priorisierung der Gesuche sowie Verfahrens- und Vollzugvorschriften.
 
-1
+###### § 2 Berechtigte Unternehmen 1. Grundsatz
 
-811.21
-§3
+<sup>1</sup> Härtefallmassnahmen werden nur Unternehmen gewährt, welche:
 
-kantonale Covid-19-Härtefallverordnung
+- 1. die Anforderungen gemäss Bundesrecht; und
+- 2. die zusätzlichen kantonalen Voraussetzungen gemäss dieser Verordnung erfüllen.
 
-2. kantonale Voraussetzungen
+<sup>2</sup> Die Anforderungen an Unternehmen mit einem Jahresumsatz über 5 Millionen Franken richten sich ausschliesslich nach Bundesrecht. \*
 
-Unternehmen sind nur unterstützungsberechtigt, wenn sie:
-1.6 im Jahr 2018 und 2019 einen durchschnittlichen Jahresumsatz von
-mindestens 50'000 Franken erzielt haben;
-2.9 …
-3.9 …
-4. die gemäss dieser Verordnung erforderlichen Angaben, Nachweise
-und Bestätigungen mit dem Gesuch auf Härtefallmassnahmen eigenständig einreichen.
-§4
+###### § 3 2. kantonale Voraussetzungen
 
-Form der Unterstützung, Höchstgrenzen
-1. Grundsatz
+<sup>1</sup> Unternehmen sind nur unterstützungsberechtigt, wenn sie:
 
-1 Der Kanton gewährt Härtefallmassnahmen in Form von nicht rückzahlbaren Beiträgen (à-fonds-perdu) sowie Bürgschaften.
-2 Werden einem Unternehmen sowohl nicht rückzahlbare Beiträge als
-auch Bürgschaften gewährt, so dürfen diese gesamthaft 20 Prozent des
-durchschnittlichen Jahresumsatzes 2018 und 2019 und 750'000 Franken
-je Unternehmen nicht überschreiten.
-3 Bei Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken richten sich die Härtefallmassnahmen nach Bundesrecht.9
+- 1. \* im Jahr 2018 und 2019 einen durchschnittlichen Jahresumsatz von mindestens 50'000 Franken erzielt haben;
+- 2.–3. \* …
+- 4. die gemäss dieser Verordnung erforderlichen Angaben, Nachweise und Bestätigungen mit dem Gesuch auf Härtefallmassnahmen eigenständig einreichen.
 
-§5
+###### § 4 Form der Unterstützung, Höchstgrenzen 1. Grundsatz
 
-2. nicht rückzahlbare Beiträge6
+<sup>1</sup> Der Kanton gewährt Härtefallmassnahmen in Form von nicht rückzahlbaren Beiträgen (à-fonds-perdu) sowie Bürgschaften.
 
-Die nicht rückzahlbaren Beiträge belaufen sich jeweils auf höchstens
-20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und
-2019 des Unternehmens und auf höchstens 300'000 Franken.
-§6
+<sup>2</sup> Werden einem Unternehmen sowohl nicht rückzahlbare Beiträge als auch Bürgschaften gewährt, so dürfen diese gesamthaft 20 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und 750'000 Franken je Unternehmen nicht überschreiten.
 
-3. Bürgschaften
-a) abgesicherte Darlehen
+<sup>3</sup> Bei Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken richten sich die Härtefallmassnahmen nach Bundesrecht. \*
 
-1 Der Kanton sichert dem berechtigten Unternehmen die Übernahme einer Bürgschaft für die Aufnahme eines Darlehens bei seiner Hausbank
-zu.
-2 Der maximale Darlehensbetrag beläuft sich auf höchstens 20 Prozent
-des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 des
-Unternehmens und auf höchstens 750'000 Franken.
-3 Die Unternehmen schulden für die Darlehen in den ersten drei Jahren
-keine Zinsen. Danach richtet sich der Zins nach der 10-jährigen Bundesobligation zuzüglich 1 Prozent, mindestens jedoch 0 Prozent.
+###### § 5 \* 2. nicht rückzahlbare Beiträge
 
-2
+<sup>1</sup> Die nicht rückzahlbaren Beiträge belaufen sich jeweils auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 des Unternehmens und auf höchstens 300'000 Franken.
 
-kantonale Covid-19-Härtefallverordnung
+<sup>2</sup> Für Unternehmen, deren Umsatz im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 um mehr als 70 Prozent zurückgegangen ist, belaufen sich die nicht rückzahlbaren Beiträge jeweils auf höchstens 30 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 des Unternehmens und auf höchstens 300'000 Franken. \*
 
-4
+###### § 6 3. Bürgschaften a) abgesicherte Darlehen
 
-811.21
+<sup>1</sup> Der Kanton sichert dem berechtigten Unternehmen die Übernahme einer Bürgschaft für die Aufnahme eines Darlehens bei seiner Hausbank zu.
 
-Die abgesicherten Darlehen haben eine Laufzeit von 10 Jahren.
+<sup>2</sup> Der maximale Darlehensbetrag beläuft sich auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 des Unternehmens und auf höchstens 750'000 Franken.
 
-5 Die lineare Amortisation beginnt nach 5 Jahren. Vorgängige Rückzahlungen sind möglich. Zurückbezahlte Darlehensbeträge werden nicht
-mehr ausbezahlt.
+<sup>3</sup> Die Unternehmen schulden für die Darlehen in den ersten drei Jahren keine Zinsen. Danach richtet sich der Zins nach der 10-jährigen Bundesobligation zuzüglich 1 Prozent, mindestens jedoch 0 Prozent.
 
-§7
+<sup>4</sup> Die abgesicherten Darlehen haben eine Laufzeit von 10 Jahren.
 
-b) Eckwerte der einzelnen Bürgschaften
+<sup>5</sup> Die lineare Amortisation beginnt nach 5 Jahren. Vorgängige Rückzahlungen sind möglich. Zurückbezahlte Darlehensbeträge werden nicht mehr ausbezahlt.
 
-1 Die Bürgschaft wird in der Form einer Solidarbürgschaft gemäss
-Art. 496 Abs. 1 OR5 gewährt.
-2 Die Bürgschaft beläuft sich auf den bewilligten Darlehensbetrag zuzüglich des Betrages des laufenden und eines verfallenen Jahreszinses.
-3
+###### § 7 b) Eckwerte der einzelnen Bürgschaften
 
-Die Laufzeit der Bürgschaft beträgt höchstens 10 Jahre.
+<sup>1</sup> Die Bürgschaft wird in der Form einer Solidarbürgschaft gemäss Art. 496 Abs. 1 OR[^5] gewährt.
 
-§8
+<sup>2</sup> Die Bürgschaft beläuft sich auf den bewilligten Darlehensbetrag zuzüglich des Betrages des laufenden und eines verfallenen Jahreszinses.
 
-Verfahren
-1. Gesuch
+<sup>3</sup> Die Laufzeit der Bürgschaft beträgt höchstens 10 Jahre.
 
-1 Unternehmen haben ihr Gesuch grundsätzlich vom 15. Januar bis am
-15. Februar 2021 elektronisch bei der Volkswirtschaftsdirektion einzureichen.
-2 Gesuche mit Eingang nach dem 15. Februar 2021 werden beurteilt,
-sofern nach dem Entscheid über die Gesuche gemäss Abs. 1 noch Mittel
-für Härtefallmassnahmen vorhanden sind.
+###### § 8 Verfahren 1. Gesuch
 
-§9
+<sup>1</sup> Unternehmen haben ihr Gesuch grundsätzlich vom 15. Januar bis am 15. Februar 2021 elektronisch bei der Volkswirtschaftsdirektion einzureichen.
 
-2. Nachweise, Bestätigungen
+<sup>2</sup> Gesuche mit Eingang nach dem 15. Februar 2021 werden beurteilt, sofern nach dem Entscheid über die Gesuche gemäss Abs. 1 noch Mittel für Härtefallmassnahmen vorhanden sind.
 
-1 Das Unternehmen hat dem Gesuch die im Anhang aufgeführten Nachweise beizulegen.
-2 Mit dem Gesuch hat das Unternehmen insbesondere zu bestätigen,
-dass:
-1. die Einschränkung des Verwendungszwecks gemäss Art. 6 der Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung)4 eingehalten wird;
-2. während der Dauer gemäss Art. 6 lit. a der Covid-19-Härtefallverordnung keine verdeckten Gewinnausschüttungen ausgerichtet werden, wie überhöhte Saläre, überhöhte Honorare, überhöhte Spesenvergütungen, nicht markgerechte Zinssätze für Darlehen von Aktionären, Gesellschafter oder nahestehenden Personen, geschäftsmässig nicht begründeter Aufwand oder anderweitige Leistungen
-gegenüber Aktionären, Gesellschafter oder nahestehenden Personen, welche einem Drittvergleich nicht standhalten;
+###### § 9 2. Nachweise, Bestätigungen
 
-Stand: 6. April 2021
+<sup>1</sup> Das Unternehmen hat dem Gesuch die im Anhang aufgeführten Nachweise beizulegen.
 
-3
+<sup>2</sup> Mit dem Gesuch hat das Unternehmen insbesondere zu bestätigen, dass:
 
-811.21
-3.
-4.
+- 1. die Einschränkung des Verwendungszwecks gemäss Art. 6 der Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung)[^6] eingehalten wird;
+- 2. während der Dauer gemäss Art. 6 lit. a der Covid-19-Härtefallverordnung keine verdeckten Gewinnausschüttungen ausgerichtet werden, wie überhöhte Saläre, überhöhte Honorare, überhöhte Spesenvergütungen, nicht markgerechte Zinssätze für Darlehen von Aktionären, Gesellschafter oder nahestehenden Personen, geschäftsmässig nicht begründeter Aufwand oder anderweitige Leistungen gegenüber Aktionären, Gesellschafter oder nahestehenden Personen, welche einem Drittvergleich nicht standhalten;
+- 3. alle Angaben im eingereichten Formular wahr und vollständig sind;
+- 4. die zuständigen Amtsstellen, von diesen zugezogene Dritte sowie die im Gesuchformular oder in den Beilagen aufgeführten Banken von den Geheimhaltungsvorschriften, insbesondere vom Bankkunden , Steuer- und Amtsgeheimnis entbunden sind, soweit dies zur Beurteilung des Gesuchs einschliesslich der Nachweise und Bestätigungen erforderlich ist.
 
-kantonale Covid-19-Härtefallverordnung
+<sup>3</sup> Personen- und Kapitalgesellschaften haben mit dem Gesuch die Namen und Adressen von Gesellschafterinnen und Gesellschaftern oder Aktionärinnen und Aktionären anzugeben, die jeweils einzeln über Anteile im Umfang von mindestens 30 Prozent des Gesellschaftskapitals verfügen.
 
-alle Angaben im eingereichten Formular wahr und vollständig sind;
-die zuständigen Amtsstellen, von diesen zugezogene Dritte sowie
-die im Gesuchformular oder in den Beilagen aufgeführten Banken
-von den Geheimhaltungsvorschriften, insbesondere vom Bankkunden-, Steuer- und Amtsgeheimnis entbunden sind, soweit dies zur
-Beurteilung des Gesuchs einschliesslich der Nachweise und Bestätigungen erforderlich ist.
+<sup>4</sup> Die Volkswirtschaftsdirektion kann auf dem elektronischen Gesuchformular weitere Angaben und Bestätigungen verlangen.
 
-3 Personen- und Kapitalgesellschaften haben mit dem Gesuch die Namen und Adressen von Gesellschafterinnen und Gesellschaftern oder
-Aktionärinnen und Aktionären anzugeben, die jeweils einzeln über Anteile
-im Umfang von mindestens 30 Prozent des Gesellschaftskapitals verfügen.
-4 Die Volkswirtschaftsdirektion kann auf dem elektronischen Gesuchformular weitere Angaben und Bestätigungen verlangen.
-5 Das Gesuchformular ist zu unterzeichnen und elektronisch einzureichen.
+<sup>5</sup> Das Gesuchformular ist zu unterzeichnen und elektronisch einzureichen.
 
-§ 10
+###### § 10 3. minimaler Finanzbedarf
 
-3. minimaler Finanzbedarf
+<sup>1</sup> Die Unternehmen haben mit dem Gesuch den Finanzbedarf aufzuführen, der für die Überbrückung des Zeitraums bis Ende 2021 für das Unternehmen erforderlich ist (minimaler Finanzbedarf).
 
-Die Unternehmen haben mit dem Gesuch den Finanzbedarf aufzuführen,
-der für die Überbrückung des Zeitraums bis Ende 2021 für das Unternehmen erforderlich ist (minimaler Finanzbedarf).
-§ 11
+###### § 11 4. Prüfung
 
-4. Prüfung
+<sup>1</sup> Die Volkswirtschaftsdirektion nimmt eine formale Prüfung auf Vollständigkeit der Unterlagen vor. Auf unvollständige Gesuche wird nicht eingetreten.
 
-1 Die Volkswirtschaftsdirektion nimmt eine formale Prüfung auf Vollständigkeit der Unterlagen vor. Auf unvollständige Gesuche wird nicht eingetreten.
-2 Sie leitet vollständige Gesuche an die Nidwaldner Kantonalbank (NKB)
-weiter.
-3 Die NKB prüft die Unterlagen und die Voraussetzungen zur Gewährung von Härtefallmassnahmen, insbesondere plausibilisiert sie den minimalen Finanzbedarf gemäss § 10.
+<sup>2</sup> Sie leitet vollständige Gesuche an die Nidwaldner Kantonalbank (NKB) weiter.
 
-Sie übermittelt dem Kanton:
-das Prüfergebnis mit einem Antrag auf Bewilligung oder Ablehnung
-des Gesuchs;
-2. eine Empfehlung zur Höhe der Härtefallmassnahmen, die sich am
-minimalen Finanzbedarf orientiert.
-4
+<sup>3</sup> Die NKB prüft die Unterlagen und die Voraussetzungen zur Gewährung von Härtefallmassnahmen, insbesondere plausibilisiert sie den minimalen Finanzbedarf gemäss § 10.
 
-1.
+<sup>4</sup> Sie übermittelt dem Kanton:
 
-4
+- 1. das Prüfergebnis mit einem Antrag auf Bewilligung oder Ablehnung des Gesuchs;
+- 2. eine Empfehlung zur Höhe der Härtefallmassnahmen, die sich am minimalen Finanzbedarf orientiert.
 
-kantonale Covid-19-Härtefallverordnung
+###### § 12 5. Art und Höhe der Unterstützung a) Grundsatz
 
-§ 12
+<sup>1</sup> Es besteht kein Anspruch auf eine finanzielle Unterstützung im Sinne dieser Verordnung.
 
-811.21
+<sup>2</sup> Die Höhe der Härtefallmassnahmen orientiert sich am minimalen Finanzbedarf des jeweiligen Unternehmens bis Ende 2021.
 
-5. Art und Höhe der Unterstützung
-a) Grundsatz
+<sup>3</sup> Bei der Prüfung des minimalen Finanzbedarfs werden zusätzlich insbesondere folgende finanziellen Umstände berücksichtigt:
 
-1 Es besteht kein Anspruch auf eine finanzielle Unterstützung im Sinne
-dieser Verordnung.
-2 Die Höhe der Härtefallmassnahmen orientiert sich am minimalen Finanzbedarf des jeweiligen Unternehmens bis Ende 2021.
-3 Bei der Prüfung des minimalen Finanzbedarfs werden zusätzlich insbesondere folgende finanziellen Umstände berücksichtigt:
-1. bereits ausgerichtete Entschädigungen von Bund und Kanton, wie
-Kurzarbeitsentschädigung oder Covid-19-Erwerbsersatz;
-2. die dem Unternehmen gewährten Mieterlasse, Mietzinsreduktionen,
-Versicherungsleistungen im Zusammenhang mit Covid-19 oder andere damit zusammenhängende Entschädigungen oder Erleichterungen.
+- 1. bereits ausgerichtete Entschädigungen von Bund und Kanton, wie Kurzarbeitsentschädigung oder Covid-19-Erwerbsersatz;
+- 2. die dem Unternehmen gewährten Mieterlasse, Mietzinsreduktionen, Versicherungsleistungen im Zusammenhang mit Covid-19 oder andere damit zusammenhängende Entschädigungen oder Erleichterungen.
 
-§ 13
+###### § 13 \* b) Priorisierung
 
-b) Priorisierung9
+<sup>1</sup> Den Unternehmen werden bis zu einem minimalen Finanzbedarf von 300'000 Franken nicht rückzahlbare Beiträge gewährt.
 
-1 Den Unternehmen werden bis zu einem minimalen Finanzbedarf von
-300'000 Franken nicht rückzahlbare Beiträge gewährt.
-2 Übersteigt der minimale Finanzbedarf 300'000 Franken wird der überschiessende Betrag in Form von Bürgschaften gewährt.
-3 Reichen die insgesamt zur Verfügung stehenden Mittel für die Gesuche gemäss Abs. 1 und 2 nicht aus, muss die Entscheidungskommission
-die beantragten Finanzhilfen kürzen oder ablehnen.
-4 Bei ihren Entscheiden gemäss Abs. 3 orientiert sich die Entscheidungskommission an folgenden Grundsätzen:
-1. Unternehmen aus Branchen, die in Art. 12 des Covid-19 Gesetzes2
-speziell erwähnt sind, sind zu bevorzugen;
-2. Unternehmen werden möglichst rechtsgleich behandelt, wobei die
-Unterschiede in der Vermögens- und Kapitalsituation, der Geschäftstätigkeit sowie der vorhandenen Liquidität zu berücksichtigen
-sind.
-5 Gesuche, die nach dem 15. Februar 2021 eingehen, werden nach
-dem Eingangsdatum priorisiert.
+<sup>2</sup> Übersteigt der minimale Finanzbedarf 300'000 Franken wird der überschiessende Betrag in Form von Bürgschaften gewährt.
 
-Stand: 6. April 2021
+<sup>3</sup> Reichen die insgesamt zur Verfügung stehenden Mittel für die Gesuche gemäss Abs. 1 und 2 nicht aus, muss die Entscheidungskommission die beantragten Finanzhilfen kürzen oder ablehnen.
 
-5
+<sup>4</sup> Bei ihren Entscheiden gemäss Abs. 3 orientiert sich die Entscheidungskommission an folgenden Grundsätzen:
 
-811.21
-§ 14
+- 1. Unternehmen aus Branchen, die in Art. 12 des Covid-19 Gesetzes[^7] speziell erwähnt sind, sind zu bevorzugen;
+- 2. Unternehmen werden möglichst rechtsgleich behandelt, wobei die Unterschiede in der Vermögens- und Kapitalsituation, der Geschäftstätigkeit sowie der vorhandenen Liquidität zu berücksichtigen sind.
 
-kantonale Covid-19-Härtefallverordnung
+<sup>5</sup> Gesuche, die nach dem 15. Februar 2021 eingehen, werden nach dem Eingangsdatum priorisiert.
 
-6. Entscheid
+###### § 14 6. Entscheid
 
-1 Die kantonale Entscheidungskommission entscheidet über die Härtefallmassnahmen gestützt auf das Prüfergebnis und die Empfehlung der
-NKB.
-2 Die Entscheidungskommission besteht aus dem Volkswirtschafts- und
-dem Finanzdirektor sowie einer durch den Vorstand des Nidwaldner Gewerbeverbandes delegierten Person.
+<sup>1</sup> Die kantonale Entscheidungskommission entscheidet über die Härtefallmassnahmen gestützt auf das Prüfergebnis und die Empfehlung der NKB.
 
-§ 15
+<sup>2</sup> Die Entscheidungskommission besteht aus dem Volkswirtschafts- und dem Finanzdirektor sowie einer durch den Vorstand des Nidwaldner Gewerbeverbandes delegierten Person.
 
-7. Auszahlung nicht rückzahlbarer Beiträge
+###### § 15 7. Auszahlung nicht rückzahlbarer Beiträge
 
-1 Der Kanton zahlt die nicht rückzahlbaren Beiträge direkt an die Gesuchstellerin beziehungsweise den Gesuchsteller aus.
-2
+<sup>1</sup> Der Kanton zahlt die nicht rückzahlbaren Beiträge direkt an die Gesuchstellerin beziehungsweise den Gesuchsteller aus.
 
-Aufgehoben7
+<sup>2</sup> … \*
 
-§ 16
+###### § 16 8. Zusicherung von Bürgschaften a) Grundsatz
 
-8. Zusicherung von Bürgschaften
-a) Grundsatz
+<sup>1</sup> Die Entscheidungskommission sichert den berechtigten Unternehmen die Übernahme einer Solidarbürgschaft zu.
 
-1 Die Entscheidungskommission sichert den berechtigten Unternehmen
-die Übernahme einer Solidarbürgschaft zu.
-2 Die Zusicherung des Kantons beinhaltet die Bürgschaftsbedingungen
-und dient als Auftragsbestätigung für die Bank.
-3 Die Banken sind für die Auszahlung und Bewirtschaftung der Darlehen
-zuständig, einschliesslich Inkasso nach Ablauf der Laufzeit.
-4 Die Auszahlung des Darlehens hat innerhalb eines Monats ab Datum
-der Zusicherung durch den Kanton zu erfolgen.
-5 Die Banken sind verpflichtet, dem Kanton jeweils eine Kopie der Korrespondenz einschliesslich dem unterschriebenen Darlehensvertrag mit
-der Darlehensnehmerin zuzustellen.
+<sup>2</sup> Die Zusicherung des Kantons beinhaltet die Bürgschaftsbedingungen und dient als Auftragsbestätigung für die Bank.
 
-§ 17
+<sup>3</sup> Die Banken sind für die Auszahlung und Bewirtschaftung der Darlehen zuständig, einschliesslich Inkasso nach Ablauf der Laufzeit.
 
-b) Ablehnung eines Kredits
+<sup>4</sup> Die Auszahlung des Darlehens hat innerhalb eines Monats ab Datum der Zusicherung durch den Kanton zu erfolgen.
 
-1 Die Banken können die Gewährung eines Darlehens ablehnen. Die
-Ablehnung ist zu begründen.
-2 Unternehmen, denen kein Darlehen gewährt wird, können sich beim
-Kanton melden.
-3 Die NKB zahlt den bewilligten Betrag auf Antrag des Kantons aus, falls
-die Bank eines Unternehmens den Kredit nicht gewährt und die Entscheidungskommission die Zusicherung nach erneuter Prüfung unter Einbezug der NKB erteilt.
+<sup>5</sup> Die Banken sind verpflichtet, dem Kanton jeweils eine Kopie der Korrespondenz einschliesslich dem unterschriebenen Darlehensvertrag mit der Darlehensnehmerin zuzustellen.
 
-6
+###### § 17 b) Ablehnung eines Kredits
 
-kantonale Covid-19-Härtefallverordnung
+<sup>1</sup> Die Banken können die Gewährung eines Darlehens ablehnen. Die Ablehnung ist zu begründen.
 
-§ 18
+<sup>2</sup> Unternehmen, denen kein Darlehen gewährt wird, können sich beim Kanton melden.
 
-811.21
+<sup>3</sup> Die NKB zahlt den bewilligten Betrag auf Antrag des Kantons aus, falls die Bank eines Unternehmens den Kredit nicht gewährt und die Entscheidungskommission die Zusicherung nach erneuter Prüfung unter Einbezug der NKB erteilt.
 
-9. Formulare, Richtlinien
+###### § 18 9. Formulare, Richtlinien
 
-1 Die Volkswirtschaftsdirektion ist für die Erstellung der erforderlichen
-Formulare und Richtlinien verantwortlich.
-2 Sie sorgt für die Information der Unternehmen und Banken im Kanton
-Nidwalden.
+<sup>1</sup> Die Volkswirtschaftsdirektion ist für die Erstellung der erforderlichen Formulare und Richtlinien verantwortlich.
 
-§ 19
+<sup>2</sup> Sie sorgt für die Information der Unternehmen und Banken im Kanton Nidwalden.
 
-10. Missbrauchsbekämpfung
+###### § 19 10. Missbrauchsbekämpfung
 
-1 Die Volkswirtschaftsdirektion kann die mit dem Gesuch getätigten Angaben, Nachweise und Bestätigungen jederzeit überprüfen.
-2 Bei Missbrauch sind die bereits gewährten Leistungen zurückzuerstatten und es kann eine Umtriebsentschädigung von 1’000 Franken erhoben
-werden.
-3 Als Missbrauch gelten insbesondere unwahre oder unvollständige Angaben, Bestätigungen oder Nachweise bei der Gesucheinreichung, Widerhandlungen gegen die Bestätigungen gemäss § 9 Abs. 2 Ziff. 1 und 2
-oder eine andere zweckwidrige Verwendung der Finanzhilfe.
-4 Unwahre oder unvollständige Angaben können zusätzlich eine strafrechtliche Verfolgung nach sich ziehen.
+<sup>1</sup> Die Volkswirtschaftsdirektion kann die mit dem Gesuch getätigten Angaben, Nachweise und Bestätigungen jederzeit überprüfen.
 
-§ 20
+<sup>2</sup> Bei Missbrauch sind die bereits gewährten Leistungen zurückzuerstatten und es kann eine Umtriebsentschädigung von 1'000 Franken erhoben werden.
 
-Inkrafttreten, Übergangsbestimmung
+<sup>3</sup> Als Missbrauch gelten insbesondere unwahre oder unvollständige Angaben, Bestätigungen oder Nachweise bei der Gesucheinreichung, Widerhandlungen gegen die Bestätigungen gemäss § 9 Abs. 2 Ziff. 1 und 2 oder eine andere zweckwidrige Verwendung der Finanzhilfe.
 
-1 Diese Verordnung tritt am 1. Januar 2021 in Kraft; sie wird am 23. Dezember 2020 zusätzlich ausserordentlich im Internet veröffentlicht.
-2 Die Entscheidungskommission darf erst nach Inkrafttreten des Landratsbeschlusses vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen3 nicht rückzahlbare Beiträge gewähren beziehungsweise Bürgschaften zusichern.
+<sup>4</sup> Unwahre oder unvollständige Angaben können zusätzlich eine strafrechtliche Verfolgung nach sich ziehen.
 
-____________________
-1
+###### § 20 Inkrafttreten, Übergangsbestimmung
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2021 in Kraft; sie wird am 23. Dezember 2020 zusätzlich ausserordentlich im Internet veröffentlicht.
+
+<sup>2</sup> Die Entscheidungskommission darf erst nach Inkrafttreten des Landratsbeschlusses vom 16. Dezember 2020 über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen[^8] nicht rückzahlbare Beiträge gewähren beziehungsweise Bürgschaften zusichern.
+
+# A1 Anhang
+
+###### § A1-1 Erforderliche Nachweise
+
+<sup>1</sup> Die Unternehmen haben mit dem Gesuch unaufgefordert folgende Nachweise gemäss § 9 Abs. 1 der kantonalen Covid-19-Härftefallverordnung[^9] einzureichen:
+
+- 1. provisorische Jahresrechnung 2020 (rechtsgültig visiert);
+- 2. Jahresrechnung 2019;
+- 3. Jahresrechnung 2018;
+- 4. \* Budget 2021;
+- 5. Handelsregisterauszug;
+- 6. Betreibungsregisterauszug;
+- 7. Kopie der Identitätskarte oder des Passes der Person, welche das Gesuchformular unterzeichnet und elektronisch einreicht;
+- 8. bei Einzelfirma: Steuererklärung der Inhaberin oder des Inhabers (Hauptformular) mit Wertschriften- und Guthabenverzeichnis und Fragebogen für Selbständigerwerbende.
+
+###### § A1-2 Gesuchsformular
+
+<sup>1</sup> Die Volkswirtschaftsdirektion legt die Anforderungen an die Nachweise auf dem Gesuchformular fest. Sie kann Weisungen erlassen.
 
 A 2021, 8
-SR 818.102
-3
-NG 811.2
-4
-SR 951.262
-5
-SR 220
-6
-Fassung gemäss Regierungsratsbeschluss vom 14. Januar 2021, A 2021, 125; in Kraft
-seit 15. Januar 2021
-7
-Fassung gemäss Regierungsratsbeschluss vom 23. Februar 2021, A 2021, 398; in Kraft
-seit 24. Februar 2021
-8
-NG 811.4
-2
 
-Stand: 6. April 2021
+# Änderungstabelle - Nach Beschluss
 
-7
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.12.2020 | 01.01.2021 | Erlass | Erstfassung | A 2021, 8 |
+| 14.01.2021 | 15.01.2021 | § 3 Abs. 1, 1. | geändert | A 2021, 125 |
+| 14.01.2021 | 15.01.2021 | § 5 | totalrevidiert | A 2021, 125 |
+| 14.01.2021 | 15.01.2021 | § A1-1 Abs. 1, 4. | geändert | A 2021, 125 |
+| 23.02.2021 | 24.02.2021 | § 15 Abs. 2 | aufgehoben | A 2021, 398 |
+| 01.04.2021 | 06.04.2021 | § 2 Abs. 2 | geändert | A 2021, 61 |
+| 01.04.2021 | 06.04.2021 | § 3 Abs. 1, 2. | aufgehoben | A 2021, 61 |
+| 01.04.2021 | 06.04.2021 | § 3 Abs. 1, 3. | aufgehoben | A 2021, 61 |
+| 01.04.2021 | 06.04.2021 | § 4 Abs. 3 | geändert | A 2021, 61 |
+| 01.04.2021 | 06.04.2021 | § 13 | totalrevidiert | A 2021, 61 |
+| 21.09.2021 | 01.10.2021 | § 5 Abs. 2 | eingefügt | A 2021, 1745 |
 
-811.21
-9
+# Änderungstabelle - Nach Artikel
 
-8
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.12.2020 | 01.01.2021 | Erstfassung | A 2021, 8 |
+| § 2 Abs. 2 | 01.04.2021 | 06.04.2021 | geändert | A 2021, 61 |
+| § 3 Abs. 1, 1. | 14.01.2021 | 15.01.2021 | geändert | A 2021, 125 |
+| § 3 Abs. 1, 2. | 01.04.2021 | 06.04.2021 | aufgehoben | A 2021, 61 |
+| § 3 Abs. 1, 3. | 01.04.2021 | 06.04.2021 | aufgehoben | A 2021, 61 |
+| § 4 Abs. 3 | 01.04.2021 | 06.04.2021 | geändert | A 2021, 61 |
+| § 5 | 14.01.2021 | 15.01.2021 | totalrevidiert | A 2021, 125 |
+| § 5 Abs. 2 | 21.09.2021 | 01.10.2021 | eingefügt | A 2021, 1745 |
+| § 13 | 01.04.2021 | 06.04.2021 | totalrevidiert | A 2021, 61 |
+| § 15 Abs. 2 | 23.02.2021 | 24.02.2021 | aufgehoben | A 2021, 398 |
+| § A1-1 Abs. 1, 4. | 14.01.2021 | 15.01.2021 | geändert | A 2021, 125 |
 
-kantonale Covid-19-Härtefallverordnung
-
-Fassung gemäss Regierungsratsbeschluss vom 1. April 2021; A 2021, 613; in Kraft seit
-6. April 2021
-
-kantonale Covid-19-Härtefallverordnung
-
-A.
-
-Anhang 811.21
-
-ERFORDERLICHE NACHWEISE
-
-Die Unternehmen haben mit dem Gesuch unaufgefordert folgende Nachweise gemäss § 9 Abs. 1 der kantonalen Covid-19-Härftefallverordnung1
-einzureichen:
-1. provisorische Jahresrechnung 2020 (rechtsgültig visiert);
-2. Jahresrechnung 2019;
-3. Jahresrechnung 2018;
-4.2 Budget 2021;
-5. Handelsregisterauszug;
-6. Betreibungsregisterauszug;
-7. Kopie der Identitätskarte oder des Passes der Person, welche das
-Gesuchformular unterzeichnet und elektronisch einreicht;
-8. bei Einzelfirma: Steuererklärung der Inhaberin oder des Inhabers
-(Hauptformular) mit Wertschriften- und Guthabenverzeichnis und
-Fragebogen für Selbständigerwerbende.
-B.
-
-GESUCHSFORMULAR
-
-Die Volkswirtschaftsdirektion legt die Anforderungen an die Nachweise
-auf dem Gesuchformular fest. Sie kann Weisungen erlassen.
-
-1
-2
-
-NG 811.21
-Fassung gemäss Regierungsratsbeschluss vom 14. Januar 2021, A 2021, 125; in Kraft
-seit 15. Januar 2021
-
-Stand: 15. Januar 2021
-
-9
+[^1]: SR 818.102
+[^2]: NG 811.2
+[^3]: SR 951.262
+[^4]: NG 811.2
+[^5]: SR 220
+[^6]: SR 951.262
+[^7]: SR 818.102
+[^8]: NG 811.2
+[^9]: NG 811.21
