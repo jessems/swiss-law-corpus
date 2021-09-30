@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.951"
 title: "Verordnung über die Anerkennung und Finanzierung von privaten Sonderschulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/185250/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14710"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Anerkennung und Finanzierung von privaten
 Sonderschulen (Sonderschulverordnung)
-vom 3. Februar 2015 (Stand 1. Januar 2015)
+vom 3. Februar 2015 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen erlässt
 in Ausführung von Art. 39ter des Volksschulgesetzes vom 13. Januar 19831
@@ -580,8 +580,8 @@ Ersatzinvestitionen
 Ersatzinvestitionen, die durch die Pauschale Infrastruktur oder den Infrastrukturfonds finanziert werden und den Betrag von Fr. 100 000.– je Objekt übersteigen, unterliegen der Genehmigung des Bildungsdepartementes.
 1
 
-Das Bildungsdepartement prüft unter Beizug des Baudepartementes die Betriebsnotwendigkeit und Zweckmässigkeit der Ersatzinvestitionen. Es verfügt Anpassungen am Bauprojekt, soweit dies zur Erfüllung der Leistungsvereinbarung nötig
-ist.
+Das Bildungsdepartement prüft unter Beizug des Bau- und Umweltdepartementes die Betriebsnotwendigkeit und Zweckmässigkeit der Ersatzinvestitionen. Es
+verfügt Anpassungen am Bauprojekt, soweit dies zur Erfüllung der Leistungsvereinbarung nötig ist.*
 2
 
 4. Darlehen
@@ -675,27 +675,37 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 35, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 2015-020
+2021-066
 
 Erlassdatum Vollzugsbeginn
 03.02.2015
 01.01.2015
+29.06.2021
+01.10.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 03.02.2015
 01.01.2015
 Erlass
+29.06.2021
+01.10.2021
+Art. 35, Abs. 2
 
 12
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 2015-020
+2021-066
