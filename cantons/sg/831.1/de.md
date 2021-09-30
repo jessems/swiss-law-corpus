@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207813/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 831.1
 
 Finanzhaushaltsverordnung
-vom 17. Dezember 1996 (Stand 1. August 2021)
+vom 17. Dezember 1996 (Stand 1. Oktober 2021)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -707,8 +707,8 @@ Art. 43
 
 Landerwerb für Strassenbauten
 
-Das Baudepartement erwirbt oder veräussert Grundstücke für Strassenbauten bis
-zu einem Preis oder Tauschwert in Höhe von Fr. 500 000.–.
+Das Bau- und Umweltdepartement erwirbt oder veräussert Grundstücke für
+Strassenbauten bis zu einem Preis oder Tauschwert in Höhe von Fr. 500 000.–.*
 1
 
 Art. 43a*
@@ -831,6 +831,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 Art. 26
@@ -842,6 +843,7 @@ Art. 32
 Art. 34
 Art. 35
 Art. 39
+Art. 43, Abs. 1
 Art. 43a
 
 nGS-Fundstelle
@@ -880,6 +882,7 @@ Vollzugsbeginn
 42–101
 42–101
 42–101
+2021-066
 2021-068
 
 13.10.2020
@@ -888,6 +891,7 @@ Vollzugsbeginn
 30.10.2007
 30.10.2007
 30.10.2007
+29.06.2021
 06.07.2021
 
 01.01.2021
@@ -896,6 +900,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2021
 01.08.2021
 
 Änderungstyp
@@ -911,6 +916,7 @@ geändert
 Artikeltitel geändert
 Artikeltitel geändert
 eingefügt
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -969,12 +975,15 @@ Art. 26
 Art. 26a
 
 13.10.2020
+29.06.2021
 06.07.2021
 
 01.01.2021
+01.10.2021
 01.08.2021
 
 Art. 26b
+Art. 43, Abs. 1
 Art. 43a
 
 14
@@ -984,4 +993,5 @@ Art. 43a
 2020-086
 2020-086
 2020-086
+2021-066
 2021-068
