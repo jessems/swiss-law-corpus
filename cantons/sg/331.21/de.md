@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3197/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.21/versions/3268/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Pflegefinanzierung
 
-vom 14.12.2010 (Stand 01.07.2021)
+vom 14.12.2010 (Stand 01.10.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -37,18 +37,18 @@ als Verordnung:[^2]
 
 | Pflegestufe | Pflegebedarf in Minuten | Franken je Tag | Produkte auf der MiGeL[^7] in Franken je Tag\* | Gesamt Franken je Tag\* |
 |---|---|---|---|---|
-| 1 | bis 20 | 13.–\* | 1.– | 14.–\* |
-| 2 | 21–40 | 38.–\* | 1.– | 39.–\* |
-| 3 | 41–60 | 63.–\* | 1.– | 64.–\* |
-| 4 | 61–80 | 88.–\* | 1.50 | 89.50\* |
-| 5 | 81–100 | 113.–\* | 1.50 | 114.50\* |
-| 6 | 101–120 | 138.–\* | 1.50 | 139.50\* |
-| 7 | 121–140 | 163.–\* | 2.50 | 165.50\* |
-| 8 | 141–160 | 188.–\* | 2.50 | 190.50\* |
-| 9 | 161–180 | 213.–\* | 2.50 | 215.50\* |
-| 10 | 181–200 | 238.–\* | 2.50 | 240.50\* |
-| 11 | 201–220 | 263.–\* | 2.50 | 265.50\* |
-| 12 | über 220 | 288.–\* | 2.50 | 290.50\* |
+| 1 | bis 20 | 13.–\* | … | …\* |
+| 2 | 21–40 | 38.–\* | … | …\* |
+| 3 | 41–60 | 63.–\* | … | …\* |
+| 4 | 61–80 | 88.–\* | … | …\* |
+| 5 | 81–100 | 113.–\* | … | …\* |
+| 6 | 101–120 | 138.–\* | … | …\* |
+| 7 | 121–140 | 163.–\* | … | …\* |
+| 8 | 141–160 | 188.–\* | … | …\* |
+| 9 | 161–180 | 213.–\* | … | …\* |
+| 10 | 181–200 | 238.–\* | … | …\* |
+| 11 | 201–220 | 263.–\* | … | …\* |
+| 12 | über 220 | 288.–\* | … | …\* |
 
 <sup>2</sup> Die Höchstansätze der Pflegekosten nach Abs. 1 dieser Bestimmung werden für Einrichtungen, die auf der Pflegeheimliste[^8] als Sterbehospiz aufgeführt sind, jeweils um Fr. 66.– je Tag erhöht.\*
 
@@ -207,8 +207,10 @@ nGS 46–8
 | Art. 1, Abs. 2 | eingefügt | 2021-043 | 25.05.2021 | 01.07.2021 |
 | Art. 2, Abs. 1, Tabelle, "1" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | eingefügt | 2018-020 | 19.12.2017 | 01.01.2018 |
+| Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | aufgehoben | 2021-078 | 28.09.2021 | 01.10.2021 |
 | Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | eingefügt | 2018-020 | 19.12.2017 | 01.01.2018 |
 | Art. 2, Abs. 1, Tabelle, "1" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
+| Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | aufgehoben | 2021-078 | 28.09.2021 | 01.10.2021 |
 | Art. 2, Abs. 1, Tabelle, "2" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "2" / "Gesamt Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, Tabelle, "3" / "Franken je Tag" | geändert | 2018-041 | 03.04.2018 | 01.01.2019 |
@@ -323,6 +325,8 @@ nGS 46–8
 | 25.05.2021 | 01.07.2021 | Art. 10, Abs. 1, l) | eingefügt | 2021-043 |
 | 25.05.2021 | 01.07.2021 | Art. 10, Abs. 2 | eingefügt | 2021-043 |
 | 25.05.2021 | 01.07.2021 | Art. 10a | eingefügt | 2021-043 |
+| 28.09.2021 | 01.10.2021 | Art. 2, Abs. 1, Tabelle, "Produkte auf der MiGeL in Franken je Tag" | aufgehoben | 2021-078 |
+| 28.09.2021 | 01.10.2021 | Art. 2, Abs. 1, Tabelle, "Gesamt Franken je Tag" | aufgehoben | 2021-078 |
 
 [^1]: sGS 331.2.
 [^2]: Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
