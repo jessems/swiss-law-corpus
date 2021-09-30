@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "737.11"
 title: "Verordnung zum Gesetz über Wohnbau- und Eigentumsförderung"
 lang: "de"
-version: "1993-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/737.11/versions/288/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/737.11/versions/3246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14745"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Wohnbau- und Eigentumsförderung
 
 (VGWE)
 
-vom 18.01.1993 (Stand 01.03.1993)
+vom 18.01.1993 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -27,7 +27,7 @@ als Verordnung:[^2]
 
 ###### Art. 1 Organisation a) zuständiges Departement
 
-<sup>1</sup> Zuständiges Departement ist das Baudepartement.
+<sup>1</sup> Zuständiges Departement ist das Bau- und Umweltdepartement.\*
 
 ###### Art. 2 b) zuständige Stelle des Staates
 
@@ -67,12 +67,14 @@ nGS 28–20
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28–20 | 18.01.1993 | 01.03.1993 |
+| Art. 1, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 18.01.1993 | 01.03.1993 | Erlass | Grunderlass | 28–20 |
+| 29.06.2021 | 01.10.2021 | Art. 1, Abs. 1 | geändert | 2021-066 |
 
 [^1]: GWE, sGS 737.1; GRB zum GWE, sGS 737.10; eidg Wohnbau- und Eigentumsförderungsgesetz, SR 843 und eidgV zum Wohnbau- und Eigentumsförderungsgesetz, SR 843.1.
 [^2]: Abgekürzt VGWE. In Vollzug ab 1. März 1993.
