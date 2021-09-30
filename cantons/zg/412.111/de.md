@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2019-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/1994/show_as_json"
+version: "2021-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.111/versions/2262/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung<br>zum Schulgesetz \*
 
-Vom 7. Juli 1992 (Stand 1. August 2019)
+(Schulverordnung; SchulV)
+
+Vom 7. Juli 1992 (Stand 1. Oktober 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -226,45 +228,51 @@ beschliesst:
 
 ###### § 12 Organisation
 
-<sup>1</sup> Für jede Gemeinde ist vom Gemeinderat ein Schularzt zu bezeichnen, der die gemeindlichen Kindergärten und Schulen ärztlich zu betreuen hat.
+<sup>1</sup> Für jede Gemeinde ist vom Gemeinderat und für jede Privatschule ist von deren Trägerschaft unter Mitteilung an die Direktion für Bildung und Kultur ein Schularzt zu bezeichnen, der die freiwilligen Kindergärten und die Schulen im Bereich der obligatorischen Schulzeit ärztlich zu betreuen hat. \*
 
-<sup>2</sup> Der Schularzt koordiniert seine Tätigkeit mit dem Rektorat. Fachtechnischer Vorgesetzter ist der Kantonsarzt.
+<sup>2</sup> Der Schularzt koordiniert seine Tätigkeit mit dem Rektorat bzw. mit der Schulleitung der Privatschule. \*
 
-<sup>3</sup> Er untersteht der amtlichen Schweigepflicht. Die Wahrung des ärztlichen Berufsgeheimnisses bleibt in jedem Fall vorbehalten.
+<sup>3</sup> … \*
 
 <sup>4</sup> Als Schulärzte sind nur Ärzte wählbar, die im Besitze der Berufsausübungsbewilligung der Gesundheitsdirektion sind.
 
+<sup>5</sup> Die Direktion für Bildung und Kultur teilt der Gesundheitsdirektion die Namen der Schulärzte der gemeindlichen und privaten Schulen mit. \*
+
+###### § 12a \* Fachtechnische Aufsicht
+
+<sup>1</sup> Fachtechnischer Vorgesetzter der Schulärzte ist der Kantonsarzt.
+
+<sup>2</sup> Der Schularzt erstattet dem Kantonsarzt jährlich einen Tätigkeitsbericht. Die Gesundheitsdirektion ist für die Eingangskontrolle und Auswertung der Tätigkeitsberichte zuständig.
+
 ###### § 13 Aufgaben
 
-<sup>1</sup> Der Schularzt hat folgende Aufgaben:
+<sup>1</sup> Der Schularzt: \*
 
-- a) er berät die Schulbehörden und die Lehrerschaft in allen die Schule belangenden Fragen der Gesundheitspflege und der Präventivmedizin;
-- b) \* er überwacht den Gesundheitszustand aller Schüler und untersucht zu diesem Zweck die Kindergartenschüler unmittelbar vor dem Übertritt in die Primarstufe und die übrigen Schüler im 4. und 9. Schuljahr. Das Untersuchungsergebnis ist in die ärztliche Schülerkarte einzutragen. Die Gemeinden regeln deren Aufbewahrung. Beim Schulaustritt ist die Karte auf Verlangen den Erziehungsberechtigten zuzustellen oder zu vernichten;
-- c) \* er orientiert die Erziehungsberechtigten über festgestellte Mängel oder Krankheiten, die eine ärztliche Behandlung, Überwachung oder weitere Abklärung als notwendig erscheinen lassen;
-- d) \* in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen Dienstes, eines Psychiaters, der Kindes- und Erwachsenenschutzbehörde (KESB), einer Fürsorgeinstitution oder einer Lehrperson einzelne Schüler auch ausserhalb der ordentlichen generellen Kontrolle;
-- e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der Gesundheitsdirektion durch.
+- a) \* berät Schulbehörden, Trägerschaften von Privatschulen, die Lehrerschaft, die Erziehungsberechtigten sowie die Schülerinnen und Schüler in allen die Schule belangenden Fragen der Gesundheitspflege sowie der Sozial- und Präventivmedizin;
+- b) \* überwacht den Gesundheitszustand aller Schüler. Zu diesem Zweck finden gemäss den Weisungen der Gesundheitsdirektion Untersuchungen zu geeigneten Zeitpunkten statt. Das Untersuchungsergebnis ist in die ärztliche Schülerkarte einzutragen. Die Gemeinden und Privatschulen regeln deren Aufbewahrung. Beim Schulaustritt ist die Karte auf Verlangen den Erziehungsberechtigten zuzustellen oder zu vernichten;
+- c) \* orientiert die Erziehungsberechtigten sowie die Schülerinnen und Schüler über Krankheiten, die eine ärztliche Behandlung, Überwachung oder weitere Abklärung als notwendig erscheinen lassen;
+- d) \* wirkt bei epidemiologischen Abklärungen und Massnahmen des Kantonsärztlichen Dienstes in den Schulen mit oder führt diese in dessen Auftrag durch.
+- e) \* …
 
-<sup>2</sup> Der Schularzt erstattet nach Ende eines Schuljahres der gemeindlichen Schulbehörde und dem Kantonsarzt zuhanden der Direktion für Bildung und Kultur einen Tätigkeitsbericht. \*
+<sup>2</sup> … \*
 
-###### § 14 Privatschulen
+<sup>3</sup> Der Schularzt untersteht dem Amts- und Berufsgeheimnis. \*
 
-<sup>1</sup> Privatschulen sind verpflichtet, ebenfalls einen Schularzt-Dienst wie an den öffentlich-rechtlichen Schulen zu organisieren.
-
-<sup>2</sup> Diese Schulen bezeichnen ihren Schularzt unter Mitteilung an die Gesundheitsdirektion und die Direktion für Bildung und Kultur selber.
-
-<sup>3</sup> Der Schularzt erstattet jährlich dem Kantonsarzt zuhanden der Direktion für Bildung und Kultur einen Tätigkeitsbericht. \*
+###### § 14 \* …
 
 ###### § 14a \* Privatschulung
 
-<sup>1</sup> Die Erziehungsberechtigten haben einen Arzt mit den Aufgaben gemäss § 13 Abs. 1 und 2 zu beauftragen.
+<sup>1</sup> Die Erziehungsberechtigten haben einen Arzt gemäss § 12a Abs. 2 mit den Aufgaben gemäss § 13 Abs. 1 zu beauftragen. \*
 
-<sup>2</sup> Sie teilen der Gesundheitsdirektion und der Direktion für Bildung und Kultur mit, welcher Arzt beauftragt ist.
+<sup>2</sup> Sie teilen der Direktion für Bildung und Kultur mit, welcher Arzt beauftragt ist. \*
+
+<sup>3</sup> Der Arzt erstattet dem Kantonsarzt jährlich einen Tätigkeitsbericht. \*
 
 ## 3.2. Schulzahnarzt-Dienst
 
 ###### § 15 \* Organisation
 
-<sup>1</sup> Jede Gemeinde organisiert für die Kindergartenschüler und die schulpflichtigen Kinder, deren Erziehungsberechtigte in der Gemeinde Wohnsitz haben, einen Schulzahnarzt-Dienst.
+<sup>1</sup> Jede Gemeinde organisiert für die Kinder im Bereich des freiwilligen Kindergartens und der obligatorischen Schulzeit, deren Erziehungsberechtigte in der Gemeinde Wohnsitz haben, einen Schulzahnarzt-Dienst. \*
 
 <sup>2</sup> Dieser umfasst: \*
 
@@ -276,9 +284,15 @@ beschliesst:
 
 ###### § 16 \* Finanzielles
 
-<sup>1</sup> Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen bis zum Abschluss des 9. Schuljahres und für kieferorthopädische Fälle bis längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
+<sup>1</sup> Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen bis zum Abschluss der obligatorischen Schulzeit und für kieferorthopädische Fälle bis längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit. \*
 
 ###### § 17 \* …
+
+###### § 17a \* Organisation
+
+<sup>1</sup> Die Gemeinde teilt die Namen der Schulzahnärzte der Direktion für Bildung und Kultur mit. Diese leitet jene Namen der Gesundheitsdirektion weiter.
+
+<sup>2</sup> Die fachtechnische Aufsicht über den Schulzahnarzt-Dienst liegt bei der Gesundheitsdirektion.
 
 # 4. Kantonale Schuldienste
 
@@ -692,6 +706,27 @@ GS 24, 55
 | 27.03.2018 | 01.01.2018 | § 24 Abs. 2 | aufgehoben | GS 2018/013 |
 | 27.03.2018 | 01.01.2018 | § 35 Abs. 2 | geändert | GS 2018/013 |
 | 27.03.2018 | 01.01.2018 | § 35 Abs. 3 | aufgehoben | GS 2018/013 |
+| 21.09.2021 | 01.10.2021 | Erlasstitel | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 12 Abs. 1 | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 12 Abs. 2 | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 12 Abs. 3 | aufgehoben | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 12 Abs. 5 | eingefügt | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 12a | eingefügt | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 1 | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 1, a) | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 1, b) | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 1, c) | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 1, d) | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 1, e) | aufgehoben | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 2 | aufgehoben | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 13 Abs. 3 | eingefügt | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 14 | aufgehoben | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 14a Abs. 1 | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 14a Abs. 2 | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 14a Abs. 3 | eingefügt | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 15 Abs. 1 | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 16 Abs. 1 | geändert | GS 2021/047 |
+| 21.09.2021 | 01.10.2021 | § 17a | eingefügt | GS 2021/047 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -699,6 +734,7 @@ GS 24, 55
 |---|---|---|---|---|
 | Erlass | 07.07.1992 | 01.08.1992 | Erstfassung | GS 24, 55 |
 | Erlasstitel | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
+| Erlasstitel | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 1 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 1 Abs. 2 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 2 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
@@ -776,16 +812,36 @@ GS 24, 55
 | § 11<sup>bis</sup> Abs. 3 | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 11<sup>ter</sup> | 15.01.2008 | 01.01.2008 | eingefügt | GS 29, 623 |
 | § 11<sup>ter</sup> Abs. 2 | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
+| § 12 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 12 Abs. 2 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 12 Abs. 3 | 21.09.2021 | 01.10.2021 | aufgehoben | GS 2021/047 |
+| § 12 Abs. 5 | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 12a | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 13 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 13 Abs. 1, a) | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 13 Abs. 1, b) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 13 Abs. 1, b) | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 13 Abs. 1, c) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
+| § 13 Abs. 1, c) | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 13 Abs. 1, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 13 Abs. 1, d) | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 13 Abs. 1, e) | 21.09.2021 | 01.10.2021 | aufgehoben | GS 2021/047 |
 | § 13 Abs. 2 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
+| § 13 Abs. 2 | 21.09.2021 | 01.10.2021 | aufgehoben | GS 2021/047 |
+| § 13 Abs. 3 | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
+| § 14 | 21.09.2021 | 01.10.2021 | aufgehoben | GS 2021/047 |
 | § 14 Abs. 3 | 21.08.2007 | 01.08.2007 | geändert | GS 29, 309 |
 | § 14a | 09.07.2013 | 01.08.2013 | eingefügt | GS 2013/038 |
+| § 14a Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 14a Abs. 2 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
+| § 14a Abs. 3 | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
 | § 15 | 18.09.2001 | 22.09.2001 | totalrevidiert | GS 27, 201 |
+| § 15 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 15 Abs. 2 | 19.12.2006 | 23.12.2006 | geändert | GS 28, 949 |
 | § 16 | 19.12.2006 | 23.12.2006 | totalrevidiert | GS 28, 949 |
+| § 16 Abs. 1 | 21.09.2021 | 01.10.2021 | geändert | GS 2021/047 |
 | § 17 | 19.12.2006 | 23.12.2006 | aufgehoben | GS 28, 949 |
+| § 17a | 21.09.2021 | 01.10.2021 | eingefügt | GS 2021/047 |
 | § 18 Abs. 1, a) | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
 | § 18 Abs. 1, a) | 09.07.2013 | 01.08.2013 | geändert | GS 2013/038 |
 | § 18 Abs. 1, b) | 12.07.2011 | 01.08.2011 | geändert | GS 31, 197 |
