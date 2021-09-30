@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2021-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1490/show_as_json"
+version: "2021-10-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.01.2021)
+vom 04.06.2002 (Stand 01.10.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -72,6 +72,7 @@ beschliesst:
   -  Verwaltungsorganisation mit: Führungsstruktur und -instrumente, Organisationsentwicklung;
 - c. Finanzverwaltung:
   -  Finanz- und Rechnungswesen (eingeschlossen Finanzplanung),
+  -  IKS-Fachstelle,
   -  Lohnbuchhaltung,
   -  Finanzausgleich,
   -  Staatshaftung, Verantwortlichkeit, Sach- und Haftpflichtversicherungen,
@@ -324,7 +325,8 @@ geändert durch:
 - Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
 - Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7),
 - Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2),
-- AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember 2020, in Kraft seit 1.1.2021 (OGS 2021, 2)
+- AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember 2020, in Kraft seit 1.1.2021 (OGS 2021, 2),
+- AB über das Interne Kontrollsystem IKS vom 21. September 2021, in Kraft seit 1. Oktober 2021 (OGS 2021, 31)
 
 OGS 2002, 33
 
@@ -450,6 +452,7 @@ OGS 2002, 33
 | 01.03.2020 | 01.03.2020 | Art. 1 Abs. 1, c., 4. | eingefügt | OGS 2020, 2 |
 | 22.12.2020 | 01.01.2021 | Art. 4 Abs. 1, c., 5. | geändert | OGS 2021, 2 |
 | 22.12.2020 | 01.01.2021 | Art. 4 Abs. 1, c., 13. | geändert | OGS 2021, 2 |
+| 21.09.2021 | 01.10.2021 | Art. 2 Abs. 1, c., 1a. | eingefügt | OGS 2021, 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -469,6 +472,7 @@ OGS 2002, 33
 | Art. 2 Abs. 1, a., 1. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 2 Abs. 1, a., 2. | 10.06.2008 | 01.07.2008 | eingefügt | OGS 2008, 49 |
 | Art. 2 Abs. 1, b., 1. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
+| Art. 2 Abs. 1, c., 1a. | 21.09.2021 | 01.10.2021 | eingefügt | OGS 2021, 31 |
 | Art. 2 Abs. 1, c., 5. | 14.12.2010 | 01.01.2011 | aufgehoben | OGS 2010, 96 |
 | Art. 2 Abs. 1, c., 9. | 31.01.2012 | 01.04.2012 | geändert | OGS 2012, 8 |
 | Art. 2 Abs. 1, d. | 21.09.2004 | 01.01.2005 | geändert | OGS 2004, 57 |
