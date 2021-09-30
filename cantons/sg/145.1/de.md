@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.1"
 title: "Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188504/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14587"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Vergütungen an Mitglieder von Kommissionen sowie
 Expertinnen und Experten der kantonalen Verwaltung
 (Vergütungsverordnung KomEx)
-vom 12. Mai 2020 (Stand 1. Juni 2020)
+vom 12. Mai 2020 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -183,30 +183,34 @@ sGS 143.11.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 3
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2020-032
+Inhalt geändert 2021-066
 
 Erlassdatum Vollzugsbeginn
 12.05.2020
 01.06.2020
+29.06.2021
+01.10.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 12.05.2020
 01.06.2020
 Erlass
+29.06.2021
+01.10.2021
+Anhang 3
 
 4
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2020-032
+Inhalt geändert 2021-066
 
 145.1
 Anhang 1
@@ -281,13 +285,12 @@ Prüfungsexpertinnen und -experten Mittelschulen
 Schulsportkommission
 Erwachsenensportkommission
 Paritätische Aufnahmeprüfungskommissionen
-Baudepartement
+Bau- und Umweltdepartement11
 Beirat Fuss- und Veloverkehr
 Kantonale Namenkommission
 
-10
-
-Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+10 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+11	Geändert durch Abschnitt II Ziff. 4 des XV. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 29. Juni 2021, nGS 2021-066 (sGS 141.3).
 
 145.1
 Sicherheits- und Justizdepartement
