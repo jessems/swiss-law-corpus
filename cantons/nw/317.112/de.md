@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.112"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/208603/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/235917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13563"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Personalverordnung der Hochschule Luzern,
 FH Zentralschweiz
 (PVo-HSLU)
-vom 6. Juli 2016 (Stand 1. September 2020)
+vom 6. Juli 2016 (Stand 1. Oktober 2021)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 13 Absatz 2 der Zentralschweizer FachhochschulVereinbarung vom 15. September 20111),
@@ -29,7 +29,8 @@ Assistierenden und wissenschaftlichen Mitarbeitenden der Hochschule
 Luzern.
 1
 
-Die Artikel 2–7, 12–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden. *
+Die Artikel 2–7, 12–14, 17–19, 21, 21a, 23 und 23a gelten zusätzlich
+für die technischen und administrativen Mitarbeitenden. *
 2
 
 Art. 2
@@ -118,7 +119,7 @@ das durch einen Wahlakt begründet wird. Vorbehalten bleibt Absatz 3.
 
 317.112
 Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des
-Personalgesetzes des Kantons Luzern vom 26. Juni 2001 ist im Rahmen von § 4 der Personalverordnung des Kantons Luzern vom 24. September 20021) möglich.
+Personalgesetzes des Kantons Luzern vom 26. Juni 2001 ist im Rahmen von § 4 der Personalverordnung des Kantons Luzern vom 24. September 20022) möglich.
 3
 
 3.2 Befristete Arbeitsverhältnisse
@@ -155,7 +156,7 @@ Semesterbeginn möglich und mindestens 30 Tage im Voraus schriftlich
 mitzuteilen.
 2
 
-1)
+2)
 
 SRL Nr. 52
 
@@ -173,7 +174,7 @@ Art. 11
 Die Lehrpensen sowie die Lohneinreihung der Dozierenden im NichtFachhochschulbereich werden in den Ausführungsbestimmungen zum
 Personalrecht der Hochschule Luzern geregelt. Die Lohneinreihung erfolgt dabei im Rahmen der Lohnklassen 22–26 der Besoldungsordnung
 für die Lehrpersonen und Fachpersonen der schulischen Dienste des
-Kantons Luzern vom 2. Mai 20051).
+Kantons Luzern vom 2. Mai 20053).
 1
 
 3.5 Beendigung
@@ -199,7 +200,7 @@ Die Anstellungen gemäss Absätze 2 und 3 müssen von der Rektorin
 oder vom Rektor bewilligt werden.
 4
 
-1)
+3)
 
 4
 
@@ -314,9 +315,8 @@ Art. 17
 
 Lohnfortzahlung bei Krankheit
 
-Die Hochschule Luzern kann für die Lohnfortzahlung bei Krankheit
-eine Krankentaggeldversicherung abschliessen. Die Prämien werden
-von der Hochschule Luzern und den Mitarbeitenden je zur Hälfte getragen.
+Die Hochschule Luzern kann für die Lohnfortzahlung bei Krankheit eine Krankentaggeldversicherung abschliessen. Die Prämien werden von
+der Hochschule Luzern und den Mitarbeitenden je zur Hälfte getragen.
 1
 
 Die Fachhochschulleitung entscheidet über die Verwendung der Sozialversicherungsprämien, die zufolge Leistungen der Krankentaggeldversicherung den Sozialversicherungen nicht geschuldet sind.
@@ -378,6 +378,26 @@ Die Mitarbeitenden sind verpflichtet, auf geistiges Eigentum Dritter,
 welches sie im Rahmen ihrer Tätigkeit verwenden, hinzuweisen.
 3
 
+Art. 21a *
+
+Massnahmen zum Schutz der Mitarbeitenden im Zusammenhang mit COVID-19
+
+Die Fachhochschulleitung kann für Mitarbeitende im Zusammenhang
+mit der Bekämpfung der Covid-19-Epidemie die Teilnahme an repetitiven Pool-Tests anordnen. Die vorgesetzte Person oder die zuständige
+HR-verantwortliche Person darf die Teilnahme überprüfen. Das Ergebnis der Überprüfung darf einzig zur Umsetzung von angemessenen
+Schutzmassnahmen verwendet werden.
+1
+
+Für Mitarbeitende, welche in zertifikatspflichtigen Lehrveranstaltungen
+tätig sind, kann die Fachhochschulleitung das Vorliegen eines gültigen
+Covid-Zertifikats (3G: «getestet», «geimpft», «genesen») anordnen. Allfällige Testkosten werden übernommen. Die Überprüfung der Zertifikate
+darf an Dritte delegiert werden. Wenn möglich ist das datenminimierte
+Zertifikat ohne Gesundheitsdaten («Zertifikat Light») zu benutzen.
+2
+
+8
+
+317.112
 6 Schlussbestimmungen
 Art. 22
 
@@ -397,9 +417,15 @@ bis spätestens 31. Dezember 2017 und für Dozierende bis spätestens
 31. August 2018 erfolgen.
 1
 
-8
+Art. 23a *
 
-317.112
+Befristung Massnahmen zum Schutz der Mitarbeitenden im Zusammenhang mit COVID-19
+
+Artikel 21a tritt am 1. Oktober 2021 in Kraft und gilt längstens bis zum
+24. Januar 2022. Wird die Zertifikatspflicht für Arbeitnehmerinnen und
+Arbeitnehmern nach Artikel 25 Absätze 2bis und 2ter der Covid-19-Verordnung besondere Lage (SR 818.101.26) vom Bundesrat früher aufgehoben, entfällt Artikel 21a auf denselben früheren Zeitpunkt.
+1
+
 Art. 24
 
 Aufhebung bisheriges Recht
@@ -470,6 +496,36 @@ totalrevidiert
 
 A 2020, 1524
 
+01.10.2021
+
+01.10.2021
+
+Art. 1 Abs. 2
+
+geändert
+
+A 2021, 1866
+
+01.10.2021
+
+01.10.2021
+
+Art. 21a
+
+eingefügt
+
+A 2021, 1866
+
+01.10.2021
+
+01.10.2021
+
+Art. 23a
+
+eingefügt
+
+A 2021, 1866
+
 10
 
 317.112
@@ -505,6 +561,16 @@ geändert
 
 A 2020, 1524
 
+Art. 1 Abs. 2
+
+01.10.2021
+
+01.10.2021
+
+geändert
+
+A 2021, 1866
+
 Art. 12
 
 08.05.2020
@@ -524,5 +590,25 @@ Art. 18
 totalrevidiert
 
 A 2020, 1524
+
+Art. 21a
+
+01.10.2021
+
+01.10.2021
+
+eingefügt
+
+A 2021, 1866
+
+Art. 23a
+
+01.10.2021
+
+01.10.2021
+
+eingefügt
+
+A 2021, 1866
 
 11
