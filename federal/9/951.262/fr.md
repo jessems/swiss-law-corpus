@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordonnance du 25 novembre 2020 concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec l'épidémie de COVID-19 (Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)"
 short: "OMCR 20"
 lang: "fr"
-version: "2021-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210619/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210619-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20211001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les mesures pour les cas de rigueur <br>destinées aux 
 
 (Ordonnance COVID-19 cas de rigueur)
 
-du 25 novembre 2020 (Etat le 19 juin 2021)
+du 25 novembre 2020 (Etat le 1<sup>er</sup> octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -281,9 +281,11 @@ Le contrat précise notamment:
 - c. les obligations du canton;
 - d.[^34] …
 
+<sup>3</sup> Le canton qui sollicite des contributions supplémentaires au titre de l’art. 15 conclut un avenant relatif à leur utilisation avec le SECO au plus tard le 30 avril 2022.[^35]
+
 ###### Art. 17 Moment du versement, recouvrement et remboursements
 
-<sup>1</sup> Les cantons versent aux entreprises la totalité du montant alloué et adressent ultérieurement une facture à la Confédération.[^35]
+<sup>1</sup> Les cantons versent aux entreprises la totalité du montant alloué et adressent ultérieurement une facture à la Confédération.[^36]
 
 <sup>2</sup>
 
@@ -293,9 +295,9 @@ Les contributions de la Confédération sont versées au canton aux moments suiv
 - b. pour les cautionnements ou les garanties: dès lors qu’ils sont sollicités ou exigés;
 - c. pour les contributions non remboursables: en 2021, et pour le versement du solde: en 2022.
 
-<sup>3</sup> Les revenus de recouvrement provenant des prêts et des cautionnements, déduction faite des coûts de recouvrement, sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^36]
+<sup>3</sup> Les revenus de recouvrement provenant des prêts et des cautionnements, déduction faite des coûts de recouvrement, sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^37]
 
-<sup>4</sup> Le montant des remboursements effectués par des entreprises à la suite de fausses déclarations et celui des restitutions volontaires de contributions non remboursables sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^37]
+<sup>4</sup> Le montant des remboursements effectués par des entreprises à la suite de fausses déclarations et celui des restitutions volontaires de contributions non remboursables sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^38]
 
 ###### Art. 18 Comptes rendus et facturation
 
@@ -303,21 +305,21 @@ Les contributions de la Confédération sont versées au canton aux moments suiv
 
 Les comptes rendus des cantons sur les mesures de soutien versées ou allouées contiennent au moins les informations suivantes:
 
-- a.[^38] numéro IDE, nom et chiffre d’affaires des entreprises bénéficiant d’un soutien financier;
+- a.[^39] numéro IDE, nom et chiffre d’affaires des entreprises bénéficiant d’un soutien financier;
 - b. montant et forme du soutien par entreprise;
 - c. confirmation de l’examen au cas par cas et du respect des conditions d’octroi fixées par la présente ordonnance;
 - d. compte rendu de l’état des prêts remboursables, des cautionnements et des garanties en cours;
 - e. compte rendu des mesures prises aux fins de la lutte contre les abus.
 
-<sup>1bis</sup> Le canton met à la disposition du SECO, à la demande de celui-ci, tous les justificatifs nécessaires pour chaque aide accordée. Les justificatifs concernant la date de création et le chiffre d’affaires de l’entreprise et la confirmation que celle-ci ne fait pas l’objet d’une procédure de faillite ou de liquidation ne doivent pas reposer sur une simple autodéclaration.[^39]
+<sup>1bis</sup> Le canton met à la disposition du SECO, à la demande de celui-ci, tous les justificatifs nécessaires pour chaque aide accordée. Les justificatifs concernant la date de création et le chiffre d’affaires de l’entreprise et la confirmation que celle-ci ne fait pas l’objet d’une procédure de faillite ou de liquidation ne doivent pas reposer sur une simple autodéclaration.[^40]
 
-<sup>2</sup> Le compte rendu est établi au moyen d’une solution informatique mise à disposition par le SECO. Il est établi une fois par mois en 2021 et une fois par semestre à partir de 2022. Jusqu’au 30 juin 2021, il est complété par des rapports hebdomadaires sur les mesures de soutien allouées.[^40]
+<sup>2</sup> Le compte rendu est établi au moyen d’une solution informatique mise à disposition par le SECO. Il est établi une fois par mois en 2021 et une fois par semestre à partir de 2022. Jusqu’au 30 juin 2021, il est complété par des rapports hebdomadaires sur les mesures de soutien allouées.[^41]
 
 <sup>3</sup> Les cantons remettent en une fois au SECO les factures visées à l’art. 17, al. 1, pour une année. Ils peuvent remettre à la Confédération les factures relatives aux contributions non remboursables une fois par semestre.
 
 <sup>4</sup> Le DEFR peut fixer d’autres modalités.
 
-###### Art. 19[^41] Remboursement
+###### Art. 19[^42] Remboursement
 
 La Confédération peut retenir des paiements destinés à un canton ou réclamer le remboursement des versements effectués à un canton s’il apparaît que les exigences de la présente ordonnance ou du contrat visé à l’art. 16 n’ont pas été respectées.
 
@@ -327,7 +329,7 @@ La Confédération peut retenir des paiements destinés à un canton ou réclame
 
 <sup>1</sup>
 
-En dérogation aux art. 293, let. a, et 293*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^42], le juge du concordat accorde à une entreprise, sur requête de cette dernière, un sursis concordataire provisoire si elle montre de manière crédible:
+En dérogation aux art. 293, let. a, et 293*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^43], le juge du concordat accorde à une entreprise, sur requête de cette dernière, un sursis concordataire provisoire si elle montre de manière crédible:
 
 - a. qu’elle répond aux exigences posées par la section 2 aux entreprises, et
 - b. qu’elle a déjà demandé à bénéficier de mesures pour les cas de rigueur ou le fera aussitôt que possible.
@@ -341,7 +343,7 @@ Les règles suivantes s’appliquent dans les cas visés à l’al. 1:
 
 ###### Art. 21 Perte de capital et surendettement
 
-Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couverture du capital et des réserves selon l’art. 725, al. 1, du code des obligations (CO)[^43] et pour le calcul d’un surendettement selon l’art. 725, al. 2, CO:
+Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couverture du capital et des réserves selon l’art. 725, al. 1, du code des obligations (CO)[^44] et pour le calcul d’un surendettement selon l’art. 725, al. 2, CO:
 
 - a. les prêts que le canton octroie à titre de mesure pour les cas de rigueur en vertu de la présente ordonnance;
 - b. les crédits que le canton cautionne ou garantit à titre de mesure pour les cas de rigueur en vertu de la présente ordonnance.
@@ -352,7 +354,7 @@ Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couvertu
 
 Le SECO est compétent pour l’exécution de la présente ordonnance pour ce qui relève de la Confédération.
 
-###### Art. 22a[^44] Dispositions transitoires relatives à la modification du 31 mars 2021
+###### Art. 22a[^45] Dispositions transitoires relatives à la modification du 31 mars 2021
 
 <sup>1</sup> L’interdiction de décider et de distribuer des dividendes prévue à l’art. 6, let. a, dans la version de la modification du 31 mars 2021, s’applique aux entreprises qui se sont vu octroyer des aides pour les cas de rigueur à compter du 1<sup>er</sup> avril 2021.
 
@@ -368,11 +370,11 @@ Le SECO est compétent pour l’exécution de la présente ordonnance pour ce qu
 
 <sup>4</sup> L’al. 3 entre en vigueur sous réserve de l’entrée en vigueur de la modification de la loi COVID-19 du 25 septembre 2020, qui prolonge la durée de validité de son art. 9, let. c, jusqu’au 31 décembre 2031.
 
-*Annexe*[^45]
+Annexe
 
 (art. 15, al. 2)
 
-Part en pour-cent des contributions supplémentaires versées par la Confédération, par canton
+# Part en pour-cent des contributions supplémentaires versées par la Confédération, par canton
 
 Clé de répartition selon l’art. 15, al. 1
 
@@ -440,14 +442,14 @@ Clé de répartition selon l’art. 15, al. 1
 [^32]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
 [^34]: Abrogée par le ch. I de l’O du 31 mars 2021, avec effet au 1er avr. 2021 (RO 2021 184).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^35]: Introduit par le ch. I de l’O du 17 déc. 2021, en vigueur du 1er oct. 2021 au 30 avr. 2022 (RO 2021 884).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^39]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^42]: RS 281.1
-[^43]: RS 220
-[^44]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^45]: Nouvelle teneur selon le ch. II de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^40]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^43]: RS 281.1
+[^44]: RS 220
+[^45]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).

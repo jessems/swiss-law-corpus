@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordinanza del 25 novembre 2020 sui provvedimenti per i casi di rigore concernenti le imprese in relazione all'epidemia di COVID-19 (Ordinanza COVID-19 casi di rigore 2020, OPCR 20)"
 short: "OPCR 20"
 lang: "it"
-version: "2021-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210619/it/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210619-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2020-875-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui provvedimenti per i casi di rigore concernenti <br>le imprese 
 
 (Ordinanza COVID-19 casi di rigore)
 
-del 25 novembre 2020 (Stato 19 giugno 2021)
+del 25 novembre 2020 (Stato 1° ottobre 2021) (Stato 1° ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -281,9 +281,11 @@ Il contratto stabilisce segnatamente:
 - c. gli obblighi del Cantone;
 - d.[^35] ...
 
+<sup>3</sup> Il Cantone che chiede contributi supplementari di cui all’articolo 15 stipula con la SECO al più tardi entro il 30 aprile 2022 un complemento al contratto relativo all’utilizzo.[^36]
+
 ###### Art. 17 Momento del pagamento, recupero dell’importo e rimborsi
 
-<sup>1</sup> I Cantoni versano alle imprese l’importo totale garantito e successivamente emettono una fattura alla Confederazione.[^36]
+<sup>1</sup> I Cantoni versano alle imprese l’importo totale garantito e successivamente emettono una fattura alla Confederazione.[^37]
 
 <sup>2</sup>
 
@@ -293,9 +295,9 @@ I contributi della Confederazione sono pagati al Cantone:
 - b. nel caso delle fideiussioni: se sono escusse o nel caso delle garanzie se sono richieste;
 - c. nel caso dei contributi non rimborsabili: nel 2021 e nel caso dei pagamenti residui nel 2022.
 
-<sup>3</sup> I ricavi derivanti dal recupero di mutui e fideiussioni, da cui sono dedotti i costi sostenuti per il recupero, sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^37]
+<sup>3</sup> I ricavi derivanti dal recupero di mutui e fideiussioni, da cui sono dedotti i costi sostenuti per il recupero, sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^38]
 
-<sup>4</sup> I rimborsi effettuati da imprese in seguito a indicazioni false e i rimborsi volontari di contributi non rimborsabili sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^38]
+<sup>4</sup> I rimborsi effettuati da imprese in seguito a indicazioni false e i rimborsi volontari di contributi non rimborsabili sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^39]
 
 ###### Art. 18 Rapporti e fatturazione
 
@@ -303,21 +305,21 @@ I contributi della Confederazione sono pagati al Cantone:
 
 I rapporti dei Cantoni concernenti i provvedimenti di sostegno concessi o garantiti devono contenere almeno le seguenti informazioni:
 
-- a.[^39] numero IDI, nome e dati sulla cifra d’affari delle imprese che beneficiano di un sostegno;
+- a.[^40] numero IDI, nome e dati sulla cifra d’affari delle imprese che beneficiano di un sostegno;
 - b. importo e forma dell’aiuto per singola impresa;
 - c. conferma dell’esame del singolo caso e del rispetto dei requisiti che danno diritto al sostegno conformemente alla presente ordinanza;
 - d. rapporto sullo stato dei mutui rimborsabili, delle fideiussioni e delle garanzie esigibili pendenti;
 - e. rapporto sulle misure per la lotta agli abusi.
 
-<sup>1bis</sup> Per ciascun sostegno concesso, su richiesta il Cantone mette a disposizione della SECO tutti i giustificativi. Perlomeno i giustificativi sulla data di costituzione dell’impresa e sulla cifra d’affari nonché i giustificativi per la conferma che l’impresa non è oggetto di una procedura di fallimento o di una procedura di liquidazione non possono basarsi su una mera autodichiarazione.[^40]
+<sup>1bis</sup> Per ciascun sostegno concesso, su richiesta il Cantone mette a disposizione della SECO tutti i giustificativi. Perlomeno i giustificativi sulla data di costituzione dell’impresa e sulla cifra d’affari nonché i giustificativi per la conferma che l’impresa non è oggetto di una procedura di fallimento o di una procedura di liquidazione non possono basarsi su una mera autodichiarazione.[^41]
 
-<sup>2</sup> I rapporti sono presentati mediante una soluzione informatica fornita dalla SECO. Nel 2021 i rapporti sono presentati mensilmente, dal 2022 semestralmente. Sino al 30 giugno 2021 i rapporti mensili sono integrati dai rapporti settimanali sugli aiuti stanziati.[^41]
+<sup>2</sup> I rapporti sono presentati mediante una soluzione informatica fornita dalla SECO. Nel 2021 i rapporti sono presentati mensilmente, dal 2022 semestralmente. Sino al 30 giugno 2021 i rapporti mensili sono integrati dai rapporti settimanali sugli aiuti stanziati.[^42]
 
 <sup>3</sup> I Cantoni inoltrano alla SECO le fatture di cui all’articolo 17 capoverso 1 per un periodo complessivo di un anno. Per i contributi non rimborsabili il Cantone può inoltrare le fatture alla Confederazione semestralmente.
 
 <sup>4</sup> Il DEFR può stabilire ulteriori dettagli.
 
-###### Art. 19[^42] Restituzione
+###### Art. 19[^43] Restituzione
 
 La Confederazione può trattenere i pagamenti ai Cantoni o chiedere la restituzione dei pagamenti versati a un Cantone se risulta che i requisiti della presente ordinanza o del contratto di cui all’articolo 16 non sono stati rispettati.
 
@@ -327,7 +329,7 @@ La Confederazione può trattenere i pagamenti ai Cantoni o chiedere la restituzi
 
 <sup>1</sup>
 
-In deroga agli articoli 293 lettera a e 293*a* della legge federale dell’11 aprile 1889[^43] sulla esecuzione e sul fallimento (LEF), il giudice del concordato concede a un’impresa, su istanza di quest’ultima, la moratoria concordataria provvisoria, se tale impresa rende verosimile che:
+In deroga agli articoli 293 lettera a e 293*a* della legge federale dell’11 aprile 1889[^44] sulla esecuzione e sul fallimento (LEF), il giudice del concordato concede a un’impresa, su istanza di quest’ultima, la moratoria concordataria provvisoria, se tale impresa rende verosimile che:
 
 - a. adempie i requisiti delle imprese di cui alla sezione 2; e
 - b. ha già richiesto provvedimenti per i casi di rigore o li richiederà quanto prima.
@@ -341,7 +343,7 @@ Nei casi di cui al capoverso 1 si applica quanto segue:
 
 ###### Art. 21 Perdita di capitale ed eccedenza dei debiti
 
-Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725 capoverso 1 del Codice delle obbligazioni (CO)[^44] e del calcolo dell’eccedenza di debiti secondo l’articolo 725 capoverso 2 CO, non sono considerati capitale di terzi:
+Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725 capoverso 1 del Codice delle obbligazioni (CO)[^45] e del calcolo dell’eccedenza di debiti secondo l’articolo 725 capoverso 2 CO, non sono considerati capitale di terzi:
 
 - a. i mutui che il Cantone concede come provvedimento per i casi di rigore in conformità alla presente ordinanza;
 - b. i crediti che il Cantone garantisce mediante fideiussione o garanzia come provvedimento per i casi di rigore in conformità alla presente ordinanza.
@@ -352,7 +354,7 @@ Ai fini del calcolo della copertura del capitale e delle riserve secondo l’art
 
 Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è di competenza della SECO.
 
-###### Art. 22a[^45] Disposizioni transitorie della modifica del 31 marzo 2021
+###### Art. 22a[^46] Disposizioni transitorie della modifica del 31 marzo 2021
 
 <sup>1</sup> Il divieto di distribuire dividendi di cui all’articolo 6 lettera a nella versione della modifica del 31 marzo 2021 si applica alle imprese i cui aiuti per i casi di rigore sono garantiti a partire dal 1° aprile 2021.
 
@@ -441,13 +443,14 @@ Chiave di ripartizione secondo l’articolo 15 capoverso 1
 [^33]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
 [^34]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
 [^35]: Abrogata dal n. I dell’O del 31 mar. 2021, con effetto dal 1° apr. 2021 (RU 2021 184).
-[^36]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
-[^37]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^36]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° ott. 2021 al 30 apr. 2022 (RU 2021 884).
+[^37]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
 [^38]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
 [^39]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^40]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
-[^41]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
-[^42]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^43]: RS 281.1
-[^44]: RS 220
-[^45]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^40]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^41]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^42]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
+[^43]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^44]: RS 281.1
+[^45]: RS 220
+[^46]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
