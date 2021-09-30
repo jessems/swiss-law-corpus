@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "760.12"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/85367/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/238320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die amtliche Vermessung
-vom 14. Mai 2019 (Stand 1. Juni 2019)
+vom 14. Mai 2019 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -66,7 +66,7 @@ Daten der amtlichen Vermessung sind die durch die Bundesgesetzgebung bezeichnete
 2
 
 Für Umfang, Inhalt und Beschreibung der Objekte und ihrer Attribute sind die
-Datenmodelle der amtlichen Vermessung im Kanton St.Gallen massgeblich. 4
+Datenmodelle der amtlichen Vermessung im Kanton St.Gallen massgeblich.4
 3
 
 Auszüge und Auswertungen der amtlichen Vermessung sind insbesondere:
@@ -151,7 +151,7 @@ Art. 8
 
 Auftragserteilung
 
-Die politische Gemeinde beauftragt mit der Ausführung der Arbeiten: 7
+Die politische Gemeinde beauftragt mit der Ausführung der Arbeiten:7
 a) die eigene Dienststelle;
 b) öffentlich-rechtliche Körperschaften und andere juristische Personen des öffentlichen Rechts;
 c) private Geometerbüros.
@@ -175,7 +175,7 @@ vom 20. November 20188 tritt die kantonale Vermessungsaufsicht als Auftraggeberi
 7
 8
 
-Vgl. Art. 44 der eidgenössischen Verordnung über die amtliche Vermessung vom 18. No vember 1992, SR 211.432.2.
+Vgl. Art. 44 der eidgenössischen Verordnung über die amtliche Vermessung vom 18. November 1992, SR 211.432.2.
 sGS 760.1.
 
 3
@@ -303,7 +303,7 @@ Art. 17
 Öffentliche Beschaffung
 
 Die Vergabe von Erneuerungsarbeiten richtet sich nach den für den Kanton
-massgeblichen Vorschriften über das öffentliche Beschaffungswesen. 9
+massgeblichen Vorschriften über das öffentliche Beschaffungswesen.9
 1
 
 Die politische Gemeinde führt das Vergabeverfahren durch und trägt die Kosten.
@@ -403,7 +403,7 @@ Art. 23
 
 d) Rekurs
 
-Der Einspracheentscheid kann innert 14 Tagen mit Rekurs beim Baudepartement angefochten werden.
+Der Einspracheentscheid kann innert 14 Tagen mit Rekurs beim Bau- und Umweltdepartement angefochten werden.*
 1
 
 Art. 24
@@ -556,7 +556,7 @@ Art. 33
 
 Tatsächliche Nachführungskosten
 
-Das Baudepartement erlässt einen Leistungstarif für die Entschädigung der laufenden Nachführung.
+Das Bau- und Umweltdepartement erlässt einen Leistungstarif für die Entschädigung der laufenden Nachführung.*
 1
 
 Die Nachführungsstelle fordert die Entschädigung für die laufende Nachführung
@@ -823,7 +823,7 @@ Namen der amtlichen Vermessung fest.
 4
 
 Gegen Entscheide der Namenkommission kann die politische Gemeinde innert
-14 Tagen beim Baudepartement Rekurs erheben.
+14 Tagen beim Bau- und Umweltdepartement Rekurs erheben.*
 5
 
 6
@@ -905,30 +905,66 @@ SR 783.0.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 23, Abs. 1
+Art. 33, Abs. 1
+Art. 47, Abs. 5
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2019-038
+2021-066
+2021-066
+2021-066
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 14.05.2019
+29.06.2021
+29.06.2021
+29.06.2021
+
+Vollzugsbeginn
 01.06.2019
+01.10.2021
+01.10.2021
+01.10.2021
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2019-038
+2021-066
+2021-066
+2021-066
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 14.05.2019
-01.06.2019
-Erlass
+29.06.2021
+29.06.2021
+29.06.2021
 
 16
 
-Änderungstyp
-Grunderlass
+Vollzugsbeginn
+01.06.2019
+01.10.2021
+01.10.2021
+01.10.2021
 
-nGS-Fundstelle
-2019-038
+Bestimmung
+Erlass
+Art. 23, Abs. 1
+Art. 33, Abs. 1
+Art. 47, Abs. 5
 
 760.12
 Anhang 1
