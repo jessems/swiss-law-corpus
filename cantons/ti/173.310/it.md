@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2021-09-17"
-source: "https://www.lexfind.ch/tolv/208857/it"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209083/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -951,6 +951,7 @@ Personale ai servizi generali
 Laboratorio cantonale
 Direttore/trice Laboratorio cantonale
 Vicedirettore/trice Laboratorio cantonale
+Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
@@ -999,7 +1000,6 @@ Delegato/a per l’aiuto alle vittime di reati
 Capo équipe I
 Collaboratore/trice scientifico/a I
 Capo équipe II
-Collaboratore/trice scientifico/a II
 
 6
 6
@@ -1023,6 +1023,7 @@ FD
 
 16
 13
+11
 10
 9
 9
@@ -1083,11 +1084,11 @@ contratto speciale
 10
 10
 9
-9
 
 7
 
 173.310
+Collaboratore/trice scientifico/a II
 Capo servizio I
 Curatore/trice
 Operatore/trice sociale (UAP)
@@ -1159,10 +1160,10 @@ Coordinatore/trice educazione fisica scolastica
 Collaboratore/trice scientifico/a I
 Giurista I
 Capo ufficio VI
-Collaboratore/trice scientifico/a II
 
 8
 
+9
 8
 7
 7
@@ -1237,11 +1238,11 @@ FD
 10
 10
 9
-9
 
 FD
 
 173.310
+Collaboratore/trice scientifico/a II
 Giurista II
 Capo servizio II
 Consulente per l’alimentazione I
@@ -1316,8 +1317,8 @@ Docente per unità scolastiche differenziate senza titolo accademico
 Capo servizio III
 Docente di lingua e integrazione
 Docente di scuola comunale senza refezione
-Segretario/a II
 
+9
 9
 7
 6
@@ -1397,12 +1398,11 @@ FD
 6
 6
 5
-4
 
 9
 
 173.310
-
+Segretario/a II
 Sezione dell’insegnamento medio
 Scuole medie
 Capo sezione II
@@ -1475,9 +1475,10 @@ Vicedirettore/trice di centro professionale con SSS
 Capo ufficio V
 Vicedirettore/trice di centro professionale
 Docente SSS con titolo accademico (BA o MA)
-Esperto/a
 
 10
+
+4
 
 FD
 FD
@@ -1556,11 +1557,11 @@ FD
 10
 10
 10
-10
 
 FD
 
 173.310
+Esperto/a
 Capo settore I
 Docente SP con titolo accademico (BA o MA)
 Docente SSS con titolo terziario B
@@ -1635,8 +1636,8 @@ Consulente per l’accertamento professionale
 Bibliotecario/a I
 Consulente all’inserimento
 Segretario/a II
-Custode
 
+10
 10
 9
 9
@@ -1704,12 +1705,11 @@ FD
 6
 5
 4
-3
 
 11
 
 173.310
-
+Custode
 Sezione della formazione sanitaria e sociale
 Scuola superiore in cure infermieristiche
 Scuole superiori medico-tecniche
@@ -1780,9 +1780,10 @@ Bibliotecario/a I
 Responsabile amministrativo/a
 Bibliotecario/a II
 Segretario/a II
-Restauratore/trice
 
 12
+
+3
 
 FD
 FD
@@ -1859,9 +1860,9 @@ FD
 5
 5
 4
-4
 
 173.310
+Restauratore/trice
 Custode
 Operaio/a
 Gestore/trice dell’informazione e della documentazione
@@ -1933,8 +1934,8 @@ Museo cantonale di storia naturale
 Ufficio della caccia e della pesca
 Ufficio della natura e del paesaggio
 Capo sezione I
-Direttore/trice Museo cantonale di storia naturale
 
+4
 3
 2
 2
@@ -2008,14 +2009,13 @@ FD
 4
 
 FD
-FD
 
 15
-14
 
 13
 
 173.310
+Direttore/trice Museo cantonale di storia naturale
 Direttore/trice Isole di Brissago
 Capo ufficio III
 Responsabile di settore
@@ -2088,13 +2088,14 @@ Segretario/a II
 Sezione della mobilità
 Ufficio della pianificazione della mobilità
 Ufficio della mobilità lenta e del supporto
-Ufficio dei trasporti pubblici
 
 14
 
 FD
 FD
+FD
 
+14
 13
 12
 11
@@ -2164,6 +2165,7 @@ FD *
 4
 
 173.310
+Ufficio dei trasporti pubblici
 Capo sezione II
 Capo ufficio III
 Responsabile di settore
@@ -2237,7 +2239,6 @@ Capo assistente
 Capo servizio III
 Tecnico/a disegnatore/trice
 Tecnico/a assistente
-Assistente
 
 FD
 FD
@@ -2318,11 +2319,11 @@ FD
 6
 5
 5
-4
 
 15
 
 173.310
+Assistente
 Capo operai/e
 Disegnatore/trice
 Operaio/a specialista
@@ -2399,6 +2400,7 @@ Collaboratore/trice amministrativo/a
 16
 
 4
+4
 3
 3
 3
@@ -2478,6 +2480,7 @@ contratto speciale
 2
 
 173.310
+
 DIVISIONE DELLE RISORSE
 Ufficio della difesa contro gli incendi
 Direttore/trice Divisione delle risorse
@@ -2550,7 +2553,6 @@ Informatico/a capo servizio
 Webmaster
 Service owner II
 Analista programmatore/trice
-Consulente informatico/a III
 
 FD *
 
@@ -2629,11 +2631,11 @@ FD
 8
 8
 7
-7
 
 17
 
 173.310
+Consulente informatico/a III
 Perito/a organizzatore/trice III
 Pianificatore/trice di architetture III
 Progettista III
@@ -2708,10 +2710,10 @@ Capo servizio III
 Tecnico/a disegnatore/trice
 Tecnico/a assistente
 Segretario/a I
-Segretario/a II
 
 18
 
+7
 7
 7
 7
@@ -2786,9 +2788,9 @@ FD
 5
 5
 5
-4
 
 173.310
+Segretario/a II
 Capo operai/e
 Assistente
 Disegnatore/trice
@@ -2860,8 +2862,8 @@ Collaboratore/trice scientifico/a II
 Capo servizio I
 Capo servizio II
 Ispettore/trice cantonale del lavoro II
-Segretario/a II
 
+4
 4
 4
 3
@@ -2938,12 +2940,11 @@ FD
 8
 7
 6
-4
 
 19
 
 173.310
-
+Segretario/a II
 Ufficio dell’ispettorato del lavoro
 Capo ufficio III
 Collaboratore/trice scientifico/a I
@@ -2997,6 +2998,7 @@ Uffici regionali di collocamento
 Ufficio giuridico
 Ufficio delle misure attive
 Capo sezione II
+Aggiunto/a al capo sezione I
 Capo ufficio III
 Capo ufficio V
 Collaboratore/trice scientifico/a I
@@ -3013,11 +3015,10 @@ Job mentor
 Tecnico/a informatico/a
 Segretario/a II
 CONTROLLO CANTONALE DELLE FINANZE
-Direttore/trice Controllo cantonale delle finanze
-Capo settore e aggiunto/a di direzione
 
 20
 
+4
 FD
 
 12
@@ -3074,8 +3075,10 @@ FD
 FD
 FD
 FD
+FD
 
 14
+12
 12
 10
 10
@@ -3092,12 +3095,9 @@ FD
 5
 4
 
-FD *
-
-16
-12
-
 173.310
+Direttore/trice Controllo cantonale delle finanze
+Capo settore e aggiunto/a di direzione
 Capo settore (Controllo cantonale finanze)
 Perito/a revisore/a
 Revisore/a
@@ -3115,12 +3115,29 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
+FD *
+
+16
+12
 11
 10
 9
 4
+
 FD
 FD
+
+17
+15
+10
+10
+9
+9
+6
+6
+4
+3
+2
 
 MAGISTRATURA
 Segretario/a aggiunto/a
@@ -3148,20 +3165,8 @@ Segretario/a giudiziario/a III
 Capo servizio II
 Segretario/a II
 
-17
-15
-10
-10
-9
-9
-6
-6
-4
 3
 2
-3
-2
-
 FD
 
 FD
@@ -3231,16 +3236,14 @@ Riviera
 Blenio
 Leventina
 Segretario/a assessore I
-Giurista I
-Segretario/a assessore II
 
 11
-10
-10
 
 21
 
 173.310
+Giurista I
+Segretario/a assessore II
 Giurista II
 Segretario/a assessore III
 Capo servizio III
@@ -3255,6 +3258,8 @@ Vice-cancelliere/a I
 Vice-cancelliere/a II
 Segretario/a Tribunale di espropriazione
 
+10
+10
 9
 7
 6
@@ -3285,7 +3290,7 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 1° gennaio 2018.
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66,
-142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143; 237 e
-273.
+142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237,
+273 e 279.
 
 22
