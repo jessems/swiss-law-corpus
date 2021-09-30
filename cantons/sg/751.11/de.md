@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.11"
 title: "Vollzugsverordnung zum Gesetz über die Gewässernutzung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.11/versions/2247/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.11/versions/3248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14878"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Gesetz über die Gewässernutzung
 
-vom 01.11.1961 (Stand 01.07.2017)
+vom 01.11.1961 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -117,7 +117,7 @@ als Verordnung:[^4]
 - b) Detailpläne über die projektierte Anlage;
 - c) ein ausführlicher technischer Bericht.
 
-<sup>3</sup> Das Baudepartement kann weitere Unterlagen verlangen und auf Kosten des Gesuchstellers[^14] Gutachten von Sachverständigen einholen.\*
+<sup>3</sup> Das Bau- und Umweltdepartement kann weitere Unterlagen verlangen und auf Kosten des Gesuchstellers[^14] Gutachten von Sachverständigen einholen.\*
 
 # (3.) III. Gebühren, Wasserzinse und Nutzungsentschädigungen
 
@@ -191,7 +191,7 @@ als Verordnung:[^4]
 
 <sup>1</sup> In dem gemäss der früheren Gesetzgebung[^16] geführten Wasserrechtsverzeichnis sind die verliehenen Wasserrechte und die ohne Verleihung anerkannten Wasserrechte an oberirdischen Gewässern eingetragen. Sie bleiben im eingetragenen Umfang anerkannt.
 
-<sup>2</sup> Wer im bisherigen Wasserrechtsverzeichnis nicht eingetragene Nutzungsrechte an einem öffentlichen Grundwasser oder an einer öffentlichen Quelle beansprucht, für die zur Zeit weder Wasserzinsen noch Katastergebühren entrichtet werden, hat das beanspruchte Recht unter Anführung der Rechtstitel bis zum 31. Dezember 1962 beim Baudepartement schriftlich anzumelden. Spätere Anmeldungen können mit den Kosten für allfällig entstehende Mehrarbeit belastet werden. Rechte, die bis zum 31. Dezember 1963 nicht angemeldet werden, gehen in jenem Zeitpunkt unter.
+<sup>2</sup> Wer im bisherigen Wasserrechtsverzeichnis nicht eingetragene Nutzungsrechte an einem öffentlichen Grundwasser oder an einer öffentlichen Quelle beansprucht, für die zur Zeit weder Wasserzinsen noch Katastergebühren entrichtet werden, hat das beanspruchte Recht unter Anführung der Rechtstitel bis zum 31. Dezember 1962 beim Bau- und Umweltdepartement schriftlich anzumelden. Spätere Anmeldungen können mit den Kosten für allfällig entstehende Mehrarbeit belastet werden. Rechte, die bis zum 31. Dezember 1963 nicht angemeldet werden, gehen in jenem Zeitpunkt unter.\*
 
 <sup>3</sup> Die Regierung erlässt Vorschriften über die Veröffentlichung dieser Bestimmungen im kantonalen Amtsblatt und in den amtlichen Publikationsorganen der politischen Gemeinden.\*
 
@@ -199,7 +199,7 @@ als Verordnung:[^4]
 
 ###### Art. 18\* Zuständigkeit
 
-<sup>1</sup> Alle Anordnungen, die das Gesetz dem zuständigen Departement überträgt, obliegen dem Baudepartement.[^17]
+<sup>1</sup> Alle Anordnungen, die das Gesetz dem zuständigen Departement überträgt, obliegen dem Bau- und Umweltdepartement.[^17]\*
 
 <sup>2</sup> Das Amt für Wasser und Energie ist zuständige Stelle des Kantons, soweit keine besonderen Vorschriften gelten.\*
 
@@ -251,6 +251,7 @@ nGS 2, 134
 | Art. 7 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 7, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 8, Abs. 3 | geändert | 31–31 | 15.01.1996 | *keine Angabe* |
+| Art. 8, Abs. 3 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 11 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 11, Abs. 4 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 12 | aufgehoben | 31–90 | 02.07.1996 | *keine Angabe* |
@@ -259,8 +260,10 @@ nGS 2, 134
 | Art. 16 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 16, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 16, Abs. 2 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 17, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 17, Abs. 3 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 18 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 18, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 18, Abs. 2 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 18, Abs. 3 | aufgehoben | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 19 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
@@ -299,6 +302,9 @@ nGS 2, 134
 | 16.05.2017 | 01.07.2017 | Art. 18, Abs. 3 | aufgehoben | 2017-043 |
 | 16.05.2017 | 01.07.2017 | Art. 19, Abs. 1 | geändert | 2017-043 |
 | 16.05.2017 | 01.07.2017 | Art. 21, Abs. 2 | geändert | 2017-043 |
+| 29.06.2021 | 01.10.2021 | Art. 8, Abs. 3 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 17, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 18, Abs. 1 | geändert | 2021-066 |
 
 [^1]: sGS 751.1.
 [^2]: SR 721.40 (aufgehoben).
@@ -316,7 +322,7 @@ nGS 2, 134
 [^14]: Art. 34 Abs. 2 GNG, sGS 751.1.
 [^15]: Art. 11 ff. OeffG, sGS 140.2.
 [^16]: Art. 16 des G über Benützung von Gewässern vom 1. Januar 1894, bGS 3, 523.
-[^17]: Art. 25 lit. d GeschR, sGS 141.3.
+[^17]: Art. 25 Bst. d GeschR, sGS 141.3.
 [^18]: Für das Verfahren siehe Art. 43 ff. VRP, sGS 951.1.
 [^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^20]: bGS 3, 542.
