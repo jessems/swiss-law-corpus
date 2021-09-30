@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.113"
 title: "Verordnung über die Organisation der Verwaltungsrekurskommission"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/185181/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Organisation der Verwaltungsrekurskommission
-vom 2. Dezember 2010 (Stand 1. Oktober 2017)
+vom 2. Dezember 2010 (Stand 1. Oktober 2021)
 
 Das Verwaltungsgericht des Kantons St.Gallen
 erlässt
@@ -279,8 +279,8 @@ i)* Einspracheentscheide der Wehrpflichtersatzverwaltung;
 941.113
 j)* Verfügungen des zuständigen Departementes über Perimeterbeiträge an das
 Rheinunternehmen;
-k) Verfügungen des Baudepartementes über die Beiträge der Gemeinden nach
-dem Linthgesetz vom 4. April 2002;
+k)* Verfügungen des Bau- und Umweltdepartementes über die Beiträge der
+Gemeinden nach dem Linthgesetz vom 4. April 2002;
 l) Verfügungen der Eidgenössischen Spielbankenkommission über die Kursaalabgabe.
 b) Abteilung II
 Art. 18
@@ -565,6 +565,7 @@ Art. 14, Abs. 1
 Art. 14, Abs. 2
 Art. 17, Abs. 1, i)
 Art. 17, Abs. 1, j)
+Art. 17, Abs. 1, k)
 Art. 19, Abs. 1
 Art. 19, Abs. 2, d)
 Art. 19, Abs. 2, i)
@@ -583,7 +584,6 @@ Art. 23b
 Art. 26
 Art. 26, Abs. 1, b)
 Art. 27
-Art. 28, Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -606,6 +606,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -620,7 +621,6 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -680,6 +680,7 @@ Vollzugsbeginn
 2017-028
 2017-028
 2017-028
+2021-066
 2017-028
 2017-028
 2017-028
@@ -695,6 +696,7 @@ Vollzugsbeginn
 04.04.2017
 04.04.2017
 04.04.2017
+29.06.2021
 04.04.2017
 04.04.2017
 04.04.2017
@@ -710,6 +712,7 @@ Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
+01.10.2021
 01.06.2017
 01.06.2017
 01.06.2017
@@ -729,7 +732,6 @@ Vollzugsbeginn
 47–150
 2017-028
 47–150
-2017-028
 
 04.04.2017
 04.04.2017
@@ -739,7 +741,6 @@ Vollzugsbeginn
 29.08.2012
 04.04.2017
 29.08.2012
-04.04.2017
 
 01.06.2017
 01.06.2017
@@ -749,28 +750,89 @@ Vollzugsbeginn
 01.01.2013
 01.06.2017
 01.01.2013
-01.06.2017
 
 11
 
 941.113
 Bestimmung
+Art. 28, Abs. 2
 Gliederungstitel 3.2.7.
 Art. 29a
 
 Änderungstyp
+geändert
 eingefügt
 eingefügt
 
 nGS-Fundstelle
 2017-028
 2017-028
+2017-028
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 04.04.2017
-01.06.2017
 04.04.2017
+04.04.2017
+
+Vollzugsbeginn
 01.06.2017
+01.06.2017
+01.06.2017
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+46–41
+47–150
+47–150
+47–150
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
+2017-028
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -876,9 +938,7 @@ Art. 23
 04.04.2017
 04.04.2017
 04.04.2017
-04.04.2017
 
-01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
@@ -888,66 +948,9 @@ Art. 23, Abs. 1
 Art. 23, Abs. 2, cbis)
 Art. 23, Abs. 2, d)
 Art. 23a
-Art. 23b
 
 12
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-
-nGS-Fundstelle
-46–41
-47–150
-47–150
-47–150
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
-2017-028
 2017-028
 2017-028
 2017-028
@@ -972,27 +975,35 @@ Erlassdatum
 04.04.2017
 04.04.2017
 04.04.2017
+04.04.2017
 27.06.2017
+29.06.2021
 
 Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
+01.06.2017
 01.10.2017
+01.10.2021
 
 Bestimmung
+Art. 23b
 Art. 26, Abs. 1, b)
 Art. 28, Abs. 2
 Gliederungstitel 3.2.7.
 Art. 29a
 Art. 20, Abs. 2, b)
+Art. 17, Abs. 1, k)
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 nGS-Fundstelle
@@ -1000,6 +1011,8 @@ nGS-Fundstelle
 2017-028
 2017-028
 2017-028
+2017-028
 2017-050
+2021-066
 
 13
