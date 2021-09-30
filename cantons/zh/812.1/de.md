@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/121402/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ verordnung vom 17. Oktober 200113 und im Sinne von Art. 2 Abs. 2 der
 Arzneimittelverordnung vom 17. Oktober 2001 (VAM)14, wenn die
 Gesuchstellerin oder der Gesuchsteller nachweist, dass
 a. die mit der Herstellung betrauten Personen die fachlichen Voraussetzungen erfüllen,
-1. 4. 17 - 96
+1. 10. 21 - 114
 
 1
 
@@ -135,7 +135,7 @@ e. Art und Menge des abzugebenden Heilmittels.
 anderes verordnet ist oder sich aus den Umständen ergibt, längstens
 ein Jahr, Dauerrezepte längstens zwei Jahre gültig.
 
-1. 4. 17 - 96
+1. 10. 21 - 114
 
 3
 
@@ -221,7 +221,7 @@ kategorien A bis D getrennt von anderen Waren auf.
 2 Detailhandelsgeschäfte lagern keine Heilmittel, zu deren Abgabe
 oder Verarbeitung sie nicht befugt sind. Ausgenommen sind Rücknahmen von Heilmitteln zur fachgerechten Entsorgung.
 
-1. 4. 17 - 96
+1. 10. 21 - 114
 
 5
 
@@ -314,7 +314,7 @@ oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen
 Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder
 eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
 
-1. 4. 17 - 96
+1. 10. 21 - 114
 
 7
 
@@ -340,50 +340,7 @@ D. Weitere Detailhandelsgeschäfte
 § 34. 1 Die Kantonale Heilmittelkontrolle bewilligt den in Art. 25 a
 VAM14 und das Veterinäramt den in Art. 9 Abs. 1 und 2 TAMV15 genannten Personen die Abgabe von nicht verschreibungspflichtigen Arzneimitteln, sofern sie die Anforderungen an einen sorgfältigen und sachgerechten Umgang mit Arzneimitteln gewährleisten.
 2 Die Meldepflicht im Sinne von § 33 gilt sinngemäss.
-
-4. Abschnitt: Kantonale Ethikkommission
-Aufgaben
-a. Bewilligung
-von humanmedizinischen
-Forschungsprojekten
-
-§ 35.23 Mit Bewilligung der Kantonalen Ethikkommission dürfen
-durchgeführt werden:
-a. Forschungsprojekte gemäss dem Bundesgesetz vom 30. September
-2011 über die Forschung am Menschen5,
-b. Forschungsprojekte gemäss Bundesgesetz vom 8. Oktober 2004
-über die Transplantation von Organen, Geweben und Zellen4,
-c. Forschungsprojekte gemäss Bundesgesetz vom 19. Dezember 2003
-über die Forschung an embryonalen Stammzellen7,
-d. Forschungsprojekte gemäss Heilmittelgesetz11.
-
-b. Beurteilungen
-
-§ 36. 1 Die Gesundheitsdirektion kann die Kantonale Ethikkommission mit der Beurteilung weiterer medizinischer und ethischer Fragen im Bereiche des gesamten Gesundheitswesens beauftragen.
-
-8
-
-Heilmittelverordnung (HMV)
-
-812.1
-
-2 Die Kantonale Ethikkommission kann mit Bewilligung der Gesundheitsdirektion auch im Auftrag anderer Kantone tätig werden.
-Entsprechende Entscheide der Kantonalen Ethikkommission sind bei
-den zuständigen Instanzen des auftraggebenden Kantons anfechtbar.22
-
-§ 37.23 1 Der Regierungsrat wählt die Mitglieder der Kantonalen Wahl, ZusamEthikkommission. Diese ist entsprechend den Bestimmungen des Hu- mensetzung
-wissenmanforschungsgesetzes5 und der Organisationsverordnung vom 20. Sep- und
-schaftliches
-tember 2013 zum Humanforschungsgesetz6 zusammengesetzt.
-Sekretariat
-2 Das wissenschaftliche Sekretariat der Kantonalen Ethikkommission ist organisatorisch der Gesundheitsdirektion angegliedert.
-§ 38.23 1 Die Kantonale Ethikkommission erlässt ein Organisa- Reglement
-tionsreglement. Es bedarf der Genehmigung der Gesundheitsdirek- und Gebührenordnung
-tion.
-2 Die Kantonale Ethikkommission erhebt für ihre Leistungen gemäss
-§ 35 Gebühren. Diese richten sich nach dem Gebührenreglement von
-swissethics in der Fassung vom 19. August 2014, zuletzt revidiert am
-16. August 2016*.24
+§§ 35–38.25
 
 5. Abschnitt: Strafbestimmung
 § 39. 1 Mit Busse bis Fr. 10 000 wird bestraft, wer vorsätzlich:
@@ -395,21 +352,16 @@ Heilmitteln oder bezüglich Räumlichkeiten und Einrichtungen verletzt.
 2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
-
-*Abrufbar unter http://www.swissethics.ch/templates.html, Rubrik «Prozesse».
-1. 4. 17 - 96
-
-9
-
-812.1
+8
 
 Heilmittelverordnung (HMV)
 
+812.1
+
 6. Abschnitt: Schlussbestimmungen
 A. Vollzug
-Bewilligungen
-
-§ 40. 1 Falls nicht anders bestimmt, werden die in dieser Verordnung erwähnten Bewilligungen sowie Versandhandelsbewilligungen
+§ 40. 1 Falls nicht anders bestimmt, werden die in dieser Verord- Bewilligungen
+nung erwähnten Bewilligungen sowie Versandhandelsbewilligungen
 im Sinne von Art. 27 HMG11 auf längstens zehn Jahre befristet erteilt
 und auf Gesuch hin erneuert, wenn die Voraussetzungen weiterhin
 erfüllt sind.
@@ -417,18 +369,14 @@ erfüllt sind.
 Bewilligungen fallen ohne Weiteres dahin, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber über keine gültige Berufsausübungsoder Betriebsbewilligung mehr verfügt oder die Tätigkeit aufgibt.
 3 Veränderungen, die eine Anpassung der Bewilligung erforderlich
 machen, sind meldepflichtig.
-
-Zuständigkeit
-und
-Ausführungsvorschriften
-
-§ 41. 1 Falls nicht anders bestimmt, ist die Kantonale Heilmittelkontrolle für den Vollzug der Heilmittel- und Betäubungsmittelgesetzgebung des Bundes sowie für den Vollzug dieser Verordnung zuständig. Vorbehalten bleiben die Befugnisse der Strafbehörden.
+§ 41. 1 Falls nicht anders bestimmt, ist die Kantonale Heilmittel- Zuständigkeit
+kontrolle für den Vollzug der Heilmittel- und Betäubungsmittelgesetz- und
+gebung des Bundes sowie für den Vollzug dieser Verordnung zustän- Ausführungsvorschriften
+dig. Vorbehalten bleiben die Befugnisse der Strafbehörden.
 2 Die zuständigen Stellen sind befugt, die erforderlichen Ausführungsvorschriften zu erlassen.
-
-Befugnisse der
-Vollzugsorgane
-
-§ 42. 1 Wer Heilmittel in Verkehr bringt oder bei klinischen Versuchen mit Heilmitteln im Sinne von § 35 Abs. 1 mitwirkt, hat den Vollzugsorganen
+§ 42. 1 Wer Heilmittel in Verkehr bringt oder bei klinischen Ver- Befugnisse der
+suchen mit Heilmitteln im Sinne von § 35 Abs. 1 mitwirkt, hat den Voll- Vollzugsorgane
+zugsorganen
 a. Auskunft zu erteilen,
 b. Einsicht in die Unterlagen zu geben,
 c. Zutritt zu allen Geschäfts-, Betriebs-, Lager- und Praxisräumen zu
@@ -440,18 +388,21 @@ c. Beweismittel zu erheben,
 d. zu widerrechtlicher Tätigkeit verwendete Räumlichkeiten zu verschliessen,
 e. in Detailhandelsgeschäften oder anderswo entschädigungslos Proben von Heilmitteln zu entnehmen.
 
-10
+1. 10. 21 - 114
 
-Heilmittelverordnung (HMV)
+9
 
 812.1
+
+Heilmittelverordnung (HMV)
 
 3 Die Wareninhaberin oder der Wareninhaber kann in Fällen gemäss
 Abs. 2 lit. e verlangen, dass ihr oder ihm für entnommene Proben eine
 Quittung ausgestellt wird.
 
-§ 43.19 1 Die Gesundheitsdirektion erlässt eine Gebührenord- Gebühren
-nung für das Heilmittelwesen.
+Gebühren
+
+§ 43.19 1 Die Gesundheitsdirektion erlässt eine Gebührenordnung für das Heilmittelwesen.
 2 Die Gebühr beträgt:
 a. bis Fr. 1000 für eine Detailhandelsbewilligung,
 b. bis Fr. 1000 für eine Herstellungsbewilligung,
@@ -480,15 +431,13 @@ LS 810.1.
 3 SR 220.
 2
 
-1. 4. 17 - 96
+10
 
-11
+Heilmittelverordnung (HMV)
 
 812.1
 
 4
-
-Heilmittelverordnung (HMV)
 
 SR 810.21.
 SR 810.30.
@@ -517,6 +466,10 @@ Kraft seit 1. Mai 2015.
 Kraft seit 1. Mai 2015.
 24 Fassung gemäss RRB vom 9. November 2016 (OS 72, 31; ABl 2016-11-18). In
 Kraft seit 1. März 2017.
+25 Aufgehoben durch RRB vom 23. Juni 2021 (OS 76, 338; ABl 2021-07-09). In
+Kraft seit 1. Oktober 2021.
 5
 
-12
+1. 10. 21 - 114
+
+11
