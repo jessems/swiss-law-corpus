@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/207254/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 1. April 2021)
+Vom 8. Dezember 2005 (Stand 1. Oktober 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -20,80 +20,45 @@ nach Einsicht in den Bericht der Präsidentenkonferenz vom 19. September 2005,
 beschliesst:
 
 1. Wahl und Konstituierung
-Art. 1
-Grundlage der Verteilung
-1
-Für die Verteilung der Grossratssitze auf die Wahlkreise ist massgebend die
-schweizerische Wohnbevölkerung der Wahlkreise aufgrund der eidgenössischen Statistik des jährlichen Bevölkerungsstandes, die jeweils im Jahr vor den Wahlen publiziert wird. *
-2
-Die Zuordnung der Gemeinden zu den Wahlkreisen ist im Anhang geregelt. *
-3
-Die Zugehörigkeit zum Wahlkreis von sich zusammenschliessenden Gemeinden ist
-in der Fusionsvereinbarung zu regeln. Stehen wichtige Gründe dieser Regelung entgegen oder können sich die Gemeinden nicht einigen, entscheidet die Regierung
-endgültig. Ist mehr als eine Region betroffen, so sind diese vorgängig anzuhören. *
+Art. 1 *
 
+…
+
+Art. 2 *
+
+…
+
+Art. 3 *
+
+…
+
+Art. 4 *
+
+…
+
+Art. 5 *
+
+…
+
+Art. 6
+Sessionen
+1
+Der Grosse Rat versammelt sich zu den in der Geschäftsordnung 3) festgelegten Sessionen.
+2
+Zusätzliche Sessionen finden statt, wenn der Grosse Rat oder die Präsidentenkonferenz sie beschliessen, oder mindestens 20 Ratsmitglieder sie verlangen.
 1)
 2)
+3)
 
 GRP 2005/2006, 818
 BR 110.100
+BR 170.140
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 170.100
-Art. 2
-Verteilungsverfahren
-1
-Die 120 Sitze des Grossen Rates werden auf die Wahlkreise nach folgendem Verfahren verteilt: *
-a)
-Vorwegverteilung:
-1. * Die schweizerische Wohnbevölkerung des Kantons wird durch 120 geteilt. Die nächsthöhere ganze Zahl über dem Ergebnis bildet die erste
-Verteilungszahl. Jeder Wahlkreis, dessen Bevölkerung diese Zahl nicht
-erreicht, erhält einen Sitz; er scheidet für die weitere Verteilung aus.
-2. * Die schweizerische Wohnbevölkerung der verbleibenden Wahlkreise
-wird durch die Zahl der noch nicht zugeteilten Sitze geteilt. Die nächsthöhere ganze Zahl über dem Ergebnis bildet die zweite Verteilungszahl.
-Jeder Wahlkreis, dessen Bevölkerung diese Zahl nicht erreicht, erhält
-einen Sitz; er scheidet für die weitere Verteilung aus.
-3. * Dieses Verfahren wird wiederholt, bis die verbleibenden Wahlkreise die
-letzte Verteilungszahl erreichen.
-b) * Hauptverteilung: Jeder verbliebene Wahlkreis erhält so viele Sitze, als die
-letzte Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
-c) * Restverteilung: Die restlichen Sitze werden auf die Wahlkreise mit den grössten Restzahlen verteilt. Erreichen mehrere Wahlkreise die gleiche Restzahl, so
-scheiden sie in der Reihenfolge der kleinsten Reste aus, die sich nach der Teilung ihrer Bevölkerungszahl durch die erste Verteilungszahl ergeben. Sind
-auch die Reste gleich, so entscheidet das Los.
-Art. 3
-Bekanntgabe
-1
-Die Regierung gibt die Zahl der in jedem Wahlkreis zu wählenden Abgeordneten
-jeweils vor den Wahlen im Kantonsamtsblatt bekannt. *
-Art. 4
-Stellvertreterinnen und Stellvertreter
-1
-Jeder Wahlkreis wählt so viele Stellvertreterinnen und Stellvertreter, als er Abgeordnete zu wählen hat, höchstens jedoch zehn. *
-Art. 5
-Wahlbeschwerden
-1
-Das Ratssekretariat unterbreitet eine bei der Standeskanzlei eingegangene Beschwerde unverzüglich der Präsidentin oder dem Präsidenten des Wahlbüros zur
-Vernehmlassung, ordnet, falls nötig, weitere Erhebungen an und legt die Akten der
-Kommission für Justiz und Sicherheit vor.
-2
-Diese legt dem Grossen Rat in seiner ersten Sitzung einen begründeten Antrag zur
-Entscheidung vor.
-3
-Den beanstandeten Abgeordneten ist der Einsitz bis zur Erledigung der Beschwerdeangelegenheiten durch den Grossen Rat gestattet. Bei der Behandlung haben sie in
-Ausstand zu treten.
-
-2
-
-170.100
-Art. 6
-Sessionen
-1
-Der Grosse Rat versammelt sich zu den in der Geschäftsordnung 1) festgelegten Sessionen.
-2
-Zusätzliche Sessionen finden statt, wenn der Grosse Rat oder die Präsidentenkonferenz sie beschliessen, oder mindestens 20 Ratsmitglieder sie verlangen.
 Art. 7 *
 Beginn der Amtsdauer
 1
@@ -132,18 +97,14 @@ a)
 seine berufliche Tätigkeit;
 b)
 seine Tätigkeit in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts;
-1)
-
-BR 170.140
-
-3
-
-170.100
 c)
-
 dauernde Leitungs- und Beratungsfunktionen für bündnerische, schweizerische und internationale Interessengruppen.
 2
 Die Änderungen werden zu Beginn jedes Amtsjahres durch das Ratssekretariat erhoben. Das Register über die Tätigkeiten der Grossratsmitglieder ist öffentlich.
+
+2
+
+170.100
 Art. 12
 Amtsgeheimnis
 1
@@ -180,15 +141,14 @@ Stellvertreterinnen oder Stellvertreter.
 2
 Die Kanzleidirektorin oder der Kanzleidirektor und die Leiterin oder der Leiter des
 Ratssekretariates nehmen an den Sitzungen mit beratenden Stimmen teil.
-
-4
-
-170.100
 Art. 15
 Stellung
 1
 Die Präsidentenkonferenz ist das Leitungs- und Koordinationsorgan des Rates.
 
+3
+
+170.100
 2.3. FRAKTIONEN
 Art. 16
 Bildung und Aufgabe
@@ -201,8 +161,7 @@ Die Fraktionen beraten die Geschäfte der Session vor.
 Art. 17
 Tätigkeit im Allgemeinen
 1
-Die Kommissionen nehmen die ihnen übertragenen Aufgaben wahr, beraten die ihnen zugewiesenen Ratsgeschäfte vor, treffen die notwendigen Abklärungen, erstatten
-dem Grossen Rat Bericht und stellen Antrag.
+Die Kommissionen nehmen die ihnen übertragenen Aufgaben wahr, beraten die ihnen zugewiesenen Ratsgeschäfte vor, treffen die notwendigen Abklärungen, erstatten dem Grossen Rat Bericht und stellen Antrag.
 2
 Sie haben das Recht, Vorlagen der Regierung vor der Beratung im Rat einmal zur
 Überarbeitung zurückzuweisen. Der Grosse Rat ist darüber kurz zu informieren.
@@ -211,7 +170,7 @@ Sie sind in ihrem Zuständigkeitsbereich an der Aushandlung wichtiger interkanto
 Art. 18
 Ständige Kommissionen
 1
-Der Grosse Rat wählt zu Beginn jeder Amtsperiode aus der Ratsmitte die Mitglie der der ständigen Kommissionen. In Aufsichtskommissionen wählbar sind alle
+Der Grosse Rat wählt zu Beginn jeder Amtsperiode aus der Ratsmitte die Mitglieder der ständigen Kommissionen. In Aufsichtskommissionen wählbar sind alle
 Grossratsmitglieder, die nicht mit einem Mitglied der Regierung oder der Gerichte
 im Sinne der Ausstandsordnung verwandt oder verschwägert sind.
 2
@@ -229,13 +188,13 @@ Der Grosse Rat kann für die Vorberatung von Geschäften nichtständige Kommissi
 ständigen Kommission fällt oder um eine ausgewogene Auslastung der ständigen
 Kommissionen zu erzielen. Die nichtständigen Kommissionen konstituieren sich selber.
 
-5
+4
 
 170.100
 Art. 20
 Parlamentarische Untersuchungskommission
 1
-Bedürfen Vorkommnisse von grosser Tragweite in der Staats- oder Justizverwaltung der besonderen Klärung, kann der Grosse Rat nach Anhören der Regierung be ziehungsweise der obersten Gerichtsbehörden eine parlamentarische Untersuchungskommission einsetzen.
+Bedürfen Vorkommnisse von grosser Tragweite in der Staats- oder Justizverwaltung der besonderen Klärung, kann der Grosse Rat nach Anhören der Regierung beziehungsweise der obersten Gerichtsbehörden eine parlamentarische Untersuchungskommission einsetzen.
 2
 Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem Grossen Rat Bericht und
 stellt Antrag.
@@ -270,7 +229,7 @@ Die Höhe der Taggelder und Spesenentschädigungen für die Präsidentin oder de
 Präsidenten und die Mitglieder sowie der jeweilige Beitrag an die Kosten der Fraktionen für die Sekretariatsarbeiten und die Vorbereitung der Ratsgeschäfte wird
 durch Verordnung des Grossen Rates festgesetzt.
 
-6
+5
 
 170.100
 3. Informationsrechte und Amtsgeheimnis
@@ -318,7 +277,7 @@ Geschäftsprüfungskommission
 1
 Der Geschäftsprüfungskommission stehen alle Informationsrechte zu, welche sie
 zur Erfüllung der ihr übertragenen Aufgaben benötigt.
-7
+6
 
 170.100
 2
@@ -355,7 +314,7 @@ Die Geschäftsprüfungskommission ist befugt, in der Regel nach vorgängiger Ori
 öffentlichen Unternehmen und bei den Institutionen, welchen der Kanton öffentliche
 Aufgaben überträgt oder erhebliche finanzielle Zuwendungen erbringt, vorzunehmen.
 
-8
+7
 
 170.100
 Art. 33
@@ -408,16 +367,15 @@ die Herausgabe sämtlicher Amtsakten verlangen, die sie zur Erfüllung ihres
 Auftrages benötigt;
 f)
 Augenscheine vornehmen.
-2
-Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen
-der Zivilprozessordnung1).
-1)
 
-BR 320.000
-
-9
+8
 
 170.100
+2
+
+Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen
+der Zivilprozessordnung1).
+
 3.3. AMTSGEHEIMNIS
 Art. 36
 
@@ -425,8 +383,7 @@ Entbindung
 1. Im Allgemeinen
 1
 Mitglieder der Regierung und Personen aus der Verwaltung können durch die Regierung für die Erteilung von Auskünften vom Amtsgeheimnis entbunden und zur
-Herausgabe von Amtsakten ermächtigt werden, die dem Amtsgeheimnis unterstehen.
-Bei Richtern und Personen der Justizverwaltung sind hiefür die obersten Gerichtsbehörden zuständig.
+Herausgabe von Amtsakten ermächtigt werden, die dem Amtsgeheimnis unterstehen. Bei Richtern und Personen der Justizverwaltung sind hiefür die obersten Gerichtsbehörden zuständig.
 Art. 37
 2. Gegenüber Kommissionen
 1
@@ -451,27 +408,31 @@ Stellvertretung
 1
 Ist ein Mitglied verhindert, an einer Session des Rates teilzunehmen, so ist es durch
 eine Stellvertreterin oder einen Stellvertreter zu ersetzen. Über die Zulassung entscheidet, wenn dagegen Einspruch erhoben wird, der Rat.
+
+1)
+
+BR 320.000
+
+9
+
+170.100
 Art. 41
 Beschlussfähigkeit
 1
 Um gültige Beschlüsse fassen zu können, muss wenigstens die Hälfte aller Mitglieder bei der Verhandlung und der Abstimmung anwesend sein.
 2
-Soweit infolge gesetzlicher Ausstandsgründe die Hälfte der Mitgliederzahl nicht erreicht wird, ist der Rat gleichwohl beschlussfähig.
-
-10
-
-170.100
+Soweit infolge gesetzlicher Ausstandsgründe die Hälfte der Mitgliederzahl nicht
+erreicht wird, ist der Rat gleichwohl beschlussfähig.
 Art. 42
 Präsenzpflicht
 1
-Die Mitglieder sind zu regelmässigem Sitzungsbesuch verpflichtet. Verhinderungen
-sind der Präsidentin oder dem Präsidenten bekanntzugeben.
+Die Mitglieder sind zu regelmässigem Sitzungsbesuch verpflichtet. Verhinderungen sind der Präsidentin oder dem Präsidenten bekanntzugeben.
 Art. 43
 Ausstand
 1
 Die Mitglieder des Grossen Rates haben im Rat und in den Kommissionen in den
 Ausstand zu treten bei der Behandlung von Geschäften, an denen sie selbst, ihre
-Ehegattin oder ihr Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, eine Person, mit welcher sie eine faktische Lebensgemeinschaft führen, oder ei ner ihrer Verwandten und Verschwägerten bis zum zweiten Grad ein unmittelbares
+Ehegattin oder ihr Ehegatte, die eingetragene Partnerin oder der eingetragene Partner, eine Person, mit welcher sie eine faktische Lebensgemeinschaft führen, oder einer ihrer Verwandten und Verschwägerten bis zum zweiten Grad ein unmittelbares
 persönliches Interesse haben. Bei Erlassen und allgemein verbindlichen Beschlüssen
 besteht keine Ausstandspflicht.
 2
@@ -497,7 +458,12 @@ Videoüberwachung
 1
 Die Räumlichkeiten im Grossratsgebäude, Chur, können auf Anordnung der Präsidentenkonferenz mittels Videokameras überwacht werden. Die Überwachung dient
 ausschliesslich der Klärung strafrechtlich relevanter Sachverhalte.
+
+10
+
+170.100
 2
+
 Die Videoaufnahmen werden gespeichert und sind – sofern nicht innert 72 Stunden
 nach dem Ende der Session eine schriftliche Verfügung eines Strafverfolgungsorgans vorliegt, die die Löschung untersagt – innert 120 Stunden nach dem Ende der
 Session durch das Ratssekretariat zu löschen.
@@ -505,9 +471,6 @@ Art. 45 *
 
 …
 
-11
-
-170.100
 5. Verhandlungsgegenstände
 5.1. PARLAMENTARISCHE VORSTÖSSE
 Art. 46
@@ -546,7 +509,12 @@ Antrag auf Direktbeschluss
 1
 Mit dem Antrag auf Direktbeschluss kann verlangt werden, dass der Grosse Rat im
 Bereich seiner eigenen Zuständigkeit einen Beschluss fasst.
+
+11
+
+170.100
 2
+
 Gegenstand eines solchen Antrages kann insbesondere die Ausübung bundesstaatlicher Mitwirkungsrechte sein.
 Art. 51
 Parlamentarische Initiative
@@ -554,9 +522,6 @@ Parlamentarische Initiative
 Mit der parlamentarischen Initiative kann ein ausgearbeiteter Entwurf für den Erlass, die Änderung oder Aufhebung einer Verfassungsbestimmung, eines Gesetzes,
 einer grossrätlichen Verordnung oder eines Grossratsbeschlusses eingereicht werden.
 
-12
-
-170.100
 5.2. BESCHWERDEN
 Art. 52
 Zuständigkeit
@@ -588,6 +553,9 @@ die Parteien.
 Mutwilligen Beschwerdeführern kann er überdies eine Busse bis zu 500 Franken
 auferlegen.
 
+12
+
+170.100
 5.3. AUFSICHTSBESCHWERDEN
 Art. 56
 Instruktion und Antragstellung
@@ -600,14 +568,11 @@ Die instruierende Kommission nimmt alle sachdienlichen Abklärungen vor und unte
 Auf das Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes
 sinngemäss Anwendung. *
 
-13
-
-170.100
 5.4. WAHLEN
 Art. 57
 Wahlbefugnisse
 1
-Der Grosse Rat wählt gemäss Kantonsverfassung 1) seine Organe und Kommissionen, das Präsidium der Regierung, die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes sowie weitere Amtsinhaberinnen und -inhaber nach Massgabe der
+Der Grosse Rat wählt gemäss Kantonsverfassung1) seine Organe und Kommissionen, das Präsidium der Regierung, die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes sowie weitere Amtsinhaberinnen und -inhaber nach Massgabe der
 Gesetzgebung. Dabei sind die Fraktionen in der Regel entsprechend ihrer Stärke zu
 berücksichtigen.
 Art. 58
@@ -615,8 +580,8 @@ Geheime Wahl
 1
 Wahlen im Sinne von Artikel 57 werden schriftlich und geheim durchgeführt.
 2
-Vom Grundsatz der schriftlichen und geheimen Wahl ausgenommen sind Wahlen in
-Kommissionen des Grossen Rates. Für sie gilt das offene Handmehr, sofern nicht
+Vom Grundsatz der schriftlichen und geheimen Wahl ausgenommen sind Wahlen
+in Kommissionen des Grossen Rates. Für sie gilt das offene Handmehr, sofern nicht
 mehr Wahlvorschläge vorliegen, als Sitze zu besetzen sind.
 
 5.5. RESOLUTION
@@ -628,6 +593,13 @@ der Regierung, schriftlich einzureichen.
 2
 Sie müssen die Unterschriften von mindestens 25 Ratsmitgliedern tragen.
 
+1)
+
+BR 110.100
+
+13
+
+170.100
 6. Geschäftsverkehr zwischen der Regierung und dem Grossen
 Rat
 6.1. POLITISCHE UND STRATEGISCHE PLANUNGEN
@@ -640,14 +612,6 @@ Grundlagen werden gemeinsam erarbeitet und genutzt und Planungen inhaltlich
 koordiniert.
 3
 Die Zuständigkeiten der einzelnen Organe bleiben gewahrt.
-
-1)
-
-14
-
-BR 110.100
-
-170.100
 Art. 61
 
 Instrumente
@@ -677,6 +641,10 @@ Art. 63 *
 Der Grosse Rat definiert periodisch die Wirkung für jede im Globalbudget festgelegte Produktgruppe.
 2
 Der Grosse Rat legt damit den beabsichtigten Nutzen fest und überprüft diesen.
+
+14
+
+170.100
 Art. 64
 5. Beschlussfassung und Aufträge *
 1
@@ -691,12 +659,7 @@ Information
 1
 In Botschaften an den Grossen Rat zu Teil- oder Totalrevisionen von Gesetzen
 macht die Regierung nähere Ausführungen über den Inhalt einer vorgesehenen regierungsrätlichen Ausführungsverordnung.
-
-15
-
-170.100
 2
-
 Soweit möglich, unterbreitet die Regierung den Entwurf zur regierungsrätlichen
 Ausführungsverordnung der zuständigen Kommission zur Information.
 
@@ -714,7 +677,7 @@ Die Regierung unterbreitet dem Grossen Rat solche besonderen Berichte zur
 Kenntnisnahme.
 3
 Besondere Berichte sind vom Grossen Rat zu genehmigen, wenn es ein Gesetz
-oder eine Verordnung vorsieht. Er kann sie auch teilweise genehmigen oder die Genehmigung verweigern.
+oder eine Verordnung vorsieht. Er kann sie auch teilweise genehmigen oder die Ge nehmigung verweigern.
 Art. 66
 Stellungnahme
 1
@@ -723,6 +686,9 @@ nehmen.
 2
 Der Grosse Rat nimmt von solchen Berichten zustimmend, ablehnend, in Form einer Erklärung oder ohne Stellungnahme Kenntnis.
 
+15
+
+170.100
 6.3. AUSSENBEZIEHUNGEN
 Art. 67
 Information
@@ -737,9 +703,6 @@ Rechtssetzungsbereich.
 2
 Die Kommissionen stehen der Regierung während den Vertragsverhandlungen beratend zur Seite und können dieser Vorschläge zum Inhalt der Verträge unterbreiten.
 
-16
-
-170.100
 7. Schlussbestimmungen
 Art. 69
 Geschäftsordnung
@@ -750,8 +713,7 @@ Art. 70
 Übergangsbestimmungen
 1. Amtsdauer der ständigen Kommissionen
 1
-Die höchstzulässige Amtsdauer bestimmt sich nach In-Kraft-Treten dieses Gesetzes
-nach neuem Recht. Die nach bisherigem Recht abgelaufene Amtsdauer der Mitglieder ständiger Kommissionen wird an die neue Amtsdauer vollumfänglich angerechnet.
+Die höchstzulässige Amtsdauer bestimmt sich nach In-Kraft-Treten dieses Gesetzes nach neuem Recht. Die nach bisherigem Recht abgelaufene Amtsdauer der Mitglieder ständiger Kommissionen wird an die neue Amtsdauer vollumfänglich angerechnet.
 Art. 71
 2. Junisession 2006
 1
@@ -765,8 +727,20 @@ Aufhebung und Änderung bisherigen Rechts *
 1
 Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Vertretung der
 Kreise im Grossen Rat des Kantons Graubünden vom 4. Juni 19722) aufgehoben.
+
+1)
+2)
+
+16
+
+BR 170.140
+AGS 1972, 141 und AGS 1995, 3426
+
+170.100
 2 3)
+
 *
+
 Art. 73
 Referendum und In-Kraft-Treten
 1
@@ -777,12 +751,8 @@ Dieses Gesetz tritt unter Vorbehalt des nachstehenden Absatzes 3 am 1. August
 3
 Artikel 71 tritt am 1. Juni 2006 in Kraft.
 
-1)
-2)
 3)
 
-BR 170.140
-AGS 1972, 141 und AGS 1995, 3426
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 17
@@ -829,6 +799,12 @@ Beschluss
 19.04.2016
 09.12.2020
 09.12.2020
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
+16.02.2021
 
 18
 
@@ -871,6 +847,12 @@ Inkrafttreten
 01.11.2016
 01.04.2021
 01.04.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
 Element
 Erlass
@@ -911,6 +893,12 @@ Art. 56 Abs. 1
 Art. 12 Abs. 1
 Titel 6.1.a
 Art. 64a
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Anhang 1
 
 Änderung
 Erstfassung
@@ -951,6 +939,12 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2006, 4571
@@ -973,23 +967,34 @@ AGS Fundstelle
 2016-019
 2021-013
 2021-013
+2021-032
+2021-032
+2021-032
+2021-032
+2021-032
+2021-032
 
 170.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 3
+Art. 2
 Art. 2 Abs. 1
 Art. 2 Abs. 1, a), 1.
 Art. 2 Abs. 1, a), 2.
 Art. 2 Abs. 1, a), 3.
 Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, c)
+Art. 3
 Art. 3 Abs. 1
+Art. 4
 Art. 4 Abs. 1
+Art. 5
 Art. 7
 Art. 10 Abs. 1
 Art. 10 Abs. 2
@@ -1016,20 +1021,26 @@ Art. 64a
 Art. 72
 Art. 72 Abs. 2
 Anhang 1
+Anhang 1
 
 Beschluss
 08.12.2005
+16.02.2021
+13.01.2015
+13.01.2015
+13.01.2015
+16.02.2021
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
+16.02.2021
 13.01.2015
+16.02.2021
 13.01.2015
-13.01.2015
-13.01.2015
-13.01.2015
+16.02.2021
 18.04.2012
 18.04.2012
 18.04.2012
@@ -1056,20 +1067,26 @@ Beschluss
 18.04.2012
 18.04.2012
 13.01.2015
+16.02.2021
 
 Inkrafttreten
 01.08.2006
+01.10.2021
+01.01.2016
+01.01.2016
+01.01.2016
+01.10.2021
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.10.2021
 01.01.2016
+01.10.2021
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.10.2021
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1096,20 +1113,26 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.01.2016
+01.10.2021
 
 Änderung
 Erstfassung
+aufgehoben
 geändert
 eingefügt
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
+aufgehoben
 geändert
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -1136,19 +1159,25 @@ eingefügt
 Titel geändert
 eingefügt
 eingefügt
+aufgehoben
 
 AGS Fundstelle
+2021-032
+2015-005
+2015-005
+2015-005
+2021-032
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
 2015-005
+2021-032
 2015-005
+2021-032
 2015-005
-2015-005
-2015-005
-2015-005
+2021-032
 2016-019
 2006, 4571
 2016-001
@@ -1158,111 +1187,6 @@ AGS Fundstelle
 2021-013
 2021-013
 2015-005
+2021-032
 
 19
-
-170.100-A1
-
-Anhang 1: Art. 1 Abs. 2
-(Stand 1. Januar 2021)
-
-Die Gemeinden sind wie folgt den Wahlkreisen zugeordnet1:
-Wahlkreis
-Alvaschein
-Avers
-Belfort
-Bergün
-Bregaglia
-Brusio
-Calanca
-Chur
-Churwalden
-Davos
-Disentis
-Domleschg
-Fünf Dörfer
-Ilanz
-Jenaz
-Klosters
-Küblis
-Lumnezia/Lugnez
-Luzein
-Maienfeld
-Mesocco
-Oberengadin
-
-Poschiavo
-Ramosch
-1
-
-Gemeinden
-Albula/Alvra, Vaz/Obervaz
-Avers
-Lantsch/Lenz, Schmitten
-Bergün Filisur
-Bregaglia
-Brusio
-Buseno, Calanca, Castaneda, Rossa, Sta.
-Maria i.C.
-Chur
-Churwalden, Tschiertschen-Praden
-Davos
-Disentis/Mustér, Medel (Lucmagn),
-Sumvitg, Trun, Tujetsch
-Domleschg, Fürstenau, Rothenbrunnen,
-Scharans, Sils i.D.
-Landquart, Trimmis, Untervaz, Zizers
-Falera, Ilanz/Glion, Laax, Obersaxen
-Mundaun, Sagogn, Schluein
-Fideris, Furna, Jenaz
-Klosters
-Conters i.P., Küblis
-Lumnezia, Vals
-Luzein
-Fläsch, Jenins, Maienfeld, Malans
-Lostallo, Mesocco, Soazza
-Bever, Celerina/Schlarigna, Madulain,
-Pontresina, La Punt Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
-Silvaplana, Zuoz
-Poschiavo
-Samnaun, Valsot
-
-Der Stand und die Bezeichnungen der Gemeinden werden jährlich den Gemeindezusammenschlüssen entsprechend formlos angepasst.
-
-1
-
-170.100-A1
-Rhäzüns
-Rheinwald
-Roveredo
-Ruis
-Safien
-Schams
-Schanfigg
-Schiers
-Seewis
-Suot Tasna
-Sur Tasna
-Surses
-Thusis
-Trins
-Val Müstair
-
-2
-
-Bonaduz, Domat/Ems, Rhäzüns
-Rheinwald, Sufers
-Cama, Grono, Roveredo, San Vittore
-Breil/Brigels
-Safiental
-Andeer, Ferrera, Muntogna da Schons,
-Rongellen, Zillis-Reischen
-Arosa
-Grüsch, Schiers
-Seewis
-Scuol
-Zernez
-Surses
-Cazis, Flerden, Masein, Thusis, Tschappina, Urmein
-Felsberg, Flims, Tamins, Trin
-Val Müstair
