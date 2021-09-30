@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20210701-it-xml-2.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20211001/it/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sull’assicurazione obbligatoria contro <br>la disoccupazione e l’indennità per insolvenza
 
-(Ordinanza sull’assicurazione contro la disoccupazione, OADI[^1])
+(Ordinanza sull’assicurazione contro la disoccupazione, OADI**[^1]**)
 
-del 31 agosto 1983 (Stato 1° luglio 2021)
+del 31 agosto 1983 (Stato 1° ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1912,7 +1912,7 @@ Allegato
 [^152]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 1° lug. 2003 (RU 2003 1828).
 [^153]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
 [^154]: Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 2000 174).
-[^155]: Abrogati dal n. I dell’O del 26 ago. 2020, con effetto dal 1° set. 2020 al 30 set. 2021 (RU 2020 3611 6449; 2021 169, 382).
+[^155]: Abrogati dal n. I dell’O del 26 ago. 2020, con effetto dal 1° set. 2020 al 31 dic. 2021 (RU 2020 3611 6449; 2021 169, 382, 593).
 [^156]: Introdotto dal n. I dell’O del 25 apr. 1985 (RU 1985 648). Abrogato dal n. I dell’O del 24 nov. 1999, con effetto dal 1° gen. 2000 (RU 2000 174).
 [^157]: Introdotto dal n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3071).
 [^158]: Introdotto dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).
@@ -1932,7 +1932,7 @@ Allegato
 [^172]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 339).
 [^173]: Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
 [^174]: Abrogato dal n. I dell’O dell’11 dic. 1995, con effetto dal 1° gen. 1996 (RU 1996 295).
-[^175]: Nuovo testo gisuta il n. I dell’O del 26 ago. 2020, in vigore dal 1° set. 2020 al 30 set. 2021 (RU 2020 3611 6449; 2021 169, 382).
+[^175]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° set. 2020 al 31 dic. 2021 (RU 2020 3611 6449; 2021 169, 382, 593).
 [^176]: Abrogato dal n. I dell’O del 26 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 339).
 [^177]: Nuovo testo giusta il n. I dell’O dell’11 dic. 1995, in vigore dal 1° gen. 1996 (RU 1996 295).
 [^178]: Introdotta dal n. I dell’O del 25 apr. 1985, in vigore dal 1° lug. 1985 (RU 1985 648).

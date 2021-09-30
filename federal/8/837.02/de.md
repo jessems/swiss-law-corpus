@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20210701-de-xml-2.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20211001/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die obligatorische Arbeitslosenversicherung <br>und die Ins
 
 (Arbeitslosenversicherungsverordnung, AVIV)
 
-vom 31. August 1983 (Stand am 1. Juli 2021)
+vom 31. August 1983 (Stand am 1. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1903,7 +1903,7 @@ Anhang
 [^147]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 1828).
 [^148]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 [^149]: Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 174).
-[^150]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung vom 1. Sept. 2020 bis zum 30. Sept. 2021 (AS 2020 3611, 6449; 2021 169, 382).
+[^150]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3611, 6449; 2021 169, 382, 593).
 [^151]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000 (AS 2000 174).
 [^152]: Eingefügt durch Ziff. I der V vom 6. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3071).
 [^153]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
@@ -1923,7 +1923,7 @@ Anhang
 [^167]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^168]: Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992 (AS 1991 2132).
 [^169]: Aufgehoben durch Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
-[^170]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 30. Sept. 2021 (AS 2020 3611, 6449; 2021 169, 382).
+[^170]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3611, 6449; 2021 169, 382, 593).
 [^171]: Aufgehoben durch Ziff. I der V vom 26. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 339).
 [^172]: Fassung gemäss Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996 (AS 1996 295).
 [^173]: Eingefügt durch Ziff. I der V vom 25. April 1985, in Kraft seit 1. Juli 1985 (AS 1985 648).
