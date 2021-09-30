@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.22"
 title: "Geschäftsordnung des Kirchenrates"
 lang: "de"
-version: "2020-11-01"
-source: "https://zh.odat.ch/cc/181.22-111.html"
+version: "2021-10-01"
+source: "https://zh.odat.ch/cc/181.22-114.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23123"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -94,9 +94,9 @@ Der Kirchenrat kann beschliessen, wenn mindestens vier Mitglieder anwesend sind.
 
 <sup>2</sup> Die Geschäftsplanung stellt sicher, dass der Kirchenrat seine Geschäfte entsprechend ihrer Bedeutung und Dringlichkeit behandeln kann. Sie umfasst die wichtigsten Geschäfte und Themenschwerpunkte und erstreckt sich über ein Semester oder ein Kalenderjahr.
 
-###### § 11 Leitungskonvent
+###### § 11[^5] Geschäftsleitung
 
-Der Kirchenrat zieht nach Bedarf und in Absprache mit der Kirchenratsschreiberin oder dem Kirchenratsschreiber den Leitungskonvent in seine Beratungen bei.
+Der Kirchenrat zieht nach Bedarf und in Absprache mit der Kirchenratsschreiberin oder dem Kirchenratsschreiber die Geschäftsleitung in seine Beratungen bei.
 
 ###### § 12 Offenlegung von Interessenbindungen
 
@@ -107,7 +107,7 @@ Der Kirchenrat zieht nach Bedarf und in Absprache mit der Kirchenratsschreiberin
 
 <sup>2</sup> Die Kirchenratskanzlei veröffentlicht die Angaben.
 
-# B. Sitzungen
+# B. Sitzngen
 
 ###### § 13 Einberufung
 
@@ -252,7 +252,7 @@ In jeder Sitzung findet eine Umfrage statt. Sie dient der gegenseitigen Informat
 - a. die genaue Bezeichnung aller Geschäfte,
 - b. Beschlüsse gemäss § 27, Minderheitsanträge gemäss § 26, Zirkularbeschlüsse gemäss § 30 und Präsidialverfügungen gemäss § 31, je mit den entsprechenden Erwägungen,
 - c. zu jedem Beschluss und jeder Präsidialverfügung die Feststellung, ob
-  - 1. der Informationszugang gemäss dem Gesetz über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^5] ohne Weiteres gewährt werden kann,
+  - 1. der Informationszugang gemäss dem Gesetz über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^6] ohne Weiteres gewährt werden kann,
 - 2. der Kirchenrat die Öffentlichkeit informiert,
   - d. die wesentlichen Ergebnisse von Aussprachen,
   - e. die Informationen aus der Umfrage.
@@ -322,20 +322,19 @@ In jeder Sitzung findet eine Umfrage statt. Sie dient der gegenseitigen Informat
 
 <sup>1</sup> Die Kirchenratsschreiberin oder der Kirchenratsschreiber leitet die Gesamtkirchlichen Dienste unter Beachtung der Grundsätze einer zeitgemässen Verwaltungsführung und insbesondere des Grundsatzes der Übereinstimmung von Aufgaben, Zuständigkeiten und Verantwortung. Sie oder er leitet, steuert und koordiniert die Tätigkeiten der Gesamtkirchlichen Dienste und fördert deren Leistungs- und Erneuerungsfähigkeit.
 
-<sup>2</sup> Die Kirchenratsschreiberin oder der Kirchenratsschreiber
+<sup>2</sup> Die Kirchenratsschreiberin oder der Kirchenratsschreiber[^5]
 
 - a. unterstützt den Kirchenrat und dessen Mitglieder in der Wahrnehmung der Aufgaben,
 - b. vollzieht die Beschlüsse des Kirchenrates,
 - c. gewährleistet den Informationsfluss zwischen dem Kirchenrat und den Gesamtkirchlichen Diensten,
 - d. entscheidet über die Zuteilung von Geschäften innerhalb der Gesamtkirchlichen Dienste,
 - e. regelt unter Vorbehalt der Befugnisse des Kirchenrates die organisatorischen und administrativen Belange der Gesamtkirchlichen Dienste,
-- f. leitet die Sitzungen des Leitungskonvents,
-- g. legt für die Sitzungen des Leitungskonvents die Geschäfte und deren Reihenfolge fest,
-- h. sorgt dafür, dass der Leitungskonvent seine Aufgaben rechtzeitig, zweckmässig und koordiniert an die Hand nimmt und abschliesst,
+- f. leitet die Sitzungen der Geschäftsleitung,
+- g. legt für die Sitzungen der Geschäftsleitung die Geschäfte und deren Reihenfolge fest,
+- h. sorgt dafür, dass die Geschäftsleitung ihre Aufgaben rechtzeitig, zweckmässig und koordiniert an die Hand nimmt und abschliesst,
 - i. leitet die Stabsdienste,
 - j. schlichtet in strittigen Fragen zwischen den Stabsdiensten und den Abteilungen sowie zwischen den Abteilungen untereinander,
-- k. leitet das Sekretariat der Kirchensynode,
-- l. nimmt die weiteren gemäss dieser Verordnung und vom Kirchenrat zugewiesenen Aufgaben wahr.
+- k. nimmt die weiteren gemäss dieser Verordnung und vom Kirchenrat zugewiesenen Aufgaben wahr.
 
 ###### § 41 Erlass von Verfügungen
 
@@ -343,11 +342,11 @@ In jeder Sitzung findet eine Umfrage statt. Sie dient der gegenseitigen Informat
 
 <sup>2</sup> Überträgt der Kirchenrat der Kirchenratsschreiberin oder dem Kirchenratsschreiber gemäss Art. 223 Abs. 1 KO selbstständige Entscheidungsbefugnisse, entscheidet sie oder er im eigenen Namen.
 
-<sup>3</sup> Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers werden in das Protokoll des Leitungskonvents aufgenommen.
+<sup>3</sup> Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers werden in das Protokoll der Geschäftsleitung aufgenommen.[^5]
 
 <sup>4</sup> Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers werden durch Protokollauszug und ausnahmsweise durch besondere Mitteilung eröffnet. Sie tragen den Namen der zuständigen Person der Kirchenratskanzlei und werden von dieser unterzeichnet.
 
-<sup>5</sup> Gegen Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers kann Neubeurteilung beim Kirchenrat verlangt werden. Das Verfahren richtet sich nach den Bestimmungen des Gemeindegesetzes vom 20. April 2015[^6] über die Neubeurteilung.
+<sup>5</sup> Gegen Verfügungen der Kirchenratsschreiberin oder des Kirchenratsschreibers kann Neubeurteilung beim Kirchenrat verlangt werden. Das Verfahren richtet sich nach den Bestimmungen des Gemeindegesetzes vom 20. April 2015[^7] über die Neubeurteilung.
 
 # F. Ausschüsse und Kommissionen
 
@@ -407,7 +406,7 @@ Die Befugnis der Kirchenratspräsidentin oder des Kirchenratspräsidenten, der M
 
 - a. der Erfassung und Behandlung der beim Kirchenrat und bei den Gesamtkirchlichen Dienste eingegangenen Geschäfte,
 - b. der Führung einer Geschäftskontrolle,
-- c. der Abwicklung der Geschäfte des Kirchenrates, der Kirchenratsschreiberin oder des Kirchenratsschreibers, des Leitungskonvents und der Gesamtkirchlichen Dienste sowie der Kirchensynode.
+- c. [^5] der Abwicklung der Geschäfte des Kirchenrates, der Kirchenratsschreiberin oder des Kirchenratsschreibers, der Geschäftsleitung und der Gesamtkirchlichen Dienste sowie der Kirchensynode.
 
 <sup>3</sup> Die Kirchenratsschreiberin oder der Kirchenratsschreiber regelt den Zugriff auf das Geschäftsverwaltungssystem, den Prozess der Datenaufbewahrung und in Absprache mit dem Staatsarchiv die langfristige Archivierung der Daten.
 
@@ -422,15 +421,15 @@ Ausschüsse und Kommissionen des Kirchenrates, die im Zeitpunkt des Inkrafttrete
 # Selbstständige Verfügungsbefugnisse der Kirchenratsschreiberin oder des Kirchenratsschreibers gemäss § 41 Abs. 1
 
 - 1. Erlass von Grundsätzen für die Personalführung in den Gesamtkirchlichen Diensten.
-- 2. Entscheid über die Anstellung der Pfarrerinnen und Pfarrern in Institutionen sowie der Angestellten der Gesamtkirchlichen Dienste in den vom Kirchenrat bezeichneten Funktionen gemäss Einreihungsplan (§ 18 Abs. 1 Personalverordnung[^7]).
+- 2. Entscheid über die Anstellung der Pfarrerinnen und Pfarrern in Institutionen sowie der Angestellten der Gesamtkirchlichen Dienste in den vom Kirchenrat bezeichneten Funktionen gemäss Einreihungsplan (§ 18 Abs. 1 Personalverordnung[^8]).
 - 3. Anstellung von gewählten Pfarrerinnen und Pfarrern durch Verfügung nach rechtskräftig erfolgter Wahl (§ 18 Abs. 2 Personalverordnung).
-- 4. Entscheid über die Gewährung individueller Lohnerhöhungen für Angestellte der Gesamtkirchlichen Dienste in den vom Kirchenrat bezeichneten Funktionen (§§ 49 ff. Vollzugsverordnung zur Personalverordnung[^8]), unter einmal jährlicher Information des Kirchenrates über die gewährten individuellen Lohnerhöhungen und die dabei berücksichtigten Pfarrerinnen, Pfarrer und Angestellten.
+- 4. Entscheid über die Gewährung individueller Lohnerhöhungen für Angestellte der Gesamtkirchlichen Dienste in den vom Kirchenrat bezeichneten Funktionen (§§ 49 ff. Vollzugsverordnung zur Personalverordnung[^9]), unter einmal jährlicher Information des Kirchenrates über die gewährten individuellen Lohnerhöhungen und die dabei berücksichtigten Pfarrerinnen, Pfarrer und Angestellten.
 - 5. Entscheid über die Gewährung von Funktionszulagen, Einmalzulagen und Leistungsprämien (§§ 64 und 65 Vollzugsverordnung zur Personalverordnung), unter einmal jährlicher Information des Kirchenrates über die gewährten Funktionszulagen, Einmalzulagen und Leistungsprämien und die dabei berücksichtigten Pfarrerinnen, Pfarrer und Angestellten.
 - 6. Entscheid über die Wiederbesetzung freier Stellen in den Pfarrämtern in Institutionen und in den Gesamtkirchlichen Diensten.
 - 7. Entscheid über die Beendigung des Arbeitsverhältnisses von Pfarrerinnen und Pfarrern in Institutionen sowie von Angestellten der Gesamtkirchlichen Dienste in den vom Kirchenrat bezeichneten Funktionen gemäss Einreihungsplan (§§ 26 ff. Personalverordnung).
 - 8. Entscheid über die Gewährung eines Weiterbildungsurlaubs (§ 80 Personalverordnung).
 - 9. Erteilung der Wählbarkeit für Pfarrerinnen und Pfarrer (Art. 129 KO).
-- 10. Entscheid über die Zulassung zum Kolloquium (§ 37 Verordnung über das Pfarramt in der Landeskirche[^9]).
+- 10. Entscheid über die Zulassung zum Kolloquium (§ 37 Verordnung über das Pfarramt in der Landeskirche[^10]).
 - 11. Abordnung von Stellvertreterinnen und Stellvertretern (Art. 121 KO).
 - 12. Bewilligung von Nebenbeschäftigungen und der Übernahme von öffentlichen Ämtern einschliesslich des Entscheids über den Ausgleich von beanspruchter Arbeitszeit und über die Ablieferung von Einkünften (§§ 93 ff. Personalverordnung).
 - 13. Befreiung von Pfarrerinnen und Pfarrern von der Wohnsitzpflicht für längstens sechs Monate (Art. 122 Abs. 3 KO).
@@ -466,8 +465,9 @@ Ausschüsse und Kommissionen des Kirchenrates, die im Zeitpunkt des Inkrafttrete
 [^2]: Inkrafttreten: 1. November 2020.
 [^3]: LS 181.10.
 [^4]: LS 175.2.
-[^5]: LS 170.4.
-[^6]: LS 131.1.
-[^7]: LS 181.40.
-[^8]: LS 181.401.
-[^9]: LS 181.402.
+[^5]: Fassung gemäss B vom 16. Juni 2021 (OS 76, 283; ABl 2021-06-25). In Kraft seit 1. Oktober 2021.
+[^6]: LS 170.4.
+[^7]: LS 131.1.
+[^8]: LS 181.40.
+[^9]: LS 181.401.
+[^10]: LS 181.402.
