@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207811/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. August 2021)
+vom 4. Januar 2011 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -320,8 +320,8 @@ Vollzugsbeginn
 2019-002
 2019-020
 2019-036
-2019-048
 2019-047
+2019-048
 2020-017
 2020-028
 2020-054
@@ -406,6 +406,7 @@ Anhang 6
 Anhang 6
 Anhang 6
 Anhang 6
+Anhang 6
 Anhang 7
 Anhang 7
 Anhang 7
@@ -414,6 +415,7 @@ Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
+Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
@@ -436,6 +438,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -468,20 +472,7 @@ nGS-Fundstelle
 2018-001
 2019-102
 2020-097
-2013-016
-2016-055
-2017-008
-2018-001
-2019-036
-2020-004
-2020-043
-2020-080
-2017-017
-2018-001
-2019-089
-2020-042
-2021-042
-2021-046
+2021-066
 
 Erlassdatum
 08.12.2020
@@ -499,20 +490,7 @@ Erlassdatum
 05.12.2017
 10.12.2019
 10.11.2020
-08.10.2013
-17.05.2016
-22.11.2016
-05.12.2017
-16.04.2019
-07.01.2020
-26.05.2020
-13.10.2020
-13.12.2016
-05.12.2017
-03.12.2019
-19.05.2020
-11.05.2021
-01.06.2021
+29.06.2021
 
 Vollzugsbeginn
 01.01.2021
@@ -530,6 +508,40 @@ Vollzugsbeginn
 01.01.2018
 01.02.2020
 01.01.2021
+01.10.2021
+
+2013-016
+2016-055
+2017-008
+2018-001
+2019-036
+2020-004
+2020-043
+2020-080
+2017-017
+2018-001
+2019-089
+2020-042
+2021-042
+2021-046
+2021-077
+
+08.10.2013
+17.05.2016
+22.11.2016
+05.12.2017
+16.04.2019
+07.01.2020
+26.05.2020
+13.10.2020
+13.12.2016
+05.12.2017
+03.12.2019
+19.05.2020
+11.05.2021
+01.06.2021
+28.09.2021
+
 01.11.2013
 01.06.2016
 01.01.2017
@@ -544,12 +556,38 @@ Vollzugsbeginn
 01.06.2020
 01.06.2021
 02.06.2021
+01.10.2021
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+04.01.2011
+11.06.2013
+08.10.2013
+03.12.2013
+09.12.2014
+09.12.2014
+27.01.2015
+
+Vollzugsbeginn
+01.02.2011
+01.07.2013
+01.11.2013
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+
+Bestimmung
+Erlass
+Anhang 3
+Anhang 7
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 5
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -565,51 +603,14 @@ nGS-Fundstelle
 2015-042
 2015-041
 2015-019
-2015-020
-2016-001
-2016-025
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-04.01.2011
-11.06.2013
-08.10.2013
-03.12.2013
-09.12.2014
-09.12.2014
-27.01.2015
-03.02.2015
-08.12.2015
-15.12.2015
-
-Vollzugsbeginn
-01.02.2011
-01.07.2013
-01.11.2013
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2016
-
-Bestimmung
-Erlass
-Anhang 3
-Anhang 7
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 5
-Anhang 4
-Anhang 2
-Anhang 3
 
 5
 
 141.41
 Erlassdatum
+03.02.2015
+08.12.2015
+15.12.2015
 19.04.2016
 17.05.2016
 17.05.2016
@@ -627,6 +628,9 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.01.2015
+01.01.2016
+01.01.2016
 01.05.2016
 01.06.2016
 01.06.2016
@@ -644,6 +648,9 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 4
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 5
 Anhang 7
@@ -693,9 +700,6 @@ Art. 6
 10.12.2019
 07.01.2020
 24.03.2020
-04.04.2020
-05.05.2020
-05.05.2020
 
 01.01.2018
 01.01.2018
@@ -718,9 +722,6 @@ Art. 6
 01.02.2020
 01.01.2020
 01.06.2020
-08.04.2020
-01.06.2020
-16.03.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -743,9 +744,6 @@ Anhang 8
 Anhang 6
 Anhang 7
 Anhang 3
-Anhang 5
-Anhang 1
-Anhang 3
 
 6
 
@@ -761,6 +759,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
 geändert
 geändert
@@ -770,9 +771,6 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -794,6 +792,9 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2015-020
+2016-001
+2016-025
 2016-056
 2016-055
 2016-055
@@ -827,18 +828,18 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-048
 2019-047
+2019-048
 2019-089
 2019-102
 2020-004
 2020-017
-2020-020
-2020-030
-2020-028
 
 141.41
 Erlassdatum
+04.04.2020
+05.05.2020
+05.05.2020
 19.05.2020
 26.05.2020
 23.06.2020
@@ -853,9 +854,12 @@ Erlassdatum
 01.06.2021
 15.06.2021
 15.06.2021
-06.07.2021
+29.06.2021
 
 Vollzugsbeginn
+08.04.2020
+01.06.2020
+16.03.2020
 01.06.2020
 01.07.2020
 17.03.2020
@@ -870,9 +874,12 @@ Vollzugsbeginn
 02.06.2021
 01.07.2021
 21.06.2021
-01.08.2021
+01.10.2021
 
 Bestimmung
+Anhang 5
+Anhang 1
+Anhang 3
 Anhang 8
 Anhang 7
 Anhang 3
@@ -887,7 +894,16 @@ Anhang 8
 Anhang 8
 Anhang 2
 Anhang 3
+Anhang 6
+
+06.07.2021
+28.09.2021
+
+01.08.2021
+01.10.2021
+
 Anhang 5
+Anhang 8
 
 Änderungstyp
 Inhalt geändert
@@ -905,8 +921,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-020
+2020-030
+2020-028
 2020-042
 2020-043
 2020-054
@@ -921,7 +945,9 @@ nGS-Fundstelle
 2021-046
 2021-050
 2021-049
+2021-066
 2021-068
+2021-077
 
 7
 
@@ -5698,12 +5724,12 @@ oder Sachbearbeiter Personalamt
 Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
 des Staatsverwaltungsgesetzes vom 16. Juni 19941
-Baudepartement (BD)
+Bau- und Umweltdepartement (BUD)2
 Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
-
-Nr.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -5713,9 +5739,11 @@ Umschreibung
 
 Grundlage
 
-BD.A.01
+BUD.A.01
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Unterzeichnung von
 Grundbuchgeschäften beim Vollzug
@@ -5732,9 +5760,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.02
+BUD.A.02
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Unterzeichnung von
 Grundbuchgeschäften beim Vollzug
@@ -5749,9 +5779,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.03
+BUD.A.03
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Unterzeichnung von
 Grundbuchgeschäften beim Vollzug
@@ -5767,9 +5799,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.04
+BUD.A.04
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Unterzeichnung von
 Grundbuchgeschäften beim Vollzug
@@ -5789,9 +5823,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.05
+BUD.A.05
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Unterzeichnung von
 Grundbuchgeschäften beim Vollzug
@@ -5809,9 +5845,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.06
+BUD.A.06
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Verfügungen
 und Festsetzungen
@@ -5830,8 +5868,10 @@ Wohnbauförderung
 des Generalsekretariats
 
 1
-
 sGS 140.1.
+2	Geändert durch Abschnitt II Ziff. 2 des XV. Nachtrag zum Geschäftsreglement der Regierung
+und der Staatskanzlei vom 29. Juni 2021, nGS 2021-066 (sGS 141.3), im ganzen Anhang
+«Baudepartement» durch «Bau- und Umweltdepartement» ersetzt.
 
 141.41
 Angelegenheit
@@ -5848,9 +5888,11 @@ Umschreibung
 
 Grundlage
 
-BD.A.07
+BUD.A.07
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Verfügungen
 und Festsetzungen
@@ -5866,9 +5908,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.08
+BUD.A.08
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Verfügungen
 und Festsetzungen
@@ -5885,9 +5929,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.09
+BUD.A.09
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Verfügungen
 und Festsetzungen
@@ -5908,9 +5954,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.10
+BUD.A.10
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Verfügungen
 und Festsetzungen
@@ -5929,9 +5977,11 @@ der Abteilung
 Wohnbauförderung
 des Generalsekretariats
 
-BD.A.11
+BUD.A.11
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Entscheid über
 Konzessionen
@@ -5950,7 +6000,7 @@ Leiter des Amtes
 für Raumentwicklung und
 Geoinformation
 
-BD.A.122
+BUD.A.123
 
 …
 
@@ -5960,7 +6010,7 @@ BD.A.122
 
 …
 
-BD.A.132
+BUD.A.133
 
 …
 
@@ -5970,9 +6020,11 @@ BD.A.132
 
 …
 
-BD.A.143
+BUD.A.144
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Einreichung von
 Baugesuchen sowie
@@ -5984,8 +6036,8 @@ Grundeigentum im
 Immobilienportfolio
 Hochbauten
 
-2
 3
+4
 
 Kantonsbaumeisterin oder
 Kantonsbaumeister
@@ -6002,15 +6054,9 @@ Nr.
 
 Umschreibung
 
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-BD.A.14.014
-
-Baudepartement
+BUD.A.14.015 Bau- und
+Umwelt­
+departement
 
 Einreichung von
 Baugesuchen sowie
@@ -6022,15 +6068,28 @@ Grundeigentum im
 Immobilienportfolio
 Strassen
 
-BD.A.155
+BUD.A.156
 
 …
 
 …
 
-BD.A.15.014
+Grundlage
 
-Baudepartement
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Kantonsingenieurin oder
+Kantonsingenieur
+
+…
+
+…
+
+BUD.A.15.015 Bau- und
+Umwelt­
+departement
 
 Abschluss von Mietund Pachtverträgen
 mit Dritten zur
@@ -6048,9 +6107,7 @@ der Dienststelle
 Grundstück­
 geschäfte
 
-BD.A.166
-
-Baudepartement
+BUD.A.167
 
 Erhebung und Rückzug von Rechtsmitteln
 bei Baubewilligungsverfahren von Dritten,
@@ -6065,16 +6122,13 @@ betroffen sind
 Kantonsbaumeisterin oder
 Kantonsbaumeister
 
-4
 5
 6
+7
 
-Kantonsingenieurin oder
-Kantonsingenieur
-
-…
-
-…
+Bau- und
+Umwelt­
+departement
 
 Eingefügt durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
 Aufgehoben durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
@@ -6095,9 +6149,9 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BD.A.16.017
-
-Baudepartement
+BUD.A.16.018 Bau- und
+Umwelt­
+departement
 
 Erhebung und
 Rückzug von
@@ -6112,7 +6166,7 @@ verbundene kantonale
 Interessen betroffen
 sind
 
-BD.A.178
+BUD.A.179
 
 …
 
@@ -6122,7 +6176,7 @@ BD.A.178
 
 …
 
-BD.A.188
+BUD.A.189
 
 …
 
@@ -6132,9 +6186,11 @@ BD.A.188
 
 …
 
-BD.A.199
+BUD.A.1910
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Abschluss und
 Vollzug der
@@ -6144,15 +6200,17 @@ und die Departemente im Bereich
 des Finanz- und
 Verwaltungsvermögens
 
-BD.A.208
+BUD.A.209
 
 …
 
 …
 
-BD.A.21
+BUD.A.21
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Erhebung und Rückzug von Straf- und
 Zivilklagen über
@@ -6161,9 +6219,11 @@ usw. im Zusammenhang mit kantonalen
 Hochbauten sowie
 Kantonsstrassen
 
-BD.A.22
+BUD.A.22
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Persönliche Anzeige
 nach Strassengesetz
@@ -6175,9 +6235,11 @@ Kantonsingenieurin
 oder
 Kantonsingenieur
 
-BD.A.23
+BUD.A.23
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Genehmigung der
 Teilstrassenpläne
@@ -6189,9 +6251,9 @@ Leiterin oder Leiter
 des Rechtsdienstes
 des Tiefbauamtes
 
-7
 8
 9
+10
 
 Kantonsingenieurin oder
 Kantonsingenieur
@@ -6229,9 +6291,11 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BD.A.2410
+BUD.A.2411
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Landerwerb
 und Abschluss der
@@ -6245,9 +6309,11 @@ Hydrometrie des
 Amtes für Wasser
 und Energie
 
-BD.A.25 11
+BUD.A.25 12
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Abschluss von
 Verträgen für
@@ -6261,7 +6327,7 @@ der Dienststelle
 Grundstückgeschäfte im
 Tiefbauamt
 
-BD.A.2612
+BUD.A.2613
 
 …
 
@@ -6271,9 +6337,11 @@ BD.A.2612
 
 …
 
-BD.A.2710
+BUD.A.2711
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Persönliche Anzeige
 nach Wasserbaugesetz
@@ -6285,9 +6353,11 @@ Leiterin oder Leiter
 des Amtes für
 Wasser und Energie
 
-BD.A.2813
+BUD.A.2814
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Genehmigung der
 wasserbaulichen
@@ -6303,7 +6373,9 @@ und Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.28.0114 Baudepartement
+BUD.A.28.0115 Bau- und
+Umwelt­
+departement
 
 Entscheid über Einsprachen bei Vorhaben an kantonalen
 Gewässern
@@ -6315,7 +6387,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.2910
+BUD.A.2911
 
 Bewilligungen für
 den Materialbezug
@@ -6332,13 +6404,15 @@ Leiter der Abteilung Wasserbau des
 Amtes für Wasser
 und Energie
 
-10
 11
 12
 13
 14
+15
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
@@ -6361,7 +6435,9 @@ Umschreibung
 
 Grundlage
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Genehmigung
 von Vereinbarungen
@@ -6380,7 +6456,9 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.30.0116 Baudepartement
+BUD.A.30.0117 Bau- und
+Umwelt­
+departement
 
 Genehmigung von
 Vereinbarungen
@@ -6402,9 +6480,11 @@ oder Leiter des
 Rechtsdienstes des
 Amtes für Umwelt
 
-BD.A.3115
+BUD.A.3116
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Genehmigung
 des generellen
@@ -6419,9 +6499,11 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.3215
+BUD.A.3216
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Genehmigung von
 Vereinbarungen
@@ -6441,9 +6523,11 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.A.3315
+BUD.A.3316
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Einteilung der
 Gewässerschutzbereiche
@@ -6457,9 +6541,11 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.3415
+BUD.A.3416
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Genehmigung
 des Umgrenzungsplans mit den
@@ -6475,10 +6561,10 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.3015
+BUD.A.3016
 
-15
 16
+17
 
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
@@ -6498,9 +6584,11 @@ Umschreibung
 
 Grundlage
 
-BD.A.3517
+BUD.A.3518
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Vollzug der
 gewässerschutzrechtlichen
@@ -6515,9 +6603,11 @@ Vollzugsgesetz zur
 eidgenössischen
 Gewässerschutzgesetzgebung
 
-BD.A.3618
+BUD.A.3619
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Fortleitung
 von Quell- oder
@@ -6530,9 +6620,11 @@ für Wasser und
 nutzung
 Energie
 
-BD.A.3718
+BUD.A.3719
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Verleihung von
 Wassernutzungsrechten
@@ -6543,9 +6635,11 @@ für Wasser und
 nutzung
 Energie
 
-BD.A.3818
+BUD.A.3819
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Verfügung
 über die gemeinsame Nutzung
@@ -6560,9 +6654,11 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.3918
+BUD.A.3919
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Zustimmung
 zur Übertragung
@@ -6577,9 +6673,11 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.4018
+BUD.A.4019
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Anerkennung von
 ohne Verleihung
@@ -6595,9 +6693,11 @@ Leiter des Amtes
 für Wasser und
 Energie
 
-BD.A.4118
+BUD.A.4119
 
-Baudepartement
+Bau- und
+Umwelt­
+departement
 
 Ausübung
 der Rechte eines
@@ -6621,8 +6721,8 @@ sowie Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-17
 18
+19
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
@@ -6650,7 +6750,9 @@ Umschreibung
 
 Grundlage
 
-BD.A.41.0119 Baudepartement
+BUD.A.41.0120 Bau- und
+Umwelt­
+departement
 
 Herausgabe
 amtlicher Akten
@@ -6669,7 +6771,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.01.0120 Amt für Raumentwicklung
+BUD.B.01.0121 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen über
@@ -6688,7 +6790,7 @@ Leiterin oder
 Leiter Abteilung
 Ortsplanung
 
-BD.B.01.0220 Amt für Raumentwicklung
+BUD.B.01.0221 Amt für Raumentwicklung
 und Geoinformation
 
 Verfügungen
@@ -6705,9 +6807,8 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
-BD.B.01.02.01 Amt für Raum20
-entwicklung
-und Geo­information
+BUD.B.
+01.02.0121
 
 Verfügungen über
 Ausnahmebewilligungen betreffend
@@ -6725,8 +6826,6 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
-BD.B.01.03
-
 Verfügungen
 nach der Verordnung zum Gesetz
 über die amtliche
@@ -6741,11 +6840,14 @@ Kantonsgeometerin
 oder
 Kantonsgeometer
 
-19
-20
-
 Amt für Raumentwicklung
+und Geo­information
+
+BUD.B.01.03 Amt für Raumentwicklung
 und Geoinformation
+
+20
+21
 
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
@@ -6780,7 +6882,7 @@ für Raument­
 wicklung und
 Geoinforma­tion
 
-BD.B.01.0521 Amt für Raum- Vorprüfung
+BUD.B.01.0522 Amt für Raum- Vorprüfung
 kommunaler
 ent­wicklung
 Nutzungspläne
@@ -6794,7 +6896,7 @@ Baugesetz
 Kreisplanerin oder
 Kreisplaner
 
-BD.B.01.0621 Amt für Raum- Genehmigung
+BUD.B.01.0622 Amt für Raum- Genehmigung
 kommunaler
 entwicklung
 Nutzungspläne
@@ -6811,7 +6913,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0721 Amt für Raumentwicklung
+BUD.B.01.0722 Amt für Raumentwicklung
 und Geoinformation
 
 Rekursvernehmlassungen in Rechtsmittelverfahren
@@ -6830,7 +6932,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0821 Amt für Raumentwicklung
+BUD.B.01.0822 Amt für Raumentwicklung
 und Geoinformation
 
 Veranlagung und
@@ -6852,7 +6954,7 @@ für Raument-­
 wicklung und
 Geoinformation
 
-BD.B.01.0921 Amt für Raumentwicklung
+BUD.B.01.0922 Amt für Raumentwicklung
 und Geoinformation
 
 Zustimmungen zu
@@ -6872,10 +6974,10 @@ Leiterin oder Leiter
 der Abteilung
 Ortsplanung
 
-BD.B.01.0421 Amt für Raumentwicklung
+BUD.B.01.0422 Amt für Raumentwicklung
 und Geoinformation
 
-21
+22
 
 Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
@@ -6889,7 +6991,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BD.B.02.0122 …
+BUD.B.02.0123 …
 
 …
 
@@ -6897,7 +6999,7 @@ BD.B.02.0122 …
 
 …
 
-BD.B.02.0222
+BUD.B.02.0223 …
 
 …
 
@@ -6905,16 +7007,7 @@ BD.B.02.0222
 
 …
 
-…
-
-BD.B.02.0322
-
-…
-
-Zuständige
-Dienststelle
-
-Nr.
+BUD.B.02.0323 …
 
 …
 
@@ -6922,7 +7015,7 @@ Nr.
 
 …
 
-BD.B.02.0423 Tiefbauamt
+BUD.B.02.0424 Tiefbauamt
 
 Verfügungen nach
 dem Strassengesetz
@@ -6936,7 +7029,7 @@ Leiterin oder Leiter
 der Dienststelle
 Grundstückgeschäfte
 
-BD.B.03.0124 Amt für
+BUD.B.03.0125 Amt für
 Umwelt
 
 Verfügungen sowie
@@ -6957,7 +7050,7 @@ oder Sektionsleiter
 des Amtes für
 Umwelt
 
-BD.B.03.0224 Amt für
+BUD.B.03.0225 Amt für
 Umwelt
 
 Stellungnahmen
@@ -6979,7 +7072,7 @@ sowie Leiterin oder
 Leiter der Sektion
 UVP und Planbeurteilung
 
-BD.B.03.0325 Amt für
+BUD.B.03.0326 Amt für
 Umwelt
 
 Entscheid über
@@ -6997,10 +7090,15 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-22
+Nr.
+
 23
 24
 25
+26
+
+Zuständige
+Dienststelle
 
 Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch XVI. Nachtrag vom 10. November 2020, nGS 2020-097.
@@ -7022,7 +7120,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BD.B.04.0126 Amt für Wasser Verfügungen sowie
+BUD.B.04.0127 Amt für Wasser Verfügungen sowie
 und Energie
 Kontroll- und
 Abnahmeberichte
@@ -7040,7 +7138,7 @@ Abteilungsleiterin
 oder
 Abteilungsleiter
 
-BD.B.04.0227 Amt für Wasser Entscheid über
+BUD.B.04.0228 Amt für Wasser Entscheid über
 und Energie
 Einsprachen
 
@@ -7056,7 +7154,7 @@ Leiterin oder
 Leiter des Rechtsdienstes des Amtes
 für Umwelt
 
-BD.B.04.0326 Amt für Wasser Abschluss der
+BUD.B.04.0327 Amt für Wasser Abschluss der
 und Energie
 Verträge für das
 Rheinunternehmen
@@ -7068,7 +7166,7 @@ der Abteilung
 Rhein und
 Hydrometrie
 
-BD.B.04.0426 Amt für Wasser Sondernutzungs­
+BUD.B.04.0427 Amt für Wasser Sondernutzungs­
 und Energie
 bewilligungen für
 Bauten und Anlagen
@@ -7088,7 +7186,7 @@ Leiterin oder
 Leiter der Abteilung
 Wasserbau
 
-BD.B.04.0526 Amt für Wasser Bewilligungen für
+BUD.B.04.0527 Amt für Wasser Bewilligungen für
 und Energie
 den Materialbezug
 aus Oberflächen­
@@ -7107,7 +7205,7 @@ zur eidgenössischen
 Gewässerschutz­
 gesetzgebung
 
-BD.B.04.0628 Amt für Wasser Zustimmungen im
+BUD.B.04.0629 Amt für Wasser Zustimmungen im
 und Energie
 Zusammenhang mit
 Naturgefahren
@@ -7116,9 +7214,9 @@ Art. 7 der Ver­ordnung zum
 Planungs- und
 Baugesetz
 
-26
 27
 28
+29
 
 Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 Geändert durch XI. Nachtrag vom 10. Dezember 2019, nGS 2019-102.
@@ -8757,12 +8855,9 @@ oder Ausnahmen
 von der Test- und
 Quarantänepflicht
 
-Art. 8 Abs. 4 der
+Art. 9a Abs. 4 der
 eidgenössischen
-Covid-19-Verordnung Massnahmen
-im Bereich des
-internationalen
-Personenverkehrs
+Covid-19-Verordnung internationaler Personenverkehr
 
 Leiterin oder Leiter
 sowie juristische
@@ -8833,9 +8928,8 @@ beitende des
 kantonalen Labors
 
 11	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
-12	Eingefügt durch Abschnitt II des IV. Nachtrags zur VV zur eidg V über Massnahmen in der
-besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 1. Juni 2021, nGS 2021-046
-(sGS 313.2).
+12	
+Geändert durch Abschnitt II des Nachtrags zur VV zu den eidg Covid-19-Verordnungen besondere Lage und Massnahmen im Bereich des internationalen Personenverkehrs vom 28. September 2021, nGS 2021-077 (sGS 313.2).
 13 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
