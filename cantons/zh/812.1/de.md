@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://zh.odat.ch/cc/812.1-096.html"
+version: "2021-10-01"
+source: "https://zh.odat.ch/cc/812.1-114.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -259,34 +259,7 @@ Drogerien sind Ladengeschäfte, die Arzneimittel der Abgabekategorien D und E, M
 
 <sup>2</sup> Die Meldepflicht im Sinne von § 33 gilt sinngemäss.
 
-# 4. Abschnitt: Kantonale Ethikkommission
-
-###### § 35[^17] Aufgaben – a. Bewilligung von humanmedizinischen Forschungsprojekten
-
-Mit Bewilligung der Kantonalen Ethikkommission dürfen durchgeführt werden:
-
-- a. Forschungsprojekte gemäss dem Bundesgesetz vom 30. September 2011 über die Forschung am Menschen[^18],
-- b. Forschungsprojekte gemäss Bundesgesetz vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen[^19],
-- c. Forschungsprojekte gemäss Bundesgesetz vom 19. Dezember 2003 über die Forschung an embryonalen Stammzellen[^20],
-- d. Forschungsprojekte gemäss Heilmittelgesetz[^2].
-
-###### § 36 b. Beurteilungen
-
-<sup>1</sup> Die Gesundheitsdirektion kann die Kantonale Ethikkommission mit der Beurteilung weiterer medizinischer und ethischer Fragen im Bereiche des gesamten Gesundheitswesens beauftragen.
-
-<sup>2</sup> Die Kantonale Ethikkommission kann mit Bewilligung der Gesundheitsdirektion auch im Auftrag anderer Kantone tätig werden. Entsprechende Entscheide der Kantonalen Ethikkommission sind bei den zuständigen Instanzen des auftraggebenden Kantons anfechtbar.[^21]
-
-###### § 37[^17] Wahl, Zusammensetzung und wissenschaftliches Sekretariat
-
-<sup>1</sup> Der Regierungsrat wählt die Mitglieder der Kantonalen Ethikkommission. Diese ist entsprechend den Bestimmungen des Humanforschungsgesetzes[^18] und der Organisationsverordnung vom 20. September 2013 zum Humanforschungsgesetz[^22] zusammengesetzt.
-
-<sup>2</sup> Das wissenschaftliche Sekretariat der Kantonalen Ethikkommission ist organisatorisch der Gesundheitsdirektion angegliedert.
-
-###### § 38[^17] Reglement und Gebührenordnung
-
-<sup>1</sup> Die Kantonale Ethikkommission erlässt ein Organisationsreglement. Es bedarf der Genehmigung der Gesundheitsdirektion.
-
-<sup>2</sup> Die Kantonale Ethikkommission erhebt für ihre Leistungen gemäss § 35 Gebühren. Diese richten sich nach dem Gebührenreglement von swissethics in der Fassung vom 19. August 2014, zuletzt revidiert am 16. August 2016\* .[^23]
+§§ 35–38.[^17]
 
 # 5. Abschnitt: Strafbestimmung
 
@@ -302,7 +275,7 @@ Mit Bewilligung der Kantonalen Ethikkommission dürfen durchgeführt werden:
 
 <sup>3</sup> Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> In besonders leichten Fällen kann auf Bestrafung verzichtet werden. \* Abrufbar unter http://www.swissethics.ch/templates.html , Rubrik «Prozesse».
+<sup>4</sup> In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -340,7 +313,7 @@ Mit Bewilligung der Kantonalen Ethikkommission dürfen durchgeführt werden:
 
 <sup>3</sup> Die Wareninhaberin oder der Wareninhaber kann in Fällen gemäss Abs. 2 lit. e verlangen, dass ihr oder ihm für entnommene Proben eine Quittung ausgestellt wird.
 
-###### § 43[^24] Gebühren
+###### § 43[^18] Gebühren
 
 <sup>1</sup> Die Gesundheitsdirektion erlässt eine Gebührenordnung für das Heilmittelwesen.
 
@@ -382,11 +355,12 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^14]: SR 817.024.1.
 [^15]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 883; ABl 2011, 2950). In Kraft seit 1. Mai 2012 (OS 67, 235; ABl 2012, 1152).
 [^16]: Aufgehoben durch RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
-[^17]: Fassung gemäss RRB vom 11. Februar 2015 (OS 70, 100; ABl 2014-02-27). In Kraft seit 1. Mai 2015.
-[^18]: SR 810.30.
+[^17]: Aufgehoben durch RRB vom 23. Juni 2021 (OS 76, 338; ABl 2021-07-09). In Kraft seit 1. Oktober 2021.
+[^18]: Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
 [^19]: SR 810.21.
-[^20]: SR 810.31.
-[^21]: Eingefügt durch RRB vom 11. Februar 2015 (OS 70, 100; ABl 2014-02-27). In Kraft seit 1. Mai 2015.
-[^22]: SR 810.308.
-[^23]: Fassung gemäss RRB vom 9. November 2016 (OS 72, 31; ABl 2016-11-18). In Kraft seit 1. März 2017.
-[^24]: Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
+[^20]: SR 810.30.
+[^21]: SR 810.308.
+[^22]: SR 810.31.
+[^23]: Eingefügt durch RRB vom 11. Februar 2015 (OS 70, 100; ABl 2014-02-27). In Kraft seit 1. Mai 2015.
+[^24]: Fassung gemäss RRB vom 11. Februar 2015 (OS 70, 100; ABl 2014-02-27). In Kraft seit 1. Mai 2015.
+[^25]: Fassung gemäss RRB vom 9. November 2016 (OS 72, 31; ABl 2016-11-18). In Kraft seit 1. März 2017.
