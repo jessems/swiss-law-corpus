@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "532.91"
 title: "Vollzugsverordnung zum Grossratsbeschluss über die Förderung der Erneuerung von Altwohnungen"
 lang: "de"
-version: "1976-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/532.91/versions/211/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/532.91/versions/3231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Grossratsbeschluss über die Förderung der Erneuerung von Altwohnungen
 
-vom 05.10.1976 (Stand 01.11.1976)
+vom 05.10.1976 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -57,13 +57,13 @@ als Verordnung:[^2]
 
 ###### Art. 5 Beitragsgesuche
 
-<sup>1</sup> Gesuche um Staatsbeiträge sind auf dem vom Baudepartement herausgegebenen Formular dem Gemeinderat einzureichen.
+<sup>1</sup> Gesuche um Staatsbeiträge sind auf dem vom Bau- und Umweltdepartement herausgegebenen Formular dem Gemeinderat einzureichen.\*
 
-<sup>2</sup> Der Gemeinderat prüft die Gesuche und leitet sie mit seinem Antrag und mit seinem Entscheid über die Gewährung eines Gemeindebeitrages[^4] an das Baudepartement weiter.
+<sup>2</sup> Der Gemeinderat prüft die Gesuche und leitet sie mit seinem Antrag und mit seinem Entscheid über die Gewährung eines Gemeindebeitrages[^4] an das Bau- und Umweltdepartement weiter.\*
 
 ###### Art. 6 Beitragsverfügung
 
-<sup>1</sup> Die Verfügung des Baudepartementes über die Gewährung eines Staatsbeitrages wird dem Gesuchsteller und dem Gemeinderat eröffnet.
+<sup>1</sup> Die Verfügung des Bau- und Umweltdepartementes über die Gewährung eines Staatsbeitrages wird dem Gesuchsteller und dem Gemeinderat eröffnet.\*
 
 ###### Art. 7 Bauabrechnung
 
@@ -71,7 +71,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Der Gemeinderat veranlasst die Prüfung der Bauabrechnung und die Besichtigung der ausgeführten Bauarbeiten.
 
-<sup>3</sup> Er leitet die geprüfte Bauabrechnung an das Baudepartement weiter.
+<sup>3</sup> Er leitet die geprüfte Bauabrechnung an das Bau- und Umweltdepartement weiter.\*
 
 ###### Art. 8 Ausrichtung der Staatsbeiträge
 
@@ -90,12 +90,20 @@ nGS 11–86
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11–86 | 05.10.1976 | 01.11.1976 |
+| Art. 5, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 5, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 6, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 7, Abs. 3 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 05.10.1976 | 01.11.1976 | Erlass | Grunderlass | 11–86 |
+| 29.06.2021 | 01.10.2021 | Art. 5, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 5, Abs. 2 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 6, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 7, Abs. 3 | geändert | 2021-066 |
 
 [^1]: sGS 532.9.
 [^2]: In Vollzug ab 1. November 1976.
