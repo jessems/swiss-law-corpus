@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.513"
 title: "Regierungsratsbeschluss über das Pflanzenschutzgebiet Hoher Kasten-Kamor-Schwämme-Chienberg"
 lang: "de"
-version: "1984-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.513/versions/90/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.513/versions/3221/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13805"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss über das Pflanzenschutzgebiet Hoher Kasten-Kamor-Schwämme-Chienberg
 
-vom 02.07.1974 (Stand 29.05.1984)
+vom 02.07.1974 (Stand 01.10.2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -29,7 +29,7 @@ als Beschluss:[^2]
 
 <sup>2</sup> Hoher Kasten – der Kantonsgrenze Appenzell I.Rh./St.Gallen entlang nach Norden über Kamor – Punkt 1287 Forstegg – Neuenalp – hierauf östlich zum Oberrieter Chienberg – von hier südwestlich über Mittelstein – Strüssler – Montlinger Schwamm Punkt 1167.3 – danach der Gemeindegrenze Oberriet/Rüthi entlang südöstlich nach Brunnenberg und südwärts über Stöfeli-Wannen/Lienz-Schwendi – danach im rechten Winkel über Lienzer Spitz – Better – westwärts zum Hohen Kasten.
 
-<sup>3</sup> Massgebend für die genaue Umgrenzung ist die Eintragung auf der beim Baudepartement verwahrten Landeskarte der Eidgenössischen Landestopographie (Massstab 1:25 000), die von jedermann eingesehen werden kann.\*
+<sup>3</sup> Massgebend für die genaue Umgrenzung ist die Eintragung auf der beim Bau- und Umweltdepartement verwahrten Landeskarte der Eidgenössischen Landestopographie (Massstab 1:25 000), die von jedermann eingesehen werden kann.\*
 
 ###### Art. 2 Pflanzenschutz
 
@@ -39,7 +39,7 @@ als Beschluss:[^2]
 
 ###### Art. 3 Orientierung der Öffentlichkeit
 
-<sup>1</sup> Das Baudepartement veranlasst, dass die Bestimmungen dieses Beschlusses, die sich an die Öffentlichkeit wenden, zusammen mit einer orientierenden Kartenskizze an den wichtigsten Zugängen zum Schutzgebiet wiedergegeben werden.\*
+<sup>1</sup> Das Bau- und Umweltdepartement veranlasst, dass die Bestimmungen dieses Beschlusses, die sich an die Öffentlichkeit wenden, zusammen mit einer orientierenden Kartenskizze an den wichtigsten Zugängen zum Schutzgebiet wiedergegeben werden.\*
 
 ###### Art. 4 Vollzug und Kosten
 
@@ -47,7 +47,7 @@ als Beschluss:[^2]
 
 ###### Art. 5 Vollzugsbeginn
 
-<sup>1</sup> Dieser Beschluss wird angewendet, sobald der Naturschutzverein der politischen Gemeinde Oberriet das Schutzgebiet markiert und das Baudepartement die Öffentlichkeit im Sinn von Art. 3 dieses Beschlusses orientiert hat.\*
+<sup>1</sup> Dieser Beschluss wird angewendet, sobald der Naturschutzverein der politischen Gemeinde Oberriet das Schutzgebiet markiert und das Bau- und Umweltdepartement die Öffentlichkeit im Sinn von Art. 3 dieses Beschlusses orientiert hat.\*
 
 nGS 9, 889
 
@@ -57,8 +57,11 @@ nGS 9, 889
 |---|---|---|---|---|
 | Erlass | Grunderlass | 9, 889 | 02.07.1974 | 02.07.1974 |
 | Art. 1, Abs. 3 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 1, Abs. 3 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 3, Abs. 1 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 5, Abs. 1 | geändert | 19–42 | 29.05.1984 | *keine Angabe* |
+| Art. 5, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -68,6 +71,9 @@ nGS 9, 889
 | 29.05.1984 | *keine Angabe* | Art. 1, Abs. 3 | geändert | 19–42 |
 | 29.05.1984 | *keine Angabe* | Art. 3, Abs. 1 | geändert | 19–42 |
 | 29.05.1984 | *keine Angabe* | Art. 5, Abs. 1 | geändert | 19–42 |
+| 29.06.2021 | 01.10.2021 | Art. 1, Abs. 3 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 3, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 5, Abs. 1 | geändert | 2021-066 |
 
-[^1]: nGS 2, 62 (aufgehoben); siehe nunmehr Art. 12NSV, sGS 671.1.
+[^1]: nGS 2, 62 (aufgehoben); siehe nunmehr Art. 12 NSV, sGS 671.1.
 [^2]: nGS 9, 889. Im Amtsblatt veröffentlicht am 15. Juli 1974, ABl 1974, 922; in Vollzug gemäss Art. 5 dieses RRB.
