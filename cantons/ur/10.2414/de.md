@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2414"
 title: "REGLEMENT über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/189254/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18132"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri
 (MPR)
-(vom 5. September 20021; Stand am 1. Juni 2020)
+(vom 5. September 20021; Stand am 1. Oktober 2021)
 
 Der Mittelschulrat,
 gestützt auf Artikel 27 Buchstabe b der Mittelschulverordnung vom
@@ -132,7 +132,8 @@ Zu den Maturitätsprüfungen wird zugelassen, wer:
 a) das volle letzte Schuljahr an der Kantonalen Mittelschule Uri besucht
 hat;
 b) eine Maturaarbeit gemäss Artikel 10 MAV erstellt und mündlich präsentiert hat;
-c) den Französisch-Sprachaufenthalt (Stage) absolviert hat. 7
+c) den Französisch-Sprachaufenthalt (Stage) oder die vom Mittelschulrat
+beschlossene Covid-19 bedingte Alternative absolviert hat. 7
 Artikel 9
 
 Anmeldung
@@ -160,7 +161,7 @@ teilweise oder ganz erlassen.
 Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
 (AB vom 29. Februar 2008).
 7
-Fassung gemäss MSRB vom 19. September 2013; in Kraft gesetzt auf den 1. August 2013 (AB vom 11. Oktober 2013).
+Fassung gemäss MSRB vom 9. September 2021, in Kraft gesetzt auf den 1. Oktober 2021 (AB vom 8. Oktober 2021).
 8
 Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
 (AB vom 29. Februar 2008).
