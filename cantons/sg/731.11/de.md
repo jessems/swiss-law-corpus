@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.11"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/74193/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/208994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14688"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Planungs- und Baugesetz
-vom 27. Juni 2017 (Stand 1. Juli 2018)
+vom 27. Juni 2017 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -92,9 +92,9 @@ Art. 5
 Kantonsbeiträge aus der Spezialfinanzierung Mehrwertabgabe (Art.
 64 PBG)
 
-Das Baudepartement entscheidet auf Antrag der politischen Gemeinde oder von
-Amtes wegen über die Ausrichtung von Kantonsbeiträgen aus der kantonalen
-Spezialfinanzierung.
+Das Bau- und Umweltdepartement entscheidet auf Antrag der politischen
+Gemeinde oder von Amtes wegen über die Ausrichtung von Kantonsbeiträgen aus
+der kantonalen Spezialfinanzierung.*
 1
 
 II. Nutzungs- und Bauvorschriften
@@ -285,7 +285,7 @@ Federführende kantonale Stelle (Art. 132 Abs. 4 PBG)
 
 Die federführende kantonale Stelle ist in Anhang 2 dieses Erlasses bezeichnet.
 
-Kommen mehrere kantonale Stellen für die Federführung in Betracht und können sich diese nicht einigen, bezeichnet die Generalsekretärin oder der Generalsekretär des Baudepartementes die federführende Stelle.
+Kommen mehrere kantonale Stellen für die Federführung in Betracht und können sich diese nicht einigen, bezeichnet die Generalsekretärin oder der Generalsekretär des Bau- und Umweltdepartementes die federführende Stelle.*
 2
 
 In offensichtlichen Fällen kann die federführende kantonale Stelle das Gesuch gestützt auf Art. 132 Abs. 1 Bst. b PBG ohne Konsultation der übrigen Fachstellen
@@ -299,9 +299,8 @@ Art. 21
 
 Baugesuchsunterlagen (Art. 137 PBG)
 
-Gesuchstellende verwenden für das Baugesuch das Formular des Baudepartementes. Das Baugesuch muss die für die Beurteilung notwendigen Unterlagen wie
-Situationsplan, Grundriss, Ansichten, Schnitte und Kanalisationspläne enthalten.
-Es wird von der Bauherrschaft und den Grundeigentümerinnen oder Grundeigentümern unterzeichnet.
+Gesuchstellende verwenden für das Baugesuch das Formular des Bau- und Umweltdepartementes. Das Baugesuch muss die für die Beurteilung notwendigen Unterlagen wie Situationsplan, Grundriss, Ansichten, Schnitte und Kanalisationspläne enthalten. Es wird von der Bauherrschaft und den Grundeigentümerinnen
+oder Grundeigentümern unterzeichnet.*
 1
 
 4
@@ -359,7 +358,7 @@ Die Baubehörde ist berechtigt, jederzeit auf Baustellen oder in bestehenden Bau
 und Unterlagen einzufordern. Kontrollen in bewohnten Räumen gegen den Willen der Bewohnerinnen und Bewohner erfolgen aufgrund einer anfechtbaren Verfügung des Rates der politischen Gemeinde.
 1
 
-Die politischen Gemeinden können die Bauherrschaft zur Selbstdeklaration verpflichten. Sie verwenden dafür das Selbstdeklarationsformular des Baudepartementes.
+Die politischen Gemeinden können die Bauherrschaft zur Selbstdeklaration verpflichten. Sie verwenden dafür das Selbstdeklarationsformular des Bau- und Umweltdepartementes.*
 2
 
 Mit der Selbstdeklaration sichert die Bauherrschaft zu, dass die Baubewilligung
@@ -383,8 +382,16 @@ Art. 3
 Grunderlass
 Artikeltitel geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 Art. 3, Abs. 2
+Art. 5, Abs. 1
+Art. 20, Abs. 2
+Art. 21, Abs. 1
+Art. 24, Abs. 2
 
 nGS-Fundstelle
 2017-050
@@ -397,10 +404,22 @@ Erlassdatum Vollzugsbeginn
 01.07.2018
 
 2018-055
+2021-066
+2021-066
+2021-066
+2021-066
 
 03.07.2018
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
 
 01.07.2018
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
@@ -411,20 +430,40 @@ Erlass
 01.07.2018
 Art. 3
 03.07.2018
+29.06.2021
+29.06.2021
+29.06.2021
+29.06.2021
 
 01.07.2018
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
 
 Art. 3, Abs. 2
+Art. 5, Abs. 1
+Art. 20, Abs. 2
+Art. 21, Abs. 1
+Art. 24, Abs. 2
 
 Änderungstyp
 Grunderlass
 Artikeltitel geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2017-050
 2018-055
 2018-055
+2021-066
+2021-066
+2021-066
+2021-066
 
 7
 
