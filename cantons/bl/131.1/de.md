@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2021-07-23"
-source: "https://www.lexfind.ch/tolv/208164/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 23. Juli 2021)
+Vom 21. November 1994 (Stand 1. Oktober 2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Abs. 2 der Kantonsverfassung1),
@@ -962,8 +962,8 @@ die Vorlage zur Änderung oder Prüfung zurückzuweisen ist;
 c.
 die Vorlage durch Nichteintreten zu erledigen ist.
 1bis
-Ist der Kommissionsantrag ohne Gegenstimme erfolgt und ist Eintreten unbestritten, findet eine Eintretensdebatte nur statt, wenn sie vom Landrat mit
-2/3-Mehr beschlossen wird. Über den Antrag auf Durchführung einer Eintretensdebatte wird keine Diskussion geführt. *
+Ist der Kommissionsantrag ohne Gegenstimme erfolgt und ist Eintreten unbestritten, findet eine Eintretensdebatte nur statt auf einstimmigen Beschluss
+der vorberatenden Kommission oder wenn sie vom Landrat auf Antrag mit 2/3Mehr beschlossen wird. Über den Antrag auf Durchführung einer Eintretensdebatte wird keine Diskussion geführt. *
 2
 Wird kein Antrag auf Nichteintreten oder Rückweisung gestellt, so gilt Eintreten als beschlossen.
 2bis
@@ -3847,6 +3847,26 @@ Inhalt geändert
 
 GS 2021.068
 
+16.09.2021
+
+01.10.2021
+
+§ 64 Abs. 1bis
+
+geändert
+
+GS 2021.079
+
+16.09.2021
+
+01.10.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5544,6 +5564,16 @@ Wirkung
 
 Publiziert mit
 
+§ 64 Abs. 1bis
+
+16.09.2021
+
+01.10.2021
+
+geändert
+
+GS 2021.079
+
 § 64 Abs. 2bis
 
 01.12.2005
@@ -5944,16 +5974,6 @@ geändert
 
 GS 2014.100
 
-§ 85
-
-01.12.2005
-
-01.01.2006
-
-totalrevidiert
-
-GS 35.762
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5970,6 +5990,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 85
+
+01.12.2005
+
+01.01.2006
+
+totalrevidiert
+
+GS 35.762
 
 § 85 Abs. 2
 
@@ -6321,6 +6351,16 @@ Inhalt geändert
 
 GS 2021.068
 
+Anhang 1
+
+16.09.2021
+
+01.10.2021
+
+Inhalt geändert
+
+GS 2021.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -6341,7 +6381,7 @@ GS-Nr.
 
 Erlassdatum
 
-21.11.1994 (Landratsprotokoll nicht elektronisch)
+21.11.1994 (Tr. 2, 91/294, Landratsgesetz und Dekret)
 
 In Kraft seit
 
@@ -6357,6 +6397,10 @@ Datum
 GS-Nr.
 
 In Kraft seit Bemerkungen
+
+16.09.2021 2021.079
+
+01.10.2021 2021/281, Änderung betreffend Voraussetzungen für eine Eintretensdebatte
 
 20.05.2021 2021.068
 
@@ -6405,6 +6449,9 @@ betr. Familien
 03.12.2015 2015.080
 
 01.07.2016 2015/392, Reduktion Landratsentschädigung
+1/3
+
+Vademecum SGS 131.1
 
 12.02.2015 2015.011
 
@@ -6413,10 +6460,6 @@ Kompetenzen
 dien/Zuständigkeiten VGK
 
 Fraktionspräsi-
-
-1/3
-
-Vademecum SGS 131.1
 
 10.04.2014 2014.100
 
@@ -6525,6 +6568,10 @@ Parlament und Verwaltung
 
 01.07.2002 2001/295, Mitwirkungsrechte des Kantons
 
+2/3
+
+Vademecum SGS 131.1
+
 20.09.2001
 
 34.328
@@ -6536,10 +6583,6 @@ Parlament und Verwaltung
 34.29
 
 01.02.2002 2000/233, Differenzbereinigungsverfahren in
-2/3
-
-Vademecum SGS 131.1
-
 partnerschaftlichen Geschäften mit dem Kanton Basel-Stadt
 
 3/3
