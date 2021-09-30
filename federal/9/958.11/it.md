@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordinanza del 25 novembre 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza sull'infrastruttura finanziaria, OInFi)"
 short: "OInFi"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2015-854-20210801-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2015-854-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle infrastrutture del mercato finanziario<br>e il comportamento 
 
 (Ordinanza sull’infrastruttura finanziaria, OInFi)
 
-del 25 novembre 2015 (Stato 1° agosto 2021)
+del 25 novembre 2015 (Stato 1° ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1894,6 +1894,8 @@ L’obbligo di verifica da parte degli uffici di revisione di cui all’articolo
 
 <sup>1</sup> Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48–60*a* della legge federale del 25 giugno 1982[^63] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 30 settembre 2021 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.[^64]
 
+<sup>1bis</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2022.[^65]
+
 <sup>2</sup> Il Dipartimento federale dell’interno può prorogare il termine di cui al capoverso 1 per tenere conto degli standard internazionali riconosciuti e dell’evoluzione del diritto estero.
 
 ###### Art. 134 Modifica di altri atti normativi
@@ -1912,7 +1914,7 @@ Allegato 1
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^65]
+…[^66]
 
 Allegato 2
 
@@ -1922,9 +1924,9 @@ Allegato 2
 
 Legenda relativa alla colonna «Convalida per T / P / V»:
 
-T: Comunicazione di una transazione singola[^66] O: Obbligatoria
+T: Comunicazione di una transazione singola[^67] O: Obbligatoria
 
-P: Comunicazione di una posizione[^67] R: Con riserva
+P: Comunicazione di una posizione[^68] R: Con riserva
 
 V: Comunicazione di una valutazione F: Facoltativa
 
@@ -1937,7 +1939,7 @@ N: Non applicabile
 | 2 Identificativo della controparte non soggetta all’obbligo di comunicazione | Codice unico identificativo della controparte non soggetta all’obbligo di comunicazione | O | O | F | «Legal Entity Identifier» (LEI) composto di 20 caratteri, anche già scaduto Se non fosse disponibile un codice LEI: «Business Identifier Code» (BIC) conforme alla norma ISO 9362:2014, composto di 11 caratteri Se non fossero disponibili né un codice LEI né un codice BIC: codice interno composto di 50 caratteri al massimo |  |
 | 3 Nome della controparte soggetta all’obbligo di comunicazione | Ditta o nome della controparte soggetta all’obbligo di comunicazione | O | O | N | Testo composto da 100 caratteri al massimo |  |
 | 4 Sede della controparte soggetta all’obbligo di comunicazione | Dati relativi alla sede sociale, inclusi recapito completo, località e Paese della controparte soggetta all’obbligo di comunicazione | O | O | N | Testo composto di 500 caratteri al massimo |  |
-| 5 Settore di attività della controparte soggetta all’obbligo di comunicazione | Tipologia delle attività aziendali della controparte soggetta all’obbligo di comunicazione | O | O | N | Per controparti finanziarie:– A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^68] sulle banche– B = società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^69] sugli istituti finanziari (LIsFI)– C = imprese di assicurazione e di riassicurazione secondo l’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^70] sulla sorveglianza degli assicuratori– D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo– E = gestori di patrimoni collettivi e direzioni dei fondi secondo l’articolo 24 e 32 LIsFi– F = investimenti collettivi di capitale secondo la LICol– G = istituti di previdenza e fondazioni d’investimento secondo gli articoli 48 segg. della legge federale del 25 giugno 1982[^71] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità Per controparti non finanziarie:– H = petrolio e gas naturale– I = sostanze di base (chimica, materie prime)– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti ecc.)– K = beni di consumo (generi alimentari, elettrodomestici ecc.)– L = sanità– M = servizio alla clientela (viaggi, media ecc.)– N = telecomunicazioni– O = approvvigionamento (elettricità, acqua ecc.)– P = tecnologia (software e hardware) Per controparti centrali:– Q = controparte centrale |  |
+| 5 Settore di attività della controparte soggetta all’obbligo di comunicazione | Tipologia delle attività aziendali della controparte soggetta all’obbligo di comunicazione | O | O | N | Per controparti finanziarie:– A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^69] sulle banche– B = società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^70] sugli istituti finanziari (LIsFI)– C = imprese di assicurazione e di riassicurazione secondo l’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^71] sulla sorveglianza degli assicuratori– D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo– E = gestori di patrimoni collettivi e direzioni dei fondi secondo l’articolo 24 e 32 LIsFi– F = investimenti collettivi di capitale secondo la LICol– G = istituti di previdenza e fondazioni d’investimento secondo gli articoli 48 segg. della legge federale del 25 giugno 1982[^72] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità Per controparti non finanziarie:– H = petrolio e gas naturale– I = sostanze di base (chimica, materie prime)– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti ecc.)– K = beni di consumo (generi alimentari, elettrodomestici ecc.)– L = sanità– M = servizio alla clientela (viaggi, media ecc.)– N = telecomunicazioni– O = approvvigionamento (elettricità, acqua ecc.)– P = tecnologia (software e hardware) Per controparti centrali:– Q = controparte centrale |  |
 | 6 Statuto della controparte soggetta all’obbligo di comunicazione | Indicare se la controparte soggetta all’obbligo di comunicazione è una controparte finanziaria o non finanziaria e se la controparte è considerata piccola secondo gli articoli 98 e 99 LInFi | O | O | N | FP = controparte finanziaria, che secondo l’articolo 99 LInFi non è considerata piccola controparte finanziaria FM = piccola controparte finanziaria secondo l’articolo 99 LInFi NP = controparte non finanziaria secondo l’articolo 93 capoverso 3 LInFi, che non è considerata piccola controparte non finanziaria secondo l’articolo 98 LInFi NM = controparte non finanziaria secondo l’articolo 93 capoverso 3 LInFi Q = controparte centrale |  |
 | 7 Identificativo del soggetto che effettua la comunicazione | Codice unico identificativo dell’impresa che effettua la comunicazione | O | O | O | «Legal Entity Identifier» (LEI) valido, composto di 20 caratteri |  |
 | 8 Identificativo del partecipante diretto della controparte soggetta all’obbligo di comunicazione | Codice unico identificativo del partecipante diretto della controparte soggetta all’obbligo di comunicazione | R | R | N | «Legal Entity Identifier» (LEI) composto di 20 caratteri, anche già scaduto Se non fosse disponibile un codice LEI: «Business Identifier Code» (BIC) conforme alla norma ISO 9362:2014 composto di 11 caratteri | Deve essere indicato obbligatoriamente se la controparte soggetta all’obbligo di comunicazione non è un partecipante diretto e se si tratta di una transazione compensata centralmente. |
@@ -2053,7 +2055,7 @@ Allegato 4
 
 # Riduzioni di valore applicabili alle garanzie
 
-| Classe di rating secondo gli allegati 2–4 OFoP[^72] | Durata residua | Riduzione di valore in % applicabile a garanzie sotto forma di versamenti in contanti | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. b | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. c e d | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. e ed f | Riduzioni di valore per i fondi in valori mobiliari |
+| Classe di rating secondo gli allegati 2–4 OFoP[^73] | Durata residua | Riduzione di valore in % applicabile a garanzie sotto forma di versamenti in contanti | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. b | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. c e d | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. e ed f | Riduzioni di valore per i fondi in valori mobiliari |
 |---|---|---|---|---|---|---|
 | n. a. | n. a. | 0 | n. a. | n. a. | 15 | Riduzione di valore applicabile ai valori patrimoniali investiti (media ponderata) |
 | 1 o 2 oppure 1 per titoli di credito a breve termine | ≤ 1 anno | n. a. | 0,5 | 1 | n. a. |  |
@@ -2168,11 +2170,12 @@ Allegato 5
 [^62]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 [^63]: RS 831.40
 [^64]: Nuovo testo giusta il n. I dell’O del DFI del 4 set. 2020, in vigore dal 1° ott. 2020 (RU 2020 3801).
-[^65]: Le mod. possono essere consultate alla RU 2015 5413.
-[^66]: Il campo «Livello della comunicazione» riporta il valore «T».
-[^67]: Il campo «Livello della comunicazione» riporta il valore «P».
-[^68]: RS 952.0
-[^69]: RS 954.1
-[^70]: RS 961.01
-[^71]: RS 831.40
-[^72]: RS 952.03
+[^65]: Introdotto dal n. I dell’O del DFI del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 539).
+[^66]: Le mod. possono essere consultate alla RU 2015 5413.
+[^67]: Il campo «Livello della comunicazione» riporta il valore «T».
+[^68]: Il campo «Livello della comunicazione» riporta il valore «P».
+[^69]: RS 952.0
+[^70]: RS 954.1
+[^71]: RS 961.01
+[^72]: RS 831.40
+[^73]: RS 952.03
