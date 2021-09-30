@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "651.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188460/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14024"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung
-vom 7. Dezember 1999 (Stand 1. Juni 2020)
+vom 7. Dezember 1999 (Stand 1. Oktober 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -598,8 +598,8 @@ Förderung der Holzverwendung35
 Der Kanton fördert bei seinen Tätigkeiten die Verwendung von Holz als Bauund Werkstoff sowie als Energieträger.
 1
 
-Bei der Planung eigener oder von ihm subventionierter Bauten prüft er Möglichkeiten zur Verwendung einheimischen Holzes. Er berücksichtigt dabei die Richtlinie des Baudepartementes zur ökologischen Vorbildfunktion der öffentlichen
-Hand bei Bauten.
+Bei der Planung eigener oder von ihm subventionierter Bauten prüft er Möglichkeiten zur Verwendung einheimischen Holzes. Er berücksichtigt dabei die Richtlinie des Bau- und Umweltdepartementes zur ökologischen Vorbildfunktion der
+öffentlichen Hand bei Bauten.*
 2
 
 31
@@ -888,6 +888,7 @@ Art. 25
 Art. 27
 Art. 33
 Art. 35
+Art. 35, Abs. 2
 Art. 35bis
 Art. 35ter
 Art. 35ter, Abs. 1, c)
@@ -909,6 +910,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -942,6 +944,7 @@ nGS-Fundstelle
 41–81
 41–81
 41–81
+2021-066
 43–24
 43–24
 2015-064
@@ -969,6 +972,7 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
+29.06.2021
 11.12.2007
 11.12.2007
 19.05.2015
@@ -996,6 +1000,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2021
 keine Angabe
 keine Angabe
 01.04.2016
@@ -1017,11 +1022,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-geändert
 
 nGS-Fundstelle
 35-10
-41–81
 41–81
 41–81
 41–81
@@ -1042,11 +1045,9 @@ Erlassdatum
 07.11.2006
 07.11.2006
 07.11.2006
-07.11.2006
 
 Vollzugsbeginn
 01.01.2000
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1066,12 +1067,12 @@ Art. 9
 Art. 10
 Art. 11
 Art. 20
-Art. 22
 
 15
 
 651.11
 Erlassdatum
+07.11.2006
 07.11.2006
 07.11.2006
 07.11.2006
@@ -1087,10 +1088,12 @@ Erlassdatum
 19.05.2015
 19.05.2015
 12.05.2020
+29.06.2021
 
 16
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1106,8 +1109,10 @@ keine Angabe
 01.04.2016
 01.04.2016
 01.06.2020
+01.10.2021
 
 Bestimmung
+Art. 22
 Art. 25
 Art. 27
 Art. 33
@@ -1123,6 +1128,7 @@ Art. 35quater
 Art. 35ter, Abs. 1, c)
 Art. 35ter, Abs. 1, d)
 Art. 8, Abs. 1
+Art. 35, Abs. 2
 
 Änderungstyp
 geändert
@@ -1130,6 +1136,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1139,9 +1146,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 
 nGS-Fundstelle
+41–81
 41–81
 41–81
 41–81
@@ -1157,6 +1166,7 @@ nGS-Fundstelle
 2015-064
 2015-064
 2020-032
+2021-066
 
 651.11
 Anhang
