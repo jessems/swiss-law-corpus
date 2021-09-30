@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5047/show_as_json"
+version: "2021-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2021)
+Vom 29.10.2007 (Stand 01.10.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -119,9 +119,9 @@ beschliesst:
 
 <sup>2</sup> Er nimmt Prüfberichte des Bundes und der Revisionsstellen zur Kenntnis und trifft gegebenenfalls die nötigen Massnahmen.
 
-###### § 9 3. Entschädigung der Mitglieder, § 31 SG
+###### § 9 3. Vergütung der Mitglieder, § 31 SG\*
 
-<sup>1</sup> Die Entschädigung der Verwaltungsratsmitglieder richtet sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23. September 2002[^4].
+<sup>1</sup> Der Verwaltungsrat regelt die Höhe seiner Vergütung in einem Vergütungsreglement.\*
 
 ###### § 10 4. Aufsicht, § 31 SG
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### § 13 Personal
 
-<sup>1</sup> Das Stellenausschreibungs- und Anstellungsverfahren für das Personal der Ausgleichskasse und der Invalidenversicherungs-Stelle richtet sich nach der Staatspersonalgesetzgebung[^5].
+<sup>1</sup> Das Stellenausschreibungs- und Anstellungsverfahren für das Personal der Ausgleichskasse und der Invalidenversicherungs-Stelle richtet sich nach der Staatspersonalgesetzgebung[^4].
 
 ###### § 14 Zweigstellen, § 33 SG
 
@@ -170,7 +170,7 @@ beschliesst:
 
 <sup>4</sup> Werden bei der Führung einer Zweigstelle Mängel bekannt, schreitet die AKSO ein. Werden die Mängel nicht behoben, benachrichtigt die AKSO den Gemeinderat, der dafür sorgt, dass die Mängel behoben werden.
 
-<sup>5</sup> Bei grober Pflichtverletzung beantragt der Geschäftsleiter oder die Geschäftsleiterin der AKSO dem Gemeinderat, Massnahmen nach dem Verantwortlichkeitsgesetz vom 26. Juni 1966[^6] zu prüfen.
+<sup>5</sup> Bei grober Pflichtverletzung beantragt der Geschäftsleiter oder die Geschäftsleiterin der AKSO dem Gemeinderat, Massnahmen nach dem Verantwortlichkeitsgesetz vom 26. Juni 1966[^5] zu prüfen.
 
 ### 1.3.3. Familienausgleichskassen
 
@@ -275,7 +275,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Wirtschaft und Arbeit regelt die Organisation der öffentlichen Arbeitslosenkasse.
 
-<sup>2</sup> Das Amt für Wirtschaft und Arbeit handelt für den Kanton, soweit er Träger im Sinne von Artikel 79 AVIG[^7] ist.
+<sup>2</sup> Das Amt für Wirtschaft und Arbeit handelt für den Kanton, soweit er Träger im Sinne von Artikel 79 AVIG[^6] ist.
 
 ###### § 31 Logistik-Stelle (LAM), § 43 SG
 
@@ -384,15 +384,15 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 41 Berufliche Vorsorge; Aufsicht, § 62 SG
 
-<sup>1</sup> Die Aufsicht über die Vorsorgeeinrichtungen nach Artikel 48 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^8] richtet sich nach der Verordnung über die Aufsicht über Stiftungen und Vorsorgeeinrichtungen (VASV)[^9].
+<sup>1</sup> Die Aufsicht über die Vorsorgeeinrichtungen nach Artikel 48 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^7] richtet sich nach der Verordnung über die Aufsicht über Stiftungen und Vorsorgeeinrichtungen (VASV)[^8].
 
-###### § 42 Aufgaben nach dem Bundesgesetz über die Unfallversicherung (UVG)[^10] 1. Volkswirtschaftsdepartement, Art. 47, 80, 86 und 101 UVG
+###### § 42 Aufgaben nach dem Bundesgesetz über die Unfallversicherung (UVG)[^9] 1. Volkswirtschaftsdepartement, Art. 47, 80, 86 und 101 UVG
 
 <sup>1</sup> Dem Volkswirtschaftsdepartement stehen alle Befugnisse zu, die nicht andern Behörden oder Stellen übertragen sind.
 
 <sup>2</sup> Es ist zuständig für Betriebsschliessungen nach Artikel 86 Absatz 2 UVG.
 
-###### § 43 2. Ausgleichskasse, Art. 80 UVG und Artikel 106 und 107 UVV[^11]
+###### § 43 2. Ausgleichskasse, Art. 80 UVG und Artikel 106 und 107 UVV[^10]
 
 <sup>1</sup> Die Ausgleichskasse des Kantons Solothurn:
 
@@ -404,7 +404,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 44 3. Amt für Wirtschaft und Arbeit, Art. 86 Abs. 2 UVG
 
-<sup>1</sup> Das Amt für Wirtschaft und Arbeit vollzieht die Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten im Rahmen der bundesrätlichen Verordnung über die Verhütung von Unfällen und Berufskrankheiten vom 19. Dezember 1983[^12] .
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit vollzieht die Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten im Rahmen der bundesrätlichen Verordnung über die Verhütung von Unfällen und Berufskrankheiten vom 19. Dezember 1983[^11] .
 
 <sup>2</sup> Es verhindert die Benützung von gefährlichen Räumen oder Einrichtungen und verfügt die Beschlagnahme von Stoffen und Gegenständen nötigenfalls unter Beizug anderer kantonaler Amtsstellen.
 
@@ -476,7 +476,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>2</sup> Die Familienzulagen werden grundsätzlich im Rahmen der periodischen Abrechnungen über die persönlichen Beiträge der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender, der Selbständigerwerbenden und der nichterwerbstätigen Personen ausgewiesen.\*
 
-<sup>3</sup> Die fälligen Familienzulagen können verrechnet werden mit Forderungen aufgrund des Sozialgesetzes und des FamZG[^13] sowie Forderungen nach Artikel 20 Absatz 2 AHVG[^14]. Allfällige Guthaben sind in der Regel auszuzahlen.
+<sup>3</sup> Die fälligen Familienzulagen können verrechnet werden mit Forderungen aufgrund des Sozialgesetzes und des FamZG[^12] sowie Forderungen nach Artikel 20 Absatz 2 AHVG[^13]. Allfällige Guthaben sind in der Regel auszuzahlen.
 
 ###### § 60\* …
 
@@ -489,7 +489,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>2</sup> Die kantonale Familienausgleichskasse berechnet die Lastenausgleichszahlungen und -guthaben nach Sozialgesetz und stellt samt einem Zuschlag von insgesamt 5'000 Franken zur Deckung der Durchführungskosten des Lastenausgleichs entsprechend Rechnung. Der Zuschlag wird auf die ausgleichszahlungspflichtigen Familienausgleichskassen anteilsmässig im Verhältnis ihrer Ausgleichszahlung zum Total aller Ausgleichszahlungen aufgeteilt und ist von diesen zu begleichen.
 
-<sup>3</sup> Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem Tag, der dem Zeitpunkt des Ablaufs der Zahlungsfrist folgt, zu entrichten. Wenn die Angaben nach Absatz 1 nicht bis zum genannten Termin eingereicht werden, sind Verzugszinsen ab dem 1. August zu entrichten. Ergänzend gelten sinngemäss die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^15] und des AHVG.
+<sup>3</sup> Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem Tag, der dem Zeitpunkt des Ablaufs der Zahlungsfrist folgt, zu entrichten. Wenn die Angaben nach Absatz 1 nicht bis zum genannten Termin eingereicht werden, sind Verzugszinsen ab dem 1. August zu entrichten. Ergänzend gelten sinngemäss die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^14] und des AHVG.
 
 <sup>4</sup> Die Ausgleichszahlungen nach § 75 Absatz 2 SG werden grundsätzlich bis zum 31. August ausgerichtet. Wenn die zur Berechnung erforderlichen Angaben der Familienausgleichskassen nicht fristgerecht gemeldet werden, werden die Ausgleichszahlungen innert 30 Tagen seit dem Vorliegen der vollständigen Angaben ausgeführt.
 
@@ -520,7 +520,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 61 Auszahlung an Landwirte und Landwirtinnen
 
-<sup>1</sup> Landwirten und Landwirtinnen werden die Zulagen entsprechend dem Bundesgesetz über die Familienzulagen in der Landwirtschaft[^16] vierteljährlich ausgerichtet.
+<sup>1</sup> Landwirten und Landwirtinnen werden die Zulagen entsprechend dem Bundesgesetz über die Familienzulagen in der Landwirtschaft[^15] vierteljährlich ausgerichtet.
 
 ## 3.3. Ergänzungsleistungen
 
@@ -528,7 +528,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 62 Begrenzung der Heimtaxen, Art. 10 ELG und § 82 SG
 
-<sup>1</sup> Das Maximum der abziehbaren Tagestaxen nach Artikel 10 Absatz 2 Buchstabe a ELG[^17] richtet sich nach der vom Departement für jedes Heim gesondert festgesetzten Heimtaxe.
+<sup>1</sup> Das Maximum der abziehbaren Tagestaxen nach Artikel 10 Absatz 2 Buchstabe a ELG[^16] richtet sich nach der vom Departement für jedes Heim gesondert festgesetzten Heimtaxe.
 
 <sup>2</sup> Bei Aufenthalt in einem ausserkantonalen Heim ist die für das EL-Durchführungsorgan des betreffenden Kantons geltende Tagestaxe massgebend.
 
@@ -554,7 +554,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>1</sup> Die Ausgleichskasse des Kantons Solothurn informiert die möglichen anspruchsberechtigten Personen in angemessener Weise.
 
-### 3.3.2. Ergänzungsleistungen für Familien[^18]\*
+### 3.3.2. Ergänzungsleistungen für Familien[^17]\*
 
 ###### § 66<sup>bis</sup>\* Bruttoeinkommen, § 85<sup>bis</sup> SG
 
@@ -569,7 +569,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 66<sup>ter</sup>\* Berechnung, § 85<sup>quater</sup> und § 85<sup>quinquies</sup> SG
 
-<sup>1</sup> Der Anspruch besteht von jenem Monat an, in welchem die Anspruchsvoraussetzungen nach § 85<sup>bis</sup> des Gesetzes[^19] erfüllt sind, frühestens jedoch vom Beginn des Monats an, in dem die Anmeldung eingereicht worden ist. Anpassungen gemäss Absatz 4 und 5 wirken frühestens vom Beginn des Monats an, in dem die Meldung eingereicht wurde.
+<sup>1</sup> Der Anspruch besteht von jenem Monat an, in welchem die Anspruchsvoraussetzungen nach § 85<sup>bis</sup> des Gesetzes[^18] erfüllt sind, frühestens jedoch vom Beginn des Monats an, in dem die Anmeldung eingereicht worden ist. Anpassungen gemäss Absatz 4 und 5 wirken frühestens vom Beginn des Monats an, in dem die Meldung eingereicht wurde.
 
 <sup>2</sup> Wurde die Meldepflicht verletzt, erfolgt die Anpassung auf denjenigen Zeitpunkt, in dem der meldepflichtige Umstand eingetreten ist.
 
@@ -579,7 +579,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>5</sup> Anpassungen ausserhalb einer regulären Überprüfung gemäss Absatz 4 werden vorgenommen, wenn
 
-- a) eine Anspruchsvoraussetzung nach § 85<sup>bis</sup> des Gesetzes[^20] wegfällt;
+- a) eine Anspruchsvoraussetzung nach § 85<sup>bis</sup> des Gesetzes[^19] wegfällt;
 - b) sich die Personengemeinschaft, welche der Berechnung zugrunde gelegt wurde, verändert;
 - c) die gesetzlichen Berechnungsgrössen verändert wurden;
 - d) eine voraussichtlich längere Zeit dauernde Verminderung oder Erhöhung der anrechenbaren Ausgaben und anrechenbaren Einnahmen oder des anrechenbaren Vermögens eintritt; massgebend sind die neuen, auf ein Jahr umgerechneten dauernden Ausgaben und Einnahmen oder das bei Eintritt der Veränderung anrechenbare Vermögen; macht die Änderung weniger als 500 Franken pro Monat aus, so wird auf eine Anpassung verzichtet.
@@ -711,7 +711,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>1</sup> Die Schlichtungsstelle für Miet- und Pachtverhältnisse ist Schlichtungsbehörde im Sinne des Bundesrechts.
 
-<sup>2</sup> Die Schlichtungsstelle stellt den Sachverhalt von Amtes wegen fest und würdigt die Beweise nach freiem Ermessen; die Parteien müssen ihr alle für die Beurteilung des Streitfalls notwendigen Unterlagen vorlegen (Art. 274 d Abs. 3 OR)[^21] .
+<sup>2</sup> Die Schlichtungsstelle stellt den Sachverhalt von Amtes wegen fest und würdigt die Beweise nach freiem Ermessen; die Parteien müssen ihr alle für die Beurteilung des Streitfalls notwendigen Unterlagen vorlegen (Art. 274 d Abs. 3 OR)[^20] .
 
 ###### § 84 Verfahren, § 126 SG
 
@@ -735,7 +735,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ###### § 87 Mitteilung der Urteile, § 126 SG
 
-<sup>1</sup> Die Gerichtspräsidenten/-innen und das Obergericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieterschaft dem Eidgenössischen Volkswirtschaftsdepartement zu (Art. 23 Abs. 2 VMWG)[^22] .
+<sup>1</sup> Die Gerichtspräsidenten/-innen und das Obergericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieterschaft dem Eidgenössischen Volkswirtschaftsdepartement zu (Art. 23 Abs. 2 VMWG)[^21] .
 
 ###### § 88 Zuständigkeiten; Formulare, § 126 SG
 
@@ -801,7 +801,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 - a) Name und Vorname;
 - b) Adresse am zivilrechtlichen Wohnsitz;
 - c) AHV-Nummer;
-- d) Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^23].
+- d) Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^22].
 
 <sup>2</sup> Wurden für verrechnete Leistungen gemäss KLV vonseiten der Krankenversicherer keine Beiträge ausgerichtet, sind diese in der nächstmöglichen Abrechnung gegenüber dem Departement zu deklarieren. Dieses kann Kontrollen durchführen.
 
@@ -878,24 +878,24 @@ Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die gena
 
 <sup>1</sup> Alle dieser Verordnung widersprechenden Bestimmungen sind aufgehoben, insbesondere:
 
-- a) die Verordnung über die Ehe- und Familienberatung vom 24. September 1991[^24];
-- b) die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 1999[^25];
-- c) die Verordnung über die Verwendung des Alkoholzehntels vom 27. Juni 1939[^26];
-- d) die Pflegekinderverordnung vom 2. Juni 1987[^27];
-- e) die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht vom 29. Mai 1990[^28];
-- f) die Verordnung über das Bestattungswesen vom 13. Juni 1969[^29];
-- g) die Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997[^30];
-- h) die Verordnung über das Schiedsgericht in der Invalidenversicherung vom 29. September 1987[^31];
-- i) die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966[^32];
-- j) die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997[^33];
-- k) die Verordnung zum Bundesgesetz über die Unfallversicherung vom 6. Dezember 1983[^34];
-- l) die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni 1979[^35];
-- m) die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember 2004[^36];
-- n) die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe vom 23. Oktober 1995[^37];
-- o) die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971[^38];
-- p) die Verordnung über die Jugendförderung vom 24. März 1992[^39];
-- q) die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 1997[^40];
-- r) die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom 23. September 2002[^41].
+- a) die Verordnung über die Ehe- und Familienberatung vom 24. September 1991[^23];
+- b) die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 1999[^24];
+- c) die Verordnung über die Verwendung des Alkoholzehntels vom 27. Juni 1939[^25];
+- d) die Pflegekinderverordnung vom 2. Juni 1987[^26];
+- e) die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht vom 29. Mai 1990[^27];
+- f) die Verordnung über das Bestattungswesen vom 13. Juni 1969[^28];
+- g) die Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997[^29];
+- h) die Verordnung über das Schiedsgericht in der Invalidenversicherung vom 29. September 1987[^30];
+- i) die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966[^31];
+- j) die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997[^32];
+- k) die Verordnung zum Bundesgesetz über die Unfallversicherung vom 6. Dezember 1983[^33];
+- l) die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni 1979[^34];
+- m) die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember 2004[^35];
+- n) die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe vom 23. Oktober 1995[^36];
+- o) die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971[^37];
+- p) die Verordnung über die Jugendförderung vom 24. März 1992[^38];
+- q) die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 1997[^39];
+- r) die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom 23. September 2002[^40].
 
 ###### § 98 Übergangsbestimmungen 1. Private Familienausgleichskassen (§ 20)
 
@@ -1029,6 +1029,8 @@ GS 102, 237
 | 04.12.2018 | 01.01.2019 | § 91<sup>quater</sup> | eingefügt | GS 2018, 27 |
 | 24.09.2019 | 01.01.2020 | § 3<sup>ter</sup> Abs. 2 | geändert | GS 2019, 36 |
 | 02.11.2020 | 01.01.2021 | § 70 Abs. 4 | geändert | GS 2020, 69 |
+| 05.07.2021 | 01.10.2021 | § 9 | Sachüberschrift geändert | GS 2021, 24 |
+| 05.07.2021 | 01.10.2021 | § 9 Abs. 1 | geändert | GS 2021, 24 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1045,6 +1047,8 @@ GS 102, 237
 | § 6 Abs. 1, b) | 25.08.2014 | 01.01.2015 | geändert | GS 2014, 32 |
 | § 6 Abs. 1, c) | 25.08.2014 | 01.01.2015 | eingefügt | GS 2014, 32 |
 | § 6 Abs. 2 | 25.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 32 |
+| § 9 | 05.07.2021 | 01.10.2021 | Sachüberschrift geändert | GS 2021, 24 |
+| § 9 Abs. 1 | 05.07.2021 | 01.10.2021 | geändert | GS 2021, 24 |
 | § 15<sup>bis</sup> | 25.11.2008 | 01.01.2009 | eingefügt | - |
 | § 19 | 25.11.2008 | 01.01.2009 | Sachüberschrift geändert | - |
 | § 19 Abs. 2 | 25.11.2008 | 01.01.2009 | geändert | - |
@@ -1133,41 +1137,40 @@ GS 102, 237
 [^1]: BGS 831.1.
 [^2]: SR 832.112.31.
 [^3]: BGS 131.1.
-[^4]: BGS 126.511.31.
-[^5]: BGS 126.1.
-[^6]: BGS 124.21.
-[^7]: SR 837.0.
-[^8]: SR 831.40.
-[^9]: BGS 212.152.
-[^10]: SR 832.20.
-[^11]: SR 832.202.
-[^12]: SR 832.30.
-[^13]: SR 836.2.
-[^14]: SR 831.10.
-[^15]: SR 830.1.
-[^16]: SR 836.1.
-[^17]: SR 831.30.
-[^18]: Ursprüngliche Befristung Kapitel 3.3.2. (GS 2014, 43) aufgehoben mit RRB Nr. 2017/2157 vom 19. Dezember 2017.
+[^4]: BGS 126.1.
+[^5]: BGS 124.21.
+[^6]: SR 837.0.
+[^7]: SR 831.40.
+[^8]: BGS 212.152.
+[^9]: SR 832.20.
+[^10]: SR 832.202.
+[^11]: SR 832.30.
+[^12]: SR 836.2.
+[^13]: SR 831.10.
+[^14]: SR 830.1.
+[^15]: SR 836.1.
+[^16]: SR 831.30.
+[^17]: Ursprüngliche Befristung Kapitel 3.3.2. (GS 2014, 43) aufgehoben mit RRB Nr. 2017/2157 vom 19. Dezember 2017.
+[^18]: BGS 831.1.
 [^19]: BGS 831.1.
-[^20]: BGS 831.1.
-[^21]: SR 220.
-[^22]: SR 221.213.11.
-[^23]: SR 832.112.31.
-[^24]: GS 92, 223 (BGS 212.217).
-[^25]: GS 94, 960 (BGS 212.222.1).
-[^26]: GS 74, 545 (BGS 212.233.12).
-[^27]: GS 90, 875 (BGS 121.239).
-[^28]: GS 91, 657 (BGS 212.575).
-[^29]: GS 84, 304 (BGS 512.61).
-[^30]: GS 94, 154 (BGS 831.12).
-[^31]: GS 90, 988 (BGS 831.25).
-[^32]: GS 83, 265 (BGS 831.32).
-[^33]: GS 94, 222 (BGS 832.213).
-[^34]: GS 89, 387 (BGS 832.32).
-[^35]: GS 88, 130 (BGS 833.12).
-[^36]: GS 99, 235 (BGS 834.13).
-[^37]: GS 93, 808 (BGS 835.222).
-[^38]: GS 85, 626 (BGS 837.12).
-[^39]: GS 92, 436 (BGS 837.23).
-[^40]: GS 94, 8 (BGS 837.41).
-[^41]: GS 97, 244 (BGS 838.12).
+[^20]: SR 220.
+[^21]: SR 221.213.11.
+[^22]: SR 832.112.31.
+[^23]: GS 92, 223 (BGS 212.217).
+[^24]: GS 94, 960 (BGS 212.222.1).
+[^25]: GS 74, 545 (BGS 212.233.12).
+[^26]: GS 90, 875 (BGS 121.239).
+[^27]: GS 91, 657 (BGS 212.575).
+[^28]: GS 84, 304 (BGS 512.61).
+[^29]: GS 94, 154 (BGS 831.12).
+[^30]: GS 90, 988 (BGS 831.25).
+[^31]: GS 83, 265 (BGS 831.32).
+[^32]: GS 94, 222 (BGS 832.213).
+[^33]: GS 89, 387 (BGS 832.32).
+[^34]: GS 88, 130 (BGS 833.12).
+[^35]: GS 99, 235 (BGS 834.13).
+[^36]: GS 93, 808 (BGS 835.222).
+[^37]: GS 85, 626 (BGS 837.12).
+[^38]: GS 92, 436 (BGS 837.23).
+[^39]: GS 94, 8 (BGS 837.41).
+[^40]: GS 97, 244 (BGS 838.12).
