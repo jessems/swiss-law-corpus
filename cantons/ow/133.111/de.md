@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193793/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/209042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 2002 (Stand 1. Januar 2021)
+vom 4. Juni 2002 (Stand 1. Oktober 2021)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
 vom 2. Dezember 20011),
@@ -118,6 +118,7 @@ c.
 Finanzverwaltung:
 1.
 Finanz- und Rechnungswesen (eingeschlossen Finanzplanung),
+1a. * IKS-Fachstelle,
 2.
 Lohnbuchhaltung,
 3.
@@ -158,13 +159,14 @@ Schwangerschaftsberatung und Prävention/Sexualpädagogik,
 Kranken- und Unfallversicherung,
 9.
 Bewilligungen für Berufe der Gesundheitspflege,
-10. Bestattungen,
 3
 
 133.111
+10.
 11.
 12.
 
+Bestattungen,
 Tierschutz,
 Kontrolle Lebensmittel und Gebrauchsgegenstände (eingeschlossen Tierhaltung und Schlachtung, Laboratorium),
 13. * Tierseuchenbekämpfung (eingeschlossen Viehhandel, Hundehaltung), Fleischhygiene,
@@ -208,12 +210,13 @@ Gerichtsorganisation mit: Zivil-, Straf- und Verwaltungsrechtsverfahren (ohne Ge
 8. * Strafrechtsgesetzgebung und Begnadigungen,
 9.
 Bürgerrecht,
-10. * Aufsicht über Gemeinden, Korporationen, Teilsamen und Alpgenossenschaften, Flurgenossenschaften (ohne technische
-Aufsicht) und Wasserversorgungsgenossenschaften (ohne
-technische Aufsicht), ohne Wuhrgenossenschaften,
+
 4
 
 133.111
+10. * Aufsicht über Gemeinden, Korporationen, Teilsamen und Alpgenossenschaften, Flurgenossenschaften (ohne technische
+Aufsicht) und Wasserversorgungsgenossenschaften (ohne
+technische Aufsicht), ohne Wuhrgenossenschaften,
 11. * Zivilrecht mit: zivilrechtliche Verhältnisse (Zivilstand, Namensänderung), Schlichtungswesen (unter Vorbehalt der Aufsicht
 durch das Obergericht),
 12. Einwohnerkontrolle,
@@ -244,12 +247,12 @@ Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekind
 5. * Kindes- und Erwachsenenschutz mit: fürsorgerischer Unterbringung, internationaler Kindesentführung,
 6.
 Betreuung für Asylsuchende und Flüchtlinge,
-8. * Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinderund Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
-7. * …
 
 5
 
 133.111
+8. * Fachstelle Gesellschaftsfragen mit: Familienförderung, Kinderund Jugendförderung, Gesundheitsförderung, Integration, Fahrende, Beratungen mit Suchtberatung sowie Jugend- und Familienberatung, Ehe- und Lebensberatung;
+7. * …
 g. * Staatsanwaltschaft (unter Vorbehalt der Aufsicht durch das Obergericht):
 1.
 Strafverfolgung,
@@ -296,10 +299,6 @@ Wohnbau- und Eigentumsförderung,
 6.
 Statistik,
 7. * Handelsregister, Stiftungsaufsicht, Amtsnotariat,
-8. * Grundstückerwerb durch Personen im Ausland,
-9. * Grundbuch und Vermessung,
-10. * GIS-Koordination, Landinformationssystem,
-
 6
 
 133.111
@@ -308,6 +307,9 @@ c.
 
 d.
 
+8. * Grundstückerwerb durch Personen im Ausland,
+9. * Grundbuch und Vermessung,
+10. * GIS-Koordination, Landinformationssystem,
 11. * Öffentlicher Verkehr mit: Planung und Umsetzung der Leistungen des öffentlichen Verkehrs (Infrastruktur, Rollmaterial und
 Angebot), Vollzug der kantonalen Aufgaben gemäss Eisenbahngesetz, Konzessionen und kantonale Bewilligungen,
 Angebotsbestellungen und -vereinbarungen, Fahrplanwesen,
@@ -336,17 +338,19 @@ Sonntagsruhe, Ladenöffnung,
 Amt für Landwirtschaft und Umwelt:
 1.
 Agrarpolitik,
-2. * Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung, Milchwirtschaft, Alpwirtschaft, Pflanzenbau, Weinbau, Ökologie, Tierund Gewässerschutz in der Landwirtschaft, Bodenschutz in der
-Landwirtschaft, Hauswirtschaft (Beratung im ländlichen Raum),
-3. * Strukturverbesserungen und Fördermassnahmen mit: Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,
-4. * …
+2. * Beratung mit: Betriebswirtschaft/Marketing, Tierhaltung, Milchwirtschaft, Alpwirtschaft, Pflanzenbau, Weinbau, Ökologie,
+Tier- und Gewässerschutz in der Landwirtschaft, Bodenschutz
+in der Landwirtschaft, Hauswirtschaft (Beratung im ländlichen
+Raum),
+
 7
 
 133.111
+3. * Strukturverbesserungen und Fördermassnahmen mit: Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen, Umschulungsbeiträge, Wohnungsbau im ländlichen Raum, landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,
+4. * …
 5.
-6.
-
 Bodenrecht und Pachtrecht,
+6.
 Allgemeine und ökologische Direktzahlungen mit: Agrardatenerhebung,
 7.
 Umweltschutz mit: Luftreinhaltung, Lärmschutz, Störfallvorsorge, nichtionisierende Strahlen, Abfallbewirtschaftung, Sonderabfälle, wassergefährdende Flüssigkeiten, qualitativer und
@@ -387,6 +391,9 @@ Lehrmittel, Lehrerinnen- und Lehrerweiterbildung,
 Privatschulen und Privatunterricht (Aufsicht),
 5.
 Schulpsychologischer Dienst, Psychomotoriktherapie,
+8
+
+133.111
 6.
 Logopädischer Dienst,
 7.
@@ -396,9 +403,6 @@ Kantonsschule, Mittelschulen;
 c. * Amt für Berufsbildung:
 1.
 Lehraufsicht,
-8
-
-133.111
 2.
 berufliche Grundausbildung, Berufsmaturität,
 3.
@@ -443,6 +447,9 @@ Bergregal,
 5. * Kantons- und Nationalstrassen (inklusiv Radwege von kantonaler Bedeutung) mit: Projektierung, Bau, Betrieb und Unterhalt, Landerwerb,
 6.
 Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben);
+9
+
+133.111
 7. * …
 c. * Amt für Wald und Landschaft:
 1.
@@ -451,11 +458,7 @@ Waldentwicklung,
 Waldnutzung und Waldpflege,
 3.
 Strukturverbesserungen,
-9
-
-133.111
 4.
-
 Aus- und Weiterbildung des Forstpersonals, Beratung der
 Waldeigentümer,
 5.
@@ -487,12 +490,11 @@ Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
 4. * Verkehrsplanung im Bereich: der Rad-, Fuss- und Wanderwege von kantonaler Bedeutung, der Strassen von kantonaler Bedeutung,
 5. * Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt (Flugeinrichtungen und -hindernisse, Aussenlandungen
 im Gebirge),
-6. * Telekommunikationsanlagen,
-7. * Baukoordination.
-
 10
 
 133.111
+6. * Telekommunikationsanlagen,
+7. * Baukoordination.
 2. Gliederung
 Art. 7
 
@@ -538,8 +540,7 @@ Abs. 1 Bst. a seit 1. Juli 2004 (OGS 2004, 57),
 - Nachtrag vom 10. Juni 2008, in Kraft seit 1. Juli 2008 (OGS 2008, 49),
 - Nachtrag vom 12. August 2008, in Kraft seit 1. November 2008 (OGS
 2008, 74),
-- die Ausführungsbestimmungen zum Feuerwehrgesetz vom 2. Dezember
-2008, in Kraft seit 1. Januar 2009 (OGS 2008 103, Anhang),
+- die Ausführungsbestimmungen zum Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (OGS 2008 103, Anhang),
 - die Ausführungsbestimmungen zum Bundesgesetz über internationale
 Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 1. Juli 2009, in Kraft seit 1. Juli 2009 (OGS
 2009, 35),
@@ -573,7 +574,9 @@ seit 1. Januar 2014 (OGS 2013, 28),
 - Nachtrag vom 10. April 2018, in Kraft seit 1. Mai 2018 (OGS 2018, 7),
 - Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung vom 28. Januar 2020, in Kraft seit 1. März 2020 (OGS 2020, 2),
 - AB zum Einführungsgesetz zum Geldspielgesetz vom 22. Dezember
-2020, in Kraft seit 1.1.2021 (OGS 2021, 2)
+2020, in Kraft seit 1.1.2021 (OGS 2021, 2),
+- AB über das Interne Kontrollsystem IKS vom 21. September 2021, in
+Kraft seit 1. Oktober 2021 (OGS 2021, 31)
 
 13
 
@@ -745,16 +748,16 @@ OGS 2008, 49
 Erlass
 Art. 3 Abs. 1, c.
 Art. 3 Abs. 1, d.
-Art. 4 Abs. 1, c.,
-12.
+Art. 4 Abs. 1,
+c., 12.
 Art. 2 Abs. 1, a.
 Art. 2 Abs. 1, d.
 Art. 3 Abs. 1,
 b., 8.
 Art. 3 Abs. 1,
 b., 10.
-Art. 3 Abs. 1, c.,
-2.
+Art. 3 Abs. 1,
+c., 2.
 Art. 3 Abs. 1, f.,
 2.
 Art. 4
@@ -980,8 +983,8 @@ Art. 3 Abs. 1,
 b., 7.
 Art. 3 Abs. 1,
 b., 8.
-Art. 3 Abs. 1, c.,
-2.
+Art. 3 Abs. 1,
+c., 2.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 2
 Art. 3 Abs. 2, b.
@@ -1002,8 +1005,8 @@ Art. 4 Abs. 2, b.
 Art. 5 Abs. 1,
 b., 1.
 Art. 6 Abs. 1, a.
-Art. 6 Abs. 1, c.,
-14.
+Art. 6 Abs. 1,
+c., 14.
 Art. 1 Abs. 2
 
 eingefügt
@@ -1182,10 +1185,10 @@ OGS 2010, 86
 
 Art. 3 Abs. 1,
 b., 5.
-Art. 3 Abs. 1, c.,
-2.
-Art. 4 Abs. 1, c.,
-8.
+Art. 3 Abs. 1,
+c., 2.
+Art. 4 Abs. 1,
+c., 8.
 Art. 1 Abs. 1, e.
 Art. 3 Abs. 1,
 a., 1.
@@ -1194,23 +1197,23 @@ a., 4.
 Art. 6 Abs. 1,
 a., 2.
 Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, c.,
-12.
-Art. 6 Abs. 1, c.,
-13.
-Art. 6 Abs. 1, c.,
-15.
-Art. 6 Abs. 1, c.,
-16.
-Art. 6 Abs. 1, c.,
-17.
+Art. 6 Abs. 1,
+c., 12.
+Art. 6 Abs. 1,
+c., 13.
+Art. 6 Abs. 1,
+c., 15.
+Art. 6 Abs. 1,
+c., 16.
+Art. 6 Abs. 1,
+c., 17.
 Art. 6 Abs. 1, d.
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1, c.
 Art. 5 Abs. 1, d.
 Art. 5 Abs. 1, e.
-Art. 4 Abs. 1, c.,
-7.
+Art. 4 Abs. 1,
+c., 7.
 Art. 3 Abs. 1,
 b., 11.
 Art. 3 Abs. 1,
@@ -1219,8 +1222,8 @@ Art. 3 Abs. 1,
 b., 16.
 Art. 3 Abs. 1, g.
 Art. 3 Abs. 2, a.
-Art. 3 Abs. 2, c.,
-3.
+Art. 3 Abs. 2,
+c., 3.
 
 eingefügt
 aufgehoben
@@ -1406,8 +1409,8 @@ OGS 2010, 96
 
 Art. 2 Abs. 1,
 a., 1.
-Art. 2 Abs. 1, c.,
-5.
+Art. 2 Abs. 1,
+c., 5.
 Art. 2 Abs. 1,
 e., 1.
 Art. 3 Abs. 1, b.
@@ -1421,12 +1424,12 @@ Art. 3 Abs. 1, f.,
 8.
 Art. 4 Abs. 1,
 b., 11.
-Art. 4 Abs. 1, c.,
-3.
-Art. 4 Abs. 1, c.,
-13.
-Art. 4 Abs. 1, c.,
-14.
+Art. 4 Abs. 1,
+c., 3.
+Art. 4 Abs. 1,
+c., 13.
+Art. 4 Abs. 1,
+c., 14.
 Art. 6 Abs. 1,
 a., 1.
 Art. 6 Abs. 1,
@@ -1443,8 +1446,8 @@ Art. 6 Abs. 1,
 d., 6.
 Art. 6 Abs. 1,
 d., 7.
-Art. 2 Abs. 1, c.,
-9.
+Art. 2 Abs. 1,
+c., 9.
 
 geändert
 
@@ -1644,12 +1647,12 @@ Art. 3 Abs. 1, f.,
 7.
 Art. 3 Abs. 1, f.,
 8.
-Art. 4 Abs. 1, c.,
-6.
+Art. 4 Abs. 1,
+c., 6.
 Art. 3 Abs. 1,
 b., 8.
-Art. 3 Abs. 1, c.,
-3.
+Art. 3 Abs. 1,
+c., 3.
 Art. 3 Abs. 1, f.,
 8.
 Art. 2 Abs. 1,
@@ -1662,20 +1665,45 @@ Art. 1 Abs. 1,
 a., 6.
 Art. 1 Abs. 1,
 a., 7.
-Art. 1 Abs. 1, c.,
-3.
-Art. 1 Abs. 1, c.,
-4.
-Art. 4 Abs. 1, c.,
-5.
-Art. 4 Abs. 1, c.,
-13.
+Art. 1 Abs. 1,
+c., 3.
+Art. 1 Abs. 1,
+c., 4.
+Art. 4 Abs. 1,
+c., 5.
+Art. 4 Abs. 1,
+c., 13.
 
 geändert
 
 OGS 2021, 2
 
 18
+
+133.111
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.09.2021
+
+01.10.2021
+
+Art. 2 Abs. 1,
+c., 1a.
+
+eingefügt
+
+OGS 2021, 31
+
+19
 
 133.111
 
@@ -1699,10 +1727,10 @@ Art. 1 Abs. 1,
 a., 6.
 Art. 1 Abs. 1,
 a., 7.
-Art. 1 Abs. 1, c.,
-3.
-Art. 1 Abs. 1, c.,
-4.
+Art. 1 Abs. 1,
+c., 3.
+Art. 1 Abs. 1,
+c., 4.
 Art. 1 Abs. 1,
 d., 4.
 Art. 1 Abs. 1, e.
@@ -1714,10 +1742,12 @@ Art. 2 Abs. 1,
 a., 2.
 Art. 2 Abs. 1,
 b., 1.
-Art. 2 Abs. 1, c.,
-5.
-Art. 2 Abs. 1, c.,
-9.
+Art. 2 Abs. 1,
+c., 1a.
+Art. 2 Abs. 1,
+c., 5.
+Art. 2 Abs. 1,
+c., 9.
 Art. 2 Abs. 1, d.
 Art. 2 Abs. 1,
 d., 2.
@@ -1726,8 +1756,6 @@ d., 3.
 Art. 2 Abs. 1,
 d., 3.
 Art. 2 Abs. 1, e.
-Art. 2 Abs. 1,
-e., 1.
 
 04.06.2002
 10.06.2008
@@ -1825,6 +1853,14 @@ geändert
 
 OGS 2008, 49
 
+21.09.2021
+
+01.10.2021
+
+eingefügt
+
+OGS 2021, 31
+
 14.12.2010
 
 01.01.2011
@@ -1870,18 +1906,14 @@ aufgehoben
 OGS 2012, 24
 
 10.06.2008
-14.12.2010
 
 01.07.2008
-01.01.2011
 
 eingefügt
-geändert
 
 OGS 2008, 49
-OGS 2010, 96
 
-19
+20
 
 133.111
 
@@ -1895,6 +1927,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 2 Abs. 1,
+e., 1.
 Art. 2 Abs. 1,
 e., 13.
 Art. 2 Abs. 1,
@@ -1933,10 +1967,16 @@ b., 13.
 Art. 3 Abs. 1,
 b., 16.
 Art. 3 Abs. 1, c.
-Art. 3 Abs. 1, c.,
-2.
-Art. 3 Abs. 1, c.,
-2.
+Art. 3 Abs. 1,
+c., 2.
+
+14.12.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 96
 
 13.03.2012
 
@@ -2098,15 +2138,7 @@ geändert
 OGS 2003, 23
 OGS 2004, 57
 
-10.06.2008
-
-01.07.2008
-
-geändert
-
-OGS 2008, 49
-
-20
+21
 
 133.111
 
@@ -2120,10 +2152,12 @@ Inkrafttreten
 
 Fundstelle
 
-Art. 3 Abs. 1, c.,
-2.
-Art. 3 Abs. 1, c.,
-3.
+Art. 3 Abs. 1,
+c., 2.
+Art. 3 Abs. 1,
+c., 2.
+Art. 3 Abs. 1,
+c., 3.
 Art. 3 Abs. 1, d.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
@@ -2150,8 +2184,8 @@ Art. 3 Abs. 2
 Art. 3 Abs. 2, a.
 Art. 3 Abs. 2, b.
 Art. 3 Abs. 2, c.
-Art. 3 Abs. 2, c.,
-3.
+Art. 3 Abs. 2,
+c., 3.
 Art. 4
 Art. 4 Abs. 1,
 a., 3.
@@ -2159,8 +2193,14 @@ Art. 4 Abs. 1,
 a., 4.
 Art. 4 Abs. 1,
 a., 4.
-Art. 4 Abs. 1,
-b., 5.
+
+10.06.2008
+
+01.07.2008
+
+geändert
+
+OGS 2008, 49
 
 02.12.2008
 
@@ -2318,15 +2358,7 @@ aufgehoben
 
 OGS 2009, 41
 
-10.06.2008
-
-01.07.2008
-
-aufgehoben
-
-OGS 2008, 49
-
-21
+22
 
 133.111
 
@@ -2341,6 +2373,8 @@ Inkrafttreten
 Fundstelle
 
 Art. 4 Abs. 1,
+b., 5.
+Art. 4 Abs. 1,
 b., 7.
 Art. 4 Abs. 1,
 b., 7.
@@ -2352,24 +2386,24 @@ Art. 4 Abs. 1,
 b., 10.
 Art. 4 Abs. 1,
 b., 11.
-Art. 4 Abs. 1, c.,
-3.
-Art. 4 Abs. 1, c.,
-5.
-Art. 4 Abs. 1, c.,
-6.
-Art. 4 Abs. 1, c.,
-7.
-Art. 4 Abs. 1, c.,
-8.
-Art. 4 Abs. 1, c.,
-12.
-Art. 4 Abs. 1, c.,
-13.
-Art. 4 Abs. 1, c.,
-13.
-Art. 4 Abs. 1, c.,
-14.
+Art. 4 Abs. 1,
+c., 3.
+Art. 4 Abs. 1,
+c., 5.
+Art. 4 Abs. 1,
+c., 6.
+Art. 4 Abs. 1,
+c., 7.
+Art. 4 Abs. 1,
+c., 8.
+Art. 4 Abs. 1,
+c., 12.
+Art. 4 Abs. 1,
+c., 13.
+Art. 4 Abs. 1,
+c., 13.
+Art. 4 Abs. 1,
+c., 14.
 Art. 4 Abs. 1,
 d., 2.
 Art. 4 Abs. 1,
@@ -2380,8 +2414,14 @@ Art. 4 Abs. 1,
 d., 9.
 Art. 4 Abs. 1,
 d., 10.
-Art. 4 Abs. 2, b.
-Art. 4 Abs. 2, b.
+
+10.06.2008
+
+01.07.2008
+
+aufgehoben
+
+OGS 2008, 49
 
 18.10.2005
 
@@ -2543,19 +2583,7 @@ eingefügt
 
 OGS 2018, 7
 
-18.10.2005
-10.06.2008
-
-01.01.2006
-01.07.2008
-
-geändert
-aufgehoben
-
-OGs 2005, 70
-OGS 2008, 49
-
-22
+23
 
 133.111
 
@@ -2569,6 +2597,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 4 Abs. 2, b.
+Art. 4 Abs. 2, b.
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1,
 b., 1.
@@ -2587,18 +2617,18 @@ b., 5.
 Art. 6 Abs. 1,
 b., 7.
 Art. 6 Abs. 1, c.
-Art. 6 Abs. 1, c.,
-12.
-Art. 6 Abs. 1, c.,
-13.
-Art. 6 Abs. 1, c.,
-14.
-Art. 6 Abs. 1, c.,
-15.
-Art. 6 Abs. 1, c.,
-16.
-Art. 6 Abs. 1, c.,
-17.
+Art. 6 Abs. 1,
+c., 12.
+Art. 6 Abs. 1,
+c., 13.
+Art. 6 Abs. 1,
+c., 14.
+Art. 6 Abs. 1,
+c., 15.
+Art. 6 Abs. 1,
+c., 16.
+Art. 6 Abs. 1,
+c., 17.
 Art. 6 Abs. 1, d.
 Art. 6 Abs. 1,
 d., 3.
@@ -2608,18 +2638,24 @@ Art. 6 Abs. 1,
 d., 5.
 Art. 6 Abs. 1,
 d., 6.
-Art. 6 Abs. 1,
-d., 7.
 
+18.10.2005
+10.06.2008
 09.02.2010
 10.06.2008
 
+01.01.2006
+01.07.2008
 01.07.2010
 01.07.2008
 
 geändert
+aufgehoben
+geändert
 geändert
 
+OGs 2005, 70
+OGS 2008, 49
 OGS 2010, 5
 OGS 2008, 49
 
@@ -2767,6 +2803,23 @@ geändert
 
 OGS 2010, 96
 
+24
+
+133.111
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 6 Abs. 1,
+d., 7.
+
 14.12.2010
 
 01.01.2011
@@ -2775,4 +2828,4 @@ geändert
 
 OGS 2010, 96
 
-23
+25
