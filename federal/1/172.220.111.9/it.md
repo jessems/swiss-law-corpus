@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA)"
 short: "OPers-PRA"
 lang: "it"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20201001/it/xml/fedlex-data-admin-ch-eli-cc-2005-764-20201001-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2005-764-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul personale impiegato per la promozione<br>della pace, il rafforz
 
 (OPers-PRA)
 
-del 2 dicembre 2005 (Stato 1° ottobre 2020)
+del 2 dicembre 2005 (Stato 1° ottobre 2021) (Stato 1° ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -135,9 +135,9 @@ La persona in via d’assunzione deve compilare un questionario medico. Deve sot
 
 <sup>1</sup> I criteri determinanti per la valutazione della funzione sono la formazione preliminare richiesta, l’entità dei compiti e il livello delle esigenze, responsabilità e rischi inerenti alla funzione.
 
-<sup>2</sup> Il dipartimento competente assegna ogni funzione a una fascia di funzione e a una classe di stipendio conformemente all’allegato 2 della presente ordinanza. La valutazione delle funzioni della classe di stipendio 32 o di una classe superiore sottostà all’approvazione del DFF.
+<sup>2</sup> Il dipartimento competente assegna ogni funzione a una classe di stipendio. La valutazione delle funzioni della classe di stipendio 32 o di una classe superiore sottostà all’approvazione del DFF.[^29]
 
-<sup>3</sup> ... [^29]
+<sup>3</sup> ... [^30]
 
 <sup>4</sup> Per le persone impiegate a tempo determinato e a scopo di formazione, valgono le disposizioni del DFF per i praticanti.
 
@@ -151,9 +151,9 @@ La persona in via d’assunzione deve compilare un questionario medico. Deve sot
 
 ###### Art. 16 Aumenti di stipendio
 
-<sup>1</sup> Il servizio competente può concedere aumenti di stipendio in caso di impieghi di durata almeno pari a un anno oppure se la persona assume una funzione attribuita a una classe di stipendio superiore.[^30]
+<sup>1</sup> Il servizio competente può concedere aumenti di stipendio in caso di impieghi di durata almeno pari a un anno oppure se la persona assume una funzione attribuita a una classe di stipendio superiore.[^31]
 
-<sup>2</sup> Gli aumenti di stipendio non possono superare l’evoluzione prevista dall’articolo 39 capoverso 3 OPers[^31] per il livello di valutazione 3. Quando la persona assume una funzione attribuita a una classe di stipendio superiore, il servizio competente può derogare a questa regola se lo stipendio non corrisponde al valore effettivo della funzione.[^32]
+<sup>2</sup> Gli aumenti di stipendio non possono superare l’evoluzione prevista dall’articolo 39 capoverso 3 OPers[^32] per il livello di valutazione 3. Quando la persona assume una funzione attribuita a una classe di stipendio superiore, il servizio competente può derogare a questa regola se lo stipendio non corrisponde al valore effettivo della funzione.[^33]
 
 <sup>3</sup> Lo stipendio degli impiegati della Confederazione ai sensi dell’articolo 12 capoverso 2 viene aumentato conformemente al capoverso 2 solo se l’impiego si protrae oltre la fine dell’anno. L’aumento di stipendio ha effetto a partire dal 1° gennaio. Rimane salva l’approvazione del dipartimento da cui proviene l’impiegato.
 
@@ -171,27 +171,27 @@ La persona in via d’assunzione deve compilare un questionario medico. Deve sot
 
 <sup>2</sup> Essa costituisce un indennizzo per le condizioni particolari d’impiego come disponibilità permanente, isolamento, clima e privazioni nonché una compensazione materiale per i costi supplementari connessi con l’impiego.
 
-<sup>3</sup> Il dipartimento competente ne stabilisce l’ammontare previo coordinamento con gli altri dipartimenti. L’importo non deve superare i 900 franchi al mese.[^33]
+<sup>3</sup> Il dipartimento competente ne stabilisce l’ammontare previo coordinamento con gli altri dipartimenti. L’importo non deve superare i 900 franchi al mese.[^34]
 
-<sup>4</sup> ... [^34]
+<sup>4</sup> ... [^35]
 
 ###### Art. 19 Indennità di rischio
 
 <sup>1</sup> In caso di elevato rischio per la vita e l’integrità fisica può essere corrisposta un’indennità di rischio.
 
-<sup>2</sup> Il dipartimento competente ne stabilisce l’ammontare previo coordinamento con gli altri dipartimenti. L’importo non deve sperare i 900 franchi al mese.[^35]
+<sup>2</sup> Il dipartimento competente ne stabilisce l’ammontare previo coordinamento con gli altri dipartimenti. L’importo non deve sperare i 900 franchi al mese.[^36]
 
-<sup>3</sup> ... [^36]
+<sup>3</sup> ... [^37]
 
-###### Art. 20[^37] Indennità versate da terzi
+###### Art. 20[^38] Indennità versate da terzi
 
-Le indennità versate da un Paese, da un’organizzazione internazionale o da terzi devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44, 51 e 51*a* OPers[^38].
+Le indennità versate da un Paese, da un’organizzazione internazionale o da terzi devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44, 51 e 51*a* OPers[^39].
 
 ## Sezione 3: Prestazioni sociali
 
-###### Art. 21 Cassa pensione[^39]
+###### Art. 21 Cassa pensione[^40]
 
-<sup>1</sup> Per la durata del rapporto di lavoro, il personale è assicurato presso la Cassa pensioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 2007[^40] per gli impiegati e gli aventi diritto alle rendite della cassa di previdenza della Confederazione.
+<sup>1</sup> Per la durata del rapporto di lavoro, il personale è assicurato presso la Cassa pensioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 2007[^41] per gli impiegati e gli aventi diritto alle rendite della cassa di previdenza della Confederazione.
 
 <sup>2</sup> Se il salario annuo determinante di un dipendente della Confederazione subisce una modifica a causa di un impiego, il guadagno assicurato è nuovamente stabilito indipendentemente dalla durata dell’impiego.
 
@@ -201,9 +201,9 @@ Le indennità versate da un Paese, da un’organizzazione internazionale o da te
 
 ###### Art. 22 Assicurazione
 
-<sup>1</sup> Il personale è assicurato contro le malattie e gli incidenti secondo la legge federale del 19 giugno 1992[^41] sull’assicurazione militare.
+<sup>1</sup> Il personale è assicurato contro le malattie e gli incidenti secondo la legge federale del 19 giugno 1992[^42] sull’assicurazione militare.
 
-<sup>2</sup> Il DFAE coordina, d’intesa con l’AFF, prestazioni complementari adeguate per i rischi relativi ai costi di cura, invalidità e morte non compresi nelle prestazioni dell’assicurazione militare.[^42]
+<sup>2</sup> Il DFAE coordina, d’intesa con l’AFF, prestazioni complementari adeguate per i rischi relativi ai costi di cura, invalidità e morte non compresi nelle prestazioni dell’assicurazione militare.[^43]
 
 ## Sezione 4: Orario di lavoro, vacanze, congedi
 
@@ -218,7 +218,7 @@ L’orario di lavoro e il piano di servizio dipendono dalle esigenze dell’impi
 Ogni anno civile il personale ha diritto a:
 
 - a. sei settimane di vacanza fino all’anno civile incluso in cui compie il 49° anno di età;
-- b. sette settimane di vacanza a partire dall’anno civile in cui compie il 50° anno di età.[^43]
+- b. sette settimane di vacanza a partire dall’anno civile in cui compie il 50° anno di età.[^44]
 
 <sup>2</sup> Con questo diritto sono compensati i giorni festivi nel luogo d’impiego. I giorni festivi ufficiali svizzeri che cadono in un giorno lavorativo possono essere compensati mediante tempo libero, sempre che le esigenze di servizio lo consentano.
 
@@ -239,35 +239,35 @@ Ogni anno civile il personale ha diritto a:
 Il servizio competente assume i seguenti costi del viaggio di vacanza diretto:
 
 - a. per principio: i costi di un viaggio tra il luogo d’impiego e il paese di domicilio o di provenienza;
-- b. se la destinazione non coincide con il Paese di domicilio o di provenienza: al massimo i costi di un volo diretto per la Svizzera.[^44]
+- b. se la destinazione non coincide con il Paese di domicilio o di provenienza: al massimo i costi di un volo diretto per la Svizzera.[^45]
 
-<sup>4bis</sup> I giustificativi del viaggio di vacanza di cui al capoverso 4 devono essere prodotti in ogni caso. Si applicano i prezzi di riferimento della Centrale viaggi della Confederazione per un viaggio al prezzo più conveniente in classe economica. È fatto salvo l’articolo 29 capoverso 3.[^45]
+<sup>4bis</sup> I giustificativi del viaggio di vacanza di cui al capoverso 4 devono essere prodotti in ogni caso. Si applicano i prezzi di riferimento della Centrale viaggi della Confederazione per un viaggio al prezzo più conveniente in classe economica. È fatto salvo l’articolo 29 capoverso 3.[^46]
 
-<sup>5</sup> Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego, le persone di accompagnamento e i figli hanno diritto a un viaggio di vacanza pagato ogni 12 mesi di impiego all’estero. I costi del viaggio sono assunti nei limiti fissati ai capoversi 4 e 4<sup>bis</sup>.[^46]
+<sup>5</sup> Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego, le persone di accompagnamento e i figli hanno diritto a un viaggio di vacanza pagato ogni 12 mesi di impiego all’estero. I costi del viaggio sono assunti nei limiti fissati ai capoversi 4 e 4<sup>bis</sup>.[^47]
 
 <sup>6</sup> Se un altro Paese, un’organizzazione internazionale oppure terzi accordano già viaggi di vacanza pagati, il diritto ai viaggi di vacanza pagati viene ridotto in modo corrispondente.
 
-<sup>7</sup> Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego, il servizio competente può decidere di pagare, al posto di un viaggio di vacanza per la persona assunta, il viaggio di una persona di accompagnamento o di un figlio in visita nel luogo d’impiego. I costi del viaggio sono assunti nei limiti fissati ai capoversi 4 e 4<sup>bis</sup>.[^47]
+<sup>7</sup> Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego, il servizio competente può decidere di pagare, al posto di un viaggio di vacanza per la persona assunta, il viaggio di una persona di accompagnamento o di un figlio in visita nel luogo d’impiego. I costi del viaggio sono assunti nei limiti fissati ai capoversi 4 e 4<sup>bis</sup>.[^48]
 
-###### Art. 26 Congedi pagati[^48]
+###### Art. 26 Congedi pagati[^49]
 
 Il personale ha diritto al massimo a:
 
 - a. due giorni lavorativi per fare e disfare i bagagli, sia all’inizio che al termine dell’impiego;
-- b.[^49] un giorno lavorativo per il proprio matrimonio, compreso il matrimonio civile, o per la registrazione dell’unione domestica;
-- c.[^50] dieci giorni lavorativi per la nascita di un figlio proprio (congedo parternità) oppure di quello del partner registrato; questi giorni devono essere presi di seguito o singolarmente, nei dodici mesi successivi alla nascita di uno o più figli;
-- d.[^51] tre giorni lavorativi per organizzare la cura di familiari (coniuge, partner registrato, convivente, figli o genitori) colpiti inaspettatamente da una malattia grave o da un infortunio;
-- e.[^52] tre giorni lavorativi per il decesso di un familiare di cui alla lettera d;
+- b.[^50] un giorno lavorativo per il proprio matrimonio, compreso il matrimonio civile, o per la registrazione dell’unione domestica;
+- c.[^51] dieci giorni lavorativi per la nascita di un figlio proprio (congedo parternità) oppure di quello del partner registrato; questi giorni devono essere presi di seguito o singolarmente, nei dodici mesi successivi alla nascita di uno o più figli;
+- d.[^52] tre giorni lavorativi per organizzare la cura di familiari (coniuge, partner registrato, convivente, figli o genitori) colpiti inaspettatamente da una malattia grave o da un infortunio;
+- e.[^53] tre giorni lavorativi per il decesso di un familiare di cui alla lettera d;
 - f. fino a un giorno di lavoro per la partecipazione ai funerali di un altro parente o di terzi;
 - g. il tempo necessario in caso di convocazione da parte delle autorità, se non si tratta di una questione privata;
-- h.[^53] gli stessi giorni di congedo, per numero e frequenza, concessi sul luogo d’impiego dalle organizzazioni internazionali, allo scopo di riprendersi dal lavoro svolto in condizioni particolarmente difficili e gravose;
-- i.[^54] gli stessi giorni di congedo, per numero e frequenza, concessi sul luogo d’impiego dal servizio competente nel caso di impieghi bilaterali, allo scopo di riprendersi dal lavoro svolto in condizioni particolarmente difficili e gravose.
+- h.[^54] gli stessi giorni di congedo, per numero e frequenza, concessi sul luogo d’impiego dalle organizzazioni internazionali, allo scopo di riprendersi dal lavoro svolto in condizioni particolarmente difficili e gravose;
+- i.[^55] gli stessi giorni di congedo, per numero e frequenza, concessi sul luogo d’impiego dal servizio competente nel caso di impieghi bilaterali, allo scopo di riprendersi dal lavoro svolto in condizioni particolarmente difficili e gravose.
 
-###### Art. 27 Viaggi connessi a congedi pagati[^55]
+###### Art. 27 Viaggi connessi a congedi pagati[^56]
 
 <sup>1</sup> Il servizio competente può assumere i costi di viaggio nei casi di cui all’articolo 26 lettere c–e e g. Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego, i costi di viaggio sostenuti dagli accompagnatori e dai figli possono essere rimborsati se comprovati.
 
-<sup>2</sup> Per i congedi ai sensi dell’articolo 26 lettere h e i, il servizio competente può scegliere un luogo di riposo per la persona assunta e rimborsarle i costi di viaggio.[^56]
+<sup>2</sup> Per i congedi ai sensi dell’articolo 26 lettere h e i, il servizio competente può scegliere un luogo di riposo per la persona assunta e rimborsarle i costi di viaggio.[^57]
 
 <sup>3</sup> Per il calcolo dei costi di viaggio si applica per analogia l’articolo 25 capoverso 4.
 
@@ -277,17 +277,17 @@ Il personale ha diritto al massimo a:
 
 <sup>1</sup> Il servizio competente determina l’equipaggiamento messo a disposizione dalla Confederazione.
 
-<sup>2</sup> Esso organizza il trasporto e ne copre le spese effettive secondo l’allegato 1.[^57]
+<sup>2</sup> Esso organizza il trasporto e ne copre le spese effettive secondo l’allegato 1.[^58]
 
 ###### Art. 29 Spese di viaggio
 
-<sup>1</sup> Il servizio competente assume i costi del viaggio diretto andata e ritorno. Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego, assume anche i costi comprovati del viaggio della persona di accompagnamento e dei figli. Questi costi sono calcolati in conformità degli articoli 45, 46 e 47 capoversi 1 e 2 dell’ordinanza del DFF del 6 dicembre 2001[^58] concernente l’ordinanza sul personale federale (O-OPers).[^59]
+<sup>1</sup> Il servizio competente assume i costi del viaggio diretto andata e ritorno. Se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego, assume anche i costi comprovati del viaggio della persona di accompagnamento e dei figli. Questi costi sono calcolati in conformità degli articoli 45, 46 e 47 capoversi 1 e 2 dell’ordinanza del DFF del 6 dicembre 2001[^59] concernente l’ordinanza sul personale federale (O-OPers).[^60]
 
 <sup>2</sup> Se i costi effettivi di un viaggio autorizzato con il proprio veicolo superano, pernottamenti e pasti compresi, i costi del volo diretto, il servizio competente versa al massimo l’importo corrispondente al prezzo del biglietto d’aereo conformemente al capoverso 1.
 
 <sup>3</sup> Il servizio competente non assume costi di viaggio quando è data la possibilità di viaggiare gratuitamente.
 
-###### Art. 30[^60] Spese per il trasporto degli effetti personali
+###### Art. 30[^61] Spese per il trasporto degli effetti personali
 
 <sup>1</sup> A seconda della durata dell’impiego e delle condizioni vigenti sul posto, gli effetti personali possono essere trasportati sotto forma di bagaglio accompagnato o in eccedenza, oppure come merce. Essi comprendono sia materiale per l’impiego e la formazione messo a disposizione dal servizio competente sia oggetti privati.
 
@@ -303,19 +303,19 @@ Il personale ha diritto al massimo a:
 
 <sup>2</sup> Le spese d’alloggio in albergo sono pagate solo nei primi 60 giorni d’impiego. È possibile derogare a questo termine per motivi di sicurezza o se le circostanze lo richiedono.
 
-<sup>3</sup> Il servizio competente può versare un’indennità giornaliera per il vitto che corrisponda ai costi abituali locali. L’indennità è ridotta a partire dal 61° giorno d’impiego.[^61]
+<sup>3</sup> Il servizio competente può versare un’indennità giornaliera per il vitto che corrisponda ai costi abituali locali. L’indennità è ridotta a partire dal 61° giorno d’impiego.[^62]
 
 <sup>4</sup> Il servizio competente non assume o assume solo una parte dei costi di vitto e alloggio delle persone assunte che prendono domicilio nel luogo d’impiego.
 
-###### Art. 32[^62] Costi dei viaggi di servizio ordinati
+###### Art. 32[^63] Costi dei viaggi di servizio ordinati
 
 Per il rimborso dei costi dei viaggi di servizio ordinati del personale si applicano gli articoli 29 e 30 capoversi 1 e 2.
 
 ###### Art. 33 Costi di formazione dei figli
 
-<sup>1</sup> Il servizio competente assume i costi effettivi della formazione dei figli fino ad un massimo di 24 000 franchi all’anno per figlio se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego ed è versato un assegno familiare conformemente all’articolo 51 OPers[^63].[^64]
+<sup>1</sup> Il servizio competente assume i costi effettivi della formazione dei figli fino ad un massimo di 24 000 franchi all’anno per figlio se il contratto di lavoro prevede espressamente il ricongiungimento familiare sul luogo d’impiego ed è versato un assegno familiare conformemente all’articolo 51 OPers[^64].[^65]
 
-<sup>2</sup> Si applicano per analogia gli articoli 128 e 129 dell’ordinanza del DFAE del 20 settembre 2002[^65] concernente l’ordinanza sul personale federale (O-OPers-DFAE).
+<sup>2</sup> Si applicano per analogia gli articoli 128 e 129 dell’ordinanza del DFAE del 20 settembre 2002[^66] concernente l’ordinanza sul personale federale (O-OPers-DFAE).
 
 ###### Art. 34 Costi accessori
 
@@ -325,9 +325,9 @@ Il servizio competente può rifondere un importo massimo di 450 franchi al mese 
 
 <sup>1</sup> Durante l’impiego, possono essere indennizzati il danneggiamento, il furto o la perdita di oggetti appartenenti alla persona assunta, senza che questa ne abbia colpa alcuna, fino a un importo di 5000 franchi se i danni non sono coperti dall’assicurazione militare, da un’assicurazione privata o dalla responsabilità civile di terzi.
 
-<sup>2</sup> ...[^66]
+<sup>2</sup> ...[^67]
 
-<sup>3</sup> Su richiesta il servizio competente può rifondere a chi esercita un’attività indipendente le spese comprovate derivanti dal mantenimento del proprio ufficio o studio durante il periodo d’impiego. Il servizio competente determina caso per caso il contributo mensile. Detto contributo non può superare i 6000 franchi al mese ed è concesso al massimo per un anno.[^67]
+<sup>3</sup> Su richiesta il servizio competente può rifondere a chi esercita un’attività indipendente le spese comprovate derivanti dal mantenimento del proprio ufficio o studio durante il periodo d’impiego. Il servizio competente determina caso per caso il contributo mensile. Detto contributo non può superare i 6000 franchi al mese ed è concesso al massimo per un anno.[^68]
 
 ###### Art. 36 Indennità versate da terzi
 
@@ -337,7 +337,7 @@ Se un altro Paese, un’organizzazione internazionale o terzi assumono una parte
 
 ###### Art. 37 Responsabilità
 
-La responsabilità per danni e quella penale sono rette dalla legge del 14 marzo 1958[^68] sulla responsabilità nonché, per le persone attive in un impiego militare, dalla legge militare del 3 febbraio 1995 e dal codice penale militare del 13 giugno 1927[^69].
+La responsabilità per danni e quella penale sono rette dalla legge del 14 marzo 1958[^69] sulla responsabilità nonché, per le persone attive in un impiego militare, dalla legge militare del 3 febbraio 1995 e dal codice penale militare del 13 giugno 1927[^70].
 
 ###### Art. 38 Segreto d’ufficio
 
@@ -345,7 +345,7 @@ La responsabilità per danni e quella penale sono rette dalla legge del 14 marzo
 
 <sup>2</sup> Il contratto di lavoro deve rendere attente le persone assunte sulle conseguenze penali e disciplinari che la violazione del segreto d’ufficio comporta.
 
-###### Art. 39[^70]
+###### Art. 39[^71]
 
 # Capitolo 6: Disposizioni finali
 
@@ -355,13 +355,13 @@ I dipartimenti competenti emanano le disposizioni esecutive valide per il propri
 
 ###### Art. 41 Diritto previgente: abrogazione
 
-L’ordinanza del 24 aprile 1996[^71] sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
+L’ordinanza del 24 aprile 1996[^72] sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
 
 ###### Art. 42 Modifica del diritto vigente
 
-...[^72]
+...[^73]
 
-###### Art. 43[^73]
+###### Art. 43[^74]
 
 ###### Art. 44 Entrata in vigore
 
@@ -401,66 +401,6 @@ Allegato 1
 
 Allegato 2
 
-(art. 14 cpv. 2)
-
-# Assegnazione alle fasce di funzione e alle classi di stipendio
-
-## Fascia di funzione 1
-
-Classi di stipendio di riferimento 4–9
-
-Impiegati con formazione specifica che sono chiamati a svolgere, in un contesto internazionale, lavori più o meno difficili per i quali è necessaria una formazione.
-
-Ne fanno parte ad esempio autisti, allrounder, magazzinieri, corrieri.
-
-## Fascia di funzione 2
-
-Classi di stipendio di riferimento 10–14
-
-Impiegati che hanno assolto una formazione professionale e con formazione specifica, che sono chiamati a svolgere, in un contesto internazionale e in modo indipendente, lavori professionali più o meno difficili oppure che dirigono un gruppo di piccole o medie dimensioni.
-
-Ne fanno parte ad esempio artigiani, impiegati di commercio, personale infermieristico ND I, personale di vigilanza e di sicurezza.
-
-## Fascia di funzione 3
-
-Classi di stipendio di riferimento 15–17
-
-Impiegati con formazione ed esperienza necessarie e con formazione specifica, che sono chiamati a svolgere, in un contesto internazionale e in modo indipendente, lavori qualificati per i quali sono richieste estese competenze tecniche oppure che dirigono un gruppo più grande con competenze estese.
-
-Ne fanno parte ad esempio agenti della polizia militare con una formazione di polizia, personale infermieristico ND II, capi del servizio amministrativo, capo cuochi.
-
-## Fascia di funzione 4
-
-Classi di stipendio di riferimento 18–21
-
-Impiegati con formazione ed esperienza necessarie e con formazione specifica, ai quali sono affidati compiti tecnici o dirigenziali qualificati in ambito militare, scientifico, tecnico, logistico o amministrativo, che svolgono in modo indipendente in un contesto internazionale.
-
-Ne fanno parte ad esempio osservatori elettorali, consulenti di polizia, periti doganali, supervisori allo sminamento 1, ufficiali di riparazioni, ufficiali automobilisti.
-
-## Fascia di funzione 5
-
-Classi di stipendio di riferimento 22–25
-
-Impiegati con formazione superiore ed esperienza necessarie e con formazione specifica, chiamati a svolgere in qualità di esperti o capi di un gruppo nazionale o internazionale impegnativi compiti tecnici, scientifici, amministrativi o militari nel loro settore specializzato. Possono essere chiamati a svolgere funzioni di osservazione, consulenza, analisi, pianificazione e strategia o a condurre negoziati con autorità e organizzazioni nazionali e internazionali.
-
-Ne fanno parte ad esempio osservatori elettorali in missione di lunga durata, osservatori dei diritti dell’uomo, consulenti giuridici, coordinatori dell’aiuto umanitario, coordinatori sostituti dell’aiuto umanitario, ingegneri, capiprogetto, consulenti di polizia, istruttori di polizia, specialisti nella riforma della polizia, periti doganali, specialisti in logistica, ufficiali di collegamento, ufficiali informatori, ufficiali stampa, delegati in Corea, osservatori militari, medici militari, chimici.
-
-## Fascia di funzione 6
-
-Classi di stipendio di riferimento 26–29
-
-Impiegati con formazione superiore ed esperienza necessarie, con formazione specifica e provate competenze tecniche e dirigenziali, ai quali sono affidate funzioni direttive molto impegnative a livello internazionale o che intervengono in qualità di specialisti riconosciuti internazionalmente e svolgono attività di consulenza, di mediazione ecc. altamente qualificate.
-
-Ne fanno parte ad esempio consulenti per la sicurezza umana, capiprogetto per operazioni di promozione della pace, esperti in mediazione e gestione dei conflitti, coordinatori dell’aiuto umanitario, scienziati, specialisti nella riforma della polizia, esperti di polizia, capi di polizia, periti doganali, il comandante di Swisscoy, il comandante sostituto di Swisscoy, il medico capo.
-
-## Fascia di funzione 7
-
-Classi di stipendio di riferimento 30–31
-
-Impiegati con formazione superiore ed esperienza necessarie, con formazione specifica e provate competenze tecniche e dirigenziali, ai quali è affidata la responsabilità politica, tecnica, organizzativa e in materia di personale di un vasto e importante settore in seno a un’organizzazione a una missione internazionale, o che intervengono in qualità di specialisti altamente qualificati riconosciuti internazionalmente.
-
-Ne fanno parte ad esempio rappresentanti speciali del Segretario generale dell’ONU, scienziati, esperti di polizia, capi di polizia, periti doganali.
-
 [^1]: RS 172.220.1
 [^2]: RS 172.010
 [^3]: RS 510.10
@@ -489,24 +429,24 @@ Ne fanno parte ad esempio rappresentanti speciali del Segretario generale dell�
 [^26]: Health & Medical Service (HMS)
 [^27]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^28]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^29]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
-[^30]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^31]: RS 172.220.111.3
-[^32]: Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-[^33]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^34]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
-[^35]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^36]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
-[^37]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^38]: RS 172.220.111.3
-[^39]: Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
-[^40]: RS 172.220.141.1
-[^41]: RS 833.1
-[^42]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^29]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2021 (RU 2020 3717).
+[^30]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^31]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^32]: RS 172.220.111.3
+[^33]: Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
+[^34]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^35]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^36]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^37]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^38]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^39]: RS 172.220.111.3
+[^40]: Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2181).
+[^41]: RS 172.220.141.1
+[^42]: RS 833.1
 [^43]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^44]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^45]: Introdotto dal n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^46]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^45]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^46]: Introdotto dal n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^47]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^48]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^49]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
@@ -514,23 +454,24 @@ Ne fanno parte ad esempio rappresentanti speciali del Segretario generale dell�
 [^51]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^52]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^53]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^54]: Introdotta dal n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^55]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^54]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^55]: Introdotta dal n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^56]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^57]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^58]: RS 172.220.111.31
-[^59]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^58]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^59]: RS 172.220.111.31
 [^60]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^61]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
 [^62]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^63]: RS 172.220.111.3
-[^64]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^65]: RS 172.220.111.343.3
-[^66]: Abrogato dal n. III 2 dell’O del 2 dic. 2016 sul personale federale, con effetto dal 1° gen. 2017 (RU 2016 4507).
-[^67]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
-[^68]: RS 170.32
-[^69]: RS 321.0
-[^70]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
-[^71]: [RU 1996 1343, 1999 2449, 2001 121]
-[^72]: Le mod. possono essere consultate alla RU 2005 5607.
-[^73]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717)
+[^63]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^64]: RS 172.220.111.3
+[^65]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^66]: RS 172.220.111.343.3
+[^67]: Abrogato dal n. III 2 dell’O del 2 dic. 2016 sul personale federale, con effetto dal 1° gen. 2017 (RU 2016 4507).
+[^68]: Nuovo testo giusta il n. I dell’O del 26 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3717).
+[^69]: RS 170.32
+[^70]: RS 321.0
+[^71]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717).
+[^72]: [RU 1996 1343, 1999 2449, 2001 121]
+[^73]: Le mod. possono essere consultate alla RU 2005 5607.
+[^74]: Abrogato dal n. I dell’O del 26 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3717)

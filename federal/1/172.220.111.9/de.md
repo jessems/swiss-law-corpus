@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH)"
 short: "PVFMH"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20201001/de/xml/fedlex-data-admin-ch-eli-cc-2005-764-20201001-de-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2005-764-20211001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Personal für die Friedensförderung, <br>die Stärkung
 
 (PVFMH)
 
-vom 2. Dezember 2005 (Stand am 1. Oktober 2020)
+vom 2. Dezember 2005 (Stand am 1. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -135,9 +135,9 @@ Eine anzustellende Person muss ein medizinisches Frageblatt ausfüllen. Sie muss
 
 <sup>1</sup> Massgebend für die Bewertung sind die erforderliche Vorbildung, der Umfang des Aufgabenkreises sowie das Mass der dienstlichen Anforderungen, Verantwortlichkeiten und Gefährdungen.
 
-<sup>2</sup> Jede Funktion wird durch das zuständige Departement einem Funktionsband und einer Lohnklasse gemäss Anhang 2 dieser Verordnung zugewiesen. Für Bewertungen der Lohnklassen 32 und höher ist die Zustimmung des EFD erforderlich.
+<sup>2</sup> Jede Funktion wird durch das zuständige Departement einer Lohnklasse zugewiesen. Für Bewertungen der Lohnklassen 32 und höher ist die Zustimmung des EFD erforderlich.[^29]
 
-<sup>3</sup> ...[^29]
+<sup>3</sup> ...[^30]
 
 <sup>4</sup> Für Personen, die befristet und zu Ausbildungszwecken eingesetzt werden, gelten die einschlägigen Ausführungsbestimmungen des EFD für Praktikantinnen und Praktikanten.
 
@@ -151,9 +151,9 @@ Eine anzustellende Person muss ein medizinisches Frageblatt ausfüllen. Sie muss
 
 ###### Art. 16 Lohnerhöhungen
 
-<sup>1</sup> Die zuständige Stelle kann Lohnerhöhungen bei einer Anstellungsdauer von mindestens einem Jahr oder bei der Übernahme einer höher bewerteten Funktion vornehmen.[^30]
+<sup>1</sup> Die zuständige Stelle kann Lohnerhöhungen bei einer Anstellungsdauer von mindestens einem Jahr oder bei der Übernahme einer höher bewerteten Funktion vornehmen.[^31]
 
-<sup>2</sup> Die Lohnerhöhungen entsprechen höchstens der Lohnentwicklung der Beurteilungsstufe 3 nach Artikel 39 Absatz 3 BPV[^31]. Bei Übernahme einer höher bewerteten Funktion kann die zuständige Stelle von dieser Regelung abweichen, wenn der Lohn im Verhältnis zum Funktionswert zu tief liegt.[^32]
+<sup>2</sup> Die Lohnerhöhungen entsprechen höchstens der Lohnentwicklung der Beurteilungsstufe 3 nach Artikel 39 Absatz 3 BPV[^32]. Bei Übernahme einer höher bewerteten Funktion kann die zuständige Stelle von dieser Regelung abweichen, wenn der Lohn im Verhältnis zum Funktionswert zu tief liegt.[^33]
 
 <sup>3</sup> Angestellte des Bundes nach Artikel 12 Absatz 2 erhalten eine Lohnerhöhung nach Absatz 2 nur dann, wenn sich der Einsatz über den Jahreswechsel erstreckt. Die Lohnerhöhung wird auf den 1. Januar wirksam. Vorbehalten bleibt die Zustimmung des Stammdepartements.
 
@@ -171,39 +171,39 @@ Eine anzustellende Person muss ein medizinisches Frageblatt ausfüllen. Sie muss
 
 <sup>2</sup> Sie dient der Abgeltung besonderer Einsatzbedingungen wie permanenter Verfügbarkeit, Isolation, Klima und Entbehrungen sowie dem materiellen Ausgleich für die mit dem Einsatz verbundenen Mehrkosten.
 
-<sup>3</sup> Das zuständige Departement setzt nach Koordination mit den anderen Departementen die Höhe der Einsatzzulage fest. Diese beträgt monatlich höchstens 900 Franken.[^33]
+<sup>3</sup> Das zuständige Departement setzt nach Koordination mit den anderen Departementen die Höhe der Einsatzzulage fest. Diese beträgt monatlich höchstens 900 Franken.[^34]
 
-<sup>4</sup> ...[^34]
+<sup>4</sup> ...[^35]
 
 ###### Art. 19 Gefahrenzulage
 
 <sup>1</sup> Eine Gefahrenzulage kann zum Ausgleich erhöhter Risiken für Leib und Leben ausgerichtet werden.
 
-<sup>2</sup> Das zuständige Departement setzt nach Koordination mit den anderen Departementen die Höhe der Gefahrenzulage fest. Diese beträgt monatlich höchstens 900 Franken.[^35]
+<sup>2</sup> Das zuständige Departement setzt nach Koordination mit den anderen Departementen die Höhe der Gefahrenzulage fest. Diese beträgt monatlich höchstens 900 Franken.[^36]
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> ...[^37]
 
-###### Art. 20[^37] Zulagen Dritter
+###### Art. 20[^38] Zulagen Dritter
 
-Bezahlen ein Staat, eine internationale Organisation oder Dritte Zulagen, so muss dies der zuständigen Stelle unverzüglich gemeldet werden. Solche anderweitigen Zulagen werden an die Zulagen nach dieser Verordnung und nach den Artikeln 44, 51 und 51*a* BPV[^38] angerechnet.
+Bezahlen ein Staat, eine internationale Organisation oder Dritte Zulagen, so muss dies der zuständigen Stelle unverzüglich gemeldet werden. Solche anderweitigen Zulagen werden an die Zulagen nach dieser Verordnung und nach den Artikeln 44, 51 und 51*a* BPV[^39] angerechnet.
 
 ## 3. Abschnitt: Sozialleistungen
 
-###### Art. 21[^39] Pensionskasse
+###### Art. 21[^40] Pensionskasse
 
-<sup>1</sup> Das Personal wird während des Arbeitsverhältnisses bei der Pensionskasse des Bundes PUBLICA nach den Bestimmungen des Vorsorgereglements vom 15. Juni 2007[^40] für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund versichert.[^41]
+<sup>1</sup> Das Personal wird während des Arbeitsverhältnisses bei der Pensionskasse des Bundes PUBLICA nach den Bestimmungen des Vorsorgereglements vom 15. Juni 2007[^41] für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund versichert.[^42]
 
 <sup>2</sup> Ändert sich wegen eines Einsatzes einer beim Bund angestellten Person der massgebende Jahreslohn, so wird unabhängig von der Einsatzdauer der versicherte Verdienst neu festgelegt.
 
-<sup>3</sup> Ist der Einsatz auf maximal drei Monate befristet und ist die angestellte Person bei einer anderen Vorsorgeeinrichtung versichert, so überweist die zuständige Stelle die Arbeitgeberbeiträge an die andere Vorsorgeeinrichtung, sofern deren Reglement dies zulässt, höchstens jedoch den Betrag, den sie PUBLICA für die Person schulden würde.[^42]
+<sup>3</sup> Ist der Einsatz auf maximal drei Monate befristet und ist die angestellte Person bei einer anderen Vorsorgeeinrichtung versichert, so überweist die zuständige Stelle die Arbeitgeberbeiträge an die andere Vorsorgeeinrichtung, sofern deren Reglement dies zulässt, höchstens jedoch den Betrag, den sie PUBLICA für die Person schulden würde.[^43]
 
 <sup>4</sup> Zulagen Dritter nach Artikel 20 sind nicht bei PUBLICA versichert.
 
 ###### Art. 22 Versicherung
 
-<sup>1</sup> Das Personal ist nach dem Bundesgesetz vom 19. Juni 1992[^43] über die Militärversicherung gegen Krankheit und Unfall versichert.
+<sup>1</sup> Das Personal ist nach dem Bundesgesetz vom 19. Juni 1992[^44] über die Militärversicherung gegen Krankheit und Unfall versichert.
 
-<sup>2</sup> Das EDA koordiniert im Einvernehmen mit der EFV angemessene Zusatzleistungen für die Risiken Heilungskosten, Invalidität und Tod, die über diejenigen der Militärversicherung hinausgehen.[^44]
+<sup>2</sup> Das EDA koordiniert im Einvernehmen mit der EFV angemessene Zusatzleistungen für die Risiken Heilungskosten, Invalidität und Tod, die über diejenigen der Militärversicherung hinausgehen.[^45]
 
 ## 4. Abschnitt: Arbeitszeit, Ferien, Urlaub
 
@@ -218,7 +218,7 @@ Arbeitszeit und Dienstplan richten sich nach den Bedürfnissen des Einsatzes. De
 Das Personal hat pro Kalenderjahr Anspruch auf Ferien von:
 
 - a. sechs Wochen bis und mit dem Kalenderjahr, in dem es das 49. Altersjahr vollendet;
-- b. sieben Wochen vom Beginn des Kalenderjahres, in dem es das 50. Altersjahr vollendet.[^45]
+- b. sieben Wochen vom Beginn des Kalenderjahres, in dem es das 50. Altersjahr vollendet.[^46]
 
 <sup>2</sup> Mit diesem Anspruch sind die Feiertage am Einsatzort abgegolten. Die offiziellen Schweizer Feiertage, die auf einen Werktag fallen, können durch Freizeit kompensiert werden, sofern die dienstlichen Bedürfnisse es erlauben.
 
@@ -239,35 +239,35 @@ Das Personal hat pro Kalenderjahr Anspruch auf Ferien von:
 Die zuständige Stelle übernimmt folgende Kosten der direkten Ferienreise:
 
 - a. grundsätzlich: die Kosten für die Reise zwischen dem Einsatzort und dem Wohnsitz- oder dem Herkunftsland;
-- b. wenn die Reise nicht ins Wohnsitz- oder ins Herkunftsland stattfindet: höchstens die Kosten für einen direkten Flug in die Schweiz.[^46]
+- b. wenn die Reise nicht ins Wohnsitz- oder ins Herkunftsland stattfindet: höchstens die Kosten für einen direkten Flug in die Schweiz.[^47]
 
-<sup>4bis</sup> Die Belege für die Ferienreise nach Absatz 4 sind in jedem Fall beizubringen. Es gelten die Referenzpreise der Bundesreisezentrale für das kostengünstigste Arrangement in der Economy-Klasse. Vorbehalten bleibt Artikel 29 Absatz 3.[^47]
+<sup>4bis</sup> Die Belege für die Ferienreise nach Absatz 4 sind in jedem Fall beizubringen. Es gelten die Referenzpreise der Bundesreisezentrale für das kostengünstigste Arrangement in der Economy-Klasse. Vorbehalten bleibt Artikel 29 Absatz 3.[^48]
 
-<sup>5</sup> Begleitpersonen und Kinder haben Anspruch auf eine bezahlte Ferienreise pro zwölf Monate Auslandeinsatz, sofern der Familiennachzug an den Einsatzort im Arbeitsvertrag ausdrücklich erwähnt ist. Es werden höchstens die Reisekosten nach den Absätzen 4 und 4<sup>bis</sup> übernommen.[^48]
+<sup>5</sup> Begleitpersonen und Kinder haben Anspruch auf eine bezahlte Ferienreise pro zwölf Monate Auslandeinsatz, sofern der Familiennachzug an den Einsatzort im Arbeitsvertrag ausdrücklich erwähnt ist. Es werden höchstens die Reisekosten nach den Absätzen 4 und 4<sup>bis</sup> übernommen.[^49]
 
 <sup>6</sup> Gewähren ein anderer Staat, eine internationale Organisation oder Dritte bezahlte Ferienreisen, so wird der Anspruch auf bezahlte Ferienreisen entsprechend reduziert.
 
-<sup>7</sup> Anstelle einer bezahlten Ferienreise der angestellten Person kann die zuständige Stelle die Kosten für eine Besuchsreise einer Begleitperson oder eines Kindes an den Einsatzort übernehmen, sofern der Familiennachzug an den Einsatzort im Arbeitsvertrag ausdrücklich erwähnt ist. Es werden höchstens die Reisekosten nach den Absätzen 4 und 4<sup>bis</sup> übernommen.[^49]
+<sup>7</sup> Anstelle einer bezahlten Ferienreise der angestellten Person kann die zuständige Stelle die Kosten für eine Besuchsreise einer Begleitperson oder eines Kindes an den Einsatzort übernehmen, sofern der Familiennachzug an den Einsatzort im Arbeitsvertrag ausdrücklich erwähnt ist. Es werden höchstens die Reisekosten nach den Absätzen 4 und 4<sup>bis</sup> übernommen.[^50]
 
-###### Art. 26 Bezahlter Urlaub[^50]
+###### Art. 26 Bezahlter Urlaub[^51]
 
 Das Personal hat Anspruch auf höchstens:
 
 - a. je zwei Arbeitstage für das Ein- und Auspacken vor Beginn und am Ende des Einsatzes;
-- b.[^51] einen Arbeitstag bei der Heirat, einschliesslich der zivilen Trauung, oder bei der Eintragung der Partnerschaft;
-- c.[^52] zehn Arbeitstage bei der Geburt eines eigenen Kindes (Vaterschaftsurlaub) oder desjenigen des eingetragenen Partners oder der eingetragenen Partnerin; diese sind in den ersten zwölf Monaten nach der Geburt eines oder mehrerer Kinder einzeln oder zusammen zu beziehen;
-- d.[^53] drei Arbeitstage für die Organisation der Pflege von unerwartet schwer erkrankten oder von verunfallten Familienangehörigen (Ehegatte, Ehegattin, eingetragener Partner, eingetragene Partnerin, Lebenspartner, Lebenspartnerin, Kinder oder ein Elternteil);
-- e.[^54] drei Arbeitstage beim Tod eines oder einer Familienangehörigen nach Buchstabe d;
+- b.[^52] einen Arbeitstag bei der Heirat, einschliesslich der zivilen Trauung, oder bei der Eintragung der Partnerschaft;
+- c.[^53] zehn Arbeitstage bei der Geburt eines eigenen Kindes (Vaterschaftsurlaub) oder desjenigen des eingetragenen Partners oder der eingetragenen Partnerin; diese sind in den ersten zwölf Monaten nach der Geburt eines oder mehrerer Kinder einzeln oder zusammen zu beziehen;
+- d.[^54] drei Arbeitstage für die Organisation der Pflege von unerwartet schwer erkrankten oder von verunfallten Familienangehörigen (Ehegatte, Ehegattin, eingetragener Partner, eingetragene Partnerin, Lebenspartner, Lebenspartnerin, Kinder oder ein Elternteil);
+- e.[^55] drei Arbeitstage beim Tod eines oder einer Familienangehörigen nach Buchstabe d;
 - f. einen Arbeitstag beim Tod anderer Verwandten oder von Dritten zur Teilnahme an der Trauerfeier;
 - g. die erforderliche Zeit bei Vorladung durch Behörden, sofern es sich nicht um eine private Angelegenheit handelt;
-- h.[^55] die Anzahl Urlaubstage, die von internationalen Organisationen zur Erholung bei besonders schwierigen und anstrengenden Arbeitsbedingungen am Einsatzort gewährt werden;
-- i.[^56] die Anzahl Urlaubstage, die von der für den Einsatz zuständigen Stelle in bilateralen Einsätzen zur Erholung bei besonders schwierigen und anstrengenden Arbeitsbedingungen am Einsatzort gewährt werden.
+- h.[^56] die Anzahl Urlaubstage, die von internationalen Organisationen zur Erholung bei besonders schwierigen und anstrengenden Arbeitsbedingungen am Einsatzort gewährt werden;
+- i.[^57] die Anzahl Urlaubstage, die von der für den Einsatz zuständigen Stelle in bilateralen Einsätzen zur Erholung bei besonders schwierigen und anstrengenden Arbeitsbedingungen am Einsatzort gewährt werden.
 
-###### Art. 27 Reisen in Zusammenhang mit bezahltem Urlaub[^57]
+###### Art. 27 Reisen in Zusammenhang mit bezahltem Urlaub[^58]
 
 <sup>1</sup> Die zuständige Stelle kann die Reisekosten in den Fällen nach Artikel 26 Buchstaben c–e und g übernehmen. Sofern der Familiennachzug an den Einsatzort im Arbeitsvertrag ausdrücklich erwähnt ist, können die ausgewiesenen Reisekosten der Begleitperson und der Kinder vergütet werden.
 
-<sup>2</sup> Die zuständige Stelle kann einer angestellten Person bei einem Urlaub nach Artikel 26 Buchstaben h und i die Reisekosten an einen von der zuständigen Stelle bestimmten Erholungsort vergüten.[^58]
+<sup>2</sup> Die zuständige Stelle kann einer angestellten Person bei einem Urlaub nach Artikel 26 Buchstaben h und i die Reisekosten an einen von der zuständigen Stelle bestimmten Erholungsort vergüten.[^59]
 
 <sup>3</sup> Für die Übernahme der Reisekosten gilt Artikel 25 Absatz 4 sinngemäss.
 
@@ -277,17 +277,17 @@ Das Personal hat Anspruch auf höchstens:
 
 <sup>1</sup> Die zuständige Stelle bestimmt die Ausrüstung, die der Bund der angestellten Person zur Verfügung stellt.
 
-<sup>2</sup> Sie organisiert den Transport und übernimmt die tatsächlichen Kosten nach Anhang 1.[^59]
+<sup>2</sup> Sie organisiert den Transport und übernimmt die tatsächlichen Kosten nach Anhang 1.[^60]
 
 ###### Art. 29 Reisekosten
 
-<sup>1</sup> Die zuständige Stelle übernimmt die Reisekosten für den direkten Hin- und Rückweg. Sofern der Familiennachzug an den Einsatzort im Arbeitsvertrag ausdrücklich erwähnt ist, werden die ausgewiesenen Reisekosten der Begleitperson und der Kinder ebenfalls übernommen. Diese werden nach den Artikeln 45, 46 und 47 Absätze 1 und 2 der Verordnung des EFD vom 6. Dezember 2001[^60] zur Bundespersonalverordnung (VBPV) berechnet.[^61]
+<sup>1</sup> Die zuständige Stelle übernimmt die Reisekosten für den direkten Hin- und Rückweg. Sofern der Familiennachzug an den Einsatzort im Arbeitsvertrag ausdrücklich erwähnt ist, werden die ausgewiesenen Reisekosten der Begleitperson und der Kinder ebenfalls übernommen. Diese werden nach den Artikeln 45, 46 und 47 Absätze 1 und 2 der Verordnung des EFD vom 6. Dezember 2001[^61] zur Bundespersonalverordnung (VBPV) berechnet.[^62]
 
 <sup>2</sup> Übersteigen die tatsächlichen Kosten der bewilligten Reise mit dem privaten Motorfahrzeug, einschliesslich Übernachtungen und Mahlzeiten, die Kosten einer direkten Flugreise, so wird höchstens der Betrag für das Flugbillett nach Absatz 1 ausgerichtet.
 
 <sup>3</sup> Die zuständige Stelle übernimmt keine Reisekosten, wenn eine kostenlose Transportmöglichkeit zur Verfügung steht.
 
-###### Art. 30[^62] Kosten für den Transport persönlicher Effekten
+###### Art. 30[^63] Kosten für den Transport persönlicher Effekten
 
 <sup>1</sup> Persönliche Effekten können je nach Einsatzdauer und örtlichen Verhältnissen als begleitetes Gepäck, Übergepäck oder Fracht transportiert werden. Sie umfassen sowohl das von der zuständigen Stelle abgegebene persönliche Einsatz- und Ausbildungsmaterial als auch die privaten Gegenstände.
 
@@ -303,19 +303,19 @@ Das Personal hat Anspruch auf höchstens:
 
 <sup>2</sup> Kosten für Hotelunterkünfte werden maximal während der ersten 60 Tage des Einsatzes bezahlt. Aus Gründen der Sicherheit oder wenn es die Verhältnisse gebieten, kann von dieser Frist abgewichen werden.
 
-<sup>3</sup> Die zuständige Stelle kann für die Mahlzeiten ein Taggeld ausrichten, das den ortsüblichen Kosten entspricht. Ab dem 61. Tag im Einsatz wird das Taggeld gekürzt.[^63]
+<sup>3</sup> Die zuständige Stelle kann für die Mahlzeiten ein Taggeld ausrichten, das den ortsüblichen Kosten entspricht. Ab dem 61. Tag im Einsatz wird das Taggeld gekürzt.[^64]
 
 <sup>4</sup> Sie übernimmt keine oder nur einen Teil der Kosten für Unterkunft und Mahlzeiten, wenn die angestellte Person ihren Wohnsitz an den Einsatzort verlegt.
 
-###### Art. 32[^64] Kosten von angeordneten Dienstreisen
+###### Art. 32[^65] Kosten von angeordneten Dienstreisen
 
 Für die Übernahme der Kosten von angeordneten Dienstreisen des Personals gelten die Artikel 29 und 30 Absätze 1 und 2.
 
 ###### Art. 33 Ausbildungskosten der Kinder
 
-- [tab] <sup>1</sup> Die zuständige Stelle übernimmt die tatsächlichen Kosten für die Ausbildung der Kinder bis zum Höchstbetrag von 24 000 Franken pro Jahr und Kind, sofern der Familiennachzug an den Einsatzort ausdrücklich im Arbeitsvertrag erwähnt ist und eine Familienzulage nach Artikel 51 BPV[^65] ausgerichtet wird.[^66]
+- [tab] <sup>1</sup> Die zuständige Stelle übernimmt die tatsächlichen Kosten für die Ausbildung der Kinder bis zum Höchstbetrag von 24 000 Franken pro Jahr und Kind, sofern der Familiennachzug an den Einsatzort ausdrücklich im Arbeitsvertrag erwähnt ist und eine Familienzulage nach Artikel 51 BPV[^66] ausgerichtet wird.[^67]
 
-<sup>2</sup> Die Artikel 128 und 129 der Verordnung des EDA vom 20. September 2002[^67] zur Bundespersonalverordnung (VBPV-EDA) gelten sinngemäss.
+<sup>2</sup> Die Artikel 128 und 129 der Verordnung des EDA vom 20. September 2002[^68] zur Bundespersonalverordnung (VBPV-EDA) gelten sinngemäss.
 
 ###### Art. 34 Nebenkosten
 
@@ -325,9 +325,9 @@ Die zuständige Stelle kann Nebenkosten bis zum Höchstbetrag von 450 Franken pr
 
 <sup>1</sup> Wird im Einsatz persönliches Eigentum einer angestellten Person ohne ihr Verschulden beschädigt, gestohlen oder geht es verloren, so kann die zuständige Stelle eine Entschädigung bis zu 5000 Franken ausrichten, sofern nicht die Militärversicherung, eine private Versicherung oder eine haftpflichtige Drittperson für den Schaden aufkommt.
 
-<sup>2</sup> ...[^68]
+<sup>2</sup> ...[^69]
 
-<sup>3</sup> Die zuständige Stelle kann Selbstständigerwerbenden während des Einsatzes weiterlaufende, nachgewiesene Büro- oder Praxiskosten auf Antrag vergüten. Sie bestimmt im Einzelfall den monatlichen Betrag. Dieser darf 6000 Franken nicht übersteigen und wird höchstens während eines Jahres gewährt.[^69]
+<sup>3</sup> Die zuständige Stelle kann Selbstständigerwerbenden während des Einsatzes weiterlaufende, nachgewiesene Büro- oder Praxiskosten auf Antrag vergüten. Sie bestimmt im Einzelfall den monatlichen Betrag. Dieser darf 6000 Franken nicht übersteigen und wird höchstens während eines Jahres gewährt.[^70]
 
 ###### Art. 36 Entschädigungen Dritter
 
@@ -337,7 +337,7 @@ Die zuständige Stelle kann Nebenkosten bis zum Höchstbetrag von 450 Franken pr
 
 ###### Art. 37 Verantwortlichkeit
 
-Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sich für Personen in militärischen Einsätzen nach dem Militärgesetz vom 3. Februar 1995 und dem Militärstrafgesetz vom 13. Juni 1927[^70], in den andern Einsätzen nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^71].
+Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sich für Personen in militärischen Einsätzen nach dem Militärgesetz vom 3. Februar 1995 und dem Militärstrafgesetz vom 13. Juni 1927[^71], in den andern Einsätzen nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^72].
 
 ###### Art. 38 Amtsgeheimnis
 
@@ -345,7 +345,7 @@ Die Haftung für Schäden und die strafrechtliche Verantwortlichkeit richten sic
 
 <sup>2</sup> Die angestellte Person ist im Arbeitsvertrag auf die straf- und disziplinarrechtlichen Folgen von Verletzungen der Verschwiegenheitspflicht aufmerksam zu machen.
 
-###### Art. 39[^72]
+###### Art. 39[^73]
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -355,15 +355,15 @@ Die Departemente erlassen für ihren Bereich Ausführungsbestimmungen und vollzi
 
 ###### Art. 41 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. April 1996[^73] über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
+Die Verordnung vom 24. April 1996[^74] über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten wird aufgehoben.
 
 ###### Art. 42 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^74]
+...[^75]
 
-###### Art. 43[^75]
+###### Art. 43[^76]
 
 ###### Art. 44 Inkrafttreten
 
@@ -403,66 +403,6 @@ Anhang 1
 
 Anhang 2
 
-(Art. 14 Abs. 2)
-
-# Funktionsbänder- und Lohnklassenzuteilung
-
-Funktionsband 1
-
-Referenz-Lohnklassen 4–9
-
-Angestellte mit einsatzspezifischer Ausbildung, die einfache bis schwierige angelernte Arbeiten in einem internationalen Umfeld erfüllen.
-
-Darunter fallen z.B. Chauffeure, Allrounder, Magaziner, Kuriere.
-
-Funktionsband 2
-
-Referenz-Lohnklassen 10–14
-
-Angestellte mit abgeschlossener Berufsausbildung und einsatzspezifischer Ausbildung, die einfache bis schwierige Berufsarbeiten in einem internationalen Umfeld selbständig erfüllen oder ein kleines bis mittleres Team leiten.
-
-Darunter fallen z.B. Handwerker, kaufmännische Angestellte, Pflegefachpersonen DN I, Bewachungs- und Sicherungskräfte.
-
-Funktionsband 3
-
-Referenz-Lohnklassen 15–17
-
-Angestellte mit entsprechender Ausbildung und Erfahrung und einsatzspezifischer Ausbildung, die qualifizierte Aufgaben mit erweiterten Fachkenntnissen in einem internationalen Umfeld selbständig erfüllen oder ein grösseres Team mit erweiterten Kompetenzen leiten.
-
-Darunter fallen z.B. Militärpolizist/-polizistin mit Polizeiausbildung, Pflegefachpersonen DN II, Chef/Chefin Administration, Küchenchef/-chefin.
-
-Funktionsband 4
-
-Referenz-Lohnklassen 18–21
-
-Angestellte mit entsprechender Ausbildung und Erfahrung und einsatzspezifischer Ausbildung, denen qualifizierte Fach- oder Führungsaufgaben auf militärischem, wissenschaftlichem, technischem, logistischem oder administrativem Gebiet übertragen werden, die sie in einem internationalen Umfeld selbständig erfüllen.
-
-Darunter fallen z.B. Wahlbeobachter/-beobachterin, Polizeiberater/-beraterin, Zollexperte/-expertin, Supervisor/Supervisorin Minenräumung 1, Reparaturoffizier/ ‑offizierin, Motorfahreroffizier/-offizierin.
-
-Funktionsband 5
-
-Referenz-Lohnklassen 22–25
-
-Angestellte mit entsprechender, höherer Ausbildung und Erfahrung und einsatzspezifischer Ausbildung, die als Experte/Expertin oder als Vorgesetzter/Vorgesetzte eines nationalen oder internationalen Teams eingesetzt werden und auf ihrem Spezialgebiet anspruchsvolle technische, wissenschaftliche, administrative oder militärische Aufgaben erfüllen. Diese können Beobachtung, Beratung, Analyse, Planung und Strategie, Verhandlungen mit nationalen und internationalen Behörden und Organisationen etc. beinhalten.
-
-Darunter fallen z.B. Langzeit-Wahlbeobachter/-beobachterin, Menschenrechtsbeobachter/-beobachterin, Rechtsberater/-beraterin, Koordinator/Koordinatorin Humanitäre Hilfe, Stv. Koordinator/Koordinatorin Humanitäre Hilfe, Ingenieur/Ingenieurin, Projektleiter/Projektleiterin, Polizeiberater/-beraterin, Polizeitrainer/-trainerin, Polizeireformer/-reformerin, Zollexperte/-expertin, Logistiker/in, Verbindungsoffizier/ ‑offizierin, Nachrichtenoffizier/-offizierin, Presseoffizier/-offizierin, Korea-Delegierter/-Delegierte, Militärbeobachter/-beobachterin, Militärarzt/-ärztin, Chemiker/ Chemikerin.
-
-Funktionsband 6
-
-Referenz-Lohnklassen 26–29
-
-Angestellte mit entsprechender, höherer Ausbildung und Erfahrung, einsatzspezifischer Ausbildung und ausgewiesener Fach- und Führungskompetenz, denen sehr anspruchsvolle Führungsaufgaben auf internationaler Ebene übertragen werden, oder die als international anerkannte Spezialisten/Spezialistinnen eingesetzt werden und hochqualifizierte Beratungs-, Vermittlungstätigkeiten etc. ausüben.
-
-Darunter fallen z.B. Berater/Beraterin für menschliche Sicherheit, Projektleiter/Projektleiterin Friedensförderung, Experte/Expertin für Mediation und Konfliktbearbeitung, Koordinator/Koordinatorin Humanitäre Hilfe, Wissenschaftler/Wissenschaftlerin, Polizeireformer/-reformerin, Polizeiexperte/-expertin, Polizeiführer/ ‑führerin, Zollexperte/-expertin, Kommandant/Kommandantin Swisscoy, Stellvertreter/Stellvertreterin Kommandant/Kommandantin Swisscoy, Chefarzt/Chefärztin.
-
-Funktionsband 7
-
-Referenz-Lohnklassen 30–31
-
-Angestellte mit entsprechender, höherer Ausbildung und Erfahrung, einsatzspezifischer Ausbildung und ausgewiesener Fach- und Führungskompetenz, denen die politische, fachliche, personelle und organisatorische Verantwortung über einen grossen und gewichtigen Bereich innerhalb einer internationalen Organisation oder Mission übertragen wird, oder die als hochqualifizierte, international anerkannte Spezialisten/Spezialistinnen eingesetzt werden.
-
-Darunter fallen z. B. Sonderbeauftragter/Sonderbeauftragte des UN Generalsekretärs, Wissenschaftler/Wissenschaftlerin, Polizeiexperte/-expertin, Polizeiführer/-führerin, Zollexperte/-expertin.
-
 [^1]: SR 172.220.1
 [^2]: SR 172.010
 [^3]: SR 510.10
@@ -491,26 +431,26 @@ Darunter fallen z. B. Sonderbeauftragter/Sonderbeauftragte des UN Generalsekret�
 [^26]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^27]: Health & Medical Service (HMS)
 [^28]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^29]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
-[^30]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^31]: SR 172.220.111.3
-[^32]: Fassung gemäss Ziff. I 5 der V über Optimierungen im Lohnsystem des Bundespersonals vom 5. Nov. 2008, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
-[^33]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^34]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
-[^35]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^36]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
-[^37]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^38]: SR 172.220.111.3
-[^39]: Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
-[^40]: SR 172.220.141.1
-[^41]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^29]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2021 (AS 2020 3717).
+[^30]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
+[^31]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^32]: SR 172.220.111.3
+[^33]: Fassung gemäss Ziff. I 5 der V über Optimierungen im Lohnsystem des Bundespersonals vom 5. Nov. 2008, in Kraft seit 1. Febr. 2009 (AS 2008 5643).
+[^34]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^35]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
+[^36]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^37]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
+[^38]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^39]: SR 172.220.111.3
+[^40]: Fassung gemäss Ziff. II 4 der V vom 21. Mai 2008 über Änderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+[^41]: SR 172.220.141.1
 [^42]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^43]: SR 833.1
-[^44]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^43]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^44]: SR 833.1
 [^45]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^46]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^47]: Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^48]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^47]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^48]: Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^49]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^50]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^51]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
@@ -518,23 +458,24 @@ Darunter fallen z. B. Sonderbeauftragter/Sonderbeauftragte des UN Generalsekret�
 [^53]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^54]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^55]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^56]: Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^57]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^56]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^57]: Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^58]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^59]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^60]: SR 172.220.111.31
-[^61]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^60]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^61]: SR 172.220.111.31
 [^62]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^63]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
 [^64]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^65]: SR 172.220.111.3
-[^66]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1631).
-[^67]: SR 172.220.111.343.3
-[^68]: Aufgehoben durch Ziff. III 2 der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4507).
-[^69]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
-[^70]: SR 321.0
-[^71]: SR 170.32
-[^72]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
-[^73]: [AS 1996 1343, 1999 2449, 2001 121]
-[^74]: Die Änderungen können unter AS 2005 5607 konsultiert werden.
-[^75]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
+[^65]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^66]: SR 172.220.111.3
+[^67]: Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1631).
+[^68]: SR 172.220.111.343.3
+[^69]: Aufgehoben durch Ziff. III 2 der V vom 2. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4507).
+[^70]: Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3717).
+[^71]: SR 321.0
+[^72]: SR 170.32
+[^73]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
+[^74]: [AS 1996 1343, 1999 2449, 2001 121]
+[^75]: Die Änderungen können unter AS 2005 5607 konsultiert werden.
+[^76]: Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung seit 1. Okt. 2020 (AS 2020 3717).
