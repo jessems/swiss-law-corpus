@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.11"
 title: "Strassenverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/185345/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/238230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14924"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 732.11
 
 Strassenverordnung
-vom 22. November 1988 (Stand 30. Oktober 2007)
+vom 22. November 1988 (Stand 1. Oktober 2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -47,7 +47,7 @@ Art. 3*
 Fuss- und Wanderwege
 
 Die politische Gemeinde sorgt für Anlage, Erhaltung, Kennzeichnung und Ersatz
-der Fuss- und Wanderwege nach der Bundesgesetzgebung. 3
+der Fuss- und Wanderwege nach der Bundesgesetzgebung.3
 1
 
 Bevor Wanderwege aufgehoben oder mit bitumen-, asphalt- oder zementgebundenen Deckbelägen versehen werden, holt die politische Gemeinde die Stellungnahme des Tiefbauamtes ein.
@@ -94,7 +94,7 @@ die Gemeindebehörden zuständig.
 2
 
 Die Bewilligung motor- und radsportlicher Veranstaltungen richtet sich nach der
-Gesetzgebung über den Strassenverkehr. 4
+Gesetzgebung über den Strassenverkehr.4
 3
 
 II. Gemeindestrassenplan
@@ -164,7 +164,7 @@ c) die Entsorgung des Meteorwassers von Kantonsstrassen zweiter Klasse innerhalb
 
 Die Differenz zum gesamten Kantonsbeitrag gemäss Beschluss des Kantonsrates
 im Rahmen des Strassenbauprogramms wird für die allgemeinen Auswirkungen
-des Strassenverkehrs innerhalb der Bauzonen 5 anteilmässig je Kilometer an die politischen Gemeinden ausgerichtet.
+des Strassenverkehrs innerhalb der Bauzonen5 anteilmässig je Kilometer an die politischen Gemeinden ausgerichtet.
 2
 
 Art. 10*
@@ -175,7 +175,7 @@ Art. 11*
 
 Kontrolle
 
-Das Baudepartement überprüft:
+Das Bau- und Umweltdepartement überprüft:*
 a) die Längen der Kantonsstrassen zweiter Klasse innerhalb der Bauzonen;
 b) die Längen der Geh- und Radwege entlang den Kantonsstrassen.
 1
@@ -261,6 +261,7 @@ Art. 5
 Art. 9
 Art. 10
 Art. 11
+Art. 11, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -270,6 +271,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 
 nGS-Fundstelle
@@ -281,6 +283,7 @@ nGS-Fundstelle
 43–39
 43–39
 43–39
+2021-066
 
 Erlassdatum
 22.11.1988
@@ -291,6 +294,7 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+29.06.2021
 
 Vollzugsbeginn
 01.01.1989
@@ -301,6 +305,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2021
 
 Änderungstyp
 Grunderlass
@@ -310,6 +315,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 
 nGS-Fundstelle
@@ -321,6 +327,7 @@ nGS-Fundstelle
 43–39
 43–39
 43–39
+2021-066
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -332,6 +339,7 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+29.06.2021
 
 Vollzugsbeginn
 01.01.1989
@@ -342,6 +350,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2021
 
 Bestimmung
 Erlass
@@ -352,5 +361,6 @@ Art. 5
 Art. 9
 Art. 10
 Art. 11
+Art. 11, Abs. 1
 
 5
