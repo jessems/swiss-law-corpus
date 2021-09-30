@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "134.11"
 title: "Notverordnung über die Sicherstellung der politischen Rechte während der Covid-19-Pandemie"
 lang: "de"
-version: "2021-03-11"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/134.11/versions/928/show_as_json"
+version: "2021-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/134.11/versions/929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33402"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Notverordnung<br>über die Sicherstellung der politischen Rechte während der Co
 
 (Notverordnung zu den politischen Rechten)
 
-vom 09.03.2021 (Stand 11.03.2021)
+vom 28.09.2021 (Stand 01.10.2021)
 
 Der Regierungsrat von Nidwalden,
 
@@ -51,10 +51,10 @@ beschliesst:
 
 ###### § 4 Versammlungen
 
-<sup>1</sup> Das vollziehende Organ ist ermächtigt, die gesetzlich, reglementarisch oder statutarisch vorgesehenen Versammlungen des Frühjahres 2021 und die entsprechenden Geschäfte:
+<sup>1</sup> Das vollziehende Organ ist ermächtigt, die gesetzlich, reglementarisch oder statutarisch vorgesehenen Versammlungen und die entsprechenden Geschäfte:
 
-- 1. auf einen späteren Termin im Jahr 2021 zu verschieben;
-- 2. abzusagen und die Sach- und Wahlgeschäfte an einer ordentlichen oder ausserordentlichen Versammlung in der zweiten Hälfte des Jahres 2021 zu behandeln beziehungsweise gemäss § 5 an die Urne zu verweisen.
+- 1. auf einen späteren Termin zu verschieben;
+- 2. abzusagen und die Sach- und Wahlgeschäfte an einer ordentlichen oder ausserordentlichen Versammlung im Jahr 2022 zu behandeln beziehungsweise gemäss § 5 an die Urne zu verweisen.
 
 <sup>2</sup> Die Verschiebung oder Absage ist auch zulässig, wenn die Geschäftsordnung zur Versammlung bereits veröffentlicht wurde.
 
@@ -84,31 +84,31 @@ beschliesst:
 
 ###### § 7 Inkrafttreten, Befristung
 
-<sup>1</sup> Diese Notverordnung tritt am 11. März 2021 in Kraft.
+<sup>1</sup> Diese Notverordnung tritt am 1. Oktober 2021 in Kraft.
 
-<sup>2</sup> Sie gilt bis am 30. September 2021.
+<sup>2</sup> Sie gilt bis am 30. Juni 2022.
 
 <sup>3</sup> Sie ist dem Landrat sobald als möglich zu unterbreiten; er hat über die weitere Geltung und Befristung zu entscheiden.
 
 ###### § 8 Ausserordentliche Veröffentlichung
 
-<sup>1</sup> Diese Notverordnung wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)[^2] ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
+<sup>1</sup> Diese Notverordnung wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)[^2] ausserordentlich im Internet veröffentlicht.
 
 <sup>2</sup> Die ordentliche Publikation ist sobald als möglich nachzuholen.
 
-A 2021, 490
+A 2021, 1790
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 09.03.2021 | 11.03.2021 | Erlass | Erstfassung | A 2021, 490 |
+| 28.09.2021 | 01.10.2021 | Erlass | Erstfassung | A 2021, 1790 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 09.03.2021 | 11.03.2021 | Erstfassung | A 2021, 490 |
+| Erlass | 28.09.2021 | 01.10.2021 | Erstfassung | A 2021, 1790 |
 
 [^1]: NG 161.1
 [^2]: NG 141.1
