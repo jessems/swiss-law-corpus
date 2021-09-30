@@ -4,20 +4,20 @@ sr: "414.134.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/546"
 title: "Ordonnance de l'EPF de Zurich du 26 mars 2013 sur la formation continue à l'Ecole polytechnique fédérale de Zurich (Ordonnance sur la formation continue à l'EPF de Zurich)"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/546/20131001/fr/xml/fedlex-data-admin-ch-eli-cc-2013-546-20131001-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/546/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2013-546-20211001-fr-xml-6.xml"
 format: "akn"
 ---
 
 414.134.1
 
-Ordonnance de l’EPF de Zurich<br>sur la formation continue à l’Ecole polytechnique fédérale de Zurich
+Ordonnance de l’EPF de Zurich<br>sur la formation continue à l’École polytechnique fédérale de Zurich
 
 (Ordonnance sur la formation continue à l’EPF de Zurich)
 
-du 26 mars 2013 (Etat le 1<sup>er</sup> octobre 2013)
+du 26 mars 2013 (État le 1<sup>er</sup> octobre 2021)
 
-La direction de l’Ecole polytechnique fédérale de Zurich,
+La direction de l’École polytechnique fédérale de Zurich,
 
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ et l’EPFL[^1],
 
@@ -29,7 +29,7 @@ arrête:
 
 La présente ordonnance régit:
 
-- a. la formation continue universitaire à l’Ecole polytechnique fédérale de Zurich (EPF de Zurich);
+- a. la formation continue universitaire à l’École polytechnique fédérale de Zurich (EPF de Zurich);
 - b. les compétences en la matière.
 
 ###### Art. 2 Définition et but de la formation continue
@@ -62,26 +62,25 @@ La formation continue à l’EPF de Zurich comprend:
 - c. les cours sur mesure pour des entreprises et des organisations (Customized Programmes);
 - d. l’utilisation de ressources ou de plateformes d’apprentissage numériques (offres d’e-learning).
 
-###### Art. 4 Compétences et organisation
+###### Art. 4[^2] Compétences et organisation
 
-<sup>1</sup> La direction de l’école approuve les règlements et les budgets des programmes de formation continue.
+<sup>1</sup> La direction de l’école approuve les règlements et les plans d’affaires des programmes de formation continue.
 
-<sup>2</sup> Le recteur décide de l’admission des candidats aux programmes de master sur proposition des directions des programmes.
+<sup>2</sup> Le recteur décide de l’admission des candidats aux programmes de formation continue sur proposition des directions des programmes.
 
 <sup>3</sup>
 
 Chaque programme de formation continue est placé sous la responsabilité d’une direction de programme. Celle-ci est chargée de:
 
-- a. la présélection des candidats au programme de master;
-- b. la sélection des candidats au Diploma of Advanced Studies ou au Certificate of Advanced Studies;
-- c. la réalisation du programme;
-- d. la gestion des ressources;
-- e. l’assurance de la qualité;
-- f. la présentation des rapports.
+- a. la présélection des candidats;
+- b. la réalisation du programme;
+- c. la gestion des ressources;
+- d. l’assurance de la qualité, en collaboration avec les services académiques de l’EPF de Zurich;
+- e. la présentation des rapports.
 
 <sup>4</sup> Les autres offres de formation continue sont placées sous la responsabilité des départements, des instituts et des professeurs de l’EPF de Zurich qui les organisent.
 
-<sup>5</sup> Le Centre de la formation continue de l’EPF de Zurich coordonne et soutient l’ensemble des offres de formation continue de l’EPF de Zurich. Il est placé sous l’autorité du recteur.
+<sup>5</sup> Les services académiques de l’EPF de Zurich coordonnent et soutiennent l’ensemble des offres de formation continue de l’EPF de Zurich. Ils sont placés sous l’autorité du recteur.
 
 # Chapitre 2 Programmes de formation continue
 
@@ -141,7 +140,7 @@ Le titre donne droit à l’utilisation:
 
 <sup>4</sup> D’autres titres peuvent être décernés pour des programmes spéciaux ou en cas de coopération avec une autre haute école. Dans le cas de programmes de master proposés en coopération avec une autre haute école, le titre est décerné au nom de l’EPF de Zurich et de l’autre haute école concernée.
 
-<sup>5</sup> Le titre de master est protégé conformément à l’art. 38, al. 1, let. b et c, de la loi fédérale du 4 octobre 1991 sur les EPF[^2].
+<sup>5</sup> Le titre de master est protégé conformément à l’art. 38, al. 1, let. b et c, de la loi fédérale du 4 octobre 1991 sur les EPF[^3].
 
 ###### Art. 8 Diploma Supplement et aperçu des acquis
 
@@ -151,19 +150,35 @@ Le titre donne droit à l’utilisation:
 
 <sup>3</sup> Quiconque est exclu du programme de master ou l’interrompt avant l’obtention du diplôme de master peut exiger de la direction du programme un aperçu de ses acquis. Celui-ci indique les acquis d’études fournies et évaluées et les crédits ECTS obtenus jusqu’à l’exclusion ou l’interruption.
 
-###### Art. 9 Admission, inscription et immatriculation
+###### Art. 9[^4] Admission
 
-<sup>1</sup> Peut être admise à un programme de master de formation continue universitaire toute personne titulaire d’un diplôme de master d’une EPF ou d’un diplôme d’une autre haute école universitaire reconnu comme équivalent. L’admission se fonde sur le dossier personnel du candidat.
+<sup>1</sup>
 
-<sup>2</sup> Les candidats hautement qualifiés qui ne remplissent pas les conditions définies à l’al. 1 peuvent exceptionnellement être admis s’ils justifient d’une expérience professionnelle et de qualifications supplémentaires correspondantes dans les domaines de spécialisation requis.
+L’admission à un programme de master de formation continue universitaire nécessite au préalable:
 
-<sup>3</sup> Le nombre de participants à un programme de master peut être limité en fonction des capacités relatives à l’encadrement et aux installations de formation. Dans ce cas, la sélection des participants se fonde sur des critères supplémentaires tels que l’expérience professionnelle, des connaissances préalables et des qualifications particulières. Pour les programmes de master interdisciplinaires, le panachage recherché des participants est en outre déterminant.
+- a. d’être titulaire d’un diplôme de master délivré par une EPF et octroyant les qualifications requises pour ce programme; ou
+- b. d’être titulaire d’un diplôme délivré par une autre haute école universitaire et reconnu comme équivalent.
 
-<sup>4</sup> Nul ne peut faire valoir un droit à l’admission dans un programme de master.
+<sup>2</sup>
 
-<sup>5</sup> Les participants à un programme de master sont immatriculés comme étudiants de l’EPF de Zurich pendant leur formation.
+Si des besoins économiques, sociaux ou politiques particuliers se présentent, il est possible d’admettre à certains programmes de master des personnes possédant les qualifications suivantes et pouvant, selon le programme, justifier de surcroît d’une expérience professionnelle ou de qualifications supplémentaires dans les domaines de spécialisation correspondants:
 
-<sup>6</sup> Le Centre de la formation continue règle les formalités de l’inscription et de l’immatriculation.
+- a. diplôme de bachelor délivré par une EPF et octroyant les qualifications requises pour ce programme; ou
+- b. diplôme délivré par une autre haute école universitaire et reconnu comme équivalent.
+
+<sup>3</sup> Les candidats qui ne remplissent pas les conditions définies à l’al. 1 ou 2 peuvent exceptionnellement être admis s’ils sont particulièrement qualifiés et qu’ils justifient d’une expérience professionnelle et de qualifications supplémentaires dans les domaines de spécialisation correspondants.
+
+<sup>4</sup> Le nombre de participants à un programme de master peut être limité si les capacités d’encadrement et les installations de formation disponibles sont insuffisantes. Si tel est le cas, la sélection des participants se fonde sur des critères supplémentaires tels que l’expérience professionnelle, des connaissances préalables et des qualifications particulières. Concernant les programmes de master interdisciplinaires, les responsables de l’admission veilleront à un panachage approprié des groupes de participants.
+
+<sup>5</sup> Les conditions d’admission spécifiques des programmes sont fixées dans le règlement d’études du programme de master correspondant et publiées sur le site Internet de l’EPF de Zurich.
+
+<sup>6</sup> L’admission se fonde sur le dossier personnel du candidat. L’admission à un programme de master ne constitue pas un droit.
+
+###### Art. 9a[^5] Inscription, immatriculation et exmatriculation
+
+<sup>1</sup> Les participants sont immatriculés comme étudiants de l’EPF de Zurich pendant la durée de leur formation continue.
+
+<sup>2</sup> Les services académiques de l’EPF de Zurich règlent les formalités de l’inscription, de l’immatriculation et de l’exmatriculation.
 
 ###### Art. 10 Reconnaissance de crédits acquis précédemment
 
@@ -217,19 +232,35 @@ Les programmes CAS doivent satisfaire aux conditions suivantes:
 
 <sup>6</sup> Quiconque est exclu du programme DAS ou CAS ou l’interrompt avant l’obtention du diplôme ou du certificat peut exiger de la direction du programme un aperçu de ses acquis. Celui-ci indique les acquis d’études fournies et évaluées et les crédits ECTS obtenus jusqu’à l’exclusion ou l’interruption.
 
-###### Art. 13 Admission, inscription et enregistrement
+###### Art. 13[^6] Admission
 
-<sup>1</sup> Peut être admise à un programme DAS ou CAS toute personne titulaire d’un diplôme de master d’une EPF ou d’un diplôme d’une autre haute école universitaire reconnu comme équivalent. L’admission se fonde sur le dossier personnel du candidat.
+<sup>1</sup>
 
-<sup>2</sup> Les candidats hautement qualifiés qui ne remplissent pas les conditions définies à l’al. 1 peuvent exceptionnellement être admis s’ils justifient d’une expérience professionnelle et de qualifications supplémentaires correspondantes dans les domaines de spécialisation requis.
+L’admission à un programme DAS ou CAS nécessite au préalable:
 
-<sup>3</sup> Le nombre de participants à un programme DAS ou CAS peut être limité en fonction des capacités relatives à l’encadrement et aux installations de formation. Dans ce cas, la sélection des participants se fonde sur des critères supplémentaires tels que l’expérience professionnelle, des connaissances préalables et des qualifications particulières.
+- a. d’être titulaire d’un diplôme de master délivré par une EPF et octroyant les qualifications requises pour ce programme; ou
+- b. d’être titulaire d’un diplôme délivré par une autre haute école universitaire et reconnu comme équivalent.
 
-<sup>4</sup> Nul ne peut faire valoir un droit à l’admission dans un programme DAS ou CAS.
+<sup>2</sup>
 
-<sup>5</sup> L’inscription se fait auprès du secrétariat du programme concerné.
+Si des besoins économiques, sociaux ou politiques particuliers se présentent, il est possible d’admettre à certains programmes DAS ou CAS des personnes possédant les qualifications suivantes et pouvant, selon le programme, justifier de surcroît d’une expérience professionnelle ou de qualifications supplémentaires dans les domaines de spécialisation correspondants:
 
-<sup>6</sup> Le Centre de la formation continue enregistre les participants aux programmes DAS et CAS dans la mesure où le programme en question l’exige. Les participants à ces programmes ne sont cependant pas immatriculés comme étudiants de l’EPF de Zurich.
+- a. diplôme de bachelor délivré par une EPF et octroyant les qualifications requises pour ce programme; ou
+- b. diplôme délivré par une autre haute école universitaire et reconnu comme équivalent.
+
+<sup>3</sup> Les candidats qui ne remplissent pas les conditions définies à l’al. 1 ou 2 peuvent exceptionnellement être admis s’ils sont particulièrement qualifiés et qu’ils justifient d’une expérience professionnelle et de qualifications supplémentaires dans les domaines de spécialisation correspondants.
+
+<sup>4</sup> Le nombre de participants à un programme DAS ou CAS peut être limité si les capacités d’encadrement et les installations de formation disponibles sont insuffisantes. Si tel est le cas, la sélection des participants se fonde sur des critères supplémentaires tels que l’expérience professionnelle, des connaissances préalables et des qualifications particulières.
+
+<sup>5</sup> Les conditions d’admission spécifiques des programmes sont fixées dans le règlement d’études du programme DAS ou CAS correspondant et publiées sur le site Internet de l’EPF de Zurich.
+
+<sup>6</sup> L’admission se fonde sur le dossier personnel du candidat. L’admission à un programme DAS ou CAS ne constitue pas un droit.
+
+###### Art. 13a[^7] Inscription, immatriculation et exmatriculation
+
+<sup>1</sup> Les participants sont immatriculés comme étudiants de l’EPF de Zurich pendant la durée de leur formation continue.
+
+<sup>2</sup> Les services académiques de l’EPF de Zurich règlent les formalités de l’inscription, de l’immatriculation et de l’exmatriculation.
 
 ###### Art. 14 Reconnaissance de crédits acquis précédemment
 
@@ -291,21 +322,22 @@ Les responsables de l’organisation de cours sur mesure, en accord avec l’ins
 
 ###### Art. 22
 
-Les taxes d’inscription, de participation et de retrait d’inscription sont régies par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^3].
+Les taxes d’inscription, de participation et de retrait d’inscription sont régies par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^8].
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 23 Dispositions transitoires
-
-<sup>1</sup> Les règlements et les taxes des programmes de formation continue seront adaptés à la présente ordonnance d’ici au 31 décembre 2013 au plus tard.
-
-<sup>2</sup> Les programmes de formation continue, les cours de perfectionnement et les autres offres déjà annoncés ou en cours au moment de l’entrée en vigueur de la présente ordonnance sont soumis aux dispositions de l’ordonnance du 14 septembre 1988 sur la postformation[^4] au plus tard jusqu’à la fin du programme ou du cours en question.
+###### Art. 23[^9]
 
 ###### Art. 24 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2013.
 
 [^1]: RS 414.110.37
-[^2]: RS 414.110
-[^3]: RS 414.131.7
-[^4]: [RO 1988 2181, 1991 1446, 1992 1848. RO 2013 2061]
+[^2]: Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFZ du 30 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 528).
+[^3]: RS 414.110
+[^4]: Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFZ du 30 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 528).
+[^5]: Introduit par le ch. I de l’O de la direction de l’EPFZ du 30 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 528).
+[^6]: Nouvelle teneur selon le ch. I de l’O de la direction de l’EPFZ du 30 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 528).
+[^7]: Introduit par le ch. I de l’O de la direction de l’EPFZ du 30 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 528).
+[^8]: RS 414.131.7
+[^9]: Abrogé par le ch. I de l’O de la direction de l’EPFZ du 30 août 2021, avec effet au 1er oct. 2021 (RO 2021 528).
