@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.102"
 title: "Verordnung über Video- und Audioüberwachungsmassnahmen durch die Kantonspolizei"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.102/versions/2397/show_as_json"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.102/versions/2975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18913"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures de vidéo et d'audio-surveillance par la police ca
 
 (OVidPol)
 
-du 20.12.2017 (état 01.01.2018)
+du 20.12.2017 (état 01.10.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -142,11 +142,11 @@ ordonne:[^1]
 
 <sup>3</sup> Les visages des personnes qui ne doivent pas être reconnaissables pour les besoins de la formation doivent être rendus méconnaissables par un moyen technique approprié sur les données enregistrées.
 
-# 4 Recherche automatisée de véhicules et de personnes
+# 4 Recherche automatisée de véhicules \*
 
 ###### Art. 15 Objectifs poursuivis
 
-<sup>1</sup> Les objectifs poursuivis par la recherche automatisée de véhicules et de personnes (recherche automatisée) sont arrêtés par la LPol (art. 59 al. 1 et 2).
+<sup>1</sup> Les objectifs poursuivis par la recherche automatisée de véhicules (recherche automatisée) sont arrêtés par la LPol (art. 59). \*
 
 ###### Art. 16 Espace public surveillé
 
@@ -156,7 +156,7 @@ ordonne:[^1]
 
 <sup>1</sup> La recherche automatisée est une surveillance secrète.
 
-<sup>2</sup> Les données saisies sont effacées immédiatement au cas où la comparaison avec les bases de données n'a donné aucun résultat.
+<sup>2</sup> Les données saisies sont effacées dans un délai de 100 jours maximum au cas où la comparaison avec les bases de données n'a donné aucun résultat. \*
 
 <sup>3</sup> Lorsqu'une concordance est établie:
 
@@ -205,11 +205,17 @@ RCV BO/Abl. 52/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 52/2017 |
+| 03.02.2021 | 01.10.2021 | Titre 4 | modifié | RO/AGS 2021-139 |
+| 03.02.2021 | 01.10.2021 | Art. 15 al. 1 | modifié | RO/AGS 2021-139 |
+| 03.02.2021 | 01.10.2021 | Art. 17 al. 2 | modifié | RO/AGS 2021-139 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+| Titre 4 | 03.02.2021 | 01.10.2021 | modifié | RO/AGS 2021-139 |
+| Art. 15 al. 1 | 03.02.2021 | 01.10.2021 | modifié | RO/AGS 2021-139 |
+| Art. 17 al. 2 | 03.02.2021 | 01.10.2021 | modifié | RO/AGS 2021-139 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

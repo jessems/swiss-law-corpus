@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.102"
 title: "Verordnung über Video- und Audioüberwachungsmassnahmen durch die Kantonspolizei"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.102/versions/2397/show_as_json"
+version: "2021-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.102/versions/2975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18913"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Video- und Audioüberwachungsmassnahmen durch die Kantonspol
 
 (VidPolV)
 
-vom 20.12.2017 (Stand 01.01.2018)
+vom 20.12.2017 (Stand 01.10.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -142,11 +142,11 @@ verordnet:[^1]
 
 <sup>3</sup> Die Gesichter von Personen, die nicht erkannt werden dürfen, müssen für die Schulungen mithilfe eines für die aufgezeichneten Daten geeigneten technischen Mittels unkenntlich gemacht werden.
 
-# 4 Automatische Fahrzeug- und Personensuche
+# 4 Automatische Fahrzeugfahndung \*
 
 ###### Art. 15 Verfolgte Ziele
 
-<sup>1</sup> Die mit der automatischen Fahrzeug- und Personensuche (automatische Suche) verfolgten Ziele sind im PolG festgelegt (Art. 59 Abs. 1 und 2).
+<sup>1</sup> Die mit der automatischen Fahrzeugfahndung (automatische Suche) verfolgten Ziele sind im PolG festgelegt (Art. 59). \*
 
 ###### Art. 16 Überwachter öffentlicher Raum
 
@@ -156,7 +156,7 @@ verordnet:[^1]
 
 <sup>1</sup> Die automatische Suche erfolgt verdeckt.
 
-<sup>2</sup> Die eingegebenen Daten werden unmittelbar gelöscht, wenn der Abgleich mit den Datenbanken zu keinem Ergebnis führt.
+<sup>2</sup> Die eingegebenen Daten werden spätestens nach 100 Tagen gelöscht, wenn der Abgleich mit den Datenbanken zu keinem Ergebnis führt. \*
 
 <sup>3</sup> Bei einer Übereinstimmung:
 
@@ -205,11 +205,17 @@ CSW BO/Abl. 52/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 20.12.2017 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 52/2017 |
+| 03.02.2021 | 01.10.2021 | Titel 4 | geändert | RO/AGS 2021-139 |
+| 03.02.2021 | 01.10.2021 | Art. 15 Abs. 1 | geändert | RO/AGS 2021-139 |
+| 03.02.2021 | 01.10.2021 | Art. 17 Abs. 2 | geändert | RO/AGS 2021-139 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.12.2017 | 01.01.2018 | Erstfassung | BO/Abl. 52/2017 |
+| Titel 4 | 03.02.2021 | 01.10.2021 | geändert | RO/AGS 2021-139 |
+| Art. 15 Abs. 1 | 03.02.2021 | 01.10.2021 | geändert | RO/AGS 2021-139 |
+| Art. 17 Abs. 2 | 03.02.2021 | 01.10.2021 | geändert | RO/AGS 2021-139 |
 
 [^1]: In der volrliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion ingleicher Weise für Mann oder Frau.
