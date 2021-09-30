@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20210701-fr-xml-2.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20211001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-chômage obligatoire et l’indemnité en cas d�
 
 (Ordonnance sur l’assurance-chômage, OACI)
 
-du 31 août 1983 (Etat le 1<sup>er</sup> juillet 2021)
+du 31 août 1983 (Etat le 1<sup>er</sup> octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1911,7 +1911,7 @@ Annexe
 [^154]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011 (RO 2011 1179).
 [^155]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^156]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000 (RO 2000 174).
-[^157]: Abrogés par le ch. I de l’O du 26 août 2020, avec effet du 1er sept. 2020 au 30 sept. 2021 (RO 2020 3611, 6449; 2021 169, 382).
+[^157]: Abrogés par le ch. I de l’O du 26 août 2020, avec effet du 1er sept. 2020 au 31 déc. 2021 (RO 2020 3611, 6449; 2021 169, 382, 593).
 [^158]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 24 nov. 1999, avec effet au 1er janvier 2000 (RO 2000 174).
 [^159]: Introduit par le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997 (RO 1996 3071).
 [^160]: Introduit par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
@@ -1932,7 +1932,7 @@ Annexe
 [^175]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^176]: Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2132).
 [^177]: Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur du 1er sept. 2020 au 30 sept. 2021 (RO 2020 3611, 6449; 2021 169, 382).
+[^178]: Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur du 1er sept. 2020 au 31 déc. 2021 (RO 2020 3611, 6449; 2021 169, 382, 593).
 [^179]: Abrogé par le ch. I de l’O du 26 mai 2021, avec effet au 1er juil. 2021 (RO 2021 339).
 [^180]: Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 295).
 [^181]: Introduite par le ch. I de l’O du 25 avr. 1985, en vigueur depuis le 1er juil. 1985 (RO 1985 648).
@@ -2051,7 +2051,7 @@ Annexe
 [^294]: Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^295]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
 [^296]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
-[^297]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011, à l'exception de l'al. 2 qui entre en vigueur le 1er avr. 2011 (RO 2010 5529).
+[^297]: Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011, à l’exception de l’al. 2 qui entre en vigueur le 1er avr. 2011 (RO 2010 5529).
 [^298]: Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5529).
 [^299]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
 [^300]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1828).
