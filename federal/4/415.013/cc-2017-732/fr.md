@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/732"
 title: "Ordonnance du 15 novembre 2017 sur les émoluments de l'Office fédéral du sport (OEmol-OFSPO)"
 short: "OEmol-OFSPO"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-732-20180101-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/732/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-732-20211001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Office fédéral du sport
 
 (OEmol-OFSPO)
 
-du 15 novembre 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 15 novembre 2017 (Etat le 1<sup>er</sup> octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -106,7 +106,7 @@ Annexe
 
 (art. 6, al. 1)
 
-|  | Emolument en francs | Unité |
+|  | Émolument en francs | Unité |
 |---|---|---|
 | 1. Utilisation d’installations, d’équipements et d’appareils (charges de personnel non comprises) |  |  |
 | Utilisation d’une installation (en fonction de l’installation et de la durée d’utilisation) | max. 300 | par personne et par jour |
@@ -114,7 +114,7 @@ Annexe
 | Remorque servant au transport de matériel / remorque servant au transport de bateaux | 20 à 40 | par demi-journée |
 | Bicyclette / canoë / planche à voile ou autre engin de sport | max. 30 | par demi-journée |
 | Matériel et installations audiovisuels | 30 à 60 | par demi-journée |
-| Equipements sportifs divers, notamment installations de chronométrage, système de mesure et d’analyse LPM, appareil pour mesurer la force de base et tente hypoxique (en fonction de l’équipement) | max. 300* | par heure |
+| Équipements sportifs divers, notamment installations de chronométrage, système de mesure et d’analyse LPM, appareil pour mesurer la force de base et tente hypoxique (en fonction de l’équipement) | max. 300* | par heure |
 | 2. Hébergement avec ou sans pension complète |  |  |
 | Nuitée en chambre, sans pension (en fonction de la taille de la chambre, de l’équipement, du nombre d’occupants, de la durée du séjour et de l’âge de la personne concernée) | 19 à 95 | par personne et par nuit |
 | Idem, avec pension complète | 40 à 150 | par personne et par nuit |
@@ -134,6 +134,7 @@ Annexe
 | Manuel J+S Sport de camp/Trekking commandé auprès d’associations de jeunesse chargées de la formation des cadres | 25 | par exemplaire |
 | Manuel ESA | 50 | par exemplaire |
 | Matériel de prêt J+S | 0,60 | par kilogramme (brut) |
+| Cours et modules de la formation des entraîneurs (en fonction de la durée et du travail que cela représente) | de 50 à 250 | par journée de cours |
 | 5. Diagnostic de la performance |  |  |
 | Tests d’endurance, notamment détermination du lactate, test d’altitude, mesure de la VO<sub>2max</sub> et mesure du volume sanguin (en fonction de la prestation convenue) | 120 à 400 | par personne et par test |
 | Tests de force, notamment test de la force musculaire et test de la force de base (en fonction de la prestation convenue) | 80 à 240 | par personne et par test |
