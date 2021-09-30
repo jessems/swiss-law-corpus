@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.12"
 title: "Verordnung über den Klosterplatz in St.Gallen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.12/versions/239/show_as_json"
+version: "2021-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.12/versions/3242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17112"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Klosterplatz in St.Gallen
 
 (KPV)
 
-vom 29.05.2012 (Stand 01.01.2013)
+vom 29.05.2012 (Stand 01.10.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -122,7 +122,7 @@ als Verordnung:[^2]
 
 ###### Art. 15 Mitberichtsverfahren
 
-<sup>1</sup> Die zuständige Stelle holt einen Mitbericht des Departementes des Innern und des Baudepartementes ein.
+<sup>1</sup> Die zuständige Stelle holt einen Mitbericht des Departementes des Innern und des Bau- und Umweltdepartementes ein.\*
 
 ###### Art. 16 Verzicht auf Mitwirkungs-, Vernehmlassungs- und Mitberichtsverfahren
 
@@ -162,7 +162,7 @@ als Verordnung:[^2]
 
 ###### Art. 22 Mitberichtsverfahren
 
-<sup>1</sup> Die zuständige Stelle holt einen Mitbericht des Departementes des Innern und des Baudepartementes ein.
+<sup>1</sup> Die zuständige Stelle holt einen Mitbericht des Departementes des Innern und des Bau- und Umweltdepartementes ein.\*
 
 ###### Art. 23 Entscheid
 
@@ -217,12 +217,16 @@ nGS 47–143
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–143 | 29.05.2012 | 01.01.2013 |
+| Art. 15, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
+| Art. 22, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 29.05.2012 | 01.01.2013 | Erlass | Grunderlass | 47–143 |
+| 29.06.2021 | 01.10.2021 | Art. 15, Abs. 1 | geändert | 2021-066 |
+| 29.06.2021 | 01.10.2021 | Art. 22, Abs. 1 | geändert | 2021-066 |
 
 [^1]: sGS 732.1.
 [^2]: Abgekürzt KPV. In Vollzug ab 1. Januar 2013.
