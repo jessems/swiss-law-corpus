@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20210801-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-854-20211001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les infrastructures des marchés financiers et le comportement
 
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
 
-du 25 novembre 2015 (Etat le 1<sup>er</sup> août 2021)
+du 25 novembre 2015 (Etat le 1<sup>er</sup> octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1894,6 +1894,8 @@ L’obligation de faire effectuer un audit par l’organe de révision au sens d
 
 <sup>1</sup> En ce qui concerne les institutions de prévoyance et les fondations de placement au sens des art. 48 à 60*a* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^63], l’obligation de compenser énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 30 septembre 2021, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.[^64]
 
+<sup>1bis</sup> Le délai transitoire visé à l’al. 1 est prolongé jusqu’au 30 septembre 2022.[^65]
+
 <sup>2</sup> Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
 
 ###### Art. 134 Modification d’autres actes
@@ -1912,7 +1914,7 @@ Annexe 1
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^65]
+...[^66]
 
 Annexe 2
 
@@ -1922,9 +1924,9 @@ Annexe 2
 
 Légende de la colonne «validation pour T / P / E»:
 
-T: déclaration d’une transaction unique[^66] O: obligatoirement
+T: déclaration d’une transaction unique[^67] O: obligatoirement
 
-P: déclaration d’une position[^67] R: sous réserve
+P: déclaration d’une position[^68] R: sous réserve
 
 E: déclaration d’une évaluation F: facultatif
 
@@ -1937,7 +1939,7 @@ N: non applicable
 | 2 ID de la contrepartie non tenue de déclarer | Identifiant de la contrepartie non tenue de déclarer | O | O | F | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères Si le LEI et le BIC ne sont pas disponibles: identifiant interne composé au maximum de 50 caractères |  |
 | 3 Nom de la contrepartie tenue de déclarer | Raison sociale ou nom de la contrepartie tenue de déclarer | O | O | N | Texte de 100 caractères au maximum |  |
 | 4 Siège de la contrepartie tenue de déclarer | Indications relatives au siège social enregistré, y compris adresse complète, localité et pays de la contrepartie tenue de déclarer | O | O | N | Texte de 500 caractères au maximum |  |
-| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^68]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^69]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^70]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^71] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
+| 5 Secteur opérationnel de la contrepartie tenue de déclarer | Nature des activités de l’entreprise de la contrepartie tenue de déclarer | O | O | N | Pour les contreparties financières:– A = banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques[^69]– B = maisons de titres au sens de l’art. 41 de la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)[^70]– C = entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de la loi du 17 décembre 2004 sur la surveillance des assurances[^71]– D = sociétés mères d’un groupe financier ou d’assurance ou d’un conglomérat financier ou d’assurances– E = gestionnaires de fortune collective et directions de fonds au sens des art. 24 et 32 LEFin– F = placements collectifs de capitaux au sens de la loi sur les placements collectifs– G = institutions de prévoyance et fondations de placement au sens des art. 48 ss de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^72] Pour les contreparties non financières:– H = pétrole et gaz naturel– I = substances de base (chimie, matières premières)– J = entreprises industrielles (construction, électronique, technique de production, transport, etc.)– K = biens de consommation (denrées alimentaires, appareils ménagers, etc.)– L = santé– M = services aux consommateurs (voyages, médias, etc.)– N = télécommunications– O = services publics (électricité, eau, etc.)– P = technologie (logiciels et matériels) Pour les contreparties centrales:– Q = contrepartie centrale |  |
 | 6 Statut de la contrepartie tenue de déclarer | Indication précisant si la contrepartie tenue de déclarer agit en tant que contrepartie financière ou non financière et si la contrepartie est considérée comme petite au sens des art. 98 et 99 LIMF | O | O | N | FP = contrepartie financière qui n’est pas considérée comme petite contrepartie financière au sens de l’art. 99 LIMF FM = petite contrepartie financière au sens de l’art. 99 LIMF NP = contrepartie non financière au sens de l’art. 93, al. 3, LIMF, qui n’est pas considérée comme une petite contrepartie non financière au sens de l’art. 98 LIMF NM = contrepartie non financière au sens de l’art. 93, al. 3, LIMF Q = contrepartie centrale |  |
 | 7 ID de l’organe procédant à la déclaration | Identifiant de l’entreprise déclarante | O | O | O | Legal Entity Identifier (LEI) valable composé de 20 caractères |  |
 | 8 ID du membre compensateur de la contrepartie tenue de déclarer | Identifiant du membre compensateur de la contrepartie tenue de déclarer | R | R | N | Legal Entity Identifier (LEI) composé de 20 caractères, peut être déjà arrivé à expiration Si le LEI n’est pas disponible: Business Identifier Code (BIC) selon la norme ISO 9362:2014, composé de 11 caractères | Doit être obligatoirement indiqué si la contrepartie tenue de déclarer n’est pas membre compensateur et s’il s’agit d’une transaction compensée de manière centralisée |
@@ -2052,7 +2054,7 @@ Annexe 4
 
 # Décotes sur les garanties
 
-| Classe de notation selon les annexes 2 à 4 OFR[^72] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
+| Classe de notation selon les annexes 2 à 4 OFR[^73] | Échéance résiduelle | Décote en % sur les garanties en dépôts en numéraire | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. b | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. c et d | Décotes en % sur les garanties conformément à l’art. 104, al. 1, let. e et f | Décotes pour les fonds en valeurs mobilières |
 |---|---|---|---|---|---|---|
 | n.i. | n.i. | 0 | n.i. | n.i. | 15 | Décote applicable sur les actifs investis (moyenne pondérée) |
 | 1 ou 2, et 1 pour les obligations à court terme | ≤ 1 an | n.i. | 0.5 | 1 | n.i. |  |
@@ -2167,11 +2169,12 @@ Annexe 5
 [^62]: Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017 (RO 2017 3715).
 [^63]: RS 831.40
 [^64]: Nouvelle teneur selon le ch. I de l’O du DFI du 4 sept. 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3801).
-[^65]: Les mod. peuvent être consultées au RO 2015 5413.
-[^66]: Le champ «niveau de la déclaration» présente la valeur «T»
-[^67]: Le champ «niveau de la déclaration» présente la valeur «P»
-[^68]: RS 952.0
-[^69]: RS 954.1
-[^70]: RS 961.01
-[^71]: RS 831.10
-[^72]: RS 952.03
+[^65]: Introduit par le ch. I de l’O du DFI du 25 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 539).
+[^66]: Les mod. peuvent être consultées au RO 2015 5413.
+[^67]: Le champ «niveau de la déclaration» présente la valeur «T»
+[^68]: Le champ «niveau de la déclaration» présente la valeur «P»
+[^69]: RS 952.0
+[^70]: RS 954.1
+[^71]: RS 961.01
+[^72]: RS 831.10
+[^73]: RS 952.03
