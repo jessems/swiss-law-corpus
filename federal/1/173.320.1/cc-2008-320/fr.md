@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-320-20210101-fr-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2008-320-20211001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>du Tribunal administratif fédéral
 
 (RTAF)
 
-du 17 avril 2008 (Etat le 1<sup>er</sup> janvier 2021)
+du 17 avril 2008 (Etat le 1<sup>er</sup> octobre 2021)
 
 Le Tribunal administratif fédéral,
 
@@ -614,20 +614,21 @@ Sont attribuées à la troisième cour les affaires concernant les domaines juri
 
 <sup>2</sup> La sixième cour connaît en outre des affaires relatives aux domaines juridiques suivants:
 
-- – reconnaissance de l’apatridie;
-- – documents d’identité;
-- – frais d’asile;
-- – fonctionnement des centres d’enregistrement;
-- – attribution des requérants d’asile aux cantons;
-- – activité d’intermédiaire en vue de l’adoption;
-- – prestations de la Confédération pour l’exécution des peines et mesures;
-- – aide financière aux ressortissants suisses séjournant temporairement à l’étranger;
-- – aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les Suisses de l’étranger[^29];
-- – refus provisoire de l’entrée en Suisse et assignation d’un lieu de séjour à l’aéroport (droit des étrangers);
+- – reconnaissance de l´apatridie;
+- – documents d´identité;
+- – frais d´asile;
+- – fonctionnement des centres d´enregistrement;
+- – attribution des requérants d´asile aux cantons;
+- – activité d´intermédiaire en vue de l´adoption;
+- – prestations de la Confédération pour l´exécution des peines et mesures;
+- – aide financière aux ressortissants suisses séjournant temporairement à l´étranger;
+- – aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les Suisses de l´étranger[^29];
+- – refus provisoire de l´entrée en Suisse et assignation d´un lieu de séjour à l´aéroport (droit des étrangers);
 - – interdiction de se rendre dans un pays donné conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^30];
 - – partage des valeurs patrimoniales confisquées;
 - – droit des armes;
-- – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la sixième cour.
+- – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la sixième cour;
+- – mesures policières de lutte contre le terrorisme.
 
 <sup>3</sup> D’autres affaires relatives au droit d’asile peuvent être attribuées à la sixième cour.
 

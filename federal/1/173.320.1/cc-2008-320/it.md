@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20210101-it-xml-1.xml"
+version: "2021-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2008-320-20211001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>del Tribunale amministrativo federale
 
 (RTAF)
 
-del 17 aprile 2008 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 17 aprile 2008 (Stato 1° ottobre 2021)
 
 Il Tribunale amministrativo federale,
 
@@ -627,7 +627,8 @@ La terza corte giudica le cause in materia di:
 - – divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 1997[^30] sulle misure per la salvaguardia della sicurezza interna;
 - – ripartizione dei valori patrimoniali confiscati;
 - – legislazione sulle armi;
-- – assistenza amministrativa o giudiziaria (in quanto di competenza della sesta corte).
+- – assistenza amministrativa o giudiziaria (in quanto sia di competenza della sesta corte);
+- – misure di polizia per la lotta al terrorismo.
 
 <sup>3</sup> La sesta corte può giudicare altre cause nell’ambito della legislazione in materia d’asilo.
 
