@@ -1,364 +1,294 @@
 ---
 jurisdiction: "NE"
 number: "416.105"
-title: "Règlement concernant le personnel engagé par contrat de travail de droit privé financé par des fonds de tiers"
+title: "Règlement concernant la procédure d’engagement de personnel financé par des fonds de tiers"
 lang: "fr"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/55479/fr"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/210247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10453"
 format: "pdf"
 ---
 
 416.105
-19
-avril
-2004
+23
+août
+2021
 
 Règlement
-concernant le personnel engagé par contrat de travail
-de droit privé financé par des fonds de tiers
+concernant la procédure d’engagement de personnel
+financé par des fonds de tiers
 
-Le rectorat de l'Université de Neuchâtel,
-vu la loi sur l'Université, du 5 novembre 20021),
+État au
+1er octobre 2021
+
+Le rectorat,
+vu l’article 63 de la loi sur l’Université de Neuchâtel (LUNE), du 2 novembre
+20161),
 arrête:
 
-Définition
+Objet
 
-Article premier 1 On entend par personnel engagé par contrat de travail de
-droit privé financé par des fonds de tiers (ci-après: personnel sur fonds de
-tiers) tous les collaborateurs travaillant à l'Université de Neuchâtel, que ce soit
-dans l'enseignement, la recherche ou les services, sous la responsabilité d'une
-entité, d'un professeur ou de tout autre membre de l'institution, et dont les
-salaires ne sont pas financés par le budget de l'Etat de Neuchâtel.
+Article premier Le présent règlement a pour but de fixer des règles
+concernant la procédure d’engagement de personnel financé par des fonds de
+tiers, déposés sur des comptes de fonds de tiers de l’Université (CA et CNA).
+
+Principes et droit
+applicable
+
+Art. 2 1L’Université est l’employeur du personnel financé par des fonds de tiers
+avec lequel un contrat de travail de droit privé est conclu par écrit.
+Les rapports de travail entre l’Université et le personnel financé par des fonds
+de tiers sont régis par le droit privé et plus particulièrement par les dispositions
+du code des obligations sur le contrat de travail individuel.
 2
 
-Ne sont pas concernés par le présent règlement:
+Si la prestation de travail est occasionnelle et ne s’étend pas sur une durée
+supérieure à trois mois, il peut être renoncé à un contrat écrit.
+3
 
-a) le personnel ayant un lien contractuel direct (contrat de travail) avec une
-institution tierce, possédant la personnalité juridique, et étant rémunéré
-directement par cette dernière;
-b) le personnel dont le salaire n'est pas directement financé par le budget de
-l'Etat de Neuchâtel mais qui est au bénéfice d'un arrêté de nomination du
-rectorat ou du Conseil d'Etat;
-c) les personnes au bénéfice d'une bourse d'une institution tierce ou d'un
-gouvernement étranger;
-d) le personnel recruté à l'étranger et qui travaille uniquement hors de Suisse.
-Employeur
+Personnel financé
+par le budget de
+l’État
 
-Art. 2 Sur le plan juridique, l'employeur du personnel sur fonds de tiers est
-l'Université de Neuchâtel.
+Art. 3 Les dispositions du présent règlement s’appliquent, en principe, par
+analogie au personnel engagé par contrat de droit privé et financé par le budget
+de l’État, dans le cadre de l’article 7 de la loi sur le statut de la fonction publique
+(LSt)2).
 
-Règles
-applicables
+Procédure
+d’engagement
 
-Art. 3 Les rapports entre l'Université et le personnel sur fonds de tiers sont
-régis en premier lieu par le droit privé et plus particulièrement par les
-dispositions du code des obligations sur le contrat de travail individuel.
+Art. 4 1Le contrat de travail, dont le modèle est mis à disposition par le service
+des ressources humaines (SRH), est signé, pour l’Université, par le membre de
+la communauté universitaire détenteur du fonds de tiers et la ou le chef-fe des
+ressources humaines ou une autre personne autorisée par elle ou lui.
+L’entrée en fonction de la collaboratrice ou du collaborateur ne peut avoir lieu
+avant la signature du contrat.
+2
+
+3
+
+Préalablement à la signature du contrat de travail, la personne détentrice du
+fonds de tiers prépare le contrat, établit le cahier des charges et fournit toutes
+les indications utiles au SRH en lien avec la rémunération prévue (fonction
+prévue, l’intitulé du projet concerné et numéro d’OTP, durée d’engagement
+prévue, curriculum de la personne pressentie pour le poste, etc.) et toutes les
+pièces justificatives propres à garantir la couverture du salaire par le fonds de
+tiers concerné.
+
+FO 2021 No 36
+1) RSN 416.10
+2) RSN 152.510
+
+1
+
+416.105
+4
+
+Sous réserve du préavis positif du bureau des fonds de tiers quant à
+l’engagement envisagé, les ressources humaines signent le contrat de travail
+avant de le transmettre à la personne détentrice du fonds de tiers pour signature.
+Il incombe à la personne détentrice du fonds de tiers de s’assurer que la
+personne pressentie pour le poste possède les titres académiques nécessaires.
+5
 
 Rémunération
-a) principe
 
-Art. 4 1En ce qui concerne la rémunération du personnel sur fonds de tiers,
-les règles, principes et barèmes applicables au personnel rémunéré par l'Etat
-s'appliquent au personnel sur fonds de tiers de la même catégorie
-(enseignants, maîtres-assistants, assistants, personnel administratif et
-technique). Toutefois, le versement de l'allocation complémentaire et de
-l'éventuelle prime de fidélité au sens des articles 58 et 59 de la loi sur le statut
-
-FO 2004 No 41
-1)
-RSN 416.10
-
-1
-
-416.105
-de la fonction publique, du 28 juin 19952), n'est pas dû s'il n'est pas
-expressément stipulé dans le contrat de travail individuel.
+Art. 5 1Les principes et barèmes appliqués au personnel financé par le budget
+de l’État sont applicables au personnel financé par des fonds de tiers pour une
+fonction analogue (membres du corps professoral, du corps intermédiaire ou du
+PATB), sous réserve des règles spécifiques prévues par les organismes
+d’encouragement et/ou financement de la recherche.
+Sauf disposition contraire dans le contrat de travail, l’allocation complémentaire
+et la prime fidélité ne sont pas versées.
 2
 
-L'application de règles, principes et barèmes spécifiques, notamment pour les
-doctorants, postdoctorants au bénéfice d'une bourse du Fonds national
-demeure réservée.
-b) dérogations
-
-Art. 5 1Si la rémunération convenue est de plus de 20% inférieure ou
-supérieure aux barèmes de l'Etat pour une durée de plus d'une année, l'accord
-du rectorat est requis.
-2
-
-En outre, une rémunération forfaitaire, hors barèmes de l'Etat, peut être
-notamment convenue dans les cas suivants:
-a) en cas de complément octroyé au bénéficiaire d'une bourse pour que sa
-rémunération mensuelle totale atteigne les minima prévus par les barèmes
-de l'Etat;
-b) en cas de paiement pour l'accomplissement d'une prestation déterminée.
-Mode
-d'engagement
-
-Art. 6 1Le personnel sur fonds de tiers est engagé par un contrat de travail de
-droit privé, dont le modèle est mis à disposition par le service administratif de
-l'Université. Ce dernier peut conseiller les détenteurs de fonds de tiers en
-matière de conditions d'engagement, notamment pour déterminer les fonction,
-classe salariale, échelons ou hautes-paies et autres clauses spéciales, selon
-le cahier des charges prévu.
-2
-
-Le contrat de travail est signé par le détenteur du fonds de tiers concerné et le
-collaborateur. Il est adressé pour ratification au directeur administratif avant la
-date prévue pour le début de l'activité.
 3
 
-En cas de non-ratification, le contrat de travail est caduc. Dans cette
-hypothèse et si le collaborateur a déjà commencé son activité, il a droit à une
-juste indemnité jusqu'au moment où il a connaissance de la non-ratification.
+Une rémunération forfaitaire peut être exceptionnellement convenue.
+
+Modification de la
+source de
+financement du
+salaire
+
+Art. 6 1Lorsqu’une collaboratrice ou un collaborateur passe d’un poste financé
+par le budget de l’État sur un poste financé par des fonds de tiers, et pour autant
+que sa fonction et ses responsabilités restent identiques, sa nouvelle
+rémunération ne sera en principe pas inférieure à la précédente.
+2
+
+La situation inverse est traitée de la même manière. Toutefois, si la personne
+engagée ne travaillait pas sur une thèse et quitte un poste financé par des fonds
+de tiers pour réaliser un doctorat avec le statut d’assistant-e doctorant-e sur
+budget de l’État, un salaire inférieur peut être justifié afin de correspondre à
+l’échelon de la première année selon la grille salariale pour que la personne en
+question bénéficie de la durée totale maximale d’engagement applicable au
+personnel inscrit en thèse.
+Vacances, congés
+jours fériés et
+horaire de travail
+
+Art. 7 1Le droit aux vacances, congés et jours fériés est identique au droit du
+personnel financé par le budget de l’État pour une fonction analogue.
+L’horaire de travail est identique à celui du personnel financé par le budget de
+l’Etat pour une fonction analogue.
+2
+
+Durée du contrat
+de travail
+
+Art. 8 1La durée d’engagement prévue doit être en rapport avec les fonds de
+tiers à disposition ou à venir selon le contrat avec le tiers.
+2
+
+Un contrat de travail de durée indéterminée (CDI) sera privilégié si le contrat
+avec le tiers prévoit un projet d’une durée supérieure à une année. Dans les
+autres cas, un contrat de travail de durée déterminée (CDD) peut être conclu.
+3
+
+En fonction de la durée du financement du tiers, une durée maximale peut être
+fixée dans le CDI. Au-delà d’une prolongation, il ne peut être mis fin au contrat
+de travail que par une résiliation conforme au Code des obligations.
+La fin du financement du tiers peut être un motif de résiliation d’un CDI.
+
 4
 
-Les alinéas 1 et 2 ci-devant ne sont pas applicables au personnel visé par
-l'article 5, alinéa 2, lettre b. Le détenteur du fonds de tiers indique, sur l'ordre
-de paiement, les coordonnées du fonds par lequel les charges salariales
-doivent être couvertes et la cause du paiement, en joignant par exemple un
-décompte d'heures, contresigné par son collaborateur.
-Procédure
-a) en général
-
-Art. 7 1En vue de la ratification du contrat de travail par le directeur
-administratif, le détenteur du fonds de tiers doit indiquer les coordonnées du
-fonds par lequel les charges salariales seront couvertes. Si le montant à
-disposition sur ce fonds n'est pas suffisant pour assurer les charges salariales,
-le détenteur de fonds de tiers doit fournir au service administratif toutes les
-pièces justificatives liées à l'assurance de la couverture financière de ces
-dernières.
-2
-
-En cas de modification du montant à disposition sur le fonds de tiers, le
-détenteur de ce fonds doit l'annoncer immédiatement, si celle-ci peut avoir des
-répercussions sur le financement des charges salariales.
-3
-
-Le responsable hiérarchique définit le cahier des charges de son futur
-collaborateur et le joint au contrat de travail.
-
-2)
-
-2
-
-RSN 152.510
-
-416.105
-4
-
-La demande en vue de l'obtention d'une éventuelle autorisation de séjour
-et/ou de travail incombe au responsable hiérarchique du futur collaborateur.
-b) dispositions
-spéciales pour
-le personnel
-académique
-
-Art. 8 1En cas d'engagement d'un doctorant, il incombe au responsable
-hiérarchique de s'assurer préalablement auprès du service académique que la
-personne remplit bien les conditions d'immatriculation en vigueur et de la
-rendre attentive au fait qu'elle doit s'immatriculer au plus tard au début du
-semestre qui suit le début de son activité à l'Université.
-2
-
-En cas d'engagement de personnes dont la fonction requiert des titres bien
-précis, notamment licence ou doctorat, il incombe au responsable hiérarchique
-de s'assurer que la personne possède bien ces titres.
-Fin d'engagement
-
-Art. 9
-
-1
-
-L'engagement du personnel sur fonds de tiers prend fin:
-
-a) par résiliation de l'une des deux parties conformément au code des
-obligations, en cas de contrat de durée indéterminée. La date du premier
-engagement à l'Université fait foi en matière de délai applicable en cas de
-résiliation;
-b) par l'expiration de la période convenue, en cas de contrat à durée
-déterminée.
-2
-
-La résiliation immédiate pour justes motifs au sens de l'article 337 du code
-des obligations demeure réservée.
-Procédure en cas
-de licenciement
-
-Art. 10 1Le détenteur de fonds de tiers décide et signifie le licenciement à
-l'intéressé. Il peut préalablement en faire contrôler la régularité par le service
-administratif.
-2
-
-L'Université, par son recteur, peut décider et signifier elle-même le
-licenciement à l'intéressé, notamment lorsque le montant à disposition sur le
-fonds de tiers se révèle insuffisant, en cours d'engagement, pour couvrir les
-charges salariales. Le détenteur de fonds de tiers est informé préalablement
-de la situation.
-Durée du travail et
-vacances
-
-Art. 11 1La durée hebdomadaire de travail du personnel sur fonds de tiers est
-identique à celle des fonctionnaires de l'Etat.
-2
-
-Le personnel sur fonds de tiers ne peut être rémunéré à un taux supérieur à
-100%, en cumulant plusieurs activités au service de l'Université, même si une
-partie de son salaire est financé par des fonds de tiers différents ou par le
-budget de l'Etat, à moins qu'il ne s'agisse d'assurer une suppléance
-d'enseignement d'une durée limitée.
-3
-
-Le droit aux vacances, aux congés et aux jours fériés est identique à celui des
-fonctionnaires.
-4
-
-Le droit aux vacances est de 6 semaines pour les personnes dont la
-rémunération est comparable à celle d'assistants ou de maîtres-assistants et
-pour les doctorants et postdoctorants.
-
-5
-
-Les vacances sont fixées d'entente avec le responsable hiérarchique et
-doivent être prises en principe pendant l'année de service correspondante. En
-cas d'activité inférieure à une année, le droit aux vacances se calculera au
-prorata du temps d'activité.
-
-3
-
-416.105
-6
-
-Le présent article ne s'applique pas aux personnes visées par l'article 5,
-alinéa 2, lettre b.
 Assurances
 
-Art. 12 1Le personnel sur fonds de tiers est affilié d'office aux assurances
-sociales légales (AVS/AI/APG, AC). Les cotisations légales y relatives sont
-déduites de son traitement.
+Art. 9 1Le personnel financé par des fonds de tiers est affilié aux assurances
+sociales légales (AVS/AI/APG et AC) et à l’assurance accident professionnel de
+l’UniNE.
+Il est également affilié à l’assurance accident non professionnel de l’UniNE dès
+8 heures de travail hebdomadaires ainsi qu’à Prévoyance.NE si son salaire
+annuel atteint le seuil d’entrée fixé par la caisse. Dans la mesure où le contrat
 2
 
-Il est assuré d'office contre les accidents professionnels par l'assurance
-conclue par l'Etat de Neuchâtel. Les cotisations y relatives sont à la charge du
-détenteur de fonds de tiers uniquement.
+2
+
+416.105
+de travail a été conclu pour une durée supérieure à 3 mois, il est également
+affilié à l’assurance collective d’indemnités journalières de l’UniNE en cas de
+maladie et maternité.
 3
 
-Dès que son activité dépasse 8 heures hebdomadaires, il est également
-assuré contre les accidents non professionnels. Les cotisations y relatives sont
-déduites de son traitement.
-4
-
-Conformément à la loi sur la prévoyance professionnelle, le personnel sur
-fonds de tiers est affilié à la Caisse de pensions de l'Etat de Neuchâtel et
-soumis au règlement de celle-ci. Les cotisations légales y relatives sont
-déduites de son traitement.
-5
-
-Dans la mesure où le contrat de travail a été conclu pour une durée
-supérieure à 3 mois, le personnel sur fonds de tiers est affilié à l'assurance
-collective d'indemnités journalières en cas de maladie et maternité conclue par
-l'Université. Les cotisations y relatives sont en partie à sa charge et en partie à
-charge du détenteur de fonds de tiers.
-6
-
-Les alinéas 3, 4 et 5 ne s'appliquent pas aux personnes visées par l'article 5,
-alinéa 2, lettre b.
+La part employeur de toutes les cotisations dues aux assurances selon les
+alinéas précédents est en principe déduite du fonds de tiers concerné.
 Droit au salaire en
-cas de maladie,
-accouchement et
-accident
+cas
+d’empêchement
+de travailler
 
-Art. 13 1Toute absence de plus de trois jours pour cause de maladie ou
-d'accident doit être justifiée par un certificat médical qui sera adressé au
-responsable hiérarchique et transmis ensuite au service administratif de
-l'Université.
+Art. 10 1Dans la mesure où les rapports de travail ont duré plus de trois mois
+ou été conclus pour plus de trois mois au moment de l’empêchement de
+travailler pour l’une des causes prévues à l’article 324a CO, le personnel financé
+par des fonds de tiers perçoit l’intégralité de son salaire tant que dure son contrat
+de travail.
+Il en va de même pour le collaborateur au bénéfice d’un congé paternité.
+
 2
-
-Le droit au salaire en cas de maladie et accouchement est garanti selon les
-conditions de l'assurance collective avec laquelle l'Université a conclu une
-assurance d'indemnités journalières, dans la mesure où le contrat de travail a
-été conclu pour une durée supérieure à 3 mois. Le droit au salaire en cas
-d'accident est garanti selon les conditions légales LAA, dans le cadre de
-l'assurance conclue par l'Etat de Neuchâtel. Toutefois et tant qu'il n'est pas mis
-fin au contrat de travail individuel, le détenteur du fonds de tiers complète le
-droit aux prestations des assurances de manière à ce que le collaborateur
-reçoive son traitement complet.
 3
 
-Le droit au salaire ne saurait s'étendre au-delà des durées maximales
-prévues par les différentes assurances pour le paiement de leurs prestations.
-4
-
-Cette disposition ne s'applique pas aux personnes visées par l'article 5, alinéa
-2, lettre b.
+La part du salaire non couvert par les indemnités des assurances auxquelles
+est affilié-e la collaboratrice ou le collaborateur empêché-e de travailler est en
+principe déduite du fonds de tiers concerné.
 Propriété
 intellectuelle
 
-Art. 14 1L'Université est titulaire des droits de propriété intellectuelle portant
+Art. 11 1L'Université est titulaire des droits de propriété intellectuelle portant
 sur toutes les créations intellectuelles techniques (y compris logiciels) et les
-résultats de recherche (y compris le savoir-faire) obtenus par le collaborateur
-dans le cadre de son activité.
+résultats de recherche (y compris le savoir-faire) obtenus par la collaboratrice
+ou le collaborateur dans le cadre de son activité.
+Le droit à la paternité de l'œuvre reste acquis à la collaboratrice ou au
+collaborateur qui est reconnu-e et mentionné-e en qualité d'autrice ou auteur.
+La collaboratrice ou le collaborateur consent toutefois par avance à l'utilisation
+et aux modifications qui devraient être apportées à l'œuvre qu'elle ou il aurait
+créée pour en permettre la valorisation rationnelle.
 2
 
-Le droit à la paternité de l'œuvre reste acquis au collaborateur qui est reconnu
-et mentionné en qualité d'auteur. Le collaborateur consent toutefois par avance
+3
+
+Au surplus, l'article 94 LUNE est applicable.
+
+Procédure
+ordinaire de fin
+d’engagement
+1. contrat de
+durée
+déterminée
+(CDD)
+
+Art. 12 1Si le contrat de travail a été conclu pour une durée déterminée, il prend
+fin à l’expiration de la période convenue.
+
+2. contrat de
+durée
+indéterminée
+(CDI)
+
+Art. 13 1Lorsque le CDI a été conclu pour une durée maximale, il prend fin à
+l’expiration de la durée convenue, éventuellement prolongée. Il incombe au SRH
+d’obtenir de la personne détentrice du fonds de tiers la confirmation de la date
+de fin.
+
+Le SRH en rappelle l’échéance à la collaboratrice ou au collaborateur deux
+mois avant le terme, après avoir préalablement informé la personne détentrice
+du fonds de tiers concerné.
+2
+
+2
+
+Si le CDI ne comprend pas de durée maximale ou si la durée maximale a été
+prolongée plus d’une fois, il prend fin par une résiliation ordinaire notifiée par le
+SRH et signée par la ou le chef-fe du SRH ou une autre personne autorisée par
+elle ou lui et par la personne détentrice du fonds de tiers ou un membre du
+rectorat. Il incombe à la personne détentrice du fonds de tiers d’avertir
+suffisamment tôt le SRH d’une fin de financement, de façon à ce que les délais
+légaux de résiliation puissent être respectés.
+Procédure
+extraordinaire de
+résiliation
+
+Art. 14 1Moyennant justes motifs au sens de l’art. 337 CO, un CDD ou un CDI
+peut être résilié immédiatement.
+
+3
+
+416.105
+2
+
+Une telle résiliation est notifiée par le SRH, sur proposition de la personne
+détentrice du fonds de tiers, et signée par la ou le chef-fe du SRH ou une autre
+personne autorisée par elle ou lui et par un membre du rectorat.
+Modification du
+contrat de travail
+
+Art. 15 Toute modification du contrat de travail, y compris la prolongation d’une
+durée maximale, suit la procédure prévue à l’article 4 ci-dessus.
+
+Entrée en vigueur,
+abrogation et
+publication
+
+Art. 16 1Le présent règlement entre en vigueur le 1er octobre 2021 et s’applique
+à tous les nouveaux engagements de personnel financé par des fonds de tiers
+dès cette date.
+La procédure prévue aux articles 12 à 14 s’applique également à toutes les fins
+d’engagement dès la date d’entrée en vigueur du règlement.
+2
+
+3
+
+Le présent règlement remplace et abroge le règlement concernant le personnel
+engagé par contrat de travail de droit privé financé par des fonds de tiers, du 19
+avril 20043).
+4
+
+Le présent règlement sera publié dans la Feuille officielle et inséré au recueil
+des lois neuchâteloises.
+
+3)
 
 4
 
-416.105
-à l'utilisation et aux modifications qui devraient être apportées à l'œuvre qu'il
-aurait créée pour en permettre la valorisation rationnelle.
-3
-
-Au surplus, l'article 73 de la loi sur l'Université, du 5 novembre 20023), est
-applicable.
-
-Modification
-d'activité
-
-Art. 15 1Sauf règlements ou directives contraires, lorsqu'un collaborateur sur
-fonds de tiers devient collaborateur rémunéré par l'Etat, et pour autant que ses
-responsabilités et sa fonction soient identiques, le salaire n'est pas inférieur à
-sa fonction précédente, à moins qu'il n'y consente expressément.
-2
-
-Inversement, lorsqu'un collaborateur rémunéré par l'Etat devient un
-collaborateur sur fonds de tiers, et pour autant que ses responsabilités et sa
-fonction soient identiques, le salaire n'est pas inférieur à sa fonction
-précédente, à moins qu'il n'y consente expressément.
-Responsabilité
-
-Art. 16 1Conformément à l'article 5 de la loi sur la responsabilité des
-collectivités publiques et de leurs agents (LResp), du 26 juin 19894),
-l'Université répond du dommage causé sans droit à un tiers par ses agents
-dans l'exercice de leur fonction, sans égard à la faute de ces derniers. En
-l'occurrence, on entend par "agents", les détenteurs de fonds de tiers.
-2
-
-Conformément aux articles 12 et 15 LResp, l'Université peut se retourner
-contre l'agent responsable, s'il a agi intentionnellement ou par négligence
-grave, même après la fin des rapports de service.
-Entrée en vigueur
-
-Art. 17 1Sous réserve de ratification par le Département de l'instruction
-publique et des affaires culturelles, le présent règlement entre en vigueur le 1er
-octobre 2004.
-2
-
-Il s'appliquera, dès son entrée en vigueur, à tous les contrats en cours.
-
-Information
-
-Art. 18 Le responsable hiérarchique porte à connaissance du personnel sur
-fonds de tiers le présent règlement. Toute information complémentaire peut
-être obtenue auprès du service administratif de l'Université.
-
-Sanctionné par arrêté du Conseil d'Etat le 25 mai 2004.
-
-3)
-4)
-
-RSN 416.10
-RSN 150.10
-
-5
+FO 2004 N° 41
