@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111"
 title: "Anmeldungs- und Registergesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/184133/de"
+version: "2021-10-01"
+source: "https://www.lexfind.ch/tolv/237637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3241"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 1
 
 Anmeldungs- und Registergesetz (ARG)
-Vom 19. Juni 2008 (Stand 1. Juli 2016)
-
+Vom 19. Juni 2008 (Stand 1. Oktober 2021)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -32,8 +31,8 @@ den Vollzug des Bundesgesetzes vom 23. Juni 2006 3) über die Harmonisierung der
 Bundeserlasse;
 b.
 die An-, Um- und Abmeldungspflicht natürlicher Personen bei Niederlassung oder Aufenthalt in der Einwohnergemeinde;
-c.
-die Führung eines kantonalen Personenregisters.
+c. * die Führung eines kantonalen Personenregisters;
+d. * die Führung eines kantonalen Gebäude- und Wohnungsregisters.
 § 2
 Einwohnerregister
 1
@@ -45,8 +44,6 @@ Zusätzlich enthält es von jeder niedergelassenen Person die Daten zu folgenden
 a. * Eltern mit jeweils amtlichem Namen und Vornamen;
 b. * familienrechtliche Beziehungen zu den Personen im gleichen Haushalt;
 c. * Datum der letzten Zivilstandsänderung;
-d. * Datum der Trennung bei getrennt lebenden Ehegatten oder getrennt
-lebenden Personen in eingetragener Partnerschaft.
 1)
 2)
 3)
@@ -65,8 +62,11 @@ GS 36.0752
 
 111
 
-3bis
+d. *
 
+Datum der Trennung bei getrennt lebenden Ehegatten oder getrennt
+lebenden Personen in eingetragener Partnerschaft.
+3bis
 Zusätzlich enthält es von ausländischen Staatsangehörigen, die in den
 Kanton zuziehen, Name und Adresse der Arbeitgeberin oder des Arbeitgebers
 zum Zeitpunkt ihrer Anmeldung. Davon ausgenommen sind ausländische
@@ -206,7 +206,7 @@ Einwohnerregisters.
 Es enthält von den natürlichen Personen, die im Kanton über Grundeigentum
 verfügen, aber weder Niederlassung noch Aufenthalt haben, die aktuellen Daten zu folgenden Merkmalen: *
 a.
-Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 19461) über die Alters- und Hinterlassenenversicherung (kurz:
+Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 19465) über die Alters- und Hinterlassenenversicherung (kurz:
 Versichertennummer),sofern vorhanden;
 bis *
 a . den vom Grundbuch verwendeten Personenidentifikator;
@@ -218,7 +218,7 @@ d.
 Wohnadresse und Zustelladresse einschliesslich Postleitzahl, Ort und gegebenenfalls Land;
 e.
 Geburtsdatum;
-1) SR 831.10
+5) SR 831.10
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -261,7 +261,7 @@ Abfrage
 1
 Kantonale und kommunale Stellen dürfen diejenigen Daten im kantonalen
 Personenregister abfragen oder sich systematisch melden lassen, für deren
-Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes1) erfüllt sind. *
+Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes6) erfüllt sind. *
 2
 Als kantonale und kommunale Stellen gelten:
 a. * die Direktionen und ihre Bereiche und Dienststellen,
@@ -273,7 +273,7 @@ d. * das Kantonsspital Baselland,
 e. * die Psychiatrie Baselland,
 f. * das Universitätskinderspital beider Basel,
 fbis. * …
-1) SGS 162
+6) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -328,11 +328,84 @@ Die Abfrage von Daten des kantonalen Personenregisters ist unentgeltlich.
 
 GS 36.0752
 
+7
+
 111
 
-7
-4 Schlussbestimmungen
+3a Kantonales Gebäude- und Wohnungsregister *
+§ 17a * Register, Zweck
+1
+Der Kanton führt ein kantonales Gebäude- und Wohnungsregister («kGWR»)
+gemäss den Bedingungen von Art. 6 Abs. 1 der Verordnung vom 9. Juni 20177) über das eidgenössische Gebäude- und Wohnungsregister (VGWR).
+2
+Im kGWR sind alle Gebäude und Wohnungen im Kantonsgebiet erfasst.
+3
+Es hat zum Zweck:
+a.
+kantonalen Stellen, kantonalen öffentlich-rechtlichen Institutionen,
+Einwohnergemeinden und Dritten aktuelle Gebäude- und Wohnungsdaten bereitzustellen;
+b.
+der zuständigen eidgenössischen Stelle die vom Bund verlangten Gebäude- und Wohnungsdaten zu liefern.
+§ 17b * Inhalt
+1
+Das kGWR enthält die vom Bund verlangten Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen sowie zusätzlich kantonale
+Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen.
+2
+Der Regierungsrat legt in der Verordnung die kantonalen Informationen mit
+den zugehörigen Merkmalen zu den Gebäuden und Wohnungen fest.
+§ 17c * Zuständige Stellen
+1
+Das Amt für Daten und Statistik ist für den Vollzug der Gesetzgebung
+über das kGWR zuständig.
+2
+Es wird vom Amt für Geoinformation unterstützt.
+3
+Der Leiter oder die Leiterin des Amts für Daten und Statistik regelt die
+betriebstechnisch bedingten Zugriffsrechte auf das kGWR.
+§ 17d * Datenmeldungen an das kGWR
+1
+Kantonale Stellen, kantonale öffentlich-rechtliche Institutionen sowie
+Einwohnergemeinden, die Gebäude- und Wohnungsdaten gemäss diesem Gesetz erheben, melden diese elektronisch und unentgeltlich an das kGWR.
+2
+Der Regierungsrat legt in der Verordnung insbesondere fest:
+a.
+die meldepflichtigen Institutionen gemäss Abs. 1;
+b.
+die Periodizität der Datenmeldungen;
+c.
+die Anforderungen an die elektronischen Datenmeldungen.
 
+7) SR 431.841
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+8
+
+111
+
+§ 17e * Datenmeldungen des kGWR
+1
+Der Kanton meldet der eidgenössischen Stelle die vom Bund verlangten Daten aus dem kGWR.
+§ 17f *
+Datenabfragen aus dem kGWR
+1
+Die öffentlich zugängliche Datenabfrage ist gewährleistet und unentgeltlich.
+2
+Kantonale Stellen, kantonale öffentlich-rechtliche Institutionen, Einwohnergemeinden sowie Dritte, welchen die Erfüllung einer öffentlichen Aufgabe übertragen ist, können unentgeltlich aus dem kGWR Daten abfragen oder sich Daten
+systematisch melden lassen, sofern sie diese für die Erfüllung ihres gesetzlichen Auftrags benötigen.
+3
+Die Stellen und Dritten gemäss Art. 15 Abs. 1 der Verordnung über das eidgenössische Gebäude- und Wohnungsregister (VGWR)8) sowie Dritte für Forschungs- und Planungszwecke können auf Gesuch hin Daten aus dem kGWR
+abfragen.
+4
+Der Regierungsrat legt in der Verordnung insbesondere fest:
+a.
+die Details der Datenabfragen;
+b.
+die Gebühren für Abfragen gemäss Abs. 3.
+
+4 Schlussbestimmungen
 § 18
 Strafbestimmung
 1
@@ -342,25 +415,40 @@ schriftlicher Mahnung verweigert oder wer bei den Meldungen, Mitteilungen
 oder Auskünften vorsätzlich falsche Angaben macht, wird mit Busse bis
 CHF 5'000.– bestraft. Versuch und Gehilfenschaft sind strafbar.
 2
-Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz 1).
+Zuständigkeit und Verfahren richten sich nach dem Gemeindegesetz9).
 § 19
 Änderung des Gesetzes über die politischen Rechte
 1
-Das Gesetz vom 7. September 19812) über die politischen Rechte wird wie
-folgt geändert: ...3)
+Das Gesetz vom 7. September 1981 10) über die politischen Rechte wird wie
+folgt geändert: ...11)
+
+8) SR 431.841
+9) SGS 180
+10) SGS 120
+11) GS 36.757
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+9
+
+111
+
 § 20
 Änderung des Datenschutzgesetzes
 1
-Das Gesetz vom 7. März 19914) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...5)
+Das Gesetz vom 7. März 199112) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...13)
 § 21
 Änderung des Begräbnisgesetzes
 1
-Das Gesetz vom 19. Oktober 1931 6) über das Begräbniswesen wird wie folgt
-geändert: ...7)
+Das Gesetz vom 19. Oktober 193114) über das Begräbniswesen wird wie folgt
+geändert: ...15)
 § 22
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 20. März 19728) über Niederlassung und Aufenthalt wird aufgehoben.
+Das Gesetz vom 20. März 197216) über Niederlassung und Aufenthalt wird
+aufgehoben.
 § 23
 Übergangsregelungen
 1
@@ -372,43 +460,22 @@ Die erstmaligen Datenmeldungen an das kantonale Personenregister erfolgen späte
 Inkrafttreten, Kenntnisgabe
 1
 Dieses Gesetz tritt am 1. Januar 2009 in Kraft.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-SGS 180
-SGS 120
-GS 36.757
-GS 30.625, SGS 162
-GS 36.757
-GS 17.532, SGS 904
-GS 36.758
-GS 24.744, SGS 111
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0752
-
-8
-
-111
-
 2
-
 Es ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
 
+12) GS 30.625, SGS 162
+13) GS 36.757
+14) GS 17.532, SGS 904
+15) GS 36.758
+16) GS 24.744, SGS 111
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0752
 
 111
 
-9
+10
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -807,7 +874,7 @@ GS 36.0752
 
 111
 
-10
+11
 Beschluss
 
 Inkraft seit
@@ -838,13 +905,113 @@ Name und Inhalt geändert
 
 GS 2016.005
 
+20.05.2021
+
+01.10.2021
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+§ 1 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+Titel 3a
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+§ 17a
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+§ 17b
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+§ 17c
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+§ 17d
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+§ 17e
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+§ 17f
+
+eingefügt
+
+GS 2021.069
+
+20.05.2021
+
+01.10.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0752
 
 111
 
-11
+12
 
 Änderungstabelle - Nach Artikel
 Element
@@ -866,6 +1033,26 @@ Erlass
 Erstfassung
 
 GS 36.0752
+
+§ 1 Abs. 1, lit. c.
+
+20.05.2021
+
+01.10.2021
+
+geändert
+
+GS 2021.069
+
+§ 1 Abs. 1, lit. d.
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
 
 § 2 Abs. 3, lit. a.
 
@@ -1217,6 +1404,23 @@ eingefügt
 
 GS 2016.005
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0752
+
+111
+
+13
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 15
 
 03.12.2015
@@ -1237,23 +1441,6 @@ geändert
 
 GS 2016.005
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0752
-
-111
-
-12
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 15 Abs. 2
 
 03.12.2015
@@ -1263,6 +1450,76 @@ Publiziert mit
 eingefügt
 
 GS 2016.005
+
+Titel 3a
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
+
+§ 17a
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
+
+§ 17b
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
+
+§ 17c
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
+
+§ 17d
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
+
+§ 17e
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
+
+§ 17f
+
+20.05.2021
+
+01.10.2021
+
+eingefügt
+
+GS 2021.069
 
 Anhang 1
 
@@ -1274,9 +1531,21 @@ Name und Inhalt geändert
 
 GS 2016.005
 
+Anhang 1
+
+20.05.2021
+
+01.10.2021
+
+Inhalt geändert
+
+GS 2021.069
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0752
+
+Vademecum SGS 111
 
 Erlasstitel
 
@@ -1290,52 +1559,53 @@ GS-Nr.
 
 36.0752
 
-Erlassdatum 19. Juni 2008
+Erlassdatum
+
+19.06.2008 (Landratsvorlage 2008/059)
+
 In Kraft seit
 
-1. Januar 2009
+01.01.2009
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+20.05.2021
+
+2021.069
+
+01.10.2021 2021/6, Rechtsgrundlage für kant. Gebäudeund Wohnungsregister (kGWR)
 
 03.12.2015
 
 2016.005
 
-01.07.2016
-
-LRV 2015-239
+01.07.2016 2015/239, Änderung ARG betr. Merkmalskatalog etc.
 
 20.02.2014
 
 2014.042
 
-01.06.2014
-
-LRV 2013-138
+01.06.2014 2013/138, Änderung ARG betr. Krebsregister
 
 08.03.2012
 
 37.893
 
-01.01.2013
-
-wg. Kindesschutz; EG ZGB
+01.01.2013 2011/295, Revision EG ZGB (KESB)
 
 10.02.2011
 
 37.1165
 
-01.01.2013
+01.01.2013 2010/199, Erlass des Informations- und Datenschutzgesetzes
 
-wg. G Informations- und Datenschutz
+1/1
