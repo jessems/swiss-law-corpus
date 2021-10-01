@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Lescha federala dals 13 da december 2002 davart l'Assamblea federala (Lescha dal parlament, LParl)"
 short: "LParl"
 lang: "rm"
-version: "2020-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20201211/rm/xml/fedlex-data-admin-ch-eli-cc-2003-510-20201211-rm-xml-1.xml"
+version: "2021-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20211002/rm/xml/fedlex-data-admin-ch-eli-cc-2003-510-20211002-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart l’Assamblea federala
 
 (Lescha dal parlament, LParl)
 
-dals 13 da december 2002 (versiun dals 11 da december 2020)
+dals 13 da december 2002 (versiun dals 2 da october 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -139,19 +139,9 @@ Per lur activitad parlamentara survegnan ils parlamentaris da la Confederaziun i
 
 Ils parlamentaris èn obligads da sa participar a las sesidas da las chombras e da las cumissiuns.
 
-###### Art. 10a[^10] Participaziun a las votaziuns en il Cussegl naziunal en cas d’absenza pervia da COVID-19
+###### Art. 10a[^10]
 
-<sup>1</sup> Fin la fin da la sessiun d’atun 2021 pon ils commembers dal Cussegl naziunal votar sin distanza, sch’els ston ir en isolaziun u en quarantina sin fundament da directivas d’ina autoritad pervia da COVID-19.
-
-<sup>2</sup> Commembers dal Cussegl naziunal che vulan votar sin distanza tenor l’alinea 1 infurmeschan il secretariat da la chombra il di avant la sesida.
-
-<sup>3</sup> Las vuschs consegnadas dals commembers dal Cussegl naziunal tenor l’alinea 1 vegnan registradas en il sistem da votaziun electronic il medem mument sco la votaziun currenta en la chombra. La votaziun na vegn betg repetida, sch’in commember dal Cussegl naziunal n’ha betg pudì votar per motivs tecnics.
-
-###### Art. 10b[^11] Interrupziun u spustament d’ina sessiun
-
-<sup>1</sup> Ina chombra po concluder d’interrumper sia sessiun.
-
-<sup>2</sup> Il conclus d’ina chombra da spustar la sessiun da tuttas duas chombras dovra il consentiment da l’autra chombra.
+###### Art. 10b[^11]
 
 ###### Art. 11 Obligaziuns da transparenza
 
