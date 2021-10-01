@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione (LStrI)"
 short: "LStrI"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20210701-it-xml-1.xml"
+version: "2021-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20211002/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20211002-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli stranieri e la loro integrazione
 
 (LStrI)**[^1]**
 
-del 16 dicembre 2005 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 16 dicembre 2005 (Stato 2 ottobre 2021) (Stato 2 ottobre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1055,7 +1055,15 @@ Lo specialista competente per l’esame medico trasmette, su richiesta, i dati m
 
 <sup>2</sup> Il Consiglio federale disciplina la conservazione e la cancellazione dei dati.
 
-###### Art. 72[^166]
+###### Art. 72[^166] Test COVID-19 in caso di rinvio coatto
+
+<sup>1</sup> Al fine di garantire l’esecuzione dell’allontanamento o dell’espulsione secondo la presente legge oppure l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^167] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^168], gli stranieri sono tenuti a sottoporsi a un test COVID-19 se questo rientra fra le condizioni d’entrata dello Stato d’origine o di provenienza o dello Stato Dublino competente oppure fra i requisiti previsti dalla compagnia aerea che effettua il trasporto.
+
+<sup>2</sup> Le autorità competenti informano previamente l’interessato in merito a tale obbligo e alla possibilità dell’esecuzione coattiva secondo il capoverso 3.
+
+<sup>3</sup> Se non è possibile garantire l’esecuzione del rinvio coatto con mezzi meno coercitivi, le autorità competenti per l’esecuzione dell’allontanamento o dell’espulsione possono sottoporre contro la sua volontà a un test COVID-19 lo straniero che non vi si sia sottoposto spontaneamente. Durante l’esecuzione del test non può essere esercitata alcuna coercizione che potrebbe comportare un pericolo per la salute dell’interessato. È esclusa l’esecuzione coattiva del test COVID-19 sui fanciulli e gli adolescenti che non hanno compiuto i 15 anni.
+
+<sup>4</sup> I test COVID-19 sono eseguiti da personale medico appositamente formato. Il personale medico utilizza il tipo di test meno gravoso per l’interessato. Non esegue il test se ritiene che questo potrebbe mettere in pericolo la salute dell’interessato.
 
 ## Sezione 5: Misure coercitive
 
@@ -1090,12 +1098,12 @@ La persona fermata deve:
 L’autorità cantonale competente può imporre a uno straniero di non abbandonare o di non accedere a un dato territorio se:
 
 - a. lo straniero non è in possesso di un permesso di soggiorno di breve durata, di un permesso di dimora o di un permesso di domicilio e perturba o mette in pericolo la sicurezza e l’ordine pubblici, segnatamente mediante traffico illecito di stupefacenti; o
-- b.[^167] è stata pronunciata nei suoi confronti una decisione di allontanamento o di espulsione passata in giudicato e indizi concreti fanno temere che lo straniero non lasci la Svizzera entro il termine di partenza o lo straniero non ha rispettato il termine di partenza impartitogli;
-- c.[^168] il rinvio coatto è stato differito (art. 69 cpv. 3).
+- b.[^169] è stata pronunciata nei suoi confronti una decisione di allontanamento o di espulsione passata in giudicato e indizi concreti fanno temere che lo straniero non lasci la Svizzera entro il termine di partenza o lo straniero non ha rispettato il termine di partenza impartitogli;
+- c.[^170] il rinvio coatto è stato differito (art. 69 cpv. 3).
 
-<sup>1bis</sup> L’autorità cantonale competente impone a uno straniero collocato in un centro speciale di cui all’articolo 24*a* LAsi[^169] di non abbandonare o di non accedere a un dato territorio.[^170]
+<sup>1bis</sup> L’autorità cantonale competente impone a uno straniero collocato in un centro speciale di cui all’articolo 24*a* LAsi[^171] di non abbandonare o di non accedere a un dato territorio.[^172]
 
-<sup>2</sup> Queste misure sono ordinate dall’autorità del Cantone competente per l’esecuzione dell’allontanamento o dell’espulsione. Riguardo alle persone che soggiornano in un centro della Confederazione, è competente il Cantone in cui è ubicato il centro. Il divieto di accedere a un dato territorio può essere ordinato anche dall’autorità del Cantone in cui si trova questo territorio.[^171]
+<sup>2</sup> Queste misure sono ordinate dall’autorità del Cantone competente per l’esecuzione dell’allontanamento o dell’espulsione. Riguardo alle persone che soggiornano in un centro della Confederazione, è competente il Cantone in cui è ubicato il centro. Il divieto di accedere a un dato territorio può essere ordinato anche dall’autorità del Cantone in cui si trova questo territorio.[^173]
 
 <sup>3</sup> Contro queste misure è ammissibile il ricorso a un’autorità giudiziaria cantonale. Il ricorso non ha effetto sospensivo.
 
@@ -1103,9 +1111,9 @@ L’autorità cantonale competente può imporre a uno straniero di non abbandona
 
 <sup>1</sup>
 
-Allo scopo di garantire l’attuazione della procedura d’allontanamento o di un procedimento penale in cui può essere pronunciata l’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^172] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^173], la competente autorità cantonale può far incarcerare per sei mesi al massimo, durante la preparazione della decisione in merito al diritto di soggiorno, lo straniero privo di permesso di soggiorno di breve durata, di dimora o di domicilio che:[^174]
+Allo scopo di garantire l’attuazione della procedura d’allontanamento o di un procedimento penale in cui può essere pronunciata l’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^174] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^175], la competente autorità cantonale può far incarcerare per sei mesi al massimo, durante la preparazione della decisione in merito al diritto di soggiorno, lo straniero privo di permesso di soggiorno di breve durata, di dimora o di domicilio che:[^176]
 
-- a.[^175] nella procedura d’asilo o d’allontanamento oppure nel procedimento penale in cui può essere pronunciata l’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM rifiuta di dichiarare la propria identità, presenta più domande d’asilo sotto diverse identità o non dà seguito ripetutamente a una citazione, senza sufficiente motivo, o, nella procedura d’asilo, non ottempera ad altri ordini impartitigli dall’autorità;
+- a.[^177] nella procedura d’asilo o d’allontanamento oppure nel procedimento penale in cui può essere pronunciata l’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM rifiuta di dichiarare la propria identità, presenta più domande d’asilo sotto diverse identità o non dà seguito ripetutamente a una citazione, senza sufficiente motivo, o, nella procedura d’asilo, non ottempera ad altri ordini impartitigli dall’autorità;
 - b. abbandona il territorio che gli è stato assegnato o accede a un territorio che gli è vietato giusta l’articolo 74;
 - c. nonostante il divieto d’entrata accede al territorio svizzero e non può essere allontanato immediatamente;
 - d. presenta domanda d’asilo dopo essere stato allontanato in seguito alla revoca, passata in giudicato, del permesso (art. 62 e 63) o alla mancata proroga dello stesso per violazione o esposizione a pericolo dell’ordine e della sicurezza pubblici o per minaccia della sicurezza interna o esterna della Svizzera;
@@ -1114,7 +1122,7 @@ Allo scopo di garantire l’attuazione della procedura d’allontanamento o di u
 - g. minaccia in modo grave o espone a serio pericolo la vita o la salute altrui e per questa ragione è perseguito penalmente o è stato condannato;
 - h. è stato condannato per un crimine.
 
-<sup>1bis</sup> ...[^176]
+<sup>1bis</sup> ...[^178]
 
 <sup>2</sup> L’autorità competente decide senza indugio in merito al diritto di soggiorno dello straniero incarcerato.
 
@@ -1122,27 +1130,27 @@ Allo scopo di garantire l’attuazione della procedura d’allontanamento o di u
 
 <sup>1</sup>
 
-Se è stata notificata una decisione di prima istanza d’allontanamento o espulsione, o una decisione di prima istanza di espulsione secondo l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^177] o l’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^178], l’autorità competente, allo scopo di garantire l’esecuzione, può:[^179]
+Se è stata notificata una decisione di prima istanza d’allontanamento o espulsione, o una decisione di prima istanza di espulsione secondo l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^179] o l’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^180], l’autorità competente, allo scopo di garantire l’esecuzione, può:[^181]
 
 - a. mantenere in carcere lo straniero che già vi si trova sulla base dell’articolo 75;
 - b.
   incarcerare lo straniero se:
-  - 1.[^180] sono dati i motivi giusta l’articolo 75 capoverso 1 lettere a, b, c, f, g o h,
-  - 2.[^181] ...
-  - 3.[^182] indizi concreti fanno temere ch’egli intenda sottrarsi al rinvio coatto, in particolare perché non si attiene all’obbligo di collaborare secondo l’articolo 90 della presente legge e l’articolo 8 capoverso 1 lettera a o capoverso 4 LAsi[^183],
+  - 1.[^182] sono dati i motivi giusta l’articolo 75 capoverso 1 lettere a, b, c, f, g o h,
+  - 2.[^183] ...
+  - 3.[^184] indizi concreti fanno temere ch’egli intenda sottrarsi al rinvio coatto, in particolare perché non si attiene all’obbligo di collaborare secondo l’articolo 90 della presente legge e l’articolo 8 capoverso 1 lettera a o capoverso 4 LAsi[^185],
   - 4. il suo comportamento precedente indica ch’egli non si attiene alle disposizioni delle autorità,
-  - 5.[^184] la decisione d’allontanamento è notificata in un centro della Confederazione e l’esecuzione dell’allontanamento è presumibilmente attuabile.
-  - 6.[^185] ...
+  - 5.[^186] la decisione d’allontanamento è notificata in un centro della Confederazione e l’esecuzione dell’allontanamento è presumibilmente attuabile.
+  - 6.[^187] ...
 
-<sup>1bis</sup> Nei casi Dublino l’ordine di carcerazione è retto dall’articolo 76*a*.[^186]
+<sup>1bis</sup> Nei casi Dublino l’ordine di carcerazione è retto dall’articolo 76*a*.[^188]
 
-<sup>2</sup> La carcerazione secondo il capoverso 1 lettera b numero 5 può durare 30 giorni al massimo.[^187]
+<sup>2</sup> La carcerazione secondo il capoverso 1 lettera b numero 5 può durare 30 giorni al massimo.[^189]
 
-<sup>3</sup> I giorni di carcerazione sono computati nella durata massima di cui all’articolo 79.[^188]
+<sup>3</sup> I giorni di carcerazione sono computati nella durata massima di cui all’articolo 79.[^190]
 
-<sup>4</sup> I passi necessari per l’esecuzione dell’allontanamento o dell’espulsione secondo la presente legge oppure per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a*o 49*a*<sup>bis</sup> CPM sono intrapresi senza indugio.[^189]
+<sup>4</sup> I passi necessari per l’esecuzione dell’allontanamento o dell’espulsione secondo la presente legge oppure per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a*o 49*a*<sup>bis</sup> CPM sono intrapresi senza indugio.[^191]
 
-###### Art. 76a[^190] Carcerazione nell’ambito della procedura Dublino
+###### Art. 76a[^192] Carcerazione nell’ambito della procedura Dublino
 
 <sup>1</sup>
 
@@ -1150,13 +1158,13 @@ L’autorità competente può incarcerare lo straniero per garantirne il trasfer
 
 - a. indizi concreti fanno temere che lo straniero intenda sottrarsi all’esecuzione dell’allontanamento;
 - b. la carcerazione è proporzionata; e
-- c. non possono essere applicate efficacemente misure alternative meno coercitive (art. 28 par. 2 del regolamento [UE] n. 604/2013[^191]).
+- c. non possono essere applicate efficacemente misure alternative meno coercitive (art. 28 par. 2 del regolamento [UE] n. 604/2013[^193]).
 
 <sup>2</sup>
 
 I seguenti indizi concreti fanno temere che lo straniero intende sottrarsi all’esecuzione dell’allontanamento:
 
-- a. nella procedura d’asilo o d’allontanamento lo straniero non ottempera a ordini impartitigli dall’autorità, segnatamente rifiuta di dichiarare la propria identità in violazione dell’obbligo di collaborare secondo l’articolo 8 capoverso 1 lettera a LAsi[^192] o non dà seguito a una citazione ripetutamente e senza sufficiente motivo;
+- a. nella procedura d’asilo o d’allontanamento lo straniero non ottempera a ordini impartitigli dall’autorità, segnatamente rifiuta di dichiarare la propria identità in violazione dell’obbligo di collaborare secondo l’articolo 8 capoverso 1 lettera a LAsi[^194] o non dà seguito a una citazione ripetutamente e senza sufficiente motivo;
 - b. il suo comportamento precedente in Svizzera o all’estero indica ch’egli non si attiene alle disposizioni delle autorità;
 - c. presenta più domande d’asilo sotto diverse identità;
 - d. abbandona il territorio che gli è stato assegnato o accede a un territorio che gli è vietato giusta l’articolo 74;
@@ -1171,7 +1179,7 @@ I seguenti indizi concreti fanno temere che lo straniero intende sottrarsi all�
 Dall’ordine di carcerazione lo straniero può essere mantenuto in carcere o incarcerato per al massimo:
 
 - a. sette settimane durante la preparazione della decisione inerente alla competenza per la domanda d’asilo; ciò comprende la presentazione all’altro Stato Dublino della richiesta di presa in carico, il termine entro il quale è attesa la risposta o l’accettazione implicita della richiesta, nonché l’allestimento della decisione e la sua notifica;
-- b. cinque settimane durante la procedura prevista dall’articolo 5 del regolamento (CE) n. 1560/2003[^193];
+- b. cinque settimane durante la procedura prevista dall’articolo 5 del regolamento (CE) n. 1560/2003[^195];
 - c. sei settimane tra la notifica della decisione d’allontanamento o d’espulsione, o la fine dell’effetto sospensivo di un eventuale rimedio giuridico per l’impugnazione di una decisione di prima istanza d’allontanamento o d’espulsione, e il trasferimento dello straniero nello Stato Dublino competente, al fine di garantire l’esecuzione della decisione.
 
 <sup>4</sup> Se lo straniero si rifiuta di salire a bordo di un mezzo di trasporto in vista dell’esecuzione del trasferimento nello Stato Dublino competente, o se con il proprio comportamento impedisce in altro modo il trasferimento, può essere incarcerato allo scopo di garantire il trasferimento laddove non sia possibile ordinare la carcerazione conformemente al capoverso 3 lettera c e risulti vana una misura più mite. La carcerazione può durare soltanto fino a che il trasferimento sia nuovamente possibile, ma al massimo sei settimane. Con il consenso dell’autorità giudiziaria, può essere prorogata fintanto che lo straniero non si riveli disposto a mutare il proprio comportamento. La durata massima di questa carcerazione è di tre mesi.
@@ -1194,11 +1202,11 @@ La competente autorità cantonale può incarcerare lo straniero, allo scopo di g
 
 ###### Art. 78 Carcerazione cautelativa
 
-<sup>1</sup> Lo straniero che non adempie al suo obbligo di lasciare la Svizzera entro il termine impartitogli e che con il suo comportamento personale rende impossibile l’esecuzione della decisione, passata in giudicato, d’allontanamento o d’espulsione secondo la presente legge oppure d’espulsione ai sensi dell’articolo 66*a*o 66*a*<sup>bis</sup> CP[^194] o dell’articolo 49*a*o 49*a*<sup>bis</sup> CPM[^195], può essere incarcerato per cautelare il successivo adempimento del suo obbligo di lasciare la Svizzera laddove non sia ammissibile una carcerazione in vista di rinvio coatto e risulti vana una misura più mite.[^196]
+<sup>1</sup> Lo straniero che non adempie al suo obbligo di lasciare la Svizzera entro il termine impartitogli e che con il suo comportamento personale rende impossibile l’esecuzione della decisione, passata in giudicato, d’allontanamento o d’espulsione secondo la presente legge oppure d’espulsione ai sensi dell’articolo 66*a*o 66*a*<sup>bis</sup> CP[^196] o dell’articolo 49*a*o 49*a*<sup>bis</sup> CPM[^197], può essere incarcerato per cautelare il successivo adempimento del suo obbligo di lasciare la Svizzera laddove non sia ammissibile una carcerazione in vista di rinvio coatto e risulti vana una misura più mite.[^198]
 
-<sup>2</sup> La carcerazione può essere ordinata per un mese. Con il consenso dell’autorità giudiziaria cantonale, può essere prorogata di volta in volta di due mesi fintanto che lo straniero non si riveli disposto a mutare il proprio comportamento e a lasciare la Svizzera. È fatto salvo l’articolo 79.[^197]
+<sup>2</sup> La carcerazione può essere ordinata per un mese. Con il consenso dell’autorità giudiziaria cantonale, può essere prorogata di volta in volta di due mesi fintanto che lo straniero non si riveli disposto a mutare il proprio comportamento e a lasciare la Svizzera. È fatto salvo l’articolo 79.[^199]
 
-<sup>3</sup> La carcerazione e la sua proroga sono ordinate dall’autorità del Cantone competente per l’esecuzione dell’allontanamento o dell’espulsione. Lo straniero che si trovi già in carcere in applicazione dell’articolo 75, 76 o 77 può esservi lasciato qualora siano adempite le condizioni di cui al capoverso 1.[^198]
+<sup>3</sup> La carcerazione e la sua proroga sono ordinate dall’autorità del Cantone competente per l’esecuzione dell’allontanamento o dell’espulsione. Lo straniero che si trovi già in carcere in applicazione dell’articolo 75, 76 o 77 può esservi lasciato qualora siano adempite le condizioni di cui al capoverso 1.[^200]
 
 <sup>4</sup> Il primo ordine di carcerazione è esaminato entro 96 ore da un’autorità giudiziaria in base a un’udienza in procedura orale. Su richiesta dello straniero incarcerato, la proroga della carcerazione è esaminata entro otto giorni lavorativi dall’autorità giudiziaria in base a un’udienza in procedura orale. Il potere d’esame è retto dall’articolo 80 capoversi 2 e 4.
 
@@ -1213,7 +1221,7 @@ La carcerazione termina se:
 - c. viene ordinata la carcerazione in vista di rinvio coatto;
 - d. viene accolta una domanda di scarcerazione.
 
-###### Art. 79[^199] Durata massima della carcerazione
+###### Art. 79[^201] Durata massima della carcerazione
 
 <sup>1</sup> La carcerazione preliminare e in vista di rinvio coatto secondo gli articoli 75–77 e la carcerazione cautelativa secondo l’articolo 78 non possono, assieme, durare più di sei mesi.
 
@@ -1226,17 +1234,17 @@ Con il consenso dell’autorità giudiziaria cantonale, la durata massima della 
 
 ###### Art. 80 Ordine di carcerazione ed esame della carcerazione
 
-<sup>1</sup> La carcerazione è ordinata dall’autorità del Cantone competente per l’esecuzione dell’allontanamento o dell’espulsione. Riguardo alle persone che soggiornano in un centro della Confederazione, la competenza di ordinare la carcerazione preliminare (art. 75) spetta al Cantone in cui è ubicato il centro.[^200]
+<sup>1</sup> La carcerazione è ordinata dall’autorità del Cantone competente per l’esecuzione dell’allontanamento o dell’espulsione. Riguardo alle persone che soggiornano in un centro della Confederazione, la competenza di ordinare la carcerazione preliminare (art. 75) spetta al Cantone in cui è ubicato il centro.[^202]
 
-<sup>1bis</sup> Nei casi di cui all’articolo 76 capoverso 1 lettera b numero 5, la carcerazione è ordinata dal Cantone d’ubicazione del centro della Confederazione; se in virtù dell’articolo 46 capoverso 1<sup>bis</sup> terzo periodo LAsi[^201] il Cantone designato per eseguire l’allontanamento non è quello in cui è ubicato il centro, detto Cantone è competente anche per ordinare la carcerazione.[^202]
+<sup>1bis</sup> Nei casi di cui all’articolo 76 capoverso 1 lettera b numero 5, la carcerazione è ordinata dal Cantone d’ubicazione del centro della Confederazione; se in virtù dell’articolo 46 capoverso 1<sup>bis</sup> terzo periodo LAsi[^203] il Cantone designato per eseguire l’allontanamento non è quello in cui è ubicato il centro, detto Cantone è competente anche per ordinare la carcerazione.[^204]
 
-<sup>2</sup> La legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudiziaria entro 96 ore nell’ambito di un’udienza in procedura orale. Se la carcerazione è stata disposta secondo l’articolo 77, la procedura di esame si svolge per scritto.[^203]
+<sup>2</sup> La legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudiziaria entro 96 ore nell’ambito di un’udienza in procedura orale. Se la carcerazione è stata disposta secondo l’articolo 77, la procedura di esame si svolge per scritto.[^205]
 
-<sup>2bis</sup> Su richiesta dello straniero incarcerato, la legalità e l’adeguatezza della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 sono esaminate da un’autorità giudiziaria in procedura scritta. Tale esame può essere chiesto in ogni tempo.[^204]
+<sup>2bis</sup> Su richiesta dello straniero incarcerato, la legalità e l’adeguatezza della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 sono esaminate da un’autorità giudiziaria in procedura scritta. Tale esame può essere chiesto in ogni tempo.[^206]
 
 <sup>3</sup> L’autorità giudiziaria può rinunciare all’udienza in procedura orale se il rinvio coatto sarà eseguito presumibilmente entro otto giorni a decorrere dall’ordine di carcerazione e l’interessato vi ha acconsentito per scritto. Se il rinvio coatto non può essere eseguito entro tale termine, l’udienza dev’essere tenuta il più tardi 12 giorni dopo l’ordine di carcerazione.
 
-<sup>4</sup> Nell’esaminare l’ordine di carcerazione, nonché la decisione di mantenimento o revoca di quest’ultima, l’autorità giudiziaria tiene parimenti conto della situazione familiare dell’interessato e delle circostanze in cui la carcerazione è eseguita. Sono escluse la carcerazione preliminare, la carcerazione in vista di rinvio coatto e la carcerazione cautelativa di fanciulli e adolescenti che non hanno compiuto i 15 anni.[^205]
+<sup>4</sup> Nell’esaminare l’ordine di carcerazione, nonché la decisione di mantenimento o revoca di quest’ultima, l’autorità giudiziaria tiene parimenti conto della situazione familiare dell’interessato e delle circostanze in cui la carcerazione è eseguita. Sono escluse la carcerazione preliminare, la carcerazione in vista di rinvio coatto e la carcerazione cautelativa di fanciulli e adolescenti che non hanno compiuto i 15 anni.[^207]
 
 <sup>5</sup> Lo straniero incarcerato può, dopo un mese dall’esame della carcerazione, presentare istanza di scarcerazione. L’autorità giudiziaria decide in merito entro otto giorni feriali, nell’ambito di un’udienza in procedura orale. Una nuova istanza di scarcerazione può essere presentata dopo un mese nel caso di carcerazione secondo l’articolo 75 e dopo due mesi nel caso di carcerazione secondo l’articolo 76.
 
@@ -1248,18 +1256,18 @@ La carcerazione ha termine se:
 - b. è stata accolta un’istanza di scarcerazione;
 - c. la persona incarcerata comincia a scontare una pena o misura privativa della libertà.
 
-###### Art. 80a[^206] Ordine di carcerazione ed esame della carcerazione nell’ambito della procedura Dublino
+###### Art. 80a[^208] Ordine di carcerazione ed esame della carcerazione nell’ambito della procedura Dublino
 
 <sup>1</sup>
 
 La competenza di ordinare la carcerazione secondo l’articolo 76*a* spetta:
 
-- a.[^207] nei riguardi di uno straniero che soggiorna in un centro della Confederazione: al Cantone designato come competente per l’esecuzione dell’allontanamento secondo l’articolo 46 capoverso 1<sup>bis</sup> terzo periodo LAsi[^208] e, negli altri casi, al Cantone in cui è ubicato il centro della Confederazione;
+- a.[^209] nei riguardi di uno straniero che soggiorna in un centro della Confederazione: al Cantone designato come competente per l’esecuzione dell’allontanamento secondo l’articolo 46 capoverso 1<sup>bis</sup> terzo periodo LAsi[^210] e, negli altri casi, al Cantone in cui è ubicato il centro della Confederazione;
 - b. nei riguardi di uno straniero che è stato assegnato a un Cantone o soggiorna in un Cantone senza aver presentato una domanda d’asilo (art. 64*a*): a tale Cantone.
 
-<sup>2</sup> ...[^209]
+<sup>2</sup> ...[^211]
 
-<sup>3</sup> Su richiesta dello straniero incarcerato la legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudiziaria in procedura scritta. Tale esame può essere chiesto in ogni tempo.[^210]
+<sup>3</sup> Su richiesta dello straniero incarcerato la legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudiziaria in procedura scritta. Tale esame può essere chiesto in ogni tempo.[^212]
 
 <sup>4</sup> Lo straniero incarcerato può presentare istanza di scarcerazione in ogni tempo. L’autorità giudiziaria decide in merito entro otto giorni feriali in procedura scritta.
 
@@ -1277,25 +1285,25 @@ La carcerazione ha termine se:
 
 <sup>8</sup> Nell’esaminare l’ordine di carcerazione, nonché la decisione di mantenimento o revoca di quest’ultima, l’autorità giudiziaria tiene parimenti conto della situazione familiare dello straniero e delle circostanze in cui la carcerazione è eseguita.
 
-###### Art. 81[^211] Condizioni di carcerazione
+###### Art. 81[^213] Condizioni di carcerazione
 
 <sup>1</sup> I Cantoni provvedono affinché una persona in Svizzera, designata dallo straniero incarcerato, sia informata. Lo straniero incarcerato può comunicare verbalmente e per scritto con il rappresentante legale, i familiari e le autorità consolari*.*
 
-<sup>2</sup> La carcerazione è eseguita in stabilimenti carcerari destinati all’esecuzione della carcerazione preliminare, della carcerazione in vista di rinvio coatto o della carcerazione cautelativa. Se in casi eccezionali, in particolare per motivi di capienza, ciò non fosse possibile, gli stranieri incarcerati sono alloggiati separatamente dalle persone in carcerazione preventiva o che scontano una pena.[^212]
+<sup>2</sup> La carcerazione è eseguita in stabilimenti carcerari destinati all’esecuzione della carcerazione preliminare, della carcerazione in vista di rinvio coatto o della carcerazione cautelativa. Se in casi eccezionali, in particolare per motivi di capienza, ciò non fosse possibile, gli stranieri incarcerati sono alloggiati separatamente dalle persone in carcerazione preventiva o che scontano una pena.[^214]
 
-<sup>3</sup> Nell’organizzare la carcerazione va tenuto conto delle esigenze delle persone bisognose di protezione, dei minori non accompagnati e delle famiglie con minori.[^213]
+<sup>3</sup> Nell’organizzare la carcerazione va tenuto conto delle esigenze delle persone bisognose di protezione, dei minori non accompagnati e delle famiglie con minori.[^215]
 
 <sup>4</sup>
 
 Le condizioni di carcerazione sono inoltre rette:
 
-- a. in caso di allontanamento verso un Paese terzo: dagli articoli 16 paragrafo 3 e 17 della direttiva 2008/115/CE[^214];
-- b. nei casi connessi a un trasferimento Dublino: dall’articolo 28 paragrafo 4 del regolamento (UE) n. 604/2013[^215];
-- c.[^216] dall’articolo 37 della Convenzione del 20 novembre 1989[^217] sui diritti del fanciullo.[^218]
+- a. in caso di allontanamento verso un Paese terzo: dagli articoli 16 paragrafo 3 e 17 della direttiva 2008/115/CE[^216];
+- b. nei casi connessi a un trasferimento Dublino: dall’articolo 28 paragrafo 4 del regolamento (UE) n. 604/2013[^217];
+- c.[^218] dall’articolo 37 della Convenzione del 20 novembre 1989[^219] sui diritti del fanciullo.[^220]
 
-###### Art. 82[^219] Finanziamento da parte della Confederazione
+###### Art. 82[^221] Finanziamento da parte della Confederazione
 
-<sup>1</sup> La Confederazione può finanziare integralmente o parzialmente la costruzione e l’equipaggiamento degli stabilimenti carcerari cantonali di una determinata dimensione destinati esclusivamente all’esecuzione della carcerazione preliminare, della carcerazione in vista di rinvio coatto e della carcerazione cautelativa, nonché del fermo di breve durata. Al calcolo dei contributi e alla procedura si applicano per analogia le disposizioni delle sezioni 2 e 6 della legge federale del 5 ottobre 1984[^220] sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure.
+<sup>1</sup> La Confederazione può finanziare integralmente o parzialmente la costruzione e l’equipaggiamento degli stabilimenti carcerari cantonali di una determinata dimensione destinati esclusivamente all’esecuzione della carcerazione preliminare, della carcerazione in vista di rinvio coatto e della carcerazione cautelativa, nonché del fermo di breve durata. Al calcolo dei contributi e alla procedura si applicano per analogia le disposizioni delle sezioni 2 e 6 della legge federale del 5 ottobre 1984[^222] sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle misure.
 
 <sup>2</sup>
 
@@ -1304,7 +1312,7 @@ La Confederazione partecipa con una somma forfettaria giornaliera alle spese d�
 - a. richiedenti l’asilo;
 - b. rifugiati e altri stranieri la cui incarcerazione è in relazione con la revoca di un’ammissione provvisoria;
 - c. stranieri la cui incarcerazione è stata ordinata in relazione con una decisione d’allontanamento della SEM;
-- d. rifugiati espulsi secondo l’articolo 65 LAsi[^221].
+- d. rifugiati espulsi secondo l’articolo 65 LAsi[^223].
 
 # Capitolo 11: Ammissione provvisoria
 
@@ -1318,9 +1326,9 @@ La Confederazione partecipa con una somma forfettaria giornaliera alle spese d�
 
 <sup>4</sup> L’esecuzione può non essere ragionevolmente esigibile qualora, nello Stato d’origine o di provenienza, lo straniero venisse a trovarsi concretamente in pericolo in seguito a situazioni quali guerra, guerra civile, violenza generalizzata o emergenza medica.
 
-<sup>5</sup> Il Consiglio federale designa gli Stati d’origine o di provenienza o le regioni di tali Stati nei quali il ritorno è ragionevolmente esigibile. Se gli stranieri allontanati o espulsi provengono da uno di tali Stati o da uno Stato membro dell’UE o dell’AELS, si ritiene che l’esecuzione dell’allontanamento o dell’espulsione sia di norma ragionevolmente esigibile.[^222]
+<sup>5</sup> Il Consiglio federale designa gli Stati d’origine o di provenienza o le regioni di tali Stati nei quali il ritorno è ragionevolmente esigibile. Se gli stranieri allontanati o espulsi provengono da uno di tali Stati o da uno Stato membro dell’UE o dell’AELS, si ritiene che l’esecuzione dell’allontanamento o dell’espulsione sia di norma ragionevolmente esigibile.[^224]
 
-<sup>5bis</sup> Il Consiglio federale verifica periodicamente la decisione di cui al capoverso 5.[^223]
+<sup>5bis</sup> Il Consiglio federale verifica periodicamente la decisione di cui al capoverso 5.[^225]
 
 <sup>6</sup> L’ammissione provvisoria può essere proposta dalle autorità cantonali.
 
@@ -1328,15 +1336,15 @@ La Confederazione partecipa con una somma forfettaria giornaliera alle spese d�
 
 L’ammissione provvisoria secondo i capoversi 2 e 4 è esclusa se lo straniero allontanato o espulso:
 
-- a.[^224] è stato condannato in Svizzera o all’estero a una pena detentiva di lunga durata o nei suoi confronti è stata ordinata una misura penale ai sensi degli articoli 59–61 o 64 CP[^225];
+- a.[^226] è stato condannato in Svizzera o all’estero a una pena detentiva di lunga durata o nei suoi confronti è stata ordinata una misura penale ai sensi degli articoli 59–61 o 64 CP[^227];
 - b. ha violato in modo rilevante o ripetutamente o espone a pericolo la sicurezza e l’ordine pubblici in Svizzera o all’estero o costituisce una minaccia per la sicurezza interna o esterna della Svizzera; o
 - c. ha causato, con il suo comportamento, l’impossibilità di eseguire l’allontanamento o l’espulsione.
 
-<sup>8</sup> I rifugiati per i quali esistono motivi di esclusione dall’asilo secondo gli articoli 53 e 54 LAsi[^226] sono ammessi provvisoriamente.
+<sup>8</sup> I rifugiati per i quali esistono motivi di esclusione dall’asilo secondo gli articoli 53 e 54 LAsi[^228] sono ammessi provvisoriamente.
 
-<sup>9</sup> L’ammissione provvisoria non è disposta o si estingue con il passaggio in giudicato dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a*o 49*a*<sup>bis</sup> CPM[^227].[^228]
+<sup>9</sup> L’ammissione provvisoria non è disposta o si estingue con il passaggio in giudicato dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a*o 49*a*<sup>bis</sup> CPM[^229].[^230]
 
-<sup>10</sup> Le autorità cantonali possono concludere accordi d’integrazione con persone ammesse provvisoriamente se, alla luce dei criteri di cui all’articolo 58*a*, vi è un bisogno d’integrazione particolare.[^229]
+<sup>10</sup> Le autorità cantonali possono concludere accordi d’integrazione con persone ammesse provvisoriamente se, alla luce dei criteri di cui all’articolo 58*a*, vi è un bisogno d’integrazione particolare.[^231]
 
 ###### Art. 84 Fine dell’ammissione provvisoria
 
@@ -1344,9 +1352,9 @@ L’ammissione provvisoria secondo i capoversi 2 e 4 è esclusa se lo straniero 
 
 <sup>2</sup> Se le condizioni non sono più soddisfatte, la SEM revoca l’ammissione provvisoria e ordina l’esecuzione dell’allontanamento o dell’espulsione.
 
-<sup>3</sup> Su richiesta delle autorità cantonali, di fedpol o del SIC, la SEM può revocare l’ammissione provvisoria ordinata perché l’esecuzione non era ragionevolmente esigibile o possibile (art. 83 cpv. 2 e 4) e ordinare l’esecuzione dell’allontanamento se sussistono motivi di cui all’articolo 83 capoverso 7.[^230]
+<sup>3</sup> Su richiesta delle autorità cantonali, di fedpol o del SIC, la SEM può revocare l’ammissione provvisoria ordinata perché l’esecuzione non era ragionevolmente esigibile o possibile (art. 83 cpv. 2 e 4) e ordinare l’esecuzione dell’allontanamento se sussistono motivi di cui all’articolo 83 capoverso 7.[^232]
 
-<sup>4</sup> L’ammissione provvisoria si estingue al momento della partenza definitiva, in caso di soggiorno all’estero di oltre due mesi senza autorizzazione o al momento dell’ottenimento di un permesso di dimora.[^231]
+<sup>4</sup> L’ammissione provvisoria si estingue al momento della partenza definitiva, in caso di soggiorno all’estero di oltre due mesi senza autorizzazione o al momento dell’ottenimento di un permesso di dimora.[^233]
 
 <sup>5</sup> Le domande di rilascio di un permesso di dimora presentate da stranieri ammessi provvisoriamente che si trovano in Svizzera da oltre cinque anni sono esaminate approfonditamente considerandone il grado d’integrazione, la situazione familiare e la ragionevolezza di un rientro nello Stato di provenienza.
 
@@ -1354,15 +1362,15 @@ L’ammissione provvisoria secondo i capoversi 2 e 4 è esclusa se lo straniero 
 
 <sup>1</sup> La carta di soggiorno per lo straniero ammesso provvisoriamente in Svizzera (art. 41 cpv. 2) è rilasciata a fini di controllo, per una durata di 12 mesi al massimo, dal Cantone di soggiorno ed è, se del caso, da questo prorogata fatto salvo l’articolo 84.
 
-<sup>2</sup> Per la ripartizione delle persone ammesse provvisoriamente si applica per analogia l’articolo 27 LAsi[^232].
+<sup>2</sup> Per la ripartizione delle persone ammesse provvisoriamente si applica per analogia l’articolo 27 LAsi[^234].
 
 <sup>3</sup> Lo straniero ammesso provvisoriamente in Svizzera che intende cambiare Cantone deve farne domanda alla SEM. Dopo aver sentito i Cantoni interessati, quest’ultima decide definitivamente, fatto salvo il capoverso 4.
 
 <sup>4</sup> La decisione relativa al cambiamento di Cantone può essere impugnata unicamente per violazione del principio dell’unità familiare.
 
-<sup>5</sup> Lo straniero ammesso provvisoriamente può scegliere liberamente il luogo di residenza nell’attuale Cantone di soggiorno o nel Cantone attribuitogli. Le autorità cantonali possono assegnare un luogo di residenza o un alloggio nel Cantone allo straniero ammesso provvisoriamente che non è stato riconosciuto quale rifugiato e percepisce l’aiuto sociale.[^233]
+<sup>5</sup> Lo straniero ammesso provvisoriamente può scegliere liberamente il luogo di residenza nell’attuale Cantone di soggiorno o nel Cantone attribuitogli. Le autorità cantonali possono assegnare un luogo di residenza o un alloggio nel Cantone allo straniero ammesso provvisoriamente che non è stato riconosciuto quale rifugiato e percepisce l’aiuto sociale.[^235]
 
-<sup>6</sup> ... [^234]
+<sup>6</sup> ... [^236]
 
 <sup>7</sup>
 
@@ -1371,16 +1379,16 @@ I coniugi e i figli non coniugati d’età inferiore ai 18 anni degli stranieri 
 - a. coabitano con esse;
 - b. è disponibile un’abitazione conforme ai loro bisogni; e
 - c. la famiglia non dipende dall’aiuto sociale;
-- d.[^235] sono in grado di comunicare nella lingua nazionale parlata nel luogo di residenza; e
-- e.[^236] lo straniero cui si ricongiungono non riceve prestazioni complementari annue ai sensi della LPC[^237] né potrebbe riceverne in seguito al ricongiungimento familiare.
+- d.[^237] sono in grado di comunicare nella lingua nazionale parlata nel luogo di residenza; e
+- e.[^238] lo straniero cui si ricongiungono non riceve prestazioni complementari annue ai sensi della LPC[^239] né potrebbe riceverne in seguito al ricongiungimento familiare.
 
-<sup>7bis</sup> Ai fini della concessione dell’ammissione provvisoria, in luogo della condizione di cui al capoverso 7 lettera d è sufficiente l’iscrizione a un’offerta di promozione linguistica.[^238]
+<sup>7bis</sup> Ai fini della concessione dell’ammissione provvisoria, in luogo della condizione di cui al capoverso 7 lettera d è sufficiente l’iscrizione a un’offerta di promozione linguistica.[^240]
 
-<sup>7ter</sup> La condizione di cui al capoverso 7 lettera d non si applica ai figli non coniugati e minori di 18 anni. È inoltre possibile derogare a detta condizione se sussistono motivi gravi ai sensi dell’articolo 49*a* capoverso 2.[^239]
+<sup>7ter</sup> La condizione di cui al capoverso 7 lettera d non si applica ai figli non coniugati e minori di 18 anni. È inoltre possibile derogare a detta condizione se sussistono motivi gravi ai sensi dell’articolo 49*a* capoverso 2.[^241]
 
-<sup>8</sup> Se nell’ambito della verifica dell’adempimento delle condizioni per il ricongiungimento familiare secondo il capoverso 7 rileva indizi di una causa di nullità conformemente all’articolo 105 numero 5 o 6 CC[^240], la SEM ne informa l’autorità competente secondo l’articolo 106 CC. La domanda di ricongiungimento familiare è sospesa fino alla decisione di quest’autorità. Se l’autorità promuove un’azione, la domanda è sospesa sino al passaggio in giudicato della relativa sentenza.[^241]
+<sup>8</sup> Se nell’ambito della verifica dell’adempimento delle condizioni per il ricongiungimento familiare secondo il capoverso 7 rileva indizi di una causa di nullità conformemente all’articolo 105 numero 5 o 6 CC[^242], la SEM ne informa l’autorità competente secondo l’articolo 106 CC. La domanda di ricongiungimento familiare è sospesa fino alla decisione di quest’autorità. Se l’autorità promuove un’azione, la domanda è sospesa sino al passaggio in giudicato della relativa sentenza.[^243]
 
-###### Art. 85a[^242] Attività lucrativa
+###### Art. 85a[^244] Attività lucrativa
 
 <sup>1</sup> Lo straniero ammesso provvisoriamente può esercitare un’attività lucrativa in tutta la Svizzera se sono osservate le condizioni di lavoro e di salario usuali nella località, nella professione e nel settore (art. 22).
 
@@ -1402,18 +1410,18 @@ Il datore di lavoro notifica previamente all’autorità competente per il luogo
 
 ###### Art. 86 Aiuto sociale e assicurazione malattie
 
-<sup>1</sup> I Cantoni disciplinano la determinazione e il versamento delle prestazioni di aiuto sociale e del soccorso di emergenza per gli stranieri ammessi provvisoriamente. Sono applicabili gli articoli 80*a*–84 LAsi[^243] concernenti i richiedenti l’asilo. Il sostegno agli stranieri ammessi provvisoriamente deve consistere, di norma, in prestazioni in natura. L’entità del sostegno è inferiore a quanto previsto per le persone residenti in Svizzera.[^244]
+<sup>1</sup> I Cantoni disciplinano la determinazione e il versamento delle prestazioni di aiuto sociale e del soccorso di emergenza per gli stranieri ammessi provvisoriamente. Sono applicabili gli articoli 80*a*–84 LAsi[^245] concernenti i richiedenti l’asilo. Il sostegno agli stranieri ammessi provvisoriamente deve consistere, di norma, in prestazioni in natura. L’entità del sostegno è inferiore a quanto previsto per le persone residenti in Svizzera.[^246]
 
 <sup>1bis</sup>
 
 Le disposizioni sulla concessione di prestazioni di aiuto sociale ai rifugiati cui la Svizzera ha concesso l’asilo si applicano anche:
 
 - a. ai rifugiati ammessi provvisoriamente;
-- b. ai rifugiati contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^245] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^246];
+- b. ai rifugiati contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^247] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^248];
 - c. agli apolidi ai sensi dell’articolo 31 capoversi 1 e 2; e
-- d. agli apolidi contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM.[^247]
+- d. agli apolidi contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM.[^249]
 
-<sup>2</sup> Per quanto concerne l’assicurazione obbligatoria malattie per gli stranieri ammessi provvisoriamente, si applicano le corrispondenti disposizioni per i richiedenti l’asilo della LAsi e della legge federale del 18 marzo 1994[^248] sull’assicurazione malattie.
+<sup>2</sup> Per quanto concerne l’assicurazione obbligatoria malattie per gli stranieri ammessi provvisoriamente, si applicano le corrispondenti disposizioni per i richiedenti l’asilo della LAsi e della legge federale del 18 marzo 1994[^250] sull’assicurazione malattie.
 
 ###### Art. 87 Contributi federali
 
@@ -1421,24 +1429,24 @@ Le disposizioni sulla concessione di prestazioni di aiuto sociale ai rifugiati c
 
 La Confederazione versa ai Cantoni:
 
-- a.[^249] per ogni straniero ammesso provvisoriamente, una somma forfettaria secondo gli articoli 88 capoversi 1 e 2 e 89 LAsi[^250];
-- b.[^251] per ogni rifugiato ammesso provvisoriamente e per ogni apolide secondo l’articolo 31 capoverso 2, una somma forfettaria secondo gli articoli 88 capoverso 3 e 89 LAsi;
-- c.[^252] per le persone la cui ammissione provvisoria è stata soppressa mediante decisione passata in giudicato, la somma forfettaria di cui all’articolo 88 capoverso 4 LAsi, sempre che la stessa non sia già stata versata precedentemente;
-- d.[^253] per ogni apolide ai sensi dell’articolo 31 capoverso 1 e ogni apolide contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^254] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^255], una somma forfettaria secondo gli articoli 88 capoverso 3 e 89 LAsi.
+- a.[^251] per ogni straniero ammesso provvisoriamente, una somma forfettaria secondo gli articoli 88 capoversi 1 e 2 e 89 LAsi[^252];
+- b.[^253] per ogni rifugiato ammesso provvisoriamente e per ogni apolide secondo l’articolo 31 capoverso 2, una somma forfettaria secondo gli articoli 88 capoverso 3 e 89 LAsi;
+- c.[^254] per le persone la cui ammissione provvisoria è stata soppressa mediante decisione passata in giudicato, la somma forfettaria di cui all’articolo 88 capoverso 4 LAsi, sempre che la stessa non sia già stata versata precedentemente;
+- d.[^255] per ogni apolide ai sensi dell’articolo 31 capoverso 1 e ogni apolide contro cui è stata pronunciata, con sentenza passata in giudicato, un’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^256] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^257], una somma forfettaria secondo gli articoli 88 capoverso 3 e 89 LAsi.
 
 <sup>2</sup> L’assunzione delle spese di partenza e il versamento di un aiuto al ritorno sono retti dagli articoli 92 e 93 LAsi.
 
-<sup>3</sup> Le somme forfettarie di cui al capoverso 1 lettere a e b sono versate per un periodo massimo di sette anni dopo l’entrata in Svizzera.[^256]
+<sup>3</sup> Le somme forfettarie di cui al capoverso 1 lettere a e b sono versate per un periodo massimo di sette anni dopo l’entrata in Svizzera.[^258]
 
-<sup>4</sup> La somma forfettaria di cui al capoverso 1 lettera d è versata per un periodo massimo di cinque anni dopo il riconoscimento dell’apolidia.[^257]
+<sup>4</sup> La somma forfettaria di cui al capoverso 1 lettera d è versata per un periodo massimo di cinque anni dopo il riconoscimento dell’apolidia.[^259]
 
-###### Art. 88[^258] Contributo speciale prelevato sui valori patrimoniali
+###### Art. 88[^260] Contributo speciale prelevato sui valori patrimoniali
 
-<sup>1</sup> Gli stranieri ammessi provvisoriamente sono soggetti al contributo speciale prelevato sui valori patrimoniali secondo l’articolo 86 LAsi[^259]. Sono applicabili le disposizioni del capitoli 5 sezione 2 e 10 LAsi nonché l’articolo 112*a* LAsi.
+<sup>1</sup> Gli stranieri ammessi provvisoriamente sono soggetti al contributo speciale prelevato sui valori patrimoniali secondo l’articolo 86 LAsi[^261]. Sono applicabili le disposizioni del capitoli 5 sezione 2 e 10 LAsi nonché l’articolo 112*a* LAsi.
 
 <sup>2</sup> L’obbligo di pagare il contributo speciale sussiste al massimo per dieci anni dall’entrata in Svizzera.
 
-###### Art. 88a[^260] Unione domestica registrata
+###### Art. 88a[^262] Unione domestica registrata
 
 Le disposizioni del presente capitolo concernenti il coniuge straniero si applicano per analogia in caso di unione domestica registrata di coppie omosessuali.
 
@@ -1466,15 +1474,15 @@ Lo straniero e i terzi che partecipano a una procedura secondo la presente legge
 
 ## Sezione 2: Obblighi delle imprese di trasporto
 
-###### Art. 92[^261] Obbligo di diligenza
+###### Art. 92[^263] Obbligo di diligenza
 
 <sup>1</sup> Le imprese di trasporto aereo adottano tutte le misure ragionevolmente esigibili al fine di trasportare unicamente persone munite dei documenti di viaggio, dei visti e dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o per il transito nelle zone di transito internazionali degli aeroporti.
 
 <sup>2</sup> Il Consiglio federale disciplina la portata dell’obbligo di diligenza.
 
-###### Art. 93[^262] Obbligo di assistenza e copertura dei costi
+###### Art. 93[^264] Obbligo di assistenza e copertura dei costi
 
-<sup>1</sup> Su richiesta delle autorità federali o cantonali competenti, le imprese di trasporto aereo assistono senza indugio le persone trasportate cui è rifiutata l’entrata nello spazio Schengen.[^263]
+<sup>1</sup> Su richiesta delle autorità federali o cantonali competenti, le imprese di trasporto aereo assistono senza indugio le persone trasportate cui è rifiutata l’entrata nello spazio Schengen.[^265]
 
 <sup>2</sup>
 
@@ -1485,19 +1493,19 @@ L’obbligo di assistenza comprende:
 
 <sup>3</sup>
 
-L’impresa di trasporto aereo che non è in grado di dimostrare di aver adempiuto il proprio obbligo di diligenza è inoltre tenuta ad assumere:[^264]
+L’impresa di trasporto aereo che non è in grado di dimostrare di aver adempiuto il proprio obbligo di diligenza è inoltre tenuta ad assumere:[^266]
 
 - a. per un periodo massimo di sei mesi, le spese scoperte di mantenimento e d’assistenza occasionate alle autorità federali o cantonali, compresi i costi di carcerazione ordinata sulla base del diritto in materia di stranieri;
 - b. i costi dell’accompagnamento;
 - c. i costi del rinvio coatto.
 
-<sup>4</sup> Il capoverso 3 non si applica nel caso in cui la persona trasportata era autorizzata a entrare in Svizzera in virtù dell’articolo 22 LAsi[^265]. Il Consiglio federale può prevedere ulteriori deroghe, in particolare in presenza di circostanze eccezionali quali guerre o calamità naturali.[^266]
+<sup>4</sup> Il capoverso 3 non si applica nel caso in cui la persona trasportata era autorizzata a entrare in Svizzera in virtù dell’articolo 22 LAsi[^267]. Il Consiglio federale può prevedere ulteriori deroghe, in particolare in presenza di circostanze eccezionali quali guerre o calamità naturali.[^268]
 
 <sup>5</sup> Il Consiglio federale può stabilire una somma forfetaria basata sulle spese prevedibili.
 
 <sup>6</sup> Si possono chiedere garanzie.
 
-###### Art. 94[^267] Cooperazione con le autorità
+###### Art. 94[^269] Cooperazione con le autorità
 
 <sup>1</sup> Le imprese di trasporto aereo cooperano con le autorità federali e cantonali competenti. Le modalità della cooperazione sono disciplinate nell’autorizzazione d’esercizio o nell’ambito di una convenzione tra la SEM e l’impresa.
 
@@ -1510,11 +1518,11 @@ Inoltre l’autorizzazione d’esercizio o la convenzione può in particolare st
 
 <sup>3</sup> Se stabilisce misure particolari ai sensi del capoverso 2 lettera a, l’autorizzazione d’esercizio o la convenzione può prevedere che un eventuale importo a carico dell’impresa di trasporto aereo secondo l’articolo 122*a* capoverso 1 sia ridotto al massimo della metà.
 
-###### Art. 95[^268] Altre imprese di trasporto
+###### Art. 95[^270] Altre imprese di trasporto
 
-Il Consiglio federale può sottoporre altre imprese commerciali di trasporto alle disposizioni degli articoli 92–94, 122*a* e 122*c* qualora una parte della frontiera terrestre svizzera diventi una parte delle frontiere esterne Schengen. A tal fine tiene conto delle condizioni di cui all’articolo 26 della Convenzione del 19 giugno 1990[^269] di applicazione dell’Accordo di Schengen (CAS).
+Il Consiglio federale può sottoporre altre imprese commerciali di trasporto alle disposizioni degli articoli 92–94, 122*a* e 122*c* qualora una parte della frontiera terrestre svizzera diventi una parte delle frontiere esterne Schengen. A tal fine tiene conto delle condizioni di cui all’articolo 26 della Convenzione del 19 giugno 1990[^271] di applicazione dell’Accordo di Schengen (CAS).
 
-## Sezione 3:[^270] Obblighi dei gestori di aeroporti
+## Sezione 3:[^272] Obblighi dei gestori di aeroporti
 
 ###### Art. 95a Alloggi messi a disposizione dai gestori di aeroporti
 
@@ -1524,11 +1532,11 @@ I gestori di aeroporti sono tenuti a mettere a disposizione, sul territorio dell
 
 ###### Art. 96 Esercizio del potere discrezionale
 
-<sup>1</sup> Nell’esercizio del loro potere discrezionale, le autorità competenti tengono conto degli interessi pubblici e della situazione personale nonché dell’integrazione dello straniero.[^271]
+<sup>1</sup> Nell’esercizio del loro potere discrezionale, le autorità competenti tengono conto degli interessi pubblici e della situazione personale nonché dell’integrazione dello straniero.[^273]
 
 <sup>2</sup> Se un provvedimento si giustifica ma risulta inadeguato alle circostanze, alla persona interessata può essere rivolto un ammonimento con la comminazione di tale provvedimento.
 
-###### Art. 97 Assistenza amministrativa e comunicazione di dati[^272]
+###### Art. 97 Assistenza amministrativa e comunicazione di dati[^274]
 
 <sup>1</sup> Le autorità incaricate dell’esecuzione della presente legge collaborano nell’adempimento dei compiti loro assegnati. Esse forniscono le informazioni necessarie e, su richiesta, consentono la consultazione degli atti ufficiali.
 
@@ -1542,28 +1550,28 @@ Il Consiglio federale determina quali dati vanno comunicati alle autorità menzi
 - b. le sentenze di diritto civile e penale;
 - c. le modifiche legate allo stato civile e il diniego di contrarre matrimonio;
 - d. il versamento di prestazioni dell’aiuto sociale;
-- [tab] d<sup>bis</sup>.[^273]il versamento di indennità di disoccupazione;
-- d<sup>ter</sup>.[^274] il versamento di prestazioni complementari ai sensi della LPC[^275];
-- d<sup>quater</sup>. [^276]i provvedimenti disciplinari disposti da autorità scolastiche;
-- [tab] d<sup>quinquies</sup>.[^277] i provvedimenti disposti da autorità di protezione dei minori e degli adulti;
-- e.[^278] altre decisioni che lasciano supporre un bisogno d’integrazione particolare alla luce dei criteri di cui all’articolo 58*a*;
-- f.[^279] ...
+- [tab] d<sup>bis</sup>.[^275]il versamento di indennità di disoccupazione;
+- d<sup>ter</sup>.[^276] il versamento di prestazioni complementari ai sensi della LPC[^277];
+- d<sup>quater</sup>. [^278]i provvedimenti disciplinari disposti da autorità scolastiche;
+- [tab] d<sup>quinquies</sup>.[^279] i provvedimenti disposti da autorità di protezione dei minori e degli adulti;
+- e.[^280] altre decisioni che lasciano supporre un bisogno d’integrazione particolare alla luce dei criteri di cui all’articolo 58*a*;
+- f.[^281] ...
 
-<sup>4</sup> Se, in applicazione dell’articolo 26*a* LPC, una delle autorità menzionate nel capoverso 1 riceve dati riguardanti il versamento di una prestazione complementare, essa comunica spontaneamente l’eventuale mancata proroga o l’eventuale revoca del permesso di dimora all’organo competente per la determinazione e il versamento della prestazione complementare.[^280]
+<sup>4</sup> Se, in applicazione dell’articolo 26*a* LPC, una delle autorità menzionate nel capoverso 1 riceve dati riguardanti il versamento di una prestazione complementare, essa comunica spontaneamente l’eventuale mancata proroga o l’eventuale revoca del permesso di dimora all’organo competente per la determinazione e il versamento della prestazione complementare.[^282]
 
 ###### Art. 98 Ripartizione dei compiti
 
 <sup>1</sup> La SEM è competente per tutti i compiti che non sono esplicitamente riservati ad altre autorità federali o alle autorità cantonali.
 
-<sup>2</sup> Il Consiglio federale disciplina l’entrata, la partenza, l’ammissione e il soggiorno delle persone beneficiarie di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^281] sullo Stato ospite.[^282]
+<sup>2</sup> Il Consiglio federale disciplina l’entrata, la partenza, l’ammissione e il soggiorno delle persone beneficiarie di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^283] sullo Stato ospite.[^284]
 
 <sup>3</sup> I Cantoni designano le autorità competenti per svolgere i compiti loro attribuiti.
 
-###### Art. 98a[^283] Coercizione di polizia e misure di polizia da parte delle autorità d’esecuzione
+###### Art. 98a[^285] Coercizione di polizia e misure di polizia da parte delle autorità d’esecuzione
 
-Le persone incaricate dell’esecuzione della presente legge possono applicare la coercizione di polizia e misure di polizia se il loro mandato lo richiede e per quanto i beni giuridici da proteggere lo giustifichino. La legge del 20 marzo 2008[^284] sulla coercizione è applicabile.
+Le persone incaricate dell’esecuzione della presente legge possono applicare la coercizione di polizia e misure di polizia se il loro mandato lo richiede e per quanto i beni giuridici da proteggere lo giustifichino. La legge del 20 marzo 2008[^286] sulla coercizione è applicabile.
 
-###### Art. 98b[^285] Delega a terzi di compiti inerenti al rilascio dei visti
+###### Art. 98b[^287] Delega a terzi di compiti inerenti al rilascio dei visti
 
 <sup>1</sup>
 
@@ -1579,36 +1587,36 @@ D’intesa con la SEM, il DFAE può abilitare terzi a svolgere i seguenti compit
 
 <sup>3</sup> Il Consiglio federale stabilisce a quali condizioni i terzi possono essere incaricati di svolgere i compiti di cui al capoverso 1.
 
-###### Art. 99[^286] Procedura d’approvazione
+###### Art. 99[^288] Procedura d’approvazione
 
 <sup>1</sup> Il Consiglio federale determina i casi in cui i permessi di soggiorno di breve durata, di dimora e di domicilio nonché le decisioni preliminari delle autorità cantonali preposte al mercato del lavoro sono soggetti all’approvazione della SEM.
 
 <sup>2</sup> La SEM può rifiutare di approvare la decisione di un’autorità amministrativa cantonale o di un’autorità cantonale di ricorso, limitarne la durata di validità oppure vincolarla a condizioni e oneri.
 
-###### Art. 100 Trattati internazionali[^287]
+###### Art. 100 Trattati internazionali[^289]
 
 <sup>1</sup> Il Consiglio federale promuove partenariati bilaterali e multilaterali con altri Stati in materia di migrazioni. Può concludere accordi per rafforzare la cooperazione nel settore delle migrazioni nonché per ridurre le migrazioni illegali e le loro conseguenze negative.
 
 <sup>2</sup>
 
-Il Consiglio federale può concludere con altri Stati o organizzazioni internazionali accordi su:[^288]
+Il Consiglio federale può concludere con altri Stati o organizzazioni internazionali accordi su:[^290]
 
 - a. l’obbligo del visto e l’esecuzione del controllo al confine;
 - b. la riammissione e il transito delle persone in situazione irregolare in Svizzera;
 - c. il transito di persone sotto scorta di polizia, nel quadro degli accordi di transito e di riammissione, inclusa la condizione giuridica del personale di scorta appartenente alle parti contraenti;
 - d. il termine per il rilascio del permesso di domicilio;
-- e.[^289] la formazione professionale e la formazione professionale continua;
+- e.[^291] la formazione professionale e la formazione professionale continua;
 - f. il reclutamento di lavoratori;
 - g. i servizi transfrontalieri;
 - h. la condizione giuridica delle persone di cui all’articolo 98 capoverso 2.
 
 <sup>3</sup> Negli accordi di riammissione e transito, il Consiglio federale può, nei limiti delle sue competenze, concedere o denegare prestazioni e vantaggi. Al riguardo tiene conto degli impegni internazionali, nonché del complesso delle relazioni della Svizzera con lo Stato estero interessato.
 
-<sup>4</sup> I dipartimenti competenti possono concludere con autorità estere o con organizzazioni internazionali convenzioni sull’applicazione tecnica di accordi di cui al capoverso 2.[^290]
+<sup>4</sup> I dipartimenti competenti possono concludere con autorità estere o con organizzazioni internazionali convenzioni sull’applicazione tecnica di accordi di cui al capoverso 2.[^292]
 
-<sup>5</sup> Fino alla conclusione di un accordo di riammissione ai sensi del capoverso 2 lettera b, il DFGP può, d’intesa con il DFAE, concludere con le autorità estere competenti convenzioni che disciplinano questioni organizzative riguardanti il ritorno degli stranieri nel loro Paese d’origine nonché l’aiuto al ritorno e la reintegrazione.[^291]
+<sup>5</sup> Fino alla conclusione di un accordo di riammissione ai sensi del capoverso 2 lettera b, il DFGP può, d’intesa con il DFAE, concludere con le autorità estere competenti convenzioni che disciplinano questioni organizzative riguardanti il ritorno degli stranieri nel loro Paese d’origine nonché l’aiuto al ritorno e la reintegrazione.[^293]
 
-###### Art. 100a[^292] Impiego di consulenti in materia di documenti
+###### Art. 100a[^294] Impiego di consulenti in materia di documenti
 
 <sup>1</sup> Per lottare contro la migrazione illegale si può far capo a consulenti in materia di documenti.
 
@@ -1616,7 +1624,7 @@ Il Consiglio federale può concludere con altri Stati o organizzazioni internazi
 
 <sup>3</sup> Il Consiglio federale può concludere con altri Stati accordi concernenti l’impiego di consulenti in materia di documenti.
 
-###### Art. 100b[^293] Commissione federale della migrazione[^294]
+###### Art. 100b[^295] Commissione federale della migrazione[^296]
 
 <sup>1</sup> Il Consiglio federale istituisce una commissione consultiva composta di stranieri e Svizzeri.
 
@@ -1628,33 +1636,33 @@ Il Consiglio federale può concludere con altri Stati o organizzazioni internazi
 
 <sup>5</sup> Il Consiglio federale può attribuire altri compiti alla commissione.
 
-# Capitolo 14: Trattamento e protezione dei dati[^295]
+# Capitolo 14: Trattamento e protezione dei dati[^297]
 
-## Sezione 1: In generale[^296]
+## Sezione 1: In generale[^298]
 
-###### Art. 101[^297] Trattamento dei dati
+###### Art. 101[^299] Trattamento dei dati
 
 La SEM, le competenti autorità cantonali in materia di immigrazione e, nei limiti delle sue competenze, il Tribunale amministrativo federale possono trattare o far trattare dati personali, inclusi dati degni di particolare protezione e profili della personalità, concernenti gli stranieri nonché i terzi coinvolti in procedure secondo la presente legge, purché abbisognino di tali dati al fine di adempiere i loro compiti legali.
 
-###### Art. 102 Rilevamento di dati per stabilire l’identità e l’età[^298]
+###### Art. 102 Rilevamento di dati per stabilire l’identità e l’età[^300]
 
-<sup>1</sup> Nel contesto dell’esame delle condizioni di entrata in Svizzera o di una procedura nell’ambito del diritto in materia di stranieri, l’autorità competente può rilevare e registrare, caso per caso, i dati biometrici dello straniero a fini identificativi. Il rilevamento e la registrazione possono essere sistematici per determinati gruppi di persone.[^299]
+<sup>1</sup> Nel contesto dell’esame delle condizioni di entrata in Svizzera o di una procedura nell’ambito del diritto in materia di stranieri, l’autorità competente può rilevare e registrare, caso per caso, i dati biometrici dello straniero a fini identificativi. Il rilevamento e la registrazione possono essere sistematici per determinati gruppi di persone.[^301]
 
-<sup>1bis</sup> Se sussistono indizi che uno straniero sedicente minorenne ha già raggiunto la maggiore età, le autorità competenti possono disporre una perizia volta ad accertarne l’effettiva età.[^300]
+<sup>1bis</sup> Se sussistono indizi che uno straniero sedicente minorenne ha già raggiunto la maggiore età, le autorità competenti possono disporre una perizia volta ad accertarne l’effettiva età.[^302]
 
-<sup>2</sup> Il Consiglio federale stabilisce i gruppi di persone sottoposti a un rilevamento sistematico nonché i dati biometrici da rilevare ai sensi del capoverso 1 e disciplina l’accesso a questi ultimi.[^301]
+<sup>2</sup> Il Consiglio federale stabilisce i gruppi di persone sottoposti a un rilevamento sistematico nonché i dati biometrici da rilevare ai sensi del capoverso 1 e disciplina l’accesso a questi ultimi.[^303]
 
-###### Art. 102a[^302] Dati biometrici per carte di soggiorno
+###### Art. 102a[^304] Dati biometrici per carte di soggiorno
 
 <sup>1</sup> L’autorità competente può registrare e conservare i dati biometrici necessari per il rilascio delle carte di soggiorno.
 
-<sup>2</sup> Il rilevamento dei dati biometrici e la trasmissione dei dati della carta di soggiorno al servizio incaricato del suo allestimento possono essere parzialmente o integralmente affidati a terzi.[^303]
+<sup>2</sup> Il rilevamento dei dati biometrici e la trasmissione dei dati della carta di soggiorno al servizio incaricato del suo allestimento possono essere parzialmente o integralmente affidati a terzi.[^305]
 
-<sup>3</sup> Per rilasciare o rinnovare una carta di soggiorno, l’autorità competente può trattare i dati biometrici già registrati nel SIMIC.[^304]
+<sup>3</sup> Per rilasciare o rinnovare una carta di soggiorno, l’autorità competente può trattare i dati biometrici già registrati nel SIMIC.[^306]
 
-<sup>4</sup> I dati biometrici necessari per il rilascio di una carta di soggiorno sono nuovamente rilevati ogni cinque anni. Il Consiglio federale può stabilire termini di rilevamento più brevi per i casi in cui l’evoluzione delle caratteristiche fisionomiche dell’interessato lo esiga.[^305]
+<sup>4</sup> I dati biometrici necessari per il rilascio di una carta di soggiorno sono nuovamente rilevati ogni cinque anni. Il Consiglio federale può stabilire termini di rilevamento più brevi per i casi in cui l’evoluzione delle caratteristiche fisionomiche dell’interessato lo esiga.[^307]
 
-###### Art. 102b[^306] Controllo dell’identità del titolare di una carta di soggiorno biometrica
+###### Art. 102b[^308] Controllo dell’identità del titolare di una carta di soggiorno biometrica
 
 <sup>1</sup>
 
@@ -1666,26 +1674,26 @@ Le autorità seguenti sono autorizzate a leggere i dati registrati nel microchip
 
 <sup>2</sup> Il Consiglio federale può autorizzare le imprese di trasporto aereo, i gestori di aeroporti e altri servizi tenuti a verificare l’identità di persone a leggere a tal fine le impronte digitali registrate nel microchip.
 
-## Sezione 2: Dati dei passeggeri, sorveglianza e controlli agli aeroporti e obbligo di comunicazione delle imprese di trasporto aereo[^307]
+## Sezione 2: Dati dei passeggeri, sorveglianza e controlli agli aeroporti e obbligo di comunicazione delle imprese di trasporto aereo[^309]
 
 ###### Art. 103 Sorveglianza dell’arrivo all’aeroporto
 
 <sup>1</sup>
 
-L’arrivo di passeggeri all’aeroporto può essere sorvegliato mediante tecniche di individuazione. Le autorità competenti per il controllo al confine (art. 7 e 9) utilizzano i dati così ottenuti al fine di:[^308]
+L’arrivo di passeggeri all’aeroporto può essere sorvegliato mediante tecniche di individuazione. Le autorità competenti per il controllo al confine (art. 7 e 9) utilizzano i dati così ottenuti al fine di:[^310]
 
 - a. risalire all’impresa di trasporto aereo e al luogo del decollo per le persone che non adempiono le condizioni d’entrata in Svizzera;
 - b. procedere al confronto con i dati contenuti nei sistemi di ricerca di persone per tutti coloro che entrano in Svizzera.
 
-<sup>2</sup> Le autorità competenti comunicano al SIC le eventuali minacce concrete per la sicurezza interna o esterna del Paese constatate grazie alla sorveglianza. Esse possono trasmettere, oltre alla notificazione, anche i pertinenti dati.[^309]
+<sup>2</sup> Le autorità competenti comunicano al SIC le eventuali minacce concrete per la sicurezza interna o esterna del Paese constatate grazie alla sorveglianza. Esse possono trasmettere, oltre alla notificazione, anche i pertinenti dati.[^311]
 
 <sup>3</sup> I dati rilevati devono essere cancellati entro 30 giorni. Il Consiglio federale può prevedere che determinati dati siano conservati più a lungo se necessari per una procedura pendente di diritto penale, d’asilo o in materia di stranieri.
 
 <sup>4</sup> La Confederazione può versare ai Cantoni in cui sono ubicati gli aeroporti internazionali contributi ai costi di sorveglianza secondo il capoverso 1.
 
-<sup>5</sup> Il Consiglio federale disciplina le specificazioni che i sistemi di riconoscimento dei tratti del viso devono soddisfare, nonché i dettagli della procedura di sorveglianza e la comunicazione di informazioni al SIC.[^310]
+<sup>5</sup> Il Consiglio federale disciplina le specificazioni che i sistemi di riconoscimento dei tratti del viso devono soddisfare, nonché i dettagli della procedura di sorveglianza e la comunicazione di informazioni al SIC.[^312]
 
-###### Art. 103a[^311] Controllo di confine automatizzato all’aeroporto
+###### Art. 103a[^313] Controllo di confine automatizzato all’aeroporto
 
 <sup>1</sup> Le autorità competenti per il controllo di confine negli aeroporti possono applicare una procedura di controllo automatizzata. Tale procedura è volta a semplificare il controllo delle persone che vi partecipano al momento dell’entrata nello spazio Schengen e al momento della partenza dallo stesso.
 
@@ -1694,7 +1702,7 @@ L’arrivo di passeggeri all’aeroporto può essere sorvegliato mediante tecnic
 Alla procedura di controllo automatizzata possono partecipare esclusivamente:
 
 - a. i cittadini svizzeri; o
-- b.[^312] le persone che possono avvalersi dell’ALC[^313] o della Convenzione AELS[^314].
+- b.[^314] le persone che possono avvalersi dell’ALC[^315] o della Convenzione AELS[^316].
 
 <sup>3</sup> La partecipazione alla procedura di controllo automatizzata richiede un passaporto biometrico o una carta per partecipanti nella quale sono registrati i dati biometrici del titolare. Le autorità competenti per il controllo al confine possono rilevare i dati biometrici necessari al rilascio della carta per partecipanti.
 
@@ -1704,7 +1712,7 @@ Alla procedura di controllo automatizzata possono partecipare esclusivamente:
 
 <sup>6</sup> Il Consiglio federale disciplina la procedura di registrazione, le condizioni di partecipazione alla procedura di controllo automatizzata, l’organizzazione e la gestione del sistema d’informazione e il catalogo dei dati personali da trattare nel sistema d’informazione.
 
-###### Art. 103b[^315] Sistema d’informazione sulle entrate rifiutate
+###### Art. 103b[^317] Sistema d’informazione sulle entrate rifiutate
 
 <sup>1</sup> La SEM gestisce un sistema d’informazione interno sulle entrate rifiutate secondo l’articolo 65 (sistema INAD). Tale sistema serve ad applicare le sanzioni in caso di violazione dell’obbligo di diligenza secondo l’articolo 122*a* e ad allestire statistiche.
 
@@ -1719,18 +1727,18 @@ Il sistema INAD contiene i seguenti dati sulle persone cui è stata rifiutata l�
 
 <sup>3</sup> I dati rilevati nel sistema INAD sono anonimizzati dopo due anni.
 
-###### Art. 104[^316] Obbligo di comunicazione delle imprese di trasporto aereo
+###### Art. 104[^318] Obbligo di comunicazione delle imprese di trasporto aereo
 
-<sup>1</sup> Per migliorare i controlli al confine e lottare contro l’entrata illegale nello spazio Schengen e il transito illegale nelle zone di transito internazionali degli aeroporti, la SEM può, su richiesta dell’autorità competente per il controllo al confine, obbligare le imprese di trasporto aereo a comunicare, per determinati voli, alla SEM o all’autorità competente per il controllo al confine, i dati personali delle persone trasportate e i dati sul volo.[^317]
+<sup>1</sup> Per migliorare i controlli al confine e lottare contro l’entrata illegale nello spazio Schengen e il transito illegale nelle zone di transito internazionali degli aeroporti, la SEM può, su richiesta dell’autorità competente per il controllo al confine, obbligare le imprese di trasporto aereo a comunicare, per determinati voli, alla SEM o all’autorità competente per il controllo al confine, i dati personali delle persone trasportate e i dati sul volo.[^319]
 
 <sup>1bis</sup>
 
 La SEM può estendere l’obbligo di comunicazione dei dati ad altri voli:
 
 - a. su richiesta di fedpol, per lottare contro la criminalità organizzata internazionale e il terrorismo;
-- b. su richiesta del SIC, per prevenire le minacce alla sicurezza interna ed esterna risultanti dal terrorismo, dallo spionaggio e dai preparativi per il commercio illecito di armi e sostanze radioattive nonché per il trasferimento illegale di tecnologia.[^318]
+- b. su richiesta del SIC, per prevenire le minacce alla sicurezza interna ed esterna risultanti dal terrorismo, dallo spionaggio e dai preparativi per il commercio illecito di armi e sostanze radioattive nonché per il trasferimento illegale di tecnologia.[^320]
 
-<sup>1ter</sup> I dati devono essere comunicati immediatamente dopo il decollo.[^319]
+<sup>1ter</sup> I dati devono essere comunicati immediatamente dopo il decollo.[^321]
 
 <sup>2</sup>
 
@@ -1752,7 +1760,7 @@ L’obbligo di comunicazione vale per le seguenti categorie di dati:
 - f. numero complessivo delle persone trasportate sul volo in questione;
 - g. data e ora previste del decollo e dell’atterraggio.
 
-<sup>4</sup> Le imprese di trasporto aereo informano le persone interessate conformemente all’articolo 18*a*della legge federale del 19 giugno 1992[^320] sulla protezione dei dati.
+<sup>4</sup> Le imprese di trasporto aereo informano le persone interessate conformemente all’articolo 18*a*della legge federale del 19 giugno 1992[^322] sulla protezione dei dati.
 
 <sup>5</sup> La decisione che dispone o revoca l’obbligo di comunicazione è emanata sotto forma di decisione di portata generale e pubblicata nel Foglio federale. I ricorsi contro tali decisioni non hanno effetto sospensivo.
 
@@ -1763,7 +1771,7 @@ Le imprese di trasporto aereo possono conservare i dati di cui al capoverso 3 es
 - a. se è accertato che la SEM non avvia alcun procedimento per violazione dell’obbligo di comunicazione, ma in ogni caso entro due anni dalla data del volo;
 - b. il giorno successivo a quello in cui la decisione emanata in applicazione dell’articolo 122*b* passa in giudicato.
 
-###### Art. 104a[^321] Sistema d’informazione sui passeggeri
+###### Art. 104a[^323] Sistema d’informazione sui passeggeri
 
 <sup>1</sup>
 
@@ -1771,17 +1779,17 @@ La SEM gestisce un sistema d’informazione sui passeggeri (sistema API) per:
 
 - a. migliorare i controlli al confine;
 - b. lottare contro l’entrata illegale nello spazio Schengen e il transito illegale nelle zone di transito internazionali degli aeroporti;
-- c. lottare contro la criminalità organizzata internazionale, il terrorismo, lo spionaggio e i preparativi per il commercio illecito di armi e sostanze radioattive nonché per il trasferimento illegale di tecnologia.[^322]
+- c. lottare contro la criminalità organizzata internazionale, il terrorismo, lo spionaggio e i preparativi per il commercio illecito di armi e sostanze radioattive nonché per il trasferimento illegale di tecnologia.[^324]
 
-<sup>1bis</sup> Il sistema API contiene i dati di cui all’articolo 104 capoverso 3 e i risultati dei confronti di cui al capoverso 4.[^323]
+<sup>1bis</sup> Il sistema API contiene i dati di cui all’articolo 104 capoverso 3 e i risultati dei confronti di cui al capoverso 4.[^325]
 
 <sup>2</sup> Per controllare se le imprese di trasporto aereo adempiono l’obbligo di comunicazione e applicare le sanzioni di cui all’articolo 122*b*, la SEM può consultare nel sistema API, mediante procedura di richiamo, i dati di cui all’articolo 104 capoverso 3*.*
 
-<sup>3</sup> Per migliorare i controlli al confine e lottare contro l’entrata illegale nello spazio Schengen e il transito illegale nelle zone di transito internazionali degli aeroporti, le autorità competenti per il controllo delle persone alle frontiere esterne Schengen possono consultare, mediante procedura di richiamo, i dati di cui all’articolo 104 capoverso 3 e i risultati dei confronti di cui al capoverso 4.[^324]
+<sup>3</sup> Per migliorare i controlli al confine e lottare contro l’entrata illegale nello spazio Schengen e il transito illegale nelle zone di transito internazionali degli aeroporti, le autorità competenti per il controllo delle persone alle frontiere esterne Schengen possono consultare, mediante procedura di richiamo, i dati di cui all’articolo 104 capoverso 3 e i risultati dei confronti di cui al capoverso 4.[^326]
 
-<sup>3bis</sup> Se vi è il sospetto che una persona prepari o commetta un reato ai sensi dell’articolo 104 capoverso 1<sup>bis</sup> lettera a, fedpol può consultare nel sistema API, mediante procedura di richiamo, i dati di cui all’articolo 104 capoverso 3.[^325]
+<sup>3bis</sup> Se vi è il sospetto che una persona prepari o commetta un reato ai sensi dell’articolo 104 capoverso 1<sup>bis</sup> lettera a, fedpol può consultare nel sistema API, mediante procedura di richiamo, i dati di cui all’articolo 104 capoverso 3.[^327]
 
-<sup>4</sup> I dati di cui all’articolo 104 capoverso 3 lettere a e b sono automaticamente e sistematicamente confrontati con i dati del sistema di ricerca informatizzato di polizia RIPOL, del SIS, del SIMIC e della banca dati di Interpol sui documenti di viaggio rubati e smarriti (ASF-SLTD).[^326]
+<sup>4</sup> I dati di cui all’articolo 104 capoverso 3 lettere a e b sono automaticamente e sistematicamente confrontati con i dati del sistema di ricerca informatizzato di polizia RIPOL, del SIS, del SIMIC e della banca dati di Interpol sui documenti di viaggio rubati e smarriti (ASF-SLTD).[^328]
 
 <sup>5</sup>
 
@@ -1792,13 +1800,13 @@ Dopo l’atterraggio del volo interessato i dati di cui all’articolo 104 capov
 
 <sup>6</sup> I dati possono essere conservati in forma anonima oltre i termini di cui al capoverso 5 per scopi statistici.
 
-###### Art. 104b[^327] Comunicazione automatica di dati del sistema API
+###### Art. 104b[^329] Comunicazione automatica di dati del sistema API
 
 <sup>1</sup> I dati di cui all’articolo 104 capoverso 3 sono trasmessi automaticamente in forma elettronica al SIC.
 
 <sup>2</sup> Il SIC può trattare i dati per l’adempimento dei compiti di cui all’articolo 104*a* capoverso 1 lettera c.
 
-###### Art. 104c[^328] Accesso ai dati sui passeggeri nel singolo caso
+###### Art. 104c[^330] Accesso ai dati sui passeggeri nel singolo caso
 
 <sup>1</sup> Per consentire alle autorità competenti per il controllo al confine di effettuare tali controlli, di lottare contro la migrazione illegale e di eseguire gli allontanamenti, le imprese di trasporto aereo, su richiesta, mettono a loro disposizione le liste dei passeggeri.
 
@@ -1814,7 +1822,7 @@ Le liste dei passeggeri devono contenere i seguenti dati:
 
 <sup>4</sup> Le autorità competenti per il controllo al confine cancellano i dati entro 72 ore dalla ricezione.
 
-## Sezione 3: Comunicazione di dati personali all’estero[^329]
+## Sezione 3: Comunicazione di dati personali all’estero[^331]
 
 ###### Art. 105 Comunicazione di dati personali all’estero
 
@@ -1858,7 +1866,7 @@ Ai fini della riammissione dei suoi propri cittadini, possono essere comunicati 
 - d. altri dati necessari per accertare l’identità di una persona;
 - e. indicazioni sullo stato di salute, in quanto siffatta comunicazione sia nell’interesse dello straniero;
 - f. i dati necessari per garantire l’entrata nello Stato di destinazione e per la sicurezza delle persone che accompagnano lo straniero;
-- g. indicazioni su procedimenti penali, se necessario nel caso concreto per assicurare la riammissione e per salvaguardare la sicurezza e l’ordine pubblici nello Stato d’origine e sempreché non ne risulti un pericolo per la persona interessata; l’articolo 2 della legge federale del 20 marzo 1981[^330] sull’assistenza internazionale in materia penale si applica per analogia.
+- g. indicazioni su procedimenti penali, se necessario nel caso concreto per assicurare la riammissione e per salvaguardare la sicurezza e l’ordine pubblici nello Stato d’origine e sempreché non ne risulti un pericolo per la persona interessata; l’articolo 2 della legge federale del 20 marzo 1981[^332] sull’assistenza internazionale in materia penale si applica per analogia.
 
 <sup>3</sup>
 
@@ -1870,28 +1878,28 @@ Ai fini del transito di cittadini di Stati terzi, possono essere comunicati all�
 
 <sup>4</sup> L’accordo di riammissione o di transito deve menzionare lo scopo per cui questi dati possono essere utilizzati, eventuali provvedimenti di sicurezza e le autorità competenti.
 
-###### Art. 108 e 109[^331]
+###### Art. 108 e 109[^333]
 
-# Capitolo 14a: Sistemi d’informazione[^332]
+# Capitolo 14a: Sistemi d’informazione[^334]
 
-## Sezione 1: Sistema centrale d’informazione visti e sistema nazionale visti[^333]
+## Sezione 1: Sistema centrale d’informazione visti e sistema nazionale visti[^335]
 
-###### Art. 109a[^334] Consultazione dei dati del sistema centrale d’informazione visti
+###### Art. 109a[^336] Consultazione dei dati del sistema centrale d’informazione visti
 
-<sup>1</sup> Il sistema centrale d’informazione visti (C-VIS) contiene i dati sui visti raccolti da tutti gli Stati per i quali è entrato in vigore il regolamento (CE) n. 767/2008[^335].
+<sup>1</sup> Il sistema centrale d’informazione visti (C-VIS) contiene i dati sui visti raccolti da tutti gli Stati per i quali è entrato in vigore il regolamento (CE) n. 767/2008[^337].
 
 <sup>2</sup>
 
 Le autorità seguenti hanno accesso online ai dati del C-VIS:
 
-- a.[^336] la SEM, le rappresentanze svizzere all’estero e le missioni, le autorità cantonali di migrazione competenti in materia di visti e le autorità comunali cui i Cantoni hanno delegato queste competenze, la Segreteria di Stato e la Direzione politica del DFAE, il Corpo delle guardie di confine e i posti di confine delle polizie cantonali: nell’ambito della procedura di rilascio dei visti;
-- b.[^337] la SEM: al fine di determinare lo Stato responsabile dell’esame di una domanda d’asilo in applicazione del regolamento (UE) n. 604/2013[^338], nonché nell’ambito dell’esame di una domanda d’asilo qualora il trattamento della domanda competa alla Svizzera;
+- a.[^338] la SEM, le rappresentanze svizzere all’estero e le missioni, le autorità cantonali di migrazione competenti in materia di visti e le autorità comunali cui i Cantoni hanno delegato queste competenze, la Segreteria di Stato e la Direzione politica del DFAE, il Corpo delle guardie di confine e i posti di confine delle polizie cantonali: nell’ambito della procedura di rilascio dei visti;
+- b.[^339] la SEM: al fine di determinare lo Stato responsabile dell’esame di una domanda d’asilo in applicazione del regolamento (UE) n. 604/2013[^340], nonché nell’ambito dell’esame di una domanda d’asilo qualora il trattamento della domanda competa alla Svizzera;
 - c. il Corpo delle guardie di confine e le autorità cantonali di polizia incaricate del controllo alle frontiere esterne Schengen: al fine di effettuare i controlli ai valichi delle frontiere esterne e sul territorio svizzero;
-- d.[^339] il Corpo delle guardie di confine e le autorità cantonali e comunali di polizia che procedono a controlli delle persone: al fine di identificare le persone che non adempiono o non adempiono più le condizioni d’entrata o di soggiorno nel territorio svizzero.
+- d.[^341] il Corpo delle guardie di confine e le autorità cantonali e comunali di polizia che procedono a controlli delle persone: al fine di identificare le persone che non adempiono o non adempiono più le condizioni d’entrata o di soggiorno nel territorio svizzero.
 
 <sup>3</sup>
 
-Le autorità seguenti possono chiedere determinati dati del C-VIS al punto di accesso centrale di cui al capoverso 4, conformemente alla decisione 2008/633/GAI[^340], ai fini della prevenzione, dell’individuazione e dell’investigazione di reati di terrorismo o altri reati gravi:
+Le autorità seguenti possono chiedere determinati dati del C-VIS al punto di accesso centrale di cui al capoverso 4, conformemente alla decisione 2008/633/GAI[^342], ai fini della prevenzione, dell’individuazione e dell’investigazione di reati di terrorismo o altri reati gravi:
 
 - a. fedpol;
 - b. il SIC;
@@ -1900,7 +1908,7 @@ Le autorità seguenti possono chiedere determinati dati del C-VIS al punto di ac
 
 <sup>4</sup> La Centrale operativa di fedpol costituisce il punto di accesso centrale ai sensi dell’articolo 3 paragrafo 3 della decisione 2008/633/GAI.
 
-###### Art. 109b[^341] Sistema nazionale visti
+###### Art. 109b[^343] Sistema nazionale visti
 
 <sup>1</sup> La SEM gestisce un sistema nazionale visti. Tale sistema è destinato alla registrazione delle domande di visto e all’allestimento dei visti rilasciati dalla Svizzera. Contiene in particolare i dati trasmessi al C-VIS attraverso l’interfaccia nazionale (N-VIS).
 
@@ -1911,14 +1919,14 @@ Il sistema nazionale visti contiene le seguenti categorie di dati riguardanti i 
 - a. dati alfanumerici sul richiedente e i visti richiesti, rilasciati, rifiutati, annullati, revocati o prorogati;
 - b. fotografie e impronte digitali del richiedente;
 - c. collegamenti tra determinate domande di visto;
-- d.[^342] dati ottenuti dal sistema di ricerca informatizzato di polizia RIPOL e dalla banca dati ASF-SLTD ai quali le autorità competenti in materia di visti hanno accesso;
-- e.[^343] dati ottenuti dal sistema SIS ai quali le autorità competenti in materia di visti hanno accesso, sempreché vi sia una segnalazione secondo il Capo IV del regolamento (CE) n. 1987/2006[^344] e siano soddisfatte le condizioni secondo l’articolo 32 paragrafo 1 di tale regolamento.
+- d.[^344] dati ottenuti dal sistema di ricerca informatizzato di polizia RIPOL e dalla banca dati ASF-SLTD ai quali le autorità competenti in materia di visti hanno accesso;
+- e.[^345] dati ottenuti dal sistema SIS ai quali le autorità competenti in materia di visti hanno accesso, sempreché vi sia una segnalazione secondo il Capo IV del regolamento (CE) n. 1987/2006[^346] e siano soddisfatte le condizioni secondo l’articolo 32 paragrafo 1 di tale regolamento.
 
-<sup>2bis</sup> Il sistema nazionale visti contiene inoltre un sottosistema con i fascicoli in forma elettronica dei richiedenti il visto.[^345]
+<sup>2bis</sup> Il sistema nazionale visti contiene inoltre un sottosistema con i fascicoli in forma elettronica dei richiedenti il visto.[^347]
 
-<sup>3</sup> Per svolgere i compiti richiesti nella procedura di rilascio del visto, la SEM, le rappresentanze svizzere all’estero e le missioni, le autorità cantonali di migrazione competenti in materia di visti e le autorità comunali cui i Cantoni hanno delegato queste competenze, la Segreteria di Stato e la Direzione politica del DFAE, il Corpo delle guardie di confine e i posti di confine delle polizie cantonali che rilasciano visti eccezionali sono autorizzati a inserire, modificare o cancellare i dati nel sistema nazionale visti.[^346] Le autorità sono tenute a inserire e trattare i dati da trasmettere al C-VIS conformemente al regolamento (CE) n. 767/2008[^347].
+<sup>3</sup> Per svolgere i compiti richiesti nella procedura di rilascio del visto, la SEM, le rappresentanze svizzere all’estero e le missioni, le autorità cantonali di migrazione competenti in materia di visti e le autorità comunali cui i Cantoni hanno delegato queste competenze, la Segreteria di Stato e la Direzione politica del DFAE, il Corpo delle guardie di confine e i posti di confine delle polizie cantonali che rilasciano visti eccezionali sono autorizzati a inserire, modificare o cancellare i dati nel sistema nazionale visti.[^348] Le autorità sono tenute a inserire e trattare i dati da trasmettere al C-VIS conformemente al regolamento (CE) n. 767/2008[^349].
 
-###### Art. 109c[^348] Consultazione del sistema nazionale visti
+###### Art. 109c[^350] Consultazione del sistema nazionale visti
 
 La SEM può permettere l’accesso online ai dati del sistema nazionale visti alle seguenti autorità:
 
@@ -1926,19 +1934,19 @@ La SEM può permettere l’accesso online ai dati del sistema nazionale visti al
 - b. rappresentanze svizzere all’estero e missioni: per l’esame delle domande di visto;
 - c. Segreteria di Stato e Direzione politica del DFAE: per l’esame delle domande di visto di competenza del DFAE;
 - d. Ufficio centrale di compensazione: per l’esame delle domande di prestazioni nonché per l’assegnazione e la verifica del numero d’assicurato AVS;
-- e.[^349] autorità cantonali e comunali competenti in materia di migrazione e autorità cantonali e comunali di polizia: per l’adempimento dei loro compiti nel settore degli stranieri;
+- e.[^351] autorità cantonali e comunali competenti in materia di migrazione e autorità cantonali e comunali di polizia: per l’adempimento dei loro compiti nel settore degli stranieri;
 - f.
   autorità federali competenti in materia di sicurezza interna, di assistenza internazionale in materia penale e di polizia:
-  - 1. per identificare le persone nell’ambito di scambi d’informazioni di polizia, inchieste di polizia di sicurezza o di polizia giudiziaria, di procedure d’estradizione, dell’assistenza giudiziaria e amministrativa, del perseguimento ed esecuzione penali in via sostitutiva, della lotta contro il riciclaggio di denaro, il traffico di stupefacenti e la criminalità organizzata, del controllo dei documenti di legittimazione, delle ricerche di persone scomparse, nonché del controllo degli inserimenti nel sistema di ricerca informatizzato di polizia previsto dalla legge federale del 13 giugno 2008[^350] sui sistemi d’informazione di polizia della Confederazione,
-  - 2. per esaminare le misure di respingimento a salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^351] sulle misure per la salvaguardia della sicurezza interna;
+  - 1. per identificare le persone nell’ambito di scambi d’informazioni di polizia, inchieste di polizia di sicurezza o di polizia giudiziaria, di procedure d’estradizione, dell’assistenza giudiziaria e amministrativa, del perseguimento ed esecuzione penali in via sostitutiva, della lotta contro il riciclaggio di denaro, il traffico di stupefacenti e la criminalità organizzata, del controllo dei documenti di legittimazione, delle ricerche di persone scomparse, nonché del controllo degli inserimenti nel sistema di ricerca informatizzato di polizia previsto dalla legge federale del 13 giugno 2008[^352] sui sistemi d’informazione di polizia della Confederazione,
+  - 2. per esaminare le misure di respingimento a salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^353] sulle misure per la salvaguardia della sicurezza interna;
 - g. autorità di ricorso della Confederazione: per l’istruzione dei ricorsi interposti presso di esse;
-- h. uffici dello stato civile e relative autorità di vigilanza: per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri giusta l’articolo 97*a* capoverso 1 del Codice civile[^352] e l’articolo 6 capoverso 2 della legge del 18 giugno 2004[^353] sull’unione domestica registrata.
+- h. uffici dello stato civile e relative autorità di vigilanza: per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri giusta l’articolo 97*a* capoverso 1 del Codice civile[^354] e l’articolo 6 capoverso 2 della legge del 18 giugno 2004[^355] sull’unione domestica registrata.
 
-###### Art. 109d [^354] Scambio d’informazioni con gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008
+###### Art. 109d [^356] Scambio d’informazioni con gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008
 
-Gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008[^355] possono chiedere informazioni alle autorità di cui all’articolo 109*a* capoverso 3.
+Gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008[^357] possono chiedere informazioni alle autorità di cui all’articolo 109*a* capoverso 3.
 
-###### Art. 109e[^356] Disposizioni esecutive per i sistemi d’informazione visti
+###### Art. 109e[^358] Disposizioni esecutive per i sistemi d’informazione visti
 
 Il Consiglio federale disciplina:
 
@@ -1953,11 +1961,11 @@ Il Consiglio federale disciplina:
 - i. la responsabilità del trattamento dei dati;
 - j. l’elenco dei reati secondo l’articolo 109*a* capoverso 3.
 
-## Sezione 2:[^357] Sistema d’informazione per l’attuazione del ritorno
+## Sezione 2:[^359] Sistema d’informazione per l’attuazione del ritorno
 
 ###### Art. 109f Principi
 
-<sup>1</sup> La SEM gestisce un sistema d’informazione per l’adempimento dei compiti relativi all’esecuzione dell’allontanamento, dell’espulsione secondo la presente legge o dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^358] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^359] e al ritorno volontario, inclusi l’aiuto al ritorno e la consulenza per il ritorno (sistema eRetour).
+<sup>1</sup> La SEM gestisce un sistema d’informazione per l’adempimento dei compiti relativi all’esecuzione dell’allontanamento, dell’espulsione secondo la presente legge o dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^360] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^361] e al ritorno volontario, inclusi l’aiuto al ritorno e la consulenza per il ritorno (sistema eRetour).
 
 <sup>2</sup>
 
@@ -1973,7 +1981,7 @@ Il sistema d’informazione serve a:
 
 Il sistema d’informazione contiene dati relativi agli stranieri:
 
-- a. il cui allontanamento deve essere eseguito o la cui espulsione secondo la presente legge o ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^360] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^361] deve essere eseguita;
+- a. il cui allontanamento deve essere eseguito o la cui espulsione secondo la presente legge o ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^362] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^363] deve essere eseguita;
 - b. che lasciano la Svizzera volontariamente;
 - c. che hanno chiesto una consulenza per il ritorno od ottenuto un aiuto al ritorno.
 
@@ -1983,7 +1991,7 @@ Il sistema d’informazione contiene le seguenti categorie di dati:
 
 - a. il cognome e il nome, la data di nascita e l’indirizzo (dati di base), il sesso, il luogo di nascita, la cittadinanza, l’etnia, la religione, la lingua madre, lo stato civile dello straniero e il nome dei suoi genitori;
 - b. i dati biometrici;
-- c. la parte del fascicolo in forma elettronica riguardante il ritorno, di cui all’articolo 4 capoverso 1 lettera d della legge federale del 20 giugno 2003[^362] sul sistema d’informazione per il settore degli stranieri e dell’asilo;
+- c. la parte del fascicolo in forma elettronica riguardante il ritorno, di cui all’articolo 4 capoverso 1 lettera d della legge federale del 20 giugno 2003[^364] sul sistema d’informazione per il settore degli stranieri e dell’asilo;
 - d. il tipo di allontanamento o il ritorno volontario, il documento di viaggio utilizzato e le prestazioni finanziarie da versare al momento della partenza;
 - e. i dati relativi alla consulenza per il ritorno e alla concessione di un aiuto al ritorno;
 - f. i dati relativi alle misure volte a ottenere i documenti di viaggio;
@@ -2017,7 +2025,7 @@ Hanno accesso al sistema d’informazione, limitatamente ai dati menzionati tra 
 
 ###### Art. 109i Terzi incaricati
 
-<sup>1</sup> La SEM e le autorità cantonali incaricate dell’attuazione del ritorno possono delegare determinati compiti nel quadro dell’aiuto al ritorno ai consultori per il ritorno (art. 93 cpv. 1 lett. a LAsi[^363]) e alle organizzazioni internazionali (art. 93 cpv. 3 LAsi). Inoltre possono delegare a terzi compiti nel quadro dell’organizzazione del viaggio di ritorno secondo l’articolo 71 lettera b della presente legge.
+<sup>1</sup> La SEM e le autorità cantonali incaricate dell’attuazione del ritorno possono delegare determinati compiti nel quadro dell’aiuto al ritorno ai consultori per il ritorno (art. 93 cpv. 1 lett. a LAsi[^365]) e alle organizzazioni internazionali (art. 93 cpv. 3 LAsi). Inoltre possono delegare a terzi compiti nel quadro dell’organizzazione del viaggio di ritorno secondo l’articolo 71 lettera b della presente legge.
 
 <sup>2</sup>
 
@@ -2044,21 +2052,21 @@ Il Consiglio federale disciplina:
 - c. le misure protettive tecniche e organizzative volte a impedire il trattamento non autorizzato dei dati personali;
 - d. la durata di conservazione e la distruzione dei dati.
 
-## Sezione 3: Sistema di gestione dei fascicoli personali e della documentazione[^364]
+## Sezione 3: Sistema di gestione dei fascicoli personali e della documentazione[^366]
 
-###### Art. 110[^365] ...[^366]
+###### Art. 110[^367] ...[^368]
 
 La SEM, in collaborazione con il Tribunale amministrativo federale e le competenti autorità cantonali, gestisce un sistema di gestione automatizzata dei fascicoli personali e della documentazione.
 
 ###### Art. 111 Sistemi d’informazione per documenti di viaggio
 
-<sup>1</sup> La SEM gestisce un sistema d’informazione per il rilascio a stranieri di documenti di viaggio svizzeri e permessi di ritorno (ISR).[^367]
+<sup>1</sup> La SEM gestisce un sistema d’informazione per il rilascio a stranieri di documenti di viaggio svizzeri e permessi di ritorno (ISR).[^369]
 
 <sup>2</sup>
 
 L’ISR contiene i dati seguenti:
 
-- a.[^368] cognome, nome, sesso, data e luogo di nascita, cittadinanza, indirizzo, statura, immagine del viso, impronte digitali, cognome e nome dei genitori, cognome dei genitori prima del matrimonio, firma, numero del fascicolo e numero personale;
+- a.[^370] cognome, nome, sesso, data e luogo di nascita, cittadinanza, indirizzo, statura, immagine del viso, impronte digitali, cognome e nome dei genitori, cognome dei genitori prima del matrimonio, firma, numero del fascicolo e numero personale;
 - b. dati relativi alla domanda, quali data di presentazione e decisione;
 - c. dati relativi al documento di viaggio, quali data di rilascio e durata di validità;
 - d. firma e nome del rappresentante legale per documenti di viaggio rilasciati a minori o interdetti;
@@ -2067,21 +2075,21 @@ L’ISR contiene i dati seguenti:
 
 <sup>3</sup> Mediante interrogazione automatica nel sistema di ricerca informatizzato di polizia RIPOL si verifica se il richiedente è ricercato per un crimine o un delitto.
 
-<sup>4</sup> I dati registrati in virtù del capoverso 2 sono trattati dai collaboratori della SEM incaricati del rilascio di documenti di viaggio svizzeri e permessi di ritorno.[^369]
+<sup>4</sup> I dati registrati in virtù del capoverso 2 sono trattati dai collaboratori della SEM incaricati del rilascio di documenti di viaggio svizzeri e permessi di ritorno.[^371]
 
 <sup>5</sup>
 
-La SEM può rendere accessibili i dati registrati in virtù del capoverso 2 alle seguenti autorità o servizi, mediante procedura di richiamo, sempreché tali autorità o servizi ne abbisognino per l’adempimento dei loro compiti:[^370]
+La SEM può rendere accessibili i dati registrati in virtù del capoverso 2 alle seguenti autorità o servizi, mediante procedura di richiamo, sempreché tali autorità o servizi ne abbisognino per l’adempimento dei loro compiti:[^372]
 
-- a.[^371] il servizio incaricato dell’allestimento dei documenti di viaggio;
+- a.[^373] il servizio incaricato dell’allestimento dei documenti di viaggio;
 - b. i posti di confine delle autorità cantonali di polizia e il Corpo delle guardie di confine, per l’esecuzione del controllo delle persone;
 - c. i posti di polizia designati dai Cantoni, per l’identificazione delle persone e per la ricezione di notificazioni concernenti documenti di viaggio smarriti;
-- d.[^372] le autorità o i servizi designati dai Cantoni, per la ricezione delle domande di rilascio di documenti di viaggio;
-- e.[^373] le autorità o i servizi designati dai Cantoni, per la registrazione dell’immagine del viso e delle impronte digitali.
+- d.[^374] le autorità o i servizi designati dai Cantoni, per la ricezione delle domande di rilascio di documenti di viaggio;
+- e.[^375] le autorità o i servizi designati dai Cantoni, per la registrazione dell’immagine del viso e delle impronte digitali.
 
 <sup>6</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-# Capitolo 14b:[^374] Protezione dei dati nell’ambito degli Accordi di associazione alla normativa di Schengen
+# Capitolo 14b:[^376] Protezione dei dati nell’ambito degli Accordi di associazione alla normativa di Schengen
 
 ###### Art. 111a Comunicazione di dati agli Stati vincolati da un accordo di associazione alla normativa di Schengen
 
@@ -2110,7 +2118,7 @@ In tale qualità può servirsi di procedure informatizzate per comunicare e rich
 
 <sup>2</sup> A tale scopo possono comunicare e richiamare segnatamente i dati personali di cui all’articolo 111*b* capoverso 2 lettere b–d.
 
-<sup>3</sup> Gli articoli 111*a*, 111*d* e 111*f* sono applicabili per analogia.[^375]
+<sup>3</sup> Gli articoli 111*a*, 111*d* e 111*f* sono applicabili per analogia.[^377]
 
 ###### Art. 111d Comunicazione di dati a Stati terzi
 
@@ -2134,19 +2142,19 @@ I dati provenienti dalla banca dati Eurodac non possono in nessun caso essere tr
 
 - a. uno Stato non vincolato da un accordo di associazione alla normativa di Dublino;
 - b. organizzazioni internazionali;
-- c. soggetti di diritto privato.[^376]
+- c. soggetti di diritto privato.[^378]
 
-###### Art. 111e[^377]
+###### Art. 111e[^379]
 
 ###### Art. 111f Diritto d’accesso
 
-Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.[^378] Il detentore della collezione di dati fornisce inoltre le informazioni di cui dispone sull’origine dei dati.
+Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.[^380] Il detentore della collezione di dati fornisce inoltre le informazioni di cui dispone sull’origine dei dati.
 
-###### Art. 111g e 111h[^379]
+###### Art. 111g e 111h[^381]
 
-# Capitolo 14c:[^380] Eurodac
+# Capitolo 14c:[^382] Eurodac
 
-###### Art. 111i[^381]
+###### Art. 111i[^383]
 
 <sup>1</sup>
 
@@ -2184,21 +2192,21 @@ I dati di cui ai capoversi 1 e 2 sono memorizzati nella banca dati Eurodac a cur
 - b. ha lasciato il territorio degli Stati Dublino;
 - c. ha ottenuto la cittadinanza di uno Stato Dublino.
 
-<sup>9</sup> Le procedure di cui ai capoversi 1–8 sono rette dagli articoli 102*b*, 102*c* e 102*e* LAsi[^382].
+<sup>9</sup> Le procedure di cui ai capoversi 1–8 sono rette dagli articoli 102*b*, 102*c* e 102*e* LAsi[^384].
 
 # Capitolo 15: Rimedi giuridici
 
-###### Art. 112 ...[^383]
+###### Art. 112 ...[^385]
 
 <sup>1</sup> La procedura delle autorità federali è retta dalle disposizioni generali sull’organizzazione giudiziaria federale.
 
 <sup>2</sup> Le disposizioni relative alla sospensione dei termini non si applicano alle procedure previste negli articoli 65 e 76 capoverso 1 lettera b numero 5.
 
-###### Art. 113 e 114[^384]
+###### Art. 113 e 114[^386]
 
 # Capitolo 16: Disposizioni penali e sanzioni amministrative
 
-## Sezione 1: Disposizioni penali[^385]
+## Sezione 1: Disposizioni penali[^387]
 
 ###### Art. 115 Entrata, partenza o soggiorno illegali e attività lucrativa senza autorizzazione
 
@@ -2211,15 +2219,15 @@ I dati di cui ai capoversi 1 e 2 sono memorizzati nella banca dati Eurodac a cur
 - c. esercita senza permesso un’attività lucrativa in Svizzera;
 - d. entra o lascia la Svizzera senza passare per un posto di confine prescritto (art. 7).
 
-<sup>2</sup> È punito con la stessa pena lo straniero che, lasciata la Svizzera o le zone di transito internazionali degli aeroporti, entra o fa preparativi per entrare nel territorio nazionale di un altro Stato violando le disposizioni ivi vigenti in materia d’entrata.[^386]
+<sup>2</sup> È punito con la stessa pena lo straniero che, lasciata la Svizzera o le zone di transito internazionali degli aeroporti, entra o fa preparativi per entrare nel territorio nazionale di un altro Stato violando le disposizioni ivi vigenti in materia d’entrata.[^388]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-<sup>4</sup> Se è pendente una procedura di allontanamento o di espulsione, il procedimento penale avviato esclusivamente in seguito a un reato di cui al capoverso 1 lettera a, b o d è sospeso fino alla chiusura definitiva della procedura di allontanamento o di espulsione. Se è prevista una procedura di allontanamento o di espulsione, il procedimento penale può essere sospeso.[^387]
+<sup>4</sup> Se è pendente una procedura di allontanamento o di espulsione, il procedimento penale avviato esclusivamente in seguito a un reato di cui al capoverso 1 lettera a, b o d è sospeso fino alla chiusura definitiva della procedura di allontanamento o di espulsione. Se è prevista una procedura di allontanamento o di espulsione, il procedimento penale può essere sospeso.[^389]
 
-<sup>5</sup> Se la pronuncia o l’esecuzione di una pena prevista per un reato di cui al capoverso 1 lettera a, b o d ostacola l’immediata esecuzione di una decisione, passata in giudicato, di allontanamento o di espulsione, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^388]
+<sup>5</sup> Se la pronuncia o l’esecuzione di una pena prevista per un reato di cui al capoverso 1 lettera a, b o d ostacola l’immediata esecuzione di una decisione, passata in giudicato, di allontanamento o di espulsione, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^390]
 
-<sup>6</sup> I capoversi 4 e 5 non si applicano se lo straniero è di nuovo entrato in Svizzera violando un divieto d’entrata o se con il suo comportamento ha impedito l’esecuzione dell’allontanamento o dell’espulsione.[^389]
+<sup>6</sup> I capoversi 4 e 5 non si applicano se lo straniero è di nuovo entrato in Svizzera violando un divieto d’entrata o se con il suo comportamento ha impedito l’esecuzione dell’allontanamento o dell’espulsione.[^391]
 
 ###### Art. 116 Incitazione all’entrata, alla partenza o al soggiorno illegali
 
@@ -2228,9 +2236,9 @@ I dati di cui ai capoversi 1 e 2 sono memorizzati nella banca dati Eurodac a cur
 È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque:
 
 - a. in Svizzera o all’estero, facilita o aiuta a preparare l’entrata, la partenza o il soggiorno illegali di uno straniero;
-- a<sup>bis</sup>.[^390] dalla Svizzera, facilita o aiuta a preparare l’entrata, il transito, la partenza o il soggiorno illegali di uno straniero in uno Stato Schengen;
+- a<sup>bis</sup>.[^392] dalla Svizzera, facilita o aiuta a preparare l’entrata, il transito, la partenza o il soggiorno illegali di uno straniero in uno Stato Schengen;
 - b. procura un’attività lucrativa in Svizzera a uno straniero sprovvisto del permesso necessario;
-- c.[^391] facilita o aiuta a preparare l’entrata illegale di uno straniero nel territorio nazionale di un altro Stato, violando le disposizioni ivi vigenti in materia d’entrata, dopo che questi ha lasciato la Svizzera o le zone di transito internazionali degli aeroporti.
+- c.[^393] facilita o aiuta a preparare l’entrata illegale di uno straniero nel territorio nazionale di un altro Stato, violando le disposizioni ivi vigenti in materia d’entrata, dopo che questi ha lasciato la Svizzera o le zone di transito internazionali degli aeroporti.
 
 <sup>2</sup> Nei casi di lieve entità può essere pronunciata la sola multa.
 
@@ -2247,9 +2255,9 @@ La pena è una pena detentiva sino a cinque anni o una pena pecuniaria, e con la
 
 <sup>2</sup> Chiunque è già stato oggetto di una condanna passata in giudicato ai sensi del capoverso 1 ed entro cinque anni commette nuovamente un reato secondo il capoverso 1, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^392]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^394]
 
-###### Art. 117a[^393] Violazione degli obblighi riguardanti l’annuncio dei posti vacanti
+###### Art. 117a[^395] Violazione degli obblighi riguardanti l’annuncio dei posti vacanti
 
 <sup>1</sup> Chiunque viola intenzionalmente l’obbligo di annunciare i posti di lavoro vacanti (art. 21*a* cpv. 3) o l’obbligo di condurre un colloquio di assunzione o un test di attitudine professionale (art. 21*a* cpv. 4), è punito con la multa fino a 40 000 franchi.
 
@@ -2290,26 +2298,26 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 - c. senza il necessario permesso, trasferisce la sua residenza in un altro Cantone (art. 37);
 - d. disattende le condizioni connesse al permesso (art. 32, 33 e 35);
 - e. viola l’obbligo di cooperare all’acquisizione dei documenti d’identità (art. 90 lett. c);
-- f.[^394] viola l’obbligo di notifica di cui all’articolo 85*a* capoverso 2 o non ne osserva le condizioni (art. 85*a* cpv. 2 e 3);
-- g.[^395] si oppone ai controlli degli organi di controllo di cui all’articolo 85*a* capoverso 4 o li rende impossibili.
+- f.[^396] viola l’obbligo di notifica di cui all’articolo 85*a* capoverso 2 o non ne osserva le condizioni (art. 85*a* cpv. 2 e 3);
+- g.[^397] si oppone ai controlli degli organi di controllo di cui all’articolo 85*a* capoverso 4 o li rende impossibili.
 
 <sup>2</sup> Il Consiglio federale può prevedere multe fino a 5000 franchi per infrazioni alle disposizioni d’esecuzione della presente legge.
 
-###### Art. 120a a 120c [^396]
+###### Art. 120a a 120c [^398]
 
-###### Art. 120d[^397] Trattamento indebito di dati personali dei sistemi d’informazione visti
+###### Art. 120d[^399] Trattamento indebito di dati personali dei sistemi d’informazione visti
 
 Chi tratta dati personali del sistema nazionale visti o del C-VIS per uno scopo diverso da quelli di cui agli articoli 109*a*–109*d* è punito con la multa.
 
-###### Art. 120e[^398] Perseguimento penale
+###### Art. 120e[^400] Perseguimento penale
 
 <sup>1</sup> Le infrazioni di cui agli articoli 115–120 e 120*d* sono perseguite e giudicate dai Cantoni. Se un’infrazione è stata commessa in più Cantoni, la competenza spetta al Cantone che per primo ha iniziato il perseguimento.
 
-<sup>2</sup> ...[^399]
+<sup>2</sup> ...[^401]
 
-## Sezione 2: Sanzioni amministrative[^400]
+## Sezione 2: Sanzioni amministrative[^402]
 
-###### Art. 121[^401] Messa al sicuro e confisca di documenti
+###### Art. 121[^403] Messa al sicuro e confisca di documenti
 
 <sup>1</sup> Conformemente alle istruzioni della SEM, le autorità e i servizi amministrativi possono confiscare i documenti di viaggio e d’identità falsi o falsificati, nonché i documenti di viaggio e d’identità autentici se vi sono indizi concreti per ritenere che vengano utilizzati abusivamente, oppure possono metterli al sicuro per riconsegnarli all’avente diritto.
 
@@ -2317,7 +2325,7 @@ Chi tratta dati personali del sistema nazionale visti o del C-VIS per uno scopo 
 
 <sup>3</sup> Sono considerati documenti d’identità ai sensi del capoverso 1 i documenti di legittimazione o qualsiasi altro documento che possa fornire indicazioni sull’identità dello straniero.
 
-###### Art. 122 Violazioni commesse dai datori di lavoro[^402]
+###### Art. 122 Violazioni commesse dai datori di lavoro[^404]
 
 <sup>1</sup> L’autorità competente respinge o accoglie solo in parte le domande di ammissione a favore di lavoratori stranieri che non hanno diritto al rilascio di un permesso, se le stesse sono presentate da un datore di lavoro che ha violato reiteratamente la presente legge.
 
@@ -2325,7 +2333,7 @@ Chi tratta dati personali del sistema nazionale visti o del C-VIS per uno scopo 
 
 <sup>3</sup> Le spese non coperte occasionate all’ente pubblico dal sostentamento, dall’infortunio, dalla malattia oppure dal viaggio di ritorno del lavoratore straniero non autorizzato a esercitare un’attività lucrativa sono a carico del datore di lavoro che lo ha assunto o che aveva l’intenzione di assumerlo.
 
-###### Art. 122a[^403] Violazioni dell’obbligo di diligenza delle imprese di trasporto aereo
+###### Art. 122a[^405] Violazioni dell’obbligo di diligenza delle imprese di trasporto aereo
 
 <sup>1</sup> Alle imprese di trasporto aereo che violano l’obbligo di diligenza di cui all’articolo 92 capoverso 1 sono addebitati 4000 franchi per passeggero sprovvisto dei documenti di viaggio, dei visti o dei titoli di soggiorno necessari. Nei casi gravi l’importo addebitato è di 16 000 franchi per passeggero. Nei casi di lieve entità si può prescindere dal procedimento.
 
@@ -2345,7 +2353,7 @@ Non vi è violazione dell’obbligo di diligenza se l’impresa di trasporto aer
 
 <sup>4</sup> Il Consiglio federale può prevedere deroghe all’addebito di cui al capoverso 1, in particolare in situazioni di guerra o in caso di catastrofi naturali.
 
-###### Art. 122b[^404] Violazioni dell’obbligo di comunicazione delle imprese di trasporto aereo
+###### Art. 122b[^406] Violazioni dell’obbligo di comunicazione delle imprese di trasporto aereo
 
 <sup>1</sup> Alle imprese di trasporto aereo sono addebitati 4000 franchi per ogni volo per il quale hanno violato l’obbligo di comunicazione. Nei casi gravi l’importo addebitato è di 12 000 franchi per volo. Nei casi di lieve entità si può prescindere dal procedimento.
 
@@ -2358,7 +2366,7 @@ Non vi è violazione dell’obbligo di comunicazione se l’impresa di trasporto
 - a. nel caso specifico la trasmissione non era possibile per motivi tecnici a essa non imputabili; o
 - b. ha adottato tutte le misure organizzative necessarie e ragionevolmente esigibili per impedire una violazione dell’obbligo di comunicazione.
 
-###### Art. 122c[^405] Disposizioni comuni relative alle sanzioni nei confronti delle imprese di trasporto aereo
+###### Art. 122c[^407] Disposizioni comuni relative alle sanzioni nei confronti delle imprese di trasporto aereo
 
 <sup>1</sup> Gli articoli 122*a* e 122*b* si applicano indipendentemente dal fatto che l’obbligo di diligenza o di comunicazione sia stato violato in Svizzera o all’estero.
 
@@ -2366,7 +2374,7 @@ Non vi è violazione dell’obbligo di comunicazione se l’impresa di trasporto
 
 <sup>3</sup>
 
-La procedura è retta dalla legge federale del 20 dicembre 1968[^406] sulla procedura amministrativa. Il procedimento deve essere avviato:
+La procedura è retta dalla legge federale del 20 dicembre 1968[^408] sulla procedura amministrativa. Il procedimento deve essere avviato:
 
 - a. in caso di violazione dell’obbligo di diligenza: entro due anni dal rifiuto dell’entrata;
 - b. in caso di violazione dell’obbligo di comunicazione: entro due anni dalla data in cui i dati avrebbero dovuto essere trasmessi conformemente all’articolo 104 capoverso 1.
@@ -2405,11 +2413,11 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>5</sup> L’articolo 107 vale unicamente per gli accordi di transito e di riammissione conclusi dopo il 1° marzo 1999.
 
-<sup>6</sup> Gli articoli 108 e 109 decadono con l’entrata in vigore della legge federale del 20 giugno 2003[^407] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
+<sup>6</sup> Gli articoli 108 e 109 decadono con l’entrata in vigore della legge federale del 20 giugno 2003[^409] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
 
-###### Art. 126a[^408] Disposizioni transitorie relative alla modifica del 16 dicembre 2005 della LAsi[^409]
+###### Art. 126a[^410] Disposizioni transitorie relative alla modifica del 16 dicembre 2005 della LAsi[^411]
 
-<sup>1</sup> Se, prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, sorge un motivo per l’allestimento di un conteggio intermedio o finale secondo l’articolo 87 LAsi nel tenore del 26 giugno 1998[^410], il conteggio intermedio o finale e la liquidazione del saldo sono effettuati secondo il diritto previgente.
+<sup>1</sup> Se, prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, sorge un motivo per l’allestimento di un conteggio intermedio o finale secondo l’articolo 87 LAsi nel tenore del 26 giugno 1998[^412], il conteggio intermedio o finale e la liquidazione del saldo sono effettuati secondo il diritto previgente.
 
 <sup>2</sup> Il Consiglio federale disciplina la procedura di conteggio, nonché l’entità e la durata del contributo speciale e del prelevamento di valori patrimoniali riguardo agli stranieri ammessi provvisoriamente che esercitavano un’attività lucrativa prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005 e nei cui confronti, al momento di tale entrata in vigore, non è insorto un motivo per l’allestimento di un conteggio finale.
 
@@ -2419,31 +2427,31 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>5</sup> Riguardo agli stranieri ammessi provvisoriamente in Svizzera al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, la Confederazione versa ai Cantoni, per la durata dell’ammissione provvisoria, ma al massimo per sette anni dall’arrivo in Svizzera, le somme forfettarie di cui agli articoli 88 capoversi 1 e 2 e 89 LAsi. La Confederazione versa inoltre ai Cantoni un contributo unico volto in particolare ad agevolare l’integrazione professionale di tali persone. Il Consiglio federale ne stabilisce l’ammontare.
 
-<sup>6</sup> Alle procedure secondo l’articolo 20 capoverso 1 lettera b della legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri nel tenore del 19 dicembre 2003[^411], pendenti al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, si applica il diritto previgente.
+<sup>6</sup> Alle procedure secondo l’articolo 20 capoverso 1 lettera b della legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri nel tenore del 19 dicembre 2003[^413], pendenti al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, si applica il diritto previgente.
 
 <sup>7</sup> Se l’ammissione provvisoria di uno straniero è stata soppressa prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005 con decisione passata in giudicato, la Confederazione versa ai Cantoni una somma forfettaria unica di 15 000 franchi, sempreché tale persona non abbia ancora lasciato la Svizzera.
 
-###### Art. 126b[^412] Disposizioni transitorie della modifica dell’11 dicembre 2009
+###### Art. 126b[^414] Disposizioni transitorie della modifica dell’11 dicembre 2009
 
 Fino all’entrata in vigore del sistema nazionale visti, gli articoli 190*c* e 120*d* hanno il tenore seguente:
 
-...[^413]
+...[^415]
 
-###### Art. 126c[^414] Disposizione transitoria della modifica del 20 giugno 2014
+###### Art. 126c[^416] Disposizione transitoria della modifica del 20 giugno 2014
 
 I procedimenti penali amministrativi per violazione dell’obbligo di diligenza o di comunicazione pendenti al momento dell’entrata in vigore della modifica del 20 giugno 2014 della presente legge sono continuati secondo il diritto previgente.
 
-###### Art. 126d[^415] Disposizioni transitorie della modifica del 25 settembre 2015 della LAsi
+###### Art. 126d[^417] Disposizioni transitorie della modifica del 25 settembre 2015 della LAsi
 
 <sup>1</sup> Per i richiedenti l’asilo la cui domanda d’asilo non può essere trattata nei centri della Confederazione si applica per al massimo due anni il diritto anteriore.
 
-<sup>2</sup> Le procedure pendenti di cui agli articoli 76 capoverso 1 lettera b numero 5 e 76*a* capoverso 3 sono rette dagli articoli 80 capoversi 1 terzo periodo e 2<sup>bis</sup>e 80*a* capoversi 1 e 2 della presente legge, nonché dagli articoli 108 capoverso 4, 109 capoverso 3, 110 capoverso 4 lettera b e 111 lettera d LAsi[^416] nella loro versione anteriore.
+<sup>2</sup> Le procedure pendenti di cui agli articoli 76 capoverso 1 lettera b numero 5 e 76*a* capoverso 3 sono rette dagli articoli 80 capoversi 1 terzo periodo e 2<sup>bis</sup>e 80*a* capoversi 1 e 2 della presente legge, nonché dagli articoli 108 capoverso 4, 109 capoverso 3, 110 capoverso 4 lettera b e 111 lettera d LAsi[^418] nella loro versione anteriore.
 
 ###### Art. 127 Coordinamento con gli Accordi relativi alla normativa di Schengen
 
 Con l’entrata in vigore degli Accordi riguardanti l’associazione alla normativa di Schengen i seguenti articoli della presente legge sono adattati come segue:
 
-...[^417]
+...[^419]
 
 ###### Art. 128 Referendum ed entrata in vigore
 
@@ -2451,9 +2459,9 @@ Con l’entrata in vigore degli Accordi riguardanti l’associazione alla normat
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2008[^418] <br>Art. 92–95 e 127: 12 dicembre 2008[^419]
+Data dell’entrata in vigore: 1° gennaio 2008[^420] <br>Art. 92–95 e 127: 12 dicembre 2008[^421]
 
-# Disposizioni transitorie della modifica del 14 dicembre 2012[^420]
+# Disposizioni transitorie della modifica del 14 dicembre 2012[^422]
 
 <sup>1</sup> Fatto salvo il capoverso 2, le procedure pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2012 della presente legge sono rette dal nuovo diritto.
 
@@ -2469,20 +2477,20 @@ Allegato 1
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. Accordo del 26 ottobre 2004[^421] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. Accordo del 26 ottobre 2004[^422] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Accordo del 17 dicembre 2004[^423] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. Accordo del 28 aprile 2005[^424] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. Protocollo del 28 febbraio 2008[^425] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^423] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. Accordo del 26 ottobre 2004[^424] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Accordo del 17 dicembre 2004[^425] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. Accordo del 28 aprile 2005[^426] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. Protocollo del 28 febbraio 2008[^427] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 # 2. Accordi di associazione alla normativa di Dublino
 
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-- a. Accordo del 26 ottobre 2004[^426] tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^427] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^428] tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^429] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^428] tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^429] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^430] tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^431] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 Allegato 2
 
@@ -2492,13 +2500,13 @@ Allegato 2
 
 I
 
-La legge federale del 26 marzo 1931[^430] concernente la dimora e il domicilio degli stranieri è abrogata.
+La legge federale del 26 marzo 1931[^432] concernente la dimora e il domicilio degli stranieri è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^431]
+...[^433]
 
 [^1]: Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^2]: RS 101
@@ -2665,269 +2673,271 @@ Le leggi federali qui appresso sono modificate come segue:
 [^163]: Regolamento (UE) 2016/1624 del Parlamento europeo e del Consiglio, del 14 settembre 2016, relativo alla guardia di frontiera e costiera europea che modifica il regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 863/2007 del Parlamento europeo e del Consiglio, il regolamento (CE) n. 2007/2004 del Consiglio e la decisione 2005/267/CE del Consiglio, versione della GU L 251 del 16.9.2016, pag. 1.
 [^164]: Introdotto dall’all. n. 1 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
 [^165]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° gen. 2018 (RU 2016 3101, 2017 6171; FF 2014 6917).
-[^166]: Abrogato dal n. IV 2 della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
-[^167]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
-[^168]: Introdotta dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
-[^169]: RS 142.31
-[^170]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^171]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^172]: RS 311.0
-[^173]: RS 321.0
-[^174]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^175]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^176]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE) (RU 2010 5925; FF 2009 7737). Abrogato dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), con effetto dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^177]: RS 311.0
-[^178]: RS 321.0
-[^179]: Nuovo testo giusta l’all. n. IV 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^180]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^181]: Abrogato dall’all. n. 1 della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^182]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^183]: RS 142.31
+[^166]: Nuovo testo giusta il n. I del LF del 1° ott. 2021, in vigore dal 2 ott. 2021 al 31 dic. 2022 (RU 2021 587; FF 2021 1901).
+[^167]: RS 311.0
+[^168]: RS 321.0
+[^169]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
+[^170]: Introdotta dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
+[^171]: RS 142.31
+[^172]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^173]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^174]: RS 311.0
+[^175]: RS 321.0
+[^176]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^177]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^178]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE) (RU 2010 5925; FF 2009 7737). Abrogato dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), con effetto dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^179]: RS 311.0
+[^180]: RS 321.0
+[^181]: Nuovo testo giusta l’all. n. IV 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^182]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^183]: Abrogato dall’all. n. 1 della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
 [^184]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^185]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE) (RU 2010 5925; FF 2009 7737). Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Abrogato dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), con effetto dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^186]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^187]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^188]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^189]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^190]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^191]: Cfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
-[^192]: RS 142.31
-[^193]: Regolamento (CE) n. 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) n. 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un paese terzo, GU L 222 del 5.9.2003, pag. 3.
-[^194]: RS 311.0
-[^195]: RS 321.0
-[^196]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^197]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
-[^198]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^185]: RS 142.31
+[^186]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^187]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE) (RU 2010 5925; FF 2009 7737). Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Abrogato dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), con effetto dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^188]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^189]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^190]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^191]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^192]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^193]: Cfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
+[^194]: RS 142.31
+[^195]: Regolamento (CE) n. 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) n. 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un paese terzo, GU L 222 del 5.9.2003, pag. 3.
+[^196]: RS 311.0
+[^197]: RS 321.0
+[^198]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
 [^199]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
-[^200]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^201]: RS 142.31
-[^202]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^203]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
-[^204]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale) (RU 2015 1841; FF 2014 2411). Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^205]: Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° mar. 2015 (RU 2015 533; FF 2014 2935).
-[^206]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^207]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^208]: RS 142.31
-[^209]: Abrogato dall’all. n. 1 della LF del 25 set. 2015, con effetto dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^210]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^211]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
-[^212]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^213]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^214]: Direttiva 2008/115/CE del Parlamento europeo e del Consiglio, del 16 dic. 2008, recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare, versione della GU L 348 del 24.12.2008, pag. 98.
-[^215]: Cfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
-[^216]: Introdotta dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^217]: RS 0.107
-[^218]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^219]: Nuovo testo giusta dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^220]: RS 341
-[^221]: RS 142.31
-[^222]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^223]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^224]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^225]: RS 311.0
-[^226]: RS 142.31
-[^227]: RS 321.0
-[^228]: Introdotto dall’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^229]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^230]: Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^231]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^232]: RS 142.31
-[^233]: Per. introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^234]: Abrogato dal n. I della LF del 16 dic. 2016 (Integrazione), con effetto dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^235]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^236]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^237]: RS 831.30
-[^238]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^239]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^240]: RS 210
-[^241]: Introdotto dal n. I 1 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^242]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^243]: RS 142.31
-[^244]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^245]: RS 311.0
-[^246]: RS 321.0
-[^247]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^248]: RS 832.10
-[^249]: Nuovo testo giusta dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° gen. 2014 (RU 2013 4375 5357; FF 2010 3889 6503).
-[^250]: RS 142.31
-[^251]: Nuovo testo giusta dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° gen. 2018 (RU 2016 3101, 2017 6171; FF 2014 6917).
-[^252]: Introdotta dal n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
-[^253]: Introdotta dall’all. n. 1 della LF del 25 set. 2015 (RU 2016 3101, 2017 6171; FF 2014 6917). Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^254]: RS 311.0
-[^255]: RS 321.0
-[^256]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° gen. 2018 (RU 2016 3101, 2017 6171; FF 2014 6917).
-[^257]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° gen. 2018 (RU 2016 3101, 2017 6171; FF 2014 6917).
-[^258]: Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2018 (RU 2017 6521; FF 2013 2045, 2016 2471).
-[^259]: RS 142.31
-[^260]: Introdotto dal n. I 1 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^261]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^262]: Nuovo testo giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
+[^200]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^201]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
+[^202]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^203]: RS 142.31
+[^204]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^205]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
+[^206]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale) (RU 2015 1841; FF 2014 2411). Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^207]: Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° mar. 2015 (RU 2015 533; FF 2014 2935).
+[^208]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^209]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^210]: RS 142.31
+[^211]: Abrogato dall’all. n. 1 della LF del 25 set. 2015, con effetto dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^212]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^213]: Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925; FF 2009 7737).
+[^214]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^215]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^216]: Direttiva 2008/115/CE del Parlamento europeo e del Consiglio, del 16 dic. 2008, recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare, versione della GU L 348 del 24.12.2008, pag. 98.
+[^217]: Cfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
+[^218]: Introdotta dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^219]: RS 0.107
+[^220]: Introdotto dall’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^221]: Nuovo testo giusta dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^222]: RS 341
+[^223]: RS 142.31
+[^224]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^225]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^226]: Nuovo testo giusta l’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^227]: RS 311.0
+[^228]: RS 142.31
+[^229]: RS 321.0
+[^230]: Introdotto dall’all. n. 1 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^231]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^232]: Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^233]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^234]: RS 142.31
+[^235]: Per. introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^236]: Abrogato dal n. I della LF del 16 dic. 2016 (Integrazione), con effetto dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^237]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^238]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^239]: RS 831.30
+[^240]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^241]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^242]: RS 210
+[^243]: Introdotto dal n. I 1 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
+[^244]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^245]: RS 142.31
+[^246]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^247]: RS 311.0
+[^248]: RS 321.0
+[^249]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^250]: RS 832.10
+[^251]: Nuovo testo giusta dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° gen. 2014 (RU 2013 4375 5357; FF 2010 3889 6503).
+[^252]: RS 142.31
+[^253]: Nuovo testo giusta dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° gen. 2018 (RU 2016 3101, 2017 6171; FF 2014 6917).
+[^254]: Introdotta dal n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
+[^255]: Introdotta dall’all. n. 1 della LF del 25 set. 2015 (RU 2016 3101, 2017 6171; FF 2014 6917). Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^256]: RS 311.0
+[^257]: RS 321.0
+[^258]: Nuovo testo giusta l’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° gen. 2018 (RU 2016 3101, 2017 6171; FF 2014 6917).
+[^259]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° gen. 2018 (RU 2016 3101, 2017 6171; FF 2014 6917).
+[^260]: Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2018 (RU 2017 6521; FF 2013 2045, 2016 2471).
+[^261]: RS 142.31
+[^262]: Introdotto dal n. I 1 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 [^263]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^264]: Nuovo testo giusta il n. I della LF del 20 giu. (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^265]: RS 142.31
-[^266]: Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
-[^267]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^268]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^269]: Convenzione del 19 giu. 1990 di applicazione dell’Accordo di Schengen del 14 giu. 1985 tra i governi degli Stati dell’Unione economica Benelux, della Repubblica federale di Germania e della Repubblica francese relativo all’eliminazione graduale dei controlli alle frontiere comuni, GU L 239 del 22.9.2000, pag. 19.
-[^270]: Introdotta dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^271]: Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^272]: Per i dati relativi al lavoro nero fanno stato gli art. 11 e 12 della LF del 17 giu. 2005 concernente i provvedimenti in materia di lotta contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
-[^273]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^274]: Introdotta dal n. III 1 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^275]: RS 831.30
-[^276]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^277]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^278]: Introdotta dall’all. n. 1 della LF del 14 dic. 2012 (RU 2013 4375; FF 2010 3889, 2011 6503). Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^279]: Introdotta dal n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione) (RU 2018 733; FF 2016 2621). Abrogata dal. III 1 della LF del 16 dic. 2016 (Integrazione), con effetto dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^280]: Introdotto dal n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^281]: RS 192.12
-[^282]: Nuovo testo giusta l’art. 35 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
-[^283]: Introdotto dall’all. n. 2 della LF del 20 mar. 2008 sulla coercizione, in vigore dal 1° gen. 2009 (RU 2008 5463; FF 2006 2327).
-[^284]: RS 364
-[^285]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 1° gen. 2010 (RU 2010 2063 5761; FF 2009 3629).
-[^286]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^287]: Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
-[^288]: Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
-[^289]: Nuovo testo giusta l’all. n. 1 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^264]: Nuovo testo giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
+[^265]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^266]: Nuovo testo giusta il n. I della LF del 20 giu. (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^267]: RS 142.31
+[^268]: Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
+[^269]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^270]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^271]: Convenzione del 19 giu. 1990 di applicazione dell’Accordo di Schengen del 14 giu. 1985 tra i governi degli Stati dell’Unione economica Benelux, della Repubblica federale di Germania e della Repubblica francese relativo all’eliminazione graduale dei controlli alle frontiere comuni, GU L 239 del 22.9.2000, pag. 19.
+[^272]: Introdotta dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^273]: Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^274]: Per i dati relativi al lavoro nero fanno stato gli art. 11 e 12 della LF del 17 giu. 2005 concernente i provvedimenti in materia di lotta contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 359; FF 2002 3243).
+[^275]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^276]: Introdotta dal n. III 1 della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^277]: RS 831.30
+[^278]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^279]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^280]: Introdotta dall’all. n. 1 della LF del 14 dic. 2012 (RU 2013 4375; FF 2010 3889, 2011 6503). Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^281]: Introdotta dal n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione) (RU 2018 733; FF 2016 2621). Abrogata dal. III 1 della LF del 16 dic. 2016 (Integrazione), con effetto dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^282]: Introdotto dal n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
+[^283]: RS 192.12
+[^284]: Nuovo testo giusta l’art. 35 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
+[^285]: Introdotto dall’all. n. 2 della LF del 20 mar. 2008 sulla coercizione, in vigore dal 1° gen. 2009 (RU 2008 5463; FF 2006 2327).
+[^286]: RS 364
+[^287]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 1° gen. 2010 (RU 2010 2063 5761; FF 2009 3629).
+[^288]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^289]: Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
 [^290]: Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
-[^291]: Introdotto dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149). Nuovo testo giusta l’all. n. 1 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
-[^292]: Introdotto dal n. I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
-[^293]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^294]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^295]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^296]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^297]: Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^298]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^299]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
-[^300]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^291]: Nuovo testo giusta l’all. n. 1 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^292]: Nuovo testo giusta il n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino), in vigore dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149).
+[^293]: Introdotto dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino (RU 2008 5407 5405 art. 2 lett. c; FF 2007 7149). Nuovo testo giusta l’all. n. 1 del DF del 15 dic. 2017 (recepimento del regolamento [UE] 2016/1624 relativo alla guardia di frontiera e costiera europea), in vigore dal 15 set. 2018 (RU 2018 3161; FF 2017 3561).
+[^294]: Introdotto dal n. I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
+[^295]: Introdotto dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^296]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^297]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^298]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^299]: Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^300]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
 [^301]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
-[^302]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175; FF 2010 51).
-[^303]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^304]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^305]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^306]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175; FF 2010 51).
+[^302]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^303]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
+[^304]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175; FF 2010 51).
+[^305]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^306]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
 [^307]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^308]: Nuovo testo del secondo per. giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
-[^309]: Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^310]: Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^311]: Introdotto dal n. I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
-[^312]: Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^313]: RS 0.142.112.681
-[^314]: RS 0.632.31
-[^315]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^316]: Nuovo testo giusta il n. I della LF del 20 giu. (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^317]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^318]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^319]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^320]: RS 235.1
-[^321]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^322]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^323]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^308]: Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175; FF 2010 51).
+[^309]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^310]: Nuovo testo del secondo per. giusta l’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
+[^311]: Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^312]: Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^313]: Introdotto dal n. I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
+[^314]: Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
+[^315]: RS 0.142.112.681
+[^316]: RS 0.632.31
+[^317]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^318]: Nuovo testo giusta il n. I della LF del 20 giu. (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^319]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^320]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^321]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^322]: RS 235.1
+[^323]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
 [^324]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
 [^325]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
 [^326]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
 [^327]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^328]: Originario art. 104b. Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^328]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
 [^329]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^330]: RS 351.1
-[^331]: Vedi art. 126 cpv. 6 qui appresso.
-[^332]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^333]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^334]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS) (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^335]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 lug. 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60.
-[^336]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° mar. 2015 (RU 2015 533; FF 2014 2935).
-[^337]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-[^338]: Cfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
-[^339]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
-[^340]: Decisione 2008/633/GAI del Consiglio, del 23 giu. 2008, relativa all’accesso per la consultazione al sistema di informazione visti (VIS) da parte delle autorità designate dagli Stati membri e di Europol ai fini della prevenzione, dell’individuazione e dell’investiga-zione di reati di terrorismo e altri reati gravi, GU L 218 del 13.8.2008, pag. 129.
-[^341]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
-[^342]: Introdotta dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^343]: Introdotta dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^344]: Regolamento (CE) n. 1987/2006 del Parlamento europeo e del Consiglio, del 20 dic. 2006, sull’istituzione, l’esercizio e l’uso del sistema d’informazione Schengen di seconda generazione (SIS II), versione della GU L 381 del 28.12.2006, pag. 4.
-[^345]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^346]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° mar. 2015 (RU 2015 533; FF 2014 2935).
-[^347]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 lug. 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60.
-[^348]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
-[^349]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
-[^350]: RS 361
-[^351]: RS 120
-[^352]: RS 210
-[^353]: RS 211.231
-[^354]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS) (RU 2010 2063; FF 2009 3629). Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^355]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60.
-[^356]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
-[^357]: Introdotta dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
-[^358]: RS 311.0
-[^359]: RS 321.0
+[^330]: Originario art. 104b. Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^331]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^332]: RS 351.1
+[^333]: Vedi art. 126 cpv. 6 qui appresso.
+[^334]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^335]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^336]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS) (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^337]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 lug. 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60.
+[^338]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° mar. 2015 (RU 2015 533; FF 2014 2935).
+[^339]: Nuovo testo giusta l’all. n. I 1 del DF del 26 set. 2014 (Recepimento del regolamento [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+[^340]: Cfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
+[^341]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
+[^342]: Decisione 2008/633/GAI del Consiglio, del 23 giu. 2008, relativa all’accesso per la consultazione al sistema di informazione visti (VIS) da parte delle autorità designate dagli Stati membri e di Europol ai fini della prevenzione, dell’individuazione e dell’investiga-zione di reati di terrorismo e altri reati gravi, GU L 218 del 13.8.2008, pag. 129.
+[^343]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
+[^344]: Introdotta dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^345]: Introdotta dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^346]: Regolamento (CE) n. 1987/2006 del Parlamento europeo e del Consiglio, del 20 dic. 2006, sull’istituzione, l’esercizio e l’uso del sistema d’informazione Schengen di seconda generazione (SIS II), versione della GU L 381 del 28.12.2006, pag. 4.
+[^347]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^348]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° mar. 2015 (RU 2015 533; FF 2014 2935).
+[^349]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 lug. 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60.
+[^350]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
+[^351]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
+[^352]: RS 361
+[^353]: RS 120
+[^354]: RS 210
+[^355]: RS 211.231
+[^356]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS) (RU 2010 2063; FF 2009 3629). Nuovo testo giusta il n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
+[^357]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60.
+[^358]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
+[^359]: Introdotta dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° apr. 2020 (RU 2019 1413, 2020 881; FF 2018 1381).
 [^360]: RS 311.0
 [^361]: RS 321.0
-[^362]: RS 142.51
-[^363]: RS 142.31
-[^364]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^365]: Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^366]: Abrogata dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), con effetto dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^367]: Nuovo testo giusta l’art. 2 n. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° ott. 2011 (RU 2009 5521, 2011 4033; FF 2007 4731).
-[^368]: Nuovo testo giusta l’art. 2 n. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° ott. 2011 (RU 2009 5521, 2011 4033; FF 2007 4731).
+[^362]: RS 311.0
+[^363]: RS 321.0
+[^364]: RS 142.51
+[^365]: RS 142.31
+[^366]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^367]: Nuovo testo giusta il n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^368]: Abrogata dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), con effetto dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
 [^369]: Nuovo testo giusta l’art. 2 n. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° ott. 2011 (RU 2009 5521, 2011 4033; FF 2007 4731).
 [^370]: Nuovo testo giusta l’art. 2 n. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° ott. 2011 (RU 2009 5521, 2011 4033; FF 2007 4731).
 [^371]: Nuovo testo giusta l’art. 2 n. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° ott. 2011 (RU 2009 5521, 2011 4033; FF 2007 4731).
-[^372]: Introdotta dal n. I 1 della LF del 18 giu. 2010 che adegua disposizioni concernenti la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011 95; FF 2010 51).
-[^373]: Introdotta dal n. I 1 della LF del 18 giu. 2010 che adegua disposizioni concernenti la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011 95; FF 2010 51).
-[^374]: Originario Cap. 14bis. Introdotto dall’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
-[^375]: Nuovo testo giusta il n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
-[^376]: Introdotto dall’all. n. 1 del DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
-[^377]: Abrogato dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
-[^378]: Nuovo testo giusta il n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387; FF 2009 5873).
-[^379]: Abrogati dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
-[^380]: Originario cap. 14ter. Introdotto dall’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
-[^381]: Nuovo testo giusta l’all. n. 1 del DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
-[^382]: RS 142.31
-[^383]: Abrogata dal n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^384]: Abrogati dal n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^385]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^386]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^387]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^388]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^389]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^390]: Introdotta dal n. I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
-[^391]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^392]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^393]: Introdotto dal n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^394]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^395]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^396]: Introdotti dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Abrogati dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^397]: Introdotto dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Nuovo testo giusta l’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2011 4449, 2014 1; FF 2009 3629).
-[^398]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^399]: Abrogato dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^400]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^401]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^402]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^403]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^404]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^372]: Nuovo testo giusta l’art. 2 n. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° ott. 2011 (RU 2009 5521, 2011 4033; FF 2007 4731).
+[^373]: Nuovo testo giusta l’art. 2 n. 2 del DF del 13 giu. 2008 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la Comunità europea concernente il recepimento del regolamento (CE) n. 2252/2004 sui passaporti e i documenti di viaggio biometrici, in vigore dal 1° ott. 2011 (RU 2009 5521, 2011 4033; FF 2007 4731).
+[^374]: Introdotta dal n. I 1 della LF del 18 giu. 2010 che adegua disposizioni concernenti la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011 95; FF 2010 51).
+[^375]: Introdotta dal n. I 1 della LF del 18 giu. 2010 che adegua disposizioni concernenti la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011 95; FF 2010 51).
+[^376]: Originario Cap. 14bis. Introdotto dall’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
+[^377]: Nuovo testo giusta il n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
+[^378]: Introdotto dall’all. n. 1 del DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+[^379]: Abrogato dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
+[^380]: Nuovo testo giusta il n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387; FF 2009 5873).
+[^381]: Abrogati dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
+[^382]: Originario cap. 14ter. Introdotto dall’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
+[^383]: Nuovo testo giusta l’all. n. 1 del DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+[^384]: RS 142.31
+[^385]: Abrogata dal n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^386]: Abrogati dal n. I 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^387]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^388]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^389]: Nuovo testo giusta il n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^390]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^391]: Introdotto dal n. I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^392]: Introdotta dal n. I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
+[^393]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^394]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^395]: Introdotto dal n. I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
+[^396]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^397]: Introdotta dal n. I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^398]: Introdotti dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Abrogati dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^399]: Introdotto dal n. I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Nuovo testo giusta l’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2011 4449, 2014 1; FF 2009 3629).
+[^400]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^401]: Abrogato dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^402]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^403]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^404]: Nuovo testo giusta il n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
 [^405]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^406]: RS 172.021
-[^407]: RS 142.51
-[^408]: Introdotto dal n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
-[^409]: RS 142.31
-[^410]: RU 1999 2262
-[^411]: RU 2004 1633
-[^412]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^413]: Le mod. possono essere consultate alla RU 2010 2063.
-[^414]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^415]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^416]: RS 142.31
-[^417]: Le mod. possono essere consultate alla RU 2007 5437.
-[^418]: DCF del 24 ott. 2007.
-[^419]: Art. 2 lett. a dell’O del 26 nov. 2008 (RU 2008 5405).
-[^420]: RU 2013 4375 5357; FF 2010 3889, 2011 6503
-[^421]: RS 0.362.31
-[^422]: RS 0.362.1
-[^423]: RS 0.362.32
-[^424]: RS 0.362.33
-[^425]: RS 0.362.311
-[^426]: RS 0.142.392.68
-[^427]: RS 0.360.598.1
-[^428]: RS 0.142.393.141
-[^429]: RS 0.142.395.141
-[^430]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1]
-[^431]: Le mod. possono essere consultate alla RU 2007 5437.
+[^406]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^407]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^408]: RS 172.021
+[^409]: RS 142.51
+[^410]: Introdotto dal n. IV 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
+[^411]: RS 142.31
+[^412]: RU 1999 2262
+[^413]: RU 2004 1633
+[^414]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^415]: Le mod. possono essere consultate alla RU 2010 2063.
+[^416]: Introdotto dal n. I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^417]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^418]: RS 142.31
+[^419]: Le mod. possono essere consultate alla RU 2007 5437.
+[^420]: DCF del 24 ott. 2007.
+[^421]: Art. 2 lett. a dell’O del 26 nov. 2008 (RU 2008 5405).
+[^422]: RU 2013 4375 5357; FF 2010 3889, 2011 6503
+[^423]: RS 0.362.31
+[^424]: RS 0.362.1
+[^425]: RS 0.362.32
+[^426]: RS 0.362.33
+[^427]: RS 0.362.311
+[^428]: RS 0.142.392.68
+[^429]: RS 0.360.598.1
+[^430]: RS 0.142.393.141
+[^431]: RS 0.142.395.141
+[^432]: [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all. n. 1]
+[^433]: Le mod. possono essere consultate alla RU 2007 5437.
