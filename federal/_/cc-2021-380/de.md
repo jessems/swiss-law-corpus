@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung internationaler Personenverkehr)"
 lang: "de"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20210920/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20210920-de-xml-1.xml"
+version: "2021-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211004/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211004-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>über Massnahmen zur <br>Bekämpfung der Covid-19-Epidemie <br>im
 
 (Covid-19-Verordnung internationaler Personenverkehr)**[^1]**
 
-vom 23. Juni 2021 (Stand am 20. September 2021)
+vom 23. Juni 2021 (Stand am 4. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -52,22 +52,22 @@ Massgebend für die Einstufung als Staat oder Gebiet mit einer besorgniserregend
 
 <sup>3</sup> Die Liste der Staaten und Gebiete mit einer besorgniserregenden Virusvariante, die nicht immunevasiv ist, wird in Anhang 1 Ziffer 2 aufgeführt.
 
-<sup>4</sup> Gebiete an der Grenze zur Schweiz, mit denen ein enger wirtschaftlicher, gesellschaftlicher und kultureller Austausch stattfindet, können von der Aufnahme in die Listen nach den Absätzen 2 und 3 ausgenommen werden, auch wenn sie eine der Voraussetzungen nach Absatz 1 erfüllen.
+<sup>4</sup> Gebiete an der Grenze zur Schweiz, mit denen ein enger wirtschaftlicher, gesellschaftlicher und kultureller Austausch stattfindet, können von der Aufnahme in die Listen nach den Absätzen 2 und 3 ausgenommen werden, auch wenn sie eine der Voraussetzungen nach Absatz 1 erfüllen. Die Liste der Gebiete, die als Grenzgebiete gelten, wird in Anhang 1*a* aufgeführt.[^4]
 
 # 3. Abschnitt: Erfassung von Kontaktdaten
 
 ###### Art. 3 Verpflichtete Personen
 
-<sup>1</sup> Zur Erfassung von Kontaktdaten nach Artikel 49 der Epidemienverordnung vom 29. April 2015[^4] (Kontaktdaten) und soweit erforderlich von Gesundheitsdaten verpflichtet sind alle einreisenden Personen.[^5]
+<sup>1</sup> Zur Erfassung von Kontaktdaten nach Artikel 49 der Epidemienverordnung vom 29. April 2015[^5] (Kontaktdaten) und soweit erforderlich von Gesundheitsdaten verpflichtet sind alle einreisenden Personen.[^6]
 
 <sup>2</sup>
 
-Ausgenommen von dieser Pflicht sind Personen, die:[^6]
+Ausgenommen von dieser Pflicht sind Personen, die:[^7]
 
 - a. im Rahmen ihrer beruflichen Tätigkeit grenzüberschreitend Güter oder Personen befördern;
 - b. ohne Zwischenhalt durch die Schweiz durchreisen;
-- c.[^7] als Grenzgängerinnen und Grenzgänger in die Schweiz einreisen; oder
-- d.[^8] aus Gebieten an der Grenze zur Schweiz einreisen, mit denen ein enger wirtschaftlicher, gesellschaftlicher und kultureller Austausch stattfindet.
+- c.[^8] als Grenzgängerinnen und Grenzgänger in die Schweiz einreisen; oder
+- d. [^9] aus Gebieten nach Anhang 1*a* einreisen.
 
 ###### Art. 4 Pflichten der verpflichteten Personen
 
@@ -75,10 +75,10 @@ Ausgenommen von dieser Pflicht sind Personen, die:[^6]
 
 Die Personen nach Artikel 3 müssen ihre Kontaktdaten vor der Einreise wie folgt erfassen:
 
-- a. elektronisch über die vom Bundesamt für Gesundheit (BAG) zur Verfügung gestellte Plattform für die Kontaktdatenerfassung für Reisende[^9]; oder
+- a. elektronisch über die vom Bundesamt für Gesundheit (BAG) zur Verfügung gestellte Plattform für die Kontaktdatenerfassung für Reisende[^10]; oder
 - b. auf den vom BAG in Papierform zur Verfügung gestellten Kontaktkarten.
 
-<sup>2</sup> Personen, die nicht mit einem Personenbeförderungsunternehmen nach Artikel 5 einreisen und ihre Kontaktdaten auf Kontaktkarten erfassen, müssen diese 14 Tage aufbewahren.[^10]
+<sup>2</sup> Personen, die nicht mit einem Personenbeförderungsunternehmen nach Artikel 5 einreisen und ihre Kontaktdaten auf Kontaktkarten erfassen, müssen diese 14 Tage aufbewahren.[^11]
 
 ###### Art. 5 Pflichten der Personenbeförderungsunternehmen
 
@@ -90,7 +90,7 @@ Die Personen nach Artikel 3 müssen ihre Kontaktdaten vor der Einreise wie folgt
 
 <sup>4</sup> Sie stellen dem BAG auf Anfrage innerhalb von 48 Stunden Listen aller für den Folgemonat geplanten grenzüberschreitenden Zugsfahrten, Busfahrten, Schifffahrten oder Flüge zur Verfügung.
 
-<sup>5</sup> Sie übermitteln die Kontaktdaten nach Artikel 4 Absatz 1 Buchstabe b sowie die Listen nach Absatz 4 über die vom BAG zur Verfügung gestellte Plattform für Personenbeförderungsunternehmen.[^11]
+<sup>5</sup> Sie übermitteln die Kontaktdaten nach Artikel 4 Absatz 1 Buchstabe b sowie die Listen nach Absatz 4 über die vom BAG zur Verfügung gestellte Plattform für Personenbeförderungsunternehmen.[^12]
 
 ###### Art. 6 Aufgaben des BAG und der Kantone
 
@@ -110,7 +110,7 @@ Sobald es Kenntnis von der Einreise einer mit Sars-CoV-2 infizierten Person erh�
 
 <sup>5</sup> Die Kantone vernichten die Daten einen Monat, nachdem sie diese vom BAG oder von Dritten erhalten haben.
 
-# 4. Abschnitt:[^12] Testpflicht vor der Abreise
+# 4. Abschnitt:[^13] Testpflicht vor der Abreise
 
 ###### Art. 7
 
@@ -126,7 +126,10 @@ Sie dürfen folgende Passagiere ohne das Vorhandensein eines negativen Testergeb
 
 - a. Personen unter 16 Jahren;
 - b. Personen, die mit einem ärztlichen Attest den Nachweis erbringen, dass sie aus medizinischen Gründen dringend in die Schweiz transportiert werden müssen;
-- c. Personen, die auf der Durchreise einen schweizerischen Flughafen nutzen, ohne diesen vor der Weiterreise zu verlassen (Transitpassagiere);
+
+c.[^14] Personen, die auf der Durchreise einen schweizerischen Flughafen nutzen, ohne diesen vor der Weiterreise zu verlassen;
+
+- c<sup>bis</sup>.[^15] Personen, die mit einem Busunternehmen durch die Schweiz reisen, ohne den Bus zu verlassen;
 - d. Personen, die den Nachweis erbringen, dass sie gegen Sars-CoV-2 geimpft sind; wer als geimpft gilt, die Dauer, für welche die Impfung gilt, sowie die zugelassenen Nachweisarten werden in Anhang 2 geregelt;
 - e. Personen, die den Nachweis erbringen, dass sie sich mit Sars-CoV-2 angesteckt haben und als genesen gelten; die Dauer der Ausnahme von der Testpflicht sowie die zugelassenen Nachweisarten werden in Anhang 2 geregelt;
 - f. Personen, die mit einem ärztlichen Attest den Nachweis erbringen, dass sie aus medizinischen Gründen keinen Sars-CoV-2-Test machen können.
@@ -135,7 +138,7 @@ Sie dürfen folgende Passagiere ohne das Vorhandensein eines negativen Testergeb
 
 # 5. Abschnitt: Test-, Quarantäne- und Meldepflicht der einreisenden Personen
 
-###### Art. 8[^13] Testpflicht
+###### Art. 8[^16] Testpflicht
 
 <sup>1</sup> In die Schweiz einreisende Personen müssen ein negatives Testergebnis vorweisen können. Die Anforderungen an die Tests sowie die Testnachweise werden in Anhang 2*a* geregelt.
 
@@ -144,32 +147,27 @@ Sie dürfen folgende Passagiere ohne das Vorhandensein eines negativen Testergeb
 Wer bei der Einreise in die Schweiz kein negatives Testergebnis vorweisen kann, muss sich unverzüglich nach der Einreise testen lassen:
 
 - a. mit einer molekularbiologischen Analyse auf Sars-CoV-2; oder
-- b. mit einem Sars-CoV-2-Schnelltest zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^14].
+- b. mit einem Sars-CoV-2-Schnelltest zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^17].
 
-<sup>3</sup> Bei der Einreise testpflichtige Personen nach den Absätzen 1 und 2 müssen sich zwischen dem vierten und siebten Tag nach der Einreise erneut mit einem Test nach Absatz 2 testen lassen und dem Kanton ein Covid-19-Testzertifikat nach der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^15] vorlegen.
+<sup>3</sup> Bei der Einreise testpflichtige Personen nach den Absätzen 1 und 2 müssen sich zwischen dem vierten und siebten Tag nach der Einreise erneut mit einem Test nach Absatz 2 testen lassen. Wer negativ getestet wird, muss dem Kanton das Covid-19-Testzertifikat nach der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^18] vorlegen. Wer positiv getestet wird, muss dem Kanton das Testergebnis melden.[^19]
 
-###### Art. 9[^16] Quarantänepflicht
+###### Art. 9[^20] Quarantänepflicht
 
 <sup>1</sup> Personen, die aus einem Staat oder Gebiet nach Anhang 1 einreisen, müssen sich unverzüglich nach der Einreise auf direktem Weg in ihre Wohnung oder eine andere geeignete Unterkunft begeben und sich während zehn Tagen nach ihrer Einreise ständig dort aufhalten (Einreisequarantäne).
 
 <sup>2</sup> Ist die Person über einen Staat oder ein Gebiet ohne besorgniserregende Virusvariante eingereist, so kann die zuständige kantonale Behörde die Dauer des Aufenthalts in diesem Staat oder Gebiet an die Dauer der Einreisequarantäne anrechnen.
 
-<sup>3</sup> Personen in Einreisequarantäne können diese vorzeitig beenden, wenn sie sich mit einer molekularbiologischen Analyse auf Sars-CoV-2 oder mit einem Sars-CoV-2-Schnelltest zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^17] testen lassen und das Testergebnis negativ ausfällt. Der Test darf frühestens am siebten Tag der Quarantäne erfolgen. Die zuständige kantonale Behörde kann in begründeten Fällen die vorzeitige Beendigung der Einreisequarantäne aussetzen.
+<sup>3</sup> Personen in Einreisequarantäne können diese vorzeitig beenden, wenn sie sich mit einer molekularbiologischen Analyse auf Sars-CoV-2 oder mit einem Sars-CoV-2-Schnelltest zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^21] testen lassen und das Testergebnis negativ ausfällt. Der Test darf frühestens am siebten Tag der Quarantäne erfolgen. Die zuständige kantonale Behörde kann in begründeten Fällen die vorzeitige Beendigung der Einreisequarantäne aussetzen.
 
 <sup>4</sup> Personen, die die Einreisequarantäne vorzeitig beenden, müssen bis zum Zeitpunkt, in dem diese geendet hätte, ausserhalb ihrer Wohnung oder Unterkunft eine Gesichtsmaske tragen und einen Abstand von mindestens 1,5 Metern zu anderen Personen einhalten.
 
-###### Art. 9a[^18] Ausnahmen von der Testpflicht und der Quarantänepflicht
+###### Art. 9a[^22] Ausnahmen von der Testpflicht und der Quarantänepflicht
 
 <sup>1</sup>
 
 Von der Testpflicht nach Artikel 8 und der Quarantänepflicht nach Artikel 9 ausgenommen sind Personen:
 
-- a.
-  deren Tätigkeit in der Schweiz zwingend notwendig ist für die Aufrechterhaltung:
-  - 1. der Funktionsfähigkeit des Gesundheitswesens,
-  - 2. der öffentlichen Sicherheit und Ordnung,
-  - 3. der Funktionsfähigkeit von institutionellen Begünstigten im Sinne von Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^19],
-  - 4. der diplomatischen und konsularischen Beziehungen der Schweiz;
+- a. ... [^23]
 - b. die im Rahmen ihrer beruflichen Tätigkeit grenzüberschreitend Personen oder Güter befördern;
 - c. die sich als Transitpassagiere weniger als 24 Stunden in einem Staat oder Gebiet nach Anhang 1 aufgehalten haben;
 - d. die ohne Zwischenhalt durch die Schweiz durchreisen;
@@ -184,39 +182,50 @@ Von der Testpflicht nach Artikel 8 ausgenommen sind zudem:
 
 - a. Personen unter 16 Jahren;
 - b. Personen, die mit einem ärztlichen Attest den Nachweis erbringen, dass sie aus medizinischen Gründen keinen Sars-CoV-2-Test machen können;
-- c. Personen, die aus Gebieten an der Grenze zur Schweiz einreisen, mit denen ein enger wirtschaftlicher, gesellschaftlicher und kultureller Austausch stattfindet, sofern der entsprechende Staat oder das entsprechende Gebiet nicht in Anhang 1 Ziffer 1 aufgeführt ist.
+- c.[^24] Personen, die aus Gebieten nach Anhang 1*a* einreisen, sofern der entsprechende Staat oder das entsprechende Gebiet nicht in Anhang 1 Ziffer 1 aufgeführt ist;
+- d.[^25] Personen, deren Tätigkeit in der Schweiz zwingend notwendig ist für die Aufrechterhaltung der Funktionsfähigkeit von institutionellen Begünstigten im Sinne von Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^26] und die dies mit einer Bestätigung des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) nachweisen können;
+- e.[^27] Personen, deren Tätigkeit in der Schweiz zwingend notwendig ist für die Aufrechterhaltung der diplomatischen und konsularischen Beziehungen der Schweiz und die dies mit einer Bestätigung des EDA nachweisen können.
+
+<sup>2bis</sup>
+
+Von der Quarantänepflicht nach Artikel 9 ausgenommen sind Personen, deren Tätigkeit in der Schweiz zwingend notwendig ist für die Aufrechterhaltung:
+
+- a. der Funktionsfähigkeit des Gesundheitswesens;
+- b. der öffentlichen Sicherheit und Ordnung;
+- c. der Funktionsfähigkeit von institutionellen Begünstigten im Sinne von Artikel 2 Absatz 1 des Gaststaatgesetzes;
+- d. der diplomatischen und konsularischen Beziehungen der Schweiz.[^28]
 
 <sup>3</sup> Auf Personen, die Symptome einer Erkrankung mit Covid-19 aufweisen, ist Absatz 1 nicht anwendbar, es sei denn, die betreffende Person kann mit einem ärztlichen Attest nachweisen, dass die Symptome auf eine andere Ursache zurückzuführen sind.
 
 <sup>4</sup> Die zuständige kantonale Behörde kann in begründeten Fällen weitere Ausnahmen von der Test- und Quarantänepflicht bewilligen oder Erleichterungen gewähren.
 
-###### Art. 10[^20] Meldepflichten
+###### Art. 10[^29] Meldepflichten
 
 <sup>1</sup>
 
-Wer sich nach Artikel 8 Absatz 3 testen lassen muss, muss das Covid-19-Testzertifikat nach der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^21] innerhalb von zwei Tagen der zuständigen kantonalen Behörde vorlegen und ihr:
+Wer sich nach Artikel 8 Absatz 3 testen lassen muss, muss das Covid-19-Testzertifikat nach der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^30] oder das positive Testergebnis innerhalb von zwei Tagen der zuständigen kantonalen Behörde vorlegen und ihr:[^31]
 
 - a. die Nummer des nach Artikel 4 Absatz 1 Buchstabe a erstellten Einreiseformulars mitteilen; oder
 - b. eine Kopie der nach Artikel 4 Absatz 1 Buchstabe b erstellten Kontaktkarte zustellen.
 
 <sup>2</sup> Wer sich nach Artikel 9 in Einreisequarantäne begeben muss, muss die Einreise innerhalb von zwei Tagen der zuständigen kantonalen Behörde melden und die Anweisungen dieser Behörde befolgen.
 
-# 6. Abschnitt: Kontrollen und Meldungen[^22]
+# 6. Abschnitt: Kontrollen und Meldungen[^32]
 
-###### Art. 11 Grenzkontrollbehörden[^23]
+###### Art. 11 Grenzkontrollbehörden[^33]
 
 <sup>1</sup>
 
-Die Grenzkontrollbehörden können Personen bei der Einreise in die Schweiz risikobasiert kontrollieren. Sie prüfen dabei:[^24]
+Die Grenzkontrollbehörden können Personen bei der Einreise in die Schweiz risikobasiert kontrollieren. Sie prüfen dabei:[^34]
 
-- a.[^25] das Vorliegen eines negativen Testergebnisses gemäss Artikel 8 Absatz 1;
+- a.[^35] das Vorliegen eines negativen Testergebnisses gemäss Artikel 8 Absatz 1;
 - b. die Erfassung der Kontaktdaten gemäss Artikel 4 Absatz 1.
 
 <sup>2</sup> Kann die kontrollierte Person das negative Testergebnis oder die Erfassung der Kontaktdaten nicht nachweisen, so erstattet die Grenzkontrollbehörde der zuständigen kantonalen Behörde Meldung. Die Meldung umfasst Angaben zur eingereisten Person, zu Zeit und Ort der Kontrolle, zum angegebenen geplanten Aufenthaltsort in der Schweiz sowie das Kontrollergebnis.
 
 <sup>3</sup> Die Grenzkontrollbehörden können Ordnungsbussen erheben.
 
-###### Art. 11a[^26] Kantone
+###### Art. 11a[^36] Kantone
 
 Die Kantone können das Vorliegen eines Testergebnisses nach Artikel 8 Absatz 3 überprüfen.
 
@@ -228,13 +237,13 @@ Die Kantone können das Vorliegen eines Testergebnisses nach Artikel 8 Absatz 3 
 
 <sup>2</sup> Es führt Anhang 2 gemäss den aktuellen wissenschaftlichen Erkenntnissen und nach Anhörung der Eidgenössischen Kommission für Impffragen nach.
 
-<sup>3</sup> Es führt Anhang 2*a* gemäss den aktuellen wissenschaftlichen Erkenntnissen nach.[^27]
+<sup>3</sup> Es führt Anhang 2*a* gemäss den aktuellen wissenschaftlichen Erkenntnissen nach.[^37]
 
 # 8. Abschnitt: Schlussbestimmungen
 
 ###### Art. 13 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021[^28] wird aufgehoben.
+<sup>1</sup> Die Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021[^38] wird aufgehoben.
 
 <sup>2</sup> Die Änderung eines anderen Erlasses ist in Anhang 3 geregelt.
 
@@ -246,7 +255,7 @@ Anhang 1
 
 (Art. 2 Abs. 2 und 3, 3 Abs. 1 Bst. a, 7 Abs. 5, 9 Abs. 1, 9*a* Abs. 1 Bst. c, e und f und 2 Bst. c sowie 12 Abs. 1)
 
-# Liste der Staaten und Gebiete mit einer besorgniserregenden Virusvariante[^29]
+# Liste der Staaten und Gebiete mit einer besorgniserregenden Virusvariante[^39]
 
 ## 1. Staaten und Gebiete mit einer besorgniserregenden Virusvariante, die immunevasiv ist oder von der noch nicht klar ist, ob sie immunevasiv ist (Art. 2 Abs. 1 und 2)
 
@@ -255,6 +264,39 @@ Diese Liste enthält zurzeit keine Einträge.
 ## 2. Staaten und Gebiete mit einer besorgniserregenden Virusvariante, die nicht immunevasiv ist (Art. 2 Abs. 1 und 3)
 
 Diese Liste enthält zurzeit keine Einträge.
+
+Anhang 1a
+
+(Art. 2 Abs. 4, 3 Abs. 2 Bst. d und 9*a* Abs. 2 Bst. c)
+
+# Gebiete an der Grenze zur Schweiz
+
+Gebiete in Deutschland:
+
+- – Land Baden-Württemberg
+- – Land Bayern
+
+Gebiete in Frankreich:
+
+- – Region Grand-Est
+- – Region Bourgogne / Franche Comté
+- – Region Auvergne / Rhône-Alpes
+
+Gebiete in Italien:
+
+- – Region Piemont
+- – Region Aostatal
+- – Region Lombardei
+- – Region Trentino / Südtirol
+
+Gebiete in Österreich:
+
+- – Land Tirol
+- – Land Vorarlberg
+
+Gebiete in Liechtenstein:
+
+- – gesamtes Fürstentum
 
 Anhang 2
 
@@ -271,7 +313,7 @@ Anhang 2
   - c. gemäss dem «WHO Emergency use listing» zugelassen ist und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde; oder
   - d. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a, b oder c zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
 - 1.2 Die Dauer der Gültigkeit einer Impfung beträgt 12 Monate ab der vollständig erfolgten Impfung; beim Impfstoff von Janssen beträgt die Dauer 12 Monate ab dem 22. Tag nach erfolgter Impfung.
-- 1.3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^30] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
+- 1.3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^40] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
 - 1.4
   Der Nachweis kann auch anders als gemäss Ziffer 1.3 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
   - a. Datum der Impfung;
@@ -309,36 +351,46 @@ Anhang 3
 
 # Änderung eines anderen Erlasses
 
-...[^31]
+...[^41]
 
 [^1]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
 [^2]: SR 818.101
 [^3]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^4]: SR 818.101.1
-[^5]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^4]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^5]: SR 818.101.1
 [^6]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^7]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^7]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
 [^8]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^9]: Die Plattform für die Kontaktdatenerfassung für Reisende ist zugänglich unter https://swissplf.admin.ch
-[^10]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^11]: Die Plattform für Personenbeförderungsunternehmen ist zugänglich unter https://swissplf.admin.ch
-[^12]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^9]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021 (AS 2021 563). Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^10]: Die Plattform für die Kontaktdatenerfassung für Reisende ist zugänglich unter https://swissplf.admin.ch
+[^11]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^12]: Die Plattform für Personenbeförderungsunternehmen ist zugänglich unter https://swissplf.admin.ch
 [^13]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^14]: SR 818.101.24
-[^15]: SR 818.102.2
+[^14]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^15]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
 [^16]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
 [^17]: SR 818.101.24
-[^18]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^19]: SR 192.12
+[^18]: SR 818.102.2
+[^19]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
 [^20]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^21]: SR 818.102.2
-[^22]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^23]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^24]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^25]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^26]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^27]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
-[^28]: [AS 2021 61, 94, 276, 298, 352]
-[^29]: Steht ein Staat auf der Liste, so schliesst dies all seine Gebiete, Inseln und Überseegebiete ein, auch wenn diese nicht separat aufgeführt sind.
-[^30]: SR 818.102.2
-[^31]: Die Änderungen können unter AS 2021 380 konsultiert werden.
+[^21]: SR 818.101.24
+[^22]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^23]: Aufgehoben durch Ziff. I der V vom 1. Okt. 2021, mit Wirkung seit 4. Okt. 2021 (AS 2021 591).
+[^24]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^25]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^26]: SR 192.12
+[^27]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^28]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^29]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^30]: SR. 818.102.2
+[^31]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 4. Okt. 2021 (AS 2021 591).
+[^32]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^33]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^34]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^35]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^36]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^37]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
+[^38]: [AS 2021 61, 94, 276, 298, 352]
+[^39]: Steht ein Staat auf der Liste, so schliesst dies all seine Gebiete, Inseln und Überseegebiete ein, auch wenn diese nicht separat aufgeführt sind.
+[^40]: SR 818.102.2
+[^41]: Die Änderungen können unter AS 2021 380 konsultiert werden.
