@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinance of 23 June 2021 on Measures during the Special Situation to combat the COVID-19 Epidemic"
 short: "COVID-19 Special Situation Ordinance"
 lang: "en"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20210920/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20210920-en-xml-1.xml"
+version: "2021-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211004/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211004-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 23 June 2021 (Status as of 20 September 2021)
+of 23 June 2021 (Status as of 4 October 2021)
 
 The Swiss Federal Council,
 
@@ -56,19 +56,21 @@ Further proof of vaccination administered abroad equivalent to a certificate und
 - a. has authorisation for the EU from the European Medicines Agency and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out;
 - b. has been shown to have the same composition as a vaccine licensed under letter a but marketed by a licence holder under a different name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.[^3]
 
+<sup>2bis</sup> Documentary proof that a person can neither be vaccinated nor tested on medical grounds is equivalent to a certificate under paragraph 1. As proof, a medical certificate from a doctor who is authorised to practise their profession under their own professional responsibility under the Medical Professions Act of 23 June 2006[^4] is required.[^5]
+
 <sup>3</sup>
 
 The proof must be a currently customary form of proof and be submitted in German, English, French, Italian or Spanish or in an officially certified translation in one of these languages. In addition to the surname, first name and date of birth of the person concerned, it must contain the following information:
 
 - a. the place or country in which the vaccine was administered;
 - b. the date of vaccination;
-- c. the vaccine administered.[^4]
+- c. the vaccine administered.[^6]
 
 # Section 2 Measures involving Persons
 
 ###### Art. 4 Principle
 
-Every person shall follow the recommendations of the Federal Office of Public Health (FOPH) on hygiene and social distancing during the COVID-19 epidemic[^5].
+Every person shall follow the recommendations of the Federal Office of Public Health (FOPH) on hygiene and social distancing during the COVID-19 epidemic[^7].
 
 ###### Art. 5 Persons travelling on public transport
 
@@ -77,14 +79,14 @@ Every person shall follow the recommendations of the Federal Office of Public He
 Persons travelling on public transport vehicles, such as trains, trams, buses, ships, aircraft and cableways, must wear a face mask in enclosed areas of such vehicles. The following persons are exempted from this requirement:
 
 - a. children under the age of 12;
-- b. persons who can prove that they are unable to wear face masks for compelling reasons, in particular medical reasons; in order to prove medical reasons, a certificate is required from a professional who is authorised to exercise their profession under their own professional responsibility in accordance with the Medical Professions Act of 23 June 2006[^6] or the Psychology Professions Act of 18 March 2011[^7].
+- b. persons who can prove that they are unable to wear face masks for compelling reasons, in particular medical reasons; in order to prove medical reasons, a medical certificate is required from a professional who is authorised to practise their profession under their own professional responsibility in accordance with the Medical Professions Act of 23 June 2006[^8] or the Psychology Professions Act of 18 March 2011[^9].
 
 <sup>2</sup>
 
 Public transport vehicles are:
 
-- a. vehicles operated by companies with a concession under Article 6 or a licence under Article 7 or 8 of the Passenger Transport Act of 20 March 2009[^8];
-- b. aircraft operated by companies holding an operating licence in accordance with Articles 27 or 29 of the Civil Aviation Act of 21 December 1948[^9] that are used for scheduled or charter flights.
+- a. vehicles operated by companies with a concession under Article 6 or a licence under Article 7 or 8 of the Passenger Transport Act of 20 March 2009[^10];
+- b. aircraft operated by companies holding an operating licence in accordance with Articles 27 or 29 of the Civil Aviation Act of 21 December 1948[^11] that are used for scheduled or charter flights.
 
 ###### Art. 6 Persons in publicly accessible areas of businesses and establishments
 
@@ -99,10 +101,10 @@ The following persons are exempt from the requirement in paragraph 1:
 - c. persons in institutions that provide childcare outside the family or in educational institutions, in the event that wearing a face mask significantly impedes the provision of care or the ability to teach;
 - d. persons undergoing a medical or cosmetic procedure to the face;
 - e. performers, in particular speakers;
-- f.[^10] persons in the sport and culture sectors who are exempted under a provision of this Ordinance from the requirement to wear a mask;
-- g.[^11] persons in publicly accessible businesses and establishments or at events to which access is restricted to persons with a certificate.
+- f.[^12] persons in the sport and culture sectors who are exempted under a provision of this Ordinance from the requirement to wear a mask;
+- g.[^13] persons in publicly accessible businesses and establishments or at events to which access is restricted to persons with a certificate.
 
-<sup>3</sup> and <sup>4</sup> ...[^12]
+<sup>3</sup> and <sup>4</sup> ...[^14]
 
 <sup>5</sup>
 
@@ -140,7 +142,7 @@ Persons working for businesses that have a testing plan that meets the following
 
 - a. The plan allows employees simple access to tests and provides that employees are regularly informed of the advantages of the tests.
 - b. Employees are able to take a test at least once a week.
-- c. The requirements are met for the Confederation to pay the cost of the tests in accordance with Annex 6 Sections 3.1 and 3.2 the COVID-19 Ordinance 3 of 19 June 2020[^13].
+- c. The requirements are met for the Confederation to pay the cost of the tests in accordance with Annex 6 Sections 3.1 and 3.2 the COVID-19 Ordinance 3 of 19 June 2020[^15].
 
 <sup>5</sup> The persons specified in paragraph 4 must remain in contact quarantine when not at work or travelling to work.
 
@@ -226,21 +228,21 @@ If entry for persons aged 16 and over is not restricted to persons with a certif
 In restaurants, bars and clubs in which food and drinks are consumed on the premises, the following applies:
 
 - a. Access to indoor areas must be restricted to persons aged 16 and over with a certificate.
-- b. Access to outdoor areas may be restricted to persons aged 16 and over with a certificate; however, Article 15 paragraph 1<sup>bis</sup> is reserved. If access to outdoor areas is not restricted, either the required distance must be maintained between each group of guests or effective partitioning must be in place.[^14]
+- b. Access to outdoor areas may be restricted to persons aged 16 and over with a certificate; however, Article 15 paragraph 1<sup>bis</sup> is reserved. If access to outdoor areas is not restricted, either the required distance must be maintained between each group of guests or effective partitioning must be in place.[^16]
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> ...[^17]
 
-<sup>3</sup> Workplace canteens, restaurants and food outlets in airport transit zones and social institutions, in particular those open to the public, may choose not to restrict entry to persons aged 16 and over with a certificate. However, in this case, they are required to have appropriate precautionary measures in place, such as requiring guests or groups of guests to maintain the required distance from each other and to remain seated while consuming food and drinks.[^16]
+<sup>3</sup> Workplace canteens, restaurants and food outlets in airport transit zones and social institutions, in particular those open to the public, may choose not to restrict entry to persons aged 16 and over with a certificate. However, in this case, they are required to have appropriate precautionary measures in place, such as requiring guests or groups of guests to maintain the required distance from each other and to remain seated while consuming food and drinks.[^18]
 
 <sup>4</sup> For discotheques and dance venues, only Article 13 applies.
 
-###### Art. 13[^17] Special provisions for discotheques and dance venues and other businesses and establishments in the culture, entertainment, leisure and sport sectors
+###### Art. 13[^19] Special provisions for discotheques and dance venues and other businesses and establishments in the culture, entertainment, leisure and sport sectors
 
 <sup>1</sup> Discotheques and dance venues must restrict entry for persons aged 16 and over to those with a certificate and record guests’ contact details.
 
 <sup>2</sup> Publicly accessible businesses and establishments in the culture, entertainment, leisure and sport sectors in which visitors do not only have access to outdoor areas must restrict entry for persons aged 16 and over to those with a certificate Article 20 is reserved.
 
-###### Art. 14[^18] Outdoor events where entry is not restricted to persons with a certificate
+###### Art. 14[^20] Outdoor events where entry is not restricted to persons with a certificate
 
 <sup>1</sup>
 
@@ -255,7 +257,7 @@ Entry to outdoor events may be extended to persons other than those aged 16 or o
 
 <sup>2</sup> In the case of events involving family and friends (private events) with a maximum of 50 persons that take place outdoors but not in publicly accessible establishments and businesses, Article 4 alone applies; there is no requirement to draw up and implement a precautionary measures plan.
 
-###### Art. 14a[^19] Indoor events where entry is not restricted to persons with a certificate
+###### Art. 14a[^21] Indoor events where entry is not restricted to persons with a certificate
 
 <sup>1</sup>
 
@@ -275,7 +277,7 @@ Entry to indoor events may be extended to persons other than those aged 16 or ol
 
 <sup>1</sup> For events in which entry for persons aged 16 and over is restricted to those with a certificate, subject to paragraph 2 no restrictions apply in terms of this Ordinance other than the requirement to draw up and implement a precautionary measures plan in accordance with Article 10 paragraph 3.
 
-<sup>1bis</sup> For outdoor events in which entry for persons aged 16 and over is restricted to those with a certificate, this restriction also applies to the outdoor areas of restaurants, bars and clubs related to the event.[^20]
+<sup>1bis</sup> For outdoor events in which entry for persons aged 16 and over is restricted to those with a certificate, this restriction also applies to the outdoor areas of restaurants, bars and clubs related to the event.[^22]
 
 <sup>2</sup> Article 16 and 17 apply to events with more than 1000 persons.
 
@@ -311,7 +313,7 @@ The canton shall revoke authorisation or shall issue additional restrictions if:
 
 <sup>2</sup> In the case of outdoor sports events that are held over longer routes or on routes in the open air, the cantons may permit exceptions to the requirement in paragraph 1 if no control on access to the event is possible because of local conditions or circumstances.
 
-###### Art. 18[^21] Special Provisions for trade and consumer fairs
+###### Art. 18[^23] Special Provisions for trade and consumer fairs
 
 The following applies to trade and consumer fairs:
 
@@ -327,13 +329,13 @@ Restrictions on numbers do not apply to the following events:
 
 - a. meetings of the legislatures at federal, cantonal and communal level;
 - b. meetings of public-sector bodies that cannot be postponed;
-- c. meetings required to ensure the proper functioning of institutional beneficiaries under Article 2 paragraph 1 of the Host State Act of 22 June 2007[^22].
+- c. meetings required to ensure the proper functioning of institutional beneficiaries under Article 2 paragraph 1 of the Host State Act of 22 June 2007[^24].
 
 <sup>2</sup> Articles 10 and 11 do not apply to political and civil society demonstrations and to collecting signatures.
 
 <sup>3</sup> Articles 14–17 do not apply to events in accordance with paragraphs 1 and 2.
 
-###### Art. 19a[^23] Special provisions for tertiary-level educational institutions
+###### Art. 19a[^25] Special provisions for tertiary-level educational institutions
 
 <sup>1</sup> If the canton or tertiary-level educational institution restricts access to teaching and research activities in a Bachelor or Master degree course or a PhD programme to certificate holders, no further measures are required under this Ordinance other than the requirement to draw up and implement a precautionary measures plan in accordance with Article 10 paragraph 3.
 
@@ -349,14 +351,14 @@ If access to teaching and research activities pursuant to paragraph 1 are not re
 The following applies to persons engaging in sports or cultural activities:
 
 - a. The requirements to wear a face mask and to maintain the required distance do not apply.
-- b.[^24] If the activities are engaged in as part of events, Articles 14 and 15 apply with regard to access, the number of persons and capacity restrictions.
+- b.[^26] If the activities are engaged in as part of events, Articles 14 and 15 apply with regard to access, the number of persons and capacity restrictions.
 - c. A precautionary measures plan must be drawn up and implemented only if the activities are carried out in groups of more than 5 persons; in the case of persons who carry out activities in terms of their employment, the requirements in Article 25 apply.
-- d.[^25]
+- d.[^27]
   In the case of activities in indoor areas:
   - 1. for persons aged 16 and over entry must be restricted to those with a certificate; this does not apply to activities of an association or other permanent group involving a maximum 30 persons who are known to the organiser, which take place regularly and are held in a separate room, such as training sessions or rehearsals;
   - 2. effective ventilation must be available.
 
-###### Art. 21[^26] Special provisions for child and youth work
+###### Art. 21[^28] Special provisions for child and youth work
 
 In the case of the activities of organisations and institutions involved in public child and youth work involving persons under the age of 16, only the requirement to draw up and implement a precautionary measures plan in accordance with Article 10 applies. The precautionary measures plan shall indicate the permitted activities.
 
@@ -400,15 +402,15 @@ The operator and organisers must:
 
 <sup>2</sup> Employers shall take further measures in accordance with the STOP Principle (Substitution, Technical measures, Organisational measures, Personal protective equipment), in particular the option of working from home, physical separation, separate teams, regular ventilation of rooms or wearing face masks.
 
-<sup>2bis</sup> They are entitled to verify that their employees hold a certificate pursuant to Article 3 if this serves the purpose of ensuring appropriate precautionary measures or implementation of a testing plan pursuant to Article 7 paragraph 4. The result of such a verification may not be used for any other purpose.[^27]
+<sup>2bis</sup> They are entitled to verify that their employees hold a certificate pursuant to Article 3 if this serves the purpose of ensuring appropriate precautionary measures or implementation of a testing plan pursuant to Article 7 paragraph 4. The result of such a verification may not be used for any other purpose.[^29]
 
-<sup>2ter</sup> If the employer chooses to verify that its employees hold a certificate pursuant to Article 2<sup>bis</sup>, this and any resulting measures must be recorded in writing. The employees or their representative body must be consulted in advance.[^28]
+<sup>2ter</sup> If the employer chooses to verify that its employees hold a certificate pursuant to Article 2<sup>bis</sup>, this and any resulting measures must be recorded in writing. The employees or their representative body must be consulted in advance.[^30]
 
-<sup>3</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^29] also applies.
+<sup>3</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^31] also applies.
 
 ###### Art. 26 Implementation, inspections and obligations to cooperate
 
-<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^30], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^31]</sup> on Accident Insurance are responsible for implementing Article 25.
+<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^32], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^33]</sup> on Accident Insurance are responsible for implementing Article 25.
 
 <sup>2</sup> The competent implementing authorities may conduct inspections of businesses and locations at any time without prior notice.
 
@@ -435,14 +437,14 @@ The cantons are required to report the following to the Coordinated Medical Serv
 
 Any person who commits any of the following acts shall be liable to a fine:
 
-- a.[^32] as an operator or organiser, wilfully or negligently failing to comply with any of the following provisions: Article 10 paragraphs 1–3, Articles 12, 13, 14 paragraph 1, 14*a* paragraphs 1 and 2, 15 paragraphs 1 and 1<sup>bis</sup>, 17 paragraph 1, 18 letters a and b and 20;
+- a.[^34] as an operator or organiser, wilfully or negligently failing to comply with any of the following provisions: Article 10 paragraphs 1–3, Articles 12, 13, 14 paragraph 1, 14*a* paragraphs 1 and 2, 15 paragraphs 1 and 1<sup>bis</sup>, 17 paragraph 1, 18 letters a and b and 20;
 - b. as an operator or organiser, wilfully or negligently processing contact data recorded pursuant to Article 11 for other purposes in contravention of Article 11 paragraph 3 or retaining such details for longer than 14 days after the person or persons concerned participated in the event or visited the establishment or business;
-- c.[^33] wilfully holding an event involving more persons than are permitted under Articles 14 paragraphs 1 letter a and 2; and 14*a* paragraphs 1 letter a, 2 and 3
-- d.[^34] wilfully holding a large-scale event under Article 16 paragraph 1 or a trade or consumer fair under Article 18 letter c without the required authorisation or in derogation from the approved precautionary measures plan;
-- e.[^35] wilfully or negligently failing to wear a face mask in contravention of Article 5 paragraph 1, 6 paragraph 1 or 14*a* paragraph 1 letter d in enclosed areas of public transport vehicles or in publicly accessible indoor and outdoor areas of businesses and establishments, unless an exception pursuant to Article 5 paragraph 1 or 6 paragraph 2 applies;
-- f. .[^36] ...
-- g.[^37] as a visitor of an outdoor event without restricted access, wilfully contravening the requirement to be seated in Article 14 paragraph 1 letter a number 1;
-- h.[^38] as a person aged 16 or over without a valid certificate pursuant to Article 3, wilfully obtaining access to an establishment, business or event for which such a certificate is required.
+- c.[^35] wilfully holding an event involving more persons than are permitted under Articles 14 paragraphs 1 letter a and 2; and 14*a* paragraphs 1 letter a, 2 and 3
+- d.[^36] wilfully holding a large-scale event under Article 16 paragraph 1 or a trade or consumer fair under Article 18 letter c without the required authorisation or in derogation from the approved precautionary measures plan;
+- e.[^37] wilfully or negligently failing to wear a face mask in contravention of Article 5 paragraph 1, 6 paragraph 1 or 14*a* paragraph 1 letter d in enclosed areas of public transport vehicles or in publicly accessible indoor and outdoor areas of businesses and establishments, unless an exception pursuant to Article 5 paragraph 1 or 6 paragraph 2 applies;
+- f. .[^38] ...
+- g.[^39] as a visitor of an outdoor event without restricted access, wilfully contravening the requirement to be seated in Article 14 paragraph 1 letter a number 1;
+- h.[^40] as a person aged 16 or over without a valid certificate pursuant to Article 3, wilfully obtaining access to an establishment, business or event for which such a certificate is required.
 
 # Section 8 Updating the Annexes
 
@@ -456,7 +458,7 @@ Any person who commits any of the following acts shall be liable to a fine:
 
 ###### Art. 30 Repeal of another ordinance
 
-The COVID-19 Special Situation Ordinance of 19 June 2020[^39] is repealed.
+The COVID-19 Special Situation Ordinance of 19 June 2020[^41] is repealed.
 
 ###### Art. 31 Amendment of other legislation
 
@@ -464,7 +466,7 @@ The amendment of other legislation is regulated in Annex 3.
 
 ###### Art. 32 Transitional provision
 
-Authorisations for pilot projects that have been granted on the basis of Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020[^40] remain valid until 30 June 2021.
+Authorisations for pilot projects that have been granted on the basis of Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020[^42] remain valid until 30 June 2021.
 
 ###### Art. 33 Commencement and duration
 
@@ -535,6 +537,7 @@ The precautionary measures plan shall include measures related to:
 - b. the provision of information to visitors and participants on the requirement to have a certificate and on the applicable hygiene and social distancing measures;
 - c. hygiene, in particular the provision of disinfectant, regular cleaning, and ventilation;
 - d. a requirement to wear a face mask for staff and other persons working at the event who come into contact with visitors on the premises.
+- e. the presence of persons with a medical certificate pursuant to Article 3 paragraph 2<sup>bis</sup>, such as the requirement for these persons to wear a face mask or, if they also have a medical certificate exempting them from wearing a face mask pursuant to Article 5 paragraph 1 letter b, rules on maintaining the required distance.
 
 Annex 2
 
@@ -564,46 +567,48 @@ Annex 3
 
 The legislation below is amended as follows:
 
-...[^41]
+...[^43]
 
 [^1]: SR 818.101
 [^2]: SR 818.102.2
-[^3]: Inserted by No III of the O of 17 Sept. 2021, in force from 20 Sept. 2021 to 10 Oct. 2021 (AS 2021 564).
-[^4]: Inserted by No III of the O of 17 Sept. 2021, in force from 20 Sept. 2021 to 10 Oct. 2021 (AS 2021 564).
-[^5]: Available at www.bag.admin.ch > Diseases > Infections diseases: outbreaks, Epidemics, Pandemics > Current outbreaks and epidemics > New coronavirus > Protect yourself and others.
-[^6]: SR 811.11
-[^7]: SR 935.81
-[^8]: SR 745.1
-[^9]: SR 748.0
-[^10]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^11]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^12]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^13]: SR 818.101.24
-[^14]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^15]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^3]: Inserted by No III of the O of 17 Sept. 2021, in force from 20 Sept. 2021 to 24 Oct. 2021 (AS 2021 564, 590).
+[^4]: SR 811.11
+[^5]: Inserted by No I of the O of 1 Oct. 2021 (Proof for persons who can neither be vaccinated nor tested on medical grounds), in force since 4 Oct. 2021 (AS 2021 590).
+[^6]: Inserted by No III of the O of 17 Sept. 2021, in force from 20 Sept. 2021 to 24 Oct. 2021 (AS 2021 564, 590).
+[^7]: Available at www.bag.admin.ch > Diseases > Infections diseases: outbreaks, Epidemics, Pandemics > Current outbreaks and epidemics > New coronavirus > Protect yourself and others.
+[^8]: SR 811.11
+[^9]: SR 935.81
+[^10]: SR 745.1
+[^11]: SR 748.0
+[^12]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^13]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^14]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^15]: SR 818.101.24
 [^16]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^17]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542, 547).
+[^17]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
 [^18]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^19]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^20]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^21]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^22]: SR 192.12
-[^23]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^24]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^25]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^19]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542, 547).
+[^20]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^21]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^22]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^23]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^24]: SR 192.12
+[^25]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
 [^26]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^27]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^28]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^29]: SR 818.101.24
-[^30]: SR 822.11
-[^31]: SR 832.20
-[^32]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^33]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^27]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^28]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^29]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^30]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^31]: SR 818.101.24
+[^32]: SR 822.11
+[^33]: SR 832.20
 [^34]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
 [^35]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^36]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^37]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^38]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^39]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^40]: AS 2021 297
-[^41]: The amendments may be consulted under AS 2021 379.
+[^36]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^37]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^38]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^39]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^40]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^41]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^42]: AS 2021 297
+[^43]: The amendments may be consulted under AS 2021 379.
