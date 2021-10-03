@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.14"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bildungsbereich"
 lang: "de"
-version: "2021-01-03"
-source: "https://www.lexfind.ch/tolv/212778/de"
+version: "2021-10-04"
+source: "https://www.lexfind.ch/tolv/209109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33619"
 format: "pdf"
 ---
@@ -55,10 +55,8 @@ V Covid-19 Bildungsbereich
 
 c. Massnahmen betreffend Schul- und Klassenanlässe der Schulen gemäss Abs. 1 lit. a–d,
 d. Pflichten der Arbeitgebenden zum Schutz der Arbeitnehmenden,
-e.7 Anordnung einer befristeten Maskentragpflicht durch die zuständige
-Stelle gemäss Abs. 2, den schulärztlichen Dienst oder das Contact
-Tracing, wenn dies aufgrund des konkreten Infektionsgeschehens
-oder zur Verhinderung eines solchen in einzelnen Klassen oder Schulen erforderlich ist,
+e. Anordnung einer befristeten Maskentragpflicht ohne Befreiungsmöglichkeit nach § 2 Abs. 2 lit. c und § 3 Abs. 2 lit. c durch die zuständige Stelle gemäss Abs. 2, den schulärztlichen Dienst oder das
+Contact Tracing, wenn dies aufgrund des konkreten Infektionsgeschehens oder zur Verhinderung eines solchen in einzelnen Klassen oder Schulen erforderlich ist,
 f. Bezeichnung einer für die Umsetzung des Konzepts und für den
 Kontakt mit den zuständigen Behörden verantwortlichen Person.
 4 Für Schul- und Klassenanlässe, insbesondere Lager, an Schulen der
@@ -71,9 +69,7 @@ Maskentragpflicht
 a. obligatorische
 Volksschule
 
-§ 2. 1 An allen öffentlichen Schulen der obligatorischen Volksschule, Sonderschulen sowie Schulen, an denen die obligatorische Schulpflicht erfüllt werden kann, gilt für das Lehr-, Betreuungs- und Schulpersonal und für die Schülerinnen und Schüler ab der 1. Klasse der
-Primarstufe bei sämtlichen schulischen Aktivitäten, einschliesslich des
-Präsenzunterrichts, in Innenräumen eine Maskentragpflicht.9
+§ 2. 1 An allen öffentlichen Schulen der obligatorischen Volksschule, Sonderschulen sowie Schulen, an denen die obligatorische Schulpflicht erfüllt werden kann, gilt für das Lehr-, Betreuungs- und Schulpersonal bei sämtlichen schulischen Aktivitäten, einschliesslich des Präsenzunterrichts, in Innenräumen eine Maskentragpflicht.
 2 Keine Maskentragpflicht gilt:
 a. in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das
 Tragen einer Maske den Unterricht, die Betreuung oder die Therapie
@@ -83,7 +79,9 @@ oder anderen Erwachsenen eingehalten wird oder
 2. der Schutz durch andere Schutzmassnahmen gewährleistet wird,
 b. in für die Konsumation von Speisen oder Getränken vorgesehenen
 Aufenthalts- und Betreuungsräumen während der sitzenden Konsumation,
-c.6
+c. für Personen, die nachweisen, dass sie
+1. über ein gültiges Covid-19-Impfzertifikat oder ein gültiges Covid19-Genesungszertifikat verfügen oder
+2. am wöchentlichen repetitiven Testen in der Schule teilnehmen.
 
 2
 
@@ -91,14 +89,19 @@ V Covid-19 Bildungsbereich
 
 818.14
 
-3 Personen mit einer ärztlich bescheinigten Maskentragdispens sind
-verpflichtet, am wöchentlichen repetitiven Testen in der Schule teilzunehmen. Bietet die Schule kein repetitives Testen an, sind sie verpflichtet,
-sich wöchentlich mittels molekularbiologischer Analyse testen zu lassen
-(PCR-Test). Die Testkosten gehen dabei zulasten der Gemeinde bzw.
-der Trägerschaft.
-4 Die vorgesetzte Person bzw. Klassenlehrperson kontrolliert die Einhaltung der Verpflichtung nach Abs. 3. Sie kann eine Kopie der Maskentragdispens verlangen und diese im Personal- bzw. Schülerdossier ablegen.
+3 Der Nachweis nach Abs. 2 lit. c wird gegenüber der vorgesetzten
+Person erbracht. Diese kann die Gültigkeitsdauer des Zertifikats oder
+das Testdatum erfassen.
+4 Personen mit einer ärztlich bescheinigten Maskentragdispens sind
+verpflichtet, am wöchentlichen repetitiven Testen in der Schule teilzunehmen, wenn sie keinen Nachweis erbringen, dass sie über ein gültiges
+Covid-19-Impfzertifikat oder ein gültiges Covid-19-Genesungszertifikat
+verfügen. Bietet die Schule kein repetitives Testen an, sind sie verpflichtet, sich wöchentlich mittels molekularbiologischer Analyse testen zu
+lassen (PCR-Test). Die Testkosten gehen dabei zulasten der Gemeinde
+bzw. der Trägerschaft.
+5 Die vorgesetzte Person kontrolliert die Einhaltung der Verpflichtung nach Abs. 4. Sie kann das Testdatum oder die Gültigkeitsdauer
+eines vorgelegten Covid-19-Impfzertifikats bzw. eines Covid-19-Genesungszertifikats erfassen.
 
-§ 3.7 1 In den Innenräumen der öffentlichen Schulen für Berufs- b. Schulen
+§ 3. 1 In den Innenräumen der öffentlichen Schulen für Berufs- b. Schulen
 vorbereitungsjahre, der Schulen der Sekundarstufe II einschliesslich der SekundarUntergymnasien und der überbetrieblichen Kurse muss jede Person eine stufe II
 Maske tragen.
 2 Keine Maskentragpflicht gilt:
@@ -107,30 +110,44 @@ wobei in solchen Situationen der Mindestabstand einzuhalten oder
 der Schutz durch andere Schutzmassnahmen zu gewährleisten ist,
 b. in für die Konsumation von Speisen und Getränken vorgesehenen
 Aufenthaltsräumen während der sitzenden Konsumation,
-c.8
-3 Personen mit einer ärztlich bescheinigten Maskentragdispens sind
-verpflichtet, am wöchentlichen repetitiven Testen in der Schule bzw. bei
-der oder dem Arbeitgebenden teilzunehmen. Bietet die Schule bzw. die
-oder der Arbeitgebende kein repetitives Testen an, sind sie verpflichtet, sich wöchentlich mittels molekularbiologischer Analyse testen zu
-lassen (PCR-Test). Testkosten gehen dabei zulasten des Mittelschulund Berufsbildungsamtes (MBA) bzw. der Trägerschaft.
-4 Die Schulleitung und die Trägerschaft der überbetrieblichen Kurse
-bzw. eine von diesen bezeichnete Stelle kontrollieren die Einhaltung
-der Verpflichtung nach Abs. 3. Sie können eine Kopie der Maskentragdispens verlangen, diese im Personal- bzw. Schülerdossier ablegen und
-das Testdatum erfassen.
-5 Schulleitung, Trägerschaft und Arbeitgebende erteilen sich gegenseitig unaufgefordert und auf Anfrage die für die Kontrolle des Nachweises nach Abs. 4 notwendigen Informationen.
-6 Das MBA entscheidet über die Übernahme der Kosten gemäss
-Abs. 3 unabhängig von deren Höhe.
-
+c. für Personen, die nachweisen, dass sie
+1. über ein gültiges Covid-19-Impfzertifikat oder ein gültiges Covid-19-Genesungszertifikat verfügen oder
+2. am wöchentlichen repetitiven Testen in der Schule oder bei der
+oder dem Arbeitgebenden teilnehmen.
+3 Der Nachweis nach Abs. 2 lit. c wird erbracht:
+a. vom Lehr- und Schulpersonal gegenüber der vorgesetzten Person,
+b. von Schülerinnen und Schülern bzw. Lernenden gegenüber der
+Schulleitung oder einer von dieser bezeichneten Stelle und gegenüber den Berufsbildnerinnen und Berufsbildnern in überbetrieblichen Kursen,
+c. von Berufsbildnerinnen und Berufsbildnern in überbetrieblichen
+Kursen gegenüber der Trägerschaft der überbetrieblichen Kurse
+oder einer von dieser bezeichneten Stelle.
+4 Die den Nachweis nach Abs. 2 lit. c prüfenden Personen können
+die Gültigkeitsdauer des Zertifikats oder das Testdatum erfassen.
 1. 1. 22 - 115
 
 3
 
 818.14
+
+V Covid-19 Bildungsbereich
+
+5 Personen mit einer ärztlich bescheinigten Maskentragdispens sind
+verpflichtet, am wöchentlichen repetitiven Testen in der Schule bzw. bei
+der oder dem Arbeitgebenden teilzunehmen, wenn sie keinen Nachweis
+erbringen, dass sie über ein gültiges Covid-19-Impfzertifikat oder ein
+gültiges Covid-19-Genesungszertifikat verfügen. Bietet die Schule bzw.
+die oder der Arbeitgebende kein repetitives Testen an, sind sie verpflichtet, sich wöchentlich mittels molekularbiologischer Analyse testen zu
+lassen (PCR-Test). Die Testkosten gehen dabei zulasten des Mittelschulund Berufsbildungsamtes (MBA) bzw. der Trägerschaft.
+6 Die Schulleitung und die Trägerschaft der überbetrieblichen Kurse
+bzw. eine von diesen bezeichnete Stelle kontrollieren die Einhaltung
+der Verpflichtung nach Abs. 5. Sie können das Testdatum oder die Gültigkeitsdauer eines vorgelegten Covid-19-Impfzertifikats bzw. eines Covid19-Genesungszertifikats erfassen.
+7 Schulleitung, Trägerschaft und Arbeitgebende erteilen sich gegenseitig unaufgefordert und auf Anfrage die für die Kontrolle der Nachweise nach Abs. 2 lit. c Ziff. 2 und Abs. 5 notwendigen Informationen.
+8 Das MBA entscheidet über die Übernahme der Kosten gemäss
+Abs. 5 unabhängig von deren Höhe.
+
 Teilnahme
 an freiwilligen
 Schulveranstaltungen
-
-V Covid-19 Bildungsbereich
 
 § 4. 1 Die Schulen gemäss § 1 Abs. 1 lit. e können die Teilnahme
 an freiwilligen Schulveranstaltungen mit Übernachtung, insbesondere
@@ -145,14 +162,6 @@ OS 76, 343; Begründung siehe ABl 2021-09-29.
 Inkrafttreten: 4. Oktober 2021. §§ 2–4 gelten bis zum 24. Januar 2022.
 3 SR 818.101.
 4 SR 818.101.26.
-5 Obsolet.
-6 Aufgehoben durch RRB vom 24. November 2021 (OS 76, 509; ABl 2021-1126). In Kraft seit 1. Dezember 2021.
-7 Fassung gemäss RRB vom 8. Dezember 2021 (OS 76, 537; ABl 2021-12-10). In
-Kraft seit 13. Dezember 2021.
-8 Aufgehoben durch RRB vom 8. Dezember 2021 (OS 76, 537; ABl 2021-12-10).
-In Kraft seit 13. Dezember 2021.
-9 Fassung gemäss RRB vom 8. Dezember 2021 (OS 76, 537; ABl 2021-12-10). In
-Kraft seit 3. Januar 2022.
 2
 
 4
