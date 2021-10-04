@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà industriale, riveduta a Stoccolma il 14 luglio 1967"
 lang: "it"
-version: "2017-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20170704/it/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20170704-it-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20211005/it/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20211005-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,13 @@ format: "akn"
 
 RU **1970** 620; FF **1968** II 905
 
-0.232.04
-
-RU **1970** 620; FF **1968** II 905
-
-Il testo ufficiale italiano è stato stabilito in virtù dell’articolo 29 (1) (b)*[^1]*
+Il testo ufficiale italiano è stato stabilito in virtù dell’articolo 29 (1) (b)[^1]
 
 Convenzione di Parigi<br>per la protezione della proprietà industriale<br>riveduta a Stoccolma il 14 luglio 1967
 
 Conchiusa a Stoccolma il 14 luglio 1967<br>Approvata dall’Assemblea federale il 2 dicembre 1969[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970<br>Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 4 luglio 2017)
+(Stato 5 ottobre 2021)
 
 ###### Art. 1 [Istituzione dell’Unione; settore della proprietà industriale]
 
@@ -584,28 +580,28 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 (Seguono le firme)
 
-Campo d’applicazione il 4 luglio 2017
+Campo d’applicazione il 5 ottobre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 14 febbraio | 2017 A | 14 maggio | 2017 |
 | Albania | 4 luglio | 1995 A | 4 ottobre | 1995 |
-| Algeria<sup>*</sup> | 16 gennaio | 1975 | 20 aprile | 1975 |
+| Algeria* | 16 gennaio | 1975 | 20 aprile | 1975 |
 | Andorra | 2 marzo | 2004 A | 2 giugno | 2004 |
 | Angola | 27 settembre | 2007 A | 27 settembre | 2007 |
 | Antigua e Barbuda | 17 dicembre | 1999 A | 17 marzo | 2000 |
 | Arabia Saudita | 11 dicembre | 2003 A | 11 marzo | 2004 |
 | Argentina <sup>a</sup> | 8 luglio | 1980 A | 8 ottobre | 1980 |
-| Armenia<sup>*</sup> | 17 maggio | 1994 S | 25 dicembre | 1991 |
+| Armenia* | 17 maggio | 1994 S | 25 dicembre | 1991 |
 | Australia | 10 maggio | 1972 A | 25 agosto | 1972<sup>a</sup> |
 |  | 26 giugno | 1975 | 27 settembre | 1975<sup>b</sup> |
 | Austria | 11 maggio | 1973 | 18 agosto | 1973 |
 | Azerbaigian | 25 settembre | 1995 A | 25 dicembre | 1995 |
 | Bahamas <sup>a</sup> | 7 dicembre | 1976 A | 10 marzo | 1977 |
 | Bahrein | 29 luglio | 1997 A | 29 ottobre | 1997 |
-| Bangladesh<sup>*</sup> | 29 novembre | 1990 A | 3 marzo | 1991 |
+| Bangladesh* | 29 novembre | 1990 A | 3 marzo | 1991 |
 | Barbados | 12 dicembre | 1984 A | 12 marzo | 1985 |
-| Belarus<sup>*</sup> | 14 aprile | 1993 S | 25 dicembre | 1991 |
+| Belarus* | 14 aprile | 1993 S | 25 dicembre | 1991 |
 | Belgio | 31 ottobre | 1974 | 12 febbraio | 1975 |
 | Belize | 17 marzo | 2000 A | 17 giugno | 2000 |
 | Benin | 9 dicembre | 1974 A | 12 marzo | 1975 |
@@ -626,9 +622,9 @@ Campo d’applicazione il 4 luglio 2017
 | Ceca, Repubblica | 18 dicembre | 1992 S | 1° gennaio | 1993 |
 | Ciad | 26 giugno | 1970 A | 26 settembre | 1970 |
 | Cile | 13 marzo | 1991 A | 14 giugno | 1991 |
-| Cina<sup>*</sup> | 19 dicembre | 1984 A | 19 marzo | 1985 |
-| [tab]Hong Kong <sup>d</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
-| [tab]Macao <sup>e</sup> | 30 novembre | 1999 | 20 dicembre | 1999 |
+| Cina* | 19 dicembre | 1984 A | 19 marzo | 1985 |
+| Hong Kong <sup>d</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
+| Macao <sup>e</sup> | 30 novembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 21 dicembre | 1983 A | 3 aprile | 1984 |
 | Colombia | 3 giugno | 1996 A | 3 settembre | 1996 |
 | Comore | 3 gennaio | 2005 A | 5 aprile | 2005 |
@@ -639,15 +635,16 @@ Campo d’applicazione il 4 luglio 2017
 | Costa Rica | 28 luglio | 1995 A | 31 ottobre | 1995 |
 | Côte d’Ivoire | 1° febbraio | 1974 | 4 maggio | 1974 |
 | Croazia | 28 luglio | 1992 S | 8 ottobre | 1991 |
-| Cuba<sup>*</sup> | 27 dicembre | 1974 | 8 aprile | 1975 |
+| Cuba* | 27 dicembre | 1974 | 8 aprile | 1975 |
 | Danimarca <sup>c</sup> | 26 gennaio | 1970 | 26 aprile | 1970 |
 | Isole Faeröer | 6 maggio | 1971 | 6 agosto | 1971 |
 | Dominica | 7 maggio | 1999 A | 7 agosto | 1999 |
-| Ecuador<sup>*</sup> | 22 marzo | 1999 A | 22 giugno | 1999 |
-| Egitto<sup>*</sup> | 3 dicembre | 1974 A | 6 marzo | 1975 |
+| Ecuador* | 22 marzo | 1999 A | 22 giugno | 1999 |
+| Egitto* | 3 dicembre | 1974 A | 6 marzo | 1975 |
 | El Salvador | 18 novembre | 1993 A | 19 febbraio | 1994 |
 | Emirati Arabi Uniti | 19 giugno | 1996 A | 19 settembre | 1996 |
 | Estonia | 24 maggio | 1994 A | 24 agosto | 1994 |
+| Eswatini | 12 febbraio | 1991 A | 12 maggio | 1991 |
 | Filippine <sup>a</sup> | 14 aprile | 1980 | 16 luglio | 1980 |
 | Finlandia | 8 giugno | 1970 | 15 settembre | 1970<sup>a</sup> |
 |  | 17 luglio | 1975 | 21 ottobre | 1975<sup>b</sup> |
@@ -663,7 +660,7 @@ Campo d’applicazione il 4 luglio 2017
 | Territori Australi e Antartici <br> Francesi | 2 maggio | 1975 | 12 agosto | 1975 |
 | Gabon | 6 marzo | 1975 | 10 giugno | 1975 |
 | Gambia | 21 ottobre | 1991 A | 21 gennaio | 1992 |
-| Georgia<sup>*</sup> | 18 gennaio | 1994 S | 25 dicembre | 1991 |
+| Georgia* | 18 gennaio | 1994 S | 25 dicembre | 1991 |
 | Germania | 19 giugno | 1970 | 19 settembre | 1970 |
 | Ghana | 28 giugno | 1976 A | 28 settembre | 1976 |
 | Giamaica | 24 settembre | 1999 A | 24 dicembre | 1999 |
@@ -673,65 +670,65 @@ Campo d’applicazione il 4 luglio 2017
 | Giordania | 12 aprile | 1972 A | 17 luglio | 1972 |
 | Grecia | 12 aprile | 1976 | 15 luglio | 1976 |
 | Grenada | 22 giugno | 1998 A | 22 settembre | 1998 |
-| Guatemala<sup>*</sup> | 18 maggio | 1998 A | 18 agosto | 1998 |
+| Guatemala* | 18 maggio | 1998 A | 18 agosto | 1998 |
 | Guinea | 30 ottobre | 1981 A | 5 febbraio | 1982 |
 | Guinea equatoriale | 26 marzo | 1997 A | 26 giugno | 1997 |
 | Guinea-Bissau | 28 marzo | 1988 A | 28 giugno | 1988 |
 | Guyana | 25 luglio | 1994 A | 25 ottobre | 1994 |
 | Haiti | 2 agosto | 1983 A | 3 novembre | 1983 |
 | Honduras | 3 novembre | 1993 A | 4 febbraio | 1994 |
-| India<sup>*</sup> | 7 settembre | 1998 A | 7 dicembre | 1998 |
+| India* | 7 settembre | 1998 A | 7 dicembre | 1998 |
 | Indonesia* | 18 settembre | 1979 | 20 dicembre | 1979<sup>a</sup> |
 |  | 5 giugno | 1997 | 5 settembre | 1997<sup>b</sup> |
-| Iran<sup>*</sup> | 12 dicembre | 1998 | 12 marzo | 1999 |
-| Iraq<sup>*</sup> | 21 ottobre | 1975 A | 24 gennaio | 1976 |
+| Iran* | 12 dicembre | 1998 | 12 marzo | 1999 |
+| Iraq* | 21 ottobre | 1975 A | 24 gennaio | 1976 |
 | Irlanda <sup>c</sup> | 27 marzo | 1968 | 26 aprile | 1970 |
 | Islanda | 28 settembre | 1984 | 28 dicembre | 1984<sup>a</sup> |
 |  | 23 dicembre | 1994 | 9 aprile | 1995<sup>b</sup> |
 | Israele <sup>c</sup> | 30 luglio | 1969 | 26 aprile | 1970 |
 | Italia | 20 gennaio | 1977 | 24 aprile | 1977 |
-| Kazakstan<sup>*</sup> | 16 febbraio | 1993 S | 25 dicembre | 1991 |
+| Kazakstan* | 16 febbraio | 1993 S | 25 dicembre | 1991 |
 | Kenya | 5 luglio | 1971 | 26 ottobre | 1971 |
-| Kirghizistan<sup>*</sup> | 14 febbraio | 1994 S | 25 dicembre | 1991 |
+| Kirghizistan* | 14 febbraio | 1994 S | 25 dicembre | 1991 |
 | Kuwait | 2 settembre | 2014 A | 2 dicembre | 2014 |
-| Laos<sup>*</sup> | 8 luglio | 1998 A | 8 ottobre | 1998 |
-| Lesotho<sup>*</sup> | 27 giugno | 1989 A | 28 settembre | 1989 |
+| Laos* | 8 luglio | 1998 A | 8 ottobre | 1998 |
+| Lesotho* | 27 giugno | 1989 A | 28 settembre | 1989 |
 | Lettonia | 7 giugno | 1993 A | 7 settembre | 1993 |
-| Libano<sup>*</sup> <sup>a</sup> | 30 settembre | 1986 A | 30 dicembre | 1986 |
+| Libano* <sup>a</sup> | 30 settembre | 1986 A | 30 dicembre | 1986 |
 | Liberia | 27 maggio | 1994 A | 27 agosto | 1994 |
-| Libia<sup>*</sup> | 28 giugno | 1976 A | 28 settembre | 1976 |
+| Libia* | 28 giugno | 1976 A | 28 settembre | 1976 |
 | Liechtenstein | 21 febbraio | 1972 | 25 maggio | 1972 |
 | Lituania | 21 febbraio | 1994 A | 22 maggio | 1994 |
 | Lussemburgo | 19 dicembre | 1974 | 24 marzo | 1975 |
-| Macedonia | 23 luglio | 1993 S | 8 settembre | 1991 |
+| Macedonia del Nord | 23 luglio | 1993 S | 8 settembre | 1991 |
 | Madagascar | 3 gennaio | 1972 | 10 aprile | 1972 |
 | Malawi | 11 marzo | 1970 A | 25 giugno | 1970 |
 | Malaysia | 23 giugno | 1988 A | 1° gennaio | 1989 |
 | Mali | 14 ottobre | 1982 A | 1° marzo | 1983 |
-| Malta<sup>*</sup> <sup>a</sup> | 7 settembre | 1977 A | 12 dicembre | 1977 |
+| Malta* <sup>a</sup> | 7 settembre | 1977 A | 12 dicembre | 1977 |
 | Marocco | 27 aprile | 1971 | 6 agosto | 1971 |
 | Mauritania | 17 giugno | 1976 A | 21 settembre | 1976 |
 | Maurizio | 21 giugno | 1976 A | 24 settembre | 1976 |
 | Messico | 21 aprile | 1976 A | 26 luglio | 1976 |
-| Moldova<sup>*</sup> | 3 giugno | 1993 S | 25 dicembre | 1991 |
+| Moldova* | 3 giugno | 1993 S | 25 dicembre | 1991 |
 | Monaco | 27 giugno | 1975 | 4 ottobre | 1975 |
-| Mongolia<sup>*</sup> | 16 gennaio | 1985 A | 21 aprile | 1985 |
+| Mongolia* | 16 gennaio | 1985 A | 21 aprile | 1985 |
 | Montenegro | 4 dicembre | 2006 S | 3 giugno | 2006 |
 | Mozambico | 9 aprile | 1998 A | 9 luglio | 1998 |
 | Namibia | 29 dicembre | 2003 A | 1° gennaio | 2004 |
 | Nepal | 22 marzo | 2001 A | 22 giugno | 2001 |
-| Nicaragua<sup>*</sup> | 3 aprile | 1996 A | 3 luglio | 1996 |
+| Nicaragua* | 3 aprile | 1996 A | 3 luglio | 1996 |
 | Niger | 6 dicembre | 1974 | 6 marzo | 1975 |
 | Norvegia | 8 marzo | 1974 | 13 giugno | 1974 |
-| Nuova Zelanda <sup>a</sup> | 14 marzo | 1984 A | 20 giugno | 1984 |
+| Nuova Zelanda <sup>a</sup> <sup>b</sup> | 14 marzo | 1984 A | 20 giugno | 1984 |
 | Isole Cook <sup>a</sup> | 14 marzo | 1984 A | 20 giugno | 1984 |
 | Niue <sup>a</sup> | 14 marzo | 1984 A | 20 giugno | 1984 |
 | Tokelau <sup>a</sup> | 14 marzo | 1984 A | 20 giugno | 1984 |
-| Oman<sup>*</sup> | 14 aprile | 1999 A | 14 luglio | 1999 |
+| Oman* | 14 aprile | 1999 A | 14 luglio | 1999 |
 | Paesi Bassi | 9 ottobre | 1974 | 10 gennaio | 1975 |
 | Aruba | 9 ottobre | 1974 | 10 gennaio | 1975 |
 | Curaçao | 9 ottobre | 1974 | 10 gennaio | 1975 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba | 9 ottobre | 1974 | 10 gennaio | 1975 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba | 9 ottobre | 1974 | 10 gennaio | 1975 |
 | Sint Maarten | 9 ottobre | 1974 | 10 gennaio | 1975 |
 | Pakistan | 22 aprile | 2004 A | 22 luglio | 2004 |
 | Panama | 19 luglio | 1996 A | 19 ottobre | 1996 |
@@ -742,13 +739,16 @@ Campo d’applicazione il 4 luglio 2017
 | Portogallo | 27 gennaio | 1975 | 30 aprile | 1975 |
 | Qatar | 5 aprile | 2000 A | 5 luglio | 2000 |
 | Regno Unito <sup>c</sup> | 26 febbraio | 1969 | 26 aprile | 1970 |
+| Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Guernesey | 13 agosto | 2020 | 13 novembre | 2020 |
 | Isola di Man | 27 luglio | 1983 | 29 ottobre | 1983 |
+| Jersey | 13 agosto | 2020 | 13 novembre | 2020 |
 | Rep. Centrafricana | 23 maggio | 1978 | 5 settembre | 1978 |
-| Romania<sup>*</sup> <sup>c</sup> | 28 febbraio | 1969 | 26 aprile | 1970 |
+| Romania* <sup>c</sup> | 28 febbraio | 1969 | 26 aprile | 1970 |
 | Ruanda | 3 novembre | 1983 A | 1° marzo | 1984 |
-| Russia<sup>*</sup> <sup>c</sup> | 4 dicembre | 1968 | 26 aprile | 1970 |
+| Russia* <sup>c</sup> | 4 dicembre | 1968 | 26 aprile | 1970 |
 | Saint Kitts e Nevis | 3 gennaio | 1995 A | 9 aprile | 1995 |
-| Saint Lucia<sup>*</sup> | 9 marzo | 1995 A | 9 giugno | 1995 |
+| Saint Lucia* | 9 marzo | 1995 A | 9 giugno | 1995 |
 | Saint Vincent e Grenadine | 29 maggio | 1995 A | 29 agosto | 1995 |
 | Samoa | 21 giugno | 2013 A | 21 settembre | 2013 |
 | San Marino | 26 marzo | 1991 A | 26 giugno | 1991 |
@@ -759,47 +759,40 @@ Campo d’applicazione il 4 luglio 2017
 | Serbia | 14 giugno | 2001 S | 27 aprile | 1992 |
 | Sierra Leone | 17 marzo | 1997 A | 17 giugno | 1997 |
 | Singapore | 23 novembre | 1994 A | 23 febbraio | 1995 |
-| Siria<sup>*</sup> | 13 settembre | 2002 A | 13 dicembre | 2002 |
+| Siria* | 13 settembre | 2002 A | 13 dicembre | 2002 |
 | Slovacchia | 30 dicembre | 1992 S | 1° gennaio | 1993 |
 | Slovenia | 12 giugno | 1992 S | 25 giugno | 1991 |
 | Spagna | 10 gennaio | 1972 | 14 aprile | 1972 |
 | Sri Lanka <sup>a</sup> | 20 giugno | 1978 A | 23 settembre | 1978 |
 | Stati Uniti* | 25 maggio | 1970 | 5 settembre | 1970<sup>a</sup> |
 |  | 22 maggio | 1973 | 25 agosto | 1974<sup>b</sup> |
-| Sudafrica<sup>*</sup> | 23 dicembre | 1974 | 24 marzo | 1975 |
+| Sudafrica* | 23 dicembre | 1974 | 24 marzo | 1975 |
 | Sudan | 16 gennaio | 1984 A | 16 aprile | 1984 |
 | Suriname | 16 novembre | 1976 S | 25 novembre | 1975 |
 | Svezia | 12 agosto | 1969 | 26 aprile | 1970<sup>a</sup> |
 |  | 7 luglio | 1970 | 9 ottobre | 1970<sup>b</sup> |
 | Svizzera <sup>c</sup> | 26 gennaio | 1970 | 26 aprile | 1970 |
-| Swaziland | 12 febbraio | 1991 A | 12 maggio | 1991 |
-| Tagikistan<sup>*</sup> | 14 febbraio | 1994 S | 25 dicembre | 1991 |
+| Tagikistan* | 14 febbraio | 1994 S | 25 dicembre | 1991 |
 | Tanzania <sup>a</sup> | 30 settembre | 1983 A | 30 dicembre | 1983 |
-| Thailandia<sup>*</sup> | 2 maggio | 2008 A | 2 agosto | 2008 |
+| Thailandia* | 2 maggio | 2008 A | 2 agosto | 2008 |
 | Togo | 28 gennaio | 1975 A | 30 aprile | 1975 |
 | Tonga | 14 marzo | 2001 A | 14 giugno | 2001 |
 | Trinidad e Tobago | 16 maggio | 1988 A | 16 agosto | 1988 |
-| Tunisia<sup>*</sup> | 7 gennaio | 1976 | 12 aprile | 1976 |
+| Tunisia* | 7 gennaio | 1976 | 12 aprile | 1976 |
 | Turchia | 12 febbraio | 1976 A | 16 maggio | 1976<sup>a</sup> |
 |  | 1° novembre | 1994 | 1° febbraio | 1995<sup>b</sup> |
-| Turkmenistan<sup>*</sup> | 1° marzo | 1995 S | 25 dicembre | 1991 |
-| Ucraina<sup>*</sup> | 21 settembre | 1992 S | 25 dicembre | 1991 |
+| Turkmenistan* | 1° marzo | 1995 S | 25 dicembre | 1991 |
+| Ucraina* | 21 settembre | 1992 S | 25 dicembre | 1991 |
 | Uganda | 18 luglio | 1973 A | 20 ottobre | 1973 |
-| Ungheria<sup>*</sup> <sup>c</sup> | 18 dicembre | 1969 | 26 aprile | 1970 |
+| Ungheria* <sup>c</sup> | 18 dicembre | 1969 | 26 aprile | 1970 |
 | Uruguay | 21 settembre | 1979 A | 28 dicembre | 1979 |
-| Uzbekistan<sup>*</sup> | 18 agosto | 1993 S | 25 dicembre | 1991 |
+| Uzbekistan* | 18 agosto | 1993 S | 25 dicembre | 1991 |
 | Venezuela | 9 giugno | 1995 A | 12 settembre | 1995 |
-| Vietnam<sup>*</sup> <sup>f</sup> | 7 aprile | 1981 | 2 luglio | 1976 |
-| Yemen<sup>*</sup> | 15 novembre | 2006 A | 15 febbraio | 2007 |
+| Vietnam* <sup>f</sup> | 7 aprile | 1981 | 2 luglio | 1976 |
+| Yemen* | 15 novembre | 2006 A | 15 febbraio | 2007 |
 | Zambia <sup>a</sup> | 14 febbraio | 1977 A | 14 maggio | 1977 |
 | Zimbabwe | 29 settembre | 1981 A | 30 dicembre | 1981 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Ratificazione degli art. 13–30. |  |  |  |  |
-| <sup>b</sup> Ratificazione degli art. 1–12. |  |  |  |  |
-| <sup>c</sup> Giusta l’art. 20.2) a) della Conv., gli art. l-12 sono entrati in vigore per questo Stato il <br>26 apr. 1970 (tre mesi dopo il deposito del decimo istrumento di ratifica o d’adesione) oppure il 19 mag. 1970 (tre mesi dopo l’undicesimo istrumento di ratifica o d’adesione) a seconda se esso ammette o non la validità d’adesione della Repubblica democratica tedesca, all’epoca contestata. Gli art. 13–30 della Conv. sono entrati in vigore per questo Stato il 26 apr. 1970. |  |  |  |  |
-| <sup>d</sup> Dal 16 nov. 1977 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>e</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 30 nov. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
-| <sup>f</sup>Dichiarazione d’applicazione. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup> Ratificazione degli art. 13–30.<sup>b</sup> Ratificazione degli art. 1–12.<sup>c</sup> Giusta l’art. 20.2) a) della Conv., gli art. l-12 sono entrati in vigore per questo Stato il <br>26 apr. 1970 (tre mesi dopo il deposito del decimo istrumento di ratifica o d’adesione) oppure il 19 mag. 1970 (tre mesi dopo l’undicesimo istrumento di ratifica o d’adesione) a seconda se esso ammette o non la validità d’adesione della Repubblica democratica tedesca, all’epoca contestata. Gli art. 13–30 della Conv. sono entrati in vigore per questo Stato il 26 apr. 1970.<sup>d</sup> Dal 16 nov. 1977 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.<br>In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>e</sup> In base a una dichiarazione della Repubblica Popolare Cinese del 30 nov. 1999, la Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.<sup>f</sup> Dichiarazione d’applicazione. |  |  |  |  |
 
 [^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta. Dei titoli sono stati aggiunti agli articoli al fine di facilitarne l’identificazione. Il testo francese firmato è privo di titoli.
 [^2]: Art. 1 n. 2 del DF del 2 dic. 1969 (RU 1970 601).

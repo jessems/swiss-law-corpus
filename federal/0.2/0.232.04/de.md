@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Pariser Übereinkunft vom 20. März 1883 zum Schutz des gewerblichen Eigentums, revidiert in Stockholm am 14. Juli 1967"
 lang: "de"
-version: "2017-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20170704/de/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20170704-de-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20211005/de/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20211005-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1970** 620; BBl **1968**II 897
 
-Amtlicher deutscher Text*[^1]* gemäss Artikel 29 Absatz 1) Buchstabe b)
+Amtlicher deutscher Text[^1] gemäss Artikel 29 Absatz 1) Buchstabe b)
 
 Pariser Übereinkunft <br>zum Schutz des gewerblichen Eigentums <br>revidiert in Stockholm am 14. Juli 1967
 
 Abgeschlossen in Stockholm am 14. Juli 1967 <br>Von der Bundesversammlung genehmigt am 2. Dezember 1969[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970 <br>In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 4. Juli 2017)
+(Stand am 5. Oktober 2021)
 
 ###### Art. 1 [Errichtung des Verbandes – Bereich des gewerblichen Eigentums]
 
@@ -363,7 +363,7 @@ Der Handelsname wird in allen Verbandsländern, ohne Verpflichtung zur Hinterleg
 - 6) a) Der Exekutivausschuss
   - i) bereitet den Entwurf der Tagesordnung der Versammlung vor;
   - ii) unterbreitet der Versammlung Vorschläge zu den vom Generaldirektor vorbereiteten Entwürfen des Programms und des Zweijahres-Haushaltsplans[^7] des Verbandes;
-  - iii)[^8] …
+  - iii)[^8] ...
   - iv) unterbreitet der Versammlung mit entsprechenden Bemerkungen die periodischen Berichte des Generaldirektors und die jährlichen Berichte über die Rechnungsprüfung;
   - v) trifft alle zweckdienlichen Massnahmen zur Durchführung des Programms des Verbandes durch den Generaldirektor in Übereinstimmung mit den Beschlüssen der Versammlung und unter Berücksichtigung der zwischen zwei ordentlichen Tagungen der Versammlung eintretenden Umstände;
   - vi) nimmt alle anderen Aufgaben wahr, die ihm im Rahmen dieser Übereinkunft übertragen werden.
@@ -569,7 +569,7 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 4. Juli 2017
+Geltungsbereich am 5. Oktober 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -611,13 +611,14 @@ Geltungsbereich am 4. Juli 2017
 | Costa Rica | 28. Juli | 1995 B | 31. Oktober | 1995 |
 | Côte d’Ivoire | 1. Februar | 1974 | 4. Mai | 1974 |
 | Dänemark <sup>c</sup> | 26. Januar | 1970 | 26. April | 1970 |
-| [tab]Färöer | 6. Mai | 1971 | 6. August | 1971 |
+| Färöer | 6. Mai | 1971 | 6. August | 1971 |
 | Deutschland | 19. Juni | 1970 | 19. September | 1970 |
 | Dominica | 7. Mai | 1999 B | 7. August | 1999 |
 | Dschibuti | 13. Februar | 2002 B | 13. Mai | 2002 |
 | Ecuador* | 22. März | 1999 B | 22. Juni | 1999 |
 | El Salvador | 18. November | 1993 B | 19. Februar | 1994 |
 | Estland | 24. Mai | 1994 B | 24. August | 1994 |
+| Eswatini | 12. Februar | 1991 B | 12. Mai | 1991 |
 | Finnland | 8. Juni | 1970 | 15. September | 1970<sup>a</sup> |
 |  | 17. Juli | 1975 | 21. Oktober | 1975<sup>b</sup> |
 | Frankreich | 2. Mai | 1975 | 12. August | 1975 |
@@ -692,7 +693,6 @@ Geltungsbereich am 4. Juli 2017
 | Marokko | 27. April | 1971 | 6. August | 1971 |
 | Mauretanien | 17. Juni | 1976 B | 21. September | 1976 |
 | Mauritius | 21. Juni | 1976 B | 24. September | 1976 |
-| Mazedonien | 23. Juli | 1993 N | 8. September | 1991 |
 | Mexiko | 21. April | 1976 B | 26. Juli | 1976 |
 | Moldau* | 3. Juni | 1993 N | 25. Dezember | 1991 |
 | Monaco | 27. Juni | 1975 | 4. Oktober | 1975 |
@@ -701,7 +701,7 @@ Geltungsbereich am 4. Juli 2017
 | Mosambik | 9. April | 1998 B | 9. Juli | 1998 |
 | Namibia | 29. Dezember | 2003 B | 1. Januar | 2004 |
 | Nepal | 22. März | 2001 B | 22. Juni | 2001 |
-| Neuseeland <sup>a</sup> | 14. März | 1984 B | 20. Juni | 1984 |
+| Neuseeland <sup>a</sup> <sup>b</sup> | 14. März | 1984 B | 20. Juni | 1984 |
 | Cook-Inseln <sup>a</sup> | 14. März | 1984 B | 20. Juni | 1984 |
 | Niue <sup>a</sup> | 14. März | 1984 B | 20. Juni | 1984 |
 | Tokelau <sup>a</sup> | 14. März | 1984 B | 20. Juni | 1984 |
@@ -712,6 +712,7 @@ Geltungsbereich am 4. Juli 2017
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 9. Oktober | 1974 | 10. Januar | 1975 |
 | Sint Maarten | 9. Oktober | 1974 | 10. Januar | 1975 |
 | Niger | 6. Dezember | 1974 | 6. März | 1975 |
+| Nordmazedonien | 23. Juli | 1993 N | 8. September | 1991 |
 | Norwegen | 8. März | 1974 | 13. Juni | 1974 |
 | Oman* | 14. April | 1999 B | 14. Juli | 1999 |
 | Österreich | 11. Mai | 1973 | 18. August | 1973 |
@@ -751,7 +752,6 @@ Geltungsbereich am 4. Juli 2017
 | Sudan | 16. Januar | 1984 B | 16. April | 1984 |
 | Suriname | 16. November | 1976 N | 25. November | 1975 |
 | Syrien | 13. September | 2002 B | 13. Dezember | 2002 |
-| Swasiland | 12. Februar | 1991 B | 12. Mai | 1991 |
 | Tadschikistan* | 14. Februar | 1994 N | 25. Dezember | 1991 |
 | Tansania <sup>a</sup> | 30. September | 1983 B | 30. Dezember | 1983 |
 | Thailand* | 2. Mai | 2008 B | 2. August | 2008 |
@@ -774,17 +774,14 @@ Geltungsbereich am 4. Juli 2017
 | Vereinigte Staaten* | 25. Mai | 1970 | 5. September | 1970<sup>a</sup> |
 |  | 22. Mai | 1973 | 25. August | 1974<sup>b</sup> |
 | Vereinigtes Königreich <sup>c</sup> | 26. Februar | 1969 | 26. April | 1970 |
+| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Guernsey | 13. August | 2020 | 13. November | 2020 |
 | Insel Man | 27. Juli | 1983 | 29. Oktober | 1983 |
+| Jersey | 13. August | 2020 | 13. November | 2020 |
 | Vietnam* <sup>f</sup> | 7. April | 1981 | 2. Juli | 1976 |
 | Zentralafrikanische Republik | 23. Mai | 1978 | 5. September | 1978 |
 | Zypern | 21. Dezember | 1983 B | 3. April | 1984 |
-| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Ratifikation der Art. 13–30. |  |  |  |  |
-| <sup>b</sup> Ratifikation der Art. 1–12. |  |  |  |  |
-| <sup>c</sup> In Anwendung von Art. 20.2)a) der Übereinkunft sind die Art. 1–12 für diesen Staat entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten <br>Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nachdem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen <br>Demokratischen Republik anerkennt oder nicht. Die Art. 13–30 der Übereinkunft sind für diesen Staat am 26. April 1970 in Kraft getreten. |  |  |  |  |
-| <sup>d</sup> Vom 16. Nov. 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>e</sup> Auf Grund einer Erklärung der Volksrepublik China vom 30. Nov. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
-| <sup>f</sup> Anwendungserklärung. |  |  |  |  |
+| * Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Ratifikation der Art. 13–30.<sup>b</sup> Ratifikation der Art. 1–12.<sup>c</sup> In Anwendung von Art. 20.2)a) der Übereinkunft sind die Art. 1–12 für diesen Staat entweder am 26. April 1970 (drei Monate nach der Hinterlegung der zehnten <br>Ratifikations- oder Beitrittsurkunde) oder aber am 19. Mai 1970 (drei Monate nach der Hinterlegung der elften Ratifikations- oder Beitrittsurkunde) in Kraft getreten, je nachdem er die seinerzeit von ihm bestrittene Gültigkeit des Beitrittes der Deutschen <br>Demokratischen Republik anerkennt oder nicht. Die Art. 13–30 der Übereinkunft sind für diesen Staat am 26. April 1970 in Kraft getreten.<sup>d</sup> Vom 16. Nov. 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>e</sup> Auf Grund einer Erklärung der Volksrepublik China vom 30. Nov. 1999 ist das Übereink. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.<sup>f</sup> Anwendungserklärung. |  |  |  |  |
 
 [^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung. Die Artikel der Übereinkunft sind mit Überschriften versehen worden, um die Benützung des Textes zu erleichtern; der Originaltext enthält keine Artikelüberschriften.
 [^2]: Art. 1 Ziff. 2 des BB vom 2. Dez. 1969 (AS 1970 600)

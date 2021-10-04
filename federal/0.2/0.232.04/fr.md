@@ -4,8 +4,8 @@ sr: "0.232.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/620_620_620"
 title: "Convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle, révisée à Stockholm le 14 juillet 1967"
 lang: "fr"
-version: "2017-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20170704/fr/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20170704-fr-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/620_620_620/20211005/fr/xml/fedlex-data-admin-ch-eli-cc-1970-620_620_620-20211005-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 RO **1970** 620; FF **1968** II 917
 
-Texte original*[^1]*
+Texte original[^1]
 
 Convention de Paris<br>pour la protection de la propriété industrielle revisée à Stockholm le 14 juillet 1967
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 26 janvier 1970
 
 Entrée en vigueur pour la Suisse le 26 avril 1970
 
-(Etat le 4 juillet 2017)
+(État le 5 octobre 2021)
 
 ###### Art. 1 [Constitution de l’Union; domaine de la propriété industrielle]
 
@@ -176,31 +176,31 @@ Les dessins et modèles industriels seront protégés dans tous les pays de l’
 
 3) Il ne sera pas fixé de délai pour réclamer la radiation ou l’interdiction d’usage des marques enregistrées ou utilisées de mauvaise foi.
 
-###### Art. 6<sup>ter</sup> [Marques: interdictions quant aux emblèmes d’Etat, signes officiels de contrôle et emblèmes d’organisations intergouvernementales]
+###### Art. 6<sup>ter</sup> [Marques: interdictions quant aux emblèmes d’État, signes officiels de contrôle et emblèmes d’organisations intergouvernementales]
 
-- 1) a) Les pays de l’Union conviennent de refuser ou d’invalider l’enregistrement et d’interdire, par des mesures appropriées, l’utilisation, à défaut d’autorisation des pouvoirs compétents, soit comme marque de fabrique ou de commerce, soit comme élément de ces marques, des armoiries, drapeaux et autres emblèmes d’Etat des pays de l’Union, signes et poinçons officiels de contrôle et de garantie adoptés par eux, ainsi que toute imitation au point de vue héraldique.
+- 1) a) Les pays de l’Union conviennent de refuser ou d’invalider l’enregistrement et d’interdire, par des mesures appropriées, l’utilisation, à défaut d’autorisation des pouvoirs compétents, soit comme marque de fabrique ou de commerce, soit comme élément de ces marques, des armoiries, drapeaux et autres emblèmes d’État des pays de l’Union, signes et poinçons officiels de contrôle et de garantie adoptés par eux, ainsi que toute imitation au point de vue héraldique.
 - b) Les dispositions figurant sous la let. a) ci-dessus s’appliquent également aux armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales dont un ou plusieurs pays de l’Union sont membres, à l’exception des armoiries, drapeaux et autres emblèmes, sigles ou dénominations qui ont déjà fait l’objet d’accords internationaux en vigueur destinés à assurer leur protection.
 - c) Aucun pays de l’Union ne pourra être tenu d’appliquer des dispositions figurant sous la let. b) ci-dessus au détriment des titulaires de droits acquis de bonne foi avant l’entrée en vigueur, dans ce pays, de la présente Convention. Les pays de l’Union ne sont pas tenus d’appliquer lesdites dispositions lorsque l’utilisation ou l’enregistrement visé sous la let. a) ci-dessus n’est pas de nature à suggérer, dans l’esprit du public, un lieu entre l’organisation en cause et les armoiries, drapeaux, emblèmes, sigles ou dénominations, ou si cette utilisation ou enregistrement n’est vraisemblablement pas de nature à abuser le public sur l’existence d’un lieu entre l’utilisateur et l’organisation.
 
 2) L’interdiction des signes et poinçons officiels de contrôle et de garantie s’appliquera seulement dans les cas où les marques qui les comprendront seront destinées à être utilisées sur des marchandises du même genre ou d’un genre similaire.
 
-- 3) a) Pour l’application de ces dispositions, les pays de l’Union conviennent de se communiquer réciproquement, par l’intermédiaire du Bureau international, la liste des emblèmes d’Etat, signes et poinçons officiels de contrôle et de garantie, qu’ils désirent ou désireront placer, d’une façon absolue ou dans certaines limites, sous la protection du présent article, ainsi que toutes modifications ultérieures apportées à cette liste. Chaque pays de l’Union mettra à la disposition du public, en temps utile, les listes notifiées.
-- Toutefois, cette notification n’est pas obligatoire en ce qui concerne les drapeaux des Etats.
+- 3) a) Pour l’application de ces dispositions, les pays de l’Union conviennent de se communiquer réciproquement, par l’intermédiaire du Bureau international, la liste des emblèmes d’État, signes et poinçons officiels de contrôle et de garantie, qu’ils désirent ou désireront placer, d’une façon absolue ou dans certaines limites, sous la protection du présent article, ainsi que toutes modifications ultérieures apportées à cette liste. Chaque pays de l’Union mettra à la disposition du public, en temps utile, les listes notifiées.
+- Toutefois, cette notification n’est pas obligatoire en ce qui concerne les drapeaux des États.
 - b) Les dispositions figurant sous la let. b) de l’al. 1) du présent article ne sont applicables qu’aux armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales que celles-ci communiqués aux pays de l’Union par l’intermédiaire du Bureau international.
 
 4) Tout pays de l’Union pourra, dans un délai de douze mois à partir de la réception de la notification, transmettre, par l’intermédiaire du Bureau international, au pays ou à l’organisation internationale intergouvernementale intéressés, ses objections éventuelles.
 
-5) Pour les drapeaux de l’Etat, les mesures prévues à l’al. 1) ci-dessus s’appliqueront seulement aux marques enregistrées après le 6 novembre 1925.
+5) Pour les drapeaux de l’État, les mesures prévues à l’al. 1) ci-dessus s’appliqueront seulement aux marques enregistrées après le 6 novembre 1925.
 
-6) Pour les emblèmes d’Etat autres que les drapeaux, pour les signes et poinçons officiels des pays de l’Union et pour les armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales, ces dispositions ne seront applicables qu’aux marques enregistrées plus de deux mois après réception de la notification prévue à l’al. 3) ci-dessus.
+6) Pour les emblèmes d’État autres que les drapeaux, pour les signes et poinçons officiels des pays de l’Union et pour les armoiries, drapeaux et autres emblèmes, sigles ou dénominations des organisations internationales intergouvernementales, ces dispositions ne seront applicables qu’aux marques enregistrées plus de deux mois après réception de la notification prévue à l’al. 3) ci-dessus.
 
-7) En cas de mauvaise foi, les pays auront la faculté de faire radier même les marques enregistrées avant le 6 novembre 1925 et comportant des emblèmes d’Etat, signes et poinçons.
+7) En cas de mauvaise foi, les pays auront la faculté de faire radier même les marques enregistrées avant le 6 novembre 1925 et comportant des emblèmes d’État, signes et poinçons.
 
-8) Les nationaux de chaque pays qui seraient autorisés à faire usage des emblèmes d’Etat, signes et poinçons de leur pays, pourront les utiliser, même s’il y avait similitude avec ceux d’un autre pays.
+8) Les nationaux de chaque pays qui seraient autorisés à faire usage des emblèmes d’État, signes et poinçons de leur pays, pourront les utiliser, même s’il y avait similitude avec ceux d’un autre pays.
 
-9) Les pays de l’Union s’engagent à interdire l’usage non autorisé, dans le commerce, des armoiries d’Etat des autres pays de l’Union, lorsque cet usage sera de nature à induire en erreur sur l’origine des produits.
+9) Les pays de l’Union s’engagent à interdire l’usage non autorisé, dans le commerce, des armoiries d’État des autres pays de l’Union, lorsque cet usage sera de nature à induire en erreur sur l’origine des produits.
 
-10) Les dispositions qui précèdent ne font pas obstacle à l’exercice, par les pays, de la faculté de refuser ou d’invalider, par application du ch. 3 de la let. B de l’art. 6<sup>quinquies</sup>, les marques contenant, sans autorisation, des armoiries, drapeaux et autres emblèmes d’Etat, ou des signes et poinçons officiels adoptés par un pays de l’Union, ainsi que des signes distinctifs des organisations internationales intergouvernementales mentionnés à l’al. 1) ci-dessus.
+10) Les dispositions qui précèdent ne font pas obstacle à l’exercice, par les pays, de la faculté de refuser ou d’invalider, par application du ch. 3 de la let. B de l’art. 6<sup>quinquies</sup>, les marques contenant, sans autorisation, des armoiries, drapeaux et autres emblèmes d’État, ou des signes et poinçons officiels adoptés par un pays de l’Union, ainsi que des signes distinctifs des organisations internationales intergouvernementales mentionnés à l’al. 1) ci-dessus.
 
 ###### Art. 6<sup>quater</sup> [Marques: transfert de la marque]
 
@@ -342,7 +342,7 @@ Le nom commercial sera protégé dans tous les pays de l’union sans obligation
 - d) Sous réserve de dispositions de l’art. 17.2), les décisions de l’Assemblée sont prises à la majorité des deux tiers de votes exprimés.
 - e) L’abstention n’est pas considérée comme un vote.
 - 5) a) Sous réserve du sous-alinéa b), un délégué ne peut voter qu’au nom d’un seul pays.
-- b) Les pays de l’Union visés à l’al. 3)b) s’efforcent, en règle générale, de se faire représenter aux sessions de l’Assemblée par leurs propres délégations. Toutefois, si, pour des raisons exceptionnelles, l’un desdits pays ne peut se faire représenter par sa propre délégation, il peut donner à la délégation d’un autre de ces pays le pouvoir de voter en son nom, étant entendu qu’une délégation ne peut voter par procuration que pour un seul pays. Tout pouvoir à cet effet doit faire l’objet d’un acte signé par le chef de l’Etat ou par le ministre compétent.
+- b) Les pays de l’Union visés à l’al. 3)b) s’efforcent, en règle générale, de se faire représenter aux sessions de l’Assemblée par leurs propres délégations. Toutefois, si, pour des raisons exceptionnelles, l’un desdits pays ne peut se faire représenter par sa propre délégation, il peut donner à la délégation d’un autre de ces pays le pouvoir de voter en son nom, étant entendu qu’une délégation ne peut voter par procuration que pour un seul pays. Tout pouvoir à cet effet doit faire l’objet d’un acte signé par le chef de l’État ou par le ministre compétent.
 
 6) Les pays de l’Union qui ne sont pas membres de l’Assemblée sont admis à ses réunions en qualité d’observateurs.
 
@@ -433,7 +433,7 @@ Le nom commercial sera protégé dans tous les pays de l’union sans obligation
   - Classe V 5
   - Classe VI 3
   - Classe VII 1
-- b) A moins qu’il ne l’ait fait précédemment, chaque pays indique, au moment du dépôt de son instrument de ratification ou d’adhésion, la classe dans laquelle il désire être rangé. Il peut changer de classe. S’il choisit une classe inférieure, le pays doit en faire part à l’Assemblée lors d’une de ses sessions ordinaires. Un tel changement prend effet au début de l’année civile suivant ladite session.
+- b) À moins qu’il ne l’ait fait précédemment, chaque pays indique, au moment du dépôt de son instrument de ratification ou d’adhésion, la classe dans laquelle il désire être rangé. Il peut changer de classe. S’il choisit une classe inférieure, le pays doit en faire part à l’Assemblée lors d’une de ses sessions ordinaires. Un tel changement prend effet au début de l’année civile suivant ladite session.
 - c) La contribution annuelle de chaque pays consiste en un montant dont le rapport à la somme totale des contributions annuelles au budget de l’Union de tous les pays est le même que le rapport entre le nombre des unités de la classe dans laquelle il est rangé et le nombre total des unités de l’ensemble des pays.
 - d) Les contributions sont dues au premier janvier de chaque année.
 - e) Un pays en retard dans le paiement de ses contributions ne peut exercer son droit de vote, dans aucun des organes de l’Union dont il est membre, si le montant de son arrière est égal ou supérieur à celui des contributions dont il est redevable pour les deux années complètes écoulées. Cependant, un tel pays peut être autorisé à conserver l’exercice de son droit de vote au sein dudit organe aussi longtemps que ce dernier estime que le retard résulte de circonstances exceptionnelles et inévitables.
@@ -460,7 +460,7 @@ Le nom commercial sera protégé dans tous les pays de l’union sans obligation
 
 1) La présente Convention sera soumise à des revisions en vue d’y introduire les améliorations de nature à perfectionner le système de l’Union.
 
-2) A cet effet, des conférences auront lieu, successivement, dans l’un des pays de l’Union, entre les délégués desdits pays.
+2) À cet effet, des conférences auront lieu, successivement, dans l’un des pays de l’Union, entre les délégués desdits pays.
 
 3) Les modifications des art. 13 à 17 sont régies par les dispositions de l’art. 17.
 
@@ -480,22 +480,22 @@ Il est entendu que les pays de l’Union se réservent le droit de prendre sépa
 - b) Les art. 13 à 17 entrent en vigueur, à l’égard des dix premiers pays de l’Union qui ont déposé des instruments de ratification ou d’adhésion sans faire une déclaration comme le permet l’al. 1)b)ii), trois mois après le dépôt du dixième de ces instruments de ratification ou d’adhésion.
 - c) Sous réserve de l’entrée en vigueur initiale, conformément aux dispositions des sous-alinéas a) et b), de chacun des deux groupes d’articles visés à l’al. 1)b)i) et ii), et sous réserve des dispositions de l’al. 1)b), les art. 1 à 17 entrent en vigueur à l’égard de tout pays de l’Union, autres que ceux visés aux sous-alinéas a) et b), qui dépose un instrument de ratification ou d’adhésion, ainsi qu’à l’égard de tout pays de l’Union qui dépose une déclaration en application de l’al. 1)c), trois mois après la date de la notification, par le Directeur général, d’un tel dépôt, à moins qu’une date postérieure n’ait été indiquée dans l’instrument ou la déclaration déposées. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 
-3) A l’égard de chaque pays de l’Union qui dépose un instrument de ratification ou d’adhésion, les art. 18 à 30 entrent en vigueur à la première date à laquelle l’un quelconque des groupes d’articles visés à l’al. 1)b) entre en vigueur à l’égard de ce pays conformément à l’al. 2)a), b), ou c).
+3) À l’égard de chaque pays de l’Union qui dépose un instrument de ratification ou d’adhésion, les art. 18 à 30 entrent en vigueur à la première date à laquelle l’un quelconque des groupes d’articles visés à l’al. 1)b) entre en vigueur à l’égard de ce pays conformément à l’al. 2)a), b), ou c).
 
 ###### Art. 21 [Adhésion par des pays étrangers à l’Union; entrée en vigueur]
 
 1) Tout pays étranger à l’Union peut adhérer au présent Acte et devenir, de ce fait, membre de l’Union. Les instruments d’adhésion sont déposés auprès du Directeur général.
 
 - 2) a)
-  A l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion un mois ou plus avant la date d’entrée en vigueur des dispositions du présent Acte, celui-ci entre en vigueur à la date à laquelle les dispositions sont entrées en vigueur pour la première fois en application de l’art. 20.2)a) ou b), à moins qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion; toutefois:
+  À l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion un mois ou plus avant la date d’entrée en vigueur des dispositions du présent Acte, celui-ci entre en vigueur à la date à laquelle les dispositions sont entrées en vigueur pour la première fois en application de l’art. 20.2)a) ou b), à moins qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion; toutefois:
   - i) si les art. 1 à 12 ne sont pas entrés en vigueur à cette date, un tel pays sera lié, durant la période intérimaire avant l’entrée en vigueur de ces dispositions, et en remplacement de celles-ci, par les art. 1 à 12 de l’Acte de Lisbonne[^10],
   - ii) si les art. 13 à 17 ne sont pas entrée en vigueur à cette date, un tel pays sera lié, durant la période intérimaire avant l’entrée en vigueur de ces dispositions, et en remplacement de celles-ci, par les art. 13 et 14, 3), 4) et 5) de l’Acte de Lisbonne.
 
 Si les pays indiquent une date postérieure dans son instrument d’adhésion, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 
-- b) A l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion à une date postérieure à l’entrée en vigueur d’un seul groupe d’articles du présent Acte ou à une date qui la précède de moins d’un mois, le présent Acte entre en vigueur, sous réserve de ce qui est prévu au sous-alinéa a), trois mois après la date à laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date postérieure n 1 ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
+- b) À l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion à une date postérieure à l’entrée en vigueur d’un seul groupe d’articles du présent Acte ou à une date qui la précède de moins d’un mois, le présent Acte entre en vigueur, sous réserve de ce qui est prévu au sous-alinéa a), trois mois après la date à laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date postérieure n 1 ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 
-3) A l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion après la date d’entrée en vigueur du présent Acte dans sa totalité, ou moins d’un mois avant cette date, le présent Acte entre en vigueur trois mois après la date à laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
+3) À l’égard de tout pays étranger à l’Union qui a déposé son instrument d’adhésion après la date d’entrée en vigueur du présent Acte dans sa totalité, ou moins d’un mois avant cette date, le présent Acte entre en vigueur trois mois après la date à laquelle son adhésion a été notifiée par le Directeur général, à moins qu’une date postérieure n’ait été indiquée dans l’instrument d’adhésion. Dans ce dernier cas, le présent Acte entre en vigueur à l’égard de ce pays à la date ainsi indiquée.
 
 ###### Art. 22 [Effet de la ratification ou de l’adhésion]
 
@@ -534,7 +534,7 @@ Après l’entrée en vigueur du présent Acte dans sa totalité, un pays ne peu
 
 1) Le présent Acte remplace, dans les rapports entre les pays auxquels il s’applique, et dans la mesure où il s’applique, la Convention de Paris du 20 mars 1883[^11] et les Actes de revision subséquents[^12].
 
-- 2) a) A l’égard des pays auxquels le présent Acte n’est pas applicable, ou n’est pas applicable dans sa totalité, mais auxquels l’Acte de Lisbonne du 31 octobre 1958[^13] est applicable, ce dernier reste en vigueur dans sa totalité ou dans la mesure où le présent Acte ne le remplace pas en vertu de l’al. 1).
+- 2) a) À l’égard des pays auxquels le présent Acte n’est pas applicable, ou n’est pas applicable dans sa totalité, mais auxquels l’Acte de Lisbonne du 31 octobre 1958[^13] est applicable, ce dernier reste en vigueur dans sa totalité ou dans la mesure où le présent Acte ne le remplace pas en vertu de l’al. 1).
 - b) De même, à l’égard des pays auxquels ni le présent Acte, ni les parties de celui-ci, ni l’Acte de Lisbonne ne sont applicables, l’Acte de Londres du 2 juin 1934[^14] reste en vigueur dans sa totalité, ou dans la mesure où le présent Acte ne le remplace pas en vertu de l’al. 1).
 - c) De même, à l’égard des pays auxquels ni le présent Acte, ni les parties de celui-ci, ni l’Acte de Lisbonne, ni l’Acte de Londres ne sont applicables, l’Acte de La Haye du 6 novembre 1925[^15] reste en vigueur dans sa totalité, ou dans la mesure où le présent Acte ne le remplace pas en vertu de l’al. 1).
 
@@ -580,9 +580,9 @@ Fait à Stockholm, le 14 juillet 1967.
 
 (Suivent les signatures)
 
-Champ d’application le 4 juillet 2017
+Champ d’application le 5 octobre 2021
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 14 février | 2017 A | 14 mai | 2017 |
 | Afrique du Sud* | 23 décembre | 1974 | 24 mars | 1975 |
@@ -596,7 +596,7 @@ Champ d’application le 4 juillet 2017
 | Argentine <sup>a</sup> | 8 juillet | 1980 A | 8 octobre | 1980 |
 | Arménie* | 17 mai | 1994 S | 25 décembre | 1991 |
 | Australie | 10 mai | 1972 A | 25 août | 1972<sup>a</sup> |
-|  | 26 jun | 1975 | 27 septembre | 1975<sup>b</sup> |
+|  | 26 juin | 1975 | 27 septembre | 1975<sup>b</sup> |
 | Autriche | 11 mai | 1973 | 18 août | 1973 |
 | Azerbaïdjan | 25 septembre | 1995 A | 25 décembre | 1995 |
 | Bahamas <sup>a</sup> | 7 décembre | 1976 A | 10 mars | 1977 |
@@ -637,23 +637,24 @@ Champ d’application le 4 juillet 2017
 | Croatie | 28 juillet | 1992 S | 8 octobre | 1991 |
 | Cuba* | 27 décembre | 1974 | 8 avril | 1975 |
 | Danemark <sup>c</sup> | 26 janvier | 1970 | 26 avril | 1970 |
-| [tab] Iles Féroé | 6 mai | 1971 | 6 août | 1971 |
+| Îles Féroé | 6 mai | 1971 | 6 août | 1971 |
 | Djibouti | 13 février | 2002 A | 13 mai | 2002 |
 | Dominique | 7 mai | 1999 A | 7 août | 1999 |
-| Egypte* | 3 décembre | 1974 A | 6 mars | 1975 |
+| Égypte* | 3 décembre | 1974 A | 6 mars | 1975 |
 | El Salvador | 18 novembre | 1993 A | 19 février | 1994 |
-| Emirats arabes unis | 19 juin | 1996 A | 19 septembre | 1996 |
-| Equateur* | 22 mars | 1999 A | 22 juin | 1999 |
+| Émirats arabes unis | 19 juin | 1996 A | 19 septembre | 1996 |
+| Équateur* | 22 mars | 1999 A | 22 juin | 1999 |
 | Espagne | 10 janvier | 1972 | 14 avril | 1972 |
 | Estonie | 24 mai | 1994 A | 24 août | 1994 |
-| Etats-Unis* | 25 mai | 1970 | 5 septembre | 1970<sup>a</sup> |
+| Eswatini | 12 février | 1991 A | 12 mai | 1991 |
+| États-Unis* | 25 mai | 1970 | 5 septembre | 1970<sup>a</sup> |
 |  | 22 mai | 1973 | 25 août | 1974<sup>b</sup> |
 | Finlande* | 8 juin | 1970 | 15 septembre | 1970<sup>a</sup> |
-|  | 17. juillet | 1975 | 21 octobre | 1975<sup>b</sup> |
+|  | 17 juillet | 1975 | 21 octobre | 1975<sup>b</sup> |
 | France | 2 mai | 1975 | 12 août | 1975 |
 | Guadeloupe | 2 mai | 1975 | 12 août | 1975 |
 | Guyana (française) | 2 mai | 1975 | 12 août | 1975 |
-| Iles de Wallis-et-Futuna | 2 mai | 1975 | 12 août | 1975 |
+| Îles de Wallis-et-Futuna | 2 mai | 1975 | 12 août | 1975 |
 | Martinique | 2 mai | 1975 | 12 août | 1975 |
 | Nouvelle-Calédonie | 2 mai | 1975 | 12 août | 1975 |
 | Polynésie française | 2 mai | 1975 | 12 août | 1975 |
@@ -701,7 +702,7 @@ Champ d’application le 4 juillet 2017
 | Liechtenstein | 21 février | 1972 | 25 mai | 1972 |
 | Lituanie | 21 février | 1994 A | 22 mai | 1994 |
 | Luxembourg | 19 décembre | 1974 | 24 mars | 1975 |
-| Macédoine | 23 juillet | 1993 S | 8 septembre | 1991 |
+| Macédoine du Nord | 23 juillet | 1993 S | 8 septembre | 1991 |
 | Madagascar | 3 janvier | 1972 | 10 avril | 1972 |
 | Malaisie | 23 juin | 1988 A | 1<sup>er</sup> janvier | 1989 |
 | Malawi | 11 mars | 1970 A | 25 juin | 1970 |
@@ -721,8 +722,8 @@ Champ d’application le 4 juillet 2017
 | Nicaragua* | 3 avril | 1996 A | 3 juillet | 1996 |
 | Niger | 6 décembre | 1974 | 6 mars | 1975 |
 | Norvège | 8 mars | 1974 | 13 juin | 1974 |
-| Nouvelle-Zélande <sup>a</sup> | 14 mars | 1984 A | 20 juin | 1984 |
-| Iles Cook <sup>a</sup> | 14 mars | 1984 A | 20 juin | 1984 |
+| Nouvelle-Zélande <sup>a b</sup> | 14 mars | 1984 A | 20 juin | 1984 |
+| Îles Cook <sup>a</sup> | 14 mars | 1984 A | 20 juin | 1984 |
 | Nioué <sup>a</sup> | 14 mars | 1984 A | 20 juin | 1984 |
 | Tokelau <sup>a</sup> | 14 mars | 1984 A | 20 juin | 1984 |
 | Oman* | 14 avril | 1999 A | 14 juillet | 1999 |
@@ -746,7 +747,10 @@ Champ d’application le 4 juillet 2017
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* <sup>c</sup> | 28 février | 1969 | 26 avril | 1970 |
 | Royaume-Uni <sup>c</sup> | 26 février | 1969 | 26 avril | 1970 |
-| Ile de Man | 27 juillet | 1983 | 29 octobre | 1983 |
+| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey | 13 août | 2020 | 13 novembre | 2020 |
+| Île de Man | 27 juillet | 1983 | 29 octobre | 1983 |
+| Jersey | 13 août | 2020 | 13 novembre | 2020 |
 | Russie* <sup>c</sup> | 4 décembre | 1968 | 26 avril | 1970 |
 | Rwanda | 3 novembre | 1983 A | 1<sup>er</sup> mars | 1984 |
 | Sainte-Lucie* | 9 mars | 1995 A | 9 juin | 1995 |
@@ -769,7 +773,6 @@ Champ d’application le 4 juillet 2017
 |  | 7 juillet | 1970 | 9 octobre | 1970<sup>b</sup> |
 | Suisse <sup>c</sup> | 26 janvier | 1970 | 26 avril | 1970 |
 | Suriname | 16 novembre | 1976 S | 25 novembre | 1975 |
-| Swaziland | 12 février | 1991 A | 12 mai | 1991 |
 | Syrie | 13 septembre | 2002 A | 13 décembre | 2002 |
 | Tadjikistan* | 14 février | 1994 S | 25 décembre | 1991 |
 | Tanzanie <sup>a</sup> | 30 septembre | 1983 A | 30 décembre | 1983 |
@@ -789,13 +792,7 @@ Champ d’application le 4 juillet 2017
 | Yémen* | 15 novembre | 2006 A | 15 février | 2007 |
 | Zambie <sup>a</sup> | 14 février | 1977 A | 14 mai | 1977 |
 | Zimbabwe | 29 septembre | 1981 A | 30 décembre | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Ratification des art. 13 à 30. |  |  |  |  |
-| <sup>b</sup> Ratification des art. 1 à 12. |  |  |  |  |
-| <sup>c</sup> En application de l’art. 20.2)a) de la convention, les art. 1 à 12 sont entrés en vigueur pour cet Etat, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de ratification ou d’adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième instrument de ratification ou d’adhésion), selon qu'il admet ou non la validité de l’adhésion de la République démocratique allemande qu'il avait contestée à l’époque. Les art. 1 à 13 de la convention sont entrés en vigueur pour cet Etat le 26 avril 1970. |  |  |  |  |
-| <sup>d</sup> Du 16 nov. 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>e</sup> En vertu d’une déclaration de la République populaire de Chine du 30 nov. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
-| <sup>f</sup> Déclaration d’application. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle (OMPI): www.wipo.int > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Ratification des art. 13 à 30.<sup>b</sup> Ratification des art. 1 à 12.<sup>c</sup> En application de l’art. 20.2)a) de la convention, les art. 1 à 12 sont entrés en vigueur pour cet État, soit le 26 avril 1970 (trois mois après le dépôt du dixième instrument de ratification ou d’adhésion, soit le 19 mai 1970 (trois mois après le dépôt du onzième instrument de ratification ou d’adhésion), selon qu’il admet ou non la validité de l’adhésion de la République démocratique allemande qu’il avait contestée à l’époque. Les art. 1 à 13 de la convention sont entrés en vigueur pour cet Etat le 26 avril 1970.<sup>d</sup> Du 16 nov. 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>e</sup> En vertu d’une déclaration de la République populaire de Chine du 30 nov. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999.<sup>f</sup> Déclaration d’application. |  |  |  |  |
 
 [^1]: Des titres ont été ajoutés aux articles de la Conv. afin d’en faciliter la lecture; le texte original ne contient pas de titres.
 [^2]: Art. 1 ch. 2 de l’AF du 2 déc. 1969 (RO 1970 601).
