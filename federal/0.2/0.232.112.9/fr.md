@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Arrangement de Nice concernant la classification internationale des produits et des services aux fins de l'enregistrement des marques, révisé à Genève le 13 mai 1977"
 lang: "fr"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20200713/fr/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20200713-fr-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20211005/fr/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20211005-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 22 janvier 1986
 
 Entré en vigueur pour la Suisse le 22 avril 1986
 
-(Etat le 13 juillet 2020)
+(Etat le 5 octobre 2021)
 
 ###### Art. 1 Constitution d’une Union particulière; adoption d’une classification internationale, définition et langues de la classification
 
@@ -251,13 +251,14 @@ Fait à Genève, le 13 mai 1977.
 
 (Suivent les signatures)
 
-Champ d’application 13 juillet 2020
+Champ d’application le 5 octobre 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 19 juin | 2003 A | 19 septembre | 2003 |
 | Allemagne | 28 septembre | 1981 | 12 janvier | 1982 |
 | Antigua-et-Barbuda | 25 mars | 2019 A | 25 juin | 2019 |
+| Arabie Saoudite | 22 avril | 2021 A | 22 juillet | 2021 |
 | Argentine | 24 octobre | 2007 A | 24 janvier | 2008 |
 | Arménie | 6 décembre | 2004 A | 6 mars | 2005 |
 | Australie | 4 janvier | 1978 | 6 février | 1979 |
@@ -295,6 +296,7 @@ Champ d’application 13 juillet 2020
 | Iran | 12 avril | 2018 A | 12 juillet | 2018 |
 | Irlande | 31 octobre | 1978 | 6 février | 1979 |
 | Islande | 23 décembre | 1994 A | 9 avril | 1995 |
+| Israël | 25 juin | 2021 A | 25 septembre | 2021 |
 | Italie | 18 novembre | 1982 | 19 février | 1983 |
 | Jamaïque | 7 novembre | 2005 A | 7 février | 2006 |
 | Japon | 17 novembre | 1989 A | 20 février | 1990 |
@@ -317,6 +319,7 @@ Champ d’application 13 juillet 2020
 | Norvège | 6 avril | 1981 | 7 juillet | 1981 |
 | Nouvelle-Zélande <sup>a</sup> | 16 juillet | 2013 A | 16 octobre | 2013 |
 | Ouzbékistan | 12 octobre | 2001 A | 12 janvier | 2002 |
+| Paraguay | 31 mai | 2021 A | 31 août | 2021 |
 | Pays-Bas | 11 mai | 1979 | 15 août | 1979 |
 | [tab]Aruba | 2 février | 1994 | 28 février | 1994 |
 | Pologne | 4 décembre | 1996 A | 4 mars | 1997 |
@@ -324,6 +327,9 @@ Champ d’application 13 juillet 2020
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 31 mars | 1998 A | 30 juin | 1998 |
 | Royaume-Uni | 30 mars | 1979 | 3 juillet | 1979 |
+| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey | 23 décembre | 2020 | 23 mars | 2021 |
+| Île de Man | 23 décembre | 2020 | 23 mars | 2021 |
 | Russie | 23 septembre | 1987 | 30 décembre | 1987 |
 | Saint-Kitts-et-Nevis | 27 juillet | 2005 A | 27 octobre | 2005 |
 | Sainte-Lucie | 18 décembre | 2000 A | 18 mars | 2001 |
