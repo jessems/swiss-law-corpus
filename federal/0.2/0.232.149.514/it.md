@@ -4,8 +4,8 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Trattato del 22 dicembre 1978 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla protezione conferita dai brevetti d'invenzione (Trattato sui brevetti) (con All.)"
 lang: "it"
-version: "2021-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20210420/it/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20210420-it-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20211005/it/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20211005-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Trattato tra la Confederazione Svizzera<br>e il Principato del Liechtenstein <br
 
 (Trattato sui brevetti)
 
-Conchiuso il 22 dicembre 1978
+Conchiuso il 22 dicembre 1978<br>Approvato dall’Assemblea federale il 4 dicembre 1979[^1]<br>Strumenti di ratificazione scambiati il 24 gennaio 1980<br>Entrato in vigore il 1° aprile 1980
 
-Approvato dall’Assemblea federale il 4 dicembre 1979[^1]
-
-Strumenti di ratificazione scambiati il 24 gennaio 1980
-
-Entrato in vigore il 1° aprile 1980
-
-(Stato 20 aprile 2021)
+(Stato 5 ottobre 2021)
 
 Il Consiglio federale svizzero <br>e <br>Sua Altezza il Principe regnante del Liechtenstein,
 
@@ -203,11 +197,9 @@ Fatto a Vaduz, in doppio esemplare in lingua tedesca, il 22 dicembre 1978.
 
 Allegati
 
-# Elenco
-
-| **Allegato I** | – Elenco degli atti normativi federali applicabili al Principato <br>del Liechtenstein |
+| Allegato I | – Elenco degli atti normativi federali applicabili al Principato del Liechtenstein |
 |---|---|
-| **Allegato** **II** | – Elenco dei trattati internazionali applicabili al Principato <br>del Liechtenstein |
+| Allegato II | – Elenco dei trattati internazionali applicabili al Principato del Liechtenstein |
 
 [^1]: RU 1980 285; FF 1979 II 261 RU 1980 284
 [^2]: RS 0.631.112.514
