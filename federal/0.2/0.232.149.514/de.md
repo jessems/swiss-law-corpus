@@ -4,8 +4,8 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Vertrag vom 22. Dezember 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Schutz der Erfindungspatente (Patentschutzvertrag) (mit Anlagen)"
 lang: "de"
-version: "2021-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20210420/de/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20210420-de-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20211005/de/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20211005-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Vertrag zwischen der Schweizerischen <br>Eidgenossenschaft und dem Fürstentum L
 
 Abgeschlossen am 22. Dezember 1978 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1979[^1] <br>Ratifikationsurkunden ausgetauscht am 24. Januar 1980 <br>In Kraft getreten am 1. April 1980
 
-(Stand am 20. April 2021)
+(Stand am 5. Oktober 2021)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
@@ -199,10 +199,9 @@ Geschehen in Vaduz in doppelter Ausfertigung in deutscher Sprache am 22. Dezembe
 
 Anlagen
 
-| **Anlage I** | – Liste der bundesrechtlichen Erlasse, |
+| Anlage I | – Liste der bundesrechtlichen Erlasse, |
 |---|---|
-| **Anlage II** | – Liste der Staatsverträge, |
-| [tab] | die im Fürstentum Liechtenstein anwendbar sind. |
+| Anlage II | – Liste der Staatsverträge, <br>die im Fürstentum Liechtenstein anwendbar sind. |
 
 [^1]: AS 1980 283
 [^2]: SR 0.631.112.514
