@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.)"
 short: "WPPT"
 lang: "de"
-version: "2019-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20190627/de/xml/fedlex-data-admin-ch-eli-cc-2008-359-20190627-de-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20211005/de/xml/fedlex-data-admin-ch-eli-cc-2008-359-20211005-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 27. Juni 2019)
+(Stand am 5. Oktober 2021)
 
 Die Vertragsparteien,
 
@@ -304,10 +304,11 @@ Zu Art. 19
 
 Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt *mutatis muta**n**dis* ebenfalls für Artikel 19 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Vertrags über Darbietungen und Tonträger.
 
-Geltungsbereich am 27. Juni 2019
+Geltungsbereich am 5. Oktober 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 9. November | 2020 B | 9. Februar | 2021 |
 | Albanien | 17. Mai | 2001 B | 20. Mai | 2002 |
 | Algerien | 31. Oktober | 2013 B | 31. Januar | 2014 |
 | Argentinien | 19. November | 1999 | 20. Mai | 2002 |
@@ -315,6 +316,7 @@ Geltungsbereich am 27. Juni 2019
 | Aserbaidschan | 11. Januar | 2006 B | 11. April | 2006 |
 | Australien* | 26. April | 2007 B | 26. Juli | 2007 |
 | Bahrain | 15. September | 2005 B | 15. Dezember | 2005 |
+| Barbados | 13. September | 2019 B | 13. Dezember | 2019 |
 | Belarus | 15. Juli | 1998 | 20. Mai | 2002 |
 | Belgien* | 30. Mai | 2006 | 30. August | 2006 |
 | Belize | 9. November | 2018 B | 9. Februar | 2019 |
@@ -357,7 +359,9 @@ Geltungsbereich am 27. Juni 2019
 | Kasachstan | 12. August | 2004 | 12. November | 2004 |
 | Katar | 28. Juli | 2005 B | 28. Oktober | 2005 |
 | Kirgisistan | 15. Mai | 2002 B | 15. August | 2002 |
+| Kiribati | 22. März | 2021 B | 22. Juni | 2021 |
 | Kolumbien | 29. November | 2000 | 20. Mai | 2002 |
+| Komoren | 25. Januar | 2021 B | 25. April | 2021 |
 | Korea (Süd-)* | 18. Dezember | 2008 B | 18. März | 2009 |
 | Kroatien | 3. Juli | 2000 | 20. Mai | 2002 |
 | Lettland | 22. März | 2000 B | 20. Mai | 2002 |
@@ -389,6 +393,8 @@ Geltungsbereich am 27. Juni 2019
 | Portugal | 14. Dezember | 2009 | 14. März | 2010 |
 | Rumänien | 1. Februar | 2001 | 20. Mai | 2002 |
 | Russland* | 5. November | 2008 B | 5. Februar | 2009 |
+| San Marino | 2. Juni | 2020 B | 2. September | 2020 |
+| São Tomé und Príncipe | 27. Januar | 2020 B | 27. April | 2020 |
 | Schweden* | 14. Dezember | 2009 | 14. März | 2010 |
 | Schweiz* | 31. März | 2008 | 1. Juli | 2008 |
 | Senegal | 18. Februar | 2002 | 20. Mai | 2002 |
@@ -408,9 +414,12 @@ Geltungsbereich am 27. Juni 2019
 | Ungarn | 27. November | 1998 | 20. Mai | 2002 |
 | Uruguay | 28. Mai | 2008 | 28. August | 2008 |
 | Usbekistan | 17. April | 2019 B | 17. Juli | 2019 |
+| Vanuatu | 2. Mai | 2020 B | 2. August | 2020 |
 | Vereinigte Arabische Emirate | 9. März | 2005 B | 9. Juni | 2005 |
 | Vereinigte Staaten | 14. September | 1999 | 20. Mai | 2002 |
 | Vereinigtes Königreich | 14. Dezember | 2009 | 14. März | 2010 |
+| Guernsey | 1. Januar | 2021 | 1. Januar | 2021 |
+| Insel Man | 1. Januar | 2021 | 1. Januar | 2021 |
 | Zypern | 2. September | 2005 B | 2. Dezember | 2005 |
 | * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Dieser Vertag gilt nicht für Macau. |  |  |  |  |

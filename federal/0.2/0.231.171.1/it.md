@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Trattato OMPI del 20 dicembre 1996 sulle interpretazioni ed esecuzioni e sui fonogrammi (WPPT) (con dich.)"
 short: "WPPT"
 lang: "it"
-version: "2019-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20190627/it/xml/fedlex-data-admin-ch-eli-cc-2008-359-20190627-it-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20211005/it/xml/fedlex-data-admin-ch-eli-cc-2008-359-20211005-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 27 giugno 2019)
+(Stato 5 ottobre 2021)
 
 Le Parti contraenti,
 
@@ -304,20 +304,22 @@ In merito all’art. 19
 
 La dichiarazione concordata in merito all’articolo 12 (Obblighi in materia di informazioni sulla gestione dei diritti) del trattato OMPI sul diritto d’autore si applica, in quanto compatibile, anche all’articolo 19 (Obblighi in materia di informazioni sulla gestione dei diritti) del presente trattato.
 
-Campo d’applicazione il 27 giugno 2019
+Campo d’applicazione il 5 ottobre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 9 novembre | 2020 A | 9 febbraio | 2021 |
 | Albania | 17 maggio | 2001 A | 20 maggio | 2002 |
 | Algeria | 31 ottobre | 2013 A | 31 gennaio | 2014 |
 | Argentina | 19 novembre | 1999 | 20 maggio | 2002 |
 | Armenia | 6 dicembre | 2004 A | 6 marzo | 2005 |
-| Australia<sup>*</sup> | 26 aprile | 2007 A | 26 luglio | 2007 |
+| Australia* | 26 aprile | 2007 A | 26 luglio | 2007 |
 | Austria | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Azerbaigian | 11 gennaio | 2006 A | 11 aprile | 2006 |
 | Bahrein | 15 settembre | 2005 A | 15 dicembre | 2005 |
+| Barbados | 13 settembre | 2019 A | 13 dicembre | 2019 |
 | Belarus | 15 luglio | 1998 | 20 maggio | 2002 |
-| Belgio<sup>*</sup> | 30 maggio | 2006 | 30 agosto | 2006 |
+| Belgio* | 30 maggio | 2006 | 30 agosto | 2006 |
 | Belize | 9 novembre | 2018 A | 9 febbraio | 2019 |
 | Benin | 16 gennaio | 2006 A | 16 aprile | 2006 |
 | Bosnia ed Erzegovina | 25 agosto | 2009 A | 25 novembre | 2009 |
@@ -328,30 +330,31 @@ Campo d’applicazione il 27 giugno 2019
 | Canada | 13 maggio | 2014 | 13 agosto | 2014 |
 | Capo Verde | 22 febbraio | 2019 A | 22 maggio | 2019 |
 | Ceca, Repubblica | 10 ottobre | 2001 A | 20 maggio | 2002 |
-| Cile<sup>*</sup> | 11 aprile | 2001 | 20 maggio | 2002 |
-| Cina<sup>*</sup> <sup>a</sup> | 9 marzo | 2007 A | 9 giugno | 2007 |
+| Cile* | 11 aprile | 2001 | 20 maggio | 2002 |
+| Cina* <sup>a</sup> | 9 marzo | 2007 A | 9 giugno | 2007 |
 | Hong Kong | 23 settembre | 2008 | 1° ottobre | 2008 |
 | Cipro | 2 settembre | 2005 A | 2 dicembre | 2005 |
 | Colombia | 29 novembre | 2000 | 20 maggio | 2002 |
+| Comore | 25 gennaio | 2021 A | 25 aprile | 2021 |
 | Cook, Isole | 19 marzo | 2019 A | 19 giugno | 2019 |
-| Corea del Sud<sup>*</sup> | 18 dicembre | 2008 A | 18 marzo | 2009 |
-| Costa Rica<sup>*</sup> | 23 maggio | 2000 | 20 maggio | 2002 |
+| Corea del Sud* | 18 dicembre | 2008 A | 18 marzo | 2009 |
+| Costa Rica* | 23 maggio | 2000 | 20 maggio | 2002 |
 | Croazia | 3 luglio | 2000 | 20 maggio | 2002 |
-| Danimarca<sup>*</sup> | 12 marzo | 2009 | 14 marzo | 2010 |
+| Danimarca* | 12 marzo | 2009 | 14 marzo | 2010 |
 | Dominicana, Repubblica | 10 ottobre | 2005 A | 10 gennaio | 2006 |
 | Ecuador | 21 giugno | 2000 | 20 maggio | 2002 |
 | El Salvador | 20 ottobre | 1998 A | 20 maggio | 2002 |
 | Emirati Arabi Uniti | 9 marzo | 2005 A | 9 giugno | 2005 |
 | Estonia | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Filippine | 4 luglio | 2002 A | 4 ottobre | 2002 |
-| Finlandia<sup>*</sup> | 14 dicembre | 2009 | 14 marzo | 2010 |
-| Francia<sup>*</sup> | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Finlandia* | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Francia* | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Gabon | 6 dicembre | 2001 A | 20 maggio | 2002 |
 | Georgia | 4 luglio | 2001 A | 20 maggio | 2002 |
-| Germania<sup>*</sup> | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Germania* | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Ghana | 16 novembre | 2012 | 16 febbraio | 2013 |
 | Giamaica | 12 marzo | 2002 A | 12 giugno | 2002 |
-| Giappone<sup>*</sup> | 9 luglio | 2002 A | 9 ottobre | 2002 |
+| Giappone* | 9 luglio | 2002 A | 9 ottobre | 2002 |
 | Giordania | 24 febbraio | 2004 A | 24 maggio | 2004 |
 | Grecia | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Guatemala | 8 ottobre | 2002 A | 8 gennaio | 2003 |
@@ -363,11 +366,12 @@ Campo d’applicazione il 27 giugno 2019
 | Italia | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Kazakstan | 12 agosto | 2004 | 12 novembre | 2004 |
 | Kirghizistan | 15 maggio | 2002 A | 15 agosto | 2002 |
+| Kiribati | 22 marzo | 2021 A | 22 giugno | 2021 |
 | Lettonia | 22 marzo | 2000 A | 20 maggio | 2002 |
 | Liechtenstein | 30 gennaio | 2007 A | 30 aprile | 2007 |
 | Lituania | 26 gennaio | 2001 A | 20 maggio | 2002 |
 | Lussemburgo | 14 dicembre | 2009 | 14 marzo | 2010 |
-| Macedonia del Nord<sup>*</sup> | 20 dicembre | 2004 A | 20 marzo | 2005 |
+| Macedonia del Nord* | 20 dicembre | 2004 A | 20 marzo | 2005 |
 | Madagascar | 24 novembre | 2014 A | 24 febbraio | 2015 |
 | Malaysia | 27 settembre | 2012 A | 27 dicembre | 2012 |
 | Mali | 22 ottobre | 2001 A | 20 maggio | 2002 |
@@ -390,19 +394,23 @@ Campo d’applicazione il 27 giugno 2019
 | Portogallo | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Qatar | 28 luglio | 2005 A | 28 ottobre | 2005 |
 | Regno Unito | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Guernesey | 1° gennaio | 2021 | 1° gennaio | 2021 |
+| Man, Isola di | 1° gennaio | 2021 | 1° gennaio | 2021 |
 | Romania | 1° febbraio | 2001 | 20 maggio | 2002 |
-| Russia<sup>*</sup> | 5 novembre | 2008 A | 5 febbraio | 2009 |
+| Russia* | 5 novembre | 2008 A | 5 febbraio | 2009 |
 | Saint Lucia | 24 novembre | 1999 A | 20 maggio | 2002 |
 | Saint Vincent e Grenadine | 12 novembre | 2010 A | 12 febbraio | 2011 |
+| San Marino | 2 giugno | 2020 A | 2 settembre | 2020 |
+| São Tomé e Príncipe | 27 gennaio | 2020 A | 27 aprile | 2020 |
 | Senegal | 18 febbraio | 2002 | 20 maggio | 2002 |
 | Serbia | 13 marzo | 2003 A | 13 giugno | 2003 |
-| Singapore<sup>*</sup> | 17 gennaio | 2005 A | 17 aprile | 2005 |
+| Singapore* | 17 gennaio | 2005 A | 17 aprile | 2005 |
 | Slovacchia | 14 gennaio | 2000 | 20 maggio | 2002 |
 | Slovenia | 19 novembre | 1999 | 20 maggio | 2002 |
 | Spagna | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Stati Uniti | 14 settembre | 1999 | 20 maggio | 2002 |
-| Svezia<sup>*</sup> | 14 dicembre | 2009 | 14 marzo | 2010 |
-| Svizzera<sup>*</sup> | 31 marzo | 2008 | 1° luglio | 2008 |
+| Svezia* | 14 dicembre | 2009 | 14 marzo | 2010 |
+| Svizzera* | 31 marzo | 2008 | 1° luglio | 2008 |
 | Tagikistan | 24 maggio | 2011 A | 24 agosto | 2011 |
 | Togo | 21 febbraio | 2003 | 21 maggio | 2003 |
 | Trinidad e Tobago | 28 agosto | 2008 A | 28 novembre | 2008 |
@@ -412,6 +420,7 @@ Campo d’applicazione il 27 giugno 2019
 | Unione europea | 14 dicembre | 2009 | 14 marzo | 2010 |
 | Uruguay | 28 maggio | 2008 | 28 agosto | 2008 |
 | Uzbekistan | 17 aprile | 2019 A | 17 luglio | 2019 |
+| Vanuatu | 2 maggio | 2020 A | 2 agosto | 2020 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.<br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup>Il Trattato non si applica a Macao. |  |  |  |  |
 
