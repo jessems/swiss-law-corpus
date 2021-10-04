@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Vertrag vom 29. März 1923 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (mit Schlussprotokoll und Anhängen)"
 lang: "de"
-version: "2021-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20210420/de/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20210420-de-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20211005/de/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20211005-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag <br>zwischen der Schweiz und Liechtenstein <br>über den Anschluss des F
 
 Abgeschlossen am 29. März 1923 <br>Von der Bundesversammlung genehmigt am 21. Dezember 1923[^1] <br>Ratifikationsurkunden ausgetauscht am 28. Dezember 1923 <br>In Kraft getreten am 1. Januar 1924
 
-(Stand am 20. April 2021) (Stand am 20. April 2021)
+(Stand am 5. Oktober 2021) (Stand am 5. Oktober 2021)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der regierende Fürst von Liechtenstein,
 
@@ -342,8 +342,7 @@ Anlagen
 
 | **Anlage I** | – Liste der bundesrechtlichen Erlasse, |
 |---|---|
-| **Anlage II** | – Liste der Staatsverträge, |
-|  | die im Fürstentum Liechtenstein anwendbar sind. |
+| **Anlage II** | – Liste der Staatsverträge, die im Fürstentum Liechtenstein anwendbar sind. |
 
 [^1]: AS 39 550
 [^2]: Eingefügt durch Art. 1 des Vertrages vom 26. Nov. 1990, von der BVers genehmigt am 21. Juni 1991 und in Kraft seit 28. Aug. 1991 (AS 1991 2212 2211; BBl 1991 I 597).
@@ -362,4 +361,4 @@ Anlagen
 [^15]: Fassung gemäss Art. 1 des Vertrages vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 und in Kraft seit 1. Mai 1995 (AS 1995 3825 3813; BBl 1994 V 661).
 [^16]: SR 641.10
 [^17]: Aufgehoben durch Notenaustausch vom 29. Juni 2009/10. Dez. 2010, in Kraft seit 10. Dez. 2010 (AS 2010 6409).
-[^18]: [BS 9 273; AS 1948 731, 1949 II 1058, 1950 II 1523, 1952 10, 1954 252, 1955 32 Art. 6 Abs. 2, 1959 2178 Art. 7 Abs. 2 Ziff. 2, 1961 399, 1964 142. AS 1967 2042 Art. 62.6 Abs. 1]. Siehe heute die Tierseuchenverordnung vom 27. Juni 1995 (SR 916.401).
+[^18]: [BS 9 273; AS 1948 731; 1949 II 1058; 1950 II 1523; 1952 10; 1954 252; 1955 32 Art. 6 Abs. 2; 1959 2178 Art. 7 Abs. 2 Ziff. 2; 1961 399; 1964 142. AS 1967 2042 Art. 62.6 Abs. 1]. Siehe heute die Tierseuchenverordnung vom 27. Juni 1995 (SR 916.401).

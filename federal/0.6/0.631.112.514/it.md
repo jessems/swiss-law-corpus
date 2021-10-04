@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Trattato di unione doganale conchiuso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale e allegati)"
 lang: "it"
-version: "2021-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20210420/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20210420-it-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20211005/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20211005-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Istrumenti di ratificazione scambiati il 28 dicembre 1923
 
 Entrato in vigore il 1° gennaio 1924
 
-(Stato 20 aprile 2021)
+(Stato 5 ottobre 2021)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza il Principe regnante di Liechtenstein,
 
