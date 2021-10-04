@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Abkommen von Nizza über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken, revidiert in Genf am 13. Mai 1977"
 lang: "de"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20200713/de/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20200713-de-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20211005/de/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20211005-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen von Nizza <br>über die internationale Klassifikation von Waren <br>und
 
 Abgeschlossen in Genf am 13. Mai 1977 <br>Von der Bundesversammlung genehmigt am 16. September 1985[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1986 <br>In Kraft getreten für die Schweiz am 22. April 1986
 
-(Stand am 13. Juli 2020)
+(Stand am 5. Oktober 2021)
 
 ###### Art. 1 Bildung eines besonderen Verbandes; <br>Annahme einer internationalen Klassifikation, <br>Begriffsbestimmung und Sprachen der Klassifikation
 
@@ -246,7 +246,7 @@ Geschehen in Genf am 13. Mai 1977.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 13. Juli 2020
+Geltungsbereich am 5. Oktober 2021
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -281,6 +281,7 @@ Geltungsbereich am 13. Juli 2020
 | Iran | 12. April | 2018 B | 12. Juli | 2018 |
 | Irland | 31. Oktober | 1978 | 6. Februar | 1979 |
 | Island | 23. Dezember | 1994 B | 9. April | 1995 |
+| Israel | 25. Juni | 2021 B | 25. September | 2021 |
 | Italien | 18. November | 1982 | 19. Februar | 1983 |
 | Jamaika | 7. November | 2005 B | 7. Februar | 2006 |
 | Japan | 17. November | 1989 B | 20. Februar | 1990 |
@@ -310,10 +311,12 @@ Geltungsbereich am 13. Juli 2020
 | Nordmazedonien | 23. Juli | 1993 | 8. September | 1991 |
 | Norwegen | 6. April | 1981 | 7. Juli | 1981 |
 | Österreich | 19. Mai | 1982 | 21. August | 1982 |
+| Paraguay | 31. Mai | 2021 B | 31. August | 2021 |
 | Polen | 4. Dezember | 1996 B | 4. März | 1997 |
 | Portugal | 30. April | 1982 | 30. Juli | 1982 |
 | Rumänien | 31. März | 1998 B | 30. Juni | 1998 |
 | Russland | 23. September | 1987 | 30. Dezember | 1987 |
+| Saudi-Arabien | 22. April | 2021 B | 22. Juli | 2021 |
 | Schweden | 6. November | 1978 | 6. Februar | 1979 |
 | Schweiz | 22. Januar | 1986 | 22. April | 1986 |
 | Serbien | 17. September | 2010 B | 17. Dezember | 2010 |
@@ -337,6 +340,9 @@ Geltungsbereich am 13. Juli 2020
 | Usbekistan | 12. Oktober | 2001 B | 12. Januar | 2002 |
 | Vereinigte Staaten | 29. November | 1983 | 29. Februar | 1984 |
 | Vereinigtes Königreich | 30. März | 1979 | 3. Juli | 1979 |
+| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Guernsey | 23. Dezember | 2020 | 23. März | 2021 |
+| Insel Man | 23. Dezember | 2020 | 23. März | 2021 |
 | <sup>a</sup>Das Abkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 1986 531

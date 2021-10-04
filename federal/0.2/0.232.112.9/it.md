@@ -4,8 +4,8 @@ sr: "0.232.112.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/532_532_532"
 title: "Accordo di Nizza sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi, riveduto a Ginevra il 13 maggio 1977"
 lang: "it"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20200713/it/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20200713-it-xml-1.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/532_532_532/20211005/it/xml/fedlex-data-admin-ch-eli-cc-1986-532_532_532-20211005-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Accordo di Nizza<br>sulla classificazione internazionale<br>dei prodotti e dei s
 
 Concluso a Ginevra il 13 maggio 1977<br>Approvato dall’Assemblea federale il 16 settembre 1985[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera il 22 gennaio 1986<br>Entrato in vigore per la Svizzera il 22 aprile 1986
 
-(Stato 13 luglio 2020)
+(Stato 5 ottobre 2021)
 
 ###### Art. 1 Costituzione di una Unione particolare;<br>adozione di una classificazione internazionale;<br>definizione e lingue della classificazione
 
@@ -244,12 +244,13 @@ Fatto a Ginevra il 13 maggio 1977.
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 luglio 2020
+Campo d’applicazione il 5 ottobre 2021
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 giugno | 2003 A | 19 settembre | 2003 |
 | Antigua e Barbuda | 25 marzo | 2019 A | 25 giugno | 2019 |
+| Arabia Saudita | 22 aprile | 2021 A | 22 luglio | 2021 |
 | Argentina | 24 ottobre | 2007 A | 24 gennaio | 2008 |
 | Armenia | 6 dicembre | 2004 A | 6 marzo | 2005 |
 | Australia | 4 gennaio | 1978 | 6 febbraio | 1979 |
@@ -289,6 +290,7 @@ Campo d’applicazione il 13 luglio 2020
 | Iran | 12 aprile | 2018 A | 12 luglio | 2018 |
 | Irlanda | 31 ottobre | 1978 | 6 febbraio | 1979 |
 | Islanda | 23 dicembre | 1994 A | 9 aprile | 1995 |
+| Israele | 25 giugno | 2021 A | 25 settembre | 2021 |
 | Italia | 18 novembre | 1982 | 19 febbraio | 1983 |
 | Kazakstan | 24 gennaio | 2002 A | 24 aprile | 2002 |
 | Kirghizistan | 10 settembre | 1998 A | 10 dicembre | 1998 |
@@ -309,9 +311,13 @@ Campo d’applicazione il 13 luglio 2020
 | Nuova Zelanda <sup>a</sup> | 16 luglio | 2013 A | 16 ottobre | 2013 |
 | Paesi Bassi | 11 maggio | 1979 | 15 agosto | 1979 |
 | Aruba | 2 febbraio | 1994 | 28 febbraio | 1994 |
+| Paraguay | 31 maggio | 2021 A | 31 agosto | 2021 |
 | Polonia | 4 dicembre | 1996 A | 4 marzo | 1997 |
 | Portogallo | 30 aprile | 1982 | 30 luglio | 1982 |
 | Regno Unito | 30 marzo | 1979 | 3 luglio | 1979 |
+| Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Guernesey | 23 dicembre | 2020 | 23 marzo | 2021 |
+| Man, Isola di | 23 dicembre | 2020 | 23 marzo | 2021 |
 | Romania | 31 marzo | 1998 A | 30 giugno | 1998 |
 | Russia | 23 settembre | 1987 | 30 dicembre | 1987 |
 | Saint Kitts e Nevis | 27 luglio | 2005 A | 27 ottobre | 2005 |
@@ -335,9 +341,7 @@ Campo d’applicazione il 13 luglio 2020
 | Ungheria | 19 maggio | 1982 | 21 agosto | 1982 |
 | Uruguay | 19 ottobre | 1999 A | 19 gennaio | 2000 |
 | Uzbekistan | 12 ottobre | 2001 A | 12 gennaio | 2002 |
-| <sup>a</sup> | L’Acc. non si applica a Tokelau. |  |  |  |
-
-- [tab]
+| <sup>a</sup> L’Acc. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: RU 1986 532; FF 1985 I 481 RU 1986 531
 [^2]: RS 0.230
