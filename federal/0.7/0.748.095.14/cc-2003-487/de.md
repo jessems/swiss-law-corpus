@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Notenaustausch vom 27. Januar 2003 zwischen der Schweiz und Liechtenstein betreffend die Zusammenarbeit der schweizerischen und der liechtensteinischen Behörden im Bereich der Zivilluftfahrt (mit Anlagen)"
 lang: "de"
-version: "2021-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20210420/de/xml/fedlex-data-admin-ch-eli-cc-2003-487-20210420-de-xml-4.xml"
+version: "2021-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20211005/de/xml/fedlex-data-admin-ch-eli-cc-2003-487-20211005-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Notenaustausch vom 27. Januar 2003<br>zwischen der Schweiz und Liechtenstein bet
 
 In Kraft getreten am 27. Januar 2003
 
-(Stand am 20. April 2021)
+(Stand am 5. Oktober 2021)
 
 Originaltext
 
@@ -31,7 +31,7 @@ Die Botschaft des Fürstentums Liechtenstein entbietet dem Eidgenössischen Depa
 
 «Das Eidgenössische Departement für auswärtige Angelegenheiten beehrt sich, der Botschaft des Fürstentums Liechtenstein die folgende Angelegenheit zu unterbreiten:
 
-Aufgrund der Zugehörigkeit des Fürstentums Liechtenstein zum Europäischen Wirtschaftsraum[^1] (EWR) und aufgrund des für das Fürstentum Liechtenstein ab dem <br>1. Januar 2002 geltenden EWR-Rechts im Bereich Zivilluftfahrt, insbesondere Anhang XIII, Kap. VI, Ziff. ii)–vi) des Abkommens über den Europäischen Wirtschaftsraum, und der damit einhergehenden Notwendigkeit eines eigenen Luftfahrtrechts in Liechtenstein, schlägt der Schweizerische Bundesrat – unter Bezugnahme auf die in dieser Angelegenheit geführten Gespräche – der Regierung des Fürstentums Liechtenstein vor, dass der Notenwechsel vom 25. Januar 1950[^2] zwischen der Schweiz und Liechtenstein betreffend die Ausübung der Aufsicht über die Luftfahrt in Liechtenstein durch schweizerische Behörden aufgehoben und durch den nachstehenden Notenaustausch ersetzt wird:
+Aufgrund der Zugehörigkeit des Fürstentums Liechtenstein zum Europäischen Wirtschaftsraum[^1] (EWR) und aufgrund des für das Fürstentum Liechtenstein ab dem 1. Januar 2002 geltenden EWR-Rechts im Bereich Zivilluftfahrt, insbesondere Anhang XIII, Kap. VI, Ziff. ii)–vi) des Abkommens über den Europäischen Wirtschaftsraum, und der damit einhergehenden Notwendigkeit eines eigenen Luftfahrtrechts in Liechtenstein, schlägt der Schweizerische Bundesrat – unter Bezugnahme auf die in dieser Angelegenheit geführten Gespräche – der Regierung des Fürstentums Liechtenstein vor, dass der Notenwechsel vom 25. Januar 1950[^2] zwischen der Schweiz und Liechtenstein betreffend die Ausübung der Aufsicht über die Luftfahrt in Liechtenstein durch schweizerische Behörden aufgehoben und durch den nachstehenden Notenaustausch ersetzt wird:
 
 I
 
@@ -47,7 +47,7 @@ Die gemäss anwendbarem schweizerischen Recht einer eidgenössischen Behörde vo
 - 4.[^4] der Regelung der Flugsicherungsdienste und der Aufsicht über diese, einschliesslich der Gestaltung des Luftraumes, der Bezeichnung der Dienstleister, der Erstellung von Karten für die Luftfahrt, der Bereitstellung von Luftfahrtdaten sowie der Verwaltung von Flugfunkfrequenzen auf der Grundlage des in der Schweiz geltenden nationalen und internationalen Rechts;
 - 5.[^5] der Anordnung administrativer, flugpolizeilicher Massnahmen und der flugpolizeilichen Überwachung des liechtensteinischen Flugwesens in Verbindung mit den örtlichen Organen der Flugpolizei;
 - 6. der Anzeige strafrechtlich zu verfolgender Verstösse gegen Vorschriften der Flugpolizei an die liechtensteinischen Strafbehörden, wobei für das Verfahren die Bestimmungen in den Artikeln 27–32 des schweizerisch-liechtensteinischen Zollanschlussvertrags vom 29. März 1923 zu beachten sind;
-- der administrativen Untersuchung und der technischen Auswertung von Flugunfällen und Störungen.
+- 1. der administrativen Untersuchung und der technischen Auswertung von Flugunfällen und Störungen.
 
 II
 
@@ -82,7 +82,8 @@ Anlagen
 
 | Anlage I | – Liste der schweizerischen Erlasse, |
 |---|---|
-| Anlage II | – Liste der Staatsverträge, die im Fürstentum Liechtenstein anwendbar sind. |
+| **Anlage II** | – Liste der Staatsverträge, |
+| [tab] | die im Fürstentum Liechtenstein anwendbar sind. |
 
 [^1]: BBl 1992 IV 1
 [^2]: [AS 1973 973; 1998 2532; 2001 2895]
