@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Trattato di Budapest del 28 aprile 1977 sul riconoscimento internazionale del deposito dei microrganismi ai fini della procedura in materia di brevetti"
 lang: "it"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20190702/it/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20190702-it-xml-1.xml"
+version: "2021-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20211006/it/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20211006-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RU **1981** 1262; FF **1980** III 293
 
 Traduzione
 
-Trattato di Budapest<br>sul riconoscimento internazionale<br>del deposito dei microrganismi ai fini della procedura<br>in materia di brevetti
+Trattato di Budapest <br>sul riconoscimento internazionale <br>del deposito dei microrganismi ai fini della procedura <br>in materia di brevetti
 
 Conchiuso a Budapest il 28 aprile 1977
 
@@ -25,7 +25,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1981
 
 Entrato in vigore per la Svizzera il 19 agosto 1981
 
-(Stato 2 luglio 2019)
+(Stato 6 ottobre 2021)
 
 # Disposizioni introduttive
 
@@ -288,12 +288,13 @@ Fatto a Budapest, il ventotto aprile millenovecentosettantasette.
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 luglio 2019
+Campo d’applicazione il 6 ottobre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 giugno | 2003 A | 19 settembre | 2003 |
 | Antigua e Barbuda | 25 marzo | 2019 A | 25 giugno | 2019 |
+| Arabia Saudita | 16 ottobre | 2020 A | 16 gennaio | 2021 |
 | Armenia | 6 dicembre | 2004 A | 6 marzo | 2005 |
 | Australia | 7 aprile | 1987 A | 7 luglio | 1987 |
 | Austria | 26 gennaio | 1984 | 26 aprile | 1984 |
@@ -317,6 +318,7 @@ Campo d’applicazione il 2 luglio 2019
 | Danimarca | 1° aprile | 1985 | 1° luglio | 1985 |
 | Dominicana, Repubblica | 3 aprile | 2007 A | 3 luglio | 2007 |
 | El Salvador | 17 maggio | 2006 A | 17 agosto | 2006 |
+| Emirati Arabi Uniti | 17 febbraio | 2021 A | 17 maggio | 2021 |
 | Estonia | 14 giugno | 1996 A | 14 settembre | 1996 |
 | Filippine | 21 luglio | 1981 A | 21 ottobre | 1981 |
 | Finlandia | 1° giugno | 1985 | 1° settembre | 1985 |
@@ -363,6 +365,9 @@ Campo d’applicazione il 2 luglio 2019
 | Portogallo | 16 luglio | 1997 A | 16 ottobre | 1997 |
 | Qatar | 6 dicembre | 2013 A | 6 marzo | 2014 |
 | Regno Unito | 29 settembre | 1980 | 29 dicembre | 1980 |
+| Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Guernesey | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Man, Isola di | 1° ottobre | 2020 | 1° gennaio | 2021 |
 | Romania | 25 giugno | 1999 A | 25 settembre | 1999 |
 | Russia | 22 gennaio | 1981 | 22 aprile | 1981 |
 | Serbia | 25 novembre | 1993 A | 25 febbraio | 1994 |
@@ -381,6 +386,7 @@ Campo d’applicazione il 2 luglio 2019
 | Ucraina | 2 aprile | 1997 A | 2 luglio | 1997 |
 | Ungheria | 11 luglio | 1978 | 19 agosto | 1980 |
 | Uzbekistan | 12 ottobre | 2001 A | 12 gennaio | 2002 |
+| Vietnam | 1° marzo | 2021 A | 1° giugno | 2021 |
 | * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1981 1261
