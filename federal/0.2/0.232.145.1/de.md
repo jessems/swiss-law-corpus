@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Budapester Vertrag vom 28. April 1977 über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren"
 lang: "de"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20190702/de/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20190702-de-xml-1.xml"
+version: "2021-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20211006/de/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20211006-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Budapester Vertrag <br>über die internationale Anerkennung <br>der Hinterlegung
 
 Abgeschlossen in Budapest am 28. April 1977 <br>Von der Bundesversammlung genehmigt am 10. März 1981[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1981 <br>In Kraft getreten für die Schweiz am 19. August 1981
 
-(Stand am 2. Juli 2019)
+(Stand am 6. Oktober 2021)
 
 # Einleitende Bestimmungen
 
@@ -282,7 +282,7 @@ Geschehen zu Budapest am achtundzwanzigsten April neunzehnhundertsiebenundsiebzi
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. Juli 2019
+Geltungsbereich am 6. Oktober 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -357,6 +357,7 @@ Geltungsbereich am 2. Juli 2019
 | Portugal | 16. Juli | 1997 B | 16. Oktober | 1997 |
 | Rumänien | 25. Juni | 1999 B | 25. September | 1999 |
 | Russland | 22. Januar | 1981 | 22. April | 1981 |
+| Saudi-Arabien | 16. Oktober | 2020 B | 16. Januar | 2021 |
 | Schweden | 23. Juni | 1983 | 1. Oktober | 1983 |
 | Schweiz | 19. Mai | 1981 | 19. August | 1981 |
 | Serbien | 25. November | 1993 B | 25. Februar | 1994 |
@@ -373,8 +374,13 @@ Geltungsbereich am 2. Juli 2019
 | Ukraine | 2. April | 1997 B | 2. Juli | 1997 |
 | Ungarn | 11. Juli | 1978 | 19. August | 1980 |
 | Usbekistan | 12. Oktober | 2001 B | 12. Januar | 2002 |
+| Vereinigte Arabische Emirate | 17. Februar | 2021 B | 17. Mai | 2021 |
 | Vereinigte Staaten | 24. September | 1979 | 19. August | 1980 |
 | Vereinigtes Königreich | 29. September | 1980 | 29. Dezember | 1980 |
+| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Guernsey | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Insel Man | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Vietnam | 1. März | 2021 B | 1. Juni | 2021 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
 [^1]: Amtliche deutsche Übersetzung nach Art. 18 Abs. 1 Bst. c

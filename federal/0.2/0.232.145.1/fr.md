@@ -4,8 +4,8 @@ sr: "0.232.145.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262"
 title: "Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets"
 lang: "fr"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20190702/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20190702-fr-xml-1.xml"
+version: "2021-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1262_1262_1262/20211006/fr/xml/fedlex-data-admin-ch-eli-cc-1981-1262_1262_1262-20211006-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 19 mai 1981
 
 Entré en vigueur pour la Suisse le 19 août 1981
 
-(Etat le 2 juillet 2019)
+(Etat le 6 octobre 2021)
 
 # Dispositions introductives
 
@@ -290,7 +290,7 @@ Fait à Budapest, le vingt‑huit avril mil neuf cent soixante‑dix‑sept.
 
 (Suivent les signatures)
 
-Champ d’application le 2 juillet 2019
+Champ d’application le 6 octobre 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -298,6 +298,7 @@ Champ d’application le 2 juillet 2019
 | Albanie | 19 juin | 2003 A | 19 septembre | 2003 |
 | Allemagne | 20 octobre | 1980 | 20 janvier | 1981 |
 | Antigua-et-Barbuda | 25 mars | 2019 A | 25 juin | 2019 |
+| Arabie Saoudite | 16 octobre | 2020 A | 16 janvier | 2021 |
 | Arménie | 6 décembre | 2004 A | 6 mars | 2005 |
 | Australie | 7 avril | 1987 A | 7 juillet | 1987 |
 | Autriche | 26 janvier | 1984 | 26 avril | 1984 |
@@ -319,6 +320,7 @@ Champ d’application le 2 juillet 2019
 | Cuba | 19 novembre | 1993 A | 19 février | 1994 |
 | Danemark | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> juillet | 1985 |
 | El Salvador | 17 mai | 2006 A | 17 août | 2006 |
+| Émirats arabes unis | 17 février | 2021 A | 17 mai | 2021 |
 | Espagne | 19 décembre | 1980 | 19 mars | 1981 |
 | Estonie | 14 juin | 1996 A | 14 septembre | 1996 |
 | États-Unis | 24 septembre | 1979 | 19 août | 1980 |
@@ -371,6 +373,9 @@ Champ d’application le 2 juillet 2019
 | République tchèque | 18 décembre | 1992 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 25 juin | 1999 A | 25 septembre | 1999 |
 | Royaume-Uni | 29 septembre | 1980 | 29 décembre | 1980 |
+| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Île de Man | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Russie | 22 janvier | 1981 | 22 avril | 1981 |
 | Serbie | 25 novembre | 1993 A | 25 février | 1994 |
 | Singapour | 23 novembre | 1994 A | 23 février | 1995 |
@@ -383,6 +388,7 @@ Champ d’application le 2 juillet 2019
 | Tunisie | 23 février | 2004 A | 23 mai | 2004 |
 | Turquie | 31 août | 1998 A | 30 novembre | 1998 |
 | Ukraine | 2 avril | 1997 A | 2 juillet | 1997 |
+| Vietnam | 1<sup>er</sup> mars | 2021 A | 1<sup>er</sup> juin | 2021 |
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1981 1261
