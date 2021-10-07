@@ -1,380 +1,362 @@
 ---
 jurisdiction: "FR"
 number: "770.32"
-title: "Beschluss betreffend die obligatorische Kontrolle gewisser Heizungs- und Warmwasseraufbereitungsanlagen"
+title: "Verordnung über die obligatorische Kontrolle der Feuerungsanlagen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/20234/fr"
+version: "2021-10-08"
+source: "https://www.lexfind.ch/tolv/220748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4655"
 format: "pdf"
 ---
 
 770.32
-Arrêté concernant le contrôle obligatoire de certaines
-installations de chauffage et de préparation d'eau chaude
-du 18.03.1986 (version entrée en vigueur le 01.01.2013)
+Ordonnance sur le contrôle obligatoire des installations de
+combustion (OCIC)
+du 31.08.2021 (version entrée en vigueur le 08.10.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement
 (LPE);
 Vu l'ordonnance fédérale du 16 décembre 1985 sur la protection de l'air
 (OPair);
-Vu les articles 13 al. 2 et 29 de la loi du 9 juin 2000 sur l'énergie;
-Vu l'ordonnance fédérale du 17 décembre 1984 sur la qualification des instruments de mesures (ordonnance sur les vérifications)
-Sur la proposition de la Direction des travaux publics et de la Direction de
-l'économie, des transports et de l'énergie,
+Vu l'ordonnance fédérale du 15 février 2006 sur les instruments de mesure
+(OIMes);
+Vu l'ordonnance fédérale du 22 avril 2011 du DFJP sur les instruments de
+mesure des effluents par les installations de chauffage (OIMEC);
+Vu l'article 13 al. 2 de la loi du 9 juin 2000 sur l'énergie (LEn);
+Vu les articles 51 et 52 de la loi du 9 septembre 2016 sur l'assurance immobilière, la prévention et les secours en matière de feu et d'éléments naturels
+(LECAB);
+Sur la proposition de la Direction de l'aménagement, de l'environnement et
+des constructions,
 
 Arrête:
 Art. 1
-Champ d'application
+But et champ d'application
 1
-Le présent arrêté s'applique à toutes les installations de chauffage ou de préparation d'eau chaude, alimentées à l'huile de chauffage «extra-légère» ou au
-gaz, dont la puissance calorifique ne dépasse pas 1 MW.
+Le contrôle obligatoire des installations de combustion visé par la présente
+ordonnance a pour but la protection de l'air au sens de l'OPair.
+2
+La présente ordonnance s'applique à toutes les installations de combustion
+alimentées à l'huile de chauffage et au gaz, dont la puissance calorifique ne
+dépasse pas 1 MW, ainsi qu'aux installations alimentées au bois d'une puissance calorifique inférieure ou égale à 70 kW.
+3
+L'ordonnance n'est pas applicable aux autres installations de combustion
+pour lesquelles le contrôle obligatoire est effectué par le Service de l'environnement (ci-après: le Service) ou par des prestataires bénéficiant d'une attestation de compétences pour la mesure des émissions selon l'OPair.
+
+1
+
+Contrôle obligatoire d'installations de combustion – O
+
+770.32
+
 Art. 2
-Contrôle obligatoire
+Contrôle officiel
 1
-Tout propriétaire d'une installation au sens de l'article premier a l'obligation
-de la faire contrôler périodiquement par une personne autorisée.
+Tous les propriétaires d'installations au sens de l'article 1 al. 2 ont l'obligation de les faire contrôler périodiquement par un contrôleur ou une contrôleuse officiel-le (art. 13 OPair).
+2
+Un contrôleur ou une contrôleuse officiel-le est un ramoneur ou une ramoneuse qui remplit les conditions fixées à l'article 11 et qui est chargé -e par le
+Service de vérifier la conformité des installations de combustion aux exigences légales.
+3
+Les contrôleurs et contrôleuses officiels sont habilités à procéder aux
+contrôles périodiques des installations et aux contrôles subséquents nécessaires à l'exécution de leur tâche.
+4
+Les contrôleurs et contrôleuses officiels sont seuls responsables de l'exactitude des mesures et des contrôles qu'ils effectuent.
 Art. 3
+Annonce du contrôle
+1
+Les contrôleurs et contrôleuses officiels doivent, sauf accord exprès
+contraire des propriétaires ou des locataires, annoncer leur passage au moins
+trois jours à l'avance.
+2
+Le ou la propriétaire ou son ayant droit a l'obligation d'accorder le libre accès aux contrôleurs et contrôleuses officiels.
+3
+Les contrôleurs et contrôleuses officiels veillent, dans la mesure du possible, à coordonner les travaux de contrôle visés par la présente ordonnance
+avec les contrôles effectués en application de la législation sur l'assurance immobilière, la prévention et les secours en matière de feu et d'éléments naturels.
+Art. 4
 Périodicité du contrôle
 1
-Le premier contrôle d'une installation s'effectue dans les douze mois après
-la mise en service.
+Le premier contrôle d'une installation et les contrôles subséquents ont lieu
+selon la périodicité fixée par l'OPair en fonction du type de combustibles et
+carburants (art. 13 OPair).
 2
-Les contrôles subséquents ont lieu tous les deux ans.
-Art. 4
-Objet du contrôle
-1
-Le contrôle des installations porte sur:
-a) les émissions;
-1
-
-Contrôle obligatoire d'installations de chauffage – A
-
-b)
-
-770.32
-
-les pertes par les effluents gazeux.
-
+Les dispositions plus restrictives découlant du plan de mesures cantonal
+pour la protection de l'air au sens de l'article 31 OPair sont réservées.
 Art. 5
-Valeurs limites
+Objet du contrôle et exigences
 1
-Les émissions et les pertes par les effluents gazeux doivent respecter les valeurs limites fixées par l'OPair.
-Art. 6
-Contrôleurs
-1
-Seules les personnes au bénéfice d'une autorisation délivrée par la Direction
-de l'aménagement, de l'environnement et des constructions (ci-après: les
-contrôleurs autorisés) sont habilitées à procéder au contrôle des installations.
-2
-Les contrôleurs autorisés sont placés sous la surveillance du Service de l'environnement (ci-après: le Service). Celui-ci tient un registre des contrôleurs
-autorisés et vérifie la qualité de leur travail.
-Art. 7
-Autorisation
-1
-Peuvent seuls obtenir l'autorisation prévue à l'article 6 alinéa 1 les ramoneurs titulaires d'une attestation de capacité délivrée par une association de
-maîtres ramoneurs.
-2
-Le candidat adresse sa demande au Service en y joignant les attestations nécessaires.
-3
-La Direction de l'aménagement, de l'environnement et des constructions
-peut, en cas de faute grave ou de négligences répétées d'un contrôleur, retirer
-l'autorisation. Dans une telle situation, l'association des maîtres ramoneurs
-garantit, en accord avec le Service, l'exécution des contrôles dans le(s) cantonnement(s) touché(s) par la décision du retrait.
-Art. 8
-Modalités des contrôles
-1
-Les contrôleurs autorisés sont seuls responsables de l'exactitude des mesures qu'ils effectuent.
-2
-Ils sont habilités à procéder en tout temps au contrôle d'une installation. Ils
-doivent, sauf accord exprès contraire du propriétaire ou du locataire, annoncer leur passage au moins trois jours à l'avance.
-3
-Le contrôleur autorisé, qui constate que le fonctionnement d'une installation
-n'est pas conforme aux prescriptions du présent arrêté, en avise immédiatement le propriétaire. Il adresse une copie du rapport au Service.
-4
-Il impartit un délai pour faire remédier aux défauts constatés selon les directives du Service. Ce délai peut être prolongé par le Service selon la nature des
-travaux à entreprendre.
+L'objet du contrôle et les conditions à respecter sont fixés par l'OPair et
+portent sur les émissions, les pertes par les effluents gazeux, l'état de l'installation, les dispositions liées aux accumulateurs de chaleur et les exigences relatives aux combustibles et carburants.
 
 2
 
-Contrôle obligatoire d'installations de chauffage – A
+Contrôle obligatoire d'installations de combustion – O
 
 770.32
 
-Art. 8a
-Appareillage
-1
-Seuls les appareils de mesure qui permettent automatiquement le calcul du
-rendement et qui sont agréés par l'Office fédéral de métrologie (OFM) sont
-autorisés pour la mesure des paramètres de combustion.
+Les mesures sont effectuées selon les règles de la métrologie avec les appareils de mesure qui sont agréés par l'Institut fédéral de métrologie (METAS)
+et entretenus selon les directives y relatives. Les recommandations sur la mesure des émissions des installations de combustion, émises par l'Office fédéral de l'environnement (OFEV), sont applicables.
 2
-Ces appareils doivent être contrôlés une fois par année par un laboratoire
-habilité par l'OFM concernant les appareils mesureurs pour chauffages.
+
+Art. 6
+
+Exigences particulières pour les installations de chauffage alimentées au bois
+1
+Le premier contrôle (mesure de réception) des installations de chauffage alimentées au bois, mises en service à partir du 1 er juin 2019, comprend une mesure des particules solides.
+2
+Pour les chauffages au bois de locaux individuels en particulier (consommation annuelle de plus de un stère de bois), ne faisant pas l'objet de mesures
+périodiques au sens de l'OPair, un contrôle visuel des résidus de combustion
+est réalisé.
+Art. 7
+Rapport de contrôle officiel
+1
+Le contrôleur ou la contrôleuse officiel-le établit un rapport qui conclut à la
+conformité ou à la non-conformité de l'installation aux exigences légales. Ce
+rapport est transmis aux propriétaires et au Service.
+Art. 8
+Déclaration des émissions
+1
+La déclaration des émissions (art. 12 OPair) au sens de la présente ordonnance consiste en un rapport qui relève les tests de combustion établis selon
+les règles de la métrologie par des contrôleurs et contrôleuses officiels ou par
+des entreprises et des tiers spécialisés en combustion reconnus par le Service
+et qui atteste si la conformité de l'installation a pu ou non être établie.
 Art. 9
+Réglage
+1
+En cas de non-conformité de l'installation, le contrôleur ou la contrôleuse
+officiel-le impartit un délai de trente jours aux propriétaires pour faire procéder au réglage des installations alimentées à l'huile de chauffage ou au gaz.
+Ce délai peut être prolongé par le Service, selon la nature des travaux à entreprendre.
+2
+Pour les installations alimentées au bois, le Service est seul compétent pour
+ordonner le réglage et fixer le délai dans lequel il doit être effectué.
+3
+Dans le même délai, les propriétaires font parvenir au Service une déclaration des émissions établie par une entreprise ou un tiers spécialisés en combustion reconnus par le Service ou par un contrôleur ou une contrôleuse officiel-le.
+
+3
+
+Contrôle obligatoire d'installations de combustion – O
+
+770.32
+
+Art. 10
+Assainissement
+1
+Si, à l'issue du réglage, l'installation n'est pas conforme, ou si le réglage ne
+peut d'emblée apporter d'amélioration, le Service impartit aux propriétaires
+un délai pour procéder à l'assainissement de leur installation.
+2
+Au besoin, il impose une réduction de l'activité ou l'arrêt de l'installation
+pour la durée de l'assainissement.
+3
+A la suite des travaux d'assainissement et dans ce même délai, les propriétaires font parvenir au Service un rapport de contrôle officiel établi par un
+contrôleur ou une contrôleuse officiel-le.
+Art. 11
+Contrôleurs et contrôleuses officiels
+1
+Un contrôle officiel au sens de l'article 13 OPair ne peut être établi que par
+un contrôleur ou une contrôleuse officiel-le qui satisfait aux exigences suivantes:
+a) être employé-e ou chef-fe d'une entreprise de ramonage au bénéfice
+d'une concession délivrée par l'Etablissement cantonal d'assurance des
+bâtiments (ECAB) au sens de l'article 41 du règlement du 18 juin 2018
+sur l'assurance immobilière, la prévention et les secours en matière de
+feu et d'éléments naturels (RECAB);
+b) avoir accompli les formations pour le contrôle spécifique des installations de combustion, définies au sein des recommandations émises par
+l'OFEV;
+c) être reconnu-e par le Service, selon les critères définis dans la directive
+prévue à l'article 13.
+Art. 12
+Entreprises et tiers spécialisés en combustion
+1
+Les entreprises et les tiers spécialisés en combustion habilités à procéder à
+des déclarations des émissions au sens de l'article 8 doivent, préalablement à
+leur reconnaissance par le Service, attester de leurs qualifications et de la formation de leurs spécialistes et signer avec le Service une convention qui règle
+l'attribution des tâches de mesures après un réglage (art. 9).
+Art. 13
+Directive
+1
+Le Service établit une directive qui précise les modalités de collaboration et
+les conditions de reconnaissance des contrôleurs et contrôleuses officiels et
+des entreprises et tiers spécialisés en combustion avec lesquels il collabore.
+2
+La directive se fonde sur les réglementations fédérales et cantonales applicables ainsi que sur les recommandations de la Confédération et du Groupement romand des inspecteurs cantonaux des chauffages.
+
+4
+
+Contrôle obligatoire d'installations de combustion – O
+
+770.32
+
+Art. 14
+Listes
+1
+Le Service tient une liste des contrôleurs et contrôleuses officiels ainsi
+qu'une liste des entreprises et tiers reconnus avec lesquels il collabore.
+2
+Ces listes sont réactualisées une fois par an et publiées sur le site Internet du
+Service.
+Art. 15
+Surveillance
+1
+Le Service est compétent pour surveiller l'exercice des tâches déléguées.
+2
+Il peut à tout moment contrôler, inspecter et surveiller les travaux effectués
+ainsi que les appareils de mesure utilisés et leurs accessoires ou mandater des
+contrôleurs ou contrôleuses officiels neutres pour effectuer ces tâches. Les
+personnes concernées fournissent les informations demandées.
+Art. 16
+Révocation de la reconnaissance
+1
+Si le contrôleur ou la contrôleuse officiel-le ainsi que l'entreprise ou le tiers
+spécialisés en combustion viole intentionnellement ou par négligence grave
+ou répétée ses obligations, sa reconnaissance peut être révoquée. La révocation peut être temporaire ou définitive.
+Art. 17
+Suppléance des contrôleurs et contrôleuses officiels
+1
+Si un contrôleur ou une contrôleuse officiel-e n'est pas en mesure d'exécuter
+les tâches de contrôle déléguées par la présente ordonnance, l'Association des
+maîtres ramoneurs du canton de Fribourg (AMRF) garantit, en accord avec le
+Service, l'exécution des contrôles dans le secteur concerné, conformément à
+l'article 47 al. 2 RECAB.
+Art. 18
 Frais de contrôle
 1
-Les contrôles sont effectués aux frais du propriétaire.
+Les contrôles ainsi que les vérifications de suivi exécutées à l'issue d'une
+mise en conformité d'une installation sont effectués aux frais des propriétaires. Le montant est versé directement à l'entreprise de ramonage.
 2
-La rémunération du contrôleur autorisé est calculée en principe selon le
-temps forfaitaire imparti pour effectuer le travail, conformément aux règles
-fixées dans l'annexe 2.
-Art. 10
-Obligation de remédier aux défauts
-1
-Le propriétaire a l'obligation de remédier, à ses frais, aux défauts constatés.
-2
-Dans les cas de défaut important de l'installation ou de négligence grave de
-la part du propriétaire, ou lorsque celui-ci ne fait pas exécuter les travaux qui
-lui ont été prescrits, le Service peut, après vaine sommation, les faire exécuter
-par une maison spécialisée de son choix, aux frais du propriétaire défaillant.
-La mise hors service de l'installation peut, au besoin, être exigée.
+La rémunération du contrôleur ou de la contrôleuse officiel-le se calcule sur
+la base du salaire horaire du maître ramoneur, tel qu'il est fixé dans la régle mentation y relative de l'ECAB et du temps forfaitaire imparti pour effectuer
+le travail fixé dans l'Annexe 1.
 3
-Les sanctions selon l'article 12 sont réservées.
-Art. 11
-Voie de droit
-1
-Le propriétaire peut, dans un délai de trente jours, interjeter auprès du Service une opposition motivée et écrite contre les décisions du contrôleur autorisé. En cas de rejet de l'opposition, le Service impartit un délai pour l'exécution des travaux nécessaires à la mise en état de l'installation.
-2
-Pour le surplus, les décisions prises en application du présent arrêté sont sujettes à recours conformément au code de procédure et de juridiction administrative.
-3
-…
-4
-…
-Art. 12
-Sanctions
-1
-Tout contrevenant aux dispositions du présent arrêté est passible des sanctions prévues à l'article 29 de la loi du 9 juin 2000 sur l'énergie et aux articles
-60 et 61 de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement.
+La taxe de base prévue par la réglementation de l'ECAB peut uniquement
+être perçue lorsque, par la faute des propriétaires ou des locataires, le contrôle
+annoncé n'a pas pu être effectué.
 
-3
+5
 
-Contrôle obligatoire d'installations de chauffage – A
+Contrôle obligatoire d'installations de combustion – O
 
 770.32
 
-Art. 13
-Entrée en vigueur
+Art. 19
+Exécution forcée
 1
-Cet arrêté entre en vigueur le 1er avril 1986.
-2
-Il est publié, ainsi que ses annexes, dans la Feuille officielle, inséré dans le
-Bulletin des lois et imprimé en livrets.
-A1
-
-…
-
-A2
-
-ANNEXE 2 – Rémunération des frais de contrôle (art. 9 al. 2)
-
-Art. A2-1
+Dans les cas de défaut important de l'installation ou de négligence grave de
+la part des propriétaires, ou lorsque ceux-ci ne font pas exécuter les travaux
+qui leur ont été prescrits, le Service peut, après vaine sommation, faire exécuter les travaux par une entreprise spécialisée de son choix, aux frais des propriétaires défaillants. La mise hors service de l'installation peut, au besoin,
+être exigée.
+Art. 20
+Voies de droit
 1
-La rémunération se calcule sur la base du salaire horaire du maître ramoneur, tel qu'il est fixé dans l'arrêté du 10 décembre 1996 concernant le tarif de
-ramonage (RSF 731.1.46).
+Les propriétaires peuvent, dans un délai de trente jours, interjeter auprès du
+Service une réclamation motivée et écrite contre les décisions du contrôleur
+ou de la contrôleuse officiel-le. En cas de rejet de la réclamation, le Service
+impartit un délai pour l'exécution des travaux nécessaires à la mise en état de
+l'installation.
 2
+Pour le surplus, les décisions prises en application de la présente ordonnance sont sujettes à recours conformément au code de procédure et de juridiction administrative.
+1
+
+ANNEXE 1 – Rémunération des frais de contrôle (art. 18 al. 2)
+
+Art. A1-1
+1
 Le temps forfaitaire imparti pour effectuer le travail est le suivant:
-a)
-b)
-c)
+a) Installations alimentées à l'huile de chauffage ou au gaz
+1.
+Contrôle obligatoire
+51 minutes
+2.
+Allure supplémentaire à mesurer
+18 minutes
+3.
+Supplément pour installation à deux combustibles mesurables
+36 minutes
+b) Installations alimentées au bois à chargement automatique
+1.
+Premier contrôle (mesure de réception)
+203 minutes
+2.
+Contrôles subséquents
+174 minutes
+c) Installations alimentées au bois à chargement manuel
+1.
+Premier contrôle (mesure de réception)
+228 minutes
+2.
+Contrôles subséquents
+199 minutes
 
-Contrôle obligatoire: 51 minutes;
-Allure supplémentaire à mesurer: 18 minutes;
-Supplément pour installation à deux combustibles mesurables: 36 minutes.
-3
-La taxe de base prévue par le tarif de ramonage peut en outre être perçue
-lorsque, par la faute du propriétaire ou du locataire, le contrôle annoncé n'a
-pas pu être effectué.
+6
+
+Contrôle obligatoire d'installations de combustion – O
+
+770.32
 
 Approbation
-Les articles 8 al. 3 et 4, 9 et 10 ont été approuvés par le Conseil fédéral le
-18.06.1986.
+Les articles 9 et 10 de la présente ordonnance ont été approuvés par le Département fédéral de l'environnement, des transports, de l'énergie et de la communication(DETEC) le 23.09.2021 (ROF INFO ROF 2021-40).
 
-4
+7
 
 770.32
 
-Contrôle obligatoire d'installations de chauffage – A
+Contrôle obligatoire d'installations de combustion – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-18.03.1986
-02.07.1991
-02.07.1991
-02.07.1991
-02.07.1991
-02.07.1991
-02.07.1991
-03.12.1991
-23.06.1992
-23.06.1992
-23.06.1992
-23.06.1992
-12.01.1998
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-12.07.2006
-12.07.2006
-20.11.2012
-20.11.2012
-20.11.2012
-20.11.2012
-20.11.2012
+31.08.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
 
 Acte
-Préambule
-Art. 7
-Art. 8a
-Art. 9
-Art. 12
-Art. A2-1
-Art. 11
-Art. 1
-Art. 4
-Art. 5
-Section A1
-Art. 9
-Art. 6
-Art. 7
-Art. 8
-Art. 10
-Art. 11
-Art. 9
-Art. A2-1
-Préambule
-Art. 8
-Art. 9
-Art. 12
-Art. A2-1
+Art. A1-1 al. 1, b), 1.
+Art. A1-1 al. 1, b), 2.
+Art. A1-1 al. 1, c), 1.
+Art. A1-1 al. 1, c), 2.
 
 Type de
 modification
 acte de base
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
 Entrée en
 vigueur
-01.04.1986
-01.07.1991
-01.07.1991
-01.07.1991
-01.07.1991
-01.07.1991
-01.07.1991
-01.01.1992
-01.07.1992
-01.07.1992
-01.07.1992
-01.07.1992
-01.01.1998
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.07.2006
-01.07.2006
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+08.10.2021
+08.10.2021
+08.10.2021
+08.10.2021
+08.10.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.04.1986
-01.07.1991
-01.01.2013
-01.07.1992
-01.07.1992
-01.07.1992
-01.01.2003
-01.07.1991
-01.01.2003
-01.01.2003
-01.01.2013
-01.07.1991
-01.07.1991
-01.01.1998
-01.07.2006
-01.01.2013
+08.10.2021
+08.10.2021
+08.10.2021
+08.10.2021
+08.10.2021
 
 Source (ROF depuis 2002)
 
-BL/AGS 1986 f 118 / d 120
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1991 f 753 / d 767
-BL/AGS 1992 f 268 / d 268
-BL/AGS 1992 f 268 / d 268
-BL/AGS 1992 f 268 / d 268
-BL/AGS 1992 f 268 / d 268
-BL/AGS 1998 f 13 / d 13
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2006_062
-2006_062
-2012_110
-2012_110
-2012_110
-2012_110
-2012_110
+2021_118
+2021_162
+2021_162
+2021_162
+2021_162
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Préambule
-Préambule
-Art. 1
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 7
-Art. 8
-Art. 8
-Art. 8a
-Art. 9
-Art. 9
-Art. 9
-Art. 9
+Art. A1-1 al. 1, b), 1.
+Art. A1-1 al. 1, b), 2.
+Art. A1-1 al. 1, c), 1.
+Art. A1-1 al. 1, c), 2.
 
 Type de
 modification
@@ -383,113 +365,18 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
 
 Adoption
-18.03.1986
-02.07.1991
-20.11.2012
-23.06.1992
-23.06.1992
-23.06.1992
-14.11.2002
-02.07.1991
-14.11.2002
-14.11.2002
-20.11.2012
-02.07.1991
-02.07.1991
-12.01.1998
-12.07.2006
-20.11.2012
+31.08.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
 
-5
+8
 
-BL/AGS 1986 f 118 / d 120
-BL/AGS 1991 f 322 / d 328
-2012_110
-BL/AGS 1992 f 268 / d 268
-BL/AGS 1992 f 268 / d 268
-BL/AGS 1992 f 268 / d 268
-2002_120
-BL/AGS 1991 f 322 / d 328
-2002_120
-2002_120
-2012_110
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1991 f 322 / d 328
-BL/AGS 1998 f 13 / d 13
-2006_062
-2012_110
-
-770.32
-
-Contrôle obligatoire d'installations de chauffage – A
-Elément touché
-Art. 10
-Art. 11
-Art. 11
-Art. 12
-Art. 12
-Section A1
-Art. A2-1
-Art. A2-1
-Art. A2-1
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-
-Adoption
-14.11.2002
-03.12.1991
-14.11.2002
-02.07.1991
-20.11.2012
-23.06.1992
-02.07.1991
-12.07.2006
-20.11.2012
-
-6
-
-Entrée en
-vigueur
-01.01.2003
-01.01.1992
-01.01.2003
-01.07.1991
-01.01.2013
-01.07.1992
-01.07.1991
-01.07.2006
-01.01.2013
-
-Source (ROF depuis 2002)
-2002_120
-BL/AGS 1991 f 753 / d 767
-2002_120
-BL/AGS 1991 f 322 / d 328
-2012_110
-BL/AGS 1992 f 268 / d 268
-BL/AGS 1991 f 322 / d 328
-2006_062
-2012_110
+2021_118
+2021_162
+2021_162
+2021_162
+2021_162
