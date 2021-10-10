@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211004/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211004-it-xml-1.xml"
+version: "2021-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211011/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211011-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia di COVID-19 nella sit
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 4 ottobre 2021)
+del 23 giugno 2021 (Stato 11 ottobre 2021)
 
 Il Consiglio federale svizzero,
 
