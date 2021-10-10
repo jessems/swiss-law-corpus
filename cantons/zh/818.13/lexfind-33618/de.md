@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.13"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Gesundheitsbereich"
 lang: "de"
-version: "2021-10-04"
-source: "https://www.lexfind.ch/tolv/209108/de"
+version: "2021-10-11"
+source: "https://www.lexfind.ch/tolv/209579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33618"
 format: "pdf"
 ---
@@ -22,16 +22,17 @@ Der Regierungsrat,
 gestützt auf Art. 40 des Bundesgesetzes vom 28. September 2012 über
 die Bekämpfung übertragbarer Krankheiten des Menschen3,
 beschliesst:
-§ 1. 1 Besucherinnen und Besucher in Spitälern und Alters- und Besucherinnen
+§ 1.4 1 Besucherinnen und Besucher in Spitälern und Alters- und Besucherinnen
 Pflegeheimen, die das 16. Altersjahr vollendet haben, sowie Begleit- und Besucher
 Begleitpersonen von Patientinnen und Patienten oder Heimbewohnerinnen sowie
 personen in
-und -bewohnern müssen über ein gültiges Zertifikat verfügen.
-Spitälern und
-2 Die Institutionen kontrollieren bei allen Besucherinnen und Be- Heimen
-suchern sowie Begleitpersonen das Vorliegen eines gültigen Zertifikats.
-Bei Notfällen und in Krisen- und Palliativsituationen führen sie bei
-nicht immunen Begleitpersonen einen Antigen-Schnelltest durch.
+und -bewohnern müssen über ein gültiges Zertifikat oder über die Be- Spitälern und
+Heimen
+scheinigung eines negativen Testergebnisses verfügen.
+2 Die Institutionen kontrollieren bei allen Besucherinnen und Besuchern sowie Begleitpersonen das Vorliegen eines gültigen Zertifikats
+oder eines negativen Testergebnisses. Bei Notfällen und in Krisen- und
+Palliativsituationen führen sie bei nicht immunen Begleitpersonen einen
+Antigen-Schnelltest durch.
 § 2. 1 Die Angestellten von Spitälern, Heimen und Spitex-Institu- Angestellte von
 tionen müssen über ein gültiges Zertifikat verfügen oder sich regelmässig Institutionen
 Gesundauf eine Covid-19-Infektion testen lassen. Die Institutionen ermöglichen des
@@ -49,7 +50,6 @@ sich die Gültigkeitsdauer eines negativen Testresultats wenn möglich
 über die gesamte Arbeitszeit erstreckt. Die Gültigkeitsdauer beträgt
 beim PCR-Test 72 Stunden und beim Antigen-Schnelltest 48 Stunden
 ab Probeentnahme.
-
 1. 1. 22 - 115
 
 1
@@ -71,6 +71,8 @@ der sozialen Einrichtungen konkretisieren oder sie anpassen.
 OS 76, 341; Begründung siehe ABl 2021-09-29.
 Inkrafttreten: 4. Oktober 2021. Die Verordnung gilt bis zum 24. Januar 2022.
 3 SR 818.101.
+4 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 349; ABl 2021-10-08). In
+Kraft seit 11. Oktober 2021.
 2
 
 2
