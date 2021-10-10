@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinance of 23 June 2021 on Measures during the Special Situation to combat the COVID-19 Epidemic"
 short: "COVID-19 Special Situation Ordinance"
 lang: "en"
-version: "2021-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211004/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211004-en-xml-1.xml"
+version: "2021-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211011/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211011-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 23 June 2021 (Status as of 4 October 2021)
+of 23 June 2021 (Status as of 11 October 2021)
 
 The Swiss Federal Council,
 
