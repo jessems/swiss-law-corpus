@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182490/fr"
+version: "2021-10-12"
+source: "https://www.lexfind.ch/tolv/209831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.11
 Règlement sur la Haute Ecole pédagogique Fribourg
 (RHEPF)
-du 14.01.2020 (version entrée en vigueur le 01.01.2020)
+du 14.01.2020 (version entrée en vigueur le 12.10.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 30 septembre 2011 sur l'encouragement des hautes
@@ -392,17 +392,21 @@ b) les certificats et diplômes de formations préalables;
 c) un extrait du casier judiciaire;
 d) la preuve du paiement de la taxe d'inscription.
 Art. 26
-Décision d'admission
+Attestation d'admission
 1
-Après analyse des documents fournis par les personnes candidates lors de la
-procédure d'admission et sur la base des conditions d'admission à la formation initiale, la commission d'admission décide de l'admission.
+L'attestation d'admission est délivrée aux personnes candidates remplissant
+les conditions (art. 22), étant précisé que les demandes d'admission sont retenues par ordre d'arrivée de dossiers complets. Sont considérés comme complets les dossiers en attente de diplôme prévu pour la fin de l'année scolaire
+en cours.
 2
-La commission d'admission se réserve le droit de refuser l'admission sur la
-base de l'extrait du casier judiciaire. Cette décision doit être motivée.
+L'attestation d'admission est valable pour la rentrée académique pour laquelle elle a été rendue et la suivante.
 3
-La décision d'admission est communiquée par écrit à la personne candidate.
+L'entrée en formation des personnes candidates qui dépassent la capacité
+d'accueil de la HEP-PH FR est reportée d'une année.
 4
-La décision d'admission n'est valable que pour l'année académique pour laquelle elle a été rendue. Sont réservées les dispositions concernant la procédure d'admission sur dossier (art. 22 al. 1 let. d).
+Sont réservées les dispositions concernant la procédure d'admission sur dossier (art. 22 al. 1 let. d).
+5
+L'admission peut être refusée sur la base de l'extrait du casier judiciaire. Ce
+refus doit être motivé.
 2.1.2
 
 Immatriculation
@@ -422,19 +426,20 @@ Art. 28
 Interruption
 1
 Par interruption de formation, on entend tous les développements de la formation qui prolongent la durée des études au-delà des six semestres.
-2
-Les personnes qui n'ont pas validé leur année d'études, qui sont empêchées
-de poursuivre leurs études pour des raisons majeures telles que notamment la
-maladie, l'accident, la maternité, la paternité, le service militaire ou le service
-civil ou qui en font la demande sont en interruption de formation.
-3
-Les étudiants et étudiantes qui interrompent leur formation restent immatriculés à la HEP-PH FR.
+
 9
 
 433.11
 
 Haute Ecole pédagogique Fribourg – R
 
+Les personnes qui n'ont pas validé leur année d'études, qui sont empêchées
+de poursuivre leurs études pour des raisons majeures telles que notamment la
+maladie, l'accident, la maternité, la paternité, le service militaire ou le service
+civil ou qui en font la demande sont en interruption de formation.
+3
+Les étudiants et étudiantes qui interrompent leur formation restent immatriculés à la HEP-PH FR.
+4
 Les semestres d'interruption comptent dans la durée de la formation. Des
 éventuelles exceptions peuvent être accordées par le conseil de direction pour
 les cas particuliers.
@@ -443,7 +448,7 @@ Les étudiants et étudiantes en interruption se voient facturer la taxe réduit
 Sont réservées les interruptions liées à un échec à un examen final, pour lesquelles la taxe semestrielle complète est facturée.
 6
 Les détails sont fixés par des lignes directrices internes.
-4
+2
 
 Art. 29
 Abandon
@@ -468,6 +473,13 @@ L'exmatriculation résulte d'un abandon des études (art. 29), d'un échec défi
 études. Le non-paiement des taxes et contributions (art. 31) entraîne également l'exmatriculation.
 2
 Une attestation d'exmatriculation est envoyée à la dernière adresse connue.
+
+10
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 2.1.4 Taxes et contributions (art. 12 LHEPF)
 Art. 31
 Principes
@@ -479,15 +491,7 @@ examens finals;
 c) la contribution semestrielle aux frais de formation incluant notamment
 le matériel particulier lié à certains enseignements, les consommables,
 et l'utilisation des infrastructures;
-10
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
-d)
-
-la contribution aux frais effectifs des semaines thématiques pour les
+d) la contribution aux frais effectifs des semaines thématiques pour les
 étudiants et étudiantes y prenant part.
 2
 Les montants sont fixés par le Conseil d'Etat.
@@ -514,12 +518,17 @@ Art. 33
 1
 Possèdent le statut d'étudiant ou d'étudiante hôte:
 a) les étudiants et étudiantes de mobilité;
-b)
-c)
+b) les étudiants et étudiantes hôtes de branche secondaire;
+c) les étudiants et étudiantes hôtes d'enseignement complémentaire.
+
+11
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 2.2.2
 
-les étudiants et étudiantes hôtes de branche secondaire;
-les étudiants et étudiantes hôtes d'enseignement complémentaire.
 Admission (art. 10 LHEPF)
 
 Art. 34
@@ -534,13 +543,6 @@ convention ou d'un accord dont elle fait partie.
 2
 Dans des cas particuliers, les responsables de la mobilité de la HEP-PH FR
 peuvent déroger à cette disposition.
-
-11
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
 Art. 35
 
 Conditions d'admission des étudiants et étudiantes hôtes de
@@ -567,6 +569,13 @@ Les demandes d'admission des étudiants et étudiantes hôtes de branche seconda
 3
 Le ou la responsable concerné-e de la haute école d'origine et le doyen ou la
 doyenne de la section concernée de la HEP-PH FR doivent donner leur approbation.
+
+12
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 Art. 38
 Immatriculation des étudiants et étudiantes hôtes
 1
@@ -578,13 +587,6 @@ formation proposés et peuvent utiliser l'infrastructure ou toute autre prestati
 3
 Le statut d'étudiant ou d'étudiante hôte est en principe octroyé pour une durée maximale de deux semestres. Cette durée peut exceptionnellement être
 prolongée avec l'accord de la HEP-PH FR et de la haute école d'origine. Demeurent réservées les conditions prévues dans les conventions de coopération, notamment avec l'Université de Fribourg.
-
-12
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
 Art. 39
 Taxes et contributions
 1
@@ -621,9 +623,16 @@ A l'exception de la formation de pratique professionnelle, y compris les disposi
 FR et utiliser l'infrastructure ou toute autre prestation de la HEP-PH FR.
 2
 Les auditeurs et auditrices ne sont pas autorisés à se présenter aux examens.
-3
+13
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 Un auditeur ou une auditrice qui perturbe l'enseignement ou le fonctionnement de la HEP-PH FR, viole les dispositions légales ou réglementaires appliquées à la HEP-PH FR ou ne s'acquitte pas des taxes et des contributions
 prévues peut être exclu-e sans autre procédure disciplinaire.
+3
+
 Art. 43
 Admission
 1
@@ -631,19 +640,11 @@ Les personnes âgées de plus de 18 ans peuvent être admises en qualité d'audi
 2
 L'admission des auditeurs et auditrices dépend notamment des capacités
 d'accueil du ou des cours concernés.
+3
 Les auditeurs et auditrices suivent un enseignement sans viser l'obtention
 d'un diplôme.
-3
-
-13
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
 4
-
 Les détails sont fixés dans les lignes directrices y relatives.
-
 Art. 44
 Taxes et contributions
 1
@@ -670,10 +671,16 @@ personne en formation a le droit d'être entendu-e pour toutes les décisions im
 3
 Chaque étudiant et étudiante, chaque étudiant et étudiante hôte et toute autre
 personne en formation peut exprimer son avis et émettre des propositions.
+4
 Les domaines et les modalités de participation à la vie de l'établissement
 sont définis dans le règlement d'organisation de l'assemblée des étudiants et
 étudiantes.
-4
+
+14
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
 
 Art. 46
 
@@ -686,19 +693,11 @@ membres du comité, les règles générales d'organisation et de fonctionnement
 de l'assemblée, les domaines et les modalités de participation à la vie de l'établissement.
 3
 Le conseil de direction alloue un budget à l'assemblée des étudiants et étudiantes et met à sa disposition les locaux nécessaires à son fonctionnement.
-
-14
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
+4
 Les membres du comité de l'assemblée des étudiants et étudiantes ou les
 personnes représentant le comité dans les groupes de travail ne sont pas rémunérés.
 5
 La commission de la HEP-PH FR édicte les directives y relatives.
-4
-
 Art. 47
 Assemblée des étudiants et étudiantes – Attributions
 1
@@ -722,6 +721,13 @@ Ils font preuve de respect tant envers le corps enseignant et le personnel de
 la HEP-PH FR qu'envers leurs collègues.
 3
 Ils se conforment aux règles édictées par l'institution.
+
+15
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 2.5.2
 
 Sanctions disciplinaires (art. 14 LHEPF)
@@ -737,21 +743,10 @@ b) perturbe l'enseignement ou le fonctionnement de la HEP-PH FR ou de
 l'établissement qui l'accueille pour les stages;
 c) viole les dispositions légales ou réglementaires appliquées à la HEP-PH
 FR ou sur les lieux de stage;
-
-15
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
-d)
-e)
+d) commet ou tente de commettre une fraude ou un plagiat;
+e) manifeste tout autre comportement indigne de la profession enseignante;
 f)
-
-commet ou tente de commettre une fraude ou un plagiat;
-manifeste tout autre comportement indigne de la profession enseignante;
 nuit à l'image de la HEP-PH FR.
-
 Art. 50
 Sanctions disciplinaires
 1
@@ -775,6 +770,13 @@ qu'après un avertissement écrit. Toutefois, en cas de violation grave, l'étud
 peut être suspendu-e ou exclu-e sans avertissement préalable.
 6
 Les dispositions du droit pénal sont réservées.
+
+16
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 Art. 51
 Procédure
 1
@@ -788,13 +790,6 @@ Le genre et la mesure de la sanction sont déterminés en tenant compte des
 circonstances et du comportement de l'étudiant ou l'étudiante, de l'étudiant ou
 l'étudiante hôte ou de la personne en formation, de la faute commise et de
 l'atteinte portée au fonctionnement de l'institution.
-
-16
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
 3 Structure
 3.1
 
@@ -823,15 +818,21 @@ Art. 55
 
 Coopération dans le cadre de formations de niveau tertiaire
 (art. 26 LHEPF)
-
+1
 La HEP-PH FR peut collaborer avec d'autres hautes écoles dans le cadre de
 formations de niveau tertiaire.
-2
 La HEP-PH FR peut collaborer avec des hautes écoles universitaires dans le
 cadre de programmes doctoraux.
-3
+2
+
+17
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 Les conditions d'études et d'octroi de ces diplômes sont fixées par des règlements interinstitutionnels.
-1
+3
 
 Art. 56
 
@@ -841,17 +842,8 @@ Le diplôme confère le grade de bachelor et le titre d'aptitude à enseigner.
 2
 Le diplôme contient:
 a) la dénomination de la haute école et du canton ou des cantons qui délivrent ou reconnaissent le diplôme;
-b)
-c)
-
-les données personnelles de la personne diplômée;
-la mention «Diplôme d'enseignement au degré primaire»;
-17
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
+b) les données personnelles de la personne diplômée;
+c) la mention «Diplôme d'enseignement au degré primaire»;
 d) les années de scolarité pour lesquelles le diplôme est valable;
 e) les disciplines que la personne diplômée est habilitée à enseigner;
 f)
@@ -877,6 +869,13 @@ formation complémentaire, seule ou en collaboration avec d'autres partenaires.
 4
 Le secteur de la formation continue s'engage activement dans les réseaux
 cantonaux et nationaux. Il prend en considération les décisions et les recommandations des différentes instances intercantonales et nationales.
+
+18
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 3.3
 3.3.1
 
@@ -888,16 +887,8 @@ Art. 58
 La HEP-PH FR intègre les résultats des activités de recherche et de développement à son enseignement et en assure le transfert vers les pratiques professionnelles. Elle valorise l'innovation par le biais de ses activités de recherche et de développement.
 2
 La HEP-PH FR contribue par ses activités de recherche et de développement et ses prestations à des tiers au développement durable du canton.
-
-18
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
-Elle favorise par les prestations qu'elle fournit à des tiers l'accès à des processus scientifiques de tous les milieux intéressés.
 3
-
+Elle favorise par les prestations qu'elle fournit à des tiers l'accès à des processus scientifiques de tous les milieux intéressés.
 3.3.2
 
 Recherche et développement
@@ -927,8 +918,15 @@ Le conseil de la recherche est une instance consultative du conseil de direction
 Il est constitué du doyen ou de la doyenne du secteur de la recherche et des
 prestations à des tiers, du ou de la manager de la recherche, des responsables
 des unités de recherche et d'un membre de la direction de l'Institut de plurilinguisme.
+19
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
 3
+
 La commission de la HEP-PH FR adopte les directives y relatives.
+
 Art. 62
 Unités de recherche
 1
@@ -940,20 +938,13 @@ au programme de recherche validé par le conseil de direction. Elles assurent
 le lien avec la formation initiale et la formation continue dans leur domaine
 de recherche respectif et peuvent fournir des prestations de services à des
 tiers.
-19
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
+3
 Les unités de recherche sont directement rattachées au conseil de direction.
+4
 Le conseil de direction nomme, pour une durée de quatre ans renouvelable,
 une personne responsable de la direction de l'unité.
 5
 La commission de la HEP-PH FR adopte les directives y relatives.
-3
-4
-
 3.3.3
 
 Service de documentation et multimédia
@@ -975,6 +966,13 @@ Art. 64
 1
 La HEP-PH FR peut facturer les prestations de services qu'elle fournit à des
 tiers.
+
+20
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 4
 
 Voies de droit
@@ -995,16 +993,8 @@ sur la réclamation dans un bref délai.
 4
 Le conseil de direction mène la procédure avec célérité. Il établit les faits
 sans être limité par le contenu de la réclamation.
-
-20
-
-433.11
-
-Haute Ecole pédagogique Fribourg – R
-
-La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
 5
-
+La décision sur réclamation est rendue par écrit; elle est brièvement motivée.
 Art. 66
 Procédure de plainte (art. 51 LHEPF)
 1
@@ -1026,7 +1016,12 @@ Elle statue sur la recevabilité et le bien-fondé de la plainte. La décision s
 plainte est rendue par écrit; elle est brièvement motivée. L'autorité de plainte
 statue également sur les frais de procédure en cas de plainte téméraire ou
 abusive.
-5
+21
+
+433.11
+
+Haute Ecole pédagogique Fribourg – R
+
 Le recteur ou la rectrice est l'autorité de recours contre la décision du doyen
 ou de la doyenne ou du responsable administratif ou de la responsable administrative qui déclare la plainte irrecevable ou mal fondée ou qui met des frais
 de procédure à la charge du plaignant ou de la plaignante.
@@ -1034,8 +1029,9 @@ de procédure à la charge du plaignant ou de la plaignante.
 La Direction est l'autorité de recours contre la décision du recteur ou de la
 rectrice qui déclare la plainte irrecevable ou mal fondée ou qui met des frais
 de procédure à la charge du plaignant ou de la plaignante.
+5
 
-21
+22
 
 433.11
 
@@ -1046,38 +1042,98 @@ Adoption
 Elément touché
 
 14.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 
 Acte
+Art. 26
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
 
 Type de
 modification
 acte de base
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
 01.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 
 Source (ROF depuis 2002)
 
 2020_008
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 26
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
 
 Type de
 modification
 acte de base
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Adoption
 14.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 
-22
+23
 
 2020_008
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124

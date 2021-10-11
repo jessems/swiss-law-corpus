@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182490/de"
+version: "2021-10-12"
+source: "https://www.lexfind.ch/tolv/209831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.11
 Reglement über die Pädagogische Hochschule Freiburg
 (PHFR)
-vom 14.01.2020 (Fassung in Kraft getreten am 01.01.2020)
+vom 14.01.2020 (Fassung in Kraft getreten am 12.10.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 30. September 2011 über die Förderung
@@ -394,18 +394,29 @@ b) die Vorbildungsausweise und Diplome;
 c) einen Auszug aus dem Strafregister;
 d) den Beleg für die Zahlung der Einschreibegebühr.
 Art. 26
-Aufnahmeentscheid
+Aufnahmebestätigung
 1
-Nach Prüfung der von der kandidierenden Person im Verfahren eingereichten Unterlagen und gemäss den Bedingungen für die Aufnahme der Studierenden in die Grundausbildung entscheidet die Aufnahmekommission über
-die Aufnahme.
+Die Aufnahmebestätigung wird den kandidierenden Personen ausgestellt,
+welche die Aufnahmebedingungen (Art. 22) erfüllen, wobei die Aufnahmegesuche in der Reihenfolge des Eingangs der vollständigen Dossiers berücksichtigt werden. Dossiers von Personen, die bis zum Ende des laufenden
+Schuljahres ihren Abschluss erwerben werden, gelten als vollständig.
 2
-Die Aufnahmekommission behält sich das Recht vor, die Aufnahme aufgrund des Strafregisterauszugs abzulehnen. Dieser Entscheid muss begründet
-werden.
+Die Aufnahmebestätigung gilt für das akademische Studienjahr, für das sie
+erlassen wurde, und für das nachfolgende Studienjahr.
 3
-Der Aufnahmeentscheid wird der kandidierenden Person schriftlich mitgeteilt.
+Der Ausbildungsbeginn von kandidierenden Personen, für welche die Aufnahmekapazität der HEP-PH FR nicht ausreicht, wird um ein Jahr verschoben.
 4
-Der Aufnahmeentscheid gilt nur für das akademische Studienjahr, für das er
-erlassen wurde. Die Bestimmungen über die «Admission sur Dossier» bleiben vorbehalten (Art. 22 Abs. 1 Bst. d).
+Die Bestimmungen über die «Admission sur Dossier» bleiben vorbehalten
+(Art. 22 Abs. 1 Bst. d).
+5
+Die Aufnahme kann aufgrund des Strafregisterauszugs abgelehnt werden.
+Diese Ablehnung muss begründet werden.
+
+9
+
+433.11
+
+Pädagogische Hochschule Freiburg – R
+
 2.1.2
 
 Immatrikulation
@@ -414,17 +425,9 @@ Art. 27
 1
 Immatrikuliert sind Studierende, die aufgenommen wurden und die mit der
 Einschreibung verbundenen Gebühren und Beiträge bezahlt haben.
-
-9
-
-433.11
-
-Pädagogische Hochschule Freiburg – R
-
+2
 An der HEP-PH FR immatrikulierte Personen können an den von der HEPPH FR angebotenen Lehrveranstaltungen teilnehmen und die Infrastruktur
 und alle anderen Leistungen der HEP-PH FR nutzen.
-2
-
 2.1.3
 
 Beurlaubung oder Studienabbruch
@@ -443,11 +446,12 @@ Beurlaubte Studierende bleiben an der HEP-PH FR immatrikuliert.
 4
 Die Beurlaubungssemester gelten für die Berechnung der Studiendauer als
 ordentliche Studiensemester. Der Direktionsrat kann in besonderen Fällen gegebenenfalls Ausnahmen bewilligen.
-5
 Beurlaubten Studierenden wird eine ermässigte Studiengebühr (Beurlaubungsgebühr) in Rechnung gestellt. Ausgenommen davon sind Studienunterbrüche im Zusammenhang mit dem Nichtbestehen einer Abschlussprüfung,
 für welche die volle Semestergebühr erhoben wird.
 6
 Die genauen Einzelheiten werden in internen Weisungen festgelegt.
+5
+
 Art. 29
 Studienabbruch
 1
@@ -458,19 +462,20 @@ Wird der Studienabbruch vor dem 30. September für das Herbstsemester
 oder vor dem 15. März für das Frühjahrsemester mitgeteilt, so wird das Semester nicht in die Studiendauer mit eingerechnet. Nach diesen Fristen wird
 das Semester mitgezählt und die Studentin oder der Student erhält für die
 Lehrveranstaltungen des Semesters die Note F oder das Ergebnis «nicht erreicht».
-3
-Wenn eine Studentin oder ein Student trotz einer an die letzte bekannte
-Adresse verschickten Mahnung den Studienveranstaltungen und Prüfungen
-dauerhaft unentschuldigt fernbleibt, wird davon ausgegangen, dass sie oder er
-das Studium abgebrochen hat.
-4
-Ausnahmesituationen bleiben vorbehalten.
 
 10
 
 433.11
 
 Pädagogische Hochschule Freiburg – R
+
+Wenn eine Studentin oder ein Student trotz einer an die letzte bekannte
+Adresse verschickten Mahnung den Studienveranstaltungen und Prüfungen
+dauerhaft unentschuldigt fernbleibt, wird davon ausgegangen, dass sie oder er
+das Studium abgebrochen hat.
+4
+Ausnahmesituationen bleiben vorbehalten.
+3
 
 Art. 30
 Exmatrikulation
@@ -511,7 +516,6 @@ Die Gebühren und Beiträge werden nicht zurückerstattet.
 2
 Eine Person, die wegen Nichtzahlung der Gebühren und Beiträge exmatrikuliert wurde, muss den geschuldeten Betrag begleichen, bevor sie eine neues
 Zulassungsgesuch stellt.
-
 11
 
 433.11
@@ -1057,29 +1061,93 @@ Pädagogische Hochschule Freiburg – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 
 Berührtes Element
 Erlass
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 26 Abs. 5
 
 Änderungstyp
 Grunderlass
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+
+Quelle (ASF seit 2002)
 2020_008
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124
+
+Inkrafttreten
+01.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+
+Quelle (ASF seit 2002)
+2020_008
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124
+2021_124
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 26 Abs. 5
 
 Änderungstyp
 Grunderlass
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 14.01.2020
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
+12.10.2021
 
 23
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2020
-2020_008
