@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/6441/show_as_json"
+version: "2021-10-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/6930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Pädagogische Hochschule Freiburg
 
 (PHFR)
 
-vom 14.01.2020 (Fassung in Kraft getreten am 01.01.2020)
+vom 14.01.2020 (Fassung in Kraft getreten am 12.10.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -247,15 +247,17 @@ beschliesst:
 - c) einen Auszug aus dem Strafregister;
 - d) den Beleg für die Zahlung der Einschreibegebühr.
 
-###### Art. 26 Aufnahmeentscheid
+###### Art. 26 Aufnahmebestätigung
 
-<sup>1</sup> Nach Prüfung der von der kandidierenden Person im Verfahren eingereichten Unterlagen und gemäss den Bedingungen für die Aufnahme der Studierenden in die Grundausbildung entscheidet die Aufnahmekommission über die Aufnahme.
+<sup>1</sup> Die Aufnahmebestätigung wird den kandidierenden Personen ausgestellt, welche die Aufnahmebedingungen (Art. 22) erfüllen, wobei die Aufnahmegesuche in der Reihenfolge des Eingangs der vollständigen Dossiers berücksichtigt werden. Dossiers von Personen, die bis zum Ende des laufenden Schuljahres ihren Abschluss erwerben werden, gelten als vollständig.
 
-<sup>2</sup> Die Aufnahmekommission behält sich das Recht vor, die Aufnahme aufgrund des Strafregisterauszugs abzulehnen. Dieser Entscheid muss begründet werden.
+<sup>2</sup> Die Aufnahmebestätigung gilt für das akademische Studienjahr, für das sie erlassen wurde, und für das nachfolgende Studienjahr.
 
-<sup>3</sup> Der Aufnahmeentscheid wird der kandidierenden Person schriftlich mitgeteilt.
+<sup>3</sup> Der Ausbildungsbeginn von kandidierenden Personen, für welche die Aufnahmekapazität der HEP-PH FR nicht ausreicht, wird um ein Jahr verschoben.
 
-<sup>4</sup> Der Aufnahmeentscheid gilt nur für das akademische Studienjahr, für das er erlassen wurde. Die Bestimmungen über die «Admission sur Dossier» bleiben vorbehalten (Art. 22 Abs. 1 Bst. d).
+<sup>4</sup> Die Bestimmungen über die «Admission sur Dossier» bleiben vorbehalten (Art. 22 Abs. 1 Bst. d).
+
+<sup>5</sup> Die Aufnahme kann aufgrund des Strafregisterauszugs abgelehnt werden. Diese Ablehnung muss begründet werden.
 
 ### 2.1.2 Immatrikulation
 
@@ -655,9 +657,21 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.01.2020 | Erlass | Grunderlass | 01.01.2020 | 2020_008 |
+| 12.10.2021 | Art. 26 | Titel geändert | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 Abs. 1 | geändert | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 Abs. 2 | geändert | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 Abs. 3 | geändert | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 Abs. 4 | geändert | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 Abs. 5 | eingefügt | 12.10.2021 | 2021_124 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.01.2020 | 01.01.2020 | 2020_008 |
+| Art. 26 | Titel geändert | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 Abs. 1 | geändert | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 Abs. 2 | geändert | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 Abs. 3 | geändert | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 Abs. 4 | geändert | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 Abs. 5 | eingefügt | 12.10.2021 | 12.10.2021 | 2021_124 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/6441/show_as_json"
+version: "2021-10-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/6930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la Haute Ecole pédagogique Fribourg
 
 (RHEPF)
 
-du 14.01.2020 (version entrée en vigueur le 01.01.2020)
+du 14.01.2020 (version entrée en vigueur le 12.10.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -247,15 +247,17 @@ Arrête:
 - c) un extrait du casier judiciaire;
 - d) la preuve du paiement de la taxe d'inscription.
 
-###### Art. 26 Décision d'admission
+###### Art. 26 Attestation d'admission
 
-<sup>1</sup> Après analyse des documents fournis par les personnes candidates lors de la procédure d'admission et sur la base des conditions d'admission à la formation initiale, la commission d'admission décide de l'admission.
+<sup>1</sup> L'attestation d'admission est délivrée aux personnes candidates remplissant les conditions (art. 22), étant précisé que les demandes d'admission sont retenues par ordre d'arrivée de dossiers complets. Sont considérés comme complets les dossiers en attente de diplôme prévu pour la fin de l'année scolaire en cours.
 
-<sup>2</sup> La commission d'admission se réserve le droit de refuser l'admission sur la base de l'extrait du casier judiciaire. Cette décision doit être motivée.
+<sup>2</sup> L'attestation d'admission est valable pour la rentrée académique pour laquelle elle a été rendue et la suivante.
 
-<sup>3</sup> La décision d'admission est communiquée par écrit à la personne candidate.
+<sup>3</sup> L'entrée en formation des personnes candidates qui dépassent la capacité d'accueil de la HEP-PH FR est reportée d'une année.
 
-<sup>4</sup> La décision d'admission n'est valable que pour l'année académique pour laquelle elle a été rendue. Sont réservées les dispositions concernant la procédure d'admission sur dossier (art. 22 al. 1 let. d).
+<sup>4</sup> Sont réservées les dispositions concernant la procédure d'admission sur dossier (art. 22 al. 1 let. d).
+
+<sup>5</sup> L'admission peut être refusée sur la base de l'extrait du casier judiciaire. Ce refus doit être motivé.
 
 ### 2.1.2 Immatriculation
 
@@ -655,9 +657,21 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.01.2020 | Acte | acte de base | 01.01.2020 | 2020_008 |
+| 12.10.2021 | Art. 26 | titre modifié | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 al. 1 | modifié | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 al. 2 | modifié | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 al. 3 | modifié | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 al. 4 | modifié | 12.10.2021 | 2021_124 |
+| 12.10.2021 | Art. 26 al. 5 | introduit | 12.10.2021 | 2021_124 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.01.2020 | 01.01.2020 | 2020_008 |
+| Art. 26 | titre modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 al. 1 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 al. 2 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 al. 3 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 al. 4 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 26 al. 5 | introduit | 12.10.2021 | 12.10.2021 | 2021_124 |
