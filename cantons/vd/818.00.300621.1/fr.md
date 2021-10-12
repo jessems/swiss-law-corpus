@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.300621.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-06-26"
-source: "https://www.lexfind.ch/tolv/207592/fr"
+version: "2021-10-13"
+source: "https://www.lexfind.ch/tolv/209814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33529"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 26.06.2021 (Actuelle)
-Document généré le : 06.07.2021
+Entrée en vigueur dès le 13.10.2021 (Actuelle)
+Document généré le : 19.10.2021
 
 ARRÊTÉ
 818.00.300621.1
@@ -108,6 +108,24 @@ l'ordonnance COVID-19 situation particulière[A].
 
 situation particulière (RS 818.101.26)
 
+Art. 5a
+
+Restaurants, bars, cafés et buvettes 1
+
+1 En dérogation à l'article 51 du règlement d'application de la loi du 16 mai 2006 sur l'énergie, les
+
+chauffages électriques en plein air sont admis à titre exceptionnel sur les terrasses des restaurants,
+bars, cafés et buvettes jusqu'au 30 avril 2022.
+2 Leur installation n'est pas soumise à autorisation communale. Elle doit être annoncée à la
+
+municipalité au moyen d'un formulaire mis à disposition par le service en charge de l'énergie.
+
+1
+
+Modifié par le arrêté du 13.10.2021 entré en vigueur le 13.10.2021
+
+2
+
 Art. 6
 
 Allégements ponctuels et mesures complémentaires
@@ -124,7 +142,6 @@ de la formation, de la jeunesse et de la culture.
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
 situation particulière (RS 818.101.26)
-2
 
 Art. 7
 
@@ -176,6 +193,8 @@ Directives d'application
 sociale sont compétents pour ordonner, par voie de directives, les dispositions d'application du présent
 arrêté.
 
+3
+
 Art. 11
 
 Abrogation
@@ -196,4 +215,4 @@ Entrée en vigueur
 
 1 Le présent arrêté entre en vigueur le 26 juin 2021.
 
-3
+4
