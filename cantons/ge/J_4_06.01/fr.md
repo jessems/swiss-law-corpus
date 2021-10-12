@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2021-06-16"
-source: "https://www.lexfind.ch/tolv/206850/fr"
+version: "2021-10-13"
+source: "https://www.lexfind.ch/tolv/209619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
 
 rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
 
-Texte en vigueur
-Dernières modifications au 16 juin 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 13 octobre 2021
 
 Règlement d'exécution de la loi
 sur le revenu déterminant unifié
@@ -36,16 +37,16 @@ Institutions admises à utiliser le revenu déterminant unifié
 1 Les institutions admises à utiliser le revenu déterminant unifié pour le calcul de leurs prestations tarifaires, de
 leurs émoluments ou pour l'application de tarifs, au sens des articles 2, alinéas 2, lettre a, et 3, et 12, lettre c,
 de la loi, sont les suivantes :
-a) Institution genevoise de maintien à domicile(6) (IMAD) : application de tarifs;
-b) office cantonal de la culture et du sport(5) : application de tarifs;
+a) Institution genevoise de maintien à domicile (IMAD) : application de tarifs;
+b) office cantonal de la culture et du sport : application de tarifs;
 c) service dentaire scolaire : application de tarifs;
 d) service de protection des mineurs : application de tarifs;
-e) service des bourses et prêts d’études : application de l’exonération partielle des écolages aux élèves des
-écoles accréditées pour l’enseignement de la musique, de la rythmique, de la danse et du théâtre et octroi
-du chèque annuel de formation;(4)
-f) office cantonal du logement et de la planification foncière : accès à un logement d'utilité publique et calcul
-de la surtaxe liée à ce dernier;
-g) office médico-pédagogique : application de tarifs.(7)
+e) office médico-pédagogique : application de tarifs;
+f) service des bourses et prêts d’études : application de l’exonération partielle des écolages aux élèves des
+écoles accréditées pour l’enseignement de la musique, de la rythmique, de la danse et du théâtre;
+g) service des bourses et prêts d’études : octroi du chèque annuel de formation;
+h) office cantonal du logement et de la planification foncière : accès à un logement d'utilité publique et calcul
+de la surtaxe liée à ce dernier.(8)
 2 Les services de l'Etat visés à l'article 2, alinéa 2, lettre b, de la loi, sont les suivants :
 a) le service de protection de l'adulte;
 b) le service de protection des mineurs.
@@ -71,11 +72,11 @@ placées sous la responsabilité du département chargé des politiques sociales
 g) la qualification des incidents, leur signalement à l’office cantonal des systèmes d’information et du
 numérique(5) et la contribution à leur résolution;
 h) la sécurité du dispositif du système d’information du revenu déterminant unifié;
-i) le contrôle interne du système d’information du revenu déterminant unifié selon le modèle défini par le
-département chargé des politiques sociales;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
+i) le contrôle interne du système d’information du revenu déterminant unifié selon le modèle défini par le
+département chargé des politiques sociales;
 j) la supervision du contrôle interne effectué par les services et entités intégrés au dispositif du revenu
 déterminant unifié en adéquation avec le contrôle interne visé à la lettre i.
 
@@ -107,7 +108,7 @@ a) le revenu de l'activité dépendante, respectivement indépendante, y compris
 régimes de l'assurance-chômage, de l'assurance-maladie, de l'assurance-accidents, de l'assurance
 militaire et des allocations pour perte de gain;
 b) les rentes et pensions;
-c) les prestations versées au titre de la législation fédérale et cantonale en matière d'allocations familiales. (2)
+c) les prestations versées au titre de la législation fédérale et cantonale en matière d'allocations familiales.(2)
 4 Sont déduites des revenus bruts les pensions alimentaires et les contributions d'entretien pour les enfants
 versées au conjoint divorcé, séparé judiciairement ou de fait, ainsi que les contributions d'entretien versées au
 partenaire ou ex-partenaire enregistré en cas de suspension de la vie commune ou de dissolution du partenariat
@@ -140,22 +141,20 @@ c) les frais liés à un handicap visés à l'article 5, alinéa 1, lettre g, de
 conformément à l'article 6A, lettre b, du présent règlement.
 3 Les coefficients et forfaits au sens des alinéas 1 et 2 sont fixés par le département chargé des politiques
 sociales, en fonction des calculs effectués par l'administration fiscale cantonale. Ils sont révisés périodiquement.
-Art. 6A(2)
-
-Période de prise en compte des éléments en cas d'actualisation
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
+
+Art. 6A(2) Période de prise en compte des éléments en cas d'actualisation
 En application de l'article 10, alinéa 4, de la loi, les éléments suivants sont actualisés sur la base de la situation
 au 31 décembre de l'année précédant l'actualisation :
 a) le produit de l'activité lucrative indépendante visé à l'article 4, alinéa 1, lettre b, de la loi;
 b) les frais liés à un handicap visés à l'article 5, alinéa 1, lettre g, de la loi;
 c) les frais médicaux et dentaires à charge visés à l'article 5, alinéa 1, lettre h, de la loi;
 d) les éléments de fortune immobilière et mobilière visés à l'article 6 de la loi.
-Art. 6B(2) Actualisation en lien avec les prestations tarifaires
+Art. 6B(8) Actualisation en lien avec les prestations tarifaires
 Le processus d'actualisation du revenu déterminant unifié selon l'article 10, alinéas 1 et 3, de la loi s'applique
-également aux prestations délivrées par les services et institutions visés à l'article 1, alinéa 1, lettre f, et alinéa
-3, du présent règlement.
+également aux prestations visées par l'article 1, alinéa 1, lettres g et h, et alinéa 3, du présent règlement.
 
 Chapitre III
 
@@ -198,25 +197,7 @@ Traitement et protection des données
 Chaque service ou entité ayant accès à la base unique de données du revenu déterminant unifié au sens de
 l’article 2 de la loi est tenu au respect des dispositions légales en matière de protection des données, de secret
 fiscal et de communication des données liées au revenu déterminant unifié.
-Art. 9A(2) Entraide administrative
-1 En vue de prévenir des versements indus de prestations sociales, les services et institutions délivrant des
-prestations visées à l'article 13 de la loi, ainsi que l’office cantonal de la population et des migrations et
-l’administration fiscale cantonale en qualité de services fournisseurs de données au sens de l’article 13C de la
-loi, peuvent requérir entre eux, au besoin par voie électronique, les pièces et informations nécessaires et
-pertinentes pour accomplir les tâches suivantes :
-a) établir le droit aux prestations;
-b) calculer et verser les prestations;
-c) demander la restitution des prestations indûment versées et faciliter les procédures de recouvrement y
-relatives.
-2 Le département chargé des politiques sociales, soit pour lui l’office de l’action, de l’insertion et de l’intégration
-sociales(5), tient à jour un fichier des services et collaborateurs autorisés à consulter et transmettre les pièces et
-informations au sens de l'alinéa 1. Ce fichier est mis à jour périodiquement.
-silgeneve, 3
-
-rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
-3 Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les
-
-services et institutions visés à l'alinéa 1 peuvent s'échanger les pièces et informations qu'elle a fournies.
+Art. 9A(8)
 Art. 10(2) Autorité sur les données
 Les services et entités intégrés au dispositif du revenu déterminant unifié sont responsables des données qu’ils
 fournissent au système d’information du revenu déterminant unifié, en termes de qualité, de sécurité et de
@@ -227,6 +208,9 @@ Niveaux et modalités d’accès aux données
 1 L'accès à la base unique de données du revenu déterminant unifié comporte 4 niveaux :(2)
 a) l’accès à un code tarifaire;
 b) l’accès au montant du revenu déterminant unifié;
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
 c) l'accès au détail du calcul du revenu déterminant unifié;(2)
 d) l'accès au détail des prestations sociales.(2)
 2 Les services et entités qui utilisent le revenu déterminant unifié doivent disposer de l’autorisation formelle du
@@ -236,12 +220,13 @@ Autorisations d’accès à la base unique de données du revenu déterminant un
 1 Les services et entités intégrés au dispositif du revenu déterminant unifié attribuent les droits d’accès à la
 base unique de données du revenu déterminant unifié. Les collaborateurs autorisés n’accèdent qu’aux données
 qui sont nécessaires à leur activité.
-2 Les services qui accordent des prestations sociales au sens de l’article 2, alinéa 1, de la loi, ainsi que ceux
-visés par l'article 2, alinéa 2, lettres b et c, de la loi, déterminent le niveau d’accès selon l’article 11, alinéa 1,
-lettres b, c ou d, du présent règlement.(2)
+2 Les services qui accordent des prestations sociales au sens de l’article 2, alinéa 1, de la loi, ceux visés par
+l'article 2, alinéa 2, lettres b et c, de la loi, ainsi que le service des bourses et prêts d’études pour l'octroi du
+chèque annuel de formation, déterminent le niveau d’accès selon l’article 11, alinéa 1, lettres b, c ou d, du
+présent règlement.(8)
 3 Les services et entités qui utilisent le revenu déterminant unifié pour le calcul de prestations tarifaires au sens
-de l’article 1, alinéa 1, lettres a à e, du présent règlement, disposent du niveau d’accès visé à l’article 11,
-alinéa 1, lettre a, du présent règlement.(2)
+de l’article 1, alinéa 1, lettres a à f, du présent règlement, disposent du niveau d’accès visé à l’article 11, alinéa 1,
+lettre a, du présent règlement.(8)
 4 Les collaborateurs qui ont accès à la base unique de données du revenu déterminant unifié au sens de l’article
 11, alinéa 1, lettres a, b et c, du présent règlement sont tenus au secret fiscal et sont assermentés au sens de
 l’article 11, alinéas 2 et 3, de la loi de procédure fiscale, du 4 octobre 2001.
@@ -278,11 +263,7 @@ Art. 17
 Dispositions transitoires
 1 Le calcul du revenu déterminant unifié des personnes visées à l’article 17, alinéa 2, de la loi, se fait
 manuellement par les services lors de chaque demande de prestations.
-silgeneve, 4
-
-rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
 2 Jusqu’au 31 mars 2016, les subventions personnalisées HM et les allocations de logement visées à l’article
-
 91 du règlement d’exécution de la loi générale sur le logement et la protection des locataires, du 24 août
 1992, ne sont pas prises en compte pour le calcul des prestations complémentaires fédérales et cantonales à
 l’assurance-vieillesse, survivants et invalidité.
@@ -293,6 +274,9 @@ continuent à s'appliquer, pendant une période de 2 ans à compter de l'entrée
 de la manière suivante :
 a) pour les personnes soumises à l’impôt au barème ordinaire, le revenu déterminant est calculé sur la base
 du revenu brut fiscal résultant du dernier avis de taxation de l'administration fiscale cantonale, multiplié par
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
 le coefficient 0,96, augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la
 loi;
 b) pour les personnes imposées à la source, le revenu déterminant est calculé sur la base du produit brut de
@@ -302,7 +286,7 @@ Modification du 3 mai 2017
 4 En cas de non-disponibilité des éléments de revenus et de fortune, le calcul du socle du revenu déterminant
 unifié pour l’année 2017, basé sur les éléments de revenus bruts retenus par l’administration fiscale cantonale
 en 2015, reste soumis aux dispositions de l’ancien droit. L’ancien droit s’applique également au calcul du socle
-du revenu déterminant unifié pour les années antérieures à 2017.(2)
+du revenu déterminant unifié pour les années antérieures à 2017. (2)
 
 Annexe (Art. 8, al. 1)
 Données contenues dans la base unique de données du revenu déterminant unifié et visées à l’article
@@ -335,9 +319,6 @@ numéro d’appartement
 lettre g : identifiant de la personne créé par l’office cantonal de la
 population et des migrations à l’usage exclusif du revenu
 déterminant unifié
-silgeneve, 5
-
-rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
 numéro de référence OCPM codé
 lettre h : employeur
 raison sociale
@@ -347,6 +328,9 @@ type d’adresse
 adresse
 office postal
 commune
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
 lettre i : situation familiale
 état civil et statut des enfants
 lettre j : filiation
@@ -387,10 +371,6 @@ Sexe du contribuable
 Numéro de référence du contribuable
 N° AVS13 du contribuable
 Nom du contribuable à la date de l'assujettissement
-silgeneve, 6
-
-rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
-Nom de la donnée
 Prénom du contribuable à la date de l'assujettissement
 Etat civil du contribuable à la date de l'assujettissement
 Nom du conjoint
@@ -400,6 +380,10 @@ Date de naissance du conjoint
 Etat civil du conjoint
 Sexe du conjoint
 N° de référence du conjoint
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
+Nom de la donnée
 N° AVS13 du conjoint
 Nom du conjoint à la date de l'assujettissement
 Prénom du conjoint à la date de l'assujettissement
@@ -434,6 +418,7 @@ n.t. : 1, 4/2, 4/3, 5, 6, 10, 11/1 phr. 1,
 6. n.t. : rectification selon 7C/1, B 2 05
 (1/1a)
 7. n. : 1/1g
+8. n.t. : 1/1, 6B, 12/2, 12/3; a. : 9A
 
 Date
 d'adoption
@@ -464,7 +449,9 @@ vigueur
 27.03.2021
 
 09.06.2021
+06.10.2021
 
 16.06.2021
+13.10.2021
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
