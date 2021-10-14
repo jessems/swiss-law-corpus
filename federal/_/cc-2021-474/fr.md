@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Ordonnance de l’OSAV du 6 août 2021 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège"
 lang: "fr"
-version: "2021-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20210915/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20210915-fr-xml-1.xml"
+version: "2021-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20211015/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20211015-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV<br>instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège
 
-du 6 août 2021 (Etat le 15 septembre 2021)
+du 6 août 2021 (Etat le 15 octobre 2021)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -96,7 +96,7 @@ Les États membres de l’UE et les zones réglementées visées à l’art. 2, 
 
 | Acte de l’UE | Titre et date de publication de l’acte et dates de publication des actes modificateurs |
 |---|---|
-| Règlement d’exécution (UE) 2021/605 | Règlement d’exécution (UE) 2021/605 de la Commission <br>du 7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1453, JO L 313 du 6.9.2021, p. 35 |
+| Règlement d’exécution (UE) 2021/605 | Règlement d’exécution (UE) 2021/605 de la Commission du <br>7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1714, JO L 342 du 27.9.2021, p. 5 |
 
 L’annexe I du règlement d’exécution précité classe certaines zones des États membres concernés dans les trois parties ci-après en fonction du risque d’introduction du virus de la peste porcine africaine:
 
@@ -164,11 +164,19 @@ Roumanie
 
 Slovaquie
 
+## 2 Autres zones infectées conformément au règlement délégué (UE) 2020/687
+
+Aucune zone infectée selon le règlement délégué (UE) 2020/687[^13] n’a été délimitée dans les États membres de l’UE, hors des zones mentionnées au ch. 1.
+
+## 3 Autres zones réglementées conformément au règlement délégué (UE) 2020/687
+
+Aucune zone réglementée selon le règlement délégué (UE) 2020/687[^14] n’a été délimitée dans les États membres de l’UE, hors des zones mentionnées au ch. 1.
+
 [^1]: RS 916.40
 [^2]: RS 916.443.11
 [^3]: RS 817.190
-[^4]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 13 sept. 2021, en vigueur depuis le 15 sept. 2021 (RO 2021 551).
-[^5]: Règlement d’exécution (UE) 2021/605 de la Commission du 7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1453, JO L 313 du 6.9.2021, p. 35.
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 13 oct. 2021, en vigueur depuis le 15 oct. 2021 (RO 2021 611).
+[^5]: Règlement d’exécution (UE) 2021/605 de la Commission du 7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1714, JO L 342 du 27.9.2021, p. 5
 [^6]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles-ci, JO L 174 du 3.6.2020, p. 64; modifié par le règlement délégué (UE) 2021/1140, JO L 247 du 13.7.2021, p. 50
 [^7]: Voir note de bas de page relative à l’art. 2, al. 1, let. a.
 [^8]: Voir note de bas de page relative à l’art. 2, al. 1, let. b.
@@ -176,3 +184,5 @@ Slovaquie
 [^10]: Voir note de bas de page relative à l’art. 2, al. 1, let. b.
 [^11]: Voir note de bas de page relative à l’art. 2, al. 1, let. a.
 [^12]: [RO 2017 7647; 2018 2327, 3455, 3901; 2020 6405 ch. II; 2021 200]
+[^13]: Voir note de bas de page relative à l’art. 2, al. 1, let. b.
+[^14]: Voir note de bas de page relative à l’art. 2, al. 1, let. b.
