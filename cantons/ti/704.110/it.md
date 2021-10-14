@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "704.110"
 title: "Regolamento della legge cantonale sulla geoinformazione"
 lang: "it"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/131170/it"
+version: "2021-10-15"
+source: "https://www.lexfind.ch/tolv/209623/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23325"
 format: "pdf"
 ---
@@ -65,8 +65,8 @@ a) è responsabile dell’infrastruttura cantonale dei geodati (art. 9 cpv. 2);
 1
 2
 
-Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
+Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
 1
 
 704.110
@@ -109,8 +109,8 @@ t) svolge i propri compiti, in particolare quelli indicati alle lettere h), j), 
 articolo, in collaborazione con il CSI;
 u) nell’ambito della geoinformazione prende tutte le decisione non attribuite per competenza ad
 altri servizi o autorità.
-Servizi competenti8
-Art. 69
+Servizi competenti
+Art. 68
 I servizi competenti dell’amministrazione cantonale (in seguito: i servizi competenti):
 a) rilevano i geodati e i geometadati;
 b) strutturano i geodati e i geometadati in base al modello;
@@ -119,20 +119,19 @@ d) gestiscono la distribuzione dei geodati e la loro integrazione nell’infrast
 e) rilasciano le autorizzazioni all’accesso e all’utilizzo;
 f) curano l’elaborazione dei tariffari sugli emolumenti.
 Servizi specializzati
-Art. 6a10 I servizi specializzati dell’amministrazione cantonale (in seguito: i servizi specializzati):
+Art. 6a9 I servizi specializzati dell’amministrazione cantonale (in seguito: i servizi specializzati):
 a) sviluppano i modelli dei geodati, compresi i modelli di rappresentazione e un concetto minimo
 di aggiornamento;
 b) mettono in vigore e rendono pubblici i modelli.
 Centro dei sistemi informativi
 
-Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-5 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-6 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-7 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-8 Nota marginale modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-9 Art. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-10 Art. introdotto dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
+Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+5 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+6 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+7 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+8 Art. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+9 Art. introdotto dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
 3
 4
 
@@ -142,20 +141,20 @@ Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
 1Nell’ambito della geoinformazione il Centro dei sistemi informativi (in seguito: CSI)
 Art. 7
 fornisce al CCgeo e ai servizi competenti l’infrastruttura tecnica assicurando il necessario supporto
-e coordinamento.11
+e coordinamento.10
 2In particolare, tramite il centro di competenza SIT (Sistema informativo del territorio) del Centro dei
 sistemi informativi (in seguito: CCSIT CSI), esso:
 a) definisce in collaborazione con i servizi competenti le proposte di investimenti necessari per
-l’infrastruttura cantonale dei geodati da sottoporre al CCgeo;12
+l’infrastruttura cantonale dei geodati da sottoporre al CCgeo;11
 b) formula un preavviso informatico nell’ambito della certificazione dei modelli di geodati cantonali;
 c) supporta l’elaborazione delle norme tecniche in materia di geoinformazione;
 d) svolge attività di supporto in ambito informatico ai servizi competenti per la produzione e la
-distribuzione dei geodati e geometadati;13
+distribuzione dei geodati e geometadati;12
 e) sulla base delle indicazioni definite dalla strategia ed in collaborazione con i servizi competenti
 acquisisce e realizza gli strumenti informatici per la gestione e la distribuzione dei geodati e ne
-assicura la disponibilità;14
+assicura la disponibilità;13
 f) realizza e mantiene l’infrastruttura informatica necessaria ai flussi dai dati da e verso i servizi
-competenti;15
+competenti;14
 g) acquisisce e definisce la distribuzione degli altri geodati di interesse comune;
 h) svolge i propri compiti, in particolare quelli indicati alle lettere a), c), d), e), e f) del presente
 capoverso, in collaborazione con il CCgeo.
@@ -193,15 +192,15 @@ Modelli di geodati
 1I modelli di geodati descrivono la struttura minima, il contenuto e il grado di dettaglio dei
 Art. 10
 geodati.
-2Essi sono elaborati dai servizi specializzati (art. 6a) e certificati dal CCgeo (art. 5 lett. g).16
-Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-13 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-14 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-15 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-16 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
+2Essi sono elaborati dai servizi specializzati (art. 6a) e certificati dal CCgeo (art. 5 lett. g).15
+Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+12 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+13 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+14 Lett. modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+15 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+10
 11
-12
 
 3
 
@@ -215,12 +214,12 @@ Art. 11
 restituzione visiva dei geodati.
 2Nella descrizione sono stabiliti segnatamente il grado di dettaglio, i segni convenzionali e le
 legende.
-3Essi sono elaborati dai servizi specializzati (art. 6a lett. a).17
+3Essi sono elaborati dai servizi specializzati (art. 6a lett. a).16
 Aggiornamento e storicizzazione
 1Se le leggi speciali non contengono disposizioni concernenti il momento e il genere degli
 Art. 12
 aggiornamenti, i servizi specializzati stabiliscono un concetto minimo di aggiornamento.
-Quest’ultimo tiene conto:18
+Quest’ultimo tiene conto:17
 a) dei requisiti tecnici;
 b) delle esigenze degli utenti;
 c) dello stato della tecnica;
@@ -231,10 +230,10 @@ sicurezza e un onere ragionevole. Il metodo di storicizzazione è documentato.
 Garanzia della disponibilità e archiviazione
 1I servizi competenti conservano i geodati di base cantonali in modo da preservarli e da
 Art. 13
-garantirne inalterata la qualità.19
+garantirne inalterata la qualità.18
 2Essi garantiscono la loro salvaguardia secondo norme riconosciute e lo stato della tecnica. In
 particolare i servizi competenti provvedono a trasferire periodicamente i dati in adeguati formati di
-dati e a una conservazione sicura dei dati trasferiti.20
+dati e a una conservazione sicura dei dati trasferiti.19
 3Per l’archiviazione dei geodati di base cantonali fa stato la concezione in materia di archiviazione
 elaborata per i geodati di base federali di competenza del Cantone (art. 5 lett. q).
 4È in ogni caso riservata l’applicazione della legge sull’archiviazione e sugli archivi pubblici del 15
@@ -263,12 +262,12 @@ II. Autorizzazione all’utilizzo
 1L’autorizzazione all’utilizzo dei geodati di base cantonali per uso privato è concessa se:
 Art. 16
 a) può essere autorizzato l’accesso (art. 15);
-Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-Frase introduttiva modificata dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-19 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-20 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
+Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+Frase introduttiva modificata dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+18 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+19 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+16
 17
-18
 
 4
 
@@ -290,11 +289,11 @@ anche ai terzi ai quali è prevista la comunicazione di dati.
 2. Procedura
 1L’autorizzazione all’utilizzo dei geodati di base cantonali è rilasciata dai servizi
 Art. 17
-competenti mediante controlli organizzativi o tecnici dell’accesso, contratto oppure decisione.21
+competenti mediante controlli organizzativi o tecnici dell’accesso, contratto oppure decisione.20
 2L’autorizzazione può essere limitata per quanto concerne lo scopo, l’intensità o la durata
 dell’utilizzo.
 3In relazione a determinati geodati di base cantonali, i servizi specializzati possono ammettere
-l’utilizzo senza previa autorizzazione.22
+l’utilizzo senza previa autorizzazione.21
 4Per il resto sono applicabili per analogia gli articoli da 25 a 33 OGI.
 3. Obblighi degli utenti
 1Gli utenti dei geodati di base cantonali sono responsabili dell’osservanza delle
@@ -313,7 +312,7 @@ e 2.
 2In funzione di un’interconnessione ottimale, il CCgeo può emanare per questi geoservizi
 prescrizioni in materia di requisiti qualitativi e tecnici. A tale scopo, considera lo stato della tecnica,
 le normative federali e quelle di livello internazionale.
-3I servizi specializzati possono emanare istruzioni complementari nel loro settore specialistico.23
+3I servizi specializzati possono emanare istruzioni complementari nel loro settore specialistico.22
 Scambio di dati tra autorità
 1Su richiesta, i servizi competenti concedono agli altri servizi del Cantone e ai comuni
 Art. 20
@@ -327,15 +326,15 @@ Emolumenti
 Art. 21
 2Questi ultimi sono definiti nei regolamenti settoriali in base al tipo di utilizzo e/o al volume di geodati
 utilizzati.
-3Essi sono riscossi dai servizi competenti.24
+3Essi sono riscossi dai servizi competenti.23
 Attività amministrative straordinarie
 
-Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-23 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-24 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
+Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+22 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+23 Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+20
 21
-22
 
 5
 
@@ -343,7 +342,7 @@ Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
 1Qualora l’accesso o l’utilizzo di geodati di base comportino un’attività amministrativa
 Art. 22
 straordinaria, i servizi competenti devono incassare un emolumento a copertura dei costi a meno
-che l’attività in questione non presenti un interesse pubblico preponderante.25
+che l’attività in questione non presenti un interesse pubblico preponderante.24
 2In tal caso le disposizioni degli articoli 43 e seguenti OGI possono essere applicate per analogia.
 
 Capitolo quinto
@@ -353,15 +352,74 @@ Art. 23
 Il presente regolamento e i suoi allegati sono pubblicati nel Bollettino ufficiale delle leggi
 e degli atti esecutivi del Cantone Ticino ed entrano in vigore il 1. gennaio 2014.
 Pubblicato nel BU 2013, 517.
-Allegato 126
+Allegato 125
 
 Cantone
 
-RS 210 art. 949a
-cpv. 3, 970 cpv. 2
+Registro fondiario:
+RS 210
+art. 949a cpv. 3, 970
+designazione del
+fondo, descrizione
+cpv. 2
 RS 211.432.1
-art. 26 cpv. 1 lett. a,
+del fondo,
+proprietario, forma di art. 26 cpv. 1 lett. a,
+proprietà, data di
 27
+acquisto
+Registro fondiario:
+RS 210
+ulteriori dati
+art. 949a
+conformemente a
+cpv. 3, 970
+RS 211.432.1
+eGRISDM
+art. 26 cpv. 1 lett. b
+e c, 98, 101 segg.
+Censimento della
+RS 431.012.1
+circolazione stradale allegato
+sulla rete regionale e
+locale
+Inventario delle vie RS 451
+di comunicazione
+art. 5
+storiche in Svizzera RS 451.1
+(regionale e locale) art. 23 cpv. 1 lett. c
+RS 172.217.1
+art. 10 cpv. 3
+lett. A
+Altri biotopi
+RS 451
+RL
+d’importanza
+art. 18b
+480.100
+regionale e locale
+art. 11
+RL
+480.110
+art. 12
+Inventario cantonale RS 451
+RL
+delle zone golenali art. 18a, 18b
+480.100
+di importanza
+art. 11
+RS 451.31
+RL
+nazionale, regionale art. 3
+480.110
+e locale
+art. 12
+
+Comune
+
+Confederazione
+
+Cantone
 
 [UFG]
 
@@ -369,15 +427,7 @@ URF
 
 A
 
-7-CH
-
-Registro fondiario: ulteriori RS 210 art. 949a
-dati conformemente a
-cpv. 3, 970
-eGRISDM
-RS 211.432.1
-art. 26 cpv. 1 lett. b
-e c, 98, 101 segg.
+7CH
 
 [UFG]
 
@@ -385,35 +435,17 @@ URF
 
 B
 
-8-CH
-
-Censimento della
-circolazione stradale sulla
-rete regionale e locale
-
-RS 431.012.1 allegato
+8CH
 
 [USTRA]
 
-SM
+UMLS
 
 A
 
 X
 
-14-CH
-
-Inventario delle vie di
-comunicazione storiche in
-Svizzera (regionale e
-locale)
-
-RS 451 art. 5
-RS 451.1 art. 23
-cpv. 1 lett. c
-RS 172.217.1
-art. 10 cpv. 3
-lett. a
+14CH
 
 [USTRA]
 
@@ -423,17 +455,7 @@ A
 
 X
 
-17-CH
-
-Altri biotopi d’importanza
-regionale e locale
-
-RS 451 art. 18b
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
+17CH
 
 [UFAM]
 
@@ -443,21 +465,7 @@ A
 
 X
 
-23-CH
-
-Inventario cantonale delle
-zone golenali di
-importanza nazionale,
-regionale
-e locale
-
-RS 451 art. 18a, 18b
-RS 451.31 art. 3
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
+23CH
 
 [UFAM]
 
@@ -467,494 +475,366 @@ A
 
 X
 
-26-CH
+26CH
 
-Inventario cantonale delle RS 451 art. 18a, 18b
-torbiere alte e delle torbiere RS 451.32 art. 3
-di transizione di
-importanza nazionale,
-regionale e locale
+Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 - BU 2019, 14.
+Allegato modificato dal R 13.10.2021; in vigore dal 15.10.2021 - BU 2021, 290; precedenti modifiche:
+BU 2014, 476; BU 2019, 14.
 
-RL 480.100
-art. 11
-RL 480.110
-art. 12
-
-[UFAM]
-
-UNP
-
-A
-
-X
-
-27-CH
-
-Inventario cantonale delle
-paludi di importanza
-nazionale, regionale
-e locale
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
-
-[UFAM]
-
-UNP
-
-A
-
-X
-
-28-CH
-
-RS 451 art. 18a, 18b
-RS 451.33 art. 3
-
-Comune
-
-Identificatore
-
-Confederazione
-
-Registro fondiario:
-designazione del fondo,
-descrizione del fondo,
-proprietario, forma di
-proprietà, data di acquisto
-
-Cantone
-
-Servizio di
-telecaricamento
-
-Confederazione
-
-Livello di autorizzazione
-all’accesso (art. 15)
-
-Servizio competente (RS 510.62 art. 8 cpv. 1)
-[servizio specialistico della Confederazione
-o del Cantone]
-
-Base giuridica
-
-Catasto delle restrizioni
-di diritto pubblico della
-proprietà
-
-Denominazione
-
-Geodati di riferimento
-
-Catalogo dei geodati di base di diritto federale di competenza cantonale
-
-Cpv. modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-Allegato modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14; precedente modifica: BU
-2014, 476.
-
+24
 25
-26
 
 6
 
-704.110
-Servizio competente (RS 510.62 art. 8 cpv. 1)
-[servizio specialistico della Confederazione
-o del Cantone]
-
 Identificatore
 
-X
-
-29-CH
-
-X
-
-A
-
-X
-
-51-CH
-
-UCR
-
-X
-
-A
-
-X
-
-52-CH
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-54-CH
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-55-CH
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-56-CH
-
-Altimetria (misurazione
-ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-57-CH
-
-Nomenclatura
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-58-CH
-
-Beni immobili
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-59-CH
-
-Indirizzi di edifici
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-[UCR]
-
-X
-
-A
-
-X
-
-60-CH
-
-Spostamenti di terreno
-permanenti
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-61-CH
-
-Confini giurisdizionali
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-62-CH
-
-Suddivisioni
-amministrative
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-63-CH
-
-Condotte sotterranee
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-RS 746.1 art. 1
-
-RL 216.300
-art. 2 lett. b
-RL 216.310
-
-[D+M]
-
-UCR
-
-X
-
-A
-
-X
-
-64-CH
-
-Inventario
-dell’approvvigionamento
-con acqua potabile in
-situazioni di emergenza
-
-RS 531.32
-art. 8
-
-RL 722.100
-[UFAM]
-art. 2 lett. b, art. 5
-
-Cantone
-
 Confederazione
 
-Cantone
-
-Inventario cantonale dei
-siti di riproduzione di
-anfibi di importanza
-nazionale, regionale e
-locale
-
-RS 451 art. 18a, 18b
-RS 451.34 art. 5
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
-
-[UFAM]
-
-UNP
-
-Piano per il registro
-fondiario (misurazione
-ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 5
-
-RL 216.300
-art. 2 lett. c
-RL 216.310
-
-[D+M]
-
-UCR
-
-Piano di base–MU–CH
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 5
-
-RL 216.300
-art. 2 lett. f
-RL 216.310
-
-[D+M]
-
-Punti fissi PFP2, PFA2,
-PFP3, PFA3 (misurazione
-ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-RL 216.300
-art. 2 lett. a
-RL 216.310
-
-Copertura del suolo
-(misurazione ufficiale)
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-Oggetti singoli
-(misurazione ufficiale)
-
-[UPAAI]
-
-Comune
-
-Comuni
-
-Comuni
-
-Catasto delle restrizioni
-di diritto pubblico della
-proprietà
-
-A
-
-Confederazione
-
-Geodati di riferimento
+Servizio competente
+(RS 510.62 art. 8 cpv. 1)
+[servizio specialistico della
+Confederazione o del Cantone]
 
 Servizio di
 telecaricamento
 
 Base giuridica
 
-Livello di autorizzazione
-all’accesso (art. 15)
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso
 
 Denominazione
 
-C
+Geodati di
+riferimento
 
-66-CH
+Catalogo dei geodati di base di diritto federale di competenza cantonale
+
+Confederazione
+
+Cantone
+
+Confederazione
+
+Cantone
+
+RS 451
+art. 18a, 18b
+RS 451.32
+art. 3
+
+RL
+480.100
+art. 11
+RL
+480.110
+art. 12
+
+[UFAM]
+
+UNP
+
+A
+
+X
+
+27CH
+
+RL
+[UFAM]
+480.100
+art. 11
+RL
+480.110
+art. 12
+Inventario cantonale RS 451
+RL
+[UFAM]
+dei siti di
+art. 18a, 18b
+480.100
+riproduzione di anfibi RS 451.34
+art. 11
+RL
+di importanza
+art. 5
+480.110
+nazionale, regionale
+e locale
+art. 12
+Piano per il registro RS 510.62
+RL
+[D+M]
+fondiario
+art. 29 segg.
+216.300
+(misurazione
+art. 2 lett. c
+RS 211.432.2
+RL
+ufficiale)
+art. 5
+216.310
+Piano di base–MU– RS 510.62
+RL
+[D+M]
+CH (misurazione
+art. 29 segg.
+216.300
+ufficiale)
+RS 211.432.2 art. 5 art. 2 lett. f
+RL
+216.310
+Punti fissi PFP2,
+RS 510.62
+RL
+[D+M]
+PFA2, PFP3, PFA3 art. 29 segg.
+216.300
+(misurazione
+art. 2 lett. a
+RS 211.432.2
+RL
+ufficiale)
+art. 6
+216.310
+Copertura del suolo RS 510.62
+RL
+[D+M]
+(misurazione
+art. 29 segg.
+216.300
+ufficiale)
+art. 2 lett. b
+RS 211.432.2
+RL
+art. 6
+216.310
+Oggetti singoli
+RS 510.62
+RL
+[D+M]
+(misurazione
+art. 29 segg.
+216.300
+ufficiale)
+art. 2 lett. b
+RS 211.432.2
+RL
+art. 6
+216.310
+Altimetria
+RS 510.62
+RL
+[D+M]
+(misurazione
+art. 29 segg.
+216.300
+ufficiale)
+art. 2 lett. b
+RS 211.432.2
+RL
+art. 6
+216.310
+Nomenclatura
+RS 510.62
+RL
+[D+M]
+(misurazione
+art. 29 segg.
+216.300
+ufficiale)
+art. 2 lett. b
+RS 211.432.2
+RL
+art. 6
+216.310
+Beni immobili
+RS 510.62
+RL
+[D+M]
+(misurazione
+art. 29 segg.
+216.300
+ufficiale)
+art. 2 lett. b
+RS 211.432.2
+RL
+art. 6
+216.310
+Indirizzi di edifici
+RS 510.62
+RL
+[D+M]
+(misurazione
+art. 29 segg.
+216.300
+ufficiale)
+art. 2 lett. b
+RS 211.432.2
+RL
+art. 6
+216.310
+
+UNP
+
+A
+
+X
+
+28CH
+
+UNP
+
+A
+
+X
+
+29CH
+
+Inventario cantonale
+delle torbiere alte e
+delle torbiere di
+transizione di
+importanza
+nazionale, regionale
+e locale
+Inventario cantonale
+delle paludi di
+importanza
+nazionale, regionale
+e locale
+
+RS 451
+art. 18a, 18b
+RS 451.33
+art. 3
+
+Comune
+
+Identificatore
+
+Servizio competente
+(RS 510.62 art. 8 cpv. 1)
+[servizio specialistico della
+Confederazione o del Cantone]
+
+Servizio di
+telecaricamento
+
+Base giuridica
+
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso
+
+Denominazione
+
+Geodati di
+riferimento
+
+704.110
+
+UCR
+
+X
+
+A
+
+X
+
+51CH
+
+UCR
+
+X
+
+A
+
+X
+
+52CH
+
+UCR
+
+X
+
+A
+
+X
+
+54CH
+
+UCR
+
+X
+
+A
+
+X
+
+55CH
+
+UCR
+
+X
+
+A
+
+X
+
+56CH
+
+UCR
+
+X
+
+A
+
+X
+
+57CH
+
+UCR
+
+X
+
+A
+
+X
+
+58CH
+
+UCR
+
+X
+
+A
+
+X
+
+59CH
+
+X
+
+A
+
+X
+
+60CH
+
+[UCR]
+
+Comuni
 
 7
 
@@ -962,77 +842,179 @@ Confederazione
 
 Cantone
 
-Comune
+Spostamenti di
+terreno permanenti
+(misurazione
+ufficiale)
 
-Rete delle piste ciclabili
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
 
-RS 700 art. 3
-cpv. 3 lett. c,
-art. 6 cpv. 3
-RS 172.217.1
-art. 10 cpv. 3
-lett. a
+UCR
 
-RL 725.100
+X
+
+A
+
+X
+
+61CH
+
+Confini
+giurisdizionali
+(misurazione
+ufficiale)
+
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+
+UCR
+
+X
+
+A
+
+X
+
+62CH
+
+Suddivisioni
+amministrative
+(misurazione
+ufficiale)
+
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+
+UCR
+
+X
+
+A
+
+X
+
+63CH
+
+Condotte
+sotterranee
+(misurazione
+ufficiale)
+
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 746.1
+art. 1
+RS 531.32
+art. 8
+RS 814.20
+art. 58
+
+RL
+[D+M]
+216.300
+art. 2 lett. b
+RL
+216.310
+RL
+[D+M]
+216.300
+art. 2 lett. b
+RL
+216.310
+RL
+[D+M]
+216.300
+art. 2 lett. b
+RL
+216.310
+RL
+[D+M]
+216.300
+art. 2 lett. b
+RL
+216.310
+
+UCR
+
+X
+
+A
+
+X
+
+64CH
+
+RL
+722.100
+art. 2 lett.
+b, art. 5
+
+[UFAM]
+
+[UPAAI]
+
+RL
+725.100
 art. 43d
 
 [USTRA]
 
-SM
+UMLS
 
-Superfici per l’avvicendamento delle colture
-conformemente al Piano
-settoriale delle superfici
-per l’avvicendamento delle
-colture
+A
 
-RS 700 art. 6
-cpv. 2 lett. a
-RS 700.1
-art. 26 segg.
-RS 700.1 art. 28
-cpv. 2
+X
 
-RL 701.100
-RL 910.200
+67CH
+
+RL
+701.100
+RL
+910.200
 
 [ARE]
 
-[UPD]
+[UPD-DT] Comuni
 
-Piani direttori cantonali
+A
 
-RS 700
-art. 6 segg.
-RS 700.1
-art. 4 segg.
+X
 
-RL 701.100
-RL 701.110
+68CH
+
+RL
+701.100
+RL
+701.110
+RL
+701.100
+RL
+701.110
+RL
+701.100
+RL
+701.110
+RL
+701.100
 
 [ARE]
 
-UPD
+UPD-DT
 
-Piani di utilizzazione
-(cantonali)
-
-RS 700 art. 14, 26
-
-RL 701.100
-RL 701.110
+A
 
 [ARE]
 
 UPL
-
-Piani di utilizzazione
-(comunali)
-
-RS 700 art. 14, 26
-
-RL 701.100
-RL 701.110
 
 [ARE]
 
@@ -1040,124 +1022,106 @@ RL 701.110
 
 Comuni*
 
-Stato dell’urbanizzazione
-
-RS 700 art. 19
-RS 700.1
-art. 31 seg.
-
-RL 701.100
-
 [ARE]
 
 [UPL]
 
 Comuni
 
-Zone di pianificazione
-(cantonali)
-
-RS 700 art. 27
-
-RL 701.100
-RL 701.110
+RL
+701.100
+RL
+701.110
 
 [ARE]
 
 UPL
 
-Zone di pianificazione
+Inventario
+dell’approvvigionamento con
+acqua potabile in
+situazioni di
+emergenza
+Rete delle piste
+ciclabili
+
+RS 700
+art. 3 cpv. 3 lett. c,
+art. 6 cpv. 3
+RS 172.217.1
+art. 10 cpv. 3
+lett. a
+Superfici per
+RS 700 art. 6
+l’avvicendamento
+cpv. 2 lett. a
+delle colture
+RS 700.1
+art. 26 segg.
+RS 700.1
+art. 28 cpv. 2
+Piani direttori
+RS 700
+cantonali
+art. 6 segg.
+RS 700.1
+art. 4 segg.
+Piani di utilizzazione RS 700
+(cantonali)
+art. 14, 26
+Piani di utilizzazione RS 700
 (comunali)
+art. 14, 26
 
-RS 700 art. 27
-
-RL 701.100
-RL 701.110
-
-[ARE]
-
-[UPL]
-
-Reti di percorsi pedonali e
-sentieri
-
-RS 704 art. 4, 16
-
-RL 726.100
-
-[USTRA]
-
-Protezione e sicurezza
-contro le piene (ulteriori
-rilevamenti)
-
-RS 721.100
-art. 14
-RS 721.100.1
+Stato dell’urbanizza- RS 700
+zione
+art. 19
+RS 700.1
+art. 31 seg.
+Zone di
+RS 700
+pianificazione
 art. 27
+(cantonali)
 
-Limitazioni per la
-navigazione interna
+Confederazione
 
-RS 747.201
-art. 3
+Cantone
 
-Catasto dei rischi
-(rilevamenti dei Cantoni)
-
-RS 814.01
-art. 10
-RS 814.012
-art. 16
-
-Impianti di trattamento
-dei rifiuti
-
-Comuni
+Comune
 
 Identificatore
 
-Cantone
+Servizio competente
+(RS 510.62 art. 8 cpv. 1)
+[servizio specialistico della
+Confederazione o del Cantone]
 
 Servizio di
 telecaricamento
 
-Confederazione
-
-Livello di autorizzazione
-all’accesso (art. 15)
-
-Servizio competente (RS 510.62 art. 8 cpv. 1)
-[servizio specialistico della Confederazione
-o del Cantone]
-
 Base giuridica
 
-Catasto delle restrizioni
-di diritto pubblico della
+Catasto delle
+restrizioni di diritto
+pubblico della
 proprietà
+Livello di
+autorizzazione
+all’accesso
 
 Denominazione
 
-Geodati di riferimento
+Geodati di
+riferimento
 
 704.110
 
-A
+Comuni
 
-X
+B
 
-67-CH
-
-A
-
-X
-
-68-CH
-
-A
-
-69-CH
+69CH
 
 X
 
@@ -1165,7 +1129,8 @@ A
 
 X
 
-73A-CH
+73A
+-CH
 
 X
 
@@ -1173,47 +1138,63 @@ A
 
 X
 
-73B-CH
+73B
+-CH
 
 A
 
 X
 
-74-CH
+74CH
 
 A
 
 X
 
-76A-CH
+76A
+-CH
+
+X
+
+* Riservato l’art. 12 del regolamento della legge sullo sviluppo territoriale del 20 dicembre 2011 (RLst; RL 701.110)
+
+8
+
+66CH
+
+X
 
 A
 
 X
 
-76B-CH
+76B
+-CH
 
-SM
+UMLS
 
 A
 
 X
-
-79-CH
 
 [UFAM]
 
-UCA
+UCA UPIP
 
 A
+
+79CH
+81CH
 
 [UFT]
 
-SC
+SN
 
 A
 
-RL 831.100
+X
+
+100CH
 
 [UFAM]
 
@@ -1221,16 +1202,14 @@ UGRAS
 
 B
 
-RS 814.01
-art. 31
-RS 814.600
-art. 17, 18
-
-RL 831.100
-art. 15 cpv. 2
-lett. b e c
-
+RL
 [UFAM]
+831.100
+art. 15 cpv.
+2 lett. b e c
+RL
+[UFAM]
+831.100
 
 URSI
 
@@ -1238,41 +1217,19 @@ A
 
 X
 
-114-CH
-
-Catasto dei siti inquinati
-
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-
-RL 831.100
-
-[UFAM]
-
-URSI
+114CH
 
 A
 
 X
 
-116-CH
+116CH
 
-Rilevamenti cantonali
-dell’inquinamento
-atmosferico (reti di
-rilevamento)
-
-RS 814.01
-art. 44
-RS 814.318.142.1
-art. 27
-
-RL 834.350
-art. 3 cpv. c
-
+RL
 [UFAM]
+834.350
+art. 3 cpv.
+c
 
 UACER
 
@@ -1280,9 +1237,10 @@ A
 
 X
 
-122-CH
+122CH
 
-RL 831.100
+RL
+831.100
 
 [UFAM]
 
@@ -1298,7 +1256,16 @@ A
 
 X
 
-128-CH
+128CH
+
+RL
+833.100
+art. 12
+segg.
+RL
+833.100
+art. 34
+segg.
 
 [UFAM]
 
@@ -1308,51 +1275,64 @@ A
 
 X
 
-129-CH
+129CH
 
-Risultati della sorveglianza RS 814.01
-cantonale del
-art. 44
-deterioramento del suolo
-RS 814.12
-art. 4.
-Pianificazione regionale
-dello smaltimento delle
-acque di scarico
+[UFAM]
 
-RS 814.20 art. 7
-RS 814.201
-art. 4
+UPAAI
 
-Pianificazione comunale
-dello smaltimento delle
-acque di scarico
-
-RS 814.20 art. 7
-RS 814.201
-art. 5
-
-RL 833.100
-art. 12 segg.
-
-Comuni
+A
 
 X
 
-Comuni
+130CH
 
-* Riservato l’art. 12 del regolamento della legge sullo sviluppo territoriale del 20 dicembre 2011 (RLst; RL 701.110)
+RL
+833.100
+art. 34
+segg.
 
-8
+[UFAM]
 
-81-CH
+UPAAI
 
 X
 
-100-CH
-113-CH
+A
 
-125-CH
+X
+
+131CH
+
+RL
+833.100
+art. 34
+segg.
+
+[UFAM]
+
+UPAAI
+
+X
+
+A
+
+X
+
+132CH
+
+[UFAM]
+
+UPAAI
+
+Servizio competente
+(RS 510.62 art. 8 cpv. 1)
+[servizio specialistico della
+Confederazione o del Cantone]
+
+Confederazione
+
+Cantone
 
 Confederazione
 
@@ -1360,119 +1340,238 @@ Cantone
 
 Comune
 
-Identificatore
+RS 700
+art. 27
 
-Cantone
+RL
+701.100
+RL
+701.110
+RL
+726.100
+
+[ARE]
+
+[UPL]
+
+Comuni
+
+[USTRA]
+
+Reti di percorsi
+RS 704
+pedonali e sentieri
+art. 4, 16
+Protezione contro le RS 721.100 art. 14
+RS 721.100.1
+catastrofi naturali
+(ulteriori rilevamenti) art. 24, 27 cpv. 1
+lett. a, d ed f
+RS 921.0
+art. 36
+RS 921.01
+art. 15 cpv. 1 lett. a,
+art. 16 cpv. 1
+Limitazioni
+RS 747.201
+per la navigazione
+art. 3
+interna
+Catasto dei rischi
+RS 814.01
+(rilevamenti dei
+art. 10
+Cantoni)
+RS 814.012
+art. 13, 16, 17
+Impianti per i rifiuti
+RS 814.01
+art. 31
+RS 814.600
+art. 17, 18
+Catasto dei siti
+RS 814.01
+inquinati
+art. 32c
+RS 814.680
+art. 5
+Rilevamenti
+RS 814.01
+cantonali dell’inqui- art. 44
+namento
+RS 814.318.142.1
+atmosferico (reti di
+art. 27
+rilevamento)
+Risultati della
+RS 814.01
+sorveglianza
+art. 44
+cantonale del
+RS 814.12
+deterioramento del art. 4.
+suolo
+Pianificazione
+RS 814.20
+regionale dello
+art. 7
+smaltimento delle
+RS 814.201
+acque di scarico
+art. 4
+Pianificazione
+RS 814.20
+comunale dello
+art. 7
+smaltimento delle
+RS 814.201
+acque di scarico
+art. 5
+Settori di protezione RS 814.20
+delle acque
+art. 19
+RS 814.201
+art. 29, 30,
+allegato 4
+Zone di protezione RS 814.20
+delle acque
+art. 20
+sotterranee
+RS 814.201
+art. 29, 30,
+allegato 4
+Aree di protezione
+RS 814.20
+delle acque
+art. 21
+sotterranee
+RS 814.201
+art. 29, 30,
+allegato 4
+Qualità delle acque RS 814.20
+(ulteriori rilevamenti) art. 58
+
+RL
+831.100
+
+URSI
+
+X
+
+Comuni
+
+Identificatore
 
 Servizio di
 telecaricamento
 
-Confederazione
-
-Livello di autorizzazione
-all’accesso (art. 15)
-
-Servizio competente (RS 510.62 art. 8 cpv. 1)
-[servizio specialistico della Confederazione
-o del Cantone]
+Zone di
+pianificazione
+(comunali)
 
 Base giuridica
 
-A
-
-X
-
-130-CH
-
-X
-
-A
-
-X
-
-131-CH
-
-X
-
-A
-
-X
-
-132-CH
-
-Catasto delle restrizioni
-di diritto pubblico della
-proprietà
+Geodati di
+riferimento
 
 Denominazione
 
-Geodati di riferimento
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso
 
 704.110
 
-Settori di protezione delle
-acque
+113CH
 
-RS 814.20
-RL 833.100
-art. 19
-art. 34 segg.
-RS 814.201
-art. 29, 30, allegato 4
-
-[UFAM]
-
-UPAAI
-
-Zone di protezione delle
-acque sotterranee
-
-RS 814.20
-RL 833.100
-art. 20
-art. 34 segg.
-RS 814.201
-art. 29, 30, allegato 4
-
-[UFAM]
-
-UPAAI
-
-Aree di protezione delle
-acque sotterranee
-
-RS 814.20
-RL 833.100
-art. 21
-art. 34 segg.
-RS 814.201
-art. 29, 30, allegato 4
-
-[UFAM]
-
-UPAAI
-
-Qualità delle acque
-(ulteriori rilevamenti)
-
-RS 814.20
-art. 58
-
-[UFAM]
-
-UPAAI
+125CH
 
 B
 
-134-CH
+134CH
 
-Condizioni idrologiche
-(ulteriori rilevamenti)
+9
 
 RS 814.20
 art. 58
 RS 721.100
 art. 14
+Approvvigionamento RS 814.20
+in acqua potabile
+art. 58
+(ulteriori rilevamenti)
+Inventario delle falde RS 814.20
+freatiche e degli
+art. 58
+impianti adibiti
+all’approvvigionamento idrico
+(parte
+falda)
+Inventario delle falde RS 814.20
+freatiche e degli
+art. 58
+impianti adibiti
+all’approvvigionamento idrico
+(parte rete)
+Inventario dei
+RS 721.80
+prelievi d’acqua
+art. 29a
+esistenti
+RS 814.20
+art. 82
+RS 814.201
+art. 36, 40
+Affioramenti,
+RS 814.201
+captazioni e impianti art. 30
+di ravvenamento
+della falda freatica
+Catasto dei rumori – RS 814.41
+strade principali e
+art. 37, 45
+altre strade
+RS 814.01
+art. 44
+Gradi di sensibilità al RS 814.41
+rumore (in zone
+art. 43
+d’utilizzazione)
+Catasto viticolo
+RS 910.1
+art. 61
+RS 916.140
+art. 4
+Superfici agricole
+RS 910.1
+art. 178
+cpv. 5;
+RS 910.13
+art. 38, 45, 55, 56,
+58–60, 63, 64, 113,
+all. 1–4;
+RS 910.91
+art. 6, 9, 13, 14, 16,
+24
+Sorveglianza del
+RS 916.20
+territorio (organismi art. 18
+nocivi)
+Margini statici della RS 921.0
+foresta
+art. 10 cpv. 2, 13
+RS 921.01
+art. 12a
+
+Cantone
+
+Confederazione
+
+Cantone
 
 [UFAM]
 
@@ -1480,14 +1579,7 @@ UCA
 
 A
 
-136-CH
-
-Approvvigionamento in
-acqua potabile (ulteriori
-rilevamenti)
-
-RS 814.20
-art. 58
+136CH
 
 [UFAM]
 
@@ -1495,20 +1587,14 @@ UPAAI
 
 B
 
-138-CH
+138CH
 
-Inventario delle falde
-freatiche e degli impianti
-adibiti
-all’approvvigionamento
-idrico (parte falda)
-
-RS 814.20
-art. 58
-
-RL 833.100
-art. 34 segg.
-RL 722.300
+RL
+833.100
+art. 34
+segg.
+RL
+722.300
 
 [UFAM]
 
@@ -1518,18 +1604,15 @@ A
 
 X
 
-139A-CH
+139
+ACH
 
-Inventario delle falde
-freatiche e degli impianti
-adibiti all’approvvigionamento idrico (parte rete)
+RL
+722.100
+art. 2 lett.
+b, art. 5
 
-RS 814.20
-art. 58
-
-RL 722.100
 [UFAM]
-art. 2 lett. b, art. 5
 
 [UPAAI]
 
@@ -1537,19 +1620,13 @@ A
 
 X
 
-139B-CH
+139
+BCH
 
-Inventario dei prelievi
-d’acqua esistenti
-
-RS 721.80 art. 29a
-RS 814.20
-art. 82
-RS 814.201
-art. 36, 40
-
-RL 721.100
-RL 721.110
+RL
+721.100
+RL
+721.110
 
 [UFAM]
 
@@ -1557,30 +1634,19 @@ UEn
 
 A
 
-Affioramenti, captazioni e
-impianti di ravvenamento
-della falda freatica
-
-RS 814.201
-art. 30
-
-RL 833.100
-art. 34 segg.
+RL
+833.100
+art. 34
+segg.
+RL
+834.150
+art. 4
 
 [UFAM]
 
 UPAAI
 
 A
-
-Catasto dei rumori – strade RS 814.41
-principali e altre strade
-art. 37, 45
-RS 814.01
-art. 44
-
-RL 834.150
-art. 4
 
 [UFAM]
 
@@ -1588,151 +1654,108 @@ UPR
 
 A
 
-Gradi di sensibilità al
-rumore (in zone
-d’utilizzazione)
-
-RS 814.41
-art. 43
-
-RL 834.150
+RL
+834.150
 art. 6
+RL
+910.110
 
 [UFAM]
 
 [UPR]
 [UPL]
 
-Catasto viticolo
-
-RS 910.1
-art. 61
-RS 916.140
-art. 4
-
-RL 910.110
-
 [UFAG]
 
-Superfici agricole
+RL
+910.100
+RL
+910.110
 
-RS 910.1
-RL 910.100
-art. 70
-RL 910.110
-RS 910.13
-art. 7 cpv. 3 e 5, 37,
-40 cpv. 3, allegato 1.2
-RS 910.14
-art. 3, 4, allegato 1 e
-2
-RS 910.17
-RS 910.91
-art. 6, 13, 14, 16, 24
-RS 910.133
-art. 3, 5, 9, 14
+Condizioni
+idrologiche (ulteriori
+rilevamenti)
 
-Sorveglianza del territorio
-(organismi nocivi)
+Linee di distanza
+dalle foreste
 
-RS 916.20
-art. 41
-
-Margini delle foreste
-(in zone edificabili)
+10
 
 RS 921.0
-art. 13
+art. 17
 
-Comuni
+Comune
 
-Comuni
+Identificatore
 
-X
+Confederazione
 
-141-CH
-
-144-CH
-
-A
-
-X
-
-145-CH
-
-SA
-
-A
-
-X
-
-151-CH
-
-[UFAG]
-
-SA
-
-A
-
-X
-
-153-CH
-
-RL 910.100
-
-[UFAG]
-
-SA
-
-A
-
-X
-
-154-CH
-
-RL 921.100
-art. 4
-RL 921.110
-art. 5
-
-[UFAM]
-
-[SF]
-[UPL]
-
-A
-
-X
-
-157-CH
-
-Comuni
-
-X
-
-140-CH
-
-X
-
-9
-
-704.110
-Servizio competente (RS 510.62 art. 8 cpv. 1)
-[servizio specialistico della Confederazione
-o del Cantone]
+Servizio competente
+(RS 510.62 art. 8 cpv. 1)
+[servizio specialistico della
+Confederazione o del Cantone]
 
 Servizio di
 telecaricamento
 
-Identificatore
+Base giuridica
+
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso
+
+Denominazione
+
+Geodati di
+riferimento
+
+704.110
+
+Comuni
+
+Comuni
 
 X
+
+140CH
+
+X
+
+141CH
+144CH
 
 A
 
 X
 
-159-CH
+145CH
+
+SV
+
+A
+
+X
+
+151CH
+
+[UFAG]
+
+UPD-DFE
+
+A
+
+X
+
+153CH
+
+RL
+910.100
+
+[UFAG]
 
 SF
 
@@ -1740,97 +1763,82 @@ A
 
 X
 
-160-CH
+154CH
 
-[UFAM]
-
-SF
-
-A
-
-X
-
-161-CH
-
-RL 701.500
-
-[UFAM]
-
-SF
-
-A
-
-166A-CH
-
-RS 921.0 art. 36
-RS 721.100
+RL
+921.100
+art. 4
+RL
+921.110
+art. 5
+RL
+921.100
 art. 6
-RS 921.01
-art. 15 segg.
-RS 721.100.1
-art. 21, 27
+RL
+921.110
+art. 13
 
-RL 701.500
+[UFAM]
+
+[UPC]
+[UPL]
+
+Comuni
+
+X
+
+A
+
+X
+
+157CH
+
+[UFAM]
+
+[UPC]
+[UPL]
+
+Comuni
+
+X
+
+A
+
+X
+
+159CH
+
+A
+
+X
+
+160CH
+
+UPC
+
+A
+
+X
+
+161CH
 
 [UFAM]
 
 UCA
+UPIP
 
 A
 
-166B-CH
-
-Catasto dei pericoli (parte
-geologia e valanghe)
-
-RS 921.0 art. 36
-RS 721.100
-art. 6
-RS 921.01
-art. 15 segg.
-RS 721.100.1
-art. 21, 27
-
-RL 701.500
-RL 921.100
-RL 921.110
-
-[UFAM]
-
-SF
-
-A
-
-167A-CH
-
-Catasto dei pericoli
-(parte idrologia)
-
-RS 921.0 art. 36
-RS 721.100
-art. 6
-RS 921.01
-art. 15 segg.
-RS 721.100.1
-art. 21, 27
-
-RL 701.500
-RL 921.100
-RL 921.110
+166CH
 
 [UFAM]
 
 UCA
+UPIP
 
 A
 
-167B-CH
-
-Bandite di caccia
-(cantonali)
-
-RS 922.0
-art. 3, 11
+167CH
 
 [UFAM]
 
@@ -1840,14 +1848,6 @@ A
 
 X
 
-168-CH
-
-Riserve d’uccelli
-(cantonali)
-
-RS 922.0 art. 11
-cpv. 4
-
 [UFAM]
 
 UCP
@@ -1856,13 +1856,6 @@ A
 
 X
 
-172-CH
-
-Zone di protezione ittica
-
-RS 923 art. 4
-cpv. 3
-
 [UFAM]
 
 UCP
@@ -1870,13 +1863,6 @@ UCP
 A
 
 X
-
-174-CH
-
-Banca dati sul radon
-
-RS 814.501
-art. 118a
 
 [UFSP]
 
@@ -1884,15 +1870,7 @@ US
 
 B
 
-Sicurezza
-dell’approvvigionamento
-elettrico: comprensori
-di rete
-
-RS 734.7
-art. 5 cpv. 1
-
-ElCom
+[ElCom]
 
 UEn
 
@@ -1900,46 +1878,19 @@ A
 
 X
 
-183-CH
-
-Itinerari cantonali dei
-trasporti speciali
-
-RS 741.11
-art. 78 segg.
-
 [USTRA]
 
-DC
+EMma
 
 A
 
 X
 
-184-CH
-
-Dissodamenti e
-rimboschimento
-compensativo
-
-RS 921.0
-art. 5, 7
-RS 921.01
-art. 7, 8
-
 [UFAM]
 
-SF
+UPC
 
 A
-
-185-CH
-
-Parchi d’importanza
-nazionale
-
-RS 451
-art. 23e-23h
 
 [UFAM]
 
@@ -1947,103 +1898,8 @@ UNP
 
 A
 
-187-CH
-188-CH
-
-Confederazione
-
-Cantone
-
-Confederazione
-
-Cantone
-
-Comune
-
-Linee di distanza dalle
-foreste
-
-RS 921.0
-art. 17
-
-RL 921.100
-art. 6
-RL 921.110
-art. 13
-
-[UFAM]
-
-[SF]
-[UPL]
-
-Comuni
-
-Riserve forestali
-
-RS 921.0 art. 20
-cpv. 4
-RS 921.01
-art. 41
-
-RL 921.100
-art. 23
-RL 921.110
-art. 44
-
-[UFAM]
-
-Pianificazione forestale
-(condizioni delle
-ubicazioni, funzioni
-forestali)
-
-RS 921.0 art. 20
-RS 921.01
-art. 18 cpv. 2
-
-RL 921.100
-art. 20
-RL 921.110
-art. 41
-
-Carte dei pericoli (parte
-geologia e valanghe)
-
-RS 921.0 art. 36
-RS 721.100
-art. 6
-RS 921.01
-art. 15 segg.
-RS 721.100.1
-art. 21, 27
-
-Carte dei pericoli (parte
-idrologia)
-
-RL 742.100
-art. 4
-RL 742.110
-art. 5
-
-Geodati di riferimento
-
-Livello di autorizzazione
-all’accesso (art. 15)
-
-Base giuridica
-
-Catasto delle restrizioni
-di diritto pubblico della
-proprietà
-
-Denominazione
-
-Inventario cantonale dei
-RS 520.31 art. 3
-beni culturali d’importanza
-regionale e locale
-
-RL 445.100
+RL
+445.100
 art. 42
 
 [UFPP]
@@ -2052,15 +1908,17 @@ UBC
 
 A
 
-Inventario cantonale dei
-prati e pascoli secchi
-d’importanza nazionale,
-regionale e locale
-
-RL 480.100
+RL
+480.100
 art. 11
 RL RLCN
 art. 12
+RL
+701.100
+art. 41
+RL
+701.110
+art. 50
 
 [UFAM]
 
@@ -2068,85 +1926,269 @@ UNP
 
 A
 
-10
-
-RS 451
-art. 18a, 18b
-RS 451.37 art. 4
-
-182-CH
-
 X
 
-189-CH
-
-704.110
-Servizio competente (RS 510.62 art. 8 cpv. 1)
-[servizio specialistico della Confederazione
-o del Cantone]
-
-Identificatore
-
-RS 814.20
-art. 36a
-RS 814.201
-41a, 41b
+189CH
 
 [UFAM]
 
-UCA
+[UCA]
 [UPL]
 
 A
 
 X
 
-190-CH
+190CH
+
+Servizio competente
+(RS 510.62 art. 8 cpv. 1)
+[servizio specialistico della
+Confederazione o del Cantone]
+
+Confederazione
+
+Cantone
+
+Confederazione
+
+Cantone
+
+Riserve forestali
+
+RS 921.0
+art. 20 cpv. 4
+RS 921.01
+art. 41
+
+[UFAM]
+
+UPC
+
+Pianificazione
+forestale (condizioni
+delle ubicazioni,
+funzioni forestali)
+
+RS 921.0
+art. 20
+RS 921.01
+art. 18 cpv. 2
+
+RL
+921.100
+art. 23
+RL
+921.110
+art. 44
+RL
+921.100
+art. 20
+RL
+921.110
+art. 41
+RL
+701.500
+
+[UFAM]
+
+RL
+701.500
+RL
+921.100
+RL
+921.110
+
+Carte dei pericoli
+
+RS 921.0
+art. 36
+RS 721.100
+art. 6
+RS 921.01
+art. 15 cpv. 1 lett. c
+RS 721.100.1
+art. 21, 27 cpv. 1
+lett. c
+Catasto dei pericoli RS 921.0
+(Catasto degli
+art. 36
+eventi)
+RS 721.100
+art. 6
+RS 921.01
+art. 15 cpv. 1 lett. b
+RS 721.100.1
+art. 21, 27 cpv. 1
+lett. b
+Bandite di caccia
+RS 922.0
+(cantonali)
+art. 3, 11
+Riserve d’uccelli
+RS 922.0
+(cantonali)
+art. 11 cpv. 4
+Zone di protezione RS 923
+ittica
+art. 4 cpv. 3
+Banca dati sul
+RS 814.501
+radon
+art. 118a
+Sicurezza
+RS 734.7
+dell’approvvigionam art. 5 cpv. 1
+ento elettrico:
+comprensori di rete
+Itinerari cantonali dei RS 741.11
+trasporti speciali
+art. 78 segg.
+Dissodamenti e
+RS 921.0
+rimboschimento
+art. 5, 7
+compensativo
+RS 921.01
+art. 7, 8
+Parchi d’importanza RS 451
+nazionale
+art. 23e-23h
+Inventario cantonale RS 520.31
+dei beni culturali
+art. 2
+d’importanza
+regionale e locale
+Inventario cantonale RS 451
+dei prati e pascoli
+art. 18a, 18b
+secchi d’importanza RS 451.37
+nazionale, regionale art. 4
+e locale
+Spazio riservato alle RS 814.20
+acque
+art. 36a
+RS 814.201
+art. 41a, 41b
+
+RL
+742.100
+art. 4
+RL
+742.110
+art. 5
+
+Comune
+
+Comuni
+
+X
+
+Identificatore
+
+Servizio di
+telecaricamento
+
+X
+
+Base giuridica
+
+Geodati di
+riferimento
+
+Denominazione
+
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso
+
+704.110
+
+168CH
+172CH
+174CH
+182CH
+183CH
+
+184CH
+185CH
+187CH
+188CH
+
+11
 
 Pianificazione delle
-rivitalizzazioni delle acque
+rivitalizzazioni delle
+acque
+
+Cantone
 
 RS 814.20
 art. 38a
 RS 814.201
 art. 41d
-
-[UFAM]
-
-UCA
-
-A
-
-X
-
-191-CH
-
 Pianificazione del
-risanamento nell’ambito
-della forza idrica e relativi
-rapporti
-
 RS 814.20
+risanamento
 art. 83b
+nell’ambito della
 RS 814.201
-art. 41f, 42b
+forza idrica e relativi art. 41f, 42b
 RS 923.01
+rapporti
 art. 9b
-
-[UFAM]
-
-UCA
-
-A
-
-Impianti di accumulazione
+Impianti di
+RS 721.101
+accumulazione
+art. 2, 23, 24
 sottoposti a vigilanza
 cantonale
+Zone di tranquillità
+RS 922.01
+per la selvaggina
+art. 4ter
+(compresa la rete di
+percorsi)
+Restrizioni di utilizzo RS 814.01
+RL
+in caso di suoli
+art. 34 cpv. 2
+831.100
+contaminati
+RS 814.12
+art. 9 cpv. 2 e art. 10
+cpv. 1
+Posizione e settori
+RS 814.01
+contigui ai sensi
+art. 10
+dell'ordinanza sulla RS 814.012
+protezione contro gli art. 13
+incidenti rilevanti
+(rilevamenti dei
+Cantoni)
 
-RS 721.10
-art. 3bis
-RS 721.102
-art. 1, 21
+Comune
+
+Confederazione
+
+Cantone
+
+[UFAM]
+
+UCA
+
+A
+
+[UFAM]
+
+UCA
+
+A
 
 [UFE]
 
@@ -2156,14 +2198,7 @@ A
 
 X
 
-194-CH
-
-Zone di tranquillità per la
-selvaggina (compresa la
-rete di percorsi)
-
-RS 922.01
-art. 4bis
+194CH
 
 [UFAM]
 
@@ -2173,16 +2208,7 @@ A
 
 X
 
-195-CH
-
-Restrizioni di utilizzo in
-caso di suoli contaminati
-
-RS 814.01 art. 34
-RL 831.100
-cpv. 2
-RS 814.12 art. 9 cpv.
-2 e art. 10 cpv. 1
+195CH
 
 [UFAM]
 
@@ -2192,7 +2218,7 @@ A
 
 X
 
-199-CH
+199CH
 
 [UFAM]
 
@@ -2200,369 +2226,404 @@ UGRAS
 
 A
 
-Cantone
+Abbreviazioni
+Servizi cantonali
+EMma
+Ufficio dei servizi di manutenzione stradale
+SF
+Servizio fitosanitario
+SN
+Servizio navigazione
+SV
+Servizio viticoltura
+UACER Ufficio dell’aria, del clima e delle energie rinnovabili
+UBC
+Ufficio dei beni culturali
+UCA
+Ufficio dei corsi d’acqua
+UCP
+Ufficio della caccia e della pesca
+UCR
+Ufficio del catasto e dei riordini fondiari
+UEn
+Ufficio dell’energia
+UGM
+Ufficio della gestione dei manufatti
+UGRAS Ufficio della gestione dei rischi ambientali e del suolo
+UMLS
+Ufficio della mobilità lenta e del supporto
+UNP
+Ufficio della natura e del paesaggio
+UPAAI
+Ufficio della protezione delle acque e dell'approvvigionamento idrico
+UPC
+Ufficio della pianificazione e della conservazione
+UPD-DFE Uffico dei pagamenti diretti
+UPD-DT Ufficio del piano direttore
+UPIP
+Ufficio dei pericoli naturali, degli incendi e dei progetti
+UPL
+Ufficio della pianificazione locale
+UPR
+Ufficio della prevenzione dei rumori
+URF
+Uffici del registro fondiario
+URSI
+Ufficio dei rifiuti e dei siti inquinati
+US
+Ufficio di sanità
+Servizi federali
+12
 
-Posizione e settori contigui RS 814.01 art. 10
-ai sensi dell’ordinanza
-sulla protezione contro gli RS 814.012 art. 13
-incidenti rilevanti
-(rilevamenti dei Cantoni)
+Identificatore
 
 Confederazione
 
-Cantone
-
-Comune
-
-Catasto delle restrizioni
-di diritto pubblico della
-proprietà
-
-Spazio riservato alle acque
-
-Confederazione
-
-Geodati di riferimento
+Servizio competente
+(RS 510.62 art. 8 cpv. 1)
+[servizio specialistico della
+Confederazione o del Cantone]
 
 Servizio di
 telecaricamento
 
 Base giuridica
 
-Livello di autorizzazione
-all’accesso (art. 15)
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso
 
 Denominazione
 
-192-CH
-
-210-CH
-
-Abbreviazioni
-Servizi cantonali
-URF
-SM
-UBC
-UNP
-UCR
-UPAAI
-UPD
-UPL
-UCA
-SC
-UACER
-UPR
-URSI
-SA
-SF
-UCP
-US
-UEn
-DC
-UGRAS
-
-Uffici del registro fondiario
-Sezione della mobilità
-Ufficio dei beni culturali
-Ufficio della natura e del paesaggio
-Ufficio del catasto e dei riordini fondiari
-Ufficio della protezione delle acque e dell’approvvigionamento idrico
-Ufficio del piano direttore
-Ufficio della pianificazione locale
-Ufficio dei corsi d’acqua
-Sezione della circolazione
-Ufficio dell’aria, del clima e delle energie rinnovabili
-Ufficio della prevenzione dei rumori
-Ufficio dei rifiuti e dei siti inquinati
-Sezione dell’agricoltura
-Sezione forestale
-Ufficio della caccia e della pesca
-Ufficio della sanità
-Ufficio dell’energia
-Divisione costruzioni
-Ufficio della gestione dei rischi ambientali e del suolo
-
-Servizi federali
-UFG
-USTRA
-UFAM
-
-Ufficio federale di giustizia
-Ufficio federale delle strade
-Ufficio federale dell’ambiente
-11
+Geodati di
+riferimento
 
 704.110
-D+M
+
+X
+
+191CH
+192CH
+
+210CH
+
+704.110
+
 ARE
-UFT
-UFAG
-UFSP
+D+M
 ElCom
-UFPP
+UFAG
+UFAM
 UFE
+UFG
+UFPP
+UFSP
+UFT
+USTRA
 
-Direzione federale delle misurazioni catastali
 Ufficio federale dello sviluppo territoriale
-Ufficio federale dei trasporti
-Ufficio federale dell’agricoltura
-Ufficio federale della sanità pubblica
+Direzione federale delle misurazioni catastali
 Commissione federale dell’energia elettrica
-Ufficio federale della protezione della popolazione
+Ufficio federale dell’agricoltura
+Ufficio federale dell’ambiente
 Ufficio federale dell’energia
+Ufficio federale di giustizia
+Ufficio federale della protezione della popolazione
+Ufficio federale della sanità pubblica
+Ufficio federale dei trasporti
+Ufficio federale delle strade
 
-Sistema d’informazione
-dei beni culturali
-
+Cantone
+Sistema
 RL 445.100
+d'informazione dei
 art. 42
-
-UBC
-
-Decreti di protezione
-
-RL 480.100
+beni culturali
+Decreti di protezione RL 480.100
 art. 14
 RL 480.110
 art. 15
+Incendi di bosco
+RL 921.100
+art. 27
+Infrastrutture
+RL 821.110
+antincendio
+art. 24, 27
+Impianti a fune
+RL 770.100
+metallica
+art. 3
+Boschi di particolare RL 921.100
+pregio: selve
+art. 24
+castanili gestite,
+RL 921.110
+lariceti pascolati,
+art. 46
+formazioni
+minoritarie
+Bosco di protezione RL 921.100
+art. 16
+RL 921.110
+art. 24, 25
+Strade e piste
+RL 921.100
+forestali
+art. 13
+RL 921.110
+art. 31, 37
+Circondari forestali e RL 921.100
+settori forestali
+art. 2
+RL 921.110
+art. 2
+Piano Forestale
+RL 921.100
+Cantonale
+art. 20
+RL 921.110
+art. 41
+Catasto delle strade RL 725.100
+cantonali
+art. 5a
+
+UBC
+
+Rete dei trasporti
+pubblici
+
+RL. 752.100
+art. 9
 
 UNP
 
-Incendi di bosco
+Identificatore
 
-RL 921.100
-art. 27
+Servizio competente (RS 510.62 art. 8 cpv. 1)
+[servizio specialistico del Cantone]
 
-SF
+Servizio di telecaricamento
 
-Infrastrutture antincendio
+Base giuridica
 
-RL 821.110
-art. 24, 27
+Geodati di
+riferimento
 
-[SF]
+Denominazione
 
-Impianti a fune metallica
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso (art.
+15)
 
-RL 770.100
-art. 3
+Allegato 226
+Catalogo dei geodati di base di diritto cantonale
 
 Comune
-
 A
 X
 
 A
-
-Identificatore
-
-Cantone
-
-Servizio di telecaricamento
-
-Servizio competente (RS
-510.62 art. 8 cpv. 1)
-[servizio specialistico del
-Cantone]
-
-Livello di autorizzazione
-all’accesso (art. 15)
-
-Base giuridica
-
-Catasto delle restrizioni
-di diritto pubblico della
-proprietà
-
-Denominazione
-
-Geodati di riferimento
-
-Allegato 227
-Catalogo dei geodati di base di diritto cantonale
 
 1-TI
 X
 
 2-TI
 
+UPIP
+
 A
 
 3-TI
+
+UPIP
 
 A
 
 4-TI
 
-SF
+UPC
 
 B
 
 5-TI
 
-Boschi di particolare pregio: RL 921.100
-selve castanili gestite,
-art. 24
-lariceti pascolati,
-RL 921.110
-formazioni minoritarie
-art. 46
-
-SF
+UPC
 
 A
 
 6-TI
 
-Bosco di protezione
-
-RL 921.100
-art. 16
-RL 921.110
-art. 24, 25
-
-SF
+UPC
 
 A
 
 7-TI
 
-Strade e piste forestali
-
-RL 921.100
-art. 13
-RL 921.110
-art. 31, 37
-
-SF
+UPC
 
 A
 
 8-TI
 
-Circondari forestali e settori RL 921.100
-forestali
-art. 2
-RL 921.110
-art. 2
-
-SF
+UPC
 
 A
 
 9-TI
 
-Piano Forestale Cantonale
-
-RL 921.100
-art. 20
-RL 921.110
-art. 41
-
-SF
+UPC
 
 A
 
-10-TI
-
-Catasto delle strade
-cantonali
-
-RL 725.100
-art. 5a
+10TI
 
 UGeo
 
 A
 
-11-TI
+11TI
 
-Rete dei trasporti pubblici
-
-RL. 752.100
-art. 9
-
-SM
+UTP
 
 A
 
-12-TI
+12TI
 
-Inventario cantonale dei
-paesaggi di importanza
-cantonale
+Allegato modificato dal R 13.10.2021; in vigore dal 15.10.2021 – BU 2021, 290; precedente modfiica:
+BU 2019, 14.
+26
 
-RL 701.100
+13
+
+Cantone
+Inventario cantonale RL 701.100
+dei paesaggi di
 art. 95
+importanza
 RL 701.110
+cantonale
 art.101
-
-UNP
-
-A
-
-X
-
-13-TI
-
-Inventario cantonale dei
-comparti naturali di
-importanza cantonale e
-locale
-
-RL 480.100
+Inventario cantonale RL 480.100
+dei comparti naturali art. 11
+di importanza
+RL 480.110
+cantonale e locale
+art. 12
+Inventario cantonale RL 480.100
+dei geotopi di
 art. 11
+importanza
+RL 480.110
+cantonale e locale
+art. 12
+Inventario cantonale RL 480.100
+degli elementi
+art. 11
+naturali emergenti di RL 480.110
+importanza
+art. 12
+cantonale e locale
+Inventario comunale RL 480.100
+delle zone golenali art. 11
+di importanza locale RL 480.110
+art. 12
+Inventario comunale RL 480.100
+delle torbiere alte e art. 11
+delle torbiere di
+RL 480.110
+transizione di
+art. 12
+importanza locale
+Inventario comunale RL 480.100
+delle paludi di
+art. 11
+importanza locale
 RL 480.110
 art. 12
+Inventario comunale RL 480.100
+dei siti di
+art. 11
+riproduzione di anfibi RL 480.110
+di importanza locale art. 12
+Inventario comunale RL 480.100
+dei prati e pascoli
+art. 11
+secchi d’importanza RL 480.110
+locale
+art. 12
+Inventario comunale RL 480.100
+di altri biotopi
+art. 11
+d’importanza locale RL 480.110
+art. 12
+Inventario comunale RL 480.100
+dei comparti naturali art. 11
+di importanza locale RL 480.110
+art. 12
+Inventario comunale RL 480.100
+dei geotopi di
+art. 11
+importanza locale
+RL 480.110
+art. 12
+Inventario comunale RL 480.100
+degli elementi
+art. 11
+naturali emergenti di RL 480.110
+importanza locale
+art. 12
+Accordi di gestione RL 480.100
+dei biotopi
+art. 17
+d’importanza
+RL 480.110
+nazionale e
+art. 17
+cantonale
+Accordi di gestione RL 480.100
+dei biotopi
+art. 17
+d’importanza locale RL 480.110
+art. 17
 
-UNP
-
-A
-
-X
-
-14-TI
-
-27
-
-12
-
-Comuni
-
-Allegato modificato dal R 30.1.2019; in vigore dal 1.2.2019 – BU 2019, 14.
-
-Denominazione
+14
 
 Identificatore
 
-Servizio competente (RS
-510.62 art. 8 cpv. 1)
-[servizio specialistico del
-Cantone]
+Servizio competente (RS 510.62 art. 8 cpv. 1)
+[servizio specialistico del Cantone]
 
-Catasto delle
-restrizioni
-di diritto pubblico
-della proprietà
-Livello di
-autorizzazione
-all’accesso (art. 15)
 Servizio di telecaricamento
 
 Base giuridica
 
-Geodati di riferimento
+Geodati di
+riferimento
+
+Denominazione
+
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso (art.
+15)
 
 704.110
 
-Inventario cantonale dei
-geotopi di importanza
-cantonale e locale
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
+Comune
 
 UNP
 
@@ -2570,17 +2631,7 @@ A
 
 X
 
-15-TI
-
-Inventario cantonale degli
-elementi naturali emergenti
-di importanza cantonale e
-locale
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
+13TI
 
 UNP
 
@@ -2588,164 +2639,7 @@ A
 
 X
 
-16-TI
-
-Inventario comunale delle RL 480.100
-zone golenali di importanza art. 11
-locale
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-17-TI
-
-Inventario comunale delle RL 480.100
-torbiere alte e delle torbiere art. 11
-di transizione di importanza RL 480.110
-locale
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-18-TI
-
-Inventario comunale delle RL 480.100
-paludi di importanza locale art. 11
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-19-TI
-
-Inventario comunale dei siti RL 480.100
-di riproduzione di anfibi di art. 11
-importanza locale
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-20-TI
-
-Inventario comunale dei
-prati e pascoli secchi
-d’importanza locale
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-21-TI
-
-Inventario comunale di altri RL 480.100
-biotopi d’importanza locale art. 11
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-22-TI
-
-Inventario comunale dei
-comparti naturali di
-importanza locale
-
-RL 480.100
-art. 11
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-23-TI
-
-Inventario comunale dei
-RL 480.100
-geotopi di importanza locale art. 11
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-24-TI
-
-Inventario comunale degli RL 480.100
-elementi naturali emergenti art. 11
-di importanza locale
-RL 480.110
-art. 12
-
-[UNP]
-
-Comuni
-
-A
-
-X
-
-25-TI
-
-Accordi di gestione dei
-biotopi d’importanza
-nazionale e cantonale
-
-RL 480.100
-art. 17
-RL 480.110
-art. 17
+14TI
 
 UNP
 
@@ -2753,44 +2647,147 @@ A
 
 X
 
-26-TI
+15TI
 
-Accordi di gestione dei
-RL 480.100
-biotopi d’importanza locale art. 17
-RL 480.110
-art. 17
-
-[UNP]
+UNP
 
 A
 
 X
 
-27-TI
+16TI
 
-Piani di utilizzazione
+[UNP]
+
+Comuni
+
+A
+
+X
+
+17TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+18TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+19TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+20TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+21TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+22TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+23TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+24TI
+
+[UNP]
+
+Comuni
+
+A
+
+X
+
+25TI
+
+A
+
+X
+
+26TI
+
+A
+
+X
+
+27TI
+
+UNP
+
+[UNP]
+
+Comuni
+
+Cantone
+Piani di utilizzazione RL 701.100
+RL 701.110
 cantonali
 
-RL 701.100
-RL 701.110
-
 UPL
-
-X
-
-A
-
-X
-
-28A-TI
 
 Piani regolatori
 
 RL 701.100
 RL 701.110
 
-UPL
+[UPL]
+
+Bosco con funzione
+di svago
+
+RL 921.100
+art. 20
+RL 921.110
+art. 41
+
+UPC
 
 X
 
@@ -2798,32 +2795,69 @@ A
 
 X
 
-28B-TI
+28ATI
 
-Cantone
+X
+
+A
+
+X
+
+28BTI
+
+A
+
+X
+
+29TI
 
 Comune
 
-Comuni
+Comuni*
+
+* Riservato l’art. 12 del regolamento della legge sullo sviluppo territoriale del 20 dicembre 2011 (RLst; RL 701.110)
 
 Abbreviazioni
 Servizi cantonali
 UBC
+UGeo
 UNP
+UPC
+UPIP
 UPL
-SF
+UTP
 
-Ufficio dei beni culturali
-Ufficio della natura e del paesaggio
-Ufficio della pianificazione locale
-Sezione forestale
-13
+Identificatore
+
+Servizio competente (RS 510.62 art. 8 cpv. 1)
+[servizio specialistico del Cantone]
+
+Servizio di telecaricamento
+
+Base giuridica
+
+Geodati di
+riferimento
+
+Denominazione
+
+Catasto delle
+restrizioni di diritto
+pubblico della
+proprietà
+Livello di
+autorizzazione
+all’accesso (art.
+15)
 
 704.110
-UGeo
-SM
 
-14
-
+Ufficio dei beni culturali
 Ufficio della geomatica
-Sezione della mobilità
+Ufficio della natura e del paesaggio
+Ufficio della pianificazione e della conservazione
+Ufficio dei pericoli naturali, degli incendi e dei progetti
+Ufficio della pianificazione locale
+Ufficio dei trasporti pubblici
+
+15
