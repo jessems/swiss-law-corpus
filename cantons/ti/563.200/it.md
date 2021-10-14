@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "563.200"
 title: "Regolamento della legge sulla collaborazione fra la polizia cantonale e le polizie comunali"
 lang: "it"
-version: "2020-07-03"
-source: "https://www.lexfind.ch/tolv/189160/it"
+version: "2021-10-15"
+source: "https://www.lexfind.ch/tolv/209624/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23243"
 format: "pdf"
 ---
@@ -13,18 +13,19 @@ format: "pdf"
 
 Regolamento
 della legge sulla collaborazione fra la polizia cantonale e le polizie comunali
+(RLCPol)1
 (del 27 giugno 2012)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge sulla collaborazione fra la polizia cantonale e le polizie comunali (LCPol) del 16
-marzo 2011,
+richiamata la legge sulla collaborazione fra la polizia cantonale e le polizie comunali del 16 marzo
+2011 (LCPol),
 decreta:
 Regioni di polizia comunale
 (art. 7 LCPol)
 1Le sette regioni di polizia comunale stabilite nell’art. 7 cpv. 1 LCPol, in applicazione del
 Art. 1
 principio di coerenza territoriale (art. 7 cpv. 2 LCPol) e del principio di polizia di prossimità, si
-compongono dei comuni elencati nell’allegato 1 al presente regolamento.1
+compongono dei comuni elencati nell’allegato 1 al presente regolamento.2
 2In ogni regione di polizia comunale, il servizio di polizia di prossimità è garantito da tutti i corpi di
 polizia comunale strutturati presenti nella stessa, mentre il coordinamento del servizio è di
 competenza del corpo di polizia del comune polo e del suo comandante (art. 6 LCPol).
@@ -63,17 +64,17 @@ Convenzione
 1I comuni sprovvisti di un corpo di polizia strutturato sono tenuti alla conclusione di una
 Art. 3
 convenzione (contratto di prestazione) con il comune polo, o con una polizia strutturata della propria
-regione, ritenuto il criterio di uniformità per tipologia, quantità e qualità dei servizi erogati (parità di
-trattamento; art. 2 cpv. 5).
-
 1
+2
 
+Titolo modificato dal R 13.10.2021; in vigore dal 15.10.2021 - BU 2021, 289.
 Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 1
 
 563.200
+regione, ritenuto il criterio di uniformità per tipologia, quantità e qualità dei servizi erogati (parità di
+trattamento; art. 2 cpv. 5).
 2I comuni sprovvisti di un corpo di polizia finanziano l’esecuzione dei compiti di sicurezza che
-
 concernono la loro giurisdizione territoriale, nel contesto regionale, con controprestazioni
 patrimoniali. Entità e natura delle controprestazioni patrimoniali vengono liberamente definite tra le
 parti, ritenuto il criterio fondamentale per cui l’entità del contributo deve poggiarsi su di una base
@@ -88,14 +89,14 @@ popolazione residente ad uno spazio funzionale, così come individuato nella Sch
 Direttore cantonale, ritenuto un coefficiente massimo di fabbisogno di servizi di polizia di un agente
 di polizia uniformato operativo ogni 500 unità di popolazione residente permanente nelle zone
 centrali ed un coefficiente minimo di fabbisogno di servizi di polizia di un agente di polizia uniformato
-operativo ogni 2500 unità di popolazione residente permanente nelle zone di montagna.2
+operativo ogni 2500 unità di popolazione residente permanente nelle zone di montagna.3
 4Il Dipartimento delle istituzioni regola per mezzo di un’apposita direttiva i dettagli del modello
 calcolatorio fattoriale di cui al precedente capoverso, fondandolo su elementi quantitativi e
 qualitativi. Tra gli elementi qualitativi è prioritario ponderare una maggiore necessità di agenti per le
 zone di frontiera o laddove si manifestano fenomeni particolari. Il modello calcolatorio fattoriale
 contenuto nella direttiva trova parimenti applicazione in caso di disaccordo tra le parti nell’ambito di
 un eventuale conferimento, successivo all’entrata in vigore della convenzione, di ulteriori
-competenze di polizia sulla base dell’art. 2 cpv. 3.3
+competenze di polizia sulla base dell’art. 2 cpv. 3.4
 5Ai corpi di polizia dei comuni polo ed ai corpi di polizia comunale strutturati sono di principio
 riconosciuti gli stessi rimborsi finanziari in vigore per la polizia cantonale. Il Dipartimento delle
 istituzioni regola con un’apposita direttiva i dettagli dei rimborsi finanziari per le deleghe di cui all’art.
@@ -129,11 +130,8 @@ Art. 6
 deve essere sottoposta ad un tentativo di conciliazione d’innanzi alla Sezione degli enti locali.
 2In assenza di conciliazione, decide il Consiglio di Stato in prima istanza (art. 15 LCPol).
 Norma transitoria
-1I comuni privi di un corpo di polizia comunale strutturato, sono tenuti a dotarsene o a
-Art. 7
-sottoscrivere un’apposita convenzione con un comune dotato di un corpo di polizia comunale
-2
 3
+4
 
 2
 
@@ -141,17 +139,21 @@ Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 
 563.200
+1I comuni privi di un corpo di polizia comunale strutturato, sono tenuti a dotarsene o a
+Art. 7
+sottoscrivere un’apposita convenzione con un comune dotato di un corpo di polizia comunale
 strutturato della medesima regione (art. 7 LCPol) o direttamente con il comune polo entro tre anni
 dall’entrata in vigore del presente regolamento.
 2In caso di mancato adempimento a questo obbligo il Consiglio di Stato impone l’affiliazione del
 comune interessato ad un corpo di polizia comunale strutturato (art. 4 cpv. 4 LCPol), definendo
 contestualmente i costi per le prestazioni fornite.
+
 Entrata in vigore
 Art. 8
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra in vigore il 1° settembre 2012.
 Pubblicato nel BU 2012, 253.
-Allegato 14
+Allegato 15
 (art. 7 LCPol)
 REGIONE I (Mendrisiotto sud, comune polo Chiasso)
 Chiasso, Balerna, Breggia, Morbio Inferiore, Novazzano, Vacallo.
@@ -179,28 +181,26 @@ Ascona, Brissago, Centovalli, Losone, Ronco sopra Ascona.
 REGIONE VIII (Riviera, Blenio e Leventina, comune polo Biasca)
 Biasca, Acquarossa, Airolo, Bedretto, Blenio, Bodio, Dalpe, Faido, Giornico, Personico, Pollegio,
 Prato Leventina, Quinto, Riviera, Serravalle.
-Allegato 25
+Allegato 26
 (art. 3 cpv. 2 LCPol)
-Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei posti misti)
 Allegato modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191; precedente modifica: BU
 2014, 199.
-5 Allegato modificato dal R 1.7.2020; in vigore dal 3.7.2020 - BU 2020, 217; precedenti modifiche: BU
-2019, 145 e 197.
-4
+6 Allegato modificato dal R 13.10.2021; in vigore dal 15.10.2021 - BU 2021, 289; precedenti modifiche:
+BU 2019, 145 e 197; BU 2020, 217.
+5
 
 3
 
 563.200
+Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei posti misti)
 A) Compiti di base (conferiti automaticamente con l’entrata in vigore della LCPol e del
 RLCPol)
 1.
 1.1
-
 1.2
 1.3
 1.4
 1.5
-
 1.6
 
 1.7
@@ -219,14 +219,14 @@ RLCPol)
 3.4
 3.5
 
+3.6
+
 4
 
 Circolazione stradale
-(LCStr, relative ordinanze e
-LUSN)
-Tutte le competenze previste
-dagli art. 8 cpv. 1 lett. b) e 14
-LACS e i compiti elencati
+(LCStr, relative ordinanze e LUSN)
+Tutte le competenze previste dagli art. 8
+cpv. 1 lett. b) e 14 LACS e i compiti elencati
 dall’art. 6 RLACS
 Incidente della circolazione
 
@@ -234,213 +234,219 @@ Condizioni
 
 Incidente solo danni materiali con
 accertamento dei fatti.
-Disciplinamento generale e
-Secondo la prassi usuale o in base a singoli
-locale del traffico
-accordi specifici con la polizia cantonale,
-riservato l’art. 107 LOC.
-Sequestro di veicoli, di licenze Secondo quanto previsto dagli art. 54 cpv.
-di condurre e di circolazione
-1 LCStr e 32 OCCS.
-Segnalazioni alla competente Secondo la prassi amministrativa già in
-autorità amministrativa su
-vigore e in applicazione dell’art. 37 OCCS.
-motivi di perdurante
+Disciplinamento generale e locale del
+Secondo la prassi usuale o in base a
+traffico
+singoli accordi specifici con la polizia
+cantonale, riservato l’art. 107 LOC.
+Sequestro di veicoli, di licenze di condurre e Secondo quanto previsto dagli art. 54
+di circolazione
+cpv. 1 LCStr e 32 OCCS.
+Segnalazioni alla competente autorità
+Secondo la prassi amministrativa già in
+amministrativa su motivi di perdurante
+vigore e in applicazione dell’art. 37
 inattitudine alla guida
-Utilizzo di una strada nazionale Competenza solo dopo il cartello stradale
-assoggettata alla tassa senza il «fine autostrada» o «fine semiautostrada».
-contrassegno necessario per il
-periodo di tassazione
-Utilizzo di una strada nazionale Competenza solo dopo il cartello stradale
-assoggettata alla tassa con il «fine autostrada» o «fine semiautostrada».
-contrassegno necessario per il
-periodo di tassazione non
-incollato direttamente sul
-veicolo oppure non al posto
-prescritto o danneggiato
+OCCS.
+Utilizzo di una strada nazionale
+Competenza solo dopo il cartello
+assoggettata alla tassa senza il
+stradale «fine autostrada» o «fine
+contrassegno necessario per il periodo di
+semiautostrada».
+tassazione
+Utilizzo di una strada nazionale
+Competenza solo dopo il cartello
+assoggettata alla tassa con il contrassegno stradale «fine autostrada» o «fine
+necessario per il periodo di tassazione non semiautostrada».
+incollato direttamente sul veicolo oppure
+non al posto prescritto o danneggiato
 Ordine pubblico in generale
 Condizioni
 Controllo d’identità
-In applicazione degli art. 215 cpv. 1 lett. a)
-CPP e 25 cpv. 1 LPol.
-Controllo all’interno di veicoli In applicazione dell’art. 215 cpv. 2 lett. d)
-CPP.
-Conflitti domestici (liti
-Solo come primo intervento, ad esclusione
-famigliari ecc.)
-del seguito penale e l’eventuale misura di
-allontanamento che rimangono alla polizia
-cantonale, fatta salva la registrazione per il
+In applicazione degli art. 215 cpv. 1 lett.
+a) CPP e 25 cpv. 1 LPol.
+Controllo all’interno di veicoli
+In applicazione dell’art. 215 cpv. 2 lett.
+d) CPP.
+Conflitti domestici (liti famigliari ecc.)
+Solo come primo intervento, ad
+esclusione del seguito penale e
+l’eventuale misura di allontanamento
+che rimangono alla polizia cantonale,
+fatta salva la registrazione per il
 controllo di tutti gli interventi effettuati.
-Servizio d’ordine pianificato in Secondo le disposizioni previste dai
-occasione di manifestazioni
+Servizio d’ordine pianificato in occasione di Secondo le disposizioni previste dai
+manifestazioni pubbliche
 rispettivi comandi.
-pubbliche
-Mantenimento dell’ordine in
+Mantenimento dell’ordine in occasione di
 Secondo le disposizioni usuali o accordi
-occasione di manifestazioni a particolari con la polizia cantonale a
-rischio di violenza
+manifestazioni a rischio di violenza
+particolari con la polizia cantonale a
 dipendenza delle circostanze.
 Altri interventi particolari
 Condizioni
 Rinvenimento di cadavere
-Solo come primo intervento per assicurare i
-luoghi e le tracce.
+Solo come primo intervento per
+assicurare i luoghi e le tracce.
 Scomparsa di persona
 Solo come primo intervento in
 coordinamento con la polizia cantonale.
 Infortuni domestici
-Solo come primo intervento per assicurare i
-luoghi e le tracce.
+Solo come primo intervento per
+assicurare i luoghi e le tracce.
 Infortuni sul lavoro
-Solo come primo intervento per assicurare i
-luoghi e le tracce.
-Interventi per ricoveri coatti di Come intervento in supporto alla
-persone bisognose di
+Solo come primo intervento per
+assicurare i luoghi e le tracce.
+Interventi per ricoveri coatti di persone
+Come intervento in supporto alla
+bisognose di assistenza psichiatrica
 competente autorità decidente (medici,
-assistenza psichiatrica
-autorità tutorie ed altre previste dall’art. 20
-LASP).
+autorità tutorie ed altre previste dall’art.
+20 LASP).
+Allagamenti e scoscendimenti
+Solo come primo intervento per
+assicurare i luoghi, le tracce e la
+sicurezza pubblica.
 
 563.200
-3.6
+3.7
 
-Allagamenti e scoscendimenti Solo come primo intervento per assicurare i
-luoghi, le tracce e la sicurezza pubblica.
-3.7 Incendi, esplosioni e
-Solo come primo intervento per assicurare i
-inquinamenti
-luoghi, le tracce e la sicurezza pubblica.
+Incendi, esplosioni e inquinamenti
+
 4.
+
 Contravvenzione alla LStup
-Secondo le vigenti disposizioni della
-normativa cantonale e gli accordi particolari
-con la competente autorità di
-perseguimento penale.
+
 5.
-Attività amministrative
+5.1
+
+Solo come primo intervento per
+assicurare i luoghi, le tracce e la
+sicurezza pubblica.
+Secondo le vigenti disposizioni della
+normativa cantonale e gli accordi
+particolari con la competente autorità di
+perseguimento penale.
 Condizioni
-5.1 Ricezione di denunce per
 Secondo la prassi usuale già in vigore.
-smarrimento di oggetti e/o
-furto o smarrimento di
+
+Attività amministrative
+Ricezione di denunce per smarrimento di
+oggetti e/o furto o smarrimento di
 documenti d’identità
-5.2 Ricezione di querele allo
-Secondo quanto previsto dall’art. 301 CPP,
-sportello e servizio di
-trasmettendo poi la querela alla polizia
-consulenza all’utente
-cantonale.
-5.3 Sequestro di targhe per ordine Esecuzione e trasmissione alla Sezione
-della Sezione della
-della circolazione del rapporto sull’avvenuto
-circolazione
-atto di sequestro.
+5.2 Ricezione di querele allo sportello e servizio Secondo quanto previsto dall’art. 301
+di consulenza all’utente
+CPP, trasmettendo poi la querela alla
+polizia cantonale.
+5.3 Sequestro di targhe per ordine della Sezione Esecuzione e trasmissione alla Sezione
+della circolazione
+della circolazione del rapporto
+sull’avvenuto atto di sequestro.
 5.4 Notifica di atti ufficiali
-In applicazione dell’art. 85 cpv. 2 CPP o su
-specifiche indicazioni dell’autorità
+In applicazione dell’art. 85 cpv. 2 CPP o
+su specifiche indicazioni dell’autorità
 richiedente.
 5.5 Esecuzione dello sfratto
 Secondo le relative disposizioni di legge.
-5.6 Controlli vari su ordine
-Secondo le indicazioni specifiche stabilite di
-dell’autorità cantonale
-caso in caso dall’Autorità di perseguimento
-competente
-penale.
-5.7 Rapporti e segnalazioni varie a Se richiesti o dalle circostanze o da doveri
-autorità cantonali
-d’ufficio, oppure su esplicita richiesta
-dell’autorità cantonale competente.
-5.8 Controlli e inchieste in materia Secondo le disposizioni dell’autorità
-di LStrI
+5.6 Controlli vari su ordine dell’autorità
+Secondo le indicazioni specifiche
+cantonale competente
+stabilite di caso in caso dall’Autorità di
+perseguimento penale.
+5.7 Rapporti e segnalazioni varie a autorità
+Se richiesti o dalle circostanze o da
+cantonali
+doveri d’ufficio, oppure su esplicita
+richiesta dell’autorità cantonale
+competente.
+5.8 Controlli e inchieste in materia di LStrI
+Secondo le disposizioni dell’autorità
 cantonale competente.
-5.9 Tutte le competenze previste
-dall’art. 36 Lear e86 RLear
-5.10 Controlli e inchieste in materia
-di legge di applicazione della
-legge federale sul commercio
-ambulante (art. 3)
-5.11 Controlli, inchieste e sequestri
-in materia di legge
-concernente la raccolta di
-funghi (art. 5)
-5.12 Tutte le competenze previste Secondo le direttive rilasciate dalla Polizia
-dall’art. 20 LProst e dall’art. 55 cantonale.
-RProst
-5.13 Fumare in locali chiusi
-accessibili al pubblico
-5.14 Esercizio del commercio
-ambulante senza
+5.9 Tutte le competenze previste dall’art. 36
+Lear e86 RLear
+5.10 Controlli e inchieste in materia di legge di
+applicazione della legge federale sul
+commercio ambulante (art. 3)
+5.11 Controlli, inchieste e sequestri in materia di
+legge concernente la raccolta di funghi (art.
+5)
+5.12 …
+5.13 Fumare in locali chiusi accessibili al
+pubblico
+5.14 Esercizio del commercio ambulante senza
 autorizzazione
-5.15 Offerta di merci o servizi la cui
-vendita nell’ambito del
-commercio ambulante infrange
-limitazioni o divieti
-5.16 Omissione di avere con sé
-l’autorizzazione mentre si
-esercita il commercio
-ambulante
-5.17 Violazione dell’obbligo
-d’indicare i prezzi o il prezzo
-unitario
-5
-
-563.200
+5.15 Offerta di merci o servizi la cui vendita
+nell’ambito del commercio ambulante
+infrange limitazioni o divieti
+5.16 Omissione di avere con sé l’autorizzazione
+mentre si
+esercita il commercio ambulante
+5.17 Violazione dell’obbligo d’indicare i prezzi o il
+prezzo unitario
 B) Compiti ulteriormente conferibili (solo con apposita e specifica delega singola del
 Consiglio di Stato, d’intesa con la competente autorità di perseguimento penale)
 6.
+6.1
+6.2
+6.3
 
-Reati del CP perseguiti a
+Reati del CP perseguiti a querela di parte
 Condizioni
-querela di parte
-6.1 Lesioni semplici (art. 123 cifra Quelle fissate nella decisione di delega.
-1 CP)
-6.2 Vie di fatto (art. 126 cpv. 1 CP) Quelle fissate nella decisione di delega.
-6.3 Furto di lieve entità (art. 139
+Lesioni semplici (art. 123 cifra 1 CP)
 Quelle fissate nella decisione di delega.
-cifra 1 e 172ter CP)
-6.4 Danneggiamento (art. 144
+Vie di fatto (art. 126 cpv. 1 CP)
 Quelle fissate nella decisione di delega.
-cpv. 1 CP)
-6.5 Diffamazione (art. 173 CP)
+Furto di lieve entità (art. 139 cifra 1 e 172ter Quelle fissate nella decisione di delega.
+CP)
+5
+
+563.200
+6.4
+6.5
+6.6
+6.7
+6.8
+
+Danneggiamento (art. 144 cpv. 1 CP)
 Quelle fissate nella decisione di delega.
-6.6 Calunnia (art. 174 CP)
+Diffamazione (art. 173 CP)
 Quelle fissate nella decisione di delega.
-6.7 Ingiuria (art. 177 CP)
+Calunnia (art. 174 CP)
 Quelle fissate nella decisione di delega.
-6.8 Abuso di impianti di
+Ingiuria (art. 177 CP)
 Quelle fissate nella decisione di delega.
-telecomunicazioni (art.
+Abuso di impianti di telecomunicazioni (art. Quelle fissate nella decisione di delega.
 179septies CP)
-6.9 Minaccia (art. 180 cpv. 1 CP) Quelle fissate nella decisione di delega.
-6.10 Violazione di domicilio (art.
+6.9 Minaccia (art. 180 cpv. 1 CP)
 Quelle fissate nella decisione di delega.
-186 CP)
+6.10 Violazione di domicilio (art. 186 CP)
+Quelle fissate nella decisione di delega.
 6.11 Esibizionismo (art. 194 CP)
 Quelle fissate nella decisione di delega.
 7.
 Altri reati
 Condizioni
-7.1 Inchieste per infrazione
+7.1 Inchieste per infrazione (semplice e
 Quelle fissate nella decisione di delega.
-(semplice e bagatellare) alla
-LStup
-7.2 Competenza
+bagatellare) alla LStup
+7.2 Competenza contravvenzionale in materia Quelle fissate nella decisione di delega.
+di legge di applicazione della legge federale
+sul commercio ambulante
+7.3 Tutte le competenze previste dall’art. 20
 Quelle fissate nella decisione di delega.
-contravvenzionale in materia
-di legge di applicazione della
-legge federale sul commercio
-ambulante
+LProst e dall’art. 55 RProst, incluse le
+inchieste per esercizio illecito della
+prostituzione (art. 199 CP)
 LEGENDA
 CP:
 CPP:
 
 codice penale svizzero del 21 dicembre 1937
-codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di
-procedura penale)
-LACS: legge di applicazione alla legislazione federale sulla circolazione stradale
-e la tassa sul traffico pesante del 24 settembre 1985
+codice di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura
+penale)
+LACS: legge di applicazione alla legislazione federale sulla circolazione stradale e la tassa
+sul traffico pesante del 24 settembre 1985
 LASP: legge sull’assistenza sociopsichiatrica del 2 febbraio 1999
 LCStr: legge federale sulla circolazione stradale del 19 dicembre 1958
 Lear:
@@ -451,14 +457,14 @@ LPol:
 legge sulla polizia del 12 dicembre 1989
 LStrI:
 legge federale sugli stranieri e la loro integrazione del 16 dicembre 2005
-LStup: legge federale sugli stupefacenti e sulle sostanze psicotrope del 3 ottobre
-1951 (Legge sugli stupefacenti)
-LUSN: legge federale concernente la tassa per l’utilizzazione delle strade nazionali
-del 19 marzo 2010 (Legge sul contrassegno stradale)
+LStup: legge federale sugli stupefacenti e sulle sostanze psicotrope del 3 ottobre 1951
+(Legge sugli stupefacenti)
+LUSN: legge federale concernente la tassa per l’utilizzazione delle strade nazionali del 19
+marzo 2010 (Legge sul contrassegno stradale)
 OCCS: ordinanza sul controllo della circolazione stradale del 28 marzo 2007
-RLACS: regolamento della legge cantonale di applicazione alla legislazione
-federale sulla circolazione stradale del 2 marzo 1999
-RLear: regolamento della legge sugli esercizi alberghieri e sulla ristorazione del
-16 marzo 2011
+RLACS: regolamento della legge cantonale di applicazione alla legislazione federale sulla
+circolazione stradale del 2 marzo 1999
+RLear: regolamento della legge sugli esercizi alberghieri e sulla ristorazione del 16 marzo
+2011
 
 6
