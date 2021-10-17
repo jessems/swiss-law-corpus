@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211001-fr-xml-1.xml"
+version: "2021-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211018/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211018-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (Etat le 1<sup>er</sup> octobre 2021)
+du 26 octobre 2011 (Etat le 18 octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -2660,7 +2660,7 @@ Annexe 3
 | 05.4 | Viande kasher de l’espèce ovine | **20** |
 | 05.5 | Viande halal de l’espèce bovine | **410** |
 | 05.6 | Viande halal de l’espèce ovine | **175** |
-| 05.7 | Autre viande des espèces bovine, chevaline, ovine et caprine, nourris principalement à base de fourrages grossiers | **20 643** |
+| 05.7 | Autre viande des espèces bovine, chevaline, ovine et caprine, nourris principalement à base de fourrages grossiers | **<br>21 243** |
 | 05.71 | dont la viande de bœuf des numéros tarifaires compris dans les contingents partiels n<sup>o</sup> 05.711, 05.712 et 05.713 (annexe 1): | 2000 |
 |  | [a] engagement résultant du cycle de Tokyo du GATT, au sens d’une quantité minimale; voir à ce sujet l’annexe 19 du Protocole de Genève (1979), RS *0.632.231.53* | [a] |
 | 05.711 | dont US-Style-Beef: | 700 |

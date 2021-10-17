@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211001-de-xml-1.xml"
+version: "2021-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211018/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211018-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Oktober 2021)
+vom 26. Oktober 2011 (Stand am 18. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -2686,7 +2686,7 @@ Anhang 3
 | 05.4 | Koscherfleisch von Tieren der Schafgattung | **20** |
 | 05.5 | Halalfleisch von Tieren der Rindviehgattung | **410** |
 | 05.6 | Halalfleisch von Tieren der Schafgattung | **175** |
-| 05.7 | Übriges Fleisch vorwiegend auf der Basis von Raufutter<br>produziert, von Rind, Pferd, Schaf und Ziege | **<br>20 643** |
+| 05.7 | Übriges Fleisch vorwiegend auf der Basis von Raufutter<br>produziert, von Rind, Pferd, Schaf und Ziege | **<br>21 243** |
 | 05.71 | davon Rindfleisch der zu 05.711, 05.712 und 05.713 gehörenden Tarifnummern (Anhang 1): | <br>2000 |
 |  | [a] Verpflichtung aus der Tokyo-Runde des GATT im<br> Sinne einer Mindestmenge, siehe dazu Beilage 19 <br> zum Genfer Protokoll (1979), SR *0.632.231.53* | [a]<br><br> |
 | 05.711 | davon sogenanntes US-Style-Beef: | 700 |
