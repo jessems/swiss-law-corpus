@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211001-it-xml-1.xml"
+version: "2021-10-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211018/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211018-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° ottobre 2021)
+del 26 ottobre 2011 (Stato 18 ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -2665,7 +2665,7 @@ Allegato 3
 | 05.4 | Carne koscher di animali della specie ovina | **20** |
 | 05.5 | Carne halal di animali della specie bovina | **410** |
 | 05.6 | Carne halal di animali della specie ovina | **175** |
-| 05.7 | Altra carne, prodotta prevalentemente sulla base di foraggio grezzo, di animali delle specie bovina, equina, ovina e caprina | **<br>20 643** |
+| 05.7 | Altra carne, prodotta prevalentemente sulla base di foraggio grezzo, di animali delle specie bovina, equina, ovina e caprina | **<br>21 243** |
 | 05.71 | di cui carne della specie bovina delle voci di tariffa che rientrano sotto 05.711, 05.712 e 05.713 (allegato 1): | <br>2000 |
 |  | [a] Obbligo in materia di quantità minima scaturito dal Tokyo Round del GATT, cfr. allegato 19 del Protocollo di Ginevra (1979), RS *0.632.231.53* | [a]<br><br> |
 | 05.711 | di cui carne del cosiddetto US-Style-Beef: | 700 |
