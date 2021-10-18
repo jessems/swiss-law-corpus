@@ -4,22 +4,22 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Convenzione del 5 giugno 1992 sulla diversità biologica (con All.)"
 lang: "it"
-version: "2017-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20170104/it/xml/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20170104-it-xml-1.xml"
+version: "2021-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20211019/it/xml/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20211019-it-xml-6.xml"
 format: "akn"
 ---
 
 0.451.43
 
-RU **1995** 1408; FF **1994** III 178
+<sup></sup>RU **1995** 1408; FF **1994** III 178
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>sulla diversità biologica
 
-Conclusa a Rio de Janeiro il 5 giugno 1992 <br>Approvata dall’Assemblea federale il 28 settembre 1994[^2] <br>Istrumento di ratificazione depositato dalla Svizzera il 21 novembre 1994 <br>Entrata in vigore per la Svizzera il 19 febbraio 1995
+Conclusa a Rio de Janeiro il 5 giugno 1992<br>Approvata dall’Assemblea federale il 28 settembre 1994[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 21 novembre 1994<br>Entrata in vigore per la Svizzera il 19 febbraio 1995
 
-(Stato 4 gennaio 2017)
+(Stato 19 ottobre 2021)
 
 *Preambolo*
 
@@ -611,9 +611,9 @@ La Commissione di conciliazione adotterà le sue decisioni con un voto di maggio
 
 Ogni disaccordo sul fatto che la Commissione di conciliazione abbia o meno competenza sarà deciso dalla Commissione.
 
-Campo d’applicazione il 4 gennaio 2017
+Campo d’applicazione il 19 ottobre 2021
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 19 settembre | 2002 | 18 dicembre | 2002 |
 | Albania | 5 gennaio | 1994 A | 5 aprile | 1994 |
@@ -674,6 +674,7 @@ Campo d’applicazione il 4 gennaio 2017
 | Emirati Arabi Uniti | 10 febbraio | 2000 | 10 maggio | 2000 |
 | Eritrea | 21 marzo | 1996 A | 19 giugno | 1996 |
 | Estonia | 27 luglio | 1994 | 25 ottobre | 1994 |
+| Eswatini | 9 novembre | 1994 | 7 febbraio | 1995 |
 | Etiopia | 5 aprile | 1994 | 4 luglio | 1994 |
 | Figi | 25 febbraio | 1993 | 29 dicembre | 1993 |
 | Filippine | 8 ottobre | 1993 | 6 gennaio | 1994 |
@@ -721,7 +722,7 @@ Campo d’applicazione il 4 gennaio 2017
 | Liechtenstein<sup>*</sup> | 19 novembre | 1997 | 17 febbraio | 1998 |
 | Lituania | 1° febbraio | 1996 | 1° maggio | 1996 |
 | Lussemburgo | 9 maggio | 1994 | 7 agosto | 1994 |
-| Macedonia | 2 dicembre | 1997 A | 2 marzo | 1998 |
+| Macedonia del Nord | 2 dicembre | 1997 A | 2 marzo | 1998 |
 | Madagascar | 4 marzo | 1996 | 2 giugno | 1996 |
 | Malawi | 2 febbraio | 1994 | 3 maggio | 1994 |
 | Malaysia | 24 giugno | 1994 | 22 settembre | 1994 |
@@ -752,7 +753,7 @@ Campo d’applicazione il 4 gennaio 2017
 | Paesi Bassi<sup>*</sup> | 12 luglio | 1994 | 10 ottobre | 1994 |
 | Aruba | 4 giugno | 1999 | 4 giugno | 1999 |
 | Curaçao | 4 giugno | 1999 | 4 giugno | 1999 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 4 giugno | 1999 | 4 giugno | 1999 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 4 giugno | 1999 | 4 giugno | 1999 |
 | Sint Maarten | 4 giugno | 1999 | 4 giugno | 1999 |
 | Pakistan | 26 luglio | 1994 | 24 ottobre | 1994 |
 | Palau | 6 gennaio | 1999 A | 6 aprile | 1999 |
@@ -766,7 +767,7 @@ Campo d’applicazione il 4 gennaio 2017
 | Qatar | 21 agosto | 1996 | 19 novembre | 1996 |
 | Regno Unito<sup>*</sup> | 3 giugno | 1994 | 1° settembre | 1994 |
 | Caimane, Isole | 3 giugno | 1994 | 1° settembre | 1994 |
-| Georgia del Sud e Isole Sandwich del Sud | 27 marzo | 2015 | 27 marzo | 2015 |
+| Georgia del Sud e Isole <br> Sandwich del Sud | 27 marzo | 2015 | 27 marzo | 2015 |
 | Gibilterra | 3 giugno | 1994 | 1° settembre | 1994 |
 | Isole Falkland | 29 giugno | 2016 | 29 giugno | 2016 |
 | Jersey | 3 giugno | 1994 | 1° settembre | 1994 |
@@ -801,7 +802,6 @@ Campo d’applicazione il 4 gennaio 2017
 | Suriname | 12 gennaio | 1996 | 11 aprile | 1996 |
 | Svezia | 16 dicembre | 1993 | 16 marzo | 1994 |
 | Svizzera<sup>*</sup> | 21 novembre | 1994 | 19 febbraio | 1995 |
-| Swaziland | 9 novembre | 1994 | 7 febbraio | 1995 |
 | Tagikistan | 29 ottobre | 1997 A | 27 gennaio | 1998 |
 | Tanzania | 8 marzo | 1996 | 6 giugno | 1996 |
 | Thailandia | 31 ottobre | 2003 | 29 gennaio | 2004 |
@@ -816,7 +816,7 @@ Campo d’applicazione il 4 gennaio 2017
 | Ucraina | 7 febbraio | 1995 | 8 maggio | 1995 |
 | Uganda | 8 settembre | 1993 | 29 dicembre | 1993 |
 | Ungheria | 24 febbraio | 1994 | 25 maggio | 1994 |
-| Unione europea<sup>*</sup> | 21 dicembre | 1993 | 21 marzo | 1994 |
+| Unione europea (UE)* | 21 dicembre | 1993 | 21 marzo | 1994 |
 | Uruguay | 5 novembre | 1993 | 29 novembre | 1993 |
 | Uzbekistan | 19 luglio | 1995 A | 17 ottobre | 1995 |
 | Vanuatu | 25 marzo | 1993 | 29 dicembre | 1993 |
@@ -825,11 +825,11 @@ Campo d’applicazione il 4 gennaio 2017
 | Yemen | 21 febbraio | 1996 | 21 maggio | 1996 |
 | Zambia | 28 maggio | 1993 | 29 dicembre | 1993 |
 | Zimbabwe | 11 novembre | 1994 | 9 febbraio | 1995 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione <br>del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazioni
 
-**Svizzera**<sup>[^3]</sup>
+**Svizzera**<sup>[^2]</sup>
 
 La Svizzera desidera ribadire l’importanza che attribuisce al trasferimento di tecnologia e alla biotecnologia allo scopo di garantire la protezione e l’uso durevole della diversità biologica. Il rispetto dei diritti di proprietà intellettuale rappresenta un elemento essenziale dell’attuazione delle politiche di trasferimento di tecnologia e di co‑investimento.
 
@@ -837,6 +837,5 @@ Per la Svizzera il trasferimento di tecnologia e l’accesso alla biotecnologia,
 
 La Svizzera incentiva il ricorso al meccanismo di finanziamento stabilito dalla Convenzione per promuovere il trasferimento volontario dei diritti di proprietà intellettuale detenuti dagli operatori svizzeri, segnatamente per quanto riguarda il rilascio di licenze, mediante decisioni e meccanismi commerciali classici, assicurando in ogni caso una protezione appropriata ed efficace dei diritti di proprietà.
 
-[^1]: Dal testo originale francese.
+[^1]: Art. 1 cpv. 2 del DF del 28 set. 1994 (RU 1995 1407).
 [^2]: Art. 1 cpv. 2 del DF del 28 set. 1994 (RU 1995 1407).
-[^3]: Art. 1 cpv. 2 del DF del 28 set. 1994 (RU 1995 1407).

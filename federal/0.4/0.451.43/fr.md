@@ -4,28 +4,22 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Convention du 5 juin 1992 sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2017-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20170104/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20170104-fr-xml-1.xml"
+version: "2021-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20211019/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20211019-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.451.43
 
-RO **1995** 1408; FF **1994** III 189
+<sup></sup>RO **1995** 1408; FF **1994** III 189
 
 Texte original
 
 Convention<br>sur la diversité biologique
 
-Conclu à Rio de Janeiro le 5 juin 1992
+Conclu à Rio de Janeiro le 5 juin 1992<br>Approuvée par l’Assemblée fédérale le 28 septembre 1994[^1]<br>Instrument de ratification déposé par la Suisse le 21 novembre 1994<br>Entrée en vigueur pour la Suisse le 19 février 1995
 
-Approuvée par l’Assemblée fédérale le 28 septembre 1994[^1]
-
-Instrument de ratification déposé par la Suisse le 21 novembre 1994
-
-Entrée en vigueur pour la Suisse le 19 février 1995
-
-(Etat le 4 janvier 2017)
+(État le 19 octobre 2021)
 
 *Préambule*
 
@@ -37,9 +31,9 @@ conscientes également de l’importance de la diversité biologique pour l’é
 
 affirmant que la conservation de la diversité biologique est une préoccupation commune à l’humanité,
 
-réaffirmant que les Etats ont des droits souverains sur leurs ressources biologiques,
+réaffirmant que les États ont des droits souverains sur leurs ressources biologiques,
 
-réaffirmant également que les Etats sont responsables de la conservation de leur diversité biologique et de l’utilisation durable de leurs ressources biologiques,
+réaffirmant également que les États sont responsables de la conservation de leur diversité biologique et de l’utilisation durable de leurs ressources biologiques,
 
 préoccupées par le fait que la diversité biologique s’appauvrit considérablement par suite de certaines des activités de l’homme,
 
@@ -55,13 +49,13 @@ reconnaissant qu’un grand nombre de communautés locales et de populations aut
 
 reconnaissant également le rôle capital que jouent les femmes dans la conservation et l’utilisation durable de la diversité biologique et affirmant la nécessité d’assurer leur pleine participation à tous les niveaux aux décisions politiques concernant la conservation de la diversité biologique et à leur application,
 
-soulignant qu’il importe et qu’il est nécessaire de favoriser la coopération internationale, régionale et mondiale entre les Etats et les organisations intergouvernementales et le secteur non gouvernemental aux fins de conservation de la diversité biologique et de l’utilisation durable de ses éléments,
+soulignant qu’il importe et qu’il est nécessaire de favoriser la coopération internationale, régionale et mondiale entre les États et les organisations intergouvernementales et le secteur non gouvernemental aux fins de conservation de la diversité biologique et de l’utilisation durable de ses éléments,
 
 reconnaissant que le fait d’assurer des ressources financières nouvelles et additionnelles ainsi qu’un accès satisfaisant aux techniques pertinentes devrait influer sensiblement sur la mesure dans laquelle le monde sera à même de s’attaquer à l’appauvrissement de la diversité biologique,
 
 reconnaissant en outre que des moyens spéciaux sont nécessaires pour satisfaire les besoins des pays en développement, notamment la fourniture de ressources financières nouvelles et additionnelles ainsi qu’un accès approprié aux techniques pertinentes,
 
-notant à cet égard les conditions particulières des pays les moins avancés et des petits Etats insulaires,
+notant à cet égard les conditions particulières des pays les moins avancés et des petits États insulaires,
 
 reconnaissant que des investissements importants sont nécessaires pour assurer la conservation de la diversité biologique, dont on peut escompter de nombreux avantages sur les plans environnemental, économique et social,
 
@@ -69,7 +63,7 @@ reconnaissant que le développement économique et social et l’éradication de
 
 conscientes du fait que la conservation et l’utilisation durable de la diversité biologique revêtent la plus haute importance pour la satisfaction des besoins alimentaires, sanitaires et autres de la population de la planète, qui ne cesse de croître, et que l’accès aux ressources génétiques et à la technologie ainsi que leur partage sont de ce fait indispensables,
 
-notant qu’à terme la conservation et l’utilisation durable de la diversité biologique renforceront les relations amicales entre Etats et contribueront à la paix de l’humanité,
+notant qu’à terme la conservation et l’utilisation durable de la diversité biologique renforceront les relations amicales entre États et contribueront à la paix de l’humanité,
 
 désireuses d’améliorer et de compléter les arrangements internationaux existant en matière de conservation de la diversité biologique et d’utilisation durable de ses éléments,
 
@@ -95,7 +89,7 @@ Aux fins de la présente Convention, on entend par:
 
 *Diversité biologique:*variabilité des organismes vivants de toute origine y compris, entre autres, les écosystèmes terrestres, marins et autres écosystèmes aquatiques et les complexes écologiques dont ils font partie; cela comprend la diversité au sein des espèces et entre espèces ainsi que celle des écosystèmes.
 
-*Ecosystème:*le complexe dynamique formé de communautés de plantes, d’animaux et de micro‑organismes et de leur environnement non vivant qui, par leur interaction, forment une unité fonctionnelle.
+*Écosystème:*le complexe dynamique formé de communautés de plantes, d’animaux et de micro‑organismes et de leur environnement non vivant qui, par leur interaction, forment une unité fonctionnelle.
 
 *Espèce domestiquée ou cultivée:*toute espèce dont le processus d’évolution a été influencé par l’homme pour répondre à ses besoins.
 
@@ -103,7 +97,7 @@ Aux fins de la présente Convention, on entend par:
 
 *Matériel génétique:*le matériel d’origine végétale, animale, microbienne ou autre, contenant des unités fonctionnelles de l’hérédité.
 
-*Organisation régionale d’intégration économique:*toute organisation constituée par des Etats souverains d’une région donnée, à laquelle ces Etats membres ont transféré des compétences en ce qui concerne les questions régies par la présente Convention et qui a été dûment mandatée, conformément à ses procédures internes, pour signer, ratifier, accepter, approuver ladite Convention ou y adhérer.
+*Organisation régionale d’intégration économique:*toute organisation constituée par des États souverains d’une région donnée, à laquelle ces États membres ont transféré des compétences en ce qui concerne les questions régies par la présente Convention et qui a été dûment mandatée, conformément à ses procédures internes, pour signer, ratifier, accepter, approuver ladite Convention ou y adhérer.
 
 *Pays d’origine des ressources génétiques:*pays qui possède ces ressources génétiques dans des conditions *in situ.*
 
@@ -121,11 +115,11 @@ Aux fins de la présente Convention, on entend par:
 
 ###### Art. 3 Principe
 
-Conformément à la Charte des Nations Unies et aux principes du droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur politique d’environnement et ils ont le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommage à l’environnement dans d’autres Etats ou dans des régions ne relevant d’aucune juridiction nationale.
+Conformément à la Charte des Nations Unies et aux principes du droit international, les États ont le droit souverain d’exploiter leurs propres ressources selon leur politique d’environnement et ils ont le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommage à l’environnement dans d’autres États ou dans des régions ne relevant d’aucune juridiction nationale.
 
 ###### Art. 4 Champ d’application
 
-Sous réserve des droits des autres Etats et sauf disposition contraire expresse de la présente convention, les dispositions de la Convention s’appliquent à chacune des Parties contractantes:
+Sous réserve des droits des autres États et sauf disposition contraire expresse de la présente convention, les dispositions de la Convention s’appliquent à chacune des Parties contractantes:
 
 - a) lorsqu’il s’agit des éléments de la diversité biologique de zones situées dans les limites de sa juridiction nationale;
 - b) lorsqu’il s’agit des processus et activités qui sont réalisés sous sa juridiction ou son contrôle, que ce soit à l’intérieur de la zone relevant de sa juridiction nationale ou en dehors des limites de sa juridiction nationale, indépendamment de l’endroit où ces processus et activités produisent leurs effets.
@@ -200,14 +194,14 @@ Les Parties contractantes, tenant compte des besoins particuliers des pays en d�
 - b) favorisent et encouragent la recherche qui contribue à conserver la diversité biologique et à en assurer l’utilisation durable, en particulier dans les pays en développement, en se conformant entre autres aux décisions de la Conférence des Parties faisant suite aux recommandations de l’organe subsidiaire chargé de fournir des avis scientifiques, techniques et technologiques;
 - c) conformément aux dispositions des art. 16, 18 et 20, encouragent l’exploitation des progrès de la recherche scientifique sur la diversité biologique pour mettre au point des méthodes de conservation et d’utilisation durable des ressources biologiques, et coopèrent à cet effet.
 
-###### Art. 13 Education et sensibilisation du public
+###### Art. 13 Éducation et sensibilisation du public
 
 Les Parties contractantes:
 
 - a) favorisent et encouragent une prise de conscience de l’importance de la conservation de la diversité biologique et des mesures nécessaires à cet effet et en assurent la promotion par les médias, ainsi que la prise en compte de ces questions dans les programmes d’enseignement;
-- b) coopèrent, selon qu’il conviendra, avec d’autres Etats et des organisations internationales, pour mettre au point des programmes d’éducation et de sensibilisation du public concernant la conservation et l’utilisation durable de la diversité biologique.
+- b) coopèrent, selon qu’il conviendra, avec d’autres États et des organisations internationales, pour mettre au point des programmes d’éducation et de sensibilisation du public concernant la conservation et l’utilisation durable de la diversité biologique.
 
-###### Art. 14 Etudes d’impact et réduction des effets nocifs
+###### Art. 14 Études d’impact et réduction des effets nocifs
 
 <sup>1.</sup>
 
@@ -215,15 +209,15 @@ Chaque Partie contractante, dans la mesure du possible et selon qu’il conviend
 
 - a) adopte des procédures permettant d’exiger l’évaluation des impacts sur l’environnement des projets qu’elle a proposés et qui sont susceptibles de nuire sensiblement à la diversité biologique en vue d’éviter et de réduire au minimum de tels effets, et, s’il y a lieu, permet au public de participer à ces procédures;
 - b) prend les dispositions voulues pour qu’il soit dûment tenu compte des effets sur l’environnement de ses programmes et politiques susceptibles de nuire sensiblement à la diversité biologique;
-- c) encourage, sur une base de réciprocité, la notification, l’échange de renseignements et les consultations au sujet des activités relevant de sa juridiction ou de son autorité et susceptibles de nuire sensiblement à la diversité biologique d’autres Etats ou de zones situées hors des limites de la juridiction nationale, en encourageant la conclusion d’accords bilatéraux, régionaux ou multilatéraux, selon qu’il conviendra;
-- d) dans le cas d’un danger ou d’un dommage imminent ou grave trouvant son origine sous sa juridiction ou son contrôle et menaçant la diversité biologique dans une zone relevant de la juridiction d’autres Etats ou dans des zones situées en dehors des limites de la juridiction des Etats, en informe immédiatement les Etats susceptibles d’être touchés par ce danger ou ce dommage, et prend les mesures propres à prévenir ce danger ou ce dommage ou à en atténuer autant que possible les effets;
-- e) facilite les arrangements nationaux aux fins de l’adoption de mesures d’urgence au cas où des activités ou des événements, d’origine naturelle ou autre, présenteraient un danger grave ou imminent pour la diversité biologique, et encourage la coopération internationale en vue d’étayer ces efforts nationaux et, selon qu’il est approprié et comme en conviennent les Etats ou les organisations régionales d’intégration économique concernés, en vue d’établir des plans d’urgence communs.
+- c) encourage, sur une base de réciprocité, la notification, l’échange de renseignements et les consultations au sujet des activités relevant de sa juridiction ou de son autorité et susceptibles de nuire sensiblement à la diversité biologique d’autres États ou de zones situées hors des limites de la juridiction nationale, en encourageant la conclusion d’accords bilatéraux, régionaux ou multilatéraux, selon qu’il conviendra;
+- d) dans le cas d’un danger ou d’un dommage imminent ou grave trouvant son origine sous sa juridiction ou son contrôle et menaçant la diversité biologique dans une zone relevant de la juridiction d’autres États ou dans des zones situées en dehors des limites de la juridiction des États, en informe immédiatement les États susceptibles d’être touchés par ce danger ou ce dommage, et prend les mesures propres à prévenir ce danger ou ce dommage ou à en atténuer autant que possible les effets;
+- e) facilite les arrangements nationaux aux fins de l’adoption de mesures d’urgence au cas où des activités ou des événements, d’origine naturelle ou autre, présenteraient un danger grave ou imminent pour la diversité biologique, et encourage la coopération internationale en vue d’étayer ces efforts nationaux et, selon qu’il est approprié et comme en conviennent les États ou les organisations régionales d’intégration économique concernés, en vue d’établir des plans d’urgence communs.
 
 <sup>2.</sup> La Conférence des Parties examine, sur la base des études qui seront entreprises, la question de la responsabilité et de la réparation, y compris la remise en état et l’indemnisation pour dommages causés à la diversité biologique, sauf si cette responsabilité est d’ordre strictement interne.
 
 ###### Art. 15 Accès aux ressources génétiques
 
-<sup>1.</sup> Etant donné que les Etats ont droit de souveraineté sur leurs ressources naturelles, le pouvoir de déterminer l’accès aux ressources génétiques appartient aux gouvernements et est régi par la législation nationale.
+<sup>1.</sup> Étant donné que les États ont droit de souveraineté sur leurs ressources naturelles, le pouvoir de déterminer l’accès aux ressources génétiques appartient aux gouvernements et est régi par la législation nationale.
 
 <sup>2.</sup> Chaque Partie contractante s’efforce de créer les conditions propres à faciliter l’accès aux ressources génétiques aux fins d’utilisation écologiquement rationnelle par d’autres Parties contractantes et de ne pas imposer de restrictions allant à l’encontre des objectifs de la présente Convention.
 
@@ -249,7 +243,7 @@ Chaque Partie contractante, dans la mesure du possible et selon qu’il conviend
 
 <sup>5.</sup> Les Parties contractantes, reconnaissant que les brevets et autres droits de propriété intellectuelle peuvent avoir une influence sur l’application de la Convention, coopèrent à cet égard sans préjudice des législations nationales et du droit international pour assurer que ces droits s’exercent à l’appui et non à l’encontre de ses objectifs.
 
-###### Art. 17 Echange d’informations
+###### Art. 17 Échange d’informations
 
 <sup>1.</sup> Les Parties contractantes facilitent l’échange d’informations, provenant de toutes les sources accessibles au public, intéressant la conservation et l’utilisation durable de la diversité biologique en tenant compte des besoins spéciaux des pays en développement.
 
@@ -289,7 +283,7 @@ Chaque Partie contractante, dans la mesure du possible et selon qu’il conviend
 
 <sup>5.</sup> Les Parties tiennent pleinement compte des besoins spécifiques et de la situation particulière des pays les moins avancés dans les mesures qu’ils prennent en matière de financement et de transfert de technologie.
 
-<sup>6.</sup> Les Parties contractantes prennent aussi en considération les conditions spéciales résultant de la répartition et de la localisation de la diversité biologique sur le territoire des Parties qui sont des pays en développement, et de la dépendance de ces dernières, en particulier de celles qui sont des petits Etats insulaires.
+<sup>6.</sup> Les Parties contractantes prennent aussi en considération les conditions spéciales résultant de la répartition et de la localisation de la diversité biologique sur le territoire des Parties qui sont des pays en développement, et de la dépendance de ces dernières, en particulier de celles qui sont des petits États insulaires.
 
 <sup>7.</sup> Elles prennent également en considération la situation particulière des pays en développement, notamment de ceux qui sont les plus vulnérables du point de vue de l’environnement, tels que ceux qui ont des zones arides et semi‑arides, des zones côtières et montagneuses.
 
@@ -307,7 +301,7 @@ Chaque Partie contractante, dans la mesure du possible et selon qu’il conviend
 
 <sup>1.</sup> Les dispositions de la présente Convention ne modifient en rien les droits et obligations découlant pour une Partie contractante d’un accord international existant, sauf si l’exercice de ces droits ou le respect de ces obligations causait de sérieux dommages à la diversité biologique ou constituait pour elle une menace.
 
-<sup>2.</sup> Les Parties contractantes appliquent la présente Convention, en ce qui concerne le milieu marin, conformément aux droits et obligations des Etats découlant du droit de la mer.
+<sup>2.</sup> Les Parties contractantes appliquent la présente Convention, en ce qui concerne le milieu marin, conformément aux droits et obligations des États découlant du droit de la mer.
 
 ###### Art. 23 La Conférence des Parties
 
@@ -331,11 +325,13 @@ La Conférence des Parties examine l’application de la présente Convention et
 - h) se met en rapport, par l’intermédiaire du Secrétariat, avec les organes exécutifs des conventions traitant des questions qui font l’objet de la présente Convention en vue de fixer avec eux les modalités de coopération appropriées;
 - i) examine et prend toutes autres mesures nécessaires à la poursuite des objectifs de la présente Convention en fonction des enseignements tirés de son application.
 
-<sup>5.</sup> L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout Etat qui n’est pas Partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des Parties en qualité d’observateurs. Tout organe ou organisme, gouvernemental ou non gouvernemental, qualifié dans les domaines se rapportant à la conservation et à l’utilisation durable de la diversité biologique qui a informé le Secrétariat de son désir de se faire représenter à une réunion de la Conférence des Parties en qualité d’observateur peut être admis à y prendre part à moins qu’un tiers au moins des Parties présentes n’y fassent objection. L’admission et la participation des observateurs sont subordonnées au respect du règlement intérieur adopté par la Conférence des Parties.
+<sup>5.</sup> L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, de même que tout État qui n’est pas Partie à la présente Convention, peuvent se faire représenter aux réunions de la Conférence des Parties en qualité d’observateurs. Tout organe ou organisme, gouvernemental ou non gouvernemental, qualifié dans les domaines se rapportant à la conservation et à l’utilisation durable de la diversité biologique qui a informé le Secrétariat de son désir de se faire représenter à une réunion de la Conférence des Parties en qualité d’observateur peut être admis à y prendre part à moins qu’un tiers au moins des Parties présentes n’y fassent objection. L’admission et la participation des observateurs sont subordonnées au respect du règlement intérieur adopté par la Conférence des Parties.
 
 ###### Art. 24 Le Secrétariat
 
-<sup>1.</sup> Il est institué par les présentes un secrétariat. Ses fonctions sont les suivantes
+<sup>1.</sup>
+
+Il est institué par les présentes un secrétariat. Ses fonctions sont les suivantes:
 
 - a) organiser les réunions de la Conférence des Parties prévues à l’art. 23 et en assurer le service;
 - b) s’acquitter des fonctions qui lui sont assignées en vertu de tout protocole à la présente Convention;
@@ -373,7 +369,7 @@ Selon une périodicité qui sera déterminée par la Conférence des Parties, ch
 
 <sup>3.</sup>
 
-Au moment de ratifier, d’accepter ou d’approuver la présente Convention ou d’y adhérer, et à tout moment par la suite, tout Etat ou organisation régionale d’intégration économique peut déclarer par écrit auprès du Dépositaire que, dans le cas d’un différend qui n’a pas été réglé conformément aux par. 1 ou 2 ci‑dessus, il ou elle accepte de considérer comme obligatoire l’un ou l’autre des modes de règlement ci‑après, ou les deux:
+Au moment de ratifier, d’accepter ou d’approuver la présente Convention ou d’y adhérer, et à tout moment par la suite, tout État ou organisation régionale d’intégration économique peut déclarer par écrit auprès du Dépositaire que, dans le cas d’un différend qui n’a pas été réglé conformément aux par. 1 ou 2 ci‑dessus, il ou elle accepte de considérer comme obligatoire l’un ou l’autre des modes de règlement ci‑après, ou les deux:
 
 - a) l’arbitrage, conformément à la procédure énoncée à la première partie de l’annexe II;
 - b) la soumission du différend à la Cour internationale de Justice.
@@ -422,29 +418,29 @@ Sauf disposition contraire d’un protocole concernant ses propres annexes, la p
 
 <sup>1.</sup> Sous réserve des dispositions du par. 2 ci‑dessous, chaque Partie à la présente Convention ou à tout protocole dispose d’une voix.
 
-<sup>2.</sup> Les organisations régionales d’intégration économique disposent, pour exercer leur droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre de voix égal au nombre de leurs Etats membres qui sont Parties à la Convention ou au protocole considéré. Elles n’exercent pas leur droit de vote si leurs Etats membres exercent le leur, et inversement.
+<sup>2.</sup> Les organisations régionales d’intégration économique disposent, pour exercer leur droit de vote dans les domaines qui relèvent de leur compétence, d’un nombre de voix égal au nombre de leurs États membres qui sont Parties à la Convention ou au protocole considéré. Elles n’exercent pas leur droit de vote si leurs États membres exercent le leur, et inversement.
 
 ###### Art. 32 Rapports entre la présente Convention et ses protocoles
 
-<sup>1.</sup> Aucun Etat ni aucune organisation régionale d’intégration économique ne peut devenir Partie à un protocole sans être ou devenir simultanément Partie à la présente Convention.
+<sup>1.</sup> Aucun État ni aucune organisation régionale d’intégration économique ne peut devenir Partie à un protocole sans être ou devenir simultanément Partie à la présente Convention.
 
 <sup>2.</sup> Les décisions prises en vertu d’un protocole sont prises par les seules Parties au protocole considéré. Toute Partie contractante qui n’a pas ratifié, accepté ou approuvé un protocole peut participer, en qualité d’observateur, à toute réunion des Parties à ce protocole.
 
 ###### Art. 33 Signature
 
-La présente Convention est ouverte à la signature de tous les Etats et organisations régionales d’intégration économique à Rio de Janeiro, du 5 au 14 juin 1992, et au Siège de l’Organisation des Nations Unies à New York, du 15 juin 1992 au 4 juin 1993.
+La présente Convention est ouverte à la signature de tous les États et organisations régionales d’intégration économique à Rio de Janeiro, du 5 au 14 juin 1992, et au Siège de l’Organisation des Nations Unies à New York, du 15 juin 1992 au 4 juin 1993.
 
 ###### Art. 34 Ratification, acceptation, approbation
 
-<sup>1.</sup> La présente Convention et ses protocoles sont soumis à la ratification, à l’acceptation ou à l’approbation des Etats et des organisations régionales d’intégration économique. Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Dépositaire.
+<sup>1.</sup> La présente Convention et ses protocoles sont soumis à la ratification, à l’acceptation ou à l’approbation des États et des organisations régionales d’intégration économique. Les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du Dépositaire.
 
-<sup>2.</sup> Toute organisation visée au par. 1 ci‑dessus qui devient Partie à la présente Convention ou à l’un quelconque de ses protocoles et dont aucun Etat membre n’est lui‑même Partie contractante, est liée par toutes les obligations énoncées dans la Convention ou dans le protocole considéré, selon le cas. Lorsqu’un ou plusieurs Etats membres d’une de ces organisations sont Parties à la Convention ou à un protocole, l’organisation et ses Etats membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution de leurs obligations en vertu de la Convention ou du protocole, selon le cas. En tel cas, l’organisation et ses Etats membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention ou du protocole.
+<sup>2.</sup> Toute organisation visée au par. 1 ci‑dessus qui devient Partie à la présente Convention ou à l’un quelconque de ses protocoles et dont aucun État membre n’est lui‑même Partie contractante, est liée par toutes les obligations énoncées dans la Convention ou dans le protocole considéré, selon le cas. Lorsqu’un ou plusieurs États membres d’une de ces organisations sont Parties à la Convention ou à un protocole, l’organisation et ses États membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution de leurs obligations en vertu de la Convention ou du protocole, selon le cas. En tel cas, l’organisation et ses États membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention ou du protocole.
 
 <sup>3.</sup> Dans leurs instruments de ratification, d’acceptation ou d’approbation, les organisations visées au par. 1 ci‑dessus indiquent l’étendue de leurs compétences dans les domaines régis par la Convention ou par le protocole considéré. Elles informent également le Dépositaire de toute modification pertinente de l’étendue de ces compétences.
 
 ###### Art. 35 Adhésion
 
-<sup>1.</sup> La présente Convention et ses protocoles éventuels sont ouverts à l’adhésion des Etats et des organisations régionales d’intégration économique à partir de la date à laquelle la Convention ou le protocole considéré ne sont plus ouverts à la signature. Les instruments d’adhésion seront déposés auprès du Dépositaire.
+<sup>1.</sup> La présente Convention et ses protocoles éventuels sont ouverts à l’adhésion des États et des organisations régionales d’intégration économique à partir de la date à laquelle la Convention ou le protocole considéré ne sont plus ouverts à la signature. Les instruments d’adhésion seront déposés auprès du Dépositaire.
 
 <sup>2.</sup> Dans leurs instruments d’adhésion, les organisations visées au par. 1 ci‑dessus indiquent l’étendue de leurs compétences dans les domaines régis par la Convention ou par le protocole considéré. Elles informent également le Dépositaire de toute modification pertinente de l’étendue de ces compétences.
 
@@ -460,7 +456,7 @@ La présente Convention est ouverte à la signature de tous les Etats et organis
 
 <sup>4.</sup> A moins qu’il n’en dispose autrement, un protocole entre en vigueur pour une Partie contractante qui le ratifie, l’accepte, l’approuve ou y adhère après son entrée en vigueur conformément au par. 2 ci‑dessus, soit le quatre‑vingt-dixième jour après la date de dépôt par cette Partie contractante de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, soit au moment où la Convention entre en vigueur pour cette Partie, la dernière date étant retenue.
 
-<sup>5.</sup> Aux fins des par. 1 et 2 ci‑dessus, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
+<sup>5.</sup> Aux fins des par. 1 et 2 ci‑dessus, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les États membres de ladite organisation.
 
 ###### Art. 37 Réserves
 
@@ -500,7 +496,7 @@ Annexe I
 
 # Identification et surveillance
 
-1. Ecosystèmes et habitats: comportant une forte diversité, de nombreuses espèces endémiques ou menacées, ou des étendues sauvages; nécessaires pour les espèces migratrices; ayant une importance sociale, économique, culturelle ou scientifique; ou qui sont représentatifs, uniques ou associés à des processus d’évolution ou d’autres processus biologiques essentiels;
+1. Écosystèmes et habitats: comportant une forte diversité, de nombreuses espèces endémiques ou menacées, ou des étendues sauvages; nécessaires pour les espèces migratrices; ayant une importance sociale, économique, culturelle ou scientifique; ou qui sont représentatifs, uniques ou associés à des processus d’évolution ou d’autres processus biologiques essentiels;
 
 2. Espèces et communautés qui sont: menacées; des espèces sauvages apparentées à des espèces domestiques ou cultivées; d’intérêt médicinal, agricole ou économique; d’importance sociale, scientifique ou culturelle; ou d’un intérêt pour la recherche sur la conservation et l’utilisation durable de la diversité biologique, telles que les espèces témoins;
 
@@ -613,9 +609,9 @@ La Commission de conciliation prend ses décisions à la majorité des voix de s
 
 En cas de désaccord au sujet de la compétence de la Commission de conciliation, celle‑ci décide si elle est ou non compétente.
 
-Champ d’application le 4 janvier 2017
+Champ d’application le 19 octobre 2021
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 19 septembre | 2002 | 18 décembre | 2002 |
 | Afrique du Sud | 2 novembre | 1995 | 31 janvier | 1996 |
@@ -670,14 +666,15 @@ Champ d’application le 4 janvier 2017
 | Danemark | 21 décembre | 1993 | 21 mars | 1994 |
 | Djibouti | 1<sup>er</sup> septembre | 1994 | 30 novembre | 1994 |
 | Dominique | 6 avril | 1994 A | 5 juillet | 1994 |
-| Egypte | 2 juin | 1994 | 31 août | 1994 |
+| Égypte | 2 juin | 1994 | 31 août | 1994 |
 | El Salvador | 8 septembre | 1994 | 7 décembre | 1994 |
-| Emirats arabes unis | 10 février | 2000 | 10 mai | 2000 |
-| Equateur | 23 février | 1993 | 29 décembre | 1993 |
-| Erythrée | 21 mars | 1996 A | 19 juin | 1996 |
+| Émirats arabes unis | 10 février | 2000 | 10 mai | 2000 |
+| Équateur | 23 février | 1993 | 29 décembre | 1993 |
+| Érythrée | 21 mars | 1996 A | 19 juin | 1996 |
 | Espagne | 21 décembre | 1993 | 21 mars | 1994 |
 | Estonie | 27 juillet | 1994 | 25 octobre | 1994 |
-| Ethiopie | 5 avril | 1994 | 4 juillet | 1994 |
+| Eswatini | 9 novembre | 1994 | 7 février | 1995 |
+| Éthiopie | 5 avril | 1994 | 4 juillet | 1994 |
 | Fidji | 25 février | 1993 | 29 décembre | 1993 |
 | Finlande | 27 juillet | 1994 | 25 octobre | 1994 |
 | France<sup>*</sup> | 1<sup>er</sup> juillet | 1994 | 29 septembre | 1994 |
@@ -695,8 +692,8 @@ Champ d’application le 4 janvier 2017
 | Haïti | 25 septembre | 1996 | 24 décembre | 1996 |
 | Honduras | 31 juillet | 1995 | 29 octobre | 1995 |
 | Hongrie | 24 février | 1994 | 25 mai | 1994 |
-| Iles Cook | 20 avril | 1993 | 29 décembre | 1993 |
-| Iles Marshall | 8 octobre | 1992 | 29 décembre | 1993 |
+| Îles Cook | 20 avril | 1993 | 29 décembre | 1993 |
+| Îles Marshall | 8 octobre | 1992 | 29 décembre | 1993 |
 | Inde | 18 février | 1994 | 19 mai | 1994 |
 | Indonésie | 23 août | 1994 | 21 novembre | 1994 |
 | Iran | 6 août | 1996 | 4 novembre | 1996 |
@@ -722,7 +719,7 @@ Champ d’application le 4 janvier 2017
 | Liechtenstein<sup>*</sup> | 19 novembre | 1997 | 17 février | 1998 |
 | Lituanie | 1<sup>er</sup> février | 1996 | 1<sup>er</sup> mai | 1996 |
 | Luxembourg | 9 mai | 1994 | 7 août | 1994 |
-| Macédoine | 2 décembre | 1997 A | 2 mars | 1998 |
+| Macédoine du Nord | 2 décembre | 1997 A | 2 mars | 1998 |
 | Madagascar | 4 mars | 1996 | 2 juin | 1996 |
 | Malaisie | 24 juin | 1994 | 22 septembre | 1994 |
 | Malawi | 2 février | 1994 | 3 mai | 1994 |
@@ -773,12 +770,12 @@ Champ d’application le 4 janvier 2017
 | République tchèque | 3 décembre | 1993 | 3 mars | 1994 |
 | Roumanie | 17 août | 1994 | 15 novembre | 1994 |
 | Royaume-Uni<sup>*</sup> | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
-| Géorgie du Sud et Iles Sandwich du Sud | 27 mars | 2015 | 27 mars | 2015 |
+| Géorgie du Sud et Îles <br> Sandwich du Sud | 27 mars | 2015 | 27 mars | 2015 |
 | Gibraltar | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
-| Iles Cayman | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
-| Iles Falkland | 29 juin | 2016 | 29 juin | 2016 |
-| Ile de Man | 8 mai | 2012 | 8 août | 2012 |
-| Iles Vierges britanniques | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
+| Îles Cayman | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
+| Îles Falkland | 29 juin | 2016 | 29 juin | 2016 |
+| Île de Man | 8 mai | 2012 | 8 août | 2012 |
+| Îles Vierges britanniques | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
 | Jersey | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da <br> Cunha) | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
 | Russie | 5 avril | 1995 | 4 juillet | 1995 |
@@ -787,7 +784,7 @@ Champ d’application le 4 janvier 2017
 | Saint-Kitts-et-Nevis | 7 janvier | 1993 | 29 décembre | 1993 |
 | Saint-Marin | 28 octobre | 1994 | 26 janvier | 1995 |
 | Saint-Vincent-et-les Grenadines | 3 juin | 1996 A | 1<sup>er</sup> septembre | 1996 |
-| Salomon, Iles | 3 octobre | 1995 | 1<sup>er</sup> janvier | 1996 |
+| Salomon, Îles | 3 octobre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Samoa | 9 février | 1994 | 10 mai | 1994 |
 | Sao Tomé-et-Principe | 29 septembre | 1999 | 28 décembre | 1999 |
 | Sénégal | 17 octobre | 1994 | 15 janvier | 1995 |
@@ -804,7 +801,6 @@ Champ d’application le 4 janvier 2017
 | Suède | 16 décembre | 1993 | 16 mars | 1994 |
 | Suisse<sup>*</sup> | 21 novembre | 1994 | 19 février | 1995 |
 | Suriname | 12 janvier | 1996 | 11 avril | 1996 |
-| Swaziland | 9 novembre | 1994 | 7 février | 1995 |
 | Syrie | 4 janvier | 1996 | 3 avril | 1996 |
 | Tadjikistan | 29 octobre | 1997 A | 27 janvier | 1998 |
 | Thaïlande | 31 octobre | 2003 | 29 janvier | 2004 |
@@ -819,7 +815,7 @@ Champ d’application le 4 janvier 2017
 | Turquie | 14 février | 1997 | 15 mai | 1997 |
 | Tuvalu | 20 décembre | 2002 | 20 mars | 2003 |
 | Ukraine | 7 février | 1995 | 8 mai | 1995 |
-| Union européenne<sup>*</sup> | 21 décembre | 1993 | 21 mars | 1994 |
+| Union européenne (UE)<sup>*</sup> | 21 décembre | 1993 | 21 mars | 1994 |
 | Uruguay | 5 novembre | 1993 | 29 novembre | 1993 |
 | Vanuatu | 25 mars | 1993 | 29 décembre | 1993 |
 | Venezuela | 13 septembre | 1994 | 12 décembre | 1994 |
@@ -827,7 +823,7 @@ Champ d’application le 4 janvier 2017
 | Yémen | 21 février | 1996 | 21 mai | 1996 |
 | Zambie | 28 mai | 1993 | 29 décembre | 1993 |
 | Zimbabwe | 11 novembre | 1994 | 9 février | 1995 |
-| [tab]<sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| [tab]<sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations
 
@@ -839,5 +835,5 @@ Pour la Suisse, le transfert de technologie et l’accès à la biotechnologie, 
 
 La Suisse encourage le recours au mécanisme financier établi par la convention pour promouvoir le transfert volontaire des droits de propriété intellectuelle détenus par les opérateurs suisses, notamment en ce qui concerne l’octroi de licences, par des décisions et des mécanismes commerciaux classiques, tout en assurant une protection appropriée et efficace des droits de propriété.
 
-[^1]: Art. 1 al. 1 de l’AF du 28 sept. 1994 (RO 1995 1407)
-[^2]: Art. 1 al. 2 de l’AF du 28 sept. 1994 (RO 1995 1407)
+[^1]: Art. 1 al. 1 de l’AF du 28 sept. 1994 (RO 1995 1407).
+[^2]: Art. 1 al. 2 de l’AF du 28 sept. 1994 (RO 1995 1407).
