@@ -4,22 +4,22 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Übereinkommen vom 5. Juni 1992 über die Biologische Vielfalt (mit Anhängen)"
 lang: "de"
-version: "2017-01-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20170104/de/xml/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20170104-de-xml-1.xml"
+version: "2021-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20211019/de/xml/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20211019-de-xml-6.xml"
 format: "akn"
 ---
 
 0.451.43
 
-AS **1995** 1408; BBl **1994** III 182
+<sup></sup>AS **1995** 1408; BBl **1994** III 182
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen <br>über die Biologische Vielfalt
 
-Abgeschlossen in Rio de Janeiro am 5. Juni 1992 <br>Von der Bundesversammlung genehmigt am 28. September 1994[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. November 1994 <br>In Kraft getreten für die Schweiz am 19. Februar 1995
+Abgeschlossen in Rio de Janeiro am 5. Juni 1992 <br>Von der Bundesversammlung genehmigt am 28. September 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. November 1994 <br>In Kraft getreten für die Schweiz am 19. Februar 1995
 
-(Stand am 4. Januar 2017)
+(Stand am 19. Oktober 2021)
 
 *Präambel*
 
@@ -605,9 +605,9 @@ Die Vergleichskommission entscheidet mit der Mehrheit ihrer Mitglieder. Sofern d
 
 Bei Uneinigkeit darüber, ob die Vergleichskommission zuständig ist, entscheidet die Kommission.
 
-Geltungsbereich am 4. Januar 2017
+Geltungsbereich am 19. Oktober 2021
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 19. September | 2002 | 18. Dezember | 2002 |
 | Ägypten | 2. Juni | 1994 | 31. August | 1994 |
@@ -655,7 +655,8 @@ Geltungsbereich am 4. Januar 2017
 | El Salvador | 8. September | 1994 | 7. Dezember | 1994 |
 | Eritrea | 21. März | 1996 B | 19. Juni | 1996 |
 | Estland | 27. Juli | 1994 | 25. Oktober | 1994 |
-| [tab]Europäische Union* | 21. Dezember | 1993 | 21. März | 1994 |
+| Eswatini | 9. November | 1994 | 7. Februar | 1995 |
+| Europäische Union (EU)* | 21. Dezember | 1993 | 21. März | 1994 |
 | Fidschi | 25. Februar | 1993 | 29. Dezember | 1993 |
 | Finnland | 27. Juli | 1994 | 25. Oktober | 1994 |
 | Frankreich* | 1. Juli | 1994 | 29. September | 1994 |
@@ -720,7 +721,6 @@ Geltungsbereich am 4. Januar 2017
 | Marshallinseln | 8. Oktober | 1992 | 29. Dezember | 1993 |
 | Mauretanien | 16. August | 1996 | 14. November | 1996 |
 | Mauritius | 4. September | 1992 | 29. Dezember | 1993 |
-| Mazedonien | 2. Dezember | 1997 B | 2. März | 1998 |
 | Mexiko | 11. März | 1993 | 29. Dezember | 1993 |
 | Mikronesien | 20. Juni | 1994 | 18. September | 1994 |
 | Moldau | 20. Oktober | 1995 | 28. Januar | 1996 |
@@ -742,6 +742,7 @@ Geltungsbereich am 4. Januar 2017
 | Niger | 25. Juli | 1995 | 23. Oktober | 1995 |
 | Nigeria | 29. August | 1994 | 27. November | 1994 |
 | Niue | 28. Februar | 1996 B | 27. Mai | 1996 |
+| Nordmazedonien | 2. Dezember | 1997 B | 2. März | 1998 |
 | Norwegen | 9. Juli | 1993 | 29. Dezember | 1993 |
 | Oman | 8. Februar | 1995 | 9. Mai | 1995 |
 | Österreich* | 18. August | 1994 | 16. November | 1994 |
@@ -784,7 +785,6 @@ Geltungsbereich am 4. Januar 2017
 | Sudan* | 30. Oktober | 1995 | 28. Januar | 1996 |
 | Südsudan | 17. Februar | 2014 B | 18. Mai | 2014 |
 | Suriname | 12. Januar | 1996 | 11. April | 1996 |
-| Swasiland | 9. November | 1994 | 7. Februar | 1995 |
 | Syrien | 4. Januar | 1996 | 3. April | 1996 |
 | Tadschikistan | 29. Oktober | 1997 B | 27. Januar | 1998 |
 | Tansania | 8. März | 1996 | 6. Juni | 1996 |
@@ -815,15 +815,15 @@ Geltungsbereich am 4. Januar 2017
 | Jersey | 3. Juni | 1994 | 1. September | 1994 |
 | Kaimaninseln | 3. Juni | 1994 | 1. September | 1994 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 3. Juni | 1994 | 1. September | 1994 |
-| Südgeorgien und Südliche Sandwichinseln | 27. März | 2015 | 27. März | 2015 |
+| Südgeorgien und Südliche <br> Sandwichinseln | 27. März | 2015 | 27. März | 2015 |
 | Vietnam | 16. November | 1994 | 14. Februar | 1995 |
 | Zentralafrikanische Republik | 15. März | 1995 | 13. Juli | 1995 |
 | Zypern | 10. Juli | 1996 | 8. Oktober | 1996 |
-| * | Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärungen
 
-Schweiz**<sup>[^3]</sup>**
+Schweiz<sup>[^2]</sup>
 
 Die Schweiz möchte die Bedeutung bekräftigen, welche sie dem Technologietransfer und der Biotechnologie zur Sicherung der Erhaltung und der nachhaltigen Nutzung der biologischen Vielfalt beimisst. Die Achtung der Rechte des geistigen Eigentums stellt ein grundlegendes Element für die Durchführung von Massnahmen zur Weitergabe von Technologie und von Investitionsbeteiligungen (joint ventures) dar.
 
@@ -831,6 +831,5 @@ Für die Schweiz erfolgt die Weitergabe von Technologie und der Zugang zur Biote
 
 Die Schweiz ermutigt den Einsatz des im Rahmen des Übereinkommens eingerichteten Finanzierungsmechanismus zur Förderung der freiwilligen Weitergabe von Rechten des geistigen Eigentums, welche schweizerischen Betreibern zustehen, insbesondere bei der Erteilung von Lizenzen durch die üblichen Handelsverfahren und ‑entscheidungen, bei gleichzeitiger Gewährleistung eines angemessenen und wirksamen Schutzes der Eigentumsrechte.
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 des BB vom 28. Sept. 1994 (AS 1995 1407)
-[^3]: Art. 1 Abs. 2 des BB vom 28. Sept. 1994 (AS 1995 1407)
+[^1]: Art. 1 Abs. 1 des BB vom 28. Sept. 1994 (AS 1995 1407).
+[^2]: Art. 1 Abs. 2 des BB vom 28. Sept. 1994 (AS 1995 1407)
