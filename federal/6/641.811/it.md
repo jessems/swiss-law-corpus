@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordinanza del 6 marzo 2000 concernente una tassa sul traffico pesante commisurata alle prestazioni (Ordinanza sul traffico pesante, OTTP)"
 short: "OTTP"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2000-192-20210701-it-xml-1.xml"
+version: "2021-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20211022/it/xml/fedlex-data-admin-ch-eli-cc-2000-192-20211022-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente una tassa sul traffico pesante <br>commisurata alle pre
 
 (Ordinanza sul traffico pesante, OTTP)
 
-del 6 marzo 2000 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 6 marzo 2000 (Stato 22 ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -491,7 +491,7 @@ L’AFD fattura al fornitore del SET la somma di tutte le tasse dovute per le co
 
 ###### Art. 27[^73] Obblighi del conducente
 
-<sup>1</sup> Il conducente deve dichiarare i dati necessari alla riscossione della tassa all’atto dell’entrata e dell’uscita dalla Svizzera. La distanza percorsa determinante è quella indicata dall’odocronografo.
+<sup>1</sup> Il conducente deve dichiarare i dati necessari alla riscossione della tassa all’atto dell’entrata e dell’uscita dalla Svizzera. La distanza percorsa determinante è quella indicata dal tachigrafo.[^74]
 
 <sup>2</sup> Del rimanente sono applicabili gli articoli 22 capoverso 1<sup>bis</sup> e 23 capoverso 3.
 
@@ -501,13 +501,13 @@ L’AFD fattura al fornitore del SET la somma di tutte le tasse dovute per le co
 
 <sup>2</sup> Se durante la permanenza in Svizzera viene modificata la configurazione della combinazione di veicoli, tale cambiamento deve essere menzionato nel modulo di registrazione prima di proseguire il viaggio. Come base di calcolo fa stato il peso totale più elevato totalizzato dalla combinazione di veicoli durante la permanenza in Svizzera.
 
-<sup>3</sup> …[^74]
+<sup>3</sup> …[^75]
 
 ###### Art. 29 Riscossione della tassa
 
 <sup>1</sup> La tassa diventa esigibile all’uscita dalla Svizzera e dev’essere pagata immediatamente. Un importo della tassa noto a priori può essere riscosso già all’atto dell’entrata.
 
-<sup>2</sup> L’AFD designa i mezzi di pagamento autorizzati e gli uffici doganali equipaggiati a questo scopo. Per il pagamento della tassa possono essere accettate carte di credito, di addebito e carte-carburante.[^75]
+<sup>2</sup> L’AFD designa i mezzi di pagamento autorizzati e gli uffici doganali equipaggiati a questo scopo. Per il pagamento della tassa possono essere accettate carte di credito, di addebito e carte-carburante.[^76]
 
 <sup>2bis</sup>
 
@@ -515,11 +515,11 @@ L’AFD può far capo a fornitori di carte-carburante per la riscossione della t
 
 - a. hanno sede in uno Stato membro dello Spazio economico europeo o in Svizzera;
 - b. forniscono la prova che soddisfano le prescrizioni tecniche e operative del DFF; e
-- c. prestano la garanzia necessaria a copertura della tassa.[^76]
+- c. prestano la garanzia necessaria a copertura della tassa.[^77]
 
-<sup>2ter</sup> Il DFF fissa le prescrizioni tecniche e operative.[^77]
+<sup>2ter</sup> Il DFF fissa le prescrizioni tecniche e operative.[^78]
 
-<sup>2quater</sup> I fornitori di carte-carburante ricevono un compenso per le proprie prestazioni di riscossione della tassa fornite all’AFD. Il DFF ne stabilisce l’entità. Esso può prevedere una provvigione di riscossione.[^78]
+<sup>2quater</sup> I fornitori di carte-carburante ricevono un compenso per le proprie prestazioni di riscossione della tassa fornite all’AFD. Il DFF ne stabilisce l’entità. Esso può prevedere una provvigione di riscossione.[^79]
 
 <sup>3</sup> Con riserva di revoca, l’AFD può accordare agevolazioni di pagamento o altri termini di pagamento. Essa può vincolare la concessione delle suddette agevolazioni alla prestazione d’una garanzia.
 
@@ -555,7 +555,7 @@ Gli importi sino a 50 franchi non devono essere restituiti.
 
 <sup>3</sup> Gli importi inferiori a 50 franchi per domanda non sono restituiti.
 
-###### Art. 33a[^79] Restituzione in caso di noleggio di veicoli per l’Esercito o la protezione civile
+###### Art. 33a[^80] Restituzione in caso di noleggio di veicoli per l’Esercito o la protezione civile
 
 <sup>1</sup> Per ogni giorno per il quale è comprovato che un veicolo noleggiato per l’Esercito o la protezione civile circola per uno scopo di cui all’articolo 3 capoverso 1 lettera a o a<sup>bis</sup>, il detentore ha diritto alla restituzione di <sup>1</sup>/<sub>360</sub> della tassa annua. Per i giorni in cui il veicolo circola sia per un tale scopo sia quale veicolo assoggettato alla tassa forfettaria, la restituzione è pari alla metà dell’importo.
 
@@ -596,30 +596,30 @@ Per i periodi di tassazione inferiori a un anno, la tassa è calcolata proporzio
 
 # Capitolo 6: Responsabilità solidale
 
-###### Art. 36 Persone solidalmente responsabili[^80]
+###### Art. 36 Persone solidalmente responsabili[^81]
 
 <sup>1</sup>
 
 Oltre al detentore, sono solidalmente responsabili della tassa, di eventuali interessi e di altre prestazioni pecuniarie:
 
 - a. il detentore di un veicolo trattore, per un rimorchio trainato appartenente a terzi;
-- b.[^81] il detentore di un rimorchio, per il peso totale del rimorchio e i chilometri percorsi con lo stesso, se il detentore del veicolo trattore è insolvibile o è stato invano diffidato;
+- b.[^82] il detentore di un rimorchio, per il peso totale del rimorchio e i chilometri percorsi con lo stesso, se il detentore del veicolo trattore è insolvibile o è stato invano diffidato;
 - c. i soci di una società semplice, di una società in nome collettivo o di una società in accomandita, nell’ambito della loro responsabilità civile;
 - d. le persone incaricate della liquidazione, sino a concorrenza dell’importo ricavato dalla liquidazione: per la tassa di una persona giuridica o di una società senza personalità giuridica sciolte, in fallimento o che si trovano in procedura concordataria;
 - e. gli organi, personalmente, sino a concorrenza dell’importo pari al patrimonio netto della persona giuridica: per la tassa di una persona giuridica, che trasferisce la sua sede all’estero senza che vi sia liquidazione.
 
 <sup>1bis</sup>
 
-Oltre al detentore, sono solidalmente responsabili della tassa sul traffico pesante commisurata alle prestazioni, nonché di eventuali interessi e di altre prestazioni pecuniarie a essa correlati, fatti salvi gli articoli 36*a* e 36*b*:[^82]
+Oltre al detentore, sono solidalmente responsabili della tassa sul traffico pesante commisurata alle prestazioni, nonché di eventuali interessi e di altre prestazioni pecuniarie a essa correlati, fatti salvi gli articoli 36*a* e 36*b*:[^83]
 
 - a. il proprietario, il locatore o il fornitore del leasing di un veicolo trattore, per il peso totale del veicolo trattore e i chilometri percorsi con lo stesso, se il detentore del veicolo trattore è insolvibile o è stato invano diffidato;
-- b. il proprietario, il locatore o il fornitore del leasing di un rimorchio, per il peso totale del rimorchio e i chilometri percorsi con lo stesso, se il detentore del rimorchio è insolvibile o è stato invano diffidato.[^83]
+- b. il proprietario, il locatore o il fornitore del leasing di un rimorchio, per il peso totale del rimorchio e i chilometri percorsi con lo stesso, se il detentore del rimorchio è insolvibile o è stato invano diffidato.[^84]
 
-<sup>2</sup> Le persone soggette all’obbligo del pagamento e quelle solidalmente responsabili devono custodire tutti i documenti commerciali determinanti secondo l’articolo 962 del Codice delle obbligazioni[^84]. Se dopo la scadenza del termine di custodia il credito d’imposta non è ancora prescritto, gli atti devono essere custoditi sino al momento della prescrizione.
+<sup>2</sup> Le persone soggette all’obbligo del pagamento e quelle solidalmente responsabili devono custodire tutti i documenti commerciali determinanti secondo l’articolo 962 del Codice delle obbligazioni[^85]. Se dopo la scadenza del termine di custodia il credito d’imposta non è ancora prescritto, gli atti devono essere custoditi sino al momento della prescrizione.
 
-###### Art. 36a[^85] Richiesta all’AFD
+###### Art. 36a[^86] Richiesta all’AFD
 
-<sup>1</sup> La persona solidalmente responsabile ai sensi dell’articolo 36 capoverso 1<sup>bis</sup> che intende affidare un veicolo trattore o un rimorchio (veicolo) a un terzo per l’uso può chiedere all’AFD, nel quadro della conclusione del contratto, se il terzo (parte contraente) o il detentore del veicolo, qualora non si tratti della stessa persona, è insolvibile o è stato invano diffidato.[^86]
+<sup>1</sup> La persona solidalmente responsabile ai sensi dell’articolo 36 capoverso 1<sup>bis</sup> che intende affidare un veicolo trattore o un rimorchio (veicolo) a un terzo per l’uso può chiedere all’AFD, nel quadro della conclusione del contratto, se il terzo (parte contraente) o il detentore del veicolo, qualora non si tratti della stessa persona, è insolvibile o è stato invano diffidato.[^87]
 
 <sup>2</sup>
 
@@ -631,7 +631,7 @@ La richiesta deve contenere:
 
 <sup>3</sup> Se la parte contraente, o eventualmente il detentore, è insolvibile o è stata invano diffidata, l’AFD nella sua risposta avverte il richiedente sul fatto che questi, con la conclusione del contratto, diventa solidalmente responsabile delle tasse dovute da quel momento, nonché di eventuali interessi e altre prestazioni pecuniarie concernenti il veicolo.
 
-###### Art. 36b[^87] Comunicazione successiva dell’AFD
+###### Art. 36b[^88] Comunicazione successiva dell’AFD
 
 Se l’AFD constata, dopo la messa in circolazione del veicolo di cui all’articolo 36*a* capoverso 2 lettera b, che il detentore è insolvibile o è stato invano diffidato, e considera la possibilità di sottoporre alla responsabilità solidale la persona solidalmente responsabile ai sensi dell’articolo 36 capoverso 1<sup>bis</sup>, essa comunica per scritto a questa persona di ritenerla solidalmente responsabile di tasse future, nonché di eventuali interessi e altre prestazioni pecuniarie concernenti il veicolo:
 
@@ -646,13 +646,13 @@ Il provento netto è il provento dopo deduzione delle spese secondo l’articolo
 
 ###### Art. 38 Ripartizione della quota dei Cantoni
 
-<sup>1</sup> Il dieci per cento della quota dei Cantoni rientra fra i mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa conformemente all’articolo 19*a* della legge del 19 dicembre 1997[^88] sul traffico pesante.[^89]
+<sup>1</sup> Il dieci per cento della quota dei Cantoni rientra fra i mezzi supplementari che dal 2008 spettano ai Cantoni in seguito all’aumento della tassa conformemente all’articolo 19*a* della legge del 19 dicembre 1997[^89] sul traffico pesante.[^90]
 
-<sup>2</sup> Il 13,5 per cento della quota dei Cantoni è attribuito ai Cantoni con regioni di montagna e regioni periferiche, conformemente all’articolo 39. Fanno parte delle regioni di montagna e delle regioni periferiche le regioni elencate nell’allegato 2.[^90]
+<sup>2</sup> Il 13,5 per cento della quota dei Cantoni è attribuito ai Cantoni con regioni di montagna e regioni periferiche, conformemente all’articolo 39. Fanno parte delle regioni di montagna e delle regioni periferiche le regioni elencate nell’allegato 2.[^91]
 
-<sup>3</sup> Il rimanente 76,5 per cento della quota dei Cantoni è ripartito tra tutti i Cantoni secondo la chiave di ripartizione di cui all’articolo 40.[^91]
+<sup>3</sup> Il rimanente 76,5 per cento della quota dei Cantoni è ripartito tra tutti i Cantoni secondo la chiave di ripartizione di cui all’articolo 40.[^92]
 
-<sup>4</sup> …[^92]
+<sup>4</sup> …[^93]
 
 ###### Art. 39 Ripartizione tra i Cantoni con regioni di montagna e regioni periferiche
 
@@ -666,13 +666,13 @@ Per il calcolo sono determinanti le ripercussioni particolari:
 
 <sup>2</sup> I tre summenzionati indicatori sono ponderati alla stessa stregua.
 
-<sup>3</sup> Il calcolo è effettuato periodicamente, ma almeno ogni 10 anni, secondo il modello di cui all’allegato 3.[^93]
+<sup>3</sup> Il calcolo è effettuato periodicamente, ma almeno ogni 10 anni, secondo il modello di cui all’allegato 3.[^94]
 
 ###### Art. 40 Chiave di ripartizione per la quota rimanente
 
 <sup>1</sup>
 
-Il saldo della quota dei Cantoni sul provento netto è ripartito come segue tra i Cantoni (cfr. allegato 4; modelli di calcolo):[^94]
+Il saldo della quota dei Cantoni sul provento netto è ripartito come segue tra i Cantoni (cfr. allegato 4; modelli di calcolo):[^95]
 
 - a.
   il 20 per cento secondo la lunghezza della rete stradale:
@@ -687,14 +687,14 @@ Il saldo della quota dei Cantoni sul provento netto è ripartito come segue tra 
 Determinanti per la lunghezza delle strade sono i dati più recenti riguardanti:
 
 - a. la rete delle strade nazionali, escluse le tratte non in esercizio e che non sostituiscono strade principali;
-- b. la rete delle strade principali giusta l’allegato 2 dell’ordinanza del 7 novembre 2007[^95] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (OUMin);
-- c. le strade cantonali, dedotte le strade principali e le strade nazionali pianificate che sostituiscono quelle principali, e le altre strade aperte al traffico motorizzato secondo i rilevamenti dell’Ufficio federale di statistica.[^96]
+- b. la rete delle strade principali giusta l’allegato 2 dell’ordinanza del 7 novembre 2007[^96] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (OUMin);
+- c. le strade cantonali, dedotte le strade principali e le strade nazionali pianificate che sostituiscono quelle principali, e le altre strade aperte al traffico motorizzato secondo i rilevamenti dell’Ufficio federale di statistica.[^97]
 
-<sup>3</sup> Riguardo agli oneri stradali si applica l’articolo 30 OUMin.[^97]
+<sup>3</sup> Riguardo agli oneri stradali si applica l’articolo 30 OUMin.[^98]
 
-<sup>4</sup> Per la determinazione della popolazione residente fanno stato le cifre dell’ultimo accertamento sulla popolazione residente media.[^98]
+<sup>4</sup> Per la determinazione della popolazione residente fanno stato le cifre dell’ultimo accertamento sulla popolazione residente media.[^99]
 
-<sup>5</sup> Per l’imposizione fiscale del traffico motorizzato da parte dei Cantoni è determinante l’indice totale della tassa sui veicoli a motore. L’AFD accerta annualmente tale indice sulla base delle indicazioni dell’Amministrazione federale delle finanze e dell’Ufficio federale di statistica.[^99]
+<sup>5</sup> Per l’imposizione fiscale del traffico motorizzato da parte dei Cantoni è determinante l’indice totale della tassa sui veicoli a motore. L’AFD accerta annualmente tale indice sulla base delle indicazioni dell’Amministrazione federale delle finanze e dell’Ufficio federale di statistica.[^100]
 
 # Capitolo 8: Controlli
 
@@ -706,7 +706,7 @@ Determinanti per la lunghezza delle strade sono i dati più recenti riguardanti:
 
 <sup>3</sup> Le persone controllate sono tenute a collaborare nel modo richiesto dalle autorità d’esecuzione. A richiesta dovranno essere fornite a queste ultime tutte le informazioni e presentati tutti i libri e i documenti commerciali. Esse possono inoltre consultare i dati elaborati elettronicamente, rilevanti ai fini dell’esecuzione della presente ordinanza.
 
-###### Art. 42[^100] Infrastrutture di controllo
+###### Art. 42[^101] Infrastrutture di controllo
 
 L’AFD può gestire infrastrutture di controllo fisse e mobili.
 
@@ -730,7 +730,7 @@ I deprezzamenti e i costi risultanti dai controlli non sono risarciti.
 
 <sup>3</sup> L’importo minimo della tassa da riscuotere è di almeno 5 franchi.
 
-<sup>4</sup> Per prestazioni straordinarie le autorità d’esecuzione riscuotono tasse secondo le loro proprie disposizioni.[^101]
+<sup>4</sup> Per prestazioni straordinarie le autorità d’esecuzione riscuotono tasse secondo le loro proprie disposizioni.[^102]
 
 <sup>5</sup> Le autorità d’esecuzione ricevono un compenso per l’esecuzione della LTTP e della presente ordinanza. Il DFF disciplina i particolari.
 
@@ -762,7 +762,7 @@ Le autorità d’esecuzione possono far garantire tasse, interessi e spese anche
 - a. il loro pagamento sembra compromesso;
 - b. la persona assoggettata al pagamento della tassa è in ritardo con il pagamento.
 
-<sup>2</sup> La richiesta di prestare garanzia deve menzionare il motivo giuridico di tale provvedimento, l’importo da garantire e l’ufficio al quale va fornita la garanzia; esso costituisce un decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 1889[^102] sull’esecuzione e sul fallimento.
+<sup>2</sup> La richiesta di prestare garanzia deve menzionare il motivo giuridico di tale provvedimento, l’importo da garantire e l’ufficio al quale va fornita la garanzia; esso costituisce un decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 1889[^103] sull’esecuzione e sul fallimento.
 
 <sup>3</sup> Il ricorso contro le decisioni concernenti la richiesta di prestare garanzia è retto dall’articolo 23 LTTP. Esso non ha effetto sospensivo.
 
@@ -774,7 +774,7 @@ Le autorità d’esecuzione possono far garantire tasse, interessi e spese anche
 
 <sup>3</sup> L’anno contabile corrisponde all’anno civile.
 
-###### Art. 50[^103] Mora nel pagamento
+###### Art. 50[^104] Mora nel pagamento
 
 <sup>1</sup>
 
@@ -790,19 +790,19 @@ Se la tassa per un veicolo estero non è pagata, se i pagamenti anticipati o le 
 - a. rifiutare il proseguimento del viaggio con il veicolo; o
 - b. sequestrare il veicolo, sempre che le circostanze lo giustifichino.
 
-###### Art. 50a[^104] Rifiuto e revoca della licenza di circolazione e delle targhe di controllo
+###### Art. 50a[^105] Rifiuto e revoca della licenza di circolazione e delle targhe di controllo
 
 <sup>1</sup> Nei casi previsti dall’articolo 14*a* LTTP, l’AFD può ordinare alle autorità d’esecuzione cantonali di rifiutare o revocare la licenza di circolazione e le targhe di controllo.
 
 <sup>2</sup> Dopo una revoca della licenza di circolazione e delle targhe di controllo, le targhe trasferibili possono essere utilizzate ulteriormente per i veicoli non toccati dal provvedimento.
 
-<sup>3</sup> Il ricorso contro le decisioni dell’autorità d’esecuzione cantonale è retto dall’articolo 23 LTTP.[^105]
+<sup>3</sup> Il ricorso contro le decisioni dell’autorità d’esecuzione cantonale è retto dall’articolo 23 LTTP.[^106]
 
 ## Sezione 2: Revisione e condono
 
 ###### Art. 51 Revisione
 
-La revisione di decisioni e di decisioni su ricorso è retta dagli articoli 66–68 della legge del 20 dicembre 1968[^106] sulla procedura amministrativa.
+La revisione di decisioni e di decisioni su ricorso è retta dagli articoli 66–68 della legge del 20 dicembre 1968[^107] sulla procedura amministrativa.
 
 ###### Art. 52 Condono della tassa
 
@@ -813,8 +813,8 @@ La revisione di decisioni e di decisioni su ricorso è retta dagli articoli 66�
 Le domande di condono sono di competenza:
 
 - a. delle autorità d’esecuzione cantonali per i veicoli da esse tassati;
-- b.[^107] dell’AFD per i veicoli esteri e svizzeri da essa tassati;
-- c.[^108] …
+- b.[^108] dell’AFD per i veicoli esteri e svizzeri da essa tassati;
+- c.[^109] …
 
 <sup>3</sup> Possono essere condonati unicamente gli importi passati in giudicato fissati in modo giuridicamente vincolante.
 
@@ -854,12 +854,12 @@ Il detentore ha accesso ai dati registrati dall’apparecchio di rilevazione, ec
 
 Sono abrogate:
 
-- a. l’ordinanza del 23 dicembre 1999[^109] sul montaggio, nel corso del 2000, di apparecchi per l’esecuzione della legge sul traffico pesante;
-- b. l’ordinanza del 25 giugno 1997[^110] concernente le stazioni di trasbordo nel traffico combinato.
+- a. l’ordinanza del 23 dicembre 1999[^110] sul montaggio, nel corso del 2000, di apparecchi per l’esecuzione della legge sul traffico pesante;
+- b. l’ordinanza del 25 giugno 1997[^111] concernente le stazioni di trasbordo nel traffico combinato.
 
 ###### Art. 59 Modifica del diritto previgente
 
-…[^111]
+…[^112]
 
 ## Sezione 5: Disposizioni transitorie
 
@@ -867,17 +867,17 @@ Sono abrogate:
 
 I veicoli esteri e svizzeri assoggettati alla tassa sul traffico pesante commisurata alle prestazioni nonché i veicoli esteri assoggettati alla tassa forfettaria sul traffico pesante che si recano direttamente dall’estero nelle valli di Samnaun e Sampuoir, sono esentati dalla tassa sul traffico pesante sino all’apertura di un ufficio doganale in tali valli.
 
-###### Art. 61[^112] Utilizzazione dell’apparecchio di rilevazione
+###### Art. 61[^113] Utilizzazione dell’apparecchio di rilevazione
 
 Gli apparecchi di rilevazione consegnati gratuitamente dall’AFD non possono essere donati, venduti, noleggiati né prestati. Le infrazioni sono punite con una multa sino a 5000 franchi.
 
-###### Art. 62[^113]
+###### Art. 62[^114]
 
-###### Art. 62a[^114] Veicoli della categoria di tassa 2
+###### Art. 62a[^115] Veicoli della categoria di tassa 2
 
 Fino al 31 dicembre 2008 i veicoli della categoria di tassa 2 (EURO 3) sono tassati secondo l’aliquota della categoria di tassa 3.
 
-###### Art. 62b[^115] Responsabilità solidale
+###### Art. 62b[^116] Responsabilità solidale
 
 La responsabilità solidale del proprietario, del locatore o del fornitore del leasing di cui all’articolo 36 capoverso 1<sup>bis</sup> si applica solo ai contratti conclusi dopo l’entrata in vigore della modifica del 7 marzo 2008 della presente ordinanza.
 
@@ -893,7 +893,7 @@ Allegato 1
 
 # Categorie di tassa
 
-I titoli e i riferimenti completi delle disposizioni legali dellʼUE nonché i titoli dei regolamenti UNECE e i loro complementi sono elencati nell’allegato 2 OETV[^116].
+I titoli e i riferimenti completi delle disposizioni legali dellʼUE nonché i titoli dei regolamenti UNECE e i loro complementi sono elencati nell’allegato 2 OETV[^117].
 
 I regolamenti UNECE possono essere consultati e ottenuti presso lʼufficio indicato all’articolo 3*a* capoverso 2 OETV.
 
@@ -1211,46 +1211,47 @@ Modello di calcolo per la quota rimanente (76,5 %)
 [^71]: Introdotta dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
 [^72]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
 [^73]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^74]: Abrogato dal n. I dell’O del 9 mar. 2018, con effetto dal 1° mag. 2018 (RU 2018 1521).
-[^75]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^76]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^74]: Correzione del 22 ott. 2021 (RU 2021 623).
+[^75]: Abrogato dal n. I dell’O del 9 mar. 2018, con effetto dal 1° mag. 2018 (RU 2018 1521).
+[^76]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
 [^77]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
 [^78]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^79]: Introdotto dal n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^80]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
-[^81]: Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
-[^82]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^83]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
-[^84]: RS 220
-[^85]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
-[^86]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^87]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
-[^88]: RS 641.81
-[^89]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6789).
-[^90]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
+[^79]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^80]: Introdotto dal n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
+[^81]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+[^82]: Nuovo testo giusta il n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+[^83]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^84]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+[^85]: RS 220
+[^86]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+[^87]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
+[^88]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+[^89]: RS 641.81
+[^90]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6789).
 [^91]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
-[^92]: Introdotto dal n. I dell’O del 12 set. 2007 (RU 2007 4695). Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6789).
-[^93]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
+[^92]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
+[^93]: Introdotto dal n. I dell’O del 12 set. 2007 (RU 2007 4695). Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6789).
 [^94]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
-[^95]: RS 725.116.21
-[^96]: Nuovo testo giusta l’art. 35 dell’O del 7 nov. 2007 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
+[^95]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4333).
+[^96]: RS 725.116.21
 [^97]: Nuovo testo giusta l’art. 35 dell’O del 7 nov. 2007 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
-[^98]: Introdotto dall’art. 35 dell’O del 7 nov. 2007 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
-[^99]: Introdotto dall’art. 35 dell’O del 7 nov. 2007 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (RU 2007 5987). Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^100]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^101]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^102]: RS 281.1
-[^103]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
-[^104]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
-[^105]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^106]: RS 172.021
-[^107]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
-[^108]: Abrogata dal n. I dell’O del 9 mar. 2018, con effetto dal 1° mag. 2018 (RU 2018 1521).
-[^109]: [RU 2000 341 937]
-[^110]: [RU 1997 1633, 1998 1648 2051]
-[^111]: Le mod. possono essere consultate alla RU 2000 1170.
-[^112]: Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4525).
-[^113]: Abrogato dal n. I dell’O del 15 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4525).
-[^114]: Introdotto dal n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695, 2008 769).
-[^115]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769 1653).
-[^116]: RS 741.41
+[^98]: Nuovo testo giusta l’art. 35 dell’O del 7 nov. 2007 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
+[^99]: Introdotto dall’art. 35 dell’O del 7 nov. 2007 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata, in vigore dal 1° gen. 2008 (RU 2007 5987).
+[^100]: Introdotto dall’art. 35 dell’O del 7 nov. 2007 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (RU 2007 5987). Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^101]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
+[^102]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^103]: RS 281.1
+[^104]: Nuovo testo giusta il n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
+[^105]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769).
+[^106]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^107]: RS 172.021
+[^108]: Nuovo testo giusta il n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
+[^109]: Abrogata dal n. I dell’O del 9 mar. 2018, con effetto dal 1° mag. 2018 (RU 2018 1521).
+[^110]: [RU 2000 341 937]
+[^111]: [RU 1997 1633, 1998 1648 2051]
+[^112]: Le mod. possono essere consultate alla RU 2000 1170.
+[^113]: Nuovo testo giusta il n. I dell’O del 15 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4525).
+[^114]: Abrogato dal n. I dell’O del 15 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4525).
+[^115]: Introdotto dal n. I dell’O del 12 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 4695, 2008 769).
+[^116]: Introdotto dal n. I dell’O del 7 mar. 2008, in vigore dal 1° gen. 2008 (RU 2008 769 1653).
+[^117]: RS 741.41
