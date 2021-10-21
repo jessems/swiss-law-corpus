@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordonnance du 6 mars 2000 concernant une redevance sur le trafic des poids lourds liée aux prestations (Ordonnance relative à une redevance sur le trafic des poids lourds, ORPL)"
 short: "ORPL"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-192-20210701-fr-xml-1.xml"
+version: "2021-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20211022/fr/xml/fedlex-data-admin-ch-eli-cc-2000-192-20211022-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant une redevance sur le trafic des poids lourds liée aux 
 
 (Ordonnance relative à une redevance sur le trafic des poids lourds, ORPL)
 
-du 6 mars 2000 (Etat le 1<sup>er</sup> juillet 2021)
+du 6 mars 2000 (Etat le 22 octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -488,7 +488,7 @@ L’AFD facture périodiquement au prestataire du SET la somme des redevances du
 
 ###### Art. 27[^72] Obligations du conducteur
 
-<sup>1</sup> Le conducteur doit déclarer à l’entrée et à la sortie de Suisse les données nécessaires à la perception de la redevance. Le tachygraphe est déterminant pour la détermination de la distance.
+<sup>1</sup> Le conducteur doit déclarer à l’entrée et à la sortie de Suisse les données nécessaires à la perception de la redevance. Le tachygraphe est déterminant pour la détermination de la distance.[^73]
 
 <sup>2</sup> Sont applicables au surplus les art. 22, al. 1<sup>bis</sup>, et 23, al. 3.
 
@@ -498,13 +498,13 @@ L’AFD facture périodiquement au prestataire du SET la somme des redevances du
 
 <sup>2</sup> Si une remorque est attelée, dételée ou échangée pendant le séjour en Suisse, ce changement doit être déclaré sur le formulaire d’enregistrement avant la poursuite de la course. La base de calcul est constituée par le poids total le plus élevé atteint par la combinaison de véhicules lors du séjour en Suisse.
 
-<sup>3</sup> ...[^73]
+<sup>3</sup> ...[^74]
 
 ###### Art. 29 Recouvrement de la redevance
 
 <sup>1</sup> La redevance devient exigible lors de la sortie de Suisse et doit être payée immédiatement. Un montant de redevance connu à l’avance peut être perçu lors de l’entrée déjà.
 
-<sup>2</sup> L’AFD désigne les moyens de paiement autorisés et les offices douaniers équipés à cet effet. Des cartes de débit, de crédit et de carburant peuvent être acceptées pour le paiement des redevances.[^74]
+<sup>2</sup> L’AFD désigne les moyens de paiement autorisés et les offices douaniers équipés à cet effet. Des cartes de débit, de crédit et de carburant peuvent être acceptées pour le paiement des redevances.[^75]
 
 <sup>2bis</sup>
 
@@ -512,11 +512,11 @@ L’AFD peut faire appel à des prestataires de cartes de carburant pour le reco
 
 - a. sont établis dans un État membre de l’Espace économique européen ou en Suisse;
 - b prouvent qu’ils satisfont aux critères techniques et opérationnels du DFF, et qu’ils
-- c. fournissent la sûreté requise pour la garantie de la redevance.[^75]
+- c. fournissent la sûreté requise pour la garantie de la redevance.[^76]
 
-<sup>2ter</sup> Le DFF définit les critères techniques et opérationnels.[^76]
+<sup>2ter</sup> Le DFF définit les critères techniques et opérationnels.[^77]
 
-<sup>2quater</sup> Les prestataires de cartes de carburant touchent une compensation pour les services rendus à l’AFD s’agissant du recouvrement de la redevance. Le DFF fixe le montant de cette compensation. Il peut prévoir une commission de perception.[^77]
+<sup>2quater</sup> Les prestataires de cartes de carburant touchent une compensation pour les services rendus à l’AFD s’agissant du recouvrement de la redevance. Le DFF fixe le montant de cette compensation. Il peut prévoir une commission de perception.[^78]
 
 <sup>3</sup> L’AFD peut, sous réserve de révocation, accorder des facilités ou des délais de paiement. Elle peut lier leur octroi à la fourniture d’une sûreté.
 
@@ -552,7 +552,7 @@ Les montants jusqu’à 50 francs ne doivent pas être remboursés.
 
 <sup>3</sup> Les montants inférieurs à 50 francs par demande ne sont pas remboursés.
 
-###### Art. 33a[^78] Remboursement en cas de location pour l’armée ou la protection civile
+###### Art. 33a[^79] Remboursement en cas de location pour l’armée ou la protection civile
 
 <sup>1</sup> Pour chaque jour au cours duquel il est prouvé qu’un véhicule loué pour l’armée ou la protection civile circule dans l’un des buts énoncés à l’art. 3, al. 1, let. a ou a<sup>bis</sup>, le détenteur a droit au remboursement de <sup>1</sup>/360 de la redevance annuelle. Chaque jour durant lequel le véhicule circule aussi bien dans l’un de ces buts qu’en tant que véhicule soumis à la redevance forfaitaire sur le trafic des poids lourds donne droit à la moitié du remboursement.
 
@@ -593,37 +593,37 @@ Pour les périodes fiscales inférieures à une année, la redevance est calcul�
 
 # Chapitre 6 Responsabilité solidaire
 
-###### Art. 36 Personnes solidairement responsables[^79]
+###### Art. 36 Personnes solidairement responsables[^80]
 
 <sup>1</sup>
 
 Outre le détenteur, sont solidairement responsables du paiement de la redevance, ainsi que des intérêts et émoluments éventuels:
 
 - a. le détenteur d’un véhicule tracteur pour une remorque tractée appartenant à une tierce personne;
-- b.[^80] le détenteur d’une remorque, lorsque le détenteur du véhicule tracteur est insolvable ou qu’il a été mis en demeure sans effet: compte tenu du poids total de la remorque pour les kilomètres parcourus avec cette dernière;
+- b.[^81] le détenteur d’une remorque, lorsque le détenteur du véhicule tracteur est insolvable ou qu’il a été mis en demeure sans effet: compte tenu du poids total de la remorque pour les kilomètres parcourus avec cette dernière;
 - c. les associés d’une société simple, en nom collectif ou en commandite, dans le cadre de leur responsabilité en matière civile;
 - d. pour la redevance due par une personne morale ou une société sans personnalité juridique dissoutes ou se trouvant en faillite ou en procédure concordataire: les personnes chargées de la liquidation, jusqu’à concurrence du montant du résultat de la liquidation;
 - e. pour la redevance due par une personne morale transférant son siège à l’étranger sans liquidation: les organes personnellement, jusqu’à concurrence du montant de l’actif net de la personne morale.
 
 <sup>1bis</sup>
 
-Outre le détenteur, sont solidairement responsables de la redevance sur le trafic des poids lourds liée aux prestations et des intérêts et émoluments éventuels, sous réserve des art. 36a et 36b:[^81]
+Outre le détenteur, sont solidairement responsables de la redevance sur le trafic des poids lourds liée aux prestations et des intérêts et émoluments éventuels, sous réserve des art. 36a et 36b:[^82]
 
 - a. le propriétaire, le loueur ou le donneur de leasing d’un véhicule tracteur, lorsque le détenteur du véhicule est insolvable ou qu’il a été mis en demeure sans effet: compte tenu du poids total du véhicule tracteur pour les kilomètres parcourus avec ce dernier;
-- b. le propriétaire, le loueur ou le donneur de leasing d’une remorque, lorsque le détenteur du véhicule est insolvable ou qu’il a été mis en demeure sans effet: compte tenu du poids total de la remorque pour les kilomètres parcourus avec cette dernière.[^82]
+- b. le propriétaire, le loueur ou le donneur de leasing d’une remorque, lorsque le détenteur du véhicule est insolvable ou qu’il a été mis en demeure sans effet: compte tenu du poids total de la remorque pour les kilomètres parcourus avec cette dernière.[^83]
 
-<sup>2</sup> Les personnes assujetties à la redevance et les personnes solidairement responsables doivent conserver toutes les pièces comptables déterminantes, conformément à l’art. 962 du code des obligations[^83]. Si la créance de redevance n’est pas encore prescrite à l’expiration du délai de conservation, les documents doivent être conservés jusqu’à l’échéance du délai de prescription.
+<sup>2</sup> Les personnes assujetties à la redevance et les personnes solidairement responsables doivent conserver toutes les pièces comptables déterminantes, conformément à l’art. 962 du code des obligations[^84]. Si la créance de redevance n’est pas encore prescrite à l’expiration du délai de conservation, les documents doivent être conservés jusqu’à l’échéance du délai de prescription.
 
-###### Art. 36a[^84] Demande à l’AFD
+###### Art. 36a[^85] Demande à l’AFD
 
-- [tab] <sup>1</sup> La personne solidairement responsable au sens de l’art. 36, al. 1<sup>bis</sup>, qui désire remettre un véhicule tracteur ou une remorque (véhicule) à un tiers pour utilisation peut, dans le cadre de la conclusion du contrat, demander à l’AFD si le tiers (partie contractante), ou le détenteur du véhicule s’il ne s’agit pas de la même personne, est insolvable ou a été mis en demeure sans effet.[^85]
+- [tab] <sup>1</sup> La personne solidairement responsable au sens de l’art. 36, al. 1<sup>bis</sup>, qui désire remettre un véhicule tracteur ou une remorque (véhicule) à un tiers pour utilisation peut, dans le cadre de la conclusion du contrat, demander à l’AFD si le tiers (partie contractante), ou le détenteur du véhicule s’il ne s’agit pas de la même personne, est insolvable ou a été mis en demeure sans effet.[^86]
 - [tab] <sup>2</sup> La demande doit comporter:
 - a. l’identité et l’adresse de la partie contractante ainsi que, le cas échéant, du détenteur;
 - b. les indications relatives au véhicule, et
 - c. une déclaration écrite de la partie contractante et, le cas échéant, du détenteur autorisant l’AFD à donner les renseignements demandés.
 - [tab] <sup>3</sup> Si la partie contractante ou, le cas échéant, le détenteur est insolvable ou a été mis en demeure sans effet, l’AFD, dans sa réponse, attire l’attention du requérant sur le fait que celui-ci, du fait de la conclusion du contrat et pour le véhicule concerné, devient solidairement responsable du paiement des redevances dues à partir de ce moment ainsi que des intérêts et émoluments éventuels.
 
-###### Art. 36b[^86] Communication ultérieure de l’AFD
+###### Art. 36b[^87] Communication ultérieure de l’AFD
 
 Si l’AFD constate, après la mise en circulation du véhicule visé à l’art. 36*a*, al. 2, let. b, que le détenteur est insolvable ou a été mis en demeure sans effet et qu’elle envisage d’actionner la personne solidairement responsable au sens de l’art. 36, al. 1<sup>bis</sup>, elle informe cette personne par écrit que celle-ci est solidairement responsable du paiement des redevances futures ainsi que des intérêts et émoluments éventuels concernant ce véhicule:
 
@@ -638,13 +638,13 @@ Le produit net correspond au produit après déduction de l’indemnisation selo
 
 ###### Art. 38 Répartition de la part des cantons
 
-<sup>1</sup> 10 % de la part des cantons sont considérés comme des moyens supplémentaires qui reviennent aux cantons à la suite de l’augmentation de la redevance depuis 2008, conformément à l’art. 19*a* de la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds[^87].[^88]
+<sup>1</sup> 10 % de la part des cantons sont considérés comme des moyens supplémentaires qui reviennent aux cantons à la suite de l’augmentation de la redevance depuis 2008, conformément à l’art. 19*a* de la loi du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds[^88].[^89]
 
-<sup>2</sup> Conformément à l’art. 39, 13,5 % de la part des cantons sont d’abord attribués aux cantons comportant des régions de montagne et des régions périphériques. Font partie des régions de montagne et des régions périphériques, les régions au sens de l’annexe 2.[^89]
+<sup>2</sup> Conformément à l’art. 39, 13,5 % de la part des cantons sont d’abord attribués aux cantons comportant des régions de montagne et des régions périphériques. Font partie des régions de montagne et des régions périphériques, les régions au sens de l’annexe 2.[^90]
 
-<sup>3</sup> Les 76,5 % restants de la part des cantons sont répartis entre tous les cantons selon la clé de répartition de l’art. 40.[^90]
+<sup>3</sup> Les 76,5 % restants de la part des cantons sont répartis entre tous les cantons selon la clé de répartition de l’art. 40.[^91]
 
-<sup>4</sup> ...[^91]
+<sup>4</sup> ...[^92]
 
 ###### Art. 39 Répartition aux cantons comportant des régions de montagne et des régions périphériques
 
@@ -658,13 +658,13 @@ Sont déterminantes pour le calcul les répercussions sur:
 
 <sup>2</sup> Ces trois indicateurs sont pondérés de manière identique.
 
-<sup>3</sup> Le calcul est effectué périodiquement, mais au minimum tous les dix ans, selon le modèle de l’annexe 3.[^92]
+<sup>3</sup> Le calcul est effectué périodiquement, mais au minimum tous les dix ans, selon le modèle de l’annexe 3.[^93]
 
 ###### Art. 40 Clé de répartition pour la part restante
 
 <sup>1</sup>
 
-Le solde de la part du produit net revenant aux cantons leur est réparti de la manière suivante (cf. annexe 4, modèle de calcul):[^93]
+Le solde de la part du produit net revenant aux cantons leur est réparti de la manière suivante (cf. annexe 4, modèle de calcul):[^94]
 
 - a.
   20 % d’après la longueur des routes:
@@ -679,14 +679,14 @@ Le solde de la part du produit net revenant aux cantons leur est réparti de la 
 Sont déterminants pour établir la longueur des routes les chiffres les plus récents relatifs:
 
 - a. au réseau des routes nationales, à l’exception des tronçons qui ne sont pas en service et qui ne remplacent pas de routes principales;
-- b. au réseau des routes principales selon l’annexe 2 de l’ordonnance du 7 novembre 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (OUMin)[^94];
-- c. aux routes cantonales, déduction faite des routes principales et des routes nationales planifiées remplaçant des routes principales, ainsi qu’aux autres routes ouvertes au trafic motorisé selon les relevés de l’Office fédéral de la statistique.[^95]
+- b. au réseau des routes principales selon l’annexe 2 de l’ordonnance du 7 novembre 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (OUMin)[^95];
+- c. aux routes cantonales, déduction faite des routes principales et des routes nationales planifiées remplaçant des routes principales, ainsi qu’aux autres routes ouvertes au trafic motorisé selon les relevés de l’Office fédéral de la statistique.[^96]
 
-<sup>3</sup> L’art. 30 OUMin s’applique aux charges routières.[^96]
+<sup>3</sup> L’art. 30 OUMin s’applique aux charges routières.[^97]
 
-<sup>4</sup> Sont déterminants pour établir la population résidente les chiffres du dernier relevé de la population résidente moyenne.[^97]
+<sup>4</sup> Sont déterminants pour établir la population résidente les chiffres du dernier relevé de la population résidente moyenne.[^98]
 
-<sup>5</sup> S’agissant de l’imposition par les cantons du trafic automobile, l’indice total des impôts sur les véhicules à moteur est déterminant. L’AFD détermine cet indice chaque année en s’appuyant sur les données de l’Administration fédérale des finances et de l’Office fédéral de la statistique.<sup>[^98]</sup>
+<sup>5</sup> S’agissant de l’imposition par les cantons du trafic automobile, l’indice total des impôts sur les véhicules à moteur est déterminant. L’AFD détermine cet indice chaque année en s’appuyant sur les données de l’Administration fédérale des finances et de l’Office fédéral de la statistique.<sup>[^99]</sup>
 
 # Chapitre 8 Contrôles
 
@@ -698,7 +698,7 @@ Sont déterminants pour établir la longueur des routes les chiffres les plus r�
 
 <sup>3</sup> Les personnes contrôlées doivent collaborer de la façon prescrite par les autorités d’exécution. Sur demande de ces dernières, il faut leur donner tous les renseignements, leur présenter tous les livres, papiers d’affaires et documents et les autoriser à prendre connaissance de toutes les données électroniques ayant de l’importance pour l’exécution de la redevance.
 
-###### Art. 42[^99] Installations de contrôle
+###### Art. 42[^100] Installations de contrôle
 
 L’AFD peut exploiter des installations de contrôle fixes ou mobiles.
 
@@ -722,7 +722,7 @@ Les moins-values et les frais résultant des contrôles ne donnent pas lieu à u
 
 <sup>3</sup> La redevance minimale à percevoir se monte à 5 francs.
 
-<sup>4</sup> Pour les charges spéciales, les autorités d’exécution perçoivent des émoluments selon leurs propres dispositions.[^100]
+<sup>4</sup> Pour les charges spéciales, les autorités d’exécution perçoivent des émoluments selon leurs propres dispositions.[^101]
 
 <sup>5</sup> Les autorités d’exécution doivent être indemnisées pour le travail qu’elles accomplissent en exécution de la LRPL et de la présente ordonnance. Le DFF règle les dispositions de détail.
 
@@ -754,7 +754,7 @@ Les autorités d’exécution peuvent faire garantir les redevances, les intér�
 - a. leur paiement semble compromis;
 - b. la personne assujettie à la redevance est en retard de paiement.
 
-<sup>2</sup> La décision relative à la fourniture d’une sûreté doit indiquer la cause de cette mesure, le montant à garantir et l’office qui accepte les sûretés; elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^101].
+<sup>2</sup> La décision relative à la fourniture d’une sûreté doit indiquer la cause de cette mesure, le montant à garantir et l’office qui accepte les sûretés; elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^102].
 
 <sup>3</sup> Le recours contre des décisions relatives à la constitution d’une garantie est régi par l’art. 23 LRPL. Le recours n’a pas d’effet suspensif.
 
@@ -766,7 +766,7 @@ Les autorités d’exécution peuvent faire garantir les redevances, les intér�
 
 <sup>3</sup> L’année comptable est l’année civile.
 
-###### Art. 50[^102] Retard de paiement
+###### Art. 50[^103] Retard de paiement
 
 <sup>1</sup>
 
@@ -782,19 +782,19 @@ Si la redevance pour un véhicule étranger n’est pas payée, si des paiements
 - a. refuser l’autorisation de poursuivre le voyage avec le véhicule, ou
 - b. séquestrer le véhicule, pour autant que cela soit conforme au principe de la proportionnalité compte tenu des circonstances.
 
-###### Art. 50a[^103] Refus et retrait du permis de circulation et des plaques de contrôle
+###### Art. 50a[^104] Refus et retrait du permis de circulation et des plaques de contrôle
 
 <sup>1</sup> Dans les cas visés à l’art. 14*a* LRPL, l’AFD peut ordonner à l’autorité cantonale d’exécution de refuser ou de retirer le permis de circulation et les plaques de contrôle.
 
 <sup>2</sup> Après un retrait du permis de circulation et des plaques de contrôle, les plaques interchangeables peuvent continuer à être utilisées pour les véhicules non concernés.
 
-<sup>3</sup> Le recours contre les décisions de l’autorité cantonale d’exécution est régi par l’art. 23 LRPL.[^104]
+<sup>3</sup> Le recours contre les décisions de l’autorité cantonale d’exécution est régi par l’art. 23 LRPL.[^105]
 
 ## Section 2 Révision et remise
 
 ###### Art. 51 Révision
 
-La révision de décisions et de décisions sur recours s’opère conformément aux art. 66 à 68 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^105].
+La révision de décisions et de décisions sur recours s’opère conformément aux art. 66 à 68 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^106].
 
 ###### Art. 52 Remise de la redevance
 
@@ -803,8 +803,8 @@ La révision de décisions et de décisions sur recours s’opère conformément
 <sup>2</sup> Le traitement des demandes de remise est de la compétence
 
 - a. des autorités cantonales d’exécution pour les véhicules qu’elles ont imposés;
-- b.[^106] de l’AFD pour les véhicules suisses et étrangers qu’elle a taxés;
-- c.[^107] ...
+- b.[^107] de l’AFD pour les véhicules suisses et étrangers qu’elle a taxés;
+- c.[^108] ...
 
 <sup>3</sup> Seuls les montants de redevance entrés en force peuvent faire l’objet d’une remise.
 
@@ -844,12 +844,12 @@ Le détenteur a accès aux données enregistrées par l’appareil de saisie. Fo
 
 Sont abrogées:
 
-- a. l’ordonnance du 23 décembre 1999 sur le montage d’appareils, durant l’année 2000, pour l’exécution de la loi relative à une redevance sur le trafic des poids lourds[^108];
-- b. l’ordonnance du 25 juin 1997 relative aux gares de transbordement du transport combiné[^109].
+- a. l’ordonnance du 23 décembre 1999 sur le montage d’appareils, durant l’année 2000, pour l’exécution de la loi relative à une redevance sur le trafic des poids lourds[^109];
+- b. l’ordonnance du 25 juin 1997 relative aux gares de transbordement du transport combiné[^110].
 
 ###### Art. 59 Modification du droit en vigueur
 
-...[^110]
+...[^111]
 
 ## Section 5 Dispositions transitoires
 
@@ -857,17 +857,17 @@ Sont abrogées:
 
 Les véhicules suisses et étrangers soumis à la redevance sur le trafic des poids lourds liée aux prestations, ainsi que les véhicules étrangers soumis à la redevance forfaitaire sur le trafic des poids lourds qui passent directement de l’étranger aux vallées de Samnaun et de Sampuoir, sont exonérés de la redevance sur le trafic des poids lourds jusqu’à l’ouverture d’un bureau de douane sur le territoire de ces vallées.
 
-###### Art. 61[^111] Utilisation de l’appareil de saisie
+###### Art. 61[^112] Utilisation de l’appareil de saisie
 
 Les appareils de saisie remis gratuitement par l’AFD ne peuvent être ni offerts, ni vendus, ni loués, ni prêtés. Les infractions font l’objet d’une amende de 5000 francs au plus.
 
-###### Art. 62[^112]
+###### Art. 62[^113]
 
-###### Art. 62a[^113] Véhicules de la catégorie de redevance 2
+###### Art. 62a[^114] Véhicules de la catégorie de redevance 2
 
 Les véhicules de la catégorie de redevance 2 (EURO 3) sont imposés selon le taux de la catégorie de redevance 3 jusqu’au 31 décembre 2008.
 
-###### Art. 62b[^114] Responsabilité solidaire
+###### Art. 62b[^115] Responsabilité solidaire
 
 - [tab] La responsabilité solidaire du propriétaire, du loueur ou du donneur de leasing définie à l’art. 36, al. 1<sup>bis</sup>, ne s’applique qu’aux contrats conclus après l’entrée en vigueur de la modification du 7 mars 2008 de la présente ordonnance.
 
@@ -883,7 +883,7 @@ Annexe 1
 
 # Catégories de redevances
 
-Les titres complets et les références du droit de l’UE en vigueur ainsi que les titres des règlements UNECE et leurs compléments sont mentionnés à l’annexe 2 OETV<sup>[^115]</sup>.
+Les titres complets et les références du droit de l’UE en vigueur ainsi que les titres des règlements UNECE et leurs compléments sont mentionnés à l’annexe 2 OETV<sup>[^116]</sup>.
 
 Le service où peuvent être consultés et obtenus les règlements de l’UNECE est mentionné à l’art. 3*a*, al. 2, OETV.
 
@@ -1200,46 +1200,47 @@ Modèle de calcul pour la part restante (76,5 %)
 [^70]: Introduite par le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
 [^71]: Introduit par le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^73]: Abrogé par le ch. I de l’O du 9 mars 2018, avec effet au 1er mai 2018 (RO 2018 1521).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^75]: Introduit par le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
+[^73]: Erratum du 22 oct. 2021, ne concerne que le texte italien (RO 2021 623).
+[^74]: Abrogé par le ch. I de l’O du 9 mars 2018, avec effet au 1er mai 2018 (RO 2018 1521).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
 [^76]: Introduit par le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
 [^77]: Introduit par le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^78]: Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
-[^79]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^82]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
-[^83]: RS 220
-[^84]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
-[^86]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
-[^87]: RS 641.81
-[^88]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6789).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4333).
+[^78]: Introduit par le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
+[^79]: Introduit par le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
+[^80]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
+[^83]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
+[^84]: RS 220
+[^85]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
+[^87]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
+[^88]: RS 641.81
+[^89]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6789).
 [^90]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4333).
-[^91]: Introduit par le ch. I de l’O du 12 sept. 2007 (RO 2007 4695). Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6789).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4333).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4333).
+[^92]: Introduit par le ch. I de l’O du 12 sept. 2007 (RO 2007 4695). Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6789).
 [^93]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4333).
-[^94]: RS 725.116.21
-[^95]: Nouvelle teneur selon l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008 (RO 2007 5987).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4333).
+[^95]: RS 725.116.21
 [^96]: Nouvelle teneur selon l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008 (RO 2007 5987).
-[^97]: Introduit par l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008 (RO 2007 5987).
-[^98]: Introduit par l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (RO 2007 5987). Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^101]: RS 281.1
-[^102]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
-[^103]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^105]: RS 172.021
-[^106]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
-[^107]: Abrogée par le ch. I de l’O du 9 mars 2018, avec effet au 1er mai 2018 (RO 2018 1521).
-[^108]: [RO 2000 341 937]
-[^109]: [RO 1997 1633,1998 1648 2051]
-[^110]: Les mod. peuvent être consultées au RO 2000 1170.
-[^111]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4525).
-[^112]: Abrogé par le ch. I de l’O du 15 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4525).
-[^113]: Introduit par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4695).
-[^114]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769 1653).
-[^115]: RS 741.41
+[^97]: Nouvelle teneur selon l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008 (RO 2007 5987).
+[^98]: Introduit par l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire, en vigueur depuis le 1er janv. 2008 (RO 2007 5987).
+[^99]: Introduit par l’art. 35 de l’O du 7 nov. 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (RO 2007 5987). Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
+[^102]: RS 281.1
+[^103]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 513).
+[^104]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
+[^106]: RS 172.021
+[^107]: Nouvelle teneur selon le ch. I de l’O du 9 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1521).
+[^108]: Abrogée par le ch. I de l’O du 9 mars 2018, avec effet au 1er mai 2018 (RO 2018 1521).
+[^109]: [RO 2000 341 937]
+[^110]: [RO 1997 1633,1998 1648 2051]
+[^111]: Les mod. peuvent être consultées au RO 2000 1170.
+[^112]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4525).
+[^113]: Abrogé par le ch. I de l’O du 15 sept. 2004, avec effet au 1er janv. 2005 (RO 2004 4525).
+[^114]: Introduit par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4695).
+[^115]: Introduit par le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008 (RO 2008 769 1653).
+[^116]: RS 741.41
