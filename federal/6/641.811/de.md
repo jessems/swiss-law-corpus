@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)"
 short: "SVAV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2000-192-20210701-de-xml-1.xml"
+version: "2021-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20211022/de/xml/fedlex-data-admin-ch-eli-cc-2000-192-20211022-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über eine leistungsabhängige Schwerverkehrsabgabe
 
 (Schwerverkehrsabgabeverordnung, SVAV)
 
-vom 6. März 2000 (Stand am 1. Juli 2021)
+vom 6. März 2000 (Stand am 22. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -489,7 +489,7 @@ Die EZV stellt dem EETS-Anbieter die Summe aller Abgaben in Rechnung, die für d
 
 ###### Art. 27[^74] Pflichten der Fahrzeugführerinnen und -führer
 
-<sup>1</sup> Die Fahrzeugführerin oder der Fahrzeugführer muss die zur Erhebung der Abgabe erforderlichen Daten bei der Einfahrt und bei der Ausfahrt deklarieren. Für die Distanzermittlung ist der Fahrtschreiber massgebend.
+<sup>1</sup> Die Fahrzeugführerin oder der Fahrzeugführer muss die zur Erhebung der Abgabe erforderlichen Daten bei der Einfahrt und bei der Ausfahrt deklarieren. Für die Distanzermittlung ist der Fahrtschreiber massgebend.[^75]
 
 <sup>2</sup> Im Übrigen gelten die Artikel 22 Absatz 1<sup>bis</sup> und 23 Absatz 3.
 
@@ -499,13 +499,13 @@ Die EZV stellt dem EETS-Anbieter die Summe aller Abgaben in Rechnung, die für d
 
 <sup>2</sup> Wird während des Aufenthalts im Inland ein Anhänger an-, ab- oder umgekuppelt, so ist dies vor der Weiterfahrt auf dem entsprechenden Aufzeichnungsformular zu deklarieren. Als Bemessungsgrundlage gilt das höchste während des Aufenthalts im Inland erreichte Gesamtgewicht der Fahrzeugkombination.
 
-<sup>3</sup> ...[^75]
+<sup>3</sup> ...[^76]
 
 ###### Art. 29 Bezug der Abgabe
 
 <sup>1</sup> Die Abgabe wird bei der Ausfahrt aus der Schweiz fällig und ist sofort zu entrichten. Ein im Voraus bekannter Abgabebetrag kann bereits bei der Einfahrt erhoben werden.
 
-<sup>2</sup> Die EZV bezeichnet die zulässigen Zahlungsmittel und die dafür eingerichteten Zolldienststellen. Für die Bezahlung der Abgabe können insbesondere Debit-, Kredit und Tankkarten angenommen werden.[^76]
+<sup>2</sup> Die EZV bezeichnet die zulässigen Zahlungsmittel und die dafür eingerichteten Zolldienststellen. Für die Bezahlung der Abgabe können insbesondere Debit-, Kredit und Tankkarten angenommen werden.[^77]
 
 <sup>2bis</sup>
 
@@ -513,11 +513,11 @@ Die EZV kann für den Bezug der Abgabe Anbieter von Tankkarten beiziehen, wenn d
 
 - a. in einem Mitgliedstaat des Europäischen Wirtschaftsraumes oder in der Schweiz niedergelassen sind;
 - b. nachweisen, dass sie die technischen und betrieblichen Vorgaben des EFD erfüllen; und
-- c. die geforderte Sicherheit zur Sicherstellung der Abgabe leisten.[^77]
+- c. die geforderte Sicherheit zur Sicherstellung der Abgabe leisten.[^78]
 
-<sup>2ter</sup> Das EFD legt die technischen und betrieblichen Vorgaben fest.[^78]
+<sup>2ter</sup> Das EFD legt die technischen und betrieblichen Vorgaben fest.[^79]
 
-<sup>2quater</sup> Anbieter von Tankkarten erhalten für ihre Dienstleistungen gegenüber der EZV zum Bezug der Abgabe ein Entgelt. Das EFD bestimmt dessen Höhe. Es kann eine Bezugsprovision vorsehen.[^79]
+<sup>2quater</sup> Anbieter von Tankkarten erhalten für ihre Dienstleistungen gegenüber der EZV zum Bezug der Abgabe ein Entgelt. Das EFD bestimmt dessen Höhe. Es kann eine Bezugsprovision vorsehen.[^80]
 
 <sup>3</sup> Die EZV kann unter Vorbehalt des Widerrufs Zahlungserleichterungen oder Zahlungsfristen gewähren. Sie kann die Gewährung von der Stellung einer Sicherheit abhängig machen.
 
@@ -553,7 +553,7 @@ Beträge bis 50 Franken müssen nicht zurückerstattet werden.
 
 <sup>3</sup> Beträge unter 50 Franken je Gesuch werden nicht zurückerstattet.
 
-###### Art. 33a[^80] Rückerstattung bei Miete für die Armee oder den Zivilschutz
+###### Art. 33a[^81] Rückerstattung bei Miete für die Armee oder den Zivilschutz
 
 <sup>1</sup> Für jeden Tag, an dem ein für die Armee oder den Zivilschutz gemietetes Fahrzeug nachweislich für einen Zweck nach Artikel 3 Absatz 1 Buchstabe a oder a<sup>bis</sup> verkehrt, hat die Halterin oder der Halter Anspruch auf die Rückerstattung von <sup>1</sup>/<sub>360</sub> der Jahresabgabe. Für Tage, an denen das Fahrzeug sowohl für einen solchen Zweck wie auch als der pauschalen Abgabe unterliegendes Fahrzeug verkehrt, besteht Anspruch auf den halben Rückerstattungsbetrag.
 
@@ -594,30 +594,30 @@ Für Abgabeperioden, die kürzer sind als ein Jahr, wird die Abgabe anteilmässi
 
 # 6. Kapitel: Solidarhaftung
 
-###### Art. 36 Solidarisch haftbare Personen[^81]
+###### Art. 36 Solidarisch haftbare Personen[^82]
 
 <sup>1</sup>
 
 Neben der Halterin oder dem Halter sind für die Abgabe sowie für allfällige Zinsen und Gebühren solidarisch haftbar:
 
 - a. die Halterin oder der Halter eines Zugfahrzeugs für einen mitgeführten fremden Anhänger;
-- b.<sup></sup>[^82] die Halterin oder der Halter eines Anhängers, wenn die Halterin oder der Halter des Zugfahrzeugs zahlungsunfähig ist oder erfolglos gemahnt wurde: im Umfang des Gesamtgewichts des Anhängers für die mit diesem zurückgelegten Kilometer;
+- b.<sup></sup>[^83] die Halterin oder der Halter eines Anhängers, wenn die Halterin oder der Halter des Zugfahrzeugs zahlungsunfähig ist oder erfolglos gemahnt wurde: im Umfang des Gesamtgewichts des Anhängers für die mit diesem zurückgelegten Kilometer;
 - c. die Teilhaberinnen und Teilhaber einer einfachen Gesellschaft, Kollektiv- oder Kommanditgesellschaft im Rahmen ihrer zivilrechtlichen Haftbarkeit;
 - d. für die Abgabe einer aufgelösten oder sich im Konkurs- oder Nachlassverfahren befindenden juristischen Person oder Gesellschaft ohne Rechtspersönlichkeit: die mit der Liquidation betrauten Personen bis zum Betrag des Liquidationsergebnisses;
 - e. für die Abgabe einer juristischen Person, die ihren Sitz ohne Liquidation ins Ausland verlegt: die Organe persönlich bis zum Betrag des reinen Vermögens der juristischen Person.
 
 <sup>1bis</sup>
 
-Neben der Halterin oder dem Halter sind für die leistungsabhängige Schwerverkehrsabgabe sowie für in diesem Zusammenhang anfallende allfällige Zinsen und Gebühren unter Vorbehalt der Artikel 36*a* und 36*b* solidarisch haftbar:[^83]
+Neben der Halterin oder dem Halter sind für die leistungsabhängige Schwerverkehrsabgabe sowie für in diesem Zusammenhang anfallende allfällige Zinsen und Gebühren unter Vorbehalt der Artikel 36*a* und 36*b* solidarisch haftbar:[^84]
 
 - a. die Eigentümerin oder der Eigentümer, die Vermieterin oder der Vermieter, die Leasinggeberin oder der Leasinggeber eines Zugfahrzeugs, wenn dessen Halterin oder Halter zahlungsunfähig ist oder erfolglos gemahnt wurde: im Umfang des Gesamtgewichts des Zugfahrzeugs für die mit diesem zurückgelegten Kilometer;
-- b. die Eigentümerin oder der Eigentümer, die Vermieterin oder der Vermieter, die Leasinggeberin oder der Leasinggeber eines Anhängers, wenn dessen Halterin oder Halter zahlungsunfähig ist oder erfolglos gemahnt wurde: im Umfang des Gesamtgewichts des Anhängers für die mit diesem zurückgelegten Kilometer.[^84]
+- b. die Eigentümerin oder der Eigentümer, die Vermieterin oder der Vermieter, die Leasinggeberin oder der Leasinggeber eines Anhängers, wenn dessen Halterin oder Halter zahlungsunfähig ist oder erfolglos gemahnt wurde: im Umfang des Gesamtgewichts des Anhängers für die mit diesem zurückgelegten Kilometer.[^85]
 
-<sup>2</sup> Die abgabepflichtigen und die solidarisch haftbaren Personen müssen alle massgebenden Geschäftsunterlagen nach Artikel 962 des Obligationenrechts[^85] aufbewahren. Ist die Abgabeforderung nach Ablauf der Aufbewahrungsfrist noch nicht verjährt, so sind die Akten bis zum Eintritt der Verjährung aufzubewahren.
+<sup>2</sup> Die abgabepflichtigen und die solidarisch haftbaren Personen müssen alle massgebenden Geschäftsunterlagen nach Artikel 962 des Obligationenrechts[^86] aufbewahren. Ist die Abgabeforderung nach Ablauf der Aufbewahrungsfrist noch nicht verjährt, so sind die Akten bis zum Eintritt der Verjährung aufzubewahren.
 
-###### Art. 36a[^86] Anfrage bei der EZV
+###### Art. 36a[^87] Anfrage bei der EZV
 
-<sup>1</sup> Die nach Artikel 36 Absatz 1<sup>bis</sup> solidarisch haftbare Person, die einer Drittperson ein Zugfahrzeug oder einen Anhänger (Fahrzeug) zum Gebrauch überlassen will, kann im Rahmen des Vertragsabschlusses bei der EZV anfragen, ob die Drittperson (Vertragspartei) oder die Halterin oder der Halter des Fahrzeugs, falls es sich nicht um dieselbe Person handelt, zahlungsunfähig ist oder erfolglos gemahnt wurde.[^87]
+<sup>1</sup> Die nach Artikel 36 Absatz 1<sup>bis</sup> solidarisch haftbare Person, die einer Drittperson ein Zugfahrzeug oder einen Anhänger (Fahrzeug) zum Gebrauch überlassen will, kann im Rahmen des Vertragsabschlusses bei der EZV anfragen, ob die Drittperson (Vertragspartei) oder die Halterin oder der Halter des Fahrzeugs, falls es sich nicht um dieselbe Person handelt, zahlungsunfähig ist oder erfolglos gemahnt wurde.[^88]
 
 <sup>2</sup>
 
@@ -629,7 +629,7 @@ Die Anfrage muss enthalten:
 
 <sup>3</sup> Falls die Vertragspartei oder gegebenenfalls die Halterin oder der Halter zahlungsunfähig ist oder erfolglos gemahnt wurde, weist die EZV in ihrer Antwort die anfragende Person darauf hin, dass sie mit Vertragsabschluss solidarisch haftbar wird für die von diesem Zeitpunkt an geschuldeten Abgaben sowie allfällige Zinsen und Gebühren für das Fahrzeug.
 
-###### Art. 36b[^88] Spätere Mitteilung der EZV
+###### Art. 36b[^89] Spätere Mitteilung der EZV
 
 Stellt die EZV nach Inverkehrsetzung des Fahrzeugs nach Artikel 36*a* Absatz 2 Buchstabe b fest, dass die Halterin oder der Halter zahlungsunfähig ist oder erfolglos gemahnt wurde, und erwägt sie, die nach Artikel 36 Absatz 1<sup>bis</sup> solidarisch haftbare Person der Solidarhaftung zu unterstellen, so teilt sie dieser Person schriftlich mit, dass sie für künftige Abgaben sowie für allfällige Zinsen und Gebühren für das Fahrzeug solidarisch haftet, wenn:
 
@@ -644,13 +644,13 @@ Als Reinertrag gilt der Ertrag nach Abzug der Aufwandentschädigung nach Artikel
 
 ###### Art. 38 Verteilung des Anteils der Kantone
 
-<sup>1</sup> 10 Prozent des Kantonsanteils gelten als Mittel, die den Kantonen nach Artikel 19*a* des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^89] aus der Erhöhung der Abgabe ab 2008 zusätzlich zustehen.[^90]
+<sup>1</sup> 10 Prozent des Kantonsanteils gelten als Mittel, die den Kantonen nach Artikel 19*a* des Schwerverkehrsabgabegesetzes vom 19. Dezember 1997[^90] aus der Erhöhung der Abgabe ab 2008 zusätzlich zustehen.[^91]
 
-<sup>2</sup> 13,5 Prozent des Kantonsanteils werden nach Artikel 39 vorab auf die Kantone mit Berg- und Randgebieten verteilt. Als Berg- und Randgebiete gelten die Regionen nach Anhang 2.[^91]
+<sup>2</sup> 13,5 Prozent des Kantonsanteils werden nach Artikel 39 vorab auf die Kantone mit Berg- und Randgebieten verteilt. Als Berg- und Randgebiete gelten die Regionen nach Anhang 2.[^92]
 
-<sup>3</sup> Die verbleibenden 76,5 Prozent des Kantonsanteils werden nach dem Verteilungsschlüssel in Artikel 40 auf alle Kantone verteilt.[^92]
+<sup>3</sup> Die verbleibenden 76,5 Prozent des Kantonsanteils werden nach dem Verteilungsschlüssel in Artikel 40 auf alle Kantone verteilt.[^93]
 
-<sup>4</sup> ...[^93]
+<sup>4</sup> ...[^94]
 
 ###### Art. 39 Verteilung auf Kantone mit Berg- und Randgebieten
 
@@ -664,13 +664,13 @@ Massgebend für die Berechnung ist die besondere Betroffenheit:
 
 <sup>2</sup> Alle drei Indikatoren werden gleich gewichtet.
 
-<sup>3</sup> Die Berechnung erfolgt periodisch, mindestens aber alle zehn Jahre, nach dem Modell in Anhang 3.[^94]
+<sup>3</sup> Die Berechnung erfolgt periodisch, mindestens aber alle zehn Jahre, nach dem Modell in Anhang 3.[^95]
 
 ###### Art. 40 Verteilungsschlüssel für den verbleibenden Anteil
 
 <sup>1</sup>
 
-Der verbleibende Anteil der Kantone am Reinertrag wird wie folgt auf diese verteilt (vgl. Berechnungsmodell Anhang 4):[^95]
+Der verbleibende Anteil der Kantone am Reinertrag wird wie folgt auf diese verteilt (vgl. Berechnungsmodell Anhang 4):[^96]
 
 - a.
   20 Prozent nach Strassenlänge:
@@ -685,14 +685,14 @@ Der verbleibende Anteil der Kantone am Reinertrag wird wie folgt auf diese verte
 Massgebend für die Strassenlängen sind die neuesten Angaben über:
 
 - a. das Nationalstrassennetz ausser den Strecken, die nicht in Betrieb sind und keine Hauptstrassen ablösen;
-- b. das Hauptstrassennetz nach Anhang 2 der Verordnung vom 7. November 2007[^96] über die Verwendung der zweckgebundenen Mineralölsteuer (MinVV);
-- c. die Kantonsstrassen, abzüglich der Hauptstrassen und der geplanten Nationalstrassen, die Hauptstrassen ablösen, sowie die übrigen dem Motorfahrzeugverkehr geöffneten Strassen nach den Erhebungen des Bundesamtes für Statistik.[^97]
+- b. das Hauptstrassennetz nach Anhang 2 der Verordnung vom 7. November 2007[^97] über die Verwendung der zweckgebundenen Mineralölsteuer (MinVV);
+- c. die Kantonsstrassen, abzüglich der Hauptstrassen und der geplanten Nationalstrassen, die Hauptstrassen ablösen, sowie die übrigen dem Motorfahrzeugverkehr geöffneten Strassen nach den Erhebungen des Bundesamtes für Statistik.[^98]
 
-<sup>3</sup> Bezüglich der Strassenlasten gilt Artikel 30 MinVV.[^98]
+<sup>3</sup> Bezüglich der Strassenlasten gilt Artikel 30 MinVV.[^99]
 
-<sup>4</sup> Massgebend für die Zahl der Wohnbevölkerung ist die letzte Erhebung über die mittlere Wohnbevölkerung.[^99]
+<sup>4</sup> Massgebend für die Zahl der Wohnbevölkerung ist die letzte Erhebung über die mittlere Wohnbevölkerung.[^100]
 
-<sup>5</sup> Massgebend für die steuerliche Belastung des Motorfahrzeugverkehrs durch die Kantone ist der Totalindex der Motorfahrzeugsteuern. Die EZV ermittelt diese Indexzahl gestützt auf die Angaben der Eidgenössischen Finanzverwaltung und des Bundesamtes für Statistik jährlich.[^100]
+<sup>5</sup> Massgebend für die steuerliche Belastung des Motorfahrzeugverkehrs durch die Kantone ist der Totalindex der Motorfahrzeugsteuern. Die EZV ermittelt diese Indexzahl gestützt auf die Angaben der Eidgenössischen Finanzverwaltung und des Bundesamtes für Statistik jährlich.[^101]
 
 # 8. Kapitel: Kontrollen
 
@@ -704,7 +704,7 @@ Massgebend für die Strassenlängen sind die neuesten Angaben über:
 
 <sup>3</sup> Kontrollierte Personen müssen in der von den Vollzugsbehörden verlangten Weise mitwirken. Den Vollzugsbehörden sind auf Verlangen alle Auskünfte zu geben und alle Bücher, Geschäftspapiere und Urkunden vorzulegen sowie Einblick in die elektronisch verarbeiteten Daten zu gewähren, die für den Vollzug dieser Verordnung von Bedeutung sind.
 
-###### Art. 42[^101] Kontrolleinrichtungen
+###### Art. 42[^102] Kontrolleinrichtungen
 
 Die EZV kann ortsfeste und mobile Kontrolleinrichtungen betreiben.
 
@@ -728,7 +728,7 @@ Wertminderungen und Kosten, die durch Kontrollen entstehen, werden nicht entsch�
 
 <sup>3</sup> Die zu erhebende Abgabe beträgt mindestens 5 Franken.
 
-<sup>4</sup> Für besondere Aufwendungen erheben die Vollzugsbehörden Gebühren nach ihren jeweiligen Bestimmungen.[^102]
+<sup>4</sup> Für besondere Aufwendungen erheben die Vollzugsbehörden Gebühren nach ihren jeweiligen Bestimmungen.[^103]
 
 <sup>5</sup> Die Vollzugsbehörden sind für ihren Aufwand beim Vollzug des SVAG und dieser Verordnung zu entschädigen. Das EFD regelt die Einzelheiten.
 
@@ -760,7 +760,7 @@ Die Vollzugsbehörden können Abgaben, Zinsen und Kosten, auch solche, die weder
 - a. deren Bezahlung als gefährdet erscheint;
 - b. die abgabepflichtige Person mit der Zahlung der Abgabe in Verzug ist.
 
-<sup>2</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom 11. April 1889[^103] über Schuldbetreibung und Konkurs.
+<sup>2</sup> Die Sicherstellungsverfügung hat den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt, anzugeben; sie gilt als Arrestbefehl im Sinne von Artikel 274 des Bundesgesetzes vom 11. April 1889[^104] über Schuldbetreibung und Konkurs.
 
 <sup>3</sup> Die Beschwerde gegen Sicherstellungsverfügungen richtet sich nach Artikel 23 SVAG. Sie hat keine aufschiebende Wirkung.
 
@@ -772,7 +772,7 @@ Die Vollzugsbehörden können Abgaben, Zinsen und Kosten, auch solche, die weder
 
 <sup>3</sup> Das Rechnungsjahr ist das Kalenderjahr.
 
-###### Art. 50[^104] Zahlungsverzug
+###### Art. 50[^105] Zahlungsverzug
 
 <sup>1</sup>
 
@@ -788,19 +788,19 @@ Wird die Abgabe für ein ausländisches Fahrzeug nicht bezahlt, unterbleiben Vor
 - a. die Weiterfahrt mit dem Fahrzeug verweigern; oder
 - b. das Fahrzeug beschlagnahmen, soweit dies unter den gegebenen Umständen verhältnismässig ist.
 
-###### Art. 50a[^105] Verweigerung und Entzug von Fahrzeugausweis und <br>Kontrollschildern
+###### Art. 50a[^106] Verweigerung und Entzug von Fahrzeugausweis und <br>Kontrollschildern
 
 <sup>1</sup> In den Fällen nach Artikel 14*a* SVAG kann die EZV die kantonale Vollzugsbehörde anweisen, den Fahrzeugausweis und die Kontrollschilder zu verweigern oder zu entziehen.
 
 <sup>2</sup> Nach einem Entzug des Fahrzeugausweises und der Kontrollschilder dürfen Wechselschilder für nicht betroffene Fahrzeuge weiterverwendet werden.
 
-<sup>3</sup> Die Beschwerde gegen Verfügungen der kantonalen Vollzugsbehörde richtet sich nach Artikel 23 SVAG.[^106]
+<sup>3</sup> Die Beschwerde gegen Verfügungen der kantonalen Vollzugsbehörde richtet sich nach Artikel 23 SVAG.[^107]
 
 ## 2. Abschnitt: Revision und Erlass
 
 ###### Art. 51 Revision
 
-Die Revision von Verfügungen und Beschwerdeentscheiden richtet sich nach den Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^107].
+Die Revision von Verfügungen und Beschwerdeentscheiden richtet sich nach den Artikeln 66–68 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^108].
 
 ###### Art. 52 Erlass der Abgabe
 
@@ -811,8 +811,8 @@ Die Revision von Verfügungen und Beschwerdeentscheiden richtet sich nach den Ar
 Für die Behandlung von Erlassgesuchen sind zuständig:
 
 - a. die kantonalen Vollzugsbehörden für die von ihnen veranlagten Fahrzeuge;
-- b.[^108] die EZV für die von ihr veranlagten inländischen und ausländischen Fahrzeuge;
-- c.[^109] ...
+- b.[^109] die EZV für die von ihr veranlagten inländischen und ausländischen Fahrzeuge;
+- c.[^110] ...
 
 <sup>3</sup> Es können nur rechtskräftig festgesetzte Abgabenbeträge erlassen werden.
 
@@ -852,12 +852,12 @@ Die Halterin oder der Halter hat Zugriff auf die vom Erfassungsgerät aufgezeich
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 23. Dezember 1999[^110] über den Einbau von Geräten für den Vollzug des Schwerverkehrsabgabegesetzes im Jahr 2000;
-- b. die Verordnung vom 25. Juni 1997[^111] über die Umladestationen des kombinierten Verkehrs.
+- a. die Verordnung vom 23. Dezember 1999[^111] über den Einbau von Geräten für den Vollzug des Schwerverkehrsabgabegesetzes im Jahr 2000;
+- b. die Verordnung vom 25. Juni 1997[^112] über die Umladestationen des kombinierten Verkehrs.
 
 ###### Art. 59 Änderung bisherigen Rechts
 
-...[^112]
+...[^113]
 
 ## 5. Abschnitt: Übergangsbestimmungen
 
@@ -865,17 +865,17 @@ Es werden aufgehoben:
 
 Inländische und ausländische Fahrzeuge, die der leistungsabhängigen Abgabeerhebung unterliegen, sowie vom Ausland direkt in die Talschaften Samnaun und Sampuoir einfahrende ausländische Fahrzeuge, die der pauschalen Abgabeerhebung unterliegen, sind bis zur Eröffnung eines Zollamts auf dem Gebiet dieser Talschaften von der Schwerverkehrsabgabe ausgenommen.
 
-###### Art. 61[^113] Verwendung des Erfassungsgeräts
+###### Art. 61[^114] Verwendung des Erfassungsgeräts
 
 Die von der EZV kostenlos abgegebenen Erfassungsgeräte dürfen weder verschenkt noch verkauft, vermietet oder ausgeliehen werden. Widerhandlungen werden mit Busse bis 5000 Franken geahndet.
 
-###### Art. 62[^114]
+###### Art. 62[^115]
 
-###### Art. 62a[^115] Fahrzeuge der Abgabekategorie 2
+###### Art. 62a[^116] Fahrzeuge der Abgabekategorie 2
 
 Fahrzeuge der Abgabekategorie 2 (EURO 3) werden bis zum 31. Dezember 2008 zum Tarif der Abgabekategorie 3 veranlagt.
 
-###### Art. 62b[^116] Solidarhaftung
+###### Art. 62b[^117] Solidarhaftung
 
 Die Solidarhaftung der Eigentümerin oder des Eigentümers, der Vermieterin oder des Vermieters, der Leasinggeberin oder des Leasinggebers nach Artikel 36 Absatz 1<sup>bis</sup> gilt nur für Verträge, die nach Inkrafttreten der Änderung vom 7. März 2008 dieser Verordnung abgeschlossen worden sind.
 
@@ -891,7 +891,7 @@ Anhang 1
 
 # Abgabekategorien
 
-Die vollständigen Titel und Fundstellen der Rechtsvorschriften der EU, die in Kraft sind, sowie die Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS[^117] aufgelistet.
+Die vollständigen Titel und Fundstellen der Rechtsvorschriften der EU, die in Kraft sind, sowie die Titel der UNECE-Reglemente und ihre Ergänzungen sind in Anhang 2 VTS[^118] aufgelistet.
 
 Die Stelle, bei der die UNECE-Reglemente eingesehen und bezogen werden können, ist in Artikel 3*a* Absatz 2 VTS genannt.
 
@@ -1212,46 +1212,47 @@ Berechnungsmodell für den verbleibenden Anteil (76,5 %)
 [^72]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
 [^73]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
 [^74]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^75]: Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 1521).
-[^76]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^77]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^75]: Die Berichtigung vom 22. Okt. 2021 betrifft nur den italienischen Text (AS 2021 623).
+[^76]: Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 1521).
+[^77]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
 [^78]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
 [^79]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^80]: Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^81]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
-[^82]: Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
-[^83]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^84]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
-[^85]: SR 220
-[^86]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
-[^87]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^88]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
-[^89]: SR 641.81
-[^90]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6789).
-[^91]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4333).
+[^80]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^81]: Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
+[^82]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
+[^83]: Fassung gemäss Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
+[^84]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^85]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
+[^86]: SR 220
+[^87]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
+[^88]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
+[^89]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
+[^90]: SR 641.81
+[^91]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6789).
 [^92]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4333).
-[^93]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007 (AS 2007 4695). Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6789).
-[^94]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4333).
+[^93]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4333).
+[^94]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007 (AS 2007 4695). Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6789).
 [^95]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4333).
-[^96]: SR 725.116.21
-[^97]: Fassung gemäss Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweck- gebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
+[^96]: Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4333).
+[^97]: SR 725.116.21
 [^98]: Fassung gemäss Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweck- gebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
-[^99]: Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweck- gebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
-[^100]: Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweck- gebundenen Mineralölsteuer (AS 2007 5987). Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^101]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^102]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^103]: SR 281.1
-[^104]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
-[^105]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
-[^106]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^107]: SR 172.021
-[^108]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
-[^109]: Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 1521).
-[^110]: [AS 2000 341 937]
-[^111]: [AS 1997 1633, 1998 1648 2051]
-[^112]: Die Änderungen können unter AS 2000 1170 konsultiert werden.
-[^113]: Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4525).
-[^114]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4525).
-[^115]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4695).
-[^116]: Eingefügt durch Ziff I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769 1653).
-[^117]: SR 741.41
+[^99]: Fassung gemäss Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweck- gebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
+[^100]: Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweck- gebundenen Mineralölsteuer, in Kraft seit 1. Jan. 2008 (AS 2007 5987).
+[^101]: Eingefügt durch Art. 35 der V vom 7. Nov. 2007 über die Verwendung der zweck- gebundenen Mineralölsteuer (AS 2007 5987). Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^102]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
+[^103]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^104]: SR 281.1
+[^105]: Fassung gemäss Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
+[^106]: Eingefügt durch Ziff. I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769).
+[^107]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^108]: SR 172.021
+[^109]: Fassung gemäss Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
+[^110]: Aufgehoben durch Ziff. I der V vom 9. März 2018, mit Wirkung seit 1. Mai 2018 (AS 2018 1521).
+[^111]: [AS 2000 341 937]
+[^112]: [AS 1997 1633, 1998 1648 2051]
+[^113]: Die Änderungen können unter AS 2000 1170 konsultiert werden.
+[^114]: Fassung gemäss Ziff. I der V vom 15. Sept. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4525).
+[^115]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4525).
+[^116]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4695).
+[^117]: Eingefügt durch Ziff I der V vom 7. März 2008, in Kraft seit 1. April 2008 (AS 2008 769 1653).
+[^118]: SR 741.41
