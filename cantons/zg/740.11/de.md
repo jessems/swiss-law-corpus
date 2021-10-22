@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2021-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/740.11/versions/2228/show_as_json"
+version: "2021-10-23"
+source: "https://bgs.zg.ch/api/de/texts_of_law/740.11/versions/2267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20745"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Energiegesetz
 
-Vom 12. Juli 2005 (Stand 1. Mai 2021)
+Vom 12. Juli 2005 (Stand 23. Oktober 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -46,7 +46,7 @@ beschliesst:
 
 <sup>1</sup> Die Beheizung von Anlagen im Freien ist nur dann gestattet, wenn wenigstens zwei Drittel der benötigten Energie aus erneuerbaren Quellen stammen und die Energieverwendung bedarfsabhängig gesteuert ist.
 
-<sup>1a</sup> Die Branchen Gastronomie, Hotellerie, Kultur, Detailhandel und ähnliche sind befristet bis Ende Mai 2021 von den Vorgaben gemäss Abs. 1 befreit. \*
+<sup>1a</sup> Die Branchen Gastronomie, Hotellerie, Kultur, Detailhandel und ähnliche sind befristet bis 24. Januar 2022 von den Vorgaben gemäss Abs. 1 befreit. \*
 
 <sup>2</sup> Vorbehalten bleiben Erleichterungen aus Sicherheitsgründen.
 
@@ -124,6 +124,7 @@ GS 28, 383
 | 19.06.2012 | 01.07.2012 | § 1a | eingefügt | GS 29, 539 |
 | 01.12.2020 | 05.12.2020 | § 2 Abs. 1a | eingefügt | GS 2020/085 |
 | 22.04.2021 | 01.05.2021 | § 2 Abs. 1a | geändert | GS 2021/020 |
+| 19.10.2021 | 23.10.2021 | § 2 Abs. 1a | geändert | GS 2021/051 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -135,6 +136,7 @@ GS 28, 383
 | § 1a | 19.06.2012 | 01.07.2012 | eingefügt | GS 29, 539 |
 | § 2 Abs. 1a | 01.12.2020 | 05.12.2020 | eingefügt | GS 2020/085 |
 | § 2 Abs. 1a | 22.04.2021 | 01.05.2021 | geändert | GS 2021/020 |
+| § 2 Abs. 1a | 19.10.2021 | 23.10.2021 | geändert | GS 2021/051 |
 | § 5 | 11.11.2008 | 01.01.2009 | Titel geändert | GS 29, 967 |
 | § 5 Abs. 2 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 967 |
 | § 11 | 11.11.2008 | 01.01.2009 | totalrevidiert | GS 29, 967 |
