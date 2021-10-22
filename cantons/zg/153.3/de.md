@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2019-12-14"
-source: "https://www.lexfind.ch/tolv/207672/de"
+version: "2021-10-23"
+source: "https://www.lexfind.ch/tolv/209836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 14. Dezember 2019)
+Vom 28. November 2017 (Stand 23. Oktober 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
@@ -28,9 +28,11 @@ an die Direktionen oder an die Staatskanzlei zu delegieren.
 § 2
 Personalgeschäfte
 1
-Die Direktionen und die Staatskanzlei entscheiden über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter inklusive kantonale Schulen gestützt auf das Gesetz über das Arbeitsverhältnis
-des Staatspersonals (Personalgesetz) vom 1. September 19942) und die Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung) vom 12. Dezember 19943). Vorbehalten bleiben
-Abs. 2 und 3.
+Die Direktionen und die Staatskanzlei entscheiden erstinstanzlich über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und
+Mitarbeiter inklusive kantonale Schulen gestützt auf das Gesetz über das
+Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September
+19942) und die Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung) vom 12. Dezember 19943).
+Vorbehalten bleiben Abs. 2 und 3. *
 2
 Der Regierungsrat entscheidet
 1.
@@ -70,17 +72,16 @@ Die Finanzdirektion ist für den Abschluss der Versicherungsverträge bezüglich
 § 3
 Geschäfte der Direktionen und der Staatskanzlei
 1
-Die Direktionen und die Staatskanzlei entscheiden erstinstanzlich über folgende Geschäfte:
+Die Direktionen und die Staatskanzlei entscheiden über folgende Geschäfte: *
 1.
 Einholung von verwaltungsexternen Gutachten bis zum Betrag von
 Fr. 500'000.– mit der Möglichkeit zur Delegation an die ihnen direkt
 unterstellten Ämter bis zum Betrag von Fr. 150'000.– (§ 20 Abs. 1 des
 Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrats
 (GO RR) vom 26. September 20132));
-2. * Genehmigung von Vereinbarung und Verbandsordnung von Zweckverbänden (§ 45 Abs. 2 und § 46 Abs. 2 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG) vom
-4. September 19803)). Zuständig ist diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt. Sofern die Direktion
-erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat
-zum Entscheid vorzulegen;
+2. * Genehmigung von Vereinbarung und Verbandsordnung von Zweckverbänden (§ 45 Abs. 2 und § 46 Abs. 2 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG)
+vom 4. September 19803)). Zuständig ist diejenige Direktion, in deren
+Fachbereich das Geschäft schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen;
 
 1)
 2)
@@ -174,7 +175,10 @@ gegenstandslos.
 In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid
 ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid entschieden (§ 6 Abs. 1
 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19763)).
-
+6
+Wird gegen einen Entscheid des Regierungsrats ein Rechtsmittel ergriffen,
+vertritt die instruierende Direktion den Regierungsrat als Vorinstanz im
+Rechtsmittelverfahren. *
 1)
 2)
 3)
@@ -186,26 +190,26 @@ BGS 162.1
 BGS 162.1
 
 153.3
-6
+7
 
-Wird gegen einen Entscheid des Regierungsrats ein Rechtsmittel ergriffen,
-erstellt die instruierende Direktion die eingeforderte Vernehmlassung und
-stellt diese dem Gericht zu. Sie nimmt in Vertretung des Regierungsrats als
-Vorinstanz am Verwaltungsgerichtsverfahren teil (§ 68 Abs. 1 des Gesetzes
-über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19761)). *
+Die Staatskanzlei nimmt die gegen den Kanton zugestellten Zahlungsbefehle entgegen. Sie ist zur Erhebung des Rechtsvorschlags berechtigt und
+verpflichtet. Der Regierungsrat regelt die Zuständigkeiten und Abläufe in
+einem Beschluss. *
+8
+Im Übrigen vertritt die zuständige Direktion den Kanton in Schuldbetreibungs- und Konkurssachen. *
 § 4
 Direktion des Innern
 1
-Die Direktion des Innern entscheidet erstinstanzlich über folgende Geschäfte:
+Die Direktion des Innern entscheidet über folgende Geschäfte: *
 1.
 Beistandspflicht gegenüber den Gemeinden (§ 35 Abs. 1 des Gesetzes
-über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG) vom 4. September 19802));
+über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz, GG) vom 4. September 19801));
 2.
 Erlass von Vorschriften über die Jagdprüfung, Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung
 der Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung
 und Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie
 § 26 Abs. 1 des Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 19903));
+Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 19902));
 3. * Beschluss über die Genehmigung von vertraglichen Unterschutzstellungen von nicht kantonseigenen Denkmälern sowie die Ausrichtung
 von kantonalen Beiträgen an die Restaurierung; diese Zuständigkeit
 betrifft nur Denkmäler, bei denen der erstmalige mutmassliche
@@ -214,21 +218,19 @@ den Betrag von Fr. 375'000.– nicht übersteigen wird und die
 Standortgemeinde damit einverstanden ist (§ 11 Abs. 5 Bst. a und d
 sowie § 24a Abs. 2 des Gesetzes über Denkmalpflege, Archäologie
 und Kulturgüterschutz (Denkmalschutzgesetz, DMSG) vom 26. April
-19904));
+19903));
 4.
 Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen
 oder erheblichen Sachwerten vor Naturereignissen, sofern der
 Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt
 (§ 28 Abs. 1 Bst. d des Einführungsgesetzes zum Bundesgesetz über
-den Wald (EG Waldgesetz) vom 17. Dezember 19985));
+den Wald (EG Waldgesetz) vom 17. Dezember 19984));
 
 1)
 2)
 3)
 4)
-5)
 
-BGS 162.1
 BGS 171.1
 BGS 932.1
 BGS 423.11
@@ -241,7 +243,8 @@ BGS 931.1
 
 Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von
 Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.–
-nicht übersteigt (§ 28 Abs. 1 Bst. e des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 19981));
+nicht übersteigt (§ 28 Abs. 1 Bst. e des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember
+19981));
 6.
 Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der
 Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von
@@ -316,7 +319,8 @@ vom 25. Oktober 19903));
 Genehmigung von gemeindlichen Einbürgerungsreglementen, sofern
 diese vorbehaltlos erfolgen können (§ 15 Abs. 2 des Gesetzes betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts
 (Bürgerrechtsgesetz) vom 3. September 19924));
-Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet und Vollzug der Sperrung gemäss
+Entscheid über den Antrag zur Sperrung der Veröffentlichung von
+Personenangaben im Internet und Vollzug der Sperrung gemäss
 § 149a Abs. 2 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB) vom 17. August 19115);
 Ausrichtung von Bundesbeiträgen, die dem Kanton im Rahmen einer
 Programmvereinbarung mit dem Bund an die Restaurierung von
@@ -354,7 +358,7 @@ dem Bund für Verbundaufgaben im Bereich des Katasterwesens.
 § 5
 Direktion für Bildung und Kultur
 1
-Die Direktion für Bildung und Kultur entscheidet erstinstanzlich über folgende Geschäfte:
+Die Direktion für Bildung und Kultur entscheidet über folgende Geschäfte: *
 1.
 Reduktion oder Verzicht auf Schulgeldbeiträge für ausserkantonale
 Schülerinnen und Schüler in besonderen Fällen (§ 9 Abs. 2 des Gesetzes über die kantonalen Schulen vom 27. September 19905));
@@ -397,8 +401,7 @@ Schulgesetzes (SchulG) vom 27. September 19901)).
 § 6
 Volkswirtschaftsdirektion
 1
-Die Volkswirtschaftsdirektion entscheidet erstinstanzlich über folgende
-Geschäfte:
+Die Volkswirtschaftsdirektion entscheidet über folgende Geschäfte: *
 1.
 Anpassung der Mutterschaftsbeiträge an die Preisentwicklung
 (§ 8 Abs. 1 des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 19882));
@@ -479,9 +482,8 @@ Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte,
 soweit keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g
 des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August
 20014));
-Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung,
-der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende (§ 2 Abs. 1 Bst. h des Einführungsgesetzes
-zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 20015));
+Vergabe von Leistungsaufträgen aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung
+an private Bildungsanbietende (§ 2 Abs. 1 Bst. h des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 20015));
 Gewährung von Beiträgen an Lernende für den ausserkantonalen
 Schulbesuch (§ 2 Abs. 1 Bst. i, zweiter Satzteil des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung) vom 30. August 20016));
 Gewährung von Betriebsbeiträgen an Einrichtungen der Berufsbildung
@@ -509,17 +511,18 @@ und Regelung des Verfahrens von Bodenverbesserungsunternehmen
 über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht (EG Landwirtschaft) vom 29. Juni 20002));
 17. Stellungnahmen bei Anhörungen vor der Konzessionserteilung oder
 vor Konzessionsänderungen mit medienpolitischer Tragweite sowie
-vor der Bestimmung der Versorgungsgebiete und vor bedeutenden Änderungen gemäss Art. 25 Abs. 2 und Art. 39 Abs. 5 des Bundesgesetzes über Radio und Fernsehen (RTVG) vom 24. März 20063));
-18. Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und
-Handel (Arbeitsgesetz, ArG) vom 13. März 19644) (gemäss
+vor der Bestimmung der Versorgungsgebiete und vor bedeutenden
+Änderungen gemäss Art. 25 Abs. 2 und Art. 39 Abs. 5 des Bundesgesetzes über Radio und Fernsehen (RTVG) vom 24. März 20063));
+18. Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe
+und Handel (Arbeitsgesetz, ArG) vom 13. März 19644) (gemäss
 Art. 41 Abs. 1);
 19. Bezeichnung des Kontrollorgans und Erstellung des entsprechenden
 Pflichtenhefts gemäss Art. 4 Abs. 1 des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die
 Schwarzarbeit (BGSA) vom 17. Juni 20055)); Aussprechen von Sanktionen gemäss Art. 13 Abs. 1 BGSA sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Art. 3 Abs. 1 der Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit (VOSA) vom 6. September 20066);
 20. * …
 21. Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 des
-Kantonsratsbeschlusses betreffend Vergabe von Innovationspreisen im
-Wirtschaftsbereich vom 23. März 20007));
+Kantonsratsbeschlusses betreffend Vergabe von Innovationspreisen
+im Wirtschaftsbereich vom 23. März 20007));
 
 1)
 2)
@@ -553,7 +556,8 @@ weiterer Risikoaktivitäten vom 17. Dezember 20102) gemäss
 Art. 18 Abs. 1;
 25. Entscheid über die Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem Bund betreffend Umsetzung der spezifischen
 Integrationsförderung im Kanton (KIP) gemäss Art. 55 Abs. 1 des
-Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 20053) sowie Art. 17a Abs. 5 der Verordnung über die Integration von Ausländerinnen und Ausländern
+Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 20053) sowie Art. 17a Abs. 5 der
+Verordnung über die Integration von Ausländerinnen und Ausländern
 (VIntA) vom 24. Oktober 20074) soweit die Themenbereiche «Zugang
 Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+» betroffen sind.
 26. * Genehmigung der Leistungsvereinbarung nach Bundesrecht mit dem
@@ -563,7 +567,7 @@ Kantonsratsbeschlusses betreffend Beitritt des Kantons Zug zur Stiftung Greater 
 § 7
 Baudirektion
 1
-Die Baudirektion entscheidet erstinstanzlich über folgende Geschäfte:
+Die Baudirektion entscheidet über folgende Geschäfte: *
 1. * …
 2. * …
 3.
@@ -647,7 +651,7 @@ Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom 30.
 § 8
 Sicherheitsdirektion
 1
-Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
+Die Sicherheitsdirektion entscheidet über folgende Geschäfte: *
 1.
 Angemessene Erhöhung der Spielsumme bei Veranstaltungen für
 gemeinnützige, wohltätige und kulturelle Zwecke (§ 15 Abs. 2 des
@@ -690,22 +694,22 @@ BGS 153.1
 § 9
 Gesundheitsdirektion
 1
-Die Gesundheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
+Die Gesundheitsdirektion entscheidet über folgende Geschäfte: *
 1. * Beschluss betreffend Verwendung der Mittel aus dem Alkoholzehntel
 (Art. 131 Abs. 3 der Bundesverfassung der Schweizerischen Eidgenossenschaft (BV) vom 18. April 19991) und Art. 45 Abs. 2 des Bundesgesetzes über die gebrannten Wasser (Alkoholgesetz; AlkG) vom
 21. Juni 19322));
 2. * Genehmigung der die Durchführung der Ergänzungsleistungen betreffenden Verwaltungskosten (§ 15 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (EG ELG) vom 8. Mai 20083) sowie Veranlassung ihrer Vergütung an die Ausgleichskasse Zug;
 3. * Kenntnisnahme der Jahresrechnungen
-a) der Ausgleichskasse und der IV-Stelle (§ 3 Abs. 2 Bst. a des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und
-Hinterlassenenversicherung und die Invalidenversicherung vom
-28. Januar 19934);
+a) der Ausgleichskasse und der IV-Stelle (§ 3 Abs. 2 Bst. a des
+Einführungsgesetzes zu den Bundesgesetzen über die Altersund Hinterlassenenversicherung und die Invalidenversicherung
+vom 28. Januar 19934);
 b) der Familienausgleichskasse (§ 5 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen (FamZG) vom
 30. April 20095).
 § 10
 Finanzdirektion
 1
-Die Finanzdirektion entscheidet erstinstanzlich über folgende Geschäfte:
+Die Finanzdirektion entscheidet über folgende Geschäfte: *
 1.
 Gewährung von Darlehen bis 500 000 Franken an gemeinnützige Organisationen mit Leistungsvereinbarung, mit einer Laufzeit von maximal zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs
 Monate und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger
@@ -733,10 +737,9 @@ BGS 611.1
 § 11
 Staatskanzlei
 1
-Die Staatskanzlei entscheidet erstinstanzlich über die Gratisabgabe der
-Amtlichen Sammlung, der Bereinigten Gesetzessammlung und des Amtsblattes an Behörden, Amts- und weitere Stellen (§ 12 Abs. 1 des Gesetzes
-über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug
-(Publikationsgesetz) vom 29. Januar 19811)).
+Die Staatskanzlei entscheidet über die Gratisabgabe der Amtlichen Sammlung, der Bereinigten Gesetzessammlung und des Amtsblattes an Behörden,
+Amts- und weitere Stellen (§ 12 Abs. 1 des Gesetzes über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug (Publikationsgesetz)
+vom 29. Januar 19811)). *
 § 12
 Wahl von Kommissionen
 1
@@ -760,8 +763,8 @@ Volkswirtschaftsdirektion:
 a) * …
 4.
 Gesundheitsdirektion:
-a) Stiftungsrat Wohnheim Eichholz, Ernennung der kantonalen Vertretung im Stiftungsrat (§ 1 Abs. 2 des Kantonsratsbeschlusses
-betreffend Beteiligung des Kantons an der «Stiftung Männerheim Zug» vom 29. August 19686));
+a) Stiftungsrat Wohnheim Eichholz, Ernennung der kantonalen
+Vertretung im Stiftungsrat (§ 1 Abs. 2 des Kantonsratsbeschlusses betreffend Beteiligung des Kantons an der «Stiftung Männerheim Zug» vom 29. August 19686));
 
 1)
 2)
@@ -782,11 +785,11 @@ BGS 868.7
 153.3
 b)
 
-Viehschätzungskommission (§ 5 Abs. 2 der Verordnung über den
-Entschädigungsfonds für Tierverluste vom 22. September
-19981));
+Viehschätzungskommission (§ 5 Abs. 2 der Verordnung über
+den Entschädigungsfonds für Tierverluste vom 22. September
+19984));
 c) * …
-d) * Sportkommission (§ 11 Abs. 1 des Sportgesetzes vom 29. August 20022)).
+d) * Sportkommission (§ 11 Abs. 1 des Sportgesetzes vom 29. August 20025)).
 § 13
 Organisationshandbuch
 1
@@ -796,10 +799,10 @@ Die Staatskanzlei führt das direktionsübergreifende Organisationshandbuch mit 
 1
 Geschäfte, die zum Zeitpunkt des Inkrafttretens dieser Verordnung beim
 Regierungsrat hängig sind, neu jedoch in die Zuständigkeit der Direktionen
-oder der Staatskanzlei fallen, werden vom Regierungsrat erstinstanzlich entschieden.
+oder der Staatskanzlei fallen, werden vom Regierungsrat entschieden. *
 
-1)
-2)
+4)
+5)
 
 BGS 925.161
 BGS 417.1
@@ -840,6 +843,12 @@ Beschluss
 12.03.2019
 10.12.2019
 10.12.2019
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
 
 18
 
@@ -874,6 +883,12 @@ Inkrafttreten
 23.03.2019
 14.12.2019
 14.12.2019
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
 
 Element
 Erlass
@@ -906,6 +921,12 @@ Erlass
 § 9 Abs. 1, 3.
 § 3 Abs. 4
 § 4 Abs. 1, 3.
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 6
+§ 3 Abs. 7
+§ 3 Abs. 8
+§ 4 Abs. 1
 
 Änderung
 Erstfassung
@@ -937,6 +958,12 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 GS Fundstelle
@@ -970,168 +997,310 @@ GS 2019/020
 GS 2019/020
 GS 2019/086
 GS 2019/086
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+
+153.3
+Beschluss
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
+
+Inkrafttreten
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
+
+Element
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 14 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
+
+19
 
 153.3
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 1
 § 2 Abs. 2, 2., d)
 § 2 Abs. 2, 2., e)
 § 2 Abs. 3, 2.
 § 2 Abs. 3, 3.
+§ 3 Abs. 1
 § 3 Abs. 1, 2.
 § 3 Abs. 4
 § 3 Abs. 6
+§ 3 Abs. 6
+§ 3 Abs. 7
+§ 3 Abs. 8
+§ 4 Abs. 1
 § 4 Abs. 1, 3.
 § 4 Abs. 1, 10.
 § 4 Abs. 1, 17.
 § 4 Abs. 1, 18.
+§ 5 Abs. 1
+§ 6 Abs. 1
 § 6 Abs. 1, 6.
 § 6 Abs. 1, 7.
 § 6 Abs. 1, 20.
 § 6 Abs. 1, 23.
 § 6 Abs. 1, 26.
+§ 7 Abs. 1
 § 7 Abs. 1, 1.
 § 7 Abs. 1, 2.
 § 7 Abs. 1, 11.
 § 7 Abs. 1, 12.
 § 7 Abs. 1, 13.
+§ 8 Abs. 1
+§ 9 Abs. 1
 § 9 Abs. 1, 1.
 § 9 Abs. 1, 2.
 § 9 Abs. 1, 3.
-§ 12 Abs. 1, 2.
-§ 12 Abs. 1, 3., a)
-§ 12 Abs. 1, 4., c)
-§ 12 Abs. 1, 4., c)
-§ 12 Abs. 1, 4., d)
+
+20
 
 Beschluss
 28.11.2017
+19.10.2021
 10.07.2018
 10.07.2018
 10.07.2018
 10.07.2018
+19.10.2021
 12.03.2019
 10.12.2019
 12.03.2019
+19.10.2021
+19.10.2021
+19.10.2021
+19.10.2021
 10.12.2019
 12.03.2019
 12.03.2019
 12.03.2019
+19.10.2021
+19.10.2021
 12.03.2019
 12.03.2019
 12.03.2019
 12.03.2019
 18.08.2015
+19.10.2021
 20.11.2018
 20.11.2018
 12.03.2019
 12.03.2019
 12.03.2019
+19.10.2021
+19.10.2021
 12.03.2019
 12.03.2019
 12.03.2019
-18.12.2018
-30.05.2017
-18.12.2018
-19.02.2019
-18.12.2018
 
 Inkrafttreten
 01.01.2018
+23.10.2021
 03.11.2018
 03.11.2018
 03.11.2018
 03.11.2018
+23.10.2021
 23.03.2019
 14.12.2019
 23.03.2019
+23.10.2021
+23.10.2021
+23.10.2021
+23.10.2021
 14.12.2019
 23.03.2019
 23.03.2019
 23.03.2019
+23.10.2021
+23.10.2021
 23.03.2019
 23.03.2019
 23.03.2019
 23.03.2019
 01.07.2019
+23.10.2021
 01.01.2019
 01.01.2019
 23.03.2019
 23.03.2019
 23.03.2019
+23.10.2021
+23.10.2021
 23.03.2019
 23.03.2019
 23.03.2019
-01.01.2019
-01.01.2019
-01.01.2019
-23.02.2019
-01.01.2019
 
 Änderung
 Erstfassung
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 2017/075
+GS 2021/050
 GS 2018/033
 GS 2018/033
 GS 2018/033
 GS 2018/033
+GS 2021/050
 GS 2019/020
 GS 2019/086
 GS 2019/020
+GS 2021/050
+GS 2021/050
+GS 2021/050
+GS 2021/050
 GS 2019/086
 GS 2019/020
 GS 2019/020
 GS 2019/020
+GS 2021/050
+GS 2021/050
 GS 2019/020
 GS 2019/020
 GS 2019/020
 GS 2019/020
 GS 2019/048
+GS 2021/050
 GS 2018/056
 GS 2018/056
 GS 2019/020
 GS 2019/020
 GS 2019/020
+GS 2021/050
+GS 2021/050
 GS 2019/020
 GS 2019/020
 GS 2019/020
+
+153.3
+Element
+§ 10 Abs. 1
+§ 11 Abs. 1
+§ 12 Abs. 1, 2.
+§ 12 Abs. 1, 3., a)
+§ 12 Abs. 1, 4., c)
+§ 12 Abs. 1, 4., c)
+§ 12 Abs. 1, 4., d)
+§ 14 Abs. 1
+
+Beschluss
+19.10.2021
+19.10.2021
+18.12.2018
+30.05.2017
+18.12.2018
+19.02.2019
+18.12.2018
+19.10.2021
+
+Inkrafttreten
+23.10.2021
+23.10.2021
+01.01.2019
+01.01.2019
+01.01.2019
+23.02.2019
+01.01.2019
+23.10.2021
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2021/050
+GS 2021/050
 GS 2018/065
 GS 2018/061
 GS 2018/065
 GS 2019/016
 GS 2018/065
+GS 2021/050
 
-19
+21
