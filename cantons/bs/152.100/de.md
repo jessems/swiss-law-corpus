@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2021-07-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/5306/show_as_json"
+version: "2021-10-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/5803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 29. Juli 2021)
+Vom 29. Juni 2006 (Stand 24. Oktober 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -37,6 +37,16 @@ erlässt folgendes Gesetz:
 
 - a) wenn ein Viertel der Mitglieder des Grossen Rates, der Regierungsrat oder beide Einwohnergemeinden von Bettingen und Riehen zusammen dies unter Angabe des vom Grossen Rat zu behandelnden in seine Zuständigkeit fallenden Geschäfts verlangen;
 - b) auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich über solche unterrichten zu lassen.
+
+###### § 1a \* Covid-19-Zertifikatspflicht
+
+<sup>1</sup> Personen ab 16 Jahren erhalten nur mit einem gültigen Covid-19-Zertifikat gemäss Art. 6a des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020 an Sitzungsdaten des Grossen Rates Zutritt zum Rathaus und zu den Sitzungsräumen von Sitzungen des Ratsbüros oder von Kommissionen. Lässt es die epidemiologische Lage zu, kann das Ratsbüro diese Massnahme aussetzen.
+
+<sup>2</sup> Personen, die zwingend Zutritt zum Rathaus oder einem anderen Sitzungsraum gemäss Abs. 1 benötigen, werden die Kosten für die allenfalls notwendigen Tests für die Ausstellung des Zertifikats vergütet. Das Ratsbüro legt fest, welche Personengruppen Anspruch auf eine Vergütung der Tests haben.
+
+<sup>3</sup> Das Ratsbüro regelt die Kontrolle der Covid-19-Zertifikate.
+
+<sup>4</sup> Mitglieder des Grossen Rates und des Regierungsrates, die kein Covid-19-Zertifikat vorweisen, erhalten Zutritt zum Ratssaal respektive Sitzungsraum, wenn sie eine Maske tragen. Der Parlamentsdienst führt eine Liste dieser Personen. Das Ratsbüro kann Einzelheiten regeln.
 
 ###### § 2 Öffentlichkeit
 
@@ -822,12 +832,14 @@ KB 05.07.2006
 | 06.12.2017 | 01.02.2018 | § 89 Abs. 1 | geändert | KB 09.12.2017 |
 | 19.05.2021 | 29.07.2021 | § 72 Abs. 2 | geändert | KB 22.05.2021 |
 | 19.05.2021 | 29.07.2021 | § 88a | eingefügt | KB 22.05.2021 |
+| 20.10.2021 | 24.10.2021 | § 1a | eingefügt | KB 23.10.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2006 | 09.09.2006 | Erstfassung | KB 05.07.2006 |
+| § 1a | 20.10.2021 | 24.10.2021 | eingefügt | KB 23.10.2021 |
 | § 2 Abs. 2 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 | § 9 | 05.12.2007 | 01.02.2009 | Titel geändert | - |
 | § 9 Abs. 3 | 05.12.2007 | 01.02.2009 | eingefügt | - |
