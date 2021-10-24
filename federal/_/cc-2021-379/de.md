@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211011/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211011-de-xml-1.xml"
+version: "2021-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211025/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211025-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 23. Juni 2021 (Stand am 11. Oktober 2021)
+vom 23. Juni 2021 (Stand am 25. Oktober 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -38,27 +38,18 @@ verordnet:
 
 ###### Art. 3 Personen mit einem Zertifikat
 
+<sup>1</sup>
+
 Als Personen mit einem Zertifikat im Sinne dieser Verordnung gelten Personen, die über eines der folgenden Zertifikate verfügen:
 
 - a. ein Covid-19-Zertifikat nach Artikel 1 Buchstabe a der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^2];
 - b. ein anerkanntes ausländisches Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate.
 
-<sup>2</sup>
-
-Einem Zertifikat nach Absatz 1 gleichgestellt sind weitere Nachweise für eine im Ausland erhaltene Impfung mit einem Impfstoff, der:
-
-- a. über eine Zulassung der Europäischen Arzneimittelagentur für die EU verfügt und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
-- b. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.[^3]
+<sup>2</sup> ...[^3]
 
 <sup>2bis</sup> Einem Zertifikat nach Absatz 1 gleichgestellt sind Nachweise, die belegen, dass eine Person aus medizinischen Gründen weder geimpft noch getestet werden kann. Für den Nachweis ist ein Attest einer Ärztin oder eines Arztes erforderlich, die oder der nach dem Medizinalberufegesetz vom 23. Juni 2006[^4] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.[^5]
 
-<sup>3</sup>
-
-Der Nachweis muss einer aktuell üblichen Nachweisform entsprechen und in deutscher, englischer, französischer, italienischer oder spanischer Sprache oder in einer amtlich beglaubigten Übersetzung in einer dieser Sprachen eingereicht werden. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
-
-- a. Ort oder Land, in dem die Impfung durchgeführt wurde;
-- b. Datum der Impfung;
-- c. verwendeter Impfstoff.[^6]
+<sup>3</sup> ...[^6]
 
 # 2. Abschnitt: Massnahmen gegenüber Personen
 

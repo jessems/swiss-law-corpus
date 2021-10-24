@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211011/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211011-fr-xml-1.xml"
+version: "2021-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211025/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211025-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 23 juin 2021 (Etat le 11 octobre 2021)
+du 23 juin 2021 (Etat le 25 octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -45,28 +45,17 @@ Sont considérées comme personnes disposant d’un certificat au sens de la pr�
 - a. un certificat COVID-19 au sens de l’art. 1, let. a, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^2];
 - b. un certificat étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats.
 
-<sup>2</sup>
-
-Sont assimilées à un certificat au sens de l’al. 1 les autres attestations délivrées pour une vaccination effectuée à l’étranger avec un vaccin:
-
-- a. qui a obtenu une autorisation de l’Agence européenne des médicaments pour l’UE et qui a été entièrement administré conformément aux prescriptions ou aux recommandations de l’État dans lequel il a été administré;
-- b. dont il peut être prouvé qu’il a la même composition que celle d’un vaccin autorisé en vertu de la let. a mais qui est mis en circulation par un preneur de licence sous un autre nom et qui a été entièrement administré conformément aux prescriptions ou aux recommandations de l’État dans lequel il a été administré.[^3]
+<sup>2</sup> ...[^3]
 
 <sup>2bis</sup> Sont assimilées à un certificat au sens de l’al. 1 les attestations certifiant que, pour des raisons médicales, une personne ne peut ni se faire vacciner ni se faire tester. Pour justifier de raisons médicales, la personne doit présenter une attestation délivrée par un médecin habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^4].[^5]
 
-<sup>3</sup>
-
-L’attestation doit correspondre à une forme actuellement usuelle et doit être fournie en allemand, en anglais, en français, en espagnol ou dans une traduction certifiée conforme dans une des langues mentionnées. Outre le nom, les prénoms et la date de naissance de la personne concernée, elle doit contenir les informations suivantes:
-
-- a. le lieu ou le pays où le vaccin a été administré;
-- b. la date de la vaccination;
-- c. le vaccin administré.[^6]
+<sup>3</sup> ...[^6]
 
 # Section 2 Mesures visant des personnes
 
 ###### Art. 4 Principe
 
-Chaque personne respecte les recommandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et de conduite pendant l’épidémie de<br>COVID-19[^7].
+Chaque personne respecte les recommandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et de conduite pendant l’épidémie de <br>COVID-19[^7].
 
 ###### Art. 5 Voyageurs dans les transports publics
 
