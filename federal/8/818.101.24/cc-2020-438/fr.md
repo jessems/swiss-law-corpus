@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211011/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211011-fr-xml-1.xml"
+version: "2021-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211025/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211025-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 11 octobre 2021)
+du 19 juin 2020 (Etat le 25 octobre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -533,12 +533,14 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 - – Andorre
 - – Arabie saoudite
 - – Australie
+- – Bahreïn
 - – Bulgarie
 - – Canada
 - – Chili
 - – Chypre
 - – Corée (Sud)
 - – Croatie
+- – Émirats arabes unis
 - – Hong Kong
 - – Irlande
 - – Jordanie
@@ -553,8 +555,8 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 - – Saint-Siège
 - – Singapour
 - – Taïwan
-- – Ukraine
 - – Uruguay
+- – Ukraine
 
 ## 2. Pays et régions à risque avec un variant du virus SARS-CoV-2 dont le risque d’infection ou d’évolution grave de la maladie est plus élevé que pour le variant du virus qui prévaut dans l’espace Schengen (art. 3, al. 2, let. b)
 

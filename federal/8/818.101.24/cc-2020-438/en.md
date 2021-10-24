@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211011/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211011-en-xml-1.xml"
+version: "2021-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211025/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211025-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 11 October 2021)
+of 19 June 2020 (Status as of 25 October 2021)
 
 The Swiss Federal Council,
 
@@ -534,6 +534,7 @@ All countries and regions outside the Schengen area, with the exception of:
 
 - – Andorra
 - – Australia
+- – Bahrain
 - – Bulgaria
 - – Canada
 - – Chile
@@ -556,6 +557,7 @@ All countries and regions outside the Schengen area, with the exception of:
 - – Singapore
 - – Taiwan
 - – Ukraine
+- – United Arab Emirates
 - – Uruguay
 
 ## 2. High-risk countries and regions with a variant of the Sars-CoV-2 virus that carries a higher risk of infection or causes a more severe form of the disease in comparison with the variant of the virus prevalent in the Schengen area (Art. 3 para. 2 let. b)
