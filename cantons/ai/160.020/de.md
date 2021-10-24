@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "160.020"
 title: "Verordnung über ausserordentliche Urnenabstimmungen"
 lang: "de"
-version: "2021-02-08"
-source: "https://ai.clex.ch/api/de/texts_of_law/160.020/versions/1899/show_as_json"
+version: "2021-10-25"
+source: "https://ai.clex.ch/api/de/texts_of_law/160.020/versions/1956/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33342"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über ausserordentliche Urnenabstimmungen
 
 (VaU)
 
-vom 08.02.2021 (Stand 08.02.2021)
+vom 08.02.2021 (Stand 25.10.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -87,7 +87,7 @@ beschliesst:
 <sup>1</sup> Für das Einreichen von Gegenvorschlägen gilt:
 
 - a) Für Gegenvorschläge ist das amtliche Formular zu verwenden. Die Ratskanzlei stellt das amtliche Formular auf dem Internet zur Verfügung und stellt es auf Verlangen zu.
-- b) Der Gegenvorschlag muss von einer eindeutig bezeichneten, stimmberechtigten Person eingereicht und unterschrieben sein.
+- b) \* Jeder Gegenvorschlag muss von 10 in der fraglichen Körperschaft stimmberechtigten Personen unterzeichnet sein; die Unterzeichnenden müssen mit Namen, Vornamen, Adresse und Geburtsdatum angegeben sein.
 - c) Die als Gegenvorschlag genannte Person muss eindeutig bezeichnet und wählbar sein.
 - d) Der Gegenvorschlag enthält die Bezeichnung der Person und des Amts, gegen die sich der Gegenvorschlag richtet.
 
@@ -99,11 +99,11 @@ beschliesst:
 
 <sup>1</sup> Gültig eingegangene Gegenvorschläge werden amtlich mitgeteilt. Die als Gegenvorschlag genannten Personen und die Personen, gegen die sich der Gegenvorschlag richtet, erhalten eine schriftliche Mitteilung.
 
-<sup>2</sup> Sind Gegenvorschläge auf einem falschen Formular, unvollständig, unleserlich oder fehlerhaft vorgenommen worden, wird der einreichenden Person eine kurze Frist zur Nachbesserung gegeben.
+<sup>2</sup> Sind Gegenvorschläge auf einem falschen Formular, unvollständig, unleserlich oder fehlerhaft vorgenommen worden, wird der Ansprechperson eine kurze Frist zur Nachbesserung gegeben. Als Ansprechperson gilt, wer zuerst unterzeichnet hat; ist diese nicht erreichbar, gilt die nachfolgende Person als Ansprechperson. \*
 
-<sup>3</sup> Ungültige Gegenvorschläge werden als nicht eingereicht behandelt, was der einreichenden Person mitgeteilt wird.
+<sup>3</sup> Ungültige Gegenvorschläge werden als nicht eingereicht behandelt, was der Ansprechperson mitgeteilt wird. \*
 
-<sup>4</sup> Ist ein Gegenvorschlag von mehreren Personen eingereicht worden, geht die Aufforderung zur Nachbesserung oder die Mitteilung über die Ungültigkeit einzig an die erstunterzeichnende Person. Ist diese nicht sofort erreichbar, geht sie an die nachfolgende Person.
+<sup>4</sup> \*
 
 ###### Art. 10 Verzicht auf Teilnahme am Wahlgang
 
@@ -169,9 +169,17 @@ cGS 2021-2
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 08.02.2021 | 08.02.2021 | Erlass | Erstfassung | 2021-2 |
+| 25.10.2021 | 25.10.2021 | Art. 8 Abs. 1, b) | geändert | 2021-34 |
+| 25.10.2021 | 25.10.2021 | Art. 9 Abs. 2 | geändert | 2021-34 |
+| 25.10.2021 | 25.10.2021 | Art. 9 Abs. 3 | geändert | 2021-34 |
+| 25.10.2021 | 25.10.2021 | Art. 9 Abs. 4 | geändert | 2021-34 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 08.02.2021 | 08.02.2021 | Erstfassung | 2021-2 |
+| Art. 8 Abs. 1, b) | 25.10.2021 | 25.10.2021 | geändert | 2021-34 |
+| Art. 9 Abs. 2 | 25.10.2021 | 25.10.2021 | geändert | 2021-34 |
+| Art. 9 Abs. 3 | 25.10.2021 | 25.10.2021 | geändert | 2021-34 |
+| Art. 9 Abs. 4 | 25.10.2021 | 25.10.2021 | geändert | 2021-34 |
