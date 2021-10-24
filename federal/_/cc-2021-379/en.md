@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinance of 23 June 2021 on Measures during the Special Situation to combat the COVID-19 Epidemic"
 short: "COVID-19 Special Situation Ordinance"
 lang: "en"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211011/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211011-en-xml-1.xml"
+version: "2021-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211025/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211025-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 23 June 2021 (Status as of 11 October 2021)
+of 23 June 2021 (Status as of 25 October 2021)
 
 The Swiss Federal Council,
 
@@ -46,25 +46,13 @@ ordains:
 Persons with a certificate in terms of this Ordinance are persons who hold one of the following certificates:
 
 - a. a COVID-19 certificate in accordance with Article 1 letter a of the COVID-19 Ordinance on Certificates of 4 June 2021[^2];
-- [tab]
 - b. a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
 
-<sup>2</sup>
-
-Further proof of vaccination administered abroad equivalent to a certificate under paragraph 1 are those involving a vaccine that:
-
-- a. has authorisation for the EU from the European Medicines Agency and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out;
-- b. has been shown to have the same composition as a vaccine licensed under letter a but marketed by a licence holder under a different name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.[^3]
+<sup>2</sup> ...[^3]
 
 <sup>2bis</sup> Documentary proof that a person can neither be vaccinated nor tested on medical grounds is equivalent to a certificate under paragraph 1. As proof, a medical certificate from a doctor who is authorised to practise their profession under their own professional responsibility under the Medical Professions Act of 23 June 2006[^4] is required.[^5]
 
-<sup>3</sup>
-
-The proof must be a currently customary form of proof and be submitted in German, English, French, Italian or Spanish or in an officially certified translation in one of these languages. In addition to the surname, first name and date of birth of the person concerned, it must contain the following information:
-
-- a. the place or country in which the vaccine was administered;
-- b. the date of vaccination;
-- c. the vaccine administered.[^6]
+<sup>3</sup> ...[^6]
 
 # Section 2 Measures involving Persons
 

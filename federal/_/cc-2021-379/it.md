@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211011/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211011-it-xml-1.xml"
+version: "2021-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211025/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211025-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia di COVID-19 nella sit
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 11 ottobre 2021)
+del 23 giugno 2021 (Stato 25 ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -45,22 +45,11 @@ Sono considerate persone con un certificato ai sensi della presente ordinanza le
 - a. un certificato COVID-19 secondo l’articolo 1 lettera a dell’ordinanza del 4 giugno 2021[^2] sui certificati COVID-19;
 - b. un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
 
-<sup>2</sup>
-
-Sono equiparate a un certificato secondo il capoverso 1 le altre attestazioni fornite per una vaccinazione effettuata all’estero con un vaccino che:
-
-- a. ha ottenuto l’autorizzazione dell’Agenzia europea per i medicinali per l’UE ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
-- b. presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo la lettera a, ma è immesso in commercio da un licenziatario con un altro nome ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione.[^3]
+<sup>2</sup> ...[^3]
 
 <sup>2bis</sup> Sono equiparati a un certificato secondo il capoverso 1 le attestazioni comprovanti che una persona non può essere vaccinata né testata per motivi medici. Per l’attestazione è necessario un attestato rilasciato da un medico abilitato all’esercizio della professione sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006<sup>2</sup> sulle professioni mediche.[^4]
 
-<sup>3</sup>
-
-L’attestazione deve corrispondere a una forma di attestazione attualmente consueta e deve essere presentata in tedesco, inglese, francese, italiano o spagnolo o come traduzione autenticata ufficialmente in una di queste lingue. Oltre al cognome, al nome e alla data di nascita del titolare, deve contenere le seguenti informazioni:
-
-- a. luogo o Paese in cui è stata somministrata la vaccinazione;
-- b. data della vaccinazione;
-- c. vaccino somministrato.[^5]
+<sup>3</sup> ...[^5]
 
 # Sezione 2: Provvedimenti nei confronti delle persone
 
@@ -347,12 +336,9 @@ Se l’accesso alle attività di insegnamento e ricerca di cui al capoverso 1 no
 
 Alle persone che svolgono attività sportive o culturali si applica quanto segue:
 
-a. non vige l’obbligo né di portare una mascherina facciale né di rispettare la distanza obbligatoria;
-
-b.[^25] se le attività sono svolte nel quadro di manifestazioni, si applicano gli articoli 14–15 per quanto riguarda le limitazioni dell’accesso, del numero di persone e della capienza;
-
-c. deve essere elaborato e attuato un piano di protezione soltanto se le attività in gruppo sono svolte da più di cinque persone; alle persone che svolgono le attività in un rapporto d’impiego si applicano le prescrizioni di cui all’articolo 25;
-
+- a. non vige l’obbligo né di portare una mascherina facciale né di rispettare la distanza obbligatoria;
+- b.[^25] se le attività sono svolte nel quadro di manifestazioni, si applicano gli articoli 14–15 per quanto riguarda le limitazioni dell’accesso, del numero di persone e della capienza;
+- c. deve essere elaborato e attuato un piano di protezione soltanto se le attività in gruppo sono svolte da più di cinque persone; alle persone che svolgono le attività in un rapporto d’impiego si applicano le prescrizioni di cui all’articolo 25;
 - d.[^26]
   se le attività sono svolte in luoghi chiusi:
   - 1. si deve limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato; sono esentate da quest’obbligo le regolari attività collettive che si svolgono in locali separati in un’associazione o in un altro gruppo fisso di al massimo 30 persone conosciute dall’organizzatore, in particolare allenamenti o prove,
