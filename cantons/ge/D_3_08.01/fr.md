@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201271/fr"
+version: "2021-10-27"
+source: "https://www.lexfind.ch/tolv/218382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 27 octobre 2021
 
 Règlement d'application de la loi
 sur l'imposition des personnes
@@ -70,15 +71,12 @@ Estimation des revenus en nature
 
 Sous-section 1 Prélèvements en nature et parts privées aux frais généraux des propriétaires
 d’entreprises
-Art. 7
-
-Prélèvements de marchandises
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
-1 Les
-
-prélèvements de marchandises opérés par le contribuable dans sa propre exploitation doivent être
+Art. 7
+Prélèvements de marchandises
+1 Les prélèvements de marchandises opérés par le contribuable dans sa propre exploitation doivent être
 comptés au montant qu’il aurait dû payer en dehors de son entreprise. Dans les branches suivantes, ils doivent
 être estimés en règle générale comme suit :
 a) boulangers et pâtissiers
@@ -255,9 +253,10 @@ ans jusqu’à
 les normes pour détaillants en denrées alimentaires sont applicables.
 3° Pour les fromagers et laitiers sans magasin de vente, la moitié des taux indiqués sont ordinairement
 pris en compte.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
+
 d) bouchers
 
 Par an
@@ -386,7 +385,7 @@ exploitations
 17 fr.
 510 fr.
 6 120 fr.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
 
@@ -540,7 +539,7 @@ b) logement
 
 33 fr.
 990 fr.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
 An
@@ -657,6 +656,7 @@ avec
 logement 8,50 255
 
 990 fr. 11 880 fr.
+
 plus de 6 ans
 jusqu’à 13 ans
 jour mois
@@ -726,7 +726,7 @@ du blanchissage et de l'entretien, il convient d’ajouter 80 francs par mois, r
 3 Lorsque l’employeur ne met pas seulement une chambre à disposition, mais un appartement, est ajouté au
 revenu imposable, en lieu et place des forfaits susmentionnés, le montant du loyer correspondant au prix local,
 respectivement le montant dont le loyer a été réduit par rapport aux loyers demandés usuellement dans la
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
 localité pour un logement analogue. Par personne adulte, les autres prestations de l’employeur doivent être
@@ -764,7 +764,7 @@ et à ménager l’environnement, qui sont assimilés aux frais d’entretien, l
 logement, faire valoir une déduction forfaitaire.
 2 Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, LIPP, est la suivante :
 a) 10%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans;
-b) 20%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans.(1)
+b) 20%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans. (1)
 Art. 21
 Liberté de choisir du contribuable
 Le contribuable peut choisir entre la déduction des frais effectifs et la déduction forfaitaire lors de chaque période
@@ -792,13 +792,11 @@ de l’institution bénéficiaire en raison de ses buts de service public ou d�
 contribuable.
 6 S’agissant des dons sous forme d’autres valeurs patrimoniales, l’administration peut demander au
 contribuable de démontrer la valeur de la libéralité à la déduction de laquelle il prétend (valeur vénale).
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
 7 La cotisation statutaire n’est pas un don.
-8 Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances et
-
-des
+8 Des formulaires de quittances de dons peuvent être obtenus auprès du département des finances et des
 
 ressources humaines(13).
 Art. 23(17) Contribution religieuse volontaire
@@ -826,7 +824,7 @@ Impôt sur la fortune
 
 Art. 25
 
-Taux de capitalisation servant à l'estimation des immeubles locatifs (art. 50, lettre a, LIPP)(2)
+Taux de capitalisation servant à l'estimation des immeubles locatifs (art. 50, lettre a, LIPP) (2)
 Principes(2)
 1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l’article
 50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur le marché immobilier entre le 1 er janvier
@@ -837,15 +835,15 @@ faible ou que certaines d'entre elles présentent un caractère exceptionnel. (4
 générale sur le logement et la protection des locataires, du 4 décembre 1977, pour lesquels le taux de
 capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du
 logement et de la planification foncière.(6)
-Année fiscale 2020
-3 Pour l'année fiscale 2020, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 4,05% pour les immeubles de logements;
+Année fiscale 2021
+3 Pour l'année fiscale 2021, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 3,74% pour les immeubles de logements;
 b) 5,35% pour les immeubles HBM, HLM, HCM et HM;
-c) 3,25% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
+c) 3,69% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
 sol 1;
-d) 3,86% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
+d) 3,48% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du
 sol 2;
-e) 4,50% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (16)
+e) 3,96% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (18)
 Commission d'experts
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le
 Conseil d'Etat. Elle comprend :
@@ -868,7 +866,7 @@ c) le règlement d’application de la loi sur l’imposition des personnes phys
 imposable), du 14 novembre 2001;
 d) le règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune, du 19
 décembre 2001;
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE D 3 08.01: Règlement d'application de la loi sur l'imposition des personnes ...
 e) le règlement d’application de la loi sur l’imposition des personnes physiques – Détermination du revenu
@@ -919,6 +917,7 @@ a. : 2°cons.
 15. n.t. : 25/3
 16. n.t. : 25/3
 17. n. : 26/g; n.t. : 23
+18. n.t. : 25/3
 
 Date
 d'adoption
@@ -966,10 +965,12 @@ vigueur
 06.11.2019
 28.10.2020
 09.12.2020
+20.10.2021
 
 07.11.2018
 13.11.2019
 04.11.2020
 01.01.2021
+27.10.2021
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
