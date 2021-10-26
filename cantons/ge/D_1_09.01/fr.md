@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 1 09.01"
 title: "Règlement d'application de la loi sur la surveillance de l'Etat"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201247/fr"
+version: "2021-10-27"
+source: "https://www.lexfind.ch/tolv/218360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32031"
 format: "pdf"
 ---
 
 rsGE D 1 09.01: Règlement d'application de la loi sur la surveillance de l'Etat (RSurv)
 
-Texte en vigueur
-Dernières modifications au 27 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 27 octobre 2021
 
 Règlement d'application de la loi
 sur la surveillance de l'Etat
@@ -45,7 +46,8 @@ a) Université de Genève;
 b) Transports publics genevois;
 c) Institution genevoise de maintien à domicile(1);
 d) Hôpitaux universitaires de Genève;
-e) Services industriels de Genève.
+e) Services industriels de Genève;
+f) Hospice général.(2)
 2 Les institutions cantonales de droit public non soumises à cette obligation, mais qui se sont néanmoins dotées
 d'un service d'audit interne, sont assimilées à celles qui ne disposent pas de leur propre entité d'audit interne
 au sens de l'article 10, alinéa 1, lettre b, de la loi.
@@ -68,14 +70,14 @@ Art. 5
 Rapports d'audit
 1 Les observations prévues à l'article 17, alinéa 2, de la loi doivent être transmises au service d’audit interne de
 l’Etat de Genève dans un délai d'un mois.
-2 Le délai de mise en œuvre des recommandations est fixé par le service d’audit interne de l’Etat de Genève
-après consultation de l'entité contrôlée et, le cas échéant, du département chargé d'exercer la surveillance du
-Conseil d'Etat.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 1 09.01: Règlement d'application de la loi sur la surveillance de l'Etat (RSurv)
-3 Les rapports d'audit sont confidentiels (art. 18 de la loi). Le service d’audit interne de l’Etat de Genève peut
+2 Le délai de mise en œuvre des recommandations est fixé par le service d’audit interne de l’Etat de Genève
 
+après consultation de l'entité contrôlée et, le cas échéant, du département chargé d'exercer la surveillance du
+Conseil d'Etat.
+3 Les rapports d'audit sont confidentiels (art. 18 de la loi). Le service d’audit interne de l’Etat de Genève peut
 toutefois publier des informations de nature statistique sur les audits effectués ainsi que la liste de ceux-ci.
 
 Chapitre II
@@ -139,23 +141,26 @@ Art. 12
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
+Source SILGENEVE PUBLIC, 2
+
+rsGE D 1 09.01: Règlement d'application de la loi sur la surveillance de l'Etat (RSurv)
+
 RSG
 
 Intitulé
+
+D 1 09.01 R d’application de la loi sur la
+surveillance de l’Etat
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05
+(2/1c)
+2. n. : 2/1f
 
 Date
 d'adoption
 
 Entrée en
 vigueur
-silgeneve, 2
-
-rsGE D 1 09.01: Règlement d'application de la loi sur la surveillance de l'Etat (RSurv)
-D 1 09.01 R d’application de la loi sur la
-surveillance de l’Etat
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05
-(2/1c)
 
 26.07.2017
 
@@ -165,4 +170,8 @@ Modification :
 
 27.03.2021
 
-silgeneve, 3
+20.10.2021
+
+27.10.2021
+
+Source SILGENEVE PUBLIC, 3
