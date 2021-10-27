@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-09-25"
-source: "https://www.lexfind.ch/tolv/209585/de"
+version: "2021-10-28"
+source: "https://www.lexfind.ch/tolv/210285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 25.09.2021)
+vom 04.11.2020 (Stand 28.10.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1, Artikel 33, Artikel 40 Absatz 1 und 2, Artikel 58
@@ -436,9 +436,10 @@ Apothekerinnen und Apotheker, die gestützt auf Artikel 19 Absatz 2 der Verordnu
 Personen ab 16 Jahren Covid-19-Impfungen in der Apotheke vorzunehmen.
 2
 
-Sie können die Durchführung der Covid-19-Impfungen unter ihrer fachlichen
-Aufsicht und Verantwortung an Pharma-Assistentinnen und Pharma-Assistenten übertragen, sofern diese über eine entsprechende Weiterbildung verfügen. *
-
+Sie können die Durchführung der Covid-19-Impfungen sowie der saisonalen
+Grippeimpfungen unter ihrer fachlichen Aufsicht und Verantwortung an
+Pharma-Assistentinnen und Pharma-Assistenten sowie an diplomierte Pflegefachpersonen übertragen, sofern diese über eine entsprechende Weiterbildung
+verfügen. *
 1)
 
 BSG 811.111
@@ -1541,23 +1542,28 @@ BAG-Fundstelle
 Beschluss
 22.09.2021
 22.09.2021
+27.10.2021
 
 815.123
 Inkrafttreten
 25.09.2021
 25.09.2021
+28.10.2021
 
 Element
 Art. 16d Abs. 1
 Art. 16d Abs. 1b
+Art. 20d Abs. 2
 
 Änderung
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
 21-076
 21-076
+21-090
 
 815.123
 
@@ -2271,6 +2277,7 @@ Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d Abs. 2
+Art. 20d Abs. 2
 Art. 20d1
 Art. 22 Abs. 1
 Art. 23 Abs. 1
@@ -2304,7 +2311,6 @@ Art. 28 Abs. 3a
 Art. 28 Abs. 3a
 Art. 28 Abs. 3a
 Titel T1
-Art. T1-1
 
 815.123
 Beschluss
@@ -2319,6 +2325,7 @@ Beschluss
 03.02.2021
 16.04.2021
 16.04.2021
+27.10.2021
 24.06.2021
 10.12.2020
 24.06.2021
@@ -2352,7 +2359,6 @@ Beschluss
 19.03.2021
 16.04.2021
 28.04.2021
-28.04.2021
 
 Inkrafttreten
 11.12.2020
@@ -2366,6 +2372,7 @@ Inkrafttreten
 10.02.2021
 19.04.2021
 19.04.2021
+28.10.2021
 26.06.2021
 11.12.2020
 26.06.2021
@@ -2399,7 +2406,6 @@ Inkrafttreten
 22.03.2021
 19.04.2021
 01.05.2021
-01.05.2021
 
 Änderung
 eingefügt
@@ -2413,32 +2419,28 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
 geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -2446,6 +2448,10 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 
 BAG-Fundstelle
@@ -2460,6 +2466,7 @@ BAG-Fundstelle
 21-010
 21-034
 21-034
+21-090
 21-054
 20-134
 21-054
@@ -2493,26 +2500,30 @@ BAG-Fundstelle
 21-025
 21-034
 21-035
-21-035
 
 815.123
 Element
+Art. T1-1
 Titel T2
 Art. T2-1
 
 22
 Beschluss
+28.04.2021
 15.09.2021
 15.09.2021
 
 Inkrafttreten
+01.05.2021
 13.09.2021
 13.09.2021
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
 
 BAG-Fundstelle
+21-035
 21-071
 21-071
