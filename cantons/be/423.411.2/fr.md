@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.2"
 title: "Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im Kulturbereich"
 lang: "fr"
-version: "2021-02-03"
-source: "https://www.lexfind.ch/tolv/202077/fr"
+version: "2021-10-28"
+source: "https://www.lexfind.ch/tolv/210255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33095"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la législation fédérale relative au COVID-19 dans
 le domaine de la culture (Oi COVID-19 culture)
-du 25.11.2020 (état au 03.02.2021)
+du 25.11.2020 (état au 28.10.2021)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l’article 11, alinéa 3 de la loi fédérale du 25 septembre 2020
@@ -32,14 +32,10 @@ Objet
 1
 La présente ordonnance règle l’exécution des mesures ci-après en vertu de la
 législation fédérale relative au COVID-19 dans le domaine de la culture: *
-a*
-b*
-
-indemnités pour pertes financières destinées aux entreprises culturelles et
+a * indemnités pour pertes financières destinées aux entreprises culturelles et
 aux acteurs et actrices culturels,
-contributions à des projets de transformation destinées aux entreprises
+b * contributions à des projets de transformation destinées aux entreprises
 culturelles.
-
 Art. 2
 Elargissement de la notion «domaine de la culture»
 1
@@ -78,13 +74,10 @@ Montant des indemnités pour pertes financières *
 Les indemnités pour pertes financières visées à l’article 5, alinéa 2 de l’ordonnance COVID-19 culture couvrent au maximum 80 pour cent du dommage financier. *
 2
 
-a
-b
+Elles n’excèdent pas *
 
-Elles n’excèdent pas 500'000 francs par *
-entreprise culturelle ou
-acteur ou actrice culturelle.
-
+a * un million de francs par entreprise culturelle ou
+b * 500'000 francs par acteur ou actrice culturelle.
 Art. 4
 Procédure et compétences
 1
@@ -197,6 +190,11 @@ est limitée au 28 février 2022.
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles (LPO)1) (publication extraordinaire).
 
+T1 Disposition transitoire de la modification du 27 octobre 2021 *
+Art. T1-1 *
+1
+L’article 3, alinéa 2, lettre a est applicable avec effet rétroactif au 1 er décembre 2020.
+
 Berne, le 25 novembre 2020
 
 1)
@@ -225,6 +223,11 @@ Décision
 03.02.2021
 03.02.2021
 03.02.2021
+27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
 
 Entrée en vigueur
 01.12.2020
@@ -239,6 +242,11 @@ Entrée en vigueur
 03.02.2021
 03.02.2021
 03.02.2021
+28.10.2021
+28.10.2021
+28.10.2021
+28.10.2021
+28.10.2021
 
 Elément
 
@@ -258,6 +266,11 @@ Art. 3 al. 2
 Art. 4a
 Art. 8 al. 2
 Art. 8 al. 3
+Art. 3 al. 2
+Art. 3 al. 2, a
+Art. 3 al. 2, b
+Titre T1
+Art. T1-1
 
 première version
 modifié
@@ -270,6 +283,11 @@ abrogé
 introduit
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+introduit
 introduit
 
 20-124
@@ -284,6 +302,11 @@ introduit
 21-009
 21-009
 21-009
+21-091
+21-091
+21-091
+21-091
+21-091
 
 423.411.2
 
@@ -303,9 +326,14 @@ Art. 3 al. 1
 Art. 3 al. 1, a
 Art. 3 al. 1, b
 Art. 3 al. 2
+Art. 3 al. 2
+Art. 3 al. 2, a
+Art. 3 al. 2, b
 Art. 4a
 Art. 8 al. 2
 Art. 8 al. 3
+Titre T1
+Art. T1-1
 
 25.11.2020
 03.02.2021
@@ -316,9 +344,14 @@ Art. 8 al. 3
 03.02.2021
 03.02.2021
 03.02.2021
+27.10.2021
+27.10.2021
+27.10.2021
 03.02.2021
 03.02.2021
 03.02.2021
+27.10.2021
+27.10.2021
 
 Entrée en vigueur
 01.12.2020
@@ -330,9 +363,14 @@ Entrée en vigueur
 03.02.2021
 03.02.2021
 03.02.2021
+28.10.2021
+28.10.2021
+28.10.2021
 03.02.2021
 03.02.2021
 03.02.2021
+28.10.2021
+28.10.2021
 
 Modification
 
@@ -347,8 +385,13 @@ modifié
 abrogé
 abrogé
 introduit
+modifié
+modifié
+modifié
 introduit
 modifié
+introduit
+introduit
 introduit
 
 20-124
@@ -360,6 +403,11 @@ introduit
 21-009
 21-009
 21-009
+21-091
+21-091
+21-091
 21-009
 21-009
 21-009
+21-091
+21-091
