@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordinanza del 20 marzo 2020 sui provvedimenti in caso di perdita di guadagno in relazione con il coronavirus (COVID-19) (Ordinanza COVID-19 perdita di guadagno)"
 lang: "it"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210920/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210920-it-xml-1.xml"
+version: "2021-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20211028/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20211028-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti in caso di perdita di guadagno in relazione con i
 
 (Ordinanza COVID-19 perdita di guadagno)
 
-del 20 marzo 2020 (Stato 20 settembre 2021)
+del 20 marzo 2020 (Stato 28 ottobre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -126,7 +126,7 @@ I lavoratori indipendenti ai sensi dell’articolo 12 LPGA e le persone di cui a
 
 <sup>2ter0</sup> <sup></sup>Se nel caso dei lavoratori indipendenti aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera b numero 2, capoverso 3, 3<sup>bis</sup> o 3<sup>quinquies</sup> la decisione di tassazione fiscale per il 2019 indica un reddito dell’attività lucrativa più elevato rispetto alla base di calcolo secondo il capoverso 2<sup>bis</sup> o 2<sup>ter</sup>, dal 1° luglio 2021 le indennità future sono calcolate sulla base della decisione di tassazione fiscale per il 2019.[^35]
 
-<sup>2quater</sup> Per il calcolo dell’indennità dei salariati ai sensi dell’articolo 10 LPGA[^36], è determinante la perdita salariale derivante dai provvedimenti ordinati dalle autorità per combattere l’epidemia di COVID-19. L’indennità giornaliera ammonta all’80 per cento della perdita salariale.[^37]
+2<sup>quater</sup> Per il calcolo dell’indennità dei salariati ai sensi dell’articolo 10 LPGA[^36], è determinante la perdita salariale derivante dai provvedimenti ordinati dalle autorità per combattere l’epidemia di COVID-19. L’indennità giornaliera ammonta all’80 per cento della perdita salariale.[^37]
 
 2<sup>quinquies</sup> In deroga al capoverso 2<sup>quater</sup>, per il calcolo dell’indennità degli aventi diritto di cui all’articolo 2 capoverso 3<sup>quater</sup> è determinante il reddito dell’attività lucrativa soggetto all’AVS.[^38]
 
@@ -238,8 +238,8 @@ Sull’indennità devono essere pagati i contributi:
 [^16]: Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^17]: Introdotto dal n. I dell’O del 1° lug. 2020 (RU 2020 2729). Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 183).
 [^18]: RS 818.101.24
-[^19]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 ott. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563).
-[^20]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 ott. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563).
+[^19]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 dic. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^20]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 dic. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
 [^21]: RS 221.229.1
 [^22]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^23]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
@@ -248,8 +248,8 @@ Sull’indennità devono essere pagati i contributi:
 [^26]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^27]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^28]: RS 818.101.24
-[^29]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 ott. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563).
-[^30]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 ott. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563).
+[^29]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 dic. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^30]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 dic. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
 [^31]: RS 834.1
 [^32]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
 [^33]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
@@ -257,7 +257,7 @@ Sull’indennità devono essere pagati i contributi:
 [^35]: Introdotto dal n. I dell’O del 18 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 390).
 [^36]: RS 830.1
 [^37]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^38]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 ott. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563).
+[^38]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 dic. 2021 (RU 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
 [^39]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
 [^40]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 390).
 [^41]: RS 830.1
