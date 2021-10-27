@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-09-25"
-source: "https://www.lexfind.ch/tolv/209585/fr"
+version: "2021-10-28"
+source: "https://www.lexfind.ch/tolv/210285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 25.09.2021)
+du 04.11.2020 (état au 28.10.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
@@ -450,10 +450,7 @@ Art. 20d * Vaccination contre le COVID-19 en pharmacie *
 Les pharmaciens et pharmaciennes autorisés à administrer des vaccins sur la
 base de l'article 19, alinéa 2 de l'ordonnance du 24 octobre 2001 sur les activités professionnelles dans le secteur sanitaire (ordonnance sur la santé publique, OSP)1) sont habilités à et chargés de vacciner des personnes en bonne
 santé dès 16 ans contre le COVID-19 dans les pharmacies.
-2
 
-Ils peuvent déléguer l’administration du vaccin contre le COVID-19 à des assistants et assistantes en pharmacie placés sous leur surveillance et leur responsabilité, pour autant que ces personnes aient suivi une formation continue
-appropriée. *
 1)
 
 RSB 811.111
@@ -462,6 +459,12 @@ RSB 811.111
 
 10
 
+2
+
+Ils peuvent déléguer l’administration des vaccins contre le COVID-19 et
+contre la grippe saisonnière à des assistants et assistantes en pharmacie, ainsi
+qu'à du personnel soignant diplômé, placés sous leur surveillance et leur responsabilité, pour autant que ces personnes aient suivi une formation continue
+appropriée. *
 Art. 20d1 * Certificats COVID-19
 1
 La Direction de la santé, des affaires sociales et de l'intégration est l'autorité
@@ -499,6 +502,11 @@ légales et consulter les coordonnées pertinentes. *
 2
 
 Si les autorités communales constatent que des mesures de lutte contre l'épidémie de COVID-19 ne sont pas mises en œuvre ou pas respectées, elles rappellent les prescriptions en vigueur aux personnes concernées ou aux responsables et leur demandent de s'y conformer à brève échéance.
+
+11
+
+815.123
+
 3
 
 Si les mesures ne sont pas mises en œuvre correctement en temps utile malgré le rappel à l'ordre de la commune, celle-ci avertit la Police cantonale.
@@ -507,11 +515,6 @@ Déclaration
 1
 Les communes déclarent chaque semaine à la Police cantonale les contrôles
 effectués et les éventuelles contestations.
-
-11
-
-815.123
-
 2
 
 La Police cantonale transmet les déclarations des communes au secrétariat
@@ -536,14 +539,13 @@ Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 a
+b
 
 ordonnance du 9 juillet 2020 sur les mesures destinées à lutter contre
 l’épidémie de COVID-191),
 ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
 lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
 obligatoire)2).
-
-b
 
 Art. 27
 Abrogation d'un arrêté du Conseil-exécutif
@@ -554,8 +556,16 @@ Entrée en vigueur et durée de validité limitée
 1
 La présente ordonnance entre en vigueur le 5 novembre 2020 à 0h00.
 2
+1)
+2)
 
 …*
+RSB 815.123
+RSB 815.124
+
+815.123
+
+12
 
 2a
 
@@ -573,17 +583,7 @@ Les articles 3 à 5, 12a, 12b et 16d à 16h sont valables jusqu'au 24 janvier
 
 …*
 
-1)
-
-RSB 815.123
-RSB 815.124
-
-2)
-
-815.123
 2e
-
-12
 
 L'article 20c2 est valable jusqu'au 30 juin 2021. *
 
@@ -1554,6 +1554,7 @@ Décision
 15.09.2021
 22.09.2021
 22.09.2021
+27.10.2021
 
 815.123
 Entrée en vigueur
@@ -1563,6 +1564,7 @@ Entrée en vigueur
 13.09.2021
 25.09.2021
 25.09.2021
+28.10.2021
 
 Elément
 
@@ -1576,11 +1578,13 @@ Titre T2
 Art. T2-1
 Art. 16d al. 1
 Art. 16d al. 1b
+Art. 20d al. 2
 
 introduit
 modifié
 introduit
 introduit
+modifié
 modifié
 modifié
 
@@ -1590,6 +1594,7 @@ modifié
 21-071
 21-076
 21-076
+21-090
 
 815.123
 
@@ -2313,6 +2318,7 @@ Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d al. 2
+Art. 20d al. 2
 Art. 20d1
 Art. 22 al. 1
 Art. 23 al. 1
@@ -2342,7 +2348,6 @@ Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3a
 Art. 28 al. 3a
-Art. 28 al. 3a
 
 30.06.2021
 10.12.2020
@@ -2358,6 +2363,7 @@ Art. 28 al. 3a
 03.02.2021
 16.04.2021
 16.04.2021
+27.10.2021
 24.06.2021
 10.12.2020
 24.06.2021
@@ -2387,7 +2393,6 @@ Art. 28 al. 3a
 20.01.2021
 18.12.2020
 20.01.2021
-25.02.2021
 
 Entrée en vigueur
 01.08.2021
@@ -2404,6 +2409,7 @@ Entrée en vigueur
 10.02.2021
 19.04.2021
 19.04.2021
+28.10.2021
 26.06.2021
 11.12.2020
 26.06.2021
@@ -2433,7 +2439,6 @@ Entrée en vigueur
 21.01.2021
 19.12.2020
 21.01.2021
-01.03.2021
 
 Modification
 
@@ -2453,35 +2458,35 @@ introduit
 introduit
 titre modifié
 introduit
-introduit
-modifié
 modifié
 introduit
-abrogé
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
 modifié
 modifié
 introduit
 abrogé
-introduit
-modifié
 modifié
 modifié
 abrogé
 introduit
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
 modifié
 
 21-057
@@ -2498,6 +2503,7 @@ modifié
 21-010
 21-034
 21-034
+21-090
 21-054
 20-134
 21-054
@@ -2527,7 +2533,6 @@ modifié
 21-004
 20-138
 21-004
-21-015
 
 815.123
 
@@ -2539,11 +2544,13 @@ Décision
 
 Art. 28 al. 3a
 Art. 28 al. 3a
+Art. 28 al. 3a
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
 
+25.02.2021
 19.03.2021
 16.04.2021
 28.04.2021
@@ -2552,6 +2559,7 @@ Art. T2-1
 15.09.2021
 
 Entrée en vigueur
+01.03.2021
 22.03.2021
 19.04.2021
 01.05.2021
@@ -2564,12 +2572,14 @@ Modification
 Référence ROB
 
 modifié
+modifié
 abrogé
 introduit
 introduit
 introduit
 introduit
 
+21-015
 21-025
 21-034
 21-035
