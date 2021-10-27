@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.2"
 title: "Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im Kulturbereich"
 lang: "de"
-version: "2021-02-03"
-source: "https://www.lexfind.ch/tolv/202077/de"
+version: "2021-10-28"
+source: "https://www.lexfind.ch/tolv/210255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33095"
 format: "pdf"
 ---
@@ -15,14 +15,15 @@ format: "pdf"
 
 Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im
 Kulturbereich (EV Covid-19 Kultur)
-vom 25.11.2020 (Stand 03.02.2021)
+vom 25.11.2020 (Stand 28.10.2021)
 
 Der Regierungsrat des Kantons Bern,
-in Ausführung von Artikel 11 Absatz 3 des Bundesgesetzes vom 25. September
-2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur
-Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) 1) sowie Artikel 2 Buchstabe a, Artikel 5 Absatz 2 und Artikel 6 Absatz 3 der eidgenössischen Verordnung vom 14. Oktober 2020 über die Massnahmen im Kulturbereich gemäss
-Covid-19-Gesetz (Covid-19-Kulturverordnung)2) und gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung (KV)3) sowie Artikel 38 Absatz 3 Buchstabe e des
-kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG)4),
+in Ausführung von Artikel 11 Absatz 3 des Bundesgesetzes vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates
+zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) 1) sowie Artikel 2
+Buchstabe a, Artikel 5 Absatz 2 und Artikel 6 Absatz 3 der eidgenössischen
+Verordnung vom 14. Oktober 2020 über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung)2) und gestützt auf Artikel
+88 Absatz 3 der Kantonsverfassung (KV)3) sowie Artikel 38 Absatz 3 Buchstabe
+e des kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG) 4),
 auf Antrag der Bildungs- und Kulturdirektion,
 beschliesst:
 Art. 1
@@ -30,12 +31,8 @@ Gegenstand
 1
 Diese Verordnung regelt den Vollzug der folgenden Massnahmen nach der
 eidgenössischen Covid-19-Gesetzgebung im Kulturbereich: *
-a*
-b*
-
-Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende,
-Beiträge an Transformationsprojekte für Kulturunternehmen.
-
+a * Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende,
+b * Beiträge an Transformationsprojekte für Kulturunternehmen.
 Art. 2
 Erweiterung des Begriffs Kulturbereich
 1
@@ -71,13 +68,10 @@ Höhe der Ausfallentschädigungen *
 Die Ausfallentschädigungen nach Artikel 5 Absatz 2 Covid-19-Kulturverordnung decken höchstens 80 Prozent des finanziellen Schadens. *
 2
 
-a
-b
+Sie betragen höchstens *
 
-Sie betragen höchstens 500'000 Franken pro *
-Kulturunternehmen oder
-Kulturschaffende oder Kulturschaffenden.
-
+a * eine Million Franken pro Kulturunternehmen,
+b * 500'000 Franken pro Kulturschaffende oder Kulturschaffenden.
 Art. 4
 Verfahren und Zuständigkeiten
 1
@@ -169,7 +163,7 @@ Der Regierungsrat beschliesst abschliessend und separat über die ausserordentli
 Art. 9
 Inkrafttreten und Befristung
 1
-Diese Verordnung tritt am 1. Dezember 2020 in Kraft und gilt bis am 28. Fe bruar 2022.
+Diese Verordnung tritt am 1. Dezember 2020 in Kraft und gilt bis am 28. Februar 2022.
 
 423.411.2
 
@@ -179,6 +173,11 @@ Diese Verordnung tritt am 1. Dezember 2020 in Kraft und gilt bis am 28. Fe bruar
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
 Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+T1 Übergangsbestimmung der Änderung vom 27.10.2021 *
+Art. T1-1 *
+1
+Artikel 3 Absatz 2 Buchstabe a ist rückwirkend auf den 1. Dezember 2020 anwendbar.
 
 Bern, 25. November 2020
 
@@ -208,6 +207,11 @@ Beschluss
 03.02.2021
 03.02.2021
 03.02.2021
+27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
+27.10.2021
 
 Inkrafttreten
 01.12.2020
@@ -222,6 +226,11 @@ Inkrafttreten
 03.02.2021
 03.02.2021
 03.02.2021
+28.10.2021
+28.10.2021
+28.10.2021
+28.10.2021
+28.10.2021
 
 Element
 Erlass
@@ -236,6 +245,11 @@ Art. 3 Abs. 2
 Art. 4a
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, b
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -249,6 +263,11 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -264,6 +283,11 @@ BAG-Fundstelle
 21-009
 21-009
 21-009
+21-091
+21-091
+21-091
+21-091
+21-091
 
 423.411.2
 
@@ -280,9 +304,14 @@ Art. 3 Abs. 1
 Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
 Art. 3 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, b
 Art. 4a
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Titel T1
+Art. T1-1
 
 Beschluss
 25.11.2020
@@ -294,9 +323,14 @@ Beschluss
 03.02.2021
 03.02.2021
 03.02.2021
+27.10.2021
+27.10.2021
+27.10.2021
 03.02.2021
 03.02.2021
 03.02.2021
+27.10.2021
+27.10.2021
 
 Inkrafttreten
 01.12.2020
@@ -308,9 +342,14 @@ Inkrafttreten
 03.02.2021
 03.02.2021
 03.02.2021
+28.10.2021
+28.10.2021
+28.10.2021
 03.02.2021
 03.02.2021
 03.02.2021
+28.10.2021
+28.10.2021
 
 Änderung
 Erstfassung
@@ -322,8 +361,13 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -336,6 +380,11 @@ BAG-Fundstelle
 21-009
 21-009
 21-009
+21-091
+21-091
+21-091
 21-009
 21-009
 21-009
+21-091
+21-091
