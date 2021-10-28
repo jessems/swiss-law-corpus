@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento sulla viticoltura"
 lang: "it"
-version: "2020-06-26"
-source: "https://www.lexfind.ch/tolv/188822/it"
+version: "2021-10-29"
+source: "https://www.lexfind.ch/tolv/209978/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
 
 916.150
-
 Regolamento
 sulla viticoltura
 (dell’8 luglio 2015)
@@ -46,17 +45,17 @@ delle marche di garanzia «VITI», «Grappa controllata - Ticino» e «Acquavite
 4A complemento del presente regolamento, l’IVVT, oltre alle misure previste dalle norme federali e
 cantonali, può prevedere altre misure volte a garantire l’uso, la gestione e il controllo ottimali delle
 DOC, in particolare può:
-a. emanare direttive;
-b. fissare obblighi, restrizioni o vincoli sulle forme di produzione, smercio e annuncio;
-c. definire normative per l’uso di denominazioni e indicazioni geografiche particolari, termini
+a) emanare direttive;
+b) fissare obblighi, restrizioni o vincoli sulle forme di produzione, smercio e annuncio;
+c) definire normative per l’uso di denominazioni e indicazioni geografiche particolari, termini
 descrittivi o laudativi;
-d. prevedere controlli e analisi;
-e. istituire registri di produttori, fruitori, imbottigliatori e commercianti.
+d) prevedere controlli e analisi;
+e) istituire registri di produttori, fruitori, imbottigliatori e commercianti.
 Definizioni
-1Per viticoltore si intende il gestore dei vigneti ai sensi dell’art. 2 dell’Ordinanza sulla
+1Per viticoltore si intende il gestore dei vigneti ai sensi dell’art. 2 dell’ordinanza sulla
 Art. 3
 terminologia agricola e sul riconoscimento delle forme di azienda del 7 dicembre 1998.
-2Sono considerate superfici viticole ai sensi dell’art. 1 dell’Ordinanza sul vino anche le superfici
+2Sono considerate superfici viticole ai sensi dell’art. 1 dell’ordinanza sul vino anche le superfici
 coltivate tradizionalmente in modo estensivo che raggiungono una densità di impianto di almeno 1’000
 ceppi per ettaro.
 TITOLO II
@@ -65,8 +64,9 @@ Capitolo primo
 Impianto vigneti
 Nuovo impianto
 Art. 4
-Per nuovo impianto, oltre a quanto previsto dall’Ordinanza sul vino, si intende:
+Per nuovo impianto, oltre a quanto previsto dall’ordinanza sul vino, si intende:
 a) l’ampliamento di superfici vitate esistenti;
+
 1
 
 Ingresso modificato dal R 24.6.2020; in vigore dal 26.6.2020 - BU 2020, 213.
@@ -81,7 +81,7 @@ presente regolamento.
 Vigneti per il fabbisogno personale
 1Chi intende piantare un vigneto il cui prodotto è destinato unicamente all’uso famigliare
 Art. 5
-nell’ambito dell’applicazione dell’art. 2 cpv. 4 dell’Ordinanza sul vino, è tenuto ad annunciare l’inizio
+nell’ambito dell’applicazione dell’art. 2 cpv. 4 dell’ordinanza sul vino, è tenuto ad annunciare l’inizio
 dei lavori alla Sezione con almeno 30 giorni di anticipo.
 2L’annuncio alla Sezione non esonera gli interessati dal richiedere se del caso le necessarie licenze
 edilizie.
@@ -119,7 +119,7 @@ Ammissione alla produzione commerciale di vino
 Art. 9
 L’uva prodotta sui vigneti piantati ai sensi dell’art. 5 può essere destinata alla produzione
 di vino commerciale solo previa autorizzazione della Sezione sulla base dei disposti dell’art. 2 cpv. 2
-dell’Ordinanza sul vino.
+dell’ordinanza sul vino.
 Capitolo secondo
 Catasto viticolo
 Catasto viticolo
@@ -144,11 +144,11 @@ necessari al rilascio dei certificati di produzione vanno comunicate immediatame
 4Chi pianta, ricostituisce o sovrainnesta ceppi di vite tiene a disposizione dell’autorità, per almeno sei
 anni, la documentazione che riguarda queste operazioni, nonché la documentazione riguardante
 l’origine del materiale vegetale utilizzato, segnatamente:
-a) nome e indirizzo presso chi è stato acquistato il materiale vegetale,
-b) numero delle barbatelle per varietà, relativo clone e nome del portainnesto,
-c) eventuale copia del passaporto fitosanitario,
-d) eventuali trattamenti termici a cui è stato sottoposto il materiale vegetale,
-e) dati dei fondi dov’è stato messo a dimora il materiale vegetale e corrispondente numero e varietà,
+a) nome e indirizzo presso chi è stato acquistato il materiale vegetale;
+b) numero delle barbatelle per varietà, relativo clone e nome del portainnesto;
+c) eventuale copia del passaporto fitosanitario;
+d) eventuali trattamenti termici a cui è stato sottoposto il materiale vegetale;
+e) dati dei fondi dov’è stato messo a dimora il materiale vegetale e corrispondente numero e varietà;
 f) coltura precedente l’impianto.
 TITOLO III
 Produzione
@@ -187,8 +187,8 @@ il peso dell’uva.
 3Il viticoltore è tenuto a notificare immediatamente e in forma scritta alla Sezione, conformemente al
 cpv. 4, tutti i dati relativi alle partite di uva elaborate o cedute per essere elaborate al di fuori del
 territorio del Cantone Ticino o della Mesolcina.
-4In conformità a quanto indicato nel certificato di produzione, oltre a quanto previsto dall’Ordinanza
-sul vino, l’attestato di controllo riporta i seguenti dati:
+4In conformità a quanto indicato nel certificato di produzione, oltre a quanto previsto dall’ordinanza sul
+vino, l’attestato di controllo riporta i seguenti dati:
 a) numero del certificato di produzione;
 b) nome e domicilio del viticoltore, nonché corrispondente numero se richiesto nei moduli;
 c) nome del vinificatore (persona o ditta che trasforma l’uva) rispettivamente anche il nome della
@@ -215,8 +215,8 @@ k) limitatamente ai moduli cartacei messi a disposizione dalla Sezione si richie
 2. la firma della persona responsabile incaricata dal vinificatore;
 3. eventualmente la firma del viticoltore o di un suo rappresentante.
 5I dati degli attestati di controllo devono giungere alla Sezione:
-a) entro 4 giorni dall’emissione se emessi sui moduli cartacei messi a disposizione della Sezione,
-b) giornalmente se registrati nel sistema elettronico implementato dalla Sezione,
+a) entro 4 giorni dall’emissione se emessi sui moduli cartacei messi a disposizione della Sezione;
+b) giornalmente se registrati nel sistema elettronico implementato dalla Sezione;
 c) immediatamente a fine vendemmia, ma in ogni caso non oltre il 30 ottobre, se trasmessi in modo
 elettronico sotto forma di pacchetti di dati secondo le direttive della Sezione e previa
 autorizzazione della stessa.
@@ -270,9 +270,9 @@ autorizzazione o illecitamente non possono essere messi in commercio.
 
 916.150
 3Il prodotto ottenuto da uva trasformata senza l’emissione e trasmissione tempestiva del relativo
+attestato di controllo della vendemmia è da ritenersi come privo di tracciabilità ai sensi della legge
+federale sulle derrate alimentari e gli oggetti d’uso del 20 giugno 2014.2
 
-attestato di controllo e/o della relativa dichiarazione della vendemmia è da ritenersi come privo di
-tracciabilità ai sensi della legge federale sulle derrate alimentari e gli oggetti d’uso del 9 ottobre 1992.
 Documentazione
 Art. 18
 Chi produce e commercia prodotti viti-vinicoli tiene una documentazione chiara e ordinata
@@ -284,7 +284,7 @@ Uso di termini DOC
 Art. 19
 Qualsiasi riferimento a aree geografiche e indicazioni geografiche di località o quelle riferite
 a parti del Cantone sono riservate ai vini a Denominazione di Origine Controllata di cui all’art. 21
-dell’Ordinanza sul vino.
+dell’ordinanza sul vino.
 Denominazione di origine controllata
 1I termini DOC possono essere utilizzati solo nei seguenti modi:
 Art. 20
@@ -311,13 +311,13 @@ ottenuti da uve prodotte sui territori del Cantone Ticino e della Mesolcina.
 Cantone Ticino e della Mesolcina e vinificati in Mesolcina, a condizione che:
 a) siano rispettate le norme previste dal presente regolamento e dal regolamento sull’agricoltura;
 b) i vinificatori interessati si sottopongano ai controlli dell’organo federale di controllo del commercio
-di vino di cui all’art. 36 dell’Ordinanza sul vino, dal momento in cui viene iniziata la produzione di
+di vino di cui all’art. 36 dell’ordinanza sul vino, dal momento in cui viene iniziata la produzione di
 questi vini DOC e fintanto che ve ne sono in giacenza.
 3Per vinificazione di cui ai cpv. 1 e 2 si intendono i processi che vanno dalla pigiatura alle
 fermentazioni, siano esse la sola fermentazione alcolica che la fermentazione alcolica completata con
-quella malolattica.2
+quella malolattica.3
 Vitigni
-Art. 233 Sono vini DOC solo quelli prodotti con uve dei seguenti vitigni:
+Art. 234 Sono vini DOC solo quelli prodotti con uve dei seguenti vitigni:
 a) per le uve rosse: la Bondola, il Cabernet Franc, il Cabernet Sauvignon, il Carminoir, il Diolinoir, il
 Divico, la Galotta, il Gamaret, il Garanoir, il Marselan, il Merlot, il Petit Verdot, il Pinot Nero e la
 Syrah;
@@ -325,11 +325,12 @@ b) per le uve bianche: lo Chardonnay, lo Chasselas, il Doral, lo Johanniter, il 
 Thurgau, il Pinot Bianco, il Pinot Grigio, il Sauvignon Bianco, il Sauvignon Grigio, il Semillon e il
 Viognier.
 Metodi di coltivazione
+Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
+4 Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
 2
 3
 
-Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
-Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
 5
 
 916.150
@@ -338,7 +339,7 @@ I procedimenti di coltura devono essere quelli tradizionali della zona e comunqu
 conferire alle uve e ai vini le specifiche caratteristiche di qualità e tipicità. Sono pertanto considerati
 idonei quelli raccomandati dalle stazioni federali di ricerche agronomiche (Agroscope) e dagli
 organismi incaricati della consulenza viticola, segnatamente Agridea e l’Ufficio della consulenza
-agricola della Sezione dell’Agricoltura.
+agricola della Sezione dell’agricoltura.
 Tenori naturali minimi in zucchero
 Art. 25
 Le uve destinate alla produzione di vini DOC devono avere i seguenti tenori naturali minimi
@@ -359,18 +360,18 @@ Art. 26
 Le rese massime per unità di superficie (limiti di produzione) per le uve destinate alla
 produzione di vini DOC sono fissate in conformità all’art. 11.
 Tecniche di vinificazione
-1I procedimenti di vinificazione sono disciplinati dalle disposizioni dell’Ordinanza del DFI
+1I procedimenti di vinificazione sono disciplinati dalle disposizioni dell’ordinanza del DFI
 Art. 27
-sulle bevande alcoliche del 29 novembre 2013 e dal Codice delle buone pratiche enologiche svizzere.
-2L’aumento del tenore alcolico è ammesso fino a un arricchimento massimo di 2,5% vol., purché non
-venga superato il tenore alcolico totale di 15% vol.
+sulle bevande del 16 dicembre 2016 e dal Codice delle buone pratiche enologiche svizzere.5
+2L’aumento del tenore alcolico è ammesso fino a un arricchimento massimo di 2,5% vol., purché
+non venga superato il tenore alcolico totale di 15% vol.
 3Il taglio mediante vini di uguale colore e della medesima categoria è ammesso nei limiti previsti
-dall’ordinanza del DFI sulle bevande alcoliche del 29 novembre 2013. Il taglio con vini provenienti
-da fuori cantone non è ammesso. L’aumento di volume, entro il limite massimo dell’8%, ottenuto
-con arricchimento mediante l’aggiunta di mosto d’uva concentrato (rettificato o non rettificato) è
-computato nel limite di taglio.4
+dall’ordinanza del DFI sulle bevande del 16 dicembre 2016. Il taglio con vini provenienti da fuori
+cantone non è ammesso. L’aumento di volume, entro il limite massimo dell’8%, ottenuto con
+arricchimento mediante l’aggiunta di mosto d’uva concentrato (rettificato o non rettificato) è
+computato nel limite di taglio.6
 4L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) di rovere destinati
-all’aromatizzazione dei vini non è ammessa.5
+all’aromatizzazione dei vini non è ammessa.7
 5I vini DOC, oltre ai vitigni citati all’art. 23, possono contenere fino ad un 10% di qualsiasi vitigno a
 condizione che:
 a) il vitigno figuri nella «Lista internazionale delle varietà di vite» pubblicata dall’Organizzazione
@@ -384,10 +385,29 @@ e) il loro uso a tale scopo sia stato notificato nelle dichiarazioni della vende
 f) non figurino nell’allegato n. 1 al presente regolamento.
 6I vitigni complementari di cui al cpv. 5 non possono essere indicati sulle etichette.
 7I vini spumanti possono essere vini DOC anche qualora la fase di spumantizzazione sia eseguita al
-di fuori delle zone di produzione di cui all’art. 22, purché essa avvenga all’interno dei confini nazionali.6
+di fuori delle zone di produzione di cui all’art. 22, purché essa avvenga all’interno dei confini nazionali.8
 8L’edulcorazione dei vini DOC è autorizzata fino ad un massimo di 8 g/l. di zucchero, unicamente
-con mosto d’uva concentrato e mosto d’uva concentrato e rettificato.7
+con mosto d’uva concentrato e mosto d’uva concentrato e rettificato.9
+9I vini dolci naturali ottenuti con l’appassimento in vigna, con l’appassimento in cassetta, la
+crioestrazione o bloccando la fermentazione possono essere DOC.10
+10I vini liquorosi detti anche fortificati, ottenuti con aggiunta di alcool, acquavite di vino, grappa o
+mosto concentrato, possono essere DOC. L’alcool utilizzato per bloccare la fermentazione deve
+essere unicamente di provenienza svizzera.11
 Analisi e esame organolettico
+Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310; precedente modifica: BU
+2020, 213.
+7 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
+8 Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
+9 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
+10 Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+11 Cpv. introdotto dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+5
+6
+
+6
+
+916.150
 1L’esame organolettico dei vini è effettuato dall’IVVT.
 Art. 28
 2I produttori sono tenuti a mettere a disposizione gratuitamente campioni di vini DOC per le analisi e
@@ -395,19 +415,7 @@ l’esame organolettico.
 3L’IVVT procede per sondaggio all’esame organolettico e ordina, se del caso, le analisi dei vini DOC.
 Di regola i vini di ogni azienda o ragione sociale sono sottoposti a degustazione a intervalli da due a
 tre anni.
-
-Cpv. modificato dal R 24.6.2020; in vigore dal 26.6.2020 - BU 2020, 213.
-Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
-6 Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
-7 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
-4
-5
-
-6
-
-916.150
 4Sulla base dell’esame organolettico e delle analisi l’IVVT revoca il diritto all’uso della DOC per i vini
-
 non conformi ai criteri richiesti. Per i vini prodotti in Mesolcina, trasmette la proposta di revoca alle
 competenti autorità del Cantone dei Grigioni affinché queste emanino la relativa decisione.
 5I lotti di vino che non superano le prove di degustazione saranno segnalati al Dipartimento e al
@@ -415,6 +423,7 @@ Laboratorio cantonale, rispettivamente alle competenti autorità del Cantone dei
 prodotti in Mesolcina.
 6La mancata messa a disposizione dei campioni di vino DOC entro i termini imposti, può comportare
 la revoca immediata del diritto all’uso della DOC per i vini in causa.
+
 Indicazione geografica di località
 1Le denominazioni di cui all’art. 20 possono essere completate con indicazioni geografiche
 Art. 29
@@ -431,7 +440,7 @@ circoscritti, possono essere citate sull’etichetta solo se i vini sono ottenut
 loro immediate vicinanze o dalle relative pendici in caso di colli, cime, monti e simili.
 4I nomi dei perimetri per i quali esistono nomi identici di altri perimetri devono essere completati dal
 nome del Comune in cui si trovano.
-5Le frazioni ufficiali, i nomi iscritti a RF e quelli dei perimetri di cui al cpv. 1) lett. b) e c) possono essere
+5Le frazioni ufficiali, i nomi iscritti a RF e quelli dei perimetri di cui al cpv. 1 lett. b) e c) possono essere
 usati solo se indicati nei certificati di produzione e negli attestati di controllo della vendemmia.
 6Se il nome o la ragione sociale comprendono, in tutto o in parte, termini riservati ai vini DOC che
 possono creare confusione con essi, è fatto obbligo per l’indicazione dei primi di utilizzare caratteri di
@@ -441,8 +450,8 @@ autorizzate le indicazioni geografiche di località previste dal cpv. 1.
 8Le etichette dei vini che fanno uso delle denominazioni di cui all’art. 20, prodotti al di fuori dal territorio
 del Cantone Ticino con meno del 90% di uve ticinesi, non possono essere completate con altre
 indicazioni o riferimenti geografici.
-9Le indicazione geografica di località, i termini laudativi e le specificazioni quali superiore, crus, grand
-crus e simili sono riservate ai vini DOC.
+9Le indicazioni geografiche di località, i termini laudativi e le specificazioni quali superiore, crus,
+grand crus e simili sono riservate ai vini DOC.12
 Registro delle indicazioni geografiche di località
 1L’IVVT tiene il registro delle indicazioni geografiche di località, nel quale devono essere
 Art. 30
@@ -460,22 +469,24 @@ la superficie vitata totale relativa alle indicazioni è superiore a 0,5 ha.
 perimetro e definendo, tramite un piano catastale e i relativi dati, la zona interessata.
 3I nomi dei perimetri così definiti possono essere usati unicamente per i vini ottenuti da uve prodotte
 all’interno degli stessi.
+12
+
+Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
+7
+
+916.150
 4Non sono ammessi nomi di fantasia che richiamano quelli di perimetri ufficiali, né il termine «Castello»
+
 per luoghi che non hanno relazione storica e/o geografica con un simile manufatto.
 5I perimetri delle indicazioni di località indicati all’art. 29 cpv. 1 lett. b) che fanno riferimento a un
+
 termine geografico possono includere anche particelle non contigue, purché siano incluse nella zona
 geografica menzionata.
 6Quanto previsto al cpv. 5 non è ammesso per il termine «Castello», il cui perimetro deve essere
 chiuso.
-
-7
-
-916.150
 7I perimetri delle indicazioni di località indicati all’art. 29 cpv. 1 lett. b) senza riferimento a un termine
-
 geografico devono avere caratteristiche uniformi e costituire un’unità omogenea.
 8Al richiedente l’IVVT fattura una tassa fissa di fr. 250.– più i relativi costi di pubblicazione.
-
 Specificazione «Castello»
 Art. 32
 Il termine «Castello» può essere usato solo per i vini ottenuti da uve prodotte su fondi il cui
@@ -484,7 +495,7 @@ termine in un perimetro di cui all’art. 30.
 Specificazione «Riserva»
 1I vini DOC possono portare in etichetta la specificazione «Riserva» solo se rispettano i
 Art. 33
-criteri fissati nell’allegato 1 dell’Ordinanza sul vino relativo ai «Termini vinicoli specifici».
+criteri fissati nell’allegato 1 dell’ordinanza sul vino relativo ai «Termini vinicoli specifici».
 2La specificazione «Riserva» può essere completata con indicazioni geografiche di località di cui
 all’articolo 29, la ragione sociale del produttore, o marchi individuali o collettivi, purché non abbiano
 significato laudativo e non siano tali da trarre in inganno il consumatore.
@@ -526,16 +537,16 @@ previsto dall’art. 35.
 Controllo
 1L’IVVT esercita i controlli che gli sono attribuiti dal regolamento sull’agricoltura e
 Art. 37
-nell’ambito dell’applicazione del presente Regolamento e segnala eventuali irregolarità al Laboratorio
+nell’ambito dell’applicazione del presente regolamento e segnala eventuali irregolarità al Laboratorio
+8
+
+916.150
 cantonale o alle competenti autorità del Cantone dei Grigioni, al Controllo svizzero del commercio dei
 vini e alla Sezione dell’agricoltura, per i provvedimenti di loro competenza.
 2Su richiesta, i vinificatori che fanno uso delle DOC di cui all’art. 20 devono garantire libero accesso
 ai locali di vinificazione e stoccaggio, nonché fornire tutta la documentazione riguardante questi vini
 agli organi di controllo dell’IVVT.
 Capitolo terzo
-8
-
-916.150
 Vini ad Indicazione Geografica Tipica - IGT
 Denominazione tradizionale «Nostrano»
 Art. 38
@@ -567,13 +578,13 @@ Vigneti impiantati illecitamente
 Art. 42
 La Sezione ordina l’estirpazione delle viti piantate illecitamente e, in casi di inottemperanza
 dell’ordine entro 12 mesi dalla sua notificazione, applica l’esecuzione forzata mediante esecuzione
-d’ufficio a spese dell’obbligato, ai sensi dell’art. 56 della legge sulla procedura amministrativa
-(LPAmm) del 24 settembre 2013.
+d’ufficio a spese dell’obbligato, ai sensi dell’art. 56 della legge sulla procedura amministrativa del 24
+settembre 2013 (LPAmm).
 Capitolo terzo
 Disposizioni penali
 Contravvenzioni
 Art. 43
-Le multe per le contravvenzioni al presente Regolamento sono inflitte dalla Sezione.
+Le multe per le contravvenzioni al presente regolamento sono inflitte dalla Sezione.
 TITOLO VI
 Disposizioni finali
 Capitolo primo
@@ -584,17 +595,18 @@ Art. 44
 dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
 2La Sezione può delegare le rilevazioni di dati sul settore viti-vinicolo giusta l’art. 10 ai Comuni o a altri
 enti, nella misura in cui la protezione dei dati sia garantita.
-3La Sezione è autorizzata a trasmettere all’IVVT e all’Organo di controllo di controllo di cui all’art. 36
-dell’Ordinanza sul vino i dati necessari allo svolgimento dei propri compiti.
+3La Sezione è autorizzata a trasmettere all’IVVT e all’Organo di controllo di cui all’art. 36 dell’ordinanza
+sul vino i dati necessari allo svolgimento dei propri compiti.
+9
+
+916.150
+
 Obbligo di informare
 Art. 45
 Viticoltori, vinificatori e commercianti di uva e di prodotti vitivinicoli sono tenuti a fornire alle
 autorità e agli organi competenti all’applicazione del regolamento tutte le informazioni necessarie, a
 presentare i documenti giustificativi e a permettere l’accesso agli edifici e alle superfici e l’esame dei
 libri contabili e della corrispondenza come pure il prelievo di campioni.
-9
-
-916.150
 Direttive e istruzioni
 1Le autorità e gli organi competenti all’applicazione del presente regolamento emanano
 Art. 46
@@ -641,16 +653,24 @@ Il termine DOC «Rosso - Bianco - Rosato Ticinese» può essere usato fino ad es
 delle etichette disponibili, ma non oltre alla produzione dell’annata 2016.
 Abrogazione
 Art. 50
-Con l’entrata in vigore del presente Regolamento sono abrogati:
-a) Regolamento concernente l’attribuzione della denominazione di origine controllata ai vini ticinesi
+Con l’entrata in vigore del presente regolamento sono abrogati:
+a) il regolamento concernente l’attribuzione della denominazione di origine controllata ai vini ticinesi
 del 23 novembre 2004;
-b) gli articoli 2, 3, da 46 a 64, 108 cpv. 4, 109, 120 cpv. 3, 4 e 5, 121, 125 del Regolamento
+b) gli articoli 2, 3, da 46 a 64, 108 cpv. 4, 109, 120 cpv. 3, 4 e 5, 121, 125 del regolamento
 sull’agricoltura del 23 dicembre 2003.
 Entrata in vigore
 Art. 51
 Questo regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale delle
-leggi e degli atti esecutivi ed entra in vigore immediatamente.8
+leggi e degli atti esecutivi ed entra in vigore immediatamente.13
 Pubblicato nel BU 2015, 410.
+13
+
+10
+
+Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
+
+916.150
+
 Allegato 1
 I seguenti vitigni non possono essere usati per il taglio di cui all’art. 27 cpv. 5:
 Categoria e Vitigno
@@ -660,55 +680,47 @@ BIANCHE EUROPEE NON DEFINITE IIA
 BIANCHE EUROPEE NON DEFINITE IIB
 2B
 BIANCHE IBRIDI / PD (AMERICANE)
-8
-
-10
-
-Entrata in vigore: 10 luglio 2015 - BU 2015, 410.
-
-916.150
 2B
-2B
-2B
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-2R
-3B
-3R
-
 LILLA
+2B
 MOSCATO BRISTALER
+2B
 NOAH
+2R
 ALPHONSE LAVALLE
+2R
 BACO NOIR
+2R
 CHANCELLOR
+2R
 CLINTON
+2R
 DE CHAUNAC (SEIBEL 9549)
+2R
 ESTHER
+2R
 ISABELLA
+2R
 KATAWBA
+2R
 LEON MILLOT
+2R
 MAGLIASINA
+2R
 MOSCATO BLU O MOSCATO GARNIER
+2R
 ROSSE EUROPEE NON DEFINITE IIA
+2R
 ROSSE EUROPEE NON DEFINITE IIB
+2R
 ROSSE IBRIDI / PD (AMERICANE)
+2R
 SEIBEL
+2R
 SEIBEL 5455 (PLANTET)
+3B
 BIANCA DA TERZA
+3R
 ROSSA DA TERZA
 
 11
