@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2021-06-28"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/2989/show_as_json"
+version: "2021-10-30"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/3080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Grossratsbeschluss über den kantonalen Richtplan
 
-Vom 20.09.2011 (Stand 28.06.2021)
+Vom 20.09.2011 (Stand 30.10.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -64,7 +64,7 @@ Veröffentlichung: 16. Dezember 2011
 # Anhänge
 
 - [Anhang 01: Richtplan-Änderungen](#)
-- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/28152)
+- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/29148)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -112,6 +112,8 @@ Veröffentlichung: 16. Dezember 2011
 | 15.09.2020 | 28.12.2020 | Anhang 1 | Inhalt geändert | 2020/15-11 |
 | 10.11.2020 | 30.04.2021 | Anhang 1 | Inhalt geändert | 2021/04-04 |
 | 04.05.2021 | 28.06.2021 | Anhang 1 | Inhalt geändert | 2021/07-05 |
+| 24.08.2021 | 30.10.2021 | Anhang 1 | Inhalt geändert | 2021/12-22 |
+| 24.08.2021 | 30.10.2021 | Anhang 1 | Inhalt geändert | 2021/12-23 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -159,5 +161,7 @@ Veröffentlichung: 16. Dezember 2011
 | Anhang 1 | 15.09.2020 | 28.12.2020 | Inhalt geändert | 2020/15-11 |
 | Anhang 1 | 10.11.2020 | 30.04.2021 | Inhalt geändert | 2021/04-04 |
 | Anhang 1 | 04.05.2021 | 28.06.2021 | Inhalt geändert | 2021/07-05 |
+| Anhang 1 | 24.08.2021 | 30.10.2021 | Inhalt geändert | 2021/12-22 |
+| Anhang 1 | 24.08.2021 | 30.10.2021 | Inhalt geändert | 2021/12-23 |
 
 [^1]: SAR 713.100
