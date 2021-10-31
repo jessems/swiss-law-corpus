@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.450"
 title: "Verordnung über die Schätzung von Grundstücken"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.450/versions/1709/show_as_json"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.450/versions/1958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/805"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Schätzung von Grundstücken
 
-vom 26.02.2007 (Stand 01.01.2020)
+vom 26.02.2007 (Stand 01.11.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -94,7 +94,7 @@ beschliesst:
 - a) für neu errichtete Grundstücke;
 - b) auf Verlangen des Grundeigentümers;
 - c) auf Begehren der kantonalen Steuerverwaltung;
-- d) auf Veranlassung des Grundbuchamtes;
+- d) \* auf Veranlassung der für das Grundbuch zuständigen Stelle;
 - e) auf Begehren der Perimeterschätzungskommissionen;
 - f) auf Begehren der Bodenrechtskommission.
 
@@ -118,7 +118,7 @@ beschliesst:
 
 <sup>2</sup> Der kantonalen Steuerverwaltung ist eine Kopie des Schätzungsprotokolls zu übermitteln.
 
-<sup>3</sup> Die Grundbuchämter werden vom Ergebnis der Schätzung in Kenntnis gesetzt, sobald diese in Rechtskraft erwachsen ist.
+<sup>3</sup> Die für das Grundbuch zuständigen Stellen werden vom Ergebnis der Schätzung in Kenntnis gesetzt, sobald diese in Rechtskraft erwachsen ist. \*
 
 ###### Art. 11 Rechtsmittellegitimation der Steuerverwaltung
 
@@ -151,6 +151,8 @@ cGS -
 | 01.12.2014 | 01.12.2014 | Art. 4 Abs. 1 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 5 | geändert | - |
 | 24.06.2019 | 01.01.2020 | Art. 12 | aufgehoben | 2019-18 |
+| 25.10.2021 | 01.11.2021 | Art. 7 Abs. 1, d) | geändert | 2021-35 |
+| 25.10.2021 | 01.11.2021 | Art. 10 Abs. 3 | geändert | 2021-35 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -160,6 +162,8 @@ cGS -
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 4 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 5 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 7 Abs. 1, d) | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
+| Art. 10 Abs. 3 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
 | Art. 12 | 24.06.2019 | 01.01.2020 | aufgehoben | 2019-18 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
