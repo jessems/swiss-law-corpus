@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193124/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
@@ -134,7 +134,7 @@ Beilagen als Teil des Geschäftsberichtes.
 Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets des
 laufenden Jahres erforderlichen Korrekturmassnahmen.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 3
 
@@ -227,7 +227,7 @@ in ihrem Zuständigkeitsbereich, koordinieren die diesbezüglichen staatlichen T
 und arbeiten mit den weiteren zuständigen Stellen zusammen. Sie
 betreiben die erforderlichen Informationssysteme.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 5
 
@@ -313,7 +313,7 @@ Kantonsrungen abgibt, erfordern einen vorgängigen Beschluss des Regierungs- der
 regierungen
 rates.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 7
 
@@ -401,7 +401,7 @@ eine andere Geschäftsart fallen.
 2 Der Regierungsrat beschliesst über sie ohne Einzelberatung
 gesamthaft durch Aufruf der entsprechenden Traktandenliste.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 9
 
@@ -486,7 +486,7 @@ nen und die Staatskanzlei beachten diese bei der Antragstellung.
 2 Bei Geschäften von erheblicher politischer oder finanzieller Tragweite äussert sich der Antrag begründet zur Übereinstimmung mit den
 Richtlinien der Regierungspolitik. Vorbehalten bleiben zusätzliche Abklärungen der Finanzdirektion gemäss Finanzcontrollingverordnung.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 11
 
@@ -580,7 +580,7 @@ Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
 begründen.
 2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 13
 
@@ -659,7 +659,7 @@ weitere Aufgaben gemäss dieser Verordnung.
 § 54. Ist die Staatsschreiberin oder der Staatsschreiber und die AusserStellvertreterin oder der Stellvertreter an der Amtsausübung verhin- ordentliche
 dert, bezeichnet die Regierungspräsidentin oder der Regierungspräsi- Stellvertretung
 dent eine ausserordentliche Stellvertretung.
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 15
 
@@ -756,7 +756,7 @@ der Direktion und ist insoweit gegenüber den Amtsleitungen weisungsbefugt.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
 Generalsekretärin oder den Generalsekretär im Einzelfall mit weiteren Stellvertretungsaufgaben nach aussen beauftragen.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 17
 
@@ -849,7 +849,7 @@ Massnahmen.
 2 Die GSK tauscht Informationen über Geschäfte von wesentlicher
 politischer oder finanzieller Bedeutung sowie mit direktionsübergreifendem Charakter aus, koordiniert soweit erforderlich die Geschäftsund Terminplanung und berät Anliegen und Geschäfte, die ihre Mitglieder einbringen.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 19
 
@@ -927,22 +927,46 @@ den Informationsbeauftragten der Direktionen zusammen und wird Informationsvon d
 2 Sie koordiniert die Kommunikationsbelange des Regierungsrates
 mit denjenigen der Direktionen und der Staatskanzlei.
 3 Sie betreibt ein Monitoring für das kantonale Intranet.
-§ 76.43
+§ 75 a.58 1 Die Konferenz der Leiterinnen und Leiter Human Re- Konferenz der
+sources (HRK) wird von der Vorsteherin oder dem Vorsteher der Finanz- Leiterinnen
+direktion geleitet und setzt sich aus folgenden Mitgliedern zusammen: und Leiter HR
+a. Zusammena. der Chefin oder dem Chef des Personalamtes,
+setzung
+b. den Leiterinnen und Leitern Human Resources (HR) der Direktionen und der Staatskanzlei.
+2 Die Mitglieder können sich vertreten lassen. Es können weitere
+Personen zu den Sitzungen beigezogen werden.
+3 Die HRK kann zur Vorbereitung ihrer Geschäfte Ausschüsse bilden.
 
-4. Teil: Aufsicht über die Bezirksverwaltung und die Gemeinden45
-§ 76 a.45 Die Direktion der Justiz und des Innern übt die Aufsicht Aufsicht über
-über die administrative und organisatorische Führung der Bezirksver- die Bezirksverwaltung
-waltung aus. Sie kann der Bezirksverwaltung Weisungen erteilen.
-
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 21
 
 172.11
-Aufsicht über
-die Gemeinden
+b. Aufgaben
 
 VOG RR
+
+§ 76.43, 58 Die HRK unterstützt den Regierungsrat und die Finanzdirektion bei der Erfüllung ihrer Aufgaben im Personalwesen, insbesondere durch:
+a. Erarbeitung der Grundlagen der Personalpolitik und Entwicklung
+der Personalstrategie,
+b. Erarbeitung von Stellungnahmen und Empfehlungen zu strategischen
+Personalthemen sowie zu diesbezüglichen parlamentarischen Vorstössen und Initiativen,
+c. Erarbeitung von Standards und einheitlichen Personalprozessen,
+d. Vorbereitung, Steuerung und Durchführung von direktionsübergreifenden Personalprojekten,
+e. Sicherstellung einer angemessenen Kommunikation,
+f. Koordination der direktionsübergreifenden Personalgremien,
+g. Bearbeitung von besonderen Aufträgen des Regierungsrates und
+der Finanzdirektion.
+
+4. Teil: Aufsicht über die Bezirksverwaltung und die Gemeinden45
+Aufsicht über
+die Bezirksverwaltung
+
+§ 76 a.45 Die Direktion der Justiz und des Innern übt die Aufsicht
+über die administrative und organisatorische Führung der Bezirksverwaltung aus. Sie kann der Bezirksverwaltung Weisungen erteilen.
+
+Aufsicht über
+die Gemeinden
 
 § 76 b.45 1 Die Direktion der Justiz und des Innern übt die allgemeine Aufsicht über die Gemeinden aus, soweit diese dem Regierungsrat zusteht.
 2 Sie legt in einer Verwaltungsverordnung fest:
@@ -950,6 +974,12 @@ a. die Mittel der allgemeinen Aufsicht,
 b. die Aufgabenteilung und den Informationsaustausch zwischen den
 Bezirksräten und dem Gemeindeamt.
 3 Die Verwaltungsverordnung bedarf der Genehmigung des Regierungsrates.
+
+22
+
+VOG RR
+
+172.11
 
 5.46 Teil: Schlussbestimmung
 § 77. Diese Verordnung tritt am 1. September 2007 in Kraft.
@@ -982,17 +1012,7 @@ seit 1. August 2011.
 seit 1. August 2011.
 15 Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In
 Kraft seit 1. August 2011.
-2
-
-22
-
-VOG RR
-
-172.11
-
-16
-
-Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+16 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. August 2011.
 17 Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. Januar 2012.
@@ -1004,7 +1024,18 @@ In Kraft seit 1. Januar 2012.
 Kraft seit 1. November 2012.
 21 Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
 seit 1. Januar 2013.
-22 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+2
+
+1. 1. 22 - 115
+
+23
+
+172.11
+22
+
+VOG RR
+
+Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
 seit 1. Januar 2013.
 23 Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
 Kraft seit 1. Januar 2013.
@@ -1035,17 +1066,7 @@ Kraft seit 1. November 2017.
 36 Nummerierung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-0901). In Kraft seit 1. November 2017.
 37 Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In
 Kraft seit 1. Januar 2018.
-
-1. 1. 21 - 111
-
-23
-
-172.11
-38
-
-VOG RR
-
-Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In
+38 Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In
 Kraft seit 1. Januar 2018.
 39 Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In
 Kraft seit 1. Januar 2018.
@@ -1057,7 +1078,16 @@ Kraft seit 1. Juni 2018.
 Kraft seit 1. Juli 2018.
 43 Aufgehoben durch RRB vom 25. April 2018 (OS 73, 191; ABl 2018-05-18). In
 Kraft seit 1. Juli 2018.
-44 Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft
+
+24
+
+VOG RR
+
+172.11
+
+44
+
+Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft
 seit 1. August 2018.
 45 Eingefügt durch RRB vom 13. Dezember 2017 (OS 73, 528; ABl 2018-11-30).
 In Kraft seit 1. Januar 2019.
@@ -1085,12 +1115,16 @@ Kraft seit 1. Januar 2021.
 Kraft seit 1. Januar 2021.
 57 Fassung gemäss RRB vom 9. Dezember 2020 (OS 75, 674; ABl 2020-12-18). In
 Kraft seit 1. Januar 2021.
+58 Eingefügt durch RRB vom 25. August 2021 (OS 76, 351; ABl 2021-09-10). In
+Kraft seit 1. November 2021.
 
-24
+1. 1. 22 - 115
 
-VOG RR
+25
 
 172.11
+
+VOG RR
 
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
@@ -1120,13 +1154,11 @@ je unter Vorbehalt der Zuständigkeit anderer Direktionen
 22. Rechtsetzungstechnik
 23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 1. 21 - 111
-
-25
-
-172.11
+26
 
 VOG RR
+
+172.11
 
 B. Sicherheitsdirektion14, 16, 18
 1. Polizei (Kriminal-, Sicherheits-, Verkehrs-, Regional-, Flughafenpolizei)
@@ -1165,11 +1197,13 @@ Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen
 12. Zentrale Beschaffung von Drucksachen und Material
 13. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-26
+1. 1. 22 - 115
 
-VOG RR
+27
 
 172.11
+
+VOG RR
 
 D. Volkswirtschaftsdirektion11, 32, 56
 1.
@@ -1197,13 +1231,11 @@ Arbeitszeitbewilligungen (Vollzug ArG und UVG)
 weiterer Risikoaktivitäten
 17. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
 
-1. 1. 21 - 111
-
-27
-
-172.11
+28
 
 VOG RR
+
+172.11
 
 18.
 
@@ -1248,15 +1280,16 @@ F. Bildungsdirektion32
 2.
 3.
 
-28
-
 Bildungswesen, einschliesslich Planung, Controlling und Aufsicht
 Bildungsplanung, -monitoring und -statistik
 Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen
 und Berufs- und Weiterbildung
 
-VOG RR
+1. 1. 22 - 115
 
+29
+
+172.11
 4.
 5.
 6.
@@ -1265,7 +1298,7 @@ VOG RR
 9.
 10.
 
-172.11
+VOG RR
 
 Aufsicht über die Lehrbetriebe
 Hochschulwesen und -finanzierung
@@ -1301,11 +1334,12 @@ Beiträge)
 21. Naturschutz
 22. Bodenschutz
 
-1. 1. 21 - 111
+30
 
-29
+VOG RR
 
 172.11
+
 23. Landwirtschaft einschliesslich Meliorationswesen
 24. Landwirtschaftliche Berufsbildung
 25. Forstwesen
@@ -1314,13 +1348,13 @@ Beiträge)
 28.31 Bergregal
 29.31 Aufsicht über das Zweitwohnungswesen
 
-30
+1. 1. 22 - 115
 
-VOG RR
-
-VOG RR
+31
 
 172.11
+
+VOG RR
 
 Anhang 2: Gliederung der Direktionen
 (§ 59)
@@ -1352,11 +1386,12 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-1. 1. 21 - 111
+32
 
-31
+VOG RR
 
 172.11
+
 2.2 Weitere Verwaltungseinheiten 22
 a. Passbüro
 b.11 Eichämter
@@ -1378,14 +1413,11 @@ b.56 Amt für Mobilität
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-32
+1. 1. 22 - 115
 
-VOG RR
-
-VOG RR
+33
 
 172.11
-
 5. Gesundheitsdirektion11, 12
 5.1 Verwaltungseinheiten mit Amtsstruktur32
 a. Psychiatrische Universitätsklinik Zürich
@@ -1416,9 +1448,9 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-1. 1. 21 - 111
+34
 
-33
+VOG RR
 
 172.11
 
@@ -1472,7 +1504,7 @@ und Zivilschutz, Sozialamt, Sportamt
 2.238 Passbüro, Gewerbebewilligungen,
 Eichämter
 
-34
+1. 1. 22 - 115
 
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
@@ -1480,12 +1512,13 @@ Verordnungen
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
 Verordnungen
+
+35
 
 172.11
-
-VOG RR
 Verwaltungseinheit
 
+VOG RR
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
@@ -1551,18 +1584,15 @@ personalrechtlichen Anordnungen.
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
-1. 1. 21 - 111
+36
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
 und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.14
 
-35
-
 172.11
 
 VOG RR
-
 Verwaltungseinheit
 
 Sachbereiche mit Entscheidungskompetenz
@@ -1605,10 +1635,12 @@ Adoptionswesens.
 7.231 Amt für Abfall, Wasser, Energie
 und Luft
 
-36
+1. 1. 22 - 115
 
 a. Anordnungen im Bereich Bodenschutz,
 b. . . .51
 c. . . .51
 Anordnungen im Bereich Luftreinhaltung,
 soweit der Kanton zuständig ist.
+
+37
