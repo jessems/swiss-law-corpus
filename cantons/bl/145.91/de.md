@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.91"
 title: "Verordnung über geografische Namen und Gebäudeadressen"
 lang: "de"
-version: "2011-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.91/versions/2604/show_as_json"
+version: "2021-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.91/versions/3653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3104"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über geografische Namen und Gebäudeadressen
 
 (GeoNAV)
 
-Vom 01.03.2011 (Stand 01.04.2011)
+Vom 01.03.2011 (Stand 01.11.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -41,7 +41,7 @@ beschliesst:
 - b. Gemeinden: die kleinsten politischen Einheiten, die durch ein Hoheitsgebiet und einen Namen eindeutig bestimmt sind.
 - c. Ortschaften: bewohnte, geografisch abgrenzbare Siedlungsgebiete mit eigenem Namen und eigener Postleitzahl. Ortschaften können sich über Hoheitsgebiete mehrerer Gemeinden erstrecken.
 - d. Strassenbezeichnung: Überbegriff für die Namen von Strassen, Wegen, Gassen, Plätzen und benannten Gebieten.
-- e. Eidgenössischer Gebäudeidentifikator (EGID): Nummer, die für jedes Gebäude in der Schweiz eindeutig ist.
+- e. \* …
 - f. Geografische Namen der amtlichen Vermessung: Namen der topografischen Objekte, die in den Informationsebenen Nomenklatur (Flurnamen, Ortsnamen und Geländenamen), Bodenbedeckung und Einzelobjekte verwendet werden.
 
 ###### § 3 Sprache
@@ -79,39 +79,31 @@ beschliesst:
 
 <sup>5</sup> Neue oder geänderte Strassenbezeichnungen müssen innert 10 Arbeitstagen der GIS-Fachstelle und der Nachführungsgeometerin oder dem Nachführungsgeometer gemeldet werden.
 
-<sup>6</sup> Das offizielle Verzeichnis der Strassenbezeichnungen wird von der GIS-Fachstelle in der Gebäudedatenbank geführt.
+<sup>6</sup> … \*
 
-# 3 Gebäude und Gebäudeadressen
+# 3 Gebäudeadressen \*
 
-###### § 7 Gebäude
+###### § 7 \* …
 
-<sup>1</sup> Als Gebäude gelten:
-
-- a. auf Dauer angelegte, mit dem Boden fest verbundene Bauten, die Wohnzwecken oder Zwecken der Arbeit, der Ausbildung, der Kultur oder des Sportes dienen;
-- b. weitere auf Dauer angelegte, mit dem Boden fest verbundene überdachte Bauten, die eine Fläche von mehr als 12 m² haben oder für die Orientierung in der Landschaft wesentlich sind;
-- c. unterirdische Gebäude, Reservoirs, Unterstände und Perrondächer, Silos und Aussichtstürme.
-
-<sup>2</sup> Bei Doppel-, Gruppen- und Reihenhäusern gilt jedes Gebäude als selbstständig, wenn es einen eigenen Zugang von aussen hat und wenn zwischen den Gebäuden eine senkrechte, vom Erdgeschoss bis zum Dach reichende tragende Trennmauer besteht.
-
-###### § 8 Eidgenössischer Gebäudeidentifikator (EGID)
-
-<sup>1</sup> Jedem selbstständigen Gebäude wird ein EGID zugeordnet.
-
-<sup>2</sup> Dieser wird für bewohnte Gebäude durch das Statistische Amt, für die übrigen Gebäude durch die GIS-Fachstelle vergeben.
-
-<sup>3</sup> Der EGID wird in der amtlichen Vermessung als Gebäudenummer erfasst und nachgeführt.
+###### § 8 \* …
 
 ###### § 9 Gebäudeadresse
 
 <sup>1</sup> Die Gebäudeadresse setzt sich zusammen aus der Strassenbezeichnung, der Hausnummer, der Postleitzahl und dem Ortschaftsnamen.
 
-<sup>2</sup> Jedes Gebäude, das einen EGID erhalten hat, braucht mindestens eine Gebäudeadresse. Sie muss sowohl pro Gemeinde als auch pro Ortschaft eindeutig sein.
+<sup>2</sup> … \*
 
-<sup>3</sup> Das amtliche Register der Gebäudeadressen wird von der GIS-Fachstelle in der Gebäudedatenbank geführt.
+<sup>2<sup>bis</sup></sup> Eine Gebäudeadresse muss zwingend vergeben werden für Gebäude mit Wohnnutzung, Arbeitsstätten sowie Gebäude von allgemein öffentlichem Interesse. Darunter fallen insbesondere Autoeinstellhallen, Reservoirs sowie Gebäude des Gesundheitswesens, der Ausbildung oder der Kultur. \*
+
+<sup>2<sup>ter</sup></sup> Für weitere Gebäude können nach Bedarf Gebäudeadressen vergeben werden. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Gemeinde ist zuständig für die Vergabe der Gebäudeadressen. \*
 
 ###### § 10 Hausnummer
 
-<sup>1</sup> Die Gemeinde ist zuständig für die Nummerierung der Gebäude nach Strassen, Wegen, Gassen, Plätzen und benannten Gebieten.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Hausnummer wird der Strasse zugeordnet, an welcher der Eingang liegt. Im Übrigen richtet sich die Nummerierung nach der Empfehlung des Bundesamtes für Landestopografie.
 
@@ -135,7 +127,7 @@ beschliesst:
 
 ###### § 13 Meldepflicht
 
-<sup>1</sup> Die GIS-Fachstelle teilt den EGID der Gemeinde und der zuständigen Nachführungsgeometerin oder dem Nachführungsgeometer unmittelbar nach erteilter Baubewilligung mit.
+<sup>1</sup> Die GIS-Fachstelle meldet nach erteilter Baubewilligung die zu adressierenden Gebäude der Gemeinde. \*
 
 <sup>2</sup> Die Gemeinde teilt innert 10 Arbeitstagen nach Baubewilligung (oder bei gebauten Gebäuden nach Anfrage) insbesondere den nachfolgend aufgeführten Stellen die erforderlichen Gebäudeadressen mit:
 
@@ -145,17 +137,11 @@ beschliesst:
 - d. der Basellandschaftlichen Gebäudeversicherung;
 - e. der Post, sofern es sich um Gebäude mit Postzustellung handelt.
 
-<sup>3</sup> Das Amt für Geoinformation, das Statistische Amt und die Basellandschaftliche Gebäudeversicherung können fehlende Adressen bei der Gemeinde anfordern.
+<sup>3</sup> Das Amt für Geoinformation, das Amt für Daten und Statistik und die Basellandschaftliche Gebäudeversicherung können fehlende Adressen bei der Gemeinde anfordern.
 
-<sup>4</sup> Nach der Archivierung des Baugesuchs durch das Bauinspektorat, meldet die GIS-Fachstelle der Gemeinde und der zuständigen Nachführungsgeometerin oder dem Nachführungsgeometer den Erledigungsstatus.
+<sup>4</sup> Nach der Archivierung des Baugesuchs durch das Bauinspektorat, meldet die GIS-Fachstelle der Gemeinde den Erledigungsstatus. \*
 
-###### § 14 Nachführung der Gebäudeadresse in der amtlichen Vermessung
-
-<sup>1</sup> Der EGID und die Gebäudeadressen werden für projektierte Gebäude innert 30 Tagen nach Erteilung der Baubewilligung in der amtlichen Vermessung nachgeführt.
-
-<sup>2</sup> Änderungen von EGID oder Gebäudeadressen an bestehenden Gebäuden werden innert 30 Tagen nach Mitteilung durch die Gemeinde oder das Amt für Geoinformation in der amtlichen Vermessung nachgeführt.
-
-<sup>3</sup> Fehler an EGID und Gebäudeadressen im Datenbestand der amtlichen Vermessung müssen innert 30 Tagen nach Mitteilung durch das Amt für Geoinformation behoben werden.
+###### § 14 \* …
 
 # 4 Geografische Namen der amtlichen Vermessung
 
@@ -202,20 +188,48 @@ GS 37.0407
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 01.03.2011 | 01.04.2011 | Erlass | Erstfassung | GS 37.0407 |
+| 26.10.2021 | 01.11.2021 | § 2 Abs. 1, Bst. e. | aufgehoben | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 6 Abs. 6 | aufgehoben | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | Titel 3 | geändert | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 7 | aufgehoben | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 8 | aufgehoben | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 9 Abs. 2 | aufgehoben | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 9 Abs. 2<sup>bis</sup> | eingefügt | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 9 Abs. 2<sup>ter</sup> | eingefügt | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 9 Abs. 3 | aufgehoben | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 9 Abs. 4 | eingefügt | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 10 Abs. 1 | aufgehoben | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 13 Abs. 1 | geändert | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 13 Abs. 4 | geändert | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 14 | aufgehoben | GS 2021.089 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 01.03.2011 | 01.04.2011 | Erstfassung | GS 37.0407 |
+| § 2 Abs. 1, Bst. e. | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
+| § 6 Abs. 6 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
+| Titel 3 | 26.10.2021 | 01.11.2021 | geändert | GS 2021.089 |
+| § 7 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
+| § 8 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
+| § 9 Abs. 2 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
+| § 9 Abs. 2<sup>bis</sup> | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021.089 |
+| § 9 Abs. 2<sup>ter</sup> | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021.089 |
+| § 9 Abs. 3 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
+| § 9 Abs. 4 | 26.10.2021 | 01.11.2021 | eingefügt | GS 2021.089 |
+| § 10 Abs. 1 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
+| § 13 Abs. 1 | 26.10.2021 | 01.11.2021 | geändert | GS 2021.089 |
+| § 13 Abs. 4 | 26.10.2021 | 01.11.2021 | geändert | GS 2021.089 |
+| § 14 | 26.10.2021 | 01.11.2021 | aufgehoben | GS 2021.089 |
 
 [^1]: SGS 100
 [^2]: SR 510.625
 [^3]: SGS 158.12
-[^4]: GS 20.327, SGS 145.91
-[^5]: GS 32.353, SGS 211.53
+[^4]: GS 20.327
+[^5]: GS 32.353
 [^6]: GS 37.412
-[^7]: GS 27.847, SGS 350.11
+[^7]: GS 27.847
 [^8]: GS 37.412
 [^9]: GS 28.805, SGS 350.12
 [^10]: GS 37.412
