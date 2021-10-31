@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/4650/show_as_json"
+version: "2021-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/5119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.01.2018)
+Vom 10.03.2010 (Stand 01.11.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Ist die Staatsanwaltschaft mit einem Fall von internationaler Rechtshilfe befasst, so ist der Oberstaatsanwalt oder die Oberstaatsanwältin zuständig.
 
-<sup>2</sup> Vorbehalten bleiben die Zuständigkeiten der Jugendanwaltschaft, des Departements des Innern als Strafvollzugsbehörde sowie der Kantonspolizei im direkten polizeilichen Rechtshilfeverkehr.
+<sup>2</sup> Vorbehalten bleiben die Zuständigkeiten der Jugendanwaltschaft, der zuständigen Stelle Departements des Innern als Strafvollzugsbehörde sowie der Kantonspolizei im direkten polizeilichen Rechtshilfeverkehr.\*
 
 ###### § 6 Delegation
 
@@ -106,11 +106,13 @@ beschliesst:
 
 <sup>1<sup>quinquies</sup></sup> Die Strafbehörden informieren die zuständige Kontrollbehörde über Urteile betreffend Widerhandlungen gegen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 20. Juni 2014[^7] oder die dazugehörigen Ausführungserlasse.\*
 
+<sup>1<sup>sexies</sup></sup> Die Strafbehörden informieren die Kantonspolizei und die Bewährungshilfe über Anordnungen betreffend Lernprogramme gegen Gewalt gemäss Artikel 55a Absatz 2 StGB[^8].\*
+
 <sup>2</sup> Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
 
 ###### § 9<sup>bis</sup>\* Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
 
-<sup>1</sup> Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^8].
+<sup>1</sup> Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^9].
 
 ###### § 9<sup>ter</sup>\* Orientierung der Öffentlichkeit über Verfahren nach kantonalem Strafrecht
 
@@ -124,7 +126,7 @@ beschliesst:
 
 <sup>1</sup> Für die Fristbestimmung gemäss Artikel 90 Absatz 2 StPO gelten als vom kantonalen Recht anerkannte Feiertage: Neujahr, der 2. Januar, Karfreitag, der Ostermontag, Auffahrt, der Pfingstmontag, der 1. Mai, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.
 
-###### § 11 Datenbearbeitung gemäss ViCLAS-Konkordat[^9]
+###### § 11 Datenbearbeitung gemäss ViCLAS-Konkordat[^10]
 
 <sup>1</sup> Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche in der Strafsache als letzte Instanz entschieden hat.
 
@@ -137,7 +139,7 @@ beschliesst:
 <sup>1</sup> Die Funktion von ständig bestellten amtlichen Sachverständigen nehmen wahr:\*
 
 - a)\* für Legalinspektionen, körperliche Untersuchungen an lebenden Personen und die Beurteilung von Substanzen (Betäubungsmittel, Toxikologie etc.): der Kantonsarzt oder die Kantonsärztin, die Amteiärzte und Amteiärztinnen sowie die wissenschaftlichen Mitarbeitenden der Institute für Rechtsmedizin;
-- b)\* für die Beurteilung der Hafterstehungsfähigkeit: der Gefängnisarzt oder die Gefängnisärztin sowie die Ärzteschaft der Psychiatrischen Dienste des Kantons Solothurn;
+- b)\* für die Beurteilung der Hafterstehungsfähigkeit: der Gefängnisarzt oder die Gefängnisärztin sowie die Ärzte und Ärztinnen der Solothurner Spitäler AG;
 - c)\* für die Beurteilung von Motorfahrzeugen (inkl. Zubehör): die technischen Verkehrsexperten und Verkehrsexpertinnen der Motorfahrzeugkontrolle Solothurn.
 
 ## 1.6. Zwangsmassnahmen
@@ -164,7 +166,7 @@ beschliesst:
 
 ###### § 17 Rechte und Pflichten der Inhaftierten (Art. 235 StPO)
 
-<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO[^10] geregelt ist, richten sich die Rechte und Pflichten der Gefangenen nach dem Gesetz über den Justizvollzug (Justizvollzugsgesetz) vom 13. November 2013[^11].\*
+<sup>1</sup> Soweit der Vollzug der Untersuchungs- und Sicherheitshaft nicht in Artikel 234 und 235 StPO[^11] geregelt ist, richten sich die Rechte und Pflichten der Gefangenen nach dem Gesetz über den Justizvollzug (Justizvollzugsgesetz) vom 13. November 2013[^12].\*
 
 ###### § 18 Aussonderung zum Schutz von Berufsgeheimnissen (Art. 271 Abs. 1 StPO)
 
@@ -186,7 +188,7 @@ beschliesst:
 
 ###### § 21 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei Vernachlässigung von Unterhaltspflichten (Art. 217 StGB)
 
-<sup>1</sup> Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB[^12] das Departement des Innern, die Vorstehenden der Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindes- und Erwachsenenschutzbehörden Strafantrag stellen.\*
+<sup>1</sup> Bei Vernachlässigung von Unterhaltspflichten können im Sinne von Artikel 217 Absatz 2 StGB[^13] das Departement des Innern, die Vorstehenden der Oberämter, die Sozialkommissionen der Sozialregionen sowie die Kindes- und Erwachsenenschutzbehörden Strafantrag stellen.\*
 
 ###### § 22 Genehmigung von Nichtanhandnahme-, Sistierungs und Einstellungsverfügungen; Rechtsmittel (Art. 310, 314 und 322 StPO)
 
@@ -214,7 +216,9 @@ beschliesst:
 
 ###### § 25 Gebührentarif, Kosten (Art. 424 StPO)
 
-<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^13], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
+<sup>1</sup> Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif[^14], soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
+
+<sup>2</sup> Die Übernahme der Kosten für den Besuch von Lernprogrammen gegen Gewalt gemäss Artikel 55a Absatz 2 StGB[^15] richtet sich nach Artikel 426 StPO[^16].\*
 
 ###### § 26 Entschädigung von Privatpersonen
 
@@ -224,9 +228,9 @@ beschliesst:
 
 ###### § 27 Freiheitsstrafen und Massnahmen (Art. 439 StPO)\*
 
-<sup>1</sup> Für den Vollzug von Freiheitsstrafen und von Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.\*
+<sup>1</sup> Für den Vollzug von Freiheitsstrafen und von Massnahmen ist bei Erwachsenen die zuständige Stelle des Departements des Innern zuständig.\*
 
-<sup>2</sup> Der Vollzug richtet sich nach dem Justizvollzugsgesetz[^14].\*
+<sup>2</sup> Der Vollzug richtet sich nach dem Justizvollzugsgesetz[^17].\*
 
 <sup>3</sup> Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde vorbehalten werden.
 
@@ -344,12 +348,12 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^15];
-- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^16].
+- a) Strafprozessordnung (StPO) vom 7. Juni 1970[^18];
+- b) Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^19].
 
 <sup>2</sup> Folgender Erlass wird aus der Gesetzessammlung entfernt:
 
-- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^17].
+- a) Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^20].
 
 ###### § 43 Inkrafttreten
 
@@ -395,6 +399,11 @@ GS 105, 51
 | 05.07.2017 | 01.01.2018 | § 27 | Sachüberschrift geändert | GS 2017, 36 |
 | 05.07.2017 | 01.01.2018 | § 27 Abs. 1 | geändert | GS 2017, 36 |
 | 05.07.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | GS 2017, 36 |
+| 04.11.2020 | 01.11.2021 | § 5 Abs. 2 | geändert | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 9 Abs. 1<sup>sexies</sup> | eingefügt | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 13 Abs. 1, b) | geändert | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 25 Abs. 2 | eingefügt | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 27 Abs. 1 | geändert | GS 2020, 73 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -403,11 +412,13 @@ GS 105, 51
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 51 |
 | § 3 Abs. 1, d) | 17.05.2017 | 01.10.2017 | geändert | GS 2017, 26 |
 | § 3 Abs. 1, e) | 17.05.2017 | 01.10.2017 | eingefügt | GS 2017, 26 |
+| § 5 Abs. 2 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 6<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 9 Abs. 1<sup>bis</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>ter</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>quater</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 | § 9 Abs. 1<sup>quinquies</sup> | 17.05.2017 | 01.10.2017 | eingefügt | GS 2017, 26 |
+| § 9 Abs. 1<sup>sexies</sup> | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
 | § 9<sup>bis</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 9<sup>ter</sup> | 11.03.2012 | 01.07.2012 | eingefügt | GS 2012, 16 |
 | § 10<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
@@ -415,13 +426,16 @@ GS 105, 51
 | § 13 Abs. 1 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 13 Abs. 1, a) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 13 Abs. 1, b) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 13 Abs. 1, b) | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 13 Abs. 1, c) | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
 | § 17 Abs. 1 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 21 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 24 Abs. 3 | 12.11.2014 | 01.03.2015 | geändert | GS 2014, 63 |
 | § 24 Abs. 4 | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
+| § 25 Abs. 2 | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
 | § 27 | 05.07.2017 | 01.01.2018 | Sachüberschrift geändert | GS 2017, 36 |
 | § 27 Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
+| § 27 Abs. 1 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 27 Abs. 2 | 13.11.2013 | 01.07.2014 | geändert | GS 2013, 49 |
 | § 31 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 35<sup>bis</sup> | 12.11.2014 | 01.03.2015 | eingefügt | GS 2014, 63 |
@@ -434,13 +448,16 @@ GS 105, 51
 [^5]: BGS 125.12.
 [^6]: BGS 511.515.
 [^7]: SR 817.0.
-[^8]: SR 312.0.
-[^9]: BGS 511.515.
-[^10]: SR 312.0.
-[^11]: BGS 331.11.
-[^12]: SR 311.0.
-[^13]: BGS 615.11.
-[^14]: BGS 331.11.
-[^15]: GS 85, 73 (BGS 321.1).
-[^16]: GS 93, 120 (BGS 329.21).
-[^17]: GS 93, 122 (BGS 329.22).
+[^8]: SR 311.0.
+[^9]: SR 312.0.
+[^10]: BGS 511.515.
+[^11]: SR 312.0.
+[^12]: BGS 331.11.
+[^13]: SR 311.0.
+[^14]: BGS 615.11.
+[^15]: SR 311.0.
+[^16]: SR 312.0.
+[^17]: BGS 331.11.
+[^18]: GS 85, 73 (BGS 321.1).
+[^19]: GS 93, 120 (BGS 329.21).
+[^20]: GS 93, 122 (BGS 329.22).
