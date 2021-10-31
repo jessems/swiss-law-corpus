@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20211001/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20211001-it-xml-4.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20211101/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20211101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle aliquote di dazio per le merci<br>nel traffico con partner di
 
 (Ordinanza sul libero scambio 2)<sup>[^1]</sup>
 
-del 27 giugno 1995 (Stato 1° ottobre 2021)
+del 27 giugno 1995 (Stato 1° novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -29,7 +29,7 @@ ordina:
 
 Il trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’allegato 1 è concesso come segue:
 
-- a.[^7] per le merci menzionate nell’allegato 2 provenienti da Turchia (TR), Israele (IL), Isole Färöer (FO), Marocco (MA), Cisgiordania e Striscia di Gaza (PS), Macedonia (MK), Messico (MX), Giordania (JO), Singapore (SG), Cile (CL), Tunisia (TN), Libano (LB), Repubblica di Corea (KR), Stati membri<sup>[^8]</sup> dell’Unione doganale dell’Africa australe (SACU), Egitto (EG), Canada (CA), Giappone (JP), Stati membri<sup>[^9]</sup> del Consiglio di cooperazione degli Stati Arabi del Golfo (GCC), Colombia (CO), Albania (AL), Serbia (RS), Perù (PE), Ucraina (UA), Montenegro (ME), Hongkong, Cina (HK), Bosnia ed Erzegovina (BA), Cina (CN), Stati dell’America centrale (CAS; concluso con Costa Rica [CR], Panama [PA]) e Guatemala [GT]), Georgia (GE), Filippine (PH) nonché Ecuador (EC), sono applicabili le aliquote di dazio fissate in tale allegato;
+- a.[^7] per le merci menzionate nell’allegato 2 provenienti da Turchia (TR), Israele (IL), Isole Faröer (FO), Marocco (MA), Cisgiordania e Striscia di Gaza (PS), Macedonia (MK), Messico (MX), Giordania (JO), Singapore (SG), Cile (CL), Tunisia (TN), Libano (LB), Repubblica di Corea (KR), Stati membri[^8] dell’Unione doganale dell’Africa australe (SACU), Egitto (EG), Canada (CA), Giappone (JP), Stat membri[^9] del Consiglio di cooperazione degli Stati arabi del Golfo (GCC), Colombia (CO), Albania (AL), Serbia (RS), Perù (PE), Ucraina (UA), Montenegro (ME), Hongkong, Cina (HK), Bosnia ed Erzegovina (BA), Cina (CN), Stati dell’America centrale (CAS; concluso con Costa Rica [CR], Panama [PA] e Guatemala [GT]), Georgia (GE), Filippine (PH), Ecuador (EC) nonché Indonesia (ID), sono applicabili le aliquote di dazio fissate in tale allegato;
 - b.[^10] per le merci menzionate nell’allegato 3 provenienti dalla Colombia (CO), dal Perù (PE), dal Guatemala (GT), dalle Filippine (PH) e dall’Ecuador (EC), sono applicabili le aliquote di dazio addizionali fissate in tale allegato;
 - c. per i prodotti agricoli e le altre merci destinate all’alimentazione di animali menzionati nell’allegato 4 provenienti dal Lesotho sono applicabili le aliquote di dazio fissate in tale allegato;
 - d.[^11] per le merci provenienti dal Regno Unito è applicabile il trattamento preferenziale fissato nell’allegato 6.
@@ -121,6 +121,7 @@ Allegato 1
 - 31. Accordo di libero scambio del 28 aprile 2016[^86] tra gli Stati dell’AELS e le Filippine (art. 1.3–3.2).
 - 32. Accordo di partenariato economico globale del 25 giugno 2018[^87] tra gli Stati dell’AELS e l’Ecuador (art. 1.2–2.22).
 - 33. Accordo commerciale dell’11 febbraio 2019[^88] tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell’Irlanda del Nord (con allegati).
+- 34. Accordo di partenariato economico globale del 16 dicembre 2018[^89] tra gli Stati dell’AELS e l’Indonesia (art. 1.3–2.23).
 
 Allegato 2
 
@@ -128,7 +129,7 @@ Allegato 2
 
 # Aliquote di dazio all’importazione: merci, aliquote e Paesi beneficiari
 
-| Voce di tariffa | Aliquota preferenziale | Paesi beneficiari (Codice ISO 2 o sigla) | Contingenti doganali; disposizioni particolari |  |  |
+| Voce di tariffa | Aliquota preferenziale | Paesi beneficianti (Codice ISO 2 o sigla) | Contingenti doganali; disposizioni particolari |  |  |
 |---|---|---|---|---|---|
 |  |  | applicabile | Aliq. normale meno |  |  |
 | 0101. | 2110 | esente |  | CL, CN, CO, CR, GCC, GE, JP, KR, PE, SACU |  |
@@ -145,17 +146,18 @@ Allegato 2
 |  | 3991 | esente |  | CN, CO, CR, GCC, GE, JP, KR, PE, SACU |  |
 |  | 9012 | 85.— |  | CL, CN, CO, CR, GE, KR, PE, SACU |  |
 |  | 9092 | esente |  | CN, CO, CR, GCC, GE, JP, KR, PE, SACU |  |
-| 0103. | 1010 | 6.— |  | CN |  |
-|  | 9110 |  | 33.— | CL, CR, GE, PE |  |
+| 0103. | 1010 | 6.— |  | CN, ID |  |
+|  | 9110 |  | 33.— | CL, CR, GE, ID, PE |  |
 |  |  | esente |  | CO, KR, SACU |  |
 |  |  |  | 6.60 | CN |  |
-|  | 9120 | 30.— |  | CL, CO, CR, GE, KR, PE, SACU |  |
+|  | 9120 | 30.— |  | CL, CO, CR, GE, ID, KR, PE, SACU |  |
 |  |  | 31.50 |  | CN |  |
-|  | 9210 |  | 10.— | CL, CO, CR, GE, PE |  |
+|  | 9210 |  | 10.— | CL, CO, CR, GE, ID, PE |  |
 |  |  | esente |  | KR, SACU |  |
 |  |  |  | 2.— | CN |  |
 |  | 9220 | 30.— |  | CL, CO, CR, GE, KR, PE, SACU |  |
 |  |  | 32.— |  | CN |  |
+|  |  | esente |  | ID |  |
 | 0104. | 1010 |  | 5.— | CL, CO, CR, GCC, JP, KR, PE, SACU |  |
 |  |  |  | 1.— | CN |  |
 |  |  | esente |  | GE |  |
@@ -167,24 +169,24 @@ Allegato 2
 |  | 2020 | 40.— |  | CR, JP, KR, LB, SACU |  |
 |  |  | 38.70 |  | CN |  |
 |  |  | esente |  | GE |  |
-| 0105. | 1100 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, SG |  |
-|  | 1200/1500 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, SG |  |
+| 0105. | 1100 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, PE, RS, SACU, SG |  |
+|  | 1200/1500 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, SG |  |
 |  | 9400 | 7.20 |  | CN |  |
 |  | 9900 | esente |  | CN, CO, CR, GCC, GE, JP, KR, PE, SACU |  |
-| 0106. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GE, HK, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 1300 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 1400 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 1900 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 3100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 3200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+| 0106. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GE, HK, ID, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 1300 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 1400 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 1900 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 |  | 3300 | esente |  | CN |  |
 |  | 3910 | esente |  | CN, PH |  |
-|  | 3990 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 4100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
-|  | 4900 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
-|  | 9000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3990 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 4100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
+|  | 4900 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU, SG, TR |  |
+|  | 9000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR |  |
 | 0201. | 1011 | 85.— |  | CL, CO, GE, JP, KR, PE, SACU, UA |  |
 |  |  | 84.60 |  | CN |  |
 |  | 1091 |  | 9.— | CL, CN, CO, GE, JP, KR, PE, RS, SACU, UA |  |
@@ -375,22 +377,22 @@ Allegato 2
 |  | 6091 |  | 15.— | CN, JP, KR |  |
 |  |  |  | 30.— | CL, CO, CR, EC, PE, SACU |  |
 |  |  | esente |  | GE, TR |  |
-| 0208. | 1000 | 11.— |  | CO, EC, GE, JP, KR, PE, SACU |  |
+| 0208. | 1000 | 11.— |  | CO, EC, GE, ID, JP, KR, PE, SACU |  |
 |  |  | 20.80 |  | CN |  |
 |  | 3000 | esente |  | CN, CO, EC, GCC, GE, JP, KR, PE, SACU |  |
 |  | 4000 | esente |  | AL, BA, CA, CAS, CL, CO, GCC, HK, JO, KR, LB, MA, ME, MK, MX, PE, PS, RS, SG, TN, TR, UA | di balena |
 |  |  | esente |  | CN, GE, SACU |  |
-|  | 5000 | esente |  | CN, CO, PE |  |
+|  | 5000 | esente |  | CN, CO, ID, PE |  |
 |  | 6000 | esente |  | CN, EC, GCC, GE, KR, SACU, TN |  |
 |  | 9010 | esente |  | EG, IL, TN | di struzzi |
 |  |  | esente |  | LB | di struzzo; di pernice |
 |  |  | esente |  | SACU | di struzzo; di antilopi saltanti e antilopi del genere orice |
 |  |  | esente |  | CA | di wapiti |
-|  |  | esente |  | CO, PE |  |
+|  |  | esente |  | CO, ID, PE |  |
 |  |  | 5.40 |  | CN |  |
 |  | 9090 | esente |  | KR, SACU | diverse dalle cosce di rane |
 |  |  | 6.— |  | SACU, TR | cosce di rane |
-|  |  | esente |  | CN, GCC, IL |  |
+|  |  | esente |  | CN, GCC, ID, IL |  |
 | 0209. | 9000 | esente |  | CN |  |
 | 0210. | 1110 | esente |  | BA, CL, CN, CO, EC, GE, KR, PE, SACU |  |
 |  |  | 20.— |  | CR |  |
@@ -404,44 +406,53 @@ Allegato 2
 |  |  | 135.— |  | CN |  |
 |  |  | 180.— |  | CR |  |
 |  | 2010 | 238.— |  | AL, BA, GE, RS |  |
-|  |  | esente |  | SACU | contingente doganale annuo di 20 t <br>(voci di tariffa 0210.2010 e ex9990) |
+|  |  | esente |  | SACU | contingente doganale annuo di 20 t<br>(voci di tariffa 0210.2010 e ex9990) |
 |  |  | 225.— |  | CN |  |
-|  | 9100 | esente |  | CN |  |
+|  | 9100 | esente |  | CN, ID |  |
 |  | 9200 | esente |  | CN | di balene, delfini e marsovini (mammiferi della specie dei cetacei); di lamantini e dugonghi (mammiferi della specie dei sireni) |
-|  | 9300 | esente |  | CN |  |
+|  | 9300 | esente |  | CN, ID |  |
 |  | 9911 | esente |  | CN |  |
 |  | 9912 | esente |  | CN |  |
 |  | 9951 |  | 3.— | CN |  |
 |  | 9981 |  | 3.— | CN |  |
 |  | 9990 | esente |  | SACU | di selvaggina: contingente doganale annuo di 20 t (voci di tariffa 0210.2010 e ex 9990) |
-| 0301. | 1100/ 0308.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 0301. | 1100/ 0308.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 0401. | 1010 | 16.20 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 2010 | 16.20 |  | CN |  |
+|  |  | esente |  | ID |  |
+|  | 2090 | 68.40 |  | ID |  |
 | 0402. | 2111 | 25.— |  | BA, CO, GE, KR, PE, SACU |  |
 |  |  | 45.— |  | CN |  |
-|  | 2911 | 45.— |  | CN |  |
-|  | 9110 |  | 5.— | CO, PE |  |
+|  |  | esente |  | ID |  |
+|  | 2911 | 45.— |  | CN, ID |  |
+|  | 9110 |  | 5.— | CO, ID, PE |  |
 | 0403. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  |  | 12.— | ID |  |
 |  | 1020 | 100.— |  | JO, MA, TN |  |
 |  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 1091 | 16.20 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9041 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9049 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9051 | 10.80 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9061 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9069 | 1211.40 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9072 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9079 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 | 0404. | 9081 | 15.— |  | CN |  |
+|  |  | esente |  | ID |  |
 | 0405. | 2011 | em |  | CA |  |
 |  |  |  | 10.— | TR |  |
 |  |  | 18.— |  | CN |  |
@@ -449,41 +460,43 @@ Allegato 2
 |  | 2091 | em |  | CA |  |
 |  |  |  | 50.— | TR |  |
 |  | 9010 | 27.— |  | CN |  |
+|  |  | esente |  | ID |  |
 | 0406. | 1010 | 19.50 |  | LB, SACU |  |
-|  |  | esente |  | CO, GE, PE, TR |  |
+|  |  | esente |  | CO, GE, ID, PE, TR |  |
 |  | 1020 | 256.— |  | LB, SACU |  |
-|  |  | esente |  | CO, GE, PE, TR |  |
+|  |  | esente |  | CO, GE, ID, PE, TR |  |
 |  | 1090 | 279.— |  | SACU |  |
-|  |  | esente |  | CO, GE, PE, RS, TR |  |
+|  |  | esente |  | CO, GE, ID, PE, RS, TR |  |
 |  | 2010 | 392.— |  | SACU |  |
-|  |  | esente |  | BA, CO, GE, PE, TR |  |
+|  |  | esente |  | BA, CO, GE, ID, PE, TR |  |
 |  | 2090 | 299.— |  | SACU |  |
-|  |  | esente |  | BA, CO, GE, PE, TR |  |
-|  | 3010 | esente |  | BA, CO, GE, PE, TR |  |
+|  |  | esente |  | BA, CO, GE, ID, PE, TR |  |
+|  | 3010 | esente |  | BA, CO, GE, ID, PE, TR |  |
 |  | 3090 | 426.— |  | LB, SACU |  |
-|  |  | esente |  | BA, CO, GE, PE, TR |  |
-|  | 4010 | esente |  | BA, CO, GE, PE, TR |  |
+|  |  | esente |  | BA, CO, GE, ID, PE, TR |  |
+|  | 4010 | esente |  | BA, CO, GE, ID, PE, TR |  |
 |  |  | 12.80 |  | CN |  |
-|  | 4021 | esente |  | BA, CO, GE, PE, TR |  |
+|  | 4021 | esente |  | BA, CO, GE, ID, PE, TR |  |
 |  |  | 51.— |  | CN |  |
-|  | 4029/9021 | esente |  | BA, CO, GE, PE, TR |  |
-|  | 9031 | esente |  | BA, CO, GE, PE, RS, TR |  |
+|  | 4029/9021 | esente |  | BA, CO, GE, ID, PE, TR |  |
+|  | 9031 | esente |  | BA, CO, GE, ID, PE, RS, TR |  |
 |  |  | 57.50 |  | CN |  |
-|  | 9039 | esente |  | BA, CO, GE, PE, RS, TR |  |
+|  | 9039 | esente |  | BA, CO, GE, ID, PE, RS, TR |  |
 |  |  | 10.50 |  | CN |  |
-|  | 9051 | esente |  | BA, CO, GE, PE, RS, TR |  |
+|  | 9051 | esente |  | BA, CO, GE, ID, PE, RS, TR |  |
 |  |  | 191.50 |  | CN |  |
-|  | 9059 | esente |  | BA, CO, GE, PE, RS, TR |  |
+|  | 9059 | esente |  | BA, CO, GE, ID, PE, RS, TR |  |
 |  |  | 144.50 |  | CN |  |
-|  | 9060 | esente |  | BA, CO, GE, PE, RS, TR |  |
+|  | 9060 | esente |  | BA, CO, GE, ID, PE, RS, TR |  |
 |  |  | 25.50 |  | CN |  |
 |  | 9091/9099 | esente |  | SACU | per il consumo diretto: contingente doganale annuo di 200 t (voci di tariffa 0406.9091 e 9099) |
 |  |  |  | 75 % | EG | per il consumo diretto: contingente doganale annuo di 200 t (voci di tariffa 0406.9091 e 9099) |
-|  |  | esente |  | BA, CO, GE, PE, RS, TR |  |
+|  |  | esente |  | BA, CO, GE, ID, PE, RS, TR |  |
 | 0407. | 1110 |  | 3.— | MK, MX |  |
 |  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, TR, UA |  |
 |  |  | 45.— |  | CN |  |
 |  |  | esente |  | MX | uova esenti da agenti patogeni specifici, per la fabbricazione di prodotti farmaceutici oppure per laboratori o per la ricerca |
+|  |  | esente |  | ID |  |
 |  | 1910 |  | 3.— | MK, MX |  |
 |  |  | 47.— |  | CL, CO, CR, GE, GT, JO, KR, LB, PE, SACU, TR, UA |  |
 |  |  | 45.— |  | CN |  |
@@ -510,52 +523,53 @@ Allegato 2
 | 0409. | 0000 |  | 12.— | MK |  |
 |  |  | 19.— |  | PS | in recipienti di ceramica non eccedenti 1 kg |
 |  |  | 38.— |  | PS |  |
-|  |  | 19.— |  | AL, BA, CL, CN, CO, CR, EC, EG, KR, LB, ME, MX, PA, PE, RS, SACU, UA |  |
+|  |  | 19.— |  | AL, BA, CL, CN, CO, CR, EC, EG, ID, KR, LB, ME, MX, PA, PE, RS, SACU, UA |  |
 |  |  | esente |  | CA, EG, MX, SACU | per l’ulteriore lavorazione industriale |
 |  |  | 26.— |  | CA |  |
 |  |  | esente |  | GE, GT |  |
 |  |  | 8.— |  | AL, BA, ME, RS, SACU | miele d’acacia |
-| 0410. | 0000 | esente |  | BA, CAS, CL, CN, CO, EC, GCC, GE, JP, KR, ME, MX, PE, SACU, SG |  |
-| 0501. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0502. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0504. | 0010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 0031 | esente |  | CN |  |
+| 0410. | 0000 | esente |  | BA, CAS, CL, CN, CO, EC, GCC, GE, ID, JP, KR, ME, MX, PE, SACU, SG |  |
+| 0501. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0502. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0504. | 0010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 0031 | esente |  | CN, ID |  |
 |  | 0039 |  | 0.50 | CO, GCC, JP, KR, LB, PE, SACU |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, GE, ME, MX, RS, SG, TR |  |
-|  | 0090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0505. | 1010/1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9019/9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0506. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0507. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0508. | 0010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, GE, ID, ME, MX, RS, SG, TR |  |
+|  | 0090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0505. | 1010/1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9019/9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0506. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0507. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0508. | 0010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 0091 |  | 10.— | CO |  |
-|  |  | esente |  | KR |  |
-|  | 0099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0510. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0511. | 1010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, TR, UA |  |
-|  | 9190 | esente |  | CA, CAS, CL, CN, EC, GCC, GE, KR, MX, PH, PS, SACU, SG, UA |  |
+|  |  | esente |  | ID, KR |  |
+|  | 0099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0510. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0511. | 1010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 9110 | esente |  | ID |  |
+|  | 9190 | esente |  | CA, CAS, CL, CN, EC, GCC, GE, ID, KR, MX, PH, PS, SACU, SG, UA |  |
 |  |  | esente |  | AL, BA, CO, HK, JP, ME, MK, PE, RS, TR | non destinati all’alimentazione di animali |
 |  | 9911 |  | 2.— | CN |  |
-|  | 9919 |  | 2.— | CN |  |
-|  | 9980 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9919 |  | 2.— | CN, ID |  |
+|  | 9980 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | CA, PS | crine e i suoi cascami, spugne naturali |
-| 0601. | 1010 |  | 17.— | AL, BA, CL, CN, CO, CR, EC, EG, GE, GT, JO, JP, KR, MK, PE, RS, SACU |  |
+| 0601. | 1010 |  | 17.— | AL, BA, CL, CN, CO, CR, EC, EG, GE, GT, ID, JO, JP, KR, MK, PE, RS, SACU |  |
 |  |  | esente |  | HK, IL |  |
-|  | 1090 | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, IL, JO, JP, KR, ME, MK, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 1090 | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, ID, IL, JO, JP, KR, ME, MK, MX, PE, RS, SACU, SG, TR, UA |  |
 |  |  | 19.50 |  | CN |  |
-|  | 2010 |  | 1.40 | AL, BA, CL, CO, EC, EG, GCC, GE, GT, JP, KR, ME, PE, RS, SACU |  |
+|  | 2010 |  | 1.40 | AL, BA, CL, CO, EC, EG, GCC, GE, GT, ID, JP, KR, ME, PE, RS, SACU |  |
 |  |  |  | 0.70 | CN |  |
 |  |  | esente |  | CR, HK |  |
 |  | 2020 | 11.— |  | CN |  |
-|  |  | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
-|  | 2091 | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MK, PE, RS, SACU, TR, UA |  |
+|  |  | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, ID, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 2091 | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, ID, JP, KR, ME, MK, PE, RS, SACU, TR, UA |  |
 |  |  | 36.50 |  | CN |  |
-|  | 2099 | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, JP, KR, ME, MK, MX, PE, PH, RS, SACU, TR, UA |  |
+|  | 2099 | esente |  | AL, BA, CL, CO, CR, EC, EG, GCC, GE, GT, HK, ID, JP, KR, ME, MK, MX, PE, PH, RS, SACU, TR, UA |  |
 |  |  | 19.50 |  | CN |  |
-| 0602. | 1000 | esente |  | AL, BA, CAS, CL, CO, EC, EG, GCC, GE, HK, IL, JP, KR, ME, PE, PH, RS, SACU, TR |  |
+| 0602. | 1000 | esente |  | AL, BA, CAS, CL, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, ME, PE, PH, RS, SACU, TR |  |
 |  |  | 3.40 |  | CN |  |
-|  | 2011 | esente |  | SACU | contingente doganale annuo di 30 000 piante <br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
+|  | 2011 | esente |  | SACU | contingente doganale annuo di 30 000 piante<br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  |  |  | 200.— | CN, EC |  |
 |  | 2019 | esente |  | JP | bonsai d’ornamento |
@@ -566,7 +580,7 @@ Allegato 2
 |  |  |  | 140.— | CN, EC |  |
 |  | 2031 | esente |  | JP | bonsai d’ornamento |
 |  |  |  | 160.— | CN, EC |  |
-|  | 2039 | esente |  | SACU | contingente doganale annuo di 30 000 piante <br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
+|  | 2039 | esente |  | SACU | contingente doganale annuo di 30 000 piante<br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  |  |  | 160.— | CN, EC |  |
 |  | 2041/2049 | esente |  | CN, EC, GE, IL, JP, SACU |  |
@@ -574,18 +588,18 @@ Allegato 2
 |  | 2059 |  | 5.20 | CO, EC, GT, IL, PA, PE, SACU |  |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  |  | esente |  | CN, CR, GE |  |
-|  | 2071/2072 | esente |  | SACU | contingente doganale annuo di 30 000 piante <br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
+|  | 2071/2072 | esente |  | SACU | contingente doganale annuo di 30 000 piante<br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  | 2079 | esente |  | CAS, CO, EC, GE, IL, JP, PE, SACU |  |
 |  |  | 11.— |  | CN |  |
-|  | 2081/2082 | esente |  | SACU | contingente doganale annuo di 30 000 piante <br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
+|  | 2081/2082 | esente |  | SACU | contingente doganale annuo di 30 000 piante<br>(voci di tariffa 0602.2011, 2039, 2071, 2072, 2081 e 2082) |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  | 2089 | esente |  | CO, CR, EC, GE, GT, IL, JP, PE, SACU |  |
 |  |  | 9.80 |  | CN |  |
-|  | 3000 | esente |  | AL, BA, CAS, CN, CO, EC, GE, HK, IL, JP, ME, PE, RS, SACU |  |
+|  | 3000 | esente |  | AL, BA, CAS, CN, CO, EC, GE, HK, ID, IL, JP, ME, PE, RS, SACU |  |
 |  | 4010 |  | 5.20 | AL, BA, CO, CR, EC, GT, ME, PE, RS, SACU |  |
 |  |  |  | 2.60 | CN |  |
-|  |  | esente |  | GE, HK, IL |  |
+|  |  | esente |  | GE, HK, ID, IL |  |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  | 4091 |  | 20.— | JO, MK |  |
 |  |  | 3.80 |  | CO, CR, EG, GE, GT, IL, KR, PE, SACU |  |
@@ -597,13 +611,13 @@ Allegato 2
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  |  | 11.90 |  | CN |  |
 |  |  | esente |  | EC |  |
-|  | 9011 |  | 1.40 | EC, IL, JP, KR, PH, SACU |  |
+|  | 9011 |  | 1.40 | EC, ID, IL, JP, KR, PH, SACU |  |
 |  |  |  | 0.70 | CN |  |
 |  |  | esente |  | GE, TR |  |
-|  | 9012 |  | 0.20 | AL, BA, CR, EC, JP, KR, ME, RS, SACU |  |
+|  | 9012 |  | 0.20 | AL, BA, CR, EC, ID, JP, KR, ME, RS, SACU |  |
 |  |  |  | 0.10 | CN |  |
 |  |  | esente |  | GE, HK, IL |  |
-|  | 9019 |  | 5.20 | CO, CR, EC, IL, JP, KR, PE, SACU |  |
+|  | 9019 |  | 5.20 | CO, CR, EC, ID, IL, JP, KR, PE, SACU |  |
 |  |  |  | 2.60 | CN |  |
 |  |  | esente |  | GE, GT, TR |  |
 |  | 9091 |  | 18.— | MK | piante da ornamento |
@@ -614,54 +628,59 @@ Allegato 2
 |  |  | 18.— |  | GE, KR |  |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  |  | esente |  | EC, GT, IL |  |
-|  |  | 13.20 |  | CN |  |
+|  |  | 13.20 |  | CN, ID |  |
 |  |  | 4.— |  | TR |  |
 |  |  | 10.— |  | CR | piante da ornamento |
 |  |  | 20.— |  | CR | diversi dalle piante da ornamento |
 |  | 9099 |  | 15.— | MK |  |
 |  |  | 4.60 |  | AL, BA, CL, CO, CR, EG, GE, KR, LB, ME, PE, RS, SACU |  |
+|  |  | 2.30 |  | ID |  |
 |  |  | esente |  | JP | bonsai d’ornamento |
 |  |  | esente |  | CN, EC, GT, PH, TR |  |
-| 0603. | 1110 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+| 0603. | 1110 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  |  |  | 12.50 | CL |  |
 |  | 1120 |  | 25 % | PE |  |
 |  |  |  | 20 % | GT |  |
 |  |  |  | 15 % | CR |  |
 |  |  | esente |  | EC |  |
-|  | 1130 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU |  |
-|  | 1210 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  | 1130 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU |  |
+|  | 1210 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  | 1220 |  | 25 % | PE |  |
 |  |  |  | 15 % | CR |  |
 |  |  | esente |  | EC |  |
-|  | 1230 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, JO, ME, MX, PE, RS, SACU |  |
+|  | 1230 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ID, JO, ME, MX, PE, RS, SACU |  |
 |  | 1310 | 20.— |  | AL, BA, CAS, CL, CO, EG, IL, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, TN, TR, UA |  |
+|  |  | 10.— |  | ID |  |
 |  |  |  | 5.— | MX |  |
-|  |  | esente |  | SG | orchidee spp. Dendrobiums, Mokaras, Aratheas e Oncidiums |
+|  |  | esente |  | SG | orchidee spp.Dendrobiums, Mokaras, Aratheas e Oncidiums |
 |  |  | esente |  | CN, EC, GE |  |
 |  | 1320 |  | 20 % | PE |  |
 |  |  |  | 10 % | CR |  |
 |  |  | esente |  | EC |  |
-|  | 1330 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ME, MX, PE, PH, RS, SACU |  |
-|  |  | esente |  | SG | orchidee spp. Dendrobiums, Mokaras, Aratheas e Oncidiums |
+|  | 1330 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ID, ME, MX, PE, PH, RS, SACU |  |
+|  |  | esente |  | SG | orchidee spp.Dendrobiums, Mokaras, Aratheas e Oncidiums |
 |  | 1410 | 20.— |  | AL, BA, CL, EG, IL, JO, JP, KR, LB, MA, ME, MK, PA, PS, RS, SACU, TN, TR, UA |  |
 |  |  |  | 5.— | MX |  |
 |  |  | esente |  | CN, CO, EC, GE, GT, PE |  |
-|  |  | 10.— |  | CR |  |
+|  |  | 10.— |  | CR, ID |  |
 |  | 1420 |  | 25 % | PE |  |
 |  |  |  | 15 % | CR |  |
 |  |  | esente |  | EC |  |
-|  | 1430 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ME, MX, PE, RS, SACU |  |
+|  | 1430 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ID, ME, MX, PE, RS, SACU |  |
 |  | 1510 | 20.— |  | AL, BA, CL, CO, CR, EG, IL, JO, JP, KR, LB, MA, ME, MK, PA, PE, PS, RS, SACU, TN, TR, UA |  |
+|  |  | 10.— |  | ID |  |
 |  |  |  | 5.— | MX |  |
 |  |  | esente |  | CN, EC, GE, GT |  |
 |  | 1520 |  | 20 % | GT, PE |  |
 |  |  |  | 10 % | CR |  |
 |  |  | esente |  | EC |  |
-|  | 1530 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ME, MX, PE, RS, SACU |  |
+|  | 1530 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ID, ME, MX, PE, RS, SACU |  |
 |  | 1911 | 20.— |  | AL, BA, CL, CO, CR, EG, IL, JO, JP, KR, LB, MA, ME, MK, PA, PE, PS, RS, SACU, TN, TR, UA |  |
+|  |  | 10.— |  | ID |  |
 |  |  |  | 5.— | MX |  |
 |  |  | esente |  | CN, EC, GE, GT |  |
 |  | 1918 | 20.— |  | AL, BA, CL, CO, CR, EG, IL, JO, JP, KR, LB, MA, ME, MK, PA, PE, PS, RS, SACU, TN, TR, UA |  |
+|  |  | 10.— |  | ID |  |
 |  |  |  | 5.— | MX |  |
 |  |  | esente |  | CN, EC, GE, GT |  |
 |  | 1921 |  | 20 % | GT, PE |  |
@@ -669,51 +688,51 @@ Allegato 2
 |  | 1928 |  | 20 % | GT, PE |  |
 |  |  |  | 10 % | CR |  |
 |  |  | esente |  | EC |  |
-|  | 1930/1931 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ME, MX, PE, RS, SACU |  |
-|  | 1938 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ME, MX, PE, PH, RS, SACU |  |
-|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TN, TR, UA |  |
+|  | 1930/1931 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ID, ME, MX, PE, RS, SACU |  |
+|  | 1938 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, GT, HK, ID, ME, MX, PE, PH, RS, SACU |  |
+|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TN, TR, UA |  |
 |  | 9090 |  | 50.— | TR |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TN, UA |  |
-| 0604. | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU |  |
-|  | 2021 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU |  |
-|  | 2029 | esente |  | CN, CO, GE, HK, MX, PE |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TN, UA |  |
+| 0604. | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU |  |
+|  | 2021 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU |  |
+|  | 2029 | esente |  | CN, CO, GE, HK, ID, MX, PE |  |
 |  |  |  | 5.— | AL, BA, CL, CR, EC, GCC, JP, KR, LB, ME, PH, RS, SACU |  |
-|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU |  |
-|  | 9011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU |  |
-|  | 9012 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, JP, KR, ME, MX, PE, PH, RS, SACU |  |
-|  | 9091 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU |  |
-|  | 9099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, MA, ME, PE, PH, RS, SACU, UA |  |
+|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU |  |
+|  | 9011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU |  |
+|  | 9012 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, ID, JP, KR, ME, MX, PE, PH, RS, SACU |  |
+|  | 9091 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU |  |
+|  | 9099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, MA, ME, PE, PH, RS, SACU, UA |  |
 | 0701. | 1010 |  | 1.40 | AL, BA, CAS, CL, EC, GCC, GE, JP, KR, LB, PE, RS, SACU |  |
-|  |  | esente |  | CN, CO, JO, MA, ME, MX |  |
+|  |  | esente |  | CN, CO, ID, JO, MA, ME, MX |  |
 |  | 9010 |  | 3.— | AL, BA, CAS, CL, CO, EC, GE, JO, KR, LB, MA, ME, MK, PE, PS, RS, SACU |  |
 |  |  | esente |  | TN | contingente doganale annuo di 1500 t |
 |  |  |  | 6.— | EG | contingente doganale annuo di 2690 t |
-|  |  | esente |  | CN, IL |  |
-| 0702. | 0010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
-|  | 0011 | esente |  | GE, IL, ME, TR |  |
+|  |  | esente |  | CN, ID, IL |  |
+| 0702. | 0010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  | 0011 | esente |  | GE, ID, IL, ME, TR |  |
 |  |  | 3.— |  | CN |  |
-|  | 0020 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
-|  | 0021 | esente |  | GE, IL, ME |  |
+|  | 0020 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  | 0021 | esente |  | GE, ID, IL, ME |  |
 |  |  | 3.— |  | CN |  |
-|  | 0030 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
-|  | 0031 | esente |  | GE, IL, ME |  |
+|  | 0030 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  | 0031 | esente |  | GE, ID, IL, ME |  |
 |  |  | 3.— |  | CN |  |
-|  | 0090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  | 0090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  | 0091 | 3.— |  | CN |  |
-|  |  | esente |  | TR |  |
-| 0703. | 1011/1013 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, UA |  |
-|  | 1020/1021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1030/1031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1040/1041 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1050/1051 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1060/1061 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1070/1071 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 1080 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TN, UA |  |
+|  |  | esente |  | ID, TR |  |
+| 0703. | 1011/1013 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 1020/1021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1030/1031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1040/1041 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1050/1051 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1060/1061 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1070/1071 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 1080 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TN, UA |  |
 |  | 9010 | 5.— |  | AL, BA, CAS, CL, JO, JP, KR, LB, MA, ME, MK, PE, RS, SACU, TR, UA |  |
-|  |  | esente |  | CN, CO, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, CO, EC, EG, GE, ID, IL |  |
 |  | 9011 | 5.— |  | AL, BA, CL, CR, JO, JP, KR, LB, MA, ME, MK, PA, RS, SACU, TR, UA |  |
-|  |  | esente |  | CN, CO, EC, EG, GE, GT, IL, PE |  |
+|  |  | esente |  | CN, CO, EC, EG, GE, GT, ID, IL, PE |  |
 |  | 9020 | 5.— |  | AL, BA, CAS, JO, JP, KR, LB, MA, ME, MK, PE, RS, SACU, TR, UA |  |
 |  |  | esente |  | CN, CO, EC, EG, GE, IL |  |
 |  | 9021 | 5.— |  | AL, BA, CR, JO, JP, KR, LB, MA, ME, MK, PA, RS, SACU, TR, UA |  |
@@ -721,57 +740,58 @@ Allegato 2
 |  | 9090 |  | 5.— | MA, MK, TR |  |
 |  |  | 3.50 |  | AL, BA, JO, ME, RS |  |
 |  |  | 5.— |  | JP, KR, SACU |  |
-|  |  | esente |  | CN, CO, EC, EG, GE, GT, IL, PE |  |
-| 0704. | 1010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
-|  | 1011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
-|  | 1020/1021 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
-|  | 1090/1091 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, UA |  |
+|  |  | esente |  | CN, CO, EC, EG, GE, GT, ID, IL, PE |  |
+| 0704. | 1010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 1011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 1020/1021 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 1090/1091 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, UA |  |
 |  | 2010/2011 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
-|  | 9011/9018 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
-|  | 9020/9021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
-|  | 9030/9031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
-|  | 9040/9041 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
-|  | 9050 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
-|  | 9051 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
+|  | 9011/9018 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
+|  | 9020/9021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
+|  | 9030/9031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
+|  | 9040/9041 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, UA |  |
+|  | 9050 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
+|  | 9051 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 |  | 9060 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 9061 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 9063/9064 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, PH |  |
 |  | 9070/9071 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, PH |  |
 |  | 9080/9081 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, PH |  |
 |  | 9090 | 5.— |  | AL, BA, CAS, CL, CO, EC, EG, JO, JP, KR, LB, MA, ME, MK, PE, RS, SACU, UA |  |
+|  |  | 2.50 |  | ID |  |
 |  |  | esente |  | CN, GE, PH |  |
 | 0705. | 1111 | 3.50 |  | AL, BA, CL, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  |  | 5.— |  | CO |  |
 |  | 1118 | 3.50 |  | AL, BA, CL, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  |  | 5.— |  | CO |  |
 |  | 1120 | 3.50 |  | AL, BA, CL, CO, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1121 | 3.50 |  | AL, BA, CL, CO, CR, GT, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1191/1198 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1910/1911 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1920/1921 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1930/1931 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1940/1941 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1950/1951 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 1990/1991 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 2110/2111 | 3.50 |  | AL, BA, CL, CO, CR, GT, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE |  |
+|  |  | esente |  | CN, EC, EG, GE, ID |  |
 |  | 2910/2911 | esente |  | CN |  |
 |  | 2920/2921 | esente |  | CN |  |
 |  | 2930/2931 | esente |  | CN |  |
@@ -783,41 +803,42 @@ Allegato 2
 | 0706. | 1010 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, GT, JP, KR, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 1011 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, JP, KR, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, GT, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, GT, ID, IL |  |
 |  | 1020 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, GT, JP, KR, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 1021 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL, JO |  |
 |  |  | 2.— |  | AL, BA, CO, CR, JP, KR, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, GT, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, GT, ID, IL |  |
 |  | 1030/1031 |  | 2.10 | MA |  |
 |  |  | 1.90 |  | CL |  |
 |  |  | 2.— |  | AL, BA, CO, CR, GT, JP, KR, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9011/9018 | 2.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9021/9028 | 3.50 |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9030/9031 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9040/9041 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9050/9051 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9060/9061 | 5.— |  | AL, BA, CL, CO, CR, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9090 | 5.— |  | AL, BA, CL, CO, CR, EC, EG, GT, JO, JP, KR, MA, ME, PE, RS, SACU |  |
+|  |  | 2.50 |  | ID |  |
 |  |  | esente |  | CN, GE, IL |  |
 | 0707. | 0010/0011 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN |  |
-|  |  | esente |  | CN, EC, EG, GE, TR |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, TR |  |
 |  | 0020/0021 | 5.— |  | AL, BA, CAS, CL, CO, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TN |  |
-|  |  | esente |  | CN, EC, EG, GE, TR |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, TR |  |
 |  | 0030 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, TN |  |
 |  |  | esente |  | CN, CO, EC, EG, GE, TR |  |
 |  | 0031 | 5.— |  | AL, BA, CAS, IL, JO, JP, KR, LB, MA, ME, MK, MX, PS, RS, TN |  |
@@ -835,127 +856,131 @@ Allegato 2
 |  | 1020 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, RS, SACU, TN, TR, UA |  |
 |  | 1021 | 5.— |  | AL, BA, CL, CO, JP, KR, MA, ME, RS, SACU, TN |  |
 |  |  | esente |  | CN, EC, EG, GE, GT, PE, UA |  |
-|  | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2028 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2038 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2041 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2048 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2091 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 2098 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2028 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2031 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2038 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2041 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2048 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2091 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 2098 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, TR, UA |  |
 |  | 9010 |  | 10.— | CO, MA |  |
-|  | 9080 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
+|  | 9080 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
 |  | 9081 | 5.— |  | AL, BA, CL, CO, JP, KR, LB, MA, ME, PE, RS, SACU, TN |  |
-|  |  | esente |  | CN, EC, EG, GE, GT, UA |  |
-|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
-| 0709. | 2010/2011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  |  | esente |  | CN, EC, EG, GE, GT, ID, UA |  |
+|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
+| 0709. | 2010/2011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 2090 |  | 3.50 | MA |  |
 |  |  | 2.50 |  | AL, BA, CL, CO, GT, JO, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
-|  | 3010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
+|  | 3010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
 |  |  | 5.— |  | PS |  |
 |  | 3011 | 5.— |  | AL, BA, CAS, CL, CO, JO, KR, LB, MA, ME, PE, PS, RS, SACU, TR, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 4010/4011 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | BA, CN, EC, EG, GE, IL, ME, PH |  |
+|  |  | esente |  | BA, CN, EC, EG, GE, ID, IL, ME, PH |  |
 |  | 4020/4021 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
-|  |  | esente |  | BA, CN, EC, EG, GE, IL, ME, PH |  |
+|  |  | esente |  | BA, CN, EC, EG, GE, ID, IL, ME, PH |  |
 |  | 4090/4091 | 5.— |  | AL, CAS, CL, CO, JO, JP, KR, LB, MA, PE, RS, SACU, UA |  |
-|  |  | esente |  | BA, CN, EC, EG, GE, IL, ME, PH |  |
-|  | 5100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
-|  | 5900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
+|  |  | esente |  | BA, CN, EC, EG, GE, ID, IL, ME, PH |  |
+|  | 5100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
+|  | 5900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SG, UA |  |
 |  |  | esente |  | SACU | diversi dai tartufi |
-|  | 6011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 6011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 6012 | 5.— |  | AL, BA, CAS, CO, JO, JP, MA, ME, MK, MX, RS |  |
 |  |  |  | 8.60 | EC, GE, PH, UA |  |
 |  |  |  | 5.— | PE |  |
-|  |  | esente |  | CN, IL, TR |  |
-|  | 6090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | CN, ID, IL, TR |  |
+|  | 6090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 7010/7011 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 7090 |  | 5.— | MA |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 9110 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, TR, UA |  |
 |  | 9120 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9200 |  | 5.— | MA, TN, TR |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL |  |
 |  | 9300 | 3.50 |  | AL, BA, CL, CO, CR, JP, KR, LB, ME, PA, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, GT, IL |  |
-|  | 9911 | esente |  | CN |  |
-|  | 9918 | esente |  | CN, CO, EC, IL, PE |  |
-|  | 9920/9921 | esente |  | CN |  |
-|  | 9930 | esente |  | CN, EC |  |
-|  | 9931 | esente |  | CN |  |
+|  |  | esente |  | CN, EC, EG, GE, GT, ID, IL |  |
+|  | 9911 | esente |  | CN, ID |  |
+|  | 9918 | esente |  | CN, CO, EC, ID, IL, PE |  |
+|  | 9920/9921 | esente |  | CN, ID |  |
+|  | 9930 | esente |  | CN, EC, ID |  |
+|  | 9931 | esente |  | CN, ID |  |
 |  | 9940/9941 | 5.— |  | AL, BA, CAS, CL, CO, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 9950/9951 | 5.— |  | AL, BA, CL, CO, CR, JP, KR, LB, MA, ME, PA, PE, RS, SACU, UA |  |
 |  |  | esente |  | JO | di tipo «Baladi» |
-|  |  | esente |  | CN, EC, EG, GE, GT, IL, PH, TR |  |
-|  | 9960/9961 | esente |  | CN |  |
-|  | 9970/9971 | esente |  | CN |  |
+|  |  | esente |  | CN, EC, EG, GE, GT, ID, IL, PH, TR |  |
+|  | 9960/9961 | esente |  | CN, ID |  |
+|  | 9970/9971 | esente |  | CN, ID |  |
 |  | 9980 |  | 5.— | MA |  |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 |  | 9999 |  | 5.— | PS | granoturco dolce |
 |  |  | 3.50 |  | JO | coriandolo |
 |  |  | 3.50 |  | LB | diversi dalla Molochia |
 |  |  | 3.50 |  | AL, BA, CAS, CL, CO, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | esente |  | JO | Okra; Molochia |
 |  |  | esente |  | LB | Molochia |
-|  |  | esente |  | CN, EC, EG, GE, IL, PH |  |
+|  |  | esente |  | CN, EC, EG, GE, ID, IL, PH |  |
 | 0710. | 1010 | 49.50 |  | CN |  |
-|  | 2110 | 33.— |  | CN, EC |  |
-|  | 2210 | 49.50 |  | CN, EC |  |
-|  | 2900 | 42.10 |  | CN |  |
+|  |  | esente |  | ID |  |
+|  | 2110 | 33.— |  | CN, EC, ID |  |
+|  | 2210 | 49.50 |  | CN, EC, ID |  |
+|  | 2291 | 49.50 |  | ID |  |
+|  | 2900 | 42.10 |  | CN, ID |  |
 |  |  | 23.40 |  | EC |  |
-|  | 3090 | 42.10 |  | CN, EC |  |
-|  | 4000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 8011 | 49.50 |  | CN |  |
+|  | 3011 | 49.50 |  | ID |  |
+|  | 3090 | 42.10 |  | CN, EC, ID |  |
+|  | 4000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 8011 | 49.50 |  | CN, ID |  |
 |  |  | 27.50 |  | EC |  |
 |  |  | 22.50 |  | EC | broccoli |
 |  | 8090 | 27.50 |  | PE, TR | asparagi, carciofi, pimenti del genere Capsicum o del genere Pimenta |
 |  |  | esente |  | ME | funghi; olive |
 |  |  | esente |  | BA | pimenti del genere Capsicum o del genere Pimenta; funghi |
-|  |  | 33.— |  | CN |  |
+|  |  | 33.— |  | CN, ID |  |
 |  |  | 20.— |  | EC |  |
-|  | 9011 | 33.— |  | CN |  |
+|  | 9011 | 33.— |  | CN, ID |  |
 |  |  | 27.50 |  | EC |  |
-|  | 9021 | 33.— |  | CN, EC |  |
-|  | 9090 | 28.20 |  | CN |  |
+|  | 9021 | 33.— |  | CN, EC, ID |  |
+|  | 9090 | 28.20 |  | CN, ID |  |
 |  |  | 23.50 |  | EC |  |
-| 0711. | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 4000 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, RS, UA |  |
+| 0711. | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4000 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, UA |  |
 |  |  | esente |  | TN | cetrioli |
-|  | 5100/5900 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9020 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 5100/5900 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, ID, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9020 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9090 | esente |  | JO, PS, RS, TR | pimenti del genere Capsicum o del genere Pimenta |
 |  |  | esente |  | EG, MA, PE | pimenti del genere Capsicum o del genere Pimenta; cipolle mangerecce |
 |  |  | esente |  | LB, MX, SG | cipolle |
 |  |  | esente |  | KR | fagioli dall’occhio (Vigna ungauiculata spp.), piselli, miscele di ortaggi o legumi, non contenenti patate, cipolle e pimenti del genere Capsicum o del genere Pimenta; cipolle |
 |  |  | esente |  | JP | ignami salati |
-|  |  | esente |  | CN, CO, EC, IL, PH |  |
-| 0712. | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, MK, MX, PE, RS, SACU, TR, UA |  |
-|  | 3100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 3200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 3300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | CN, CO, EC, ID, IL, PH |  |
+| 0712. | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, MK, MX, PE, RS, SACU, TR, UA |  |
+|  | 3100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 3200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 3300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 3900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9021 | 10.— |  | AL, BA, CL, CN, CO, EC, EG, GE, IL, KR, MK, PE, PH, RS, SACU |  |
 |  |  |  | 10.— | MA, TN |  |
+|  |  | esente |  | ID |  |
 |  | 9070 |  | 15.— | AL, MA, MK, RS |  |
 |  | 9081 | esente |  | AL, BA, CO, EG, GCC, JP, KR, MA, MK, PE, RS, SACU, TN, TR | aglio e pomodori, non mescolati |
 |  |  | esente |  | CL | pomodori |
-|  |  | esente |  | CN, EC, IL |  |
+|  |  | esente |  | CN, EC, ID, IL |  |
 |  | 9089 | esente |  | AL, BA, CO, MA, PE, RS, SACU, TN, TR | aglio e pomodori, non mescolati |
 |  |  | esente |  | CL, IL | pomodori |
 |  |  | esente |  | GE | pomodori, carote, aglio, bietole rosse |
 |  |  |  | 20.— | MK |  |
 |  |  | 14.— |  | KR | aglio e pomodori, non mescolati |
-|  |  | 14.— |  | EC, EG, GE, IL, PH |  |
+|  |  | 14.— |  | EC, EG, GE, ID, IL, PH |  |
 |  |  | 14.— |  | JP | ramolacci del genere Raphanus sativus |
 |  |  | 17.— |  | CN |  |
 | 0713. | 1012/1013 | esente |  | CN |  |
@@ -963,137 +988,140 @@ Allegato 2
 |  | 1092 | esente |  | CN |  |
 |  | 1099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
 |  | 2012/2013 | esente |  | CN |  |
-|  | 2019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 2019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 2092 |  | 2.25 | TR |  |
-|  |  | esente |  | CN |  |
+|  |  | esente |  | CN, ID |  |
 |  | 2099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
 |  | 3112 | esente |  | CN, EC |  |
 |  | 3113 | esente |  | CN |  |
-|  | 3119 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 3119 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 3192 |  | 4.50 | TR, UA |  |
-|  |  | esente |  | CN |  |
-|  | 3199 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
+|  |  | esente |  | CN, ID |  |
+|  | 3199 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
 |  | 3212 | esente |  | CN, EC |  |
 |  | 3213 | esente |  | CN |  |
-|  | 3219 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 3219 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 3292 | esente |  | CN |  |
 |  | 3299 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  | 3312 | esente |  | CN, EC |  |
 |  | 3313 | esente |  | CN |  |
-|  | 3319 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
+|  | 3319 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, UA |  |
 |  | 3392 | esente |  | CN |  |
 |  | 3399 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  | 3412/3413 | esente |  | CN |  |
-|  | 3419 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 3419 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 3492 | esente |  | CN |  |
 |  | 3499 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  | 3512/3513 | esente |  | CN |  |
-|  | 3519 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 3519 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 3592 | esente |  | CN |  |
 |  | 3599 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  | 3912 | esente |  | CN, EC |  |
 |  | 3913 | esente |  | CN |  |
-|  | 3919 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 3919 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 3992 | esente |  | CN |  |
 |  | 3999 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, PH, RS, SACU, UA |  |
 |  | 4012/4013 | esente |  | CN |  |
-|  | 4019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, PE, RS, SACU, SG, UA |  |
+|  | 4019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, ME, PE, RS, SACU, SG, UA |  |
 |  | 4092 |  | 2.25 | TR |  |
 |  |  | esente |  | CN |  |
-|  | 4099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 4099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 5013 | esente |  | CN, EC |  |
 |  | 5014 | esente |  | CN |  |
-|  | 5015/5018 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, UA |  |
-|  | 5019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, PE, RS, SACU, SG, UA |  |
+|  | 5015/5018 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, PE, RS, SACU, UA |  |
+|  | 5019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, ME, PE, RS, SACU, SG, UA |  |
 |  | 5092 | esente |  | CN |  |
 |  | 5099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, TN, UA |  |
 |  | 6012/6013 | esente |  | CN |  |
-|  | 6019 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 6019 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 6092 | esente |  | CN |  |
 |  | 6099 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, RS, SACU, UA |  |
 |  | 9022/9023 | esente |  | CN |  |
-|  | 9029 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 9029 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JO, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
 |  | 9082 | esente |  | CN |  |
 |  | 9089 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JO, JP, KR, LB, MA, ME, PE, PH, RS, SACU, UA |  |
 | 0714. | 1010 |  | 0.75 | MA |  |
 |  | 1090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | MA |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
 |  | 2010 |  | 0.75 | MA |  |
-|  | 2090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 2090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  |  | 0.75 | MA, PS |  |
 |  | 3010 |  | 0.75 | MA |  |
+|  |  | esente |  | ID |  |
 |  | 3090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
 |  | 4010 |  | 0.75 | MA |  |
+|  |  | esente |  | ID |  |
 |  | 4090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, PE, RS, SACU, UA |  |
 |  | 5010 |  | 0.75 | MA |  |
 |  | 5090 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, PE, RS, SACU, UA |  |
 |  | 9020 |  | 0.75 | MA |  |
+|  |  | esente |  | ID |  |
 |  | 9080 | 0.60 |  | TR |  |
 |  |  |  | 0.75 | EC, MA |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
-| 0801. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 1900 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 2100/2200 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 3200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-| 0802. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, PE, PH, RS, SACU, UA |  |
+| 0801. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 1900 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 2100/2200 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 3100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 3200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 0802. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
 |  |  | esente |  | MA | per l’alimentazione umana |
-|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, PS, RS, SACU, TN, TR, UA |  |
+|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, PS, RS, SACU, TN, TR, UA |  |
 |  |  | esente |  | MA | per l’alimentazione umana |
 |  | 2120 | esente |  | CN |  |
-|  | 2190 | esente |  | CL | contingente doganale annuo di 100 t <br>(voci di tariffa 0802.2190 e 2290) |
-|  |  | esente |  | SACU | contingente doganale annuo di 100 t <br>(voci di tariffa 0802.2190 e 2290) |
-|  |  | esente |  | BA, CN, TR |  |
+|  | 2190 | esente |  | CL | contingente doganale annuo di 100 t<br>(voci di tariffa 0802.2190 e 2290) |
+|  |  | esente |  | SACU | contingente doganale annuo di 100 t<br>(voci di tariffa 0802.2190 e 2290) |
+|  |  | esente |  | BA, CN, ID, TR |  |
 |  | 2220 |  | 12.— | TR |  |
 |  |  | esente |  | CN |  |
-|  | 2290 | esente |  | BA, CN, CO, EC, GE, PE, PH, TR |  |
+|  | 2290 | esente |  | BA, CN, CO, EC, GE, ID, PE, PH, TR |  |
 |  |  | esente |  | MA, SG | per l’alimentazione umana |
-|  |  | esente |  | CL | contingente doganale annuo di 100 t <br>(voci di tariffa 0802.2190 e 2290) |
-|  |  | esente |  | SACU | contingente doganale annuo di 100 t <br>(voci di tariffa 0802.2190 e 2290) |
+|  |  | esente |  | CL | contingente doganale annuo di 100 t<br>(voci di tariffa 0802.2190 e 2290) |
+|  |  | esente |  | SACU | contingente doganale annuo di 100 t<br>(voci di tariffa 0802.2190 e 2290) |
 |  | 3120 | esente |  | CN |  |
-|  | 3190 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 3190 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  | esente |  | MA, SG | per l’alimentazione umana |
 |  | 3220 |  | 4.— | TR |  |
 |  |  | esente |  | CN |  |
-|  | 3290 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
+|  | 3290 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
 |  |  | esente |  | MA, SG | per l’alimentazione umana |
-|  | 4100/4200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 5100/5200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 4100/4200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 5100/5200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | MA | per l’alimentazione umana |
-|  | 6100/9030 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-| 0803. | 1000 | esente |  | CN, CO, CR, EC, GCC, GE, GT, MX, PE, PH |  |
-|  | 9000 | esente |  | CAS, CN, CO, EC, GCC, GE, MX, PE, PH |  |
-| 0804. | 1000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
-|  | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 2020 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 3000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 4000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 5000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 6100/9030 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+| 0803. | 1000 | esente |  | CN, CO, CR, EC, GCC, GE, GT, ID, MX, PE, PH |  |
+|  | 9000 | esente |  | CAS, CN, CO, EC, GCC, GE, ID, MX, PE, PH |  |
+| 0804. | 1000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
+|  | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2020 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 4000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 5000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 | 0805. | 1000 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, ID, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
 |  | 2100 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, ID, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
 |  | 2200 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, ID, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
 |  | 2900 |  | 5.— | MA, PS |  |
 |  |  | 2.— |  | CL, JO, JP, KR |  |
-|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
+|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, HK, ID, IL, LB, ME, MX, PA, PE, PH, RS, SACU, TN, TR |  |
 |  | 4000 |  | 1.50 | PS |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 5000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
-|  | 9000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 5000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
+|  | 9000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
 | 0806. | 1011 | 10.— |  | PS |  |
 |  |  | esente |  | ME | 15.7.–31.8.: contingente doganale annuo di 100 t |
 |  |  | esente |  | JP | «frutta regalo»: contingente doganale annuo di 50 t |
@@ -1109,15 +1137,15 @@ Allegato 2
 |  |  | esente |  | EG | 1.1.–14.7.: contingente doganale annuo di 1200 t |
 |  |  | esente |  | JP | «frutta regalo»: contingente doganale annuo di 50 t |
 |  |  | esente |  | PE | 1.12.–14.7. |
-|  |  | esente |  | CO, EC, IL |  |
+|  |  | esente |  | CO, EC, ID, IL |  |
 |  |  | esente |  | ME | 1.6.–14.7.: contingente doganale annuo di 100 t |
 |  |  | esente |  | TR | contingente doganale annuo di 1000 t |
 |  |  | esente |  | BA | contingente doganale annuo di 500 t |
 |  |  | 9.— |  | CN |  |
 |  | 1021 | esente |  | CN |  |
-|  | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EG, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
-| 0807. | 1100/1900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, TN, TR, UA |  |
-|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MX, PE, PS, RS, SACU, TN, TR, UA |  |
+| 0807. | 1100/1900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, TN, TR, UA |  |
+|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 | 0808. | 1011 | esente |  | AL, BA, CN, CO, GE, HK, MA, ME, MK, RS, SACU, UA |  |
 |  |  |  | 2.— | CL, EC, KR, LB, PE |  |
 |  | 1021 | esente |  | AL, BA, CN, CO, GE, HK, JP, MA, ME, MK, RS, SACU, UA |  |
@@ -1156,12 +1184,12 @@ Allegato 2
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
 |  | 2911 | esente |  | AL, BA, CL, CN, GE, HK, JP, MA, ME, MK, RS, SACU, TR, UA |  |
 |  |  |  | 3.— | CO, EC, EG, KR, LB, PE |  |
-|  | 3010 | esente |  | EG | contingente doganale annuo di 500 t <br>(voci di tariffa 0809.3010 e 3020) |
-|  |  | esente |  | BA, ME | contingente doganale annuo di 200 t <br>(voci di tariffa 0809.3010 e 3020) |
+|  | 3010 | esente |  | EG | contingente doganale annuo di 500 t<br>(voci di tariffa 0809.3010 e 3020) |
+|  |  | esente |  | BA, ME | contingente doganale annuo di 200 t<br>(voci di tariffa 0809.3010 e 3020) |
 |  |  | esente |  | JP | «frutta regalo»: contingente doganale annuo di 50 t |
 |  |  | esente |  | CN, IL, TR |  |
-|  | 3020 | esente |  | EG | contingente doganale annuo di 500 t <br>(voci di tariffa 0809.3010 e 3020) |
-|  |  | esente |  | BA, ME | contingente doganale annuo di 200 t <br>(voci di tariffa 0809.3010 e 3020) |
+|  | 3020 | esente |  | EG | contingente doganale annuo di 500 t<br>(voci di tariffa 0809.3010 e 3020) |
+|  |  | esente |  | BA, ME | contingente doganale annuo di 200 t<br>(voci di tariffa 0809.3010 e 3020) |
 |  |  | esente |  | JP | «frutta regalo»: contingente doganale annuo di 50 t |
 |  |  | esente |  | CN, EC, IL, TR |  |
 |  | 4012/4013 | esente |  | AL, BA, CAS, CL, CN, GE, HK, IL, JO, JP, MA, ME, MK, MX, PS, RS, SACU, TR, UA |  |
@@ -1176,20 +1204,20 @@ Allegato 2
 |  | 1011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PS, RS, SACU, TR, UA |  |
 |  | 2010/2011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, MA, ME, MK, MX, PE, RS, SACU, UA |  |
 |  | 2020/2021 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, MA, ME, MK, MX, PE, RS, SACU, UA |  |
-|  | 2030 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, MA, ME, MK, MX, PE, RS, SACU, UA |  |
+|  | 2030 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, MA, ME, MK, MX, PE, RS, SACU, UA |  |
 |  | 3012 | esente |  | AL, BA, CN, GE, HK, MA, ME, MK, MX, RS, SACU |  |
 |  |  |  | 5.— | CO, EC, GCC, KR, LB, PE |  |
 |  |  | 5.— |  | JP |  |
 |  | 3021/3022 | esente |  | AL, BA, CL, CN, GE, HK, MA, ME, MK, MX, RS, SACU, SG |  |
 |  |  |  | 5.— | CO, EC, GCC, KR, LB, PE |  |
 |  |  | 5.— |  | JP |  |
-|  | 4000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
-|  | 5000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, UA |  |
-|  | 6000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 7000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR |  |
-|  | 9092 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
+|  | 4000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 5000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, UA |  |
+|  | 6000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 7000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR |  |
+|  | 9092 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TN, TR, UA |  |
 |  | 9098 | esente |  | TN | melagrane |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR |  |
 | 0811. | 1000 |  | 22.50 | MA, MX | per la trasformazione industriale, senza aggiunta di zucchero o di altri dolcificanti |
 |  |  | 15.50 |  | BA, CL, RS | per la trasformazione industriale, senza aggiunta di zucchero o di altri dolcificanti |
 |  |  | 15.50 |  | CO, CR, JP, KR, PE, SACU |  |
@@ -1207,12 +1235,12 @@ Allegato 2
 |  |  | 30.40 |  | CN |  |
 |  |  | esente |  | GE | per la trasformazione industriale, senza aggiunta di zucchero o di altri dolcificanti |
 |  |  | 15.— |  | EC |  |
-|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, PE, PH, RS, SACU |  |
-|  | 9021/9029 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, MA, ME, PE, PH, RS, SACU |  |
+|  | 9021/9029 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9090 | esente |  | MA, MK, SG | per la trasformazione industriale, senza aggiunta di zucchero o di altri dolcificanti |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, ME, MX, PE, PH, RS, SACU, TR |  |
-| 0812. | 1000 | esente |  | CN |  |
-|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, ME, MX, PE, PH, RS, SACU, TR |  |
+| 0812. | 1000 | esente |  | CN, ID |  |
+|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 9080 |  | 2.— | MA, MX | fragole |
 |  |  |  | 5.— | TN | agrumi |
 |  |  |  | 5.— | MA | agrumi; lamponi, ribes |
@@ -1221,69 +1249,69 @@ Allegato 2
 |  |  | 3.50 |  | AL, CL, CO, EG, KR, PE, RS, SACU | diversi dalle fragole |
 |  |  | esente |  | CN, EC, IL |  |
 | 0813. | 1000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GE, IL, JP, LB, MA, ME, MK, MX, PE, RS, SACU, SG, TN, TR, UA |  |
-|  | 2010/2090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 2010/2090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 3000 |  | 9.— | MK |  |
-|  |  | 29.— |  | AL, BA, CL, CO, EC, EG, GE, JP, LB, ME, PE, RS, SACU, UA |  |
+|  |  | 29.— |  | AL, BA, CL, CO, EC, EG, GE, ID, JP, LB, ME, PE, RS, SACU, UA |  |
 |  |  | 30.40 |  | CN |  |
 |  | 4011 |  | 2.40 | MK |  |
-|  |  | 7.60 |  | AL, BA, CO, EC, EG, GE, JP, LB, ME, PE, PH, RS, SACU, UA |  |
+|  |  | 7.60 |  | AL, BA, CO, EC, EG, GE, ID, JP, LB, ME, PE, PH, RS, SACU, UA |  |
 |  |  | 8.— |  | CN |  |
-|  | 4019 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
-|  | 4020 | esente |  | CN |  |
-|  | 4089 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 4019 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+|  | 4020 | esente |  | CN, ID |  |
+|  | 4089 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
 |  | 4099 |  | 8.— | MK, TR | frutta tropicali |
 |  |  | esente |  | JP, KR | cachi («Persimmon») |
 |  |  | 2.— |  | CO, EG, KR, LB, PE, SACU | frutta tropicali |
-|  |  | esente |  | CN, EC, PH |  |
+|  |  | esente |  | CN, EC, ID, PH |  |
 |  | 5019 |  | 1.20 | MK |  |
 |  |  | 1.— |  | CO, EG, JP, KR, LB, SACU | contenenti frutta tropicali |
 |  |  | 1.— |  | AL, RS |  |
 |  |  | esente |  | PE | contenenti frutta tropicali |
-|  |  | esente |  | CN, EC, GE |  |
+|  |  | esente |  | CN, EC, GE, ID |  |
 |  | 5021 |  | 2.— | JP | contenenti frutta tropicali |
 |  | 5029 |  | 2.— | TR | contenenti frutta tropicali |
 |  |  |  | 2.40 | MK |  |
 |  |  | 1.— |  | CO, EG, JP, KR, LB, SACU | contenenti frutta tropicali |
 |  |  | 1.— |  | AL, RS |  |
 |  |  | esente |  | PE | contenenti frutta tropicali |
-|  |  | esente |  | CN, EC, GE |  |
-|  | 5089 | esente |  | CN |  |
-|  | 5099 | esente |  | CN, PH |  |
-| 0814. | 0000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TN, TR, UA |  |
-| 0901. | 1100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | CN, EC, GE, ID |  |
+|  | 5089 | esente |  | CN, ID |  |
+|  | 5099 | esente |  | CN, ID, PH |  |
+| 0814. | 0000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, MA, ME, MX, PE, RS, SACU, SG, TN, TR, UA |  |
+| 0901. | 1100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9011 | esente |  | AL, CA, CL, GCC, JP, KR, PS, RS, SACU, SG |  |
-|  | 9019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0902. | 1000/4000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 0903. | 0000 | esente |  | CA, CAS, CL, CN, EC, GCC, GE, JP, KR, LB, MX, SACU, SG, TR, UA |  |
-| 0904. | 1100/1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 2100/2200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-| 0905. | 1000/2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0906. | 1100/1900 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, SG, TR, UA |  |
-| 0907. | 1000/2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 0908. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
-|  | 2100 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 2200 | esente |  | AL, BA, CAS, CN, CO, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
-|  | 3100 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 3200 | esente |  | AL, BA, CAS, CN, CO, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
-| 0909. | 2100/2200 | esente |  | AL, BA, CAS, CN, CO, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 3100/6110 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 6120 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 9019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0902. | 1000/4000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 0903. | 0000 | esente |  | CA, CAS, CL, CN, EC, GCC, GE, ID, JP, KR, LB, MX, SACU, SG, TR, UA |  |
+| 0904. | 1100/1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2100/2200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 0905. | 1000/2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0906. | 1100/1900 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, SG, TR, UA |  |
+| 0907. | 1000/2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 0908. | 1100 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 1200 | esente |  | AL, BA, CAS, CL, CN, CO, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
+|  | 2100 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2200 | esente |  | AL, BA, CAS, CN, CO, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
+|  | 3100 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3200 | esente |  | AL, BA, CAS, CN, CO, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU, TR, UA |  |
+| 0909. | 2100/2200 | esente |  | AL, BA, CAS, CN, CO, EG, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 3100/6110 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 6120 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
 |  |  | esente |  | MX, SG | semi di finocchio; bacche di ginepro |
-|  | 6210 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 6220 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 6210 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 6220 | esente |  | AL, BA, CAS, CL, CN, CO, EG, GCC, GE, HK, ID, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
 |  |  | esente |  | MX, SG | semi di finocchio; bacche di ginepro |
-| 0910. | 1100/1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 2000 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
-|  | 3000 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 9100 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, PE, PH, RS, SACU, TR, UA |  |
+| 0910. | 1100/1200 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 2000 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, IL, JP, KR, LB, MA, ME, PE, RS, SACU, TR, UA |  |
+|  | 3000 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 9100 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, PE, PH, RS, SACU, TR, UA |  |
 |  |  | esente |  | CL | curry |
-|  | 9900 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, PE, PH, RS, SACU, TR, UA |  |
+|  | 9900 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, PE, PH, RS, SACU, TR, UA |  |
 |  |  | esente |  | CA, JO, MA, MX, SG | timo; foglie di alloro |
 | 1001. | 1100/1910 | esente |  | CN |  |
 |  | 1921 |  | 1.— | CA |  |
@@ -1291,32 +1319,32 @@ Allegato 2
 |  | 1940/1990 | esente |  | CN |  |
 |  | 9910 | esente |  | CN |  |
 |  | 9940 | esente |  | CN |  |
-|  | 9990 | esente |  | AL, BA, CN, EC, GE, HK, KR, ME, RS, UA |  |
+|  | 9990 | esente |  | AL, BA, CN, EC, GE, HK, ID, KR, ME, RS, UA |  |
 | 1002. | 9010 | esente |  | CN |  |
 |  | 9040 | esente |  | CN |  |
-|  | 9090 | esente |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, RS |  |
+|  | 9090 | esente |  | AL, BA, CN, EC, GE, HK, ID, JP, KR, ME, RS |  |
 | 1003. | 9010/9030 | esente |  | CN |  |
 |  | 9060 | esente |  | CN |  |
-|  | 9090 | esente |  | AL, BA, CN, EC, GE, HK, KR, ME, RS, UA |  |
+|  | 9090 | esente |  | AL, BA, CN, EC, GE, HK, ID, KR, ME, RS, UA |  |
 | 1004. | 9010 | esente |  | CN |  |
 |  | 9040 | esente |  | CN |  |
-|  | 9090 | esente |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, RS, UA |  |
+|  | 9090 | esente |  | AL, BA, CN, EC, GE, HK, ID, JP, KR, ME, RS, UA |  |
 | 1005. | 9010 | esente |  | CN |  |
 |  | 9021 | esente |  | PH |  |
 |  | 9040 | esente |  | CN, PH |  |
-|  | 9090 | esente |  | AL, BA, CN, CO, EC, GE, HK, KR, ME, PE, PH, RS, UA |  |
+|  | 9090 | esente |  | AL, BA, CN, CO, EC, GE, HK, ID, KR, ME, PE, PH, RS, UA |  |
 | 1006. | 1010 |  | 0.60 | TR |  |
 |  |  | esente |  | CN |  |
-|  | 1090 | esente |  | AL, BA, CN, EC, EG, GE, HK, KR, LB, ME, PH, RS, SACU, TR |  |
+|  | 1090 | esente |  | AL, BA, CN, EC, EG, GE, HK, ID, KR, LB, ME, PH, RS, SACU, TR |  |
 |  | 2010 |  | 0.60 | TR |  |
 |  |  | esente |  | CN |  |
-|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, KR, LB, ME, PE, RS, SACU, TR |  |
+|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GE, HK, ID, KR, LB, ME, PE, RS, SACU, TR |  |
 |  | 3010 |  | 3.— | CO, PE, TR |  |
 |  |  | esente |  | CN |  |
-|  | 3090 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, LB, ME, MK, PA, PE, PH, RS, SACU, TR |  |
+|  | 3090 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, ID, LB, ME, MK, PA, PE, PH, RS, SACU, TR |  |
 |  | 4010 |  | 3.— | CO, PE, TR |  |
 |  |  | esente |  | CN |  |
-|  | 4090 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, LB, ME, PA, PE, PH, RS, SACU, TR |  |
+|  | 4090 | esente |  | AL, BA, CN, CO, CR, EC, EG, GE, HK, ID, LB, ME, PA, PE, PH, RS, SACU, TR |  |
 | 1007. | 1000 | esente |  | CN, CO, CR, GE, JP, KR, PE, UA |  |
 |  | 9010 | esente |  | CN |  |
 |  | 9021 |  | 1.90 | CN |  |
@@ -1325,41 +1353,41 @@ Allegato 2
 | 1008. | 1010 | esente |  | CN |  |
 |  | 1021 |  | 1.90 | CN |  |
 |  | 1040 | esente |  | CN |  |
-|  | 1090/2100 | esente |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, RS, UA |  |
+|  | 1090/2100 | esente |  | AL, BA, CN, EC, GE, HK, ID, JP, KR, ME, RS, UA |  |
 |  | 2910 | esente |  | CN |  |
 |  | 2921 |  | 1.90 | CN |  |
 |  | 2940 | esente |  | CN |  |
-|  | 2990 | esente |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, RS, UA |  |
+|  | 2990 | esente |  | AL, BA, CN, EC, GE, HK, ID, JP, KR, ME, RS, UA |  |
 |  | 3010 | esente |  | CN |  |
 |  | 3020 | 24.30 |  | CN |  |
 |  | 3040 | esente |  | CN |  |
-|  | 3090 | esente |  | AL, BA, CN, EC, EG, GE, HK, JP, KR, MA, ME, RS, UA |  |
+|  | 3090 | esente |  | AL, BA, CN, EC, EG, GE, HK, ID, JP, KR, MA, ME, RS, UA |  |
 |  | 4010 | esente |  | CN |  |
 |  | 4040 | esente |  | CN |  |
-|  | 4090 | esente |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, MA, ME, PE, RS, UA |  |
+|  | 4090 | esente |  | AL, BA, CN, CO, EC, GE, HK, ID, JP, KR, MA, ME, PE, RS, UA |  |
 |  | 5010 | esente |  | CN, EC |  |
 |  | 5021 | esente |  | EC |  |
 |  | 5029 | esente |  | EC, PE |  |
 |  | 5040 | esente |  | CN, EC |  |
-|  | 5090 | esente |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, MA, ME, PE, RS, UA |  |
+|  | 5090 | esente |  | AL, BA, CN, CO, EC, GE, HK, ID, JP, KR, MA, ME, PE, RS, UA |  |
 |  | 6020 | esente |  | CN |  |
 |  | 6050 | esente |  | CN |  |
-|  | 6090 | esente |  | AL, BA, CN, EC, GE, HK, JP, KR, MA, ME, RS, UA |  |
+|  | 6090 | esente |  | AL, BA, CN, EC, GE, HK, ID, JP, KR, MA, ME, RS, UA |  |
 |  | 9010 | esente |  | CN, EC |  |
 |  | 9023 | esente |  | EC | amaranto (Amaranthus L.) |
-|  | 9024 | esente |  | AL, CN, EC, GE, HK, KR, RS, UA |  |
+|  | 9024 | esente |  | AL, CN, EC, GE, HK, ID, KR, RS, UA |  |
 |  | 9027 | esente |  | PE | kiwicha (Amaranthus caudatus L.) |
 |  | 9040 | esente |  | CN |  |
-|  | 9090 | esente |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, MA, ME, PE, RS, UA |  |
-| 1101. | 0041 | esente |  | CN |  |
-|  | 0090 | esente |  | AL, BA, CN, EC, GE, HK, KR, ME, PH, RS, TR, UA |  |
-| 1102. | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GE, HK, KR, ME, PE, RS, UA |  |
-|  | 9018 | esente |  | AL, BA, CN, EC, GE, HK, KR, ME, RS, UA |  |
-|  | 9048 | esente |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, RS, UA |  |
-|  | 9051 |  | 6.50 | CN, EC |  |
+|  | 9090 | esente |  | AL, BA, CN, CO, EC, GE, HK, ID, JP, KR, MA, ME, PE, RS, UA |  |
+| 1101. | 0041 | esente |  | CN, ID |  |
+|  | 0090 | esente |  | AL, BA, CN, EC, GE, HK, ID, KR, ME, PH, RS, TR, UA |  |
+| 1102. | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GE, HK, ID, KR, ME, PE, RS, UA |  |
+|  | 9018 | esente |  | AL, BA, CN, EC, GE, HK, ID, KR, ME, RS, UA |  |
+|  | 9048 | esente |  | AL, BA, CN, EC, GE, HK, ID, JP, KR, ME, RS, UA |  |
+|  | 9051 |  | 6.50 | CN, EC, ID |  |
 |  |  |  | 12.80 | PH |  |
-|  | 9059 | esente |  | CN, EC, PH |  |
-|  | 9069 | esente |  | AL, BA, CN, EC, GE, HK, KR, ME, RS, UA |  |
+|  | 9059 | esente |  | CN, EC, ID, PH |  |
+|  | 9069 | esente |  | AL, BA, CN, EC, GE, HK, ID, KR, ME, RS, UA |  |
 | 1103. | 1111 | esente |  | CN |  |
 |  | 1119 |  | 6.50 | CN |  |
 |  | 1191 | esente |  | CN |  |
@@ -1377,6 +1405,7 @@ Allegato 2
 |  | 1911 | esente |  | CN |  |
 |  | 1921 | esente |  | CN |  |
 |  | 1991 | esente |  | CN |  |
+|  | 1999 | esente |  | ID |  |
 |  | 2210 | esente |  | CN |  |
 |  | 2290/2310 | esente |  | CN |  |
 |  | 2911 | esente |  | CN |  |
@@ -1386,18 +1415,20 @@ Allegato 2
 |  | 2939 | esente |  | CN, EC |  |
 |  | 2991 | esente |  | CN |  |
 |  | 2999 | esente |  | CN, EC, PH |  |
-|  | 3011 |  | 8.30 | CN |  |
-|  | 3012 |  | 7.70 | CN |  |
-|  | 3039 |  | 9.50 | CN |  |
+|  | 3011 |  | 8.30 | CN, ID |  |
+|  | 3012 |  | 7.70 | CN, ID |  |
+|  | 3039 |  | 9.50 | CN, ID |  |
+|  | 3089 | esente |  | ID |  |
 |  | 3091 | esente |  | CN |  |
-|  | 3099 | esente |  | CN, CO, CR, PE |  |
+|  | 3092 | esente |  | ID |  |
+|  | 3099 | esente |  | CN, CO, CR, ID, PE |  |
 | 1105. | 1011 | 27.— |  | CN |  |
 |  | 1090 | 45.90 |  | CN |  |
 |  | 2011 | 27.— |  | CN |  |
 |  | 2090 | 45.90 |  | CN |  |
 | 1106. | 1090 | esente |  | CN, CO, EC, GE, PE, SACU |  |
-|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GE, HK, KR, ME, PE, RS, SACU, TR |  |
-|  | 3090 | esente |  | AL, BA, CN, CO, EC, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU, TR |  |
+|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GE, HK, ID, KR, ME, PE, RS, SACU, TR |  |
+|  | 3090 | esente |  | AL, BA, CN, CO, EC, GE, HK, ID, JP, KR, LB, ME, PE, PH, RS, SACU, TR |  |
 | 1107. | 1011 | esente |  | CN |  |
 |  | 1019 | esente |  | CN, CO, CR, PE |  |
 |  | 1091 | esente |  | CN |  |
@@ -1407,71 +1438,78 @@ Allegato 2
 |  | 2091 | esente |  | CN |  |
 |  | 2099 | esente |  | CN |  |
 | 1108. | 1110 |  | 5.— | CO, PE, UA |  |
-|  |  | esente |  | CN |  |
-|  | 1190 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | CN, ID |  |
+|  | 1190 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | 2.40 |  | CN |  |
 |  | 1210 |  | 5.— | CO, PE, UA |  |
-|  |  | esente |  | CN |  |
-|  | 1290 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU, UA |  |
+|  |  | esente |  | CN, ID |  |
+|  | 1220 | esente |  | ID |  |
+|  | 1290 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU, UA |  |
 |  | 1310 |  | 3.— | CO, PE, UA |  |
-|  |  | esente |  | CN |  |
-|  | 1390 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | CN, ID |  |
+|  | 1320 | esente |  | ID |  |
+|  | 1390 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | 1.60 |  | CN |  |
 |  | 1410 |  | 6.— | CO, PE |  |
-|  |  | esente |  | CN |  |
-|  | 1490 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU |  |
+|  |  | esente |  | CN, ID |  |
+|  | 1490 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 1.60 |  | CN |  |
 |  | 1911 |  | 3.— | CO, PE |  |
-|  |  | esente |  | CN |  |
-|  | 1919 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU |  |
+|  |  | esente |  | CN, ID |  |
+|  | 1919 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 1.60 |  | CN |  |
 |  | 1991 |  | 5.— | CO, PE |  |
-|  |  | esente |  | CN |  |
-|  | 1999 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, PH, RS, SACU |  |
+|  |  | esente |  | CN, ID |  |
+|  | 1999 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 2.40 |  | CN |  |
 |  | 2010 |  | 5.— | CO, PE, UA |  |
-|  |  | esente |  | CN |  |
-|  | 2090 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | CN, ID |  |
+|  | 2090 | esente |  | AL, BA, CAS, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, UA |  |
 |  |  | 2.40 |  | CN |  |
 | 1109. | 0000 | 1.20 |  | CN |  |
-| 1201. | 1000 |  | 0.10 | CO, CR, GT, PE |  |
+|  |  | esente |  | ID |  |
+| 1201. | 1000 |  | 0.10 | CO, CR, GT, ID, PE |  |
 |  |  |  | 0.05 | CN |  |
 |  | 9026/9027 |  | 0.05 | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9091 | esente |  | CN |  |
-|  | 9099 |  | 0.10 | CO, CR, GT, PE |  |
+|  | 9099 |  | 0.10 | CO, CR, GT, ID, PE |  |
 |  |  |  | 0.05 | CN |  |
-| 1202. | 3000 | esente |  | AL, BA, CA, CAS, EG, ME, RS, SG, TR, UA |  |
+| 1202. | 3000 | esente |  | AL, BA, CA, CAS, EG, ID, ME, RS, SG, TR, UA |  |
 |  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 4123 |  | 5.10 | CN |  |
-|  | 4124 |  | 4.35 | CN |  |
+|  | 4123 |  | 5.10 | CN, ID |  |
+|  | 4124 |  | 4.35 | CN, ID |  |
 |  | 4126/4127 |  | 0.05 | CN |  |
-|  | 4191 | esente |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | ID |  |
+|  | 4191 | esente |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 4199 | esente |  | AL, BA, CA, CAS, EG, ME, RS, SG, TR, UA |  |
-|  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
+|  |  |  | 0.10 | CO, EC, GCC, GE, ID, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 4223 | esente |  | CN |  |
+|  | 4223 | esente |  | CN, ID |  |
 |  |  |  | 0.10 | TR |  |
-|  | 4224 |  | 5.70 | CN |  |
+|  | 4224 |  | 5.70 | CN, ID |  |
 |  |  |  | 0.10 | TR |  |
 |  | 4226/4227 |  | 0.05 | CN |  |
 |  |  |  | 0.10 | TR |  |
-|  | 4291 | esente |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | ID |  |
+|  | 4291 | esente |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 4299 | esente |  | AL, BA, CA, CAS, EG, ME, RS, SG, UA |  |
 |  |  | 0.08 |  | TR |  |
-|  |  |  | 0.10 | CO, EC, GCC, GE, JP, KR, PE, SACU |  |
+|  |  |  | 0.10 | CO, EC, GCC, GE, ID, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-| 1203. | 0023 |  | 8.30 | CN |  |
-|  | 0024 |  | 7.70 | CN |  |
+| 1203. | 0023 |  | 8.30 | CN, ID |  |
+|  | 0024 |  | 7.70 | CN, ID |  |
 |  | 0026/0027 |  | 0.05 | CN |  |
+|  |  | esente |  | ID |  |
 |  | 0090 | 0.08 |  | TR |  |
-|  |  |  | 0.10 | CO, CR, GE, PE, PH |  |
+|  |  |  | 0.10 | CO, CR, GE, ID, PE, PH |  |
 |  |  |  | 0.05 | CN |  |
 | 1204. | 0023 |  | 5.05 | CN |  |
 |  | 0024 |  | 4.30 | CN |  |
 |  | 0026/0027 |  | 0.05 | CN |  |
-|  | 0091 | esente |  | AL, BA, CA, CN, CR, EC, GE, GT, HK, JP, KR, ME, MX, RS |  |
-|  | 0099 | esente |  | CA, GE |  |
+|  | 0091 | esente |  | AL, BA, CA, CN, CR, EC, GE, GT, HK, ID, JP, KR, ME, MX, RS |  |
+|  | 0099 | esente |  | CA, GE, ID |  |
 |  |  |  | 0.10 | CO, CR, GT, PE |  |
 |  |  |  | 0.05 | CN |  |
 | 1205. | 1023 |  | 5.30 | CN |  |
@@ -1479,6 +1517,7 @@ Allegato 2
 |  | 1026/1027 |  | 0.05 | CN |  |
 |  | 1031/1039 |  | 0.10 | CO, CR, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
+|  | 1040 | esente |  | ID |  |
 |  | 1056/1057 |  | 0.05 | CN |  |
 |  | 1061/1069 |  | 0.10 | CO, CR, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
@@ -1494,22 +1533,24 @@ Allegato 2
 |  | 0031 | esente |  | CA, SG |  |
 |  |  |  | 0.10 | CO, CR, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 0039 | esente |  | CA, SG |  |
+|  | 0039 | esente |  | CA, ID, SG |  |
 |  |  |  | 0.10 | CO, CR, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 0056/0057 |  | 0.05 | CN |  |
 |  | 0061 | esente |  | CA, SG |  |
 |  |  |  | 0.10 | CO, CR, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 0069 | esente |  | CA, SG |  |
+|  | 0069 | esente |  | CA, ID, SG |  |
 |  |  |  | 0.10 | CO, CR, GE, JP, KR, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-| 1207. | 1023 |  | 6.05 | CN |  |
-|  | 1024 |  | 5.30 | CN |  |
+| 1207. | 1023 |  | 6.05 | CN, ID |  |
+|  | 1024 |  | 5.30 | CN, ID |  |
 |  | 1026 |  | 0.25 | CN |  |
+|  |  | esente |  | ID |  |
 |  | 1027 |  | 0.30 | CN |  |
+|  |  | esente |  | ID |  |
 |  | 1091/1099 | esente |  | TR |  |
-|  |  |  | 0.10 | GE, JP, KR, LB, SACU |  |
+|  |  |  | 0.10 | GE, ID, JP, KR, LB, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 2100 |  | 0.10 | CO, CR, GE, GT, IL, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
@@ -1524,13 +1565,14 @@ Allegato 2
 |  | 3091/3099 | esente |  | TR |  |
 |  |  |  | 0.10 | GE, JP, KR, LB, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 4023 |  | 7.10 | CN |  |
-|  | 4024 |  | 6.40 | CN |  |
+|  | 4023 |  | 7.10 | CN, ID |  |
+|  | 4024 |  | 6.40 | CN, ID |  |
 |  | 4026/4027 |  | 0.05 | CN |  |
+|  |  | esente |  | ID |  |
 |  | 4091 | esente |  | CR, GT, MA, MX, SG |  |
-|  |  |  | 0.10 | CO, GE, JP, KR, LB, PE, SACU |  |
+|  |  |  | 0.10 | CO, GE, ID, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 4099 |  | 0.10 | CO, CR, GE, GT, JP, KR, LB, PE, SACU |  |
+|  | 4099 |  | 0.10 | CO, CR, GE, GT, ID, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
 |  | 5023 |  | 2.85 | CN |  |
 |  | 5024 |  | 2.15 | CN |  |
@@ -1557,119 +1599,129 @@ Allegato 2
 |  | 9116/9117 |  | 0.05 | CN |  |
 |  | 9118/9119 |  | 0.10 | CO, GE, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 9923 |  | 5.05 | CN |  |
-|  | 9924 |  | 4.30 | CN |  |
+|  | 9923 |  | 5.05 | CN, ID |  |
+|  | 9924 |  | 4.30 | CN, ID |  |
 |  | 9925/9926 |  | 0.05 | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9927/9929 | esente |  | TR |  |
-|  |  |  | 0.10 | CO, CR, GE, GT, JP, KR, LB, PE, SACU |  |
+|  |  |  | 0.10 | CO, CR, GE, GT, ID, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-|  | 9984 |  | 7.15 | CN |  |
-|  | 9985 |  | 6.45 | CN |  |
+|  | 9984 |  | 7.15 | CN, ID |  |
+|  | 9985 |  | 6.45 | CN, ID |  |
 |  | 9986 |  | 0.05 | CN |  |
-|  |  | esente |  | EC |  |
+|  |  | esente |  | EC, ID |  |
 |  | 9987 |  | 0.05 | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9988/9989 | esente |  | EC, TR |  |
-|  |  |  | 0.10 | CO, CR, GE, GT, JP, KR, LB, PE, SACU |  |
+|  |  |  | 0.10 | CO, CR, GE, GT, ID, JP, KR, LB, PE, SACU |  |
 |  |  |  | 0.05 | CN |  |
-| 1208. | 1090 | esente |  | AL, BA, CO, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
+| 1208. | 1090 | esente |  | AL, BA, CO, GE, HK, ID, JP, KR, LB, ME, PE, PH, RS, SACU |  |
 |  |  | 0.50 |  | CN |  |
 |  | 9090 |  | 0.50 | TR |  |
-|  |  | esente |  | AL, BA, CO, GE, HK, JP, KR, LB, ME, PE, PH, RS, SACU |  |
+|  |  | esente |  | AL, BA, CO, GE, HK, ID, JP, KR, LB, ME, PE, PH, RS, SACU |  |
 |  |  | 0.50 |  | CN |  |
-| 1209. | 1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-|  | 2100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 2200/2300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR |  |
-|  | 2400 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 2500 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+| 1209. | 1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 2100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 2200/2300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, PE, RS, SACU, TR |  |
+|  | 2400 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 2500 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, ID, JP, KR, ME, PE, RS, SACU, TR, UA |  |
 |  | 2912 | esente |  | CN |  |
-|  | 2919 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, JP, KR, ME, PE, RS, SACU, TR, UA |  |
-|  | 2960 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, JP, KR, ME, PE, RS, SACU, TR, UA |  |
-|  | 2970 | esente |  | CN |  |
-|  | 2980 | esente |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
-|  | 2990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
-|  | 3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-|  | 9100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
+|  | 2919 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, ID, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 2960 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, ID, JP, KR, ME, PE, RS, SACU, TR, UA |  |
+|  | 2970 | esente |  | CN, ID |  |
+|  | 2980 | esente |  | AL, BA, CA, CAS, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, PE, RS, SACU, TR, UA |  |
+|  | 2990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
+|  | 3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 9100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, UA |  |
 |  | 9912 | esente |  | CN |  |
-|  | 9919 | esente |  | CN |  |
-|  | 9999 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
-| 1210. | 1000/2000 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, UA |  |
-| 1211. | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 3000/4000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 5000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9919 | esente |  | CN, ID |  |
+|  | 9999 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, UA |  |
+| 1210. | 1000/2000 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, UA |  |
+| 1211. | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 3000/4000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 5000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, ID, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | MA | diversi dalle radici di liquirizia |
-| 1212. | 2100 | esente |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
+| 1212. | 2100 | esente |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
 |  | 2910 |  | 0.50 | MA, TR |  |
-|  | 2990 | esente |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
-|  | 9190 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-|  | 9210 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-|  | 9299 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
-|  | 9390 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 9490 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  |  | esente |  | ID |  |
+|  | 2990 | esente |  | AL, BA, CA, CAS, CL, CN, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PH, RS, SACU, SG, TR, UA |  |
+|  | 9190 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 9210 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 9291 | esente |  | ID |  |
+|  | 9299 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MX, PE, RS, SACU, TR, UA |  |
+|  | 9310 | esente |  | ID |  |
+|  | 9390 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 9490 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 9920 | esente |  | ID |  |
 |  | 9990 | esente |  | MA, TN | noccioli e mandorle di albicocche, di pesche (comprese le pesche noci) o di prugne |
 |  |  | esente |  | JO | foglie di vite fresche per l’alimentazione umana |
 |  |  | esente |  | SG | diversi dai noccioli e dalle mandorle di albicocche, di pesche (comprese le pesche noci) o di prugne |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR, UA |  |
-| 1213. | 0010 | esente |  | AL, BA, CN, EC, GE, HK, JP, KR, ME, MX, RS |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR, UA |  |
+| 1213. | 0010 | esente |  | AL, BA, CN, EC, GE, HK, ID, JP, KR, ME, MX, RS |  |
 |  | 0091/0099 | esente |  | CN |  |
-| 1214. | 1090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
-| 1301. | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
-|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9080 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+| 1214. | 1090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+| 1301. | 2000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG |  |
+|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9080 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | CL | diversi dalla gomma lacca |
-| 1302. | 1100 | esente |  | CN, EC, EG, GE, JP, MA, MX, SACU, TR, UA |  |
-|  | 1200/1300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1400 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, IL, JP, KR, LB, ME, MK, MX, PE, PS, RS, SACU, SG, TR, UA |  |
-|  | 1900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1302. | 1100 | esente |  | CN, EC, EG, GE, ID, JP, MA, MX, SACU, TR, UA |  |
+|  | 1200/1300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1400 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PS, RS, SACU, SG, TR, UA |  |
+|  | 1900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | MA | di piretro o di radici delle piante da rotenone |
-|  | 2011 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2011 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2019 |  | 26.— | MX |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2021/2029 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2021/2029 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 3100/3900 | esente |  | JO, MA, TN | modificati chimicamente |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1401. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1404. | 2010/2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1401. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1404. | 2010/2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9080 | esente |  | MA | materie vegetali delle specie usate principalmente nella fabbricazione di scope o di spazzole (p. es. saggina, piassava, trebbia, fibra di istle) |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1501. | 1011 | esente |  | ID |  |
 | 1504. | 1010 | esente |  | CA | sotto forma di capsule condizionate per la vendita al minuto |
-|  |  | esente |  | IL |  |
+|  |  | esente |  | ID, IL |  |
 |  |  |  | 6.— | CN, EC |  |
-|  | 1091 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 1098 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
+|  | 1091 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1098 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
 |  |  |  | 14.55 | CN, EC |  |
-|  | 1099 | esente |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
+|  | 1099 | esente |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
 |  |  | esente |  | CA, IL | per usi tecnici o per l’alimentazione umana sotto forma di capsule condizionate per la vendita al minuto |
 |  |  |  | 15.70 | CN, EC |  |
-|  | 2010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 2091 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
+|  | 2010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2091 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
 |  |  |  | 14.55 | CN, EC |  |
-|  | 2099 | esente |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
+|  | 2099 | esente |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
 |  |  | esente |  | CA | per usi tecnici o per l’alimentazione umana sotto forma di capsule condizionate per la vendita al minuto |
 |  |  |  | 15.70 | CN, EC |  |
-|  | 3010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 3091 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
+|  | 3010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3091 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
 |  |  |  | 14.55 | CN |  |
-|  | 3099 | esente |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
+|  | 3099 | esente |  | AL, BA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | per usi tecnici |
 |  |  | esente |  | CA | per usi tecnici o per l’alimentazione umana sotto forma di capsule condizionate per la vendita al minuto |
 |  |  |  | 15.70 | CN |  |
-| 1505. | 0019 | esente |  | CN, EC, EG, GCC, GE, JP, KR, SACU, TR, UA |  |
+| 1505. | 0019 | esente |  | CN, EC, EG, GCC, GE, ID, JP, KR, SACU, TR, UA |  |
 |  | 0099 | esente |  | EG, GCC, GE, JP, KR, SACU, TR, UA |  |
 |  |  | 1.50 |  | CN |  |
 | 1506. | 0091 | esente |  | CO, GE, JP, KR, PE, TR, UA | per usi tecnici |
 |  |  | esente |  | CR | olio di piede di bue, grasso e olio di ossa, per usi tecnici |
+|  |  | esente |  | ID |  |
 |  |  |  | 148.— | EG, LB | per usi tecnici |
 |  |  |  | 14.15 | CN |  |
 |  | 0099 | esente |  | CO, GE, JP, KR, PE, TR, UA | per usi tecnici |
+|  |  | esente |  | ID |  |
 |  |  |  | 158.20 | EG, LB | per usi tecnici |
 |  |  |  | 15.70 | CN |  |
-| 1508. | 1090 | esente |  | AL, BA, CO, CR, GE, KR, ME, PE, RS, TR | per usi tecnici |
-|  | 9018/9019 | esente |  | AL, BA, CO, CR, GE, HK, KR, ME, PE, RS, TR | per usi tecnici |
-|  | 9098 | esente |  | AL, BA, CO, CR, GE, HK, KR, ME, PE, RS, TR | per usi tecnici |
-|  | 9099 | esente |  | AL, BA, CO, CR, EC, GE, HK, KR, ME, PE, RS, TR | per usi tecnici |
+| 1508. | 1090 | esente |  | AL, BA, CO, CR, GE, ID, KR, ME, PE, RS, TR | per usi tecnici |
+|  | 9018/9019 | esente |  | AL, BA, CO, CR, GE, HK, ID, KR, ME, PE, RS, TR | per usi tecnici |
+|  | 9098 | esente |  | AL, BA, CO, CR, GE, HK, ID, KR, ME, PE, RS, TR | per usi tecnici |
+|  | 9099 | esente |  | AL, BA, CO, CR, EC, GE, HK, ID, KR, ME, PE, RS, TR | per usi tecnici |
 | 1509. | 1010 |  | 5.50 | JO, JP, MA, PS |  |
+|  |  | esente |  | ID |  |
 |  | 1091 | esente |  | AL, BA, CR, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
 |  |  | esente |  | JO | per l’alimentazione umana: contingente doganale annuo di 200 t |
 |  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
@@ -1677,21 +1729,21 @@ Allegato 2
 |  |  | esente |  | LB | non per usi tecnici: contingente doganale annuo di 500 t |
 |  |  | esente |  | EG | contingente doganale annuo di 500 t |
 |  |  | esente |  | ME | per l’alimentazione umana: contingente doganale annuo di 100 t |
-|  |  | esente |  | TR | contingente doganale annuo di 2000 t <br>(voci di tariffa 1509.1091 e 1099) |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t<br>(voci di tariffa 1509.1091 e 1099) |
 |  |  |  | 5.50 | IL, JO, MA | non per usi tecnici |
 |  |  |  | 5.50 | PS |  |
 |  |  | 60.60 |  | CL |  |
-|  |  |  | 40.60 | GE, JP, KR, PH, SACU |  |
+|  |  |  | 40.60 | GE, ID, JP, KR, PH, SACU |  |
 |  |  | 61.— |  | CO, PE |  |
 |  |  |  | 18.60 | CN |  |
 |  | 1099 | esente |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR, UA | per usi tecnici |
 |  |  | esente |  | EG | non per usi tecnici: contingente doganale annuo di 500 t |
 |  |  | esente |  | AL | per l’alimentazione umana: contingente doganale annuo di 500 t |
-|  |  | esente |  | TR | contingente doganale annuo di 2000 t <br>(voci di tariffa 1509.1091 e 1099) |
+|  |  | esente |  | TR | contingente doganale annuo di 2000 t<br>(voci di tariffa 1509.1091 e 1099) |
 |  |  |  | 5.50 | IL, JO, LB, MA, TN | non per usi tecnici |
 |  |  |  | 5.50 | PS |  |
 |  |  | 86.70 |  | CL |  |
-|  |  |  | 57.30 | GE, JP, KR, PH, SACU |  |
+|  |  |  | 57.30 | GE, ID, JP, KR, PH, SACU |  |
 |  |  | 87.— |  | CO, PE |  |
 |  |  |  | 28.30 | CN |  |
 |  | 9010 |  | 5.50 | JO, JP, MA, PS |  |
@@ -1700,78 +1752,127 @@ Allegato 2
 |  |  |  | 5.50 | EG, IL, JO, LB, MA, TN | non per usi tecnici |
 |  |  |  | 5.50 | PS |  |
 |  |  | 60.60 |  | CL, CO, PE |  |
-|  |  |  | 40.60 | GE, JP, KR, SACU |  |
+|  |  |  | 40.60 | GE, ID, JP, KR, SACU |  |
 |  |  |  | 19.40 | CN |  |
 |  | 9099 | esente |  | AL, BA, CR, EG, GE, IL, JO, LB, MA, ME, PA, RS, TN, TR | per usi tecnici |
 |  |  | esente |  | TR | per l’alimentazione umana: contingente doganale annuo di 200 t |
 |  |  |  | 5.50 | EG, IL, JO, LB, MA, TN | non per usi tecnici |
 |  |  |  | 5.50 | PS |  |
 |  |  | 86.70 |  | CL |  |
-|  |  |  | 57.30 | GE, JP, KR, SACU |  |
+|  |  |  | 57.30 | GE, ID, JP, KR, SACU |  |
 |  |  | 87.— |  | CO, PE |  |
 |  |  |  | 29.10 | CN |  |
-| 1510. | 0091 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
-|  |  |  | 13.40 | CN |  |
+| 1510. | 0010 | esente |  | ID |  |
+|  | 0091 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
+|  |  |  | 13.40 | CN, ID |  |
 |  | 0099 | esente |  | AL, BA, CAS, CO, GE, JP, KR, LB, MA, ME, PE, RS, TN, TR, UA | per usi tecnici |
-|  |  |  | 14.55 | CN |  |
-| 1511. | 1090 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  |  | 14.55 | CN, ID |  |
+| 1511. | 1010 | esente |  | ID |  |
+|  | 1090 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | GT | per la fabbricazione di prodotti della voce di tariffa 2104.1000 |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti delle voci di tariffa 2103.9000 o 2104.1000 |
 |  |  | esente |  | GT | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  |  | 36.70 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «A» (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  | esente |  | ID | con prova di sostenibilità, per l’alimentazione umana, in recipienti di capacità non eccedente 2 l e pronto per l’uso: contingente doganale annuo «D» di 100 t (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) |
+|  | 9011 | esente |  | ID |  |
 |  | 9018 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
+|  |  |  | 65.80 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «B1» per un quantitativo di: – 1.11.–31.12.2021: 833,3 t – 1.1.–31.12.2022: 5250 t – 1.1.–31.12.2023: 5500 t – 1.1.–31.12.2024: 5750 t – 1.1.–31.12.2025: 6000 t – dal 1.1.2026: 6250 t |
+|  |  |  | 32.90 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «B2» per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti delle voci di tariffa 2103.9000 o 2104.1000 |
 |  | 9019 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
+|  |  |  | 52.80 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «A» (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  | esente |  | ID | con prova di sostenibilità, per l’alimentazione umana, in recipienti di capacità non eccedente 2 l e pronto per l’uso: contingente doganale annuo «D» di 100 t (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  | 9091 | esente |  | ID |  |
 |  | 9098 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
+|  |  |  | 43.70 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «A» (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31. 2.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  | esente |  | ID | con prova di sostenibilità, per l’alimentazione umana, in recipienti di capacità non eccedente 2 l e pronto per l’uso: contingente doganale annuo «D» di 100 t (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti delle voci di tariffa 2103.9000 o 2104.1000 |
 |  | 9099 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
-| 1512. | 1190 | esente |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
+|  |  |  | 47.10 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «A» (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  | esente |  | ID | con prova di sostenibilità, per l’alimentazione umana, in recipienti di capacità non eccedente 2 l e pronto per l’uso: contingente doganale annuo «D» di 100 t (voci di tariffa ex 1511.1090, 9019, 9098 e 9099) |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+| 1512. | 1190 | esente |  | AL, BA, CO, GE, ID, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
 |  |  | esente |  | UA | per l’alimentazione umana, in bottiglie non eccedenti 2 l, pronti per il consumo: contingente doganale annuo di 200 t |
-|  |  | esente |  | BA, UA | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
-|  | 1918/1919 | esente |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR | per usi tecnici |
-|  | 1998 | esente |  | AL, BA, CO, GE, KR, LB, ME, PE, RS, TR | per usi tecnici |
-|  | 1999 | esente |  | AL, BA, CO, EC, GE, KR, LB, ME, PE, PH, RS, TR | per usi tecnici |
+|  |  | esente |  | BA, ID, UA | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  | 1918/1919 | esente |  | AL, BA, CO, GE, ID, KR, LB, ME, PE, RS, TR | per usi tecnici |
+|  | 1998 | esente |  | AL, BA, CO, GE, ID, KR, LB, ME, PE, RS, TR | per usi tecnici |
+|  | 1999 | esente |  | AL, BA, CO, EC, GE, ID, KR, LB, ME, PE, PH, RS, TR | per usi tecnici |
 |  | 2190 | esente |  | AL, BA, CO, CR, GE, KR, LB, ME, PA, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 13.40 | CN |  |
+|  |  |  | 13.40 | CN, ID |  |
 |  | 2991 | esente |  | AL, BA, CO, CR, GE, KR, LB, ME, PA, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 14.55 | CN |  |
+|  |  |  | 14.55 | CN, ID |  |
 |  | 2999 | esente |  | AL, BA, CO, CR, GE, KR, LB, ME, PA, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 15.70 | CN |  |
-| 1513. | 1190 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | GT, PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
-|  | 1918 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
-|  | 1919 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  |  | 15.70 | CN, ID |  |
+| 1513. | 1110 | esente |  | ID |  |
+|  | 1190 | esente |  | AL, BA, CAS, CO, EC, GE, ID, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | GT, ID, PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  | 1918 | esente |  | AL, BA, CAS, CO, EC, GE, ID, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
+|  | 1919 | esente |  | AL, BA, CAS, CO, EC, GE, ID, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
 |  |  | esente |  | PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
-|  | 1998 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
-|  | 1999 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  | 1991 | esente |  | ID |  |
+|  | 1998 | esente |  | AL, BA, CAS, CO, EC, GE, ID, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID, PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  | 1999 | esente |  | AL, BA, CAS, CO, EC, GE, ID, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID, PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  | 2110 | esente |  | ID |  |
 |  | 2190 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | GT, PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  |  | 51.30 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 1.1.2026: 2500 t |
+|  |  |  | 25.60 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
 |  | 2918 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | PH | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  |  | 65.80 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 1.1.2026: 2500 t |
+|  |  |  | 32.90 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
 |  | 2919 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
+|  |  |  | 70.40 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 1.1.2026: 2500 t |
+|  |  |  | 35.20 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
 |  | 2998 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
+|  |  |  | 61.— | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 01.01.2026: 2500 t |
+|  |  |  | 30.50 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
 |  | 2999 | esente |  | AL, BA, CAS, CO, EC, GE, JP, KR, ME, PE, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per usi tecnici |
 |  |  | esente |  | GT | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
-| 1514. | 1190 | esente |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | per usi tecnici |
-|  | 1991/1999 | esente |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | per usi tecnici |
-|  | 9190 | esente |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | per usi tecnici |
-|  | 9991/9999 | esente |  | AL, BA, CA, CO, CR, GE, KR, ME, PE, RS, TR | per usi tecnici |
+|  |  | esente |  | ID | con prova di sostenibilità, per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 |
+|  |  |  | 65.60 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C1» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 333,3 t – 1.1.–31.12.2022: 2100 t – 1.1.–31.12.2023: 2200 t – 1.1.–31.12.2024: 2300 t – 1.1.–31.12.2025: 2400 t – dal 1.1.2026: 2500 t |
+|  |  |  | 32.80 | ID | con prova di sostenibilità, in recipienti non eccedenti 22 t: contingente doganale annuo «C2» (voci di tariffa ex 1513.2190, 2918, 2919, 2998 e 2999) per un quantitativo di: – 1.11.–31.12.2021: 166,7 t – 1.1.–31.12.2022: 1050 t – 1.1.–31.12.2023: 1100 t – 1.1.–31.12.2024: 1150 t – 1.1.–31.12.2025: 1200 t – dal 1.1.2026: 1250 t |
+| 1514. | 1110 | esente |  | ID |  |
+|  | 1190 | esente |  | AL, BA, CA, CO, CR, GE, ID, KR, ME, PE, RS, TR | per usi tecnici |
+|  | 1991/1999 | esente |  | AL, BA, CA, CO, CR, GE, ID, KR, ME, PE, RS, TR | per usi tecnici |
+|  | 9190 | esente |  | AL, BA, CA, CO, CR, GE, ID, KR, ME, PE, RS, TR | per usi tecnici |
+|  | 9991/9999 | esente |  | AL, BA, CA, CO, CR, GE, ID, KR, ME, PE, RS, TR | per usi tecnici |
 | 1515. | 1190 | esente |  | AL, BA, EG, GE, KR, ME, RS | per usi tecnici |
-|  |  |  | 13.40 | CN, PH |  |
-|  | 1991 |  | 14.55 | CN |  |
+|  |  |  | 13.40 | CN, ID, PH |  |
+|  | 1991 |  | 14.55 | CN, ID |  |
 |  |  | esente |  | GE | per usi tecnici |
-|  | 1999 |  | 15.70 | CN |  |
+|  | 1999 |  | 15.70 | CN, ID |  |
 |  |  | esente |  | GE | per usi tecnici |
-|  | 2190 | esente |  | AL, BA, CO, EG, GE, KR, LB, ME, PE, RS, TR | per usi tecnici |
-|  | 2991/2999 | esente |  | AL, BA, CAS, CO, EG, GE, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
+|  | 2190 | esente |  | AL, BA, CO, EG, GE, ID, KR, LB, ME, PE, RS, TR | per usi tecnici |
+|  | 2991/2999 | esente |  | AL, BA, CAS, CO, EG, GE, ID, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
 |  | 3091 | esente |  | AL, BA, CA, CAS, CO, EG, GE, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 14.55 | CN |  |
+|  |  |  | 14.55 | CN, ID |  |
 |  | 3099 | esente |  | AL, BA, CA, CAS, CO, EG, GE, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 15.70 | CN, PH |  |
+|  |  |  | 15.70 | CN, ID, PH |  |
 |  | 5019 | esente |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 13.40 | CN |  |
+|  |  |  | 13.40 | CN, ID |  |
 |  | 5091 | esente |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 14.55 | CN |  |
+|  |  |  | 14.55 | CN, ID |  |
 |  | 5099 | esente |  | AL, BA, CAS, CO, EG, GE, HK, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 15.70 | CN |  |
+|  |  |  | 15.70 | CN, ID |  |
+|  | 9011 | esente |  | ID |  |
 |  | 9013 | esente |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
 |  |  |  | 13.10 | CN, EC |  |
 |  | 9018 | esente |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR, UA | per usi tecnici |
@@ -1780,113 +1881,144 @@ Allegato 2
 |  |  |  | 15.70 | CN, EC |  |
 |  | 9021 |  | 12.— | IL |  |
 |  | 9028 | esente |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, MA, ME, PE, RS, TR, UA | per usi tecnici |
-|  |  |  | 12.— | PH |  |
+|  |  |  | 12.— | ID, PH |  |
 |  |  |  | 12.— | IL | non per usi tecnici |
 |  |  |  | 14.55 | CN, EC, GE |  |
 |  | 9029 | esente |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, MA, ME, PE, RS, TR | per usi tecnici |
 |  |  |  | 12.— | IL | non per usi tecnici |
+|  |  |  | 12.— | ID |  |
 |  |  |  | 15.70 | CN, EC, GE, PH |  |
 |  | 9038 | esente |  | AL, BA, EG, GE, IL, JP, KR, LB, ME, RS, TR, UA | per usi tecnici |
 |  |  |  | 14.55 | CN, EC |  |
 |  | 9039 | esente |  | AL, BA, EG, GE, IL, JP, KR, LB, ME, RS, TR, UA | per usi tecnici |
 |  |  |  | 15.70 | CN, EC |  |
-|  | 9098 | esente |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, RS, TR | per usi tecnici |
-|  |  |  | 14.55 | CN, EC |  |
-|  | 9099 | esente |  | AL, BA, CAS, CO, EG, GE, IL, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  | 9098 | esente |  | AL, BA, CAS, CO, EG, GE, ID, IL, JP, KR, LB, ME, PE, RS, TR | per usi tecnici |
+|  |  |  | 14.55 | CN, EC, ID |  |
+|  | 9099 | esente |  | AL, BA, CAS, CO, EG, GE, ID, IL, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
 |  |  | esente |  | KR | olio di Perilla, presentato sotto forma galenica |
-|  |  |  | 15.70 | CN, EC |  |
+|  |  |  | 15.70 | CN, EC, ID |  |
 | 1516. | 1010 | esente |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, GE, HK, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA | ottenuti esclusivamente da pesci o mammiferi marini |
 |  |  | esente |  | JP | ottenuti esclusivamente da pesci |
-|  | 1091 | esente |  | AL, BA, FO, GE, ME, RS, TR | per usi tecnici |
+|  | 1091 | esente |  | AL, BA, FO, GE, ID, ME, RS, TR | per usi tecnici |
 |  |  | esente |  | CAS, CL, CO, EC, EG, GCC, HK, JO, KR, LB, MA, MK, MX, PE, PH, PS, SACU, SG, TN, UA | per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini |
 |  |  | esente |  | CA | ottenuti esclusivamente da pesci o mammiferi marini, per usi tecnici o per l’alimentazione umana sotto forma di capsule condizionate per la vendita al minuto |
 |  |  | esente |  | JP | per usi tecnici, ottenuti esclusivamente da pesci |
-|  |  |  | 16.45 | CN |  |
-|  | 1099 | esente |  | AL, BA, FO, GE, ME, RS, TR | per usi tecnici |
+|  |  |  | 16.45 | CN, ID |  |
+|  | 1099 | esente |  | AL, BA, FO, GE, ID, ME, RS, TR | per usi tecnici |
 |  |  | esente |  | CAS, CL, CO, EC, EG, GCC, HK, JO, KR, LB, MA, MK, MX, PE, PH, PS, SACU, SG, TN, UA | per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini |
 |  |  | esente |  | CA | ottenuti esclusivamente da pesci o mammiferi marini, per usi tecnici o per l’alimentazione umana sotto forma di capsule condizionate per la vendita al minuto |
 |  |  | esente |  | JP | per usi tecnici, ottenuti esclusivamente da pesci |
-|  |  |  | 17.60 | CN |  |
+|  |  |  | 17.60 | CN, ID |  |
 |  | 2010 | esente |  | AL, CA, CAS, CL, CO, GCC, HK, JO, JP, KR, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, UA | olio di ricino idrogenato («opal-wax») |
-|  | 2092 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 2093 | esente |  | AL, BA, CAS, CO, EC, EG, GE, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  | 2097 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 2098 | esente |  | AL, BA, CAS, CO, EC, EG, GE, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
-|  |  | esente |  | KR | olio di Perilla, presentato sotto forma galenica |
+|  | 2092 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2093 | esente |  | AL, BA, CAS, CO, EC, EG, GE, ID, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  | 2097 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2098 | esente |  | AL, BA, CAS, CO, EC, EG, GE, ID, JP, KR, LB, ME, PE, PH, RS, TR, UA | per usi tecnici |
+|  |  | esente |  | ID, KR | olio di Perilla, presentato sotto forma galenica |
 | 1517. | 1062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 1067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 1072 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  |  | 15.— | ID |  |
 |  | 1077 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  |  | 15.— | ID |  |
 |  | 1082 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  |  | 15.— | ID |  |
 |  | 1087 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  |  | 15.— | ID |  |
 |  | 1092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  |  | 15.— | ID |  |
 |  | 1097 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 10.— | CN, TR |  |
-|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 15.— | ID |  |
+|  | 9010 | esente |  | ID |  |
+|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9062 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
-|  | 9063 |  | 24.50 | CN, EC |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 9063 |  | 24.50 | CN, EC, ID |  |
 |  | 9067 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
-|  | 9068 |  | 24.45 | CN, EC |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 9068 |  | 24.45 | CN, EC, ID |  |
 |  |  | esente |  | EC | per usi tecnici |
-|  | 9071 |  | 22.55 | CN, EC |  |
+|  | 9071 |  | 22.55 | CN, EC, ID |  |
 |  |  | esente |  | EC | per usi tecnici |
-|  | 9079 |  | 23.90 | CN, EC |  |
+|  | 9079 |  | 23.90 | CN, EC, ID |  |
 |  |  | esente |  | EC | per usi tecnici |
-|  | 9081 |  | 20.40 | CN, EC |  |
+|  | 9081 |  | 20.40 | CN, EC, ID |  |
 |  |  | esente |  | EC | per usi tecnici |
-|  | 9089 |  | 21.60 | CN, EC |  |
+|  | 9089 |  | 21.60 | CN, EC, ID |  |
 |  |  | esente |  | EC | per usi tecnici |
-|  | 9091 |  | 18.15 | CN, EC |  |
+|  | 9091 |  | 18.15 | CN, EC, ID |  |
 |  |  | esente |  | EC | per usi tecnici |
-|  | 9099 |  | 19.15 | CN, EC, PH |  |
-|  |  | esente |  | EC | per usi tecnici |
-| 1518. | 0019 | esente |  | AL, BA, CAS, CO, EG, JP, KR, LB, ME, PE, RS, SG, TR, UA | per usi tecnici |
+|  | 9099 |  | 19.15 | CN, EC, ID, PH |  |
+|  |  | esente |  | EC, ID | per usi tecnici |
+| 1518. | 0011 | esente |  | ID |  |
+|  | 0019 | esente |  | AL, BA, CAS, CO, EG, JP, KR, LB, ME, PE, RS, SG, TR, UA | per usi tecnici |
 |  |  | 9.— |  | CN |  |
-|  | 0089 | esente |  | AL, BA, CO, EG, GE, JP, KR, LB, ME, PE, RS, TR, UA |  |
+|  |  | esente |  | ID |  |
+|  | 0081 | esente |  | ID |  |
+|  | 0089 | esente |  | AL, BA, CO, EG, GE, ID, JP, KR, LB, ME, PE, RS, TR, UA |  |
 |  |  | 2.— |  | CN |  |
-|  | 0092 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 0097 | esente |  | GE, TR |  |
+|  | 0092 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 0093 | esente |  | ID |  |
+|  | 0097 | esente |  | GE, ID, TR |  |
 |  |  | 27.20 |  | CN |  |
-| 1520. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1521. | 1010/9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1522. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1601. | 0021 | 110.— |  | AL, CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
+| 1520. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1521. | 1010/9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1522. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1601. | 0011 | esente |  | ID |  |
+|  | 0021 | 110.— |  | AL, CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | ID |  |
+|  | 0029 | 803.70 |  | ID |  |
 |  | 0031 |  | 15.— | CL, CN, CO, EC, GE, PE, RS, UA |  |
 |  |  | 60.— |  | AL, KR, LB, ME, SACU |  |
-|  | 0049 | 110.— |  | AL, CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | ID |  |
+|  | 0039 | 803.70 |  | ID |  |
+|  | 0049 | 110.— |  | AL, CL, CN, CO, EC, GE, ID, KR, LB, ME, PE, RS, SACU, UA |  |
 | 1602. | 1010 | 42.50 |  | IL |  |
 |  |  |  | 42.50 | CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
-|  | 2010 | esente |  | CAS, CN, CO, EC, GCC, GE, IL, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
+|  |  | esente |  | ID |  |
+|  | 2010 | esente |  | CAS, CN, CO, EC, GCC, GE, ID, IL, JP, KR, LB, ME, MX, PE, RS, SACU, UA |  |
 |  |  |  | 26.— | TR |  |
-|  | 2089 | 153.— |  | CN |  |
+|  | 2071 | esente |  | ID |  |
+|  | 2089 | 153.— |  | CN, ID |  |
 |  | 3110 | esente |  | IL |  |
 |  |  |  | 25.— | CL, CN, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
+|  |  | esente |  | ID |  |
 |  | 3210 |  | 25.— | CL, CO, EC, GE, IL, KR, LB, ME, PA, PE, PH, RS, SACU, UA |  |
 |  |  |  | 10.— | CN |  |
+|  |  | esente |  | ID |  |
 |  | 3910 | esente |  | IL |  |
 |  |  |  | 25.— | CL, CO, EC, GE, KR, LB, ME, PE, RS, SACU, UA |  |
 |  |  |  | 10.— | CN |  |
+|  |  | esente |  | ID |  |
 |  | 4111 |  | 52.— | CO, EC, GE, KR, LB, ME, PE, SACU, UA |  |
 |  |  |  | 15.— | RS |  |
 |  |  |  | 23.— | CN |  |
+|  |  | esente |  | ID |  |
+|  | 4191 | esente |  | ID |  |
+|  | 4210 | esente |  | ID |  |
 |  | 4910 | 90.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 5011 |  | 40.— | ME, SACU |  |
 |  |  | 90.— |  | GE, PA, UA |  |
+|  |  | esente |  | ID |  |
 |  | 5091 |  | 40.— | GE, ME, SACU, UA |  |
+|  |  | esente |  | ID |  |
 |  | 9011 | 90.— |  | CN |  |
-| 1603. | 0000 | esente |  | CN, EC, GE, HK, KR, MX, PH |  |
+|  |  | esente |  | ID |  |
+|  | 9019 | 574.20 |  | ID |  |
+|  | 9089 | 90.— |  | ID |  |
+| 1603. | 0000 | esente |  | CN, EC, GE, HK, ID, KR, MX, PH |  |
 |  |  | esente |  | AL, BA, CA, CAS, CL, CO, EG, FO, GCC, IL, JO, LB, MA, ME, MK, PE, PS, RS, SACU, SG, TN, TR, UA | estratti e sughi di carne di balena, di pesci, di crostacei, di molluschi o di altri invertebrati acquatici |
 |  |  | esente |  | JP | ottenuti esclusivamente da pesci |
-| 1604. | 1100/ 1605.6900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1604. | 1100/ 1605.6900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 1701. | 1200 |  | 22.— | KR, SACU, TR |  |
 |  | 1300 |  | 22.— | KR, MX, SACU, TR |  |
 |  |  | esente |  | PH | «Muscovado» zucchero di canna bruno, non destinato alla raffinazione, per l’alimentazione umana, non granulato, in imballaggi per la vendita al minuto di peso non eccedente 1 kg: contingente doganale annuo di 100 t (voci di tariffa 1701.1300 e 1400) |
@@ -1894,272 +2026,322 @@ Allegato 2
 |  | 1400 |  | 22.— | KR, MX, SACU |  |
 |  |  | esente |  | PH | «Muscovado» zucchero di canna bruno, non destinato alla raffinazione, per l’alimentazione umana, non granulato, in imballaggi per la vendita al minuto di peso non eccedente 1 kg: contingente doganale annuo di 100 t (voci di tariffa 1701.1300 e 1400) |
 |  |  | esente |  | EC | «Panela» zucchero di canna bruno, non destinato alla raffinazione, per l’alimentazione umana, non granulato e granulato, in imballaggi per la vendita al minuto di peso non eccedente 2 kg: contingente doganale annuo di 100 t (voci di tariffa 1701.1300 e 1400) |
-|  | 9190 | 76.50 |  | CN |  |
+|  | 9190 | 76.50 |  | CN, ID |  |
 |  |  | 76.— |  | EC |  |
 |  | 9999 |  | 22.— | KR, MX, SACU, TR | zucchero cristallizzato, non lavorato |
-| 1702. | 1100/1900 | esente |  | IL | contingente doganale annuo di 500 t <br>(voci di tariffa 1702.1100 e 1900) |
-|  | 2010 | 16.80 |  | CN |  |
-|  | 2020 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GE, HK, KR, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 3029 |  | 0.40 | CN, EC |  |
-|  | 5000 | esente |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 1702. | 1100/1900 | esente |  | IL | contingente doganale annuo di 500 t (voci di tariffa 1702.1100 e 1900) |
+|  | 2010 | 16.80 |  | CN, ID |  |
+|  | 2020 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GE, HK, ID, KR, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 3021 | esente |  | ID |  |
+|  | 3029 |  | 0.40 | CN, EC, ID |  |
+|  | 3033 | esente |  | ID |  |
+|  | 4011 | esente |  | ID |  |
+|  | 5000 | esente |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | esente |  | CL | non destinati all’alimentazione di animali |
 |  |  | 3.40 |  | CN |  |
-|  | 6010 | 16.80 |  | CN |  |
-|  | 6028 | esente |  | CN, EC |  |
-|  | 9022 |  | 25.70 | EC, GE, KR, SACU |  |
+|  | 6010 | 16.80 |  | CN, ID |  |
+|  | 6022 | esente |  | ID |  |
+|  | 6028 | esente |  | CN, EC, ID |  |
+|  | 9011 | esente |  | ID |  |
+|  | 9022 |  | 25.70 | EC, GE, ID, KR, SACU |  |
 |  |  |  | 19.30 | CO, GCC, PE |  |
-|  | 9023 |  | 18.70 | EC, GE, KR, SACU |  |
+|  | 9023 |  | 18.70 | EC, GE, ID, KR, SACU |  |
 |  |  |  | 12.10 | CO, GCC, PE |  |
 |  |  |  | 0.50 | CN |  |
-|  | 9024 | esente |  | CAS, CL, EC, FO, JO, KR, MA, MX, SG, TN, TR |  |
+|  | 9024 | esente |  | CAS, CL, EC, FO, ID, JO, KR, MA, MX, SG, TN, TR |  |
 |  |  | esente |  | AL, BA, CA, CO, GCC, GE, HK, IL, LB, ME, MK, PE, PH, PS, RS, SACU, UA | non destinati all’alimentazione di animali |
 |  |  |  | 9.35 | CN |  |
 |  | 9028 |  | 18.70 | CO, CR, EC, GCC, GE, PE, PH, SACU |  |
+|  |  | esente |  | ID |  |
 | 1704. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 41.— | MX, TR |  |
+|  |  |  | 41.— | ID, MX, TR |  |
 |  |  |  | 49.— | CN |  |
 |  | 1020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 41.— | MX |  |
 |  |  |  | 48.— | CN |  |
 |  |  |  | 46.10 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 1030 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 41.— | MX |  |
 |  |  |  | 47.— | CN |  |
 |  |  |  | 46.10 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 9010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 53.— | CN, TR |  |
+|  |  |  | 58.90 | ID |  |
 |  | 9020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 58.— | CN |  |
 |  |  |  | 56.35 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 53.— | CN, TR |  |
+|  |  |  | 53.— | CN, ID, TR |  |
 |  | 9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 1.— | CN, TR |  |
+|  |  |  | 1.— | CN, ID, TR |  |
 |  | 9041 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 61.— | CN |  |
 |  |  |  | 57.85 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 9042 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 60.— | CN |  |
 |  |  |  | 59.40 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 9043 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 58.— | CN |  |
 |  |  |  | 58.65 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 9050 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 66.— | CN |  |
 |  |  |  | 58.75 | TR |  |
+|  |  |  | 64.50 | ID |  |
 |  | 9060 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 53.— | CN |  |
 |  |  |  | 58.85 | TR |  |
+|  |  |  | 64.50 | ID |  |
 |  | 9091 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 62.— | CN |  |
 |  |  |  | 56.60 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 9092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 53.— | CN |  |
 |  |  |  | 55.70 | TR |  |
+|  |  | esente |  | ID |  |
 |  | 9093 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 57.— | CN |  |
 |  |  |  | 54.80 | TR |  |
-| 1801. | 0000 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
-| 1802. | 0090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR, UA |  |
-| 1803. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1804. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 1805. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | ID |  |
+| 1801. | 0000 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+| 1802. | 0090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, TR, UA |  |
+| 1803. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1804. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 1805. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1806. | 1010/1020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  | esente |  | ID |  |
 |  | 2011/2019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 1.— | CN, TR |  |
+|  |  |  | 1.— | CN, ID, TR |  |
 |  | 2071/2085 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 2089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 10.— | CN, TR |  |
-|  | 3111/3121 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  | esente |  | ID |  |
+|  | 3111/ 3121 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 3129 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 10.— | CN, TR |  |
+|  |  | esente |  | ID |  |
 |  | 3211 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 13.35 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 3212 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 13.45 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 3213 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 3290 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 12.40 | TR |  |
 |  |  |  | 10.— | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 12.65 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 12.65 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 9033 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 12.65 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 9049 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 12.70 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 9051 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 13.05 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 9052 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9053 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9069 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 12.05 | TR |  |
 |  |  |  | 10.— | CN |  |
+|  |  | esente |  | ID |  |
 | 1901. | 1011/1019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 1021/1022 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 20.— | CN, TR |  |
+|  |  |  | 20.— | CN, ID, TR |  |
 |  | 2011/2019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 5.— | CN, TR |  |
+|  |  |  | 5.— | CN, ID, TR |  |
 |  | 2081/2089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 2091/2098 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 20.— | CN, TR |  |
+|  |  |  | 20.— | CN, ID, TR |  |
 |  | 9011/9019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 5.— | CN, TR |  |
+|  |  |  | 5.— | CN, ID, TR |  |
 |  | 9021/9022 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 20.— | CN, TR |  |
+|  |  |  | 20.— | CN, ID, TR |  |
 |  | 9031 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 1.35 | CN, TR |  |
+|  |  |  | 1.35 | CN, ID, TR |  |
 |  | 9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 3.— | CN, TR |  |
+|  |  |  | 3.— | CN, ID, TR |  |
 |  | 9033 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 25.— | CN, TR |  |
+|  |  |  | 25.— | CN, ID, TR |  |
 |  | 9034 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 37.— | CN, TR |  |
+|  |  |  | 37.— | CN, ID, TR |  |
 |  | 9035 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 31.— | CN, TR |  |
+|  |  |  | 31.— | CN, ID, TR |  |
 |  | 9036 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 41.— | CN, TR |  |
+|  |  |  | 41.— | CN, ID, TR |  |
 |  | 9037 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 1.— | CN, TR |  |
+|  |  |  | 1.— | CN, ID, TR |  |
 |  | 9041/9047 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
+|  |  |  | 44.— | CN, ID, TR |  |
 |  | 9081/9089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
-|  | 9091/9096 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 9091/9092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, ID, TR |  |
+|  | 9093 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 20.— | CN, TR |  |
-|  | 9099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 23.75 | ID |  |
+|  | 9094 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, TR |  |
+|  |  |  | 25.20 | ID |  |
+|  | 9095 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, TR |  |
+|  |  |  | 22.85 | ID |  |
+|  | 9096 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 20.— | CN, ID, TR |  |
+|  | 9099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 1902. | 1110 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 3.— | CN, TR |  |
+|  |  |  | 3.— | CN, ID, TR |  |
 |  | 1190 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 3.— | CN, TR |  |
+|  |  |  | 9.65 | ID |  |
 |  | 1910 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 13.25 | TR |  |
-|  |  |  | 3.— | CN |  |
+|  |  |  | 3.— | CN, ID |  |
 |  | 1990 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 7.05 | TR |  |
 |  |  |  | 9.— | CN |  |
+|  |  |  | 11.10 | ID |  |
 |  | 2000 | em |  | CAS, EC, GE, JO, MA, PH, TN |  |
 |  |  | em |  | AL, BA, CA, CL, CO, GCC, HK, IL, KR, LB, ME, MK, PE, PS, RS, SACU, SG, UA | contenenti, in peso, 20 % o meno di salsiccia, carne, frattaglie, sangue o combinazioni di tali prodotti |
 |  |  |  | 44.— | CN, TR |  |
+|  |  |  | 47.45 | ID |  |
 |  | 3000 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 44.— | TR |  |
 |  |  |  | 55.— | CN |  |
+|  |  |  | 47.15 | ID |  |
 |  | 4011 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 3.— | CN, TR |  |
+|  |  |  | 12.— | ID |  |
 |  | 4019 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 3.— | CN, TR |  |
+|  |  |  | 9.— | ID |  |
 |  | 4090 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 44.— | CN, TR |  |
+|  |  |  | 47.— | ID |  |
 | 1903. | 0000 | 1.80 |  | JO, MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 1904. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
+|  |  |  | 44.— | CN, ID, TR |  |
 |  | 1090 | 18.— |  | JO, MA, TN |  |
 |  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 9.85 | TR |  |
 |  |  |  | 4.— | CN |  |
+|  |  |  | 1.— | ID |  |
 |  | 2000 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 44.— | CN, TR |  |
+|  |  |  | 44.90 | ID |  |
 |  | 3000 | 110.— |  | JO, MA, TN |  |
 |  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  |  | 17.05 | TR |  |
-|  |  |  | 10.— | CN |  |
+|  |  |  | 10.— | CN, ID |  |
 |  | 9010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 5.— | CN, TR |  |
-|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9090 | 4.80 |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili |
+|  |  |  | 5.— | CN, ID, TR |  |
+|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9090 | 4.80 |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA | grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili |
 |  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA | diversi dai grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili |
+|  |  |  | 49.45 | ID, TR | diversi dai grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili |
 |  |  |  | 50.— | CN |  |
-|  |  |  | 49.45 | TR | diversi dai grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili |
 | 1905. | 1010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 15.— | CN, TR |  |
+|  |  |  | 15.— | CN, ID, TR |  |
 |  | 1020/2013 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 60.— | CN, TR |  |
+|  |  |  | 60.— | CN, ID, TR |  |
 |  | 2020 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 60.— | CN, TR |  |
-|  | 2030/3112 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 60.— | CN, TR |  |
+|  |  |  | 62.90 | ID |  |
+|  | 2030/ 3112 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, ID, TR |  |
 |  | 3113 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 62.— | TR |  |
-|  |  |  | 60.— | CN |  |
+|  |  |  | 60.— | CN, ID |  |
 |  | 3114 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 60.— | CN, TR |  |
+|  |  |  | 63.— | ID |  |
 |  | 3191 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 60.— | CN |  |
-|  |  |  | 62.— | TR |  |
+|  |  |  | 62.— | ID, TR |  |
 |  | 3192 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 60.— | CN |  |
+|  |  |  | 60.— | CN, ID |  |
 |  |  |  | 62.— | TR |  |
-|  | 3193/3194 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 60.— | CN, TR |  |
+|  | 3193/ 3194 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 60.— | CN, ID, TR |  |
 |  | 3210 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 27.— | CN, TR |  |
+|  |  |  | 27.— | CN, ID, TR |  |
 |  | 3220 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 62.10 | TR |  |
-|  |  |  | 60.— | CN |  |
+|  |  |  | 60.— | CN, ID |  |
 |  | 4010 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 27.— | CN, TR |  |
+|  |  |  | 27.— | CN, ID, TR |  |
 |  | 4021/4029 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 60.— | CN, TR |  |
+|  |  |  | 60.— | CN, ID, TR |  |
 |  | 9025/9029 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 1.— | CN, TR |  |
+|  |  |  | 1.— | CN, ID, TR |  |
 |  | 9031/9032 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 15.— | CN, TR |  |
+|  |  |  | 15.— | CN, ID, TR |  |
 |  | 9039 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 31.— | CN |  |
-|  |  |  | 15.— | TR |  |
-|  | 9040 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 15.— | ID, TR |  |
+|  | 9040 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9071/9078 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 5.— | CN, TR |  |
+|  |  |  | 5.— | CN, ID, TR |  |
 |  | 9079 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 5.— | TR |  |
+|  |  |  | 5.— | ID, TR |  |
 |  |  |  | 20.— | CN |  |
 |  | 9081 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 27.— | CN, TR |  |
+|  |  |  | 27.— | CN, ID, TR |  |
 |  | 9082 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 27.— | TR |  |
+|  |  |  | 27.— | ID, TR |  |
 |  |  |  | 47.— | CN |  |
 |  | 9083 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 65.30 | ID |  |
 |  |  |  | 62.65 | TR |  |
 |  |  |  | 84.— | CN |  |
 |  | 9084 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 60.— | CN, TR |  |
+|  |  |  | 60.— | CN, ID, TR |  |
 |  | 9085 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 62.70 | TR |  |
+|  |  |  | 62.70 | ID, TR |  |
 |  |  |  | 80.— | CN |  |
 |  | 9086 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 60.— | CN, TR |  |
+|  |  |  | 60.— | CN, ID, TR |  |
 |  | 9089 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
+|  |  |  | 62.80 | ID |  |
 |  |  |  | 60.— | TR |  |
 |  |  |  | 71.— | CN |  |
 | 2001. | 1010 | 15.— |  | TR | cetriolini e cetrioli di lunghezza inferiore a 6 cm o superiore a 12 cm |
+|  |  | 26.75 |  | ID |  |
 |  | 1020 | 21.— |  | TR | cetriolini e cetrioli di lunghezza inferiore a 6 cm o superiore a 12 cm |
-|  | 9011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JO, JP, KR, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9019 | 28.80 |  | CN |  |
+|  |  | 38.25 |  | ID |  |
+|  | 9011 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JO, JP, KR, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9019 | 28.80 |  | CN, ID |  |
 |  |  | esente |  | PH |  |
 |  |  | 16.— |  | EC |  |
-|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9031 | 45.— |  | CN |  |
-|  | 9091 | 17.70 |  | CN |  |
+|  |  | esente |  | ID |  |
+|  | 9091 | 17.70 |  | CN, ID |  |
 |  |  | 14.— |  | EC |  |
-|  | 9092 | esente |  | CAS, CN, CO, EC, GE, PE, PH |  |
+|  | 9092 | esente |  | CAS, CN, CO, EC, GE, ID, PE, PH |  |
 |  |  | esente |  | AL, BA, CA, CL, GCC, HK, IL, LB, ME, MK, PS, RS, SACU, SG, TR, UA | cuori di palma; ignami, patate dolci e parti commestibili di piante simili con tenore, in peso, di amido di 5 % o più |
 |  |  | esente |  | JP | cuori di palma |
 |  | 9098 | esente |  | JO, PS | olive |
@@ -2171,84 +2353,97 @@ Allegato 2
 |  |  | 17.50 |  | KR, RS | pimenti del genere Capsicum o del genere Pimenta |
 |  |  | esente |  | CO, PE | pimenti del genere Capsicum o del genere Pimenta, olive, capperi e carciofi |
 |  |  | 17.50 |  | BA | pimenti del genere Capsicum o del genere Pimenta, funghi e olive |
-|  |  | esente |  | CN, EC, GE, IL, PH, TR |  |
+|  |  | esente |  | CN, EC, GE, ID, IL, PH, TR |  |
 | 2002. | 1010 |  | 6.50 | MA, MK |  |
 |  |  | 2.50 |  | AL, BA, CO, EC, JO, JP, ME, PE, RS, SACU, UA |  |
+|  |  | 1.25 |  | ID |  |
 |  |  | esente |  | CN, GE, IL, TR |  |
 |  | 1020 |  | 11.50 | IL, MA, MK |  |
 |  |  | 4.50 |  | AL, BA, CO, EC, JO, JP, ME, PE, RS, SACU, UA |  |
+|  |  | 2.25 |  | ID |  |
 |  |  | esente |  | CN, GE, TR |  |
 |  | 9010 |  | 6.50 | MA |  |
 |  |  | 2.50 |  | JO |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9021 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9021 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9029 |  | 11.50 | MA, MX |  |
 |  |  | 4.50 |  | JO |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2003. | 1000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
-|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, UA |  |
-|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2003. | 1000 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
+|  | 9010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, UA |  |
+|  | 9090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, MA, ME, MK, MX, PE, RS, SACU, SG, UA |  |
 | 2004. | 1012 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 1013 | 45.— |  | ID |  |
 |  | 1014 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 1092 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 1093 | 63.— |  | ID |  |
 |  | 1094 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 |  | 9011 |  | 8.40 | MA, MX |  |
 |  |  | 20.60 |  | AL, JP, KR, ME, RS, SACU |  |
 |  |  | 21.— |  | CO, PE, PH |  |
+|  |  | 10.30 |  | ID |  |
 |  |  | esente |  | CN, EC, GE |  |
-|  | 9012 | esente |  | AL, CAS, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, MA, ME, PE, PH, PS, RS, SACU, TR, UA |  |
-|  | 9013 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9012 | esente |  | AL, CAS, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, MA, ME, PE, PH, PS, RS, SACU, TR, UA |  |
+|  | 9013 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9018 |  | 10.— | MA, MK | piselli, fagioli e cipolle |
-|  |  | 32.50 |  | AL, CO, EC, GE, JP, KR, ME, PE, PH, RS |  |
+|  |  | 32.50 |  | AL, CO, EC, GE, ID, JP, KR, ME, PE, PH, RS |  |
 |  |  | 34.— |  | CN |  |
 |  |  | esente |  | GE | pimenti del genere Capsicum o del genere Pimenta, carote, aglio, bietole rosse, cavoli, broccoli |
 |  | 9028 | 45.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9039 |  | 10.— | MA | piselli, fagioli e cipolle |
 |  |  |  | 10.— | MK | piselli, fagioli e cipolle; miscugli di pomodori e peperoni «Ajvar» |
 |  |  | 32.50 |  | AL, CO, JP, KR, ME, PE, PH, RS |  |
-|  |  | 25.50 |  | CN, EC, GE |  |
+|  |  | 25.50 |  | CN, EC, GE, ID |  |
 |  | 9041 |  | 6.— | MA, MX, TR |  |
 |  |  | 11.— |  | AL, CL, CO, GT, JP, ME, PE, PH, RS, SACU |  |
 |  |  | 20.60 |  | KR |  |
-|  |  | 10.20 |  | CN, EC |  |
+|  |  | 10.20 |  | CN, EC, ID |  |
 |  |  | esente |  | GE |  |
-|  | 9042 | esente |  | AL, CAS, CN, CO, EC, GCC, GE, IL, JO, JP, KR, MA, ME, PE, PH, PS, RS, SACU, TR |  |
-|  | 9043 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9042 | esente |  | AL, CAS, CN, CO, EC, GCC, GE, ID, IL, JO, JP, KR, MA, ME, PE, PH, PS, RS, SACU, TR |  |
+|  | 9043 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9049 |  | 14.— | MA, MK | piselli, fagioli e cipolle |
 |  |  | 45.50 |  | AL, CO, JP, KR, ME, PE, PH, RS |  |
-|  |  | 35.70 |  | CN, EC, GE |  |
+|  |  | 35.70 |  | CN, EC, GE, ID |  |
+|  | 9051 | 63.— |  | ID |  |
 |  | 9069 |  | 14.— | MA | piselli, fagioli e cipolle |
 |  |  |  | 14.— | MK | piselli, fagioli e cipolle; miscugli di pomodori e peperoni «Ajvar» |
 |  |  | 45.50 |  | AL, CO, JP, KR, ME, PE, RS |  |
-|  |  | 35.70 |  | CN, EC, GE, PH |  |
-| 2005. | 1000 | esente |  | CO, EC, PH |  |
+|  |  | 35.70 |  | CN, EC, GE, ID, PH |  |
+| 2005. | 1000 | esente |  | CO, EC, ID, PH |  |
 |  |  | 44.10 |  | CN |  |
 |  | 2011/2012 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
-|  | 2021 | 45.— |  | CN, EC, PH |  |
-|  | 2092 | 45.— |  | CN, EC, PH |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 2021 | 45.— |  | CN, EC, ID, PH |  |
+|  | 2022 | 63.— |  | ID |  |
+|  | 2092 | 45.— |  | CN, EC, ID, PH |  |
+|  | 2093 | 63.— |  | ID |  |
 |  | 4090 |  | 14.— | MA, MK |  |
-|  |  | 45.50 |  | AL, BA, CO, EC, GE, GT, ME, PE, PH, RS |  |
-|  | 5110 | 38.25 |  | CN, EC, PH |  |
+|  |  | 45.50 |  | AL, BA, CO, EC, GE, GT, ID, ME, PE, PH, RS |  |
+|  | 5110 | 38.25 |  | CN, EC, ID, PH |  |
 |  | 5190 |  | 14.— | MA, MK, MX |  |
 |  |  | 45.50 |  | AL, BA, CO, KR, ME, PE, RS |  |
 |  |  | 35.70 |  | CN, EC, GE, PH |  |
+|  |  | 23.80 |  | ID |  |
 |  | 6010 | 15.50 |  | PE |  |
-|  |  | esente |  | CN, EC |  |
+|  |  | esente |  | CN, EC, ID |  |
 |  | 6090 |  | 6.— | MA, MX, TR |  |
 |  |  | 8.— |  | AL, BA, CL, CO, GT, ME, RS |  |
 |  |  | 9.80 |  | KR, SACU |  |
 |  |  | 7.— |  | PE |  |
+|  |  | 4.— |  | ID |  |
 |  |  | esente |  | CN, EC, GE |  |
-|  | 7010/7090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, TR, UA |  |
-|  | 8000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 7010/7090 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, PE, PS, RS, SACU, TR, UA |  |
+|  | 8000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9110 | 17.50 |  | CO, EC, GE, PE |  |
+|  |  | 8.75 |  | ID |  |
 |  |  | esente |  | CN |  |
 |  | 9190 | 24.50 |  | CO, EC, GE, PE |  |
+|  |  | 12.25 |  | ID |  |
 |  |  | esente |  | CN, PH |  |
 |  | 9911 |  | 25.— | MK, PS | pimenti del genere Capsicum, capperi e carciofi |
 |  |  |  | 25.— | MA | pimenti del genere Capsicum o del genere Pimenta, capperi e carciofi (senza altri ortaggi o legumi) |
@@ -2262,10 +2457,11 @@ Allegato 2
 |  |  | esente |  | IL | pimenti del genere Capsicum o del genere Pimenta, capperi e carciofi |
 |  |  | 17.50 |  | IL | diversi dai pimenti del genere Capsicum o del genere Pimenta, capperi e carciofi |
 |  |  | 21.25 |  | CN |  |
-|  |  | 17.50 |  | GE, PH |  |
+|  |  | 17.50 |  | GE, ID, PH |  |
 |  |  | 10.— |  | EC |  |
 |  | 9921 | 45.— |  | CN, EC |  |
 |  |  | 40.— |  | PH |  |
+|  |  | esente |  | ID |  |
 |  | 9939 |  | 25.— | MA | pimenti del genere Capsicum o del genere Pimenta, capperi e carciofi (senza altri ortaggi o legumi) |
 |  |  |  | 25.— | MK | miscugli di pomodori e peperoni «Ajvar»; pimenti del genere Capsicum, capperi e carciofi |
 |  |  | 17.50 |  | KR | pimenti del genere Capsicum o del genere Pimenta, capperi e carciofi (senza altri ortaggi o legumi) |
@@ -2278,7 +2474,7 @@ Allegato 2
 |  |  | esente |  | GE | pimenti del genere Capsicum o del genere Pimenta, pomodori, cetrioli, carote, aglio, bietole rosse, cavoli, senza altri ortaggi o legumi |
 |  |  | esente |  | TR | pimenti del genere Capsicum, capperi e carciofi |
 |  |  | 21.25 |  | CN |  |
-|  |  | 17.50 |  | EC, GE, PH |  |
+|  |  | 17.50 |  | EC, GE, ID, PH |  |
 |  | 9941 |  | 35.— | MK, PS | pimenti del genere Capsicum, capperi e carciofi |
 |  |  |  | 35.— | MA | pimenti del genere Capsicum o del genere Pimenta, capperi e carciofi (senza altri ortaggi o legumi) |
 |  |  |  | 35.— | MX | pimenti del genere Capsicum o del genere Pimenta |
@@ -2292,9 +2488,10 @@ Allegato 2
 |  |  | esente |  | GE | pimenti del genere Capsicum o del genere Pimenta, cetrioli, carote, aglio, cavoli |
 |  |  | esente |  | TR | pimenti del genere Capsicum, capperi e carciofi |
 |  |  | 29.75 |  | CN |  |
-|  |  | 24.50 |  | GE, PH |  |
+|  |  | 24.50 |  | GE, ID, PH |  |
 |  |  | 15.— |  | EC |  |
 |  | 9951 | 63.— |  | CN, EC |  |
+|  |  | esente |  | ID |  |
 |  | 9969 |  | 35.— | MK | miscugli di pomodori e peperoni «Ajvar»; pimenti del genere Capsicum, capperi e carciofi |
 |  |  |  | 35.— | MA | pimenti del genere Capsicum o del genere Pimenta, capperi e carciofi (senza altri ortaggi o legumi) |
 |  |  |  | 35.— | MX | pimenti del genere Capsicum o del genere Pimenta |
@@ -2310,10 +2507,10 @@ Allegato 2
 |  |  | esente |  | GE | pimenti del genere Capsicum o del genere Pimenta, pomodori, carote, aglio, bietole rosse, cavoli, senza altri ortaggi o legumi |
 |  |  | esente |  | TR | pimenti del genere Capsicum, capperi e carciofi |
 |  |  | 29.75 |  | CN |  |
-|  |  | 24.50 |  | EC, GE, PH |  |
-| 2006. | 0010 | esente |  | AL, BA, CL, CN, CO, CR, EC, GCC, GE, GT, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  |  | 24.50 |  | EC, GE, ID, PH |  |
+| 2006. | 0010 | esente |  | AL, BA, CL, CN, CO, CR, EC, GCC, GE, GT, ID, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 0020 |  | 22.50 | MA |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 0080 |  | 9.— | TR | ananassi |
 |  |  |  | 22.50 | IL | agrumi |
 |  |  |  | 22.50 | MA, MK | diversi dalle mele e dalle pere |
@@ -2322,482 +2519,534 @@ Allegato 2
 |  |  | 9.50 |  | AL, RS |  |
 |  |  | esente |  | CO, SACU | ananassi |
 |  |  | esente |  | PE | diversi dalle mele e dalle pere |
-|  |  | esente |  | CN, EC, GE, PH |  |
+|  |  | esente |  | CN, EC, GE, ID, PH |  |
 | 2007. | 1000 | esente |  | CL, EG, LB | di frutta tropicali |
 |  |  | em |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
 |  |  | em |  | CL, LB | diverse da quelle di frutta tropicali |
-|  |  |  | 10.— | CN, TR |  |
-|  | 9110 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 9110 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9120 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 10.— | CN, TR |  |
-|  | 9911 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9919 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9921 | esente |  | CL, EG, JO, LB, MK, SG |  |
+|  |  |  | 10.— | CN, ID, TR |  |
+|  | 9911 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9919 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9921 | esente |  | CL, EG, ID, JO, LB, MK, SG |  |
 |  |  | em |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, ME, PE, PH, PS, RS, SACU, UA |  |
 |  |  |  | 10.— | CN, TR |  |
 |  | 9929 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
+|  |  |  | 10.— | ID, TR |  |
 |  |  |  | 14.— | CN |  |
-|  |  |  | 10.— | TR |  |
 | 2008. | 1110 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | MX, TR |  |
+|  |  |  | 44.— | ID, MX, TR |  |
 |  |  |  | 59.— | CN |  |
-|  | 1190 | esente |  | CAS, CL, CN, EC, EG, GCC, GE, IL, JP, KR, LB, MA, MK, MX, PH, SACU, SG, TR, UA |  |
+|  | 1190 | esente |  | CAS, CL, CN, EC, EG, GCC, GE, ID, IL, JP, KR, LB, MA, MK, MX, PH, SACU, SG, TR, UA |  |
 |  |  | esente |  | AL, BA, CA, CO, HK, ME, PE, PS, RS | arachidi tostate |
-|  | 1910 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 1910 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 1990 |  | 7.50 | MA, MK | nocciole, pistacchi |
 |  |  |  | 7.50 | MX |  |
 |  |  | 3.50 |  | AL, BA, CL, CO, EC, EG, GT, JP, KR, LB, ME, PE, RS, SACU |  |
-|  |  | esente |  | CN, GE, PH, TR |  |
+|  |  | esente |  | CN, GE, ID, PH, TR |  |
 |  |  | esente |  | IL | nocciole, pistacchi |
 |  | 2000 |  | 10.— | MA, MX, TR |  |
 |  |  | 8.— |  | UA |  |
-|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, PE, PH, RS, SACU, SG |  |
+|  |  | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, MK, PE, PH, RS, SACU, SG |  |
 |  | 3010 |  | 12.50 | IL, MA, MK, MX |  |
 |  |  | 5.50 |  | AL, BA, CL, CO, EG, GT, KR, LB, ME, PE, PH, RS, SACU, UA |  |
+|  |  | 2.75 |  | ID |  |
 |  |  | esente |  | CN, EC, GE |  |
-|  | 3090 | esente |  | CN, CO, EC, GE, PE, PH, SACU |  |
+|  | 3090 | esente |  | CN, CO, EC, GE, ID, PE, PH, SACU |  |
 |  | 4090 | 22.80 |  | CN, PH |  |
-|  | 5010 | 10.— |  | CO, EC, GE, SACU |  |
+|  | 5010 | 10.— |  | CO, EC, GE, ID, SACU |  |
 |  |  | 18.90 |  | CN |  |
-|  | 5090 | 15.— |  | CO, EC, GE, SACU |  |
+|  | 5090 | 15.— |  | CO, EC, GE, ID, SACU |  |
 |  |  | 20.40 |  | CN |  |
-|  | 7010/7090 | esente |  | CN, CO, EC, GE, PE, SACU |  |
+|  | 7010/7090 | esente |  | CN, CO, EC, GE, ID, PE, SACU |  |
 |  | 8000 |  | 6.— | MA, MK, MX |  |
 |  |  | 19.50 |  | AL, CO, KR, PE, RS |  |
-|  |  | 15.30 |  | CN, EC, GE |  |
-|  | 9100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  | 15.30 |  | CN, EC, GE, ID |  |
+|  | 9100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9310 |  | 5.— | MA, MK |  |
 |  |  | 13.— |  | AL, BA, CO, GT, KR, ME, PE, PH, RS |  |
-|  |  | 10.80 |  | CN, EC |  |
+|  |  | 10.80 |  | CN, EC, ID |  |
 |  |  | esente |  | GE |  |
 |  | 9390 |  | 6.— | MA |  |
 |  |  |  | 5.— | MK |  |
 |  |  | 20.— |  | AL, BA, CO, GT, KR, ME, PE, RS, SACU |  |
-|  |  | 15.30 |  | CN, EC |  |
+|  |  | 15.30 |  | CN, EC, ID |  |
 |  |  | esente |  | GE, PH |  |
-|  | 9711 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9711 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | MA | non contenenti cuori di palma |
 |  | 9799 |  | 20.— | IL, MK, TR |  |
 |  |  |  | 20.— | MA | non contenenti cuori di palma |
-|  |  | 8.— |  | AL, BA, CO, EC, GT, KR, ME, PE, PH, RS, SACU |  |
+|  |  | 8.— |  | AL, BA, CO, EC, GT, ID, KR, ME, PE, PH, RS, SACU |  |
 |  |  | 16.80 |  | CN |  |
 |  |  | esente |  | GE |  |
-|  | 9911 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9911 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, HK, ID, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9919 |  | 5.— | MA, MK |  |
 |  |  |  | 6.— | TR | di banane |
 |  |  | 13.— |  | AL, BA, CO, GT, KR, ME, PE, RS |  |
 |  |  | esente |  | CR, SACU | di banane |
-|  |  | 10.80 |  | CN, EC, GE |  |
+|  |  | 10.80 |  | CN, EC, GE, ID |  |
 |  |  | esente |  | EC | non a base di frutta a granelli, di ciliegie o di prugne |
 |  |  | esente |  | PH |  |
-|  | 9996 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9991 | 34.20 |  | ID |  |
+|  | 9996 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 9997 |  | 6.— | MA |  |
 |  |  |  | 5.— | MK |  |
 |  |  | 20.— |  | AL, BA, CO, CR, GT, KR, ME, PE, RS, SACU |  |
 |  |  | 15.30 |  | CN, GE, PH |  |
 |  |  | 10.80 |  | EC |  |
-|  | 9998 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  | 10.20 |  | ID |  |
+|  | 9998 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 9999 | esente |  | HK | zenzero |
 |  |  | 69.30 |  | CN |  |
 |  |  | 61.60 |  | PH |  |
 |  |  | 50.— |  | EC |  |
-| 2009. | 1110 | esente |  | AL, BA, CAS, GCC, JO, JP, KR, MA, ME, PS, RS, SG, UA | concentrati |
+|  |  | 53.90 |  | ID |  |
+| 2009. | 1110 | esente |  | AL, BA, CAS, GCC, ID, JO, JP, KR, MA, ME, PS, RS, SG, UA | concentrati |
 |  |  | esente |  | CL, CN, CO, EC, EG, GE, IL, LB, MX, PE, SACU, TR |  |
 |  | 1120 |  | 14.— | MA, PS | concentrati |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | JO, KR, UA | concentrati |
 |  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, IL, LB, ME, PE, RS, SACU |  |
+|  |  | 17.50 |  | ID |  |
 |  |  | esente |  | BA, CN, TR |  |
-|  | 1210 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JP, LB, ME, MX, PE, PH, RS, SACU, TR |  |
+|  | 1210 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, IL, JP, LB, ME, MX, PE, PH, RS, SACU, TR |  |
 |  | 1220 |  | 14.— | MX |  |
 |  |  | 35.— |  | AL, CAS, CO, EG, GE, IL, LB, ME, PE, RS, SACU |  |
+|  |  | 17.50 |  | ID |  |
 |  |  | esente |  | BA, CN, EC, PH, TR |  |
-|  | 1930 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1930 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 1940 |  | 14.— | MA, PS | concentrati |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | JO, KR | concentrati |
 |  |  | 35.— |  | AL, CAS, CO, EC, EG, GE, IL, LB, ME, PE, RS, SACU |  |
+|  |  | 17.50 |  | ID |  |
 |  |  | esente |  | BA, CN, PH, TR |  |
-|  | 2110 | esente |  | BA, CN, IL, TR |  |
+|  | 2110 | esente |  | BA, CN, ID, IL, TR |  |
 |  | 2120 |  | 14.— | MX |  |
 |  |  | 35.— |  | AL, CO, EC, EG, GE, GT, IL, JO, KR, LB, ME, PA, PE, RS, SACU |  |
+|  |  | 17.50 |  | ID |  |
 |  |  | esente |  | BA, CN, TR |  |
-|  | 2910 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2910 | esente |  | AL, BA, CAS, CN, CO, EC, EG, GCC, GE, ID, IL, JO, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 2920 |  | 14.— | MA | concentrati |
 |  |  |  | 14.— | MX |  |
 |  |  | 35.— |  | AL, CO, EC, EG, GE, GT, IL, JO, KR, LB, ME, PA, PE, RS, SACU |  |
+|  |  | 17.50 |  | ID |  |
 |  |  | esente |  | BA, CN, PH, TR |  |
-|  | 3111 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
+|  | 3111 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JP, KR, LB, MA, ME, MX, PE, RS, SACU, SG, TR, UA |  |
 |  | 3119 |  | 14.— | MX |  |
 |  |  | 6.— |  | AL, CO, IL, ME, RS, SACU |  |
+|  |  | 3.— |  | ID |  |
 |  |  | esente |  | PE | succo di limone e di limetta |
 |  |  | esente |  | BA, CN, EC, GE, TR |  |
-|  | 3120 | esente |  | BA, CN, EC, TR |  |
-|  | 3911 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
+|  | 3120 | esente |  | BA, CN, EC, ID, TR |  |
+|  | 3911 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, IL, JP, KR, LB, MA, ME, MX, PE, PH, RS, SACU, TR, UA |  |
 |  | 3919 |  | 14.— | MA, MX |  |
 |  |  | 6.— |  | AL, CA, CAS, CO, EG, JO, KR, LB, ME, RS, SACU, UA |  |
+|  |  | 3.— |  | ID |  |
 |  |  | esente |  | PE | succo di limone e di limetta |
 |  |  | esente |  | BA, CN, EC, GE, IL, PH, TR |  |
-|  | 3920 | esente |  | BA, CN, EC, TR |  |
+|  | 3920 | esente |  | BA, CN, EC, ID, TR |  |
 |  | 4110 |  | 11.— | MA |  |
 |  |  | 3.— |  | GT, UA |  |
-|  |  | esente |  | AL, BA, CA, CL, CN, CO, CR, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG, TR |  |
+|  |  | esente |  | AL, BA, CA, CL, CN, CO, CR, EC, EG, GCC, GE, ID, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG, TR |  |
 |  | 4120 |  | 28.— | MA |  |
 |  |  | 7.— |  | UA |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR |  |
 |  | 4910 |  | 11.— | MA |  |
 |  |  | 3.— |  | UA |  |
-|  |  | esente |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG, TR |  |
+|  |  | esente |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, SG, TR |  |
 |  |  | 5.— |  | CR, GT |  |
 |  | 4920 |  | 28.— | MA |  |
 |  |  | 7.— |  | UA |  |
-|  |  | esente |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, GT, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, TR |  |
+|  |  | esente |  | AL, BA, CA, CL, CN, CO, EC, EG, GCC, GE, GT, ID, JP, KR, LB, ME, MX, PA, PE, PH, RS, SACU, TR |  |
 |  |  | 10.— |  | CR |  |
 |  | 5000 |  | 10.— | IL, MA, MK |  |
 |  |  | 4.— |  | JO |  |
-|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, GT, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
+|  |  | esente |  | AL, BA, CN, CO, EC, EG, GE, GT, ID, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
 |  | 6111 | 27.— |  | BA, TR |  |
 |  |  | 20.40 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 6122 | 40.— |  | BA, TR |  |
 |  |  | 30.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 6910 | 50.— |  | AL, CAS, CL, CN, CO, EG, GE, KR, LB, MA, ME, MK, PE, PS, RS, SACU, UA |  |
-|  |  | esente |  | BA, EC, IL, TR |  |
+|  |  | esente |  | BA, EC, ID, IL, TR |  |
 |  | 7111 | 18.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 7121 | 30.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 7910 | 50.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 8110 |  | 5.60 | MK, MX |  |
 |  |  | 14.40 |  | EG, LB |  |
 |  |  | 14.— |  | CO, PE |  |
-|  |  | esente |  | AL, BA, EC, GE, ME, RS, TR, UA |  |
+|  |  | esente |  | AL, BA, EC, GE, ID, ME, RS, TR, UA |  |
 |  |  | 10.— |  | CN |  |
 |  | 8120 |  | 14.— | MK, MX |  |
-|  |  | 45.50 |  | AL, BA, CO, EC, EG, LB, ME, PE, RS |  |
+|  |  | 45.50 |  | AL, BA, CO, EC, EG, ID, LB, ME, PE, RS |  |
 |  |  | 47.60 |  | CN |  |
 |  |  | 20.— |  | GE |  |
 |  |  | esente |  | TR |  |
 |  | 8910 |  | 4.— | MA, MK, MX |  |
 |  |  | 10.— |  | AL, CO, CR, EG, JP, KR, LB, ME, PA, PE, PH, RS, SACU, UA |  |
 |  |  | esente |  | BA, EC, GE, TR |  |
-|  |  | 8.40 |  | CN |  |
+|  |  | 8.40 |  | CN, ID |  |
 |  | 8921 | 18.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 8931 | 30.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 8941 | 50.— |  | CN |  |
-|  | 8981 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | ID |  |
+|  | 8981 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 8989 | esente |  | MA, SACU | di datteri |
 |  |  |  | 5.60 | MK, MX |  |
 |  |  | 14.40 |  | EG, LB |  |
 |  |  | 14.— |  | CO, PE |  |
-|  |  | esente |  | AL, BA, EC, GE, ME, PH, RS, TR, UA |  |
+|  |  | esente |  | AL, BA, EC, GE, ID, ME, PH, RS, TR, UA |  |
 |  |  | 10.— |  | CN |  |
-|  | 8991 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 8991 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, MA, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
 |  | 8999 | esente |  | MA, SACU | di datteri |
 |  |  |  | 14.— | MK, MX |  |
-|  |  | 45.50 |  | AL, BA, CO, EG, GE, LB, ME, PA, PE, PH, RS |  |
+|  |  | 45.50 |  | AL, BA, CO, EG, GE, ID, LB, ME, PA, PE, PH, RS |  |
 |  |  | esente |  | RS | di lamponi o amarene |
 |  |  | 47.60 |  | CN |  |
 |  |  | esente |  | EC, TR |  |
 |  | 9011 |  | 4.— | MA, MK |  |
 |  |  | 16.— |  | AL, BA, CN, CR, EC, EG, KR, LB, ME, PA, PH, RS, SACU, UA |  |
 |  |  | 6.— |  | CO, GE, PE |  |
+|  |  | esente |  | ID |  |
 |  | 9029 |  | 4.— | MA, MK, MX |  |
 |  |  | 13.— |  | AL, CO, CR, EG, JP, KR, LB, ME, PA, PE, RS, SACU |  |
+|  |  | 6.50 |  | ID |  |
 |  |  | esente |  | BA, CN, EC, GE, PH, TR |  |
-|  | 9030 | 469.20 |  | CN |  |
+|  | 9030 | 469.20 |  | CN, ID |  |
 |  | 9031 | 50.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9041 | 14.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9051 | 25.20 |  | CN |  |
-|  | 9061 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9069 | esente |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS, TR |  |
+|  |  | esente |  | ID |  |
+|  | 9061 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9069 | esente |  | AL, BA, CO, EC, EG, GE, ID, KR, LB, ME, MX, PH, RS, TR |  |
 |  |  | esente |  | SACU | di datteri |
 |  |  | esente |  | PE | non contenenti succo d’uva o di fragole |
 |  |  |  | 5.60 | MK |  |
 |  |  | 5.60 |  | CN |  |
 |  | 9071 | 35.— |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9081 | 63.— |  | CN |  |
-|  | 9098 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 9099 | esente |  | AL, BA, CO, EC, EG, GE, KR, LB, ME, MX, PH, RS, TR |  |
+|  |  | esente |  | ID |  |
+|  | 9098 | esente |  | AL, BA, CAS, CL, CN, CO, EC, EG, GCC, GE, ID, JP, KR, LB, ME, MK, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 9099 | esente |  | AL, BA, CO, EC, EG, GE, ID, KR, LB, ME, MX, PH, RS, TR |  |
 |  |  | esente |  | SACU | di datteri |
 |  |  | esente |  | PE | non contenenti succo d’uva o di fragole |
 |  |  |  | 14.— | MK |  |
 |  |  | 14.40 |  | CN |  |
-| 2101. | 1100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2101. | 1100 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 1211 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA | CL al massimo 127.50 |
-|  |  |  | 44.— | CN, TR |  |
-|  | 1219 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 44.— | CN, ID, TR |  |
+|  | 1219 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 1291 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
-|  | 1299 | esente |  | AL, BA, CA, CAS, CL, CN, CO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  |  | 44.— | CN, ID, TR |  |
+|  | 1299 | esente |  | AL, BA, CA, CAS, CL, CN, CO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | em |  | EC |  |
 |  | 2011 | esente |  | CL, MX, SG |  |
 |  |  | em |  | AL, BA, CA, CAS, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, UA |  |
-|  |  |  | 44.— | CN, TR |  |
-|  | 2019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 44.— | CN, ID, TR |  |
+|  | 2019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 2091 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
-|  | 2099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 44.— | CN, ID, TR |  |
+|  | 2099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | JO, MA, TN | diversi dalla cicoria torrefatta e suoi estratti, essenze e concentrati |
-| 2102. | 1099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 2019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2102. | 1010 | esente |  | ID |  |
+|  | 1091 | esente |  | ID |  |
+|  | 1099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 2011 | esente |  | ID |  |
+|  | 2019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  |  | esente |  | JO, MA, TN | lieviti naturali, morti |
-|  | 2029 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2103. | 1000/2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 2021 | esente |  | ID |  |
+|  | 2029 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2103. | 1000/2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 3011 |  | 5.— | JP |  |
-|  | 3018/3019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 3018/3019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | esente |  | JP | diversi dal chutney di mango liquido |
-| 2104. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2104. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  | 2000 | esente |  | LB, MX |  |
 |  |  | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 2.— | CN, TR |  |
+|  |  |  | 2.— | CN, ID, TR |  |
 | 2105. | 0010/0053 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 10.— | CN, TR |  |
+|  |  |  | 10.— | CN, ID, TR |  |
 | 2106. | 1011 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 72.— | CN |  |
-|  |  |  | 44.— | TR |  |
-|  | 1019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 44.— | ID, TR |  |
+|  | 1019 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9021/9023 | em |  | CAS, CL, EC, GE, IL, JO, JP, MA, PH, TN |  |
 |  |  | em |  | AL, BA, CA, CO, GCC, HK, KR, LB, ME, MK, PE, PS, RS, SACU, SG, UA | diversi dagli sciroppi di zucchero colorati o aromatizzati |
-|  |  |  | 120.— | CN, TR |  |
-|  | 9024 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9029 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 120.— | CN, ID, TR |  |
+|  | 9024 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9029 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9030 | 20.— |  | JO, MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9040 | em |  | IL, JO, JP, MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9050 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, UA |  |
-|  |  |  | 44.— | CN, TR |  |
+|  |  |  | 44.— | CN, ID, TR |  |
 |  | 9060/9073 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
+|  |  |  | 44.— | CN, ID, TR |  |
 |  | 9074 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 44.— | CN, TR |  |
+|  |  |  | 48.— | ID |  |
 |  | 9075 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
+|  |  |  | 44.— | CN, ID, TR |  |
 |  | 9076 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
+|  |  |  | 44.— | CN, ID, TR |  |
 |  | 9094 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 46.55 | TR |  |
-|  |  | esente |  | CN |  |
+|  |  | esente |  | CN, ID |  |
 |  | 9095 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
 |  |  |  | 44.— | CN |  |
-|  |  |  | 48.30 | TR |  |
+|  |  |  | 48.30 | ID, TR |  |
 |  | 9096 | em |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, UA |  |
-|  |  |  | 44.— | CN, TR |  |
-|  | 9099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2201. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  |  | 44.— | CN, ID, TR |  |
+|  | 9099 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2201. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2202. | 1000 | 2.— |  | JO, MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9100 | 2.— |  | JO, MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9911 | esente |  | CN |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9911 | esente |  | CN, ID |  |
 |  | 9921 | 45.— |  | CN |  |
-|  | 9931 | 22.95 |  | CN, PH |  |
+|  |  | esente |  | ID |  |
+|  | 9931 | 22.95 |  | CN, ID, PH |  |
 |  |  | 4.— |  | EC |  |
-|  | 9932 | 53.55 |  | CN |  |
+|  | 9932 | 53.55 |  | CN, ID |  |
 |  |  | 29.75 |  | PH |  |
 |  |  | 7.— |  | EC |  |
 |  | 9941 | 21.60 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9951 | 25.20 |  | CN |  |
-|  | 9969 | 21.40 |  | CN |  |
+|  |  | esente |  | ID |  |
+|  | 9969 | 21.40 |  | CN, ID |  |
 |  |  | 11.90 |  | PH |  |
 |  | 9971 | 18.— |  | CN |  |
-|  | 9989 | 15.30 |  | CN |  |
+|  |  | esente |  | ID |  |
+|  | 9989 | 15.30 |  | CN, ID |  |
 |  |  | esente |  | EC |  |
 |  | 9990 | 2.— |  | JO, MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2203. | 0010 | 6.— |  | MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 0020 | 3.50 |  | MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 0031 | 6.— |  | MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 0039 | 8.— |  | MA, TN |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2204. | 1000 |  | 26.— | IL, MA, MK |  |
 |  |  | 65.— |  | AL, BA, CA, CO, GE, JP, KR, ME, PE, RS, SACU, TN, TR |  |
-|  |  | 72.80 |  | CN |  |
+|  |  | 72.80 |  | CN, ID |  |
 |  | 2150 |  | 17.50 | MA, MK |  |
 |  |  | 7.50 |  | BA, CA, CO, JP, KR, PE, TN |  |
 |  |  | esente |  | GE, IL, ME, RS, SACU |  |
-|  |  | 20.— |  | CN |  |
+|  |  | 20.— |  | CN, ID |  |
 |  | 2241/2242 | esente |  | GE, IL, ME, SACU |  |
 |  | 2250 |  | 17.50 | MA, MK |  |
 |  |  | 10.— |  | UA |  |
 |  |  | 7.50 |  | AL, BA, CO, PE |  |
 |  |  | 8.— |  | CA, JP, KR, TN, TR |  |
 |  |  | esente |  | GE, IL, ME, RS, SACU |  |
-|  |  | 20.40 |  | CN |  |
+|  |  | 20.40 |  | CN, ID |  |
 |  | 2943/2944 | esente |  | GE, IL, ME, SACU |  |
 |  | 2960 |  | 17.50 | MA, MK |  |
 |  |  | 10.— |  | UA |  |
 |  |  | 7.50 |  | AL, BA, CO, PE |  |
 |  |  | 8.— |  | CA, JP, KR, TN, TR |  |
 |  |  | esente |  | GE, IL, ME, RS, SACU |  |
-|  |  | 20.40 |  | CN |  |
+|  |  | 20.40 |  | CN, ID |  |
 |  | 3000 | esente |  | CN, CO, GE, JP, KR, PE, SACU |  |
-| 2205. | 1010/9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2206. | 0020 | 28.— |  | GE, JP |  |
+| 2205. | 1010/9020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2206. | 0020 | 28.— |  | GE, ID, JP |  |
 |  |  | 44.80 |  | CN |  |
 |  | 0090 | esente |  | KR | bevande fermentate, di riso: «Cheong ju», «Yak ju», «Tak ju», «Makkoli» |
 |  |  | esente |  | JP | vino di riso (saké) |
-|  |  | esente |  | CN, PH |  |
-| 2207. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, EC, GE, IL, JP, MA, MX, RS, SACU, SG, TR, UA |  |
-|  | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-| 2208. | 2011/3020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 4010/4020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 5011/6020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | CN, ID, PH |  |
+| 2207. | 1000 | esente |  | AL, BA, CA, CAS, CL, CN, EC, GE, ID, IL, JP, MA, MX, RS, SACU, SG, TR, UA |  |
+|  | 2000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2208. | 2011/3020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 4010/4020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 5011/6020 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 7000 | esente |  | MA, TN | zuccherati o contenenti uova |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 |  | 9010/9022 | esente |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, MX, PA, PE, PS, RS, SACU, SG, TR, UA |  |
 |  | 9091 | 451.80 |  | CN, ID |  |
 |  | 9099 | esente |  | AL, BA, CA, CL, CN, CO, CR, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MK, PA, PE, PS, RS, SACU, SG, TR, UA |  |
 |  |  | 45.— |  | MA, TN | bevande spiritose, dolcificate, anche aromatizzate: zuccherate o contenenti uova |
-| 2209. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+| 2209. | 0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TR, UA |  |
 | 2301. | 1090 | esente |  | CA, CR, FO, GT, JO, LB, MA, MK, PS, TN, TR, UA | di balena |
-|  |  | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, KR, ME, MX, PA, PE, RS, SACU, SG |  |
+|  |  | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, KR, ME, MX, PA, PE, RS, SACU, SG |  |
 |  |  | esente |  | JP | ottenuti esclusivamente da pesci |
-|  | 2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2302. | 1090 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 2010 | esente |  | ID |  |
+|  | 2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2302. | 1090 | esente |  | AL, BA, CA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, TR |  |
 |  | 3010 | 81.— |  | CN |  |
-|  | 3090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  |  | esente |  | ID |  |
+|  | 3090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, TR |  |
 |  | 4010 | 81.— |  | CN |  |
-|  | 4080 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
-|  | 4099 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
-|  | 5090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, TR |  |
-| 2303. | 1090 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
-|  | 2090 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU |  |
-|  | 3090 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
-| 2304. | 0090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-| 2305. | 0090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-| 2306. | 1090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
-|  | 3090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 4190 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 4990 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 5090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR |  |
-|  | 6090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
-|  | 9019 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-|  | 9029 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
-| 2307. | 0000 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU |  |
-| 2308. | 0090 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU |  |
-| 2309. | 1010 | esente |  | CA, EC, GE, PH |  |
+|  |  | esente |  | ID |  |
+|  | 4080 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 4099 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+|  | 5090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, TR |  |
+| 2303. | 1011 | esente |  | ID |  |
+|  | 1018 | esente |  | ID |  |
+|  | 1090 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG |  |
+|  | 2090 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU |  |
+|  | 3090 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG |  |
+| 2304. | 0090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+| 2305. | 0090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+| 2306. | 1090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 2090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR, UA |  |
+|  | 3090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 4190 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 4990 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 5010 | esente |  | ID |  |
+|  | 5090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, TR |  |
+|  | 6090 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, TR |  |
+|  | 9019 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+|  | 9029 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, TR |  |
+| 2307. | 0000 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU |  |
+| 2308. | 0090 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU |  |
+| 2309. | 1010 | esente |  | CA, EC, GE, ID, PH |  |
 |  |  | 4.70 |  | CN |  |
 |  | 1021 |  | 7.50 | EC, PH, TR |  |
-|  |  | 6.40 |  | GE, SACU |  |
+|  |  | 6.40 |  | GE, ID, SACU |  |
 |  |  | 10.20 |  | CN |  |
 |  | 1029 | esente |  | CA | contingente doganale annuo di 1000 t |
-|  |  |  | 7.50 | EC, PH, TR |  |
+|  |  |  | 7.50 | EC, ID, PH, TR |  |
 |  |  | 8.80 |  | CN |  |
 |  | 1091 | 10.20 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 1099 | 5.50 |  | EC, GE, PH, SACU |  |
 |  |  | 8.40 |  | CN |  |
-|  | 9020 | esente |  | AL, BA, CN, CO, EC, FO, GCC, GE, HK, JP, KR, ME, MX, PE, RS, SACU, SG |  |
-|  | 9030 | esente |  | CN, JP, KR, MX, SG |  |
+|  |  | esente |  | ID |  |
+|  | 9019 | esente |  | ID |  |
+|  | 9020 | esente |  | AL, BA, CN, CO, EC, FO, GCC, GE, HK, ID, JP, KR, ME, MX, PE, RS, SACU, SG |  |
+|  | 9030 | esente |  | CN, ID, JP, KR, MX, SG |  |
+|  | 9041 | esente |  | ID |  |
 |  | 9049 | esente |  | AL, CA, CAS, CL, EG, GCC, HK, JO, KR, LB, MA, ME, MK, MX, PH, PS, RS, SACU, SG, TN, TR, UA | «solubles» di pesci |
-|  |  | esente |  | BA, CN, CO, EC, GE, JP, PE |  |
-|  | 9082 | esente |  | CO, EC |  |
+|  |  | esente |  | BA, CN, CO, EC, GE, ID, JP, PE |  |
+|  | 9082 | esente |  | CO, EC, ID |  |
 |  |  |  | 12.— | PE |  |
 |  | 9089 | esente |  | EC |  |
-|  | 9090 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, ME, MX, PE, PH, RS, SACU, SG |  |
-| 2401. | 1010 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 1090 | esente |  | CN, EC, PH |  |
-|  | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 2090 | esente |  | CN, EC, PH |  |
-|  | 3010 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
-|  | 3090 | esente |  | CN, EC, PH |  |
+|  | 9090 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, MX, PE, PH, RS, SACU, SG |  |
+| 2401. | 1010 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 1090 | esente |  | CN, EC, ID, PH |  |
+|  | 2010 | esente |  | AL, BA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 2090 | esente |  | CN, EC, ID, PH |  |
+|  | 3010 | esente |  | AL, BA, CAS, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, PH, RS, SACU, SG, TR, UA |  |
+|  | 3090 | esente |  | CN, EC, ID, PH |  |
 | 2402. | 1000 |  | 290.— | MX |  |
 |  |  | 1155.— |  | CO, CR |  |
+|  |  | 577.50 |  | ID |  |
 |  |  | 1156.— |  | CN |  |
 |  |  | esente |  | EC, GE, PE, PH |  |
 |  | 2010 | esente |  | SACU | Beedies |
 |  |  | 560.— |  | JP |  |
+|  |  | 280.— |  | ID |  |
 |  |  | esente |  | CO, CR, EC, GE, GT, PE, PH |  |
 |  |  | 896.— |  | CN |  |
 |  | 2020 | esente |  | SACU | Beedies |
 |  |  | 372.— |  | JP |  |
+|  |  | 186.— |  | ID |  |
 |  |  | esente |  | CO, CR, EC, GE, GT, PE, PH |  |
 |  |  | 595.20 |  | CN |  |
-|  | 9000 | 979.20 |  | CN, PH |  |
-| 2403. | 1100 | 497.70 |  | CN |  |
-|  | 1900 | 497.70 |  | CN, PH |  |
-|  | 9100 | esente |  | CO, GCC, GE, JP, KR, PE, SACU |  |
+|  | 9000 | 979.20 |  | CN, ID, PH |  |
+| 2403. | 1100 | 497.70 |  | CN, ID |  |
+|  | 1900 | 497.70 |  | CN, ID, PH |  |
+|  | 9100 | esente |  | CO, GCC, GE, ID, JP, KR, PE, SACU |  |
 |  |  | 51.— |  | CN |  |
-|  | 9910 | esente |  | CO, GCC, GE, JP, KR, PE, SACU |  |
+|  | 9910 | esente |  | CO, GCC, GE, ID, JP, KR, PE, SACU |  |
 |  |  | 884.— |  | CN |  |
-|  | 9920 | esente |  | CN, CO, GCC, GE, JP, KR, PE, SACU |  |
-|  | 9930 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, JP, KR, ME, PE, RS, SACU, SG |  |
-|  | 9940 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
-|  | 9990 | 497.70 |  | CN |  |
-| 2501. | 0010/ 2904.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2905. | 1110/4200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 4300/4500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 4910/5990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 2906. | 1110/ 3215.9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3301. | 1200/ 3302.1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3302. | 9000/ 3407.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3501. | 1010 | esente |  | GE, JP, SACU |  |
+|  | 9920 | esente |  | CN, CO, GCC, GE, ID, JP, KR, PE, SACU |  |
+|  | 9930 | esente |  | AL, BA, CN, CO, EC, GCC, GE, HK, ID, JP, KR, ME, PE, RS, SACU, SG |  |
+|  | 9940 | esente |  | AL, BA, CL, CN, CO, EC, GCC, GE, HK, ID, JP, KR, LB, ME, MX, PE, RS, SACU, SG, UA |  |
+|  | 9990 | 497.70 |  | CN, ID |  |
+| 2501. | 0010/ 2904.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2905. | 1110/4200 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4300/4500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 4910/5990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 2906. | 1110/ 3215.9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3301. | 1200/ 3302.1000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3302. | 9000/ 3407.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3501. | 1010 | esente |  | GE, ID, JP, SACU |  |
 |  |  | 3.20 |  | CN |  |
 |  | 1090 | em |  | JP |  |
 |  | 9011 | 4.— |  | FO, JO, MA |  |
-|  |  | esente |  | GE, JP, SACU |  |
+|  |  | esente |  | GE, ID, JP, SACU |  |
 |  |  | 3.20 |  | CN |  |
 |  | 9019 | em |  | JP |  |
 |  |  | 3.60 |  | CN |  |
+|  |  | esente |  | ID |  |
 |  | 9091 | 15.— |  | FO, JO, MA |  |
 |  |  | esente |  | JP |  |
 |  | 9099 | em |  | JP |  |
 | 3502. | 1110 |  | 80.— | FO, JO, MA | non atte o rese inadatte all’alimentazione umana |
-|  |  | 175.— |  | GE, SACU |  |
+|  |  | 175.— |  | GE, ID, SACU |  |
 |  | 1190 |  | 80.— | FO, JO, MA | non atte o rese inadatte all’alimentazione umana |
 |  | 1910 | esente |  | FO, JO, MA | non atte o rese inadatte all’alimentazione umana |
-|  |  | esente |  | GE, SACU |  |
+|  |  | esente |  | GE, ID, SACU |  |
 |  | 1990 |  | 80.— | FO, JO, MA | non atte o rese inadatte all’alimentazione umana |
 |  | 2000 | esente |  | FO, JO, MA | non atte o rese inadatte all’alimentazione umana |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CO, EC, GCC, GE, HK, ID, IL, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | 1.60 |  | CN |  |
-|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9000 | esente |  | AL, BA, CA, CAS, CL, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 |  |  | 1.60 |  | CN |  |
-| 3503. | 0000/ 3504.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3505. | 1090 | esente |  | CN, CO, EC, FO, GE, JO, JP, LB, MA, MK, PE, SACU, TN |  |
-|  | 2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3506. | 1000/9180 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9910 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3507. | 1010/ 3808.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3503. | 0000/ 3504.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3505. | 1010 | esente |  | ID |  |
+|  | 1090 | esente |  | CN, CO, EC, FO, GE, ID, JO, JP, LB, MA, MK, PE, SACU, TN |  |
+|  | 2090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3506. | 1000/9180 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9910 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3507. | 1010/ 3808.9900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 | 3809. | 1010 |  | 4.50 | FO, MA |  |
-|  | 1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9100/9300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3810. | 1000/ 3822.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3823. | 1190 |  | 1.— | IL |  |
-|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 1290 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 1300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 1990/7000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3824. | 1010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 1090/5000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 6000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 7100/9920 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9991 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9999 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3825. | 1000/6900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
-|  | 9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3826. | 0010/0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 3901. | 1000/ 4017.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4101. | 2000/ 4103.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4104. | 1100/ 4206.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4301. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 4302. | 1100/ 4911.9990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5001. | 0000/ 5003.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5004. | 0010/ 5007.9030 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5101. | 1100/ 5103.3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5104. | 0000/ 5113.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5201. | 0010/ 5203.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5204. | 1100/ 5212.2500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5301. | 1000/ 5302.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
-| 5303. | 1000/ 9706.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9100/9300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3810. | 1000/ 3822.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3823. | 1110 | esente |  | ID |  |
+|  | 1190 |  | 1.— | IL |  |
+|  |  | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1290 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1300 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 1910 | esente |  | ID |  |
+|  | 1990/7000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, GCC, GE, HK, ID, IL, JO, JP, KR, LB, ME, MK, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3824. | 1010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 1090/5000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 6000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 7100/9920 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9991 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9999 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3825. | 1000/6900 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+|  | 9010 | esente |  | AL, BA, CA, CAS, CL, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TR, UA |  |
+|  | 9090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3826. | 0010/0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 3901. | 1000/ 4017.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4101. | 2000/ 4103.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4104. | 1100/ 4206.0090 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4301. | 1000/9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 4302. | 1100/ 4911.9990 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5001. | 0000/ 5003.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5004. | 0010/ 5007.9030 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5101. | 1100/ 5103.3000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5104. | 0000/ 5113.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5201. | 0010/ 5203.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5204. | 1100/ 5212.2500 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5301. | 1000/ 5302.9000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
+| 5303. | 1000/ 9706.0000 | esente |  | AL, BA, CA, CAS, CL, CN, CO, EC, EG, FO, GCC, GE, HK, ID, IL, JO, JP, KR, LB, MA, ME, MK, MX, PE, PH, PS, RS, SACU, SG, TN, TR, UA |  |
 
 Allegato 3
 
@@ -2936,7 +3185,7 @@ Allegato 6
 
 # Aliquote di dazio all’importazione per il Regno Unito: merci, aliquote di dazio e contingenti doganali
 
-- 1. In base all’Accordo menzionato nell’allegato 1 numero 32, alle merci provenienti dal Regno Unito si applica il trattamento preferenziale previsto per le merci provenienti dall’Unione europea secondo quanto stabilito nell’allegato 2 dell’ordinanza del 18 giugno 2008[^89] sul libero scambio 1.
+- 1. In base all’Accordo menzionato nell’allegato 1 numero 32, alle merci provenienti dal Regno Unito si applica il trattamento preferenziale previsto per le merci provenienti dall’Unione europea secondo quanto stabilito nell’allegato 2 dell’ordinanza del 18 giugno 2008[^90] sul libero scambio 1.
 - 2. Alle merci provenienti dal Regno Unito si applicano i contingenti doganali seguenti:
 
 | N. del contingente doganale | Voce di tariffa | Designazione della merce | Volume del contingente doganale |
@@ -3034,7 +3283,7 @@ Allegato 6
 [^4]: RS 632.10
 [^5]: Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 605).
 [^6]: Nuovo testo giusta il n. I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2669), dal 1° ott. 2010 per la Serbia (RU 2010 4095), dal 1° nov. 2010 per l’Albania (RU 2010 4609), dal 1° lug. 2014 per gli Stati membri del CCG (RU 2014 1463).
-[^7]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020, ad eccezione del Guatemala (RU 2020 4191).
+[^7]: Nuovo testo giusta il n. I dell’O del 24 set. 2021, in vigore dal 1° nov. 2021 (RU 2021 596).
 [^8]: Botswana, Eswatini, Lesotho, Namibia, Sudafrica.
 [^9]: Arabia Saudita, Bahrain, Emirati Arabi Uniti, Kuwait, Oman, Qatar.
 [^10]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020 ad eccezione del Guatemala (RU 2020 4191).
@@ -3116,4 +3365,5 @@ Allegato 6
 [^86]: RS 0.632.316.451
 [^87]: RS 0.632.313.271
 [^88]: RS 0.946.293.671
-[^89]: RS 632.421.0
+[^89]: RS 0.632.314.271; FF 2019 4409
+[^90]: RS 632.421.0
