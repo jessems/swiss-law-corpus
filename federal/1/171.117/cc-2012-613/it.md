@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/613"
 title: "Ordinanza dell'Assemblea federale del 28 settembre 2012 sulle relazioni internazionali del Parlamento (ORInt)"
 short: "ORInt"
 lang: "it"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20191202/it/xml/fedlex-data-admin-ch-eli-cc-2012-613-20191202-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2012-613-20211101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’Assemblea federale<br>sulle relazioni internazionali del Parlam
 
 (ORInt)
 
-del 28 settembre 2012 (Stato 2 dicembre 2019)
+del 28 settembre 2012 (Stato 1° novembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -47,13 +47,17 @@ L’Assemblea federale è rappresentata da delegazioni permanenti nelle seguenti
 - e. Assemblea parlamentare dell’Organizzazione per la sicurezza e la cooperazione in Europa (AP-OSCE);
 - f. Assemblea parlamentare dell’Organizzazione del trattato dell’Atlantico del Nord (AP-NATO).
 
+###### Art. 2a[^4] Delegazione parlamentare permanente per la partecipazione alle attività nel quadro dell’OCSE
+
+L’Assemblea federale è rappresentata da una delegazione parlamentare permanente (DP-OCSE) nelle attività svolte nel quadro dell’Organizzazione per la cooperazione economica e lo sviluppo (OCSE).
+
 ###### Art. 3 Relazioni con il Parlamento europeo
 
 <sup>1</sup> La delegazione nel Comitato parlamentare dell’AELS cura anche le relazioni con il Parlamento europeo (Delegazione AELS/UE).
 
 <sup>2</sup> I presidenti delle CPE e della Delegazione AELS/UE hanno il diritto di curare le relazioni con il Parlamento europeo.
 
-3 Se i Servizi del Parlamento non sono in grado di svolgere essi stessi i lavori necessari possono rivolgersi alla Direzione degli affari europei (DAE)[^4] e al punto di contatto alla Missione svizzera presso l’UE a Bruxelles.
+<sup>3</sup> Se i Servizi del Parlamento non sono in grado di svolgere essi stessi i lavori necessari possono rivolgersi alla Direzione degli affari europei (DAE)[^5] e al punto di contatto alla Missione svizzera presso l’UE a Bruxelles.
 
 <sup>4</sup> A fini di coordinamento, le CPE si incontrano una volta all’anno con la Delegazione AELS/UE per discutere delle relazioni con il Parlamento europeo.
 
@@ -100,13 +104,15 @@ Le delegazioni permanenti in assemblee parlamentari internazionali si compongono
 - e. *AP-OSCE:* di tre membri del Consiglio nazionale e di tre membri del Consiglio degli Stati; quali membri supplenti vengono designati un membro del Consiglio nazionale e un membro del Consiglio degli Stati;
 - f. *AP-NATO:* di due membri del Consiglio nazionale e di due membri del Consiglio degli Stati; quali membri supplenti vengono designati un membro del Consiglio nazionale e un membro del Consiglio degli Stati; di regola, la delegazione è composta dei presidenti e dei vicepresidenti delle Commissioni della politica di sicurezza delle due Camere; di regola, quali membri supplenti vengono designati gli ex presidenti di queste Commissioni.
 
+<sup>1bis</sup> La DP-OCSE si compone di due membri del Consiglio nazionale e di due membri del Consiglio degli Stati; quali membri supplenti vengono designati due membri del Consiglio nazionale e due membri del Consiglio degli Stati. I membri della Delegazione sono designati in modo da rappresentare le varie commissioni.[^6]
+
 <sup>2</sup> Le delegazioni permanenti per le relazioni con i parlamenti degli Stati limitrofi si compongono di tre membri del Consiglio nazionale e di due membri del Consiglio degli Stati. Quali membri supplenti vengono designati tre membri del Consiglio nazionale e due membri del Consiglio degli Stati. Nella nomina delle delegazioni si tengono in considerazione le conoscenze linguistiche dei membri della delegazione.
 
 ###### Art. 7 Organizzazione
 
 <sup>1</sup> Le delegazioni si costituiscono da sé. Esse designano per un biennio un presidente e un vicepresidente.
 
-<sup>2</sup> I membri delle delegazioni di cui all’articolo 2 lettere b–f possono farsi rappresentare unicamente da membri supplenti.
+<sup>2</sup> I membri delle delegazioni di cui agli articoli 2 lettere b–f, 2*a* e 4 possono farsi rappresentare unicamente dai membri supplenti.[^7]
 
 <sup>3</sup> Le delegazioni decidono a maggioranza dei membri votanti.
 
@@ -114,11 +120,13 @@ Le delegazioni permanenti in assemblee parlamentari internazionali si compongono
 
 <sup>1</sup> Su mandato dell’Assemblea federale, le delegazioni permanenti nelle assemblee parlamentari internazionali prendono parte alle attività di queste ultime. Si attengono ai regolamenti e alla prassi dell’assemblea parlamentare internazionale in questione.
 
+<sup>1bis</sup> Su mandato dell’Assemblea federale, la DP-OCSE prende parte alle attività nel quadro dell’OCSE destinate ai membri dei Parlamenti nazionali, segnatamente alle attività del «Réseau parlementaire mondial de l’OCDE».[^8]
+
 <sup>2</sup> Le delegazioni permanenti per le relazioni con i parlamenti degli Stati limitrofi si incontrano periodicamente, entro i limiti dei mezzi finanziari a loro disposizione, con le delegazioni dei loro Paesi partner.
 
 <sup>3</sup> Tengono conto delle disposizioni vigenti nei parlamenti dei Paesi partner e della prassi usuale per la cura delle relazioni con altri Stati.
 
-<sup>4</sup> Le delegazioni di cui ai capoversi 1 e 2 coordinano le loro attività con quelle delle CPE. Una rappresentanza comune di tutte le delegazioni discute i temi importanti con le CPE almeno una volta all’anno.
+<sup>4</sup> Le delegazioni di cui ai capoversi 1–2 coordinano le loro attività con quelle delle CPE.[^9] Una rappresentanza comune di tutte le delegazioni discute i temi importanti con le CPE almeno una volta all’anno.
 
 <sup>5</sup> I presidenti delle delegazioni e delle CPE coordinano le attività delle delegazioni e delle commissioni nell’ambito di una conferenza annuale.
 
@@ -126,11 +134,11 @@ Le delegazioni permanenti in assemblee parlamentari internazionali si compongono
 
 <sup>1</sup> Almeno una volta nella legislatura, le CPE presentano alle Camere un rapporto scritto sulle attività delle delegazioni di cui all’articolo 1.
 
-<sup>2</sup> Ogni anno, le delegazioni permanenti nelle assemblee parlamentari internazionali presentano alle Camere un rapporto scritto sulla loro attività. Tali rapporti sono sottoposti all’esame preliminare delle CPE o, nel caso del rapporto della delegazione nell’AP-NATO, delle Commissioni della politica di sicurezza.
+<sup>2</sup> Ogni anno, le delegazioni permanenti nelle assemblee parlamentari internazionali e la DP-OCSE presentano alle Camere un rapporto scritto sulla loro attività.[^10] Tali rapporti sono sottoposti all’esame preliminare delle CPE o, nel caso del rapporto della delegazione nell’AP-NATO, delle Commissioni della politica di sicurezza.
 
 <sup>3</sup> Almeno una volta nella legislatura, le delegazioni permanenti di cui all’articolo 4, rappresentate dal loro presidente, presentano alle Camere un rapporto scritto sulle loro attività. Tali rapporti sono sottoposti all’esame preliminare delle CPE.
 
-###### Art. 9a[^5] Registro pubblico delle trasferte ufficiali all’estero dei parlamentari
+###### Art. 9a[^11] Registro pubblico delle trasferte ufficiali all’estero dei parlamentari
 
 <sup>1</sup> I Servizi del Parlamento tengono un registro pubblico delle trasferte all’estero che i parlamentari compiono a spese dell’Assemblea federale in virtù della presente ordinanza.
 
@@ -155,7 +163,7 @@ I parlamentari possono essere invitati da un consigliere federale a partecipare 
 
 ###### Art. 13 Diritto previgente: abrogazione
 
-L’ordinanza del 3 ottobre 2003[^6] sulle delegazioni parlamentari è abrogata.
+L’ordinanza del 3 ottobre 2003[^12] sulle delegazioni parlamentari è abrogata.
 
 ###### Art. 14 Entrata in vigore
 
@@ -164,6 +172,12 @@ La presente ordinanza dell’Assemblea federale entra in vigore il 1° ottobre 2
 [^1]: RS 171.10
 [^2]: FF 2011 5783
 [^3]: Non pubblicato nel FF.
-[^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^5]: Introdotto dal n. II dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2017 5807 5873).
-[^6]: [RU 2003 3617]
+[^4]: Introdotto dal n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° nov. 2021 (RU 2021 613; FF 2021 999, 1210).
+[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^6]: Introdotto dal n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° nov. 2021 (RU 2021 613; FF 2021 999, 1210).
+[^7]: Nuovo testo giusta il n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° nov. 2021 (RU 2021 613; FF 2021 999, 1210).
+[^8]: Introdotto dal n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° nov. 2021 (RU 2021 613; FF 2021 999, 1210).
+[^9]: Nuovo testo giusta il n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° nov. 2021 (RU 2021 613; FF 2021 999, 1210).
+[^10]: Nuovo testo giusta il n. I dell’O dell’AF del 1° ott. 2021, in vigore dal 1° nov. 2021 (RU 2021 613; FF 2021 999, 1210).
+[^11]: Introdotto dal n. II dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2017 5807, 5873).
+[^12]: [RU 2003 3617]
