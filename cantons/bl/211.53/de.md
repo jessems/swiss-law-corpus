@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.53"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.53/versions/2605/show_as_json"
+version: "2021-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.53/versions/3123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über die amtliche Vermessung
 
 (KVAV)
 
-Vom 12.06.2012 (Stand 01.01.2018)
+Vom 12.06.2012 (Stand 01.11.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -313,15 +313,15 @@ beschliesst:
   -  die Eidgenössischen Gebäudeidentifikatoren (EGID) unter der Abgabe einer Kopie des Situationsplanes mit eingezeichnetem projektierten Gebäude nach erteilter Baubewilligung;
   -  den Erledigungsstatus des durch das Bauinspektorat archivierte Baugesuchs;
   -  die von der Eidgenössischen Vermessungsdirektion festgelegten Änderungen an den Postleitzahlgebieten;
-  -  die vom ARP zugestellten kommunalen Bau- und Strassenlinienpläne.
+  -  die Eidgenössischen Gebäudeidentifikatoren (EGID) nach Ergänzung oder Änderung im kantonalen Gebäude- und Wohnungsregister.
 
 ###### § 29 Nachführungsfristen
 
 <sup>1</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer führt die Daten wie folgt nach:
 
-- a. projektierte Gebäude innert 30 Tagen nach Erteilung der Baubewilligung;
+- a. \* projektierte Gebäude einschliesslich EGID innert 30 Tagen nach Erteilung der Baubewilligung;
 - b. bewilligungspflichtige bauliche Veränderungen innerhalb von 6 Monaten seit der ersten Meldung der GIS-Fachstelle oder der Gebäudeversicherung;
-- c. die Änderung von Gebäudeadressen innert 30 Tagen seit der Meldung durch die Gemeinde oder durch die GIS-Fachstelle;
+- c. \* die Änderung von Gebäudeadressen oder EGID innert 30 Tagen seit der Meldung durch die Gemeinde oder durch die GIS-Fachstelle;
 - d. von Bahnunternehmungen durchgeführte Nachführungen innert 30 Tagen nach Erhalt der Daten;
 - e. die übrigen Daten innerhalb von 6 Monaten seit der Meldung;
 - f. die Löschung von nicht gebauten projektierten Gebäuden innert 30 Tagen seit der Archivierung des Baugesuchs durch das Bauinspektorat.
@@ -474,6 +474,9 @@ GS 37.0925
 | 12.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 37.0925 |
 | 12.12.2017 | 01.01.2018 | § 6 Abs. 1, Bst. b. | aufgehoben | GS 2017.074 |
 | 12.12.2017 | 01.01.2018 | § 6 Abs. 1, Bst. c. | aufgehoben | GS 2017.074 |
+| 26.10.2021 | 01.11.2021 | § 28 Abs. 1, Bst. g., 4. | geändert | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 29 Abs. 1, Bst. a. | geändert | GS 2021.089 |
+| 26.10.2021 | 01.11.2021 | § 29 Abs. 1, Bst. c. | geändert | GS 2021.089 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -482,6 +485,9 @@ GS 37.0925
 | Erlass | 12.06.2012 | 01.07.2012 | Erstfassung | GS 37.0925 |
 | § 6 Abs. 1, Bst. b. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.074 |
 | § 6 Abs. 1, Bst. c. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.074 |
+| § 28 Abs. 1, Bst. g., 4. | 26.10.2021 | 01.11.2021 | geändert | GS 2021.089 |
+| § 29 Abs. 1, Bst. a. | 26.10.2021 | 01.11.2021 | geändert | GS 2021.089 |
+| § 29 Abs. 1, Bst. c. | 26.10.2021 | 01.11.2021 | geändert | GS 2021.089 |
 
 [^1]: SGS 100
 [^2]: SR 210
