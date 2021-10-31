@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.311"
-title: "Studienordnung für die Bachelorstudiengänge Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-09-01"
-source: "https://zh.odat.ch/cc/414.253.311-114.html"
+version: "2021-11-01"
+source: "https://zh.odat.ch/cc/414.253.311-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Studienordnung für die Bachelorstudiengänge Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften[^1]
+Studienordnung für die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften[^1]
 
 (vom 12. November 2009)[^2]
 
@@ -32,26 +32,30 @@ Einzelheiten zu den Studiengängen, zu den zu belegenden Modulen, den Modulgrupp
 
 ###### § 3[^1] Studiengänge und Studienform
 
-<sup>1</sup> Am Departement Life Sciences und Facility Management der ZHAW werden die Bachelorstudiengänge Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen angeboten.
+<sup>1</sup> Am Departement Life Sciences und Facility Management der ZHAW werden die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen angeboten.
 
 <sup>2</sup> In den nachfolgend aufgeführten Bachelorstudiengängen können folgende Vertiefungen angeboten werden:
 
-- a. [^4] Biotechnologie
+- a. Applied Digital Life Sciences
+  - Digital Environment,
+  - Digital Health,
+  - Digital Labs and Production,
+- b. [^4] Biotechnologie
   - Bioprozessentwicklung und Bioengineering,
   - Molekular-, Mikro- und Zellbiologie,
-- b. Chemie
+- c. Chemie
   - Chemie,
   - Biologische Chemie,
-- c. [^5] Facility Management
+- d. [^5] Facility Management
   - Immobilien,
   - Gebäudesysteme,
   - Services und Events,
   - Workplace,
-- d. [^6] Lebensmitteltechnologie
+- e. [^6] Lebensmitteltechnologie
   - Food Safety and Quality,
   - Food Management and Sustainability,
   - Food Processing and Automation,
-- e. [^7] Umweltingenieurwesen
+- f. [^7] Umweltingenieurwesen
   - Umweltsysteme und Nachhaltige Entwicklung,
   - Biologische Landwirtschaft und Hortikultur,
   - Erneuerbare Energien und Ökotechnologien,
@@ -150,6 +154,7 @@ Der Termin für die Anmeldungen wird von der Studienleitung bekannt gegeben. Bei
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
+- Bachelor of Science ZFH in Applied Digital Life Sciences mit Vertiefung in [gewählte Vertiefungsrichtung],
 - Bachelor of Science ZFH in Biomedizinischer Labordiagnostik,
 - Bachelor of Science ZFH in Biotechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
 - Bachelor of Science ZFH in Chemie mit Vertiefung in [gewählte Vertiefungsrichtung],
@@ -215,9 +220,9 @@ Für Studierende, die ihr Studium vor dem Herbstsemester 2016/2017 aufgenommen h
 
 <sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2019/2020 oder 2020/2021 aufgenommen haben, schliessen mit den Vertiefungstiteln gemäss der nach der Änderung vom 20. August 2020 geltenden Regelung ab.
 
-# Anhang[^1] zur Studienordnung für die Bachelorstudiengänge Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^1] zur Studienordnung für die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften
 
-Der Anhang zur Studienordnung für die Bachelorstudiengänge Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -229,24 +234,23 @@ Postfach
 
 8400 Winterthur
 
-bezogen oder unter (
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
-www.zhaw.ch ) eingesehen werden.
-
-[^1]: Fassung gemäss B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft seit 1. September 2021.
+[^1]: Fassung gemäss B vom 8. April 2021 (OS 76, 376; ABl 2021-07-23). In Kraft seit 1. November 2021.
 [^2]: OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^6]: Fassung gemäss B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^6]: Fassung gemäss B vom 22. August 2019 (OS 75, 32;). In Kraft seit 1. April 2020.
 [^7]: Fassung gemäss B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
 [^8]: Aufgehoben durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^9]: Eingefügt durch B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft seit 1. September 2021.
 [^10]: Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
 [^11]: Eingefügt durch B vom 10. Mai 2016 (OS 71, 235; ABl 2016-06-10). In Kraft seit 1. August 2016.
 [^12]: Eingefügt durch B vom 23. August 2018 (OS 74, 24; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^13]: Eingefügt durch B vom 22. August 2019 (OS 75, 32; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^13]: Eingefügt durch B vom 22. August 2019 (OS 75, 32;). In Kraft seit 1. April 2020. ABl 2019-11-01ABl 2019-11-01
 [^14]: Eingefügt durch B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft seit 1. Januar 2021.
 [^15]: Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
 [^16]: Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft seit 1. August 2014.
 [^17]: Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft seit 1. August 2015.
+[^18]: Fassung gemäss B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft seit 1. September 2021.
