@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20201101-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20211101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>concernente la legge sul lavoro
 
 (OLL 1)
 
-del 10 maggio 2000 (Stato 1° novembre 2020) (Stato 1° novembre 2020)
+del 10 maggio 2000 (Stato 1° novembre 2021) (Stato 1° novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1130,9 +1130,13 @@ lavoro notturno
 
 lavoro notturno e domenicale per il servizio degli impianti di trattamento termico.
 
-## 14. Trafori e gallerie:
+## 14. Costruzione di strade e di gallerie nonché trivellazioni in profondità:
 
-lavoro notturno e domenicale per lavori di avanzamento e di sicurezza.
+lavoro notturno e domenicale per effettuare, su mandato delle autorità, i seguenti lavori non contemplati nell’articolo 48*a* dell’ordinanza 2 del 10 maggio 2000[^53] concernete la legge sul lavoro:
+
+- – lavori di risanamento e di sistemazione su strade fortemente trafficate;
+- – lavori di avanzamento, di sistemazione e di sicurezza a gallerie e cunicoli in fase di costruzione o esistenti;
+- – trivellazioni in profondità.
 
 ## 15. Orologeria:
 
@@ -1198,3 +1202,4 @@ lavoro notturno e domenicale per la trasformazione del materiale grezzo in vetro
 [^50]: [RU 1966 85, 1969 81 n. II lett. E n. 1 376, 1972 800, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 cpv. 1 n. 8]
 [^51]: Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^52]: RU 2000 1891. Questa L è entrata in vigore il 1° set. 2000.
+[^53]: RS 822.112
