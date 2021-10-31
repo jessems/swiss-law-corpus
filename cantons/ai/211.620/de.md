@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.620"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2019-06-24"
-source: "https://www.lexfind.ch/tolv/2722/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über das Grundbuch
 (VGB)
-vom 31. Oktober 2005 (Stand 24. Juni 2019)
+vom 31. Oktober 2005 (Stand 1. November 2021)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 97 und 99 des Einführungsgesetzes zum Zivilgesetzbuch
 vom 29. April 2012 (EG ZGB), *
@@ -43,6 +43,26 @@ die Führung des Grundbuches mit elektronischer Datenverarbeitung;
 die Organisation des Grundbuchwesens;
 die Veröffentlichung des Erwerbs des Eigentums an Grundstücken.
 
+Art. 1a *
+1
+
+Begriffsbestimmung
+
+In dieser Verordnung gilt als Grundbuchamt
+
+a)
+b)
+
+im inneren Landesteil das Grundbuch- und Erbschaftsamt Appenzell;
+im äusseren Landesteil das Grundbuchamt Oberegg.
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+211.620
+
+Kanton Appenzell Innerrhoden
+
 B. Einführung des eidgenössischen Grundbuches
 B.I. Allgemeine Bestimmungen
 Art. 2
@@ -57,14 +77,9 @@ Hierzu haben sie eine umfassende Bereinigung der Rechtsverhältnisse an
 den einbezogenen Grundstücken vorzunehmen.
 2
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-211.620
 Art. 3
 1
 
-Kanton Appenzell Innerrhoden
 Zweck der Bereinigung
 
 Die Bereinigung bezweckt:
@@ -73,15 +88,14 @@ a)
 b)
 c)
 
+Art. 4
+
 die Feststellung und Eintragung nicht protokollierter Rechte, insbesondere der vor dem 1. Januar 1912 entstandenen Rechtsverhältnisse, die nach den Bestimmungen des ZGB eintragungspflichtig sind;
 die Überprüfung der in den kantonalen Registern eingetragenen
 Rechte, die Behebung bestehender Mängel und die Überführung der
 bereinigten Rechte in das eidgenössische Grundbuch;
 die Löschung der nicht eintragungsfähigen und der untergegangenen
 Rechte.
-
-Art. 4
-
 Durchführung
 
 Die Bereinigung wird unter der Leitung des Grundbuchverwalters1) oder einer seiner Stellvertreter durchgeführt.
@@ -91,7 +105,16 @@ Die Standeskommission kann kantonale Bereinigungsbeamte, welchen
 Stellvertreterfunktion zukommt, ernennen. Sie unterstützen den mit der Leitung der Bereinigung betrauten Grundbuchverwalter oder Grundbuchverwalter-Stellvertreter.
 2
 
+1)
+
+2
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Kanton Appenzell Innerrhoden
 Art. 5
+
+211.620
 
 Mitwirkungspflicht der Beteiligten und der Behörden
 
@@ -107,21 +130,13 @@ In gleicher Weise sind die Vermessungsorgane verpflichtet, die für die Bereinig
 
 Art. 6 *
 
-1)
-
-2
-
 …
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Kanton Appenzell Innerrhoden
 Art. 7
-1
-
-211.620
 
 Gebühren
+
+1
 
 Die Kosten des Bereinigungsverfahrens trägt der Staat.
 
@@ -142,13 +157,18 @@ a)
 b)
 c)
 
-Art. 9
-
 Einträge, die nicht zu bereinigen sind;
 Einträge, Vermerke und Ansprüche, die zu bereinigen sind und einer
 Vereinbarung bedürfen;
 unzulässige und offensichtlich bedeutungslose Einträge, die zu
 löschen sind.
+
+3
+
+211.620
+Art. 9
+
+Kanton Appenzell Innerrhoden
 Bereinigungsverhandlung
 
 Mit den Grundstückseigentümern und soweit erforderlich mit den weiteren
@@ -164,12 +184,6 @@ Bedürfen eingetragene Rechtsverhältnisse einer vertraglichen Erneuerung,
 Änderung oder Ergänzung und können sich die Beteiligten hierüber nicht einigen, so verweist das Grundbuchamt den Fall zur gerichtlichen Erledigung
 nach Art. 17 Abs. 1 dieser Verordnung.
 3
-
-3
-
-211.620
-
-Kanton Appenzell Innerrhoden
 
 B.II.2. Behandlung der eingetragenen und angemeldeten Rechte und
 Lasten
@@ -207,7 +221,12 @@ Erwerber den Eigentumserwerb gestützt auf ein Ersitzungsverfahren gemäss Art. 
 
 …*
 
+4
+
+Kanton Appenzell Innerrhoden
 Art. 12
+
+211.620
 
 Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen
 
@@ -231,12 +250,6 @@ Wird ein altrechtlicher Eintrag von einem Beteiligten als hinfällig bezeichnet 
 sich der aus den Büchern ersichtliche Berechtigte, die Löschungsbewilligung
 zu erteilen, ist das Klageverfahren nach Art. 17 durchzuführen. *
 2bis
-
-4
-
-Kanton Appenzell Innerrhoden
-
-211.620
 
 In den Büchern eingetragene Dienstbarkeiten und Grundlasten und vorgemerkte Rechte, die nicht bedeutungslos, aber nach geltendem Recht nicht
 eintragungsfähig sind und nicht durch Vereinbarung in eine eintragungsfähige Form überführt werden können, sind im Grundbuch anzumerken (Art. 45
@@ -271,8 +284,12 @@ Werden Pfandtitel vermisst, sind die dazu Berechtigten zur Einleitung des
 Verfahrens auf Kraftloserklärung gemäss den Bestimmungen des ZGB aufzufordern. *
 3
 
+5
+
+211.620
 Art. 14
 
+Kanton Appenzell Innerrhoden
 Hauptbuchblatt und Grundstücksnummer
 
 Die Aufnahme der Grundstücke in das eidgenössische Grundbuch erfolgt
@@ -286,12 +303,6 @@ Für Grundstücke, die zum Finanzvermögen gehören, sowie für die zum
 Verwaltungsvermögen und zu den öffentlichen Sachen im Gemeingebrauch
 gehörenden Grundstücke (Art. 944 ZGB) sind Hauptbuchblätter anzulegen. *
 3
-
-5
-
-211.620
-
-Kanton Appenzell Innerrhoden
 
 B.II.3. Anmeldung und Behandlung noch nicht eingetragener Rechte
 Art. 15
@@ -324,21 +335,27 @@ Nach unbenütztem Ablauf der Anmeldefrist im Sinne von Abs. 3 dieses Artikels si
 Art. 16
 1
 
-Anmeldung und Erledigung
-
 Die Anmeldung muss enthalten:
 
 a)
 b)
 c)
-d)
-e)
-f)
+6
+
+Anmeldung und Erledigung
 
 die genaue Bezeichnung und Umschreibung des Anspruches;
 die Bezeichnung des Rechtstitels – oder wenn ein solcher nicht bekannt ist – die Angabe, seit wann das Recht nachweisbar ausgeübt
 wird;
 die Bezeichnung des belasteten Grundstückes;
+
+Kanton Appenzell Innerrhoden
+d)
+e)
+f)
+
+211.620
+
 die Bezeichnung des berechtigten Grundstückes oder der berechtigten Person;
 bei Grundlasten den mutmasslichen Gesamtwert;
 bei Grundpfandrechten die Angabe von Pfandsumme, Schuldner und
@@ -350,12 +367,6 @@ Nummer zu versehen und geordnet zu sammeln.
 
 Die Bereinigungsorgane erledigen zusammen mit den Beteiligten die eingegangenen Anmeldungen nach den vorstehenden Bestimmungen.
 3
-
-6
-
-Kanton Appenzell Innerrhoden
-
-211.620
 
 B.II.4. Gerichtliche Behandlung
 Art. 17
@@ -388,6 +399,12 @@ eingetragenes Recht ganz oder teilweise bestreitet;
 dem Berechtigten, wenn beide Parteien oder die Bereinigungsorgane
 im Bereinigungsverfahren die Änderung eines eingetragenen Rechtes verlangen oder wenn über den Gesamtwert einer Grundlast, welcher für deren Eintragung Voraussetzung ist, keine Verständigung erzielt werden kann.
 
+7
+
+211.620
+
+Kanton Appenzell Innerrhoden
+
 B.II.5. Bereinigungsabschluss und Inkraftsetzung
 Art. 19
 
@@ -403,18 +420,11 @@ In der Publikation ist darauf hinzuweisen, dass:
 
 a)
 b)
+c)
 
 das bereinigte Grundbuch während 60 Tagen zur öffentlichen Einsicht auf dem Grundbuchamt aufliegt;
 innert der Auflagefrist bei den Bereinigungsorganen Einwendungen
 wegen Mängeln und Unrichtigkeiten erhoben werden können;
-
-7
-
-211.620
-c)
-
-Kanton Appenzell Innerrhoden
-
 eintragungsbedürftige, noch nicht eingetragene Rechte anzumelden
 sind, andernfalls sie vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber gutgläubigen Dritten nicht mehr geltend gemacht
 werden können.
@@ -444,17 +454,23 @@ gelöscht und gegebenenfalls durch die definitive ersetzt. *
 Art. 22
 1
 
-Verifikation und Inkraftsetzung
-
 Die Bereinigungsorgane teilen der Standeskommission mit:
 
 a)
 b)
 c)
 
+8
+
+Verifikation und Inkraftsetzung
+
 die Erledigung aller Anmeldungen;
 die Erledigung der Einwendungen;
 die vor dem Zivilrichter hängigen und im Grundbuch durch eine vorläufige Eintragung gesicherten dinglichen Rechte (Art. 961 ZGB).
+
+Kanton Appenzell Innerrhoden
+
+211.620
 
 Die Standeskommission prüft die Richtigkeit der Grundbuchanlage und
 setzt das eidgenössische Grundbuch in Kraft.
@@ -471,12 +487,6 @@ Publikation der Inkraftsetzung
 Die Bereinigungsorgane veröffentlichen die Inkraftsetzung im amtlichen
 Publikationsorgan. In der Anzeige ist auf den Gutglaubensschutz des eidgenössischen Grundbuches hinzuweisen.
 1
-
-8
-
-Kanton Appenzell Innerrhoden
-
-211.620
 
 C. Kantonale Grundbucheinrichtungen
 Art. 24
@@ -508,6 +518,12 @@ Servitutenprotokoll.
 Die Löschung erfolgt unter Angabe von Datum und Beleg der Löschungsbewilligung.
 2
 
+9
+
+211.620
+
+Kanton Appenzell Innerrhoden
+
 D. Laufende Grundbuchführung
 Art. 26
 
@@ -526,12 +542,8 @@ festzulegen und darf im Vermessungswerk für Liegenschaften nicht mehr
 verwendet werden.
 1
 
-9
-
-211.620
 Art. 28
 
-Kanton Appenzell Innerrhoden
 Belege
 
 Sämtliche Belege sind in chronologischer Reihenfolge aufzubewahren und
@@ -574,6 +586,12 @@ Die Verteilung der Pfandhaft gemäss Art. 833 und Art. 852 ZGB erfolgt
 durch den Grundbuchverwalter.
 1
 
+10
+
+Kanton Appenzell Innerrhoden
+
+211.620
+
 Ebenso kann, wenn der Wohnsitz eines Gläubigers unbekannt ist oder zum
 Nachteil eines Schuldners verlegt wird, die Hinterlegung einer Zahlung bei
 der Landesbuchhaltung erfolgen, sofern der Schuldner Wohnsitz im Kanton
@@ -588,15 +606,9 @@ die Anmeldung ab.
 Art. 31
 1
 
-10
-
 Aktenaufbewahrung
 
 Sämtliche Akten sind dauernd und geeignet aufzubewahren.
-
-Kanton Appenzell Innerrhoden
-
-211.620
 
 Die Belege sind fortlaufend elektronisch zu erfassen und zu sichern. Die
 Registereinträge sind, soweit für sie noch kein Hauptbuchblatt im informatisierten Grundbuch eröffnet wurde, mindestens alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern zu sichern und aufzubewahren. *
@@ -626,9 +638,13 @@ Weitere Personendaten können elektronisch erfasst werden, wenn sie für
 die Identifikation der berechtigten Person oder für die Erfüllung der Aufgaben des Grundbuchamtes nötig sind.
 2
 
+11
+
+211.620
 Art. 34 *
 1
 
+Kanton Appenzell Innerrhoden
 Aufnahme von Grundstücken
 
 …*
@@ -641,12 +657,7 @@ Grundsatz
 Die Datensicherung umfasst alle technischen und organisatorischen Massnahmen, damit die Daten vor Verlust, Entwendung sowie unbefugter Bearbeitung und Kenntnisnahme gesichert sind.
 1
 
-11
-
-211.620
 2
-
-Kanton Appenzell Innerrhoden
 
 …*
 
@@ -685,7 +696,12 @@ Das Grundbuchamt stellt dem Bund die Daten für die langfristige Sicherung
 zur Verfügung. *
 2
 
+12
+
+Kanton Appenzell Innerrhoden
 Art. 37
+
+211.620
 
 Erweiterter Zugriff im Abrufverfahren *
 
@@ -697,12 +713,6 @@ Die Standeskommission entscheidet über den Zugriff weiterer Personen
 auf Grundbuchdaten, die sie zur Erfüllung ihrer Aufgaben benötigen. Sie erlässt über die Erteilung der Zugriffsberechtigung einen Beschluss mit den erforderlichen Auflagen oder schliesst mit den Benutzern Vereinbarungen über
 die Zugriffsberechtigung ab oder ermächtigt damit eine Trägerorganisation. *
 2
-
-12
-
-Kanton Appenzell Innerrhoden
-
-211.620
 
 Die Protokolle über die erfolgten Zugriffe sind für das Grundbuchamt jederzeit einsehbar. Die Standeskommission entzieht die Zugriffsberechtigung
 unverzüglich, wenn der begründete Verdacht besteht, dass Daten missbräuchlich bearbeitet werden, insbesondere bei Verwendung der Daten für
@@ -729,6 +739,12 @@ Sie sorgt dafür, dass ein qualifiziertes Zertifikat für ungültig erklärt wir
 wenn der Zertifikatsinhaber die Funktion nicht mehr ausübt.
 2
 
+13
+
+211.620
+
+Kanton Appenzell Innerrhoden
+
 Art. 37c * Elektronische Auskunft und Einsichtnahme
 Die Standeskommission beschliesst, ob und in welchem Umfang ohne Interessennachweis einsehbare Daten des Hauptbuchs im Internet öffentlich
 zugänglich gemacht werden.
@@ -745,12 +761,7 @@ Grundsatz
 Der Datenschutz beinhaltet den Schutz von Personen vor der widerrechtlichen Bearbeitung und Bekanntgabe von Grundbuchdaten.
 1
 
-13
-
-211.620
 2
-
-Kanton Appenzell Innerrhoden
 
 Der Datenschutz obliegt dem Grundbuchamt.
 
@@ -780,6 +791,12 @@ Subsidiär gelangen die Bestimmungen der Bundesgesetzgebung über den
 Datenschutz zur Anwendung.
 2
 
+14
+
+Kanton Appenzell Innerrhoden
+
+211.620
+
 F. Organisation
 Art. 43
 
@@ -802,12 +819,7 @@ Haftpflichtversicherung
 Der Kanton versichert die Angestellten der Grundbuchämter gegen Schadenersatzansprüche aus fehlerhafter Grundbuchführung.
 1
 
-14
-
-Kanton Appenzell Innerrhoden
 Art. 45
-
-211.620
 
 Aufsicht
 
@@ -835,6 +847,12 @@ mit dieser verbundenen Beurkundungstätigkeit massgebenden Vorschriften des Bund
 Überprüfung der sachgerechten Archivierung der Grundbuchdaten;
 Erteilen von allgemeinen Fachauskünften zu Grundbuchfragen.
 
+15
+
+211.620
+
+Kanton Appenzell Innerrhoden
+
 G. Veröffentlichung des Erwerbs des Eigentums an
 Grundstücken
 Art. 46
@@ -852,24 +870,18 @@ Tage.
 Art. 47
 1
 
-Inhalt
-
 Die Veröffentlichung umfasst:
 
 a)
 b)
+c)
+2
+
+Inhalt
 
 die Nummer, die Fläche, die Art und die Ortsbezeichnung des Grundstücks sowie die Art der in der Liegenschaftsbeschreibung aufgeführten Gebäude;
 die Namen und den Wohnort oder den Sitz der Personen, die das
 Eigentum veräussern und derjenigen, die es erwerben;
-15
-
-211.620
-c)
-2
-
-Kanton Appenzell Innerrhoden
-
 bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote.
 
 Nicht veröffentlicht werden namentlich:
@@ -893,7 +905,12 @@ In Bearbeitung stehende Grundbuchanlagen sind ab Inkrafttreten dieser
 Verordnung nach neuem Recht fortzuführen.
 1
 
+16
+
+Kanton Appenzell Innerrhoden
 Art. 50
+
+211.620
 
 Inkrafttreten
 
@@ -905,9 +922,9 @@ Ermächtigung des Eidg. Justiz- und Polizeidepartementes.
 
 1)
 
-16
-
 Vom Eidg. Justiz- und Polizeidepartement genehmigt am 30. November 2005.
+
+17
 
 211.620
 
@@ -1234,12 +1251,11 @@ eingefügt
 
 2019-12
 
-17
+18
 
 211.620
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -1350,7 +1366,17 @@ geändert
 
 2019-12
 
-18
+25.10.2021
+
+01.11.2021
+
+Art. 1a
+
+eingefügt
+
+2021-35
+
+19
 
 211.620
 
@@ -1386,6 +1412,16 @@ Ingress
 geändert
 
 -
+
+Art. 1a
+
+25.10.2021
+
+01.11.2021
+
+eingefügt
+
+2021-35
 
 Art. 6
 
@@ -1437,7 +1473,7 @@ eingefügt
 
 2019-12
 
-Art. 12 Abs. 2ter
+Art. 12 Abs. 2
 
 24.06.2019
 
@@ -1667,22 +1703,13 @@ eingefügt
 
 2019-12
 
-Art. 37b
+20
 
-24.06.2019
-
-24.06.2019
-
-eingefügt
-
-2019-12
-
-19
+ter
 
 211.620
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -1692,6 +1719,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 37b
+
+24.06.2019
+
+24.06.2019
+
+eingefügt
+
+2019-12
 
 Art. 37c
 
@@ -1793,4 +1830,4 @@ geändert
 
 2019-12
 
-20
+21
