@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.450"
 title: "Verordnung über die Schätzung von Grundstücken"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/2355/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/805"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Schätzung von
 Grundstücken
-vom 26. Februar 2007 (Stand 1. Januar 2020)
+vom 26. Februar 2007 (Stand 1. November 2021)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 843 und 848 des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 1907 (ZGB), Art. 90 Abs. 1 lit. e des Bundesgesetzes über
@@ -181,14 +181,14 @@ auf Verlangen des Grundeigentümers;
 
 211.450
 c)
-d)
+d) *
 e)
 f)
 
 Kanton Appenzell Innerrhoden
 
 auf Begehren der kantonalen Steuerverwaltung;
-auf Veranlassung des Grundbuchamtes;
+auf Veranlassung der für das Grundbuch zuständigen Stelle;
 auf Begehren der Perimeterschätzungskommissionen;
 auf Begehren der Bodenrechtskommission.
 
@@ -244,7 +244,8 @@ Der kantonalen Steuerverwaltung ist eine Kopie des Schätzungsprotokolls
 zu übermitteln.
 2
 
-Die Grundbuchämter werden vom Ergebnis der Schätzung in Kenntnis gesetzt, sobald diese in Rechtskraft erwachsen ist.
+Die für das Grundbuch zuständigen Stellen werden vom Ergebnis der
+Schätzung in Kenntnis gesetzt, sobald diese in Rechtskraft erwachsen ist. *
 3
 
 Art. 11
@@ -348,6 +349,26 @@ aufgehoben
 
 2019-18
 
+25.10.2021
+
+01.11.2021
+
+Art. 7 Abs. 1, d)
+
+geändert
+
+2021-35
+
+25.10.2021
+
+01.11.2021
+
+Art. 10 Abs. 3
+
+geändert
+
+2021-35
+
 6
 
 211.450
@@ -404,6 +425,26 @@ Art. 5
 geändert
 
 -
+
+Art. 7 Abs. 1, d)
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
+
+Art. 10 Abs. 3
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
 
 Art. 12
 
