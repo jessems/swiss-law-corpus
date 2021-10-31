@@ -1,295 +1,372 @@
 ---
 jurisdiction: "ZH"
 number: "211.15"
-title: "Verordnung der obersten kantonalen Gerichte über die Information über Gerichtsverfahren und die Akteneinsicht bei Gerichten durch Dritte"
+title: "Informations- und Akteneinsichtsverordnung der obersten kantonalen Gerichte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123298/de"
+version: "2021-11-01"
+source: "https://zh.odat.ch/cc/211.15-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22194"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Akteneinsichtsverordnung der obersten Gerichte
+Informations- und Akteneinsichtsverordnung der obersten kantonalen Gerichte (IAV)
 
-211.15
+(vom 12. Juli 2021)<sup>1. 2</sup>
 
-Verordnung der obersten kantonalen Gerichte
-über die Information über Gerichtsverfahren
-und die Akteneinsicht bei Gerichten durch Dritte16
-(Akteneinsichtsverordnung der obersten Gerichte)
-(vom 16. März 2001)1
-Der Plenarausschuss der Gerichte,
-gestützt auf § 73 Abs. 1 lit. d des Gesetzes über die Gerichts- und
-Behördenorganisation im Zivil- und Strafprozess (GOG) vom 10. Mai
-20105,19
+Der Plenarausschuss der obersten kantonalen Gerichte,
+
+gestützt auf § 73 Abs. 1 lit. d des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)[^1],
+
 beschliesst:
 
-A. Allgemeines
-§ 1.19 1 Diese Verordnung regelt die Akteneinsicht durch Dritte,
-die Überlassung von Akten und die Erteilung von Auskünften an
-Dritte mit Bezug auf Verfahren vor zürcherischen Zivil- und Strafgerichten sowie beim Verwaltungsgericht, beim Baurekursgericht, beim
-Steuerrekursgericht und beim Sozialversicherungsgericht.
-2 Vorbehalten bleiben weitere Einsichtsrechte gemäss Bundesrecht.
-§ 2. Als Dritte gelten Personen, die am jeweiligen Verfahren nicht
-als Partei bzw. Partei- oder Behördenvertreter beteiligt sind, einschliesslich Medienschaffende, sowie mit der Sache nicht befasste Gerichte und
-Behörden.
-§ 3.19 Akten sind schriftliche, elektronische und andere Aufzeichnungen, Augenscheinobjekte und andere Gegenstände oder Werte, die
-in einem Verfahren vom Gericht entgegengenommen, beigezogen oder
-erstellt worden sind.
-§ 4.19 1 Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Art. 6 Ziff. 1 EMRK14, Art. 14 Ziff. 1
-IPBPR15, Art. 30 Abs. 3 Satz 1 BV8, eidgenössisches oder kantonales
-Verfahrensrecht eine mündliche Verhandlung durchzuführen ist und
-die Öffentlichkeit nicht ausgeschlossen wird.
+# 1. Abschnitt: Allgemeines
 
-1. 7. 11 - 73
+###### § 1 Gegenstand
 
-1
+Diese Verordnung regelt die Information der Öffentlichkeit und der Medien über Gerichtsverfahren sowie die Einsicht Dritter in Akten abgeschlossener Gerichtsverfahren.
 
-211.15
+###### § 2 Geltungsbereich
 
-Akteneinsichtsverordnung der obersten Gerichte
+Diese Verordnung gilt für alle zürcherischen Gerichte. Sie gilt nicht für Schiedsgerichte und Schiedsverfahren.
 
-2 Als Verfahren mit öffentlicher Urteilsverkündung gelten Verfahren, in denen der Entscheid nach Art. 6 Ziff. 1 EMRK14, Art. 14 Ziff. 1
-IPBPR15, Art. 30 Abs. 3 Satz 1 BV8, eidgenössischem oder kantonalem
-Verfahrensrecht öffentlich zu verkünden ist.
-3 Als Entscheid gilt das Dispositiv eines Entscheids in der Sache,
-soweit es diese Verordnung nicht anders bestimmt.
+# 2. Abschnitt: Information der Öffentlichkeit
 
-§ 5. 1 Ein Recht auf Akteneinsicht gemäss § 1 dieser Verordnung
-besteht nach Massgabe der folgenden Bestimmungen in Verfahren bzw.
-Verfahrensabschnitten, die unter Art. 6 Ziff. 1 EMRK14, Art. 14 Ziff. 1
-IPBPR15 oder Art. 30 Abs. 3 Satz 1 BV8 fallen.19
-2 Aus besonderen Gründen kann auch in anderen Verfahren bzw.
-Verfahrensabschnitten Akteneinsicht gewährt werden.
-3 Über die Bewilligung der Akteneinsicht und deren Umfang, insbesondere darüber, ob und inwieweit Entscheide mit Begründung und
-weitere Akten vor der Einsichtnahme bzw. Überlassung zu anonymisieren sind, wird unter Berücksichtigung des Anspruchs der Öffentlichkeit auf Information einerseits und der Rechte der Beteiligten
-sowie Dritter an der Geheimhaltung anderseits im Einzelfall entschieden.
-§ 6. 1 Über Gesuche betreffend Akteneinsicht entscheidet der
-Präsident bzw. die Präsidentin des jeweiligen Gerichts, soweit die einzelnen Gerichte für ihren Bereich nicht ausdrücklich abweichende
-Regelungen vorsehen.
-2 In hängigen Strafverfahren entscheidet die Verfahrensleitung über
-Gesuche betreffend Akteneinsicht.18
-§ 7.17 Hinsichtlich der Erhebung von Kosten für die Abgabe von
-Kopien an Dritte und für die Überlassung von Akten aus den Archiven
-findet § 29 IDG2 in Verbindung mit § 35 IDV3 Anwendung.
+###### § 3 Grundsatz der Information
 
-B. Akteneinsicht durch Gerichte und Behörden
-§ 8.19 1 In Zivilverfahren werden auf begründetes Gesuch hin inländischen Gerichten und Behörden Akten zwecks Einsichtnahme zur
-Verfügung gestellt, soweit eine gesetzliche Bestimmung dies vorsieht;
-ferner soweit sie diese für die Bearbeitung hängiger Zivil-, Straf- und
-Verwaltungsverfahren benötigten und der Einsichtnahme keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-2 In Strafverfahren richtet sich die Akteneinsicht nach Art. 101
-Abs. 2 und Art. 102 StPO10 sowie nach Art. 15 JStPO11.
-2
+<sup>1</sup> Die Gerichte informieren die Öffentlichkeit über ihre Tätigkeit sachlich und transparent.
 
-Akteneinsichtsverordnung der obersten Gerichte
+<sup>2</sup> Die Information erfolgt unter Berücksichtigung des Amtsgeheimnisses und unter Wahrung überwiegender öffentlicher und privater Interessen.
 
-211.15
+<sup>3</sup> Die Gerichte kommentieren ihre Entscheide nicht. Sie können aber in geeigneter Form Erklärungen dazu abgeben.
 
-3 Die Amts- und Rechtshilfe im Verwaltungs- und Verwaltungsrechtspflegeverfahren richtet sich nach § 7 Abs. 3 VRG4, die Amtshilfe
-im Steuerrecht nach § 121 Abs. 1 StG7 sowie nach den einschlägigen
-Bestimmungen des Bundesrechts, insbesondere nach Art. 39 Abs. 3
-StHG13 und Art. 112 Abs. 1 DBG12, die nationale Rechtshilfe in Strafsachen nach Art. 43 ff. StPO10 und die nationale Rechtshilfe in Zivilsachen nach Art. 194 ZPO9.
-4 Die Mitteilung rechtskräftiger Entscheide in Strafsachen an Behörden des Bundes und des Kantons richtet sich nach den hierfür
-anwendbaren gesetzlichen Bestimmungen.
+###### § 4 Information über Verfahren – a. Verhandlungstermine
 
-§ 9. 1 Gesuche ausländischer Gerichte und Behörden um Überlassung von Akten, Akteneinsicht oder die Erteilung von Auskünften
-betreffend gerichtliche Verfahren sind ohne Ausnahme gemäss den
-bundesrechtlichen Vorschriften beziehungsweise gemäss den Bestimmungen der anwendbaren Staatsverträge über die internationale Rechtshilfe zu behandeln und in dem hierfür vorgesehenen Verfahren zu
-erledigen. Im Strafverfahren sind insbesondere Art. 54 ff. StPO10 anwendbar.19
-2 Sofern gemäss den genannten Bestimmungen die Gewährung von
-Rechtshilfe für den betreffenden Fall nicht vorgesehen ist, ist jede Auskunft sowie Überlassung von Akten oder Akteneinsicht zu verweigern.
+<sup>1</sup> Die Gerichte informieren im Internet und auf Anfrage über ihre Verhandlungstermine. Sie weisen auf einen allfälligen Ausschluss der Öffentlichkeit hin.
 
-C. Medien19
-a. Akkreditierung von Medienschaffenden
-§ 10. 1 Auf schriftliches Gesuch hin werden bei den zürcherischen
-Gerichten Medienschaffende als ständige Gerichtsberichterstatter zugelassen, sofern sie als zutrauenswürdig erscheinen. Dem Gesuch sind
-ein Auszug aus dem Zentralstrafregister, ein Handlungsfähigkeitszeugnis sowie eine Bestätigung des betreffenden Medienunternehmens
-beizulegen.19
-2 Das Gesuch ist entweder vom betreffenden Medienunternehmen
-oder von dem bzw. von der Medienschaffenden persönlich zu stellen.
-In diesem Fall ist anzugeben, für welche Medien die Berichterstattung
-erfolgen wird.
-3 Für die generelle Zulassung ist die Verwaltungskommission des
-Obergerichts zuständig. Diese teilt die Zulassung allen in § 1 dieser
-Verordnung genannten Gerichten mit.
+<sup>2</sup> Verhandlungstermine der familienrechtlichen und summarischen Verfahren sowie der Haft- und Entsiegelungsverfahren werden nicht veröffentlicht.
 
-1. 7. 11 - 73
+###### § 5 b. Entscheidauflage
 
-3
+<sup>1</sup> Gerichtsentscheide, die nicht öffentlich mündlich eröffnet wurden, liegen während 30 Tagen auf der Gerichtskanzlei zur Einsichtnahme auf. Die Einsichtnahme ist beschränkt auf das Rubrum und das Dispositiv des Entscheides. Bei überwiegenden Interessen von Verfahrensbeteiligten werden die Entscheide anonymisiert.
 
-211.15
+<sup>2</sup> Keine Auflage erfolgt bei Entscheiden, die von Gesetzes wegen nicht öffentlich verkündet werden. Bei Bedarf orientiert das Gericht die Öffentlichkeit über den Ausgang des Verfahrens in anderer geeigneter Weise.
 
-Akteneinsichtsverordnung der obersten Gerichte
+<sup>3</sup> Die obersten kantonalen Gerichte können für sich und die ihnen unterstellten Gerichte die Einzelheiten sowie weitere generelle Ausnahmen der Entscheidauflage regeln.
 
-4 Die Zulassung durch die Verwaltungskommission des Obergerichts ist unbefristet. Änderungen des Arbeitgebers sowie Aufgabe der
-Gerichtsberichterstattung sind der Verwaltungskommission des Obergerichts zu melden.
-5 In dringenden Fällen oder im Hinblick auf ein einzelnes Verfahren kann über die einstweilige oder vorübergehende Zulassung bei
-einem einzelnen Gericht dessen Präsident oder Präsidentin bzw. deren
-Stellvertretung oder in Strafsachen die Verfahrensleitung entscheiden.19
+###### § 6 c. Veröffentlichung der Entscheidungspraxis
 
-§ 11. 1 Mit der Zulassung hat der bzw. die Medienschaffende über
-die allgemeinen Rechte hinaus namentlich Anspruch auf die sich aus
-den Art. 70 Abs. 3 StPO10 sowie den §§ 13 a bis 19 dieser Verordnung
-ergebenden Vergünstigungen.19
-2 Die Berichterstattung soll in sachlicher, angemessener Weise erfolgen und auf die schutzwürdigen Interessen der Prozessparteien gebührend Rücksicht nehmen. Insbesondere ist jede Art von Vorverurteilung,
-unnötiger Blossstellung oder suggestiver Berichterstattung zu vermeiden.
-§ 12. 1 Verstösse gegen die Pflichten als zugelassene Medienschaffende werden vom betreffenden Gericht dem Obergericht gemeldet.
-2 Bei schwerer oder wiederholter schuldhafter Pflichtverletzung
-oder bei Missachtung der Berichtigungspflicht gemäss § 125 GOG5 kann
-die Zulassungsbehörde die folgenden Sanktionen ergreifen: (i) Verwarnung; (ii) Suspendierung für längstens drei Monate; (iii) Entzug
-der Zulassung.19
-3 Vor Erlass einer Sanktion ist der bzw. die Medienschaffende von
-der Zulassungsbehörde anzuhören.
-4 Im Falle des Entzugs der Zulassung kann bestimmt werden, dass
-während eines Jahres, bei wiederholtem Entzug während bis zu drei
-Jahren, keine Zulassung mehr möglich ist.
-§ 13. Gegen die Verweigerung der Zulassung, die Suspendierung
-sowie den Entzug der Zulassung kann innert 30 Tagen seit Eröffnung
-des Entscheids Beschwerde an das Gesamtobergericht, in Fällen von
-§ 10 Abs. 5 dieser Verordnung an das betreffende Gesamtgericht,
-geführt werden.
+Die obersten kantonalen Gerichte veröffentlichen ihre Entscheidungspraxis in anonymisierter Form im Internet und bei Bedarf zusätzlich in Fachzeitschriften. Sie können entsprechende Reglemente erlassen.
 
-4
+###### § 7 Information über die Justizverwaltung
 
-Akteneinsichtsverordnung der obersten Gerichte
+<sup>1</sup> Die Gerichte informieren in ihrem Rechenschaftsbericht sowie im Internet und auf Anfrage über den Bestand ihrer Mitglieder und Ersatzmitglieder, ihrer Generalsekretärinnen und Generalsekretäre sowie ihrer Leitenden Gerichtsschreiberinnen und Gerichtsschreiber. Die Information umfasst auch die ihnen angegliederten Gerichte und Behörden.
 
-211.15
+<sup>2</sup> Sie veröffentlichen ihre Konstituierung und die Interessenbindung ihrer Mitglieder und Ersatzmitglieder im Internet und geben auf Anfrage hin entsprechende Auskünfte.
 
-b. Zutritt zu Verhandlungen18
-§ 13 a.18 Das Gericht kann zugelassenen Gerichtsberichterstattern bzw. Gerichtsberichterstatterinnen unter bestimmten Auflagen
-den Zutritt zu Verhandlungen gestatten, bei welchen es die Öffentlichkeit eingeschränkt oder ausgeschlossen hat.
+<sup>3</sup> Sie informieren in geeigneter Weise über besonders bedeutsame organisatorische oder personelle Änderungen und Vorkommnisse.
 
-c. Auskunfterteilung19
-§ 14.19 Jedes Gericht bestimmt einen Medienbeauftragten bzw.
-eine Medienbeauftragte, der bzw. die für den Kontakt mit den Medienschaffenden zuständig ist. Wird keine Person bestimmt, gilt der Generalsekretär oder die Generalsekretärin bzw. der leitende Gerichtsschreiber
-oder die leitende Gerichtsschreiberin bzw. die entsprechende Funktion
-bei den unteren Gerichten als Medienbeauftragter bzw. Medienbeauftragte.
-§ 15. 1 Für Auskünfte über laufende Verfahren ist der bzw. die
-Medienbeauftragte zuständig, soweit die einzelnen Gerichte nicht ausdrücklich eine abweichende Regelung treffen.
-2 In heiklen Fällen nimmt der bzw. die Medienbeauftragte mit dem
-Präsidenten bzw. der Präsidentin des Gerichts Rücksprache. Der Präsident bzw. die Präsidentin des Gerichts kann auch selbst den Medien
-Auskünfte erteilen.
-3 Die Gerichtskanzlei erteilt Auskunft über Ort und Zeit öffentlicher Verhandlungen.
-4 Gerichtsentscheide werden vom Gericht inhaltlich nicht kommentiert.
+###### § 8 Zuständigkeit
 
-d. Akteneinsicht19
-§ 16. 1 In Verfahren mit öffentlicher Verhandlung wird den zugelassenen Gerichtsberichterstattern bzw. Gerichtsberichterstatterinnen
-auf Anfrage gestattet, im Hinblick auf die Berichterstattung vor oder
-nach der Verhandlung Einsicht in die Akten zu nehmen nach Massgabe folgender Bestimmungen:19
-1. in Zivilsachen mit Zustimmung aller Parteien und nur, soweit keine
-überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Die Zustimmung der Parteien ist vom Medienschaffenden
-beizubringen,
+<sup>1</sup> In hängigen Verfahren erfolgt die Information durch die Verfahrens- bzw. Prozessleitung oder durch die Medienbeauftragte oder den Medienbeauftragten.
 
-1. 7. 11 - 73
+<sup>2</sup> Im Übrigen erfolgt die Information in der Regel durch die Medienbeauftragte oder den Medienbeauftragten.
 
-5
+# 3. Abschnitt: Akteneinsicht
 
-211.15
+## A. Begriff
 
-Akteneinsichtsverordnung der obersten Gerichte
+###### § 9
 
-2. in Strafsachen in die Anklageschrift bzw. die Anklageschrift ersetzende Entscheide (Strafbefehl, Einziehungsbefehl) sowie in bereits
-ergangene Entscheide in der betreffenden Sache; in weitere Akten
-nur, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen,
-3. in Verfahren vor dem Verwaltungsgericht und den ihm unterstellten
-Gerichten sowie dem Sozialversicherungsgericht in die vorinstanzlichen Entscheide; in weitere Akten nur, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
-2 Das Aktenstudium durch das Gericht und durch die Parteien und
-ihre Vertreter bzw. Vertreterinnen darf durch die Einsichtnahme der
-Medienschaffenden nicht beeinträchtigt werden.
-§ 17.19 In Verfahren ohne öffentliche Verhandlung entscheidet
-das Gericht nach Massgabe von § 5 Abs. 3 dieser Verordnung darüber,
-ob und in welchem Umfang die Medien und die Öffentlichkeit orientiert werden.
-§ 18. 1 In Verfahren mit öffentlicher Urteilsverkündung, die in
-der Öffentlichkeit auf besonderes Interesse stossen, kann der Entscheid mit Begründung auf Anweisung des Präsidenten bzw. der Präsidentin des Gerichts ganz oder auszugsweise an die Medien, namentlich
-an die lokalen Tageszeitungen und Presseagenturen, bekannt gegeben
-werden. Der begründete Entscheid wird auf Anfrage den zugelassenen
-Gerichtsberichterstattern bzw. Gerichtsberichterstatterinnen persönlich ausgehändigt.
-2 Der Entscheid über eine allfällige Anonymisierung richtet sich
-nach § 5 Abs. 3 dieser Verordnung.19
-§ 19.19 1 In Verfahren ohne öffentliche Urteilsverkündung, die in
-der Öffentlichkeit auf besonderes Interesse stossen, kann der Entscheid
-mit Begründung auf Anweisung des Gerichts den Medien bekannt
-gegeben werden.
-2 Der Entscheid über eine allfällige Anonymisierung richtet sich
-nach § 5 Abs. 3 dieser Verordnung.
+Akten im Sinne dieser Verordnung sind schriftliche, elektronische und andere Aufzeichnungen, Augenscheinobjekte und andere Gegenstände oder Werte, die in einem Verfahren vom Gericht entgegengenommen, beigezogen oder erstellt worden sind.
 
-D. Publikation in Fachzeitschriften
-§ 20. 1 Über die Publikation von Gerichtsentscheiden in Fachzeitschriften entscheidet das betreffende Gericht. Auch diesbezüglich findet § 5 Abs. 3 dieser Verordnung Anwendung.
-2 Die Gerichte regeln die interne Zuständigkeit.
-6
+## B. Verfahren
 
-Akteneinsichtsverordnung der obersten Gerichte
+###### § 10 Zuständigkeit
 
-211.15
+<sup>1</sup> In hängigen Verfahren richtet sich die Zuständigkeit nach dem massgeblichen Prozessrecht.
 
-E. Akteneinsicht durch Privatpersonen
-§ 21.19 1 Privatpersonen können in Entscheide in Zivilverfahren
-mit öffentlicher Verhandlung Einsicht nehmen. Die Einsicht in die
-übrigen Akten dieser Verfahren richtet sich nach § 131 Abs. 2 und 3
-GOG5.
-2 Privatpersonen können in Entscheide in Strafverfahren, welche
-nicht mündlich eröffnet wurden, Einsicht nehmen, sofern keine Interessen Jugendlicher entgegenstehen. Die Einsicht in die übrigen Akten
-dieser Verfahren richtet sich nach Art. 101 Abs. 3 und Art. 102 StPO10
-sowie nach Art. 15 JStPO11.
-3 Entscheide können auch dann eingesehen werden, wenn die Öffentlichkeit vom Verfahren ausgeschlossen wurde oder die Parteien auf ein
-öffentliches Verfahren verzichtet haben.
-§ 22.19 1 Jedes Gericht führt in geeigneter Form ein Verzeichnis
-der Entscheide, welche eingesehen werden können.
-2 Auf Gesuch hin werden Kopien von Akten abgegeben, wenn dafür ein wissenschaftliches oder ein schützenswertes berufliches Interesse besteht.
-3 Entscheide und allenfalls weitere Akten werden nach Massgabe
-von § 5 Abs. 3 dieser Verordnung allenfalls in anonymisierter bzw. entsprechend angepasster Form zur Verfügung gestellt.
+<sup>2</sup> Ist ein Verfahren an einer Instanz abgeschlossen, entscheidet deren Präsidentin oder Präsident über Gesuche um Einsicht in Entscheide. Über Gesuche um Einsicht in weitere Akten entscheidet die Präsidentin oder der Präsident desjenigen Gerichts, bei dem sich die Akten befinden. Die Präsidentin oder der Präsident kann diese Aufgabe delegieren.
 
-F. Archivierte Akten
-§ 23. 1 Die Überlassung von bei den Gerichten archivierten Akten oder von Teilen daraus an Drittpersonen bzw. die Bewilligung der
-Einsichtnahme in solche Akten und die Erteilung von Auskünften aus
-oder aufgrund solcher Akten an Dritte richtet sich ebenfalls nach den
-Bestimmungen dieser Verordnung. Spruchbücher gelten als Teil des
-Gerichtsarchivs.
-2 Für die Modalitäten der Überlassung gelten die Bestimmungen der
-Archivverordnung der obersten Gerichte6.
-3 Über Einsichtsgesuche betreffend Gerichtsakten, die an das
-Staatsarchiv abgeliefert worden sind, entscheidet das Staatsarchiv.
+###### § 11 Form des Gesuchs
 
-1. 7. 11 - 73
+<sup>1</sup> Gesuche um Akteneinsicht sind dem Gericht begründet in Papierform oder elektronisch einzureichen. Allfällige Unterlagen sind beizulegen.
 
-7
+<sup>2</sup> Bei förmlichen Justizverwaltungsverfahren gemäss § 12 Abs. 2 sind elektronisch gestellte Gesuche mit einer anerkannten elektronischen Signatur zu versehen.
 
-211.15
+<sup>3</sup> Die Verfahren, für die um Akteneinsicht ersucht wird, sind genau zu bezeichnen oder hinreichend einzugrenzen, andernfalls kann das Gesuch abgewiesen werden.
 
-Akteneinsichtsverordnung der obersten Gerichte
+###### § 12 Form des Verfahrens
 
-G. Schlussbestimmung
-§ 24. Diese Verordnung tritt am 1. Juli 2001 in Kraft. Sie ist in die
-Gesetzessammlung aufzunehmen. Die Verordnung des Obergerichts
-über die Akteneinsicht durch Gerichtsberichterstatter und andere Dritte
-vom 5. Dezember 1941 wird mit dem Inkrafttreten dieser Verordnung
-aufgehoben.
+<sup>1</sup> Die Beurteilung von Akteneinsichtsgesuchen erfolgt grundsätzlich formlos.
 
-1
+<sup>2</sup> Ein förmliches Justizverwaltungsverfahren wird eröffnet, wenn
 
-OS 56, 568.
-LS 170.4.
-3 LS 170.41.
-4 LS 175.2.
-5 LS 211.1.
-6 LS 211.16.
-7 LS 631.1.
-8 SR 101.
-9 SR 272.
-10 SR 312.0.
-11 SR 312.1.
-12 SR 642.11.
-13 SR 642.14.
-14 SR 0.101.
-15 SR 0.103.2.
-16 Fassung gemäss B vom 11. Juni 2002 (OS 58, 143). In Kraft seit 1. August 2003.
-17 Fassung gemäss B vom 16. Dezember 2008 (OS 64, 108). In Kraft seit 1. Juli
-2009.
-18 Eingefügt durch B vom 14. September 2010 (OS 65, 705; ABl 2010, 2122). In
-Kraft seit 1. Januar 2011.
-19 Fassung gemäss B vom 14. September 2010 (OS 65, 705; ABl 2010, 2122). In
-Kraft seit 1. Januar 2011.
-2
+- a. die oder der Gesuchstellende dies ausdrücklich verlangt oder
+- b. die Wahrung der Interessen von Verfahrensbeteiligten oder Dritten es verlangt.
 
-8
+<sup>3</sup> Über das Gesuch wird in der Regel aufgrund der Akten entschieden. Soweit es für die Wahrung der Interessen von Verfahrensbeteiligten oder Dritten notwendig erscheint, wird diesen das Gesuch zugestellt und eine schriftliche Stellungnahme eingeholt. Die Stellungnahme ist der oder dem Gesuchstellenden zur Kenntnis zu bringen.
+
+<sup>4</sup> Förmliche Justizverwaltungsverfahren werden mit Verfügung entschieden. Die Verfügung enthält eine Rechtsmittelbelehrung.
+
+###### § 13 Kosten
+
+Für die Bearbeitung von Akteneinsichtsgesuchen können gemäss der für das jeweilige Gericht anwendbaren Gebührenverordnung Kosten auferlegt werden. Von akkreditierten Medienschaffenden wird in der Regel keine Gebühr erhoben.
+
+###### § 14 Mitteilung des Entscheides
+
+Der Entscheid über ein Akteneinsichtsgesuch wird in der Regel durch Postsendung oder elektronisch mitgeteilt.
+
+###### § 15 Rechtsmittel
+
+Der Entscheid kann mit Rechtsmittel gemäss Verwaltungsrechtspflegegesetz[^2] angefochten werden.
+
+## C. Einsicht durch Parteien
+
+###### § 16
+
+<sup>1</sup> In abgeschlossene Gerichtsverfahren haben Parteien und andere Verfahrensbeteiligte ein Einsichtsrecht,
+
+- a. sofern keine überwiegenden privaten Interessen anderer Verfahrensbeteiligter oder öffentliche Interessen entgegenstehen oder
+- b. soweit sie die Einsicht für die Geltendmachung oder die Abwehr von Ansprüchen im Zusammenhang mit dem entsprechenden Verfahren benötigen.
+
+<sup>2</sup> Der Umfang des Einsichtsrechts entspricht in der Regel demjenigen während des hängigen Verfahrens.
+
+## D. Einsicht durch Gerichte und andere Behörden
+
+###### § 17 Inländische Gerichte und Behörden
+
+Inländischen Gerichten und Behörden wird auf begründetes Gesuch hin Akteneinsicht gewährt, wenn
+
+- a. eine gesetzliche Bestimmung dies vorsieht oder
+- b. sie die Akten für die Bearbeitung hängiger Zivil-, Straf- oder Verwaltungsverfahren benötigen und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+###### § 18 Ausländische Gerichte und Behörden
+
+Die Gewährung von Akteneinsicht oder die Erteilung von Auskünften an ausländische Gerichte und Behörden ist nur gestützt auf übergeordnetes Recht zulässig.
+
+## E. Einsicht durch Dritte
+
+###### § 19 Im Allgemeinen
+
+<sup>1</sup> Dritten steht in der Regel kein Recht auf Einsicht in Gerichtsakten zu.
+
+<sup>2</sup> In abgeschlossenen Verfahren kann ihnen Akteneinsicht gewährt werden, wenn
+
+- a. sie dafür ein wissenschaftliches oder ein anderes schützenswertes Interesse geltend machen und
+- b. der Einsichtnahme keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+###### § 20 Wissenschaftliches Interesse
+
+Ein wissenschaftliches Interesse liegt in der Regel vor, wenn das Ergebnis
+
+- a. in Form einer Dissertation oder einer anderen nach Abschluss eines Studiums erstellten wissenschaftlichen Arbeit einer breiten Fachöffentlichkeit zugänglich gemacht werden soll oder
+- b. zu Lehrzwecken an höheren Bildungsinstitutionen dient.
+
+###### § 21 Anderes schützenswertes Interesse
+
+Ein anderes schützenswertes Interesse liegt insbesondere vor, wenn die Einsicht
+
+- a. im Rahmen der beruflichen Tätigkeit erfolgt oder
+- b. der Prüfung möglicher Ansprüche gegen Verfahrensbeteiligte oder von Ansprüchen Verfahrensbeteiligter im Zusammenhang mit dem entsprechenden Verfahren dient.
+
+## F. Umfang und Einschränkung der Akteneinsicht
+
+###### § 22
+
+<sup>1</sup> Die Akteneinsicht umfasst in der Regel das Recht, in die vollständigen Akten Einsicht zu nehmen und sich auf eigene Kosten davon Kopien anfertigen zu lassen. Für Dritte gemäss §§ 19 ff. beschränkt sich das Einsichtsrecht in der Regel auf den Entscheid.
+
+<sup>2</sup> Soweit überwiegende private oder öffentliche Interessen einer umfassenden Einsicht entgegenstehen, kann die zuständige Stelle gemäss § 10
+
+- a. die Einsicht auf bestimmte Aktenstücke oder Aktenstellen beschränken,
+- b. die Akten vor der Einsicht ganz oder teilweise anonymisieren,
+- c. die Einsicht nur unter Aufsicht gewähren,
+- d. das Anfertigen von Kopien untersagen,
+- e. anstelle der Akteneinsicht schriftliche oder mündliche Auskünfte erteilen.
+
+# 4. Abschnitt: Medien
+
+## A. Allgemeine Grundsätze
+
+###### § 23 Medienbeauftragte
+
+<sup>1</sup> Für den Kontakt mit den Medienschaffenden ist in der Regel die oder der vom Gericht bestimmte Medienbeauftragte zuständig. Wird keine Medienbeauftragte oder kein Medienbeauftragter bestimmt, ist die Präsidentin oder der Präsident des betreffenden Gerichts zuständig.
+
+<sup>2</sup> Die Gerichte geben der Öffentlichkeit die Namen und geschäftlichen Kontaktdaten der Medienbeauftragten auf ihren Internetseiten bekannt.
+
+###### § 24 Kommunikationsmittel
+
+<sup>1</sup> Die Gerichte informieren die Medien insbesondere durch Beantwortung von Anfragen, durch Publikation von Medienmitteilungen, durch Medienkonferenzen sowie über ihre Internetseiten.
+
+<sup>2</sup> Sie können akkreditierte Medienschaffende über bevorstehende Gerichtsverhandlungen und ergangene Entscheide im Rahmen von regelmässigen Sitzungen informieren.
+
+###### § 25 Inhalt
+
+<sup>1</sup> Jede Information erfolgt unter Berücksichtigung des Amtsgeheimnisses und nach einer Interessenabwägung zwischen dem Geheimhaltungsinteresse der Beteiligten und dem öffentlichen Interesse nach Information.
+
+<sup>2</sup> Das Gericht kann akkreditierten Medienschaffenden auf Anfrage die Hängigkeit öffentlicher Verfahren bestätigen und über deren Verfahrensstand informieren. Bei Verfahren von grossem öffentlichem Interesse darf diese Auskunft auch nicht akkreditierten Medienschaffenden erteilt werden.
+
+## B. Akkreditierung
+
+###### § 26 Im Allgemeinen
+
+<sup>1</sup> In der Schweiz niedergelassene und im Medienbereich tätige Unternehmen (Medienunternehmen) sowie Medienschaffende können sich generell akkreditieren lassen (generelle Akkreditierung).
+
+<sup>2</sup> Medienschaffende können sich ausnahmsweise für ein einzelnes Verfahren akkreditieren lassen (Einzelfall-Akkreditierung).
+
+<sup>3</sup> Die Akkreditierung von Medienschaffenden ist persönlich und nicht übertragbar.
+
+###### § 27 Zuständigkeit
+
+<sup>1</sup> Für die generelle Akkreditierung ist die Verwaltungskommission des Obergerichts zuständig. Sie kann die Zuständigkeit an die Präsidentin oder den Präsidenten des Obergerichts delegieren.
+
+<sup>2</sup> Für eine Einzelfall-Akkreditierung ist die jeweilige Verfahrens- bzw. Prozessleitung zuständig.
+
+###### § 28 Generelle Akkreditierung – a. Geltungsbereich
+
+Die generelle Akkreditierung gilt für alle zürcherischen Gerichte.
+
+###### § 29 b. von Medienunternehmen
+
+Die Verwaltungskommission des Obergerichts akkreditiert Medienunternehmen auf schriftliches Gesuch einer zeichnungsberechtigten Person. Dem Gesuch ist ein Handelsregisterauszug beizulegen.
+
+###### § 30 c. von Medienschaffenden
+
+<sup>1</sup> Medienschaffende werden nur für Medienunternehmen akkreditiert, die selbst auch akkreditiert sind.
+
+<sup>2</sup> Die Verwaltungskommission des Obergerichts akkreditiert Medienschaffende auf schriftliches Gesuch eines Medienunternehmens oder der oder des Medienschaffenden selbst. Dem Gesuch ist eine Ausweiskopie und ein aktueller Strafregisterauszug der oder des Medienschaffenden beizulegen.
+
+<sup>3</sup> Für eine Akkreditierung muss die oder der Medienschaffende überdies
+
+- a. die «Erklärung der Pflichten und Rechte der Journalistinnen und Journalisten» des Schweizer Presserates ausdrücklich anerkennen und
+- b. ein Anstellungsverhältnis zu einem akkreditierten Medienunternehmen oder eine regelmässige Tätigkeit als freischaffende Gerichtsberichterstatterin oder freischaffender Gerichtsberichterstatter für ein akkreditiertes Medienunternehmen nachweisen können.
+
+<sup>4</sup> Die Akkreditierung wird verweigert, wenn begründete Zweifel an der Vertrauenswürdigkeit der oder des Medienschaffenden bestehen.
+
+###### § 31 d. Dauer
+
+<sup>1</sup> Die generelle Akkreditierung gilt
+
+- a. für Medienunternehmen unbefristet,
+- b. für Medienschaffende für die Dauer von vier Jahren oder während einer laufenden Vierjahresperiode für deren Rest.
+
+<sup>2</sup> Ein Gesuch um Verlängerung der Akkreditierung ist spätestens drei Monate vor Ablauf der Akkreditierung zu stellen.
+
+<sup>3</sup> Ist die Voraussetzung gemäss § 30 Abs. 3 lit. b nicht mehr erfüllt, teilt die oder der Medienschaffende dies der Verwaltungskommission des Obergerichts umgehend schriftlich mit.
+
+<sup>4</sup> Die Gerichte veröffentlichen auf ihrer Internetseite eine aktuelle Liste der akkreditierten Medienunternehmen und Medienschaffenden (Akkreditierungsverzeichnis).
+
+###### § 32 Einzelfall-Akkreditierung
+
+<sup>1</sup> Die Einzelfall-Akkreditierung gilt ausschliesslich für das Verfahren, für das sich die oder der Medienschaffende akkreditieren lässt. Für ein allfälliges Rechtsmittelverfahren ist sie neu zu beantragen.
+
+<sup>2</sup> Sie kann auch Medienschaffenden von nicht akkreditierten Medienunternehmen erteilt werden.
+
+<sup>3</sup> Für eine Einzelfall-Akkreditierung ist eine Ausweiskopie sowie eine Bestätigung des Medienunternehmens gemäss § 30 Abs. 3 lit. b vorzulegen.
+
+<sup>4</sup> Personen mit einer Einzelfall-Akkreditierung verfügen für die Dauer des Verfahrens, für das sie akkreditiert werden, über dieselben Rechte und Pflichten wie akkreditierte Medienschaffende.
+
+###### § 33 Kosten
+
+<sup>1</sup> Die Kosten für das erstmalige Akkreditierungsverfahren oder für eine erneute Akkreditierung nach einem Entzug gemäss § 38 Abs. 2 lit. d richten sich nach § 20 der Gebührenverordnung des Obergerichts vom 8. September 2010[^3]. Die Gebühr kann um die Hälfte reduziert werden.
+
+<sup>2</sup> Für Einzelfall-Akkreditierungen, für die Verlängerung von generellen Akkreditierungen oder für Änderungen im Akkreditierungsverzeichnis werden in der Regel keine Gebühren erhoben.
+
+## C. Rechte und Pflichten
+
+###### § 34 Zutritt zu Verhandlungen
+
+Das Gericht kann akkreditierten Medienschaffenden nach Massgabe des anwendbaren Prozessrechts unter bestimmten Auflagen den Zutritt zu Verhandlungen gestatten, bei denen die Öffentlichkeit ganz oder teilweise ausgeschlossen wurde.
+
+###### § 35 Akteneinsicht
+
+<sup>1</sup> In Verfahren mit öffentlicher Verhandlung und in Verfahren gemäss § 34 wird den akkreditierten Medienschaffenden auf Anfrage gestattet, im Hinblick auf die Berichterstattung vor oder nach der Verhandlung Einsicht in die Akten zu nehmen und sich Kopien erstellen zu lassen. Massgebend sind folgende Bestimmungen:
+
+- a. In Zivilsachen muss die Zustimmung aller Parteien vorliegen. Diese ist von der oder dem Medienschaffenden beizubringen. Die Einsicht wird nur gewährt, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+- b. In Strafsachen wird Einsicht in die Anklageschrift oder die Anklageschrift ersetzende Entscheide sowie im Rechtsmittelverfahren in den angefochtenen Entscheid gewährt. Einsicht in weitere Akten wird nur gewährt, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+- c. In Verfahren vor dem Verwaltungsgericht und den ihm unterstellten Gerichten sowie dem Sozialversicherungsgericht wird Einsicht in den angefochtenen Entscheid gewährt. Einsicht in weitere Akten wird nur gewährt, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+<sup>2</sup> In Verfahren, in denen akkreditierte Medienschaffende nicht zugelassen sind, entscheidet das Gericht nach Massgabe von § 22 Abs. 2 darüber, ob und in welchem Umfang ihnen Akteneinsicht gewährt werden kann.
+
+<sup>3</sup> Das Aktenstudium durch das Gericht und die Parteien darf durch die Einsichtnahme der Medienschaffenden nicht beeinträchtigt werden.
+
+<sup>4</sup> Wird Einsicht gewährt, kann das Gericht Kopien der Akten den Medienschaffenden durch Postsendung oder elektronisch über eine sichere Verbindung zustellen.
+
+<sup>5</sup> Die ausgehändigten Kopien dürfen ausschliesslich akkreditierten Medienschaffenden weitergegeben werden. Sie sind nach der Einsichtnahme, spätestens nach Abschluss der Berichterstattung über das betreffende Verfahren zu vernichten oder vor unbefugtem Zugriff geschützt aufzubewahren. Verstösse können gemäss § 38 sanktioniert werden.
+
+###### § 36 Aushändigung von Entscheiden
+
+<sup>1</sup> Auf Anfrage händigen die Gerichte akkreditierten Medienschaffenden bei Verfahren mit öffentlicher Urteilsverkündung das Urteilsdispositiv und einen allfälligen schriftlich begründeten Endentscheid aus.
+
+<sup>2</sup> Wird der Entscheid im Internet veröffentlicht, kann darauf verwiesen und auf eine Aushändigung verzichtet werden. Das Gericht kann zudem bei Bedarf in anderer geeigneter Weise über den Ausgang des Verfahrens orientieren.
+
+<sup>3</sup> Das Gericht kann schutzwürdigen Interessen mit Massnahmen gemäss § 22 Abs. 2 Rechnung tragen.
+
+###### § 37 Pflichten
+
+<sup>1</sup> Die Berichterstattung soll in sachlicher, angemessener Weise erfolgen und auf die schutzwürdigen Interessen der Verfahrensbeteiligten gebührend Rücksicht nehmen. Die Medienschaffenden und Medienunternehmen berücksichtigen dabei die «Erklärung der Pflichten und Rechte der Journalistinnen und Journalisten» des Schweizer Presserates und vermeiden insbesondere jede Art von Vorverurteilung, unnötiger Blossstellung oder suggestiver Berichterstattung.
+
+<sup>2</sup> Die Medienschaffenden und Medienunternehmen halten sich an die gestützt auf ein Gesetz gemachten Auflagen des Gerichts.
+
+<sup>3</sup> Die Gerichte können Sperrfristen für die Berichterstattung erlassen, die von den Medienschaffenden und Medienunternehmen zu beachten sind.
+
+<sup>4</sup> Medienschaffende und Medienunternehmen sind verpflichtet, Berichtigungen gemäss § 125 GOG zu veröffentlichen.
+
+###### § 38 Sanktionen
+
+<sup>1</sup> Verstösse gegen die Pflichten als akkreditierte Medienunternehmen oder Medienschaffende sind der Verwaltungskommission des Obergerichts anzuzeigen.
+
+<sup>2</sup> Bei einer schuldhaften Pflichtverletzung oder bei Missachtung der Berichtigungspflicht gemäss § 125 GOG kann die Verwaltungskommission des Obergerichts die folgenden Sanktionen aussprechen:
+
+- a. Verwarnung,
+- b. Busse bis Fr. 10 000,
+- c. Suspendierung der Akkreditierung für längstens sechs Monate,
+- d. Entzug der Akkreditierung.
+
+<sup>3</sup> Gegen Personen mit einer Einzelfall-Akkreditierung kann die jeweilige Verfahrens- oder Prozessleitung Sanktionen gemäss Abs. 2 lit. b und d aussprechen.
+
+<sup>4</sup> Die Verwaltungskommission hört vor dem Entscheid über den Erlass einer Sanktion das betroffene Gericht und das Medienunternehmen oder die Medienschaffende bzw. den Medienschaffenden an.
+
+<sup>5</sup> Eine Suspendierung oder ein Entzug der Akkreditierung des Medienunternehmens führt in der Regel zur Suspendierung bzw. zum Entzug der Akkreditierung aller für dieses Medienunternehmen akkreditierten Medienschaffenden. Die Sanktion kann auch auf die akkreditierten Medienschaffenden eines einzelnen Medienerzeugnisses eines Medienunternehmens beschränkt werden.
+
+<sup>6</sup> Die Verwaltungskommission kann im Falle des Entzugs der generellen Akkreditierung festlegen, dass während eines Jahres, bei wiederholtem Entzug während bis zu drei Jahren, keine Akkreditierung mehr möglich ist.
+
+###### § 39 Rechtsmittel
+
+<sup>1</sup> Gegen die Verweigerung der generellen Akkreditierung, deren Verlängerung sowie gegen die Ausfällung von Sanktionen kann innert 30 Tagen seit Eröffnung des Entscheides Rekurs bei der Rekurskommission des Obergerichts erhoben werden.
+
+<sup>2</sup> Gegen die Verweigerung oder eine Sanktion im Rahmen einer Einzelfall-Akkreditierung ist der Rekurs beim betreffenden Gericht einzureichen.
+
+<sup>3</sup> Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
+
+## D. Medienportal
+
+###### § 40 Grundsatz
+
+<sup>1</sup> Die Gerichte können ein elektronisches Medienportal einrichten.
+
+<sup>2</sup> Im Medienportal werden für die akkreditierten Medienschaffenden Dokumente zur Verfügung gestellt, die ihnen nach Massgabe der §§ 35 und 36 ausgehändigt werden können.
+
+###### § 41 Zugang
+
+<sup>1</sup> Die Verwaltungskommission des Obergerichts kann akkreditierten Medienschaffenden, die regelmässig über Verfahren und Verhandlungen der zürcherischen Gerichte berichten, auf Antrag Zugang zum Medienportal gewähren. Sie regelt die Einzelheiten in einem Reglement.
+
+<sup>2</sup> Der Zugang ist persönlich und nicht übertragbar.
+
+###### § 42 Verwendung der Informationen
+
+<sup>1</sup> Die Informationen aus dem Medienportal dürfen ausschliesslich akkreditierten Medienschaffenden weitergegeben werden.
+
+<sup>2</sup> Bei Missbrauch des Zugangs oder der über das Medienportal bezogenen Dokumente und Informationen wird die Berechtigung umgehend durch die Verwaltungskommission des Obergerichts suspendiert oder entzogen. § 38 Abs. 1, 2, 4 und 6 gelten sinngemäss.
+
+<sup>3</sup> Gegen die Suspendierung oder den Entzug der Berechtigung steht der Rekurs gemäss § 39 Abs. 1 zur Verfügung.
+
+## Übergangsbestimmung zur Änderung vom 12. Juli 2021
+
+Akkreditierungen, die gestützt auf die Verordnung der obersten kantonalen Gerichte über die Information über Gerichtsverfahren und die Akteneinsicht bei Gerichten durch Dritte (Akteneinsichtsverordnung der obersten Gerichte) vom 16. März 2001 erteilt wurden, sind noch während sechs Monaten ab Inkraftsetzung der vorliegenden Verordnung gültig. Wird innert dieser Frist durch eine bereits akkreditierte Person eine neue Akkreditierung gemäss der vorliegenden Verordnung beantragt, wird in der Regel auf die Erhebung einer Gebühr gemäss § 33 verzichtet.
+
+[^1]: LS 211.1.
+[^2]: LS 175.2.
+[^3]: LS 211.11.
+[^4]: OS 76, 359; Begründung siehe ABl 2021-09-10.
+[^5]: Inkrafttreten: 1. November 2021.
