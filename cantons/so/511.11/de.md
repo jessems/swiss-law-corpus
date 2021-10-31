@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2021-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/5241/show_as_json"
+version: "2021-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.11/versions/5242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Kantonspolizei
 
-Vom 23.09.1990 (Stand 01.03.2021)
+Vom 23.09.1990 (Stand 01.11.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -601,11 +601,11 @@ c) für Polizeiliche Sicherheitsassistenten: das entsprechende Zertifikat.
 
 ###### § 37<sup>sexies</sup>\* e) Verlängerung bei zivilrechtlichen Verfahren\*
 
-<sup>1</sup> Ersucht die gefährdete Person während der Geltungsdauer des Rückkehrverbots beim Zivilrichter um Anordnung von Schutzmassnahmen nach Artikel 28b Absatz 2 oder Artikel 172 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^32] oder Artikel 276 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO)[^33], verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um vierzehn Tage.\*
+<sup>1</sup> Ersucht die gefährdete Person während der Geltungsdauer des Rückkehrverbots beim Zivilrichter um Anordnung von Schutzmassnahmen nach Artikel 28b Absatz 2, Artikel 28c Absatz 1 oder Artikel 172 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)[^32] oder Artikel 276 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO)[^33], verlängert sich das Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um vierzehn Tage.\*
 
-<sup>2</sup> Der Zivilrichter informiert den Haftrichter und die Kantonspolizei über die Einleitung eines Zivilverfahrens nach Absatz 1.\*
+<sup>2</sup> Der Zivilrichter informiert den Haftrichter, die Kantonspolizei sowie die Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der betroffenen Person über die Einleitung eines Zivilverfahrens nach Absatz 1.\*
 
-<sup>3</sup> Der Zivilrichter teilt seinen Entscheid den betroffenen Personen, dem Haftrichter und der Kantonspolizei unverzüglich schriftlich mit.\*
+<sup>3</sup> Der Zivilrichter teilt seinen Entscheid den betroffenen Personen, dem Haftrichter, der Kantonspolizei sowie der Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der betroffenen Person unverzüglich schriftlich mit.\*
 
 ###### § 38 8. Betreten privater Grundstücke
 
@@ -888,6 +888,9 @@ GS 91, 746
 | 06.05.2020 | 01.03.2021 | § 39<sup>ter</sup> | eingefügt | GS 2020, 21 |
 | 06.05.2020 | 01.03.2021 | § 42<sup>bis</sup> | eingefügt | GS 2020, 21 |
 | 06.05.2020 | 01.03.2021 | § 43 Abs. 1 | geändert | GS 2020, 21 |
+| 04.11.2020 | 01.11.2021 | § 37<sup>sexies</sup> Abs. 1 | geändert | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 37<sup>sexies</sup> Abs. 2 | geändert | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 37<sup>sexies</sup> Abs. 3 | geändert | GS 2020, 73 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1018,8 +1021,11 @@ GS 91, 746
 | § 37<sup>sexies</sup> | 05.11.2003 | 01.08.2005 | eingefügt | - |
 | § 37<sup>sexies</sup> | 27.08.2013 | 01.01.2014 | Sachüberschrift geändert | GS 2013, 36 |
 | § 37<sup>sexies</sup> Abs. 1 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>sexies</sup> Abs. 1 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 37<sup>sexies</sup> Abs. 2 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>sexies</sup> Abs. 2 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 37<sup>sexies</sup> Abs. 3 | 27.08.2013 | 01.01.2014 | geändert | GS 2013, 36 |
+| § 37<sup>sexies</sup> Abs. 3 | 04.11.2020 | 01.11.2021 | geändert | GS 2020, 73 |
 | § 39<sup>bis</sup> | 27.08.2013 | 01.01.2014 | eingefügt | GS 2013, 36 |
 | § 39<sup>bis</sup> Abs. 1 | 06.05.2020 | 01.03.2021 | geändert | GS 2020, 21 |
 | § 39<sup>ter</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
