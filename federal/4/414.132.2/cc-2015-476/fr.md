@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Ordonnance du 30 juin 2015 sur le contrôle des études menant au bachelor et au master à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2019-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20190915/fr/xml/fedlex-data-admin-ch-eli-cc-2015-476-20190915-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-476-20211101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le contrôle des études menant au bachelor et au master à l�
 
 (Ordonnance sur le contrôle des études à l’EPFL)
 
-du 30 juin 2015 (Etat le 15 septembre 2019)
+du 30 juin 2015 (Etat le 1<sup>er</sup> novembre 2021)
 
 La Direction de l’École polytechnique fédérale de Lausanne (Direction de l’EPFL),
 
@@ -179,11 +179,9 @@ Des commissions d’évaluation peuvent être mises sur pied pour les branches d
 
 <sup>2</sup> La conférence d’examen se prononce sur les cas particuliers conformément aux dispositions légales.
 
-###### Art. 18 Fraude
+###### Art. 18[^5] Comportement frauduleux
 
-<sup>1</sup> Par fraude, on entend toute forme de tricherie en vue d’obtenir pour soi-même ou pour autrui une évaluation non méritée.
-
-<sup>2</sup> En cas de fraude, de participation à la fraude ou de tentative de fraude, le règlement disciplinaire du 15 décembre 2008 concernant les étudiants de l’École polytechnique fédérale de Lausanne[^5] s’applique.
+Les sanctions applicables aux comportements frauduleux lors du contrôle des études sont régies par l’ordonnance de l’École polytechnique fédérale de Lausanne du 2 août 2021 sur les mesures disciplinaires[^6].
 
 ###### Art. 19 Notification des résultats et communications
 
@@ -195,7 +193,7 @@ Des commissions d’évaluation peuvent être mises sur pied pour les branches d
 
 ###### Art. 20 Demande de nouvelle appréciation et recours administratif
 
-<sup>1</sup> La décision peut faire l’objet d’une demande de nouvelle appréciation auprès de l’école dans les 10 jours qui suivent sa notification. L’art. 63, al. 1, 3 et 4, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^6] est applicable.
+<sup>1</sup> La décision peut faire l’objet d’une demande de nouvelle appréciation auprès de l’école dans les 10 jours qui suivent sa notification. L’art. 63, al. 1, 3 et 4, de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^7] est applicable.
 
 <sup>2</sup> Elle peut également faire l’objet d’un recours administratif auprès de la commission de recours interne des EPF, dans les 30 jours qui suivent sa notification.
 
@@ -234,11 +232,11 @@ Constituent un échec, au niveau du cycle propédeutique:
 
 <sup>1</sup> L’étudiant qui est en situation d’échec, en première tentative, selon l’art. 22, al. 1, let. b et c, ou qui a atteint une moyenne d’au moins 4,00 au cours de mise à niveau est admis une seconde fois au premier semestre du cycle propédeutique de l’année académique qui suit.
 
-<sup>1bis</sup> L’étudiant qui, après avoir réussi le cours de mise à niveau, échoue le cycle propédeutique à l’issue du second semestre, peut répéter le second semestre l’année suivante, en dérogation à l’art. 22, al. 4, de la présente ordonnance et à l’art. 7, al. 3, de l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^7].[^8]
+<sup>1bis</sup> L’étudiant qui, après avoir réussi le cours de mise à niveau, échoue le cycle propédeutique à l’issue du second semestre, peut répéter le second semestre l’année suivante, en dérogation à l’art. 22, al. 4, de la présente ordonnance et à l’art. 7, al. 3, de l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^8].[^9]
 
 <sup>2</sup> Les branches d’un bloc ou d’un groupe réussis (art. 21, al. 2, let. b) sont acquises et ne peuvent pas être répétées.
 
-<sup>3</sup> La répétition des autres branches non réussies est impérative. La répétition des branches réussies est facultative, sauf pour les étudiants issus de la situation visée à l’art. 22, al. 1, let. a, pour lesquels elle est obligatoire au premier semestre. Le règlement d’application peut toutefois prévoir que certaines branches de semestre réussies ne peuvent pas être répétées.[^9]
+<sup>3</sup> La répétition des autres branches non réussies est impérative. La répétition des branches réussies est facultative, sauf pour les étudiants issus de la situation visée à l’art. 22, al. 1, let. a, pour lesquels elle est obligatoire au premier semestre. Le règlement d’application peut toutefois prévoir que certaines branches de semestre réussies ne peuvent pas être répétées.[^10]
 
 <sup>4</sup> En cas d’absence justifiée au sens de l’art. 10, l’école examine s’il est raisonnablement exigible de l’étudiant qu’il complète le cycle propédeutique à la session ordinaire correspondante de l’année suivante ou si l’étudiant doit être considéré comme ayant échoué.
 
@@ -254,7 +252,7 @@ Le règlement d’application ou la fiche de cours définit les branches dont l�
 
 ###### Art. 26 Conditions de réussite
 
-<sup>1</sup> Les crédits requis du cycle bachelor et du cycle master doivent être acquis conformément à la présente ordonnance, à l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^10] et au règlement d’application.
+<sup>1</sup> Les crédits requis du cycle bachelor et du cycle master doivent être acquis conformément à la présente ordonnance, à l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^11] et au règlement d’application.
 
 <sup>2</sup> Dans le cycle bachelor, 60 crédits au moins doivent être acquis par tranche de deux ans.
 
@@ -266,7 +264,7 @@ Le règlement d’application ou la fiche de cours définit les branches dont l�
 
 ###### Art. 28 Échec définitif
 
-Si l’étudiant n’acquiert pas les crédits requis conformément à la présente ordonnance et au règlement d’application, dans le respect des durées maximales fixées par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^11], il se trouve en situation d’échec définitif.
+Si l’étudiant n’acquiert pas les crédits requis conformément à la présente ordonnance et au règlement d’application, dans le respect des durées maximales fixées par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^12], il se trouve en situation d’échec définitif.
 
 ###### Art. 29 Admission conditionnelle au cycle consécutif
 
@@ -306,7 +304,7 @@ Peut être admis conditionnellement au projet de master l’étudiant qui:
 
 ###### Art. 32 Répétition
 
-<sup>1</sup> En cas d’échec, un nouveau projet de master peut être présenté dans le respect de la durée maximale prévue par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^12].
+<sup>1</sup> En cas d’échec, un nouveau projet de master peut être présenté dans le respect de la durée maximale prévue par l’ordonnance du 14 juin 2004 sur la formation à l’EPFL[^13].
 
 <sup>2</sup> Un second échec constitue un échec définitif.
 
@@ -314,11 +312,11 @@ Peut être admis conditionnellement au projet de master l’étudiant qui:
 
 ###### Art. 33 Abrogation
 
-L’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^13] est abrogée.
+L’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^14] est abrogée.
 
 ###### Art. 34 Disposition transitoire
 
-Le chapitre 2 de l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^14] demeure applicable jusqu’au 31 août 2017 aux étudiants répétant le cycle propédeutique durant l’année académique 2016–2017.
+Le chapitre 2 de l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL[^15] demeure applicable jusqu’au 31 août 2017 aux étudiants répétant le cycle propédeutique durant l’année académique 2016–2017.
 
 ###### Art. 35 Entrée en vigueur
 
@@ -328,13 +326,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2016.
 [^2]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 15 sept. 2019 (RO 2019 2641).
 [^3]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 15 sept. 2019 (RO 2019 2641).
 [^4]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 15 sept. 2019 (RO 2019 2641).
-[^5]: RS 414.138.2
-[^6]: RS 172.021
-[^7]: RS 414.132.3
-[^8]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 1er juin 2019 (RO 2019 2641).
-[^9]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 15 sept. 2019 (RO 2019 2641).
-[^10]: RS 414.132.3
+[^5]: Nouvelle teneur selon l’art. 16 de l’O de l’EPFL du 2 août 2021 sur les mesures disciplinaires, en vigueur depuis le 1er nov. 2021 (RO 2021 482).
+[^6]: RS 414.138.2
+[^7]: RS 172.021
+[^8]: RS 414.132.3
+[^9]: Introduit par le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 1er juin 2019 (RO 2019 2641).
+[^10]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis le 15 sept. 2019 (RO 2019 2641).
 [^11]: RS 414.132.3
 [^12]: RS 414.132.3
-[^13]: [RO 2004 4323, 2006 4125, 2008 3721]
-[^14]: RO 2004 4323, 2006 4125, 2008 3721
+[^13]: RS 414.132.3
+[^14]: [RO 2004 4323, 2006 4125, 2008 3721]
+[^15]: RO 2004 4323, 2006 4125, 2008 3721
