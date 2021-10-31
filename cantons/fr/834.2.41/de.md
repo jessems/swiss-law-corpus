@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2020-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6610/show_as_json"
+version: "2021-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/7079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Liste der Pflegeheime des Kantons Freiburg
 
-vom 30.01.2018 (Fassung in Kraft getreten am 01.11.2020)
+vom 30.01.2018 (Fassung in Kraft getreten am 01.11.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -113,7 +113,7 @@ beschliesst:
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
   -  Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
-  -  Home médicalisé Saint-François, 1784 Courtepin: 44 Betten;
+  -  Home médicalisé Saint-François, 1784 Courtepin: 45 Betten;
   -  Home du Vully, 1786 Sugiez: 36 Betten;
   -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 38 Betten;
   -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 Betten;
@@ -144,10 +144,12 @@ beschliesst:
 
 <sup>1</sup> Liste der Pflegeheime des Broyebezirks:
 
-- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  EMS Les Grèves du Lac, 1544 Gletterens: 36 Betten;
-  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 Betten.
-- b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+- a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte:
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 37 Betten;
+  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 173 Betten.
+- b) OKP-Pflegeheimbetten für Langzeitaufenthalte:
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 3 Betten;
+  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 4 Betten.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
   -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 Betten.
 - d) Betreuungsplätze im Tagesheim
@@ -173,12 +175,15 @@ beschliesst:
 
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
   -  EMS Les Camélias, 1633 Marsens: 15 Betten.
-  -  Pflegeheimabteilung HFR, 1681 Billens: 17 Betten.
+  -  …
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 10 Betten.
 - b) OKP-Pflegeheimbetten für Langzeitaufenthalte
   -  Institution de santé pour religieux de Fribourg, 1700 Freiburg: 70 Betten.
+  -  Pflegeheimabteilung HFR, 1752 Villars-sur-Glâne: 17 Betten.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
   -  La Famille au Jardin, 1717 St. Ursen: 2 Betten;
   -  EMS La Providence, 1700 Freiburg: 19 Betten.
+  -  Pflegeheimabteilung HFR, Palliativhospiz, 1752 Villars-sur-Glâne: 6 Betten.
 - d) Betreuungsplätze im Tagesheim
   -  La Famille au Jardin, 1717 St. Ursen: 11 Plätze.
 
@@ -221,6 +226,17 @@ beschliesst:
 | 12.10.2020 | Art. 4 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
 | 12.10.2020 | Art. 6 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
 | 12.10.2020 | Art. 8 Abs. 1, a), 2. | eingefügt | 01.11.2020 | 2020_131 |
+| 21.12.2021 | Art. 4 Abs. 1, a), 3. | geändert | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 Abs. 1, a) | geändert | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 Abs. 1, a), 1. | geändert | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 Abs. 1, a), 2. | geändert | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 Abs. 1, b) | geändert | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 Abs. 1, b), 1. | eingefügt | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 Abs. 1, b), 2. | eingefügt | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 Abs. 1, a), 2. | aufgehoben | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 Abs. 1, a), 3. | eingefügt | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 Abs. 1, b), 2. | eingefügt | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 Abs. 1, c), 3. | eingefügt | 01.11.2021 | 2021_188 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -241,11 +257,22 @@ beschliesst:
 | Art. 3 Abs. 1, c), 2. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 4 Abs. 1, a), 1. | geändert | 13.03.2020 | 16.03.2020 | 2020_027 |
 | Art. 4 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 4 Abs. 1, a), 3. | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 4 Abs. 1, a), 4. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, a), 5. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, b), 1. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, b), 2. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 6 Abs. 1, a) | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 6 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 6 Abs. 1, a), 1. | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 Abs. 1, a), 2. | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 Abs. 1, b) | geändert | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 Abs. 1, b), 1. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 Abs. 1, b), 2. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 8 Abs. 1, a), 2. | eingefügt | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 8 Abs. 1, a), 2. | aufgehoben | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 Abs. 1, a), 3. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 Abs. 1, b), 2. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 Abs. 1, c), 3. | eingefügt | 21.12.2021 | 01.11.2021 | 2021_188 |
