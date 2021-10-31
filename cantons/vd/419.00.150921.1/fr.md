@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "419.00.150921.1"
 title: "ARRÊTÉ sur la restriction d'accès aux hautes écoles aux personnes disposant d'un certificat COVID-19"
 lang: "fr"
-version: "2021-09-21"
-source: "https://www.lexfind.ch/tolv/209825/fr"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/211080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33600"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 21.09.2021 jusqu'au 31.10.2021 (Actuelle)
-Document généré le : 22.10.2021
+Entrée en vigueur dès le 01.11.2021 (Actuelle)
+Document généré le : 06.12.2021
 
 ARRÊTÉ
 419.00.150921.1
@@ -29,18 +29,18 @@ COVID-19, la guérison du COVID-19 ou la réalisation d'un test de dépistage du
 (ordonnance COVID-19 certificats) [D]
 vu la loi du 29 mai 1985 sur la santé publique [E]
 arrête
-[A] Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l’homme (RS
+[A] Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS
 
-818.101)
+818.101
 [B] Loi fédérale du 25.09.2020 sur les bases légales des ordonnances du Conseil fédéral visant à
 
-surmonter l’épidémie de COVID-19 (RS 818.102)
+surmonter l’épidémie de COVID-19, RS 818.102
 [C] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS , 818.101.26
 [D] Ordonnance du 04.06.2021 sur les certificats attestant la vaccination contre le COVID-19, la
 
-guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (RS 818.102.2)
+guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19, RS 818.102.2
 [E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 1
@@ -59,12 +59,12 @@ viticulture et œnologie Changins.
 
 Art. 2
 
-Activités d'enseignement et de recherche
+Activités d'enseignement et de recherche 1
 
-1 Seules les personnes disposant d'un certificat au sens de l'alinéa 2 ont accès aux locaux des hautes
+1 Seules les personnes disposant d'un certificat au sens de l'alinéa 2 ou de l'attestation cantonale au
 
-écoles pour y suivre les activités d'enseignement et de recherche du bachelor, du master et du
-doctorat.
+sens de l'article 2a ont accès aux locaux des hautes écoles pour y suivre les activités d'enseignement
+et de recherche du bachelor, du master et du doctorat.
 2 Les certificats pris en considération sont déterminés par l'article 3 de l'ordonnance COVID-19
 
 situation particulière[C].
@@ -73,12 +73,59 @@ situation particulière[C].
 
 fonction de la nature des activités didactiques.
 
+3bis Le port du masque est obligatoire durant les activités d'enseignement.
 4 Les hautes écoles sont compétentes pour organiser les contrôles.
 5 Chaque haute école fixe les modalités organisationnelles dans le respect du présent arrêté.
 
 [C] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS , 818.101.26
+
+Art. 2a
+
+Attestation cantonale 1
+
+1 Les étudiants qui ne disposent pas de certificat peuvent se soumettre à une procédure de test groupé
+
+organisée par les hautes écoles qui leur permet de disposer d'une attestation cantonale les autorisant
+à suivre les activités d'enseignement.
+2 L'attestation est valable sept jours. Elle est renouvelée à chaque participation à la procédure de test.
+3 Ce dispositif est mis en oeuvre à partir du 1er novembre 2021. Ses coûts sont gérés par le canton.
+4 L'attestation cantonale est également délivrée selon les conditions et les durées suivants :
+
+a.
+
+si l'étudiant a débuté le schéma de vaccination en ayant reçu une première dose, l'attestation est
+délivrée jusqu'à la fin du semestre d'automne 2021-2022, y compris la session d'examens
+subséquente;
+
+b.
+
+si l'étudiant a suivi un schéma vaccinal étranger complet (tel que publié et mis à jour par l'Office du
+médecin cantonal), l'attestation est délivrée jusqu'à la fin du semestre d'automne 2021-2022, y
+compris la session d'examens subséquente;
+
+c.
+
+si l'étudiant a été testé négatif au COVID-19 dans les sept jours précédents, dans le cadre d'un test
+effectué en stage dans un milieu socio-sanitaire, l'attestation est délivrée pour une durée égale à
+celle de l'attestation émise par l'institution socio-sanitaire.
+
+5 L'attestation cantonale permet l'accès aux locaux dédiés aux activités d'enseignement et de
+
+recherche du bachelor, du master et du doctorat des institutions de formation, ainsi qu'aux
+bibliothèques des hautes écoles sises sur leurs campus.
+
+1
+
+Modifié par le arrêté du 13.10.2021 entré en vigueur le 01.11.2021
+
+2
+
+6 L'attestation cantonale délivrée par les hautes écoles est également reconnue par les institutions des
+
+domaines socio-sanitaires dans lesquelles les étudiants du domaine sont amenés à faire des stages,
+selon les conditions et la durée de validité définies aux alinéas 1 à 4.
 
 Art. 3
 
@@ -109,7 +156,7 @@ dispositions des plans de protection définis à l'alinéa 1.
 
 [C] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS , 818.101.26
 
 Art. 4
 
@@ -124,11 +171,9 @@ exception dûment motivée et validée par la Direction de la haute école.
 activités visées à l'article 2, alinéa 1 et qui ne disposent pas d'un certificat au sens de l'article 2, alinéa
 2, sont soumis aux dispositions de l'article 19a, alinéa 2, lettre b de l'ordonnance COVID-19 situation
 particulière[C].
-2
-
 [C] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS , 818.101.26
 
 Art. 5
 
@@ -147,6 +192,8 @@ Protection des données
 n'est conservée par les hautes écoles.
 
 2 L'identité et les coordonnées du contrevenant sont collectées aux fins de dénonciation.
+
+3
 
 Art. 7
 
@@ -174,28 +221,22 @@ des personnes punissables d'une amende au sens de l'article 28, lettre h, de l'o
 situation particulière[C].
 [C] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS , 818.101.26
 [D] Ordonnance du 04.06.2021 sur les certificats attestant la vaccination contre le COVID-19, la
 
-guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (RS 818.102.2)
+guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19, RS 818.102.2
 
 Art. 8
 
-Dispositions transitoires
+Dispositions transitoires 1
 
 1 Dès l'entrée en vigueur du présent arrêté et jusqu'au 15 novembre 2021, les hautes écoles prévoient
 
 une alternative d'enseignement, notamment à distance. En cas de nécessité, les hautes écoles peuvent
 prévoir des exceptions en fonction de la nature des activités didactiques ou de la disponibilité des
 infrastructures spécifiques.
-2 Jusqu'au 31 octobre 2021, les étudiants qui ne disposent pas de certificat peuvent se soumettre à
-
-une procédure de test groupé organisée par les hautes écoles qui leur permet de disposer d'une
-attestation les autorisant à suivre les activités d'enseignement. Ce dispositif est mis en œuvre à partir
-du 4 octobre 2021. Ses coûts sont gérés par le canton.
-3 Le port du masque est obligatoire durant les activités d'enseignement jusqu'au 31 octobre 2021.
-
-3
+2 ...
+3 ...
 
 Art. 9
 
@@ -211,5 +252,9 @@ Art. 10
 Entrée en vigueur
 
 1 Le présent arrêté entre en vigueur le 21 septembre 2021.
+
+1
+
+Modifié par le arrêté du 13.10.2021 entré en vigueur le 01.11.2021
 
 4
