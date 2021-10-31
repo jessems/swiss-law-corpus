@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1)"
 short: "ArGV 1"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2000-243-20201101-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2000-243-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung 1<br>zum Arbeitsgesetz
 
 (ArGV 1)
 
-vom 10. Mai 2000 (Stand am 1. November 2020)
+vom 10. Mai 2000 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1129,9 +1129,13 @@ Nachtarbeit für
 - – für das Bedienen von Druckguss- und Strangpressanlagen;
 - [tab] Nacht- und Sonntagsarbeit für die Bedienung von Wärmebehandlungsanlagen.
 
-## 14. Tunnel- und Stollenbau
+## 14. Strassenbau, Tunnelbau sowie Tiefenbohrungen
 
-Nacht- und Sonntagsarbeit für Vortriebs- und Sicherungsarbeiten.
+Nacht- und Sonntagsarbeit, um im Auftrag von Behörden folgende Arbeiten, die nicht unter Artikel 48*a* der Verordnung 2 vom 10. Mai 2000[^53] zum Arbeitsgesetz fallen, auszuführen:
+
+- – Sanierungs- und Ausbauarbeiten auf stark befahrenen Strassen;
+- – Vortriebs-, Ausbau- und Sicherungsarbeiten an bestehenden und neuen Tunnels, Galerien und Stollen;
+- – Tiefenbohrungen.
 
 ## 15. Uhrenindustrie
 
@@ -1197,3 +1201,4 @@ Nacht- und Sonntagsarbeit zur Verarbeitung von Rohmaterial zu Glas.
 [^50]: [AS 1966 86, 1969 77 Ziff. II Bst. E Ziff. 1 368, 1972 868, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 Art. 22 Abs. 1 Ziff. 8]
 [^51]: Aufgehoben durch Ziff. IV 37 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 [^52]: AS 2000 1891. Dieses BG ist am 1. Sept. 2000 in Kraft getreten.
+[^53]: SR 822.112

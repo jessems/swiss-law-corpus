@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20201101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20201101-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20211101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1<br>relative à la loi sur le travail
 
 (OLT 1)
 
-du 10 mai 2000 (Etat le 1<sup>er</sup> novembre 2020)
+du 10 mai 2000 (Etat le 1<sup>er</sup> novembre 2021)
 
 <sup>Le Conseil fédéral suisse,</sup>
 
@@ -1135,7 +1135,11 @@ Travail de nuit et du dimanche pour le maniement d’installations de traitement
 
 ## 14. Construction de tunnels et de galeries
 
-Travail de nuit et du dimanche pour le creusement et les tâches imposées par la sécurité.
+Travail de nuit et du dimanche pour effectuer, sur mandat des autorités, les travaux suivants lorsque ceux-ci ne relèvent pas de l’art. 48*a* de l’ordonnance 2 du 10 mai 2000 relative à la loi sur le travail[^53]:
+
+- – les travaux d’assainissement et d’aménagement sur des routes fortement fréquentées;
+- – les travaux de creusement, d’aménagement ou de sécurisation effectués sur des tunnels et de galeries préexistantes ou en cours de construction;
+- – les forages en profondeur.
 
 ## 15. Industrie horlogère
 
@@ -1201,3 +1205,4 @@ Travail de nuit et du dimanche pour la transformation de la matière première e
 [^50]: [RO 1966 85 1587 ch. II, 1969 81 ch. II let. E ch. 1 376, 1972 880, 1974 1817, 1977 2367, 1978 1707, 1979 643, 1989 2483, 2000 187 art. 22 al. 1 ch. 8]
 [^51]: Abrogé par le ch. IV 37 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [^52]: RO 2000 1891. Cette loi est entrée en vigueur le 1er sept. 2000.
+[^53]: RS 822.112
