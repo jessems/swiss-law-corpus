@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192910/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "pdf"
 ---
 
 831.1
 Sozialgesetz (SG)
-Vom 31. Januar 2007 (Stand 1. Januar 2021)
+Vom 31. Januar 2007 (Stand 1. November 2021)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99,
@@ -36,8 +36,9 @@ Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EL
 Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 198214),
 Artikel 6, 65 und 89 des Bundesgesetzes über die Krankenversicherung
 (KVG) vom 18. März 199415), Artikel 57, 80, 86, und 98 des Bundesgesetzes
-über die
-
+über die Unfallversicherung (UVG) vom 20. März 198116), Artikel 27 des
+Bundesgesetzes über die Militärversicherung (MVG) vom 19. Juni 199217),
+Artikel 16 b ff, 17, 21 Absatz 2, 24 und 33 des Bundesgesetzes über den
 1)
 2)
 3)
@@ -53,6 +54,8 @@ Artikel 6, 65 und 89 des Bundesgesetzes über die Krankenversicherung
 13)
 14)
 15)
+16)
+17)
 
 BGS 111.1.
 SR 142.31.
@@ -69,21 +72,20 @@ SR 831.20.
 SR 831.30.
 SR 831.40.
 SR 832.10.
+SR 832.20.
+SR 833.1.
 
 GS 102, 14
 
 1
 
 831.1
-Unfallversicherung (UVG) vom 20. März 19811), Artikel 27 des Bundesgesetzes über die Militärversicherung (MVG) vom 19. Juni 19922), Artikel 16 b
-ff, 17, 21 Absatz 2, 24 und 33 des Bundesgesetzes über den Erwerbsersatz
-für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)3),
-Artikel 13, 21, und 24 des Bundesgesetzes über die Familienzulagen in der
-Landwirtschaft (FLG) vom 20. Juni 19524), Artikel 17 Absatz 2, Artikel 21, 26
-und 28b des Bundesgesetzes über die Familienzulagen vom 24. März 2006
-(Familienzulagengesetz, FamZG)5), des Artikel 113 des Bundesgesetzes über
-die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 19826), Artikel
-35 Absatz 2 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom 24. Juni 19777) und Artikel 2 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006
+Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)1), Artikel 13, 21, und 24 des Bundesgesetzes über die Familienzulagen in der Landwirtschaft (FLG) vom 20. Juni 19522), Artikel 17 Absatz 2,
+Artikel 21, 26 und 28b des Bundesgesetzes über die Familienzulagen vom
+24. März 2006 (Familienzulagengesetz, FamZG)3), des Artikel 113 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom
+25. Juni 19824), Artikel 35 Absatz 2 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) vom
+24. Juni 19775) und Artikel 2 des Bundesgesetzes über die Institutionen zur
+Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 12. Juli 2005 (RRB Nr. 2005/1617)*
 beschliesst:
@@ -107,19 +109,24 @@ Menschen in sozialen Notlagen helfen oder Überlebenshilfe gewähren;
 d)
 den Missbrauch von Leistungen nach diesem Gesetz verhindern und
 bekämpfen.
+§ 2
+Sachliche Geltung
+Dieses Gesetz regelt
+a)*
+den Vollzug des Sozialversicherungsrechtes des Bundes, soweit dieser dem Kanton übertragen ist, nämlich in:
+1.
+der Arbeitslosenversicherung (AVIG),
+
+1
 
 1)
 2)
 3)
 4)
 5)
-6)
-7)
 
 2
 
-SR 832.20.
-SR 833.1.
 SR 834.1.
 SR 836.1.
 SR 836.2.
@@ -127,32 +134,27 @@ SR 837.0.
 SR 851.1.
 
 831.1
-§ 2
-Sachliche Geltung
-1
-Dieses Gesetz regelt
-a)*
-den Vollzug des Sozialversicherungsrechtes des Bundes, soweit dieser dem Kanton übertragen ist, nämlich in:
-1.
-der Arbeitslosenversicherung (AVIG),
 2.
-der beruflichen Vorsorge (BVG),
 3.
-der Alters- und Hinterlassenenversicherung (AHVG),
 4.
-der Invalidenversicherung (IVG),
 5.
+
+der beruflichen Vorsorge (BVG),
+der Alters- und Hinterlassenenversicherung (AHVG),
+der Invalidenversicherung (IVG),
 dem Erwerbsersatz für Dienstleistende und bei Mutterschaft
 (EOG),
-6.
 den Familienzulagen in der Landwirtschaft (FLG),
-7.
 der Unfallversicherung (UVG),
-8.*
 der Militärversicherung (MVG),
-9.*
 der Krankenversicherung (KVG),
-10.* den Familienzulagen ausserhalb der Landwirtschaft (FamZG);
+den Familienzulagen ausserhalb der Landwirtschaft (FamZG);
+
+6.
+7.
+8.*
+9.*
+10.*
 b)*
 …
 c)
@@ -204,19 +206,23 @@ Enthält dieses Gesetz nicht ausdrücklich eine andere Regelung, sind seine
 Bestimmungen nur auf Personen anwendbar, die ihren zivilrechtlichen
 Wohnsitz oder gewöhnlichen Aufenthalt in einer Einwohnergemeinde des
 Kantons haben. Die Bestimmungen des Bundesrechts bleiben vorbehalten.
+2
+Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des
+Zivilgesetzbuches1). Den gewöhnlichen Aufenthalt hat eine Person an dem
+Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
 1
+
+1)
+
+SR 210.
 
 3
 
 831.1
-Der zivilrechtliche Wohnsitz richtet sich nach den Artikeln 23 - 26 des
-Zivilgesetzbuches1). Den gewöhnlichen Aufenthalt hat eine Person an dem
-Ort, an dem sie nicht nur vorübergehend verweilt, sondern während längerer Zeit lebt, selbst wenn diese Zeit zum vornherein befristet ist.
-3
 Der sozialhilferechtliche innerkantonale Unterstützungswohnsitz oder
-Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)2). Als
+Aufenthaltsort richtet sich analog nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG)1). Als
 Aufenthalt gilt dabei die tatsächliche Anwesenheit in einer Einwohnergemeinde.
-2
+3
 
 1.1.2. Massnahmen und Leistungen
 § 4
@@ -254,11 +260,9 @@ Sachleistungen sind insbesondere individuelle Vorsorge- und Eingliederungsmassna
 Behinderungskosten nach ELG, Transporte, Hilfsmittel und Naturalleistungen anstelle von Geldleistungen.
 
 1)
-2)
 
 4
 
-SR 210.
 SR 851.1.
 
 831.1
