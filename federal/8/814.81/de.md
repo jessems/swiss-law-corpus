@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210601-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 1. Juni 2021)
+vom 18. Mai 2005 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -2027,7 +2027,7 @@ Das Inverkehrbringen zur Verwendung der in Ziffer 5 aufgelisteten Stoffe und von
 
 <sup>2</sup> Die Anmeldestelle führt ein Verzeichnis über die Meldungen nach den Absätzen 1 und 1<sup>bis</sup>.
 
-## 4 …
+## 4 ...
 
 ## 5 Liste der Stoffe nach Ziffer 1 und Übergangsbestimmungen
 
@@ -2037,7 +2037,7 @@ Das Inverkehrbringen zur Verwendung der in Ziffer 5 aufgelisteten Stoffe und von
 |---|---|---|---|---|---|
 | 1. | 5-tert-Butyl-2,4,6-trinitro-m-xylol <br>(Moschus-Xylol) <br>EG-Nr.: 201-329-4<br>CAS-Nr.: 81-15-2 | vPvB | 21. August<br>2014 | – | – |
 | 2. | 4,4’-Diaminodiphenylmethan<br>(MDA)<br>EG-Nr.: 202-974-4<br>CAS-Nr.: 101-77-9 | Krebserzeugend<br>(Kategorie 1B) | 21. August<br>2014 | – | – |
-| 3. | … | … | … | – | – |
+| 3. | ... | ... | ... | – | – |
 | 4. | Bis(2-ethylhexyl)-phthalat (DEHP) EG-Nr.: 204-211-0 CAS-Nr.: 117-81-7 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | Verwendungen in der Primärverpackung von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004[^95], die Richtlinie 2001/82/EG[^96] und/ oder die Richtlinie 2001/83/EG[^97] fallen |  |
 | 5. | Benzylbutylphthalat (BBP) <br>EG-Nr.: 201-622-7<br>CAS Nr.: 85-68-7 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | Verwendungen in der Primärverpackung von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004, die Richtlinie 2001/82/EG und/oder die Richtlinie 2001/83/EG fallen |  |
 | 6. | Dibutylphthalat <br>(DBP) <br>EG-Nr.: 201-557-4<br>CAS Nr.: 84-74-2 | Fortpflanzungsgefährdend <br>(Kategorie 1B) | 21. Februar 2015 | Verwendungen in der Primärverpackung von Arzneimitteln, die unter die Verordnung (EG) Nr. 726/2004, die Richtlinie 2001/82/ EG und/oder die Richtlinie 2001/83/EG fallen |  |
@@ -3546,7 +3546,7 @@ Anhang 2.10
 
 <sup>8</sup> Das BAFU kann auf begründetes Gesuch für eine bestimmte Anlage eine Ausnahme vom Verbot nach Ziffer 2.1 Absatz 3 gewähren, wenn:
 
-- a. nach dem Stand der Technik die Normen SN EN 378-1:2017, SN EN 378‑2:2017 und SN EN 378-3:2017[^154] nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
+- a. nach dem Stand der Technik die Normen SN EN 378-1:2017+A1:2021, SN EN 378-2:2017 und SN EN 378-3:2017+A1:2021[^154] nicht eingehalten werden können ohne die Anwendung eines in der Luft stabilen Kältemittels;
 - b. nach dem Stand der Technik das in der Luft stabile Kältemittel mit der geringsten Auswirkung auf das Klima gewählt worden ist; und
 - c. die nach dem Stand der Technik verfügbaren Massnahmen zur Vermeidung von Emissionen der Kältemittel getroffen worden sind.
 
@@ -3994,7 +3994,7 @@ Anhang 2.15
 
 ## 3 Ausnahmen
 
-<sup>1</sup> …
+<sup>1</sup> ...
 
 <sup>2</sup> Das Verbot nach Ziffer 2 Absatz 2 gilt nicht für Gerätebatterien, die zur Verwendung bestimmt sind in:
 
@@ -4357,7 +4357,7 @@ Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG[^
 
 <sup>2</sup> Liegt in Anhang II der Richtlinie 2000/53/EG die Ablauffrist eines originalen Fahrzeugwerkstoffs oder -bauteils vor dem 1. August 2006, so gilt für deren Inverkehrbringen als Ersatzteile die Bestimmung von Ziffer 5.3 Absatz 1 Buchstabe b.
 
-## 6 …
+## 6 ...
 
 ## 7 Übergangsbestimmungen
 
@@ -4779,7 +4779,7 @@ a. nach den Absätzen 1 und 2 in Verkehr gebracht worden sind; oder
 [^191]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 [^192]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102 des Europäischen Parlaments und des Rates, ABl. L 305 vom 21.11.2017, S. 8.
 [^193]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2015/863, ABl. L 137 vom 4.6.2015, S. 10.
-[^194]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2020/366, ABl. L 67 vom 5.3.2020, S. 129.
+[^194]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2021/884, ABl. L 194 vom 2.6.2021, S. 37.
 [^195]: Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
 [^196]: Siehe Fussnote zu Ziffer 1 Absatz 1.
 [^197]: Siehe Fussnote zu Ziffer 1 Absatz 1.

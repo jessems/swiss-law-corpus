@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210601-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20211101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation de substanc
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (Etat le 1<sup>er</sup> juin 2021)
+du 18 mai 2005 (Etat le 1<sup>er</sup> novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -3546,7 +3546,7 @@ Annexe 2.10
 
 <sup>8</sup> Sur demande motivée, l’OFEV peut octroyer une dérogation à l’interdiction au sens du ch. 2.1, al. 3, pour une installation déterminée, si:
 
-- a. l’état de la technique ne permet pas de respecter les normes SN EN 378-1:2017, SN EN 378-2:2017 et SN EN 378-3:2017[^151] sans l’utilisation d’un fluide frigorigène stable dans l’air;
+- a. l’état de la technique ne permet pas de respecter les normes SN EN 378-1:2017+A1:2021, SN EN 378-2:2017 et SN EN 378-3:2017+A1:2021[^151] sans l’utilisation d’un fluide frigorigène stable dans l’air;
 - b. selon l’état de la technique, le fluide frigorigène stable dans l’air ayant l’impact le plus faible sur le climat a été choisi, et que
 - c. les mesures disponibles selon l’état de la technique pour éviter les émissions de fluide frigorigène ont été prises.
 
@@ -4735,7 +4735,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^148]: En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 [^149]: En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 [^150]: En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
-[^151]: Ces normes peuvent être consultées gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^151]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^152]: Le renvoi a été adapté au 1er juin 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^153]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
 [^154]: RO 2015 2367
@@ -4775,7 +4775,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^188]: Voir la note relative au ch. 5.3, al. 1.
 [^189]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive (UE) 2017/2102, JO L 305 du 21.11.2017, p. 8.
 [^190]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2015/863 de la Commission, JO L 137 du 4.6.2015, p. 10.
-[^191]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2020/366, JO L 67 du 5.3.2020, p. 129.
+[^191]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2021/884, JO L 194 du 2.6.2021, p. 37.
 [^192]: D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil, JO L 218 du 13.8.2008, p. 82.
 [^193]: Voir la note du ch. 1, al. 1.
 [^194]: Voir la note du ch. 1, al. 1.
