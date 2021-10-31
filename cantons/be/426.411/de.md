@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192537/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/242406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Denkmalpflege (Denkmalpflegeverordnung, DPV)
-vom 25.10.2000 (Stand 01.01.2021)
+vom 25.10.2000 (Stand 01.11.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 8. September 1999 über die Denkmalpflege1) (Denkmalpflegegesetz, DPG),
@@ -40,9 +40,7 @@ im Bereich der Denkmalpflege unterstützen.
 
 Dazu können namentlich gehören:
 
-a*
-
-die Betreuung erhaltenswerter Baudenkmäler, die nicht Bestandteil einer
+a * die Betreuung erhaltenswerter Baudenkmäler, die nicht Bestandteil einer
 im Bauinventar aufgenommenen Baugruppe sind (Art. 10c Abs. 1 Satz 1
 des Baugesetzes vom 9. Juni 1985 [BauG]2)),
 b
@@ -96,7 +94,8 @@ Kunstgeschichte, und "Die schweizerische Bauernhausforschung", herausgegeben von
 Die Einzelheiten der Zusammenarbeit zwischen dem Kanton und den Herausgeberinnen sind vertraglich zu regeln.
 3
 
-Die Erziehungsdirektion setzt für die fachliche Begleitung der vom Kanton gemäss Vertrag zu erbringenden Leistungen Fachkommissionen ein. *
+Die Bildungs- und Kulturdirektion setzt für die fachliche Begleitung der vom
+Kanton gemäss Vertrag zu erbringenden Leistungen Fachkommissionen ein. *
 
 2 Verzeichnis der beweglichen Denkmäler
 Art. 6
@@ -125,12 +124,12 @@ Denkmalgruppen und zuständige Stellen des Kantons
 Zuständige Stellen des Kantons sind
 a
 
-das Staatsarchiv unter Vorbehalt von Buchstabe b für Bestände von Archiven (Schriftgut, Pläne, Karten, Fotos, elektronische Datenträger usw.) und
-Bibliotheken,
+das Staatsarchiv unter Vorbehalt von Buchstabe b für Bestände von Archiven (Schriftgut, Pläne, Karten, Fotos, elektronische Datenträger usw.)
+und Bibliotheken,
 b
 das Amt für Gemeinden und Raumordnung für Archivbestände des 20.
 und 21. Jahrhunderts öffentlich-rechtlicher Körperschaften gemäss
-Gemeindegesetz (GG) vom 16. März 19981)),
+Gemeindegesetz (GG) vom 16. März 19983)),
 c
 das Amt für Kultur für Museumsbestände und Werke der bildenden Kunst,
 für archäologische Funde (Archäologischer Dienst) und andere Sachgüter
@@ -155,7 +154,7 @@ Verzeichnisse und Inventare Dritter
 Die zuständigen Stellen des Kantons können an Stelle des eigenen Verzeichnisses Inventare und Verzeichnisse Dritter, die den Anforderungen genügen,
 zum integrierenden Bestandteil ihres Verzeichnisses erklären.
 
-1)
+3)
 
 BSG 170.11
 
@@ -210,18 +209,18 @@ Art. 13
 Behördliche Unterschutzstellung
 1. Verfahren
 1
-Die formelle Antragstellung an den Regierungsrat für die behördliche Unterschutzstellung erfolgt in jedem Falle durch die Erziehungsdirektion.
+Die formelle Antragstellung an den Regierungsrat für die behördliche Unterschutzstellung erfolgt in jedem Falle durch die Bildungs- und Kulturdirektion. *
 2
 
-Die Erziehungsdirektion hört die Betroffenen vor der Antragstellung an und
-legt das Ergebnis der Anhörung mit dem Antrag dem Regierungsrat vor.
+Die Bildungs- und Kulturdirektion hört die Betroffenen vor der Antragstellung
+an und legt das Ergebnis der Anhörung mit dem Antrag dem Regierungsrat
+vor. *
 3
 
-Die Erziehungsdirektion kann den Antrag mit einem Bericht der zuständigen
-Fachkommission ergänzen. Bei Unterschutzstellungen im Sinne von Artikel 15
-Absatz 3 (fehlende Aufnahme ins Bauinventar) und Absatz 4 (innere Bauteile,
-Raumstrukturen und feste Ausstattungen in unbeweglichen Denkmälern privater Eigentümerinnen und Eigentümer) des Denkmalpflegegesetzes ist dieser
-Bericht zwingend.
+Sie kann den Antrag mit einem Bericht der zuständigen Fachkommission ergänzen. Bei Unterschutzstellungen im Sinne von Artikel 15 Absatz 3 (fehlende
+Aufnahme ins Bauinventar) und Absatz 4 (innere Bauteile, Raumstrukturen und
+feste Ausstattungen in unbeweglichen Denkmälern privater Eigentümerinnen
+und Eigentümer) des Denkmalpflegegesetzes ist dieser Bericht zwingend. *
 Art. 14
 2. Veränderungen
 1
@@ -230,12 +229,12 @@ den in der Unterschutzstellungsverfügung umschriebenen Umfang des Schutzes tang
 Art. 15
 3. Wiederherstellung
 1
-Die Baupolizeibehörde verfügt die Wiederherstellung des rechtmässigen Zustandes (Art. 17 Abs. 3 DPG1)) nach Rücksprache mit dem Amt für Kultur.
+Die Baupolizeibehörde verfügt die Wiederherstellung des rechtmässigen Zustandes (Art. 17 Abs. 3 DPG4)) nach Rücksprache mit dem Amt für Kultur.
 Art. 16
 4. Aufhebung und Abänderung der Unterschutzstellung
 1
-Für die Aufhebung oder Abänderung der behördlichen Unterschutzstellung gilt
-das Verfahren nach Artikel 13 sinngemäss.
+Für die Aufhebung oder Abänderung der behördlichen Unterschutzstellung
+gilt das Verfahren nach Artikel 13 sinngemäss.
 2
 
 Das Verfahren kann von Amtes wegen, auf Antrag einer Behörde oder Verwaltungsstelle des Bundes, des Kantons oder der Gemeinde oder auf Antrag
@@ -247,7 +246,7 @@ Art. 17
 Für die freiwillige Unterschutzstellung beweglicher Denkmäler im Eigentum
 Privater gilt das Verfahren gemäss Artikel 12 sinngemäss.
 
-1)
+4)
 
 BSG 426.41
 
@@ -306,15 +305,17 @@ Die Kostenbeteiligung von Gemeinden und anderen Trägerinnen und Trägern
 beträgt grundsätzlich einen Drittel.
 2
 
-Die Erziehungsdirektion kann die Kostenbeteiligung auf Gesuch hin bis auf
-ein Minimum von zehn Prozent reduzieren, wenn die Kostenbeteiligung gemäss Absatz 1 als unzumutbar erscheint oder in einem offensichtlichen Missverhältnis zu den Kosten des Gesamtprojektes steht.
+Die Bildungs- und Kulturdirektion kann die Kostenbeteiligung auf Gesuch hin
+bis auf ein Minimum von zehn Prozent reduzieren, wenn die Kostenbeteiligung
+gemäss Absatz 1 als unzumutbar erscheint oder in einem offensichtlichen
+Missverhältnis zu den Kosten des Gesamtprojektes steht. *
 3
 
-Die Erziehungsdirektion kann die Kostenbeteiligung bis auf ein Maximum von
-50 Prozent erhöhen, wenn dies als zumutbar erscheint oder die Kostenbeteiligung nur einen geringen Anteil an den Kosten des Gesamtprojektes ausmacht.
+Sie kann die Kostenbeteiligung bis auf ein Maximum von 50 Prozent erhöhen,
+wenn dies als zumutbar erscheint oder die Kostenbeteiligung nur einen geringen Anteil an den Kosten des Gesamtprojekts ausmacht. *
 4
 
-Die Kostenbeteiligung wird in jedem Fall durch eine Verfügung der Erziehungsdirektion festgelegt.
+Die Kostenbeteiligung wird in jedem Fall durch eine Verfügung der Bildungsund Kulturdirektion festgelegt. *
 Art. 23
 Bewilligungen
 1
@@ -340,9 +341,9 @@ Art. 25
 Fundentschädigung
 1
 Das finanzkompetente Organ legt Vergütungen an Finderinnen und Finder
-(Art. 26 Abs. 3 DPG1)) durch Verfügung fest.
+(Art. 26 Abs. 3 DPG5)) durch Verfügung fest.
 
-1)
+5)
 
 BSG 426.41
 
@@ -361,7 +362,7 @@ Für Beiträge aus dem Lotteriefonds gelten die Bestimmungen der Geldspielgesetz
 Anwendung. *
 3
 
-Abgeltungen (Art. 28 DPG1)) sind in jedem Fall aus ordentlichen Mitteln zu finanzieren.
+Abgeltungen (Art. 28 DPG6)) sind in jedem Fall aus ordentlichen Mitteln zu finanzieren.
 
 5.2 Finanzhilfen für die Erhaltung und Restaurierung von
 Baudenkmälern
@@ -385,7 +386,7 @@ möglich:
 a
 b
 
-1)
+6)
 
 für Massnahmen, die den Fortbestand eines Baudenkmals unter Berücksichtigung einer adäquaten Nutzung sichern oder die der Substanzbewahrung und der Werterhaltung als Baudenkmal dienen,
 an Arbeiten, die zur Abklärung und zum Erreichen des Restaurierungsziels nötig sind (Bauaufnahme, Vor- und Bauuntersuchung, Dokumentation, Projekt, Ausführung) sowie an die Restaurierung gebundene Forschung und Dokumentation, jedoch ohne archäologische Untersuchungen,
@@ -403,8 +404,8 @@ für Massnahmen zur Ortsbildgestaltung.
 2
 Finanzhilfen werden nur gewährt, wenn das Gesuch vollständig, vor Beginn
 der Arbeiten, bei der Kantonalen Denkmalpflege eingereicht wird und die Arbeiten fachgerecht und nach anerkannten denkmalpflegerischen Grundsätzen
-ausgeführt werden. Ausnahmsweise ist eine nachträgliche Gesuchseinreichung
-möglich, wenn die Arbeiten von der Kantonalen Denkmalpflege begleitet worden sind.
+ausgeführt werden. Ausnahmsweise ist eine nachträgliche Gesuchseinreichung möglich, wenn die Arbeiten von der Kantonalen Denkmalpflege begleitet
+worden sind.
 3
 
 Auf die Ausrichtung von Finanzhilfen besteht kein Rechtsanspruch.
@@ -478,11 +479,12 @@ Art. 34
 Kürzung von Finanzhilfen
 1
 Zugesicherte Finanzhilfen können gekürzt oder gestrichen werden, wenn mit
-der Zusicherung verbundene Bedingungen und Auflagen nicht eingehalten werden.
+der Zusicherung verbundene Bedingungen und Auflagen nicht eingehalten
+werden.
 2
 
 Vorbehalten bleibt die Rückforderung zugesicherter Finanzhilfen in den vom
-Gesetz (Art. 32 DPG1)) genannten Fällen.
+Gesetz (Art. 32 DPG7)) genannten Fällen.
 
 5.3 Übrige Finanzhilfen
 Art. 35
@@ -497,7 +499,7 @@ Sie koordinieren ihre bzw. die von ihnen beantragten Finanzhilfen mit Beitragsle
 
 Die Bestimmungen der Artikel 28 bis 34 gelangen sinngemäss zur Anwendung.
 
-1)
+7)
 
 BSG 426.41
 
@@ -508,16 +510,14 @@ BSG 426.41
 Art. 36
 Andere Zwecke
 1
-Finanzhilfen für andere Zwecke (Art. 29 Abs. 1 Bst. b, c und d DPG 1)) werden
+Finanzhilfen für andere Zwecke (Art. 29 Abs. 1 Bst. b, c und d DPG8)) werden
 durch das Amt für Kultur fallweise zugesichert bzw. beantragt.
 
 6 Organisation
 Art. 37
 Zuständige Stellen des Kantons
 1
-Soweit diese Verordnung nichts anderes bestimmt, ist die Erziehungsdirektion
-mit ihrem Amt für Kultur die für die Belange der Denkmalpflege zuständige
-Stelle des Kantons.
+Soweit diese Verordnung nichts anderes bestimmt, ist die Bildungs- und Kulturdirektion mit ihrem Amt für Kultur die für die Belange der Denkmalpflege zuständige Stelle des Kantons. *
 2
 
 Die zuständigen Fachstellen im Amt für Kultur sind die Kantonale Denkmalpflege und der Archäologische Dienst.
@@ -529,11 +529,13 @@ Art. 38
 Delegation von Aufgaben an Gemeinden
 1
 Voraussetzung für die Delegation von Aufgaben an Gemeinden (Art. 36 Abs.
-2 DPG2)) ist eine fachlich qualifizierte Fachstelle, die mit den notwendigen
+2 DPG9)) ist eine fachlich qualifizierte Fachstelle, die mit den notwendigen
 Kompetenzen versehen und mit der notwendigen Infrastruktur ausgerüstet ist.
 2
 
-Die Verfügung der Erziehungsdirektion bezeichnet im Einzelnen die delegierten Aufgaben und Befugnisse. Sie kann mit Bedingungen und Auflagen verbunden werden und ist im Amtsblatt zu veröffentlichen.
+Die Verfügung der Bildungs- und Kulturdirektion bezeichnet im Einzelnen die
+delegierten Aufgaben und Befugnisse. Sie kann mit Bedingungen und Auflagen
+verbunden werden und ist im Amtsblatt zu veröffentlichen. *
 3
 
 In der Verfügung ist die mit der Aufgabendelegation verbundene Abgeltung
@@ -543,16 +545,19 @@ Art. 39
 Fachkommissionen für Denkmalpflege und Archäologie
 1. Zusammensetzung
 1
-Der Regierungsrat setzt auf Antrag der Erziehungsdirektion für eine Amtsdauer von jeweils vier Jahren je eine beratende Fachkommission für Denkmalpflege und für Archäologie mit je sieben bis neun Mitgliedern ein.
+Der Regierungsrat setzt auf Antrag der Bildungs- und Kulturdirektion für eine
+Amtsdauer von jeweils vier Jahren je eine beratende Fachkommission für
+Denkmalpflege und für Archäologie mit je sieben bis neun Mitgliedern ein. *
 2
 
-Die Erziehungsdirektion bestimmt die an den Kommissionssitzungen mit beratender Stimme und Antragsrecht teilnehmenden Vertreterinnen und Vertreter
-des Amtes für Kultur und seiner Fachstellen.
+Die Bildungs- und Kulturdirektion bestimmt die an den Kommissionssitzungen
+mit beratender Stimme und Antragsrecht teilnehmenden Vertreterinnen und
+Vertreter des Amtes für Kultur und seiner Fachstellen. *
 3
 
-Die Fachkommissionen können im Einzelfall zusätzliche Expertinnen oder Experten beiziehen.
-1)
-2)
+Die Fachkommissionen können im Einzelfall zusätzliche Expertinnen und Experten beiziehen. *
+8)
+9)
 
 BSG 426.41
 BSG 426.41
@@ -563,12 +568,11 @@ BSG 426.41
 
 4
 
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
+Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen10).
 Art. 40
 2. Aufgaben
 1
-Die Fachkommissionen beraten die Erziehungsdirektion in Grundsatzfragen
-der Denkmalpflege und der Archäologie.
+Die Fachkommissionen beraten die Bildungs- und Kulturdirektion in Grundsatzfragen der Denkmalpflege und der Archäologie. *
 2
 
 Den Fachkommissionen obliegen insbesondere folgende Aufgaben:
@@ -587,8 +591,9 @@ Die Fachkommissionen können zur Stellungnahme zu direktionsübergreifenden Frag
 6a Vertreterinnen und Vertreter des Kantons in Organisationen *
 Art. 40a * Ernennung
 1
-Die Erziehungsdirektion ernennt die Vertreterinnen und Vertreter des Kantons
-in den Leitungsorganen von Organisationen, die sich hauptsächlich denkmalpflegerischen Aufgaben widmen.
+Die Bildungs- und Kulturdirektion ernennt die Vertreterinnen und Vertreter des
+Kantons in den Leitungsorganen von Organisationen, die sich hauptsächlich
+denkmalpflegerischen Aufgaben widmen. *
 2
 
 Sie berücksichtigt dabei ein ausgewogenes Geschlechterverhältnis.
@@ -596,15 +601,15 @@ Sie berücksichtigt dabei ein ausgewogenes Geschlechterverhältnis.
 Art. 40b * Rechtliche Stellung
 1
 Die Amtsdauer, die Altersgrenze und die Aufgaben der Vertreterinnen und
-Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter 2), soweit für die Organisationen keine anderslautenden besonderen Regelungen gelten.
+Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter 11), soweit für die Organisationen keine anderslautenden besonderen Regelungen gelten.
 2
 
 Personen können den Kanton auch nach Erreichen der Altersgrenze nach
 dieser Verordnung vertreten, wenn eine laufende Amtszeit beendet werden soll
 oder wenn dies aus anderen Gründen angezeigt erscheint.
 
-1)
-2)
+10)
+11)
 
 BSG 152.256
 BSG 153.15
@@ -622,7 +627,7 @@ beweglichen Denkmäler sind bis zum 31. Dezember 2001 zu schaffen.
 Art. 42
 Altrechtliche Unterschutzstellungen
 1
-Die Überführung des Inventars der Kunstaltertümer (Art. 39 DPG 1)) in das
+Die Überführung des Inventars der Kunstaltertümer (Art. 39 DPG12)) in das
 Verzeichnis der unter Schutz gestellten Denkmäler (Art. 18) ist bis zum 31. Dezember 2001 abzuschliessen.
 2
 
@@ -634,8 +639,8 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Gemeindeverordnung (GV) vom 16. Dezember 19982):
-Bauverordnung (BauV) vom 6. März 19853):
+Gemeindeverordnung (GV) vom 16. Dezember 199813):
+Bauverordnung (BauV) vom 6. März 198514):
 
 Art. 44
 Aufhebung von Erlassen
@@ -663,13 +668,13 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-1)
-2)
-3)
+12)
 
 BSG 426.41
 BSG 170.111
+14)
 BSG 721.1
+13)
 
 426.411
 Bern, 25. Oktober 2000
@@ -694,6 +699,20 @@ Beschluss
 21.12.2016
 08.02.2017
 02.12.2020
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Inkrafttreten
 01.01.2001
@@ -705,6 +724,20 @@ Inkrafttreten
 01.01.2017
 01.04.2017
 01.01.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Element
 Erlass
@@ -716,6 +749,20 @@ Art. 40a
 Art. 40b
 Art. 2 Abs. 2, a
 Art. 26 Abs. 2
+Art. 5 Abs. 3
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 37 Abs. 1
+Art. 38 Abs. 2
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 40 Abs. 1
+Art. 40a Abs. 1
 
 Änderung
 Erstfassung
@@ -725,6 +772,20 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -738,6 +799,20 @@ BAG-Fundstelle
 17-002
 17-006
 20-133
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
 
 426.411
 
@@ -748,33 +823,75 @@ Element
 Erlass
 Art. 2 Abs. 2, a
 Art. 5 Abs. 3
+Art. 5 Abs. 3
 Art. 8 Abs. 3
 Art. 9 Abs. 3
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
 Art. 26 Abs. 2
+Art. 37 Abs. 1
+Art. 38 Abs. 2
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 40 Abs. 1
 Titel 6a
 Art. 40a
+Art. 40a Abs. 1
 Art. 40b
 
 Beschluss
 25.10.2000
 08.02.2017
 21.12.2016
+01.09.2021
 29.10.2008
 29.10.2008
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 02.12.2020
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 21.12.2016
 21.12.2016
+01.09.2021
 21.12.2016
 
 Inkrafttreten
 01.01.2001
 01.04.2017
 01.01.2017
+01.11.2021
 01.01.2009
 01.01.2009
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.01.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.01.2017
 01.01.2017
+01.11.2021
 01.01.2017
 
 Änderung
@@ -784,17 +901,45 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 
 BAG-Fundstelle
 00-113
 17-006
 17-002
+21-067
 08-122
 08-122
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
 20-133
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
 17-002
 17-002
+21-067
 17-002
