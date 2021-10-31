@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.415"
 title: "Verordnung über die Beiträge der Gemeinden an die Kosten des öffentlichen Verkehrs"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/202000/fr"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20222"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la participation des communes aux coûts des transports publics
 (OPCTP)
-du 23.08.1995 (état au 01.01.2015)
+du 23.08.1995 (état au 01.11.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 5e alinéa et 15 de la loi du 16 septembre 1993 sur les transports publics1),
@@ -43,9 +43,8 @@ Les remboursements des emprunts et des indemnités d'investissement versés par 
 Art. 3
 Calcul de l’offre de transport *
 1
-L’offre de transport d’une commune se détermine au nombre de départs des
-transports publics à partir des arrêts situés dans le périmètre de la commune
-qui lui sont imputables. Ledit nombre, pondéré en fonction des modes de transport, sert de base à ce calcul. *
+A l’exception du réseau nocturne, l’offre de transport d’une commune se détermine au nombre de départs des transports publics à partir des arrêts situés
+dans le périmètre de la commune qui lui sont imputables. Ledit nombre, pondéré en fonction des modes de transport, sert de base à ce calcul. *
 1)
 
 RSB 762.4
@@ -60,41 +59,74 @@ RSB 631.1
 
 2
 
+1a
+
+L’offre de transport du réseau nocturne se détermine au nombre d’arrivées
+de transports publics à un arrêt, pondéré en fonction des modes de transport. *
+1b
+
+Sont considérées comme réseau nocturne l’offre de nuit conformément à l’article 5a, alinéa 2 de l'ordonnance du 10 septembre 1997 sur l’offre de transports publics (OOT)3) ainsi que les courses du trafic à longue distance correspondantes. *
 2
 
-Les lignes exclusivement touristiques, les prestations supplémentaires convenues au sens de l'article 3, 2 e alinéa LCTP1), les solutions particulières (art. 14,
-1er al. OOT2)) et les exploitations pilotes (art. 15, 3 e al. OOT) fonctionnant toutes
-deux avec des subventions supplémentaires ainsi que le transport de marchandises n'entrent pas en ligne de compte dans le calcul de l'offre de transport. *
+Les lignes exclusivement touristiques, les prestations supplémentaires convenues au sens de l'article 3, alinéa 2 de la loi sur les transports publics4), les solutions particulières (art. 14, al. 1 OOT) et les exploitations pilotes (art. 15 OOT)
+fonctionnant toutes deux avec des subventions supplémentaires ainsi que le
+transport de marchandises n'entrent pas en ligne de compte dans le calcul de
+l'offre de transport. *
 Art. 3a *
-Nombre de départs
+Nombre de départs et d’arrivées *
 1
 Le nombre de départs est imputé à la commune comme suit:
 a
-b
-c
 
 les départs des courses assurées moins de 122 jours par an ne sont pas
 imputés;
+b
 les départs des courses assurées entre 122 et 244 jours par an sont imputés à moitié;
+c
 les départs des courses assurées plus de 244 jours par an sont entièrement imputés.
-
+2
+Le nombre d’arrivées du réseau nocturne est entièrement imputé, indépendamment de la fréquence des courses. *
 Art. 4 *
 Imputation des arrêts
 1
-Les arrêts sont imputés à la commune comme suit:
+Sous réserve de l’alinéa 1a, les arrêts sont imputés à la commune comme
+suit: *
 a
+b
+c
+d
+e
+
+3)
+4)
 
 les arrêts peu fréquentés et dont le potentiel de demande est faible ne
 sont pas imputés;
-b
 les arrêts peu fréquentés ou dont le potentiel de demande est faible sont
 imputés à moitié;
-c
 les terminus sont entièrement imputés;
-d
 les arrêts nécessitant un détour sont entièrement imputés;
-e
 tous les autres arrêts sont entièrement imputés.
+
+RSB 762.412
+RSB 762.4
+
+3
+1a
+
+762.415
+Les arrêts du réseau nocturne sont imputés à la commune comme suit: *
+
+a
+
+les arrêts qui sont aussi desservis pendant la journée sont imputés sur la
+base de la valeur maximale conformément à l’alinéa 1;
+b
+les arrêts qui ne sont pas desservis pendant la journée sont entièrement
+imputés;
+c
+les arrêts qui sont situés dans un rayon de 750 mètres des gares de
+Berne, Biel/Bienne, Thoune, Berthoud, Interlaken et Langenthal sont imputés à moitié.
 2
 Un arrêt au moins est entièrement imputé à toute commune disposant d’arrêts sur son territoire.
 3
@@ -102,55 +134,56 @@ Un arrêt au moins est entièrement imputé à toute commune disposant d’arrê
 Si une station de chemin de fer dessert plusieurs communes, elle est répartie
 entre les communes concernées selon le rapport entre les totaux du nombre
 d’habitants et de places de travail dans la zone de desserte. Si son potentiel de
-demande est faible, elle est imputée à 100 pour cent à la commune d’implantation. Les conventions différentes conclues entre les communes concernées
-sont réservées.
+demande est faible, elle est entièrement imputée à la commune d’implantation.
+Les conventions différentes conclues entre les communes concernées sont réservées. *
+3a
+
+Les arrêts de bus et de tram sont entièrement imputés à la commune d’im plantation. Les conventions différentes conclues entre les communes concernées sont réservées. *
 4
 
 Sont considérés comme peu fréquentés les arrêts dont la valeur est inférieure
 à 0,5 personne montant ou descendant d’un véhicule par course (valeur
-moyenne calculée du lundi au vendredi).
-1)
-2)
-
-RSB 762.4
-RSB 762.412
-
-3
-
-762.415
-
+moyenne calculée du lundi au vendredi). *
 5
 
 Le potentiel de demande d’un arrêt est considéré comme faible lorsque le
 nombre d’habitants et de places de travail dans la zone de desserte est inférieur à 100.
 6
 
-La zone de desserte est déterminée en application de l’article 4, alinéa 1 de
-l’ordonnance du 10 septembre 1997 sur l’offre de transports publics (OOT) 1). *
+La zone de desserte est déterminée en application de l’article 4, alinéa 1
+OOT. *
 Art. 5 *
 Pondération des modes de transport
 1
 Les départs à partir d’une station sont pondérés par les facteurs suivants:
-a
+a*
 b
-c
+c*
 d
-e
+e*
 f
-g
+g*
+
+voie normale: EuroCity, InterCity: 4,5
+voie normale: InterRegio: 4
+voie normale: RegioExpress: 3,5
+voie étroite: train direct, InterRegio, RegioExpress: 3
+voie normale: train régional, RER: 2,5
+voie étroite: train régional, RER: 2
+tram: 1,5
+
+762.415
+
+4
+
 h
 i
 
-voie normale: EuroCity, InterCity: 4.5
-voie normale: InterRegio: 4
-voie normale: RegioExpress: 3.5
-voie étroite: train direct, InterRegio, RegioExpress: 3
-voie normale: train régional, RER: 2.5
-voie étroite: train régional, RER: 2
-tram: 1.5
 bus, trolleybus: 1
 transport à câble: 1
-
+2
+Les arrivées du réseau nocturne à une station ou un arrêt sont pondérées par
+le facteur 0,4. *
 Art. 5a *
 Offres de bus à la demande
 1
@@ -172,15 +205,6 @@ s'effectue au prorata.
 
 Si la commune est également desservie par les transports de ligne durant la
 période d'exploitation des bus à la demande, le nombre de points d'arrêt imputés est divisé par deux.
-
-1)
-
-RSB 762.412
-
-762.415
-
-4
-
 Art. 6
 Facteur de réduction
 1
@@ -205,6 +229,10 @@ Art. 8 *
 
 …
 
+5
+
+762.415
+
 Art. 9 *
 Fixation de la clé de répartition
 1
@@ -212,7 +240,7 @@ L'Office des transports publics et de la coordination des transports calcule
 l’offre de transports publics à l’avance pour une période de deux ans. *
 2
 
-Pour ce faire, il se réfère à l’horaire annuel publié l’année précédant la période de deux ans à déterminer.
+Pour ce faire, il se réfère à l’horaire annuel publié l’année précédant la période de deux ans à déterminer. Les offres de remplacement en raison de travaux de transformation ou de rénovation ne sont pas prises en compte, l’ho raire normal s’applique. *
 Art. 10–11 *
 
 …
@@ -233,21 +261,13 @@ Pour les communes «Bus», le facteur se calcule selon la formule suivante: H/
 (ARbus × 250)
 3
 
-a
-b
-c
-
 Signification des abréviations:
+
+a
 H: nombre d'habitants
-STtrain: stations de chemin de fer imputables
-ARbus: arrêts de bus imputables
-
-5
-
-762.415
-
+b * STtrain: valeur totale des stations de chemin de fer imputables
+c * ARbus: valeur totale des arrêts de bus imputables
 4
-
 Sont considérées comme des communes «Train» les communes qui disposent d'au moins une station de chemin de fer qui leur est imputable à moitié;
 sont considérées comme des communes «Bus» toutes les autres communes
 disposant d'arrêts de bus.
@@ -255,6 +275,10 @@ disposant d'arrêts de bus.
 
 Les terminus n'entrent pas en ligne de compte dans le calcul.
 
+5a
+
+Les arrêts du réseau nocturne qui ne sont pas desservis pendant la journée
+n’entrent pas en ligne de compte dans le calcul. *
 6
 
 Si le résultat du calcul est inférieur à 0,25, le facteur de réduction est de 0,25.
@@ -293,6 +317,25 @@ Décision
 21.12.2011
 21.12.2011
 29.10.2014
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
 
 Entrée en vigueur
 01.01.1996
@@ -317,6 +360,25 @@ Entrée en vigueur
 01.03.2012
 01.03.2012
 01.01.2015
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Elément
 
@@ -346,6 +408,25 @@ Art. 9
 Titre A1
 Art. A1-1
 Art. 9 al. 1
+Art. 3 al. 1
+Art. 3 al. 1a
+Art. 3 al. 1b
+Art. 3 al. 2
+Art. 3a
+Art. 3a al. 2
+Art. 4 al. 1
+Art. 4 al. 1a
+Art. 4 al. 3
+Art. 4 al. 3a
+Art. 4 al. 4
+Art. 4 al. 6
+Art. 5 al. 1, a
+Art. 5 al. 1, c
+Art. 5 al. 1, e
+Art. 5 al. 1, g
+Art. 5 al. 2
+Art. 9 al. 2
+Art. A1-1 al. 3, b
 
 première version
 modifié
@@ -368,6 +449,25 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 
 95-54
@@ -392,10 +492,54 @@ modifié
 12-14
 12-14
 14-100
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
+21-079
 
 7
+Décision
+22.09.2021
+22.09.2021
 
 762.415
+Entrée en vigueur
+01.11.2021
+01.11.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 3, c
+Art. A1-1 al. 5a
+
+modifié
+introduit
+
+21-079
+21-079
+
+762.415
+
+8
 
 Tableau des modifications par disposition
 Elément
@@ -407,11 +551,28 @@ Préambule
 Art. 1
 Art. 3
 Art. 3 al. 1
+Art. 3 al. 1
+Art. 3 al. 1a
+Art. 3 al. 1b
+Art. 3 al. 2
 Art. 3 al. 2
 Art. 3a
+Art. 3a
+Art. 3a al. 2
 Art. 4
+Art. 4 al. 1
+Art. 4 al. 1a
+Art. 4 al. 3
+Art. 4 al. 3a
+Art. 4 al. 4
+Art. 4 al. 6
 Art. 4 al. 6
 Art. 5
+Art. 5 al. 1, a
+Art. 5 al. 1, c
+Art. 5 al. 1, e
+Art. 5 al. 1, g
+Art. 5 al. 2
 Art. 5a
 Art. 6 al. 3
 Titre 3
@@ -420,21 +581,40 @@ Titre 4
 Art. 8
 Art. 9
 Art. 9 al. 1
+Art. 9 al. 2
 Art. 10
 Art. 11
 Titre A1
 Art. A1-1
+Art. A1-1 al. 3, b
 
 23.08.1995
 24.10.2001
 22.08.2001
 21.12.2011
 21.12.2011
+22.09.2021
+22.09.2021
+22.09.2021
 10.09.1997
+22.09.2021
 21.12.2011
+22.09.2021
+22.09.2021
 21.12.2011
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
 10.09.1997
+22.09.2021
 21.12.2011
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
+22.09.2021
 24.10.2001
 21.12.2011
 22.08.2001
@@ -443,10 +623,12 @@ Art. A1-1
 22.08.2001
 21.12.2011
 29.10.2014
+22.09.2021
 22.08.2001
 22.08.2001
 21.12.2011
 21.12.2011
+22.09.2021
 
 Entrée en vigueur
 01.01.1996
@@ -454,11 +636,28 @@ Entrée en vigueur
 01.01.2002
 01.03.2012
 01.03.2012
+01.11.2021
+01.11.2021
+01.11.2021
 01.11.1997
+01.11.2021
 01.03.2012
+01.11.2021
+01.11.2021
 01.03.2012
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.11.1997
+01.11.2021
 01.03.2012
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.01.2002
 01.03.2012
 01.01.2002
@@ -467,10 +666,12 @@ Entrée en vigueur
 01.01.2002
 01.03.2012
 01.01.2015
+01.11.2021
 01.01.2002
 01.01.2002
 01.03.2012
 01.03.2012
+01.11.2021
 
 Modification
 
@@ -483,32 +684,68 @@ titre modifié
 modifié
 modifié
 introduit
+introduit
+modifié
+modifié
+introduit
+titre modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 introduit
 introduit
+introduit
 abrogé
 abrogé
 abrogé
 abrogé
 modifié
 modifié
+modifié
 abrogé
 abrogé
 introduit
 introduit
+modifié
 
 95-54
 01-74
 01-60
 12-14
 12-14
+21-079
+21-079
+21-079
 97-74
+21-079
 12-14
+21-079
+21-079
 12-14
+21-079
+21-079
+21-079
+21-079
+21-079
 97-74
+21-079
 12-14
+21-079
+21-079
+21-079
+21-079
+21-079
 01-74
 12-14
 01-60
@@ -517,7 +754,37 @@ introduit
 01-60
 12-14
 14-100
+21-079
 01-60
 01-60
 12-14
 12-14
+21-079
+
+9
+
+762.415
+
+Elément
+
+Décision
+
+Art. A1-1 al. 3, c
+Art. A1-1 al. 5a
+
+22.09.2021
+22.09.2021
+
+Entrée en vigueur
+01.11.2021
+01.11.2021
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+
+21-079
+21-079
