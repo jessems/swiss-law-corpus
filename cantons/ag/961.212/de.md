@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207334/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 1. Juli 2021)
+Vom 15. April 2020 (Stand 1. November 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung, Art. 6 Abs. 1 der Verordnung über
@@ -117,8 +117,7 @@ Rahmen der Liquiditätsplanung angerechnet, wobei gesamthaft die Höchstgrenzen
 gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden
 dürfen. *
 3 Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. *
-3bis
-Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
+3bis Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
 im vereinfachten Verfahren ohne Einzelfallprüfung nicht rückzahlbare Beiträge in der
 Höhe von 10 % des Umsatzes, maximal Fr. 20'000.–, ausgerichtet werden. Bereits
 gewährte nicht rückzahlbare Beiträge gemäss den §§ 7b–7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden dürfen. *
@@ -150,8 +149,8 @@ Dienstes des Kantons Aargau vom 18. Dezember 2020 schliessen mussten.
 gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden
 haben und Sitz im Kanton Aargau haben. Pro Unternehmen kann ein Gesuch für alle
 betroffenen Betriebsteile eingereicht werden. *
-4 Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt pro Monat maximal Fr.
-50'000.–. Im Zusammenhang mit besonderen Aufwandpositionen kann das Departement Volkswirtschaft und Inneres (DVI) den Fixkostenansatz erhöhen. *
+4 Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt pro Monat maximal
+Fr. 50'000.–. Im Zusammenhang mit besonderen Aufwandpositionen kann das Departement Volkswirtschaft und Inneres (DVI) den Fixkostenansatz erhöhen. *
 
 4
 
@@ -245,7 +244,7 @@ zwischen 25 % und 40 % können eine Härtefallmassnahme gemäss § 7a beantragen
 wenn sie nicht behördlich geschlossen sind.
 3 Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. *
 § 7f * Unternehmen mit klar abgrenzbaren Tätigkeitsbereichen
-1 Die Berücksichtigung einer Spartenrechnung gemäss Art. 2a Covid-19-Härtefallverordnung kann für die Härtefallmassnahmen gemäss den §§ 7d und 7f beantragt werden. Voraussetzung ist ein Gesamtumsatz im Durchschnitt der Jahre 2018 und 2019
+1 Die Berücksichtigung einer Spartenrechnung gemäss Art. 2a Covid-19-Härtefallverordnung kann für die Härtefallmassnahmen gemäss den §§ 7d und 7e beantragt werden. Voraussetzung ist ein Gesamtumsatz im Durchschnitt der Jahre 2018 und 2019
 von mindestens Fr. 200'000.–. *
 2 Der Nachweis der Spartenrechnung ist mittels den Jahresabschlüssen oder der spartenweise geführten Buchhaltung der Jahre 2018 bis 2020 zu erbringen.
 
@@ -270,7 +269,25 @@ das Unternehmen darf zwischen dem Gründungszeitpunkt und dem 31. Dezember 2020 
 2 Für die Berechnung der Gewinnbeteiligung massgeblich ist der steuerbare Jahresgewinn 2021 vor Verlustrechnung gemäss den Artikeln 58–67 DBG. Vom steuerbaren
 Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener
 steuerlich massgeblicher Verlust.
+§ 7i * Verwendung der Zusatzbeiträge des Bundes (Bundesratsreserve)
+1 Die Bundesratsreserve gemäss Art. 15 Covid-19-Härtefallverordnung wird wie folgt
+verwendet:
+a)
+Bereich Kultur und Sport: Hat ein Unternehmen bereits eine branchenspezifische Covid-19-Finanzhilfe in den Bereichen Kultur oder Sport erhalten, und ist
+diese geringer ausgefallen als eine Härtefallhilfe gemäss Covid-19-Härtefallverordnung, wird der Differenzbetrag ausbezahlt.
+b)
+Unternehmen mit einem Umsatzrückgang von mehr als 70 %: Hat ein Unternehmen im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und
+2019 einen Umsatzrückgang von mehr als 70 % erlitten, wird der Differenzbetrag zwischen den ungedeckten Fixkosten aufgrund des Umsatzrückgangs und
+dem aufgrund der Obergrenze von Art. 8a Abs. 2 beziehungsweise 8c Abs. 2
+lit. a Covid-19-Härtefallverordnung tatsächlich ausbezahlten, tieferen Unterstützungsbeitrags ausbezahlt.
 
+1)
+
+8
+
+SR 642.11
+
+961.212
 2.5 Vollzug
 § 8
 Aufgabenübertragung an die Hightech Zentrum Aargau AG
@@ -282,14 +299,6 @@ Gesuchsbearbeitung beiziehen.
 Härtefälle gemäss den §§ 7a–7d Antrag an das DVI. *
 4 Der Kanton übernimmt die Verwaltungskosten, die der Hightech Zentrum Aargau
 AG durch die Aufgabenerfüllung entstehen. Massgeblich ist der zwischen der Hightech Zentrum Aargau AG und dem Kanton geschlossene Vertrag.
-
-1)
-
-8
-
-SR 642.11
-
-961.212
 § 9
 Abwicklungsgesellschaft
 1 Zum Vollzug der Kreditausfallgarantien gemäss § 7a zieht der Kanton eine private
@@ -313,6 +322,10 @@ gemäss § 7a. *
 3 Sie berichten der Abwicklungsgesellschaft periodisch über Amortisations- und
 Zinszahlungsrückstände der gemäss § 7a gewährten Kredite. *
 4 Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen Kreditausfallgarantievertrag.
+
+9
+
+961.212
 § 11
 Aufgaben der Departemente DVI und DFR
 1 Das DVI entscheidet über die Anträge der Hightech Zentrum Aargau AG betreffend
@@ -322,11 +335,8 @@ zur Zahlung zugunsten des unterstützten Unternehmens an. *
 Regierungsrat.
 3 Das DVI widerruft die Entscheide betreffend Sofortzahlungen und Leistungen für
 Härtefälle, wenn im Rahmen der Selbstdeklaration falsche Angaben gemacht wurden.
-4 Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderlichen Zahlungen vor.
-
-9
-
-961.212
+4
+Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderlichen Zahlungen vor.
 § 12
 Entbindung von Geheimhaltungsvorschriften und Datenschutz
 1 Damit die Angaben der Gesuche um finanzielle Unterstützung überprüft werden
@@ -349,7 +359,13 @@ Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10 der Ve
 
 3bis. … *
 § 13a * …
+1)
 
+10
+
+SR 442.15
+
+961.212
 3ter. Entschädigungen im freiwilligen Schulsport *
 § 13b * Gewährung von Entschädigungen im freiwilligen Schulsport
 1 Der Kanton richtet allen Leiterinnen und Leitern von bewilligten Schulsportkursen,
@@ -360,13 +376,6 @@ mit 60-minütigen Lektionen beziehungsweise von pauschal Fr. 945.– pro Kurs mi
 2 Die Auszahlungen der Entschädigungen erfolgen nach Abschluss des Angebots über
 den J+S-Schulcoach durch den Kanton.
 
-1)
-
-10
-
-SR 442.15
-
-961.212
 3quater. Solidarbürgschaften im Sport *
 § 13c * Solidarbürgschaften im Sport
 1 Das BKS kann gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen
@@ -389,12 +398,6 @@ anrechenbaren Reserven und eines angemessenen erwarteten Gewinns der nächsten
 Jahre.
 4 Das DVI entscheidet über die Gesuche.
 
-3sexies. Unterstützung von Veranstaltungsunternehmen *
-§ 13e * Schutzschirm
-1 Der Kanton unterstützt Veranstaltungsunternehmen, welche die Anforderungen gemäss der Covid-19-Verordnung Publikumsanlässe erfüllen, in den von der genannten
-Verordnung bezeichneten Fällen und unter den dort geregelten Voraussetzungen mit
-der Übernahme von ungedeckten Kosten im Rahmen des dort festgelegten Kostendachs.
-
 1)
 
 SR 415.022
@@ -402,9 +405,12 @@ SR 415.022
 11
 
 961.212
-2 Gesuche für eine Defizitgarantie sind beim BKS einzureichen. Es entscheidet dar-
-
-über im Anschluss an die epidemienrechtliche Bewilligung der Veranstaltung durch
+3sexies. Unterstützung von Veranstaltungsunternehmen *
+§ 13e * Schutzschirm
+1 Der Kanton unterstützt Veranstaltungsunternehmen, welche die Anforderungen gemäss der Covid-19-Verordnung Publikumsanlässe erfüllen, in den von der genannten
+Verordnung bezeichneten Fällen und unter den dort geregelten Voraussetzungen mit
+der Übernahme von ungedeckten Kosten im Rahmen des dort festgelegten Kostendachs.
+2 Gesuche für eine Defizitgarantie sind beim BKS einzureichen. Es entscheidet darüber im Anschluss an die epidemienrechtliche Bewilligung der Veranstaltung durch
 die Kantonsärztin oder den Kantonsarzt.
 
 4. Schlussbestimmungen
@@ -1107,18 +1113,28 @@ AGS 2021/03-01
 961.212
 Beschluss
 30.06.2021
+27.10.2021
+27.10.2021
 
 Inkrafttreten
 01.07.2021
+01.11.2021
+01.11.2021
 
 Element
 § 7h
+§ 7f Abs. 1
+§ 7i
 
 Änderung
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
 2021/08-02
+2021/13-01
+2021/13-01
 
 15
 
@@ -1487,9 +1503,11 @@ Element
 § 7e Abs. 3
 § 7f
 § 7f Abs. 1
+§ 7f Abs. 1
 § 7f Abs. 3
 § 7g
 § 7h
+§ 7i
 § 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1
@@ -1523,8 +1541,6 @@ Titel 3quater.
 Titel 3quinquies.
 § 13d
 Titel 3sexies.
-§ 13e
-Anhang 01
 
 Beschluss
 24.03.2021
@@ -1556,9 +1572,11 @@ Beschluss
 30.06.2021
 28.04.2021
 30.06.2021
+27.10.2021
 30.06.2021
 28.04.2021
 30.06.2021
+27.10.2021
 16.12.2020
 20.01.2021
 24.03.2021
@@ -1592,8 +1610,6 @@ Beschluss
 16.12.2020
 16.12.2020
 26.05.2021
-26.05.2021
-06.05.2020
 
 Inkrafttreten
 01.04.2021
@@ -1625,9 +1641,11 @@ Inkrafttreten
 01.07.2021
 01.05.2021
 01.07.2021
+01.11.2021
 01.07.2021
 01.05.2021
 01.07.2021
+01.11.2021
 01.12.2020
 14.01.2021
 01.04.2021
@@ -1661,8 +1679,6 @@ Inkrafttreten
 01.12.2020
 01.12.2020
 01.06.2021
-01.06.2021
-11.05.2020
 
 Änderung
 geändert
@@ -1694,6 +1710,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1730,8 +1748,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
 
 AGS Fundstelle
 AGS 2021/03-01
@@ -1763,9 +1779,11 @@ AGS 2021/03-01
 2021/08-02
 2021/05-01
 2021/08-02
+2021/13-01
 2021/08-02
 2021/05-01
 2021/08-02
+2021/13-01
 2020/15-26
 AGS 2021/01-01
 AGS 2021/03-01
@@ -1799,25 +1817,33 @@ AGS 2021/03-01
 2020/15-26
 2020/15-26
 2021/06-01
-2021/06-01
-2020/7-01
 
 17
 
 961.212
 Element
+§ 13e
+Anhang 01
 Anhang 01
 
 18
 
 Beschluss
+26.05.2021
+06.05.2020
 16.12.2020
 
 Inkrafttreten
+01.06.2021
+11.05.2020
 01.12.2020
 
 Änderung
+eingefügt
+eingefügt
 aufgehoben
 
 AGS Fundstelle
+2021/06-01
+2020/7-01
 2020/15-26
