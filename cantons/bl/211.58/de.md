@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.58"
 title: "Kantonale Verordnung über Geoinformation"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208247/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/213950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 211.58
 
 Kantonale Verordnung über Geoinformation * (KGeoIV)
-Vom 17. Juni 2008 (Stand 1. September 2021)
+Vom 17. Juni 2008 (Stand 1. November 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -151,9 +151,8 @@ plant und koordiniert den Auf- und Ausbau des kantonalen GIS;
 b.
 verwaltet die Geobasisdaten und Geoinformationen in der kantonalen
 Geodatenbank;
-c.
-sorgt für den Betrieb, die Pflege und die Weiterentwicklung der kantonalen Geodatenbank, der kantonalen Gebäudedatenbank, des kantonalen
-Geoportals, der Geodienste und Geoapplikationen;
+c. * sorgt für den Betrieb, die Pflege und die Weiterentwicklung der kantonalen Geodatenbank, des kantonalen Geoportals, der Geodienste und
+Geoapplikationen;
 d.
 stellt die technische Infrastruktur im Bereich GIS bereit;
 e.
@@ -440,7 +439,8 @@ c.
 d.
 Geodienst für die Darstellung von Geobasisdaten als Bilddaten in anderen Informatiksystemen (Web Map Service).
 2
-Für die Nachführung der Gebäudedatenbank durch die Gemeinden oder beauftragte Dritte bietet die GIS-Fachstelle besondere Geodienste an.
+Für die Nachführung des kantonalen Gebäude- und Wohnungsregisters
+(«kGWR») durch die Gemeinden oder beauftragte Dritte bietet die GIS-Fachstelle besondere Geodienste an. *
 3
 Weitere Geodienste können vom Kanton nach Bedarf angeboten werden.
 § 25
@@ -474,7 +474,6 @@ der Regel die zuständige Nachführungsgeometerin oder der Nachführungsgeometer
 Voraussetzungen für eine Datenabgabe
 1
 Voraussetzung für eine Datenabgabe bildet das Akzeptieren der Nutzungsbedingungen durch die Datenbezügerin oder den Datenbezüger.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0694
@@ -513,8 +512,8 @@ Kostenträger der Basisinfrastruktur
 1
 Das Amt für Geoinformation trägt vollumfänglich die Kosten der Basisinfrastruktur des kantonalen GIS. *
 2
-Zur Basisinfrastruktur zählen die kantonale Geodatenbank, die Gebäudedatenbank, das kantonale Geoportal, die grundlegenden Geodienste und
-Geoapplikationen einschliesslich ihrer technischen Infrastruktur.
+Zur Basisinfrastruktur zählen die kantonale Geodatenbank, das kantonale
+Geoportal, die grundlegenden Geodienste und Geoapplikationen einschliesslich ihrer technischen Infrastruktur. *
 3
 Das Amt für Geoinformation trägt die Lizenzgebühren für die Nutzung von
 Georeferenzdaten von Dritten, die von verwaltungsweitem Interesse sind. *
@@ -651,19 +650,9 @@ GS 37.3
 
 01.04.2010
 
-§ 19 Abs. 3
+§ 6 Abs. 1
 
-eingefügt
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 19 Abs. 3
-
-eingefügt
+geändert
 
 GS 37.3
 
@@ -714,6 +703,46 @@ GS 37.3
 § 19 Abs. 3
 
 eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 19 Abs. 3
+
+eingefügt
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 27 Abs. 2
+
+geändert
 
 GS 37.3
 
@@ -861,19 +890,9 @@ GS 37.3
 
 01.04.2010
 
-§ 32 Abs. 1
+§ 28
 
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 1
-
-geändert
+totalrevidiert
 
 GS 37.3
 
@@ -922,26 +941,6 @@ GS 37.3
 01.04.2010
 
 § 32 Abs. 1
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
-
-geändert
-
-GS 37.3
-
-12.01.2010
-
-01.04.2010
-
-§ 32 Abs. 3
 
 geändert
 
@@ -968,6 +967,66 @@ Publiziert mit
 
 01.04.2010
 
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 1
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
 § 32 Abs. 3
 
 geändert
@@ -1009,6 +1068,16 @@ GS 37.3
 01.04.2010
 
 § 32 Abs. 3
+
+geändert
+
+GS 37.3
+
+12.01.2010
+
+01.04.2010
+
+§ 33 Abs. 1
 
 geändert
 
@@ -1253,6 +1322,46 @@ Anhang 2
 Inhalt geändert
 
 GS 2021.071
+
+26.10.2021
+
+01.11.2021
+
+§ 7 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.089
+
+26.10.2021
+
+01.11.2021
+
+§ 24 Abs. 2
+
+geändert
+
+GS 2021.089
+
+26.10.2021
+
+01.11.2021
+
+§ 32 Abs. 2
+
+geändert
+
+GS 2021.089
+
+26.10.2021
+
+01.11.2021
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2021.089
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1413,6 +1522,16 @@ geändert
 
 GS 37.3
 
+§ 6 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
 § 6a
 
 06.06.2017
@@ -1422,6 +1541,16 @@ GS 37.3
 eingefügt
 
 GS 2017.032
+
+§ 7 Abs. 1, lit. c.
+
+26.10.2021
+
+01.11.2021
+
+geändert
+
+GS 2021.089
 
 § 8 Abs. 1
 
@@ -1533,6 +1662,26 @@ eingefügt
 
 GS 37.3
 
+§ 19 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+eingefügt
+
+GS 37.3
+
+§ 24 Abs. 2
+
+26.10.2021
+
+01.11.2021
+
+geändert
+
+GS 2021.089
+
 § 27 Abs. 2
 
 12.01.2010
@@ -1603,53 +1752,13 @@ geändert
 
 GS 37.3
 
-§ 28
+§ 27 Abs. 2
 
 12.01.2010
 
 01.04.2010
 
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
-
-GS 37.3
-
-§ 28
-
-12.01.2010
-
-01.04.2010
-
-totalrevidiert
+geändert
 
 GS 37.3
 
@@ -1690,13 +1799,63 @@ totalrevidiert
 
 GS 37.3
 
-§ 32 Abs. 1
+§ 28
 
 12.01.2010
 
 01.04.2010
 
-geändert
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
+
+GS 37.3
+
+§ 28
+
+12.01.2010
+
+01.04.2010
+
+totalrevidiert
 
 GS 37.3
 
@@ -1760,6 +1919,36 @@ geändert
 
 GS 37.3
 
+§ 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 1
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 2
+
+26.10.2021
+
+01.11.2021
+
+geändert
+
+GS 2021.089
+
 § 32 Abs. 3
 
 12.01.2010
@@ -1821,6 +2010,26 @@ geändert
 GS 37.3
 
 § 32 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 32 Abs. 3
+
+12.01.2010
+
+01.04.2010
+
+geändert
+
+GS 37.3
+
+§ 33 Abs. 1
 
 12.01.2010
 
@@ -1959,6 +2168,16 @@ Anhang 2
 Inhalt geändert
 
 GS 2021.071
+
+Anhang 2
+
+26.10.2021
+
+01.11.2021
+
+Inhalt geändert
+
+GS 2021.089
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3761,6 +3980,9 @@ Katalog der Geobasisdaten BL nach Bundesrecht
 
 Seite 8
 
+SGS 211.58 - Anhang 1
+Stand 01.09.2021
+
 Anhang 2 - Katalog der Geobasisdaten nach kantonalem Recht
 ID
 
@@ -3839,15 +4061,28 @@ SGS 197 § Art.1 Abs. 3,4
 
 11-BL
 
+12-BL
+
 Plan für das Grundbuch (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
 Fixpunkte LFP3, HFP3 (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
+Bodenbedeckung (amtliche Vermessung), Erweiterungen und
+Mehranforderungen gemäss DM.01-AV-BL
+
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
-SGS 211 § 171 Abs. 1 lit. a
+SGS 211 § 171 Abs. 1 Bst. a
+[AGI]
+
+Gemeinden
+
+X
+
+A
+
 [AGI]
 
 Gemeinden
@@ -3865,11 +4100,15 @@ X
 A
 
 SGS 211.53 § 1
-SGS 211 § 171 Abs. 1 lit. a
+SGS 211 § 171 Abs. 1 Bst. a
+SGS 211.53 § 6, § 27 Abs. 2
+SGS 211 § 171 Abs. 1 Bst. a, c
 SGS 211.53 § 6, § 27 Abs. 2
 
 Seite 1
 
+SGS 211.58 - Anhang 1
+Stand 01.09.2021
 ID
 
 Bezeichnung
@@ -3881,9 +4120,6 @@ Rechtsgrundlagen
 [4] Kanton
 
 [1]
-
-12-BL
-
 13-BL
 
 14-BL
@@ -3897,9 +4133,6 @@ Rechtsgrundlagen
 18-BL
 
 [2]
-Bodenbedeckung (amtliche Vermessung), Erweiterungen und
-Mehranforderungen gemäss DM.01-AV-BL
-
 Einzelobjekte (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
@@ -3918,7 +4151,7 @@ Mehranforderungen gemäss DM.01-AV-BL
 Wegrechte (amtliche Vermessung), Erweiterungen und
 Mehranforderungen gemäss DM.01-AV-BL
 
-Katalog der Geobasisdaten BL nach Kantonsrecht
+19-BL Bergbau-Regale
 
 Zuständige Stellen
 (GeoIG Art. 8 Abs. 1)
@@ -3987,33 +4220,40 @@ A
 
 Gemeinden
 
-X
-
-A
-
-[AGI]
-
-Gemeinden
-
-SGS 211 § 171 Abs. 1 lit. a, c
+SGS 211 § 171 Abs. 1 Bst. a, c
 SGS 211.53 § 6, § 27 Abs. 2
-SGS 211 § 171 Abs. 1 lit. a, c
-SGS 211.53 § 6, § 27 Abs. 2
-SGS 211 § 171 Abs. 1 lit. a
+SGS 211 § 171 Abs. 1 Bst. a
 SGS 145.91 §§ 15-17
-SGS 211 § 171 Abs. 1 lit. a
+SGS 211 § 171 Abs. 1 Bst. a
 SGS 211.53 § 6, § 27 Abs. 2
-SGS 211 § 171 Abs. 1 lit. a
+SGS 211 § 171 Abs. 1 Bst. a
 SGS 145.91 §§ 8-14
-SGS 211 § 171 Abs. 1 lit. a
+SGS 211 § 171 Abs. 1 Bst. a
 SGS 211.53 § 6, § 27 Abs. 2
-SGS 211 §§ 161, 171 Abs. 1 lit. a
+SGS 211 §§ 161, 171 Abs. 1 Bst. a
 A
 
-SGS 211.53 § 6 Abs. 1 lit. a, § 27 Abs. 2
+SGS 211.53 § 6 Abs. 1 Bst. a, § 27 Abs. 2
+SGS 381 § 3 Abs. 1
+
+FKD
+
+A
+
+FKD
+
+A
+
+SGS 381.2 § 2
+20-BL Konzessionsgebiet Salzlager und Solen
+SGS 381.4
+
+Katalog der Geobasisdaten BL nach Kantonsrecht
 
 Seite 2
 
+SGS 211.58 - Anhang 1
+Stand 01.09.2021
 ID
 
 Bezeichnung
@@ -4028,8 +4268,6 @@ Rechtsgrundlagen
 
 [2]
 
-19-BL Bergbau-Regale
-
 Zuständige Stellen
 (GeoIG Art. 8 Abs. 1)
 
@@ -4049,25 +4287,10 @@ Zugangsberechtigung
 [8] Gemeinde
 [4]
 
-SGS 381 § 3 Abs. 1
-
 [7]
 
 [8]
 
-FKD
-
-A
-
-FKD
-
-A
-
-A
-
-SGS 381.2 § 2
-20-BL Konzessionsgebiet Salzlager und Solen
-SGS 381.4
 21-BL Kantonale Spezialrichtpläne
 
 SGS 400 § 10
@@ -4076,7 +4299,7 @@ ARP
 
 22-BL Kantonale Baulinien
 
-SGS 400 § 12 Abs. 2 lit. b-d
+SGS 400 § 12 Abs. 2 Bst. b-d
 
 TBA
 
@@ -4124,6 +4347,7 @@ X
 
 A
 
+A
 X
 
 A
@@ -4152,10 +4376,34 @@ TBA
 
 A
 
+TBA
+
+A
+
+TBA
+
+A
+
+TBA
+
+A
+
+SGS 430 § 18
+36-BL Versorgungsrouten
+SGS 435
+SGS 430 § 27
+37-BL Strassenkreise
+SGS 144.12 § 27 Abs. 3 Bst. c
+38-BL Gewässerinventar
+
 Katalog der Geobasisdaten BL nach Kantonsrecht
+
+SGS 445 § 9
 
 Seite 3
 
+SGS 211.58 - Anhang 1
+Stand 01.09.2021
 ID
 
 Bezeichnung
@@ -4192,29 +4440,6 @@ Zugangsberechtigung
 [7]
 
 [8]
-
-SGS 430 § 18
-36-BL Versorgungsrouten
-
-TBA
-
-A
-
-TBA
-
-A
-
-SGS 435
-SGS 430 § 27
-37-BL Strassenkreise
-SGS 144.12 § 27 Abs. 3 lit. c
-38-BL Gewässerinventar
-
-SGS 445 § 9
-
-TBA
-
-A
 
 39-BL Wasserbaukonzept
 
@@ -4254,6 +4479,14 @@ SGS 489.11
 
 [AGI]
 
+SGS 516.31 §§ 12-13
+
+LZE
+
+SGS 530 § 7
+
+[AfW]
+
 44-BL
 
 Festlegung der Weinbauproduktionsgebiete hinsichtlich der
@@ -4261,13 +4494,7 @@ Ursprungsbezeichnung
 
 46-BL Fischpachtreviere
 
-SGS 516.31 §§ 12-13
-SGS 530 § 7
-
 Gemeinden
-
-Ebenrain
-[AfW]
 
 B
 A
@@ -4277,18 +4504,59 @@ Gemeinden
 A
 
 SGS 570 § 31, 32
-AfW
-
 47-BL Forstreviere und Forstkreise
+
+AfW
 
 A
 
+AfW
+
+B
+
 SGS 570.11 § 56
+SGS 570 §§ 15, 18
+48-BL Betriebsplanung (Forstliche Planung)
+SGS 570.11 §§ 30-34
+50-BL Kaminfegekreise
+
+SGS 761.11 § 12
+
+BGV
+
+A
+
+51-BL Bodenkarte und Auswertungskarten zu Böden
+
+SGS 780 § 33
+
+LZE
+
+A
+
+52-BL Wärmeverbundkataster
+
+SGS 780.11 § 8
+
+[AUE]
+
+53-BL Industrie- und Gewerbeabwasserkataster
+
+SGS 782 § 3 Abs. 3
+
+AUE
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
+Gemeinden
+
+A
+B
+
 Seite 4
 
+SGS 211.58 - Anhang 1
+Stand 01.09.2021
 ID
 
 Bezeichnung
@@ -4326,36 +4594,6 @@ Zugangsberechtigung
 
 [8]
 
-SGS 570 §§ 15, 18
-48-BL Betriebsplanung (Forstliche Planung)
-
-AfW
-
-B
-
-A
-
-SGS 570.11 §§ 30-34
-51-BL Bodenkarte und Auswertungskarten zu Böden
-
-SGS 780 § 33
-
-Ebenrain
-
-52-BL Wärmeverbundkataster
-
-SGS 780.11 § 8
-
-[AUE]
-
-53-BL Industrie- und Gewerbeabwasserkataster
-
-SGS 782 § 3 Abs. 3
-
-AUE
-
-B
-
 54-BL Abwasserreinigungsanlagen
 
 SGS 782.11 § 4
@@ -4368,7 +4606,7 @@ A
 
 SGS 790 § 12
 
-Ebenrain
+LZE
 
 A
 
@@ -4376,7 +4614,7 @@ A
 
 SGS 790.11 §§ 2, 4 Abs. 1
 
-Ebenrain
+LZE
 
 A
 
@@ -4384,7 +4622,7 @@ A
 
 SGS 790.11 §§ 2, 4 Abs. 1
 
-Ebenrain
+LZE
 
 A
 
@@ -4397,10 +4635,6 @@ ARP
 B
 
 ARP
-
-A
-
-Gemeinden
 
 A
 
@@ -4422,47 +4656,6 @@ SGS 793 §§ 9-12
 AFK
 
 B
-
-Katalog der Geobasisdaten BL nach Kantonsrecht
-
-Seite 5
-
-ID
-
-Bezeichnung
-(GeoIG Art. 3)
-
-Rechtsgrundlagen
-(GeoIG Art. 3)
-
-[4] Kanton
-
-[1]
-
-[2]
-
-Zuständige Stellen
-(GeoIG Art. 8 Abs. 1)
-
-Georeferenzdaten
-
-OEREB
-
-Zugangsberechtigung
-
-[12]
-
-[13]
-
-[14]
-
-[7] Kanton
-[8] Gemeinde
-[4]
-
-[7]
-
-[8]
 
 62-BL Gebiet Römerstadt Augusta Raurica
 
@@ -4492,16 +4685,59 @@ AUE
 
 B
 
+StaFö
+
+A
+
 SR 814.20 Art. 22
 65-BL Tankanlagen
 SR 814.201 Art. 31, 32, 32a
 66-BL Arealentwicklung (Perimeter)
 
+Katalog der Geobasisdaten BL nach Kantonsrecht
+
 SGS 501 § 2
 
-ARP
+Seite 5
 
-A
+SGS 211.58 - Anhang 1
+Stand 01.09.2021
+ID
+
+Bezeichnung
+(GeoIG Art. 3)
+
+Rechtsgrundlagen
+(GeoIG Art. 3)
+
+[4] Kanton
+
+[1]
+
+[2]
+
+Zuständige Stellen
+(GeoIG Art. 8 Abs. 1)
+
+Georeferenzdaten
+
+OEREB
+
+Zugangsberechtigung
+
+[12]
+
+[13]
+
+[14]
+
+[7] Kanton
+[8] Gemeinde
+[4]
+
+[7]
+
+[8]
 
 67-BL Gewässerzustand
 
@@ -4513,7 +4749,7 @@ A
 
 68-BL Fahrbahnzustand Kantonsstrassen mit Fotodokumentation
 
-SGS 144.12 § 28 Abs .2 lit. d
+SGS 144.12 § 28 Abs .2 Bst. d
 
 TBA
 
@@ -4527,13 +4763,27 @@ AVS
 
 A
 
-70-BL Schutzraumkataster
-
-SGS 731.11 § 27a
-
-AMB
-B
 STA
+
+A
+
+STA
+
+B
+
+70-BL
+
+Kantonales Gebäude- und Wohnungsregister. Daten nach dem Anhang III
+der Verordnung über das kantonale Gebäude- und Wohnungsregister
+
+SGS 111 § 17f Abs. 1
+
+SGS 111.12 Anhang III
+
+Kantonales Gebäude- und Wohnungsregister. Daten nach dem Anhang IV SGS 111 § 17f Abs. 2
+71-BL a und b der Verordnung über das kantonale Gebäude- und
+Wohnungsregister
+SGS 111.12 Anhang IV
 
 Katalog der Geobasisdaten BL nach Kantonsrecht
 
