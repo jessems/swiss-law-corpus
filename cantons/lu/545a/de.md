@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2020-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/3566/show_as_json"
+version: "2021-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545a/versions/3843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern
 
-vom 24.01.2018 (Stand 01.04.2020)
+vom 24.01.2018 (Stand 01.11.2021)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -150,7 +150,9 @@ beschliesst:
 
 <sup>1</sup> Bachelor- und Masterarbeiten sind bestanden, wenn sie mindestens mit der Note 4 bewertet wurden.
 
-<sup>2</sup> Bachelor- und Masterarbeiten können höchstens einmal wiederholt werden.
+<sup>2</sup> Als ungenügend beurteilte Bachelor- und Masterarbeiten können höchstens einmal wiederholt werden. \*
+
+<sup>3</sup> Die Betreuerin bzw. der Betreuer beurteilt, ob die ungenügende Arbeit überarbeitet werden kann oder ob eine Arbeit mit einem neuen Thema zu verfassen ist. Ein ungenügender erster Versuch der Arbeit wird im Leistungsnachweis als Fehlversuch aufgeführt, die Credits werden nicht als Fehlversuch-Credits gezählt. Ausgenommen sind Fälle von Plagiat oder Ghostwriting nach § 38 Absatz 1<sup>bis</sup>. Die Abgabe der überarbeiteten beziehungsweise der neuen Arbeit erfolgt auf die nächste reguläre Frist. Eine erneut ungenügende Beurteilung hat das endgültige Nichtbestehen der Bachelor- beziehungsweise der Masterarbeit und den Studienausschluss zur Folge (vgl. § 35 Abs. 2). \*
 
 ###### § 18 Detailregelungen
 
@@ -181,7 +183,7 @@ beschliesst:
 
 - a. Vorlesung (3 Credits),
 - b. Vorlesung mit Übung (6 Credits),
-- c. \* Seminarveranstaltungen (3-4,5 Credits).
+- c. \* Seminarveranstaltungen (3-6 Credits).
 
 <sup>3</sup> Für die obligatorische schriftliche Semesterarbeit im Bachelorstudium werden 10 Credits vergeben, die Bachelorarbeit umfasst 20 Credits, die Masterarbeit 18 Credits.
 
@@ -304,11 +306,13 @@ beschliesst:
 
 <sup>1</sup> Zur Annahme einer schriftlichen Arbeit muss mindestens die Note 4 erzielt werden.
 
-<sup>2</sup> Eine als ungenügend beurteilte schriftliche Arbeit kann innerhalb von drei Monaten nach Notenbekanntgabe überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt und zählt als Fehlversuch. Es ist eine Arbeit mit einem neuen Thema zu verfassen. Abschlussarbeiten unterliegen einer eigenen Regelung.
+<sup>2</sup> Eine als ungenügend beurteilte schriftliche Arbeit kann innerhalb von drei Monaten nach Notenbekanntgabe überarbeitet und erneut eingereicht werden. Ausgenommen sind Fälle von Plagiat oder Ghostwriting gemäss § 38 Absatz 1<sup>bis</sup>. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt und zählt als Fehlversuch. Es ist eine Arbeit mit einem neuen Thema zu verfassen. Abschlussarbeiten unterliegen einer eigenen Regelung (vgl. § 17). \*
 
 ###### § 38 Plagiate und Ghostwriting
 
 <sup>1</sup> Wird eine Studienleistung nicht in allen Teilen selbstständig erbracht, oder werden verwendete kreative Leistungen Dritter nicht oder nicht ausreichend kenntlich gemacht, wird sie als nicht bestanden und mit der Note 1 bewertet.
+
+<sup>1<sup>bis</sup></sup> Liegt bei einer schriftlichen Arbeit ein Plagiat oder Ghostwriting vor, zählt die Arbeit direkt als Fehlversuch und die Credits werden als Fehlversuch-Credits verbucht. \*
 
 <sup>2</sup> Bei wiederholter Unkorrektheit oder schwerer Zuwiderhandlung wird die Kandidatin oder der Kandidat von der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig ausgeschlossen.
 
@@ -328,6 +332,8 @@ beschliesst:
 
 <sup>2</sup> Sind extern erbrachte Studienleistungen anzurechnen, legt die bzw. der Studiendelegierte die Zusammensetzung der Gesamtnote fest.
 
+<sup>3</sup> Während des Masterstudiums absolvierte, benotete Auflagen fliessen in die Berechnung der Gesamtnote des Masterstudiums ein. Studienleistungen aus der Mastervorbereitungsstufe (Zulassung zum Master mit Bedingungen) werden bei der Berechnung der Gesamtnote nicht berücksichtigt. \*
+
 ###### § 41 Prädikate
 
 <sup>1</sup> Den Noten werden folgende Prädikate zugeordnet:
@@ -346,13 +352,13 @@ beschliesst:
 
 <sup>3</sup> Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu erzielten Einzelbewertungen der Studienleistungen.
 
-###### § 43 Abschlusszeugnisse und Zeugniszusatz
+###### § 43 Abschlusszeugnis \*
 
 <sup>1</sup> Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen Abschluss eines Nebenfachs an der Fakultät ein Abschlusszeugnis.
 
 <sup>2</sup> Das Abschlusszeugnis enthält die Bezeichnung des Faches und die Gesamtnote und wird von der Dekanin oder dem Dekan unterzeichnet.
 
-<sup>3</sup> Mit dem Abschlusszeugnis erhält die Absolventin oder der Absolvent einen Zeugniszusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu erzielten Einzelbewertungen der Studienleistungen.
+<sup>3</sup> … \*
 
 # 10 Schlussbestimmungen
 
@@ -392,7 +398,10 @@ G 2018-011
 | § 14 Abs. 6 | 19.12.2018 | 01.01.2019 | eingefügt | G 2018-106 |
 | § 15 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 15 Abs. 2 | 19.12.2018 | 01.01.2019 | aufgehoben | G 2018-106 |
+| § 17 Abs. 2 | 20.10.2021 | 01.11.2021 | geändert | G 2021-076 |
+| § 17 Abs. 3 | 20.10.2021 | 01.11.2021 | eingefügt | G 2021-076 |
 | § 21 Abs. 2, c. | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 21 Abs. 2, c. | 20.10.2021 | 01.11.2021 | geändert | G 2021-076 |
 | § 22 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 22 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 25 Abs. 5 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
@@ -402,7 +411,12 @@ G 2018-011
 | § 30 Abs. 2 | 25.03.2020 | 01.04.2020 | geändert | G 2020-025 |
 | § 31 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
 | § 32 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 37 Abs. 2 | 20.10.2021 | 01.11.2021 | geändert | G 2021-076 |
+| § 38 Abs. 1<sup>bis</sup> | 20.10.2021 | 01.11.2021 | eingefügt | G 2021-076 |
 | § 39 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | G 2018-106 |
+| § 40 Abs. 3 | 20.10.2021 | 01.11.2021 | eingefügt | G 2021-076 |
+| § 43 | 20.10.2021 | 01.11.2021 | Titel geändert | G 2021-076 |
+| § 43 Abs. 3 | 20.10.2021 | 01.11.2021 | aufgehoben | G 2021-076 |
 | § 48 | 19.12.2018 | 01.01.2019 | aufgehoben | G 2018-106 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -431,6 +445,14 @@ G 2018-011
 | 25.03.2020 | 01.04.2020 | § 25 Abs. 5 | geändert | G 2020-025 |
 | 25.03.2020 | 01.04.2020 | § 29 Abs. 2 | geändert | G 2020-025 |
 | 25.03.2020 | 01.04.2020 | § 30 Abs. 2 | geändert | G 2020-025 |
+| 20.10.2021 | 01.11.2021 | § 17 Abs. 2 | geändert | G 2021-076 |
+| 20.10.2021 | 01.11.2021 | § 17 Abs. 3 | eingefügt | G 2021-076 |
+| 20.10.2021 | 01.11.2021 | § 21 Abs. 2, c. | geändert | G 2021-076 |
+| 20.10.2021 | 01.11.2021 | § 37 Abs. 2 | geändert | G 2021-076 |
+| 20.10.2021 | 01.11.2021 | § 38 Abs. 1<sup>bis</sup> | eingefügt | G 2021-076 |
+| 20.10.2021 | 01.11.2021 | § 40 Abs. 3 | eingefügt | G 2021-076 |
+| 20.10.2021 | 01.11.2021 | § 43 | Titel geändert | G 2021-076 |
+| 20.10.2021 | 01.11.2021 | § 43 Abs. 3 | aufgehoben | G 2021-076 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 545
