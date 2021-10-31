@@ -4,8 +4,8 @@ sr: "811.113.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/832"
 title: "Ordinanza del 26 novembre 2008 concernente gli esami federali per le professioni mediche (Ordinanza sugli esami LPMed)"
 lang: "it"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20200528/it/xml/fedlex-data-admin-ch-eli-cc-2008-832-20200528-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2008-832-20211101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente gli esami federali per le professioni<br>mediche
 
 (Ordinanza sugli esami LPMed)
 
-del 26 novembre 2008 (Stato 28 maggio 2020)
+del 26 novembre 2008 (Stato 1° novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -63,28 +63,7 @@ Il contenuto dell’esame federale si fonda sugli obiettivi formativi generali e
 
 ###### Art. 4[^12]
 
-###### Art. 4a[^13] Provvedimenti concernenti l’esame federale di medicina umana 2020 in considerazione della pandemia di coronavirus
-
-<sup>1</sup>
-
-L’esame federale di medicina umana 2020 si compone di:
-
-- a. un esame scritto secondo il procedimento della scelta fra più risposte; e
-- b. la prova fornita nel quadro di un’attività pratica in un centro di perfezionamento riconosciuto dall’Istituto svizzero per la formazione medica di disporre delle attitudini e delle capacità, nonché delle modalità di comportamento e della competenza sociale necessarie all’esercizio della professione sotto vigilanza professionale (prova pratica).
-
-<sup>2</sup> Ai candidati che nel 2020 si sono iscritti alla ripetizione dell’esame pratico strutturato si applica il capoverso 1 lettera b.
-
-###### Art. 4b[^14] Prova pratica nel quadro dell’esame federale di medicina umana 2020
-
-<sup>1</sup> La persona responsabile del perfezionamento valuta il candidato secondo l’articolo 4*a* capoverso 1 lettera b per una durata di sei settimane.
-
-<sup>2</sup> I contenuti e la struttura della valutazione sono conformi alle prescrizioni di un modulo di valutazione unitario.
-
-<sup>3</sup> La persona responsabile del perfezionamento rilascia al candidato un documento con il risultato della sua valutazione inclusa la motivazione.
-
-<sup>4</sup> Consegna il documento alla commissione d’esame in medicina umana entro il 15 ottobre 2021.
-
-<sup>5</sup> La MEBEKO, sezione «Formazione», elabora il modulo di valutazione di cui al capoverso 2 su proposta della commissione d’esame.
+###### Art. 4a e 4b[^13]
 
 ###### Art. 5 Struttura e valutazione
 
@@ -94,11 +73,11 @@ L’esame federale di medicina umana 2020 si compone di:
 
 <sup>3</sup> L’esame federale è superato se ogni prova è stata valutata con la menzione «superato».
 
-<sup>4</sup> Nell’ambito di una singola prova, le prestazioni fornite nelle prove parziali possono compensarsi reciprocamente.[^15]
+<sup>4</sup> Nell’ambito di una singola prova, le prestazioni fornite nelle prove parziali possono compensarsi reciprocamente.[^14]
 
-<sup>5</sup> ...[^16]
+<sup>5</sup> ...[^15]
 
-###### Art. 5a[^17] Disposizioni e direttive della Commissione delle professioni mediche
+###### Art. 5a[^16] Disposizioni e direttive della Commissione delle professioni mediche
 
 Per ciascuna professione medica universitaria la MEBEKO, sezione «Formazione», emana su proposta della corrispondente commissione d’esame:
 
@@ -134,11 +113,11 @@ Le commissioni d’esame hanno i seguenti compiti:
 
 - a. elaborano, all’indirizzo della MEBEKO, sezione «Formazione», una proposta riguardante il contenuto, la forma, la data e la valutazione dell’esame federale;
 - b. preparano l’esame federale in collaborazione con la MEBEKO, sezione «Formazione»;
-- c.[^18] designano le persone che garantiscono lo svolgimento dell’esame federale nelle sedi d’esame (responsabili di sede);
-- d.[^19] propongono alla MEBEKO, sezione «Formazione», misure di adeguamento secondo l’articolo 12*a* capoverso 2;
+- c.[^17] designano le persone che garantiscono lo svolgimento dell’esame federale nelle sedi d’esame (responsabili di sede);
+- d.[^18] propongono alla MEBEKO, sezione «Formazione», misure di adeguamento secondo l’articolo 12*a* capoverso 2;
 - e. propongono alla MEBEKO, sezione «Formazione», direttive per lo svolgimento dell’esame federale;
 - f. propongono alla MEBEKO, sezione «Formazione», i nomi di esaminatori per la nomina;
-- g.[^20] ...
+- g.[^19] ...
 
 ###### Art. 8 Presidenti delle commissioni d’esame
 
@@ -150,7 +129,7 @@ I presidenti delle commissioni d’esame hanno i seguenti compiti:
 - b. presentano in tempo utile alla MEBEKO, sezione «Formazione», le proposte delle commissioni d’esame conformemente alla presente ordinanza;
 - c. controllano i lavori preparatori per gli esami federali in collaborazione con il segretariato della MEBEKO, sezione «Formazione»;
 - d. istruiscono i responsabili di sede in merito ai loro compiti;
-- [tab] e. e f.[^21]...
+- [tab] e. e f.[^20]...
 - g. comunicano i risultati degli esami federali.
 
 <sup>2</sup> Il presidente della commissione d’esame designa il suo supplente.
@@ -161,7 +140,7 @@ I presidenti delle commissioni d’esame hanno i seguenti compiti:
 
 I responsabili di sede hanno i seguenti compiti:
 
-- a.[^22] organizzano, d’intesa con le istituzioni di formazione, la commissione d’esame e il segretariato della MEBEKO, sezione «Formazione», gli esami federali nella sede d’esame;
+- a.[^21] organizzano, d’intesa con le istituzioni di formazione, la commissione d’esame e il segretariato della MEBEKO, sezione «Formazione», gli esami federali nella sede d’esame;
 - b. compilano, sulla base della lista dei candidati ammessi, la convocazione all’esame e la inoltrano ai candidati e agli esaminatori;
 - c. informano gli esaminatori, i candidati e le altre persone coinvolte nell’esame federale in merito ai mezzi ausiliari ammessi durante le prove;
 - d. consigliano i candidati nelle questioni relative all’esame federale.
@@ -197,17 +176,17 @@ Possono essere autorizzati quali esaminatori:
 
 <sup>1</sup> I candidati sono tenuti a iscriversi all’esame federale presso il segretariato della sezione «Formazione» della MEBEKO entro la data ufficiale di chiusura delle iscrizioni.
 
-<sup>2</sup> Prima dell’inizio di ogni anno accademico, la MEBEKO, sezione «Formazione», pubblica la data di chiusura delle iscrizioni in Internet.[^23]
+<sup>2</sup> Prima dell’inizio di ogni anno accademico, la MEBEKO, sezione «Formazione», pubblica la data di chiusura delle iscrizioni in Internet.[^22]
 
-<sup>3</sup> La MEBEKO, sezione «Formazione», può prevedere una data straordinaria di chiusura delle iscrizioni all’esame federale 2021 per i candidati all’esame federale di medicina umana 2020.[^24]
+<sup>3</sup> ...[^23]
 
-###### Art. 12a[^25] Compensazione degli svantaggi subiti da disabili
+###### Art. 12a[^24] Compensazione degli svantaggi subiti da disabili
 
 <sup>1</sup> Le persone disabili possono presentare alla MEBEKO, sezione «Formazione», una domanda per la compensazione degli svantaggi. Nelle proprie direttive di cui all’articolo 5*a* lettera b, la MEBEKO definisce i dettagli della procedura di presentazione della domanda.
 
 <sup>2</sup> Su proposta della commissione d’esame, la MEBEKO, sezione «Formazione», definisce le misure di adeguamento idonee per compensare gli svantaggi derivanti dalla disabilità. Le misure di adeguamento non possono costituire una riduzione dei requisiti d’esame e devono poter essere realizzate con un onere proporzionato.
 
-###### Art. 12b[^26] Sede d’esame
+###### Art. 12b[^25] Sede d’esame
 
 <sup>1</sup> In linea di principio il candidato deve sostenere l’esame federale presso la sede in cui ha concluso gli studi.
 
@@ -221,7 +200,7 @@ Nelle sue disposizioni di cui all’articolo 5*a* lettera a, la MEBEKO stabilisc
 - b. la procedura secondo la quale sono decisi i candidati interessati dalla modifica; e
 - c. il termine entro il quale i candidati interessati devono essere informati sul cambio di sede.
 
-###### Art. 12c[^27] Lingua d’esame
+###### Art. 12c[^26] Lingua d’esame
 
 <sup>1</sup> La lingua d’esame è per principio la lingua ufficiale della sede d’esame scelta.
 
@@ -235,14 +214,14 @@ Nelle sue disposizioni di cui all’articolo 5*a* lettera a, la MEBEKO stabilisc
 
 <sup>2</sup>
 
-I candidati che, conformemente all’articolo 12 capoverso 2 LPMed, intendono presentarsi all’esame federale di chiropratici devono dimostrare, contestualmente all’iscrizione di cui all’articolo 12 capoverso 2 della presente ordinanza:[^28]
+I candidati che, conformemente all’articolo 12 capoverso 2 LPMed, intendono presentarsi all’esame federale di chiropratici devono dimostrare, contestualmente all’iscrizione di cui all’articolo 12 capoverso 2 della presente ordinanza:[^27]
 
 - a. di aver ottenuto 60 punti di credito formativo frequentando un ciclo di studio accreditato secondo la LPMed;
 - b. di aver concluso un ciclo di studio secondo l’articolo 12 capoverso 2 lettera b LPMed.
 
 <sup>3</sup> La MEBEKO, sezione «Formazione», decide se un candidato è ammesso all’esame federale.
 
-<sup>4</sup> Chi si iscrive oltre il termine ufficiale non è ammesso all’esame federale, salvo se può far valere motivi seri quali una malattia o un infortunio.[^29]
+<sup>4</sup> Chi si iscrive oltre il termine ufficiale non è ammesso all’esame federale, salvo se può far valere motivi seri quali una malattia o un infortunio.[^28]
 
 ###### Art. 14 Elenco dei candidatiammessi all’esame
 
@@ -286,15 +265,13 @@ Il segretariato della sezione «Formazione» della MEBEKO stila, all’attenzion
 
 <sup>3</sup> In caso d’insuccesso, l’esame federale può essere ripetuto due volte.
 
-<sup>4</sup> Ai candidati all’esame federale di medicina umana 2020 non sono conteggiati, nel numero di possibilità di ripetizione secondo il capoverso 3, un esame di cui all’articolo 4*a* capoverso 1 lettera a o una prova pratica di cui all’articolo 4*a* capoverso 1 lettera b non superati nel 2020.[^30]
-
-<sup>5</sup> Chi non supera la prova pratica prima della data di cui all’articolo 4*b*capoverso 4 può iscriversi alla prima sessione successiva possibile dell’esame pratico strutturato.[^31]
+<sup>4</sup> e<sup>5</sup> ...[^29]
 
 ###### Art. 19 Esclusione definitiva
 
 <sup>1</sup> Il candidato che non ha superato per tre volte l’esame federale è escluso da qualsiasi altro esame federale per la stessa professione medica universitaria.
 
-<sup>2</sup> Ai candidati all’esame federale di medicina umana 2020 non sono conteggiati, nel numero di possibilità di ripetizione di cui al capoverso 1, un esame di cui all’articolo 4*a* capoverso 1 lettera a o una prova pratica di cui all’articolo 4*a* capoverso 1 lettera b non superati nel 2020.[^32]
+<sup>2</sup> ...[^30]
 
 ###### Art. 20 Comunicazione dei risultati dell’esame
 
@@ -302,7 +279,7 @@ Il segretariato della sezione «Formazione» della MEBEKO stila, all’attenzion
 
 <sup>2</sup> I nomi dei candidati che hanno superato l’esame federale sono pubblicati in Internet e in un’altra forma appropriata.
 
-<sup>3</sup> Il presidente della commissione d’esame in medicina umana comunica al candidato all’esame federale di medicina umana 2020 il risultato dell’esame scritto di cui all’articolo 4*a* capoverso 1 lettera a mediante una decisione formale intermedia separata.[^33]
+<sup>3</sup> ...[^31]
 
 ###### Art. 21 Conservazione dei documenti d’esame
 
@@ -314,7 +291,7 @@ Il segretariato della sezione «Formazione» della MEBEKO stila, all’attenzion
 
 Il candidato che ha superato l’esame federale riceve un diploma federale un corrispondente attestato (tessera plastificata).
 
-###### Art. 23[^34] Sanzioni
+###### Art. 23[^32] Sanzioni
 
 <sup>1</sup> La MEBEKO, sezione «Formazione», può annullare un esame federale superato se risulta che il candidato ha ottenuto indebitamente l’ammissione fornendo indicazioni false o incomplete. Può dichiarare che l’esame federale non è stato superato se il candidato ha influenzato l’esito dell’esame con mezzi illeciti.
 
@@ -337,7 +314,7 @@ La MEBEKO, sezione «Formazione», gestisce una banca dati. Quest’ultima conti
 - c. la lingua di corrispondenza;
 - d. il luogo o i luoghi di attinenza e la cittadinanza o le cittadinanze;
 - e. il numero di assicurato AVS;
-- f. un numero d’identificazione per le persone appartenenti alle professioni mediche (GLN[^35]);
+- f. un numero d’identificazione per le persone appartenenti alle professioni mediche (GLN[^33]);
 - g. l’indirizzo, il numero di telefono e l’indirizzo elettronico;
 - h. i risultati dell’esame.
 
@@ -349,7 +326,7 @@ La banca dati contiene inoltre:
 - b. i diplomi federali con la data e il luogo dell’emissione del diploma;
 - c. una statistica relativa all’esame federale.
 
-###### Art. 25[^36] Comunicazione dei dati
+###### Art. 25[^34] Comunicazione dei dati
 
 <sup>1</sup> La MEBEKO, sezione «Formazione», trasmette regolarmente all’Ufficio federale della sanità pubblica (UFSP) tutti i dati riguardanti i candidati che hanno superato l’esame federale conformemente all’articolo 24 capoverso 1 lettere a–g, affinché siano riportati nel registro delle professioni mediche.
 
@@ -378,22 +355,13 @@ La banca dati contiene inoltre:
 | b. esame federale di odontoiatria: | 1000 franchi |
 | c. esame federale di chiropratica: | 1300 franchi |
 | d. esame federale di farmacia: | 1300 franchi |
-| e. esame federale di medicina veterinaria: | 1000 franchi. [^37] |
+| e. esame federale di medicina veterinaria: | 1000 franchi. [^35] |
 
 <sup>3</sup> Se il candidato deve superare o ripetere unicamente parti dell’esame federale, le tasse vengono calcolate proporzionalmente.
 
-<sup>4</sup> Gli emolumenti per il rilascio dei diplomi sono indicati nell’allegato 5 dell’ordinanza del 27 giugno 2007[^38] sui diplomi, la formazione, il perfezionamento e l’esercizio della professione nelle professioni mediche universitarie.
+<sup>4</sup> Gli emolumenti per il rilascio dei diplomi sono indicati nell’allegato 5 dell’ordinanza del 27 giugno 2007[^36] sui diplomi, la formazione, il perfezionamento e l’esercizio della professione nelle professioni mediche universitarie.
 
-###### Art. 28[^39] Tasse e indennità per l’esame federale di medicina umana 2020
-
-<sup>1</sup>
-
-In deroga all’articolo 27 capoverso 2 lettera a, la tassa per l’esame federale di medicina umana 2020 di cui all’articolo 4*a* è stabilita come segue:
-
-- a. esame scritto secondo il procedimento <br> della scelta fra più risposte: 750 franchi;
-- b. prova pratica: 300 franchi.
-
-<sup>2</sup> I responsabili del perfezionamento ricevono un’indennità di 300 franchi per il rilascio del documento di cui all’articolo 4*b* capoverso 3.
+###### Art. 28[^37]
 
 ###### Art. 29 Indennità per i responsabili di sede
 
@@ -405,26 +373,26 @@ L’importo dell’indennità in funzione del numero di candidati è fissato, pe
 
 - a. 30 franchi per gli esami scritti secondo il procedimento della scelta fra più risposte o secondo il procedimento che prevede domande e risposte brevi;
 - b. 40 franchi per gli esami pratici strutturati e per gli esami pratici;
-- c. 35 franchi per gli esami orali.[^40]
+- c. 35 franchi per gli esami orali.[^38]
 
-###### Art. 30[^41]
+###### Art. 30[^39]
 
 ###### Art. 31 Indennità per gli esaminatori
 
-Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:[^42]
+Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:[^40]
 
 - a. preparare le prove dell’esame federale, assistere all’esame, correggere e valutare i risultati: 150 franchi l’ora;
 - b. i lavori di segretariato di cui è comprovata l’esecuzione in rapporto agli esami federali: 30 franchi l’ora;
 - c. le spese di viaggio per assistere agli esami federali e partecipare a sedute intese a elaborare gli esami federali: un’indennità calcolata secondo le modalità applicabili per il personale federale;
 - d. ogni pasto principale, il pernottamento e la colazione: un’indennità calcolata secondo le modalità applicabili per il personale federale.
 
-###### Art. 31a[^43] Indennità per i pazienti standardizzati
+###### Art. 31a[^41] Indennità per i pazienti standardizzati
 
 <sup>1</sup> Chi partecipa a un esame in qualità di paziente specialmente istruito (paziente standardizzato) riceve un'indennità di 50 franchi l’ora per la preparazione e la partecipazione agli esami federali.
 
 <sup>2</sup> Il rimborso delle spese legate alla preparazione e alla partecipazione agli esami federali è disciplinato dalle corrispondenti disposizioni applicabili al personale federale.
 
-###### Art. 32[^44] Altre indennità
+###### Art. 32[^42] Altre indennità
 
 <sup>1</sup> L'indennità per il personale ausiliario che predispone i locali o prepara il materiale per gli esami federali è fissata a 25 franchi l’ora.
 
@@ -436,7 +404,7 @@ Per gli esaminatori sono applicabili le seguenti aliquote d'indennità:[^42]
 
 <sup>2</sup> Previa intesa con l’UFSP, gli stampati sono ordinati presso la Cancelleria federale e pagati dall’UFSP.
 
-<sup>3</sup> La Confederazione assume i costi per la stampa e la traduzione delle domande di tutti gli esami federali.[^45]
+<sup>3</sup> La Confederazione assume i costi per la stampa e la traduzione delle domande di tutti gli esami federali.[^43]
 
 <sup>4</sup> La Confederazione assume i costi per il materiale ausiliario consegnato ai candidati se questo materiale proviene dalla Confederazione.
 
@@ -457,7 +425,7 @@ Nel caso in cui il contenuto degli esami che i candidati devono superare conform
 - a. di non più organizzare interamente o in parte gli esami secondo il diritto anteriore; o
 - b. di imputare interamente o in parte gli esami secondo il diritto anteriore all’esame federale secondo il nuovo diritto.
 
-###### Art. 36a[^46] Disposizioni transitorie della modifica del 17 novembre 2010
+###### Art. 36a[^44] Disposizioni transitorie della modifica del 17 novembre 2010
 
 <sup>1</sup> Per le prime due sessioni dell’esame federale secondo la LPMed dopo l’entrata in vigore della modifica del 17 novembre 2010 sono previste le seguenti tasse d’esame:
 
@@ -483,38 +451,38 @@ Allegato 1
 
 I seguenti atti normativi sono abrogati:
 
-- 1. Ordinanza generale del 19 novembre 1980[^47] sugli esami federali per le professioni mediche;
-- 2. Ordinanza del 19 dicembre 1975[^48] concernente deroghe sperimentali al regolamento degli esami federali per le arti sanitarie;
-- 3. Ordinanza del 12 novembre 1984[^49] che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche;
-- 4. Ordinanza del DFI del 15 luglio 1970[^50] che stabilisce le indennità per esami scritti sostitutivi di quelli orali secondo il regolamento degli esami federali per le arti sanitarie;
-- 5. Ordinanza del 29 aprile 1943[^51] sugli esami federali professionali di medicina per gli Svizzeri in possesso di diplomi italiani;
-- 6. Decreto del Consiglio federale del 28 settembre 1945[^52] che autorizza il conferimento del diploma federale ai medici, farmacisti e veterinari ticinesi che hanno compiuto i loro studi nelle università italiane;
-- 7. Ordinanza del 18 novembre 1975[^53] concernente gli esami professionali particolari per Svizzeri dell’estero e Svizzeri naturalizzati;
-- 8. Decreto del Consiglio federale del 28 gennaio 1944[^54] concernente l’ammissione dei cittadini del Liechtenstein agli esami federali per le arti sanitarie;
-- 9. Ordinanza del 21 febbraio 1979[^55] riguardante l’ammissione di rifugiati agli esami federali per le arti sanitarie;
-- 10. Ordinanza del 30 giugno 1983[^56] che riguarda le particolarità della procedura degli esami federali per le professioni mediche;
-- 11. Regolamento del 16 ottobre 1984[^57] per la Giunta direttiva, le commissioni d’esame, i presidenti locali e gli esaminatori agli esami federali per le professioni mediche;
-- 12. Ordinanza del 19 novembre 1980[^58] sugli esami dei medici;
-- 13. Ordinanza del 18 febbraio 1983[^59] concernente le disposizioni transitorie per gli esami dei medici;
-- 14. Ordinanza del 29 maggio 1985[^60] concernente l’esame delle tecniche mediche;
-- 15. Ordinanza del 1° novembre 1999[^61] concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di Berna;
-- 16. Ordinanza del DFI del 30 agosto 2007[^62] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di biologia e di medicina dell’Università di Losanna;
-- 17. Ordinanza del DFI del 17 ottobre 2005[^63] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Zurigo;
-- 18. Ordinanza del DFI del 21 ottobre 2004[^64] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso la facoltà di medicina dell’Università di Ginevra;
-- 19. Ordinanza del DFI del 21 ottobre 2004[^65] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi due anni di studio presso il Dipartimento di medicina della facoltà di scienze dell’Università di Friburgo;
-- 20. Ordinanza del DFI del 17 ottobre 2005[^66] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Basilea;
-- 21. Ordinanza del 19 novembre 1980[^67] sugli esami dei medici dentisti;
-- 22. Ordinanza del DFI del 30 agosto 2007[^68] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso l’istituto di medicina dentaria della facoltà di medicina dell’Università di Ginevra;
-- 23. Ordinanza del 19 novembre 1980[^69] sugli esami dei veterinari;
-- 24. Ordinanza del DFI del 21 ottobre 2004[^70] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame in veterinaria;
-- 25. Ordinanza del 16 aprile 1980[^71] concernente gli esami dei farmacisti;
-- 26. Ordinanza del 4 marzo 1982[^72] concernente le disposizioni transitorie per gli esami dei farmacisti;
-- 27. Ordinanza del DFI del 21 ottobre 2004[^73] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il ciclo di studi che permette il conseguimento del diploma federale di farmacista presso l’Università di Basilea, la scuola di farmacia di Ginevra-Losanna e il Politecnico federale di Zurigo;
-- 28. Ordinanza del DFI del 3 settembre 2003[^74] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in scienze farmaceutiche presso la Facoltà di biologia e medicina dell’Università di Losanna;
-- 29. Ordinanza del 4 ottobre 2001[^75] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Berna;
-- 30. Ordinanza del 4 ottobre 2001[^76] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Friburgo;
-- 31. Ordinanza del DFI del 3 settembre 2003[^77] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il primo ciclo di studi in scienze farmaceutiche all’Università di Neuchâtel;
-- 32. Regolamento del 26 marzo 2002[^78] per il Comitato di perfezionamento per le professioni mediche.
+- 1. Ordinanza generale del 19 novembre 1980[^45] sugli esami federali per le professioni mediche;
+- 2. Ordinanza del 19 dicembre 1975[^46] concernente deroghe sperimentali al regolamento degli esami federali per le arti sanitarie;
+- 3. Ordinanza del 12 novembre 1984[^47] che stabilisce le tasse e le indennità riguardanti gli esami federali per le professioni mediche;
+- 4. Ordinanza del DFI del 15 luglio 1970[^48] che stabilisce le indennità per esami scritti sostitutivi di quelli orali secondo il regolamento degli esami federali per le arti sanitarie;
+- 5. Ordinanza del 29 aprile 1943[^49] sugli esami federali professionali di medicina per gli Svizzeri in possesso di diplomi italiani;
+- 6. Decreto del Consiglio federale del 28 settembre 1945[^50] che autorizza il conferimento del diploma federale ai medici, farmacisti e veterinari ticinesi che hanno compiuto i loro studi nelle università italiane;
+- 7. Ordinanza del 18 novembre 1975[^51] concernente gli esami professionali particolari per Svizzeri dell’estero e Svizzeri naturalizzati;
+- 8. Decreto del Consiglio federale del 28 gennaio 1944[^52] concernente l’ammissione dei cittadini del Liechtenstein agli esami federali per le arti sanitarie;
+- 9. Ordinanza del 21 febbraio 1979[^53] riguardante l’ammissione di rifugiati agli esami federali per le arti sanitarie;
+- 10. Ordinanza del 30 giugno 1983[^54] che riguarda le particolarità della procedura degli esami federali per le professioni mediche;
+- 11. Regolamento del 16 ottobre 1984[^55] per la Giunta direttiva, le commissioni d’esame, i presidenti locali e gli esaminatori agli esami federali per le professioni mediche;
+- 12. Ordinanza del 19 novembre 1980[^56] sugli esami dei medici;
+- 13. Ordinanza del 18 febbraio 1983[^57] concernente le disposizioni transitorie per gli esami dei medici;
+- 14. Ordinanza del 29 maggio 1985[^58] concernente l’esame delle tecniche mediche;
+- 15. Ordinanza del 1° novembre 1999[^59] concernente la sperimentazione di un modulo speciale di insegnamento e di esame presso la Facoltà di medicina dell’Università di Berna;
+- 16. Ordinanza del DFI del 30 agosto 2007[^60] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di biologia e di medicina dell’Università di Losanna;
+- 17. Ordinanza del DFI del 17 ottobre 2005[^61] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Zurigo;
+- 18. Ordinanza del DFI del 21 ottobre 2004[^62] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso la facoltà di medicina dell’Università di Ginevra;
+- 19. Ordinanza del DFI del 21 ottobre 2004[^63] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi due anni di studio presso il Dipartimento di medicina della facoltà di scienze dell’Università di Friburgo;
+- 20. Ordinanza del DFI del 17 ottobre 2005[^64] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per i primi quattro anni di studio presso la facoltà di medicina dell’Università di Basilea;
+- 21. Ordinanza del 19 novembre 1980[^65] sugli esami dei medici dentisti;
+- 22. Ordinanza del DFI del 30 agosto 2007[^66] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame presso l’istituto di medicina dentaria della facoltà di medicina dell’Università di Ginevra;
+- 23. Ordinanza del 19 novembre 1980[^67] sugli esami dei veterinari;
+- 24. Ordinanza del DFI del 21 ottobre 2004[^68] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame in veterinaria;
+- 25. Ordinanza del 16 aprile 1980[^69] concernente gli esami dei farmacisti;
+- 26. Ordinanza del 4 marzo 1982[^70] concernente le disposizioni transitorie per gli esami dei farmacisti;
+- 27. Ordinanza del DFI del 21 ottobre 2004[^71] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il ciclo di studi che permette il conseguimento del diploma federale di farmacista presso l’Università di Basilea, la scuola di farmacia di Ginevra-Losanna e il Politecnico federale di Zurigo;
+- 28. Ordinanza del DFI del 3 settembre 2003[^72] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il corso di studi in scienze farmaceutiche presso la Facoltà di biologia e medicina dell’Università di Losanna;
+- 29. Ordinanza del 4 ottobre 2001[^73] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Berna;
+- 30. Ordinanza del 4 ottobre 2001[^74] concernente la sperimentazione di un modulo speciale di insegnamento e di esame per il corso di studi parziale in scienze farmaceutiche all’Università di Friburgo;
+- 31. Ordinanza del DFI del 3 settembre 2003[^75] concernente la sperimentazione di un modulo speciale d’insegnamento e d’esame per il primo ciclo di studi in scienze farmaceutiche all’Università di Neuchâtel;
+- 32. Regolamento del 26 marzo 2002[^76] per il Comitato di perfezionamento per le professioni mediche.
 
 Allegato 2
 
@@ -524,7 +492,7 @@ Allegato 2
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^79]
+...[^77]
 
 [^1]: RS 811.11
 [^2]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
@@ -538,70 +506,68 @@ Le ordinanze qui appresso sono modificate come segue:
 [^10]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 799).
 [^11]: www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe > Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung in Veterinärmedizin
 [^12]: Abrogato dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
-[^13]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^14]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^15]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^16]: Abrogato dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
-[^17]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^18]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^19]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^20]: Abrogata dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
-[^21]: Abrogate dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+[^13]: Introdotti dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^14]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+[^15]: Abrogato dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+[^16]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+[^17]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^18]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+[^19]: Abrogata dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+[^20]: Abrogate dal n. I dell’O del 5 apr. 2017, con effetto dal 1° gen. 2018 (RU 2017 2717).
+[^21]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^22]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^23]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^24]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^23]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^24]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^25]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
 [^26]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^27]: Introdotto dal n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^28]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^29]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^27]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+[^28]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^29]: Introdotti dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
 [^30]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
 [^31]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^32]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^33]: Introdotto dal n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^32]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+[^33]: GLN è l’acronimo di Global Location Number.
 [^34]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^35]: GLN è l’acronimo di Global Location Number.
-[^36]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^37]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^38]: RS 811.112.0
-[^39]: Nuovo testo giusta il n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^40]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
-[^41]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
+[^35]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^36]: RS 811.112.0
+[^37]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425). Nuovo testo giusta il n. I 2 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^38]: Nuovo testo giusta il n. I dell’O del 5 apr. 2017, in vigore dal 1° gen. 2018 (RU 2017 2717).
+[^39]: Abrogato dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5425).
+[^40]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^41]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
 [^42]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^43]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^44]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^45]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^46]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
-[^47]: [RU 1982 563, 1995 4367, 1996 208 art. 2 lett. k, 1999 2643]
-[^48]: [RU 1976 51]
-[^49]: [RU 1986 817, 2005 5255]
-[^50]: [RU 1970 975]
-[^51]: [CS 4 337; RU 1952 829, 1960 975, 1979 1184]
-[^52]: [CS 4 345]
-[^53]: [RU 1975 2331, 1980 911]
-[^54]: [CS 4 346]
-[^55]: [RU 1979 1298]
-[^56]: [RU 1983 1313]
-[^57]: [RU 1984 1302]
-[^58]: [RU 1982 575, 1999 2643 n. II]
-[^59]: [RU 1983 228]
-[^60]: [RU 1985 785]
-[^61]: [RU 1999 3590, 2002 3652 all. n. 1, 2007 4313]
-[^62]: [RU 2007 4315]
-[^63]: [RU 2005 4817, 2007 4323]
-[^64]: [RU 2004 4489, 2005 4825, 2007 4325]
-[^65]: [RU 2004 4497, 2007 4327]
-[^66]: [RU 2005 4827, 2007 4329]
-[^67]: [RU 1982 584]
-[^68]: [RU 2007 4331]
-[^69]: [RU 1982 591]
-[^70]: [RU 2004 4505, 2007 4337]
-[^71]: [RU 1980 781]
-[^72]: [RU 1982 321]
-[^73]: [RU 2004 4513, 2007 4339]
-[^74]: [RU 2003 3398]
-[^75]: [RU 2001 2569, 2003 3403 all. n. 2]
-[^76]: [RU 2001 2574, 2003 3403 all. n. 3]
-[^77]: [RU 2003 3413]
-[^78]: [RU 2002 3892, 2003 4791]
-[^79]: Le mod. possono essere consultate alla RU 2008 6007.
+[^43]: Nuovo testo giusa il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^44]: Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5425).
+[^45]: [RU 1982 563, 1995 4367, 1996 208 art. 2 lett. k, 1999 2643]
+[^46]: [RU 1976 51]
+[^47]: [RU 1986 817, 2005 5255]
+[^48]: [RU 1970 975]
+[^49]: [CS 4 337; RU 1952 829, 1960 975, 1979 1184]
+[^50]: [CS 4 345]
+[^51]: [RU 1975 2331, 1980 911]
+[^52]: [CS 4 346]
+[^53]: [RU 1979 1298]
+[^54]: [RU 1983 1313]
+[^55]: [RU 1984 1302]
+[^56]: [RU 1982 575, 1999 2643 n. II]
+[^57]: [RU 1983 228]
+[^58]: [RU 1985 785]
+[^59]: [RU 1999 3590, 2002 3652 all. n. 1, 2007 4313]
+[^60]: [RU 2007 4315]
+[^61]: [RU 2005 4817, 2007 4323]
+[^62]: [RU 2004 4489, 2005 4825, 2007 4325]
+[^63]: [RU 2004 4497, 2007 4327]
+[^64]: [RU 2005 4827, 2007 4329]
+[^65]: [RU 1982 584]
+[^66]: [RU 2007 4331]
+[^67]: [RU 1982 591]
+[^68]: [RU 2004 4505, 2007 4337]
+[^69]: [RU 1980 781]
+[^70]: [RU 1982 321]
+[^71]: [RU 2004 4513, 2007 4339]
+[^72]: [RU 2003 3398]
+[^73]: [RU 2001 2569, 2003 3403 all. n. 2]
+[^74]: [RU 2001 2574, 2003 3403 all. n. 3]
+[^75]: [RU 2003 3413]
+[^76]: [RU 2002 3892, 2003 4791]
+[^77]: Le mod. possono essere consultate alla RU 2008 6007.

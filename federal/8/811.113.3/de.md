@@ -4,8 +4,8 @@ sr: "811.113.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/832"
 title: "Verordnung vom 26. November 2008 über die eidgenössischen Prüfungen der universitären Medizinalberufe (Prüfungsverordnung MedBG)"
 lang: "de"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20200528/de/xml/fedlex-data-admin-ch-eli-cc-2008-832-20200528-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/832/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2008-832-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die eidgenössischen Prüfungen der universitären <br>Medi
 
 (Prüfungsverordnung MedBG)
 
-vom 26. November 2008 (Stand am 28. Mai 2020)
+vom 26. November 2008 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -63,28 +63,7 @@ Grundlage für den Inhalt der eidgenössischen Prüfung sind die allgemeinen und
 
 ###### Art. 4[^12]
 
-###### Art. 4a[^13] Massnahmen betreffend die eidgenössische Prüfung in Humanmedizin 2020 angesichts der Pandemie des Coronavirus
-
-<sup>1</sup>
-
-Die eidgenössische Prüfung in Humanmedizin 2020 besteht aus:
-
-- a. einer schriftlichen Prüfung nach dem Wahlantwortverfahren; und
-- b. dem im Rahmen einer praktischen Tätigkeit an einer vom Schweizerischen Institut für ärztliche Weiter- und Fortbildung anerkannten Weiterbildungsstätte erbrachten Nachweis, dass sie über die Fertigkeiten und Fähigkeiten, die Verhaltensweisen und die sozialen Kompetenzen, die sie zur Berufsausübung unter fachlicher Aufsicht benötigen, verfügen (praktischer Nachweis).
-
-<sup>2</sup> Für Kandidatinnen und Kandidaten, die sich im Jahr 2020 für die Wiederholung der strukturierten praktischen Prüfung angemeldet haben, ist Absatz 1 Buchstabe b anwendbar.
-
-###### Art. 4b[^14] Praktischer Nachweis im Rahmen der eidgenössischen Prüfung in Humanmedizin 2020
-
-<sup>1</sup> Die für die Weiterbildung verantwortliche Person beurteilt die Kandidatin oder den Kandidaten gemäss Artikel 4*a* Absatz 1 Buchstabe b während einer Dauer von sechs Wochen.
-
-<sup>2</sup> Die Beurteilung erfolgt inhaltlich und strukturell nach den Vorgaben eines einheitlichen Beurteilungsformulars.
-
-<sup>3</sup> Die für die Weiterbildung verantwortliche Person stellt der Kandidatin oder dem Kandidaten ein Dokument aus mit dem Ergebnis ihrer Beurteilung samt Begründung.
-
-<sup>4</sup> Sie reicht das Dokument bis zum 15. Oktober 2021 bei der Prüfungskommission Humanmedizin ein.
-
-<sup>5</sup> Die MEBEKO, Ressort Ausbildung, erstellt das Beurteilungsformular nach Absatz 2 auf Vorschlag der Prüfungskommission.
+###### Art. 4a und 4b[^13]
 
 ###### Art. 5 Struktur und Bewertung
 
@@ -94,11 +73,11 @@ Die eidgenössische Prüfung in Humanmedizin 2020 besteht aus:
 
 <sup>3</sup> Die eidgenössische Prüfung ist bestanden, wenn jede Einzelprüfung mit «bestanden» bewertet worden ist.
 
-<sup>4</sup> Innerhalb einer Einzelprüfung können die Leistungen in Teilprüfungen gegenseitig kompensiert werden.[^15]
+<sup>4</sup> Innerhalb einer Einzelprüfung können die Leistungen in Teilprüfungen gegenseitig kompensiert werden.[^14]
 
-<sup>5</sup> ...[^16]
+<sup>5</sup> ...[^15]
 
-###### Art. 5a[^17] Vorgaben und Richtlinien der Medizinalberufekommission
+###### Art. 5a[^16] Vorgaben und Richtlinien der Medizinalberufekommission
 
 Die MEBEKO, Ressort Ausbildung, erlässt für jeden universitären Medizinalberuf auf Vorschlag der entsprechenden Prüfungskommission:
 
@@ -134,11 +113,11 @@ Die Prüfungskommissionen haben folgende Aufgaben:
 
 - a. Sie erarbeiten einen Vorschlag über Inhalt, Form, Zeitpunkt und Bewertung der eidgenössischen Prüfung zuhanden der MEBEKO, Ressort Ausbildung.
 - b. Sie bereiten in Zusammenarbeit mit der MEBEKO, Ressort Ausbildung, die eidgenössische Prüfung vor.
-- c.[^18] Sie bestimmen die Personen, die an den Prüfungsstandorten die Durchführung der eidgenössischen Prüfung sicherstellen (Standortverantwortliche).
-- d.[^19] Sie schlagen der MEBEKO, Ressort Ausbildung, Anpassungsmassnahmen im Sinne von Artikel 12*a* Absatz 2 vor.
+- c.[^17] Sie bestimmen die Personen, die an den Prüfungsstandorten die Durchführung der eidgenössischen Prüfung sicherstellen (Standortverantwortliche).
+- d.[^18] Sie schlagen der MEBEKO, Ressort Ausbildung, Anpassungsmassnahmen im Sinne von Artikel 12*a* Absatz 2 vor.
 - e. Sie schlagen der MEBEKO, Ressort Ausbildung, Richtlinien zur Durchführung der eidgenössischen Prüfungen vor.
 - f. Sie schlagen der MEBEKO, Ressort Ausbildung, Examinatorinnen und Examinatoren zur Wahl vor.
-- g.[^20] ...
+- g.[^19] ...
 
 ###### Art. 8 Präsidentinnen und Präsidenten der Prüfungskommissionen
 
@@ -150,7 +129,7 @@ Die Präsidentinnen und Präsidenten der Prüfungskommissionen haben folgende Au
 - b. Sie legen der MEBEKO, Ressort Ausbildung, die Vorschläge der Prüfungskommissionen gemäss dieser Verordnung rechtzeitig vor.
 - c. Sie kontrollieren die Vorbereitungsarbeiten für die eidgenössischen Prüfungen in Zusammenarbeit mit dem Sekretariat der MEBEKO, Ressort Ausbildung.
 - d. Sie instruieren die Standortverantwortlichen über ihre Aufgaben.
-- [tab] e. und f.[^21] ...
+- [tab] e. und f.[^20] ...
 - g. Sie geben die Resultate der eidgenössischen Prüfungen bekannt.
 
 <sup>2</sup> Die Präsidentin oder der Präsident der Prüfungskommission bestimmt ihre Stellvertreterin oder seinen Stellvertreter.
@@ -161,7 +140,7 @@ Die Präsidentinnen und Präsidenten der Prüfungskommissionen haben folgende Au
 
 Die Standortverantwortlichen haben folgende Aufgaben:
 
-- a.[^22] Sie organisieren in Absprache mit der Ausbildungsinstitution, der Prüfungskommission und dem Sekretariat der MEBEKO, Ressort Ausbildung, die eidgenössischen Prüfungen am Prüfungsstandort.
+- a.[^21] Sie organisieren in Absprache mit der Ausbildungsinstitution, der Prüfungskommission und dem Sekretariat der MEBEKO, Ressort Ausbildung, die eidgenössischen Prüfungen am Prüfungsstandort.
 - b. Sie erstellen aufgrund der Liste der zugelassenen Kandidatinnen und Kandidaten die Prüfungsaufgebote und stellen diese den Kandidatinnen und Kandidaten sowie den Examinatorinnen und Examinatoren zu.
 - c. Sie informieren die Examinatorinnen und Examinatoren, die Kandidatinnen und Kandidaten sowie weitere an der eidgenössischen Prüfung beteiligte Personen über die erlaubten Hilfsmittel.
 - d. Sie beraten die Kandidatinnen und Kandidaten in Belangen der eidgenössischen Prüfungen.
@@ -197,17 +176,17 @@ Berechtigte Examinatorinnen und Examinatoren können sein:
 
 <sup>1</sup> Die Kandidatinnen und Kandidaten müssen sich bis zum offiziellen Anmeldetermin beim Sekretariat des Ressorts Ausbildung der MEBEKO zur eidgenössischen Prüfung anmelden.
 
-<sup>2</sup> Die MEBEKO, Ressort Ausbildung, veröffentlicht jährlich vor Beginn des Universitätsjahres den Anmeldetermin im Internet.[^23]
+<sup>2</sup> Die MEBEKO, Ressort Ausbildung, veröffentlicht jährlich vor Beginn des Universitätsjahres den Anmeldetermin im Internet.[^22]
 
-<sup>3</sup> Für Kandidatinnen und Kandidaten der eidgenössischen Prüfung in Humanmedizin 2020 kann die MEBEKO, Ressort Ausbildung, für die eidgenössische Prüfung 2021 einen ausserordentlichen Anmeldetermin vorsehen.[^24]
+<sup>3</sup> ...[^23]
 
-###### Art. 12a[^25] Nachteilsausgleich für Menschen mit Behinderungen
+###### Art. 12a[^24] Nachteilsausgleich für Menschen mit Behinderungen
 
 <sup>1</sup> Menschen mit Behinderungen können bei der MEBEKO, Ressort Ausbildung, ein Gesuch um Nachteilsausgleich stellen. Die MEBEKO legt in ihren Richtlinien nach Artikel 5*a* Buchstabe b die Details des Gesuchsverfahrens fest.
 
 <sup>2</sup> Die MEBEKO, Ressort Ausbildung, bestimmt auf Vorschlag der Prüfungskommission diejenigen Anpassungsmassnahmen, die zum Ausgleich des behinderungsbedingten Nachteils geeignet sind. Die Anpassungsmassnahmen dürfen keine Herabsetzung der Prüfungsanforderungen darstellen und müssen sich mit verhältnismässigem Aufwand realisieren lassen.
 
-###### Art. 12b[^26] Prüfungsstandort
+###### Art. 12b[^25] Prüfungsstandort
 
 <sup>1</sup> Die eidgenössische Prüfung ist grundsätzlich am Standort abzulegen, an dem die Kandidatin oder der Kandidat das Studium abgeschlossen hat.
 
@@ -221,7 +200,7 @@ Die MEBEKO legt in ihren Vorgaben nach Artikel 5*a* Buchstabe a fest:
 - b. nach welchem Verfahren die davon betroffenen Kandidatinnen und Kandidaten bestimmt werden; und
 - c. bis wann die betroffenen Kandidatinnen und Kandidaten über den Standortwechsel informiert werden.
 
-###### Art. 12c[^27] Prüfungssprache
+###### Art. 12c[^26] Prüfungssprache
 
 <sup>1</sup> Die Prüfungssprache ist grundsätzlich die Amtssprache des gewählten Prüfungsstandorts.
 
@@ -235,14 +214,14 @@ Die MEBEKO legt in ihren Vorgaben nach Artikel 5*a* Buchstabe a fest:
 
 <sup>2</sup>
 
-Kandidatinnen und Kandidaten, die nach Artikel 12 Absatz 2 MedBG die eidgenössische Chiropraktorenprüfung ablegen wollen, müssen mit der Anmeldung gemäss Artikel 12 Absatz 2 dieser Verordnung nachweisen, dass sie:[^28]
+Kandidatinnen und Kandidaten, die nach Artikel 12 Absatz 2 MedBG die eidgenössische Chiropraktorenprüfung ablegen wollen, müssen mit der Anmeldung gemäss Artikel 12 Absatz 2 dieser Verordnung nachweisen, dass sie:[^27]
 
 - a. in einem nach dem MedBG akkreditierten Studiengang 60 Studienkreditpunkte erworben haben;
 - b. einen Studiengang nach Artikel 12 Absatz 2 Buchstabe b MedBG absolviert haben.
 
 <sup>3</sup> Über die Zulassung zur eidgenössischen Prüfung entscheidet die MEBEKO, Ressort Ausbildung.
 
-<sup>4</sup> Wer sich nach dem offiziellen Anmeldetermin anmeldet, wird nicht zur eidgenössischen Prüfung zugelassen, es sei denn, die betreffende Person kann wichtige Gründe wie Krankheit oder Unfall geltend machen.[^29]
+<sup>4</sup> Wer sich nach dem offiziellen Anmeldetermin anmeldet, wird nicht zur eidgenössischen Prüfung zugelassen, es sei denn, die betreffende Person kann wichtige Gründe wie Krankheit oder Unfall geltend machen.[^28]
 
 ###### Art. 14 Liste der zugelassenen Kandidatinnen und Kandidaten
 
@@ -286,15 +265,13 @@ Das Sekretariat des Ressorts Ausbildung der MEBEKO erstellt zuhanden der Standor
 
 <sup>3</sup> Eine nicht bestandene eidgenössische Prüfung kann zweimal wiederholt werden.
 
-<sup>4</sup> Für Kandidatinnen und Kandidaten der eidgenössischen Prüfung in Humanmedizin 2020 wird eine im Jahr 2020 nicht bestandene schriftliche Prüfung nach Artikel 4*a* Absatz 1 Buchstabe a oder ein nicht bestandener praktischer Nachweis nach Artikel 4*a* Absatz 1 Buchstabe b nicht an die Anzahl der Wiederholungsmöglichkeiten nach Absatz 3 angerechnet.[^30]
-
-<sup>5</sup> Wer den praktischen Nachweis nicht vor dem Datum nach Artikel 4*b*Absatz 4 besteht, kann sich zur nächstmöglichen strukturierten praktischen Prüfung anmelden.[^31]
+<sup>4</sup> und <sup>5</sup> ...[^29]
 
 ###### Art. 19 Endgültiger Ausschluss
 
 <sup>1</sup> Wer die eidgenössische Prüfung dreimal nicht bestanden hat, wird von jeder weiteren eidgenössischen Prüfung des gleichen universitären Medizinalberufs ausgeschlossen.
 
-<sup>2</sup> Für Kandidatinnen und Kandidaten der eidgenössischen Prüfung in Humanmedizin 2020 wird eine im Jahr 2020 nicht bestandene schriftliche Prüfung nach Artikel 4*a* Absatz 1 Buchstabe a oder ein nicht bestandener praktischer Nachweis nach Artikel 4*a* Absatz 1 Buchstabe b nicht an die Anzahl der Wiederholungsmöglichkeiten nach Absatz 1 angerechnet.[^32]
+<sup>2</sup> ...[^30]
 
 ###### Art. 20 Bekanntgabe der Prüfungsergebnisse
 
@@ -302,7 +279,7 @@ Das Sekretariat des Ressorts Ausbildung der MEBEKO erstellt zuhanden der Standor
 
 <sup>2</sup> Die Namen derjenigen Kandidatinnen und Kandidaten, welche die eidgenössische Prüfung bestanden haben, werden im Internet und in anderer geeigneter Form veröffentlicht.
 
-<sup>3</sup> Die Präsidentin oder der Präsident der Prüfungskommission Humanmedizin gibt den Kandidatinnen und Kandidaten der eidgenössischen Prüfung in Humanmedizin 2020 das Resultat der schriftlichen Prüfung nach Artikel 4*a* Absatz 1 Buchstabe a mittels separater Zwischenverfügung bekannt.[^33]
+<sup>3</sup> ...[^31]
 
 ###### Art. 21 Aufbewahrung der Prüfungsunterlagen
 
@@ -314,7 +291,7 @@ Das Sekretariat des Ressorts Ausbildung der MEBEKO erstellt zuhanden der Standor
 
 Wer die eidgenössische Prüfung bestanden hat, erhält ein eidgenössisches Diplom und den entsprechenden Ausweis (Plastikkarte).
 
-###### Art. 23[^34] Sanktionen
+###### Art. 23[^32] Sanktionen
 
 <sup>1</sup> Die MEBEKO, Ressort Ausbildung, kann eine bestandene eidgenössische Prüfung für ungültig erklären, wenn sich herausstellt, dass die Kandidatin oder der Kandidat die Zulassung zur eidgenössischen Prüfung durch falsche oder unvollständige Angaben erschlichen hat. Sie kann die eidgenössische Prüfung für nicht bestanden erklären, wenn die Kandidatin oder der Kandidat das Prüfungsergebnis mit unlauteren Mitteln beeinflusst hat.
 
@@ -337,7 +314,7 @@ Die MEBEKO, Ressort Ausbildung, führt eine Datenbank. Diese enthält die eingeg
 - c. Korrespondenzsprache;
 - d. Heimatort(e) und Nationalität(en);
 - e. AHV-Nummer;
-- f. eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN[^35]);
+- f. eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN[^33]);
 - g. Adresse, Telefonnummer und E-Mail-Adresse;
 - h. die Prüfungsergebnisse.
 
@@ -349,7 +326,7 @@ Die Datenbank enthält zusätzlich:
 - b. die eidgenössischen Diplome mit Datum und Ort der Ausstellung des Diploms;
 - c. eine Statistik über die eidgenössische Prüfung.
 
-###### Art. 25[^36] Datenbekanntgabe
+###### Art. 25[^34] Datenbekanntgabe
 
 <sup>1</sup> Die MEBEKO, Ressort Ausbildung, leitet laufend alle Daten nach Artikel 24 Absatz 1 Buchstaben a–g zu den Personen, die die eidgenössische Prüfung bestanden haben, zuhanden des Medizinalberuferegisters an das Bundesamt für Gesundheit (BAG) weiter.
 
@@ -378,22 +355,13 @@ Die Datenbank enthält zusätzlich:
 | b. für die eidgenössische Prüfung in Zahnmedizin: | 1000 Franken |
 | c. für die eidgenössische Prüfung in Chiropraktik: | 1300 Franken |
 | d. für die eidgenössische Prüfung in Pharmazie: | 1300 Franken |
-| e. für die eidgenössische Prüfung in Veterinärmedizin: | 1000 Franken.[^37] |
+| e. für die eidgenössische Prüfung in Veterinärmedizin: | 1000 Franken.[^35] |
 
 <sup>3</sup> Sind nur Teile der eidgenössischen Prüfung zu absolvieren oder zu wiederholen, so werden die Gebühren anteilsmässig berechnet.
 
-<sup>4</sup> Die Gebühren für die Diplomerteilung finden sich in Anhang 5 der Verordnung vom 27. Juni 2007[^38] über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen.
+<sup>4</sup> Die Gebühren für die Diplomerteilung finden sich in Anhang 5 der Verordnung vom 27. Juni 2007[^36] über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen.
 
-###### Art. 28[^39] Gebühren und Entschädigungen für die eidgenössische Prüfung in Humanmedizin 2020
-
-<sup>1</sup>
-
-In Abweichung von Artikel 27 Absatz 2 Buchstaben a beträgt die Gebühr für die eidgenössische Prüfung in Humanmedizin 2020 nach Artikel 4*a* für:
-
-- a. die schriftliche Prüfung im Wahlantwortverfahren: 750 Franken;
-- b. den praktischen Nachweis: 300 Franken;
-
-<sup>2</sup> Weiterbildungsverantwortliche erhalten für die Ausstellung des Dokuments nach Artikel 4*b* Absatz 3 eine Entschädigung von 300 Franken.
+###### Art. 28[^37]
 
 ###### Art. 29 Entschädigung der Standortverantwortlichen
 
@@ -405,26 +373,26 @@ Der Ansatz für die Entschädigung nach der Kandidatenzahl beträgt je Kandidati
 
 - a. schriftliche Prüfungen im Wahlantwortverfahren oder Kurzantwortverfahren: 30 Franken;
 - b. strukturierte praktische Prüfungen und praktische Prüfungen: 40 Franken;
-- c. mündliche Prüfungen: 35 Franken.[^40]
+- c. mündliche Prüfungen: 35 Franken.[^38]
 
-###### Art. 30[^41]
+###### Art. 30[^39]
 
 ###### Art. 31 Entschädigung der Examinatorinnen oder Examinatoren
 
-Für Examinatorinnen und Examinatoren gelten folgende Entschädigungsansätze:[^42]
+Für Examinatorinnen und Examinatoren gelten folgende Entschädigungsansätze:[^40]
 
 - a. für die Vorbereitung, Abnahme, Aus- und Bewertung der eidgenössischen Prüfungen: 150 Franken pro Stunde;
 - b. für ausgewiesene, in Zusammenhang mit der eidgenössischen Prüfung stehende Sekretariatsarbeiten: 30 Franken pro Stunde;
 - c. für Reisespesen für die Abnahme der eidgenössischen Prüfungen und die Teilnahme an Sitzungen, die zur Ausarbeitung der eidgenössischen Prüfungen abgehalten werden: eine Entschädigung nach den Ansätzen, die für das Bundespersonal gelten;
 - d. für jede Hauptmahlzeit und für das Übernachten mit Frühstück: eine Entschädigung nach den Ansätzen, die für das Bundespersonal gelten.
 
-###### Art. 31a[^43] Entschädigung der standardisierten Patientinnen und Patienten
+###### Art. 31a[^41] Entschädigung der standardisierten Patientinnen und Patienten
 
 <sup>1</sup> Wer als speziell für die eidgenössische Prüfung ausgebildete Patientin oder ausgebildeter Patient (standardisierte Patientin oder standardisierter Patient) an einer Prüfung teilnimmt, erhält für die Vorbereitung sowie die Teilnahme an den eidgenössischen Prüfungen 50 Franken pro Stunde.
 
 <sup>2</sup> Der Ersatz von Auslagen im Zusammenhang mit der Vorbereitung sowie der Teilnahme an den eidgenössischen Prüfungen richtet sich nach den entsprechenden Bestimmungen für das Bundespersonal.
 
-###### Art. 32[^44] Andere Entschädigungen
+###### Art. 32[^42] Andere Entschädigungen
 
 <sup>1</sup> Für Hilfspersonen, die Lokalitäten für eidgenössische Prüfungen vorbereiten oder Materialien für eidgenössische Prüfungen bereitstellen, gilt der Entschädigungsansatz von 25 Franken pro Stunde.
 
@@ -436,7 +404,7 @@ Für Examinatorinnen und Examinatoren gelten folgende Entschädigungsansätze:[^
 
 <sup>2</sup> Drucksachen werden nach vorgängiger Absprache mit dem BAG bei der Bundeskanzlei in Auftrag gegeben und vom BAG bezahlt.
 
-<sup>3</sup> Der Bund übernimmt die Kosten für den Druck und die Übersetzung der Fragen sämtlicher eidgenössischen Prüfungen.[^45]
+<sup>3</sup> Der Bund übernimmt die Kosten für den Druck und die Übersetzung der Fragen sämtlicher eidgenössischen Prüfungen.[^43]
 
 <sup>4</sup> Wird den Kandidatinnen und den Kandidaten Hilfsmaterial abgegeben, das beim Bund bezogen wird, so übernimmt der Bund dafür die Kosten.
 
@@ -457,7 +425,7 @@ Falls unter bisherigem Recht zu bestehende Prüfungen sich mit den Prüfungen na
 - a. Prüfungen nach bisherigem Recht ganz oder teilweise nicht mehr durchgeführt werden; oder
 - b. Prüfungen nach bisherigem Recht ganz oder teilweise auf die eidgenössische Prüfung nach neuem Recht angerechnet werden.
 
-###### Art. 36a[^46] Übergangsbestimmungen zur Änderung vom 17. November 2010
+###### Art. 36a[^44] Übergangsbestimmungen zur Änderung vom 17. November 2010
 
 <sup>1</sup> Für die ersten zwei Prüfungssessionen der eidgenössischen Prüfungen gemäss MedBG nach Inkrafttreten der Änderung vom 17. November 2010 dieser Verordnung sind folgende Prüfungsgebühren geschuldet:
 
@@ -483,38 +451,38 @@ Anhang 1
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Allgemeine Medizinalprüfungsverordnung vom 19. November 1980[^47];
-- 2. Verordnung vom 19. Dezember 1975[^48] über versuchsweise Abweichungen vom Reglement für die eidgenössischen Medizinalprüfungen;
-- 3. Verordnung vom 12. November 1984[^49] über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen;
-- 4. Verfügung des EDI vom 15. Juli 1970[^50] über die Entschädigungen für schriftliche Prüfungen, die an die Stelle der mündlichen gemäss Reglement für die eidgenössischen Medizinalprüfungen treten;
-- 5. Verordnung vom 29. April 1943[^51] über die eidgenössischen medizinischen Fachprüfungen für Schweizer mit italienischem Diplom;
-- 6. Bundesratsbeschluss vom 28. September 1945[^52] betreffend die Erteilung des eidgenössischen Diploms an tessinische Ärzte, Apotheker und Tierärzte, die ihre Studien an italienischen Universitäten absolviert haben;
-- 7. Verordnung vom 18. November 1975[^53] über besondere Fachprüfungen für Auslandschweizer und eingebürgerte Schweizer;
-- 8. Bundesratsbeschluss vom 28. Januar 1944[^54] über die Zulassung liechtensteinischer Bürger zu den eidgenössischen Medizinalprüfungen;
-- 9. Verordnung vom 21. Februar 1979[^55] über die Zulassung von Flüchtlingen zu den eidgenössischen Medizinalprüfungen;
-- 10. Verordnung vom 30. Juni 1983[^56] über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen;
-- 11. Geschäftsreglement vom 16. Oktober 1984[^57] für den Leitenden Ausschuss, die Prüfungskommissionen, Ortspräsidenten und Examinatoren bei den eidgenössischen Medizinalprüfungen;
-- 12. Verordnung vom 19. November 1980[^58] über die Prüfungen für Ärzte;
-- 13. Verordnung vom 18. Februar 1983[^59] betreffend Übergangsbestimmungen für Ärzteprüfungen;
-- 14. Verordnung vom 29. Mai 1985[^60] über die Prüfung der ärztlichen Fertigkeiten;
-- 15. Verordnung vom 1. November 1999[^61] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern;
-- 16. Verordnung des EDI vom 30. August 2007[^62] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der Fakultät für Biologie und Medizin der Universität Lausanne;
-- 17. Verordnung des EDI vom 17. Oktober 2005[^63] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten vier Studienjahre an der medizinischen Fakultät der Universität Zürich;
-- 18. Verordnung des EDI vom 21. Oktober 2004[^64] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf;
-- 19. Verordnung des EDI vom 21. Oktober 2004[^65] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten zwei Studienjahre im Departement Medizin der Mathematisch-Naturwissenschaftlichen Fakultät der Universität Freiburg;
-- 20. Verordnung des EDI vom 17. Oktober 2005[^66] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten vier Studienjahre an der medizinischen Fakultät der Universität Basel;
-- 21. Verordnung vom 19. November 1980[^67] über die Prüfungen für Zahnärzte;
-- 22. Verordnung des EDI vom 30. August 2007[^68] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells am zahnärztlichen Institut der medizinischen Fakultät der Universität Genf;
-- 23. Verordnung vom 19. November 1980[^69] über die Prüfungen für Tierärzte;
-- 24. Verordnung des EDI vom 21. Oktober 2004[^70] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für Veterinärmedizin;
-- 25. Verordnung vom 16. April 1980[^71] über die Apothekerprüfungen;
-- 26. Verordnung vom 4. März 1982[^72] über Übergangsbestimmungen für Apothekerprüfungen;
-- 27. Verordnung des EDI vom 21. Oktober 2004[^73] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang zum eidgenössischen Apothekerdiplom an der Universität Basel, der Ecole de Pharmacie Genève-Lausanne und der Eidgenössischen Technischen Hochschule Zürich;
-- 28. Verordnung des EDI vom 3. September 2003[^74] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang Pharmazeutische Wissenschaften an der biologischen und medizinischen Fakultät der Universität Lausanne;
-- 29. Verordnung vom 4. Oktober 2001[^75] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Bern;
-- 30. Verordnung vom 4. Oktober 2001[^76] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg;
-- 31. Verordnung des EDI vom 3. September 2003[^77] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den ersten Studienabschnitt der Pharmazeutischen Wissenschaften der Universität Neuenburg;
-- 32. Geschäftsreglement vom 26. März 2002[^78] für den Weiterbildungsausschuss für medizinische Berufe.
+- 1. Allgemeine Medizinalprüfungsverordnung vom 19. November 1980[^45];
+- 2. Verordnung vom 19. Dezember 1975[^46] über versuchsweise Abweichungen vom Reglement für die eidgenössischen Medizinalprüfungen;
+- 3. Verordnung vom 12. November 1984[^47] über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen;
+- 4. Verfügung des EDI vom 15. Juli 1970[^48] über die Entschädigungen für schriftliche Prüfungen, die an die Stelle der mündlichen gemäss Reglement für die eidgenössischen Medizinalprüfungen treten;
+- 5. Verordnung vom 29. April 1943[^49] über die eidgenössischen medizinischen Fachprüfungen für Schweizer mit italienischem Diplom;
+- 6. Bundesratsbeschluss vom 28. September 1945[^50] betreffend die Erteilung des eidgenössischen Diploms an tessinische Ärzte, Apotheker und Tierärzte, die ihre Studien an italienischen Universitäten absolviert haben;
+- 7. Verordnung vom 18. November 1975[^51] über besondere Fachprüfungen für Auslandschweizer und eingebürgerte Schweizer;
+- 8. Bundesratsbeschluss vom 28. Januar 1944[^52] über die Zulassung liechtensteinischer Bürger zu den eidgenössischen Medizinalprüfungen;
+- 9. Verordnung vom 21. Februar 1979[^53] über die Zulassung von Flüchtlingen zu den eidgenössischen Medizinalprüfungen;
+- 10. Verordnung vom 30. Juni 1983[^54] über Einzelheiten des Verfahrens bei den eidgenössischen Medizinalprüfungen;
+- 11. Geschäftsreglement vom 16. Oktober 1984[^55] für den Leitenden Ausschuss, die Prüfungskommissionen, Ortspräsidenten und Examinatoren bei den eidgenössischen Medizinalprüfungen;
+- 12. Verordnung vom 19. November 1980[^56] über die Prüfungen für Ärzte;
+- 13. Verordnung vom 18. Februar 1983[^57] betreffend Übergangsbestimmungen für Ärzteprüfungen;
+- 14. Verordnung vom 29. Mai 1985[^58] über die Prüfung der ärztlichen Fertigkeiten;
+- 15. Verordnung vom 1. November 1999[^59] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern;
+- 16. Verordnung des EDI vom 30. August 2007[^60] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der Fakultät für Biologie und Medizin der Universität Lausanne;
+- 17. Verordnung des EDI vom 17. Oktober 2005[^61] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten vier Studienjahre an der medizinischen Fakultät der Universität Zürich;
+- 18. Verordnung des EDI vom 21. Oktober 2004[^62] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf;
+- 19. Verordnung des EDI vom 21. Oktober 2004[^63] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten zwei Studienjahre im Departement Medizin der Mathematisch-Naturwissenschaftlichen Fakultät der Universität Freiburg;
+- 20. Verordnung des EDI vom 17. Oktober 2005[^64] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten vier Studienjahre an der medizinischen Fakultät der Universität Basel;
+- 21. Verordnung vom 19. November 1980[^65] über die Prüfungen für Zahnärzte;
+- 22. Verordnung des EDI vom 30. August 2007[^66] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells am zahnärztlichen Institut der medizinischen Fakultät der Universität Genf;
+- 23. Verordnung vom 19. November 1980[^67] über die Prüfungen für Tierärzte;
+- 24. Verordnung des EDI vom 21. Oktober 2004[^68] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für Veterinärmedizin;
+- 25. Verordnung vom 16. April 1980[^69] über die Apothekerprüfungen;
+- 26. Verordnung vom 4. März 1982[^70] über Übergangsbestimmungen für Apothekerprüfungen;
+- 27. Verordnung des EDI vom 21. Oktober 2004[^71] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang zum eidgenössischen Apothekerdiplom an der Universität Basel, der Ecole de Pharmacie Genève-Lausanne und der Eidgenössischen Technischen Hochschule Zürich;
+- 28. Verordnung des EDI vom 3. September 2003[^72] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den Studiengang Pharmazeutische Wissenschaften an der biologischen und medizinischen Fakultät der Universität Lausanne;
+- 29. Verordnung vom 4. Oktober 2001[^73] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Bern;
+- 30. Verordnung vom 4. Oktober 2001[^74] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg;
+- 31. Verordnung des EDI vom 3. September 2003[^75] über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für den ersten Studienabschnitt der Pharmazeutischen Wissenschaften der Universität Neuenburg;
+- 32. Geschäftsreglement vom 26. März 2002[^76] für den Weiterbildungsausschuss für medizinische Berufe.
 
 Anhang 2
 
@@ -522,7 +490,7 @@ Anhang 2
 
 # Änderung bisherigen Rechts
 
-...[^79]
+...[^77]
 
 [^1]: SR 811.11
 [^2]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
@@ -537,69 +505,67 @@ Anhang 2
 [^11]: www.bag.admin.ch > Themen > Berufe im Gesundheitswesen > Medizinalberufe > Eidgenössische Prüfungen universitärer Medizinalberufe > Eidgenössische Prüfung in Veterinärmedizin
 [^12]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2717).
 [^13]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^14]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^15]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^16]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2717).
-[^17]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^18]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
-[^19]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
+[^14]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
+[^15]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2717).
+[^16]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
+[^17]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
+[^18]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
+[^19]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2717).
 [^20]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2717).
-[^21]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2717).
+[^21]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
 [^22]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^23]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^24]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
+[^23]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
+[^24]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
 [^25]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
 [^26]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^27]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^28]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^29]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
+[^27]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
+[^28]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
+[^29]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
 [^30]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
 [^31]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^32]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^33]: Eingefügt durch Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
+[^32]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
+[^33]: GLN steht für Global Location Number.
 [^34]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^35]: GLN steht für Global Location Number.
-[^36]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^37]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
-[^38]: SR 811.112.0
-[^39]: Fassung gemäss Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^40]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
-[^41]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5425).
+[^35]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
+[^36]: SR 811.112.0
+[^37]: Fassung gemäss Ziff. I 2 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
+[^38]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2717).
+[^39]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5425).
+[^40]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
+[^41]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
 [^42]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
-[^43]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
-[^44]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
-[^45]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
-[^46]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
-[^47]: [AS 1982 563, 1995 4367, 1999 2643]
-[^48]: [AS 1976 51]
-[^49]: [AS 1986 817 1564, 2005 5255]
-[^50]: [AS 1970 975]
-[^51]: [BS 4 333; AS 1952 813, 1960 941, 1979 1184]
-[^52]: [BS 4 341]
-[^53]: [AS 1975 2331, 1980 911]
-[^54]: [BS 4 342]
-[^55]: [AS 1979 1298]
-[^56]: [AS 1983 1313]
-[^57]: [AS 1984 1302]
-[^58]: [AS 1982 575, 1999 2643 Ziff. II]
-[^59]: [AS 1983 228]
-[^60]: [AS 1985 785]
-[^61]: [AS 1999 3590, 2002 3652 Anhang Ziff. 1, 2007 4313]
-[^62]: [AS 2007 4315]
-[^63]: [AS 2005 4817, 2007 4323]
-[^64]: [AS 2004 4489, 2005 4825, 2007 4325]
-[^65]: [AS 2004 4497, 2007 4327]
-[^66]: [AS 2005 4827, 2007 4329]
-[^67]: [AS 1982 584]
-[^68]: [AS 2007 4331]
-[^69]: [AS 1982 591]
-[^70]: [AS 2004 4505, 2007 4337]
-[^71]: [AS 1980 781]
-[^72]: [AS 1982 321]
-[^73]: [AS 2004 4513, 2007 4339]
-[^74]: [AS 2003 3398]
-[^75]: [AS 2001 2569, 2003 3403 Anhang Ziff. 2]
-[^76]: [AS 2001 2574, 2003 3403 Anhang Ziff. 3]
-[^77]: [AS 2003 3413]
-[^78]: [AS 2002 3892, 2003 4791]
-[^79]: Die Änderungen können unter AS 2008 6007 konsultiert werden.
+[^43]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
+[^44]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5425).
+[^45]: [AS 1982 563, 1995 4367, 1999 2643]
+[^46]: [AS 1976 51]
+[^47]: [AS 1986 817 1564, 2005 5255]
+[^48]: [AS 1970 975]
+[^49]: [BS 4 333; AS 1952 813, 1960 941, 1979 1184]
+[^50]: [BS 4 341]
+[^51]: [AS 1975 2331, 1980 911]
+[^52]: [BS 4 342]
+[^53]: [AS 1979 1298]
+[^54]: [AS 1983 1313]
+[^55]: [AS 1984 1302]
+[^56]: [AS 1982 575, 1999 2643 Ziff. II]
+[^57]: [AS 1983 228]
+[^58]: [AS 1985 785]
+[^59]: [AS 1999 3590, 2002 3652 Anhang Ziff. 1, 2007 4313]
+[^60]: [AS 2007 4315]
+[^61]: [AS 2005 4817, 2007 4323]
+[^62]: [AS 2004 4489, 2005 4825, 2007 4325]
+[^63]: [AS 2004 4497, 2007 4327]
+[^64]: [AS 2005 4827, 2007 4329]
+[^65]: [AS 1982 584]
+[^66]: [AS 2007 4331]
+[^67]: [AS 1982 591]
+[^68]: [AS 2004 4505, 2007 4337]
+[^69]: [AS 1980 781]
+[^70]: [AS 1982 321]
+[^71]: [AS 2004 4513, 2007 4339]
+[^72]: [AS 2003 3398]
+[^73]: [AS 2001 2569, 2003 3403 Anhang Ziff. 2]
+[^74]: [AS 2001 2574, 2003 3403 Anhang Ziff. 3]
+[^75]: [AS 2003 3413]
+[^76]: [AS 2002 3892, 2003 4791]
+[^77]: Die Änderungen können unter AS 2008 6007 konsultiert werden.
