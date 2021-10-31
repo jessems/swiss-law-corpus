@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2020-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6610/show_as_json"
+version: "2021-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/7079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant la liste des établissements médico-sociaux du canton de Fribourg
 
-du 30.01.2018 (version entrée en vigueur le 01.11.2020)
+du 30.01.2018 (version entrée en vigueur le 01.11.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -113,7 +113,7 @@ Arrête:
 - a) Lits EMS long séjour reconnus
   -  Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
-  -  Home médicalisé Saint-François, 1784 Courtepin: 44 lits;
+  -  Home médicalisé Saint-François, 1784 Courtepin: 45 lits;
   -  Home du Vully, 1786 Sugiez: 36 lits;
   -  Alters- und Pflegeheim Kerzers, 3210 Kerzers: 38 lits;
   -  Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 lits;
@@ -145,9 +145,11 @@ Arrête:
 <sup>1</sup> La liste des établissements médico-sociaux du district de la Broye est la suivante:
 
 - a) Lits EMS long séjour reconnus
-  -  EMS Les Grèves du Lac, 1544 Gletterens: 36 lits;
-  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 lits.
-- b) Lits EMS long séjour AOS: Aucun lit.
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 37 lits;
+  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 173 lits.
+- b) Lits EMS long séjour AOS
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 3 lits;
+  -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 4 lits.
 - c) Lits EMS court séjour reconnus
   -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 lits.
 - d) Places en foyer de jour
@@ -173,12 +175,15 @@ Arrête:
 
 - a) Lits EMS long séjour reconnus
   -  EMS Les Camélias, 1633 Marsens: 15 lits.
-  -  Unité EMS HFR, 1681 Billens: 17 lits.
+  -  …
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 10 lits.
 - b) Lits EMS long séjour AOS
   -  Institution de santé pour religieux de Fribourg, 1700 Fribourg: 70 lits.
+  -  Lits EMS HFR, 1752 Villars-sur-Glâne: 17 lits.
 - c) Lits EMS court séjour reconnus
   -  La Famille au Jardin, 1717 St. Ursen: 2 lits;
   -  EMS La Providence, 1700 Fribourg: 19 lits.
+  -  Lits EMS HFR, Résidence palliative, 1752 Villars-sur-Glâne: 6 lits.
 - d) Places en foyer de jour
   -  La Famille au Jardin, 1717 St. Ursen: 11 places.
 
@@ -221,6 +226,17 @@ Arrête:
 | 12.10.2020 | Art. 4 al. 1, a), 1. | modifié | 01.11.2020 | 2020_131 |
 | 12.10.2020 | Art. 6 al. 1, a), 1. | modifié | 01.11.2020 | 2020_131 |
 | 12.10.2020 | Art. 8 al. 1, a), 2. | introduit | 01.11.2020 | 2020_131 |
+| 21.12.2021 | Art. 4 al. 1, a), 3. | modifié | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 al. 1, a) | modifié | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 al. 1, a), 1. | modifié | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 al. 1, a), 2. | modifié | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 al. 1, b) | modifié | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 al. 1, b), 1. | introduit | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 6 al. 1, b), 2. | introduit | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 al. 1, a), 2. | abrogé | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 al. 1, a), 3. | introduit | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 al. 1, b), 2. | introduit | 01.11.2021 | 2021_188 |
+| 21.12.2021 | Art. 8 al. 1, c), 3. | introduit | 01.11.2021 | 2021_188 |
 
 # Tableau des modifications – Par article
 
@@ -241,11 +257,22 @@ Arrête:
 | Art. 3 al. 1, c), 2. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 4 al. 1, a), 1. | modifié | 13.03.2020 | 16.03.2020 | 2020_027 |
 | Art. 4 al. 1, a), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 4 al. 1, a), 3. | modifié | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 4 al. 1, a), 4. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, a), 5. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, b), 1. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, b), 2. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 al. 1, b), 1. | introduit | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 6 al. 1, a) | modifié | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 6 al. 1, a), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 6 al. 1, a), 1. | modifié | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 al. 1, a), 2. | modifié | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 al. 1, b) | modifié | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 al. 1, b), 1. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 6 al. 1, b), 2. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
 | Art. 8 al. 1, a), 2. | introduit | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 8 al. 1, a), 2. | abrogé | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 al. 1, a), 3. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 al. 1, b), 2. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
+| Art. 8 al. 1, c), 3. | introduit | 21.12.2021 | 01.11.2021 | 2021_188 |
