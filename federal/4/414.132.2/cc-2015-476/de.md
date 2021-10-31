@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Verordnung der ETH Lausanne vom 30. Juni 2015 über die Kontrolle des Bachelor- und des Masterstudiums (Studienkontrollverordnung ETHL)"
 lang: "de"
-version: "2019-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20190915/de/xml/fedlex-data-admin-ch-eli-cc-2015-476-20190915-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2015-476-20211101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne<br>über die Kontrolle des Bachelor- und des Masters
 
 (Studienkontrollverordnung ETHL)
 
-vom 30. Juni 2015 (Stand am 15. September 2019)
+vom 30. Juni 2015 (Stand am 1. November 2021)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne <br>(Schulleitung ETHL),
 
@@ -179,11 +179,9 @@ Für die Semesterfächer können Bewertungskommissionen bestellt werden. Den Bew
 
 <sup>2</sup> Die Prüfungskonferenz entscheidet über besondere Fälle gemäss den geltenden gesetzlichen Bestimmungen.
 
-###### Art. 18 Betrug
+###### Art. 18[^4] Betrügerisches Verhalten
 
-<sup>1</sup> Als Betrug gilt jede Form der Täuschung in der Absicht, für sich oder für andere eine unverdiente Bewertung zu erlangen.
-
-<sup>2</sup> Bei Betrug, Mitwirkung am Betrug oder Betrugsversuch ist die Disziplinarordnung vom 15. Dezember 2008[^4] betreffend die Studierenden der Eidgenössischen Technischen Hochschule Lausanne anwendbar.
+Die Sanktionen bei betrügerischem Verhalten anlässlich von Leistungskontrollen sind in der ETHL-Disziplinarverordnung vom 2. August 2021[^5] geregelt.
 
 ###### Art. 19 Mitteilung der Ergebnisse und andere Mitteilungen
 
@@ -195,7 +193,7 @@ Für die Semesterfächer können Bewertungskommissionen bestellt werden. Den Bew
 
 ###### Art. 20 Antrag auf eine erneute Beurteilung und Verwaltungsbeschwerde
 
-<sup>1</sup> Bei Verfügungen über Bestehen oder Nichtbestehen kann innerhalb von zehn Tagen seit ihrer Zustellung eine Neubeurteilung verlangt werden. Auf das Begehren um Neubeurteilung ist Artikel 63 Absätze 1, 3 und 4 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^5] anwendbar.
+<sup>1</sup> Bei Verfügungen über Bestehen oder Nichtbestehen kann innerhalb von zehn Tagen seit ihrer Zustellung eine Neubeurteilung verlangt werden. Auf das Begehren um Neubeurteilung ist Artikel 63 Absätze 1, 3 und 4 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^6] anwendbar.
 
 <sup>2</sup> Gegen die Verfügungen kann auch innerhalb von 30 Tagen seit ihrer Zustellung bei der ETH-Beschwerdekommission Verwaltungsbeschwerde geführt werden.
 
@@ -234,11 +232,11 @@ Die Grundstufe gilt als nicht bestanden, wenn:
 
 <sup>1</sup> Studierende, welche die Grundstufe zum ersten Mal gemäss Artikel 22 Absatz 1 Buchstaben b und c nicht bestanden haben oder die den Ergänzungskurs mit einem Notendurchschnitt von mindestens 4,00 abgeschlossen haben, sind im darauffolgenden Studienjahr ein zweites Mal zum ersten Semester der Grundstufe zugelassen.
 
-<sup>1bis</sup> Studierende, die nach dem Bestehen des Grundkurses das propädeutische Jahr am Ende des zweiten Semesters nicht erfolgreich abschliessen, sind für die Wiederholung des zweiten Semesters im folgenden Jahr zugelassen; Artikel 22 Absatz 4 dieser Verordnung und Artikel 7 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 2004[^6] finden in diesem Fall keine Anwendung.[^7]
+<sup>1bis</sup> Studierende, die nach dem Bestehen des Grundkurses das propädeutische Jahr am Ende des zweiten Semesters nicht erfolgreich abschliessen, sind für die Wiederholung des zweiten Semesters im folgenden Jahr zugelassen; Artikel 22 Absatz 4 dieser Verordnung und Artikel 7 Absatz 2 der Ausbildungsverordnung ETHL vom 14. Juni 2004[^7] finden in diesem Fall keine Anwendung.[^8]
 
 <sup>2</sup> Die Fächer eines bestandenen Blocks oder einer bestandenen Gruppe (Art. 21 Abs. 2 Bst. b) gelten als abgelegt und können nicht wiederholt werden.
 
-<sup>3</sup> Eine Wiederholung der anderen nicht bestandenen Fächer ist obligatorisch. Eine Wiederholung bestandener Fächer ist fakultativ, ausser für Studierende, die sich in der in Artikel 22 Absatz 1 Buchstabe a beschriebenen Situation befanden; für diese ist sie im ersten Semester obligatorisch. Das Vollzugsreglement kann jedoch vorsehen, dass gewisse bestandene Semesterfächer nicht wiederholt werden können.[^8]
+<sup>3</sup> Eine Wiederholung der anderen nicht bestandenen Fächer ist obligatorisch. Eine Wiederholung bestandener Fächer ist fakultativ, ausser für Studierende, die sich in der in Artikel 22 Absatz 1 Buchstabe a beschriebenen Situation befanden; für diese ist sie im ersten Semester obligatorisch. Das Vollzugsreglement kann jedoch vorsehen, dass gewisse bestandene Semesterfächer nicht wiederholt werden können.[^9]
 
 <sup>4</sup> Bei begründetem Fernbleiben von der Prüfung gemäss Artikel 10 prüft die Schule, ob von der betreffenden Person verlangt werden kann, dass sie die Grundstufe an der entsprechenden Prüfungssession im darauffolgenden Jahr abschliesst oder ob die Grundstufe als nicht bestanden gilt.
 
@@ -254,7 +252,7 @@ Das Vollzugsreglement oder das Verzeichnis der Lehrveranstaltungen legt fest, in
 
 ###### Art. 26 Voraussetzungen für das Bestehen
 
-<sup>1</sup> Die erforderlichen Kreditpunkte für die Bachelor- und die Masterstufe müssen gemäss dieser Verordnung, der Ausbildungsverordnung ETHL vom 14. Juni 2004[^9] und dem Vollzugsreglement erworben werden.
+<sup>1</sup> Die erforderlichen Kreditpunkte für die Bachelor- und die Masterstufe müssen gemäss dieser Verordnung, der Ausbildungsverordnung ETHL vom 14. Juni 2004[^10] und dem Vollzugsreglement erworben werden.
 
 <sup>2</sup> Auf der Bachelorstufe müssen die Studierenden in einem Zeitraum von zwei Jahren mindestens 60 Kreditpunkte erzielen.
 
@@ -266,7 +264,7 @@ Das Vollzugsreglement oder das Verzeichnis der Lehrveranstaltungen legt fest, in
 
 ###### Art. 28 Definitiver Ausschluss
 
-Studierende, welche die gemäss dieser Verordnung und dem Vollzugsreglement erforderlichen Kreditpunkte nicht innerhalb der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^10] festgelegten Fristen erzielen, werden definitiv ausgeschlossen.
+Studierende, welche die gemäss dieser Verordnung und dem Vollzugsreglement erforderlichen Kreditpunkte nicht innerhalb der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^11] festgelegten Fristen erzielen, werden definitiv ausgeschlossen.
 
 ###### Art. 29 Bedingte Zulassung zur Masterstufe und zur Masterarbeit
 
@@ -306,7 +304,7 @@ Studierende können bedingt zur Masterarbeit zugelassen werden, sofern:
 
 ###### Art. 32 Wiederholung
 
-<sup>1</sup> Bei Nichtbestehen kann unter Einhaltung der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^11] festgelegten Fristen eine neue Masterarbeit vorgelegt werden.
+<sup>1</sup> Bei Nichtbestehen kann unter Einhaltung der in der Ausbildungsverordnung ETHL vom 14. Juni 2004[^12] festgelegten Fristen eine neue Masterarbeit vorgelegt werden.
 
 <sup>2</sup> Ein zweiter nicht erfolgreicher Abschluss führt zum definitiven Ausschluss.
 
@@ -314,11 +312,11 @@ Studierende können bedingt zur Masterarbeit zugelassen werden, sofern:
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Die Studienkontrollverordnung ETHL vom 14. Juni 2004[^12] wird aufgehoben.
+Die Studienkontrollverordnung ETHL vom 14. Juni 2004[^13] wird aufgehoben.
 
 ###### Art. 34 Übergangsbestimmung
 
-Das 2. Kapitel der Studienkontrollverordnung ETHL vom 14. Juni 2004[^13] bleibt bis am 31. August 2017 anwendbar für Studierende, die im Studienjahr 2016−2017 die Grundstufe wiederholen.
+Das 2. Kapitel der Studienkontrollverordnung ETHL vom 14. Juni 2004[^14] bleibt bis am 31. August 2017 anwendbar für Studierende, die im Studienjahr 2016−2017 die Grundstufe wiederholen.
 
 ###### Art. 35 Inkrafttreten
 
@@ -327,13 +325,14 @@ Diese Verordnung tritt am 1. September 2016 in Kraft.
 [^1]: SR 414.110.37
 [^2]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 20. Aug. 2019, in Kraft seit 15. Sept. 2019 (AS 2019 2641).
 [^3]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 20. Aug. 2019, in Kraft seit 15. Sept. 2019 (AS 2019 2641).
-[^4]: SR 414.138.2
-[^5]: SR 172.021
-[^6]: SR 414.132.3
-[^7]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 20. Aug. 2019, in Kraft seit 1. Juni 2019 (AS 2019 2641).
-[^8]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 20. Aug. 2019, in Kraft seit 15. Sept. 2019 (AS 2019 2641).
-[^9]: SR 414.132.3
+[^4]: Fassung gemäss Art. 16 der ETHL-Disziplinarverordnung vom 2. Aug. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 482).
+[^5]: SR 414.138.2
+[^6]: SR 172.021
+[^7]: SR 414.132.3
+[^8]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 20. Aug. 2019, in Kraft seit 1. Juni 2019 (AS 2019 2641).
+[^9]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 20. Aug. 2019, in Kraft seit 15. Sept. 2019 (AS 2019 2641).
 [^10]: SR 414.132.3
 [^11]: SR 414.132.3
-[^12]: [AS 2004 4323, 2006 4125, 2008 3721]
-[^13]: AS 2004 4323, 2006 4125, 2008 3721
+[^12]: SR 414.132.3
+[^13]: [AS 2004 4323; 2006 4125; 2008 3721]
+[^14]: AS 2004 4323; 2006 4125; 2008 3721
