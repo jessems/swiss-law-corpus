@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/113225/fr"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'octroi de subsides de formation (OSF)
-du 05.04.2006 (état au 01.08.2018)
+du 05.04.2006 (état au 01.11.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 24 de la loi du 18 novembre 2004 sur l’octroi de subsides de forma tion (LSF)1),
@@ -27,9 +27,7 @@ Art. 1
 Formation préparatoire
 1
 On entend par formation préparatoire la fréquentation
-a*
-
-d’une formation préparant à une formation professionnelle initiale selon
+a * d’une formation préparant à une formation professionnelle initiale selon
 l'article 12 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)2),
 b * d’un gymnase, d’une école de maturité professionnelle ou d’une école de
 culture générale,
@@ -128,7 +126,7 @@ afin de permettre aux personnes qui ont déjà effectué douze années de
 formation de terminer la formation qu’elles ont entamée.
 2
 Des prêts peuvent en particulier être octroyés en complément d’une bourse
-aux personnes qui doivent s’acquitter de taxes de scolarité et d’études qui dépassent nettement les frais reconnus ainsi qu’aux personnes qui doivent faire
+aux personnes qui doivent s’acquitter de taxes de scolarité et d’études qui dé passent nettement les frais reconnus ainsi qu’aux personnes qui doivent faire
 des acquisitions indispensables en relation directe avec la formation.
 Art. 8
 Limitation du droit à l’obtention de subsides
@@ -165,8 +163,8 @@ Fondements
 1
 La Banque cantonale bernoise verse le prêt à son ou sa bénéficiaire sur la
 base d’une décision entrée en force de la Section des subsides de formation
-de l’Office des services centralisés de la Direction de l’instruction publique
-(SSF).
+de l’Office des services centralisés de la Direction de l’instruction publique et
+de la culture (SSF). *
 2
 
 La SSF détermine le moment à partir duquel le prêt doit être remboursé et les
@@ -245,7 +243,7 @@ Est pris en compte dans le calcul du budget de la famille le total des revenus
 déterminants pour la taxation fiscale entrée en force. Les prestations complémentaires sont ajoutées au total des revenus dans la mesure où elles ne
 servent pas à couvrir des frais de maladie ou d’invalidité. Les revenus pris en
 compte sont établis en fonction de la taxation fiscale entrée en force de l’année
-précédant l’année de formation, qui sert de base au calcul des impôts canto naux et communaux. *
+précédant l’année de formation, qui sert de base au calcul des impôts cantonaux et communaux. *
 3
 
 Si la taxation fiscale déterminante n’est pas entrée en force, les revenus pris
@@ -263,32 +261,27 @@ l’année de formation, le droit aux subsides et le montant du subside sont ré
 
 Sont déduites du montant total des revenus *
 
-a*
-b*
+a * toute valeur locative d’immeuble affecté à l’usage personnel,
+b * les contributions d’entretien destinées à la personne en formation,
 
 1)
-
-toute valeur locative d’immeuble affecté à l’usage personnel,
-les contributions d’entretien destinées à la personne en formation,
 
 RSB 661.11
 
 438.312
-c*
-
-d*
 
 6
+
+c*
 
 les cotisations versées par des personnes exerçant une activité lucrative
 indépendante à des institutions de prévoyance professionnelle (2 e pilier),
 dans la mesure où ces cotisations ne sont pas contenues dans le compte
 de résultat,
-les contributions versées par des personnes exerçant une activité lucrative indépendante en vue de l’acquisition de droits à des prestations dans
+d * les contributions versées par des personnes exerçant une activité lucrative indépendante en vue de l’acquisition de droits à des prestations dans
 les formes reconnues de la prévoyance individuelle liée (pilier 3a), dans la
 mesure où ces contributions dépassent huit pour cent du plafond fixé à
-l’article 8, alinéa 1 LPP1).
-
+l’article 8, alinéa 1 LPP2).
 Art. 16
 Fortune
 1
@@ -321,7 +314,7 @@ Frais de logement
 Les frais de logement sont calculés à partir du loyer effectif, charges comprises, ou des charges hypothécaires pour les personnes propriétaires de leur
 logement, dans la limite des montants définis en annexe.
 
-1)
+2)
 
 RS 831.40
 
@@ -332,7 +325,7 @@ RS 831.40
 Art. 20
 Frais médicaux de base
 1
-Les frais médicaux de base sont calculés à partir des primes de l’assurancemaladie obligatoire (assurance de base), des frais de contrôles dentaires annuels et d’hygiène dentaire ainsi que des frais de traitement dentaire dans la limite des montants forfaitaires définis en annexe. La réduction des primes d’assurance-maladie est prise en compte de manière appropriée.
+Les frais médicaux de base sont calculés à partir des primes de l’assurancemaladie obligatoire (assurance de base), des frais de contrôles dentaires annuels et d’hygiène dentaire ainsi que des frais de traitement dentaire dans la li mite des montants forfaitaires définis en annexe. La réduction des primes d’assurance-maladie est prise en compte de manière appropriée.
 Art. 21
 Supplément d’intégration et franchise sur les revenus *
 1
@@ -533,9 +526,7 @@ b
 au plus tard le 31 décembre lorsque l’année de formation commence au
 second semestre.
 2
-Toute demande déposée avec un retard inférieur ou égal à trois mois entraîne
-la réduction proportionnelle des subsides de formation, qui ne sont versés que
-pour des mois entiers. *
+Toute demande déposée avec un retard inférieur ou égal à trois mois entraîne la réduction proportionnelle des subsides de formation, qui ne sont versés que pour des mois entiers. *
 3
 
 Toute demande déposée avec un retard supérieur à trois mois est irrecevable. *
@@ -550,7 +541,7 @@ Fixation des subsides
 Le montant des subsides octroyés pour une année de formation reste en principe inchangé. L’article 19, alinéa 1 LSF est réservé.
 2
 
-Il n’est pas octroyé de subsides inférieurs à 500 francs par année de forma tion.
+Il n’est pas octroyé de subsides inférieurs à 500 francs par année de formation.
 Art. 39
 
 Décisions concernant les
@@ -954,7 +945,8 @@ Art. 32 al. 2
 Art. 34 al. 2
 Art. 36 al. 2
 Art. 36 al. 3
-Art. A1-1 al. 1, Tableau, "1 personne" / "par année"
+Art. A1-1 al. 1,
+Tableau, "1 personne" / "par année"
 
 première version
 modifié
@@ -1040,6 +1032,7 @@ Décision
 23.05.2018
 23.05.2018
 23.05.2018
+01.09.2021
 
 438.312
 Entrée en vigueur
@@ -1047,6 +1040,7 @@ Entrée en vigueur
 01.08.2018
 01.08.2018
 01.08.2018
+01.11.2021
 
 Elément
 
@@ -1058,16 +1052,19 @@ Art. 8 al. 3
 Art. 21 al. 3
 Art. A1-1 al. 8
 Art. A1-1 al. 10
+Art. 11 al. 1
 
 abrogé
 modifié
 modifié
 modifié
+modifié
 
 18-039
 18-039
 18-039
 18-039
+21-067
 
 438.312
 
@@ -1092,6 +1089,7 @@ Référence ROB
 24.05.2017
 23.05.2018
 24.10.2012
+01.09.2021
 14.05.2008
 14.05.2008
 14.05.2008
@@ -1126,6 +1124,7 @@ Entrée en vigueur
 01.08.2017
 01.08.2018
 01.01.2013
+01.11.2021
 01.08.2008
 01.08.2008
 01.08.2008
@@ -1159,6 +1158,7 @@ Art. 8 al. 3
 Art. 8 al. 3
 Art. 8 al. 3
 Art. 9 al. 1
+Art. 11 al. 1
 Art. 15 al. 2
 Art. 15 al. 6
 Art. 15 al. 6, a
@@ -1180,13 +1180,13 @@ Art. 34 al. 2
 Art. 36 al. 2
 Art. 36 al. 3
 Art. A1-1 al. 1
-Art. A1-1 al. 1, Tableau, "1 personne" / "par année"
+Art. A1-1 al. 1,
+Tableau, "1 personne" / "par année"
 Art. A1-1 al. 2
 Art. A1-1 al. 3
 Art. A1-1 al. 6
 Art. A1-1 al. 6
 Art. A1-1 al. 7
-Art. A1-1 al. 8
 
 première version
 modifié
@@ -1197,6 +1197,7 @@ modifié
 introduit
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1231,6 +1232,7 @@ modifié
 17-028
 18-039
 12-97
+21-067
 08-61
 08-61
 08-61
@@ -1259,28 +1261,24 @@ modifié
 06.09.2006
 13.06.2012
 13.06.2012
-14.05.2008
 
 01.08.2012
 01.08.2008
 25.09.2006
 01.08.2012
 01.08.2012
-01.08.2008
 
 modifié
 modifié
 modifié
 modifié
 modifié
-introduit
 
 12-51
 08-61
 06-86
 12-51
 12-51
-08-61
 
 19
 
@@ -1291,16 +1289,19 @@ Elément
 Décision
 
 Art. A1-1 al. 8
+Art. A1-1 al. 8
 Art. A1-1 al. 9
 Art. A1-1 al. 10
 Art. A1-1 al. 10
 
+14.05.2008
 23.05.2018
 14.05.2008
 14.05.2008
 23.05.2018
 
 Entrée en vigueur
+01.08.2008
 01.08.2018
 01.08.2008
 01.08.2008
@@ -1310,11 +1311,13 @@ Modification
 
 Référence ROB
 
+introduit
 modifié
 introduit
 introduit
 modifié
 
+08-61
 18-039
 08-61
 08-61
