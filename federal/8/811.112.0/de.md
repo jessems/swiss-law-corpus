@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Verordnung vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen (Medizinalberufeverordnung, MedBV)"
 short: "MedBV"
 lang: "de"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20200528/de/xml/fedlex-data-admin-ch-eli-cc-2007-538-20200528-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2007-538-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Diplome, Ausbildung, Weiterbildung<br>und Berufsausübung in
 
 (Medizinalberufeverordnung, MedBV)**[^1]**
 
-vom 27. Juni 2007 (Stand am 28. Mai 2020)
+vom 27. Juni 2007 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -81,7 +81,7 @@ Die MEBEKO trägt in einer Datenbank die relevanten Daten ein zu:
 - f. den anerkannten ausländischen Weiterbildungstiteln nach Artikel 21 Absatz 1 MedBG;
 - g. den nachgeprüften Weiterbildungstiteln nach Artikel 35 Absatz 1 MedBG;
 - h. den gleichwertigen Weiterbildungstiteln nach Artikel 36 Absatz 3 MedBG;
-- i.[^13] den Kandidatinnen und Kandidaten der eidgenössischen Prüfung in Humanmedizin 2020 nach Artikel 4*a* der Prüfungsverordnung MedBG vom 26. November 2008[^14], die die schriftliche Prüfung bestanden haben.
+- i.[^13] ...
 
 <sup>2</sup>
 
@@ -91,12 +91,12 @@ Das Sekretariat des Ressorts Ausbildung der MEBEKO erfasst folgende Daten zu den
 - b. Geburtsdatum und Geschlecht;
 - c. Korrespondenzsprache;
 - d. Heimatorte und Nationalitäten;
-- e. Versichertennummer nach Artikel 50*e*Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^15] über die Alters- und Hinterlassenenversicherung;
-- f. eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN[^16]);
+- e. Versichertennummer nach Artikel 50*e*Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^14] über die Alters- und Hinterlassenenversicherung;
+- f. eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN[^15]);
 - g. Adresse, Telefonnummer und E-Mail-Adresse;
 - h. die vorhandenen Sprachkenntnisse.
 
-<sup>2bis</sup> Es erfasst zu den Personen nach Absatz 1 Buchstabe i die Daten nach Absatz 2 Buchstaben a–e, g und h sowie den Hinweis, dass diese Personen provisorisch in der Datenbank eingetragen sind.[^17]
+<sup>2bis</sup> ...[^16]
 
 <sup>3</sup>
 
@@ -104,7 +104,7 @@ Zusätzlich erfasst es zu Inhaberinnen und Inhabern:
 
 - a. eines eidgenössischen Diploms nach Artikel 5 Absatz 1 MedBG: dieses Diplom mit Ausstellungsdatum und Ort der Diplomerteilung;
 - b. eines anerkannten ausländischen Diploms nach Artikel 15 Absatz 1 MedBG: dieses Diplom mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum der Anerkennung durch die MEBEKO;
-- c. eines Diploms nach Artikel 33*a* Absatz 2 Buchstabe a MedBG: dieses Diplom mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum der Eintragung im Register der universitären Medizinalberufe nach der Registerverordnung MedBG vom 5. April 2017[^18] (Medizinalberuferegister) durch die MEBEKO;
+- c. eines Diploms nach Artikel 33*a* Absatz 2 Buchstabe a MedBG: dieses Diplom mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum der Eintragung im Register der universitären Medizinalberufe nach der Registerverordnung MedBG vom 5. April 2017[^17] (Medizinalberuferegister) durch die MEBEKO;
 - d. eines nachgeprüften Diploms nach Artikel 35 Absatz 1 MedBG: dieses Diplom mit Ausstellungsdatum, Ort und Land der Erteilung sowie Datum der Nachprüfung durch die MEBEKO;
 - e. eines gleichwertigen Diploms nach Artikel 36 Absatz 3 MedBG: dieses Diplom mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum der Gleichwertigkeitsbescheinigung durch die MEBEKO.
 
@@ -126,17 +126,17 @@ Die MEBEKO bestätigt gegebenenfalls mit einer Bescheinigung auf Antrag der Inha
 
 ###### Art. 7 Periodische Prüfung der anerkannten Studiengänge in Chiropraktik
 
-<sup>1</sup> Das EDI prüft, ob die internationalen Qualitätsstandards, welche der Akkreditierung der anerkannten Studiengänge in Chiropraktik zugrunde liegen, den Qualitätsanforderungen des MedBG entsprechen. Dazu vergleicht es die internationalen Qualitätsstandards mit den Standards, welche die Schweizerische Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und -koordinationsgesetzes vom 30. September 2011[^19] gemäss den Vorgaben des MedBG erarbeitet hat.[^20]
+<sup>1</sup> Das EDI prüft, ob die internationalen Qualitätsstandards, welche der Akkreditierung der anerkannten Studiengänge in Chiropraktik zugrunde liegen, den Qualitätsanforderungen des MedBG entsprechen. Dazu vergleicht es die internationalen Qualitätsstandards mit den Standards, welche die Schweizerische Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und -koordinationsgesetzes vom 30. September 2011[^18] gemäss den Vorgaben des MedBG erarbeitet hat.[^19]
 
 <sup>2</sup> Die Überprüfung findet mindestens alle sieben Jahre statt.
 
-# 2. Abschnitt: Universitäre Ausbildung[^21]
+# 2. Abschnitt: Universitäre Ausbildung[^20]
 
-###### Art. 8[^22] Qualitätsstandards
+###### Art. 8[^21] Qualitätsstandards
 
 Das EDI erlässt die Qualitätsstandards, welche die spezifischen Akkreditierungskriterien für jeden universitären Medizinalberuf konkretisieren.
 
-###### Art. 9 International anerkannte Akkreditierungsinstitution für Studiengänge[^23]
+###### Art. 9 International anerkannte Akkreditierungsinstitution für Studiengänge[^22]
 
 Eine Akkreditierungsagentur gilt als international anerkannte Akkreditierungsinstitution gemäss Artikel 48 Absatz 1 MedBG, wenn sie namentlich folgende Kriterien erfüllt:
 
@@ -148,17 +148,17 @@ Eine Akkreditierungsagentur gilt als international anerkannte Akkreditierungsins
 
 # 3. Abschnitt: Weiterbildung
 
-###### Art. 10[^24] Dauer
+###### Art. 10[^23] Dauer
 
 Die Dauer der Weiterbildung für jeden einzelnen Weiterbildungstitel richtet sich nach den Anhängen 1–3*a*.
 
 ###### Art. 11 Akkreditierung der Weiterbildungsgänge
 
-<sup>1</sup> Das Akkreditierungsorgan gemäss Artikel 48 Absatz 2 MedBG ist die Schweizerische Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und ‑koordinationsgesetzes vom 30. September 2011[^25].[^26]
+<sup>1</sup> Das Akkreditierungsorgan gemäss Artikel 48 Absatz 2 MedBG ist die Schweizerische Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und ‑koordinationsgesetzes vom 30. September 2011[^24].[^25]
 
-<sup>2</sup> Die verantwortliche Weiterbildungsorganisation hat das Akkreditierungsgesuch spätestens zwei Jahre vor Ablauf der Geltungsdauer der Akkreditierung einzureichen.[^27]
+<sup>2</sup> Die verantwortliche Weiterbildungsorganisation hat das Akkreditierungsgesuch spätestens zwei Jahre vor Ablauf der Geltungsdauer der Akkreditierung einzureichen.[^26]
 
-<sup>3</sup> ...[^28]
+<sup>3</sup> ...[^27]
 
 <sup>4</sup> Sobald das Akkreditierungsgesuch vorliegt, nimmt das Akkreditierungsorgan die Fremdevaluation auf.
 
@@ -166,7 +166,7 @@ Die Dauer der Weiterbildung für jeden einzelnen Weiterbildungstitel richtet sic
 
 <sup>6</sup> Das EDI erlässt zur Konkretisierung des Akkreditierungskriteriums gemäss Artikel 25 Absatz 1 Buchstabe b MedBG Qualitätsstandards in einer Verordnung.
 
-# 3a. Abschnitt:[^29] Sprachkenntnisse nach Artikel 33a MedBG
+# 3a. Abschnitt:[^28] Sprachkenntnisse nach Artikel 33a MedBG
 
 ###### Art. 11a Notwendige Sprachkenntnisse nach Artikel 33a Absatz 1 Buchstabe b MedBG
 
@@ -176,7 +176,7 @@ Die universitäre Medizinalperson muss in der Sprache, in der sie den Beruf aus�
 
 <sup>1</sup>
 
-Vorübergehend können universitäre Medizinalpersonen ihren Beruf unter fachlicher Aufsicht ausüben, ohne die Sprachkenntnisse nach Artikel 11*a* nachzuweisen, wenn:[^30]
+Vorübergehend können universitäre Medizinalpersonen ihren Beruf unter fachlicher Aufsicht ausüben, ohne die Sprachkenntnisse nach Artikel 11*a* nachzuweisen, wenn:[^29]
 
 - a. die Sicherstellung der Patientenversorgung es erfordert;
 - b. keine universitäre Medizinalperson gefunden werden konnte, welche diese Sprachkenntnisse nachweisen kann; und
@@ -198,7 +198,7 @@ Die Sprachkenntnisse können nachgewiesen werden mit:
 
 <sup>3</sup> Es wird grundsätzlich davon ausgegangen, dass die mündlichen und schriftlichen Kenntnisse der Hauptsprache der universitären Medizinalperson für die Eintragung ausreichend sind. Im Zweifelsfall kann die MEBEKO einen Nachweis für die Beherrschung der Sprache verlangen.
 
-# 3b. Abschnitt:[^31] Mindestanforderungen an die einem Diplom nach Artikel 33a Absatz 2 Buchstabe a MedBG zugrunde liegende Ausbildung
+# 3b. Abschnitt:[^30] Mindestanforderungen an die einem Diplom nach Artikel 33a Absatz 2 Buchstabe a MedBG zugrunde liegende Ausbildung
 
 ###### Art. 11d
 
@@ -214,7 +214,7 @@ Ein im Ausland erworbenes Diplom, das im Ausstellungsstaat zur Ausübung eines u
 
 ###### Art. 12 Berufsbezeichnung
 
-<sup>1</sup> Für die Bezeichnung des Arzt-, Zahnarzt-, Apotheker-, Chiropraktor- oder Tierarztberufes sind eidgenössische Diplome entsprechend ihrem offiziellen Wortlaut und anerkannte ausländische Diplome gemäss Umschreibung in der Richtlinie 2005/36/EG[^32] zu verwenden. Anerkannte ausländische Diplome dürfen auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des Herkunftslandes verwendet werden.[^33]
+<sup>1</sup> Für die Bezeichnung des Arzt-, Zahnarzt-, Apotheker-, Chiropraktor- oder Tierarztberufes sind eidgenössische Diplome entsprechend ihrem offiziellen Wortlaut und anerkannte ausländische Diplome gemäss Umschreibung in der Richtlinie 2005/36/EG[^31] zu verwenden. Anerkannte ausländische Diplome dürfen auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des Herkunftslandes verwendet werden.[^32]
 
 <sup>2</sup>
 
@@ -223,26 +223,26 @@ Eidgenössische und anerkannte ausländische Weiterbildungstitel müssen für di
 - a. für den Arztberuf: nach Anhang 1;
 - b. für den Zahnarztberuf: nach Anhang 2;
 - c. für den Chiropraktorenberuf: nach Anhang 3;
-- d. für den Apothekerberuf: nach Anhang 3*a*.[^34]
+- d. für den Apothekerberuf: nach Anhang 3*a*.[^33]
 
-<sup>2bis</sup> Sie dürfen auch mit einem praxisüblichen Synonym verwendet werden, soweit dieses nicht irreführend ist. Anerkannte ausländische Weiterbildungstitel dürfen auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des Herkunftslandes verwendet werden.[^35]
+<sup>2bis</sup> Sie dürfen auch mit einem praxisüblichen Synonym verwendet werden, soweit dieses nicht irreführend ist. Anerkannte ausländische Weiterbildungstitel dürfen auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des Herkunftslandes verwendet werden.[^34]
 
-<sup>3</sup> Nicht gemäss der Richtlinie 2005/36/EG anerkannte ausländische Diplome und Weiterbildungstitel dürfen nicht als Berufsbezeichnung verwendet werden.[^36]
+<sup>3</sup> Nicht gemäss der Richtlinie 2005/36/EG anerkannte ausländische Diplome und Weiterbildungstitel dürfen nicht als Berufsbezeichnung verwendet werden.[^35]
 
 <sup>4</sup> Personen gemäss Artikel 36 Absatz 3 MedBG dürfen ihr Diplom und ihren Weiterbildungstitel im Wortlaut und in der Landessprache ihres Ausstellungsstaates unter Beifügung des Herkunftslandes sowie einer Übersetzung in eine schweizerische Landessprache verwenden.
 
 <sup>5</sup> Die Kantone treffen die nötigen Massnahmen.
 
-###### Art. 13[^37]
+###### Art. 13[^36]
 
-###### Art. 14 Berufsausübung für Inhaberinnen und Inhaber von Diplomen und Weiterbildungstiteln aus Nicht-EU-Staaten und aus Nicht‑EFTA-Staaten[^38]
+###### Art. 14 Berufsausübung für Inhaberinnen und Inhaber von Diplomen und Weiterbildungstiteln aus Nicht-EU-Staaten und aus Nicht‑EFTA-Staaten[^37]
 
 <sup>1</sup>
 
 Personen nach Artikel 36 Absatz 3 MedBG mit einem Diplom oder Weiterbildungstitel aus einem Staat, mit dem die Schweiz keinen Vertrag über die gegenseitige Anerkennung abgeschlossen hat, können ihren Beruf in eigener fachlicher Verantwortung ausüben, wenn sie:
 
 - a. eine Lehrverantwortung in einem akkreditierten Studien- oder Weiterbildungsgang in einem Spital übernehmen und ihren Beruf innerhalb dieses Spitals in eigener fachlicher Verantwortung ausüben; oder
-- b. ihren Beruf ausüben in einem Gebiet, in dem nachweislich medizinische Unterversorgung besteht.[^39]
+- b. ihren Beruf ausüben in einem Gebiet, in dem nachweislich medizinische Unterversorgung besteht.[^38]
 
 <sup>2</sup> Zum Nachweis der fachlichen und institutionellen Gleichwertigkeit legen die Personen gemäss Artikel 36 Absatz 3 MedBG der zuständigen kantonalen Aufsichtsbehörde eine Gleichwertigkeitsbescheinigung der MEBEKO zu ihrem Diplom oder Weiterbildungstitel vor.
 
@@ -258,35 +258,35 @@ Personen nach Artikel 36 Absatz 3 MedBG mit einem Diplom oder Weiterbildungstite
 
 <sup>3</sup> Die verfügende Behörde kann in begründeten Fällen einen angemessenen Kostenvorschuss verlangen.
 
-<sup>4</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^40].
+<sup>4</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^39].
 
 # 6. Abschnitt: Schlussbestimmungen
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Oktober 2001[^41] über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
+Die Verordnung vom 17. Oktober 2001[^40] über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
 
 ###### Art. 17 Änderung bisherigen Rechts
 
-...[^42]
+...[^41]
 
 ###### Art. 18 Übergangsbestimmungen
 
-<sup>1–8</sup> ...[^43]
+<sup>1–8</sup> ...[^42]
 
 <sup>9</sup> Die bestandene erste interkantonale Prüfung in Chiropraktik entspricht für die Zulassung zur Weiterbildung gemäss Artikel 19 Absatz 1 MedBG einem entsprechenden eidgenössischen Diplom.
 
-###### Art. 18a[^44] Übergangsbestimmungen zur Änderung vom 17. November 2010
+###### Art. 18a[^43] Übergangsbestimmungen zur Änderung vom 17. November 2010
 
-<sup>1</sup> ...[^45]
+<sup>1</sup> ...[^44]
 
 <sup>2</sup> Personen, die vor Inkrafttreten der Änderung vom 17. November 2010 dieser Verordnung einen eidgenössischen Weiterbildungstitel in Allgemeinmedizin oder Innerer Medizin erworben haben, können entweder den bisherigen eidgenössischen Weiterbildungstitel weiter verwenden oder den neuen eidgenössischen Weiterbildungstitel in Allgemeiner Innerer Medizin auf Antrag hin voraussetzungslos erwerben.
 
-<sup>3</sup> ...[^46]
+<sup>3</sup> ...[^45]
 
 <sup>4</sup> Personen, die vor der Schaffung der eidgenössischen Weiterbildungstitel in Spital- bzw. Offizinpharmazie einen entsprechenden privatrechtlichen Weiterbildungstitel erworben haben, dürfen sich als Fachapothekerin/Fachapotheker in Spital- bzw. Offizinpharmazie bezeichnen.
 
-###### Art. 18b[^47] Übergangsbestimmungen zur Änderung vom 5. April 2017
+###### Art. 18b[^46] Übergangsbestimmungen zur Änderung vom 5. April 2017
 
 <sup>1</sup>
 
@@ -316,7 +316,7 @@ Anhang 1
 
 # Weiterbildung für Ärztinnen und Ärzte
 
-## 1. Weiterbildungsbereiche und -dauer nach Artikel 25 <br>der Richtlinie 2005/36/EG[^48]
+## 1. Weiterbildungsbereiche und -dauer nach Artikel 25 <br>der Richtlinie 2005/36/EG[^47]
 
 | Anästhesiologie | 5 Jahre |
 |---|---|
@@ -380,7 +380,7 @@ Anhang 2
 
 # Weiterbildung für Zahnärztinnen und Zahnärzte
 
-## 1. Weiterbildungsbereiche und -dauer nach Artikel 35 <br>der Richtlinie 2005/36/EG[^49]
+## 1. Weiterbildungsbereiche und -dauer nach Artikel 35 <br>der Richtlinie 2005/36/EG[^48]
 
 | Kieferorthopädie | 4 Jahre |
 |---|---|
@@ -398,7 +398,7 @@ Anhang 3
 
 # Weiterbildung für Chiropraktorinnen und Chiropraktoren
 
-## Weiterbildungsbereiche und -dauer in Chiropraktik <br>nach den Artikeln 10–15 der Richtlinie 2005/36/EG[^50]
+## Weiterbildungsbereiche und -dauer in Chiropraktik <br>nach den Artikeln 10–15 der Richtlinie 2005/36/EG[^49]
 
 | Fachchiropraktik | 2½ Jahre |
 |---|---|
@@ -409,7 +409,7 @@ Anhang 3a
 
 # Weiterbildung für Apothekerinnen und Apotheker
 
-## Weiterbildungsbereiche und -dauer in Pharmazie nach den Artikeln 10–15 der Richtlinie 2005/36/EG[^51]
+## Weiterbildungsbereiche und -dauer in Pharmazie nach den Artikeln 10–15 der Richtlinie 2005/36/EG[^50]
 
 | Offizinpharmazie | 2 Jahre |
 |---|---|
@@ -467,41 +467,40 @@ Es werden folgende Gebühren festgelegt:
 [^11]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
 [^12]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^13]: Eingefügt durch Ziff. I 1 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^14]: SR 811.113.3
-[^15]: SR 831.10
-[^16]: GLN steht für Global Location Number.
-[^17]: Eingefügt durch Ziff. I 1 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^18]: SR 811.117.3
-[^19]: SR 414.20
-[^20]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^14]: SR 831.10
+[^15]: GLN steht für Global Location Number.
+[^16]: Eingefügt durch Ziff. I 1 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
+[^17]: SR 811.117.3
+[^18]: SR 414.20
+[^19]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^20]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^21]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^22]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^23]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^24]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
-[^25]: SR 414.20
-[^26]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
-[^27]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^28]: Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4651).
-[^29]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^30]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 49).
-[^31]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^32]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils verbindlichen Fassung.
-[^33]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4651).
-[^34]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
-[^35]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
-[^36]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4651).
-[^37]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
-[^38]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^39]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 49).
-[^40]: SR 172.041.1
-[^41]: [AS 2002 1189 1403, 2004 3869]
-[^42]: Die Änderung kann unter AS 2007 4055 konsultiert werden.
-[^43]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5419).
-[^44]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
+[^23]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
+[^24]: SR 414.20
+[^25]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^26]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
+[^27]: Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4651).
+[^28]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
+[^29]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 49).
+[^30]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
+[^31]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils verbindlichen Fassung.
+[^32]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4651).
+[^33]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
+[^34]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
+[^35]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4651).
+[^36]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
+[^37]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
+[^38]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 49).
+[^39]: SR 172.041.1
+[^40]: [AS 2002 1189 1403, 2004 3869]
+[^41]: Die Änderung kann unter AS 2007 4055 konsultiert werden.
+[^42]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5419).
+[^43]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
+[^44]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2705).
 [^45]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2705).
-[^46]: Aufgehoben durch Ziff. I der V vom 5. April 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 2705).
-[^47]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^48]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils verbindlichen Fassung.
+[^46]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
+[^47]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils verbindlichen Fassung.
+[^48]: Siehe Fussnote zu Anhang 1 Ziff. 1.
 [^49]: Siehe Fussnote zu Anhang 1 Ziff. 1.
-[^50]: Siehe Fussnote zu Anhang 1 Ziff. 1.
-[^51]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils verbindlichen Fassung.
+[^50]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils verbindlichen Fassung.
