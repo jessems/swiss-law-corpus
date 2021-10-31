@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.640"
 title: "Verordnung über das Alpregister im Grundbuch"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/4737/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1309"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über das Alpregister im
 Grundbuch
-vom 22. November 2004 (Stand 1. Dezember 2014)
+vom 22. November 2004 (Stand 1. November 2021)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 59 Abs. 3 und Art. 949 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB) sowie Art. 99 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 29. April 2012 (EG
 ZGB), *
@@ -37,8 +37,26 @@ des Kantons Appenzell I.Rh. mit selbständigen Anteilrechten Dritter
 von Alpgenossenschaften mit selbständigen Anteilrechten
 
 stehen.
+Art. 1a *
+1
+
+Begriffsbestimmung
+
+In dieser Verordnung gilt als Grundbuchamt
+
+a)
+b)
+
+im inneren Landesteil das Grundbuch- und Erbschaftsamt Appenzell;
+im äusseren Landesteil das Grundbuchamt Oberegg.
+
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+211.640
 Art. 2
 
+Kanton Appenzell Innerrhoden
 Anteilrechte
 
 Die Anteilrechte (Hüttenrechte) sind von Gesetzes wegen den Grundstücken im Sinne von Art. 655 Abs. 2 Ziff. 2. ZGB gleichgestellt. Die Anteilrechte umfassen:
@@ -46,21 +64,13 @@ Die Anteilrechte (Hüttenrechte) sind von Gesetzes wegen den Grundstücken im Si
 
 a)
 b)
+c)
 
 die anteilmässigen Nutzungsrechte (Bruchteile der Gesamtnutzung
 der Alp) im Sinne des Alpgesetzes vom 30. April 1995 an einer
 Gemeinen Alp;
 Nutzungsrechte im Sinne der Statuten der Alpgenossenschaften an
 einer bestimmten Privaten Alp aufgrund der zugeteilten Anzahl Stösse (1 Stoss = 1 Kuhrecht);
-
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-211.640
-c)
-
-Kanton Appenzell Innerrhoden
-
 Rechte, als Eigentümer1) landwirtschaftliche Bauten (Alphütte, Stallbauten usw.) zu erstellen und zu betreiben.
 
 Die Veräusserung von Anteilrechten und die Begründung von beschränkten dinglichen Rechten an ihnen bedarf zu ihrer Gültigkeit der Eintragung in
@@ -93,7 +103,16 @@ Das Alpregister bildet einen Bestandteil des Grundbuches. Es kann auf Papier ode
 werden.
 2
 
+1)
+
+2
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Kanton Appenzell Innerrhoden
 3
+
+211.640
 
 In das Alpregister sind einzutragen:
 
@@ -111,16 +130,7 @@ Andere Dienstbarkeiten als Nutzniessungsrechte können an Anteilrechten
 nicht begründet werden.
 4
 
-1)
-
-2
-
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Kanton Appenzell Innerrhoden
 Art. 4
-
-211.640
 
 Eintragung des Kantons bzw. der Alpgenossenschaft
 
@@ -144,6 +154,12 @@ Alpbüchleins dem Grundbuchamt sofort schriftliche Mitteilung zu machen.
 Der diesbezügliche Beschluss des Grossen Rates ist dem Grundbuchamt
 einzureichen.
 4
+
+3
+
+211.640
+
+Kanton Appenzell Innerrhoden
 
 II. Anlage der Hauptbuchblätter über die Anteilrechte
 Art. 5
@@ -169,12 +185,8 @@ machen.
 
 Die Eingabefrist beträgt einen Monat ab Datum der Publikation.
 
-3
-
-211.640
 Art. 6
 
-Kanton Appenzell Innerrhoden
 Bereinigung der Anmeldungen
 
 Das Grundbuchamt erledigt hinsichtlich der Gemeinen Alpen zusammen
@@ -197,7 +209,12 @@ Forstwirtschaftsdepartementes bezüglich der Gemeinen Alpen bzw. der Vorstand de
 der Anteilrechtseigentümer und die an den Anteilrechten bestehenden Rechte und Lasten zur grundbuchlichen Behandlung an.
 3
 
+4
+
+Kanton Appenzell Innerrhoden
 Art. 7
+
+211.640
 
 Einrichtung des Alpregisters
 
@@ -219,18 +236,12 @@ c)
 d)
 e)
 
-4
-
 die Bezeichnung des Eigentümers;
 die Art des Eigentums (Grundstücksbeschrieb): Umfang der Anteilrechte (Gemeine Alpen), Anzahl Stösse (Private Alpen), Bauten mit
 Gebäude-Nummern;
 die Erwerbsart;
 die Nutzniessungsrechte;
 die Grundpfandrechte.
-
-Kanton Appenzell Innerrhoden
-
-211.640
 
 Die Hauptbuchblätter über die Anteilrechte sind zu nummerieren. Sie haben einen Hinweis auf die Stammliegenschaft zu enthalten. Die Hauptbuchblätter der Stammliegenschaften haben zusätzlich zu enthalten:
 2
@@ -267,6 +278,12 @@ Nach Erledigung allfälliger Einsprachen unterbreitet das Grundbuchamt die
 Hauptbuchblätter über die Anteilrechte der Standeskommission zur Prüfung.
 1
 
+5
+
+211.640
+
+Kanton Appenzell Innerrhoden
+
 Gestützt auf die vorgenommene Verifikation setzt die Standeskommission
 die Hauptbuchblätter über die Anteilrechte in Kraft und meldet dieselben zur
 Eintragung im Grundbuch an.
@@ -281,12 +298,6 @@ Gebühren
 
 Für die erstmalige Anlage der Hauptbuchblätter über die Anteilrechte werden keine Gebühren erhoben.
 1
-
-5
-
-211.640
-
-Kanton Appenzell Innerrhoden
 
 III. Führung der Hauptbuchblätter über die Anteilrechte
 Art. 12
@@ -317,6 +328,12 @@ bemessen sich nach der Verordnung über die Gebühren der kantonalen
 Verwaltung (GebV).
 1
 
+6
+
+Kanton Appenzell Innerrhoden
+
+211.640
+
 IV. Schlussbestimmungen
 Art. 15
 
@@ -327,9 +344,9 @@ Diese Verordnung tritt nach Annahme durch den Grossen Rat unter Vorbehalt der Ge
 
 1)
 
-6
-
 Vom Eidg. Justiz- und Polizeidepartement genehmigt am 16. Dezember 2004.
+
+7
 
 211.640
 
@@ -366,7 +383,17 @@ geändert
 
 -
 
-7
+25.10.2021
+
+01.11.2021
+
+Art. 1a
+
+eingefügt
+
+2021-35
+
+8
 
 211.640
 
@@ -403,4 +430,14 @@ geändert
 
 -
 
-8
+Art. 1a
+
+25.10.2021
+
+01.11.2021
+
+eingefügt
+
+2021-35
+
+9
