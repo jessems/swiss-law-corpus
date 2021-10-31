@@ -3,100 +3,60 @@ jurisdiction: "BE"
 number: "439.182.8"
 title: "Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/133079/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/242479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23712"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen
 
-439.182.8
-
-Grossratsbeschluss
-betreffend den Beitritt zur Interkantonalen Vereinbarung zur
-Harmonisierung von Ausbildungsbeiträgen
-vom 30.03.2011 (Stand 01.08.2011)
+vom 30.03.2011 (Stand 01.11.2021)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 74 Absatz 2 der Kantonsverfassung 1),auf Antrag des Regierungsrates,
+
+gestützt auf Artikel 74 Absatz 2 der Kantonsverfassung[^1],auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-1
-Der Kanton Bern tritt der unter der BSG-Nummer 439.182.8-1 veröffentlichten
-Interkantonalen Vereinbarung vom 18. Juni 2009 zur Harmonisierung der Ausbildungsbeiträge bei.
-Art. 2
-1
-Der Regierungsrat wird ermächtigt, Änderungen der Interkantonalen Vereinbarung zuzustimmen, soweit es sich um geringfügige Änderungen des Verfahrens und der Organisation handelt.
-Art. 3
-1
-Der Regierungsrat wird ermächtigt, die Interkantonale Vereinbarung gemäss
-Artikel 24 zu kündigen.
-Art. 4
-1
-Die zuständige Stelle der Erziehungsdirektion wird ermächtigt, den Kanton in
-der Konferenz der Vereinbarungskantone gemäss Artikel 20 zu vertreten. Beschlüsse gemäss Artikel 20 Absatz 1 Buchstabe a müssen vorgängig dem Regierungsrat zur Genehmigung unterbreitet werden, wenn sie die Höchstansätze
-des Kantons übersteigen.
-Art. 5
-1
-Dieser Beschluss tritt am 1. August 2011 in Kraft.
 
-1)
+###### Art. 1
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-11-89
+<sup>1</sup> Der Kanton Bern tritt der unter der BSG-Nummer 439.182.8-1 veröffentlichten Interkantonalen Vereinbarung vom 18. Juni 2009 zur Harmonisierung der Ausbildungsbeiträge bei.
 
-439.182.8
+###### Art. 2
 
-2
+<sup>1</sup> Der Regierungsrat wird ermächtigt, Änderungen der Interkantonalen Vereinbarung zuzustimmen, soweit es sich um geringfügige Änderungen des Verfahrens und der Organisation handelt.
 
-Art. 6
-1
-Dieser Beschluss unterliegt der fakultativen Volksabstimmung.
+###### Art. 3
 
-Bern, 30. März 2011
+<sup>1</sup> Der Regierungsrat wird ermächtigt, die Interkantonale Vereinbarung gemäss Artikel 24 zu kündigen.
 
-Im Namen des Grossen Rates
-Der Präsident: Fischer
-Der Staatsschreiber: Nuspliger
+###### Art. 4
 
-3
+<sup>1</sup> Die zuständige Stelle der Bildungs- und Kulturdirektion wird ermächtigt, den Kanton in der Konferenz der Vereinbarungskantone gemäss Artikel 20 zu vertreten. Beschlüsse gemäss Artikel 20 Absatz 1 Buchstabe a müssen vorgängig dem Regierungsrat zur Genehmigung unterbreitet werden, wenn sie die Höchstansätze des Kantons übersteigen. \*
 
-439.182.8
+###### Art. 5
+
+<sup>1</sup> Dieser Beschluss tritt am 1. August 2011 in Kraft.
+
+###### Art. 6
+
+<sup>1</sup> Dieser Beschluss unterliegt der fakultativen Volksabstimmung.
+
+Bern, 30. März 2011 Im Namen des Grossen Rates Der Präsident: Fischer Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-30.03.2011
 
-Inkrafttreten
-01.08.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-89
-
-439.182.8
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 30.03.2011 | 01.08.2011 | Erlass | Erstfassung | 11-89 |
+| 01.09.2021 | 01.11.2021 | Art. 4 Abs. 1 | geändert | 21-067 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-30.03.2011
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.03.2011 | 01.08.2011 | Erstfassung | 11-89 |
+| Art. 4 Abs. 1 | 01.09.2021 | 01.11.2021 | geändert | 21-067 |
 
-Inkrafttreten
-01.08.2011
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-11-89
+[^1]: BSG 101.1
