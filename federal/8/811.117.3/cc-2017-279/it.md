@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/279"
 title: "Ordinanza del 5 aprile 2017 sul registro delle professioni mediche universitarie (Ordinanza sul registro LPMed)"
 lang: "it"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20200528/it/xml/fedlex-data-admin-ch-eli-cc-2017-279-20200528-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2017-279-20211101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul registro delle professioni mediche universitarie
 
 (Ordinanza sul registro LPMed)
 
-del 5 aprile 2017 (Stato 28 maggio 2020) (Stato 28 maggio 2020)
+del 5 aprile 2017 (Stato 1° novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -68,7 +68,7 @@ La Commissione delle professioni mediche (MEBEKO) iscrive nel registro delle pro
 - k. i diplomi di cui all’articolo 33*a* capoverso 2 lettera a LPMed con la data d’emissione, il luogo e il Paese di rilascio, nonché la data d’iscrizione nel registro;
 - l. il numero d’identificazione delle persone (GLN[^4]).
 
-<sup>2</sup> Iscrive i dati di cui al capoverso 1 lettere a–f dei candidati all’esame federale di medicina umana 2020 di cui all’articolo 4*a* dell’ordinanza del 26 novembre 2008[^5] sugli esami LPMed che hanno superato l’esame scritto, nonché l’indicazione che queste persone sono iscritte provvisoriamente nella banca dati. Cancella l’iscrizione entro il 31 ottobre 2021 se entro questa data il candidato non ha conseguito il diploma federale.[^6]
+<sup>2</sup> ...[^5]
 
 ###### Art. 4 UFSP
 
@@ -86,13 +86,13 @@ L’UFSP iscrive nel registro delle professioni mediche:
 
 ###### Art. 5 Organizzazioni di perfezionamento
 
-<sup>1</sup> Le organizzazioni responsabili del perfezionamento nelle professioni mediche universitarie (organizzazioni di perfezionamento) iscrivono nel registro delle professioni mediche i titoli federali di perfezionamento secondo gli allegati 1–3*a* dell’ordinanza del 27 giugno 2007[^7] sulle professioni mediche con la data e il luogo di rilascio del titolo di perfezionamento.
+<sup>1</sup> Le organizzazioni responsabili del perfezionamento nelle professioni mediche universitarie (organizzazioni di perfezionamento) iscrivono nel registro delle professioni mediche i titoli federali di perfezionamento secondo gli allegati 1–3*a* dell’ordinanza del 27 giugno 2007[^6] sulle professioni mediche con la data e il luogo di rilascio del titolo di perfezionamento.
 
 <sup>2</sup>
 
 L’organizzazione responsabile del perfezionamento dei medici è responsabile per l’iscrizione:
 
-- a. delle qualifiche di perfezionamento di diritto privato necessarie per fatturare prestazioni secondo la legge federale del 18 marzo 1994[^8] sull’assicurazione malattie; e
+- a. delle qualifiche di perfezionamento di diritto privato necessarie per fatturare prestazioni secondo la legge federale del 18 marzo 1994[^7] sull’assicurazione malattie; e
 - b. della data di rilascio di tali qualifiche secondo l’allegato 2.
 
 <sup>3</sup> Le organizzazioni di perfezionamento possono iscrivere a titolo facoltativo nel registro delle professioni mediche altre qualifiche di perfezionamento di diritto privato.
@@ -101,14 +101,14 @@ L’organizzazione responsabile del perfezionamento dei medici è responsabile p
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) iscrive nel registro delle professioni mediche:
 
-- a. gli attestati di capacità di «veterinario ufficiale dirigente» e di «veterinario ufficiale» di cui all’articolo 1 lettere b e c dell’ordinanza del 16 novembre 2011[^9] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico;
-- b. il certificato di attitudine tecnica di «veterinario responsabile tecnico» di cui all’articolo 20 dell’ordinanza del 18 agosto 2004[^10]<sup>.</sup> sui medicamenti veterinari.
+- a. gli attestati di capacità di «veterinario ufficiale dirigente» e di «veterinario ufficiale» di cui all’articolo 1 lettere b e c dell’ordinanza del 16 novembre 2011[^8] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico;
+- b. il certificato di attitudine tecnica di «veterinario responsabile tecnico» di cui all’articolo 20 dell’ordinanza del 18 agosto 2004[^9]<sup>.</sup> sui medicamenti veterinari.
 
 ###### Art. 7 Cantoni
 
 <sup>1</sup>
 
-Per le persone che esercitano una professione medica, le autorità cantonali competenti iscrivono nel registro delle professioni mediche i seguenti dati concernenti l’esercizio della professione sotto la propria responsabilità professionale:[^11]
+Per le persone che esercitano una professione medica, le autorità cantonali competenti iscrivono nel registro delle professioni mediche i seguenti dati concernenti l’esercizio della professione sotto la propria responsabilità professionale:[^10]
 
 - a. il Cantone che ha rilasciato l’autorizzazione all’esercizio della professione;
 - b. la base legale in virtù della quale è stata rilasciata l’autorizzazione all’esercizio della professione;
@@ -120,7 +120,7 @@ Per le persone che esercitano una professione medica, le autorità cantonali com
 - e. l’indirizzo dello studio medico o dell’azienda;
 - f. l’indicazione se lo studio medico o l’azienda è una ditta individuale;
 - g. l’indicazione se una persona che esercita una professione medica è autorizzata a dispensare direttamente medicamenti secondo il diritto cantonale;
-- h. l’indicazione se una persona che esercita una professione medica è autorizzata a dispensare direttamente medicamenti secondo l’articolo 66 capoverso 2 dell’ordinanza del 25 maggio 2011[^12] sul controllo degli stupefacenti (OCStup);
+- h. l’indicazione se una persona che esercita una professione medica è autorizzata a dispensare direttamente medicamenti secondo l’articolo 66 capoverso 2 dell’ordinanza del 25 maggio 2011[^11] sul controllo degli stupefacenti (OCStup);
 - i. eventuali osservazioni relative alla dispensazione diretta di cui alla lettera h;
 - j. la portata dell’autorizzazione a utilizzare sostanze stupefacenti secondo l’articolo 75 capoverso 1 OCStup;
 - k eventuali osservazioni in merito all’utilizzazione di sostanze stupefacenti di cui alla lettera j;
@@ -132,12 +132,12 @@ Per le persone che esercitano una professione medica, le autorità cantonali com
 Esse possono iscrivere nel registro anche i seguenti dati:
 
 - a. la data di scadenza dell’autorizzazione all’esercizio della professione;
-- b. [^13] il nome dello studio medico o dell’azienda e i relativi numeri di telefono e indirizzi di posta elettronica;
+- b. [^12] il nome dello studio medico o dell’azienda e i relativi numeri di telefono e indirizzi di posta elettronica;
 - c. la forma giuridica delle persone giuridiche e il loro numero d’identificazione delle imprese (IDI);
 - d. l’indicazione se una persona che esercita una professione medica in ambito di medicina umana, odontoiatria, farmacia o chiropratica è autorizzata o no a fatturare prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie;
 - e. osservazioni relative alla dispensazione diretta secondo il capoverso 1 lettera g.
 
-<sup>3</sup> … [^14]
+<sup>3</sup> … [^13]
 
 <sup>4</sup>
 
@@ -159,8 +159,8 @@ Esse annunciano senza indugio all’UFSP i seguenti dati personali degni di part
 - c. gli avvertimenti con il motivo e la data della decisione;
 - d. gli ammonimenti con il motivo e la data della decisione;
 - e. la comminazione di multe con il motivo e la data della decisione e l’importo delle stesse;
-- f. [^15] i divieti temporanei all’esercizio della professione sotto la propria responsabilità professionale con il motivo e la data della decisione nonché la data di inizio e di fine del divieto;
-- g. [^16] i divieti definitivi all’esercizio della professione sotto la propria responsabilità professionale con il motivo e la data della decisione;
+- f. [^14] i divieti temporanei all’esercizio della professione sotto la propria responsabilità professionale con il motivo e la data della decisione nonché la data di inizio e di fine del divieto;
+- g. [^15] i divieti definitivi all’esercizio della professione sotto la propria responsabilità professionale con il motivo e la data della decisione;
 - h. le misure disciplinari di cui all’articolo 52 capoverso 1 lettera b LPMed che ordinano in virtù del diritto cantonale nei confronti di persone che esercitano una professione medica soggette alla LPMed, con il motivo e la data della decisione.
 
 <sup>7</sup> Esse comunicano senza indugio all’UFSP la data del decesso di una persona che esercita una professione medica.
@@ -194,7 +194,7 @@ L’UFSP consente l’accesso ai dati accessibili al pubblico tramite un’inter
 
 <sup>2</sup> I fornitori di dati hanno accesso, tramite l’interfaccia standard, unicamente ai dati che riguardano le professioni mediche nel loro settore di compiti e sono necessari all’adempimento dei loro compiti nel quadro della LPMed.
 
-<sup>3</sup> I servizi pubblici e privati ottengono l’accesso, tramite l’interfaccia standard, unicamente ai dati che riguardano le professioni mediche nel loro settore di compiti e che sono necessari all’adempimento dei loro compiti. L’accesso è concesso solo su richiesta scritta.[^17]
+<sup>3</sup> I servizi pubblici e privati ottengono l’accesso, tramite l’interfaccia standard, unicamente ai dati che riguardano le professioni mediche nel loro settore di compiti e che sono necessari all’adempimento dei loro compiti. L’accesso è concesso solo su richiesta scritta.[^16]
 
 <sup>4</sup> L’UFSP pubblica in Internet un elenco dei servizi di cui al capoverso 1 lettera b a cui è stato accordato l’accesso ai dati tramite l’interfaccia standard.
 
@@ -202,7 +202,7 @@ L’UFSP consente l’accesso ai dati accessibili al pubblico tramite un’inter
 
 <sup>1</sup>
 
-L’UFSP mette a disposizione dei seguenti servizi i dati del registro delle professioni mediche accessibili al pubblico:[^18]
+L’UFSP mette a disposizione dei seguenti servizi i dati del registro delle professioni mediche accessibili al pubblico:[^17]
 
 - a. dell’UST: a scopi statistici;
 - b. dei servizi pubblici e privati in forma anonimizzata: a scopi di ricerca, purché sia dimostrato che il progetto di ricerca è d’interesse pubblico e purché i dati siano necessari per il progetto di ricerca.
@@ -211,9 +211,9 @@ L’UFSP mette a disposizione dei seguenti servizi i dati del registro delle pro
 
 ###### Art. 13 Comunicazione di dati personali degni di particolare protezione alle autorità competenti
 
-<sup>1</sup> La domanda di informazioni su dati personali degni di particolare protezione di cui all’articolo 53 capoverso 1 LPMed[^19] deve essere presentata elettronicamente all’interno del registro delle professioni mediche.
+<sup>1</sup> La domanda di informazioni su dati personali degni di particolare protezione di cui all’articolo 53 capoverso 1 LPMed[^18] deve essere presentata elettronicamente all’interno del registro delle professioni mediche.
 
-<sup>2</sup> La domanda di informazioni su dati personali degni di particolare protezione di cui all’articolo 53 capoverso 2 LPMed[^20] può essere presentata in forma cartacea o per posta elettronica.
+<sup>2</sup> La domanda di informazioni su dati personali degni di particolare protezione di cui all’articolo 53 capoverso 2 LPMed[^19] può essere presentata in forma cartacea o per posta elettronica.
 
 <sup>3</sup> L’UFSP comunica alle autorità competenti che ne hanno fatto richiesta i dati personali degni di particolare protezione di cui all’articolo 7 capoverso 6 mediante una connessione sicura.
 
@@ -257,16 +257,16 @@ L’UFSP mette a disposizione dei seguenti servizi i dati del registro delle pro
 
 Gli utenti dell’interfaccia standard di cui all’articolo 11 capoverso 1 lettera b sono tenuti al pagamento dei seguenti emolumenti, a dipendenza dell’onere:
 
-- a. [^21] un emolumento unico di 2000 franchi al massimo per la consulenza, per la programmazione dell’interfaccia standard, il certificato e l’istruzione degli utenti;
+- a. [^20] un emolumento unico di 2000 franchi al massimo per la consulenza, per la programmazione dell’interfaccia standard, il certificato e l’istruzione degli utenti;
 - b. un emolumento annuo di 5000 franchi al massimo per il supporto, il rinnovo del certificato, l’ampliamento delle capacità del server e la garanzia della qualità dei dati.
 
 <sup>2</sup> Sono esentati dal pagamento degli emolumenti gli utenti dell’interfaccia standard di cui all’articolo 11 capoverso 1 lettera a.
 
-<sup>2bis</sup> Per il trattamento della richiesta e l’emanazione di decisioni secondo l’articolo 11 capoverso 3 è riscosso un emolumento a dipendenza dell’onere.[^22]
+<sup>2bis</sup> Per il trattamento della richiesta e l’emanazione di decisioni secondo l’articolo 11 capoverso 3 è riscosso un emolumento a dipendenza dell’onere.[^21]
 
-<sup>2ter</sup> Quando l’emolumento è calcolato a dipendenza dell’onere, la tariffa oraria oscilla da 90 a 200 franchi secondo la funzione esercitata dalla persona che esegue il lavoro.[^23]
+<sup>2ter</sup> Quando l’emolumento è calcolato a dipendenza dell’onere, la tariffa oraria oscilla da 90 a 200 franchi secondo la funzione esercitata dalla persona che esegue il lavoro.[^22]
 
-<sup>3</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^24] sugli emolumenti.
+<sup>3</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^23] sugli emolumenti.
 
 # Sezione 5: Sicurezza dei dati
 
@@ -278,9 +278,9 @@ Tutti i servizi che partecipano al registro delle professioni mediche adottano l
 
 ###### Art. 20 Abrogazione di un altro atto normativo
 
-L’ordinanza del 15 ottobre 2008[^25] sul registro LPMed è abrogata.
+L’ordinanza del 15 ottobre 2008[^24] sul registro LPMed è abrogata.
 
-###### Art. 21[^26]
+###### Art. 21[^25]
 
 ###### Art. 22 Entrata in vigore
 
@@ -385,7 +385,7 @@ Cantoni Autorità competenti per il rilascio delle autorizzazioni all’esercizi
 | 4.10 | Indirizzo dello studio medico o dell’azienda (via, NPA, località) | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.11 | Numero di telefono dello studio medico o dell’azienda | Y | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.12 | Indirizzi di posta elettronica | Y |  | O | C | B | B | B | B | B | B | A | B | B |
-| 4.13 | Autorizzazione a fatturare prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie | Y[^27] |  | O | C | B | B | B | B | B | B | A | C | B |
+| 4.13 | Autorizzazione a fatturare prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie | Y[^26] |  | O | C | B | B | B | B | B | B | A | C | B |
 | 4.14 | Autorizzazione a dispensare direttamente medicamenti | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.15 | Osservazioni relative alla dispensazione diretta di medicamenti | Y |  | O | C | B | B | B | B | B | B | A | B | B |
 | 4.16 | Portata dell’autorizzazione per l’utilizzazione di sostanze stupefacenti | X | I |  | C | B | B | B | B | B | B | A | C | B |
@@ -404,7 +404,7 @@ Cantoni Autorità competenti per il rilascio delle autorizzazioni all’esercizi
 | 5.6 | Indirizzo dello studio medico o dell’azienda (via, NPA, località) | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.7 | Numero di telefono e di fax dello studio medico o dell’azienda | Y | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.8 | Indirizzi di posta elettronica | Y |  | O | C | B | B | B | B | B | B | A | B | B |
-| 5.9 | Autorizzazione a fatturare prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie | Y[^28] |  | O | C | B | B | B | B | B | B | A | C | B |
+| 5.9 | Autorizzazione a fatturare prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie | Y[^27] |  | O | C | B | B | B | B | B | B | A | C | B |
 | 5.10 | Autorizzazione a dispensare direttamente medicamenti | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.11 | Osservazioni relative alla dispensazione diretta di medicamenti | Y |  | O | C | B | B | B | B | B | B | A | B | B |
 | 5.12 | Portata dell’autorizzazione per l’utilizzazione di sostanze stupefacenti | X | I |  | C | B | B | B | B | B | B | A | C | B |
@@ -425,7 +425,7 @@ Allegato 2
 
 (art. 5 cpv. 2)
 
-# Qualifiche di perfezionamento di diritto privato secondo l’ordinanza del 29 settembre 1995[^29] sulle prestazioni
+# Qualifiche di perfezionamento di diritto privato secondo l’ordinanza del 29 settembre 1995[^28] sulle prestazioni
 
 I seguenti attestati di capacità ISFM di diritto privato in medicina umana autorizzano alla fatturazione di prestazioni a carico dell’assicurazione obbligatoria delle cure medico-sanitarie:
 
@@ -441,28 +441,27 @@ I seguenti attestati di capacità ISFM di diritto privato in medicina umana auto
 [^2]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
 [^3]: RS 831.10
 [^4]: GLN è l’acronimo di Global Location Number.
-[^5]: RS 811.113.3
-[^6]: Introdotto dal n. I 3 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
-[^7]: RS 811.112.0
-[^8]: RS 832.10
-[^9]: RS 916.402
-[^10]: RS 812.212.27
-[^11]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
-[^12]: RS 812.121.1
-[^13]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
-[^14]: Abrogato dal n. I dell’O del 13 dic. 2019, con effetto dal 1° feb. 2020 (RU 2020 51).
+[^5]: Introdotto dal n. I 3 dell’O COVID-19 esame federale di medicina umana del 27 mag. 2020, in vigore dal 28 mag. 2020 fino al 31 ott. 2021 (RU 2020 1811).
+[^6]: RS 811.112.0
+[^7]: RS 832.10
+[^8]: RS 916.402
+[^9]: RS 812.212.27
+[^10]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
+[^11]: RS 812.121.1
+[^12]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
+[^13]: Abrogato dal n. I dell’O del 13 dic. 2019, con effetto dal 1° feb. 2020 (RU 2020 51).
+[^14]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
 [^15]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
 [^16]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
 [^17]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
-[^18]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
+[^18]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° feb. 2020.
 [^19]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° feb. 2020.
-[^20]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° feb. 2020.
-[^21]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
+[^20]: Nuovo testo giusta il n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
+[^21]: Introdotto dal n. I dell’O. del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
 [^22]: Introdotto dal n. I dell’O. del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
-[^23]: Introdotto dal n. I dell’O. del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 51).
-[^24]: RS 172.041.1
-[^25]: [RU 2008 4743, 2014 4657]
-[^26]: Abrogato dal n. I dell’O. del 13 dic. 2019, con effetto dal 1° feb. 2020 (RU 2020 51).
-[^27]: Questa informazione riguarda tutte le persone che esercitano una professione medica secondo la LPMed, ad eccezione dei veterinari.
+[^23]: RS 172.041.1
+[^24]: [RU 2008 4743, 2014 4657]
+[^25]: Abrogato dal n. I dell’O. del 13 dic. 2019, con effetto dal 1° feb. 2020 (RU 2020 51).
+[^26]: Questa informazione riguarda tutte le persone che esercitano una professione medica secondo la LPMed, ad eccezione dei veterinari.
+[^27]: RS 832.112.31
 [^28]: RS 832.112.31
-[^29]: RS 832.112.31

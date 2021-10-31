@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/279"
 title: "Ordonnance du 5 avril 2017 concernant le registre des professions médicales universitaires (Ordonnance concernant le registre LPMéd)"
 lang: "fr"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20200528/fr/xml/fedlex-data-admin-ch-eli-cc-2017-279-20200528-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-279-20211101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le registre des professions médicales universitaires
 
 (Ordonnance concernant le registre LPMéd)
 
-du 5 avril 2017 (Etat le 28 mai 2020)
+du 5 avril 2017 (Etat le 1<sup>er</sup> novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -68,7 +68,7 @@ La Commission des professions médicales (MEBEKO) inscrit dans le registre des p
 - k. diplôme visé à l’art. 33*a*, al. 2, let. a, LPMéd, date d’établissement, lieu et pays où le diplôme a été délivré, date d’inscription au registre;
 - l. numéro d’identification de la personne (GLN[^4]).
 
-<sup>2</sup> Elle inscrit, pour les candidats à l’examen fédéral en médecine humaine 2020 selon l’art. 4*a* de l’ordonnance du 26 novembre 2008 concernant les examens LPMéd[^5], qui ont réussi l’examen écrit de type questionnaire à choix multiples, les données visées à l’al. 1, let. a à f, ainsi que la mention indiquant que ces personnes sont provisoirement inscrites dans la banque de données. Elle supprime l’inscription au plus tard le 31 octobre 2021 si le candidat n’a pas obtenu son diplôme fédéral dans ce délai.[^6]
+<sup>2</sup> ...[^5]
 
 ###### Art. 4 OFSP
 
@@ -86,13 +86,13 @@ L’OFSP inscrit dans le registre des professions médicales:
 
 ###### Art. 5 Organisations de formation postgrade
 
-<sup>1</sup> Les organisations responsables des filières de formation postgrade prévues pour les professions médicales universitaires (organisations de formation postgrade) inscrivent dans le registre des professions médicales les titres postgrades fédéraux visés aux annexes 1 à 3*a* de l’ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires[^7] avec leur date et leur lieu d’établissement.
+<sup>1</sup> Les organisations responsables des filières de formation postgrade prévues pour les professions médicales universitaires (organisations de formation postgrade) inscrivent dans le registre des professions médicales les titres postgrades fédéraux visés aux annexes 1 à 3*a* de l’ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires[^6] avec leur date et leur lieu d’établissement.
 
 <sup>2</sup>
 
 L’organisation de formation postgrade des médecins est responsable de l’inscription:
 
-- a. des qualifications postgrades de droit privé, nécessaires à la facturation des prestations, selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^8]; et
+- a. des qualifications postgrades de droit privé, nécessaires à la facturation des prestations, selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^7]; et
 - b. de la date de délivrance de ces qualifications visées à l’annexe 2.
 
 <sup>3</sup> Les organisations de formation postgrade peuvent facultativement enregistrer d’autres qualifications postgrades de droit privé dans le registre des professions médicales.
@@ -101,14 +101,14 @@ L’organisation de formation postgrade des médecins est responsable de l’ins
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) inscrit dans le registre des professions médicales:
 
-- a. les certificats de capacité de «vétérinaire officiel dirigeant» et de «vétérinaire officiel» visés à l’art. 1, let. b et c de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le service vétérinaire public[^9];
-- b. le certificat de formation continue de «vétérinaire responsable technique» visé à l’art. 20 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^10].
+- a. les certificats de capacité de «vétérinaire officiel dirigeant» et de «vétérinaire officiel» visés à l’art. 1, let. b et c de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le service vétérinaire public[^8];
+- b. le certificat de formation continue de «vétérinaire responsable technique» visé à l’art. 20 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^9].
 
 ###### Art. 7 Cantons
 
 <sup>1</sup>
 
-Les autorités cantonales compétentes inscrivent dans le registre des professions médicales les données suivantes concernant les autorisations de pratiquer sous propre responsabilité professionnelle des personnes relevant des professions médicales:[^11]
+Les autorités cantonales compétentes inscrivent dans le registre des professions médicales les données suivantes concernant les autorisations de pratiquer sous propre responsabilité professionnelle des personnes relevant des professions médicales:[^10]
 
 - a. le canton qui a octroyé l’autorisation de pratiquer;
 - b. la base légale en vertu de laquelle l’autorisation de pratiquer a été octroyée;
@@ -120,7 +120,7 @@ Les autorités cantonales compétentes inscrivent dans le registre des professio
 - e. l’adresse du cabinet ou de l’établissement;
 - f. l’indication qu’il s’agit d’une entreprise individuelle ou non;
 - g. le droit ou non pour une personne exerçant une profession médicale de pratiquer la propharmacie selon le droit cantonal;
-- h. le droit ou non pour une personne exerçant une profession médicale de pratiquer la propharmacie mentionnée à l’art. 66, al. 2, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants (OCStup)[^12];
+- h. le droit ou non pour une personne exerçant une profession médicale de pratiquer la propharmacie mentionnée à l’art. 66, al. 2, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants (OCStup)[^11];
 - i. les observations éventuelles concernant la propharmacie au sens de la let. h;
 - j. l’étendue de l’autorisation d’utiliser des stupéfiants mentionnée à l’art. 75, al. 1, OCStup;
 - k. les observations éventuelles concernant l’utilisation des stupéfiants visée à la let. j;
@@ -132,12 +132,12 @@ Les autorités cantonales compétentes inscrivent dans le registre des professio
 Elles peuvent également inscrire les données suivantes dans le registre:
 
 - a. la date de fin de l’autorisation de pratiquer;
-- b.[^13] le nom du cabinet ou de l’établissement, ses numéros de téléphone et son adresse de courrier électronique;
+- b.[^12] le nom du cabinet ou de l’établissement, ses numéros de téléphone et son adresse de courrier électronique;
 - c. la forme juridique de la personne morale ainsi que le numéro d’identification de l’entreprise (IDE);
 - d. le droit ou non pour une personne exerçant la profession de médecin, médecin-dentiste, pharmacien ou chiropraticien de facturer des prestations à la charge de l’assurance obligatoire des soins;
 - e. les observations concernant la propharmacie au sens de l’al. 1, let. g.
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> ...[^13]
 
 <sup>4</sup>
 
@@ -159,8 +159,8 @@ Elles déclarent sans retard à l’OFSP les données sensibles suivantes:
 - c. les avertissements, avec le motif et la date de la décision correspondante;
 - d. les blâmes, avec le motif et la date de la décision correspondante;
 - e. les condamnations à une amende, avec le motif et la date de la décision correspondante ainsi que le montant de l’amende;
-- f.[^15] les interdictions temporaires d’exercer une profession médicale sous propre responsabilité professionnelle, avec le motif, la date de la décision et les dates du début et de la fin de l’interdiction;
-- g.[^16] les interdictions définitives d’exercer une profession médicale sous propre responsabilité professionnelle, avec le motif et la date de la décision;
+- f.[^14] les interdictions temporaires d’exercer une profession médicale sous propre responsabilité professionnelle, avec le motif, la date de la décision et les dates du début et de la fin de l’interdiction;
+- g.[^15] les interdictions définitives d’exercer une profession médicale sous propre responsabilité professionnelle, avec le motif et la date de la décision;
 - h. les mesures disciplinaires visées à l’art. 52, al. 1, let. b, LPMéd qu’elles ordonnent, fondées sur le droit cantonal contre une personne exerçant une profession médicale soumise à la présente loi, avec le motif et la date de la décision.
 
 <sup>7</sup> Elles déclarent sans retard à l’OFSP la date de décès des personnes exerçant une profession médicale.
@@ -194,7 +194,7 @@ L’OFSP permet aux utilisateurs suivants d’accéder aux données publiques vi
 
 <sup>2</sup> Les fournisseurs de données ont accès via l’interface standard uniquement aux données concernant les professions médicales qui relèvent de leur domaine d’activité et dont ils ont besoin pour remplir les tâches qui leur incombent en vertu de la LPMéd.
 
-<sup>3</sup> Les services publics ou privés ont accès via l’interface standard uniquement aux données concernant les professions médicales qui relèvent de leur domaine d’activité et dont ils ont besoin pour remplir les tâches qui leur incombent. L’accès n’est accordé que sur demande écrite.[^17]
+<sup>3</sup> Les services publics ou privés ont accès via l’interface standard uniquement aux données concernant les professions médicales qui relèvent de leur domaine d’activité et dont ils ont besoin pour remplir les tâches qui leur incombent. L’accès n’est accordé que sur demande écrite.[^16]
 
 <sup>4</sup> L’OFSP publie en ligne la liste des services au sens de l’al. 1, let. b, qui ont accès aux données via l’interface standard.
 
@@ -202,7 +202,7 @@ L’OFSP permet aux utilisateurs suivants d’accéder aux données publiques vi
 
 <sup>1</sup>
 
-L’OFSP communique aux services suivants les données publiques inscrites dans le registre des professions médicales:[^18]
+L’OFSP communique aux services suivants les données publiques inscrites dans le registre des professions médicales:[^17]
 
 - a. OFS: à des fins statistiques;
 - b. services publics ou privés, sous une forme anonymisée: à des fins de recherche, dans la mesure où le projet de recherche présente un intérêt public et où les données sont nécessaires au projet.
@@ -210,9 +210,9 @@ L’OFSP communique aux services suivants les données publiques inscrites dans 
 
 ###### Art. 13 Communication de données sensibles aux autorités compétentes
 
-<sup>1</sup> Les demandes de renseignements sur les données sensibles visées à l’art. 53, al. 1, LPMéd[^19] doivent être soumises par voie électronique dans le cadre du registre des professions médicales.
+<sup>1</sup> Les demandes de renseignements sur les données sensibles visées à l’art. 53, al. 1, LPMéd[^18] doivent être soumises par voie électronique dans le cadre du registre des professions médicales.
 
-<sup>2</sup> Les demandes de renseignements sur les données sensibles visées à l’art. 53, al. 2, LPMéd[^20] peuvent être soumises sous forme papier ou par courrier électronique.
+<sup>2</sup> Les demandes de renseignements sur les données sensibles visées à l’art. 53, al. 2, LPMéd[^19] peuvent être soumises sous forme papier ou par courrier électronique.
 
 <sup>3</sup> L’OFSP communique aux autorités compétentes les données sensibles demandées visées à l’art. 7, al. 6, au moyen d’une liaison sécurisée.
 
@@ -256,16 +256,16 @@ L’OFSP communique aux services suivants les données publiques inscrites dans 
 
 Les utilisateurs de l’interface standard visés à l’art. 11, al. 1, let. b, s’acquittent des émoluments suivants, calculés en fonction du temps et des moyens consacrés au traitement de leur demande :
 
-- a.[^21] un émolument unique de 2000 francs au plus pour le conseil, la programmation de l’interface standard, le certificat et la formation des utilisateurs;
+- a.[^20] un émolument unique de 2000 francs au plus pour le conseil, la programmation de l’interface standard, le certificat et la formation des utilisateurs;
 - b. un émolument annuel de 5000 francs au plus pour l’assistance technique, le renouvellement du certificat, l’extension de la capacité du serveur et le contrôle de la qualité des données.
 
 <sup>2</sup> Les utilisateurs de l’interface standard visés à l’art. 11, al. 1, let. a, sont exemptés de l’obligation de payer des émoluments.
 
-<sup>2bis</sup> Un émolument calculé en fonction du temps et des moyens consacrés, est perçu pour le traitement de la demande et pour les décisions visées à l’art. 11, al. 3.[^22]
+<sup>2bis</sup> Un émolument calculé en fonction du temps et des moyens consacrés, est perçu pour le traitement de la demande et pour les décisions visées à l’art. 11, al. 3.[^21]
 
-<sup>2ter</sup> Lorsque l’émolument est calculé en fonction du temps et des moyens consacrés, le montant horaire se situe, selon la fonction du personnel exécutant, entre 90 et 200 francs.[^23]
+<sup>2ter</sup> Lorsque l’émolument est calculé en fonction du temps et des moyens consacrés, le montant horaire se situe, selon la fonction du personnel exécutant, entre 90 et 200 francs.[^22]
 
-<sup>3</sup> Pour le reste, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^24] est applicable.
+<sup>3</sup> Pour le reste, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^23] est applicable.
 
 # Section 5 Sécurité des données
 
@@ -277,9 +277,9 @@ Tous les services participant au registre des professions médicales prennent le
 
 ###### Art. 20 Abrogation d’un autre acte législatif
 
-L’ordonnance du 15 octobre 2008 concernant le registre LPMéd[^25] est abrogée.
+L’ordonnance du 15 octobre 2008 concernant le registre LPMéd[^24] est abrogée.
 
-###### Art. 21[^26]
+###### Art. 21[^25]
 
 ###### Art. 22 Entrée en vigueur
 
@@ -384,7 +384,7 @@ Cantons Autorités responsables de l’octroi des autorisations de pratiquer et 
 | 4.10 | Adresse du cabinet ou de l’établissement (rue, NPA, localité) | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.11 | Numéros de téléphone du cabinet ou de l’établissement | Y | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.12 | Adresses de courrier électronique | Y |  | O | C | B | B | B | B | B | B | A | B | B |
-| 4.13 | Droit de facturer des prestations à la charge de l’assurance obligatoire des soins | Y[^27] |  | O | C | B | B | B | B | B | B | A | C | B |
+| 4.13 | Droit de facturer des prestations à la charge de l’assurance obligatoire des soins | Y[^26] |  | O | C | B | B | B | B | B | B | A | C | B |
 | 4.14 | Droit de pratiquer la propharmacie | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.15 | Observations concernant le droit de pratiquer la propharmacie | Y |  | O | C | B | B | B | B | B | B | A | B | B |
 | 4.16 | Étendue de l’autorisation d’utiliser des stupéfiants | X | I |  | C | B | B | B | B | B | B | A | C | B |
@@ -403,7 +403,7 @@ Cantons Autorités responsables de l’octroi des autorisations de pratiquer et 
 | 5.6 | Adresse du cabinet ou de l’établissement (rue, NPA, localité) | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.7 | Numéros de téléphone et de télécopie du cabinet ou de l’établissement | Y | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.8 | Adresses de courrier électronique | Y |  | O | C | B | B | B | B | B | B | A | B | B |
-| 5.9 | Droit de facturer des prestations à la charge de l’assurance obligatoire des soins | Y[^28] |  | O | C | B | B | B | B | B | B | A | C | B |
+| 5.9 | Droit de facturer des prestations à la charge de l’assurance obligatoire des soins | Y[^27] |  | O | C | B | B | B | B | B | B | A | C | B |
 | 5.10 | Droit de pratiquer la propharmacie | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.11 | Observations concernant le droit de pratiquer la propharmacie | Y |  | O | C | B | B | B | B | B | B | A | B | B |
 | 5.12 | Étendue de l’autorisation d’utiliser des stupéfiants | X | I |  | C | B | B | B | B | B | B | A | C | B |
@@ -424,7 +424,7 @@ Annexe 2
 
 (art. 5, al. 2)
 
-# Qualifications postgrades de droit privé selon l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^29]
+# Qualifications postgrades de droit privé selon l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^28]
 
 Les certificats de formation complémentaire de droit privé de l’ISFM en médecine humaine suivants donnent droit à la facturation des prestations à la charge de l’assurance obligatoire des soins:
 
@@ -440,28 +440,27 @@ Les certificats de formation complémentaire de droit privé de l’ISFM en méd
 [^2]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
 [^3]: RS 831.10
 [^4]: L’abréviation GLN signifie Global Location Number.
-[^5]: RS 811.113.3
-[^6]: Introduit par le ch. I 3 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
-[^7]: RS 811.112.0
-[^8]: RS 832.10
-[^9]: RS 916.402
-[^10]: RS 812.212.27
-[^11]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^12]: RS 812.121.1
-[^13]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^14]: Abrogé par le ch. I de l’O du 13. déc. 2019, avec effet au 1er fév. 2020 (RO 2020 51).
+[^5]: Introduit par le ch. I 3 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
+[^6]: RS 811.112.0
+[^7]: RS 832.10
+[^8]: RS 916.402
+[^9]: RS 812.212.27
+[^10]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
+[^11]: RS 812.121.1
+[^12]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
+[^13]: Abrogé par le ch. I de l’O du 13. déc. 2019, avec effet au 1er fév. 2020 (RO 2020 51).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
+[^18]: Le renvoi a été adapté au 1er fév. 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^19]: Le renvoi a été adapté au 1er fév. 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^20]: Le renvoi a été adapté au 1er fév. 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
+[^21]: Introduit par le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
 [^22]: Introduit par le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^23]: Introduit par le ch. I de l’O du 13. déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 51).
-[^24]: RS 172.041.1
-[^25]: [RO 2008 4743, 2014 4657]
-[^26]: Abrogé par le ch. I de l’O du 13. déc. 2019, avec effet au 1er fév. 2020 (RO 2020 51).
-[^27]: Cette information concerne toutes les personnes relevant des professions médicales universitaires visées à la LPMéd, à l’exception des vétérinaires.
+[^23]: RS 172.041.1
+[^24]: [RO 2008 4743, 2014 4657]
+[^25]: Abrogé par le ch. I de l’O du 13. déc. 2019, avec effet au 1er fév. 2020 (RO 2020 51).
+[^26]: Cette information concerne toutes les personnes relevant des professions médicales universitaires visées à la LPMéd, à l’exception des vétérinaires.
+[^27]: RS 832.112.31
 [^28]: RS 832.112.31
-[^29]: RS 832.112.31

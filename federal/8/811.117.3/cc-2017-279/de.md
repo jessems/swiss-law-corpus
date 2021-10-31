@@ -4,8 +4,8 @@ sr: "811.117.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/279"
 title: "Verordnung vom 5. April 2017 über das Register der universitären Medizinalberufe (Registerverordnung MedBG)"
 lang: "de"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20200528/de/xml/fedlex-data-admin-ch-eli-cc-2017-279-20200528-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/279/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2017-279-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Register der universitären Medizinalberufe
 
 (Registerverordnung MedBG)
 
-vom 5. April 2017 (Stand am 28. Mai 2020)
+vom 5. April 2017 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -68,7 +68,7 @@ Die Medizinalberufekommission (MEBEKO) trägt folgende Daten zu den Medizinalper
 - k. Diplome nach Artikel 33*a* Absatz 2 Buchstabe a MedBG mit Ausstellungsdatum, Ort und Land der Diplomerteilung sowie Datum des Register-eintrags;
 - l. Personen-Identifikationsnummer (GLN[^4]).
 
-<sup>2</sup> Sie trägt zu den Kandidatinnen und Kandidaten der eidgenössischen Prüfung in Humanmedizin 2020 nach Artikel 4*a* der Prüfungsverordnung MedBG vom 26. November 2008[^5], die die schriftliche Prüfung bestanden haben, die Daten nach Absatz 1 Buchstaben a–f sowie den Hinweis, dass diese Personen provisorisch in der Datenbank eingetragen sind, ein. Sie löscht die Eintragung spätestens am 31. Oktober 2021, falls die Kandidatin oder der Kandidat bis zu diesem Zeitpunkt das eidgenössische Diplom nicht erworben hat.[^6]
+<sup>2</sup> ...[^5]
 
 ###### Art. 4 BAG
 
@@ -86,13 +86,13 @@ Das BAG trägt in das Medizinalberuferegister ein:
 
 ###### Art. 5 Weiterbildungsorganisationen
 
-<sup>1</sup> Die für die Weiterbildung der universitären Medizinalberufe verantwortlichen Organisationen (Weiterbildungsorganisationen) tragen die eidgenössischen Weiterbildungstitel nach den Anhängen 1–3*a* der Verordnung vom 27. Juni 2007[^7] über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen mit Datum und Ort der Erteilung des Weiterbildungstitels in das Medizinalberuferegister ein.
+<sup>1</sup> Die für die Weiterbildung der universitären Medizinalberufe verantwortlichen Organisationen (Weiterbildungsorganisationen) tragen die eidgenössischen Weiterbildungstitel nach den Anhängen 1–3*a* der Verordnung vom 27. Juni 2007[^6] über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen mit Datum und Ort der Erteilung des Weiterbildungstitels in das Medizinalberuferegister ein.
 
 <sup>2</sup>
 
 Die für die Weiterbildung der Ärztinnen und Ärzte verantwortliche Organisation ist zuständig für die Eintragung:
 
-- a. der privatrechtlichen Weiterbildungsqualifikationen, die für die Abrechnung von Leistungen nach dem Bundesgesetz vom 18. März 1994[^8] über die Krankenversicherung benötigt werden; und
+- a. der privatrechtlichen Weiterbildungsqualifikationen, die für die Abrechnung von Leistungen nach dem Bundesgesetz vom 18. März 1994[^7] über die Krankenversicherung benötigt werden; und
 - b. des Datums der Erteilung dieser Qualifikationen nach Anhang 2.
 
 <sup>3</sup> Die Weiterbildungsorganisationen können freiwillig weitere privatrechtliche Weiterbildungsqualifikationen in das Medizinalberuferegister eintragen.
@@ -101,14 +101,14 @@ Die für die Weiterbildung der Ärztinnen und Ärzte verantwortliche Organisatio
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) trägt in das Medizinalberuferegister ein:
 
-- a. die Fähigkeitszeugnisse «leitende amtliche Tierärztin» oder «leitender amtlicher Tierarzt» sowie «amtliche Tierärztin» oder «amtlicher Tierarzt» nach Artikel 1 Buchstaben b und c der Verordnung vom 16. November 2011[^9] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen;
-- b. das Fertigkeitszeugnis «fachtechnisch verantwortliche Tierärztin» oder «fachtechnisch verantwortlicher Tierarzt» nach Artikel 20 der Tierarzneimittelverordnung vom 18. August 2004[^10].
+- a. die Fähigkeitszeugnisse «leitende amtliche Tierärztin» oder «leitender amtlicher Tierarzt» sowie «amtliche Tierärztin» oder «amtlicher Tierarzt» nach Artikel 1 Buchstaben b und c der Verordnung vom 16. November 2011[^8] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen;
+- b. das Fertigkeitszeugnis «fachtechnisch verantwortliche Tierärztin» oder «fachtechnisch verantwortlicher Tierarzt» nach Artikel 20 der Tierarzneimittelverordnung vom 18. August 2004[^9].
 
 ###### Art. 7 Kantone
 
 <sup>1</sup>
 
-Die zuständigen kantonalen Behörden tragen zu den Medizinalpersonen folgende Daten betreffend die Berufsausübung in eigener fachlicher Verantwortung in das Medizinalberuferegister ein:[^11]
+Die zuständigen kantonalen Behörden tragen zu den Medizinalpersonen folgende Daten betreffend die Berufsausübung in eigener fachlicher Verantwortung in das Medizinalberuferegister ein:[^10]
 
 - a. den Kanton, der die Berufsausübungsbewilligung erteilt hat (Bewilligungskanton);
 - b. die Rechtsgrundlage, auf der die Berufsausübungsbewilligung erteilt wurde;
@@ -120,7 +120,7 @@ Die zuständigen kantonalen Behörden tragen zu den Medizinalpersonen folgende D
 - e. die Adresse der Praxis oder des Betriebs;
 - f. die Angabe, ob es sich bei der Praxis oder dem Betrieb um ein Einzelunternehmen handelt oder nicht;
 - g. die Angabe, ob eine Medizinalperson zur Selbstdispensation von Arzneimitteln nach kantonalem Recht berechtigt ist oder nicht;
-- h. die Angabe, ob eine Medizinalperson zur Selbstdispensation nach Artikel 66 Absatz 2 der Betäubungsmittelkontrollverordnung vom 25. Mai 2011[^12] (BetmKV) berechtigt ist oder nicht;
+- h. die Angabe, ob eine Medizinalperson zur Selbstdispensation nach Artikel 66 Absatz 2 der Betäubungsmittelkontrollverordnung vom 25. Mai 2011[^11] (BetmKV) berechtigt ist oder nicht;
 - i. allfällige Bemerkungen zur Selbstdispensation nach Buchstabe h;
 - j. den Umfang der Berechtigung über den Verkehr mit Betäubungsmitteln nach Artikel 75 Absatz 1 BetmKV;
 - k. allfällige Bemerkungen zum Verkehr mit Betäubungsmitteln nach Buchstabe j;
@@ -132,12 +132,12 @@ Die zuständigen kantonalen Behörden tragen zu den Medizinalpersonen folgende D
 Sie können zudem folgende Angaben eintragen:
 
 - a. das Datum einer Befristung der Berufsausübungsbewilligung;
-- b.[^13] die Namen der Praxis oder des Betriebs, Telefonnummern und E-Mail-Adressen;
+- b.[^12] die Namen der Praxis oder des Betriebs, Telefonnummern und E-Mail-Adressen;
 - c. die Rechtsform der juristischen Personen sowie deren Unternehmensidentifikations-Nummer (UID);
 - d. die Angabe, ob eine Medizinalperson der Humanmedizin, der Zahnmedizin, der Pharmazie oder der Chiropraktik zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung berechtigt ist oder nicht;
 - e. Bemerkungen zur Selbstdispensation nach Absatz 1 Buchstabe g.
 
-<sup>3</sup> ..[^14]
+<sup>3</sup> ..[^13]
 
 <sup>4</sup>
 
@@ -159,8 +159,8 @@ Sie melden dem BAG ohne Verzug folgende besonders schützenswerte Personendaten:
 - c. Verwarnungen mit Grund und Datum des Entscheids;
 - d. Verweise mit Grund und Datum des Entscheids;
 - e. die Erteilung von Bussen mit Grund und Datum des Entscheids sowie die Höhe der Busse;
-- f.[^15] befristete Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Grund und Datum des Entscheids sowie Beginn und Ende des Verbots;
-- g.[^16] definitive Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Grund und Datum des Entscheids;
+- f.[^14] befristete Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Grund und Datum des Entscheids sowie Beginn und Ende des Verbots;
+- g.[^15] definitive Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Grund und Datum des Entscheids;
 - h. die Disziplinarmassnahmen nach Artikel 52 Absatz 1 Buchstabe b MedBG, die sie gestützt auf kantonales Recht gegen die dem vorliegenden Gesetz unterstehenden Medizinalpersonen anordnen, mit Grund und Datum des Entscheids.
 
 <sup>7</sup> Sie melden dem BAG ohne Verzug das Todesdatum einer Medizinalperson.
@@ -194,7 +194,7 @@ Das BAG ermöglicht den folgenden Nutzerinnen und Nutzern den Zugang zu den öff
 
 <sup>2</sup> Datenlieferantinnen und -lieferanten haben über die Standardschnittstelle nur Zugang zu Daten, die Medizinalberufe in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben im Rahmen des MedBG erforderlich sind.
 
-<sup>3</sup> Öffentliche und private Stellen erhalten über die Standardschnittstelle nur Zugang zu Daten, die Medizinalberufe in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen Antrag gewährt.[^17]
+<sup>3</sup> Öffentliche und private Stellen erhalten über die Standardschnittstelle nur Zugang zu Daten, die Medizinalberufe in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen Antrag gewährt.[^16]
 
 <sup>4</sup> Das BAG veröffentlicht im Internet eine Liste der Stellen nach Absatz 1 Buchstabe b, denen der Zugang über die Standardschnittstelle gewährt wurde.
 
@@ -202,7 +202,7 @@ Das BAG ermöglicht den folgenden Nutzerinnen und Nutzern den Zugang zu den öff
 
 <sup>1</sup>
 
-Das BAG stellt den folgenden Stellen die öffentlich zugänglichen Daten aus dem Medizinalberuferegister zur Verfügung:[^18]
+Das BAG stellt den folgenden Stellen die öffentlich zugänglichen Daten aus dem Medizinalberuferegister zur Verfügung:[^17]
 
 - a. dem BFS: für statistische Zwecke;
 - b. den öffentlichen und privaten Stellen in anonymisierter Form: zu Forschungszwecken, soweit ein öffentliches Interesse am Forschungsvorhaben nachgewiesen ist und die Daten für das Forschungsvorhaben erforderlich sind.
@@ -211,9 +211,9 @@ Das BAG stellt den folgenden Stellen die öffentlich zugänglichen Daten aus dem
 
 ###### Art. 13 Bekanntgabe besonders schützenswerter Personendaten an die zuständigen Behörden
 
-<sup>1</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 53 Absatz 1 MedBG[^19] muss elektronisch innerhalb des Medizinalberuferegisters gestellt werden.
+<sup>1</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 53 Absatz 1 MedBG[^18] muss elektronisch innerhalb des Medizinalberuferegisters gestellt werden.
 
-<sup>2</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 53 Absatz 2 MedBG[^20] kann in Papierform oder per E-Mail gestellt werden.
+<sup>2</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 53 Absatz 2 MedBG[^19] kann in Papierform oder per E-Mail gestellt werden.
 
 <sup>3</sup> Das BAG gibt den zuständigen Behörden die beantragten besonders schützenswerten Personendaten nach Artikel 7 Absatz 6 über eine sichere Verbindung bekannt.
 
@@ -257,16 +257,16 @@ Das BAG stellt den folgenden Stellen die öffentlich zugänglichen Daten aus dem
 
 Von den Nutzerinnen und Nutzern der Standardschnittstelle nach Artikel 11 Absatz 1 Buchstabe b werden je nach Aufwand folgende Gebühren erhoben:
 
-- a.[^21] eine einmalige Gebühr von maximal 2000 Franken für den Beratungsaufwand, für die Programmierung der Standardschnittstelle, das Zertifikat sowie die Schulung der Nutzerinnen und Nutzer;
+- a.[^20] eine einmalige Gebühr von maximal 2000 Franken für den Beratungsaufwand, für die Programmierung der Standardschnittstelle, das Zertifikat sowie die Schulung der Nutzerinnen und Nutzer;
 - b. eine jährliche Gebühr von maximal 5000 Franken für den Support, die Zertifikatserneuerung, die erweiterte Serverkapazität sowie für die Qualitätssicherung der Daten.
 
 <sup>2</sup> Von der Gebührenpflicht befreit sind Nutzerinnen und Nutzer der Standardschnittstelle nach Artikel 11 Absatz 1 Buchstabe a.
 
-<sup>2bis</sup> Für die Bearbeitung des Antrags und die Erstellung von Verfügungen nach Artikel 11 Absatz 3 wird eine Gebühr nach Aufwand erhoben.[^22]
+<sup>2bis</sup> Für die Bearbeitung des Antrags und die Erstellung von Verfügungen nach Artikel 11 Absatz 3 wird eine Gebühr nach Aufwand erhoben.[^21]
 
-<sup>2ter</sup> Wo sich die Gebühr nach Aufwand bemisst, beträgt der Stundenansatz je nach Funktionsstufe der ausführenden Person 90–200 Franken.[^23]
+<sup>2ter</sup> Wo sich die Gebühr nach Aufwand bemisst, beträgt der Stundenansatz je nach Funktionsstufe der ausführenden Person 90–200 Franken.[^22]
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^24].
+<sup>3</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^23].
 
 # 5. Abschnitt: Datensicherheit
 
@@ -278,9 +278,9 @@ Alle am Medizinalberuferegister beteiligten Stellen treffen die organisatorische
 
 ###### Art. 20 Aufhebung eines anderen Erlasses
 
-Die Registerverordnung MedBG vom 15. Oktober 2008[^25] wird aufgehoben.
+Die Registerverordnung MedBG vom 15. Oktober 2008[^24] wird aufgehoben.
 
-###### Art. 21[^26]
+###### Art. 21[^25]
 
 ###### Art. 22 Inkrafttreten
 
@@ -385,7 +385,7 @@ Kantone Die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht 
 | 4.10 | Praxis- oder Betriebsadressen (Strasse, PLZ, Ort) | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.11 | Praxis- oder Betriebstelefonnummern | Y | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.12 | E-Mail-Adressen | Y |  | O | C | B | B | B | B | B | B | A | B | B |
-| 4.13 | Berechtigung zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung | Y[^27] |  | O | C | B | B | B | B | B | B | A | C | B |
+| 4.13 | Berechtigung zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung | Y[^26] |  | O | C | B | B | B | B | B | B | A | C | B |
 | 4.14 | Berechtigung zur Selbstdispensation von Arzneimitteln | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 4.15 | Bemerkungen zur Selbstdispensation von Arzneimitteln | Y |  | O | C | B | B | B | B | B | B | A | B | B |
 | 4.16 | Umfang der Berechtigung über den Verkehr mit den Betäubungsmitteln | X | I |  | C | B | B | B | B | B | B | A | C | B |
@@ -404,7 +404,7 @@ Kantone Die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht 
 | 5.6 | Praxis- oder Betriebsadressen (Strasse, PLZ, Ort) | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.7 | Praxis- oder Betriebstelefon- und Faxnummern | Y | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.8 | E-Mail-Adressen | Y |  | O | C | B | B | B | B | B | B | A | B | B |
-| 5.9 | Berechtigung zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung | Y[^28] |  | O | C | B | B | B | B | B | B | A | C | B |
+| 5.9 | Berechtigung zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung | Y[^27] |  | O | C | B | B | B | B | B | B | A | C | B |
 | 5.10 | Berechtigung zur Selbstdispensation von Arzneimitteln | X | I |  | C | B | B | B | B | B | B | A | B | B |
 | 5.11 | Bemerkungen zur Selbstdispensation von Arzneimitteln | Y |  | O | C | B | B | B | B | B | B | A | B | B |
 | 5.12 | Umfang der Berechtigung über den Verkehr mit den Betäubungsmitteln | X | I |  | C | B | B | B | B | B | B | A | C | B |
@@ -425,7 +425,7 @@ Anhang 2
 
 (Art. 5 Abs. 2)
 
-# Privatrechtliche Weiterbildungsqualifikationen nach der Krankenpflege-Leistungsverordnung vom 29. September 1995<sup>[^29]</sup>
+# Privatrechtliche Weiterbildungsqualifikationen nach der Krankenpflege-Leistungsverordnung vom 29. September 1995<sup>[^28]</sup>
 
 Folgende privatrechtlichen Fähigkeitsausweise des SIWF in Humanmedizin berechtigen zur Abrechnung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung:
 
@@ -441,28 +441,27 @@ Folgende privatrechtlichen Fähigkeitsausweise des SIWF in Humanmedizin berechti
 [^2]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
 [^3]: SR 831.10
 [^4]: GLN steht für Global Location Number
-[^5]: SR 811.113.3
-[^6]: Eingefügt durch Ziff. I 3 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^7]: SR 811.112.0
-[^8]: SR 832.10
-[^9]: SR 916.402
-[^10]: SR 812.212.27
-[^11]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^12]: SR 812.121.1
-[^13]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^14]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020 (AS 2020 51).
+[^5]: Eingefügt durch Ziff. I 3 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
+[^6]: SR 811.112.0
+[^7]: SR 832.10
+[^8]: SR 916.402
+[^9]: SR 812.212.27
+[^10]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^11]: SR 812.121.1
+[^12]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^13]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020 (AS 2020 51).
+[^14]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
 [^15]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
 [^16]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
 [^17]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^18]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^18]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Febr. 2020 angepasst.
 [^19]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Febr. 2020 angepasst.
-[^20]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Febr. 2020 angepasst.
-[^21]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^20]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
+[^21]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
 [^22]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^23]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 51).
-[^24]: SR 172.041.1
-[^25]: [AS 2008 4743, 2014 4657]
-[^26]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020 (AS 2020 51).
-[^27]: Diese Information betrifft alle Medizinalpersonen nach MedBG ausser die Tierärztinnen und Tierärzte.
+[^23]: SR 172.041.1
+[^24]: [AS 2008 4743, 2014 4657]
+[^25]: Aufgehoben durch Ziff. I der V vom 13. Dez. 2019, mit Wirkung seit 1. Febr. 2020 (AS 2020 51).
+[^26]: Diese Information betrifft alle Medizinalpersonen nach MedBG ausser die Tierärztinnen und Tierärzte.
+[^27]: SR 832.112.31
 [^28]: SR 832.112.31
-[^29]: SR 832.112.31
