@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20201101-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20211101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paes
 
 (Ordinanza sulle preferenze tariffali)
 
-del 16 marzo 2007 (Stato 1° novembre 2020)
+del 16 marzo 2007 (Stato 1° novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -154,7 +154,6 @@ Allegato 1
 | GY | Guyana |  |  |  |
 | HN | Honduras |  |  |  |
 | HT | Haiti | X |  |  |
-| ID | Indonesia |  |  |  |
 | IN | India |  |  |  |
 | IQ | Iraq |  |  |  |
 | IR | Iran |  |  |  |
@@ -867,15 +866,15 @@ Voci di tariffa 1701.1100/9999 (zuccheri di canna o di barbabietola e saccarosio
 [^2]: RS 632.10
 [^3]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^4]: RS 632.102.1
-[^5]: Introdotto dal n. 1 dell’all 2 all’O del 18 nov. 2015 sulla riduzione temporanea delle aliquote di dazio per tessili (RU 2015 4935). Nuovo testo giusta l’all. 2 n. II 2 dell’O del 1° mag. 2019 sulla sospensione temporanea delle aliquote di dazio per materiali tessili e materiali tessili intermedi, in vigore dal 1° lug. 2019 con effetto sino al 31 dic. 2023 (RU 2019 1611).
+[^5]: Introdotto dall’all. 2 n. 1 dell’O del 18 nov. 2015 sulla riduzione temporanea delle aliquote di dazio per tessili (RU 2015 4935). Nuovo testo giusta l’all. 2 n. II 2 dell’O del 1° mag. 2019 sulla sospensione temporanea delle aliquote di dazio per materiali tessili e materiali tessili intermedi, in vigore dal 1° lug. 2019 con effetto sino al 31 dic. 2023 (RU 2019 1611).
 [^6]: Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7053).
 [^7]: Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1149).
 [^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: Nuove voci di tariffa giusta il n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+[^9]: Nuove voci di tariffa giusta l’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 [^10]: RS 0.632.11
 [^11]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
 [^12]: RS 946.201
 [^13]: [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
-[^14]: Abrogato dal n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
+[^14]: Abrogato dall’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
 [^15]: RS 632.10, allegato
 [^16]: elemento mobile
