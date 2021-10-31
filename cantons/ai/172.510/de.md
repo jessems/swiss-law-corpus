@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.510"
 title: "Gebührenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.510/versions/1707/show_as_json"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.510/versions/1965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1466"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührenverordnung
 
 (GebV)
 
-vom 24.06.2019 (Stand 01.01.2020)
+vom 24.06.2019 (Stand 01.11.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.
 
@@ -165,7 +165,7 @@ beschliesst:
 
 ###### Art. 19 Grundbuch
 
-<sup>1</sup> Für Grundbuchauszüge und Bescheinigungen des Grundbuchamts betragen die Gebühren 20.-- bis 600.--.
+<sup>1</sup> Für Grundbuchauszüge und Bescheinigungen der für das Grundbuch zuständigen Stelle betragen die Gebühren 20.-- bis 600.--. \*
 
 ###### Art. 20 Handelsregisterwesen
 
@@ -262,9 +262,11 @@ cGS 2019-16
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 24.06.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-16 |
+| 25.10.2021 | 01.11.2021 | Art. 19 Abs. 1 | geändert | 2021-35 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 24.06.2019 | 01.01.2020 | Erstfassung | 2019-16 |
+| Art. 19 Abs. 1 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
