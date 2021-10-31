@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.421"
 title: "Ordonnance concernant le guichet virtuel sécurisé"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51015/fr"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/232874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9654"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.421
 
 Ordonnance
-concernant le guichet virtuel sécurisé
+concernant le guichet virtuel sécurisé (OGVS)6)
 du 24 avril 2012
 
 Le Gouvernement de la République et Canton du Jura,
@@ -32,77 +32,82 @@ Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
 personnes s’appliquent indifféremment aux femmes et aux hommes.
 SECTION 2 :
 
+Moyen
+d'identification
+électronique
+
 Accès au guichet virtuel sécurisé pour les personnes
 physiques
 
-Acquisition d'une
-signature
-électronique
-qualifiée
+Art. 37) 1 La personne qui entend utiliser le guichet virtuel sécurisé doit au
+préalable se munir d’un moyen d’authentification reconnu par le guichet virtuel
+sécurisé, selon un standard validé par le département auquel est rattaché le
+Service de l’informatique.
+2 Les niveaux de confiance pour l'authentification sont basés sur le modèle de
 
-Art. 3 La personne qui entend utiliser le guichet virtuel sécurisé doit au
-préalable se munir d'un moyen de preuve d'identité électronique, qui tient
-également lieu de signature électronique qualifiée au sens de l'article 14,
-alinéa 2bis, du Code des obligations2) (dénommée ci-après : "signature
-électronique qualifiée").
-
-Passation du
-contrat
-d'utilisation
-
-Art. 4 1 Une fois munie de la signature électronique qualifiée, la personne qui
-entend utiliser le guichet virtuel sécurisé passe un contrat d'utilisation du
-guichet virtuel sécurisé avec la Chancellerie d'Etat.
-2 La passation du contrat se fait de manière électronique, par le biais d'un
-
-portail accessible depuis le site internet de la République et Canton du Jura.
+qualité pour l'authentification de la norme eCH-01708).
+L’authentification pour les transactions électroniques nécessitant une
+signature électronique qualifiée équivalant à une signature manuscrite selon
+la loi fédérale du 18 mars 2016 sur la signature électronique (SCSE)9) et
+l’article 14, alinéa 2bis, du Code des obligations2) (ci-après : "signature
+électronique qualifiée"), correspondant au niveau de confiance 3 selon la
+norme précitée, doit reposer sur un certificat qualifié selon l’article 8 de la loi
+fédérale sur la signature électronique9).
+3
 
 1
 
 170.421
 
-3 Par sa signature électronique qualifiée, l'intéressé atteste qu'il accepte les
+4 L’authentification pour toutes les autres transactions électroniques requiert le
 
-conditions d'utilisation du guichet virtuel sécurisé telles que décrites dans la loi
-concernant le guichet virtuel sécurisé1), dans la présente ordonnance, dans le
-contrat et dans les éventuelles conditions générales liées au contrat, dont il a
-eu connaissance.
-4 L'intéressé indique dans le contrat ses nom, prénom, numéro AVS, adresse,
+niveau de confiance 2 selon la norme précitée. Le département auquel est
+rattaché le Service de l’informatique peut, sur proposition des unités
+administratives concernées et pour des motifs suffisants, prévoir un niveau de
+confiance différent pour certaines transactions.
+5 L’authentification des employés communaux qui utilisent le guichet virtuel
 
-commune de domicile et date de naissance, ainsi que son adresse de courrier
-électronique.
-5 Le système informatique détermine si la personne qui a passé le contrat :
+sécurisé requiert le niveau de confiance 3 selon la norme précitée.
+Passation du
+contrat
+d'utilisation
 
-a)
-b)
-c)5)
+Art. 47) 1 Une fois munie d’un moyen de preuve d’identité électronique, la
+personne qui entend utiliser le guichet virtuel sécurisé atteste, lors de sa
+première connexion, qu'elle accepte les conditions d'utilisation du guichet
+virtuel sécurisé telles que décrites dans la loi concernant le guichet virtuel
+sécurisé1), dans la présente ordonnance, dans le contrat d’utilisation et dans
+les éventuelles conditions générales liées au contrat, dont elle a eu
+connaissance.
+2 L’horodatage de l’acceptation des conditions générales par l’utilisateur est
 
-est domiciliée dans le Canton;
-est majeure;
-ne fait pas l'objet d'une mesure de protection inscrite dans le registre
-cantonal des habitants ou dans le registre de l'Autorité de protection de
-l'enfant et de l'adulte; le cas échéant, la Chancellerie d'Etat demande à
-l'autorité compétente si la personne intéressée dispose de l'exercice de
-ses droits civils pour les prestations disponibles par le biais du guichet
+enregistré dans le guichet virtuel sécurisé.
+3 L’intéressé renseigne ses nom, prénom, numéro AVS, adresse, commune
+
+de domicile, date de naissance, numéro de téléphone portable ainsi que son
+adresse de courrier électronique.
+4 Les personnes mineures sont autorisées à utiliser le guichet virtuel sécurisé.
+
+Certaines prestations peuvent être limitées aux personnes majeures.
+5 Les personnes sous le coup d’une mesure de protection de l’adulte ou de
+
+l’enfant peuvent, dans certains cas, être limitées dans l’utilisation du guichet
 virtuel sécurisé.
+6 Si les conditions mentionnées aux alinéas 1 à 4 sont remplies, l’accès au
 
-6 Si
+guichet virtuel sécurisé est autorisé. Le système informatique envoie à la
+personne concernée un message électronique lui confirmant la conclusion du
+contrat et l'accès au guichet virtuel sécurisé.
+7 Si les conditions ne sont pas remplies, la Chancellerie d’Etat refuse l’accès
 
-les conditions mentionnées à l'alinéa 5 sont remplies, la Chancellerie
-d'Etat envoie à la personne concernée un message électronique lui
-confirmant la conclusion du contrat et l'accès au guichet virtuel sécurisé.
-7 Si l'une des conditions mentionnées
+au guichet virtuel sécurisé. Elle le communique de manière électronique à
+l'intéressé avec de brefs motifs. Celui-ci peut lui demander une décision
+formelle au sens du Code de procédure administrative3).
 
-à l'alinéa 5, lettres a et b, n'est pas
-remplie, la Chancellerie d'Etat examine si un motif particulier justifie
-néanmoins de donner l'accès au guichet virtuel sécurisé à la personne
-intéressée.
-8
+2
 
-Lorsque la Chancellerie d'Etat refuse l'accès, elle le communique de
-manière électronique à l'intéressé avec de brefs motifs. Celui-ci peut lui
-demander une décision formelle au sens du Code de procédure
-administrative3).
+170.421
+
 Conditions
 générales
 
@@ -111,24 +116,12 @@ applicables au contrat d'utilisation, communiquées au moment de la passation
 initiale du contrat ou ultérieurement. Elle peut également les modifier.
 2 Elle notifie à l'utilisateur, par voie électronique, les conditions générales ou
 
-une modification de celles-ci, et invite l'utilisateur à les accepter au moyen de
-sa signature électronique qualifiée. Tant que l'utilisateur ne les a pas
-acceptées, la Chancellerie d'Etat peut restreindre, voire bloquer l'utilisation du
-guichet virtuel sécurisé.
-2
+une modification de celles-ci, et invite l'utilisateur à les accepter lors de sa
+prochaine connexion au guichet virtuel sécurisé. Tant que l'utilisateur ne les a
+pas acceptées, la Chancellerie d'Etat peut restreindre, voire bloquer
+l'utilisation du guichet virtuel sécurisé.7)
+3 …10)
 
-170.421
-
-3 Si
-
-un utilisateur entend poursuivre l'utilisation du guichet virtuel sécurisé
-mais refuse les conditions générales qui lui sont communiquées, il lui incombe
-de contacter la Chancellerie d'Etat afin de lui exposer la situation. Si les
-circonstances le justifient, la Chancellerie d'Etat peut convenir des clauses
-particulières avec l'utilisateur. A défaut, elle peut maintenir le blocage de
-l'utilisation du guichet virtuel sécurisé ou révoquer le contrat d'utilisation.
-L'utilisateur peut lui demander une décision formelle au sens du Code de
-procédure administrative3).
 Clauses
 particulières et
 avenants
@@ -149,9 +142,7 @@ afin d'éviter qu'un tiers puisse utiliser son moyen de preuve d'identité
 
 d'avertir immédiatement la Chancellerie d'Etat. Celle-ci fait alors bloquer le
 compte de l'utilisateur.
-3 L'utilisateur est tenu de mettre à jour les coordonnées le concernant par le
-
-biais du guichet virtuel sécurisé.
+3 L'utilisateur signale toute erreur relative aux coordonnées le concernant.7)
 4 Si l'utilisateur accède à des informations ou à des données pour lesquelles il
 
 n'est pas dûment autorisé, il s'engage à les traiter de manière confidentielle, à
@@ -167,15 +158,15 @@ utilisateurs
 
 Art. 8 La Chancellerie d'Etat tient un registre des utilisateurs.
 
+3
+
+170.421
+
 Représentation
 
 Art. 9 1 L'utilisateur peut autoriser un tiers à le représenter et à effectuer des
 transactions en son nom et pour son propre compte par le biais du guichet
 virtuel sécurisé.
-3
-
-170.421
-
 2 A cet effet, il établit une procuration de manière électronique par le biais du
 
 guichet virtuel sécurisé. Le représentant doit être clairement identifiable et
@@ -183,26 +174,16 @@ disposer de son propre moyen de preuve d'identité électronique.
 3 Le représenté définit clairement l'étendue des pouvoirs de représentation, et
 
 en particulier les prestations concernées. Il peut en tout temps les révoquer.
-4 La personne qui ne bénéficie pas d'un accès au guichet virtuel sécurisé et
-
-qui entend autoriser un tiers à agir en son nom et pour son propre compte par
-ce biais passe un contrat dans la forme écrite ordinaire avec la Chancellerie
-d'Etat.
-5
-
-Le représentant légal d'une personne peut également passer un contrat
-d'utilisation avec la Chancellerie d'Etat afin d'agir au nom et pour le compte de
-la personne représentée par le biais du guichet virtuel sécurisé.
+4 et 5 …10)
 6
 
 L'Etat et les organes tiers n'assument aucune responsabilité en cas
 d'utilisation abusive du guichet virtuel sécurisé par le représentant.
-Résiliation du
-contrat
-d'utilisation
+Suppression de
+compte7)
 
-Art. 10 1 L'utilisateur peut résilier le contrat d'utilisation, sans indiquer de
-motifs, moyennant un préavis d'un mois.
+Art. 10 1 L'utilisateur peut demander la suppression de son compte utilisateur
+sur le guichet virtuel sécurisé, sans indiquer de motifs.7)
 2 Si l'utilisateur agit de manière contraire aux règles d'utilisation du guichet
 
 virtuel sécurisé ou utilise celui-ci de manière abusive, la Chancellerie d'Etat
@@ -288,34 +269,53 @@ avaient été signées de manière manuscrite.
 L'unité administrative concernée est autorisée à refuser certaines
 transactions passées par l'utilisateur, notamment s'il manque des informations
 importantes ou s'il existe un doute sur la qualité et la véracité de celles-ci.
-SECTION 5 : Notification de décisions par le biais du guichet virtuel
-sécurisé
+SECTION 5 : Notification de décisions7)
+
 Modalités de la
 notification
 
-Art. 16 1 L'utilisateur a la possibilité d'autoriser des unités administratives à lui
-notifier, dans des domaines clairement définis, des décisions formelles par le
-biais du guichet virtuel sécurisé.
-2 Dans ce cas, l'unité administrative peut notifier sa décision selon les formes
+Art. 167) 1 L'utilisateur a la possibilité d'autoriser des unités administratives à
+lui notifier, dans des domaines clairement définis, des décisions formelles par
+voie électronique.
+2 A cet effet, l’utilisateur fournit une adresse de messagerie enregistrée sur
 
-usuelles prévues par le Code de procédure administrative 3) ou par le biais du
-guichet virtuel sécurisé.
-3 En cas de notification par le biais du guichet virtuel sécurisé, l'utilisateur en
+une plateforme de messagerie sécurisée reconnue pour la notification
+électronique des messages par le Département fédéral de justice et police
+conformément à l'ordonnance fédérale du 18 juin 2010 sur la communication
+électronique dans le cadre de procédures civiles et pénales et de procédures
+en matière de poursuite pour dettes et de faillite 11) ou de l’ordonnance
+fédérale du 18 juin 2010 sur la communication électronique dans le cadre de
+procédures administratives12).
+Dans ce cas, l’unité administrative peut notifier sa décision sous format
+papier ou par voie électronique.
+3
 
-est également informé par l'envoi d'un courrier électronique.
+En cas de notification par voie électronique, l’utilisateur est également
+informé par l’envoi d’un courrier électronique ou tout autre moyen technique
+en fonction des préférences configurées dans son profil.
 4
 
-Si l'utilisateur prend connaissance de la décision par le biais du guichet
-virtuel sécurisé dans les dix jours qui suivent la communication, la notification
-est réputée valable et le délai d'opposition ou de recours commence à courir
-le lendemain du jour où il en a pris connaissance.
-5 Si l'utilisateur ne prend pas connaissance de la décision qui lui est notifiée
+Les décisions sont munies d’une signature électronique qualifiée (art. 2,
+lettre e, SCSE9)).
+5
 
-par le biais du guichet virtuel sécurisé dans le délai précité, l'unité
-administrative procède à une seconde notification de la décision selon les
-formes usuelles prévues par le Code de procédure administrative3). Le délai
-d'opposition ou de recours commence à courir au moment de cette seconde
-notification.
+6 Peuvent être munies d’un cachet électronique réglementé (art. 2, lettre d,
+
+SCSE9)) :
+a) les copies électroniques de décisions;
+b) les décisions notifiées selon une procédure automatisée, qui, en raison de
+leur grand nombre, ne peuvent pas être signées individuellement par un
+représentant de l’autorité (décisions notifiées en masse);
+c) les factures électroniques à caractère de décision; le cachet peut être
+apposé par les prestataires habituels pour l’échange électronique de
+factures, sur mandat de l’autorité compétente.
+6
+
+170.421
+
+7 Pour le surplus, les dispositions du Code de procédure administrative 3) et du
+
+Code de procédure civile13) relatives à la notification s’appliquent par analogie.
 Utilisation des
 voies de droit
 
@@ -323,29 +323,30 @@ Art. 17 Lorsqu'une décision est notifiée par le biais du guichet virtuel
 sécurisé, l'utilisateur ne peut en aucun cas former opposition, réclamation ou
 recours par le même biais. Il doit utiliser les formes ordinaires prévues par le
 Code de procédure administrative3).
-
-6
-
-170.421
-
 SECTION 6 : Historique
+
 Historique du
 guichet virtuel
 sécurisé
 
 Art. 18 1 Sont conservés dans l'historique du guichet virtuel sécurisé :
-a) pendant la durée du contrat d'utilisation et durant une année à compter de
-la fin de celui-ci : les moyens de preuve relatifs à la signature du contrat,
-des avenants à celui-ci et à l'acceptation des conditions générales ou de
-modifications de celles-ci;
+a)7) pendant la durée du contrat d'utilisation et durant une année à compter de
+la fin de celui-ci : les moyens de preuve relatifs à l'acceptation du contrat,
+des avenants à celui-ci, des conditions générales et des modifications de
+celles-ci;
 b) pendant deux années et, le cas échéant, tant qu'une procédure
-contentieuse est en cours : les informations relatives à la notification d'une
-décision;
+contentieuse est en cours : les informations relatives à la notification
+d'une décision;
 c) pendant dix-huit mois : les informations relatives aux autres transactions.
 2 Au
 
 terme de la durée de conservation susmentionnée, les informations
 concernées sont détruites.
+3 Les comptes inutilisés sont supprimés du guichet virtuel sécurisé après dix-
+
+huit mois sans connexion de l’utilisateur. L’utilisateur reçoit deux
+avertissements par courrier électronique qui lui laissent trente jours pour se
+reconnecter et ainsi conserver son compte.14)
 Données
 utilisées par
 l'unité
@@ -355,6 +356,19 @@ Art. 19 1 L'unité administrative concernée peut conserver, dans le système
 d'information qui lui est dévolu, les informations échangées par le biais du
 guichet virtuel sécurisé tant que celles-ci lui sont nécessaires.
 2 La loi sur l'archivage4) est réservée pour le surplus.
+
+Stockage
+transitoire des
+données
+
+Art. 19a14) Les données envoyées par l’utilisateur sur le guichet virtuel
+sécurisé sont susceptibles d’être stockées dans les systèmes informatiques
+de l’administration cantonale jurassienne et mises à disposition des unités
+administratives qui en sont les destinataires.
+
+7
+
+170.421
 
 SECTION 7 : Dispositions diverses et finales
 
@@ -380,30 +394,45 @@ Compétence du
 chef de
 département
 
-Art. 22 Le chef du département auquel est rattaché le Service de
+Art. 22
+Le chef du département auquel est rattaché le Service de
 l'informatique peut régler, par voie de directive, les questions d'utilisation et de
 fonctionnement du guichet virtuel sécurisé, dans la mesure où celles-ci ne
 font pas l'objet d'une réglementation dans la loi, la présente ordonnance, les
 dispositions contractuelles et les conditions générales.
 
-a) les communes, pour les tâches qui impliquent une collaboration entre
-celles-ci et l'Etat, sur décision du Gouvernement;
-b) les écoles, pour la commande de matériel.
+a)
 
-7
+les communes, pour les tâches qui impliquent une collaboration entre
+celles-ci et l'Etat, sur décision du Gouvernement;
+b)
+les écoles, pour la commande de matériel;
+c)14) le personnel de l’administration cantonale, les enseignants, les
+magistrats, les apprentis et stagiaires ainsi que le personnel d’autres
+institutions bénéficiant de prestations du Service des ressources
+humaines de l’Etat, pour diverses transactions et échanges
+d’informations avec celui-ci;
+d)14) les personnes souhaitant bénéficier de subsides de formation, pour les
+demandes relatives à ces derniers;
+e)14) les personnes désirant participer à des cours et des activités sportives
+organisées par l’Office des sports, pour les demandes d’inscription
+relatives aux cours "Midi actif" et aux camps de sport;
+14)
+f)
+les personnes souhaitant obtenir un permis de construire, pour les
+demandes relatives à ce dernier;
+14)
+g)
+les moniteurs de conduite, pour l’inscription aux examens pratiques;
+h)14) les détenteurs de plaques professionnelles, pour la prise de rendez-vous
+d’expertise.
+
+Art. 2310)
+
+8
 
 170.421
 
-Dispositions
-transitoires
-
-Art. 23 1 Durant la phase initiale de mise en place du guichet virtuel sécurisé,
-les utilisateurs peuvent utiliser les moyens d'accès qui leur ont été remis avant
-l'entrée en vigueur de la présente ordonnance.
-2
-
-Durant cette phase, ils peuvent également utiliser la preuve d'identité
-électronique en lieu et place de la signature électronique qualifiée.
 Entrée en
 vigueur
 
@@ -416,16 +445,30 @@ La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
 1)
-2)
-3)
-4)
-5)
 
 RSJU 170.42
 RS 220
-RSJU 175.1
-RSJU 441.21
-Nouvelle teneur selon l'article 23 de l'ordonnance du 11 décembre 2012 concernant la
+3) RSJU 175.1
+4) RSJU 441.21
+5) Nouvelle teneur selon l'article 23 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
+6) Nouvelle teneur du titre selon le ch. I de l'ordonnance du 29 juin 2021, en vigueur depuis le
+1er novembre 2021
+7) Nouvelle teneur selon le ch. I de l'ordonnance du 29 juin 2021, en vigueur depuis le
+1er novembre 2021
+8) Norme eCH-0170 Modèle de qualité pour l’authentification des sujets
+9) RS 943.03
+10) Abrogé(s) par le ch. I de l'ordonnance du 29 juin 2021, en vigueur depuis le 1 er novembre
+2021
+11) RS 272.1
+12) RS 172.021.2
+13) RS 272
+14) Introduit(e) par le ch. I de l'ordonnance du 29 juin 2021, en vigueur depuis le 1 er novembre
+2021
+2)
 
-8
+9
+
+170.421
+
+10
