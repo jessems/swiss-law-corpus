@@ -3,48 +3,45 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/27836/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/220482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "pdf"
 ---
 
 922.12
 Reglement über die Fähigkeitsprüfung für die Jagd
-vom 10.05.1999 (Fassung in Kraft getreten am 01.04.2019)
+vom 12.10.2021 (Fassung in Kraft getreten am 01.11.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
-Schutz wild lebender Säugetiere und Vögel;
+Schutz wild lebender Säugetiere und Vögel (JSG);
 gestützt auf das Konkordat vom 22. Mai 1978 über die Ausübung und die
 Überwachung der Jagd;
 gestützt auf das Gesetz vom 14. November 1996 über die Jagd sowie den
-Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume (das Gesetz);
-auf Antrag der Direktion des Innern und der Landwirtschaft,
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume (JaG);
+auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
 1
 
-Der Prüfungspflicht unterstehende Personen
+Allgemeine Bestimmungen
 
 Art. 1
-Inhalt der Prüfung
+Zweck
 1
-Die Fähigkeitsprüfung für die Jagd umfasst:
-a) eine Grundprüfung, deren Bestehen zum Bezug sämtlicher Jagdpatente
-für die Jagd mit der Waffe mit glattem Lauf berechtigt;
-b) eine Zusatzprüfung für die Verwendung der Waffe mit gezogenem
-Lauf.
+In diesem Reglement wird die Fähigkeitsprüfung für die Jagd und die Verleihung des entsprechenden Fähigkeitszeugnisses geregelt.
 Art. 2
-Grundprüfung
+Prüfungskommission
 1
-Die Grundprüfung umfasst folgende Teilprüfungen:
-a) eine praktische Teilprüfung;
-b) …
-c) die Hegearbeit;
-d) eine theoretische Teilprüfung.
+Es wird eine Prüfungskommission (die Kommission) eingesetzt, deren Vorsitz eine Vertreterin oder ein Vertreter des Amts für Wald und Natur (das
+Amt) innehat; ihr gehören ferner sechs weitere von der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) ernannte Mitglieder
+an, welche die Jägerschaft, die Ausbildnerinnen und Ausbildner der Kandidatinnen und Kandidaten sowie die Wildhut-Fischereiaufsicht vertreten.
 2
-…
+Zu den Aufgaben der Kommission gehören namentlich:
+a) Kontrolle der Erfüllung der Voraussetzungen für die Zulassung zur Prüfung;
+b) Beteiligung an der Organisation der Prüfungen;
+c) Bewertung der Teilprüfungen und der Hegearbeit gemäss den Bestimmungen dieses Reglements.
 
 1
 
@@ -52,184 +49,195 @@ d) eine theoretische Teilprüfung.
 
 Fähigkeitsprüfung für die Jagd – R
 
-Art. 3
-Zusatzprüfung
-1
-Die Zusatzprüfung müssen alle Jägerinnen und Jäger ablegen (inbegriffen
-diejenigen, die vor 1962 ein Freiburger Jagdpatent besassen), die mit der
-Waffe mit gezogenem Lauf jagen wollen und diese Prüfung nie bestanden
-haben oder die nie im Besitz eines Patents für die Jagd mit der Waffe mit gezogenem Lauf im Gebirge waren.
-Art. 4
-Neue Prüfung
-1
-Die Personen, die in Anwendung von Artikel 19 Abs. 2 des Gesetzes eine
-neue Fähigkeitsprüfung ablegen müssen, müssen sämtliche Teilprüfungen
-und Arbeiten nach Artikel 2 dieses Reglements und gegebenenfalls die Zusatzprüfung nach Artikel 3 dieses Reglements absolvieren.
-2
-
-Organisation der Prüfung
-
-Art. 5
-Prüfungskommission
-1
-Es wird eine Prüfungskommission eingesetzt, deren Befugnisse und Aufgaben in diesem Reglement und in seinen Ausführungsbestimmungen festgelegt
-werden.
-2
-Die Prüfungskommission steht unter dem Vorsitz einer Vertreterin oder eines Vertreters des Amtes für Wald und Natur (das Amt); ihr gehören ferner
-fünf weitere von der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) ernannte Mitglieder an, die die Jägerschaft, die Ausbildnerinnen und Ausbildner der Kandidatinnen und Kandidaten sowie die
-Wildhut-Fischereiaufsicht vertreten.
+Für die Organisation und den Ablauf der Prüfungen arbeitet die Kommission im Rahmen der Ausführung ihrer Aufgaben mit dem Amt und dem Freiburger Jagdverband (FJV) zusammen.
+4
+Die Mitglieder der Kommission erhalten eine Entschädigung, wie sie für
+Mitglieder von Kommissionen der Staatsverwaltung festgelegt ist. Sie sind an
+das Amtsgeheimnis gebunden, insbesondere was die Prüfung und die Kandidatinnen und Kandidaten betrifft. Diese Geheimhaltungspflicht bleibt nach
+dem Ausscheiden aus der Funktion weiter bestehen.
 3
-Die Mitglieder der Prüfungskommission erhalten eine Entschädigung, wie
-sie für Mitglieder von Kommissionen der Staatsverwaltung festgelegt ist. Sie
-sind verpflichtet, über alles, was die Prüfungen und die Kandidatinnen und
-Kandidaten betrifft, Stillschweigen zu wahren. Diese Verpflichtung bleibt
-nach Ausscheiden aus der Funktion weiter bestehen.
-Art. 6
+
+Art. 3
 Prüfungsfonds
 1
 Es wird ein Prüfungsfonds (der Fonds) eingerichtet, der vom Amt verwaltet
 wird.
 2
 Der Fonds wird gespeist durch den Fonds, der beim Inkrafttreten dieses Reglements besteht, durch die Anmeldegebühren für die Prüfung und, falls nötig, durch Zuwendungen des Staates.
-
-2
-
-922.12
-
-Fähigkeitsprüfung für die Jagd – R
-
-Der Fonds ist dazu bestimmt, die Kosten der Prüfung zu decken, z.B. für
+3
+Der Fonds ist dazu bestimmt, die Kosten der Prüfung zu decken, z. B. für
 den Kauf von Material für die Prüfungen, für die Miete für Schiessstände und
-andere Einrichtungen sowie für Entschädigungen für Personen, die die Prüfung organisieren.
-3
+andere Einrichtungen sowie für Entschädigungen für Personen, welche die
+Prüfung organisieren.
+2
 
-3 Zulassung zur Prüfung
-Art. 7
-Zulassung
-1
-Zu den Teilprüfungen sind Personen zugelassen, die:
-a) am 1. August des Jahres, in dem die letzte Prüfung stattfindet, das
-18. Altersjahr vollendet haben;
-b) im Kanton Freiburg, in einem Kanton, dessen Prüfung im Kanton Freiburg nicht anerkannt ist, oder im Ausland wohnhaft sind;
-c) nicht zu den von Artikel 19 Abs. 1 Bst. b, e oder f des Gesetzes betrof fenen Personen gehören.
-2
-Die Artikel 3–5 des Konkordats vom 22. Mai 1978 über die Ausübung und
-die Überwachung der Jagd bleiben vorbehalten.
-Art. 8
-Anmeldung
-1
-Die Anmeldung zur Prüfung erfolgt beim Amt mit dem offiziellen Formular. Dieses wird auf Verlangen zugestellt.
-2
-Die Anmeldefristen für die Prüfungen werden vom Amt festgelegt.
-Art. 9
-Gebühren
-1
-Folgende Gebühren werden erhoben:
-a) für die praktische Teilprüfung: 120 Franken;
-b) für die theoretische Teilprüfung: 120 Franken;
-c) für die Zusatzprüfung: 120 Franken.
-2
-Die Frist für die Überweisung der Gebühren wird vom Amt festgelegt.
-3
-Die überwiesenen Gebühren werden zurückerstattet, wenn die angemeldete
-Person nicht zur Prüfung zugelassen wird, auf die Teilnahme verzichtet und
-das Amt wenigstens acht Tage vorher darüber informiert oder aufgrund höherer Gewalt verhindert ist.
-4
-Nicht zurückerstattete Gebühren gehen in den Fonds über.
-5
-Wie immer das Resultat der Prüfung ausfällt, die Prüfungsgebühr kann nicht
-zurückerstattet werden.
+Fähigkeitsprüfung für die Jagd
 
-3
+2.1 Zusammensetzung
+Art. 4
+Fähigkeitsprüfung für die Jagd
+1
+Die Fähigkeitsprüfung für die Jagd umfasst:
+a) eine Grundprüfung, deren Bestehen zum Bezug sämtlicher Jagdpatente
+für die Jagd mit der Waffe mit glattem Lauf berechtigt;
+b) eine Zusatzprüfung für die Verwendung der Waffe mit gezogenem
+Lauf.
+Art. 5
+Grundprüfung
+1
+Die Grundprüfung besteht aus einer theoretischen und einer praktischen
+Prüfung.
+2
+Die theoretische Prüfung erstreckt sich auf die Gesetzgebung und auf den
+Stoff, der im Buch «Jagen in der Schweiz» enthalten ist, insbesondere:
+a)
+
+die eidgenössische und kantonale Jagdgesetzgebung;
+
+2
 
 922.12
 
 Fähigkeitsprüfung für die Jagd – R
 
-4
+b)
 
-Die Teilprüfungen
-
-Art. 10
-Grundprüfung – Praktische Teilprüfung
-1
-Die praktische Teilprüfung umfasst in der Regel folgende Disziplinen:
-a) Ansprechen des Wildes;
+die wildlebenden Tiere: Bestimmen und Erkennen, Biologie, Vorkommen, Verhalten, Krankheiten, Schutz, Wildschaden und Schadensverhütung, Wildtiermanagement;
+c) die Jagdwaffen und die für die Jagd erlaubte oder verbotene Munition,
+Ballistik, Sicherheitsmassnahmen, optische Instrumente;
+d) Jagdhunde: Rassen, Biologie, Krankheiten, Einsatz;
+e) Ausübung der Jagd: Jagdarten, Brauchtum, Ethik, Verhalten auf der
+Jagd, Nachsuche nach verletztem Wild oder nach Fallwild, Umgang mit
+erlegtem Wild, Fleischhygiene, Jägersprache.
+3
+Die praktische Prüfung umfasst in der Regel folgende Disziplinen:
+a) Bestimmen von Tieren;
 b) Schätzen von Entfernungen für die Jagd mit der Waffe mit glattem Lauf
 und mit der Waffe mit gezogenem Lauf;
 c) Waffenkunde (Waffen mit glattem Lauf und Waffen mit gezogenem
 Lauf) und optische Instrumente;
 d) Umgang mit der Waffe mit glattem Lauf und Sicherheitsmassnahmen;
 e) Schiessen mit der Waffe mit glattem Lauf.
-Art. 11
-Grundprüfung – Hegearbeit
-1
-Die Hegearbeit muss den Kandidatinnen und Kandidaten insbesondere in
-den folgenden Bereichen praktische Kenntnisse vermitteln: Erhaltung und
-Pflege von Lebensräumen, Kenntnis des Waldes und des forstlichen und
-jagdlichen Gleichgewichts, Schutz der seltenen und bedrohten Arten, Rettung
-von Jungtieren, Verhütung von Unfällen mit wild lebenden Tieren, Verhütung von Wildschäden, Jagdmethoden, Auswirkungen der Schussabgabe auf
-das Wild, Nachsuche von verletztem Wild, Umgang mit erlegtem Wild, Öffentlichkeitsarbeit in Bezug auf die Jagd.
-2
-Das Amt organisiert und kontrolliert die Hegearbeit in Zusammenarbeit mit
-den Jagd- und Naturschutzvereinen.
-Art. 12
-Grundprüfung – Theoretische Teilprüfung
-1
-Die theoretische Teilprüfung erstreckt sich auf die Gesetzgebung und auf
-den Stoff, der im Buch «Jagen in der Schweiz» enthalten ist, insbesondere:
-a) die eidgenössische und kantonale Jagdgesetzgebung;
-b) die wild lebenden Tiere: Bestimmen und Erkennen, Biologie, Vorkommen, Verhalten, Krankheiten, Schutzbestimmungen, Wildschaden und
-Schadensverhütung;
-c) die Jagdwaffen und die für die Jagd erlaubte oder verbotene Munition,
-Ballistik, Sicherheitsmassnahmen, optische Instrumente;
-d) Jagdhunde: Rassen, Biologie, Krankheiten, Einsatz;
-e) Ausübung der Jagd: Jagdarten, Brauchtum, Ethik, Verhalten auf der
-Jagd, Nachsuche nach verletztem Wild oder nach Fallwild, Umgang mit
-erlegtem Wild, Jägersprache.
-
-4
-
-922.12
-
-Fähigkeitsprüfung für die Jagd – R
-
-Art. 13
-Grundprüfung – Zulassung zu den Teilprüfungen
-1
-Zur Hegearbeit werden die Kandidatinnen und Kandidaten zugelassen, deren Anmeldung angenommen wurde.
-2
-Zu den praktischen Teilprüfungen werden die Kandidatinnen und Kandidaten zugelassen, die das Programm der Hegearbeit erfüllt und die Gebühr nach
-Artikel 9 Abs. 1 Bst. a dieses Reglements bezahlt haben.
-Art. 14
-Grundprüfung – Organisation
-1
-Die Grundprüfung findet grundsätzlich alle zwei Jahre statt.
-2
-Das Amt organisiert die Grundprüfung nach Anhören der Prüfungskommission und legt die Daten und den Ort fest.
-Art. 15
-Zusatzprüfung – Zulassung
-1
-Zur Zusatzprüfung werden die Kandidatinnen und Kandidaten zugelassen,
-wenn sie die Grundprüfung bestanden haben, wenn ihre Anmeldung angenommen wurde und wenn sie die Gebühr nach Artikel 9 Abs. 1 Bst. c bezahlt
-haben.
-Art. 16
-Zusatzprüfung – Teilprüfungen
+Art. 6
+Zusatzprüfung
 1
 Die Zusatzprüfung umfasst in der Regel folgende Disziplinen:
 a) Schiessen mit der Waffe mit gezogenem Lauf;
 b) Umgang mit der Waffe mit gezogenem Lauf und Sicherheitsmassnahmen.
-Art. 17
-Zusatzprüfung – Organisation
+2.2 Zulassung
+Art. 7
+Allgemeine Bedingungen für die Zulassung zur Prüfung
+1
+Zum Prüfungsprogramm sind Personen zugelassen, die:
+a) am 1. August des Jahres, in dem die letzte Prüfung stattfindet, das
+18. Altersjahr vollendet haben;
+b) nicht wegen einer Handlung, die eine gewalttätige oder gemeingefährliche Gesinnung bekundet, oder wegen wiederholt begangener Verbrechen oder Vergehen im Strafregister eingetragen sind;
+c) die Anforderungen nach Art. 19 Abs. 1 Bst. b, e und f JaG erfüllen.
+2
+Die Artikel 3–5 des Konkordats vom 22. Mai 1978 über die Ausübung und
+die Beaufsichtigung der Jagd bleiben vorbehalten.
+3
+Die Waffengesetzgebung des Bundes bleibt vorbehalten.
+3
+
+922.12
+
+Fähigkeitsprüfung für die Jagd – R
+
+Art. 8
+Anmeldungsmodalitäten
+1
+Die Anmeldung zur Prüfung erfolgt innerhalb der vom Amt festgelegten
+Frist beim Amt mit dem offiziellen Formular, das auf der Website des Staates
+heruntergeladen werden kann und auf dem Sekretariat des Amts zur Verfügung steht.
+2
+Dem Anmeldeformular muss ein Auszug aus dem Schweizerischen Strafregister beiliegen, der höchstens drei Monate vor dem Einreichen der Anmeldung ausgestellt wurde.
+Art. 9
+Zulassung zur theoretischen Prüfung
+1
+Zur theoretischen Prüfung werden Kandidatinnen und Kandidaten zugelassen, die das Programm der Hegearbeit nach Abschnitt 3 dieses Reglements
+erfüllt und alle obligatorischen Kurse des Jagdausbildungsprogramms absolviert haben.
+2
+Zwei Abwesenheiten an obligatorischen Kursen aufgrund höherer Gewalt
+sind zulässig, mit Ausnahme des Kurses über Waffenkunde und -sicherheit.
+Die Kommission muss unverzüglich über die Abwesenheit informiert werden
+und der Nachweis (Arztzeugnis oder gleichwertiges Dokument) muss spätestens 72 Stunden nach dem Kurs vorgelegt werden.
+Art. 10
+Zulassung zur praktischen Prüfung
+1
+Zur praktischen Prüfung werden die Kandidatinnen und Kandidaten zugelassen, welche die theoretische Prüfung bestanden haben.
+Art. 11
+Zulassung zur Zusatzprüfung
+1
+Zur Zusatzprüfung werden die Kandidatinnen und Kandidaten zugelassen,
+welche die Grundprüfung bestanden haben und deren Anmeldung angenommen wurde.
+2.3
+
+Prüfungskosten
+
+Art. 12
+Gebühren
+1
+Folgende Gebühren werden erhoben:
+a) für die theoretische Prüfung: 120 Franken;
+b) für die praktische Prüfung: 120 Franken;
+c) für die Zusatzprüfung: 120 Franken.
+2
+Die Fristen für die Überweisung der Gebühren werden vom Amt festgelegt.
+
+4
+
+922.12
+
+Fähigkeitsprüfung für die Jagd – R
+
+Die überwiesenen Gebühren werden zurückerstattet, wenn die angemeldete
+Person nicht zur Prüfung zugelassen wird, auf die Teilnahme verzichtet und
+das Amt wenigstens zehn Tage vorher darüber informiert oder aufgrund höherer Gewalt verhindert ist (Arztzeugnis oder gleichwertiges Dokument).
+4
+Nicht zurückerstattete Gebühren gehen in den Fonds über.
+5
+Wie immer das Resultat der Prüfungen ausfällt, die Prüfungsgebühr kann
+nicht zurückerstattet werden.
+3
+
+2.4
+
+Organisation der Prüfungen
+
+Art. 13
+Grundprüfung
+1
+Die Grundprüfung findet grundsätzlich alle zwei Jahre statt.
+2
+Das Amt organisiert die Grundprüfung nach Anhören der Kommission und
+legt die Daten und den Ort fest.
+Art. 14
+Zusatzprüfung
 1
 Die Zusatzprüfung findet grundsätzlich alle zwei Jahre statt.
 2
-Das Amt organisiert die Zusatzprüfung nach Anhören der Prüfungskommission und legt die Daten und den Ort fest.
-Art. 18
-Reglement
+Das Amt organisiert die Zusatzprüfung nach Anhören der Kommission und
+legt die Daten und den Ort fest.
+2.5 Ergebnisse und Zeugnis
+Art. 15
+Bewertung
 1
-Die Direktion erlässt nach Anhören der Prüfungskommission ein Reglement
-über die Teilprüfungen und die Bedingungen für den Prüfungserfolg.
+Die Kommission bewertet die theoretische Prüfung und übermittelt den
+Kandidatinnen und Kandidaten ihren Entscheid.
+Art. 16
+Bedingungen für den Prüfungserfolg
+1
+Die Grundprüfung gilt als bestanden, wenn die von der Direktion festgelegte Mindestpunktzahl sowohl für die theoretische als auch für die praktische
+Prüfung erreicht wurde.
+2
+Die Zusatzprüfung gilt als bestanden, wenn die für diese Prüfung von der
+Direktion festgelegte Mindestpunktzahl erreicht wurde.
+Art. 17
+Wiederholung der Prüfungen
+1
+Wer die theoretische Prüfung nicht bestanden hat, kann sie an der nächsten
+Prüfungssession wiederholen.
 
 5
 
@@ -237,44 +245,44 @@ Die Direktion erlässt nach Anhören der Prüfungskommission ein Reglement
 
 Fähigkeitsprüfung für die Jagd – R
 
-5 Ergebnisse und Zeugnis
-Art. 19
-Bewertung
-1
-Das Amt bewertet die praktische Teilprüfung nach Artikel 10 und die Zusatzprüfung nach Artikel 16 dieses Reglements und übermittelt seinen Entscheid der Kandidatin oder dem Kandidaten.
-2
-Die Prüfungskommission bewertet die Hegearbeit und die theoretischen
-Teilprüfungen und übermittelt ihren Entscheid der Kandidatin oder dem Kandidaten.
-Art. 20
-Bedingungen für den Prüfungserfolg
-1
-Die Grundprüfung gilt als bestanden, wenn die von der Direktion festgelegte Mindestpunktzahl für die praktische Teilprüfung und die theoretische Teilprüfung erreicht und das vollständige Programm der Hegearbeit erfüllt wurde.
-2
-Die Zusatzprüfung gilt als bestanden, wenn die für diese Prüfung von der
-Direktion festgelegte Mindestpunktzahl erreicht wurde.
+Wer die praktischen Teilprüfungen der Grundprüfung nicht bestanden hat,
+kann diese höchstens einmal während der gleichen Prüfungssession wiederholen. Der Jagdparcours muss vollständig wiederholt werden. Bei den
+Schiessdisziplinen müssen nur die nicht bestandenen wiederholt werden.
 3
-Wer die Prüfung nicht bestanden hat, kann sie wiederholen. Dabei müssen
-alle Teilprüfungen abgelegt werden. Die bestandene praktische Teilprüfung
-der Grundprüfung, die bestandene theoretische Teilprüfung und die geleistete
-Hegearbeit werden jedoch während vier Jahren anerkannt.
+Wer die praktischen Teilprüfungen der Zusatzprüfung nicht bestanden hat,
+kann diese höchstens einmal während der gleichen Prüfungssession wiederholen und muss sämtliche praktischen Teilprüfungen nochmals ablegen. In
+jedem Fall können diese an einer folgenden Prüfungssession wiederholt werden.
 4
-Es werden in der Regel keine ausserordentlichen Prüfungen für Kandidatinnen und Kandidaten organisiert, die verhindert waren, an den ordentlichen
-Prüfungen teilzunehmen.
+Es werden in der Regel keine ausserordentlichen Teilprüfungen für Kandidatinnen und Kandidaten organisiert, die an den ordentlichen Teilprüfungen
+verhindert waren.
 5
-Wer den Teilprüfungen ohne hinreichenden Grund fernbleibt oder die Hegearbeit abbricht, hat die Prüfung nicht bestanden.
-Art. 21
+Wer den Teilprüfungen ohne hinreichenden Grund fernbleibt oder diese abbricht, hat diese nicht bestanden.
+2
+
+Art. 18
+Anerkennung
+1
+Im Falle der Wiederholung der praktischen Teilprüfungen der Grundprüfung, kann die Person die bestandene theoretische Prüfung und die geleistete
+Hegearbeit an der folgenden Prüfungssession anerkennen lassen.
+Art. 19
 Beschwerde
 1
 Die in Anwendung dieses Reglements getroffenen Entscheide können mit
 Beschwerde nach dem Gesetz über die Verwaltungsrechtspflege angefochten
 werden.
 2
-Vorgängig sind jedoch die in Anwendung von Artikel 19 getroffenen Entscheide innert zehn Tagen bei der Behörde, die sie getroffen hat, mit Einsprache anzufechten.
-Art. 22
+Vorgängig sind jedoch die in Anwendung von Artikel 15 und 24 getroffenen Entscheide innert zehn Tagen bei der Behörde, die sie getroffen hat, mit
+Einsprache anzufechten.
+Art. 20
 Zeugnis
 1
-Die Prüfungskommission stellt den Kandidatinnen und Kandidaten, welche
-die Grundprüfung bestanden haben, ein Fähigkeitszeugnis aus.
+Die Kommission stellt den Kandidatinnen und Kandidaten, welche die
+Grundprüfung bestanden haben, ein Fähigkeitszeugnis aus.
+2
+Die bestandene Zusatzprüfung wird in einem Zusatz auf dem Zeugnis bestätigt oder mit einer Bestätigung in einer anderen schriftlichen Form anerkannt.
+3
+Die Zeugnisse und Bestätigungen gelten als Treffsicherheitsnachweise für
+die folgende Jagdsaison.
 
 6
 
@@ -282,286 +290,96 @@ die Grundprüfung bestanden haben, ein Fähigkeitszeugnis aus.
 
 Fähigkeitsprüfung für die Jagd – R
 
-Die bestandene Zusatzprüfung wird in einem Zusatz auf dem Zeugnis bestätigt oder mit einer Bestätigung in einer anderen schriftlichen Form anerkannt.
-2
+3
 
-6 Schlussbestimmungen
+Hegearbeit
+
+Art. 21
+Zulassung
+1
+Zur Hegearbeit werden die Kandidatinnen und Kandidaten zugelassen, die
+die Zulassungsbedingungen für die Fähigkeitsprüfung für die Jagd nach Artikel 7 Abs. 1 Bst. a und b dieses Reglements erfüllen.
+Art. 22
+Inhalt
+1
+Die Hegearbeit muss den Kandidatinnen und Kandidaten insbesondere in
+den folgenden Bereichen praktische Kenntnisse vermitteln: Erhaltung und
+Pflege von Lebensräumen, Artenförderung, Kenntnis des Waldes und des
+forstlichen und jagdlichen Gleichgewichts, Schutz der seltenen und bedrohten Arten, Rettung von Jungtieren, Verhütung von Unfällen mit wild lebenden Tieren, Verhütung von Wildschäden, Nachsuche von verletztem Wild.
 Art. 23
+Organisation
+1
+Die Kommission organisiert und kontrolliert die Hegearbeit in Zusammenarbeit mit dem Amt, dem FJV und den Naturschutzvereinen.
+2
+Die Kommission erstellt in Zusammenarbeit mit dem Amt vor jeder Ausbildungssession eine Liste der anerkannten Personen, welche die Hegearbeit validieren können.
+Art. 24
+Bewertung und Gültigkeit
+1
+Die Schlussbewertung der Hegearbeit erfolgt durch die Kommission; sie
+übermittelt ihren Entscheid der betroffenen Person.
+4
+
+Übergangs- und Schlussbestimmungen
+
+Art. 25
+Verordnung der Direktion
+1
+Die Direktion erlässt nach Anhören der Kommission eine Verordnung über
+die verschiedenen Teilprüfungen und die Bedingungen für den Prüfungserfolg.
+Art. 26
 Übergangsbestimmungen
 1
-Für die Personen nach Artikel 3 dieses Reglements und für diejenigen, welche die Grundprüfung vor dem Jahr 2000 bestanden haben, umfasst die Zusatzprüfung, ausser den Disziplinen nach Artikel 16 dieses Reglements, das
-Schätzen von Entfernungen und das Ansprechen des Wildes.
-Art. 24
-Aufhebung bisherigen Rechts
-1
-Das Reglement vom 5. Juli 1988 über die Fähigkeitsprüfung für Jäger (SGF
-922.12) wird aufgehoben.
-Art. 25
-Inkrafttreten und Veröffentlichung
-1
-Dieses Reglement tritt sofort in Kraft.
-2
-Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
+Die Zusatzprüfung müssen alle Personen ablegen (inbegriffen diejenigen,
+die vor 1962 ein Freiburger Jagdpatent besassen), die mit der Waffe mit gezogenem Lauf jagen wollen und diese Prüfung nie bestanden haben oder die
+nie im Besitz eines Patents für die Jagd mit der Waffe mit gezogenem Lauf
+im Gebirge waren.
 
 7
 
 922.12
 
 Fähigkeitsprüfung für die Jagd – R
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-10.05.1999
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-14.11.2002
-08.04.2003
-08.04.2003
-08.04.2003
-08.04.2003
-08.04.2003
-08.04.2003
-08.04.2003
-16.12.2003
-20.01.2015
-20.01.2015
-02.04.2019
 
-Berührtes Element
-Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 9
-Art. 10
-Art. 13
-Art. 15
-Art. 16
-Art. 23
-Art. 5
-Art. 5
-Art. 6
-Art. 8
-Art. 9
-Art. 11
-Art. 17
-Art. 19
-Art. 5
-Art. 9
-Art. 12
-Art. 5 Abs. 2
+Für die Personen nach Absatz 1 und für diejenigen, welche die Grundprüfung vor dem Jahr 2000 bestanden haben, umfasst die Zusatzprüfung, ausser
+den Teilprüfungen nach Artikel 6 dieses Reglements, das Schätzen von Entfernungen und das Bestimmen von Tieren.
+2
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Inkrafttreten
-10.05.1999
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-26.04.2000
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
-01.02.2015
-01.02.2015
-01.04.2019
-
-Quelle (ASF seit 2002)
-BL/AGS 1999 f 133 / d 136
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-2002_120
-2003_054
-2003_054
-2003_054
-2003_054
-2003_054
-2003_054
-2003_054
-2003_188
-2015_008
-2015_008
-2019_023
-
-Inkrafttreten
-10.05.1999
-26.04.2000
-26.04.2000
-26.04.2000
-01.01.2003
-01.01.2003
-01.01.2004
-01.04.2019
-01.01.2003
-01.01.2003
-26.04.2000
-01.01.2003
-01.02.2015
-26.04.2000
-01.01.2003
-01.02.2015
-26.04.2000
-26.04.2000
-26.04.2000
-01.01.2003
-01.01.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1999 f 133 / d 136
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-2002_120
-2003_054
-2003_188
-2019_023
-2003_054
-2003_054
-BL/AGS 2000 f 216 / d 223
-2003_054
-2015_008
-BL/AGS 2000 f 216 / d 223
-2003_054
-2015_008
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-BL/AGS 2000 f 216 / d 223
-2003_054
-2003_054
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 5
-Art. 5
-Art. 5
-Art. 5 Abs. 2
-Art. 6
-Art. 8
-Art. 9
-Art. 9
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 15
-Art. 16
-Art. 17
-Art. 19
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-10.05.1999
-26.04.2000
-26.04.2000
-26.04.2000
-14.11.2002
-08.04.2003
-16.12.2003
-02.04.2019
-08.04.2003
-08.04.2003
-26.04.2000
-08.04.2003
-20.01.2015
-26.04.2000
-08.04.2003
-20.01.2015
-26.04.2000
-26.04.2000
-26.04.2000
-08.04.2003
-08.04.2003
+Art. 27
+Neue Prüfung
+1
+Die Personen, die in Anwendung von Artikel 19 Abs. 2 JaG eine neue Fähigkeitsprüfung für die Jagd ablegen müssen, müssen sämtliche Teilprüfungen und Arbeiten nach Artikel 5, 22 und gegebenenfalls Artikel 6 dieses Reglements absolvieren.
 
 8
 
 922.12
 
 Fähigkeitsprüfung für die Jagd – R
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+12.10.2021
+
 Berührtes Element
-Art. 23
+Erlass
 
 Änderungstyp
-geändert
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.11.2021
+2021_127
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
 
 Beschluss
-26.04.2000
+12.10.2021
 
 9
 
 Inkrafttreten Quelle (ASF seit 2002)
-26.04.2000
-BL/AGS 2000 f 216 / d 223
+01.11.2021
+2021_127
