@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2021-08-16"
-source: "https://www.lexfind.ch/tolv/208644/fr"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 des études des lycées cantonaux (admission, promotion
 et examens)
 
-Etat en
-août 2021
+Etat au
+1er novembre 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -241,7 +241,7 @@ une modification de statut en cours d'année.
 
 Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat et modifié par A du 22
 février 2021 (FO 2021 N° 8) avec effet au 1er mars 2021
-Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet au 1 er mars 2021 et modifié par A
+Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet au 1er mars 2021 et modifié par A
 du 19 mai 2021 (FO 2021 N° 20) avec effet au 1er mai 2021
 
 3
@@ -509,9 +509,9 @@ Si un candidat est empêché par la maladie de se présenter aux examens de la
 session ordinaire, le directeur peut l'autoriser à les passer lors d'une session
 spéciale. Un certificat médical est exigé. D'autres cas de force majeure peuvent
 être pris en considération.
+En l’absence de motifs reconnus au sens de l’alinéa 2, la non-présentation vaut
+échec à la session d’examens.
 3
-
-Abrogé.
 
 Jury
 
@@ -529,17 +529,19 @@ satisfaire aux conditions de l'ORM.
 
 Les épreuves tiennent compte des objectifs fixés par l'article 5 de l'ORM et
 correspondent aux plans d'études définis à l'article 8 de l'ORM.
-Fraude
 
 21)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-22) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
+22) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009, A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat et A du 20 octobre 2021 (FO
+2021 N° 42) avec effet au 1er novembre 2021
 23) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 7
 
 411.110
+Fraude
+
 Art. 2224) 1Le candidat qui a recours à des moyens frauduleux est renvoyé de
 la session. Ce renvoi est considéré comme un échec.
 2
@@ -610,12 +612,9 @@ Dans les options spécifiques comprenant deux disciplines, l'examen oral peut
 être prolongé jusqu'à vingt minutes.
 Cas particuliers
 
-Art. 26 Les examens des options spécifiques et des options complémentaires
-peuvent prendre des formes adaptées au plan d'étude de ces disciplines.
-
 24)
 
-Teneur selon A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er juillet 2020
+Teneur selon A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1er juillet 2020
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er juillet 2020
 26) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 27) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
@@ -624,6 +623,8 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 8
 
 411.110
+Art. 26 Les examens des options spécifiques et des options complémentaires
+peuvent prendre des formes adaptées au plan d'étude de ces disciplines.
 Notes de maturité
 et d'examen
 
@@ -675,20 +676,18 @@ Deux tentatives d'obtention du certificat sont autorisées.
 
 Aval
 
-Art. 3132) Le Conseil du lycée prend acte des résultats des examens et entérine
-la réussite ou l'échec des candidats.
-
 28)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 29) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 30) Teneur selon A du 20 septembre 2006 (FO 2006 N° 72) avec effet rétroactif au 21 août 2006
 31) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-32) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 9
 
 411.110
+Art. 3132) Le Conseil du lycée prend acte des résultats des examens et entérine
+la réussite ou l'échec des candidats.
 Mention
 
 Art. 3233) La mention "Très bien" est décernée aux candidats obtenant le
@@ -738,18 +737,11 @@ formation en maturité gymnasiale dès la rentrée 2018-2019.
 Les élèves qui ont commencé leur formation avant la rentrée 2018-2019 et qui
 répètent une année sont soumis aux mêmes conditions que les élèves de leur
 nouvelle volée.
-Les nouvelles dispositions ne s’appliquent pas aux élèves qui ont débuté leur
-formation avant la rentrée 2018-2019 et qui ne répètent pas une année au cours
-de leur cursus.
-3
 
-Disposition
-transitoire relative
-à l’enseignement
-de l’informatique
-33)
+32)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+33) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 34) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 35) Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 9 avril 2008 (FO 2008 N° 21) avec effet
 au début de l'année scolaire 2008-2009 et A du 22 décembre 2010 (FO 2010 N° 51) avec effet
@@ -761,8 +753,19 @@ au 1er janvier 2011
 10
 
 411.110
+Les nouvelles dispositions ne s’appliquent pas aux élèves qui ont débuté leur
+formation avant la rentrée 2018-2019 et qui ne répètent pas une année au cours
+de leur cursus.
+3
+
+Disposition
+transitoire relative
+à l’enseignement
+de l’informatique
+
 Art. 36b39) L’article 7, alinéa 1, lettre d, du présent règlement, qui prévoit la
 branche obligatoire informatique, est applicable dès la rentrée scolaire 20212022 pour le degré 12, puis dès la rentrée scolaire 2022-2023 pour le degré 13.
+
 Dernières
 maturités à types
 
