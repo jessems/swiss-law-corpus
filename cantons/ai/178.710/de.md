@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "178.710"
 title: "Verordnung über die öffentliche Beurkundung"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/178.710/versions/1519/show_as_json"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/178.710/versions/1957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1248"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die öffentliche Beurkundung \*
 
-vom 01.06.1951 (Stand 01.12.2014)
+vom 01.06.1951 (Stand 01.11.2021)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -30,7 +30,7 @@ beschliesst:
 <sup>1</sup> Urkundspersonen sind:
 
 - a) die Grundbuchverwalter[^1] und ihre Stellvertreter;
-- b) die Leiter der Erbschaftsämter und ihre Stellvertreter;
+- b) \* die Leiter der für das Erbschaftswesen zuständigen Stellen und ihre Stellvertreter;
 - c) der Handelsregisterführer und seine Stellvertreter;
 - d) die von der Standeskommission ermächtigten Personen.
 
@@ -52,7 +52,7 @@ beschliesst:
 
 ###### Art. 1c \*
 
-<sup>1</sup> Der Grundbuchverwalter von Appenzell und der Leiter des Erbschaftsamts Appenzell nehmen öffentliche Beurkundungen im inneren Landesteil vor, der Grundbuchverwalter von Oberegg und der Leiter des Erbschaftsamts Oberegg im Bezirk Oberegg.
+<sup>1</sup> Der Grundbuchverwalter von Appenzell und der Leiter der für das Erbschaftswesen zuständigen Stelle von Appenzell nehmen öffentliche Beurkundungen im inneren Landesteil vor, der Grundbuchverwalter von Oberegg und der Leiter der für das Erbschaftswesen zuständigen Stelle von Oberegg im Bezirk Oberegg. \*
 
 <sup>2</sup> Die anderen Urkundspersonen dürfen öffentliche Beurkundungen im ganzen Kantonsgebiet vornehmen.
 
@@ -61,7 +61,7 @@ beschliesst:
 <sup>1</sup> Für die öffentliche Beurkundung sind zuständig:
 
 - a) die Grundbuchverwalter und ihre Stellvertreter in sämtlichen zivilrechtlichen Angelegenheiten;
-- b) die Leiter der Erbschaftsämter und ihre Stellvertreter im Ehegüter- und Erbrecht, im Vermögensrecht von eingetragenen Partnern, im Erwachsenenschutzrecht und für Verpfründungsverträge;
+- b) \* die Leiter der für das Erbschaftswesen zuständigen Stellen und ihre Stellvertreter im Ehegüter- und Erbrecht, im Vermögensrecht von eingetragenen Partnern, im Erwachsenenschutzrecht und für Verpfründungsverträge;
 - c) der Handelsregisterführer und seine Stellvertreter in Handelsregistersachen;
 - d) die ermächtigten Rechtsanwälte in sämtlichen zivilrechtlichen Angelegenheiten, ausser in Grundbuchsachen;
 - e) die Mitarbeitenden der kantonalen Verwaltung in ihrem Tätigkeitsgebiet gemäss Ermächtigungsbeschluss der Standeskommission.
@@ -218,6 +218,9 @@ cGS -
 | 06.02.2017 | 01.01.2013 | Art. 1c | eingefügt | - |
 | 06.02.2017 | 01.01.2013 | Art. 1d | eingefügt | - |
 | 06.02.2017 | 01.01.2013 | Art. 1e | eingefügt | - |
+| 25.10.2021 | 01.11.2021 | Art. 1 Abs. 1, b) | geändert | 2021-35 |
+| 25.10.2021 | 01.11.2021 | Art. 1c Abs. 1 | geändert | 2021-35 |
+| 25.10.2021 | 01.11.2021 | Art. 1d Abs. 1, b) | geändert | 2021-35 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -235,10 +238,13 @@ cGS -
 | Art. 1 | 07.10.2002 | 07.10.2002 | geändert | - |
 | Art. 1 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 1 | 06.02.2017 | 01.01.2013 | geändert | - |
+| Art. 1 Abs. 1, b) | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
 | Art. 1a | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 1b | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 1c | 06.02.2017 | 01.01.2013 | eingefügt | - |
+| Art. 1c Abs. 1 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
 | Art. 1d | 06.02.2017 | 01.01.2013 | eingefügt | - |
+| Art. 1d Abs. 1, b) | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
 | Art. 1e | 06.02.2017 | 01.01.2013 | eingefügt | - |
 | Art. 3 | 15.06.1987 | 15.06.1987 | geändert | - |
 | Art. 3 | 20.11.2006 | 01.01.2007 | geändert | - |
