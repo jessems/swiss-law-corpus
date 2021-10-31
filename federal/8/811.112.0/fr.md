@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordonnance du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l'exercice des professions médicales universitaires (Ordonnance sur les professions médicales, OPMéd)"
 short: "OPMéd"
 lang: "fr"
-version: "2020-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20200528/fr/xml/fedlex-data-admin-ch-eli-cc-2007-538-20200528-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-538-20211101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant les diplômes, la formation universitaire, la formatio
 
 (Ordonnance sur les professions médicales, OPMéd)**[^1]**
 
-du 27 juin 2007 (Etat le 28 mai 2020)
+du 27 juin 2007 (Etat le 1<sup>er</sup> novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -81,7 +81,7 @@ La MEBEKO inscrit dans une banque de données les informations importantes relat
 - f. aux titres postgrades étrangers reconnus visés à l’art. 21, al. 1, LPMéd;
 - g. aux titres postgrades vérifiés visés à l’art. 35, al. 1, LPMéd;
 - h. aux titres postgrades jugés équivalents visés à l’art. 36, al. 3, LPMéd;
-- i.[^13] aux candidats à l’examen fédéral en médecine humaine 2020 selon l’art. 4*a* de l’ordonnance du 26 novembre 2008 concernant les examens LPMéd[^14], qui ont réussi l’examen écrit.
+- i.[^13] ...
 
 <sup>2</sup>
 
@@ -91,12 +91,12 @@ Le secrétariat de la section «formation universitaire» de la MEBEKO enregistr
 - b. date de naissance et sexe;
 - c. langue de correspondance;
 - d. lieux d’origine et nationalités;
-- e. numéro d’assuré visé à l’art. 50*e*, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^15];
-- f. numéro d’identification unique pour les personnes relevant des professions médicales (GLN[^16]);
+- e. numéro d’assuré visé à l’art. 50*e*, al. 1, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^14];
+- f. numéro d’identification unique pour les personnes relevant des professions médicales (GLN[^15]);
 - g. adresse, numéro de téléphone et adresse électronique;
 - h. connaissances linguistiques.
 
-<sup>2bis</sup> Il enregistre, pour les personnes visées à l’al. 1, let. i, les données énumérées à l’al. 2, let. a à e, g et h, ainsi que la mention indiquant que ces personnes sont provisoirement inscrites dans la banque de données.[^17]
+<sup>2bis</sup> ...[^16]
 
 <sup>3</sup>
 
@@ -104,7 +104,7 @@ Il enregistre également, concernant les titulaires:
 
 - a. d’un diplôme fédéral visé à l’art. 5, al. 1, LPMéd: ledit diplôme avec sa date d’établissement et le lieu où il a été délivré;
 - b. d’un diplôme étranger reconnu visé à l’art. 15, al. 1, LPMéd: ledit diplôme avec sa date d’établissement, le lieu et le pays où il a été délivré ainsi que la date de sa reconnaissance par la MEBEKO;
-- c. d’un diplôme visé à l’art. 33*a*, al. 2, let. a, LPMéd: ledit diplôme avec sa date d’établissement, le lieu et le pays où il a été délivré ainsi que la date de son inscription dans le registre des professions médicales universitaires par la MEBEKO, conformément à l’ordonnance concernant le registre LPMéd du 5 avril 2017[^18] (registre des professions médicales universitaires);
+- c. d’un diplôme visé à l’art. 33*a*, al. 2, let. a, LPMéd: ledit diplôme avec sa date d’établissement, le lieu et le pays où il a été délivré ainsi que la date de son inscription dans le registre des professions médicales universitaires par la MEBEKO, conformément à l’ordonnance concernant le registre LPMéd du 5 avril 2017[^17] (registre des professions médicales universitaires);
 - d. d’un diplôme vérifié visé à l’art. 35, al. 1, LPMéd: ledit diplôme avec sa date d’établissement, le lieu et le pays où il a été délivré ainsi que la date de sa vérification par la MEBEKO;
 - e. d’un diplôme jugé équivalent visé à l’art. 36, al. 3, LPMéd: ledit diplôme avec sa date d’établissement, le lieu et le pays où il a été délivré ainsi que la date à laquelle la MEBEKO a délivré le certificat d’équivalence.
 
@@ -126,17 +126,17 @@ Sur demande du titulaire d’un diplôme fédéral ou d’un titre postgrade fé
 
 ###### Art. 7 Contrôle périodique des filières d’études de chiropratique reconnues
 
-<sup>1</sup> Le DFI contrôle si les standards de qualité internationaux sur lesquels repose l’accréditation des filières d’études de chiropratique reconnues sont conformes aux exigences de qualité prévues par la LPMéd. Pour ce faire, il compare les standards internationaux aux standards que l’Agence suisse d’accréditation, visée à l’art. 22 de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^19], a élaborés conformément à la LPMéd.[^20]
+<sup>1</sup> Le DFI contrôle si les standards de qualité internationaux sur lesquels repose l’accréditation des filières d’études de chiropratique reconnues sont conformes aux exigences de qualité prévues par la LPMéd. Pour ce faire, il compare les standards internationaux aux standards que l’Agence suisse d’accréditation, visée à l’art. 22 de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^18], a élaborés conformément à la LPMéd.[^19]
 
 <sup>2</sup> Le contrôle a lieu tous les sept ans au moins.
 
-# Section 2 Formation universitaire[^21]
+# Section 2 Formation universitaire[^20]
 
-###### Art. 8[^22] Standards de qualité
+###### Art. 8[^21] Standards de qualité
 
 Le DFI édicte des standards de qualité qui concrétisent les critères d’accréditation spécifiques à chaque profession médicale universitaire.
 
-###### Art. 9 Institutions internationalement reconnues pour l’accréditation des filières d’études[^23]
+###### Art. 9 Institutions internationalement reconnues pour l’accréditation des filières d’études[^22]
 
 On entend par institution d’accréditation internationalement reconnue au sens de l’art. 48, al. 1, LPMéd une agence d’accréditation répondant aux critères suivants:
 
@@ -148,17 +148,17 @@ On entend par institution d’accréditation internationalement reconnue au sens
 
 # Section 3 Formation postgrade
 
-###### Art. 10[^24] Durée
+###### Art. 10[^23] Durée
 
 La durée de la formation pour chaque titre postgrade est mentionnée aux annexes 1 à 3*a*.
 
 ###### Art. 11 Accréditation des filières de formation postgrade
 
-<sup>1</sup> L’organe d’accréditation mentionné à l’art 48, al. 2, LPMéd est l’Agence suisse d’accréditation visée à l’art. 22 de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^25].[^26]
+<sup>1</sup> L’organe d’accréditation mentionné à l’art 48, al. 2, LPMéd est l’Agence suisse d’accréditation visée à l’art. 22 de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles[^24].[^25]
 
-<sup>2</sup> L’organisation responsable de la formation postgrade doit déposer la demande d’accréditation au plus tard deux ans avant la fin de la durée de validité de l’accréditation.[^27]
+<sup>2</sup> L’organisation responsable de la formation postgrade doit déposer la demande d’accréditation au plus tard deux ans avant la fin de la durée de validité de l’accréditation.[^26]
 
-<sup>3</sup> ...[^28]
+<sup>3</sup> ...[^27]
 
 <sup>4</sup> Dès que la demande d’accréditation a été faite, l’organe d’accréditation procède à l’évaluation externe.
 
@@ -166,7 +166,7 @@ La durée de la formation pour chaque titre postgrade est mentionnée aux annexe
 
 <sup>6</sup> Le DFI édicte des standards de qualité qui concrétisent le critère d’accréditation au sens de l’art. 25, al. 1, let. b LPMéd dans une ordonnance.
 
-# Section 3a[^29] Connaissances linguistiques visées à l’art. 33a LPMéd
+# Section 3a[^28] Connaissances linguistiques visées à l’art. 33a LPMéd
 
 ###### Art. 11a Connaissances linguistiques nécessaires visées à l’art. 33a, al. 1, let. b, LPMéd
 
@@ -176,7 +176,7 @@ Toute personne exerçant une profession médicale universitaire doit au moins ê
 
 <sup>1</sup>
 
-Les membres des professions médicales universitaires peuvent exercer leur profession temporairement sous surveillance professionnelle, sans prouver qu’ils disposent des connaissances linguistiques visées à l’art. 11*a*si les conditions suivantes sont réunies:[^30]
+Les membres des professions médicales universitaires peuvent exercer leur profession temporairement sous surveillance professionnelle, sans prouver qu’ils disposent des connaissances linguistiques visées à l’art. 11*a*si les conditions suivantes sont réunies:[^29]
 
 - a. la garantie des soins prodigués aux patients l’exige;
 - b. aucun membre des professions médicales universitaires pouvant prouver qu’il dispose des connaissances linguistiques requises n’est disponible;
@@ -198,7 +198,7 @@ Les connaissances linguistiques peuvent être prouvées par:
 
 <sup>3</sup> Les connaissances orales et écrites de la langue principale de la personne exerçant une profession médicale universitaire sont considérées en principe comme suffisantes pour l’inscription. En cas de doute, la MEBEKO peut exiger un preuve de la maîtrise de la langue.
 
-# Section 3b[^31] Exigences minimales relatives à la formation sanctionnée par un diplôme visé à l’art. 33a, al. 2, let. a, LPMéd
+# Section 3b[^30] Exigences minimales relatives à la formation sanctionnée par un diplôme visé à l’art. 33a, al. 2, let. a, LPMéd
 
 ###### Art. 11d
 
@@ -214,7 +214,7 @@ Un diplôme acquis à l’étranger qui autorise, dans le pays où il a été d�
 
 ###### Art. 12 Dénomination professionnelle
 
-<sup>1</sup> Les diplômes fédéraux sont utilisés dans leur énoncé officiel comme dénomination de la profession de médecin, de médecin-dentiste, de pharmacien, de chiropraticien ou de vétérinaire. Les diplômes étrangers reconnus sont, quant à eux, désignés selon la description contenue dans la directive 2005/36/CE[^32]. Ils peuvent également être utilisés dans l’énoncé et la langue nationale du pays qui les a délivrés, avec la mention du pays de provenance.[^33]
+<sup>1</sup> Les diplômes fédéraux sont utilisés dans leur énoncé officiel comme dénomination de la profession de médecin, de médecin-dentiste, de pharmacien, de chiropraticien ou de vétérinaire. Les diplômes étrangers reconnus sont, quant à eux, désignés selon la description contenue dans la directive 2005/36/CE[^31]. Ils peuvent également être utilisés dans l’énoncé et la langue nationale du pays qui les a délivrés, avec la mention du pays de provenance.[^32]
 
 <sup>2</sup>
 
@@ -223,26 +223,26 @@ Les titres postgrades fédéraux et les titres postgrades étrangers reconnus so
 - a. pour la profession de médecin: annexe 1;
 - b. pour la profession de médecin-dentiste: annexe 2;
 - c. pour la profession de chiropraticien: annexe 3;
-- d. pour la profession de pharmacien: annexe 3*a*.[^34]
+- d. pour la profession de pharmacien: annexe 3*a*.[^33]
 
-<sup>2bis</sup> Ils peuvent également être utilisés en association avec un synonyme usuel, pour autant que celui-ci ne prête pas à confusion. Les titres postgrades étrangers reconnus peuvent également être utilisés dans l’énoncé et dans la langue nationale du pays qui les a délivrés, avec la mention du pays de provenance.[^35]
+<sup>2bis</sup> Ils peuvent également être utilisés en association avec un synonyme usuel, pour autant que celui-ci ne prête pas à confusion. Les titres postgrades étrangers reconnus peuvent également être utilisés dans l’énoncé et dans la langue nationale du pays qui les a délivrés, avec la mention du pays de provenance.[^34]
 
-<sup>3</sup> Les diplômes et les titres de formation postgrade étrangers qui n’ont pas été reconnus selon la directive 2005/36/CE ne peuvent être utilisés pour désigner la profession.[^36]
+<sup>3</sup> Les diplômes et les titres de formation postgrade étrangers qui n’ont pas été reconnus selon la directive 2005/36/CE ne peuvent être utilisés pour désigner la profession.[^35]
 
 <sup>4</sup> Les personnes visées à l’art. 36, al. 3, LPMéd peuvent utiliser leur diplôme et leur titre postgrade dans l’énoncé et dans la langue nationale du pays qui les leur a délivrés, s’ils mentionnent le pays de provenance et joignent une traduction dans l’une des langues nationales de la Suisse.
 
 <sup>5</sup> Les cantons prennent les mesures nécessaires.
 
-###### Art. 13[^37]
+###### Art. 13[^36]
 
-###### Art. 14 Exercice de la profession pour les titulaires de diplômes et de titres postgrades délivrés par des États non membres de l’UE ou de l’AELE[^38]
+###### Art. 14 Exercice de la profession pour les titulaires de diplômes et de titres postgrades délivrés par des États non membres de l’UE ou de l’AELE[^37]
 
 <sup>1</sup>
 
 Les personnes visées à l’art. 36, al. 3, LPMéd, titulaires d’un diplôme ou d’un titre postgrade délivré par un État avec lequel la Suisse n’a pas conclu d’accord de reconnaissance mutuelle peuvent exercer leur profession sous leur propre responsabilité professionnelle:
 
 - a. si elles enseignent dans une filière d’études ou de formation postgrade accréditée et exercent leur profession sous leur propre responsabilité professionnelle dans l’hôpital où elles enseignent, ou
-- b. si elles exercent leur profession dans une région où il est établi que l’offre de soins médicaux est insuffisante.[^39]
+- b. si elles exercent leur profession dans une région où il est établi que l’offre de soins médicaux est insuffisante.[^38]
 - [tab] <sup>2</sup> Pour prouver l’équivalence professionnelle et institutionnelle, les personnes mentionnées à l’art. 36, al. 3, LPMéd présentent à l’autorité cantonale de surveillance compétente une attestation d’équivalence de la MEBEKO pour le diplôme ou le titre de formation postgrade.
 
 <sup>3</sup> L’autorisation se limite à une activité définie dans un hôpital ou dans un cabinet précis.
@@ -257,35 +257,35 @@ Les personnes visées à l’art. 36, al. 3, LPMéd, titulaires d’un diplôme 
 
 <sup>3</sup> Dans des cas justifiés, l’autorité compétente peut exiger une avance sur frais appropriée.
 
-<sup>4</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments<sup>[^40]</sup> sont applicables, à moins que la présente ordonnance n’en dispose autrement.
+<sup>4</sup> Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments<sup>[^39]</sup> sont applicables, à moins que la présente ordonnance n’en dispose autrement.
 
 # Section 6 Dispositions finales
 
 ###### Art. 16 Abrogation du droit en vigueur
 
-L’ordonnance du 17 octobre 2001 sur la formation postgrade et la reconnaissance des diplômes et des titres postgrades des professions médicales[^41] est abrogée.
+L’ordonnance du 17 octobre 2001 sur la formation postgrade et la reconnaissance des diplômes et des titres postgrades des professions médicales[^40] est abrogée.
 
 ###### Art. 17 Modification du droit en vigueur
 
-...[^42]
+...[^41]
 
 ###### Art. 18 Dispositions transitoires
 
-<sup>1</sup> à <sup>8</sup> ...[^43]
+<sup>1</sup> à <sup>8</sup> ...[^42]
 
 <sup>9</sup> Le premier examen intercantonal réussi en chiropratique équivaut, pour l’admission à la formation postgrade au sens de l’art. 19, al, 1, LPMéd, à un diplôme fédéral correspondant.
 
-###### Art. 18a[^44] Dispositions transitoires concernant la modification du 17 novembre 2010
+###### Art. 18a[^43] Dispositions transitoires concernant la modification du 17 novembre 2010
 
-<sup>1</sup> ...[^45]
+<sup>1</sup> ...[^44]
 
 <sup>2</sup> Les personnes ayant obtenu un titre postgrade fédéral en médecine générale ou en médecine interne avant l’entrée en vigueur de la modification du 17 novembre 2010 de la présente ordonnance peuvent soit continuer à l’utiliser, soit obtenir le nouveau titre postgrade fédéral en médecine interne générale sur demande et sans conditions.
 
-<sup>3</sup> ...[^46]
+<sup>3</sup> ...[^45]
 
 <sup>4</sup> Les personnes ayant obtenu, avant la création des titres postgrades fédéraux en pharmacie d’officine ou hospitalière, un titre postgrade de droit privé correspondant, peuvent utiliser la dénomination de pharmacien spécialiste en pharmacie d’officine ou hospitalière.
 
-###### Art. 18b[^47] Dispositions transitoires concernant la modification du 5 avril 2017
+###### Art. 18b[^46] Dispositions transitoires concernant la modification du 5 avril 2017
 
 <sup>1</sup>
 
@@ -315,7 +315,7 @@ Annexe 1
 
 # Formation postgrade des médecins
 
-## 1. Domaines de formation postgrade et durée de la formation selon l’art. 25 de la directive 2005/36/CE[^48]
+## 1. Domaines de formation postgrade et durée de la formation selon l’art. 25 de la directive 2005/36/CE[^47]
 
 | anesthésiologie | 5 ans |
 |---|---|
@@ -379,7 +379,7 @@ Annexe 2
 
 # Formation postgrade des médecin-dentistes
 
-## 1. Domaines de formation postgrade et durée de la formation selon l’art. 35 de la directive 2005/36/CE[^49]
+## 1. Domaines de formation postgrade et durée de la formation selon l’art. 35 de la directive 2005/36/CE[^48]
 
 | orthodontie | 4 ans |
 |---|---|
@@ -397,7 +397,7 @@ Annexe 3
 
 # Formation postgrade des chiropracticiens
 
-## Domaines de formation postgrade et durée de la formation en chiropratique selon les art. 10 à 15 de la directive 2005/36/CE[^50]
+## Domaines de formation postgrade et durée de la formation en chiropratique selon les art. 10 à 15 de la directive 2005/36/CE[^49]
 
 | chiropratique spécialisée | 2½ ans |
 |---|---|
@@ -408,7 +408,7 @@ Annexe 3a
 
 # Formation postgrade des pharmaciens
 
-## Domaines de formation postgrade et durée de la formation en pharmacie selon les art. 10 à 15 de la directive 2005/36/CE[^51]
+## Domaines de formation postgrade et durée de la formation en pharmacie selon les art. 10 à 15 de la directive 2005/36/CE[^50]
 
 | Pharmacie d’officine | 2 ans |
 |---|---|
@@ -465,41 +465,40 @@ Des émoluments sont fixés pour:
 [^11]: Abrogés par l’annexe 2 ch. 2 de l’O du 26 juin 2013 sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013 (RO 2013 2421).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
 [^13]: Introduite par le ch. I 1 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
-[^14]: RS 811.113.3
-[^15]: RS 831.10
-[^16]: L’abréviation «GLN» signifie «Global Location Number»
-[^17]: Introduit par le ch. I 1 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
-[^18]: RS 811.117.3
-[^19]: RS 414.20
-[^20]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 12 nov. 2014 (Encouragement et coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+[^14]: RS 831.10
+[^15]: L’abréviation «GLN» signifie «Global Location Number»
+[^16]: Introduit par le ch. I 1 de l’O COVID-19 examen fédéral en médecine humaine du 27 mai 2020, en vigueur du 28 mai 2020 au 31 oct. 2021 (RO 2020 1811).
+[^17]: RS 811.117.3
+[^18]: RS 414.20
+[^19]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 12 nov. 2014 (Encouragement et coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
-[^25]: RS 414.20
-[^26]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 12 nov. 2014 (Encouragement et coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
-[^28]: Abrogé par le ch. I de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4651).
-[^29]: Introduite par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 49).
-[^31]: Introduite par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
-[^32]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse en vertu de l’annexe III, section A, chiffre 1, de l’Accord sur la libre circulation des personnes (RS 0.142.112.681).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4651).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
-[^35]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4651).
-[^37]: Abrogé par l’annexe 2 ch. 2 de l’O du 26 juin 2013 sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013 (RO 2013 2421).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 49).
-[^40]: RS 172.041.1
-[^41]: [RO 2002 1189 1403, 2004 3869]
-[^42]: La mod. peut être consultée au RO 2007 4055.
-[^43]: Abrogés par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5419).
-[^44]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
+[^24]: RS 414.20
+[^25]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 12 nov. 2014 (Encouragement et coordination des hautes écoles), en vigueur depuis le 1er janv. 2015 (RO 2014 4137).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
+[^27]: Abrogé par le ch. I de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4651).
+[^28]: Introduite par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 49).
+[^30]: Introduite par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
+[^31]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse en vertu de l’annexe III, section A, chiffre 1, de l’Accord sur la libre circulation des personnes (RS 0.142.112.681).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4651).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
+[^34]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4651).
+[^36]: Abrogé par l’annexe 2 ch. 2 de l’O du 26 juin 2013 sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013 (RO 2013 2421).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 13 déc. 2019, en vigueur depuis le 1er fév. 2020 (RO 2020 49).
+[^39]: RS 172.041.1
+[^40]: [RO 2002 1189 1403, 2004 3869]
+[^41]: La mod. peut être consultée au RO 2007 4055.
+[^42]: Abrogés par le ch. I de l’O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5419).
+[^43]: Introduit par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5419).
+[^44]: Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er janv. 2018 (RO 2017 2705).
 [^45]: Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er janv. 2018 (RO 2017 2705).
-[^46]: Abrogé par le ch. I de l’O du 5 avr. 2017, avec effet au 1er janv. 2018 (RO 2017 2705).
-[^47]: Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
-[^48]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse en vertu de l’annexe III, section A, ch. 1, de l’Ac. sur la libre circulation des personnes (RS 0.142.112.681).
+[^46]: Introduit par le ch. I de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 2705).
+[^47]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse en vertu de l’annexe III, section A, ch. 1, de l’Ac. sur la libre circulation des personnes (RS 0.142.112.681).
+[^48]: Cf. note bas de page relative à l’annexe 1, ch. 1.
 [^49]: Cf. note bas de page relative à l’annexe 1, ch. 1.
-[^50]: Cf. note bas de page relative à l’annexe 1, ch. 1.
-[^51]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse en vertu de l’annexe III, section A, ch. 1, de l’Ac. sur la libre circulation des personnes (RS 0.142.112.681).
+[^50]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse en vertu de l’annexe III, section A, ch. 1, de l’Ac. sur la libre circulation des personnes (RS 0.142.112.681).
