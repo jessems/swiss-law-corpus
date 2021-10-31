@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.15"
 title: "Ordonnance de Direction concernant le Plan d'études romand et les dispositions générales complétant le Plan d'études romand"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/133954/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/209995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23922"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction concernant le Plan d'études romand et les
 dispositions générales complétant le Plan d'études romand (OD PER)
-vom 31.05.2019 (Stand 01.08.2019)
+vom 31.05.2019 (Stand 01.11.2021)
 
 La Direction de l'instruction publique du canton de Berne,
 vu les articles 12a et 74, alinéa 2 de la loi du 19 mars 1992 sur l'école obligatoire (LEO)1) et l'article 27, alinéa 1, lettre b de l'ordonnance du 10 janvier 2013
@@ -135,25 +135,27 @@ RSB 103.1
 
 4
 
-et consulté sur le site de la Direction de l'instruction publique à l'adresse:
-http://www.erz.be.ch/comeo
+et consulté sur le site de la Direction de l'instruction publique et de la culture à
+l'adresse:
+www.bkd.be.ch > Ecole obligatoire > Comeo *
 
 A2 Annexe 2: Dispositions générales complétant le Plan d'études
 romand (PER)
 Art. A2-1
 1
-Conformément à l'article 5 de la loi du 18 janvier 1993 sur les publications officielles (LPO)1), le présent acte législatif est publié dans le Recueil officiel des
+Conformément à l'article 5 de la loi du 18 janvier 1993 sur les publications officielles (LPO)2), le présent acte législatif est publié dans le Recueil officiel des
 lois bernoises sous la forme d'un renvoi.
 Il peut être obtenu à l'adresse suivante:
 Editions scolaires – Schulverlag plus AG
 Güterstrasse 13
 3008 Berne
-et consulté sur le site de la Direction de l'instruction publique à l'adresse:
-http://www.erz.be.ch/comeo
+et consulté sur le site de la Direction de l'instruction publique et de la culture à
+l'adresse:
+www.bkd.be.ch > Ecole obligatoire > Comeo *
 
 Berne, le 31 mai 2019
 
-1)
+2)
 
 RSB 103.1
 
@@ -166,18 +168,28 @@ La directrice de l'instruction publique: Häsler
 Änderungstabelle - nach Beschluss
 Beschluss
 31.05.2019
+10.09.2021
+10.09.2021
 
 Inkrafttreten
 01.08.2019
+01.11.2021
+01.11.2021
 
 Element
 Erlass
+Art. A1-3 Abs. 1
+Art. A2-1 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 19-041
+21-074
+21-074
 
 432.213.15
 
@@ -186,15 +198,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. A1-3 Abs. 1
+Art. A2-1 Abs. 1
 
 Beschluss
 31.05.2019
+10.09.2021
+10.09.2021
 
 Inkrafttreten
 01.08.2019
+01.11.2021
+01.11.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 19-041
+21-074
+21-074
