@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "700.010"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2017-10-23"
-source: "https://www.lexfind.ch/tolv/188159/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/244141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1220"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung zum Baugesetz
 (BauV)
-vom 22. Oktober 2012 (Stand 23. Oktober 2017)
+vom 22. Oktober 2012 (Stand 1. November 2021)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 92 des Baugesetzes vom 29. April 2012 (BauG), *
 beschliesst:
@@ -647,8 +647,7 @@ von 2 m aufweisen und müssen von der Grenze einen Abstand von mindestens 2 m ei
 gut gestaltet sind und sich gut ins Orts- und Strassenbild einfügen.
 2
 
-Grünhecken (Lebhäge) dürfen in den Bauzonen an die Grenze, im gegenseitigen Einverständnis der Nachbarn auf die Grenze gepflanzt werden.
-Ohne Einwilligung des Nachbarn dürfen sie eine Höhe von 2 m nicht übersteigen.
+Grünhecken (Lebhäge) dürfen in den Bauzonen an die Grenze, im gegenseitigen Einverständnis der Nachbarn auf die Grenze gepflanzt werden. Ohne Einwilligung des Nachbarn dürfen sie eine Höhe von 2 m nicht übersteigen.
 3
 
 Die Abstände von Einfriedungen und Grünhecken gegenüber Strassen
@@ -1745,9 +1744,8 @@ Die amtliche Schätzungskommission, die für das gesetzliche Kaufsrecht
 zuständig ist, stellt nach Eintritt der Rechtskraft der Einzonung oder der Abparzellierung den Mehrwert von Amtes wegen fest und erlässt die entsprechende Verfügung.
 1
 
-Die Genehmigungsbehörde meldet der Schätzungskommission, dem zuständigen Grundbuchamt, dem Steueramt und dem Bezirk der gelegenen
-Sache rechtskräftige Einzonungen, die Bewilligungsbehörde rechtskräftige
-Abparzellierungen.
+Die Genehmigungsbehörde meldet der Schätzungskommission, der für das
+Grundbuch zuständigen Stelle, dem Steueramt und dem Bezirk der gelegenen Sache rechtskräftige Einzonungen, die Bewilligungsbehörde rechtskräftige Abparzellierungen. *
 2
 
 Art. 87a * Grundstücksveräusserung
@@ -1772,10 +1770,10 @@ Beim Bau von Mehrfamilienhäusern wird die Abgabe zwei Jahre nach Eintritt der R
 Die Groberschliessung eines Grundstücks gilt nicht als Überbauung.
 
 Art. 87c * Meldung
-Das Grundbuchamt meldet dem Bezirk, der Baubewilligungsbehörde und
-dem Steueramt der gelegenen Sache Handänderungen von Grundstücken,
-die der Mehrwertabgabe unterliegen, das Steueramt dem Bezirk die Übertragung der wirtschaftlichen Verfügungsgewalt für solche Grundstücke und die
-Baubewilligungsbehörde die Überbauung solcher Grundstücke.
+Die für das Grundbuch zuständige Stelle meldet dem Bezirk, der Baubewilligungsbehörde und dem Steueramt der gelegenen Sache Handänderungen
+von Grundstücken, die der Mehrwertabgabe unterliegen, das Steueramt
+dem Bezirk die Übertragung der wirtschaftlichen Verfügungsgewalt für solche Grundstücke und die Baubewilligungsbehörde die Überbauung solcher
+Grundstücke. *
 1
 
 32
@@ -2034,6 +2032,26 @@ eingefügt
 
 -
 
+25.10.2021
+
+01.11.2021
+
+Art. 87 Abs. 2
+
+geändert
+
+2021-35
+
+25.10.2021
+
+01.11.2021
+
+Art. 87c Abs. 1
+
+geändert
+
+2021-35
+
 34
 
 700.010
@@ -2181,6 +2199,16 @@ geändert
 
 -
 
+Art. 87 Abs. 2
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
+
 Art. 87a
 
 06.02.2017
@@ -2210,6 +2238,16 @@ Art. 87c
 eingefügt
 
 -
+
+Art. 87c Abs. 1
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
 
 Art. 87d
 
