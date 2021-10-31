@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.111"
 title: "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee"
 lang: "de"
-version: "2020-11-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/933.111/versions/2144/show_as_json"
+version: "2021-11-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/933.111/versions/2277/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20263"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee
 
-Vom 23. Mai 1996 (Stand 1. November 2020)
+Vom 23. Mai 1996 (Stand 1. November 2021)
 
 Die Konkordatskommission,
 
@@ -96,7 +96,7 @@ erlässt folgende Ausführungsbestimmungen:
 - c) Felchen: 28 cm
 - d) Hecht: 50 cm
 - e) Egli (Barsch): 15 cm
-- f) Aal: 50 cm
+- f) \* …
 - g) \* …
 
 ###### § 9 Fang geschonter Tiere
@@ -224,7 +224,7 @@ erlässt folgende Ausführungsbestimmungen:
 
 <sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Konkordatskommission aufgehoben.
 
-Vom Eidgenössischen Departement des Innern genehmigt am 11. Juli 1996. Änderungen vom UVEK genehmigt am 3. Dez. 2002, am 14. Dez. 2007 und am 28. Nov. 2008.
+Vom Eidgenössischen Departement des Innern genehmigt am 11. Juli 1996. Änderungen vom UVEK genehmigt am 3. Dez. 2002, am 14. Dez. 2007, am 28. Nov. 2008 und am 25. Aug. 2021.
 
 GS 25, 311
 
@@ -276,6 +276,7 @@ GS 25, 311
 | 17.08.2020 | 01.11.2020 | § 7 Abs. 1, b) | geändert | GS 2020/057 |
 | 17.08.2020 | 01.11.2020 | § 7 Abs. 1, c) | geändert | GS 2020/057 |
 | 17.08.2020 | 01.11.2020 | § 14 Abs. 2 | geändert | GS 2020/057 |
+| 29.06.2021 | 01.11.2021 | § 8 Abs. 1, f) | aufgehoben | GS 2021/046 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -293,6 +294,7 @@ GS 25, 311
 | § 7 Abs. 1, e) | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
 | § 7 Abs. 2 | 25.06.2007 | 01.01.2008 | aufgehoben | GS 29, 591 |
 | § 8 Abs. 1 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
+| § 8 Abs. 1, f) | 29.06.2021 | 01.11.2021 | aufgehoben | GS 2021/046 |
 | § 8 Abs. 1, g) | 25.06.2007 | 01.01.2008 | aufgehoben | GS 29, 591 |
 | § 9 Abs. 2 | 25.06.2007 | 01.01.2008 | eingefügt | GS 29, 591 |
 | § 10 Abs. 1 | 19.11.2018 | 01.03.2019 | geändert | GS 2019/014 |
