@@ -3,568 +3,270 @@ jurisdiction: "AI"
 number: "172.510"
 title: "Gebührenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/5528/de"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.510/versions/1965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1466"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Appenzell Innerrhoden
 
 172.510
 
 Gebührenverordnung
+
 (GebV)
-vom 24. Juni 2019 (Stand 1. Januar 2020)
+
+vom 24.06.2019 (Stand 01.11.2021)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.
-gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
-1872,
+
+gestützt auf Art. 29 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung regelt die Gebühren der Verwaltungsbehörden des
-Kantons, soweit in Erlassen des Bundes oder des Kantons keine abweichenden Vorschriften bestehen.
-1
+<sup>1</sup> Diese Verordnung regelt die Gebühren der Verwaltungsbehörden des Kantons, soweit in Erlassen des Bundes oder des Kantons keine abweichenden Vorschriften bestehen.
 
-2
+<sup>2</sup> Die in diesem Erlass genannten Beträge sind Frankenbeträge.
 
-Die in diesem Erlass genannten Beträge sind Frankenbeträge.
+###### Art. 2 Gebührenpflicht
 
-Art. 2
-1
+<sup>1</sup> Gebühren werden erhoben:
 
-Gebührenpflicht
+- a) für amtliche Verrichtungen und Dienstleistungen, insbesondere für Bewilligungen, Genehmigungen, andere Verfügungen, Kontrollen und Bescheinigungen;
+- b) für die Benützung öffentlicher Sachen oder Einrichtungen;
+- c) in anderen Fällen, wenn die Erhebung durch einen Erlass vorgesehen ist.
 
-Gebühren werden erhoben:
+###### Art. 3 Gebührenpflichtige
 
-a)
-b)
-c)
+<sup>1</sup> Gebühren entrichtet, wer eine amtliche Verrichtung veranlasst oder verursacht hat, eine öffentliche Sache oder Einrichtung benützt oder in einem Erlass als gebührenpflichtig bezeichnet wird.
 
-Art. 3
+<sup>2</sup> Sind für die gleiche amtliche Verrichtung mehrere Personen gebührenpflichtig, haften sie für die Gebühren solidarisch.
 
-für amtliche Verrichtungen und Dienstleistungen, insbesondere für
-Bewilligungen, Genehmigungen, andere Verfügungen, Kontrollen und
-Bescheinigungen;
-für die Benützung öffentlicher Sachen oder Einrichtungen;
-in anderen Fällen, wenn die Erhebung durch einen Erlass vorgesehen ist.
-Gebührenpflichtige
+###### Art. 4 Bemessung
 
-Gebühren entrichtet, wer eine amtliche Verrichtung veranlasst oder verursacht hat, eine öffentliche Sache oder Einrichtung benützt oder in einem Erlass als gebührenpflichtig bezeichnet wird.
-1
+<sup>1</sup> Besteht für Gebühren ein Rahmen, werden sie nach dem Aufwand für die gebührenpflichtige Verrichtung, ihrer Bedeutung und der erforderlichen Sachkenntnis bemessen.
 
-Sind für die gleiche amtliche Verrichtung mehrere Personen gebührenpflichtig, haften sie für die Gebühren solidarisch.
-1
-2
+<sup>2</sup> Der Höchstansatz darf ausnahmsweise um bis zu 50% überschritten werden, wenn der Aufwand für die gebührenpflichtige Verrichtung besonders gross ist, sie besondere Schwierigkeiten bietet, dringlich ist oder ausserhalb der üblichen Arbeitszeit oder an einem anderen als dem üblichen Ort vorgenommen wird. Die Überschreitung wird begründet.
 
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>3</sup> Wird die Gebührenhöhe nach festgelegten Grössen berechnet, beispielsweise in Prozenten eines Ausgangswerts bestimmt, ist die Gebühr herabzusetzen, wenn sie nicht in einem vernünftigen Verhältnis zum Wert der gebührenpflichtigen Leistung steht.
 
-172.510
-Art. 4
+###### Art. 5 Gebühr nach Aufwand
 
-Kanton Appenzell Innerrhoden
-Bemessung
+<sup>1</sup> Gebühren nach Aufwand werden erhoben, wenn ein Erlass dies vorsieht.
 
-Besteht für Gebühren ein Rahmen, werden sie nach dem Aufwand für die
-gebührenpflichtige Verrichtung, ihrer Bedeutung und der erforderlichen
-Sachkenntnis bemessen.
-1
+<sup>2</sup> Gebühren nach Aufwand richten sich nach dem Zeitaufwand und einem Stundenansatz. Die Standeskommission legt Stundenansätze zwischen 50.-- und 300.-- fest.
 
-Der Höchstansatz darf ausnahmsweise um bis zu 50% überschritten werden, wenn der Aufwand für die gebührenpflichtige Verrichtung besonders
-gross ist, sie besondere Schwierigkeiten bietet, dringlich ist oder ausserhalb
-der üblichen Arbeitszeit oder an einem anderen als dem üblichen Ort vorgenommen wird. Die Überschreitung wird begründet.
-2
+<sup>3</sup> Mit dem Stundenansatz ist der Einsatz von Gerätschaften und Verbrauchsmaterial abgegolten. Der Gebührentarif kann vorsehen, dass für Gerätschaften zusätzliche Gebühren erhoben werden.
 
-Wird die Gebührenhöhe nach festgelegten Grössen berechnet, beispielsweise in Prozenten eines Ausgangswerts bestimmt, ist die Gebühr herabzusetzen, wenn sie nicht in einem vernünftigen Verhältnis zum Wert der gebührenpflichtigen Leistung steht.
-3
+###### Art. 6 Barauslagen
 
-Art. 5
-1
+<sup>1</sup> Entstehen der Behörde bei amtlichen Verrichtungen Barauslagen, können sie zusätzlich zu den Gebühren auf die Gebührenpflichtigen überwälzt werden.
 
-Gebühr nach Aufwand
+<sup>2</sup> Barauslagen umfassen insbesondere
 
-Gebühren nach Aufwand werden erhoben, wenn ein Erlass dies vorsieht.
+- a) Zustellungskosten;
+- b) Kosten für den Beizug verwaltungsexterner Personen wie Sachverständige oder Übersetzerinnen und Übersetzer ;
+- c) Entschädigungen für Zeuginnen und Zeugen oder Auskunftspersonen,
+- d) Taggelder und Spesenentschädigungen für Angestellte und für Behördenmitglieder.
 
-Gebühren nach Aufwand richten sich nach dem Zeitaufwand und einem
-Stundenansatz. Die Standeskommission legt Stundenansätze zwischen 50.-- und 300.-- fest.
-2
+<sup>3</sup> Allfällige Mehrwertsteuern werden zu den Gebühren hinzugerechnet.
 
-Mit dem Stundenansatz ist der Einsatz von Gerätschaften und Verbrauchsmaterial abgegolten. Der Gebührentarif kann vorsehen, dass für Gerätschaften zusätzliche Gebühren erhoben werden.
-3
+###### Art. 7 Vorschuss
 
-Art. 6
+<sup>1</sup> Für die zu erwartenden Gebühren und Barauslagen kann ein Vorschuss verlangt werden.
 
-Barauslagen
+<sup>2</sup> Wird der Vorschuss trotz Hinweis auf die Säumnisfolgen nicht fristgerecht geleistet, kann die amtliche Verrichtung unterbleiben.
 
-Entstehen der Behörde bei amtlichen Verrichtungen Barauslagen, können
-sie zusätzlich zu den Gebühren auf die Gebührenpflichtigen überwälzt werden.
-1
+###### Art. 8 Verzicht
 
-2
+<sup>1</sup> Auf die Erhebung von Gebühren oder Barauslagen kann ganz oder teilweise verzichtet werden, wenn das Verfahren nicht zum Abschluss gelangt oder wenn andere besondere Umstände den Verzicht rechtfertigen.
 
-Barauslagen umfassen insbesondere
+<sup>2</sup> Auf die Erhebung von Gebühren und Barauslagen kann verzichtet werden, wenn sie gesamthaft einen von der Standeskommission festgelegten Betrag unterschreiten.
 
-a)
-b)
-c)
-d)
+###### Art. 9 Verzugszins
 
-2
+<sup>1</sup> Ab dem 60. Tag nach dem Rechnungsdatum schuldet die gebührenpflichtige Person Verzugszins.
 
-Zustellungskosten;
-Kosten für den Beizug verwaltungsexterner Personen wie Sachverständige oder Übersetzerinnen und Übersetzer ;
-Entschädigungen für Zeuginnen und Zeugen oder Auskunftspersonen,
-Taggelder und Spesenentschädigungen für Angestellte und für Behördenmitglieder.
+<sup>2</sup> Die Höhe des Verzugszinses beträgt 5%, soweit die Standeskommission keinen tieferen Verzugszinssatz festlegt.
 
-Kanton Appenzell Innerrhoden
-3
+###### Art. 10 Rechnungsstelle und Inkasso
 
-172.510
+<sup>1</sup> Die Behörde, die Gebühren oder Barauslagen erhebt, stellt Rechnung. Für die Begleichung wird eine Frist gesetzt.
 
-Allfällige Mehrwertsteuern werden zu den Gebühren hinzugerechnet.
+<sup>2</sup> Das Finanzdepartement ist für das anschliessende Inkasso zuständig. Es kann die Aufgabe für bestimmte Bereiche einem anderen Departement oder Amt oder einer anderen Behörde übertragen.
 
-Art. 7
+<sup>3</sup> Nach Ablauf der Zahlungsfrist werden die Gebührenpflichtigen gemahnt. Die erste Mahnung ist unentgeltlich. Ab der zweiten Mahnung können Mahngebühren erhoben werden. Die Standeskommission legt die Mahngebühren zwischen 10.-- und 100.-- fest.
 
-Vorschuss
+<sup>4</sup> Die Standeskommission kann für weitere Inkassomassnahmen Gebühren von 20.-- bis 500.-- festlegen.
 
-Für die zu erwartenden Gebühren und Barauslagen kann ein Vorschuss
-verlangt werden.
-1
+###### Art. 11 Stundung und Erlass
 
-Wird der Vorschuss trotz Hinweis auf die Säumnisfolgen nicht fristgerecht
-geleistet, kann die amtliche Verrichtung unterbleiben.
-2
+<sup>1</sup> Für rechtskräftige Gebühren und Barauslagen können in begründeten Fällen Stundungen oder Ratenzahlungen vereinbart werden. Zuständig ist die Behörde, die das Inkasso besorgt.
 
-Art. 8
+<sup>2</sup> Gegenüber natürlichen Personen können rechtskräftige Gebühren und Barauslagen erlassen werden, wenn die Voraussetzungen für den Steuererlass nach dem Steuergesetz erfüllt sind. Zuständig ist bis zum Gesamtbetrag von 2‘000.-- die Behörde, die für das Inkasso sorgt, bei höheren Gesamtbeträgen die Standeskommission.
 
-Verzicht
+# II. Gebührenhöhe
 
-Auf die Erhebung von Gebühren oder Barauslagen kann ganz oder teilweise verzichtet werden, wenn das Verfahren nicht zum Abschluss gelangt oder
-wenn andere besondere Umstände den Verzicht rechtfertigen.
-1
+## 1. Gebührentarife und allgemeine Gebührenrahmen
 
-Auf die Erhebung von Gebühren und Barauslagen kann verzichtet werden,
-wenn sie gesamthaft einen von der Standeskommission festgelegten Betrag
-unterschreiten.
-2
+###### Art. 12 Delegation; Gebührentarife
 
-Art. 9
+<sup>1</sup> Die Standeskommission kann die Gebührenhöhe innerhalb der in Gesetzen oder Verordnungen gesetzten Gebührenrahmen durch Gebührentarife näher bestimmen.
 
-Verzugszins
+###### Art. 13 Allgemeiner Gebührenrahmen
 
-Ab dem 60. Tag nach dem Rechnungsdatum schuldet die gebührenpflichtige Person Verzugszins.
-1
+<sup>1</sup> Soweit diese Verordnung nichts anderes vorsieht und kein anderer Erlass die Kostenfreiheit vorschreibt oder eine abweichende Kostenregelung enthält, betragen die Gebühren:
 
-Die Höhe des Verzugszinses beträgt 5%, soweit die Standeskommission
-keinen tieferen Verzugszinssatz festlegt.
-2
+- a) des Grossen Rates
+- b) der Standeskommission
+- c) der Departemente
+- d) der übrigen Dienststellen
 
-Art. 10
+###### Art. 14 Rahmen für Kanzleigebühren
 
-Rechnungsstelle und Inkasso
+<sup>1</sup> Verlangen Private Kopien in elektronischer oder Papierform, können Gebühren gefordert werden. Sie betragen 0.20 bis 2.--. Für Kopien von Dokumenten, die grösser sind als Format DIN A3, können Gebühren nach Aufwand erhoben werden.
 
-Die Behörde, die Gebühren oder Barauslagen erhebt, stellt Rechnung. Für
-die Begleichung wird eine Frist gesetzt.
-1
+<sup>2</sup> Soweit diese Verordnung nichts anderes vorsieht, betragen die Gebühren für Beglaubigungen und Bescheinigungen 5.-- bis 75.--.
 
-Das Finanzdepartement ist für das anschliessende Inkasso zuständig. Es
-kann die Aufgabe für bestimmte Bereiche einem anderen Departement oder
-Amt oder einer anderen Behörde übertragen.
-2
+## 2. Gebühren im Zivilrecht
 
-Nach Ablauf der Zahlungsfrist werden die Gebührenpflichtigen gemahnt.
-Die erste Mahnung ist unentgeltlich. Ab der zweiten Mahnung können Mahngebühren erhoben werden. Die Standeskommission legt die Mahngebühren
-zwischen 10.-- und 100.-- fest.
-3
+###### Art. 15 Personen und Familienrecht
 
-Die Standeskommission kann für weitere Inkassomassnahmen Gebühren
-von 20.-- bis 500.-- festlegen.
-4
+<sup>1</sup> Die Gebühren im Personen- und Familienrecht, wie für Namensänderungen, Massnahmen der Stiftungsaufsicht oder für Adoptionen betragen 60.-- bis 3’000.--.
 
-3
+###### Art. 16 Kindes- und Erwachsenenschutz
 
-172.510
-Art. 11
+<sup>1</sup> Die Gebühren beim Kindes- und Erwachsenenschutz betragen 60.-- bis 5‘000.--.
 
-Kanton Appenzell Innerrhoden
-Stundung und Erlass
+<sup>2</sup> Die jährlichen Entschädigungen für die persönliche Betreuung und die Rechnungslegung im Rahmen von Beistandschaften (Art. 404 Abs. 3 ZGB) und Kindesschutzmassnahmen betragen 100.-- bis 10’000.--.
 
-Für rechtskräftige Gebühren und Barauslagen können in begründeten Fällen Stundungen oder Ratenzahlungen vereinbart werden. Zuständig ist die
-Behörde, die das Inkasso besorgt.
-1
+###### Art. 17 Erbschaftswesen
 
-Gegenüber natürlichen Personen können rechtskräftige Gebühren und Barauslagen erlassen werden, wenn die Voraussetzungen für den Steuererlass
-nach dem Steuergesetz erfüllt sind. Zuständig ist bis zum Gesamtbetrag von
-2‘000.-- die Behörde, die für das Inkasso sorgt, bei höheren Gesamtbeträgen die Standeskommission.
-2
+<sup>1</sup> Gebühren nach Aufwand werden erhoben für die folgenden Verrichtungen des Erbschaftswesens:
 
-II. Gebührenhöhe
-1. Gebührentarife und allgemeine Gebührenrahmen
-Art. 12
+- a) Inventaraufnahme
+- b) Siegelung der Erbschaft
+- c) Testamentseröffnungen
+- d) Erbenversammlungen
+- e) Mitwirkung bei und Durchführung der amtlichen Teilung
 
-Delegation; Gebührentarife
+<sup>2</sup> Für die Durchführung der amtlichen Liquidation werden Gebühren von 3% bis 5% der Nachlassaktiven erhoben, mindestens aber 750.--.
 
-Die Standeskommission kann die Gebührenhöhe innerhalb der in Gesetzen oder Verordnungen gesetzten Gebührenrahmen durch Gebührentarife
-näher bestimmen.
-1
+<sup>3</sup> Die Gebühren für Erbbescheinigungen betragen 75.-- pro Seite.
 
-Art. 13
+<sup>4</sup> Vorbehältlich der Gebühren für Beurkundungen betragen die Gebühren des Erbschaftswesens im Übrigen 60.-- bis 1‘000.--.
 
-Allgemeiner Gebührenrahmen
+###### Art. 18 Wasser
 
-Soweit diese Verordnung nichts anderes vorsieht und kein anderer Erlass
-die Kostenfreiheit vorschreibt oder eine abweichende Kostenregelung enthält, betragen die Gebühren:
-1
+<sup>1</sup> Für Entscheide über das Ableiten von Quellen über die Bezirks- oder Kantonsgrenzen (Art. 63 Abs. 1 EG ZGB) und über Wassernutzungskonzessionen (Art. 75 EG ZGB) betragen die Gebühren 60.-- bis 6‘000.--.
 
-a)
-b)
-c)
-d)
+###### Art. 19 Grundbuch
 
-des Grossen Rates
-der Standeskommission
-der Departemente
-der übrigen Dienststellen
+<sup>1</sup> Für Grundbuchauszüge und Bescheinigungen der für das Grundbuch zuständigen Stelle betragen die Gebühren 20.-- bis 600.--. \*
 
-Art. 14
+###### Art. 20 Handelsregisterwesen
 
-500.-- bis 6’000.-50.-- bis 6’000.-20.-- bis 3’000.-10.-- bis 2’500.--
+<sup>1</sup> In Handelsregistersachen betragen die Gebühren 20.-- bis 2’000.--.
 
-Rahmen für Kanzleigebühren
+<sup>2</sup> Zusätzlich werden Gebühren erhoben für:
 
-Verlangen Private Kopien in elektronischer oder Papierform, können Gebühren gefordert werden. Sie betragen 0.20 bis 2.--. Für Kopien von Dokumenten, die grösser sind als Format DIN A3, können Gebühren nach Aufwand erhoben werden.
-1
+- a) Prüfen von Belegen und Entwürfen
+- b) Abklärungen
+- c) Beurkundungen und Beglaubigungen
 
-4
+###### Art. 21 Beurkundungen
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Die Gebühren für Beurkundungen des Eherechts, des Partnerschaftsgesetzes, des Kindes- und Erwachsenenschutzrechts, des Erbrechts sowie für vorbereitende Verrichtungen betragen 75.-- bis 1'200.--.
 
-172.510
+<sup>2</sup> Die Gebühren für sachenrechtliche Beurkundungen betragen:
 
-Soweit diese Verordnung nichts anderes vorsieht, betragen die Gebühren
-für Beglaubigungen und Bescheinigungen 5.-- bis 75.--.
-2
+- a) Handänderungsvertrag, Vorvertrag dazu: Je vom Handänderungswert
+- b) Begründung oder Abänderung von Mit- oder Stockwerkeigentum
+- c) andere Beurkundungen
 
-2. Gebühren im Zivilrecht
-Art. 15
+<sup>3</sup> Die Gebühren für gesellschaftsrechtliche Beurkundungen betragen:
 
-Personen und Familienrecht
+- a) Gründung
+- b) Kapitalerhöhung
+- c) Beurkundungen gemäss Fusionsgesetz
+- d) andere Beurkundungen
+- e) Errichtung einer Stiftung (Art. 81 ZGB)
 
-Die Gebühren im Personen- und Familienrecht, wie für Namensänderungen, Massnahmen der Stiftungsaufsicht oder für Adoptionen betragen 60.-bis 3’000.--.
-1
+<sup>4</sup> Die Gebühren für weitere Beurkundungen betragen:
 
-Art. 16
+- a) Bürgschaften (Art. 493 OR), vom Haftungsbetrag
+- b) Beurkundung von in diesem Artikel nicht erwähnten Willensäusserungen
 
-Kindes- und Erwachsenenschutz
+## 3. Gebühren im Strafrecht
 
-Die Gebühren beim Kindes- und Erwachsenenschutz betragen 60.-- bis
-5‘000.--.
-1
+###### Art. 22 Staatsanwaltschaft
 
-Die jährlichen Entschädigungen für die persönliche Betreuung und die
-Rechnungslegung im Rahmen von Beistandschaften (Art. 404 Abs. 3 ZGB)
-und Kindesschutzmassnahmen betragen 100.-- bis 10’000.--.
-2
+<sup>1</sup> Die Gebühren der Staatsanwaltschaft und der Jugendanwaltschaft betragen
 
-Art. 17
+- a) für verfahrenserledigende Verfügungen, die Vertretung vor Gericht und für Eingaben in Rechtsmittelverfahren
+- b) für andere Verrichtungen
 
-Erbschaftswesen
+###### Art. 23 Haftkosten
 
-Gebühren nach Aufwand werden erhoben für die folgenden Verrichtungen
-des Erbschaftswesens:
-1
+<sup>1</sup> Die Haftkosten betragen pro Tag 150.-- bis 300.--.
 
-a)
-b)
-c)
-d)
-e)
+## 4. Gebühren im Verwaltungsrecht
 
-Inventaraufnahme
-Siegelung der Erbschaft
-Testamentseröffnungen
-Erbenversammlungen
-Mitwirkung bei und Durchführung der amtlichen Teilung
+###### Art. 24 Grundstückschätzung
 
-Für die Durchführung der amtlichen Liquidation werden Gebühren von 3%
-bis 5% der Nachlassaktiven erhoben, mindestens aber 750.--.
-2
+<sup>1</sup> Die Gebühren im Schätzungswesen (Verordnung über die Grundstückschätzungen) betragen:
 
-3
+- a) Grundstückschätzungen
+- b) schriftliche Auskünfte oder Auszüge aus dem Schätzungskataster
 
-Die Gebühren für Erbbescheinigungen betragen 75.-- pro Seite.
+###### Art. 25 Veterinärwesen
 
-Vorbehältlich der Gebühren für Beurkundungen betragen die Gebühren
-des Erbschaftswesens im Übrigen 60.-- bis 1‘000.--.
-4
+<sup>1</sup> Beim Vollzug der Gesetzgebungen über den Tierschutz und die Tierseuchen und, soweit Organe des Veterinärdienstes Vollzugsaufgaben wahrnehmen, die Lebensmittel und die Tierarzneimittel betragen:
 
-5
+- a) die Gebühren für amtliche Verrichtungen
+- b) die Gebühren für besondere Dienstleistungen und Kontrollen auf Antrag von Privaten
+- c) die Kaution für den gewerbsmässigen Handel mit Tieren und die gewerbsmässige Wildtierhaltung
 
-172.510
-Art. 18
+###### Art. 26 Bau
 
-Kanton Appenzell Innerrhoden
-Wasser
+<sup>1</sup> Vorbehältlich der Gebühren für die Behandlung von Baugesuchen durch die Baubewilligungsbehörden betragen die Gebühren nach der Baugesetzgebung 20.-- bis 5’000.--.
 
-Für Entscheide über das Ableiten von Quellen über die Bezirks- oder
-Kantonsgrenzen (Art. 63 Abs. 1 EG ZGB) und über Wassernutzungskonzessionen (Art. 75 EG ZGB) betragen die Gebühren 60.-- bis 6‘000.--.
-1
+<sup>2</sup> Werden nach dem Bundesgesetz über die Raumplanung koordinationspflichtige Verfügungen in einer Verfügung vereinigt, betragen die Gebühren bis 20'000.--.
 
-Art. 19
+###### Art. 27 Gesundheit
 
-Grundbuch
+<sup>1</sup> Die Gebühren beim Vollzug der Gesetzgebung über die Gesundheit, die Heilmittel und die Betäubungsmittel betragen:
 
-Für Grundbuchauszüge und Bescheinigungen des Grundbuchamts betragen die Gebühren 20.-- bis 600.--.
-1
+- a) Bewilligungen, Kontrollen, Disziplinarverfügungen und Verfügungen der Berufsverbände über Ersatzabgaben beim Notfalldienst
+- b) Aufbewahrung von Krankengeschichten:
+  -  bei medizinischen Berufen und anderen Berufen der Gesundheitspflege (Art. 7 ff. GesG)
+  -  bei Einrichtungen der Gesundheitsversorgung (Art. 26 GesG)
 
-Art. 20
+# III. Schlussbestimmungen
 
-Handelsregisterwesen
+###### Art. 28 Ausführungsbestimmungen
 
-1
+<sup>1</sup> Die Standeskommission erlässt die zum Vollzug dieses Erlasses erforderlichen Ausführungsbestimmungen.
 
-In Handelsregistersachen betragen die Gebühren 20.-- bis 2’000.--.
+###### Art. 31 Inkrafttreten
 
-2
+<sup>1</sup> Dieser Erlass tritt am 1. Januar 2020 in Kraft.
 
-Zusätzlich werden Gebühren erhoben für:
+cGS 2019-16
 
-a)
-b)
-c)
+# Änderungstabelle – Nach Beschluss
 
-Prüfen von Belegen und Entwürfen
-Abklärungen
-Beurkundungen und Beglaubigungen
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 24.06.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-16 |
+| 25.10.2021 | 01.11.2021 | Art. 19 Abs. 1 | geändert | 2021-35 |
 
-Art. 21
+# Änderungstabelle – Nach Artikel
 
-nach Aufwand
-nach Aufwand
-nach dieser Verordnung
-
-Beurkundungen
-
-Die Gebühren für Beurkundungen des Eherechts, des Partnerschaftsgesetzes, des Kindes- und Erwachsenenschutzrechts, des Erbrechts sowie für
-vorbereitende Verrichtungen betragen 75.-- bis 1'200.--.
-1
-
-2
-
-Die Gebühren für sachenrechtliche Beurkundungen betragen:
-
-a)
-b)
-c)
-3
-
-Die Gebühren für gesellschaftsrechtliche Beurkundungen betragen:
-
-a)
-b)
-c)
-d)
-e)
-
-6
-
-Handänderungsvertrag, Vorvertrag dazu: Je vom
-Handänderungswert
-1 ‰, mind. 60.-Begründung oder Abänderung von Mit- oder Stockwerkeigentum
-300.-- bis 3’000.-andere Beurkundungen
-20.-- bis 2’000.-Gründung
-Kapitalerhöhung
-Beurkundungen gemäss Fusionsgesetz
-andere Beurkundungen
-Errichtung einer Stiftung (Art. 81 ZGB)
-
-400.-- bis 4’000.-300.-- bis 4’000.-400.-- bis 4’000.-100.-- bis 2’000.-400.-- bis 4’000.--
-
-Kanton Appenzell Innerrhoden
-4
-
-172.510
-
-Die Gebühren für weitere Beurkundungen betragen:
-
-a)
-b)
-
-Bürgschaften (Art. 493 OR), vom Haftungsbetrag
-Beurkundung von in diesem Artikel nicht erwähnten
-Willensäusserungen
-
-1‰
-10.-- bis 200.--
-
-3. Gebühren im Strafrecht
-Art. 22
-
-Staatsanwaltschaft
-
-Die Gebühren der Staatsanwaltschaft und der Jugendanwaltschaft betragen
-1
-
-a)
-b)
-
-für verfahrenserledigende Verfügungen, die Vertretung
-vor Gericht und für Eingaben in Rechtsmittelverfahren
-20.-- bis
-3’500.-für andere Verrichtungen
-10.-- bis 1’000.--
-
-Art. 23
-1
-
-Haftkosten
-
-Die Haftkosten betragen pro Tag 150.-- bis 300.--.
-
-4. Gebühren im Verwaltungsrecht
-Art. 24
-
-Grundstückschätzung
-
-Die Gebühren im Schätzungswesen (Verordnung über die Grundstückschätzungen) betragen:
-1
-
-a)
-b)
-
-Grundstückschätzungen
-60.-- bis 5’000.-schriftliche Auskünfte oder Auszüge aus dem Schätzungskataster
-10.-- bis 30.--
-
-Art. 25
-
-Veterinärwesen
-
-Beim Vollzug der Gesetzgebungen über den Tierschutz und die Tierseuchen und, soweit Organe des Veterinärdienstes Vollzugsaufgaben wahrnehmen, die Lebensmittel und die Tierarzneimittel betragen:
-1
-
-a)
-b)
-
-die Gebühren für amtliche Verrichtungen
-die Gebühren für besondere Dienstleistungen und
-Kontrollen auf Antrag von Privaten
-
-60.-- bis 5’000.-60.-- bis 5’000.-7
-
-172.510
-c)
-
-Kanton Appenzell Innerrhoden
-
-die Kaution für den gewerbsmässigen Handel mit Tieren und die gewerbsmässige Wildtierhaltung
-500.-- bis 20’000.--
-
-Art. 26
-
-Bau
-
-Vorbehältlich der Gebühren für die Behandlung von Baugesuchen durch
-die Baubewilligungsbehörden betragen die Gebühren nach der Baugesetzgebung 20.-- bis 5’000.--.
-1
-
-Werden nach dem Bundesgesetz über die Raumplanung koordinationspflichtige Verfügungen in einer Verfügung vereinigt, betragen die Gebühren
-bis 20'000.--.
-2
-
-Art. 27
-
-Gesundheit
-
-Die Gebühren beim Vollzug der Gesetzgebung über die Gesundheit, die
-Heilmittel und die Betäubungsmittel betragen:
-1
-
-a)
-b)
-
-Bewilligungen, Kontrollen, Disziplinarverfügungen und
-Verfügungen der Berufsverbände über Ersatzabgaben
-beim Notfalldienst
-100.-- bis 2’000.-Aufbewahrung von Krankengeschichten:
-1.
-bei medizinischen Berufen und anderen Berufen der Gesundheitspflege (Art. 7 ff. GesG)
-bis 5’000.-2.
-bei Einrichtungen der Gesundheitsversorgung
-(Art. 26 GesG)
-bis 50’000.--
-
-III. Schlussbestimmungen
-Art. 28
-
-Ausführungsbestimmungen
-
-Die Standeskommission erlässt die zum Vollzug dieses Erlasses erforderlichen Ausführungsbestimmungen.
-1
-
-Art. 31
-1
-
-8
-
-Inkrafttreten
-
-Dieser Erlass tritt am 1. Januar 2020 in Kraft.
-
-172.510
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-24.06.2019
-
-01.01.2020
-
-Erlass
-
-Erstfassung
-
-2019-16
-
-9
-
-172.510
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-24.06.2019
-
-01.01.2020
-
-Erstfassung
-
-2019-16
-
-10
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 24.06.2019 | 01.01.2020 | Erstfassung | 2019-16 |
+| Art. 19 Abs. 1 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
