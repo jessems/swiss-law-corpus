@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2017-11-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20171109/it/xml/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20171109-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20211101/it/xml/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20211101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Istrumenti di ratificazione depositati dalla Svizzera il 12 aprile 2002
 
 Entrata in vigore 1° giugno 2002
 
-(Stato 9 novembre 2017)
+(Stato 1° novembre 2021)
 
 La Repubblica d’Islanda, <br>il Principato del Liechtenstein, <br>il Regno di Norvegia <br>e la Confederazione Svizzera
 
@@ -87,11 +87,7 @@ I dazi d’importazione e d’esportazione e tutti i gravami con effetto equival
 
 ###### Art. 5[^5] Regole d’origine e cooperazione amministrativa
 
-<sup>1.</sup> I diritti e gli obblighi degli Stati membri in materia di regole d’origine e la cooperazione amministrativa tra le autorità doganali degli Stati membri sono disciplinati dalla Convenzione regionale del 15 giugno 2011[^6] sulle norme di origine preferenziali paneuromediterranee (qui appresso Convenzione PEM); ciò vale, *mutatis mutandis* e impregiudicato il disposto dell’articolo 15, come parte integrante della presente Convenzione.
-
-<sup>2.</sup> Per i prodotti agricoli di base di cui all’allegato V e i prodotti agricoli trasformati di cui all’allegato W, conformemente all’articolo 3 dell’allegato I della Convenzione PEM il cumulo bilaterale è ammesso esclusivamente tra Stati membri.
-
-<sup>3.</sup> In caso di denuncia della Convenzione PEM da parte di uno Stato membro, gli Stati membri intraprendono senza indugio negoziati relativi a nuove regole d’origine per la presente Convenzione. Fino all’entrata in vigore di tali regole, valgono le regole d’origine contemplate dalla Convenzione PEM e rimangono *mutatis mutandis* parte integrante della presente Convenzione; è ammesso esclusivamente il cumulo tra Stati membri.
+Le disposizioni relative alle regole d’origine e alla cooperazione amministrativa sono contenute nell’allegato A.
 
 ###### Art. 6 Assistenza reciproca in materia doganale
 
@@ -103,14 +99,14 @@ I dazi d’importazione e d’esportazione e tutti i gravami con effetto equival
 
 Le restrizioni quantitative delle importazioni e delle esportazioni come pure tutti i provvedimenti di effetto equivalente sono vietati tra gli Stati membri.
 
-###### Art. 8[^7] Prodotti agricoli
+###### Art. 8[^6] Prodotti agricoli
 
-Tenuto conto delle considerazioni particolari relative all’agricoltura, gli articoli 2, 3, 4 e 7, il capitolo IV sugli aiuti statali, il capitolo VI sulle regole in materia di concorrenza e il capitolo XII sugli appalti pubblici non si applicano ai prodotti agricoli di cui ai capitoli 1‒24 della Convenzione internazionale del 14 giugno 1983[^8] sul Sistema armonizzato di designazione e di codificazione delle merci (SA) oppure all’allegato X, fatte salve le disposizioni contemplate:
+Tenuto conto delle considerazioni particolari relative all’agricoltura, gli articoli 2, 3, 4 e 7, il capitolo IV sugli aiuti statali, il capitolo VI sulle regole in materia di concorrenza e il capitolo XII sugli appalti pubblici non si applicano ai prodotti agricoli di cui ai capitoli 1‒24 della Convenzione internazionale del 14 giugno 1983[^7] sul Sistema armonizzato di designazione e di codificazione delle merci (SA) oppure all’allegato X, fatte salve le disposizioni contemplate:
 
 - (a) dall’allegato V sui prodotti agricoli di base; oppure
 - (b) dall’allegato W sui prodotti agricoli trasformati.
 
-###### Art. 9[^9]
+###### Art. 9[^8]
 
 ###### Art. 10 Pesci e altri prodotti di mare
 
@@ -146,7 +142,7 @@ Impregiudicato l’articolo 7, la Svizzera da una parte e l’Islanda, il Liecht
 
 ###### Art. 16 Aiuti statali
 
-<sup>1.</sup> I diritti e gli obblighi degli Stati membri concernenti gli aiuti statali sono retti dall’articolo XVI dell’Accordo GATT del 1994[^10] e dall’Accordo OMC[^11] sulle sovvenzioni e sulle misure compensative, che sono integrati nella presente Convenzione e ne sono parte integrante, fatte salve le norme specifiche contenute nell’allegato Q.
+<sup>1.</sup> I diritti e gli obblighi degli Stati membri concernenti gli aiuti statali sono retti dall’articolo XVI dell’Accordo GATT del 1994[^9] e dall’Accordo OMC[^10] sulle sovvenzioni e sulle misure compensative, che sono integrati nella presente Convenzione e ne sono parte integrante, fatte salve le norme specifiche contenute nell’allegato Q.
 
 <sup>2.</sup> Conformemente all’articolo 36 della presente Convenzione, gli Stati membri non applicano, nei confronti di altri Stati membri, le misure compensative menzionate nella Parte V dell’Accordo OMC sulle sovvenzioni e sulle misure compensative.
 
@@ -192,7 +188,7 @@ Gli Stati membri riconoscono che le seguenti pratiche sono incompatibili con la 
 
 <sup>1.</sup> Gli Stati membri accordano e assicurano una protezione adeguata ed effettiva dei diritti di proprietà intellettuale. Prendono provvedimenti per far rispettare tali diritti in caso d’infrazione, di contraffazione e di pirateria, conformemente alle disposizioni del presente articolo, dell’allegato J e delle convenzioni internazionali che fanno riferimento a quest’ultimo.
 
-<sup>2.</sup> Gli Stati membri accordano ai cittadini degli altri Stati membri un trattamento non meno favorevole di quello che riservano ai propri cittadini. Le esenzioni a quest’obbligo devono essere conformi alle disposizioni materiali dell’articolo 3 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^12] (in seguito «Accordo TRIPS»).
+<sup>2.</sup> Gli Stati membri accordano ai cittadini degli altri Stati membri un trattamento non meno favorevole di quello che riservano ai propri cittadini. Le esenzioni a quest’obbligo devono essere conformi alle disposizioni materiali dell’articolo 3 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^11] (in seguito «Accordo TRIPS»).
 
 <sup>3.</sup> Gli Stati membri accordano ai cittadini degli altri Stati membri un trattamento non meno favorevole di quello che riservano ai cittadini di qualsiasi altro Stato. Le esenzioni a quest’obbligo devono essere conformi alle disposizioni materiali dell’Accordo TRIPS, in particolare agli articoli 4 e 5.
 
@@ -289,7 +285,7 @@ Nel campo d’applicazione del presente capitolo e impregiudicate le disposizion
 
 Sempreché tali eccezioni non siano applicate in maniera da causare discriminazioni arbitrarie tra Stati in cui vigono condizioni analoghe o non costituiscano una forma dissimulata di limitazione agli scambi di servizi, nulla di quanto contenuto nella presente Convenzione è inteso ad impedire l’adozione, l’applicazione o il mantenimento, da parte di uno Stato membro, di misure:
 
-- a) incompatibili con l’articolo 24, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace[^13] di imposte dirette per quanto concerne i servizi o i fornitori di servizi di altri Stati membri;
+- a) incompatibili con l’articolo 24, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace[^12] di imposte dirette per quanto concerne i servizi o i fornitori di servizi di altri Stati membri;
 - b) incompatibili con l’articolo 23 paragrafo 5, purché il trattamento differenziato risulti da un accordo contro la doppia imposizione o da disposizioni contro la doppia imposizione contenute in altri accordi o convenzioni internazionali dai quali lo Stato membro sia vincolato.
 
 ## Sezione II: Movimenti di capitali
@@ -359,7 +355,7 @@ Nel campo d’applicazione del presente capitolo, impregiudicate le disposizioni
 
 Sempreché tali eccezioni non siano applicate in maniera da causare discriminazioni arbitrarie tra Stati in cui vigono condizioni analoghe o non costituiscano una forma dissimulata di limitazione agli scambi di servizi, nulla di quanto contenuto nella presente Convenzione è inteso ad impedire l’adozione, l’applicazione o il mantenimento, da parte di uno Stato membro, di misure:
 
-- a) incompatibili con l’articolo 30, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace[^14] di imposte dirette per quanto concerne i servizi o i fornitori di servizi di altri Stati membri;
+- a) incompatibili con l’articolo 30, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace[^13] di imposte dirette per quanto concerne i servizi o i fornitori di servizi di altri Stati membri;
 - b) incompatibile con l’articolo 29 paragrafo 5, purché il trattamento differenziato risulti da un accordo concluso contro la doppia imposizione o da disposizioni contro la doppia imposizione contenute in altri accordi o convenzioni internazionali diversi dai quali lo Stato membro sia vincolato.
 
 ###### Art. 34 Appalti pubblici
@@ -380,7 +376,7 @@ Le misure antidumping, i dazi compensativi e le misure che sanzionano le pratich
 
 ###### Art. 37
 
-<sup>1.</sup> Gli Stati membri riaffermano i propri diritti e obblighi derivanti dall’Accordo OMC sugli appalti pubblici[^15] (AAP). Nell’ambito della presente Convenzione, gli Stati membri estendono la portata degli impegni che hanno assunto con l’Accordo OMC sugli appalti pubblici nell’intento di proseguire la liberalizzazione degli appalti pubblici secondo l’allegato R.
+<sup>1.</sup> Gli Stati membri riaffermano i propri diritti e obblighi derivanti dall’Accordo OMC sugli appalti pubblici[^14] (AAP). Nell’ambito della presente Convenzione, gli Stati membri estendono la portata degli impegni che hanno assunto con l’Accordo OMC sugli appalti pubblici nell’intento di proseguire la liberalizzazione degli appalti pubblici secondo l’allegato R.
 
 <sup>2.</sup> A tal fine, gli Stati membri assicurano un accesso non discriminatorio, trasparente e reciproco ai propri appalti pubblici come pure una concorrenza aperta ed effettiva basata su un trattamento equo.
 
@@ -408,7 +404,7 @@ Nessuna disposizione della presente Convenzione impedisce a uno Stato membro di 
 
 <sup>3.</sup> Le misure di salvaguardia si applicano nei confronti di tutti gli Stati membri.
 
-<sup>4.</sup> Il presente articolo si applica impregiudicate le misure specifiche di salvaguardia che figurano negli allegati della presente Convenzione o nell’articolo 5 dell’Accordo OMC sull’agricoltura[^16].
+<sup>4.</sup> Il presente articolo si applica impregiudicate le misure specifiche di salvaguardia che figurano negli allegati della presente Convenzione o nell’articolo 5 dell’Accordo OMC sull’agricoltura[^15].
 
 ###### Art. 41
 
@@ -502,7 +498,7 @@ Le disposizioni del presente capitolo si applicano a ogni fattispecie attinente 
 
 <sup>1.</sup> La presente Convenzione non libera gli Stati membri dagli obblighi che hanno assunto in virtù di accordi con Stati terzi o di accordi multilaterali di cui sono parte.
 
-<sup>2.</sup> La presente Convenzione si applica, impregiudicate le norme che vincolano gli Stati membri parte all’Accordo sullo spazio economico europeo[^17], alla cooperazione nordica o all’unione regionale tra la Svizzera e il Liechtenstein.
+<sup>2.</sup> La presente Convenzione si applica, impregiudicate le norme che vincolano gli Stati membri parte all’Accordo sullo spazio economico europeo[^16], alla cooperazione nordica o all’unione regionale tra la Svizzera e il Liechtenstein.
 
 ###### Art. 50 Diritti e obblighi degli Stati membri
 
@@ -518,65 +514,40 @@ Gli Stati membri prendono tutte le misure generali o particolari atte a garantir
 
 Sempreché agiscano in virtù della presente Convenzione, i rappresentanti, i delegati e gli esperti degli Stati membri, come pure i funzionari e gli altri agenti sono tenuti a non divulgare, anche dopo la cessazione delle proprie funzioni, le informazioni che, per loro natura, sono coperte dal segreto professionale, in particolare quelle relative alle imprese e concernenti le loro relazioni commerciali o gli elementi del loro prezzo di costo.
 
-###### Art. 53 Allegati
+###### Art. 53[^17] Allegati
 
 <sup>1.</sup> Gli allegati, le appendici e i protocolli della presente Convenzione sono parte integrante della stessa.
 
-<sup>2.</sup> Gli allegati della presente Convenzione sono i seguenti:
+<sup>2.</sup>
 
-Allegato A …
+Gli allegati della presente Convenzione sono i seguenti:
 
-Allegato B Relativo all’assistenza amministrativa reciproca in materia doganale
+- Allegato A Regole d’origine e cooperazione amministrativa
+- Allegato B Relativo all’assistenza amministrativa reciproca in materia doganale
+- Allegato E Sementi
+- Allegato F Agricoltura biologica
+- Allegato G Misure sanitarie e fitosanitarie
+- Allegato H Procedura di notifica relativa ai progetti di regolamentazioni tecniche e di regole relative ai servizi della società dell’informazione
+- Allegato I Riconoscimento reciproco in materia di valutazione della conformità
+- Allegato J Protezione della proprietà intellettuale
+- Allegato K Libera circolazione delle persone
+- Allegato L Riserve dell’Islanda relative agli investimenti e ai servizi
+- Allegato M Riserve del Liechtenstein relative agli investimenti e ai servizi
+- Allegato N Riserve della Norvegia relative agli investimenti e ai servizi
+- Allegato O Riserve della Svizzera relative agli investimenti e ai servizi
+- Allegato P Trasporti terrestri
+- Allegato Q Trasporto aereo
+- Allegato R Appalti pubblici
+- Allegato S Organi, comitati e altri organismi istituiti dal Consiglio
+- Allegato T Arbitrato
+- Allegato U Applicazione territoriale
+- Allegato V Prodotti agricoli di base
+- Allegato W Prodotti agricoli trasformati
+- Allegato X Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema armonizzato (SA)
 
-Allegato C …
+<sup>3.</sup> Il Consiglio può decidere di emendare le disposizioni del presente paragrafo.
 
-Allegato D …
-
-Allegato E Sementi
-
-Allegato F Agricoltura biologica
-
-Allegato G Misure sanitarie e fitosanitarie
-
-Allegato H Procedura di notifica relativa ai progetti di regolamentazioni tecniche e di regole relative ai servizi della società dell’informazione
-
-Allegato I Riconoscimento reciproco in materia di valutazione della conformità
-
-Allegato J Protezione della proprietà intellettuale
-
-Allegato K Libera circolazione delle persone
-
-Allegato L Riserve dell’Islanda relative agli investimenti e ai servizi
-
-Allegato M Riserve del Liechtenstein relative agli investimenti e ai servizi
-
-Allegato N Riserve della Norvegia relative agli investimenti e ai servizi
-
-Allegato O Riserve della Svizzera relative agli investimenti e ai servizi
-
-Allegato P Trasporti terrestri
-
-Allegato Q Trasporto aereo
-
-Allegato R Appalti pubblici
-
-Allegato S Organi, comitati e altri organismi istituiti dal Consiglio
-
-Allegato T Arbitrato
-
-Allegato U Applicazione territoriale
-
-Allegato V Prodotti agricoli di base
-
-Allegato W Prodotti agricoli trasformati
-
-Allegato X Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema armonizzato (SA)
-
-Il Consiglio può decidere di emendare le disposizioni del presente paragrafo.
-
-<sup>3.</sup> Il Consiglio può decidere di emendare gli allegati A, C, H, S e T come pure le appendici degli allegati E, F, K, P, Q, e R, salvo disposizione contraria menzionata negli allegati.
-
-<sup>4.</sup> Il Comitato nominato in base all’allegato I può decidere di emendare l’articolo 3 di tale allegato come pure la relativa appendice.[^18] Esso informa il Consiglio sulle sue procedure di decisione corrispondenti.
+<sup>4.</sup> Il Consiglio può decidere di emendare gli allegati A, H, S, T, V e W come pure le appendici degli allegati E, F, K, P, Q, e R, salvo disposizione contraria menzionata negli allegati.
 
 ###### Art. 54 Ratifica
 
@@ -620,6 +591,54 @@ Emendato a Vaduz, il 21 giugno 2001, in un solo esemplare in inglese, facente fe
 
 Allegato A
 
+# Regole d’origine e cooperazione amministrativa (art. 5)
+
+###### Art. 1 Norme di origine applicabili
+
+<sup>1.</sup> Per quanto riguarda i diritti e gli obblighi degli Stati membri in materia di regole di origine e di cooperazione amministrativa tra le loro autorità doganali, si applicano l’appendice I e le pertinenti disposizioni dell’appendice II della Convenzione regionale sulle norme di origine preferenziali paneuromediterranee (di seguito Convenzione PEM)[^18], comprese le successive modifiche, che sono inserite nella presente Convenzione e ne divengono parte integrante,*mutatis mutandis*, fatto salvo l’articolo 15.
+
+<sup>2.</sup> Tutti i riferimenti all’«accordo pertinente» nell’appendice I e nelle pertinenti disposizioni dell’appendice II della Convenzione PEM s’intendono come riferimenti alla presente Convenzione.
+
+###### Art. 2 Norme di origine alternative applicabili
+
+<sup>1.</sup> In deroga all’articolo 21, ai fini dell’applicazione della presente Convenzione anche i prodotti che acquisiscono l’origine preferenziale conformemente alle disposizioni di cui all’appendice A del presente allegato («norme alternative») sono considerati originari di uno Stato membro.
+
+<sup>2.</sup> Le norme alternative si applicano fino all’entrata in vigore della modifica della Convenzione PEM.
+
+###### Art. 3 Composizione delle controversie
+
+Il capitolo XVII della presente Convenzione si applica alla composizione delle controversie relative all’interpretazione e all’applicazione dell’appendice I e delle pertinenti disposizioni dell’appendice II della Convenzione PEM.
+
+###### Art. 4 Denuncia della Convenzione PEM
+
+<sup>1.</sup> In caso di denuncia della Convenzione PEM da parte di uno Stato membro, quest’ultimo ne informa senza indugio gli altri Stati membri e avvia negoziati relativi a nuove regole d’origine ai fini della presente Convenzione.
+
+<sup>2.</sup> Fino all’entrata in vigore di tali nuove regole, continuano ad applicarsi l’appendice I e, se del caso, le pertinenti disposizioni dell’appendice II della Convenzione PEM, applicabili al momento della denuncia, e le norme alternative possono continuare ad applicarsi alla presente Convenzione. Tuttavia, a partire dal momento della denuncia, le norme di origine contenute nell’appendice I e, se del caso, le pertinenti disposizioni dell’appendice II della Convenzione PEM e nelle norme alternative sono interpretate in modo da consentire il cumulo bilaterale unicamente tra lo Stato membro che ha denunciato la Convenzione PEM e ciascuno degli altri Stati membri.
+
+###### Art. 5 Disposizioni transitorie
+
+Fino all’applicazione delle disposizioni rivedute della Convenzione PEM e in deroga agli articoli 16 paragrafo 5 e 21 paragrafo 3 dell’appendice I della Convenzione PEM, quando il cumulo riguarda soltanto gli Stati AELS, le Isole Færøer, l’Unione europea, la Turchia, i partecipanti al processo di stabilizzazione e associazione, la Moldova, la Georgia e l’Ucraina, può essere utilizzato un certificato di circolazione EUR.1 o una dichiarazione di origine.
+
+###### Art. 6 Certificati di circolazione EUR.1 rilasciati elettronicamente
+
+<sup>1.</sup> In alternativa alle disposizioni sul rilascio dei certificati di circolazione, gli Stati membri accettano i certificati di circolazione EUR.1 rilasciati elettronicamente. In considerazione del sistema digitalizzato per il rilascio di tali certificati, i requisiti formali per i certificati di circolazione EUR.1 rilasciati elettronicamente sono stabiliti al paragrafo 3. Le autorità doganali dello Stato membro esportatore e dello Stato membro importatore possono concordare altri requisiti formali per i certificati di circolazione EUR.1 rilasciati elettronicamente.
+
+<sup>2.</sup> Ogni Stato membro esportatore informa il segretariato dell’AELS sullo stato di attuazione del rilascio dei certificati di circolazione EUR.1 elettronici e a tutte le questioni tecniche relative a tale attuazione (rilascio, presentazione e verifica di un certificato elettronico).
+
+<sup>3.</sup>
+
+Se concordato dalle autorità doganali dello Stato membro esportatore e importatore, ai certificati di circolazione rilasciati e convalidati elettronicamente non si applicano i paragrafi 1 e 2 dell’allegato IIIa, bensì quanto segue:
+
+- a) i timbri a inchiostro utilizzati dalle autorità doganali o dalle autorità governative competenti per la convalida dei certificati di circolazione EUR.1 (casella 11) possono essere sostituiti da timbri-immagine o da timbri elettronici;
+- b) le caselle 11 e 12 possono contenere firme facsimile o elettroniche invece delle firme originali;
+- c) le informazioni nella casella 11 relative alla forma e al numero del documento di esportazione sono indicate solo se così richiesto dalla legislazione nazionale dello Stato membro esportatore;
+- d) i certificati devono recare inoltre un numero di serie o un codice che permetta di identificarli; e
+- e) i certificati di circolazione sono redatti in una delle lingue ufficiali degli Stati membri o in inglese.
+
+Appendice A
+
+# Norme di origine alternative applicabili[^19]
+
 Allegato B
 
 # Relativo all’assistenza amministrativa reciproca in materia doganale
@@ -628,7 +647,7 @@ Allegato B
 
 Ai fini del presente allegato si intende per:
 
-- (a) «merci», le merci di cui ai capitoli da 1 a 97 del sistema armonizzato[^19], indipendentemente dal campo di applicazione della Convenzione istitutiva dell’Associazione europea di libero scambio (di seguito «Convenzione AELS»);
+- (a) «merci», le merci di cui ai capitoli da 1 a 97 del sistema armonizzato[^20], indipendentemente dal campo di applicazione della Convenzione istitutiva dell’Associazione europea di libero scambio (di seguito «Convenzione AELS»);
 - (b) «legislazione doganale», le disposizioni legali o regolamentari adottate dagli Stati dell’AELS individualmente, di seguito «Stati membri» che disciplinano l’importazione, l’esportazione, il transito delle merci, nonché il vincolo delle stesse a un regime doganale, comprese le misure di divieto, restrizione e controllo;
 - (c) «autorità richiedente», l’autorità amministrativa competente all’uopo designata da uno Stato membro e che presenta una domanda di assistenza in materia doganale;
 - (d) «autorità interpellata», l’autorità amministrativa competente all’uopo designata da uno Stato membro e che riceve una richiesta di assistenza in materia doganale;
@@ -864,7 +883,7 @@ Disposizioni nazionali adottate in conformità ai testi legislativi sottoelencat
 - – Direttiva 2003/90/CE della Commissione, del 6 ottobre 2003, che stabilisce modalità di applicazione dell’articolo 7 della direttiva 2002/53/CE del Consiglio per quanto riguarda i caratteri minimi sui quali deve vertere l’esame e le condizioni minime per l’esame di alcune varietà delle specie di piante agricole (GU L 254 dell’8.10.2003, pag. 7–10), modificata da ultimo dalla direttiva 2010/46/UE (GU L 169 del 3.7.2010, pag. 7–12).
 - – Direttiva 2003/91/CE della Commissione, del 6 ottobre 2003, che stabilisce modalità di applicazione dell’articolo 7 della direttiva 2002/55/CE del Consiglio per quanto riguarda i caratteri minimi sui quali deve vertere l’esame e le condizioni minime per l’esame di alcune varietà delle specie di ortaggi (GU L 254 dell’8.10.2003, pag. 11–13), modificata da ultimo dalla direttiva 2010/46/UE (GU L 169 del 3.7.2010, pag. 7–12).
 
-2. Testi di applicazione*[^20]*
+2. Testi di applicazione*[^21]*
 
 - – Decisione n. 80/755/CEE della Commissione, del 17 luglio 1980, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di cereali (GU L 207 del 9.8.1980, pag. 37), modificata da ultimo dalla decisione n. 81/109/CEE della Commissione (GU L 64 dell’11.3.1981, pag. 13).
 - – Decisione n. 81/675/CEE della Commissione, del 28 luglio 1981, che constata che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e 70/458/CEE (GU L 246 del 29.8.1981, pag. 26‒27), modificata da ultimo dalla decisione n. 86/563/CEE (GU L 327 del 22.11.1986, pag. 50).
@@ -912,12 +931,12 @@ Disposizioni nazionali adottate in conformità ai testi legislativi sottoelencat
 
 ### B.
 
-Atti legislativi applicabili alla Svizzera**[^21]**:
+Atti legislativi applicabili alla Svizzera**[^22]**:
 
 - – Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il 9 novembre 2011 (RU *2011* 5227).
 - – Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione, modificata da ultimo il 25 maggio 2011 (RU *2011* 2399).
-- – Ordinanza del DFE[^22] del 7 dicembre 1998 concernente le sementi e i tuberi-seme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU *2010* 2763).
-- – Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012 (RU *2012* 2835).[^23]
+- – Ordinanza del DFE[^23] del 7 dicembre 1998 concernente le sementi e i tuberi-seme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU *2010* 2763).
+- – Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012 (RU *2012* 2835).[^24]
 
 ## Sezione 2 (riconoscimento reciproco dei certificati)
 
@@ -929,7 +948,7 @@ Disposizioni nazionali adottate in conformità ai testi legislativi sottoelencat
 
 - – Direttiva 66/401/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di piante foraggere (GU L 125 dell’11.7.1966, pag. 2298/2308), modificata da ultimo dalla direttiva della Commissione 2009/74/CE (GU L 166 del 27.6.2009, pag. 40–70 corretta dalla GU L 154 del 19.6.2010, pag. 31).
 
-2. Testi di applicazione*[^24]*
+2. Testi di applicazione*[^25]*
 
 - – Decisione n. 81/675/CEE della Commissione, del 28 luglio 1981, che constata che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e 70/458/CEE (GU L 246 del 29.8.1981, pag. 26‒27), modificata da ultimo dalla decisione n. 86/563/CEE (GU L 327 del 22.11.1986, pag. 50).
 - – Direttiva 86/109/CEE della Commissione, del 27 febbraio 1986, che limita la commercializzazione delle sementi di talune specie di piante foraggere, oleaginose e da fibra alle sementi ufficialmente certificate «sementi di base» o «sementi certificate» (GU L 93 dell’8.4.1986, pag. 21‒22), modificata da ultimo dalla direttiva 91/376/CEE (GU L 203 del 26.7.1991, pag. 108).
@@ -952,8 +971,8 @@ Atti legislativi applicabili alla Svizzera:
 
 - – Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il 9 novembre 2011 (RU *2011* 5227).
 - – Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione, modificata da ultimo il 25 maggio 2011 (RU *2011* 2399).
-- – Ordinanza del DFE[^25] del 7 dicembre 1998 concernente le sementi e i tuberi-seme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU *2010* 2763).
-- – Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012, (RU *2012* 2835).[^26]
+- – Ordinanza del DFE[^26] del 7 dicembre 1998 concernente le sementi e i tuberi-seme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU *2010* 2763).
+- – Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012, (RU *2012* 2835).[^27]
 
 ### C. Certificati richiesti all’atto delle importazioni:
 
@@ -1140,7 +1159,7 @@ Disposizioni regolamentari applicabili in Svizzera
 
 Ordinanza del 22 settembre 1997 sull’agricoltura biologica e la designazione dei prodotti vegetali e delle derrate alimentari biologici (Ordinanza sull’agricoltura biologica), modificata da ultimo il 23 agosto 2000 (RU *2000* 2491).
 
-Ordinanza del DFE[^27] del 22 settembre 1997 sull’agricoltura biologica, modificata da ultimo il 23 agosto 2000 (RU *2000* 2508).
+Ordinanza del DFE[^28] del 22 settembre 1997 sull’agricoltura biologica, modificata da ultimo il 23 agosto 2000 (RU *2000* 2508).
 
 Esclusione dal regime di equivalenza
 
@@ -1160,7 +1179,7 @@ Allegato G
 
 (art. 12 della Convenzione)
 
-Per quanto riguarda le misure sanitarie e fitosanitarie, i diritti e gli obblighi degli Stati membri sono disciplinati dall’Accordo sulle misure sanitarie e fitosanitarie dell’OMC[^28].
+Per quanto riguarda le misure sanitarie e fitosanitarie, i diritti e gli obblighi degli Stati membri sono disciplinati dall’Accordo sulle misure sanitarie e fitosanitarie dell’OMC[^29].
 
 Allegato H
 
@@ -1323,7 +1342,7 @@ Ai fini del presente allegato:
 
 ###### Art. 3 Campo d’applicazione e oggetto
 
-<sup>1.</sup> Il campo d’applicazione del presente allegato è identico a quello dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità[^29] nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2012 del 17 dicembre 2012[^30].
+<sup>1.</sup> Il campo d’applicazione del presente allegato è identico a quello dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità[^30] nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2012 del 17 dicembre 2012[^31].
 
 <sup>2.</sup> Qualora l’oggetto dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità dovesse essere emendato, le Parti alla presente Convenzione provvedono a emendare il presente allegato di conseguenza.
 
@@ -1333,15 +1352,15 @@ Ai fini del presente allegato:
 
 <sup>2.</sup> Per gli Stati AELS parti allo SEE, le disposizioni legislative, regolamentari e amministrative pertinenti coperte dal presente allegato sono contenute nell’Accordo sullo Spazio economico europeo.
 
-<sup>3.</sup> Se la Svizzera e la Comunità europea convengono che la loro rispettiva legislazione è equivalente, la legislazione svizzera viene pure ritenuta equivalente alla legislazione SEE[^31].
+<sup>3.</sup> Se la Svizzera e la Comunità europea convengono che la loro rispettiva legislazione è equivalente, la legislazione svizzera viene pure ritenuta equivalente alla legislazione SEE[^32].
 
-###### Art. 5[^32] Origine
+###### Art. 5[^33] Origine
 
 Le disposizioni dell’allegato si applicano ai prodotti coperti dal presente allegato, indipendentemente dalla loro origine.
 
 ###### Art. 6 Organismi di valutazione della conformità riconosciuti
 
-Gli organismi di valutazione della conformità che sono notificati o accettati sotto l’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità o sotto l’Accordo sullo Spazio economico europeo, sono riconosciuti sotto il presente allegato. Le informazioni su tali organismi di valutazione della conformità devono essere rese accessibili sul sito Internet del segretariato dell’AELS[^33].
+Gli organismi di valutazione della conformità che sono notificati o accettati sotto l’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità o sotto l’Accordo sullo Spazio economico europeo, sono riconosciuti sotto il presente allegato. Le informazioni su tali organismi di valutazione della conformità devono essere rese accessibili sul sito Internet del segretariato dell’AELS[^34].
 
 ###### Art. 7 Autorità designatrici
 
@@ -1412,7 +1431,7 @@ Allegato I
 
 – Appendice 1
 
-# Autorità designatrici<sup>[^34]</sup>
+# Autorità designatrici<sup>[^35]</sup>
 
 La presente appendice elenca le autorità designatrici degli Stati membri per i seguenti settori di prodotti:
 
@@ -1433,7 +1452,7 @@ La presente appendice elenca le autorità designatrici degli Stati membri per i 
 - 15. Ispezione della buona pratica di fabbricazione e certificazione delle partite dei medicinali
 - 16. Prodotti per costruzioni
 - 17. Ascensori
-- [tab] 18. e 19. …[^35]
+- [tab] 18. e 19. …[^36]
 - [tab] 20. Esplosivi per uso civile (munizioni escluse)
 
 ## 1. Macchine
@@ -1635,7 +1654,7 @@ Stati AELS parti allo SEE
 - Norvegia: National Office of Building Technology and Administration
 - *Svizzera:* Segreteria di Stato dell’economia (SECO)
 
-## 18. e 19. ....[^36]
+## 18. e 19. ....[^37]
 
 ## 20. Esplosivi per uso civile (munizioni escluse)
 
@@ -1662,16 +1681,16 @@ La «proprietà intellettuale» comprende in particolare i diritti d’autore, i
 
 Gli Stati membri riconfermano il loro impegno di rispettare gli obblighi che incombono loro in virtù degli accordi internazionali dei quali sono parte, e segnatamente le convenzioni multilaterali seguenti:
 
-- – l’Accordo dell’OMC del 15 aprile 1994[^37] sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (Accordo TRIPS);
-- – la Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà industriale (Atto di Stoccolma, 1967[^38]);
-- – la Convenzione di Berna del 9 settembre 1886 per la protezione delle opere letterarie e artistiche (Atto di Parigi, 1971[^39]); e
-- – la Convenzione internazionale del 26 ottobre 1961[^40] sui diritti degli artisti interpreti o esecutori e dei produttori di registrazioni sonore (Convenzione di Roma).
+- – l’Accordo dell’OMC del 15 aprile 1994[^38] sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (Accordo TRIPS);
+- – la Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà industriale (Atto di Stoccolma, 1967[^39]);
+- – la Convenzione di Berna del 9 settembre 1886 per la protezione delle opere letterarie e artistiche (Atto di Parigi, 1971[^40]); e
+- – la Convenzione internazionale del 26 ottobre 1961[^41] sui diritti degli artisti interpreti o esecutori e dei produttori di registrazioni sonore (Convenzione di Roma).
 
 <sup>2.</sup>
 
 Gli Stati membri che non sono parte di uno o più accordi elencati di seguito s’impegnano ad aderirvi prima del 1°<sup>°</sup> gennaio 2005:
 
-- – l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali[^41];
+- – l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali[^42];
 - – il Trattato dell’OMPI sul diritto d’autore (Ginevra 1996); e
 - – il Trattato dell’OMPI sulle interpretazioni ed esecuzioni e sui fonogrammi (Ginevra 1996).
 
@@ -1681,7 +1700,7 @@ Gli Stati membri che non sono parte di uno o più accordi elencati di seguito s�
 
 Gli Stati membri assicurano nelle loro leggi nazionali almeno ciò che segue:
 
-- a) la protezione adeguata e effettiva dei brevetti d’invenzione in tutti i settori tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 1973[^42] sul brevetto europeo, come applicata nel diritto nazionale. Per l’Islanda e la Norvegia, significa protezione a un livello corrispondente a quello previsto nell’Accordo del 2 maggio 1992 sullo Spazio economico europeo, come applicato nel diritto nazionale;
+- a) la protezione adeguata e effettiva dei brevetti d’invenzione in tutti i settori tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 1973[^43] sul brevetto europeo, come applicata nel diritto nazionale. Per l’Islanda e la Norvegia, significa protezione a un livello corrispondente a quello previsto nell’Accordo del 2 maggio 1992 sullo Spazio economico europeo, come applicato nel diritto nazionale;
 - b)
   un periodo di protezione complementare per i medicamenti e i prodotti fitosanitari uguale, a partire dai 20 anni di protezione massima del brevetto, al periodo trascorso tra la data del deposito della domanda di brevetto e la data della prima autorizzazione di immissione in commercio del prodotto, ridotto di un periodo di cinque anni. La protezione complementare non può superare i cinque anni e deve essere accordata nel rispetto delle condizioni seguenti:
   - – il prodotto è protetto da un brevetto valido;
@@ -1781,7 +1800,7 @@ Per agevolare ai cittadini degli Stati membri l’accesso alle attività dipende
 
 ###### Art. 10 Disposizioni transitorie ed evoluzione dell’allegato
 
-<sup>1.</sup> Durante i cinque[^43] anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone[^44] (qui di seguito Accordo Svizzera-CE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata uguale o superiore a un anno. I soggiorni di durata inferiore a quattro mesi non sono soggetti a limitazioni quantitative.
+<sup>1.</sup> Durante i cinque[^44] anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle persone[^45] (qui di seguito Accordo Svizzera-CE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata uguale o superiore a un anno. I soggiorni di durata inferiore a quattro mesi non sono soggetti a limitazioni quantitative.
 
 A decorrere dall’inizio del sesto anno, cessa l’applicazione di tutti i contingenti nei confronti dei cittadini degli altri Stati membri.
 
@@ -1927,7 +1946,7 @@ Per il rilascio della carta di soggiorno ai membri della famiglia di un cittadin
 
 <sup>1.</sup> I cittadini di uno Stato membro e i membri della loro famiglia hanno il diritto di rimanere sul territorio di un altro Stato membro dopo aver cessato la propria attività economica.
 
-<sup>2.</sup> Conformemente all’articolo 16 dell’allegato, si fa riferimento al regolamento (CEE) n. 1251/70 (GU L 142 del 1970, pag. 24) e alla direttiva 75/34/CEE (GU L 14 del 1975, pag. 10), come incorporati nell’Accordo SEE e nell’Accordo Svizzera-CE sulla libera circolazione delle persone e in vigore il 21 giugno 1999[^45].
+<sup>2.</sup> Conformemente all’articolo 16 dell’allegato, si fa riferimento al regolamento (CEE) n. 1251/70 (GU L 142 del 1970, pag. 24) e alla direttiva 75/34/CEE (GU L 14 del 1975, pag. 10), come incorporati nell’Accordo SEE e nell’Accordo Svizzera-CE sulla libera circolazione delle persone e in vigore il 21 giugno 1999[^46].
 
 ###### Art. 5 Ordine pubblico
 
@@ -2116,7 +2135,7 @@ Le disposizioni dell’articolo 16 lettera a) e dell’articolo 18 della present
 Il cittadino di uno Stato membro che non esercita un’attività economica nello Stato in cui risiede e che non beneficia di un diritto di soggiorno in virtù di altre disposizioni dell’allegato, riceve una carta di soggiorno la cui validità ha una durata di almeno cinque anni, purché dimostri alle autorità nazionali competenti di disporre per sé e per i membri della propria famiglia:
 
 - a) di mezzi finanziari sufficienti per non dover ricorrere all’assistenza sociale durante il soggiorno;
-- b) di un’assicurazione malattia che copra tutti i rischi[^46].
+- b) di un’assicurazione malattia che copra tutti i rischi[^47].
 
 Qualora lo ritengano necessario, gli Stati membri possono esigere che la validità della carta di soggiorno sia riconfermata al termine dei primi due anni di soggiorno.
 
@@ -2158,7 +2177,7 @@ Qualora lo ritengano necessario, gli Stati membri possono esigere che la validit
 
 <sup>2.</sup> Durante il periodo di cui all’articolo 10 paragrafo 2 dell’allegato, uno Stato membro può esigere, per rilasciare una carta di soggiorno iniziale, un contratto scritto o una proposta di contratto.
 
-- 3. a) Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata[^47], senza che possa essere contestato loro l’eventuale esaurimento del numero garantito delle carte di soggiorno.
+- 3. a) Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata[^48], senza che possa essere contestato loro l’eventuale esaurimento del numero garantito delle carte di soggiorno.
 - b) Coloro che abbiano occupato precedentemente un posto di lavoro stagionale sul territorio dello Stato ospitante della durata complessiva di almeno 50 mesi negli ultimi 15 anni e che non soddisfino le condizioni necessarie per avere diritto a una carta di soggiorno in base alle disposizioni della lettera a) del presente paragrafo, hanno automaticamente il diritto di accettare un posto di lavoro di durata illimitata.
 
 ###### Art. 27 Lavoratori dipendenti frontalieri
@@ -2225,7 +2244,7 @@ Gli assegni per grandi invalidi previsti dalla legge del 10 dicembre 1965 sulle 
 
 ### Previdenza professionale svizzera per la vecchiaia, i superstiti e l’invalidità
 
-Fatto salvo l’articolo 10, paragrafo 2 del regolamento (CEE) n. 1408/71 del Consiglio, la prestazione di uscita prevista dalla legge federale svizzera sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, del 17 dicembre 1993, è versata a richiesta a un lavoratore dipendente o autonomo che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione svizzera in forza del titolo II del regolamento, a condizione che detta persona lasci la Svizzera entro cinque anni dall’entrata in vigore dell’allegato K<sup>[^48]</sup>.
+Fatto salvo l’articolo 10, paragrafo 2 del regolamento (CEE) n. 1408/71 del Consiglio, la prestazione di uscita prevista dalla legge federale svizzera sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, del 17 dicembre 1993, è versata a richiesta a un lavoratore dipendente o autonomo che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione svizzera in forza del titolo II del regolamento, a condizione che detta persona lasci la Svizzera entro cinque anni dall’entrata in vigore dell’allegato K<sup>[^49]</sup>.
 
 ## Protocollo 2 all’appendice 2
 
@@ -2257,7 +2276,7 @@ Allegato K
 
 (art. 22 della Convenzione)
 
-1. Gli Stati membri convengono di applicare fra di loro, nel campo del reciproco riconoscimento delle qualifiche professionali, gli atti comunitari ai quali è fatto riferimento, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla libera circolazione delle persone[^49], entrati in vigore il 21 giugno 1999 e modificati dalla sezione A della presente appendice, o norme ad essi equivalenti.
+1. Gli Stati membri convengono di applicare fra di loro, nel campo del reciproco riconoscimento delle qualifiche professionali, gli atti comunitari ai quali è fatto riferimento, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla libera circolazione delle persone[^50], entrati in vigore il 21 giugno 1999 e modificati dalla sezione A della presente appendice, o norme ad essi equivalenti.
 
 2. Ai fini dell’applicazione della presente appendice, gli Stati membri prendono atto degli atti comunitari ai quali è fatto riferimento nella sezione B della presente appendice, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla libera circolazione delle persone, entrati in vigore il 21 giugno 1999.
 
@@ -2831,7 +2850,7 @@ Allegato P
 
 3. Gli Stati membri si impegnano a non adottare misure discriminatorie nell’ambito dell’applicazione del presente allegato.
 
-4. L’applicazione del presente allegato è parimenti fondata, entro i limiti delle competenze degli Stati membri, sui princìpi e sugli obiettivi di una mobilità sostenibile e di una politica dei trasporti coordinata nelle regioni alpine così come menzionati nel capitolo 4 dell’Accordo del 21 giugno 1999 sui trasporti terrestri fra la Svizzera e la CE[^50] (di seguito Accordo Svizzera-CE).
+4. L’applicazione del presente allegato è parimenti fondata, entro i limiti delle competenze degli Stati membri, sui princìpi e sugli obiettivi di una mobilità sostenibile e di una politica dei trasporti coordinata nelle regioni alpine così come menzionati nel capitolo 4 dell’Accordo del 21 giugno 1999 sui trasporti terrestri fra la Svizzera e la CE[^51] (di seguito Accordo Svizzera-CE).
 
 ###### Art. 2 Campo d’applicazione
 
@@ -3449,7 +3468,7 @@ Allegato P
 
 (Testo redatto nella lingua ufficiale o in una delle lingue ufficiali dello Stato AELS che rilascia l’autorizzazione)
 
-| Stato che rilascia l’autorizzazione<br>Sigla distintiva dello Stato[^51] | Denominazione dell’autorità o dell’organismo competente |
+| Stato che rilascia l’autorizzazione<br>Sigla distintiva dello Stato[^52] | Denominazione dell’autorità o dell’organismo competente |
 |---|---|
 
 Autorizzazione N. .........<br>per il trasporto internazionale di merci su strada per conto terzi
@@ -3462,7 +3481,7 @@ La presente autorizzazione permette a
 
 ......................................................................................................................................
 
-di effettuare, su tutte le relazioni di traffico, per i tragitti o parti di tragitti effettuati sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia[^52] trasporti internazionali di merci su strada per conto terzi secondo la definizione del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992 adeguato agli obiettivi dell’Accordo sullo Spazio economico europeo[^53] (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
+di effettuare, su tutte le relazioni di traffico, per i tragitti o parti di tragitti effettuati sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia[^53] trasporti internazionali di merci su strada per conto terzi secondo la definizione del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992 adeguato agli obiettivi dell’Accordo sullo Spazio economico europeo[^54] (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
 
 Osservazioni particolari: <br>......................................................................................................................................
 
@@ -3476,7 +3495,7 @@ La presente autorizzazione è valida dal ...................................... 
 
 Rilasciata a......................................................................., il .......................................
 
-.................................................................................................................................... [^54]
+.................................................................................................................................... [^55]
 
 (Seconda pagina dell’autorizzazione)
 
@@ -3501,7 +3520,7 @@ L’autorità competente dello Stato membro dell’AELS che l’ha rilasciata pu
 
 L’originale dell’autorizzazione deve essere conservato dall’impresa di trasporto.
 
-Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo[^55].
+Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo[^56].
 
 Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio non siano immatricolati o ammessi alla circolazione a nome del titolare dell’autorizzazione stessa o siano immatricolati o ammessi alla circolazione in un altro Stato membro della CE o dell’AELS.
 
@@ -3537,7 +3556,7 @@ Allegato P
 
 Elenco delle disposizioni contenute negli accordi bilaterali stradali conclusi fra i diversi Stati membri relativi al trasporto di merci nel traffico triangolare:
 
-- – Accordo del 26 maggio 1998[^56] fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada
+- – Accordo del 26 maggio 1998[^57] fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada
 - Art. 4: trasporti di merci
 
 Allegato P
@@ -3648,7 +3667,7 @@ Nel caso di un consorzio di imprese per l’esercizio di un servizio regolare, l
 
 ###### Art. 3 Presentazione delle domande di autorizzazione
 
-<sup>1.</sup> La presentazione delle domande di autorizzazione da parte degli operatori degli Stati membri all’infuori della Svizzera è effettuata conformemente alle disposizioni dell’articolo 6 del regolamento (CEE) n. 684/92, modificato dal regolamento (CE) n. 11/98 e integrato nell’Accordo SEE e nell’Accordo Svizzera-CE sui trasporti terrestri, e la presentazione delle domande di autorizzazione da parte degli operatori svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 1998[^57] sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi esonerati da autorizzazione in uno Stato membro ma soggetti ad autorizzazione in un altro Stato membro, la presentazione delle domande di autorizzazione da parte degli operatori svizzeri sarà effettuata presso le autorità competenti dello Stato in cui avviene la partenza.
+<sup>1.</sup> La presentazione delle domande di autorizzazione da parte degli operatori degli Stati membri all’infuori della Svizzera è effettuata conformemente alle disposizioni dell’articolo 6 del regolamento (CEE) n. 684/92, modificato dal regolamento (CE) n. 11/98 e integrato nell’Accordo SEE e nell’Accordo Svizzera-CE sui trasporti terrestri, e la presentazione delle domande di autorizzazione da parte degli operatori svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 1998[^58] sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi esonerati da autorizzazione in uno Stato membro ma soggetti ad autorizzazione in un altro Stato membro, la presentazione delle domande di autorizzazione da parte degli operatori svizzeri sarà effettuata presso le autorità competenti dello Stato in cui avviene la partenza.
 
 <sup>2.</sup> Le domande devono essere conformi al modello fissato dal regolamento (CE) n. 2121/98.
 
@@ -3757,11 +3776,11 @@ Allegato P
 
 Elenco delle disposizioni contenute negli accordi stradali bilaterali conclusi fra gli Stati membri relative al rilascio di autorizzazioni al trasporto di viaggiatori nel traffico triangolare:
 
-- – Accordo del 4 marzo 1999[^58] fra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali di viaggiatori
+- – Accordo del 4 marzo 1999[^59] fra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali di viaggiatori
 - Art. 3: trasporti occasionali di viaggiatori
 - Art. 4: trasporti regolari di viaggiatori e corse pendolari
 - Art. 5: trasporti interni
-- – Accordo del 26 maggio 1998[^59] fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada
+- – Accordo del 26 maggio 1998[^60] fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada
 - Art. 3: trasporti di persone
 - Art. 6: divieto di trasporti all’interno del Paese
 
@@ -3771,9 +3790,9 @@ Allegato P
 
 Elenco degli accordi bilaterali conclusi fra gli Stati membri e interamente o parzialmente relativi al campo di applicazione materiale dell’allegato:
 
-- – Accordo del 26 maggio 1998[^60] fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada
-- – Trattato del 29 marzo 1923[^61] di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
-- – Accordo del 4 marzo 1999[^62] fra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali di viaggiatori
+- – Accordo del 26 maggio 1998[^61] fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e di merci su strada
+- – Trattato del 29 marzo 1923[^62] di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
+- – Accordo del 4 marzo 1999[^63] fra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali di viaggiatori
 
 Allegato P
 
@@ -3781,7 +3800,7 @@ Allegato P
 
 # Zona di frontiera della Svizzera
 
-La zona di frontiera è definita nell’allegato 4 del verbale della 5<sup>a</sup> riunione del Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il 2 aprile 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio doganale[^63].
+La zona di frontiera è definita nell’allegato 4 del verbale della 5<sup>a</sup> riunione del Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il 2 aprile 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio doganale[^64].
 
 Allegato Q
 
@@ -4277,7 +4296,7 @@ Ai fini della Convenzione il testo del regolamento si intende modificato come se
 - b) Per quanto concerne l’Islanda, l’articolo 9<sup>bis</sup> paragrafo 2, lettera i si intende modificato come segue:
 - «facilitano la rispondenza con gli obiettivi di prestazione a livello regionale o nazionale.»
 - c) Per quanto concerne l’Islanda, l’ultimo periodo dell’articolo 14 si intende modificato come segue:
-- «Questo sistema è compatibile con l’articolo 15 della convenzione di Chicago del 1944 relativa all’aviazione civile internazionale[^64] e con il sistema tariffario di Eurocontrol per le tariffe di rotta o con l’accordo di finanziamento congiunto, amministrato dall’ICAO, per la regione nord-atlantica.»
+- «Questo sistema è compatibile con l’articolo 15 della convenzione di Chicago del 1944 relativa all’aviazione civile internazionale[^65] e con il sistema tariffario di Eurocontrol per le tariffe di rotta o con l’accordo di finanziamento congiunto, amministrato dall’ICAO, per la regione nord-atlantica.»
 - d) Per quanto concerne l’Islanda, l’espressione seguente è aggiunta alla fine del primo periodo dell’articolo 15 paragrafo 2 lettera b:
 - «o la regione nord-atlantica»
 - e) Questo regolamento non si applica al Liechtenstein.»
@@ -4583,9 +4602,9 @@ Ai fini del presente allegato s’intendono per:
 - (b)
   «enti che esercitano la propria attività nel campo delle energie diverse da quella elettrica», gli enti che sono poteri pubblici o imprese pubbliche, oppure che beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di uno degli Stati membri, tra le cui attività rientrano una o più di quelle citate ai punti (i) e (ii) qui di seguito:
   - (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione di gas o di calore o l’approvvigionamento di queste reti in gas o calore,
-  - (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione di petrolio, gas, carbone o altri combustibili solidi[^65];
+  - (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione di petrolio, gas, carbone o altri combustibili solidi[^66];
 - (c)
-  «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP[^66], beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate ai punti da (i) a (v) qui di seguito:
+  «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP[^67], beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate ai punti da (i) a (v) qui di seguito:
   - (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione d’acqua potabile o l’approvvigionamento di queste reti in acqua potabile,
   - (ii) la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione di energia elettrica o l’approvvigionamento di queste reti in energia elettrica,
   - (iii) la messa a disposizione dei vettori aerei di aeroporti o di altri terminali di trasporto,
@@ -4620,7 +4639,7 @@ Per quanto riguarda le leggi, i regolamenti, le procedure e le pratiche di aggiu
 
 ###### Art. 7 Regime al di sotto dei valori soglia
 
-Per quanto riguarda le procedure e le pratiche di aggiudicazione degli appalti al di sotto dei valori soglia fissati nell’articolo 5, gli Stati membri s’impegnano a incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi di altri Stati membri conformemente alle disposizioni dell’articolo 37 paragrafo 2 della Convenzione. Tale disposizione non pregiudica i provvedimenti resi necessari dallo sviluppo del mercato interno svizzero[^67] o altri provvedimenti notificati dagli Stati membri e che figurano nell’appendice 12 del presente allegato.
+Per quanto riguarda le procedure e le pratiche di aggiudicazione degli appalti al di sotto dei valori soglia fissati nell’articolo 5, gli Stati membri s’impegnano a incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi di altri Stati membri conformemente alle disposizioni dell’articolo 37 paragrafo 2 della Convenzione. Tale disposizione non pregiudica i provvedimenti resi necessari dallo sviluppo del mercato interno svizzero[^68] o altri provvedimenti notificati dagli Stati membri e che figurano nell’appendice 12 del presente allegato.
 
 ###### Art. 8 Eccezioni
 
@@ -4702,9 +4721,9 @@ Enti preposti alla produzione, al trasporto o alla distribuzione di energia elet
 
 Svizzera
 
-Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il diritto di esproprio a norma della legge federale del 24 giugno 1902[^68] concernente gli impianti elettrici a corrente forte e a corrente debole.
+Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il diritto di esproprio a norma della legge federale del 24 giugno 1902[^69] concernente gli impianti elettrici a corrente forte e a corrente debole.
 
-Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre 1916[^69] sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre 1959[^70] sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
+Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre 1916[^70] sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre 1959[^71] sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
 
 Ad esempio: CKW, ATEL, EGL.
 
@@ -4732,7 +4751,7 @@ Enti che trasportano o distribuiscono il calore secondo la *Lov om produksjon, o
 
 Svizzera
 
-Enti preposti al trasporto o alla distribuzione di gas in virtù di una concessione a norma dell’articolo 2 della legge federale del 4 ottobre 1963[^71] sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi.
+Enti preposti al trasporto o alla distribuzione di gas in virtù di una concessione a norma dell’articolo 2 della legge federale del 4 ottobre 1963[^72] sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi.
 
 Enti che si occupano di trasporto o di distribuzione del calore in virtù di una concessione cantonale.
 
@@ -4758,7 +4777,7 @@ Enti secondo la *Lov om petroleumsvirksomhet (LOV 1996-11-29 72)*(Legge sul petr
 
 Svizzera
 
-Enti preposti alla prospezione e allo sfruttamento di giacimenti di petrolio o di gas in conformità del Concordato del 24 settembre 1955[^72] concernente la ricerca e lo sfruttamento di giacimenti petroliferi tra i Cantoni di Zurigo, Svitto, Glarona, Zugo, Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
+Enti preposti alla prospezione e allo sfruttamento di giacimenti di petrolio o di gas in conformità del Concordato del 24 settembre 1955[^73] concernente la ricerca e lo sfruttamento di giacimenti petroliferi tra i Cantoni di Zurigo, Svitto, Glarona, Zugo, Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
 
 Ad esempio : Seag AG.
 
@@ -4806,7 +4825,7 @@ Svizzera
 
 *Ferrovie federali svizzere (FFS)*
 
-Enti ai sensi dell’articolo 1 capoverso 2 e dell’articolo 2 capoverso 1 della legge federale del 20 dicembre 1957[^73] sulle ferrovie, nella misura in cui gestiscano servizi di trasporto pubblico per ferrovia a scartamento normale e ridotto.[^74]
+Enti ai sensi dell’articolo 1 capoverso 2 e dell’articolo 2 capoverso 1 della legge federale del 20 dicembre 1957[^74] sulle ferrovie, nella misura in cui gestiscano servizi di trasporto pubblico per ferrovia a scartamento normale e ridotto.[^75]
 
 Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 
@@ -4836,11 +4855,11 @@ Norvegia
 
 Svizzera
 
-Enti che gestiscono servizi di tramvia a norma dell’articolo 2 capoverso 1 della legge federale del 20 dicembre 1957[^75] sulle ferrovie.
+Enti che gestiscono servizi di tramvia a norma dell’articolo 2 capoverso 1 della legge federale del 20 dicembre 1957[^76] sulle ferrovie.
 
-Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4 capoverso 1 della legge federale del 29 marzo 1950[^76] sulle imprese filoviarie.
+Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4 capoverso 1 della legge federale del 29 marzo 1950[^77] sulle imprese filoviarie.
 
-Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri secondo un orario in forza di una concessione a norma dell’articolo 4 della legge federale del 18 giugno 1993[^77] sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995[^78] concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale sulle ferrovie.
+Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri secondo un orario in forza di una concessione a norma dell’articolo 4 della legge federale del 18 giugno 1993[^78] sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995[^79] concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale sulle ferrovie.
 
 Allegato R
 
@@ -4862,7 +4881,7 @@ Enti attivi nel campo degli impianti aeroportuali secondo la *Luftfartsloven (LO
 
 Svizzera
 
-Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 37 capoverso 1 della legge federale del 21 dicembre 1948[^79] sulla navigazione aerea.
+Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 37 capoverso 1 della legge federale del 21 dicembre 1948[^80] sulla navigazione aerea.
 
 Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
@@ -4903,28 +4922,28 @@ Il presente allegato si applica ai servizi seguenti, che figurano nella classifi
 | Oggetto | Numeri di riferimento CPC (classifica centrale dei prodotti) |
 |---|---|
 | Servizi di manutenzione e riparazione | 6112, 6122, 633, 886 |
-| Servizi di trasporto terrestre[^80], compresi quelli<br>effettuati con veicoli blindati e i servizi di corriere, <br>ma esclusi i trasporti di posta | 712 (eccetto 71235) 7512, 87304 |
+| Servizi di trasporto terrestre[^81], compresi quelli<br>effettuati con veicoli blindati e i servizi di corriere, <br>ma esclusi i trasporti di posta | 712 (eccetto 71235) 7512, 87304 |
 | Servizi di trasporto aereo: trasporto di passeggeri <br>e merci, esclusi i trasporti di posta | 73 (eccetto 7321) |
 | Trasporti di posta per via di terra (esclusi i servizi <br>di trasporti per ferrovia) e per via aerea | 71235, 7321 |
-| Servizi di telecomunicazione | 752[^81] |
+| Servizi di telecomunicazione | 752[^82] |
 | Servizi finanziari: | ex 81 |
 | a) servizi assicurativi | [tab]812, 814 |
-| b) servizi bancari e d’investimento[^82] | [tab] |
+| b) servizi bancari e d’investimento[^83] | [tab] |
 | Servizi informatici e connessi | 84 |
 | Servizi contabili, di revisione dei conti <br>e di tenuta dei registri contabili | 862 |
 | Servizi di studio di mercato e di sondaggio | 864 |
-| Servizi di consulenza nel campo della gestione e servizi connessi | 865, 866[^83] |
+| Servizi di consulenza nel campo della gestione e servizi connessi | 865, 866[^84] |
 | Servizi d’architettura; servizi d’ingegneria, <br>anche integrata; servizi d’urbanistica e architettura <br>del paesaggio, servizi connessi di consultazione scientifica e tecnica; servizi di sperimentazione <br>e di analisi tecnica | 867 |
 | Servizi pubblicitari | 871 |
 | Servizi di pulizia degli edifici e servizi di gestione di proprietà immobiliari | 874, 82201-82206 |
 | Servizi di pubblicazione e di stampa a tariffa o<br>su base contrattuale | 88442 |
 | Servizi di manutenzione delle strade e di rimozione dei rifiuti: servizi di risanamento e servizi affini | 94 |
 
-Gli impegni presi dagli Stati membri nel campo dei servizi in forza dell’allegato, compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito dell’Accordo generale sugli scambi di servizi[^84].
+Gli impegni presi dagli Stati membri nel campo dei servizi in forza dell’allegato, compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito dell’Accordo generale sugli scambi di servizi[^85].
 
 Il presente allegato non si applica:
 
-- 1. agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3 dell’AAP[^85] in base a un diritto esclusivo, di cui tale ente beneficia in forza di disposizioni legislative, regolamentari o amministrative pubblicate;
+- 1. agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3 dell’AAP[^86] in base a un diritto esclusivo, di cui tale ente beneficia in forza di disposizioni legislative, regolamentari o amministrative pubblicate;
 - 2. agli appalti di servizi che un ente aggiudicatore attribuisce a un’impresa collegata o che siano attribuiti da una consociata, costituita da più enti aggiudicatori ai fini dello svolgimento delle attività ai sensi dell’articolo 3 del presente allegato, a uno di tali enti aggiudicatori o a un’impresa collegata a uno di essi, se e in quanto l’80 per cento almeno del fatturato medio realizzato da tale impresa nel corso degli ultimi tre anni nel campo dei servizi provenga dalla fornitura dei servizi suddetti alle imprese cui essa è collegata. Qualora lo stesso servizio o servizi analoghi siano forniti da diverse imprese collegate all’ente aggiudicatore, si dovrà tenere conto del fatturato globale relativo alla fornitura di servizi da parte di tali imprese;
 - 3. agli appalti di servizi finalizzati, indipendentemente dalle modalità finanziarie, all’acquisizione o all’affitto di terreni, edifici già esistenti e altri beni immobili, ovvero attinenti a diritti relativi ai beni suddetti;
 - 4. all’appalto di manodopera;
@@ -4960,7 +4979,7 @@ Lavori di finitura degli edifici 517
 
 Altri servizi 518
 
-Gli impegni presi dagli Stati membri nell’ambito dei servizi di costruzione conformemente al presente allegato sono circoscritti agli impegni iniziali specificati negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito dell’Accordo generale sugli scambi di servizi[^86] (GATS).
+Gli impegni presi dagli Stati membri nell’ambito dei servizi di costruzione conformemente al presente allegato sono circoscritti agli impegni iniziali specificati negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito dell’Accordo generale sugli scambi di servizi[^87] (GATS).
 
 Allegato R
 
@@ -4970,7 +4989,7 @@ Allegato R
 
 Provvedimenti notificati dalla Svizzera:
 
-- – I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale sul mercato interno del 6 ottobre 1995[^87].
+- – I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale sul mercato interno del 6 ottobre 1995[^88].
 
 Allegato R
 
@@ -5032,7 +5051,7 @@ Allegato R
 
 # Procedure di aggiudicazione e di contestazione
 
-Le seguenti disposizioni dell’AAP[^88] sono applicabili all’allegato:
+Le seguenti disposizioni dell’AAP[^89] sono applicabili all’allegato:
 
 Articolo II Valutazione degli appalti
 
@@ -5078,29 +5097,29 @@ Allegato S
 
 ## Comitati
 
-1. [^89] …
+1. [^90] …
 
-2. Comitato degli esperti in materia di ostacoli tecnici agli scambi[^90]
+2. Comitato degli esperti in materia di ostacoli tecnici agli scambi[^91]
 
-3. Comitato degli esperti in materia di origine e dogana[^91]
+3. Comitato degli esperti in materia di origine e dogana[^92]
 
-4. [^92] …
+4. [^93] …
 
-5. Comitato economico[^93]
+5. Comitato economico[^94]
 
-6. [^94] …
+6. [^95] …
 
-7. Comitato di parlamentari[^95]
+7. Comitato di parlamentari[^96]
 
-8. Comitato consultivo[^96]
+8. Comitato consultivo[^97]
 
-9. Comitato del bilancio[^97]
+9. Comitato del bilancio[^98]
 
-10. Commissione di revisione dei conti[^98]
+10. Commissione di revisione dei conti[^99]
 
-11. [^99] …
+11. [^100] …
 
-12. Comitato per le relazioni con i Paesi terzi[^100]
+12. Comitato per le relazioni con i Paesi terzi[^101]
 
 13. Comitato in materia di sementi (allegato E)
 
@@ -5116,11 +5135,11 @@ Allegato S
 
 19. Comitato in materia di appalti pubblici (allegato R)
 
-20. Comitato di facilitazione del commercio[^101]
+20. Comitato di facilitazione del commercio[^102]
 
 ## Gruppo di esperti
 
-- 1. a 6. …[^102]
+- 1. a 6. …[^103]
 
 Allegato T
 
@@ -5195,7 +5214,7 @@ Allegato X
 
 (art. 8)
 
-# Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema armonizzato (SA)<sup>[^103]</sup>
+# Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema armonizzato (SA)<sup>[^104]</sup>
 
 # Atto finale
 
@@ -5302,7 +5321,7 @@ Dichiarazione comune
 
 # Evoluzione del diritto
 
-Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo[^104] e agli Accordi bilaterali del 21 giugno 1999[^105] tra la Confederazione Svizzera, da una parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–CE.
+Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo[^105] e agli Accordi bilaterali del 21 giugno 1999[^106] tra la Confederazione Svizzera, da una parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–CE.
 
 Dichiarazione comune
 
@@ -5322,7 +5341,7 @@ Dichiarazione comune
 
 # Applicazione parallela dell’Allegato I (versione consolidata) sul reciproco riconoscimento in materia di valutazione della conformità e dell’Accordo sul reciproco riconoscimento tra la Svizzera e la CE
 
-Gli Stati membri convengono che l’allegato deve essere applicato parallelamente all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità[^106].
+Gli Stati membri convengono che l’allegato deve essere applicato parallelamente all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità[^107].
 
 Gli Stati membri si impegnano ad aggiornare le appendici dell’allegato I (versione consolidata) al più tardi un mese dopo l’entrata in vigore di quest’ultimo.
 
@@ -5360,105 +5379,106 @@ Dichiarazione comune
 [^2]: RU 2003 2684
 [^3]: RS 0.632.20
 [^4]: In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (RS 0.631.112.514), la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
-[^5]: Nuovo testo giusta il n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata dall’AF il 13 mar. 2013, in vigore per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031; FF 2013 1119 1235).
-[^6]: RS 0.946.31
-[^7]: Nuovo testo giusta il n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata dall’AF il 13 mar. 2013, in vigore per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031; FF 2013 1119 1235).
-[^8]: RS 0.632.11
-[^9]: Abrogato dal n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata dall’AF il 13 mar. 2013, con effetto per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031; FF 2013 1119 1235).
-[^10]: RS 0.632.20 All. 1A.1
-[^11]: RS 0.632.20 All. 1A.13
-[^12]: RS 0.632.20 All. 1C
-[^13]: Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte dirette comprendono i provvedimenti adottati da uno Stato membro a norma del suo regime fiscale, che: (i) si applicano a fornitori di servizi non residenti, alla luce del fatto che l’imposta dovuta da soggetti non residenti viene determinata con riferimento a elementi imponibili provenienti dal territorio dello Stato membro o ubicati nello stesso; o (ii) si applicano a soggetti non residenti al fine di garantire l’imposizione o la riscossione di imposte nel territorio dello Stato membro; o (iii) si applicano a soggetti non residenti o residenti, al fine d’impedire l’elusione o l’evasione fiscale, ivi comprese misure per garantire l’osservanza degli obblighi; o (iv) si applicano ai consumatori di servizi forniti nel territorio di un altro Stato membro o provenienti dallo stesso, al fine di garantire l’imposizione o la riscossione di imposte su tali consumatori in relazione a fonti ubicate nel territorio dello Stato membro; o (v) operano una distinzione tra fornitori di servizi soggetti a imposizione a livello mondiale e altri fornitori di servizi, alla luce della differenza nella natura della base imponibile; o (vi) determinano, attribuiscono o suddividono reddito, utili, guadagni, perdite, deduzioni o crediti di soggetti residenti o filiali o tra soggetti collegati o filiali dello stessosoggetto, al fine di salvaguardare la base imponibile dello Stato membro. I termini o i concetti di natura fiscale contenuti nel par. 3 (a) dell’art. 27 e nella presente nota sono determinati in base a definizioni e concetti fiscali, o definizioni e concetti equivalenti o similari, a norma delle leggi interne dello Stato membro che adotta la misura.
-[^14]: Vedi nota dell’art. 27 n. 3 lett. a.
-[^15]: RS 0.632.231.422
-[^16]: RS 0.632.20 All. 1A.3
-[^17]: FF 1992 IV 481
-[^18]: Nuovo testo giusta il n. 1 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009, in vigore per la Svizzera dal 1° set. 2010 (RU 2010 4063).
-[^19]: RS 0.632.11
-[^20]: Se del caso, solo per quanto riguarda le sementi di cereali.
-[^21]: Restano escluse le sementi delle varietà locali la cui commercializzazione è autorizzata in Svizzera.
-[^22]: Ora: DEFR (vedi RU 2012 3631).
-[^23]: Se del caso, solo per quanto riguarda le sementi di cereali.
-[^24]: Se del caso, con l’esclusione delle sementi di cereali.
-[^25]: Ora: DEFR (vedi RU 2012 3631).
-[^26]: Se del caso, solo per quanto riguarda le sementi di cereali.
-[^27]: Ora: DEFR (vedi RU 2012 3631).
-[^28]: RS 0.632.20 All. 1A.4
-[^29]: RS 0.946.526.81; GU L 114 del 30.4.2002, pag. 369.
-[^30]: GU L 136 del 23.5.2013, pag. 17.
-[^31]: A tale proposito si rimanda al par. 2 dell’art. 1 del MRA Svizzera-CE.
-[^32]: Emendato mediante la Dec. n. 1/2007, del 23.4.2007, del Comitato nominato ai sensi dell’all. I.
-[^33]: www.efta.int/mra/recognised-cabs
-[^34]: Il Governo del Liechtenstein è autorizzato a designare a una data ulteriore organi nazionali appropriati dell’amministrazione quali organismi di valutazione della conformità.
-[^35]: Non ancora pubblicati nella RU.
+[^5]: Nuovo testo giusta il n. I della Dec. n. 2/2019 del Consiglio del 14 mag. 2019, approvata dall’art. 1 cpv. 1 lett. a dell’AF del 19 mar. 2021, in vigore per la Svizzera dal 1° nov. 2021 (RU 2021 645, 644; FF 2021 344).
+[^6]: Nuovo testo giusta il n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata dall’AF il 13 mar. 2013, in vigore per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031; FF 2013 1119 1235).
+[^7]: RS 0.632.11
+[^8]: Abrogato dal n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata dall’AF il 13 mar. 2013, con effetto per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031; FF 2013 1119 1235).
+[^9]: RS 0.632.20 All. 1A.1
+[^10]: RS 0.632.20 All. 1A.13
+[^11]: RS 0.632.20 All. 1C
+[^12]: Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte dirette comprendono i provvedimenti adottati da uno Stato membro a norma del suo regime fiscale, che: (i) si applicano a fornitori di servizi non residenti, alla luce del fatto che l’imposta dovuta da soggetti non residenti viene determinata con riferimento a elementi imponibili provenienti dal territorio dello Stato membro o ubicati nello stesso; o (ii) si applicano a soggetti non residenti al fine di garantire l’imposizione o la riscossione di imposte nel territorio dello Stato membro; o (iii) si applicano a soggetti non residenti o residenti, al fine d’impedire l’elusione o l’evasione fiscale, ivi comprese misure per garantire l’osservanza degli obblighi; o (iv) si applicano ai consumatori di servizi forniti nel territorio di un altro Stato membro o provenienti dallo stesso, al fine di garantire l’imposizione o la riscossione di imposte su tali consumatori in relazione a fonti ubicate nel territorio dello Stato membro; o (v) operano una distinzione tra fornitori di servizi soggetti a imposizione a livello mondiale e altri fornitori di servizi, alla luce della differenza nella natura della base imponibile; o (vi) determinano, attribuiscono o suddividono reddito, utili, guadagni, perdite, deduzioni o crediti di soggetti residenti o filiali o tra soggetti collegati o filiali dello stessosoggetto, al fine di salvaguardare la base imponibile dello Stato membro. I termini o i concetti di natura fiscale contenuti nel par. 3 (a) dell’art. 27 e nella presente nota sono determinati in base a definizioni e concetti fiscali, o definizioni e concetti equivalenti o similari, a norma delle leggi interne dello Stato membro che adotta la misura.
+[^13]: Vedi nota dell’art. 27 n. 3 lett. a.
+[^14]: RS 0.632.231.422
+[^15]: RS 0.632.20 All. 1A.3
+[^16]: FF 1992 IV 481
+[^17]: Nuovo testo giusta il n. I della Dec. n. 2/2019 del Consiglio del 14 mag. 2019, approvata dall’art. 1 cpv. 1 lett. a dell’AF del 19 mar. 2021, in vigore per la Svizzera dal 1° nov. 2021 (RU 2021 645, 644; FF 2021 344).
+[^18]: RS 0.946.31
+[^19]: La versione originale inglese dell’appendice A dell’all. A della Conv. può essere consultata sul sito Internet della Segreteria dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols. Una traduzione italiana delle norme alternative di origine è pubblicata nel FF 2021 346.
+[^20]: RS 0.632.11
+[^21]: Se del caso, solo per quanto riguarda le sementi di cereali.
+[^22]: Restano escluse le sementi delle varietà locali la cui commercializzazione è autorizzata in Svizzera.
+[^23]: Ora: DEFR (vedi RU 2012 3631).
+[^24]: Se del caso, solo per quanto riguarda le sementi di cereali.
+[^25]: Se del caso, con l’esclusione delle sementi di cereali.
+[^26]: Ora: DEFR (vedi RU 2012 3631).
+[^27]: Se del caso, solo per quanto riguarda le sementi di cereali.
+[^28]: Ora: DEFR (vedi RU 2012 3631).
+[^29]: RS 0.632.20 All. 1A.4
+[^30]: RS 0.946.526.81; GU L 114 del 30.4.2002, pag. 369.
+[^31]: GU L 136 del 23.5.2013, pag. 17.
+[^32]: A tale proposito si rimanda al par. 2 dell’art. 1 del MRA Svizzera-CE.
+[^33]: Emendato mediante la Dec. n. 1/2007, del 23.4.2007, del Comitato nominato ai sensi dell’all. I.
+[^34]: www.efta.int/mra/recognised-cabs
+[^35]: Il Governo del Liechtenstein è autorizzato a designare a una data ulteriore organi nazionali appropriati dell’amministrazione quali organismi di valutazione della conformità.
 [^36]: Non ancora pubblicati nella RU.
-[^37]: RS 0.632.20, All. 1C
-[^38]: RS 0.232.04
-[^39]: RS 0.231.15
-[^40]: RS 0.231.171
-[^41]: RS 0.232.121.4
-[^42]: RS 0.232.142.2
-[^43]: Il periodo transitorio dovrebbe spirare contemporaneamente al periodo corrispondente nell’Acc. tra la Svizzera e la CE.
-[^44]: RS 0.142.112.681
+[^37]: Non ancora pubblicati nella RU.
+[^38]: RS 0.632.20, All. 1C
+[^39]: RS 0.232.04
+[^40]: RS 0.231.15
+[^41]: RS 0.231.171
+[^42]: RS 0.232.121.4
+[^43]: RS 0.232.142.2
+[^44]: Il periodo transitorio dovrebbe spirare contemporaneamente al periodo corrispondente nell’Acc. tra la Svizzera e la CE.
 [^45]: RS 0.142.112.681
-[^46]: In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il domicilio nel Paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
-[^47]: Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
-[^48]: L’all. K alla Conv. AELS è entrato in vigore il 1° giu. 2002.
-[^49]: RS 0.142.112.681
-[^50]: RS 0.740.72
-[^51]: Sigla distintiva del Paese: IS (Islanda), FL (Liechtenstein), N (Norvegia).
-[^52]: Designati di seguito «Stati dell’AELS».
-[^53]: FF 1992 IV 481
-[^54]: Firma e timbro dell’autorità o organismo competente che rilascia l’autorizzazione.
-[^55]: Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro dell’AELS o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato membro dell’AELS, adibiti esclusivamente al trasporto merci.
-[^56]: RS 0.741.619.598
-[^57]: [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 app. n. II 5, 2008 3547. RU 2009 6027 art. 82 n. 1]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
-[^58]: RS 0.741.619.514.1
-[^59]: RS 0.741.619.598
+[^46]: RS 0.142.112.681
+[^47]: In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il domicilio nel Paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
+[^48]: Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
+[^49]: L’all. K alla Conv. AELS è entrato in vigore il 1° giu. 2002.
+[^50]: RS 0.142.112.681
+[^51]: RS 0.740.72
+[^52]: Sigla distintiva del Paese: IS (Islanda), FL (Liechtenstein), N (Norvegia).
+[^53]: Designati di seguito «Stati dell’AELS».
+[^54]: FF 1992 IV 481
+[^55]: Firma e timbro dell’autorità o organismo competente che rilascia l’autorizzazione.
+[^56]: Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro dell’AELS o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato membro dell’AELS, adibiti esclusivamente al trasporto merci.
+[^57]: RS 0.741.619.598
+[^58]: [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 app. n. II 5, 2008 3547. RU 2009 6027 art. 82 n. 1]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
+[^59]: RS 0.741.619.514.1
 [^60]: RS 0.741.619.598
-[^61]: RS 0.631.112.514
-[^62]: RS 0.741.619.514.1
-[^63]: Questo doc. può essere ottenuto presso il Ministero dei trasporti di qualsiasi Stato membro (in Svizzera: Ufficio federale dei trasporti, 3003 Berna).
-[^64]: RS 0.748.0
-[^65]: In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che assicurano che gli enti preposti agli acquisti impegnati nello sfruttamento di petrolio o di gas attribuiscono gli appalti su base non discriminatoria, trasparente e concorrenziale, la Norvegia è esentata dall’applicazione delle norme procedurali della direttiva sugli enti che forniscono un servizio al pubblico (Direttiva 93/38/CEE del Consiglio del 14 giu. 1993) agli enti impegnati nello sfruttamento di aree geografiche per la prospezione o l’estrazione di petrolio o di gas. Questa esenzione è stata accordata alla Norvegia, dietro sua richiesta, in seguito a una Dec. dell’Autorità di vigilanza AELS che sanciva che la Norvegia ha correttamente trasposto la Direttiva 94/22/CE del Parlamento europeo e del Consiglio del 30 mag. 1994, una condizione indispensabile per la concessione di una simile esenzione.
-[^66]: RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
-[^67]: Questa esenzione interessa unicamente le procedure di contestazione previste dalla LF del 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di sotto dei valori soglia (RS 943.02). La L tratta dello sviluppo del mercato interno svizzero tenendo conto della struttura federale della Svizzera.
-[^68]: RS 734.0
-[^69]: RS 721.80
-[^70]: [RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
-[^71]: RS 746.1
-[^72]: RU 1957 169
-[^73]: RS 742.101
-[^74]: Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
-[^75]: RS 742.101
-[^76]: RS 744.21
-[^77]: [RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2. RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
-[^78]: [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora l’O del 14 ott. 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell’infrastruttura ferroviaria (RS 742.120).
-[^79]: RS 748.0
-[^80]: Esclusi i servizi di trasporto per ferrovia.
-[^81]: Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di telecomunicazione via satellite.
-[^82]: Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle banche centrali.
-[^83]: Esclusi i servizi d’arbitraggio e di conciliazione.
-[^84]: RS 0.632.20 All. 1B
-[^85]: RS 0.632.231.422
-[^86]: RS 0.632.20 All. 1B
-[^87]: RS 943.02
-[^88]: RS 0.632.231.422
-[^89]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
-[^90]: Dec. del Consiglio n. 10/84, emendata dalle Dec. n. 8/88 e 4/94.
-[^91]: Dec. del Consiglio n. 8/74, emendata dalle Dec. n. 4/92.
-[^92]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
-[^93]: Dec. del Consiglio n. 16/64, emendata dalla Dec. n. 11/73 in seguito sostituita da EFTA/C.SR 9/95 (EFTA/EC 1/95)
-[^94]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
-[^95]: Dec. del Consiglio n. 11/77.
-[^96]: Dec. del Consiglio n. 5/61, emendata dalle Dec. n. 10/68, 11/88, 1/94 e 2/94.
-[^97]: Dec. del Consiglio n. 10/60.
-[^98]: Istituita dall’EFTA/C.SR 14/92 (EFTA/EEA 46/92 par. 14) e dalla Dec. del Consiglio n. 6/98.
-[^99]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
-[^100]: Dec. del Consiglio n. 2/96.
-[^101]: Dec. del Consiglio n. 1/2010 (RU 2010 3989).
-[^102]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
-[^103]: RS 0.632.11
-[^104]: FF 1992 IV 481
-[^105]: RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81, 0.946.526.81
-[^106]: RS 0.946.526.81
+[^61]: RS 0.741.619.598
+[^62]: RS 0.631.112.514
+[^63]: RS 0.741.619.514.1
+[^64]: Questo doc. può essere ottenuto presso il Ministero dei trasporti di qualsiasi Stato membro (in Svizzera: Ufficio federale dei trasporti, 3003 Berna).
+[^65]: RS 0.748.0
+[^66]: In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che assicurano che gli enti preposti agli acquisti impegnati nello sfruttamento di petrolio o di gas attribuiscono gli appalti su base non discriminatoria, trasparente e concorrenziale, la Norvegia è esentata dall’applicazione delle norme procedurali della direttiva sugli enti che forniscono un servizio al pubblico (Direttiva 93/38/CEE del Consiglio del 14 giu. 1993) agli enti impegnati nello sfruttamento di aree geografiche per la prospezione o l’estrazione di petrolio o di gas. Questa esenzione è stata accordata alla Norvegia, dietro sua richiesta, in seguito a una Dec. dell’Autorità di vigilanza AELS che sanciva che la Norvegia ha correttamente trasposto la Direttiva 94/22/CE del Parlamento europeo e del Consiglio del 30 mag. 1994, una condizione indispensabile per la concessione di una simile esenzione.
+[^67]: RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
+[^68]: Questa esenzione interessa unicamente le procedure di contestazione previste dalla LF del 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di sotto dei valori soglia (RS 943.02). La L tratta dello sviluppo del mercato interno svizzero tenendo conto della struttura federale della Svizzera.
+[^69]: RS 734.0
+[^70]: RS 721.80
+[^71]: [RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
+[^72]: RS 746.1
+[^73]: RU 1957 169
+[^74]: RS 742.101
+[^75]: Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
+[^76]: RS 742.101
+[^77]: RS 744.21
+[^78]: [RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2. RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
+[^79]: [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora l’O del 14 ott. 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell’infrastruttura ferroviaria (RS 742.120).
+[^80]: RS 748.0
+[^81]: Esclusi i servizi di trasporto per ferrovia.
+[^82]: Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di telecomunicazione via satellite.
+[^83]: Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle banche centrali.
+[^84]: Esclusi i servizi d’arbitraggio e di conciliazione.
+[^85]: RS 0.632.20 All. 1B
+[^86]: RS 0.632.231.422
+[^87]: RS 0.632.20 All. 1B
+[^88]: RS 943.02
+[^89]: RS 0.632.231.422
+[^90]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
+[^91]: Dec. del Consiglio n. 10/84, emendata dalle Dec. n. 8/88 e 4/94.
+[^92]: Dec. del Consiglio n. 8/74, emendata dalle Dec. n. 4/92.
+[^93]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
+[^94]: Dec. del Consiglio n. 16/64, emendata dalla Dec. n. 11/73 in seguito sostituita da EFTA/C.SR 9/95 (EFTA/EC 1/95)
+[^95]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
+[^96]: Dec. del Consiglio n. 11/77.
+[^97]: Dec. del Consiglio n. 5/61, emendata dalle Dec. n. 10/68, 11/88, 1/94 e 2/94.
+[^98]: Dec. del Consiglio n. 10/60.
+[^99]: Istituita dall’EFTA/C.SR 14/92 (EFTA/EEA 46/92 par. 14) e dalla Dec. del Consiglio n. 6/98.
+[^100]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
+[^101]: Dec. del Consiglio n. 2/96.
+[^102]: Dec. del Consiglio n. 1/2010 (RU 2010 3989).
+[^103]: Dec. del Consiglio n. 2/2010 (RU 2010 3531).
+[^104]: RS 0.632.11
+[^105]: FF 1992 IV 481
+[^106]: RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81, 0.946.526.81
+[^107]: RS 0.946.526.81
