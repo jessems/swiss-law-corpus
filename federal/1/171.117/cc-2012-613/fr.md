@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/613"
 title: "Ordonnance de l'Assemblée fédérale du 28 septembre 2012 sur les relations internationales du Parlement (ORInt)"
 short: "ORInt"
 lang: "fr"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20191202/fr/xml/fedlex-data-admin-ch-eli-cc-2012-613-20191202-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-613-20211101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’Assemblée fédérale<br>sur les relations internationales du 
 
 (ORInt)
 
-du 28 septembre 2012 (Etat le 2 décembre 2019)
+du 28 septembre 2012 (État le 1<sup>er</sup> novembre 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -47,13 +47,17 @@ L’Assemblée fédérale est représentée par des délégations permanentes au
 - e. l’Assemblée parlementaire de l’Organisation pour la sécurité et la coopération en Europe (AP-OSCE);
 - f. l’Assemblée parlementaire de l’Organisation du traité de l’Atlantique Nord (AP-OTAN).
 
+###### Art. 2a[^4] Délégation parlementaire permanente pour la participation aux activités s’inscrivant dans le cadre de l’OCDE
+
+L’Assemblée fédérale est représentée aux activités organisées dans le cadre de l’Organisation de coopération et de développement économiques (OCDE) par une délégation parlementaire permanente (DP-OCDE).
+
 ###### Art. 3 Relations avec le Parlement européen
 
 <sup>1</sup> La délégation auprès du Comité parlementaire de l’AELE est également chargée des relations avec le Parlement européen (Délégation AELE/UE).
 
 <sup>2</sup> Les présidents des CPE et de la Délégation AELE/UE sont habilités à entretenir des relations avec le Parlement européen.
 
-<sup>3</sup> Lorsque les Services du Parlement ne sont pas en mesure d’accomplir eux-mêmes les travaux nécessaires, ils peuvent s’adresser à la Direction des affaires européennes[^4] et au point de contact de la Mission de la Suisse auprès de l’UE à Bruxelles.
+<sup>3</sup> Lorsque les Services du Parlement ne sont pas en mesure d’accomplir eux-mêmes les travaux nécessaires, ils peuvent s’adresser à la Direction des affaires européennes[^5] et au point de contact de la Mission de la Suisse auprès de l’UE à Bruxelles.
 
 <sup>4</sup> À des fins de coordination, les CPE s’entretiennent une fois par an avec la Délégation AELE/UE au sujet des relations avec le Parlement européen.
 
@@ -100,13 +104,15 @@ Les délégations permanentes auprès d’assemblées parlementaires internation
 - e. *AP-OSCE:* trois membres du Conseil national et trois membres du Conseil des États; un membre du Conseil national et un membre du Conseil des États sont désignés membres suppléants;
 - f. *AP-OTAN:* deux membres du Conseil national et deux membres du Conseil des États; un membre du Conseil national et un membre du Conseil des États sont désignés membres suppléants; la délégation se compose en règle générale du président et du vice-président des Commissions de la politique de sécurité des deux conseils; les membres suppléants sont en règle générale les anciens présidents de ces commissions.
 
+<sup>1bis</sup> La DP-OCDE se compose de deux membres du Conseil national et de deux membres du Conseil des États; deux membres du Conseil national et deux membres du Conseil des États sont désignés membres suppléants. Les membres sont choisis notamment de manière à représenter les différentes commissions.[^6]
+
 <sup>2</sup> Chaque délégation chargée des relations avec les parlements des États limitrophes se compose de trois membres du Conseil national et de deux membres du Conseil des États. Trois membres du Conseil national et deux membres du Conseil des États sont désignés membres suppléants. Les membres sont choisis notamment en fonction de leurs connaissances linguistiques.
 
 ###### Art. 7 Organisation
 
 <sup>1</sup> Les délégations se constituent elles-mêmes. Elles désignent pour une période de deux ans un président et un vice-président.
 
-<sup>2</sup> Les membres des délégations énumérées à l’art. 2, let. b à f, ne peuvent se faire remplacer que par des membres suppléants.
+<sup>2</sup> Les membres des délégations énumérées aux art. 2, let. b à f, 2*a* et 4 ne peuvent se faire remplacer que par des membres suppléants.[^7]
 
 <sup>3</sup> Les délégations prennent leurs décisions à la majorité des membres votants.
 
@@ -114,11 +120,13 @@ Les délégations permanentes auprès d’assemblées parlementaires internation
 
 <sup>1</sup> Les délégations permanentes auprès des assemblées parlementaires internationales prennent part, sur mandat de l’Assemblée fédérale, aux activités des assemblées parlementaires internationales. Elles respectent les règlements et les usages de l’assemblée parlementaire internationale concernée.
 
+<sup>1bis</sup> La DP-OCDE participe, sur mandat de l’Assemblée fédérale, aux activités organisées dans le cadre de l’OCDE à l’intention des membres des parlements nationaux, notamment aux activités du Réseau parlementaire mondial de l’OCDE.[^8]
+
 <sup>2</sup> Les délégations permanentes chargées des relations avec les parlements des États limitrophes rencontrent périodiquement, dans les limites du budget disponible, la délégation du pays partenaire.
 
 <sup>3</sup> Elles tiennent compte des règlements en vigueur dans les parlements des États limitrophes et de leurs usages dans les relations avec d’autres États.
 
-<sup>4</sup> Les délégations visées aux al. 1 et 2 coordonnent leurs activités avec celles des CPE. Elles chargent chacune un ou plusieurs représentants de discuter conjointement avec les CPE, au moins une fois par an, les thèmes importants.
+<sup>4</sup> Les délégations visées aux al. 1 à 2 coordonnent leurs activités avec celles des CPE.[^9] Elles chargent chacune un ou plusieurs représentants de discuter conjointement avec les CPE, au moins une fois par an, les thèmes importants.
 
 <sup>5</sup> Les présidents des délégations et des CPE coordonnent les activités des délégations et des commissions lors d’une conférence des présidents se réunissant une fois par an.
 
@@ -126,11 +134,11 @@ Les délégations permanentes auprès d’assemblées parlementaires internation
 
 <sup>1</sup> Les CPE présentent aux deux conseils, au moins une fois par législature, un rapport écrit sur les activités des délégations visées à l’art. 1.
 
-<sup>2</sup> Les délégations permanentes auprès des assemblées parlementaires internationales présentent chaque année aux deux conseils un rapport écrit sur leurs activités. Ces rapports sont soumis à l’examen préalable des CPE; le rapport de la Délégation auprès de l’AP-OTAN est soumis à l’examen préalable des Commissions de la politique de sécurité.
+<sup>2</sup> Les délégations permanentes auprès des assemblées parlementaires internationales et la DP-OCDE présentent chaque année aux deux conseils un rapport écrit sur leurs activités.[^10] Ces rapports sont soumis à l’examen préalable des CPE; le rapport de la Délégation auprès de l’AP-OTAN est soumis à l’examen préalable des Commissions de la politique de sécurité.
 
 <sup>3</sup> Les délégations permanentes visées à l’art. 4 présentent aux deux conseils, au moins une fois par législature, un rapport écrit sur leurs activités, rédigé par leurs présidents respectifs. Ces rapports sont soumis à l’examen préalable des CPE.
 
-###### Art. 9a[^5] Registre public des voyages officiels effectués par des députés à l’étranger
+###### Art. 9a[^11] Registre public des voyages officiels effectués par des députés à l’étranger
 
 <sup>1</sup> Les Services du Parlement tiennent un registre public des voyages que les députés effectuent à l’étranger aux frais de l’Assemblée fédérale en vertu de la présente ordonnance.
 
@@ -155,7 +163,7 @@ Des députés peuvent être invités par un conseiller fédéral à participer, 
 
 ###### Art. 13 Abrogation du droit en vigueur
 
-L’ordonnance du 3 octobre 2003 sur les délégations parlementaires[^6] est abrogée.
+L’ordonnance du 3 octobre 2003 sur les délégations parlementaires[^12] est abrogée.
 
 ###### Art. 14 Entrée en vigueur
 
@@ -164,6 +172,12 @@ La présente ordonnance de l’Assemblée fédérale entre en vigueur le 1<sup>e
 [^1]: RS 171.10
 [^2]: FF 2011 5981
 [^3]: Non publié dans la FF
-[^4]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^5]: Introduit par le ch. II de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425 6493).
-[^6]: [RO 2003 3617]
+[^4]: Introduit par le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 613; FF 2021 999, 1210).
+[^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^6]: Introduit par le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 613; FF 2021 999, 1210).
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 613; FF 2021 999, 1210).
+[^8]: Introduit par le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 613; FF 2021 999, 1210).
+[^9]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 613; FF 2021 999, 1210).
+[^10]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 1er oct. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 613; FF 2021 999, 1210).
+[^11]: Introduit par le ch. II de l’O de l’Ass. féd. du 15 juin 2018, en vigueur depuis le 2 déc. 2019 (RO 2018 3467; FF 2017 6425, 6493).
+[^12]: [RO 2003 3617]

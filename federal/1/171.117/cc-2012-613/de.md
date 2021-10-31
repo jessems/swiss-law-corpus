@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/613"
 title: "Verordnung der Bundesversammlung vom 28. September 2012 über die Pflege der internationalen Beziehungen des Parlamentes (VPiB)"
 short: "VPiB"
 lang: "de"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20191202/de/xml/fedlex-data-admin-ch-eli-cc-2012-613-20191202-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/613/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2012-613-20211101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Bundesversammlung<br>über die Pflege der internationalen Beziehu
 
 (VPiB)
 
-vom 28. September 2012 (Stand am 2. Dezember 2019)
+vom 28. September 2012 (Stand am 1. November 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -47,13 +47,17 @@ Die Bundesversammlung ist in den folgenden internationalen parlamentarischen Ver
 - e. Parlamentarische Versammlung der Organisation für Sicherheit und Zusammenarbeit in Europa (PV-OSZE);
 - f. Parlamentarische Versammlung des nordatlantischen Verteidigungsbündnisses (PV-NATO).
 
+###### Art. 2a[^4] Ständige parlamentarische Delegation zur Teilnahme an Aktivitäten im Rahmen der OECD
+
+Die Bundesversammlung ist an Aktivitäten im Rahmen der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) durch eine ständige parlamentarische Delegation (PD-OECD) vertreten.
+
 ###### Art. 3 Pflege der Beziehungen mit dem Europäischen Parlament
 
 <sup>1</sup> Die Delegation im parlamentarischen Ausschuss der EFTA pflegt auch die Beziehungen mit dem Europäischen Parlament (EFTA/EU-Delegation).
 
 <sup>2</sup> Die Präsidentinnen oder Präsidenten der APK und der EFTA/EU-Delegation haben das Recht, mit dem Europäischen Parlament Beziehungen zu pflegen.
 
-<sup>3</sup> Sind die Parlamentsdienste nicht selbst in der Lage, die notwendigen Arbeiten auszuführen, können sie die Direktion für europäische Angelegenheiten[^4] und die Kontaktstelle auf der Schweizer Mission bei der EU in Brüssel beiziehen.
+<sup>3</sup> Sind die Parlamentsdienste nicht selbst in der Lage, die notwendigen Arbeiten auszuführen, können sie die Direktion für europäische Angelegenheiten[^5] und die Kontaktstelle auf der Schweizer Mission bei der EU in Brüssel beiziehen.
 
 <sup>4</sup> Zur Koordination führen die APK beider Räte jährlich eine Aussprache mit der EFTA/EU-Delegation über die Beziehungen mit dem Europäischen Parlament durch.
 
@@ -100,13 +104,15 @@ Die ständigen Delegationen in internationalen parlamentarischen Versammlungen s
 - e. *PV-OSZE:* aus drei Mitgliedern des Nationalrates und drei Mitgliedern des Ständerates; als Ersatzmitglieder werden ein Mitglied des Nationalrates und ein Mitglied des Ständerates bestimmt;
 - f. *PV-NATO:* aus zwei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als Ersatzmitglieder werden ein Mitglied des Nationalrates und ein Mitglied des Ständerates bestimmt; die Delegation besteht in der Regel aus den Präsidentinnen oder den Präsidenten und den Vizepräsidentinnen oder den Vizepräsidenten der Sicherheitspolitischen Kommissionen beider Räte; als Ersatzmitglieder werden in der Regel die Altpräsidentinnen oder die Altpräsidenten dieser Kommissionen bestimmt.
 
+<sup>1bis</sup> Die PD-OECD setzt sich zusammen aus zwei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates; als Ersatzmitglieder werden zwei Mitglieder des Nationalrates und zwei Mitglieder des Ständerates bestimmt. Bei der Bestellung der Delegation wird auf eine Vertretung von Mitgliedern aus den verschiedenen Kommissionen geachtet.[^6]
+
 <sup>2</sup> Die ständigen Delegationen zur Pflege der Beziehungen mit Parlamenten der Nachbarländer setzen sich zusammen aus drei Mitgliedern des Nationalrates und zwei Mitgliedern des Ständerates. Als Ersatzmitglieder werden drei Mitglieder des Nationalrates und zwei Mitglieder des Ständerates bestimmt. Bei der Bestellung der Delegationen werden die Sprachkenntnisse der Delegationsmitglieder berücksichtigt.
 
 ###### Art. 7 Organisation
 
 <sup>1</sup> Die Delegationen konstituieren sich selbst. Sie bestimmen für die Dauer von zwei Jahren eine Präsidentin oder einen Präsidenten und eine Vizepräsidentin oder einen Vizepräsidenten.
 
-<sup>2</sup> Die Mitglieder der Delegationen nach Artikel 2 Buchstaben b–f können sich nur durch Ersatzmitglieder vertreten lassen.
+<sup>2</sup> Die Mitglieder der Delegationen nach den Artikeln 2 Buchstaben b–f, 2*a* und 4 können sich nur durch Ersatzmitglieder vertreten lassen.[^7]
 
 <sup>3</sup> Die Delegationen entscheiden mit der Mehrheit der stimmenden Mitglieder.
 
@@ -114,11 +120,13 @@ Die ständigen Delegationen in internationalen parlamentarischen Versammlungen s
 
 <sup>1</sup> Die ständigen Delegationen in den internationalen parlamentarischen Versammlungen nehmen im Auftrag der Bundesversammlung an den Tätigkeiten dieser Versammlungen teil. Sie halten sich an die Reglemente und die Praxis der jeweiligen internationalen parlamentarischen Versammlung.
 
+<sup>1bis</sup> Die PD-OECD nimmt im Auftrag der Bundesversammlung an Aktivitäten im Rahmen der OECD teil, die sich an die Mitglieder der nationalen Parlamente richten, namentlich an Aktivitäten des «Réseau parlementaire mondial de l’OCDE».[^8]
+
 <sup>2</sup> Die ständigen Delegationen zur Pflege der Beziehungen mit Parlamenten der Nachbarländer treffen sich periodisch und im Rahmen der zur Verfügung stehenden Delegationsmittel mit den Delegationen ihrer Partnerländer.
 
 <sup>3</sup> Sie nehmen Rücksicht auf die in den Parlamenten ihrer Partnerländer geltenden Bestimmungen und auf die übliche Praxis für die Pflege der Beziehungen mit anderen Staaten.
 
-<sup>4</sup> Die Delegationen nach den Absätzen 1 und 2 koordinieren ihre Aktivitäten mit den APK. Eine gemeinsame Vertretung aller Delegationen diskutiert mindestens einmal jährlich mit den APK wichtige Themen.
+<sup>4</sup> Die Delegationen nach den Absätzen 1–2 koordinieren ihre Aktivitäten mit den APK.[^9] Eine gemeinsame Vertretung aller Delegationen diskutiert mindestens einmal jährlich mit den APK wichtige Themen.
 
 <sup>5</sup> In einer jährlichen Konferenz koordinieren die Präsidentinnen und Präsidenten der Delegationen und jene der APK die Tätigkeiten der Delegationen und Kommissionen.
 
@@ -126,11 +134,11 @@ Die ständigen Delegationen in internationalen parlamentarischen Versammlungen s
 
 <sup>1</sup> Die APK erstatten den Räten mindestens einmal pro Legislaturperiode schriftlich Bericht über die Tätigkeit der Delegationen nach Artikel 1.
 
-<sup>2</sup> Die ständigen Delegationen in den internationalen parlamentarischen Versammlungen erstatten den Räten jährlich schriftlich Bericht über ihre Tätigkeit. Die Berichte werden von den APK beziehungsweise, für den Bericht der Delegation zur PV-NATO, von den Sicherheitspolitischen Kommissionen der beiden Räte vorberaten.
+<sup>2</sup> Die ständigen Delegationen in den internationalen parlamentarischen Versammlungen und die PD-OECD erstatten den Räten jährlich schriftlich Bericht über ihre Tätigkeit.[^10] Die Berichte werden von den APK beziehungsweise, für den Bericht der Delegation zur PV-NATO, von den Sicherheitspolitischen Kommissionen der beiden Räte vorberaten.
 
 <sup>3</sup> Die ständigen Delegationen nach Artikel 4, vertreten durch ihre Präsidentin oder ihren Präsidenten, erstatten den Räten mindestens einmal pro Legislaturperiode schriftlich Bericht über ihre Tätigkeit. Die Berichte werden von den APK der beiden Räte vorberaten.
 
-###### Art. 9a[^5] Öffentliches Register der amtlichen Reisen von Ratsmitgliedern im Ausland
+###### Art. 9a[^11] Öffentliches Register der amtlichen Reisen von Ratsmitgliedern im Ausland
 
 <sup>1</sup> Die Parlamentsdienste führen ein öffentliches Register über die Reisen von Ratsmitgliedern im Ausland, die sie gestützt auf diese Verordnung zulasten der Rechnung der Bundesversammlung unternehmen.
 
@@ -155,7 +163,7 @@ Ratsmitglieder können von Mitgliedern des Bundesrates zu bilateralen Besuchen u
 
 ###### Art. 13 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 3. Oktober 2003[^6] über parlamentarische Delegationen wird aufgehoben.
+Die Verordnung vom 3. Oktober 2003[^12] über parlamentarische Delegationen wird aufgehoben.
 
 ###### Art. 14 Inkrafttreten
 
@@ -164,6 +172,12 @@ Diese Verordnung der Bundesversammlung tritt am 1. Oktober 2012 in Kraft.
 [^1]: SR 171.10
 [^2]: BBl 2011 6443
 [^3]: Im Bundesblatt nicht veröffentlicht.
-[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^5]: Eingefügt durch Ziff. II der V der BVers vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3467; BBl 2017 6797 6865).
-[^6]: [AS 2003 3617]
+[^4]: Eingefügt durch Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 613; BBl 2021 999, 1210).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^6]: Eingefügt durch Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 613; BBl 2021 999, 1210).
+[^7]: Fassung gemäss Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 613; BBl 2021 999, 1210).
+[^8]: Eingefügt durch Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 613; BBl 2021 999, 1210).
+[^9]: Fassung gemäss Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 613; BBl 2021 999, 1210).
+[^10]: Fassung gemäss Ziff. I der V der BVers vom 1. Okt. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 613; BBl 2021 999, 1210).
+[^11]: Eingefügt durch Ziff. II der V der BVers vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3467; BBl 2017 6797, 6865).
+[^12]: [AS 2003 3617]
