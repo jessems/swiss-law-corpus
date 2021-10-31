@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches"
 lang: "de"
-version: "2021-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/311.1/versions/5050/show_as_json"
+version: "2021-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/311.1/versions/5118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15846"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches
 
-Vom 14.09.1941 (Stand 01.03.2021)
+Vom 14.09.1941 (Stand 01.11.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -263,13 +263,19 @@ beschliesst:
 
 <sup>1</sup> Wer der Anordnung oder Aufforderung nicht nachkommt, die ein Polizeibeamter innerhalb seiner Befugnisse erlässt, wird mit Haft bis 8 Tage oder Busse bestraft.
 
+###### § 31<sup>quater</sup>\* Annäherungs-, Kontakt- und Flugverbote im Bereich von Vollzugseinrichtungen
+
+<sup>1</sup> Wer ein Annäherungs-, Kontakt- oder Flugverbot gemäss § 22<sup>bis</sup> des Gesetzes über den Justizvollzug (JUVG) vom 13. November 2013[^3] missachtet, wird mit Busse bestraft.
+
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+
 ###### § 31<sup>bis</sup>\* Feuerverbot
 
-<sup>1</sup> Wer ein Feuerverbot nach § 39<sup>bis</sup> des Gesetzes über die Kantonspolizei vom 23. September 1990[^3] missachtet, wird mit Busse bestraft.
+<sup>1</sup> Wer ein Feuerverbot nach § 39<sup>bis</sup> des Gesetzes über die Kantonspolizei vom 23. September 1990[^4] missachtet, wird mit Busse bestraft.
 
 ###### § 31<sup>ter</sup>\* Flugverbot
 
-<sup>1</sup> Wer ein Flugverbot nach § 39<sup>ter</sup> des Gesetzes über die Kantonspolizei vom 23. September 1990[^4] missachtet, wird mit Busse bestraft.
+<sup>1</sup> Wer ein Flugverbot nach § 39<sup>ter</sup> des Gesetzes über die Kantonspolizei vom 23. September 1990[^5] missachtet, wird mit Busse bestraft.
 
 ###### § 32 Weigerung der Namensangabe, Irreführung von Behörden und Beamten
 
@@ -301,6 +307,7 @@ beschliesst:
 
 - a)\* …
 - b)\* Vollzug der Geldstrafen, Bussen und Ersatzfreiheitsstrafen (Art. 35, 36 und 106 StGB);
+- b<sup>bis</sup>)\* Sicherstellung eines ausreichenden Angebots an Lernprogrammen gegen Gewalt (Art. 55a Abs. 2 StGB);
 - c)\* …
 - d)\* …
 - e)\* …
@@ -314,7 +321,9 @@ beschliesst:
 
 ###### § 39<sup>bis</sup>\* Zuständigkeit des Departementes des Innern
 
-<sup>1</sup> Zum Entscheid über die Einschränkung oder Aufhebung eines Tätigkeitsverbotes oder eines Kontakt- und Rayonverbotes nach Artikel 67c Absätze 4 und 5 StGB[^5] ist das Departement des Innern zuständig.\*
+<sup>1</sup> Zum Entscheid über die Einschränkung oder Aufhebung eines Tätigkeitsverbotes oder eines Kontakt- und Rayonverbotes nach Artikel 67c Absätze 4 und 5 StGB[^6] ist das Departement des Innern zuständig.\*
+
+<sup>2</sup> Das Departement des Innern kann Leistungsvereinbarungen mit auf Gewaltberatungen spezialisierten sozialen Institutionen abschliessen und an diese im Rahmen seiner Finanzkompetenzen Beiträge leisten. Es legt die Voraussetzungen für die Anerkennung der betreffenden sozialen Institutionen fest.\*
 
 ###### § 40 Zuständigkeit des Regierungsrates zum Erlass von Verordnungen
 
@@ -330,7 +339,7 @@ beschliesst:
 
 ###### § 41 Zuständigkeit des Regierungsrates zum Erlass einer Verordnung über die Abgabe von Waffen
 
-<sup>1</sup> Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die Abgabe von Waffen, Munition und Sprengstoffen an Zivilpersonen, über den Besitz und das Tragen von Waffen, Munition und Sprengstoffen durch solche Personen sowie über die Konfiskation derselben zu erlassen.[^6]
+<sup>1</sup> Der Regierungsrat ist zuständig, auf dem Verordnungswege Bestimmungen über die Abgabe von Waffen, Munition und Sprengstoffen an Zivilpersonen, über den Besitz und das Tragen von Waffen, Munition und Sprengstoffen durch solche Personen sowie über die Konfiskation derselben zu erlassen.[^7]
 
 ###### § 42\*
 
@@ -338,7 +347,7 @@ beschliesst:
 
 ###### § 44\* Hinweis auf die Strafprozessordnung
 
-<sup>1</sup> Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung[^7] sind anwendbar, soweit nicht in diesem oder einem andern Gesetz Sondervorschriften enthalten sind.
+<sup>1</sup> Die Verfahrensvorschriften der Schweizerischen Strafprozessordnung[^8] sind anwendbar, soweit nicht in diesem oder einem andern Gesetz Sondervorschriften enthalten sind.
 
 ## 2.2. Die Jugendrechtspflege
 
@@ -428,7 +437,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren (Staatsgebühren, Sitzungsgelder und Reiseentschädigungen) werden durch Verordnung des Regierungsrates festgesetzt.
 
-###### § 84 [^8]
+###### § 84 [^9]
 
 ###### § 85 Übergangsbestimmung
 
@@ -436,7 +445,7 @@ beschliesst:
 
 <sup>2</sup> Ist beim Inkrafttreten des Strafgesetzbuches bei der Untersuchungsbehörde oder beim Gericht ein Verfahren wegen einer Handlung anhängig, die nach dem neuen Recht als Übertretung strafbar ist, so wird das Verfahren von den Behörden, die sich bereits damit befasst haben, zu Ende geführt.
 
-###### § 86 [^9]
+###### § 86 [^10]
 
 ###### § 87 Aufhebung gesetzlicher Bestimmungen
 
@@ -449,7 +458,7 @@ beschliesst:
 - e) das Gesetz betreffend den bedingten Straferlass vom 29. Oktober 1911;
 - f) das Gesetz über die Kompetenz des Regierungsrates betreffend Strafbestimmungen in Verordnungen vom 4. März 1865.
 
-###### § 88 [^10]
+###### § 88 [^11]
 
 ###### § 89 Inkrafttreten
 
@@ -542,6 +551,9 @@ GS 75, 300
 | 05.07.2017 | 01.01.2018 | § 39<sup>bis</sup> Abs. 1 | geändert | GS 2017, 36 |
 | 06.05.2020 | 01.03.2021 | § 31<sup>bis</sup> | eingefügt | GS 2020, 21 |
 | 06.05.2020 | 01.03.2021 | § 31<sup>ter</sup> | eingefügt | GS 2020, 21 |
+| 04.11.2020 | 01.11.2021 | § 31<sup>quater</sup> | eingefügt | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 39 Abs. 1a), b<sup>bis</sup>) | eingefügt | GS 2020, 73 |
+| 04.11.2020 | 01.11.2021 | § 39<sup>bis</sup> Abs. 2 | eingefügt | GS 2020, 73 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -564,6 +576,7 @@ GS 75, 300
 | § 24 Abs. 6 | 02.12.1984 | 01.10.1985 | aufgehoben | - |
 | § 30<sup>bis</sup> | 06.06.1971 | 01.07.1971 | eingefügt | - |
 | § 30<sup>ter</sup> | 16.03.2004 | 31.08.2004 | eingefügt | - |
+| § 31<sup>quater</sup> | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
 | § 31<sup>bis</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
 | § 31<sup>ter</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 21 |
 | § 34 | 16.02.1992 | 01.07.1992 | aufgehoben | - |
@@ -573,6 +586,7 @@ GS 75, 300
 | § 38 | 13.03.1977 | 01.05.1977 | aufgehoben | - |
 | § 39 Abs. 1a), a) | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 39 Abs. 1a), b) | 16.05.2006 | 01.01.2007 | geändert | - |
+| § 39 Abs. 1a), b<sup>bis</sup>) | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
 | § 39 Abs. 1a), c) | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 39 Abs. 1a), d) | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 39 Abs. 1a), e) | 03.03.1991 | 01.03.1992 | aufgehoben | - |
@@ -584,6 +598,7 @@ GS 75, 300
 | § 39 Abs. 1a), k) | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 39<sup>bis</sup> | 16.05.2006 | 01.01.2007 | totalrevidiert | - |
 | § 39<sup>bis</sup> Abs. 1 | 05.07.2017 | 01.01.2018 | geändert | GS 2017, 36 |
+| § 39<sup>bis</sup> Abs. 2 | 04.11.2020 | 01.11.2021 | eingefügt | GS 2020, 73 |
 | § 40 Abs. 3 | 16.05.2006 | 01.01.2007 | geändert | - |
 | § 40 Abs. 4 | 03.03.1991 | 01.03.1992 | aufgehoben | - |
 | § 40 Abs. 5 | 16.05.2006 | 01.01.2007 | geändert | - |
@@ -631,11 +646,12 @@ GS 75, 300
 
 [^1]: SR 311.0.
 [^2]: Artikel 179<sup>septies</sup> StGB gilt nur für dem Telefonregal unterstellte Telefonanlagen.
-[^3]: BGS 511.11.
+[^3]: BGS 331.11.
 [^4]: BGS 511.11.
-[^5]: SR 311.0.
-[^6]: BGS 512.215.
-[^7]: SR 312.0 .
-[^8]: Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
+[^5]: BGS 511.11.
+[^6]: SR 311.0.
+[^7]: BGS 512.215.
+[^8]: SR 312.0 .
 [^9]: Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
-[^10]: Der Beschluss des Kleinen Rathes über die Sicherstellung der Aarebörder von Staad bis Olten vom 20. Hornung 1810 ist durch den RRB über den Schutz der Fluss- und Seeufer gegen die Verbauung mit verunstaltenden Gebäulichkeiten und Schutz der Schilfbestände vom 12. Mai 1942, das G über die Polizei an Sonn- und Feiertagen vom 13. Februar 1869 durch das Gesetz über die öffentlichen Ruhetage vom 24. Mai 1964 aufgehoben worden.
+[^10]: Obsolet. Die Besoldung des Jugendanwalts richtet sich nach der Besoldungsverordnung des Kantonsrates; BGS 126.511.1.
+[^11]: Der Beschluss des Kleinen Rathes über die Sicherstellung der Aarebörder von Staad bis Olten vom 20. Hornung 1810 ist durch den RRB über den Schutz der Fluss- und Seeufer gegen die Verbauung mit verunstaltenden Gebäulichkeiten und Schutz der Schilfbestände vom 12. Mai 1942, das G über die Polizei an Sonn- und Feiertagen vom 13. Februar 1869 durch das Gesetz über die öffentlichen Ruhetage vom 24. Mai 1964 aufgehoben worden.
