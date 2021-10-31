@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.11"
 title: "Berufsbildungsverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188453/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14299"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 231.11
 
 Berufsbildungsverordnung
-vom 28. April 2020 (Stand 1. Juni 2020)
+vom 28. April 2020 (Stand 1. November 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -178,6 +178,10 @@ b) die Präsidentinnen und Präsidenten der Berufsfachschulkommissionen, soweit 
 Berufsfachschulen nach Art. 18 Abs. 1 EG-BB leisten und nicht die ihnen
 nach Art. 18 Abs. 2 EG-BB übertragenen Zuständigkeiten wahrnehmen.
 1
+
+Sie oder er trifft die zur Umsetzung von schulübergreifenden strategischen,
+pädagogischen und konzeptionellen Themen nötigen Anordnungen.*
+2
 
 4
 
@@ -831,34 +835,118 @@ Entstehung des Anspruchs.
 Der Anspruch des Kantons auf Rückerstattung von Baubeiträgen verjährt in jedem Fall 25 Jahre nach Entstehung des Anspruchs.
 3
 
+VI. Vergütungen an Mitglieder von Kommissionen sowie Expertinnen
+und Experten*
+(6.)
+Art. 54*
+
+Grundsatz
+
+Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten
+in der Berufsbildung richten sich nach den Bestimmungen dieses Abschnitts.
+1
+
+Ergänzend wird die Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx) vom 12. Mai 202013 angewendet.
+2
+
+Art. 55*
+
+Taggeldansätze
+
+Das Taggeld beträgt:
+a) Fr. 180.–;
+b) Fr. 360.–, wenn die Tätigkeit als Expertin oder Experte oder Kommissionsmitglied zu einem Verdienstausfall führt.
+1
+
+Taggelder werden wie folgt vergütet:
+a) ein halbes Taggeld für einen Zeitaufwand bis zu fünf Stunden;
+b) ein ganzes Taggeld für einen Zeitaufwand von mehr als fünf Stunden.
+2
+
+Für die Tätigkeit als Chefexpertin oder Chefexperte sowie als Präsidentin oder
+Präsident einer Kommission werden folgende Zuschläge ausgerichtet:
+a) Fr. 30.– bei einem Zeitaufwand bis zu fünf Stunden;
+b) Fr. 60.– bei einem Zeitaufwand von mehr als fünf Stunden.
+3
+
+13
+
 14
+
+sGS 145.1.
 
 231.11
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 11, Abs. 2
+Gliederungstitel 6.
+Art. 54
+Art. 55
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2020-027
+2021-079
+2021-079
+2021-079
+2021-079
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 28.04.2020
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+
+Vollzugsbeginn
 01.06.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+
+Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2020-027
+2021-079
+2021-079
+2021-079
+2021-079
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 28.04.2020
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+
+Vollzugsbeginn
 01.06.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+
+Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2020-027
+Art. 11, Abs. 2
+Gliederungstitel 6.
+Art. 54
+Art. 55
 
 15
