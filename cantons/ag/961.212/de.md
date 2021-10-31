@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.212/versions/3010/show_as_json"
+version: "2021-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.212/versions/3082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19
 
 (SonderV 20-2)
 
-Vom 15.04.2020 (Stand 01.07.2021)
+Vom 15.04.2020 (Stand 01.11.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -172,7 +172,7 @@ beschliesst:
 
 ###### § 7f \* Unternehmen mit klar abgrenzbaren Tätigkeitsbereichen
 
-<sup>1</sup> Die Berücksichtigung einer Spartenrechnung gemäss Art. 2a Covid-19-Härtefallverordnung kann für die Härtefallmassnahmen gemäss den §§ 7d und 7f beantragt werden. Voraussetzung ist ein Gesamtumsatz im Durchschnitt der Jahre 2018 und 2019 von mindestens Fr. 200'000.–. \*
+<sup>1</sup> Die Berücksichtigung einer Spartenrechnung gemäss Art. 2a Covid-19-Härtefallverordnung kann für die Härtefallmassnahmen gemäss den §§ 7d und 7e beantragt werden. Voraussetzung ist ein Gesamtumsatz im Durchschnitt der Jahre 2018 und 2019 von mindestens Fr. 200'000.–. \*
 
 <sup>2</sup> Der Nachweis der Spartenrechnung ist mittels den Jahresabschlüssen oder der spartenweise geführten Buchhaltung der Jahre 2018 bis 2020 zu erbringen.
 
@@ -190,6 +190,13 @@ beschliesst:
 <sup>1</sup> Unternehmen, die im Jahr 2021 einen steuerbaren Jahresgewinn gemäss den Artikeln 58–67 des Bundesgesetzes über die direkte Bundessteuer (DBG) vom 14. Dezember 1990[^5] erzielen, haben diesen an den Kanton weiterzuleiten; dies aber höchstens im Umfang des erhaltenen Beitrags.
 
 <sup>2</sup> Für die Berechnung der Gewinnbeteiligung massgeblich ist der steuerbare Jahresgewinn 2021 vor Verlustrechnung gemäss den Artikeln 58–67 DBG. Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.
+
+###### § 7i \* Verwendung der Zusatzbeiträge des Bundes (Bundesratsreserve)
+
+<sup>1</sup> Die Bundesratsreserve gemäss Art. 15 Covid-19-Härtefallverordnung wird wie folgt verwendet:
+
+- a) Bereich Kultur und Sport: Hat ein Unternehmen bereits eine branchenspezifische Covid-19-Finanzhilfe in den Bereichen Kultur oder Sport erhalten, und ist diese geringer ausgefallen als eine Härtefallhilfe gemäss Covid-19-Härtefallverordnung, wird der Differenzbetrag ausbezahlt.
+- b) Unternehmen mit einem Umsatzrückgang von mehr als 70 %: Hat ein Unternehmen im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 einen Umsatzrückgang von mehr als 70 % erlitten, wird der Differenzbetrag zwischen den ungedeckten Fixkosten aufgrund des Umsatzrückgangs und dem aufgrund der Obergrenze von Art. 8a Abs. 2 beziehungsweise 8c Abs. 2 lit. a Covid-19-Härtefallverordnung tatsächlich ausbezahlten, tieferen Unterstützungsbeitrags ausbezahlt.
 
 ## 2.5 Vollzug
 
@@ -449,6 +456,8 @@ Trivigno
 | 30.06.2021 | 01.07.2021 | § 7f Abs. 1 | geändert | 2021/08-02 |
 | 30.06.2021 | 01.07.2021 | § 7f Abs. 3 | eingefügt | 2021/08-02 |
 | 30.06.2021 | 01.07.2021 | § 7h | eingefügt | 2021/08-02 |
+| 27.10.2021 | 01.11.2021 | § 7f Abs. 1 | geändert | 2021/13-01 |
+| 27.10.2021 | 01.11.2021 | § 7i | eingefügt | 2021/13-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -548,9 +557,11 @@ Trivigno
 | § 7e Abs. 3 | 30.06.2021 | 01.07.2021 | eingefügt | 2021/08-02 |
 | § 7f | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7f Abs. 1 | 30.06.2021 | 01.07.2021 | geändert | 2021/08-02 |
+| § 7f Abs. 1 | 27.10.2021 | 01.11.2021 | geändert | 2021/13-01 |
 | § 7f Abs. 3 | 30.06.2021 | 01.07.2021 | eingefügt | 2021/08-02 |
 | § 7g | 28.04.2021 | 01.05.2021 | eingefügt | 2021/05-01 |
 | § 7h | 30.06.2021 | 01.07.2021 | eingefügt | 2021/08-02 |
+| § 7i | 27.10.2021 | 01.11.2021 | eingefügt | 2021/13-01 |
 | § 8 Abs. 1 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | § 8 Abs. 1 | 20.01.2021 | 14.01.2021 | geändert | AGS 2021/01-01 |
 | § 8 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | AGS 2021/03-01 |
