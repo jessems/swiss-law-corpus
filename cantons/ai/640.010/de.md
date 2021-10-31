@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192507/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Steuerverordnung
 (StV)
-vom 20. November 2000 (Stand 1. Januar 2021)
+vom 20. November 2000 (Stand 1. November 2021)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 185 des Steuergesetzes vom 25. April 1999 (StG), *
 beschliesst:
@@ -673,8 +673,7 @@ Art. 45
 
 Steuererhebung (Art. 116 und 158 Abs. 2 StG)
 
-Die Rechnung des Grundbuchamtes gilt als Veranlagungsverfügung im
-Sinne von Art. 127 StG.
+Die Rechnung der für das Grundbuch zuständigen Stelle gilt als Veranlagungsverfügung im Sinne von Art. 127 StG. *
 1
 
 Die Steuerpflicht obliegt ausschliesslich dem Erwerber des Grundstücks,
@@ -838,16 +837,15 @@ Art. 56
 
 Gesetzliches Pfandrecht (Art. 166 StG)
 
-Die Grundbuchämter melden der kantonalen Steuerverwaltung vor dem
-Eintrag ins Grundbuch den mutmasslichen Versäusserungserlös. Gestützt
-darauf stellt diese den provisorischen Grundstückgewinnsteuerbetrag als
-Depot in Rechnung. *
+Die für das Grundbuch zuständigen Stellen melden der kantonalen Steuerverwaltung vor dem Eintrag ins Grundbuch den mutmasslichen Veräusserungserlös. Gestützt darauf stellt diese den provisorischen Grundstückgewinnsteuerbetrag als Depot in Rechnung. *
 1
 
-Die Grundbuchämter machen die Vertragsparteien ausdrücklich auf das
-Bestehen und die Tragweite des gesetzlichen Pfandrechtes für die Liegenschafts- und Grundstückgewinnsteuern aufmerksam. Sie erwähnen insbesondere, dass das Grundstück des Erwerbers allenfalls für sämtliche noch
-nicht beglichene Forderungen haftet und dass der Erwerber bei der Steuerbehörde schriftlich Auskunft über noch nicht bezahlte Grundsteuern verlangen kann. Die Tatsache, dass die Hinweise erfolgt sind, ist in der Urkunde
-festzuhalten.
+Die für das Grundbuch zuständigen Stellen machen die Vertragsparteien
+ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Pfandrechtes für die Liegenschafts- und Grundstückgewinnsteuern aufmerksam.
+Sie erwähnen insbesondere, dass das Grundstück des Erwerbers allenfalls
+für sämtliche noch nicht beglichene Forderungen haftet und dass der Erwerber bei der Steuerbehörde schriftlich Auskunft über noch nicht bezahlte
+Grundsteuern verlangen kann. Die Tatsache, dass die Hinweise erfolgt sind,
+ist in der Urkunde festzuhalten. *
 2
 
 16
@@ -1314,6 +1312,36 @@ geändert
 
 2020-42
 
+25.10.2021
+
+01.11.2021
+
+Art. 45 Abs. 1
+
+geändert
+
+2021-35
+
+25.10.2021
+
+01.11.2021
+
+Art. 56 Abs. 1
+
+geändert
+
+2021-35
+
+25.10.2021
+
+01.11.2021
+
+Art. 56 Abs. 2
+
+geändert
+
+2021-35
+
 20
 
 640.010
@@ -1591,6 +1619,16 @@ geändert
 
 -
 
+Art. 45 Abs. 1
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
+
 Art. 46
 
 26.06.2006
@@ -1631,16 +1669,6 @@ geändert
 
 2020-42
 
-Art. 56 Abs. 1
-
-26.06.2006
-
-01.01.2007
-
-geändert
-
--
-
 21
 
 640.010
@@ -1656,6 +1684,36 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 56 Abs. 1
+
+26.06.2006
+
+01.01.2007
+
+geändert
+
+-
+
+Art. 56 Abs. 1
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
+
+Art. 56 Abs. 2
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
 
 Art. 58bis
 
