@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/81182/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. Januar 2018)
+Vom 10. März 2010 (Stand 1. November 2021)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
@@ -30,6 +30,7 @@ Jugendstrafprozessordnung
 1.1. Gegenstand
 § 1
 Gegenstand
+1
 Dieses Gesetz enthält die Ausführungsbestimmungen zur Schweizerischen
 Strafprozessordnung (StPO)3) und zur Schweizerischen Jugendstrafprozessordnung (JStPO)4).
 2
@@ -39,7 +40,6 @@ Entschädigungen sowie zur Vollstreckung von Urteilen. Vorbehalten bleiben die B
 Der Bestand, die Organisation und die Befugnisse der Gerichtsbehörden
 sowie der Staatsanwaltschaft und Jugendanwaltschaft sind im Gesetz über
 die Gerichtsorganisation (GO)5) geregelt.
-1
 
 1)
 2)
@@ -69,6 +69,7 @@ Kantons und der Gemeinden Anwendung.
 1.2. Strafbehörden
 § 3
 Strafverfolgungsbehörden (Art. 12 StPO)
+1
 Strafverfolgungsbehörden sind:
 a)
 die Kantonspolizei, die anderen Polizeiorgane des Kantons und der
@@ -85,24 +86,21 @@ gesetzlichen Befugnisse die kantonalen und kommunalen Verwaltungsbehörden und a
 e)*
 die Vollzugsorgane der Lebensmittelkontrolle.
 
-1
-
 1.3. Nationale und internationale Rechtshilfe
 § 4
 Nationale Rechtshilfe (Art. 43-53 StPO)
+1
 Die Strafbehörden können anderen Kantonen auch in Strafsachen des
 kantonalen Rechts Rechtshilfe gewähren.
 2
 Die nationale Rechtshilfe für den Bund, andere Kantone sowie Gemeindebehörden wird im Vorverfahren von der Staatsanwaltschaft, bei jugendlichen beschuldigten Personen von der Jugendanwaltschaft sowie im Gerichtsverfahren vom zuständigen Gericht geleistet.
-1
-
 § 5
 Internationale Rechtshilfe (Art. 54 und 55 StPO)
 Ist die Staatsanwaltschaft mit einem Fall von internationaler Rechtshilfe
 befasst, so ist der Oberstaatsanwalt oder die Oberstaatsanwältin zuständig.
 2
-Vorbehalten bleiben die Zuständigkeiten der Jugendanwaltschaft, des
-Departements des Innern als Strafvollzugsbehörde sowie der Kantonspolizei im direkten polizeilichen Rechtshilfeverkehr.
+Vorbehalten bleiben die Zuständigkeiten der Jugendanwaltschaft, der
+zuständigen Stelle Departements des Innern als Strafvollzugsbehörde sowie der Kantonspolizei im direkten polizeilichen Rechtshilfeverkehr.*
 1
 
 § 6
@@ -129,11 +127,9 @@ Gegen solche Entscheide ist die Beschwerde zulässig.
 1.4. Allgemeine Verfahrensvorschriften
 § 7
 Ausstandsentscheide (Art. 59 StPO)
+1
 Ausstandsgesuche gegen Angehörige des Polizeikorps behandelt der
 Oberstaatsanwalt oder die Oberstaatsanwältin nach Anhörung des Polizeikommandos.
-
-1
-
 § 8
 Protokollführung (Art. 76 StPO)
 Die Protokollführung erfolgt bei den Strafbehörden in der Regel unter
@@ -185,6 +181,9 @@ Die Strafbehörden informieren die zuständige Kontrollbehörde
 über Urteile betreffend Widerhandlungen gegen das Bundesgesetz über
 Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom
 20. Juni 20141) oder die dazugehörigen Ausführungserlasse.*
+1sexies
+Die Strafbehörden informieren die Kantonspolizei und die Bewährungshilfe über Anordnungen betreffend Lernprogramme gegen Gewalt
+gemäss Artikel 55a Absatz 2 StGB2).*
 2
 Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen
 Erlassen.
@@ -195,7 +194,7 @@ Erlassen.
 Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht
 1
 Die Orientierung der Öffentlichkeit über Strafverfahren nach Bundesrecht richtet sich nach Artikel 74 der Schweizerischen Strafprozessordnung
-(Strafprozessordnung, StPO) vom 5. Oktober 20072).
+(Strafprozessordnung, StPO) vom 5. Oktober 20073).
 § 9ter*
 
 Orientierung der Öffentlichkeit über Verfahren nach kantonalem
@@ -218,27 +217,30 @@ Mariä Himmelfahrt, Allerheiligen, der 25. und der 26. Dezember.
 1
 
 § 11
-Datenbearbeitung gemäss ViCLAS-Konkordat3)
+Datenbearbeitung gemäss ViCLAS-Konkordat4)
 Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche
 in der Strafsache als letzte Instanz entschieden hat.
 
 1
 
-1.5. Beweise
-§ 12*
 1)
 2)
 3)
+4)
 
 4
 
-…
-
 SR 817.0.
+SR 311.0.
 SR 312.0.
 BGS 511.515.
 
 321.3
+1.5. Beweise
+§ 12*
+
+…
+
 § 13
 Ständig bestellte amtliche Sachverständige (Art. 183 Abs. 2 StPO)
 1
@@ -251,14 +253,14 @@ Toxikologie etc.): der Kantonsarzt oder die Kantonsärztin, die
 Amteiärzte und Amteiärztinnen sowie die wissenschaftlichen Mitarbeitenden der Institute für Rechtsmedizin;
 b)*
 für die Beurteilung der Hafterstehungsfähigkeit: der Gefängnisarzt
-oder die Gefängnisärztin sowie die Ärzteschaft der Psychiatrischen
-Dienste des Kantons Solothurn;
+oder die Gefängnisärztin sowie die Ärzte und Ärztinnen der Solothurner Spitäler AG;
 c)*
 für die Beurteilung von Motorfahrzeugen (inkl. Zubehör): die technischen Verkehrsexperten und Verkehrsexpertinnen der Motorfahrzeugkontrolle Solothurn.
 
 1.6. Zwangsmassnahmen
 § 14
 Anordnung (Art. 198 StPO)
+1
 Die Anordnung von Zwangsmassnahmen obliegt den Staatsanwälten
 oder Staatsanwältinnen, den Jugendanwälten oder Jugendanwältinnen,
 den Gerichten und im Rahmen der gesetzlichen Befugnisse deren Verfahrensleitung.
@@ -268,9 +270,6 @@ Mitarbeitende der Staatsanwaltschaft, der Jugendanwaltschaft und der
 Gerichte ergehen.
 3
 Vorbehalten bleiben die gesetzlichen Zuständigkeiten der Polizei.
-
-1
-
 § 15
 Belohnungen (Art. 211 StPO)
 1
@@ -319,6 +318,7 @@ Ermittlerinnen und Ermittlern regeln. Er kann dabei zum Schutz der verdeckten Er
 1.7. Vorverfahren
 § 20
 Anzeigepflichten und -rechte (Art. 253 und 302 StPO)
+1
 Die Behörden und Angestellten des Kantons und der Gemeinden sind zur
 Mitteilung an die Staatsanwaltschaft berechtigt, aber nicht verpflichtet,
 wenn ihnen in ihrer amtlichen Tätigkeit konkrete Verdachtsgründe für ein
@@ -329,8 +329,6 @@ Die Anzeigepflicht von Gesundheitsfachpersonen, insbesondere bei aussergewöhnli
 3
 Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen
 von der Anzeigepflicht für Behörden, Angestellte und Private gemäss anderen Erlassen.
-1
-
 § 21
 
 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei
@@ -389,8 +387,8 @@ Bundesgericht befugt.*
 1.10. Kosten
 § 25
 Gebührentarif, Kosten (Art. 424 StPO)
-Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif1), soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
 1
+Die Erhebung der Verfahrenskosten richtet sich nach dem Gebührentarif1), soweit die Schweizerische Strafprozessordnung keine Regelung enthält.
 
 1)
 
@@ -399,19 +397,25 @@ BGS 615.11.
 7
 
 321.3
+Die Übernahme der Kosten für den Besuch von Lernprogrammen gegen
+Gewalt gemäss Artikel 55a Absatz 2 StGB1) richtet sich nach Artikel 426 StPO2).*
+
+2
+
 § 26
 Entschädigung von Privatpersonen
 Der Staat kann Schäden vergüten, die Privatpersonen erleiden, die eine
 verdächtige Person verfolgen oder festnehmen.
+
 1
 
 1.11. Vollstreckung der Strafentscheide
 § 27
 Freiheitsstrafen und Massnahmen (Art. 439 StPO)*
 1
-Für den Vollzug von Freiheitsstrafen und von Massnahmen ist bei Erwachsenen das Departement des Innern zuständig.*
+Für den Vollzug von Freiheitsstrafen und von Massnahmen ist bei Erwachsenen die zuständige Stelle des Departements des Innern zuständig.*
 2
-Der Vollzug richtet sich nach dem Justizvollzugsgesetz1).*
+Der Vollzug richtet sich nach dem Justizvollzugsgesetz3).*
 3
 Die zuständige Stelle des Departements trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einer anderen Behörde
 vorbehalten werden.
@@ -430,9 +434,21 @@ Verwertung von Gegenständen und Vermögenswerten
 Der Regierungsrat erlässt eine Verordnung über die Aufbewahrung, Vernichtung und Verwertung eingezogener Gegenstände und Vermögenswerte.
 § 30
 Amtliche Bekanntmachungen (Art. 444 StPO)
-1
 Amtliche Bekanntmachungen werden durch die Strafbehörde vorgenommen, deren Entscheid Anlass zur Bekanntmachung gab.
 
+1
+
+1)
+2)
+3)
+
+8
+
+SR 311.0.
+SR 312.0.
+BGS 331.11.
+
+321.3
 1.12. Besondere Ausführungsbestimmungen zur
 Schweizerischen Jugendstrafprozessordnung
 1.12.1. Zuständigkeitskonflikte
@@ -443,22 +459,15 @@ Konflikte zwischen der Staatsanwaltschaft und der Jugendanwaltschaft
 betreffend die innerkantonale Zuständigkeit und die Trennung von Verfahren (Art. 11 JStPO) entscheidet die Beschwerdekammer.
 2
 Sie entscheidet auch Zuständigkeitskonflikte zwischen der Jugendanwaltschaft und der Kindesschutzbehörde.*
-
-1)
-
-8
-
-BGS 331.11.
-
-321.3
 § 32
 Polizeiliche Erledigung
-1
 In den durch die Gesetzgebung des Bundes und des Kantons vorgesehenen Fällen ist die Polizei befugt, gegen Jugendliche selber eine Busse zu
 verhängen und einzuziehen.
 2
 Anerkennt der oder die betroffene Jugendliche die strafbare Handlung
 nicht oder ist er oder sie mit dem Ordnungsbussenverfahren nicht einverstanden, ist eine Anzeige an die Jugendanwaltschaft zu erstatten.
+1
+
 1.12.2. Verfahren
 § 33
 
@@ -490,9 +499,14 @@ Vollzug einer restlichen Freiheitsstrafe von über drei Monaten nach
 Abbruch der Unterbringung.
 3
 Das Jugendgericht führt in den Fällen von Absatz 2 eine Hauptverhandlung durch.
-4
-Ist der Jugendanwalt oder die Jugendanwältin zuständig, gelten die Verfahrensvorschriften des Strafbefehlsverfahrens sinngemäss.
 1
+
+9
+
+321.3
+Ist der Jugendanwalt oder die Jugendanwältin zuständig, gelten die Verfahrensvorschriften des Strafbefehlsverfahrens sinngemäss.
+
+4
 
 § 35
 Sicherung des Massnahmenvollzugs
@@ -505,9 +519,6 @@ Dauert die Haft länger als sieben Tage, so ist die Zustimmung der Haftrichterin
 1
 Das Jugendgericht ist zuständig für die Vollstreckbarerklärung von ausländischen Strafentscheiden. Gegen solche Entscheide ist die Beschwerde
 zulässig.
-9
-
-321.3
 1.12.4. Kosten
 § 36
 
@@ -532,6 +543,7 @@ Kostenbeteiligung der oder des Jugendlichen und der Eltern.
 2. Begnadigung
 § 38
 Begnadigungsbehörde
+1
 Durch Begnadigung können alle durch rechtskräftiges Urteil auferlegten
 Strafen ganz oder teilweise erlassen oder Strafen in mildere Strafarten
 umgewandelt werden.*
@@ -542,10 +554,12 @@ dem Kantonsrat gegen Urteile, durch die eine zwei Jahre übersteigende Freiheits
 b)
 dem Regierungsrat in allen übrigen Fällen.
 
-1
+10
 
+321.3
 § 39
 Legitimation
+1
 Das Begnadigungsgesuch kann von der verurteilten Person, von ihrer
 gesetzlichen Vertretung und, mit Einwilligung der verurteilten Person, von
 ihrer Verteidigung, ihrem Ehegatten, ihrer Ehegattin, ihrem eingetragenen
@@ -554,8 +568,6 @@ Partner oder ihrer eingetragenen Partnerin gestellt werden.
 Die Strafbehörde, welche das Strafurteil oder den Strafbefehl erlassen
 hat, kann ausnahmsweise die Begnadigung von sich aus empfehlen, wenn
 die aufgrund des Gesetzes ausgesprochene Strafe den Verurteilten besonderer Verhältnisse wegen aussergewöhnlich hart trifft.
-1
-
 § 40
 Gesuch
 Das Begnadigungsgesuch ist schriftlich dem Regierungsrat einzureichen.
@@ -568,12 +580,8 @@ Vorsteherin des zuständigen Departements anordnet. Vorbehalten bleibt
 der Rekurs an das kantonale Verwaltungsgericht.
 1
 
-10
-
-321.3
 § 41
 Verfahren und Entscheid
-1
 Der Regierungsrat lässt in allen Fällen die nötigen Erhebungen durchführen.
 2
 In den Fällen, die er nicht selber zu entscheiden hat, überweist er das
@@ -584,11 +592,13 @@ beziehen, der in einem Strafurteil getroffen wurde.
 4
 Im Übrigen regelt der Regierungsrat das Begnadigungsverfahren durch
 Verordnung.
+1
 
 3. Aufhebung von bisherigem Recht;
 Inkrafttreten
 § 42
 Aufhebung und Entfernung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
 a)
 Strafprozessordnung (StPO) vom 7. Juni 19701);
@@ -600,19 +610,11 @@ Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zus
 Folgender Erlass wird aus der Gesetzessammlung entfernt:
 a)
 Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 19923).
-
-1
-
 § 43
 Inkrafttreten
 Der Regierungsrat bestimmt das Inkrafttreten.
 
 1
-
-Dieser Beschluss unterliegt dem fakultativen Referendum.
-Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
-Inkrafttreten am 1. Januar 2011.
-Publiziert im Amtsblatt vom 5. November 2010.
 
 1)
 2)
@@ -623,6 +625,14 @@ GS 93, 120 (BGS 329.21).
 GS 93, 122 (BGS 329.22).
 
 11
+
+321.3
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
+Inkrafttreten am 1. Januar 2011.
+Publiziert im Amtsblatt vom 5. November 2010.
+
+12
 
 321.3
 * Änderungstabelle - Nach Beschluss
@@ -706,14 +716,27 @@ Element
 
 05.07.2017
 05.07.2017
+04.11.2020
+04.11.2020
+04.11.2020
+04.11.2020
+04.11.2020
 
 01.01.2018
 01.01.2018
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 § 27 Abs. 1
 § 38 Abs. 1
-
-12
+§ 5 Abs. 2
+§ 9 Abs. 1sexies
+§ 13 Abs. 1, b)
+§ 25 Abs. 2
+§ 27 Abs. 1
 
 Änderung
 eingefügt
@@ -763,24 +786,40 @@ GS 2017, 26
 GS 2017, 26
 GS 2017, 26
 
-Sachüberschrift GS 2017, 36
+Sachüberschrift
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+
 GS 2017, 36
-geändert
 GS 2017, 36
+GS 2017, 36
+GS 2020, 73
+GS 2020, 73
+GS 2020, 73
+GS 2020, 73
+GS 2020, 73
+
+13
 
 321.3
 * Änderungstabelle - Nach Artikel
 Element
 § 3 Abs. 1, d)
 § 3 Abs. 1, e)
+§ 5 Abs. 2
 § 6bis
 § 9 Abs. 1bis
 § 9 Abs. 1ter
 § 9 Abs. 1quater
 § 9 Abs.
 1quinquies
+§ 9 Abs. 1sexies
 § 9bis
 § 9ter
 § 10bis
@@ -788,16 +827,19 @@ Element
 § 13 Abs. 1
 § 13 Abs. 1, a)
 § 13 Abs. 1, b)
+§ 13 Abs. 1, b)
 § 13 Abs. 1, c)
 § 17 Abs. 1
 § 21 Abs. 1
 § 24 Abs. 3
 § 24 Abs. 4
+§ 25 Abs. 2
 § 27
 
 Beschluss
 17.05.2017
 17.05.2017
+04.11.2020
 12.11.2014
 09.11.2011
 09.11.2011
@@ -807,6 +849,7 @@ Beschluss
 Inkrafttreten
 01.10.2017
 01.10.2017
+01.11.2021
 01.03.2015
 01.03.2012
 01.03.2012
@@ -816,6 +859,7 @@ Inkrafttreten
 Änderung
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -825,12 +869,14 @@ eingefügt
 GS Fundstelle
 GS 2017, 26
 GS 2017, 26
+GS 2020, 73
 GS 2014, 63
 GS 2011, 28
 GS 2011, 28
 GS 2011, 28
 GS 2017, 26
 
+04.11.2020
 11.03.2012
 11.03.2012
 12.11.2014
@@ -838,13 +884,16 @@ GS 2017, 26
 12.11.2014
 12.11.2014
 12.11.2014
+04.11.2020
 12.11.2014
 13.11.2013
 25.01.2012
 12.11.2014
 12.11.2014
+04.11.2020
 05.07.2017
 
+01.11.2021
 01.07.2012
 01.07.2012
 01.03.2015
@@ -852,13 +901,16 @@ GS 2017, 26
 01.03.2015
 01.03.2015
 01.03.2015
+01.11.2021
 01.03.2015
 01.07.2014
 01.01.2013
 01.03.2015
 01.03.2015
+01.11.2021
 01.01.2018
 
+GS 2020, 73
 GS 2012, 16
 GS 2012, 16
 GS 2014, 63
@@ -866,13 +918,16 @@ GS 2015, 60
 GS 2014, 63
 GS 2014, 63
 GS 2014, 63
+GS 2020, 73
 GS 2014, 63
 GS 2013, 49
 GS 2012, 8
 GS 2014, 63
 GS 2014, 63
+GS 2020, 73
 GS 2017, 36
 
+§ 27 Abs. 1
 § 27 Abs. 1
 § 27 Abs. 2
 § 31 Abs. 2
@@ -880,12 +935,14 @@ GS 2017, 36
 § 38 Abs. 1
 
 05.07.2017
+04.11.2020
 13.11.2013
 25.01.2012
 12.11.2014
 05.07.2017
 
 01.01.2018
+01.11.2021
 01.07.2014
 01.01.2013
 01.03.2015
@@ -894,27 +951,32 @@ GS 2017, 36
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 Sachüberschrift
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 
+14
+
 GS 2017, 36
+GS 2020, 73
 GS 2013, 49
 GS 2012, 8
 GS 2014, 63
 GS 2017, 36
-
-13
