@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191694/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/211650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Verordnung über die Liste der Pflegeheime des Kantons
 Freiburg
-vom 30.01.2018 (Fassung in Kraft getreten am 01.11.2020)
+vom 30.01.2018 (Fassung in Kraft getreten am 01.11.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
@@ -191,7 +191,7 @@ d)
 2.
 Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
 3.
-Home médicalisé Saint-François, 1784 Courtepin: 44 Betten;
+Home médicalisé Saint-François, 1784 Courtepin: 45 Betten;
 4.
 Home du Vully, 1786 Sugiez: 36 Betten;
 5.
@@ -234,12 +234,11 @@ Art. 6
 Pflegeheime des Broyebezirks
 1
 Liste der Pflegeheime des Broyebezirks:
-a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
+a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte:
 1.
-EMS Les Grèves du Lac, 1544 Gletterens: 36 Betten;
+EMS Les Grèves du Lac, 1544 Gletterens: 37 Betten;
 2.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 Betten.
-b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 173 Betten.
 
 4
 
@@ -247,10 +246,17 @@ b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
 
 Liste der Pflegeheime – V
 
+b)
+
 c)
 
 d)
 
+OKP-Pflegeheimbetten für Langzeitaufenthalte:
+1.
+EMS Les Grèves du Lac, 1544 Gletterens: 3 Betten;
+2.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 4 Betten.
 Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 Betten.
@@ -284,25 +290,33 @@ a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
 EMS Les Camélias, 1633 Marsens: 15 Betten.
 2.
-Pflegeheimabteilung HFR, 1681 Billens: 17 Betten.
+…
+3.
+EMS Les Grèves du Lac, 1544 Gletterens: 10 Betten.
 b) OKP-Pflegeheimbetten für Langzeitaufenthalte
 1.
 Institution de santé pour religieux de Fribourg, 1700 Freiburg: 70
 Betten.
+2.
+Pflegeheimabteilung HFR, 1752 Villars-sur-Glâne: 17 Betten.
 c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 La Famille au Jardin, 1717 St. Ursen: 2 Betten;
 2.
 EMS La Providence, 1700 Freiburg: 19 Betten.
-d) Betreuungsplätze im Tagesheim
-1.
-La Famille au Jardin, 1717 St. Ursen: 11 Plätze.
-
 5
 
 834.2.41
 
 Liste der Pflegeheime – V
+
+3.
+d)
+
+Pflegeheimabteilung HFR, Palliativhospiz, 1752 Villars-sur-Glâne: 6 Betten.
+Betreuungsplätze im Tagesheim
+1.
+La Famille au Jardin, 1717 St. Ursen: 11 Plätze.
 
 Art. 9
 Aufhebung bisherigen Rechts
@@ -347,6 +361,17 @@ Beschluss
 12.10.2020
 12.10.2020
 12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 
 Berührtes Element
 Erlass
@@ -372,6 +397,17 @@ Art. 3 Abs. 1, c), 2.
 Art. 4 Abs. 1, a), 1.
 Art. 6 Abs. 1, a), 1.
 Art. 8 Abs. 1, a), 2.
+Art. 4 Abs. 1, a), 3.
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 2.
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, b), 1.
+Art. 6 Abs. 1, b), 2.
+Art. 8 Abs. 1, a), 2.
+Art. 8 Abs. 1, a), 3.
+Art. 8 Abs. 1, b), 2.
+Art. 8 Abs. 1, c), 3.
 
 Änderungstyp
 Grunderlass
@@ -397,6 +433,17 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2018
@@ -422,6 +469,17 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Quelle (ASF seit 2002)
 2018_007
@@ -447,6 +505,17 @@ Quelle (ASF seit 2002)
 2020_131
 2020_131
 2020_131
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
 
 Inkrafttreten
 01.01.2018
@@ -458,17 +527,6 @@ Inkrafttreten
 01.01.2019
 01.11.2020
 01.01.2019
-01.01.2019
-01.11.2020
-01.11.2020
-01.11.2020
-16.03.2020
-01.11.2020
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 Quelle (ASF seit 2002)
 2018_007
@@ -479,17 +537,6 @@ Quelle (ASF seit 2002)
 2019_011
 2019_011
 2020_131
-2019_011
-2019_011
-2020_131
-2020_131
-2020_131
-2020_027
-2020_131
-2019_011
-2019_011
-2019_011
-2019_011
 2019_011
 
 Änderungstabelle – Nach Artikel
@@ -503,17 +550,6 @@ Art. 1 Abs. 1, a), 10.
 Art. 1 Abs. 1, b), 1.
 Art. 1 Abs. 1, c), 1.
 Art. 2 Abs. 1, b)
-Art. 2 Abs. 1, b), 1.
-Art. 3 Abs. 1, a), 7.
-Art. 3 Abs. 1, a), 9.
-Art. 3 Abs. 1, c), 2.
-Art. 4 Abs. 1, a), 1.
-Art. 4 Abs. 1, a), 1.
-Art. 4 Abs. 1, a), 4.
-Art. 4 Abs. 1, a), 5.
-Art. 4 Abs. 1, b), 1.
-Art. 4 Abs. 1, b), 2.
-Art. 5 Abs. 1, b)
 
 Änderungstyp
 Grunderlass
@@ -524,17 +560,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 
 Beschluss
@@ -547,17 +572,6 @@ Beschluss
 12.02.2019
 12.10.2020
 12.02.2019
-12.02.2019
-12.10.2020
-12.10.2020
-12.10.2020
-13.03.2020
-12.10.2020
-12.02.2019
-12.02.2019
-12.02.2019
-12.02.2019
-12.02.2019
 
 7
 
@@ -565,19 +579,85 @@ Beschluss
 
 Liste der Pflegeheime – V
 Berührtes Element
+Art. 2 Abs. 1, b), 1.
+Art. 3 Abs. 1, a), 7.
+Art. 3 Abs. 1, a), 9.
+Art. 3 Abs. 1, c), 2.
+Art. 4 Abs. 1, a), 1.
+Art. 4 Abs. 1, a), 1.
+Art. 4 Abs. 1, a), 3.
+Art. 4 Abs. 1, a), 4.
+Art. 4 Abs. 1, a), 5.
+Art. 4 Abs. 1, b), 1.
+Art. 4 Abs. 1, b), 2.
+Art. 5 Abs. 1, b)
 Art. 5 Abs. 1, b), 1.
+Art. 6 Abs. 1, a)
 Art. 6 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 2.
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, b), 1.
+Art. 6 Abs. 1, b), 2.
 Art. 8 Abs. 1, a), 2.
+Art. 8 Abs. 1, a), 2.
+Art. 8 Abs. 1, a), 3.
+Art. 8 Abs. 1, b), 2.
+Art. 8 Abs. 1, c), 3.
 
 Änderungstyp
 eingefügt
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 
 Beschluss
 12.02.2019
 12.10.2020
 12.10.2020
+12.10.2020
+13.03.2020
+12.10.2020
+21.12.2021
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+21.12.2021
+12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 
 8
 
@@ -585,8 +665,52 @@ Inkrafttreten
 01.01.2019
 01.11.2020
 01.11.2020
+01.11.2020
+16.03.2020
+01.11.2020
+01.11.2021
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.11.2021
+01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Quelle (ASF seit 2002)
 2019_011
 2020_131
 2020_131
+2020_131
+2020_027
+2020_131
+2021_188
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2021_188
+2020_131
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2020_131
+2021_188
+2021_188
+2021_188
+2021_188

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191694/fr"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/211650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Ordonnance fixant la liste des établissements médico-sociaux
 du canton de Fribourg
-du 30.01.2018 (version entrée en vigueur le 01.11.2020)
+du 30.01.2018 (version entrée en vigueur le 01.11.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie;
@@ -192,7 +192,7 @@ d)
 2.
 Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
 3.
-Home médicalisé Saint-François, 1784 Courtepin: 44 lits;
+Home médicalisé Saint-François, 1784 Courtepin: 45 lits;
 4.
 Home du Vully, 1786 Sugiez: 36 lits;
 5.
@@ -237,19 +237,26 @@ Etablissements du district de la Broye
 La liste des établissements médico-sociaux du district de la Broye est la suivante:
 a) Lits EMS long séjour reconnus
 1.
-EMS Les Grèves du Lac, 1544 Gletterens: 36 lits;
+EMS Les Grèves du Lac, 1544 Gletterens: 37 lits;
 2.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 lits.
-b) Lits EMS long séjour AOS: Aucun lit.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 173 lits.
+
 4
 
 834.2.41
 
 Liste des établissements médico-sociaux – O
 
+b)
+
 c)
 d)
 
+Lits EMS long séjour AOS
+1.
+EMS Les Grèves du Lac, 1544 Gletterens: 3 lits;
+2.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 4 lits.
 Lits EMS court séjour reconnus
 1.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 lits.
@@ -284,25 +291,34 @@ a) Lits EMS long séjour reconnus
 1.
 EMS Les Camélias, 1633 Marsens: 15 lits.
 2.
-Unité EMS HFR, 1681 Billens: 17 lits.
+…
+3.
+EMS Les Grèves du Lac, 1544 Gletterens: 10 lits.
 b) Lits EMS long séjour AOS
 1.
 Institution de santé pour religieux de Fribourg, 1700 Fribourg: 70
 lits.
+2.
+Lits EMS HFR, 1752 Villars-sur-Glâne: 17 lits.
 c) Lits EMS court séjour reconnus
 1.
 La Famille au Jardin, 1717 St. Ursen: 2 lits;
-2.
-EMS La Providence, 1700 Fribourg: 19 lits.
-d) Places en foyer de jour
-1.
-La Famille au Jardin, 1717 St. Ursen: 11 places.
-
 5
 
 834.2.41
 
 Liste des établissements médico-sociaux – O
+
+2.
+3.
+d)
+
+EMS La Providence, 1700 Fribourg: 19 lits.
+Lits EMS HFR, Résidence palliative, 1752 Villars-sur-Glâne: 6
+lits.
+Places en foyer de jour
+1.
+La Famille au Jardin, 1717 St. Ursen: 11 places.
 
 Art. 9
 Abrogation
@@ -350,6 +366,17 @@ Elément touché
 12.10.2020
 12.10.2020
 12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 
 Acte
 Art. 1 al. 1, a), 7.
@@ -374,6 +401,17 @@ Art. 3 al. 1, c), 2.
 Art. 4 al. 1, a), 1.
 Art. 6 al. 1, a), 1.
 Art. 8 al. 1, a), 2.
+Art. 4 al. 1, a), 3.
+Art. 6 al. 1, a)
+Art. 6 al. 1, a), 1.
+Art. 6 al. 1, a), 2.
+Art. 6 al. 1, b)
+Art. 6 al. 1, b), 1.
+Art. 6 al. 1, b), 2.
+Art. 8 al. 1, a), 2.
+Art. 8 al. 1, a), 3.
+Art. 8 al. 1, b), 2.
+Art. 8 al. 1, c), 3.
 
 Type de
 modification
@@ -400,6 +438,17 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -426,6 +475,17 @@ vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Source (ROF depuis 2002)
 
@@ -434,17 +494,6 @@ vigueur
 01.01.2018
 01.11.2020
 01.11.2020
-01.11.2020
-01.01.2019
-01.01.2019
-01.01.2019
-01.11.2020
-01.01.2019
-01.01.2019
-01.11.2020
-01.11.2020
-01.11.2020
-16.03.2020
 01.11.2020
 01.01.2019
 01.01.2019
@@ -475,6 +524,17 @@ Source (ROF depuis 2002)
 2020_131
 2020_131
 2020_131
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
 
 Tableau des modifications – Par article
 Elément touché
@@ -485,17 +545,6 @@ Art. 1 al. 1, a), 5.
 Art. 1 al. 1, a), 7.
 Art. 1 al. 1, a), 10.
 Art. 1 al. 1, b), 1.
-Art. 1 al. 1, c), 1.
-Art. 2 al. 1, b)
-Art. 2 al. 1, b), 1.
-Art. 3 al. 1, a), 7.
-Art. 3 al. 1, a), 9.
-Art. 3 al. 1, c), 2.
-Art. 4 al. 1, a), 1.
-Art. 4 al. 1, a), 1.
-Art. 4 al. 1, a), 4.
-Art. 4 al. 1, a), 5.
-Art. 4 al. 1, b), 1.
 
 Type de
 modification
@@ -506,33 +555,11 @@ abrogé
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
 
 Adoption
 30.01.2018
 12.10.2020
 12.10.2020
-12.10.2020
-12.02.2019
-12.02.2019
-12.02.2019
-12.10.2020
-12.02.2019
-12.02.2019
-12.10.2020
-12.10.2020
-12.10.2020
-13.03.2020
 12.10.2020
 12.02.2019
 12.02.2019
@@ -547,6 +574,131 @@ Adoption
 2019_011
 2019_011
 2019_011
+
+834.2.41
+
+Liste des établissements médico-sociaux – O
+Elément touché
+Art. 1 al. 1, c), 1.
+Art. 2 al. 1, b)
+Art. 2 al. 1, b), 1.
+Art. 3 al. 1, a), 7.
+Art. 3 al. 1, a), 9.
+Art. 3 al. 1, c), 2.
+Art. 4 al. 1, a), 1.
+Art. 4 al. 1, a), 1.
+Art. 4 al. 1, a), 3.
+Art. 4 al. 1, a), 4.
+Art. 4 al. 1, a), 5.
+Art. 4 al. 1, b), 1.
+Art. 4 al. 1, b), 2.
+Art. 5 al. 1, b)
+Art. 5 al. 1, b), 1.
+Art. 6 al. 1, a)
+Art. 6 al. 1, a), 1.
+Art. 6 al. 1, a), 1.
+Art. 6 al. 1, a), 2.
+Art. 6 al. 1, b)
+Art. 6 al. 1, b), 1.
+Art. 6 al. 1, b), 2.
+Art. 8 al. 1, a), 2.
+Art. 8 al. 1, a), 2.
+Art. 8 al. 1, a), 3.
+Art. 8 al. 1, b), 2.
+Art. 8 al. 1, c), 3.
+
+Type de
+modification
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+
+Adoption
+12.10.2020
+12.02.2019
+12.02.2019
+12.10.2020
+12.10.2020
+12.10.2020
+13.03.2020
+12.10.2020
+21.12.2021
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+21.12.2021
+12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+12.10.2020
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+
+8
+
+Entrée en
+vigueur
+01.11.2020
+01.01.2019
+01.01.2019
+01.11.2020
+01.11.2020
+01.11.2020
+16.03.2020
+01.11.2020
+01.11.2021
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.11.2021
+01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+
+Source (ROF depuis 2002)
 2020_131
 2019_011
 2019_011
@@ -555,48 +707,22 @@ Adoption
 2020_131
 2020_027
 2020_131
+2021_188
 2019_011
 2019_011
 2019_011
-
-834.2.41
-
-Liste des établissements médico-sociaux – O
-Elément touché
-Art. 4 al. 1, b), 2.
-Art. 5 al. 1, b)
-Art. 5 al. 1, b), 1.
-Art. 6 al. 1, a), 1.
-Art. 8 al. 1, a), 2.
-
-Type de
-modification
-abrogé
-modifié
-introduit
-modifié
-introduit
-
-Adoption
-12.02.2019
-12.02.2019
-12.02.2019
-12.10.2020
-12.10.2020
-
-8
-
-Entrée en
-vigueur
-01.01.2019
-01.01.2019
-01.01.2019
-01.11.2020
-01.11.2020
-
-Source (ROF depuis 2002)
 2019_011
 2019_011
 2019_011
+2021_188
 2020_131
+2021_188
+2021_188
+2021_188
+2021_188
+2021_188
 2020_131
+2021_188
+2021_188
+2021_188
+2021_188
