@@ -1,23 +1,24 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.811"
-title: "Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193138/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "pdf"
 ---
 
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
+Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
 Studienordnung
-für die Bachelorstudiengänge Betriebsökonomie,
-International Management, Wirtschaftsinformatik
-und Wirtschaftsrecht an der Zürcher Hochschule
-für Angewandte Wissenschaften7
+für die Bachelorstudiengänge Angewandtes Recht,
+Betriebsökonomie, International Management,
+Wirtschaftsinformatik und Wirtschaftsrecht
+an der Zürcher Hochschule für Angewandte
+Wissenschaften16
 (vom 29. Januar 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
@@ -30,9 +31,10 @@ der ZHAW vom 29. Januar 2008 (RPO)3 die Bachelorstudiengänge des
 Departements Wirtschaft, Management und Recht.
 § 2. Einzelheiten zu den Studiengängen, insbesondere zu den an- Anhang
 gebotenen Vertiefungen, zur Studienform und den zu belegenden Modulen, werden in einem Anhang geregelt.
-§ 3.13 1 Die ZHAW bietet am Departement Wirtschaft, Manage- Studiengänge
-ment und Recht die Bachelorstudiengänge Betriebsökonomie, Inter- und
-national Management, Wirtschaftsinformatik und Wirtschaftsrecht an. Vertiefungen
+§ 3. 1 Die ZHAW bietet am Departement Wirtschaft, Manage- Studiengänge
+ment und Recht die Bachelorstudiengänge Angewandtes Recht, Be- und
+triebsökonomie, International Management, Wirtschaftsinformatik und Vertiefungen
+Wirtschaftsrecht an.16
 2 Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:
 a. Accounting, Controlling, Auditing,
 b. Banking and Finance,
@@ -41,13 +43,13 @@ d. General Management,
 e. Marketing,
 f. Risk and Insurance.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
 414.253.811
 
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
+Bachelorstudiengänge an der ZHAW
 
 3 Der Studiengang Wirtschaftsinformatik kann in den folgenden
 Vertiefungen durchgeführt werden:
@@ -97,7 +99,7 @@ Umfang
 
 2
 
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
+Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
@@ -133,31 +135,28 @@ nach ECTS-Credits gewichtet.
 bestanden sein müssen.
 3 Nicht bestandene Module der Modulgruppe des Hauptstudiums
 können nur nach Nichtbestehen des gesamten Hauptstudiums wiederholt werden.
-
-1. 1. 21 - 111
+§ 16. Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums Wechsel der
+richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Ba- Vertiefung
+chelor- und Masterstudiengänge an der ZHAW vom 29. Januar 20083.
+1. 1. 22 - 115
 
 3
 
 414.253.811
-
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
-
-Wechsel der
-Vertiefung
-
-§ 16. Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums
-richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 20083.
-
 Abschluss
 
+Bachelorstudiengänge an der ZHAW
+
 § 17. 1 Das Hauptstudium ist bestanden, wenn
-a. die Module gemäss Anhang absolviert sind,
-b. keine Modulnote 1 und keine Modulbewertung «nicht bestanden»
+die Module gemäss Anhang absolviert sind,
+keine Modulnote 1 und keine Modulbewertung «nicht bestanden»
 erzielt wurde,
 c. 480 ECTS-Notenpunkte erreicht wurden,
 d. höchstens 18 Minus-ECTS-Notenpunkte erreicht wurden,
 e.12 die nicht zur Modulgruppe gehörenden Module bestanden sind.
 2 Die Berechnung der ECTS-Notenpunkte und der Minus-ECTSNotenpunkte richtet sich nach § 13 Abs. 2 und 3.
+a.
+b.
 
 E. Prüfungen und andere Leistungsnachweise
 Expertinnen
@@ -184,9 +183,10 @@ Bestehensvoraussetzungen
 a. das Assessment und das Hauptstudium bestanden sind,
 b. die Bachelorarbeit bestanden ist.
 c. . . .14
+
 4
 
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
+Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
@@ -204,12 +204,13 @@ Wahlpflichtmodule überzählig sind.
 3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 § 23. Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
 geschlossen:
-a. Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in
+a.15 Bachelor of Science ZFH in Angewandtem Recht,
+b. Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in
 [Vertiefungsrichtung],
-b.6 Bachelor of Science ZFH in International Management,
-c.13 Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung
+c.6 Bachelor of Science ZFH in International Management,
+d.13 Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung
 in [Vertiefungsrichtung],
-d. Bachelor of Science ZFH in Wirtschaftsrecht.
+e. Bachelor of Science ZFH in Wirtschaftsrecht.
 
 G. Schlussbestimmungen
 § 24. 1 Diese Studienordnung tritt nach der Genehmigung durch Genehmigung
@@ -224,14 +225,13 @@ H. Übergangsbestimmungen
 § 26. 1 Studierende im Vollzeitstudium, die im Herbstsemester Studierende im
 2009/2010 das Assessment einmal nicht bestanden haben, wiederholen Assessment
 das Assessment nach dieser Studienordnung.
-
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 5
 
 414.253.811
 
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
+Bachelorstudiengänge an der ZHAW
 
 2 Studierende im Teilzeitstudium, die im Frühlingssemester 2010 das
 Assessment einmal nicht bestanden haben, wiederholen das Assessment nach dieser Studienordnung. Die Studien- und Prüfungsordnung
@@ -275,7 +275,7 @@ Allgemein
 unterstehen den nachfolgenden Übergangsbestimmungen.
 6
 
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
+Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
@@ -298,36 +298,31 @@ ment nach der Regelung gemäss der Änderung vom 20. August 2020.
 das Assessment nicht bestanden haben, wiederholen das Assessment
 in einer Vertiefung des Studiengangs Wirtschaftsinformatik.
 3 Der Anhang legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
-§ 36.12 1 Studierende im Vollzeitstudium, die ab dem Herbstsemes- Studierende im
-ter 2022/2023 mit dem Hauptstudium beginnen, wählen eine der Ver- Hauptstudium
-tiefungsrichtungen. Sie schliessen mit dem Titel «Bachelor of Science
-ZFH in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]»
-ab.
-2 Studierende im Teilzeitstudium, die ab Frühlingssemester 2022 mit
-dem Hauptstudium beginnen und die Vertiefung «Data Science» wählen, schliessen mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in Data Science» ab. Die übrigen Studierenden schliessen mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik» ab.
-3 Studierende im Teilzeitstudium, die ab Frühlingssemester 2023 mit
-dem Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen
-und schliessen mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
-
-1. 1. 21 - 111
-
-7
-
-414.253.811
-
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
-
-4 Die Studierenden, die das Hauptstudium noch ohne Vertiefung
-begonnen haben, schliessen bis Ende des Frühlingssemesters 2025 mit
-dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik» ab.
-Danach schliessen sie mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in Business Information Systems» ab.
+§ 36.16 1 Studierende, die ab dem Frühlingssemester 2022 mit dem Studierende im
+Hauptstudium beginnen, wählen eine der Vertiefungsrichtungen. Sie Hauptstudium
+schliessen mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in [Vertiefungsrichtung]» ab.
+2 Die Studierenden, die das Hauptstudium noch ohne Vertiefung
+begonnen haben, schliessen bis Ende des Frühlingssemesters 2024 mit
+dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik» ab. Danach schliessen sie mit dem Titel «Bachelor of Science ZFH in Wirtschaftsinformatik mit Vertiefung in Business Information Systems» ab.
 
 1
 
 OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
 LS 413.326.
 3 LS 414.252.3.
-4 Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
+2
+
+1. 1. 22 - 115
+
+7
+
+414.253.811
+
+4
+
+Bachelorstudiengänge an der ZHAW
+
+Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
 19. September 2011.
 5 Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit
 19. September 2011.
@@ -349,29 +344,33 @@ seit 1. Januar 2021.
 seit 1. Januar 2021.
 14 Aufgehoben durch B vom 20. August 2020 (OS 75, 577; ABl 2020-10-23). In
 Kraft seit 1. Januar 2021.
-2
+15 Eingefügt durch B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft
+seit 1. November 2021.
+16 Fassung gemäss B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft
+seit 1. November 2021.
 
 8
 
-Betriebsökonomie und Wirtschaftsrecht an der ZHAW
+Bachelorstudiengänge an der ZHAW
 
 414.253.811
 
-Anhang13
+Anhang16
 zur Studienordnung für die Bachelorstudiengänge
-Betriebsökonomie, International Management,
-Wirtschaftsinformatik und Wirtschaftsrecht an der
-Zürcher Hochschule für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und
-Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
-die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Angewandtes Recht, Betriebsökonomie, International
+Management, Wirtschaftsinformatik und Wirtschaftsrecht
+an der Zürcher Hochschule für Angewandte
+Wissenschaften
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für
+Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen.
+Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Lehre
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter (www.zhaw.ch) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 9
