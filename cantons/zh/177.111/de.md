@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/209848/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -2217,10 +2217,10 @@ Vollzugsverordnung zum Personalgesetz (VVO)
 Personalamt vorsieht, wird das Geschäft diesem vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit ist nach § 148 Abs. 2 vorzugehen.
 3 Das Personalamt verkehrt mit den Ämtern, namentlich mit den
 dezentralen Personal- und Zahlstellen, direkt, mit den Direktionen in
-der Regel über deren Personalbeauftragte. Soweit es seine Aufgaben
-erfordern, holt es von den Direktionen und Ämtern die notwendigen
-Informationen ein. Es nimmt Einsicht in die Verfügungen und in die
-Daten des zentralen Personalinformationssystems.
+der Regel über deren Leiterinnen und Leiter Human Resources (HR).
+Soweit es seine Aufgaben erfordern, holt es von den Direktionen und
+Ämtern die notwendigen Informationen ein. Es nimmt Einsicht in die
+Verfügungen und in die Daten des zentralen Personalinformationssystems.54
 
 § 150. Das Personalamt
 b. Aufgaben
@@ -2231,7 +2231,8 @@ Lohnordnung der Gesamtverwaltung nach rechtsgleichen und wirtschaftlichen Grunds
 Empfehlungen,
 c. koordiniert zusammen mit der Finanzverwaltung die Budgetierung und Rechnungslegung des Personalaufwandes und erstellt
 die Personal- und Lohnstatistik,
-d.42 ist zuständig für das zentrale Personalmanagement- und Lohnadministrationssystem sowie die zentrale Lohnverarbeitung, koordiniert die Tätigkeit der dezentralen Zahlstellen und erlässt die
+42
+d. ist zuständig für das zentrale Personalmanagement- und Lohnadministrationssystem sowie die zentrale Lohnverarbeitung, koordiniert die Tätigkeit der dezentralen Zahlstellen und erlässt die
 notwendigen Weisungen,
 e. plant und entwickelt in Zusammenarbeit mit weiteren Fachstellen
 organisatorische, administrative und technische Hilfsmittel für
@@ -2239,8 +2240,7 @@ die Personalführung,
 f.
 begutachtet Fragen aus einzelnen Arbeitsverhältnissen und wird
 zum Mitbericht eingeladen in personalrechtlichen Rekursverfahren der Direktionen und vor dem Regierungsrat sowie in Beschwerde- und Klageverfahren vor Gericht,
-42
-g. plant und organisiert die zentrale Aus- und Weiterbildung, führt
+g.42 plant und organisiert die zentrale Aus- und Weiterbildung, führt
 die Schulungsmassnahmen durch und ist verantwortlich für die
 Ausbildung der kaufmännischen Lernenden und der Informatiklernenden der Zentral- und Bezirksverwaltung,
 h. sorgt für die angemessene Information und Instruktion der Dienststellen und des Personals über personelle Angelegenheiten und
@@ -2275,15 +2275,15 @@ zusätzlich zu erheben sind, werten die Ergebnisse aus und ordnen
 Massnahmen an.
 5 Die obersten kantonalen Gerichte führen nach denselben Grundsätzen das Personalcontrolling je für ihren Bereich.
 
-Personalbeauftragte der
+Leiterinnen und
+Leiter HR der
 Direktionen,
 Personaldienste
 
 § 152. 1 Die Direktionen ordnen die Organisation und Betreuung
-des Personalwesens in ihrem Bereich. Sie bezeichnen eine ihnen in der
-Regel direktunterstellte Personalbeauftragte oder einen Personalbeauftragten und regeln deren Aufgaben bei der Zusammenarbeit mit
-den Organen der Revision sowie des Personalcontrollings.
-2 Die oder der Personalbeauftragte
+des Personalwesens in ihrem Bereich. Sie bezeichnen eine Leiterin oder
+einen Leiter HR und regeln deren bzw. dessen Aufgaben bei der Zusammenarbeit mit den Organen der Revision sowie des Personalcontrollings.54
+2 Die Leiterin oder der Leiter HR54
 a. koordiniert die Personalgeschäfte, bearbeitet sie zusammen mit
 den Ämtern und deren Personaldiensten und sorgt für den einheitlichen Vollzug des Personalrechts innerhalb der Direktion,
 b. berät und unterstützt die Ämter und das Personal der Direktion in
@@ -2619,6 +2619,8 @@ Kraft seit 1. Januar 2021.
 Kraft seit 1. Januar 2021.
 53 Fassung gemäss RRB vom 1. September 2021 (OS 76, 354; ABl 2021-09-10). In
 Kraft seit 1. Juli 2021.
+54 Fassung gemäss RRB vom 25. August 2021 (OS 76, 353; ABl 2021-09-10). In
+Kraft seit 1. November 2021.
 
 1. 1. 22 - 115
 
