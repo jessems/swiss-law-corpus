@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Ordonnance du 21 août 2013 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh)"
 short: "OCPCh"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20200601/fr/xml/fedlex-data-admin-ch-eli-cc-2013-580-20200601-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-580-20211101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le contrôle des produits chimiques utilisables<br>à des fins
 
 (Ordonnance sur le contrôle des produits chimiques, OCPCh)
 
-du 21 août 2013 (Etat le 1<sup>er</sup> juin 2020)
+du 21 août 2013 (Etat le 1<sup>er</sup> novembre 2021)
 
 Le Conseil fédéral suisse,
 
-vu les art. 4, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle des biens[^1],
+vu les art. 4, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle des biens (LCB)[^1],[^2]
 
 arrête:
 
@@ -28,7 +28,7 @@ arrête:
 
 ###### Art. 1 But et champ d’application
 
-<sup>1</sup> La présente ordonnance règle l’exécution de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)[^2].
+<sup>1</sup> La présente ordonnance règle l’exécution de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)[^3].
 
 <sup>2</sup> Elle s’applique aux produits chimiques mentionnés dans l’annexe (tableaux de produits chimiques).
 
@@ -38,18 +38,23 @@ arrête:
 
 Au sens de la présente ordonnance, on entend par:
 
-- a. *fabrication:* l’obtention d’un produit chimique par le biais d’une réaction chimique ou biochimique, ou d’un processus biologique;
+- a.[^4] *fabrication:* l’obtention d’un produit chimique par le biais d’une réaction chimique ou d’un processus biochimique ou biologique;
 - b. *traitement:* un processus physique tel que la préparation, l’extraction ou la purification, où le produit chimique n’est pas transformé en un autre;
-- c. *consommation:* la transformation d’un produit chimique en un autre par le biais d’une réaction chimique ou biochimique, ou d’un processus biologique;
+- c.[^5] *consommation:* la transformation d’un produit chimique en un autre par le biais d’une réaction chimique ou d’un processus biochimique ou biologique;
 - d. *site d’usines:* plusieurs usines localisées au même endroit;
 - e. *usine:* une zone autonome abritant une ou plusieurs unités;
 - f. *unité:* une installation destinée à la fabrication, au traitement ou à la consommation d’un produit chimique, y compris le matériel nécessaire à cet effet;
-- g. *produit chimique organique défini (PCOD):* tout produit chimique organique selon la définition correspondant à l’état des connaissances scientifiques, à l’exception des polymères d’un poids moléculaire supérieur à 1000 et des produits chimiques contenant seulement des hydrocarbures ou du carbone et des métaux;
+- g.[^6]
+  *produit chimique organique défini (PCOD):* tout produit chimique organique selon la définition correspondant à l’état des connaissances scientifiques, à l’exception:
+  - 1. des produits chimiques mentionnés dans les tableaux de produits chimiques en annexe,
+  - 2. des produits chimiques contenant seulement des hydrocarbures ou du carbone et des métaux,
+  - 3. des molécules constituées de trois unités de récurrence ou plus, comme les oligomères et les polymères;
 - h. *produit chimique PSF:* un PCOD qui contient un ou plusieurs éléments de phosphore, de soufre ou de fluor et qui n’est pas mentionné dans les tableaux de produits chimiques;
-- i. *sous-produit inévitable:* un produit chimique qui se forme, à défaut d’un autre procédé approprié, lors d’une réaction chimique ou biochimique, ou d’un processus biologique;
-- j. *État partie:* un État qui a ratifié la CAC[^3];
-- k. *pays d’origine:* le pays dans lequel un produit chimique a été fabriqué;
-- l. *pays de provenance:* le pays dans lequel un produit chimique a été dédouané en dernier.
+- i.[^7] *sous-produit inévitable:* un produit chimique qui se forme, à défaut d’un autre procédé approprié, lors d’une réaction chimique ou d’un processus biologique ou biochimique;
+- j. *État partie:* un État qui a ratifié la CAC[^8];
+- k.[^9] *pays d’origine:* le pays dans lequel un produit chimique a été entièrement obtenu ou a fait l’objet de sa dernière ouvraison ou transformation suffisantes;
+- l.[^10] *pays de provenance:* le pays dans lequel un produit chimique a été dédouané en dernier avant d’être expédié vers le territoire douanier suisse ou l’une des enclaves douanières suisses;
+- m.[^11] *pays de destination:* le pays dans lequel un produit chimique est censé être utilisé, transformé, perfectionné ou ouvré de quelque autre manière.
 
 ###### Art. 3 Représentations diplomatiques ou consulaires et organisations internationales
 
@@ -57,29 +62,39 @@ Les livraisons en provenance de représentations diplomatiques ou consulaires, o
 
 # Chapitre 2 Compétences
 
-###### Art. 4[^4] Permis
+###### Art. 4[^12] Autorité habilitée à délivrer les permis
 
-<sup>1</sup> Le Conseil fédéral délivre les permis prévus à l’art. 11 sur proposition du DEFR.
+<sup>1</sup> Le Secrétariat d’État à l’économie (SECO) délivre les permis. L’art. 4*b* est réservé.
 
-<sup>2</sup> Le Secrétariat d’État à l’économie (SECO) autorise les demandes de permis individuels lorsque rien n’indique qu’il existe un motif de refus selon l’art. 6 de la loi du 13 décembre 1996 sur le contrôle des biens (LCB) ou l’art. 20, al. 1, de la présente ordonnance.
+<sup>2</sup> Le SECO peut faire appel, pour une expertise technique, à d’autres services fédéraux, notamment le Laboratoire Spiez, ainsi qu’à des associations professionnelles, à des organisations spécialisées et à des experts. Le personnel des associations professionnelles et des organisations spécialisées ainsi que les experts sont tenus au secret de fonction au sens de l’art. 320 du code pénal[^13].
 
-<sup>3</sup> Il rejette les demandes de permis lorsqu’il existe un motif de refus visé à l’art. 6 LCB ou à l’art. 20 de la présente ordonnance.
+###### Art. 4a[^14] Décision concernant le permis
 
-<sup>4</sup> Pour l’examen matériel des demandes de permis, il peut faire appel à d’autres services fédéraux, notamment au Laboratoire Spiez, ainsi qu’à des organisations spécialisées, des associations professionnelles et à des experts.
+<sup>1</sup> Le SECO délivre un permis lorsque rien n’indique qu’il existe un motif de refus visé à l’art. 20.
 
-<sup>5</sup> Dans tous les autres cas, il décide en accord avec les services compétents du Département fédéral des affaires étrangères (DFAE), du Département fédéral de la défense, de la protection de la population et des sports et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication, après avoir consulté le Service de renseignement de la Confédération. Faute d’accord, le Conseil fédéral tranche sur proposition du DEFR.
+<sup>2</sup> Il refuse le permis lorsqu’il existe un motif de refus visé à l’art. 20.
+
+<sup>3</sup> En présence d’un indice d’un motif de refus, le SECO accepte ou rejette la demande de permis en accord avec les services compétents du Département fédéral des affaires étrangères (DFAE), du Département fédéral de la défense, de la protection de la population et des sports et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication, après avoir consulté le Service de renseignement de la Confédération (SRC). Faute d’accord, le Conseil fédéral tranche sur proposition du DEFR.
+
+###### Art. 4b[^15] Permis pour la fabrication, le traitement et la consommation <br>de produits chimiques du tableau 1
+
+<sup>1</sup> Les permis pour la fabrication, le traitement et la consommation de produits chimiques selon l’art. 11, al. 2, sont délivrés par le Conseil fédéral.
+
+<sup>2</sup> Les permis visés à l’art. 11, al. 2, let. b, sont délivrés par le SECO en accord avec le Laboratoire Spiez lorsque la quantité totale du produit chimique par usine est inférieure à 100 g par an.
+
+<sup>3</sup> Le SECO informe le SRC des permis délivrés.
 
 ###### Art. 5 Déclarations
 
-<sup>1</sup> Le Laboratoire Spiez collecte les déclarations prévues par la présente ordonnance, les examine selon les instructions du SECO et les classe conformément à la CAC[^5].
+<sup>1</sup> Le Laboratoire Spiez collecte les déclarations prévues par la présente ordonnance, les examine selon les instructions du SECO et les classe conformément à la CAC[^16].
 
-<sup>2</sup> Il fixe le délai dans lequel les déclarations doivent être présentées et établit les formulaires nécessaires.
+<sup>2</sup> Il établit les formulaires nécessaires.[^17]
 
 ###### Art. 6 Autorité nationale CAC
 
-<sup>1</sup> La mise en œuvre de la CAC[^6] en Suisse incombe à un groupe de travail interne à l’administration (désigné par «Autorité nationale CAC»).
+<sup>1</sup> La mise en œuvre de la CAC[^18] en Suisse incombe à un groupe de travail interne à l’administration (désigné par «Autorité nationale CAC»).
 
-<sup>2</sup> L’Autorité nationale CAC est le point de contact national de l’Organisation pour l’interdiction des armes chimiques (OIAC)[^7] conformément à l’art. VII, par. 4, CAC, des États parties, des associations et des entreprises concernées par les obligations de la CAC en matière de permis, de déclaration ou d’inspection.
+<sup>2</sup> L’Autorité nationale CAC est le point de contact national de l’Organisation pour l’interdiction des armes chimiques (OIAC)[^19] conformément à l’art. VII, par. 4, CAC, des États parties, des associations et des entreprises concernées par les obligations de la CAC en matière de permis, de déclaration ou d’inspection.
 
 <sup>3</sup> Elle compte également des représentants du SECO, de l’État-major de l’armée et du Laboratoire Spiez.
 
@@ -123,7 +138,7 @@ Cette interdiction s’applique aussi aux mélanges contenant des produits chimi
 
 ###### Art. 11 Produits chimiques du tableau 1
 
-<sup>1</sup> La fabrication, le traitement et la consommation de produits chimiques du tableau 1 requièrent un permis.
+<sup>1</sup> La fabrication, le traitement et la consommation de produits chimiques du tableau 1 requièrent un permis. Le traitement et la consommation de produits chimiques du tableau 1 ne sont pas soumis au permis si la quantité totale par usine ne dépasse pas 100 g par an.[^20]
 
 <sup>2</sup>
 
@@ -134,18 +149,17 @@ Le permis peut être délivré:
 
 <sup>3</sup>
 
-La demande doit être présentée au SECO au plus tard 200 jours avant que l’activité soumise au permis ne commence pour la première fois, et contenir les indications suivantes:
+La demande doit contenir les indications suivantes:[^21]
 
 - a. le nom et l’adresse du requérant;
 - b. une description technique détaillée de l’unité et des parties concernées de celle-ci;
 - c. une description de l’activité prévue.
 
-<sup>4</sup>
+<sup>3bis</sup> La demande portant sur une activité visée à l’art. 4*b*, al. 1, doit être présentée au SECO au plus tard 200 jours avant que l’activité soumise au permis ne commence pour la première fois. Le Conseil fédéral fixe la durée de validité du permis.[^22]
 
-Ne sont pas soumis au permis, pour autant que la quantité totale par usine ne dépasse pas 100 g par an, le traitement et la consommation de produits chimiques du tableau 1:
+<sup>3ter</sup> La demande portant sur une activité visée à l’art. 4*b*, al. 2, doit être présentée au SECO au plus tard 40 jours avant que l’activité soumise au permis ne commence pour la première fois. Le permis est valable pendant cinq ans.[^23]
 
-- a. à des fins de recherche ou à des fins médicales ou pharmaceutiques;
-- b. à des fins de protection dans une usine de l’administration fédérale centrale.[^8]
+<sup>4</sup> …[^24]
 
 ###### Art. 12 Restrictions de quantité
 
@@ -165,8 +179,8 @@ Ne sont pas soumis au permis, pour autant que la quantité totale par usine ne d
 
 La demande visée à l’al. 1 doit être présentée au SECO au plus tard 40 jours avant l’importation ou l’exportation, et contenir les indications suivantes:
 
-- a. la désignation chimique, y compris le numéro du *Chemical Abstract Service* (numéro CAS)[^9], et la quantité exacte du produit chimique;
-- b. le nom et l’adresse de l’utilisateur final;
+- a. la désignation chimique, y compris le numéro du *Chemical Abstract Service* (numéro CAS)[^25], et la quantité exacte du produit chimique;
+- b.[^26] le nom et l’adresse du destinataire final;
 - c. une description détaillée de l’utilisation prévue du produit chimique;
 - d. une confirmation que le produit chimique sera utilisé exclusivement à des fins de recherche ou de protection, ou dans le domaine médical ou pharmaceutique;
 - e. une confirmation que le produit chimique ne sera pas réexporté.
@@ -183,7 +197,7 @@ L’exportation de produits chimiques du tableau 2 requiert un permis. Ne sont p
 - b. de mélanges contenant des produits chimiques du tableau 2A, pour autant que leur proportion soit inférieure à 1 % en poids;
 - c. de mélanges contenant des produits chimiques du tableau 2B, pour autant que leur proportion soit inférieure à 30 % en poids.
 
-<sup>2</sup> …[^10]
+<sup>2</sup> …[^27]
 
 <sup>3</sup> Le SECO peut exiger du requérant une confirmation que le produit chimique ne sera pas réexporté.
 
@@ -198,15 +212,15 @@ L’exportation de produits chimiques du tableau 3 requiert un permis. Ne sont p
 
 <sup>2</sup>
 
-En cas d’exportation vers un État non partie, la demande doit être présentée au SECO, accompagnée d’un certificat de l’État destinataire, qui doit contenir les indications suivantes:[^11]
+En cas d’exportation vers un État non partie, la demande doit être présentée au SECO, accompagnée d’un certificat de l’État destinataire, qui doit contenir les indications suivantes:[^28]
 
 - a. la désignation chimique, y compris le numéro CAS, et la quantité exacte du produit chimique;
-- b. le nom et l’adresse de l’utilisateur final;
+- b.[^29] le nom et l’adresse du destinataire final;
 - c. une description détaillée de l’utilisation prévue du produit chimique;
-- d. une confirmation que le produit chimique ne sera utilisé qu’à des fins non interdites par la CAC<sup>[^12]</sup>;
-- e.[^13] une confirmation que le produit chimique ne sera pas réexporté.
+- d. une confirmation que le produit chimique ne sera utilisé qu’à des fins non interdites par la CAC<sup>[^30]</sup>;
+- e.[^31] une confirmation que le produit chimique ne sera pas réexporté.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^32]
 
 ###### Art. 16 Épreuves de compétence
 
@@ -214,50 +228,64 @@ En cas d’exportation vers un État non partie, la demande doit être présent�
 
 <sup>2</sup> L’interdiction de réexporter fixée à l’art. 9 n’est pas applicable.
 
-###### Art. 17 Exportation exempte de permis
+###### Art. 17 Obligations à l’importation et à l’exportation[^33]
 
-<sup>1</sup> Quiconque exporte des produits chimiques relevant des chap. 28 à 30 (n<sup>os</sup> 3002.1100–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes<sup>[^15]</sup> et dont l’exportation ne requiert pas de permis est tenu de faire figurer la mention «exempt de permis» dans la déclaration d’exportation.[^16]
+<sup>1</sup> Quiconque exporte des produits chimiques relevant des chap. 28 à 30 (n<sup>os</sup> 3002.1100–9000 du tarif), 34, 36 à 40 et 81 du tarif des douanes<sup>[^34]</sup> et dont l’exportation ne requiert pas de permis est tenu de faire figurer la mention «exempt de permis» dans la déclaration d’exportation.[^35]
 
 <sup>2</sup> Sur demande du SECO, il doit pouvoir être prouvé à tout moment que l’exportation sans permis a eu lieu conformément au droit. L’obligation de fournir cette preuve expire dix ans après le placement sous régime douanier.
+
+<sup>3</sup> Quiconque importe ou exporte des biens au moyen d’un permis est tenu d’indiquer le type de permis, l’autorité qui a délivré le permis et le numéro du permis dans la déclaration en douane.[^36]
 
 ###### Art. 18 Transit
 
 <sup>1</sup> Les services douaniers peuvent, à des fins de clarification, retenir des transports de produits chimiques en transit.
 
-<sup>2</sup> Le transit n’est autorisé que si l’exportation répond aux prescriptions du pays d’origine ou du pays de provenance.
+<sup>2</sup> Le SECO interdit le transit si l’exportation viole les prescriptions du pays d’origine ou de provenance, ou s’il y a des raisons de penser qu’il contrevient à la CAC[^37].[^38]
 
 <sup>3</sup> L’entreprise chargée du transit doit fournir la preuve prévue à l’al. 2 lors de l’introduction sur le territoire douanier. Dans des cas dûment motivés et après entente avec l’autorité compétente, la preuve peut être fournie plus tard.
 
-<sup>4</sup> Le SECO interdit le transit s’il y a des raisons de supposer qu’il contrevient à la CAC<sup>[^17]</sup>.
+<sup>4</sup> …[^39]
 
 <sup>5</sup> La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande consommation ou d’un dépôt franc sous douane est assimilée au transit.
 
 ## Section 3 Procédure
 
-###### Art. 19 Demandes de permis
+###### Art. 19 Certificats fournis par l’État destinataire[^40]
 
-<sup>1</sup> Les demandes de permis doivent être présentées au moyen du formulaire établi par le SECO.
+<sup>1</sup> …[^41]
 
-<sup>2</sup> Les certificats fournis par l’État destinataire en application des art. 13, al. 4, et 15, al. 2, peuvent être rédigés en allemand, en français, en italien ou en anglais. Les traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.[^18]
+<sup>2</sup> Les certificats fournis par l’État destinataire en application des art. 13, al. 4, et 15, al. 2, peuvent être rédigés en allemand, en français, en italien ou en anglais. Les traductions à partir d’autres langues doivent être accompagnées d’une authentification officielle.[^42]
 
-###### Art. 20 Refus de permis
+###### Art. 19a[^43] Conditions d’octroi du permis
 
-<sup>1</sup> Le permis n’est pas délivré si l’activité envisagée est contraire à la CAC<sup>[^19]</sup>.
+<sup>1</sup> Les permis ne sont délivrés qu’à des personnes physiques ou morales ayant leur domicile, leur siège ou un établissement sur le territoire douanier suisse ou dans une enclave douanière suisse.
+
+<sup>2</sup> Pour obtenir un permis, une personne morale doit apporter la preuve d’un contrôle interne fiable du respect des prescriptions de la législation sur le contrôle des biens.
+
+<sup>3</sup> Les licences générales d’exportation (LG) sont délivrées uniquement à des personnes morales inscrites au registre suisse ou liechtensteinois du commerce. Cette exigence ne s’applique pas aux hautes écoles ni aux institutions publiques.
+
+###### Art. 20[^44] Refus du permis
+
+<sup>1</sup> Le refus du permis est régi par l’art. 6 LCB.
 
 <sup>2</sup>
 
-La licence générale d’exportation (LG) n’est pas délivrée si le requérant ou un membre de ses organes a fait l’objet, au cours des deux années précédant la présentation de la demande, d’une condamnation exécutoire prononcée pour infraction:
+L’octroi d’une LG est exclu lorsque la personne physique présentant la demande ou les membres des organes de la personne morale présentant la demande ont été condamnés par un jugement entré en force, au cours des deux années précédant le dépôt de la demande, pour infraction:
 
-- a. à la loi du 13 décembre 1996 sur le contrôle des biens;
-- b. aux dispositions en matière d’exportation, d’importation ou de transit de la loi fédérale du 13 décembre 1996 sur le matériel de guerre<sup>[^20]</sup>, de la loi du 21 mars 2003 sur l’énergie nucléaire[^21] ou de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures<sup>[^22]</sup>.
+- a. à la LCB;
+- b. à la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^45];
+- c. à la loi du 20 juin 1997 sur les armes[^46];
+- d. à la loi du 25 mars 1977 sur les explosifs[^47];
+- e. à la loi du 21 mars 2003 sur l’énergie nucléaire[^48];
+- f. à la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^49].
 
 ###### Art. 21 Permis individuels
 
-<sup>1</sup> Le SECO peut délivrer un permis individuel à une personne physique ou morale ayant son domicile ou un établissement sur le territoire douanier suisse ou dans une enclave douanière suisse pour l’importation de produits chimiques mentionnés dans les tableaux de produits chimiques et leur exportation.
+<sup>1</sup> Un permis individuel est délivré pour l’importation de produits chimiques du tableau 1 et l’exportation de produits chimiques des tableaux 1, 2 et 3.[^50]
 
 <sup>2</sup> Le permis individuel n’est pas transmissible.
 
-<sup>3</sup> Il est valable deux ans. Sa durée de validité peut être prolongée une fois de deux ans.[^23]
+<sup>3</sup> Il est valable deux ans. Sa durée de validité peut être prolongée une fois de deux ans.[^51]
 
 <sup>4</sup> Il peut être assorti de charges et de conditions.
 
@@ -270,7 +298,7 @@ Le SECO retire le permis:
 
 ###### Art. 22 Licence générale d’exportation
 
-<sup>1</sup> Le SECO peut délivrer une LG à une personne physique ou morale inscrite au registre suisse ou liechtensteinois du commerce pour l’exportation de produits chimiques des tableaux 2B et 3.
+<sup>1</sup> Une LG est délivrée pour l’exportation de produits chimiques des tableaux 2B et 3.[^52]
 
 <sup>2</sup> Une LG peut aussi être délivrée pour des épreuves de compétence selon l’art. 16.
 
@@ -285,13 +313,12 @@ Le SECO retire la licence:
 - a. si les conditions préalables à son octroi ne sont plus remplies;
 - b. si les conditions et les charges liées à la licence ne sont pas respectées.
 
-###### Art. 23 Condition préalable à l’octroi d’une LG
+###### Art. 23[^53] Preuves requises pour l’octroi d’une LG
 
-Une LG peut être délivrée lorsque les produits chimiques sont destinés à des utilisateurs finaux ayant leur siège ou leur domicile dans un État partie à la CAC[^24] ou que le requérant peut prouver:
+Une LG peut être délivrée lorsque les produits chimiques sont destinés à un destinataire final ayant son siège ou son domicile dans un État partie à la CAC[^54] et que le requérant peut prouver:
 
-- a. que l’activité de l’utilisateur final est compatible avec la CAC;
-- b. qu’il assure une exécution réglementaire des affaires transfrontalières, et
-- c. qu’il effectue un contrôle interne fiable lors de l’exportation.
+- a. que l’activité du destinataire final est compatible avec la CAC, et
+- b. qu’il assure une exécution réglementaire des opérations transfrontalières.
 
 ###### Art. 24 Charges liées à la LG
 
@@ -309,11 +336,11 @@ Le titulaire d’une LG doit remplir les charges suivantes:
 
 <sup>1</sup>
 
-Le Laboratoire Spiez et le titulaire d’un permis selon l’art. 11 sont tenus de déclarer au Laboratoire Spiez:
+Le Laboratoire Spiez et le titulaire d’un permis selon l’art. 11 sont tenus de déclarer au Laboratoire Spiez dans les délais suivants:
 
-- a. la fabrication, le traitement et la consommation de produits chimiques du tableau 1 pendant l’année civile écoulée, en indiquant les quantités exactes, y compris les quantités stockées;
-- b. toutes les modifications apportées à l’unité pendant l’année civile écoulée;
-- c. avant la fin de l’année, les activités prévues pendant l’année civile suivante.
+- a. au plus tard 45 jours après le début de l’année: la fabrication, le traitement et la consommation de produits chimiques du tableau 1 pendant l’année civile écoulée, en indiquant les quantités exactes, y compris les quantités stockées;
+- b. au plus tard 45 jours après le début de l’année: toutes les modifications apportées à l’unité pendant l’année civile écoulée;
+- c. au plus tard 120 jours avant la fin de l’année, les activités prévues pendant l’année civile suivante.[^55]
 
 <sup>2</sup> Les modifications qu’il est prévu d’apporter à l’unité doivent être déclarées au Laboratoire Spiez 200 jours au plus tard avant qu’elles ne soient réalisées.
 
@@ -329,10 +356,10 @@ La fabrication, le traitement et la consommation de produits chimiques du tablea
 
 <sup>2</sup>
 
-Les déclarations annuelles comprennent:
+Doivent être déclarées dans les délais suivants:
 
-- a. au début de l’année, une déclaration sur les activités pratiquées pendant l’année civile écoulée;
-- b. avant la fin de l’année, une déclaration sur les activités prévues au cours de l’année civile suivante.
+- a. au plus tard 45 jours après le début de l’année: les activités pratiquées pendant l’année civile écoulée;
+- b. au plus tard 105 jours avant la fin de l’année: les activités prévues pendant l’année civile suivante.[^56]
 
 <sup>3</sup>
 
@@ -367,10 +394,10 @@ Les obligations en matière de déclaration fixées à l’art. 26 s’appliquen
 
 <sup>2</sup>
 
-Les déclarations annuelles comprennent:
+Doivent être déclarées dans les délais suivants:
 
-- a. au début de l’année, une déclaration sur les activités pratiquées pendant l’année civile écoulée;
-- b. avant la fin de l’année, une déclaration sur les activités prévues au cours de l’année civile suivante.
+- a. au plus tard 45 jours après le début de l’année: les activités pratiquées pendant l’année civile écoulée;
+- b. au plus tard 105 jours avant la fin de l’année: les activités prévues pendant l’année civile suivante.[^57]
 
 <sup>3</sup>
 
@@ -397,12 +424,12 @@ Les obligations en matière de déclaration fixées à l’art. 28 s’appliquen
 
 <sup>1</sup>
 
-Les fabricants de PCOD sont tenus de déclarer chaque année au Laboratoire Spiez:
+Les fabricants de PCOD sont tenus de déclarer au Laboratoire Spiez au plus tard 45 jours après le début de l’année:[^58]
 
 - a. sur quel site d’usines plus de 200 t de PCOD ont été fabriquées au total pendant l’année civile écoulée;
 - b. dans quelle usine ou quelles usines du site déclaré plus de 30 t d’un produit chimique PSF ont été fabriquées au total pendant l’année civile écoulée.
 
-<sup>2</sup> Les sites d’usines qui fabriquent exclusivement des explosifs et des hydrocarbures ne doivent pas être déclarés.
+<sup>2</sup> Les sites d’usines qui fabriquent exclusivement des explosifs et des hydrocarbures et les sites d’usines qui fabriquent des PCOD en recourant exclusivement à des processus biochimiques ou biologiques ne doivent pas être déclarés.[^59]
 
 <sup>3</sup>
 
@@ -417,7 +444,7 @@ Les déclarations doivent comporter les indications suivantes:
 
 ###### Art. 31 Importation et exportation de produits chimiques du tableau 1
 
-<sup>1</sup> Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire Spiez, au début de l’année, les quantités de produits chimiques du tableau 1 effectivement importées et exportées pendant l’année civile écoulée, en indiquant le pays de provenance et le pays de destination.
+<sup>1</sup> Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire Spiez, au plus tard 45 jours après le début de l’année, les quantités de produits chimiques du tableau 1 effectivement importées et exportées pendant l’année civile écoulée, en indiquant le pays de provenance et le pays de destination.[^60]
 
 <sup>2</sup> Dans le cas de mélanges, il convient d’indiquer la proportion du produit chimique soumis au permis.
 
@@ -425,7 +452,7 @@ Les déclarations doivent comporter les indications suivantes:
 
 <sup>1</sup>
 
-Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire Spiez, au début de l’année, les quantités de produits chimiques des tableaux 2 et 3 effectivement exportées pendant l’année civile écoulée, en indiquant le pays de destination, lorsque les quantités suivantes sont dépassées:
+Le titulaire d’un permis selon l’art. 21 ou 22 est tenu de déclarer au Laboratoire Spiez, au plus tard 45 jours après le début de l’année, les quantités de produits chimiques des tableaux 2 et 3 effectivement exportées pendant l’année civile écoulée, en indiquant le pays de destination, lorsque les quantités suivantes sont dépassées:[^61]
 
 - a. 1 kg d’un produit chimique du tableau 2A suivi d’un «*»;
 - b. 100 kg d’un produit chimique du tableau 2A non suivi d’un «*»;
@@ -441,7 +468,7 @@ Il est tenu de déclarer au Laboratoire Spiez, au début de l’année, les quan
 - c. 100 kg d’un produit chimique du tableau 2B;
 - d. 100 kg d’un produit chimique du tableau 3.
 
-<sup>3</sup> Dans le cas de mélanges, il convient d’indiquer le poids effectif du produit chimique soumis à déclaration.
+<sup>3</sup> L’obligation de déclarer les mélanges de produits chimiques des tableaux 2 et 3 s’applique aux seuils de concentration visés à l’art. 27 ou 29. Pour ces mélanges, il convient d’indiquer le poids effectif du produit chimique soumis à déclaration.[^62]
 
 ## Section 3 Mesures de protection
 
@@ -495,7 +522,7 @@ L’équipe d’accompagnement assume, entre autres, les tâches suivantes:
 - g. statuer sur les réclamations et les éventuelles mesures qui en découlent;
 - h. recevoir le rapport contenant les constatations préliminaires de l’équipe d’inspection et veiller à ce que les représentants du site d’usines y aient accès.
 
-<sup>2</sup> La responsabilité pour dommages imputables au comportement illicite des représentants de la Confédération au sein de l’équipe d’accompagnement est régie par la loi du 14 mars 1958 sur la responsabilité[^25].
+<sup>2</sup> La responsabilité pour dommages imputables au comportement illicite des représentants de la Confédération au sein de l’équipe d’accompagnement est régie par la loi du 14 mars 1958 sur la responsabilité[^63].
 
 ###### Art. 38 Accords d’inspection
 
@@ -517,7 +544,7 @@ Les représentants du site d’usines sont tenus de coopérer lors des inspectio
 - d. de fournir le soutien nécessaire à l’exécution du mandat d’inspection;
 - e. sur demande de l’équipe d’inspection, de prélever des échantillons et de prendre des photographies d’objets ou de bâtiments à l’intérieur du site d’usines, ou d’aider l’équipe d’accompagnement à le faire;
 - f. sur demande de l’équipe d’inspection et en sa présence, de procéder à des analyses ou de l’aider à le faire, pour autant que ce soit nécessaire à la conduite de l’inspection et qu’aucune considération de sécurité ne s’y oppose;
-- g. de démontrer à l’équipe d’inspection, en produisant des documents appropriés ou par d’autres moyens, que les parties ou les objets du site d’usines auxquels l’accès a été refusé au cours de l’inspection ou de l’enquête n’ont pas été ni ne sont utilisés à des fins interdites par la CAC[^26];
+- g. de démontrer à l’équipe d’inspection, en produisant des documents appropriés ou par d’autres moyens, que les parties ou les objets du site d’usines auxquels l’accès a été refusé au cours de l’inspection ou de l’enquête n’ont pas été ni ne sont utilisés à des fins interdites par la CAC[^64];
 - h. de prendre part à l’examen des résultats provisoires de l’inspection et à la levée des éventuelles ambiguïtés;
 - i. de fournir aux autorités fédérales les renseignements nécessaires à la négociation et à la conclusion d’accords d’inspection.
 
@@ -529,7 +556,7 @@ Les représentants du site d’usines sont tenus de coopérer lors des inspectio
 
 <sup>1</sup>
 
-Si la conduite des inspections prévues aux art. VI et IX de la CAC[^27] l’exige, l’équipe d’inspection est habilitée notamment:
+Si la conduite des inspections prévues aux art. VI et IX de la CAC[^65] l’exige, l’équipe d’inspection est habilitée notamment:
 
 - a. à pénétrer sur les biens-fonds et dans les locaux et à les visiter pendant les heures de travail habituelles;
 - b. à utiliser le matériel approuvé au sens de la CAC, compte tenu des prescriptions de sécurité en vigueur dans l’unité;
@@ -551,7 +578,7 @@ Si la conduite des inspections prévues à l’art. IX de la CAC l’exige, elle
 
 ###### Art. 41
 
-Est puni d’une amende de 100 000 francs au plus, conformément à l’art. 15 de la loi du 13 décembre 1996 sur le contrôle des biens, quiconque:
+Est puni d’une amende de 100 000 francs au plus, conformément à l’art. 15 LCB, quiconque:[^66]
 
 - a. enfreint, intentionnellement ou par négligence, les obligations en matière de déclaration fixées aux art. 3, 25, 26, 28 et 30 à 34;
 - b. empêche les inspections prévues à l’art. 35 ou refuse de s’acquitter des obligations de coopérer prévues à l’art. 39 lors de telles inspections.
@@ -560,7 +587,7 @@ Est puni d’une amende de 100 000 francs au plus, conformément à l’art. 15 
 
 ###### Art. 42 Abrogation d’un autre acte
 
-L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques[^28] est abrogée.
+L’ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques[^67] est abrogée.
 
 ###### Art. 43 Entrée en vigueur
 
@@ -568,11 +595,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2013.
 
 Annexe
 
-(art. 1, al. 2 et 3)
+(art. 1, al. 2 et 3, et 2, let. g)
 
-# Tableaux de produits chimiques[^29]
+# Tableaux de produits chimiques[^68]
 
-(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 3 juin 2016 sur le contrôle des biens<sup>[^30]</sup>)
+(v. aussi le numéro de contrôle à l’exportation 1C350 à l’ann. 2, partie 2, de l’ordonnance du 3 juin 2016 sur le contrôle des biens<sup>[^69]</sup>)
 
 | Tableau 1A | Produits chimiques toxiques | N<sup>o</sup> CAS |
 |---|---|---|
@@ -676,32 +703,71 @@ Annexe
 | 17. | Triéthanolamine | 102-71-6 |
 
 [^1]: RS 946.202
-[^2]: RS 0.515.08
+[^2]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
 [^3]: RS 0.515.08
-[^4]: Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
-[^5]: RS 0.515.08
-[^6]: RS 0.515.08
-[^7]: www.opcw.org
-[^8]: Introduit par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
-[^9]: Numéro attribué par le Chemical Abstract Service (www.cas.org) pour identifier les substances.
-[^10]: Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
-[^12]: RS 0.515.08
-[^13]: Introduite par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
-[^14]: Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
-[^15]: RS 632.10, annexe
-[^16]: Nouvelle teneur selon le ch. 15 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
-[^17]: RS 0.515.08
-[^18]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
-[^19]: RS 0.515.08
-[^20]: RS 514.51
-[^21]: RS 732.1
-[^22]: RS 946.201
-[^23]: Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
-[^24]: RS 0.515.08
-[^25]: RS 170.32
-[^26]: RS 0.515.08
-[^27]: RS 0.515.08
-[^28]: [RO 2007 5057, 2009 6937 annexe 4 ch. II 23]
-[^29]: Les noms des produits chimiques sont déterminants pour le contrôle. Le numéro CAS ne doit pas être utilisé comme identifiant unique du composé. Plusieurs inscriptions correspondent à des «familles», comptant des centaines de substances dont la composition chimique est similaire.
-[^30]: RS 946.202.1
+[^4]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^8]: RS 0.515.08
+[^9]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^11]: Introduite par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^13]: RS 311.0
+[^14]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^15]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^16]: RS 0.515.08
+[^17]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^18]: RS 0.515.08
+[^19]: www.opcw.org
+[^20]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^22]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^23]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^24]: Introduit par le ch. I de l’O du 28 janv. 2015 (RO 2015 517). Abrogé par le ch. I de l’O du 17 sept. 2021, avec effet au 1er nov. 2021 (RO 2021 595).
+[^25]: Numéro attribué par le Chemical Abstract Service (www.cas.org) pour identifier les substances.
+[^26]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^27]: Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^30]: RS 0.515.08
+[^31]: Introduite par le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
+[^32]: Abrogé par le ch. I de l’O du 28 janv. 2015, avec effet au 1er mars 2015 (RO 2015 517).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^34]: RS 632.10, annexe
+[^35]: Nouvelle teneur selon le ch. 15 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
+[^36]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^37]: RS 0.515.08
+[^38]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^39]: Abrogé par le ch. I de l’O du 17 sept. 2021, avec effet au 1er nov. 2021 (RO 2021 595).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^41]: Abrogé par le ch. I de l’O du 17 sept. 2021, avec effet au 1er nov. 2021 (RO 2021 595).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 28 janv. 2015, en vigueur depuis le 1er mars 2015 (RO 2015 517).
+[^43]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^45]: RS 514.51
+[^46]: RS 514.54
+[^47]: RS 941.41
+[^48]: RS 732.1
+[^49]: RS 946.201
+[^50]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^51]: Nouvelle teneur selon le ch. 3 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^54]: RS 0.515.08
+[^55]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^63]: RS 170.32
+[^64]: RS 0.515.08
+[^65]: RS 0.515.08
+[^66]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 595).
+[^67]: [RO 2007 5057, 2009 6937 annexe 4 ch. II 23]
+[^68]: Les noms des produits chimiques sont déterminants pour le contrôle. Le numéro CAS ne doit pas être utilisé comme identifiant unique du composé. Plusieurs inscriptions correspondent à des «familles», comptant des centaines de substances dont la composition chimique est similaire.
+[^69]: RS 946.202.1

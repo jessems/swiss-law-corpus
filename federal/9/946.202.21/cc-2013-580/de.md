@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/580"
 title: "Verordnung vom 21. August 2013 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV)"
 short: "ChKV"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20200601/de/xml/fedlex-data-admin-ch-eli-cc-2013-580-20200601-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/580/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2013-580-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Kontrolle von Chemikalien mit ziviler <br>und militäris
 
 (Chemikalienkontrollverordnung, ChKV)
 
-vom 21. August 2013 (Stand am 1. Juni 2020)
+vom 21. August 2013 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 4, 11 und 22 Absatz 1 des Güterkontrollgesetzes <br>vom 13. Dezember 1996[^1],
+gestützt auf die Artikel 4, 11 und 22 Absatz 1 des Güterkontrollgesetzes vom 13. Dezember 1996[^1] (GKG),[^2]
 
 verordnet:
 
@@ -28,7 +28,7 @@ verordnet:
 
 ###### Art. 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des Chemiewaffenübereinkommens vom 13. Januar 1993<sup>[^2]</sup> (CWÜ).
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Chemiewaffenübereinkommens vom 13. Januar 1993<sup>[^3]</sup> (CWÜ).
 
 <sup>2</sup> Sie gilt für die Chemikalien, die in den Listen im Anhang (Chemikalienlisten) aufgeführt sind.
 
@@ -38,18 +38,23 @@ verordnet:
 
 In dieser Verordnung bedeutet:
 
-- a. *Herstellung:*Bildung einer Chemikalie durch eine chemische oder biochemische Reaktion oder durch einen biologischen Prozess;
+- a.[^4] *Herstellung:*Bildung einer Chemikalie durch eine chemische Reaktion oder durch einen biochemischen oder biologischen Prozess;
 - b. *Verarbeitung:*physikalischer Prozess, wie das Formulieren, Extrahieren oder Reinigen, in dem eine Chemikalie nicht in eine andere umgewandelt wird;
-- c. *Verbrauch:*Umwandlung einer Chemikalie durch eine chemische oder biochemische Reaktion oder durch einen biologischen Prozess in eine andere Chemikalie;
+- c.[^5] *Verbrauch:*Umwandlung einer Chemikalie durch eine chemische Reaktion oder durch einen biochemischen oder biologischen Prozess in eine andere Chemikalie;
 - d. *Werk:*mehrere Betriebe, die örtlich zusammengehören;
 - e. *Betrieb:*eigenständiger Bereich, in dem sich eine oder mehrere Anlagen befinden;
 - f. *Anlage:*Einrichtung für die Herstellung, die Verarbeitung oder den Verbrauch einer Chemikalie, einschliesslich der dazu notwendigen Ausrüstungen;
-- g. *DOC-Chemikalien:*alle organischen Chemikalien nach der dem aktuellen Stand der Wissenschaft entsprechenden Definition, ausgenommen Polymere mit einem Molekulargewicht grösser als 1000 und Chemikalien, die nur Kohlenwasserstoffe oder Kohlenstoffe und Metalle enthalten;
+- g.[^6]
+  *DOC-Chemikalien:*alle organischen Chemikalien nach der dem aktuellen Stand der Wissenschaft entsprechenden Definition mit Ausnahme von:
+  - 1. Chemikalien, die in den Chemikalienlisten im Anhang aufgeführt sind,
+  - 2. Chemikalien, die nur Kohlenwasserstoffe oder nur Kohlenstoffe und Metalle enthalten,
+  - 3. Molekülen aus drei oder mehr sich wiederholenden Einheiten, wie Oligomere und Polymere;
 - h. *PSF-Chemikalie:*DOC-Chemikalie, die ein oder mehrere Elemente von Phosphor, Schwefel oder Fluor enthält und die in den Chemikalienlisten nicht aufgeführt ist;
-- i. *unvermeidbares Nebenprodukt:* Chemikalie, die durch eine chemische oder biochemische Reaktion oder durch einen biologischen Prozess gebildet wird, wobei die Bildung mangels eines angemessenen alternativen Verfahrens erfolgt;
-- j. *Vertragsstaat:*Staat, der das CWÜ<sup>[^3]</sup> ratifiziert hat;
-- k. *Ursprungsland:* Land, in dem eine Chemikalie hergestellt wurde;
-- l. *Herkunftsland:* Land, in dem eine Chemikalie das letzte Mal verzollt wurde.
+- i.[^7] *unvermeidbares Nebenprodukt:* Chemikalie, die durch eine chemische Reaktion oder durch einen biochemischen oder biologischen Prozess gebildet wurde, wobei die Bildung mangels eines angemessenen alternativen Verfahrens erfolgte;
+- j. *Vertragsstaat:*Staat, der das CWÜ<sup>[^8]</sup> ratifiziert hat;
+- k.[^9] *Ursprungsland*: Land, in dem eine Chemikalie vollständig gewonnen oder hergestellt oder in welchem letztmals eine ausreichende Be- oder Verarbeitung durchgeführt wurde;
+- l.[^10] *Herkunftsland*: Land, aus dem eine Chemikalie ins schweizerische Zollgebiet oder in eines der schweizerischen Zollausschlussgebiete versendet und in welchem sie vor diesem Versand ein letztes Mal verzollt wurde;
+- m.[^11] *Bestimmungsland*: Land, in dem eine Chemikalie ihrem Verwendungszweck zugeführt oder in welchem sie verarbeitet, veredelt oder sonst wie bearbeitet werden soll.
 
 ###### Art. 3 Diplomatische oder konsularische Vertretungen und<br>internationale Organisationen
 
@@ -57,29 +62,39 @@ Lieferungen von und an diplomatische oder konsularische Vertretungen sowie von u
 
 # 2. Kapitel: Zuständigkeiten
 
-###### Art. 4[^4] Bewilligungen
+###### Art. 4[^12] Bewilligungsbehörde
 
-<sup>1</sup> Bewilligungen nach Artikel 11 erteilt der Bundesrat auf Antrag des WBF.
+<sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO) erteilt die Bewilligungen. Artikel 4*b* bleibt vorbehalten.
 
-<sup>2</sup> Das Staatssekretariat für Wirtschaft (SECO) bewilligt Gesuche um Einzelbewilligungen, wenn kein Hinweis auf einen Verweigerungsgrund nach Artikel 6 des Güterkontrollgesetzes vom 13. Dezember 1996 oder Artikel 20 Absatz 1 dieser Verordnung vorliegt.
+<sup>2</sup> Das SECO kann zur technischen Beratung andere Bundesstellen, namentlich das Labor Spiez, sowie Branchenverbände, fachkundige Organisationen und Fachleute beiziehen. Das Personal der Branchenverbände und der fachkundigen Organisationen sowie die Fachleute sind zur Wahrung des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuches[^13] verpflichtet.
 
-<sup>3</sup> Es lehnt Gesuche um Bewilligungen ab, wenn ein Verweigerungsgrund nach Artikel 6 des Güterkontrollgesetzes oder Artikel 20 dieser Verordnung vorliegt.
+###### Art. 4a[^14] Entscheid über die Bewilligung
 
-<sup>4</sup> Es kann zur inhaltlichen Prüfung der Bewilligungsgesuche andere Bundesstellen, namentlich das Labor Spiez, sowie fachkundige Organisationen, Verbände, Expertinnen und Experten beiziehen.
+<sup>1</sup> Das SECO erteilt eine Bewilligung, wenn kein Hinweis auf einen Verweigerungsgrund nach Artikel 20 vorliegt.
 
-<sup>5</sup> In den übrigen Fällen entscheidet es im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation sowie nach Anhörung des Nachrichtendienstes des Bundes. Kommt keine Einigung zustande, so entscheidet der Bundesrat auf Antrag des WBF.
+<sup>2</sup> Es verweigert eine Bewilligung, wenn ein Verweigerungsgrund nach Artikel 20 vorliegt.
+
+<sup>3</sup> Liegt ein Hinweis auf einen Verweigerungsgrund vor, so entscheidet das SECO über die Erteilung einer Bewilligung im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA), des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation nach Anhörung des Nachrichtendienstes des Bundes (NDB). Kommt keine Einigung zustande, so entscheidet der Bundesrat auf Antrag des WBF.
+
+###### Art. 4b[^15] Bewilligung für die Herstellung, die Verarbeitung <br>und den Verbrauch von Chemikalien der Liste 1
+
+<sup>1</sup> Bewilligungen für die Herstellung, die Verarbeitung und den Verbrauch von Chemikalien nach Artikel 11 Absatz 2 werden vom Bundesrat erteilt.
+
+<sup>2</sup> Bewilligungen nach Artikel 11 Absatz 2 Buchstabe b werden vom SECO im Einvernehmen mit dem Labor Spiez erteilt, wenn die Gesamtmenge der Chemikalie pro Betrieb unter 100 g pro Jahr liegt.
+
+<sup>3</sup> Das SECO informiert den NDB über erteilte Bewilligungen.
 
 ###### Art. 5 Meldungen
 
-<sup>1</sup> Das Labor Spiez nimmt die Meldungen nach dieser Verordnung entgegen, prüft sie nach den Weisungen des SECO und stellt sie nach Massgabe des CWÜ<sup>[^5]</sup> zusammen.
+<sup>1</sup> Das Labor Spiez nimmt die Meldungen nach dieser Verordnung entgegen, prüft sie nach den Weisungen des SECO und stellt sie nach Massgabe des CWÜ<sup>[^16]</sup> zusammen.
 
-<sup>2</sup> Es bestimmt, bis wann die Meldungen einzureichen sind, und erstellt die nötigen Formulare.
+<sup>2</sup> Es erstellt die nötigen Formulare.[^17]
 
 ###### Art. 6 Nationale Behörde CWÜ
 
-<sup>1</sup> Für die Umsetzung des CWÜ<sup>[^6]</sup> in der Schweiz ist eine verwaltungsinterne Arbeitsgruppe mit der Bezeichnung «Nationale Behörde CWÜ» zuständig.
+<sup>1</sup> Für die Umsetzung des CWÜ<sup>[^18]</sup> in der Schweiz ist eine verwaltungsinterne Arbeitsgruppe mit der Bezeichnung «Nationale Behörde CWÜ» zuständig.
 
-<sup>2</sup> Die Nationale Behörde CWÜ ist nationale Kontaktstelle für die *Org**a**nisation for the Prohibit**i**on of Chemical Weapons*[^7] (OPCW) nach Artikel VII Absatz 4 CWÜ, für Vertragsstaaten, für Verbände sowie für Firmen, die von den Bewilligungs-, Melde- oder Inspektionspflichten des CWÜ betroffen sind.
+<sup>2</sup> Die Nationale Behörde CWÜ ist nationale Kontaktstelle für die *Org**a**nisation for the Prohibit**i**on of Chemical Weapons*[^19] (OPCW) nach Artikel VII Absatz 4 CWÜ, für Vertragsstaaten, für Verbände sowie für Firmen, die von den Bewilligungs-, Melde- oder Inspektionspflichten des CWÜ betroffen sind.
 
 <sup>3</sup> Sie setzt sich zudem aus Vertreterinnen und Vertretern des SECO, des Armeestabs und des Labors Spiez zusammen.
 
@@ -123,7 +138,7 @@ Dieses Verbot gilt auch für Mischungen mit Chemikalien der Liste 2. Davon ausge
 
 ###### Art. 11 Chemikalien der Liste 1
 
-<sup>1</sup> Die Herstellung, die Verarbeitung und der Verbrauch von Chemikalien der Liste 1 sind bewilligungspflichtig.
+<sup>1</sup> Die Herstellung, die Verarbeitung und der Verbrauch von Chemikalien der Liste 1 sind bewilligungspflichtig. Ausgenommen von der Bewilligungspflicht sind die Verarbeitung und der Verbrauch von Chemikalien der Liste 1, sofern die Gesamtmenge pro Betrieb höchstens 100 g pro Jahr beträgt.[^20]
 
 <sup>2</sup>
 
@@ -134,18 +149,17 @@ Eine Bewilligung kann erteilt werden:
 
 <sup>3</sup>
 
-Das Gesuch ist dem SECO spätestens 200 Tage vor der erstmaligen Aufnahme der bewilligungspflichtigen Tätigkeit einzureichen und muss folgende Angaben enthalten:
+Das Gesuch muss folgende Angaben enthalten:[^21]
 
 - a. Name und Adresse der Gesuchstellerin oder des Gesuchstellers;
 - b. eine detaillierte technische Beschreibung der Anlage und ihrer betroffenen Teile;
 - c. eine Beschreibung der geplanten Tätigkeit.
 
-<sup>4</sup>
+<sup>3bis</sup> Das Gesuch für eine Tätigkeit nach Artikel 4*b* Absatz 1 ist beim SECO spätestens 200 Tage vor der erstmaligen Aufnahme der bewilligungspflichtigen Tätigkeit einzureichen. Der Bundesrat bestimmt die Gültigkeitsdauer der Bewilligung.[^22]
 
-Ausgenommen von der Bewilligungspflicht sind die Verarbeitung und der Verbrauch von Chemikalien der Liste 1 zu folgenden Zwecken, sofern die Gesamtmenge pro Betrieb höchstens 100 g pro Jahr beträgt:
+<sup>3ter</sup> Das Gesuch für eine Tätigkeit nach Artikel 4*b* Absatz 2 ist beim SECO spätestens 40 Tage vor der erstmaligen Aufnahme der bewilligungspflichtigen Tätigkeit einzureichen. Die Bewilligung ist fünf Jahre gültig.[^23]
 
-- a. Zwecke der Forschung, der Medizin und der Pharmazeutik;
-- b. Schutzzwecke in einem Betrieb der zentralen Bundesverwaltung.[^8]
+<sup>4</sup> ...[^24]
 
 ###### Art. 12 Mengenbegrenzungen
 
@@ -165,8 +179,8 @@ Ausgenommen von der Bewilligungspflicht sind die Verarbeitung und der Verbrauch 
 
 Das Gesuch nach Absatz 1 ist dem SECO spätestens 40 Tage vor der Ein- oder Ausfuhr einzureichen und muss folgende Angaben enthalten:
 
-- a. die chemische Bezeichnung mit der Nummer des *Chemical Abstract Se**r**vice* (CAS-Nummer)[^9] und die genaue Menge der Chemikalie;
-- b. Name und Adresse der Endverbraucherin oder des Endverbrauchers;
+- a. die chemische Bezeichnung mit der Nummer des *Chemical Abstract Se**r**vice* (CAS-Nummer)[^25] und die genaue Menge der Chemikalie;
+- b.[^26] Name und Adresse der Endempfängerin oder des Endempfängers;
 - c. eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
 - d. eine Bestätigung, dass die Chemikalie ausschliesslich für Forschungs- oder Schutzzwecke oder in der Medizin oder Pharmazeutik verwendet wird;
 - e. eine Bestätigung, dass die Chemikalie nicht wieder ausgeführt wird.
@@ -183,7 +197,7 @@ Die Ausfuhr von Chemikalien der Liste 2 ist bewilligungspflichtig. Von der Bewil
 - b. Mischungen mit Chemikalien der Liste 2A, sofern deren Anteil weniger als 1 Gewichtsprozent beträgt;
 - c. Mischungen mit Chemikalien der Liste 2B, sofern deren Anteil weniger als 30 Gewichtsprozent beträgt.
 
-<sup>2</sup> ...[^10]
+<sup>2</sup> ...[^27]
 
 <sup>3</sup> Das SECO kann von der Gesuchstellerin oder dem Gesuchsteller eine Bestätigung verlangen, dass die Chemikalie nicht wieder ausgeführt wird.
 
@@ -198,15 +212,15 @@ Die Ausfuhr von Chemikalien der Liste 3 ist bewilligungspflichtig. Von der Bewil
 
 <sup>2</sup>
 
-Erfolgt die Ausfuhr in einen Nichtvertragsstaat, so ist das Gesuch dem SECO zusammen mit einer Bescheinigung des Empfangsstaats einzureichen, die folgende Angaben enthalten muss:[^11]
+Erfolgt die Ausfuhr in einen Nichtvertragsstaat, so ist das Gesuch dem SECO zusammen mit einer Bescheinigung des Empfangsstaats einzureichen, die folgende Angaben enthalten muss:[^28]
 
 - a. die chemische Bezeichnung mit der CAS-Nummer und die genaue Menge der Chemikalie;
-- b. Name und Adresse der Endverbraucherin oder des Endverbrauchers;
+- b.[^29] Name und Adresse der Endempfängerin oder des Endempfängers;
 - c. eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
-- d. eine Bestätigung, dass die Chemikalie nur für Zwecke verwendet wird, die nach dem CWÜ<sup>[^12]</sup> nicht verboten sind;
-- e.[^13] eine Bestätigung, dass die Chemikalie nicht wieder ausgeführt wird.
+- d. eine Bestätigung, dass die Chemikalie nur für Zwecke verwendet wird, die nach dem CWÜ<sup>[^30]</sup> nicht verboten sind;
+- e.[^31] eine Bestätigung, dass die Chemikalie nicht wieder ausgeführt wird.
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> ...[^32]
 
 ###### Art. 16 Ringversuche
 
@@ -214,50 +228,64 @@ Erfolgt die Ausfuhr in einen Nichtvertragsstaat, so ist das Gesuch dem SECO zusa
 
 <sup>2</sup> Das Verbot der Wiederausfuhr nach Artikel 9 ist nicht anwendbar.
 
-###### Art. 17 Bewilligungsfreie Ausfuhr
+###### Art. 17 Pflichten bei der Ein- und Ausfuhr[^33]
 
-<sup>1</sup> Wer Chemikalien ausführt, die unter die Zolltarifkapitel[^15] 28–30 (Tarifnummern 3002.1100–9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht bewilligungspflichtig ist, muss auf der Ausfuhrzollanmeldung den Vermerk «bewilligungsfrei» anbringen.[^16]
+<sup>1</sup> Wer Chemikalien ausführt, die unter die Zolltarifkapitel[^34] 28–30 (Tarifnummern 3002.1100–9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht bewilligungspflichtig ist, muss auf der Ausfuhrzollanmeldung den Vermerk «bewilligungsfrei» anbringen.[^35]
 
 <sup>2</sup> Auf Verlangen des SECO muss jederzeit nachgewiesen werden können, dass die Ausfuhr zu Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt zehn Jahre nach der Zollveranlagung.
+
+<sup>3</sup> Wer Güter mit einer Bewilligung ein- oder ausführt, muss in der Zollanmeldung die Bewilligungsart, die Bewilligungsstelle und die Bewilligungsnummer angeben.[^36]
 
 ###### Art. 18 Durchfuhr
 
 <sup>1</sup> Die Zollorgane können Transporte mit Chemikalien, die zur Durchfuhr bestimmt sind, für Abklärungen anhalten.
 
-<sup>2</sup> Die Durchfuhr ist nur erlaubt, wenn die Ausfuhr den Vorschriften des Ursprungslandes oder Herkunftslandes entspricht.
+<sup>2</sup> Das SECO verweigert die Durchfuhr, wenn die Ausfuhr gegen Vorschriften des Ursprungs- oder Herkunftslandes verstösst oder Grund zur Annahme besteht, dass sie dem CWÜ[^37] widerspricht.[^38]
 
 <sup>3</sup> Das mit der Durchfuhr beauftragte Unternehmen hat den Nachweis nach Absatz 2 beim Verbringen in das Zollgebiet zu liefern. In begründeten Fällen kann der Nachweis nach Absprache mit der zuständigen Behörde zu einem späteren Zeitpunkt erfolgen.
 
-<sup>4</sup> Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ<sup>[^17]</sup> widerspricht, so verbietet das SECO diese.
+<sup>4</sup> ...[^39]
 
 <sup>5</sup> Der Durchfuhr gleichgestellt ist die Auslagerung aus einem offenen Zolllager, einem Lager für Massengüter oder einem Zollfreilager.
 
 ## 3. Abschnitt: Verfahren
 
-###### Art. 19 Bewilligungsgesuche
+###### Art. 19 Bescheinigungen des Empfangsstaats[^40]
 
-<sup>1</sup> Bewilligungsgesuche sind auf dem vom SECO herausgegebenen Formular einzureichen.
+<sup>1</sup> ...[^41]
 
-<sup>2</sup> Bescheinigungen des Empfangsstaates nach den Artikeln 13 Absatz 4 und 15 Absatz 2 können in deutscher, französischer, italienischer oder englischer Sprache eingereicht werden. Übersetzungen aus anderen Sprachen ist eine amtliche Beglaubigung beizulegen.[^18]
+<sup>2</sup> Bescheinigungen des Empfangsstaates nach den Artikeln 13 Absatz 4 und 15 Absatz 2 können in deutscher, französischer, italienischer oder englischer Sprache eingereicht werden. Übersetzungen aus anderen Sprachen ist eine amtliche Beglaubigung beizulegen.[^42]
 
-###### Art. 20 Verweigerung der Bewilligungen
+###### Art. 19a[^43] Bewilligungsvoraussetzungen
 
-<sup>1</sup> Die Bewilligung wird nicht erteilt, wenn die beabsichtigte Tätigkeit dem CWÜ<sup>[^19]</sup> widerspricht.
+<sup>1</sup> Bewilligungen werden nur natürlichen oder juristischen Personen erteilt, die ihren Wohnsitz beziehungsweise ihren Sitz oder ihre Niederlassung im schweizerischen Zollgebiet oder in einem schweizerischen Zollausschlussgebiet haben.
+
+<sup>2</sup> Für die Erteilung einer Bewilligung an eine juristische Person ist der Nachweis einer zuverlässigen firmeninternen Kontrolle der Einhaltung der Vorschriften der Güterkontrollgesetzgebung zu erbringen.
+
+<sup>3</sup> Generalausfuhrbewilligungen (GAB) werden nur an juristische Personen erteilt, die im schweizerischen oder liechtensteinischen Handelsregister eingetragen sind. Hochschulen und öffentliche Institutionen sind von dieser Anforderung ausgenommen.
+
+###### Art. 20[^44] Verweigerung von Bewilligungen
+
+<sup>1</sup> Die Verweigerung von Bewilligungen richtet sich nach Artikel 6 GKG.
 
 <sup>2</sup>
 
-Die Generalausfuhrbewilligung (GAB) wird nicht erteilt, wenn die Gesuchstellerin oder der Gesuchsteller oder ein Mitglied ihrer oder seiner Organe in den letzten zwei Jahren vor Einreichung des Gesuches rechtskräftig verurteilt wurde wegen Widerhandlungen gegen:
+Eine GAB wird nicht erteilt, wenn die gesuchstellende natürliche Person oder die Mitglieder der Organe der gesuchstellenden juristischen Person in den zwei Jahren vor der Einreichung des Gesuches rechtskräftig verurteilt worden sind wegen Widerhandlungen gegen:
 
-- a. das Güterkontrollgesetz vom 13. Dezember 1996,
-- b. Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes vom 13. Dezember 1996<sup>[^20]</sup>, des Kernenergiegesetzes vom 21. März 2003[^21] oder des Bundesgesetzes vom 25. Juni 1982<sup>[^22]</sup> über aussenwirtschaftliche Massnahmen.
+- a. das GKG;
+- b. das Kriegsmaterialgesetz vom 13. Dezember 1996[^45];
+- c. das Waffengesetz vom 20. Juni 1997[^46];
+- d. das Sprengstoffgesetz vom 25. März 1977[^47];
+- e. das Kernenergiegesetz vom 21. März 2003[^48];
+- f. das Bundesgesetz vom 25. Juni 1982[^49] über aussenwirtschaftliche Massnahmen.
 
 ###### Art. 21 Einzelbewilligungen
 
-<sup>1</sup> Das SECO kann einer natürlichen oder juristischen Person, die ihren Wohnsitz beziehungsweise eine Niederlassung im schweizerischen Zollgebiet oder in einem der schweizerischen Zollausschlussgebiete hat, für die Einfuhr von Chemikalien nach den Chemikalienlisten sowie deren Ausfuhr eine Einzelbewilligung erteilen.
+<sup>1</sup> Einzelbewilligungen werden erteilt für die Einfuhr von Chemikalien der Liste 1 sowie für die Ausfuhr von Chemikalien der Listen 1, 2 und 3.[^50]
 
 <sup>2</sup> Eine Einzelbewilligung ist nicht übertragbar.
 
-<sup>3</sup> Sie ist für zwei Jahre gültig. Ihre Gültigkeitsdauer kann einmal um zwei Jahre verlängert werden.[^23]
+<sup>3</sup> Sie ist für zwei Jahre gültig. Ihre Gültigkeitsdauer kann einmal um zwei Jahre verlängert werden.[^51]
 
 <sup>4</sup> Sie kann mit Bedingungen und Auflagen verbunden werden.
 
@@ -270,7 +298,7 @@ Das SECO widerruft die Bewilligung, wenn:
 
 ###### Art. 22 Generalausfuhrbewilligung
 
-<sup>1</sup> Das SECO kann einer natürlichen oder juristischen Person, die im schweizerischen oder liechtensteinischen Handelsregister eingetragen ist, für die Ausfuhr von Chemikalien der Listen 2B und 3 eine GAB erteilen.
+<sup>1</sup> GAB werden erteilt für die Ausfuhr von Chemikalien der Listen 2B und 3.[^52]
 
 <sup>2</sup> Eine GAB kann auch für Ringversuche nach Artikel 16 erteilt werden.
 
@@ -285,13 +313,12 @@ Das SECO widerruft die Bewilligung, wenn:
 - a. die Voraussetzungen für eine Erteilung nicht mehr gegeben sind;
 - b. die an die Bewilligung geknüpften Bedingungen und Auflagen nicht eingehalten werden.
 
-###### Art. 23 Voraussetzung für die Erteilung einer GAB
+###### Art. 23[^53] Nachweise für die Erteilung einer GAB
 
-Eine GAB kann erteilt werden, wenn die Chemikalien für Endverbraucherinnen oder Endverbraucher mit Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ[^24] bestimmt sind und die Gesuchstellerin oder der Gesuchsteller nachweisen kann, dass:
+Eine GAB kann erteilt werden, wenn die Chemikalien für eine Endempfängerin oder einen Endempfänger mit Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ[^54] bestimmt sind und die Gesuchstellerin oder der Gesuchsteller nachweisen kann, dass:
 
-- a. die Tätigkeit der Endverbraucherin oder des Endverbrauchers mit dem CWÜ vereinbar sind;
-- b. sie oder er grenzüberschreitende Geschäfte ordnungsgemäss abwickelt; und
-- c. sie oder er bei der Ausfuhr eine zuverlässige firmeninterne Kontrolle gewährleistet.
+- a. die Tätigkeit der Endempfängerin oder des Endempfängers mit dem CWÜ vereinbar ist; und
+- b. sie oder er grenzüberschreitende Geschäfte ordnungsgemäss abwickelt.
 
 ###### Art. 24 Auflagen für Inhaberinnen und Inhaber einer GAB
 
@@ -309,11 +336,11 @@ Die Inhaberin oder der Inhaber einer GAB muss folgende Auflagen erfüllen:
 
 <sup>1</sup>
 
-Das Labor Spiez und die Inhaberin oder der Inhaber einer Bewilligung nach Artikel 11 haben dem Labor Spiez Folgendes zu melden:
+Das Labor Spiez und die Inhaberin oder der Inhaber einer Bewilligung nach Artikel 11 haben dem Labor Spiez innert folgender Fristen Folgendes zu melden:
 
-- a. die Herstellung, die Verarbeitung und den Verbrauch von Chemikalien der Liste 1 im abgelaufenen Kalenderjahr mit genauen Mengenangaben, einschliesslich der gelagerten Mengen;
-- b. alle Änderungen, die an der Anlage im abgelaufenen Kalenderjahr durchgeführt wurden;
-- c. vor Jahresbeginn: die voraussichtlichen Tätigkeiten im folgenden Kalenderjahr.
+- a. bis 45 Tage nach Jahresende: die Herstellung, die Verarbeitung und den Verbrauch von Chemikalien der Liste 1 im abgelaufenen Kalenderjahr mit genauen Mengenangaben, einschliesslich der gelagerten Mengen;
+- b. bis 45 Tage nach Jahresende: alle Änderungen, die an der Anlage im abgelaufenen Kalenderjahr durchgeführt wurden;
+- c. bis 120 Tage vor Jahresbeginn: die voraussichtlichen Tätigkeiten im folgenden Kalenderjahr.[^55]
 
 <sup>2</sup> Geplante Änderungen an der Anlage sind dem Labor Spiez spätestens 200 Tage, bevor die Änderungen vorgenommen werden soll, zu melden.
 
@@ -329,10 +356,10 @@ Die Herstellung, die Verarbeitung und der Verbrauch von Chemikalien der Liste 2 
 
 <sup>2</sup>
 
-Die jährlichen Meldungen umfassen:
+Innert folgender Fristen sind zu melden:
 
-- a. nach Jahresende eine Meldung über die Tätigkeiten im abgelaufenen Kalenderjahr;
-- b. vor Jahresbeginn eine Meldung über die voraussichtlichen Tätigkeiten im folgenden Kalenderjahr.
+- a. bis 45 Tage nach Jahresende: die Tätigkeiten im abgelaufenen Kalenderjahr;
+- b. bis 105 Tage vor Jahresbeginn: die voraussichtlichen Tätigkeiten im folgenden Kalenderjahr.[^56]
 
 <sup>3</sup>
 
@@ -367,10 +394,10 @@ Die Meldepflichten nach Artikel 26 gelten auch für Chemikalien:
 
 <sup>2</sup>
 
-Die jährlichen Meldungen umfassen:
+Innert folgender Fristen sind zu melden:
 
-- a. nach Jahresende eine Meldung über die Tätigkeiten im abgelaufenen Kalenderjahr;
-- b. vor Jahresbeginn eine Meldung über die voraussichtlichen Tätigkeiten im folgenden Kalenderjahr.
+- a. bis 45 Tage nach Jahresende: die Tätigkeiten im abgelaufenen Kalenderjahr;
+- b. bis 105 Tage vor Jahresbeginn: die voraussichtlichen Tätigkeiten im folgenden Kalenderjahr.[^57]
 
 <sup>3</sup>
 
@@ -397,12 +424,12 @@ Die Meldepflichten nach Artikel 28 gelten auch für Chemikalien:
 
 <sup>1</sup>
 
-Hersteller von DOC-Chemikalien haben dem Labor Spiez jährlich zu melden:
+Hersteller von DOC-Chemikalien haben dem Labor Spiez bis 45 Tage nach Jahresende zu melden:[^58]
 
 - a. im welchem Werk im abgelaufenen Kalenderjahr gesamthaft mehr als 200 t DOC-Chemikalien hergestellt wurden;
 - b. in welchem Betrieb oder in welchen Betrieben vom gemeldeten Werk im abgelaufenen Kalenderjahr mehr als 30 t einer PSF-Chemikalie hergestellt wurden.
 
-<sup>2</sup> Werke, die ausschliesslich Explosivstoffe oder Kohlenwasserstoffverbindungen herstellen, müssen nicht gemeldet werden.
+<sup>2</sup> Werke, die ausschliesslich Explosivstoffe oder Kohlenwasserstoffverbindungen herstellen und Werke, die DOC-Chemikalien ausschliesslich durch biochemische oder biologische Prozesse herstellen, müssen nicht gemeldet werden.[^59]
 
 <sup>3</sup>
 
@@ -417,7 +444,7 @@ Die Meldungen müssen folgende Angaben enthalten:
 
 ###### Art. 31 Ein- und Ausfuhr von Chemikalien der Liste 1
 
-<sup>1</sup> Die Inhaberin oder der Inhaber einer Bewilligung nach Artikel 21 oder 22 hat dem Labor Spiez nach Jahresende Meldung zu erstatten über die im abgelaufenen Kalenderjahr tatsächlich ein- und ausgeführten Mengen von Chemikalien der Liste 1, unter Angabe des Herkunfts- und des Bestimmungslandes.
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Bewilligung nach Artikel 21 oder 22 hat dem Labor Spiez bis 45 Tage nach Jahresende Meldung zu erstatten über die im abgelaufenen Kalenderjahr tatsächlich ein- und ausgeführten Mengen von Chemikalien der Liste 1, unter Angabe des Herkunfts- und des Bestimmungslandes.[^60]
 
 <sup>2</sup> Bei Mischungen ist der Anteil der bewilligungspflichtigen Chemikalie anzugeben.
 
@@ -425,7 +452,7 @@ Die Meldungen müssen folgende Angaben enthalten:
 
 <sup>1</sup>
 
-Die Inhaberin oder der Inhaber einer Bewilligung nach Artikel 21 oder 22 hat dem Labor Spiez nach Jahresende Meldung zu erstatten über die im abgelaufenen Kalenderjahr tatsächlich ausgeführten Mengen von Chemikalien der Listen 2 und 3, unter Angabe des Bestimmungslandes, wenn folgende Mengen überschritten werden:
+Die Inhaberin oder der Inhaber einer Bewilligung nach Artikel 21 oder 22 hat dem Labor Spiez bis 45 Tagenach Jahresende Meldung zu erstatten über die im abgelaufenen Kalenderjahr tatsächlich ausgeführten Mengen von Chemikalien der Listen 2 und 3, unter Angabe des Bestimmungslandes, wenn folgende Mengen überschritten werden:[^61]
 
 - a. 1 kg einer Chemikalie der Liste 2A, die mit «*» gekennzeichnet ist;
 - b. 100 kg einer Chemikalie der Liste 2A, die nicht mit «*» gekennzeichnet ist;
@@ -441,7 +468,7 @@ Sie oder er hat dem Labor Spiez nach Jahresende Meldung zu erstatten über die i
 - c. 100 kg einer Chemikalie der Liste 2B;
 - d. 100 kg einer Chemikalie der Liste 3.
 
-<sup>3</sup> Bei Mischungen ist das tatsächliche Gewicht der meldepflichtigen Chemikalie anzugeben.
+<sup>3</sup> Die Meldepflicht für Mischungen von Chemikalien der Listen 2 und 3 gilt für Konzentrationsschwellen nach Artikel 27 oder 29. Bei diesen Mischungen ist das tatsächliche Gewicht der meldepflichtigen Chemikalie anzugeben.[^62]
 
 ## 3. Abschnitt: Schutzmassnahmen
 
@@ -495,7 +522,7 @@ Das Begleitteam nimmt unter anderem folgende Aufgaben wahr:
 - g. Es entscheidet über Beschwerden und allfällige Massnahmen, die sich daraus ergeben.
 - h. Es nimmt den Bericht mit den vorläufigen Feststellungen des Inspektionsteams entgegen und sorgt dafür, dass die Vertreterinnen und Vertreter des Werks Zugriff darauf haben.
 
-<sup>2</sup> Die Haftung für Schäden, die auf widerrechtliches Verhalten der Vertreterinnen und Vertreter des Bundes im Begleitteam zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^25].
+<sup>2</sup> Die Haftung für Schäden, die auf widerrechtliches Verhalten der Vertreterinnen und Vertreter des Bundes im Begleitteam zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^63].
 
 ###### Art. 38 Inspektionsvereinbarungen
 
@@ -517,7 +544,7 @@ Die Vertreterinnen und Vertreter des Werks haben bei Inspektionen mitzuwirken, i
 - d. die zur Erfüllung des Inspektionsauftrags notwendige Unterstützung gewähren;
 - e. auf Verlangen des Inspektionsteams Proben entnehmen und Fotoaufnahmen von Gegenständen oder Gebäuden innerhalb des Werks anfertigen oder das Begleitteam dabei unterstützen;
 - f. auf Verlangen des Inspektionsteams und in dessen Anwesenheit Analysen vornehmen oder es dabei unterstützen, soweit dies zur Durchführung der Inspektion erforderlich ist und keine Sicherheitsbedenken entgegenstehen;
-- g. dem Inspektionsteam durch Vorlage geeigneter Unterlagen oder auf sonstige Weise darlegen, dass Teile und Gegenstände des Werks, zu denen im Laufe der Inspektion oder Untersuchung kein Zugang gewährt wurde, nicht für Zwecke verwendet wurden oder werden, die nach dem CWÜ[^26] verboten sind;
+- g. dem Inspektionsteam durch Vorlage geeigneter Unterlagen oder auf sonstige Weise darlegen, dass Teile und Gegenstände des Werks, zu denen im Laufe der Inspektion oder Untersuchung kein Zugang gewährt wurde, nicht für Zwecke verwendet wurden oder werden, die nach dem CWÜ[^64] verboten sind;
 - h. zur Überprüfung der vorläufigen Inspektionsermittlungen und zur Klärung von Unklarheiten beitragen;
 - i. den Bundesbehörden die für die Aushandlung und den Abschluss von Inspektionsvereinbarungen erforderlichen Auskünfte erteilen.
 
@@ -529,7 +556,7 @@ Die Vertreterinnen und Vertreter des Werks haben bei Inspektionen mitzuwirken, i
 
 <sup>1</sup>
 
-Das Inspektionsteam ist, soweit dies zur Durchführung der Inspektionen nach den Artikeln VI und IX CWÜ[^27] erforderlich ist, befugt, insbesondere:
+Das Inspektionsteam ist, soweit dies zur Durchführung der Inspektionen nach den Artikeln VI und IX CWÜ[^65] erforderlich ist, befugt, insbesondere:
 
 - a. Grundstücke und Räume während der üblichen Betriebs- und Geschäftszeiten zu betreten und zu besichtigen;
 - b. die nach dem CWÜ zugelassene Ausrüstung unter Berücksichtigung der in der Anlage bestehenden Sicherheitsvorschriften zu benützen;
@@ -551,7 +578,7 @@ Es ist, soweit dies zur Durchführung von Inspektionen nach Artikel IX CWÜ erfo
 
 ###### Art. 41
 
-Nach Artikel 15 des Güterkontrollgesetzes vom 13. Dezember 1996 wird mit Busse bis zu 100 000 Franken bestraft, wer:
+Nach Artikel 15 GKG wird mit Busse bis zu 100 000 Franken bestraft, wer:[^66]
 
 - a. vorsätzlich oder fahrlässig gegen die Meldepflichten nach den Artikeln 3, 25, 26, 28 und 30–34 verstösst;
 - b. Inspektionen nach Artikel 35 verhindert oder sich weigert, seine Mitwirkungspflichten bei solchen Inspektionen nach Artikel 39 zu erfüllen.
@@ -560,7 +587,7 @@ Nach Artikel 15 des Güterkontrollgesetzes vom 13. Dezember 1996 wird mit Busse 
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
-Die Chemikalienkontrollverordnung vom 17. Oktober 2007[^28] wird aufgehoben.
+Die Chemikalienkontrollverordnung vom 17. Oktober 2007[^67] wird aufgehoben.
 
 ###### Art. 43 Inkrafttreten
 
@@ -568,11 +595,11 @@ Diese Verordnung tritt am 1. Oktober 2013 in Kraft.
 
 Anhang
 
-(Art. 1 Abs. 2 und 3)
+(Art. 1 Abs. 2 und 3, 2 Bst. g)
 
-# Chemikalienlisten<sup>[^29]</sup>
+# Chemikalienlisten<sup>[^68]</sup>
 
-(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 3. Juni 2016[^30])
+(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 3. Juni 2016[^69])
 
 | Liste 1A | Toxische Chemikalien | CAS-Nr. |
 |---|---|---|
@@ -639,7 +666,7 @@ Anhang
 |  | Dimethylmethylphosphonat | 756-79-6 |
 |  | *Ausnahme:* Fonofos: O-Ethyl-S-phenylethyldithiophosphonat | 944-22-9 |
 | 5. | N,N-Dialkyl (Me, Et, n-Pr oder i-Pr)-phosphoramiddihalogenide |  |
-| 6. | Diakyl (Me, Et, n-Pr oder i-Pr)-N,N-dialkyl<br>(Me, Et, n-Pr oder i-Pr)-phosphoramidate |  |
+| 6. | Dialkyl (Me, Et, n-Pr oder i-Pr)-N,N-dialkyl<br>(Me, Et, n-Pr oder i-Pr)-phosphoramidate |  |
 | 7. | Arsentrichlorid | 7784-34-1 |
 | 8. | 2,2-Diphenyl-2-hydroxyessigsäure | 76-93-7 |
 | 9. | Chinuclidin-3-ol | 1619-34-7 |
@@ -676,32 +703,71 @@ Anhang
 | 17. | Triethanolamin | 102-71-6 |
 
 [^1]: SR 946.202
-[^2]: SR 0.515.08
+[^2]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
 [^3]: SR 0.515.08
-[^4]: Fassung gemäss Anhang 8 Ziff. 3 der Güterkontrollverordnung vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2195).
-[^5]: SR 0.515.08
-[^6]: SR 0.515.08
-[^7]: www.opcw.org
-[^8]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 517).
-[^9]: Vom Chemical Abstract Service (www.cas.org) festgelegte Nummer zur Identifizierung der Stoffe.
-[^10]: Aufgehoben durch Ziff. I der V vom 28. Jan. 2015, mit Wirkung seit 1. März 2015 (AS 2015 517).
-[^11]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 517).
-[^12]: SR 0.515.08
-[^13]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 517).
-[^14]: Aufgehoben durch Ziff. I der V vom 28. Jan. 2015, mit Wirkung seit 1. März 2015 (AS 2015 517).
-[^15]: SR 632.10 Anhang
-[^16]: Fassung gemäss Anhang 3 Ziff. 15 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
-[^17]: SR 0.515.08
-[^18]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 517).
-[^19]: SR 0.515.08
-[^20]: SR 514.51
-[^21]: SR 732.1
-[^22]: SR 946.201
-[^23]: Fassung gemäss Anhang 8 Ziff. 3 der Güterkontrollverordnung vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2195).
-[^24]: SR 0.515.08
-[^25]: SR 170.32
-[^26]: SR 0.515.08
-[^27]: SR 0.515.08
-[^28]: [AS 2007 5057, 2009 6937 Anhang 4 II 23]
-[^29]: Massgebend für die Kontrolle sind die Namen der Chemikalien. Die CAS-Nummer darf nicht als alleiniges Kriterium zur Identifikation der Verbindung dienen. Verschiedene Listeneinträge stehen für «Familien», die aus Hunderten von strukturell ähnlichen Substanzen bestehen.
-[^30]: SR 946.202.1
+[^4]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^5]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^6]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^7]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^8]: SR 0.515.08
+[^9]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^10]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^11]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^12]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^13]: SR 311.0
+[^14]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^15]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^16]: SR 0.515.08
+[^17]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^18]: SR 0.515.08
+[^19]: www.opcw.org
+[^20]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^21]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^22]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^23]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^24]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015 (AS 2015 517). Aufgehoben durch Ziff. I der V vom 17. Sept. 2021, mit Wirkung seit 1. Nov. 2021 (AS 2021 595).
+[^25]: Vom Chemical Abstract Service (www.cas.org) festgelegte Nummer zur Identifizierung der Stoffe.
+[^26]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^27]: Aufgehoben durch Ziff. I der V vom 28. Jan. 2015, mit Wirkung seit 1. März 2015 (AS 2015 517).
+[^28]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 517).
+[^29]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^30]: SR 0.515.08
+[^31]: Eingefügt durch Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 517).
+[^32]: Aufgehoben durch Ziff. I der V vom 28. Jan. 2015, mit Wirkung seit 1. März 2015 (AS 2015 517).
+[^33]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^34]: SR 632.10 Anhang
+[^35]: Fassung gemäss Anhang 3 Ziff. 15 der V vom 10. Juni 2016 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
+[^36]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^37]: SR 0.515.08
+[^38]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^39]: Aufgehoben durch Ziff. I der V vom 17. Sept. 2021, mit Wirkung seit 1. Nov. 2021 (AS 2021 595).
+[^40]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^41]: Aufgehoben durch Ziff. I der V vom 17. Sept. 2021, mit Wirkung seit 1. Nov. 2021 (AS 2021 595).
+[^42]: Fassung gemäss Ziff. I der V vom 28. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 517).
+[^43]: Eingefügt durch Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^44]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^45]: SR 514.51
+[^46]: SR 514.54
+[^47]: SR 941.41
+[^48]: SR 732.1
+[^49]: SR 946.201
+[^50]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^51]: Fassung gemäss Anhang 8 Ziff. 3 der Güterkontrollverordnung vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2195).
+[^52]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^53]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^54]: SR 0.515.08
+[^55]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^56]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^57]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^58]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^59]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^60]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^61]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^62]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^63]: SR 170.32
+[^64]: SR 0.515.08
+[^65]: SR 0.515.08
+[^66]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 595).
+[^67]: [AS 2007 5057, 2009 6937 Anhang 4 II 23]
+[^68]: Massgebend für die Kontrolle sind die Namen der Chemikalien. Die CAS-Nummer darf nicht als alleiniges Kriterium zur Identifikation der Verbindung dienen. Verschiedene Listeneinträge stehen für «Familien», die aus Hunderten von strukturell ähnlichen Substanzen bestehen.
+[^69]: SR 946.202.1
