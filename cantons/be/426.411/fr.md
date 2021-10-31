@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192537/fr"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/242406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection du patrimoine (OPat)
-du 25.10.2000 (état au 01.01.2021)
+du 25.10.2000 (état au 01.11.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 37 de la loi du 8 septembre 1999 sur la protection du patrimoine
@@ -43,16 +43,13 @@ leur incombent dans ce domaine.
 
 Elles peuvent notamment:
 
-a*
-
-b
-
-1)
-
-s'occuper des monuments historiques dignes de conservation qui ne font
+a * s'occuper des monuments historiques dignes de conservation qui ne font
 pas partie d'un ensemble bâti inventorié dans le recensement architectural (art. 10c, al. 1, 1re phrase de la loi du 9 juin 1985 sur les constructions
 [LC]2));
+b
 donner un avis en matière de constructions et de transformations intervenant sur un site sensible du point de vue de la protection du patrimoine.
+
+1)
 
 RSB 426.41
 RSB 721.0
@@ -74,8 +71,8 @@ Recensement et examen
 1
 Les services chargés de recenser et d'examiner des objets prennent contact
 en temps utile avec les propriétaires afin de convenir d'une date et d'un mode
-de procéder, dans la mesure où il ne s'agit pas seulement d'effectuer une brève
-visite extérieure de l'objet.
+de procéder, dans la mesure où il ne s'agit pas seulement d'effectuer une
+brève visite extérieure de l'objet.
 2
 
 Les propriétaires privés d'un objet peuvent faire valoir par écrit des dommages causés lors du recensement et de l'examen, auprès de l'autorité qui a
@@ -103,9 +100,8 @@ Les détails de la collaboration entre le canton et ces sociétés éditrices so
 fixés par contrat.
 3
 
-La Direction de l'instruction publique constitue des commissions spécialisées
-chargées d'encadrer le canton sur le plan technique pour les prestations qu'il
-doit fournir conformément au contrat. *
+La Direction de l'instruction publique et de la culture constitue des commissions spécialisées chargées d'encadrer le canton sur le plan technique pour les
+prestations qu'il doit fournir conformément au contrat. *
 
 3
 
@@ -116,7 +112,7 @@ Art. 6
 Champ d'application
 1
 La liste du patrimoine mobilier comprend les biens du patrimoine mobilier qui
-appartiennent au canton ou à ses institutions de droit public ainsi qu'à des col lectivités de droit public au sens de la loi sur les communes.
+appartiennent au canton ou à ses institutions de droit public ainsi qu'à des collectivités de droit public au sens de la loi sur les communes.
 2
 
 La liste comprend en outre les biens du patrimoine mobilier qui appartiennent
@@ -138,7 +134,7 @@ sous réserve de la lettre b,
 b
 l'Office des affaires communales et de l'organisation du territoire pour les
 archives des 20e et 21e siècles des collectivités de droit public au sens de
-la loi du 16 mars 1998 sur les communes (LCo) 1),
+la loi du 16 mars 1998 sur les communes (LCo)3),
 c
 l'Office de la culture pour les fonds des musées et les uvres d'art, pour
 les découvertes archéologiques (Service archéologique) et d'autres biens
@@ -157,7 +153,7 @@ Les listes sont publiques, sous réserve de la législation concernant la protec
 
 S'il y a désaccord à propos de l'admission d'un bien du patrimoine mobilier
 sur la liste ou à propos du caractère patrimonial d'un objet, la Direction compétente en la matière ou la Chancellerie d'Etat tranche. *
-1)
+3)
 
 RSB 170.11
 
@@ -178,12 +174,13 @@ protection du patrimoine. Dans ce cas, l'article 8, alinéa 3 s'applique par ana
 3
 
 Un exemplaire des listes et des inventaires de tiers visés à l'alinéa 1 doit être
-déposé au service compétent du canton. Toute dérogation à cette obligation relève du service compétent du canton. *
+déposé au service compétent du canton. Toute dérogation à cette obligation
+relève du service compétent du canton. *
 Art. 10
 Autorisation et obligation d'information
 1
 Si un bien du patrimoine mobilier recensé doit être déplacé durablement hors
-du canton de Berne, il y a lieu de requérir l'approbation de la Direction compé tente en la matière ou de la Chancellerie d'Etat.
+du canton de Berne, il y a lieu de requérir l'approbation de la Direction compétente en la matière ou de la Chancellerie d'Etat.
 2
 
 Les autres actes juridiques qui ne portent pas atteinte aux caractéristiques du
@@ -219,17 +216,17 @@ Art. 13
 Classement d'office
 1. Procédure
 1
-La demande formelle de classement d'office au Conseil-exécutif incombe toujours à la Direction de l'instruction publique.
+La demande formelle de classement d'office au Conseil-exécutif incombe toujours à la Direction de l'instruction publique et de la culture. *
 2
 
-La Direction de l'instruction publique entend les intéressés avant la présentation de la demande et soumet le résultat de l'audition au Conseil-exécutif en
-même temps que sa demande.
+La Direction de l'instruction publique et de la culture entend les intéressés
+avant la présentation de la demande et soumet le résultat de l'audition au
+Conseil-exécutif en même temps que sa demande. *
 3
 
-La Direction de l'instruction publique peut compléter la demande par un rapport de la commission spécialisée compétente. Pour les classements visés à
-l'article 15, alinéa 3 (absence d'inscription dans un inventaire) et alinéa 4 (détails d'architecture intérieure, agencement des pièces et équipements fixes
-d'un bien du patrimoine immobilier appartenant à des particuliers) de la loi sur
-la protection du patrimoine, ce rapport est obligatoire.
+Elle peut compléter la demande par un rapport de la commission spécialisée
+compétente. Pour les classements visés à l'article 15, alinéa 3 (absence d'inscription dans un inventaire) et alinéa 4 (détails d'architecture intérieure, agencement des pièces et équipements fixes d'un bien du patrimoine immobilier appartenant à des particuliers) de la loi sur la protection du patrimoine, ce rapport
+est obligatoire. *
 Art. 14
 2. Transformations
 1
@@ -240,7 +237,7 @@ Art. 15
 3. Rétablissement
 1
 L'autorité de la police des constructions statue sur le rétablissement du bien
-dans l'état conforme au droit (art. 17, al. 3 LPat 1)) après entente avec l'Office de
+dans l'état conforme au droit (art. 17, al. 3 LPat4)) après entente avec l'Office de
 la culture.
 Art. 16
 4. Annulation et modification du classement
@@ -252,7 +249,7 @@ La procédure peut être engagée d'office, à la demande d'une autorité ou d'u
 service administratif de la Confédération, du canton ou de la commune, ou à la
 demande des propriétaires.
 
-1)
+4)
 
 RSB 426.41
 
@@ -310,30 +307,31 @@ Art. 21
 2. Retardement des travaux de construction
 1
 Les fouilles réalisées conformément à l'article 20 ou en vertu de l'article 10f
-de la loi sur les constructions1) ne justifient aucune obligation d'indemnisation
+de la loi sur les constructions5) ne justifient aucune obligation d'indemnisation
 en cas de retardement des travaux de construction.
 Art. 22
 Participation financière
 1
 La participation financière des communes ou d'autres organismes chargés de
 tâches publiques au sens de l'article 24, alinéa 3 de la loi sur la protection du
-patrimoine2) se monte en principe à un tiers.
+patrimoine6) se monte en principe à un tiers.
 2
 
-La Direction de l'instruction publique peut, sur demande, réduire la participation financière à un minimum de dix pour cent, si la participation financière visée à l'alinéa 1 ne peut pas être raisonnablement exigée ou est manifestement
-disproportionnée par rapport au coût du projet dans son ensemble.
+La Direction de l'instruction publique et de la culture peut, sur demande, réduire la participation financière à un minimum de dix pour cent, si la participation financière visée à l'alinéa 1 ne peut pas être raisonnablement exigée ou
+est manifestement disproportionnée par rapport au coût du projet dans son ensemble. *
 3
 
-La Direction de l'instruction publique peut augmenter la participation financière à un maximum de 50 pour cent, si cela apparaît raisonnable ou si la participation financière ne représente qu'une contribution infime aux frais du projet
-dans son ensemble.
+Elle peut augmenter la participation financière à un maximum de 50 pour
+cent, si cela apparaît raisonnable ou si la participation financière ne représente
+qu'une contribution infime aux frais du projet dans son ensemble. *
 4
 
 La participation financière est toujours fixée par décision de la Direction de
-l'instruction publique.
+l'instruction publique et de la culture. *
 Art. 23
 Autorisations
 1
-Les autorisations visées à l'article 25 de la loi sur la protection du patrimoine 3)
+Les autorisations visées à l'article 25 de la loi sur la protection du patrimoine 7)
 sont délivrées par le Service archéologique.
 2
 
@@ -351,9 +349,9 @@ Les découvertes archéologiques présentées dans les musées leur sont prêté
 
 Les modalités de détail, notamment la responsabilité de l'entretien des découvertes et leur recensement au sens des articles 6 à 11 sont fixées par contrat.
 
-1)
-2)
-3)
+5)
+6)
+7)
 
 RSB 721.0
 RSB 426.41
@@ -367,7 +365,7 @@ Art. 25
 Indemnisation
 1
 L'organe compétent en matière de finances fixe par décision l'indemnisation
-versée aux auteurs de la découverte (art. 26, al. 3 LPat 1)).
+versée aux auteurs de la découverte (art. 26, al. 3 LPat8)).
 
 5 Subventions cantonales
 5.1 Fonds ordinaires et Fonds de loterie
@@ -380,7 +378,7 @@ grâce à des prélèvements opérés sur le Fonds de loterie.
 Les subventions prélevées sur le Fonds de loterie sont régies par les dispositions de la législation sur les jeux d'argent. Les dispositions ci-après s'appliquent à titre complémentaire. *
 3
 
-Les indemnités (art. 28 LPat 2)) sont toujours financées avec des fonds ordinaires.
+Les indemnités (art. 28 LPat9)) sont toujours financées avec des fonds ordinaires.
 
 5.2 Aides financières pour la conservation et la restauration de
 monuments historiques
@@ -400,8 +398,8 @@ Les communes et les tiers sont tenus de signaler au Service cantonal des
 monuments historiques les subventions qu'ils octroient, afin que la coordination
 puisse être assurée.
 
-1)
-2)
+8)
+9)
 
 RSB 426.41
 RSB 426.41
@@ -482,10 +480,11 @@ Si le Service cantonal des monuments historiques exige des maîtres de l'ouvrage
 en découle une augmentation considérable des frais, ceux-ci peuvent être partiellement ou totalement pris en charge.
 2
 
+Peuvent également être partiellement ou totalement pris en charge:
+
 a
 b
 
-Peuvent également être partiellement ou totalement pris en charge:
 les frais de conservation et de restauration de monuments historiques
 d'une faible valeur d'utilisation,
 les frais engendrés par des études préalables et des projets alternatifs.
@@ -521,8 +520,8 @@ charges et les conditions auxquelles elle sont subordonnées ne sont pas remplie
 2
 
 Le remboursement des aides financières dans les cas prévus par la loi (art.
-32 LPat1)) est réservé.
-1)
+32 LPat10)) est réservé.
+10)
 
 RSB 426.41
 
@@ -549,14 +548,13 @@ Art. 36
 Autres buts
 1
 Les aides financières destinées à d'autres buts (art. 29, al. 1, lit. b, c et d
-LPat1)) sont promises ou sollicitées cas par cas par l'Office de la culture.
+LPat11)) sont promises ou sollicitées cas par cas par l'Office de la culture.
 
 6 Organisation
 Art. 37
 Services compétents du canton
 1
-Sauf disposition contraire de la présente ordonnance, la Direction de l'instruction publique, avec son Office de la culture, est le service compétent du canton
-pour tout ce qui touche à la protection du patrimoine.
+Sauf disposition contraire de la présente ordonnance, la Direction de l'instruction publique et de la culture, avec son Office de la culture, est le service compétent du canton pour tout ce qui touche à la protection du patrimoine. *
 2
 
 Les services spécialisés de l'Office de la culture sont le Service cantonal des
@@ -567,20 +565,20 @@ Les compétences des services cantonaux et communaux prévues dans la législati
 Art. 38
 Délégation de tâches aux communes
 1
-La délégation de tâches aux communes (art. 36, al. 2 LPat 2)) suppose que
+La délégation de tâches aux communes (art. 36, al. 2 LPat 12)) suppose que
 celles-ci disposent d'un service spécialisé doté des compétences et de l'infrastructure nécessaires.
 2
 
-La décision de la Direction de l'instruction publique définit en détail les tâches
-et les attributions qui sont déléguées. Elle peut être assortie de conditions et de
-charges et paraît dans la Feuille officielle cantonale.
+La décision de la Direction de l'instruction publique et de la culture définit en
+détail les tâches et les attributions qui sont déléguées. Elle peut être assortie
+de conditions et de charges et paraît dans la Feuille officielle cantonale. *
 3
 
 La décision doit fixer l'indemnité découlant de la délégation de tâches (art. 28
 LPat).
 
-1)
-2)
+11)
+12)
 
 RSB 426.41
 RSB 426.41
@@ -595,26 +593,26 @@ Commissions d'experts pour la protection du patrimoine et pour
 l'archéologie
 1. Composition
 1
-Sur proposition de la Direction de l'instruction publique, le Conseil-exécutif
-constitue pour quatre ans une commission d'experts consultative pour la protection du patrimoine et une commission d'experts consultative pour l'archéologie, composées chacune de sept à neuf membres.
+Sur proposition de la Direction de l'instruction publique et de la culture, le
+Conseil-exécutif constitue pour quatre ans une commission d'experts consultative pour la protection du patrimoine et une commission d'experts consultative
+pour l'archéologie, composées chacune de sept à neuf membres. *
 2
 
-La Direction de l'instruction publique désigne les représentants et les représentantes de l'Office de la culture et de ses services spécialisés qui participent
-aux séances des commissions avec voix consultative et droit de proposition.
+La Direction de l'instruction publique et de la culture désigne les représentants et les représentantes de l'Office de la culture et de ses services spécialisés qui participent aux séances des commissions avec voix consultative et
+droit de proposition. *
 3
 
-Exceptionnellement, les commissions d'experts peuvent faire appel à des experts et des expertes supplémentaires.
+Exceptionnellement, les commissions d'experts peuvent faire appel à des experts et des expertes supplémentaires. *
 4
 
 L'indemnité versée aux membres des commissions est régie par l'ordonnance
 du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
-membres des commissions cantonales1).
+membres des commissions cantonales13).
 Art. 40
 2. Tâches
 1
-Les commissions d'experts conseillent la Direction de l'instruction publique
-pour les questions fondamentales relevant de la protection du patrimoine et de
-l'archéologie.
+Les commissions d'experts conseillent la Direction de l'instruction publique et
+de la culture pour les questions fondamentales relevant de la protection du patrimoine et de l'archéologie. *
 2
 
 Les commissions d'experts sont notamment chargées des tâches suivantes:
@@ -632,7 +630,7 @@ rendre un avis en cas de litige.
 Les commissions d'experts peuvent être appelées à rendre un avis sur des
 questions interdirectionnelles relevant de la protection du patrimoine et de l'archéologie.
 
-1)
+13)
 
 RSB 152.256
 
@@ -644,7 +642,8 @@ RSB 152.256
 organisations *
 Art. 40a * Nomination
 1
-La Direction de l'instruction publique nomme les représentants et les représentantes du canton dans les organes de direction des organisations qui s'occupent principalement de la sauvegarde du patrimoine.
+La Direction de l'instruction publique et de la culture nomme les représentants
+et les représentantes du canton dans les organes de direction des organisations qui s'occupent principalement de la sauvegarde du patrimoine. *
 2
 
 Elle veille à une répartition équilibrée des sexes.
@@ -654,7 +653,7 @@ Art. 40b * Statut juridique
 Sauf dispositions contraires particulières applicables aux organisations, le
 mandat, la limite d’âge et les tâches des représentants et des représentantes
 du canton sont régies, sous réserve de l’alinéa 2, par l’ordonnance du 24 août
-1994 sur les représentants et les représentantes du canton 1).
+1994 sur les représentants et les représentantes du canton14).
 2
 
 Des personnes peuvent représenter le canton même si elles ont dépassé la limite d’âge fixée par la présente ordonnance lorsqu’un mandat en cours doit
@@ -668,7 +667,7 @@ Les conditions préalables à l'élaboration et à la gestion de la liste du pat
 Art. 42
 Classement selon l'ancien droit
 1
-Le transfert de l'inventaire des antiquités (art. 39 LPat 2)) dans la liste des
+Le transfert de l'inventaire des antiquités (art. 39 LPat15)) dans la liste des
 biens du patrimoine classés (art. 18) doit être terminé jusqu'au 31 décembre
 2001.
 2
@@ -680,21 +679,22 @@ Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-1)
-2)
-3)
+14)
 
-Ordonnance du 16 décembre 1998 sur les communes (OCo) 3):
+Ordonnance du 16 décembre 1998 sur les communes (OCo)16):
+
 RSB 153.15
 RSB 426.41
+16)
 RSB 170.111
+15)
 
 426.411
 2.
 
 14
 
-Ordonnance du 6 mars 1985 sur les constructions (OC)4):
+Ordonnance du 6 mars 1985 sur les constructions (OC)17):
 
 Art. 44
 Abrogation d'actes législatifs
@@ -724,7 +724,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2001.
 
 Berne, le 25 octobre 2000
 
-4)
+17)
 
 RSB 721.1
 
@@ -747,6 +747,20 @@ Décision
 21.12.2016
 08.02.2017
 02.12.2020
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 
 Entrée en vigueur
 01.01.2001
@@ -758,6 +772,20 @@ Entrée en vigueur
 01.01.2017
 01.04.2017
 01.01.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Elément
 
@@ -774,6 +802,20 @@ Art. 40a
 Art. 40b
 Art. 2 al. 2, a
 Art. 26 al. 2
+Art. 5 al. 3
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 4
+Art. 37 al. 1
+Art. 38 al. 2
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 40 al. 1
+Art. 40a al. 1
 
 première version
 modifié
@@ -782,6 +824,20 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -794,6 +850,20 @@ modifié
 17-002
 17-006
 20-133
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
 
 426.411
 
@@ -807,32 +877,74 @@ Décision
 Texte législatif
 Art. 2 al. 2, a
 Art. 5 al. 3
+Art. 5 al. 3
 Art. 8 al. 3
 Art. 9 al. 3
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 3
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 4
 Art. 26 al. 2
+Art. 37 al. 1
+Art. 38 al. 2
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 40 al. 1
 Titre 6a
 Art. 40a
+Art. 40a al. 1
 Art. 40b
 
 25.10.2000
 08.02.2017
 21.12.2016
+01.09.2021
 29.10.2008
 29.10.2008
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 02.12.2020
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 21.12.2016
 21.12.2016
+01.09.2021
 21.12.2016
 
 Entrée en vigueur
 01.01.2001
 01.04.2017
 01.01.2017
+01.11.2021
 01.01.2009
 01.01.2009
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.01.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.01.2017
 01.01.2017
+01.11.2021
 01.01.2017
 
 Modification
@@ -845,16 +957,44 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
+modifié
 introduit
 
 00-113
 17-006
 17-002
+21-067
 08-122
 08-122
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
 20-133
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
 17-002
 17-002
+21-067
 17-002
