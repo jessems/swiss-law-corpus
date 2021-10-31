@@ -4,8 +4,8 @@ sr: "0.831.109.367.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/253_260_260"
 title: "Convenzione sulla sicurezza sociale del 21 febbraio 1968 fra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d'Irlanda del Nord (con Protocollo finale)"
 lang: "it"
-version: "1969-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/253_260_260/19690401/it/xml/fedlex-data-admin-ch-eli-cc-1969-253_260_260-19690401-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/253_260_260/20211101/it/xml/fedlex-data-admin-ch-eli-cc-1969-253_260_260-20211101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,15 @@ RU **1969** 260; FF **1968** I 877
 
 Traduzione
 
-Convenzione<br>sulla sicurezza sociale fra la Confederazione Svizzera <br>e il Regno Unito di Gran Bretagna e d’Irlanda del Nord
+Convenzione<br>sulla sicurezza sociale fra la Confederazione Svizzera <br>e il Regno Unito di Gran Bretagna e d’Irlanda del Nord**<sup>[^1]</sup>**
 
-Conchiusa in Berna il 21 febbraio 1968<br>Approvata dall’Assemblea federale il 3 dicembre 1968[^1]<br>Entrata in vigore il 1° aprile 1969
+Conchiusa in Berna il 21 febbraio 1968<br>Approvata dall’Assemblea federale il 3 dicembre 1968[^2]<br>Entrata in vigore il 1° aprile 1969
 
-(Stato 1° aprile 1969)
+(Stato 1° novembre 2021)
 
 Il Consiglio federale svizzero<br>e il Governo del Regno Unito di Gran Bretagna <br>e d’Irlanda del Nord,
 
-avendo già disciplinato i reciproci rapporti in materia di sicurezza sociale mediante le convenzioni da essi sottoscritte a Berna, il 16 gennaio 1953[^2] e il 12 novembre 1959[^3];
+avendo già disciplinato i reciproci rapporti in materia di sicurezza sociale mediante le convenzioni da essi sottoscritte a Berna, il 16 gennaio 1953[^3] e il 12 novembre 1959[^4];
 
 animati dal desiderio di ampliare il campo d’applicazione di detti accordi e, segnatamente, di dar maggior forza al principio della parità di trattamento fra i cittadini delle Parti contraenti nell’ambito delle rispettive legislazioni d’assicurazioni sociali,
 
@@ -42,8 +42,8 @@ Per l’applicazione della presente Convenzione,
 - e. «assicurazione infortuni svizzera» designa la legislazione svizzera sull’assicurazione contro gli infortuni;
 - f. «autorità competente» significa, per quanto concerne la Svizzera, l’Ufficio federale delle assicurazioni sociali e, per quanto il Regno Unito, il «Minister of Social Security», il «Ministry of Health and Social Services for Northern Ireland», il «Isle of Man Board of Social Services», il «Social Security Committee of the States of Jersey» oppure il «States Insurance Authority of Guernsey», secondo il caso;
 - g. «ente delle assicurazioni sociali» significa, per quanto concerne la Svizzera, la competente cassa di compensazione dell’assicurazione vecchiaia e superstiti svizzera o l’Istituto nazionale svizzero d’assicurazione contro gl’infortuni, secondo il caso, e, per quanto concerne il Regno Unito, l’autorità competente;
-- h. «cassa malati riconosciuta» designa una cassa malati riconosciuta dalla competente autorità svizzera in virtù della legge federale sull’assicurazione contro le malattie e gli infortuni del 13 giugno 1911[^4],
-- i. «convenzioni anteriori» designa la Convenzione relativa alle assicurazioni sociali e la Convenzione completiva sulle assicurazioni sociali, sottoscritte a Berna dalle Parti contraenti il 16 gennaio 1953[^5] e il 12 novembre 1959[^6];
+- h. «cassa malati riconosciuta» designa una cassa malati riconosciuta dalla competente autorità svizzera in virtù della legge federale sull’assicurazione contro le malattie e gli infortuni del 13 giugno 1911[^5],
+- i. «convenzioni anteriori» designa la Convenzione relativa alle assicurazioni sociali e la Convenzione completiva sulle assicurazioni sociali, sottoscritte a Berna dalle Parti contraenti il 16 gennaio 1953[^6] e il 12 novembre 1959[^7];
 - j. «lavoratore salariato» significa una persona considerata come lavoratore salariato o parificata a tale lavoratore, nel senso della legislazione applicabile; «occupazione» significa occupazione in qualità di lavoratore salariato e «occupare» e «datore di lavoro» si riferiscono a tale occupazione;
 - k. «periodo di contribuzione» designa, per quanto concerne il Regno Unito, il periodo in cui, per una certa prestazione, sono versate le quote previste dalla legislazione del Regno Unito e, per quanto concerne la Svizzera, il periodo durante il quale sono state pagate delle quote all’assicurazione pensioni svizzera oppure il periodo assimilato;
 - l. «periodo equivalente» designa il periodo in cui, giusta la legislazione del Regno Unito, sono state accreditate quote corrispondenti alla prestazione in questione;
@@ -63,10 +63,10 @@ Per l’applicazione della presente Convenzione,
   - (iv) «Social Insurance (Guernsey) Law 1964» e alla legislazione da essa abrogata;
   - (v) «Family Allowances Act 1965», «Family Allowances Act (Northern Ireland) 1966», «Family Alowances (Isle of Man) Act 1965», «Family Allowances (Guernsey) Law 1950», «Family Allowances (Jersey) Law 1951»;
 - b. Per quanto concerne la Svizzera
-  - (i) legge federale su l’assicurazione per la vecchiaia e i superstiti[^7],
-  - (ii) legge federale su l’assicurazione per l’invalidità[^8]
-  - (iii) legge federale concernente gli assegni familiari ai lavoratori agricoli e ai piccoli contadini del 20 giugno 1952[^9],
-  - (iv) legge federale sull’assicurazione contro le malattie e gli infortuni del 13 giugno 1911[^10],
+  - (i) legge federale su l’assicurazione per la vecchiaia e i superstiti[^8],
+  - (ii) legge federale su l’assicurazione per l’invalidità[^9]
+  - (iii) legge federale concernente gli assegni familiari ai lavoratori agricoli e ai piccoli contadini del 20 giugno 1952[^10],
+  - (iv) legge federale sull’assicurazione contro le malattie e gli infortuni del 13 giugno 1911[^11],
 - rimane tuttavia riservato che, ad eccezione dell’articolo 11, le Parti II, III e IV della presente Convenzione non sono applicabili al Titolo I (concernente l’assicurazione contro le malattie) della legge di cui al numero (iv).
 
 <sup>2</sup> Con riserva delle disposizioni del terzo capoverso del presente articolo, la Convenzione è applicabile anche a tutte le leggi e ordinanze che codificano, modificano o integrano le legislazioni indicate nel primo capoverso del presente articolo.
@@ -370,7 +370,8 @@ La presente convenzione è conchiusa per un periodo di un anno a contare dalla d
 
 Fatto a Berna, in doppio esemplare, il 21 febbraio 1968, nelle lingue francese e inglese, entrambi i testi facendo parimente fede.
 
-(Si omettono le firme)
+| <br>Per il<br>Consiglio federale svizzero: Cristoforo Motta | Per il Governo<br>del Regno Unito di Gran Bretagna e d’Irlanda del Nord H. A. F. Hohler |
+|---|---|
 
 Protocollo finale
 
@@ -380,15 +381,17 @@ All’atto della firma, in data odierna, della Convenzione sulla sicurezza socia
 
 Fatto a Berna, in doppio esemplare, il 21 febbraio 1968, nelle lingue francese e inglese, entrambi i testi facendo parimente fede.
 
-(Si omettono le firme)
+| <br>Per il<br>Consiglio federale svizzero: Cristoforo Motta | Per il Governo<br>del Regno Unito di Gran Bretagna e d’Irlanda del Nord H. A. F. Hohler |
+|---|---|
 
-[^1]: RU 1969 259
-[^2]: RU 1954 917
-[^3]: RU 1960 893
-[^4]: RS 832.10. Oggi: LF sull’assicurazione malattie
-[^5]: RU 1954 917
-[^6]: RU 1960 893
-[^7]: RS 831.10
-[^8]: RS 831.20
-[^9]: RS 836.1
-[^10]: RS 832.10, oggi: LF sull’assicurazione malattie
+[^1]: La Conv. resta continua ad applicarsi all’Isola di Man, Jersey, Guernesey, Alderney, Herm e Jethou. No più all’Inghilterra, la Scozia, il Paese di Galles, l’Irlanda del Nord (art. 77 della Conv. del 9 set. 2021 – RU 2021 818).
+[^2]: RU 1969 259
+[^3]: RU 1954 917
+[^4]: RU 1960 893
+[^5]: RS 832.10. Oggi: LF sull’assicurazione malattie
+[^6]: RU 1954 917
+[^7]: RU 1960 893
+[^8]: RS 831.10
+[^9]: RS 831.20
+[^10]: RS 836.1
+[^11]: RS 832.10, oggi: LF sull’assicurazione malattie
