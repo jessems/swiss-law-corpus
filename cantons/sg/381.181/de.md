@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207643/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/211090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Juli 2021)
+vom 20. Dezember 2011 (Stand 1. November 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -111,9 +111,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -149,6 +151,7 @@ nGS-Fundstelle
 2020-006
 2021-024
 2021-044
+2021-087
 
 Erlassdatum
 20.12.2011
@@ -168,6 +171,7 @@ Erlassdatum
 03.03.2020
 26.01.2021
 25.05.2021
+19.10.2021
 
 Vollzugsbeginn
 01.01.2012
@@ -187,6 +191,7 @@ Vollzugsbeginn
 01.05.2020
 01.02.2021
 01.07.2021
+01.11.2021
 
 Änderungstyp
 Grunderlass
@@ -285,6 +290,17 @@ Anhang 1
 Anhang 1
 
 3
+
+381.181
+Erlassdatum Vollzugsbeginn Bestimmung
+19.10.2021
+01.11.2021
+Anhang 1
+
+4
+
+Änderungstyp nGS-Fundstelle
+Inhalt geändert 2021-087
 
 381.181
 Anhang
@@ -427,13 +443,13 @@ Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-1.25
+1.251
 1.26
-1.27 1
-1.282
-1.293
-1.304
-1.315
+1.27 2
+1.283
+1.294
+1.305
+1.311
 1.326
 1.337
 1.347
@@ -476,22 +492,22 @@ Abtwil
 Wittenbach
 St.Gallen
 
-63
+75
 100
 32
 9
 7
 52
-112
+131
 78
 40
 33
 
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Eingefügt durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 
@@ -518,7 +534,7 @@ Betagtenheim «Haus zum Seeblick»
 PeLago – Pflegeheim der Region
 Rorschach
 2.08 3
-Betreutes Wohnen Gartenhof PLUS
+Lebensraum Gartenhof
 2.09 4
 Altersheim Trüeterhof
 2.105
@@ -564,7 +580,7 @@ Thal
 
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
 
@@ -740,15 +756,15 @@ Altersheim Monteluna
 Alterszentrum Castelsriet
 5.08
 Alters- und Pflegeheim RIVA
-5.09
+5.095
 Haus am Bach, Alters- und Pflegeheim
 Vilters-Wangs
-5.10 5
+5.10 6
 …
-5.116
+5.117
 Novellas Generationenhaus
 …
-5.127
+5.128
 2
 5.13
 Tertianum Blumenaupark
@@ -781,7 +797,7 @@ Vilters
 …
 Unterterzen
 
-31
+35
 …
 44
 …
@@ -795,10 +811,12 @@ Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 4
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
-5	Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
-6
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+5
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+6	Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
 7
+Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+8
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 
 381.181
@@ -830,11 +848,11 @@ RaJoVita Pflegezentrum Bühl
 RaJoVita Pflegezentrum Meienberg
 6.113
 …
-6.12
-Pflegeheim Harder
-6.134
+6.126
+…
+6.137
 Alters- und Pflegezentrum Kreuzstift
-6.146
+6.148
 Pension Obersee
 6.152
 Altersheim Berg
@@ -842,14 +860,16 @@ Altersheim Berg
 Altersheim Städtli
 6.17
 Pflegezentrum Linthgebiet
-6.18 6
+6.18 8
 Tertianum Wismetpark
 6.19
 Alters- und Pflegeheim St.Josef
-6.20 7
+6.20 4
 Tertianum Park Ramendingen
-6.218
+6.219
 Stiftung Balm
+6.2210
+Porthof AG
 
 1
 2
@@ -859,6 +879,8 @@ Stiftung Balm
 6
 7
 8
+9
+10
 
 Standort
 
@@ -873,7 +895,7 @@ Rapperswil-Jona
 Rapperswil-Jona
 Rapperswil-Jona
 …
-Rieden
+…
 Schänis
 Schmerikon
 St.Gallenkappel
@@ -883,15 +905,18 @@ Weesen
 Weesen
 Gommiswald
 Jona
+Rapperswil-Jona
 
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+Aufgehoben durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
+Eingefügt durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 
 Plätze
 
@@ -899,14 +924,14 @@ Plätze
 26
 50
 …
-44
+60
 41
 8
 …
 70
 69
 …
-12
+…
 85
 57
 32
@@ -914,8 +939,9 @@ Plätze
 75
 43
 13
-60
+66
 36
+19
 
 381.181
 Nr.
