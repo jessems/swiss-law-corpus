@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.640"
 title: "Verordnung über das Alpregister im Grundbuch"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.640/versions/1163/show_as_json"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.640/versions/1960/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1309"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Alpregister im Grundbuch
 
-vom 22.11.2004 (Stand 01.12.2014)
+vom 22.11.2004 (Stand 01.11.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -31,6 +31,13 @@ beschliesst:
 - b) von Alpgenossenschaften mit selbständigen Anteilrechten
 
 stehen.
+
+###### Art. 1a \* Begriffsbestimmung
+
+<sup>1</sup> In dieser Verordnung gilt als Grundbuchamt
+
+- a) im inneren Landesteil das Grundbuch- und Erbschaftsamt Appenzell;
+- b) im äusseren Landesteil das Grundbuchamt Oberegg.
 
 ###### Art. 2 Anteilrechte
 
@@ -165,6 +172,7 @@ cGS -
 |---|---|---|---|---|
 | 22.11.2004 | 22.11.2004 | Erlass | Erstfassung | - |
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 25.10.2021 | 01.11.2021 | Art. 1a | eingefügt | 2021-35 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -172,6 +180,7 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 22.11.2004 | 22.11.2004 | Erstfassung | - |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1a | 25.10.2021 | 01.11.2021 | eingefügt | 2021-35 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 16. Dezember 2004.
