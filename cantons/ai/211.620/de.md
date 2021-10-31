@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.620"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2019-06-24"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.620/versions/1699/show_as_json"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.620/versions/1959/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/885"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Grundbuch
 
 (VGB)
 
-vom 31.10.2005 (Stand 24.06.2019)
+vom 31.10.2005 (Stand 01.11.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -35,6 +35,13 @@ beschliesst:
 - d) die Führung des Grundbuches mit elektronischer Datenverarbeitung;
 - e) die Organisation des Grundbuchwesens;
 - f) die Veröffentlichung des Erwerbs des Eigentums an Grundstücken.
+
+###### Art. 1a \* Begriffsbestimmung
+
+<sup>1</sup> In dieser Verordnung gilt als Grundbuchamt
+
+- a) im inneren Landesteil das Grundbuch- und Erbschaftsamt Appenzell;
+- b) im äusseren Landesteil das Grundbuchamt Oberegg.
 
 # B. Einführung des eidgenössischen Grundbuches
 
@@ -499,6 +506,7 @@ cGS -
 | 24.06.2019 | 24.06.2019 | Art. 45 Abs. 2 | eingefügt | 2019-12 |
 | 24.06.2019 | 24.06.2019 | Art. 45 Abs. 3 | eingefügt | 2019-12 |
 | 24.06.2019 | 24.06.2019 | Art. 50 Abs. 1 | geändert | 2019-12 |
+| 25.10.2021 | 01.11.2021 | Art. 1a | eingefügt | 2021-35 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -506,6 +514,7 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 31.10.2005 | 31.10.2005 | Erstfassung | - |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1a | 25.10.2021 | 01.11.2021 | eingefügt | 2021-35 |
 | Art. 6 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
 | Art. 11 Abs. 4 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
 | Art. 11 Abs. 5 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
