@@ -3,111 +3,56 @@ jurisdiction: "AI"
 number: "702.010"
 title: "Einführungsverordnung zum Bundesgesetz über Zweitwohnungen"
 lang: "de"
-version: "2016-06-20"
-source: "https://www.lexfind.ch/tolv/6283/de"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/702.010/versions/1963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1657"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 702.010
 
-Einführungsverordnung zum Bundesgesetz
-über Zweitwohnungen
+Einführungsverordnung zum Bundesgesetz über Zweitwohnungen
+
 (EV ZWG)
-vom 20. Juni 2016 (Stand 20. Juni 2016)
+
+vom 20.06.2016 (Stand 01.11.2021)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
-1872,
+
+gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 1
 
-Aufsicht
+###### Art. 1 Aufsicht
 
-Die Standeskommission übt die Oberaufsicht über den Vollzug der Zweitwohnungsgesetzgebung aus.
-1
+<sup>1</sup> Die Standeskommission übt die Oberaufsicht über den Vollzug der Zweitwohnungsgesetzgebung aus.
 
-Das Bau- und Umweltdepartement nimmt in diesem Bereich die unmittelbare Aufsicht wahr.
-2
+<sup>2</sup> Das Bau- und Umweltdepartement nimmt in diesem Bereich die unmittelbare Aufsicht wahr.
 
-Art. 2
+###### Art. 2 Wohnungsinventar
 
-Wohnungsinventar
+<sup>1</sup> Das Schatzungsamt führt das Wohnungsinventar für die Bezirke und legt es jährlich dem Bund vor.
 
-Das Schatzungsamt führt das Wohnungsinventar für die Bezirke und legt
-es jährlich dem Bund vor.
-1
+###### Art. 3 Meldung Eigentumsübertragung
 
-Art. 3
+<sup>1</sup> Bei Bezirken mit einem Zweitwohnungsanteil von über 20% meldet die für das Grundbuch zuständige Stelle der zuständigen Baubewilligungsbehörde innert 30 Tagen nach dem grundbuchlichen Vollzug alle Eigentumsübertragungen von Grundstücken mit einer Nutzungsbeschränkung gemäss Zweitwohnungsgesetzgebung. \*
 
-Meldung Eigentumsübertragung
+###### Art. 4 Inkrafttreten
 
-Bei Bezirken mit einem Zweitwohnungsanteil von über 20 Prozent meldet
-das Grundbuchamt der zuständigen Baubewilligungsbehörde innert 30 Tagen nach dem grundbuchlichen Vollzug alle Eigentumsübertragungen von
-Grundstücken mit einer Nutzungsbeschränkung gemäss Zweitwohnungsgesetzgebung.
-1
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-Art. 4
-1
+cGS -
 
-Inkrafttreten
+# Änderungstabelle – Nach Beschluss
 
-Diese Verordnung tritt sofort in Kraft.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 20.06.2016 | 20.06.2016 | Erlass | Erstfassung | - |
+| 25.10.2021 | 01.11.2021 | Art. 3 Abs. 1 | geändert | 2021-35 |
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+# Änderungstabelle – Nach Artikel
 
-702.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-20.06.2016
-
-20.06.2016
-
-Erlass
-
-Erstfassung
-
--
-
-2
-
-702.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-20.06.2016
-
-20.06.2016
-
-Erstfassung
-
--
-
-3
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 20.06.2016 | 20.06.2016 | Erstfassung | - |
+| Art. 3 Abs. 1 | 25.10.2021 | 01.11.2021 | geändert | 2021-35 |
