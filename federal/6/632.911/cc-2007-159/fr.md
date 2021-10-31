@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20201101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20201101-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20211101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>fixant les droits de douane préférentiels<br>en faveur des pays 
 
 (Ordonnance sur les préférences tarifaires)
 
-du 16 mars 2007 (Etat le 1<sup>er</sup> novembre 2020)
+du 16 mars 2007 (Etat le 1<sup>er</sup> novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -154,7 +154,6 @@ Annexe 1
 | GY | Guyana |  |  |  |
 | HN | Honduras |  |  |  |
 | HT | Haïti | X |  |  |
-| ID | Indonésie |  |  |  |
 | IN | Inde |  |  |  |
 | IQ | Irak |  |  |  |
 | IR | Iran |  |  |  |

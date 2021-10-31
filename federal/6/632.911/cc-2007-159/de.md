@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20201101-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Präferenz-Zollansätze <br>zugunsten der Entwicklungsl
 
 (Zollpräferenzenverordnung)
 
-vom 16. März 2007 (Stand am 1. November 2020)
+vom 16. März 2007 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -168,7 +168,6 @@ Spalte E: Aussetzungen von Zollpräferenzen
 | GY | Guyana |  |  |  |
 | HN | Honduras |  |  |  |
 | HT | Haiti | X |  |  |
-| ID | Indonesien |  |  |  |
 | IN | Indien |  |  |  |
 | IQ | Irak |  |  |  |
 | IR | Iran |  |  |  |
