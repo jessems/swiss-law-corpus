@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "145.1"
 title: "Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209037/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14587"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Vergütungen an Mitglieder von Kommissionen sowie
 Expertinnen und Experten der kantonalen Verwaltung
 (Vergütungsverordnung KomEx)
-vom 12. Mai 2020 (Stand 1. Oktober 2021)
+vom 12. Mai 2020 (Stand 1. November 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -184,33 +184,55 @@ sGS 143.11.
 Bestimmung
 Erlass
 Anhang 3
+Anhang 3
 
-Änderungstyp nGS-Fundstelle
+Änderungstyp
 Grunderlass
-2020-032
-Inhalt geändert 2021-066
+Inhalt geändert
+Inhalt geändert
 
-Erlassdatum Vollzugsbeginn
+nGS-Fundstelle
+2020-032
+2021-066
+2021-079
+
+Erlassdatum
 12.05.2020
-01.06.2020
 29.06.2021
+28.09.2021
+
+Vollzugsbeginn
+01.06.2020
 01.10.2021
+01.11.2021
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2020-032
+2021-066
+2021-079
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 12.05.2020
-01.06.2020
-Erlass
 29.06.2021
-01.10.2021
-Anhang 3
+28.09.2021
 
 4
 
-Änderungstyp nGS-Fundstelle
-Grunderlass
-2020-032
-Inhalt geändert 2021-066
+Vollzugsbeginn
+01.06.2020
+01.10.2021
+01.11.2021
+
+Bestimmung
+Erlass
+Anhang 3
+Anhang 3
 
 145.1
 Anhang 1
@@ -272,15 +294,15 @@ Einigungsamt
 Departement des Innern
 Prüfungskommission für Grundbuchverwalter
 Bildungsdepartement
-Fachkommissionen des Erziehungsrates
-Fachgremien an Berufsfachschulen
+Fachkommissionen des Bildungsrates12
+…13
 Sonderschulkommission
 Patronatskommission für die Schweizer Schule Rom
 Kommission für Turnen und Sport
 Stipendienkommission
-Beiräte für Berufsberatungskreise
-Fachexpertinnen und -experten Lehrabschlussprüfungen
-Expertinnen und Experten für Betriebsprüfungen
+…13
+…13
+…13
 Prüfungsexpertinnen und -experten Mittelschulen
 Schulsportkommission
 Erwachsenensportkommission
@@ -288,9 +310,10 @@ Paritätische Aufnahmeprüfungskommissionen
 Bau- und Umweltdepartement11
 Beirat Fuss- und Veloverkehr
 Kantonale Namenkommission
-
 10 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
 11	Geändert durch Abschnitt II Ziff. 4 des XV. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 29. Juni 2021, nGS 2021-066 (sGS 141.3).
+12	Geändert durch Abschnitt II des Nachtrag zur Berufsbildungsverordnung vom 28. September 2021, nGS 2021-079 (sGS 231.11).
+13	Aufgehoben durch Abschnitt II des Nachtrag zur Berufsbildungsverordnung vom 28. September 2021, nGS 2021-079 (sGS 231.11).
 
 145.1
 Sicherheits- und Justizdepartement
