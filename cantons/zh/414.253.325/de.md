@@ -1,23 +1,23 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.325"
-title: "Studienordnung für den Masterstudiengang Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/133596/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23821"
 format: "pdf"
 ---
 
-Masterstudiengang Facility Management an der ZHAW
+Masterstudiengang Real Estate & Facility Management
 
 414.253.325
 
 Studienordnung
-für den Masterstudiengang Facility Management
-an der Zürcher Hochschule für Angewandte
-Wissenschaften
-(vom 24. März 2011)1, 2
+für den Masterstudiengang Real Estate & Facility
+Management an der Zürcher Hochschule
+für Angewandte Wissenschaften
+(vom 5. Mai 2021)1, 2
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
 beschliesst:
@@ -25,145 +25,164 @@ beschliesst:
 A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
 Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
-ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang Facility
+ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang Real Estate & Facility Management des Departements Life Sciences und Facility
 Management.
 § 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
 genden Modulen, werden in einem Anhang geregelt.
-§ 3. 1 Das Masterstudium wird als Vollzeit- und als Teilzeitstudium Studienformen
-geführt.
-2 Der Regelstudienverlauf entspricht dem Vollzeitstudium.
-3 Studierende im Teilzeitstudium legen die Abfolge der Module
-und die Belegung pro Semester im Rahmen des Angebots fest.
-4 Ein Wechsel vom Vollzeit- ins Teilzeitstudium und umgekehrt ist
-schriftlich bei der Studiengangleitung zu beantragen.
-§ 4. Das Vollzeitstudium dauert drei Semester und umfasst 90 Cre- Studiendauer
-dits. Im Teilzeitstudium verlängert sich die Studiendauer entsprechend.
-§ 5. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-von Credits
-während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
-2 Die Studienleitung entscheidet über Ausnahmen.
-§ 6. Überzählige Credits werden nicht berücksichtigt.
-
-1. 10. 11 - 74
-
-Überzählige
-Credits
+§ 3. 1 Der Masterstudiengang kann als Vollzeit- und als Teilzeit- Studienform
+und Umfang
+studium angeboten werden.
+2 Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits.
+§ 4. Der Studiengang kann in den folgenden Vertiefungen ange- Vertiefungen
+boten werden:
+a. Digitalisation & Sustainability,
+b. Economics & Finance,
+c. Strategic Real Estate & Facility Management.
+§ 5. 1 An der ZHAW oder andernorts erworbene ECTS-Credits Anrechnung
+werden während zehn Jahren ab dem Semester ihres Erwerbs ange- von ECTSCredits
+rechnet.
+2 Die Studiengangleitung entscheidet über Ausnahmen.
+§ 6. Die Module werden in deutscher oder englischer Sprache Unterrichtssprache
+durchgeführt.
+1. 1. 22 - 115
 
 1
 
 414.253.325
-Unterrichtssprache
 
-Masterstudiengang Facility Management an der ZHAW
-
-§ 7. Unterrichtssprache ist in der Regel Englisch. Die Masterarbeit und weitere Leistungsnachweise können nach Absprache mit
-den Dozierenden und der Studiengangleitung sowohl in Deutsch als
-auch in Englisch verfasst werden.
+Masterstudiengang Real Estate & Facility Management
 
 B. Zulassung zum Studium
 Voraussetzungen
 
-§ 8. 1 Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie folgende Voraussetzungen erfüllen:
-a. Bachelorabschluss in Facility Management mit einer Gesamtbewertung von mindestens «gut» (Note 5.00 oder gleichwertig),
-b. Bachelorabschluss in Hospitality Management, Betriebsökonomie,
-Bauingenieurwesen, Gebäudetechnik oder Architektur mit einer
-Gesamtbewertung von mindestens «gut» (Note 5.00 oder gleichwertig).
-2 Bewerberinnen und Bewerber gemäss Abs. 1 müssen ausserdem
-die Eignungsabklärung erfolgreich absolvieren.
-3 Bewerberinnen und Bewerber, die über einen andern Hochschulabschluss mit einer Gesamtbewertung von mindestens «gut» (Note 5.00
-oder gleichwertig) verfügen, können die Zulassung zur Eignungsabklärung beantragen. Die Studiengangleitung entscheidet über die Zulassung zur Eignungsabklärung.
+§ 7. Zum Masterstudium wird zugelassen, wer über einen Bachelorabschluss von 180 ECTS-Credits oder über einen gleichwertigen Hochschulabschluss im Fachbereich Facility Management, Immobilienmanagement oder Betriebsökonomie oder in einem verwandten Gebiet
+verfügt sowie die Eignungsabklärung besteht.
 
 Eignungsabklärung
 a. Allgemein
 
-§ 9. 1 Die ZHAW führt für Bewerberinnen und Bewerber, die die
-Zulassungsvoraussetzungen gemäss § 8 erfüllen, ein Verfahren zur
+§ 8. 1 Die ZHAW führt für Bewerberinnen und Bewerber, welche
+die Zulassungsvoraussetzungen gemäss § 7 erfüllen, ein Verfahren zur
 Eignungsabklärung durch.
 2 In der Eignungsabklärung werden folgende Fähigkeiten überprüft:
 a. Allgemeine Fachkompetenz,
 b. Managementkompetenz,
 c. Sozialkompetenz,
-d. Sprachkompetenz in Englisch.
-3 Aufgrund der Ergebnisse der Eignungsabklärung können Kompetenznachweise eingefordert oder Ergänzungsleistungen verlangt werden, die spätestens im Verlauf des ersten Semesters des Masterstudiums
-erbracht werden müssen.
-4 Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–d als erfüllt beurteilt
-werden und allfällige Kompetenznachweise oder Ergänzungsleistungen gemäss Abs. 3 bestanden sind.
+d. Sprachkompetenz in Deutsch und Englisch.
+3 Die Einzelheiten zu Inhalt, Bewertung und Ablauf der Eignungsabklärung werden im Anhang geregelt.
+4 Die Studiengangleitung entscheidet über die Zulassung.
+
+b. Auflagen
+
+§ 9. Für Bewerberinnen und Bewerber, welche die Zulassungsbedingungen nicht vollständig erfüllen, kann die Studiengangleitung
+zusätzliche Auflagen in der Form von abgestimmten Kompetenznachweisen oder Ergänzungsleistungen von höchstens 25 ECTS-Credits vorsehen. Diese müssen spätestens im Verlauf des ersten Semesters des
+Masterstudiums erbracht werden.
+
+c. Gültigkeit
+und Wiederholung
+
+§ 10. 1 Eine bestandene Eignungsabklärung ist für den Studienbeginn im Jahr der Eignungsabklärung und für den Studienbeginn im
+darauffolgenden Jahr gültig.
+2 Die Eignungsabklärung kann einmal wiederholt werden.
+
+C. Prüfungen und andere Leistungsnachweise
+Expertinnen
+und Experten
+
+§ 11. 1 Mündliche Leistungsnachweise finden unter Beizug von
+Expertinnen und Experten statt.
+2 Die Expertinnen und Experten haben Beisitzfunktion und achten
+auf die korrekte Durchführung der Prüfung.
+3 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
 
 2
 
-Masterstudiengang Facility Management an der ZHAW
+Masterstudiengang Real Estate & Facility Management
 
 414.253.325
 
-§ 10. 1 Bewerberinnen und Bewerber mit Hochschulabschluss, b. Erweiterte
-welche die Aufnahmebedingungen gemäss § 8 Abs. 1 oder Abs. 3 nicht Eignungsvollständig, aber weitgehend erfüllen, können in einer erweiterten Eig- abklärung
-nungsabklärung ihre Kompetenz nachweisen.
-2 Die erweiterte Eignungsabklärung beinhaltet die Eignungsabklärung gemäss § 9 Abs. 2.
-3 Die Art und Anzahl der darüber hinaus zu erbringenden Kompetenznachweise richtet sich nach der Vorbildung der Kandidatinnen
-und Kandidaten. Einzelheiten sind im Anhang geregelt.
-§ 11. 1 Eine bestandene Eignungsabklärung oder eine bestandene c. Gültigkeit und
-erweiterte Eignungsabklärung ist für den Studienbeginn im Jahr der Wiederholung
-Eignungsabklärung und für den Studienbeginn im darauf folgenden
-Jahr gültig.
-2 Die Eignungsabklärung oder die erweiterte Eignungsabklärung
-kann einmal wiederholt werden.
+4 Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
 
-C. Prüfungen und andere Leistungsnachweise
-§ 12. 1 Mündliche Leistungsnachweise finden unter Beizug von Expertinnen
-und Experten
-Expertinnen und Experten statt.
-2 Die Expertinnen und Experten haben Beisitzfunktion und führen
-ein Stichwortprotokoll. Sie achten auf die korrekte Durchführung der
-Prüfung.
-3 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
-4 Kommt keine Einigung zustande, steht der Stichentscheid der
-prüfenden Dozentin oder dem prüfenden Dozenten zu.
+§ 12. 1 Für Leistungsnachweise in der Form einer schriftlichen Ar- Nachbesserung
+beit kann eine Nachbesserung erbracht werden, wenn
+a. der Leistungsnachweis mit einer Note zwischen 3,5 und 3,9 oder mit
+dem Prädikat «nicht bestanden (Nachbesserung möglich)» bewertet wurde und
+b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
+2 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 oder dem
+Prädikat «bestanden» bewertet.
 § 13. Wer ein Modul nicht besteht, muss alle Leistungsnachweise Wiederholung
 des Moduls wiederholen.
 § 14. 1 Die Masterarbeit ist eine Einzelarbeit. Sie besteht aus einem Masterarbeit
 schriftlichen und einem mündlichen Teil.
-a. Allgemein
-2 Mit der Masterarbeit kann begonnen werden, wenn 30 Credits
-erreicht sind. Über Ausnahmen entscheidet die Studiengangleitung.
-3 Die Masterarbeit kann sich über zwei Semester erstrecken.
+2 Mit der Masterarbeit kann begonnen werden, wenn 30 ECTS-Credits erreicht sind. Über Ausnahmen entscheidet die Studiengangleitung.
+3 Die Masterarbeit kann sich über zwei Semester erstrecken. Über
+Ausnahmen entscheidet die Studiengangleitung.
 
-1. 10. 11 - 74
+D. Studienabschluss und Masterdiplom
+15. Der Mastertitel wird vergeben, wenn
+a. in den geforderten Modulen 90 ECTS-Credits erworben sind,
+b. die Masterarbeit bestanden ist.
+
+Bestehensvoraussetzungen
+
+16. 1 Die Abschlussnote errechnet sich aus dem Durchschnitt der Abschlussnote
+Modulnoten aller besuchten oder angerechneten Pflicht- und Wahlpflichtmodule gemäss Anhang.
+2 Die Modulnoten werden nach der Anzahl der ECTS-Credits eines
+Moduls gewichtet.
+§ 17. Der Masterstudiengang wird mit dem Titel «Master of Sci- Titel
+ence ZFH in Real Estate & Facility Management mit Vertiefung in
+[gewählten Vertiefungsrichtung]» abgeschlossen.
+
+1. 1. 22 - 115
 
 3
 
 414.253.325
-b. Nachbesserung
 
-Masterstudiengang Facility Management an der ZHAW
+Masterstudiengang Real Estate & Facility Management
 
-§ 15. 1 Eine ungenügende Masterarbeit kann einmal nachgebessert werden, wenn die Gesamtbewertung der Masterarbeit zwischen
-3.50 und 3.99 liegt. Eine erfolgreiche Nachbesserung wird mit der Note
-4.00 bewertet.
-2 Ist die Nachbesserung nicht erfolgreich, kann die Masterarbeit
-einmal wiederholt werden.
+E. Schlussbestimmung
+Schlussbestimmung
 
-D. Studienabschluss und Masterdiplom
-Titel
+§ 18. Diese Studienordnung ersetzt die Studienordnung für den
+Masterstudiengang Facility Management an der Zürcher Hochschule
+für Angewandte Wissenschaften vom 24. März 2011.
 
-§ 16. Das Masterstudium wird mit dem Titel «Master of Science
-ZFH in Facility Management» abgeschlossen.
+Übergangsbestimmung
 
-Abschluss des
-Studiums
-
-§ 17. Der Mastertitel wird vergeben, wenn
-a. in den geforderten Modulen 90 Credits erworben sind,
-b. die Masterarbeit bestanden ist.
-
-Abschlussnote
-
-§ 18. Die Abschlussnote errechnet sich aus dem Durchschnitt
-sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+§ 19. Studierende, die ihr Studium unter der Studienordnung vom
+24. März 2011 aufgenommen und dieses bis Ende Herbstsemester 2022/
+2023 nicht abgeschlossen haben, werden in die Studienordnung vom
+5. Mai 2021 überführt.
 
 1
 
-OS 66, 433; Begründung siehe ABl 2011, 1700. Vom Fachhochschulrat genehmigt am 24. Mai 2011.
-2 Inkrafttreten: 1. September 2011.
+OS 76, 379; Begründung siehe ABl 2021-07-23.
+Inkrafttreten: 1. November 2021.
 3 LS 414.252.3.
+2
 
 4
+
+Masterstudiengang Real Estate & Facility Management
+
+414.253.325
+
+Anhang
+zur Studienordnung für den Masterstudiengang
+Real Estate & Facility Management an der Zürcher
+Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang Real Estate & Facility Management an der Zürcher Hochschule für Angewandte
+Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS)
+noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann
+bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+1. 1. 22 - 115
+
+5
