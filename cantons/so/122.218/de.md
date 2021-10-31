@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206343/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. Mai 2021)
+Vom 25. Mai 2004 (Stand 1. November 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 19861)
@@ -435,8 +435,8 @@ vom Chef oder von der Chefin Amt für Justizvollzug
 1.
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
 2.*
-Verfügungen und Entscheide in Anwendung von § 6 Absatz 1
-und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes1);
+Entscheide in Anwendung von § 6 Absatz 2 Buchstabe c des
+Justizvollzugsgesetzes1);
 3.*
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen.
@@ -557,7 +557,7 @@ Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht1) beim
 Verwaltungsgericht Beschwerde zu erheben.
 g)*
 vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin
-der Abteilung Personaldienste des Personalamts
+der Abteilung Rechtsdienst/Versicherungen des Personalamts
 1.
 Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
 1
@@ -2369,6 +2369,14 @@ Inkrafttreten
 19.10.2020
 01.05.2021
 
+24.08.2021
+
+01.11.2021
+
+24.08.2021
+
+01.11.2021
+
 18
 
 Element
@@ -2399,6 +2407,9 @@ Element
 § 4 Abs. 1, c), 2.
 § 7 Abs. 1, g),
 3.
+§ 4 Abs. 1, p),
+2.
+§ 6 Abs. 1, g)
 
 Änderung
 geändert
@@ -2455,6 +2466,14 @@ geändert
 GS 2019, 13
 GS 2020, 59
 GS 2021, 9
+
+geändert
+
+GS 2020, 31
+
+geändert
+
+GS 2021, 30
 
 122.218
 * Änderungstabelle - Nach Artikel
@@ -3541,6 +3560,8 @@ Element
 § 4 Abs. 1, p),
 2.
 § 4 Abs. 1, p),
+2.
+§ 4 Abs. 1, p),
 3.
 § 4 Abs. 1, q)
 § 4 Abs. 1, q)
@@ -3571,8 +3592,6 @@ Element
 7.
 § 5 Abs. 1, b),
 8.
-§ 5 Abs. 1, b),
-9.
 § 5 Abs. 1, b),
 9.
 
@@ -3653,6 +3672,14 @@ eingefügt
 geändert
 
 GS 2014, 8
+
+24.08.2021
+
+01.11.2021
+
+geändert
+
+GS 2020, 31
 
 21.03.2011
 
@@ -3784,18 +3811,12 @@ eingefügt
 
 -
 
-20.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016, 30
-
 23
 
 122.218
 Element
+§ 5 Abs. 1, b),
+9.
 § 5 Abs. 1, b),
 10.
 § 5 Abs. 1, b),
@@ -3828,6 +3849,7 @@ Element
 § 6 Abs. 1, e)
 § 6 Abs. 1, f)
 § 6 Abs. 1, g)
+§ 6 Abs. 1, g)
 § 7 Abs. 1, a),
 1.
 § 7 Abs. 1, a),
@@ -3846,21 +3868,27 @@ Element
 6.
 § 7 Abs. 1, a),
 6.
-§ 7 Abs. 1, a),
-7.
 
 24
 
 Beschluss
-01.04.2008
+20.09.2016
 
 Inkrafttreten
-01.08.2008
+01.01.2017
 
 Änderung
-eingefügt
+geändert
 
 GS Fundstelle
+GS 2016, 30
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
 -
 
 01.04.2008
@@ -3963,6 +3991,7 @@ GS 2011,6
 14.01.2014
 14.01.2014
 30.04.2019
+24.08.2021
 21.03.2011
 
 01.08.2008
@@ -3971,6 +4000,7 @@ GS 2011,6
 01.04.2014
 01.04.2014
 01.07.2019
+01.11.2021
 01.07.2011
 
 aufgehoben
@@ -3980,11 +4010,13 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 
 GS 2011,6
 GS 2014, 1
 GS 2014, 1
 GS 2019, 13
+GS 2021, 30
 GS 2011,6
 
 22.09.2015
@@ -4051,16 +4083,10 @@ aufgehoben
 
 GS 2015, 48
 
-14.01.2014
-
-01.04.2014
-
-eingefügt
-
-GS 2014, 1
-
 122.218
 Element
+§ 7 Abs. 1, a),
+7.
 § 7 Abs. 1, a),
 7.
 § 7 Abs. 1, b)
@@ -4091,15 +4117,23 @@ Titel 2.2.6.
 § 7bis Abs. 1, e)
 
 Beschluss
-22.09.2015
+14.01.2014
 
 Inkrafttreten
-01.01.2016
+01.04.2014
 
 Änderung
-aufgehoben
+eingefügt
 
 GS Fundstelle
+GS 2014, 1
+
+22.09.2015
+
+01.01.2016
+
+aufgehoben
+
 GS 2015, 48
 
 06.06.2006
