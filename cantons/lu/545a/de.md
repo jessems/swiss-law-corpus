@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185559/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11891"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 545a
 Studien- und Prüfungsordnung
 der Wirtschaftswissenschaftlichen Fakultät der
 Universität Luzern
-vom 24. Januar 2018 (Stand 1. April 2020)
+vom 24. Januar 2018 (Stand 1. November 2021)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -190,13 +190,13 @@ Die Orientierungsstufe umfasst Lehrveranstaltungen in den Bereichen Volkswirtsch
 
 2
 
-Das Hauptstudium umfasst Lehrveranstaltungen in Volkswirtschaftslehre, Betriebswirtschaftslehre, Methoden und Rechtswissenschaft sowie einen Wahlpflichtbereich. Hinzu
-kommt ein Wahlbereich mit Studienleistungen aus dem Lehrangebot aller Fakultäten der
-Universität Luzern sowie eine schriftliche Semesterarbeit.
+Das Hauptstudium umfasst Lehrveranstaltungen in Volkswirtschaftslehre, Betriebswirtschaftslehre, Methoden und Rechtswissenschaft sowie einen Wahlpflichtbereich.
+Hinzu kommt ein Wahlbereich mit Studienleistungen aus dem Lehrangebot aller Fakultäten der Universität Luzern sowie eine schriftliche Semesterarbeit.
 3
 
 Das Bachelorstudium der Fakultät bietet zwei Abschlussvarianten. Unter den in § 15
-dieser Ordnung festgelegten Voraussetzungen kann das Studium mit einer Bachelorarbeit abgeschlossen werden. Sind diese Voraussetzungen nicht erfüllt oder verzichten Studierende trotz Erfüllung der Leistungen auf eine Bachelorarbeit, müssen Studienleistungen (insbesondere Lehrveranstaltungen) im entsprechenden Umfang absolviert werden.
+dieser Ordnung festgelegten Voraussetzungen kann das Studium mit einer Bachelorarbeit abgeschlossen werden. Sind diese Voraussetzungen nicht erfüllt oder verzichten
+Studierende trotz Erfüllung der Leistungen auf eine Bachelorarbeit, müssen Studienleistungen (insbesondere Lehrveranstaltungen) im entsprechenden Umfang absolviert werden.
 4
 
 Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
@@ -229,9 +229,10 @@ Nr. 545a
 Innerhalb des Wahlpflichtbereichs sind Lehrveranstaltungen des gesamten Masterangebots der Fakultät wählbar. *
 3
 
-Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen vier Spezialisierungen zur Verfügung: «Political Economics» («Politische Ökonomie»), «Marketoriented Management» («Marktorientierte Unternehmensführung»), «Health Economics
-and Management» («Gesundheitsökonomie und -management») und «Applied Data
-Science». *
+Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen vier
+Spezialisierungen zur Verfügung: «Political Economics» («Politische Ökonomie»),
+«Market-oriented Management» («Marktorientierte Unternehmensführung»), «Health
+Economics and Management» («Gesundheitsökonomie und -management») und «Applied Data Science». *
 4
 
 Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der
@@ -272,17 +273,26 @@ Bachelor- und Masterarbeiten sind bestanden, wenn sie mindestens mit der Note 4 
 
 2
 
-Bachelor- und Masterarbeiten können höchstens einmal wiederholt werden.
+Als ungenügend beurteilte Bachelor- und Masterarbeiten können höchstens einmal
+wiederholt werden. *
+
+6
+
+Nr. 545a
+
+3
+
+Die Betreuerin bzw. der Betreuer beurteilt, ob die ungenügende Arbeit überarbeitet
+werden kann oder ob eine Arbeit mit einem neuen Thema zu verfassen ist. Ein ungenügender erster Versuch der Arbeit wird im Leistungsnachweis als Fehlversuch aufgeführt,
+die Credits werden nicht als Fehlversuch-Credits gezählt. Ausgenommen sind Fälle von
+Plagiat oder Ghostwriting nach § 38 Absatz 1bis. Die Abgabe der überarbeiteten beziehungsweise der neuen Arbeit erfolgt auf die nächste reguläre Frist. Eine erneut ungenügende Beurteilung hat das endgültige Nichtbestehen der Bachelor- beziehungsweise der
+Masterarbeit und den Studienausschluss zur Folge (vgl. § 35 Abs. 2). *
 
 § 18
 
 Detailregelungen
 Anmeldeverfahren, Abläufe und die detaillierten Anforderungen sind in einer Wegleitung geregelt.
 1
-
-6
-
-Nr. 545a
 
 7 Nebenfach- bzw. Schwerpunktfachangebote
 § 19
@@ -320,27 +330,27 @@ a.
 Vorlesung (3 Credits),
 b.
 Vorlesung mit Übung (6 Credits),
-c. * Seminarveranstaltungen (3-4,5 Credits).
+1
+
+Nr. 545a
+
+7
+
+c. * Seminarveranstaltungen (3-6 Credits).
 3
 Für die obligatorische schriftliche Semesterarbeit im Bachelorstudium werden 10 Credits vergeben, die Bachelorarbeit umfasst 20 Credits, die Masterarbeit 18 Credits.
-1
 
 § 22
 
 Extracurriculare Leistungen
-Im Wahlbereich und im Wahlpflichtbereich des Bachelor- und des Masterstudiums sind
-studentische Leistungen, die ausserhalb des Curriculums erbracht werden, bis zu einem
-Gesamtumfang von 9 Credits anrechenbar. *
+Im Wahlbereich und im Wahlpflichtbereich des Bachelor- und des Masterstudiums
+sind studentische Leistungen, die ausserhalb des Curriculums erbracht werden, bis zu einem Gesamtumfang von 9 Credits anrechenbar. *
 1
 
 2
 
 Zu diesen Leistungen zählen z.B. Projekte, Tutorate, die Mitarbeit in Forschungsprojekten sowie qualifizierte Praktika und höhere militärische Kaderausbildungen. Details
 zu den Voraussetzungen, maximalen Credits und zur Anrechnung sind in einer Wegleitung geregelt. *
-
-Nr. 545a
-
-7
 
 § 23
 
@@ -395,6 +405,10 @@ anderer Hochschulen oder Fakultäten. Sie oder er überprüft dabei die Studienl
 auf ihre inhaltliche Gleichwertigkeit mit dem Studium an der Fakultät.
 1
 
+8
+
+Nr. 545a
+
 2
 
 Die Anrechnung von Studienleistungen setzt Leistungsnachweise der betreffenden
@@ -416,11 +430,6 @@ aus einem bereits erworbenen Studienabschluss nicht möglich. *
 
 Im Falle inhaltlicher Äquivalenz werden im Pflichtbereich auch Fehlversuche bei der
 Anrechnung berücksichtigt.
-
-8
-
-Nr. 545a
-
 7
 
 Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb zum
@@ -457,13 +466,16 @@ Prüfungsplan bekanntgegeben. *
 
 § 28
 1
+2
 
 Seminarleistungen
 Seminarleistungen bedingen eine Form der Leistungskontrolle.
 
-2
-
 Form, Umfang und Fristen von Seminarleistungen werden von den Dozierenden festgelegt und zu Beginn der Lehrveranstaltung bekanntgegeben.
+
+Nr. 545a
+
+9
 
 § 29
 
@@ -485,14 +497,9 @@ Zum Bestehen einer Prüfung muss mindestens die Note 4 erzielt werden. Bestanden
 Prüfungen können nicht wiederholt werden. Eine nichtbestandene Prüfung gilt als Fehlversuch.
 1
 
-Nr. 545a
-
-9
-
 2
 
-Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 35 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung im Folgejahr
-statt. *
+Bei Nichtbestehen kann eine Prüfung beliebig oft wiederholt werden, sofern die Studienleistung weiterhin Teil des Lehrangebots ist und allfällige Höchstgrenzen für Fehlversuche gemäss § 35 eingehalten werden. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Im Regelfall findet eine erneute Prüfungsdurchführung im Folgejahr statt. *
 
 § 31
 
@@ -526,6 +533,10 @@ Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
 Prüfungseinsicht
 Den Studierenden steht das Recht auf Einsicht in die Prüfungsunterlagen zu.
 
+10
+
+Nr. 545a
+
 § 35
 
 Studienausschluss
@@ -540,10 +551,6 @@ Der Ausschluss wird von der Fakultät verfügt.
 
 Ebenfalls vom weiteren Studium ausgeschlossen wird, wer die Bachelor- bzw. Masterarbeit auch im zweiten Versuch nicht bestanden hat.
 
-10
-
-Nr. 545a
-
 § 36
 
 Unkorrektheiten bei Prüfungen
@@ -551,8 +558,8 @@ Es ist unzulässig, während einer Prüfung:
 a.
 andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
 b.
-mit anderen Personen Informationen auszutauschen oder sie bei der Abfassung der
-Prüfung zu unterstützen,
+mit anderen Personen Informationen auszutauschen oder sie bei der Abfassung
+der Prüfung zu unterstützen,
 c.
 die Ruhe im Raum absichtlich zu stören,
 d.
@@ -571,8 +578,10 @@ Zur Annahme einer schriftlichen Arbeit muss mindestens die Note 4 erzielt werden
 2
 
 Eine als ungenügend beurteilte schriftliche Arbeit kann innerhalb von drei Monaten
-nach Notenbekanntgabe überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt und
-zählt als Fehlversuch. Es ist eine Arbeit mit einem neuen Thema zu verfassen. Abschlussarbeiten unterliegen einer eigenen Regelung.
+nach Notenbekanntgabe überarbeitet und erneut eingereicht werden. Ausgenommen sind
+Fälle von Plagiat oder Ghostwriting gemäss § 38 Absatz 1bis. Wird die überarbeitete Fassung erneut als ungenügend bewertet, ist die Arbeit endgültig abgelehnt und zählt als
+Fehlversuch. Es ist eine Arbeit mit einem neuen Thema zu verfassen. Abschlussarbeiten
+unterliegen einer eigenen Regelung (vgl. § 17). *
 
 § 38
 
@@ -580,6 +589,19 @@ Plagiate und Ghostwriting
 Wird eine Studienleistung nicht in allen Teilen selbstständig erbracht, oder werden verwendete kreative Leistungen Dritter nicht oder nicht ausreichend kenntlich gemacht,
 wird sie als nicht bestanden und mit der Note 1 bewertet.
 1
+
+1bis
+
+Liegt bei einer schriftlichen Arbeit ein Plagiat oder Ghostwriting vor, zählt die Arbeit
+direkt als Fehlversuch und die Credits werden als Fehlversuch-Credits verbucht. *
+
+4
+
+SRL Nr. 539c
+
+Nr. 545a
+
+11
 
 2
 
@@ -597,14 +619,6 @@ Abschluss des Studiums
 Ein Bachelor- oder Masterstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden und mit einer Gesamtnote von mindestens 4,0 abgeschlossen hat. *
 1
 
-4
-
-SRL Nr. 539c
-
-Nr. 545a
-
-11
-
 2
 
 Wer das Studium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über die
@@ -620,6 +634,10 @@ Notenschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerunde
 2
 
 Sind extern erbrachte Studienleistungen anzurechnen, legt die bzw. der Studiendelegierte die Zusammensetzung der Gesamtnote fest.
+3
+
+Während des Masterstudiums absolvierte, benotete Auflagen fliessen in die Berechnung der Gesamtnote des Masterstudiums ein. Studienleistungen aus der Mastervorbereitungsstufe (Zulassung zum Master mit Bedingungen) werden bei der Berechnung der
+Gesamtnote nicht berücksichtigt. *
 
 § 41
 
@@ -643,6 +661,10 @@ Diplom und Diplomzusatz
 Das Diplom bestätigt den erfolgreichen Abschluss des Bachelor- oder Masterstudiengangs der Fakultät. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad, die Gesamtnote und das entsprechende Prädikat.
 1
 
+12
+
+Nr. 545a
+
 2
 
 Das Diplom wird von der Dekanin oder dem Dekan unterzeichnet. Die Namen der Diplomierten werden veröffentlicht.
@@ -653,7 +675,7 @@ Einzelbewertungen der Studienleistungen.
 
 § 43
 
-Abschlusszeugnisse und Zeugniszusatz
+Abschlusszeugnis *
 Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen Abschluss eines Nebenfachs an der Fakultät ein Abschlusszeugnis.
 1
 
@@ -663,11 +685,7 @@ Das Abschlusszeugnis enthält die Bezeichnung des Faches und die Gesamtnote und
 wird von der Dekanin oder dem Dekan unterzeichnet.
 3
 
-Mit dem Abschlusszeugnis erhält die Absolventin oder der Absolvent einen Zeugniszusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu erzielten Einzelbewertungen der Studienleistungen.
-
-12
-
-Nr. 545a
+…*
 
 10 Schlussbestimmungen
 § 44
@@ -699,23 +717,26 @@ nach den Bestimmungen des Universitätsgesetzes6 und des Gesetzes über die Verw
 
 2
 
-Die Beschwerdefrist beträgt 30 Tage.
-
-§ 48 *
-
 5
 6
 7
+
+Die Beschwerdefrist beträgt 30 Tage.
 
 SRL Nr. 544
 SRL Nr. 539
 SRL Nr. 40
 
-…
-
 Nr. 545a
 
+§ 48 *
+
 13
+…
+
+14
+
+Nr. 545a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -729,6 +750,9 @@ Erlass
 § 14 Abs. 6
 § 15 Abs. 1
 § 15 Abs. 2
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 21 Abs. 2, c.
 § 21 Abs. 2, c.
 § 22 Abs. 1
 § 22 Abs. 2
@@ -739,7 +763,12 @@ Erlass
 § 30 Abs. 2
 § 31 Abs. 1
 § 32 Abs. 1
+§ 37 Abs. 2
+§ 38 Abs. 1bis
 § 39 Abs. 1
+§ 40 Abs. 3
+§ 43
+§ 43 Abs. 3
 § 48
 
 Beschlussdatum
@@ -753,7 +782,10 @@ Beschlussdatum
 19.12.2018
 19.12.2018
 19.12.2018
+20.10.2021
+20.10.2021
 19.12.2018
+20.10.2021
 19.12.2018
 19.12.2018
 25.03.2020
@@ -763,7 +795,12 @@ Beschlussdatum
 25.03.2020
 19.12.2018
 19.12.2018
+20.10.2021
+20.10.2021
 19.12.2018
+20.10.2021
+20.10.2021
+20.10.2021
 19.12.2018
 
 Inkrafttreten
@@ -777,7 +814,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2021
+01.11.2021
 01.01.2019
+01.11.2021
 01.01.2019
 01.01.2019
 01.04.2020
@@ -787,7 +827,12 @@ Inkrafttreten
 01.04.2020
 01.01.2019
 01.01.2019
+01.11.2021
+01.11.2021
 01.01.2019
+01.11.2021
+01.11.2021
+01.11.2021
 01.01.2019
 
 Änderung
@@ -802,6 +847,7 @@ eingefügt
 geändert
 aufgehoben
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -812,6 +858,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+aufgehoben
 aufgehoben
 
 Fundstelle G
@@ -825,7 +878,10 @@ G 2018-106
 G 2018-106
 G 2018-106
 G 2018-106
+G 2021-076
+G 2021-076
 G 2018-106
+G 2021-076
 G 2018-106
 G 2018-106
 G 2020-025
@@ -835,12 +891,17 @@ G 2020-025
 G 2020-025
 G 2018-106
 G 2018-106
+G 2021-076
+G 2021-076
 G 2018-106
+G 2021-076
+G 2021-076
+G 2021-076
 G 2018-106
-
-14
 
 Nr. 545a
+
+15
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -866,6 +927,14 @@ Beschlussdatum
 25.03.2020
 25.03.2020
 25.03.2020
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
 
 Inkrafttreten
 01.08.2018
@@ -890,6 +959,14 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Element
 Erlass
@@ -914,6 +991,14 @@ Erlass
 § 25 Abs. 5
 § 29 Abs. 2
 § 30 Abs. 2
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 21 Abs. 2, c.
+§ 37 Abs. 2
+§ 38 Abs. 1bis
+§ 40 Abs. 3
+§ 43
+§ 43 Abs. 3
 
 Änderung
 Erstfassung
@@ -938,6 +1023,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
 
 Fundstelle G
 G 2018-011
@@ -962,3 +1055,11 @@ G 2020-025
 G 2020-025
 G 2020-025
 G 2020-025
+G 2021-076
+G 2021-076
+G 2021-076
+G 2021-076
+G 2021-076
+G 2021-076
+G 2021-076
+G 2021-076
