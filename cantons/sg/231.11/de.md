@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.11"
 title: "Berufsbildungsverordnung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.11/versions/2960/show_as_json"
+version: "2021-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.11/versions/3272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14299"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Berufsbildungsverordnung
 
-vom 28.04.2020 (Stand 01.06.2020)
+vom 28.04.2020 (Stand 01.11.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -110,6 +110,8 @@ als Verordnung:[^2]
 
 - a) die Rektorinnen und Rektoren der Berufsfachschulen;
 - b) die Präsidentinnen und Präsidenten der Berufsfachschulkommissionen, soweit sie die Unterstützungsaufgabe bei der Steuerung und Beaufsichtigung der Berufsfachschulen nach Art. 18 Abs. 1 EG-BB leisten und nicht die ihnen nach Art. 18 Abs. 2 EG-BB übertragenen Zuständigkeiten wahrnehmen.
+
+<sup>2</sup> Sie oder er trifft die zur Umsetzung von schulübergreifenden strategischen, pädagogischen und konzeptionellen Themen nötigen Anordnungen.\*
 
 ###### Art. 12 Berufsfachschulkommission a) Wahl
 
@@ -434,6 +436,31 @@ als Verordnung:[^2]
 
 <sup>3</sup> Der Anspruch des Kantons auf Rückerstattung von Baubeiträgen verjährt in jedem Fall 25 Jahre nach Entstehung des Anspruchs.
 
+# (6.) VI. Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten\*
+
+###### Art. 54\* Grundsatz
+
+<sup>1</sup> Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten in der Berufsbildung richten sich nach den Bestimmungen dieses Abschnitts.
+
+<sup>2</sup> Ergänzend wird die Verordnung über die Vergütungen an Mitglieder von Kommissionen sowie Expertinnen und Experten der kantonalen Verwaltung (Vergütungsverordnung KomEx) vom 12. Mai 2020[^13] angewendet.
+
+###### Art. 55\* Taggeldansätze
+
+<sup>1</sup> Das Taggeld beträgt:
+
+- a) Fr. 180.–;
+- b) Fr. 360.–, wenn die Tätigkeit als Expertin oder Experte oder Kommissionsmitglied zu einem Verdienstausfall führt.
+
+<sup>2</sup> Taggelder werden wie folgt vergütet:
+
+- a) ein halbes Taggeld für einen Zeitaufwand bis zu fünf Stunden;
+- b) ein ganzes Taggeld für einen Zeitaufwand von mehr als fünf Stunden.
+
+<sup>3</sup> Für die Tätigkeit als Chefexpertin oder Chefexperte sowie als Präsidentin oder Präsident einer Kommission werden folgende Zuschläge ausgerichtet:
+
+- a) Fr. 30.– bei einem Zeitaufwand bis zu fünf Stunden;
+- b) Fr. 60.– bei einem Zeitaufwand von mehr als fünf Stunden.
+
 nGS 2020-027
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -441,12 +468,20 @@ nGS 2020-027
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-027 | 28.04.2020 | 01.06.2020 |
+| Art. 11, Abs. 2 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
+| Gliederungstitel 6. | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
+| Art. 54 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
+| Art. 55 | eingefügt | 2021-079 | 28.09.2021 | 01.11.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 28.04.2020 | 01.06.2020 | Erlass | Grunderlass | 2020-027 |
+| 28.09.2021 | 01.11.2021 | Art. 11, Abs. 2 | eingefügt | 2021-079 |
+| 28.09.2021 | 01.11.2021 | Gliederungstitel 6. | eingefügt | 2021-079 |
+| 28.09.2021 | 01.11.2021 | Art. 54 | eingefügt | 2021-079 |
+| 28.09.2021 | 01.11.2021 | Art. 55 | eingefügt | 2021-079 |
 
 [^1]: sGS 231.1.
 [^2]: In Vollzug ab 1. Juni 2020, Art. 49 bis 31. Dezember 2022.
@@ -460,3 +495,4 @@ nGS 2020-027
 [^10]: Art. 20 ff. BBG.
 [^11]: sGS 142.1.
 [^12]: SR 412.101.61.
+[^13]: sGS 145.1.
