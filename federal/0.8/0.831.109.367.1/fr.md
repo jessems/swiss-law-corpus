@@ -4,28 +4,30 @@ sr: "0.831.109.367.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1969/253_260_260"
 title: "Convention de sécurité sociale du 21 février 1968 entre la Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec protocole final)"
 lang: "fr"
-version: "1969-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/253_260_260/19690401/fr/xml/fedlex-data-admin-ch-eli-cc-1969-253_260_260-19690401-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/253_260_260/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-1969-253_260_260-20211101-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.831.109.367.1
 
-<sup></sup>RO **1969** 260; FF **1968** I 1153
+RO **1969** 260; FF **1968** I 1153
 
 Texte original
 
-Convention<br>de sécurité sociale entre la Suisse et le Royaume‑Uni<br>de Grande‑Bretagne et d’Irlande du Nord
+Convention<br>de sécurité sociale entre la Suisse et le Royaume‑Uni<br>de Grande‑Bretagne et d’Irlande du Nord**<sup>[^1]</sup>**
 
 Conclue à Berne le 21 février 1968
 
-Approuvée par l’Assemblée fédérale le 3 décembre 1968[^1]
+Approuvée par l’Assemblée fédérale le 3 décembre 1968[^2]
 
 Date de l’entrée en vigueur: 1<sup>er</sup> avril 1969
 
+(Etat le 1<sup>er</sup> novembre 2021)
+
 Le Conseil fédéral suisse<br>et le Gouvernement du Royaume‑Uni de Grande‑Bretagne<br>et d’Irlande du Nord,
 
-Ayant réglé les rapports réciproques des deux Etats en matière de sécurité sociale dans les conventions qui ont été signées en leur nom à Berne les 16 janvier 1953[^2] et 12 novembre 1959[^3],
+Ayant réglé les rapports réciproques des deux États en matière de sécurité sociale dans les conventions qui ont été signées en leur nom à Berne les 16 janvier 1953[^3] et 12 novembre 1959[^4],
 
 Désireux d’élargir le champ d’application de ces accords et, en particulier, de donner effet plus complètement au principe de l’égalité de traitement des ressortissants des deux Parties contractantes dans le domaine de leur législation d’assurances sociales,
 
@@ -37,15 +39,15 @@ Sont convenus des dispositions suivantes:
 
 Pour l’application de la présente Convention,
 
-- a. «Territoire» désigne, en ce qui concerne le Royaume‑Uni, l’Angleterre, l’Ecosse, le Pays de Galles, l’Irlande du Nord, l’Ile de Man, Jersey, Guernsey, Alderney, Herm et Jethou, et, en ce qui concerne la Suisse, le territoire de la Confédération suisse;
+- a. «Territoire» désigne, en ce qui concerne le Royaume‑Uni, l’Angleterre, l’Écosse, le Pays de Galles, l’Irlande du Nord, l’Île de Man, Jersey, Guernsey, Alderney, Herm et Jethou, et, en ce qui concerne la Suisse, le territoire de la Confédération suisse;
 - b. «Ressortissant» désigne, en ce qui concerne le Royaume‑Uni, un citoyen du Royaume‑Uni et des Colonies et, en ce qui concerne la Suisse, une personne ayant la nationalité suisse;
 - c. «Législation» désigne, selon le contexte, les actes législatifs et réglemen-taires de l’une ou l’autre des Parties contractantes mentionnés à l’art. 2 de la Convention;
 - d. «L’assurance‑pensions suisse» désigne la législation suisse sur l’assurance-vieillesse, survivants et invalidité;
 - e. «L’assurance‑accidents suisse» désigne la législation suisse sur l’assurance-accidents;
 - f. «Autorité compétente» désigne, en ce qui concerne le Royaume‑Uni, le «Minister of Social Security», le «Ministry of Health and Social Services for Northern Ireland», le «Isle of Man Board of Social Services», le «Social Security Committee of the States of Jersey» ou le «States Insurance Authority of Guernsey», selon le cas, et en ce qui concerne la Suisse, l’Office fédéral des assurances sociales;
 - g. «Organisme d’assurances sociales» désigne, en ce qui concerne le Royaume-Uni, l’autorité compétente du Royaume‑Uni, et, en ce qui concerne la Suisse, la caisse de compensation compétente de l’assurance‑vieillesse et survivants ou la Caisse nationale suisse d’assurance en cas d’accidents, selon le cas;
-- h. «Caisse‑maladie reconnue» désigne une caisse‑maladie reconnue par l’autorité compétente suisse selon la loi fédérale sur l’assurance-maladie et accidents du 13 juin 1911[^4];
-- i. «Conventions antérieures» désigne la Convention d’assurances sociales et la Convention complémentaire en matière d’assurances sociales signées par les deux Parties contractantes à Berne respectivement le 16 janvier 1953[^5] et le 12 novembre 1959[^6];
+- h. «Caisse‑maladie reconnue» désigne une caisse‑maladie reconnue par l’autorité compétente suisse selon la loi fédérale sur l’assurance-maladie et accidents du 13 juin 1911[^5];
+- i. «Conventions antérieures» désigne la Convention d’assurances sociales et la Convention complémentaire en matière d’assurances sociales signées par les deux Parties contractantes à Berne respectivement le 16 janvier 1953[^6] et le 12 novembre 1959[^7];
 - j. «Travailleur salarié» désigne une personne qui tombe sous la définition du travailleur salarié dans la législation applicable ou qui est traitée comme tel par cette législation; «occupation» désigne une activité exercée par une personne en qualité de travailleur salarié et les termes «occuper» et «emplo-yeur» se définissent par rapport à une pareille occupation;
 - k. «Période de cotisations» désigne, en ce qui concerne le Royaume‑Uni, une période pendant laquelle des cotisations correspondant à la prestation en cause ont été payées selon la législation du Royaume‑Uni et, en ce qui concerne la Suisse, une période pendant laquelle des cotisations ont été versées dans l’assurance‑pensions suisse ou une période qui est assimilée à une pareille période dans ladite assurance;
 - 1. «Période équivalente» désigne une période pendant laquelle des cotisations correspondant à la prestation en cause ont été créditées en application de la législation du Royaume‑Uni;
@@ -68,15 +70,15 @@ Les législations auxquelles s’applique la présente Convention sont:
   - (v) le «Family Allowances Act 1965», le «Family Allowances Act (Northern Ireland) 1966», le «Family Allowances (Isle of Man) Act 1945», la «Family Allowances (Guernsey) Law 1950» et la «Family Allowances (Jersey) Law 1951»;
 - b.
   En ce qui concerne la Suisse:
-  - (i) la loi fédérale sur l’assurance‑vieillesse et survivants[^7];
-  - (ii) la loi fédérale sur l’assurance‑invalidité[^8];
-  - (iii) la loi fédérale sur les allocations familiales pour les travailleurs agricoles et les petits paysans, du 20 juin 1952[^9];
-  - (iv) la loi fédérale sur l’assurance en cas de maladie et d’accidents, du 13 juin 1911[^10],
+  - (i) la loi fédérale sur l’assurance‑vieillesse et survivants[^8];
+  - (ii) la loi fédérale sur l’assurance‑invalidité[^9];
+  - (iii) la loi fédérale sur les allocations familiales pour les travailleurs agricoles et les petits paysans, du 20 juin 1952[^10];
+  - (iv) la loi fédérale sur l’assurance en cas de maladie et d’accidents, du 13 juin 1911[^11],
   - sous réserve toutefois qu’à l’exception de l’art. 11, les parties II, III et IV de la présente Convention ne s’appliqueront pas au titre premier (concernant l’assurance‑maladie) de la loi citée en dernier lieu.
 
 <sup>2</sup> Sous réserve des dispositions de l’al. 3 du présent article, la Convention s’applique également à tous les actes législatifs ou réglementaires qui codifient, modifient ou complètent les législations énumérées à l’alinéa premier du présent article.
 
-<sup>3</sup> La présente Convention ne s’applique aux lois et règlements qui modifient les législations visées au premier alinéa du présent article aux fins de donner effet à une convention de réciprocité en matière de sécurité sociale avec un Etat tiers, que si les Parties contractantes en décident ainsi.
+<sup>3</sup> La présente Convention ne s’applique aux lois et règlements qui modifient les législations visées au premier alinéa du présent article aux fins de donner effet à une convention de réciprocité en matière de sécurité sociale avec un État tiers, que si les Parties contractantes en décident ainsi.
 
 # 2<sup>e</sup> Partie Dispositions concernant l’égalité de traitement
 
@@ -142,7 +144,7 @@ Si une personne qui réside ordinairement au Royaume‑Uni ou a été astreinte 
 
 # 4<sup>e</sup> Partie Dispositions concernant les prestations
 
-Prestations à des personnes détachées d’un Etat dans l’autre
+Prestations à des personnes détachées d’un État dans l’autre
 
 ###### Art. 9
 
@@ -169,7 +171,7 @@ Pour établir si les conditions sont remplies en vertu desquelles des personnes 
 - a. Avoir leur lieu de naissance au Royaume‑Uni s’ils sont nés en Suisse;
 - b. Avoir séjourné au Royaume‑Uni pendant toute période pendant laquelle ils ont séjourné en Suisse.
 
-### Prestations de maladie en cas de transfert de résidence d’un Etat dans l’autre
+### Prestations de maladie en cas de transfert de résidence d’un État dans l’autre
 
 ###### Art. 11
 
@@ -335,7 +337,7 @@ Le montant de toutes prestations dues en application des dispositions de la pré
 
 <sup>2</sup> Si un différend ne peut être réglé de cette manière, il sera soumis, sur requête de l’une des Parties, à un organisme arbitral.
 
-<sup>3</sup> L’organisme arbitral est constitué pour chaque différend de la manière suivante: chacune des Parties contractantes désigne un représentant et les deux représentants choisissent d’un commun accord, parmi les ressortissants d’un Etat tiers, un président qui est désigné par les Gouvernements des deux Parties. Les représentants doivent être désignés dans les deux mois, le président dans les trois mois à compter du jour où l’une des Parties a communiqué à l’autre qu’elle entendait soumettre le différend à l’organisme arbitral.
+<sup>3</sup> L’organisme arbitral est constitué pour chaque différend de la manière suivante: chacune des Parties contractantes désigne un représentant et les deux représentants choisissent d’un commun accord, parmi les ressortissants d’un État tiers, un président qui est désigné par les Gouvernements des deux Parties. Les représentants doivent être désignés dans les deux mois, le président dans les trois mois à compter du jour où l’une des Parties a communiqué à l’autre qu’elle entendait soumettre le différend à l’organisme arbitral.
 
 <sup>4</sup> Lorsque les délais prévus au troisième alinéa ne sont pas respectés, chaque Partie peut prier le Président de la Cour de justice européenne des droits de l’homme de procéder aux nominations nécessaires. Si le Président est ressortissant de l’une des Parties contractantes ou s’il est empêché, le Vice‑président pourvoit aux nominations. Si le Vice‑président est aussi ressortissant de l’une des Parties contractantes ou s’il est également empêché, le membre le plus élevé de la Cour de justice qui n’est pas ressortissant de l’une des Parties contractantes procède aux nominations.
 
@@ -378,9 +380,8 @@ La présente Convention est conclue pour une période d’une année à partir d
 
 Fait en double exemplaire en anglais et en français, les deux textes faisant également foi, à Berne, le 21 février 1968.
 
-| Pour le<br>Conseil fédéral suisse: | Pour le Gouvernement<br>du Royaume‑Uni de Grande- Bretagne<br>et d’Irlande du Nord: |
+| <br>Pour le<br>Conseil fédéral suisse: Cristoforo Motta | Pour le Gouvernement<br>du Royaume‑Uni de Grande- Bretagne<br>et d’Irlande du Nord: H. A. F. Hohler |
 |---|---|
-| Cristoforo Motta | H. A. F. Hohler |
 
 Protocole final
 
@@ -396,17 +397,17 @@ Lors de la signature à ce jour de la Convention de sécurité sociale entre la 
 
 Fait en double exemplaire en anglais et en français, les deux textes faisant également foi, à Berne, le 21 février 1968.
 
-| Pour le<br>Conseil fédéral suisse: | Pour le Gouvernement<br>du Royaume‑Uni de Grande- Bretagne<br>et d’Irlande du Nord: |
+| <br>Pour le<br>Conseil fédéral suisse: Cristoforo Motta | Pour le Gouvernement<br>du Royaume‑Uni de Grande- Bretagne<br>et d’Irlande du Nord: H. A. F. Hohler |
 |---|---|
-| Cristoforo Motta | H. A. F. Hohler |
 
-[^1]: Art. 1er al. 1 de l’AF du 3 déc. 1968 (RO 1969 259)
-[^2]: RO 1954 1023
-[^3]: RO 1960 907
-[^4]: RS 832.10; aujourd’hui: LF sur l’assurance-maladie
-[^5]: [RO 1954 1023]
-[^6]: [RO 1960 907]
-[^7]: RS 831.10
-[^8]: RS 831.20
-[^9]: RS 836.1
-[^10]: RS 832.10; aujourd’hui: DF sur l’assurance-maladie
+[^1]: À partir du 1er nov. 2021, la Convention ne s’applique plus que dans les relations avec l’Île de Man, Jersey, Guernesey, Alderney, Herm et Jethou (art. 77 de la conv. du 9 sept. 2021 – RO 2021 818).
+[^2]: Art. 1er al. 1 de l’AF du 3 déc. 1968 (RO 1969 259)
+[^3]: RO 1954 1023
+[^4]: RO 1960 907
+[^5]: RS 832.10; aujourd’hui: LF sur l’assurance-maladie
+[^6]: [RO 1954 1023]
+[^7]: [RO 1960 907]
+[^8]: RS 831.10
+[^9]: RS 831.20
+[^10]: RS 836.1
+[^11]: RS 832.10; aujourd’hui: DF sur l’assurance-maladie
