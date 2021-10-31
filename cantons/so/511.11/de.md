@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "511.11"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200074/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15502"
 format: "pdf"
 ---
 
 511.11
 Gesetz über die Kantonspolizei
-Vom 23. September 1990 (Stand 1. März 2021)
+Vom 23. September 1990 (Stand 1. November 2021)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 19, 21, 71, 86 Buchstabe b, 92 und 93 der Verfassung
@@ -320,12 +320,13 @@ Der Kanton Solothurn ersetzt den Kantonen, die auf sein Ersuchen hin
 Polizeikräfte zur Verfügung stellen, die Kosten. Vorbehalten bleiben abweichende vertragliche Vereinbarungen. *
 § 22
 3. Anwendbares Recht
-1
 Die Rechtsstellung der Polizeibeamten richtet sich bei interkantonalen
 Einsätzen grundsätzlich nach der Gesetzgebung des Einsatzkantons.
 2
 Disziplinarisch und in bezug auf die Versicherungsdeckung unterstehen
 die Polizeibeamten dem Recht ihres Kantons.
+1
+
 1)
 2)
 3)
@@ -1072,16 +1073,18 @@ Die Anfechtung hat keine aufschiebende Wirkung.
 
 511.11
 § 37sexies* e) Verlängerung bei zivilrechtlichen Verfahren*
-Ersucht die gefährdete Person während der Geltungsdauer des Rückkehrverbots beim Zivilrichter um Anordnung von Schutzmassnahmen nach Artikel 28b Absatz 2 oder Artikel 172 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1) oder Artikel 276 der Schweizerischen
-Zivilprozessordnung vom 19. Dezember 2008 (ZPO)2), verlängert sich das
-Rückkehrverbot bis zum Entscheid des Zivilrichters, längstens um vierzehn
-Tage.*
+Ersucht die gefährdete Person während der Geltungsdauer des Rückkehrverbots beim Zivilrichter um Anordnung von Schutzmassnahmen nach Artikel 28b Absatz 2, Artikel 28c Absatz 1 oder Artikel 172 ff.
+des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1) oder
+Artikel 276 der Schweizerischen Zivilprozessordnung vom 19. Dezember
+2008 (ZPO)2), verlängert sich das Rückkehrverbot bis zum Entscheid des
+Zivilrichters, längstens um vierzehn Tage.*
 2
-Der Zivilrichter informiert den Haftrichter und die Kantonspolizei über
-die Einleitung eines Zivilverfahrens nach Absatz 1.*
+Der Zivilrichter informiert den Haftrichter, die Kantonspolizei sowie die
+Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der betroffenen Person über die Einleitung eines Zivilverfahrens
+nach Absatz 1.*
 3
 Der Zivilrichter teilt seinen Entscheid den betroffenen Personen, dem
-Haftrichter und der Kantonspolizei unverzüglich schriftlich mit.*
+Haftrichter, der Kantonspolizei sowie der Kindes- und Erwachsenenschutzbehörde am Wohnort und am Aufenthaltsort der betroffenen Person unverzüglich schriftlich mit.*
 1
 
 § 38
@@ -1122,11 +1125,6 @@ Bei einem Einsatz der Polizei, der Feuerwehr, des Zivilschutzes und
 des Rettungsdienstes gilt im Umkreis von 300 m um den Ereignisort ein
 Flugverbot. Der zuständige Polizeioffizier der Kantonspolizei kann das
 Flugverbot ganz oder teilweise aufheben.
-2
-In Gefährdungslagen für Personen und Sachen Dritter auf dem Boden
-kann der zuständige Polizeioffizier ein Flugverbot erlassen. Das Flugverbot
-tritt sofort in Kraft.
-
 1)
 2)
 
@@ -1136,8 +1134,12 @@ SR 210.
 SR 272.
 
 511.11
-Im Übrigen richtet sich die Benützung des Luftraums nach der Bundesgesetzgebung über die Luftfahrt.
+In Gefährdungslagen für Personen und Sachen Dritter auf dem Boden
+kann der zuständige Polizeioffizier ein Flugverbot erlassen. Das Flugverbot
+tritt sofort in Kraft.
 3
+Im Übrigen richtet sich die Benützung des Luftraums nach der Bundesgesetzgebung über die Luftfahrt.
+2
 
 6. Polizeiliche Daten
 § 40
@@ -1181,14 +1183,16 @@ a)
 Schnittstellen zwischen eigenen polizeilichen Datenbearbeitungssystemen und jenen des Bundes und anderer Kantone einrichten;
 b)
 mit den Polizeibehörden des Bundes und anderer Kantone gemeinsame Datenbearbeitungssysteme betreiben.
-3
-Zugriffsberechtigung, Beschränkungen und Einzelheiten unterstehen den
-kantonalen Bestimmungen zur Informationssicherheit und zum Datenschutz, soweit übergeordnetes Recht nichts Abweichendes vorsieht.
 1
 
 19
 
 511.11
+Zugriffsberechtigung, Beschränkungen und Einzelheiten unterstehen den
+kantonalen Bestimmungen zur Informationssicherheit und zum Datenschutz, soweit übergeordnetes Recht nichts Abweichendes vorsieht.
+
+3
+
 § 43
 Berichterstattung*
 Die Kantonspolizei erstellt und veröffentlicht jährlich einen Bericht über
@@ -1245,13 +1249,7 @@ erfordert.
 3
 Der Bewilligungsinhaber hat alles zu unterlassen, was zu Verwechslungen
 mit Polizeiorganen führen könnte.
-§ 48
-Entzug der Bewilligung
-1
-Das Departement des Innern kann die Bewilligung entziehen, wenn
-a)
-die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder
-nachträglich ein Verweigerungsgrund bekannt wird;
+
 1)
 
 20
@@ -1260,8 +1258,14 @@ Im ganzen Erlass infolge der Departementszusammenlegung von 1995 anderes
 Departement.
 
 511.11
+§ 48
+Entzug der Bewilligung
+1
+Das Departement des Innern kann die Bewilligung entziehen, wenn
+a)
+die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder
+nachträglich ein Verweigerungsgrund bekannt wird;
 b)
-
 der Inhaber bei der Ausübung seiner Tätigkeit zu Klagen Anlass
 gibt.
 
@@ -2076,6 +2080,9 @@ Inkrafttreten
 06.05.2020
 06.05.2020
 06.05.2020
+04.11.2020
+04.11.2020
+04.11.2020
 
 01.03.2021
 01.03.2021
@@ -2084,6 +2091,9 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.11.2021
+01.11.2021
+01.11.2021
 
 Element
 § 36quinquies
@@ -2095,6 +2105,9 @@ Abs. 1, a)
 § 39ter
 § 42bis
 § 43 Abs. 1
+§ 37sexies Abs. 1
+§ 37sexies Abs. 2
+§ 37sexies Abs. 3
 
 Änderung
 geändert
@@ -2109,6 +2122,9 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
 
 GS 2020, 21
 GS 2020, 21
@@ -2117,6 +2133,9 @@ GS 2020, 21
 GS 2020, 21
 GS 2020, 21
 GS 2020, 21
+GS 2020, 73
+GS 2020, 73
+GS 2020, 73
 
 25
 
@@ -2834,31 +2853,31 @@ GS 2013, 36
 GS 2013, 36
 
 § 37sexies Abs. 1
+§ 37sexies Abs. 1
 § 37sexies Abs. 2
+§ 37sexies Abs. 2
+§ 37sexies Abs. 3
 § 37sexies Abs. 3
 § 39bis
 § 39bis Abs. 1
-§ 39ter
-§ 40 Abs. 2
-§ 41
 
 27.08.2013
+04.11.2020
 27.08.2013
+04.11.2020
 27.08.2013
+04.11.2020
 27.08.2013
 06.05.2020
-06.05.2020
-10.03.2010
-21.02.2001
 
 01.01.2014
+01.11.2021
 01.01.2014
+01.11.2021
 01.01.2014
+01.11.2021
 01.01.2014
 01.03.2021
-01.03.2021
-01.01.2011
-01.01.2003
 
 eingefügt
 Sachüberschrift
@@ -2866,11 +2885,11 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
+geändert
 geändert
 eingefügt
-eingefügt
-totalrevidiert
+geändert
 
 28
 
@@ -2885,27 +2904,37 @@ GS 2013, 36
 GS 2013, 36
 
 GS 2013, 36
+GS 2020, 73
 GS 2013, 36
+GS 2020, 73
 GS 2013, 36
+GS 2020, 73
 GS 2013, 36
 GS 2020, 21
-GS 2020, 21
--
 
 511.11
 Element
+§ 39ter
+§ 40 Abs. 2
+§ 41
 § 41 Abs. 3
 § 41 Abs. 4
 § 42bis
 § 43
 
 Beschluss
+06.05.2020
+10.03.2010
+21.02.2001
 27.08.2013
 27.08.2013
 06.05.2020
 27.08.2013
 
 Inkrafttreten
+01.03.2021
+01.01.2011
+01.01.2003
 01.01.2014
 01.01.2014
 01.03.2021
@@ -2927,6 +2956,9 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+eingefügt
+eingefügt
+totalrevidiert
 geändert
 eingefügt
 eingefügt
@@ -2938,6 +2970,7 @@ aufgehoben
 totalrevidiert
 
 GS Fundstelle
+GS 2020, 21
 GS 2013, 36
 GS 2013, 36
 GS 2020, 21
