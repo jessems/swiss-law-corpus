@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192536/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/209997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.01.2021)
+vom 13.11.2013 (Stand 01.11.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -99,7 +99,8 @@ die Folgen von Leistungsstörungen,
 g
 die Vertragsdauer oder, bei unbestimmter Dauer, die Kündigung.
 2
-Sie enthalten eine geeignete Regelung für den Fall, dass nach Ablauf der Vertragsdauer nicht rechtzeitig ein neuer Leistungsvertrag zustande kommt.
+Sie enthalten eine geeignete Regelung für den Fall, dass nach Ablauf der
+Vertragsdauer nicht rechtzeitig ein neuer Leistungsvertrag zustande kommt.
 
 2.3 Bibliotheken
 Art. 5
@@ -180,7 +181,7 @@ Art. 11
 Die Gemeinden einer Region oder Teilregion mit Ausnahme der Standortgemeinde beteiligen sich an dem auf sie entfallenden Anteil der Betriebsbeiträge
 im Verhältnis zur durchschnittlichen mittleren Wohnbevölkerung während der
 dem Vertragsschluss vorausgegangenen drei Jahre nach dem Gesetz vom 27.
-November 2000 über den Finanz- und Lastenausgleich (FILAG)3).
+November 2000 über den Finanz- und Lastenausgleich (FILAG)2).
 2
 
 Bestimmt die regionale Organisation der Gemeinden nichts anderes, wird der
@@ -214,7 +215,7 @@ Standortgemeinde.
 Die Standortgemeinde bezieht den Kanton, die regionale Organisation der
 Gemeinden und weitere am Vertrag beteiligte Parteien, die bedeutende Beiträge leisten, rechtzeitig und in geeigneter Weise mit ein.
 
-3)
+2)
 
 BSG 631.1
 
@@ -253,8 +254,8 @@ Beitragsgesuche sind rechtzeitig vor Beginn der Tätigkeit einzureichen, für di
 um einen Beitrag ersucht wird.
 3
 
-Das Amt für Kultur informiert die Kulturschaffenden, die Kulturinstitutionen und
-die kulturellen Organisationen in geeigneter Weise über das Gesuchsverfahren.
+Das Amt für Kultur informiert die Kulturschaffenden, die Kulturinstitutionen
+und die kulturellen Organisationen in geeigneter Weise über das Gesuchsverfahren.
 Art. 16
 Zuständigkeiten
 1
@@ -264,20 +265,19 @@ Beitragsgesuchen richtet sich nach dem beantragten Beitrag.
 
 Zuständig ist
 
-a*
-
-für Beiträge bis 10'000 Franken die zuständige Abteilung des Amtes für
+a * für Beiträge bis 10'000 Franken die zuständige Abteilung des Amtes für
 Kultur,
 b * für Beiträge über 10'000 bis 50'000 Franken das Amt für Kultur,
-c * für Beiträge über 50'000 bis 200'000 Franken die Erziehungsdirektion.
-2a
-Für Beiträge bis 10'000 Franken, die den zweisprachigen Amtsbezirk Biel
-betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amtes für Kultur anstelle der Abteilung zuständig. *
+c * für Beiträge über 50'000 bis 200'000 Franken die Bildungs- und Kulturdirektion.
 
 423.411.1
 
 6
 
+2a
+
+Für Beiträge bis 10'000 Franken, die den zweisprachigen Amtsbezirk Biel
+betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amtes für Kultur anstelle der Abteilung zuständig. *
 3
 
 Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
@@ -285,8 +285,8 @@ Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
 bei der Zuständigkeit für die Gewährung von Beiträgen zu beachten.
 4
 
-Über die Gewährung von Beiträgen von mehr als 200 000 Franken entscheidet das Organ, das über die entsprechenden verfassungsmässigen Ausgabenbefugnisse verfügt. Die Erziehungsdirektion entscheidet über die Ablehnung
-des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags zuständige Organ weiter.
+Über die Gewährung von Beiträgen von mehr als 200'000 Franken entscheidet das Organ, das über die entsprechenden verfassungsmässigen Ausgabenbefugnisse verfügt. Die Bildungs- und Kulturdirektion entscheidet über die Ablehnung des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags
+zuständige Organ weiter. *
 Art. 17
 Bewirtschaftung
 1
@@ -294,8 +294,9 @@ Für die Anlage und Verwaltung des Kulturförderungsfonds und die Verwaltungskos
 Art. 18
 Koordination und Information
 1
-Das Amt für Kultur und die Verwaltung des Lotteriefonds der Polizei- und Militärdirektion stellen sicher, dass Beiträge aus dem Kulturförderungsfonds und
-aus dem Lotteriefonds koordiniert ausgerichtet und unerwünschte Doppelspurigkeiten vermieden werden.
+Das Amt für Kultur und die Verwaltung des Lotteriefonds der Sicherheitsdirektion stellen sicher, dass Beiträge aus dem Kulturförderungsfonds und aus dem
+Lotteriefonds koordiniert ausgerichtet und unerwünschte Doppelspurigkeiten
+vermieden werden. *
 2
 
 Sie treffen geeignete Absprachen und stellen einander die erforderlichen Informationen rechtzeitig zur Verfügung.
@@ -319,14 +320,15 @@ Die zuständige Stelle der zuständigen Direktion kann für die Vorbereitung bes
 
 Sie kann insbesondere eine Jury mit der Durchführung eines Wettbewerbs
 und der Beurteilung der eingereichten Arbeiten beauftragen.
-3
-
-Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
-soweit die einsetzende Stelle nichts anderes anordnet.
 
 7
 
 423.411.1
+
+3
+
+Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
+soweit die einsetzende Stelle nichts anderes anordnet.
 
 4.3 Vertreterinnen und Vertreter des Kantons in Kulturinstitutionen
 Art. 20
@@ -348,8 +350,8 @@ Stiftung Ballenberg – Schweizerisches Freilichtmuseum für ländliche Kultur,
 f
 Stiftung Schweizerisches Alpines Museum.
 2
-Die Erziehungsdirektion ernennt die Vertreterinnen und Vertreter in Organen
-der Trägerschaften weiterer Kulturinstitutionen und von kulturellen Organisationen und berücksichtigt dabei ein ausgewogenes Geschlechterverhältnis.
+Die Bildungs- und Kulturdirektion ernennt die Vertreterinnen und Vertreter in
+Organen der Trägerschaften weiterer Kulturinstitutionen und von kulturellen Organisationen und berücksichtigt dabei ein ausgewogenes Geschlechterverhältnis. *
 Art. 21
 Rechtliche Stellung
 1
@@ -368,10 +370,6 @@ Zuständigkeiten
 Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der
 zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende
 Geschäft fällt.
-2
-
-Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
-
 1)
 
 BSG 153.15
@@ -380,13 +378,14 @@ BSG 153.15
 
 8
 
+2
+
+Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
 Art. 23
 Arbeitsgruppe
 1
-Die Justiz-, Gemeinde- und Kirchendirektion, die Polizei- und Militärdirektion,
-die Gesundheits- und Fürsorgedirektion und die Erziehungsdirektion setzen für
-die Planung und Umsetzung von Massnahmen zugunsten der Fahrenden eine
-gemeinsame Arbeitsgruppe ein.
+Die Direktion für Inneres und Justiz, die Sicherheitsdirektion, die Gesundheits-, Sozial- und Integrationsdirektion sowie die Bildungs- und Kulturdirektion
+setzen für die Planung und Umsetzung von Massnahmen zugunsten der Fahrenden eine gemeinsame Arbeitsgruppe ein. *
 2
 
 Die Arbeitsgruppe
@@ -402,9 +401,8 @@ prüft Gesuche um Beiträge oder andere Massnahmen zugunsten der Fahrenden,
 d
 stellt den für den Entscheid zuständigen Stellen Antrag.
 3
-Sie wird von der Vertreterin oder dem Vertreter der Justiz-, Gemeinde- und
-Kirchendirektion geleitet. Im Übrigen konstituiert sie sich selbst. Sie kann bei
-Bedarf weitere Vertreterinnen und Vertreter kantonaler Stellen oder Dritte beiziehen.
+Sie wird von der Vertreterin oder dem Vertreter der Direktion für Inneres und
+Justiz geleitet. Im Übrigen konstituiert sie sich selbst. Sie kann bei Bedarf weitere Vertreterinnen und Vertreter kantonaler Stellen oder Dritte beiziehen. *
 
 5 Kulturkommissionen
 5.1 Bestand
@@ -481,7 +479,8 @@ Sie koordinieren ihre Arbeit untereinander sowie mit den kantonalen Fachkommissi
 Art. 27
 Bibliothekskommission
 1
-Die Bibliothekskommission berät die zuständigen Stellen der Erziehungsdirektion im Hinblick auf die Unterstützung der Bibliotheken.
+Die Bibliothekskommission berät die zuständigen Stellen der Bildungs- und
+Kulturdirektion im Hinblick auf die Unterstützung der Bibliotheken. *
 2
 
 a
@@ -519,8 +518,9 @@ Aufträgen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten
 und Anlagen an.
 3
 
-Die Bau-, Verkehrs- und Energiedirektion hört die Kunstkommission vor dem
-Erlass von Regelungen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen an.
+Die Bau- und Verkehrsdirektion hört die Kunstkommission vor dem Erlass von
+Regelungen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten
+und Anlagen an. *
 Art. 30
 Besondere Aufgaben der Filmkommission
 1
@@ -540,7 +540,8 @@ Mitgliederzahl
 Die Kulturkommissionen bestehen aus fünf bis zehn Mitgliedern.
 2
 
-Die Erziehungsdirektion bestimmt die Mitgliederzahl der einzelnen Kommissionen.
+Die Bildungs- und Kulturdirektion bestimmt die Mitgliederzahl der einzelnen
+Kommissionen. *
 
 11
 
@@ -614,27 +615,23 @@ für eine weitere Amtsdauer ernannt werden.
 Art. 38
 Ernennung
 1
-Die Erziehungsdirektion ernennt die Mitglieder der Kulturkommissionen und,
-auf Antrag der Kommission, deren Präsidentin oder Präsidenten.
+Die Bildungs- und Kulturdirektion ernennt die Mitglieder der Kulturkommissionen und, auf Antrag der Kommission, deren Präsidentin oder Präsidenten. *
 2
 
-Die Bau-, Verkehrs- und Energiedirektion wirkt bei der Ernennung der Mitglieder der Kunstkommission mit.
+Die Bau- und Verkehrsdirektion wirkt bei der Ernennung der Mitglieder der
+Kunstkommission mit. *
 3
 
 Vor der Ernennung von Mitgliedern der französischsprachigen Kommission
 für allgemeine kulturelle Fragen aus dem Verwaltungskreis Biel/Bienne hört die
-Erziehungsdirektion den Rat für französischsprachige Angelegenheiten des
-zweisprachigen Amtsbezirks Biel an. *
+Bildungs- und Kulturdirektion den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an. *
 4
 
-a
+Die Bildungs- und Kulturdirektion hört *
+
+a * vor der Ernennung von Bibliothekskommissionsmitgliedern aus dem Berner Jura den Bernjurassischen Rat an,
 b
-
-Die Erziehungsdirektion hört *
-vor der Ernennung von Bibliothekskommissionmitgliedern aus dem Berner
-Jura den Bernjurassischen Rat an,
 vor der Ernennung von Bibliothekskommissionmitgliedern aus dem Verwaltungskreis Biel/Bienne den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an.
-
 Art. 39
 Beschlussfähigkeit, Beschlüsse
 1
@@ -667,8 +664,9 @@ Geschäftsstelle
 Das Amt für Kultur führt die Geschäftsstelle für die Kulturkommissionen, soweit diese Verordnung nichts anderes bestimmt oder das Amt und die Kommission im Einzelfall nichts anderes vereinbaren.
 2
 
-Das Amt für Grundstücke und Gebäude der Bau-, Verkehrs- und Energiedirektion führt die Geschäftsstelle der Kunstkommission, soweit sich diese mit
-Aufträgen für Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen befasst.
+Das Amt für Grundstücke und Gebäude der Bau- und Verkehrsdirektion führt
+die Geschäftsstelle der Kunstkommission, soweit sich diese mit Aufträgen für
+Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen befasst. *
 Art. 42
 Verhältnis zur Verwaltung
 1
@@ -685,7 +683,7 @@ Verordnung selbst.
 2
 
 Sie können für ihre Organisation ein Reglement erlassen. Dieses unterliegt
-der Genehmigung durch die Erziehungsdirektion.
+der Genehmigung durch die Bildungs- und Kulturdirektion. *
 
 5.4 Rechte und Pflichten der Kommissionsmitglieder
 Art. 44
@@ -697,11 +695,12 @@ Art. 45
 Taggeld und Auslagenersatz
 1
 Die Mitglieder der Kulturkommissionen haben Anspruch auf ein Taggeld und
-Auslagenersatz nach Massgabe der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen 1).
+Auslagenersatz nach Massgabe der Verordnung vom 2. Juli 1980 über die
+Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
 2
 
-Freischaffende und selbständigerwerbende Mitglieder haben Anspruch auf ein
-doppeltes Taggeld.
+Freischaffende und selbständigerwerbende Mitglieder haben Anspruch auf
+ein doppeltes Taggeld.
 1)
 
 BSG 152.256
@@ -731,9 +730,9 @@ Betriebsbeiträge an die Kulturinstitutionen von nationaler Bedeutung nach Artik
 2
 
 Die Betriebsbeiträge an die Kulturinstitutionen von regionaler Bedeutung in
-den einzelnen Regionen nach Artikeln 8 ff. werden ab dem 1. Januar 2017 oder
-ab dem durch den Regierungsrat festgelegten früheren Zeitpunkt (Art. 40 Abs.
-3 KKFG) nach den Bestimmungen dieser Verordnung ausgerichtet.
+den einzelnen Regionen nach Artikeln 8 ff. werden ab dem 1. Januar 2017
+oder ab dem durch den Regierungsrat festgelegten früheren Zeitpunkt (Art. 40
+Abs. 3 KKFG) nach den Bestimmungen dieser Verordnung ausgerichtet.
 3
 
 Bis zur Neuordnung nach Absatz 2 gilt für die Betriebsbeiträge an die betreffenden Kulturinstitutionen das bisherige Recht, insbesondere gemäss den in
@@ -840,12 +839,14 @@ Anhang 1 Ziffer 1 der Verordnung vom 24. Oktober 2007 über die Regionalkonferen
 
 Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
 
-Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen,
-Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen, Epsach,
-Erlach, Leubringen, Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck,
-Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, Lengnau (BE), Leuzigen,
-Ligerz, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port, Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau, Seedorf
-(BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten, Tschugg, TwannTüscherz, Vinelz, Walperswil, Wengi, Worben. *
+Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen,
+Epsach, Erlach, Leubringen, Finsterhennen, Gals, Gampelen, Grossaffoltern,
+Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, Lengnau (BE),
+Leuzigen, Ligerz, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mörigen,
+Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port, Radelfingen,
+Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau,
+Seedorf (BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten, Tschugg,
+Twann-Tüscherz, Vinelz, Walperswil, Wengi, Worben. *
 3
 
 Zur Teilregion Biel/Bienne-Jura bernois gehören folgende Gemeinden:
@@ -893,8 +894,7 @@ b
 Kulturfabrik KUFA (Standortgemeinde Lyss),
 Kultur Kreuz Nidau (Standortgemeinde Nidau).
 6
-Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura Bernois
-unterstützt:
+Folgende Kulturinstitutionen werden in der Teilregion Biel/Bienne-Jura Bernois unterstützt:
 a
 b
 c
@@ -924,22 +924,23 @@ Regionalbibliothek La Neuveville (Standortgemeinde La Neuveville).
 
 Art. A1-2 * Region Oberaargau
 1
-Zur Region Oberaargau gehören die Gemeinden nach Anhang 1 Ziffer 2 RKV.
-2
-
-a
-
-Folgende Kulturinstitutionen werden in der Region Oberaargau unterstützt:
-Museum Langenthal (Standortgemeinde Langenthal),
+Zur Region Oberaargau gehören die Gemeinden nach Anhang 1 Ziffer 2
+RKV.
 
 423.411.1
+2
+
+18
+
+Folgende Kulturinstitutionen werden in der Region Oberaargau unterstützt:
+
+a
 b
 c
 d
 e
 
-18
-
+Museum Langenthal (Standortgemeinde Langenthal),
 Stadttheater Langenthal (Standortgemeinde Langenthal),
 Regionalbibliothek Langenthal (Standortgemeinde Langenthal),
 Kunsthaus Langenthal (Standortgemeinde Langenthal),
@@ -1128,27 +1129,6 @@ Beschluss
 23.05.2018
 23.05.2018
 23.05.2018
-23.05.2018
-23.05.2018
-23.05.2018
-23.05.2018
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-02.12.2020
 
 Inkrafttreten
 01.01.2014
@@ -1172,27 +1152,46 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+
+23.05.2018
+
+01.07.2018
+
+23.05.2018
+
+01.07.2018
+
+23.05.2018
+23.05.2018
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+
 01.07.2018
 01.07.2018
-01.07.2018
-01.07.2018
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
 01.04.2020
+
+27.11.2019
+
+01.04.2020
+
+27.11.2019
+27.11.2019
+
 01.04.2020
 01.04.2020
+
+27.11.2019
+
 01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.01.2021
 
 Element
 Erlass
@@ -1215,9 +1214,12 @@ Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
 Titel T1
 Art. T1-1
-Art. A1-4 Abs. 2, n
-Art. A1-4 Abs. 2, o
-Art. A1-4 Abs. 2, p
+Art. A1-4 Abs. 2,
+n
+Art. A1-4 Abs. 2,
+o
+Art. A1-4 Abs. 2,
+p
 Art. 38 Abs. 3
 Art. 38 Abs. 4
 Art. 3 Abs. 1, c
@@ -1225,18 +1227,15 @@ Art. 3 Abs. 1, e
 Titel T2
 Art. T2-1
 Art. A1-1 Abs. 4
-Art. A1-1 Abs. 4, b
-Art. A1-1 Abs. 4, e
+Art. A1-1 Abs. 4,
+b
+Art. A1-1 Abs. 4,
+e
 Art. A1-1 Abs. 4, f
-Art. A1-1 Abs. 4, g
-Art. A1-3 Abs. 2, c
-Art. A1-3 Abs. 2, e
-Art. A1-3 Abs. 2, f
-Art. A1-3 Abs. 2, g
-Art. A1-5 Abs. 2
-Art. A1-6 Abs. 2, d
-Art. A1-6 Abs. 2, e
-Art. 17 Abs. 1
+Art. A1-1 Abs. 4,
+g
+Art. A1-3 Abs. 2,
+c
 
 Änderung
 Erstfassung
@@ -1258,27 +1257,6 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 eingefügt
 geändert
 
@@ -1304,8 +1282,24 @@ BAG-Fundstelle
 18-041
 18-041
 18-041
+
+eingefügt
+
 18-041
+
+eingefügt
+
 18-041
+
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
 18-043
 18-043
 20-001
@@ -1314,21 +1308,173 @@ BAG-Fundstelle
 20-001
 20-001
 20-001
+
+geändert
+
+20-001
+
+geändert
+geändert
+
 20-001
 20-001
+
+geändert
+
 20-001
-20-001
-20-001
-20-001
-20-001
-20-001
-20-001
-20-001
-20-133
 
 423.411.1
 
 22
+
+Beschluss
+27.11.2019
+
+Inkrafttreten
+01.04.2020
+
+27.11.2019
+27.11.2019
+
+01.04.2020
+01.04.2020
+
+27.11.2019
+27.11.2019
+
+01.04.2020
+01.04.2020
+
+27.11.2019
+
+01.04.2020
+
+02.12.2020
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+
+01.01.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+
+Element
+Art. A1-3 Abs. 2,
+e
+Art. A1-3 Abs. 2, f
+Art. A1-3 Abs. 2,
+g
+Art. A1-5 Abs. 2
+Art. A1-6 Abs. 2,
+d
+Art. A1-6 Abs. 2,
+e
+Art. 17 Abs. 1
+Art. 16 Abs. 2, c
+Art. 16 Abs. 4
+Art. 18 Abs. 1
+Art. 20 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 3
+Art. 27 Abs. 1
+Art. 29 Abs. 3
+Art. 32 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 4, a
+Art. 41 Abs. 2
+Art. 43 Abs. 2
+
+Änderung
+geändert
+
+BAG-Fundstelle
+20-001
+
+eingefügt
+eingefügt
+
+20-001
+20-001
+
+geändert
+geändert
+
+20-001
+20-001
+
+eingefügt
+
+20-001
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+20-133
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+
+23
+
+423.411.1
 
 Änderungstabelle - nach Artikel
 Element
@@ -1338,10 +1484,26 @@ Art. 3 Abs. 1, e
 Art. 16 Abs. 2, a
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
+Art. 16 Abs. 2, c
 Art. 16 Abs. 2a
+Art. 16 Abs. 4
 Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 20 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 3
+Art. 27 Abs. 1
+Art. 29 Abs. 3
+Art. 32 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
 Art. 38 Abs. 3
 Art. 38 Abs. 4
+Art. 38 Abs. 4
+Art. 38 Abs. 4, a
+Art. 41 Abs. 2
+Art. 43 Abs. 2
 Titel T1
 Art. T1-1
 Titel T2
@@ -1353,27 +1515,11 @@ Art. A1-1
 Art. A1-1 Abs. 2
 Art. A1-1 Abs. 3
 Art. A1-1 Abs. 4
-Art. A1-1 Abs. 4, b
-Art. A1-1 Abs. 4, e
+Art. A1-1 Abs. 4,
+b
+Art. A1-1 Abs. 4,
+e
 Art. A1-1 Abs. 4, f
-Art. A1-1 Abs. 4, g
-Art. A1-2
-Art. A1-3
-Art. A1-3 Abs. 2, c
-Art. A1-3 Abs. 2, e
-Art. A1-3 Abs. 2, f
-Art. A1-3 Abs. 2, g
-Art. A1-4
-Art. A1-4
-Art. A1-4
-Art. A1-4 Abs. 2, n
-Art. A1-4 Abs. 2, o
-Art. A1-4 Abs. 2, p
-Art. A1-5
-Art. A1-5 Abs. 2
-Art. A1-6
-Art. A1-6 Abs. 2, d
-Art. A1-6 Abs. 2, e
 
 Beschluss
 13.11.2013
@@ -1382,10 +1528,26 @@ Beschluss
 06.12.2017
 06.12.2017
 06.12.2017
+01.09.2021
 21.12.2016
+01.09.2021
 02.12.2020
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 23.05.2018
+01.09.2021
 23.05.2018
+01.09.2021
+01.09.2021
+01.09.2021
+01.09.2021
 23.05.2018
 23.05.2018
 27.11.2019
@@ -1398,26 +1560,6 @@ Beschluss
 12.11.2014
 27.11.2019
 27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-09.09.2015
-09.09.2015
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-14.05.2014
-17.09.2014
-09.09.2015
-23.05.2018
-23.05.2018
-23.05.2018
-09.09.2015
-27.11.2019
-09.09.2015
-27.11.2019
-27.11.2019
 
 Inkrafttreten
 01.01.2014
@@ -1426,10 +1568,26 @@ Inkrafttreten
 01.03.2018
 01.03.2018
 01.03.2018
+01.11.2021
 01.01.2017
+01.11.2021
 01.01.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.07.2018
+01.11.2021
 01.07.2018
+01.11.2021
+01.11.2021
+01.11.2021
+01.11.2021
 01.07.2018
 01.07.2018
 01.04.2020
@@ -1442,26 +1600,6 @@ Inkrafttreten
 01.01.2015
 01.04.2020
 01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.11.2015
-01.11.2015
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.07.2014
-01.12.2014
-01.11.2015
-01.07.2018
-01.07.2018
-01.07.2018
-01.11.2015
-01.04.2020
-01.11.2015
-01.04.2020
-01.04.2020
 
 Änderung
 Erstfassung
@@ -1470,15 +1608,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
@@ -1493,19 +1622,24 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
-geändert
-geändert
-eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 13-103
@@ -1514,10 +1648,26 @@ BAG-Fundstelle
 18-003
 18-003
 18-003
+21-067
 17-002
+21-067
 20-133
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
+21-067
 18-043
+21-067
 18-043
+21-067
+21-067
+21-067
+21-067
 18-041
 18-041
 20-001
@@ -1530,27 +1680,162 @@ BAG-Fundstelle
 14-111
 20-001
 20-001
+
+27.11.2019
+
+01.04.2020
+
+geändert
+
 20-001
+
+27.11.2019
+
+01.04.2020
+
+geändert
+
 20-001
+
+423.411.1
+Element
+Art. A1-1 Abs. 4,
+g
+Art. A1-2
+Art. A1-3
+Art. A1-3 Abs. 2,
+c
+Art. A1-3 Abs. 2,
+e
+Art. A1-3 Abs. 2, f
+Art. A1-3 Abs. 2,
+g
+Art. A1-4
+Art. A1-4
+Art. A1-4
+Art. A1-4 Abs. 2,
+n
+Art. A1-4 Abs. 2,
+o
+Art. A1-4 Abs. 2,
+p
+Art. A1-5
+Art. A1-5 Abs. 2
+Art. A1-6
+Art. A1-6 Abs. 2,
+d
+Art. A1-6 Abs. 2,
+e
+
+24
+Beschluss
+27.11.2019
+
+Inkrafttreten
+01.04.2020
+
+Änderung
+geändert
+
+BAG-Fundstelle
 20-001
+
+09.09.2015
+09.09.2015
+27.11.2019
+
+01.11.2015
+01.11.2015
+01.04.2020
+
+geändert
+geändert
+geändert
+
 15-63
 15-63
 20-001
+
+27.11.2019
+
+01.04.2020
+
+geändert
+
+20-001
+
+27.11.2019
+27.11.2019
+
+01.04.2020
+01.04.2020
+
+eingefügt
+eingefügt
+
 20-001
 20-001
-20-001
+
+14.05.2014
+17.09.2014
+09.09.2015
+23.05.2018
+
+01.07.2014
+01.12.2014
+01.11.2015
+01.07.2018
+
+eingefügt
+geändert
+geändert
+geändert
+
 14-50
 14-83
 15-63
 18-041
+
+23.05.2018
+
+01.07.2018
+
+eingefügt
+
 18-041
+
+23.05.2018
+
+01.07.2018
+
+eingefügt
+
 18-041
+
+09.09.2015
+27.11.2019
+09.09.2015
+27.11.2019
+
+01.11.2015
+01.04.2020
+01.11.2015
+01.04.2020
+
+geändert
+geändert
+geändert
+geändert
+
 15-63
 20-001
 15-63
 20-001
+
+27.11.2019
+
+01.04.2020
+
+eingefügt
+
 20-001
-
-23
-
-423.411.1
