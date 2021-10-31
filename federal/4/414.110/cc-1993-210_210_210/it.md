@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Legge federale del 4 ottobre 1991 sui politecnici federali (Legge sui PF)"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20170501/it/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20170501-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20211101/it/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20211101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sui politecnici federali
 
 (Legge sui PF)
 
-del 4 ottobre 1991 (Stato 1° maggio 2017)
+del 4 ottobre 1991 (Stato 1° novembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -139,25 +139,31 @@ I PF adempiono il loro compito di ricerca:
 
 <sup>2</sup> Trattandosi di prestazioni che possono essere assunte anche dall’economia privata, non deve risultarne falsata la libera concorrenza.
 
-###### Art. 10a[^17] Garanzia della qualità e accreditamento
+###### Art. 10a[^17] Vendita di energia
+
+<sup>1</sup> I PF e gli istituti di ricerca possono vendere a prezzi di mercato l’energia prodotta per uso proprio negli impianti da essi gestiti, o acquistata per uso proprio, di cui non si servono.
+
+<sup>2</sup> Il Consiglio federale disciplina l’utilizzo dei ricavi così ottenuti.
+
+###### Art. 10b[^18] Garanzia della qualità e accreditamento
 
 <sup>1</sup> I PF verificano periodicamente la qualità del loro insegnamento, della loro ricerca e dei loro servizi e provvedono a garantire a lungo termine la qualità e il suo sviluppo.
 
-<sup>2</sup> Istituiscono e gestiscono a tale scopo un sistema di garanzia della qualità secondo l’articolo 27 della legge federale del 30 settembre 2011[^18] sulla promozione e sul coordinamento del settore universitario svizzero.
+<sup>2</sup> Istituiscono e gestiscono a tale scopo un sistema di garanzia della qualità secondo l’articolo 27 della legge federale del 30 settembre 2011[^19] sulla promozione e sul coordinamento del settore universitario svizzero.
 
 <sup>3</sup> Provvedono a ottenere un accreditamento istituzionale.
 
 ###### Art. 11 Servizi sociali e culturali
 
-<sup>1</sup> I PF istituiscono servizi sociali e culturali destinati ai loro membri oppure partecipano a servizi esistenti. Prendono provvedimenti volti a facilitare la custodia dei bambini.[^19]
+<sup>1</sup> I PF istituiscono servizi sociali e culturali destinati ai loro membri oppure partecipano a servizi esistenti. Prendono provvedimenti volti a facilitare la custodia dei bambini.[^20]
 
 <sup>2</sup> Essi possono accordare borse di studio e prestiti.
 
-<sup>3</sup> Essi promuovono lo sport universitario.[^20]
+<sup>3</sup> Essi promuovono lo sport universitario.[^21]
 
 ###### Art. 12 Lingue
 
-<sup>1</sup> In ognuno dei PF le lingue d’insegnamento sono il tedesco, il francese, l’italiano e, secondo le consuetudini dell’insegnamento e della ricerca, l’inglese.[^21]
+<sup>1</sup> In ognuno dei PF le lingue d’insegnamento sono il tedesco, il francese, l’italiano e, secondo le consuetudini dell’insegnamento e della ricerca, l’inglese.[^22]
 
 <sup>2</sup> La Direzione della scuola può autorizzare l’uso di altre lingue d’insegnamento.
 
@@ -171,30 +177,30 @@ I PF adempiono il loro compito di ricerca:
 
 Sono membri dei PF:
 
-- a.[^22] i membri del corpo insegnante (professori ordinari, professori straordinari, professori-assistenti, liberi docenti, *maîtres d’enseignement et de recherche* e incaricati di corsi);
+- a.[^23] i membri del corpo insegnante (professori ordinari, professori straordinari, professori-assistenti, liberi docenti, *maîtres d’enseignement et de recherche* e incaricati di corsi);
 - b. gli assistenti, i collaboratori scientifici e i candidati al dottorato;
 - c. gli studenti e gli uditori;
 - d. i collaboratori amministrativi e tecnici.
 
-<sup>2</sup> Il Consiglio dei PF può istituire altre categorie di membri del corpo insegnante.[^23]
+<sup>2</sup> Il Consiglio dei PF può istituire altre categorie di membri del corpo insegnante.[^24]
 
-###### Art. 14[^24] Membri del corpo insegnante
+###### Art. 14[^25] Membri del corpo insegnante
 
 <sup>1</sup> I membri del corpo insegnante insegnano e svolgono ricerche autonomamente nell’ambito del mandato di insegnamento e di ricerca e sotto la propria responsabilità.
 
 <sup>2</sup> Su proposta dei PF, il Consiglio dei PF nomina i professori ordinari e straordinari e ne definisce il campo d’insegnamento e di ricerca.
 
-<sup>3</sup> Su proposta dei PF, nomina i professori-assistenti per un periodo di quattro anni al massimo. Può rinnovarne il mandato una volta sola. Il rapporto di lavoro può essere disdetto secondo la procedura ordinaria.
+<sup>3</sup> Su proposta dei PF, nomina per quattro anni i professori-assistenti. Può rinnovarne il contratto di lavoro finché il rapporto di lavoro ha raggiunto la durata complessiva di cui all’articolo 17*b* capoverso 2 lettera a. I contratti di lavoro a durata determinata possono essere disdetti secondo la procedura ordinaria.[^26]
 
 <sup>4</sup> La Direzione della scuola conferisce la *venia legendi*e designa i *maîtres d’en**seignement et de recherche* e gli incaricati di corsi.
 
-###### Art. 15 Assistenti[^25]
+###### Art. 15 Assistenti[^27]
 
 <sup>1</sup> La Direzione della scuola assume assistenti per attività di insegnamento e di ricerca di durata limitata. Essi hanno la possibilità di perfezionarsi svolgendo ricerche o seguendo corsi.
 
-<sup>2</sup> e <sup>3</sup> …[^26]
+<sup>2</sup> e <sup>3</sup> …[^28]
 
-###### Art. 16[^27] Condizioni d’ammissione
+###### Art. 16[^29] Condizioni d’ammissione
 
 <sup>1</sup>
 
@@ -215,11 +221,11 @@ Sono membri dei PF:
 - d. i programmi di perfezionamento accademico;
 - e. gli uditori.
 
-###### Art. 16a[^28] Limitazioni all’ammissione[^29]
+###### Art. 16a[^30] Limitazioni all’ammissione[^31]
 
-<sup>1</sup> Il Consiglio dei PF può, su domanda della Direzione della scuola e se motivi di capacità lo esigono, limitare l’ammissione al ciclo di studi bachelor o master degli studenti in possesso di un attestato estero che dà accesso agli studi superiori. Le limitazioni possono riferirsi a singoli indirizzi accademici o al numero totale dei posti di studio presso i PF.[^30]
+<sup>1</sup> Il Consiglio dei PF può, su domanda della Direzione della scuola e se motivi di capacità lo esigono, limitare l’ammissione al ciclo di studi bachelor o master degli studenti in possesso di un attestato estero che dà accesso agli studi superiori. Le limitazioni possono riferirsi a singoli indirizzi accademici o al numero totale dei posti di studio presso i PF.[^32]
 
-<sup>2</sup> Su domanda della Direzione della scuola, il Consiglio dei PF può decidere di limitare l’ammissione di tutti gli studenti ai cicli di studio che preparano a un ciclo di studio master in medicina.[^31]
+<sup>2</sup> Su domanda della Direzione della scuola, il Consiglio dei PF può decidere di limitare l’ammissione di tutti gli studenti ai cicli di studio che preparano a un ciclo di studio master in medicina.[^33]
 
 <sup>3</sup> <sup></sup>Le decisioni del Consiglio dei PF sono pubblicate nel Foglio federale.
 
@@ -227,29 +233,47 @@ Sono membri dei PF:
 
 <sup>5</sup> <sup></sup>La Direzione della scuola stabilisce le condizioni e la procedura d’ammissione.
 
-###### Art. 17[^32] Rapporti di lavoro
+###### Art. 16b[^34] Rapporti di lavoro dei membri del Consiglio dei PF, <br>dei presidenti delle scuole e dei direttori degli istituti di ricerca
 
-<sup>1</sup> Il Consiglio federale disciplina nel quadro della legge del 24 marzo 2000[^33] sul personale federale e della legge del 23 giugno 2000[^34] sulla Cassa pensioni della Confederazione le condizioni d’impiego e la previdenza professionale dei membri a tempo pieno del Consiglio dei PF, dei presidenti delle scuole e dei direttori degli istituti di ricerca.
+<sup>1</sup> Il Consiglio federale disciplina nel quadro della legge del 24 marzo 2000[^35] sul personale federale (LPers) e della legge del 20 dicembre 2006[^36] su PUBLICA le condizioni d’impiego e la previdenza professionale dei membri a tempo pieno del Consiglio dei PF, dei presidenti delle scuole e dei direttori degli istituti di ricerca.
 
-<sup>1bis</sup> Gli altri membri del Consiglio dei PF sono legati alla Confederazione da un mandato di diritto pubblico. Il Consiglio federale stabilisce le indennità e le altre condizioni contrattuali.[^35]
+<sup>2</sup> Gli altri membri del Consiglio dei PF sono legati alla Confederazione da un mandato di diritto pubblico. Il Consiglio federale stabilisce le indennità e le altre condizioni contrattuali.
 
-<sup>2</sup> I rapporti di lavoro del personale sono retti dalla legge del 24 marzo 2000 sul personale federale, sempreché la presente legge non disponga diversamente.
+###### Art. 17[^37] Rapporti di lavoro del personale e dei professori
 
-<sup>3</sup> Per quanto lo richiedano esigenze particolari dell’insegnamento e della ricerca, il Consiglio dei PF può, nel quadro dell’articolo 6 capoverso 5 della legge del 24 marzo 2000 sul personale federale, emanare prescrizioni concernenti le condizioni d’impiego di professori sulla base del diritto privato; tali prescrizioni necessitano dell’approvazione del Consiglio federale.
+<sup>1</sup> I rapporti di lavoro del personale e dei professori sono retti dalla LPers[^38], sempre che la presente legge non disponga diversamente. Per il settore dei PF, il Consiglio dei PF è il datore di lavoro secondo l’articolo 3 capoverso 2 LPers.
 
-<sup>4</sup> In casi eccezionali debitamente motivati, il Consiglio dei PF può convenire con un professore che il suo impiego duri oltre il limite di età di cui all’articolo 21 della legge federale del 20 dicembre 1946[^36] sull’assicurazione per la vecchiaia e i superstiti.
+<sup>2</sup> Il Consiglio dei PF emana un’ordinanza sul personale e un’ordinanza sui professori e le sottopone per approvazione al Consiglio federale.
 
-<sup>5</sup> Il personale è assicurato presso la Cassa pensioni della Confederazione (PUBLICA). Per il settore dei PF, il Consiglio dei PF è il datore di lavoro ai sensi della legge del 20 dicembre 2006[^37] su PUBLICA.[^38]
+<sup>3</sup>
 
-###### Art. 17a[^39] Incarichi d’insegnamento
+Nell’ordinanza sul personale il Consiglio dei PF può prevedere che per i collaboratori indicati qui appresso la determinazione e l’evoluzione dello stipendio avvengano in deroga all’articolo 15 capoverso 1 LPers:
 
-<sup>1</sup> Gli incaricati di corsi nell’ambito di incarichi d’insegnamento esterni sono assunti, salvo convenzione contraria, con un contratto di lavoro conformemente al Codice delle obbligazioni[^40].
+- a. collaboratori impiegati a tempo determinato per scopi di formazione;
+- b. collaboratori impiegati in progetti di ricerca finanziati da terzi e limitati nel tempo;
+- c. collaboratori impiegati per compiti limitati nel tempo.
+
+<sup>4</sup> Nei casi di cui al capoverso 3, il Consiglio dei PF definisce nell’ordinanza sul personale i criteri per la determinazione dello stipendio basandosi sui requisiti specifici relativi all’assunzione di questi collaboratori.
+
+<sup>5</sup> Il Consiglio dei PF può delegare alle direzioni dei PF e degli istituti di ricerca le decisioni del datore di lavoro e l’emanazione delle disposizioni d’esecuzione relative all’ordinanza sul personale.
+
+<sup>6</sup> Per quanto lo richiedano esigenze particolari dell’insegnamento e della ricerca, nell’ordinanza sui professori il Consiglio dei PF può, nel quadro stabilito dall’articolo 6 capoverso 5 LPers, emanare prescrizioni concernenti i rapporti di lavoro di professori sulla base del diritto privato.
+
+<sup>7</sup> In casi eccezionali debitamente motivati, il Consiglio dei PF può convenire con un professore che il suo impiego duri oltre il limite d’età stabilito dall’articolo 21 della legge federale del 20 dicembre 1946[^39] sull’assicurazione per la vecchiaia e i superstiti (LAVS). A questo scopo può stipulare un contratto di lavoro di diritto pubblico o privato. Può emanare disposizioni al riguardo nell’ordinanza sui professori.
+
+<sup>8</sup> Su proposta dei PF e in accordo con il Consiglio dei PF, le professoresse possono rimanere impiegate fino al raggiungimento del limite d’età stabilito per gli uomini dall’articolo 21 capoverso 1 lettera a LAVS o fino alla fine del semestre nel corso del quale tale limite viene raggiunto.
+
+<sup>9</sup> Il personale e i professori sono assicurati presso la Cassa pensioni della Confederazione (PUBLICA) secondo gli articoli 32*a*–32*m* LPers. Per il settore dei PF, il Consiglio dei PF è il datore di lavoro secondo l’articolo 32*b* capoverso 2 LPers. Esso rappresenta il settore dei PF in qualità di parte contraente.
+
+###### Art. 17a[^40] Incarichi d’insegnamento
+
+<sup>1</sup> Gli incaricati di corsi nell’ambito di incarichi d’insegnamento esterni sono assunti, salvo convenzione contraria, con un contratto di lavoro conformemente al Codice delle obbligazioni[^41].
 
 <sup>2</sup> Il contratto di lavoro può essere rinnovato più volte per una durata complessiva di cinque anni al massimo. Oltre i cinque anni il rapporto di lavoro è considerato di durata indeterminata.
 
 <sup>3</sup> I PF e gli istituti di ricerca disciplinano la retribuzione degli incaricati di corsi.
 
-###### Art. 17b[^41] Durata del rapporto di lavoro
+###### Art. 17b[^42] Durata del rapporto di lavoro
 
 <sup>1</sup> Se il contratto di lavoro non è limitato nel tempo, il rapporto di lavoro è di durata indeterminata.
 
@@ -262,7 +286,9 @@ Un contratto di lavoro di durata determinata può essere rinnovato più volte pe
 - c. nove anni al massimo per gli impiegati attivi in progetti d’insegnamento e di ricerca e per le persone che partecipano a progetti finanziati da terzi;
 - d. cinque anni al massimo per gli altri impiegati.
 
-###### Art. 18[^42] Pubblicazioni scientifiche
+<sup>3</sup> I termini previsti al capoverso 2 lettere a e b possono, su domanda, essere prorogati in caso di assenza prolungata dovuta a malattia, infortunio, maternità, adozione o altro motivo importante.[^43]
+
+###### Art. 18[^44] Pubblicazioni scientifiche
 
 Nelle pubblicazioni scientifiche devono essere menzionate tutte le persone che vi hanno collaborato sul piano scientifico.
 
@@ -273,7 +299,7 @@ Nelle pubblicazioni scientifiche devono essere menzionate tutte le persone che v
 I PF conferiscono:
 
 - a. diplomi;
-- [tab] a<sup>bis</sup>.[^43] titoli di *b**achelor* e di *master*;
+- [tab] a<sup>bis</sup>.[^45] titoli di *b**achelor* e di *master*;
 - b. dottorati;
 - c. la venia legendi.
 
@@ -283,11 +309,11 @@ I PF conferiscono:
 
 ###### Art. 20 Professori titolari e dottori honoris causa
 
-<sup>1</sup> Il Consiglio dei PF può conferire il titolo di professore a liberi docenti, *maîtres d’enseignement et de recherche* e incaricati di corsi particolarmente meritevoli.[^44]
+<sup>1</sup> Il Consiglio dei PF può conferire il titolo di professore a liberi docenti, *maîtres d’enseignement et de recherche* e incaricati di corsi particolarmente meritevoli.[^46]
 
 <sup>2</sup> I PF possono conferire il titolo di dottore honoris causa a persone che si sono particolarmente distinte in campo scientifico.
 
-## Sezione 3:[^45] Integrità scientifica e buona prassi scientifica
+## Sezione 3:[^47] Integrità scientifica e buona prassi scientifica
 
 ###### Art. 20a Regole, procedura e sanzioni
 
@@ -333,7 +359,7 @@ Il Consiglio dei PF, il PF o l’istituto di ricerca comunica per iscritto alla 
 
 <sup>3</sup> Secondo le rispettive possibilità, essi sono a disposizione dei PF e delle università per attività d’insegnamento o ricerca.
 
-###### Art. 22[^46] Istituzione e soppressione
+###### Art. 22[^48] Istituzione e soppressione
 
 Istituti di ricerca possono essere istituiti o soppressi mediante ordinanza dell’Assemblea federale.
 
@@ -345,7 +371,7 @@ In assenza di disposizioni legislative specifiche, le norme che disciplinano i P
 
 ## Sezione 1: Consiglio dei PF
 
-###### Art. 24[^47] Composizione, nomina e revoca[^48]
+###### Art. 24[^49] Composizione, nomina e revoca[^50]
 
 <sup>1</sup>
 
@@ -361,19 +387,19 @@ Il Consiglio federale nomina per un periodo di quattro anni i seguenti membri de
 
 <sup>3</sup> I presidenti delle scuole fanno parte d’ufficio del Consiglio dei PF.
 
-<sup>4</sup> Il Consiglio federale può revocare per motivi gravi i membri del Consiglio dei PF durante il loro mandato.[^49]
+<sup>4</sup> Il Consiglio federale può revocare per motivi gravi i membri del Consiglio dei PF durante il loro mandato.[^51]
 
-###### Art. 24a[^50] Comitati
+###### Art. 24a[^52] Comitati
 
 Il Consiglio dei PF può formare comitati.
 
-###### Art. 24b[^51] Obbligo di diligenza e di fedeltà
+###### Art. 24b[^53] Obbligo di diligenza e di fedeltà
 
 <sup>1</sup> I membri del Consiglio dei PF adempiono i propri compiti e obblighi con la massima diligenza e tutelano secondo buona fede gli interessi del settore dei PF.
 
 <sup>2</sup> Il Consiglio dei PF adotta i provvedimenti organizzativi necessari per tutelare gli interessi del settore dei PF ed evitare conflitti d’interesse.
 
-###### Art. 24c[^52] Indicazione delle relazioni d’interesse
+###### Art. 24c[^54] Indicazione delle relazioni d’interesse
 
 <sup>1</sup> Prima di essere nominati, i membri del Consiglio dei PF rendono pubbliche le loro relazioni d’interesse.
 
@@ -389,31 +415,50 @@ Il Consiglio dei PF può formare comitati.
 
 Il Consiglio dei PF:
 
-- a.[^53] definisce la strategia del settore dei PF nell’ambito degli obiettivi strategici definiti dal Consiglio federale;
+- a.[^55] definisce la strategia del settore dei PF nell’ambito degli obiettivi strategici definiti dal Consiglio federale;
 - b. rappresenta il settore dei PF nei confronti delle autorità della Confederazione;
 - c. emana disposizioni sulla supervisione e esercita la supervisione strategica;
 - d. approva i piani di sviluppo del settore dei PF e ne controlla l’esecuzione;
-- e.[^54] procede alle assunzioni e alle nomine di sua competenza;
-- f. esercita la sorveglianza sul settore dei PF;
-- g.[^55] è responsabile del coordinamento e della pianificazione secondo la legge federale del 30 settembre 2011[^56] sulla promozione e sul coordinamento del settore universitario svizzero;
+- e.[^56] procede alle assunzioni e alle nomine di sua competenza;
+- f.[^57] ...
+- g.[^58] è responsabile del coordinamento e della pianificazione secondo la legge federale del 30 settembre 2011[^59] sulla promozione e sul coordinamento del settore universitario svizzero;
 - h. adotta il proprio regolamento interno;
-- i. adempie gli altri compiti assegnatigli dalla presente legge.[^57]
+- i. adempie gli altri compiti assegnatigli dalla presente legge.[^60]
 
 <sup>2</sup> Esso sottopone al DEFR i preavvisi e le proposte sugli affari relativi al settore dei PF. Il DEFR, qualora non intenda seguire il preavviso del Consiglio dei PF oppure abbia proposte proprie, consulta in merito il Consiglio stesso.
 
 <sup>3</sup> Il Consiglio dei PF informa i membri dei PF e degli istituti di ricerca su tutti gli affari che li concernono.
 
-###### Art. 26[^58] Presidente del Consiglio dei PF
+<sup>4</sup> Esercita la sorveglianza sul settore dei PF. In particolare può esprimere raccomandazioni ai PF e agli istituti di ricerca, dopo averne sentito il parere, e, in casi motivati, assegnare loro incarichi. Se constata una violazione del diritto può adottare le misure del caso, dopo aver sentito il parere dell’istituzione interessata.[^61]
+
+###### Art. 25a[^62] Limitazione del diritto di voto e ricusazione
+
+<sup>1</sup>
+
+Durante le sedute del Consiglio dei PF, i membri di cui all’articolo 24 capoversi 1 lettere c e d nonché 3 non hanno diritto di voto in merito:
+
+- a. alla ripartizione dei mezzi finanziari della Confederazione;
+- b. alle proposte di nomina dei presidenti delle scuole e dei direttori degli istituti di ricerca;
+- c. alla nomina dei membri della Commissione di ricorso dei PF e ad altre decisioni su questioni relative alla Commissione di ricorso dei PF.
+
+<sup>2</sup>
+
+I membri del Consiglio dei PF di cui all’articolo 24 capoversi 1 lettera c e 3 si ricusano per i seguenti affari:
+
+- a. questioni relative alla sorveglianza secondo l’articolo 25 capoverso 4;
+- b. questioni relative alla vigilanza finanziaria secondo l’articolo 35*a*<sup>ter</sup>.
+
+###### Art. 26[^63] Presidente del Consiglio dei PF
 
 <sup>1</sup> Il presidente del Consiglio dei PF gestisce gli affari che competono al Consiglio dei PF e decide quanto gli pertiene secondo il regolamento interno.
 
 <sup>2</sup> Rappresenta il settore dei PF verso l’esterno.
 
-###### Art. 26a[^59] Comitato consultivo
+###### Art. 26a[^64] Comitato consultivo
 
 Il Consiglio dei PF può istituire un comitato consultivo scientifico.
 
-###### Art. 26b[^60] Stato maggiore
+###### Art. 26b[^65] Stato maggiore
 
 Il Consiglio dei PF dispone di uno stato maggiore.
 
@@ -423,15 +468,15 @@ Il Consiglio dei PF dispone di uno stato maggiore.
 
 <sup>1</sup> I PF comprendono una direzione, un’assemblea di scuola, organi centrali e unità d’insegnamento e di ricerca.
 
-<sup>2</sup> Il Consiglio dei PF definisce nelle linee fondamentali l’organizzazione dei PF.[^61]
+<sup>2</sup> Il Consiglio dei PF definisce nelle linee fondamentali l’organizzazione dei PF.[^66]
 
-<sup>3</sup> ...[^62]
+<sup>3</sup> ...[^67]
 
-###### Art. 28[^63] Direzione della scuola
+###### Art. 28[^68] Direzione della scuola
 
 <sup>1</sup> I presidenti delle scuole sono nominati dal Consiglio federale su proposta del Consiglio dei PF. La durata della funzione è di quattro anni. La rielezione è possibile.
 
-<sup>2</sup> L’autorità di nomina decide discrezionalmente in merito alla nomina e alla non rielezione. In caso di non rielezione va rispettato un termine di preavviso di quattro mesi. Conformemente all’articolo 14 capoverso 2 lettera d della legge del 24 marzo 2000[^64] sul personale federale, la persona nominata può chiedere la risoluzione del rapporto di lavoro per la fine di un mese, osservando un termine di preavviso di quattro mesi.
+<sup>2</sup> L’autorità di nomina decide discrezionalmente in merito alla nomina e alla non rielezione. In caso di non rielezione va rispettato un termine di preavviso di quattro mesi. Conformemente all’articolo 14 capoverso 2 lettera d della legge del 24 marzo 2000[^69] sul personale federale, la persona nominata può chiedere la risoluzione del rapporto di lavoro per la fine di un mese, osservando un termine di preavviso di quattro mesi.
 
 <sup>3</sup> Il Consiglio federale stabilisce le condizioni per il versamento di un’indennità se il rapporto di lavoro è disdetto senza colpa dell’impiegato o di comune intesa.
 
@@ -449,7 +494,7 @@ Il Consiglio dei PF dispone di uno stato maggiore.
 
 <sup>2</sup> È competente per tutte le questioni interne che non spettano a un altro organo.
 
-###### Art. 30[^65] Conferenza dei membri del corpo insegnante
+###### Art. 30[^70] Conferenza dei membri del corpo insegnante
 
 <sup>1</sup> La Conferenza è composta di rappresentanti del corpo insegnante. Essa dà un parere alla Direzione della scuola su tutti i problemi riguardanti l’insieme del corpo insegnante.
 
@@ -467,7 +512,7 @@ L’assemblea della scuola ha il diritto di formulare proposte:
 - b. sul preventivo e sulla pianificazione dei PF, nonché sulla creazione o la soppressione di unità d’insegnamento e di ricerca;
 - c. in materia di strutture e di cogestione.
 
-<sup>3</sup> Essa riferisce al Consiglio dei PF il proprio parere sul rapporto annuale d’attività del presidente della scuola, sorveglia la cogestione ed emana il proprio regolamento interno. Mediante ordinanza, il Consiglio dei PF può attribuirle altri compiti.[^66]
+<sup>3</sup> Essa riferisce al Consiglio dei PF il proprio parere sul rapporto annuale d’attività del presidente della scuola, sorveglia la cogestione ed emana il proprio regolamento interno. Mediante ordinanza, il Consiglio dei PF può attribuirle altri compiti.[^71]
 
 <sup>4</sup> Le proposte assembleari che implicano competenze decisionali di organi superiori sono comunicate a questi ultimi tramite la Direzione della scuola. Per motivare le proprie proposte in seno al Consiglio dei PF, l’assemblea può delegarvi un rappresentante.
 
@@ -486,11 +531,11 @@ I rappresentanti di tutti i gruppi di membri dei PF partecipano, se interessati:
 
 <sup>3</sup> Le unità d’insegnamento e di ricerca sono dirette da organi composti di rappresentanti di tutti i gruppi interessati di membri dei PF.
 
-<sup>4</sup> Per il rimanente, il Consiglio dei PF disciplina l’estensione e le modalità della cogestione.[^67]
+<sup>4</sup> Per il rimanente, il Consiglio dei PF disciplina l’estensione e le modalità della cogestione.[^72]
 
-# Capitolo 5:[^68] Obiettivi strategici e finanze[^69]
+# Capitolo 5:[^73] Obiettivi strategici e finanze[^74]
 
-###### Art. 33[^70] Obiettivi strategici
+###### Art. 33[^75] Obiettivi strategici
 
 <sup>1</sup> Il Consiglio federale definisce ogni quattro anni, entro i limiti stabiliti dalle basi legali, gli obiettivi strategici per il settore dei PF. Consulta previamente il Consiglio dei PF.
 
@@ -500,7 +545,7 @@ I rappresentanti di tutti i gruppi di membri dei PF partecipano, se interessati:
 
 <sup>4</sup> Il Consiglio federale può modificare gli obiettivi strategici durante il periodo di validità se motivi gravi e non prevedibili lo richiedono.
 
-###### Art. 33a[^71] Attuazione
+###### Art. 33a[^76] Attuazione
 
 <sup>1</sup> Il Consiglio dei PF provvede all’attuazione degli obiettivi strategici definiti dal Consiglio federale.
 
@@ -508,7 +553,7 @@ I rappresentanti di tutti i gruppi di membri dei PF partecipano, se interessati:
 
 <sup>3</sup> Il Consiglio dei PF ripartisce i mezzi finanziari della Confederazione; a tal fine, si fonda in particolare sulle proposte budgetarie presentate dai PF e dagli istituti di ricerca.
 
-###### Art. 34[^72] Resoconto
+###### Art. 34[^77] Resoconto
 
 Il Consiglio dei PF sottopone ogni anno al Consiglio federale i seguenti documenti:
 
@@ -517,9 +562,11 @@ Il Consiglio dei PF sottopone ogni anno al Consiglio federale i seguenti documen
 - c. il rapporto di verifica dell’organo di revisione;
 - d. il rapporto del Controllo federale delle finanze, qualora quest’ultimo abbia verificato il settore dei PF nell’anno corrispondente.
 
-###### Art. 34a Valutazione e misure
+###### Art. 34a[^78] Valutazione dell’adempimento dei compiti e misure
 
-Il DEFR valuta la realizzazione del mandato e propone al Consiglio federale le misure eventualmente necessarie. Unitamente alla proposta relativa al nuovo mandato di prestazioni[^73], presenta all’Assemblea federale un rapporto intermedio sulla realizzazione degli obiettivi.
+<sup>1</sup> Il DEFR verifica periodicamente l’adempimento del mandato di base e degli obiettivi strategici definiti dal Consiglio federale per il settore dei PF e propone al Consiglio federale le misure eventualmente necessarie.
+
+<sup>2</sup> Il Consiglio federale informa l’Assemblea federale.
 
 ###### Art. 34b Contributo finanziario della Confederazione
 
@@ -529,7 +576,7 @@ Il DEFR valuta la realizzazione del mandato e propone al Consiglio federale le m
 
 <sup>3</sup> Il contributo finanziario è indipendente dall’importo e dallo scopo dei mezzi di terzi acquisiti dai PF o dagli istituti di ricerca.
 
-###### Art. 34b<sup>bis</sup>[^74] Trasferimento dell’utilizzazione
+###### Art. 34b<sup>bis</sup>[^79] Trasferimento dell’utilizzazione
 
 <sup>1</sup> Il Consiglio dei PF e, se quest’ultimo lo stabilisce, i PF e gli istituti di ricerca possono trasferire temporaneamente a terzi l’utilizzazione dei fondi di proprietà della Confederazione.
 
@@ -545,11 +592,11 @@ Il DEFR valuta la realizzazione del mandato e propone al Consiglio federale le m
 
 <sup>1</sup> I PF e gli istituti di ricerca riscuotono tasse per le loro prestazioni.
 
-<sup>2</sup> L’importo delle tasse universitarie per gli studenti svizzeri e per gli studenti stranieri domiciliati in Svizzera deve essere socialmente sostenibile.[^75]
+<sup>2</sup> L’importo delle tasse universitarie per gli studenti svizzeri e per gli studenti stranieri domiciliati in Svizzera deve essere socialmente sostenibile.[^80]
 
-<sup>2bis</sup> Per gli studenti stranieri che eleggono domicilio in Svizzera a scopo di studio o che non hanno domicilio in Svizzera possono essere fissate tasse universitarie più elevate; queste possono ammontare al massimo al triplo delle tasse universitarie di cui al capoverso 2.[^76]
+<sup>2bis</sup> Per gli studenti stranieri che eleggono domicilio in Svizzera a scopo di studio o che non hanno domicilio in Svizzera possono essere fissate tasse universitarie più elevate; queste possono ammontare al massimo al triplo delle tasse universitarie di cui al capoverso 2.[^81]
 
-<sup>3</sup> Il Consiglio dei PF emana l’ordinanza sulle tasse nel settore dei PF. Qualora decida un aumento delle tasse, può emanare disposizioni transitorie per evitare casi di rigore nei confronti degli studenti già immatricolati.[^77]
+<sup>3</sup> Il Consiglio dei PF emana l’ordinanza sulle tasse nel settore dei PF. Qualora decida un aumento delle tasse, può emanare disposizioni transitorie per evitare casi di rigore nei confronti degli studenti già immatricolati.[^82]
 
 <sup>4</sup> I PF e gli istituti di ricerca forniscono le loro prestazioni a prezzi di mercato.
 
@@ -559,7 +606,7 @@ Il DEFR valuta la realizzazione del mandato e propone al Consiglio federale le m
 
 <sup>2</sup> I PF possono riscuotere dagli studenti e dai candidati al dottorato contributi socialmente sopportabili per l’utilizzazione degli impianti sportivi.
 
-###### Art. 35[^78] Preventivo e relazione sulla gestione
+###### Art. 35[^83] Preventivo e relazione sulla gestione
 
 <sup>1</sup> <sup></sup>Il Consiglio dei PF allestisce, per il settore dei PF, il preventivo annuo e la relazione sulla gestione.
 
@@ -574,11 +621,11 @@ Il DEFR valuta la realizzazione del mandato e propone al Consiglio federale le m
 - e. lo stato del capitale proprio;
 - f. l’allegato.
 
-<sup>3</sup> Il Consiglio dei PF sottopone la relazione sulla gestione riveduta al Consiglio federale per approvazione. Nel contempo propone al Consiglio federale il discarico e gli sottopone una proposta sull’impiego dell’eventuale eccedenza dei ricavi.[^79]
+<sup>3</sup> Il Consiglio dei PF sottopone la relazione sulla gestione riveduta al Consiglio federale per approvazione. Nel contempo propone al Consiglio federale il discarico e gli sottopone una proposta sull’impiego dell’eventuale eccedenza dei ricavi.[^84]
 
-<sup>4</sup> Dopo la sua approvazione, il Consiglio dei PF pubblica la relazione sulla gestione.[^80]
+<sup>4</sup> Dopo la sua approvazione, il Consiglio dei PF pubblica la relazione sulla gestione.[^85]
 
-###### Art. 35a[^81] Finanze e contabilità[^82]
+###### Art. 35a[^86] Finanze e contabilità[^87]
 
 <sup>1</sup> <sup></sup>La presentazione dei conti del settore dei PF espone la situazione reale inerente al patrimonio, alle finanze e ai ricavi.
 
@@ -588,21 +635,21 @@ Il DEFR valuta la realizzazione del mandato e propone al Consiglio federale le m
 
 <sup>4</sup> <sup></sup>La contabilità d’esercizio deve evidenziare i costi e i ricavi delle singole prestazioni.
 
-<sup>5</sup> Il Consiglio federale può emanare prescrizioni sulle finanze e sulla contabilità.[^83]
+<sup>5</sup> Il Consiglio federale può emanare prescrizioni sulle finanze e sulla contabilità.[^88]
 
-###### Art. 35a<sup>bis</sup>[^84] Sistemi di controllo interno e di gestione del rischio
+###### Art. 35a<sup>bis</sup>[^89] Sistemi di controllo interno e di gestione del rischio
 
 Nel quadro di quanto disposto dal Consiglio federale, il Consiglio dei PF, i PF e gli istituti di ricerca gestiscono ognuno un sistema di controllo interno e un sistema di gestione del rischio.
 
-###### Art. 35a<sup>ter</sup>[^85] Vigilanza finanziaria
+###### Art. 35a<sup>ter</sup>[^90] Vigilanza finanziaria
 
-<sup>1</sup> Il Consiglio dei PF istituisce un servizio di audit interno.[^86]
+<sup>1</sup> Il Consiglio dei PF istituisce un servizio di audit interno.[^91]
 
-<sup>2</sup> Emana le prescrizioni esecutive sull’esercizio della vigilanza finanziaria nel settore dei PF d’intesa con il Controllo federale delle finanze.
+<sup>2</sup> Emana le prescrizioni esecutive sull’esercizio della vigilanza finanziaria nel settore dei PF.[^92]
 
 <sup>3</sup> I conti del settore dei PF sono revisionati dal Controllo federale delle finanze.
 
-###### Art. 35a<sup>quater</sup>[^87] Tesoreria
+###### Art. 35a<sup>quater</sup>[^93] Tesoreria
 
 <sup>1</sup> L’Amministrazione federale delle finanze (AFF) amministra nell’ambito della sua tesoreria centrale le liquidità del settore dei PF provenienti da contributi diretti o indiretti della Confederazione. Gli altri fondi possono essere depositati presso l’AFF.
 
@@ -610,15 +657,15 @@ Nel quadro di quanto disposto dal Consiglio federale, il Consiglio dei PF, i PF 
 
 <sup>3</sup> L’AFF e il Consiglio dei PF concordano i particolari in un contratto di diritto pubblico.
 
-# Capitolo 6: Fondi e diritti su beni immateriali[^88]
+# Capitolo 6: Fondi e diritti su beni immateriali[^94]
 
-###### Art. 35b[^89] Fondi
+###### Art. 35b[^95] Fondi
 
 <sup>1</sup> Il Consiglio federale disciplina l’utilizzazione dei fondi di proprietà della Confederazione.
 
 <sup>2</sup> Il Consiglio dei PF coordina la gestione dei fondi e provvede a conservarne il valore e la funzione.
 
-###### Art. 36[^90] Diritti su beni immateriali
+###### Art. 36[^96] Diritti su beni immateriali
 
 <sup>1</sup> Ad eccezione dei diritti d’autore, tutti i diritti sui beni immateriali prodotti nell’esercizio dell’attività di servizio da persone legate da un rapporto di lavoro ai sensi dell’articolo 17 appartengono ai PF e agli istituti di ricerca.
 
@@ -628,60 +675,19 @@ Nel quadro di quanto disposto dal Consiglio federale, il Consiglio dei PF, i PF 
 
 <sup>4</sup> Il Consiglio dei PF disciplina le disposizioni esecutive in un’ordinanza; questa ordinanza sottostà all’approvazione del Consiglio federale.
 
-# Capitolo 6a:[^91] Trattamento dei dati
+# Capitolo 6a:[^97] Trattamento dei dati
 
-## Sezione 1: Sistemi d’informazione concernenti il personale e di gestione degli studi[^92]
+## Sezione 1: Sistemi d’informazione concernenti il personale e di gestione degli studi[^98]
 
-###### Art. 36a Sistemi d’informazione concernenti il personale
+###### Art. 36a[^99] Sistemi d’informazione concernenti il personale
 
-<sup>1</sup> Il Consiglio dei PF, i PF e gli istituti di ricerca gestiscono ognuno un sistema d’informazione concernente il personale nel quale possono essere trattati anche dati personali degni di particolare protezione e profili della personalità. Il Consiglio dei PF può trasferire il trattamento dei suoi dati sul sistema d’informazione concernente il personale di un PF o di un istituto di ricerca.
+<sup>1</sup> Il Consiglio dei PF, i PF e gli istituti di ricerca gestiscono ognuno uno o più sistemi d’informazione concernenti il personale; in essi possono essere trattati anche dati personali degni di particolare protezione e profili della personalità. Ai sistemi d’informazione concernenti il personale si applica l’articolo 27 LPers[^100]; se il rapporto di lavoro è retto dal diritto privato, tale articolo si applica per analogia.
 
-<sup>2</sup>
+<sup>2</sup> Il Consiglio dei PF può delegare il trattamento dei dati del suo personale a un PF o a un istituto di ricerca.
 
-I sistemi d’informazione concernenti il personale servono all’adempimento dei compiti sanciti dalla LPers, e in particolare:
+<sup>3</sup> Nei sistemi d’informazione concernenti il personale possono essere utilizzati procedure e processi per l’analisi sistematica dei dati in forma elettronica.
 
-- a. a gestire e amministrare i dati personali relativi agli impiegati;
-- b. a trattare i dati concernenti gli stipendi ed eseguire valutazioni, simulazioni del preventivo e pianificazioni dei costi del personale;
-- c. a integrare la gestione dei dati nel sistema di gestione finanziaria e contabile;
-- d. a gestire i dati rilevanti per il promovimento dei quadri e lo sviluppo delle capacità gestionali.
-
-<sup>3</sup>
-
-Per quanto sia necessario per l’adempimento dei compiti di cui al capoverso 2, i sistemi d’informazione concernenti il personale trattano le categorie di dati seguenti:
-
-- a. lingua materna e data di nascita;
-- b. nazionalità;
-- c. funzione e stipendio, anni di esperienza, prestazioni accessorie allo stipendio;
-- d. tutte le informazioni necessarie per l’imposizione alla fonte;
-- e. tutte le informazioni necessarie per attuare la legge del 24 marzo 2006[^93] sugli assegni familiari;
-- f. congedo parentale;
-- g. cariche pubbliche e attività accessorie;
-- h. esami dello stato di salute necessari nell’ambito della sicurezza sul lavoro e risultati di tali esami;
-- i. tempo di lavoro, comprese le assenze di ogni tipo;
-- j. competenze sociali e professionali, nonché formazione;
-- k. livello di valutazione attribuito in base alla valutazione delle prestazioni, nonché analisi di tale valutazione;
-- l. dati relativi allo sviluppo del personale, in particolare al promovimento dei quadri, allo sviluppo delle capacità gestionali e all’individuazione delle potenzialità;
-- m. pignoramenti dello stipendio, sentenze di divorzio, estratti del casellario giudiziale e del registro delle esecuzioni, trattenute dallo stipendio per debiti nei confronti del datore di lavoro;
-- n. riduzione della capacità di guadagno;
-- o. pensionamento per ragioni mediche;
-- p. diritti derivanti dalla legislazione in materia di assicurazioni sociali;
-- q. motivi delle dimissioni;
-- r. altri dati definiti nelle disposizioni d’esecuzione.
-
-<sup>4</sup> Il Consiglio dei PF, i PF e gli istituti di ricerca raccolgono i dati dei loro impiegati. Essi sono responsabili della protezione e della sicurezza dei dati.
-
-<sup>5</sup> I servizi del personale, i servizi finanziari e i servizi responsabili del supporto tecnico hanno accesso al sistema d’informazione concernente il personale della loro istituzione, per quanto sia necessario per l’adempimento dei loro compiti.
-
-<sup>6</sup>
-
-Il Consiglio dei PF emana disposizioni d’esecuzione concernenti:
-
-- a. l’organizzazione e la gestione dei sistemi d’informazione concernenti il personale;
-- b. il trattamento dei dati, in particolare la loro raccolta, conservazione, comunicazione, archiviazione e distruzione;
-- c. le autorizzazioni per il trattamento dei dati;
-- d. i cataloghi di dati;
-- e. la sicurezza dei dati e la loro protezione;
-- f. la comunicazione a organizzazioni e persone che non fanno parte del settore dei PF, mediante procedura di richiamo, di dati non degni di particolare protezione registrati nei sistemi d’informazione concernenti il personale.
+<sup>4</sup> Il Consiglio dei PF emana le disposizioni d’esecuzione e le sottopone per approvazione al Consiglio federale.
 
 ###### Art. 36b Sistemi di gestione degli studi
 
@@ -714,13 +720,13 @@ I PF emanano disposizioni d’esecuzione concernenti:
 - e. le autorizzazioni d’accesso ai dati in seno ai PF;
 - f. la comunicazione a organizzazioni e persone che non fanno parte dei PF, mediante procedura di richiamo, di dati personali non degni di particolare protezione, registrati nei sistemi d’informazione.
 
-## Sezione 2:[^94] Trattamento dei dati personali nell’ambito di progetti di ricerca
+## Sezione 2:[^101] Trattamento dei dati personali nell’ambito di progetti di ricerca
 
 ###### Art. 36c Trattamento dei dati
 
 <sup>1</sup> Nell’ambito di progetti di ricerca i PF e gli istituti di ricerca possono trattare dati personali, inclusi dati personali degni di particolare protezione e profili della personalità, se necessario per il progetto di ricerca.
 
-<sup>2</sup> Garantiscono l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^95] sulla protezione dei dati.
+<sup>2</sup> Garantiscono l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^102] sulla protezione dei dati.
 
 ###### Art. 36d Anonimizzazione, conservazione e distruzione dei dati
 
@@ -728,7 +734,7 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>2</sup> Se la natura e lo scopo del progetto di ricerca non ne consentono l’anonimizzazione, i dati della ricerca riferiti a persone possono essere conservati in modo sicuro per al massimo 20 anni.
 
-<sup>3</sup> Trascorso il termine di conservazione devono essere distrutti; sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^96] sull’archiviazione.
+<sup>3</sup> Trascorso il termine di conservazione devono essere distrutti; sono fatte salve le disposizioni della legge federale del 26 giugno 1998[^103] sull’archiviazione.
 
 ###### Art. 36e Obbligo d’informazione
 
@@ -736,21 +742,69 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>2</sup> Questo obbligo di informazione sussiste anche se i dati personali sono raccolti presso terzi. In tal caso i PF e gli istituti di ricerca provvedono affinché i terzi adempiano l’obbligo di informazione. Se ciò non può essere garantito, i PF e gli istituti di ricerca informano essi stessi, senza indugio, le persone interessate.
 
-# Capitolo 7: Protezione giuridica e disposizioni penali[^97]
+## Sezione 3:[^104] Trattamento dei dati personali nell’ambito dell’insegnamento
 
-###### Art. 37[^98] Protezione giuridica
+###### Art. 36f
+
+<sup>1</sup> Per lo sviluppo, l’impiego e la valutazione di metodi d’insegnamento che fanno uso di tecnologie dell’informazione, i PF e gli istituti di ricerca possono trattare dati personali, inclusi quelli degni di particolare protezione.
+
+<sup>2</sup> Garantiscono l’osservanza delle disposizioni della legge federale del 19 giugno 1992[^105] sulla protezione dei dati.
+
+# Capitolo 6b:[^106] Sicurezza
+
+## Sezione 1: Servizi di sicurezza
+
+###### Art. 36g Istituzione
+
+<sup>1</sup> I PF e gli istituti di ricerca possono istituire, ognuno indipendentemente, servizi di sicurezza, se necessario per proteggere il personale, gli studenti e i visitatori nonché per garantire la sicurezza e l’ordine nelle rispettive aree.
+
+<sup>2</sup> Possono istituire servizi di sicurezza comuni per via contrattuale.
+
+<sup>3</sup> Possono incaricare terzi di fornire prestazioni di sicurezza.
+
+###### Art. 36h Competenze
+
+<sup>1</sup> I servizi di sicurezza esercitano il diritto di polizia e applicano il regolamento sull’accesso e sull’utilizzazione negli edifici dei PF e degli istituti di ricerca interessati e nelle rispettive aree non pubbliche. Possono interrogare persone e controllare documenti di legittimazione. Possono inoltre fermare, controllare e allontanare chi viola il diritto di polizia o le prescrizioni d’esercizio.
+
+<sup>2</sup> Per adempiere i propri compiti possono trattare dati che permettono di accertare l’identità di una persona e dati relativi alle infrazioni di una persona alle prescrizioni per la protezione delle persone e degli impianti negli edifici dei PF e degli istituti di ricerca e nelle rispettive aree non pubbliche.
+
+<sup>3</sup> Se affidano i compiti dei servizi di sicurezza a terzi, i PF e gli istituti di ricerca obbligano questi ultimi per contratto a separare fisicamente e logicamente i sistemi di trattamento dei dati che utilizzano a tal scopo dagli altri sistemi di trattamento dei dati. Impongono inoltre ai terzi di non utilizzare i dati dei PF o degli istituti di ricerca per altri scopi e si riservano i diritti di informazione e di controllo.
+
+<sup>4</sup> I servizi di sicurezza trasmettono alle competenti autorità di polizia federali e cantonali tutte le indicazioni relative a reati.
+
+<sup>5</sup> Sono fatte salve le disposizioni concernenti i corpi di guardia conformemente alla legislazione sull’energia nucleare applicabili ai PF e agli istituti di ricerca che dispongono di una licenza secondo la legge federale del 21 marzo 2003[^107] sull’energia nucleare.
+
+## Sezione 2: Videosorveglianza
+
+###### Art. 36i
+
+<sup>1</sup> I PF e gli istituti di ricerca possono installare un sistema di videosorveglianza, se necessario per proteggere il personale, gli studenti e i visitatori, nonché l’infrastruttura e l’esercizio.
+
+<sup>2</sup> I segnali video possono essere registrati. Nel caso di eventi rilevanti per la sicurezza le registrazioni sono esaminate e salvate dalla persona preposta al più tardi il primo giorno feriale successivo alla scoperta dell’evento. Le registrazioni non salvate sono cancellate al più tardi dopo 20 giorni.
+
+<sup>3</sup> Le registrazioni possono essere rese note soltanto alle autorità di perseguimento penale o alle autorità presso le quali i PF o gli istituti di ricerca sporgono denuncia o fanno valere pretese legali. L’analisi delle registrazioni è consentita esclusivamente a queste autorità.
+
+<sup>4</sup> I PF e gli istituti di ricerca conservano le registrazioni salvate in un luogo a prova di furto e di abuso. Le distruggono al più tardi dopo 100 giorni, salvo che servano come mezzo di prova in un procedimento giudiziario o disciplinare pendente. Le registrazioni possono essere riutilizzate in forma anonimizzata per scopi didattici o di prevenzione degli infortuni.
+
+<sup>5</sup> Sono fatte salve le disposizioni concernenti le misure di sicurezza conformemente alla legislazione sull’energia nucleare applicabili ai PF e agli istituti di ricerca che dispongono di una licenza secondo la legge federale del 21 marzo 2003[^108] sull’energia nucleare.
+
+# Capitolo 7: Protezione giuridica, diritto disciplinare e disposizioni penali[^109]
+
+###### Art. 37[^110] Protezione giuridica
 
 <sup>1</sup> Sempre che la presente legge non disponga altrimenti, la protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
 <sup>2</sup> Il Consiglio dei PF, i PF e gli istituti di ricerca sono legittimati a ricorrere contro le decisioni su ricorso nella cause in cui hanno pronunciato come autorità di prima istanza. Le assemblee delle scuole sono legittimate a ricorrere contro le decisioni in materia di cogestione.
 
-<sup>3</sup> Contro le decisioni dei PF e degli istituti di ricerca può essere interposto ricorso alla Commissione di ricorso dei PF. Sono eccettuate le decisioni rette dalla legge del 14 marzo 1958[^99] sulla responsabilità.[^100]
+<sup>2bis</sup> I PF e gli istituti di ricerca non sono legittimati a ricorrere contro le decisioni del Consiglio dei PF secondo gli articoli 25 capoverso 1 lettera e nonché 33*a* capoverso 3.[^111]
+
+<sup>3</sup> Contro le decisioni dei PF e degli istituti di ricerca può essere interposto ricorso alla Commissione di ricorso dei PF. Sono eccettuate le decisioni rette dalla legge del 14 marzo 1958[^112] sulla responsabilità.[^113]
 
 <sup>4</sup> Nelle procedure di ricorso contro le decisioni in materia di esito di esami e promozioni non può essere invocata l’inadeguatezza.
 
-###### Art. 37a[^101] Commissione di ricorso dei PF
+###### Art. 37a[^114] Commissione di ricorso dei PF
 
-<sup>1</sup> Il Consiglio dei PF nomina i sette membri della Commissione di ricorso dei PF. Almeno quattro di questi membri devono far parte del settore dei PF.
+<sup>1</sup> Il Consiglio federale nomina i sette membri della Commissione di ricorso dei PF.[^115]Almeno quattro di questi membri devono far parte del settore dei PF.
 
 <sup>2</sup> La durata della funzione è di quattro anni e la rielezione è possibile.
 
@@ -758,13 +812,31 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>4</sup> La Commissione dipende amministrativamente dal Consiglio dei PF. Essa dispone di una propria segreteria.
 
-<sup>5</sup> Il Consiglio dei PF emana il regolamento della Commissione. Vi disciplina segnatamente le competenze del presidente nei casi urgenti o di importanza secondaria e l’istituzione di camere con competenza decisionale autonoma.
+<sup>5</sup> Il Consiglio federale emana il regolamento della Commissione.[^116]Vi disciplina segnatamente le competenze del presidente nei casi urgenti o di importanza secondaria e l’istituzione di camere con competenza decisionale autonoma.
+
+###### Art. 37b[^117] Diritto disciplinare
+
+<sup>1</sup> I PF e gli istituti di ricerca possono adottare misure disciplinari nei confronti di studenti, uditori e dottorandi.
+
+<sup>2</sup> Emanano per via d’ordinanza disposizioni concernenti le infrazioni disciplinari, le relative misure e la procedura.
+
+<sup>3</sup>
+
+In caso di infrazioni disciplinari gravi o ripetute possono adottare le seguenti misure disciplinari:
+
+- a. esclusione temporanea da determinati corsi, esami e infrastrutture;
+- b non ammissione a un determinato livello di studi;
+- c. espulsione temporanea da un PF o da un istituto di ricerca;
+- d. espulsione definitiva da un PF o da un istituto di ricerca;
+- e. revoca di un titolo accademico ottenuto illegittimamente mediante un’infrazione disciplinare.
+
+<sup>4</sup> In singoli casi e su richiesta scritta, i PF e gli istituti di ricerca possono informarsi reciprocamente in merito a infrazioni disciplinari gravi.
 
 ###### Art. 38 Protezione dei titoli conferiti dai PF
 
 <sup>1</sup>
 
-È punito con la multa chiunque:[^102]
+È punito con la multa chiunque:[^118]
 
 - a. si fregia del titolo di docente di un PF, senza essere stato nominato a tale funzione;
 - b. porta un titolo rilasciato da un PF senza averlo ottenuto;
@@ -772,11 +844,11 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>2</sup> Il perseguimento penale spetta ai Cantoni.
 
-# Capitolo 8:[^103] Disposizioni finali
+# Capitolo 8:[^119] Disposizioni finali
 
-## Sezione 1: Alta sorveglianza, norme d’esecuzione[^104]
+## Sezione 1: Alta sorveglianza, norme d’esecuzione[^120]
 
-###### Art. 39 …[^105]
+###### Art. 39 …[^121]
 
 <sup>1</sup> Il Consiglio federale esercita l’alta sorveglianza sui PF e sugli istituti di ricerca.
 
@@ -786,23 +858,23 @@ I PF emanano disposizioni d’esecuzione concernenti:
 
 <sup>4</sup> Consulta il Consiglio dei PF prima di emanare le norme d’esecuzione o di concludere accordi internazionali. Le associazioni del personale vanno consultate prima di emanare norme relative ai rapporti di servizio.
 
-## Sezione 2: Modifica del diritto vigente[^106]
+## Sezione 2: Modifica del diritto vigente[^122]
 
-###### Art. 40 Abrogazione e modifica del diritto vigente[^107]
+###### Art. 40 Abrogazione e modifica del diritto vigente[^123]
 
 <sup>1</sup>
 
 Sono abrogate:
 
-- 1. la legge federale del 7 febbraio 1854[^108] sull’istituzione di una Scuola politecnica svizzera;
-- 2. la legge federale dell’11 dicembre 1964[^109] concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola politecnica federale e ai loro superstiti;
-- 3. i decreti federali del 24 giugno 1970[^110], 20 giugno 1975[^111], 21 marzo 1980[^112] e 26 giugno 1985[^113] sui politecnici federali (disciplinamento transitorio).
+- 1. la legge federale del 7 febbraio 1854[^124] sull’istituzione di una Scuola politecnica svizzera;
+- 2. la legge federale dell’11 dicembre 1964[^125] concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola politecnica federale e ai loro superstiti;
+- 3. i decreti federali del 24 giugno 1970[^126], 20 giugno 1975[^127], 21 marzo 1980[^128] e 26 giugno 1985[^129] sui politecnici federali (disciplinamento transitorio).
 
 <sup>2</sup> Le seguenti leggi sono modificate come segue:
 
-...[^114]
+...[^130]
 
-## Sezione 3:[^115] Disposizioni transitorie relative alla modifica del 21 marzo 2003
+## Sezione 3:[^131] Disposizioni transitorie relative alla modifica del 21 marzo 2003
 
 ###### Art. 40a Passaggio al nuovo rapporto di lavoro
 
@@ -830,13 +902,13 @@ Il Consiglio federale stabilisce mediante ordinanza il momento in cui i beni mob
 
 <sup>3</sup> Dall’entrata in vigore di detto regolamento, la Commissione di ricorso dei PF è competente a statuire sui ricorsi pendenti presso il Consiglio dei PF.
 
-## Sezione 3a:[^116] Disposizioni transitorie della modifica del 5 ottobre 2007
+## Sezione 3a:[^132] Disposizioni transitorie della modifica del 5 ottobre 2007
 
 ###### Art. 40e
 
-L’articolo 17*a*si applica a tutti gli incarichi d’insegnamento esterni assegnati dopo l’entrata in vigore della modifica della presente legge del 5 ottobre 2007[^117]. Gli incarichi d’insegnamento esterni in corso di svolgimento al momento dell’entrata in vigore devono essere adeguati al nuovo diritto entro l’inizio del semestre successivo.
+L’articolo 17*a*si applica a tutti gli incarichi d’insegnamento esterni assegnati dopo l’entrata in vigore della modifica della presente legge del 5 ottobre 2007[^133]. Gli incarichi d’insegnamento esterni in corso di svolgimento al momento dell’entrata in vigore devono essere adeguati al nuovo diritto entro l’inizio del semestre successivo.
 
-## Sezione 3b:[^118] Disposizioni transitorie per il 2012
+## Sezione 3b:[^134] Disposizioni transitorie per il 2012
 
 ###### Art. 40f Limite di spesa secondo l’articolo 34b
 
@@ -856,21 +928,21 @@ L’articolo 17*a*si applica a tutti gli incarichi d’insegnamento esterni asse
 
 In deroga all’articolo 24 capoverso 1, il Consiglio federale nomina i membri del Consiglio dei PF per un periodo di cinque anni, con effetto dal 1° gennaio 2012.
 
-## Sezione 3c:[^119] Disposizione transitoria relativa alla modifica del 14 dicembre 2012
+## Sezione 3c:[^135] Disposizione transitoria relativa alla modifica del 14 dicembre 2012
 
 ###### Art. 40i
 
 La durata della funzione degli altri membri delle direzioni delle scuole (art. 28 cpv. 4) termina con la stipulazione del nuovo contratto di lavoro, al più tardi tuttavia un anno dopo l’entrata in vigore della modifica dell’articolo 28.
 
-## Sezione 4: Referendum ed entrata in vigore[^120]
+## Sezione 4: Referendum ed entrata in vigore<sup>[^136]</sup>
 
-###### Art. 41 …[^121]
+###### Art. 41 …[^137]
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 1993[^122]
+Data dell’entrata in vigore: 1° febbraio 1993[^138]
 
 [^1]: RS 101
 [^2]: FF 1988 I 565
@@ -878,119 +950,135 @@ Data dell’entrata in vigore: 1° febbraio 1993[^122]
 [^4]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^5]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^6]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^7]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^8]: Introdotto dal n. II 3 dell’all. alla LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^7]: Nuovo testo giusta l’all. n. II 3 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^8]: Introdotto dall’all. n. II 3 della del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
 [^9]: Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4265; FF 2002 3125). Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^10]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^11]: Nuova espr. giusta il n. I 9 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Introdotto dal n. 3 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
+[^12]: Introdotto dall’all. n. 3 della del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 [^13]: RS 831.10
 [^14]: Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^15]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^16]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^17]: Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4265; FF 2002 3125). Nuovo testo giusta il n. II 3 dell’all. alla LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^18]: RS 414.20
-[^19]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^20]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^21]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^17]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^18]: Originario art. 10a. Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4265; FF 2002 3125). Nuovo testo giusta l’all. n. II 3 della del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^19]: RS 414.20
+[^20]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^21]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^22]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^23]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^24]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^25]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^26]: Abrogati dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^27]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 15 feb. 2013 (RU 2013 389; FF 2012 2727).
-[^28]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 15 feb. 2013 (RU 2013 389; FF 2012 2727).
-[^29]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 151; FF 2016 2701).
-[^30]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 151; FF 2016 2701).
+[^26]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^27]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^28]: Abrogati dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^29]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 15 feb. 2013 (RU 2013 389; FF 2012 2727).
+[^30]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 15 feb. 2013 (RU 2013 389; FF 2012 2727).
 [^31]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 151; FF 2016 2701).
-[^32]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^33]: RS 172.220.1
-[^34]: [RU 2001 707, 2004 5264, 2006 2197 all. n. 13, 2007 2821. RU 2007 2239 art. 27]. Vedi ora la LF del 20 dic. 2006 su PUBLICA (RS 172.222.1).
-[^35]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^36]: RS 831.10
-[^37]: RS 172.222.1
-[^38]: Nuovo testo giusta il n. 2 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^39]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431; FF 2007 1131).
-[^40]: RS 220
-[^41]: Introdotto dal n. 2 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^42]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^43]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^32]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 151; FF 2016 2701).
+[^33]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 151; FF 2016 2701).
+[^34]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^35]: RS 172.220.1
+[^36]: RS 172.222.1
+[^37]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^38]: RS 172.220.1
+[^39]: RS 831.10
+[^40]: Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431; FF 2007 1131).
+[^41]: RS 220
+[^42]: Introdotto dall’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^43]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
 [^44]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^45]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^45]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^46]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^47]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^48]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^49]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^50]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^51]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^47]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^48]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^49]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^50]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^51]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^52]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^53]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^54]: Nuovo testo giusta il n. 2 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^55]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
-[^56]: RS 414.20
-[^57]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^58]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^59]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^60]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^61]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^62]: Abrogato dal n. 2 dell’all. alla LF del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^63]: Nuovo testo giusta il n. 2 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^64]: RS 172.220.1
-[^65]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^66]: Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^67]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^68]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^69]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^70]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^71]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^72]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^73]: Ora: obiettivi strategici.
-[^74]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^53]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^54]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^55]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^56]: Nuovo testo giusta l’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^57]: Abrogata dal n. I della LF del 19 mar. 2021, con effetto dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^58]: Nuovo testo giusta l’all. n. II 3 della LF del 30 set. 2011 sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4103; FF 2009 3925).
+[^59]: RS 414.20
+[^60]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^61]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^62]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^63]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^64]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^65]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^66]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^67]: Abrogato dall’all. n. 2 della LF del 14 dic. 2012, con effetto dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^68]: Nuovo testo giusta l’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^69]: RS 172.220.1
+[^70]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^71]: Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^72]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^73]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^74]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^75]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^76]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^76]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^77]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^78]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 389; FF 2012 2727).
-[^79]: Per. introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^80]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^81]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 389; FF 2012 2727).
+[^78]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^79]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^80]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^81]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
 [^82]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^83]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^84]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^85]: Originario art. 35a e 35abis.
-[^86]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^87]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^88]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^89]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^90]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^91]: Introdotto dal n. 2 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^92]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^93]: RS 836.2
-[^94]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
-[^95]: RS 235.1
-[^96]: RS 152.1
-[^97]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^98]: Nuovo testo giusta il n. 36 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^99]: RS 170.32
-[^100]: Nuovo testo giusta il n. II cpv. 2 della LF del 25 set. 2009, in vigore dal 1° mar. 2010 (RU 2010 651; FF 2009 413).
-[^101]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^102]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^103]: Originario capitolo 6.
-[^104]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^105]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^106]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^107]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^108]: [CS 4 105; RU 1959 533, 1970 1085 art. 17 cpv. 1 e 3, 1979 114 art. 70]
-[^109]: [RU 1965 415]
-[^110]: [RU 1970 1085, 1975 1759, 1980 886, 1991 2276]
-[^111]: [RU 1975 1759]
-[^112]: [RU 1980 886]
-[^113]: [RU 1985 1452]
-[^114]: Le mod. possono essere consultate alla RU2003 4265.
-[^115]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^116]: Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431; FF 2007 1131).
-[^117]: RU 2008 431
-[^118]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 15 nov. 2011 (RU 2011 4789; FF 2011 689).
-[^119]: Introdotto dal n. 2 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^83]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 389; FF 2012 2727).
+[^84]: Per. introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^85]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^86]: Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2015 (RU 2013 389; FF 2012 2727).
+[^87]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^88]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^89]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^90]: Originario art. 35a e 35abis.
+[^91]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^92]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^93]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^94]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^95]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^96]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^97]: Introdotto dall’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^98]: Introdotto dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^99]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^100]: RS 172.220.1
+[^101]: Introdotta dal n. I della LF del 30 set. 2016, in vigore dal 1° mag. 2017 (RU 2017 151; FF 2016 2701).
+[^102]: RS 235.1
+[^103]: RS 152.1
+[^104]: Introdotta dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^105]: RS 235.1
+[^106]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^107]: RS 732.1
+[^108]: RS 732.1
+[^109]: Introdotto dal n. I della LF del 21 mar. 2003 (RU 2003 4265; FF 2002 3125). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^110]: Nuovo testo giusta l’all. n. 36 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^111]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^112]: RS 170.32
+[^113]: Nuovo testo giusta il n. II cpv. 2 della LF del 25 set. 2009, in vigore dal 1° mar. 2010 (RU 2010 651; FF 2009 413).
+[^114]: Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^115]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^116]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^117]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° nov. 2021 (RU 2021 603; FF 2020 681).
+[^118]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^119]: Originario capitolo 6.
 [^120]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
 [^121]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
-[^122]: DCF del 13 gen. 1993.
+[^122]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^123]: Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^124]: [CS 4 105; RU 1959 533, 1970 1085 art. 17 cpv. 1 e 3, 1979 114 art. 70]
+[^125]: [RU 1965 415]
+[^126]: [RU 1970 1085, 1975 1759, 1980 886, 1991 2276]
+[^127]: [RU 1975 1759]
+[^128]: [RU 1980 886]
+[^129]: [RU 1985 1452]
+[^130]: Le mod. possono essere consultate alla RU2003 4265.
+[^131]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^132]: Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431; FF 2007 1131).
+[^133]: RU 2008 431
+[^134]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 15 nov. 2011 (RU 2011 4789; FF 2011 689).
+[^135]: Introdotto dall’all. n. 2 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
+[^136]: Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^137]: Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265; FF 2002 3125).
+[^138]: DCF del 13 gen. 1993.
