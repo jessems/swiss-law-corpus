@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.451"
 title: "Standeskommissionsbeschluss über die Schätzung von Grundstücken"
 lang: "de"
-version: "2014-03-11"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.451/versions/1155/show_as_json"
+version: "2021-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.451/versions/1997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1404"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Schätzung von Grundstücken
 
-vom 04.12.2007 (Stand 11.03.2014)
+vom 04.12.2007 (Stand 01.11.2021)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -56,7 +56,7 @@ beschliesst:
 
 ###### Art. 6 Meldepflichten
 
-<sup>1</sup> Das Grundbuchamt hat dem Schatzungsamt sämtliche Handänderungen unter Angabe des Verkaufspreises zu melden.
+<sup>1</sup> Die für das Grundbuch zuständige Stelle hat dem Schatzungsamt sämtliche Handänderungen unter Angabe des Verkaufspreises zu melden. \*
 
 <sup>2</sup> Die Einwohnerkontrolle hat dem Schatzungsamt die Adressänderung der Grundeigentümer bzw. deren Vertreter zu melden.
 
@@ -77,12 +77,14 @@ cGS -
 | 04.12.2007 | 04.12.2007 | Erlass | Erstfassung | - |
 | 11.03.2014 | 11.03.2014 | Art. 7 Abs. 2 | aufgehoben | - |
 | 11.03.2014 | 11.03.2014 | Art. 7 Abs. 3 | aufgehoben | - |
+| 16.08.2021 | 01.11.2021 | Art. 6 Abs. 1 | geändert | 2021-57 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 04.12.2007 | Erstfassung | - |
+| Art. 6 Abs. 1 | 16.08.2021 | 01.11.2021 | geändert | 2021-57 |
 | Art. 7 Abs. 2 | 11.03.2014 | 11.03.2014 | aufgehoben | - |
 | Art. 7 Abs. 3 | 11.03.2014 | 11.03.2014 | aufgehoben | - |
 
