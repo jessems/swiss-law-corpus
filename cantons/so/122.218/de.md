@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2021-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5078/show_as_json"
+version: "2021-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.05.2021)
+Vom 25.05.2004 (Stand 01.11.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -199,7 +199,7 @@ beschliesst:
 - o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^9];
+  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe c des Justizvollzugsgesetzes[^9];
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
 - q)\* von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe:
   -  Strafanträge wegen Sachbeschädigung.
@@ -260,7 +260,7 @@ beschliesst:
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
   -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^10] beim Verwaltungsgericht Beschwerde zu erheben.
-- g)\* vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin der Abteilung Personaldienste des Personalamts
+- g)\* vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin der Abteilung Rechtsdienst/Versicherungen des Personalamts
   -  Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
 
 ### 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
@@ -554,6 +554,8 @@ GS 99, 156
 | 30.04.2019 | 01.07.2019 | § 6 Abs. 1, g) | eingefügt | GS 2019, 13 |
 | 19.10.2020 | 19.10.2020 | § 4 Abs. 1, c), 2. | geändert | GS 2020, 59 |
 | 23.02.2021 | 01.05.2021 | § 7 Abs. 1, g), 3. | geändert | GS 2021, 9 |
+| 24.08.2021 | 01.11.2021 | § 4 Abs. 1, p), 2. | geändert | GS 2020, 31 |
+| 24.08.2021 | 01.11.2021 | § 6 Abs. 1, g) | geändert | GS 2021, 30 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -705,6 +707,7 @@ GS 99, 156
 | § 4 Abs. 1, o), 2. | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
 | § 4 Abs. 1, p) | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, p), 2. | 24.03.2014 | 01.07.2014 | geändert | GS 2014, 8 |
+| § 4 Abs. 1, p), 2. | 24.08.2021 | 01.11.2021 | geändert | GS 2020, 31 |
 | § 4 Abs. 1, p), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, q) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, q) | 24.03.2014 | 01.07.2014 | geändert | GS 2014, 8 |
@@ -749,6 +752,7 @@ GS 99, 156
 | § 6 Abs. 1, e) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 6 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 6 Abs. 1, g) | 30.04.2019 | 01.07.2019 | eingefügt | GS 2019, 13 |
+| § 6 Abs. 1, g) | 24.08.2021 | 01.11.2021 | geändert | GS 2021, 30 |
 | § 7 Abs. 1, a), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, a), 1. | 22.09.2015 | 01.01.2016 | aufgehoben | GS 2015, 48 |
 | § 7 Abs. 1, a), 2. | 25.09.2012 | 01.01.2013 | geändert | GS 2012, 68 |
