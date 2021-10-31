@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordonnance 2 du 10 mai 2000 relative à la loi sur le travail (OLT 2) (Dispositions spéciales pour certaines catégories d'entreprises ou de travailleurs)"
 short: "OLT 2"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-2000-244-20190401-fr-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-244-20211101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordonnance 2<br>relative à la loi sur le travail
 
 (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)
 
-du 10 mai 2000 (Etat le 1<sup>er</sup> avril 2019)
+du 10 mai 2000 (Etat le 1<sup>er</sup> novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -40,7 +40,7 @@ La présente ordonnance précise les possibilités de dérogations aux prescript
 
 La nécessité (art. 27, al. 1<sup>bis</sup>, de la loi) est établie lorsque:
 
-- a. une entreprise appartient à l’une des catégories d’entreprises énumérées à la section 3 de la présente ordonnance; ou
+- a. une entreprise appartient à l’une des catégories d’entreprises énumérées à la section 3 de la présente ordonnance, ou
 - b. que les conditions fixées à l’art. 28 de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail[^2] sont remplies.
 
 # Section 2 Dispositions spéciales
@@ -71,7 +71,7 @@ La durée maximale du travail hebdomadaire peut, pour un certain nombre de semai
 
 Les travailleurs peuvent être occupés pendant onze jours consécutifs au plus:
 
-- a. s’ils bénéficient d’un minimum de trois jours de congé immédiatement après; et
+- a. s’ils bénéficient d’un minimum de trois jours de congé immédiatement après, et
 - b. si la semaine de cinq jours est observée en moyenne durant l’année civile.
 
 <sup>2</sup>
@@ -79,7 +79,7 @@ Les travailleurs peuvent être occupés pendant onze jours consécutifs au plus:
 Les travailleurs peuvent être occupés pendant sept jours consécutifs:
 
 - a. si la durée quotidienne du travail s’inscrivant dans le travail de jour ou le travail du soir n’excède pas neuf heures;
-- b. si la durée maximale du travail hebdomadaire est observée en moyenne sur deux semaines; et
+- b. si la durée maximale du travail hebdomadaire est observée en moyenne sur deux semaines, et
 - c. si au minimum 83 heures consécutives de congé sont accordées immédiatement après le septième jour: ces 83 heures comprennent le repos quotidien, le repos compensatoire pour le travail dominical et la demi-journée de congé hebdomadaire.
 
 ###### Art. 8 Travail supplémentaire effectué le dimanche
@@ -123,7 +123,7 @@ La durée du repos quotidien d’un travailleur adulte peut être réduite à 9 
 
 Le travail de nuit peut s’inscrire dans un intervalle de douze heures s’il est suivi d’une période de repos de douze heures au minimum, qu’un endroit pour s’allonger est à disposition et pour autant:
 
-- a. que la durée du travail soit de dix heures au maximum et qu’elle soit en grande partie composée de temps de présence; ou
+- a. que la durée du travail soit de dix heures au maximum et qu’elle soit en grande partie composée de temps de présence, ou
 - b. que le travail effectif soit de huit heures au maximum; l’intégralité des douze heures compte alors comme temps de travail.[^8]
 
 <sup>3</sup> La durée quotidienne du travail, en cas de travail de nuit commençant après 4 heures ou finissant avant 1 heure, se situe dans un intervalle de 17 heures au plus. Si le travail quotidien commence avant 5 heures ou se termine après 24 heures, la durée minimale du repos quotidien est de 12 heures en moyenne par semaine civile. Dans ce cas, la durée minimale du repos quotidien entre deux interventions est de 8 heures.
@@ -365,7 +365,7 @@ S’applique aux travailleurs occupés dans les banques, le commerce des valeurs
 
 Sont applicables aux travailleurs participant à l’exécution d’œuvres musicales l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 12, al. 2, et 13.
 
-###### Art. 37 Etablissements cinématographiques
+###### Art. 37 Établissements cinématographiques
 
 Sont applicables aux établissements cinématographiques, dont l’activité consiste à projeter des films cinématographiques à titre professionnel et aux travailleurs qu’ils occupent l’art. 4 pour la nuit jusqu’à 2 h et pour tout le dimanche ainsi que l’art. 12, al. 2.
 
@@ -447,6 +447,12 @@ Est applicable aux entreprises de la branche automobile et aux travailleurs qu�
 
 Sont applicables aux entreprises de construction et d’entretien d’installations ferroviaires et aux travailleurs qu’elles affectent à l’entretien et à la rénovation des installations ferroviaires, telles qu’installations des voies ferrées, approvisionnement en électricité, dispositifs de commande et sécurité pour la circulation ferroviaire, l’art. 4 pour toute la nuit et pour tout le dimanche, et l’art. 12, al. 1, pour autant que cela soit nécessaire à la bonne marche des services ferroviaires.
 
+###### Art. 48a[^57] Entreprises de construction et d’entretien intervenant sur des routes nationales
+
+<sup>1</sup> Est applicable aux entreprises de construction et d’entretien et aux travailleurs qu’elles affectent aux travaux d’exploitation, d’entretien, d’aménagement et de rénovation qui sont en lien direct avec des travaux effectués sur des tunnels, des galeries et des ponts appartenant aux routes nationales selon les art. 2 à 4 de la loi fédérale du 8 mars 1960 sur les routes nationales[^58] l’art. 4, al. 1, pour toute la nuit, pour autant que le travail de nuit soit nécessaire pour des raisons de sécurité, en particulier lorsqu’une voie de circulation doit être fermée.
+
+<sup>2</sup> L’entreprise doit publier les chantiers occupant des travailleurs la nuit en application de l’al. 1 dans la Feuille officielle suisse du commerce au moins 14 jours avant le début des travaux. La publication doit indiquer le nom de l’entreprise, le lieu d’intervention, le nombre de travailleurs concernés et la durée du travail de nuit prévu.
+
 ###### Art. 49 Entreprises d’approvisionnement en énergie et en eau
 
 Est applicable aux entreprises qui assurent l’approvisionnement en électricité, en gaz, en chaleur ou en eau et aux travailleurs qu’elles affectent à la production et à la bonne marche de la distribution l’art. 4 pour toute la nuit et tout le dimanche ainsi que pour le travail continu.
@@ -466,7 +472,7 @@ Sont applicables aux travailleurs des entreprises de nettoyage appelés à inter
 
 <sup>2</sup> Sont réputées entreprises de nettoyage les entreprises dont l’activité réside dans le nettoyage et le déblaiement.
 
-###### Art. 52[^57] Entreprises de traitement de produits de l’agriculture
+###### Art. 52[^59] Entreprises de traitement de produits de l’agriculture
 
 <sup>1</sup> Sont applicables aux entreprises de traitement de produits de l’agriculture et aux travailleurs qu’elles occupent l’art. 4 pour toute la nuit et tout le dimanche, les art. 5, 8, al. 1, 9, 10, al. 1, 11, 12, al. 2<sup>bis</sup>, 13 et 14, al. 2, pour autant que le maintien de la qualité des produits exige leur traitement sans délai.
 
@@ -476,9 +482,9 @@ Sont applicables aux travailleurs des entreprises de nettoyage appelés à inter
 
 ###### Art. 53 Abrogation de l’ancien droit
 
-L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)[^58] est abrogée.
+L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)[^60] est abrogée.
 
-###### Art. 54[^59]
+###### Art. 54[^61]
 
 ###### Art. 55 Entrée en vigueur
 
@@ -528,7 +534,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^42]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6549).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
 [^44]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
-[^45]: Nouvelle teneur selon le ch. 10 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^45]: Nouvelle teneur selon l’annexe 1 ch. 10 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6549).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
@@ -540,6 +546,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^54]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
 [^55]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2119).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6009).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2949).
-[^58]: [RO 1966 119 1587 ch. III]
-[^59]: Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^57]: Introduit par le ch.I de l’O du 1er sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 543)
+[^58]: RS 725.11
+[^59]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2949).
+[^60]: [RO 1966 119 1587 ch. III]
+[^61]: Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).

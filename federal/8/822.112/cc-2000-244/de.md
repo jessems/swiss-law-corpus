@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen)"
 short: "ArGV 2"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20190401/de/xml/fedlex-data-admin-ch-eli-cc-2000-244-20190401-de-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2000-244-20211101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Verordnung 2<br>zum Arbeitsgesetz
 
 (Sonderbestimmungen für bestimmte Gruppen von Betrieben <br>oder Arbeitnehmern und Arbeitnehmerinnen)
 
-vom 10. Mai 2000 (Stand am 1. April 2019)
+vom 10. Mai 2000 (Stand am 1. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -447,6 +447,12 @@ Auf Betriebe des Autogewerbes und die in ihnen beschäftigten Arbeitnehmer und A
 
 Auf Bau- und Unterhaltsbetriebe für Eisenbahnanlagen und die in ihnen mit Unterhalts- und Erneuerungsarbeiten an Eisenbahnanlagen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie Artikel 12 Absatz 1 anwendbar, soweit Nacht- und Sonntagsarbeit, namentlich an Anlagen der Fahrbahn und der Stromversorgung sowie an Anlagen für die Steuerung und Sicherung des Zugverkehrs, für die Aufrechterhaltung des Bahnbetriebes notwendig sind.
 
+###### Art. 48a[^55] Bau- und Unterhaltsbetriebe auf Nationalstrassen
+
+<sup>1</sup> Auf Bau- und Unterhaltsbetriebe und die Arbeitnehmerinnen und Arbeitnehmer, die in diesen Betrieben beschäftigt sind mit Betriebs-, Unterhalts-, Ausbau- und Erneuerungsarbeiten in direktem Zusammenhang mit Arbeiten an Tunnels, Galerien und Brücken von Nationalstrassen nach den Artikeln 2–4 des Bundesgesetzes vom 8. März 1960[^56] über die Nationalstrassen, ist Artikel 4 Absatz 1 für die ganze Nacht anwendbar, soweit Nachtarbeit aus sicherheitstechnischen Gründen notwendig ist, insbesondere, wenn eine Fahrspur gesperrt werden muss.
+
+<sup>2</sup> Der Betrieb muss Baustellen, auf denen Arbeitnehmerinnen und Arbeitnehmer nach Absatz 1 in der Nacht eingesetzt werden, mindestens 14 Tage vor Arbeitsbeginn im Schweizerischen Handelsamtsblatt publizieren. In der Publikation müssen der Name des Betriebs, der Einsatzort, die Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer und die Dauer der geplanten Nachtarbeit ersichtlich sein.
+
 ###### Art. 49 Betriebe der Energie- und Wasserversorgung
 
 Auf Betriebe, die die Versorgung mit Elektrizität, Gas, Wärme oder Wasser sicherstellen und die in ihnen mit der Produktion und der Sicherstellung der Verteilung beschäftigten Arbeitnehmer und Arbeitnehmerinnen ist Artikel 4 für die ganze Nacht, den ganzen Sonntag und für den ununterbrochenen Betrieb anwendbar.
@@ -466,7 +472,7 @@ Auf Arbeitnehmer und Arbeitnehmerinnen von Reinigungsbetrieben, die ausschliessl
 
 <sup>2</sup> Reinigungsbetriebe sind Betriebe, die Reinigungs- und Aufräumarbeiten durchführen.
 
-###### Art. 52[^55] Betriebe für die Verarbeitung landwirtschaftlicher Produkte
+###### Art. 52[^57] Betriebe für die Verarbeitung landwirtschaftlicher Produkte
 
 <sup>1</sup> Auf die Betriebe für die Verarbeitung landwirtschaftlicher Produkte und die in ihnen beschäftigten Arbeitnehmer und Arbeitnehmerinnen sind Artikel 4 für die ganze Nacht und den ganzen Sonntag sowie die Artikel 5, 8 Absatz 1, 9, 10 Absatz 1, 11, 12 Absatz 2<sup>bis</sup>, 13 und 14 Absatz 2 anwendbar, sofern eine unverzügliche Verarbeitung zur Vermeidung einer erheblichen Qualitätseinbusse der Produkte notwendig ist.
 
@@ -476,9 +482,9 @@ Auf Arbeitnehmer und Arbeitnehmerinnen von Reinigungsbetrieben, die ausschliessl
 
 ###### Art. 53 Aufhebung bisherigen Rechts
 
-Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern) vom 14. Januar 1966[^56] wird aufgehoben.
+Die Verordnung 2 zum Arbeitsgesetz (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern) vom 14. Januar 1966[^58] wird aufgehoben.
 
-###### Art. 54[^57]
+###### Art. 54[^59]
 
 ###### Art. 55 Inkrafttreten
 
@@ -538,6 +544,8 @@ Diese Verordnung tritt am 1. August 2000 in Kraft.
 [^52]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 1. Juli 2004 (AS 2004 3045).
 [^53]: Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2119).
 [^54]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6009).
-[^55]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2949).
-[^56]: [AS 1966 119]
-[^57]: Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^55]: Eingefügt durch Ziff. I der V vom 1. Sept. 2021, in Kraft seit 1. Nov. 2021 (AS 2021 543).
+[^56]: SR 725.11
+[^57]: Fassung gemäss Ziff. I der V vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2949).
+[^58]: [AS 1966 119]
+[^59]: Aufgehoben durch Ziff. IV 38 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).

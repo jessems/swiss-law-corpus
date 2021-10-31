@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20190401/it/xml/fedlex-data-admin-ch-eli-cc-2000-244-20190401-it-xml-1.xml"
+version: "2021-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2000-244-20211101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinanza 2<br>concernente la legge sul lavoro
 
 (Disposizioni speciali per determinate categorie di aziende<br>e di lavoratori)
 
-del 10 maggio 2000 (Stato 1° aprile 2019)
+del 10 maggio 2000 (Stato 1° novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -447,6 +447,12 @@ Alle aziende del settore automobilistico e ai lavoratori in esse occupati si app
 
 Alle aziende di costruzione e di manutenzione di impianti ferroviari e ai lavoratori in esse occupati nei lavori di manutenzione e di rinnovamento di impianti ferroviari si applica l’articolo 4 per tutta la notte e tutta la domenica, nonché l’articolo 12 capoverso 1, sempreché il lavoro notturno e domenicale, segnatamente agli impianti delle linee ferroviarie e di approvvigionamento in energia elettrica nonché ai dispositivi per il comando e la sicurezza della circolazione ferroviaria, sia necessario per garantire il buon funzionamento dei servizi ferroviari.
 
+###### Art. 48a[^56] Aziende di costruzione e di manutenzione che effettuano lavori su strade nazionali
+
+<sup>1</sup> Alle aziende di costruzione e di manutenzione e ai lavoratori occupati in tali aziende nei lavori di esercizio, di manutenzione, di sistemazione e di rinnovo in diretta relazione con lavori a gallerie e ponti di strade nazionali secondo gli articoli 2–4 della legge federale dell’8 marzo 1960[^57] sulle strade nazionali si applica l’articolo 4 capoverso 1 per tutta la notte, sempreché il lavoro notturno sia necessario per motivi di sicurezza tecnica, in particolare se occorre chiudere al traffico una corsia.
+
+<sup>2</sup> L’azienda deve pubblicare nel Foglio ufficiale svizzero di commercio, almeno 14 giorni prima dell’inizio dei lavori, i cantieri in cui sono impiegati lavoratori durante la notte secondo il capoverso 1. La pubblicazione deve indicare il nome dell’azienda, il luogo d’impiego, il numero di lavoratori interessati e la durata del lavoro notturno previsto.
+
 ###### Art. 49 Aziende d’approvvigionamento in energia e acqua
 
 Alle aziende che garantiscono l’approvvigionamento in elettricità, gas, calore e acqua e ai lavoratori in esse occupati nella produzione e per assicurare la distribuzione si applica l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo.
@@ -466,7 +472,7 @@ Ai lavoratori delle aziende di pulizia che sono impiegati esclusivamente o preva
 
 <sup>2</sup> Sono considerate aziende di pulizia le aziende che svolgono lavori di pulizia e di sgombero.
 
-###### Art. 52[^56] Aziende per la trasformazione di prodotti agricoli
+###### Art. 52[^58] Aziende per la trasformazione di prodotti agricoli
 
 <sup>1</sup> Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occupati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 2<sup>bis</sup>, 13 e 14 capoverso 2, purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.
 
@@ -476,9 +482,9 @@ Ai lavoratori delle aziende di pulizia che sono impiegati esclusivamente o preva
 
 ###### Art. 53 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 1966[^57] per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
+L’ordinanza 2 del 14 gennaio 1966[^59] per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
 
-###### Art. 54[^58]
+###### Art. 54[^60]
 
 ###### Art. 55 Entrata in vigore
 
@@ -539,6 +545,8 @@ La presente ordinanza entra in vigore il 1° agosto 2000.
 [^53]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
 [^54]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2119).
 [^55]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° dic. 2012 (RU 2012 6009).
-[^56]: Nuovo testo giusta il n I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2949).
-[^57]: [RU 1966 119]
-[^58]: Abrogato dal n. IV 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^56]: Introdotto dal n. I dell’O del 1° set. 2021, in vigore dal 1° nov. 2021 (RU 2021 543).
+[^57]: RS 725.11
+[^58]: Nuovo testo giusta il n I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2949).
+[^59]: [RU 1966 119]
+[^60]: Abrogato dal n. IV 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
