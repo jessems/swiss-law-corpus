@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.211"
 title: "Richtlinien des Büros des Grossen Rats zur Vorbereitung und Durchführung der durch den Grossen Rat vorzunehmenden Wahlen"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/193651/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/251597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Richtlinien des Büros des Grossen Rats zur Vorbereitung
 und Durchführung der durch den Grossen Rat
 vorzunehmenden Wahlen
-Vom 1. Mai 2018 (Stand 1. Mai 2018)
+Vom 1. Mai 2018 (Stand 1. November 2021)
 
 Das Büro des Grossen Rats des Kantons Aargau,
 gestützt auf § 6 Abs. 1 lit. t der Geschäftsordnung des Grossen Rats 1) (Stand 1. Mai
@@ -46,15 +46,14 @@ Reglement Richterwahlen der Kommission für Justiz, Fassung vom 10. November 201
 (Kenntnisgabe an GR/Versand: 01.12.2017)
 
 * Änderungstabellen am Schluss des Erlasses
-2018/4-17
 
 1
 
 152.211
 3
 
-Erfolgt die Wahl auf Antrag des Regierungsrats 1) beziehungsweise – im Fall des
-Erziehungsrats – der Kantonalkonferenz 2) unterbreitet er beziehungsweise sie dem
+Erfolgt die Wahl auf Antrag des Regierungsrats 4) beziehungsweise – im Fall des
+Erziehungsrats – der Kantonalkonferenz 5) unterbreitet er beziehungsweise sie dem
 Büro Bericht und Antrag samt Wahlvorschlägen.
 4
 Für die übrigen Behörden klärt der Parlamentsdienst im Auftrag des Büros ab, wer
@@ -65,17 +64,18 @@ Verlauf der Wahlvorbereitung allfällige Bedenken gegen eine wiederzuwählende
 Person mitzuteilen.
 6
 Dem Büro ist nebst Bericht und Antrag bei erstmals Kandidierenden auch der
-Lebenslauf zur Verfügung zu stellen. Für Wiederzuwählende genügt in der Regel der
-Wiederwahlantrag.
+Lebenslauf zur Verfügung zu stellen. Für Wiederzuwählende genügt in der Regel
+der Wiederwahlantrag.
 7
 Das Büro prüft die Wahlvorschläge der Antragstellenden. Es kann weitere Auskünfte von den Antragstellenden verlangen.
 Ziff. 3 Öffentliche Ausschreibung
 1
-Im Rahmen der Gesamterneuerungswahlen werden nur diejenigen Stellen/Funktionen öffentlich ausgeschrieben, die neu zu besetzen sind. Es gelten dabei die Bestim mungen und Ausnahmen gemäss Ziff. 6 dieser Richtlinien.
+Im Rahmen der Gesamterneuerungswahlen werden nur diejenigen Stellen/Funktionen öffentlich ausgeschrieben, die neu zu besetzen sind. Es gelten dabei die Bestimmungen und Ausnahmen gemäss Ziff. 6 dieser Richtlinien.
 Ziff. 4 Abschluss der Wahlvorbereitung
 1
 Nach Abschluss des Wahlvorbereitungsverfahrens leitet das Büro die Wahlvorschläge (samt Lebensläufen bei erstmals Kandidierenden) an den Grossen Rat weiter. Es kann zu den Wahlvorschlägen Stellung nehmen und dem Ratsplenum eine
-Wahlempfehlung abgeben. Es sorgt dafür, dass die Wählbarkeitsvoraussetzungen bekannt sind.
+Wahlempfehlung abgeben. Es sorgt dafür, dass die Wählbarkeitsvoraussetzungen
+bekannt sind.
 2
 Die Fraktionen entscheiden darüber, welche Kandidierenden sie zu einem Vorstellungsgespräch einladen wollen. In der Regel finden Vorstellungsgespräche bei der
 erstmaligen Wahl einer Person statt. Die Fraktionen können ausnahmsweise auch
@@ -86,10 +86,9 @@ Büros.
 Ziff. 5 Rücktritte
 1
 Rücktritte sind schriftlich an die Anstellungsbehörde und an den Parlamentsdienst
-zu richten. Der Parlamentsdienst leitet das Rücktrittsschreiben umgehend an das
-Büro sowie bei Richterwahlen an die Kommission für Justiz weiter.
-1)
-2)
+zu richten. Der Parlamentsdienst leitet das Rücktrittsschreiben umgehend an das Büro sowie bei Richterwahlen an die Kommission für Justiz weiter.
+4)
+5)
 
 2
 
@@ -107,39 +106,36 @@ Voraus über die Gründe dafür und über das verlangte Anforderungsprofil zu in
 Bei Vakanzen im Erziehungsrat und im Kuratorium verzichtet das Büro in der Regel auf eine öffentliche Ausschreibung.
 Ziff. 7 Wahlvorbereitung
 1
-Die Kommission für Justiz bereitet Ersatzwahlen für Gerichtsbehörden 1) gemäss
-deren Reglement Richterwahlen 2) zuhanden des Büros vor und erstattet Bericht mit
+Die Kommission für Justiz bereitet Ersatzwahlen für Gerichtsbehörden 6) gemäss
+deren Reglement Richterwahlen 7) zuhanden des Büros vor und erstattet Bericht mit
 Antrag und Wahlvorschlag oder Wahlvorschlägen.
 2
-Erfolgt die Ersatzwahl auf Antrag des Regierungsrats 3) beziehungsweise – im Falle
-des Erziehungsrats – der Kantonalkonferenz 4), unterbreitet er beziehungsweise sie
+Erfolgt die Ersatzwahl auf Antrag des Regierungsrats 8) beziehungsweise – im Falle
+des Erziehungsrats – der Kantonalkonferenz 9), unterbreitet er beziehungsweise sie
 dem Büro Bericht und Antrag samt Wahlvorschlag oder Wahlvorschlägen.
 3
-Für die Ersatzwahl von Mitgliedern des Kuratoriums 5) und der weiteren Mitglieder
-des Erziehungsrats lädt das Büro die Fraktionen ein, ihm innerhalb einer festgelegten Frist Wahlvorschläge zu unterbreiten. Das Kuratorium ist ebenfalls berechtigt,
-dem Büro Wahlvorschläge für Kuratoriumsmitglieder vorzulegen.
+Für die Ersatzwahl von Mitgliedern des Kuratoriums 10) und der weiteren Mitglieder des Erziehungsrats lädt das Büro die Fraktionen ein, ihm innerhalb einer festgelegten Frist Wahlvorschläge zu unterbreiten. Das Kuratorium ist ebenfalls berechtigt, dem Büro Wahlvorschläge für Kuratoriumsmitglieder vorzulegen.
 4
 Das Büro prüft die Wahlvorschläge der Antragstellenden. Es kann weitere Auskünfte von den Antragstellenden verlangen.
 Ziff. 8 Abschluss der Wahlvorbereitung
 1
-Nach Abschluss des Wahlvorbereitungsverfahrens leitet das Büro die Wahlvorschläge (samt Lebensläufen) an den Grossen Rat weiter. Es kann zu den Wahlvorschlägen Stellung nehmen und dem Ratsplenum eine Wahlempfehlung abgeben. Es
+Nach Abschluss des Wahlvorbereitungsverfahrens leitet das Büro die Wahlvorschläge (samt Lebensläufen) an den Grossen Rat weiter. Es kann zu den Wahlvor schlägen Stellung nehmen und dem Ratsplenum eine Wahlempfehlung abgeben. Es
 sorgt dafür, dass die Wählbarkeitsvoraussetzungen bekannt sind.
 2
 Die Fraktionen entscheiden darüber, welche Kandidierenden sie zu einem Vorstellungsgespräch einladen wollen. Der Parlamentsdienst koordiniert den zeitlichen Ablauf der Vorstellungsgespräche gemäss den Vorgaben des Büros.
 
-1)
-2)
-
-3)
-4)
-5)
+6)
 
 gemäss Anhang 1 Ziffer 1.1.1 Gerichtsbehörden
 Reglement Richterwahlen der Kommission für Justiz, Fassung vom 10. November 2017
 (Kenntnisgabe an GR/Versand: 01.12.2017)
+8)
 gemäss Anhang 1 Ziffern 1.1.2 Strafverfolgungsbehörden und 1.1.5 Bankrat
+9)
 gemäss Anhang 1 Ziffer 1.1.3 Erziehungsrat
+10)
 gemäss Anhang 1 Ziffer 1.1.4 Kuratorium
+7)
 
 3
 
@@ -166,15 +162,14 @@ Kandidaten gestrichen worden, gilt der Wahlzettel als leer eingelegt.
 Bei Gesamterneuerungswahlen werden in der Regel Wahlzettel in Form von vorgedruckten Listen vorbereitet. Bei wieder zu Wählenden wird zum Namen der Zusatz
 "bisher", bei neu zu Wählenden der Zusatz "neu" angebracht.
 3
-Gültig ist ein Wahlzettel, wenn die Wählbarkeitsvoraussetzungen gemäss den gesetzlichen Erfordernissen und die formellen Voraussetzungen erfüllt sind. Wahlzettel
-mit Listen sind gültig, wenn mindestens eine Linie gültig ausgefüllt wurde.
+Gültig ist ein Wahlzettel, wenn die Wählbarkeitsvoraussetzungen gemäss den gesetzlichen Erfordernissen und die formellen Voraussetzungen erfüllt sind. Wahlzettel mit Listen sind gültig, wenn mindestens eine Linie gültig ausgefüllt wurde.
 4
 Die Anzahl der leeren und der ungültigen Wahlzettel ist zu erheben und wird dem
 Rat zusammen mit der Anzahl der eingegangenen Wahlzettel bekannt gegeben.
 Ziff. 12 Wahlbüro
 1
-Das Ratspräsidium achtet auf eine ausgewogene Zusammensetzung des Wahlbüros,
-wobei jede Fraktion mindestens mit einem Mitglied vertreten sein muss. Das Präsidium wird abwechselnd unter den Fraktionen zugewiesen.
+Das Ratspräsidium achtet auf eine ausgewogene Zusammensetzung des Wahlbüros, wobei jede Fraktion in der Regel mit einem Mitglied vertreten sein muss. Das
+Präsidium wird abwechselnd unter den Fraktionen zugewiesen. *
 2
 Für jedes Wahlbüromitglied wird für den Verhinderungsfall ein Ersatzmitglied bestimmt.
 3
@@ -200,7 +195,7 @@ Abs. 4 GVG das Erfordernis des absoluten Mehrs, selbst wenn weitere Personen
 Stimmen erhalten sollten.
 Ziff. 14 Austeilen und Einziehen der Wahlzettel sowie Weitergabe an das Wahlbüro
 1
-Der Parlamentsdienst teilt die Wahlzettel persönlich an jedes Ratsmitglied an des sen Platz aus. Die Ratspräsidentin beziehungsweise der Ratspräsident lässt den Ratsmitgliedern genügend Zeit zum Ausfüllen der Wahlzettel und gibt anschliessend die
+Der Parlamentsdienst teilt die Wahlzettel persönlich an jedes Ratsmitglied an dessen Platz aus. Die Ratspräsidentin beziehungsweise der Ratspräsident lässt den Ratsmitgliedern genügend Zeit zum Ausfüllen der Wahlzettel und gibt anschliessend die
 Anweisung zum Einziehen der Wahlzettel. Die Wahlzettel dürfen vom Ratsmitglied
 nur persönlich in die Wahlurne eingelegt werden.
 2
@@ -212,7 +207,7 @@ Ziff. 15 Durchführung des zweiten Wahlgangs
 1
 In der Regel findet der zweite Wahlgang im Anschluss an die Bekanntgabe des Ergebnisses des ersten Wahlgangs im Verlaufe desselben Sitzungstags statt.
 2
-Der Rat kann auf Antrag des Büros oder auf Antrag aus dem Ratsplenum aus wichtigen Gründen die Verschiebung des zweiten Wahlgangs auf einen späteren Zeit punkt beschliessen.
+Der Rat kann auf Antrag des Büros oder auf Antrag aus dem Ratsplenum aus wichtigen Gründen die Verschiebung des zweiten Wahlgangs auf einen späteren Zeitpunkt beschliessen.
 Ziff. 16 Inkraftsetzung und Änderung
 1
 Die vorliegenden Richtlinien gelten ab 01. Mai 2018. Sie sind dem Grossen Rat zur
@@ -231,12 +226,61 @@ OMMERLI
 5
 
 152.211
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+01.05.2018
+14.09.2021
+
+6
+
+Inkrafttreten
+01.05.2018
+01.11.2021
+
+Element
+Erlass
+Ziff. 12 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+
+AGS Fundstelle
+2018/4-17
+2021/12-27
+
+152.211
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Ziff. 12 Abs. 1
+
+Beschluss
+01.05.2018
+14.09.2021
+
+Inkrafttreten
+01.05.2018
+01.11.2021
+
+Änderung
+Erstfassung
+geändert
+
+AGS Fundstelle
+2018/4-17
+2021/12-27
+
+7
+
+152.211
+
 GROSSER RAT
 Büro
 
-1
-
-Anhang 1 (Stand 1. Mai 2018)
+Anhang 1 1 (Stand 1. November 2021)
 
 Richtlinien des Büros des Grossen Rats zur Vorbereitung und Durchführung der
 durch den Grossen Rat vorzunehmenden Wahlen (gemäss § 6 Abs. 1 lit. t der Geschäftsordnung des Grossen Rats)
@@ -260,13 +304,10 @@ Inhaltsverzeichnis
 
 1. Rechtliche Grundlagen
 1.1 Wahlzuständigkeit des Grossen Rats
-Der Grosse Rat wählt gemäss § 82 Abs. 1 lit. h der Kantonsverfassung und gemäss § 40 des Ge2
-schäftsverkehrsgesetzes (GVG ) die folgenden Behörden beziehungsweise Mitarbeitenden des
+Der Grosse Rat wählt gemäss § 82 Abs. 1 lit. h der Kantonsverfassung und gemäss § 40 des Geschäftsverkehrsgesetzes (GVG 2) die folgenden Behörden beziehungsweise Mitarbeitenden des
 Kantons:
 1.1.1 Gerichtsbehörden
-3
-
-gestützt auf § 14 Abs. 2 des Gerichtsorganisationsgesetzes (GOG )
+gestützt auf § 14 Abs. 2 des Gerichtsorganisationsgesetzes (GOG 3)
 −
 
 die Präsidentin oder den Präsidenten sowie die Richterinnen und Richter des Justizgerichts
@@ -296,9 +337,8 @@ die Präsidentin oder den Präsidenten sowie die Richterinnen und Richter des Ha
 −
 
 die Abteilungspräsidentinnen und Abteilungspräsidenten sowie die nebenamtlichen Richterinnen und Richter des Spezialverwaltungsgerichts
-3
 
-gestützt auf § 49 Abs. 3 des Gerichtsorganisationsgesetzes (GOG )
+gestützt auf § 49 Abs. 3 des Gerichtsorganisationsgesetzes (GOG 3)
 −
 
 die ausserordentlichen Bezirksgerichtspräsidentinnen oder Bezirksgerichtspräsidenten für
@@ -307,7 +347,7 @@ die langfristige befristete Stellvertretung
 2
 
 Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung
-(Geschäftsverkehrsgesetz, GVG) vom 19. Juni 1990 (Stand 01.05.2018), SAR 152.200.
+(Geschäftsverkehrsgesetz, GVG) vom 19. Juni 1990, SAR 152.200.
 3
 Gerichtsorganisationsgesetz (GOG) vom 6. Dezember 2011, SAR 155.200.
 
@@ -315,12 +355,10 @@ Gerichtsorganisationsgesetz (GOG) vom 6. Dezember 2011, SAR 155.200.
 
 1.1.2 Strafverfolgungsbehörden
 gestützt auf § 4 Abs. 2, § 5 Abs. 3, § 6 Abs. 2 und 3 des Einführungsgesetzes zur Schweizerischen
-4
-Strafprozessordnung (EG StPO )
+Strafprozessordnung (EG StPO 4)
 −
 
-die Leitung der Oberstaatsanwaltschaft sowie die weiteren Oberstaatsanwältinnen und
-Oberstaatsanwälte auf Antrag des Regierungsrats
+die Leitung der Oberstaatsanwaltschaft sowie die weiteren Oberstaatsanwältinnen und Oberstaatsanwälte auf Antrag des Regierungsrats
 
 −
 
@@ -337,16 +375,13 @@ Bei Bedarf, d.h. im Falle von gemeinsamen Leitungen von mehreren Staatsanwaltsch
 der Bezirke: die Stellvertreterinnen beziehungsweise Stellvertreter der leitenden Staatsanwältinnen oder leitenden Staatsanwälte für die Staatsanwaltschaften für die Bezirke auf Antrag des Regierungsrats
 
 gestützt auf § 4 Abs. 2 Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
-5
-(EG JStPO )
+(EG JStPO 5)
 −
 
 die leitende Jugendanwältin oder den leitenden Jugendanwalt auf Antrag des Regierungsrats
 
 1.1.3 Erziehungsrat
-6
-
-gestützt auf § 79 des Schulgesetzes (SchulG )
+gestützt auf § 79 des Schulgesetzes (SchulG 6)
 −
 
 vier Mitglieder auf Vorschlag der Kantonalkonferenz
@@ -356,24 +391,20 @@ vier Mitglieder auf Vorschlag der Kantonalkonferenz
 weitere (sechs) Mitglieder
 
 1.1.4 Kuratorium
-7
-
-gestützt auf § 15 Abs. 3 Kulturgesetz (KG )
+gestützt auf § 15 Abs. 3 Kulturgesetz (KG 7)
 −
 
 sechs Mitglieder des Kuratoriums
 (Der Regierungsrat wählt anschliessend die übrigen fünf Mitglieder und bestimmt die Präsidentin oder den Präsidenten.)
 
 1.1.5 Bankrat
-8
-
-gestützt auf § 7 des Gesetzes über die Aargauische Kantonalbank (AKBG )
+gestützt auf § 7 des Gesetzes über die Aargauische Kantonalbank (AKBG 8)
 −
 
 die Mitglieder sowie die Präsidentin oder den Präsidenten des Bankrats auf Antrag des Regierungsrats (sieben bis neun Mitglieder)
 
 1.1.6 Wahl der ratsinternen Funktionen
-Der Grosse Rat wählt jährlich das Grossratspräsidium gemäss § 11 Abs. 2 GVG.
+Der Grosse Rat wählt jährlich das Grossratspräsidium gemäss § 9a GVG.
 Die Wahl der Kommissionen und der Aargauer Mitglieder von interparlamentarischen Kommissionen
 und Gremien obliegt gemäss § 6 Abs. 1 lit. b, c und s sowie § 8 der Geschäftsordnung dem Büro des
 Grossen Rats. Der Grosse Rat kann die Wahl einzelner Kommissionsmitglieder an sich ziehen. In
@@ -398,92 +429,68 @@ Zu den Wählbarkeitsvoraussetzungen wird auf die einschlägigen gesetzlichen Bes
 1.3 Wahlorganisation und Abläufe
 Der Ablauf der Wahlen richtet sich nach § 40 Abs. 1 und § 40a GVG sowie den §§ 60 – 65 der GO.
 § 40 GVG, Wahlen und Amtsdauer
-1
+1 Der Grosse Rat führt die ihm durch die Verfassung und andere Erlasse übertragenen Wahlen
 
-Der Grosse Rat führt die ihm durch die Verfassung und andere Erlasse übertragenen Wahlen
 durch. Diese sind unter Vorbehalt der in der Geschäftsordnung festgelegten Voraussetzungen geheim vorzunehmen.
 § 40a GVG, Wahlverfahren
-1
+1 Im ersten Wahlgang ist gewählt, wer von der absoluten Mehrheit der am Wahlgang teilnehmenden
 
-Im ersten Wahlgang ist gewählt, wer von der absoluten Mehrheit der am Wahlgang teilnehmenden
 Ratsmitglieder Stimmen erhält. Erreichen mehr Kandidaten, als zu wählen sind, die absolute Mehrheit, sind diejenigen mit der höchsten Stimmenzahl gewählt.
-2
+2 Erreicht im ersten Wahlgang kein Kandidat die absolute Mehrheit oder erreichen weniger Kandida-
 
-Erreicht im ersten Wahlgang kein Kandidat die absolute Mehrheit oder erreichen weniger Kandidaten, als zu wählen sind, die absolute Mehrheit, ist ein zweiter Wahlgang durchzuführen.
+ten, als zu wählen sind, die absolute Mehrheit, ist ein zweiter Wahlgang durchzuführen.
+3 Treten zum zweiten Wahlgang mehr Kandidaten an, als noch zu wählen sind, entscheidet das rela-
 
-3
+tive Mehr.
+4 Treten zum zweiten Wahlgang weniger oder gleich viele Kandidaten an, als noch zu wählen sind,
 
-Treten zum zweiten Wahlgang mehr Kandidaten an, als noch zu wählen sind, entscheidet das relative Mehr.
-4
-
-Treten zum zweiten Wahlgang weniger oder gleich viele Kandidaten an, als noch zu wählen sind,
 ist gewählt, wer von der absoluten Mehrheit der am Wahlgang teilnehmenden Ratsmitglieder Stimmen erhält.
-5
-
-Es findet kein weiterer Wahlgang statt.
+5 Es findet kein weiterer Wahlgang statt.
 
 § 20 GO (Auszug), Kommission für Justiz (Zuständigkeiten)
-1
-
-…
+1 …
 
 4. Prüfung der fachlichen und persönlichen Eignung von Kandidierenden für die durch den Grossen
 Rat gemäss GOG vorzunehmenden Wahlen zuhanden des Büros des Grossen Rates.
 § 60 GO, Stimmzettel
-1
+1 Der Parlamentsdienst verteilt für jeden Wahlgang die Stimmzettel und sammelt sie wieder ein.
+2 Er stellt fest, wie viele Stimmzettel ausgeteilt wurden. Der Präsident teilt diese Zahl dem Rat mit.
 
-Der Parlamentsdienst verteilt für jeden Wahlgang die Stimmzettel und sammelt sie wieder ein.
-
-2
-
-Er stellt fest, wie viele Stimmzettel ausgeteilt wurden. Der Präsident teilt diese Zahl dem Rat mit.
 Nach dieser Mitteilung dürfen keine weiteren Stimmzettel ausgeteilt werden.
-3
+3 Jedes Ratsmitglied hat den von ihm selbst ausgefüllten offiziellen Stimmzettel persönlich abzuge-
 
-Jedes Ratsmitglied hat den von ihm selbst ausgefüllten offiziellen Stimmzettel persönlich abzugeben.
-4
+ben.
+4 Übersteigt die Zahl der eingegangenen die der ausgeteilten Stimmzettel, wird der Wahlgang als
 
-Übersteigt die Zahl der eingegangenen die der ausgeteilten Stimmzettel, wird der Wahlgang als
 nichtig erklärt und ist zu wiederholen.
 § 61 GO, Kandidatenliste
-1
+1 Werden für die gleiche Wahl mehrere Kandidaten vorgeschlagen, sind die Nominationen den Rats-
 
-Werden für die gleiche Wahl mehrere Kandidaten vorgeschlagen, sind die Nominationen den
-Ratsmitgliedern auf einem separaten Blatt bekannt zu geben.
+mitgliedern auf einem separaten Blatt bekannt zu geben.
 
 4 von 5
 
 § 62 GO, Mehrere Wahlen
-1
+1 Sind gleichzeitig verschiedene Wahlen zu treffen, kann der Rat beschliessen, mehrere oder alle
 
-Sind gleichzeitig verschiedene Wahlen zu treffen, kann der Rat beschliessen, mehrere oder alle
 Wahlen in einem Akt vorzunehmen.
 § 62a GO, Stille Wahlen
-1
+1 Der Grosse Rat kann stille Wahlen beschliessen, wenn die Anzahl der Kandidaten die Anzahl der
 
-Der Grosse Rat kann stille Wahlen beschliessen, wenn die Anzahl der Kandidaten die Anzahl der
 zu besetzenden Funktionen nicht übersteigt.
-2
+2 Verlangt ein Ratsmitglied die Durchführung von Wahlen mit Wahlzetteln, sind stille Wahlen nicht
 
-Verlangt ein Ratsmitglied die Durchführung von Wahlen mit Wahlzetteln, sind stille Wahlen nicht
 zulässig.
 § 63 GO, Wahlbüro
-1
-
-Der Präsident gibt den Ratsmitgliedern das vom Präsidium bestellte Wahlbüro bekannt.
+1 Der Präsident gibt den Ratsmitgliedern das vom Präsidium bestellte Wahlbüro bekannt.
 
 § 64 GO, Stimmengleichheit
-1
+1 Bei Stimmengleichheit wird die Wahl für die stimmengleichen Kandidaten wiederholt. Sind die Stim-
 
-Bei Stimmengleichheit wird die Wahl für die stimmengleichen Kandidaten wiederholt. Sind die
-Stimmenzahlen auch in der Wiederholung gleich, entscheidet das Los.
-2
-
-Der Ratspräsident nimmt an den Wahlen teil. Er zieht nötigenfalls das Los.
+menzahlen auch in der Wiederholung gleich, entscheidet das Los.
+2 Der Ratspräsident nimmt an den Wahlen teil. Er zieht nötigenfalls das Los.
 
 § 65 GO, Eröffnung
-1
-
-Das vom Wahlbüro festgestellte Ergebnis wird dem Rat durch den Präsidenten eröffnet.
+1 Das vom Wahlbüro festgestellte Ergebnis wird dem Rat durch den Präsidenten eröffnet.
 
 5 von 5
