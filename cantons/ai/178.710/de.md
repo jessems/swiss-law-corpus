@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "178.710"
 title: "Verordnung über die öffentliche Beurkundung"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/4415/de"
+version: "2021-11-01"
+source: "https://www.lexfind.ch/tolv/210010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1248"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die öffentliche
 Beurkundung *
-vom 1. Juni 1951 (Stand 1. Dezember 2014)
+vom 1. Juni 1951 (Stand 1. November 2021)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 12 Abs. 2 des Einführungsgesetzes zum Schweizerischen
 Zivilgesetzbuch (EG ZGB), *
@@ -29,23 +29,19 @@ Art. 1 *
 Urkundspersonen sind:
 
 a)
-b)
+b) *
 c)
 d)
 
 die Grundbuchverwalter1) und ihre Stellvertreter;
-die Leiter der Erbschaftsämter und ihre Stellvertreter;
+die Leiter der für das Erbschaftswesen zuständigen Stellen und ihre
+Stellvertreter;
 der Handelsregisterführer und seine Stellvertreter;
 die von der Standeskommission ermächtigten Personen.
 
 Art. 1a *
 Die Standeskommission ermächtigt auf Antrag einen Rechtsanwalt zur öffentlichen Beurkundung, wenn er in einem kantonalen Anwaltsregister eingetragen ist, das innerrhodische Anwaltspatent besitzt und im Kanton Appenzell I.Rh. Wohnsitz hat.
 1
-
-Die Standeskommission kann auf Antrag einen Rechtsanwalt zur öffentlichen Beurkundung ermächtigen, der das Anwaltspatent eines anderen
-schweizerischen Kantons besitzt und in einem kantonalen Anwaltsregister
-eingetragen ist, sofern er im Kanton Wohnsitz hat und sich über eine hinreichende Befähigung zur Beurkundung ausweist.
-2
 
 1)
 
@@ -57,6 +53,11 @@ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschle
 178.710
 
 Kanton Appenzell Innerrhoden
+
+Die Standeskommission kann auf Antrag einen Rechtsanwalt zur öffentlichen Beurkundung ermächtigen, der das Anwaltspatent eines anderen
+schweizerischen Kantons besitzt und in einem kantonalen Anwaltsregister
+eingetragen ist, sofern er im Kanton Wohnsitz hat und sich über eine hinreichende Befähigung zur Beurkundung ausweist.
+2
 
 Ermächtigte Rechtsanwälte bezeichnen sich im Geschäftsverkehr als „Öffentlicher Notar“.
 3
@@ -74,9 +75,9 @@ werden im Staatskalender aufgeführt.
 2
 
 Art. 1c *
-Der Grundbuchverwalter von Appenzell und der Leiter des Erbschaftsamts
-Appenzell nehmen öffentliche Beurkundungen im inneren Landesteil vor, der
-Grundbuchverwalter von Oberegg und der Leiter des Erbschaftsamts Oberegg im Bezirk Oberegg.
+Der Grundbuchverwalter von Appenzell und der Leiter der für das Erbschaftswesen zuständigen Stelle von Appenzell nehmen öffentliche Beurkundungen im inneren Landesteil vor, der Grundbuchverwalter von Oberegg
+und der Leiter der für das Erbschaftswesen zuständigen Stelle von Oberegg
+im Bezirk Oberegg. *
 1
 
 Die anderen Urkundspersonen dürfen öffentliche Beurkundungen im ganzen Kantonsgebiet vornehmen.
@@ -88,23 +89,25 @@ Art. 1d *
 Für die öffentliche Beurkundung sind zuständig:
 
 a)
-b)
+b) *
+
 c)
-d)
-e)
 
 2
 
 die Grundbuchverwalter und ihre Stellvertreter in sämtlichen zivilrechtlichen Angelegenheiten;
-die Leiter der Erbschaftsämter und ihre Stellvertreter im Ehegüterund Erbrecht, im Vermögensrecht von eingetragenen Partnern, im
-Erwachsenenschutzrecht und für Verpfründungsverträge;
+die Leiter der für das Erbschaftswesen zuständigen Stellen und ihre
+Stellvertreter im Ehegüter- und Erbrecht, im Vermögensrecht von eingetragenen Partnern, im Erwachsenenschutzrecht und für Verpfründungsverträge;
 der Handelsregisterführer und seine Stellvertreter in Handelsregistersachen;
-die ermächtigten Rechtsanwälte in sämtlichen zivilrechtlichen Angelegenheiten, ausser in Grundbuchsachen;
-die Mitarbeitenden der kantonalen Verwaltung in ihrem Tätigkeitsgebiet gemäss Ermächtigungsbeschluss der Standeskommission.
 
 Kanton Appenzell Innerrhoden
+d)
+e)
 
 178.710
+
+die ermächtigten Rechtsanwälte in sämtlichen zivilrechtlichen Angelegenheiten, ausser in Grundbuchsachen;
+die Mitarbeitenden der kantonalen Verwaltung in ihrem Tätigkeitsgebiet gemäss Ermächtigungsbeschluss der Standeskommission.
 
 Art. 1e *
 Für Beglaubigungen, wie die Beglaubigung einer Unterschrift, einer Kopie
@@ -638,6 +641,36 @@ eingefügt
 
 -
 
+25.10.2021
+
+01.11.2021
+
+Art. 1 Abs. 1, b)
+
+geändert
+
+2021-35
+
+25.10.2021
+
+01.11.2021
+
+Art. 1c Abs. 1
+
+geändert
+
+2021-35
+
+25.10.2021
+
+01.11.2021
+
+Art. 1d Abs. 1, b)
+
+geändert
+
+2021-35
+
 9
 
 178.710
@@ -775,6 +808,16 @@ geändert
 
 -
 
+Art. 1 Abs. 1, b)
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
+
 Art. 1a
 
 06.02.2017
@@ -805,6 +848,16 @@ eingefügt
 
 -
 
+Art. 1c Abs. 1
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
+
 Art. 1d
 
 06.02.2017
@@ -814,6 +867,16 @@ Art. 1d
 eingefügt
 
 -
+
+Art. 1d Abs. 1, b)
+
+25.10.2021
+
+01.11.2021
+
+geändert
+
+2021-35
 
 Art. 1e
 
@@ -936,3 +999,9 @@ geändert
 -
 
 10
+
+Kanton Appenzell Innerrhoden
+
+178.710
+
+11
