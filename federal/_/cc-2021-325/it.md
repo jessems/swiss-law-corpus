@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211011/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211011-it-xml-1.xml"
+version: "2021-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211102/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211102-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 11 ottobre 2021)
+del 4 giugno 2021 (Stato 2 novembre 2021) (Stato 2 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -592,12 +592,14 @@ Allegato 5
   Sono riconosciuti i certificati di vaccinazione, di guarigione e di test che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi in uno dei seguenti Paesi:
   - – Albania
   - – Andorra
+  - – Armenia
   - – Isole Färöer
   - – Israele
   - – Macedonia del Nord
   - – Marocco
   - – Monaco
   - – Panama
+  - – Regno Unito
   - – San Marino
   - – Santa Sede (Città del Vaticano)
   - – Turchia
