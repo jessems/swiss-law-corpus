@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211011/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211011-fr-xml-1.xml"
+version: "2021-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211102/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211102-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 11 octobre 2021)
+du 4 juin 2021 (Etat le 2 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -592,12 +592,14 @@ Annexe 5
   Sont reconnus les certificats de vaccination, de guérison ou de test qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par l’un des États suivants:
   - – Albanie
   - – Andorre
+  - – Arménie
   - – Îles Féroé
   - – Israël
   - – Macédoine du Nord
   - – Maroc
   - – Monaco
   - – Panama
+  - – Royaume-Uni
   - – Saint-Marin
   - – Saint-Siège
   - – Turquie
@@ -632,7 +634,7 @@ Annexe 5
 [^26]: Nouvelle teneur selon le ch. IV de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
 [^27]: RS 818.101.24
 [^28]: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Informations pour les professionnels de la santé > Informations techniques sur les tests COVID-19
-[^29]: Introduit par le ch. I de l’O du 30 juin 2021 (Ordonnance COVID-19 certificats), en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^29]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 3 juil. 2021 (RO 2021 410).
 [^30]: Introduit par le ch. IV de l’O du 25 août 2021 (RO 2021 507). Nouvelle teneur selon le ch. III de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 594).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2021, en vigueur depuis le 7 sept. 2021 (RO 2021 522).
 [^32]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 2019/5, JO L 4 du 7.1.2018, p. 24.

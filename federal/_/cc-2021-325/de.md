@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211011/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211011-de-xml-1.xml"
+version: "2021-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211102/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211102-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 11. Oktober 2021)
+vom 4. Juni 2021 (Stand am 2. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -527,7 +527,6 @@ Eine Impfung gilt bei der Kombination von zwei Dosen unterschiedlicher Impfstoff
 - b. Erstimpfung: Spikevax / Zweitimpfung: Comirnaty;
 - c. Erstimpfung: Vaxzevria oder ein Lizenzprodukt dieses Impfstoffs / Zweitimpfung: Spikevax;
 - d. Erstimpfung: Vaxzevria oder ein Lizenzprodukt dieses Impfstoffs / Zweitimpfung: Comirnaty.
-  - [tab]
 
 Anhang 3
 
@@ -593,6 +592,7 @@ Anhang 5
   Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von einem der folgenden Länder ausgestellt wurden:
   - – Albanien
   - – Andorra
+  - – Armenien
   - – Färöer-Inseln
   - – Heiliger Stuhl
   - – Israel
@@ -603,6 +603,7 @@ Anhang 5
   - – San Marino
   - – Türkei
   - – Ukraine
+  - – Vereinigtes Königreich
 - 2.2 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
 
 [^1]: SR 818.102
