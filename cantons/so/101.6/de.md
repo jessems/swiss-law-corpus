@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.6"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-09-29"
-source: "https://www.lexfind.ch/tolv/208943/de"
+version: "2021-11-02"
+source: "https://www.lexfind.ch/tolv/210067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33160"
 format: "pdf"
 ---
@@ -13,14 +13,14 @@ format: "pdf"
 Verordnung über Härtefallmassnahmen
 für Unternehmen im Zusammenhang mit
 Covid-19 (Härtefallverordnung-SO)
-Vom 7. Dezember 2020 (Stand 29. September 2021)
+Vom 7. Dezember 2020 (Stand 2. November 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19Epidemie (Covid-19-Gesetz) vom 25. September 20201), die Verordnung
-über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der
+über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der
 Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November
 20202), Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV) vom
-8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 19854)
+8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 19854)*
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -266,19 +266,24 @@ eingereichte Gesuche werden ohne weitere Begründung abgelehnt.*
 
 1
 
+§ 14bis* Frist zur Gesuchseinreichung für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
+1
+Gesuche für Härtefallmassnahmen für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken können vom 2. November 2021 bis 22. November 2021 eingereicht werden.
+2
+Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt.
 § 15
 Eintretensvoraussetzung
 Auf Gesuche um Gewährung von Härtefallmassnahmen von Unternehmen, welche ihren Sitz gemäss Handelsregistereintrag oder UID-Register
 per 1. Oktober 2020 in einem anderen Kanton haben, wird nicht eingetreten. Im falschen Kanton eingereichte Gesuche werden nicht weitergeleitet.*
 1
 
+5
+
+101.6
 § 16*
 
 …
 
-5
-
-101.6
 § 17
 Datenbekanntgabe
 Die Fachstelle Standortförderung wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen
@@ -318,10 +323,6 @@ Entscheid über die Gewährung von Härtefallmassnahmen
 Die Bewilligung des Gesuchs auf Härtefallmassnahmen erfolgt für
 a)
 Härtefallbeiträge durch Verfügung an das Unternehmen;
-b)
-Bürgschaftszusicherungen durch einfache Mitteilung an das Unternehmen unter Vorbehalt des Abschlusses des Bürgschaftsvertrages
-mit der Bürgschaftsorganisation und des Kreditvertrages mit einem
-Finanzinstitut mit Schweizer Bankenlizenz.
 
 1
 
@@ -332,12 +333,16 @@ Finanzinstitut mit Schweizer Bankenlizenz.
 BGS 124.11.
 
 101.6
+b)
+
+Bürgschaftszusicherungen durch einfache Mitteilung an das Unternehmen unter Vorbehalt des Abschlusses des Bürgschaftsvertrages
+mit der Bürgschaftsorganisation und des Kreditvertrages mit einem
+Finanzinstitut mit Schweizer Bankenlizenz.
+2
 Die Abweisung oder das Nichteintreten erfolgt durch einfache Mitteilung
 an das Unternehmen. Ist ein Unternehmen mit der einfachen Mitteilung
 nicht einverstanden, kann es bei der Fachstelle Standortförderung eine
 anfechtbare Verfügung verlangen.*
-
-2
 
 5bis Missbrauchskontrolle*
 § 19bis* Kontrollinstrumente
@@ -381,20 +386,16 @@ Die Fachstelle Standortförderung kann namens des Departements auf
 Gesuch hin auf die Rückforderung von Leistungen gemäss dieser Verordnung ganz oder teilweise verzichten, wenn ein Unternehmen aufgrund der
 vom Bund angeordneten Massnamen zur Bekämpfung von Covid-19 in
 seiner Zahlungsfähigkeit weiterhin stark beeinträchtigt ist und die Rückzahlung der Leistungen zu einer grossen Härte führen würde.*
-1quater
-Der Verzugszins für Rückforderungen richtet sich nach § 9 des Gebührentarifs (GT) vom 8. März 20161)*
-
-1)
-
-BGS 615.11.
 
 7
 
 101.6
+Der Verzugszins für Rückforderungen richtet sich nach § 9 des Gebührentarifs (GT) vom 8. März 20161)*
 2
 Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
 Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
-19701).
+19702).
+1quater
 
 6. Kantonale Unterstützungsmassnahmen*
 § 20bis* Kantonaler Unterstützungsbeitrag
@@ -408,7 +409,7 @@ kein Rechtsanspruch.
 2021
 1
 Die Gebühren nach § 92 des Wirtschafts- und Arbeitsgesetzes vom 8.
-März 20152), die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen
+März 20153), die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen
 Betriebsbewilligungen gemäss § 9 Absatz 1 WAG erhoben werden, werden
 für das Jahr 2021 vollumfänglich erlassen.
 2
@@ -445,9 +446,11 @@ Rechtsanspruch.*
 
 1)
 2)
+3)
 
 8
 
+BGS 615.11.
 BGS 124.11.
 BGS 940.11.
 
@@ -1102,6 +1105,8 @@ Beschluss
 28.09.2021
 28.09.2021
 28.09.2021
+06.10.2021
+06.10.2021
 
 Inkrafttreten
 29.09.2021
@@ -1121,6 +1126,8 @@ Inkrafttreten
 29.09.2021
 29.09.2021
 29.09.2021
+02.11.2021
+02.11.2021
 
 Element
 § 3 Abs. 2
@@ -1140,6 +1147,8 @@ Titel 5bis
 § 20 Abs. 1ter
 § 20 Abs. 1quater
 § 20octies
+Ingress
+§ 14bis
 
 Änderung
 geändert
@@ -1158,6 +1167,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
@@ -1178,12 +1189,15 @@ GS 2021, 45
 GS 2021, 45
 GS 2021, 45
 GS 2021, 45
+GS 2021, 46
+GS 2021, 46
 
 13
 
 101.6
 * Änderungstabelle - Nach Artikel
 Element
+Ingress
 § 1 Abs. 1
 § 1 Abs. 1
 § 2 Abs. 2
@@ -1204,6 +1218,7 @@ Element
 §4
 
 Beschluss
+06.10.2021
 27.04.2021
 28.09.2021
 24.12.2020
@@ -1224,6 +1239,7 @@ Beschluss
 11.03.2021
 
 Inkrafttreten
+02.11.2021
 01.05.2021
 29.09.2021
 01.01.2021
@@ -1318,7 +1334,6 @@ Inkrafttreten
 § 7 Abs. 1, b)
 § 7 Abs. 1, c)
 § 7bis
-§ 7bis Abs. 2
 
 11.03.2021
 15.12.2020
@@ -1326,7 +1341,6 @@ Inkrafttreten
 11.03.2021
 11.03.2021
 11.03.2021
-28.09.2021
 
 12.03.2021
 01.01.2021
@@ -1334,7 +1348,6 @@ Inkrafttreten
 12.03.2021
 12.03.2021
 12.03.2021
-29.09.2021
 
 14
 
@@ -1346,6 +1359,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1386,10 +1400,10 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2021, 46
 GS 2021, 17
 GS 2021, 45
 GS 2020, 94
@@ -1435,10 +1449,10 @@ GS 2021, 10
 GS 2021, 10
 GS 2021, 10
 GS 2021, 10
-GS 2021, 45
 
 101.6
 Element
+§ 7bis Abs. 2
 § 7a
 § 7a
 §8
@@ -1470,6 +1484,7 @@ Element
 § 13 Abs. 3
 § 14 Abs. 1
 § 14 Abs. 1
+§ 14bis
 § 15 Abs. 1
 § 16
 § 16 Abs. 1
@@ -1491,10 +1506,9 @@ Element
 § 18 Abs. 2
 § 19 Abs. 2
 Titel 5bis
-§ 19bis
-§ 19ter
 
 Beschluss
+28.09.2021
 24.12.2020
 11.03.2021
 11.03.2021
@@ -1519,6 +1533,7 @@ Beschluss
 19.01.2021
 
 Inkrafttreten
+29.09.2021
 01.01.2021
 12.03.2021
 12.03.2021
@@ -1544,6 +1559,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -1567,6 +1583,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2021, 45
 GS 2020, 94
 GS 2021, 10
 GS 2021, 10
@@ -1604,6 +1621,7 @@ GS 2021, 3
 11.03.2021
 19.01.2021
 27.04.2021
+06.10.2021
 11.03.2021
 11.03.2021
 19.01.2021
@@ -1625,8 +1643,6 @@ GS 2021, 3
 25.05.2021
 25.05.2021
 28.09.2021
-28.09.2021
-28.09.2021
 
 16.02.2021
 12.03.2021
@@ -1634,6 +1650,7 @@ GS 2021, 3
 12.03.2021
 20.01.2021
 01.05.2021
+02.11.2021
 12.03.2021
 12.03.2021
 20.01.2021
@@ -1655,8 +1672,6 @@ GS 2021, 3
 01.06.2021
 01.06.2021
 29.09.2021
-29.09.2021
-29.09.2021
 
 geändert
 geändert
@@ -1664,6 +1679,7 @@ eingefügt
 aufgehoben
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -1684,8 +1700,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 GS 2021, 8
@@ -1694,6 +1708,7 @@ GS 2021, 10
 GS 2021, 10
 GS 2021, 3
 GS 2021, 17
+GS 2021, 46
 GS 2021, 10
 GS 2021, 10
 GS 2021, 3
@@ -1714,14 +1729,14 @@ GS 2021, 17
 GS 2021, 45
 GS 2021, 18
 GS 2021, 18
-GS 2021, 45
-GS 2021, 45
 GS 2021, 45
 
 15
 
 101.6
 Element
+§ 19bis
+§ 19ter
 § 20 Abs. 1, b)
 § 20 Abs. 1bis
 § 20 Abs. 1ter
@@ -1742,6 +1757,8 @@ Titel 6.
 16
 
 Beschluss
+28.09.2021
+28.09.2021
 11.03.2021
 28.09.2021
 28.09.2021
@@ -1760,6 +1777,8 @@ Beschluss
 28.09.2021
 
 Inkrafttreten
+29.09.2021
+29.09.2021
 12.03.2021
 29.09.2021
 29.09.2021
@@ -1778,6 +1797,8 @@ Inkrafttreten
 29.09.2021
 
 Änderung
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1796,6 +1817,8 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2021, 45
+GS 2021, 45
 GS 2021, 10
 GS 2021, 45
 GS 2021, 45
