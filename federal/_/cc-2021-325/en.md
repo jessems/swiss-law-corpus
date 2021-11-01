@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2021-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211011/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211011-en-xml-1.xml"
+version: "2021-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211102/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211102-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove <br>COVID-19 Vaccination, COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 11 October 2021)
+of 4 June 2021 (Status as of 2 November 2021)
 
 The Swiss Federal Council,
 
@@ -596,6 +596,7 @@ Annex 5
   Vaccination, recovery and test certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following countries are recognised:
   - – Albania
   - – Andorra
+  - – Armenia
   - – Faroe Islands
   - – Holy See
   - – Israel
@@ -606,6 +607,7 @@ Annex 5
   - – San Marino
   - – Turkey
   - – Ukraine
+  - – United Kingdom
 - 2.2 Vaccination certificates are only recognised if they have been issued for vaccinations with a vaccine that meets the requirements of number 1.2.
 
 [^1]: SR 818.102
