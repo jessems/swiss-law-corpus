@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.6"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-09-29"
-source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5126/show_as_json"
+version: "2021-11-02"
+source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5127/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33160"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid
 
 (Härtefallverordnung-SO)
 
-Vom 07.12.2020 (Stand 29.09.2021)
+Vom 07.12.2020 (Stand 02.11.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020[^1], die Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020[^2], Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^3] und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 1985[^4]
+gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020[^1], die Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020[^2], Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^3] und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 1985[^4]\*
 
 beschliesst:
 
@@ -160,6 +160,12 @@ beschliesst:
 ###### § 14 Frist zur Gesuchseinreichung
 
 <sup>1</sup> Gesuche für Härtefallmassnahmen oder kantonale Unterstützungsmassnahmen können bis spätestens 31. Juli 2021 eingereicht werden. Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt.\*
+
+###### § 14<sup>bis</sup>\* Frist zur Gesuchseinreichung für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
+
+<sup>1</sup> Gesuche für Härtefallmassnahmen für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken können vom 2. November 2021 bis 22. November 2021 eingereicht werden.
+
+<sup>2</sup> Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt.
 
 ###### § 15 Eintretensvoraussetzung
 
@@ -443,12 +449,15 @@ GS 2020, 79
 | 28.09.2021 | 29.09.2021 | § 20 Abs. 1<sup>ter</sup> | eingefügt | GS 2021, 45 |
 | 28.09.2021 | 29.09.2021 | § 20 Abs. 1<sup>quater</sup> | eingefügt | GS 2021, 45 |
 | 28.09.2021 | 29.09.2021 | § 20<sup>octies</sup> | eingefügt | GS 2021, 45 |
+| 06.10.2021 | 02.11.2021 | Ingress | geändert | GS 2021, 46 |
+| 06.10.2021 | 02.11.2021 | § 14<sup>bis</sup> | eingefügt | GS 2021, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.12.2020 | 01.01.2021 | Erstfassung | GS 2020, 79 |
+| Ingress | 06.10.2021 | 02.11.2021 | geändert | GS 2021, 46 |
 | § 1 Abs. 1 | 27.04.2021 | 01.05.2021 | geändert | GS 2021, 17 |
 | § 1 Abs. 1 | 28.09.2021 | 29.09.2021 | geändert | GS 2021, 45 |
 | § 2 Abs. 2 | 24.12.2020 | 01.01.2021 | geändert | GS 2020, 94 |
@@ -524,6 +533,7 @@ GS 2020, 79
 | § 13 Abs. 3 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 14 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 14 Abs. 1 | 27.04.2021 | 01.05.2021 | geändert | GS 2021, 17 |
+| § 14<sup>bis</sup> | 06.10.2021 | 02.11.2021 | eingefügt | GS 2021, 46 |
 | § 15 Abs. 1 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
 | § 16 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 16 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
