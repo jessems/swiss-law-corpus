@@ -4,32 +4,32 @@ sr: "0.672.925.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/705"
 title: "Convenzione del 25 luglio 2014 tra la Confederazione Svizzera e la Repubblica di Cipro per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Prot.)"
 lang: "it"
-version: "2015-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/705/20151015/it/xml/fedlex-data-admin-ch-eli-cc-2015-705-20151015-it-xml-1.xml"
+version: "2021-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/705/20211103/it/xml/fedlex-data-admin-ch-eli-cc-2015-705-20211103-it-xml-2.xml"
 format: "akn"
 ---
 
 0.672.925.81
 
-<sup></sup>RU **2015**4205; FF **2014** 7879
+RU **2015**4205; FF **2014** 7879
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione<br>tra la Confederazione Svizzera e la Repubblica di Cipro per evitare le doppie imposizioni in materia di imposte <br>sul reddito e sul patrimonio
 
-Conclusa il 25 luglio 2014
+Conclusa il 25 luglio 2014<br>Approvata dall’Assemblea federale il 19 giugno 2015[^1]<br>Entrata in vigore mediante scambio di note il 15 ottobre 2015
 
-Approvata dall’Assemblea federale il 19 giugno 2015[^2]
-
-Entrata in vigore mediante scambio di note il 15 ottobre 2015
-
-(Stato 15 ottobre 2015)
+(Stato 3 novembre 2021)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica di Cipro,
 
-desiderosi di concludere una Convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
+desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio;
 
-hanno convenuto quanto segue:
+desiderosi di sviluppare ulteriormente le loro relazioni economiche e di migliorare la cooperazione in materia fiscale;
+
+nell’intento di eliminare la doppia imposizione in materia di imposte sul reddito e sul patrimonio, senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti di Stati terzi),
+
+hanno convenuto quanto segue:*[^2]*
 
 ###### Art. 1 Persone considerate
 
@@ -155,7 +155,9 @@ Nonostante le precedenti disposizioni del presente articolo non si considera che
 
 <sup>3.</sup> Se uno Stato contraente, conformemente al paragrafo 2, procede a un aggiustamento degli utili attribuibili alla stabile organizzazione di un’impresa di uno Stato contraente e impone di conseguenza utili dell’impresa che sono già stati soggetti a imposizione nell’altro Stato, questo altro Stato procede, per quanto necessario al fine di evitare la doppia imposizione di tali utili, al corrispondente aggiustamento dell’imposta riscossa sugli stessi, se approva l’aggiustamento effettuato dal primo Stato; in caso contrario gli Stati contraenti si adoperano per risolvere in via di amichevole composizione la doppia imposizione che ne risulta.
 
-<sup>4.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.
+<sup>4.</sup> Uno Stato contraente non può eseguire una rettifica degli utili attribuibili a una stabile organizzazione di un’impresa di uno Stato contraente decorsi sei anni dalla fine dell’esercizio fiscale in cui gli utili sarebbero stati attribuibili alla stabile organizzazione. Le disposizioni del presente paragrafo non sono applicabili in caso di frode, negligenza grave od omissione volontaria.[^3]
+
+5.[^4] Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.
 
 ###### Art. 8 Traffico internazionale
 
@@ -183,7 +185,9 @@ Se:
 
 e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte diverse da quelle che sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati in conseguenza.
 
-<sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di questo Stato, e tassa in conseguenza, utili sui quali un’impresa dell’altro Stato contraente è stata tassata in questo altro Stato e le autorità competenti degli Stati contraenti si accordano che gli utili così inclusi sono utili o parti di utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede ad un aggiustamento dell’ammontare d’imposta riscosso su questi utili, se condivide che l’aggiustamento effettuato dal primo Stato contraente sia giustificato quanto a principio e ammontare. Per determinare questo aggiustamento occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti si consultano.
+<sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di questo Stato, e tassa di conseguenza, utili sui quali un’impresa dell’altro Stato contraente è stata tassata in questo altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede a una rettifica appropriata dell’ammontare d’imposta prelevato su questi utili. Per determinare questa rettifica occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti si consultano.[^5]
+
+<sup>3.</sup> Uno Stato contraente non può includere negli utili di un’impresa, e tassare di conseguenza, utili che sarebbero stati conseguiti da detta impresa ma che non lo sono stati a motivo delle condizioni indicate nel paragrafo 1 decorsi sei anni dalla fine dell’esercizio fiscale in cui gli utili sarebbero stati conseguiti dall’impresa. Le disposizioni del presente paragrafo non sono applicabili in caso di frode, negligenza grave od omissione volontaria.[^6]
 
 ###### Art. 10 Dividendi
 
@@ -371,7 +375,7 @@ Conformemente alle disposizioni legislative di Cipro sul computo dell’imposta 
 
 ###### Art. 26 Procedura amichevole
 
-<sup>1.</sup> Se ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportino o comporteranno per lei un’imposizione non conforme alle disposizioni della presente Convenzione, una persona può, indipendentemente dai rimedi giuridici previsti dal diritto interno di tali Stati, sottoporre il suo caso all’autorità competente dello Stato contraente di cui è residente o, se il suo caso rientra nell’ambito di applicazione del paragrafo 1 dell’articolo 25, a quella dello Stato contraente di cui ha la cittadinanza. Il caso dovrà essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
+<sup>1.</sup> Se ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alle disposizioni della presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di detti Stati, sottoporre il caso all’autorità competente di uno dei due Stati contraenti.[^7] Il caso dovrà essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
 
 <sup>2.</sup> Se considera il reclamo fondato e non è in grado di giungere autonomamente ad una soluzione soddisfacente, l’autorità competente si adopera per regolare il caso per via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare una tassazione non conforme alla Convenzione.
 
@@ -410,6 +414,10 @@ Nonostante le disposizioni dell’articolo 4, ogni persona fisica che è membro 
 
 <sup>3.</sup> La Convenzione non si applica alle organizzazioni internazionali, ai loro organi o ai loro funzionari, né alle persone che sono membri di una missione diplomatica, di un posto consolare o di una delegazione permanente di uno Stato terzo, quando si trovino sul territorio di uno Stato contraente e non sono trattate come residenti dell’uno o dell’altro Stato contraente in materia di imposte sul reddito o sul patrimonio.
 
+###### Art. 28a[^8] Diritto ai benefici
+
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio, se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
+
 ###### Art. 29 Entrata in vigore
 
 <sup>1.</sup> I due Stati contraenti si notificheranno vicendevolmente per via diplomatica che sono adempiuti i presupposti legali interni necessari all’entrata in vigore della presente Convenzione. La Convenzione entra in vigore il giorno in cui perviene l’ultima di queste notificazioni.
@@ -435,19 +443,22 @@ Fatto a Nicosia, il 25 luglio 2014, in due esemplari in lingua francese, greca e
 | Per il <br>Consiglio federale svizzero: Gabriela Nützi Sulpizio | Per il <br>Governo della Repubblica di Cipro: Harris Georgiades |
 |---|---|
 
-Protocollo
+Art. VI par. 2 e 3 del Prot. del 20 luglio 2020
 
-alla Convenzione tra la Confederazione Svizzera e la Repubblica
+2. Il presente Protocollo entrerà in vigore alla data della ricezione della seconda notifica e le sue disposizioni si applicheranno:
 
-di Cipro per evitare le doppie imposizioni in materia di imposte
+- a) con riferimento alle imposte trattenute alla fonte, sui redditi pagati o accreditati il 1˚ gennaio dell’anno civile successivo all’entrata in vigore del presente Protocollo, o dopo tale data;
+- b) con riferimento alle altre imposte, agli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo all’entrata in vigore del presente Protocollo, o dopo tale data.
 
-sul reddito e sul patrimonio
+3. Nonostante le disposizioni del paragrafo 2 le modifiche previste agli articoli II, III e IV del presente Protocollo saranno applicabili dalla data dell’entrata in vigore del presente Protocollo senza tenere conto del periodo fiscale considerato.
+
+Protocollo<br>alla Convenzione tra la Confederazione Svizzera e la Repubblica <br>di Cipro per evitare le doppie imposizioni in materia di imposte <br>sul reddito e sul patrimonio
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica di Cipro,
 
 all’atto della firma della Convenzione conclusa a Nicosia, il 25 luglio 2014, per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio, hanno convenuto le seguenti disposizioni che formano parte integrante della Convenzione.
 
-1. Clausola contro gli abusia) Le disposizioni della presente Convenzione non si applicano in caso di abuso.b) Nel caso in cui uno degli Stati contraenti intende rifiutare i vantaggi della presente Convenzione di cui alla lettera a) del presente paragrafo, le autorità competenti di questo Stato possono consultare l’autorità competente dell’altro Stato contraente.
+1. …*[^9]*
 
 2. Ad art. 10Resta inteso che la condizione concernente il periodo minimo di cui alla lettera a) del paragrafo 3 dell’articolo 10 è soddisfatta anche se il periodo minimo è adempiuto dopo la data di pagamento del dividendo.
 
@@ -459,5 +470,12 @@ all’atto della firma della Convenzione conclusa a Nicosia, il 25 luglio 2014, 
 
 6. Ad art. 27 a) Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dalla sua procedura fiscale interna prima di richiedere informazioni.b) Resta inteso che le autorità fiscali dello Stato richiedente forniscono le seguenti informazioni alle autorità fiscali dello Stato richiesto quando presentano una richiesta di informazioni secondo l’articolo 27 della Convenzione:(i) l’identità della persona oggetto del controllo o dell’inchiesta;(ii) il periodo oggetto della domanda;(iii) una descrizione delle informazioni ricercate che includa la loro natura e la forma in cui lo Stato richiedente desidera riceverle dallo Stato richiesto;(iv) lo scopo fiscale per cui le informazioni sono state richieste;(v) per quanto noti, il nome e l’indirizzo del detentore presunto delle informazioni richieste.c) Resta inteso che il riferimento a informazioni «verosimilmente rilevanti» ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene la lettera b) preveda importanti requisiti procedurali volti a impedire la «fishing expedition», i numeri (i)–(v) della lettera b) devono essere interpretati in modo da non ostacolare uno scambio effettivo di informazioni.d) Resta inoltre inteso che, sulla base dell’articolo 27 della Convenzione, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.e) Resta inteso che, prima della trasmissione delle informazioni allo Stato richiedente, nel caso di uno scambio di informazioni si applicano nello Stato richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.Fatto a Nicosia, il 25 luglio 2014, in due esemplari in lingua francese, greca e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione fra il testo francese e quello greco, prevarrà il testo inglese.Per il<br>Consiglio federale svizzero:Gabriela Nützi SulpizioPer il <br>Governo della Repubblica di Cipro:Harris Georgiades
 
-[^1]: Dal testo originale francese.
-[^2]: RU 2015 4203
+[^1]: RU 2015 4203
+[^2]: Nuovo testo giusta l’art. I del Prot. del 20 lug. 2020, approvato dall’AF il 18 giu. 2021, in vigore dal 3 nov. 2021 (RU 2021 810, 809; FF 2020 8235).
+[^3]: Introdotto dall’art. II del Prot. del 20 lug. 2020, approvato dall’AF il 18 giu. 2021, in vigore dal 3 nov. 2021 (RU 2021 810, 809; FF 2020 8235).
+[^4]: Originario par. 4.
+[^5]: Nuovo testo giusta l’art. III par. 1 del Prot. del 20 lug. 2020, approvato dall’AF il 18 giu. 2021, in vigore dal 3 nov. 2021 (RU 2021 810, 809; FF 2020 8235).
+[^6]: Introdotto dall’art. III par. 2 del Prot. del 20 lug. 2020, approvato dall’AF il 18 giu. 2021, in vigore dal 3 nov. 2021 (RU 2021 810, 809; FF 2020 8235).
+[^7]: Nuovo testo giusta l’art. IV del Prot. del 20 lug. 2020, approvato dall’AF il 18 giu. 2021, in vigore dal 3 nov. 2021 (RU 2021 810, 809; FF 2020 8235).
+[^8]: Introdotto dall’art. V par. 1 del Prot. del 20 lug. 2020, approvato dall’AF il 18 giu. 2021, in vigore dal 3 nov. 2021 (RU 2021 810, 809; FF 2020 8235).
+[^9]: Abrogato dall’art. V par. 2 del Prot. del 20 lug. 2020, approvato dall’AF il 18 giu. 2021, con effetto dal 3 nov. 2021 (RU 2021 810, 809; FF 2020 8235).
