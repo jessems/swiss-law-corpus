@@ -4,8 +4,8 @@ sr: "0.672.954.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/481"
 title: "Abkommen vom 25. Februar 2011 zwischen der Schweizerischen Eidgenossenschaft und Malta zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (mit Prot.)"
 lang: "de"
-version: "2012-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/481/20120706/de/xml/fedlex-data-admin-ch-eli-cc-2012-481-20120706-de-xml-1.xml"
+version: "2021-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/481/20211103/de/xml/fedlex-data-admin-ch-eli-cc-2012-481-20211103-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,13 +23,17 @@ Von der Bundesversammlung genehmigt am 16. März 2012[^1]
 
 In Kraft getreten durch Notenaustausch am 6. Juli 2012
 
-(Stand am 6. Juli 2012)
+(Stand am 3. November 2021)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung von Malta,
 
 vom Wunsch geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen abzuschliessen,
 
-haben Folgendes vereinbart:
+vom Wunsch geleitet, ihre wirtschaftlichen Beziehungen weiterzuentwickeln und die Zusammenarbeit in steuerlichen Angelegenheiten zu vertiefen,
+
+in der Absicht, in Bezug auf die Steuern vom Einkommen eine Doppelbesteuerung zu beseitigen, ohne Möglichkeiten zur Nichtbesteuerung oder reduzierten Besteuerung durch Steuerhinterziehung oder -umgehung (unter anderem durch missbräuchliche Gestaltungen mit dem Ziel des Erhalts von in diesem Abkommen vorgesehenen Erleichterungen zum mittelbaren Nutzen von in Drittstaaten ansässigen Personen) zu schaffen,
+
+haben Folgendes vereinbart:*[^2]*
 
 ###### Art. 1 Persönlicher Geltungsbereich
 
@@ -67,7 +71,7 @@ Zu den bestehenden Steuern, für die das Abkommen gilt, gehören:
 - c) umfasst der Ausdruck «Person» natürliche Personen, Gesellschaften und alle anderen Personenvereinigungen;
 - d) bedeutet der Ausdruck «Gesellschaft» juristische Personen oder Rechtsträger, die für die Besteuerung wie juristische Personen behandelt werden;
 - e) bedeuten die Ausdrücke «Unternehmen eines Vertragsstaats» und «Unternehmen des anderen Vertragsstaats», je nachdem, ein Unternehmen, das von einer in einem Vertragsstaat ansässigen Person betrieben wird, oder ein Unternehmen, das von einer im anderen Vertragsstaat ansässigen Person betrieben wird;
-- f) bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Schiff[^2] oder Luftfahrzeug, das von einem Unternehmen mit tatsächlicher Geschäftsleitung in einem Vertragsstaat betrieben wird, es sei denn, das Schiff oder Luftfahrzeug wird ausschliesslich zwischen Orten im anderen Vertragsstaat betrieben;
+- f) bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Schiff[^3] oder Luftfahrzeug, das von einem Unternehmen mit tatsächlicher Geschäftsleitung in einem Vertragsstaat betrieben wird, es sei denn, das Schiff oder Luftfahrzeug wird ausschliesslich zwischen Orten im anderen Vertragsstaat betrieben;
 - g) bedeutet der Ausdruck «zuständige Behörde»
   - (i) in Malta: der Finanzminister oder sein bevollmächtigter Vertreter,
   - (ii) in der Schweiz: der Direktor der Eidgenössischen Steuerverwaltung oder sein bevollmächtigter Vertreter;
@@ -150,9 +154,11 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als Betrie
 
 <sup>6.</sup> Bei der Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
 
-<sup>7.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
+<sup>7.</sup> Ein Vertragsstaat darf keine Berichtigung der Gewinne, die einer Betriebsstätte eines Unternehmens eines der Vertragsstaaten zugerechnet werden können, nach Ablauf von fünf Jahren ab dem Ende des Steuerjahres vornehmen, in dem die Gewinne der Betriebsstätte hätten zugerechnet werden können. Dieser Absatz ist nicht anzuwenden im Fall von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung.[^4]
 
-###### Art. 8 Schifffahrt[^3] und Luftfahrt
+<sup>8.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.[^5]
+
+###### Art. 8 Schifffahrt[^6] und Luftfahrt
 
 <sup>1.</sup> Gewinne aus dem Betrieb von Schiffen oder Luftfahrzeugen im internationalen Verkehr können nur in dem Vertragsstaat besteuert werden, in dem das Unternehmen ansässig ist.
 
@@ -160,14 +166,18 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als Betrie
 
 ###### Art. 9 Verbundene Unternehmen
 
-<sup>1.</sup> Wenn
+<sup>1.</sup>
 
-- a) ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des anderen Vertragsstaats beteiligt ist, oder
-- b) dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaats und eines Unternehmens des anderen Vertragsstaats beteiligt sind
+Wenn:
+
+- a) ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des anderen Vertragsstaats beteiligt ist; oder
+- b) dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaats und eines Unternehmens des anderen Vertragsstaats beteiligt sind;
 
 und in diesen Fällen beide Unternehmen in ihren kaufmännischen oder finanziellen Beziehungen an vereinbarte oder auferlegte Bedingungen gebunden sind, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so können die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
 
-<sup>2.</sup> Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat, sofern er darin übereinstimmt, dass die vom erstgenannten Staat vorgenommene Aufrechnung sowohl vom Grundsatz als auch im Ausmass gerechtfertigt ist, eine entsprechende Änderung der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit erforderlich, werden sich die zuständigen Behörden der Vertragsstaaten konsultieren.
+<sup>2.</sup> Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende Änderung der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit erforderlich, konsultieren sich die zuständigen Behörden der Vertragsstaaten.[^7]
+
+<sup>3.</sup> Ein Vertragsstaat darf nach Ablauf von fünf Jahren ab dem Ende des Steuerjahres, in dem ein Unternehmen die Gewinne erzielt hätte, den Gewinnen des Unternehmens keine Gewinne zurechnen und entsprechend besteuern, die das Unternehmen erzielt hätte, aufgrund der in Absatz 1 genannten Bedingungen jedoch nicht erzielt hat. Dieser Absatz ist nicht anzuwenden im Fall von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung.[^8]
 
 ###### Art. 10 Dividenden
 
@@ -321,9 +331,9 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 - Die Schweiz bestimmt die Art der Entlastung nach den schweizerischen Vorschriften über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung und ordnet das Verfahren.
 - c) Eine in der Schweiz ansässige Gesellschaft, die Dividenden von einer in Malta ansässigen Gesellschaft bezieht, geniesst bei der Erhebung der schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, die ihr zustehen würden, wenn die die Dividenden zahlende Gesellschaft in der Schweiz ansässig wäre.
 
-###### Art. 23 Missbrauchsbestimmung
+###### Art. 23[^9] Anspruch auf Vorteile
 
-Ungeachtet der Bestimmungen dieses Abkommens wird keine in diesem Abkommen vorgesehene Verminderung oder Ausnahme von der Besteuerung gewährt, wenn eine rein künstliche Gestaltung vorliegt. Eine Gestaltung gilt nicht als rein künstlich, wenn sie einer wirtschaftlichen Realität entspricht, welche sich insbesondere in einer Geschäfts- oder Managementtätigkeit widerspiegelt. Die Anwendung der Artikel 24 (Nicht-Diskriminierung), 25 (Verständigungsverfahren) und 26 (Informationsaustausch) wird durch diese Bestimmung nicht beeinträchtigt.
+Ungeachtet der übrigen Bestimmungen dieses Abkommens wird ein Vorteil nach diesem Abkommen nicht für bestimmte Einkünfte gewährt, wenn unter Berücksichtigung aller massgeblichen Tatsachen und Umstände die Feststellung gerechtfertigt ist, dass der Erhalt dieses Vorteils einer der Hauptzwecke einer Gestaltung oder Transaktion war, die unmittelbar oder mittelbar zu diesem Vorteil geführt hat, es sei denn, es wird nachgewiesen, dass die Gewährung dieses Vorteils unter diesen Umständen mit dem Ziel und Zweck der einschlägigen Bestimmungen dieses Abkommens im Einklang steht.
 
 ###### Art. 24 Gleichbehandlung
 
@@ -339,7 +349,7 @@ Ungeachtet der Bestimmungen dieses Abkommens wird keine in diesem Abkommen vorge
 
 ###### Art. 25 Verständigungsverfahren
 
-<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats, in dem sie ansässig ist, oder, sofern ihr Fall von Artikel 24 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaats unterbreiten, dessen Staatsangehöriger sie ist. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
+<sup>1.</sup> Ist eine Person der Auffassung, dass die Massnahmen eines oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel den Fall der zuständigen Behörde eines der beiden Vertragsstaaten unterbreiten.[^10] Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
 
 <sup>2.</sup> Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst nicht in der Lage, eine befriedigende Lösung herbeizuführen, so bemüht sie sich, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 
@@ -390,7 +400,7 @@ Die Bestimmungen dieses Abkommens finden Anwendung:
 - b) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Kalenderjahres beginnen;
 - c) hinsichtlich Artikel 26 des Abkommens auf am oder nach dem Tag des Inkrafttretens gestellte Ersuchen um Austausch von Informationen bezüglich Steuerperioden, die am oder nach dem 1. Januar nach dem Inkrafttreten dieses Abkommens beginnen.
 
-<sup>3.</sup> Der Briefwechsel vom 30. März 1987[^4] zwischen der Regierung der Republik Malta und dem Schweizerischen Bundesrat zur Vermeidung der Doppelbesteuerung von Einkünften aus dem Betrieb der Luftfahrt ist nicht mehr anwendbar ab dem Zeitpunkt an welchem dieses Abkommen Anwendung findet.
+<sup>3.</sup> Der Briefwechsel vom 30. März 1987[^11] zwischen der Regierung der Republik Malta und dem Schweizerischen Bundesrat zur Vermeidung der Doppelbesteuerung von Einkünften aus dem Betrieb der Luftfahrt ist nicht mehr anwendbar ab dem Zeitpunkt an welchem dieses Abkommen Anwendung findet.
 
 ###### Art. 29 Kündigung
 
@@ -406,7 +416,16 @@ Geschehen zu Rom am 25. Februar 2011 im Doppel in französischer und englischer 
 | Für den <br>Schweizerischen Bundesrat: Bernardino Regazzoni | Für die <br>Regierung von Malta: Leslie Agius |
 |---|---|
 
-Protokoll
+Art. VI Ziff. 2 und 3 des Prot. vom 16. Juli 2020
+
+2. Das Protokoll tritt am Tag des Eingangs der späteren dieser beiden Notifikationen in Kraft, und seine Bestimmungen finden Anwendung:
+
+- a) hinsichtlich der an der Quelle erhobenen Steuern auf Einkünfte, die am oder nach dem 1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Kalenderjahres gezahlt oder gutgeschrieben werden;
+- b) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden Kalenderjahres beginnen.
+
+3. Ungeachtet der Bestimmungen von Absatz 2 finden die in den Artikeln II und III Absatz 2 dieses Protokolls vorgesehenen Änderungen vom Tag des Inkrafttretens dieses Protokolls an Anwendung ohne Berücksichtigung der Steuerperiode, auf die sich die Sache bezieht.
+
+# Protokoll
 
 Die Schweizerische Eidgenossenschaft <br>und <br>Malta
 
@@ -464,15 +483,15 @@ Geschehen zu Rom am 25. Februar 2011 im Doppel in französischer und englischer 
 | Für den <br>Schweizerischen Bundesrat: Bernardino Regazzoni | Für die <br>Regierung von Malta: Leslie Agius |
 |---|---|
 
-Übersetzung*[^5]*
+Übersetzung*[^12]*
 
-# Verständigungsvereinbarung<sup>[^6]</sup> <br>betreffend die Auslegung von Ziffer 5 Buchstabe b des Protokolls <br>zum Abkommen vom 25. Februar 2011 zwischen der Schweizerischen <br>Eidgenossenschaft und Malta zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen
+# Verständigungsvereinbarung<sup>[^13]</sup> <br>betreffend die Auslegung von Ziffer 5 Buchstabe b des Protokolls <br>zum Abkommen vom 25. Februar 2011 zwischen der Schweizerischen <br>Eidgenossenschaft und Malta zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen
 
 Abgeschlossen am 30. Juni 2012
 
 In Kraft getreten am 6. Juli 2012
 
-Die zuständigen Behörden der Schweizerischen Eidgenossenschaft und Malta haben die folgende Verständigungsvereinbarung abgeschlossen betreffend die Auslegung von Ziffer 5 Buchstabe b des Protokolls (nachfolgend «Protokoll») zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und Malta zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (nachfolgend «Abkommen»), unterzeichnet am 25. Februar 2011[^7] in Rom:
+Die zuständigen Behörden der Schweizerischen Eidgenossenschaft und Malta haben die folgende Verständigungsvereinbarung abgeschlossen betreffend die Auslegung von Ziffer 5 Buchstabe b des Protokolls (nachfolgend «Protokoll») zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und Malta zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (nachfolgend «Abkommen»), unterzeichnet am 25. Februar 2011[^14] in Rom:
 
 Ziffer 5 Buchstabe b des Protokolls legt die Informationen fest, die die zuständige Behörde des ersuchenden Staats der zuständigen Behörde des ersuchten Staats zu übermitteln hat, wenn sie Auskünfte nach Artikel 26 des Abkommens verlangt. Nach dieser Bestimmung muss der ersuchende Staat unter anderem (i) den Namen und die Adresse der in eine Untersuchung oder Überprüfung einbezogenen Person(en) und, sofern verfügbar, weitere Angaben zur Identifikation dieser Person(en) wie Geburtsdatum, Zivilstand oder Steuernummer sowie (v) den Namen und die Adresse des mutmasslichen Inhabers der verlangten Informationen übermitteln. Buchstabe c hält fest, dass Buchstabe b wichtige verfahrenstechnische Anforderungen enthält, die «fishing expeditions» vermeiden sollen, diese Anforderungen aber so auszulegen sind, dass sie einen wirksamen Informationsaustausch nicht behindern.
 
@@ -489,9 +508,16 @@ Mit den Unterschriften von beiden zuständigen Behörden ist diese Verständigun
 |---|---|
 
 [^1]: AS 2012 4107
-[^2]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
-[^3]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt.
-[^4]: AS 1987 777
-[^5]: Übersetzung des englischen Originaltexts.
-[^6]: AS 2012 5787
-[^7]: SR 0.672.954.51
+[^2]: Fassung gemäss Art. I des Prot. vom 16. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 754, 753; BBl 2020 9377).
+[^3]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass vorgenommen.
+[^4]: Eingefügt durch Art. II des Prot. vom 16. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 754, 753; BBl 2020 9377).
+[^5]: Ursprünglich Abs. 7.
+[^6]: Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) formlos berichtigt.
+[^7]: Fassung gemäss Art. III Ziff. 1 des Prot. vom 16. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 754, 753; BBl 2020 9377).
+[^8]: Eingefügt durch Art. III Ziff. 2 des Prot. vom 16. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 754, 753; BBl 2020 9377).
+[^9]: Fassung gemäss Art. IV des Prot. vom 16. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 754, 753; BBl 2020 9377).
+[^10]: Fassung gemäss Art. V des Prot. vom 16. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 754, 753; BBl 2020 9377).
+[^11]: [AS 1987 777]
+[^12]: Übersetzung des englischen Originaltexts.
+[^13]: AS 2012 5787
+[^14]: SR 0.672.954.51
