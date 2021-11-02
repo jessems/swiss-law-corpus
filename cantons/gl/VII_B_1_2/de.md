@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII B/1/2"
 title: "Bauverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/194126/de"
+version: "2021-11-03"
+source: "https://www.lexfind.ch/tolv/243104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6778"
 format: "pdf"
 ---
 
 VII B/1/2
 Bauverordnung
-Vom 23. Februar 2011 (Stand 1. Juli 2018)
+Vom 23. Februar 2011 (Stand 3. November 2021)
 
 Der Landrat,
 gestützt auf das Raumentwicklungs- und Baugesetz vom 2. Mai 2010
@@ -384,7 +384,7 @@ die keine andere Nutzung in Frage kommt sowie Gebiete, deren Nutzung
 noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später
 zugelassen wird. *
 2
-Die Zulässigkeit von Bauten und Anlagen richtet sich nach dem Bundes recht für Bauten und Anlagen ausserhalb der Bauzonen.
+Die Zulässigkeit von Bauten und Anlagen richtet sich nach dem Bundesrecht für Bauten und Anlagen ausserhalb der Bauzonen.
 1
 
 Art. 24
@@ -457,12 +457,12 @@ Zonen für Sport und Extensiverholung
 Zonen für Sport und Extensiverholung bezeichnen Gebiete, in welchen
 Sport-, Freizeit- und Erholungsaktivitäten in der Natur aufgrund einer umfassenden Interessenabwägung zugelassen werden können.
 2
-Der genaue Zweck, der Umfang und die Intensität der Nutzung sind im Zo nenplan bzw. im Baureglement näher zu regeln.
+Der genaue Zweck, der Umfang und die Intensität der Nutzung sind im Zonenplan bzw. im Baureglement näher zu regeln.
 1
 
 2.4. Mehrwertabgabe *
 Art. 30a * Abgabebefreiung
-Beträgt der Mehrwert weniger als 50 000 Franken, wird keine Abgabe erho ben.
+Beträgt der Mehrwert weniger als 30 000 Franken, wird keine Abgabe erhoben. *
 1
 
 2.5. Förderung der Überbauung *
@@ -474,18 +474,18 @@ Die Landumlegung wird vom Gemeinderat angeordnet.
 1
 
 Art. 30c * Neuzuteilung
-Der Umlegungsplan regelt die Neuzuteilung des Landes, die Lastenbereini gung, den Wertausgleich, die Entschädigungen sowie die Kostenverlegung.
+Der Umlegungsplan regelt die Neuzuteilung des Landes, die Lastenbereinigung, den Wertausgleich, die Entschädigungen sowie die Kostenverlegung.
 2
 Dienstbarkeiten, Grundlasten sowie vor- oder angemerkte Rechte und Lasten werden aufgehoben, abgeändert oder neu begründet, soweit es die Neuzuteilung erfordert. Vor- und Nachteile werden in Geld ausgeglichen.
 1
 
 Art. 30d * Wertermittlung
 Erfolgt die Neuzuteilung ganz oder teilweise nach dem Verhältnis der Werte
-und können sich die Beteiligten nicht darüber einigen, sind die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch 1) betreffend Enteignung
+und können sich die Beteiligten nicht darüber einigen, sind die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch2) betreffend Enteignung
 sinngemäss anwendbar.
 1
 
-1)
+2)
 
 8
 
@@ -907,13 +907,11 @@ Art. 68
 
 Gestaltungskommission
 
-Zur Beurteilung von Vorhaben nach Artikel 46 und von besonderen Einordnungsfragen nach Artikel 47 Absatz 1 RBG hat die zuständige Gemeinde
-eine Kommission zu bestellen, welche sich aus fünf bis sieben Fachleuten
-zusammensetzt.
+Zur Beurteilung von Vorhaben nach Artikel 46 und von besonderen Einordnungsfragen nach Artikel 47 Absatz 1 RBG hat die zuständige Gemeinde eine Kommission zu bestellen, welche sich aus fünf bis sieben Fachleuten zusammensetzt.
 2
 Die Kommission unterbreitet ihre Beurteilungen der für das Bewilligungsverfahren zuständigen Gemeindebehörde.
 3
-Für die Beurteilung von Gestaltung und Einordnung im Anwendungsbereich von Artikel 47 Absatz 2 RBG ist die kantonale Natur- und Heimat schutzkommission (KNHK) zuständig. Stellungnahmen der KNHK werden
+Für die Beurteilung von Gestaltung und Einordnung im Anwendungsbereich von Artikel 47 Absatz 2 RBG ist die kantonale Natur- und Heimatschutzkommission (KNHK) zuständig. Stellungnahmen der KNHK werden
 nach Massgabe der Natur- und Heimatschutzgesetzgebung durch die zuständige kantonale Fachstelle eingeholt. *
 1
 
@@ -1046,7 +1044,7 @@ Abbrucharbeiten;
 e.
 provisorische Bauten, soweit sie nicht bewilligungsfrei sind;
 f. *
-……
+…
 2
 Werden dabei Bestimmungen der Brandschutzgesetzgebung tangiert,
 muss das Vorhaben der Brandschutzbehörde vorgelegt werden.
@@ -1076,7 +1074,7 @@ Erneuerungen, Renovationen, die dem normalen Unterhalt dienen
 und gegenüber dem Bestehenden keine nach aussen sichtbare
 Veränderung mit sich bringen, ausser an geschützten oder inventarisierten Kulturobjekten;
 b. *
-……
+…
 c.
 Mauern und geschlossene Einfriedungen, welche eine Höhe von
 1,2 m nicht überschreiten;
@@ -1242,7 +1240,7 @@ Zentrale kantonale Stelle
 Die zentrale kantonale Stelle sorgt für die formelle und materielle Koordination auf Stufe Kanton und mit dem Bund.
 2
 Stellt sie Widersprüche fest, versucht sie, diese im direkten Kontakt mit
-den betroffenen Stellen zu bereinigen. Sofern sich dies als notwendig er weist, lädt sie die entsprechenden Stellen zu einem Einigungsgespräch ein
+den betroffenen Stellen zu bereinigen. Sofern sich dies als notwendig erweist, lädt sie die entsprechenden Stellen zu einem Einigungsgespräch ein
 und sucht nach einer einvernehmlichen Lösung, die allen Vorschriften entspricht.
 1
 
@@ -1317,9 +1315,9 @@ Der Regierungsrat bestimmt das Inkrafttreten.
 22
 
 VII B/1/2
-In Kraft ab 1. Juli 20111)
+In Kraft ab 1. Juli 20113)
 
-1)
+3)
 
 B RR vom 7. Juni 2011
 
@@ -1821,6 +1819,16 @@ eingefügt
 
 SBE 2018 06
 
+03.11.2021
+
+03.11.2021
+
+Art. 30a Abs. 1
+
+geändert
+
+SBE 2021 25
+
 25
 
 VII B/1/2
@@ -1965,6 +1973,16 @@ Art. 30a
 eingefügt
 
 SBE 2018 06
+
+Art. 30a Abs. 1
+
+03.11.2021
+
+03.11.2021
+
+geändert
+
+SBE 2021 25
 
 Titel 2.5.
 
@@ -2196,16 +2214,6 @@ geändert
 
 SBE 2018 06
 
-Art. 73 Abs. 1, e.
-
-28.02.2018
-
-01.07.2018
-
-geändert
-
-SBE 2018 06
-
 26
 
 VII B/1/2
@@ -2218,6 +2226,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 73 Abs. 1, e.
+
+28.02.2018
+
+01.07.2018
+
+geändert
+
+SBE 2018 06
 
 Art. 73 Abs. 1, h.
 
