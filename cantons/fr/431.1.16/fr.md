@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.16"
-title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2021/22"
+title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2022/23"
 lang: "fr"
-version: "2020-11-03"
-source: "https://www.lexfind.ch/tolv/191941/fr"
+version: "2021-11-03"
+source: "https://www.lexfind.ch/tolv/223517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6688"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 431.1.16
 Ordonnance limitant le nombre de places d'études
 en Master of Medicine (MMed) à l'Université de Fribourg
-pour l'année académique 2021/22
-du 03.11.2020 (version entrée en vigueur le 03.11.2020)
+pour l'année académique 2022/23
+du 03.11.2021 (version entrée en vigueur le 03.11.2021)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 19 novembre 1997 sur l'Université (LUni);
+Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
 Le Grand Conseil du canton de Fribourg a approuvé, le 7 septembre 2016, la
 création à l'Université de Fribourg, en collaboration avec l'hôpital fribourgeois, d'un master en médecine humaine orienté vers la médecine de famille.
@@ -26,7 +26,7 @@ inhérentes à la formation clinique. Etant donné que l'on peut s'attendre à c
 que les capacités d'accueil soient dépassées, les critères pour l'attribution des
 places d'études doivent être fixés.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 28 septembre 2020.
+l'Université de Fribourg, en sa séance du 13 septembre 2021.
 Sur la proposition de la Direction de l'instruction publique, de la culture et du
 sport,
 
@@ -36,7 +36,7 @@ Champ d'application
 1
 La présente ordonnance s'applique aux étudiants et étudiantes qui effectuent
 le master en médecine humaine (Master of Medicine – MMed) à l'Université
-de Fribourg à partir du semestre d'automne 2021.
+de Fribourg à partir du semestre d'automne 2022.
 Art. 2
 Nombre de places d'études
 1
@@ -44,9 +44,9 @@ Le nombre de places d'études disponibles est limité à 40.
 
 1
 
-Université, nombre de places d'études en Master of Medicine pour 2021/22 – O
-
 431.1.16
+
+Université, Master of Medicine (MMed) – O
 
 Art. 3
 Attribution des places d'études
@@ -88,9 +88,9 @@ Faculté des sciences et de médecine.
 
 2
 
-Université, nombre de places d'études en Master of Medicine pour 2021/22 – O
-
 431.1.16
+
+Université, Master of Medicine (MMed) – O
 
 Art. 4
 Dispositions réservées
@@ -122,16 +122,15 @@ Les décisions du Rectorat ou de la Commission de recours interne de l'Universit
 
 3
 
-Université, nombre de places d'études en Master of Medicine pour 2021/22 – O
-
 431.1.16
 
+Université, Master of Medicine (MMed) – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-03.11.2020
+03.11.2021
 
 Acte
 
@@ -141,17 +140,17 @@ acte de base
 
 Entrée en
 vigueur
-03.11.2020
+03.11.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-03.11.2020
+03.11.2021
 
 Source (ROF depuis 2002)
 
-2020_142
+2021_134
 
 Tableau des modifications – Par article
 Elément touché
@@ -162,8 +161,8 @@ modification
 acte de base
 
 Adoption
-03.11.2020
+03.11.2021
 
 4
 
-2020_142
+2021_134
