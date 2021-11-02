@@ -4,8 +4,8 @@ sr: "0.672.925.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/705"
 title: "Abkommen vom 25. Juli 2014 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2015-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/705/20151015/de/xml/fedlex-data-admin-ch-eli-cc-2015-705-20151015-de-xml-1.xml"
+version: "2021-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/705/20211103/de/xml/fedlex-data-admin-ch-eli-cc-2015-705-20211103-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,13 +23,17 @@ Von der Bundesversammlung genehmigt am 19. Juni 2015[^1]
 
 In Kraft getreten durch Notenaustausch am 15. Oktober 2015
 
-(Stand am 15. Oktober 2015)
+(Stand am 3. November 2021)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Zypern,
 
 vom Wunsch geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen abzuschliessen,
 
-haben Folgendes vereinbart:
+vom Wunsch geleitet, ihre wirtschaftlichen Beziehungen weiterzuentwickeln und die Zusammenarbeit in steuerlichen Angelegenheiten zu vertiefen,
+
+in der Absicht, in Bezug auf die Steuern vom Einkommen und vom Vermögen eine Doppelbesteuerung zu beseitigen, ohne Möglichkeiten zur Nichtbesteuerung oder reduzierten Besteuerung durch Steuerhinterziehung oder -umgehung (unter anderem durch missbräuchliche Gestaltungen mit dem Ziel des Erhalts von in diesem Abkommen vorgesehenen Erleichterungen zum mittelbaren Nutzen von in Drittstaaten ansässigen Personen) zu schaffen,
+
+haben Folgendes vereinbart:*[^2]*
 
 ###### Art. 1 Persönlicher Geltungsbereich
 
@@ -155,7 +159,9 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als Betrie
 
 <sup>3.</sup> Berichtigt ein Vertragsstaat in Übereinstimmung mit Absatz 2 die Gewinne, die der Betriebsstätte eines Unternehmens eines der Vertragsstaaten zugerechnet werden können, und besteuert er deshalb Gewinne des Unternehmens, die bereits im anderen Staat besteuert wurden, so nimmt der andere Vertragsstaat, soweit dies zur Vermeidung der Doppelbesteuerung dieser Gewinne erforderlich ist, eine entsprechende Berichtigung der auf diesen Gewinnen erhobenen Steuer vor, wenn er der Berichtigung des erstgenannten Staats zustimmt; stimmt der andere Vertragsstaat nicht zu, beseitigen die Vertragsstaaten eine daraus resultierende Doppelbesteuerung durch ein Verständigungsverfahren.
 
-<sup>4.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
+<sup>4.</sup> Ein Vertragsstaat darf keine Berichtigung der Gewinne, die einer Betriebsstätte eines Unternehmens eines der Vertragsstaaten zugerechnet werden können, nach Ablauf von sechs Jahren ab dem Ende des Steuerjahres vornehmen, in dem die Gewinne der Betriebsstätte hätten zugerechnet werden können. Dieser Absatz ist nicht anzuwenden im Fall von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung.[^3]
+
+<sup>5.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.[^4]
 
 ###### Art. 8 Internationaler Verkehr
 
@@ -183,7 +189,9 @@ Wenn:
 
 und in diesen Fällen beide Unternehmen in ihren kaufmännischen oder finanziellen Beziehungen an vereinbarte oder auferlegte Bedingungen gebunden sind, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so können die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
 
-<sup>2.</sup> Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende Änderung der dort von diesen Gewinnen erhobenen Steuer vor, wenn er die vom erstgenannten Staat vorgenommene Aufrechnung sowohl in grundsätzlicher Hinsicht als auch betragsmässig für gerechtfertigt hält. Bei dieser Änderung sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit erforderlich, konsultieren sich die zuständigen Behörden der Vertragsstaaten.
+<sup>2.</sup> Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende Änderung der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit erforderlich, konsultieren sich die zuständigen Behörden der Vertragsstaaten.[^5]
+
+<sup>3.</sup> Ein Vertragsstaat darf nach Ablauf von sechs Jahren ab dem Ende des Steuerjahres, in dem ein Unternehmen die Gewinne erzielt hätte, den Gewinnen des Unternehmens keine Gewinne zurechnen und entsprechend besteuern, die das Unternehmen erzielt hätte, aufgrund der in Absatz 1 genannten Bedingungen jedoch nicht erzielt hat. Dieser Absatz ist nicht anzuwenden im Fall von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung.[^6]
 
 ###### Art. 10 Dividenden
 
@@ -371,7 +379,7 @@ Nach Massgabe der Gesetzgebung Zyperns über die Anrechnung der ausländischen S
 
 ###### Art. 26 Verständigungsverfahren
 
-<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats, in dem sie ansässig ist, oder, sofern ihr Fall von Artikel 25 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaats unterbreiten, dessen Staatsangehörige sie ist. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
+<sup>1.</sup> Ist eine Person der Auffassung, dass die Massnahmen eines oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel den Fall der zuständigen Behörde eines der beiden Vertragsstaaten unterbreiten.[^7]
 
 <sup>2.</sup> Hält die zuständige Behörde die Einwendung für begründet und kann sie nicht selbst eine befriedigende Lösung herbeiführen, so bemüht sie sich, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 
@@ -410,6 +418,10 @@ Ungeachtet des Artikels 4 gilt eine natürliche Person, die Mitglied einer diplo
 
 <sup>3.</sup> Das Abkommen gilt weder für internationale Organisationen, deren Organe oder Beamte noch für Mitglieder einer diplomatischen Mission, einer konsularischen Vertretung oder einer ständigen Vertretung eines Drittstaats, die sich in einem Vertragsstaat aufhalten und in keinem der Vertragsstaaten für die Zwecke der Steuern vom Einkommen oder vom Vermögen als ansässig gelten.
 
+###### Art. 28a[^8] Anspruch auf Vorteile
+
+Ungeachtet der übrigen Bestimmungen dieses Abkommens wird ein Vorteil nach diesem Abkommen nicht für bestimmte Einkünfte oder Vermögenswerte gewährt, wenn unter Berücksichtigung aller massgeblichen Tatsachen und Umstände die Feststellung gerechtfertigt ist, dass der Erhalt dieses Vorteils einer der Hauptzwecke einer Gestaltung oder Transaktion war, die unmittelbar oder mittelbar zu diesem Vorteil geführt hat, es sei denn, es wird nachgewiesen, dass die Gewährung dieses Vorteils unter diesen Umständen mit dem Ziel und Zweck der einschlägigen Bestimmungen dieses Abkommens im Einklang steht.
+
 ###### Art. 29 Inkrafttreten
 
 <sup>1.</sup> Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses Abkommens erfüllt sind. Das Abkommen tritt am Tag des Eingangs der späteren dieser beiden Notifikationen in Kraft.
@@ -435,22 +447,22 @@ Geschehen zu Nikosia, am 25. Juli 2014, im Doppel in französischer, griechische
 | Für den <br>Schweizerischen Bundesrat: Gabriela Nützi Sulpizio | Für die <br>Regierung der Republik Zypern: Harris Georgiades |
 |---|---|
 
-Protokoll
+Art. VI Abs. 2 und 3 des Prot. vom 20. Juli 2020
 
-zum Abkommen zwischen der Schweizerischen Eidgenossenschaft
+2. Das Protokoll tritt am Tag des Eingangs der späteren dieser beiden Notifikationen in Kraft, und seine Bestimmungen finden Anwendung:
 
-und der Republik Zypern zur Vermeidung der Doppelbesteuerung
+- a) hinsichtlich der an der Quelle erhobenen Steuern auf Einkünfte, die am oder nach dem 1. Januar des auf das Inkrafttreten dieses Protokolls folgenden Kalenderjahres gezahlt oder gutgeschrieben werden;
+- b) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden Kalenderjahres beginnen.
 
-auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
+3. Ungeachtet der Bestimmungen von Absatz 2 finden die in den Artikeln II, III und IV dieses Protokolls vorgesehenen Änderungen vom Tag des Inkrafttretens dieses Protokolls an Anwendung ohne Berücksichtigung der Steuerperiode, auf die sich die Sache bezieht.
+
+# Protokoll<br>zum Abkommen zwischen der Schweizerischen Eidgenossenschaft <br>und der Republik Zypern zur Vermeidung der Doppelbesteuerung <br>auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Zypern
 
 haben anlässlich der Unterzeichnung in Nikosia, am 25. Juli 2014, des Abkommens zwischen den beiden Staaten zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen folgende Bestimmungen vereinbart, die einen integrierenden Bestandteil dieses Abkommens bilden.
 
-1. Vermeidung von Missbrauch
-
-- a) Die Bestimmungen dieses Abkommens sind nicht anwendbar auf Fälle von Missbrauch.
-- b) Beabsichtigt einer der Vertragsstaaten, die Vorteile dieses Abkommens nach Buchstabe a dieses Absatzes zu verweigern, so kann seine zuständige Behörde die zuständige Behörde des anderen Vertragsstaates konsultieren.
+1. …*[^9]*
 
 2. Zu Art. 10
 
@@ -499,3 +511,11 @@ Geschehen zu Nikosia, am 25. Juli 2014, im Doppel in französischer, griechische
 |---|---|
 
 [^1]: AS 2015 4203
+[^2]: Eingefügt durch Art. II des Prot. vom 20. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 810, 809; BBl 2020 9405).
+[^3]: Eingefügt durch Art. II des Prot. vom 20. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 810, 809; BBl 2020 9405).
+[^4]: Ursprünglich Abs. 4.
+[^5]: Fassung gemäss Art. III Abs. 1 des Prot. vom 20. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 810, 809; BBl 2020 9405).
+[^6]: Eingefügt durch Art. III Abs. 2 des Prot. vom 20. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 810, 809; BBl 2020 9405).
+[^7]: Fassung gemäss Art. IV des Prot. vom 20. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 810, 809; BBl 2020 9405).
+[^8]: Eingefügt durch Art. V Abs. 1 des Prot. vom 20. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 810, 809; BBl 2020 9405).
+[^9]: Aufgehoben durch Art. V Abs. 2 des Prot. vom 20. Juli 2020, von der BVers genehmigt am 18. Juni 2021 und in Kraft seit 3. Nov. 2021 (AS 2021 810, 809; BBl 2020 9405).
