@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20211001/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20211001-de-xml-1.xml"
+version: "2021-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20211104/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20211104-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. Oktober 2021)
+vom 29. September 1995 (Stand am 4. November 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -469,7 +469,7 @@ Die Versicherung übernimmt die Kosten für folgende prophylaktische Impfungen u
 | k. Impfung gegen <br>Humane Papillomaviren (HPV) | 1. Gemäss Impfplan 2021:a. Basisimpfung der Mädchen zwischen dem vollendeten 11. und dem vollendeten 15. Altersjahr;b. Impfung der Mädchen und Frauen zwischen dem vollendeten 15. und dem vollendeten 27. Altersjahr;c. ergänzende Impfung bei Knaben und Männern zwischen dem vollendeten 11. und dem vollendeten 27. Altersjahr.2. Impfung im Rahmen von kantonalen Impfprogrammen, die folgende Minimalanforderungen erfüllen:a. Die Information der Zielgruppen und von deren Eltern/gesetzlicher Vertretung über die Verfügbarkeit der Impfung und die Empfehlungen des BAG und der EKIF nach Ziffer 1 ist sichergestellt.b. Die Vollständigkeit der Impfung wird angestrebt.c. Die Leistungen und Pflichten der Programmträger, der impfenden Ärzte und Ärztinnen und der <br>Krankenversicherer sind definiert.d. Datenerhebung, Abrechnung, <br>Informations- und Finanzflüsse sind geregelt.3. Auf dieser Leistung wird keine Franchise erhoben. Für die Impfung inklusive Impfstoff wird eine pauschale Vergütung vereinbart.4. Die Kostenübernahme des nonavalenten Impfstoffes ist in Evaluation bis <br>31. Dezember 2022. |
 | l. Hepatitis-A-Impfung | Gemäss Impfplan 2021. Bei folgenden Personen:– bei Patienten und Patientinnen mit einer chronischen Lebererkrankung;– bei Kindern aus Ländern mit mittlerer und hoher Endemizität, die in der Schweiz leben und für einen vorübergehenden Aufenthalt in ihr Herkunftsland zurückkehren;– bei drogeninjizierenden Personen;– bei Männern mit sexuellen Kontakten zu Männern ausserhalb einer stabilen Beziehung. Postexpositionelle Impfung innerhalb von sieben Tagen nach Exposition. Bei beruflicher und reisemedizinischer Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
 | m. Impfung gegen Tollwut | Postexpositionelle Impfung nach Biss durch ein tollwütiges oder tollwutverdächtiges Tier. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
-| n.[^102] Impfung gegen Covid-19 | Während einer Covid-19-Epidemie, bei in erhöhtem Masse gefährdeten Personen. Auf dieser Leistung wird keine Franchise erhoben. Für die Impfung inklusive Impfstoff wird eine pauschale Vergütung vereinbart. |
+| n.[^102] Impfung gegen Covid-19 | 1. Grundimmunisierung während einer Covid-19-Epidemie, bei in erhöhtem Masse gefährdeten Personen. 2. Auffrischimpfung während einer Covid-19-Epidemie, bei in erhöhtem Masse gefährdeten Personen. In Evaluation. Auf den Leistungen nach den Ziffern 1 und 2 wird keine Franchise erhoben. Für die Impfung einschliesslich Impfstoff wird eine pauschale Vergütung vereinbart. |
 
 ###### Art. 12b[^103] Massnahmen zur Prophylaxe von Krankheiten
 
@@ -1446,7 +1446,7 @@ Anhang 4
 [^99]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^100]: Siehe die Epidemienverordnung vom 29. April 2015 (SR 818.101.1).
 [^101]: Aufgehoben durch Ziff. I der V des EDI vom 8. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 392).
-[^102]: Eingefügt durch Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
+[^102]: Eingefügt durch Ziff. I der V des EDI vom 30. Nov. 2020 (AS 2020 6327). Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2021, in Kraft vom 4. Nov. 2021 bis zum 30. Juni 2022 (AS 2021 649).
 [^103]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
 [^104]: Eingefügt durch Ziff. I der V des EDI vom 5. Juni 2009 (AS 2009 2821). Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4393).
 [^105]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
