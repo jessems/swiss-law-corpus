@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210920/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210920-fr-xml-1.xml"
+version: "2021-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20211104/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20211104-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la lutte contre les maladies transmissibles de l’homme
 
 (Ordonnance sur les épidémies, OEp)
 
-du 29 avril 2015 (Etat le 20 septembre 2021)
+du 29 avril 2015 (Etat le 4 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -780,6 +780,12 @@ Le montant visé à l’al. 4 couvre l’ensemble des prestations liées à la v
 
 <sup>7</sup> L’art. 64*b* s’applique par analogie à la procédure de prise en charge des coûts.[^34]
 
+###### Art. 64d[^35] Prise en charge des coûts des vaccinations contre le COVID-19 pour la protection indirecte des personnes vulnérables
+
+<sup>1</sup> La Confédération prend en charge les coûts des vaccinations contre le COVID-19, y compris les vaccinations de rappel, des personnes qui ne sont pas elles-mêmes vulnérables, mais dont la vaccination sert à protéger indirectement les personnes vulnérables.
+
+<sup>2</sup> L’art. 64*c*, al. 3 à 7, s’applique.
+
 ## Section 3 Transport de marchandises
 
 ###### Art. 65
@@ -840,7 +846,7 @@ En cas de risque particulier pour la santé publique, l’autorité cantonale co
 
 <sup>1</sup> Le transport de cadavres de l’étranger en Suisse ou via la Suisse a lieu conformément aux conventions internationales sur le transport des cadavres auxquelles la Suisse a adhéré.
 
-<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^35] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
+<sup>2</sup> Les art. 1 à 11 de l’Arrangement international du 10 février 1937 concernant le transport des corps[^36] sont applicables aux transports de cadavres en provenance de pays avec lesquels la Suisse n’a pas conclu de convention selon l’al. 1. Dans ces cas, le laissez-passer pour cadavre prescrit par l’art. 1 de cet arrangement et établi par l’autorité compétente du pays de départ doit être visé par la représentation diplomatique ou consulaire suisse dans ce pays; il peut également être établi par cette dernière.
 
 ###### Art. 72 Transport de cadavres vers l’étranger
 
@@ -889,7 +895,7 @@ La requête doit être accompagnée des pièces suivantes:
 
 Toute personne qui exerce la charge de médecin cantonal dans le cadre des tâches prévues par la loi sur les épidémies doit disposer:
 
-- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^36], et
+- a. d’un diplôme fédéral ou d’un diplôme étranger reconnu de médecin selon la LPMéd[^37], et
 - b. d’un titre postgrade fédéral, d’un titre postgrade étranger reconnu selon la LPMéd ou d’une formation postgrade équivalente.
 
 ###### Art. 78 Obligations
@@ -1017,7 +1023,7 @@ Le système d’information se compose:
 - a. du système «déclarations»;
 - b. du module «gestion des contacts».
 
-<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^37].
+<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^38].
 
 <sup>3</sup> Le système «déclarations» contient les données relatives aux observations soumises à déclaration.
 
@@ -1067,7 +1073,7 @@ La saisie des données selon l’al. 1 s’effectue uniquement si les conditions
 Les personnes suivantes ont accès au système «déclarations» lorsque cela est nécessaire à l’accomplissement de leurs tâches selon la LEp:
 
 - a. collaborateurs de la division Maladies transmissibles de l’OFSP;
-- a<sup>bis</sup>.[^38] accès en ligne, uniquement pour les déclarations concernant le coronavirus Sars-CoV-2 et uniquement en vue de générer le code d’autorisation: collaborateurs de la ligne d’information visée à l’art. 7, al. 1, let. c, de l’ordonnance du 24 juin 2020 sur le système de traçage de proximité pour le coronavirus Sars-CoV-2[^39];
+- a<sup>bis</sup>.[^39] accès en ligne, uniquement pour les déclarations concernant le coronavirus Sars-CoV-2 et uniquement en vue de générer le code d’autorisation: collaborateurs de la ligne d’information visée à l’art. 7, al. 1, let. c, de l’ordonnance du 24 juin 2020 sur le système de traçage de proximité pour le coronavirus Sars-CoV-2[^40];
 - b. accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux.
 
 <sup>2</sup> Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et effacer des données dans le système «déclarations».
@@ -1096,7 +1102,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 ###### Art. 96 Sécurité des données
 
-La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^40].
+La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^41].
 
 ###### Art. 97 Journalisation
 
@@ -1168,7 +1174,7 @@ Les cantons veillent au respect des dispositions suivantes:
 
 <sup>1</sup> Les autorités d’exécution cantonales et fédérales collaborent dans la mesure de leurs compétences respectives, en particulier dans les domaines suivants: la préparation, l’information, le dépistage et la surveillance des maladies, les mesures visant le transport international de personnes et la coopération internationale.
 
-<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^41].
+<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^42].
 
 ###### Art. 104 Rapports
 
@@ -1207,15 +1213,15 @@ L’OFSP collabore avec les autorités fédérales et cantonales compétentes po
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^42];
-- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^43];
-- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^44];
-- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^45];
-- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^46];
-- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^47];
-- 7. ordonnance du 13 janvier 1999 sur la déclaration[^48];
-- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^49];
-- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^50].
+- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^43];
+- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^44];
+- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^45];
+- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^46];
+- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^47];
+- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^48];
+- 7. ordonnance du 13 janvier 1999 sur la déclaration[^49];
+- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^50];
+- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^51].
 
 ###### Art. 108 Dispositions transitoires
 
@@ -1242,38 +1248,39 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 [^13]: RS 832.10
 [^14]: RS 833.1
 [^15]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 sept. 2021, en vigueur du 1er sept. au 31 déc. 2021 (RO 2021 563).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur du 4 fév. 2021 au 31 déc. 2021 (RO 2021 66).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur du 4 fév. au 31 déc. 2021 (RO 2021 66).
 [^17]: Introduit par l’annexe ch. 2 de l’O du 17 sept. 2021, en vigueur du 20 sept. au 31 déc. 2021 (RO 2021 563).
 [^18]: Consultable sous www.fphch.org/fr/web/fph/vaccination-et-prélèvements-sanguins
 [^19]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021, en vigueur depuis le 1er mars 2021 (RO 2021 156).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 1er juin 2021 (RO 2021 377).
-[^21]: Introduit par le le ch. I de l’O du 23 juin 2021, en vigueur depuis le 1er juin 2021 jusqu’au 31 août 2021 (RO 2021 377).
+[^21]: Introduit par le ch. I de l’O du 23 juin 2021, en vigueur du 1er juin au 31 août 2021 (RO 2021 377).
 [^22]: Introduit par le ch. I de l’O du 27 janv. 2021, en vigueur du 1er fév. au 31 déc. 2021 (RO 2021 53).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur du 1er sept. au 31 déc. 2021 (RO 2021 506).
 [^24]: RS 832.10
-[^25]: Introduit par le le ch. I de l’O du 23 juin 2021, en vigueur depuis le 1er juin 2021 jusqu’au 31 août 2021 (RO 2021 377).
-[^26]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur du 4 janv. 2021 au 31 déc. 2021, al. 7, en vigueur du 4 fév. 2021 au 31 déc. 2021 (RO 2021 66).
+[^25]: Introduit par le ch. I de l’O du 23 juin 2021, en vigueur du 1er juin au 31 août 2021 (RO 2021 377).
+[^26]: Introduit par le ch. I de l’O du 3 fév. 2021, en vigueur du 4 janv. au 31 déc. 2021, al. 7, en vigueur du 4 fév. au 31 déc. 2021 (RO 2021 66).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur du 1er sept. au 31 déc. 2021 (RO 2021 506).
 [^28]: Introduit par l’annexe ch. 2 de l’O du 17 sept. 2021, en vigueur du 20 sept. au 31 déc. 2021 (RO 2021 563).
 [^29]: RS 832.10
 [^30]: RS 833.1
-[^31]: Abrogée par le ch. I de l’O du 23 juin 2021, avec effet au le 1er juin 2021 (RO 2021 377).
+[^31]: Abrogée par le ch. I de l’O du 23 juin 2021, avec effet au 1er juin 2021 (RO 2021 377).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021, en vigueur depuis le 1er mars 2021 (RO 2021 156).
-[^33]: Introduit par le le ch. I de l’O du 23 juin 2021, en vigueur depuis le 1er juin 2021 jusqu’au 31 août 2021 (RO 2021 377).
+[^33]: Introduit par le ch. I de l’O du 23 juin 2021, en vigueur du 1er juin au 31 août 2021 (RO 2021 377).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 1er juin 2021 (RO 2021 377).
-[^35]: RS 0.818.61
-[^36]: RS 811.11
-[^37]: RS 510.911
-[^38]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur du 19 nov. 2020 au 30 juin 2022 (RO 2020 4733).
-[^39]: RS 818.101.25
-[^40]: RS 235.11
-[^41]: RS 0.818.103
-[^42]: [RO 2002 3902]
-[^43]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
-[^44]: [RO 1974 1102; 2003 4837]
-[^45]: [RO 2005 6643]
-[^46]: [RO 2003 4839; 2009 2805]
-[^47]: [RO 1976 2820]
-[^48]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
-[^49]: [RO 1985 1997; 2006 4705 ch. II 83]
-[^50]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
+[^35]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur du 4 nov. au 31 déc. 2021 (RO 2021 648).
+[^36]: RS 0.818.61
+[^37]: RS 811.11
+[^38]: RS 510.911
+[^39]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur du 19 nov. 2020 au 30 juin 2022 (RO 2020 4733).
+[^40]: RS 818.101.25
+[^41]: RS 235.11
+[^42]: RS 0.818.103
+[^43]: [RO 2002 3902]
+[^44]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
+[^45]: [RO 1974 1102; 2003 4837]
+[^46]: [RO 2005 6643]
+[^47]: [RO 2003 4839; 2009 2805]
+[^48]: [RO 1976 2820]
+[^49]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
+[^50]: [RO 1985 1997; 2006 4705 ch. II 83]
+[^51]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
