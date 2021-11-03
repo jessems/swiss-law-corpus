@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20211001-fr-xml-1.xml"
+version: "2021-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20211104/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20211104-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)**[^1]**
 
-du 29 septembre 1995 (Etat le 1<sup>er</sup> octobre 2021)
+du 29 septembre 1995 (Etat le 4 novembre 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -468,7 +468,7 @@ L’assurance prend en charge les coûts des vaccinations prophylactiques suivan
 | k. Vaccination contre les papillomavirus humain (HPV) | 1. Selon le Plan de vaccination 2021:a. vaccination de base des filles à partir de 11 ans jusqu’au jour où elles atteignent l’âge de 15 ans;b. vaccination des filles à partir de 15 ans et des jeunes femmes jusqu’au jour où elles atteignent l’âge de 27 ans; c. vaccination complémentaire pour les garçons à partir de 11 ans et les jeunes hommes jusqu’au jour où ils atteignent l’âge de 27 ans.2. Vaccination dans le cadre de programmes cantonaux de vaccination qui doivent satisfaire aux exigences minimales suivantes:a. l’information des groupes cibles et de leurs parents ou représentants légaux sur la disponibilité des vaccins et les recommandations de l’OFSP et de la CFV visées au ch. 1 est assurée;b. la vaccination complète est visée;c. les prestations et les obligations des responsables du programme, des médecins chargés de la vaccination et des assureurs-maladie sont définies;d. la collecte des données, le décompte, les flux d’information et les flux financiers sont réglés.3. Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris).4. La prise en charge du vaccin nonavalent est en cours d’évaluation jusqu’au 31 décembre 2022. |
 | l. Vaccination contre l’hépatite A | Selon le Plan de vaccination 2021. Pour les personnes suivantes:– pour les patients atteints d’une affection chronique du foie;– pour les enfants en provenance de pays à forte ou moyenne endémie qui vivent en Suisse et retournent dans leur pays d’origine pour un séjour temporaire;– pour les consommateurs de drogue par injection;– pour les hommes ayant des relations sexuelles avec d’autres hommes en dehors d’une relation stable. Vaccination post-expositionnelle dans les sept jours suivant l’exposition. En cas d’indication professionnelle et de recommandation médicale aux voyageurs, la vaccination n’est pas prise en charge par l’assurance. |
 | m. Vaccination contre la rage | Vaccination post-expositionnelle, après une morsure par un animal enragé ou susceptible de l’être. En cas d’indication professionnelle la vaccination n’est pas prise en charge par l’assurance. |
-| n.[^98] Vaccination contre <br>COVID-19 | En cas d’une épidémie COVID-19, <br>pour les personnes particulièrement menacées.<br>Aucune franchise n’est prélevée pour cette prestation. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). |
+| n.[^98] Vaccination contre le COVID-19 | 1. Immunisation de base en cas d’épidémie de COVID-19, pour les personnes particulièrement menacées.2. Vaccination de rappel en cas d’épidémie de COVID-19, pour les personnes particulièrement menacées. En évaluation. Aucune franchise n’est prélevée pour les prestations énumérées aux ch. 1 et 2. Une somme forfaitaire est accordée pour la vaccination (vaccin compris). |
 
 ###### Art. 12b[^99] Mesures visant la prophylaxie de maladies
 
@@ -1373,7 +1373,7 @@ Annexe 4
 [^30]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^31]: Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6327).
 [^32]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref
-[^33]: Nouvelle teneur selon le ch.I de l’O du DFI du 8 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 392).
+[^33]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 392).
 [^34]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^35]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^36]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6083).
@@ -1438,7 +1438,7 @@ Annexe 4
 [^95]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^96]: Voir l’ordonnance du 29 avril 2015 sur les épidémies (RS 818.101.1).
 [^97]: Abrogée par le ch. I de l’O du DFI du 8 juin 2021, avec effet au 1er juil. 2021 (RO 2021 392).
-[^98]: Introduite par le ch. I de l’O du DFI du 30 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6327).
+[^98]: Introduite par le ch. I de l’O du DFI du 30 nov. 2020 (RO 2020 6327). Nouvelle teneur selon le ch. I de l’O du DFI du 3 nov. 2021, en vigueur du 4 nov. 2021 au 30 juin 2022 (RO 2021 649).
 [^99]: Introduit par le ch. I de l’O du DFI du 21 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6839).
 [^100]: Introduite par le ch. I de l’O du DFI du 5 juin 2009 (RO 2009 2821). Nouvelle teneur selon le ch. I de l’O du DFI du 20 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4393).
 [^101]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
@@ -1534,7 +1534,7 @@ Annexe 4
 [^191]: Introduite par le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
 [^192]: RS 812.21
 [^193]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013). Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^194]: RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^194]: RS 812.212.21. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
 [^195]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
 [^196]: Nouvelle teneur selon le ch. I de l’O du DFI du 2 juil. 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 3013).
 [^197]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3088).

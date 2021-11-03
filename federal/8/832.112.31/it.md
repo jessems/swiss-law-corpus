@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20211001/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20211001-it-xml-1.xml"
+version: "2021-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20211104/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20211104-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)**[^1]**
 
-del 29 settembre 1995 (Stato 1° ottobre 2021)
+del 29 settembre 1995 (Stato 4 novembre 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -469,7 +469,7 @@ L’assicurazione assume i costi delle seguenti vaccinazioni profilattiche alle 
 | k. Vaccinazione contro i virus del papilloma umano (HPV) | 1. Secondo il Calendario vaccinale 2021:a. vaccinazione di base delle ragazze dal compimento dell’11° anno di età al compimento del 15° anno di età;b. vaccinazione delle ragazze e delle donne dal compimento del 15° anno di età al compimento del 27° anno di età; c. vaccinazione complementare dei ragazzi e degli uomini dal compimento dell’11° anno di età al compimento del 27° anno di età.2. Vaccinazione nel quadro di programmi cantonali di vaccinazione che devono soddisfare i seguenti requisiti minimi:a. l’informazione ai giovani appartenenti ai gruppi target e ai loro genitori (o rappresentanti legali) in merito alla disponibilità della vaccinazione e alle raccomandazioni dell’UFSP e della CFV secondo il numero 1 è garantita;b. la completezza delle vaccinazioni è ricercata;c. le prestazioni e gli obblighi dei responsabili del programma, dei medici che effettuano le vaccinazioni e degli assicuratori-malattie sono definiti;d. il rilevamento di dati, il conteggio, i flussi delle informazioni e delle finanze sono disciplinati.3. Questa prestazione non è soggetta ad alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene concordato un rimborso forfettario.4. L’assunzione dei costi del vaccino nonavalente è in fase di valutazione fino al 31 dicembre 2022. |
 | l. Vaccinazione contro l’epatite A | Secondo il Calendario vaccinale 2021. Per le seguenti persone:– per pazienti affetti da una malattia cronica del fegato– per bambini provenienti da Paesi con un’endemicità media o elevata che vivono in Svizzera e che ritornano al loro Paese d’origine per un soggiorno temporaneo– per persone che si iniettano droghe– per uomini che hanno contatti sessuali con altri uomini al di fuori di una relazione stabile. Vaccinazione post-esposizione entro sette giorni dall’esposizione. Se effettuata per motivi professionali o di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
 | m. Vaccinazione contro la rabbia | Vaccinazione post-esposizione dopo il morso di un animale affetto, o sospettato di essere affetto, dalla rabbia. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| n.[^96] Vaccinazione contro il COVID-19 | Durante un’epidemia di COVID-19 per le persone esposte a rischio elevato. Questa prestazione non è soggetta a franchigia. Per la vaccinazione, incluso il vaccino, viene concordato un rimborso forfettario. |
+| n.[^96] Vaccinazione contro il COVID-19 | 1. Immunizzazione di base durante un’epidemia di COVID-19 per le persone particolarmente in pericolo.2. Vaccinazione di richiamo durante un’epidemia di COVID-19 per le persone particolarmente in pericolo. In valutazione. Le prestazioni elencate nei numeri 1 e 2 non sono soggette a franchigia. Per la vaccinazione, incluso il vaccino, viene concordato un rimborso forfettario. |
 
 ###### Art. 12b[^97] Misure di profilassi di malattie
 
@@ -1436,7 +1436,7 @@ Allegato 4
 [^93]: Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 [^94]: Vedi l’O del 29 apr. 2015 sulle epidemie (RS 818.101.1).
 [^95]: Abrogata dal n. I dell’O del DFI dell’8 giu. 2021, con effetto dal 1° lug. 2021 (RU 2021 392).
-[^96]: Introdotta dal n. I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^96]: Introdotta dal n. I dellʼO del DFI del 30 nov. 2020 (RU 2020 6327). Nuovo testo giusta il n. I dellʼO del DFI del 3 nov. 2021, in vigore dal 4 nov. 2021 al 30 giu. 2022 (RU 2021 649).
 [^97]: Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
 [^98]: Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n. I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
 [^99]: Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
