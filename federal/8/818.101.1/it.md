@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20210920/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20210920-it-xml-1.xml"
+version: "2021-11-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20211104/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20211104-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 20 settembre 2021)
+del 29 aprile 2015 (Stato 4 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -776,6 +776,12 @@ Con l’importo di cui al capoverso 4 sono indennizzate tutte le prestazioni for
 
 <sup>7</sup> Alla procedura per l’assunzione dei costi si applica per analogia l’articolo 64*b*.[^34]
 
+###### Art. 64d[^35] Assunzione dei costi delle vaccinazioni anti-COVID-19 per la protezione indiretta di persone particolarmente a rischio
+
+<sup>1</sup> La Confederazione assume i costi delle vaccinazioni anti-COVID-19, compresi i richiami, di persone che non sono particolarmente a rischio, ma la cui vaccinazione serve a proteggere indirettamente le persone particolarmente a rischio.
+
+<sup>2</sup> L’articolo 64*c* capoversi 3–7 è applicabile.
+
 ## Sezione 3: Trasporto di merci
 
 ###### Art. 65
@@ -836,7 +842,7 @@ In presenza di un particolare pericolo per la salute pubblica la competente auto
 
 <sup>1</sup> Il trasporto di cadaveri dall’estero in Svizzera o attraverso la Svizzera avviene conformemente alle convenzioni internazionali sul trasporto di cadaveri cui la Svizzera ha aderito.
 
-<sup>2</sup> Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del 10 febbraio 1937[^35] concernente il trasporto dei cadaveri è applicabile ai trasporti dei cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di passo.
+<sup>2</sup> Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del 10 febbraio 1937[^36] concernente il trasporto dei cadaveri è applicabile ai trasporti dei cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di passo.
 
 ###### Art. 72 Trasporto di cadaveri all’estero
 
@@ -883,7 +889,7 @@ Alla domanda devono essere allegati:
 
 Chi funge da medico cantonale secondo la legge sulle epidemie deve possedere:
 
-- a. un diploma federale o estero riconosciuto di medico secondo la LPMed[^36]; e
+- a. un diploma federale o estero riconosciuto di medico secondo la LPMed[^37]; e
 - b. un titolo federale o estero riconosciuto di perfezionamento secondo la LPMed o un perfezionamento equivalente.
 
 ###### Art. 78 Obblighi
@@ -1011,7 +1017,7 @@ Il sistema d’informazione si compone:
 - a. del sistema «dichiarazioni»;
 - b. del modulo «gestione dei contatti».
 
-<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^37] sui sistemi d’informazione militari.
+<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^38] sui sistemi d’informazione militari.
 
 <sup>3</sup> Il sistema «dichiarazioni» contiene i dati sulle osservazioni soggette all’obbligo di dichiarazione.
 
@@ -1063,7 +1069,7 @@ La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti 
 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al sistema «dichiarazioni»:
 
 - a. i collaboratori della divisione Malattie trasmissibili dell’UFSP;
-- a<sup>bis</sup>.[^38] mediante procedura di richiamo, limitatamente alle dichiarazioni concernenti il coronavirus SARS-CoV-2 e al solo scopo di generare il codice di attivazione: i collaboratori della linea telefonica di cui all’articolo 7 capoverso 1 lettera c dell’ordinanza del 24 giugno 2020[^39] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2;
+- a<sup>bis</sup>.[^39] mediante procedura di richiamo, limitatamente alle dichiarazioni concernenti il coronavirus SARS-CoV-2 e al solo scopo di generare il codice di attivazione: i collaboratori della linea telefonica di cui all’articolo 7 capoverso 1 lettera c dell’ordinanza del 24 giugno 2020[^40] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2;
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel sistema «dichiarazioni».
@@ -1092,7 +1098,7 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 ###### Art. 96 Sicurezza dei dati
 
-Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^40] relativa alla legge federale sulla protezione dei dati.
+Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^41] relativa alla legge federale sulla protezione dei dati.
 
 ###### Art. 97 Verbalizzazione
 
@@ -1164,7 +1170,7 @@ I Cantoni sorvegliano l’osservanza:
 
 <sup>1</sup> Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro competenze, in particolare negli ambiti della preparazione, dell’informazione, dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto internazionale di viaggiatori e della collaborazione internazionale.
 
-<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^41].
+<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^42].
 
 ###### Art. 104 Rapporto
 
@@ -1203,15 +1209,15 @@ L’UFSP collabora con le competenti autorità della Confederazione e dei Canton
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 20 novembre 2002[^42] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
-- 2. ordinanza del 27 aprile 2005[^43] sulla pandemia d’influenza;
-- 3. ordinanza del 17 giugno 1974[^44] concernente il Servizio sanitario di confine;
-- 4. ordinanza del DFI del 9 dicembre 2005[^45] concernente i provvedimenti del Servizio sanitario di confine;
-- 5. ordinanza del DFI del 15 dicembre 2003[^46] per impedire l’introduzione di malattie infettive emergenti;
-- 6. ordinanza del 22 dicembre 1976[^47] sulle vaccinazioni gratuite;
-- 7. ordinanza del 13 gennaio 1999[^48] sulla dichiarazione;
-- 8. ordinanza del 2 dicembre 1985[^49] concernente l’assegnazione di sussidi per la lotta contro le malattie;
-- 9. ordinanza del 17 giugno 1974[^50] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
+- 1. ordinanza del 20 novembre 2002[^43] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 2. ordinanza del 27 aprile 2005[^44] sulla pandemia d’influenza;
+- 3. ordinanza del 17 giugno 1974[^45] concernente il Servizio sanitario di confine;
+- 4. ordinanza del DFI del 9 dicembre 2005[^46] concernente i provvedimenti del Servizio sanitario di confine;
+- 5. ordinanza del DFI del 15 dicembre 2003[^47] per impedire l’introduzione di malattie infettive emergenti;
+- 6. ordinanza del 22 dicembre 1976[^48] sulle vaccinazioni gratuite;
+- 7. ordinanza del 13 gennaio 1999[^49] sulla dichiarazione;
+- 8. ordinanza del 2 dicembre 1985[^50] concernente l’assegnazione di sussidi per la lotta contro le malattie;
+- 9. ordinanza del 17 giugno 1974[^51] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
 
 ###### Art. 108 Disposizioni transitorie
 
@@ -1257,19 +1263,20 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 [^32]: Nuovo testo giusta il n. I dell’O del 19 mar. 2021, in vigore dal 1° mar. 2021 (RU 2021 156).
 [^33]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 al 31 ago. 2021 (RU 2021 377).
 [^34]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 1° giu. 2021 (RU 2021 377).
-[^35]: RS 0.818.61
-[^36]: RS 811.11
-[^37]: RS 510.911
-[^38]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore dal 19 nov. 2020 al 30 giu. 2022 (RU 2020 4733).
-[^39]: RS 818.101.25
-[^40]: RS 235.11
-[^41]: RS 0.818.103
-[^42]: [RU 2002 3902]
-[^43]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
-[^44]: [RU 1974 1103, 2003 4837]
-[^45]: [RU 2005 6643]
-[^46]: [RU 2003 4839, 2009 2805]
-[^47]: [RU 1976 2820]
-[^48]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
-[^49]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
-[^50]: [RU 1974 1106, 1991 370 all. n. 12]
+[^35]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 4 nov. 2021 al 31 dic. 2021 (RU 2021 648).
+[^36]: RS 0.818.61
+[^37]: RS 811.11
+[^38]: RS 510.911
+[^39]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore dal 19 nov. 2020 al 30 giu. 2022 (RU 2020 4733).
+[^40]: RS 818.101.25
+[^41]: RS 235.11
+[^42]: RS 0.818.103
+[^43]: [RU 2002 3902]
+[^44]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
+[^45]: [RU 1974 1103, 2003 4837]
+[^46]: [RU 2005 6643]
+[^47]: [RU 2003 4839, 2009 2805]
+[^48]: [RU 1976 2820]
+[^49]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
+[^50]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
+[^51]: [RU 1974 1106, 1991 370 all. n. 12]
