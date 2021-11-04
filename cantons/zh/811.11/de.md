@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2021-02-17"
-source: "https://www.lexfind.ch/tolv/199322/de"
+version: "2021-11-05"
+source: "https://www.lexfind.ch/tolv/210132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres der der Bewill
 Gesuchstellerin oder des Gesuchstellers. Danach wird sie jeweils für
 die Dauer von längstens drei Jahren erteilt.
 
-1. 4. 21 - 112
+1. 1. 22 - 115
 
 1
 
@@ -131,7 +131,7 @@ ihrer unselbstständig tätigen Medizinalpersonen.
 2 Bei kurzfristiger Abwesenheit im Sinne von § 8 gewährleistet sie
 die Erreichbarkeit während ihre unselbstständig tätigen Medizinalpersonen Tätigkeiten im Sinne von § 3 GesG2 vornehmen.
 
-1. 4. 21 - 112
+1. 1. 22 - 115
 
 3
 
@@ -216,7 +216,7 @@ c. die Gewährleistung der Qualität der Leistungserbringung,
 d. die Meldung von Mitgliederwechseln in der gesamtverantwortlichen
 Leitung,
 
-1. 4. 21 - 112
+1. 1. 22 - 115
 
 5
 
@@ -299,7 +299,7 @@ Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer
 Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der
 Wissenschaften auszuführen.
 
-1. 4. 21 - 112
+1. 1. 22 - 115
 
 7
 
@@ -324,6 +324,11 @@ c. Immunschwäche,
 d. Autoimmunkrankheit.
 5 Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und
 Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
+6 Apothekerinnen und Apotheker können Pharma-Assistentinnen
+und Pharma-Assistenten sowie Fachfrauen und Fachmänner Apotheke
+für das Aufziehen und die Injektion des Impfstoffs beiziehen, wenn die
+beigezogenen Personen über eine entsprechende Aus- oder Weiterbildung verfügen. Die beigezogenen Personen handeln unter Aufsicht und
+in Verantwortung der Apothekerin oder des Apothekers.9
 
 Tätigkeit
 in Institutionen
@@ -345,17 +350,18 @@ der VetsuisseFakultät
 § 27. 1 Die Kliniken der Vetsuisse-Fakultät am Standort Zürich
 dürfen ohne Bewilligung nach § 6 GesG2 beschäftigen:
 a. Tierärztinnen und Tierärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom,
-b. Studierende der Veterinärmedizin mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss.
-2 Die Beschäftigung anderer Tierärztinnen und Tierärzte sowie anderer Studierender der Veterinärmedizin ist bewilligungspflichtig. Die
-Bewilligung wird befristet und in der Regel nur dann erteilt, wenn sich
-keine geeignete Person gemäss Abs. 1 um die Stelle bewirbt oder wenn
-ein Personalaustausch zu Ausbildungszwecken erfolgt.
 
 8
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
 811.11
+
+b. Studierende der Veterinärmedizin mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Abschluss.
+2 Die Beschäftigung anderer Tierärztinnen und Tierärzte sowie anderer Studierender der Veterinärmedizin ist bewilligungspflichtig. Die
+Bewilligung wird befristet und in der Regel nur dann erteilt, wenn sich
+keine geeignete Person gemäss Abs. 1 um die Stelle bewirbt oder wenn
+ein Personalaustausch zu Ausbildungszwecken erfolgt.
 
 4. Teil: Schlussbestimmungen
 § 28. Vorbehältlich abweichender Zuständigkeitsregelungen sind Vollzug
@@ -382,21 +388,21 @@ f. Fr. 100 bis 300 für Bescheinigungen.
 § 30. 1 Mit Busse bis Fr. 10 000 wird bestraft, wer vorsätzlich:
 Strafa. sich durch eine zur Assistenz bewilligte universitäre Medizinal- bestimmungen
 person vertreten lässt, ohne dass diese über die erforderliche praktische Weiterbildung verfügt,
+1. 1. 22 - 115
+
+9
+
+811.11
+
+Verordnung über die universitären Medizinalberufe (MedBV)
+
 b. gegen Einschränkungen und Auflagen nach § 5 Abs. 5 verstösst,
 c. Praktikantinnen und Praktikanten beschäftigt, ohne dass diese die
 Voraussetzungen nach § 7 erfüllen.
 2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
-
-1. 4. 21 - 112
-
-9
-
-811.11
 Übergangsbestimmungen
-
-Verordnung über die universitären Medizinalberufe (MedBV)
 
 § 31. 1 Für Personen, die bei Inkrafttreten dieser Verordnung bereits unselbstständig tätig sind und deren Tätigkeit neu bewilligungspflichtig wird, ist innert eines Jahres nach Inkrafttreten dieser Verordnung eine Bewilligung bei der zuständigen Stelle einzuholen.
 2 Bis zur vollständigen Ablösung der altrechtlichen Studiengänge
@@ -419,12 +425,14 @@ LS 810.1.
 3 SR 811.11.
 4 SR 812.212.21.
 5 SR 832.102.
-6 Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In
-Kraft seit 1. September 2015 (ABl 2015-09-18).
+6 Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In Kraft
+seit 1. September 2015 (ABl 2015-09-18).
 7 Fassung gemäss RRB vom 29. April 2020 (OS 75, 310; ABl 2020-05-08). In
 Kraft seit 1. Juli 2020.
 8 Eingefügt durch RRB vom 3. Februar 2021 (OS 76, 30; ABl 2021-02-12). In
 Kraft seit 17. Februar 2021.
+9 Eingefügt durch RRB vom 27. Oktober 2021 (OS 76, 439; ABl 2021-10-29). In
+Kraft seit 5. November 2021.
 2
 
 10
