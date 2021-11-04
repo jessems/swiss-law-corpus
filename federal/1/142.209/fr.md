@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-763-20210101-fr-xml-1.xml"
+version: "2021-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20211105/fr/xml/fedlex-data-admin-ch-eli-cc-2007-763-20211105-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus en application <br>de la loi sur les �
 
 (Tarif des émoluments LEI, Oem-LEI)
 
-du 24 octobre 2007 (Etat le 1<sup>er</sup> janvier 2021)
+du 24 octobre 2007 (Etat le 5 novembre 2021)
 
 Le Conseil fédéral,
 
@@ -194,6 +194,8 @@ Les visas sont délivrés gratuitement aux étrangers suivants:
   - 2. ses ascendants et ceux de son conjoint qui sont à charge,
   - 3. dans le cas d’un étudiant, son conjoint et leurs enfants à charge.[^23]
 
+<sup>1bis</sup> En dérogation à l’al. 1, let. c, les visas ne sont pas délivrés gratuitement aux titulaires d’un passeport officiel valable de la République de Gambie. Les engagements internationaux de la Suisse en tant qu’État hôte de conférences et d’organisations internationales sont réservés.[^24]
+
 <sup>2</sup>
 
 Après entente avec le DFAE, le SEM peut assujettir à l’émolument les titulaires de passeports officiels lorsque ces derniers ont été:
@@ -201,13 +203,13 @@ Après entente avec le DFAE, le SEM peut assujettir à l’émolument les titula
 - a. établis par un État n’accordant pas la réciprocité, ou
 - b. délivrés à des fins qui, selon la pratique constante de la Suisse et le droit des gens, ne correspondent pas à ce type de passeports.
 
-<sup>3</sup> La libération des émoluments qui est prévue dans des accords internationaux est réservée.[^24]
+<sup>3</sup> La libération des émoluments qui est prévue dans des accords internationaux est réservée.[^25]
 
 # Section 5 Dispositions finales
 
 ###### Art. 14 Abrogation du droit en vigueur
 
-L’ordonnance du 20 mai 1987 sur les émoluments perçus en application de la loi fédérale sur le séjour et l’établissement des étrangers[^25] est abrogée.
+L’ordonnance du 20 mai 1987 sur les émoluments perçus en application de la loi fédérale sur le séjour et l’établissement des étrangers[^26] est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -221,12 +223,12 @@ Annexe
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^26]</sup>;
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^27]</sup>;
-- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^28]</sup>;
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^29]</sup>;
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^30]</sup>;
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^31]</sup>.
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^27]</sup>;
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^28]</sup>;
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^29]</sup>;
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^30]</sup>;
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^31]</sup>;
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^32]</sup>.
 
 [^1]: RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: Nouvelle teneur selon le ch. III 2 de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5853).
@@ -251,11 +253,12 @@ Les accords d’association à Schengen comprennent les accords suivants:
 [^21]: Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter la délivrance par les États membres de visas uniformes de court séjour pour les chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans la Communauté (JO L 289 du 3.11.2005, p. 23).
 [^22]: Introduite par le ch. II de l’O du 12 mars 2010, en vigueur depuis le 5 avr. 2010 (RO 2010 1205).
 [^23]: Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^24]: Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^25]: [RO 1987 784, 1995 5266, 1998 847, 2002 3985, 2003 1380 art. 18 ch. 2, 2004 1569 ch. II 4, 2006 1945 annexe 3 ch. 3 3363 4869 ch. I 1]
-[^26]: RS 0.362.31
-[^27]: RS 0.362.1
-[^28]: RS 0.362.11
-[^29]: RS 0.362.32
-[^30]: RS 0.362.33
-[^31]: RS 0.362.311
+[^24]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 5 nov. 2021 (RO 2021 637).
+[^25]: Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
+[^26]: [RO 1987 784, 1995 5266, 1998 847, 2002 3985, 2003 1380 art. 18 ch. 2, 2004 1569 ch. II 4, 2006 1945 annexe 3 ch. 3 3363 4869 ch. I 1]
+[^27]: RS 0.362.31
+[^28]: RS 0.362.1
+[^29]: RS 0.362.11
+[^30]: RS 0.362.32
+[^31]: RS 0.362.33
+[^32]: RS 0.362.311

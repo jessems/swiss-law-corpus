@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Verordnung vom 24. Oktober 2007 über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG)"
 short: "GebV-AIG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2007-763-20210101-de-xml-1.xml"
+version: "2021-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20211105/de/xml/fedlex-data-admin-ch-eli-cc-2007-763-20211105-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren<br>zum Ausländer- und Integrationsgesetz
 
 (Gebührenverordnung AIG, GebV-AIG)
 
-vom 24. Oktober 2007 (Stand am 1. Januar 2021)
+vom 24. Oktober 2007 (Stand am 5. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -163,7 +163,7 @@ Das SEM oder das EDA, im Rahmen seiner Zuständigkeit im Bereich Visa, kann in E
 - a. dies der Förderung kultureller oder sportlicher Interessen oder aussenpolitischer, entwicklungspolitischer und sonstiger erheblicher öffentlicher Interessen der Schweiz dient; oder
 - b. humanitäre Gründe oder internationale Verpflichtungen bestehen.[^19]
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> …[^20]
 
 <sup>4</sup> Vorbehalten bleiben Visumgebühren, die in internationalen Abkommen festgelegt sind.
 
@@ -194,6 +194,8 @@ Folgenden Ausländerinnen und Ausländern wird das Visum gebührenfrei erteilt:
   - 2. den Verwandten in aufsteigender Linie und den Verwandten des Ehegatten in aufsteigender Linie, denen Unterhalt gewährt wird,
   - 3. bei Studentinnen/Studenten dem Ehegatten und den Kindern, denen Unterhalt gewährt wird.[^24]
 
+<sup>1bis</sup> In Abweichung von Absatz 1 Buchstabe c wird Inhaberinnen und Inhabern eines gültigen offiziellen Passes der Republik Gambia das Visum nicht gebührenfrei erteilt. Vorbehalten bleiben internationale Verpflichtungen der Schweiz als Gaststaat von Konferenzen und internationalen Organisationen.[^25]
+
 <sup>2</sup>
 
 Das SEM kann im Einvernehmen mit dem EDA Inhaberinnen und Inhaber eines offiziellen Reisepasses für gebührenpflichtig erklären, wenn:
@@ -201,13 +203,13 @@ Das SEM kann im Einvernehmen mit dem EDA Inhaberinnen und Inhaber eines offiziel
 - a. der Reisepass von einem Staat ausgestellt worden ist, der nicht Gegenrecht hält;
 - b. der Reisepass zu Zwecken abgegeben wird, die nach schweizerischer Auffassung oder nach Völkerrecht seine Ausstellung nicht rechtfertigen.
 
-<sup>3</sup> Vorbehalten bleiben Befreiungen von Visumgebühren, die in internationalen Abkommen festgelegt sind.[^25]
+<sup>3</sup> Vorbehalten bleiben Befreiungen von Visumgebühren, die in internationalen Abkommen festgelegt sind.[^26]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Mai 1987[^26] über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer wird aufgehoben.
+Die Verordnung vom 20. Mai 1987[^27] über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -221,12 +223,12 @@ Anhang
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004<sup>[^27]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004<sup>[^28]</sup> in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011<sup>[^29]</sup> zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004<sup>[^30]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005<sup>[^31]</sup> zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008<sup>[^32]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004<sup>[^28]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004<sup>[^29]</sup> in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011<sup>[^30]</sup> zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004<sup>[^31]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005<sup>[^32]</sup> zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008<sup>[^33]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -252,11 +254,12 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^22]: Empfehlung des Europäischen Parlaments und des Rates vom 28. Sept. 2005 zur Erleichterung der Ausstellung einheitlicher Visa durch die Mitgliedstaaten für den kurzfristigen Aufenthalt an Forscher aus Drittstaaten, die sich zu Forschungszwecken innerhalb der Gemeinschaft bewegen (ABl. L 289 vom 3.11.2005, S. 23).
 [^23]: Eingefügt durch Ziff. II der V vom 12. März 2010, in Kraft seit 5. April 2010 (AS 2010 1205).
 [^24]: Fassung gemäss Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^25]: Eingefügt durch Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^26]: [AS 1987 784, 1995 5266, 1998 194 Art. 30 847, 2002 3985, 2003 1380 Art. 18 Ziff. 2 4331, 2004 1569 Ziff. II 4, 2006 1945 Anhang Ziff. 3 3363 4869]
-[^27]: SR 0.362.31
-[^28]: SR 0.362.1
-[^29]: SR 0.362.11
-[^30]: SR 0.362.32
-[^31]: SR 0.362.33
-[^32]: SR 0.362.311
+[^25]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 5. Nov. 2021 (AS 2021 637).
+[^26]: Eingefügt durch Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^27]: [AS 1987 784; 1995 5266; 1998 194 Art. 30, 847; 2002 3985; 2003 1380 Art. 18 Ziff. 2, 4331; 2004 1569 Ziff. II 4; 2006 1945 Anhang Ziff. 3, 3363, 4869]
+[^28]: SR 0.362.31
+[^29]: SR 0.362.1
+[^30]: SR 0.362.11
+[^31]: SR 0.362.32
+[^32]: SR 0.362.33
+[^33]: SR 0.362.311
