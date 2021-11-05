@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2020-10-17"
-source: "https://www.lexfind.ch/tolv/201466/fr"
+version: "2021-11-06"
+source: "https://www.lexfind.ch/tolv/210163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 
-Texte en vigueur
-Dernières modifications au 17 octobre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 6 novembre 2021
 
 Loi d’application de la législation
 fédérale sur la circulation
@@ -67,7 +68,7 @@ Principe
 1 Le placement de signaux de prescription ou de priorité, ou d’autres signaux ayant un caractère de prescription,
 ou le seul marquage de cases de stationnement au sens de l’article 107, alinéa 1, lettre b, de l’ordonnance
 fédérale sur la signalisation routière, du 5 septembre 1979, pour une durée supérieure à 8 jours fait l’objet d’une
-réglementation locale du trafic dans les cas prévus par le droit fédéral.(38)
+réglementation locale du trafic dans les cas prévus par le droit fédéral. (38)
 2 Le canton fait fonctionner où et quand cela est possible, aux carrefours dotés de signalisation lumineuse,
 l’orange au clignotant.(25)
 Art. 4(15)
@@ -78,11 +79,11 @@ Publication
 L’enquête publique est publiée dans la Feuille d’avis officielle :
 a) pour les voies publiques communales, sous réserve de la lettre b, par les communes ou le département
 sur demande de celles-ci ou de son propre chef;
-b) pour les voies publiques communales appartenant au réseau de quartier non structurant au sens de l’article
-2A, par les communes;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+b) pour les voies publiques communales appartenant au réseau de quartier non structurant au sens de l’article
+2A, par les communes;
 c) pour les voies publiques cantonales, par le département.
 Une nouvelle enquête publique n’est toutefois pas nécessaire lorsque la commune ou le département modifie,
 sur le même objet, une réglementation locale du trafic édictée depuis moins d’un an par une mesure d’un
@@ -138,12 +139,13 @@ d’usagers.
 d’espaces publics, le département veille à l’application du principe de compensation tel que défini à
 l’article 7B.(34)
 Art. 7A(21) Plan d’actions du stationnement(34)
-1 Le plan d’actions du stationnement a pour objectifs généraux l’organisation du stationnement à usage public
-pour une meilleure qualité de vie dans les espaces publics, le respect de l’environnement et la promotion de
-l’économie. Il vise à améliorer les possibilités de stationnement des habitants, à maîtriser le stationnement
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+1 Le plan d’actions du stationnement a pour objectifs généraux l’organisation du stationnement à usage public
+
+pour une meilleure qualité de vie dans les espaces publics, le respect de l’environnement et la promotion de
+l’économie. Il vise à améliorer les possibilités de stationnement des habitants, à maîtriser le stationnement
 pendulaire et à garantir l’accessibilité aux services, aux commerces et aux activités de loisirs pour les visiteurs,
 les clients et le transport professionnel.(34)
 2 Le plan d’actions recense l’offre à usage public, analyse la demande, évalue les besoins et contient des
@@ -168,7 +170,7 @@ complet plus de 50 jours par an. L’offre de référence de stationnement à us
 est celle de 2011 et est précisée dans le règlement d’exécution de la présente loi. (40)
 3 Sous réserve des dérogations prévues à l’article 7 de la loi pour une mobilité cohérente et équilibrée, du 5 juin
 2016, le principe de compensation est appliqué de manière impérative dans les zones denses du canton de
-Genève. Le Conseil d’Etat définit le périmètre des zones denses.(35)
+Genève. Le Conseil d’Etat définit le périmètre des zones denses. (35)
 4 La compensation s’effectue dans le périmètre d’influence concerné, à moins de 500 mètres de rayon.(40)
 5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte
 ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
@@ -177,7 +179,7 @@ Art. 7C(21) Taxes de parcage sur la voie publique
 autorisée du stationnement des véhicules motorisés.(33)
 2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du
 type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 francs par heure. Ce montant peut être
-adapté à l’évolution de l’indice genevois des prix à la consommation par règlement.(2)
+adapté à l’évolution de l’indice genevois des prix à la consommation par règlement. (2)
 Art. 7D(21) Zones de parcage
 1 La réglementation locale du trafic peut prescrire des dispositions particulières concernant le parcage de
 véhicules des habitants d’un secteur ou de tout autre cercle déterminé d’usagers, selon des modalités que le
@@ -201,29 +203,33 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 Art. 8A(41) Transport professionnel de personnes en situation de handicap
 1 Les véhicules sérigraphiés, affectés au transport professionnel de personnes en situation de handicap ou de
 personnes souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale, au bénéfice
+Source SILGENEVE PUBLIC, 3
+
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du
 marquage TAXI, lorsqu’ils transportent effectivement une ou plusieurs personnes en situation de handicap ou
 souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale.
-silgeneve, 3
-
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 2 Le département fixe les conditions d’octroi de la concession et sa durée.
-
 Art. 8B(28) Véhicules de police
 Les véhicules sérigraphiés de la police cantonale, des polices municipales, du corps des gardes-frontière et de
 la police des transports sont autorisés à utiliser les voies réservées aux bus.
 Art. 8C(28) Véhicules des services du feu
 Les véhicules des services du feu (pompiers) sont autorisés à utiliser les voies réservées aux bus.
-Art. 8D(28) Véhicules de transport sanitaire
-Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou d’un organisme public sont
-autorisés à utiliser les voies réservées aux bus munies du marquage TAXI.
+Art. 8D(42) Véhicules du service d’ambulances
+Les véhicules du service d’ambulances d’une entreprise privée ou d’un organisme public sont autorisés à utiliser
+les voies réservées aux bus.
 Art. 8E(41) Véhicules d’intervention des CFF
 Les véhicules d’intervention sérigraphiés des Chemins de fer fédéraux suisses (CFF) sont autorisés à utiliser
 les voies réservées aux bus pour se rendre sur les lieux d’une intervention urgente sur le réseau Léman
 Express.
-Art. 8F(41) Dépanneuses commandées par la police
-Les dépanneuses commandées par la police sont autorisées à utiliser les voies réservées aux bus pour se
-rendre sur les lieux de l’intervention.
+Art. 8F(42) Dépanneuses commandées par la police et véhicules d’intervention pour feux de
+signalisation
+Les dépanneuses commandées par la police, ainsi que les véhicules d’intervention pour la maintenance des
+feux de signalisation, sont autorisés à utiliser les voies réservées aux bus pour se rendre sur les lieux
+d’intervention.
+Art. 8G(42) Accessibilité aux voies de tramway
+Les véhicules mentionnés aux articles 8B à 8D de la présente loi, annoncés par des avertisseurs spéciaux,
+peuvent emprunter les voies de tramway.
 
 Chapitre III
 
@@ -249,10 +255,13 @@ des urines, l’examen médical et le recours à l’avis d’experts, sont ordo
 a) le Ministère public;
 b) tout policier(37).
 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver
-la compétence pour ordonner les mesures précitées à des policiers (37) titulaires d’un grade ou d’une fonction
+la compétence pour ordonner les mesures précitées à des policiers(37) titulaires d’un grade ou d’une fonction
 déterminés.
 Art. 11(36) Enlèvement, saisie et mise en fourrière
 Sont enlevés, saisis ou mis en fourrière :
+Source SILGENEVE PUBLIC, 4
+
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 a) les véhicules sans moteur devant être munis de plaques de contrôle et qui en sont dépourvus stationnés
 sur la voie publique;
 b) les véhicules automobiles dépourvus de plaques de contrôle ou sans immatriculation valable, identifiés sur
@@ -262,9 +271,6 @@ d) les véhicules parqués sur la voie publique empêchant la réalisation de tr
 e) les véhicules saisis ou séquestrés par les autorités de poursuite pénale;
 f) les véhicules parqués sans droit sur terrain privé suite à une plainte pénale;
 g) les véhicules sur la voie publique dangereux pour la sécurité ou ayant subi des déprédations;
-silgeneve, 4
-
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 h) les véhicules ayant fait l’objet de l’enregistrement d’une déclaration de plainte pour vol auprès de la police
 par leur détenteur ou dont le vol a été constaté par la police;
 i) les véhicules n’étant plus autorisés à circuler en vertu du droit fédéral;
@@ -321,6 +327,9 @@ Art. 14(41) Rôle
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un
 avis à la demande du département ou formule des propositions sur les questions importantes intéressant le
 domaine de la circulation.
+Source SILGENEVE PUBLIC, 5
+
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 
 Section 2(41)
 
@@ -332,12 +341,8 @@ de marchandises, formée de 8 membres. Il en désigne le président.
 2 Quatre sièges sont attribués aux représentants des secteurs du transport de choses et du transport de
 personnes, à l’exclusion des secteurs des taxis et des limousines.
 3 Deux sièges sont attribués aux représentants du secteur de la construction et des artisans.
-silgeneve, 5
-
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 4 Un siège est attribué aux représentants des milieux du commerce.
 5 Un siège est attribué à un représentant des milieux du tourisme.
-
 Art. 16(41) Rôle
 1 Le conseil du transport privé professionnel de marchandises est associé aux travaux stratégiques liés au
 domaine de la mobilité ayant des implications sur le domaine du transport privé professionnel de marchandises.
@@ -392,6 +397,10 @@ préavis du département tel que prévu à l’article 5, alinéa 3, revêt un c
 le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le
 caractère liant du préavis pour une durée de 3 ans.(38)
 
+Source SILGENEVE PUBLIC, 6
+
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+
 RSG
 H 1 05
 
@@ -404,27 +413,6 @@ Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
 1. n.t. : 10/a
 2. n. : 7/2 phr. 3; n.t. : 3-4
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-18.12.1987
-
-15.02.1989
-
-18.12.1987
-28.11.1991
-01.04.1993
-
-16.05.1988
-25.01.1992
-22.05.1993
-silgeneve, 6
-
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 3. n.t. : dénomination du département (2/1,
 13)
 4. n. : 7A
@@ -471,19 +459,25 @@ du chap. II) section 3 du chap. II,
 36. n. : 11A; n.t. : 11
 37. n.t. : rectification selon 7C/1, B 2 05
 (10/1b, 10/2, 12/1)
-38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3;
-n.t. : 2/1, 3/1, 4/1, 6;
-a. : 2/3
-39. n.t. : rectification selon 7C/1, B 2 05 (5/2,
-9, 12/5, 17)
-40. n.t. : 7B/2, 7B/4
-41. n. : 8E, 8F;
-n.t. : 8A;
-a. : section 1 du chap. V (d. : sections 2-3
-du chap. V >> sections 1-2 du chap. V),
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+18.12.1987
+
+15.02.1989
+
+18.12.1987
+28.11.1991
+01.04.1993
 28.04.1994
 
+16.05.1988
+25.01.1992
+22.05.1993
 25.06.1994
 
 19.06.1997
@@ -571,6 +565,22 @@ du chap. V >> sections 1-2 du chap. V),
 
 29.04.2017
 15.04.2017
+Source SILGENEVE PUBLIC, 7
+
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3;
+n.t. : 2/1, 3/1, 4/1, 6;
+a. : 2/3
+39. n.t. : rectification selon 7C/1, B 2 05 (5/2,
+9, 12/5, 17)
+40. n.t. : 7B/2, 7B/4
+41. n. : 8E, 8F;
+n.t. : 8A;
+a. : section 1 du chap. V (d. : sections 2-3
+du chap. V >> sections 1-2 du chap. V),
+13, 14 (d. : 15-16B >> 13-16) (d. : 20-24
+>> 18-22)
+42. n. : 8G; n.t. : 8D, 8F;
 
 21.09.2018
 
@@ -586,10 +596,8 @@ du chap. V >> sections 1-2 du chap. V),
 17.10.2020
 14.03.2020
 
-silgeneve, 7
+03.09.2021
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
-13, 14 (d. : 15-16B >> 13-16) (d. : 20-24
->> 18-22)
+06.11.2021
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
