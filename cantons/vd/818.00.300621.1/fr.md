@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.300621.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-10-13"
-source: "https://www.lexfind.ch/tolv/209814/fr"
+version: "2021-11-09"
+source: "https://www.lexfind.ch/tolv/210249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33529"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 13.10.2021 (Actuelle)
-Document généré le : 19.10.2021
+Entrée en vigueur dès le 09.11.2021 (Actuelle)
+Document généré le : 09.11.2021
 
 ARRÊTÉ
 818.00.300621.1
@@ -151,6 +151,22 @@ Vaccination
 
 campagne de vaccination itinérante, sans frais pour le canton.
 
+Art. 7a
+
+Dépistage ciblé et répétitif 2
+
+1 Le
+
+dépistage ciblé et répétitif est mis en œuvre en application de la stratégie cantonale de dépistage
+fixée par l'Office du Médecin cantonal, conformément à l'Ordonnance 3 sur les mesures destinées à
+lutter contre le coronavirus (COVID-19).
+2 Un résultat négatif obtenu dans le cadre d'un dépistage ciblé et répétitif ne donne pas droit à
+
+la délivrance d'un certificat COVID-19,
+mais à une attestation, dont la validité est limitée au contexte dans lequel elle est émise. Les
+dispositions spécifiques précisant les modalités de remise de cette attestation selon leur lieu de
+délivrance sont applicables au surplus.
+
 Art. 8
 
 Surveillance et sanctions
@@ -172,6 +188,12 @@ manifestations.
 
 situation particulière (RS 818.101.26)
 
+2
+
+Modifié par le arrêté du 03.11.2021 entré en vigueur le 09.11.2021
+
+3
+
 Art. 9
 
 Autorités pénales
@@ -192,8 +214,6 @@ Directives d'application
 
 sociale sont compétents pour ordonner, par voie de directives, les dispositions d'application du présent
 arrêté.
-
-3
 
 Art. 11
 
