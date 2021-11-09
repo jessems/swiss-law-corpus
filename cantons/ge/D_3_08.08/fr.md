@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 3 08.08"
 title: "Règlement relatif à la valeur locative"
 lang: "fr"
-version: "2020-11-18"
-source: "https://www.lexfind.ch/tolv/201275/fr"
+version: "2021-11-10"
+source: "https://www.lexfind.ch/tolv/210250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32059"
 format: "pdf"
 ---
 
 rsGE D 3 08.08: Règlement relatif à la valeur locative (RVL)
 
-Texte en vigueur
-Dernières modifications au 18 novembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 10 novembre 2021
 
 Règlement relatif à la valeur
 locative
@@ -50,7 +51,11 @@ dans l'information.
 par l'office cantonal de la statistique T 05.04.1.01 intitulé « Evolution des loyers des logements non neufs, selon
 la nature du logement, depuis 1995 », situation en mai (base mai 1993 = 100). L'indice pris en considération
 est celui des logements à loyer libre.(2)
-3 L'indice pour le raccordement est celui de l'année 2013.
+3 A compter de la période fiscale 2021, l'indice utilisé pour le calcul de l'indexation figure dans le tableau publié
+par l'office cantonal de la statistique T 05.04.1.01 intitulé « Evolution des loyers des logements non neufs, selon
+la nature du logement, depuis 1995 », situation en mai (base mai 2019 = 100). L'indice pris en considération
+est celui des logements à loyer libre, Ensemble.(3)
+4 Pour les alinéas 2 et 3, l'indice pour le raccordement est celui de l'année 2013. (3)
 Art. 4
 Publication de la formule de calcul et des indices
 Le Conseil d'Etat publie en annexe la formule de calcul pour l'indexation de la valeur locative ainsi qu'un tableau
@@ -62,14 +67,14 @@ alinéa 1.
 Art. 5
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Source SILGENEVE PUBLIC, 1
+
+rsGE D 3 08.08: Règlement relatif à la valeur locative (RVL)
 
 ANNEXE (art. 4)
 1 La formule de calcul pour l'indexation de la valeur locative est la suivante :
 
 VLt = VL x ICt / 100
-silgeneve, 1
-
-rsGE D 3 08.08: Règlement relatif à la valeur locative (RVL)
 où ICt = (IA2013 / IA2007) × (IBt-1 / IB2013) x 100
 2 Les lettres et symboles dans la formule de calcul ont la signification suivante :
 
@@ -102,20 +107,17 @@ c) l'indice à appliquer à la valeur locative (indice IC).
 
 Période
 fiscale
+
+Indice
+IA
+
 2007
 2009
 2013
 2018
 2019
 2020
-
-RSG
-
-Indice IA
-
-Indice IB
-
-Indice IC
+2021
 
 100,0
 103,8
@@ -123,6 +125,19 @@ Indice IC
 –
 –
 –
+–
+
+RSG
+
+Indice IB
+
+Indice IB
+
+(Base 1993
+= 100)
+
+(Base 2019
+= 100)
 
 –
 –
@@ -130,13 +145,15 @@ Indice IC
 143,5
 144,9
 146,0
+–
 
-100,0
-103,8
-111,1
-116,3
-117,4
-118,3
+–
+–
+93,9
+–
+–
+–
+100,9
 
 Intitulé
 
@@ -144,15 +161,29 @@ D 3 08.08 R relatif à la valeur locative
 Modifications :
 1. n.t. : annexe (tableau)
 2. n.t. : 3/2, annexe (tableau)
+3. n. : (d. : 3/3 >> 3/4) 3/3;
+n.t. : 3/4, annexe (tableau)
+
+Indice IC
 
 Variation
 en %
+
+100,0
+103,8
+111,1
+116,3
+117,4
+118,3
+119,4
+
 –
 +3,8
 +7,0
 +4,7
 +0,9
-+0,8(2)
++0,8
++0,9(3)
 
 Date
 d'adoption
@@ -166,8 +197,10 @@ vigueur
 
 27.11.2019
 11.11.2020
+03.11.2021
 
 04.12.2019
 18.11.2020
+10.11.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
