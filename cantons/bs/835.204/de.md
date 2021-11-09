@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.204"
 title: "Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung von Kulturschaffenden"
 lang: "de"
-version: "2021-04-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.204/versions/5353/show_as_json"
+version: "2021-11-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.204/versions/5365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung von Kultu
 
 (Covid-19-Verordnung Kulturschaffende)
 
-Vom 9. Februar 2021 (Stand 28. April 2021)
+Vom 9. Februar 2021 (Stand 10. November 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>2</sup> Die Kulturschaffenden reichen das Gesuch mit den notwendigen Unterlagen ein. Mit dem Gesuchsformular ermächtigen sie das Präsidialdepartement, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- oder Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 
-<sup>3</sup> Gesuche für den Zeitraum November 2020 bis April 2021 sind bis am 31. Mai 2021 einzureichen. Gesuche für den Zeitraum Mai 2021 bis August 2021 sind bis am 30. September 2021 einzureichen. \*
+<sup>3</sup> Gesuche für den Zeitraum November 2020 bis April 2021 sind bis am 31. Mai 2021 einzureichen. Gesuche für den Zeitraum Mai 2021 bis August 2021 sind bis am 30. September 2021 einzureichen. Gesuche für den Zeitraum September 2021 bis Dezember 2021 sind bis am 31. Januar 2022 einzureichen. \*
 
 ###### § 6 Prüfung der Gesuche
 
@@ -91,7 +91,7 @@ KB 13.02.2021
 | 27.04.2021 | 28.04.2021 | § 4 Abs. 1 | geändert | befristet bis 31. Januar 2022. KB 15.05.2021 |
 | 27.04.2021 | 28.04.2021 | § 4 Abs. 2 | geändert | befristet bis 31. Januar 2022. KB 15.05.2021 |
 | 27.04.2021 | 28.04.2021 | § 4 Abs. 3 | eingefügt | befristet bis 31. Januar 2022. KB 15.05.2021 |
-| 27.04.2021 | 28.04.2021 | § 5 Abs. 3 | geändert | befristet bis 31. Januar 2022. KB 15.05.2021 |
+| 09.11.2021 | 10.11.2021 | § 5 Abs. 3 | geändert | KB 10.11.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -103,7 +103,7 @@ KB 13.02.2021
 | § 4 Abs. 1 | 27.04.2021 | 28.04.2021 | geändert | befristet bis 31. Januar 2022. KB 15.05.2021 |
 | § 4 Abs. 2 | 27.04.2021 | 28.04.2021 | geändert | befristet bis 31. Januar 2022. KB 15.05.2021 |
 | § 4 Abs. 3 | 27.04.2021 | 28.04.2021 | eingefügt | befristet bis 31. Januar 2022. KB 15.05.2021 |
-| § 5 Abs. 3 | 27.04.2021 | 28.04.2021 | geändert | befristet bis 31. Januar 2022. KB 15.05.2021 |
+| § 5 Abs. 3 | 09.11.2021 | 10.11.2021 | geändert | KB 10.11.2021 |
 
 [^1]: SG 835.200
-[^2]: Die Befristung der Verordnung wird neu bis 31. Januar 2022 festgelegt (RRB vom 20. 4. 2021, KB 15. 5. 2021).
+[^2]: Die Befristung der Verordnung wird neu bis 31. Mai 2022 festgelegt (RRB vom 9. 11. 2021, KB 10. 11. 2021).
