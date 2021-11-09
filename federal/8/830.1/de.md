@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2021-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210618/de/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210618-de-xml-1.xml"
+version: "2021-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20211110/de/xml/fedlex-data-admin-ch-eli-cc-2002-510-20211110-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Allgemeinen Teil <br>des Sozialversicherungsrechts
 
 (ATSG)
 
-vom 6. Oktober 2000 (Stand am 18. Juni 2021)
+vom 6. Oktober 2000 (Stand am 10. November 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -263,14 +263,14 @@ Alle Stellen, die mit der Durchführung der Sozialversicherung betraut sind, hab
 
 Die Verwaltungs- und Rechtspflegebehörden des Bundes, der Kantone, Bezirke, Kreise und Gemeinden geben den Organen der einzelnen Sozialversicherungen auf schriftliche und begründete Anfrage im Einzelfall kostenlos diejenigen Daten bekannt, die erforderlich sind für:
 
-- a. die Festsetzung, Änderung oder Rückforderung von Leistungen;
+- a.[^23] die Festsetzung, Änderung oder Rückforderung von Leistungen;
 - b. die Verhinderung ungerechtfertigter Bezüge;
 - c. die Festsetzung und den Bezug der Beiträge;
 - d. den Rückgriff auf haftpflichtige Dritte.
 
 <sup>2</sup> Unter den gleichen Bedingungen leisten die Organe der einzelnen Sozialversicherungen einander Verwaltungshilfe.
 
-<sup>3</sup> Die Stellen nach Artikel 75*a* geben sich gegenseitig diejenigen Daten bekannt, die zur Erfüllung ihrer Aufgaben nach Anhang II des Abkommens vom 21. Juni 1999[^23] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) sowie anderer internationaler Abkommen über die soziale Sicherheit notwendig sind.[^24]
+<sup>3</sup> Die Stellen nach Artikel 75*a* geben sich gegenseitig diejenigen Daten bekannt, die zur Erfüllung ihrer Aufgaben nach Anhang II des Abkommens vom 21. Juni 1999[^24] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) sowie anderer internationaler Abkommen über die soziale Sicherheit notwendig sind.[^25]
 
 ###### Art. 33 Schweigepflicht
 
@@ -312,9 +312,9 @@ Als Parteien gelten Personen, die aus der Sozialversicherung Rechte oder Pflicht
 
 <sup>2</sup> Bedarf sie nicht der Mitteilung an die Parteien, so beginnt sie am Tag nach ihrer Auslösung zu laufen.
 
-<sup>2bis</sup> Eine Mitteilung, die nur gegen Unterschrift des Adressaten beziehungsweise der Adressatin oder einer anderen berechtigten Person überbracht wird, gilt spätestens am siebenten Tag nach dem ersten erfolglosen Zustellungsversuch als erfolgt.[^25]
+<sup>2bis</sup> Eine Mitteilung, die nur gegen Unterschrift des Adressaten beziehungsweise der Adressatin oder einer anderen berechtigten Person überbracht wird, gilt spätestens am siebenten Tag nach dem ersten erfolglosen Zustellungsversuch als erfolgt.[^26]
 
-<sup>3</sup> Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein vom Bundesrecht oder vom kantonalen Recht anerkannter Feiertag, so endet sie am nächstfolgenden Werktag. Massgebend ist das Recht des Kantons, in dem die Partei oder ihr Vertreter beziehungsweise ihre Vertreterin Wohnsitz oder Sitz hat.[^26]
+<sup>3</sup> Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein vom Bundesrecht oder vom kantonalen Recht anerkannter Feiertag, so endet sie am nächstfolgenden Werktag. Massgebend ist das Recht des Kantons, in dem die Partei oder ihr Vertreter beziehungsweise ihre Vertreterin Wohnsitz oder Sitz hat.[^27]
 
 <sup>4</sup>
 
@@ -322,7 +322,7 @@ Gesetzliche oder behördliche Fristen, die nach Tagen oder Monaten bestimmt sind
 
 - a. vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
 - b. vom 15. Juli bis und mit dem 15. August;
-- c.[^27] vom 18. Dezember bis und mit dem 2. Januar.
+- c.[^28] vom 18. Dezember bis und mit dem 2. Januar.
 
 ###### Art. 39 Einhaltung der Fristen
 
@@ -338,7 +338,7 @@ Gesetzliche oder behördliche Fristen, die nach Tagen oder Monaten bestimmt sind
 
 <sup>3</sup> Eine vom Versicherungsträger angesetzte Frist kann aus zureichenden Gründen erstreckt werden, wenn die Partei vor Ablauf der Frist darum nachsucht.
 
-###### Art. 41[^28] Wiederherstellung der Frist
+###### Art. 41[^29] Wiederherstellung der Frist
 
 Ist die gesuchstellende Person oder ihre Vertretung unverschuldeterweise abgehalten worden, binnen Frist zu handeln, so wird diese wieder hergestellt, sofern sie unter Angabe des Grundes innert 30 Tagen nach Wegfall des Hindernisses darum ersucht und die versäumte Rechtshandlung nachholt.
 
@@ -354,7 +354,7 @@ Die Parteien haben Anspruch auf rechtliches Gehör. Sie müssen nicht angehört 
 
 <sup>3</sup> Kommen die versicherte Person oder andere Personen, die Leistungen beanspruchen, den Auskunfts- oder Mitwirkungspflichten in unentschuldbarer Weise nicht nach, so kann der Versicherungsträger auf Grund der Akten verfügen oder die Erhebungen einstellen und Nichteintreten beschliessen. Er muss diese Personen vorher schriftlich mahnen und auf die Rechtsfolgen hinweisen; ihnen ist eine angemessene Bedenkzeit einzuräumen.
 
-###### Art. 43a[^29] Observation
+###### Art. 43a[^30] Observation
 
 <sup>1</sup>
 
@@ -376,7 +376,7 @@ Die versicherte Person darf nur observiert werden, wenn sie sich:
 
 <sup>5</sup> Eine Observation darf an höchstens 30 Tagen innerhalb von sechs Monaten ab dem ersten Observationstag stattfinden. Dieser Zeitraum kann um höchstens weitere sechs Monate verlängert werden, wenn hinreichende Gründe dafür bestehen.
 
-<sup>6</sup> Der Versicherungsträger kann externe Spezialistinnen und Spezialisten mit der Observation beauftragen. Diese unterliegen der Schweigepflicht nach Artikel 33 und dürfen die gesammelten Informationen ausschliesslich im Rahmen ihres Auftrags verwenden. Der Versicherungsträger kann das Material einer Observation, die von einem anderen Versicherungsträger oder einem Versicherer nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^30] selbst oder in deren Auftrag durchgeführt wurde, verwenden, wenn bei der Observation die Voraussetzungen nach den Absätzen 1~~–~~5 erfüllt waren.
+<sup>6</sup> Der Versicherungsträger kann externe Spezialistinnen und Spezialisten mit der Observation beauftragen. Diese unterliegen der Schweigepflicht nach Artikel 33 und dürfen die gesammelten Informationen ausschliesslich im Rahmen ihres Auftrags verwenden. Der Versicherungsträger kann das Material einer Observation, die von einem anderen Versicherungsträger oder einem Versicherer nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^31] selbst oder in deren Auftrag durchgeführt wurde, verwenden, wenn bei der Observation die Voraussetzungen nach den Absätzen 1~~–~~5 erfüllt waren.
 
 <sup>7</sup> Spätestens vor Erlass der Verfügung über die Leistung informiert der Versicherungsträger die betroffene Person über den Grund, die Art und die Dauer der erfolgten Observation.
 
@@ -395,7 +395,7 @@ Der Bundesrat regelt:
 - b. die Aufbewahrung und Vernichtung des Observationsmaterials;
 - c. die Anforderungen an die Spezialistinnen und Spezialisten, die mit der Observation beauftragt werden.
 
-###### Art. 43b[^31] Observation: Genehmigung des Einsatzes von technischen Instrumenten zur Standortbestimmung
+###### Art. 43b[^32] Observation: Genehmigung des Einsatzes von technischen Instrumenten zur Standortbestimmung
 
 <sup>1</sup>
 
@@ -431,7 +431,7 @@ Muss der Versicherungsträger zur Abklärung des Sachverhaltes ein Gutachten ein
 
 <sup>3</sup> Die Kosten können der Partei auferlegt werden, wenn sie trotz Aufforderung und Androhung der Folgen die Abklärung in unentschuldbarer Weise verhindert oder erschwert hat.
 
-<sup>4</sup> Hat eine versicherte Person wissentlich mit unwahren Angaben oder in anderer rechtswidriger Weise eine Versicherungsleistung erwirkt oder zu erwirken versucht, so kann ihr der Versicherungsträger die Mehrkosten auferlegen, die ihm durch den Beizug von Spezialistinnen und Spezialisten, die zur Bekämpfung des unrechtmässigen Leistungsbezugs mit der Durchführung der Observationen beauftragt wurden, entstanden sind.[^32] [^33]
+<sup>4</sup> Hat eine versicherte Person wissentlich mit unwahren Angaben oder in anderer rechtswidriger Weise eine Versicherungsleistung erwirkt oder zu erwirken versucht, so kann ihr der Versicherungsträger die Mehrkosten auferlegen, die ihm durch den Beizug von Spezialistinnen und Spezialisten, die zur Bekämpfung des unrechtmässigen Leistungsbezugs mit der Durchführung der Observationen beauftragt wurden, entstanden sind.[^33] [^34]
 
 ###### Art. 46 Aktenführung
 
@@ -445,7 +445,7 @@ Sofern überwiegende Privatinteressen gewahrt bleiben, steht die Akteneinsicht z
 
 - a. der versicherten Person für die sie betreffenden Daten;
 - b. den Parteien für die Daten, die sie benötigen, um einen Anspruch oder eine Verpflichtung nach einem Sozialversicherungsgesetz zu wahren oder zu erfüllen oder um ein Rechtsmittel gegen eine auf Grund desselben Gesetzes erlassene Verfügung geltend zu machen;
-- c. Behörden, die zuständig sind für Beschwerden gegen auf Grund eines Sozialversicherungsgesetzes[^34] erlassene Verfügungen, für die zur Erfüllung dieser Aufgabe erforderlichen Daten;
+- c. Behörden, die zuständig sind für Beschwerden gegen auf Grund eines Sozialversicherungsgesetzes[^35] erlassene Verfügungen, für die zur Erfüllung dieser Aufgabe erforderlichen Daten;
 - d. der haftpflichtigen Person und ihrem Versicherer für die Daten, die sie benötigen, um eine Rückgriffsforderung der Sozialversicherung zu beurteilen.
 
 <sup>2</sup> Handelt es sich um Gesundheitsdaten, deren Bekanntgabe sich für die zur Einsicht berechtigte Person gesundheitlich nachteilig auswirken könnte, so kann von ihr verlangt werden, dass sie einen Arzt oder eine Ärztin bezeichnet, der oder die ihr diese Daten bekannt gibt.
@@ -464,7 +464,7 @@ Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, so darf auf d
 
 <sup>4</sup> Erlässt ein Versicherungsträger eine Verfügung, welche die Leistungspflicht eines anderen Trägers berührt, so hat er auch ihm die Verfügung zu eröffnen. Dieser kann die gleichen Rechtsmittel ergreifen wie die versicherte Person.
 
-<sup>5</sup> Der Versicherungsträger kann in seiner Verfügung einer Einsprache oder Beschwerde die aufschiebende Wirkung entziehen, auch wenn die Verfügung eine Geldleistung zum Gegenstand hat. Ausgenommen sind Verfügungen über die Rückerstattung unrechtmässig bezogener Leistungen.[^35]
+<sup>5</sup> Der Versicherungsträger kann in seiner Verfügung einer Einsprache oder Beschwerde die aufschiebende Wirkung entziehen, auch wenn die Verfügung eine Geldleistung zum Gegenstand hat. Ausgenommen sind Verfügungen über die Rückerstattung unrechtmässig bezogener Leistungen.[^36]
 
 ###### Art. 50 Vergleich
 
@@ -488,9 +488,9 @@ Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, so darf auf d
 
 <sup>3</sup> Das Einspracheverfahren ist kostenlos. Parteientschädigungen werden in der Regel nicht ausgerichtet.
 
-<sup>4</sup> Der Versicherungsträger kann in seinem Einspracheentscheid einer allfälligen Beschwerde die aufschiebende Wirkung entziehen, auch wenn der Einspracheentscheid eine Geldleistung zum Gegenstand hat. Ausgenommen sind Einspracheentscheide über die Rückerstattung unrechtmässig bezogener Leistungen.[^36]
+<sup>4</sup> Der Versicherungsträger kann in seinem Einspracheentscheid einer allfälligen Beschwerde die aufschiebende Wirkung entziehen, auch wenn der Einspracheentscheid eine Geldleistung zum Gegenstand hat. Ausgenommen sind Einspracheentscheide über die Rückerstattung unrechtmässig bezogener Leistungen.[^37]
 
-###### Art. 52a[^37] Vorsorgliche Einstellung von Leistungen
+###### Art. 52a[^38] Vorsorgliche Einstellung von Leistungen
 
 Der Versicherungsträger kann die Ausrichtung von Leistungen vorsorglich einstellen, wenn die versicherte Person die Meldepflicht nach Artikel 31 Absatz 1 verletzt hat, einer Lebens- oder Zivilstandskontrolle nicht fristgerecht nachgekommen ist oder der begründete Verdacht besteht, dass sie die Leistungen unrechtmässig erwirkt.
 
@@ -512,13 +512,13 @@ Verfügungen und Einspracheentscheide sind vollstreckbar, wenn:
 - b. sie zwar noch angefochten werden können, die zulässige Einsprache oder Beschwerde aber keine aufschiebende Wirkung hat;
 - c. einer Einsprache oder Beschwerde die aufschiebende Wirkung entzogen wird.
 
-<sup>2</sup> Vollstreckbare Verfügungen und Einspracheentscheide, die auf Geldzahlung oder Sicherheitsleistung gerichtet sind, stehen vollstreckbaren Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^38] über Schuldbetreibung und Konkurs gleich.
+<sup>2</sup> Vollstreckbare Verfügungen und Einspracheentscheide, die auf Geldzahlung oder Sicherheitsleistung gerichtet sind, stehen vollstreckbaren Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^39] über Schuldbetreibung und Konkurs gleich.
 
 ###### Art. 55 Besondere Verfahrensregeln
 
-<sup>1</sup> In den Artikeln 27–54 oder in den Einzelgesetzen nicht abschliessend geregelte Verfahrensbereiche bestimmen sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^39].
+<sup>1</sup> In den Artikeln 27–54 oder in den Einzelgesetzen nicht abschliessend geregelte Verfahrensbereiche bestimmen sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^40].
 
-<sup>1bis</sup> Der Bundesrat kann vorsehen, dass die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968 über den elektronischen Verkehr mit Behörden auch für Verfahren nach diesem Gesetz gelten.[^40]
+<sup>1bis</sup> Der Bundesrat kann vorsehen, dass die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968 über den elektronischen Verkehr mit Behörden auch für Verfahren nach diesem Gesetz gelten.[^41]
 
 <sup>2</sup> Das Verfahren vor einer Bundesbehörde richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968, ausser wenn sie über sozialversicherungsrechtliche Leistungen, Forderungen und Anordnungen entscheidet.
 
@@ -554,22 +554,22 @@ Zur Beschwerde ist berechtigt, wer durch die angefochtene Verfügung oder den Ei
 
 ###### Art. 61 Verfahrensregeln
 
-Das Verfahren vor dem kantonalen Versicherungsgericht bestimmt sich unter Vorbehalt von Artikel 1 Absatz 3 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^41] nach kantonalem Recht. Es hat folgenden Anforderungen zu genügen:
+Das Verfahren vor dem kantonalen Versicherungsgericht bestimmt sich unter Vorbehalt von Artikel 1 Absatz 3 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^42] nach kantonalem Recht. Es hat folgenden Anforderungen zu genügen:
 
-- a.[^42] Das Verfahren muss einfach, rasch und in der Regel öffentlich sein.
+- a.[^43] Das Verfahren muss einfach, rasch und in der Regel öffentlich sein.
 - b. Die Beschwerde muss eine gedrängte Darstellung des Sachverhaltes, ein Rechtsbegehren und eine kurze Begründung enthalten. Genügt sie diesen Anforderungen nicht, so setzt das Versicherungsgericht der Beschwerde führenden Person eine angemessene Frist zur Verbesserung und verbindet damit die Androhung, dass sonst auf die Beschwerde nicht eingetreten wird.
 - c. Das Versicherungsgericht stellt unter Mitwirkung der Parteien die für den Entscheid erheblichen Tatsachen fest; es erhebt die notwendigen Beweise und ist in der Beweiswürdigung frei.
 - d. Das Versicherungsgericht ist an die Begehren der Parteien nicht gebunden. Es kann eine Verfügung oder einen Einspracheentscheid zu Ungunsten der Beschwerde führenden Person ändern oder dieser mehr zusprechen, als sie verlangt hat, wobei den Parteien vorher Gelegenheit zur Stellungnahme sowie zum Rückzug der Beschwerde zu geben ist.
 - e. Rechtfertigen es die Umstände, so können die Parteien zur Verhandlung vorgeladen werden.
 - f. Das Recht, sich verbeiständen zu lassen, muss gewährleistet sein. Wo die Verhältnisse es rechtfertigen, wird der Beschwerde führenden Person ein unentgeltlicher Rechtsbeistand bewilligt.
-- f<sup>bis</sup>.[^43] Bei Streitigkeiten über Leistungen ist das Verfahren kostenpflichtig, wenn dies im jeweiligen Einzelgesetz vorgesehen ist; sieht das Einzelgesetz keine Kostenpflicht bei solchen Streitigkeiten vor, so kann das Gericht einer Partei, die sich mutwillig oder leichtsinnig verhält, Gerichtskosten auferlegen.
+- f<sup>bis</sup>.[^44] Bei Streitigkeiten über Leistungen ist das Verfahren kostenpflichtig, wenn dies im jeweiligen Einzelgesetz vorgesehen ist; sieht das Einzelgesetz keine Kostenpflicht bei solchen Streitigkeiten vor, so kann das Gericht einer Partei, die sich mutwillig oder leichtsinnig verhält, Gerichtskosten auferlegen.
 - g. Die obsiegende Beschwerde führende Person hat Anspruch auf Ersatz der Parteikosten. Diese werden vom Versicherungsgericht festgesetzt und ohne Rücksicht auf den Streitwert nach der Bedeutung der Streitsache und nach der Schwierigkeit des Prozesses bemessen.
 - h. Die Entscheide werden, versehen mit einer Begründung und einer Rechtsmittelbelehrung sowie mit den Namen der Mitglieder des Versicherungsgerichts schriftlich eröffnet.
 - i. Die Revision von Entscheiden wegen Entdeckung neuer Tatsachen oder Beweismittel oder wegen Einwirkung durch Verbrechen oder Vergehen muss gewährleistet sein.
 
-###### Art. 62[^44] Bundesgericht
+###### Art. 62[^45] Bundesgericht
 
-<sup>1</sup> Gegen Entscheide der kantonalen Versicherungsgerichte kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^45] beim Bundesgericht Beschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide der kantonalen Versicherungsgerichte kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^46] beim Bundesgericht Beschwerde geführt werden.
 
 <sup>1bis</sup> Der Bundesrat regelt das Beschwerderecht der Durchführungsorgane der einzelnen Sozialversicherungen vor dem Bundesgericht.
 
@@ -622,7 +622,7 @@ Renten und Abfindungen werden nach den Bestimmungen des jeweiligen Einzelgesetze
 
 - a. von der Alters- und Hinterlassenenversicherung oder der Invalidenversicherung;
 - b. von der Militärversicherung oder der Unfallversicherung;
-- c. von der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge nach dem Bundesgesetz vom 25. Juni 1982[^46] über die berufliche Alters‑, Hinterlassenen- und Invalidenvorsorge (BVG).
+- c. von der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge nach dem Bundesgesetz vom 25. Juni 1982[^47] über die berufliche Alters‑, Hinterlassenen- und Invalidenvorsorge (BVG).
 
 <sup>3</sup>
 
@@ -635,7 +635,7 @@ Hilflosenentschädigungen werden nach den Bestimmungen des jeweiligen Einzelgese
 
 <sup>1</sup> Hält sich eine taggeld- oder rentenberechtigte Person zu Lasten der Sozialversicherung in einer Heilanstalt auf, so kann der für die Heilbehandlung leistungspflichtige Sozialversicherungsträger je nach den Familienlasten der versicherten Person die Vergütung für die Unterhaltskosten in der Heilanstalt um einen festen Betrag herabsetzen. Dieser Abzug kann auf dem Taggeld oder der Rente einbehalten werden.
 
-<sup>2</sup> Hält sich eine Bezügerin oder ein Bezüger einer Hilflosenentschädigung zu Lasten der Sozialversicherung in einer Heilanstalt auf, so entfällt der Anspruch auf die Entschädigung für jeden vollen Kalendermonat des Aufenthalts in der Heilanstalt.[^47]
+<sup>2</sup> Hält sich eine Bezügerin oder ein Bezüger einer Hilflosenentschädigung zu Lasten der Sozialversicherung in einer Heilanstalt auf, so entfällt der Anspruch auf die Entschädigung für jeden vollen Kalendermonat des Aufenthalts in der Heilanstalt.[^48]
 
 ###### Art. 68 Taggelder und Renten
 
@@ -658,9 +658,9 @@ Taggelder werden unter Vorbehalt der Überentschädigung kumulativ zu Renten and
 Vorleistungspflichtig sind:
 
 - a. die Krankenversicherung für Sachleistungen und Taggelder, deren Übernahme durch die Krankenversicherung, die Unfallversicherung, die Militärversicherung oder die Invalidenversicherung umstritten ist;
-- b.[^48] die Arbeitslosenversicherung für Leistungen, deren Übernahme durch die Arbeitslosenversicherung, die Krankenversicherung, die Unfallversicherung, die Militärversicherung oder die Invalidenversicherung umstritten ist;
+- b.[^49] die Arbeitslosenversicherung für Leistungen, deren Übernahme durch die Arbeitslosenversicherung, die Krankenversicherung, die Unfallversicherung, die Militärversicherung oder die Invalidenversicherung umstritten ist;
 - c. die Unfallversicherung für Leistungen, deren Übernahme durch die Unfallversicherung oder die Militärversicherung umstritten ist;
-- d. die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nach BVG[^49] für Renten, deren Übernahme durch die Unfall‑ beziehungsweise Militärversicherung oder die berufliche Alters‑, Hinterlassenen‑ und Invalidenvorsorge nach BVG umstritten ist.
+- d. die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge nach BVG[^50] für Renten, deren Übernahme durch die Unfall‑ beziehungsweise Militärversicherung oder die berufliche Alters‑, Hinterlassenen‑ und Invalidenvorsorge nach BVG umstritten ist.
 
 <sup>3</sup> Die berechtigte Person hat sich bei den in Frage kommenden Sozialversicherungen anzumelden.
 
@@ -686,7 +686,7 @@ Der vorleistungspflichtige Versicherungsträger erbringt die Leistungen nach den
 
 <sup>1</sup> Die Ansprüche der versicherten Person und ihrer Hinterlassenen gehen nur so weit auf den Versicherungsträger über, als dessen Leistungen zusammen mit dem vom Dritten für den gleichen Zeitraum geschuldeten Ersatz den entsprechenden Schaden übersteigen.
 
-<sup>2</sup> Hat jedoch der Versicherungsträger seine Leistungen im Sinne von Artikel 21 Absatz 1, 2 oder 4 gekürzt, so gehen die Ansprüche der versicherten Person und ihrer Hinterlassenen so weit auf den Versicherungsträger über, als dessen ungekürzte Leistungen zusammen mit dem vom Dritten für den gleichen Zeitraum geschuldeten Ersatz den entsprechenden Schaden übersteigen würden.[^50]
+<sup>2</sup> Hat jedoch der Versicherungsträger seine Leistungen im Sinne von Artikel 21 Absatz 1, 2 oder 4 gekürzt, so gehen die Ansprüche der versicherten Person und ihrer Hinterlassenen so weit auf den Versicherungsträger über, als dessen ungekürzte Leistungen zusammen mit dem vom Dritten für den gleichen Zeitraum geschuldeten Ersatz den entsprechenden Schaden übersteigen würden.[^51]
 
 <sup>3</sup> Die Ansprüche, die nicht auf den Versicherungsträger übergehen, bleiben der versicherten Person und ihren Hinterlassenen gewahrt. Kann nur ein Teil des vom Dritten geschuldeten Ersatzes eingebracht werden, so sind daraus zuerst die Ansprüche der versicherten Person und ihrer Hinterlassenen zu befriedigen.
 
@@ -700,12 +700,12 @@ Leistungen gleicher Art sind namentlich:
 
 - a. vom Versicherungsträger und von Dritten zu erbringende Vergütungen für Heilungs- und Eingliederungskosten;
 - b. Taggeld und Ersatz für Arbeitsunfähigkeit;
-- c.[^51] Invalidenrenten beziehungsweise an deren Stelle ausgerichtete Altersrenten und Ersatz für Erwerbsunfähigkeit sowie Ersatz für Rentenschaden;
-- d.[^52] Leistungen für Hilflosigkeit, Assistenzbeitrag und Vergütungen für Pflegekosten sowie andere aus der Hilflosigkeit erwachsende Kosten;
+- c.[^52] Invalidenrenten beziehungsweise an deren Stelle ausgerichtete Altersrenten und Ersatz für Erwerbsunfähigkeit sowie Ersatz für Rentenschaden;
+- d.[^53] Leistungen für Hilflosigkeit, Assistenzbeitrag und Vergütungen für Pflegekosten sowie andere aus der Hilflosigkeit erwachsende Kosten;
 - e. Integritätsentschädigung und Genugtuung;
 - f. Hinterlassenenrenten und Ersatz für Versorgerschaden;
 - g. Bestattungs- und Todesfallkosten;
-- h.[^53] Abklärungskosten und Kosten der Schadenermittlung.
+- h.[^54] Abklärungskosten und Kosten der Schadenermittlung.
 
 ###### Art. 75 Einschränkung des Rückgriffs
 
@@ -713,13 +713,13 @@ Leistungen gleicher Art sind namentlich:
 
 <sup>2</sup> Die gleiche Einschränkung gilt für den Rückgriffsanspruch aus einem Berufsunfall gegen den Arbeitgeber der versicherten Person, gegen dessen Familienangehörige und gegen dessen Arbeitnehmerinnen und Arbeitnehmer.
 
-<sup>3</sup> Die Einschränkung des Rückgriffsrechts des Versicherungsträgers entfällt, wenn und soweit die Person, gegen welche Rückgriff genommen wird, obligatorisch haftpflichtversichert ist.[^54]
+<sup>3</sup> Die Einschränkung des Rückgriffsrechts des Versicherungsträgers entfällt, wenn und soweit die Person, gegen welche Rückgriff genommen wird, obligatorisch haftpflichtversichert ist.[^55]
 
-# 5a. Kapitel:[^55] Durchführung internationaler Sozialversicherungsabkommen
+# 5a. Kapitel:[^56] Durchführung internationaler Sozialversicherungsabkommen
 
 ###### Art. 75a Zuständige Stellen
 
-Der Bundesrat bestimmt die Stellen, die damit beauftragt sind, für die einzelnen Sozialversicherungen die Aufgaben, insbesondere als zuständige Behörde, Verbindungsstelle und zuständiger Träger, gemäss den Erlassen in der für die Schweiz verbindlichen Fassung von Anhang II des Freizügigkeitsabkommens[^56] und gemäss anderen internationalen Abkommen über die soziale Sicherheit wahrzunehmen.
+Der Bundesrat bestimmt die Stellen, die damit beauftragt sind, für die einzelnen Sozialversicherungen die Aufgaben, insbesondere als zuständige Behörde, Verbindungsstelle und zuständiger Träger, gemäss den Erlassen in der für die Schweiz verbindlichen Fassung von Anhang II des Freizügigkeitsabkommens[^57] und gemäss anderen internationalen Abkommen über die soziale Sicherheit wahrzunehmen.
 
 ###### Art. 75b Infrastruktur für die Durchführung
 
@@ -731,7 +731,7 @@ Der Bundesrat bestimmt die Stellen, die damit beauftragt sind, für die einzelne
 
 <sup>1</sup> Die Bundesstellen nach Artikel 75*b* erheben bei den zuständigen Trägern nach Artikel 75*a* Gebühren für den Anschluss an die Infrastruktur zum Zweck des elektronischen Datenaustausches mit dem Ausland und für deren Benutzung.
 
-<sup>2</sup> Der Bundesrat regelt die Gebühren im Rahmen von Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^57]. Er hört vorgängig die betroffenen Stellen an. Er berücksichtigt bei der Bemessung der Gebühren den Umfang der Benutzung der Infrastruktur.
+<sup>2</sup> Der Bundesrat regelt die Gebühren im Rahmen von Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^58]. Er hört vorgängig die betroffenen Stellen an. Er berücksichtigt bei der Bemessung der Gebühren den Umfang der Benutzung der Infrastruktur.
 
 # 6. Kapitel: Verschiedene Bestimmungen
 
@@ -751,19 +751,19 @@ Die Träger der Sozialversicherung haben den Aufsichtsbehörden alle Auskünfte 
 
 <sup>2</sup> Die zuständige Behörde entscheidet durch Verfügung über Ersatzforderungen.
 
-<sup>3</sup> Die subsidiäre Haftung des Bundes für ausserhalb der ordentlichen Bundesverwaltung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 1958[^58].
+<sup>3</sup> Die subsidiäre Haftung des Bundes für ausserhalb der ordentlichen Bundesverwaltung stehende Organisationen richtet sich nach Artikel 19 des Verantwortlichkeitsgesetzes vom 14. März 1958[^59].
 
 <sup>4</sup> Für die Verfahren nach den Absätzen 1 und 3 gelten die Bestimmungen dieses Gesetzes. Ein Einspracheverfahren wird nicht durchgeführt. Die Artikel 3–9, 11, 12, 20 Absatz 1, 21 und 23 des Verantwortlichkeitsgesetzes vom 14. März 1958 sind sinngemäss anwendbar.
 
-<sup>5</sup> Personen, die als Organe oder Funktionäre eines Versicherungsträgers, einer Revisions- oder Kontrollstelle handeln oder denen durch die Einzelgesetze bestimmte Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch[^59].
+<sup>5</sup> Personen, die als Organe oder Funktionäre eines Versicherungsträgers, einer Revisions- oder Kontrollstelle handeln oder denen durch die Einzelgesetze bestimmte Aufgaben übertragen wurden, unterliegen der gleichen strafrechtlichen Verantwortlichkeit wie Behördemitglieder und Beamte nach dem Strafgesetzbuch[^60].
 
 ###### Art. 79 Strafbestimmungen
 
-<sup>1</sup> Die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches[^60] sowie Artikel 6 des Bundesgesetzes vom 22. März 1974[^61] über das Verwaltungsstrafrecht finden Anwendung.[^62]
+<sup>1</sup> Die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches[^61] sowie Artikel 6 des Bundesgesetzes vom 22. März 1974[^62] über das Verwaltungsstrafrecht finden Anwendung.[^63]
 
 <sup>2</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>3</sup> Der Versicherungsträger kann in Strafverfahren wegen Verletzung von Artikel 148*a*des Strafgesetzbuches und Artikel 87 des Bundesgesetzes vom 20. Dezember 1946[^63] über die Alters- und Hinterlassenenversicherung die Rechte einer Privatklägerschaft wahrnehmen.[^64]
+<sup>3</sup> Der Versicherungsträger kann in Strafverfahren wegen Verletzung von Artikel 148*a*des Strafgesetzbuches und Artikel 87 des Bundesgesetzes vom 20. Dezember 1946[^64] über die Alters- und Hinterlassenenversicherung die Rechte einer Privatklägerschaft wahrnehmen.[^65]
 
 ###### Art. 80 Steuerfreiheit der Versicherungsträger
 
@@ -779,11 +779,11 @@ Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die Ausführungsbesti
 
 ###### Art. 82 Übergangsbestimmungen
 
-<sup>1</sup> Materielle Bestimmungen dieses Gesetzes sind auf die bei seinem Inkrafttreten laufenden Leistungen und festgesetzten Forderungen nicht anwendbar. Wegen Selbstverschulden gekürzte oder verweigerte Invaliden- oder Hinterlassenenrenten werden jedoch auf Antrag überprüft und gegebenenfalls frühestens vom Inkrafttreten dieses Gesetzes an auf Grund von Artikel 21 Absatz 1 und 2 neu festgesetzt.
+<sup>1</sup> Materielle Bestimmungen dieses Gesetzes sind auf die bei seinem Inkrafttreten laufenden Leistungen und festgesetzten Forderungen nicht anwendbar. Wegen Selbstverschulden gekürzte oder verweigerte Invaliden- oder Hinterlassenenrenten <br><br><br>werden jedoch auf Antrag überprüft und gegebenenfalls frühestens vom Inkrafttreten dieses Gesetzes an auf Grund von Artikel 21 Absatz 1 und 2 neu festgesetzt.
 
-<sup>2</sup> ...[^65]
+<sup>2</sup> ...[^66]
 
-###### Art. 82a[^66] Übergangsbestimmung zur Änderung vom 21. Juni 2019
+###### Art. 82a[^67] Übergangsbestimmung zur Änderung vom 21. Juni 2019
 
 Für im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2019 beim erstinstanzlichen Gericht hängige Beschwerden gilt das bisherige Recht.
 
@@ -801,13 +801,13 @@ Für im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2019 beim erstin
 
 <sup>3</sup> Artikel 83 Absatz 2 tritt am ersten Tag des zweiten Monats nach dem unbenützten Ablauf der Referendumsfrist oder mit seiner Annahme in der Volksabstimmung in Kraft.
 
-Datum des Inkrafttretens:[^67] 1. Januar 2003 <sup><br></sup>Art. 83 Abs. 2: 1. März 2001
+Datum des Inkrafttretens:[^68] 1. Januar 2003 <sup><br></sup>Art. 83 Abs. 2: 1. März 2001
 
 Anhang
 
 # Änderung bisherigen Rechts
 
-...[^68]
+...[^69]
 
 [^1]: SR 101
 [^2]: BBl 1991 II 185
@@ -831,49 +831,50 @@ Anhang
 [^20]: Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 [^21]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
 [^22]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^23]: SR 0.142.112.681
-[^24]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^25]: Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^26]: Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^23]: Die Berichtigung der RedK der BVers vom 3. Nov. 2021, publiziert am 10. Nov. 2021 betrifft nur den italienischen Text (AS 2021 658).
+[^24]: SR 0.142.112.681
+[^25]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^26]: Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 [^27]: Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 [^28]: Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^29]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
-[^30]: SR 961.01
-[^31]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
-[^32]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-[^33]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^34]: Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
-[^35]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^29]: Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^30]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
+[^31]: SR 961.01
+[^32]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
+[^33]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^34]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^35]: Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
 [^36]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
 [^37]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^38]: SR 281.1
-[^39]: SR 172.021
-[^40]: Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^41]: SR 172.021
-[^42]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^43]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^44]: Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^45]: SR 173.110
-[^46]: SR 831.40
-[^47]: Fassung gemäss Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^48]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^49]: SR 831.40
-[^50]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^38]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^39]: SR 281.1
+[^40]: SR 172.021
+[^41]: Eingefügt durch Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^42]: SR 172.021
+[^43]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^44]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^45]: Fassung gemäss Anhang Ziff. 106 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^46]: SR 173.110
+[^47]: SR 831.40
+[^48]: Fassung gemäss Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^49]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^50]: SR 831.40
 [^51]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^52]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^53]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^54]: Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^55]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^56]: SR 0.142.112.681
-[^57]: SR 172.010
-[^58]: SR 170.32
-[^59]: SR 311.0
+[^52]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^53]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^54]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^55]: Eingefügt durch Anhang Ziff. 2 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^56]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^57]: SR 0.142.112.681
+[^58]: SR 172.010
+[^59]: SR 170.32
 [^60]: SR 311.0
-[^61]: SR 313.0
-[^62]: Fassung gemäss Anhang 1 Ziff. II 28 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^63]: SR 831.10
-[^64]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
-[^65]: Aufgehoben durch Ziff. II 38 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^66]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607). Berichtigung der RedK der BVers vom 19. Mai 2021, publiziert am 18. Juni 2021 (AS 2021 358).
-[^67]: BRB vom 11. Sept. 2002
-[^68]: Die Änd. können unter AS 2002 3453 3472 3475 3371 konsultiert werden.
+[^61]: SR 311.0
+[^62]: SR 313.0
+[^63]: Fassung gemäss Anhang 1 Ziff. II 28 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^64]: SR 831.10
+[^65]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
+[^66]: Aufgehoben durch Ziff. II 38 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^67]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607). Berichtigung der RedK der BVers vom 19. Mai 2021, publiziert am 18. Juni 2021 (AS 2021 358).
+[^68]: BRB vom 11. Sept. 2002
+[^69]: Die Änd. können unter AS 2002 3453 3472 3475 3371 konsultiert werden.
