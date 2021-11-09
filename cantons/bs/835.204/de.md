@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.204"
 title: "Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung von Kulturschaffenden"
 lang: "de"
-version: "2021-04-28"
-source: "https://www.lexfind.ch/tolv/209839/de"
+version: "2021-11-10"
+source: "https://www.lexfind.ch/tolv/210254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33347"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Existenzsicherung von Kulturschaffenden: Covid-19-Verordnung
 Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung
 von Kulturschaffenden
 (Covid-19-Verordnung Kulturschaffende)
-Vom 9. Februar 2021 (Stand 28. April 2021)
+Vom 9. Februar 2021 (Stand 10. November 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 Abs. 1 lit. c und d des Gesetzes betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 1), unter Verweis auf seine Erläuterungen Nr. P200528,
 beschliesst:
@@ -101,7 +101,8 @@ Die Kulturschaffenden reichen das Gesuch mit den notwendigen Unterlagen ein. Mit
 Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 3
 Gesuche für den Zeitraum November 2020 bis April 2021 sind bis am 31. Mai 2021 einzureichen.
-Gesuche für den Zeitraum Mai 2021 bis August 2021 sind bis am 30. September 2021 einzureichen. 7)
+Gesuche für den Zeitraum Mai 2021 bis August 2021 sind bis am 30. September 2021 einzureichen.
+Gesuche für den Zeitraum September 2021 bis Dezember 2021 sind bis am 31. Januar 2022 einzurei chen. 7)
 1
 2
 
@@ -142,7 +143,7 @@ zum 31. Dezember 2021. 8)
 
 Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
 Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
-Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
-Die Befristung der Verordnung wird neu bis 31. Januar 2022 festgelegt (RRB vom 20. 4. 2021, KB 15. 5. 2021).
+Fassung vom 9. November 2021, in Kraft seit 10. November 2021 (KB 10.11.2021)
+Die Befristung der Verordnung wird neu bis 31. Mai 2022 festgelegt (RRB vom 9. 11. 2021, KB 10. 11. 2021).
 
 2
