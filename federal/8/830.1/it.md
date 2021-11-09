@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2021-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210618/it/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210618-it-xml-1.xml"
+version: "2021-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20211110/it/xml/fedlex-data-admin-ch-eli-cc-2002-510-20211110-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla parte generale del diritto delle assicurazioni sociali
 
 (LPGA)
 
-del 6 ottobre 2000 (Stato 18 giugno 2021)
+del 6 ottobre 2000 (Stato 10 novembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -263,14 +263,14 @@ Tutti gli organi esecutivi delle assicurazioni sociali hanno l’obbligo di acce
 
 Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, distretti, circoli e Comuni comunicano gratuitamente agli organi delle singole assicurazioni sociali, su richiesta scritta e motivata nei singoli casi, i dati necessari per:
 
-- a. determinare, modificare o restituire prestazioni;
+- a.[^26] determinare o modificare prestazioni o chiederne la restituzione;
 - b. prevenire versamenti indebiti;
 - c. fissare e riscuotere i contributi;
 - d. intraprendere azioni di regresso contro terzi responsabili.
 
 <sup>2</sup> Alle stesse condizioni gli organi delle singole assicurazioni sociali si prestano reciprocamente assistenza.
 
-<sup>3</sup> Gli organi di cui all’articolo 75*a* si comunicano reciprocamente i dati necessari per l’adempimento dei loro compiti secondo l’allegato II dell’Accordo del 21 giugno 1999[^26] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone) e secondo altre convenzioni internazionali in materia di sicurezza sociale.[^27]
+<sup>3</sup> Gli organi di cui all’articolo 75*a* si comunicano reciprocamente i dati necessari per l’adempimento dei loro compiti secondo l’allegato II dell’Accordo del 21 giugno 1999[^27] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone) e secondo altre convenzioni internazionali in materia di sicurezza sociale.[^28]
 
 ###### Art. 33 Obbligo del segreto
 
@@ -312,9 +312,9 @@ Sono considerate parti le persone i cui diritti o obblighi derivano dall’assic
 
 <sup>2</sup> Se non deve essere notificato alle parti, esso inizia a decorrere il giorno dopo l’evento che lo ha provocato.
 
-<sup>2bis</sup> Una comunicazione consegnata soltanto contro firma del destinatario o di un’altra persona autorizzata a ritirarla è considerata avvenuta il più tardi il settimo giorno dopo il primo infruttuoso tentativo di recapito.[^28]
+<sup>2bis</sup> Una comunicazione consegnata soltanto contro firma del destinatario o di un’altra persona autorizzata a ritirarla è considerata avvenuta il più tardi il settimo giorno dopo il primo infruttuoso tentativo di recapito.[^29]
 
-<sup>3</sup> Se l’ultimo giorno del termine è un sabato, una domenica o un giorno festivo riconosciuto dal diritto federale o cantonale, il termine scade il primo giorno feriale seguente. È determinante il diritto del Cantone in cui ha domicilio o sede la parte o il suo rappresentante.[^29]
+<sup>3</sup> Se l’ultimo giorno del termine è un sabato, una domenica o un giorno festivo riconosciuto dal diritto federale o cantonale, il termine scade il primo giorno feriale seguente. È determinante il diritto del Cantone in cui ha domicilio o sede la parte o il suo rappresentante.[^30]
 
 <sup>4</sup>
 
@@ -322,7 +322,7 @@ I termini stabiliti dalla legge o dall’autorità in giorni o in mesi non decor
 
 - a. dal settimo giorno precedente la Pasqua al settimo giorno successivo alla Pasqua incluso;
 - b. dal 15 luglio al 15 agosto incluso;
-- c.[^30] dal 18 dicembre al 2 gennaio incluso.
+- c.[^31] dal 18 dicembre al 2 gennaio incluso.
 
 ###### Art. 39 Osservanza dei termini
 
@@ -338,7 +338,7 @@ I termini stabiliti dalla legge o dall’autorità in giorni o in mesi non decor
 
 <sup>3</sup> Il termine stabilito dall’assicuratore può essere prorogato, purché sussistano motivi sufficienti, se la parte ne fa richiesta prima della scadenza.
 
-###### Art. 41[^31] Restituzione in termini
+###### Art. 41[^32] Restituzione in termini
 
 Se il richiedente o il suo rappresentante è stato impedito, senza sua colpa, di agire entro il termine stabilito, lo stesso è restituito, sempre che l’interessato lo domandi adducendone i motivi entro 30 giorni dalla cessazione dell’impedimento e compia l’atto omesso.
 
@@ -352,9 +352,9 @@ Le parti hanno il diritto di essere sentite. Non devono obbligatoriamente essere
 
 <sup>2</sup> Se sono necessari e ragionevolmente esigibili esami medici o specialistici per la valutazione del caso, l’assicurato deve sottoporvisi.
 
-<sup>3</sup> Se l’assicurato o altre persone che pretendono prestazioni, nonostante un’ingiunzione, rifiutano in modo ingiustificato di compiere il loro dovere d’informare o di collaborare, l’assicuratore può, dopo diffida scritta e avvertimento delle conseguenze giuridiche e dopo aver impartito un adeguato termine di riflessione, decidere in base agli atti o chiudere l’inchiesta e decidere di non entrare in materia[^32].
+<sup>3</sup> Se l’assicurato o altre persone che pretendono prestazioni, nonostante un’ingiunzione, rifiutano in modo ingiustificato di compiere il loro dovere d’informare o di collaborare, l’assicuratore può, dopo diffida scritta e avvertimento delle conseguenze giuridiche e dopo aver impartito un adeguato termine di riflessione, decidere in base agli atti o chiudere l’inchiesta e decidere di non entrare in materia[^33].
 
-###### Art. 43a[^33] Osservazione
+###### Art. 43a[^34] Osservazione
 
 <sup>1</sup>
 
@@ -376,7 +376,7 @@ L’assicurato può essere osservato soltanto se:
 
 <sup>5</sup> Un’osservazione può essere svolta per al massimo 30 giorni nell’arco di sei mesi a contare dal primo giorno dell’osservazione. Questo periodo di sei mesi può essere prorogato al massimo di sei mesi, se sussistono motivi sufficienti.
 
-<sup>6</sup> L’assicuratore può commissionare l’osservazione a specialisti esterni. Questi devono rispettare l’obbligo del segreto di cui all’articolo 33 e possono utilizzare le informazioni ottenute esclusivamente nel quadro del mandato loro conferito. L’assicuratore può utilizzare il materiale ottenuto in occasione di un’osservazione svolta da un altro assicuratore ai sensi della presente legge o da un assicuratore ai sensi della legge del 17 dicembre 2004[^34] sulla sorveglianza degli assicuratori, oppure svolta su incarico di questi ultimi, se tale osservazione soddisfaceva le condizioni di cui ai capoversi 1–5.
+<sup>6</sup> L’assicuratore può commissionare l’osservazione a specialisti esterni. Questi devono rispettare l’obbligo del segreto di cui all’articolo 33 e possono utilizzare le informazioni ottenute esclusivamente nel quadro del mandato loro conferito. L’assicuratore può utilizzare il materiale ottenuto in occasione di un’osservazione svolta da un altro assicuratore ai sensi della presente legge o da un assicuratore ai sensi della legge del 17 dicembre 2004[^35] sulla sorveglianza degli assicuratori, oppure svolta su incarico di questi ultimi, se tale osservazione soddisfaceva le condizioni di cui ai capoversi 1–5.
 
 <sup>7</sup> Al più tardi prima di emanare una decisione sulla prestazione in questione, l’assicuratore informa l’assicurato circa il motivo, il tipo e la durata dell’osservazione svolta.
 
@@ -395,7 +395,7 @@ Il Consiglio federale disciplina:
 - b. la conservazione e la distruzione del materiale ottenuto in occasione dell’osservazione;
 - c. le esigenze relative agli specialisti incaricati dell’osservazione.
 
-###### Art. 43b[^35] Osservazione: autorizzazione dell’impiego di strumenti tecnici per localizzare l’assicurato
+###### Art. 43b[^36] Osservazione: autorizzazione dell’impiego di strumenti tecnici per localizzare l’assicurato
 
 <sup>1</sup>
 
@@ -431,7 +431,7 @@ Se per chiarire i fatti l’assicuratore deve far ricorso ai servizi di un perit
 
 <sup>3</sup> Le spese possono essere addossate alla parte che, nonostante un’ingiunzione, ha impedito in modo ingiustificato l’inchiesta oppure l’ha ostacolata.
 
-<sup>4</sup> Se un assicurato ha ottenuto o tentato di ottenere prestazioni assicurative fornendo scientemente indicazioni inesatte o in altro modo illecito, l’assicuratore può addebitargli le spese supplementari che ha sostenuto a causa del ricorso a specialisti incaricati di eseguire osservazioni nell’ambito della lotta contro la riscossione indebita di prestazioni.[^36]
+<sup>4</sup> Se un assicurato ha ottenuto o tentato di ottenere prestazioni assicurative fornendo scientemente indicazioni inesatte o in altro modo illecito, l’assicuratore può addebitargli le spese supplementari che ha sostenuto a causa del ricorso a specialisti incaricati di eseguire osservazioni nell’ambito della lotta contro la riscossione indebita di prestazioni.[^37]
 
 ###### Art. 46 Gestione degli atti
 
@@ -445,7 +445,7 @@ Purché siano tutelati interessi privati preponderanti, hanno diritto di consult
 
 - a. l’assicurato per i dati che lo riguardano;
 - b. le parti per i dati di cui necessitano per tutelare un diritto o adempiere un obbligo conformemente a una legge d’assicurazione sociale oppure per far valere un rimedio giuridico contro una decisione emanata in base alla stessa legge;
-- c. le autorità competenti per i ricorsi contro decisioni emanate in base a una legge d’assicurazione sociale[^37], per i dati necessari per adempiere tale compito;
+- c. le autorità competenti per i ricorsi contro decisioni emanate in base a una legge d’assicurazione sociale[^38], per i dati necessari per adempiere tale compito;
 - d. la persona responsabile e il suo assicuratore per i dati di cui necessitano per valutare un regresso dell’assicurazione sociale.
 
 <sup>2</sup> Nel caso di dati riguardanti la salute, la cui comunicazione potrebbe ripercuotersi sfavorevolmente sulla salute della persona autorizzata a consultare gli atti, si può esigere che essa designi un medico, incaricato di comunicarle questi dati.
@@ -464,7 +464,7 @@ Un atto il cui esame è stato rifiutato alla parte può essere usato contro di e
 
 <sup>4</sup> Se prende una decisione che concerne l’obbligo di un altro assicuratore di fornire prestazioni, l’assicuratore deve comunicare anche a lui la decisione. Quest’ultimo dispone dei medesimi rimedi giuridici dell’assicurato.
 
-<sup>5</sup> Nella sua decisione l’assicuratore può revocare l’effetto sospensivo a un ricorso o a un’opposizione anche se la decisione concerne prestazioni pecuniarie. Sono eccettuate le decisioni concernenti la restituzione di prestazioni indebitamente riscosse.[^38]
+<sup>5</sup> Nella sua decisione l’assicuratore può revocare l’effetto sospensivo a un ricorso o a un’opposizione anche se la decisione concerne prestazioni pecuniarie. Sono eccettuate le decisioni concernenti la restituzione di prestazioni indebitamente riscosse.[^39]
 
 ###### Art. 50 Transazioni
 
@@ -478,7 +478,7 @@ Un atto il cui esame è stato rifiutato alla parte può essere usato contro di e
 
 <sup>1</sup> Le prestazioni, i crediti e le ingiunzioni che non sono contemplati nell’articolo 49 capoverso 1 possono essere sbrigati con una procedura semplificata.
 
-<sup>2</sup> L’interessato può esigere che sia emanata una decisione.[^39]
+<sup>2</sup> L’interessato può esigere che sia emanata una decisione.[^40]
 
 ###### Art. 52 Opposizione
 
@@ -488,9 +488,9 @@ Un atto il cui esame è stato rifiutato alla parte può essere usato contro di e
 
 <sup>3</sup> La procedura d’opposizione è gratuita. Di regola non sono accordate ripetibili.
 
-<sup>4</sup> Nella sua decisione su opposizione l’assicuratore può revocare l’effetto sospensivo a un eventuale ricorso anche se la decisione su opposizione concerne prestazioni pecuniarie. Sono eccettuate le decisioni su opposizione concernenti la restituzione di prestazioni indebitamente riscosse.[^40]
+<sup>4</sup> Nella sua decisione su opposizione l’assicuratore può revocare l’effetto sospensivo a un eventuale ricorso anche se la decisione su opposizione concerne prestazioni pecuniarie. Sono eccettuate le decisioni su opposizione concernenti la restituzione di prestazioni indebitamente riscosse.[^41]
 
-###### Art. 52a[^41] Sospensione cautelare delle prestazioni
+###### Art. 52a[^42] Sospensione cautelare delle prestazioni
 
 L’assicuratore può sospendere a titolo cautelare il versamento delle prestazioni se l’assicurato ha violato l’obbligo di notificazione di cui all’articolo 31 capoverso 1, se non ha reagito tempestivamente a una richiesta di verifica dell’esistenza in vita o dello stato civile oppure se vi è il sospetto fondato che riceva le prestazioni indebitamente.
 
@@ -498,7 +498,7 @@ L’assicuratore può sospendere a titolo cautelare il versamento delle prestazi
 
 <sup>1</sup> Le decisioni e le decisioni su opposizione formalmente passate in giudicato devono essere sottoposte a revisione se l’assicurato o l’assicuratore scoprono successivamente nuovi fatti rilevanti o nuovi mezzi di prova che non potevano essere prodotti in precedenza.
 
-<sup>2</sup> L’assicuratore può tornare[^42] sulle decisioni o sulle decisioni su opposizione formalmente passate in giudicato se è provato che erano manifestamente errate e se la loro rettifica ha una notevole importanza.
+<sup>2</sup> L’assicuratore può tornare[^43] sulle decisioni o sulle decisioni su opposizione formalmente passate in giudicato se è provato che erano manifestamente errate e se la loro rettifica ha una notevole importanza.
 
 <sup>3</sup> L’assicuratore può riconsiderare una decisione o una decisione su opposizione, contro le quali è stato inoltrato ricorso, fino all’invio del suo preavviso all’autorità di ricorso.
 
@@ -510,15 +510,15 @@ Le decisioni e le decisioni su opposizione sono esecutive se:
 
 - a. non possono più essere impugnate mediante opposizione o ricorso;
 - b. possono ancora essere impugnate, ma l’opposizione o il ricorso non ha effetto sospensivo;
-- c. l’effetto sospensivo di un’opposizione o di un ricorso[^43] è stato revocato.
+- c. l’effetto sospensivo di un’opposizione o di un ricorso[^44] è stato revocato.
 
-<sup>2</sup> Le decisioni e le decisioni su opposizione esecutive che condannano al pagamento di una somma in contanti o a fornire una cauzione sono parificate alle sentenze esecutive giusta l’articolo 80 della legge federale dell’11 aprile 1889[^44] sulla esecuzione e sul fallimento.
+<sup>2</sup> Le decisioni e le decisioni su opposizione esecutive che condannano al pagamento di una somma in contanti o a fornire una cauzione sono parificate alle sentenze esecutive giusta l’articolo 80 della legge federale dell’11 aprile 1889[^45] sulla esecuzione e sul fallimento.
 
 ###### Art. 55 Regole particolari di procedura
 
-<sup>1</sup> Le procedure che negli articoli 27–54 o nelle singole leggi non sono fissate in modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 1968[^45] sulla procedura amministrativa.
+<sup>1</sup> Le procedure che negli articoli 27–54 o nelle singole leggi non sono fissate in modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 1968[^46] sulla procedura amministrativa.
 
-<sup>1bis</sup> Il Consiglio federale può prevedere che le disposizioni della legge federale del 20 dicembre 1968 sulla procedura amministrativa concernenti le relazioni elettroniche con le autorità si applichino anche per le procedure secondo la presente legge.[^46]
+<sup>1bis</sup> Il Consiglio federale può prevedere che le disposizioni della legge federale del 20 dicembre 1968 sulla procedura amministrativa concernenti le relazioni elettroniche con le autorità si applichino anche per le procedure secondo la presente legge.[^47]
 
 <sup>2</sup> La procedura dinanzi a un’autorità federale è retta dalla legge federale del 20 dicembre 1968 sulla procedura amministrativa, salvo se si tratta di prestazioni, crediti e disposizioni concernenti il diritto delle assicurazioni sociali.
 
@@ -554,22 +554,22 @@ Ha diritto di ricorrere chiunque è toccato dalla decisione o dalla decisione su
 
 ###### Art. 61 Regole di procedura
 
-Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 1968[^47] sulla procedura amministrativa, la procedura dinanzi al tribunale cantonale delle assicurazioni è retta dal diritto cantonale. Essa deve soddisfare le seguenti esigenze:
+Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 1968[^48] sulla procedura amministrativa, la procedura dinanzi al tribunale cantonale delle assicurazioni è retta dal diritto cantonale. Essa deve soddisfare le seguenti esigenze:
 
-- a.[^48] deve essere semplice, rapida e, di regola, pubblica;
+- a.[^49] deve essere semplice, rapida e, di regola, pubblica;
 - b. il ricorso deve contenere, oltre alle conclusioni, una succinta relazione dei fatti e dei motivi invocati. Se l’atto non è conforme a queste regole, il tribunale delle assicurazioni accorda un termine adeguato all’autore per colmare le lacune, avvertendolo che in caso di inosservanza non si entrerà nel merito del ricorso;
 - c. il tribunale delle assicurazioni, con la collaborazione delle parti, stabilisce i fatti determinanti per la soluzione della controversia; raccoglie le necessarie prove e le valuta liberamente;
-- d. il tribunale delle assicurazioni non è legato alle conclusioni delle parti. Può cambiare una decisione o una decisione su opposizione a sfavore[^49] del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle parti la possibilità di esprimersi e di ritirare il ricorso;
+- d. il tribunale delle assicurazioni non è legato alle conclusioni delle parti. Può cambiare una decisione o una decisione su opposizione a sfavore[^50] del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle parti la possibilità di esprimersi e di ritirare il ricorso;
 - e. se le circostanze lo giustificano le parti possono essere convocate all’udienza;
 - f. deve essere garantito il diritto di farsi patrocinare. Se le circostanze lo giustificano, il ricorrente può avere diritto al gratuito patrocinio;
-- f<sup>bis</sup>.[^50] in caso di controversie relative a prestazioni, la procedura è soggetta a spese se la singola legge interessata lo prevede; se la singola legge non lo prevede, il tribunale può imporre spese processuali alla parte che ha un comportamento temerario o sconsiderato;
+- f<sup>bis</sup>.[^51] in caso di controversie relative a prestazioni, la procedura è soggetta a spese se la singola legge interessata lo prevede; se la singola legge non lo prevede, il tribunale può imporre spese processuali alla parte che ha un comportamento temerario o sconsiderato;
 - g. il ricorrente che vince la causa ha diritto al rimborso delle ripetibili secondo quanto stabilito dal tribunale delle assicurazioni. L’importo è determinato senza tener conto del valore litigioso, ma secondo l’importanza della lite e la complessità del procedimento;
 - h. le decisioni, accompagnate da una motivazione, dall’indicazione dei rimedi giuridici e dai nomi dei membri del tribunale delle assicurazioni, sono comunicate per scritto;
 - i. le decisioni devono essere sottoposte a revisione se sono stati scoperti nuovi fatti o mezzi di prova oppure se il giudizio è stato influenzato da un crimine o da un delitto.
 
-###### Art. 62[^51] Tribunale federale
+###### Art. 62[^52] Tribunale federale
 
-<sup>1</sup> Contro le decisioni emanate dai tribunali cantonali delle assicurazioni è ammissibile il ricorso al Tribunale federale secondo la legge del 17 giugno 2005[^52] sul Tribunale federale.
+<sup>1</sup> Contro le decisioni emanate dai tribunali cantonali delle assicurazioni è ammissibile il ricorso al Tribunale federale secondo la legge del 17 giugno 2005[^53] sul Tribunale federale.
 
 <sup>1bis</sup> Il Consiglio federale disciplina il diritto degli organi d’esecuzione delle singole assicurazioni sociali di ricorrere al Tribunale federale.
 
@@ -622,7 +622,7 @@ Le rendite e le indennità in capitale sono fornite secondo le disposizioni dell
 
 - a. dall’assicurazione per la vecchiaia e per i superstiti o dall’assicurazione per l’invalidità;
 - b. dall’assicurazione militare o dall’assicurazione contro gli infortuni;
-- c. dalla previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la legge federale del 25 giugno 1982[^53] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).
+- c. dalla previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la legge federale del 25 giugno 1982[^54] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).
 
 <sup>3</sup>
 
@@ -635,7 +635,7 @@ Gli assegni per grandi invalidi sono accordati, secondo le disposizioni della si
 
 <sup>1</sup> Se il beneficiario d’indennità o di una rendita soggiorna in uno stabilimento ospedaliero a spese dell’assicurazione sociale, l’assicuratore tenuto ad assumere la cura medica può, tenendo conto degli oneri familiari dell’assicurato, dedurre un importo fisso per le spese di mantenimento nello stabilimento. Questa deduzione può essere effettuata sull’indennità o sulla rendita.
 
-<sup>2</sup> Se il beneficiario di un assegno per grandi invalidi soggiorna in uno stabilimento ospedaliero a spese dell’assicurazione sociale, il diritto all’assegno è soppresso per ogni mese civile intero trascorso nello stabilimento.[^54]
+<sup>2</sup> Se il beneficiario di un assegno per grandi invalidi soggiorna in uno stabilimento ospedaliero a spese dell’assicurazione sociale, il diritto all’assegno è soppresso per ogni mese civile intero trascorso nello stabilimento.[^55]
 
 ###### Art. 68 Indennità giornaliere e rendite
 
@@ -658,13 +658,13 @@ Salvo sovraindennizzo, le indennità giornaliere sono cumulabili con le rendite 
 Sono tenute a versare prestazioni anticipate:
 
 - a. per le prestazioni in natura e le indennità giornaliere la cui assunzione da parte dell’assicurazione contro le malattie, dell’assicurazione contro gli infortuni, dell’assicurazione militare o dell’assicurazione per l’invalidità è contestata: l’assicurazione contro le malattie;
-- b.[^55] per le prestazioni la cui assunzione da parte dell’assicurazione contro la disoccupazione, dell’assicurazione contro le malattie, dell’assicurazione contro gli infortuni, dell’assicurazione militare o dell’assicurazione per l’invalidità è contestata: l’assicurazione contro la disoccupazione;
+- b.[^56] per le prestazioni la cui assunzione da parte dell’assicurazione contro la disoccupazione, dell’assicurazione contro le malattie, dell’assicurazione contro gli infortuni, dell’assicurazione militare o dell’assicurazione per l’invalidità è contestata: l’assicurazione contro la disoccupazione;
 - c. per le prestazioni la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale per la vecchiaia, i superstiti e l’invalidità è contestata: l’assicurazione contro gli infortuni;
-- d. per le rendite la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la LPP[^56] è contestata: la previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la LPP.
+- d. per le rendite la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la LPP[^57] è contestata: la previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la LPP.
 
 <sup>3</sup> L’avente diritto deve annunciarsi presso le assicurazioni sociali che entrano in considerazione.
 
-###### Art. 71 Rimborso degli anticipi[^57]
+###### Art. 71 Rimborso degli anticipi[^58]
 
 L’assicuratore tenuto a versare prestazioni anticipate eroga le prestazioni secondo le disposizioni che disciplinano la sua attività. Se il caso è assunto da un altro assicuratore, questi deve rimborsare gli anticipi entro i limiti del suo obbligo di versare prestazioni.
 
@@ -676,7 +676,7 @@ L’assicuratore tenuto a versare prestazioni anticipate eroga le prestazioni se
 
 <sup>2</sup> Se vi sono più responsabili, questi rispondono in solido per le pretese di regresso dell’assicuratore.
 
-<sup>3</sup> Ai diritti passati all’assicuratore sono applicabili i termini di prescrizione dei diritti del danneggiato. Per il diritto di regresso dell’assicuratore, i termini relativi decorrono tuttavia soltanto dal momento in cui questi è venuto a conoscenza delle prestazioni che è chiamato ad erogare e della persona soggetta all’obbligo del risarcimento.[^58]
+<sup>3</sup> Ai diritti passati all’assicuratore sono applicabili i termini di prescrizione dei diritti del danneggiato. Per il diritto di regresso dell’assicuratore, i termini relativi decorrono tuttavia soltanto dal momento in cui questi è venuto a conoscenza delle prestazioni che è chiamato ad erogare e della persona soggetta all’obbligo del risarcimento.[^59]
 
 <sup>4</sup> Se il danneggiato è titolare di un credito diretto nei confronti dell’assicuratore di responsabilità civile, l’assicuratore è surrogato anche nel diritto del danneggiato. Le eccezioni derivate dal contratto di assicurazione non opponibili al danneggiato non possono essere fatte valere neppure dall’assicuratore per quanto riguarda il suo diritto di regresso.
 
@@ -686,7 +686,7 @@ L’assicuratore tenuto a versare prestazioni anticipate eroga le prestazioni se
 
 <sup>1</sup> L’assicuratore è surrogato nei diritti dell’assicurato e dei suoi superstiti solo nella misura in cui le prestazioni accordate, sommate al risarcimento dovuto per lo stesso periodo dal terzo, superano il corrispondente danno.
 
-<sup>2</sup> Tuttavia, se l’assicuratore ha ridotto le proprie prestazioni giusta l’articolo 21 capoverso 1, 2 o 4, i diritti dell’assicurato e dei suoi superstiti passano all’assicuratore nella misura in cui le sue prestazioni non ridotte, sommate al risarcimento dovuto per lo stesso periodo dal terzo, superano il corrispondente danno.[^59]
+<sup>2</sup> Tuttavia, se l’assicuratore ha ridotto le proprie prestazioni giusta l’articolo 21 capoverso 1, 2 o 4, i diritti dell’assicurato e dei suoi superstiti passano all’assicuratore nella misura in cui le sue prestazioni non ridotte, sommate al risarcimento dovuto per lo stesso periodo dal terzo, superano il corrispondente danno.[^60]
 
 <sup>3</sup> I diritti che non passano all’assicuratore restano acquisiti all’assicurato e ai suoi superstiti. Se può essere recuperata unicamente una parte dell’indennità dovuta dai terzi, l’assicurato e i suoi superstiti hanno un diritto preferenziale su questa parte.
 
@@ -700,12 +700,12 @@ Sono segnatamente prestazioni di uguale natura:
 
 - a. il rimborso delle spese di guarigione e d’integrazione da parte dell’assicuratore e del terzo;
 - b. l’indennità giornaliera e l’indennizzo per incapacità al lavoro;
-- c.[^60] le rendite d’invalidità o le rendite di vecchiaia accordate in loro vece e l’indennizzo per incapacità al guadagno nonché quello per danno pensionistico;
-- d.[^61] le prestazioni per grandi invalidi, il contributo per l’assistenza e il rimborso delle spese di cura e delle altre spese derivanti dalla grande invalidità;
+- c.[^61] le rendite d’invalidità o le rendite di vecchiaia accordate in loro vece e l’indennizzo per incapacità al guadagno nonché quello per danno pensionistico;
+- d.[^62] le prestazioni per grandi invalidi, il contributo per l’assistenza e il rimborso delle spese di cura e delle altre spese derivanti dalla grande invalidità;
 - e. l’indennità per menomazione dell’integrità e l’indennità per riparazione morale;
 - f. le rendite per superstiti e le indennità per perdita di sostegno;
 - g. le spese funerarie e le spese connesse con il decesso;
-- h.[^62] le spese d’accertamento e le spese per la valutazione del danno.
+- h.[^63] le spese d’accertamento e le spese per la valutazione del danno.
 
 ###### Art. 75 Limitazione del diritto di regresso
 
@@ -713,13 +713,13 @@ Sono segnatamente prestazioni di uguale natura:
 
 <sup>2</sup> La stessa limitazione vale per il diritto di regresso relativo a un infortunio professionale contro il datore di lavoro dell’assicurato nonché contro i suoi familiari e salariati.
 
-<sup>3</sup> La limitazione del diritto di regresso dell’assicuratore vien meno se e per quanto la persona contro cui è esercitato il regresso è assicurata obbligatoriamente per la responsabilità civile.[^63]
+<sup>3</sup> La limitazione del diritto di regresso dell’assicuratore vien meno se e per quanto la persona contro cui è esercitato il regresso è assicurata obbligatoriamente per la responsabilità civile.[^64]
 
-# Capitolo 5a:[^64] Esecuzione di convenzioni internazionali di sicurezza sociale
+# Capitolo 5a:[^65] Esecuzione di convenzioni internazionali di sicurezza sociale
 
 ###### Art. 75a Organi competenti
 
-Il Consiglio federale designa gli organi incaricati di svolgere i compiti previsti per le singole assicurazioni sociali, in particolare in qualità di autorità competente, organismo di collegamento e istituzione competente, secondo gli atti normativi di cui alla versione vincolante per la Svizzera dell’allegato II dell’Accordo sulla libera circolazione delle persone[^65] e secondo altre convenzioni internazionali in materia di sicurezza sociale.
+Il Consiglio federale designa gli organi incaricati di svolgere i compiti previsti per le singole assicurazioni sociali, in particolare in qualità di autorità competente, organismo di collegamento e istituzione competente, secondo gli atti normativi di cui alla versione vincolante per la Svizzera dell’allegato II dell’Accordo sulla libera circolazione delle persone[^66] e secondo altre convenzioni internazionali in materia di sicurezza sociale.
 
 ###### Art. 75b Infrastruttura per l’esecuzione
 
@@ -731,7 +731,7 @@ Il Consiglio federale designa gli organi incaricati di svolgere i compiti previs
 
 <sup>1</sup> Gli organi federali di cui all’articolo 75*b* riscuotono dalle istituzioni competenti di cui all’articolo 75*a* emolumenti per la connessione all’infrastruttura per lo scambio elettronico di dati con l’estero e per l’utilizzo della stessa.
 
-<sup>2</sup> Il Consiglio federale stabilisce gli emolumenti conformemente all’articolo 46*a* della legge del 21 marzo 1997[^66] sull’organizzazione del Governo e dell’Amministrazione. Consulta preventivamente gli organi interessati. Per il calcolo degli emolumenti tiene conto della misura in cui l’infrastruttura viene utilizzata.
+<sup>2</sup> Il Consiglio federale stabilisce gli emolumenti conformemente all’articolo 46*a* della legge del 21 marzo 1997[^67] sull’organizzazione del Governo e dell’Amministrazione. Consulta preventivamente gli organi interessati. Per il calcolo degli emolumenti tiene conto della misura in cui l’infrastruttura viene utilizzata.
 
 # Capitolo 6: Disposizioni varie
 
@@ -751,19 +751,19 @@ Le istituzioni di assicurazione sociale devono fornire alle autorità di vigilan
 
 <sup>2</sup> L’autorità competente emette una decisione sulle pretese di risarcimento.
 
-<sup>3</sup> La responsabilità sussidiaria della Confederazione per organizzazioni esterne all’amministrazione ordinaria della Confederazione è disciplinata conformemente all’articolo 19 della legge del 14 marzo 1958[^67] sulla responsabilità.
+<sup>3</sup> La responsabilità sussidiaria della Confederazione per organizzazioni esterne all’amministrazione ordinaria della Confederazione è disciplinata conformemente all’articolo 19 della legge del 14 marzo 1958[^68] sulla responsabilità.
 
 <sup>4</sup> Per le procedure di cui ai capoversi 1 e 3 si applicano le disposizioni della presente legge. Non è svolta alcuna procedura d’opposizione. Gli articoli 3–9, 11, 12, 20 capoverso 1, 21 e 23 della legge del 14 marzo 1958 sulla responsabilità sono applicabili per analogia.
 
-<sup>5</sup> Le persone che agiscono quali organi o funzionari di un’istituzione assicurativa, di un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle autorità e dei funzionari secondo le disposizioni del Codice penale[^68].
+<sup>5</sup> Le persone che agiscono quali organi o funzionari di un’istituzione assicurativa, di un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle autorità e dei funzionari secondo le disposizioni del Codice penale[^69].
 
 ###### Art. 79 Disposizioni penali
 
-<sup>1</sup> Sono applicabili la parte generale del Codice penale[^69], nonché l’articolo 6 della legge del 22 marzo 1974[^70] sul diritto penale amministrativo.[^71]
+<sup>1</sup> Sono applicabili la parte generale del Codice penale[^70], nonché l’articolo 6 della legge del 22 marzo 1974[^71] sul diritto penale amministrativo.[^72]
 
 <sup>2</sup> L’azione penale spetta ai Cantoni.
 
-<sup>3</sup> Nell’ambito di procedimenti penali per violazione dell’articolo 148*a* del Codice penale e dell’articolo 87 della legge federale del 20 dicembre 1946[^72] sull’assicurazione per la vecchiaia e per i superstiti, l’assicuratore può avvalersi nel procedimento dei diritti dell’accusatore privato.[^73]
+<sup>3</sup> Nell’ambito di procedimenti penali per violazione dell’articolo 148*a* del Codice penale e dell’articolo 87 della legge federale del 20 dicembre 1946[^73] sull’assicurazione per la vecchiaia e per i superstiti, l’assicuratore può avvalersi nel procedimento dei diritti dell’accusatore privato.[^74]
 
 ###### Art. 80 Esenzione fiscale degli assicuratori
 
@@ -781,9 +781,9 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge. Eman
 
 <sup>1</sup> Le disposizioni materiali della presente legge non sono applicabili alle prestazioni correnti e alle esigenze fissate prima della sua entrata in vigore. Su richiesta le rendita d’invalidità o per superstiti ridotte o rifiutate in seguito a colpa dell’assicurato saranno tuttavia riesaminate e, se necessario, fissate nuovamente secondo l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigore della presente legge.
 
-<sup>2</sup> ...[^74]
+<sup>2</sup> ...[^75]
 
-###### Art. 82a[^75] Disposizione transitoria della modifica del 21 giugno 2019
+###### Art. 82a[^76] Disposizione transitoria della modifica del 21 giugno 2019
 
 Ai ricorsi pendenti dinanzi al tribunale di primo grado al momento dell’entrata in vigore della modifica del 21 giugno 2019 si applica il diritto anteriore.
 
@@ -801,13 +801,13 @@ Ai ricorsi pendenti dinanzi al tribunale di primo grado al momento dell’entrat
 
 <sup>3</sup> L’articolo 83 capoverso 2 entra in vigore il primo giorno del secondo mese dopo la scadenza del termine inutilizzato di referendum o accettato che sia in votazione popolare.
 
-Data dell’entrata in vigore:[^76] 1° gennaio 2003 <br>art. 83 cpv. 2: 1° marzo 2001
+Data dell’entrata in vigore:[^77] 1° gennaio 2003 <br>art. 83 cpv. 2: 1° marzo 2001
 
 Allegato
 
 # Modifica del diritto vigente
 
-...[^77]
+...[^78]
 
 [^1]: RS 101
 [^2]: FF 1991 II 178
@@ -834,55 +834,56 @@ Allegato
 [^23]: Introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
 [^24]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^25]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^26]: RS 0.142.112.681
-[^27]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^28]: Introdotto dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^29]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^26]: Correzione della Commissione di redazione dell’AF del 3 nov. 2021, pubblicata il 10 nov. 2021 (RU 2021 658).
+[^27]: RS 0.142.112.681
+[^28]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^29]: Introdotto dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^30]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^31]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^32]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-[^33]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
-[^34]: RS 961.01
-[^35]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
-[^36]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^37]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-[^38]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^39]: RU 2005 1935
-[^40]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^32]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^33]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^34]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+[^35]: RS 961.01
+[^36]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+[^37]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^38]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^39]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^40]: RU 2005 1935
 [^41]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^42]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^42]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^43]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-[^44]: RS 281.1
-[^45]: RS 172.021
-[^46]: Introdotto dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^47]: RS 172.021
-[^48]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^49]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-[^50]: Introdotta dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^51]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^52]: RS 173.110
-[^53]: RS 831.40
-[^54]: Nuovo testo giusta l’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^55]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^56]: RS 831.40
-[^57]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-[^58]: Nuovo testo del per. giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^59]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^44]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^45]: RS 281.1
+[^46]: RS 172.021
+[^47]: Introdotto dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^48]: RS 172.021
+[^49]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^50]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^51]: Introdotta dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^52]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^53]: RS 173.110
+[^54]: RS 831.40
+[^55]: Nuovo testo giusta l’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^56]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^57]: RS 831.40
+[^58]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^59]: Nuovo testo del per. giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
 [^60]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^61]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^62]: Introdotta dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^63]: Introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^64]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^65]: RS 0.142.112.681
-[^66]: RS 172.010
-[^67]: RS 170.32
-[^68]: RS 311.0
+[^61]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^62]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^63]: Introdotta dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^64]: Introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^65]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^66]: RS 0.142.112.681
+[^67]: RS 172.010
+[^68]: RS 170.32
 [^69]: RS 311.0
-[^70]: RS 313.0
-[^71]: Nuovo testo giusta l’all. n. II 28 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^72]: RS 831.10
-[^73]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
-[^74]: Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^75]: Introdotto dal il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303). Correzione della Commissione di redazione dell’AF del 19 mag. 2021 pubblicata il 18 giu. 2021 (RU 2021 358).
-[^76]: DCF dell’11 set. 2002.
-[^77]: Le mod. possono essere consultate alla RU 2002 3371.
+[^70]: RS 311.0
+[^71]: RS 313.0
+[^72]: Nuovo testo giusta l’all. n. II 28 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^73]: RS 831.10
+[^74]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+[^75]: Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^76]: Introdotto dal il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303). Correzione della Commissione di redazione dell’AF del 19 mag. 2021 pubblicata il 18 giu. 2021 (RU 2021 358).
+[^77]: DCF dell’11 set. 2002.
+[^78]: Le mod. possono essere consultate alla RU 2002 3371.
