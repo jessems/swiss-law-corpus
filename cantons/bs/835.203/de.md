@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.203"
 title: "Verordnung zur Umsetzung von Massnahmen im Kulturbereich gemäss Covid-19-Gesetz des Bundes"
 lang: "de"
-version: "2021-04-28"
-source: "https://www.lexfind.ch/tolv/206557/de"
+version: "2021-11-10"
+source: "https://www.lexfind.ch/tolv/210252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33038"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ COVID-19 Unterstützung Kultur: Verordnung
 Verordnung zur Umsetzung von Massnahmen im Kulturbereich gemäss
 Covid-19-Gesetz des Bundes
 (Verordnung Kulturbereich gemäss Covid-19-Gesetz)
-Vom 10. November 2020 (Stand 28. April 2021)
+Vom 10. November 2020 (Stand 10. November 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 11 Abs. 3 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen
 des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September
@@ -90,11 +90,11 @@ betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons B
 Höchstbetrag
 
 Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für
-Kulturunternehmen werden nur bis zu einem Höchstbetrag von Fr. 1'000'000 je Gesuchstellerin oder
+Kulturunternehmen werden nur bis zu einem Höchstbetrag von Fr. 2'000'000 je Gesuchstellerin oder
 Gesuchsteller zugesprochen. 5)
 2
 Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für
-Kulturschaffende werden nur bis zu einem Höchstbetrag von Fr. 100'000 je Gesuchstellerin oder Gesuchsteller zugesprochen. 6)
+Kulturschaffende werden nur bis zu einem Höchstbetrag von Fr. 200'000 je Gesuchstellerin oder Gesuchsteller zugesprochen. 6)
 1
 
 § 6
@@ -127,25 +127,32 @@ Literatur: Erfasst sind auch Buchprojekte von Verlagen, wenn diese Buchprojekte 
 Kulturbereich betreffen, sowie Vermittlungsprojekte und -veranstaltungen von Buchhandlungen und Bibliotheken.
 1
 
+§ 8 11)
+
+Übergangsbestimmung zur Revision von § 5
+
+Auf Gesuche, welche im Zeitpunkt des Inkrafttretens des neuen Rechts noch nicht abschliessend beurteilt worden sind, wird das für sie günstigere Recht angewendet.
+1
+
 5)
 6)
 7)
 8)
 9)
 10)
+11)
 
+Fassung vom 9. November 2021, in Kraft seit 10. November 2021 (KB 10.11.2021)
+Fassung vom 9. November 2021, in Kraft seit 10. November 2021 (KB 10.11.2021)
 Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
 des Bundesrates. KB 15.05.2021)
 Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
 des Bundesrates. KB 15.05.2021)
-Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
-des Bundesrates. KB 15.05.2021)
 Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
 des Bundesrates. KB 15.05.2021)
 Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
 des Bundesrates. KB 15.05.2021)
-Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
-des Bundesrates. KB 15.05.2021)
+Eingefügt am 9. November 2021, in Kraft seit 10. November 2021 (KB 10.11.2021)
 
 2
 
