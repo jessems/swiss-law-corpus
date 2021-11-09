@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d’organisation du Département de l’économie, de la sécurité et de la culture"
 lang: "fr"
-version: "2021-07-05"
-source: "https://www.lexfind.ch/tolv/207721/fr"
+version: "2021-11-10"
+source: "https://www.lexfind.ch/tolv/213420/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juillet
 Règlement
 d’organisation du Département de l’économie, de la
 sécurité et de la culture (RO-DESC)
+
+État au
+10 novembre 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
@@ -332,7 +335,7 @@ administratives ou de conseil.
 
 Service juridique
 
-Art. 16 1Le service juridique est un service central de l’État qui fournit ses
+Art. 1612) 1Le service juridique est un service central de l’État qui fournit ses
 prestations aux autorités ainsi qu’à l’administration cantonale.
 2
 
@@ -354,7 +357,7 @@ Il gère la bibliothèque juridique de l'État.
 
 5
 
-Son organisation fait l'objet d'un arrêté.
+Abrogé.
 
 Section 4: Dispositions finales
 Dispositions
@@ -366,7 +369,7 @@ les tâches et l'organisation interne des services.
 Abrogation
 
 Art. 18 Le règlement d’organisation du Département de la justice, de la
-sécurité et de la culture (RO-DJSC), du 13 novembre 201312), est abrogé.
+sécurité et de la culture (RO-DJSC), du 13 novembre 201313), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -374,9 +377,11 @@ et publication
 Art. 19
 
 12)
+13)
 
 1Le présent règlement entre en vigueur immédiatement.
 
+Teneur selon A du 10 novembre 2021 (FO 2021 N° 45) avec effet immédiat
 FO 2013 N° 46
 
 5
