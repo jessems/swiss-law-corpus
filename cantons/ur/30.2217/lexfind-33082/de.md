@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-09-20"
-source: "https://www.lexfind.ch/tolv/208874/de"
+version: "2021-11-15"
+source: "https://www.lexfind.ch/tolv/210313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 9. August 20211; Stand am 20. September 2021)
+(vom 9. August 20211; Stand am 15. November 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -20,8 +20,8 @@ gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer
 die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung [EpV]) vom 29. April 20153, auf Artikel 6 Absatz 5 der Verordnung
 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19Epidemie (Covid-19-Verordnung besondere Lage) vom 23. Juni 20214, auf
 Artikel 56 des Gesundheitsgesetzes (GG) vom 1. Juni 20085 und auf
-Artikel 2 Absatz 2 Buchstabe b des Reglements über den Vollzug der eidgenössischen Epidemiengesetzgebung (Epidemienreglement) vom
-25. August 20206,
+Artikel 2 Absatz 2 Buchstabe b des Reglements über den Vollzug der eidgenössischen Epidemiengesetzgebung (Epidemienreglement) vom 25. August
+20206,
 beschliesst:
 Artikel 1
 
@@ -65,7 +65,14 @@ Artikel 38
 
 Teilnahme an repetitiven Tests
 
-Personen, die in Institutionen und Organisationen nach Artikel 1 Buchstabe a bis c tätig sind, sind verpflichtet, an den repetitiven Tests teilzunehmen. Davon ausgenommen sind Personen, die mittels Zertifikat nachweisen können, dass sie geimpft oder genesen sind.
+1 Personen, die in Institutionen und Organisationen nach Artikel 1 Buch-
+
+stabe a bis c tätig sind, sind verpflichtet, an den repetitiven Tests teilzunehmen. Davon ausgenommen sind Personen, die mittels Zertifikat nachweisen können, dass sie geimpft oder genesen sind.
+2 Personen, die an obligatorischen Schulen und Schulen der Sekundarstufe
+
+II tätig sind, sind verpflichtet, an den repetitiven Tests teilzunehmen. Davon
+ausgenommen sind Personen, die mittels Zertifikat nachweisen können,
+dass sie geimpft oder genesen sind.9
 Artikel 4
 
 Schutzkonzepte für das Kantonsspital und die sozialmedizinischen Institutionen
@@ -80,7 +87,18 @@ Sie orientieren sich dabei insbesondere an den Vorgaben und Empfehlungen des Bun
 dass Bewohnerinnen und Bewohner, die vollständig geimpft oder genesen
 sind, von der Pflicht zum Tragen einer Gesichtsmaske in den öffentlich
 zugänglichen Bereichen ihrer Institution ausgenommen sind.
-Artikel 4a9
+
+Fassung gemäss RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
+8
+Fassung gemäss RRB vom 14. September 2021, in Kraft gesetzt auf den 20. September 2021 (AB vom 17. September 2021).
+9
+Eingefügt durch RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
+7
+
+2
+
+30.2217
+Artikel 4a10
 
 Maskentragpflicht für Erwachsene in den obligatorischen
 Schulen
@@ -89,22 +107,14 @@ Schulen
 
 hörigen Einrichtungen der Tagesstrukturen gilt für alle erwachsenen
 Personen eine Maskentragpflicht.
+2 Von der Maskentragpflicht ausgenommen sind: 11:
 
-2 Davon ausgenommen sind Personen, die nachweisen können, dass sie
-
-aus besonderen Gründen, insbesondere aus medizinischen, keine
-
-Fassung gemäss RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
-8
-Fassung gemäss RRB vom 14. September 2021, in Kraft gesetzt auf den 20. September 2021 (AB vom 17. September 2021).
-9
-Eingefügt durch RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
-7
-
-2
-
-30.2217
-Gesichtsmaske tragen können. Als Ersatz sind anderen, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen.
+a) Lehrpersonen und weitere in diesen Schulen tätige Personen, die mittels
+Zertifikat nachweisen können, dass sie geimpft oder genesen sind, oder
+die an den repetitiven Tests teilnehmen.
+b) Personen, die nachweisen können, dass sie aus besonderen Gründen,
+insbesondere aus medizinischen, keine Gesichtsmaske tragen können.
+Als Ersatz sind andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen.
 Artikel 5
 
 Strafbestimmung
@@ -115,10 +125,17 @@ Artikel 6
 
 Inkrafttreten
 
-Dieses Reglement tritt am 16. August 2021 in Kraft. Es gilt bis zum
-14. November 2021.
+Dieses Reglement tritt am 16. August 2021 in Kraft. Es gilt bis zum 31.
+Januar 2022.12
 Im Auftrag des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
+
+Eingefügt durch RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
+11
+Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
+12
+Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
+10
 
 3
