@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.01.1"
 title: "RÈGLEMENT d'application de la loi forestière du 8 mai 2012"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c61cae1b-b394-4501-b7b3-cd8c1b917d4d/html"
+version: "2021-11-15"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/921.01.1?id=e3406bfd-93a7-494b-85db-60ef57778f72"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19980"
 format: "portal-html"
 ---
@@ -552,6 +552,12 @@ arrête
 
 <sup>1</sup> Le service édicte les directives techniques nécessaires à l'application des mesures d'encouragement.
 
+###### Art. 63a Promotion de l'économie forestière et du bois (art. 77 LVLFo)[^12]
+
+<sup>1</sup> Les projets de construction visés à l'article 77, alinéa 2 LVLFo doivent comporter une variante bois, présentée dans le cadre d'une étude de faisabilité comparative. Cette disposition ne s'applique ni aux travaux de rénovation et d'isolation thermique du bâtiment, ni lorsque les subventions concernent seulement les installations techniques du bâtiment.
+
+<sup>2</sup> Lorsque le projet fait l'objet d'un concours d'architecture, le jury doit comporter, au minimum, un spécialiste reconnu de la construction en bois.
+
 ###### Art. 64 Indemnisation des tâches des gardes forestiers de triage (LVLFo, art. 96)
 
 <sup>1</sup> Les tâches relevant de l'Etat comprennent les tâches générales et les tâches spécifiques aux caractéristiques du triage. Elles sont définies dans une directive du service.
@@ -587,3 +593,4 @@ arrête
 [^9]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
 [^10]: Règlement du 15.12.2010 sur la protection des végétaux (BLV 916.131.1
 [^11]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^12]: Historique: Modif. 1 du 13.10.2021 (Introduction tArt; entrée en vigueur au 15.11.2021; Introduction Al. 1-2; entrée en vigueur au 15.11.2021; Introduction Art. 63a; entrée en vigueur au 15.11.2021)
