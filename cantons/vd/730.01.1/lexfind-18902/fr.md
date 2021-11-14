@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "730.01.1"
 title: "RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie"
 lang: "fr"
-version: "2020-03-31"
-source: "https://www.lexfind.ch/tolv/209404/fr"
+version: "2021-11-15"
+source: "https://www.lexfind.ch/tolv/219060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18902"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 31.03.2020 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 15.11.2021 (Actuelle)
+Document généré le : 31.05.2022
 
 RÈGLEMENT
 d'application de la loi du 16 mai 2006 sur l'énergie
@@ -92,7 +92,7 @@ tant que propriétaire ou partenaire foncier et en contrôler l'application.
 
 Art. 3
 
-Champ d'application 1
+Champ d'application 1, 3
 
 1 Le présent règlement s'applique :
 
@@ -125,7 +125,7 @@ aux dispositifs et installations utilisant de l'énergie ;
 
 g.
 
-à la planification énergétique territoriale ;
+à la planification énergétique ;
 
 h.
 
@@ -141,6 +141,7 @@ constructions.
 suivants :
 
 1
+3
 
 a.
 
@@ -156,19 +157,19 @@ transformations conséquentes pouvant s'apparenter à une nouvelle construction,
 lorsque les murs intérieurs et les dalles sont évacués.
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
 
 2
 
 Art. 4
 
-Définitions 1
+Définitions 1, 3
 
-1 Les définitions formulées à l'article 1 de l'ordonnance fédérale sur l'énergie (ci-après : OEne)[C] , ainsi
-
-que dans la norme SIA 380/1, édition 2009, font foi.
+1 Les définitions formulées dans la norme SIA 380/1, édition 2009, font foi.
 2 Sont en outre admises les définitions suivantes :
 
 1
+3
 
 a.
 
@@ -239,6 +240,7 @@ construction (CFC 2) représente plus de 50% de la valeur ECA du bâtiment au mo
 l'établissement des documents nécessaires à l'obtention du permis de construire.
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
 
 3
 
@@ -254,8 +256,24 @@ Site de consommation : Lieu d'activité d'un consommateur final d'électricité,
 vecteur énergétique qui constitue une unité économique et géographique et qui présente sa propre
 consommation annuelle effective, indépendamment du nombre de ses points d'injection ou de
 soutirage.
+
+l.
+
+Projets pilotes et de démonstration : installations et projets au sens de l'article 54 de l'ordonnance
+fédérale du 1er novembre 2017 sur l'énergie (OEne) ;
+
+m.
+
+Couplage chaleur-force : production simultanée d'électricité et de chaleur issues du processus de
+transformation du combustible dans les turbines à gaz, les turbines à vapeur, les moteurs à
+combustion, les autres installations thermiques et les piles à combustibles ;
+
+n.
+
+Technologies intelligentes : systèmes de mesure, de commande et de réglage intelligents au sens
+des articles 17a et 17b de la loi fédérale du 23 mars 2007 sur l'approvisionnement en électricité
+(LApEI).
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
-[C] Ordonnance fédérale du 07.12.1998 sur l'énergie (RS 730.01)
 
 Art. 5
 
@@ -293,8 +311,13 @@ leurs prises de position avant de les transmettre aux services ou autorités com
 
 alimenter des appareils dédiés à la production d'énergie thermique ne peut être invoqué pour obtenir
 une dérogation.
-4 Des dérogations peuvent être accordées pour des projets pilotes ou de démonstration.
+1
 
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+4
+
+4 Des dérogations peuvent être accordées pour des projets pilotes ou de démonstration.
 5 Le service peut assortir l'octroi de dérogations de conditions et de charges ou d'une limitation dans le
 
 temps.
@@ -302,12 +325,6 @@ temps.
 6 Sauf disposition particulière, nul n'a droit à obtenir une dérogation.
 
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-4
 
 Art. 7
 
@@ -356,9 +373,15 @@ Art. 11a
 
 Demande de subvention 1
 
-1 Le règlement sur le Fonds pour l'énergie[D] est applicable à la procédure de demande de subvention.
+1 Le règlement sur le Fonds pour l'énergie[C] est applicable à la procédure de demande de subvention.
 
-[D] RÈGLEMENT du 04.10.2006 sur le Fonds pour l'énergie(BLV 730.01.5)
+[C] RÈGLEMENT du 04.10.2006 sur le Fonds pour l'énergie(BLV 730.01.5)
+
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+5
 
 Titre II
 Art. 12
@@ -370,20 +393,14 @@ ou renouvelables (art. 18 LVLEne) 1
 1 La construction et l'exploitation de nouvelles installations productrices d'électricité à partir de
 
 combustibles fossiles ou renouvelables ainsi que les transformations importantes d'installations
-existantes sont soumises à autorisation du service au sens de l'article 120 LATC[E].
+existantes sont soumises à autorisation du service au sens de l'article 120 LATC[D].
 2 L'autorisation ne peut être accordée que si l'une des conditions suivantes est remplie :
 
 a.
 
-1
-
 l'installation alimente des équipements qui ne peuvent pas être raccordés au réseau public de
 distribution d'électricité et pour lesquels l'utilisation d'une énergie renouvelable, telle que le solaire,
 l'éolien ou l'hydraulique, n'est pas possible à un coût raisonnable ;
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-5
 
 b.
 
@@ -407,7 +424,7 @@ e.
 
 pour les installations alimentées avec des combustibles renouvelables, le taux de récupération de la
 chaleur doit être au moins égal au taux de récupération donnant droit à une rétribution au sens de la
-loi fédérale sur l'énergie[F] et de son ordonnance[C] ;
+loi fédérale sur l'énergie[E] et de son ordonnance[F] ;
 
 f.
 
@@ -428,9 +445,15 @@ nominale inférieure à 500 kWPCI sont également dispensées d'autorisation.
 
 énergétique peuvent bénéficier de conditions particulières.
 
-[C] Ordonnance fédérale du 07.12.1998 sur l'énergie (RS 730.01)
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[F] Loi fédérale du 26.06.1998 sur l'énergie (RS 730.0)
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+6
+
+[D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[E] Loi fédérale du 26.06.1998 sur l'énergie (RS 730.0)
+[F] Ordonnance fédérale du 07.12.1998 sur l'énergie (RS 730.01)
 [G] Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
 
 et les constructions (BLV 700.11.1)
@@ -446,8 +469,6 @@ cela est approprié, il peut intervenir pour soutenir des projets particuliers o
 2 Le service se prononce dans le cadre des études d'impact relatives à des installations exploitant des
 
 énergies renouvelables.
-
-6
 
 Art. 14
 
@@ -494,16 +515,18 @@ le choix de combustibles de qualité.
 
 Art. 15
 
-Production centralisée et réseaux thermiques (art. 3 et 16a LVLEne) 1
+... 1, 3
 
-1 Lors de l'élaboration de plans directeur et d'affectation, une étude sur les possibilités de productions
+1 ...
+2 ...
 
-centralisées d'énergie et de création de réseaux de distribution est réalisée.
+1
+3
 
-2 L'étude prend notamment en compte les émissions de CO et de polluants atmosphériques et la
-2
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
 
-valorisation des énergies renouvelables locales.
+7
 
 Art. 16
 
@@ -525,12 +548,6 @@ Pompes à chaleur 1
 2 Les équipements sont dimensionnés de manière à fournir le meilleur coefficient de performance
 
 annuel (COPA) possible à un coût raisonnable.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-7
 
 3 A une altitude de plus de 1'000 mètres, les pompes à chaleur utilisant l'air comme source de chaleur
 
@@ -573,6 +590,13 @@ LVLEne) 1
 les bâtiments et les structures hivernales placées durant toute la saison froide sur diverses
 installations sont soumis aux exigences requises en matière d'isolation thermique des constructions
 telles que définies dans la norme SIA 380/1, édition 2009.
+
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+8
+
 2 ...
 3 Les exigences et le calcul des besoins de chauffage se basent sur les données climatiques :
 
@@ -591,12 +615,6 @@ d'Adelboden pour les projets situés à une altitude supérieure à 800 mètres 
 
 4 Le calcul des besoins de chaleur pour le chauffage s'effectue à l'aide d'un logiciel certifié.
 5 Lors de transformations ou de changement d'affectation :
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-8
 
 a.
 
@@ -648,6 +666,13 @@ Exigences et justification – protection thermique en été 1
 
 les exigences à respecter concernant la valeur g, la commande et la résistance au vent de la protection
 solaire sont celles fixées par l'état de la technique.
+
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+9
+
 3 Pour les autres locaux, les exigences relatives à la valeur g de la protection solaire sont celles fixées
 
 par l'état de la technique.
@@ -666,13 +691,7 @@ dépasser 5 W/m2 par zone de température.
 températures ambiantes suivantes :
 a.
 
-1
-
 dans les locaux chauffés : selon l'affectation du local ;
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-9
 
 b.
 
@@ -703,12 +722,12 @@ Art. 21a
 
 Halles gonflables 1
 
-1 Les halles gonflables sont soumises à autorisation du service au sens de l'article 120 LATC[E].
+1 Les halles gonflables sont soumises à autorisation du service au sens de l'article 120 LATC[D].
 2 Les exigences de la recommandation "Halles gonflables chauffées" de la Conférence des services
 
 cantonaux de l'énergie (CSCE/EnFK), édition 2007, sont applicables.
 
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 22
 
@@ -717,6 +736,9 @@ Dispenses et allègement 1
 1 Un allègement des exigences en matière d'isolation thermique en hiver peut être accordé par le
 
 service pour les cas suivants :
+
+1
+
 a.
 
 les bâtiments chauffés à moins de 10°C de manière active, excepté les locaux frigorifiques ;
@@ -729,6 +751,10 @@ c.
 
 ...
 
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+10
+
 d.
 
 les changements d'affectation qui n'impliquent pas d'élévation ou de baisse de la température
@@ -736,8 +762,6 @@ ambiante et, de ce fait, n'augmentent pas la différence de température mesuré
 périmètre d'isolation.
 
 2 Une dispense du respect des exigences en matière de protection thermique en été est possible pour :
-
-1
 
 a.
 
@@ -748,10 +772,6 @@ b.
 
 des projets pour lesquels il est établi, sur la base d'une procédure de calcul reconnue, qu'il n'y aura
 pas une consommation accrue d'énergie.
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-10
 
 Art. 23
 
@@ -767,14 +787,13 @@ concernés les bâtiments d'habitation ou parties de ces derniers.
 2 Eclairage : s'il est démontré que la valeur cible de la puissance spécifique pour l'éclairage p
 
 Li est
+
 respectée, il peut être renoncé à la justification du respect de la valeur limite de la consommation
 annuelle d'électricité pour l'éclairage.
 3 Ventilation : s'il est démontré que la valeur limite de la puissance spécifique pour la ventilation p
 
-respectée ou quand la surface nette ventilée est inférieure à 500 m2, il peut être renoncé à la
-
 V est
-
+respectée ou quand la surface nette ventilée est inférieure à 500 m2, il peut être renoncé à la
 justification du respect de la valeur limite de la consommation annuelle d'électricité pour la ventilation.
 4 Ventilation et climatisation : s'il est démontré que la puissance électrique pour la ventilation et la
 
@@ -790,6 +809,10 @@ Exemplarité de l'Etat 1, 2
 
 lesquels il a une participation financière majoritaire doivent satisfaire, en plus des exigences de la loi[A]
 et du règlement, aux contraintes suivantes :
+
+1
+2
+
 a.
 
 pour les nouvelles constructions, le standard Minergie-P-ECO ou une performance équivalente.
@@ -800,6 +823,11 @@ b.
 pour les rénovations, les éléments d'enveloppe concernés doivent répondre aux valeurs-cibles de la
 norme SIA 380/1, édition 2009, ou les bâtiments doivent respecter le standard Minergie ou une
 performance équivalente.
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 25.03.2020 entré en vigueur le 31.03.2020
+
+11
 
 2 Pour les nouvelles constructions et les bâtiments à rénover dont l'Etat de Vaud est propriétaire ou
 
@@ -812,14 +840,6 @@ surmontables.
 partenaire tiers, soit par le crédit d'ouvrage.
 
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
-
-1
-2
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-Modifié par le règlement du 25.03.2020 entré en vigueur le 31.03.2020
-
-11
 
 Chapitre II
 Art. 25
@@ -870,6 +890,13 @@ Production d'énergie solaire pour les besoins en eau chaude sanitaire et en
 1 Les capteurs solaires pris en compte pour la production d'énergie au sens des articles 28a
 
 alinéa 1 et 28b alinéas 1 et 2 de la loi[A] doivent prioritairement être situés en toiture ou en façade.
+
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+12
+
 2 Doivent être prises en compte les surfaces de capteurs orientées de manière à ce que le rayonnement
 
 global annuel représente au moins 65% du rayonnement global d'une surface orientée de manière à
@@ -885,13 +912,6 @@ utilisé. Une demande de dispense doit être présentée au service et justifié
 
 couverts, à raison de 30%, par des capteurs photovoltaïques seulement si le chauffe-eau est alimenté
 par une pompe à chaleur.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-12
-
 5 Demeurent réservées les exceptions mentionnées à l'article 28 alinéa 3 de la loi.
 
 [A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
@@ -901,7 +921,7 @@ Art. 28a
 Exceptions des parts d'énergies renouvelables pour les besoins des bâtiments
 (art. 28 al. 3 LVLEne) 1
 
-1 Sont soumises à autorisation du service, au sens de l'article 120 LATC[E], les exceptions possibles sur
+1 Sont soumises à autorisation du service, au sens de l'article 120 LATC[D], les exceptions possibles sur
 
 présentation d'un concept pérenne qui doit remplir l'un des critères suivants :
 a.
@@ -929,7 +949,7 @@ b.
 
 la prise en compte, dans le concept énergétique, des bâtiments projetés. Ces bâtiments doivent
 toutefois être construits dans un délai de trois ans dès la validation du concept.
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 28b
 
@@ -944,17 +964,17 @@ plusieurs valeurs limites figurant à l'annexe 7 de l'ordonnance fédérale sur 
 service cantonal et l'Office fédéral de l'environnement et à partir des émissions de polluants
 atmosphériques existantes ou projetées.
 
-3 Le service établit une directive déterminant les zones soumises à immissions excessives et les
-
-dispositions relatives à l'implantation des chauffages à bois.
-
-[I] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
-
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 13
+
+3 Le service établit une directive déterminant les zones soumises à immissions excessives et les
+
+dispositions relatives à l'implantation des chauffages à bois.
+
+[I] Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
 
 Chapitre III
 Art. 29
@@ -1010,13 +1030,13 @@ gaz, au mazout ou au charbon.
 
 possibilités d'assainissement (CECB-Plus).
 
-[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
-
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 14
+
+[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
 Art. 30
 
@@ -1089,16 +1109,17 @@ la robinetterie et les pompes.
 4 Les épaisseurs indiquées sont valables pour des températures d'exploitation allant jusqu'à 90°C. En
 
 cas de températures d'exploitation plus élevées, l'isolation thermique est augmentée en conséquence.
-5 Lors du remplacement d'une chaudière ou d'un chauffe-eau, les conduites existantes non-isolées et
-
-accessibles doivent être isolées conformément aux exigences indiquées dans l'annexe 4, dans la
-mesure où la place à disposition le permet.
 
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 15
+
+5 Lors du remplacement d'une chaudière ou d'un chauffe-eau, les conduites existantes non-isolées et
+
+accessibles doivent être isolées conformément aux exigences indiquées dans l'annexe 4, dans la
+mesure où la place à disposition le permet.
 
 6 Les conduites enterrées doivent être isolées de façon à ce que les qualités d'isolation thermique
 
@@ -1158,21 +1179,20 @@ obligatoire des installations de chauffage à combustion [J] est applicable.
 
 combustion (BLV 814.05.1)
 
-Art. 35
-
-Installations de ventilation 1
-
-1 Le montage, le remplacement ou la modification d'installations de ventilation est soumis à
-
-autorisation du service au sens de l'article 120 LATC[E] lorsque la somme des débits d'air extraits par
-bâtiment égale ou dépasse 1'000 m3/h.
-
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 16
 
+Art. 35
+
+Installations de ventilation 1
+
+1 Le montage, le remplacement ou la modification d'installations de ventilation est soumis à
+
+autorisation du service au sens de l'article 120 LATC[D] lorsque la somme des débits d'air extraits par
+bâtiment égale ou dépasse 1'000 m3/h.
 2 Pour les besoins de refroidissement estival, les solutions faisant appel à la ventilation naturelle
 
 doivent être privilégiées.
@@ -1196,7 +1216,7 @@ durées d'exploitation sensiblement différentes doivent être équipées de dis
 exploitation différenciée.
 8…
 
-[E] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[D] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 
 Art. 35a
 
@@ -1519,7 +1539,7 @@ le détail de son calcul.
 
 Titre IV
 
-Mesures diverses visant a l'efficacité énergétique
+Mesures diverses visant à l'efficacité énergétique
 
 Chapitre I
 
@@ -1563,49 +1583,76 @@ communes, etc.), les communes sont encouragées à se regrouper pour l'établiss
 
 Art. 46a
 
-Planification énergétique territoriale (art. 16a LVLEne) 1
+Contenu des études de planification énergétique (art. 16c LVLEne) 1, 3
 
-1 Dans le cadre des démarches d'aménagement du territoire, les périmètres suivants, tels que définis
+1 L'étude de planification énergétique contient au minimum :
 
-dans le plan directeur cantonal, font l'objet d'une réflexion particulièrement approfondie de planification
-énergétique territoriale :
 a.
 
-les agglomérations et les régions ;
+un état des lieux de la consommation d'énergie sur le territoire ;
 
 b.
 
-les territoires intégrés totalement ou partiellement à des centres cantonaux, régionaux ou locaux ;
+l'évolution prévisible de la consommation d'énergie pour la période de planification ;
 
 c.
 
-les territoires intégrés à un pôle de développement économique.
+un état des lieux des infrastructures de production et de distribution d'énergie existantes et
+planifiées ;
 
-2 En présence d'enjeux énergétiques et environnementaux importants en dehors des zones définies ci-
+d.
 
-dessus, le département peut également exiger la réalisation d'une réflexion approfondie pour d'autres
-territoires.
-3 On entend par réflexion particulièrement approfondie de planification énergétique territoriale la
+l'évaluation du potentiel d'énergies renouvelables locales exploitables ;
 
-réalisation d'une étude prenant en compte de manière détaillée les enjeux énergétiques tels que définis
-à l'article 3 alinéa 4 de la loi[A]. La mobilité durable au sens de l'article 16b de la loi et l'accès aux
-transports publics sont pris en compte et favorisés.
-4 Le service publie des recommandations destinées à faciliter la prise en considération des enjeux
+e.
 
-énergétiques dans les plans d'aménagement du territoire.
-[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
+des objectifs en matière de développement des énergies renouvelables, de maîtrise de la
+consommation d'énergie et des émissions de CO2 ;
+
+f.
+
+des mesures pour atteindre les objectifs prévus sous lettre e.
+
+2 ...
+3 ...
+4 Le service publie un guide pour l'élaboration de l'étude de planification énergétique et sa transcription
+
+dans les plans d'aménagement du territoire.
+
+Art. 46b
+
+Contenu du plan directeur intercommunal (art. 16e LVLEne) 3
+
+1 Le plan directeur intercommunal visé par l'article 16e, alinéa 1 LVLEne contient au minimum :
+
+1
+3
+
+a.
+
+une synthèse des éléments de l'étude de planification énergétique prévus par l'article 46a, alinéa 1,
+lettres a à d ;
+
+b.
+
+les objectifs au sens de l'article 46a, alinéa 1, lettre e, retenus ;
+
+c.
+
+les mesures au sens de l'article 46a, alinéa 1, lettre f, retenues.
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
+
+22
 
 Art. 47
 
-Encouragement pour les installations collectives
+Encouragement pour les installations collectives 3
 
-1 Pour encourager les installations de chauffage alimentant plusieurs bâtiments par leur propre réseau,
+1 Pour encourager les installations collectives de chauffage majoritairement alimentées par des
 
-en particulier lors de l'établissement et de la réalisation de plans partiels d'affectation ou de quartier,
-les communes peuvent notamment :
-
-1
-
+énergies renouvelables ou de récupération, les communes peuvent notamment :
 a.
 
 accorder l'utilisation gratuite du domaine public pour les conduites ;
@@ -1614,10 +1661,6 @@ b.
 
 subventionner les coûts supplémentaires d'infrastructures conçues en fonction de leur
 raccordement ultérieur à un réseau de chauffage à distance.
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-22
 
 Art. 48
 
@@ -1668,6 +1711,15 @@ transmission de ces données.
 5 Les grands consommateurs sont dispensés de réaliser les mesures prévues s'ils justifient être dans
 
 l'incapacité d'établir un plan de financement. Cette dispense fait l'objet d'une réévaluation périodique.
+
+3
+1
+
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+23
+
 6 Le département établit une directive réglant les modalités d'exécution des dispositions relatives aux
 
 grands consommateurs. Les milieux concernés sont consultés.
@@ -1681,12 +1733,6 @@ Nouveaux sites de consommation (art. 28d LVLEne) 1
 
 son projet va se situer au-dessous ou au-dessus des seuils définissant la catégorie des grands
 consommateurs ainsi que de transmettre ses données prévisibles de consommation d'énergie.
-
-1
-
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
-
-23
 
 2 L'alinéa 1 s'applique aussi bien à un projet consistant à créer un nouveau site de consommation qu'à
 
@@ -1719,7 +1765,7 @@ leurs sites, un délai d'un an pour, soit :
 a.
 
 conclure une convention d'objectifs sous l'égide de la Confédération au sens de la législation
-fédérale sur l'énergie[F] ou de la législation fédérale sur la réduction des émissions de CO2[K];
+fédérale sur l'énergie[E] ou de la législation fédérale sur la réduction des émissions de CO2[K] ;
 
 b.
 
@@ -1740,18 +1786,19 @@ la loi fédérale sur la réduction des émissions de CO2et qui en apportent la 
 délai imparti, peuvent, sur demande dûment motivée, être exemptés des dispositions prévues à
 l'alinéa 1. L'exemption peut être assortie de conditions et de charges et est accordée par le service pour
 une durée déterminée.
-4 Dix ans après avoir signé une convention ou réalisé une analyse de leur consommation, les grands
-
-consommateurs devront à nouveau choisir parmi les trois options de l'alinéa 1.
-[F] Loi fédérale du 26.06.1998 sur l'énergie (RS 730.0)
-
-[K] Loi fédérale du 08.10.1999 sur la réduction des émissions de CO2 (RS 641.71)
 
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 24
+
+4 Dix ans après avoir signé une convention ou réalisé une analyse de leur consommation, les grands
+
+consommateurs devront à nouveau choisir parmi les trois options de l'alinéa 1.
+[E] Loi fédérale du 26.06.1998 sur l'énergie (RS 730.0)
+
+[K] Loi fédérale du 08.10.1999 sur la réduction des émissions de CO2 (RS 641.71)
 
 Art. 50b
 
@@ -1804,16 +1851,17 @@ la loi[A].
 
 l'investissement au sens de l'article 28c alinéa 2 lettre b) de la loi, si son retour sur investissement est
 inférieur à quatre ans.
-4 Par mesure d'optimisation, on entend des actions de performance énergétique qui peuvent être
-
-entreprises en procédant au réglage des installations et procédés ou à des travaux.
-[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 25
+
+4 Par mesure d'optimisation, on entend des actions de performance énergétique qui peuvent être
+
+entreprises en procédant au réglage des installations et procédés ou à des travaux.
+[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
 
 Art. 50d
 
@@ -1879,16 +1927,16 @@ Eclairages publics et semi-publics 1
 
 à minimiser la consommation d'énergies non renouvelables.
 
-2 L'éclairage des routes et des rues est conçu et renouvelé de manière à réduire au maximum la
-
-consommation spécifique d'énergie, en se basant notamment sur la recommandation 450a/2008 de
-l'Association suisse pour l'éclairage.
-
 1
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 26
+
+2 L'éclairage des routes et des rues est conçu et renouvelé de manière à réduire au maximum la
+
+consommation spécifique d'énergie, en se basant notamment sur la recommandation 450a/2008 de
+l'Association suisse pour l'éclairage.
 
 Art. 53
 
@@ -1945,6 +1993,12 @@ l'entier de la saison estivale.
 
 d'une couverture contre les déperditions thermiques.
 
+1
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+
+27
+
 Art. 57
 
 Piscines intérieures
@@ -1954,14 +2008,27 @@ Piscines intérieures
 d'une utilisation rationnelle et économique de l'énergie, notamment par voie de récupération des rejets
 de chaleur provenant de l'eau et de l'air.
 
-1
+Titre V
+Art. 57a
 
-Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
+Exécution des travaux, permis d'habiter ou d'utiliser 3
+Rapport attestant la conformité des travaux (art. 15 al. 2 LVLEne) 3
 
-27
+1 La municipalité requiert du maître de l'ouvrage un rapport attestant la conformité des travaux
 
+exécutés au sens de l'article 15, alinéa 2 LVLEne avant de délivrer le permis d'habiter ou d'utiliser.
+2 Le service publie des recommandations sur le contenu du rapport prévu par l'article 15, alinéa 2
+
+LVLEne.
+
+3 L'article 4, alinéa 4 LATC demeure réservé et l'obligation de fournir un rapport prévu par l'article 15,
+
+alinéa 2 LVLEne ne modifie pas les devoirs de vérification de la municipalité.
+
+Titre VI
 Art. 58
 
+Disposition finale 3
 Exécution
 
 1 Le Département de la sécurité et de l'environnement[B] est chargé de l'exécution du présent règlement
@@ -1976,8 +2043,10 @@ Annexes 1
 5. ANNEXE 5
 6. ANNEXE 6
 
+3
 1
 
+Modifié par le règlement du 10.11.2021 entré en vigueur le 15.11.2021
 Modifié par le règlement du 02.07.2014 entré en vigueur le 01.08.2014
 
 28
