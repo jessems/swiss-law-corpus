@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211028/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211028-fr-xml-1.xml"
+version: "2021-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211115/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211115-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 28 octobre 2021)
+du 19 juin 2020 (Etat le 15 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -528,20 +528,22 @@ Annexe 1
 
 (art. 3, al. 3, 4, al. 2<sup>ter</sup>, et 5)
 
-# Liste des pays et régions à risque
+**Liste des pays et régions à risque**
 
-## 1. Liste des pays et régions à risque (art. 3, al. 2, let. a)
+# 1. Liste des pays et régions à risque (art. 3, al. 2, let. a)
 
 Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 
 - – Andorre
 - – Arabie saoudite
+- – Argentine
 - – Australie
 - – Bahreïn
 - – Bulgarie
 - – Canada
 - – Chili
 - – Chypre
+- – Colombie
 - – Corée (Sud)
 - – Croatie
 - – Émirats arabes unis
@@ -551,7 +553,9 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 - – Koweït
 - – Macao
 - – Monaco
+- – Namibie
 - – Nouvelle-Zélande
+- – Pérou
 - – Qatar
 - – Roumanie
 - – Rwanda
@@ -562,7 +566,7 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 - – Uruguay
 - – Ukraine
 
-## 2. Pays et régions à risque avec un variant du virus SARS-CoV-2 dont le risque d’infection ou d’évolution grave de la maladie est plus élevé que pour le variant du virus qui prévaut dans l’espace Schengen (art. 3, al. 2, let. b)
+# 2. Pays et régions à risque avec un variant du virus SARS-CoV-2 dont le risque d’infection ou d’évolution grave de la maladie est plus élevé que pour le variant du virus qui prévaut dans l’espace Schengen (art. 3, al. 2, let. b)
 
 Annexe 1a
 
