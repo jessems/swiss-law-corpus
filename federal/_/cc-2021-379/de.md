@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2021-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211025/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211025-de-xml-1.xml"
+version: "2021-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211116/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211116-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 23. Juni 2021 (Stand am 25. Oktober 2021)
+vom 23. Juni 2021 (Stand am 16. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -47,15 +47,15 @@ Als Personen mit einem Zertifikat im Sinne dieser Verordnung gelten Personen, di
 
 <sup>2</sup> ...[^3]
 
-<sup>2bis</sup> Einem Zertifikat nach Absatz 1 gleichgestellt sind Nachweise, die belegen, dass eine Person aus medizinischen Gründen weder geimpft noch getestet werden kann. Für den Nachweis ist ein Attest einer Ärztin oder eines Arztes erforderlich, die oder der nach dem Medizinalberufegesetz vom 23. Juni 2006[^4] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.[^5]
+<sup>2bis</sup> ...[^4]
 
-<sup>3</sup> ...[^6]
+<sup>3</sup> ...[^5]
 
 # 2. Abschnitt: Massnahmen gegenüber Personen
 
 ###### Art. 4 Grundsatz
 
-Jede Person beachtet die Empfehlungen des Bundesamtes für Gesundheit (BAG) zu Hygiene und Verhalten in der Covid-19-Epidemie[^7].
+Jede Person beachtet die Empfehlungen des Bundesamtes für Gesundheit (BAG) zu Hygiene und Verhalten in der Covid-19-Epidemie[^6].
 
 ###### Art. 5 Reisende im öffentlichen Verkehr
 
@@ -64,14 +64,14 @@ Jede Person beachtet die Empfehlungen des Bundesamtes für Gesundheit (BAG) zu H
 Reisende in Fahrzeugen des öffentlichen Verkehrs wie Zügen, Strassenbahnen, Bussen, Schiffen, Luftfahrzeugen und Seilbahnen müssen im geschlossenen Bereich der Fahrzeuge eine Gesichtsmaske tragen. Davon ausgenommen sind:
 
 - a. Kinder vor ihrem 12. Geburtstag;
-- b. Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe ist ein Attest einer Fachperson erforderlich, die nach dem Medizinalberufegesetz vom 23. Juni 2006[^8] oder dem Psychologieberufegesetz vom 18. März 2011[^9] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
+- b. Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe ist ein Attest einer Fachperson erforderlich, die nach dem Medizinalberufegesetz vom 23. Juni 2006[^7] oder dem Psychologieberufegesetz vom 18. März 2011[^8] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
 
 <sup>2</sup>
 
 Als Fahrzeuge des öffentlichen Verkehrs gelten:
 
-- a. Fahrzeuge von Unternehmen mit einer Konzession nach Artikel 6 oder einer Bewilligung nach Artikel 7 oder 8 des Personenbeförderungsgesetzes vom 20. März 2009[^10];
-- b. Luftfahrzeuge von Unternehmen mit einer Betriebsbewilligung nach Artikel 27 oder 29 des Luftfahrtgesetzes vom 21. Dezember 1948[^11], die im Linien- oder Charterverkehr eingesetzt werden.
+- a. Fahrzeuge von Unternehmen mit einer Konzession nach Artikel 6 oder einer Bewilligung nach Artikel 7 oder 8 des Personenbeförderungsgesetzes vom 20. März 2009[^9];
+- b. Luftfahrzeuge von Unternehmen mit einer Betriebsbewilligung nach Artikel 27 oder 29 des Luftfahrtgesetzes vom 21. Dezember 1948[^10], die im Linien- oder Charterverkehr eingesetzt werden.
 
 ###### Art. 6 Personen in öffentlich zugänglichen Bereichen von Einrichtungen und Betrieben
 
@@ -86,10 +86,10 @@ Von der Pflicht nach Absatz 1 ausgenommen sind folgende Personen:
 - c. Personen in Institutionen der familienergänzenden Kinderbetreuung oder in Bildungseinrichtungen, sofern das Tragen einer Gesichtsmaske die Betreuung oder den Unterricht wesentlich erschwert;
 - d. Personen, die eine medizinische oder kosmetische Dienstleistung im Gesicht in Anspruch nehmen;
 - e. auftretende Personen, namentlich Rednerinnen und Redner;
-- f.[^12] Personen, die gestützt auf eine Vorgabe in dieser Verordnung in den Bereichen Sport und Kultur von der Maskenpflicht ausgenommen sind;
-- g.[^13] Personen in öffentlich zugänglichen Einrichtungen und Betrieben oder an Veranstaltungen, zu denen der Zugang auf Personen mit einem Zertifikat beschränkt ist.
+- f.[^11] Personen, die gestützt auf eine Vorgabe in dieser Verordnung in den Bereichen Sport und Kultur von der Maskenpflicht ausgenommen sind;
+- g.[^12] Personen in öffentlich zugänglichen Einrichtungen und Betrieben oder an Veranstaltungen, zu denen der Zugang auf Personen mit einem Zertifikat beschränkt ist.
 
-<sup>3</sup> und <sup>4</sup> ...[^14]
+<sup>3</sup> und <sup>4</sup> ...[^13]
 
 <sup>5</sup>
 
@@ -127,7 +127,7 @@ Von der Kontaktquarantäne während der Ausübung der beruflichen Tätigkeit und
 
 - a. Das Konzept gewährleistet den Mitarbeitenden einen einfachen Zugang zu Tests und sieht vor, dass sie regelmässig über die Vorteile der Tests informiert werden.
 - b. Die Mitarbeitenden können sich mindestens einmal pro Woche testen lassen.
-- c. Die Voraussetzungen für die Übernahme der Kosten der Tests durch den Bund nach Anhang 6 Ziffern 3.1 und 3.2 der Covid-19-Verordnung 3 vom 19. Juni 2020[^15] sind erfüllt.
+- c. Die Voraussetzungen für die Übernahme der Kosten der Tests durch den Bund nach Anhang 6 Ziffern 3.1 und 3.2 der Covid-19-Verordnung 3 vom 19. Juni 2020[^14] sind erfüllt.
 
 <sup>5</sup> Die Personen nach Absatz 4 müssen sich ausserhalb der beruflichen Tätigkeit und des Arbeitswegs an die Kontaktquarantäne halten.
 
@@ -214,21 +214,21 @@ Wird bei Personen über 16 Jahren der Zugang nicht auf Personen mit einem Zertif
 Für Restaurations-, Bar- und Clubbetriebe, in denen die Konsumation vor Ort erfolgt, gilt Folgendes:
 
 - a. Die Betriebe müssen bei Personen ab 16 Jahren den Zugang zu Innenbereichen auf Personen mit einem Zertifikat beschränken.
-- b. Den Zugang zu Aussenbereichen können die Betriebe für Personen ab 16 Jahren auf Personen mit einem Zertifikat beschränken; vorbehalten bleibt Artikel 15 Absatz 1<sup>bis</sup>. Sieht ein Betrieb im Aussenbereich keine Beschränkung des Zugangs vor, so muss zwischen den Gästegruppen entweder der erforderliche Abstand eingehalten oder müssen wirksame Abschrankungen angebracht werden.[^16]
+- b. Den Zugang zu Aussenbereichen können die Betriebe für Personen ab 16 Jahren auf Personen mit einem Zertifikat beschränken; vorbehalten bleibt Artikel 15 Absatz 1<sup>bis</sup>. Sieht ein Betrieb im Aussenbereich keine Beschränkung des Zugangs vor, so muss zwischen den Gästegruppen entweder der erforderliche Abstand eingehalten oder müssen wirksame Abschrankungen angebracht werden.[^15]
 
-<sup>2</sup> ...[^17]
+<sup>2</sup> ...[^16]
 
-<sup>3</sup> Betriebskantinen, Restaurationsbetriebe im Transitbereich von Flughäfen sowie in sozialen Einrichtungen, namentlich Anlaufstellen, können auf die Beschränkung des Zugangs für Personen ab 16 Jahren auf Personen mit einem Zertifikat verzichten. Sie müssen diesfalls geeignete Schutzmassnahmen vorsehen, namentlich die Einhaltung des erforderlichen Abstands zwischen den Gästen oder Gästegruppen und die Sitzpflicht während der Konsumation.[^18]
+<sup>3</sup> Betriebskantinen, Restaurationsbetriebe im Transitbereich von Flughäfen sowie in sozialen Einrichtungen, namentlich Anlaufstellen, können auf die Beschränkung des Zugangs für Personen ab 16 Jahren auf Personen mit einem Zertifikat verzichten. Sie müssen diesfalls geeignete Schutzmassnahmen vorsehen, namentlich die Einhaltung des erforderlichen Abstands zwischen den Gästen oder Gästegruppen und die Sitzpflicht während der Konsumation.[^17]
 
 <sup>4</sup> Für Diskotheken und Tanzlokale gilt einzig Artikel 13.
 
-###### Art. 13[^19] Besondere Bestimmungen für Diskotheken und Tanzlokale und andere Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
+###### Art. 13[^18] Besondere Bestimmungen für Diskotheken und Tanzlokale und andere Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
 <sup>1</sup> Diskotheken und Tanzlokale müssen bei Personen ab 16 Jahren den Zugang auf Personen mit einem Zertifikat beschränken und die Kontaktdaten der Gäste erheben.
 
 <sup>2</sup> Öffentlich zugängliche Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport, in denen den Besucherinnen und Besuchern nicht ausschliesslich Aussenbereiche offenstehen, müssen bei Personen ab 16 Jahren den Zugang auf Personen mit einem Zertifikat beschränken. Artikel 20 bleibt vorbehalten.
 
-###### Art. 14[^20] Veranstaltungen im Freien ohne Zugangsbeschränkung auf Personen mit einem Zertifikat
+###### Art. 14[^19] Veranstaltungen im Freien ohne Zugangsbeschränkung auf Personen mit einem Zertifikat
 
 <sup>1</sup>
 
@@ -243,7 +243,7 @@ Für Veranstaltungen im Freien kann darauf verzichtet werden, den Zugang für Pe
 
 <sup>2</sup> Für Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen) mit höchstens 50 Personen, die im Freien, aber nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, gilt einzig Artikel 4; die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.
 
-###### Art. 14a[^21] Veranstaltungen in Innenräumen ohne Zugangsbeschränkung auf Personen mit einem Zertifikat
+###### Art. 14a[^20] Veranstaltungen in Innenräumen ohne Zugangsbeschränkung auf Personen mit einem Zertifikat
 
 <sup>1</sup>
 
@@ -263,7 +263,7 @@ Für Veranstaltungen in Innenräumen kann darauf verzichtet werden, den Zugang f
 
 <sup>1</sup> Für Veranstaltungen, zu denen bei Personen ab 16 Jahren der Zugang auf Personen mit einem Zertifikat beschränkt wird, gelten unter Vorbehalt von Absatz 2 ausser der Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10 Absatz 3 keine Einschränkungen nach dieser Verordnung.
 
-<sup>1bis</sup> Für Veranstaltungen im Freien, zu denen der Zugang für Personen ab 16 Jahren auf Personen mit einem Zertifikat beschränkt wird, gilt diese Beschränkung auch für die Aussenbereiche von zur Veranstaltung gehörigen Restaurations-, Bar- und Clubbetrieben.[^22]
+<sup>1bis</sup> Für Veranstaltungen im Freien, zu denen der Zugang für Personen ab 16 Jahren auf Personen mit einem Zertifikat beschränkt wird, gilt diese Beschränkung auch für die Aussenbereiche von zur Veranstaltung gehörigen Restaurations-, Bar- und Clubbetrieben.[^21]
 
 <sup>2</sup> Für Veranstaltungen mit mehr als 1000 Personen gelten die Artikel 16 und 17.
 
@@ -299,7 +299,7 @@ Der Kanton widerruft eine Bewilligung oder erlässt zusätzliche Einschränkunge
 
 <sup>2</sup> Die Kantone können bei Freiluftveranstaltungen im Sportbereich, die auf längeren Wegstrecken oder auf Strecken im freien Gelände stattfinden und bei denen aufgrund örtlicher Gegebenheiten weder Zugangskontrollen noch Absperrungen möglich sind, Ausnahmen von der Zugangsbeschränkung nach Absatz 1 erlauben.
 
-###### Art. 18[^23] Besondere Bestimmungen für Fach- und Publikumsmessen
+###### Art. 18[^22] Besondere Bestimmungen für Fach- und Publikumsmessen
 
 Für Fach- und Publikumsmessen gilt Folgendes:
 
@@ -315,13 +315,13 @@ Folgende Veranstaltungen unterliegen keinen Beschränkungen der Personenzahl:
 
 - a. Versammlungen der Legislativen auf eidgenössischer, kantonaler und kommunaler Ebene;
 - b. unaufschiebbare Versammlungen öffentlich-rechtlicher Körperschaften;
-- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^24] notwendig sind.
+- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^23] notwendig sind.
 
 <sup>2</sup> Für politische und zivilgesellschaftliche Kundgebungen und für Unterschriftensammlungen sind die Artikel 10 und 11 nicht anwendbar.
 
 <sup>3</sup> Für Veranstaltungen nach den Absätzen 1 und 2 sind die Artikel 14–17 nicht anwendbar.
 
-###### Art. 19a[^25] Besondere Bestimmungen für Bildungseinrichtungen im Hochschulbereich
+###### Art. 19a[^24] Besondere Bestimmungen für Bildungseinrichtungen im Hochschulbereich
 
 <sup>1</sup> Beschränkt der Kanton oder eine Institution des Hochschulbereichs den Zugang zu Lehr- und Forschungsaktivitäten des Bachelor- und des Masterstudiums sowie des Doktorats auf Personen mit einem Zertifikat, so gelten ausser der Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10 Absatz 3 keine Einschränkungen nach dieser Verordnung.
 
@@ -337,14 +337,14 @@ Wird der Zugang zu Lehr- und Forschungsaktivitäten nach Absatz 1 nicht beschrä
 Für Personen, die sportliche oder kulturelle Aktivitäten ausüben, gilt Folgendes:
 
 - a. Es gilt weder eine Pflicht zum Tragen einer Gesichtsmaske noch zur Einhaltung des erforderlichen Abstands.
-- b.[^26] Werden die Aktivitäten im Rahmen von Veranstaltungen ausgeübt, so gelten betreffend die Zugangs-, die Personenzahl- und die Kapazitätsbeschränkungen die Artikel 14–15.
+- b.[^25] Werden die Aktivitäten im Rahmen von Veranstaltungen ausgeübt, so gelten betreffend die Zugangs-, die Personenzahl- und die Kapazitätsbeschränkungen die Artikel 14–15.
 - c. Ein Schutzkonzept muss nur erarbeitet und umgesetzt werden, wenn die Aktivitäten in Gruppen von mehr als 5 Personen ausgeübt werden; bei Personen, die die Aktivitäten in einem Anstellungsverhältnis ausüben, gelten die Vorgaben nach Artikel 25.
-- d.[^27]
+- d.[^26]
   Bei Aktivitäten in Innenräumen muss zudem:
   - 1. bei Personen ab 16 Jahren der Zugang auf Personen mit einem Zertifikat beschränkt werden; davon ausgenommen sind Aktivitäten, die in abgetrennten Räumlichkeiten in einem Verein oder in einer anderen beständigen Gruppe von höchstens 30 Personen, die dem Organisator bekannt sind, regelmässig gemeinsam ausgeübt werden, namentlich Trainings oder Proben;
   - 2. eine wirksame Lüftung vorhanden sein.
 
-###### Art. 21[^28] Besondere Bestimmungen für die Kinder- und Jugendarbeit
+###### Art. 21[^27] Besondere Bestimmungen für die Kinder- und Jugendarbeit
 
 Für Aktivitäten von Organisationen und Institutionen der offenen Kinder- und Jugendarbeit mit Kindern und Jugendlichen unter 16 Jahren gilt einzig die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10. Das Schutzkonzept bezeichnet die zulässigen Aktivitäten.
 
@@ -388,15 +388,15 @@ Die Betreiber und Organisatoren müssen:
 
 <sup>2</sup> Die Arbeitgeber treffen weitere Massnahmen gemäss dem STOP-Prinzip (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung), namentlich die Möglichkeit von Homeoffice, die physische Trennung, getrennte Teams, regelmässiges Lüften oder das Tragen von Gesichtsmasken.
 
-<sup>2bis</sup> Sie sind berechtigt, das Vorliegen eines Zertifikats nach Artikel 3 bei ihren Arbeitnehmerinnen und Arbeitnehmern zu überprüfen, wenn dies der Festlegung angemessener Schutzmassnahmen oder der Umsetzung des Testkonzepts nach Artikel 7 Absatz 4 dient. Das Ergebnis der Überprüfung darf nicht für andere Zwecke verwendet werden.[^29]
+<sup>2bis</sup> Sie sind berechtigt, das Vorliegen eines Zertifikats nach Artikel 3 bei ihren Arbeitnehmerinnen und Arbeitnehmern zu überprüfen, wenn dies der Festlegung angemessener Schutzmassnahmen oder der Umsetzung des Testkonzepts nach Artikel 7 Absatz 4 dient. Das Ergebnis der Überprüfung darf nicht für andere Zwecke verwendet werden.[^28]
 
-<sup>2ter</sup> Sieht der Arbeitgeber die Überprüfung des Vorliegens eines Zertifikats nach Absatz 2<sup>bis</sup> vor, so hat er dies und die daraus abgeleiteten Massnahmen schriftlich festzuhalten. Die Arbeitnehmerinnen und Arbeitnehmer oder deren Vertretung sind vorgängig anzuhören.[^30]
+<sup>2ter</sup> Sieht der Arbeitgeber die Überprüfung des Vorliegens eines Zertifikats nach Absatz 2<sup>bis</sup> vor, so hat er dies und die daraus abgeleiteten Massnahmen schriftlich festzuhalten. Die Arbeitnehmerinnen und Arbeitnehmer oder deren Vertretung sind vorgängig anzuhören.[^29]
 
-<sup>3</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^31].
+<sup>3</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^30].
 
 ###### Art. 26 Vollzug, Kontrollen und Mitwirkungspflichten
 
-<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^32] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^33] über die Unfallversicherung.
+<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^31] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^32] über die Unfallversicherung.
 
 <sup>2</sup> Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten jederzeit unangemeldet Kontrollen durchführen.
 
@@ -423,14 +423,14 @@ Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Fo
 
 Mit Busse wird bestraft, wer:
 
-- a.[^34] als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach einer der folgenden Bestimmungen nicht einhält: Artikel 10 Absätze 1–3, 12, 13, 14 Absatz 1, 14*a* Absätze 1 und 2, 15 Absätze 1 und 1<sup>bis</sup>, 17 Absatz 1, 18 Buchstaben a und b sowie 20;
+- a.[^33] als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach einer der folgenden Bestimmungen nicht einhält: Artikel 10 Absätze 1–3, 12, 13, 14 Absatz 1, 14*a* Absätze 1 und 2, 15 Absätze 1 und 1<sup>bis</sup>, 17 Absatz 1, 18 Buchstaben a und b sowie 20;
 - b. als Betreiber oder Organisator vorsätzlich oder fahrlässig die nach Artikel 11 erhobenen Kontaktdaten entgegen Artikel 11 Absatz 3 zu anderen Zwecken bearbeitet oder länger als 14 Tage nach der Teilnahme an der Veranstaltung oder dem Besuch der Einrichtung oder des Betriebs aufbewahrt;
-- c.[^35] vorsätzlich eine Veranstaltung mit mehr Personen durchführt, als nach den Artikeln 14 Absätze 1 Buchstabe a und 2 sowie 14*a* Absätze 1 Buchstabe a, 2 und 3 zulässig sind;
-- d.[^36] vorsätzlich eine Grossveranstaltung nach Artikel 16 Absatz 1 oder eine Fach- oder Publikumsmesse nach Artikel 18 Buchstabe c ohne die dafür erforderliche Bewilligung oder abweichend vom bewilligten Schutzkonzept durchführt;
-- e.[^37] entgegen Artikel 5 Absatz 1, 6 Absatz 1 oder 14*a* Absatz 1 Buchstabe d in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 5 Absatz 1 oder 6 Absatz 2 gegeben ist;
-- f.[^38] ...
-- g.[^39] als Besucherin oder Besucher einer Veranstaltung im Freien ohne Zugangsbeschränkung vorsätzlich gegen die Sitzpflicht nach Artikel 14 Absatz 1 Buchstabe a Ziffer 1 verstösst;
-- h.[^40] sich als Person über 16 Jahren ohne gültiges Zertifikat im Sinne von Artikel 3 vorsätzlich zu einer Einrichtung, einem Betrieb oder einer Veranstaltung Zutritt verschafft, für den ein solches Zertifikat verlangt wird.
+- c.[^34] vorsätzlich eine Veranstaltung mit mehr Personen durchführt, als nach den Artikeln 14 Absätze 1 Buchstabe a und 2 sowie 14*a* Absätze 1 Buchstabe a, 2 und 3 zulässig sind;
+- d.[^35] vorsätzlich eine Grossveranstaltung nach Artikel 16 Absatz 1 oder eine Fach- oder Publikumsmesse nach Artikel 18 Buchstabe c ohne die dafür erforderliche Bewilligung oder abweichend vom bewilligten Schutzkonzept durchführt;
+- e.[^36] entgegen Artikel 5 Absatz 1, 6 Absatz 1 oder 14*a* Absatz 1 Buchstabe d in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 5 Absatz 1 oder 6 Absatz 2 gegeben ist;
+- f.[^37] ...
+- g.[^38] als Besucherin oder Besucher einer Veranstaltung im Freien ohne Zugangsbeschränkung vorsätzlich gegen die Sitzpflicht nach Artikel 14 Absatz 1 Buchstabe a Ziffer 1 verstösst;
+- h.[^39] sich als Person über 16 Jahren ohne gültiges Zertifikat im Sinne von Artikel 3 vorsätzlich zu einer Einrichtung, einem Betrieb oder einer Veranstaltung Zutritt verschafft, für den ein solches Zertifikat verlangt wird.
 
 # 8. Abschnitt: Nachführung der Anhänge
 
@@ -444,7 +444,7 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^41] wird aufgehoben.
+Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^40] wird aufgehoben.
 
 ###### Art. 31 Änderung anderer Erlasse
 
@@ -452,7 +452,11 @@ Die Änderung anderer Erlasse ist in Anhang 3 geregelt.
 
 ###### Art. 32 Übergangsbestimmung
 
-Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^42] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
+Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^41] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
+
+###### Art. 32a[^42] Übergangsbestimmung zur Änderung vom 3. November 2021
+
+Bis zum 31. Dezember 2021 sind Nachweise, die belegen, dass eine Person aus medizinischen Gründen weder geimpft noch getestet werden kann, einem Zertifikat nach Artikel 3 Absatz 1 gleichgestellt. Für den Nachweis ist ein Attest einer Ärztin oder eines Arztes erforderlich, die oder der nach dem Medizinalberufegesetz vom 23. Juni 2006[^43] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
 
 ###### Art. 33 Inkrafttreten und Geltungsdauer
 
@@ -513,7 +517,7 @@ Anhang 1
 
 Das Schutzkonzept enthält Massnahmen in Bezug auf:
 
-- a. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals;
+- a. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals sowie der elektronischen Überprüfung von Zertifikaten mit der Überprüfungs-App nach Artikel 29 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^44] oder einer anderen App, die datenminimierte Zertifikate nach Artikel 28 der Covid-19-Verordnung Zertifikate validieren kann und den in Artikel 29 Absatz 2 Buchstabe a und b der Covid-19-Verordnung Zertifikate genannten Grundsätzen entspricht;
 - a<sup>bis</sup>. die Überprüfung der Identität der Personen im Rahmen der Zugangskontrolle nach Buchstabe a; diese muss anhand eines geeigneten Identitätsnachweises mit Foto erfolgen;
 - a<sup>ter</sup>.
   die Bearbeitung von Personendaten im Rahmen der Zugangskontrolle nach Buchstabe a; dabei gilt Folgendes:
@@ -539,11 +543,14 @@ Anhang 2
   - b. über eine Zulassung der Europäischen Arzneimittelagentur für die Europäische Union verfügt und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
   - c. gemäss dem «WHO Emergency use listing» zugelassen ist und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
   - d. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a, b oder c zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
-- 1.2 Die Dauer, während der geimpfte Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. a) und geimpfte Personen nach der Impfung von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. a) ausgenommen sind, beträgt 12 Monate ab vollständig erfolgter Impfung; beim Impfstoff von Janssen beträgt die Dauer 12 Monate ab dem 22. Tag nach erfolgter Impfung.
+- 1.2 Die Dauer, während der geimpfte Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. a) und geimpfte Personen nach der Impfung von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. a) ausgenommen sind, beträgt 365 Tage ab vollständig erfolgter Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 365 Tage ab dem 22. Tag nach erfolgter Impfung.
 
 ## 2 Genesene Personen
 
-Die Zeit, während der genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) und genesene Personen von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen sind, beginnt am 11. Tag nach der Bestätigung der Ansteckung und dauert 6 Monate ab Bestätigung der Ansteckung.
+Während der folgenden Zeitdauern sind genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) und genesene Personen von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen:
+
+- a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2: vom 11. bis zum 365. Tag ab Bestätigung der Ansteckung;
+- b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^45]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
 
 Anhang 3
 
@@ -553,48 +560,51 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^43]
+...[^46]
 
 [^1]: SR 818.101
 [^2]: SR 818.102.2
 [^3]: Eingefügt durch Ziff. III der V vom 17. Sept. 2021, in Kraft vom 20. Sept. 2021 bis zum 24. Okt. 2021 (AS 2021 564, 590).
-[^4]: SR 811.11
-[^5]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021 (Nachweise für Personen, die aus medizinischen Gründen weder geimpft noch getestet werden können), in Kraft seit 4. Okt. 2021 (AS 2021 590).
-[^6]: Eingefügt durch Ziff. III der V vom 17. Sept. 2021, in Kraft vom 20. Sept. 2021 bis zum 24. Okt. 2021 (AS 2021 564, 590).
-[^7]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > So schützen wir uns.
-[^8]: SR 811.11
-[^9]: SR 935.81
-[^10]: SR 745.1
-[^11]: SR 748.0
-[^12]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^13]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^14]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^15]: SR 818.101.24
-[^16]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^17]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^18]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^19]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542 547).
-[^20]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^4]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021 (Nachweise für Personen, die aus medizinischen Gründen weder geimpft noch getestet werden können) (AS 2021 590). Aufgehoben durch Anhang Ziff. 2 der V vom 3. Nov. 2021, mit Wirkung seit 16. Nov. 2021 (AS 2021 653).
+[^5]: Eingefügt durch Ziff. III der V vom 17. Sept. 2021, in Kraft vom 20. Sept. 2021 bis zum 24. Okt. 2021 (AS 2021 564, 590).
+[^6]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > So schützen wir uns.
+[^7]: SR 811.11
+[^8]: SR 935.81
+[^9]: SR 745.1
+[^10]: SR 748.0
+[^11]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^12]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^13]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^14]: SR 818.101.24
+[^15]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^16]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^17]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^18]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542 547).
+[^19]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^20]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^21]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^22]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^23]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^24]: SR 192.12
-[^25]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^22]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^23]: SR 192.12
+[^24]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^25]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^26]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^27]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^28]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^28]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^29]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^30]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^31]: SR 818.101.24
-[^32]: SR 822.11
-[^33]: SR 832.20
+[^30]: SR 818.101.24
+[^31]: SR 822.11
+[^32]: SR 832.20
+[^33]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^34]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^35]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^36]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^37]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^38]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^37]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^38]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
 [^39]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^40]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^41]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^42]: AS 2021 297
-[^43]: Die Änderungen können unter AS 2021 379 konsultiert werden.
+[^40]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^41]: AS 2021 297
+[^42]: Eingefügt durch Anhang Ziff. 2 der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
+[^43]: SR 811.11
+[^44]: SR 818.102.2
+[^45]: SR 818.102.2
+[^46]: Die Änderungen können unter AS 2021 379 konsultiert werden.
