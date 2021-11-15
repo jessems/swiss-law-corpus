@@ -3,18 +3,18 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211025/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211025-it-xml-1.xml"
+version: "2021-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211116/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211116-it-xml-1.xml"
 format: "akn"
 ---
 
 818.101.26
 
-Ordinanza<br>sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare
+Ordinanza<br>sui provvedimenti per combattere l’epidemia <br>di COVID-19 nella situazione particolare
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 25 ottobre 2021)
+del 23 giugno 2021 (Stato 16 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -47,7 +47,7 @@ Sono considerate persone con un certificato ai sensi della presente ordinanza le
 
 <sup>2</sup> ...[^3]
 
-<sup>2bis</sup> Sono equiparati a un certificato secondo il capoverso 1 le attestazioni comprovanti che una persona non può essere vaccinata né testata per motivi medici. Per l’attestazione è necessario un attestato rilasciato da un medico abilitato all’esercizio della professione sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006<sup>2</sup> sulle professioni mediche.[^4]
+<sup>2bis</sup> ...[^4]
 
 <sup>3</sup> ...[^5]
 
@@ -454,6 +454,10 @@ La modifica di altri atti normativi è disciplinata nell’allegato 3.
 
 Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^41]</sup> restano valide sino al 30 giugno 2021.
 
+###### Art. 32a[^42] Disposizione transitoria della modifica del 3 novembre 2021
+
+Fino al 31 dicembre 2021, i documenti attestanti che una persona, per motivi medici, non può farsi vaccinare né testare sono equiparate ai certificati di cui all’articolo 3 capoverso 1. Per l’attestazione è richiesto un certificato rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^43] sulle professioni mediche.
+
 ###### Art. 33 Entrata in vigore
 
 La presente ordinanza entra in vigore il 26 giugno 2021 alle ore 00.00.
@@ -511,8 +515,9 @@ Allegato 1
 
 ## 2 Piani di protezione per strutture accessibili al pubblico e manifestazioni per le quali l’accesso delle persone a partire dai 16 anni è limitato alle persone con un certificato
 
-- [tab] Il piano di protezione prevede misure per quanto riguarda:
-- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale;
+Il piano di protezione prevede misure per quanto riguarda:
+
+- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale e la verifica elettronica dei certificati con l’applicazione per la verifica di cui all’articolo 29 dell’ordinanza del 4 giugno 2021[^44] sui certificati COVID-19 o un’altra applicazione che possa validare i certificati contenenti soltanto i dati strettamente necessari di cui all’articolo 28 dell’ordinanza sui certificati COVID-19 e corrisponda ai principi di cui all’articolo 29 capoverso 2 lettere a e b dell’ordinanza sui certificati COVID-19;
 - a<sup>bis</sup>. la verifica dell’identità di persone nel quadro dei controlli all’ingresso secondo la lettera a; questa deve avvenire mediante un documento d’identità appropriato con foto;
 - a<sup>ter</sup>.
   il trattamento di dati personali nel quadro dei controlli all’ingresso secondo la lettera a; in questo caso si applica quanto segue:
@@ -522,7 +527,7 @@ Allegato 1
 - b. l’informazione di visitatori e partecipanti sulla necessità di presentare un certificato e sulle misure di igiene e di comportamento in vigore;
 - c. l’igiene, in particolare la messa a disposizione di disinfettanti, le pulizie periodiche, l’aerazione;
 - d. un eventuale obbligo per i lavoratori e per le altre persone che lavorano per la manifestazione che hanno contatti sul posto con i visitatori di portare una mascherina facciale;
-- e. la presenza di persone con un attestato secondo l’articolo 3 capoverso 2<sup>bis</sup>, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
+- e. la presenza di persone con un attestato secondo l’articolo 3 capoverso 2bis, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
 
 Allegato 2
 
@@ -539,11 +544,14 @@ Allegato 2
   - c. omologato secondo la Lista per l’uso di emergenza dell’OMS e che è stato interamente somministrato conformemente alle prescrizioni o alle raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. che presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata;
   - e. la presenza di persone con un attestato secondo l’articolo 3 capoverso 2<sup>bis</sup>, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
-- 1.2 Il lasso di tempo durante il quale gli ospiti vaccinati di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. a) e le persone vaccinate sono esentate dall’obbligo della quarantena dei contatti dopo la vaccinazione (art. 7 cpv. 2 lett. a) è di dodici mesi a partire dal completamento della vaccinazione; per il vaccino di Janssen la durata è di dodici mesi a partire dal ventiduesimo giorno dopo la vaccinazione.
+- 1.2 Il lasso di tempo durante il quale gli ospiti vaccinati di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. a) e le persone vaccinate sono esentate dall’obbligo della quarantena dei contatti dopo la vaccinazione (art. 7 cpv. 2 lett. a) è di 365 giorni a partire dal completamento della vaccinazione; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 365 giorni a partire dal 22° giorno dopo la vaccinazione.
 
 ## 2 Persone guarite
 
-Il lasso di tempo durante il quale gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b) inizia l’undicesimo giorno dopo la conferma del contagio e dura sei mesi dalla conferma del contagio.
+Durante il seguente lasso di tempo gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b):
+
+- a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: dall’11° al 365° giorno dalla conferma del contagio;
+- b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^45] sui certificati COVID-19: per la durata di validità del relativo certificato.
 
 Allegato 3
 
@@ -553,12 +561,12 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^42]
+...[^46]
 
 [^1]: RS 818.101
 [^2]: RS 818.102.2
 [^3]: Introdotto dal n. III dell’O del 17 set. 2021, in vigore dal 20 set. 2021 al 24 ott. 2021 (RU 2021 564, 590).
-[^4]: Introdotto dal n. I dell’O del 1° ott. 2021 (Attestazioni per le persone che non possono essere vaccinate né testate per motivi medici), in vigore dal 4 ott. 2021 (RU 2021 590).
+[^4]: Introdotto dal n. I dell’O del 1° ott. 2021 (Attestazioni per le persone che non possono essere vaccinate né testate per motivi medici) (RU 2021 590). Abrogato dall’all. n. 2 dell’O del 3 nov. 2021, con effetto dal 16 nov. 2021 (RU 2021 653).
 [^5]: Introdotto dal n. III dell’O del 17 set. 2021, in vigore dal 20 set. 2021 al 24 ott. 2021 (RU 2021 564, 590).
 [^6]: Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Coronavirus > Così ci proteggiamo.
 [^7]: RS 811.11
@@ -596,4 +604,8 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^39]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
 [^40]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
 [^41]: RU 2021 297
-[^42]: Le mod. possono essere consultate alla RU 2021 379.
+[^42]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
+[^43]: RS 811.11
+[^44]: RS 818.102.2
+[^45]: RS 818.102.2
+[^46]: Le mod. possono essere consultate alla RU 2021 379.
