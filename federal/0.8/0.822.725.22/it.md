@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accordo europeo del 1° luglio 1970 modificato relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada (AETR) (con allegato)"
 short: "AETR"
 lang: "it"
-version: "2020-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20200108/it/xml/fedlex-data-admin-ch-eli-cc-2003-268-20200108-it-xml-1.xml"
+version: "2021-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20211116/it/xml/fedlex-data-admin-ch-eli-cc-2003-268-20211116-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Ratificato con strumenti depositati dalla Svizzera il 7 aprile 2000
 
 Entrato in vigore per la Svizzera il 4 ottobre 2000
 
-(Stato 8 gennaio 2020)
+(Stato 16 novembre 2021)
 
 Le parti contraenti,
 
@@ -1252,7 +1252,7 @@ Le dichiarazioni false costituiscono reato/*<br>False attestations constitute an
 | <sup>**</sup> | Accordo europeo relativo alle prestazioni lavorative degli equipaggi dei veicoli addetti ai trasporti internazionali su strada*/European Agreement concerning the Work of Crews of Vehicles engaged in Intern**a**tional Road Transport.* |  |  |
 | *** | Contrassegnare una sola casella/*Choose only one box*. |  |  |
 
-Campo d’applicazione il 7 ottobre 2014
+Campo d’applicazione il 16 novembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1278,6 +1278,7 @@ Campo d’applicazione il 7 ottobre 2014
 | Irlanda<sup>*</sup> | 28 agosto | 1979 A | 1° marzo | 1980 |
 | Italia | 28 dicembre | 1978 | 26 giugno | 1979 |
 | Kazakstan | 17 luglio | 1995 A | 13 gennaio | 1996 |
+| Kirghizistan | 24 agosto | 2021 A | 20 febbraio | 2022 |
 | Lettonia | 14 gennaio | 1994 A | 13 luglio | 1994 |
 | Liechtenstein | 6 novembre | 1996 A | 5 maggio | 1997 |
 | Lituania | 3 giugno | 1998 A | 30 novembre | 1998 |
@@ -1292,6 +1293,7 @@ Campo d’applicazione il 7 ottobre 2014
 | Polonia | 14 luglio | 1992 | 10 gennaio | 1993 |
 | Portogallo | 20 settembre | 1973 | 5 gennaio | 1976 |
 | Regno Unito<sup>*</sup> | 4 gennaio | 1978 | 18 agosto | 1978 |
+| Gibilterra | 3 settembre | 2019 | 4 marzo | 2020 |
 | Romania | 8 dicembre | 1994 A | 6 giugno | 1995 |
 | Russia<sup>*</sup> | 31 luglio | 1978 A | 27 gennaio | 1979 |
 | San Marino | 25 aprile | 2007 A | 21 ottobre | 2007 |
@@ -1307,7 +1309,7 @@ Campo d’applicazione il 7 ottobre 2014
 | Ucraina | 3 febbraio | 2006 | 2 agosto | 2006 |
 | Ungheria | 22 ottobre | 1999 A | 19 aprile | 2000 |
 | Uzbekistan | 22 ottobre | 1998 A | 19 aprile | 1999 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. <br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell'Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. <br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione Internazionale del Lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2003 1764
 [^2]: Nuovo testo giusta la mod. del 20 set. 2010, in vigore per la Svizzera dal 20 set. 2010 (RU 2010 5727).

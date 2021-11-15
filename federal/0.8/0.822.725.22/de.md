@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang)"
 short: "AETR"
 lang: "de"
-version: "2020-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20200108/de/xml/fedlex-data-admin-ch-eli-cc-2003-268-20200108-de-xml-1.xml"
+version: "2021-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20211116/de/xml/fedlex-data-admin-ch-eli-cc-2003-268-20211116-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. April 2000
 
 In Kraft getreten für die Schweiz am 4. Oktober 2000
 
-(Stand am 8. Januar 2020)
+(Stand am 16. November 2021)
 
 Die Vertragsparteien,
 
@@ -703,15 +703,15 @@ Für die dauerhafte Aufzeichnung von Angaben geeignetes Blatt, das in das Kontro
 
 c) Konstante des Kontrollgerätes:
 
-Kenngrösse, die den Wert des Eingangssignals angibt, der für das Anzeigen und Aufzeichnen einer zurückgelegten Wegstrecke von 1 km erforderlich ist; diese Konstante wird ausgedrückt in Umdrehungen je Kilometer (k = … U/km) oder in Impulsen je Kilometer (k = … Imp/km).
+Kenngrösse, die den Wert des Eingangssignals angibt, der für das Anzeigen und Aufzeichnen einer zurückgelegten Wegstrecke von 1 km erforderlich ist; diese Konstante wird ausgedrückt in Umdrehungen je Kilometer (k = ... U/km) oder in Impulsen je Kilometer (k = ... Imp/km).
 
 d) Wegdrehzahl des Motorfahrzeugs:
 
-Kenngrösse, die den Zahlenwert des Ausgangssignals angibt, das am Anschlussstutzen für das Kontrollgerät am Motorfahrzeug entsteht (in einigen Fällen Getriebestutzen und in anderen Fällen Radachse) bei einer unter den normalen Prüfbedingungen zurückgelegten Wegstrecke von einem Kilometer (vgl. Kapitel VI Nummer 4 dieser Anlage). Die Wegdrehzahl wird in Umdrehungen je Kilometer (w = … U/km) oder in Impulsen je Kilometer (w = … Imp/km) ausgedrückt.
+Kenngrösse, die den Zahlenwert des Ausgangssignals angibt, das am Anschlussstutzen für das Kontrollgerät am Motorfahrzeug entsteht (in einigen Fällen Getriebestutzen und in anderen Fällen Radachse) bei einer unter den normalen Prüfbedingungen zurückgelegten Wegstrecke von einem Kilometer (vgl. Kapitel VI Nummer 4 dieser Anlage). Die Wegdrehzahl wird in Umdrehungen je Kilometer (w = ... U/km) oder in Impulsen je Kilometer (w = ... Imp/km) ausgedrückt.
 
 e) Wirksamer Umfang der Fahrzeugräder:
 
-Mittelwert der von jedem Antriebsrad bei einer vollen Umdrehung zurückgelegten Wegstrecke. Die Messung dieser Wegstrecken muss unter den normalen Prüfbedingungen erfolgen (vgl. Kapitel VI Nummer 4 dieser Anlage) und wird in folgender Form ausgedrückt: 1 = … mm.
+Mittelwert der von jedem Antriebsrad bei einer vollen Umdrehung zurückgelegten Wegstrecke. Die Messung dieser Wegstrecken muss unter den normalen Prüfbedingungen erfolgen (vgl. Kapitel VI Nummer 4 dieser Anlage) und wird in folgender Form ausgedrückt: 1 = ... mm.
 
 ## II. Allgemeine Funktionsmerkmale des Kontrollgerätes
 
@@ -855,7 +855,7 @@ Die Zeitanzeige muss auf dem Gerät von aussen sichtbar sein und sich zuverläss
 
 - – in unmittelbarer Nähe der Anzeige des Wegstreckenzählers die Masseinheit der zurückgelegten Wegstrecken mit der Abkürzung «km»;
 - – in der Nähe der Geschwindigkeit die Abkürzung «km/h»;
-- – der Messbereich des Geschwindigkeitsmessgeräts in der Form «Vmin. … km/h, Vmax. … km/h». Diese Bezeichnung kann fehlen, wenn sie auf dem Typenschild des Gerätes erscheint.
+- – der Messbereich des Geschwindigkeitsmessgeräts in der Form «Vmin. ... km/h, Vmax. ... km/h». Diese Bezeichnung kann fehlen, wenn sie auf dem Typenschild des Gerätes erscheint.
 - [tab] Diese Vorschriften gelten jedoch nicht für Kontrollgeräte, für die die Bauartgenehmigung vor dem 10. August 1970 erteilt wurde.
 
 2. Das mit dem Gerät verbundene Typenschild muss folgende Angaben enthalten, die auf dem eingebauten Gerät leicht ablesbar sein müssen:
@@ -863,7 +863,7 @@ Die Zeitanzeige muss auf dem Gerät von aussen sichtbar sein und sich zuverläss
 - – Name und Adresse des Herstellers;
 - – Fabriknummer und Baujahr;
 - – Prüfzeichen des Gerätetyps;
-- – die Gerätekonstante in der Form «k = … U/km» oder «k = … Imp/km»;
+- – die Gerätekonstante in der Form «k = ... U/km» oder «k = ... Imp/km»;
 - – gegebenenfalls Geschwindigkeitsmessbereich in der unter Nummer 1 angegebenen Form;
 - – falls das Gerät so neigungsempfindlich ist, dass hierdurch die zulässigen Fehlergrenzen bei den Angaben des Geräts überschritten werden: die zulässige Neigung in der Form
 
@@ -971,8 +971,8 @@ Motorfahrzeuge mit mehreren Hinterachsuntersetzungen müssen mit einer Umschalte
 Das Einbauschild muss mindestens die nachstehenden Angaben enthalten:
 
 - – Name, Adresse oder Firmenzeichen des zugelassenen Installateurs oder der zugelassenen Werkstatt;
-- – Wegdrehzahl des Kraftfahrzeugs in der Form «w = … U/km» oder «w = … Imp/km»;
-- – wirksamer Reifenumfang in der Form «I = … mm»;
+- – Wegdrehzahl des Kraftfahrzeugs in der Form «w = ... U/km» oder «w = ... Imp/km»;
+- – wirksamer Reifenumfang in der Form «I = ... mm»;
 - – Datum der Messung der Wegdrehzahl des Fahrzeugs und des wirksamen Reifenumfangs.
 
 ### B. Plombierung
@@ -1261,7 +1261,7 @@ Falsche Bescheinigungen stellen einen Verstoss gegen geltendes Recht dar/*<br>Fa
 | ** | Europäisches Übereinkommen über die Arbeit des im internationalen Strassenverkehr beschäftigen Fahrpersonals*/* *European Agreement concerning the Work of Crews of Vehicles engaged in Intern**a**tional Road Transport.* |  |  |
 | *** | Nur ein Kästchen ankreuzen/*Choose only one box*. |  |  |
 
-Geltungsbereich am 7. Oktober 2014
+Geltungsbereich am 16. November 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1283,6 +1283,7 @@ Geltungsbereich am 7. Oktober 2014
 | Irland* | 28. August | 1979 B | 1. März | 1980 |
 | Italien | 28. Dezember | 1978 | 26. Juni | 1979 |
 | Kasachstan | 17. Juli | 1995 B | 13. Januar | 1996 |
+| Kirgisistan | 24. August | 2021 B | 20. Februar | 2022 |
 | Kroatien | 3. August | 1992 N | 8. Oktober | 1991 |
 | Lettland | 14. Januar | 1994 B | 13. Juli | 1994 |
 | Liechtenstein | 6. November | 1996 B | 5. Mai | 1997 |
@@ -1315,6 +1316,7 @@ Geltungsbereich am 7. Oktober 2014
 | Ungarn | 22. Oktober | 1999 B | 19. April | 2000 |
 | Usbekistan | 22. Oktober | 1998 B | 19. April | 1999 |
 | Vereinigtes Königreich* | 4. Januar | 1978 | 18. August | 1978 |
+| Gibraltar | 3. September | 2019 | 4. März | 2020 |
 | Zypern | 5. September | 2003 B | 3. März | 2004 |
 | * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
 

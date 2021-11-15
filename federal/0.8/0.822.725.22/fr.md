@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/268"
 title: "Accord européen du 1<sup>er</sup> juillet 1970 relatif au travail des équipages des véhicules effectuant des transports internationaux par route (AETR) (avec annexe)"
 short: "AETR"
 lang: "fr"
-version: "2020-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20200108/fr/xml/fedlex-data-admin-ch-eli-cc-2003-268-20200108-fr-xml-1.xml"
+version: "2021-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/268/20211116/fr/xml/fedlex-data-admin-ch-eli-cc-2003-268-20211116-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 7 avril 2000
 
 Entré en vigueur pour la Suisse le 4 octobre 2000
 
-(Etat le 8 janvier 2020)
+(Etat le 16 novembre 2021)
 
 Les Parties contractantes,
 
@@ -47,7 +47,7 @@ Au sens du présent Accord, on entend:
 - c) par «remorque», tout véhicule destiné à être attelé à une automobile; ce terme englobe les semi-remorques;
 - d) par «semi-remorque», toute remorque destinée à être accouplée à une automobile de telle manière qu’elle repose en partie sur celle-ci et qu’une partie appréciable de son poids et du poids de son chargement soit supportée par ladite automobile;
 - e) par «ensemble de véhicules», des véhicules couplés qui participent à la circulation routière comme une unité;
-- f)[^2] par «masse maximale autorisée», la masse maximale du véhicule chargé, déclarée admissible par l’autorité compétente de l’Etat dans lequel le véhicule est immatriculé;
+- f)[^2] par «masse maximale autorisée», la masse maximale du véhicule chargé, déclarée admissible par l’autorité compétente de l’État dans lequel le véhicule est immatriculé;
 - g)[^3] par «transport par route», tout déplacement effectué, en totalité ou en partie et à vide ou en charge sur le réseau routier ouvert au public, par un véhicule utilisé pour le transport de voyageurs ou de marchandises;
 - h) par «transport international par route», tout transport par route qui comporte la traversée d’au moins une frontière;
 - i) par «services réguliers», les services qui assurent le transport de personnes effectué selon une fréquence et sur des itinéraires déterminés, ces services pouvant prendre et déposer des personnes à des arrêts préalablement fixés. Un règlement d’exploitation ou des documents en tenant lieu, approuvés par les pouvoirs publics compétents des Parties contractantes et publiés par le transporteur avant mise en application, définissent les conditions de transport, notamment la fréquence, les horaires, les tarifs et l’obligation de transporter, dans la mesure où ces conditions ne se trouvent pas précisées par un texte légal ou réglementaire. Quel que soit l’organisateur des transports, sont également considérés comme services réguliers ceux qui assurent le transport de catégories déterminées de personnes à l’exclusion d’autres voyageurs, dans la mesure où ces services sont effectués aux conditions indiquées à l’al. 1 de la présente définition. Les services de cette catégorie, notamment ceux qui assurent le transport des travailleurs au lieu de travail et de celui-ci vers leur domicile ou le transport des écoliers aux établissements d’enseignement et de ceux-ci vers leur domicile, sont dénommés ci-après «services réguliers spéciaux»;
@@ -95,18 +95,18 @@ Toutefois, sauf convention contraire intervenue entre les Parties contractantes 
 - j) véhicules d’une masse maximale autorisée ne dépassant pas 7,5 tonnes, utilisés pour des transports non commerciaux de biens;
 - k) véhicules commerciaux qui ont un caractère historique conformément à la législation de la Partie contractante dans laquelle ils sont conduits et qui sont utilisés pour le transport de voyageurs ou de marchandises à des fins non commerciales.
 
-###### Art. 3 Application de certaines dispositions de l’Accord aux transports par route effectués par des véhicules en provenance d’Etats non Parties contractantes
+###### Art. 3 Application de certaines dispositions de l’Accord aux transports par route effectués par des véhicules en provenance d’États non Parties contractantes
 
-<sup>1.</sup> Chaque Partie contractante appliquera sur son territoire aux transports internationaux par route effectués par tout véhicule immatriculé sur le territoire d’un Etat non Partie contractante au présent Accord des dispositions au moins aussi exigeantes que celles qui sont prévues par les art. 5 à 10 du présent Accord.
+<sup>1.</sup> Chaque Partie contractante appliquera sur son territoire aux transports internationaux par route effectués par tout véhicule immatriculé sur le territoire d’un État non Partie contractante au présent Accord des dispositions au moins aussi exigeantes que celles qui sont prévues par les art. 5 à 10 du présent Accord.
 
 - 2. a) Toutefois, toute Partie contractante pourra, dans le cas d’un véhicule immatriculé dans un État non Partie contractante au présent Accord, n’exiger, au lieu de l’appareil de contrôle conforme aux spécifications de l’annexe au présent Accord, que des feuilles d’enregistrement quotidien remplies à la main par chaque membre d’équipage pour la période de temps écoulée à partir de son entrée sur le territoire de la première Partie contractante.
-- b) A cette fin, chaque membre d’équipage inscrira, sur sa feuille d’enregistrement, les indications se rapportant à ses périodes d’activités professionnelles et de repos, en utilisant les symboles graphiques appropriés tels que définis à l’art. 12 de l’Annexe au présent Accord.[^17]
+- b) À cette fin, chaque membre d’équipage inscrira, sur sa feuille d’enregistrement, les indications se rapportant à ses périodes d’activités professionnelles et de repos, en utilisant les symboles graphiques appropriés tels que définis à l’art. 12 de l’Annexe au présent Accord.[^17]
 
 ###### Art. 4 Principes généraux
 
-Chaque Partie contractante peut appliquer des minima plus élevés ou des maxima plus faibles que ceux prévus aux art. 5 à 8 compris. Les dispositions du présent Accord restent cependant applicables aux conducteurs effectuant des opérations de transport internationales sur des véhicules immatriculés dans un autre Etat contractant ou non contractant.
+Chaque Partie contractante peut appliquer des minima plus élevés ou des maxima plus faibles que ceux prévus aux art. 5 à 8 compris. Les dispositions du présent Accord restent cependant applicables aux conducteurs effectuant des opérations de transport internationales sur des véhicules immatriculés dans un autre État contractant ou non contractant.
 
-###### Art. 5 Equipages
+###### Art. 5 Équipages
 
 <sup>1.</sup>
 
@@ -205,7 +205,7 @@ Pendant toutes les parties du repos journalier, le conducteur doit pouvoir dispo
 
 ###### Art. 9 Dérogations
 
-A condition de ne pas compromettre la sécurité routière et afin de lui permettre d’atteindre un point d’arrêt approprié, le conducteur peut déroger au présent Accord dans la mesure nécessaire pour assurer la sécurité des personnes, du véhicule ou de son chargement. Le conducteur doit mentionner le genre et le motif de la dérogation sur la feuille d’enregistrement ou sur une sortie imprimée de l’appareil de contrôle ou dans le registre de service, au plus tard à son arrivée au point d’arrêt approprié.[^24]
+À condition de ne pas compromettre la sécurité routière et afin de lui permettre d’atteindre un point d’arrêt approprié, le conducteur peut déroger au présent Accord dans la mesure nécessaire pour assurer la sécurité des personnes, du véhicule ou de son chargement. Le conducteur doit mentionner le genre et le motif de la dérogation sur la feuille d’enregistrement ou sur une sortie imprimée de l’appareil de contrôle ou dans le registre de service, au plus tard à son arrivée au point d’arrêt approprié.[^24]
 
 ###### Art. 10[^25] Appareil de contrôle
 
@@ -236,7 +236,7 @@ Sans préjudice du droit des Parties contractantes de tenir les entreprises de t
 - a)
   Les administrations compétentes des Parties contractantes doivent organiser les contrôles de manière à ce que:
   - i) au cours d’une année civile, 1 % au moins des jours de travail effectués par les conducteurs de véhicules auxquels s’applique le présent Accord soit contrôlé; à partir du 1<sup>er</sup> janvier 2010, ce pourcentage sera d’au moins 2 % et à partir du 1<sup>er</sup> janvier 2012 d’au moins 3 %;
-  - ii) au moins 15 % du nombre total des jours ouvrés contrôlés le sont sur la route et au moins 25 % dans les locaux des entreprises. A partir du 1<sup>er</sup> janvier 2010 au moins 30 % du nombre total des jours ouvrés contrôlés le seront sur la route et au moins 50 % dans les locaux des entreprises.[^31]
+  - ii) au moins 15 % du nombre total des jours ouvrés contrôlés le sont sur la route et au moins 25 % dans les locaux des entreprises. À partir du 1<sup>er</sup> janvier 2010 au moins 30 % du nombre total des jours ouvrés contrôlés le seront sur la route et au moins 50 % dans les locaux des entreprises.[^31]
 - b)
   Les contrôles effectués sur les routes doivent porter sur les éléments suivants:
   - i) les temps de conduite journaliers et hebdomadaires, les interruptions et les temps de repos journaliers et hebdomadaires;
@@ -263,12 +263,12 @@ Dans le cas d’infractions sérieuses, cette information doit inclure les sanct
 
 <sup>4.</sup> Les Parties contractantes coopèrent à l’organisation de contrôles concertés sur les routes.
 
-<sup>5.</sup> Tous les deux ans, la Commission Economique pour l’Europe des Nations Unies publie un rapport sur l’application, par les Parties contractantes, du par. 1 du présent article.
+<sup>5.</sup> Tous les deux ans, la Commission Économique pour l’Europe des Nations Unies publie un rapport sur l’application, par les Parties contractantes, du par. 1 du présent article.
 
 - 6. a) Toute Partie contractante permet aux autorités compétentes d’infliger une sanction à un conducteur pour une infraction au présent Accord constatée sur son territoire et n’ayant pas déjà donné lieu à sanction, même si l’infraction a été commise sur le territoire d’une autre Partie contractante ou d’un pays non Partie contractante.
 - b) Toute Partie contractante permet aux autorités compétentes d’infliger une sanction à une entreprise pour une infraction au présent Accord constatée sur son territoire et n’ayant pas déjà donné lieu à sanction, même si l’infraction a été commise sur le territoire d’une autre Partie contractante ou d’un pays non Partie contractante.[^34]
 
-A titre d’exception, lorsqu’il est constaté une infraction qui a été commise par une entreprise sise dans une autre Partie contractante ou dans un pays non Partie contractante, la sanction sera infligée conformément à la procédure prévue dans l’accord bilatéral de transport routier conclu entre les Parties en cause.
+À titre d’exception, lorsqu’il est constaté une infraction qui a été commise par une entreprise sise dans une autre Partie contractante ou dans un pays non Partie contractante, la sanction sera infligée conformément à la procédure prévue dans l’accord bilatéral de transport routier conclu entre les Parties en cause.
 
 Les Parties contractantes examineront, à compter de 2011, l’éventualité de supprimer l’exception prévue au par. 6 b), à condition qu’elles le souhaitent toutes.
 
@@ -282,7 +282,7 @@ Les Parties contractantes examineront, à compter de 2011, l’éventualité de 
 
 <sup>2.</sup> Les formulaires figurant dans l’Appendice 3 n’ont aucun caractère obligatoire. Toutefois, s’ils sont utilisés, ils devront respecter le contenu tel que défini, notamment en ce qui concerne la numérotation, l’ordre et l’intitulé des rubriques.
 
-<sup>3.</sup> Les Parties contractantes peuvent compléter ces données par d’autres informations afin de répondre à des exigences nationales ou régionales. Ces informations additionnelles ne pourront en aucun cas être exigées pour les transports provenant d’une autre Partie contractante ou d’un pays tiers. A cette fin, elles devront figurer sur le formulaire de manière totalement séparée des données définies pour la circulation internationale.
+<sup>3.</sup> Les Parties contractantes peuvent compléter ces données par d’autres informations afin de répondre à des exigences nationales ou régionales. Ces informations additionnelles ne pourront en aucun cas être exigées pour les transports provenant d’une autre Partie contractante ou d’un pays tiers. À cette fin, elles devront figurer sur le formulaire de manière totalement séparée des données définies pour la circulation internationale.
 
 <sup>4.</sup> Ces formulaires devront être acceptés en cas de présentation lors d’un contrôle routier effectué sur le territoire des Parties contractantes au présent Accord.
 
@@ -293,11 +293,11 @@ Les Parties contractantes examineront, à compter de 2011, l’éventualité de 
 - 2. a) Les Parties contractantes prennent les mesures nécessaires pour pouvoir délivrer les cartes de conducteur visées dans l’annexe au présent Accord, telle qu’amendée, au plus tard trois mois avant la date d’expiration du délai de quatre ans, visé au par. 1. Ce délai minimum de trois mois doit aussi être observé en cas de mise en œuvre par une Partie contractante des dispositions relatives à l’appareil de contrôle numérique conformément à l’appendice 1B de la présente annexe, avant l’expiration du délai de quatre ans. Ladite Partie contractante doit informer le secrétariat du Groupe de travail des transports routiers de la Commission économique pour l’Europe de la progression de la mise en œuvre de l’appareil de contrôle numérique conformément à l’appendice 1B de la présente annexe sur son territoire;
 - b) Dans l’attente de la délivrance par les Parties contractantes des cartes visées à l’al. a), les dispositions de l’art. 14 de l’annexe au présent Accord sont applicables aux conducteurs qui pourraient être amenés à conduire des véhicules équipés d’un appareil de contrôle numérique conforme à l’appendice 1B de la présente annexe.
 
-<sup>3.</sup> Tout instrument de ratification ou d’adhésion déposé par un Etat après la date d’entrée en vigueur du présent amendement, sera réputé s’appliquer à l’Accord tel qu’amendé, y compris le délai d’application défini au par. 1.
+<sup>3.</sup> Tout instrument de ratification ou d’adhésion déposé par un État après la date d’entrée en vigueur du présent amendement, sera réputé s’appliquer à l’Accord tel qu’amendé, y compris le délai d’application défini au par. 1.
 
-Si cette adhésion intervient moins de deux ans avant l’expiration du délai visé au par. 1, l’Etat, lors du dépôt de son instrument de ratification ou d’adhésion, informera le dépositaire de la date à laquelle l’appareil de contrôle numérique sera effectif sur son territoire. Cet Etat peut se prévaloir d’une période transitoire ne pouvant excéder deux ans à partir de la date d’entrée en vigueur de l’Accord à l’égard de cet Etat. Le dépositaire en informera alors toutes les Parties contractantes.
+Si cette adhésion intervient moins de deux ans avant l’expiration du délai visé au par. 1, l’État, lors du dépôt de son instrument de ratification ou d’adhésion, informera le dépositaire de la date à laquelle l’appareil de contrôle numérique sera effectif sur son territoire. Cet État peut se prévaloir d’une période transitoire ne pouvant excéder deux ans à partir de la date d’entrée en vigueur de l’Accord à l’égard de cet État. Le dépositaire en informera alors toutes les Parties contractantes.
 
-Les dispositions de l’alinéa précédent s’appliquent également en cas d’adhésion d’un Etat après l’expiration du délai d’application de quatre ans visé au par. 1.
+Les dispositions de l’alinéa précédent s’appliquent également en cas d’adhésion d’un État après l’expiration du délai d’application de quatre ans visé au par. 1.
 
 ###### Art. 13<sup>bis</sup>[^39] Dispositions transitoires
 
@@ -313,7 +313,7 @@ Les dispositions contenues à la fin des par. 7 a) et 7 b) de l’art. 12 de l�
 
 <sup>4.</sup> Le présent Accord entrera en vigueur le cent quatre-vingtième jour après le dépôt du huitième instrument de ratification ou d’adhésion.
 
-<sup>5.</sup> Pour chaque Etat qui ratifiera le présent Accord ou y adhérera après le dépôt du huitième instrument de ratification ou d’adhésion visé au par. 4 du présent article, le présent Accord entrera en vigueur 180 jours après la date du dépôt, par cet Etat, de son instrument de ratification ou d’adhésion.
+<sup>5.</sup> Pour chaque État qui ratifiera le présent Accord ou y adhérera après le dépôt du huitième instrument de ratification ou d’adhésion visé au par. 4 du présent article, le présent Accord entrera en vigueur 180 jours après la date du dépôt, par cet État, de son instrument de ratification ou d’adhésion.
 
 ###### Art. 15
 
@@ -327,9 +327,9 @@ Le présent Accord cessera de produire ses effets si, après son entrée en vigu
 
 ###### Art. 17
 
-<sup>1.</sup> Tout Etat pourra, lorsqu’il signera le présent Accord ou lors du dépôt de son instrument de ratification ou d’adhésion ou à tout moment ultérieur, déclarer, par notification adressée au Secrétaire général de l’Organisation des Nations Unies, que la validité du présent Accord sera étendue à tout ou partie des territoires qu’il représente sur le plan international. Le présent Accord s’appliquera au territoire ou aux territoires mentionnés dans la notification à dater du cent quatre-vingtième jour après réception de cette notification par le Secrétaire général ou, si à ce jour le présent Accord n’est pas encore entré en vigueur, à dater de son entrée en vigueur.
+<sup>1.</sup> Tout État pourra, lorsqu’il signera le présent Accord ou lors du dépôt de son instrument de ratification ou d’adhésion ou à tout moment ultérieur, déclarer, par notification adressée au Secrétaire général de l’Organisation des Nations Unies, que la validité du présent Accord sera étendue à tout ou partie des territoires qu’il représente sur le plan international. Le présent Accord s’appliquera au territoire ou aux territoires mentionnés dans la notification à dater du cent quatre-vingtième jour après réception de cette notification par le Secrétaire général ou, si à ce jour le présent Accord n’est pas encore entré en vigueur, à dater de son entrée en vigueur.
 
-<sup>2.</sup> Tout Etat qui aura fait, conformément au paragraphe précédent, une déclaration ayant pour effet de rendre le présent Accord applicable à un territoire qu’il représente sur le plan international pourra, conformément à l’art. 15 du présent Accord, dénoncer le présent Accord en ce qui concerne ledit territoire.
+<sup>2.</sup> Tout État qui aura fait, conformément au paragraphe précédent, une déclaration ayant pour effet de rendre le présent Accord applicable à un territoire qu’il représente sur le plan international pourra, conformément à l’art. 15 du présent Accord, dénoncer le présent Accord en ce qui concerne ledit territoire.
 
 ###### Art. 18
 
@@ -341,9 +341,9 @@ Le présent Accord cessera de produire ses effets si, après son entrée en vigu
 
 ###### Art. 19
 
-<sup>1.</sup> Tout Etat pourra, au moment où il signera ou ratifiera le présent Accord ou y adhérera, déclarer qu’il ne se considère pas lié par les par. 2 et 3 de l’art. 18 du présent Accord. Les autres Parties contractantes ne seront pas liées par ces paragraphes envers toute Partie contractante qui aura formulé une telle réserve.
+<sup>1.</sup> Tout État pourra, au moment où il signera ou ratifiera le présent Accord ou y adhérera, déclarer qu’il ne se considère pas lié par les par. 2 et 3 de l’art. 18 du présent Accord. Les autres Parties contractantes ne seront pas liées par ces paragraphes envers toute Partie contractante qui aura formulé une telle réserve.
 
-<sup>2.</sup> Si, lors du dépôt de son instrument de ratification ou d’adhésion, un Etat formule une réserve autre que celle prévue au par. 1 du présent article, le Secrétaire général de l’Organisation des Nations Unies communiquera cette réserve aux Etats qui ont déjà déposé leur instrument de ratification ou d’adhésion et n’ont pas ultérieurement dénoncé le présent Accord. La réserve sera réputée acceptée si, dans le délai de six mois à dater de cette communication, aucun de ces Etats ne s’est opposé à son admission. Dans le cas contraire, la réserve ne sera pas admise et, si l’Etat qui l’a formulée ne la retire pas, le dépôt de l’instrument de ratification ou d’adhésion de cet Etat sera sans effet. Pour l’application du présent paragraphe il ne sera pas tenu compte de l’opposition des Etats dont l’adhésion ou la ratification serait sans effet, en vertu du présent paragraphe, du fait des réserves qu’ils auraient formulées.
+<sup>2.</sup> Si, lors du dépôt de son instrument de ratification ou d’adhésion, un État formule une réserve autre que celle prévue au par. 1 du présent article, le Secrétaire général de l’Organisation des Nations Unies communiquera cette réserve aux États qui ont déjà déposé leur instrument de ratification ou d’adhésion et n’ont pas ultérieurement dénoncé le présent Accord. La réserve sera réputée acceptée si, dans le délai de six mois à dater de cette communication, aucun de ces États ne s’est opposé à son admission. Dans le cas contraire, la réserve ne sera pas admise et, si l’État qui l’a formulée ne la retire pas, le dépôt de l’instrument de ratification ou d’adhésion de cet État sera sans effet. Pour l’application du présent paragraphe il ne sera pas tenu compte de l’opposition des États dont l’adhésion ou la ratification serait sans effet, en vertu du présent paragraphe, du fait des réserves qu’ils auraient formulées.
 
 <sup>3.</sup> Toute Partie contractante dont la réserve aura été adoptée dans le Protocole de signature du présent Accord ou qui aura formulé une réserve conformément au par. 1 du présent article ou fait une réserve qui aura été acceptée conformément au par. 2 du présent article pourra, à tout moment, lever cette réserve par une notification adressée au Secrétaire général.
 
@@ -353,18 +353,18 @@ Le présent Accord cessera de produire ses effets si, après son entrée en vigu
 
 <sup>2.</sup> Si une conférence est convoquée conformément au paragraphe précédent, le Secrétaire général en avisera toutes les Parties contractantes et les invitera à présenter, dans un délai de trois mois, les propositions qu’elles souhaiteraient voir examiner par la conférence. Le Secrétaire général communiquera à toutes les Parties contractantes l’ordre du jour provisoire de la conférence, ainsi que le texte de ces propositions, trois mois au moins avant la date d’ouverture de la conférence.
 
-<sup>3.</sup> Le Secrétaire général invitera à toute conférence convoquée conformément au présent article tous les Etats visés au par. 1 de l’art. 14 du présent Accord.
+<sup>3.</sup> Le Secrétaire général invitera à toute conférence convoquée conformément au présent article tous les États visés au par. 1 de l’art. 14 du présent Accord.
 
 ###### Art. 21
 
-<sup>1.</sup> Toute Partie contractante pourra proposer un ou plusieurs amendements au présent Accord. Le texte de tout projet d’amendement sera communiqué au Secrétaire général de l’Organisation des Nations Unies qui le communiquera à toutes les Parties contractantes et le portera à la connaissance des autres Etats visés au par. 1 de l’art. 14 du présent Accord.
+<sup>1.</sup> Toute Partie contractante pourra proposer un ou plusieurs amendements au présent Accord. Le texte de tout projet d’amendement sera communiqué au Secrétaire général de l’Organisation des Nations Unies qui le communiquera à toutes les Parties contractantes et le portera à la connaissance des autres États visés au par. 1 de l’art. 14 du présent Accord.
 
 <sup>2.</sup>
 
 Dans un délai de six mois à compter de la date de la communication par le Secrétaire général du projet d’amendement, toute Partie contractante peut faire connaître au Secrétaire général:
 
 - a) Soit qu’elle a une objection à l’amendement proposé;
-- b) Soit que, bien qu’elle ait l’intention d’accepter le projet, les conditions nécessaires à cette acceptation ne se trouvent pas encore remplies dans son Etat.
+- b) Soit que, bien qu’elle ait l’intention d’accepter le projet, les conditions nécessaires à cette acceptation ne se trouvent pas encore remplies dans son État.
 
 <sup>3.</sup> Tant qu’une Partie contractante qui a adressé la communication prévue au par. 2*b*) du présent article n’aura pas notifié au Secrétaire général son acceptation, elle pourra, pendant un délai de neuf mois à partir de l’expiration du délai de six mois prévu pour la communication, présenter une objection à l’amendement proposé.
 
@@ -382,7 +382,7 @@ Si aucune objection n’a été formulée au projet d’amendement dans les cond
 
 5<sup>bis</sup>. Au cas où un pays serait devenu Partie contractante à cet accord entre le moment de la notification d’un projet d’amendement et le moment où il aura été réputé accepté, le secrétariat du Groupe de travail des transports routiers de la Commission économique pour l’Europe notifiera le plus tôt possible l’amendement
 
-proposé au nouvel Etat partie. Ce dernier peut faire part de son objection éventuelle au Secrétaire général avant l’expiration du délai de six mois à compter de la date de circulation de la communication d’amendement originale à toutes les Parties contractantes.[^41]
+proposé au nouvel État partie. Ce dernier peut faire part de son objection éventuelle au Secrétaire général avant l’expiration du délai de six mois à compter de la date de circulation de la communication d’amendement originale à toutes les Parties contractantes.[^41]
 
 <sup>6.</sup> Tout amendement réputé accepté entrera en vigueur trois mois après la date à laquelle il aura été réputé accepté.
 
@@ -394,13 +394,13 @@ proposé au nouvel Etat partie. Ce dernier peut faire part de son objection éve
 
 <sup>1.</sup> Les appendices 1 et 2 à l’annexe du présent Accord pourront être amendés suivant la procédure définie dans le présent article.
 
-<sup>2.</sup> A la demande d’une Partie contractante, tout amendement des appendices 1 et 2 à l’annexe du présent Accord proposé par cette Partie sera examiné par le Groupe de travail principal des transports routiers de la Commission économique pour l’Europe.
+<sup>2.</sup> À la demande d’une Partie contractante, tout amendement des appendices 1 et 2 à l’annexe du présent Accord proposé par cette Partie sera examiné par le Groupe de travail principal des transports routiers de la Commission économique pour l’Europe.
 
 <sup>3.</sup> S’il est adopté à la majorité des membres présents et votants, et si cette majorité comprend la majorité des Parties contractantes présentes et votantes, l’amendement sera communiqué pour acceptation aux administrations compétentes de toutes les Parties contractantes par le Secrétaire général.
 
 <sup>4.</sup> L’amendement sera accepté si, dans le délai de six mois suivant la date de cette communication, moins du tiers des administrations compétentes des Parties contractantes notifie au Secrétaire général leur objection à l’amendement.
 
-4<sup>bis</sup>. Au cas où un pays serait devenu Partie à cet accord entre le moment de la notification d’un projet d’amendement et le moment où il aura été réputé accepté, le secrétariat du Groupe de travail des transports routiers de la Commission économique pour l’Europenotifiera le plus tôt possible l’amendement proposé au nouvel Etat partie. Ce dernier peut faire part de son objection éventuelle au Secrétaire général avant l’expiration du délai de six mois à compter de la date de circulation de la communication d’amendement originale à toutes les Parties contractantes.[^42]
+4<sup>bis</sup>. Au cas où un pays serait devenu Partie à cet accord entre le moment de la notification d’un projet d’amendement et le moment où il aura été réputé accepté, le secrétariat du Groupe de travail des transports routiers de la Commission économique pour l’Europenotifiera le plus tôt possible l’amendement proposé au nouvel État partie. Ce dernier peut faire part de son objection éventuelle au Secrétaire général avant l’expiration du délai de six mois à compter de la date de circulation de la communication d’amendement originale à toutes les Parties contractantes.[^42]
 
 <sup>5.</sup> Tout amendement accepté sera communiqué par le Secrétaire général à toutes les Parties contractantes et entrera en vigueur trois mois après la date de cette notification.
 
@@ -431,7 +431,7 @@ Le secrétariat de la Commission économique pour l’Europe des Nations Unies i
 
 ###### Art. 23
 
-Outre les notifications prévues aux art. 20 et 21 du présent Accord, le Secrétaire général de l’Organisation des Nations Unies notifiera aux Etats visés au par. 1 de l’art. 14 du présent Accord:
+Outre les notifications prévues aux art. 20 et 21 du présent Accord, le Secrétaire général de l’Organisation des Nations Unies notifiera aux États visés au par. 1 de l’art. 14 du présent Accord:
 
 - a) les ratifications et adhésions en vertu de l’art. 14 du présent Accord;
 - b) les dates auxquelles le présent Accord entrera en vigueur conformément à l’art. 14 du présent Accord;
@@ -447,7 +447,7 @@ Le Protocole de signature du présent Accord aura les mêmes force, valeur et du
 
 ###### Art. 25
 
-Après le 31 mars 1971 l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à chacun des Etats visés au par. 1 de l’art. 14 du présent Accord.
+Après le 31 mars 1971 l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à chacun des États visés au par. 1 de l’art. 14 du présent Accord.
 
 *En foi de quoi*, les soussignés, à ce dûment autorisés, ont signé le présent Accord.
 
@@ -643,15 +643,15 @@ Les appareils doivent en outre être conçus de manière à permettre de vérifi
 - 7. a)
   Lorsque le conducteur conduit un véhicule équipé d’un appareil de contrôle conforme à l’appendice 1, il doit être en mesure de présenter, à toute demande des agents de contrôle:
   - i) les feuilles d’enregistrement de la semaine en cours et celles utilisées par le conducteur au cours des 15 jours calendaires précédents;
-  - ii) la carte de conducteur s’il est titulaire d’une telle carte; et
+  - ii) la carte de conducteur s’il est titulaire d’une telle carte, et
   - iii) toute information recueillie manuellement et toute sortie imprimée pendant la semaine en cours et pendant les 15 jours calendaires précédents, telles que prévues par le présent Accord.
-- A partir de la date d’application définie à l’art. 13<sup>bis</sup> du présent Accord, les durées visées aux points i) et iii) couvriront la journée en cours et les 28 jours calendaires précédents.
+- À partir de la date d’application définie à l’art. 13<sup>bis</sup> du présent Accord, les durées visées aux points i) et iii) couvriront la journée en cours et les 28 jours calendaires précédents.
 - b)
   Lorsque le conducteur conduit un véhicule équipé d’un appareil de contrôle conforme à l’Appendice 1B, il doit être en mesure de présenter, à toute demande d’un agent de contrôle:
   - i) la carte de conducteur dont il est titulaire;
   - ii) toute information recueillie manuellement et toute sortie imprimée pour la semaine en cours et pour les 15 jours calendaires précédents, telles que prévues par le présent Accord;
   - iii) les feuilles d’enregistrement correspondant à la même période que celle visée au point précédent pendant laquelle il a conduit un véhicule équipé d’un appareil d’enregistrement conforme à l’appendice 1.
-- A partir de la date d’application définie à l’art. 13<sup>bis</sup> du présent Accord, les durées visées au point ii) couvriront la journée en cours et les 28 jours précédents.
+- À partir de la date d’application définie à l’art. 13<sup>bis</sup> du présent Accord, les durées visées au point ii) couvriront la journée en cours et les 28 jours précédents.
 - c) Un agent habilité peut contrôler le respect du présent Accord par l’analyse des feuilles d’enregistrement, des données affichées ou imprimées qui ont été enregistrées par l’appareil de contrôle ou par la carte de conducteur et, à défaut, par l’analyse de tout autre document probant permettant de justifier le non-respect d’une disposition telle que celles prévues à l’art. 13, par. 2 et 3.
 
 <sup>8.</sup> Il est interdit de falsifier, d’effacer ou de détruire les enregistrements faits sur la feuille d’enregistrement, les données stockées dans l’appareil de contrôle ou la carte de conducteur, ainsi que les documents d’impression issus de l’appareil de contrôle défini à l’appendice 1B. Il est également interdit de manipuler l’appareil de contrôle, la feuille d’enregistrement ou la carte de conducteur et/ou les documents d’impression, en vue de falsifier les enregistrements, de les rendre inaccessibles ou de les détruire. Aucun dispositif permettant d’effectuer les manipulations mentionnées ci-dessus ne doit se trouver à bord du véhicule.
@@ -779,7 +779,7 @@ L’enregistrement éventuel des manœuvres de marche arrière ne doit absolumen
 - a) La commande du dispositif de remise à l’heure doit se trouver à l’intérieur d’un boîtier contenant la feuille d’enregistrement, dont chaque ouverture est marquée automatiquement sur la feuille d’enregistrement.
 - b) Si le mécanisme d’avancement de la feuille d’enregistrement est commandé par l’horloge, la durée de fonctionnement correct de celle-ci, après remontage complet, devra être supérieure d’au moins 10 % à la durée d’enregistrement correspondant au chargement maximal de l’appareil en feuille (s).
 
-7. Eclairage et protection
+7. Éclairage et protection
 
 - a) Les dispositifs indicateurs de l’appareil doivent être pourvus d’un éclairage adéquat non éblouissant.
 - b) Pour les conditions normales d’utilisation, toutes les parties internes de l’appareil doivent être protégées contre l’humidité et la poussière. Elles doivent en outre être protégées contre l’accessibilité par des enveloppes susceptibles d’être scellées.
@@ -794,7 +794,7 @@ L’enregistrement éventuel des manœuvres de marche arrière ne doit absolumen
 
 2. Indicateur de la vitesse (tachymètre)
 
-- a) A l’intérieur de l’étendue de mesure, l’échelle de la vitesse doit être graduée uniformément par 1, 2, 5 ou 10 km/h. La valeur en vitesse de l’échelon (intervalle compris entre deux repères successifs) ne doit pas excéder 10 % de la vitesse maximale figurant en fin d’échelle.
+- a) À l’intérieur de l’étendue de mesure, l’échelle de la vitesse doit être graduée uniformément par 1, 2, 5 ou 10 km/h. La valeur en vitesse de l’échelon (intervalle compris entre deux repères successifs) ne doit pas excéder 10 % de la vitesse maximale figurant en fin d’échelle.
 - b) L’étendue d’indication au-delà de l’étendue de mesure ne doit pas être chiffrée.
 - c) La longueur de l’intervalle de la graduation correspondant à une différence de vitesse de 10 km/h ne doit pas être inférieure à 10 mm.
 - d) Sur un indicateur à aiguille, la distance entre l’aiguille et le cadran ne doit pas dépasser 3 mm.
@@ -881,7 +881,7 @@ Toutefois, ces prescriptions ne sont pas applicables aux appareils de contrôle 
 - b) vitesse: ±3 km/h en plus ou en moins par rapport à la vitesse réelle;
 - c) temps: ±2 mn par jour avec maximum de 10 mn par 7 jours dans le cas ou la durée de marche de l’horloge après remontage n’est pas inférieure à cette période.
 
-2. A l’installation:
+2. À l’installation:
 
 - a) distance parcourue: ±2 % en plus ou en moins de la distance réelle, celle-ci étant au moins égale à 1 km;
 - b) vitesse: ±4 km/h en plus ou en moins par rapport à la vitesse réelle;
@@ -1035,7 +1035,7 @@ Appendice 1B
 
 ###### Art. 1 Préambule
 
-<sup>1.</sup> Etant donné que le présent appendice est une adaptation de l’annexe 1B du Règlement (CEE) n<sup>o</sup> 3821/85 du Conseil, en date du 20 décembre 1985, concernant l’appareil de contrôle dans le domaine des transports par route[^46], le contenu de cette annexe n’est pas reproduit dans l’AETR en raison de son volume et de son caractère très technique. Pour obtenir le texte officiel complet ainsi que ses amendements ultérieurs, les Parties contractantes devront se reporter au Journal officiel de l’Union européenne.
+<sup>1.</sup> Étant donné que le présent appendice est une adaptation de l’annexe 1B du Règlement (CEE) n<sup>o</sup> 3821/85 du Conseil, en date du 20 décembre 1985, concernant l’appareil de contrôle dans le domaine des transports par route[^46], le contenu de cette annexe n’est pas reproduit dans l’AETR en raison de son volume et de son caractère très technique. Pour obtenir le texte officiel complet ainsi que ses amendements ultérieurs, les Parties contractantes devront se reporter au Journal officiel de l’Union européenne.
 
 Le contenu du présent appendice 1B se limite donc à une introduction donnant la référence des textes pertinents de l’Union européenne et de celle des Journaux officiels dans lesquels ils ont été publiés et signalant, aux moyens de références croisées, les points particuliers sur lesquels cette annexe doit être adaptée au contexte de l’AETR.
 
@@ -1049,7 +1049,7 @@ Le contenu du présent appendice 1B se limite donc à une introduction donnant l
 
 | Termes utilisés dans l’annexe 1B |  | Termes à utiliser dans l’AETR |
 |---|---|---|
-| Etats membres | Remplacé par | Parties contractantes |
+| États membres | Remplacé par | Parties contractantes |
 | EM |  | PC |
 | Annexe (1B) |  | Appendice (1B) |
 | Appendice |  | Sous-appendice |
@@ -1074,7 +1074,7 @@ Le contenu du présent appendice 1B se limite donc à une introduction donnant l
 - 2.4.1 Le texte de la disposition 172 est supprimé et remplacé par la mention «Réservé».
 - 2.4.2 La disposition 174 est modifiée comme suit:
 - «le signe distinctif de la Partie contractante ayant délivré la carte. Les signes distinctifs des Parties contractantes non membres de l’Union européenne sont ceux définis dans la Convention de Vienne sur la circulation routière de 1968[^47] et dans la Convention de Genève sur la circulation routière de 1949.»
-- 2.4.3 Le renvoi au drapeau de l’Union européenne, suivi des lettres «EM» («Etat membre») dans la disposition 178 est remplacé par les lettres «PC» («Parties contractantes»), l’indication du drapeau des Parties contractantes non membres de l’Union européenne étant facultative.
+- 2.4.3 Le renvoi au drapeau de l’Union européenne, suivi des lettres «EM» («État membre») dans la disposition 178 est remplacé par les lettres «PC» («Parties contractantes»), l’indication du drapeau des Parties contractantes non membres de l’Union européenne étant facultative.
 - 2.4.4 La disposition 181 est modifiée comme suit:
 - «En consultation avec le secrétariat de la CEE-ONU, les Parties contractantes peuvent ajouter des couleurs ou des marques, par exemple des marques de sécurité, sans préjudice des autres dispositions du présent appendice.»
 - 2.4.5 La disposition 278 est modifiée comme suit:
@@ -1203,7 +1203,7 @@ Conformément à l’art. 12<sup>bis</sup> du présent Accord, les transporteurs
 
 1. Le FORMULAIRE D’ATTESTATION D’ACTIVITÉS est un formulaire à utiliser lorsqu’un conducteur a été en congé de maladie ou en congé annuel ou lorsqu’il a conduit un autre véhicule exclu du champ d’application de l’AETR au sens de l’art. 2 du présent Accord.
 
-*Instructions concernant son utilisation.* (A rappeler autant que possible au verso du formulaire)
+*Instructions concernant son utilisation.* (À rappeler autant que possible au verso du formulaire)
 
 - a) Tous les champs de ce formulaire doivent être remplis, *avant le voyage*, par l’entreprise de transport et le conducteur concerné.
 - b) Le texte du formulaire ne peut pas être modifié.
@@ -1218,9 +1218,9 @@ Conformément à l’art. 12<sup>bis</sup> du présent Accord, les transporteurs
 
 **Formulaire d’attestation d’activités******/attestation of activities****<br>(règlement [CE] n<sup>o</sup> 561/2006 ou l’AETR**)/*(Regulation [EC] 561/2006 or the AETR***)
 
-A remplir en dactylographie en caractères latins et à signer avant tout voyage/<br>*To be filled in by**typing in Latin characters**and**signed before a journey*.
+À remplir en dactylographie en caractères latins et à signer avant tout voyage/<br>*To be filled in by**typing in Latin characters**and**signed before a journey*.
 
-A joindre aux enregistrements de l’appareil de contrôles qui doivent être conservés/<br>*To be kept with the original control device records wherever they are required to be kept*.
+À joindre aux enregistrements de l’appareil de contrôles qui doivent être conservés/<br>*To be kept with the original control device records wherever they are required to be kept*.
 
 Les fausses attestations constituent une infraction/<br>*False attestations constitute an infringement.*
 
@@ -1229,18 +1229,18 @@ Les fausses attestations constituent une infraction/<br>*False attestations cons
 | 1 | Nom de l’entreprise/*Name of the undertaking:* |  |  |
 | 2 | Rue, code postal, ville/*Street address, postal code, city:*       ,       , |  |  |
 |  | Pays/*Country:* |  |  |
-| 3 | Numéro de téléphone (y compris le préfixe international)/*Telephone number (including in**ternational prefix):* |  |  |
+| 3 | Numéro de téléphone (y compris le préfixe international)/*Telephone number (including intern**ational prefix):* |  |  |
 | 4 | Numéro du télécopieur (y compris le préfixe international)/*Fax number (including international pr**e**fix):* |  |  |
 | 5 | Adresse courrier électronique/*E-mail address:* |  |  |
-| **Le soussigné*****(I, t******he undersigned):*** |  |  |  |
+| **Le soussigné*****(I, the u******ndersigned):*** |  |  |  |
 | 6 | Nom et prénom/*Name and first name:* |  |  |
 | 7 | Fonction dans l’entreprise/*Position in the undertaking:* |  |  |
 | **déclare que le conducteur/*****declare that the driver:*** |  |  |  |
 | 8 | Nom et prénom/*Name and first name:* |  |  |
 | 9 | Date de naissance (jour/mois/année)/*Date of birth (day/month/year):*       /       / |  |  |
-| 10 | Numéro du permis de conduire ou de la carte d’identité ou du passeport/ *Driving licence or identity card or p**assport number:* |  |  |
+| 10 | Numéro du permis de conduire ou de la carte d’identité ou du passeport/ *Driving licence or identity card or passp**ort number:* |  |  |
 | 11 | qui a commencé travailler dans l’entreprise le (jour/mois/année)*/* *who has started to work at the underta**k**ing on (day/month/year):*      /       / |  |  |
-| Au cours de la période/*for the period:* |  |  |  |
+| Au cours de la période/*fo**r the period:* |  |  |  |
 | 12 | du (heure/jour/mois/année)/*from (hour/day/month/year):*       /       /       / |  |  |
 | 13 | au (heure/jour/mois/année)/*to (hour/day/month/year):*       /       /       / |  |  |
 | 14 |  | était en congé de maladie***/*was on sick leave* |  |
@@ -1258,9 +1258,9 @@ Les fausses attestations constituent une infraction/<br>*False attestations cons
 | ** | Accord européen relatif au travail des équipages des véhicules effectuant des transports internationaux par route*/ European Agreement concerning the Work of Crews of Vehicles engaged in Intern**a**tional Road Transport.* |  |  |
 | *** | Ne cocher qu’une des cases/*Choose only one box*. |  |  |
 
-Champ d’application le 7 octobre 2014
+Champ d’application le 16 novembre 2021
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 20 juillet | 2006 A | 16 janvier | 2007 |
 | Allemagne* | 9 juillet | 1975 | 5 janvier | 1976 |
@@ -1285,11 +1285,12 @@ Champ d’application le 7 octobre 2014
 | Irlande* | 28 août | 1979 A | 1<sup>er</sup> mars | 1980 |
 | Italie | 28 décembre | 1978 | 26 juin | 1979 |
 | Kazakhstan | 17 juillet | 1995 A | 13 janvier | 1996 |
+| Kirghizistan | 24 août | 2021 A | 20 février | 2022 |
 | Lettonie | 14 janvier | 1994 A | 13 juillet | 1994 |
 | Liechtenstein | 6 novembre | 1996 A | 5 mai | 1997 |
 | Lituanie | 3 juin | 1998 A | 30 novembre | 1998 |
 | Luxembourg* | 30 décembre | 1977 | 16 août | 1978 |
-| Macédoine | 10 novembre | 1999 S | 17 novembre | 1991 |
+| Macédoine du Nord | 10 novembre | 1999 S | 17 novembre | 1991 |
 | Malte* | 24 septembre | 2004 A | 23 mars | 2005 |
 | Moldova | 26 mai | 1993 A | 22 novembre | 1993 |
 | Monaco* | 16 juin | 2008 A | 14 décembre | 2008 |
@@ -1302,6 +1303,7 @@ Champ d’application le 7 octobre 2014
 | République tchèque* | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 8 décembre | 1994 A | 6 juin | 1995 |
 | Royaume-Uni* | 4 janvier | 1978 | 18 août | 1978 |
+| Gibraltar | 3 septembre | 2019 | 4 mars | 2020 |
 | Russie* | 31 juillet | 1978 A | 27 janvier | 1979 |
 | Saint-Marin | 25 avril | 2007 A | 21 octobre | 2007 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
@@ -1313,7 +1315,7 @@ Champ d’application le 7 octobre 2014
 | Turkménistan | 18 septembre | 1996 A | 17 mars | 1997 |
 | Turquie | 16 janvier | 2001 A | 16 juillet | 2001 |
 | Ukraine | 3 février | 2006 | 2 août | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2003 1764
 [^2]: Nouvelle teneur selon la mod. du 20 sept. 2010 , en vigueur pour la Suisse depuis le 20 sept. 2010 (RO 2010 5727).
