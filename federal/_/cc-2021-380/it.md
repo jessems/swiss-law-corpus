@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l'epidemia di COVID-19 nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211004/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211004-it-xml-1.xml"
+version: "2021-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211116/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211116-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>lʼepidemia di COVID-19 nel s
 
 (Ordinanza COVID-19 traffico internazionale viaggiatori)**[^1]**
 
-del 23 giugno 2021 (Stato 4 ottobre 2021)
+del 23 giugno 2021 (Stato 16 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -310,7 +310,7 @@ Allegato 2
   - b. è stato approvato dall’Agenzia europea per i medicinali per l’Unione europea ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - c. è stato approvato secondo la Lista per l’uso di emergenza dell’OMS ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata.
-- 1.2 La durata di validità della vaccinazione è di dodici mesi a partire dalla vaccinazione completa; per il vaccino Janssen, la durata è di dodici mesi a partire dal ventiduesimo giorno dalla vaccinazione completa.
+- 1.2 La durata di validità della vaccinazione è di 365 giorni a partire dalla vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen, la durata è di 365 giorni a partire dal 22° giorno dalla vaccinazione.
 - 1.3 La vaccinazione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 1 dell’ordinanza del 4 giugno 2021[^40] sui certificati COVID-19o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
 - 1.4
   Sono ammesse anche attestazioni diverse da quelle di cui al numero 1.3, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere le seguenti informazioni:
@@ -319,7 +319,10 @@ Allegato 2
 
 ## 2 Persone guarite
 
-- 2.1 La durata della validità di una guarigione inizia l’undicesimo giorno dopo la conferma del contagio e dura di sei mesi a partire dalla conferma del contagio.
+- 2.1
+  Una guarigione è valida durante il seguente lasso di tempo:
+  - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: dall’11° al 365° giorno dalla conferma del contagio;
+  - b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^41] sui certificati COVID-19: per la durata di validità del relativo certificato.
 - 2.2 La guarigione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 2 dell’ordinanza sui certificati COVID-19 o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
 - 2.3
   Sono ammesse anche attestazioni diverse da quelle di cui al numero 2.2, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere una delle seguenti informazioni:
@@ -350,7 +353,7 @@ Allegato 3
 
 # Modifica di un altro atto normativo
 
-...[^41]
+...[^42]
 
 [^1]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 563).
 [^2]: RS 818.101
@@ -392,4 +395,5 @@ Allegato 3
 [^38]: [RU 2021 61, 94, 276, 298, 352]
 [^39]: Uno Stato che figura nell’elenco comprende tutte le sue regioni, isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
 [^40]: RS 818.102.2
-[^41]: La mod. può essere consultata alla RU 2021 380.
+[^41]: RS 818.102.2
+[^42]: La mod. può essere consultata alla RU 2021 380.

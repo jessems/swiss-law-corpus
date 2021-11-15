@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung internationaler Personenverkehr)"
 lang: "de"
-version: "2021-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211004/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211004-de-xml-1.xml"
+version: "2021-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211116/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211116-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>über Massnahmen zur <br>Bekämpfung der Covid-19-Epidemie <br>im
 
 (Covid-19-Verordnung internationaler Personenverkehr)**[^1]**
 
-vom 23. Juni 2021 (Stand am 4. Oktober 2021)
+vom 23. Juni 2021 (Stand am 16. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -312,7 +312,7 @@ Anhang 2
   - b. über eine Zulassung der Europäischen Arzneimittelagentur für die Europäische Union verfügt und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
   - c. gemäss dem «WHO Emergency use listing» zugelassen ist und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde; oder
   - d. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a, b oder c zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
-- 1.2 Die Dauer der Gültigkeit einer Impfung beträgt 12 Monate ab der vollständig erfolgten Impfung; beim Impfstoff von Janssen beträgt die Dauer 12 Monate ab dem 22. Tag nach erfolgter Impfung.
+- 1.2 Die Dauer der Gültigkeit einer Impfung beträgt 365 Tage ab der vollständig erfolgten Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 365 Tage ab dem 22. Tag nach erfolgter Impfung.
 - 1.3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^40] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
 - 1.4
   Der Nachweis kann auch anders als gemäss Ziffer 1.3 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
@@ -321,7 +321,10 @@ Anhang 2
 
 ## 2 Genesene Personen
 
-- 2.1 Die Dauer der Gültigkeit einer Genesung beginnt am 11. Tag nach der Bestätigung der Ansteckung und dauert sechs Monate ab Bestätigung der Ansteckung.
+- 2.1
+  Eine Genesung ist für die folgende Zeitdauer gültig:
+  - a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2: vom 11. bis zum 365. Tag nach der Bestätigung der Ansteckung;
+  - b. im Falle einer Analyse auf Sars-CoV-2 Antikörper nach Artikel 16 Absatz 3 Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^41]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
 - 2.2 Der Nachweis für Genesung kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 2 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021 oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
 - 2.3
   Der Nachweis kann auch anders als gemäss Ziffer 2.2 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person eine der folgenden Angaben enthalten:
@@ -351,7 +354,7 @@ Anhang 3
 
 # Änderung eines anderen Erlasses
 
-...[^41]
+...[^42]
 
 [^1]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 563).
 [^2]: SR 818.101
@@ -393,4 +396,5 @@ Anhang 3
 [^38]: [AS 2021 61, 94, 276, 298, 352]
 [^39]: Steht ein Staat auf der Liste, so schliesst dies all seine Gebiete, Inseln und Überseegebiete ein, auch wenn diese nicht separat aufgeführt sind.
 [^40]: SR 818.102.2
-[^41]: Die Änderungen können unter AS 2021 380 konsultiert werden.
+[^41]: SR 818.102.2
+[^42]: Die Änderungen können unter AS 2021 380 konsultiert werden.
