@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2021-03-03"
-source: "https://www.lexfind.ch/tolv/201073/fr"
+version: "2021-11-17"
+source: "https://www.lexfind.ch/tolv/210510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 
-Texte en vigueur
-Dernières modifications au 3 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 17 novembre 2021
 
 Règlement d’application de la loi
 sur l’exercice des droits
@@ -27,9 +28,10 @@ du 12 décembre 1994
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
 vu l’ordonnance du Conseil fédéral sur les droits politiques, du 24 mai 1978;
-vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975;
-vu l’ordonnance du Conseil fédéral du 16 octobre 1991 sur les droits politiques des Suisses de l’étranger, ainsi
-que la circulaire y relative du Département fédéral des affaires étrangères, du 16 octobre 1991;
+vu la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26 septembre 2014;(35)
+vu l’ordonnance fédérale sur les personnes et les institutions suisses à l’étranger, du 7 octobre 2015, ainsi que
+la circulaire de la Chancellerie fédérale concernant l’exercice des droits politiques des Suisses de l’étranger, du
+7 octobre 2015;(35)
 vu la loi sur l’exercice des droits politiques, du 15 octobre 1982 (ci-après : la loi),
 arrête :
 
@@ -69,15 +71,13 @@ Radiation d’office
 canton.
 Art. 3A(12) Compétences du service pour le contrôle des signatures (art. 84A de la loi)
 La liste des communes ayant délégué le contrôle des signatures au service figure en annexe 4.
-Art. 3B(12) Communication à des tiers de données personnelles à des fins politiques
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+Art. 3B(12) Communication à des tiers de données personnelles à des fins politiques
 1 Le service est autorisé à fournir aux partis politiques, aux groupements, aux associations ou particuliers
-
 démontrant qu'ils entendent en user dans le cadre d'une campagne de votation ou d'élection des listes de
-données personnelles contenant des informations sur le nom, le prénom, l'année de naissance et le domicile. (20)
+données personnelles contenant des informations sur le nom, le prénom, l'année de naissance et le domicile.(20)
 2 La communication a lieu moyennant un émolument calculé en application de l’article 33, alinéa 1.
 Art. 3C(13) Nombre de signatures pour une initiative populaire ou un référendum
 1 Le nombre de signatures pour une initiative populaire ou un référendum figure en annexe 5.
@@ -98,24 +98,27 @@ Chapitre III
 
 Dépôt des prises de position, des listes de candidats et des comptes
 
-Art. 4
-Dispositions générales
-1 Le service fait publier dans la Feuille d'avis officielle les modalités pour le dépôt des prises de position pour
-les votations et des listes de candidats pour les élections.(9)
+Art. 4(35) Dispositions générales
+1 L'échéance du délai pour le dépôt des prises de position pour les votations ou des listes de candidatures pour
+les élections figure dans l'arrêté du Conseil d'Etat fixant la date du scrutin.
+2 Le service fait publier dans la Feuille d'avis officielle les modalités pour le dépôt des prises de position pour
+les votations et des listes de candidatures pour les élections.
 Formules
-2 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service les formules
-officielles sous forme d'un dossier de dépôt.(9)
-3 Les dépôts des prises de position et des listes de candidats doivent s’effectuer exclusivement sur les formules
-officielles.
+3 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service les formules
+officielles sous forme d'un dossier de dépôt.
+4 Les dépôts des prises de position et des listes de candidatures doivent s’effectuer exclusivement sur les
+formules officielles et dans les délais fixés par le Conseil d'Etat.
 Mandataires
-4 Pour le premier tour d'une élection, les signataires de chaque liste de candidats désignent parmi eux un
-mandataire ainsi qu'un remplaçant, seuls interlocuteurs reconnus par les autorités. (20)
-5 Pour le second tour d'une élection au sens de l'article 100, alinéa 2, de la loi, les mandataires et leur
-remplaçant sont les suivants :
-a) ceux désignés lors du premier tour;(23)
-b) ceux désignés par l'ensemble des mandataires des listes du premier tour en cas de regroupement de
-celles-ci.(20)
-6 Le remplaçant du mandataire n'intervient qu'en cas d'indisponibilité du mandataire. (23)
+5 Pour le premier tour d'une élection, les signataires de chaque liste de candidatures désignent une ou un
+mandataire parmi elles ou eux, ainsi qu'une remplaçante ou un remplaçant.
+6 Les mandataires, ainsi que leur remplaçante ou remplaçant, sont les seules personnes interlocutrices
+reconnues par les autorités.
+7 Pour le second tour d'une élection au sens de l'article 100, alinéa 2, de la loi, les mandataires et leur
+remplaçante ou remplaçant sont les suivants :
+a) celles ou ceux désignés lors du premier tour;
+b) celles ou ceux désignés par l'ensemble des mandataires des listes du premier tour en cas de regroupement
+de celles-ci.
+8 La remplaçante ou le remplaçant n'intervient qu'en cas d'indisponibilité de la ou du mandataire.
 Art. 4A(26) Listes de candidats
 Ordre des dépôts (art. 24, al. 3, de la loi)
 1 Les listes de candidats aux élections sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
@@ -128,17 +131,19 @@ Dépôt au second tour
 du premier tour.
 Art. 4B(26) Dépôt des comptes
 Compétences (art. 29A, al. 1, 3, 5 et 7, de la loi)
-1 Les partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+1 Les
+
+partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes
 conformément à l’article 29A, alinéas 1 et 5, de la loi déposent les documents requis par la loi et le présent
 règlement auprès du service.
 2 Le service transmet les documents reçus à la direction du support et des opérations de vote de la chancellerie
 d’Etat (ci-après : la direction). La direction procède aux contrôles requis par la loi.
 Procédure
-silgeneve, 2
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 3 A l’issue du contrôle et lorsque ce dernier a un impact financier, la direction en informe, par voie de décision
-
 sujette à recours, le parti, l’association ou le groupement concerné.
 4 En vue de la mise en œuvre de l’article 47, alinéa 5, de la loi portant règlement du Grand Conseil, du 13
 septembre 1985, une copie des décisions relatives aux partis politiques représentés au Grand Conseil est
@@ -189,16 +194,15 @@ de l’article 4C, alinéa 1, lettre a, du présent règlement;
 b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4C, alinéa 4, du présent
 règlement;
 c) l’attestation de conformité, établie par l’organe de contrôle.
+Source SILGENEVE PUBLIC, 3
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Art. 4E(26) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
 1 Les groupements au sens de l’article 29A, alinéa 5, de la loi tiennent une comptabilité de caisse.
 2 Les documents remis par les groupements au service comprennent au minimum :
 a) un compte de fonctionnement;
 b) une liste exhaustive des donateurs.
-silgeneve, 3
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 3 Le compte de fonctionnement comprend au minimum les rubriques figurant dans l’annexe 3. Les charges de
-
 campagne comprennent toutes les charges directement imputables à une activité politique.
 4 Lorsque les dépenses totales d'un groupement pour toutes les opérations électorales se tenant à une même
 date atteignent le seuil de matérialité prévu à l'article 29A, alinéa 5, de la loi, les documents remis par ce dernier
@@ -255,16 +259,16 @@ communiquées aux auteurs.
 Art. 8D(6) Interdiction de propagande et informations supplémentaires
 1 Toute propagande unilatérale, déloyale ou trompeuse est interdite, de même que le financement occulte ou
 disproportionné de la campagne.
-2 L’exécutif peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis
+Source SILGENEVE PUBLIC, 4
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+2 L’exécutif
+
+peut faire parvenir aux électeurs des informations supplémentaires et notamment des avis
 rectificatifs en cas de changement significatif des circonstances de droit ou de fait durant la campagne ou
 lorsque la liberté de vote risque d’être faussée par une information erronée ou tendancieuse provenant de tiers.
 3 Pour les votations communales, les communes peuvent organiser des débats contradictoires ou y participer.
-Art. 8E(6)
-
-Autres interventions
-silgeneve, 4
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+Art. 8E(6) Autres interventions
 Lorsqu’une votation cantonale concerne spécifiquement une ou plusieurs communes dans l’exercice de leur
 puissance publique, l’exécutif peut faire parvenir aux électeurs de la commune une recommandation de vote,
 accompagnée d’une brève explication.
@@ -324,14 +328,15 @@ de fonctionner plus d’une fois par année, qu’ils aient été convoqués par
 Dispense sur demande
 3 Peuvent être dispensés de la fonction de juré, sur leur demande écrite, les électeurs qui justifient d’un
 empêchement majeur. Les dispenses sont accordées, selon les possibilités, par le président ou par le service.
+Source SILGENEVE PUBLIC, 5
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Exemption d’office
 4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres
+
 fédérales, les membres du Grand Conseil, les conseillers d’Etat, les magistrats du pouvoir judiciaire, à
 l’exception des juges prud’hommes, les membres des Conseils administratifs, les maires, les adjoints et les
 ecclésiastiques, ainsi que les électeurs en service public à la date des opérations électorales.
-silgeneve, 5
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Art. 13
 Délégués désignés par le service(9)
 1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de
@@ -382,19 +387,20 @@ module qui déchiffre l'urne électronique contenant les bulletins électronique
 3 Le code source, dans son étendue fixée à l'alinéa 1, est publié sur une plateforme dédiée.
 
 Chapitre VII
+Art. 15
 
 Aménagement des locaux de vote
 
-Art. 15
 Personnel des locaux de vote
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 1 Le personnel du local de vote est composé d’un président et d’un vice-président, ainsi que des jurés électoraux
+
 convoqués et des jurés électoraux volontaires.(5)
 Contrôle
 2 Pendant les heures de scrutin et de dépouillement, le service effectue une permanence électorale et peut en
 tout temps effectuer des contrôles du bon déroulement des opérations.
-silgeneve, 6
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Art. 16(14) Transmission du matériel électoral
 1 Au plus tard le vendredi précédant le scrutin, le matériel électoral est livré aux communes.
 2 En accord avec le service, cette tâche peut être prise en charge par les autorités communales ou un prestataire
@@ -407,6 +413,21 @@ Urnes rouges et jaunes
 2 Seul le clapet supérieur de l’urne rouge et jaune doit être ouvert pendant le scrutin. (5)
 3 En cas d’interruption du scrutin, les urnes rouges et jaunes doivent impérativement être mises en lieu sûr. (14)
 4 A l’issue du dépouillement, les urnes rouges et jaunes restent dans les locaux de vote.
+Art. 17A(35) Police des locaux de vote et de leurs abords
+1 Tout comportement propre à gêner ou rendre plus difficile l'accès aux locaux de vote, ou à troubler de toute
+autre manière l'ordre public ou la sécurité du vote dans ces locaux ou à leurs abords, est interdit.
+2 Par « abords » au sens de l’alinéa 1, l’on entend un rayon minimum de 20 mètres autour de l’entrée du
+bâtiment, de la cour ou du préau.
+3 La présidence des locaux de vote prend toutes les mesures utiles pour assurer l'ordre public et la régularité
+des scrutins dans les locaux de vote et à leurs abords.
+4 Les mesures prises sont consignées au procès-verbal des réclamations du local de vote au sens de l’article
+71, alinéa 2, de la loi.
+Art. 17B(35) Prises de vue et de son dans les locaux de vote et à leurs abords
+1 Les prises de vue statiques ou dynamiques ou les prises de son reproduisant l’intérieur des locaux de vote ou
+leurs abords sont interdites, sauf exception accordée par le service.
+2 Les prises de vue ou de son ne doivent pas permettre :
+a) d’identifier les membres du corps électoral, sans l’accord explicite des personnes concernées; et
+b) de relier un membre du corps électoral à son matériel de vote.
 
 Chapitre VIII
 
@@ -435,7 +456,12 @@ pour prendre part aux opérations électorales.
 Obligatoire
 2 Nul ne peut exercer son droit de vote s’il n’est pas titulaire de sa carte de vote.
 Duplicata
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès du service pendant les
+
 heures de bureau et les heures de scrutin. Le duplicata permet à l’électeur de voter par correspondance ou au
 local de vote.(23)
 
@@ -464,9 +490,6 @@ jusqu’au jeudi qui précède le scrutin.
 Section 3
 
 Vote au local
-silgeneve, 7
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 
 Art. 23
 Handicapé
@@ -476,12 +499,12 @@ Art. 24
 Local de vote
 1 L’électeur se rend au local de vote de l’arrondissement de son domicile politique.
 Isoloirs
-2 Des isoloirs sont à disposition des électeurs. (23)
+2 Des isoloirs sont à disposition des électeurs.(23)
 Carte de vote
 3 L'électeur n'obtient l'accès à l'urne pour y déposer son ou ses enveloppes de vote contenant son ou ses
 bulletins que contre remise de sa carte de vote dûment signée ou de son duplicata. (20)
 Contrôle de l’urne
-4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne. (20)
+4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne.(20)
 Réclamations
 5 Les réclamations des électeurs sont consignées sur une formule spécialement réservée à cet usage.
 Dépôt d'un vote par un tiers
@@ -507,7 +530,11 @@ Section 1
 Dispositions générales
 
 Art. 25(12) Votes anticipés (art. 67 et 68 de la loi)(23)
+Source SILGENEVE PUBLIC, 8
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 1 Le dépouillement des votes par correspondance et des votes électroniques est effectué dès le dimanche matin
+
 à 0 h 01.(23)
 2 La commission électorale centrale vérifie le bon fonctionnement des lecteurs optiques en effectuant un
 dépouillement de contrôle avant le scrutin.
@@ -531,9 +558,6 @@ Votations
 a) le nombre d’électeurs inscrits;
 b) le total des cartes de vote rentrées;
 c) le total des enveloppes rentrées;
-silgeneve, 8
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 d) le total des bulletins retrouvés;
 e) le nombre de bulletins blancs, nuls et valables;
 f) le résultat de l’opération électorale de l’arrondissement.(20)
@@ -566,6 +590,9 @@ faisant l'objet du dépouillement centralisé ou être membre de la commission �
 a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au
 bon déroulement des opérations électorales ou du dépouillement, par exemple pour les fonctions
 techniques ou d'encadrement en cas d'absence d'un remplaçant formé;
+Source SILGENEVE PUBLIC, 9
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 b) les jurés de dépouillement, professionnels et miliciens dont l'âge se situe entre 15 ans et 18 ans, s'ils sont
 indispensables au bon déroulement des opérations électorales ou du dépouillement, par exemple des
 apprentis de l'Etat.
@@ -595,21 +622,16 @@ b) indemnité pour un chef de salle
 150 francs
 c) indemnité pour un chef de salle adjoint
 120 francs
-silgeneve, 9
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 d) indemnité pour un chef de service
+250 francs
 e) indemnité pour un chef de service adjoint
+150 francs
 f) indemnité pour un juré de dépouillement
 délégué par le service dans un local de
 vote
+100 francs(32)
 
 Section 2
-
-250 francs
-150 francs
-
-100 francs(32)
 
 Elections au système proportionnel
 
@@ -638,6 +660,9 @@ Décompte des bulletins
 Les bulletins doivent être comptés en tenant compte des catégories suivantes :
 a) compacts;
 b) modifiés;
+Source SILGENEVE PUBLIC, 10
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 c) sans dénomination de liste;
 d) blancs;
 e) nuls.
@@ -674,12 +699,8 @@ Chapitre XII
 Taxes
 
 Art. 33(12) Tarifs
-silgeneve, 10
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Listes de données personnelles (art. 3B)(15)
 1 Le service fournit les listes de données personnelles exclusivement sous forme de fichier électronique et pour
-
 un montant de 100 francs par fichier.
 Expédition (art. 62, al. 2, de la loi)
 2 Pour les votations et élections communales ou spéciales, le service ou les prestataires désignés par ce dernier
@@ -711,6 +732,9 @@ a) pour une votation ou élection au système majoritaire jusqu’à 500 électe
 1° 1 000 francs par tranche pour la production du matériel électoral et l'affranchissement,
 2° 300 francs par tranche pour le matériel de dépouillement et le dépouillement;
 b) pour une élection au système proportionnel jusqu’à 500 électeurs inscrits et par tranche de 500 électeurs :
+Source SILGENEVE PUBLIC, 11
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 1° 1 500 francs par tranche pour la production du matériel électoral et l'affranchissement,
 2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement.(30)
 
@@ -734,14 +758,23 @@ exigences des articles 4A à 4C du présent règlement pour leurs comptes 2012, 
 4D du présent règlement à partir de la votation du 11 mars 2012.
 
 ANNEXES
+ANNEXE 1
+
+(31)
+
+ANNEXE 2
+
+(31)
+
+ANNEXE 3
+
+(24)
+
 ANNEXE 4
 
 (26)
 
 Liste des communes ayant délégué le contrôle des signatures au service des votations et élections
-silgeneve, 11
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Aire-la-Ville
 Anières
 Avully
@@ -790,6 +823,10 @@ Versoix
 Veyrier
 
 (34)
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1.
@@ -846,13 +883,11 @@ signatures
 5 398
 
 Initiative populaire communale ou référendum communal
-silgeneve, 12
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre
 2012)
 Le nombre des électrices et électeurs au 31 décembre 2020 et le nombre de signatures pour
 l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont les suivants :
+
 Communes
 Aire-la-Ville
 Anières
@@ -871,8 +906,6 @@ d’électeurs
 1 739
 2 075
 7 420
-
-Pourcentage
 
 Carouge
 
@@ -894,6 +927,52 @@ Chêne-Bourg
 
 Choulex
 Collex-Bossy
+
+868
+1 087
+
+Pourcentage
+16%
+16%
+16%
+16%
+16%
+16%
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
+16%
+16%
+16%
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
+16%
+16%
+
+Nombre de
+signatures
+136
+251
+205
+169
+278
+332
+800
+1 235
+110
+83
+183
+800
+800
+138
+173
+Source SILGENEVE PUBLIC, 13
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+Communes
 CollongeBellerive
 Cologny
 Confignon
@@ -901,8 +980,8 @@ Corsier
 Dardagny
 Genève
 
-868
-1 087
+Nombre
+d’électeurs
 5 772
 3 905
 3 365
@@ -949,28 +1028,41 @@ Presinge
 Puplinge
 Russin
 Satigny
+Soral
+Thônex
 
 1 978
+515
+1 743
+382
+2 858
+700
+10 153
 
-16%
-16%
-16%
-16%
-16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-16%
-16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-16%
-16%
+Troinex
+Vandœuvres
+Vernier
+
+1 832
+1 858
+23 586
+
+Versoix
+
+8 253
+
+Veyrier
+
+8 219
+
+ANNEXE 6
+
+Pourcentage
+
+Nombre de
+signatures
+800
+
 8%, mais au
 minimum 800
 16%
@@ -1000,34 +1092,6 @@ minimum 800
 minimum 800
 16%
 
-515
-1 743
-382
-2 858
-
-16%
-16%
-16%
-16%
-
-Nombre de
-signatures
-136
-251
-205
-169
-278
-332
-800
-1 235
-110
-83
-183
-800
-800
-138
-173
-800
 624
 538
 251
@@ -1047,59 +1111,29 @@ signatures
 368
 800
 316
+
+16%
+16%
+16%
+16%
+16%
+8%, mais au
+minimum 800
+16%
+16%
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
+
 82
 278
 61
 457
-silgeneve, 13
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-Communes
-Soral
-Thônex
-
-Nombre
-d’électeurs
-700
-10 153
-
-Troinex
-Vandœuvres
-Vernier
-
-1 832
-1 858
-23 586
-
-Versoix
-
-8 253
-
-Veyrier
-
-8 219
-
-ANNEXE 6
-
-Pourcentage
-
-Nombre de
-signatures
 112
 812
-
-16%
-8%, mais au
-minimum 800
-16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-
 293
 297
 1 886
@@ -1122,6 +1156,29 @@ grappes
 
 Communes
 Aire-la-Ville
+
+1 x 21
+
+21
+
+0
+
+Totaux
+21
+Source SILGENEVE PUBLIC, 14
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+Affichages
+modulés sur
+emplacements
+fixes
+Quantités Sous-total
+Quantités
+Affichages
+temporaires en
+grappes
+
+Communes
 Anières
 Avully
 Avusy
@@ -1150,6 +1207,22 @@ Jussy
 Laconnex
 Lancy
 Meinier
+Meyrin
+Onex
+Perly-Certoux
+Plan-les-Ouates
+PregnyChambésy
+Presinge
+Puplinge
+Russin
+Satigny
+Soral
+Thônex
+Troinex
+Vandœuvres
+Vernier
+Versoix
+Veyrier
 
 Totaux
 
@@ -1163,7 +1236,6 @@ Totaux
 1 x 21
 1 x 21
 1 x 21
-1 x 21
 2 x 21
 2 x 21
 1 x 21
@@ -1180,14 +1252,12 @@ Totaux
 21
 21
 21
-21
 42
 42
 21
 21
 42
 
-0
 0
 0
 0
@@ -1204,7 +1274,6 @@ Totaux
 0
 0
 
-21
 21
 21
 21
@@ -1234,6 +1303,11 @@ Totaux
 1 x 21
 3 x 21
 1 x 21
+4 x 21
+3 x 21
+1 x 21
+1 x 21
+1 x 21
 
 21
 21
@@ -1247,6 +1321,11 @@ Totaux
 21
 21
 63
+21
+84
+63
+21
+21
 21
 
 0
@@ -1262,6 +1341,11 @@ Totaux
 0
 63
 0
+63
+63
+0
+0
+0
 
 21
 21
@@ -1276,59 +1360,6 @@ Totaux
 21
 126
 21
-silgeneve, 14
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-Affichages
-modulés sur
-emplacements
-fixes
-Quantités Sous-total
-Quantités
-Affichages
-temporaires en
-grappes
-
-Communes
-Meyrin
-Onex
-Perly-Certoux
-Plan-les-Ouates
-PregnyChambésy
-Presinge
-Puplinge
-Russin
-Satigny
-Soral
-Thônex
-Troinex
-Vandœuvres
-Vernier
-Versoix
-Veyrier
-
-RSG
-
-Totaux
-
-4 x 21
-3 x 21
-1 x 21
-1 x 21
-1 x 21
-
-84
-63
-21
-21
-21
-
-63
-63
-0
-0
-0
-
 147
 126
 21
@@ -1385,6 +1416,66 @@ Totaux
 21
 21
 3 039
+Source SILGENEVE PUBLIC, 15
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+
+RSG
+
+Intitulé
+
+A 5 05.01 R d’application de la loi sur
+l’exercice des droits politiques
+Modifications et commentaire :
+1. n.t. : 8
+2. n.t. : 7/1, 20/3, 21/1
+3. n.t. : 7/2
+4. n. : 33/4
+5. n.t. : 3/1, 15/1, 17/2-3, 22, 25/1
+6. n. : chap. IVA, 8A-8E
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1,
+4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b,
+13 (note), 13/2, 16/2, 33/1, 33/4)
+8. n. : (d. : 19/2 >> 19/3) 19/2;
+n.t. : 9/b, 10/b, 19/1
+9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
+10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note),
+16/2, 20/3, 33/4;
+a. : 1/2
+10. n.t. : rectification selon 7C/1, B 2 05 (1,
+13/2, 33/1)
+11. n. : 4A, 4B, 4C, 4D, 36, annexes;
+n.t. : chap. III
+12. n. : 3A, 3B, section 1 du chap. VI,
+section 2 du chap. VI, 14A, 14B, 14C,
+14D, section 4 du chap. IX, 24A, (d. : 25
+>> 25A) 25, 26A, 26B, annexe 4;
+n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
+a. : 8
+13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
+n.t. : 7/1, 10 (note);
+a. : 10/c, 10/d, 10/e, 10/f
+14. n.t. : 16, 17/3
+15. n.t. : rectification selon 7C/1, B 2 05
+(33/1 (sous-note))
+16. n.t. : annexe 4
+17. n.t. : annexe 5
+18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+19. n.t. : annexe 4
+20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
+24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
+29/2;
+n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
+26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
+a. : 30
+21. n.t. : section 2 du chap. VI, 14A, section
+4 du chap. IX, 24A
+22. n.t. : annexe 5
+23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4,
+21/3, 21/4, 25B;
+n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2,
+25 (note), 25/1, 25/3, 25/4, 25A,
+26B (note), 29/2, 32/1;
 
 Date
 d'adoption
@@ -1432,85 +1523,6 @@ vigueur
 
 29.12.2011
 
-Intitulé
-
-A 5 05.01 R d’application de la loi sur
-l’exercice des droits politiques
-Modifications et commentaire :
-1. n.t. : 8
-2. n.t. : 7/1, 20/3, 21/1
-3. n.t. : 7/2
-4. n. : 33/4
-5. n.t. : 3/1, 15/1, 17/2-3, 22, 25/1
-6. n. : chap. IVA, 8A-8E
-7. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-4/1, 5/1, 9 phr. 1, 10 phr. 1, 11/1, 11/1b,
-13 (note), 13/2, 16/2, 33/1, 33/4)
-8. n. : (d. : 19/2 >> 19/3) 19/2;
-n.t. : 9/b, 10/b, 19/1
-9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
-10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note),
-16/2, 20/3, 33/4;
-a. : 1/2
-10. n.t. : rectification selon 7C/1, B 2 05 (1,
-13/2, 33/1)
-11. n. : 4A, 4B, 4C, 4D, 36, annexes;
-n.t. : chap. III
-12. n. : 3A, 3B, section 1 du chap. VI,
-section 2 du chap. VI, 14A, 14B, 14C,
-14D, section 4 du chap. IX, 24A, (d. : 25
->> 25A) 25, 26A, 26B, annexe 4;
-n.t. : 3, 7/1, 11/1, 16, 19/1, 32, 33;
-a. : 8
-
-silgeneve, 15
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
-13. n. : 3C, 10A, 10B, annexe 5, annexe 6;
-n.t. : 7/1, 10 (note);
-a. : 10/c, 10/d, 10/e, 10/f
-14. n.t. : 16, 17/3
-15. n.t. : rectification selon 7C/1, B 2 05
-(33/1 (sous-note))
-16. n.t. : annexe 4
-17. n.t. : annexe 5
-18. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-19. n.t. : annexe 4
-20. n. : 3D, 4/4, 4/5, (d. : 7/2 >> 7/3) 7/2,
-24/6, 26/3, 26A/3, (d. : 26B >> 26C) 26B,
-29/2;
-n.t. : 3B/1, 19/3, 21, 24/3, 24/4, 26/2,
-26C, 32/1f, 32/1g, 32/2, 33/2, 33/6;
-a. : 30
-21. n.t. : section 2 du chap. VI, 14A, section
-4 du chap. IX, 24A
-22. n.t. : annexe 5
-23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4,
-21/3, 21/4, 25B;
-n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2,
-25 (note), 25/1, 25/3, 25/4, 25A,
-26B (note), 29/2, 32/1;
-a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d,
-4D/2e, 18, 28
-24. n.t. : annexe 3, annexe 4, annexe 5
-25. n.t. : annexe 5
-26. n. : (d. : 4A-4D >> 4B-4E) 4A;
-n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1,
-annexe 4;
-a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
-27. n.t. : annexe 5
-28. n.t. : annexe 5
-29. n. : (d. : 33/6 >> 33/7) 33/6;
-n.t. : 33/7 (sous-note)
-30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
-31. n.t. : 27/1, annexe 1, annexe 2, annexe
-5;
-n. : 14E
-32. n. : (d. : 26C/5 >> 26C/6) 26C/5;
-n.t. : 26B, 26C/4
-33. n.t. : annexe 5
-34. n.t. : annexe 5
-
 24.04.2013
 
 01.06.2013
@@ -1543,6 +1555,31 @@ n.t. : 26B, 26C/4
 11.02.2015
 01.07.2015
 
+Source SILGENEVE PUBLIC, 16
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d,
+4D/2e, 18, 28
+24. n.t. : annexe 3, annexe 4, annexe 5
+25. n.t. : annexe 5
+26. n. : (d. : 4A-4D >> 4B-4E) 4A;
+n.t. : 4B/6, 4D, 4E/4, 9, 10 phr. 1,
+annexe 4;
+a. : 32/1c (d. : 32/1d-e >> 32/1c-d)
+27. n.t. : annexe 5
+28. n.t. : annexe 5
+29. n. : (d. : 33/6 >> 33/7) 33/6;
+n.t. : 33/7 (sous-note)
+30. n. : (d. : 33/7 >> 33/8) 33/7; n.t. : 33/6
+31. n.t. : 27/1, annexe 1, annexe 2, annexe
+5;
+n. : 14E
+32. n. : (d. : 26C/5 >> 26C/6) 26C/5;
+n.t. : 26B, 26C/4
+33. n.t. : annexe 5
+34. n.t. : annexe 5
+35. n. : 17A, 17B; n.t. : 3°cons., 4°cons., 4
+
 10.02.2016
 08.02.2017
 13.09.2017
@@ -1572,8 +1609,10 @@ n.t. : 26B, 26C/4
 
 11.03.2020
 24.02.2021
+20.10.2021
 
 18.03.2020
 03.03.2021
+17.11.2021
 
-silgeneve, 16
+Source SILGENEVE PUBLIC, 17
