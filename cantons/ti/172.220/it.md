@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2021-05-07"
-source: "https://www.lexfind.ch/tolv/206476/it"
+version: "2021-11-19"
+source: "https://www.lexfind.ch/tolv/210522/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -261,6 +261,8 @@ segreteria generale
 
 no
 
+spese di rappresentanza (voci 317.20)
+
 CdS
 
 - fino a fr. 5'000: resp. CC
@@ -270,8 +272,10 @@ segreteria generale
 
 no
 
-istituzione/modifica della coposizione di gruppi di lavoro CdS
-per problemi di natura tecnica
+istituzione/modifica della composizione di gruppi di
+lavoro per problemi di natura tecnica
+
+CdS
 
 Dipartimenti / Cancelleria
 
@@ -313,7 +317,6 @@ sull’aggiornamento dei docenti e dal Regolamento sul
 perfezionamento professionale degli impiegati; la
 limitazione non vale per le voci contabili 923.309.01,
 25.309.01 e 237.309.10)
-spese di rappresentanza (voci 317.20)
 
 5
 
@@ -894,10 +897,8 @@ L
 
 183.100
 
-37 cpv. 3 e
+37 cpv. 3 e ratifica regolamenti consortili, convenzioni, mandati di
 38
-
-ratifica regolamenti consortili, convenzioni, mandati di
 prestazione e relative modifiche
 
 CdS
@@ -913,14 +914,14 @@ L
 
 42 e 18
 
-autorizzazione alla permanenza in carica degli organi
-consortili in caso di aggregazioni di Comuni
-
 CdS
 
 Sezione degli enti locali
 
 no
+
+autorizzazione alla permanenza in carica degli organi
+consortili in caso di aggregazioni di Comuni
 
 9
 
@@ -4646,10 +4647,8 @@ L
 
 752.100
 
-16 e
-17 cpv. 4
-
-autorizzazione a stipulare mandati di prestazione e
+16 e 17 cpv. autorizzazione a stipulare mandati di prestazione e
+4
 contratti per Comunità tariffali, secondo modalità e
 importi dei relativi decreti legislativi (art. 12 cpv. 1) o
 delle risoluzioni governative (art. 12 cpv. 2)
@@ -4662,35 +4661,12 @@ no
 
 L
 
-770.100
-
-2, 3, 5, 6, 7, dichiarazione utilità pubblica e concessione
-CdS
-9 e 13
-dell’impianto e esercizio di telefoni, compresa l’evasione
-delle opposizioni
-
-Uffici forestali di circondario
-
-no
-
-L
-
-770.100
-
-29
-
-CdS
-
-Sezione forestale
-
-no
-
-L
-
 833.100
 
 3 cpv. 4
+
+addebito al perturbatore dei costi d’intervento in caso
+d’inquinamento
 
 CdS
 
@@ -4699,14 +4675,6 @@ dell’acqua e del suolo
 
 sì
 
-32
-
-multe per infrazioni alla legge sulle funi metalliche sino
-a 500 franchi (1000 franchi per la recidiva)
-addebito al perturbatore dei costi d’intervento in caso
-d’inquinamento
-
-172.220
 L
 
 833.100
@@ -4749,11 +4717,21 @@ dell’acqua e del suolo
 Ufficio della protezione delle acque
 e dell’approvigionamento idrico
 
+32
+
+no
+
+172.220
 L
 
 833.100
 
 44 e segg.
+
+autorizzazione preventiva a costruire impianti di
+fognatura
+ordini di allacciamento alla rete delle canalizzazioni o
+per sistemi speciali di evacuazione e depurazione
 
 DT
 
@@ -4762,11 +4740,6 @@ L
 833.100
 
 45-50
-
-autorizzazione preventiva a costruire impianti di
-fognatura
-ordini di allacciamento alla rete delle canalizzazioni o
-per sistemi speciali di evacuazione e depurazione
 
 L
 
@@ -4869,14 +4842,40 @@ ordine di rimozione discariche
 
 DT
 
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-
 sì
 
-Dipartimento
+L
+
+833.100
+
+69 cpv. 2
+
+approvazione impianti pubblici o privati per
+l’eliminazione o il riciclaggio rifiuti
+
+DT
+
+Sezione della protezione dell’aria
+dell’acqua e del suolo
+DA
+
+L
+
+833.100
+
+71
+
+autorizzazione alle imprese per il servizio di pulizia e
+manutenzione separatori idrocarburi
+
+DT
+
+Ufficio della protezione delle acque
+e dell’approvigionamento idrico
 
 no
+
+Dipartimento
 
 Sezione della protezione dell’aria
 no
@@ -4897,40 +4896,11 @@ depurazione pubblici, e per progetti
 generali consortili equiparabili ad un
 Piano generale di smaltimento
 
+no
+
 33
 
 172.220
-L
-
-833.100
-
-69 cpv. 2
-
-approvazione impianti pubblici o privati per
-l’eliminazione o il riciclaggio rifiuti
-
-DT
-
-DA
-
-no
-
-L
-
-833.100
-
-71
-
-autorizzazione alle imprese per il servizio di pulizia e
-manutenzione separatori idrocarburi
-
-DT
-
-Ufficio della protezione delle acque
-e dell’approvigionamento idrico
-
-no
-
 L
 
 833.100
@@ -5032,7 +5002,7 @@ L
 
 833.200
 
-2, 3, 6, 10
+2, 3, 6 e 10
 
 Tariffario tasse e spese
 
@@ -5099,9 +5069,6 @@ Ufficio della caccia e della pesca
 
 no
 
-34
-
-172.220
 L
 
 922.100
@@ -5130,6 +5097,9 @@ DA
 
 no
 
+34
+
+172.220
 L
 
 922.100
@@ -5207,7 +5177,8 @@ L
 922.100
 
 40 cpv. 1
-lett. a, d e e
+lett. a, d ed
+e
 
 concessione contributi e sussidi dal fondo d’intervento
 
@@ -5258,20 +5229,35 @@ Art.
 
 Oggetto
 
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
 L
 
 173.100
 
 2 cpv. 2,
-20 e 16
 
 L
 
 173.300
 
+20 e 16
+
 autorizzazione alla supplenza (interna, con colleghi) e
 relative retribuzioni e alla sostituzione (esterna, con
 personale ausiliario) degli impiegati
+
+SRU,
+Direzione IAS e
+Direzione OSC
+
+no
 
 L
 
@@ -5283,29 +5269,12 @@ riduzione del grado di occupazione su richiesta del
 dipendente e con l’accordo del funzionario dirigente
 responsabile
 
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
-SRU,
-Direzione IAS e
-Direzione OSC
-
-no
-
 CdS
 
 SRU e Direzione IAS
 
 no
 
-35
-
-172.220
 L
 
 173.100
@@ -5322,6 +5291,9 @@ SRU e Direzione IAS
 
 sì
 
+35
+
+172.220
 L
 
 173.100
@@ -5481,11 +5453,8 @@ CdS
 
 SRU e Direzione IAS
 
-36
-
 sì
 
-172.220
 L
 
 173.170
@@ -5503,6 +5472,9 @@ Area di gestione
 
 no
 
+36
+
+172.220
 L
 
 173.300
@@ -5512,6 +5484,18 @@ L
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
 
+L
+
+173.300
+
+22 cpv. 2
+
+L
+
+173.300
+
+L
+
 CdS
 
 SRU / Ufficio degli stipendi e delle
@@ -5519,22 +5503,12 @@ assicurazioni e Direzione IAS
 
 sì
 
-L
-
-173.300
-
-22 cpv. 2
-
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
 
 DR
 
 no
-
-L
-
-173.300
 
 22 cpv. 2
 
@@ -5546,8 +5520,6 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
-
-L
 
 173.300
 
@@ -5595,7 +5567,7 @@ L
 
 L
 
-600.100
+L
 
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
@@ -5634,25 +5606,20 @@ no
 
 no
 
+600.100
+
 acquisto macchine, attrezzature tecniche,
 equipaggiamento personale, materiale di consumo e
 relative prestazioni di manutenzione / contratti di
 noleggio
+
+CdS
 
 - fino a fr. 10’000: Area di gestione
 - fino a fr. 50’000: SL
 - fino a fr. 100’000: DR
 
 no
-
-DFE
-
-CdS
-
-37
-
-172.220
-L
 
 600.100
 
@@ -5667,6 +5634,11 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
+DFE
+
+37
+
+172.220
 L
 
 600.100
@@ -5674,15 +5646,15 @@ L
 fissazione dei tassi d’interesse per depositi presso lo
 Stato
 
-CdS
+L
+
+600.100
+
+L
 
 DR
 
 sì
-
-L
-
-600.100
 
 accettazione o rinuncia all’eredità per successioni senza CdS
 eredi
@@ -5690,8 +5662,6 @@ eredi
 - fino a fr. 30’000: SF, oltre DR
 
 sì
-
-L
 
 600.100
 
@@ -5764,9 +5734,6 @@ degli stipendi e delle assicurazioni
 
 no
 
-38
-
-172.220
 L
 
 600.100
@@ -5779,10 +5746,15 @@ prestazioni di manutenzione e di riparazione e
 attribuzione di mandati di consulenza tecnica per i Corpi
 pompieri, la lotta contro gli incendi e la polizia del fuoco
 
+38
+
+CdS
+
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
+172.220
 L
 
 600.100
@@ -5882,17 +5854,12 @@ SL
 
 no
 
-39
-
-172.220
 L
 
 600.100
 
-33 lett. c e
+33 lett. c e assunzione di impegni finanziari direttamente connessi CdS
 35
-
-assunzione di impegni finanziari direttamente connessi CdS
 con l’attività dell'Azienda Agraria Cantonale di Mezzana
 (AACM)
 
@@ -5928,6 +5895,9 @@ SF
 
 no
 
+39
+
+172.220
 L
 
 721.100
@@ -6096,27 +6066,21 @@ L
 
 5
 
-applicazione delle prescrizioni sulla prevenzione degli
-infortuni e delle malattie professionali previste dal titolo
-sesto della LAINF
-
 DFE
 
 Ufficio dell’ispettorato del lavoro
 
 no
 
-40
-
-no
-
-172.220
 DL
 
 901.200
 
 3 cpv. 2
 
+applicazione delle prescrizioni sulla prevenzione degli
+infortuni e delle malattie professionali previste dal titolo
+sesto della LAINF
 pagamento dei contributi agli Enti regionali per lo
 sviluppo
 
@@ -6142,21 +6106,16 @@ controlling
 
 no
 
+40
+
+no
+
+172.220
 DL
 
 901.200
 
 4
-
-pagamento acconti e liquidazioni in relazione agli aiuti
-concessi
-
-CdS
-
-Ufficio dell’amministrazione e del
-controlling
-
-no
 
 L
 
@@ -6169,6 +6128,16 @@ sui cani del
 (abrogato
 BU 2009,
 121)
+
+pagamento acconti e liquidazioni in relazione agli aiuti
+concessi
+
+CdS
+
+Ufficio dell’amministrazione e del
+controlling
+
+no
 
 contravvenzioni
 
@@ -6194,6 +6163,6 @@ BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
-2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153.
+2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339.
 
 41
