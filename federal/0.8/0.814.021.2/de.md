@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2018-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20181004/de/xml/fedlex-data-admin-ch-eli-cc-2002-412-20181004-de-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20211119/de/xml/fedlex-data-admin-ch-eli-cc-2002-412-20211119-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 4. Oktober 2018)
+(Stand am 19. November 2021)
 
 ###### Art. 1 Änderung
 
@@ -55,13 +55,11 @@ In Artikel 2 Absatz 8 Buchstabe a und Absatz 11 des Protokolls werden die Worte 
 
 In Artikel 2 Absatz 9 Buchstabe a Ziffer i des Protokolls werden die Worte «und/oder Anlage B» durch folgende Worte ersetzt: «, Anlage B, Anlage C und/oder Anlage E».
 
-| G. Artikel 2F: | Teilhalogenierte Fluorchlorkohlenwasserstoffe |
-|---|---|
+## G. Artikel 2F: Teilhalogenierte Fluorchlorkohlenwasserstoffe
 
 Nach Artikel 2E des Protokolls wird folgender Artikel eingefügt:
 
-| Art. 2F | Teilhalogenierte Fluorchlorkohlenwasserstoffe |
-|---|---|
+## Art. 2F Teilhalogenierte Fluorchlorkohlenwasserstoffe
 
 <sup>1.</sup> Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C jährlich die Summe aus
 
@@ -86,23 +84,19 @@ nicht übersteigt.
 - b) dass die Verwendung geregelter Stoffe in Gruppe I der Anlage C nicht ausserhalb der Anwendungsbereiche erfolgt, in denen gegenwärtig die geregelten Stoffe in den Anlagen A, B und C verwendet werden, ausser in seltenen Fällen zum Schutz des menschlichen Lebens oder der menschlichen Gesundheit;
 - c) dass die geregelten Stoffe in Gruppe I der Anlage C im Hinblick auf ihre Verwendung so ausgewählt werden, dass sie nicht nur anderen Umwelt‑, Sicherheits- und Wirtschaftsbelangen gerecht werden, sondern auch möglichst wenig zum Abbau der Ozonschicht beitragen.
 
-| H. Artikel 2G: | Teilhalogenierte Fluorbromkohlenwasserstoffe |
-|---|---|
+## H. Artikel 2G: Teilhalogenierte Fluorbromkohlenwasserstoffe
 
 Nach Artikel 2F des Protokolls wird folgender Artikel eingefügt:
 
-| Art. 2G | Teilhalogenierte Fluorbromkohlenwasserstoffe |
-|---|---|
+## Art. 2G Teilhalogenierte Fluorbromkohlenwasserstoffe
 
 Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe II der Anlage C Null nicht übersteigt. Jede Vertragspartei, welche die Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion der Stoffe Null nicht übersteigt. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich erachtet werden.
 
-| I. Artikel 2H: | Methylbromid |
-|---|---|
+## I. Artikel 2H: Methylbromid
 
 Nach Artikel 2G des Protokolls wird folgender Artikel eingefügt:
 
-| Art. 2H | Methylbromid |
-|---|---|
+## Art. 2H Methylbromid
 
 Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1995 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Anlage E jährlich denjenigen von 1991 nicht übersteigt. Jede Vertragspartei, die den Stoff herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes jährlich denjenigen von 1991 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v.H. desjenigen von 1991 übersteigen. Der berechnete Umfang des Verbrauchs und der Produktion nach diesem Artikel schliesst nicht die Mengen ein, die von der Vertragspartei in Quarantänefällen und vor dem Transport verwendet werden.
 
@@ -347,7 +341,7 @@ Kein Staat oder keine Organisation der regionalen Wirtschaftsintegration kann ei
 
 <sup>3.</sup> Nach Inkrafttreten dieser Änderung gemäss Absatz 1 tritt sie für jede andere Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
-Geltungsbereich am 4. Oktober 2018
+Geltungsbereich am 19. November 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -398,6 +392,7 @@ Geltungsbereich am 4. Oktober 2018
 | El Salvador | 8. Dezember | 2000 B | 8. März | 2001 |
 | Eritrea | 5. Juli | 2005 B | 3. Oktober | 2005 |
 | Estland | 12. April | 1999 | 11. Juli | 1999 |
+| Eswatini | 16. Dezember | 2005 B | 16. März | 2006 |
 | Europäische Union | 20. November | 1995 | 18. Februar | 1996 |
 | Fidschi | 17. Mai | 2000 B | 15. August | 2000 |
 | Finnland | 16. November | 1993 | 14. Juni | 1994 |
@@ -464,7 +459,6 @@ Geltungsbereich am 4. Oktober 2018
 | Marshallinseln | 24. Mai | 1993 B | 14. Juni | 1994 |
 | Mauretanien | 22. Juli | 2005 | 20. Oktober | 2005 |
 | Mauritius | 30. November | 1993 | 14. Juni | 1994 |
-| Mazedonien | 9. November | 1998 | 7. Februar | 1999 |
 | Mexiko | 16. September | 1994 | 15. Dezember | 1994 |
 | Mikronesien | 27. November | 2001 B | 25. Februar | 2002 |
 | Moldau | 25. Juni | 2001 B | 23. September | 2001 |
@@ -476,13 +470,15 @@ Geltungsbereich am 4. Oktober 2018
 | Namibia | 28. Juli | 2003 | 26. Oktober | 2003 |
 | Nauru | 10. September | 2004 B | 9. Dezember | 2004 |
 | Nepal | 18. Mai | 2012 B | 16. August | 2012 |
-| Neuseeland | 4. Juni | 1993 | 14. Juni | 1994 |
+| Neuseeland 1. Oktober 1990 10. August 1992 | 4. Juni | 1993 | 14. Juni | 1994 |
+| Neuseeland | 1. Oktober | 1990 | 10. August | 1992 |
 | Tokelau | 4. Juni | 1993 | 14. Juni | 1994 |
 | Nicaragua | 13. Dezember | 1999 | 12. März | 2000 |
 | Niederlande <sup>b</sup> | 25. April | 1994 | 24. Juli | 1994 |
 | Niger | 8. Oktober | 1999 | 6. Januar | 2000 |
 | Nigeria | 27. September | 2001 | 26. Dezember | 2001 |
 | Niue | 22. Dezember | 2003 B | 23. März | 2004 |
+| Nordmazedonien | 9. November | 1998 | 7. Februar | 1999 |
 | Norwegen | 3. September | 1993 | 14. Juni | 1994 |
 | Oman | 5. August | 1999 B | 3. November | 1999 |
 | Österreich | 19. September | 1996 | 18. Dezember | 1996 |
@@ -524,7 +520,6 @@ Geltungsbereich am 4. Oktober 2018
 | Sudan | 2. Januar | 2002 B | 2. April | 2002 |
 | Südsudan | 16. Oktober | 2012 B | 14. Januar | 2013 |
 | Suriname | 29. März | 2006 B | 27. Juni | 2006 |
-| Swasiland | 16. Dezember | 2005 B | 16. März | 2006 |
 | Syrien | 30. November | 1999 B | 28. Februar | 2000 |
 | Tadschikistan | 7. Mai | 2009 B | 5. August | 2009 |
 | Tansania | 6. Dezember | 2002 | 6. März | 2003 |
@@ -552,11 +547,12 @@ Geltungsbereich am 4. Oktober 2018
 | Britische Jungferninseln | 30. Oktober | 1995 | 30. Oktober | 1995 |
 | Gibraltar | 5. August | 2014 | 5. August | 2014 |
 | Guernsey | 4. Januar | 1995 | 4. April | 1995 |
+| Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
 | Jersey | 4. Januar | 1995 | 4. April | 1995 |
 | Vietnam | 26. Januar | 1994 B | 14. Juni | 1994 |
 | Zentralafrikanische Republik | 29. Mai | 2008 | 27. August | 2008 |
 | Zypern | 2. Juni | 2003 | 31. August | 2003 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 4. April 1995 bis zum 30. Juni 1997 war die Änd. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom <br>6. Juni 1997 ist die Änd.g seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Die Änderung gilt für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 4. April 1995 bis zum 30. Juni 1997 war die Änd. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom <br>6. Juni 1997 ist die Änd.g seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Die Änderung gilt für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2002 2792
 [^2]: SR 0.814.021

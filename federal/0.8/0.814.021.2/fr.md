@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "2018-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20181004/fr/xml/fedlex-data-admin-ch-eli-cc-2002-412-20181004-fr-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20211119/fr/xml/fedlex-data-admin-ch-eli-cc-2002-412-20211119-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Amendement au Protocole de Montréal <br>relatif à des substances qui appauvris
 
 Adopté à la quatrième réunion des Parties à Copenhague, le 25 novembre 1992<br>Approuvée par l’Assemblée fédérale le 11 juin 1996[^1]<br>Instrument de ratification déposé par la Suisse le 16 septembre 1996<br>Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 4 octobre 2018)
+(État le 19 novembre 2021)
 
 ###### Art. 1 Amendement
 
@@ -340,7 +340,7 @@ Aucun État ni organisation régionale d’intégration économique ne peut dép
 
 <sup>3.</sup> Après l’entrée en vigueur du présent Amendement, comme il est prévu au par. 1 du présent article, ledit Amendement entre en vigueur pour toute autre Partie au Protocole le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-Champ d’application le 4 octobre 2018
+Champ d’application le 19 novembre 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -391,7 +391,7 @@ Champ d’application le 4 octobre 2018
 | Corée (Nord) | 17 juin | 1999 A | 15 septembre | 1999 |
 | Corée (Sud) | 2 décembre | 1994 | 2 mars | 1995 |
 | Costa Rica | 11 novembre | 1998 | 9 février | 1999 |
-| Côte d'Ivoire | 8 octobre | 2003 | 6 janvier | 2004 |
+| Côte d’Ivoire | 8 octobre | 2003 | 6 janvier | 2004 |
 | Croatie | 11 février | 1997 | 12 avril | 1997 |
 | Cuba | 19 octobre | 1998 | 17 janvier | 1999 |
 | Danemark* | 21 décembre | 1993 | 14 juin | 1994 |
@@ -405,6 +405,7 @@ Champ d’application le 4 octobre 2018
 | Érythrée | 5 juillet | 2005 A | 3 octobre | 2005 |
 | Espagne* | 5 juin | 1995 | 3 septembre | 1995 |
 | Estonie | 12 avril | 1999 | 11 juillet | 1999 |
+| Eswatini | 16 décembre | 2005 A | 16 mars | 2006 |
 | États-Unis | 2 mars | 1994 | 14 juin | 1994 |
 | Éthiopie | 25 novembre | 2009 | 23 février | 2010 |
 | Fidji | 17 mai | 2000 A | 15 août | 2000 |
@@ -452,7 +453,7 @@ Champ d’application le 4 octobre 2018
 | Liechtenstein | 22 novembre | 1996 A | 20 février | 1997 |
 | Lituanie | 3 février | 1998 | 4 mai | 1998 |
 | Luxembourg | 9 mai | 1994 | 7 août | 1994 |
-| Macédoine | 9 novembre | 1998 | 7 février | 1999 |
+| Macédoine du Nord | 9 novembre | 1998 | 7 février | 1999 |
 | Madagascar | 16 janvier | 2002 A | 16 avril | 2002 |
 | Malaisie | 5 août | 1993 A | 14 juin | 1994 |
 | Malawi | 28 février | 1994 | 14 juin | 1994 |
@@ -501,6 +502,7 @@ Champ d’application le 4 octobre 2018
 | Royaume-Uni* | 4 janvier | 1995 | 4 avril | 1995 |
 | Gibraltar | 5 août | 2014 | 5 août | 2014 |
 | Guernesey | 4 janvier | 1995 | 4 avril | 1995 |
+| Île de Man | 25 février | 2021 | 25 février | 2021 |
 | Îles Vierges britanniques | 30 octobre | 1995 | 30 octobre | 1995 |
 | Jersey | 4 janvier | 1995 | 4 avril | 1995 |
 | Russie | 14 décembre | 2005 | 14 mars | 2006 |
@@ -526,7 +528,6 @@ Champ d’application le 4 octobre 2018
 | Suède | 9 août | 1993 | 14 juin | 1994 |
 | Suisse | 16 septembre | 1996 | 15 décembre | 1996 |
 | Suriname | 29 mars | 2006 A | 27 juin | 2006 |
-| Swaziland | 16 décembre | 2005 A | 16 mars | 2006 |
 | Syrie | 30 novembre | 1999 A | 28 février | 2000 |
 | Tadjikistan | 7 mai | 2009 A | 5 août | 2009 |
 | Tanzanie | 6 décembre | 2002 | 6 mars | 2003 |
@@ -549,7 +550,7 @@ Champ d’application le 4 octobre 2018
 | Yémen | 23 avril | 2001 A | 22 juillet | 2001 |
 | Zambie | 11 octobre | 2007 A | 9 janvier | 2008 |
 | Zimbabwe | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République <br>populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’amendement est <br>également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997<sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République <br>populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’amendement est <br>également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2002 2792
 [^2]: RS 0.814.021
