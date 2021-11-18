@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2016-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20160831/de/xml/fedlex-data-admin-ch-eli-cc-2003-455-20160831-de-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20211119/de/xml/fedlex-data-admin-ch-eli-cc-2003-455-20211119-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,25 +13,25 @@ format: "akn"
 
 AS **2003**3288; BBl **2002** 947
 
-Übersetzung*[^1]*
+Übersetzung
 
 Änderung des Montrealer Protokolls <br>über Stoffe, die zu einem Abbau der Ozonschicht führen
 
 Abgeschlossen in Montreal am 17. September 1997
 
-Von der Bundesversammlung genehmigt am 6. Juni 2002[^2]
+Von der Bundesversammlung genehmigt am 6. Juni 2002[^1]
 
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 31. August 2016)
+(Stand am 19. November 2021)
 
 ###### Art. 1 Änderung
 
 ## A. Artikel 4 Absatz 1<sup>quater</sup>
 
-Nach Artikel 4 Absatz 1<sup>ter</sup> des Protokolls*[^3]* wird folgender Absatz eingefügt:
+Nach Artikel 4 Absatz 1<sup>ter</sup> des Protokolls*[^2]* wird folgender Absatz eingefügt:
 
 1<sup>quater</sup>. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der nicht Vertragspartei des Protokolls ist.
 
@@ -49,8 +49,7 @@ In Artikel 4 Absätze 5 bis 7 des Protokolls werden die Worte und Gruppe II der 
 
 In Artikel 4 Absatz 8 des Protokolls werden die Worte Artikel 2G durch folgende Worte ersetzt: Artikel 2G und 2H
 
-| E. Artikel 4A | Regelung des Handels mit den Vertragsparteien |
-|---|---|
+## E. Artikel 4A – Regelung des Handels mit den Vertragsparteien
 
 Folgender Artikel wird als Artikel 4A in das Protokoll eingefügt:
 
@@ -58,8 +57,7 @@ Folgender Artikel wird als Artikel 4A in das Protokoll eingefügt:
 
 <sup>2.</sup> Absatz 1 dieses Artikels gilt unbeschadet der Wirkungsweise des Artikels 11 des Übereinkommens und des nach Artikel 8 des Protokolls entwickelten Nichteinhaltungsverfahrens.
 
-| F. Artikel 4B | Lizenzerteilung |
-|---|---|
+## F. Artikel 4B – Lizenzerteilung
 
 Folgender Artikel wird als Artikel 4B in das Protokoll eingefügt:
 
@@ -85,7 +83,7 @@ Kein Staat oder keine Organisation der regionalen Wirtschaftsintegration kann ei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 31. August 2016
+Geltungsbereich am 19. November 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -135,6 +133,7 @@ Geltungsbereich am 31. August 2016
 | El Salvador | 8. Dezember | 2000 B | 8. März | 2001 |
 | Eritrea | 5. Juli | 2005 B | 3. Oktober | 2005 |
 | Estland | 11. April | 2003 B | 10. Juli | 2003 |
+| Eswatini | 16. Dezember | 2005 B | 16. März | 2006 |
 | Europäische Union | 17. November | 2000 | 15. Februar | 2001 |
 | Fidschi | 19. Februar | 2007 B | 20. Mai | 2007 |
 | Finnland | 18. Juni | 2001 | 16. September | 2001 |
@@ -201,7 +200,6 @@ Geltungsbereich am 31. August 2016
 | Marshallinseln | 27. Januar | 2003 B | 27. April | 2003 |
 | Mauretanien | 22. Juli | 2005 | 20. Oktober | 2005 |
 | Mauritius | 24. März | 2003 | 22. Juni | 2003 |
-| Mazedonien | 31. August | 1999 B | 29. November | 1999 |
 | Mexiko | 28. Juli | 2006 | 26. Oktober | 2006 |
 | Mikronesien | 27. November | 2001 B | 25. Februar | 2002 |
 | Moldau | 24. Mai | 2005 B | 22. August | 2005 |
@@ -220,6 +218,7 @@ Geltungsbereich am 31. August 2016
 | Niger | 8. Oktober | 1999 | 6. Januar | 2000 |
 | Nigeria | 27. September | 2001 | 26. Dezember | 2001 |
 | Niue | 22. Dezember | 2003 B | 21. März | 2004 |
+| Nordmazedonien | 31. August | 1999 B | 29. November | 1999 |
 | Norwegen | 30. Dezember | 1998 | 10. November | 1999 |
 | Oman | 19. Januar | 2005 | 19. April | 2005 |
 | Österreich | 7. August | 2000 | 5. November | 2000 |
@@ -261,7 +260,6 @@ Geltungsbereich am 31. August 2016
 | Sudan | 18. Mai | 2004 B | 16. August | 2004 |
 | Südsudan | 16. Oktober | 2012 B | 14. Januar | 2013 |
 | Suriname | 29. März | 2006 B | 27. Juni | 2006 |
-| Swasiland | 16. Dezember | 2005 B | 16. März | 2006 |
 | Syrien | 30. November | 1999 B | 28. Februar | 2000 |
 | Tadschikistan | 7. Mai | 2009 B | 5. August | 2009 |
 | Tansania | 6. Dezember | 2002 | 6. März | 2003 |
@@ -287,11 +285,12 @@ Geltungsbereich am 31. August 2016
 | Vereinigte Staaten | 1. Oktober | 2003 | 30. Dezember | 2003 |
 | Vereinigtes Königreich | 12. Oktober | 2001 | 10. Januar | 2002 |
 | Gibraltar | 5. August | 2014 | 5. August | 2014 |
+| Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
+| Jersey | 4. August | 2020 | 4. August | 2020 |
 | Vietnam | 3. Dezember | 2004 | 3. März | 2005 |
 | Zentralafrikanische Republik | 29. Mai | 2008 | 27. August | 2008 |
 | Zypern | 2. Juni | 2003 | 31. August | 2003 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 2003 3287
-[^3]: SR 0.814.021
+[^1]: AS 2003 3287
+[^2]: SR 0.814.021

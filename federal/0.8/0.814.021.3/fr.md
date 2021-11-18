@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2016-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20160831/fr/xml/fedlex-data-admin-ch-eli-cc-2003-455-20160831-fr-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20211119/fr/xml/fedlex-data-admin-ch-eli-cc-2003-455-20211119-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 août 2002
 
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 31 août 2016)
+(Etat le 19 novembre 2021)
 
 ###### Art. 1 Amendement
 
@@ -33,13 +33,13 @@ Entré en vigueur pour la Suisse le 26 novembre 2002
 
 Après le par. 1<sup>ter</sup> de l’art. 4 du Protocole[^2], insérer le paragraphe suivant:
 
-1<sup>quater</sup>. Dans un délai de un an à compter de la date d’entrée en vigueur du présent paragraphe, chacune des Parties interdit l’importation de la substance réglementée de l’annexe E en provenance de tout Etat non Partie au présent Protocole.
+1<sup>quater</sup>. Dans un délai de un an à compter de la date d’entrée en vigueur du présent paragraphe, chacune des Parties interdit l’importation de la substance réglementée de l’annexe E en provenance de tout État non Partie au présent Protocole.
 
 ## B. Art. 4, par. 2<sup>quater</sup>
 
 Après le par. 2<sup>ter</sup> de l’art. 4 du Protocole insérer le paragraphe suivant:
 
-2<sup>quater</sup>. Un an après la date d’entrée en vigueur du présent paragraphe, chacune des Parties interdit l’exportation de la substance réglementée de l’annexe E vers un Etat non Partie au présent Protocole.
+2<sup>quater</sup>. Un an après la date d’entrée en vigueur du présent paragraphe, chacune des Parties interdit l’exportation de la substance réglementée de l’annexe E vers un État non Partie au présent Protocole.
 
 ## C. Art. 4, par. 5 à 7
 
@@ -49,8 +49,7 @@ Aux par. 5 à 7 de l’art. 4 du Protocole, remplacer: du Groupe II de l’annex
 
 Au par. 8 de l’art. 4 du Protocole, remplacer: de l’art. 2G par: des art. 2G et 2H
 
-| E. Art. 4A | Réglementation des échanges commerciaux avec les Parties |
-|---|---|
+## E. Art. 4A Réglementation des échanges commerciaux avec les Parties
 
 L’article ci-après est ajouté au Protocole en tant qu’art. 4A:
 
@@ -58,8 +57,7 @@ L’article ci-après est ajouté au Protocole en tant qu’art. 4A:
 
 2. Le par. 1 du présent article s’applique sous réserve de l’application de l’art. 11 de la Convention et de la procédure de non respect élaborée au titre de l’art. 8 du Protocole.
 
-| F. Art. 4B | Autorisation |
-|---|---|
+## F. Art. 4B Autorisation
 
 L’article ci-après est ajouté au Protocole en tant qu’art. B:
 
@@ -73,21 +71,21 @@ L’article ci-après est ajouté au Protocole en tant qu’art. B:
 
 ###### Art. 2 Rapport avec l’amendement de 1992
 
-Aucun Etat ni aucune organisation régionale d’intégration économique ne peut déposer un instrument de ratification, d’acceptation et d’approbation du présent amendement ou d’adhésion audit amendement s’il n’a, au préalable ou simultanément, déposé un instrument de ratification, d’acceptation et d’approbation de l’Amendement adopté par la quatrième Réunion des Parties à Copenhague, le 25 novembre 1992, ou d’adhésion audit Amendement.
+Aucun État ni aucune organisation régionale d’intégration économique ne peut déposer un instrument de ratification, d’acceptation et d’approbation du présent amendement ou d’adhésion audit amendement s’il n’a, au préalable ou simultanément, déposé un instrument de ratification, d’acceptation et d’approbation de l’Amendement adopté par la quatrième Réunion des Parties à Copenhague, le 25 novembre 1992, ou d’adhésion audit Amendement.
 
 ###### Art. 3 Entrée en vigueur
 
-1. Le présent Amendement entre en vigueur le 1<sup>er</sup> janvier 1999, sous réserve du dépôt à cette date d’au moins 20 instruments de ratification, d’acceptation ou d’approbation de l’Amendement ou d’adhésion à l’Amendement par des Etats ou des organisations régionales d’intégration économique Parties au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette date ces conditions n’ont pas été remplies, le présent Amendement entre en vigueur le quatre-vingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
+1. Le présent Amendement entre en vigueur le 1<sup>er</sup> janvier 1999, sous réserve du dépôt à cette date d’au moins 20 instruments de ratification, d’acceptation ou d’approbation de l’Amendement ou d’adhésion à l’Amendement par des États ou des organisations régionales d’intégration économique Parties au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette date ces conditions n’ont pas été remplies, le présent Amendement entre en vigueur le quatre-vingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
 
-2. Aux fins du par. 1, aucun desdits instruments déposés par une organisation régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
+2. Aux fins du par. 1, aucun desdits instruments déposés par une organisation régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les États membres de ladite organisation.
 
 3. Postérieurement à l’entrée en vigueur du présent Amendement, comme cela est prévu au par. 1, l’Amendement entre en vigueur pour toute autre Partie au Protocole le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
 
 (Suivent les signatures)
 
-Champ d’application le 31 août 2016
+Champ d’application le 19 novembre 2021
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 17 juin | 2004 A | 15 septembre | 2004 |
 | Afrique du Sud | 11 novembre | 2004 A | 9 février | 2005 |
@@ -142,15 +140,16 @@ Champ d’application le 31 août 2016
 | Danemark | 24 septembre | 2003 | 23 décembre | 2003 |
 | Djibouti | 30 juillet | 1999 A | 10 novembre | 1999 |
 | Dominique | 7 mars | 2006 A | 5 juin | 2006 |
-| Egypte | 20 juillet | 2000 | 18 octobre | 2000 |
+| Égypte | 20 juillet | 2000 | 18 octobre | 2000 |
 | El Salvador | 8 décembre | 2000 A | 8 mars | 2001 |
-| Emirats arabes unis | 16 février | 2005 A | 17 mai | 2005 |
-| Equateur | 16 février | 2007 A | 17 mai | 2007 |
-| Erythrée | 5 juillet | 2005 A | 3 octobre | 2005 |
+| Émirats arabes unis | 16 février | 2005 A | 17 mai | 2005 |
+| Équateur | 16 février | 2007 A | 17 mai | 2007 |
+| Érythrée | 5 juillet | 2005 A | 3 octobre | 2005 |
 | Espagne* | 11 mai | 1999 | 10 novembre | 1999 |
 | Estonie | 11 avril | 2003 A | 10 juillet | 2003 |
-| Etats-Unis | 1<sup>er</sup> octobre | 2003 | 30 décembre | 2003 |
-| Ethiopie | 25 novembre | 2009 | 23 février | 2010 |
+| Eswatini | 16 décembre | 2005 A | 16 mars | 2006 |
+| États-Unis | 1<sup>er</sup> octobre | 2003 | 30 décembre | 2003 |
+| Éthiopie | 25 novembre | 2009 | 23 février | 2010 |
 | Fidji | 19 février | 2007 A | 20 mai | 2007 |
 | Finlande | 18 juin | 2001 | 16 septembre | 2001 |
 | France | 25 juillet | 2003 | 23 octobre | 2003 |
@@ -168,9 +167,9 @@ Champ d’application le 31 août 2016
 | Haïti | 29 mars | 2000 A | 27 juin | 2000 |
 | Honduras | 14 septembre | 2007 A | 13 décembre | 2007 |
 | Hongrie | 26 juillet | 1999 | 10 novembre | 1999 |
-| Iles Cook | 22 décembre | 2003 A | 23 mars | 2004 |
-| Iles Marshall | 27 janvier | 2003 A | 27 avril | 2003 |
-| Iles Salomon | 17 août | 1999 A | 15 novembre | 1999 |
+| Îles Cook | 22 décembre | 2003 A | 23 mars | 2004 |
+| Îles Marshall | 27 janvier | 2003 A | 27 avril | 2003 |
+| Îles Salomon | 17 août | 1999 A | 15 novembre | 1999 |
 | Inde | 3 mars | 2003 A | 1<sup>er</sup> juin | 2003 |
 | Indonésie | 26 janvier | 2006 | 26 avril | 2006 |
 | Iran | 17 octobre | 2001 | 15 janvier | 2002 |
@@ -196,7 +195,7 @@ Champ d’application le 31 août 2016
 | Liechtenstein | 23 décembre | 2003 | 22 mars | 2004 |
 | Lituanie | 17 mars | 2004 | 15 juin | 2004 |
 | Luxembourg | 8 février | 1999 | 10 novembre | 1999 |
-| Macédoine | 31 août | 1999 A | 29 novembre | 1999 |
+| Macédoine du Nord | 31 août | 1999 A | 29 novembre | 1999 |
 | Madagascar | 16 janvier | 2002 A | 16 avril | 2002 |
 | Malaisie | 26 octobre | 2001 | 24 janvier | 2002 |
 | Malawi | 27 février | 2009 | 28 mai | 2009 |
@@ -244,6 +243,8 @@ Champ d’application le 31 août 2016
 | Roumanie | 21 mai | 2001 | 19 août | 2001 |
 | Royaume-Uni | 12 octobre | 2001 | 10 janvier | 2002 |
 | Gibraltar | 5 août | 2014 | 5 août | 2014 |
+| Jersey | 4 août | 2020 | 4 août | 2020 |
+| Île de Man | 25 février | 2021 | 25 février | 2021 |
 | Russie | 14 décembre | 2005 | 14 mars | 2006 |
 | Rwanda | 7 janvier | 2004 A | 6 avril | 2004 |
 | Sainte-Lucie | 24 août | 1999 A | 22 novembre | 1999 |
@@ -267,7 +268,6 @@ Champ d’application le 31 août 2016
 | Suède | 12 juillet | 1999 | 10 novembre | 1999 |
 | Suisse | 28 août | 2002 | 26 novembre | 2002 |
 | Suriname | 29 mars | 2006 A | 27 juin | 2006 |
-| Swaziland | 16 décembre | 2005 A | 16 mars | 2006 |
 | Syrie | 30 novembre | 1999 A | 28 février | 2000 |
 | Tadjikistan | 7 mai | 2009 A | 5 août | 2009 |
 | Tanzanie | 6 décembre | 2002 | 6 mars | 2003 |
@@ -290,7 +290,7 @@ Champ d’application le 31 août 2016
 | Yémen | 23 avril | 2001 A | 22 juillet | 2001 |
 | Zambie | 11 octobre | 2007 A | 9 janvier | 2008 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 A | 30 mai | 2012 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2003 3287
 [^2]: RS 0.814.021
