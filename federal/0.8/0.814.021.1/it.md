@@ -4,8 +4,8 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 29 giugno 1990"
 lang: "it"
-version: "2016-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20160607/it/xml/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20160607-it-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20211119/it/xml/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20211119-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,25 @@ format: "akn"
 
 RU **1993** 1078; FF **1991** IV 205
 
-Traduzione*[^1]*
+Traduzione
 
 Emendamento al Protocollo di Montreal <br>sulle sostanze che impoveriscono lo strato di ozono
 
-Adottato dalla Seconda riunione delle Parti a Londra il 29 giugno 1990<br>Approvato dall’Assemblea federale il 3 giugno 1992[^2]<br>Ratificato con strumento depositato dalla Svizzera il 16 settembre 1992<br>Entrato in vigore per la Svizzera il 15 dicembre 1992
+Adottato dalla Seconda riunione delle Parti a Londra il 29 giugno 1990
 
-(Stato 7 giugno 2016)
+Approvato dall’Assemblea federale il 3 giugno 1992[^1]
+
+Ratificato con strumento depositato dalla Svizzera il 16 settembre 1992
+
+Entrato in vigore per la Svizzera il 15 dicembre 1992
+
+(Stato 19 novembre 2021)
 
 ###### Art. 1 Emendamento
 
 ## A. Preambolo
 
-- 1. Sostituire al sesto paragrafo del preambolo del protocollo[^3] il testo seguente:
+- 1. Sostituire al sesto paragrafo del preambolo del protocollo[^2] il testo seguente:
 - decise a proteggere lo strato di ozono prendendo delle misure precauzionali per controllare equamente le emissioni totali globali delle sostanze che lo riducono, con l’obiettivo ultimo di eliminarle completamente in funzione dell’evoluzione delle conoscenze scientifiche, tenendo conto delle considerazioni tecniche ed economiche nonché delle necessità di crescita dei Paesi in via di sviluppo,
 - 2. Sostituire al settimo paragrafo del preambolo del protocollo il testo seguente:
 - riconoscendo che sono necessarie disposizioni particolari per venire incontro ai bisogni dei Paesi in via di sviluppo, fra cui la concessione di risorse finanziarie supplementari e l’accesso alle tecnologie appropriate, tenuto conto che l’importanza dei fondi necessari è prevedibile e che questi dovrebbero poter apportare una differenza sostanziale alla capacità del pianeta di affrontare il problema, scientificamente provato, della riduzione dello strato di ozono e dei suoi effetti nocivi,
@@ -95,7 +101,7 @@ Inserire, all’articolo 2 paragrafo 11 del protocollo, dopo le parole «questo 
 
 Inserire nel protocollo, come articolo 2C, i paragrafi seguenti:
 
-*Articolo 2C*[^4] Altri CFC interamente alogenati
+*Articolo 2C*[^3] Altri CFC interamente alogenati
 
 - 1. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1993, ciascuna delle Parti si accerta che il suo livello calcolato di consumo delle sostanze regolamentate della categoria I dell’Annesso B non superi annualmente l’ottanta per cento del suo livello calcolato di consumo per il 1989. Ogni Parte che produce una o più di queste sostanze si accerta durante gli stessi periodi che il suo livello calcolato di produzione di queste sostanze non superi annualmente l’ottanta per cento del suo livello calcolato di produzione per il 1989. Tuttavia per corrispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare questo limite nella misura di un massimo del dieci per cento del suo livello calcolato di produzione per il 1989.
 - 2. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1994 e, successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti si accerta che il suo livello calcolato di consumo delle sostanze regolamentate della categoria I dell’Annesso B non superi annualmente il venticinque per cento del suo livello calcolato di consumo per il 1989. Ogni Parte che produce una o più di queste sostanze si accerta durante gli stessi periodi che il suo livello calcolato di produzione di queste sostanze non superi annualmente il venticinque per cento del suo livello calcolato di produzione per il 1989. Tuttavia per corrispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare questo limite nella misura di un massimo del dieci per cento del suo livello calcolato di produzione per il 1989.
@@ -105,7 +111,7 @@ Inserire nel protocollo, come articolo 2C, i paragrafi seguenti:
 
 Inserire nel protocollo, come articolo 2D, i paragrafi seguenti:
 
-*Articolo**2D*[^5] Tetracloruro di carbonio
+*Articolo**2D*[^4] Tetracloruro di carbonio
 
 - 1. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1995, ciascuna delle Parti si accerta che il suo livello calcolato di consumo delle sostanze regolamentate della categoria II dell’Annesso B non superi annualmente il quindici per cento del suo livello calcolato di consumo del 1989. Ogni Parte che produce una o più di queste sostanze si accerta durante gli stessi periodi che il suo livello calcolato di produzione di queste sostanze non superi annualmente il quindici per cento del suo livello calcolato di produzione per il 1989. Tuttavia, per corrispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare questo limite nella misura di un massimo del dieci per cento del suo livello calcolato di produzione per il 1989.
 - 2. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1996 e, successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti si accerta che il suo livello calcolato di consumo delle sostanze regolamentate della categoria II dell’Annesso B sia ridotto a zero. Ciascuna Parte che produce una o più di queste sostanze si accerta che durante gli stessi periodi il suo livello calcolato di produzione di queste sostanze sia ridotto a zero. Tuttavia, per rispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare questo limite per un massimo del quindici per cento del suo livello calcolato di produzione per il 1989. Il presente paragrafo si applicherà salvo se le Parti decidono di autorizzare il livello di produzione o di consumo necessario per corrispondere ai loro fabbisogni in utilizzazioni essenziali.
@@ -114,7 +120,7 @@ Inserire nel protocollo, come articolo 2D, i paragrafi seguenti:
 
 Inserire nel protocollo, come articolo 2E, i paragrafi seguenti:
 
-*Articolo**2E*[^6] 1,1,1-Tricloroetano (metilcloroformio)
+*Articolo**2E*[^5] 1,1,1-Tricloroetano (metilcloroformio)
 
 - 1. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1993 ciascuna delle Parti si accerta che il suo livello calcolato di consumo delle sostanze regolamentate della categoria III dell’Annesso B non superi annualmente il livello calcolato di consumo del 1989. Ogni Parte che produce questa sostanza si accerta durante lo stesso periodo che il suo livello calcolato di produzione di queste sostanze non superi annualmente il livello calcolato di produzione per il 1989. Tuttavia per corrispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare questo limite nella misura di un massimo del dieci per cento del suo livello calcolato di produzione per il 1989.
 - 2. Durante il periodo di dodici mesi avente inizio il 1° gennaio 1994 e, successivamente durante ciascun periodo di dodici mesi, ciascuna delle Parti si accerta che il suo livello calcolato di consumo delle sostanze regolamentate della categoria III dell’Annesso B non superi annualmente il cinquanta per cento del suo livello calcolato di consumo del 1989. Ogni Parte che produce una o più di queste sostanze si accerta durante gli stessi periodi che il suo livello calcolato di produzione di queste sostanze non superi annualmente il cinquanta per cento del suo livello calcolato di produzione per il 1989. Tuttavia, per corrispondere ai fabbisogni interni essenziali delle Parti di cui al paragrafo 1 dell’articolo 5, il suo livello calcolato di produzione può superare questo limite nella misura di un massimo del dieci per cento del suo livello calcolato di produzione per il 1989.
@@ -311,9 +317,9 @@ Allegato C
 
 <sup>3.</sup> Dopo l’entrata in vigore del presente emendamento, come indicato al paragrafo 1, il suddetto emendamento entra in vigore per tutte le altre Parti contraenti al protocollo il novantesimo giorno successivo alla data del deposito del loro strumento di ratifica, accettazione o approvazione.
 
-Campo d’applicazione il 7 giugno 2016
+Campo d’applicazione il 19 novembre 2021
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 17 giugno | 2004 A | 15 settembre | 2004 |
 | Albania | 25 maggio | 2006 A | 23 agosto | 2006 |
@@ -363,7 +369,7 @@ Campo d’applicazione il 7 giugno 2016
 | Corea (Nord) | 17 giugno | 1999 A | 15 settembre | 1999 |
 | Corea (Sud) | 10 dicembre | 1992 A | 10 marzo | 1993 |
 | Costa Rica | 11 novembre | 1998 | 9 febbraio | 1999 |
-| Côte d'Ivoire | 18 maggio | 1994 | 16 agosto | 1994 |
+| Côte d’Ivoire | 18 maggio | 1994 | 16 agosto | 1994 |
 | Croazia | 15 ottobre | 1993 | 13 gennaio | 1994 |
 | Cuba | 19 ottobre | 1998 | 17 gennaio | 1999 |
 | Danimarca<sup>*</sup> | 20 dicembre | 1991 | 10 agosto | 1992 |
@@ -376,6 +382,7 @@ Campo d’applicazione il 7 giugno 2016
 | Emirati Arabi Uniti | 16 febbraio | 2005 A | 17 maggio | 2005 |
 | Eritrea | 5 luglio | 2005 A | 3 ottobre | 2005 |
 | Estonia | 12 aprile | 1999 | 11 luglio | 1999 |
+| Eswatini | 16 dicembre | 2005 A | 16 marzo | 2006 |
 | Etiopia | 25 novembre | 2009 | 23 febbraio | 2010 |
 | Figi | 9 dicembre | 1994 A | 9 marzo | 1995 |
 | Filippine | 9 agosto | 1993 | 7 novembre | 1993 |
@@ -423,7 +430,7 @@ Campo d’applicazione il 7 giugno 2016
 | Liechtenstein | 24 marzo | 1994 | 22 giugno | 1994 |
 | Lituania | 3 febbraio | 1998 | 4 maggio | 1998 |
 | Lussemburgo | 20 maggio | 1992 | 18 agosto | 1992 |
-| Macedonia | 9 novembre | 1998 | 9 febbraio | 1999 |
+| Macedonia del Nord | 9 novembre | 1998 | 9 febbraio | 1999 |
 | Madagascar | 16 gennaio | 2002 A | 16 aprile | 2002 |
 | Malawi | 8 febbraio | 1994 | 9 maggio | 1994 |
 | Malaysia | 16 giugno | 1993 A | 14 settembre | 1993 |
@@ -465,6 +472,7 @@ Campo d’applicazione il 7 giugno 2016
 | Regno Unito | 20 dicembre | 1991 | 10 agosto | 1992 |
 | Gibilterra | 20 dicembre | 1991 | 10 agosto | 1992 |
 | Guernesey | 8 settembre | 1993 | 8 settembre | 1993 |
+| Isola di Man | 25 febbraio | 2021 | 25 febbraio | 2021 |
 | Isole Vergini britanniche | 30 ottobre | 1995 | 30 ottobre | 1995 |
 | Jersey | 4 gennaio | 1995 | 4 gennaio | 1995 |
 | Terra antartica britannica | 8 settembre | 1993 | 8 settembre | 1993 |
@@ -497,7 +505,6 @@ Campo d’applicazione il 7 giugno 2016
 | Suriname | 29 marzo | 2006 A | 27 giugno | 2006 |
 | Svezia | 2 agosto | 1991 | 10 agosto | 1992 |
 | Svizzera | 16 settembre | 1992 | 15 dicembre | 1992 |
-| Swaziland | 16 dicembre | 2005 A | 16 marzo | 2006 |
 | Tagikistan | 7 gennaio | 1998 A | 7 aprile | 1998 |
 | Tanzania | 16 aprile | 1993 A | 15 luglio | 1993 |
 | Thailandia | 25 giugno | 1992 | 23 settembre | 1992 |
@@ -521,15 +528,14 @@ Campo d’applicazione il 7 giugno 2016
 | Yemen | 23 aprile | 2001 A | 22 luglio | 2001 |
 | Zambia | 15 aprile | 1994 | 14 luglio | 1994 |
 | Zimbabwe | 3 giugno | 1994 | 1° settembre | 1994 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dall’8 set. 1993 al 30 giu. 1997, l’emendamento al Prot. di Montreal era applicabile ad Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. <br>Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, l’emendamento è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup>Dal 15 feb. 1994 al 19 dic. 1999, l’emendamento al Prot. di Montreal era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. <br>Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, l’emendamento è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| <sup>b</sup> Dal 15 feb. 1994 al 19 dic. 1999, l’emendamento al Prot. di Montreal era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. <br>Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, l’emendamento è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 | <sup>c</sup> Al Regno in Europa. |  |  |  |  |
 | <sup>d</sup> Questo Stato ha formulato una dichiarazione. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 1992 2227
-[^3]: RS 0.814.021
+[^1]: RU 1992 2227
+[^2]: RS 0.814.021
+[^3]: Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la Svizzera il 22 set. 1993 (RU 1994 797).
 [^4]: Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la Svizzera il 22 set. 1993 (RU 1994 797).
 [^5]: Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la Svizzera il 22 set. 1993 (RU 1994 797).
-[^6]: Nuovo testo giusta il n. II degli aggiustamenti del 25 nov. 1992, entrati in vigore per la Svizzera il 22 set. 1993 (RU 1994 797).
