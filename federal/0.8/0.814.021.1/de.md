@@ -4,28 +4,30 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 29. Juni 1990"
 lang: "de"
-version: "2016-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20160607/de/xml/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20160607-de-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20211119/de/xml/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20211119-de-xml-7.xml"
 format: "akn"
 ---
 
 0.814.021.1
 
+Fussnotentext
+
 AS **1993** 1078; BBl **1991** IV 229
 
-Übersetzung*[^1]*
+Übersetzung
 
 Änderung des Montrealer Protokolls <br>über Stoffe, die zu einem Abbau der Ozonschicht führen
 
-Angenommen in London am 29. Juni 1990 an der zweiten Tagung der Vertragsparteien <br>Von der Bundesversammlung genehmigt am 3. Juni 1992[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1992 <br>In Kraft getreten für die Schweiz am 15. Dezember 1992
+Angenommen in London am 29. Juni 1990 an der zweiten Tagung der Vertragsparteien <br>Von der Bundesversammlung genehmigt am 3. Juni 1992[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1992 <br>In Kraft getreten für die Schweiz am 15. Dezember 1992
 
-(Stand am 7. Juni 2016)
+(Stand am 19. November 2021)
 
 ###### Art. 1 Änderung
 
 ## A. Präambelabsätze
 
-- 1. Der 6. Präambelabsatz des Protokolls[^3] wird durch folgenden Wortlaut ersetzt:
+- 1. Der 6. Präambelabsatz des Protokolls[^2] wird durch folgenden Wortlaut ersetzt:
 - entschlossen, die Ozonschicht durch Vorsorgemassnahmen zur ausgewogenen Regelung der gesamten weltweiten Emissionen von Stoffen, die zu einem Abbau der Ozonschicht führen, zu schützen, mit dem Endziel, diese Stoffe auf der Grundlage der Entwicklung wissenschaftlicher Kenntnisse zu beseitigen, wobei technische und wirtschaftliche Erwägungen sowie die Entwicklungsbedürfnisse der Entwicklungsländer zu berücksichtigen sind,
 - 2. Der 7. Präambelabsatz des Protokolls wird durch folgenden Wortlaut ersetzt:
 - in der Erkenntnis, dass besondere Vorkehrungen zur Deckung des Bedarfs der Entwicklungsländer notwendig sind, einschliesslich der Bereitstellung zusätzlicher finanzieller Mittel und des Zugangs zu einschlägigen Technologien, wobei zu berücksichtigen ist, dass sich der Umfang der erforderlichen Mittel vorhersehen lässt und dass die Mittel die internationalen Möglichkeiten zur Behandlung des wissenschaftlich belegten Problems des Ozonabbaus und seiner schädlichen Auswirkungen erheblich verändern können,
@@ -103,7 +105,7 @@ beziehungsweise
 
 Folgende Absätze werden als Artikel 2C in das Protokoll eingefügt:
 
-*Artikel 2C*[^4] Sonstige vollständig halogenierte FCKW
+*Artikel 2C*[^3] Sonstige vollständig halogenierte FCKW
 
 - (1) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1993 beginnt, der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage B jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt während desselben Zeitraums dafür, dass der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 80 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
 - (2) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage B jährlich 25 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 25 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
@@ -113,7 +115,7 @@ Folgende Absätze werden als Artikel 2C in das Protokoll eingefügt:
 
 Folgende Absätze werden als Artikel 2D in das Protokoll eingefügt:
 
-*Artikel**2D*[^5] Tetrachlorkohlenstoff
+*Artikel**2D*[^4] Tetrachlorkohlenstoff
 
 - (1) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1995 beginnt, der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe II der Anlage B jährlich 15 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die diesen Stoff herstellt, sorgt während desselben Zeitraums dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes jährlich 15 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
 - (2) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe II der Anlage B Null nicht übersteigt. Jede Vertragspartei, die diesen Stoff herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes Null nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 15 v. H. desjenigen von 1989 übersteigen. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich erachtet werden.
@@ -122,7 +124,7 @@ Folgende Absätze werden als Artikel 2D in das Protokoll eingefügt:
 
 Folgende Absätze werden als Artikel 2E in das Protokoll eingefügt:
 
-*Artikel**2E*[^6] 1, 1, 1-Trichlorethan (Methylchloroform)
+*Artikel**2E*[^5] 1, 1, 1-Trichlorethan (Methylchloroform)
 
 - (1) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1993 beginnt, der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe III der Anlage B jährlich denjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die diesen Stoff herstellt, sorgt während desselben Zeitraums dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes jährlich denjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
 - (2) Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der berechnete Umfang ihres Verbrauchs des geregelten Stoffes in Gruppe III der Anlage B jährlich 50 v. H. desjenigen von 1989 nicht übersteigt. Jede Vertragspartei, die diesen Stoff herstellt, sorgt während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktion dieses Stoffes jährlich 50 v. H. desjenigen von 1989 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1989 übersteigen.
@@ -321,9 +323,9 @@ Anlage C
 
 <sup>3.</sup> Nach Inkrafttreten dieser Änderung gemäss Absatz 1 tritt sie für jede andere Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
 
-Geltungsbereich am 7. Juni 2016
+Geltungsbereich am 19. November 2021
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 17. Juni | 2004 B | 15. September | 2004 |
 | Ägypten | 13. Januar | 1993 | 13. April | 1993 |
@@ -372,6 +374,7 @@ Geltungsbereich am 7. Juni 2016
 | El Salvador | 8. Dezember | 2000 B | 8. März | 2001 |
 | Eritrea | 5. Juli | 2005 B | 3. Oktober | 2005 |
 | Estland | 12. April | 1999 | 11. Juli | 1999 |
+| Eswatini | 16. Dezember | 2005 B | 16. März | 2006 |
 | [tab]Europäische Union | 20. Dezember | 1991 | 10. August | 1992 |
 | Fidschi | 9. Dezember | 1994 B | 9. März | 1995 |
 | Finnland | 20. Dezember | 1991 | 10. August | 1992 |
@@ -438,7 +441,6 @@ Geltungsbereich am 7. Juni 2016
 | Marshallinseln | 11. März | 1993 B | 9. Juni | 1993 |
 | Mauretanien | 22. Juli | 2005 | 20. Oktober | 2005 |
 | Mauritius | 20. Oktober | 1992 B | 18. Januar | 1993 |
-| Mazedonien | 9. November | 1998 | 9. Februar | 1999 |
 | Mexiko | 11. Oktober | 1991 | 10. August | 1992 |
 | Mikronesien | 27. November | 2001 B | 25. Februar | 2002 |
 | Moldau | 25. Juni | 2001 B | 23. September | 2001 |
@@ -457,6 +459,7 @@ Geltungsbereich am 7. Juni 2016
 | Niger | 11. Januar | 1996 B | 10. April | 1996 |
 | Nigeria | 27. September | 2001 | 26. Dezember | 2001 |
 | Niue | 22. Dezember | 2003 B | 21. März | 2004 |
+| Nordmazedonien | 9. November | 1998 | 9. Februar | 1999 |
 | Norwegen | 18. November | 1991 | 10. August | 1992 |
 | Oman | 5. August | 1999 B | 3. November | 1999 |
 | Österreich | 11. Dezember | 1992 | 11. März | 1993 |
@@ -498,7 +501,6 @@ Geltungsbereich am 7. Juni 2016
 | Sudan | 2. Januar | 2002 B | 2. April | 2002 |
 | Südsudan | 16. Oktober | 2012 B | 14. Januar | 2013 |
 | Suriname | 29. März | 2006 B | 27. Juni | 2006 |
-| Swasiland | 16. Dezember | 2005 B | 16. März | 2006 |
 | Syrien | 30. November | 1999 B | 28. Februar | 2000 |
 | Tadschikistan | 7. Januar | 1998 B | 7. April | 1998 |
 | Tansania | 16. April | 1993 B | 15. Juli | 1993 |
@@ -527,19 +529,19 @@ Geltungsbereich am 7. Juni 2016
 | Britisches Antarktis-Territorium | 8. September | 1993 | 8. September | 1993 |
 | Gibraltar | 20. Dezember | 1991 | 10. August | 1992 |
 | Guernsey | 8. September | 1993 | 8. September | 1993 |
+| Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
 | Jersey | 4. Januar | 1995 | 4. Januar | 1995 |
 | Vietnam | 26. Januar | 1994 B | 26. April | 1994 |
 | Zentralafrikanische Republik | 29. Mai | 2008 | 27. August | 2008 |
 | Zypern | 11. Oktober | 1994 | 9. Januar | 1995 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme <br>jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | a Vom 8. September 1993 bis zum 30. Juni 1997 war die Änderung des Montrealer Protokolls auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die Änderung seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | b Vom 15. Februar 1994 bis zum 19. Dezember 1999 war die Änderung des Montrealer Protokolls auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 19. Oktober 1999 ist die Änderung seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 | c Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 1992 2227
-[^3]: SR 0.814.021
+[^1]: AS 1992 2227
+[^2]: SR 0.814.021
+[^3]: Fassung gemäss Ziff. II der Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993 (AS 1994 797).
 [^4]: Fassung gemäss Ziff. II der Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993 (AS 1994 797).
 [^5]: Fassung gemäss Ziff. II der Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993 (AS 1994 797).
-[^6]: Fassung gemäss Ziff. II der Anpassungen vom 25. Nov. 1992, in Kraft getreten für die Schweiz am 22. Sept. 1993 (AS 1994 797).

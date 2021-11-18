@@ -4,14 +4,14 @@ sr: "0.814.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078"
 title: "Amendement du Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 29 juin 1990"
 lang: "fr"
-version: "2016-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20160607/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20160607-fr-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1078_1078_1078/20211119/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1078_1078_1078-20211119-fr-xml-7.xml"
 format: "akn"
 ---
 
 0.814.021.1
 
-RO **1993**1078; FF **1991** IV 221
+<sup></sup>RO **1993**1078; FF **1991** IV 221
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 16 septembre 1992
 
 Entré en vigueur pour la Suisse le 15 décembre 1992
 
-(Etat le 7 juin 2016)
+(État le 19 novembre 2021)
 
 ###### Art. 1 Amendement
 
@@ -126,39 +126,39 @@ Les paragraphes ci-après seront ajoutés au Protocole en tant qu’art. 2E:
 
 <sup>1.</sup>
 
-A l’art. 3 du Protocole, après «des art. 2 et», ajouter:
+À l’art. 3 du Protocole, après «des art. 2 et», ajouter:
 
 - «2A à 2E».
 
-<sup>2.</sup> A l’art. 3 du Protocole, ajouter le membre de phrase «ou à l’annexe B» après «à l’annexe A» chaque fois que ce membre de phrase apparaît dans le texte de l’article.
+<sup>2.</sup> À l’art. 3 du Protocole, ajouter le membre de phrase «ou à l’annexe B» après «à l’annexe A» chaque fois que ce membre de phrase apparaît dans le texte de l’article.
 
-## O. Art. 4 Réglementation des échanges commerciaux avec les Etats non Parties au Protocole
+## O. Art. 4 Réglementation des échanges commerciaux avec les États non Parties au Protocole
 
 <sup>1.</sup>
 
 Remplacer les par. 1 à 5 de l’art. 4 par les paragraphes suivants:
 
-- 1. A compter du 1<sup>er</sup> janvier 1990, chaque Partie interdit l’importation des substances réglementées de l’annexe A en provenance de tout Etat non Partie au présent Protocole.
-- 1.<sup>bis</sup> Dans un délai d’un an à compter de la date d’entrée en vigueur du présent paragraphe, chaque Partie interdit l’importation des substances réglementées de l’annexe B en provenance de tout Etat non Partie au présent Protocole.
-- 2. A compter du 1<sup>er</sup> janvier 1993, chaque Partie interdit l’exportation de l’une quelconque des substances réglementées de l’annexe A vers un Etat non Partie au présent Protocole.
-- 2.<sup>bis</sup> A partir d’une année après l’entrée en vigueur du présent paragraphe, chaque Partie interdit l’exportation de l’une quelconque des substances réglementées de l’annexe B vers un Etat non Partie au présent Protocole.
-- 3. Au 1<sup>er</sup> janvier 1992, les Parties auront établi sous forme d’annexe une liste des produits contenant des substances réglementées de l’annexe A, conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout Etat non Partie au présent Protocole.
-- 3.<sup>bis</sup> Dans un délai de trois ans à compter de la date d’entrée en vigueur du présent paragraphe, les Parties établissent, sous forme d’annexe, une liste des produits contenant des substances réglementées de l’annexe B, conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout Etat non Partie au présent protocole.
-- 4. Au 1<sup>er</sup> janvier 1994, les Parties auront décidé de la possibilité d’interdire ou de limiter les importations, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à l’aide des substances réglementées de l’annexe A mais qui ne les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous forme d’annexe, une liste desdits produits conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent ou limitent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout Etat non Partie au présent Protocole.
-- 4.<sup>bis</sup> Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent paragraphe, les Parties décident de la possibilité d’interdire ou de limiter les importations, à partir de tout Etat non Partie au présent Protocole, de produits fabriqués à l’aide de substances réglementées de l’annexe B mais qui ne les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous forme d’annexe, une liste desdits produits conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne se sont pas opposées à l’annexe, conformément à ces procédures, interdisent ou limitent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout Etat non Partie au présent Protocole.
-- 5. Chacune des Parties entreprend, dans toute la mesure du possible, de décourager les exportations des techniques de production ou d’utilisation des substances réglementées vers tout Etat non Partie au Protocole.
+- 1. À compter du 1<sup>er</sup> janvier 1990, chaque Partie interdit l’importation des substances réglementées de l’annexe A en provenance de tout État non Partie au présent Protocole.
+- 1.<sup>bis</sup> Dans un délai d’un an à compter de la date d’entrée en vigueur du présent paragraphe, chaque Partie interdit l’importation des substances réglementées de l’annexe B en provenance de tout État non Partie au présent Protocole.
+- 2. À compter du 1<sup>er</sup> janvier 1993, chaque Partie interdit l’exportation de l’une quelconque des substances réglementées de l’annexe A vers un État non Partie au présent Protocole.
+- 2.<sup>bis</sup> À partir d’une année après l’entrée en vigueur du présent paragraphe, chaque Partie interdit l’exportation de l’une quelconque des substances réglementées de l’annexe B vers un État non Partie au présent Protocole.
+- 3. Au 1<sup>er</sup> janvier 1992, les Parties auront établi sous forme d’annexe une liste des produits contenant des substances réglementées de l’annexe A, conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout État non Partie au présent Protocole.
+- 3.<sup>bis</sup> Dans un délai de trois ans à compter de la date d’entrée en vigueur du présent paragraphe, les Parties établissent, sous forme d’annexe, une liste des produits contenant des substances réglementées de l’annexe B, conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout État non Partie au présent protocole.
+- 4. Au 1<sup>er</sup> janvier 1994, les Parties auront décidé de la possibilité d’interdire ou de limiter les importations, à partir de tout État non Partie au présent Protocole, de produits fabriqués à l’aide des substances réglementées de l’annexe A mais qui ne les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous forme d’annexe, une liste desdits produits conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne s’y sont pas opposées, conformément à ces procédures, interdisent ou limitent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout État non Partie au présent Protocole.
+- 4.<sup>bis</sup> Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent paragraphe, les Parties décident de la possibilité d’interdire ou de limiter les importations, à partir de tout État non Partie au présent Protocole, de produits fabriqués à l’aide de substances réglementées de l’annexe B mais qui ne les contiennent pas. Si cette possibilité est reconnue, les Parties établissent, sous forme d’annexe, une liste desdits produits conformément aux procédures spécifiées à l’art. 10 de la Convention. Les Parties qui ne se sont pas opposées à l’annexe, conformément à ces procédures, interdisent ou limitent, dans un délai d’un an à compter de la date d’entrée en vigueur de l’annexe, l’importation de ces produits en provenance de tout État non Partie au présent Protocole.
+- 5. Chacune des Parties entreprend, dans toute la mesure du possible, de décourager les exportations des techniques de production ou d’utilisation des substances réglementées vers tout État non Partie au Protocole.
 
 <sup>2.</sup>
 
 Le par. 8 de l’art. 4 du Protocole est remplacé par le paragraphe suivant:
 
-- 8. Nonobstant les dispositions du présent article, les importations mentionnées aux par. 1, 1<sup>bis</sup>, 3, 3<sup>bis</sup>, 4 et 4<sup>bis</sup>, ainsi que les exportations mentionnées aux par. 2 et 2<sup>bis</sup> peuvent être autorisées à partir ou à destination d’un Etat non Partie au présent Protocole, à condition qu’une réunion des Parties ait conclu que ledit Etat observe scrupuleusement les dispositions des art. 2, 2A à 2E et du présent article et qu’il a communiqué des données à cet effet comme cela est précisé à l’art. 7.
+- 8. Nonobstant les dispositions du présent article, les importations mentionnées aux par. 1, 1<sup>bis</sup>, 3, 3<sup>bis</sup>, 4 et 4<sup>bis</sup>, ainsi que les exportations mentionnées aux par. 2 et 2<sup>bis</sup> peuvent être autorisées à partir ou à destination d’un État non Partie au présent Protocole, à condition qu’une réunion des Parties ait conclu que ledit État observe scrupuleusement les dispositions des art. 2, 2A à 2E et du présent article et qu’il a communiqué des données à cet effet comme cela est précisé à l’art. 7.
 
 <sup>3.</sup>
 
 Le paragraphe ci-après sera ajouté à l’art. 4 du Protocole en tant que par. 9:
 
-- 9. Aux fins du présent article, l’expression «Etat non Partie au présent Protocole» désigne, en ce qui concerne toute substance réglementée, un Etat ou une organisation régionale d’intégration économique qui n’a pas accepté d’être lié par les mesures de réglementation en vigueur pour cette substance.
+- 9. Aux fins du présent article, l’expression «État non Partie au présent Protocole» désigne, en ce qui concerne toute substance réglementée, un État ou une organisation régionale d’intégration économique qui n’a pas accepté d’être lié par les mesures de réglementation en vigueur pour cette substance.
 
 ## P. Art. 5 Situation particulière des pays en développement
 
@@ -177,7 +177,7 @@ L’art. 5 du Protocole est remplacé par ce qui suit:
 - 8. Une réunion des Parties examinera, au plus tard en 1995, la situation des Parties visées au paragraphe 1 du présent article, notamment en ce qui concerne la mise en œuvre effective de la coopération financière et le transfert des techniques prévus à leur intention et adopte les modifications qu’il pourrait être nécessaire d’apporter aux mesures de réglementation qui s’appliquent à ces Parties.
 - 9. Les décisions des Parties visées aux par. 4, 6 et 7 du présent article sont prises selon la même procédure que celle qui est prévue à l’art. 10.
 
-## Q. Art. 6 Evaluation et examen des mesures de réglementation
+## Q. Art. 6 Évaluation et examen des mesures de réglementation
 
 Ajouter à l’art. 6, après les mots «art. 2», le membre de phrase suivant: «et aux art. 2A à 2E ainsi que la situation touchant la production, les importations et les exportations des substances de transition du Groupe I de l’annexe C».
 
@@ -192,7 +192,7 @@ Le texte de l’art. 7 du Protocole est remplacé par ce qui suit:
   - – les quantités détruites par des techniques qui seront approuvées par les Parties,
   - – les importations et les exportations à destination respectivement des Parties et non Parties,
 - de chacune des substances réglementées des annexes A et B ainsi que des substances de transition du Groupe I de l’annexe C, pour l’année au cours de laquelle les dispositions concernant les substances de l’annexe B sont entrées en vigueur à l’égard de la Partie considérée et pour chacune des années suivantes. Ces données sont communiquées dans un délai maximal de neuf mois après la fin de l’année à laquelle elles se rapportent.
-- 4. Les Parties régies par les dispositions du par. 8 a) de l’art. 2 auront satisfait aux obligations prévues aux par. 1, 2 et 3 du présent article relatives à la communication de données statistiques sur les importations et les exportations si l’organisation régionale d’intégration économique compétente fournit des données sur les importations et exportations entre l’organisation et les Etats qui n’en sont pas membres.
+- 4. Les Parties régies par les dispositions du par. 8 a) de l’art. 2 auront satisfait aux obligations prévues aux par. 1, 2 et 3 du présent article relatives à la communication de données statistiques sur les importations et les exportations si l’organisation régionale d’intégration économique compétente fournit des données sur les importations et exportations entre l’organisation et les États qui n’en sont pas membres.
 
 ## S. Art. 9 Recherche, développement, sensibilisation du public et échange de renseignements
 
@@ -245,7 +245,7 @@ L’article ci-après sera ajouté au Protocole en tant qu’art. 10A:
 
 Le par. 4, al. g), de l’art. 11 du Protocole est remplacé par ce qui suit:
 
-- g) Evaluer, en application de l’art. 6, les mesures de réglementation et la situation en ce qui concerne les substances de transition;
+- g) Évaluer, en application de l’art. 6, les mesures de réglementation et la situation en ce qui concerne les substances de transition;
 
 ## W. Art. 17 Parties adhérant après l’entrée en vigueur
 
@@ -311,15 +311,15 @@ Annexe C
 
 ###### Art. 2 Entrée en vigueur
 
-<sup>1.</sup> Le présent amendement entre en vigueur le 1<sup>er</sup> janvier 1992, sous réserve du dépôt à cette date d’au moins vingt instruments de ratification, d’acceptation ou d’approbation dudit amendement par des Etats ou des organisations régionales d’intégration économique qui sont Parties au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si, à cette date, cette condition n’a pas été remplie, l’amendement entre en vigueur le quatre-vingt-dixième jour suivant la date à laquelle elle a été remplie.
+<sup>1.</sup> Le présent amendement entre en vigueur le 1<sup>er</sup> janvier 1992, sous réserve du dépôt à cette date d’au moins vingt instruments de ratification, d’acceptation ou d’approbation dudit amendement par des États ou des organisations régionales d’intégration économique qui sont Parties au Protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si, à cette date, cette condition n’a pas été remplie, l’amendement entre en vigueur le quatre-vingt-dixième jour suivant la date à laquelle elle a été remplie.
 
-<sup>2.</sup> Aux fins du par. 1, aucun des instruments déposés par une organisation régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats Membres de ladite organisation.
+<sup>2.</sup> Aux fins du par. 1, aucun des instruments déposés par une organisation régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les États Membres de ladite organisation.
 
 <sup>3.</sup> Postérieurement à l’entrée en vigueur du présent amendement conformément au par. 1, cet amendement entre en vigueur pour toute autre Partie au Protocole le quatre-vingt-dixième jour suivant la date du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-Champ d’application le 7 juin 2016
+Champ d’application le 19 novembre 2021
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 17 juin | 2004 A | 15 septembre | 2004 |
 | Afrique du Sud | 12 mai | 1992 | 10 août | 1992 |
@@ -368,22 +368,23 @@ Champ d’application le 7 juin 2016
 | Corée (Nord) | 17 juin | 1999 A | 15 septembre | 1999 |
 | Corée (Sud) | 10 décembre | 1992 A | 10 mars | 1993 |
 | Costa Rica | 11 novembre | 1998 | 9 février | 1999 |
-| Côte d'Ivoire | 18 mai | 1994 | 16 août | 1994 |
+| Côte d’Ivoire | 18 mai | 1994 | 16 août | 1994 |
 | Croatie | 15 octobre | 1993 | 13 janvier | 1994 |
 | Cuba | 19 octobre | 1998 | 17 janvier | 1999 |
 | Danemark* | 20 décembre | 1991 | 10 août | 1992 |
-| [tab]Iles Féroé | 24 octobre | 2007 | 24 octobre | 2007 |
+| [tab]Îles Féroé | 24 octobre | 2007 | 24 octobre | 2007 |
 | Djibouti | 30 juillet | 1999 A | 28 octobre | 1999 |
 | Dominique | 31 mars | 1993 A | 29 juin | 1993 |
-| Egypte | 13 janvier | 1993 | 13 avril | 1993 |
+| Égypte | 13 janvier | 1993 | 13 avril | 1993 |
 | El Salvador | 8 décembre | 2000 A | 8 mars | 2001 |
-| Emirats arabes unis | 16 février | 2005 A | 17 mai | 2005 |
-| Equateur | 23 février | 1993 | 24 mai | 1993 |
-| Erythrée | 5 juillet | 2005 A | 3 octobre | 2005 |
+| Émirats arabes unis | 16 février | 2005 A | 17 mai | 2005 |
+| Équateur | 23 février | 1993 | 24 mai | 1993 |
+| Érythrée | 5 juillet | 2005 A | 3 octobre | 2005 |
 | Espagne* | 19 mai | 1992 | 17 août | 1992 |
 | Estonie | 12 avril | 1999 | 11 juillet | 1999 |
-| Etats-Unis | 18 décembre | 1991 | 10 août | 1992 |
-| Ethiopie | 25 novembre | 2009 | 23 février | 2010 |
+| Eswatini | 16 décembre | 2005 A | 16 mars | 2006 |
+| États-Unis | 18 décembre | 1991 | 10 août | 1992 |
+| Éthiopie | 25 novembre | 2009 | 23 février | 2010 |
 | Fidji | 9 décembre | 1994 A | 9 mars | 1995 |
 | Finlande | 20 décembre | 1991 | 10 août | 1992 |
 | France | 12 février | 1992 | 10 août | 1992 |
@@ -401,8 +402,9 @@ Champ d’application le 7 juin 2016
 | Haïti | 29 mars | 2000 A | 27 juin | 2000 |
 | Honduras | 24 janvier | 2002 | 24 avril | 2002 |
 | Hongrie | 9 novembre | 1993 | 7 février | 1994 |
-| Iles Cook | 22 décembre | 2003 A | 21 mars | 2004 |
-| Iles Marshall | 11 mars | 1993 A | 9 juin | 1993 |
+| Îles Cook | 22 décembre | 2003 A | 21 mars | 2004 |
+| Îles Marshall | 11 mars | 1993 A | 9 juin | 1993 |
+| Îles Salomon | 17 août | 1999 A | 15 novembre | 1999 |
 | Inde | 19 juin | 1992 A | 17 septembre | 1992 |
 | Indonésie | 26 juin | 1992 | 24 septembre | 1992 |
 | Iran | 4 août | 1997 | 2 novembre | 1997 |
@@ -428,7 +430,7 @@ Champ d’application le 7 juin 2016
 | Liechtenstein | 24 mars | 1994 | 22 juin | 1994 |
 | Lituanie | 3 février | 1998 | 4 mai | 1998 |
 | Luxembourg | 20 mai | 1992 | 18 août | 1992 |
-| Macédoine | 9 novembre | 1998 | 9 février | 1999 |
+| Macédoine du Nord | 9 novembre | 1998 | 9 février | 1999 |
 | Madagascar | 16 janvier | 2002 A | 16 avril | 2002 |
 | Malaisie | 16 juin | 1993 A | 14 septembre | 1993 |
 | Malawi | 8 février | 1994 | 9 mai | 1994 |
@@ -477,7 +479,8 @@ Champ d’application le 7 juin 2016
 | Royaume-Uni | 20 décembre | 1991 | 10 août | 1992 |
 | [tab]Gibraltar | 20 décembre | 1991 | 10 août | 1992 |
 | [tab]Guernesey | 8 septembre | 1993 | 8 septembre | 1993 |
-| [tab]Iles Vierges britanniques | 30 octobre | 1995 | 30 octobre | 1995 |
+| [tab]Île de Man | 25 février | 2021 | 25 février | 2021 |
+| [tab]Îles Vierges britanniques | 30 octobre | 1995 | 30 octobre | 1995 |
 | [tab]Jersey | 4 janvier | 1995 | 4 janvier | 1995 |
 | [tab]Territoire antarctique britannique | 8 septembre | 1993 | 8 septembre | 1993 |
 | Russie | 13 janvier | 1992 | 10 août | 1992 |
@@ -487,7 +490,6 @@ Champ d’application le 7 juin 2016
 | Saint-Marin | 23 avril | 2009 A | 22 juillet | 2009 |
 | Saint-Siège* | 5 mai | 2008 A | 3 août | 2008 |
 | Saint-Vincent-et-les Grenadines | 2 décembre | 1996 A | 2 mars | 1997 |
-| Salomon, Iles | 17 août | 1999 A | 15 novembre | 1999 |
 | Samoa | 4 octobre | 2001 | 2 janvier | 2002 |
 | Sao Tomé-et-Principe | 19 novembre | 2001 A | 17 février | 2002 |
 | Sénégal | 6 mai | 1993 | 4 août | 1993 |
@@ -504,7 +506,6 @@ Champ d’application le 7 juin 2016
 | Suède | 2 août | 1991 | 10 août | 1992 |
 | Suisse | 16 septembre | 1992 | 15 décembre | 1992 |
 | Suriname | 29 mars | 2006 A | 27 juin | 2006 |
-| Swaziland | 16 décembre | 2005 A | 16 mars | 2006 |
 | Syrie | 30 novembre | 1999 A | 28 février | 2000 |
 | Tadjikistan | 7 janvier | 1998 A | 7 avril | 1998 |
 | Tanzanie | 16 avril | 1993 A | 15 juillet | 1993 |
@@ -527,10 +528,10 @@ Champ d’application le 7 juin 2016
 | Yémen | 23 avril | 2001 A | 22 juillet | 2001 |
 | Zambie | 15 avril | 1994 | 14 juillet | 1994 |
 | Zimbabwe | 3 juin | 1994 | 1<sup>er</sup> septembre | 1994 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies: http:/treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Du 8 sept. 1993 au 30 juin 1997, l’Amendement au Protocole de Montréal était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’Amendement est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup>Du 15 fév. 1994 au 19 déc. 1999, l’Amendement au Protocole de Montréal était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 oct. 1999, l’Amendement est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
-| <sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> Du 8 sept. 1993 au 30 juin 1997, l’Amendement au Protocole de Montréal était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’Amendement est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| <sup>b</sup> Du 15 fév. 1994 au 19 déc. 1999, l’Amendement au Protocole de Montréal était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 oct. 1999, l’Amendement est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| <sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1992 2227
 [^2]: RS 0.814.021
