@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Verordnung des BLV vom 15. Oktober 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland"
 lang: "de"
-version: "2021-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20211113/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20211113-de-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20211119/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20211119-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung <br>der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union
 
-vom 15. Oktober 2021 (Stand am 13. November 2021)
+vom 15. Oktober 2021 (Stand am 19. November 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -56,7 +56,7 @@ Diese Verordnung tritt am 19. Oktober 2021 in Kraft.
 
 Anhang
 
-(Art. 1, 2 Abs. 1 und Art. 3–6)
+(Art. 1, 2 Abs. 1 sowie 3–6)
 
 # Betroffene Mitgliedstaaten und Sperrzonen
 
@@ -64,13 +64,15 @@ Anhang
 
 Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Sperrzonen werden in folgendem Durchführungsbeschluss festgelegt:
 
-| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/1908, ABl. L 390 vom 4.11.2021, S. 39. |
+| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/1982, ABl. L 403 vom 15.11.2021, S. 1. |
 
 ## 2 Betroffene Mitgliedstaaten der EU
 
 In folgenden Mitgliedstaaten der EU bestehen Sperrzonen:
+
+Dänemark
 
 Deutschland
 
@@ -79,6 +81,8 @@ Estland
 Italien
 
 Niederlande
+
+Polen
 
 [^1]: SR 916.40
 [^2]: SR 916.443.11
