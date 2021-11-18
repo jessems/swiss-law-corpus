@@ -4,14 +4,14 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 25 novembre 1992"
 lang: "it"
-version: "2018-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20181004/it/xml/fedlex-data-admin-ch-eli-cc-2002-412-20181004-it-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20211119/it/xml/fedlex-data-admin-ch-eli-cc-2002-412-20211119-it-xml-6.xml"
 format: "akn"
 ---
 
 0.814.021.2
 
-RU **2002** 2793; FF **1996** I 469
+<sup></sup>RU **2002** 2793; FF **1996** I 469
 
 Traduzione
 
@@ -25,7 +25,7 @@ Ratificato con strumento depositato dalla Svizzera il 16 settembre 1996
 
 Entrato in vigore per la Svizzera il 15 dicembre 1996
 
-(Stato 4 ottobre 2018)
+(Stato 19 novembre 2021)
 
 ###### Art. 1 Emendamento
 
@@ -347,9 +347,9 @@ Nessuno Stato o organizzazione regionale di integrazione economica può deposita
 
 <sup>3.</sup> Dopo l’entrata in vigore del presente emendamento, come indicato al paragrafo 1, esso entra in vigore per tutte le altre Parti contraenti del protocollo il novantesimo giorno successivo alla data di deposito del loro strumento di ratifica, accettazione o approvazione.
 
-Campo d’applicazione il 4 ottobre 2018
+Campo d’applicazione il 19 novembre 2021
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 17 giugno | 2004 A | 15 settembre | 2004 |
 | Albania | 25 maggio | 2006 A | 23 agosto | 2006 |
@@ -412,6 +412,7 @@ Campo d’applicazione il 4 ottobre 2018
 | Emirati Arabi Uniti | 16 febbraio | 2005 A | 17 maggio | 2005 |
 | Eritrea | 5 luglio | 2005 A | 3 ottobre | 2005 |
 | Estonia | 12 aprile | 1999 | 11 luglio | 1999 |
+| Eswatini | 16 dicembre | 2005 A | 16 marzo | 2006 |
 | Etiopia | 25 novembre | 2009 | 23 febbraio | 2010 |
 | Figi | 17 maggio | 2000 A | 15 agosto | 2000 |
 | Filippine | 15 giugno | 2001 | 13 settembre | 2001 |
@@ -430,8 +431,8 @@ Campo d’applicazione il 4 ottobre 2018
 | Grenada | 20 maggio | 1999 A | 18 agosto | 1999 |
 | Guatemala | 21 gennaio | 2002 A | 21 aprile | 2002 |
 | Guinea | 28 febbraio | 2012 A | 28 maggio | 2012 |
-| Guinea equatoriale | 11 luglio | 2007 A | 9 ottobre | 2007 |
 | Guinea-Bissau | 12 novembre | 2002 A | 10 febbraio | 2003 |
+| Guinea equatoriale | 11 luglio | 2007 A | 9 ottobre | 2007 |
 | Guyana | 23 luglio | 1999 | 21 ottobre | 1999 |
 | Haiti | 29 marzo | 2000 A | 27 giugno | 2000 |
 | Honduras | 24 gennaio | 2002 | 24 aprile | 2002 |
@@ -459,7 +460,7 @@ Campo d’applicazione il 4 ottobre 2018
 | Liechtenstein | 22 novembre | 1996 A | 20 febbraio | 1997 |
 | Lituania | 3 febbraio | 1998 | 4 maggio | 1998 |
 | Lussemburgo | 9 maggio | 1994 | 7 agosto | 1994 |
-| Macedonia | 9 novembre | 1998 | 7 febbraio | 1999 |
+| Macedonia del Nord | 9 novembre | 1998 | 7 febbraio | 1999 |
 | Madagascar | 16 gennaio | 2002 A | 16 aprile | 2002 |
 | Malawi | 28 febbraio | 1994 | 14 giugno | 1994 |
 | Malaysia | 5 agosto | 1993 A | 14 giugno | 1994 |
@@ -471,7 +472,7 @@ Campo d’applicazione il 4 ottobre 2018
 | Maurizio | 30 novembre | 1993 | 14 giugno | 1994 |
 | Messico | 16 settembre | 1994 | 15 dicembre | 1994 |
 | Micronesia | 27 novembre | 2001 A | 25 febbraio | 2002 |
-| Moldavia | 25 giugno | 2001 A | 23 settembre | 2001 |
+| Moldova | 25 giugno | 2001 A | 23 settembre | 2001 |
 | Monaco | 15 giugno | 1999 | 13 settembre | 1999 |
 | Mongolia | 7 marzo | 1996 A | 5 giugno | 1996 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
@@ -501,6 +502,7 @@ Campo d’applicazione il 4 ottobre 2018
 | Regno Unito<sup>*</sup> | 4 gennaio | 1995 | 4 aprile | 1995 |
 | Gibilterra | 5 agosto | 2014 | 5 agosto | 2014 |
 | Guernesey | 4 gennaio | 1995 | 4 aprile | 1995 |
+| Isola di Man | 25 febbraio | 2021 | 25 febbraio | 2021 |
 | Isole Vergini britanniche | 30 ottobre | 1995 | 30 ottobre | 1995 |
 | Jersey | 4 gennaio | 1995 | 4 aprile | 1995 |
 | Romania | 28 novembre | 2000 | 26 febbraio | 2001 |
@@ -532,7 +534,6 @@ Campo d’applicazione il 4 ottobre 2018
 | Suriname | 29 marzo | 2006 A | 27 giugno | 2006 |
 | Svezia | 9 agosto | 1993 | 14 giugno | 1994 |
 | Svizzera | 16 settembre | 1996 | 15 dicembre | 1996 |
-| Swaziland | 16 dicembre | 2005 A | 16 marzo | 2006 |
 | Tagikistan | 7 maggio | 2009 A | 5 agosto | 2009 |
 | Tanzania | 6 dicembre | 2002 | 6 marzo | 2003 |
 | Thailandia | 1° dicembre | 1995 | 29 febbraio | 1996 |
@@ -556,7 +557,7 @@ Campo d’applicazione il 4 ottobre 2018
 | Yemen | 23 aprile | 2001 A | 22 luglio | 2001 |
 | Zambia | 11 ottobre | 2007 A | 9 gennaio | 2008 |
 | Zimbabwe | 3 giugno | 1994 | 1° settembre | 1994 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 4 apr. 1995 al 30 giu. 1997, l’emendamento era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, l’emendamento è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 | <sup>b</sup> L’emendamento s’applica al Regno in Europa. |  |  |  |  |
 
