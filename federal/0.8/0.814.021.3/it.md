@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 17 settembre 1997"
 lang: "it"
-version: "2016-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20160831/it/xml/fedlex-data-admin-ch-eli-cc-2003-455-20160831-it-xml-1.xml"
+version: "2021-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20211119/it/xml/fedlex-data-admin-ch-eli-cc-2003-455-20211119-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,25 +13,25 @@ format: "akn"
 
 RU **2003** 3288; FF **2002** 906
 
-Traduzione *[^1]*
+Traduzione
 
 Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo strato di ozono
 
 Concluso a Montreal il 17 settembre 1997
 
-Approvato dall’Assemblea federale il 6 giugno 2002[^2]
+Approvato dall’Assemblea federale il 6 giugno 2002[^1]
 
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 31 agosto 2016)
+(Stato 19 novembre 2021)
 
 ###### Art. 1 Emendamento
 
 ## A. Articolo 4 paragrafo 1<sup>quater</sup>
 
-Dopo il paragrafo 1<sup>ter</sup> dell’articolo 4 del Protocollo*[^3]* va inserito il seguente paragrafo:
+Dopo il paragrafo 1<sup>ter</sup> dell’articolo 4 del Protocollo*[^2]* va inserito il seguente paragrafo:
 
 1<sup>quater</sup>. Entro un anno dalla data di entrata in vigore del presente paragrafo, ogni Parte interdirà l’importazione della sostanza controllata di cui in Allegato E da tutti gli Stati che non sono Parte al presente Protocollo.
 
@@ -83,7 +83,7 @@ Nessuno Stato o organizzazione regionale di integrazione economica può deposita
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 agosto 2016
+Campo d’applicazione il 19 novembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -147,6 +147,7 @@ Campo d’applicazione il 31 agosto 2016
 | Emirati Arabi Uniti | 16 febbraio | 2005 A | 17 maggio | 2005 |
 | Eritrea | 5 luglio | 2005 A | 3 ottobre | 2005 |
 | Estonia | 11 aprile | 2003 A | 10 luglio | 2003 |
+| Eswatini | 16 dicembre | 2005 A | 16 marzo | 2006 |
 | Etiopia | 25 novembre | 2009 | 23 febbraio | 2010 |
 | Figi | 19 febbraio | 2007 A | 20 maggio | 2007 |
 | Filippine | 23 maggio | 2006 | 21 agosto | 2006 |
@@ -194,7 +195,7 @@ Campo d’applicazione il 31 agosto 2016
 | Liechtenstein | 23 dicembre | 2003 | 22 marzo | 2004 |
 | Lituania | 17 marzo | 2004 | 15 giugno | 2004 |
 | Lussemburgo | 8 febbraio | 1999 | 10 novembre | 1999 |
-| Macedonia | 31 agosto | 1999 A | 29 novembre | 1999 |
+| Macedonia del Nord | 31 agosto | 1999 A | 29 novembre | 1999 |
 | Madagascar | 16 gennaio | 2002 A | 16 aprile | 2002 |
 | Malawi | 27 febbraio | 2009 | 28 maggio | 2009 |
 | Malaysia | 26 ottobre | 2001 | 24 gennaio | 2002 |
@@ -235,6 +236,8 @@ Campo d’applicazione il 31 agosto 2016
 | Qatar | 29 gennaio | 2009 | 29 aprile | 2009 |
 | Regno Unito | 12 ottobre | 2001 | 10 gennaio | 2002 |
 | Gibilterra | 5 agosto | 2014 | 5 agosto | 2014 |
+| Jersey | 4 agosto | 2020 | 4 agosto | 2020 |
+| Man, Isola di | 25 febbraio | 2021 | 25 febbraio | 2021 |
 | Romania | 21 maggio | 2001 | 19 agosto | 2001 |
 | Ruanda | 7 gennaio | 2004 A | 6 aprile | 2004 |
 | Russia | 14 dicembre | 2005 | 14 marzo | 2006 |
@@ -264,7 +267,6 @@ Campo d’applicazione il 31 agosto 2016
 | Suriname | 29 marzo | 2006 A | 27 giugno | 2006 |
 | Svezia | 12 luglio | 1999 | 10 novembre | 1999 |
 | Svizzera | 28 agosto | 2002 | 26 novembre | 2002 |
-| Swaziland | 16 dicembre | 2005 A | 16 marzo | 2006 |
 | Tagikistan | 7 maggio | 2009 A | 5 agosto | 2009 |
 | Tanzania | 6 dicembre | 2002 | 6 marzo | 2003 |
 | Thailandia | 23 giugno | 2003 | 22 settembre | 2003 |
@@ -288,8 +290,7 @@ Campo d’applicazione il 31 agosto 2016
 | Yemen | 23 aprile | 2001 A | 22 luglio | 2001 |
 | Zambia | 11 aprile | 2007 A | 9 giugno | 2008 |
 | Zimbabwe | 1° marzo | 2012 A | 30 maggio | 2012 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 2003 3287
-[^3]: RS 0.814.021
+[^1]: RU 2003 3287
+[^2]: RS 0.814.021
