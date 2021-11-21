@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-08-23"
-source: "https://www.lexfind.ch/tolv/208674/de"
+version: "2021-11-22"
+source: "https://www.lexfind.ch/tolv/210891/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zur Bekämpfung der Verbreitung des Coronavirus
 (Kantonale Covid-19-Verordnung)
-vom 3. November 2020 (Stand 23. August 2021)
+vom 3. November 2020 (Stand 22. November 2021)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 40
@@ -62,7 +62,30 @@ NG 711.1
 1
 
 711.13
-§ 2a–4 *
+§ 2a *
+
+…
+
+§ 2b *
+
+Zusätzliche Massnahmen für die Schulen
+
+Auf dem ganzen Areal von Bildungseinrichtungen sowie während des
+Präsenzunterrichts müssen die Lehrpersonen und das weitere Personal
+sowie Jugendliche ab der Sekundarstufe I eine Gesichtsmaske tragen.
+1
+
+Ausgenommen sind Situationen, in denen das Tragen einer Maske
+den Unterricht wesentlich erschwert. Dies gilt insbesondere für Aktivitäten in den Bereichen Sport und Kultur. Die Bildungseinrichtung hat
+andere Massnahmen zu ergreifen, welche das Risiko zur Übertragung
+von Covid-19 reduzieren. Insbesondere sind im Musik- und Instrumentalunterricht genügende Abstände einzuhalten.
+2
+
+3
+
+Im Sportunterricht sind Kontaktsportarten verboten.
+
+§ 3–4 *
 
 …
 
@@ -73,7 +96,7 @@ Covid-19-Impfungen durch Apothekerinnen und Apotheker
 Das Amt ist für die Beauftragung der Apothekerinnen und Apotheker,
 die Covid-19-Impfungen durchführen dürfen, gemäss Art. 64a Abs. 2
 lit. b der Verordnung über die Bekämpfung übertragbarer Krankheiten
-des Menschen (Epidemienverordnung, EpV)1) zuständig.
+des Menschen (Epidemienverordnung, EpV)4) zuständig.
 1
 
 Das Amt führt eine Liste der beauftragten Apothekerinnen und Apotheker und stellt diese der Gemeinsamen Einrichtung KVG (GEKVG) zu.
@@ -93,19 +116,19 @@ Inkrafttreten, Publikation
 
 Diese Verordnung tritt am 4. November 2020 in Kraft.
 
-Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)2) ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
+Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)5) ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
 2
 
 3
 
 Die ordentliche Publikation ist sobald als möglich nachzuholen.
 
-1)
+4)
 
 SR 818.101.1
 NG 141.1
 
-2)
+5)
 
 2
 
@@ -212,6 +235,16 @@ totalrevidiert
 
 A 2021, 1572
 
+18.11.2021
+
+22.11.2021
+
+§ 2b
+
+eingefügt
+
+A 2021, 2109
+
 3
 
 711.13
@@ -276,6 +309,16 @@ A 2021, 6
 aufgehoben
 
 A 2021, 1268
+
+§ 2b
+
+18.11.2021
+
+22.11.2021
+
+eingefügt
+
+A 2021, 2109
 
 §3
 
