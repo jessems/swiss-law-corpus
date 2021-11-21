@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2021-01-11"
-source: "https://www.lexfind.ch/tolv/193640/de"
+version: "2021-11-22"
+source: "https://www.lexfind.ch/tolv/240449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung
 
 1)
 
-Vom 29. März 2018 (Stand 11. Januar 2021)
+Vom 29. März 2018 (Stand 22. November 2021)
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 gestützt auf § 67 der Bau- und Planungsverordnung (BPV) vom 19. Dezember 2000 2),
 beschliesst:
@@ -92,7 +92,7 @@ Das Bau- und Gastgewerbeinspektorat verfügt, soweit es nach der Bau- und Planun
 oder anderer Vorschriften dazu ermächtigt ist.
 4
 Weicht das Bau- und Gastgewerbeinspektorat von der Stellungnahme der Stadtbildkommission ab,
-orientiert es vorgängig die Stadtbildkommission und die Departementsvorsteherin oder den Departementsvorsteher. 3)
+orientiert es vorgängig die Stadtbildkommission und die Departementsvorsteherin oder den Departementsvorsteher. *
 3
 
 § 3
@@ -149,18 +149,13 @@ generelles Baubegehren (§ 32 BPV).
 § 7
 1
 
-3)
-4)
-
 Meldeverfahren (§ 27 BPV)
 
-Für folgende Vorhaben genügt eine Meldung an das Bau- und Gastgewerbeinspektorat: 4)
+Für folgende Vorhaben genügt eine Meldung an das Bau- und Gastgewerbeinspektorat: *
 a)
 Beseitigung von Bauten und Anlagen, die nicht Gebäude oder Gebäudeteile sind;
 b)
 bauliche Änderungen im Gebäudeinneren, welche nicht zu einer Veränderung der brandschutzrelevanten baulichen Massnahmen sowie bei Wohnbauten nicht zu einer Verschlechterung der Belichtung und Belüftung führen;
-Eingefügt am 4. Januar 2021, in Kraft seit 11. Januar 2021 (KB 06.01.2021)
-Fassung vom 16. Dezember 2019, in Kraft seit 9. Januar 2020 (KB 04.01.2020)
 
 2
 
@@ -176,10 +171,10 @@ g)
 h)
 
 i)
-j) 5)
-k) 6)
-l) 7)
-m) 8)
+j) *
+k) *
+l) *
+m) *
 
 n)
 
@@ -216,31 +211,15 @@ dass die Voraussetzungen für das Meldeverfahren nicht erfüllt seien und für d
 
 Sollte das Vorhaben Bedingungen und Auflagen erfordern, sind diese mittels Verfügung zu eröffnen.
 Die Meldeformulare sind dem Bau- und Gastgewerbeinspektorat einschliesslich der notwendigen
-Planunterlagen einzureichen. 9)
+Planunterlagen einzureichen. *
 5
 Sind die Voraussetzungen des Meldeverfahrens erfüllt, werden Vorhaben in der Stadt- und DorfbildSchutzzone sowie an Objekten im Denkmalverzeichnis der Basler Denkmalpflege, solche in der Stadtund Dorfbild-Schonzone der zuständigen Stadt- oder Ortsbildkommission zur direkten Erledigung zugewiesen. Davon ausgenommen sind Meldungen für Solaranlagen in der Schonzone gemäss
-Abs. 1 lit. h hiervor. 10)
+Abs. 1 lit. h hiervor. *
 6
 Handelt es sich um Meldungen von Wärmepumpen werden diese dem Amt für Umwelt und Energie
-zur direkten Erledigung zugewiesen. 11)
+zur direkten Erledigung zugewiesen. *
 3
 4
-
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-
-Fassung vom 16. Dezember 2019, in Kraft seit 9. Januar 2020 (KB 04.01.2020)
-Eingefügt am 16. Dezember 2019, in Kraft seit 9. Januar 2020 (KB 04.01.2020)
-Fassung vom 22. September 2020, in Kraft seit 5. Oktober 2020 (KB 30.09.2020)
-Fassung vom 22. September 2020, in Kraft seit 5. Oktober 2020 (KB 30.09.2020)
-Fassung vom 16. Dezember 2019, in Kraft seit 9. Januar 2020 (KB 04.01.2020)
-Fassung vom 4. Januar 2021, in Kraft seit 11. Januar 2021 (KB 06.01.2021)
-Eingefügt am 16. Dezember 2019, in Kraft seit 9. Januar 2020 (KB 04.01.2020)
 
 3
 
@@ -281,7 +260,7 @@ Das Bau- und Gastgewerbeinspektorat entscheidet über die Durchführung eines Zu
 Einspracheverfahren
 
 Im ordentlichen Baubewilligungsverfahren wird ein Einspracheverfahren durchgeführt. Das Einspracheverfahren wird durch die Publikation des Bauvorhabens im Kantonsblatt sowie auf der Internetseite
-des Bau- und Gastgewerbeinspektorates 12) eingeleitet. Massgeblich für den Fristenlauf ist die Publikation im Kantonsblatt.
+des Bau- und Gastgewerbeinspektorates 3) eingeleitet. Massgeblich für den Fristenlauf ist die Publikation im Kantonsblatt.
 1
 
 2.3. Vereinfachtes Baubewilligungsverfahren
@@ -311,16 +290,16 @@ Veränderung oder Erstellung von Fenstern und Türen in der Fassade in den mit Z
 bezeichneten Zonen und in der Zone für Nutzungen im öffentlichen Interesse;
 d)
 Aussenwärmedämmungen von Fassaden;
-e)
-freistehende Reklame bis zu 1 m² und aussen an Gebäuden angebrachte Reklame bis zu
-12 m²;
+e) *
+freistehende Reklame bis zu 1 m², aussen an Gebäuden angebrachte Reklame und aussen
+an Schaufenstern angebrachte Reklamefolierungen bis zu 12 m²;
 f)
 offene, nicht gewerbliche Schwimmbecken;
 g)
 Einfriedungen gemäss § 7 BPV über 1,20 m Höhe;
 1
 
-12)
+3)
 
 www.bgi.bs.ch
 
@@ -404,8 +383,9 @@ p)
 
 q)
 
-r) 13)
-s) 14)
+r) *
+s) *
+t) *
 
 730.115
 
@@ -419,7 +399,8 @@ von 2 m innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale
 die betroffene Liegenschaft sich weder in der Stadt- oder Dorfbild-Schutzzone befindet
 noch im Denkmalverzeichnis aufgeführt ist;
 Bagatelländerungen und Lageänderungen von Sendeantennen innerhalb des Toleranzbereiches gemäss der Vollzugshilfe des Bau- und Gastgewerbeinspektorates;
-innen aufgestellte Wärmepumpen.
+innen aufgestellte Wärmepumpen;
+innen an Schaufenstern angebrachte Reklamefolierungen.
 
 3. Kapitel: Allgemeine Vorschriften
 
@@ -431,7 +412,7 @@ Bauherrschaft
 Die Bauherrschaft stellt das Baubegehren. Wo die Bauherrschaft selbst nicht fachkundig ist, hat sie
 für das Verfassen des Bauprojektes und die Baueingabe eine Fachperson beizuziehen (§ 37 BPV).
 2
-Für einen Wechsel der Bauherrschaft ist das Einverständnis der Grundeigentümerin oder des Grund eigentümers sowie der vorgehenden Bauherrschaft erforderlich.
+Für einen Wechsel der Bauherrschaft ist das Einverständnis der Grundeigentümerin oder des Grundeigentümers sowie der vorgehenden Bauherrschaft erforderlich.
 3
 Ein Wechsel der Bauherrschaft während des Baubewilligungsverfahrens ist dem Bau- und Gastgewerbeinspektorat sofort schriftlich mitzuteilen. Für das Bau- und Gastgewerbeinspektorat gilt der
 Wechsel mit dem Eingang der Mitteilung als erfolgt. Die neue Bauherrschaft tritt in das Verfahren in
@@ -465,12 +446,6 @@ Projektverfasserin oder der neue Projektverfasser das Baubegehrensformular sowie
 zu unterzeichnen. Ab dem Zeitpunkt der Unterschrift mit Datumsangabe geht die damit verbundene
 Verantwortung auf die unterzeichnete Person über.
 1
-
-13)
-14)
-
-Fassung vom 16. Dezember 2019, in Kraft seit 9. Januar 2020 (KB 04.01.2020)
-Eingefügt am 16. Dezember 2019, in Kraft seit 9. Januar 2020 (KB 04.01.2020)
 
 6
 
@@ -528,27 +503,23 @@ Bau- und Gastgewerbeinspektorat abzusprechen.
 
 Originale und Kopien
 
-Sämtliche Formulare sowie die Pläne und Beilagen in allen Baubegehrensdossiers müssen vollständig ausgefüllt und unterzeichnet sein.
+Sämtliche Formulare sowie die Pläne und Beilagen in allen Baubegehrensdossiers müssen vollstän dig ausgefüllt und unterzeichnet sein.
 2
 Ein Baubegehrensdossier muss das Originalformular, einen «ÖREB-Katasterauszug mit Anhang A:
-Zusatzinformationen für Baubegehren» sowie die Pläne und Beilagen mit Originalunterschriften enthalten. Für die weiteren Baubegehrensdossiers können Kopien verwendet werden. 15)
+Zusatzinformationen für Baubegehren» sowie die Pläne und Beilagen mit Originalunterschriften enthalten. Für die weiteren Baubegehrensdossiers können Kopien verwendet werden. *
 1
 
 § 22
 
 Notwendige Unterschriften
 
-Sämtliche Formulare müssen von der Grundeigentümerschaft, der Bauherrschaft und der Projektver fasserin oder dem Projektverfasser, sämtliche weiteren Unterlagen von der Projektverfasserin oder
+Sämtliche Formulare müssen von der Grundeigentümerschaft, der Bauherrschaft und der Projektverfasserin oder dem Projektverfasser, sämtliche weiteren Unterlagen von der Projektverfasserin oder
 dem Projektverfasser unterzeichnet sein. Das Formular für meldepflichtige Bauten und Anlagen ist nur
 von der Bauherrschaft zu unterzeichnen.
 2
 Besteht ein Baurecht an einem Grundstück, so ist die Unterschrift der Baurechtsnehmerin oder des
 Baurechtsnehmers erforderlich.
 1
-
-15)
-
-Fassung vom 3. April 2020, in Kraft seit 5. Mai 2020 (KB 25.04.2020)
 
 7
 
@@ -564,26 +535,26 @@ einen Nachweis der Verwaltung, ob es sich um gemeinschaftliche Bauteile oder Ein
 
 Situationsgrundlagen
 
-Dem Baubegehren ist ein «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen für Baubegehren» als Ausdruck, maximal 3 Monate alt, beizulegen. 16)
+Dem Baubegehren ist ein «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen für Baubegehren» als Ausdruck, maximal 3 Monate alt, beizulegen. *
 2
-… 17)
+…*
 3
-Hausnummern für Neubauten und Änderungen von Hausnummern sind vor der Eingabe des Baubegehrens beim Grundbuch- und Vermessungsamt zu beantragen. 18)
+Hausnummern für Neubauten und Änderungen von Hausnummern sind vor der Eingabe des Baubegehrens beim Grundbuch- und Vermessungsamt zu beantragen. *
 4
 Änderungen von Hausnummern aufgrund von Projektänderungen, Unterteilungen oder Zusammenlegungen von Bauten sowie aufgrund von Grenzmutationen und Strassenumbenennungen kann das
-Grundbuch- und Vermessungsamt anordnen. 19)
+Grundbuch- und Vermessungsamt anordnen. *
 5
 Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten für die von ihnen verursachten
-Änderungen der Hausnummerierung. 20)
+Änderungen der Hausnummerierung. *
 1
 
 § 24
 
-Einzeichnung projektiertes Bauvorhaben 21)
+Einzeichnung projektiertes Bauvorhaben *
 
 Jedes Baubegehrensdossier muss einen «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen
 für Baubegehren» enthalten. Auf dem Situationsplan ist das projektierte Bauvorhaben einzuzeichnen
-und zu vermassen. Dabei bedeutet: 22)
+und zu vermassen. Dabei bedeutet: *
 a)
 rot: zwei- und mehrgeschossige Bauten;
 b)
@@ -601,7 +572,7 @@ in blau markiertem Bereich mit Farben wie vorgenannt: Änderungen gegenüber Ein
 Grenz- und Servitutlinien müssen sichtbar bleiben.
 Auf dem Situationsplan aus dem «ÖREB-Katasterauszug mit Anhang A: Zusatzinformationen für
 Baubegehren» sind insbesondere Gebäude, Anbauten und Grenzabstände zu vermassen (Fertigmasse).
-Antennen sind mit den Achsen auf dem Gebäude sowie gegenüber den Baulinien und Parzellengrenzen, resp. Gebäudehauptfassaden zu definieren und zu vermassen. 23)
+Antennen sind mit den Achsen auf dem Gebäude sowie gegenüber den Baulinien und Parzellengrenzen, resp. Gebäudehauptfassaden zu definieren und zu vermassen. *
 2
 3
 
@@ -614,31 +585,7 @@ Baustoffe, die Nutzungen und allfällige Zweckänderungen, die Umgebungsgestaltu
 und Neubepflanzungen, Energie- und Schallisolation und alle zur Beurteilung erforderliche Masse ersichtlich sein.
 1
 
-16)
-17)
-18)
-19)
-20)
-21)
-22)
-23)
-
-Fassung vom 3. April 2020, in Kraft seit 5. Mai 2020 (KB 25.04.2020)
-Aufgehoben am 5. März 2019, in Kraft seit 1. April 2019 (KB 23.03.2019)
-Fassung vom 3. April 2020, in Kraft seit 5. Mai 2020 (KB 25.04.2020)
-Eingefügt am 5. März 2019, in Kraft seit 1. April 2019 (KB 23.03.2019)
-Eingefügt am 5. März 2019, in Kraft seit 1. April 2019 (KB 23.03.2019)
-Fassung vom 3. April 2020, in Kraft seit 5. Mai 2020 (KB 25.04.2020)
-Fassung vom 3. April 2020, in Kraft seit 5. Mai 2020 (KB 25.04.2020)
-Fassung vom 3. April 2020, in Kraft seit 5. Mai 2020 (KB 25.04.2020)
-
-8
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
 § 26
-
-730.115
 
 Massstab der Pläne
 
@@ -647,7 +594,13 @@ Grundriss-, Schnitt- und Fassadenpläne ist der gleiche Massstab zu verwenden. D
 vorschreiben.
 1
 
+8
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
 § 27
+
+730.115
 
 Format und Beschriftungen der Pläne
 
@@ -659,7 +612,7 @@ Jeder Plan muss mit der Strasse und der Hausnummer, der Objektbezeichnung sowie 
 3
 Austauschpläne sind zusätzlich als solche zu bezeichnen. Sie müssen analog der Baueingabepläne erstellt und eingereicht werden wie die Pläne, die sie ersetzen.
 4
-Ausführungspläne und andere Pläne, die nach der Bewilligung eines Bauvorhabens eingereicht werden, sind zusätzlich mit der Nummer und dem Datum des Bauentscheides zu bezeichnen.
+Ausführungspläne und andere Pläne, die nach der Bewilligung eines Bauvorhabens eingereicht wer den, sind zusätzlich mit der Nummer und dem Datum des Bauentscheides zu bezeichnen.
 1
 
 § 28
@@ -709,16 +662,9 @@ Fensterachse hinaus einzuzeichnen. Auf Antrag mitwirkender Behörden kann das Ba
 4
 In den Grundrissen des Erdgeschosses (1. Geschoss über Terrain) sind zusätzlich die Schnittbezeichnungen, die geltenden Bau- und Strassenlinien, die Meereshöhe, die Projektkoten (Höhenkoten) an
 Bau- und Strassenlinien und an allen Parzellengrenzen sowie die Umgebungsgestaltung (Wege, Parkplätze, Grünflächen) einzutragen.
-1
-
-9
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
-730.115
-
-Für die Umgebungsgestaltung (Wege, Parkplätze, Grünflächen) kann auch ein separater Plan eingereicht werden.
 5
+Für die Umgebungsgestaltung (Wege, Parkplätze, Grünflächen) kann auch ein separater Plan eingereicht werden.
+1
 
 § 31
 
@@ -728,7 +674,13 @@ Im Einzelfall kann das Bau- und Gastgewerbeinspektorat weitere Unterlagen verlan
 für die Prüfung des Baubegehrens notwendig ist.
 1
 
+9
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
 § 32
+
+730.115
 
 Berechnung der Bruttogeschossfläche (BGF) (§§ 5 ff. BPG)
 
@@ -790,17 +742,17 @@ Umbauten von Einfamilienhäusern.
 1
 2
 
+Bei Umbauten an Objekten, die der StFV unterstehen, kommt der Absatz 5 hiervor nicht zur Anwendung. Abweichungen von der BWK III müssen begründet werden. Ein Nachweis der Gebrauchstauglichkeit ist bei diesen Gebäuden nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261
+betreffend sekundärer Bauteile, Installationen und Einrichtungen, von denen eine Gefährdung für Personen und der Umwelt ausgeht, sind einzuhalten.
+6
+
 10
 
 Bau- und Planungsverordnung: Ausführungsbestimmungen
 
-730.115
-
-Bei Umbauten an Objekten, die der StFV unterstehen, kommt der Absatz 5 hiervor nicht zur Anwendung. Abweichungen von der BWK III müssen begründet werden. Ein Nachweis der Gebrauchstaug lichkeit ist bei diesen Gebäuden nicht gefordert. Die Bestimmungen der Tragwerksnorm SIA 261
-betreffend sekundärer Bauteile, Installationen und Einrichtungen, von denen eine Gefährdung für Personen und der Umwelt ausgeht, sind einzuhalten.
-6
-
 § 37
+
+730.115
 
 Anträge auf Ausnahmebewilligung (§ 80 ff. BPG und § 25 BPV)
 
@@ -811,7 +763,7 @@ Wenn das Bauvorhaben Abweichungen von Bauvorschriften vorsieht, sind die Anträg
 
 Publikation
 
-Das Bau- und Gastgewerbeinspektorat publiziert die Baubegehren im Kantonsblatt und auf der Inter netseite des Bau- und Gastgewerbeinspektorates 24).
+Das Bau- und Gastgewerbeinspektorat publiziert die Baubegehren im Kantonsblatt und auf der Internetseite des Bau- und Gastgewerbeinspektorates 4).
 2
 Massgeblich für die Dauer der Einsprachefrist ist die Publikation im Kantonsblatt.
 1
@@ -862,17 +814,7 @@ Das Hinweisschild enthält den Text der Publikation im Kantonsblatt.
 Das Hinweisschild wird auf der vom Vorhaben betroffenen Parzelle angebracht.
 1
 
-24)
-
-www.bgi.bs.ch
-
-11
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
 § 42
-
-730.115
 
 Modell oder Aussteckung
 
@@ -885,18 +827,28 @@ erstellt wird.
 Akteneinsicht während der Einsprachefrist
 
 Während der Einsprachefrist liegen die Akten beim Bau- und Verkehrsdepartement für Interessierte
-zur Einsichtnahme auf. 25)
+zur Einsichtnahme auf. *
 2
 Während der Einsprachefrist können von allen aufliegenden Unterlagen und Plänen auf dem vom
 Bau- und Verkehrsdepartement bezeichneten Gerät in Selbstbedienung unentgeltlich Kopien in den
-Formaten A4 oder A3 erstellt werden. Kopien in grösseren Formaten sind nicht möglich. 26)
+Formaten A4 oder A3 erstellt werden. Kopien in grösseren Formaten sind nicht möglich. *
 1
+
+4)
+
+www.bgi.bs.ch
+
+11
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
 
 § 44
 
+730.115
+
 Akteneinsicht nach Ablauf der Einsprachefrist
 
-Nach Ablauf der Auflage- resp. Einsprachefrist haben die Verfahrensbeteiligten sowie die Einspre cherinnen und Einsprecher Anspruch auf Akteneinsicht. In die Stellungnahmen der mitwirkenden Behörden ist vor dem Entscheid nur den Verfahrensbeteiligten Einsicht zu geben. Kopien sind wie während der Auflage- resp. Einsprachefrist möglich.
+Nach Ablauf der Auflage- resp. Einsprachefrist haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht. In die Stellungnahmen der mitwirkenden Behörden ist vor dem Entscheid nur den Verfahrensbeteiligten Einsicht zu geben. Kopien sind wie während der Auflage- resp. Einsprachefrist möglich.
 2
 Bis zur Baufreigabe haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher
 Anspruch auf Akteneinsicht in das gesamte Dossier. Vorbehalten bleibt die Einschränkung durch besondere Geheimhaltungsinteressen der Bauherrin oder des Bauherrn. Kopien sind wie während der
@@ -918,7 +870,7 @@ Andere Personen haben anhand eines Gesuches ihr Interesse an der Akteneinsicht d
 
 Akteneinsicht in archivierte Bauakten
 
-Die beim Bau- und Gastgewerbeinspektorat aufbewahrten Baupläne können von den Eigentümerin nen oder Eigentümern der Bauten und ihren Bevollmächtigten, Fassadenpläne auch von bauwilligen
+Die beim Bau- und Gastgewerbeinspektorat aufbewahrten Baupläne können von den Eigentümerinnen oder Eigentümern der Bauten und ihren Bevollmächtigten, Fassadenpläne auch von bauwilligen
 Nachbarinnen oder Nachbarn und ihren Architektinnen oder Architekten ausgeliehen oder eingesehen
 werden.
 2
@@ -938,26 +890,13 @@ Wird bei der Prüfung des Baubegehrens festgestellt, dass aufgrund von Anträgen
 kann das Bau- und Gastgewerbeinspektorat der Projektverfasserin oder dem Projektverfasser in einem
 Zwischenbericht die Mängel bekannt geben. Die entsprechenden gesetzlichen Grundlagen sind von
 den mitwirkenden Behörden anzugeben.
-1
-
-25)
-26)
-
-Fassung vom 4. Januar 2021, in Kraft seit 11. Januar 2021 (KB 06.01.2021)
-Fassung vom 4. Januar 2021, in Kraft seit 11. Januar 2021 (KB 06.01.2021)
-
-12
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
-730.115
-
+2
 Die Projektverfasserin oder der Projektverfasser hat das Baubegehren innerhalb von drei Monaten zu
 ergänzen oder zu überarbeiten. Geht innerhalb dieser Frist keine Stellungnahme ein, entscheidet das
 Bau- und Gastgewerbeinspektorat über das Baubegehren.
 3
 In nachträglichen Baubegehren hat die Projektverfasserin oder der Projektverfasser innerhalb von ei nem Monat das Baubegehren zu ergänzen oder zu überarbeiten.
-2
+1
 
 § 48
 
@@ -969,11 +908,18 @@ Das Bau- und Gastgewerbeinspektorat und die mitwirkenden Behörden können Beans
 präzisierende Anforderungen mit grüner Farbe in den Plänen, Beilagen und Nachweisen des Baubegehrens bezeichnen. Solche Plankorrekturen sind Auflagen des Entscheides gleichgestellt, sie bilden
 Bestandteil des Bauentscheides. Massgebend sind jedoch die Auflagen im Bauentscheid und gehen
 den Plankorrekturen vor.
-3
+1
+
+12
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+730.115
+
 Soll die Festsetzung einer allfälligen Mehrwertabgabe erst nach Erteilung der Baubewilligung erfolgen, so wird ein diesbezüglicher Vorbehalt in den Bauentscheid aufgenommen. Die Zahlung der
 Mehrwertabgabe muss spätestens bis zur Bauvollendung resp. definitiven Nutzungsfreigabe erfolgt
 sein.
-1
+3
 
 § 49
 
@@ -1017,16 +963,10 @@ und Einsprechern zugestellt. Der Versand erfolgt gleichzeitig mit dem Bauentsche
 Sammeleinsprache
 
 Einsprachen, die mehrere Unterschriften aufweisen, gelten als eine Einsprache. Dabei ist eine Person
-zu bezeichnen, an welche die Korrespondenz gerichtet werden soll. Fehlt diese Angabe, wird die Einsprachebeantwortung an die Erstunterzeichnerin oder den Erstunterzeichner zugestellt, welcher beziehungsweise welchem eine Adressenangabe zugeordnet werden kann.
+zu bezeichnen, an welche die Korrespondenz gerichtet werden soll. Fehlt diese Angabe, wird die Ein sprachebeantwortung an die Erstunterzeichnerin oder den Erstunterzeichner zugestellt, welcher beziehungsweise welchem eine Adressenangabe zugeordnet werden kann.
 1
 
-13
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
 § 53
-
-730.115
 
 Wirkung des Bauentscheids
 
@@ -1052,6 +992,12 @@ Sollen Bauten und Anlagen, die nur als Provisorien bewilligt wurden, über die b
 beim Bau- und Gastgewerbeinspektorat ein neues Baubegehren einreichen.
 1
 
+13
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+730.115
+
 3.3. Verfahren der Bauausführung
 § 56
 
@@ -1067,7 +1013,7 @@ Vorzeitiger Baubeginn oder Gebäudeabbruch
 
 Das Bau- und Gastgewerbeinspektorat kann auf schriftliches und begründetes Gesuch hin aus wichtigen Gründen eine vorzeitige bauliche Massnahme oder den Abbruch bewilligen, sofern folgende Voraussetzungen kumulativ erfüllt sind:
 a)
-Einsprachefrist muss abgelaufen sein und gegen das Baubegehren dürfen keine Einspra chen vorliegen;
+Einsprachefrist muss abgelaufen sein und gegen das Baubegehren dürfen keine Einsprachen vorliegen;
 b)
 das Baubegehren darf keinen Ausnahmeantrag beinhalten;
 c)
@@ -1097,13 +1043,7 @@ Das Bau- und Gastgewerbeinspektorat kann jedoch zulassen, dass die Bauarbeiten f
 sofern sich die Änderung nicht auf die begonnenen Arbeiten auswirkt.
 1
 
-14
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
 § 60
-
-730.115
 
 Prüfung durch das Grundbuch- und Vermessungsamt
 
@@ -1127,12 +1067,19 @@ Die verantwortliche Fachperson beauftragt eine Vermessungsfachperson, folgende A
 vorzunehmen:
 a)
 die Baufluchten;
-b)
-den Höhenbezugspunkt, der vom Höhenfixpunktnetz der amtlichen Vermessung abzuleiten ist.
 2
+
+14
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+b)
 
 § 62
 
+730.115
+
+den Höhenbezugspunkt, der vom Höhenfixpunktnetz der amtlichen Vermessung abzuleiten ist.
 Kontrollen des Grundbuch- und Vermessungsamtes
 
 Erfolgt die Absteckung der Baufluchten nicht durch das Grundbuch- und Vermessungsamt, ist dieses
@@ -1152,7 +1099,7 @@ Grundeigentümerinnen und Grundeigentümer.
 
 Vollendung des Rohbaues
 
-Die Vollendung des Rohbaues ist mit dem entsprechenden Formular dem Bau- und Gastgewerbeinspektorat zu melden, sobald das bewilligte Gebäudevolumen errichtet ist.
+Die Vollendung des Rohbaues ist mit dem entsprechenden Formular dem Bau- und Gastgewerbein spektorat zu melden, sobald das bewilligte Gebäudevolumen errichtet ist.
 2
 Wird bereits vor Vollendung des Rohbaues mit dem Innenausbau begonnen und sind die entsprechenden Auflagen bereits erfüllt, ist die Meldung gemäss Abs. 1 hiervor zu diesem Zeitpunkt einzureichen.
 1
@@ -1174,13 +1121,7 @@ Nach Fertigstellung der Bauten und Anlagen erfolgen die Abnahmen durch die zust�
 Das Bau- und Gastgewerbeinspektorat kann jederzeit Teilabnahmen anordnen.
 1
 
-15
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
 § 67
-
-730.115
 
 Freigabe
 
@@ -1201,6 +1142,12 @@ oder der Anlage die definitive Nutzungsfreigabe aus.
 3
 Mit der definitiven Nutzungsfreigabe ist das Baubewilligungsverfahren des betreffenden Baubegehrens abgeschlossen.
 1
+
+15
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+730.115
 
 4. Kapitel: Definition von Begriffen
 
@@ -1236,12 +1183,6 @@ Der örtliche Zusammenhang von Firmen, Betrieben, Dienstleistungen, Veranstaltun
 unmittelbarer Nähe angebracht ist (z.B. Vorgarten, Betriebsareal, Garten).
 1
 
-16
-
-Bau- und Planungsverordnung: Ausführungsbestimmungen
-
-730.115
-
 4.3. Bauweise und Ausstattung: Sicherheit
 § 71
 
@@ -1249,9 +1190,7 @@ Stand der Technik und der Baukunde
 
 Das Bau- und Gastgewerbeinspektorat führt eine Liste der Normen und Richtlinien, die es als dem
 Stand der Technik und der Baukunde entsprechend anerkennt. Diese Liste kann auf der Internetseite
-des Bau- und Gastgewerbeinspektorates 27) eingesehen werden. Sämtliche Bauten und Anlagen sind
-gemäss den vom Bau- und Gastgewerbeinspektorat anerkannten Normen und Richtlinien zu planen,
-auszuführen und zu unterhalten.
+des Bau- und Gastgewerbeinspektorates 5) eingesehen werden. Sämtliche Bauten und Anlagen sind gemäss den vom Bau- und Gastgewerbeinspektorat anerkannten Normen und Richtlinien zu planen, auszuführen und zu unterhalten.
 2
 Soweit Normen fehlen, sind die Bauten und Anlagen fachgerecht zu planen, auszuführen und zu unterhalten. Als fachgerecht gilt dabei, was nach dem jeweiligen Stand der Technik möglich ist und aufgrund ausreichender Erfahrungen oder Untersuchungen als geeignet und wirtschaftlich anerkannt
 wird.
@@ -1266,13 +1205,573 @@ Das Bau- und Gastgewerbeinspektorat ist grundsätzlich für die Erteilung aller 
 Bau- und Planungsgesetz, Bau- und Planungsverordnung, Bebauungsplänen sowie der Parkplatzverordnung zuständig. Vorbehalten bleibt in Einzelfällen die Ausnahmeerteilung durch die Departementsvorsteherin oder den Departementsvorsteher.
 1
 
+5)
+
+www.bgi.bs.ch
+
+16
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+730.115
+
 Schlussbestimmung
 Diese Ausführungsbestimmungen sind zu publizieren; sie treten am 1. Mai 2018 in Kraft und bedürfen
 der Genehmigung durch das Bau- und Verkehrsdepartement. Auf den gleichen Zeitpunkt werden die
 Ausführungsbestimmungen zur Bau- und Planungsverordnung (ABPV) vom 15. Januar 2009 aufgehoben.
 
-27)
-
-www.bgi.bs.ch
-
 17
+
+730.115
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+29.03.2018
+
+01.05.2018
+
+Erlass
+
+Erstfassung
+
+KB 25.04.2018
+
+05.03.2019
+
+01.04.2019
+
+§ 23 Abs. 2
+
+aufgehoben
+
+KB 23.03.2019
+
+05.03.2019
+
+01.04.2019
+
+§ 23 Abs. 4
+
+eingefügt
+
+KB 23.03.2019
+
+05.03.2019
+
+01.04.2019
+
+§ 23 Abs. 5
+
+eingefügt
+
+KB 23.03.2019
+
+16.12.2019
+
+09.01.2020
+
+§ 7 Abs. 1
+
+geändert
+
+KB 04.01.2020
+
+16.12.2019
+
+09.01.2020
+
+§ 7 Abs. 1, lit. j)
+
+geändert
+
+KB 04.01.2020
+
+16.12.2019
+
+09.01.2020
+
+§ 7 Abs. 1, lit. k)
+
+eingefügt
+
+KB 04.01.2020
+
+16.12.2019
+
+09.01.2020
+
+§ 7 Abs. 4
+
+geändert
+
+KB 04.01.2020
+
+16.12.2019
+
+09.01.2020
+
+§ 7 Abs. 6
+
+eingefügt
+
+KB 04.01.2020
+
+16.12.2019
+
+09.01.2020
+
+§ 14 Abs. 1, lit. r)
+
+geändert
+
+KB 04.01.2020
+
+16.12.2019
+
+09.01.2020
+
+§ 14 Abs. 1, lit. s)
+
+eingefügt
+
+KB 04.01.2020
+
+03.04.2020
+
+05.05.2020
+
+§ 21 Abs. 2
+
+geändert
+
+KB 25.04.2020
+
+03.04.2020
+
+05.05.2020
+
+§ 23 Abs. 1
+
+geändert
+
+KB 25.04.2020
+
+03.04.2020
+
+05.05.2020
+
+§ 23 Abs. 3
+
+geändert
+
+KB 25.04.2020
+
+03.04.2020
+
+05.05.2020
+
+§ 24
+
+Titel geändert
+
+KB 25.04.2020
+
+03.04.2020
+
+05.05.2020
+
+§ 24 Abs. 1
+
+geändert
+
+KB 25.04.2020
+
+03.04.2020
+
+05.05.2020
+
+§ 24 Abs. 3
+
+geändert
+
+KB 25.04.2020
+
+22.09.2020
+
+05.10.2020
+
+§ 7 Abs. 1, lit. l)
+
+geändert
+
+KB 30.09.2020
+
+22.09.2020
+
+05.10.2020
+
+§ 7 Abs. 1, lit. m)
+
+geändert
+
+KB 30.09.2020
+
+04.01.2021
+
+11.01.2021
+
+§ 2 Abs. 4
+
+eingefügt
+
+KB 06.01.2021
+
+04.01.2021
+
+11.01.2021
+
+§ 7 Abs. 5
+
+geändert
+
+KB 06.01.2021
+
+04.01.2021
+
+11.01.2021
+
+§ 43 Abs. 1
+
+geändert
+
+KB 06.01.2021
+
+04.01.2021
+
+11.01.2021
+
+§ 43 Abs. 2
+
+geändert
+
+KB 06.01.2021
+
+11.11.2021
+
+22.11.2021
+
+§ 12 Abs. 1, lit. e)
+
+geändert
+
+KB 17.11.2021
+
+11.11.2021
+
+22.11.2021
+
+§ 14 Abs. 1, lit. s)
+
+geändert
+
+KB 17.11.2021
+
+11.11.2021
+
+22.11.2021
+
+§ 14 Abs. 1, lit. t)
+
+eingefügt
+
+KB 17.11.2021
+
+18
+
+730.115
+
+Bau- und Planungsverordnung: Ausführungsbestimmungen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+29.03.2018
+
+01.05.2018
+
+Erstfassung
+
+KB 25.04.2018
+
+§ 2 Abs. 4
+
+04.01.2021
+
+11.01.2021
+
+eingefügt
+
+KB 06.01.2021
+
+§ 7 Abs. 1
+
+16.12.2019
+
+09.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 7 Abs. 1, lit. j)
+
+16.12.2019
+
+09.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 7 Abs. 1, lit. k)
+
+16.12.2019
+
+09.01.2020
+
+eingefügt
+
+KB 04.01.2020
+
+§ 7 Abs. 1, lit. l)
+
+22.09.2020
+
+05.10.2020
+
+geändert
+
+KB 30.09.2020
+
+§ 7 Abs. 1, lit. m)
+
+22.09.2020
+
+05.10.2020
+
+geändert
+
+KB 30.09.2020
+
+§ 7 Abs. 4
+
+16.12.2019
+
+09.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 7 Abs. 5
+
+04.01.2021
+
+11.01.2021
+
+geändert
+
+KB 06.01.2021
+
+§ 7 Abs. 6
+
+16.12.2019
+
+09.01.2020
+
+eingefügt
+
+KB 04.01.2020
+
+§ 12 Abs. 1, lit. e)
+
+11.11.2021
+
+22.11.2021
+
+geändert
+
+KB 17.11.2021
+
+§ 14 Abs. 1, lit. r)
+
+16.12.2019
+
+09.01.2020
+
+geändert
+
+KB 04.01.2020
+
+§ 14 Abs. 1, lit. s)
+
+16.12.2019
+
+09.01.2020
+
+eingefügt
+
+KB 04.01.2020
+
+§ 14 Abs. 1, lit. s)
+
+11.11.2021
+
+22.11.2021
+
+geändert
+
+KB 17.11.2021
+
+§ 14 Abs. 1, lit. t)
+
+11.11.2021
+
+22.11.2021
+
+eingefügt
+
+KB 17.11.2021
+
+§ 21 Abs. 2
+
+03.04.2020
+
+05.05.2020
+
+geändert
+
+KB 25.04.2020
+
+§ 23 Abs. 1
+
+03.04.2020
+
+05.05.2020
+
+geändert
+
+KB 25.04.2020
+
+§ 23 Abs. 2
+
+05.03.2019
+
+01.04.2019
+
+aufgehoben
+
+KB 23.03.2019
+
+§ 23 Abs. 3
+
+03.04.2020
+
+05.05.2020
+
+geändert
+
+KB 25.04.2020
+
+§ 23 Abs. 4
+
+05.03.2019
+
+01.04.2019
+
+eingefügt
+
+KB 23.03.2019
+
+§ 23 Abs. 5
+
+05.03.2019
+
+01.04.2019
+
+eingefügt
+
+KB 23.03.2019
+
+§ 24
+
+03.04.2020
+
+05.05.2020
+
+Titel geändert
+
+KB 25.04.2020
+
+§ 24 Abs. 1
+
+03.04.2020
+
+05.05.2020
+
+geändert
+
+KB 25.04.2020
+
+§ 24 Abs. 3
+
+03.04.2020
+
+05.05.2020
+
+geändert
+
+KB 25.04.2020
+
+§ 43 Abs. 1
+
+04.01.2021
+
+11.01.2021
+
+geändert
+
+KB 06.01.2021
+
+§ 43 Abs. 2
+
+04.01.2021
+
+11.01.2021
+
+geändert
+
+KB 06.01.2021
+
+19
