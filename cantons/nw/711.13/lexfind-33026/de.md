@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-08-23"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.13/versions/576/show_as_json"
+version: "2021-11-22"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.13/versions/908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Bekämpfung der Verbreitung des Coronavirus
 
 (Kantonale Covid-19-Verordnung)
 
-vom 03.11.2020 (Stand 23.08.2021)
+vom 03.11.2020 (Stand 22.11.2021)
 
 Der Regierungsrat von Nidwalden,
 
@@ -37,7 +37,17 @@ beschliesst:
 
 <sup>3</sup> Die Gesundheits- und Sozialdirektion kann gegenüber den Schulen bei Bedarf Weisungen zu den Covid-19-Tests erteilen.
 
-###### § 2a–4 \* …
+###### § 2a \* …
+
+###### § 2b \* Zusätzliche Massnahmen für die Schulen
+
+<sup>1</sup> Auf dem ganzen Areal von Bildungseinrichtungen sowie während des Präsenzunterrichts müssen die Lehrpersonen und das weitere Personal sowie Jugendliche ab der Sekundarstufe I eine Gesichtsmaske tragen.
+
+<sup>2</sup> Ausgenommen sind Situationen, in denen das Tragen einer Maske den Unterricht wesentlich erschwert. Dies gilt insbesondere für Aktivitäten in den Bereichen Sport und Kultur. Die Bildungseinrichtung hat andere Massnahmen zu ergreifen, welche das Risiko zur Übertragung von Covid-19 reduzieren. Insbesondere sind im Musik- und Instrumentalunterricht genügende Abstände einzuhalten.
+
+<sup>3</sup> Im Sportunterricht sind Kontaktsportarten verboten.
+
+###### § 3–4 \* …
 
 ###### § 4a \* Covid-19-Impfungen durch Apothekerinnen und Apotheker
 
@@ -72,6 +82,7 @@ A 2020, 2224
 | 25.06.2021 | 28.06.2021 | § 2 | aufgehoben | A 2021, 1268 |
 | 25.06.2021 | 28.06.2021 | § 2a | aufgehoben | A 2021, 1268 |
 | 20.08.2021 | 23.08.2021 | § 2 | totalrevidiert | A 2021, 1572 |
+| 18.11.2021 | 22.11.2021 | § 2b | eingefügt | A 2021, 2109 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -82,6 +93,7 @@ A 2020, 2224
 | § 2 | 20.08.2021 | 23.08.2021 | totalrevidiert | A 2021, 1572 |
 | § 2a | 15.12.2020 | 01.01.2021 | eingefügt | A 2021, 6 |
 | § 2a | 25.06.2021 | 28.06.2021 | aufgehoben | A 2021, 1268 |
+| § 2b | 18.11.2021 | 22.11.2021 | eingefügt | A 2021, 2109 |
 | § 3 | 23.02.2021 | 01.03.2021 | aufgehoben | A 2021, 394 |
 | § 3 Abs. 2 | 07.12.2020 | 10.12.2020 | geändert | A 2020, 2404 |
 | § 4 | 27.04.2021 | 29.04.2021 | aufgehoben | A 2021, 825 |
