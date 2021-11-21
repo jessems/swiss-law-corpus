@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2021-01-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/5152/show_as_json"
+version: "2021-11-22"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/5370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 11. Januar 2021)
+Vom 29. März 2018 (Stand 22. November 2021)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -164,7 +164,7 @@ beschliesst:
 - b) Veränderungen des Baukubus durch vereinzelte Vordächer und kleine technische Dachaufbauten;
 - c) Veränderung oder Erstellung von Fenstern und Türen in der Fassade in den mit Ziffern bezeichneten Zonen und in der Zone für Nutzungen im öffentlichen Interesse;
 - d) Aussenwärmedämmungen von Fassaden;
-- e) freistehende Reklame bis zu 1 m² und aussen an Gebäuden angebrachte Reklame bis zu 12 m²;
+- e) \* freistehende Reklame bis zu 1 m², aussen an Gebäuden angebrachte Reklame und aussen an Schaufenstern angebrachte Reklamefolierungen bis zu 12 m²;
 - f) offene, nicht gewerbliche Schwimmbecken;
 - g) Einfriedungen gemäss § 7 BPV über 1,20 m Höhe;
 - h) Velounterstände und Kleinbauten in Vorgärten und innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale, soweit sie nicht gemäss § 14 dieser Bestimmungen bewilligungsfrei erstellt werden können;
@@ -202,7 +202,8 @@ beschliesst:
 - p) gemäss den Vorschriften von § 55 BPG in Vorgärten erstellte Velounterstände mit einer maximalen Grundfläche von 10 m² und einer maximalen Höhe von 2 m, soweit sie nicht mehr als ein Drittel der Fläche des Vorgartens bedecken und die betroffene Liegenschaft sich weder in der Stadt- oder Dorfbild-Schutzzone befindet noch im Denkmalverzeichnis aufgeführt ist;
 - q) Velounterstände mit einer maximalen Grundfläche von 10 m² und einer maximalen Höhe von 2 m innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale, soweit die betroffene Liegenschaft sich weder in der Stadt- oder Dorfbild-Schutzzone befindet noch im Denkmalverzeichnis aufgeführt ist;
 - r) \* Bagatelländerungen und Lageänderungen von Sendeantennen innerhalb des Toleranzbereiches gemäss der Vollzugshilfe des Bau- und Gastgewerbeinspektorates;
-- s) \* innen aufgestellte Wärmepumpen.
+- s) \* innen aufgestellte Wärmepumpen;
+- t) \* innen an Schaufenstern angebrachte Reklamefolierungen.
 
 ## 3. Kapitel: Allgemeine Vorschriften
 
@@ -670,6 +671,9 @@ KB 25.04.2018
 | 04.01.2021 | 11.01.2021 | § 7 Abs. 5 | geändert | KB 06.01.2021 |
 | 04.01.2021 | 11.01.2021 | § 43 Abs. 1 | geändert | KB 06.01.2021 |
 | 04.01.2021 | 11.01.2021 | § 43 Abs. 2 | geändert | KB 06.01.2021 |
+| 11.11.2021 | 22.11.2021 | § 12 Abs. 1, lit. e) | geändert | KB 17.11.2021 |
+| 11.11.2021 | 22.11.2021 | § 14 Abs. 1, lit. s) | geändert | KB 17.11.2021 |
+| 11.11.2021 | 22.11.2021 | § 14 Abs. 1, lit. t) | eingefügt | KB 17.11.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -685,8 +689,11 @@ KB 25.04.2018
 | § 7 Abs. 4 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 5 | 04.01.2021 | 11.01.2021 | geändert | KB 06.01.2021 |
 | § 7 Abs. 6 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 12 Abs. 1, lit. e) | 11.11.2021 | 22.11.2021 | geändert | KB 17.11.2021 |
 | § 14 Abs. 1, lit. r) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 14 Abs. 1, lit. s) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 14 Abs. 1, lit. s) | 11.11.2021 | 22.11.2021 | geändert | KB 17.11.2021 |
+| § 14 Abs. 1, lit. t) | 11.11.2021 | 22.11.2021 | eingefügt | KB 17.11.2021 |
 | § 21 Abs. 2 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 23 Abs. 1 | 03.04.2020 | 05.05.2020 | geändert | KB 25.04.2020 |
 | § 23 Abs. 2 | 05.03.2019 | 01.04.2019 | aufgehoben | KB 23.03.2019 |
