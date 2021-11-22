@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordinanza del 27 maggio 2020 sull'esecuzione della legislazione sulle derrate alimentari (OELDerr)"
 short: "OELDerr"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20210801-it-xml-1.xml"
+version: "2021-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20211123/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20211123-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’esecuzione della legislazione sulle derrate alimentari
 
 (OELDerr)
 
-del 27 maggio 2020 (Stato 1° agosto 2021)
+del 27 maggio 2020 (Stato 23 novembre 2021) (Stato 23 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1641,7 +1641,7 @@ Allegato 9
 [^44]: RS 817.02
 [^45]: [RU 2017 359, 2018 1251]
 [^46]: Le mod. possono essere consultate alla RU 2020 2465.
-[^47]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni Paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2021/608, GU L 129 del 15.4.2021, pag. 119
+[^47]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni Paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2021/1900, GU L 387 del 3.11.2021, pag. 78.
 [^48]: Cfr. la nota a piè di pagina relativa all’allegato II.
 [^49]: RS 817.02
 [^50]: Regolamento (CE) n. 1882/2006 della Commissione, del 19 dicembre 2006, che stabilisce metodi di campionamento ed analisi per il controllo ufficiale del tenore di nitrati in alcuni prodotti alimentari, GU L 364 del 20.12.2006, pag. 25.
