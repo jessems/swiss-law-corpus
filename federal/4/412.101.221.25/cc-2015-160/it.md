@@ -4,8 +4,8 @@ sr: "412.101.221.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/160"
 title: "Ordinanza della SEFRI del 10 febbraio 2015 sulla formazione professionale di base Operatrice/Operatore in orologeria con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2015-160-20210201-it-xml-1.xml"
+version: "2021-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20211123/it/xml/fedlex-data-admin-ch-eli-cc-2015-160-20211123-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Operatrice/Operatore in orologeria<br>con certificato federale di formazione pratica (CFP)
 
-del 10 febbraio 2015 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
+del 10 febbraio 2015 (Stato 23 novembre 2021)
 
 | 49208 | Operatrice/Operatore in orologeria CFP Uhrenarbeiterin EBA/Uhrenarbeiter EBA Opératrice en horlogerie AFP/opérateur en horlogerie AFP |
 |---|---|
@@ -82,7 +82,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
   assemblaggio di componenti:
   - 1. assemblare componenti di movimenti semplici meccanici, automatici e a calendario,
   - 2. eseguire misurazioni e controlli funzionali ed estetici,
-  - 3.[^10] assemblare componenti di movimenti,,
+  - 3.[^10] assemblare componenti di movimenti,
   - 4. realizzare operazioni di posa e incassatura,
   - 5. eseguire la regolazione tradizionale,
   - 6. eseguire la regolazione e la rifinitura industriale,
@@ -98,7 +98,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
   - 2. applicare le misure della sicurezza sul lavoro,
   - 3. applicare le misure per il rispetto dell’ambiente.
 
-<sup>2</sup> Le persone in formazione devono imperativamente acquisire le competenze operative di cui al capoverso 1 lettere a, b numeri 1–2 nonché d.[^12]
+<sup>2</sup> Le persone in formazione devono imperativamente acquisire le competenze operative di cui al capoverso 1 lettere a, b numeri 1–2 nonché c, d.[^12]
 
 <sup>3</sup>
 
@@ -137,13 +137,13 @@ La formazione professionale pratica in azienda comprende in media 4 giorni alla 
 | a. Conoscenze professionali | [tab] | [tab] | [tab] |
 | – Realizzazione di strumenti e attrezzi <br>per lavori di orologeria | [tab]60 | [tab]60 | [tab]120 |
 | – Assemblaggio di componenti | [tab]120 | [tab]100 | [tab]220 |
-| *–**compreso l’insegnamento specifico per l’orientamento* | [tab]*(20)* | [tab]*(20)* | [tab] |
-| *–*compresa l’applicazione delle norme relative alla <br>sicurezza sul lavoro e alla protezione della salute <br>*e dell’ambiente* | [tab]*(20)* | [tab] | [tab] |
+| *–* *compreso l’insegnamento specifico per l’orientamento* | [tab]*(20)* | [tab]*(20)* | [tab] |
+| *–* *compresa l’applicazione delle norme relative alla**<br>**sicurezza sul lavoro e alla protezione della salute**<br>**e dell’ambiente* | [tab]*(20)* | [tab] | [tab] |
 | – Rispetto degli standard di produzione | [tab]20 | [tab]40 | [tab]60 |
 | Totale conoscenze professionali | 200 | 200 | 400 |
 | b. Cultura generale | [tab]120 | [tab]120 | [tab]240 |
 | c. Educazione fisica | [tab]40 | [tab]40 | [tab]80 |
-| Totale delle lezioni | 360 | 360 | 720. **[^15]** |
+| Totale delle lezioni | 360 | 360 | 720. [^15] |
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
@@ -507,7 +507,7 @@ Essa svolge in particolare i seguenti compiti:
 [^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
 [^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
 [^11]: Introdotto dal n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
-[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34). Correzione del 23 nov. 2021 (RU 2021 731).
 [^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
 [^14]: Nuovo testo giusta il n. II 93 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 22 dic. 2020, in vigore dal 1° feb. 2021 (RU 2021 34).
