@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211116/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211116-fr-xml-1.xml"
+version: "2021-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211123/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211123-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 16 novembre 2021)
+du 4 juin 2021 (Etat le 23 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -603,7 +603,7 @@ Annexe 3
 - 1.2
   Durée de validité:
   - a. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 1: 365 jours à compter de la date du résultat du test visé au ch. 1.1, let. a;
-  - b. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 3: 90 jours à compter de la date de l’analyse visée au ch. 1.1, let. b.
+  - b. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 3: 90 jours à compter de la date du prélèvement de l’échantillon visé au ch. 1.1, let. b.
 
 ## 2 Indications concernant la maladie dont la personne a guéri <br>et la date de la guérison
 
@@ -667,18 +667,24 @@ Annexe 5
   - – Albanie
   - – Andorre
   - – Arménie
+  - – Géorgie
   - – Îles Féroé
   - – Israël
   - – Macédoine du Nord
   - – Maroc
+  - – Moldova
   - – Monaco
   - – Panama
   - – Royaume-Uni
   - – Saint-Marin
   - – Saint-Siège
+  - – Serbie
   - – Turquie
   - – Ukraine
-- 2.2 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
+- 2.2
+  Sont reconnus les certificats de vaccination ou de test qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par l’un des États suivants:
+  - – Nouvelle-Zélande
+- 2.3 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
 
 [^1]: RS 818.102
 [^2]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).

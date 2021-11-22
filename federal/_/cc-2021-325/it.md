@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211116/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211116-it-xml-1.xml"
+version: "2021-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211123/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211123-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 16 novembre 2021)
+del 4 giugno 2021 (Stato 23 novembre 2021) (Stato 23 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -603,7 +603,7 @@ Allegato 3
 - 1.2
   Durata di validità:
   - a. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1: 365 giorni calcolati dal giorno del risultato del test di cui al numero 1.1 lettera a;
-  - b. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3: 90 giorni calcolati dal giorno dell’analisi di cui al numero 1.1 lettera b.
+  - b. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3: 90 giorni calcolati dal giorno del prelievo del campione di cui al numero 1.1 lettera b.
 
 ## 2 Informazioni sulla malattia contratta e sul momento della guarigione
 
@@ -667,18 +667,24 @@ Allegato 5
   - – Albania
   - – Andorra
   - – Armenia
+  - – Georgia
   - – Isole Färöer
   - – Israele
   - – Macedonia del Nord
   - – Marocco
+  - – Moldova
   - – Monaco
   - – Panama
   - – Regno Unito
   - – San Marino
   - – Santa Sede (Città del Vaticano)
+  - – Serbia
   - – Turchia
   - – Ucraina
-- 2.2 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
+- 2.2
+  Sono riconosciuti i certificati di vaccinazione e di test che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi in uno dei seguenti Paesi:
+  - – Nuova Zelanda
+- 2.3 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
 
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
