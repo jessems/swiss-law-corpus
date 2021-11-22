@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211116/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211116-de-xml-1.xml"
+version: "2021-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211123/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211123-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 16. November 2021)
+vom 4. Juni 2021 (Stand am 23. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -601,7 +601,7 @@ Anhang 3
 - 1.2
   Gültigkeitsdauer:
   - a. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 1: 365 Tage, berechnet ab dem Tag des Testergebnisses nach Ziffer 1.1 Buchstabe a;
-  - b. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 3: 90 Tage, berechnet ab dem Tag der Analyse nach Ziffer 1.1 Buchstabe b.
+  - b. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 3: 90 Tage, berechnet ab dem Tag der Probeentnahme nach Ziffer 1.1 Buchstabe b.
 
 ## 2 Angaben zur durchgemachten Krankheit und zum Zeitpunkt der Genesung
 
@@ -667,17 +667,23 @@ Anhang 5
   - – Andorra
   - – Armenien
   - – Färöer-Inseln
+  - – Georgien
   - – Heiliger Stuhl
   - – Israel
   - – Marokko
+  - – Moldova
   - – Monaco
   - – Nordmazedonien
   - – Panama
   - – San Marino
+  - – Serbien
   - – Türkei
   - – Ukraine
   - – Vereinigtes Königreich
-- 2.2 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
+- 2.2
+  Anerkannt sind die Impf- und Testzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von einem der folgenden Länder ausgestellt wurden:
+  - – Neuseeland
+- 2.3 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
 
 [^1]: SR 818.102
 [^2]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 592).
