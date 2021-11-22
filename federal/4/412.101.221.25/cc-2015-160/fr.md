@@ -4,16 +4,16 @@ sr: "412.101.221.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/160"
 title: "Ordonnance du SEFRI du 10 février 2015 sur la formation professionnelle initiale d'opératrice en horlogerie/opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-160-20210201-fr-xml-1.xml"
+version: "2021-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/160/20211123/fr/xml/fedlex-data-admin-ch-eli-cc-2015-160-20211123-fr-xml-5.xml"
 format: "akn"
 ---
 
 412.101.221.25
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’opératrice en horlogerie / opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’opératrice en horlogerie / opérateur en horlogerie avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 10 février 2015 (Etat le 1<sup>er</sup> février 2021)
+du 10 février 2015 (État le 23 novembre 2021)
 
 | 49208 | Opératrice en horlogerie AFP / opérateur en horlogerie AFP Uhrenarbeiterin EBA / Uhrenarbeiter EBA Operatrice in orologeria CFP / operatore in orologeria CFP |
 |---|---|
@@ -22,7 +22,7 @@ Le Secrétariat d’État à la formation, à la recherche et à l’innovation 
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:*[^5]*
+arrête:[^5]
 
 # Section 1 Objet, domaines spécifiques, durée et forme
 
@@ -98,7 +98,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 2. appliquer les mesures de sécurité au travail,
   - 3. appliquer les mesures de protection de l’environnement.
 
-<sup>2</sup> Les personnes en formation doivent obligatoirement acquérir les compétences opérationnelles dans les domaines de compétences opérationnelles visées à l’al. 1, let. a, b, ch. 1 et 2, et d.[^12]
+<sup>2</sup> Les personnes en formation doivent obligatoirement acquérir les compétences opérationnelles dans les domaines de compétences opérationnelles visées à l’al. 1, let. a, b, ch. 1 et 2, c et d.[^12]
 
 <sup>3</sup>
 
@@ -143,7 +143,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | Total | 200 | 200 | 400 |
 | b. Culture générale | [tab]120 | [tab]120 | [tab]240 |
 | c. Sport | [tab]40 | [tab]40 | [tab]80 |
-| Total des périodes d’enseignement | 360 | 360 | 720**[^15]** |
+| Total des périodes d’enseignement | 360 | 360 | 720[^15] |
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
@@ -508,7 +508,7 @@ Elle est notamment chargée des tâches suivantes:
 [^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^10]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
-[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34). Erratum du 23 nov. 2021 (RO 2021 731).
 [^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
 [^14]: Nouvelle teneur selon le ch. II 93 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 34).
