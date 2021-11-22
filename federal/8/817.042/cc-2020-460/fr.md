@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordonnance du 27 mai 2020 sur l'exécution de la législation sur les denrées alimentaires (OELDAl)"
 short: "OELDAl"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20210801-fr-xml-1.xml"
+version: "2021-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20211123/fr/xml/fedlex-data-admin-ch-eli-cc-2020-460-20211123-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution de la législation sur les denrées alimentaire
 
 (OELDAl)
 
-du 27 mai 2020 (Etat le 1<sup>er</sup> août 2021)
+du 27 mai 2020 (Etat le 23 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -49,7 +49,7 @@ Elle ne s’applique pas si les actes législatifs suivants ou des dispositions 
 - c. ordonnance du 23 novembre 2005 sur la production primaire[^4];
 - d. ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public[^5];
 - e. ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^6];
-- f. ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les Etats membres de l’UE, l’Islande et la Norvège[^7].
+- f. ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande et la Norvège[^7].
 
 ###### Art. 2 Définitions
 
@@ -367,7 +367,7 @@ L’AFD communique à l’OSAV, à sa demande, les informations de taxation doua
 
 <sup>2</sup> Le contrôle de marchandises doit avoir lieu sur un site pourvu des équipements de contrôle adéquats et qui permette de procéder dûment aux contrôles physiques, de prélever un nombre d’échantillons adapté à la gestion des risques et de manipuler les denrées alimentaires dans des conditions d’hygiène irréprochables.
 
-###### Art. 28 Echantillonnage
+###### Art. 28 Échantillonnage
 
 <sup>1</sup> L’AFD peut prélever des échantillons.
 
@@ -559,7 +559,7 @@ Les cantons gèrent ou mandatent comme laboratoire officiel un laboratoire qui:
 - a. possède l’expertise, l’équipement et les infrastructures nécessaires pour effectuer les analyses, les essais ou les diagnostics portant sur les échantillons;
 - b. dispose d’un personnel dûment qualifié, formé et expérimenté en nombre suffisant;
 - c. garantit que les tâches qui lui sont confiées au titre de laboratoire officiel sont effectuées en toute impartialité et en l’absence de tout conflit d’intérêts en ce qui concerne l’exercice de ses tâches en qualité de laboratoire officiel;
-- d. peut rendre dans les délais impartis les résultats des analyses, des essais ou des diagnostics portant sur les échantillons prélevés lors de contrôles officiels et d’autres activités officielles; et
+- d. peut rendre dans les délais impartis les résultats des analyses, des essais ou des diagnostics portant sur les échantillons prélevés lors de contrôles officiels et d’autres activités officielles, et
 - e. exerce son activité conformément à la norme SN EN ISO/CEI 17025:2018 «Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais»[^26] et est accrédité conformément à cette norme par le Service d’accréditation suisse.
 
 <sup>2</sup> La portée de l’accréditation d’un laboratoire officiel visée à l’al. 1, let. e , doit inclure les méthodes d’analyse, d’essai ou de diagnostic en laboratoire que doit employer le laboratoire pour les analyses, les essais ou les diagnostics lorsqu’il exerce son activité de laboratoire officiel. Elle peut comprendre une ou plusieurs méthodes d’analyse, d’essai ou de diagnostic en laboratoire, ou des groupes de méthodes.
@@ -1610,7 +1610,7 @@ Annexe 9
 [^13]: RS 631.0
 [^14]: RS 817.032
 [^15]: RS 172.021
-[^16]: RS 817.042
+[^16]: RS 817.032
 [^17]: RS 817.02
 [^18]: RS 817.02
 [^19]: Hazard Analysis and Critical Control Points: analyse des risques et points de contrôle critiques
@@ -1628,7 +1628,7 @@ Annexe 9
 [^31]: RS 817.02
 [^32]: RS 916.402
 [^33]: RS 172.010.1
-[^34]: www.fao.org/fao-who-codexalimentarius > Textes du Codex > Code d’usages > Recherche: CXC 1-1969 > CAC/RCP1-1969, Principes généraux d’hygiène alimentaire, modifiés en dernier lieu en 2003
+[^34]: www.fao.org/fao-who-codexalimentariusError! Hyperlink reference not valid. > Textes du Codex > Code d’usages > Recherche: CXC 1-1969 > CAC/RCP1-1969, Principes généraux d’hygiène alimentaire, modifiés en dernier lieu en 2003
 [^35]: Erratum du 14 juil. 2020, ne concerne que le texte italien (RO 2020 2907).
 [^36]: RS 811.11
 [^37]: RS 414.20
@@ -1641,7 +1641,7 @@ Annexe 9
 [^44]: RS 817.02
 [^45]: [RO 2017 359, 2018 1251]
 [^46]: Les mod. peuvent être consultées au RO 2020 2465.
-[^47]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2021/608, JO L 129 du 15.4.2021, p. 119.
+[^47]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) no 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) no 669/2009, (UE) no 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1900, JO L 387 du 3.11.2021, p. 78.
 [^48]: Cf. note de bas de page relative à l’annexe 2.
 [^49]: RS 817.02
 [^50]: Règlement (CE) n° 1882/2006 de la Commission du 19 décembre 2006 portant fixation des méthodes de prélèvement et d’analyse d’échantillons utilisées pour le contrôle officiel des teneurs en nitrates de certaines denrées alimentaires, JO L 364 du 20.12.2006, p. 25
