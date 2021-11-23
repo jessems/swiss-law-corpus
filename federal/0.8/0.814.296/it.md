@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convenzione internazionale del 2004 del 13 febbraio 2004 per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi (con all.)"
 lang: "it"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20201006/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20201006-it-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20211124/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20211124-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 
 Entrata in vigore per la Svizzera l’8 settembre 2017
 
-(Stato 6 ottobre 2020)
+(Stato 24 novembre 2021)
 
 Le Parti alla presente Convenzione,
 
@@ -956,7 +956,7 @@ Numeri o lettere di identificazione:
 |  | Firma del comandante: |
 |---|---|
 
-Campo d’applicazione il 6 ottobre 2020
+Campo d’applicazione il 24 novembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -975,11 +975,13 @@ Campo d’applicazione il 6 ottobre 2020
 | Canada | 8 aprile | 2010 A | 8 settembre | 2017 |
 | Cina |  |  |  |  |
 | Hong Kong | 13 maggio | 2020 | 13 agosto | 2020 |
+| Macao | 22 gennaio | 2019 | 22 gennaio | 2019 |
 | Cipro | 8 agosto | 2018 A | 8 novembre | 2018 |
 | Congo (Kinshasa) | 19 maggio | 2014 A | 8 settembre | 2017 |
 | Corea (Sud) | 10 dicembre | 2009 A | 8 settembre | 2017 |
 | Croazia* | 29 giugno | 2010 A | 8 settembre | 2017 |
 | Danimarca* <sup>a</sup> | 11 settembre | 2012 | 8 settembre | 2017 |
+| Groenlandia | 16 dicembre | 2020 | 16 dicembre | 2020 |
 | Isole Faeröer | 28 agosto | 2015 | 8 settembre | 2017 |
 | Egitto | 11 maggio | 2007 A | 8 settembre | 2017 |
 | Emirati Arabi Uniti | 6 giugno | 2017 A | 8 settembre | 2017 |
@@ -1001,6 +1003,7 @@ Campo d’applicazione il 6 ottobre 2020
 | Honduras | 10 luglio | 2017 A | 10 ottobre | 2017 |
 | Indonesia | 24 novembre | 2015 | 8 settembre | 2017 |
 | Iran* | 6 aprile | 2011 A | 8 settembre | 2017 |
+| Iraq | 30 settembre | 2021 A | 30 dicembre | 2021 |
 | Isole Cook | 2 febbraio | 2010 | 8 settembre | 2017 |
 | Isole Marshall | 26 novembre | 2009 A | 8 settembre | 2017 |
 | Kenya | 14 gennaio | 2008 | 8 settembre | 2017 |
@@ -1028,11 +1031,14 @@ Campo d’applicazione il 6 ottobre 2020
 | Palau | 28 settembre | 2011 A | 8 settembre | 2017 |
 | Panama* | 19 ottobre | 2016 A | 8 settembre | 2017 |
 | Perù | 10 giugno | 2016 A | 8 settembre | 2017 |
+| Polonia | 26 agosto | 2020 A | 26 novembre | 2020 |
 | Portogallo | 19 ottobre | 2017 A | 19 gennaio | 2018 |
 | Qatar | 8 febbraio | 2018 A | 8 maggio | 2018 |
 | Russia | 24 maggio | 2012 A | 8 settembre | 2017 |
+| Repubblica Dominicana | 12 ottobre | 2021 A | 12 gennaio | 2022 |
 | Saint Kitts e Nevis | 30 agosto | 2005 A | 8 settembre | 2017 |
 | Saint Lucia | 26 maggio | 2016 | 8 settembre | 2017 |
+| Saint Vincent e Grenadine | 2 luglio | 2020 A | 2 ottobre | 2020 |
 | Seicelle | 27 novembre | 2017 A | 27 febbraio | 2018 |
 | Serbia | 26 luglio | 2018 A | 26 ottobre | 2018 |
 | Sierra Leone | 21 novembre | 2007 A | 8 settembre | 2017 |
