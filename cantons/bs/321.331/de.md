@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206784/de"
+version: "2021-11-24"
+source: "https://www.lexfind.ch/tolv/210546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ Covid-19 zusätzliche Massnahmen: Verordnung
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 3. November 2020 (Stand 1. Mai 2021)
+Vom 22. November 2021 (Stand 24. November 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
-des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 8 der Verordnung über
+des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 23 der Verordnung über
 Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung
-besondere Lage) vom 19. Juni 2020 2), Art. 102 Abs. 2 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV) vom 29. April 2015 3) und §§ 50 sowie
+besondere Lage) vom 23. Juni 2021 2), Art. 102 Abs. 2 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV) vom 29. April 2015 3) und §§ 50 sowie
 51 des Gesundheitsgesetzes (GesG) vom 21. September 2011 4), unter Verweis auf seine Erläuterungen
 Nr. P200998,
 beschliesst:
@@ -34,102 +34,90 @@ Diese Verordnung ordnet zusätzliche Massnahmen des Kantons Basel-Stadt gegenüb
 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 1
 
-§ 2 5)
+§ 2
 
-Erhebung von Kontaktdaten
+Maskenpflicht in Schulen und Tagesstrukturen
 
-§ 3 6)
-
-Schliessung von Restaurationsbetrieben
-
-§ 3a 7)
-
-Einrichtungen im Sportbereich
-
-§ 3b 8)
-
-Schliessung von weiteren Einrichtungen und Betrieben
-
-§ 3c 9)
-
-Veranstaltungen
-
-§ 3d 10)
-
-Zusätzliche Massnahmen
-
-Der Kantonsarzt kann zur Verhinderung einer Verbreitung übertragbarer Krankheiten in der Bevölkerung eine örtlich und zeitlich begrenzte allgemeine Maskentragpflicht und/oder ein Konsumationsverbot auf öffentlichem Grund erlassen. 11)
+In den Innenräumen von Schulen der Primar- und Sekundarstufe sowie von Tagesstrukturangeboten
+gilt für alle Personen eine Maskenpflicht.
+2
+Keine Maskenpflicht gilt:
+a)
+für Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie
+besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
+b)
+für Personen, die nachweisen, dass sie über ein gültiges Covid-19-Zertifikat für Geimpfte
+oder Genesene verfügen;
+c)
+für Personen, die nachweisen, dass sie aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum
+Schutz vor Ansteckung zu treffen sind;
+d)
+in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, wenn
+1.
+der Mindestabstand gegenüber den Schülerinnen und Schülern oder anderen Erwachsenen eingehalten wird oder
+2.
+der Schutz durch andere Schutzmassnahmen gewährleistet wird.
 1
+
+Der Nachweis nach Abs. 2 lit. b und c wird gegenüber der Schulleitung oder einer von dieser bezeichneten Stelle erbracht.
+3
 
 1)
 2)
 3)
 4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
 
 SR 818.101
 SR 818.101.26
 SR 818.101.1
 SG 300.100
-Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 31.03.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 31.03.2021)
-Aufgehoben am 27. April 2021, in Kraft seit 1. Mai 2021 (KB 05.05.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 31.03.2021)
-Aufgehoben am 15. Dezember 2020, in Kraft seit 21. Dezember 2020 (KB 19.12.2020)
-Eingefügt am 14. April 2021, in Kraft seit 19. April 2021 (KB 17.04.2021) und befristet bis 31. August 2021 (RRB vom 25.05.2021,
-KB 29.05.2021)
-Eingefügt am 14. April 2021, in Kraft seit 19. April 2021 (KB 17.04.2021) und befristet bis 31. August 2021 (RRB vom 25.05.2021,
-KB 29.05.2021)
 
 1
 
 Covid-19 zusätzliche Massnahmen: Verordnung
 
-§ 4
+§ 3
 
 321.331
 
-Maskenpflicht in Bildungseinrichtungen
+Zertifikats- und Maskenpflicht in Spitälern, Alters- und Pflegeheimen sowie Institutionen der Behindertenhilfe
 
-Auf Arealen und in Innenräumen von Bildungseinrichtungen sowie von Einrichtungen der Tagesstrukturen gilt für alle Personen eine Maskentragpflicht.
+Auf dem Areal und in Innenräumen von Spitälern, Alters- und Pflegeheimen sowie Institutionen der
+Behindertenhilfe wird bei Besuchenden ab 16 Jahren der Zugang auf Personen mit einem Zertifikat
+gemäss Art. 3 Covid-19-Verordnung besondere Lage oder einer vergleichbaren Bescheinigung beschränkt.
 2
-Davon ausgenommen sind:
-a) 12)
-Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
-13)
+Die Institutionen gemäss Abs. 1 können für besondere Fälle (z.B. bei Geburten, Besuch bei Sterbenden sowie im Bereich der Behindertenhilfe) Ausnahmen vorsehen.
+3
+Auf dem Areal und in Innenräumen dieser Institutionen müssen alle Besuchenden eine Gesichtsmas ke tragen.
+4
+Von der Maskenpflicht gemäss Abs. 3 ausgenommen sind:
+a)
+Kinder bis zum Alter von 12 Jahren;
 b)
-Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere aus
-medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 1
 
-3
+§ 4
 
-Weitere Ausnahmen können im kantonalen Schutzkonzept für die Volksschulen geregelt werden. 14)
+Regelung für Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der
+Behindertenhilfe sowie der Spitex
 
-§ 5 15)
+Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der Behindertenhilfe sowie der
+Spitex mit direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern müssen den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind sowie eine Gesichtsmaske tragen.
+2
+Die Institutionen können unter Beachtung der notwendigen Schutzmassnahmen Ausnahmen vorsehen.
+1
+
+§ 5
 
 Strafbestimmung
 
+Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Art. 83 Abs. 1 Bst. j des
+Epidemiengesetzes mit Busse bestraft.
+1
+
 Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie tritt am 4. November 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
-der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. § 4 gilt befristet bis zum 17. Januar 2021 16).
-
-12)
-13)
-14)
-15)
-16)
-
-Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
-Fassung vom 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
-Eingefügt am 24. Februar 2021, in Kraft seit 1. März 2021 (KB 27.02.2021)
-Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 31.03.2021)
-Die Befristung von § 4 wird neu bis 3. Juli 2021 festgelegt. (RRB vom 25.05.2021, KB 29.05.2021)
+Diese Verordnung ist zu publizieren; sie tritt am 24. November 2021 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
+der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 3. November 2020 aufgehoben. §§ 2 - 4 gelten befristet bis zum 31. Januar 2022.
 
 2
