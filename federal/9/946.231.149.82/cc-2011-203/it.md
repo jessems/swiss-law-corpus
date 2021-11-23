@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2021-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20210813/it/xml/fedlex-data-admin-ch-eli-cc-2011-203-20210813-it-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20211124/it/xml/fedlex-data-admin-ch-eli-cc-2011-203-20211124-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Libia
 
-del 30 marzo 2011 (Stato 13 agosto 2021) (Stato 13 agosto 2021)
+del 30 marzo 2011 (Stato 24 novembre 2021) (Stato 24 novembre 2021)
 
 Il Consiglio federale svizzero,
 
