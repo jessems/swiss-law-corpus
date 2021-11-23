@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convention internationale de 2001 du 23 mars 2001 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures de soute (avec annexe)"
 lang: "fr"
-version: "2020-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20200923/fr/xml/fedlex-data-admin-ch-eli-cc-2013-888-20200923-fr-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20211124/fr/xml/fedlex-data-admin-ch-eli-cc-2013-888-20211124-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(Etat le 23 septembre 2020)
+(Etat le 24 novembre 2021)
 
 Les États parties à la présente Convention,
 
@@ -340,7 +340,7 @@ Notes explicatives:
 
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou des garants)», il convient d’indiquer l’adresse de l’établissement principal de l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
 
-Champ d’application le 23 septembre 2020
+Champ d’application le 24 novembre 2021
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -372,6 +372,7 @@ Champ d’application le 23 septembre 2020
 | Îles Féroé | 9 janvier | 2019 | 9 janvier | 2019 |
 | Djibouti | 12 octobre | 2015 A | 12 janvier | 2016 |
 | Égypte<sup>*</sup> | 15 février | 2010 A | 15 mai | 2010 |
+| Émirats arabes unis | 23 mars | 2021 | 23 juin | 2021 |
 | Espagne<sup>*</sup> | 10 décembre | 2003 | 21 novembre | 2008 |
 | Estonie<sup>*</sup> | 5 octobre | 2006 A | 21 novembre | 2008 |
 | Éthiopie | 17 février | 2009 A | 17 mai | 2009 |
@@ -386,11 +387,13 @@ Champ d’application le 23 septembre 2020
 | Hongrie | 30 janvier | 2008 A | 21 novembre | 2008 |
 | Îles Cook | 21 août | 2008 A | 21 novembre | 2008 |
 | Îles Marshall | 9 mai | 2008 A | 21 novembre | 2008 |
+| Îles Salomon | 15 octobre | 2020 A | 15 janvier | 2021 |
 | Indonésie | 11 septembre | 2014 A | 11 décembre | 2014 |
 | Iran | 21 novembre | 2011 A | 21 février | 2012 |
 | Irlande<sup>*</sup> | 23 décembre | 2008 A | 23 mars | 2009 |
 | Italie | 18 novembre | 2010 | 18 février | 2011 |
 | Jamaïque | 2 mai | 2003 A | 21 novembre | 2008 |
+| Japon | 1<sup>er</sup> juillet | 2020 A | 1<sup>er</sup> octobre | 2020 |
 | Jordanie | 24 mars | 2010 A | 24 juin | 2010 |
 | Kenya | 7 juillet | 2015 A | 7 octobre | 2015 |
 | Kiribati | 29 juillet | 2009 A | 29 octobre | 2009 |
@@ -418,6 +421,7 @@ Champ d’application le 23 septembre 2020
 | Palaos | 28 septembre | 2011 A | 28 décembre | 2011 |
 | Panama | 17 février | 2009 A | 17 mai | 2009 |
 | Pays-Bas | 23 décembre | 2010 A | 23 mars | 2011 |
+| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 1<sup>er</sup> octobre | 2021 | 1<sup>er</sup> octobre | 2021 |
 | Pologne<sup>*</sup> | 15 décembre | 2006 A | 21 novembre | 2008 |
 | Portugal | 21 juillet | 2015 A | 21 octobre | 2015 |
 | République tchèque | 20 décembre | 2012 A | 20 mars | 2013 |
@@ -430,6 +434,7 @@ Champ d’application le 23 septembre 2020
 | Îles Vierges britanniques | 9 septembre | 2013 | 9 septembre | 2013 |
 | Russie | 24 février | 2009 A | 24 mai | 2009 |
 | Saint-Kitts-et-Nevis | 21 octobre | 2009 A | 21 janvier | 2010 |
+| Saint-Marin | 19 avril | 2021 A | 19 juillet | 2021 |
 | Saint-Vincent-et-les Grenadines | 26 novembre | 2008 A | 26 février | 2009 |
 | Sainte-Lucie | 26 mai | 2016 A | 26 août | 2016 |
 | Samoa | 18 mai | 2004 A | 21 novembre | 2008 |

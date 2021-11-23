@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convenzione internazionale del 2001 del 23 marzo 2001 sulla responsabilità civile per i danni derivanti dall'inquinamento determinato dal carburante delle navi (con all.)"
 lang: "it"
-version: "2020-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20200923/it/xml/fedlex-data-admin-ch-eli-cc-2013-888-20200923-it-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20211124/it/xml/fedlex-data-admin-ch-eli-cc-2013-888-20211124-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di adesione depositato dalla Svizzera il 24 settembre 2013
 
 Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 23 settembre 2020)
+(Stato 24 novembre 2021)
 
 Gli Stati contraenti della presente Convenzione,
 
@@ -340,7 +340,7 @@ Note esplicative
 
 5. La voce «nome e indirizzo dell’assicuratore (o degli assicuratori) e/o del garante (o dei garanti)» deve contenere l’indirizzo della sede principale dell’assicuratore (o degli assicuratori) e/o del garante (o dei garanti). Se necessario, andrà indicato il luogo della sede presso cui l’assicurazione o la garanzia sono state sottoscritte.
 
-Campo d’applicazione il 23 settembre 2020
+Campo d’applicazione il 24 novembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -372,6 +372,7 @@ Campo d’applicazione il 23 settembre 2020
 | Danimarca | 23 luglio | 2008 | 21 novembre | 2008 |
 | Isole Faeröer | 9 gennaio | 2019 | 9 gennaio | 2019 |
 | Egitto<sup>*</sup> | 15 febbraio | 2010 A | 15 maggio | 2010 |
+| Emirati Arabi Uniti | 23 marzo | 2021 | 23 giugno | 2021 |
 | Estonia<sup>*</sup> | 5 ottobre | 2006 A | 21 novembre | 2008 |
 | Etiopia | 17 febbraio | 2009 A | 17 maggio | 2009 |
 | Figi | 8 marzo | 2016 A | 8 giugno | 2016 |
@@ -381,6 +382,7 @@ Campo d’applicazione il 23 settembre 2020
 | Georgia | 13 settembre | 2018 A | 13 dicembre | 2018 |
 | Germania | 24 aprile | 2007 | 21 novembre | 2008 |
 | Giamaica | 2 maggio | 2003 A | 21 novembre | 2008 |
+| Giappone | 1° luglio | 2020 A | 1° ottobre | 2020 |
 | Gibuti | 12 ottobre | 2015 A | 12 gennaio | 2016 |
 | Giordania | 24 marzo | 2010 A | 24 giugno | 2010 |
 | Grecia | 22 dicembre | 2005 A | 21 novembre | 2008 |
@@ -389,6 +391,7 @@ Campo d’applicazione il 23 settembre 2020
 | Indonesia | 11 settembre | 2014 A | 11 dicembre | 2014 |
 | Iran | 21 novembre | 2011 A | 21 febbraio | 2012 |
 | Irlanda<sup>*</sup> | 23 dicembre | 2008 A | 23 marzo | 2009 |
+| Isole Salomone | 15 ottobre | 2020 A | 15 gennaio | 2021 |
 | Italia | 18 novembre | 2010 | 18 febbraio | 2011 |
 | Kenya | 7 luglio | 2015 A | 7 ottobre | 2015 |
 | Kiribati | 29 luglio | 2009 A | 29 ottobre | 2009 |
@@ -415,6 +418,7 @@ Campo d’applicazione il 23 settembre 2020
 | Nuova Zelanda <sup>a</sup> | 4 aprile | 2014 A | 4 luglio | 2014 |
 | Oman | 30 aprile | 2020 A | 30 luglio | 2020 |
 | Paesi Bassi | 23 dicembre | 2010 A | 23 marzo | 2011 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 1° ottobre | 2021 | 1° ottobre | 2021 |
 | Palau | 28 settembre | 2011 A | 28 dicembre | 2011 |
 | Panama | 17 febbraio | 2009 A | 17 maggio | 2009 |
 | Polonia<sup>*</sup> | 15 dicembre | 2006 A | 21 novembre | 2008 |
@@ -430,6 +434,7 @@ Campo d’applicazione il 23 settembre 2020
 | Saint Kitts e Nevis | 21 ottobre | 2009 A | 21 gennaio | 2010 |
 | Saint Vincent e Grenadine | 26 novembre | 2008 A | 26 febbraio | 2009 |
 | Samoa | 18 maggio | 2004 A | 21 novembre | 2008 |
+| San Marino | 19 aprile | 2021 A | 19 luglio | 2021 |
 | Santa Lucia | 26 maggio | 2016 A | 26 agosto | 2016 |
 | Seicelle | 23 agosto | 2019 A | 23 novembre | 2019 |
 | Serbia | 8 luglio | 2010 A | 8 ottobre | 2010 |
