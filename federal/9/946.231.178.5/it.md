@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela"
 lang: "it"
-version: "2021-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20210319/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20210319-it-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20211124/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20211124-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>del Venezuela
 
-del 28 marzo 2018 (Stato 19 marzo 2021) (Stato 19 marzo 2021)
+del 28 marzo 2018 (Stato 24 novembre 2021) (Stato 24 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -150,7 +150,7 @@ Allegato 1
 
 (art. 2 cpv. 1 lett. a e 3 cpv. 1, 6 lett. a e 10)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito e imprese e organizzazioni soggette alle sanzioni finanziarie[^4]
 
 Allegato 2
 
@@ -158,7 +158,7 @@ Allegato 2
 
 # Beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^4] sul materiale bellico (OMB) e nell’allegato 3 OBDI[^5];
+- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^5] sul materiale bellico (OMB) e nell’allegato 3 OBDI[^6];
 - 2 Traguardi di puntamento di tutti i tipi non menzionati nell’allegato 1 OMB e negli allegati 3 e 5 OBDI;
 - 3
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
@@ -243,5 +243,6 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^3]: RS 946.202.1
-[^4]: RS 514.511
-[^5]: RS 946.202.1
+[^4]: Non è pubblicato né nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^5]: RS 514.511
+[^6]: RS 946.202.1
