@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Internationales Übereinkommen von 2004 vom 13. Februar 2004 zur Kontrolle und Behandlung von Ballastwasser und Sedimenten von Schiffen (mit Anhängen)"
 lang: "de"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20201006/de/xml/fedlex-data-admin-ch-eli-cc-2017-459-20201006-de-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20211124/de/xml/fedlex-data-admin-ch-eli-cc-2017-459-20211124-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 
 In Kraft getreten für die Schweiz am 8. September 2017
 
-(Stand am 6. Oktober 2020)
+(Stand am 24. November 2021)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -958,7 +958,7 @@ Unterscheidungssignal:
 |  | Unterschrift des Kapitäns: |
 |---|---|
 
-Geltungsbereich am 6. Oktober 2020
+Geltungsbereich am 24. November 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -976,10 +976,13 @@ Geltungsbereich am 6. Oktober 2020
 | Bulgarien | 30. April | 2018 B | 30. Juli | 2018 |
 | China |  |  |  |  |
 | Hongkong | 13. Mai | 2020 | 13. August | 2020 |
+| Macau | 22. Januar | 2019 | 22. Januar | 2019 |
 | Cook-Inseln | 2. Februar | 2010 | 8. September | 2017 |
 | Deutschland | 20. Juni | 2013 | 8. September | 2017 |
 | Dänemark* <sup>a</sup> | 11. September | 2012 | 8. September | 2017 |
 | Färöer | 28. August | 2015 | 8. September | 2017 |
+| Grönland | 16. Dezember | 2020 | 16. Dezember | 2020 |
+| Dominikanische Republik | 12. Oktober | 2021 B | 12. Januar | 2022 |
 | Estland | 17. April | 2018 B | 17. Juli | 2018 |
 | Fidschi | 8. März | 2016 B | 8. September | 2017 |
 | Finnland* | 8. September | 2016 | 8. September | 2017 |
@@ -992,6 +995,7 @@ Geltungsbereich am 6. Oktober 2020
 | Guyana | 20. Februar | 2019 B | 20. Mai | 2019 |
 | Honduras | 10. Juli | 2017 B | 10. Oktober | 2017 |
 | Indonesien | 24. November | 2015 | 8. September | 2017 |
+| Irak | 30. September | 2021 B | 30. Dezember | 2021 |
 | Iran* | 6. April | 2011 B | 8. September | 2017 |
 | Jamaika | 11. September | 2017 B | 11. Dezember | 2017 |
 | Japan* | 10. Oktober | 2014 B | 8. September | 2017 |
@@ -1028,6 +1032,7 @@ Geltungsbereich am 6. Oktober 2020
 | Panama* | 19. Oktober | 2016 B | 8. September | 2017 |
 | Peru | 10. Juni | 2016 B | 8. September | 2017 |
 | Philippinen | 6. Juni | 2018 B | 6. September | 2018 |
+| Polen | 26. August | 2020 B | 26. November | 2020 |
 | Portugal | 19. Oktober | 2017 B | 19. Januar | 2018 |
 | Russland | 24. Mai | 2012 B | 8. September | 2017 |
 | Saudi-Arabien | 27. April | 2017 B | 8. September | 2017 |
@@ -1040,6 +1045,7 @@ Geltungsbereich am 6. Oktober 2020
 | Spanien | 14. September | 2005 | 8. September | 2017 |
 | St. Kitts und Nevis | 30. August | 2005 B | 8. September | 2017 |
 | St. Lucia | 26. Mai | 2016 | 8. September | 2017 |
+| St. Vincent und die Grenadinen | 2. Juli | 2020 B | 02. Oktober | 2020 |
 | Syrien | 2. September | 2005 | 8. September | 2017 |
 | Südafrika | 15. April | 2008 B | 8. September | 2017 |
 | Togo | 17. September | 2018 B | 17. Dezember | 2018 |

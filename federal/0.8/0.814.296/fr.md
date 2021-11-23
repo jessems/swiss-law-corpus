@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convention internationale de 2004 du 13 février 2004 pour le contrôle et la gestion des eaux de ballast et sédiments des navires (avec annexes)"
 lang: "fr"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20201006/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20201006-fr-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20211124/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20211124-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 
 Entrée en vigueur pour la Suisse le 8 septembre 2017
 
-(Etat le 6 octobre 2020)
+(Etat le 24 novembre 2021)
 
 Les Parties à la présente Convention,
 
@@ -958,7 +958,7 @@ Numéro ou lettres distinctifs:
 |  | Signature du capitaine: |
 |---|---|
 
-Champ d’application le 6 octobre 2020
+Champ d’application le 24 novembre 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -979,12 +979,14 @@ Champ d’application le 6 octobre 2020
 | Canada | 8 avril | 2010 A | 8 septembre | 2017 |
 | Chine |  |  |  |  |
 | Hong Kong | 13 mai | 2020 | 13 août | 2020 |
+| Macao | 22 janvier | 2019 | 22 janvier | 2019 |
 | Chypre | 8 août | 2018 A | 8 novembre | 2018 |
 | Congo (Kinshasa) | 19 mai | 2014 A | 8 septembre | 2017 |
 | Corée (Sud) | 10 décembre | 2009 A | 8 septembre | 2017 |
 | Croatie* | 29 juin | 2010 A | 8 septembre | 2017 |
 | Danemark* <sup>a</sup> | 11 septembre | 2012 | 8 septembre | 2017 |
 | Îles Féroé | 28 août | 2015 | 8 septembre | 2017 |
+| Groenland | 16 décembre | 2020 | 16 décembre | 2020 |
 | Égypte | 11 mai | 2007 A | 8 septembre | 2017 |
 | Émirats arabes unis | 6 juin | 2017 A | 8 septembre | 2017 |
 | Espagne | 14 septembre | 2005 | 8 septembre | 2017 |
@@ -1002,6 +1004,7 @@ Champ d’application le 6 octobre 2020
 | Îles Cook | 2 février | 2010 | 8 septembre | 2017 |
 | Îles Marshall | 26 novembre | 2009 A | 8 septembre | 2017 |
 | Indonésie | 24 novembre | 2015 | 8 septembre | 2017 |
+| Iraq | 30 septembre | 2021 A | 30 décembre | 2021 |
 | Iran* | 6 avril | 2011 A | 8 septembre | 2017 |
 | Jamaïque | 11 septembre | 2017 A | 11 décembre | 2017 |
 | Japon* | 10 octobre | 2014 A | 8 septembre | 2017 |
@@ -1012,9 +1015,9 @@ Champ d’application le 6 octobre 2020
 | Liban | 15 décembre | 2011 A | 8 septembre | 2017 |
 | Libéria | 18 septembre | 2008 A | 8 septembre | 2017 |
 | Lituanie | 9 février | 2018 A | 9 mai | 2018 |
+| Madagascar | 27 juillet | 2017 A | 27 octobre | 2017 |
 | Malaisie | 27 septembre | 2010 A | 8 septembre | 2017 |
 | Maldives | 22 juin | 2005 | 8 septembre | 2017 |
-| Madagascar | 27 juillet | 2017 A | 27 octobre | 2017 |
 | Malte | 7 septembre | 2017 A | 7 décembre | 2017 |
 | Maroc | 23 novembre | 2015 | 8 septembre | 2017 |
 | Mexique | 18 mars | 2008 A | 8 septembre | 2017 |
@@ -1032,17 +1035,20 @@ Champ d’application le 6 octobre 2020
 | Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 20 février | 2014 | 8 septembre | 2017 |
 | Pérou | 10 juin | 2016 A | 8 septembre | 2017 |
 | Philippines | 6 juin | 2018 A | 6 septembre | 2018 |
+| Pologne | 26 août | 2020 A | 26 novembre | 2020 |
 | Portugal | 19 octobre | 2017 A | 19 janvier | 2018 |
 | Qatar | 8 février | 2018 A | 8 mai | 2018 |
+| République dominicaine | 12 octobre | 2021 A | 12 janvier | 2022 |
 | Russie | 24 mai | 2012 A | 8 septembre | 2017 |
 | Saint-Kitts-et-Nevis | 30 août | 2005 A | 8 septembre | 2017 |
+| Saint-Vincent-et-les Grenadines | 2 juillet | 2020 A | 2 octobre | 2020 |
 | Sainte-Lucie | 26 mai | 2016 | 8 septembre | 2017 |
 | Serbie | 26 juillet | 2018 A | 26 octobre | 2018 |
 | Seychelles | 27 novembre | 2017 A | 27 février | 2018 |
 | Sierra Leone | 21 novembre | 2007 A | 8 septembre | 2017 |
 | Singapour | 8 juin | 2017 A | 8 septembre | 2017 |
-| Suisse | 24 septembre | 2013 A | 8 septembre | 2017 |
 | Suède* | 24 novembre | 2009 | 8 septembre | 2017 |
+| Suisse | 24 septembre | 2013 A | 8 septembre | 2017 |
 | Syrie | 2 septembre | 2005 | 8 septembre | 2017 |
 | Togo | 17 septembre | 2018 A | 17 décembre | 2018 |
 | Tonga | 16 avril | 2014 A | 8 septembre | 2017 |
