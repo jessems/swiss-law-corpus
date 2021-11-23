@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Internationales Übereinkommen von 2001 vom 23. März 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (mit Anhang)"
 lang: "de"
-version: "2020-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20200923/de/xml/fedlex-data-admin-ch-eli-cc-2013-888-20200923-de-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20211124/de/xml/fedlex-data-admin-ch-eli-cc-2013-888-20211124-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 2001 <br>über die zivilrechtliche Haftung <b
 
 Abgeschlossen in London am 23. März 2001 <br>Von der Bundesversammlung genehmigt am 22. März 2013[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013 <br>Für die Schweiz in Kraft getreten am 24. Dezember 2013
 
-(Stand am 23. September 2020)
+(Stand am 24. November 2021)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -334,7 +334,7 @@ Erläuterungen
 
 5. Die Eintragung «Anschrift» des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) hat die Anschrift des Hauptgeschäftssitzes des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) zu enthalten. Gegebenenfalls ist der Geschäftssitz anzugeben, an dem die Versicherung oder sonstige Sicherheit abgeschlossen wurde.
 
-Geltungsbereich am 23. September 2020
+Geltungsbereich am 24. November 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -373,6 +373,7 @@ Geltungsbereich am 23. September 2020
 | Irland<sup>*</sup> | 23. Dezember | 2008 B | 23. März | 2009 |
 | Italien | 18. November | 2010 | 18. Februar | 2011 |
 | Jamaika | 2. Mai | 2003 B | 21. November | 2008 |
+| Japan | 01. Juli | 2020 B | 01. Oktober | 2020 |
 | Jordanien | 24. März | 2010 B | 24. Juni | 2010 |
 | Kanada | 2. Oktober | 2009 B | 2. Januar | 2010 |
 | Kenia | 7. Juli | 2015 B | 7. Oktober | 2015 |
@@ -401,6 +402,7 @@ Geltungsbereich am 23. September 2020
 | Neuseeland <sup>a</sup> | 4. April | 2014 B | 4. Juli | 2014 |
 | Nicaragua | 4. April | 2014 B | 4. Juli | 2014 |
 | Niederlande | 23. Dezember | 2010 B | 23. März | 2011 |
+| Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 01. Oktober | 2021 | 01. Oktober | 2021 |
 | Nigeria | 1. Oktober | 2010 B | 1. Januar | 2011 |
 | Niue | 18. Mai | 2012 B | 18. August | 2012 |
 | Norwegen<sup>*</sup> | 25. März | 2008 | 21. November | 2008 |
@@ -412,7 +414,9 @@ Geltungsbereich am 23. September 2020
 | Portugal | 21. Juli | 2015 B | 21. Oktober | 2015 |
 | Rumänien<sup>*</sup> | 15. Juni | 2009 B | 15. September | 2009 |
 | Russland | 24. Februar | 2009 B | 24. Mai | 2009 |
+| Salomoninseln | 15. Oktober | 2020 B | 15. Januar | 2021 |
 | Samoa | 18. Mai | 2004 B | 21. November | 2008 |
+| San Marino | 19. April | 2021 B | 19. Juli | 2021 |
 | Saudi-Arabien | 29. Oktober | 2018 B | 29. Januar | 2019 |
 | Schweden<sup>*</sup> | 3. Juni | 2013 | 3. September | 2013 |
 | Schweiz | 24. September | 2013 B | 24. Dezember | 2013 |
@@ -435,6 +439,7 @@ Geltungsbereich am 23. September 2020
 | Türkei | 12. September | 2013 B | 12. Dezember | 2013 |
 | Ungarn | 30. Januar | 2008 B | 21. November | 2008 |
 | Vanuatu | 20. August | 2008 B | 21. November | 2008 |
+| Vereinigte Arabische Emirate | 23. März | 2021 | 23. Juni | 2021 |
 | Vereinigtes Königreich<sup>*</sup> | 29. Juni | 2006 | 21. November | 2008 |
 | Bermudas | 16. Januar | 2009 | 16. Januar | 2009 |
 | Britische Jungferninseln | 9. September | 2013 | 9. September | 2013 |
