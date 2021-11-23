@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211123/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211123-fr-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211124/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211124-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 23 novembre 2021)
+du 4 juin 2021 (Etat le 24 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -210,7 +210,7 @@ Tous les certificats COVID-19 contiennent les indications suivantes, conforméme
 Dans leur forme lisible par l’homme, les certificats COVID-19 contiennent, en plus, les indications suivantes:
 
 - a. une remarque générale sur la signification du certificat visé à l’annexe 1, ch. 3;
-- b. lorsqu’il s’agit d’un certificat de vaccination COVID-19 au sens de l’art. 15, al. 3, d’un certificat de guérison COVID-19 au sens de l’art. 16, al. 3, ou d’un certificat de dérogation COVID-19 au sens de l’art. 21*a*: une remarque sur la validité temporelle et locale limitée du certificat au sens de l’annexe 4*a*, ch. 3.[^16]
+- b.[^16] lorsqu’il s’agit […][^17], d’un certificat de guérison COVID-19 au sens de l’art. 16, al. 3 […][^18]: une remarque sur la validité temporelle et locale limitée du certificat au sens de l’annexe 1, ch. 4.[^19]
 
 # Section 4 Certificats de vaccination COVID-19
 
@@ -221,9 +221,9 @@ Dans leur forme lisible par l’homme, les certificats COVID-19 contiennent, en 
 Un certificat de vaccination COVID-19 n’est établi que pour un vaccin:
 
 - a. qui dispose d’une autorisation en Suisse;
-- b. qui a obtenu une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n° 726/2004[^17];
+- b. qui a obtenu une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n° 726/2004[^20];
 - c. qui a obtenu une autorisation sur la base de la liste des situations d’urgence de l’Organisation mondiale de la santé (OMS), ou
-- d. dont il peut être prouvé qu’il a la même composition que celle des vaccins autorisés en vertu des let. a, b et c mais qui est mis en circulation par un preneur de licence sous un autre nom (produit sous licence).[^18]
+- d. dont il peut être prouvé qu’il a la même composition que celle des vaccins autorisés en vertu des let. a, b et c mais qui est mis en circulation par un preneur de licence sous un autre nom (produit sous licence).[^21]
 
 <sup>2</sup>
 
@@ -233,28 +233,28 @@ Un certificat de vaccination COVID-19 est établi pour chaque dose:
 - b. à une date ultérieure à celle de la vaccination, lorsque le dossier médical ou la documentation primaire mis à la disposition de l’émetteur indique que le demandeur a été vacciné et comprend toutes les informations visées à l’art. 14;
 - c.
   à une date ultérieure à celle de la vaccination lorsque le dossier médical ou la documentation primaire font défaut et qu’un des justificatifs suivants indique de manière fiable que la vaccination a eu lieu et comprend toutes les indications visées à l’art. 14:
-  - 1. certificat international de vaccination selon le modèle de l’annexe 6 du règlement sanitaire international (2005) du 23 mai 2005[^19], mentionnant le vaccin administré et muni de la signature et du cachet du service responsable,
+  - 1. certificat international de vaccination selon le modèle de l’annexe 6 du règlement sanitaire international (2005) du 23 mai 2005[^22], mentionnant le vaccin administré et muni de la signature et du cachet du service responsable,
   - 2. attestation que la vaccination a eu lieu, établie par un centre de vaccination cantonal,
   - 3. carnet de vaccination mentionnant le vaccin administré et muni de la signature ou du cachet du service responsable en Suisse,
   - 4. autres justificatifs suisses ou étrangers équivalents aux justificatifs cités aux ch. 1 à 3.
 
-<sup>2bis</sup> …[^20]
+<sup>2bis</sup> …[^23]
 
 <sup>2ter</sup>
 
 Pour les vaccins qui ne sont autorisés ni en Suisse ni pour l’UE, mais qui ont obtenu une autorisation sur la base de la liste des situations d’urgence de l’OMS et pour leurs produits sous licence, un certificat n’est établi pour les membres des catégories de personnes suivantes que si la personne se présente elle-même dans les locaux de l’émetteur:
 
 - a. ressortissants suisses;
-- b. étrangers titulaires d’une autorisation de courte durée, d’une autorisation de séjour, d’une autorisation d’établissement ou d’une autorisation frontalière au sens des art. 32 à 35 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^21];
+- b. étrangers titulaires d’une autorisation de courte durée, d’une autorisation de séjour, d’une autorisation d’établissement ou d’une autorisation frontalière au sens des art. 32 à 35 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^24];
 - c. étrangers admis à titre provisoire conformément à l’art. 83, al. 1, LEI;
-- d. personnes à protéger au sens de l’art. 66 de la loi du 26 juin 1998 sur l’asile[^22];
-- e. requérants d’asile titulaires d’un titre ou d’une attestation visés à l’art. 30 de l’ordonnance 1 du 11 août 1999 sur l’asile[^23];
-- f. titulaires d’une carte de légitimation au sens de l’art. 17 de l’ordonnance du 7 décembre 2007 sur l’État hôte (OLEH)[^24];
-- g. titulaires d’un « permis Ci » au sens de l’art. 22, al. 3, OLEH.[^25]
+- d. personnes à protéger au sens de l’art. 66 de la loi du 26 juin 1998 sur l’asile[^25];
+- e. requérants d’asile titulaires d’un titre ou d’une attestation visés à l’art. 30 de l’ordonnance 1 du 11 août 1999 sur l’asile[^26];
+- f. titulaires d’une carte de légitimation au sens de l’art. 17 de l’ordonnance du 7 décembre 2007 sur l’État hôte (OLEH)[^27];
+- g. titulaires d’un « permis Ci » au sens de l’art. 22, al. 3, OLEH.[^28]
 
-<sup>3</sup> Les certificats de vaccination COVID-19 visés à l’al. 2, let. c, ne peuvent être émis que par les émetteurs visés à l’art. 7, en cas de vaccination complète au sens de l’annexe 2, ch. 3.[^26]
+<sup>3</sup> Les certificats de vaccination COVID-19 visés à l’al. 2, let. c, ne peuvent être émis que par les émetteurs visés à l’art. 7, en cas de vaccination complète au sens de l’annexe 2, ch. 3.[^29]
 
-###### Art. 14[^27] Contenu
+###### Art. 14[^30] Contenu
 
 Les certificats de vaccination COVID-19 contiennent, en plus du contenu général de tous les certificats COVID-19, les indications visées à l’annexe 2 concernant le vaccin COVID-19 administré, notamment celle précisant si la vaccination a été entièrement administrée.
 
@@ -262,7 +262,7 @@ Les certificats de vaccination COVID-19 contiennent, en plus du contenu généra
 
 <sup>1</sup> Le début et la durée de validité des certificats de vaccination COVID-19 sont régis par l’annexe 2.
 
-<sup>2</sup> La période de validité commence au plus tôt le jour où la dernière dose est administrée, pour autant que le vaccin ait été administré entièrement conformément aux exigences visées à l’annexe 2.[^28]
+<sup>2</sup> La période de validité commence au plus tôt le jour où la dernière dose est administrée, pour autant que le vaccin ait été administré entièrement conformément aux exigences visées à l’annexe 2.[^31]
 
 # Section 5 Certificats de guérison COVID-19
 
@@ -279,20 +279,20 @@ Une demande de certificat COVID-19 qui ne peut pas être traitée selon la proc�
   - 1. nom, prénom et date de naissance du demandeur,
   - 2. date et heure du prélèvement de l’échantillon,
   - 3. nom et adresse du centre de test ou de l’institution où le test a été effectué;
-- b. une confirmation de la levée de l’isolement ou une attestation médicale de la guérison établie par un service compétent exerçant des tâches relevant de la puissance publique, indiquant le nom et l’adresse de ce service.<sup>[^29]</sup>
+- b. une confirmation de la levée de l’isolement ou une attestation médicale de la guérison établie par un service compétent exerçant des tâches relevant de la puissance publique, indiquant le nom et l’adresse de ce service.<sup>[^32]</sup>
 
 <sup>3</sup>
 
 Un certificat de guérison COVID-19 est établi pour un test positif aux anticorps contre le SARS-CoV-2 si:
 
-- a. le prélèvement de l’échantillon a été réalisé en Suisse par un établissement visé à l’annexe 6, ch. 1.3.2, let. a, de l’ordonnance 3 COVID-19 du 19 juin 2020[^30];
+- a. le prélèvement de l’échantillon a été réalisé en Suisse par un établissement visé à l’annexe 6, ch. 1.3.2, let. a, de l’ordonnance 3 COVID-19 du 19 juin 2020[^33];
 - b. l’analyse a été réalisée en Suisse par un établissement visé à l’annexe 6, ch. 1.3.2, let. b, de l’ordonnance 3 COVID-19;
 - c. le prélèvement de l’échantillon a été effectué après le 15 novembre 2021;
-- d. une sérologie indubitablement positive a été détectée dans l’analyse au moyen d’un test immunologique certifié CE sous la forme d’un résultat quantifiable.[^31]
+- d. une sérologie indubitablement positive a été détectée dans l’analyse au moyen d’un test immunologique certifié CE sous la forme d’un résultat quantifiable.[^34]
 
-<sup>4</sup> Les certificats de guérison COVID-19 visés à l’al. 3 peuvent être établis uniquement par un établissement visé à l’annexe 6, ch. 1.3.2, let. a, de l’ordonnance 3 COVID-19 ou par un établissement visé à l’annexe 6, ch. 1.3.2, let. b, de l’ordonnance 3 COVID-19 mandaté par lui pour réaliser l’analyse.[^32]
+<sup>4</sup> Les certificats de guérison COVID-19 visés à l’al. 3 peuvent être établis uniquement par un établissement visé à l’annexe 6, ch. 1.3.2, let. a, de l’ordonnance 3 COVID-19 ou par un établissement visé à l’annexe 6, ch. 1.3.2, let. b, de l’ordonnance 3 COVID-19 mandaté par lui pour réaliser l’analyse.[^35]
 
-###### Art. 17[^33] Contenu
+###### Art. 17[^36] Contenu
 
 Les certificats de guérison COVID-19 contiennent, en plus du contenu général de tous les certificats COVID-19, l’indication que la personne a contracté le COVID-19 ou a été testée positive aux anticorps contre le COVID-19, ainsi que les données de l’échantillonnage et des analyses correspondantes au sens de l’annexe 3, ch. 2.
 
@@ -300,13 +300,13 @@ Les certificats de guérison COVID-19 contiennent, en plus du contenu général 
 
 <sup>1</sup> Le début et la durée de validité des certificats de guérison COVID-19 se fondent sur l’annexe 3.
 
-<sup>2</sup> La période de validité d’un certificat de guérison COVID visé à l’art. 16, al. 1, commence au plus tôt le 11<sup>e</sup> jour après que l’infection a été prouvée par le résultat positif d’une analyse de biologie moléculaire pour le SARS-CoV-2.[^34]
+<sup>2</sup> La période de validité d’un certificat de guérison COVID visé à l’art. 16, al. 1, commence au plus tôt le 11<sup>e</sup> jour après que l’infection a été prouvée par le résultat positif d’une analyse de biologie moléculaire pour le SARS-CoV-2.[^37]
 
-<sup>3</sup> La période de validité d’un certificat de guérison COVID visé à l’art. 16, al. 3, commence au plus tôt le jour du prélèvement de l’échantillon.[^35]
+<sup>3</sup> La période de validité d’un certificat de guérison COVID visé à l’art. 16, al. 3, commence au plus tôt le jour du prélèvement de l’échantillon.[^38]
 
-<sup>4</sup> Les certificats de guérison COVID-19 visés à l’art. 16, al. 3, sont uniquement valables en Suisse.[^36]
+<sup>4</sup> Les certificats de guérison COVID-19 visés à l’art. 16, al. 3, sont uniquement valables en Suisse.[^39]
 
-<sup>5</sup> Les certificats de guérison COVID-19 visés à l’art. 16, al. 1, contiennent une date d’expiration compatible avec les exigences du règlement (UE) 2021/953[^37]. En vertu de l’annexe 3, ch. 1.2, let. a, ils peuvent être valables au-delà de la date enregistrée.[^38]
+<sup>5</sup> Les certificats de guérison COVID-19 visés à l’art. 16, al. 1, contiennent une date d’expiration compatible avec les exigences du règlement (UE) 2021/953[^40]. En vertu de l’annexe 3, ch. 1.2, let. a, ils peuvent être valables au-delà de la date enregistrée.[^41]
 
 # Section 6 Certificats de test COVID-19
 
@@ -317,11 +317,11 @@ Les certificats de guérison COVID-19 contiennent, en plus du contenu général 
 Un certificat de test COVID-19 est établi lors du résultat négatif:
 
 - a. d’une analyse de biologie moléculaire pour le SARS-CoV-2;
-- b.[^39] d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020[^40], à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire.
+- b.[^42] d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020[^43], à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire.
 
-<sup>1bis</sup> L’OFSP tient à jour une liste des tests rapides SARS-CoV-2 visés à l’al. 1, let. b, et la publie sur son site Internet[^41].[^42]
+<sup>1bis</sup> L’OFSP tient à jour une liste des tests rapides SARS-CoV-2 visés à l’al. 1, let. b, et la publie sur son site Internet[^44].[^45]
 
-<sup>1ter</sup> En dérogation à l’al. 1, aucun certificat ne peut être établi pour des analyses au SARS-CoV-2 dont la Confédération prend en charge les coûts en vertu de l’annexe 6, ch. 1.1.1., let. a à e, h, i, ch. 1, et j, 1.2.1, 1.4.1, let. a à e, h, ch. 1, i et m, 2.1.1, let. c, 2.2.1, let. c, 3.1.1, let. c, et 3.2.1, let. c, de l’ordonnance 3 COVID-19.[^43]
+<sup>1ter</sup> En dérogation à l’al. 1, aucun certificat ne peut être établi pour des analyses au SARS-CoV-2 dont la Confédération prend en charge les coûts en vertu de l’annexe 6, ch. 1.1.1., let. a à e, h, i, ch. 1, et j, 1.2.1, 1.4.1, let. a à e, h, ch. 1, i et m, 2.1.1, let. c, 2.2.1, let. c, 3.1.1, let. c, et 3.2.1, let. c, de l’ordonnance 3 COVID-19.[^46]
 
 <sup>2</sup> Les demandes d’établissement de certificats de test peuvent être présentées au plus tard lors du prélèvement de l’échantillon.
 
@@ -343,19 +343,19 @@ Les certificats de test COVID-19 contiennent, en plus du contenu général de to
 
 <sup>1</sup> Les certificats reconnus de vaccination, de guérison ou de test établis par un État membre de l’Union européenne (UE) ou de l’Association européenne de libre-échange (AELE) sont mentionnés à l’annexe 5.
 
-<sup>2</sup> Le Département fédéral de l’intérieur (DFI) actualise en permanence l’annexe 5, après avoir consulté le Département fédéral des finances (DFF) et le Département fédéral des affaires étrangères (DFAE).[^44]
+<sup>2</sup> Le Département fédéral de l’intérieur (DFI) actualise en permanence l’annexe 5, après avoir consulté le Département fédéral des finances (DFF) et le Département fédéral des affaires étrangères (DFAE).[^47]
 
-<sup>3</sup> Il inclut dans l’annexe les certificats qui ont été établis conformément aux dispositions applicables dans l’UE et dont les États d’origine accordent la réciprocité. Il n’est cependant pas tenu d’inclure les certificats pour les vaccins qui n’ont pas obtenu une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n<sup>o</sup> 726/2004[^45].
+<sup>3</sup> Il inclut dans l’annexe les certificats qui ont été établis conformément aux dispositions applicables dans l’UE et dont les États d’origine accordent la réciprocité. Il n’est cependant pas tenu d’inclure les certificats pour les vaccins qui n’ont pas obtenu une autorisation de l’Agence européenne des médicaments pour l’UE conformément au règlement (CE) n<sup>o</sup> 726/2004[^48].
 
 ###### Art. 23 Reconnaissance d’autres certificats étrangers
 
 <sup>1</sup> Les certificats étrangers de vaccination, de guérison ou de test reconnus qui n’ont pas été établis par un État membre de l’UE ou de l’AELE figurent à l’annexe 5.
 
-<sup>2</sup> Dès que la Commission européenne décide de l’équivalence d’un ou de plusieurs certificats interopérables d’un État tiers, le DFI actualise en conséquence l’annexe 5. Il n’inclut toutefois dans l’annexe 5 que les certificats d’États tiers qui accordent la réciprocité à la Suisse.[^46]
+<sup>2</sup> Dès que la Commission européenne décide de l’équivalence d’un ou de plusieurs certificats interopérables d’un État tiers, le DFI actualise en conséquence l’annexe 5. Il n’inclut toutefois dans l’annexe 5 que les certificats d’États tiers qui accordent la réciprocité à la Suisse.[^49]
 
 <sup>3</sup>
 
-Le DFI peut admettre les certificats d’autres pays pour autant que les conditions suivantes soient remplies:[^47]
+Le DFI peut admettre les certificats d’autres pays pour autant que les conditions suivantes soient remplies:[^50]
 
 - a. le certificat étranger contient les indications mentionnées à l’art. 12, 14, 17 ou 20 en relation avec les annexes concernées;
 - b. l’authenticité, l’intégrité et la validité des indications mentionnées à la let. a peuvent être vérifiées par voie électronique;
@@ -382,9 +382,9 @@ L’OFIT exploite un système d’information qui sert à gérer les certificats
 
 Les certificats de signature ne sont pas livrés aux systèmes étrangers pour les certificats COVID-19 suivants:
 
-- a. les certificats de vaccination COVID visés à l’art. 15, al. 3;
+- a.[^51] …
 - b. les certificats de guérison COVID-19 visés à l’art. 16, al. 3;
-- c. les certificats de dérogation visés à l’art. 21*a*, al. 1.[^48]
+- c.[^52] … .[^53]
 
 ###### Art. 26 Système d’établissement de certificats COVID-19
 
@@ -394,7 +394,7 @@ Les certificats de signature ne sont pas livrés aux systèmes étrangers pour l
 
 <sup>3</sup> Afin de détecter et d’éviter les abus et de permettre une éventuelle révocation ultérieure des certificats, le système journalise quel émetteur a commandé quels certificats et à quel moment.
 
-###### Art. 26a[^49] Système de demande de certificats COVID-19 pour les vaccinations ou les guérisons ayant eu lieu à l’étranger
+###### Art. 26a[^54] Système de demande de certificats COVID-19 pour les vaccinations ou les guérisons ayant eu lieu à l’étranger
 
 <sup>1</sup> L’OFIT exploite un système qui permet de déposer des demandes selon l’art. 7, al. 1, let. b, et qui peut être utilisé par les émetteurs pour traiter et liquider ces demandes.
 
@@ -405,7 +405,7 @@ Le système attribue les demandes de la manière suivante:
 - a. demandes d’établissement d’un certificat émanant de personnes ayant leur domicile ou le lieu d’origine en Suisse: au canton de domicile ou, s’il s’agit de Suisses de l’étranger, au dernier canton de domicile ou, si la personne n’a jamais eu de domicile en Suisse, au canton du lieu d’origine;
 - b. demandes d’établissement d’un certificat émanant de personnes qui ne remplissent pas les critères de la let. a: au canton dans lequel la personne passe ou pense passer la première nuit en Suisse.
 
-<sup>3</sup> Pour le traitement d’une demande d’établissement d’un certificat pour une personne visée à l’al. 2, let. b, la Confédération perçoit à l’avance un émolument de 30 francs. Elle transfère les émoluments perçus au canton à la fin de chaque trimestre. Les demandes pour lesquelles l’émolument n’a pas été versé peuvent être rejetées. Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^50] s’appliquent.
+<sup>3</sup> Pour le traitement d’une demande d’établissement d’un certificat pour une personne visée à l’al. 2, let. b, la Confédération perçoit à l’avance un émolument de 30 francs. Elle transfère les émoluments perçus au canton à la fin de chaque trimestre. Les demandes pour lesquelles l’émolument n’a pas été versé peuvent être rejetées. Pour le reste, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^55] s’appliquent.
 
 <sup>4</sup> Les demandes, avec les documents fournis, et les identifiants uniques sont conservés durant 30 jours, puis effacés définitivement du système.
 
@@ -415,7 +415,7 @@ Le système attribue les demandes de la manière suivante:
 
 <sup>2</sup> La liste des identifiants des certificats révoqués est mise à la disposition des applications qui servent à vérifier et à stocker les certificats COVID-19.
 
-###### Art. 28 Application de stockage: généralités[^51]
+###### Art. 28 Application de stockage: généralités[^56]
 
 <sup>1</sup> L’OFIT fournit un logiciel que les titulaires de certificats COVID-19 peuvent installer sur leur téléphone portable ou un appareil similaire et utiliser pour la transmission sécurisée et le stockage électronique de leurs certificats.
 
@@ -427,7 +427,7 @@ Le logiciel est régi par les principes suivants:
 - b. le contenu des certificats doit être protégé par des mesures appropriées contre tout accès non autorisé;
 - c. l’OFIT publie le code source et les spécifications techniques du logiciel qu’il fournit.
 
-###### Art. 28a[^52] Application de stockage: génération des certificats ne contenant que les données strictement nécessaires
+###### Art. 28a[^57] Application de stockage: génération des certificats ne contenant que les données strictement nécessaires
 
 <sup>1</sup> L’application de stockage permet de recevoir un certificat à usage national ne contenant que les données strictement nécessaires.
 
@@ -445,7 +445,7 @@ Le certificat ne contenant que les données strictement nécessaires comprend:
 
 ###### Art. 29 Application de vérification
 
-<sup>1</sup> L’OFIT fournit un ou plusieurs logiciels qui peuvent être installés sur les téléphones portables ou des appareils similaires et qui permettent la vérification électronique de l’authenticité, de l’intégrité et de la validité des certificats COVID-19, y compris des certificats ne contenant que les données strictement nécessaires, de même que des certificats étrangers reconnus.[^53]
+<sup>1</sup> L’OFIT fournit un ou plusieurs logiciels qui peuvent être installés sur les téléphones portables ou des appareils similaires et qui permettent la vérification électronique de l’authenticité, de l’intégrité et de la validité des certificats COVID-19, y compris des certificats ne contenant que les données strictement nécessaires, de même que des certificats étrangers reconnus.[^58]
 
 <sup>2</sup>
 
@@ -460,11 +460,11 @@ Les logiciels sont régis par les principes suivants:
 - d. ils peuvent vérifier l’authenticité, l’intégrité et la validité des certificats COVID-19 même en l’absence d’une connexion Internet au moment de la vérification; une liste actualisée du système de recherche des certificats révoqués est cependant nécessaire pour vérifier la validité, ce qui requiert une connexion Internet;
 - e. l’OFIT publie le code source et les spécifications techniques du logiciel qu’il fournit.
 
-<sup>3</sup> Quiconque reçoit un certificat pour vérification ne peut conserver ce certificat et les informations qu’il contient ou les utiliser à une fin autre que la vérification. Fait exception l’enregistrement de la durée de validité du certificat dans les établissements auxquels seules ont accès des personnes jouissant de droits personnalisés à des accès répétés. Le titulaire du certificat doit préalablement être informé de manière adéquate du type et de l’ampleur du traitement des données et les accepter expressément.[^54]
+<sup>3</sup> Quiconque reçoit un certificat pour vérification ne peut conserver ce certificat et les informations qu’il contient ou les utiliser à une fin autre que la vérification. Fait exception l’enregistrement de la durée de validité du certificat dans les établissements auxquels seules ont accès des personnes jouissant de droits personnalisés à des accès répétés. Le titulaire du certificat doit préalablement être informé de manière adéquate du type et de l’ampleur du traitement des données et les accepter expressément.[^59]
 
 ###### Art. 30 Accès au système d’établissement de certificats COVID-19 et au système de recherche des certificats COVID-19 révoqués
 
-<sup>1</sup> La connexion au système d’établissement des certificats COVID-19 s’effectue par l’intermédiaire du système central de gestion des accès et des autorisations de l’administration fédérale pour les applications web. Les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^55] s’appliquent.
+<sup>1</sup> La connexion au système d’établissement des certificats COVID-19 s’effectue par l’intermédiaire du système central de gestion des accès et des autorisations de l’administration fédérale pour les applications web. Les dispositions de l’ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d’identification et les services d’annuaires de la Confédération (OIAM)[^60] s’appliquent.
 
 <sup>2</sup> L’OFIT peut raccorder aux systèmes IAM de la Confédération d’autres systèmes IAM externes que ceux mentionnés à l’art. 21 OIAM, à condition que ces systèmes permettent une identification sûre.
 
@@ -477,7 +477,7 @@ L’OFIT est l’organe fédéral responsable en matière de protection des donn
 - a. de la mise en œuvre des mesures techniques et organisationnelles nécessaires pour les systèmes qu’il exploite;
 - b. des applications qu’il fournit.
 
-###### Art. 32 Coûts relatifs aux systèmes d’information et aux applications[^56]
+###### Art. 32 Coûts relatifs aux systèmes d’information et aux applications[^61]
 
 <sup>1</sup> La Confédération prend en charge les coûts relatifs à l’acquisition et à l’exploitation des systèmes d’information et à la mise à disposition des applications.
 
@@ -485,7 +485,7 @@ L’OFIT est l’organe fédéral responsable en matière de protection des donn
 
 # Section 9 Dispositions finales
 
-###### Art. 33[^57] Actualisation des annexes 1 à 4
+###### Art. 33[^62] Actualisation des annexes 1 à 4
 
 Après avoir consulté le DFF et le DFAE, le DFI actualise les annexes 1 à 4 selon les normes harmonisées au niveau international en vue de garantir l’interopérabilité des certificats du plus grand nombre d’États possible et la reconnaissance internationale des certificats émis en vertu de la présente ordonnance.
 
@@ -572,7 +572,7 @@ Annexe 2
   - a.
     l’infection d’une personne doit être attestée par l’un des résultats suivants:
     - 1. résultat positif d’une analyse de biologie moléculaire pour le SARS-CoV-2,
-    - 2. résultat positif d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24a, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020[^58],
+    - 2. résultat positif d’un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24a, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020[^63],
     - 3. résultat positif d’une analyse des anticorps contre le SARS-CoV-2 conformément à l’art. 16, al. 3;
   - b. l’écart entre le prélèvement de l’échantillon et la vaccination est d’au moins 28 jours.
 - 3.4
@@ -653,7 +653,7 @@ Annexe 5
 
 ## 1 Certificats reconnus établis par un État membre de l’UE <br>ou de l’AELE
 
-- 1.1 Sont reconnus les certificats de vaccination, de guérison ou de test établis par un État membre de l’UE ou de l’AELE conformément au règlement (UE) 2021/953[^59] et aux actes juridiques de l’UE qui en découlent.
+- 1.1 Sont reconnus les certificats de vaccination, de guérison ou de test établis par un État membre de l’UE ou de l’AELE conformément au règlement (UE) 2021/953[^64] et aux actes juridiques de l’UE qui en découlent.
 - 1.2
   Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour les vaccins suivants:
   - a. les vaccins ayant obtenu une autorisation de l’Agence européenne des médicaments pour l’UE;
@@ -701,47 +701,52 @@ Annexe 5
 [^13]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 564).
 [^15]: Abrogée par le ch. I de l’O du 3 nov. 2021, avec effet au 16 nov. 2021 (RO 2021 653).
-[^16]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^17]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) 2019/5, JO L 4 du 7.1.2018, p. 24
-[^18]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 564).
-[^19]: RS 0.818.103
-[^20]: Introduit par le ch. I de l’O du 17 sept. 2021 (RO 2021 564). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 16 nov. 2021 (RO 2021 653).
-[^21]: RS 142.20
-[^22]: RS 142.31
-[^23]: RS 142.311
-[^24]: RS 192.121
-[^25]: Introduit par le ch. I de l’O du 17 sept. 2021 (RO 2021 564). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 3 juil. 2021 (RO 2021 410).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 3 juil. 2021 (RO 2021 410).
-[^29]: Introduit par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).
-[^30]: RS 818.101.24
-[^31]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^32]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^16]: Erratum du 24 nov. 2021 (RO 2021 750).
+[^17]: Entre en vigueur le 30 nov. 2021 (RO 2021 653, 750).
+[^18]: Entre en vigueur le 14 déc. 2021 (RO 2021 653, 750).
+[^19]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^20]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) 2019/5, JO L 4 du 7.1.2018, p. 24
+[^21]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 564).
+[^22]: RS 0.818.103
+[^23]: Introduit par le ch. I de l’O du 17 sept. 2021 (RO 2021 564). Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 16 nov. 2021 (RO 2021 653).
+[^24]: RS 142.20
+[^25]: RS 142.31
+[^26]: RS 142.311
+[^27]: RS 192.121
+[^28]: Introduit par le ch. I de l’O du 17 sept. 2021 (RO 2021 564). Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^32]: Introduit par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).
+[^33]: RS 818.101.24
+[^34]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
 [^35]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^36]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^37]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1
+[^36]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
 [^38]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^40]: RS 818.101.24
-[^41]: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Informations pour les professionnels de la santé > Informations techniques sur les tests COVID-19
-[^42]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 3 juil. 2021 (RO 2021 410).
-[^43]: Introduit par le ch. IV de l’O du 25 août 2021 (RO 2021 507). Nouvelle teneur selon le ch. III de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 594).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2021, en vigueur depuis le 7 sept. 2021 (RO 2021 522).
-[^45]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 2019/5, JO L 4 du 7.1.2018, p. 24.
-[^46]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 564).
+[^39]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^40]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1
+[^41]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^43]: RS 818.101.24
+[^44]: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Informations pour les professionnels de la santé > Informations techniques sur les tests COVID-19
+[^45]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 3 juil. 2021 (RO 2021 410).
+[^46]: Introduit par le ch. IV de l’O du 25 août 2021 (RO 2021 507). Nouvelle teneur selon le ch. III de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 594).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2021, en vigueur depuis le 7 sept. 2021 (RO 2021 522).
-[^48]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^49]: Introduit par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).
-[^50]: RS 172.041.1
-[^51]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 12 juil. 2021 (RO 2021 410).
-[^52]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 12 juil. 2021 (RO 2021 410).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 12 juil. 2021 (RO 2021 410).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^55]: RS 172.010.59
-[^56]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2021, en vigueur depuis le 7 sept. 2021 (RO 2021 522).
-[^58]: RS 818.101.24
-[^59]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1.
+[^48]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 2019/5, JO L 4 du 7.1.2018, p. 24.
+[^49]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 564).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2021, en vigueur depuis le 7 sept. 2021 (RO 2021 522).
+[^51]: Entre en vigueur le 30 nov. 2021 (RO 2021 653, 750).
+[^52]: Entre en vigueur le 14 déc. 2021 (RO 2021 653, 750).
+[^53]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^54]: Introduit par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).
+[^55]: RS 172.041.1
+[^56]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 12 juil. 2021 (RO 2021 410).
+[^57]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 12 juil. 2021 (RO 2021 410).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 12 juil. 2021 (RO 2021 410).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
+[^60]: RS 172.010.59
+[^61]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2021, en vigueur depuis le 7 sept. 2021 (RO 2021 522).
+[^63]: RS 818.101.24
+[^64]: Règlement (UE) 2021/953 du Parlement européen et du Conseil du 14 juin 2021 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19, JO L 211 du 15.6.2021, p. 1.
