@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5265/show_as_json"
+version: "2021-11-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 1. Mai 2021)
+Vom 22. November 2021 (Stand 24. November 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^1], Art. 2 und 8 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 19. Juni 2020[^2], Art. 102 Abs. 2 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV) vom 29. April 2015[^3] und §§ 50 sowie 51 des Gesundheitsgesetzes (GesG) vom 21. September 2011[^4], unter Verweis auf seine Erläuterungen Nr. P200998,
+gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^1], Art. 2 und 23 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 23. Juni 2021[^2], Art. 102 Abs. 2 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV) vom 29. April 2015[^3] und §§ 50 sowie 51 des Gesundheitsgesetzes (GesG) vom 21. September 2011[^4], unter Verweis auf seine Erläuterungen Nr. P200998,
 
 beschliesst:
 
@@ -29,105 +29,63 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 
-###### § 2 \* …
+###### § 2 Maskenpflicht in Schulen und Tagesstrukturen
 
-###### § 3 \* …
+<sup>1</sup> In den Innenräumen von Schulen der Primar- und Sekundarstufe sowie von Tagesstrukturangeboten gilt für alle Personen eine Maskenpflicht.
 
-###### § 3a \* …
+<sup>2</sup> Keine Maskenpflicht gilt:
 
-###### § 3b \* …
+- a) für Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
+- b) für Personen, die nachweisen, dass sie über ein gültiges Covid-19-Zertifikat für Geimpfte oder Genesene verfügen;
+- c) für Personen, die nachweisen, dass sie aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind;
+- d) in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, wenn
+  -  der Mindestabstand gegenüber den Schülerinnen und Schülern oder anderen Erwachsenen eingehalten wird oder
+  -  der Schutz durch andere Schutzmassnahmen gewährleistet wird.
 
-###### § 3c \* …
+<sup>3</sup> Der Nachweis nach Abs. 2 lit. b und c wird gegenüber der Schulleitung oder einer von dieser bezeichneten Stelle erbracht.
 
-###### § 3d \* Zusätzliche Massnahmen
+###### § 3 Zertifikats- und Maskenpflicht in Spitälern, Alters- und Pflegeheimen sowie Institutionen der Behindertenhilfe
 
-<sup>1</sup> Der Kantonsarzt kann zur Verhinderung einer Verbreitung übertragbarer Krankheiten in der Bevölkerung eine örtlich und zeitlich begrenzte allgemeine Maskentragpflicht und/oder ein Konsumationsverbot auf öffentlichem Grund erlassen. \*
+<sup>1</sup> Auf dem Areal und in Innenräumen von Spitälern, Alters- und Pflegeheimen sowie Institutionen der Behindertenhilfe wird bei Besuchenden ab 16 Jahren der Zugang auf Personen mit einem Zertifikat gemäss Art. 3 Covid-19-Verordnung besondere Lage oder einer vergleichbaren Bescheinigung beschränkt.
 
-###### § 4 Maskenpflicht in Bildungseinrichtungen
+<sup>2</sup> Die Institutionen gemäss Abs. 1 können für besondere Fälle (z.B. bei Geburten, Besuch bei Sterbenden sowie im Bereich der Behindertenhilfe) Ausnahmen vorsehen.
 
-<sup>1</sup> Auf Arealen und in Innenräumen von Bildungseinrichtungen sowie von Einrichtungen der Tagesstrukturen gilt für alle Personen eine Maskentragpflicht.
+<sup>3</sup> Auf dem Areal und in Innenräumen dieser Institutionen müssen alle Besuchenden eine Gesichtsmaske tragen.
 
-<sup>2</sup> Davon ausgenommen sind:
+<sup>4</sup> Von der Maskenpflicht gemäss Abs. 3 ausgenommen sind:
 
-- a) \* Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
-- b) \* Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
+- a) Kinder bis zum Alter von 12 Jahren;
+- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 
-<sup>3</sup> Weitere Ausnahmen können im kantonalen Schutzkonzept für die Volksschulen geregelt werden. \*
+###### § 4 Regelung für Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der Behindertenhilfe sowie der Spitex
 
-###### § 5 \* …
+<sup>1</sup> Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der Behindertenhilfe sowie der Spitex mit direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern müssen den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind sowie eine Gesichtsmaske tragen.
+
+<sup>2</sup> Die Institutionen können unter Beachtung der notwendigen Schutzmassnahmen Ausnahmen vorsehen.
+
+###### § 5 Strafbestimmung
+
+<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Art. 83 Abs. 1 Bst. j des Epidemiengesetzes mit Busse bestraft.
 
 *Schlussbestimmung*
 
-Diese Verordnung ist zu publizieren; sie tritt am 4. November 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. § 4 gilt befristet bis zum 17. Januar 2021[^5].
+Diese Verordnung ist zu publizieren; sie tritt am 24. November 2021 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 3. November 2020 aufgehoben. §§ 2 - 4 gelten befristet bis zum 31. Januar 2022.
 
-KB 04.11.2020
+KB 24.11.2021
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 03.11.2020 | 04.11.2020 | Erlass | Erstfassung | KB 04.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 1 | geändert | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2 | geändert | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. a) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. b) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 21.11.2020 |
-| 15.12.2020 | 21.12.2020 | § 3 Abs. 3 | aufgehoben | KB 19.12.2020 |
-| 15.12.2020 | 21.12.2020 | § 3b Abs. 1, lit. c) | geändert | KB 19.12.2020 |
-| 15.12.2020 | 21.12.2020 | § 3c | aufgehoben | KB 19.12.2020 |
-| 19.01.2021 | 23.01.2021 | § 5 Abs. 1 | geändert | KB 20.01.2021 |
-| 24.02.2021 | 01.03.2021 | § 3a Abs. 1 | aufgehoben | KB 27.02.2021 |
-| 24.02.2021 | 01.03.2021 | § 3a Abs. 2 | geändert | KB 27.02.2021 |
-| 24.02.2021 | 01.03.2021 | § 3a Abs. 2<sup>bis</sup> | aufgehoben | KB 27.02.2021 |
-| 24.02.2021 | 01.03.2021 | § 3a Abs. 3 | geändert | KB 27.02.2021 |
-| 24.02.2021 | 01.03.2021 | § 3b Abs. 1, lit. b ) | geändert | KB 27.02.2021 |
-| 24.02.2021 | 01.03.2021 | § 4 Abs. 2, lit. a) | geändert | KB 27.02.2021 |
-| 24.02.2021 | 01.03.2021 | § 4 Abs. 2, lit. b) | geändert | KB 27.02.2021 |
-| 24.02.2021 | 01.03.2021 | § 4 Abs. 3 | eingefügt | KB 27.02.2021 |
-| 30.03.2021 | 01.04.2021 | § 2 | aufgehoben | KB 31.03.2021 |
-| 30.03.2021 | 01.04.2021 | § 3 | aufgehoben | KB 31.03.2021 |
-| 30.03.2021 | 01.04.2021 | § 3b | aufgehoben | KB 31.03.2021 |
-| 30.03.2021 | 01.04.2021 | § 5 | aufgehoben | KB 31.03.2021 |
-| 14.04.2021 | 19.04.2021 | § 3d | eingefügt | KB 17.04.2021, KB 29.05.2021 |
-| 14.04.2021 | 19.04.2021 | § 3d Abs. 1 | geändert | KB 17.04.2021, KB 29.05.2021 |
-| 27.04.2021 | 01.05.2021 | § 3a | aufgehoben | KB 05.05.2021 |
+| 22.11.2021 | 24.11.2021 | Erlass | Erstfassung | KB 24.11.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 03.11.2020 | 04.11.2020 | Erstfassung | KB 04.11.2020 |
-| § 2 | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
-| § 3 | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
-| § 3 Abs. 1 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
-| § 3 Abs. 2 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
-| § 3 Abs. 2, lit. a) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. b) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. c) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. d) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. e) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 3 | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
-| § 3a | 27.04.2021 | 01.05.2021 | aufgehoben | KB 05.05.2021 |
-| § 3a Abs. 1 | 24.02.2021 | 01.03.2021 | aufgehoben | KB 27.02.2021 |
-| § 3a Abs. 2 | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
-| § 3a Abs. 2<sup>bis</sup> | 24.02.2021 | 01.03.2021 | aufgehoben | KB 27.02.2021 |
-| § 3a Abs. 3 | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
-| § 3b | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
-| § 3b Abs. 1, lit. b ) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
-| § 3b Abs. 1, lit. c) | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
-| § 3c | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
-| § 3d | 14.04.2021 | 19.04.2021 | eingefügt | KB 17.04.2021, KB 29.05.2021 |
-| § 3d Abs. 1 | 14.04.2021 | 19.04.2021 | geändert | KB 17.04.2021, KB 29.05.2021 |
-| § 4 Abs. 2, lit. a) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
-| § 4 Abs. 2, lit. b) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
-| § 4 Abs. 3 | 24.02.2021 | 01.03.2021 | eingefügt | KB 27.02.2021 |
-| § 5 | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
-| § 5 Abs. 1 | 19.01.2021 | 23.01.2021 | geändert | KB 20.01.2021 |
+| Erlass | 22.11.2021 | 24.11.2021 | Erstfassung | KB 24.11.2021 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
-[^5]: Die Befristung von § 4 wird neu bis 3. Juli 2021 festgelegt. (RRB vom 25.05.2021, KB 29.05.2021)
