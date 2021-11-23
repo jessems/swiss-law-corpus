@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela"
 lang: "de"
-version: "2021-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20210319/de/xml/fedlex-data-admin-ch-eli-cc-2018-191-20210319-de-xml-1.xml"
+version: "2021-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20211124/de/xml/fedlex-data-admin-ch-eli-cc-2018-191-20211124-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Venezuela
 
-vom 28. März 2018 (Stand am 19. März 2021) (Stand am 19. März 2021)
+vom 28. März 2018 (Stand am 24. November 2021) (Stand am 24. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -150,7 +150,7 @@ Anhang 1
 
 (Art. 2 Abs. 1 Bst. a, 3 Abs. 1, 6 Bst. a und 10)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^4]
 
 Anhang 2
 
@@ -158,7 +158,7 @@ Anhang 2
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^4] (KMV) und nicht von Anhang 3 GKV[^5] erfasst werden;
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^5] (KMV) und nicht von Anhang 3 GKV[^6] erfasst werden;
 - 2 Waffenzielgeräte aller Art, die nicht bereits von Anhang 1 KMV und nicht von den Anhängen 3 und 5 GKV erfasst werden;
 - 3
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
@@ -243,5 +243,6 @@ Ausgenommen von den Ziffern 1–3 ist:
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^3]: SR 946.202.1
-[^4]: SR 514.511
-[^5]: SR 946.202.1
+[^4]: In der AS nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^5]: SR 514.511
+[^6]: SR 946.202.1
