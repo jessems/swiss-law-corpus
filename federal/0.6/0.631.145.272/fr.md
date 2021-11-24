@@ -4,20 +4,22 @@ sr: "0.631.145.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633"
 title: "Convention douanière du 15 janvier 1958 relative aux pièces de rechange utilisées pour la réparation des wagons EUROP"
 lang: "fr"
-version: "1984-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633/19840201/fr/xml/fedlex-data-admin-ch-eli-cc-1960-1573_1633_1633-19840201-fr-xml-1.xml"
+version: "2021-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633/20211125/fr/xml/fedlex-data-admin-ch-eli-cc-1960-1573_1633_1633-20211125-fr-xml-5.xml"
 format: "akn"
 ---
 
-0.631.145.272 (Etat le 5 novembre 1999)Nicht löschen bitte "[^1] " !!
-
 0.631.145.272
+
+<sup></sup>RO **1960** 1633; FF **1960** I 725
 
 Texte original
 
 Convention douanière relative <br>aux pièces de rechange utilisées <br>pour la réparation des wagons EUROP
 
-Conclue à Genève le 15 janvier 1958<br>Approuvée par l’Assemblée fédérale le 10 mars 1960[^2]<br>Instrument de ratification déposé par la Suisse le 7 juillet 1960<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1961
+Conclue à Genève le 15 janvier 1958<br>Approuvée par l’Assemblée fédérale le 10 mars 1960[^1]<br>Instrument de ratification déposé par la Suisse le 7 juillet 1960<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1961
+
+(État le 25 novembre 2021)
 
 Les parties contractantes,
 
@@ -38,7 +40,7 @@ Aux fins de la présente Convention, on entend
 
 ###### Art. 2
 
-Une administration utilisatrice peut monter sur des wagons EUROP des pièces de rechange provenant de ses stocks, à condition
+Une administration utilisatrice peut monter sur des wagons EUROP des pièces de rechange provenant de ses stocks, à condition:
 
 - a. Que ces pièces aient été soumises dans le pays de cette administration aux droits et taxes intérieurs et, le cas échéant, aux droits et taxes d’entrée;
 - b. Que le montage n’entraîne pas la restitution de droits ou taxes ou l’octroi de tout ou partie d’autres avantages éventuellement prévus en cas d’exportation.
@@ -126,38 +128,23 @@ Fait à Genève, le quinze janvier mil neuf cent cinquante‑huit, en un seul ex
 
 (Suivent les signatures)
 
-Champ d’application de la convention le 1
+Champ d’application de la convention le 25 novembre 2021
 
-er
-
-avril 1984
-
-| Etats parties | Ratification<br>Signature sans rèserve<br>de ratification (Si) |  | Entrée en vigueur |  |
+| Etats parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| [tab]République fédérale<br>d’Allemagne* | 21 octobre | 1960 | 1<sup>er</sup> janvier | 1961 |
+| [tab]Allemagne | 21 octobre | 1960 | 1<sup>er</sup> janvier | 1961 |
 | Autriche | 3 mars | 1959 | 1<sup>er</sup> janvier | 1961 |
 | Belgique | 10 septembre | 1959 | 1<sup>er</sup> janvier | 1961 |
-| Danemark | 5 février | 1958 Si | 1<sup>er</sup> janvier | 1961 |
 | France | 19 août | 1959 | 1<sup>er</sup> janvier | 1961 |
 | Italie | 8 mars | 1960 | 1<sup>er</sup> janvier | 1961 |
-| Luxembourg | 19 février | 1960 | 1<sup>er</sup> janvier | 1961 |
-| Pays‑Bas* | 7 mai | 1959 | 1<sup>er</sup> janvier | 1961 |
+| Pays‑Bas* <sup>a</sup> | 7 mai | 1959 | 1<sup>er</sup> janvier | 1961 |
 | Suisse* | 7 juillet | 1960 | 1<sup>er</sup> janvier | 1961 |
-| * | Déclarations, voir ci-après. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-# Déclarations
-
-République fédérale d’Allemagne
-
-La convention s’applique également à Berlin (Ouest).
-
-Pays‑Bas
-
-La signature a été apposée pour le Royaume en Europe.
+Déclarations
 
 Suisse
 
 La convention s’applique également à la Principauté de Liechtenstein, aussi longtemps que celle‑ci reste liée à la Suisse par un traité d’union douanière.
 
-[^1]: RO 1960 1633; FF 1960 I 725
-[^2]: RO 1960 1085
+[^1]: RO 1960 1085

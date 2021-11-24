@@ -4,20 +4,22 @@ sr: "0.631.145.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633"
 title: "Zollabkommen vom 15. Januar 1958 über die zur Ausbesserung von EUROP-Wagen verwendeten Ersatzteile"
 lang: "de"
-version: "1984-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633/19840201/de/xml/fedlex-data-admin-ch-eli-cc-1960-1573_1633_1633-19840201-de-xml-1.xml"
+version: "2021-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633/20211125/de/xml/fedlex-data-admin-ch-eli-cc-1960-1573_1633_1633-20211125-de-xml-5.xml"
 format: "akn"
 ---
 
-0.631.145.272Nicht löschen bitte „[^1] „ !! (Stand am 5. November 1999)
-
 0.631.145.272
 
-Übersetzung*[^2]*
+AS **1960** 1573; BBl **1960** I 705
 
-Zollabkommen<br>über die zur Ausbesserung von EUROP‑Wagen<br>verwendeten Ersatzteile
+Übersetzung
 
-Abgeschlossen in Genf am 15. Januar 1958<br>Von der Bundesversammlung genehmigt am 10. März 1960[^3]<br>Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 1960<br>In Kraft getreten für die Schweiz am 1. Januar 1961
+Zollabkommen <br>über die zur Ausbesserung von EUROP‑Wagen <br>verwendeten Ersatzteile
+
+Abgeschlossen in Genf am 15. Januar 1958 <br>Von der Bundesversammlung genehmigt am 10. März 1960[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 1960 <br>In Kraft getreten für die Schweiz am 1. Januar 1961
+
+(Stand am 25. November 2021)
 
 Die Vertragsparteien,
 
@@ -29,7 +31,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 1
 
-Im Sinne dieses Abkommens bedeutet der Begriff
+Im Sinne dieses Abkommens bedeutet der Begriff:
 
 - a. «Eingangsabgaben» die Zölle sowie alle aus Anlass der Einfuhr zu erhebenden Abgaben;
 - b. «EUROP‑Wagen» diejenigen Wagen, die nach den zu diesem Zweck von den beteiligten Eisenbahnverwaltungen vereinbarten Bestimmungen gemeinschaftlich benutzt werden;
@@ -38,7 +40,7 @@ Im Sinne dieses Abkommens bedeutet der Begriff
 
 ###### Art. 2
 
-Eine benutzende Verwaltung darf Ersatzteile aus ihren Beständen in EUROP‑Wagen einbauen unter der Bedingung, dass
+Eine benutzende Verwaltung darf Ersatzteile aus ihren Beständen in EUROP‑Wagen einbauen unter der Bedingung, dass:
 
 - a. für diese Ersatzteile im Lande dieser Verwaltung die inneren Abgaben und gegebenenfalls die Eingangsabgaben entrichtet worden sind;
 - b. der Einbau weder die Rückerstattung von Abgaben noch die volle oder teilweise Gewährung sonstiger für die Ausfuhr etwa vorgesehener Vergünstigungen zur Folge hat.
@@ -49,7 +51,9 @@ EUROP‑Wagen, die von einer benutzenden Verwaltung unter Verwendung von Ersatzt
 
 ###### Art. 4
 
-<sup>1</sup> Verwendet eine benutzende Verwaltung zur Ausbesserung von EUROP‑Wagen Ersatzteile aus den Beständen der Eigentumsverwaltungen, so werden diese Ersatzteile zur vorübergehenden Einfuhr in das Land der benutzenden Verwaltung ohne Erhebung von Eingangsabgaben zugelassen unter der Voraussetzung, dass
+<sup>1</sup>
+
+Verwendet eine benutzende Verwaltung zur Ausbesserung von EUROP‑Wagen Ersatzteile aus den Beständen der Eigentumsverwaltungen, so werden diese Ersatzteile zur vorübergehenden Einfuhr in das Land der benutzenden Verwaltung ohne Erhebung von Eingangsabgaben zugelassen unter der Voraussetzung, dass:
 
 - a. für diese Ersatzteile die inneren Abgaben und gegebenenfalls die Eingangsabgaben im Lande der Eigentumsverwaltung entrichtet worden sind;
 - b. die Versendung dieser Ersatzteile an die benutzende Verwaltung weder die Rückerstattung von Abgaben noch die volle oder teilweise Gewährung sonstiger für die Ausfuhr etwa vorgesehener Vergünstigungen zur Folge gehabt hat.
@@ -60,7 +64,9 @@ EUROP‑Wagen, die von einer benutzenden Verwaltung unter Verwendung von Ersatzt
 
 ###### Art. 5
 
-<sup>1</sup> Die Mitgliedsländer der Wirtschaftskommission für Europa sowie die nach Absatz 8 des der Kommission erteilten Auftrages in beratender Eigenschaft zu der Kommission zugelassenen Länder können Vertragsparteien dieses Abkommens werden
+<sup>1</sup>
+
+Die Mitgliedsländer der Wirtschaftskommission für Europa sowie die nach Absatz 8 des der Kommission erteilten Auftrages in beratender Eigenschaft zu der Kommission zugelassenen Länder können Vertragsparteien dieses Abkommens werden:
 
 - a. durch Unterzeichnung;
 - b. durch Ratifikation, nachdem sie das Abkommen unter dem Vorbehalt der Ratifikation unterzeichnet haben;
@@ -125,35 +131,23 @@ Geschehen zu Genf, am fünfzehnten Januar neunzehnhundertachtundfünfzig, in ein
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Abkommens am 1. April 1984
+Geltungsbereich am 25. November 2021
 
-| Vertragsstaaten | Ratifikation<br>Unterzeichnung ohne<br>Ratifikationsvorbehalt (U) | Inkrafttreten |  |  |
+| Vertragsstaaten | Ratifikation | Inkrafttreten |  |  |
 |---|---|---|---|---|
-| Dänemark | 5. Februar | 1958 U | 1. Januar | 1961 |
-| Bundesrepublik Deutschland* | 21. Oktober | 1960 | 1. Januar | 1961 |
+| Bundesrepublik Deutschland | 21. Oktober | 1960 | 1. Januar | 1961 |
 | Belgien | 10. September | 1959 | 1. Januar | 1961 |
 | Frankreich | 19. August | 1959 | 1. Januar | 1961 |
 | Italien | 8. März | 1960 | 1. Januar | 1961 |
-| Luxemburg | 19. Februar | 1960 | 1. Januar | 1961 |
-| Niederlande* | 7. Mai | 1959 | 1. Januar | 1961 |
+| Niederlande* <sup>a</sup> | 7. Mai | 1959 | 1. Januar | 1961 |
 | Österreich | 3. März | 1959 | 1. Januar | 1961 |
 | Schweiz* | 7. Juli | 1960 | 1. Januar | 1961 |
-| * | Erklärungen siehe hiernach. |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werdenn.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-# Erklärungen
-
-Bundesrepublik Deutschland
-
-Das Abkommen gilt auch für Berlin (West).
-
-Niederlande
-
-Die Unterzeichnung gilt für das Königreich in Europa.
+Erklärungen
 
 Schweiz
 
 Das Abkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange dieses durch einen Zollanschlussvertrag mit der Schweiz verbunden ist.
 
-[^1]: AS 1960 1573; BBl 1960 I 705
-[^2]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^3]: AS 1960 1037
+[^1]: AS 1960 1037
