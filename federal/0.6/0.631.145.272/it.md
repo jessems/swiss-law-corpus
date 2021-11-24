@@ -4,20 +4,22 @@ sr: "0.631.145.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633"
 title: "Convenzione doganale del 15 gennaio 1958 concernente i pezzi di ricambio per la riparazione dei carri EUROP"
 lang: "it"
-version: "1984-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633/19840201/it/xml/fedlex-data-admin-ch-eli-cc-1960-1573_1633_1633-19840201-it-xml-1.xml"
+version: "2021-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1573_1633_1633/20211125/it/xml/fedlex-data-admin-ch-eli-cc-1960-1573_1633_1633-20211125-it-xml-5.xml"
 format: "akn"
 ---
 
-0.631.145.272 (Stato 5 novembre 1999)Nicht löschen bitte "[^1] " !!
-
 0.631.145.272
 
-Traduzione*[^2]*
+<sup></sup>RU **1960** 1633; FF **1960** I 705 ediz. ted. 725 ediz. franc.
+
+Traduzione
 
 Convenzione doganale<br>concernente i pezzi di ricambio<br>per la riparazione dei carri EUROP
 
-Conchiusa a Ginevra il 15 gennaio 1958<br>Approvata dall’Assemblea federale il 10 marzo 1960[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 7 luglio 1960<br>Entrata in vigore per la Svizzera il 1° gennaio 1961
+Conchiusa a Ginevra il 15 gennaio 1958<br>Approvata dall’Assemblea federale il 10 marzo 1960[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 7 luglio 1960<br>Entrata in vigore per la Svizzera il 1° gennaio 1961
+
+(Stato 25 novembre 2021)
 
 Le parti contraenti,
 
@@ -128,31 +130,23 @@ Fatto a Ginevra, il quindici di gennaio millenovecentocinquantotto, in un solo e
 
 (Seguono le firme)
 
-Campo d’applicazione della convenzione il 1° aprile 1984
+Campo d’applicazione il 25 novembre 2021
 
-| Stati partecipanti | Ratificazione<br>Firma senza riserva<br>di ratificazione (Fi) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratificazione |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 3 marzo | 1959 | 1° gennaio | 1961 |
 | Belgio | 10 settembre | 1959 | 1° gennaio | 1961 |
-| Danimarca | 5 febbraio | 1958 Fi | 1° gennaio | 1961 |
 | Francia | 19 agosto | 1959 | 1° gennaio | 1961 |
 | Germania | 21 ottobre | 1960 | 1° gennaio | 1961 |
 | Italia | 8 marzo | 1960 | 1° gennaio | 1961 |
-| Lussemburgo | 19 febbraio | 1960 | 1° gennaio | 1961 |
-| Paesi Bassi* | 7 maggio | 1959 | 1° gennaio | 1961 |
-| Svizzera | 7 luglio | 1960 | 1° gennaio | 1961 |
-| * | Dichiarazioni, vedi qui di seguito. |  |  |  |
+| Paesi Bassi* <sup>a</sup> | 7 maggio | 1959 | 1° gennaio | 1961 |
+| Svizzera* | 7 luglio | 1960 | 1° gennaio | 1961 |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, non sono pubblicate nella RU, ad ececzione di quelle della Svizzera Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 # Dichiarazioni
-
-Paesi Bassi
-
-La firma vale per il Regno in Europa.
 
 Svizzera
 
 La Convenzione s’applica parimenti al Principato del Liechtenstein fintantoché esso sarà vincolato alla Svizzera da un trattato d’unione doganale.
 
-[^1]: RU 1960 1633; FF 1960 I 705 ediz. ted. 725 ediz. franc.
-[^2]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^3]: RU 1960 1081
+[^1]: RU 1960 1081
