@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen)"
 lang: "de"
-version: "2021-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20210715/de/xml/fedlex-data-admin-ch-eli-cc-2006-54-20210715-de-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20211126/de/xml/fedlex-data-admin-ch-eli-cc-2006-54-20211126-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 14. September 2005
 
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 15. Juli 2021)
+(Stand am 26. November 2021)
 
 Die Vertragsparteien,
 
@@ -2448,7 +2448,7 @@ VOC-Höchstgehalt von Produkten für die Fahrzeugreparaturlackierung
 - (c) Architectural coatings – 40 C.F.R. Part 59, Subpart D; und
 - (d) Aerosol coatings – 40 C.F.R. Part 59, Subpart E.»
 
-Geltungsbereich am 22. Dezember 2017
+Geltungsbereich am 26. November 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -2456,6 +2456,7 @@ Geltungsbereich am 22. Dezember 2017
 | Bulgarien* | 5. Juli | 2005 | 3. Oktober | 2005 |
 | Dänemark <sup>a</sup> | 11. Juni | 2002 | 17. Mai | 2005 |
 | Deutschland | 21. Oktober | 2004 | 17. Mai | 2005 |
+| Estland<sup>*</sup> | 7. Oktober | 2019 B | 5. Januar | 2020 |
 | Europäische Union | 23. Juni | 2003 B | 17. Mai | 2005 |
 | Finnland | 23. Dezember | 2003 | 17. Mai | 2005 |
 | Frankreich | 10. April | 2007 | 9. Juli | 2007 |
@@ -2464,6 +2465,7 @@ Geltungsbereich am 22. Dezember 2017
 | Lettland | 25. Mai | 2004 | 17. Mai | 2005 |
 | Litauen | 2. April | 2004 B | 17. Mai | 2005 |
 | Luxemburg | 7. August | 2001 | 17. Mai | 2005 |
+| Malta | 9. März | 2021 B | 7. Juni | 2021 |
 | Niederlande* <sup>b</sup> | 5. Februar | 2004 | 17. Mai | 2005 |
 | Nordmazedonien | 5. Juni | 2014 B | 3. September | 2014 |
 | Norwegen | 30. Januar | 2002 | 17. Mai | 2005 |
@@ -2479,7 +2481,7 @@ Geltungsbereich am 22. Dezember 2017
 | Vereinigte Staaten* | 22. November | 2004 | 17. Mai | 2005 |
 | Vereinigtes Königreich* | 8. Dezember | 2005 | 8. März | 2005 |
 | Zypern | 11. April | 2007 B | 10. Juli | 2007 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werdenn.<sup>a</sup>Das Prot. gilt nicht für die Färöer und Grönland.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werdenn.<sup>a</sup>Das Prot. gilt nicht für die Färöer und Grönland.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Die Änd. vom 4. Mai 2012 (SR 0.814.327.1; AS 2019 2709) ist im vorliegenden Text eingebaut, gilt aber nur im Verhältnis zu jenen Staaten, die ihr beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
 [^2]: AS 2006 257
