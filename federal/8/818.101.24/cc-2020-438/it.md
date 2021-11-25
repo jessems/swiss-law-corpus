@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211116/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211116-it-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211126/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211126-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 16 novembre 2021) (Stato 16 novembre 2021)
+del 19 giugno 2020 (Stato 26 novembre 2021) (Stato 26 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -529,7 +529,7 @@ I test rapidi SARS-CoV-2 per uso professionale utilizzati sulla base dell’arti
 
 Allegato 1
 
-(art. 3 cpv. 3, 4 cpv. 2<sup>ter</sup> e 5)
+(art. 3 cpv. 3, 4 cpv. 2<sup>ter</sup> e art. 5)
 
 # Elenco dei Paesi e delle regioni a rischio
 
@@ -551,12 +551,10 @@ Tutti gli Stati e regioni al di fuori dello spazio Schengen, tranne:
 - – Croazia
 - – Emirati Arabi Uniti
 - – Giordania
-- – Hong Kong
 - – Irlanda
 - – Kuwait
 - – Macao
 - – Monaco
-- – Namibia
 - – Nuova Zelanda
 - – Perù
 - – Qatar
@@ -564,12 +562,20 @@ Tutti gli Stati e regioni al di fuori dello spazio Schengen, tranne:
 - – Ruanda
 - – San Marino
 - – Santa Sede
-- – Singapore
-- – Taiwan
-- – Ucraina
+- – Taiwan (Taipei cinese)
 - – Uruguay
 
 ## 2. Paesi e regioni a rischio con una variante del virus SARS-CoV-2 che presenta un rischio di contagio più elevato o un decorso più grave della malattia rispetto alla variante del virus diffusa nello spazio Schengen (art. 3 cpv. 2 lett. b)
+
+- – Botswana
+- – Eswatini
+- – Hong Kong
+- – Israele
+- – Lesotho
+- – Mozambico
+- – Namibia
+- – Sudafrica
+- – Zimbabwe
 
 Allegato 1a
 
@@ -594,11 +600,19 @@ Allegato 2
 
 Allegato 3
 
+(art. 9 cpv. 3)
+
 # Restrizioni del traffico transfrontaliero delle persone
 
 Il traffico delle persone dai seguenti Stati in Svizzera è vietato:
 
-...
+- – Botswana
+- – Eswatini
+- – Lesotho
+- – Mozambico
+- – Namibia
+- – Sudafrica
+- – Zimbabwe
 
 Allegato 4
 
