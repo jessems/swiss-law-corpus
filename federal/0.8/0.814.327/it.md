@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocollo del 30 novembre 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2021-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20210715/it/xml/fedlex-data-admin-ch-eli-cc-2006-54-20210715-it-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20211126/it/xml/fedlex-data-admin-ch-eli-cc-2006-54-20211126-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ RU **2006** 259; FF **2004** 2633
 
 Traduzione
 
-Protocollo<br>alla Convenzione sull’inquinamento atmosferico transfrontaliero<br>a grande distanza, del 1979, relativo alla riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico**[^1]**
+Protocollo<br>alla Convenzione sull’inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico**[^1]**
 
-Concluso a Göteborg il 30 novembre 1999
+Concluso a Göteborg il 30 novembre 19990<br>Approvato dall’Assemblea federale il 18 marzo 2005[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 14 settembre 2005<br>Entrato in vigore per la Svizzera il 13 dicembre 2005
 
-Approvato dall’Assemblea federale il 18 marzo 2005[^2]
-
-Ratificato con strumenti depositati dalla Svizzera il 14 settembre 2005
-
-Entrato in vigore per la Svizzera il 13 dicembre 2005
-
-(Stato 15 luglio 2021)
+(Stato 26 novembre 2021)
 
 Le Parti,
 
@@ -2439,7 +2433,7 @@ Contenuto massimo di COV nei prodotti per carrozzeria
 - c) Architectural coatings – 40 C.F.R., parte 59, sottoparte D; e
 - d) Aerosol coatings – 40 C.F.R., parte 59, sottoparte E.
 
-Campo d’applicazione il 22 dicembre 2017
+Campo d’applicazione il 26 novembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -2450,6 +2444,7 @@ Campo d’applicazione il 22 dicembre 2017
 | Cipro | 11 aprile | 2007 A | 10 luglio | 2007 |
 | Croazia* | 7 ottobre | 2008 | 5 gennaio | 2009 |
 | Danimarca <sup>a</sup> | 11 giugno | 2002 | 17 maggio | 2005 |
+| Estonia<sup>*</sup> | 7 ottobre | 2019 A | 5 gennaio | 2020 |
 | Finlandia | 23 dicembre | 2003 | 17 maggio | 2005 |
 | Francia | 10 aprile | 2007 | 9 luglio | 2007 |
 | Germania | 21 ottobre | 2004 | 17 maggio | 2005 |
@@ -2457,6 +2452,7 @@ Campo d’applicazione il 22 dicembre 2017
 | Lituania | 2 aprile | 2004 A | 17 maggio | 2005 |
 | Lussemburgo | 7 agosto | 2001 | 17 maggio | 2005 |
 | Macedonia del Nord | 1° novembre | 2010 A | 30 gennaio | 2011 |
+| Malta | 9 marzo | 2021 A | 7 giugno | 2021 |
 | Norvegia | 30 gennaio | 2002 | 17 maggio | 2005 |
 | Paesi Bassi<sup>*</sup> <sup>b</sup> | 5 febbraio | 2004 | 17 maggio | 2005 |
 | Portogallo | 16 febbraio | 2005 | 17 maggio | 2005 |
@@ -2470,7 +2466,7 @@ Campo d’applicazione il 22 dicembre 2017
 | Svizzera | 14 settembre | 2005 | 13 dicembre | 2005 |
 | Ungheria | 13 novembre | 2006 | 11 febbraio | 2007 |
 | Unione europea | 23 giugno | 2003 A | 17 maggio | 2005 |
-| * Riserve e dichiarazioni.[tab]Le riserve e dichiarazioni non sono pubblicate nella RU. <br>Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup>Il Prot. non s’applica né alle Isole Färöer né alla Groenlandia.<sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.[tab]Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet della Commissione economica per l’Europa delle Nazioni Unite: www.unece.org > About UNECE > Legal instruments, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup>Il Prot. non s’applica né alle Isole Färöer né alla Groenlandia.<sup>b</sup>Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Le mod. del 4 mag. 2012 (RS 0.814.327.1; RU 2019 2709) sono inserite nel presente testo. Queste valgono però soltanto nei rapporti tra gli Stati che le hanno ratificate. Vedi dunque lo specifico campo d’applicazione del testo RS citato tra parentesi.
 [^2]: RU 2006 257
