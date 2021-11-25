@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211116/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211116-fr-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211126/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211126-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 16 novembre 2021)
+du 19 juin 2020 (Etat le 26 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -529,11 +529,11 @@ Les tests rapides SARS-CoV-2 avec application par un professionnel autorisés en
 
 Annexe 1
 
-(art. 3, al. 3, 4, al. 2<sup>ter</sup>, et 5)
+(art. 3, al. 3, 4, al. 2<sup>ter</sup>, et art. 5)
 
-**Liste des pays et régions à risque**
+# Liste des pays et régions à risque
 
-# 1. Liste des pays et régions à risque (art. 3, al. 2, let. a)
+## 1. Liste des pays et régions à risque (art. 3, al. 2, let. a)
 
 Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 
@@ -550,13 +550,11 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 - – Corée (Sud)
 - – Croatie
 - – Émirats arabes unis
-- – Hong Kong
 - – Irlande
 - – Jordanie
 - – Koweït
 - – Macao
 - – Monaco
-- – Namibie
 - – Nouvelle-Zélande
 - – Pérou
 - – Qatar
@@ -564,12 +562,20 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 - – Rwanda
 - – Saint-Marin
 - – Saint-Siège
-- – Singapour
-- – Taïwan
+- – Taïwan (Taipei chinois)
 - – Uruguay
-- – Ukraine
 
-# 2. Pays et régions à risque avec un variant du virus SARS-CoV-2 dont le risque d’infection ou d’évolution grave de la maladie est plus élevé que pour le variant du virus qui prévaut dans l’espace Schengen (art. 3, al. 2, let. b)
+## 2. Pays et régions à risque avec un variant du virus SARS-CoV-2 dont le risque d’infection ou d’évolution grave de la maladie est plus élevé que pour le variant du virus qui prévaut dans l’espace Schengen (art. 3, al. 2, let. b)
+
+- – Afrique du Sud
+- – Botswana
+- – Eswatini
+- – Hong Kong
+- – Israël
+- – Lesotho
+- – Mozambique
+- – Namibie
+- – Zimbabwe
 
 Annexe 1a
 
@@ -600,7 +606,13 @@ Annexe 3
 
 La circulation des personnes entre les États suivants et la Suisse est interdite:
 
-...
+- – Afrique du Sud
+- – Botswana
+- – Eswatini
+- – Lesotho
+- – Mozambique
+- – Namibie
+- – Zimbabwe
 
 Annexe 4
 

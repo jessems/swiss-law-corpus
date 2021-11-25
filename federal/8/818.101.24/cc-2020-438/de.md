@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211116/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211116-de-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211126/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211126-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 16. November 2021)
+vom 19. Juni 2020 (Stand am 26. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -529,7 +529,7 @@ Gestützt auf Artikel 24*a* des bisherigen Rechts zulässige Sars-CoV-2-Schnellt
 
 Anhang 1
 
-(Art. 3 Abs. 3, 4 Abs. 2<sup>ter</sup> und 5)
+(Art. 3 Abs. 3, Art. 4 Abs. 2<sup>ter</sup> und Art. 5)
 
 # Liste der Risikoländer und -regionen
 
@@ -537,14 +537,13 @@ Anhang 1
 
 Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 
-- – Andorra
-- – Argentinien
+- [tab] Andorra
+- [tab] Argentinien
 - – Australien
 - – Bahrain
 - – Bulgarien
 - – Chile
 - – Heiliger Stuhl
-- – Hongkong
 - – Irland
 - – Jordanien
 - – Kanada
@@ -555,21 +554,28 @@ Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 - – Kuwait
 - – Macau
 - – Monaco
-- – Namibia
 - – Neuseeland
 - – Peru
 - – Ruanda
 - – Rumänien
 - – San Marino
 - – Saudi-Arabien
-- – Singapur
-- – Taiwan
-- – Ukraine
+- – Taiwan (Chinesisches Taipei)
 - – Uruguay
 - – Vereinigte Arabische Emirate
 - – Zypern
 
 ## 2. Risikoländer und -regionen mit einer Variante des <br>Virus Sars-CoV-2, von der im Vergleich zu der im Schengen-Raum verbreiteten Virusvariante eine höhere Gefahr der Ansteckung oder eines schweren Krankheitsverlaufs ausgeht (Art. 3 Abs. 2 Bst. b)
+
+- – Botsuana
+- – Eswatini
+- – Hongkong
+- – Israel
+- – Lesotho
+- – Mosambik
+- – Namibia
+- – Simbabwe
+- – Südafrika
 
 Anhang 1a
 
@@ -599,6 +605,14 @@ Anhang 3
 # Einschränkungen des grenzüberschreitenden Personenverkehrs
 
 Der Personenverkehr aus folgenden Staaten in die Schweiz ist untersagt:
+
+- – Botsuana
+- – Eswatini
+- – Lesotho
+- – Mosambik
+- – Namibia
+- – Simbabwe
+- – Südafrika
 
 Anhang 4
 
