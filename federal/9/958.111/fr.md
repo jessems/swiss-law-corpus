@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordonnance du 3 décembre 2015 de l'Autorité fédérale de surveillance des marchés financiers sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance de la FINMA sur l'infrastructure des marchés financiers, OIMF-FINMA)"
 short: "OIMF-FINMA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-855-20210101-fr-xml-3.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/fr/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de l’Autorité fédérale de surveillance des marchés financier
 
 (Ordonnance de la FINMA sur l’infrastructure des marchés financiers, OIMF-FINMA)
 
-du 3 décembre 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 3 décembre 2015 (Etat le 26 novembre 2021)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -366,7 +366,7 @@ Dans les cas énumérés ci-après, les indications prévues à l’al. 1 doiven
   - 4. le prix d’exercice,
   - 5. la durée d’exercice,
   - 6. le genre d’exercice;
-- e. s’agissant de placements collectifs de capitaux selon l’art. 18, al. 3: l’indication que les conditions de l’art. 18, al. 4, sont remplies;
+- e.[^25] s’agissant de placements collectifs de capitaux selon l’art. 18, al. 3: l’indication que les conditions de l’art. 18, al. 5, sont remplies;
 - f.
   s’agissant des actes juridiques prévus à l’art. 17:
   - 1. le pourcentage des droits de vote, le type et la quantité de titres de participation ou de dérivés de participation au sens de l’art. 15 qui ont été transférés et les droits de vote qu’ils confèrent,
@@ -516,7 +516,7 @@ Il y a notamment justes motifs dans les cas suivants:
 Il n’y a pas d’obligation de présenter une offre dans les cas suivants:
 
 - a. lors d’une opération d’assainissement, le dépassement du seuil résulte directement de la réduction de capital suivie de sa réaugmentation immédiate pour absorber une perte;
-- b.[^25] des banques ou des maisons de titres selon la LEFin, seules ou sous forme de syndicat, prennent ferme des titres de participation lors d’une émission et s’engagent à revendre le nombre de titres de participation dépassant le seuil dans les trois mois suivant son dépassement, si cette revente a effectivement lieu dans le délai.
+- b.[^26] des banques ou des maisons de titres selon la LEFin, seules ou sous forme de syndicat, prennent ferme des titres de participation lors d’une émission et s’engagent à revendre le nombre de titres de participation dépassant le seuil dans les trois mois suivant son dépassement, si cette revente a effectivement lieu dans le délai.
 
 <sup>2</sup> Quiconque fait valoir une dérogation au sens de l’al. 1 ou de l’art. 136, al. 2, LIMF doit l’annoncer à la Commission des offres publiques d’acquisition. Celle-ci ouvre une procédure administrative dans les cinq jours de bourse lorsqu’elle a des raisons de penser que les conditions de l’al. 1 ne sont pas satisfaites.
 
@@ -598,7 +598,7 @@ L’abrogation et la modification d’autres actes législatifs sont réglées d
 
 ###### Art. 50 Disposition transitoire concernant la publicité des participations
 
-<sup>1</sup> Les déclarations effectuées en vertu de l’ancien droit restent valables. Les faits qui se sont produits avant l’entrée en vigueur de la LIMF[^26] et qui ne doivent être déclarés qu’en vertu de cette loi et de la présente ordonnance doivent être déclarés jusqu’au 31 mars 2016.
+<sup>1</sup> Les déclarations effectuées en vertu de l’ancien droit restent valables. Les faits qui se sont produits avant l’entrée en vigueur de la LIMF[^27] et qui ne doivent être déclarés qu’en vertu de cette loi et de la présente ordonnance doivent être déclarés jusqu’au 31 mars 2016.
 
 <sup>2</sup> Les faits survenus après l’entrée en vigueur de la présente ordonnance peuvent, dans un premier temps, être déclarés conformément à l’ancien droit jusqu’au 31 mars 2016, à condition de contenir une mention correspondante. La déclaration selon le nouveau droit doit parvenir à l’instance pour la publicité des participations compétente jusqu’au 31 mars 2016.
 
@@ -606,7 +606,7 @@ L’abrogation et la modification d’autres actes législatifs sont réglées d
 
 <sup>4</sup> Jusqu’à l’entrée en fonction de la plate-forme électronique de publication visée à l’al. 3, la société publie les déclarations dans la Feuille officielle suisse du commerce et dans au moins un des médias électroniques importants qui diffusent des informations boursières. Le moment de la communication de la déclaration aux médias électroniques est déterminant pour le respect du délai de l’art. 24, al. 2. La publication doit être transmise simultanément à l’instance pour la publicité des participations compétente.
 
-###### Art. 50a[^27] Disposition transitoire relative à la modification du 26 janvier 2017
+###### Art. 50a[^28] Disposition transitoire relative à la modification du 26 janvier 2017
 
 L’obligation de déclarer prévue à l’art. 10, al. 2, OIMF-FINMA, dans sa version modifiée le 26 janvier 2017, doit être remplie d’ici le 31 août 2017.
 
@@ -654,13 +654,13 @@ Annexe 2
 
 I
 
-L’ordonnance de la FINMA du 25 octobre 2008 sur les bourses[^28] est abrogée.
+L’ordonnance de la FINMA du 25 octobre 2008 sur les bourses[^29] est abrogée.
 
 II
 
 Les actes suivants sont modifiés comme suit:
 
-…[^29]
+…[^30]
 
 [^1]: RS 954.1
 [^2]: RS 954.11
@@ -686,8 +686,9 @@ Les actes suivants sont modifiés comme suit:
 [^22]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^23]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
 [^24]: Nouvelle teneur selon le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
-[^25]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
-[^26]: RS 958.1
-[^27]: Introduit par le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
-[^28]: [RO 2008 6521, 2011 6285, 2013 1117, 2014 4563]
-[^29]: Les mod. peuvent être consultées au RO 2015 5509.
+[^25]: Erratum du 26 nov. 2021 (RO 2021 775).
+[^26]: Nouvelle teneur selon l’annexe ch. 5 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^27]: RS 958.1
+[^28]: Introduit par le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 547).
+[^29]: [RO 2008 6521, 2011 6285, 2013 1117, 2014 4563]
+[^30]: Les mod. peuvent être consultées au RO 2015 5509.

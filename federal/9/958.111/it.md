@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordinanza del 3 dicembre 2015 dell'Autorità federale di vigilanza sui mercati finanziari sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza FINMA sull'infrastruttura finanziaria, OInFi-FINMA)"
 short: "OInFi-FINMA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-855-20210101-it-xml-3.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/it/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Autorità federale di vigilanza sui mercati finanziari sulle
 
 (Ordinanza FINMA sull’infrastruttura finanziaria, OInFi-FINMA)
 
-del 3 dicembre 2015 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 3 dicembre 2015 (Stato 26 novembre 2021) (Stato 26 novembre 2021)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -366,7 +366,7 @@ Oltre alle indicazioni di cui al capoverso 1, nei casi elencati qui di seguito o
   - 4. il prezzo di esercizio,
   - 5. il termine di esercizio,
   - 6. le modalità di esercizio;
-- e. nel caso di investimenti collettivi di capitale secondo l’articolo 18 capoverso 3, l’indicazione che i requisiti di cui all’articolo 18 capoverso 4 sono soddisfatti;
+- e.[^29] nel caso di investimenti collettivi di capitale secondo l’articolo 18 capoverso 3, l’indicazione che i requisiti di cui all’articolo 18 capoverso 5 sono soddisfatti;
 - f.
   nel caso dei negozi giuridici di cui all’articolo 17:
   - 1. la quota dei diritti di voto, la categoria e il numero dei titoli di partecipazione o dei derivati su titoli di partecipazione trasferiti ai sensi dell’articolo 15 e dei diritti di voto ad essi vincolati,
@@ -516,7 +516,7 @@ Importanti motivi sussistono in particolare se:
 L’obbligo di presentare un’offerta decade se:
 
 - a. il valore soglia è superato nell’ambito di un risanamento a seguito di una riduzione di capitale volta a compensare una perdita e del conseguente aumento di capitale;
-- b.[^29] banche o società di intermediazione mobiliare secondo la LIsFi, in autonomia o sotto forma di sindacato, assumono a fermo, nell’ambito di un’emissione, titoli di partecipazione e si impegnano ad alienare nuovamente il numero di titoli di partecipazione che supera il valore soglia stabilito entro tre mesi a decorrere dal superamento, e l’alienazione avviene parimenti effettivamente entro questo termine.
+- b.[^30] banche o società di intermediazione mobiliare secondo la LIsFi, in autonomia o sotto forma di sindacato, assumono a fermo, nell’ambito di un’emissione, titoli di partecipazione e si impegnano ad alienare nuovamente il numero di titoli di partecipazione che supera il valore soglia stabilito entro tre mesi a decorrere dal superamento, e l’alienazione avviene parimenti effettivamente entro questo termine.
 
 <sup>2</sup> La richiesta di deroga secondo il capoverso 1 o l’articolo 136 capoverso 2 LInFi deve essere dichiarata alla Commissione delle offerte pubbliche di acquisto. Quest’ultima avvia un procedimento amministrativo entro cinque giorni di borsa se ha motivo di presumere che le condizioni del capoverso 1 non siano adempiute.
 
@@ -606,7 +606,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>4</sup> Fino alla messa in esercizio di una piattaforma elettronica per la pubblicazione di cui al capoverso 3, la società pubblica le dichiarazioni sul Foglio ufficiale svizzero di commercio e in almeno uno dei principali media elettronici che diffondono informazioni borsistiche. Per l’osservanza del termine di cui all’articolo 24 capoverso 2 fa stato il momento della trasmissione della dichiarazione ai media elettronici. La pubblicazione deve essere trasmessa simultaneamente anche al competente organo per la pubblicità.
 
-###### Art. 50a[^30] Disposizione transitoria della modifica del 26 gennaio 2017
+###### Art. 50a[^31] Disposizione transitoria della modifica del 26 gennaio 2017
 
 L’obbligo di comunicazione di cui all’articolo 10 capoverso 2 OInFi-FINMA nella versione della modifica del 26 gennaio 2017 deve essere adempiuto entro il 31 agosto 2017.
 
@@ -654,13 +654,13 @@ Allegato 2
 
 I
 
-L’ordinanza FINMA del 25 ottobre 2008[^31] sulle borse è abrogata.
+L’ordinanza FINMA del 25 ottobre 2008[^32] sulle borse è abrogata.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^32]
+...[^33]
 
 [^1]: RS 954.1
 [^2]: RS 954.11
@@ -690,7 +690,8 @@ I seguenti atti normativi sono modificati come segue:
 [^26]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
 [^27]: Poiché gli offerenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento linguistico.
 [^28]: Nuovo testo giusta il n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
-[^29]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
-[^30]: Introdotto dal n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
-[^31]: [RU 2008 6521, 2011 6285, 2013 1117, 2014 4563]
-[^32]: Le mod. possono essere consultate alla RU 2015 5509.
+[^29]: Correzione del 26 nov. 2021 (RU 2021 775).
+[^30]: Nuovo testo giusta l’all. n. 5 dell’O della FINMA del 4 nov. 2020 sugli istituti finanziari, in vigore dal 1° gen. 2021 (RU 2020 5327).
+[^31]: Introdotto dal n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017 (RU 2017 547).
+[^32]: [RU 2008 6521, 2011 6285, 2013 1117, 2014 4563]
+[^33]: Le mod. possono essere consultate alla RU 2015 5509.
