@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211116/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211116-en-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211126/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211126-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 16 November 2021)
+of 19 June 2020 (Status as of 26 November 2021)
 
 The Swiss Federal Council,
 
@@ -550,13 +550,11 @@ All countries and regions outside the Schengen area, with the exception of:
 - – Croatia
 - – Cyprus
 - – Holy See
-- – Hong Kong
 - – Ireland
 - – Jordan
 - – Kuwait
 - – Macau
 - – Monaco
-- – Namibia
 - – New Zealand
 - – Qatar
 - – Peru
@@ -564,14 +562,22 @@ All countries and regions outside the Schengen area, with the exception of:
 - – Rwanda
 - – San Marino
 - – Saudi Arabia
-- – Singapore
 - – South Korea
-- – Taiwan
-- – Ukraine
+- – Taiwan (Chinese Taipei)
 - – United Arab Emirates
 - – Uruguay
 
 ## 2. High-risk countries and regions with a variant of the Sars-CoV-2 virus that carries a higher risk of infection or causes a more severe form of the disease in comparison with the variant of the virus prevalent in the Schengen area (Art. 3 para. 2 let. b)
+
+- – Botswana
+- – Eswatini
+- – Hong Kong
+- – Israel
+- – Lesotho
+- – Mozambique
+- – Namibia
+- – Zimbabwe
+- – South Africa
 
 Annex 1a
 
@@ -601,6 +607,14 @@ Annex 3
 # Restrictions on cross-border movements of persons
 
 The movement of persons from the following states into Switzerland is prohibited:
+
+- – Botswana
+- – Eswatini
+- – Lesotho
+- – Mozambique
+- – Namibia
+- – Zimbabwe
+- – South Africa
 
 Annex 4
 
@@ -1334,22 +1348,22 @@ According to the current state of science, a high risk can only be assumed for c
 [^2]: SR 812.21
 [^3]: SR 818.101
 [^4]: Amended by No I of the O of 19 March 2021 (Employees at High Risk - Extension), in force from 1 April 2021 (AS 2021 167).
-[^5]: Amended by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^6]: Inserted by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^5]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^6]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
 [^7]: Amended by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), in force since 6 July 2020 (AS 2020 2611).
 [^8]: SR 142.20
 [^9]: SR 0.142.112.681
 [^10]: SR 0.632.31
-[^11]: Repealed by Annex 2 No 2 of the COVID-19 Ordinance on International Passenger Transport Measures of 27 Jan. 2021, with effect from 8 Feb. 2021 (AS 2021 61).
+[^11]: Repealed by Annex 2 No 2 of the COVID-19 Ordinance on International Travel Measures of 27 Jan. 2021, with effect from 8 Feb. 2021 (AS 2021 61).
 [^12]: Amended by No I of the O of 21 Dec. 2020, in force since 21 Dec. 2020 at 1pm (AS 2020 6395).
-[^13]: Amended by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^14]: Inserted by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^15]: Inserted by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^16]: Inserted by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^17]: Amended by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^13]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^14]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^15]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^16]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^17]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
 [^18]: Repealed by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), with effect from 6 July 2020 (AS 2020 2611).
-[^19]: Repealed by Art. 6 No 1 of the COVID-19 Ordinance on International Passenger Transport Measures of 2 July 2020, with effect from 6 July 2020 (AS 2020 2737).
-[^20]: Amended by Annex 3 of the COVID-19 Ordinance on International Passenger Transport Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^19]: Repealed by Art. 6 No 1 of the COVID-19 Ordinance on International Travel Measures of 2 July 2020, with effect from 6 July 2020 (AS 2020 2737).
+[^20]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
 [^21]: SR 0.142.112.681
 [^22]: SR 0.632.31
 [^23]: Inserted by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), in force since 6 July 2020 (AS 2020 2611).
