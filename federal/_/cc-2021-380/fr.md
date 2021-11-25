@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre la pandémie de COVID-19 dans le domaine du transport international de voyageurs (Ordonnance COVID-19 transport international de voyageurs)"
 lang: "fr"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211116/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211116-fr-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211126/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211126-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre la pandémie<br>de COV
 
 (Ordonnance COVID-19 transport international de voyageurs)**[^1]**
 
-du 23 juin 2021 (Etat le 16 novembre 2021)
+du 23 juin 2021 (Etat le 26 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -257,7 +257,25 @@ Annexe 1
 
 ## 1. états ou zones avec un variant préoccupant du virus résistant aux anticorps ou dont on ne sait pas encore s’il résiste aux anticorps (art. 2, al. 1 et 2)
 
-La liste ne contient actuellement aucune entrée.
+Afrique du Sud
+
+Belgique
+
+Botswana
+
+Eswatini
+
+Hong Kong
+
+Israël
+
+Lesotho
+
+Mozambique
+
+Namibie
+
+Zimbabwe
 
 ## 2. états ou zones avec un variant préoccupant du virus qui n’est pas résistant aux anticorps (art. 2, al. 1 et 3)
 
