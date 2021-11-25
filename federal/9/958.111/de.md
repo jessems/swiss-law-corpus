@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Verordnung vom 3. Dezember 2015 der Eidgenössischen Finanzmarktaufsicht über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)"
 short: "FinfraV-FINMA"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-855-20210101-de-xml-3.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/de/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>der Eidgenössischen Finanzmarktaufsicht<br>über die Finanzmarkti
 
 (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)
 
-vom 3. Dezember 2015 (Stand am 1. Januar 2021)
+vom 3. Dezember 2015 (Stand am 26. November 2021)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
@@ -366,7 +366,7 @@ Die Angaben nach Absatz 1 sind in folgenden Fällen namentlich mit nachstehenden
   - 4. den Ausübungspreis,
   - 5. die Ausübungsfrist,
   - 6. die Ausübungsart;
-- e. bei kollektiven Kapitalanlagen nach Artikel 18 Absatz 3: den Hinweis, dass die Anforderungen nach Artikel 18 Absatz 4 erfüllt sind;
+- e.[^29] bei kollektiven Kapitalanlagen nach Artikel 18 Absatz 3: den Hinweis, dass die Anforderungen nach Artikel 18 Absatz 5 erfüllt sind;
 - f.
   bei Rechtsgeschäften nach Artikel 17:
   - 1. Stimmrechtsanteil, Art und Anzahl der übertragenen Beteiligungspapiere oder Beteiligungsderivate nach Artikel 15 und der mit diesen verbundenen Stimmrechte,
@@ -516,7 +516,7 @@ Wichtige Gründe liegen insbesondere vor, wenn:
 Die Angebotspflicht entfällt, wenn:
 
 - a. der Grenzwert im Rahmen einer Sanierung infolge einer zur Verrechnung eines Verlusts durchgeführten Kapitalherabsetzung und umgehenden Kapitalerhöhung überschritten wird;
-- b.[^29] Banken oder Wertpapierhäuser nach FINIG allein oder als Syndikat im Rahmen einer Emission Beteiligungspapiere fest übernehmen und sich verpflichten, die den Grenzwert übersteigende Anzahl von Beteiligungspapieren innerhalb von drei Monaten ab Überschreitung des Grenzwertes wieder zu veräussern und die Veräusserung innert dieser Frist auch tatsächlich erfolgt.
+- b.[^30] Banken oder Wertpapierhäuser nach FINIG allein oder als Syndikat im Rahmen einer Emission Beteiligungspapiere fest übernehmen und sich verpflichten, die den Grenzwert übersteigende Anzahl von Beteiligungspapieren innerhalb von drei Monaten ab Überschreitung des Grenzwertes wieder zu veräussern und die Veräusserung innert dieser Frist auch tatsächlich erfolgt.
 
 <sup>2</sup> Die Beanspruchung einer Ausnahme nach Absatz 1 oder nach Artikel 136 Absatz 2 FinfraG ist der Übernahmekommission zu melden. Diese eröffnet innert fünf Börsentagen ein Verwaltungsverfahren, wenn sie Grund zur Annahme hat, dass die Voraussetzungen von Absatz 1 nicht erfüllt sind.
 
@@ -606,7 +606,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang 2 geregelt.
 
 <sup>4</sup> Bis zur Inbetriebnahme einer elektronischen Veröffentlichungsplattform gemäss Absatz 3 veröffentlicht die Gesellschaft die Meldungen im Schweizerischen Handelsamtsblatt sowie in mindestens einem der bedeutenden elektronischen Medien, die Börseninformationen verbreiten. Für die Fristwahrung nach Artikel 24 Absatz 2 ist der Zeitpunkt der Übermittlung der Meldung an die elektronischen Medien massgebend. Die Veröffentlichung ist gleichzeitig der zuständigen Offenlegungsstelle zuzusenden.
 
-###### Art. 50a[^30] Übergangsbestimmung zur Änderung vom 26. Januar 2017
+###### Art. 50a[^31] Übergangsbestimmung zur Änderung vom 26. Januar 2017
 
 Die Meldepflicht nach Artikel 10 Absatz 2 FinfraV-FINMA in der Fassung der Änderung vom 26. Januar 2017 ist bis zum 31. August 2017 zu erfüllen.
 
@@ -654,13 +654,13 @@ Anhang 2
 
 I
 
-Die Börsenverordnung-FINMA vom 25. Oktober 2008[^31] wird aufgehoben.
+Die Börsenverordnung-FINMA vom 25. Oktober 2008[^32] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^32]
+...[^33]
 
 [^1]: SR 954.1
 [^2]: SR 954.11
@@ -690,7 +690,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^26]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
 [^27]: Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier auf die Paarform verzichtet.
 [^28]: Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
-[^29]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
-[^30]: Eingefügt durch Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
-[^31]: [AS 2008 6521, 2011 6285, 2013 1117]
-[^32]: Die Änderungen können unter AS 2015 5509 konsultiert werden.
+[^29]: Berichtigung vom 26. Nov. 2021 (AS 2021 775).
+[^30]: Fassung gemäss Anhang Ziff. 5 der V der FINMA vom 4. Nov. 2020 über die Finanzinstitute, in Kraft seit 1. Jan. 2021 (AS 2020 5327).
+[^31]: Eingefügt durch Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 547).
+[^32]: [AS 2008 6521; 2011 6285; 2013 1117]
+[^33]: Die Änderungen können unter AS 2015 5509 konsultiert werden.
