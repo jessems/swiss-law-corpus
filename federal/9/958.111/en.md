@@ -5,12 +5,12 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordinance of 3 December 2015 of the Swiss Financial Market Supervisory Authority on Financial Market Infrastructures and Market Conduct in Securities and Derivatives Trading (FINMA Financial Market Infrastructure Ordinance, FinMIO-FINMA)"
 short: "FinMIO-FINMA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2015-855-20210101-en-xml-3.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20211126/en/xml/fedlex-data-admin-ch-eli-cc-2015-855-20211126-en-xml-3.xml"
 format: "akn"
 ---
 
-958.11
+958.111
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
@@ -18,7 +18,7 @@ Ordinance<br>of the Swiss Financial Market Supervisory Authority on Financial Ma
 
 (FINMA Financial Market Infrastructure Ordinance, FinMIO-FINMA)
 
-of 3 December 2015 (Status as of 1 January 2021)
+of 3 December 2015 (Status as of 26 November 2021)
 
 The Swiss Financial Market Supervisory Authority (FINMA),
 
@@ -295,11 +295,11 @@ The group of companies must provide the competent disclosure office with the fol
 
 When calculating their acquisition positions (Art. 14 para. 1 let. a) and disposal positions (Art. 14 para. 1 let. b), banks and securities firms under the FinIA may disregard equity securities and equity derivatives which they hold:[^24]
 
-- a. in their trading book, provided their share does not reach 5% of voting rights;
-- b. as part of securities loans, collateral transactions or repurchase agreements provided their share does not reach 5% of voting rights;
+- a. in their trading book, provided their share does not reach 5 per cent of voting rights;
+- b. as part of securities loans, collateral transactions or repurchase agreements provided their share does not reach 5 per cent of voting rights;
 - c. only for up to two trading days and exclusively for clearing and settling purposes.
 
-<sup>2</sup> The calculation under paragraph 1 is only permitted if there is no intention to exercise the voting rights or to intervene in the management of the issuer'[^25] in any other way, and the voting share does not exceed 10% of the voting rights.
+<sup>2</sup> The calculation under paragraph 1 is only permitted if there is no intention to exercise the voting rights or to intervene in the management of the issuer'[^25] in any other way, and the voting share does not exceed 10 per cent of the voting rights.
 
 <sup>3</sup> Equity securities for in-house funds under Article 71 FinSA shall be attributed to the bank's or securities firm's proprietary holdings.[^26]
 
@@ -311,7 +311,7 @@ From the publication of the pre-announcement or of the prospectus (offer prospec
 
 - a. the offeror<sup>[^27]</sup>;
 - b. persons acting in concert or as an organised group with the offeror;
-- c. persons under Article 134 paragraph 1 FinMIA holding at least 3% of the voting rights directly, indirectly or in concert with third parties, whether exercisable or not, in the target company or, if applicable, in another company whose equity securities are being offered in exchange;
+- c. persons under Article 134 paragraph 1 FinMIA holding at least 3 per cent of the voting rights directly, indirectly or in concert with third parties, whether exercisable or not, in the target company or, if applicable, in another company whose equity securities are being offered in exchange;
 - d. persons designated by the Takeover Board in accordance with Article 134 paragraph 3 FinMIA.
 
 <sup>2</sup> Cases requiring notification which occur during the takeover proceedings must be reported in accordance with the provisions of this Ordinance after expiry of the extension period.
@@ -332,7 +332,7 @@ From the publication of the pre-announcement or of the prospectus (offer prospec
 
 The notification contains the following details:
 
-- a. the proportion of voting rights, type and number of all equity securities or equity derivatives under Article 15 and the associated voting rights held by the persons involved. When falling below the threshold of 3%, the notification to that effect may be given without specifying the actual voting proportion;
+- a. the proportion of voting rights, type and number of all equity securities or equity derivatives under Article 15 and the associated voting rights held by the persons involved. When falling below the threshold of 3 per cent, the notification to that effect may be given without specifying the actual voting proportion;
 - b.
   the trigger event, such as:
   - 1. acquisition,
@@ -367,7 +367,7 @@ In the following instances, the information in paragraph 1 shall be supplemented
   - 4. the strike price,
   - 5. the exercise period,
   - 6. the exercise type;
-- e. for collective investment schemes in accordance with Article 18 paragraph 3: confirmation that the requirements under Article 18 paragraph 4 are met;
+- e.[^29] for collective investment schemes in accordance with Article 18 paragraph 3: confirmation that the requirements under Article 18 paragraph 5 are met;
 - f.
   for transactions under Article 17:
   - 1. the proportion of voting rights, type and number of transferred equity securities or equity derivatives under Article 15 and the associated voting rights,
@@ -484,11 +484,11 @@ Article 12 paragraph 1 applies to persons acting in concert or as an organised g
 
 ###### Art. 36 Transfer of the duty to make an offer to the acquiring person (Art. 135 para. 4, 136 para. 2, 163 FinMIA)
 
-If the person previously entitled to the equity securities was subject to the duty to make an offer for all equity securities on exceeding the threshold of 50% of voting rights pursuant to the transitional regulation of Article 163 FinMIA, this duty passes over to the person acquiring a holding between 33⅓ and 50% of the voting rights, if that person is exempted from the duty to make an offer under Article 136 paragraph 2 FinMIA.
+If the person previously entitled to the equity securities was subject to the duty to make an offer for all equity securities on exceeding the threshold of 50 per cent of voting rights pursuant to the transitional regulation of Article 163 FinMIA, this duty passes over to the person acquiring a holding between 33⅓ and 50 per cent of the voting rights, if that person is exempted from the duty to make an offer under Article 136 paragraph 2 FinMIA.
 
 ###### Art. 37 Resurgence of the duty to make an offer (Art. 135 para. 4 FinMIA)
 
-A person who reduces a holding of 50% or more of the voting rights in a company acquired prior to 1 January 1998 to under 50% must make an offer under Article 135 FinMIA, if the said person's holding subsequently exceeds the threshold of 50%.
+A person who reduces a holding of 50 per cent or more of the voting rights in a company acquired prior to 1 January 1998 to under 50 per cent must make an offer under Article 135 FinMIA, if the said person's holding subsequently exceeds the threshold of 50 per cent.
 
 ###### Art. 38 Duty to make an offer and conditions (Art. 135 paras. 1 and 4, 136 para. 2 FinMIA)
 
@@ -517,7 +517,7 @@ Good cause is particularly present if:
 The duty to make an offer lapses, if:
 
 - a. the threshold is exceeded during a restructuring resulting from a capital reduction immediately followed by a capital increase for the purpose of offsetting a loss;
-- b.[^29] banks or securities firms under FinIA acting independently or as a syndicate acquire equity securities as part of an issue and undertake to sell the number of equity securities exceeding the threshold within three months after exceeding the threshold and the sale actually takes place within this period.
+- b.[^30] banks or securities firms under FinIA acting independently or as a syndicate acquire equity securities as part of an issue and undertake to sell the number of equity securities exceeding the threshold within three months after exceeding the threshold and the sale actually takes place within this period.
 
 <sup>2</sup> The claim to an exception under paragraph 1 or Article 136 paragraph 2 FinMIA has to be notified to the Takeover Board. The Takeover Board shall initiate an administrative procedure within five trading days if it has reason to suspect that the conditions in paragraph 1 are not met.
 
@@ -537,7 +537,7 @@ Further justified cases under Article 136 paragraph 1 FinMIA are particularly th
 
 <sup>3</sup> When granting exceptions conditions may be attached; in particular the acquiring person may be made subject to certain obligations.
 
-<sup>4</sup> The conditions under paragraph 3 transfer to a legal successor who acquires a shareholding exceeding 33⅓% even if the legal successor is exempt from the duty to make an offer under Article 136 paragraph 2 FinMIA.
+<sup>4</sup> The conditions under paragraph 3 transfer to a legal successor who acquires a shareholding exceeding 33⅓ per cent even if the legal successor is exempt from the duty to make an offer under Article 136 paragraph 2 FinMIA.
 
 ## Section 3 Determining the Offer Price
 
@@ -607,7 +607,7 @@ The repeal and amendment of other legislative instruments are regulated in Annex
 
 <sup>4</sup> Until an electronic publishing platform becomes operational in accordance with paragraph 3, the company publishes its disclosure notifications in the Swiss Official Gazette of Commerce and in at least one of the prominent electronic media used for disseminating stock exchange information. The relevant point in time in determining compliance with the deadline under Article 24 paragraph 2 is the communication of the disclosure notification to the electronic media. Such disclosure notification must be sent to the disclosure office at the same time.
 
-###### Art. 50a[^30] Transitional Provision to the Amendment of 26 January 2017
+###### Art. 50a[^31] Transitional Provision to the Amendment of 26 January 2017
 
 The duty to report under Article 10 para. 2 FinMIO-FINMA in its version amended on 26 January 2017 must be met by 31 August 2017.
 
@@ -655,13 +655,13 @@ Annex 2
 
 I
 
-The FINMA Stock Exchange Ordinance of 25 October 2008[^31] is repealed.
+The FINMA Stock Exchange Ordinance of 25 October 2008[^32] is repealed.
 
 II
 
 The following legislative instruments are amended as follows:
 
-...[^32]
+...[^33]
 
 [^1]: SR 954.1
 [^2]: SR 954.11
@@ -691,7 +691,8 @@ The following legislative instruments are amended as follows:
 [^26]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
 [^27]: As most offerors are legal entities, gender-neutral terminology is not used in this text.
 [^28]: Amended by No I of the FINMA Ordinance of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
-[^29]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
-[^30]: Inserted by No I of the FINMA Ordinance of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
-[^31]: [AS 2008 6521, 2011 6285, 2013 1117]
-[^32]: The amendments may be consulted under AS 2015 5509.
+[^29]: Correction of 26 Nov. 2021 (AS 2021 775).
+[^30]: Amended by Annex No 5 of the FINMA O of 4 Nov. 2020 on Financial Institutions, in force since 1 Jan. 2021 (AS 2020 5327).
+[^31]: Inserted by No I of the FINMA Ordinance of 26 Jan. 2017, in force since 1 March 2017 (AS 2017 547).
+[^32]: [AS 2008 6521, 2011 6285, 2013 1117]
+[^33]: The amendments may be consulted under AS 2015 5509.
