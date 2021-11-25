@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocole du 30 novembre 1999 à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexes)"
 lang: "fr"
-version: "2021-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20210715/fr/xml/fedlex-data-admin-ch-eli-cc-2006-54-20210715-fr-xml-1.xml"
+version: "2021-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20211126/fr/xml/fedlex-data-admin-ch-eli-cc-2006-54-20211126-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 14 septembre 2005
 
 Entré en vigueur pour la Suisse le 13 décembre 2005
 
-(Etat le 15 juillet 2021)
+(Etat le 26 novembre 2021)
 
 Les Parties,
 
@@ -95,7 +95,7 @@ Aux fins du présent Protocole,
 - 11. sauf indication contraire, on entend par «composés organiques volatils», ou «COV», tous les composés organiques d’origine anthropique, autres que le méthane, qui peuvent produire des oxydants photochimiques par réaction avec les oxydes d’azote en présence de lumière solaire;
 - 11<sup>bis</sup>.[^15] les «particules» ou «PM» sont des polluants atmosphériques consistant en un mélange de particules en suspension dans l’air. Ces particules diffèrent dans leurs propriétés physiques (leur taille et leur forme, par exemple) et leur composition chimique. Sauf indication contraire, toutes les références à des «particules» dans le présent Protocole renvoient à des particules dont le diamètre aérodynamique est égal ou inférieur à 10 microns (μmA (PM10), y compris les particules d’un diamètre aérodynamique égal ou inférieur à 2,5 µm (PM2,5);
 - 11<sup>ter</sup>.[^16] on entend par «carbone noir» des particules carbonées qui absorbent la lumière;
-- 11<sup>qua</sup><sup>ter</sup>.[^17] on entend par «précurseurs de l’ozone» les oxydes d’azote, les composés organiques volatils, y compris le méthane, et le monoxyde de carbone;
+- 11<sup>quater</sup>.[^17] on entend par «précurseurs de l’ozone» les oxydes d’azote, les composés organiques volatils, y compris le méthane, et le monoxyde de carbone;
 - 12. on entend par «charge critique» une estimation quantitative de l’exposition à un ou plusieurs polluants en deçà de laquelle, dans l’état actuel des connaissances, il n’y a pas d’effets nocifs importants sur des éléments sensibles déterminés de l’environnement;
 - 13.[^18] on entend par «niveaux critiques» les concentrations de polluants dans l’atmosphère ou les flux sur les récepteurs au-delà desquelles, dans l’état actuel des connaissances, il peut y avoir des effets nocifs directs sur des récepteurs tels que les êtres humains, les plantes, les écosystèmes ou les matériaux;
 - 14. on entend par «zone de gestion des émissions de polluants», ou ZGEP, une zone spécifiée à l’annexe III conformément aux conditions énoncées au par. 9 de l’art. 3;
@@ -2443,7 +2443,7 @@ Teneur maximale en COV pour les produits de retouche de véhicules
 - c) Revêtements pour bâtiments – C.F.R., titre 40, partie 59, section D;
 - d) Peintures aérosol – C.F.R., titre 40, partie 59, section E.
 
-Champ d’application le 22 décembre 2017
+Champ d’application le 26 novembre 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -2455,6 +2455,7 @@ Champ d’application le 22 décembre 2017
 | Croatie* | 7 octobre | 2008 | 5 janvier | 2009 |
 | Danemark <sup>a</sup> | 11 juin | 2002 | 17 mai | 2005 |
 | Espagne | 28 janvier | 2005 | 17 mai | 2005 |
+| Estonie<sup>*</sup> | 7 octobre | 2019 A | 5 janvier | 2020 |
 | États-Unis* | 22 novembre | 2004 | 17 mai | 2005 |
 | Finlande | 23 décembre | 2003 | 17 mai | 2005 |
 | France | 10 avril | 2007 | 9 juillet | 2007 |
@@ -2463,6 +2464,7 @@ Champ d’application le 22 décembre 2017
 | Lituanie | 2 avril | 2004 A | 17 mai | 2005 |
 | Luxembourg | 7 août | 2001 | 17 mai | 2005 |
 | Macédoine du Nord | 5 juin | 2014 A | 3 septembre | 2014 |
+| Malte | 9 mars | 2021 A | 7 juin | 2021 |
 | Norvège | 30 janvier | 2002 | 17 mai | 2005 |
 | Pays-Bas* <sup>b</sup> | 5 février | 2004 | 17 mai | 2005 |
 | Portugal | 16 février | 2005 | 17 mai | 2005 |
