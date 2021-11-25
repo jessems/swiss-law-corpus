@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "821.550"
 title: "Decreto esecutivo concernente il sistema di tracciamento del COVID-19"
 lang: "it"
-version: "2020-12-16"
-source: "https://www.lexfind.ch/tolv/193818/it"
+version: "2021-11-26"
+source: "https://www.lexfind.ch/tolv/210603/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33089"
 format: "pdf"
 ---
@@ -13,20 +13,15 @@ format: "pdf"
 
 Decreto esecutivo
 concernente il sistema di tracciamento del COVID-19
-(del 16 dicembre 2020)
+(del 25 novembre 2021)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti gli articoli 58 e 59 della legge federale sulla lotta contro le malattie trasmissibili dell’essere
 umano del 28 settembre 2012 (LEp);
-richiamato l’articolo 40b della legge sulla promozione della salute e il coordinamento sanitario del
-18 aprile 1989 (LSan);
-considerata l’attuale situazione d’emergenza causata dall’epidemia di COVID-19, a causa della
-quale il Consiglio federale ha dichiarato la situazione creatasi «situazione particolare» ai sensi
-dell’articolo 6 capoverso 2 LEp;
-constatata l’evoluzione della pandemia nel Cantone Ticino, che rende fondamentale sorvegliarne
-l’andamento, tracciando e isolando le persone risultate positive al test molecolare PCR, così come
-mettendo in quarantena i loro contatti stretti, al fine di interrompere la catena di trasmissione
-dell’infezione, contenere la diffusione del virus e impedire il sovraccarico delle strutture mediche,
+visti gli articoli 7, 8 e 9 dell’ordinanza sui provvedimenti per combattere l’epidemia di COVID-19 nella
+situazione particolare del 23 giugno 2021 (ordinanza COVID-19 situazione particolare);
+visto l’articolo 40b della legge sulla promozione della salute e il coordinamento sanitario del 18 aprile
+1989 (LSan),
 decreta:
 1Il presente decreto esecutivo disciplina il sistema di tracciamento per il COVID-19 e le
 Art. 1
@@ -50,7 +45,7 @@ fine di comprendere e descrivere l’andamento epidemiologico della malattia, di
 necessarie raccomandazioni o direttive e di adottare le necessarie misure di contenimento della
 pandemia.
 3Per l’esecuzione dei compiti di cui al capoverso 2, l’UMC si avvale di un servizio di tracciamento,
-la cui composizione è tenuta aggiornata alle necessità. I diritti di accesso sono attribuiti dall’UMC
+la cui composizione è tenuta aggiornata alle necessità. I diritti di accesso sono attributi dall’UMC
 alle singole persone autorizzate, previa sottoscrizione di una convenzione di vincolo al segreto
 medico.
 4La banca dati del sistema di tracciamento è gestita e conservata presso il Centro sistemi informativi
@@ -62,35 +57,55 @@ Il sistema per il tracciamento contiene dati personali necessari all’adempimen
 compiti legali di cui all’articolo 58 LEp, inclusi dati meritevoli di particolare protezione, segnatamente
 relativi allo stato di salute, di persone che hanno contratto il coronavirus o che sono entrate in
 contatto con esse. Le variabili censite nel sistema di tracciamento sono elencate nell’allegato.
-1Al fine di permettere lo svolgimento dei compiti di cui all’art. 2, il Servizio del movimento
-Art. 41
-della popolazione trasmette all’UMC i dati necessari, contenuti nella banca dati Movpop.
+1Al fine di permettere lo svolgimento dei compiti di cui all’articolo 2, il Servizio del
+Art. 4
+movimento della popolazione trasmette all’UMC i dati necessari, contenuti nella banca dati Movpop.
 2Le modalità di trasmissione ed elaborazione dei dati in questione sono disciplinate da una
 convenzione tra il Servizio del movimento della popolazione e l’UMC.
-1
-
-Art. modificato dal DE 7.1.2021; in vigore dal 12.1.2021 - BU 2021, 13.
-1
-
-821.550
 3Il servizio di tracciamento verifica in maniera celere ed efficace l’esattezza dei dati ricevuti
 dall’Ufficio federale della sanità pubblica sulla base dei dati trasmessi dal Servizio del movimento
 della popolazione e, se del caso, procede alla loro rettifica e/o completamento.
-
+1Al fine di esentare dalla quarantena le persone vaccinate secondo l’articolo 7 capoverso
 Art. 5
+2 lettera a dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021, gli utenti autorizzati
+
+1
+
+821.550
+dell’unità di tracciamento dei contatti dell’UMC possono accedere, tramite procedura di richiamo,
+alla banca dati delle persone vaccinate in Ticino.
+2Conformemente al contratto tra il Cantone Ticino e la ditta fornitrice della soluzione informatica per
+la gestione dei dati sulle vaccinazioni, l’accesso di cui al capoverso 1 presuppone l’autorizzazione
+del Cantone alla trasmissione di dati a terzi.
+3L’accesso concerne le seguenti categorie di dati personali: dati anagrafici, dati di contatto e dati
+riguardanti la vaccinazione effettuata.
+4La consultazione della banca dati avviene singolarmente per ogni persona interessata, tramite
+portale d’accesso Internet.
+5I dati di cui al capoverso 3 sono conservati, non anonimizzati, nella banca dati del sistema di
+tracciamento per una durata massima di un anno.
+6La protezione e la sicurezza dei dati nell’ambito dell’accesso di cui al capoverso 1 sono disciplinate
+dal contratto tra il Cantone Ticino e la ditta fornitrice della soluzione informatica per la gestione dei
+dati.
+Art. 6
 L’UMC, per il tramite del CSI, adotta le necessarie misure di sicurezza tese a garantire
 la confidenzialità, l’integrità e la disponibilità dei dati.
-1I dati possono essere conservati fino a quando sono necessari per lo scopo del
-Art. 6
-trattamento, ma al massimo per 10 anni.
-2Decorso il termine di conservazione i dati vengono distrutti, a meno che non debbano essere
-conservati, in forma anonima, per scopi scientifici, statistici, pianificatori o di ricerca.
-
+1I dati possono essere conservati fino alla scadenza del presente decreto esecutivo.
 Art. 7
+2La loro conservazione ulteriore in forma non anonimizzata, qualora ritenuta necessaria in funzione
+anche di indicazioni che dovessero giungere dalle competenti autorità federali, dovrà essere se del
+caso stabilita mediante un nuovo decreto.
+
+Art. 8
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi, entra in
-vigore immediatamente2 e resta in vigore fino al 30 giugno 2021.
+vigore immediatamente1 e resta in vigore fino al 31 dicembre 2022.
+Pubblicato nel BU 2021, 350.
 Allegato
 Variabili censite nel sistema di tracciamento
+
+1
+
+2
+
 Dati anagrafici
 Cognome
 Nome
@@ -114,6 +129,10 @@ Genere struttura
 Rappresentante legale (eventualmente)
 Cognome
 Nome
+Professione
+Genere
+Azienda
+Datore lavoro e indirizzo
 
 Contatto
 Presa di contatto
@@ -124,21 +143,11 @@ Ultimo contatto con caso indice
 Sintomi (sì/no)
 Osservazioni
 
-Professione
-Genere
-Azienda
-Datore lavoro e indirizzo
 Medico curante
 Cognome
-Nome
-Località
-Misura
-Genere misura
-Data inizio
-Data termine (parametro calcolato)
-Variazione giorni
-Durata misura
-Osservazioni
+
+Ulteriori domande (sì/no)
+Cardiopatia
 
 Malattia
 Priorità
@@ -150,8 +159,19 @@ Data contatto con positivo COVID
 Via di trasmissione
 Osservazioni
 
-Ulteriori domande (sì/no)
-Cardiopatia
+Entrata in vigore: 26 novembre 2021 - BU 2021, 350.
+
+821.550
+Nome
+Località
+Misura
+Genere misura
+Data inizio
+Data termine (parametro calcolato)
+Variazione giorni
+Durata misura
+Osservazioni
+
 Diabete
 Fumatore
 Gravidanza
@@ -164,14 +184,5 @@ Nessuna malattia di base
 Tumore
 
 Metodo invio
-
-2
-
-2
-
-Entrata in vigore: 18 dicembre 2020 - BU 2020, 393.
-
-821.550
-Pubblicato nel BU 2020, 393.
 
 3
