@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l'epidemia di COVID-19 nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211126/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211126-it-xml-1.xml"
+version: "2021-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211127/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211127-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>lʼepidemia di COVID-19 nel s
 
 (Ordinanza COVID-19 traffico internazionale viaggiatori)**[^1]**
 
-del 23 giugno 2021 (Stato 26 novembre 2021)
+del 23 giugno 2021 (Stato 27 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -261,6 +261,10 @@ Belgio
 
 Botswana
 
+Cechia
+
+Egitto
+
 Eswatini
 
 Hong Kong
@@ -269,9 +273,15 @@ Israele
 
 Lesotho
 
+Malawi
+
 Mozambico
 
 Namibia
+
+Paesi Bassi (Regno dei)
+
+Regno Unito
 
 Sudafrica
 
