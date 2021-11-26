@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.16"
 title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2020-12-05"
-source: "https://www.lexfind.ch/tolv/192183/de"
+version: "2021-11-27"
+source: "https://www.lexfind.ch/tolv/210590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20934"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über den Sportfonds *
-Vom 4. Oktober 2005 (Stand 5. Dezember 2020)
+Vom 4. Oktober 2005 (Stand 27. November 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 10 Abs. 2 des Sportgesetzes vom 29. August 2002 1) und § 9
@@ -30,11 +30,13 @@ Zur Förderung des Breitensports gewährt der Kanton Beiträge aus der für
 sportliche Zwecke ausgeschiedenen Quote des Anteils des Kantons am
 Reingewinn von SWISSLOS (Sportfonds-Anteil) und dem Sportfonds. *
 § 2
-Sportfonds-Anteil *
+Verwendung *
 1
-Der jährliche Sportfonds-Anteil wird wie folgt verwendet: *
-a) * 60 % für Jahresbeiträge an Sportvereine und -verbände;
-b) * 40 % für Beiträge an Sportaktivitäten, Sportmaterial und die Sportinfrastruktur nicht öffentlich-rechtlicher Trägerschaften.
+Der Sportfonds wird verwendet für Beiträge an: *
+a) * Sportvereine und -verbände;
+b) * Sportaktivitäten;
+c) * Sportmaterial;
+d) * Sportinfrastruktur.
 § 3
 Sportfonds *
 1
@@ -42,7 +44,7 @@ Der Regierungsrat verfügt – vorbehältlich § 15 – über den Sportfonds. De
 Fonds wird geäufnet durch: *
 a) * den Sportfonds-Anteil, soweit dieser im betreffenden Rechnungsjahr
 nicht ausgeschüttet wird;
-b) den kantonalen Anteil aus dem Reingewinn oder der Gewinnausgleichsreserve der Schweizerischen Sport-Toto-Gesellschaft;
+
 1)
 2)
 
@@ -54,6 +56,9 @@ GS 28, 497
 1
 
 417.16
+b)
+
+den kantonalen Anteil aus dem Reingewinn oder der Gewinnausgleichsreserve der Schweizerischen Sport-Toto-Gesellschaft;
 c) * die Zinserträge des Sportfonds;
 d) weitere Zuwendungen.
 2
@@ -137,8 +142,7 @@ Aus- und Weiterbildung
 Es können Beiträge an die Kurskosten zur Aus- und Weiterbildung von
 Kadern der Zuger Sportvereine und -verbände gewährt werden.
 2
-Für die sportspezifische Ausbildung können Trägerinnen und Trägern einer
-Swiss Olympic Card Beiträge gewährt werden.
+Für die sportspezifische Ausbildung können Trägerinnen und Trägern einer Swiss Olympic Card Beiträge gewährt werden.
 § 6c *
 Wettkampfteilnahme
 1
@@ -239,20 +243,21 @@ e) * Landkauf.
 § 15
 Zuständigkeit
 1
-Beitragsgesuche sind beim Amt für Sport und Gesundheitsförderung einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten
-des Sportfonds-Anteils sowie über Gesuche zu Lasten des Sportfonds, sofern der Beitrag im Einzelfall Fr. 20 000.– nicht übersteigt. *
+Beitragsgesuche sind über das Online-Gesuchsportal des Kantons einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten des
+Sportfonds-Anteils sowie über Gesuche zu Lasten des Sportfonds, sofern
+der Beitrag im Einzelfall Fr. 20 000.– nicht übersteigt. *
 § 16
 Jahresbeiträge
 1
-Gesuche um Jahresbeiträge an Sportverbände und -vereine sind auf dem
-offiziellen Formular bis Ende März des Erhebungsjahres einzureichen.
+Gesuche um Jahresbeiträge an Sportverbände und -vereine sind bis Ende
+Mai des Erhebungsjahres einzureichen. *
 § 17
 Sportaktivitäten *
 1
 Gesuche um Beiträge für Anlässe, Jugendlager, Jubiläen, Teilnahmen an
 internationalen Wettkämpfen sowie die Teilnahme an Kursen zur Aus- und
 Weiterbildung von Kadern sind vor der Durchführung beziehungsweise
-Teilnahme mit den erforderlichen Beilagen auf dem entsprechenden Formular zu beantragen. *
+Teilnahme mit den erforderlichen Beilagen zu beantragen. *
 2
 Gesuche für sportartspezifische Ausbildung von Swiss Olympic Card Inhaberinnen und Inhabern sind unter Beilage aller Zahlungsbelege bis Ende
 Februar des Folgejahres einzureichen. *
@@ -287,7 +292,8 @@ Verfall und Rückzahlung von Beiträgen
 1
 Gesuche um Beiträge, die nicht fristgerecht eingereicht werden, verfallen.
 2
-Wer unter falschen Angaben oder zu Unrecht Beiträge bezogen hat, ist verpflichtet, diese innert angemessener Frist zurückzuzahlen.
+Wer unter falschen Angaben oder zu Unrecht Beiträge bezogen hat, ist
+verpflichtet, diese innert angemessener Frist zurückzuzahlen.
 § 21
 Aufhebung bisherigen Rechts
 1
@@ -723,21 +729,57 @@ Beschluss
 01.12.2020
 01.12.2020
 01.12.2020
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 Inkrafttreten
 05.12.2020
 05.12.2020
 05.12.2020
 05.12.2020
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
 
 Element
 § 3 Abs. 3
 § 15 Abs. 1
 § 19 Abs. 3, a)
 § 19 Abs. 3, b)
+§2
+§ 2 Abs. 1
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, b)
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 17 Abs. 1
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -747,6 +789,15 @@ GS 2020/081
 GS 2020/081
 GS 2020/081
 GS 2020/081
+GS 2021/060
+GS 2021/060
+GS 2021/060
+GS 2021/060
+GS 2021/060
+GS 2021/060
+GS 2021/060
+GS 2021/060
+GS 2021/060
 
 11
 
@@ -762,10 +813,16 @@ Ingress
 § 1 Abs. 1
 §2
 §2
+§2
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1, a)
+§ 2 Abs. 1, a)
 § 2 Abs. 1, b)
+§ 2 Abs. 1, b)
+§ 2 Abs. 1, c)
+§ 2 Abs. 1, d)
 §3
 §3
 § 3 Abs. 1
@@ -784,12 +841,6 @@ Ingress
 § 4 Abs. 1, a)
 § 4 Abs. 1, b)
 § 4 Abs. 1, c)
-§ 4 Abs. 1, d)
-§ 4 Abs. 1, d)
-§ 4 Abs. 1, e)
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 5 Abs. 1
 
 12
 
@@ -802,10 +853,16 @@ Beschluss
 14.01.2020
 27.01.2015
 14.01.2020
+23.11.2021
 27.01.2015
 14.01.2020
+23.11.2021
 27.01.2015
+23.11.2021
 27.01.2015
+23.11.2021
+23.11.2021
+23.11.2021
 27.01.2015
 14.01.2020
 27.01.2015
@@ -824,12 +881,6 @@ Beschluss
 27.01.2015
 27.01.2015
 27.01.2015
-27.01.2015
-14.01.2020
-14.01.2020
-27.01.2015
-27.01.2015
-27.01.2015
 
 Inkrafttreten
 01.01.2006
@@ -840,10 +891,16 @@ Inkrafttreten
 01.02.2020
 01.01.2015
 01.02.2020
+27.11.2021
 01.01.2015
 01.02.2020
+27.11.2021
 01.01.2015
+27.11.2021
 01.01.2015
+27.11.2021
+27.11.2021
+27.11.2021
 01.01.2015
 01.02.2020
 01.01.2015
@@ -862,12 +919,6 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.02.2020
-01.02.2020
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
 Erstfassung
@@ -878,10 +929,16 @@ geändert
 geändert
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 Titel geändert
 Titel geändert
 geändert
@@ -900,12 +957,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
 
 GS Fundstelle
 GS 28, 497
@@ -916,10 +967,16 @@ GS 2015/003
 GS 2020/003
 GS 2015/003
 GS 2020/003
+GS 2021/060
 GS 2015/003
 GS 2020/003
+GS 2021/060
 GS 2015/003
+GS 2021/060
 GS 2015/003
+GS 2021/060
+GS 2021/060
+GS 2021/060
 GS 2015/003
 GS 2020/003
 GS 2015/003
@@ -938,15 +995,15 @@ GS 2015/003
 GS 2015/003
 GS 2015/003
 GS 2015/003
-GS 2015/003
-GS 2020/003
-GS 2020/003
-GS 2015/003
-GS 2015/003
-GS 2015/003
 
 417.16
 Element
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, d)
+§ 4 Abs. 1, e)
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 5 Abs. 1
 § 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, c)
@@ -980,15 +1037,15 @@ Titel 3.
 § 14 Abs. 1, d)
 § 14 Abs. 1, e)
 § 15 Abs. 1
-§ 15 Abs. 1
-§ 15 Abs. 1
-§ 15 Abs. 1
-§ 17
-§ 17 Abs. 1
-§ 17 Abs. 2
 
 Beschluss
 27.01.2015
+14.01.2020
+14.01.2020
+27.01.2015
+27.01.2015
+27.01.2015
+27.01.2015
 27.01.2015
 27.01.2015
 27.01.2015
@@ -1018,18 +1075,18 @@ Beschluss
 27.01.2015
 27.01.2015
 14.01.2020
-27.01.2015
-27.01.2015
-27.01.2015
-18.12.2018
-14.01.2020
-01.12.2020
 27.01.2015
 27.01.2015
 27.01.2015
 
 Inkrafttreten
 01.01.2015
+01.02.2020
+01.02.2020
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1059,17 +1116,17 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.02.2020
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2019
-01.02.2020
-05.12.2020
 01.01.2015
 01.01.2015
 01.01.2015
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1103,15 +1160,15 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
 
 GS Fundstelle
 GS 2015/003
+GS 2020/003
+GS 2020/003
+GS 2015/003
+GS 2015/003
+GS 2015/003
+GS 2015/003
 GS 2015/003
 GS 2015/003
 GS 2015/003
@@ -1141,12 +1198,6 @@ GS 2015/003
 GS 2015/003
 GS 2015/003
 GS 2020/003
-GS 2015/003
-GS 2015/003
-GS 2015/003
-GS 2018/065
-GS 2020/003
-GS 2020/081
 GS 2015/003
 GS 2015/003
 GS 2015/003
@@ -1155,6 +1206,15 @@ GS 2015/003
 
 417.16
 Element
+§ 15 Abs. 1
+§ 15 Abs. 1
+§ 15 Abs. 1
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 3, a)
@@ -1163,12 +1223,30 @@ Element
 14
 
 Beschluss
+18.12.2018
+14.01.2020
+01.12.2020
+23.11.2021
+23.11.2021
+27.01.2015
+27.01.2015
+23.11.2021
+27.01.2015
 27.01.2015
 27.01.2015
 01.12.2020
 01.12.2020
 
 Inkrafttreten
+01.01.2019
+01.02.2020
+05.12.2020
+27.11.2021
+27.11.2021
+01.01.2015
+01.01.2015
+27.11.2021
+01.01.2015
 01.01.2015
 01.01.2015
 05.12.2020
@@ -1176,11 +1254,29 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
 
 GS Fundstelle
+GS 2018/065
+GS 2020/003
+GS 2020/081
+GS 2021/060
+GS 2021/060
+GS 2015/003
+GS 2015/003
+GS 2021/060
+GS 2015/003
 GS 2015/003
 GS 2015/003
 GS 2020/081
