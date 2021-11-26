@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.16"
 title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2020-12-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2173/show_as_json"
+version: "2021-11-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20934"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sportfonds \*
 
-Vom 4. Oktober 2005 (Stand 5. Dezember 2020)
+Vom 4. Oktober 2005 (Stand 27. November 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -27,12 +27,14 @@ beschliesst:
 
 <sup>1</sup> Zur Förderung des Breitensports gewährt der Kanton Beiträge aus der für sportliche Zwecke ausgeschiedenen Quote des Anteils des Kantons am Reingewinn von SWISSLOS (Sportfonds-Anteil) und dem Sportfonds. \*
 
-###### § 2 Sportfonds-Anteil \*
+###### § 2 Verwendung \*
 
-<sup>1</sup> Der jährliche Sportfonds-Anteil wird wie folgt verwendet: \*
+<sup>1</sup> Der Sportfonds wird verwendet für Beiträge an: \*
 
-- a) \* 60 % für Jahresbeiträge an Sportvereine und -verbände;
-- b) \* 40 % für Beiträge an Sportaktivitäten, Sportmaterial und die Sportinfrastruktur nicht öffentlich-rechtlicher Trägerschaften.
+- a) \* Sportvereine und -verbände;
+- b) \* Sportaktivitäten;
+- c) \* Sportmaterial;
+- d) \* Sportinfrastruktur.
 
 ###### § 3 Sportfonds \*
 
@@ -174,15 +176,15 @@ beschliesst:
 
 ###### § 15 Zuständigkeit
 
-<sup>1</sup> Beitragsgesuche sind beim Amt für Sport und Gesundheitsförderung einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten des Sportfonds-Anteils sowie über Gesuche zu Lasten des Sportfonds, sofern der Beitrag im Einzelfall Fr. 20 000.– nicht übersteigt. \*
+<sup>1</sup> Beitragsgesuche sind über das Online-Gesuchsportal des Kantons einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten des Sportfonds-Anteils sowie über Gesuche zu Lasten des Sportfonds, sofern der Beitrag im Einzelfall Fr. 20 000.– nicht übersteigt. \*
 
 ###### § 16 Jahresbeiträge
 
-<sup>1</sup> Gesuche um Jahresbeiträge an Sportverbände und -vereine sind auf dem offiziellen Formular bis Ende März des Erhebungsjahres einzureichen.
+<sup>1</sup> Gesuche um Jahresbeiträge an Sportverbände und -vereine sind bis Ende Mai des Erhebungsjahres einzureichen. \*
 
 ###### § 17 Sportaktivitäten \*
 
-<sup>1</sup> Gesuche um Beiträge für Anlässe, Jugendlager, Jubiläen, Teilnahmen an internationalen Wettkämpfen sowie die Teilnahme an Kursen zur Aus- und Weiterbildung von Kadern sind vor der Durchführung beziehungsweise Teilnahme mit den erforderlichen Beilagen auf dem entsprechenden Formular zu beantragen. \*
+<sup>1</sup> Gesuche um Beiträge für Anlässe, Jugendlager, Jubiläen, Teilnahmen an internationalen Wettkämpfen sowie die Teilnahme an Kursen zur Aus- und Weiterbildung von Kadern sind vor der Durchführung beziehungsweise Teilnahme mit den erforderlichen Beilagen zu beantragen. \*
 
 <sup>2</sup> Gesuche für sportartspezifische Ausbildung von Swiss Olympic Card Inhaberinnen und Inhabern sind unter Beilage aller Zahlungsbelege bis Ende Februar des Folgejahres einzureichen. \*
 
@@ -309,6 +311,15 @@ GS 28, 497
 | 01.12.2020 | 05.12.2020 | § 15 Abs. 1 | geändert | GS 2020/081 |
 | 01.12.2020 | 05.12.2020 | § 19 Abs. 3, a) | geändert | GS 2020/081 |
 | 01.12.2020 | 05.12.2020 | § 19 Abs. 3, b) | geändert | GS 2020/081 |
+| 23.11.2021 | 27.11.2021 | § 2 | Titel geändert | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 2 Abs. 1 | geändert | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 2 Abs. 1, a) | geändert | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 2 Abs. 1, b) | geändert | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 2 Abs. 1, c) | eingefügt | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 2 Abs. 1, d) | eingefügt | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 15 Abs. 1 | geändert | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 16 Abs. 1 | geändert | GS 2021/060 |
+| 23.11.2021 | 27.11.2021 | § 17 Abs. 1 | geändert | GS 2021/060 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -322,10 +333,16 @@ GS 28, 497
 | § 1 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
 | § 2 | 27.01.2015 | 01.01.2015 | Titel geändert | GS 2015/003 |
 | § 2 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/003 |
+| § 2 | 23.11.2021 | 27.11.2021 | Titel geändert | GS 2021/060 |
 | § 2 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 2 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
+| § 2 Abs. 1 | 23.11.2021 | 27.11.2021 | geändert | GS 2021/060 |
 | § 2 Abs. 1, a) | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
+| § 2 Abs. 1, a) | 23.11.2021 | 27.11.2021 | geändert | GS 2021/060 |
 | § 2 Abs. 1, b) | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
+| § 2 Abs. 1, b) | 23.11.2021 | 27.11.2021 | geändert | GS 2021/060 |
+| § 2 Abs. 1, c) | 23.11.2021 | 27.11.2021 | eingefügt | GS 2021/060 |
+| § 2 Abs. 1, d) | 23.11.2021 | 27.11.2021 | eingefügt | GS 2021/060 |
 | § 3 | 27.01.2015 | 01.01.2015 | Titel geändert | GS 2015/003 |
 | § 3 | 14.01.2020 | 01.02.2020 | Titel geändert | GS 2020/003 |
 | § 3 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
@@ -386,8 +403,11 @@ GS 28, 497
 | § 15 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018/065 |
 | § 15 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
 | § 15 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 15 Abs. 1 | 23.11.2021 | 27.11.2021 | geändert | GS 2021/060 |
+| § 16 Abs. 1 | 23.11.2021 | 27.11.2021 | geändert | GS 2021/060 |
 | § 17 | 27.01.2015 | 01.01.2015 | Titel geändert | GS 2015/003 |
 | § 17 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
+| § 17 Abs. 1 | 23.11.2021 | 27.11.2021 | geändert | GS 2021/060 |
 | § 17 Abs. 2 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
 | § 19 Abs. 2 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 19 Abs. 3 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
