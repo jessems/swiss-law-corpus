@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208337/de"
+version: "2021-11-27"
+source: "https://www.lexfind.ch/tolv/213935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ Verordnung
 über Härtefallmassnahmen für Luzerner
 Unternehmen im Zusammenhang mit der Covid-19Epidemie *
 (Kantonale Härtefallverordnung Covid-19)
-vom 9. Dezember 2020 (Stand 1. September 2021)
+vom 9. Dezember 2020 (Stand 27. November 2021)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 12 Absatz 1 des Covid-19-Gesetzes vom 25. September 2020 1, Artikel 12 Absatz 1 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 20202 und § 9 Absatz 1a des
-Gesetzes über die Wirtschaftsförderung und die Regionalpolitik vom 19. November
-20013,
+gestützt auf Artikel 12 Absätze 1 und 2 des Covid-19-Gesetzes vom 25. September
+20201, Artikel 12 Absatz 1 der Verordnung über Härtefallmassnahmen für Unternehmen
+in Zusammenhang mit der Covid-19-Epidemie vom 25. November 20202 und § 9 Absatz
+1a des Gesetzes über die Wirtschaftsförderung und die Regionalpolitik vom 19. November 20013, *
 beschliesst:
 
 1 Allgemeines
@@ -121,13 +122,25 @@ entstehen würde.
 
 § 3b *
 
-Bedingte Gewinnbeteiligung bei Unternehmen mit einem Jahresumsatz
-bis 5 Millionen Franken
+Bedingte Gewinnbeteiligung bei Unternehmen mit einem Jahresumsatz bis 5
+Millionen Franken
 1
 Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken, die im Jahr der Ausrichtung eines nicht rückzahlbaren Beitrags einen steuerbaren Jahresgewinn nach den
 §§ 71–80 des Steuergesetzes vom 22. November 19996 erzielen, leiten diesen an das Finanzdepartement weiter; dies aber höchstens im Umfang des erhaltenen Beitrags. Die
 Berechnung der bedingten Gewinnbeteiligung erfolgt sinngemäss nach Artikel 8e der
 Covid-19-Härtefallverordnung. Ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Gewinn ist dem steuerbaren Jahresgewinn 2021 hinzuzurechnen. *
+
+1a Zusatzbeiträge des Bundes *
+§ 3c *
+
+In Frage kommende Unternehmen
+Zusatzbeiträge im Sinn von Artikel 12 Absatz 2 Covid-19-Gesetz können als nicht
+rückzahlbare Beiträge insbesondere folgenden Unternehmen gewährt werden:
+a.
+Unternehmen, die aufgrund des Bezuges anderer Covid-19-Finanzhilfen bislang
+ganz oder teilweise von den Härtefallbeiträgen ausgeschlossen waren und dadurch
+in stossender Weise benachteiligt sind,
+1
 
 6
 
@@ -136,6 +149,27 @@ SRL Nr. 620
 4
 
 Nr. 900b
+
+b.
+
+Unternehmen, denen mit den bisherigen Härtefallbeiträgen die ungedeckten Fixkosten nicht ausreichend vergütet werden konnten und die dadurch in ihrer Existenz gefährdet sind.
+2
+Auf die Zusatzbeiträge besteht kein Anspruch.
+
+§ 3d *
+
+Bemessung, Begrenzung und Anrechnung
+Für Unternehmen gemäss § 3c Absatz 1a berechnet sich der nicht rückzahlbare Beitrag
+nach § 3a oder nach Artikel 8b der Covid-19-Härtefallverordnung. Die bereits ausgerichteten Covid-19-Finanzhilfen und Beiträge werden angerechnet. Die Höchstgrenzen
+der Artikel 8a, 8c und 8d der Covid-19-Härtefallverordnung sind anwendbar.
+1
+
+2
+
+Bei den Unternehmen nach § 3c Absatz 1b kann von der Beitragsberechnung gemäss
+§ 3a und Artikel 8b der Covid-19-Härtefallverordnung sowie von den Höchstgrenzen
+gemäss den Artikeln 8a, 8c und 8d der Covid-19-Härtefallverordnung abgewichen werden. Mit den im Einzelfall festgelegten Beiträgen dürfen aber höchstens die ungedeckten
+Fixkosten vergütet werden. Die bereits ausgerichteten Beiträge werden angerechnet.
 
 2 Anforderungen an die Unternehmen
 § 4
@@ -162,6 +196,10 @@ Härtefallgesuche sind mittels Gesuchsformular des Kantons online einzureichen. 
 gesuchstellende Unternehmen bestätigt im Gesuchsformular, dass alle Angaben vollständig und wahr sind.
 1
 
+Nr. 900b
+
+5
+
 2
 
 Im Gesuchsformular weist das Unternehmen den Gründungszeitpunkt und die relevanten Umsatzzahlen aus und es weist mittels Handelsregisterauszuges nach, dass es sich
@@ -169,7 +207,8 @@ nicht in einem Konkurs- oder Liquidationsverfahren befindet. *
 3
 
 Mit dem Gesuch sind die Unterlagen gemäss Artikel 8f der Covid-19-Härtefallverordnung sowie eine Kopie der Identitätskarte oder des Passes der im Gesuch angegebenen
-zeichnungsberechtigten Person einzureichen. *
+zeichnungsberechtigten Person einzureichen. Für Zusatzbeiträge des Bundes ist zusätzlich ein Halbjahresabschluss 2021 oder ein vergleichbares Dokument einzureichen. Bei
+Bedarf sind weitere Prüfdokumente einzureichen. *
 3bis
 
 …*
@@ -187,10 +226,8 @@ Schliessungen bis Ende April 2021 ohne erneute Gesuchseinreichung automatisch be
 5
 
 Die Härtefallgesuche müssen bis spätestens am 1. Dezember 2021 eingereicht werden.
-
-Nr. 900b
-
-5
+Für Zusatzbeiträge des Bundes müssen die Unterlagen nach Absatz 3 bis spätestens am
+31. Dezember 2021 vorliegen. *
 
 § 7
 1
@@ -219,7 +256,14 @@ festgesetzten Betrag,
 f. * am 15. März 2020 laufendes Betreibungsverfahren für Sozialversicherungsbeiträge, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte
 Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen,
 g. * Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration,
-h. * am 15. März 2020 laufendes Betreibungsverfahren oder Verlustscheine für Steuerschulden gegenüber Bund, Kantonen oder Gemeinden, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor
+
+6
+
+Nr. 900b
+
+h. *
+
+am 15. März 2020 laufendes Betreibungsverfahren oder Verlustscheine für Steuerschulden gegenüber Bund, Kantonen oder Gemeinden, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor
 oder das Verfahren ist durch Zahlung abgeschlossen.
 i. * …
 4
@@ -241,11 +285,8 @@ Die Luzerner Kantonalbank übermittelt die vollständigen Gesuchsunterlagen eine
 2
 
 Bei der fachlichen Prüfung werden die eingereichten Unterlagen insbesondere hinsichtlich der Vorgaben plausibilisiert und der Umsatzrückgang nachgerechnet beziehungsweise der Beitrag berechnet. *
-
-6
 3
 
-Nr. 900b
 …*
 
 3bis
@@ -274,6 +315,10 @@ Die Expertengruppe entscheidet gestützt auf den Antrag des externen Wirtschafts
 
 …*
 
+Nr. 900b
+
+7
+
 5
 
 Die Entscheide der Expertengruppe werden summarisch begründet und durch das Finanzdepartement eröffnet. *
@@ -281,7 +326,8 @@ Die Entscheide der Expertengruppe werden summarisch begründet und durch das Fin
 
 Die Garantien und nicht rückzahlbaren Beiträge werden zwischen dem 25. Januar 2021
 (behördlich geschlossene Unternehmen) beziehungsweise dem 4. Februar 2021 (übrige
-Unternehmen) und dem 31. Dezember 2021 definitiv zugesichert oder ausbezahlt. *
+Unternehmen) und dem 31. Dezember 2021 definitiv zugesichert oder ausbezahlt. Vorbehalten sind Entscheide, die aufgrund hängiger Verfahren vor Verwaltungs- oder Gerichtsinstanzen erst später gefällt werden können, und Entscheide über Zusatzbeiträge
+des Bundes. *
 
 § 10
 
@@ -300,14 +346,6 @@ Der Zinssatz für den besicherten Kreditbetrag beträgt 0,0 Prozent pro Jahr.
 Das Finanzdepartement kann den Zinssatz nach Absatz 2 jährlich per 31. März anpassen, erstmals per 31. März 2023. Es orientiert sich dabei an den Zinsen bei den gestützt
 auf die Covid-19-Solidarbürgschaftsverordnung vom 25. März 20207 gewährten Krediten. Es hört dabei die Luzerner Kantonalbank an. Das Zinsanpassungsrecht ist in die
 Verträge aufzunehmen.
-
-7
-
-SR 951.261
-
-Nr. 900b
-
-7
 
 § 11
 
@@ -332,6 +370,15 @@ Damit die Angaben für die Kreditgewährung und für die Kreditsicherungsgaranti
 
 Zur Erfüllung der Aufgaben nach dieser Verordnung können die Luzerner Kantonalbank, das externe Wirtschaftsprüfungsunternehmen, die zuständigen kantonalen Stellen
 und die Expertengruppe die notwendigen Daten untereinander austauschen. Das gesuchstellende Unternehmen hat diesem Datenaustausch zuzustimmen.
+
+7
+
+SR 951.261
+
+8
+
+Nr. 900b
+
 3
 
 Im Übrigen gilt Artikel 12a des Covid-19-Gesetzes und Artikel 9 der Covid-19-Härtefallverordnung.
@@ -358,10 +405,6 @@ Die durch den Kanton abgesicherten Kredite werden von der Luzerner Kantonalbank
 bewirtschaftet.
 1
 
-8
-
-Nr. 900b
-
 2
 
 Die Luzerner Kantonalbank informiert die Dienststelle Raum und Wirtschaft mindestens halbjährlich über Amortisations- und Zinszahlungsrückstände bei den gesicherten
@@ -378,8 +421,11 @@ Rechtsmittel
 Entscheide, die gestützt auf diese Verordnung ergehen, können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. *
 1
 
+Nr. 900b
+
 § 16
 
+9
 Strafbestimmung
 
 Gestützt auf § 36 des Staatsbeitragsgesetzes8 wird mit Busse bis zu 20 000 Franken bestraft,
@@ -415,31 +461,19 @@ Der Vollzug dieser Verordnung obliegt dem Finanzdepartement und der Dienststelle
 Raum und Wirtschaft.
 1
 
-8
-9
-10
-
-SRL Nr. 601
-SRL Nr. 52
-SRL Nr. 73a
-
-Nr. 900b
-
-9
-
 § 18a *
 
 Übergangsbestimmung der Änderung vom 12. März 2021
-Die Änderung von § 7 Absatz 3h und i vom 12. März 2021 ist auf alle hängigen Gesuche anwendbar.
+
 1
 
-§ 18b *
+Die Änderung von § 7 Absatz 3h und i vom 12. März 2021 ist auf alle hängigen Gesuche anwendbar.
 
-Übergangsbestimmungen der Änderung vom 20. April 2021
+§ 18b * Übergangsbestimmungen der Änderung vom 20. April 2021
+1
+
 Die Gewinnbeteiligung gemäss § 3b gilt für Unternehmen, denen ab dem 21. April
 2021 Härtefallhilfen zugesichert werden.
-1
-
 2
 
 Die Änderung von § 7 Absatz 3b, f und h vom 20. April 2021 ist auf alle hängigen Gesuche anwendbar.
@@ -447,8 +481,20 @@ Die Änderung von § 7 Absatz 3b, f und h vom 20. April 2021 ist auf alle hängi
 § 18c *
 1
 
+8
+9
+10
+
 Übergangsbestimmung der Änderung vom 18. Juni 2021
 § 3a Absatz 1bis vom 18. Juni 2021 ist auf alle hängigen Gesuche anwendbar.
+
+SRL Nr. 601
+SRL Nr. 52
+SRL Nr. 73a
+
+10
+
+Nr. 900b
 
 2
 
@@ -458,18 +504,30 @@ dem 19. Juni 2021 Härtefallhilfen zugesichert werden.
 § 19
 
 Inkrafttreten und Befristung
-Die Verordnung tritt rückwirkend auf den 1. Dezember 2020 in Kraft und gilt bis zum
-31. Dezember 2021. Sie ist zu veröffentlichen.
+Die Verordnung tritt rückwirkend auf den 1. Dezember 2020 in Kraft und gilt unter
+Vorbehalt der Absätze 2 und 3 bis zum 31. Dezember 2021. Werden die gesetzlichen
+Grundlagen des Bundes für die Covid-19-Härtefallmassnahmen für Unternehmen über
+den 31. Dezember 2021 hinaus verlängert, so verlängert sich auch die Geltungsdauer
+dieser Verordnung entsprechend. Sie ist zu veröffentlichen. *
 1
 
-10
+2
+
+§ 3b gilt bis zum 31. Dezember 2025. *
+
+3
+
+Die §§ 9, 10 und 12-18 gelten bis zum 31. Dezember 2031. *
 
 Nr. 900b
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 Erlasstitel
+Ingress
 §3
 § 3 Abs. 1
 § 3 Abs. 2
@@ -483,15 +541,20 @@ Erlasstitel
 § 3a Abs. 1bis
 § 3b
 § 3b Abs. 1
+Titel 1a
+§ 3c
+§ 3d
 § 4 Abs. 2
 §5
 § 5 Abs. 1
 § 6 Abs. 2
 § 6 Abs. 3
+§ 6 Abs. 3
 § 6 Abs. 3bis
 § 6 Abs. 3bis
 § 6 Abs. 3ter
 § 6 Abs. 4
+§ 6 Abs. 5
 § 7 Abs. 3, b.
 § 7 Abs. 3, d.
 § 7 Abs. 3, f.
@@ -517,16 +580,16 @@ Erlasstitel
 § 9 Abs. 4
 § 9 Abs. 5
 § 9 Abs. 6
+§ 9 Abs. 6
 § 13 Abs. 1
 § 13 Abs. 1
 § 15 Abs. 1
 § 18a
-§ 18b
-§ 18c
 
 Beschlussdatum
 09.12.2020
 20.04.2021
+23.11.2021
 20.04.2021
 19.01.2021
 20.04.2021
@@ -540,15 +603,20 @@ Beschlussdatum
 18.06.2021
 20.04.2021
 18.06.2021
+23.11.2021
+23.11.2021
+23.11.2021
 20.04.2021
 20.04.2021
 19.01.2021
 20.04.2021
 20.04.2021
+23.11.2021
 19.01.2021
 20.04.2021
 20.04.2021
 20.04.2021
+23.11.2021
 20.04.2021
 23.12.2020
 19.01.2021
@@ -574,16 +642,16 @@ Beschlussdatum
 18.05.2021
 18.05.2021
 19.01.2021
+23.11.2021
 19.01.2021
 12.03.2021
 18.05.2021
 12.03.2021
-20.04.2021
-18.06.2021
 
 Inkrafttreten
 01.12.2020
 21.04.2021
+27.11.2021
 21.04.2021
 20.01.2021
 21.04.2021
@@ -597,15 +665,20 @@ Inkrafttreten
 19.06.2021
 21.04.2021
 19.06.2021
+27.11.2021
+27.11.2021
+27.11.2021
 21.04.2021
 21.04.2021
 20.01.2021
 21.04.2021
 21.04.2021
+27.11.2021
 20.01.2021
 21.04.2021
 21.04.2021
 21.04.2021
+27.11.2021
 21.04.2021
 24.12.2020
 20.01.2021
@@ -631,16 +704,16 @@ Inkrafttreten
 19.05.2021
 19.05.2021
 20.01.2021
+27.11.2021
 20.01.2021
 13.03.2021
 19.05.2021
 13.03.2021
-21.04.2021
-19.06.2021
 
 Änderung
 Erstfassung
 geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -654,14 +727,19 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -691,13 +769,13 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
+geändert
 eingefügt
 
 Fundstelle G
 G 2020-097
 G 2021-033
+G 2021-079
 G 2021-033
 G 2021-008
 G 2021-033
@@ -711,15 +789,20 @@ G 2021-044
 G 2021-044
 G 2021-033
 G 2021-044
+G 2021-079
+G 2021-079
+G 2021-079
 G 2021-033
 G 2021-033
 G 2021-008
 G 2021-033
 G 2021-033
+G 2021-079
 G 2021-008
 G 2021-033
 G 2021-033
 G 2021-033
+G 2021-079
 G 2021-033
 G 2021-002
 G 2021-008
@@ -745,16 +828,52 @@ G 2021-057
 G 2021-034
 G 2021-034
 G 2021-008
+G 2021-079
 G 2021-008
 G 2021-016
 G 2021-034
 G 2021-016
+
+12
+Element
+§ 18b
+§ 18c
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
+
+Nr. 900b
+Beschlussdatum
+20.04.2021
+18.06.2021
+23.11.2021
+23.11.2021
+23.11.2021
+
+Inkrafttreten
+21.04.2021
+19.06.2021
+27.11.2021
+27.11.2021
+27.11.2021
+
+Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+Fundstelle G
 G 2021-033
 G 2021-044
+G 2021-079
+G 2021-079
+G 2021-079
 
 Nr. 900b
 
-11
+13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -813,6 +932,11 @@ Beschlussdatum
 18.06.2021
 18.06.2021
 31.08.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
 
 Inkrafttreten
 01.12.2020
@@ -870,6 +994,11 @@ Inkrafttreten
 19.06.2021
 19.06.2021
 01.09.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
 
 Element
 Erlass
@@ -927,6 +1056,11 @@ Erlasstitel
 § 3b Abs. 1
 § 18c
 § 9 Abs. 2
+Ingress
+Titel 1a
+§ 3c
+§ 3d
+§ 6 Abs. 3
 
 Änderung
 Erstfassung
@@ -982,6 +1116,11 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 
@@ -1041,3 +1180,45 @@ G 2021-044
 G 2021-044
 G 2021-044
 G 2021-057
+G 2021-079
+G 2021-079
+G 2021-079
+G 2021-079
+G 2021-079
+
+14
+Beschlussdatum
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+23.11.2021
+
+Nr. 900b
+Inkrafttreten
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+
+Element
+§ 6 Abs. 5
+§ 9 Abs. 6
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+Fundstelle G
+G 2021-079
+G 2021-079
+G 2021-079
+G 2021-079
+G 2021-079
