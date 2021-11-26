@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinance of 23 June 2021 on Measures to Combat the COVID-19 epidemic in International Travel (COVID-19 Ordinance on International Travel)"
 lang: "en"
-version: "2021-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211126/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211126-en-xml-1.xml"
+version: "2021-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211127/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211127-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Measures to Combat <br>the COVID-19 epidemic in <br>Internation
 
 (COVID-19 Ordinance on International Travel)**[^1]**
 
-of 23 June 2021 (Status as of 26 November 2021)
+of 23 June 2021 (Status as of 27 November 2021)
 
 The Swiss Federal Council,
 
@@ -261,14 +261,19 @@ Annex 1
 
 - – Belgium
 - – Botswana
+- – Czech Republic
+- – Egypt
 - – Eswatini
 - – Hong Kong
 - – Israel
 - – Lesotho
+- – Malawi
 - – Mozambique
 - – Namibia
-- – Zimbabwe
+- – Netherlands (Kingdom of the)
 - – South Africa
+- – United Kingdom
+- – Zimbabwe
 
 ## 2. Countries and regions with a variant of the virus of concern that is not immune evasive (Art. 2 paras. 1 and 3)
 
