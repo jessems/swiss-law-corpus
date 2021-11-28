@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zu den eidgenössischen Covid-19-Verordnungen besondere Lage und internationaler Personenverkehr"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3263/show_as_json"
+version: "2021-11-29"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zu den eidgenössischen Covid-19-Verordnungen besondere Lage und internationaler Personenverkehr\*
 
-vom 29.06.2021 (Stand 01.10.2021)
+vom 29.06.2021 (Stand 29.11.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -78,7 +78,7 @@ als Verordnung:[^3]
 
 <sup>1</sup> Betagten- und Pflegeheime, die auf der kantonalen Pflegeheimliste[^7] aufgeführt sind:
 
-- a) erheben die Kontaktdaten von Besuchenden, namentlich Name, Vorname, Geburtsdatum, E-Mail-Adresse und Mobiltelefonnummer. Diese werden während zwei Wochen aufbewahrt und danach gelöscht;
+- a)\* …
 - b) melden dem Amt für Soziales Infektionen von Mitarbeitenden und Bewohnenden mit Covid-19 sowie entsprechende Todesfälle.
 
 ###### Art. 6 Kantonsarztamt
@@ -104,6 +104,29 @@ als Verordnung:[^3]
 
 <sup>2</sup> Das Gesundheitsdepartement bewilligt Erleichterungen und Ausnahmen von der Test- und Quarantänepflicht nach Art. 9a Abs. 4 der Covid-19-Verordnung internationaler Personenverkehr.\*
 
+# (3.) III. Zusätzliche Massnahmen des Kantons\*
+
+###### Art. 9\* Erweiterung der Zertifikatspflicht
+
+<sup>1</sup> In Ergänzung zur Zertifikatspflicht nach der Covid-19-Verordnung besondere Lage benötigen Personen über 16 Jahren für den Besuch in einem Spital (Akutspital, psychiatrische Klinik, Reha-Klinik) oder einem Betagten- und Pflegeheim ein Zertifikat.
+
+<sup>2</sup> Als Zertifikat gelten Zertifikate nach Art. 3 Abs. 1 der Covid-19-Verordnung besondere Lage.
+
+###### Art. 10\* Erweiterung der Maskentragpflicht
+
+<sup>1</sup> In Ergänzung zur Maskentragpflicht nach der Covid-19-Verordnung besondere Lage ist das Tragen einer Gesichtsmaske obligatorisch für:
+
+- a) Mitarbeitende sowie Besucherinnen und Besucher von Betagten- und Pflegeheimen;
+- b) Mitarbeitende von Organisationen zur Hilfe und Pflege zu Hause, während ihres Einsatzes bei der unterstützten Person.
+
+<sup>2</sup> Von der Maskentragpflicht nach Abs. 1 dieser Bestimmung ausgenommen sind:
+
+- a) Kinder vor ihrem 12. Geburtstag;
+- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können. Für den Nachweis medizinischer Gründe gilt Art. 5 Abs. 1 Bst. b der Covid-19-Verordnung besondere Lage;
+- c) Personen, die gestützt auf eine Vorgabe in der Covid-19-Verordnung besondere Lage in den Bereichen Sport und Kultur von der Maskentragpflicht ausgenommen sind.
+
+<sup>3</sup> Die Arbeitgeberin oder der Arbeitgeber der in Abs. 1 genannten Personen kann gestützt auf Art. 25 der Covid-19-Verordnung besondere Lage weitergehende Anordnungen betreffend Maskentragpflicht treffen.
+
 nGS 2021-062
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -122,9 +145,13 @@ nGS 2021-062
 | Art. 4, Abs. 2, f) | eingefügt | 2021-077 | 28.09.2021 | 01.10.2021 |
 | Art. 5, Abs. 1 | geändert | 2021-077 | 28.09.2021 | 01.10.2021 |
 | Art. 5a | eingefügt | 2021-077 | 28.09.2021 | 01.10.2021 |
+| Art. 5a, Abs. 1, a) | aufgehoben | 2021-088 | 27.11.2021 | 29.11.2021 |
 | Art. 6, Abs. 1 | geändert | 2021-077 | 28.09.2021 | 01.10.2021 |
 | Art. 8, Abs. 1 | geändert | 2021-077 | 28.09.2021 | 01.10.2021 |
 | Art. 8, Abs. 2 | geändert | 2021-077 | 28.09.2021 | 01.10.2021 |
+| Gliederungstitel 3. | eingefügt | 2021-088 | 27.11.2021 | 29.11.2021 |
+| Art. 9 | eingefügt | 2021-088 | 27.11.2021 | 29.11.2021 |
+| Art. 10 | eingefügt | 2021-088 | 27.11.2021 | 29.11.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -145,6 +172,10 @@ nGS 2021-062
 | 28.09.2021 | 01.10.2021 | Art. 6, Abs. 1 | geändert | 2021-077 |
 | 28.09.2021 | 01.10.2021 | Art. 8, Abs. 1 | geändert | 2021-077 |
 | 28.09.2021 | 01.10.2021 | Art. 8, Abs. 2 | geändert | 2021-077 |
+| 27.11.2021 | 29.11.2021 | Art. 5a, Abs. 1, a) | aufgehoben | 2021-088 |
+| 27.11.2021 | 29.11.2021 | Gliederungstitel 3. | eingefügt | 2021-088 |
+| 27.11.2021 | 29.11.2021 | Art. 9 | eingefügt | 2021-088 |
+| 27.11.2021 | 29.11.2021 | Art. 10 | eingefügt | 2021-088 |
 
 [^1]: SR 818.101.26; nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: SR 818.101.27; nachfolgend Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs.
