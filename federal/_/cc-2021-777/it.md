@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/777"
 title: "Ordinanza dell’USAV del 26 novembre 2021 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2021-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/777/20211127/it/xml/fedlex-data-admin-ch-eli-cc-2021-777-20211127-it-xml-1.xml"
+version: "2021-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/777/20211129/it/xml/fedlex-data-admin-ch-eli-cc-2021-777-20211129-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria
 
-del 26 novembre 2021 (Stato 27 novembre 2021)
+del 26 novembre 2021 (Stato 29 novembre 2021)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -67,9 +67,15 @@ L’esportazione di sottoprodotti di origine animale di pollame da cortile, incl
 
 Il pollame da cortile destinato alla macellazione diretta, la carne di pollame, i prodotti ottenuti da uova di trasformazione e i sottoprodotti di origine animale provenienti dalle zone di protezione e di sorveglianza devono essere accompagnati all’esportazione da un certificato sanitario che attesti il rispetto delle condizioni di cui agli articoli 3 e 4.
 
-# Sezione 3: ...
+# Sezione 3: Zone di controllo e di osservazione
 
-###### Art. 6 e 7[^6]
+###### Art. 6 Estensione delle zone di controllo e di osservazione
+
+Sono considerate zone di controllo e di osservazione le aree rivierasche rispettivamente di 1 km e 3 km di larghezza che si estendono intorno alle acque elencate nell’allegato 2.
+
+###### Art. 7 Sorveglianza delle aziende detentrici di pollame nelle zone di controllo e osservazione
+
+Su ordine dell’USAV, il veterinario cantonale esegue controlli a campione dei virus influenzali A nelle aziende detentrici di pollame nelle zone di controllo e di osservazione.
 
 # Sezione 4: Entrata in vigore e durata di validità
 
@@ -212,4 +218,3 @@ Rodano, dall’uscita dal lago di Ginevra
 [^3]: RS 916.443.11
 [^4]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate, GU L 174 del 3.6.2020, pag. 64; modificato dal regolamento delegato (UE) 2021/1140, GU L 247 del 13.7.2021, pag. 50.
 [^5]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2020/1720, GU L 386 del 18.11.20, pag. 6.
-[^6]: Entrano in vigore il 29 nov. 2021 (vedi art. 8 cpv. 2).

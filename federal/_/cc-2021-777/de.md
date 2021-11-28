@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/777"
 title: "Verordnung des BLV vom 26. November 2021 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2021-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/777/20211127/de/xml/fedlex-data-admin-ch-eli-cc-2021-777-20211127-de-xml-1.xml"
+version: "2021-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/777/20211129/de/xml/fedlex-data-admin-ch-eli-cc-2021-777-20211129-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 26. November 2021 (Stand am 27. November 2021)
+vom 26. November 2021 (Stand am 29. November 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -67,9 +67,15 @@ Die Ausfuhr von tierischen Nebenprodukten von Hausgeflügel, einschliesslich Mis
 
 Hausgeflügel zur direkten Schlachtung, Geflügelfleisch, Erzeugnisse aus Verarbeitungseiern und tierische Nebenprodukte aus Schutz- und Überwachungszonen müssen bei der Ausfuhr von einer Gesundheitsbescheinigung begleitet werden, welche die Einhaltung der Bedingungen nach den Artikeln 3 und 4 bestätigt.
 
-# 3. Abschnitt: ...
+# 3. Abschnitt: Kontroll- und Beobachtungsgebiete
 
-###### Art. 6 und 7 ...[^6]
+###### Art. 6 Umfang der Kontroll- und Beobachtungsgebiete
+
+Als Kontroll- und Beobachtungsgebiete gelten Uferstreifen von 1 km beziehungsweise 3 km Breite um die in Anhang 2 aufgeführten Gewässer.
+
+###### Art. 7 Überwachung der Geflügelhaltungen in den Kontroll- <br>und Beobachtungsgebieten
+
+Auf Anordnung des BLV führt die Kantonstierärztin oder der Kantonstierarzt in den Geflügelhaltungen in den Kontroll- und den Beobachtungsgebieten stichprobenweise Untersuchungen auf Influenza-A-Viren durch.
 
 # 4. Abschnitt: Inkrafttreten und Geltungsdauer
 
@@ -212,4 +218,3 @@ Zürichsee
 [^3]: SR 916.443.11
 [^4]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
 [^5]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1720, ABl. L 386 vom 18.11.2020, S. 6.
-[^6]: Treten am 29. Nov. 2021 um 00.00 Uhr in Kraft (s. Art. 8 Abs. 2).
