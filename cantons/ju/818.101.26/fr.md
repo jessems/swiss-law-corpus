@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-09-13"
-source: "https://www.lexfind.ch/tolv/208886/fr"
+version: "2021-11-29"
+source: "https://www.lexfind.ch/tolv/211035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -112,13 +112,87 @@ COVID-19 en situation particulière2).
 
 Règles
 cantonales
-a) …
+a) Mesures
+visant les
+espaces clos
 
-Art. 620)
+Art. 620)21) 1 Toute personne se trouvant dans les espaces clos des
+installations, des établissements, des manifestations ou des autres lieux
+accessibles au public ainsi que dans les espaces clos des lieux de travail doit
+porter un masque facial.
+2 Cette obligation s'applique également aux espaces clos des installations, des
 
-Art. 717)
-Art. 817)
-b) Grandes
+établissements et des manifestations dont l’accès est restreint aux seules
+personnes qui dès 16 ans sont en possession d'un certificat COVID-19.
+Les personnes suivantes sont exemptées de l’obligation prévue aux
+alinéas 1 et 2 :
+3
+
+a) les enfants de moins de 12 ans;
+b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, principalement médicales; l’article 5,
+alinéa 1, lettre b, 2ème phrase, de l’ordonnance COVID-19 situation
+particulière2), s’applique à l’attestation médicale;
+c) les personnes exemptées de l’obligation de porter un masque facial en
+application de l’article 6, alinéa 2, lettres c, d et e, de l’ordonnance COVID19 situation particulière2);
+d) les personnes durant la pratique des activités sportives ou culturelles et qui
+sont exemptées de porter un masque facial dans les domaines du sport et
+de la culture en application de l’ordonnance COVID-19 situation
+particulière2);
+e) les clients des installations et des établissements offrant des
+consommations lorsqu’ils sont assis à leur place; les spectateurs, assis ou
+debout, qui assistent à une manifestation sportive ou culturelle peuvent
+enlever brièvement le masque facial pour consommer;
+f) les clients des discothèques et les participants à des manifestations où l’on
+danse, de même que les clients des bars ou des boîtes de nuit qui
+permettent la consommation debout; les exploitants de ces établissements
+et les organisateurs de ces manifestations doivent collecter les données de
+tous les clients de manière numérique en application de l’article 11 et de
+l’annexe 1, chiffre 1.4, de l’ordonnance COVID-19 situation particulière2);
+g) les personnes travaillant seules dans un espace individuel fermé;
+h) les employés lors de la prise du repas sur le lieu de travail pour autant que
+la distance minimum de 1,50 m soit respectée;
+i) les employés lorsque le port d’un masque est impossible pour des raisons
+de sécurité ou à cause du type d’activité concerné.
+4 Dans les véhicules utilisés à titre professionnel, le port du masque facial est
+
+obligatoire pour tous les occupants s’il y a plus d’une personne dans le véhicule.
+
+3
+
+818.101.26
+
+b) Mesures
+concernant les
+écoles et les
+établissements
+de formation
+
+Art. 717)21) 1 Dans les espaces clos des écoles et des établissements de
+formation, y compris lors des leçons d’éducation physique et de chant, les
+élèves, les étudiants, le corps enseignant et les autres membres du personnel
+de ces écoles ou établissements de formation sont tenus de porter un masque
+facial lors d’activités présentielles.
+2 Les personnes suivantes sont exemptées de l’obligation prévue à l’alinéa 1 :
+
+a) les élèves des degrés 1H à 8H;
+b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, principalement médicales; l’article 5,
+alinéa 1, lettre b, 2ème phrase, de l’ordonnance COVID-19 situation
+particulière2), s’applique à l’attestation médicale;
+c) les personnes exemptées de l’obligation de porter un masque facial en
+application de l’article 6, alinéa 2, lettre c, de l’ordonnance COVID-19
+situation particulière2).
+c) Manifestations
+privées
+
+Art. 817)21)
+Les manifestations privées qui se déroulent à l’intérieur
+d’installations ou d’établissements non accessibles au public sont limitées à 10
+personnes sauf si tous les participants de plus de 16 ans disposent d’un
+certificat COVID-19.
+
+d) Grandes
 manifestations,
 grandes foires
 spécialisées et
@@ -129,7 +203,7 @@ que pour les grandes foires spécialisées et tout public doivent être adressé
 à la cellule de coordination et de suivi dans un délai d’au moins 30 jours avant
 leur tenue.
 
-c) Mesures de
+e) Mesures de
 Art. 109)18) 1 Sont soumis à des mesures particulières les établissements
 protection à
 hospitaliers publics et privés, les services publics ou privés d’aide ou de soins
@@ -150,6 +224,10 @@ Est considérée comme un contact étroit l’activité qui ne permet pas de
 conserver une distance de 1,50 m avec la personne prise en charge.
 3
 
+4
+
+818.101.26
+
 2. Mesures
 particulières
 
@@ -168,15 +246,11 @@ test de dépistage du COVID-19.
 
 aux services d’un professionnel habilité à procéder aux dépistages et à émettre
 un certificat COVID-19.
-
-3
-
-818.101.26
-5 Si
-
 la procédure de test n’est pas réalisée sur site, l’institution libère les
 personnes concernées pour qu’elles effectuent leur test, pour autant qu’elles
 soient employées à plein temps et qu’elles n’aient pas pu obtenir de rendezvous en dehors des heures de travail.
+5 Si
+
 Tout manquement à l’obligation visée à l’alinéa 1 doit être signalé par
 l’institution au médecin cantonal.
 6
@@ -199,11 +273,24 @@ de la validité de son certificat au moyen des outils mis à disposition au sens
 l’article 29 de l’ordonnance COVID-19 certificats19).
 4. Visiteurs
 
-Art. 137)18) Les institutions visées par l’article 10, alinéa 1, peuvent exiger des
-visiteurs la présentation d’un certificat COVID-19 valide au sens de
-l’ordonnance COVID-19 certificats19), ainsi que d’une pièce d’identité.
-Art. 147)
+Art. 137)18)22) 1 Les visiteurs dès 12 ans des institutions visées par l’article 10,
+alinéa 1, doivent présenter un certificat COVID-19 valide au sens de
+l’ordonnance COVID-19 certificats19), ainsi qu’une pièce d’identité.
+2 L’institution est responsable du contrôle de l’identité de la personne ainsi que
 
+de la validité de son certificat au moyen des outils mis à disposition au sens de
+l’article 29 de l’ordonnance COVID-19 certificats19).
+
+5
+
+818.101.26
+3 Le port du masque facial est obligatoire pour les visiteurs à partir de 6 ans.
+
+Les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, notamment médicales, en sont exemptées.
+L’article 5, alinéa 1, lettre b, 2ème phrase, de l’ordonnance COVID-19 situation
+particulière2), s’applique à l’attestation médicale.
+Art. 147)
 Abrogation
 
 Art. 15
@@ -220,11 +307,9 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
 3 Les articles 6 à 13 déploient leurs effets jusqu’au 21 janvier 2021 à minuit.
-
-4
-
-818.101.26
 4 Les articles 10 à 13 déploient leurs effets jusqu’au 31 mars 2022. 18)
+5 Les articles 6, 7 et 13 déploient leurs effets jusqu’au 24 janvier 2022. 21)
+6 L’article 8 déploie ses effets jusqu’au 17 décembre 2021. 21)
 
 Delémont, le 21 décembre 2020
 
@@ -234,13 +319,22 @@ La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
 
 1)
+2)
+3)
+4)
 
 RS 818.101
 RS 818.101.26
-3) RSJU 101
-4) RSJU 521.1
-5) RSJU 810.01
-6) Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le
+RSJU 101
+RSJU 521.1
+
+6
+
+818.101.26
+5)
+
+RSJU 810.01
+Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le
 22 janvier 2021
 7) Abrogé par le ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le 22 janvier 2021
 8) Cette disposition est caduque depuis le 3 juillet 2021
@@ -263,10 +357,14 @@ vigueur immédiatement.
 19) RS 818.102.2
 20) Abrogé par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
 13 septembre 2021
-2)
+21) Introduit par le ch. I de l’ordonnance du 26 novembre 2021, en vigueur depuis le
+29 novembre 2021
+22) Nouvelle teneur selon ch. I de l’ordonnance du 26 novembre 2021, en vigueur depuis le
+29 novembre 2021
+6)
 
-5
+7
 
 818.101.26
 
-6
+8
