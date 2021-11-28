@@ -3,19 +3,19 @@ jurisdiction: "BL"
 number: "961.12"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie 2"
 lang: "de"
-version: "2021-11-19"
-source: "https://www.lexfind.ch/tolv/210519/de"
+version: "2021-11-29"
+source: "https://www.lexfind.ch/tolv/210597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33641"
 format: "pdf"
 ---
 
-961.12
-
 1
+
+961.12
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie 2 (Covid-19 Vo BL 2)
-Vom 18. November 2021 (Stand 19. November 2021)
+Vom 18. November 2021 (Stand 29. November 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -31,30 +31,21 @@ Diese Verordnung regelt ergänzend zum Bundesrecht die Massnahmen gegenüber der
 2
 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Sars-CoV2) zu verhindern und Übertragungsketten zu unterbrechen.
 § 2
-Besuchsrecht in Spitälern und Alters- und Pflegeheimen
-1
-Der Zutritt zum Areal und zu den Innenräumen von Spitälern und Alters- und
-Pflegeheimen wird für Besuchende ab 16 Jahren auf Personen beschränkt,
-welche über einen der folgenden Nachweise verfügen:
-a.
-ein Zertifikat gemäss Art. 3 der Covid-19-Verordnung besondere Lage4);
-b.
-einen anderen Nachweis eines negativen Tests auf Sars-CoV-2, der gemäss Art. 19 ff. der Covid-19-Verordnung Zertifikate 5) zur Ausstellung eines Zertifikats führen würde.
-2
-Die Einrichtungen können auf die Vorlage eines Nachweises gemäss Abs. 1
-verzichten, wenn das Besuchsrecht in ausserordentlichen Situationen nicht
-anders ausgeübt werden kann.
-1)
-2)
-3)
-4)
-5)
 
-SR 818.101
-SR 818.101.26
-SR 818.101.1
-SR 818.101.26
-SR 818.102.2
+Besuchsrecht in Spitälern, Alters- und Pflegeheimen und Einrichtungen der Behindertenhilfe *
+1
+Der Zutritt zum Areal und zu den Innenräumen folgender Einrichtungen wird
+für Besuchende ab 16 Jahren auf Personen beschränkt, welche einen Nachweis vorlegen können, dass sie gegen Sars-CoV-2 geimpft, von Sars-CoV-2
+genesen oder negativ auf Sars-CoV-2 getestet wurden: *
+a. * Spitäler;
+b. * Alters- und Pflegeheime;
+c. * Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
+der Behandlungspflege oder in der Betreuung von besonders gefährdeten
+Personen.
+
+1) SR 818.101
+2) SR 818.101.26
+3) SR 818.101.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,24 +55,37 @@ GS 2021.100
 
 961.12
 
-3
+1bis
 
+Als Nachweis im Sinne von Abs. 1 gelten: *
+a.
+ein Zertifikat gemäss Art. 3 der Covid-19-Verordnung besondere Lage4);
+b.
+einen anderen Nachweis eines negativen Tests auf Sars-CoV-2, der gemäss Art. 19 ff. der Covid-19-Verordnung Zertifikate 5) zur Ausstellung eines Zertifikats führen würde.
+2
+Die Einrichtungen können auf die Vorlage eines Nachweises gemäss Abs. 1
+verzichten, wenn das Besuchsrecht in ausserordentlichen Situationen nicht
+anders ausgeübt werden kann.
+2bis
+Die Einrichtungen der Behindertenhilfe gemäss Abs. 1 Bst. c können unter
+Beachtung der notwendigen Schutzmassnahmen weitere Ausnahmen vorsehen. *
+3
 Die Betreiber der Einrichtungen sind verpflichtet, für die Einhaltung dieser
 Vorschriften zu sorgen.
 § 3
 
-Maskenpflicht für Besuchende in Spitälern, Alters- und Pflegeheimen und Heimen der Behindertenhilfe
+Maskenpflicht für Besuchende in Spitälern, Alters- und Pflegeheimen und Einrichtungen der Behindertenhilfe *
 1
 In den Innenräumen der nachfolgenden Einrichtungen sind Besuchende verpflichtet, eine Gesichtsmaske zu tragen:
 a.
 Spitäler;
 b.
 Alters- und Pflegeheime;
-c.
-Heime der Behindertenhilfe mit Schwerpunkt in der Behandlungspflege
-oder in der Betreuung von besonders gefährdeten Personen.
+c. * Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
+der Behandlungspflege oder in der Betreuung von besonders gefährdeten
+Personen.
 2
-Von der Maskentragpflicht ausgenommen sind:
+Von der Maskenpflicht ausgenommen sind: *
 a.
 Kinder bis zum Alter von 12 Jahren;
 b.
@@ -90,23 +94,58 @@ insbesondere medizinischen, keine Gesichtsmasken tragen können.
 3
 Die Betreiber der Einrichtungen sind verpflichtet, für die Einhaltung dieser
 Vorschriften zu sorgen.
+§ 3a *
+Maskenpflicht an Schulen
+1
+In Innenräumen aller öffentlichen und privaten Schulen sind alle Personen
+verpflichtet, eine Gesichtsmaske zu tragen.
+2
+Von der Maskenpflicht ausgenommen sind:
+a.
+Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser wenn sie eine Mehrjahrgangsklasse mit Schülerinnen und
+Schülern der 5. oder 6. Primarschule besuchen;
+
+4) SR 818.101.26
+5) SR 818.102.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.100
+
+3
+
+961.12
+
+b.
+
+Schülerinnen und Schüler sowie Lehrpersonen während dem Sportunterricht, sofern die in den jeweiligen Schutzkonzepten vorgesehenen Massnahmen eingehalten werden;
+c.
+Personen, die nachweisen können, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Gesichtsmasken tragen können.
+3
+Weitere Ausnahmen können in kantonalen Schutzkonzepten geregelt werden.
+4
+Für Schülerinnen und Schüler ab der 1. Primarschulklasse gilt eine Maskenempfehlung.
 § 4
 
-Testpflicht für Mitarbeitende von Spitälern, Alters- und Pflegeheimen und Heimen der Behindertenhilfe
+Testpflicht für Mitarbeitende von Spitälern, Alters- und Pflegeheimen und Einrichtungen der Behindertenhilfe *
 1
 Mitarbeitende der nachfolgenden Einrichtungen, welche direkten Kontakt mit
-Patientinnen und Patienten oder Bewohnerinnen und Bewohnern haben, sind
-verpflichtet, sich 2-mal wöchentlich auf Sars-CoV-2 testen zu lassen:
+Patientinnen und Patienten, Bewohnerinnen und Bewohnern oder Beziehenden von Tagesstruktur in der Behindertenhilfe haben, sind verpflichtet, sich 2mal wöchentlich auf Sars-CoV-2 testen zu lassen: *
 a.
 Spitäler;
 b.
 Alters- und Pflegeheime;
-c.
-Heime der Behindertenhilfe mit Schwerpunkt in der Behandlungspflege
-oder in der Betreuung von besonders gefährdeten Personen.
+c. * Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
+der Behandlungspflege oder in der Betreuung von besonders gefährdeten
+Personen.
 2
 Von der Testpflicht gemäss Abs. 1 ausgenommen sind Mitarbeitende, welche
 über ein Covid-19-Genesungszertifikat gemäss Art. 16 ff. der Covid-19-Verordnung Zertifikate1) verfügen.
+2bis
+Die Einrichtungen der Behindertenhilfe gemäss Abs. 1 Bst. c können unter
+Beachtung der notwendigen Schutzmassnahmen weitere Ausnahmen von der
+Testpflicht vorsehen. *
 3
 Die Leitung der Einrichtung bestimmt die Mitarbeitenden, welche unter die
 Testpflicht gemäss Abs. 1 fallen, und regelt die Einzelheiten.
@@ -125,7 +164,7 @@ GS 2021.100
 
 961.12
 
-3
+4
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -148,13 +187,163 @@ Erstfassung
 
 GS 2021.100
 
+25.11.2021
+
+29.11.2021
+
+§2
+
+Titel geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 2 Abs. 1, lit. a.
+
+geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 2 Abs. 1, lit. b.
+
+geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 2 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 2 Abs. 1bis
+
+eingefügt
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 2 Abs. 2bis
+
+eingefügt
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§3
+
+Titel geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 3 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 3a
+
+eingefügt
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§4
+
+Titel geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 4 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.103
+
+25.11.2021
+
+29.11.2021
+
+§ 4 Abs. 2bis
+
+eingefügt
+
+GS 2021.103
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.100
 
 961.12
 
-4
+5
 
 Änderungstabelle - Nach Artikel
 Element
@@ -176,6 +365,156 @@ Erlass
 Erstfassung
 
 GS 2021.100
+
+§2
+
+25.11.2021
+
+29.11.2021
+
+Titel geändert
+
+GS 2021.103
+
+§ 2 Abs. 1
+
+25.11.2021
+
+29.11.2021
+
+geändert
+
+GS 2021.103
+
+§ 2 Abs. 1, lit. a.
+
+25.11.2021
+
+29.11.2021
+
+geändert
+
+GS 2021.103
+
+§ 2 Abs. 1, lit. b.
+
+25.11.2021
+
+29.11.2021
+
+geändert
+
+GS 2021.103
+
+§ 2 Abs. 1, lit. c.
+
+25.11.2021
+
+29.11.2021
+
+eingefügt
+
+GS 2021.103
+
+§ 2 Abs. 1bis
+
+25.11.2021
+
+29.11.2021
+
+eingefügt
+
+GS 2021.103
+
+§ 2 Abs. 2bis
+
+25.11.2021
+
+29.11.2021
+
+eingefügt
+
+GS 2021.103
+
+§3
+
+25.11.2021
+
+29.11.2021
+
+Titel geändert
+
+GS 2021.103
+
+§ 3 Abs. 1, lit. c.
+
+25.11.2021
+
+29.11.2021
+
+geändert
+
+GS 2021.103
+
+§ 3 Abs. 2
+
+25.11.2021
+
+29.11.2021
+
+geändert
+
+GS 2021.103
+
+§ 3a
+
+25.11.2021
+
+29.11.2021
+
+eingefügt
+
+GS 2021.103
+
+§4
+
+25.11.2021
+
+29.11.2021
+
+Titel geändert
+
+GS 2021.103
+
+§ 4 Abs. 1
+
+25.11.2021
+
+29.11.2021
+
+geändert
+
+GS 2021.103
+
+§ 4 Abs. 1, lit. c.
+
+25.11.2021
+
+29.11.2021
+
+geändert
+
+GS 2021.103
+
+§ 4 Abs. 2bis
+
+25.11.2021
+
+29.11.2021
+
+eingefügt
+
+GS 2021.103
 
 * Änderungstabellen am Schluss des Erlasses
 
