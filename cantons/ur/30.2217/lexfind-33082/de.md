@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-11-15"
-source: "https://www.lexfind.ch/tolv/210313/de"
+version: "2021-11-29"
+source: "https://www.lexfind.ch/tolv/210598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 9. August 20211; Stand am 15. November 2021)
+(vom 9. August 20211; Stand am 29. November 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -23,21 +23,22 @@ Artikel 56 des Gesundheitsgesetzes (GG) vom 1. Juni 20085 und auf
 Artikel 2 Absatz 2 Buchstabe b des Reglements über den Vollzug der eidgenössischen Epidemiengesetzgebung (Epidemienreglement) vom 25. August
 20206,
 beschliesst:
-Artikel 1
+Artikel 17
 
 Repetitives Testen in Gesundheits- und sozialmedizinischen
 Einrichtungen
 
-Die folgenden Institutionen und Organisationen sind verpflichtet, ihren Mitarbeitenden einmal wöchentlich die Möglichkeit des repetitiven Testens auf
-SARS-CoV-2 mittels gepoolten Speichel-PCR-Tests unentgeltlich zur Verfügung zu stellen:
+1 Die folgenden Institutionen und Organisationen sind verpflichtet, ihren
+
+Mitarbeitenden die Möglichkeit des repetitiven Testens auf SARS-CoV-2
+mittels gepoolten Speichel-PCR-Tests unentgeltlich zur Verfügung zu
+stellen:
 a) Kantonsspital Uri;
 b) sozialmedizinische Institutionen;
 c) ambulante Organisationen der Langzeitpflege;
-d) Arztpraxen.
 
 AB vom 13. August 2021
 SR 818.101
-3
 SR 818.101.1
 4
 SR 818.101.26
@@ -45,13 +46,21 @@ SR 818.101.26
 RB 30.2111
 6
 RB 30.2215
+7
+Fassung gemäss RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
 1
 2
+3
 
 1
 
 30.2217
-Artikel 27
+d) Arztpraxen.
+2 Die sozialmedizinischen Institutionen sind zudem verpflichtet, ihren
+
+Bewohnerinnen und Bewohnern die Möglichkeit des repetitiven Testens auf
+SARS-CoV-2 unentgeltlich zur Verfügung zu stellen.
+Artikel 28
 
 Repetitives Testen an Schulen
 
@@ -61,25 +70,44 @@ weiteren in diesen Schulen während der Unterrichtszeit tätigen Personen
 einmal wöchentlich die Möglichkeit des repetitiven Testens auf SARS-CoV-2
 mittels gepoolten Speichel-PCR-Tests unentgeltlich zur Verfügung zu
 stellen.
-Artikel 38
+Artikel 39
 
 Teilnahme an repetitiven Tests
 
-1 Personen, die in Institutionen und Organisationen nach Artikel 1 Buch-
+1 Personen, die in Institutionen und Organisationen nach Artikel 1 Absatz 1
 
-stabe a bis c tätig sind, sind verpflichtet, an den repetitiven Tests teilzunehmen. Davon ausgenommen sind Personen, die mittels Zertifikat nachweisen können, dass sie geimpft oder genesen sind.
+Buchstabe a bis c tätig sind, sind verpflichtet, zweimal wöchentlich an den
+repetitiven Tests teilzunehmen. Davon ausgenommen sind Personen, die
+mittels Zertifikat nachweisen können, dass sie geimpft oder genesen sind. 10
+1bis Bewohnerinnen und Bewohner der sozialmedizinischen Institutionen,
+
+die ausser Haus gehen, sind verpflichtet, einmal wöchentlich an den repetitiven Tests teilzunehmen.11
 2 Personen, die an obligatorischen Schulen und Schulen der Sekundarstufe
 
 II tätig sind, sind verpflichtet, an den repetitiven Tests teilzunehmen. Davon
 ausgenommen sind Personen, die mittels Zertifikat nachweisen können,
-dass sie geimpft oder genesen sind.9
+dass sie geimpft oder genesen sind.12
 Artikel 4
 
 Schutzkonzepte für das Kantonsspital und die sozialmedizinischen Institutionen
 
 1 Das Kantonsspital Uri und die sozialmedizinischen Institutionen müssen
 
-ein Schutzkonzept erarbeiten und umsetzen, das die Patientinnen und Patienten bzw. die Bewohnerinnen und Bewohner und die im Betrieb tätigen
+ein Schutzkonzept erarbeiten und umsetzen, das die Patientinnen und PatiFassung gemäss RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
+9
+Fassung gemäss RRB vom 14. September 2021, in Kraft gesetzt auf den 20. September 2021 (AB vom 17. September 2021).
+10
+Fassung gemäss RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+11
+Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+12
+Eingefügt durch RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
+8
+
+2
+
+30.2217
+enten bzw. die Bewohnerinnen und Bewohner und die im Betrieb tätigen
 Personen bestmöglich vor einer Ansteckung mit dem Coronavirus schützt.
 Sie orientieren sich dabei insbesondere an den Vorgaben und Empfehlungen des Bundesamts für Gesundheit.
 2 Sozialmedizinische Institutionen können in ihrem Schutzkonzept vorsehen,
@@ -87,18 +115,43 @@ Sie orientieren sich dabei insbesondere an den Vorgaben und Empfehlungen des Bun
 dass Bewohnerinnen und Bewohner, die vollständig geimpft oder genesen
 sind, von der Pflicht zum Tragen einer Gesichtsmaske in den öffentlich
 zugänglichen Bereichen ihrer Institution ausgenommen sind.
+3 In den Innenräumen des Kantonsspitals Uri und der sozialmedizinischen
 
-Fassung gemäss RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
-8
-Fassung gemäss RRB vom 14. September 2021, in Kraft gesetzt auf den 20. September 2021 (AB vom 17. September 2021).
-9
-Eingefügt durch RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
-7
+Institutionen sind Besucherinnen und Besucher sowie Mitarbeitende
+verpflichtet, eine Gesichtsmaske zu tragen.13
 
-2
+4 Von der Maskentragpflicht ausgenommen sind Personen bis zum Alter
+
+von 16 Jahren und Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen
+können. Die Institutionen können weitere Ausnahmen für begründete Fälle
+(z. B. bei der Betreuung von Demenzkranken) vorsehen. Als Ersatz sind
+andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen. 14
+5 Der Zutritt zu den Innenräumen des Kantonsspitals Uri und der sozial-
+
+medizinischen Institutionen ist für Besucherinnen und Besucher ab 16
+Jahren auf Personen beschränkt, die über ein gültiges COVID-19-Zertifikat
+oder über die Bescheinigung eines negativen Testergebnisses verfügen.
+Den Betreibern wird empfohlen, für Besucherinnen und Besucher, die die
+Nachweise nicht erbringen können, vor Ort Antigen-Schnelltests anzubieten
+und durchzuführen.15
+6 Die Betreiber sind verpflichtet, für die Einhaltung der Vorschriften zu
+
+sorgen. In Notfällen und in Krisen- und Palliativsituationen können sie davon
+absehen.16
+
+Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+14
+Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+15
+Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+16
+Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+13
+
+3
 
 30.2217
-Artikel 4a10
+Artikel 4a17
 
 Maskentragpflicht für Erwachsene in den obligatorischen
 Schulen
@@ -107,7 +160,7 @@ Schulen
 
 hörigen Einrichtungen der Tagesstrukturen gilt für alle erwachsenen
 Personen eine Maskentragpflicht.
-2 Von der Maskentragpflicht ausgenommen sind: 11:
+2 Von der Maskentragpflicht ausgenommen sind: 18
 
 a) Lehrpersonen und weitere in diesen Schulen tätige Personen, die mittels
 Zertifikat nachweisen können, dass sie geimpft oder genesen sind, oder
@@ -125,17 +178,25 @@ Artikel 6
 
 Inkrafttreten
 
-Dieses Reglement tritt am 16. August 2021 in Kraft. Es gilt bis zum 31.
-Januar 2022.12
+1 Dieses Reglement tritt am 16. August 2021 in Kraft. Es gilt bis zum 31.
+
+Januar 2022.19
+
+2 Artikel 3 Absatz 1bis sowie Artikel 4 Absatz 5 und Absatz 6 gelten bis zum
+
+9. Januar 2022.20
+
 Im Auftrag des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
 
 Eingefügt durch RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
-11
+18
 Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
-12
+19
 Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
-10
+20
+Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+17
 
-3
+4
