@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zu den eidgenössischen Covid-19-Verordnungen besondere Lage und internationaler Personenverkehr"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208990/de"
+version: "2021-11-29"
+source: "https://www.lexfind.ch/tolv/210595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zu den eidgenössischen Covid-19-Verordnungen besondere Lage
 und internationaler Personenverkehr*
-vom 29. Juni 2021 (Stand 1. Oktober 2021)
+vom 29. Juni 2021 (Stand 29. November 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -127,9 +127,7 @@ Betagten- und Pflegeheime
 
 Betagten- und Pflegeheime, die auf der kantonalen Pflegeheimliste 7 aufgeführt
 sind:
-a) erheben die Kontaktdaten von Besuchenden, namentlich Name, Vorname,
-Geburtsdatum, E-Mail-Adresse und Mobiltelefonnummer. Diese werden
-während zwei Wochen aufbewahrt und danach gelöscht;
+a)* …
 b) melden dem Amt für Soziales Infektionen von Mitarbeitenden und Bewohnenden mit Covid-19 sowie entsprechende Todesfälle.
 1
 
@@ -157,6 +155,10 @@ Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19Verordnun
 28. September 20128 von Amtes wegen an.
 1
 
+Sie koordinieren ihr Vorgehen mit den übrigen Organen, die für den Vollzug
+dieses Erlasses und der Covid-19-Verordnung besondere Lage zuständig sind.
+2
+
 5
 6
 7
@@ -171,9 +173,6 @@ SR 818.101.
 3
 
 313.2
-Sie koordinieren ihr Vorgehen mit den übrigen Organen, die für den Vollzug
-dieses Erlasses und der Covid-19-Verordnung besondere Lage zuständig sind.
-2
 
 II. Vollzug der Covid-19-Verordnung Massnahmen im Bereich des
 internationalen Personenverkehrs
@@ -191,7 +190,47 @@ Das Gesundheitsdepartement bewilligt Erleichterungen und Ausnahmen von der
 Test- und Quarantänepflicht nach Art. 9a Abs. 4 der Covid-19-Verordnung internationaler Personenverkehr.*
 2
 
+III. Zusätzliche Massnahmen des Kantons*
+Art. 9*
+
+(3.)
+
+Erweiterung der Zertifikatspflicht
+
+In Ergänzung zur Zertifikatspflicht nach der Covid-19-Verordnung besondere
+Lage benötigen Personen über 16 Jahren für den Besuch in einem Spital (Akutspi tal, psychiatrische Klinik, Reha-Klinik) oder einem Betagten- und Pflegeheim ein
+Zertifikat.
+1
+
+Als Zertifikat gelten Zertifikate nach Art. 3 Abs. 1 der Covid-19-Verordnung besondere Lage.
+2
+
+Art. 10*
+
+Erweiterung der Maskentragpflicht
+
+In Ergänzung zur Maskentragpflicht nach der Covid-19-Verordnung besondere
+Lage ist das Tragen einer Gesichtsmaske obligatorisch für:
+a) Mitarbeitende sowie Besucherinnen und Besucher von Betagten- und Pflegeheimen;
+b) Mitarbeitende von Organisationen zur Hilfe und Pflege zu Hause, während
+ihres Einsatzes bei der unterstützten Person.
+1
+
+Von der Maskentragpflicht nach Abs. 1 dieser Bestimmung ausgenommen sind:
+a) Kinder vor ihrem 12. Geburtstag;
+b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können. Für den Nachweis medizinischer Gründe gilt Art. 5 Abs. 1 Bst. b der Covid-19-Verordnung
+besondere Lage;
+c) Personen, die gestützt auf eine Vorgabe in der Covid-19-Verordnung besondere Lage in den Bereichen Sport und Kultur von der Maskentragpflicht ausgenommen sind.
+2
+
 4
+
+313.2
+Die Arbeitgeberin oder der Arbeitgeber der in Abs. 1 genannten Personen kann
+gestützt auf Art. 25 der Covid-19-Verordnung besondere Lage weitergehende Anordnungen betreffend Maskentragpflicht treffen.
+3
+
+5
 
 313.2
 
@@ -209,9 +248,13 @@ Art. 4, Abs. 2, e)
 Art. 4, Abs. 2, f)
 Art. 5, Abs. 1
 Art. 5a
+Art. 5a, Abs. 1, a)
 Art. 6, Abs. 1
 Art. 8, Abs. 1
 Art. 8, Abs. 2
+Gliederungstitel 3.
+Art. 9
+Art. 10
 
 Änderungstyp
 Grunderlass
@@ -226,9 +269,13 @@ geändert
 eingefügt
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2021-062
@@ -243,9 +290,13 @@ nGS-Fundstelle
 2021-077
 2021-077
 2021-077
+2021-088
 2021-077
 2021-077
 2021-077
+2021-088
+2021-088
+2021-088
 
 Erlassdatum
 29.06.2021
@@ -260,9 +311,13 @@ Erlassdatum
 28.09.2021
 28.09.2021
 28.09.2021
+27.11.2021
 28.09.2021
 28.09.2021
 28.09.2021
+27.11.2021
+27.11.2021
+27.11.2021
 
 Vollzugsbeginn
 30.06.2021
@@ -277,9 +332,13 @@ Vollzugsbeginn
 01.10.2021
 01.10.2021
 01.10.2021
+29.11.2021
 01.10.2021
 01.10.2021
 01.10.2021
+29.11.2021
+29.11.2021
+29.11.2021
 
 Änderungstyp
 Grunderlass
@@ -297,6 +356,7 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 
 nGS-Fundstelle
 2021-062
@@ -314,6 +374,7 @@ nGS-Fundstelle
 2021-077
 2021-077
 2021-077
+2021-088
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -332,6 +393,9 @@ Erlassdatum
 28.09.2021
 28.09.2021
 28.09.2021
+27.11.2021
+
+6
 
 Vollzugsbeginn
 30.06.2021
@@ -349,6 +413,7 @@ Vollzugsbeginn
 01.10.2021
 01.10.2021
 01.10.2021
+29.11.2021
 
 Bestimmung
 Erlass
@@ -366,5 +431,32 @@ Art. 5a
 Art. 6, Abs. 1
 Art. 8, Abs. 1
 Art. 8, Abs. 2
+Art. 5a, Abs. 1, a)
 
-5
+313.2
+Erlassdatum
+27.11.2021
+27.11.2021
+27.11.2021
+
+Vollzugsbeginn
+29.11.2021
+29.11.2021
+29.11.2021
+
+Bestimmung
+Gliederungstitel 3.
+Art. 9
+Art. 10
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2021-088
+2021-088
+2021-088
+
+7
