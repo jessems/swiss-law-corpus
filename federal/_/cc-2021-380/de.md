@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung internationaler Personenverkehr)"
 lang: "de"
-version: "2021-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211127/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211127-de-xml-1.xml"
+version: "2021-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211129/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211129-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>über Massnahmen zur <br>Bekämpfung der Covid-19-Epidemie <br>im
 
 (Covid-19-Verordnung internationaler Personenverkehr)**[^1]**
 
-vom 23. Juni 2021 (Stand am 27. November 2021)
+vom 23. Juni 2021 (Stand am 29. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -261,9 +261,15 @@ Anhang 1
 
 Ägypten
 
+Angola
+
+Australien
+
 Belgien
 
 Botsuana
+
+Dänemark
 
 Eswatini
 
@@ -280,6 +286,8 @@ Mosambik
 Namibia
 
 Niederlande (Königreich der)
+
+Sambia
 
 Simbabwe
 
