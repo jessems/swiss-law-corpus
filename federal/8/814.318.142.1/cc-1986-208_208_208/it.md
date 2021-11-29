@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20200401/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20200401-it-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20211130/it/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20211130-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>contro l’inquinamento atmosferico
 
 (OIAt)**[^1]**
 
-del 16 dicembre 1985 (Stato 1° aprile 2020)
+del 16 dicembre 1985 (Stato 30 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1004,7 +1004,7 @@ Sono considerate cancerogene le sostanze designate come tali (K) nell’Elenco d
 | Benzo(a)pirene | C<sub>20</sub>N<sub>12</sub> | 1 |
 | Benzolo | C<sub>6</sub>H<sub>6</sub> | 3 |
 | Berillio e i suoi composti in forma respirabile, indicati come Be | Be | 1 |
-| Bromuro d’etano | C<sub>2</sub>H<sub>7</sub>Br | 3 |
+| Bromuro d’etano | C<sub>2</sub>H<sub>5</sub>Br | 3 |
 | 1,3-butadiene | C<sub>4</sub>H<sub>6</sub> | 3 |
 | Cadmio e i suoi composti cloruro di cadmio, ossido di cadmio, solfato di cadmio, solfuro di cadmio e altri composti presenti biologicamente (in forma respirabile), indicati come Cd | Cd | 1 |
 | 1-cloro-2,3-epossipropano | C<sub>3</sub>H<sub>5</sub>ClO | 3 |
@@ -2665,7 +2665,7 @@ Nei gas secondo la cifra 41 lettere a e b, il tenore in zolfo non deve superare 
 | Tenore in bioetanolo | % (*V/V*) | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 | 6,0 | 7,0 | 8,0 | 9,0 | 10,0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Superamento massimo della tensione di vapore prescritta<sup>a</sup> | kPa | 3,7 | 6,0 | 7,2 | 7,8 | 8,0 | 8,0 | 7,9 | 7,9 | 7,8 | 7,8 |
-| Osservazione:<sup>a</sup> I valori intermedi sono calcolati per interpolazione lineare fra il valore immediatamente superiore e quello immediatamente inferiore al tenore in bioetanolo. |  |  |  |  |  |  |  |  |  |  |  |
+| *Osservazione:*<sup>a</sup> I valori intermedi sono calcolati per interpolazione lineare fra il valore immediatamente superiore e quello immediatamente inferiore al tenore in bioetanolo. |  |  |  |  |  |  |  |  |  |  |  |
 
 <sup>2</sup> La benzina per aerei può essere importata a scopi commerciali o messa in commercio soltanto se il tenore in piombo non supera il valore di 0,56 g/l e il tenore in benzene l’1 per cento (% *V/V*). La benzina per aerei messa in commercio deve essere colorata di blu.
 
