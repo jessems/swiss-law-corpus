@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211116/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211116-it-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211130/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211130-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia <br>di COVID-19 nella
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 16 novembre 2021)
+del 23 giugno 2021 (Stato 30 novembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -550,7 +550,7 @@ Allegato 2
 
 Durante il seguente lasso di tempo gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b):
 
-- a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: dall’11° al 365° giorno dalla conferma del contagio;
+- a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2 o di test rapido SARS-CoV-2 secondo lo standard diagnostico: dall’11° al 365° giorno dalla conferma del contagio;
 - b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^45] sui certificati COVID-19: per la durata di validità del relativo certificato.
 
 Allegato 3
