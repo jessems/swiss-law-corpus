@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6901/show_as_json"
+version: "2021-11-30"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 01.09.2021)
+du 10.11.2020 (version entrée en vigueur le 30.11.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -101,7 +101,7 @@ Arrête:
 
 <sup>2</sup> Sont considérées comme institutions à risque au sens de la présente ordonnance les hôpitaux, les cliniques, la maison de naissance, les services d'ambulances, les établissements et foyers de jour pour personnes âgées, les services d'aide et de soins à domicile ainsi que les institutions spécialisées pour les personnes en situation de handicap et souffrant d'addiction.
 
-<sup>3</sup> Le certificat COVID-19 est recommandé pour les visites dans les institutions à risque. Celles-ci peuvent en exiger la présentation et doivent prévoir des exceptions, notamment pour les situations de fin de vie et les urgences.
+<sup>3</sup> Le certificat COVID-19 est obligatoire pour les visites dans les institutions à risque. Ces dernières doivent prévoir des exceptions, notamment pour les situations de fin de vie et les urgences.
 
 ###### Art. 4a Institutions à risque – Personnel
 
@@ -172,6 +172,10 @@ Arrête:
 <sup>1</sup> Les présentes mesures portent effet jusqu'à leur abrogation. En fonction de la situation sanitaire, elles peuvent être adaptées. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
 
 <sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
+
+###### Art. 15 Disposition transitoire – Remboursement des tests sérologiques
+
+<sup>1</sup> Les tests sérologiques sont remboursés aux personnes qui se vaccinent dans un délai d'un mois après leur test sérologique, jusqu'au 31 décembre 2021.
 
 2020_145
 
@@ -315,6 +319,8 @@ Arrête:
 | 24.08.2021 | Art. 4c | introduit | 01.09.2021 | 2021_097 |
 | 24.08.2021 | Art. 4d | introduit | 01.09.2021 | 2021_097 |
 | 24.08.2021 | Art. 4e | introduit | 01.09.2021 | 2021_097 |
+| 30.11.2021 | Art. 4 al. 3 | modifié | 30.11.2021 | 2021_156 |
+| 30.11.2021 | Art. 15 | introduit | 30.11.2021 | 2021_156 |
 
 # Tableau des modifications – Par article
 
@@ -400,6 +406,7 @@ Arrête:
 | Art. 4 al. 1 | modifié | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4 al. 2 | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4 al. 3 | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4 al. 3 | modifié | 30.11.2021 | 30.11.2021 | 2021_156 |
 | Art. 4a | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4b | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4c | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
@@ -456,3 +463,4 @@ Arrête:
 | Art. 14 al. 1 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 14 al. 1 | modifié | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 14 al. 1 | modifié | 17.08.2021 | 17.08.2021 | 2021_090 |
+| Art. 15 | introduit | 30.11.2021 | 30.11.2021 | 2021_156 |
