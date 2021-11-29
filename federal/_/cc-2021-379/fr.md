@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211116/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211116-fr-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211130/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211130-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 23 juin 2021 (Etat le 16 novembre 2021)
+du 23 juin 2021 (Etat le 30 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -548,7 +548,7 @@ Annexe 2
 
 Les résidents guéris des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. b) et les personnes guéries sont exemptées de la quarantaine-contact (art. 7, al. 2, let. b) pendant la durée suivantes:
 
-- a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2: du 11<sup>e</sup> au 365<sup>e</sup> jour à compter de la confirmation de leur infection;
+- a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2 ou d’un test rapide SARS-CoV-2 selon le «standard diagnostic»: du 11<sup>e</sup> au 365<sup>e</sup> jour à compter de la confirmation de leur infection;
 - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^45]: pendant la durée de validité du certificat.
 
 Annexe 3

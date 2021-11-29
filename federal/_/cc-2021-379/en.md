@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinance of 23 June 2021 on Measures during the Special Situation to combat the COVID-19 Epidemic"
 short: "COVID-19 Special Situation Ordinance"
 lang: "en"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211116/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211116-en-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211130/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211130-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 23 June 2021 (Status as of 16 November 2021)
+of 23 June 2021 (Status as of 30 November 2021)
 
 The Swiss Federal Council,
 
@@ -551,7 +551,7 @@ Annex 2
 
 Residents of socio-medical institutions who have recovered are exempt from the requirement to wear a mask (Art. 6 para. 5 let. b) and persons who have recovered are exempt from contact quarantine (Art. 7 para. 2 let. b) for the following periods:
 
-- a. when based on a molecular-biological analysis for Sars-CoV-2: for 365 days from the eleventh day after confirmation of infection;
+- a. when based on a molecular-biological analysis for Sars-CoV-2 or a Sars-CoV-2-rapid test according to the diagnostic standard: from the 11th to the 365th day after confirmation of infection;
 - b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^45]: for the term of validity of the certificate concerned.
 
 Annex 3
