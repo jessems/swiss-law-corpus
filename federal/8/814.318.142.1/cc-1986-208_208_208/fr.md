@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20200401-fr-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20211130/fr/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20211130-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection de l’air
 
 (OPair)
 
-du 16 décembre 1985 (Etat le 1<sup>er</sup> avril 2020)
+du 16 décembre 1985 (Etat le 30 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1004,7 +1004,7 @@ Sont réputées cancérigènes les substances répertoriées comme telles (ca) d
 | Benzène | C<sub>6</sub>H<sub>6</sub> | 3 |
 | Benzo(a)pyrène | C<sub>20</sub>H<sub>12</sub> | 1 |
 | Béryllium et ses composés (sous forme respirable), exprimés en Be | Be | 1 |
-| Bromométhane | C<sub>2</sub>H<sub>7</sub>Br | 3 |
+| Bromoéthane | C<sub>2</sub>H<sub>5</sub>Br | 3 |
 | 1,3-Butadiène | C<sub>4</sub>H<sub>6</sub> | 3 |
 | Cadmium et ses composés chlorure de cadmium, oxyde de cadmium, sulfate de cadmium, sulfure de cadmium et autres composés biodisponibles (sous forme respirable) exprimés en Cd | Cd | 1 |
 | 1-Chloro-2,3-époxypropane | C<sub>3</sub>H<sub>5</sub>ClO | 3 |
@@ -2656,7 +2656,7 @@ La teneur en soufre des gaz selon le ch. 41, let. a et b, ne dépassera pas 190 
 | Teneur en bioéthanol | % (*V/V*) | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 | 6,0 | 7,0 | 8,0 | 9,0 | 10,0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Dépassement autorisé de la tension de vapeur prescrite<sup>a</sup> | kPa | 3,7 | 6,0 | 7,2 | 7,8 | 8,0 | 8,0 | 7,9 | 7,9 | 7,8 | 7,8 |
-| Remarque:<sup>a</sup> Les valeurs intermédiaires sont calculées par interpolation linéaire entre les valeurs immédiatement supérieure et immédiatement inférieure à la teneur en bioéthanol. |  |  |  |  |  |  |  |  |  |  |  |
+| *Remarque:*<sup>a</sup> Les valeurs intermédiaires sont calculées par interpolation linéaire entre les valeurs immédiatement supérieure et immédiatement inférieure à la teneur en bioéthanol. |  |  |  |  |  |  |  |  |  |  |  |
 
 <sup>2</sup> L’essence pour avions ne peut être importée à des fins commerciales ou mise dans le commerce qu’à condition que sa teneur en plomb ne dépasse pas 0,56 g/l et que sa teneur en benzène ne dépasse pas 1 % (% *V/V*). L’essence pour avions mise dans le commerce doit être colorée en bleu.
 
