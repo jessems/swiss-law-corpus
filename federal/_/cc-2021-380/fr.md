@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre la pandémie de COVID-19 dans le domaine du transport international de voyageurs (Ordonnance COVID-19 transport international de voyageurs)"
 lang: "fr"
-version: "2021-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211129/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211129-fr-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211130/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211130-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre la pandémie<br>de COV
 
 (Ordonnance COVID-19 transport international de voyageurs)**[^1]**
 
-du 23 juin 2021 (Etat le 29 novembre 2021)
+du 23 juin 2021 (Etat le 30 novembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -267,6 +267,8 @@ Belgique
 
 Botswana
 
+Canada
+
 Danemark
 
 Égypte
@@ -277,6 +279,8 @@ Hong Kong
 
 Israël
 
+Japon
+
 Lesotho
 
 Malawi
@@ -285,7 +289,11 @@ Mozambique
 
 Namibie
 
+Nigéria
+
 Pays-Bas (Royaume des)
+
+Portugal
 
 Royaume-Uni
 
