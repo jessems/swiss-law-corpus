@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208503/fr"
+version: "2021-11-30"
+source: "https://www.lexfind.ch/tolv/211105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 01.09.2021)
+du 10.11.2020 (version entrée en vigueur le 30.11.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -142,8 +142,8 @@ personnes en situation de handicap et souffrant d'addiction.
 
 COVID-19, mesures cantonales – O
 
-Le certificat COVID-19 est recommandé pour les visites dans les institutions à risque. Celles-ci peuvent en exiger la présentation et doivent prévoir
-des exceptions, notamment pour les situations de fin de vie et les urgences.
+Le certificat COVID-19 est obligatoire pour les visites dans les institutions à
+risque. Ces dernières doivent prévoir des exceptions, notamment pour les situations de fin de vie et les urgences.
 3
 
 Art. 4a
@@ -270,6 +270,11 @@ la situation sanitaire, elles peuvent être adaptées. Sont réservées les éve
 Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020,
 publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures
 cantonales pour freiner la propagation du coronavirus.
+Art. 15
+Disposition transitoire – Remboursement des tests sérologiques
+1
+Les tests sérologiques sont remboursés aux personnes qui se vaccinent dans
+un délai d'un mois après leur test sérologique, jusqu'au 31 décembre 2021.
 
 6
 
@@ -855,6 +860,8 @@ Elément touché
 24.08.2021
 24.08.2021
 24.08.2021
+30.11.2021
+30.11.2021
 
 Art. 1 al. 2, a)
 Art. 2 al. 3a
@@ -892,6 +899,8 @@ Art. 4b
 Art. 4c
 Art. 4d
 Art. 4e
+Art. 4 al. 3
+Art. 15
 
 Type de
 modification
@@ -931,6 +940,8 @@ introduit
 introduit
 introduit
 introduit
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -970,6 +981,8 @@ vigueur
 01.09.2021
 01.09.2021
 01.09.2021
+30.11.2021
+30.11.2021
 
 Source (ROF depuis 2002)
 
@@ -980,8 +993,6 @@ vigueur
 19.04.2021
 01.06.2021
 10.12.2020
-18.12.2020
-19.01.2021
 
 Source (ROF depuis 2002)
 
@@ -1021,6 +1032,8 @@ Source (ROF depuis 2002)
 2021_097
 2021_097
 2021_097
+2021_156
+2021_156
 
 Tableau des modifications – Par article
 Elément touché
@@ -1028,8 +1041,6 @@ Acte
 Art. 1 al. 2, a)
 Art. 1 al. 2, a)
 Art. 1 al. 2, c)
-Art. 2 al. 1
-Art. 2 al. 1
 Art. 2 al. 1
 
 Type de
@@ -1039,8 +1050,6 @@ modifié
 modifié
 abrogé
 modifié
-modifié
-abrogé
 
 Adoption
 10.11.2020
@@ -1048,8 +1057,6 @@ Adoption
 15.04.2021
 01.06.2021
 04.12.2020
-14.12.2020
-19.01.2021
 
 9
 
@@ -1058,13 +1065,13 @@ Adoption
 2021_046
 2021_063
 2020_173
-2020_180
-2021_006
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 2 al. 1
+Art. 2 al. 1
 Art. 2 al. 1a
 Art. 2 al. 1a
 Art. 2 al. 2
@@ -1114,53 +1121,51 @@ Art. 3b al. 1, m)
 Art. 3b al. 1, m)
 Art. 3b al. 1, k1)
 Art. 3b al. 1, k1)
-Art. 3b al. 1, n)
-Art. 3b al. 1, n)
 
 Type de
 modification
-introduit
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
-abrogé
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-modifié
 modifié
 abrogé
 introduit
-introduit
+abrogé
 abrogé
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+abrogé
+abrogé
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
 modifié
 modifié
 abrogé
 introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 introduit
 abrogé
@@ -1174,6 +1179,8 @@ abrogé
 Adoption
 14.12.2020
 19.01.2021
+14.12.2020
+19.01.2021
 19.01.2021
 04.12.2020
 22.12.2020
@@ -1221,8 +1228,6 @@ Adoption
 14.12.2020
 14.12.2020
 06.01.2021
-14.12.2020
-22.12.2020
 
 10
 
@@ -1230,6 +1235,8 @@ Entrée en
 vigueur
 18.12.2020
 19.01.2021
+18.12.2020
+19.01.2021
 19.01.2021
 10.12.2020
 27.12.2020
@@ -1277,10 +1284,10 @@ vigueur
 19.12.2020
 18.12.2020
 09.01.2021
-18.12.2020
-27.12.2020
 
 Source (ROF depuis 2002)
+2020_180
+2021_006
 2020_180
 2021_006
 2021_006
@@ -1330,13 +1337,13 @@ Source (ROF depuis 2002)
 2020_180
 2020_180
 2021_001
-2020_180
-2020_186
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 3b al. 1, n)
+Art. 3b al. 1, n)
 Art. 3b al. 1, o)
 Art. 3b al. 1, o)
 Art. 3b al. 1, p)
@@ -1358,6 +1365,7 @@ Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 2
+Art. 4 al. 3
 Art. 4 al. 3
 Art. 4a
 Art. 4b
@@ -1385,12 +1393,11 @@ Art. 12 al. 2
 Art. 12 al. 3
 Art. 12 al. 3, a)
 Art. 12 al. 3, a)
-Art. 12 al. 3, b)
-Art. 12 al. 4
-Art. 12 al. 4
 
 Type de
 modification
+introduit
+abrogé
 introduit
 abrogé
 introduit
@@ -1413,6 +1420,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -1439,11 +1447,10 @@ modifié
 modifié
 modifié
 abrogé
-abrogé
-modifié
-modifié
 
 Adoption
+14.12.2020
+22.12.2020
 14.12.2020
 22.12.2020
 14.12.2020
@@ -1466,6 +1473,7 @@ Adoption
 24.08.2021
 24.08.2021
 24.08.2021
+30.11.2021
 24.08.2021
 24.08.2021
 24.08.2021
@@ -1492,14 +1500,13 @@ Adoption
 06.01.2021
 14.12.2020
 06.01.2021
-06.01.2021
-04.12.2020
-06.01.2021
 
 11
 
 Entrée en
 vigueur
+18.12.2020
+27.12.2020
 18.12.2020
 27.12.2020
 18.12.2020
@@ -1522,6 +1529,7 @@ vigueur
 01.09.2021
 01.09.2021
 01.09.2021
+30.11.2021
 01.09.2021
 01.09.2021
 01.09.2021
@@ -1548,11 +1556,10 @@ vigueur
 09.01.2021
 18.12.2020
 09.01.2021
-09.01.2021
-10.12.2020
-09.01.2021
 
 Source (ROF depuis 2002)
+2020_180
+2020_186
 2020_180
 2020_186
 2020_180
@@ -1575,6 +1582,7 @@ Source (ROF depuis 2002)
 2021_097
 2021_097
 2021_097
+2021_156
 2021_097
 2021_097
 2021_097
@@ -1601,14 +1609,14 @@ Source (ROF depuis 2002)
 2021_001
 2020_180
 2021_001
-2021_001
-2020_173
-2021_001
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 12 al. 3, b)
+Art. 12 al. 4
+Art. 12 al. 4
 Art. 12 al. 5
 Art. 12 al. 6
 Art. 12 al. 7
@@ -1636,9 +1644,13 @@ Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
+Art. 15
 
 Type de
 modification
+abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1666,8 +1678,12 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 Adoption
+06.01.2021
+04.12.2020
+06.01.2021
 06.01.2021
 06.01.2021
 06.01.2021
@@ -1695,11 +1711,15 @@ Adoption
 15.04.2021
 01.06.2021
 17.08.2021
+30.11.2021
 
 12
 
 Entrée en
 vigueur
+09.01.2021
+10.12.2020
+09.01.2021
 09.01.2021
 09.01.2021
 09.01.2021
@@ -1727,8 +1747,12 @@ vigueur
 19.04.2021
 01.06.2021
 17.08.2021
+30.11.2021
 
 Source (ROF depuis 2002)
+2021_001
+2020_173
+2021_001
 2021_001
 2021_001
 2021_001
@@ -1756,3 +1780,4 @@ Source (ROF depuis 2002)
 2021_046
 2021_063
 2021_090
+2021_156

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208503/de"
+version: "2021-11-30"
+source: "https://www.lexfind.ch/tolv/211105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 01.09.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 30.11.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -140,7 +140,8 @@ Kantonsarztamt genehmigten Richtlinien der Spitalkoordinierungsstelle.
 Zu den Risikoinstitutionen im Sinn dieser Verordnung gehören Spitäler,
 Kliniken, das Geburtshaus, Ambulanzdienste, Einrichtungen und Tagesstrukturen für ältere Personen, Hilfs- und Hauspflegedienste sowie Sondereinrichtungen für Menschen mit Behinderung und für Suchtkranke.
 3
-Für Besuche in den Risikoinstitutionen wird das Covid-19-Zertifikat empfohlen. Die Risikoinstitute können das Zertifikat verlangen und müssen Ausnahmen vorsehen, namentlich bei Situationen am Lebensende und bei Notfällen.
+Für Besuche in den Risikoinstitutionen ist das Covid-19-Zertifikat obligatorisch. Die Risikoinstitutionen müssen Ausnahmen vorsehen, namentlich bei
+Situationen am Lebensende und bei Notfällen.
 Art. 4a
 Risikoinstitutionen – Personal
 1
@@ -260,6 +261,11 @@ Situation können die Massnahmen angepasst werden. Allfällige spätere bundesre
 2
 Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020
 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
+Art. 15
+Übergangsbestimmung - Vergütung serologischer Tests
+1
+Bis zum 31. Dezember 2021 werden serologische Tests Personen vergütet,
+die sich innert eines Monats nach dem serologischen Test impfen lassen.
 
 6
 
@@ -842,6 +848,8 @@ Beschluss
 24.08.2021
 24.08.2021
 24.08.2021
+30.11.2021
+30.11.2021
 
 Berührtes Element
 Art. 3a Abs. 1
@@ -878,6 +886,8 @@ Art. 4b
 Art. 4c
 Art. 4d
 Art. 4e
+Art. 4 Abs. 3
+Art. 15
 
 Änderungstyp
 geändert
@@ -914,6 +924,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 
 Inkrafttreten
 19.04.2021
@@ -950,6 +962,8 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+30.11.2021
+30.11.2021
 
 Quelle (ASF seit 2002)
 2021_046
@@ -986,6 +1000,8 @@ Quelle (ASF seit 2002)
 2021_097
 2021_097
 2021_097
+2021_156
+2021_156
 
 Inkrafttreten
 10.11.2020
@@ -997,8 +1013,6 @@ Inkrafttreten
 19.01.2021
 18.12.2020
 19.01.2021
-19.01.2021
-10.12.2020
 
 Quelle (ASF seit 2002)
 2020_145
@@ -1010,8 +1024,6 @@ Quelle (ASF seit 2002)
 2021_006
 2020_180
 2021_006
-2021_006
-2020_173
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1024,8 +1036,6 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1a
 Art. 2 Abs. 1a
-Art. 2 Abs. 2
-Art. 2 Abs. 2, a)
 
 Änderungstyp
 Grunderlass
@@ -1037,8 +1047,6 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
-aufgehoben
-geändert
 
 Beschluss
 10.11.2020
@@ -1050,8 +1058,6 @@ Beschluss
 19.01.2021
 14.12.2020
 19.01.2021
-19.01.2021
-04.12.2020
 
 9
 
@@ -1059,6 +1065,8 @@ Beschluss
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 2 Abs. 2
+Art. 2 Abs. 2, a)
 Art. 2 Abs. 2, a)
 Art. 2 Abs. 2, b)
 Art. 2 Abs. 2, c)
@@ -1109,10 +1117,10 @@ Art. 3b Abs. 1, n)
 Art. 3b Abs. 1, o)
 Art. 3b Abs. 1, o)
 Art. 3b Abs. 1, p)
-Art. 3b Abs. 1, p)
-Art. 3b Abs. 1, p)
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1163,10 +1171,10 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-geändert
-aufgehoben
 
 Beschluss
+19.01.2021
+04.12.2020
 22.12.2020
 04.12.2020
 04.12.2020
@@ -1217,12 +1225,12 @@ Beschluss
 14.12.2020
 22.12.2020
 14.12.2020
-22.12.2020
-06.01.2021
 
 10
 
 Inkrafttreten
+19.01.2021
+10.12.2020
 27.12.2020
 10.12.2020
 10.12.2020
@@ -1273,10 +1281,10 @@ Inkrafttreten
 18.12.2020
 27.12.2020
 18.12.2020
-27.12.2020
-09.01.2021
 
 Quelle (ASF seit 2002)
+2021_006
+2020_173
 2020_186
 2020_173
 2020_173
@@ -1327,13 +1335,13 @@ Quelle (ASF seit 2002)
 2020_180
 2020_186
 2020_180
-2020_186
-2021_001
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 3b Abs. 1, p)
+Art. 3b Abs. 1, p)
 Art. 3b Abs. 1a
 Art. 3b Abs. 1a
 Art. 3b Abs. 2
@@ -1350,6 +1358,7 @@ Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4a
 Art. 4b
@@ -1383,11 +1392,10 @@ Art. 12 Abs. 4
 Art. 12 Abs. 5
 Art. 12 Abs. 6
 Art. 12 Abs. 7
-Art. 12 Abs. 8
-Art. 13
-Art. 13 Abs. 1
 
 Änderungstyp
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1405,6 +1413,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1436,12 +1445,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 
 Beschluss
+22.12.2020
+06.01.2021
 22.12.2020
 06.01.2021
 14.12.2020
@@ -1459,6 +1467,7 @@ Beschluss
 24.08.2021
 24.08.2021
 24.08.2021
+30.11.2021
 24.08.2021
 24.08.2021
 24.08.2021
@@ -1491,13 +1500,12 @@ Beschluss
 06.01.2021
 06.01.2021
 06.01.2021
-06.01.2021
-02.03.2021
-14.12.2020
 
 11
 
 Inkrafttreten
+27.12.2020
+09.01.2021
 27.12.2020
 09.01.2021
 18.12.2020
@@ -1515,6 +1523,7 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+30.11.2021
 01.09.2021
 01.09.2021
 01.09.2021
@@ -1547,11 +1556,10 @@ Inkrafttreten
 09.01.2021
 09.01.2021
 09.01.2021
-09.01.2021
-01.03.2021
-18.12.2020
 
 Quelle (ASF seit 2002)
+2020_186
+2021_001
 2020_186
 2021_001
 2020_180
@@ -1569,6 +1577,7 @@ Quelle (ASF seit 2002)
 2021_097
 2021_097
 2021_097
+2021_156
 2021_097
 2021_097
 2021_097
@@ -1601,14 +1610,14 @@ Quelle (ASF seit 2002)
 2021_001
 2021_001
 2021_001
-2021_001
-2021_028
-2020_180
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 12 Abs. 8
+Art. 13
+Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 2, a), 1.
 Art. 13 Abs. 2, a), 2.
@@ -1630,8 +1639,12 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 15
 
 Änderungstyp
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1653,8 +1666,12 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Beschluss
+06.01.2021
+02.03.2021
+14.12.2020
 19.01.2021
 14.12.2020
 14.12.2020
@@ -1676,10 +1693,14 @@ Beschluss
 15.04.2021
 01.06.2021
 17.08.2021
+30.11.2021
 
 12
 
 Inkrafttreten
+09.01.2021
+01.03.2021
+18.12.2020
 19.01.2021
 18.12.2020
 18.12.2020
@@ -1701,8 +1722,12 @@ Inkrafttreten
 19.04.2021
 01.06.2021
 17.08.2021
+30.11.2021
 
 Quelle (ASF seit 2002)
+2021_001
+2021_028
+2020_180
 2021_006
 2020_180
 2020_180
@@ -1724,3 +1749,4 @@ Quelle (ASF seit 2002)
 2021_046
 2021_063
 2021_090
+2021_156
