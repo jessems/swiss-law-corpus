@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2021-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211116/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211116-de-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211130/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211130-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 23. Juni 2021 (Stand am 16. November 2021)
+vom 23. Juni 2021 (Stand am 30. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -549,7 +549,7 @@ Anhang 2
 
 Während der folgenden Zeitdauern sind genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) und genesene Personen von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen:
 
-- a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2: vom 11. bis zum 365. Tag ab Bestätigung der Ansteckung;
+- a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2 oder eines Sars-CoV-2-Schnelltests gemäss diagnostischem Standard: vom 11. bis zum 365. Tag ab Bestätigung der Ansteckung;
 - b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^45]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
 
 Anhang 3
