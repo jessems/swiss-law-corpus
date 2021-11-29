@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20200401/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20200401-de-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20211130/de/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20211130-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Luftreinhalte-Verordnung
 
 (LRV)
 
-vom 16. Dezember 1985 (Stand am 1. April 2020)
+vom 16. Dezember 1985 (Stand am 30. November 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1004,7 +1004,7 @@ Als krebserzeugend gelten Stoffe, die in der Liste der arbeitshygienischen Grenz
 | Benzo(a)pyren | C<sub>20</sub>H<sub>12</sub> | 1 |
 | Benzol | C<sub>6</sub>H<sub>6</sub> | 3 |
 | Beryllium und seine Verbindungen in atembarer Form, <br>angegeben als Be | <br>Be | <br>l |
-| Bromethan | C<sub>2</sub>H<sub>7</sub>Br | 3 |
+| Bromethan | C<sub>2</sub>H<sub>5</sub>Br | 3 |
 | Buchenholzstaub in atembarer Form |  | 3 |
 | 1,3-Butadien | C<sub>4</sub>H<sub>6</sub> | 3 |
 | Cadmium und seine Verbindungen Cadmiumchlorid, <br>Cadmiumoxid, Cadmiumsulfat, Cadmiumsulfid, und <br>andere bioverfügbare Verbindungen (in atembarer <br>Form), angegeben als Cd | <br><br><br>Cd | <br><br><br>1 |
@@ -2711,7 +2711,7 @@ In Gasen nach Ziffer 41 Buchstaben a und b darf der Schwefelgehalt den Wert von 
 | Bioethanolgehalt | % (*V/V*) | 1,0 | 2,0 | 3,0 | 4,0 | 5,0 | 6,0 | 7,0 | 8,0 | 9,0 | 10,0 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Maximal zulässige Dampfdruckabweichung<sup>a</sup> | kPa | 3,7 | 6,0 | 7,2 | 7,8 | 8,0 | 8,0 | 7,9 | 7,9 | 7,8 | 7,8 |
-| Hinweise:<sup>a</sup>Zwischenwerte werden durch lineare Interpolation zwischen dem unmittelbar über und dem unmittelbar unter dem Bioethanolgehalt liegenden Wert ermittelt. |  |  |  |  |  |  |  |  |  |  |  |
+| *Hinweise:*<sup>a</sup>Zwischenwerte werden durch lineare Interpolation zwischen dem unmittelbar über und dem unmittelbar unter dem Bioethanolgehalt liegenden Wert ermittelt. |  |  |  |  |  |  |  |  |  |  |  |
 
 <sup>2</sup> Flugbenzin darf gewerbsmässig nur eingeführt oder in Verkehr gebracht werden, wenn der Bleigehalt höchstens 0,56 g/l und der Benzolgehalt höchstens 1 Prozent (% *V/V*) beträgt. In Verkehr gebrachtes Flugbenzin muss blau eingefärbt sein.
 

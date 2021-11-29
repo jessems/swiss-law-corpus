@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinance of 16 December 1985 on Air Pollution Control (OAPC)"
 short: "OAPC"
 lang: "en"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20200401/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20200401-en-xml-1.xml"
+version: "2021-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20211130/en/xml/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20211130-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance <br>on Air Pollution Control (OAPC)
+Ordinance <br>on Air Pollution Control
 
-of 16 December 1985 (Status as of 1 April 2020)
+(OAPC)
+
+of 16 December 1985 (Status as of 30 November 2021)
 
 The Swiss Federal Council,
 
@@ -1002,7 +1004,7 @@ The emission concentration of any of the substances listed in Number 62 must not
 | Benzene | C<sub>6</sub>H<sub>6</sub> | 3 |
 | Benzo[a]pyrene | C<sub>20</sub>H<sub>12</sub> | 1 |
 | Beryllium and its compounds in respirable form, expressed as Be | Be | 1 |
-| Bromomethane | C<sub>2</sub>H<sub>7</sub>Br | 3 |
+| Bromomethane | C<sub>2</sub>H<sub>5</sub>Br | 3 |
 | 1,3-Butadiene | C<sub>4</sub>H<sub>6</sub> | 3 |
 | Cadmium and its compounds cadmium chloride, cadmium oxide, cadmium sulphate, cadmium sulphide, and other bioavailable compounds (in respirable form), expressed as Cd | Cd | 1 |
 | 2-Chloro-1,3-butadiene | C<sub>4</sub>H<sub>5</sub>Cl | 3 |
