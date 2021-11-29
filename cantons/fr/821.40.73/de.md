@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6901/show_as_json"
+version: "2021-11-30"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 01.09.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 30.11.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -101,7 +101,7 @@ beschliesst:
 
 <sup>2</sup> Zu den Risikoinstitutionen im Sinn dieser Verordnung gehören Spitäler, Kliniken, das Geburtshaus, Ambulanzdienste, Einrichtungen und Tagesstrukturen für ältere Personen, Hilfs- und Hauspflegedienste sowie Sondereinrichtungen für Menschen mit Behinderung und für Suchtkranke.
 
-<sup>3</sup> Für Besuche in den Risikoinstitutionen wird das Covid-19-Zertifikat empfohlen. Die Risikoinstitute können das Zertifikat verlangen und müssen Ausnahmen vorsehen, namentlich bei Situationen am Lebensende und bei Notfällen.
+<sup>3</sup> Für Besuche in den Risikoinstitutionen ist das Covid-19-Zertifikat obligatorisch. Die Risikoinstitutionen müssen Ausnahmen vorsehen, namentlich bei Situationen am Lebensende und bei Notfällen.
 
 ###### Art. 4a Risikoinstitutionen – Personal
 
@@ -172,6 +172,10 @@ beschliesst:
 <sup>1</sup> Diese Massnahmen gelten bis zu ihrer Aufhebung. Je nach gesundheitlicher Situation können die Massnahmen angepasst werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
 
 <sup>2</sup> Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
+
+###### Art. 15 Übergangsbestimmung - Vergütung serologischer Tests
+
+<sup>1</sup> Bis zum 31. Dezember 2021 werden serologische Tests Personen vergütet, die sich innert eines Monats nach dem serologischen Test impfen lassen.
 
 2020_145
 
@@ -315,6 +319,8 @@ beschliesst:
 | 24.08.2021 | Art. 4c | eingefügt | 01.09.2021 | 2021_097 |
 | 24.08.2021 | Art. 4d | eingefügt | 01.09.2021 | 2021_097 |
 | 24.08.2021 | Art. 4e | eingefügt | 01.09.2021 | 2021_097 |
+| 30.11.2021 | Art. 4 Abs. 3 | geändert | 30.11.2021 | 2021_156 |
+| 30.11.2021 | Art. 15 | eingefügt | 30.11.2021 | 2021_156 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -400,6 +406,7 @@ beschliesst:
 | Art. 4 Abs. 1 | geändert | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4 Abs. 2 | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4 Abs. 3 | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4 Abs. 3 | geändert | 30.11.2021 | 30.11.2021 | 2021_156 |
 | Art. 4a | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4b | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4c | eingefügt | 24.08.2021 | 01.09.2021 | 2021_097 |
@@ -456,3 +463,4 @@ beschliesst:
 | Art. 14 Abs. 1 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 14 Abs. 1 | geändert | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 14 Abs. 1 | geändert | 17.08.2021 | 17.08.2021 | 2021_090 |
+| Art. 15 | eingefügt | 30.11.2021 | 30.11.2021 | 2021_156 |
