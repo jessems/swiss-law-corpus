@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-11-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5371/show_as_json"
+version: "2021-12-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 22. November 2021 (Stand 24. November 2021)
+Vom 22. November 2021 (Stand 1. Dezember 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -43,6 +43,36 @@ beschliesst:
   -  der Schutz durch andere Schutzmassnahmen gewährleistet wird.
 
 <sup>3</sup> Der Nachweis nach Abs. 2 lit. b und c wird gegenüber der Schulleitung oder einer von dieser bezeichneten Stelle erbracht.
+
+###### § 2a \* Veranstaltungen sowie Fach- und Publikumsmessen
+
+<sup>1</sup> In Innenräumen an Veranstaltungen sowie an Fach- und Publikumsmessen müssen alle Personen eine Gesichtsmaske tragen.
+
+<sup>2</sup> Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
+
+<sup>3</sup> Für Veranstaltungen ab dem 6. Dezember 2021 sowie für Fach- und Publikumsmessen mit 300 bis 1'000 Teilnehmenden gilt eine Meldepflicht an das zuständige Departement.
+
+###### § 2b \* Restaurationsbetriebe
+
+<sup>1</sup> In Innenräumen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen, müssen alle Personen eine Gesichtsmaske tragen.
+
+<sup>2</sup> Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
+
+###### § 2c \* Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
+
+<sup>1</sup> In Innenräumen von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und Sport müssen alle Personen eine Gesichtsmaske tragen.
+
+###### § 2d \* Ausnahmen von der Maskenpflicht gemäss §§ 2a bis 2c
+
+<sup>1</sup> Von der Maskenpflicht an Veranstaltungen und Fach- und Publikumsmessen sowie in Einrichtungen und Betrieben gemäss §§ 2a bis 2c ausgenommen sind:
+
+- a) Kinder bis zum Alter von 12 Jahren;
+- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
+- c) Personen an privaten Veranstaltungen gemäss Art. 14a Abs. 3 Covid-19-Verordnung besondere Lage;
+- d) Personen während der Ausübung sportlicher oder kultureller Aktivitäten;
+- e) Personen während der Konsumation von Speisen und Getränken, wenn sie an einem Tisch sitzen;
+- f) Mitarbeiterinnen und Mitarbeiter ohne Kontakt zu Gästen oder Besuchern;
+- g) Rednerinnen und Redner und auftretende Personen.
 
 ###### § 3 Zertifikats- und Maskenpflicht in Spitälern, Alters- und Pflegeheimen sowie Institutionen der Behindertenhilfe
 
@@ -78,12 +108,20 @@ KB 24.11.2021
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 22.11.2021 | 24.11.2021 | Erlass | Erstfassung | KB 24.11.2021 |
+| 30.11.2021 | 01.12.2021 | § 2a | eingefügt | KB 01.12.2021 |
+| 30.11.2021 | 01.12.2021 | § 2b | eingefügt | KB 01.12.2021 |
+| 30.11.2021 | 01.12.2021 | § 2c | eingefügt | KB 01.12.2021 |
+| 30.11.2021 | 01.12.2021 | § 2d | eingefügt | KB 01.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2021 | 24.11.2021 | Erstfassung | KB 24.11.2021 |
+| § 2a | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
+| § 2b | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
+| § 2c | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
+| § 2d | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
