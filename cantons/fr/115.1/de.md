@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/195494/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/220349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
 
 115.1
 Gesetz über die Ausübung der politischen Rechte (PRG)
-vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2021)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.12.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -1311,7 +1311,6 @@ b) die Zahl der von jeder Liste erzielten Zusatzstimmen;
 c) die Gesamtzahl der Kandidatenstimmen und der Zusatzstimmen (Listenstimmen).
 3
 Bei den Grossratswahlen übermitteln die Wahlbüros der Gemeinden die Ergebnisse dem Kreiswahlbüro.
-
 27
 
 115.1
@@ -1733,7 +1732,7 @@ gewählt erklärt und vom Oberamtmann vereidigt.
 4
 Die für die Proklamation zuständige Behörde sorgt dafür, dass die Kandidatinnen und Kandidaten informiert werden.
 5
-Die gewählten Personen können ihr Amt sogleich nach der Vereidigung antreten.
+Die gewählten Personen können ihr Amt nicht vor der Vereidigung antreten.
 3.3.3.2 Beschränkte Kandidatenzahl
 Art. 95
 Gesamterneuerungswahlen – Erster Wahlgang
@@ -1866,7 +1865,6 @@ a) die vom Grossen Rat beschlossene Total- oder Teilrevision der Verfassung;
 b) die von mindestens 6000 in kantonalen Angelegenheiten stimmberechtigten Personen verlangte Total- oder Teilrevision der Verfassung (Verfassungsinitiative);
 c) die von mindestens 6000 in kantonalen Angelegenheiten stimmberechtigten Personen verlangte Ausarbeitung, Aufhebung oder Änderung eines Gesetzes (Gesetzesinitiative);
 d)
-
 e)
 
 f)
@@ -3682,6 +3680,7 @@ Beschluss
 21.08.2020
 21.08.2020
 16.12.2020
+07.09.2021
 
 Berührtes Element
 Art. 134
@@ -3697,6 +3696,7 @@ Art. 136h Abs. 1
 Art. 1 Abs. 2
 Art. 10 Abs. 3
 Art. 1 Abs. 3
+Art. 94 Abs. 5
 
 Änderungstyp
 aufgehoben
@@ -3712,6 +3712,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Inkrafttreten
 01.07.2015
@@ -3727,6 +3728,7 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.12.2021
 
 Quelle (ASF seit 2002)
 2014_077
@@ -3742,6 +3744,7 @@ Quelle (ASF seit 2002)
 2020_098
 2020_098
 2020_193
+2021_107
 
 Inkrafttreten
 01.08.2001
@@ -3775,7 +3778,6 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
-01.07.2015
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 138 / d 141
@@ -3809,7 +3811,6 @@ BL/AGS 2001 f 138 / d 141
 2009_018
 2009_018
 2009_018
-2014_077
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3844,7 +3845,6 @@ Art. 22
 Art. 22a
 Art. 22b
 Art. 22c
-Art. 23
 
 Änderungstyp
 Grunderlass
@@ -3878,7 +3878,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 Beschluss
 06.04.2001
@@ -3912,7 +3911,6 @@ Beschluss
 11.02.2009
 11.02.2009
 11.02.2009
-07.10.2014
 
 64
 
@@ -3920,6 +3918,7 @@ Beschluss
 
 Politische Rechte – G
 Berührtes Element
+Art. 23
 Art. 24
 Art. 27
 Art. 28
@@ -3971,7 +3970,6 @@ Art. 89
 Art. 89
 Art. 90
 Art. 90
-Art. 91
 
 Änderungstyp
 geändert
@@ -3981,28 +3979,22 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4010,10 +4002,16 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -4028,6 +4026,7 @@ geändert
 geändert
 
 Beschluss
+07.10.2014
 07.10.2014
 07.10.2014
 07.10.2014
@@ -4079,11 +4078,11 @@ Beschluss
 11.02.2009
 07.09.2006
 11.02.2009
-07.09.2006
 
 65
 
 Inkrafttreten
+01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
@@ -4135,9 +4134,9 @@ Inkrafttreten
 01.07.2009
 01.10.2006
 01.07.2009
-01.10.2006
 
 Quelle (ASF seit 2002)
+2014_077
 2014_077
 2014_077
 2014_077
@@ -4189,13 +4188,14 @@ Quelle (ASF seit 2002)
 2009_018
 2006_090
 2009_018
-2006_090
 
 115.1
 
 Politische Rechte – G
 Berührtes Element
+Art. 91
 Art. 93
+Art. 94 Abs. 5
 Art. 99
 Art. 102
 Art. 102
@@ -4245,8 +4245,6 @@ Art. 136b
 Art. 136c
 Art. 136c
 Art. 136d
-Art. 136d
-Art. 136e
 
 Änderungstyp
 geändert
@@ -4262,6 +4260,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4296,14 +4296,14 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
 eingefügt
 geändert
 eingefügt
 
 Beschluss
+07.09.2006
 07.10.2014
+07.09.2021
 11.02.2009
 20.07.2001
 07.09.2006
@@ -4353,13 +4353,13 @@ Beschluss
 07.09.2006
 11.02.2009
 07.09.2006
-11.02.2009
-07.09.2006
 
 66
 
 Inkrafttreten
+01.10.2006
 01.07.2015
+01.12.2021
 01.07.2009
 01.08.2001
 01.01.2007
@@ -4409,11 +4409,11 @@ Inkrafttreten
 01.01.2007
 01.07.2009
 01.01.2007
-01.07.2009
-01.01.2007
 
 Quelle (ASF seit 2002)
+2006_090
 2014_077
+2021_107
 2009_018
 ABl 2001/29 (d)
 2006_085
@@ -4463,13 +4463,13 @@ BL/AGS 2001 f 461 / d 468
 2006_085
 2009_018
 2006_085
-2009_018
-2006_085
 
 115.1
 
 Politische Rechte – G
 Berührtes Element
+Art. 136d
+Art. 136e
 Art. 136f
 Art. 136g
 Abschnitt 4.3a
@@ -4503,6 +4503,8 @@ Art. 159
 Art. 160
 
 Änderungstyp
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4536,6 +4538,8 @@ geändert
 geändert
 
 Beschluss
+11.02.2009
+07.09.2006
 07.09.2006
 07.09.2006
 07.09.2006
@@ -4571,6 +4575,8 @@ Beschluss
 67
 
 Inkrafttreten
+01.07.2009
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -4604,6 +4610,8 @@ Inkrafttreten
 01.01.2011
 
 Quelle (ASF seit 2002)
+2009_018
+2006_085
 2006_085
 2006_085
 2006_086

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/195494/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/220349/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
 
 115.1
 Loi sur l'exercice des droits politiques (LEDP)
-du 06.04.2001 (version entrée en vigueur le 01.01.2021)
+du 06.04.2001 (version entrée en vigueur le 01.12.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -517,7 +517,6 @@ e) dont tous les suffrages sont nuls;
 Droits politiques – L
 
 f)
-
 g)
 h)
 i)
@@ -849,7 +848,6 @@ b) les collaborateurs et collaboratrices de la Chancellerie d'Etat;
 c) les membres du commandement de la police;
 d) les personnes qui exercent une fonction dirigeante au sein d'établissements cantonaux et d'entreprises au capital social desquels le canton
 participe à hauteur de 50 % au moins.
-
 17
 
 115.1
@@ -1791,7 +1789,7 @@ conseil communal, et le préfet procède à leur assermentation.
 4
 L'autorité de proclamation veille à informer les personnes candidates.
 5
-Sitôt assermentées, les personnes élues peuvent entrer en fonction.
+Les personnes élues ne peuvent pas entrer en fonction avant leur assermentation.
 3.3.3.2
 
 Nombre réduit de candidatures
@@ -1806,7 +1804,6 @@ ou inférieur à celui des sièges à pourvoir, il est procédé à une électio
 lieu selon les règles de l'élection sans dépôt de listes.
 3
 Les listes déposées restent valables. Elles sont imprimées et distribuées selon les règles ordinaires.
-
 36
 
 115.1
@@ -2060,7 +2057,6 @@ e)
 f)
 g)
 h)
-
 i)
 
 les signatures qui n'ont pas été écrites entièrement de la main de la personne signataire;
@@ -2889,8 +2885,8 @@ date d'entrée en vigueur. 2)
 
 Approbation
 Cette loi a été approuvée par la Chancellerie fédérale le 28.08.2001.
-La modification du 11.02.2009 a été approuvée par la Chancellerie fédérale
-le 15.04.2009.
+La modification du 11.02.2009 a été approuvée par la Chancellerie fédérale le
+15.04.2009.
 
 2)
 
@@ -3735,6 +3731,7 @@ Elément touché
 21.08.2020
 21.08.2020
 16.12.2020
+07.09.2021
 
 Art. 119
 Art. 120
@@ -3752,6 +3749,7 @@ Art. 136h al. 1
 Art. 1 al. 2
 Art. 10 al. 3
 Art. 1 al. 3
+Art. 94 al. 5
 
 Type de
 modification
@@ -3771,6 +3769,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -3790,6 +3789,7 @@ vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.12.2021
 
 Source (ROF depuis 2002)
 
@@ -3821,7 +3821,6 @@ vigueur
 01.01.2021
 01.07.2015
 01.07.2015
-01.04.2016
 
 Source (ROF depuis 2002)
 
@@ -3841,6 +3840,7 @@ Source (ROF depuis 2002)
 2020_098
 2020_098
 2020_193
+2021_107
 
 Tableau des modifications – Par article
 Elément touché
@@ -3870,7 +3870,6 @@ Art. 9
 Art. 10 al. 3
 Art. 11
 Art. 18
-Art. 18
 
 Type de
 modification
@@ -3884,7 +3883,6 @@ introduit
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -3929,7 +3927,6 @@ Adoption
 21.08.2020
 07.10.2014
 07.10.2014
-15.12.2015
 
 63
 
@@ -3959,12 +3956,12 @@ BL/AGS 2001 f 138 / d 141
 2020_098
 2014_077
 2014_077
-2015_144
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 18
 Art. 22
 Art. 22a
 Art. 22b
@@ -4015,25 +4012,14 @@ Art. 79
 Art. 82
 Art. 84
 Art. 85
-Art. 85
 
 Type de
 modification
 modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
-modifié
-modifié
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -4043,6 +4029,17 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -4063,7 +4060,6 @@ introduit
 introduit
 introduit
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -4072,6 +4068,7 @@ modifié
 modifié
 
 Adoption
+15.12.2015
 11.02.2009
 11.02.2009
 11.02.2009
@@ -4122,12 +4119,12 @@ Adoption
 07.10.2014
 11.02.2009
 11.02.2009
-07.10.2014
 
 64
 
 Entrée en
 vigueur
+01.04.2016
 01.07.2009
 01.07.2009
 01.07.2009
@@ -4178,9 +4175,9 @@ vigueur
 01.07.2015
 01.07.2009
 01.07.2009
-01.07.2015
 
 Source (ROF depuis 2002)
+2015_144
 2009_018
 2009_018
 2009_018
@@ -4231,12 +4228,12 @@ Source (ROF depuis 2002)
 2014_077
 2009_018
 2009_018
-2014_077
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 85
 Art. 87
 Art. 89
 Art. 89
@@ -4244,6 +4241,7 @@ Art. 90
 Art. 90
 Art. 91
 Art. 93
+Art. 94 al. 5
 Art. 99
 Art. 102
 Art. 102
@@ -4286,8 +4284,6 @@ Art. 135
 Art. 135
 Art. 135
 Art. 136
-Art. 136
-Section 4.3.3
 
 Type de
 modification
@@ -4310,40 +4306,41 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
+07.10.2014
 07.10.2014
 16.03.2006
 11.02.2009
@@ -4351,6 +4348,7 @@ Adoption
 11.02.2009
 07.09.2006
 07.10.2014
+07.09.2021
 11.02.2009
 20.07.2001
 07.09.2006
@@ -4393,20 +4391,20 @@ Adoption
 11.02.2009
 07.10.2014
 07.09.2006
-11.02.2009
-07.09.2006
 
 65
 
 Entrée en
 vigueur
 01.07.2015
+01.07.2015
 01.10.2006
 01.07.2009
 01.10.2006
 01.07.2009
 01.10.2006
 01.07.2015
+01.12.2021
 01.07.2009
 01.08.2001
 01.01.2007
@@ -4449,10 +4447,9 @@ vigueur
 01.07.2009
 01.07.2015
 01.01.2007
-01.07.2009
-01.01.2007
 
 Source (ROF depuis 2002)
+2014_077
 2014_077
 2006_021
 2009_018
@@ -4460,6 +4457,7 @@ Source (ROF depuis 2002)
 2009_018
 2006_090
 2014_077
+2021_107
 2009_018
 ABl 2001/29 (d)
 2006_085
@@ -4502,13 +4500,13 @@ BL/AGS 2001 f 461 / d 468
 2009_018
 2014_077
 2006_086
-2009_018
-2006_085
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 136
+Section 4.3.3
 Art. 136a
 Art. 136b
 Art. 136c
@@ -4550,6 +4548,8 @@ Art. 160
 
 Type de
 modification
+modifié
+introduit
 introduit
 introduit
 introduit
@@ -4590,6 +4590,8 @@ modifié
 modifié
 
 Adoption
+11.02.2009
+07.09.2006
 07.09.2006
 07.09.2006
 07.09.2006
@@ -4633,6 +4635,8 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2009
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -4673,6 +4677,8 @@ vigueur
 01.01.2011
 
 Source (ROF depuis 2002)
+2009_018
+2006_085
 2006_085
 2006_085
 2006_085
