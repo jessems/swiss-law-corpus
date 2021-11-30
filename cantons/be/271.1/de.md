@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191773/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung
 und zur Jugendstrafprozessordnung (EG ZSJ)
-vom 11.06.2009 (Stand 01.11.2020)
+vom 11.06.2009 (Stand 01.12.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 3 ff. der Schweizerischen Zivilprozessordnung vom
@@ -66,11 +66,11 @@ b
 
 bei hängigen Verfahren nach der ZPO bzw. der StPO,
 bei abgeschlossenen Verfahren nach dem Datenschutzgesetz vom 19.
-Februar 1986 (KDSG)1) und den nachfolgenden Bestimmungen.
+Februar 1986 (KDSG)2) und den nachfolgenden Bestimmungen.
 2
 Über die Einsichtnahme in Akten von abgeschlossenen Verfahren entscheidet
 jene Behörde, die das Verfahren geführt hat. Das Verfahren richtet sich nach
-dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 2).
+dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 3).
 3
 
 Gegen Verfügungen nach Absatz 2 kann nach den Vorschriften des VRPG
@@ -80,7 +80,7 @@ und 4 GSOG geführt werden.
 
 Die Aufbewahrung der Akten der Zivil- und Strafgerichte, des Jugendgerichts
 sowie der Staatsanwaltschaft erfolgt nach den Bestimmungen des Gesetzes
-vom 31. März 2009 über die Archivierung (ArchG)3).
+vom 31. März 2009 über die Archivierung (ArchG)4).
 Art. 4
 
 Aufbewahrung, Verwendung und Vernichtung von Daten der
@@ -105,9 +105,9 @@ der betroffenen Person hin spätestens fünf Jahre nach ihrer Erhebung im erford
 5
 
 Der Regierungsrat regelt die Ausnahmen zu den Absätzen 2 und 3, insbesondere betreffend die Daten von Opfern sowie von vermissten oder gemeingefährlichen Personen.
-1)
 2)
 3)
+4)
 
 BSG 152.04
 BSG 155.21
@@ -197,11 +197,11 @@ ZPO).
 Art. 9
 Arbeitsrechtliche Streitigkeiten
 1
-In Streitigkeiten aus Arbeitsverhältnissen und nach dem Bundesgesetz vom 6.
-Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)2) mit einem Streitwert von weniger als 15 000 Franken
-entscheiden die Regionalgerichte in Dreierbesetzung. Dabei wirken neben der
-Gerichtspräsidentin oder dem Gerichtspräsidenten zwei Fachrichterinnen oder
-Fachrichter mit, von denen je eine oder einer der Arbeitgeber- und der Arbeitnehmerseite angehört.
+In Streitigkeiten aus Arbeitsverhältnissen und nach dem Bundesgesetz vom
+6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)2) mit einem Streitwert von weniger als 15 000 Franken entscheiden die Regionalgerichte in Dreierbesetzung. Dabei wirken neben
+der Gerichtspräsidentin oder dem Gerichtspräsidenten zwei Fachrichterinnen
+oder Fachrichter mit, von denen je eine oder einer der Arbeitgeber- und der
+Arbeitnehmerseite angehört.
 
 2)
 2)
@@ -261,8 +261,7 @@ b
 Art. 202 Abs. 1: Anordnung der Untersuchung des Tieres bei
 Gewährsmängeln,
 c
-Art. 204 Abs. 2 und 3: Feststellung des Tatbestandes und Anordnung
-betreffend den Verkauf bei Bemängelung übersandter Sachen,
+Art. 204 Abs. 2 und 3: Feststellung des Tatbestandes und Anordnung betreffend den Verkauf bei Bemängelung übersandter Sachen,
 d
 Art. 266m Abs. 2 und 3: Ermächtigung eines Ehegatten oder eingetragenen Partners zur Wohnungskündigung,
 SR 210
@@ -312,7 +311,8 @@ In handelsrechtlichen Streitigkeiten kommen die Obliegenheiten der Instruktionsr
 oder dem Präsidenten des Handelsgerichts oder einem von ihr oder ihm bezeichneten juristischen Mitglied zu.
 5
 
-Fällt ein Verfahren vor der Instruktionsrichterin oder dem Instruktionsrichter infolge Vergleichs, Klageanerkennung, Klagerückzugs oder Gegenstandslosigkeit dahin, schreibt die Instruktionsrichterin oder der Instruktionsrichter das Verfahren ab und liquidiert nach Anhörung der Parteien die darauf entfallenden
+Fällt ein Verfahren vor der Instruktionsrichterin oder dem Instruktionsrichter
+infolge Vergleichs, Klageanerkennung, Klagerückzugs oder Gegenstandslosigkeit dahin, schreibt die Instruktionsrichterin oder der Instruktionsrichter das Verfahren ab und liquidiert nach Anhörung der Parteien die darauf entfallenden
 Kosten (Art. 241 und 242 ZPO).
 
 7
@@ -341,7 +341,8 @@ Rechtshängigkeit zuständig für die Gewährung der unentgeltlichen Rechtspfleg
 Art. 14
 Klageverzicht
 1
-Wird nach Erteilung des Rechts auf unentgeltliche Rechtspflege auf die Klageeinreichung verzichtet, so kann die beigeordnete Anwältin oder der beigeordnete Anwalt innert Jahresfrist nach Beiordnung beim Gericht, das die unentgeltliche Rechtspflege bewilligt hat, um Festsetzung der Entschädigung für die Aufwendungen nachsuchen. Das Verfahren ist kostenlos. *
+Wird nach Erteilung des Rechts auf unentgeltliche Rechtspflege auf die Klageeinreichung verzichtet, so kann die beigeordnete Anwältin oder der beigeordnete Anwalt innert Jahresfrist nach Beiordnung beim Gericht, das die unentgeltliche Rechtspflege bewilligt hat, um Festsetzung der Entschädigung für die
+Aufwendungen nachsuchen. Das Verfahren ist kostenlos. *
 Art. 14a * Nachzahlung
 1
 Über die Nachzahlung an den Kanton infolge verbesserter wirtschaftlicher
@@ -351,7 +352,7 @@ Unentgeltliche Mediation
 1
 Zuständig zum Entscheid über das Gesuch um eine unentgeltliche Mediation
 in kindsrechtlichen Angelegenheiten nicht vermögensrechtlicher Art (Art. 218
-Abs. 2 Bst. a ZPO) ist das mit dem Verfahren befasste Gericht. Ist das Verfahren beim Obergericht hängig, ist die Instruktionsrichterin oder der Instruktionsrichter dafür zuständig.
+Abs. 2 Bst. a ZPO) ist das mit dem Verfahren befasste Gericht. Ist das Verfah ren beim Obergericht hängig, ist die Instruktionsrichterin oder der Instruktionsrichter dafür zuständig.
 2
 
 Das mit dem Verfahren befasste Gericht prüft die Voraussetzung gemäss Artikel 218 Absatz 2 Buchstabe b ZPO, wobei es die Vorschriften über die unentgeltliche Rechtspflege sinngemäss anwendet (Art. 117 bis 123 ZPO). Es gibt
@@ -597,8 +598,8 @@ Staatsanwaltschaft. *
 Art. 32
 Zustellung durch Veröffentlichung (Art. 88 StPO)
 1
-Die Zustellung durch Veröffentlichung erfolgt in den kantonalen Amtsblättern
-gemäss Publikationsgesetz vom 18. Januar 1993 (PuG)1).
+Die Zustellung durch Veröffentlichung erfolgt im kantonalen Amtsblatt gemäss
+Publikationsgesetz vom 18. Januar 1993 (PuG)1). *
 Art. 32a *
 
 Massnahmen zum Schutz von Personen ausserhalb eines Verfahrens (Art. 156 StPO)
@@ -853,8 +854,7 @@ Bundes
 1
 Die zuständige Stelle der Justizleitung ist die zentrale kantonale Stelle, die
 der verantwortlichen Bundesbehörde das Eintreten der gesetzlichen Voraussetzungen für die Löschung von biometrischen erkennungsdienstlichen Daten
-nach den Artikeln 17 bis 21 der Verordnung des Bundesrates vom 6. Dezember
-2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten 1) zu
+nach den Artikeln 17 bis 21 der Verordnung des Bundesrates vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten 2) zu
 melden hat.
 2
 
@@ -882,7 +882,7 @@ Verbrechen bekannt werden. *
 Die Anzeigepflicht von Gesundheitsfachpersonen, insbesondere auch bei
 aussergewöhnlichen Todesfällen, richtet sich nach der Gesundheitsgesetzgebung.
 
-1)
+2)
 
 SR 361.3
 
@@ -1261,13 +1261,11 @@ und Erteilung von Weisungen,
 Art. 62 Abs. 4: Antrag auf Verlängerung der Probezeit,
 
 25
-g*
-h*
 
 271.1
 
-Art. 62a Abs. 3: Antrag auf Rückversetzung,
-Art. 62a Abs. 6: Entscheid gemäss Artikel 95 Absatz 4, sofern die
+g * Art. 62a Abs. 3: Antrag auf Rückversetzung,
+h * Art. 62a Abs. 6: Entscheid gemäss Artikel 95 Absatz 4, sofern die
 Vollzugsbehörde die Bewährungshilfe angeordnet oder Weisungen erteilt
 hat,
 i
@@ -1329,13 +1327,9 @@ Tätigkeitsverbote sowie Kontakt- und Rayonverbote *
 Das Gericht, welches das erstinstanzliche Urteil gefällt hat (Art. 363 StPO),
 entscheidet in Bezug auf Tätigkeitsverbote sowie Kontakt- und Rayonverbote
 über *
-a*
-b*
-c*
-
-deren Verlängerung (Art. 67 Abs. 6 und Art. 67b Abs. 5 StGB),
-deren Einschränkung oder Aufhebung (Art. 67c Abs. 4 und 5 StGB),
-deren Erweiterung oder die Anordnung eines zusätzlichen Verbots (Art.
+a * deren Verlängerung (Art. 67 Abs. 6 und Art. 67b Abs. 5 StGB),
+b * deren Einschränkung oder Aufhebung (Art. 67c Abs. 4 und 5 StGB),
+c * deren Erweiterung oder die Anordnung eines zusätzlichen Verbots (Art.
 67d Abs. 1 StGB),
 d * deren nachträgliche Anordnung (Art. 67d Abs. 2 StGB).
 2
@@ -1531,9 +1525,7 @@ die Vollzugsentscheide.
 
 In folgenden Fällen ist das Jugendgericht zuständig:
 
-a*
-
-die Änderung einer Schutzmassnahme gemäss Artikel 12 bis 14 JStG in
+a * die Änderung einer Schutzmassnahme gemäss Artikel 12 bis 14 JStG in
 eine Unterbringung,
 b
 den Widerruf eines bedingt ausgesprochenen Freiheitsentzugs von mehr
@@ -1584,7 +1576,8 @@ Sicherungshaft in einem Gefängnis *
 Während des Massnahme- oder Strafvollzugs können stationär eingewiesene
 Jugendliche vorübergehend in ein Gefängnis verlegt werden, wenn sie sich
 dem Vollzug entziehen oder beharrlich widersetzen, die Verlegung aus Sicherheitsgründen notwendig ist oder keine Einrichtung sie sofort aufnehmen kann.
-Die Verlegung ist durch die für die Einweisung in die Einrichtung zuständige Jugendanwaltschaft anzuordnen. Der oder dem Jugendlichen ist vorgängig das
+Die Verlegung ist durch die für die Einweisung in die Einrichtung zuständige
+Jugendanwaltschaft anzuordnen. Der oder dem Jugendlichen ist vorgängig das
 rechtliche Gehör zu gewähren.
 2
 
@@ -1820,7 +1813,7 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 1885 vom 28. Oktober 2009:
 Folgende Bestimmungen des Einführungsgesetzes zur Zivilprozessordnung,
 zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) vom
-11. Juni 2009 treten am 1. Januar 2010 in Kraft: 1)
+11. Juni 2009 treten am 1. Januar 2010 in Kraft:1)
 Artikel 97, Ziffer 2 (Gesetz vom 28. Mai 1911 betreffend die Einführung des
 Schweizerischen Zivilgesetzbuches2))
 – Art. 83 bis Art 1013)
@@ -2012,8 +2005,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -2128,6 +2121,7 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+08.03.2021
 
 38
 Inkrafttreten
@@ -2172,6 +2166,7 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.12.2021
 
 Element
 Art. 69 Abs. 3, r
@@ -2215,6 +2210,7 @@ Art. 69 Abs. 3
 Art. 69 Abs. 3, v4
 Art. 75 Abs. 2
 Art. 76 Abs. 2
+Art. 32 Abs. 1
 
 Änderung
 geändert
@@ -2252,6 +2248,7 @@ geändert
 aufgehoben
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2301,6 +2298,7 @@ BAG-Fundstelle
 20-088
 20-088
 20-088
+21-094
 
 39
 
@@ -2325,6 +2323,7 @@ Art. 13 Abs. 3
 Art. 14 Abs. 1
 Art. 14a
 Art. 31 Abs. 2
+Art. 32 Abs. 1
 Art. 32a
 Art. 35
 Art. 38 Abs. 2, d
@@ -2349,7 +2348,6 @@ Art. 69 Abs. 3
 Art. 69 Abs. 3, a
 Art. 69 Abs. 3, f
 Art. 69 Abs. 3, g
-Art. 69 Abs. 3, h
 
 Beschluss
 11.06.2009
@@ -2408,6 +2406,7 @@ BAG-Fundstelle
 20.11.2012
 20.11.2012
 29.11.2016
+08.03.2021
 29.11.2016
 20.11.2012
 23.01.2018
@@ -2432,13 +2431,13 @@ BAG-Fundstelle
 23.01.2018
 29.11.2016
 29.11.2016
-29.11.2016
 
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
 01.10.2017
+01.12.2021
 01.10.2017
 01.06.2013
 01.12.2018
@@ -2463,13 +2462,13 @@ BAG-Fundstelle
 01.12.2018
 01.10.2017
 01.10.2017
-01.10.2017
 
 eingefügt
 geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -2492,7 +2491,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 
@@ -2501,6 +2499,7 @@ geändert
 13-23
 13-23
 17-038
+21-094
 17-038
 13-23
 18-074
@@ -2525,10 +2524,10 @@ geändert
 18-074
 17-038
 17-038
-17-038
 
 271.1
 Element
+Art. 69 Abs. 3, h
 Art. 69 Abs. 3, l
 Art. 69 Abs. 3, q
 Art. 69 Abs. 3, r
@@ -2573,6 +2572,7 @@ Art. 94 Abs. 4
 
 40
 Beschluss
+29.11.2016
 01.02.2012
 29.11.2016
 29.11.2016
@@ -2616,6 +2616,7 @@ Beschluss
 20.11.2012
 
 Inkrafttreten
+01.10.2017
 01.01.2013
 01.10.2017
 01.10.2017
@@ -2660,6 +2661,7 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2702,6 +2704,7 @@ Titel geändert
 geändert
 
 BAG-Fundstelle
+17-038
 12-47
 17-038
 17-038

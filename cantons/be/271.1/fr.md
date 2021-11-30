@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191773/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Loi
 portant introduction du code de procédure civile, du code de procédure
 pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)
-du 11.06.2009 (état au 01.11.2020)
+du 11.06.2009 (état au 01.12.2021)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 3 ss du code de procédure civile du 19 décembre
@@ -69,12 +69,12 @@ a
 dans le cas des procédures pendantes, par le code de procédure civile ou
 le code de procédure pénale,
 b
-dans le cas des procédures closes, par la loi du 19 février 1986 sur la protection des données (LCPD)1) et les dispositions ci-après.
+dans le cas des procédures closes, par la loi du 19 février 1986 sur la protection des données (LCPD)2) et les dispositions ci-après.
 2
 L'autorité qui a conduit la procédure statue sur les demandes de consultation
 du dossier d'une procédure close. La procédure est régie par les dispositions
 de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
-(LPJA)2).
+(LPJA)3).
 3
 
 Les décisions rendues en application de l'alinéa 2 sont susceptibles de recours devant l'autorité de surveillance compétente au sens de l'article 13, alinéas 2 et 4 LOJM, conformément aux dispositions de la loi sur la procédure et
@@ -83,7 +83,7 @@ la juridiction administratives.
 
 La conservation des dossiers des tribunaux civils, des tribunaux pénaux, du
 Tribunal des mineurs ainsi que du Ministère public est régie par la loi du 31
-mars 2009 sur l'archivage (LArch)3).
+mars 2009 sur l'archivage (LArch)4).
 Art. 4
 
 Conservation, utilisation et destruction de données de la Police
@@ -107,9 +107,9 @@ Sur requête de la personne concernée, les données sont détruites dans la
 mesure nécessaire au plus tard cinq ans après avoir été rassemblées lorsque
 le dossier n’est pas transmis à l’autorité d’instruction, que l’action publique
 n’est pas ouverte ou qu’un non-lieu est prononcé.
-1)
 2)
 3)
+4)
 
 RSB 152.04
 RSB 155.21
@@ -128,7 +128,7 @@ Juridiction civile, pénale ou administrative
 1
 Si la Cour suprême, après un échange de vues avec le Tribunal administratif
 ou le Conseil-exécutif, considère comme compétentes les autorités bernoises
-de justice administrative et que le cas ne relève pas de l'article 7 LPJA, le dossier accompagné de la décision sur la question de compétence doit être adressé au Tribunal administratif ou au Conseil-exécutif. Si l'autorité de justice administrative concernée conteste cette décision, le Grand Conseil statue à la requête de la Cour suprême (art. 79, al. 1, lit. d de la Constitution cantonale) 1).
+de justice administrative et que le cas ne relève pas de l'article 7 LPJA, le dossier accompagné de la décision sur la question de compétence doit être adressé au Tribunal administratif ou au Conseil-exécutif. Si l'autorité de justice administrative concernée conteste cette décision, le Grand Conseil statue à la requête de la Cour suprême (art. 79, al. 1, lit. d de la Constitution cantonale) 2).
 2
 
 Si une autorité de première instance, civile ou pénale, considère comme compétentes les autorités bernoises de justice administrative et que le cas ne relève pas de l'article 7 LPJA, elle transmet le dossier accompagné de la décision motivée sur la question de compétence à la Cour suprême. L'alinéa 1
@@ -160,7 +160,7 @@ prévus à l’article 5, alinéa 1, lettres e et f CPC et des actions directes 
 CPC). Dans ce dernier cas, le président ou la présidente de la Section civile ordonne également les mesures provisionnelles requises avant litispendance et
 l’administration des preuves à futur (art. 158 CPC).
 
-1)
+2)
 
 RSB 101.1
 
@@ -349,7 +349,7 @@ Sous réserve de dispositions légales dérogatoires, le tribunal régional stat
 sur l'octroi et le retrait de l'assistance judiciaire avant la litispendance.
 3
 
-Dans les affaires pour lesquelles le code de procédure civile prévoit une procédure de conciliation, la demande d'assistance judiciaire peut être déposée et
+Dans les affaires pour lesquelles le code de procédure civile prévoit une pro cédure de conciliation, la demande d'assistance judiciaire peut être déposée et
 approuvée simultanément pour la procédure de conciliation et pour la procédure judiciaire de première instance. Dans de tels cas, l'autorité régionale de
 conciliation est compétente pour accorder l'assistance judiciaire avant la litispendance également. *
 Art. 14
@@ -401,7 +401,7 @@ Entraide judiciaire
 Les actes d’entraide judiciaire demandés par les tribunaux étrangers sont régis par l’article 11 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)1).
 2
 
-Le tribunal régional peut, sous sa responsabilité, confier les commissions rogatoires au greffier ou à la greffière, ou à un collaborateur ou à une collaboratrice disposant d’une formation adéquate. S’il en résulte des inconvénients, la
+Le tribunal régional peut, sous sa responsabilité, confier les commissions rogatoires au greffier ou à la greffière, ou à un collaborateur ou à une collabora trice disposant d’une formation adéquate. S’il en résulte des inconvénients, la
 Cour suprême peut supprimer ou restreindre cette délégation de fonctions.
 Art. 18
 Récusation (art. 50 CPC)
@@ -613,8 +613,7 @@ elle-même le procès-verbal. Lorsque la police agit sur mandat du Ministère pu
 Art. 32
 Notification par publication (art. 88 CPP)
 1
-La notification par publication a lieu dans les feuilles officielles cantonales
-conformément à la loi du 18 janvier 1993 sur les publications officielles (LPO) 1).
+La notification par publication a lieu dans la feuille officielle cantonale conformément à la loi du 18 janvier 1993 sur les publications officielles (LPO) 1). *
 Art. 32a *
 
 Mesures visant à protéger des personnes en dehors de la procédure (art. 156 CPP)
@@ -720,24 +719,22 @@ des tribunaux des régions éponymes.
 2
 Sont réputées décisions de mise en détention les décisions concernant
 a
-b
-c
-d*
-e
-f*
-g
-h
 
 l'hospitalisation en vue de l'établissement d'une expertise médicale (art.
 186, al. 2 CPP),
+b
 la détention provisoire (art. 226 CPP),
+c
 la prolongation de la détention provisoire (art. 227 CPP),
-les demandes de libération de la détention provisoire (art. 228 CPP),
+d * les demandes de libération de la détention provisoire (art. 228 CPP),
+e
 la détention pour des motifs de sûreté (art. 229 CPP),
-les demandes de libération de la détention pour des motifs de sûreté
+f * les demandes de libération de la détention pour des motifs de sûreté
 (art. 230 CPP),
+g
 la limitation des relations entre la personne prévenue en détention et son
 défenseur ou sa défenseuse (art. 235, al. 4 CPP),
+h
 des mesures de substitution (art. 237 CPP) ainsi que les congés pendant
 la procédure préliminaire et la procédure des débats de première instance,
 
@@ -757,8 +754,9 @@ du 23 janvier 2018 sur l'exécution judiciaire [LEJ]1)).
 Art. 39
 2. Décisions concernant la levée des scellés
 1
-L’article 38, alinéa 1 s’applique par analogie à la compétence de traiter les demandes de levée des scellés apposés sur des documents, enregistrements ou
-autres objets (art. 248, al. 3, lit. a CPP).
+L’article 38, alinéa 1 s’applique par analogie à la compétence de traiter les
+demandes de levée des scellés apposés sur des documents, enregistrements
+ou autres objets (art. 248, al. 3, lit. a CPP).
 Art. 40
 3. Autres décisions
 1
@@ -1205,8 +1203,8 @@ Art. 63
 Invitation de l'instance précédente à se prononcer en procédure
 de recours (art. 390 et 397 CPP)
 1
-Si la Cour suprême doit demander à l'instance précédente de se prononcer, la
-personne qui dirige la procédure s'adresse, *
+Si la Cour suprême doit demander à l'instance précédente de se prononcer,
+la personne qui dirige la procédure s'adresse, *
 a
 
 en cas de recours contre des membres des organes de police, à leur
@@ -1295,20 +1293,6 @@ b
 c
 d
 e
-f*
-g*
-h*
-i
-k
-l*
-m
-n
-o
-p
-q*
-r*
-s*
-1)
 
 …
 Article 59, alinéa 3: traitement dans un établissement fermé
@@ -1316,23 +1300,29 @@ Article 59, alinéa 4: requête de prolongation de la mesure
 Article 60, alinéa 4: requête de prolongation de la mesure
 Article 62, alinéas 1 à 3: libération conditionnelle, décision concernant le
 délai d'épreuve, décisions imposant un traitement ambulatoire, une assistance de probation et des règles de conduite
-Article 62, alinéa 4: requête de prolongation du délai d'épreuve
-Article 62a, alinéa 3: requête de réintégration
-Article 62a, alinéa 6: décision au sens de l'article 95, alinéa 4, dans la mesure où l'autorité d'exécution a imposé une assistance de probation ou
+f * Article 62, alinéa 4: requête de prolongation du délai d'épreuve
+g * Article 62a, alinéa 3: requête de réintégration
+h * Article 62a, alinéa 6: décision au sens de l'article 95, alinéa 4, dans la mesure où l'autorité d'exécution a imposé une assistance de probation ou
 des règles de conduite
+i
 Article 62c, alinéa 1: levée d'une mesure institutionnelle
+k
 Article 62c, alinéa 4: requête d'internement
-Article 62c, alinéa 5: avis aux autorités de protection de l'enfant et de
+l * Article 62c, alinéa 5: avis aux autorités de protection de l'enfant et de
 l'adulte
-Article 62d: libération conditionnelle et levée de la mesure
+m Article 62d: libération conditionnelle et levée de la mesure
+n
 Article 63, alinéa 3: décision imposant un traitement institutionnel initial
 temporaire
+o
 Article 63, alinéa 4: requête de prolongation du traitement ambulatoire
+p
 Article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l'arrêt du
 traitement ambulatoire
-…
-Article 64a, alinéa 2: requête de prolongation du délai d'épreuve
-Article 64a, alinéa 3: requête de réintégration
+q* …
+r * Article 64a, alinéa 2: requête de prolongation du délai d'épreuve
+s * Article 64a, alinéa 3: requête de réintégration
+1)
 
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -1341,11 +1331,8 @@ sur les publications officielles.
 
 26
 
-t*
-u*
-
-Article 64a, alinéa 4: décision au sens de l'article 95, alinéa 4
-Article 64b, alinéa 1, lettre a: décision concernant la libération conditionnelle
+t * Article 64a, alinéa 4: décision au sens de l'article 95, alinéa 4
+u * Article 64b, alinéa 1, lettre a: décision concernant la libération conditionnelle
 v
 Article 64b, alinéa 1, lettre b: requête visant à ce qu'un traitement théra peutique institutionnel soit ordonné
 v1 * Article 67, alinéa 6: requête de prolongation de l’interdiction d’exercer une
@@ -1581,16 +1568,14 @@ les décisions d’exécution.
 
 Le Tribunal des mineurs est compétent dans les cas suivants:
 
-a*
+a * changement de la mesure de protection au sens des articles 12 à 14 DPMin en placement,
 b
-c
-1)
-2)
-
-changement de la mesure de protection au sens des articles 12 à 14 DPMin en placement,
 révocation du sursis à l’exécution d’une privation de liberté de plus de
 trois mois;
+c
 réintégration impliquant l’exécution de la peine après une libération conditionnelle, lorsque le solde de la peine est supérieur à trois mois;
+1)
+2)
 
 RS 741.03
 RS 741.031
@@ -1603,7 +1588,7 @@ d
 
 exécution d’une privation de liberté de plus de trois mois après l’interruption du placement.
 3
-Il rend les décisions que le CPP attribue au tribunal dans le cas de délinquants et de délinquantes ayant commis une infraction avant et après l’âge de
+Il rend les décisions que le CPP attribue au tribunal dans le cas de délin quants et de délinquantes ayant commis une infraction avant et après l’âge de
 18 ans, sous réserve de prescriptions cantonales divergentes.
 4
 
@@ -1655,7 +1640,7 @@ Le transfert est ordonné par voie de décision. Le concours de la police peut
 
 Le mineur ou la mineure, ou son représentant légal ou sa représentante légale, peuvent recourir devant la Cour suprême contre la décision dans les dix
 jours à compter de sa notification. Le recours n'a pas d'effet suspensif, à moins
-que l'autorité qui a rendu la décision ou celle chargée de l'instruction ne l'accorde pour de justes motifs, d'office ou à la demande du recourant ou de la recourante. Au surplus, la procédure est régie par la loi sur la procédure et la juridiction administratives.
+que l'autorité qui a rendu la décision ou celle chargée de l'instruction ne l'accorde pour de justes motifs, d'office ou à la demande du recourant ou de la re courante. Au surplus, la procédure est régie par la loi sur la procédure et la juridiction administratives.
 
 4.5 Frais
 Art. 91
@@ -1707,8 +1692,7 @@ Les procédures civiles pendantes devant un tribunal au moment de l'entrée
 en vigueur de la présente loi sont poursuivies
 a
 
-par le Tribunal régional du Jura bernois-Seeland pour les arrondissements
-judiciaires I, II et III,
+par le Tribunal régional du Jura bernois-Seeland pour les arrondissements judiciaires I, II et III,
 b
 par le Tribunal régional de l'Emmental-Haute-Argovie pour les arrondissements judiciaires IV, V et VI,
 c
@@ -1753,8 +1737,7 @@ Les procédures pénales pendantes devant un tribunal au moment de l’entrée
 en vigueur de la présente loi sont poursuivies
 a
 
-par le Tribunal régional du Jura bernois-Seeland pour les arrondissements
-judiciaires I, II et III,
+par le Tribunal régional du Jura bernois-Seeland pour les arrondissements judiciaires I, II et III,
 b
 par le Tribunal régional de l’Emmental-Haute-Argovie pour les arrondissements judiciaires IV, V et VI,
 c
@@ -1763,8 +1746,8 @@ d
 par le Tribunal régional de l’Oberland pour les arrondissements judiciaires
 X, XI, XII et XIII,
 e
-par le Tribunal pénal économique pour le Tribunal pénal économique de la
-Cour suprême.
+par le Tribunal pénal économique pour le Tribunal pénal économique de
+la Cour suprême.
 2
 Si le droit fédéral attribue d’autres procédures à des autorités supprimées par
 l’entrée en vigueur de la présente loi, le président ou la présidente de la Cour
@@ -1810,14 +1793,14 @@ RSB 432.210
 
 271.1
 
-Loi du 27 mars 2007 sur les écoles moyennes (LEM)1)
+Loi du 27 mars 2007 sur les écoles moyennes (LEM)6)
 Loi du 14 juin 2005 sur la formation professionnelle, la formation continue
-et l’orientation professionnelle (LFOP)2)
-8. Loi du 2 décembre 1984 sur la santé publique (LSP)3)
-9. Loi du 7 février 1978 concernant les chambres cantonales de conciliation 4)
-10. Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)5)
-11. Loi du 11 juin 2001 sur l’aide sociale (LASoc)6)
-12. Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) 7)
+et l’orientation professionnelle (LFOP)7)
+8. Loi du 2 décembre 1984 sur la santé publique (LSP)8)
+9. Loi du 7 février 1978 concernant les chambres cantonales de conciliation 9)
+10. Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)10)
+11. Loi du 11 juin 2001 sur l’aide sociale (LASoc)11)
+12. Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) 12)
 6.
 7.
 
@@ -1839,13 +1822,7 @@ Les actes législatifs suivants sont abrogés:
 6.
 7.
 
-1)
-2)
-3)
-4)
-5)
 6)
-7)
 
 décret du 9 novembre 1971 sur les tribunaux du travail (RSB 162.71),
 décret du 17 novembre 1938 sur le Tribunal de commerce (RSB 162.81),
@@ -1860,11 +1837,17 @@ arrêté du Grand Conseil du 14 février 1990 concernant l’adhésion du canton
 
 RSB 433.12
 RSB 435.11
+8)
 RSB 811.01
+9)
 RSB 833.21
+10)
 RSB 842.11
+11)
 RSB 860.1
+12)
 RSB 910.1
+7)
 
 271.1
 
@@ -2081,8 +2064,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 modifié
@@ -2200,6 +2183,7 @@ Décision
 02.09.2020
 02.09.2020
 02.09.2020
+08.03.2021
 
 271.1
 Entrée en vigueur
@@ -2244,6 +2228,7 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.12.2021
 
 Elément
 
@@ -2292,6 +2277,7 @@ Art. 69 al. 3
 Art. 69 al. 3, v4
 Art. 75 al. 2
 Art. 76 al. 2
+Art. 32 al. 1
 
 modifié
 modifié
@@ -2334,6 +2320,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 17-038
 17-038
@@ -2376,6 +2363,7 @@ modifié
 20-088
 20-088
 20-088
+21-094
 
 271.1
 
@@ -2402,6 +2390,7 @@ Art. 13 al. 3
 Art. 14 al. 1
 Art. 14a
 Art. 31 al. 2
+Art. 32 al. 1
 Art. 32a
 Art. 35
 Art. 38 al. 2, d
@@ -2426,7 +2415,6 @@ Art. 69 al. 3
 Art. 69 al. 3, a
 Art. 69 al. 3, f
 Art. 69 al. 3, g
-Art. 69 al. 3, h
 
 11.06.2009
 20.11.2012
@@ -2444,6 +2432,7 @@ Art. 69 al. 3, h
 20.11.2012
 20.11.2012
 29.11.2016
+08.03.2021
 29.11.2016
 20.11.2012
 23.01.2018
@@ -2468,7 +2457,6 @@ Art. 69 al. 3, h
 23.01.2018
 29.11.2016
 29.11.2016
-29.11.2016
 
 Entrée en vigueur
 01.01.2010
@@ -2487,6 +2475,7 @@ Entrée en vigueur
 01.06.2013
 01.06.2013
 01.10.2017
+01.12.2021
 01.10.2017
 01.06.2013
 01.12.2018
@@ -2511,7 +2500,6 @@ Entrée en vigueur
 01.12.2018
 01.10.2017
 01.10.2017
-01.10.2017
 
 Modification
 
@@ -2533,6 +2521,7 @@ modifié
 modifié
 introduit
 modifié
+modifié
 introduit
 abrogé
 modifié
@@ -2555,7 +2544,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 modifié
 modifié
 
@@ -2575,6 +2563,7 @@ modifié
 13-23
 13-23
 17-038
+21-094
 17-038
 13-23
 18-074
@@ -2599,7 +2588,6 @@ modifié
 18-074
 17-038
 17-038
-17-038
 
 41
 
@@ -2609,6 +2597,7 @@ Elément
 
 Décision
 
+Art. 69 al. 3, h
 Art. 69 al. 3, l
 Art. 69 al. 3, q
 Art. 69 al. 3, r
@@ -2651,6 +2640,7 @@ Art. 90
 Art. 90
 Art. 94 al. 4
 
+29.11.2016
 01.02.2012
 29.11.2016
 29.11.2016
@@ -2694,6 +2684,7 @@ Art. 94 al. 4
 20.11.2012
 
 Entrée en vigueur
+01.10.2017
 01.01.2013
 01.10.2017
 01.10.2017
@@ -2741,6 +2732,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2782,6 +2774,7 @@ modifié
 titre modifié
 modifié
 
+17-038
 12-47
 17-038
 17-038
