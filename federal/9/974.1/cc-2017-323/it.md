@@ -4,8 +4,8 @@ sr: "974.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/323"
 title: "Legge federale del 30 settembre 2016 sulla cooperazione con gli Stati dell'Europa dell'Est"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20170601/it/xml/fedlex-data-admin-ch-eli-cc-2017-323-20170601-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2017-323-20211201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>sulla cooperazione con gli Stati dell’Europa dell’Est
 
-del 30 settembre 2016 (Stato 1° giugno 2017)
+del 30 settembre 2016 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -115,48 +115,11 @@ Il Consiglio federale fissa i punti fondamentali e i settori di attività priori
 
 Il Consiglio federale provvede affinché nell’Amministrazione federale la politica concernente l’Europa dell’Est sia coerente e coordinata.
 
-###### Art. 15 Amministrazione del personale locale
-
-<sup>1</sup>
-
-Il datore di lavoro tratta, in forma cartacea e nel sistema di informazione BV PLUS dell’Ufficio federale del personale, i dati del personale del Dipartimento federale degli affari esteri (DFAE) non trasferibile e impiegato all’estero sulla base di un contratto di diritto privato e attivo nell’ambito della cooperazione con gli Stati dell’Europa dell’Est (personale locale) del quale necessita per svolgere i suoi compiti quale datore di lavoro, in particolare per:
-
-- a. determinare il fabbisogno di personale;
-- b. reclutare il personale al fine di garantire gli effettivi necessari;
-- c. gestire i salari e le remunerazioni, costituire i dossier del personale e gestire le comunicazioni alle assicurazioni sociali;
-- d. promuovere le misure di sviluppo e fidelizzazione degli impiegati;
-- e. mantenere e migliorare il livello di qualifica degli impiegati;
-- f. assicurare una pianificazione, un monitoraggio e un controllo mediante analisi comparative, analisi di dati, di rapporti e di piani di misure.
-
-<sup>2</sup>
-
-Il datore di lavoro può trattare i seguenti dati relativi al personale necessari per lo svolgimento dei compiti di cui al capoverso 1, compresi i dati sensibili e i profili della personalità:
-
-- a. informazioni relative alla persona;
-- b. informazioni relative allo stato di salute in rapporto alla capacità lavorativa;
-- c. informazioni relative alla salute connesse con i rimborsi dell’assicurazione malattie;
-- d. informazioni relative alle prestazioni, al potenziale e allo sviluppo personale e professionale;
-- e. dati richiesti nell’ambito della collaborazione per l’esecuzione del diritto delle assicurazioni sociali;
-- f. atti procedurali e decisioni delle autorità riguardanti il lavoro.
-
-<sup>3</sup> Il datore di lavoro è responsabile della protezione e della sicurezza dei dati.
-
-<sup>4</sup> Può trasmettere dati a terzi unicamente se una base legale lo prevede o se la persona interessata vi acconsente per scritto.
-
-<sup>5</sup> I dati di cui al capoverso 2 lettere a e c possono essere trasmessi al consulente assicurativo del DFAE solo se sono assolutamente necessari per chiarire un caso specifico.
-
-<sup>6</sup>
-
-Il datore di lavoro emana disposizioni d’esecuzione concernenti:
-
-- a. il trattamento dei dati, in particolare la loro raccolta, conservazione, archiviazione e distruzione;
-- b. le autorizzazioni per il trattamento dei dati;
-- c. le categorie di dati di cui al capoverso 2;
-- d. la protezione e la sicurezza dei dati.
+###### Art. 15[^3]
 
 ###### Art. 16 Commissione consultiva
 
-La Commissione consultiva per la cooperazione internazionale secondo l’articolo 14 della legge federale del 19 marzo 1976[^3] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali presta consulenza al Consiglio federale in particolare in merito agli obiettivi e alle priorità della cooperazione.
+La Commissione consultiva per la cooperazione internazionale secondo l’articolo 14 della legge federale del 19 marzo 1976[^4] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali presta consulenza al Consiglio federale in particolare in merito agli obiettivi e alle priorità della cooperazione.
 
 ###### Art. 17 Valutazioni e rapporti
 
@@ -176,7 +139,7 @@ La Commissione consultiva per la cooperazione internazionale secondo l’articol
 
 ###### Art. 19 Modifica di altri atti normativi
 
-...[^4]
+...[^5]
 
 ###### Art. 20 Referendum, entrata in vigore e durata di validità
 
@@ -188,10 +151,11 @@ La Commissione consultiva per la cooperazione internazionale secondo l’articol
 
 <sup>4</sup> Le modifiche di cui all’articolo 19 n. 2 hanno durata di validità indeterminata.
 
-Data dell’entrata in vigore: 1° giugno 2017[^5]
+Data dell’entrata in vigore: 1° giugno 2017[^6]
 
 [^1]: RS 101
 [^2]: FF 2016 2005
-[^3]: RS 974.0
-[^4]: Le mod. possono essere consultate alla RU 2017 3219.
-[^5]: DCF del 17 mag. 2017.
+[^3]: Abrogato dall’all. n. II 4 della LF 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, con effetto dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
+[^4]: RS 974.0
+[^5]: Le mod. possono essere consultate alla RU 2017 3219.
+[^6]: DCF del 17 mag. 2017.
