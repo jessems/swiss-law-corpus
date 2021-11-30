@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20200201/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20200201-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20211201/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20211201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’esecuzione di rilevazioni statistiche federali
 
 (Ordinanza sulle rilevazioni statistiche)**[^1]**
 
-del 30 giugno 1993 (Stato 1° febbraio 2020)
+del 30 giugno 1993 (Stato 1° dicembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -427,14 +427,14 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Fusione dei dati personali e delle economie domestiche pseudonimizzati provenienti dal censimento della popolazione basato sui registri con gli eventi dello stato civile in base alle rilevazioni del movimento naturale della popolazione |
-| Tipo e metodo di rilevazione: | Elaborazione secondaria; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), statistica degli eventi dello stato civile in base alla statistica del movimento naturale della popolazione |
+| Oggetto della rilevazione: | Fusione dei dati pseudonimizzati delle persone, delle economie domestiche, degli edifici e delle abitazioni provenienti dal censimento della popolazione basato sui registri con i dati anonimizzati delle persone e delle economie domestiche provenienti dai censimenti della popolazione del 1990 e del 2000, i dati pseudonimizzati della statistica della popolazione residente di nazionalità straniera (PETRA) dal 1995 al 2010 nonché con gli eventi dello stato civile in base alle rilevazioni del movimento naturale della popolazione, con l’obiettivo di effettuare analisi di coorti |
+| Tipo e metodo di rilevazione: | Elaborazione secondaria; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), indagine strutturale, statistica degli edifici e delle abitazioni (SEA), statistica degli eventi dello stato civile in base alla statistica del movimento naturale della popolazione, censimenti della popolazione del 1990 e del 2000, statistica della popolazione residente di nazionalità straniera (PETRA) dal 1995 al 2010, registri dell’Ufficio centrale di compensazione (UCC) |
 | Fonte dei dati: | – |
 | Obbligo d’informare: | – |
 | Data della rilevazione: | – |
-| Periodicità: | Annuale risp. ogni 10 anni |
+| Periodicità: | Annuale |
 | Partecipanti all’esecuzione: | – |
-| Disposizioni speciali: | I dati possono essere conservati per oltre 30 anni in forma pseudominizzata. |
+| Disposizioni speciali: | I dati possono essere conservati per oltre 30 anni in forma pseudonimizzata. |
 
 ## 13. Elenco ufficiale dei Comuni della Svizzera
 
@@ -442,7 +442,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Nomi dei Comuni politici (con il numero di Comune), ripartizione per Cantone e Distretto. Nuovi Comuni politici, Comuni politici eliminati |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
-| Fonte dei dati: | Direzione delle misurazioni catastali |
+| Fonte dei dati: | Direzione federale delle misurazioni catastali |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Permanente |
@@ -482,12 +482,12 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Statuto sul mercato del lavoro, indicatori sulla situazione lavorativa, ricerca di lavoro, perfezionamento professionale, lavoro non remunerato, migrazione e altre caratteristiche sociodemografiche ed economiche per la determinazione delle condizioni di vita della persona di riferimento e dei membri della sua economia domestica, redditi soggetti a contributi AVS/AI, rendite AVS/AI e altre prestazioni delle assicurazioni sociali; numero di assicurato AVS |
-| Tipo e metodo di rilevazione: | Collegamento di dati provenienti dalle seguenti fonti: rilevazione statistica della forza lavoro in Svizzera (RIFOS), registri delle assicurazioni sociali |
-| Fonte dei dati: | Persone viventi in un’economia domestica privata (indagine), Ufficio centrale di compensazione (UCC), Segreteria di Stato dell’economia (rilevazioni dai registri) |
+| Tipo e metodo di rilevazione: | Collegamento di dati provenienti dalle seguenti fonti: rilevazione statistica della forza lavoro in Svizzera (RIFOS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]) |
+| Fonte dei dati: | UCC, SECO (rilevazioni dai registri) |
 | Obbligo d’informare: | – |
 | Data della rilevazione: | – |
 | Periodicità: | Annuale |
-| Partecipanti all’esecuzione: | Istituti di sondaggio, UCC, Segreteria di Stato dell’economia |
+| Partecipanti all’esecuzione: | UCC, SECO |
 | Disposizioni speciali: | – |
 
 ## 18. Statistica dell’impiego
@@ -586,27 +586,27 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Prezzi alla produzione di beni e servizi per il mercato interno e l’esportazione; prezzi all’importazione, sconti, dati strutturali |
+| Oggetto della rilevazione: | Prezzi alla produzione di beni e servizi per il mercato interno e l’esportazione; prezzi all’importazione, sconti, dati strutturali (quantità, cifre d’affari). |
 | Tipo e metodo di rilevazione: | Rilevazione parziale, collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (AFC) e Amministrazione federale delle dogane (AFD) |
 | Fonte dei dati: | Imprese e aziende private e pubbliche, organizzazioni economiche, servizi dell’Amministrazione, organizzazioni mantello |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Mensile |
 | Partecipanti all’esecuzione: | Organizzazioni economiche, servizi dell’Amministrazione, organizzazioni mantello, mandatari privati |
-| Disposizioni speciali: | – |
+| Disposizioni speciali: | Gli interpellati che pubblicano i loro dati di vendita in Internet devono consentire all’UST di procurarseli automaticamente dal sito web. |
 
 ## 26. Indice nazionale dei prezzi al consumo e indice dei prezzi al consumo armonizzato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Prezzi al consumo, sconti, dati strutturali e caratteristiche significative di beni e servizi importanti per le economie domestiche private |
+| Oggetto della rilevazione: | Prezzi al consumo, sconti, dati strutturali (quantità, cifre d’affari) e caratteristiche significative di beni e servizi importanti per le economie domestiche private |
 | Tipo e metodo di rilevazione: | Rilevazione parziale |
 | Fonte dei dati: | Imprese e aziende private e pubbliche, servizi dell’Amministrazione, organizzazioni settoriali |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Mensile |
 | Partecipanti all’esecuzione: | Mandatari privati |
-| Disposizioni speciali: | Nel caso in cui i dati siano disponibili elettronicamente, gli interpellati sono tenuti a fornirli nella forma e quantità richieste. |
+| Disposizioni speciali: | Nel caso in cui i dati siano disponibili elettronicamente, gli interpellati sono tenuti a fornirli nella forma e quantità richieste. Gli interpellati che pubblicano i loro dati di vendita in Internet devono consentire all’UST di procurarseli automaticamente dal sito web. |
 
 ## 27. Indice delle pigioni
 
@@ -658,7 +658,7 @@ Allegato
 | Oggetto della rilevazione: | Dati contabili, addetti |
 | Tipo e metodo di rilevazione: | Rilevazione totale per le imprese con almeno 50 addetti e rilevazione campionaria rappresentativa per le piccole e medie imprese; collegamento con i dati del Registro delle imprese e degli stabilimenti (RIS) |
 | Fonte dei dati: | Imprese/AFC |
-| Obbligo d’informare: | Informazione facoltativa |
+| Obbligo d’informare: | Informazione facoltativa per le imprese / obbligatoria per l’AFC (imposta preventiva) |
 | Data della rilevazione: | – |
 | Periodicità: | Annuale |
 | Partecipanti all’esecuzione: | – |
@@ -695,12 +695,12 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Redditi e sostanza delle economie domestiche private e dei loro membri, indicatori sulle condizioni di vita, sulla povertà e sull’esclusione sociale, altre caratteristiche sociodemografiche e socioeconomiche atte a determinare le condizioni di vita delle economie domestiche e dei loro membri, temi speciali; numero di assicurato AVS |
-| Tipo e metodo di rilevazione: | Campione rappresentativo di economie domestiche private, intervista telefonica, intervista personale e intervista complementare per scritto; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS), Statistica degli edifici e delle abitazioni (SEA), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]), registri fiscali cantonali e statistica dei beneficiari dell’aiuto sociale |
-| Fonte dei dati: | Persone viventi in un’economia domestica (intervista), autorità fiscali cantonali e comunali e UCC (rilevazioni dai registri) |
+| Tipo e metodo di rilevazione: | Campione rappresentativo di economie domestiche private, intervista telefonica, intervista personale e intervista complementare per scritto; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS), Statistica degli edifici e delle abitazioni (SEA), statistica delle nuove rendite (NRS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]), registri fiscali cantonali e statistica dei beneficiari dell’aiuto sociale |
+| Fonte dei dati: | Persone viventi in un’economia domestica (intervista), autorità fiscali cantonali e comunali, UCC e SECO (rilevazioni dai registri) |
 | Obbligo d’informare: | Informazione facoltativa per le persone viventi in un’economia domestica privata (intervista) |
 | Data della rilevazione: | – |
 | Periodicità: | Annuale |
-| Partecipanti all’esecuzione: | Istituti di sondaggio, autorità fiscali cantonali e comunali e UCC |
+| Partecipanti all’esecuzione: | Istituti di sondaggio, autorità fiscali cantonali e comunali, UCC e SECO |
 | Disposizioni speciali: | Per le persone e le economie domestiche private che partecipano all’indagine per più anni è consentito riutilizzare designazioni di persone e risposte fornite in occasione di interviste precedenti. |
 
 ## 36. Indice dei premi assicurativi
@@ -841,7 +841,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Veicoli nuovi secondo diverse caratteristiche |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
-| Fonte dei dati: | Registro federale dei detentori di veicoli dell’Ufficio federale delle strade |
+| Fonte dei dati: | Sistema d’informazione sull’ammissione alla circolazione (SIAC) dell’Ufficio federale delle strade |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Mensile e annuale |
@@ -854,7 +854,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Veicoli stradali immatricolati al 30 settembre secondo diverse caratteristiche |
 | Tipo e metodo di rilevazione: | Rilevazione totale |
-| Fonte dei dati: | Registro federale dei detentori di veicoli dell’Ufficio federale delle strade |
+| Fonte dei dati: | Sistema d’informazione sull’ammissione alla circolazione (SIAC) dell’Ufficio federale delle strade |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Annuale |
@@ -898,7 +898,7 @@ Allegato
 | Data della rilevazione: | – |
 | Periodicità: | Permanente |
 | Partecipanti all’esecuzione: | Cantoni, Comuni, polizia militare, UST |
-| Disposizioni speciali: | Conformemente all’ordinanza del 14 aprile 2010 sul registro degli incidenti stradali (ORIStr; RS *741.57*), in particolare articoli 17 e 18 |
+| Disposizioni speciali: | Conformemente all’ordinanza del 30 novembre 2018 concernente il sistema d’informazione sugli incidenti stradali (OSIStr; RS *741.57*), in particolare articoli 12 e 13 |
 
 ## 51. Conto stradale
 
@@ -930,7 +930,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Consumo energetico, infrastruttura, forze lavoro, finanze, mezzi di trasporto, prestazioni chilometriche, volume di traffico e prestazioni di trasporto. Nel caso specifico del trasporto combinato di merci: infrastruttura, contributi d’investimento e indennità, prestazioni chilometriche, volume di traffico, prestazioni di trasporto. |
+| Oggetto della rilevazione: | Consumo energetico, produzione di energia rinnovabile, infrastruttura, forze lavoro, finanze, mezzi di trasporto, prestazioni chilometriche, volume di traffico e prestazioni di trasporto. Nel caso specifico del trasporto combinato di merci: infrastruttura, contributi d’investimento e indennità, prestazioni chilometriche, volume di traffico, prestazioni di trasporto. |
 | Tipo e metodo di rilevazione: | Rilevazione totale; Trasporto combinato di merci: rilevazione parziale, combinazione di dati e statistiche per modo di trasporto |
 | Fonte dei dati: | 1. Titolari di concessioni e di autorizzazioni federali per il trasporto di persone, titolari di concessioni per l’infrastruttura ferroviaria e titolari di autorizzazioni per l’accesso alla rete per:– il trasporto di viaggiatori,– il trasporto di merci,– la costruzione e l’esercizio dell’infrastruttura ferroviaria.2. Imprese di trasporto ferroviarie, di trasporto stradale e di navigazione che operano in Svizzera in virtù di un accordo internazionale o attive nel traffico transfrontaliero.3. Gestore di impianti di trasbordo (solo per la parte di trasporto combinato di merci) |
 | Obbligo d’informare: | Informazione obbligatoria |
@@ -1174,9 +1174,9 @@ Allegato
 | Data della rilevazione: | – |
 | Periodicità: | Semestrale per gli studenti, annuale per gli esami |
 | Partecipanti all’esecuzione: | Conferenza svizzera dei rettori delle scuole universitarie (swissuniversities), Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE), Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) |
-| Disposizioni speciali: | Con l’accordo degli interessati, alcune informazioni possono essere utilizzate per determinati scopi amministrativi. In virtù dell’articolo 10 capoverso 3<sup>ter</sup> LStat, i Cantoni e le scuole universitarie possono ottenere dal Registro svizzero degli studenti, per ogni persona immatricolata e per il semestre in questione, le informazioni seguenti: numero di matricola; numero di assicurato AVS; scuola universitaria; semestre di studio; categoria; livello e indirizzo degli studi; data, livello e indirizzo dell’ultimo esame superato; indicazione se si tratta del primo o del secondo studio; numero totale di semestri assolti in Svizzera nell’indirizzo di studi scelto; domicilio al momento dell’ottenimento del titolo di ammissione agli studi universitari; genere, luogo e anno di ottenimento del titolo di ammissione agli studi universitari; data di nascita e sesso dello studente. I risultati sono pubblicati per scuola universitaria. I dati possono essere conservati in forma pseudonimizzata per oltre 30 anni. |
+| Disposizioni speciali: | Con l’accordo degli interessati, alcune informazioni possono essere utilizzate per determinati scopi amministrativi. In virtù dell’articolo 10 capoverso 3<sup>ter</sup> LStat, i Cantoni e le scuole universitarie possono ottenere dal Registro svizzero degli studenti, per ogni persona immatricolata e per il semestre in questione, le informazioni seguenti: numero di matricola; numero di assicurato AVS; scuola universitaria; semestre di studio; categoria; livello e indirizzo degli studi; data, livello e indirizzo dell’ultimo esame superato; indicazione se si tratta del primo o del secondo studio; numero totale di semestri assolti in Svizzera nell’indirizzo di studi scelto; domicilio al momento dell’ottenimento del titolo di ammissione agli studi universitari; genere, luogo e anno di ottenimento del titolo di ammissione agli studi universitari; nazionalità, data di nascita e sesso dello studente, equivalenti a tempo pieno degli studenti. I risultati sono pubblicati per scuola universitaria. I dati possono essere conservati in forma pseudonimizzata per oltre 30 anni. |
 
-## 73. Rilevazione tra i diplomati delle scuole universitarie
+## 73. Rilevazione tra le persone diplomate delle scuole universitarie
 
 | <br>Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
@@ -1193,7 +1193,7 @@ Allegato
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Studi attuali, percorso anteriore, attività professionale, situazione finanziaria, situazione abitativa, mobilità, dati sociodemografici; numero di assicurato AVS |
+| Oggetto della rilevazione: | Studi attuali, monte ore, attività professionale, situazione finanziaria, situazione abitativa, mobilità, salute, dati sociodemografici; numero di assicurato AVS |
 | Tipo e metodo di rilevazione: | Campione rappresentativo di studenti, collegamento con i dati degli studenti delle scuole universitarie in Svizzera SIUS |
 | Fonte dei dati: | Studenti delle scuole universitarie |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -1471,9 +1471,9 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Caratteristiche di cui all’articolo 6 capoverso 2 lettera a della legge del 22 giugno 2007 sul censimento (RS *431.112*) e del programma di rilevazione di cui all’articolo 9 dell’ordinanza del 19 dicembre 2008 sul censimento (RS *431.112.1*); numero di assicurato AVS |
-| Tipo e metodo di rilevazione: | Campione rappresentativo di 200 000 persone; indagine scritta in forma cartacea o elettronica; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro federale degli edifici e delle abitazioni (REA), Registro delle imprese e degli stabilimenti (RIS), lista dei membri della Chiesa cattolico-cristiana |
+| Tipo e metodo di rilevazione: | Campione rappresentativo di 200 000 persone; indagine scritta in forma cartacea o elettronica; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro federale degli edifici e delle abitazioni (REA), Registro delle imprese e degli stabilimenti (RIS), casse di compensazione AVS, lista dei membri della Chiesa cattolico-cristiana |
 | Possibilità di ampliamento: | Conformemente agli articoli 21 e 30 dell’ordinanza sul censimento |
-| Fonte dei dati: | Persone di 15 e più anni viventi in un’economia domestica di tipo privato nonché registri federali, cantonali e comunali |
+| Fonte dei dati: | Persone di 15 e più anni viventi in un’economia domestica di tipo privato nonché registri federali, cantonali e comunali, casse di compensazione AVS |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | Dicembre–marzo |
 | Periodicità: | Annuale con giorno di riferimento 31 dicembre |
@@ -1513,11 +1513,11 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, percorsi formativi, formazione più elevata conclusa, attività formative, determinanti della formazione, effetti della formazione e del perfezionamento professionale; numero di assicurato AVS |
-| Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; intervista telefonica assistita da computer, completabile con un’intervista personale assistita da computer e un’intervista scritta; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
+| Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; modalità mista CAWI (questionario online) e CATI (intervista telefonica); collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]) |
 | Possibilità di ampliamento: | A livello cantonale |
 | Fonte dei dati: | Persone dai 15 anni d’età |
 | Obbligo d’informare: | Informazione facoltativa |
-| Data della rilevazione: | Gennaio–dicembre |
+| Data della rilevazione: | Aprile–ottobre |
 | Periodicità: | Ogni cinque anni a partire dal 2011 |
 | Partecipanti all’esecuzione: | Istituti di sondaggio |
 | Disposizioni speciali: | – |
@@ -1527,7 +1527,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Caratteristiche sociodemografiche ed economiche, genitori, vita lavorativa e familiare, rete familiare e prestazioni delle famiglie; numero di assicurato AVS |
-| Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; intervista telefonica assistita da computer, completabile con un’intervista personale assistita da computer e un’indagine scritta; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) |
+| Tipo e metodo di rilevazione: | Campione rappresentativo di circa 10 000 persone; modalità mista CAWI (questionario online) e CATI (intervista telefonica); collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Possibilità di ampliamento: | A livello cantonale |
 | Fonte dei dati: | Persone di 15 e più anni viventi in un’economia domestica privata; Comuni, Cantoni e servizi federali |
 | Obbligo d’informare: | Informazione facoltativa |
@@ -2135,7 +2135,7 @@ Allegato
 
 ## 154. Analisi centralizzata di dati contabili e ambientali delle aziende agricole
 
-| Organo di rilevazione: | Ufficio federale dell’agricoltura (Agroscope, Istituto delle scienze della sostenibilità ISS) |
+| Organo di rilevazione: | Ufficio federale dell’agricoltura (Agroscope) |
 |---|---|
 | Oggetto della rilevazione: | Risultati contabili, dati per il calcolo di indicatori agroecologici e informazioni supplementari di aziende agricole |
 | Tipo e metodo di rilevazione: | Campione casuale (campione per la situazione reddituale), rilevazione parziale (campioni per la conduzione aziendale e gli indicatori agroecologici ai sensi dell’articolo 9 capoverso 1 dell’ordinanza del 7 dicembre 1998 concernente l’analisi della sostenibilità in agricoltura (RS *919.118*) |
@@ -2319,17 +2319,17 @@ Allegato
 | Partecipanti all’esecuzione: | Associazioni di categoria |
 | Disposizioni speciali: | – |
 
-## 171. Cifre d’affari del commercio al dettaglio, rilevazione congiunturale
+## 171. Statistica delle cifre d’affari del commercio al dettaglio
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Cifre d’affari nominali e indicatori dell’andamento degli affari del commercio al dettaglio secondo l’attività economica e il gruppo di prodotti |
-| Tipo e metodo di rilevazione: | Rilevazione su un campione rappresentativo |
-| Fonte dei dati: | Imprese e aziende del commercio al dettaglio |
+| Tipo e metodo di rilevazione: | Rilevazione campionaria, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (IVA), Amministrazione federale delle dogane |
+| Fonte dei dati: | Imprese, organizzazioni economiche |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
 | Periodicità: | Mensile |
-| Partecipanti all’esecuzione: | Centro di ricerca congiunturale (KOF) del PF di Zurigo |
+| Partecipanti all’esecuzione: | Organizzazioni economiche, Centro di ricerca congiunturale (KOF) del PF di Zurigo |
 | Disposizioni speciali: | – |
 
 ## 172. Indagine sulle interrelazioni tra uomo, spazio, paesaggio e natura
@@ -2397,16 +2397,16 @@ Allegato
 | Partecipanti all’esecuzione: | Organizzazioni economiche |
 | Disposizioni speciali: | – |
 
-## 177. Statistica delle cifre d’affari degli «Altri servizi»
+## 177. Statistica delle cifre d’affari dei servizi
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
-| Oggetto della rilevazione: | Dati riguardanti le cifre d’affari o variabile alternativa delle seguenti attività:– commercio, manutenzione e riparazione di veicoli a motore– commercio all’ingrosso, escluso quello di veicoli a motore– trasporto e magazzinaggio– servizi di alloggio e ristorazione– servizi d’informazione e comunicazione– attività come libero professionista, scientifiche e tecniche |
+| Oggetto della rilevazione: | Dati riguardanti le cifre d’affari o variabile alternativa delle seguenti attività:– commercio, manutenzione e riparazione di veicoli a motore– commercio all’ingrosso, escluso quello di veicoli a motore– trasporto e magazzinaggio– servizi di alloggio e ristorazione– servizi d’informazione e comunicazione– attività immobiliari– attività come libero professionista, scientifiche e tecniche– attività amministrative e di servizi di supporto |
 | Tipo e metodo di rilevazione: | Rilevazione campionaria, rilevazione totale presso le grandi imprese; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Amministrazione federale delle contribuzioni (IVA), Amministrazione federale delle dogane |
 | Fonte dei dati: | Imprese, organizzazioni economiche |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
-| Periodicità: | Trimestrale |
+| Periodicità: | Mensile |
 | Partecipanti all’esecuzione: | Organizzazioni economiche |
 | Disposizioni speciali: | – |
 
@@ -2483,7 +2483,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Fusione dei dati personali pseudonimizzati nel campo della formazione con i dati sulle persone e sulle economie domestiche provenienti dal censimento della popolazione basato sui registri nonché dal registro delle assicurazioni sociali, per rilevare i percorsi all’interno del sistema di formazione e tra quest’ultimo e il mercato del lavoro |
-| Tipo e metodo di rilevazione: | Elaborazione secondaria; collegamento di dati provenienti dalle seguenti fonti: persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS, borse di studio e prestiti, personale degli istituti scolastici, personale delle scuole universitarie in Svizzera, statistica della popolazione e delle economie domestiche (STATPOP), statistica del movimento naturale della popolazione,rilevazione strutturale, registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) e Segreteria di Stato dell’economia (SECO) |
+| Tipo e metodo di rilevazione: | Elaborazione secondaria; collegamento di dati provenienti dalle seguenti fonti: persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS, borse di studio e prestiti, personale degli istituti scolastici, personale delle scuole universitarie in Svizzera, statistica della popolazione e delle economie domestiche (STATPOP), statistica del movimento naturale della popolazione,rilevazione strutturale, registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]), statistica strutturale delle imprese (STATENT) |
 | Fonte dei dati: | UCC, SECO |
 | Obbligo d’informare: | – |
 | Data della rilevazione: | – |
@@ -2604,11 +2604,11 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Dati aziendali e finanziari dei fornitori di servizi, caratteristiche sociodemografiche e dati sulla formazione e le attività del personale sanitario; caratteristiche sociodemografiche e dati sulla morbilità e le prestazioni di pazienti e clienti dei fornitori di servizi. |
-| Tipo e metodo di rilevazione: | Collegamento di dati individuali provenienti dalle seguenti fonti: statistica ospedaliera, statistica medica degli stabilimenti ospedalieri, rilevazione dei dati dei pazienti di ospedali e case per partorienti, rilevazione dei dati strutturali degli studi medici e dei centri ambulatoriali, statistica degli stabilimenti medico-sociali, statistica dell’aiuto e delle cure a domicilio, statistica dei costi economici per caso diagnosticato, rilevazione dei dati strutturali e dei pazienti dei fornitori di prestazioni ambulatoriali, casi di decesso secondo la statistica del movimento naturale della popolazione |
+| Tipo e metodo di rilevazione: | Collegamento di dati individuali provenienti dalle seguenti fonti: statistica ospedaliera, statistica medica degli stabilimenti ospedalieri, rilevazione dei dati dei pazienti di ospedali e case per partorienti, rilevazione dei dati strutturali degli studi medici e dei centri ambulatoriali, statistica degli stabilimenti medico-sociali, statistica dell’aiuto e delle cure a domicilio, statistica dei costi economici per caso diagnosticato, rilevazione dei dati strutturali e dei pazienti dei fornitori di prestazioni ambulatoriali, casi di decesso secondo la statistica del movimento naturale della popolazione; utilizzo longitudinale dei dati |
 | Fonte dei dati: | – |
 | Obbligo d’informare: | – |
 | Data della rilevazione: | – |
-| Periodicità: | Annuale |
+| Periodicità: | Permanente |
 | Partecipanti all’esecuzione: | – |
 | Disposizioni speciali: | – |
 
@@ -2682,13 +2682,13 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Formazione, soddisfazione per la formazione, finanziamento della formazione, ricerca di un impiego al termine della formazione, iter professionale considerando in particolare la situazione a uno e a cinque anni dal termine della formazione / dal conseguimento del diploma, formazione continua e andamento della carriera professionale nel corso degli anni, dati sociodemografici, numero di assicurato AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle aziende e degli stabilimenti (RIS) e varie rilevazioni nell’ambito della formazione (persone in formazione, diplomate, file SIUS degli studenti delle scuole universitarie in Svizzera, borse e prestiti) |
+| Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle aziende e degli stabilimenti (RIS) e varie rilevazioni nell’ambito della formazione (persone in formazione, diplomate, file SIUS degli studenti delle scuole universitarie in Svizzera, borse e prestiti), registro delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Fonte dei dati: | Persone candidate agli esami federali e delle scuole specializzate superiori (SSS) e persone diplomate |
 | Obbligo d’informare: | Informazione facoltativa |
 | Data della rilevazione: | Prima rilevazione: un anno dopo il termine della formazione Seconda rilevazione: cinque anni dopo il termine della formazione |
 | Periodicità: | Biennale |
 | Partecipanti all’esecuzione: | Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI), scuole specializzate superiori (SSS), istituti di sondaggio |
-| Disposizioni speciali: | I dati di contatto necessari all’indagine (indirizzi e-mail delle persone diplomate dell’anno in esame) possono essere ottenute dalle istituzioni di formazione e dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI). |
+| Disposizioni speciali: | I dati di contatto necessari all’indagine (indirizzi e-mail delle persone diplomate dell’anno in esame) possono essere ottenuti dalle istituzioni di formazione e dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI). |
 
 ## 202. Statistica dei vettori energetici degli edifici abitativi (SETW)
 
@@ -2815,9 +2815,35 @@ Allegato
 | Tipo e metodo di rilevazione: | Campione rappresentativo; intervista personale assistita da computer; collegamento con dati dalle fonti seguenti: statistica della popolazione e delle economie domestiche (STATPOP), registro delle imprese e degli stabilimenti (RIS), registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Fonte dei dati: | Persone residenti di almeno 15 anni |
 | Obbligo d’informare: | Informazione facoltativa |
-| Data della rilevazione: | Da settembre 2021 a ottobre 2022 |
-| Periodicità: | 2021–2022 |
+| Data della rilevazione: | Da settembre 2022 a ottobre 2023 |
+| Periodicità: | 2022–2023 |
 | Partecipanti all’esecuzione: | Istituti di sondaggio |
+| Disposizioni speciali: | – |
+
+## 212. Set di dati per le analisi sul sistema della sicurezza sociale
+
+| Organo di rilevazione: | Ufficio federale di statistica |
+|---|---|
+| Oggetto della rilevazione: | Unificazione dei dati personali pseudonimizzati nell’ambito dei sistemi della sicurezza sociale al fine di misurare i cambiamenti e i percorsi tra i principali sistemi delle assicurazioni sociali, come pure tra i sistemi sociali e il mercato del lavoro |
+| Tipo e metodo di rilevazione: | Analisi secondaria, collegamento di dati provenienti dalle seguenti fonti: statistica dei beneficiari dell’aiuto sociale, registri delle assicurazioni sociali (Ufficio federale delle assicurazioni sociali [UFAS], Ufficio centrale di compensazione [UCC]), registro dell’assicurazione contro la disoccupazione (Segreteria di Stato dell’economia [SECO]), statistica della popolazione e delle economie domestiche (STATPOP), statistica degli esami finali e rilevazione strutturale |
+| Fonte dei dati: | UCC, SECO, UFAS (rilevazioni dai registri) |
+| Obbligo d’informare: | – |
+| Data della rilevazione: | – |
+| Periodicità: | Annuale |
+| Partecipanti all’esecuzione: | UCC, SECO, UFAS |
+| Disposizioni speciali: | I dati possono essere conservati per oltre 30 anni in forma pseudonimizzata. |
+
+## 213. Statistica svizzera delle superfici per l’avvicendamento delle colture
+
+| Organo di rilevazione: | Ufficio federale dello sviluppo territoriale |
+|---|---|
+| Oggetto della rilevazione: | Set di geodati di base ID 68 «Superfici per l’avvicendamento delle colture»,<br>contenuti conformi al modello di geodati minimi |
+| Tipo e metodo di rilevazione: | Rilevazione totale, download dal geoportale della Confederazione |
+| Fonte dei dati: | Servizi cantonali per la pianificazione del territorio / Servizi cantonali per la geoinformazione |
+| Obbligo d’informare: | Informazione obbligatoria |
+| Data della rilevazione: | La prima volta nel 2023 |
+| Periodicità: | Ogni quattro anni |
+| Partecipanti all’esecuzione: | – |
 | Disposizioni speciali: | – |
 
 Scopo e campo d’applicazione Art. 1
@@ -2956,7 +2982,7 @@ Entrata in vigore
 - 70. Esami finali
 - 71. Personale degli istituti scolastici
 - 72. Schedario degli studenti del SIUS (Sistema d’informazione universitaria svizzera)
-- 73. Rilevazione tra i diplomati delle scuole universitarie
+- 73. Rilevazione tra le persone diplomate delle scuole universitarie
 - 74. Indagine sulla situazione socio-economica degli studenti
 - 75. Borse e prestiti di studio
 - 76. Personale delle scuole universitarie in Svizzera
@@ -3054,13 +3080,13 @@ Entrata in vigore
 - 168. *Abrogata*
 - 169. *Abrogata*
 - 170. Indagini sulla congiuntura, sugli investimenti e sull’innovazione
-- 171. Cifre d’affari del commercio al dettaglio, rilevazione congiunturale
+- 171. Statistica delle cifre d’affari del commercio al dettaglio
 - 172. Indagine sulle interrelazioni tra uomo, spazio, paesaggio e natura
 - 173. Statistiche sul finanziamento della cultura
 - 174. Elezioni comunali
 - 175. Statistica della produzione, delle ordinazioni e delle cifre d’affari nel settore delle costruzioni
 - 176. Statistica della produzione, delle ordinazioni e delle cifre d’affari dell’industria
-- 177. Statistica delle cifre d’affari degli «Altri servizi»
+- 177. Statistica delle cifre d’affari dei servizi
 - 178. Censimento svizzero automatico del traffico stradale (CSATS)
 - 179. *Abrogata*
 - 180. Trasporto merci con autofurgoni
@@ -3093,8 +3119,10 @@ Entrata in vigore
 - 207. Statistica degli assegni familiari
 - 208. Statistica dei redditi AVS
 - 209. Statistiche delle professioni mediche
-- [tab] 210. Statistica svizzera dei monumenti
-- [tab] 211. Rilevazione «Valutazione delle competenze di base degli adulti <br>(Programme for the International Assessment of Adult Competencies, PIAAC)»
+- 210. Statistica svizzera dei monumenti
+- 211. Rilevazione «Valutazione delle competenze di base degli adulti (Programme for the International Assessment of Adult Competencies, PIAAC)»
+- 212. Set di dati per le analisi sul sistema della sicurezza sociale
+- 213. Statistica svizzera delle superfici per l’avvicendamento delle colture
 
 [^1]: Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 [^2]: RS 431.01
