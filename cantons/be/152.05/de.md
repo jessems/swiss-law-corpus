@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200139/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -16,11 +16,12 @@ format: "pdf"
 Gesetz
 über die zentralen Personendatensammlungen
 (Personendatensammlungsgesetz, PDSG)
-vom 10.03.2020 (Stand 01.03.2021)
+vom 10.03.2020 (Stand 01.12.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 8 Absätze 2 bis 4, Artikel 10 Absatz 1, Artikel 12 Absatz
-1 und Artikel 21 Absatz 1 des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
+1 und Artikel 21 Absatz 1 des Bundesgesetzes vom 23. Juni 2006 über die
+Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
 (Registerharmonisierungsgesetz, RHG)1) sowie Artikel 50e Absatz 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)2),
 auf Antrag des Regierungsrates
 beschliesst:
@@ -312,7 +313,7 @@ Elektronische Registerführung
 1
 Der Kanton betreibt eine zentrale Personendatensammlung zur Erfüllung der
 Aufgaben gemäss dem RHG sowie dem Gesetz vom 12. September 1985 über
-Niederlassung und Aufenthalt der Schweizer (GNA) 1).
+Niederlassung und Aufenthalt der Schweizer (GNA)1).
 2
 
 Die zentrale Personendatensammlung enthält insbesondere auch diese besonders schützenswerten Personendaten:
@@ -820,6 +821,12 @@ Feuerschutz- und Feuerwehrgesetz (FFG; BSG 871.11)
 
 d, e, f
 
+37.
+
+... *
+
+... *
+
 152.05
 
 14
@@ -828,14 +835,14 @@ Nr.
 
 Gesetz
 
-37.
-
-Kantonales Landwirtschaftsge- d, e, f
-setz (KLwG; BSG 910.1)
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
 
 38.
 
 Hundegesetz (BSG 916.31)
+
+d, e
 
 39.
 
@@ -855,11 +862,6 @@ sowie zum Asylgesetz (EG AIG
 und AsylG; BSG 122.20)
 
 Bern, 10. März 2020
-
-Daten, Datenkategorien und
-Funktionalitäten (Abs. 1)
-
-d, e
 
 d, e, f
 
@@ -884,18 +886,38 @@ Inkraftsetzung auf den 1. März 2021
 Änderungstabelle - nach Beschluss
 Beschluss
 10.03.2020
+15.06.2021
 
 Inkrafttreten
 01.03.2021
+01.12.2021
+
+15.06.2021
+
+01.12.2021
 
 Element
 Erlass
+Art. A1-1 Abs. 2,
+Tabelle, "37." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "37." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 21-005
+21-100
+
+geändert
+
+21-100
 
 152.05
 
@@ -904,15 +926,35 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. A1-1 Abs. 2,
+Tabelle, "37." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "37." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
 
 Beschluss
 10.03.2020
+15.06.2021
 
 Inkrafttreten
 01.03.2021
+01.12.2021
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 21-005
+21-100
+
+15.06.2021
+
+01.12.2021
+
+geändert
+
+21-100

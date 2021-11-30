@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200139/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les fichiers centralisés de données personnelles (LFDP)
-du 10.03.2020 (état au 01.03.2021)
+du 10.03.2020 (état au 01.12.2021)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 8, alinéas 2 à 4, 10, alinéa 1, 12, alinéa 1 et 21, alinéa 1 de la loi
@@ -618,8 +618,10 @@ a, c, d, e, f
 7.
 
 Loi sur l'introduction du Code
+civil suisse (LiCCS;
+RSB 211.1)
+
 d, e, f
-civil suisse (LiCCS; RSB 211.1)
 
 8.
 
@@ -847,10 +849,16 @@ d, e, f
 
 37.
 
-Loi cantonale sur l'agriculture
-(LCAB; RSB 910.1)
+... *
 
-d, e, f
+... *
+
+38.
+
+Loi sur les chiens
+(RSB 916.31)
+
+d, e
 
 152.05
 
@@ -861,13 +869,6 @@ N°
 Loi
 
 Données, catégories de données et fonctionnalités (al. 1)
-
-38.
-
-Loi sur les chiens
-(RSB 916.31)
-
-d, e
 
 39.
 
@@ -912,9 +913,15 @@ entrée en vigueur le 1er mars 2021
 Tableau des modifications par date de décision
 Décision
 10.03.2020
+15.06.2021
 
 Entrée en vigueur
 01.03.2021
+01.12.2021
+
+15.06.2021
+
+01.12.2021
 
 Elément
 
@@ -923,10 +930,22 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. A1-1 al. 2,
+Tableau, "37." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "37." /
+"Données, catégories de données et fonctionnalités (al. 1)"
 
 première version
+modifié
 
 21-005
+21-100
+
+modifié
+
+21-100
 
 152.05
 
@@ -937,17 +956,35 @@ Elément
 
 Décision
 
-Texte législatif
-
-10.03.2020
-
-Entrée en vigueur
-01.03.2021
-
 Modification
 
 Référence ROB
 
+10.03.2020
+15.06.2021
+
+Entrée en vigueur
+01.03.2021
+01.12.2021
+
+Texte législatif
+Art. A1-1 al. 2,
+Tableau, "37." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "37." /
+"Données, catégories de données et fonctionnalités (al. 1)"
+
 première version
+modifié
 
 21-005
+21-100
+
+15.06.2021
+
+01.12.2021
+
+modifié
+
+21-100
