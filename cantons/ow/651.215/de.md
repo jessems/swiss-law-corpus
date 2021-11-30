@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.215"
 title: "Ausführungsbestimmungen über die Fischerei im Lungerersee"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/1207/show_as_json"
+version: "2021-12-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.215/versions/1567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13840"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischerei im Lungerersee
 
-vom 22.06.2010 (Stand 01.01.2017)
+vom 22.06.2010 (Stand 01.12.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 3 Sachkunde-Nachweis
 
-<sup>1</sup> Der Sachkunde-Nachweis nach Art. 5 Abs. 2 der Fischereiverordnung[^3] ist erforderlich für den Erwerb von Patenten mit einer Gültigkeitsdauer von über einem Monat.
+<sup>1</sup> Für den Erwerb von Patenten ist ein Sachkunde-Nachweis nach Art. 5 Abs. 2 der Fischereiverordnung[^3] erforderlich. Ausnahmen sind möglich für geführte Gruppen und Vereine, sofern die Aufsicht durch eine sachkundige Person gewährleistet ist. \*
 
 <sup>2</sup> Der Sachkunde-Nachweis wird durch das Schweizer Sportfischerbrevet, den schweizerischen Sachkunde-Nachweis oder einen gleichwertigen Nachweis erbracht. Über die Gleichwertigkeit entscheidet das Amt für Landwirtschaft und Umwelt. \*
 
@@ -43,13 +43,21 @@ beschliesst:
 
 ###### Art. 4
 
-<sup>1</sup> Die Einwohnergemeinde Lungern ist berechtigt, Tages-, Wochen-, Monats- und Jahrespatente abzugeben. Sie legt die Patentarten und die Patentgebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung[^4]. Die Patentgebühren sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. Pro Person können für die gleiche Patentdauer mehrere Patente der gleichen Art abgegeben werden. \*
+<sup>1</sup> Die Einwohnergemeinde Lungern ist berechtigt, Tages-, Wochen-, Monats- und Jahrespatente sowie Gästekarten abzugeben. Sie legt die Patentarten und die Gebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung[^4]. Die Gebühren sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. Pro Person wird für den gleichen Tag nur ein Patent abgegeben. \*
 
 <sup>2</sup> Kinder und Jugendliche mit gesetzlichem Wohnsitz in Obwalden, welche einen Sachkundenachweis nach Art. 3 Abs. 2 dieser Ausführungsbestimmungen besitzen, können ein kostenloses Jahrespatent beantragen. Dieses Patent berechtigt nur zum Fischen vom Ufer aus mit einer Angelrute. Dabei darf nur ein einfacher Angelhaken ohne Widerhaken mit natürlichem Köder verwendet werden. Köderfische dürfen nicht verwendet werden.
 
 <sup>3</sup> Jugendlichen wird ab Beginn des Kalenderjahres, in welchem sie das 10. Altersjahr erreichen, bis zum Ende des Kalenderjahres, in welchem sie das 16. Altersjahr erreichen, ein Patent für Jugendliche erteilt. Personen gelten fischereirechtlich ab Beginn des Kalenderjahres, in welchem sie das 17. Altersjahr erreichen, als Erwachsene. \*
 
 <sup>4</sup> Kinder unter 10 Jahren dürfen auch ohne Patent fischen, wenn sie von einer erwachsenen Person begleitet und beaufsichtigt werden, welche ein eigenes Patent für den Lungerersee besitzt. Pro erwachsene Person dürfen maximal drei Kinder ohne Patent fischen, wobei die erwachsene Person und die Kinder nur mit je einer Rute fischen dürfen. Die Fänge sind in der Statistik der erwachsenen Person einzutragen. \*
+
+###### Art. 4a \*
+
+<sup>1</sup> Eine erwachsene patentinhabende Person darf bis zwei Gästekarten lösen. Das Mindestalter für Gäste beträgt 10 Jahre.
+
+<sup>2</sup> Gäste sind berechtigt, in Begleitung der patentinhabenden Person zu fischen. Sie unterstehen deren Verantwortung und Kontrolle.
+
+<sup>3</sup> Gäste dürfen nur mit einer Angelrute fischen. Bei der Benutzung eines Bootes müssen die patentinhabende Person und die Gäste vom selben Boot aus fischen. Bei der Uferfischerei müssen sie in der üblichen Wurfweite zueinander fischen.
 
 # 3. Fangausübung
 
@@ -63,7 +71,7 @@ beschliesst:
 
 <sup>4</sup> Das Angeln mit der Absicht, die Fische wieder frei zu lassen (catch and release), ist verboten. \*
 
-<sup>5</sup> Die Fische müssen möglichst schonend gefangen werden. Zum Landen der angehakten Fische ist in der Regel ein Feumer (Kescher) zu verwenden. \*
+<sup>5</sup> Die Fische müssen möglichst schonend gefangen werden. Zum Landen der angehakten Fische ist ein Feumer (Kescher) zu verwenden. \*
 
 ###### Art. 6 b. Fang und Handel von Fischnährtieren
 
@@ -114,7 +122,7 @@ beschliesst:
 
 ###### Art. 10 Zahlenmässige Fangbeschränkung
 
-<sup>1</sup> Die Einwohnergemeinde Lungern kann für die verschiedenen Patente und Fischarten eine zahlenmässige Fangbeschränkung festlegen. Fangbeschränkungen sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. \*
+<sup>1</sup> Die Einwohnergemeinde Lungern kann für die verschiedenen Patente, Gästekarten und Fischarten eine zahlenmässige Fangbeschränkung festlegen. Fangbeschränkungen sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. \*
 
 ###### Art. 11 Örtliche und zeitliche Einschränkungen
 
@@ -145,7 +153,7 @@ beschliesst:
 
 <sup>2</sup> Für die Fangstatistik wird eine Kaution erhoben. Die Kaution wird bei fristgerechter Abgabe der Statistik zurückerstattet. Die Rückerstattung verfällt ein halbes Jahr nach Ablauf der Gültigkeit des entsprechenden Patents. \*
 
-<sup>3</sup> Die Fänge von Forellen müssen sofort nach dem Fang mit Kugelschreiber oder Filzstift unabänderlich in die Statistik eingetragen werden. Die Fänge von anderen Fischarten sind spätestensunmittelbar nach Beendigung der Tagesfischerei einzutragen. \*
+<sup>3</sup> Die behändigten Fische müssen sofort nach dem Fang mit Kugelschreiber oder Filzstift unabänderlich in die Statistik eingetragen werden, das heisst, bevor weitergefischt wird und bevor der Fangort verlassen wird. \*
 
 ###### Art. 13a \* Administrativmassnahmen
 
@@ -164,7 +172,8 @@ Geändert durch:
 - Nachtrag vom 13. November 2012, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 22. Januar 2013, in Kraft seit 1. Januar 2013 (OGS 2012, 63)
 - Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 18. Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 23)
 - Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 49),
-- Nachtrag vom 13. Dezember 2016, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 26. Januar 2017, in Kraft seit 1. Januar 2017 (OGS 2016, 83, OGS 2017, 6)
+- Nachtrag vom 13. Dezember 2016, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 26. Januar 2017, in Kraft seit 1. Januar 2017 (OGS 2016, 83, OGS 2017, 6),
+- Nachtrag vom 19. Oktober 2021, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 23. November 2021, in Kraft seit 1. Dezember 2021 (OGS 2021, 35, OGS 2021, 56),
 
 OGS 2010, 39
 
@@ -200,6 +209,12 @@ OGS 2010, 39
 | 13.12.2016 | 01.01.2017 | Art. 13 Abs. 2 | eingefügt | OGS 2016, 83 |
 | 13.12.2016 | 01.01.2017 | Art. 13 Abs. 3 | eingefügt | OGS 2016, 83 |
 | 13.12.2016 | 01.01.2017 | Art. 13a Abs. 1 | geändert | OGS 2016, 83 |
+| 19.10.2021 | 01.12.2021 | Art. 3 Abs. 1 | geändert | OGS 2021, 35 |
+| 19.10.2021 | 01.12.2021 | Art. 4 Abs. 1 | geändert | OGS 2021, 35 |
+| 19.10.2021 | 01.12.2021 | Art. 4a | eingefügt | OGS 2021, 35 |
+| 19.10.2021 | 01.12.2021 | Art. 5 Abs. 5 | geändert | OGS 2021, 35 |
+| 19.10.2021 | 01.12.2021 | Art. 10 Abs. 1 | geändert | OGS 2021, 35 |
+| 19.10.2021 | 01.12.2021 | Art. 13 Abs. 3 | geändert | OGS 2021, 35 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -207,14 +222,18 @@ OGS 2010, 39
 |---|---|---|---|---|
 | Erlass | 22.06.2010 | 01.01.2011 | Erstfassung | OGS 2010, 39 |
 | Art. 2 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
+| Art. 3 Abs. 1 | 19.10.2021 | 01.12.2021 | geändert | OGS 2021, 35 |
 | Art. 3 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Titel 2. | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 | Art. 4 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 4 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
+| Art. 4 Abs. 1 | 19.10.2021 | 01.12.2021 | geändert | OGS 2021, 35 |
 | Art. 4 Abs. 3 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
 | Art. 4 Abs. 4 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 4a | 19.10.2021 | 01.12.2021 | eingefügt | OGS 2021, 35 |
 | Art. 5 Abs. 4 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
 | Art. 5 Abs. 5 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 5 Abs. 5 | 19.10.2021 | 01.12.2021 | geändert | OGS 2021, 35 |
 | Art. 7 Abs. 2 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 | Art. 8 Abs. 1, a. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
 | Art. 8 Abs. 1, b. | 20.05.2014 | 01.07.2014 | geändert | OGS 2014, 23 |
@@ -225,12 +244,14 @@ OGS 2010, 39
 | Art. 8 Abs. 4 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
 | Art. 9 Abs. 1, e. | 13.11.2012 | 01.01.2013 | aufgehoben | OGS 2012, 63 |
 | Art. 10 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 10 Abs. 1 | 19.10.2021 | 01.12.2021 | geändert | OGS 2021, 35 |
 | Art. 11 Abs. 2a | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 23 |
 | Art. 12 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 12 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 13 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 | Art. 13 Abs. 2 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
 | Art. 13 Abs. 3 | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 83 |
+| Art. 13 Abs. 3 | 19.10.2021 | 01.12.2021 | geändert | OGS 2021, 35 |
 | Art. 13a | 13.11.2012 | 01.01.2013 | eingefügt | OGS 2012, 63 |
 | Art. 13a Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | OGS 2016, 83 |
 
