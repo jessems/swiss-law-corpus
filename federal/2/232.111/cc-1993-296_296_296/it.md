@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordinanza del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (OPM)"
 short: "OPM"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20170101/it/xml/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20170101-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20211201/it/xml/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20211201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla protezione dei marchi e delle indicazioni<br>di provenienza**
 
 (OPM)
 
-del 23 dicembre 1992 (Stato 1° gennaio 2017)
+del 23 dicembre 1992 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 35*c*, 38 capoverso 2, 39 capoverso 3, 50 capoversi 1 e 2 e 51 della legge del 28 agosto 1992[^2] sulla protezione dei marchi (LPM); <br>visto l’articolo 13 della legge federale del 24 marzo 1995[^3] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale,[^4]
+visti gli articoli 35*c*, 38 capoverso 2, 39 capoverso 3, 50 capoversi 1 e 2, 50*d* capoverso 2, e 50*e* capoverso 7 della legge del 28 agosto 1992[^2] sulla protezione dei marchi (LPM);<br>visto l’articolo 13 della legge federale del 24 marzo 1995[^3] sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale,[^4]
 
 ordina:
 
@@ -38,7 +38,7 @@ Se fissato in mesi o anni, il termine scade il giorno dell’ultimo mese che cor
 
 ###### Art. 3 Lingua
 
-<sup>1</sup> Le istanze inviate all’IPI devono essere redatte in una lingua ufficiale della Confederazione. È fatto salvo l’articolo 47 capoverso 3.[^7]
+<sup>1</sup> Le istanze inviate all’IPI devono essere redatte in una lingua ufficiale della Confederazione. Sono fatti salvi gli articoli 47 capoverso 3 e 52*p* capoverso 3.[^7]
 
 <sup>2</sup> L’IPI[^8] può chiedere che i documenti probatori che non sono redatti in una lingua ufficiale siano tradotti e che sia attestata l’esattezza della traduzione; è fatto salvo l’articolo 14 capoverso 3. Se, nonostante l’ingiunzione, la traduzione o l’attes-tazione non è presentata, il documento non è preso in considerazione.
 
@@ -48,13 +48,19 @@ Se fissato in mesi o anni, il termine scade il giorno dell’ultimo mese che cor
 
 <sup>2</sup> Fintanto che l’una o l’altra di queste condizioni non sarà stata adempiuta, l’IPI designa una persona quale destinataria delle comunicazioni ai sensi del capoverso 1. Se una delle altre persone si oppone, l’IPI invita tutti gli interessati ad agire conformemente al capoverso 1.
 
-###### Art. 5[^10] Procura
+<sup>3</sup> I capoversi 1 e 2 si applicano parimenti alle domande di registrazione internazionale ai sensi degli articoli 50*d* e 50*e* LPM.[^10]
+
+###### Art. 4a[^11] Sostituzione di parte
+
+Se il titolo di protezione litigioso è trasferito nel corso della procedura, le regole previste nell’articolo 83 del Codice di procedura civile[^12] si applicano per analogia.
+
+###### Art. 5[^13] Procura
 
 <sup>1</sup> Se un depositante o un titolare di marchio si fa rappresentare davanti all’IPI, quest’ultimo può esigere una procura scritta.
 
 <sup>2</sup> È iscritta quale rappresentante nel registro di cui all’articolo 40 la persona autorizzata dal depositante o dal titolare del marchio a presentare a suo nome tutte le dichiarazioni destinate all’IPI e a ricevere tutte le comunicazioni dell’IPI previste dalla LPM o dalla presente ordinanza. Se nessuna limitazione della procura è esplicitamente comunicata all’IPI, la procura è considerata di portata generale.
 
-###### Art. 6[^11] Firma
+###### Art. 6[^14] Firma
 
 <sup>1</sup> Le domande e la documentazione devono essere firmate.
 
@@ -62,21 +68,21 @@ Se fissato in mesi o anni, il termine scade il giorno dell’ultimo mese che cor
 
 <sup>3</sup> La firma sulla domanda di registrazione non è necessaria. L’IPI può designare altri documenti per i quali non è necessaria la firma.
 
-###### Art. 6a[^12] Prove
+###### Art. 6a[^15] Prove
 
 <sup>1</sup> Qualora possa ragionevolmente dubitare della veridicità di un documento, l’IPI può richiedere che vengano presentate delle prove.
 
 <sup>2</sup> Esso comunica i motivi dei dubbi, dà l’opportunità di prendere posizione e stabilisce un termine per la presentazione delle prove.
 
-###### Art. 7[^13] Tasse
+###### Art. 7[^16] Tasse
 
-Alle tasse esigibili giusta la LPM o la presente ordinanza si applica l’ordinanza dell’IPI del 14 giugno 2016[^14] sulle tasse.
+Alle tasse esigibili giusta la LPM o la presente ordinanza si applica l’ordinanza dell’IPI del 14 giugno 2016[^17] sulle tasse.
 
-###### Art. 7a[^15] Comunicazione elettronica
+###### Art. 7a[^18] Comunicazione elettronica
 
 <sup>1</sup> L’IPI può autorizzare la comunicazione elettronica.
 
-<sup>2</sup> Determina le modalità tecniche e le pubblica in modo adeguato.[^16]
+<sup>2</sup> Determina le modalità tecniche e le pubblica in modo adeguato.[^19]
 
 # Capitolo 2: Registrazione dei marchi
 
@@ -84,11 +90,11 @@ Alle tasse esigibili giusta la LPM o la presente ordinanza si applica l’ordina
 
 ###### Art. 8 Deposito
 
-<sup>1</sup> Per il deposito deve essere utilizzato il modulo ufficiale, un modulo privato autorizzato dall’IPI oppure un modulo conforme al regolamento d’esecuzione relativo al Trattato di Singapore del 27 marzo 2006[^17] sul diritto dei marchi.[^18]
+<sup>1</sup> Per il deposito deve essere utilizzato un modulo autorizzato dall’IPI oppure un modulo conforme al regolamento d’esecuzione relativo al Trattato di Singapore del 27 marzo 2006[^20] sul diritto dei marchi.[^21]
 
-<sup>2</sup> Se un deposito formalmente valido comprende tutte le indicazioni richieste, l’IPI può rinunciare a esigere che sia presentato il modulo.[^19]
+<sup>2</sup> Se un deposito formalmente valido comprende tutte le indicazioni richieste, l’IPI può rinunciare a esigere che sia presentato il modulo.[^22]
 
-###### Art. 8a[^20] Trasformazione di una registrazione internazionale in domanda di registrazione
+###### Art. 8a[^23] Trasformazione di una registrazione internazionale in domanda di registrazione
 
 Una domanda di registrazione ai sensi dell’articolo 46*a*LPM riceve, quale data di deposito, la data di registrazione della corrispondente registrazione internazionale o quella dell’estensione della protezione alla Svizzera.
 
@@ -100,45 +106,45 @@ La domanda di registrazione contiene:
 
 - a. la richiesta di registrazione del marchio;
 - b. il cognome e il nome o la ragione commerciale nonché l’indirizzo del depositante;
-- c.[^21] …
-- d.[^22] …
+- c.[^24] …
+- d.[^25] …
 
 <sup>2</sup>
 
 Se del caso, essa deve essere completata con:
 
-- a.[^23] il recapito in Svizzera del depositante;
-- a<sup>bis</sup>.[^24] in caso di pluralità di depositanti: le coordinate del destinatario delle comunicazioni di cui all’articolo 4 capoverso 1 ed eventualmente il suo recapito;
-- a<sup>ter</sup>.[^25] il nome e l’indirizzo del rappresentante ed eventualmente il suo recapito in Svizzera;
+- a.[^26] il recapito in Svizzera del depositante;
+- a<sup>bis</sup>.[^27] in caso di pluralità di depositanti: le coordinate del destinatario delle comunicazioni di cui all’articolo 4 capoverso 1 ed eventualmente il suo recapito;
+- a<sup>ter</sup>.[^28] il nome e l’indirizzo del rappresentante ed eventualmente il suo recapito in Svizzera;
 - b. la dichiarazione di priorità (art. 12–14);
 - c. l’indicazione che si tratta di un marchio di garanzia o di un marchio collettivo;
-- c<sup>bis</sup>.[^26] l’indicazione che si tratta di un marchio geografico;
-- d.[^27] una prova di cancellazione della registrazione internazionale e dell’estensione della protezione alla Svizzera. Se è rivendicata la priorità della registrazione internazionale cancellata, non è più necessario un altro documento di priorità.
+- c<sup>bis</sup>.[^29] l’indicazione che si tratta di un marchio geografico;
+- d.[^30] una prova di cancellazione della registrazione internazionale e dell’estensione della protezione alla Svizzera. Se è rivendicata la priorità della registrazione internazionale cancellata, non è più necessario un altro documento di priorità.
 
-###### Art. 10[^28] Riproduzione del marchio
+###### Art. 10[^31] Riproduzione del marchio
 
-<sup>1</sup> Il marchio deve poter essere rappresentato graficamente. L’IPI[^29] può autorizzare altre modalità di rappresentazione per tipi di marchi particolari.[^30]
+<sup>1</sup> Il marchio deve poter essere rappresentato graficamente. L’IPI[^32] può autorizzare altre modalità di rappresentazione per tipi di marchi particolari.[^33]
 
 <sup>2</sup> Se è rivendicata una rappresentazione a colori del marchio, occorre indicare il colore o la combinazione di colori. L’IPI può inoltre esigere che siano presentate riproduzioni in colore del marchio.
 
 <sup>3</sup> Nel caso di un particolare tipo di marchio, per esempio un marchio tridimensionale, tale particolarità deve essere menzionata nella domanda di registrazione.
 
-###### Art. 11[^31] Lista dei prodotti e servizi
+###### Art. 11[^34] Lista dei prodotti e servizi
 
-I prodotti e i servizi per i quali è richiesta la protezione del marchio devono essere designati con precisione e provvisti del numero della classe conformemente all’Accordo di Nizza del 15 giugno 1957[^32] sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi (Accordo di Nizza).
+I prodotti e i servizi per i quali è richiesta la protezione del marchio devono essere designati con precisione e provvisti del numero della classe conformemente all’Accordo di Nizza del 15 giugno 1957[^35] sulla classificazione internazionale dei prodotti e dei servizi ai fini della registrazione dei marchi (Accordo di Nizza).
 
 ###### Art. 12 Priorità in virtù della Convenzione di Parigi
 
 <sup>1</sup>
 
-La dichiarazione di priorità in virtù della Convenzione di Parigi del 20 marzo 1883[^33] per la protezione della proprietà industriale comprende le seguenti indicazioni:
+La dichiarazione di priorità in virtù della Convenzione di Parigi del 20 marzo 1883[^36] per la protezione della proprietà industriale comprende le seguenti indicazioni:
 
 - a. la data del primo deposito;
 - b. il Paese nel quale o per il quale tale deposito è stato effettuato.
 
 <sup>2</sup> Il documento di priorità, rilasciato dalle competenti autorità, attesta il primo deposito e indica il numero di deposito o il numero di registrazione del marchio.
 
-<sup>3</sup> …[^34]
+<sup>3</sup> …[^37]
 
 ###### Art. 13 Priorità risultante da un’esposizione
 
@@ -153,13 +159,13 @@ La dichiarazione di priorità risultante da un’esposizione comprende:
 
 ###### Art. 14 Disposizioni comuni alla dichiarazione di priorità e al documento di priorità
 
-<sup>1</sup> La dichiarazione di priorità deve essere presentata entro 30 giorni dal deposito del marchio. Se l’IPI richiede un documento di priorità, il depositante deve inoltrarlo entro sei mesi dalla data del deposito. Se il depositante non presenta i documenti necessari il diritto di priorità si estingue.[^35]
+<sup>1</sup> La dichiarazione di priorità deve essere presentata entro 30 giorni dal deposito del marchio. Se l’IPI richiede un documento di priorità, il depositante deve inoltrarlo entro sei mesi dalla data del deposito. Se il depositante non presenta i documenti necessari il diritto di priorità si estingue.[^38]
 
 <sup>2</sup> La dichiarazione di priorità può riferirsi a diversi primi depositi.
 
 <sup>3</sup> I documenti di priorità possono parimenti essere presentati in lingua inglese.
 
-###### Art. 14a[^36] Data di presentazione degli invii postali
+###### Art. 14a[^39] Data di presentazione degli invii postali
 
 Per gli invii postali, è considerata data della presentazione il giorno in cui l’invio è stato consegnato alla Posta Svizzera all’indirizzo dell’IPI*.*
 
@@ -173,7 +179,7 @@ Se il deposito non soddisfa le condizioni previste nell’articolo 28 capoverso 
 
 <sup>2</sup> Se il difetto non è eliminato entro il termine stabilito dall’IPI, la domanda di registrazione è respinta interamente o parzialmente. L’IPI può eccezionalmente impartire termini supplementari.
 
-###### Art. 17[^37] Esame materiale
+###### Art. 17[^40] Esame materiale
 
 <sup>1</sup> Se esiste un motivo di rifiuto giusta l’articolo 30 capoverso 2 lettere c–e LPM, l’IPI fissa al depositante un termine per eliminare il difetto.
 
@@ -181,11 +187,11 @@ Se il deposito non soddisfa le condizioni previste nell’articolo 28 capoverso 
 
 <sup>3</sup> Se un difetto non è eliminato entro il termine stabilito, la domanda di registrazione è respinta interamente o parzialmente. L’IPI può eccezionalmente impartire termini supplementari.
 
-###### Art. 17a[^38] Proseguimento della procedura in caso d’inosservanza dei termini
+###### Art. 17a[^41] Proseguimento della procedura in caso d’inosservanza dei termini
 
-Per il proseguimento della procedura di una domanda respinta per inosservanza dei termini (art. 41 LPM) deve essere pagata una tassa[^39] per il proseguimento della procedura.
+Per il proseguimento della procedura di una domanda respinta per inosservanza dei termini (art. 41 LPM) deve essere pagata una tassa[^42] per il proseguimento della procedura.
 
-###### Art. 18[^40] Tassa di deposito e soprattassa per ogni classe supplementare
+###### Art. 18[^43] Tassa di deposito e soprattassa per ogni classe supplementare
 
 <sup>1</sup> Il depositante deve pagare la tassa di deposito entro il termine fissato dall’IPI.
 
@@ -193,17 +199,17 @@ Per il proseguimento della procedura di una domanda respinta per inosservanza de
 
 <sup>3</sup> Il depositante deve pagare la soprattassa per ogni classe supplementare entro il termine fissato dall’IPI.
 
-###### Art. 18a[^41] Procedura d’esame accelerata
+###### Art. 18a[^44] Procedura d’esame accelerata
 
 <sup>1</sup> Il depositante può chiedere che l’esame sia attuato secondo una procedura accelerata.
 
-<sup>2</sup> La richiesta è considerata presentata soltanto se, oltre alla tassa di deposito, è stato pagata la tassa per la procedura d’esame accelerata.[^42]
+<sup>2</sup> La richiesta è considerata presentata soltanto se, oltre alla tassa di deposito, è stato pagata la tassa per la procedura d’esame accelerata.[^45]
 
 ###### Art. 19 Registrazione e pubblicazione
 
 <sup>1</sup> Se non vi sono motivi di rifiuto, l’IPI registra il marchio e pubblica la registrazione.
 
-<sup>2</sup> L’IPI conferma la registrazione al titolare del marchio. La conferma contiene le indicazioni iscritte nel registro.[^43]
+<sup>2</sup> L’IPI conferma la registrazione al titolare del marchio. La conferma contiene le indicazioni iscritte nel registro.[^46]
 
 ## Sezione 2: Procedura di opposizione
 
@@ -211,13 +217,13 @@ Per il proseguimento della procedura di una domanda respinta per inosservanza de
 
 L’opposizione deve essere presentata in due esemplari e contenere:
 
-- a.[^44] il cognome e il nome o la ragione commerciale, l’indirizzo dell’opponente ed eventualmente il suo recapito in Svizzera;
+- a.[^47] il cognome e il nome o la ragione commerciale, l’indirizzo dell’opponente ed eventualmente il suo recapito in Svizzera;
 - b. il numero della registrazione o il numero del deposito sul quale si basa l’opposizione;
 - c. il numero della registrazione impugnata nonché il nome o la ragione commerciale del titolare del marchio;
 - d. una dichiarazione che precisi in che misura è fatta opposizione alla registrazione;
 - e. una breve motivazione dell’opposizione.
 
-###### Art. 21[^45] Recapito in Svizzera
+###### Art. 21[^48] Recapito in Svizzera
 
 <sup>1</sup> Se l’opponente deve designare un recapito in Svizzera giusta l’articolo 42 LPM e non l’ha indicato al momento dell’inoltro dell’opposizione, l’IPI gli fissa un termine supplementare. Gli assegna questo termine con la comminatoria che, decorrendo infruttuoso, l’IPI non entrerà nel merito del ricorso.
 
@@ -229,11 +235,11 @@ L’opposizione deve essere presentata in due esemplari e contenere:
 
 <sup>2</sup> Il resistente deve inoltrare la propria risposta in due esemplari.
 
-<sup>3</sup> Nella prima risposta, il resistente deve eventualmente far valere il mancato uso del marchio dell’opponente giusta l’articolo 12 capoverso 1 LPM.
+<sup>3</sup> Nella sua prima risposta, purché sia trascorso un periodo ininterrotto di cinque anni dal termine di opposizione, o in caso di opposizione, dalla fine della procedura di opposizione, il resistente deve eventualmente far valere il mancato uso del marchio da parte dell’opponente secondo l’articolo 12 capoverso 1 LPM.[^49]
 
 <sup>4</sup> L’IPI può effettuare ulteriori scambi di allegati.
 
-###### Art. 23 Diverse opposizioni, sospensione della procedura[^46]
+###### Art. 23 Diverse opposizioni, sospensione della procedura[^50]
 
 <sup>1</sup> Se diverse opposizioni sono inoltrate contro la stessa registrazione, l’IPI ne informa tutti gli opponenti. Esso può riunire le opposizioni in un unico procedimento.
 
@@ -241,15 +247,15 @@ L’opposizione deve essere presentata in due esemplari e contenere:
 
 <sup>3</sup> Se l’opposizione si fonda su un deposito di marchio, l’IPI può sospendere la procedura d’opposizione finché il marchio è registrato.
 
-<sup>4</sup> L’IPI può sospendere la procedura d’opposizione se la decisione in merito dipende dall’esito di una procedura di cancellazione per mancato uso, di una procedura civile o di un’altra procedura.[^47]
+<sup>4</sup> L’IPI può sospendere la procedura d’opposizione se la decisione in merito dipende dall’esito di una procedura di cancellazione per mancato uso, di una procedura civile o di un’altra procedura.[^51]
 
-###### Art. 24[^48] Restituzione della tassa di opposizione
+###### Art. 24[^52] Restituzione della tassa di opposizione
 
 <sup>1</sup> Se un’opposizione non è presentata entro i termini o la tassa di opposizione non è pagata tempestivamente, l’opposizione è considerata non presentata. Non sono riscosse spese e la tassa di opposizione già pagata è restituita.
 
 <sup>2</sup> Se una causa diviene priva d’oggetto o è risolta per mezzo di una transazione giudiziale o con il versamento di un’indennità, la metà della tassa d’opposizione è restituita.
 
-## Sezione 2a:[^49] Procedura di cancellazione di una registrazione per mancato uso del marchio
+## Sezione 2a:[^53] Procedura di cancellazione di una registrazione per mancato uso del marchio
 
 ###### Art. 24a Forma e contenuto della domanda
 
@@ -287,27 +293,27 @@ La domanda di cancellazione di una registrazione per mancato uso del marchio dev
 
 <sup>1</sup> Se la domanda di cancellazione non è presentata entro i termini di cui all’articolo 35*a* capoverso 2 LPM e dell’articolo 50*a* della presente ordinanza o la tassa di cancellazione non è pagata tempestivamente, la domanda è considerata non presentata. Non sono riscosse spese e la tassa di cancellazione già pagata è restituita.
 
-<sup>2</sup> Se una causa diviene priva d’oggetto o è risolta per mezzo di una transazione o con il versamento di un’indennità, la metà della tassa della procedura di cancellazione è restituita. Se sono soddisfatte le condizioni di cui all’articolo 33*b* della legge federale del 20 dicembre 1968[^50] sulla procedura amministrativa, la tassa è restituita integralmente.
+<sup>2</sup> Se una causa diviene priva d’oggetto o è risolta per mezzo di una transazione o con il versamento di un’indennità, la metà della tassa della procedura di cancellazione è restituita. Se sono soddisfatte le condizioni di cui all’articolo 33*b* della legge federale del 20 dicembre 1968[^54] sulla procedura amministrativa (PA), la tassa è restituita integralmente.[^55]
 
 ## Sezione 3: Proroga della registrazione
 
-###### Art. 25[^51] Comunicazione della scadenza della registrazione
+###### Art. 25[^56] Comunicazione della scadenza della registrazione
 
 Prima della scadenza della durata di validità della registrazione, l’IPI può ricordare al titolare iscritto nel registro, o al suo rappresentante, la data della scadenza e la possibilità di una proroga. L’IPI può inviare tali comunicazioni anche all’estero.
 
-###### Art. 26 Procedura[^52]
+###### Art. 26 Procedura[^57]
 
-<sup>1</sup> La domanda di proroga della registrazione del marchio può essere presentata al piú presto dodici mesi prima della scadenza della durata di validità.[^53]
+<sup>1</sup> La domanda di proroga della registrazione del marchio può essere presentata al piú presto dodici mesi prima della scadenza della durata di validità.[^58]
 
 <sup>2</sup> La proroga diventa effettiva allo scadere del periodo di protezione precedente.
 
-<sup>3</sup> L’IPI conferma la proroga della registrazione al titolare del marchio.[^54]
+<sup>3</sup> L’IPI conferma la proroga della registrazione al titolare del marchio.[^59]
 
-<sup>4</sup> La tassa di proroga deve essere pagata entro i termini di cui all’articolo 10 capoverso 3 LPM.[^55]
+<sup>4</sup> La tassa di proroga deve essere pagata entro i termini di cui all’articolo 10 capoverso 3 LPM.[^60]
 
-<sup>5</sup> Se il pagamento della tassa di proroga avviene dopo la scadenza della registrazione, deve essere pagata una soprattassa.[^56]
+<sup>5</sup> Se il pagamento della tassa di proroga avviene dopo la scadenza della registrazione, deve essere pagata una soprattassa.[^61]
 
-###### Art. 27[^57] Restituzione della tassa di proroga
+###### Art. 27[^62] Restituzione della tassa di proroga
 
 Se è stata presentata una domanda di proroga, ma la registrazione non è prorogata, la tassa di proroga è restituita.
 
@@ -320,10 +326,10 @@ Se è stata presentata una domanda di proroga, ma la registrazione non è prorog
 La domanda di registrazione del trasferimento deve essere presentata dal precedente titolare o dall’acquirente e comprende:
 
 - a. una dichiarazione esplicita del precedente titolare o un altro documento appropriato attestante che il marchio è stato trasmesso all’acquirente;
-- b.[^58] il cognome e il nome o la ragione commerciale, l’indirizzo dell’acquirente ed eventualmente il suo recapito in Svizzera;
+- b.[^63] il cognome e il nome o la ragione commerciale, l’indirizzo dell’acquirente ed eventualmente il suo recapito in Svizzera;
 - c. in caso di trasferimento parziale, l’indicazione dei prodotti o dei servizi per i quali il marchio è stato trasmesso.
 
-<sup>2</sup> …[^59]
+<sup>2</sup> …[^64]
 
 ###### Art. 29 Licenza
 
@@ -338,7 +344,7 @@ La domanda di registrazione di una licenza deve essere presentata dal titolare d
 
 <sup>2</sup> Il capoverso 1 si applica parimenti alla registrazione di sottolicenze. Inoltre, deve essere provato il diritto del licenziatario di rilasciare sottolicenze.
 
-<sup>3</sup> Fintanto che è iscritta nel registro una licenza esclusiva, nessun’altra licenza incompatibile con quest’ultima vi è iscritta per il medesimo marchio.[^60]
+<sup>3</sup> Fintanto che è iscritta nel registro una licenza esclusiva, nessun’altra licenza incompatibile con quest’ultima vi è iscritta per il medesimo marchio.[^65]
 
 ###### Art. 30 Altre modificazioni della registrazione
 
@@ -358,11 +364,11 @@ Su domanda del titolare del marchio, l’IPI cancella il diritto registrato a fa
 
 <sup>2</sup> Se l’errore è imputabile all’IPI, la rettifica avviene d’ufficio.
 
-###### Art. 33 e 34[^61]
+###### Art. 33 e 34[^66]
 
 ## Sezione 5: Cancellazione della registrazione
 
-###### Art. 35[^62]
+###### Art. 35[^67]
 
 La cancellazione completa o parziale della registrazione di un marchio è esente da tasse. Non è esente da tasse la cancellazione per mancato uso di un marchio.
 
@@ -378,13 +384,13 @@ Per ogni domanda di registrazione e per ogni registrazione di marchi l’IPI tie
 
 - a. lo svolgimento della procedura di registrazione, di un’eventuale procedura d’opposizione e di un’eventuale procedura di cancellazione per mancato uso;
 - b. la proroga e la cancellazione della registrazione, un’eventuale registrazione internazionale, le modificazioni del diritto al marchio;
-- c. qualsiasi altra modificazione della registrazione.[^63]
+- c. qualsiasi altra modificazione della registrazione.[^68]
 
-<sup>2</sup> Il regolamento di un marchio di garanzia, di un marchio collettivo o di un marchio geografico fa parimenti parte del fascicolo.[^64]
+<sup>2</sup> Il regolamento di un marchio di garanzia, di un marchio collettivo o di un marchio geografico fa parimenti parte del fascicolo.[^69]
 
-<sup>3</sup> Su domanda, i documenti di prova che contengono segreti di fabbricazione o d’affari sono conservati separatamente. Questo fatto è menzionato nel fascicolo.[^65]
+<sup>3</sup> Su domanda, i documenti di prova che contengono segreti di fabbricazione o d’affari sono conservati separatamente. Questo fatto è menzionato nel fascicolo.[^70]
 
-<sup>4</sup> …[^66]
+<sup>4</sup> …[^71]
 
 ###### Art. 37 Consultazione degli atti
 
@@ -402,26 +408,26 @@ Prima della registrazione del marchio, sono autorizzati a consultare il fascicol
 
 <sup>4</sup> Se è richiesta la consultazione di documenti di prova conservati separatamente (art. 36 cpv. 3), l’IPI decide dopo aver sentito il depositario o il titolare del marchio.
 
-<sup>5</sup> Su domanda, la consultazione è autorizzata mediante la consegna di copie.[^67]
+<sup>5</sup> Su domanda, la consultazione è autorizzata mediante la consegna di copie.[^72]
 
 ###### Art. 38 Informazioni su domande di registrazione
 
-<sup>1</sup> L’IPI dà informazioni a terzi sulle domande di registrazione, comprese le domande ritirate o respinte.[^68]
+<sup>1</sup> L’IPI dà informazioni a terzi sulle domande di registrazione, comprese le domande ritirate o respinte.[^73]
 
 <sup>2</sup>
 
 Le informazioni sono limitate a:
 
 - a. le indicazioni pubblicate in caso di registrazione del marchio;
-- b. le indicazioni sui motivi del rifiuto di una domanda.[^69]
+- b. le indicazioni sui motivi del rifiuto di una domanda.[^74]
 
 ###### Art. 39 Conservazione degli atti
 
 <sup>1</sup> Per i documenti relativi a registrazioni totalmente cancellate, l’IPI conserva l’originale o la copia per cinque anni dalla cancellazione.
 
-<sup>2</sup> Per i documenti relativi a domande ritirate o respinte nonché a registrazioni totalmente revocate (art. 33 LPM), esso conserva l’originale o la copia per cinque anni dal ritiro, dal rigetto o dalla revoca.[^70]
+<sup>2</sup> Per i documenti relativi a domande ritirate o respinte nonché a registrazioni totalmente revocate (art. 33 LPM), esso conserva l’originale o la copia per cinque anni dal ritiro, dal rigetto o dalla revoca.[^75]
 
-<sup>3</sup> …[^71]
+<sup>3</sup> …[^76]
 
 ## Sezione 2: Registro dei marchi
 
@@ -436,23 +442,23 @@ La registrazione del marchio comprende:
 - c. il cognome e il nome o la ragione commerciale nonché l’indirizzo del titolare;
 - d. il nome e l’indirizzo dell’eventuale rappresentante;
 - e. la riproduzione del marchio;
-- f.[^72] i prodotti e i servizi per i quali il marchio è rivendicato, con l’indicazione delle classi secondo l’Accordo di Nizza;
+- f.[^77] i prodotti e i servizi per i quali il marchio è rivendicato, con l’indicazione delle classi secondo l’Accordo di Nizza;
 - g. la data di pubblicazione della registrazione.
-- h.[^73] i dati riguardanti la sostituzione di una registrazione nazionale precedente con una registrazione internazionale;
-- i.[^74] la data della registrazione;
-- k.[^75] il numero della domanda di registrazione.
+- h.[^78] i dati riguardanti la sostituzione di una registrazione nazionale precedente con una registrazione internazionale;
+- i.[^79] la data della registrazione;
+- k.[^80] il numero della domanda di registrazione.
 
 <sup>2</sup>
 
-La registrazione è eventualmente completata con:[^76]
+La registrazione è eventualmente completata con:[^81]
 
 - a. l’indicazione del colore o della combinazione di colori rivendicati;
-- b.[^77] la menzione «marchio tridimensionale» o con un’altra indicazione specificante il tipo particolare del marchio;
+- b.[^82] la menzione «marchio tridimensionale» o con un’altra indicazione specificante il tipo particolare del marchio;
 - c. l’indicazione «marchio imposto»;
 - d. l’indicazione che si tratta di un marchio di garanzia o di un marchio collettivo;
-- d<sup>bis</sup>.[^78] l’indicazione che si tratta di un marchio geografico;
+- d<sup>bis</sup>.[^83] l’indicazione che si tratta di un marchio geografico;
 - e. indicazioni relative alla rivendicazione di priorità giusta gli articoli 7 e 8 LPM;
-- f.[^79] …
+- f.[^84] …
 
 <sup>3</sup>
 
@@ -462,7 +468,7 @@ Sono inoltre iscritti nel registro con la data di pubblicazione:
 - b. la revoca totale o parziale della registrazione;
 - c. la cancellazione totale o parziale della registrazione e l’indicazione del motivo della cancellazione;
 - d. il trasferimento totale o parziale del marchio;
-- e.[^80] il rilascio di una licenza, eventualmente con l’indicazione che si tratta di una licenza esclusiva o di una licenza parziale;
+- e.[^85] il rilascio di una licenza, eventualmente con l’indicazione che si tratta di una licenza esclusiva o di una licenza parziale;
 - f. l’usufrutto e il diritto di pegno che gravano sul marchio;
 - g. le limitazioni della facoltà di disporre ordinate da tribunali e da autorità d’esecuzione;
 - h. le modificazioni delle indicazioni registrate;
@@ -470,15 +476,15 @@ Sono inoltre iscritti nel registro con la data di pubblicazione:
 
 <sup>4</sup> L’IPI può registrare altre indicazioni di pubblico interesse.
 
-###### Art. 40a[^81]
+###### Art. 40a[^86]
 
-###### Art. 41[^82] Consultazione del registro; estratti
+###### Art. 41[^87] Consultazione del registro; estratti
 
 <sup>1</sup> Chiunque può consultare il registro dei marchi.
 
-<sup>2</sup> L’IPI allestisce estratti del registro.[^83]
+<sup>2</sup> L’IPI allestisce estratti del registro.[^88]
 
-###### Art. 41a[^84] Documento di priorità relativo alla prima registrazione in Svizzera
+###### Art. 41a[^89] Documento di priorità relativo alla prima registrazione in Svizzera
 
 Su domanda, l’IPI rilascia un documento di priorità relativo a una prima registrazione in Svizzera.
 
@@ -492,17 +498,17 @@ L’IPI pubblica:
 - b. le modificazioni iscritte secondo l’articolo 40 capoverso 3;
 - c. le indicazioni secondo l’articolo 40 capoverso 4, se la loro pubblicazione sembra utile.
 
-###### Art. 43[^85] Organo di pubblicazione
+###### Art. 43[^90] Organo di pubblicazione
 
 <sup>1</sup> L’IPI designa l’organo di pubblicazione.
 
 <sup>2</sup> Su domanda e previo rimborso delle spese, l’IPI esegue copie su carta dei dati pubblicati esclusivamente in forma elettronica.
 
-###### Art. 44[^86]
+###### Art. 44[^91]
 
 # Capitolo 5: …
 
-###### Art. 45 e 46[^87]
+###### Art. 45 e 46[^92]
 
 # Capitolo 6: Registrazione internazionale dei marchi
 
@@ -510,19 +516,19 @@ L’IPI pubblica:
 
 ###### Art. 47 Deposito della domanda
 
-<sup>1</sup> La domanda di registrazione internazionale di un marchio o di una domanda di registrazione deve essere inoltrata all’IPI se la Svizzera è il Paese d’origine ai sensi dell’articolo 1 capoverso 3 dell’Accordo di Madrid del 14 luglio 1967[^88] per la registrazione internazionale dei marchi (Accordo di Madrid) o ai sensi dell’articolo 2 capoverso 1 del Protocollo del 27 giugno 1989[^89] all’Accordo di Madrid per la registrazione internazionale dei marchi (Protocollo di Madrid).[^90]
+<sup>1</sup> La domanda di registrazione internazionale di un marchio o di una domanda di registrazione deve essere inoltrata all’IPI se la Svizzera è il Paese d’origine ai sensi dell’articolo 1 capoverso 3 dell’Accordo di Madrid del 14 luglio 1967[^93] per la registrazione internazionale dei marchi (Accordo di Madrid) o ai sensi dell’articolo 2 capoverso 1 del Protocollo del 27 giugno 1989[^94] all’Accordo di Madrid per la registrazione internazionale dei marchi (Protocollo di Madrid).[^95]
 
-<sup>2</sup> La domanda deve essere presentata sul formulario officiale o su un formulario autorizzato dall’IPI.
+<sup>2</sup> La domanda deve essere presentata sul modulo dell’Ufficio internazionale dell’Organizzazione Mondiale della Proprietà Intellettuale (OMPI) o su un modulo autorizzato dall’IPI.[^96]
 
-<sup>2bis</sup> Se una domanda formalmente valida comprende tutte le indicazioni richieste, l’IPI può rinunciare a esigere che sia presentato il formulario.[^91]
+<sup>2bis</sup> Se una domanda formalmente valida comprende tutte le indicazioni richieste, l’IPI può rinunciare a esigere che sia presentato il modulo.[^97]
 
-<sup>3</sup> L’IPI stabilisce la lingua in cui si devono indicare i prodotti e i servizi ai quali sono destinati il marchio o la domanda di registrazione.[^92]
+<sup>3</sup> L’IPI stabilisce la lingua in cui si devono indicare i prodotti e i servizi ai quali sono destinati il marchio o la domanda di registrazione.[^98]
 
-<sup>4</sup> La tassa nazionale (art. 45 cpv. 2 LPM) deve essere pagata dopo l’ingiunzione dell’IPI.[^93]
+<sup>4</sup> La tassa nazionale (art. 45 cpv. 2 LPM) deve essere pagata dopo l’ingiunzione dell’IPI.[^99]
 
 ###### Art. 48 Esame da parte dell’IPI
 
-<sup>1</sup> Se una domanda inoltrata all’IPI non soddisfa le esigenze formali previste dalla LPM o dalla presente ordinanza o dal regolamento d’esecuzione del 18 gennaio 1996[^94] dell’Accordo di Madrid e del Protocollo di Madrid, o se le tasse prescritte non sono stati pagate, l’IPI impartisce al richiedente un termine per eliminare il difetto.[^95]
+<sup>1</sup> Se una domanda inoltrata all’IPI non soddisfa le esigenze formali previste dalla LPM o dalla presente ordinanza o dal regolamento d’esecuzione del 18 gennaio 1996[^100] dell’Accordo di Madrid e del Protocollo di Madrid, o se le tasse prescritte non sono stati pagate, l’IPI impartisce al richiedente un termine per eliminare il difetto.[^101]
 
 <sup>2</sup> Se il difetto non è eliminato entro il termine stabilito, la domanda è respinta. L’IPI può eccezionalmente impartire termini supplementari.
 
@@ -530,19 +536,19 @@ L’IPI pubblica:
 
 <sup>1</sup> L’IPI tiene un fascicolo per ogni marchio iscritto nel registro internazionale e di cui la Svizzera è il Paese d’origine.
 
-<sup>2</sup> …[^96]
+<sup>2</sup> …[^102]
 
 ## Sezione 2: Effetto della registrazione internazionale in Svizzera
 
 ###### Art. 50 Procedura d’opposizione
 
-<sup>1</sup> Nell’ambito di un’opposizione contro una registrazione internazionale, il termine previsto nell’articolo 31 capoverso 2 LPM comincia a decorrere dal primo giorno del mese seguente quello in cui l’ufficio internazionale ha pubblicato il marchio nel proprio organo di pubblicazione.
+<sup>1</sup> Nell’ambito di un’opposizione contro una registrazione internazionale, il termine previsto nell’articolo 31 capoverso 2 LPM comincia a decorrere dal primo giorno del mese seguente quello in cui l’Ufficio internazionale dell’OMPI ha pubblicato il marchio nel proprio organo di pubblicazione.[^103]
 
 <sup>2</sup> L’IPI tiene un fascicolo che raccoglie lo svolgimento della procedura di opposizione.
 
-<sup>3</sup> …[^97]
+<sup>3</sup> …[^104]
 
-###### Art. 50a[^98] Procedura di cancellazione di una registrazione internazionale per mancato uso
+###### Art. 50a[^105] Procedura di cancellazione di una registrazione internazionale per mancato uso
 
 La domanda di cancellazione di una registrazione internazionale per mancato uso può essere presentata al più presto:
 
@@ -553,9 +559,9 @@ La domanda di cancellazione di una registrazione internazionale per mancato uso 
 
 <sup>1</sup> Se l’opposizione si fonda su una registrazione internazionale oggetto di un rifiuto di protezione provvisorio da parte dell’IPI, quest’ultimo può sospendere la procedura di opposizione fintanto che sia stato definitivamente deciso in merito al rifiuto di protezione.
 
-<sup>2</sup> Se la registrazione internazionale decade ed è possibile, ai sensi dell’articolo 46*a*LPM, trasformarla in domanda di registrazione, l’IPI può sospendere la decisione in merito all’opposizione fino alla trasformazione.[^99]
+<sup>2</sup> Se la registrazione internazionale decade ed è possibile, ai sensi dell’articolo 46*a*LPM, trasformarla in domanda di registrazione, l’IPI può sospendere la decisione in merito all’opposizione fino alla trasformazione.[^106]
 
-###### Art. 52[^100] Rifiuto di protezione e invalidazione
+###### Art. 52[^107] Rifiuto di protezione e invalidazione
 
 <sup>1</sup>
 
@@ -566,7 +572,7 @@ Le seguenti regole si applicano ai marchi iscritti nel registro internazionale:
 
 <sup>2</sup> L’IPI non pubblica il rifiuto di protezione né l’invalidazione.
 
-# Capitolo 6a:[^101] Indicazioni di provenienza
+# Capitolo 6a:[^108] Indicazioni di provenienza
 
 ## Sezione 1: Disposizioni comuni
 
@@ -579,7 +585,7 @@ Il presente capitolo regola l’uso delle indicazioni di provenienza:
 - a. per i prodotti ai sensi dell’articolo 48*c* LPM;
 - b. per i servizi ai sensi dell’articolo 49 LPM.
 
-<sup>2</sup> Per le derrate alimentari valgono l’ordinanza del 2 settembre 2015[^102] sull’utilizzo delle indicazioni di provenienza svizzere per le derrate alimentari e gli articoli 52*c* e 52*d* della presente ordinanza.
+<sup>2</sup> Per le derrate alimentari valgono l’ordinanza del 2 settembre 2015[^109] sull’utilizzo delle indicazioni di provenienza svizzere per le derrate alimentari e gli articoli 52*c* e 52*d* della presente ordinanza.
 
 ###### Art. 52b Definizioni
 
@@ -703,11 +709,50 @@ Si presume sito dell’amministrazione effettiva ai sensi dell’articolo 49 LPM
 - a. sono esercitate le attività rilevanti ai fini del conseguimento dello scopo commerciale; e
 - b. sono prese le decisioni determinanti per la fornitura dei servizi.
 
+# Capitolo 6b:[^110] Registrazione internazionale delle indicazioni geografiche
+
+## Sezione 1: Domanda di registrazione internazionale o modificazione della registrazione internazionale di una denominazione d’origine o di un’indicazione geografica svizzera
+
+###### Art. 52p Deposito della domanda
+
+<sup>1</sup> La domanda di registrazione internazionale o di modificazione della registrazione internazionale di una denominazione d’origine o di un’indicazione geografica la cui area geografica d’origine si trova sul territorio svizzero deve essere inoltrata all’IPI.
+
+<sup>2</sup> La domanda deve essere presentata sul modulo dell’Ufficio internazionale dell’OMPI o su un modulo autorizzato dall’IPI.
+
+<sup>3</sup> Essa deve essere presentata in francese.
+
+<sup>4</sup> L’IPI tiene un fascicolo per ogni domanda.
+
+###### Art. 52q Esame della domanda
+
+<sup>1</sup> L’IPI decide in merito alla conformità della domanda di registrazione internazionale o di modificazione della registrazione internazionale alle esigenze previste nella LPM, nella presente ordinanza o nell’Atto di Ginevra e nel suo regolamento d’esecuzione.
+
+<sup>2</sup> Se una domanda non soddisfa le esigenze o se le tasse prescritte non sono state pagate, l’IPI impartisce al richiedente un termine per correggere il difetto.
+
+<sup>3</sup> Se il difetto non è corretto entro il termine impartito, la domanda è respinta. L’IPI può eccezionalmente impartire termini supplementari.
+
+## Sezione 2: Rifiuto degli effetti di una registrazione internazionale in Svizzera e garanzie rispetto ad altri diritti
+
+###### Art. 52r
+
+<sup>1</sup>
+
+Le domande che invocano i motivi di rifiuto di cui all’articolo 50*e* capoverso 1 LPM e le domande di cui all’articolo 50*e* capoverso 4 LPM possono essere presentate da:
+
+- a. una parte ai sensi della PA[^111];
+- b. un Cantone, se si tratta di una denominazione estera completamente o parzialmente omonima di un’entità geografica cantonale o di una denominazione tradizionale utilizzata in Svizzera.
+
+<sup>2</sup> Esse devono essere presentate all’IPI per scritto entro tre mesi dalla pubblicazione della registrazione internazionale da parte dell’Ufficio internazionale dell’OMPI. Il termine comincia a decorrere dal primo giorno del mese seguente quello in cui l’Ufficio internazionale ha pubblicato la registrazione internazionale nel proprio organo di pubblicazione.
+
+<sup>3</sup> Gli articoli 20 – 24 si applicano per analogia.
+
+<sup>4</sup> L’IPI può invitare le autorità federali o cantonali a esprimere il loro parere.
+
 # Capitolo 7: Contrassegno del produttore su orologi e movimenti d’orologi
 
 ###### Art. 53
 
-<sup>1</sup> Gli orologi svizzeri e i movimenti svizzeri ai sensi dell’ordinanza del 23 dicembre 1971[^103] concernente l’utilizzazione della designazione «Svizzera» per gli orologi devono essere muniti del contrassegno del produttore. Per gli orologi, il contrassegno deve essere apposto sulla cassa o sul quadrante.
+<sup>1</sup> Gli orologi svizzeri e i movimenti svizzeri ai sensi dell’ordinanza del 23 dicembre 1971[^112] concernente l’utilizzazione della designazione «Svizzera» per gli orologi devono essere muniti del contrassegno del produttore. Per gli orologi, il contrassegno deve essere apposto sulla cassa o sul quadrante.
 
 <sup>2</sup> Il contrassegno del produttore deve essere apposto in modo indelebile e ben visibile. Può essere sostituito dalla ragione commerciale o dal marchio del produttore.
 
@@ -719,47 +764,47 @@ Si presume sito dell’amministrazione effettiva ai sensi dell’articolo 49 LPM
 
 # Capitolo 8: Intervento dell’Amministrazione delle dogane
 
-###### Art. 54[^104] Campo d’applicazione
+###### Art. 54[^113] Campo d’applicazione
 
 L’Amministrazione federale delle dogane è abilitata a intervenire in caso di introduzione sul territorio doganale o all’asportazione da esso di merci munite di un marchio o di un’indicazione di provenienza illeciti.
 
 ###### Art. 55 Domanda d’intervento
 
-<sup>1</sup> Il titolare del marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza oppure una parte legittimata ad agire in virtù dell’articolo 56 LPM (richiedente) deve presentare la domanda d’intervento alla Direzione generale delle dogane.[^105]
+<sup>1</sup> Il titolare del marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza oppure una parte legittimata ad agire in virtù dell’articolo 56 LPM (richiedente) deve presentare la domanda d’intervento alla Direzione generale delle dogane.[^114]
 
-1<sup>bis</sup> La Direzione generale delle dogane decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^106]
+1<sup>bis</sup> La Direzione generale delle dogane decide in merito alla domanda al più tardi entro 40 giorni dalla ricezione della documentazione completa.[^115]
 
 <sup>2</sup> La domanda è valevole due anni se non è stata presentata per un periodo più breve. Può essere rinnovata.
 
 ###### Art. 56 Ritenzione
 
-<sup>1</sup> Se l’ufficio doganale trattiene dei prodotti, ne assume la custodia dietro pagamento di un emolumento oppure affida tale compito a terzi a spese del richiedente.[^107]
+<sup>1</sup> Se l’ufficio doganale trattiene dei prodotti, ne assume la custodia dietro pagamento di un emolumento oppure affida tale compito a terzi a spese del richiedente.[^116]
 
-<sup>2</sup> Comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o all’estero della merce trattenuta.[^108]
+<sup>2</sup> Comunica al richiedente il nome e l’indirizzo del depositante, del detentore o del proprietario, una descrizione precisa, la quantità e il nome del mittente in Svizzera o all’estero della merce trattenuta.[^117]
 
-<sup>3</sup> Qualora, prima della scadenza dei termini previsti all’articolo 72 capoversi 2 e 3 LPM, risulti che il richiedente non possa ottenere provvedimenti cautelari, i prodotti sono sbloccati immediatamente.[^109]
+<sup>3</sup> Qualora, prima della scadenza dei termini previsti all’articolo 72 capoversi 2 e 3 LPM, risulti che il richiedente non possa ottenere provvedimenti cautelari, i prodotti sono sbloccati immediatamente.[^118]
 
-###### Art. 56a[^110] Campioni
+###### Art. 56a[^119] Campioni
 
 <sup>1</sup> Il richiedente può chiedere la consegna o l’invio di campioni a scopo di esame oppure può chiedere di ispezionare la merce ritenuta. Invece di campioni l’Amministrazione delle dogane può trasmettere al richiedente fotografie della merce ritenuta, se queste ne consentono l’esame.
 
 <sup>2</sup> La richiesta può essere presentata insieme alla domanda d’intervento alla Direzione generale delle dogane o, durante la ritenzione della merce, direttamente all’ufficio doganale che trattiene la merce.
 
-###### Art. 56b[^111] Tutela dei segreti di fabbricazione e di affari
+###### Art. 56b[^120] Tutela dei segreti di fabbricazione e di affari
 
 <sup>1</sup> L’Amministrazione delle dogane informa il dichiarante, il detentore o il proprietario della merce della possibilità di presentare una richiesta motivata per rifiutare il prelievo di campioni. Per l’inoltro della richiesta essa stabilisce un termine adeguato.
 
 <sup>2</sup> Qualora l’Amministrazione delle dogane consenta al richiedente di ispezionare la merce ritenuta, per stabilire il momento dell’esame tiene conto in maniera adeguata degli interessi del richiedente e del dichiarante, del detentore o del proprietario.
 
-###### Art. 56c[^112] Conservazione dei mezzi di prova in caso di distruzione della merce
+###### Art. 56c[^121] Conservazione dei mezzi di prova in caso di distruzione della merce
 
 <sup>1</sup> L’Amministrazione delle dogane trattiene i campioni prelevati per un periodo di un anno dalla notifica del dichiarante, del detentore o del proprietario in virtù dell’articolo 72 capoverso 1 LPM. Allo scadere di tale termine l’Amministrazione delle dogane invita il depositante, il detentore o il proprietario a prendere in custodia i campioni, oppure ad assumere i costi per la conservazione ulteriore. Qualora il depositante, il detentore o il proprietario non sia disposto a prendere in custodia i campioni oppure ad assumere i costi per la conservazione ulteriore, o se non si esprime entro 30 giorni, l’Amministrazione delle dogane distrugge i campioni.
 
 <sup>2</sup> Invece di prelevare campioni essa può fotografare la merce distrutta, a condizione che ciò consenta di garantire la conservazione dei mezzi di prova.
 
-###### Art. 57[^113] Tasse
+###### Art. 57[^122] Tasse
 
-Le tasse per l’intervento dell’Amministrazione delle dogane sono rette dall’ordinanza del 4 aprile 2007[^114] sugli emolumenti dell’Amministrazione federale delle dogane.
+Le tasse per l’intervento dell’Amministrazione delle dogane sono rette dall’ordinanza del 4 aprile 2007[^123] sugli emolumenti dell’Amministrazione federale delle dogane.
 
 # Capitolo 9: Disposizioni finali
 
@@ -769,8 +814,8 @@ Le tasse per l’intervento dell’Amministrazione delle dogane sono rette dall�
 
 Sono abrogati:
 
-- a. l’ordinanza del 24 aprile 1929[^115] sulla protezione delle marche di fabbrica e di commercio (OMFC);
-- b. il decreto del Consiglio federale del 4 novembre 1966[^116] relativo all’esecuzione dell’Accordo di Madrid per la registrazione internazionale dei marchi di fabbrica e di commercio.
+- a. l’ordinanza del 24 aprile 1929[^124] sulla protezione delle marche di fabbrica e di commercio (OMFC);
+- b. il decreto del Consiglio federale del 4 novembre 1966[^125] relativo all’esecuzione dell’Accordo di Madrid per la registrazione internazionale dei marchi di fabbrica e di commercio.
 
 ## Sezione 2: Disposizioni transitorie
 
@@ -782,11 +827,15 @@ I termini fissati dall’IPI che non sono scaduti il giorno dell’entrata in vi
 
 <sup>1</sup> In caso di deposito di un marchio conformemente all’articolo 78 capoverso 1 LPM, il momento a partire dal quale il marchio è stato usato è registrato e pubblicato nel registro dei marchi.
 
-<sup>2</sup> Se si tratta di un marchio che figura nel registro internazionale, la relativa segnalazione deve pervenire all’IPI entro la fine del mese di pubblicazione della registrazione internazionale[^117]; il momento a partire dal quale il marchio è stato usato è iscritto in uno speciale registro e pubblicato.
+<sup>2</sup> Se si tratta di un marchio che figura nel registro internazionale, la relativa segnalazione deve pervenire all’IPI entro la fine del mese di pubblicazione della registrazione internazionale[^126]; il momento a partire dal quale il marchio è stato usato è iscritto in uno speciale registro e pubblicato.
 
-###### Art. 60a[^118] Disposizione transitoria della modifica del 2 settembre 2015
+###### Art. 60a[^127] Disposizione transitoria della modifica del 2 settembre 2015
 
 I prodotti fabbricati prima dell’entrata in vigore della modifica del 2 settembre 2015 possono essere immessi per la prima volta in commercio solo fino al 31 dicembre 2018 con un’indicazione di provenienza secondo il diritto previgente.
+
+###### Art. 60b[^128] Disposizione transitoria della modifica del 18 agosto 2021
+
+L’IPI pubblica nel Foglio federale, fintanto che l’organo di pubblicazione dell’OMPI non è operativo, le registrazioni internazionali di denominazioni d’origine o di indicazioni geografiche per cui è richiesta la protezione sul territorio svizzero.
 
 ## Sezione 3: Entrata in vigore
 
@@ -797,118 +846,128 @@ La presente ordinanza entra in vigore il 1° aprile 1993.
 [^1]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
 [^2]: RS 232.11
 [^3]: RS 172.010.31
-[^4]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^4]: Nuovo testo giusta il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
 [^5]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
 [^6]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
-[^7]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^8]: Nuova espr. giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5158). Di detta mod. è tenuto conto in tutto il presente testo.
+[^7]: Nuovo testo giusta il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^8]: Nuova espr. giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996(RU 1995 5158). Di detta mod. è tenuto conto in tutto il presente testo.
 [^9]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^10]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^11]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
-[^12]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^10]: Introdotto dal n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^11]: Introdotto dal n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^12]: RS 272
 [^13]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^14]: RS 232.148
-[^15]: Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^16]: Introdotto dal n. II dell’O del 31 mar. 1999 relativa ai brevetti d’invenzione, in vigore dal 1° mag. 1999 (RU 1999 1443).
-[^17]: RS 0.232.112.11
-[^18]: Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 16 mar. 2009 (RU 2009 859).
-[^19]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^20]: Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^21]: Abrogata dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4829).
-[^22]: Abrogata dal n. I dell’O dell’8 mar. 2002, con effetto dal 1° lug. 2002 (RU 2002 1119).
-[^23]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2243).
-[^24]: Introdotta dal n. I dell’O dell’11 mag. 2011 (RU 2011 2243). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^25]: Introdotta dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^26]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^27]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^28]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
-[^29]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^30]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
-[^31]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^32]: RS 0.232.112.7/.9
-[^33]: RS 0.232.01/.04
-[^34]: Abrogato dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2017 (RU 2015 3649).
-[^35]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^36]: Introdotto dal n. I dell’O del 18 ott. 2006 (RU 2006 4479). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^37]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^38]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
-[^39]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829). Di detta mod. è tenuto conto in tutto il presente testo, ad eccezione dell’art. 56 cpv. 1.
-[^40]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^41]: Introdotto dal n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2170).
-[^42]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
+[^14]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
+[^15]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^16]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^17]: RS 232.148
+[^18]: Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^19]: Introdotto dal n. II dell’O del 31 mar. 1999 relativa ai brevetti d’invenzione, in vigore dal 1° mag. 1999 (RU 1999 1443).
+[^20]: RS 0.232.112.11
+[^21]: Nuovo testo giusta il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^22]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^23]: Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^24]: Abrogata dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4829).
+[^25]: Abrogata dal n. I dell’O dell’8 mar. 2002, con effetto dal 1° lug. 2002 (RU 2002 1119).
+[^26]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2243).
+[^27]: Introdotta dal n. I dell’O dell’11 mag. 2011 (RU 2011 2243). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^28]: Introdotta dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^29]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^30]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^31]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
+[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^33]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
+[^34]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^35]: RS 0.232.112.7,0.232.112.8,0.232.112.9
+[^36]: RS 0.232.01,0.232.02,0.232.03,0.232.04
+[^37]: Abrogato dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2017 (RU 2015 3649).
+[^38]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^39]: Introdotto dal n. I dell’O del 18 ott. 2006 (RU 2006 4479). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^40]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^41]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
+[^42]: Nuova espr. giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829). Di detta mod. è tenuto conto in tutto il presente testo, ad eccezione dell’art. 56 cpv. 1.
 [^43]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^44]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2243).
-[^45]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^46]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^47]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^48]: Nuovo testo giusta il n. I dell’O del 14 mar. 2008, in vigore dal 1° lug. 2008 (RU 2008 1893).
-[^49]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^50]: RS 172.021
-[^51]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
-[^52]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
-[^53]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
-[^54]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^55]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^56]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^57]: Nuovo testo giusta il n. I dell’O del 14 mar. 2008, in vigore dal 1° lug. 2008 (RU 2008 1893).
-[^58]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2243).
-[^59]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4829).
-[^60]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^61]: Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4479).
-[^62]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^63]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^64]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^65]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
-[^66]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
-[^67]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
-[^68]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
+[^44]: Introdotto dal n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2170).
+[^45]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
+[^46]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^47]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2243).
+[^48]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^49]: Nuovo testo giusta il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^50]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^51]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^52]: Nuovo testo giusta il n. I dell’O del 14 mar. 2008, in vigore dal 1° lug. 2008 (RU 2008 1893).
+[^53]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^54]: RS 172.021
+[^55]: Nuovo testo giusta il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^56]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
+[^57]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
+[^58]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
+[^59]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^60]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^61]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^62]: Nuovo testo giusta il n. I dell’O del 14 mar. 2008, in vigore dal 1° lug. 2008 (RU 2008 1893).
+[^63]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2243).
+[^64]: Abrogato dal n. I dell’O del 2 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 4829).
+[^65]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^66]: Abrogati dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4479).
+[^67]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^68]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
 [^69]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^70]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^70]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
 [^71]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
-[^72]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^73]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^74]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^75]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^76]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
-[^77]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
-[^78]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^79]: Abrogata dal n. I dell’O del 22 gen. 1997, con effetto dal 1° mag. 1997 (RU 1997 865).
-[^80]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^81]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
-[^82]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
-[^83]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^84]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
-[^85]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
-[^86]: Abrogato dal n. I dell’O dell’8 mar. 2002, con effetto dal 1° lug. 2002 (RU 2002 1119).
-[^87]: Abrogati dal n. I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5158).
-[^88]: RS 0.232.112.3
-[^89]: RS 0.232.112.4
-[^90]: Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^91]: Introdotto dal n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
-[^92]: Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^93]: Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^94]: RS 0.232.112.21
-[^95]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
-[^96]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
-[^97]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
-[^98]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^99]: Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
-[^100]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^101]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^102]: RS 232.112.1
-[^103]: RS 232.119
-[^104]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
-[^105]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^106]: Introdotto dal n. I 3 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^107]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
-[^108]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
-[^109]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
-[^110]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
-[^111]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
-[^112]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+[^72]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
+[^73]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
+[^74]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^75]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^76]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
+[^77]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^78]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^79]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^80]: Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^81]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
+[^82]: Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002 (RU 2002 1119).
+[^83]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^84]: Abrogata dal n. I dell’O del 22 gen. 1997, con effetto dal 1° mag. 1997 (RU 1997 865).
+[^85]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^86]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
+[^87]: Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
+[^88]: Nuovo testo giusta il n. I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4829).
+[^89]: Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5158). Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4479).
+[^90]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
+[^91]: Abrogato dal n. I dell’O dell’8 mar. 2002, con effetto dal 1° lug. 2002 (RU 2002 1119).
+[^92]: Abrogati dal n. I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5158).
+[^93]: RS 0.232.112.3
+[^94]: RS 0.232.112.4
+[^95]: Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^96]: Nuovo testo giusta il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^97]: Introdotto dal n. I dell’O del 2 dic. 2016 (RU 2016 4829). Nuovo testo gista il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^98]: Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^99]: Nuovo testo giusta il n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^100]: RS 0.232.112.21
+[^101]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
+[^102]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
+[^103]: Nuovo testo giusta il n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^104]: Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5019).
+[^105]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^106]: Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
+[^107]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^108]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^109]: RS 232.112.1
+[^110]: Introdotta dal n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
+[^111]: RS 172.021
+[^112]: RS 232.119
 [^113]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
-[^114]: RS 631.035
-[^115]: [CS 2 840; RU 1951 933, 1959 2193, 1962 1098, 1968 617, 1972 2274, 1977 1989, 1983 1478 II n. 2, 1986 526]
-[^116]: [RU 1966 1451, 1973 1839, 1977 1992]
-[^117]: RU 1993 1050
-[^118]: Introdotto dal n. I dell’O del 18 ott. 2006 (RU 2006 4479). Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^114]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^115]: Introdotto dal n. I 3 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^116]: Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5019).
+[^117]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+[^118]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^119]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+[^120]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+[^121]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+[^122]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2547).
+[^123]: RS 631.035
+[^124]: [CS 2 840; RU 1951 933, 1959 2193, 1962 1098, 1968 617, 1972 2274, 1977 1989, 1983 1478 II n. 2, 1986 526]
+[^125]: [RU 1966 1451, 1973 1839, 1977 1992]
+[^126]: RU 1993 1050
+[^127]: Introdotto dal n. I dell’O del 18 ott. 2006 (RU 2006 4479). Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2017 (RU 2015 3649).
+[^128]: Introdotto dal n. I dell’O del 18 ago. 2021, in vigore dal 1° dic. 2021 (RU 2021 510).
