@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Loi fédérale du 19 mars 1976 sur la coopération au développement et l'aide humanitaire internationales"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20170601/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20170601-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20211201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale <br>sur la coopération au développement et l’aide humanitaire internationales
 
-du 19 mars 1976 (Etat le 1<sup>er</sup> juin 2017)
+du 19 mars 1976 (Etat le 1<sup>er</sup> décembre 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -128,23 +128,7 @@ Le Conseil fédéral peut collaborer avec des cantons, des communes et des insti
 
 Le Conseil fédéral veille à la coordination au sein de l’administration fédérale en matière de coopération au développement et d’aide humanitaire internationales. Il institue un comité interdépartemental.
 
-###### Art. 13a[^7] Traitement des données
-
-<sup>1</sup>
-
-L’unité administrative compétente peut notamment traiter, s’agissant des personnes physiques ou morales chargées d’appliquer des mesures ou concernées par des mesures prises en vertu de la présente loi, les données suivantes:
-
-- a. nom, prénom et date de naissance;
-- b. lieu d’origine, nationalité, numéro de passeport;
-- c. confession;
-- d. état civil;
-- e. numéro d’assuré AVS;
-- f. informations sur le parcours professionnel et militaire;
-- g. profils de la personnalité;
-- h activités politiques et syndicales;
-- i. indications sur la santé.
-
-<sup>2</sup> Des indications sur la santé peuvent être transmises au service médical de la Confédération ou à la Caisse nationale suisse d’assurance en cas d’accidents (CNA) si elles leur sont nécessaires pour accomplir leurs tâches légales.
+###### Art. 13a[^7]
 
 ###### Art. 14 Organe consultatif
 
@@ -171,12 +155,12 @@ L’arrêté fédéral du 20 décembre 1962 concernant la conclusion d’accords
 Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1977[^10]
 
 [^1]: [RS 1 3]. Aux disp. correspondent actuellement les art. 54, 166, 173, al. 1, let. a, 184 et 185, al. 1 de la cst. du 18 avr. 1999 (RS 101).
-[^2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 24 mars 2000 sur le traitement de données personnelles au DFAE, en vigueur depuis le 1er sept. 2000 (RO 2000 1915; FF 1999 8381).
+[^2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 24 mars 2000 sur le traitement de données personnelles au DFAE, en vigueur depuis le 1er sept. 2000 (RO 2000 1915; FF 1999 8381).
 [^3]: FF 1973 I 835
 [^4]: FF 1975 I 490
 [^5]: [RS 1 3]. A la disp. mentionnée (l’al. 4 de la version primaire était déjà devenu l’al. 3) correspond actuellement l’art. 141 al. 1 let. d de la Cst. du 18 avr. 1999 (RS 101).
 [^6]: Introduit par l’art. 21 ch. 3 de la LF du 24 mars 2006 sur la coopération avec les Etats d’Europe de l’Est (RO 2007 2387; FF 2004 1803). Nouvelle teneur selon l’art. 19 ch. 2 de la LF du 30 sept. 2016 sur la coopération avec les Etats d’Europe de l’Est, en vigueur depuis le 1er juin 2017 (RO 2017 3219; FF 2016 2179).
-[^7]: Introduit par le ch. 1 de l’annexe à la LF du 24 mars 2000 sur le traitement de données personnelles au DFAE (RO 2000 1915; FF 1999 8381). Nouvelle teneur selon l’art. 19 ch. 2 de la LF du 30 sept. 2016 sur la coopération avec les Etats d’Europe de l’Est, en vigueur depuis le 1er juin 2017 (RO 2017 3219; FF 2016 2179).
+[^7]: Introduit par l’annexe ch. 1 de la LF du 24 mars 2000 sur le traitement de données personnelles au DFAE (RO 2000 1915; FF 1999 8381). Abrogé par l’annexe ch. II 3 de la LF du 18 déc. 2020 sur le traitement des données personnelles par le DFAE, avec effet au 1er déc. 2021 (RO 2021 650; FF 2020 1279).
 [^8]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^9]: [RO 1963 367]
 [^10]: ACF du 29 juin 1977

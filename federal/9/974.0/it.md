@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Legge federale del 19 marzo 1976 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20170601/it/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20170601-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20211201/it/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20211201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale <br>su la cooperazione allo sviluppo e l’aiuto umanitario <br>internazionali
 
-del 19 marzo 1976 (Stato 1° giugno 2017)
+del 19 marzo 1976 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -128,23 +128,7 @@ Il Consiglio federale può collaborare con Cantoni, Comuni e pubbliche istituzio
 
 Il Consiglio federale coordina all’interno dell’Amministrazione la cooperazione allo sviluppo e l’aiuto umanitario internazionali. A tale scopo istituisce un comitato interdipartimentale.
 
-###### Art. 13a[^7] Trattamento dei dati
-
-<sup>1</sup>
-
-Per quanto concerne le persone fisiche o giuridiche incaricate di eseguire provvedimenti secondo la presente legge o interessate dagli stessi, la competente unità amministrativa può trattare segnatamente i seguenti dati:
-
-- a. cognome, nome e data di nascita;
-- b. luogo d’origine, cittadinanza e numero di passaporto;
-- c. religione;
-- d. stato civile;
-- e. numero d’assicurato AVS;
-- f. informazioni sulla carriera professionale e militare;
-- g. profili della personalità;
-- h. attività politiche e sindacali;
-- i. indicazioni sulla salute.
-
-<sup>2</sup> I dati relativi alla salute possono essere comunicati al Servizio medico della Confederazione o all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI) se essi ne hanno bisogno per adempiere i loro compiti legali.
+###### Art. 13a[^7]
 
 ###### Art. 14 Organo consultivo
 
@@ -171,12 +155,12 @@ Il decreto federale del 20 dicembre 1962[^9] concernente la conclusione di accor
 Data dell’entrata in vigore: 1° luglio 1977[^10]
 
 [^1]: [CS 1 3]. Queste disposizioni corrispondono ora agli art. 54, 166, 173 cpv. 1 lett. a, 184 e 185 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101).
-[^2]: Nuovo testo giusta il n. 1 dell’all. alla LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE, in vigore dal 1° set. 2000 (RU 2000 1915; FF 1999 7979).
+[^2]: Nuovo testo giusta l’all. n. 1 della LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE, in vigore dal 1° set. 2000 (RU 2000 1915; FF 1999 7979).
 [^3]: FF 1973 I 573
 [^4]: FF 1975 I 475
 [^5]: Trattasi del cpv. 4 nel testo del 22 gen. 1939 [CS 1 3]. Ora: cpv. 3. Alla disposizione citata corrisponde ora l’art. 141, cpv. 1 lett. d della Cost. federale del 18 apr. 1999 (RS 101).
 [^6]: Introdotto dall’art. 21 n. 3 della LF del 24 mar. 2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RU 2007 2387; FF 2004 1705). Nuovo testo giusta l’art. 19 n. 2 della LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est, in vigore dal 1° giu. 2017 (RU 2017 3219; FF 2016 2005).
-[^7]: Introdotto dal n. 1 dell’all. alla LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE (RU 2000 1915; FF 1999 7979). Nuovo testo giusta l’art. 19 n. 2 della LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est, in vigore dal 1° giu. 2017 (RU 2017 3219; FF 2016 2005).
+[^7]: Introdotto dall’all. n. 1 della LF del 24 mar. 2000 sul trattamento di dati personali in seno al DFAE (RU 2000 1915; FF 1999 7979). Abrogato dall’all. n. II 3 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, con effetto dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
 [^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
 [^9]: [RU 1963 385]
 [^10]: DCF del 29 giu. 1977.
