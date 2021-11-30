@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.3"
 title: "Weisung zur Benutzung der Bibliotheken der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2020-12-07"
-source: "https://zh.odat.ch/cc/414.410.3-112.html"
+version: "2021-12-01"
+source: "https://zh.odat.ch/cc/414.410.3-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23926"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,7 +32,9 @@ beschliesst:
 
 <sup>4</sup> Elektronische Bestände, zu denen die Bibliotheken den Zugang bereitstellen, dürfen nur in der von den Bibliotheken bekannt gegebenen Weise genutzt werden. Der Benutzerkreis kann eingeschränkt werden.
 
-<sup>5</sup> Die Benutzung der in die Bibliothek integrierten Einzelarbeitsräume ist Angehörigen der PHZH vorbehalten. Eine Richtlinie regelt die Einzelheiten.
+<sup>5</sup> ...[^6]
+
+<sup>6</sup> Die Arbeitsplätze in der Bibliothek stehen allen Interessierten zur Verfügung. Die Bibliothek behält sich vor, Plätze phasenweise für Angehörige der PHZH zu reservieren.[^7]
 
 ###### § 2 Öffnungszeiten
 
@@ -82,7 +84,7 @@ Es dürfen bis zu 50 Medien ausgeliehen werden. Die Benutzenden sind selbst für
 
 <sup>1</sup> Die Ausleihe von Medien erfordert einen gültigen Benutzungsausweis.
 
-<sup>2</sup> Die Benutzung von Medien in den Einzelarbeitsräumen setzt eine Ausleihe voraus.
+<sup>2</sup> ...[^6]
 
 <sup>3</sup> Medien können kostenpflichtig per Post versandt werden. Lieferungen ins Ausland erfolgen nur an Bibliotheken.
 
@@ -106,7 +108,7 @@ Bei Ausbleiben der fristgerechten Rückgabe ergehen im Abstand von jeweils siebe
 
 <sup>3</sup> Verlorene oder beschädigte Medien werden auf Kosten der Benutzerin oder des Benutzers ersetzt. In Absprache mit den Bibliotheksmitarbeitenden kann durch die Benutzenden direkt Ersatz geleistet werden.
 
-<sup>4</sup> Die Bibliothek übernimmt keine Haftung, weder für den Inhalt angebotener Medien noch für Schäden an Abspielgeräten, die durch ausgeliehene Medien entstanden sind, oder für die Beschädigung oder den Verlust von persönlichen Gegenständen, die in der Bibliothek, insbesondere in den Einzelarbeitsräumen aufbewahrt werden.
+<sup>4</sup> Die Bibliothek übernimmt keine Haftung, weder für den Inhalt angebotener Medien noch für Schäden an Abspielgeräten, die durch ausgeliehene Medien entstanden sind, oder für die Beschädigung oder den Verlust von persönlichen Gegenständen, die in der Bibliothek aufbewahrt werden.[^8]
 
 <sup>5</sup> Benutzende sind selbst für die Einhaltung der urheberrechtlichen Bestimmungen verantwortlich. Im Falle etwaiger Urheberrechtsverletzungen lehnt die PHZH jegliche Haftung ab.
 
@@ -116,13 +118,11 @@ Bei Ausbleiben der fristgerechten Rückgabe ergehen im Abstand von jeweils siebe
 
 Bei Verstössen gegen die Benutzungsordnung, namentlich ausstehenden Gebühren und zur Rückgabe fälligen Medien, oder Missachtung von Anweisungen der Bibliotheksmitarbeitenden kann die Bibliotheksleitung das Benutzungskonto vorübergehend sperren.
 
-###### § 13 Räumung von Einzelarbeitsräumen
+###### § 13[^6]
 
-Verstösse gegen die Vorgaben zur Benutzung der Einzelarbeitsräume können die Räumung zur Folge haben.
+###### § 14[^8] Ausschluss
 
-###### § 14[^1] Ausschluss
-
-Wer wiederholt gegen die Benutzungsordnung verstösst, kann durch die Verwaltungsdirektorin oder den Verwaltungsdirektor von der Benutzung der Bibliotheken und der Einzelarbeitsräume ausgeschlossen werden.
+Wer wiederholt gegen die Benutzungsordnung verstösst, kann durch die Verwaltungsdirektorin oder den Verwaltungsdirektor von der Benutzung der Bibliotheken ausgeschlossen werden.
 
 # D. Kosten und Gebühren
 
@@ -136,7 +136,7 @@ Für verlorene oder beschädigte Medien oder andere Materialien sind der PHZH di
 
 - a. Ersatzbeschaffung von Medien,
 - b. Bestellung im Interbibliothekarischen Leihverkehr,
-- c. [^6]
+- c. [^9]
 - d. [^1] Postversand sowie Rücksendungskosten aufgrund falscher oder unvollständiger Adressangabe,
 - e. Mahnung.
 
@@ -150,11 +150,11 @@ Für verlorene oder beschädigte Medien oder andere Materialien sind der PHZH di
 
 Der Anhang regelt die Höhe der Kosten und Gebühren.
 
-###### § 18[^5] Zahlung
+###### § 18[^8] Zahlung
 
-<sup>1</sup> Kosten und Gebühren sind in der Regel bar zu bezahlen.
+<sup>1</sup> Kosten und Gebühren können innerhalb eines Monats vor Ort bezahlt werden. Wird die Gebühr nicht in diesem Zeitraum vor Ort beglichen, erfolgt die Rechnungstellung durch die SLSP.
 
-<sup>2</sup> Als Zahlungsmittel akzeptiert sind von der Bibliothek der PHZH Bargeld und Debitkarten. In der Forschungsbibliothek Pestalozzianum ist nur die Barzahlung möglich.
+<sup>2</sup> Als Zahlungsmittel akzeptiert sind von der Bibliothek der PHZH Debit- oder Kreditkarten. In der Forschungsbibliothek Pestalozzianum ist nur die Barzahlung möglich.
 
 # E. Schlussbestimmung
 
@@ -164,9 +164,11 @@ Der Anhang regelt die Höhe der Kosten und Gebühren.
 
 <sup>2</sup> Sie tritt auf den 1. Januar 2013 in Kraft und wird in der kantonalen Gesetzessammlung und im Intranet publiziert.
 
-###### § 20[^7] Übergangsbestimmung zur Änderung vom 18. November 2020
+###### § 20[^10] Übergangsbestimmung zur Änderung vom 18. November 2020
 
 Die Geltung der Ausleihfristen und Bearbeitungsgebühren richtet sich nach dem Datum der Ausleihe.
+
+[^8]
 
 # Anhang: Kosten und Gebühren[^5]
 
@@ -184,35 +186,33 @@ Zeitschrift 15
 
 # B. Bearbeitungsgebühren
 
-# 1. Ersatzbeschaffung (pro Medium)
+## 1. Ersatzbeschaffung (pro Medium)
 
 - a) bei Wiederbeschaffung durch die Bibliothek 40
 - b) bei Wiederbeschaffung durch die Benutzerin oder den Benutzer 20
 
-# 2. Bestellung im Interbibliothekarischen Leihverkehr
+## 2. Bestellung im Interbibliothekarischen Leihverkehr
 
   - 2.1 Bestellung von Büchern und Zeitschriften (pro Medium)
 - a) Schweiz 12
-- b) [^6]
+- b) [^9]
 - c) Europa 24
 - d) Spezialbestellungen: Interkontinental (Mindestpreis) 36
   - 2.2 Bestellung von Artikeln aus Zeitschriften
 - a) Schweiz: digitale Kopien pro 20 abgebildete Seiten 5 Schweiz: Papierkopien pro 20 abgebildete Seiten 7.50
 - b) Ausland: digitale Kopien pro 20 abgebildete Seiten 8 Ausland: Papierkopien pro 20 abgebildete Seiten 10.50 Digitale Kopien oder Papierkopien an ausländische Bibliotheken pro 20 abgebildete Seiten 1 IFLA-Voucher oder 12
 
-# 3.
-
-Rechnungstellung bei nicht bar oder als Vorauskasse mittels Banküberweisung bezahlten Gebühren und Kosten 20
+## 3.[^6]
 
 Fr.
 
-# 4. Postversand (pro Medium)
+## 4. Postversand (pro Medium)
 
 - a) Inland 12
 - b) Europa <sup>2</sup> IFLA-Voucher oder 24
 - c) UK oder interkontinental 3 IFLA-Voucher oder 36 Beim Postversand von Medienpaketen mit einem Gewicht von mehr als 2 Kilogramm entspricht die Bearbeitungsgebühr der Posttaxe.
 
-# 5. Mahnung (pro Medium) bei Ausbleiben der fristgerechten Rückgabe
+## 5. Mahnung (pro Medium) bei Ausbleiben der fristgerechten Rückgabe
 
 - a) erste Mahnung (7 Tage nach Ablauf der Leihfrist) 5
 - b) zweite Mahnung (14 Tage nach Ablauf der Leihfrist) 5 (total 10)
@@ -223,5 +223,8 @@ Fr.
 [^3]: LS 414.10.
 [^4]: LS 414.410.
 [^5]: Fassung gemäss B vom 18. November 2020 (OS 76, 9; ABl 2020-11-27). In Kraft seit 7. Dezember 2020.
-[^6]: Aufgehoben durch B vom 18. November 2020 (OS 76, 9; ABl 2020-11-27). In Kraft seit 7. Dezember 2020.
-[^7]: Eingefügt durch B vom 18. November 2020 (OS 76, 9; ABl 2020-11-27). In Kraft seit 7. Dezember 2020.
+[^6]: Aufgehoben durch B vom 29. September 2021 (OS 76, 471; ABl 2021-10-08). In Kraft seit 1. Dezember 2021.
+[^7]: Eingefügt durch B vom 29. September 2021 (OS 76, 471; ABl 2021-10-08). In Kraft seit 1. Dezember 2021.
+[^8]: Fassung gemäss B vom 29. September 2021 (OS 76, 471; ABl 2021-10-08). In Kraft seit 1. Dezember 2021.
+[^9]: Aufgehoben durch B vom 18. November 2020 (OS 76, 9; ABl 2020-11-27). In Kraft seit 7. Dezember 2020.
+[^10]: Eingefügt durch B vom 18. November 2020 (OS 76,; ABl 2020-11-27). In Kraft seit 7. Dezember 2020.
