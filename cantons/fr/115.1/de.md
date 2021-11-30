@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6750/show_as_json"
+version: "2021-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausübung der politischen Rechte
 
 (PRG)
 
-vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2021)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.12.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -1098,7 +1098,7 @@ beschliesst:
 
 <sup>4</sup> Die für die Proklamation zuständige Behörde sorgt dafür, dass die Kandidatinnen und Kandidaten informiert werden.
 
-<sup>5</sup> Die gewählten Personen können ihr Amt sogleich nach der Vereidigung antreten.
+<sup>5</sup> Die gewählten Personen können ihr Amt nicht vor der Vereidigung antreten.
 
 #### 3.3.3.2 Beschränkte Kandidatenzahl
 
@@ -1999,6 +1999,7 @@ BL/AGS 2001 f 138 / d 141
 | 21.08.2020 | Art. 1 Abs. 2 | geändert | 01.01.2021 | 2020_098 |
 | 21.08.2020 | Art. 10 Abs. 3 | geändert | 01.01.2021 | 2020_098 |
 | 16.12.2020 | Art. 1 Abs. 3 | eingefügt | 01.01.2021 | 2020_193 |
+| 07.09.2021 | Art. 94 Abs. 5 | geändert | 01.12.2021 | 2021_107 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2089,6 +2090,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 90 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 91 | geändert | 07.09.2006 | 01.10.2006 | 2006_090 |
 | Art. 93 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 94 Abs. 5 | geändert | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 99 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 102 | geändert | 20.07.2001 | 01.08.2001 | ABl 2001/29 (d) |
 | Art. 102 | geändert | 07.09.2006 | 01.01.2007 | 2006_085 |
