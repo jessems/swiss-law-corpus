@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/497"
 title: "Ordinanza del 16 agosto 2017 concernente la vigilanza sulle attività informative (OVAIn)"
 short: "OVAIn"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20170901/it/xml/fedlex-data-admin-ch-eli-cc-2017-497-20170901-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2017-497-20211201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la vigilanza sulle attività informative
 
 (OVAIn)
 
-del 16 agosto 2017 (Stato 1° settembre 2017)
+del 16 agosto 2017 (Stato 1° dicembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -54,7 +54,7 @@ L’AVI-AIn presenta ogni anno, tramite il Dipartimento federale della difesa, d
 
 <sup>1</sup> I documenti concernenti le attività informative all’attenzione del capo del DDPS, della Delegazione Sicurezza del Consiglio federale, del Consiglio federale o degli organi dell’alta vigilanza parlamentare di cui all’articolo 81 capoverso 1 LAIn sono proposti all’AVI-AIn; essa decide quali documenti e con quale frequenza le vengono trasmessi.
 
-<sup>2</sup> Il Tribunale amministrativo federale trasmette all’AVI-AIn il rapporto d’attività secondo l’articolo 29 capoverso 8 LAIn.
+<sup>2</sup> ...[^3]
 
 ###### Art. 6 Rilascio di informazioni
 
@@ -161,7 +161,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 ###### Art. 16 Disposizione transitoria
 
-I membri dell’ACI nominati secondo le disposizioni dell’ordinanza del 17 ottobre 2012[^3] sulla condotta della guerra elettronica e sull’esplorazione radio restano in funzione fino alla scadenza della durata ordinaria del loro mandato.
+I membri dell’ACI nominati secondo le disposizioni dell’ordinanza del 17 ottobre 2012[^4] sulla condotta della guerra elettronica e sull’esplorazione radio restano in funzione fino alla scadenza della durata ordinaria del loro mandato.
 
 ###### Art. 17 Entrata in vigore
 
@@ -175,9 +175,10 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^4]
+...[^5]
 
 [^1]: RS 121
 [^2]: RS 510.10
-[^3]: RS 510.292
-[^4]: Le mod. possono essere consultate alla RU 2017 4231.
+[^3]: Abrogato dal n. II 1 dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
+[^4]: RS 510.292
+[^5]: Le mod. possono essere consultate alla RU 2017 4231.
