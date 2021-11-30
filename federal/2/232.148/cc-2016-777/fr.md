@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordonnance de l'IPI du 14 juin 2016 sur les taxes (OTa-IPI)"
 short: "OTa-IPI"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-777-20190701-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-777-20211201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordonnance de l’IPI<br>sur les taxes
 
 (OTa-IPI)
 
-du 14 juin 2016 (Etat le 1<sup>er</sup> juillet 2019)
+du 14 juin 2016 (Etat le 1<sup>er</sup> décembre 2021)
 
-Approuvée par le Conseil fédéral le 2 décembre 2016
+Approuvée par le Conseil fédéral le 18 août 2021
 
 L’Institut Fédéral de la Propriété Intellectuelle (IPI),
 
@@ -121,12 +121,14 @@ Annexe
 | Art. 26, al. 5 | OPM | [tab]Surtaxe pour paiement après l’échéance de l’enregistrement | 1450 | 50.– |
 | Art. 17*a* | OPM | Taxe de poursuite de la procédure | 1500 | 100.– |
 | Art. 45, al. 2 Art. 47, al. 4 | LPM OPM | Taxe nationale pour une demande d’enregistrement international | 1600 | 100.– |
+| Art. 50*f*, let. c | LPM | Taxe pour la demande de refus des effets en Suisse d’un enregistrement international | 1650 | 800.– |
+| Art. 50f, let. d | LPM | Taxe pour la demande d’une période de transition | 1660 | 800.– |
 | Art. 45, al. 2 Art. 8, al. 7 | LPM PM[^12] | Taxe individuelle pour la désignation de la Suisse |  |  |
 |  |  | – pour trois classes | 1700 | 450.– |
 |  |  | – pour chaque classe supplémentaire | 1730 | 50.– |
 |  |  | Taxe individuelle pour le renouvellement | 1760 | 500.– |
 | Art. 35*a*, al. 3 | LPM | Taxe de radiation | 1800 | 800.– |
-| Art. 50*a*, al. 3 Art. 14 | LPM O sur les AOP/IGP[^13] | Taxes liées au registre des indications géographiques: |  |  |
+| Art. 50*b*, al. 3 Art. 14 | LPM O sur les AOP/IGP[^13] | Taxes liées au registre des indications géographiques: |  |  |
 |  |  | – Taxe d’enregistrement | 1900 | 4000.– |
 |  |  | – Taxe d’opposition | 1930 | 2000.– |
 |  |  | – Taxe pour modification du cahier des charges | 1960 | 800.– |

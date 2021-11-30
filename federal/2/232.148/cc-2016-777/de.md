@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Verordnung des IGE vom 14. Juni 2016 über Gebühren (GebV-IGE)"
 short: "GebV-IGE"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2016-777-20190701-de-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2016-777-20211201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des IGE<br>über Gebühren
 
 (GebV-IGE)
 
-vom 14. Juni 2016 (Stand am 1. Juli 2019)
+vom 14. Juni 2016 (Stand am 1. Dezember 2021)
 
 Vom Bundesrat genehmigt am 2. Dezember 2016
 
@@ -121,15 +121,15 @@ Anhang
 | Art. 26 Abs. 5 | MSchV | Zuschlag bei Zahlung nach Ablauf der Gültigkeitsdauer | 1450 | 50.– |
 | Art. 17*a* | MSchV | Weiterbehandlungsgebühr | 1500 | 100.– |
 | Art. 45 Abs. 2 Art. 47 Abs. 4 | MSchG MSchV | Nationale Gebühr für ein Gesuch um internationale Registrierung | 1600 | 100.– |
+| Art. 50*f* Bst. c | MSchG | Gebühr für das Gesuch um Verweigerung der Wirksamkeit einer internationalen Registrierung in der Schweiz | 1650 | 800.– |
+| Art. 50*f* Bst. d | MSchG | Gebühr für das Gesuch um Gewährung einer Übergangsfrist | 1660 | 800.– |
 | Art. 45 Abs. 2 <br>Art. 8 Abs. 7 | MSchG <br>MMP[^12] | Individuelle Gebühr für die Benennung der Schweiz |  |  |
 |  |  | – für drei Klassen | 1700 | 450.– |
 |  |  | – für jede weitere Klasse | 1730 | 50.– |
 |  |  | Individuelle Gebühr für die Erneuerung | 1760 | 500.– |
 | Art. 35*a* Abs. 3 | MSchG | Gebühr für die Löschung | 1800 | 800.– |
-| Art. 50*a* Abs. 3 Art. 14 | MSchG GUB/ GGA‑VO[^13] | Gebühren im Zusammenhang mit dem Register für geografische Angaben: |  |  |
+| Art. 50*b* Abs. 3 Art. 14 | MSchG GUB/ GGA‑VO[^13] | Gebühren im Zusammenhang mit dem Register für geografische Angaben: |  |  |
 |  |  | – Eintragungsgebühr | 1900 | 4000.– |
-|  |  | [tab] |  |  |
-|  |  | [tab] |  |  |
 |  |  | – Einsprachegebühr | 1930 | 2000.– |
 |  |  | – Gebühr für die Änderung des Pflichtenhefts | 1960 | 800.– |
 
@@ -146,6 +146,8 @@ Anhang
 | Art. 21 Abs. 3 | DesV | Schutzverlängerungsgebühr |  |  |
 |  |  | – für die zweite Schutzperiode <br>(6.–10. Jahr), die dritte Schutzperiode (11.–15. Jahr), die vierte Schutzperiode (16.–20. Jahr) und die fünfte Schutzperiode (21.–25. Jahr)<br>je: |  |  |
 |  |  | – für ein einzeln hinterlegtes Design oderdas erste Design einer Sammelhinterlegung | 3400 | 200.– |
+|  |  | [tab] |  |  |
+| Artikel |  | Beschreibung der Gebühr | Code | Fr. |
 |  |  | – für jedes weitere Design einer Sammelhinterlegung | 3500 | 100.– |
 |  |  | höchstens jedoch | 3600 | 700.– |
 | Art. 21 Abs. 3 | DesV | Zuschlag bei Zahlung nach Ablauf der Schutzperiode | 3650 | 50.– |
@@ -234,7 +236,7 @@ Anhang
 [^6]: SR 232.12
 [^7]: SR 232.14
 [^8]: SR 935.62
-[^9]: [AS 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 Ziff. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049]
+[^9]: [AS 1997 2173; 1999 2632; 2005 2323; 2006 4487; 2007 4477 Ziff. VI; 2008 1897; 2011 2251; 2013 1307; 2016 1049]
 [^10]: SR 232.11
 [^11]: Verordnung vom 23. Dez. 1992 über den Schutz von Marken und Herkunftsangaben (SR 232.111).
 [^12]: Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken (SR 0.232.112.4).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordinanza dell'IPI del 14 giugno 2016 sulle tasse (OTa-IPI)"
 short: "OTa-IPI"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20190701/it/xml/fedlex-data-admin-ch-eli-cc-2016-777-20190701-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2016-777-20211201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’IPI<br>sulle tasse
 
 (OTa-IPI)
 
-del 14 giugno 2016 (Stato 1° luglio 2019) (Stato 1° luglio 2019)
+del 14 giugno 2016 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
 
 Approvata dal Consiglio federale il 2 dicembre 2016
 
@@ -121,12 +121,14 @@ Allegato
 | Art. 26 cpv. 5 | OPM | [tab]Soprattassa in caso di pagamento dopo la scadenza della registrazione | 1450 | 50.– |
 | Art. 17*a* | OPM | Tassa per il proseguimento della procedura | 1500 | 100.– |
 | Art. 45 cpv. 2 Art. 47 cpv. 4 | LPM OPM | Tassa nazionale per la richiesta di una registrazione internazionale | 1600 | 100.– |
+| Art. 50f lett. c | LPM | Tassa per la domanda di rifiuto degli effetti di una registrazione internazionale in Svizzera | 1650 | 800.– |
+| Art. 50f lett. d | LPM | Tassa per la domanda di concessione di un periodo di transizione | 1660 | 800.– |
 | Art. 45 cpv. 2 Art. 8 cpv. 7 | LPM PM[^12] | Tassa individuale per la designazione della Svizzera |  |  |
 |  |  | – per tre classi | 1700 | 450.– |
 |  |  | – per ogni classe supplementare | 1730 | 50.– |
 |  |  | Tassa individuale per il rinnovo | 1760 | 500.– |
 | Art. 35*a* cpv. 3 | LPM | Tassa di cancellazione | 1800 | 800.– |
-| Art. 50*a* cpv. 3 Art. 14 | LPM O-DOP/ IGP[^13] | Tasse riscosse in relazione al registro delle indicazioni geografiche: |  |  |
+| Art. 50*b* cpv. 3 Art. 14 | LPM O-DOP/ IGP[^13] | Tasse riscosse in relazione al registro delle indicazioni geografiche: |  |  |
 |  |  | – Tassa d’iscrizione | 1900 | 4000.– |
 |  |  | – Tassa di opposizione | 1930 | 2000.– |
 |  |  | – Tassa per la modifica dell’elenco degli obblighi | 1960 | 800.– |
