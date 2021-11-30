@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191741/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation du Conseil-exécutif (Ordonnance d'organisation CE;
 OO CE)
-du 18.10.1995 (état au 01.11.2020)
+du 18.10.1995 (état au 01.12.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 50, lettre ade la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
@@ -41,18 +41,20 @@ de réflexion.
 
 Chaque membre du Conseil-exécutif peut demander au président ou à la présidente du gouvernement la convocation d'une séance.
 
-2 Président ou présidente du gouvernement
-Art. 3
+1a Délibérations par téléphone, visioconférence ou par d'autres
+moyens *
+Art. 2a *
 1
-Le président ou la présidente veille à ce que les affaires soient présentées et
-traitées d'une manière expéditive et à ce qu'elles soient coordonnées quant
-aux délais et à leur contenu.
+Lorsque les circonstances l'exigent, le Conseil-exécutif peut délibérer des affaires par conférence téléphonique, par visioconférence ou par d'autres
+moyens tels que par écrit, à savoir par voie de circulation (art. 4, al. 4 LOCA2)).
 
 1)
 
 RSB 152.01
+RSB 152.01
 * Tableaux des modifications à la fin du document
 95-82
+2)
 
 152.11
 
@@ -60,17 +62,54 @@ RSB 152.01
 
 2
 
+Les membres du Conseil-exécutif, le chancelier ou la chancelière ainsi que le
+chef ou la cheffe de la communication du Conseil-exécutif utilisent uniquement
+les outils informatiques et les moyens de communication
+a
+b
+
+qui ont été mis à disposition du personnel cantonal par le canton ou
+dont l'utilisation à des fins professionnelles est autorisée par les autorités
+compétentes conformément à l'ordonnance du 24 janvier 2018 sur les
+technologies de l'information et de la télécommunication de l'administration cantonale (OTIC)3).
+3
+Ils garantissent que le contenu n'est pas divulgué à des tiers. L'enregistrement des séances est interdit.
+
+2 Président ou présidente du gouvernement
+Art. 3
+1
+Le président ou la présidente veille à ce que les affaires soient présentées et
+traitées d'une manière expéditive et à ce qu'elles soient coordonnées quant
+aux délais et à leur contenu.
+1a
+
+Il ou elle fixe le mode de délibération au sens de l'article 4, alinéa 4 LOCA
+d'entente avec le chancelier ou la chancelière. *
+1b
+
+Dans le cas de décisions présidentielles au sens de l'article 15, alinéa 1
+LOCA, la Direction dont émane la proposition ou la Chancellerie d'Etat doit expliquer au président ou à la présidente pourquoi la délibération ne peut pas
+avoir lieu. *
+2
+
 Le président ou la présidente a la compétence exclusive de régler les affaires
-suivantes, de caractère formel:
+suivantes, de caractère formel: *
 a
 b
 c
-d
 
 constatation de la non-utilisation des délais référendaires,
 promotion d'officiers ou d'officières de l'armée,
 acceptation de démissions présentées par les représentants ou les représentantes de l'Etat dans des commissions,
-décisions concernant les logements de service (art. 57, 2e al. de l'ordonnance du 12 mai 1993 sur le personnel1)).
+d * décisions concernant les logements de service.
+
+3)
+
+RSB 152.042
+
+3
+
+152.11
 
 3 Délibérations
 Art. 4
@@ -98,16 +137,6 @@ Conseil-exécutif complètes à inscrire à l'ordre du jour de la séance de la 
 
 L'ensemble des affaires du Conseil-exécutif complètes constitue l'ordre du
 jour de la séance. *
-
-1)
-
-Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01; actuellement O du 18. 5.
-2005 sur le personnel (OPers); RSB 153.011.1
-
-3
-
-152.11
-
 Art. 7
 Mode de traitement des affaires
 1
@@ -121,20 +150,25 @@ manuscrite. *
 Les affaires qui peuvent être traitées d'une manière groupée ne donnent pas
 lieu à un rapport. En outre, certains objets peuvent être mis à l'ordre du jour à
 des fins de discussion ne débouchant pas sur un arrêté. *
+
+152.11
+
+4
+
 Art. 8
 Corapports
 1
 Le résultat de la procédure de corapport doit être porté à la connaissance du
-Conseil-exécutif dans la lettre concernant l’inscription du projet à l’ordre du
-jour. *
+Conseil-exécutif dans la fiche signalétique de l'affaire à l’ordre du jour et le cas
+échéant dans une lettre d'accompagnement, un tableau d'évaluation ou dans
+d'autres documents idoines. *
 2
 
-Les corapports qui expriment une divergence dans des affaires importantes
-doivent être versés au dossier.
+Tous les corapports et éventuelles réponses aux corapports doivent compléter l'affaire. *
 3
 
-Chaque membre du Conseil-exécutif ainsi que le chancelier ou la chancelière
-doivent avoir accès à tous les corapports.
+…*
+
 Art. 9
 Chancelier ou chancelière
 1
@@ -159,11 +193,6 @@ Signature des décisions
 1
 Les arrêtés du Conseil-exécutif ne sont signés que lorsqu’ils sont édictés
 sous forme de lettres.
-
-152.11
-
-4
-
 2
 
 Les arrêtés édictés sous forme de lettres sont signés en principe par le pré sident ou la présidente du Conseil-exécutif et par le chancelier ou la chance lière.
@@ -176,6 +205,11 @@ Art. 10a * Notification des décisions
 La Chancellerie d’Etat transmet les arrêtés du Conseil-exécutif à la Direction
 qui a fait la proposition; cette dernière les notifie aux destinataires. Les lettres
 du Conseil-exécutif sont expédiées par la Chancellerie d’Etat.
+
+5
+
+152.11
+
 Art. 11
 Information du public
 1
@@ -199,6 +233,9 @@ Art. 13
 Forme
 1
 Les votations se font à main levée. L'abstention n'est pas admise.
+2
+
+Pour les modes de délibération au sens de l'article 4, alinéa 4 LOCA, les votations peuvent se faire par un autre moyen adapté, autrement qu'à main levée. *
 Art. 14
 Affaires non contestées
 1
@@ -208,11 +245,6 @@ Affaires contestées
 1
 Lorsque l'affaire est contestée, elle est soumise au vote. L'ordre des votes est
 régi par les dispositions y relatives du Règlement du Grand Conseil, applicables par analogie.
-
-5
-
-152.11
-
 2
 
 Chaque membre a le droit de faire mentionner dans le procès-verbal des décisions qu'il s'est prononcé contre un arrêté. *
@@ -226,6 +258,13 @@ En règle générale, les nominations se font à main levée.
 
 Elles se font au scrutin secret, si un membre du gouvernement le demande.
 
+152.11
+
+6
+
+3
+
+Pour les modes de délibération au sens de l'article 4, alinéa 4 LOCA, les nominations peuvent se faire par un autre moyen adapté, autrement qu'à main levée ou avec un bulletin de vote. *
 Art. 17
 Majorité
 1
@@ -258,14 +297,6 @@ collège et ne disposent pas d'un pouvoir de décision propre.
 Les procès-verbaux et les documents de travail des cellules de réflexion sont
 à la disposition de tous les membres du Conseil-exécutif ainsi que du chancelier ou de la chancelière.
 
-1)
-
-RSB 152.01
-
-152.11
-
-6
-
 7 Rapports avec les Directions
 Art. 20
 Délai pour l'attribution des Directions; suppléance
@@ -275,9 +306,17 @@ Après chaque élection de renouvellement général, le Conseil-exécutif procè
 
 Lorsqu'il s'agit d'une élection complémentaire, cette attribution a lieu lors de la
 première séance qui suit l'entrée en fonctions de la personne élue ou des personnes élues.
+1)
+
+RSB 152.01
+
+7
+
+152.11
+
 3
 
-Le Conseil-exécutif désigne un suppléant ou une suppléante pour chaque directeur ou directrice (art. 8 LOCA1)).
+Le Conseil-exécutif désigne un suppléant ou une suppléante pour chaque directeur ou directrice (art. 8 LOCA2)).
 4
 
 Dans des cas spéciaux, le Conseil-exécutif peut désigner un suppléant ou
@@ -312,15 +351,6 @@ e * la Conférence des finances et du controlling (FICON),
 f * la Conférence des statistiques.
 2
 Il règle plus en détail leur domaine d'activité et leur organisation par voie d'ordonnance ou de règlement. *
-
-1)
-
-RSB 152.01
-
-7
-
-152.11
-
 Art. 23
 Calendrier des actes législatifs
 1
@@ -332,6 +362,14 @@ Suivi législatif
 Tous les projets d’actes législatifs sont soumis à l’examen formel et matériel
 du Service de législation, des affaires jurassiennes et du bilinguisme de la
 Chancellerie d’Etat.
+
+2)
+
+RSB 152.01
+
+152.11
+
+8
 
 8 Dispositions finales
 Art. 25
@@ -364,9 +402,9 @@ Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-152.11
+9
 
-8
+152.11
 
 Tableau des modifications par date de décision
 Décision
@@ -399,6 +437,17 @@ Décision
 21.11.2018
 02.09.2020
 02.09.2020
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
 
 Entrée en vigueur
 01.01.1996
@@ -430,6 +479,17 @@ Entrée en vigueur
 01.01.2019
 01.11.2020
 01.11.2020
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 
 Elément
 
@@ -466,6 +526,17 @@ Art. 9 al. 4
 Art. 15 al. 2
 Art. 21 al. 1
 Art. 21 al. 2
+Titre 1a
+Art. 2a
+Art. 3 al. 1a
+Art. 3 al. 1b
+Art. 3 al. 2
+Art. 3 al. 2, d
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 13 al. 2
+Art. 16 al. 3
 
 première version
 modifié
@@ -496,6 +567,17 @@ abrogé
 modifié
 modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
 
 95-82
 08-73
@@ -526,10 +608,21 @@ modifié
 18-094
 20-091
 20-091
-
-9
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
 
 152.11
+
+10
 
 Tableau des modifications par disposition
 Elément
@@ -537,6 +630,12 @@ Elément
 Décision
 
 Texte législatif
+Titre 1a
+Art. 2a
+Art. 3 al. 1a
+Art. 3 al. 1b
+Art. 3 al. 2
+Art. 3 al. 2, d
 Art. 5 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
@@ -544,6 +643,9 @@ Art. 7 al. 1
 Art. 7 al. 1
 Art. 7 al. 2
 Art. 8 al. 1
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
 Art. 9 al. 3
 Art. 9 al. 3, a
 Art. 9 al. 3, b
@@ -553,7 +655,9 @@ Art. 9 al. 4
 Art. 10
 Art. 10a
 Art. 11 al. 2
+Art. 13 al. 2
 Art. 15 al. 2
+Art. 16 al. 3
 Art. 21 al. 1
 Art. 21 al. 2
 Art. 22 al. 1
@@ -567,6 +671,12 @@ Art. 22 al. 2
 Art. 24
 
 18.10.1995
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
 29.10.2008
 21.11.2018
 21.11.2018
@@ -574,6 +684,9 @@ Art. 24
 21.11.2018
 21.11.2018
 02.12.2009
+20.10.2021
+20.10.2021
+20.10.2021
 21.11.2018
 21.11.2018
 21.11.2018
@@ -583,7 +696,9 @@ Art. 24
 13.03.2013
 13.03.2013
 02.07.2008
+20.10.2021
 21.11.2018
+20.10.2021
 02.09.2020
 02.09.2020
 24.01.2018
@@ -598,6 +713,12 @@ Art. 24
 
 Entrée en vigueur
 01.01.1996
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2009
 01.01.2019
 01.01.2019
@@ -605,6 +726,9 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.02.2010
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2019
 01.01.2019
 01.01.2019
@@ -614,7 +738,9 @@ Entrée en vigueur
 01.10.2013
 01.10.2013
 01.08.2008
+01.12.2021
 01.01.2019
+01.12.2021
 01.11.2020
 01.11.2020
 01.03.2018
@@ -632,6 +758,10 @@ Modification
 Référence ROB
 
 première version
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -639,6 +769,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 introduit
 introduit
@@ -648,7 +783,9 @@ abrogé
 modifié
 introduit
 modifié
+introduit
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -662,6 +799,12 @@ modifié
 modifié
 
 95-82
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
 08-122
 18-094
 18-094
@@ -669,6 +812,9 @@ modifié
 18-094
 18-094
 10-1
+21-087
+21-087
+21-087
 18-094
 18-094
 18-094
@@ -678,7 +824,9 @@ modifié
 13-19
 13-19
 08-73
+21-087
 18-094
+21-087
 20-091
 20-091
 18-012
@@ -690,3 +838,7 @@ modifié
 18-012
 18-012
 14-28
+
+11
+
+152.11

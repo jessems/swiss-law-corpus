@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191741/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation des Regierungsrates (Organisationsverordnung
 RR; OrV RR)
-vom 18.10.1995 (Stand 01.11.2020)
+vom 18.10.1995 (Stand 01.12.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 50 Buchstabe a des Gesetzes vom 20. Juni 1995 über die
@@ -43,16 +43,20 @@ Klausursitzungen fest.
 Jedes Mitglied des Regierungsrates kann bei der Regierungspräsidentin oder
 beim Regierungspräsidenten die Einberufung einer Sitzung verlangen.
 
-2 Regierungspräsidentin oder Regierungspräsident
-Art. 3
+1a Verhandlungen in Form von Telefon- oder Videokonferenzen
+oder mit anderen Mitteln *
+Art. 2a *
 1
-Die Regierungspräsidentin oder der Regierungspräsident sorgt für beförderliche Vorlage und Erledigung der Geschäfte sowie für deren zeitliche und sachliche Koordination.
-
+Wenn die Umstände es erfordern, finden die Sitzungen des Regierungsrates
+in Form von Telefon- oder Videokonferenzen oder mit anderen Mitteln wie
+schriftlich in Form eines Zirkulationsverfahrens (Art. 4 Abs. 4 OrG 2)) statt.
 1)
 
 BSG 152.01
+BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 95-82
+2)
 
 152.11
 
@@ -60,18 +64,53 @@ BSG 152.01
 
 2
 
-Die Präsidentin oder der Präsident regelt die folgenden formellen Geschäfte
-in alleiniger Kompetenz:
+Die Mitglieder des Regierungsrates, die Staatsschreiberin oder der Staatsschreiber sowie die oder der Kommunikationsbeauftragte des Regierungsrates
+nutzen nur die Informatik- und Telekommunikationsmittel, die
+a
+b
+
+den Kantonsangestellten vom Kanton zur Verfügung gestellt werden, oder
+von den zuständigen Fachbehörden gemäss der Verordnung vom 24. Januar 2018 über die Informations- und Telekommunikationstechnik der
+Kantonsverwaltung (ICTV)2) für die dienstliche Nutzung zugelassen sind.
+3
+Sie sind dafür verantwortlich, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können. Eine Aufzeichnung der Sitzung ist unzulässig.
+
+2 Regierungspräsidentin oder Regierungspräsident
+Art. 3
+1
+Die Regierungspräsidentin oder der Regierungspräsident sorgt für beförderliche Vorlage und Erledigung der Geschäfte sowie für deren zeitliche und sachliche Koordination.
+1a
+
+Sie oder er legt die Verhandlungsart gemäss Artikel 4 Absatz 4 OrG 3) in Absprache mit der Staatsschreiberin oder dem Staatsschreiber fest. *
+1b
+
+Bei Präsidialentscheiden gemäss Artikel 15 Absatz 1 OrG 4) hat die antragstellende Direktion beziehungsweise Staatskanzlei zuhanden der Regierungspräsidentin oder des Regierungspräsidenten zu begründen, weshalb die
+Durchführung einer Verhandlung nicht möglich ist. *
+2
+
+Die Regierungspräsidentin oder der Regierungspräsident regelt die folgenden
+formellen Geschäfte in alleiniger Kompetenz: *
 a
 b
 c
-d
+d*
+
+2)
+3)
+4)
 
 Feststellung der Nichtergreifung eines Referendums,
 Beförderung von Angehörigen des Offizierskorps der Armee,
 Annahme der Rücktritte von Kantonsvertretungen aus Kommissionen,
-Beschlüsse betreffend Dienstwohnungen (Art. 57 Abs. 2 der Verordnung
-vom 12. Mai 1993 über das öffentliche Dienstrecht1)).
+Beschlüsse betreffend Dienstwohnungen.
+
+BSG 152.042
+BSG 152.01
+BSG 152.01
+
+3
+
+152.11
 
 3 Beratungen
 Art. 4
@@ -82,7 +121,8 @@ Dazu gehören insbesondere die Festlegung der Regierungspolitik, grundlegende Pl
 2
 
 Die Mitglieder des Regierungsrates informieren das Kollegium frühzeitig über
-Vorkommnisse von wesentlicher Bedeutung im Verantwortungsbereich ihrer Direktion.
+Vorkommnisse von wesentlicher Bedeutung im Verantwortungsbereich ihrer
+Direktion.
 Art. 5
 Ausstand
 1
@@ -95,16 +135,6 @@ traktandiert werden sollen. *
 2
 
 Die Zusammenstellung aller Regierungsratsgeschäfte bildet die Traktandenliste der Sitzung. *
-
-1)
-
-Aufgehoben durch Personalgesetz vom 16. 9. 2004, BSG 153.01; jetzt Personalverordnung
-vom 18. 5. 2005; BSG 153.011.1
-
-3
-
-152.11
-
 Art. 7
 Beratung der Geschäfte
 1
@@ -117,18 +147,23 @@ sind handschriftlich freizugeben. *
 Für Geschäfte, die gemeinsam behandelt werden können (Blockgeschäfte),
 brauchen keine Vorträge erstellt zu werden. Im Übrigen können auch Geschäfte traktandiert werden, die der Aussprache dienen und zu keinem Beschluss
 führen. *
+
+152.11
+
+4
+
 Art. 8
 Mitberichte
 1
-Das Ergebnis des Mitberichtsverfahrens ist dem Regierungsrat in einem Begleitschreiben zur Traktandierung der Vorlage zur Kenntnis zu bringen. *
+Das Ergebnis des Mitberichtsverfahrens ist dem Regierungsrat bei der Traktandierung des Geschäfts im Begleitblatt und allenfalls in einem Begleitschreiben, einer Auswertungstabelle oder durch andere geeignete Dokumente zur
+Kenntnis zu bringen. *
 2
 
-Mitberichte, in welchen in wesentlichen Fragen abweichende Auffassungen
-vertreten werden, sind dem Dossier beizulegen.
+Alle Mitberichte und allfällige Mitberichtsantworten sind dem Geschäft beizulegen. *
 3
 
-Die Mitberichte müssen jedem Mitglied des Regierungsrates sowie der
-Staatsschreiberin oder dem Staatsschreiber zugänglich sein.
+…*
+
 Art. 9
 Staatsschreiberin, Staatsschreiber
 1
@@ -148,11 +183,6 @@ c * allfällige Bemerkungen zu deren Behandlung,
 d * Beschlüsse des Regierungsrates.
 4
 …*
-
-152.11
-
-4
-
 Art. 10 *
 Unterzeichnung der Beschlüsse
 1
@@ -164,6 +194,11 @@ Die in Briefform erlassenen Beschlüsse werden grundsätzlich von der Regierungs
 
 Administrative Beschlüsse in Briefform werden von der Staatsschreiberin oder
 vom Staatsschreiber unterzeichnet.
+
+5
+
+152.11
+
 Art. 10a * Eröffnung der Beschlüsse
 1
 Die Staatskanzlei stellt die Beschlüsse des Regierungsrates den antragstellenden Direktionen zu, die sie den Betroffenen eröffnet. Schreiben des Regierungsrates werden durch die Staatskanzlei versandt.
@@ -190,15 +225,13 @@ Form
 1
 Die Abstimmungen erfolgen offen und durch Handzeichen. Stimmenthaltung
 ist nicht zulässig.
+2
+
+Bei den Verhandlungsarten gemäss Artikel 4 Absatz 4 OrG 1) können die Abstimmungen auf andere geeignete Weise als durch Handzeichen erfolgen. *
 Art. 14
 Unbestrittene Geschäfte
 1
 Wenn ein Geschäft unbestritten ist, gilt der Antrag als angenommen.
-
-5
-
-152.11
-
 Art. 15
 Bestrittene Geschäfte
 1
@@ -207,6 +240,13 @@ Abstimmungen richtet sich sinngemäss nach den entsprechenden Bestimmungen der G
 2
 
 Jedes Mitglied des Regierungsrates ist berechtigt, im Beschlussprotokoll vermerken zu lassen, dass es sich gegen einen Beschluss ausgesprochen hat. *
+1)
+
+BSG 152.01
+
+152.11
+
+6
 
 5 Ernennungen
 Art. 16
@@ -216,6 +256,9 @@ Die Ernennungen erfolgen offen und durch Handzeichen.
 2
 
 Auf Verlangen eines Mitglieds des Regierungsrates wird die Ernennung geheim mit Wahlzetteln durchgeführt.
+3
+
+Bei den Verhandlungsarten gemäss Artikel 4 Absatz 4 OrG 1) können die Ernennungen auf andere geeignete Weise als durch Handzeichen oder mit Wahlzetteln erfolgen. *
 Art. 17
 Mehrheit
 1
@@ -228,7 +271,7 @@ Wahlgang. Ernannt ist, wer die relative Mehrheit der Stimmen auf sich vereinigt
 hat. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
 2
 
-Artikel 5 Absatz 2 OrG1) bleibt vorbehalten.
+Artikel 5 Absatz 2 OrG2) bleibt vorbehalten.
 
 6 Ausschüsse
 Art. 19
@@ -238,20 +281,21 @@ Ausschüsse können Personen aus der Verwaltung sowie aussenstehende Dritte zur 
 2
 
 Die Ausschüsse bereiten die Dossiers vor, die dem Kollegium zur Beschlussfassung vorgelegt werden. Sie verfügen über keine eigene Entscheidungsbefugnis.
-
-1)
-
-BSG 152.01
-
-152.11
-
-6
-
 3
 
 Die Protokolle und Arbeitsunterlagen der Ausschüsse stehen allen Mitgliedern
 des Regierungsrates sowie der Staatsschreiberin oder dem Staatsschreiber
 zur Verfügung.
+
+1)
+2)
+
+BSG 152.01
+BSG 152.01
+
+7
+
+152.11
 
 7 Beziehungen zu den Direktionen
 Art. 20
@@ -264,7 +308,7 @@ Nach Ersatzwahlen erfolgt die Zuteilung der Direktionen in der ersten Sitzung
 nach Amtsantritt der neugewählten Mitglieder des Regierungsrates.
 3
 
-Der Regierungsrat bestimmt für jede Direktorin und jeden Direktor eine Stellvertretung (Art. 8 OrG1)).
+Der Regierungsrat bestimmt für jede Direktorin und jeden Direktor eine Stellvertretung (Art. 8 OrG2)).
 4
 
 In besonderen Fällen kann der Regierungsrat eine ausserordentliche Stellvertreterin oder einen ausserordentlichen Stellvertreter bezeichnen.
@@ -289,27 +333,25 @@ a*
 b*
 c*
 d*
-e*
-f*
-1)
 
 die Generalsekretärenkonferenz (GSK),
 den Strategischen ICT-Ausschuss (SIA),
 die Kantonale Beschaffungskonferenz (KBK),
 die Konferenz der Personalverantwortlichen der Direktionen, der Staatskanzlei, der Justiz und der Hochschulen (PEKO),
-die Finanz- und Controllingkonferenz (FICON),
-die Statistikkonferenz.
+e * die Finanz- und Controllingkonferenz (FICON),
+f * die Statistikkonferenz.
+2
+Er regelt ihren Tätigkeitsbereich und ihre Organisation durch Verordnung oder
+durch Reglement näher. *
+
+2)
 
 BSG 152.01
 
-7
-
 152.11
 
-2
+8
 
-Er regelt ihren Tätigkeitsbereich und ihre Organisation durch Verordnung oder
-durch Reglement näher. *
 Art. 23
 Vorlagenplanung
 1
@@ -351,9 +393,9 @@ Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 
-152.11
+9
 
-8
+152.11
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -386,6 +428,17 @@ Beschluss
 21.11.2018
 02.09.2020
 02.09.2020
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
 
 Inkrafttreten
 01.01.1996
@@ -417,6 +470,17 @@ Inkrafttreten
 01.01.2019
 01.11.2020
 01.11.2020
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 
 Element
 Erlass
@@ -448,6 +512,17 @@ Art. 9 Abs. 4
 Art. 15 Abs. 2
 Art. 21 Abs. 1
 Art. 21 Abs. 2
+Titel 1a
+Art. 2a
+Art. 3 Abs. 1a
+Art. 3 Abs. 1b
+Art. 3 Abs. 2
+Art. 3 Abs. 2, d
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 13 Abs. 2
+Art. 16 Abs. 3
 
 Änderung
 Erstfassung
@@ -479,6 +554,17 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 95-82
@@ -510,14 +596,31 @@ BAG-Fundstelle
 18-094
 20-091
 20-091
-
-9
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
 
 152.11
+
+10
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Titel 1a
+Art. 2a
+Art. 3 Abs. 1a
+Art. 3 Abs. 1b
+Art. 3 Abs. 2
+Art. 3 Abs. 2, d
 Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
@@ -525,6 +628,9 @@ Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
 Art. 9 Abs. 3
 Art. 9 Abs. 3, a
 Art. 9 Abs. 3, b
@@ -534,7 +640,9 @@ Art. 9 Abs. 4
 Art. 10
 Art. 10a
 Art. 11 Abs. 2
+Art. 13 Abs. 2
 Art. 15 Abs. 2
+Art. 16 Abs. 3
 Art. 21 Abs. 1
 Art. 21 Abs. 2
 Art. 22 Abs. 1
@@ -549,6 +657,12 @@ Art. 24
 
 Beschluss
 18.10.1995
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
+20.10.2021
 29.10.2008
 21.11.2018
 21.11.2018
@@ -556,6 +670,9 @@ Beschluss
 21.11.2018
 21.11.2018
 02.12.2009
+20.10.2021
+20.10.2021
+20.10.2021
 21.11.2018
 21.11.2018
 21.11.2018
@@ -565,7 +682,9 @@ Beschluss
 13.03.2013
 13.03.2013
 02.07.2008
+20.10.2021
 21.11.2018
+20.10.2021
 02.09.2020
 02.09.2020
 24.01.2018
@@ -580,6 +699,12 @@ Beschluss
 
 Inkrafttreten
 01.01.1996
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2009
 01.01.2019
 01.01.2019
@@ -587,6 +712,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.02.2010
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2019
 01.01.2019
 01.01.2019
@@ -596,7 +724,9 @@ Inkrafttreten
 01.10.2013
 01.10.2013
 01.08.2008
+01.12.2021
 01.01.2019
+01.12.2021
 01.11.2020
 01.11.2020
 01.03.2018
@@ -611,6 +741,10 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -618,6 +752,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -627,7 +766,9 @@ aufgehoben
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -642,6 +783,12 @@ geändert
 
 BAG-Fundstelle
 95-82
+21-087
+21-087
+21-087
+21-087
+21-087
+21-087
 08-122
 18-094
 18-094
@@ -649,6 +796,9 @@ BAG-Fundstelle
 18-094
 18-094
 10-1
+21-087
+21-087
+21-087
 18-094
 18-094
 18-094
@@ -658,7 +808,9 @@ BAG-Fundstelle
 13-19
 13-19
 08-73
+21-087
 18-094
+21-087
 20-091
 20-091
 18-012
