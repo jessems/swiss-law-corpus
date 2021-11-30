@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.1"
 title: "Gesetz über die Organisation des Staatsrates und der Verwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/4991/show_as_json"
+version: "2021-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/6968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5914"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Organisation des Staatsrates und der Verwaltung
 
 (SVOG)
 
-vom 16.10.2001 (Fassung in Kraft getreten am 01.01.2017)
+vom 16.10.2001 (Fassung in Kraft getreten am 01.12.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -58,7 +58,7 @@ beschliesst:
 <sup>1</sup> Der Staatsrat führt die Politik und leitet die öffentlichen Angelegenheiten des Kantons, indem er insbesondere:
 
 - a) die für die nachhaltige Entwicklung des Kantons geeigneten Initiativen ergreift und für die Entfaltung seiner Bevölkerung sorgt;
-- b) die staatliche Tätigkeit plant, insbesondere indem er für jede Legislaturperiode gleichzeitig ein Regierungsprogramm und einen Finanzplan verabschiedet, die er dem Grossen Rat zur Kenntnisnahme unterbreitet;
+- b) die staatliche Tätigkeit plant, insbesondere indem er für jede Legislaturperiode ein Regierungsprogramm und einen Finanzplan verabschiedet, die er dem Grossen Rat zur Kenntnisnahme unterbreitet; der Finanzplan wird 10 Monate nach Amtsantritt der Mitglieder des Staatsrates vorgelegt;
 - c) gemäss der einschlägigen Gesetzgebung den Finanzhaushalt des Staates führt;
 - d) für die Aufrechterhaltung der öffentlichen Ordnung und Sicherheit sorgt;
 - e) für die Zusammenarbeit und die Koordination mit dem Bund, den anderen Kantonen, den Nachbarregionen und den Gemeinden sowie mit dem Ausland sorgt;
@@ -143,7 +143,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Staatsrates werden nach den Bestimmungen der Verfassung, des Gesetzes über die Ausübung der politischen Rechte und des Grossratsgesetzes gewählt und vereidigt.
 
-<sup>2</sup> Sie treten ihr Amt unmittelbar nach der Vereidigung an.
+<sup>2</sup> Sie treten ihr Amt am ersten Tag des Monats an, der auf ihre Vereidigung folgt.
 
 <sup>3</sup> Die bisherigen Mitglieder bleiben in der Regel bis zum Amtsantritt ihrer Nachfolgerinnen und Nachfolger im Amt.
 
@@ -409,13 +409,23 @@ beschliesst:
 - b) sachliche und politische Ausgewogenheit unter den Direktionen;
 - c) Beziehungen mit den anderen Kantonen und dem Bund.
 
-###### Art. 47 Direktionen – Zuteilung
+###### Art. 47 Zuteilung der Direktionen – Grundsätze
 
 <sup>1</sup> Der Staatsrat verteilt die Direktionen zu Beginn jeder Legislaturperiode und jedesmal, wenn es die Umstände rechtfertigen, auf seine Mitglieder, insbesondere nach Ersatzwahlen.
 
 <sup>2</sup> Er bezeichnet für jede Direktion aus seiner Mitte eine Stellvertreterin oder einen Stellvertreter der Vorsteherin oder des Vorstehers.
 
 <sup>3</sup> Bei der Aufteilung trägt der Staatsrat soweit möglich den Wünschen seiner Mitglieder Rechnung; diese sind jedoch verpflichtet, die Direktion und die Stellvertretung, die ihnen übertragen werden, zu übernehmen.
+
+###### Art. 47a Zuteilung der Direktionen – Verfahren bei einer Wahl
+
+<sup>1</sup> Nach einer Wahl treten die Mitglieder des neu konstituierten Staatsrates unverzüglich zusammen, um die Zuteilung der Direktionen und die Stellvertretungen zu organisieren. Dabei werden sie von der Staatskanzlei unterstützt.
+
+<sup>2</sup> Folgt die Zuteilung auf eine allgemeine Wahl, so wird die Sitzung von der amtierenden Vizepräsidentin oder vom amtierenden Vizepräsidenten geleitet, sofern sie oder er wiedergewählt wurde. Andernfalls hat das amtsälteste Mitglied den Vorsitz; wenn nötig gilt Artikel 16 über die Rangfolge.
+
+<sup>3</sup> Folgt die Zuteilung auf eine Ergänzungswahl, so richtet sich die Leitung der Sitzung nach den ordentlichen Vorschriften (Art. 22 und 24).
+
+<sup>4</sup> Die Zuteilung der Direktionen und der Stellvertretungen wird nach dem Amtsantritt des neu konstituierten Staatsrates formal beschlossen. Sie kann der Öffentlichkeit jedoch mitgeteilt werden, sobald sie bekannt ist.
 
 ###### Art. 48 Staatskanzlei
 
@@ -725,6 +735,10 @@ BL/AGS 2001 f 445 / d 451
 | 09.09.2009 | Art. 41 | geändert | 01.01.2011 | 2009_096 |
 | 04.10.2016 | Art. 12 | geändert | 01.01.2017 | 2016_123 |
 | 04.10.2016 | Art. 54 | geändert | 01.01.2017 | 2016_123 |
+| 07.09.2021 | Art. 3 Abs. 1, b) | geändert | 01.12.2021 | 2021_107 |
+| 07.09.2021 | Art. 11 Abs. 2 | geändert | 01.12.2021 | 2021_107 |
+| 07.09.2021 | Art. 47 | Titel geändert | 01.12.2021 | 2021_107 |
+| 07.09.2021 | Art. 47a | eingefügt | 01.12.2021 | 2021_107 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -733,12 +747,14 @@ BL/AGS 2001 f 445 / d 451
 | Erlass | Grunderlass | 16.10.2001 | 01.01.2002 | BL/AGS 2001 f 445 / d 451 |
 | Ingress | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 2 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 3 Abs. 1, b) | geändert | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 5 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 6a | eingefügt | 12.06.2007 | 01.01.2008 | 2007_066 |
 | Art. 7 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 8 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 9 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 11 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
+| Art. 11 Abs. 2 | geändert | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 12 | geändert | 15.06.2004 | 01.09.2004 | 2004_075 |
 | Art. 12 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 12 | geändert | 04.10.2016 | 01.01.2017 | 2016_123 |
@@ -760,6 +776,8 @@ BL/AGS 2001 f 445 / d 451
 | Art. 39 | geändert | 06.09.2006 | 01.01.2007 | 2006_099 |
 | Art. 41 | geändert | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 46 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
+| Art. 47 | Titel geändert | 07.09.2021 | 01.12.2021 | 2021_107 |
+| Art. 47a | eingefügt | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 48 | geändert | 19.11.2004 | 01.06.2005 | 2004_141 |
 | Art. 48 | geändert | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 54 | geändert | 04.10.2016 | 01.01.2017 | 2016_123 |
