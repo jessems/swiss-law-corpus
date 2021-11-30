@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordinanza del DFI del 2 maggio 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza del DFI sull'attribuzione di organi)"
 lang: "it"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20171115/it/xml/fedlex-data-admin-ch-eli-cc-2007-282-20171115-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2007-282-20211201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>concernente l’attribuzione di organi per il trapianto
 
 (Ordinanza del DFI sull’attribuzione di organi)
 
-del 2 maggio 2007 (Stato 15 novembre 2017) (Stato 15 novembre 2017)
+del 2 maggio 2007 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
 
 Il Dipartimento federale dell’interno,
 
@@ -29,8 +29,8 @@ ordina:
 
 Ai sensi della presente ordinanza si intende per:
 
-- a. *organi di qualità adeguata:* organi che, a causa dei loro requisiti medici, possono essere attribuiti soltanto a una cerchia ristretta di riceventi;
-- b.[^2] *anticorpi anti-HLA preformati:* sostanze immunitarie endogene circolanti nel sangue rivolte contro cellule umane estranee e che in caso di trapianto possono provocare la distruzione dell’organo trapiantato;
+- a.[^2] *...*
+- b.[^3] *anticorpi anti-HLA preformati:* sostanze immunitarie endogene circolanti nel sangue rivolte contro cellule umane estranee e che in caso di trapianto possono provocare la distruzione dell’organo trapiantato;
 - c. *locus HLA:* sito del cromosoma in cui risiedono i geni per le caratteristiche antigeniche tissutali.
 
 # Capitolo 2: Criteri di attribuzione e priorità
@@ -41,7 +41,7 @@ Ai sensi della presente ordinanza si intende per:
 
 Un organo può essere attribuito a un neonato o a un bambino in tenera età il cui gruppo sanguigno non è compatibile, se il rappresentante legale lo consente.
 
-###### Art. 3[^3] Inizio del tempo d’attesa
+###### Art. 3[^4] Inizio del tempo d’attesa
 
 <sup>1</sup>
 
@@ -70,7 +70,7 @@ Se il ricorso di un paziente contro una decisione di non iscrizione nella lista 
 
 <sup>6</sup> Se il ricorso di un paziente contro una decisione di cancellazione dalla lista d’attesa emessa dal centro di trapianto è accolto, il periodo decorso dalla cancellazione è computato come tempo d’attesa.
 
-###### Art. 3a[^4] Calcolo e delimitazione del tempo d’attesa
+###### Art. 3a[^5] Calcolo e delimitazione del tempo d’attesa
 
 <sup>1</sup> Il periodo in cui un paziente non può temporaneamente subire un trapianto è computato come tempo d’attesa.
 
@@ -133,19 +133,14 @@ Se più pazienti presentano lo stesso grado di priorità, il cuore è attribuito
 
 <sup>1</sup>
 
-Se non vi è un’urgenza medica, il polmone di ottima qualità è attribuito:
+Se non vi è un’urgenza medica, il polmone è attribuito:[^6]
 
 - a. in primo luogo a pazienti che necessitano di un trapianto combinato del polmone e del cuore;
-- b.[^5] in secondo luogo a pazienti affetti da ipertonia polmonare;
-- c.[^6] in terzo luogo a pazienti d’età inferiore a 40 anni, se il donatore ha meno di 40 anni;
-- d.[^7] in quarto luogo a pazienti affetti da fibrosi polmonare.
+- b.[^7] in secondo luogo a pazienti affetti da ipertonia polmonare;
+- c.[^8] in terzo luogo a pazienti d’età inferiore a 40 anni, se il donatore ha meno di 40 anni;
+- d.[^9] in quarto luogo a pazienti affetti da fibrosi polmonare.
 
-<sup>2</sup>
-
-Il polmone di qualità adeguata è attribuito:
-
-- a.[^8] in primo luogo a pazienti d’età inferiore a 40 anni, se il donatore ha meno di 40 anni;
-- b. in secondo luogo a pazienti affetti da fibrosi polmonare.[^9]
+<sup>2</sup> ...[^10]
 
 ###### Art. 9 Attribuzione in caso di pari grado di priorità
 
@@ -156,7 +151,7 @@ Se più pazienti presentano lo stesso grado di priorità, il polmone è attribui
 - a. in primo luogo a un paziente per il quale è indicato un trapianto multiplo secondo l’articolo 11 dell’ordinanza sull’attribuzione di organi;
 - b. in secondo luogo a un paziente con ossigenazione extracorporea a membrana e con respirazione meccanica invasiva nel reparto di cure intense;
 - c. in terzo luogo a un paziente con gruppo sanguigno 0 o B, se il donatore è del gruppo sanguigno 0;
-- d. in quarto luogo al paziente con il tempo d’attesa più lungo.[^10]
+- d. in quarto luogo al paziente con il tempo d’attesa più lungo.[^11]
 
 <sup>2</sup> Se più pazienti presentano un’urgenza medica ai sensi dell’articolo 7 capoverso 1, il polmone è attribuito al paziente con il maggiore grado di urgenza. Se più pazienti presentano lo stesso grado di urgenza, per l’attribuzione si applica l’ordine di priorità i cui al capoverso 1.
 
@@ -166,17 +161,20 @@ Se più pazienti presentano lo stesso grado di priorità, il polmone è attribui
 
 <sup>1</sup>
 
-È considerato in imminente pericolo di morte, in particolare, il paziente che:
+È considerato in imminente pericolo di morte il paziente che:[^12]
 
 - a. presenta, nei primi 8 giorni dopo un trapianto, un non funzionamento primario del fegato o un non funzionamento dovuto a una trombosi a un’arteria epatica;
 - b. presenta un’insufficienza epatica fulminante acuta;
-- c. è colpito da degenerazione epatolenticolare (Morbo di Wilson) fulminante scompensata.
+- c. è colpito da degenerazione epatolenticolare (Morbo di Wilson) fulminante scompensata;
+- d.[^13] non adempie i criteri di cui alle lettere a-c, ma presenta una prognosi negativa analoga in assenza di trapianto.
+
+<sup>1bis</sup> Il centro di trapianto di fegato competente chiede a tutti gli altri centri di trapianto di fegato in Svizzera se concordano con la classificazione secondo il capoverso 1 lettera d. Qualora i centri non riescano a trovare un’intesa, la decisione spetta al servizio nazionale di attribuzione.[^14]
 
 <sup>2</sup> Un’urgenza medica ha una durata massima di 6 giorni. È prorogata ogni volta di ulteriori 2 giorni se è confermata dal centro di trapianto competente.
 
 <sup>3</sup> Un fegato che non è attribuibile secondo i criteri d’identità o compatibilità del gruppo sanguigno, può essere attribuito a un paziente il cui gruppo sanguigno non è compatibile se egli vi acconsente.
 
-###### Art. 11[^11] Attribuzione secondo un sistema a punti per donatori di età inferiore a 18 anni
+###### Art. 11[^15] Attribuzione secondo un sistema a punti per donatori di età inferiore a 18 anni
 
 <sup>1</sup>
 
@@ -197,7 +195,7 @@ Se il donatore appartiene al gruppo sanguigno 0, all’interno delle priorità d
 
 <sup>3</sup> Se il donatore appartiene a un gruppo sanguigno diverso dal gruppo 0, all’interno delle priorità di cui al capoverso 1 il fegato è attribuito al paziente che ha ottenuto il maggior numero di punti secondo l’allegato 1.
 
-###### Art. 11a[^12] Attribuzione secondo un sistema a punti per donatori di età compresa fra 18 e 49 anni
+###### Art. 11a[^16] Attribuzione secondo un sistema a punti per donatori di età compresa fra 18 e 49 anni
 
 <sup>1</sup> Se per il paziente non vi è un imminente pericolo di morte ai sensi dell’articolo 10 capoverso 1 e se il donatore ha un’età compresa fra 18 e 49 anni, il fegato è attribuito in primo luogo a un paziente di peso corporeo fino a 25 chilogrammi.
 
@@ -205,7 +203,7 @@ Se il donatore appartiene al gruppo sanguigno 0, all’interno delle priorità d
 
 <sup>3</sup> Se il donatore appartiene a un gruppo sanguigno diverso dal gruppo 0, all’interno delle priorità di cui al capoverso 1 il fegato è attribuito al paziente che ha ottenuto il maggior numero di punti secondo l’allegato 1.
 
-###### Art. 11b[^13] Attribuzione secondo un sistema a punti per donatori di età non inferiore a 50 anni
+###### Art. 11b[^17] Attribuzione secondo un sistema a punti per donatori di età non inferiore a 50 anni
 
 Se per il paziente non vi è un imminente pericolo di morte ai sensi dell’articolo 10 capoverso 1 e se il donatore ha un’età non inferiore a 50 anni, il fegato è attribuito:
 
@@ -220,7 +218,7 @@ Se più pazienti presentano lo stesso grado di priorità, il fegato è attribuit
 - b. in secondo luogo a un paziente con il gruppo sanguigno identico a quello del donatore;
 - c. in terzo luogo al paziente con il tempo d’attesa più lungo.
 
-###### Art. 12a[^14] Attribuzione in caso di trapianto multiplo
+###### Art. 12a[^18] Attribuzione in caso di trapianto multiplo
 
 Un rischio di mortalità elevato ai sensi dell’articolo 11 capoverso 1<sup>bis</sup> lettera b dell’ordinanza sull’attribuzione di organi sussiste per i pazienti che hanno ottenuto almeno 25 punti secondo l’allegato 1.
 
@@ -230,7 +228,7 @@ Un rischio di mortalità elevato ai sensi dell’articolo 11 capoverso 1<sup>bis
 
 È considerato in imminente pericolo di morte, in particolare, il paziente che non può o non può più essere sottoposto a dialisi.
 
-###### Art. 13a[^15] Compatibilità del gruppo sanguigno e corrispondenza dell’età
+###### Art. 13a[^19] Compatibilità del gruppo sanguigno e corrispondenza dell’età
 
 <sup>1</sup>
 
@@ -250,7 +248,7 @@ Se il donatore ha più di 60 anni, il rene è attribuito:
 - c. in terzo luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è identico a quello del donatore;
 - d. in quarto luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è compatibile con quello del donatore.
 
-###### Art. 14[^16] Compatibilità tissutale
+###### Art. 14[^20] Compatibilità tissutale
 
 <sup>1</sup>
 
@@ -270,11 +268,11 @@ Il servizio nazionale di attribuzione autorizza solo anticorpi anti-HLA donatore
 
 <sup>4</sup> Il numero di anticorpi anti-HLA donatore specifici da autorizzare deve essere calcolato al momento dell’iscrizione nella lista d’attesa. Esso è ricalcolato ogni volta all’inizio dell’anno civile o quando sono disponibili nuove conoscenze sugli anticorpi anti-HLA donatore specifici di un paziente.
 
-###### Art. 15[^17] Stato infettivo
+###### Art. 15[^21] Stato infettivo
 
 Se i donatori sono risultati negativi al test del virus Epstein-Barr, il rene è attribuito in quarta priorità ai pazienti risultati parimenti negativi al test del virus Epstein-Barr.
 
-###### Art. 15a[^18] Attribuzione secondo un sistema a punti
+###### Art. 15a[^22] Attribuzione secondo un sistema a punti
 
 Il rene va attribuito in quinta priorità ai pazienti che hanno ottenuto il maggior numero di punti secondo l’allegato 2.
 
@@ -287,7 +285,7 @@ Se più pazienti hanno lo stesso grado di priorità, il rene è attribuito come 
 
 ## Sezione 6: Attribuzione di un pancreas e di isole di Langerhans
 
-###### Art. 17[^19] Compatibilità del gruppo sanguigno e corrispondenza dell’età
+###### Art. 17[^23] Compatibilità del gruppo sanguigno e corrispondenza dell’età
 
 <sup>1</sup>
 
@@ -307,11 +305,11 @@ Se il donatore ha più di 60 anni, il pancreas e le isole di Langerhans sono att
 - c. in terzo luogo a pazienti di età inferiore a 20 anni, il cui gruppo sanguigno è identico a quello del donatore;
 - d. in quarto luogo a pazienti di età inferiore a 20 anni, il cui gruppo sanguigno è compatibile con quello del donatore.
 
-###### Art. 18[^20] Attribuzione secondo un sistema a punti
+###### Art. 18[^24] Attribuzione secondo un sistema a punti
 
 Il pancreas e le isole di Langerhans vanno attribuiti in seconda priorità ai pazienti che hanno ottenuto il maggior numero di punti secondo l’allegato 2*a*.
 
-###### Art. 19[^21] Attribuzione in caso di pari grado di priorità
+###### Art. 19[^25] Attribuzione in caso di pari grado di priorità
 
 Se più pazienti hanno lo stesso grado di priorità, il pancreas e le isole di Langerhans sono attribuiti come segue:
 
@@ -347,7 +345,7 @@ Se più pazienti non presentano un’urgenza medica, l’intestino tenue è attr
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-# Disposizione transitoria della modifica del 3 novembre 2010[^22]
+# Disposizione transitoria della modifica del 3 novembre 2010[^26]
 
 <sup>1</sup> L’articolo 3 capoverso 2 si applica anche ai pazienti che all’entrata in vigore della presente modifica erano già iscritti nella lista d’attesa.
 
@@ -501,24 +499,28 @@ Allegato 3
 | – sindrome dell’intestino corto nel bambino o enteropatia congenita con malassorbimento | 3 |
 
 [^1]: RS 810.212.4
-[^2]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671). Vedi anche le disp. trans. della mod. del 3 nov. 2010 qui appresso.
-[^4]: Introdotto dal n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^5]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
-[^7]: Introdotta dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
+[^2]: Abrogata dal n. I dell’O del DFI del 1° ott. 2021, con effetto dal 1° dic. 2021 (RU 2021 642).
+[^3]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
+[^4]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671). Vedi anche le disp. trans. della mod. del 3 nov. 2010 qui appresso.
+[^5]: Introdotto dal n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^6]: Nuovo testo giusta il n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
+[^7]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
 [^8]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
-[^12]: Introdotto dal n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
-[^13]: Introdotto dal n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
-[^14]: Introdotto dal n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^15]: Introdotto dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
-[^16]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
-[^17]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
-[^18]: Introdotto dal n. I dell’O del DFI del 17 set. 2008 (RU 2008 4469). Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
-[^19]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^21]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
-[^22]: RU 2010 5037, 2017 5671
+[^9]: Introdotta dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
+[^10]: Abrogato dal n. I dell’O del DFI del 1° ott. 2021, con effetto dal 1° dic. 2021 (RU 2021 642).
+[^11]: Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3377).
+[^12]: Nuovo testo giusta il n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
+[^13]: Introdotta dal n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
+[^14]: Introdotto dal n. I dell’O del DFI del 1° ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 642).
+[^15]: Nuovo testo giusta il n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
+[^16]: Introdotto dal n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
+[^17]: Introdotto dal n. I dell’O del DFI del 12 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1429).
+[^18]: Introdotto dal n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^19]: Introdotto dal n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4469).
+[^20]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
+[^21]: Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
+[^22]: Introdotto dal n. I dell’O del DFI del 17 set. 2008 (RU 2008 4469). Nuovo testo giusta il n. I dell’O del DFI del 23 mag. 2012, in vigore dal 1° lug. 2012 (RU 2012 3139).
+[^23]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^24]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^25]: Nuovo testo giusta il n. I dell’O del DFI del 19 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5671).
+[^26]: RU 2010 5037, 2017 5671

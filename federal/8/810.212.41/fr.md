@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordonnance du DFI du 2 mai 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance du DFI sur l'attribution d'organes)"
 lang: "fr"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20171115/fr/xml/fedlex-data-admin-ch-eli-cc-2007-282-20171115-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-282-20211201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur l’attribution d’organes destinés à une transplant
 
 (Ordonnance du DFI sur l’attribution d’organes)
 
-du 2 mai 2007 (Etat le 15 novembre 2017)
+du 2 mai 2007 (Etat le 1<sup>er</sup> décembre 2021)
 
 Le Département fédéral de l’intérieur,
 
@@ -29,8 +29,8 @@ arrête:
 
 Au sens de la présente ordonnance, on entend par:
 
-- a. *organes de qualité adéquate*: organes qui, en raison de leur état, ne peuvent être attribués qu’à un cercle restreint de receveurs;
-- b.[^2] *anticorps anti-HLA préformés*: les anticorps endogènes présents dans le sang qui sont dirigés contre des cellules humaines exogènes et qui peuvent, en cas de transplantation, conduire à la destruction de l’organe transplanté;
+- a.[^2] …
+- b.[^3] *anticorps anti-HLA préformés*: les anticorps endogènes présents dans le sang qui sont dirigés contre des cellules humaines exogènes et qui peuvent, en cas de transplantation, conduire à la destruction de l’organe transplanté;
 - c. *locus HLA*: l’emplacement génétique des caractéristiques tissulaires.
 
 # Chapitre 2 Critères d’attribution et priorités
@@ -41,7 +41,7 @@ Au sens de la présente ordonnance, on entend par:
 
 Un organe peut être attribué à un nouveau-né ou à un enfant en bas âge dont le groupe sanguin n’est pas compatible si le représentant légal donne son consentement.
 
-###### Art. 3[^3] Début du temps d’attente
+###### Art. 3[^4] Début du temps d’attente
 
 <sup>1</sup>
 
@@ -70,7 +70,7 @@ Si le recours d’un patient contre une décision de non-inscription sur la list
 
 <sup>6</sup> Si le recours d’un patient contre une décision de radiation de la liste d’attente rendue par le centre de transplantation est accepté, le temps d’attente inclut la durée écoulée depuis sa radiation.
 
-###### Art. 3a[^4] Calcul et limitation du temps d’attente
+###### Art. 3a[^5] Calcul et limitation du temps d’attente
 
 <sup>1</sup> Si le patient ne peut provisoirement subir de transplantation, ce laps de temps entre dans le calcul du temps d’attente.
 
@@ -133,19 +133,14 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le cœur es
 
 <sup>1</sup>
 
-Lorsqu’il n’y a pas urgence médicale, le poumon de qualité optimale est attribué:
+Lorsqu’il n’y a pas urgence médicale, le poumon est attribué:[^6]
 
 - a. en premier lieu à un patient pour lequel une transplantation combinée cœur-poumon est nécessaire;
-- b.[^5] en deuxième lieu à un patient souffrant d’hypertonie pulmonaire;
-- c.[^6] en troisième lieu à un patient de moins de 40 ans, si le donneur est âgé de moins de 40 ans;
-- d.[^7] en quatrième lieu à un patient atteint d’une fibrose pulmonaire.
+- b.[^7] en deuxième lieu à un patient souffrant d’hypertonie pulmonaire;
+- c.[^8] en troisième lieu à un patient de moins de 40 ans, si le donneur est âgé de moins de 40 ans;
+- d.[^9] en quatrième lieu à un patient atteint d’une fibrose pulmonaire.
 
-<sup>2</sup>
-
-Le poumon de qualité adéquate est attribué:
-
-- a.[^8] en premier lieu à un patient de moins de 40 ans, si le donneur est âgé de moins de 40 ans;
-- b. en deuxième lieu à un patient atteint d’une fibrose pulmonaire.[^9]
+<sup>2</sup> …[^10]
 
 ###### Art. 9 Attribution en présence de degrés de priorité identiques
 
@@ -156,7 +151,7 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le poumon e
 - a. en premier lieu à un patient pour lequel une transplantation multiple est indiquée, conformément à l’art. 11 de l’ordonnance sur l’attribution d’organes;
 - b. en deuxième lieu à un patient en soins intensifs placé sous oxygénation par membrane extracorporelle et sous ventilation mécanique invasive;
 - c. en troisième lieu à un patient de groupe sanguin 0 ou B, si le donneur est de groupe sanguin 0;
-- d. en quatrième lieu au patient qui attend la transplantation depuis le plus longtemps.[^10]
+- d. en quatrième lieu au patient qui attend la transplantation depuis le plus longtemps.[^11]
 
 <sup>2</sup> Lorsqu’il y a urgence médicale pour plusieurs patients au sens de l’art. 7, al. 1, le poumon est attribué au patient pour lequel l’urgence médicale est la plus grande. Lorsque l’urgence médicale est la même pour plusieurs patients, le poumon est attribué selon l’ordre de priorité défini à l’al. 1.
 
@@ -166,17 +161,20 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le poumon e
 
 <sup>1</sup>
 
-<sup></sup>Est notamment considéré comme exposé à un risque de mort immédiate le patient:
+<sup></sup>Est considéré comme exposé à un risque de mort immédiate le patient:[^12]
 
 - a. qui présente, dans les huit jours qui suivent une transplantation, un non-fonctionnement de la greffe hépatique, soit primaire, soit dû à une thrombose de l’artère hépatique;
 - b. qui présente une défaillance hépatique fulgurante aiguë;
-- c. qui est atteint d’une dégénérescence hépatolenticulaire (maladie de Wilson) fulgurante décompensée.
+- c. qui est atteint d’une dégénérescence hépatolenticulaire (maladie de Wilson) fulgurante décompensée;
+- d.[^13] qui ne remplit pas les critères des let. a à c, mais dont le pronostic est défavorable dans une mesure similaire s’il ne reçoit pas de transplantation.
+
+<sup>1bis</sup> Le centre de transplantation du foie compétent demande à tous les autres centres de transplantation du foie en Suisse s’ils approuvent le classement effectué en application de l’al. 1, let. d. Si les centres ne parviennent pas à s’accorder, la décision est prise par le service national des attributions.[^14]
 
 <sup>2</sup> <sup></sup>L’urgence médicale dure six jours au maximum. Elle est prolongée tous les deux jours lorsqu’elle est confirmée par le centre de transplantation compétent.
 
 <sup>3</sup> <sup></sup>Si un organe ne peut être attribué à un patient dont le groupe sanguin est identique à celui du donneur ou compatible avec le groupe de ce dernier, le foie peut être attribué à un patient dont le groupe sanguin n’est pas compatible, si celui-ci donne son consentement.
 
-###### Art. 11[^11] Attribution selon le système de points pour les donneurs de moins de 18 ans
+###### Art. 11[^15] Attribution selon le système de points pour les donneurs de moins de 18 ans
 
 <sup>1</sup>
 
@@ -197,7 +195,7 @@ Si le donneur est du groupe sanguin 0, le foie, à l’intérieur des priorités
 
 <sup>3</sup> Si le donneur est d’un autre groupe sanguin que le groupe 0, le foie, à l’intérieur des priorités définies à l’al. 1, est attribué au patient qui a obtenu le plus de points selon le système fixé à l’annexe 1.
 
-###### Art. 11a[^12] Attribution selon le système de points pour les donneurs âgés de 18 à 49 ans
+###### Art. 11a[^16] Attribution selon le système de points pour les donneurs âgés de 18 à 49 ans
 
 <sup>1</sup> Si le patient n’est pas exposé à un risque de mort immédiate au sens de l’art. 10, al. 1, et que le donneur est âgé de 18 à 49 ans, le foie est attribué en premier lieu au patient ayant un poids corporel inférieur à 25 kilogrammes.
 
@@ -205,7 +203,7 @@ Si le donneur est du groupe sanguin 0, le foie, à l’intérieur des priorités
 
 <sup>3</sup> Si le donneur est d’un autre groupe sanguin que le groupe 0, le foie, à l’intérieur des priorités définies à l’al. 1, est attribué au patient qui a obtenu le plus de points selon le système fixé à l’annexe 1.
 
-###### Art. 11b[^13] Attribution selon le système de points pour les donneurs âgé de 50 ans ou plus
+###### Art. 11b[^17] Attribution selon le système de points pour les donneurs âgé de 50 ans ou plus
 
 Si le patient n’est pas exposé à un risque de mort immédiate au sens de l’art. 10, al. 1, et que le donneur est âgé de 50 ans ou plus, le foie est attribué:
 
@@ -220,7 +218,7 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le foie est
 - b. puis à un patient dont le groupe sanguin est identique à celui du donneur;
 - c. enfin, au patient qui attend la transplantation depuis le plus longtemps.
 
-###### Art. 12a[^14] Attribution en cas de transplantation multiple
+###### Art. 12a[^18] Attribution en cas de transplantation multiple
 
 Les patients présentant un risque accru de mortalité selon l’art. 11, al. 1<sup>bis</sup>, let. b, de l’ordonnance sur l’attribution d’organes sont ceux qui totalisent au moins 25 points selon le système défini à l’annexe 1.
 
@@ -230,7 +228,7 @@ Les patients présentant un risque accru de mortalité selon l’art. 11, al. 1<
 
 Est notamment considéré comme exposé à un risque de mort immédiate le patient qui ne peut pas ou qui ne peut plus être dialysé.
 
-###### Art. 13a[^15] Compatibilité du groupe sanguin et adéquation de l’âge
+###### Art. 13a[^19] Compatibilité du groupe sanguin et adéquation de l’âge
 
 <sup>1</sup>
 
@@ -250,7 +248,7 @@ Si le donneur est âgé de plus de 60 ans, le rein est attribué:
 - c. en troisième lieu au patient de moins de 20 ans, si son groupe sanguin est identique à celui du donneur;
 - d. en quatrième lieu au patient de moins de 20 ans, si son groupe sanguin est compatible avec celui du donneur.
 
-###### Art. 14[^16] Compatibilité tissulaire
+###### Art. 14[^20] Compatibilité tissulaire
 
 <sup>1</sup>
 
@@ -263,18 +261,18 @@ Le rein est attribué en troisième priorité au patient:
 
 Le service national des attributions autorise uniquement les anticorps anti-HLA spécifiques du donneur:
 
-- a. si leur fluorescence moyenne est inférieure à 10 000; ou
+- a. si leur fluorescence moyenne est inférieure à 10 000, ou
 - b. s’ils ne présentent pas un fort risque de provoquer un rejet du greffon.
 
 <sup>3</sup> Le nombre autorisable d’anticorps anti-HLA spécifiques du donneur doit être calculé de manière à ce que chaque patient puisse bénéficier d’une offre d’organes d’au moins 2 % des donneurs potentiels dans son cas. Le calcul est effectué sur la base de l’ensemble des données disponibles concernant les donneurs.
 
 <sup>4</sup> Le nombre autorisable d’anticorps anti-HLA spécifiques du donneur est calculé lors de l’inscription sur la liste d’attente. Il doit être recalculé au début de chaque année civile ou lorsque de nouvelles données concernant les anticorps anti-HLA d’un patient sont disponibles.
 
-###### Art. 15[^17] Statut infectieux
+###### Art. 15[^21] Statut infectieux
 
 Si le donneur a obtenu un résultat négatif au test de détection du virus d’Epstein-Barr, le rein est attribué en quatrième priorité au patient qui a également obtenu un résultat négatif au test de détection du virus d’Epstein-Barr.
 
-###### Art. 15a[^18] Attribution selon un système de points
+###### Art. 15a[^22] Attribution selon un système de points
 
 Le rein est attribué en cinquième priorité au patient qui obtient le plus de points selon le système défini à l’annexe 2.
 
@@ -287,7 +285,7 @@ Lorsque le degré de priorité est le même pour plusieurs patients, le rein est
 
 ## Section 6 Attribution d’un pancréas ou d’îlots pancréatiques
 
-###### Art. 17[^19] Compatibilité du groupe sanguin et adéquation de l’âge
+###### Art. 17[^23] Compatibilité du groupe sanguin et adéquation de l’âge
 
 <sup>1</sup>
 
@@ -307,11 +305,11 @@ Si le donneur est âgé de plus de 60 ans, le pancréas et les îlots pancréati
 - c. en troisième lieu au patient âgé de moins de 20 ans, si son groupe sanguin est identique à celui du donneur;
 - d. en quatrième lieu au patient âgé de moins de 20 ans, si son groupe sanguin est compatible avec celui du donneur.
 
-###### Art. 18[^20] Attribution selon un système de points
+###### Art. 18[^24] Attribution selon un système de points
 
 Le pancréas et les îlots pancréatiques sont attribués en deuxième priorité au patient qui totalise le plus de points selon le système défini à l’annexe 2*a*.
 
-###### Art. 19[^21] Attribution en présence de degrés de priorité identiques
+###### Art. 19[^25] Attribution en présence de degrés de priorité identiques
 
 Lorsque le degré de priorité est le même pour plusieurs patients, le pancréas ou les îlots pancréatiques sont attribués:
 
@@ -347,7 +345,7 @@ Est notamment considéré comme exposé à un risque de mort immédiate le patie
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2007.
 
-# Dispositions transitoires de la modification du 3 novembre 2010[^22]
+# Dispositions transitoires de la modification du 3 novembre 2010[^26]
 
 <sup>1</sup> L’art. 3, al. 2, s’applique également aux patients qui figurent sur la liste d’attente au moment de l’entrée en vigueur de la présente modification.
 
@@ -501,24 +499,28 @@ Annexe 3
 | – syndrome de l’intestin court chez l’enfant ou entéropathie congénitale avec malabsorption | 3 |
 
 [^1]: RS 810.212.4
-[^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
-[^3]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671). Voir aussi les disp. trans. de la mod. du 3 nov. 2010 à la fin du texte.
-[^4]: Introduit par le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
-[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
-[^7]: Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
+[^2]: Abrogée par le ch. I de l’O du DFI du 1er oct. 2021, avec effet au 1er déc. 2021 (RO 2021 642).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
+[^4]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671). Voir aussi les disp. trans. de la mod. du 3 nov. 2010 à la fin du texte.
+[^5]: Introduit par le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
 [^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
-[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
-[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
-[^12]: Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
-[^13]: Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
-[^14]: Introduit par le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^15]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
-[^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
-[^18]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
-[^19]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^20]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^21]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
-[^22]: RO 2010 5073, 2017 5671
+[^9]: Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
+[^10]: Abrogé par le ch. I de l’O du DFI du 1er oct. 2021, avec effet au 1er déc. 2021 (RO 2021 642).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le 1er août 2011 (RO 2011 3377).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^13]: Introduite par le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^14]: Introduit par le ch. I de l’O du DFI du 1er oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 642).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
+[^16]: Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
+[^17]: Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1429).
+[^18]: Introduit par le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^19]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008 (RO 2008 4469).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
+[^22]: Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3139).
+[^23]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^24]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^25]: Nouvelle teneur selon le ch. I de l’O du du DFI du 19 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5671).
+[^26]: RO 2010 5073, 2017 5671
