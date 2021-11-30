@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Legge federale del 28 agosto 1992 sulla protezione dei marchi e delle indicazioni di provenienza (Legge sulla protezione dei marchi, LPM)"
 short: "LPM"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20190401/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20190401-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20211201/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20211201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione dei marchi e delle indicazioni <br>di proveni
 
 (Legge sulla protezione dei marchi, LPM)
 
-del 28 agosto 1992 (Stato 1° aprile 2019)
+del 28 agosto 1992 (Stato 1° dicembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -246,7 +246,7 @@ Per essere validi, il trasferimento del marchio di garanzia o del marchio collet
 
 In deroga all’articolo 2 lettera a, un marchio geografico può essere registrato per:
 
-- a. una denominazione d’origine registrata o un’indicazione geografica registrata secondo l’articolo 16 della legge del 29 aprile 1998[^21] sull’agricoltura (LAgr) oppure un’indicazione geografica registrata secondo l’articolo 50*a*della presente legge;
+- [tab] a.[^21] una denominazione d’origine registrata o un’indicazione geografica registrata secondo l’articolo 16 della legge del 29 aprile 19986 sull’agricoltura (LAgr) oppure un’indicazione geografica registrata secondo l’articolo 50b della presente legge;
 - b. una denominazione d’origine controllata protetta secondo l’articolo 63 LAgr o una denominazione vinicola estera conforme ai requisiti di cui all’articolo 63 LAgr;
 - c. un’indicazione di provenienza oggetto di un’ordinanza del Consiglio federale emanata in virtù dell’articolo 50 capoverso 2 o un’indicazione di provenienza estera che si fonda su una normativa estera equivalente.
 
@@ -504,7 +504,9 @@ Una registrazione internazionale può essere trasformata in una domanda di regis
 
 <sup>2</sup> Non sono ammesse opposizioni contro la registrazione di marchi depositati secondo il capoverso 1.
 
-# Titolo 2: Indicazioni di provenienza
+# Titolo 2: Indicazioni di provenienza e indicazioni geografiche[^52]
+
+## Capitolo 1: Disposizioni generali[^53]
 
 ###### Art. 47 Principio
 
@@ -518,15 +520,15 @@ Una registrazione internazionale può essere trasformata in una domanda di regis
 
 - a. indicazioni di provenienza non pertinenti;
 - b. designazioni che possono essere confuse con un’indicazione di provenienza non pertinente;
-- c.[^52] un nome, una ditta, un indirizzo o un marchio in rapporto con prodotti o servizi di altra provenienza, se ne risulta un rischio di inganno.
+- c.[^54] un nome, una ditta, un indirizzo o un marchio in rapporto con prodotti o servizi di altra provenienza, se ne risulta un rischio di inganno.
 
-<sup>3bis</sup> Le indicazioni di provenienza usate con espressioni quali «genere», «tipo», «stile» o «imitazione» devono soddisfare le condizioni applicabili alle indicazioni di provenienza usate senza tali espressioni.[^53]
+<sup>3bis</sup> Le indicazioni di provenienza usate con espressioni quali «genere», «tipo», «stile» o «imitazione» devono soddisfare le condizioni applicabili alle indicazioni di provenienza usate senza tali espressioni.[^55]
 
-<sup>3ter</sup> Le indicazioni concernenti la ricerca, il design o altre attività specifiche legate al prodotto possono essere usate soltanto se l’intera attività in questione si svolge nel luogo indicato.[^54]
+<sup>3ter</sup> Le indicazioni concernenti la ricerca, il design o altre attività specifiche legate al prodotto possono essere usate soltanto se l’intera attività in questione si svolge nel luogo indicato.[^56]
 
 <sup>4</sup> Le indicazioni di provenienza regionali o locali che si applicano a servizi sono considerate pertinenti se tali servizi soddisfanno i criteri di provenienza propri all’insieme del Paese.
 
-###### Art. 48[^55] Indicazione di provenienza dei prodotti
+###### Art. 48[^57] Indicazione di provenienza dei prodotti
 
 <sup>1</sup> L’indicazione di provenienza di un prodotto è pertinente se sono soddisfatte le condizioni di cui agli articoli 48*a–*48*c*.
 
@@ -538,7 +540,7 @@ Una registrazione internazionale può essere trasformata in una domanda di regis
 
 <sup>5</sup> Un’indicazione di provenienza estera è pertinente se soddisfa le condizioni previste dalla legislazione del Paese in questione. È fatto salvo un eventuale inganno dei consumatori in Svizzera.
 
-###### Art. 48a[^56] Prodotti naturali
+###### Art. 48a[^58] Prodotti naturali
 
 La provenienza di un prodotto naturale corrisponde:
 
@@ -549,9 +551,9 @@ La provenienza di un prodotto naturale corrisponde:
 - e. per la cacciagione e i prodotti della pesca, al luogo della caccia e della pesca;
 - f. per i pesci d’allevamento, al luogo d’allevamento.
 
-###### Art. 48b[^57] Derrate alimentari
+###### Art. 48b[^59] Derrate alimentari
 
-<sup>1</sup> La presente disposizione si applica alle derrate alimentari ai sensi della legge del 9 ottobre 1992[^58] sulle derrate alimentari (LDerr), esclusi i prodotti naturali di cui all’articolo 48*a*della presente legge. Il Consiglio federale disciplina in dettaglio tale distinzione.
+<sup>1</sup> La presente disposizione si applica alle derrate alimentari ai sensi della legge del 9 ottobre 1992[^60] sulle derrate alimentari (LDerr), esclusi i prodotti naturali di cui all’articolo 48*a*della presente legge. Il Consiglio federale disciplina in dettaglio tale distinzione.
 
 <sup>2</sup> La provenienza di una derrata alimentare corrisponde al luogo da cui proviene almeno l’80 per cento del peso delle materie prime di cui è composta la derrata alimentare. Per il latte e i latticini la proporzione necessaria è del 100 per cento del peso del latte di cui è composta la derrata alimentare.
 
@@ -566,7 +568,7 @@ Dal calcolo di cui al capoverso 2 sono esclusi i prodotti naturali:
 
 <sup>5</sup> L’indicazione di provenienza deve inoltre corrispondere al luogo in cui si è svolta la trasformazione che ha conferito alla derrata alimentare le sue caratteristiche essenziali.
 
-###### Art. 48c[^59] Altri prodotti, in particolare industriali
+###### Art. 48c[^61] Altri prodotti, in particolare industriali
 
 <sup>1</sup> La provenienza di un altro prodotto, in particolare di un prodotto industriale, corrisponde al luogo in cui è realizzato almeno il 60 per cento dei costi di produzione.
 
@@ -590,14 +592,14 @@ Sono esclusi dal calcolo di cui al capoverso 1:
 
 <sup>4</sup> L’indicazione di provenienza deve inoltre corrispondere al luogo in cui si è svolta l’attività che ha conferito al prodotto le sue caratteristiche essenziali. In ogni caso una tappa significativa della produzione deve essersi svolta in tale luogo.
 
-###### Art. 48d[^60] Eccezioni
+###### Art. 48d[^62] Eccezioni
 
 Le condizioni di cui agli articoli 48*a–*48*c* non si applicano se:
 
-- a. un’indicazione geografica è stata registrata conformemente all’articolo 16 LAgr[^61] prima dell’entrata in vigore della presente disposizione; o
+- a. un’indicazione geografica è stata registrata conformemente all’articolo 16 LAgr[^63] prima dell’entrata in vigore della presente disposizione; o
 - b. un produttore dimostra che l’indicazione di provenienza corrisponde alla percezione delle cerchie interessate.
 
-###### Art. 49[^62] Indicazione di provenienza dei servizi
+###### Art. 49[^64] Indicazione di provenienza dei servizi
 
 <sup>1</sup>
 
@@ -612,11 +614,11 @@ L’indicazione di provenienza di un servizio è pertinente se:
 
 <sup>4</sup> Un’indicazione di provenienza estera è pertinente se soddisfa le condizioni previste dalla legislazione del Paese in questione. È fatto salvo un eventuale inganno dei consumatori in Svizzera.
 
-###### Art. 49a[^63] Indicazione di provenienza nella pubblicità
+###### Art. 49a[^65] Indicazione di provenienza nella pubblicità
 
 Nella pubblicità l’indicazione di provenienza è pertinente se tutti i prodotti e servizi pubblicizzati soddisfano le condizioni di cui agli articoli 48–49.
 
-###### Art. 50[^64] Disposizioni particolari
+###### Art. 50[^66] Disposizioni particolari
 
 <sup>1</sup> Nell’interesse dei consumatori, dell’economia in generale o di singoli settori, il Consiglio federale può precisare le condizioni di cui agli articoli 48 capoverso 2 e 48*a*–49.
 
@@ -624,7 +626,13 @@ Nella pubblicità l’indicazione di provenienza è pertinente se tutti i prodot
 
 <sup>3</sup> Il Consiglio federale sente dapprima i Cantoni, le associazioni professionali o economiche e le organizzazioni dei consumatori interessati.
 
-###### Art. 50a[^65] Registro delle indicazioni geografiche
+###### Art. 50a[^67] Segno d’identificazione del produttore
+
+Se lo esigono gli interessi di un settore economico, il Consiglio federale può prescrivere l’obbligo d’apporre un segno d’identificazione del produttore sui prodotti di tale settore.
+
+## Capitolo 2: Registrazione delle indicazioni geografiche[^68]
+
+###### Art. 50b[^69]
 
 <sup>1</sup> Il Consiglio federale istituisce un registro delle indicazioni geografiche per i prodotti, eccettuati i prodotti agricoli, i prodotti agricoli trasformati, i vini, i prodotti di selvicoltura e i prodotti di selvicoltura trasformati.
 
@@ -659,15 +667,72 @@ Le indicazioni geografiche registrate sono protette in particolare contro:
 - a. qualsiasi uso commerciale per altri prodotti che sfrutti la reputazione delle designazioni protette;
 - b. qualsiasi usurpazione, contraffazione o imitazione.
 
-###### Art. 51 Segno d’identificazione del produttore
+## Capitolo 3:[^70] Registrazione internazionale delle indicazioni geografiche
 
-Se lo esigono gli interessi di un settore economico, il Consiglio federale può prescrivere l’obbligo d’apporre un segno d’identificazione del produttore sui prodotti di tale settore.
+###### Art. 50c Registro internazionale delle denominazioni d’origine e delle indicazioni geografiche
+
+<sup>1</sup> La registrazione internazionale delle denominazioni d’origine e delle indicazioni geografiche è disciplinata dall’Atto di Ginevra del 20 maggio 2015[^71] dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche (Atto di Ginevra) e dalle disposizioni del presente capitolo.
+
+<sup>2</sup>
+
+L’IPI è l’autorità incaricata dell’applicazione dell’Atto di Ginevra per la Svizzera per quanto concerne:
+
+- a. la registrazione internazionale delle denominazioni d’origine e delle indicazioni geografiche la cui area geografica d’origine è situata sul territorio svizzero (art. 50*d*);
+- b. gli effetti della registrazione internazionale delle denominazioni d’origine e delle indicazioni geografiche per cui è richiesta la protezione sul territorio svizzero (art. 50*e*).
+
+###### Art. 50d Registrazione internazionale di una denominazione d’origine <br>o di un’indicazione geografica la cui area geografica d’origine <br>è situata sul territorio svizzero
+
+<sup>1</sup>
+
+La registrazione internazionale e la modifica della registrazione internazionale di una denominazione d’origine o di un’indicazione geografica la cui area geografica d’origine è situata sul territorio svizzero possono essere chieste presso l’IPI:
+
+- a. dal gruppo che ha ottenuto la registrazione di una denominazione d’origine o di un’indicazione geografica secondo l’articolo 16 LAgr[^72] o l’articolo 50*b* della presente legge oppure, se tale gruppo non esiste più, da un gruppo rappresentativo che si occupa della protezione di tale denominazione d’origine o indicazione geografica;
+- b. dal Cantone che tutela una denominazione d’origine controllata secondo l’articolo 63 LAgr;
+- c. dall’organizzazione mantello del settore economico, se il Consiglio federale ha emanato un’ordinanza in virtù dell’articolo 50 capoverso 2;
+- d. dal titolare di un marchio che costituisce una denominazione d’origine o un’indicazione geografica ai sensi dell’articolo 2 dell’Atto di Ginevra[^73], a condizione che tale denominazione d’origine o indicazione geografica non sia protetta in virtù dell’articolo 16 o 63 LAgr o dell’articolo 50 capoverso 2 o 50*b* della presente legge.
+
+<sup>2</sup> Il Consiglio federale disciplina le modalità della procedura.
+
+###### Art. 50e Effetti della registrazione internazionale di una denominazione d’origine o di un’indicazione geografica per cui è richiesta la protezione sul territorio svizzero
+
+<sup>1</sup>
+
+Gli effetti della registrazione internazionale di una denominazione d’origine o di un’indicazione geografica per cui è richiesta la protezione sul territorio svizzero possono essere rifiutati segnatamente per i seguenti motivi:
+
+- a. la denominazione d’origine o l’indicazione geografica non è conforme alle definizioni di cui all’articolo 2 dell’Atto di Ginevra[^74];
+- b. la protezione risultante dalla registrazione internazionale è in contrasto con il diritto, l’ordine pubblico o i buoni costumi;
+- c. la protezione risultante dalla registrazione internazionale viola un marchio anteriore registrato in buona fede per un prodotto identico o comparabile.
+
+<sup>2</sup> L’IPI decide d’ufficio in merito alla sussistenza dei motivi di esclusione di cui al capoverso 1 lettere a e b.
+
+<sup>3</sup> I terzi possono invocare dinanzi all’IPI tutti i motivi di cui al capoverso 1.
+
+<sup>4</sup> Possono inoltre chiedere che sia loro accordato un periodo di transizione secondo l’articolo 17 dell’Atto di Ginevra entro il quale porre fine a un uso anteriore e in buona fede di una denominazione d’origine o di un’indicazione geografica oggetto di una registrazione internazionale.
+
+<sup>5</sup> Un marchio depositato o registrato in buona fede prima che la denominazione d’origine o l’indicazione geografica oggetto della registrazione internazionale fosse protetta sul territorio svizzero e il cui uso per un prodotto identico o comparabile risulterebbe in contrasto con l’articolo 11 dell’Atto di Ginevra può continuare a essere utilizzato, sempreché il marchio non sia inficiato dai motivi di nullità o di estinzione previsti dalla presente legge. La sua registrazione può essere prorogata alle stesse condizioni.
+
+<sup>6</sup> L’articolo 50*b* capoversi 6 e 7 si applica per analogia.
+
+<sup>7</sup> Il Consiglio federale disciplina le modalità della procedura.
+
+###### Art. 50f Tasse
+
+In un’ordinanza, l’IPI può prevedere che il richiedente sia tenuto a pagare una tassa per:
+
+- a. il trattamento di una domanda di registrazione internazionale di una denominazione d’origine o di un’indicazione geografica la cui area geografica d’origine è situata sul territorio svizzero o di una domanda di modificazione di tale registrazione (art. 50*d* cpv. 1);
+- b. l’esame materiale della registrazione internazionale di una denominazione d’origine o di un’indicazione geografica per cui è richiesta la protezione sul territorio svizzero (art. 50*e*cpv. 2);
+- c. il trattamento di una domanda di rifiuto degli effetti della registrazione internazionale di una denominazione d’origine o di un’indicazione geografica sul territorio svizzero (art. 50*e*cpv. 3);
+- d. il trattamento di una domanda di concessione di un periodo di transizione (art. 50*e* cpv. 4).
+
+###### Art. 51
+
+Abrogato
 
 # Titolo 3: Protezione giuridica
 
 ## Capitolo 1: Protezione di diritto civile
 
-###### Art. 51a[^66] Inversione dell’onere della prova
+###### Art. 51a[^75] Inversione dell’onere della prova
 
 Chi usa un’indicazione di provenienza deve dimostrare che essa è pertinente.
 
@@ -681,11 +746,11 @@ Chi dimostra un interesse giuridico può pretendere che il giudice accerti l’e
 
 <sup>2</sup> L’azione dev’essere proposta entro due anni dalla pubblicazione della registrazione o dalla revoca del consenso del titolare giusta l’articolo 4.
 
-<sup>3</sup> Se è ordinata la cessione, le licenze o gli altri diritti concessi nel frattempo a terzi si estinguono; detti terzi hanno tuttavia diritto al rilascio di una licenza non esclusiva qualora, in buona fede, abbiano usato commercialmente il marchio in Svizzera o abbiano effettuato a tale scopo speciali preparativi.[^67]
+<sup>3</sup> Se è ordinata la cessione, le licenze o gli altri diritti concessi nel frattempo a terzi si estinguono; detti terzi hanno tuttavia diritto al rilascio di una licenza non esclusiva qualora, in buona fede, abbiano usato commercialmente il marchio in Svizzera o abbiano effettuato a tale scopo speciali preparativi.[^76]
 
-<sup>4</sup> Sono fatte salve le pretese di risarcimento dei danni.[^68]
+<sup>4</sup> Sono fatte salve le pretese di risarcimento dei danni.[^77]
 
-###### Art. 54[^69] Comunicazione delle decisioni
+###### Art. 54[^78] Comunicazione delle decisioni
 
 L’autorità giudicante trasmette all’IPI senza indugio, in versione integrale e gratuitamente, le decisioni, comprese quelle incidentali e le decisioni di stralciare la causa dal ruolo.
 
@@ -697,17 +762,17 @@ La persona che subisce o rischia di subire una violazione del diritto al marchio
 
 - a. di proibire una violazione imminente;
 - b. di fare cessare una violazione attuale;
-- c.[^70] di ingiungere al convenuto d’indicare la provenienza e la quantità degli oggetti in suo possesso muniti illecitamente di un marchio o di un’indicazione di provenienza, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
+- c.[^79] di ingiungere al convenuto d’indicare la provenienza e la quantità degli oggetti in suo possesso muniti illecitamente di un marchio o di un’indicazione di provenienza, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
 
-<sup>2</sup> Sono fatte salve le azioni secondo il Codice delle obbligazioni[^71] volte a ottenere il risarcimento, la riparazione del torto morale o la restituzione di un utile, giusta le disposizioni sulla gestione d’affari senza mandato.
+<sup>2</sup> Sono fatte salve le azioni secondo il Codice delle obbligazioni[^80] volte a ottenere il risarcimento, la riparazione del torto morale o la restituzione di un utile, giusta le disposizioni sulla gestione d’affari senza mandato.
 
-<sup>2bis</sup> L’azione d’esecuzione di una prestazione può essere promossa soltanto dopo che il marchio è stato registrato. Un danno può essere fatto valere con effetto retroattivo al momento in cui il convenuto è venuto a conoscenza del contenuto della domanda di registrazione.[^72]
+<sup>2bis</sup> L’azione d’esecuzione di una prestazione può essere promossa soltanto dopo che il marchio è stato registrato. Un danno può essere fatto valere con effetto retroattivo al momento in cui il convenuto è venuto a conoscenza del contenuto della domanda di registrazione.[^81]
 
 <sup>3</sup> L’uso, contrario al regolamento, di un marchio di garanzia o di un marchio collettivo costituisce pure una violazione del diritto al marchio.
 
-<sup>4</sup> Chi dispone di una licenza esclusiva è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di licenza non lo escluda espressamente. Tutti i titolari di una licenza possono intervenire nell’azione per far valere il proprio danno.[^73]
+<sup>4</sup> Chi dispone di una licenza esclusiva è legittimato in proprio all’azione indipendentemente dal fatto che la licenza sia iscritta nel registro, sempre che il contratto di licenza non lo escluda espressamente. Tutti i titolari di una licenza possono intervenire nell’azione per far valere il proprio danno.[^82]
 
-###### Art. 56[^74] Legittimazione attiva delle associazioni, delle organizzazioni di consumatori e delle autorità
+###### Art. 56[^83] Legittimazione attiva delle associazioni, delle organizzazioni di consumatori e delle autorità
 
 <sup>1</sup>
 
@@ -724,13 +789,13 @@ Le azioni d’accertamento (art. 52) e le azioni d’esecuzione di una prestazio
 
 ###### Art. 57 Confisca nella procedura civile
 
-<sup>1</sup> Il giudice può ordinare la confisca degli oggetti muniti illecitamente di un marchio o di un’indicazione di provenienza oppure delle installazioni, degli apparecchi e degli altri mezzi che servono prevalentemente alla loro fabbricazione.[^75]
+<sup>1</sup> Il giudice può ordinare la confisca degli oggetti muniti illecitamente di un marchio o di un’indicazione di provenienza oppure delle installazioni, degli apparecchi e degli altri mezzi che servono prevalentemente alla loro fabbricazione.[^84]
 
 <sup>2</sup> Il giudice decide se il marchio o l’indicazione di provenienza debbano essere resi irriconoscibili o se gli oggetti debbano essere resi inutilizzabili, distrutti o utilizzati in un determinata maniera.
 
-###### Art. 58[^76]
+###### Art. 58[^85]
 
-###### Art. 59[^77] Provvedimenti cautelari
+###### Art. 59[^86] Provvedimenti cautelari
 
 Chi chiede al giudice di ordinare provvedimenti cautelari può in particolare esigere che il giudice prenda provvedimenti per:
 
@@ -745,14 +810,14 @@ Su richiesta della parte vincente, il giudice può ordinare la pubblicazione del
 
 ## Capitolo 2: Disposizioni penali
 
-###### Art. 61[^78] Violazione del diritto al marchio
+###### Art. 61[^87] Violazione del diritto al marchio
 
 <sup>1</sup>
 
-A querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente viola il diritto al marchio di un terzo, nel senso che:[^79]
+A querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente viola il diritto al marchio di un terzo, nel senso che:[^88]
 
 - a. usurpa, contraffà o imita il marchio altrui;
-- b.[^80] usa il marchio usurpato, contraffatto o imitato per immettere in commercio prodotti o fornire servizi oppure per offrire prodotti, importarli, esportarli o farli transitare, immagazzinarli per immetterli in commercio o per far loro pubblicità oppure per offrire servizi o per far loro pubblicità.
+- b.[^89] usa il marchio usurpato, contraffatto o imitato per immettere in commercio prodotti o fornire servizi oppure per offrire prodotti, importarli, esportarli o farli transitare, immagazzinarli per immetterli in commercio o per far loro pubblicità oppure per offrire servizi o per far loro pubblicità.
 
 <sup>2</sup> È punito con la stessa pena, su querela della parte lesa, chiunque rifiuta d’indicare la provenienza e la quantità degli oggetti in suo possesso muniti illecitamente di un marchio, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
 
@@ -762,26 +827,26 @@ A querela della parte lesa è punito con una pena detentiva fino a un anno o con
 
 <sup>1</sup>
 
-Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque:[^81]
+Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque:[^90]
 
 - a. contrassegna illecitamente prodotti o servizi con il marchio di un terzo a scopo di inganno, facendo credere che si tratta di prodotti o di servizi originali;
 - b. offre o immette in commercio come originali prodotti muniti illecitamente del marchio di un terzo oppure offre o fornisce come originali servizi contrassegnati con il marchio di un terzo.
 
-<sup>2</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^82]
+<sup>2</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^91]
 
-<sup>3</sup> …[^83]
+<sup>3</sup> …[^92]
 
 ###### Art. 63 Uso, contrario al regolamento, di un marchio di garanzia o di un marchio collettivo
 
-<sup>1</sup> Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente usa un marchio di garanzia o un marchio collettivo in modo contrario al regolamento.[^84]
+<sup>1</sup> Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente usa un marchio di garanzia o un marchio collettivo in modo contrario al regolamento.[^93]
 
 <sup>2</sup> È parimenti punito su querela della parte lesa chiunque rifiuta d’indicare la provenienza degli oggetti muniti di un marchio di garanzia o di un marchio collettivo apposti in modo contrario al regolamento e che sono in suo possesso.
 
 <sup>3</sup> Se sono toccate disposizioni poco importanti del regolamento, il giudice può rinunciare a qualsiasi pena.
 
-<sup>4</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^85]
+<sup>4</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^94]
 
-###### Art. 64[^86] Uso di indicazioni di provenienza non pertinenti
+###### Art. 64[^95] Uso di indicazioni di provenienza non pertinenti
 
 <sup>1</sup>
 
@@ -799,7 +864,7 @@ Su querela della parte lesa è punito con una pena detentiva fino a un anno o co
 
 È punito con la multa fino a 20 000 franchi chiunque intenzionalmente viola le prescrizioni relative al segno d’identificazione del produttore.
 
-###### Art. 65a[^87] Atti esenti da pena
+###### Art. 65a[^96] Atti esenti da pena
 
 Gli atti di cui all’articolo 13 capoverso 2<sup>bis</sup> sono esenti da pena.
 
@@ -813,11 +878,11 @@ Gli atti di cui all’articolo 13 capoverso 2<sup>bis</sup> sono esenti da pena.
 
 ###### Art. 67 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^88] sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un subordinato, da un mandatario o da un rappresentante.
+Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^97] sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un subordinato, da un mandatario o da un rappresentante.
 
-###### Art. 68[^89] Confisca nel procedimento penale
+###### Art. 68[^98] Confisca nel procedimento penale
 
-L’articolo 69 del Codice penale[^90] è applicabile; il giudice può ordinare che un oggetto munito illecitamente di un marchio o di un’indicazione di provenienza sia confiscato in quanto tale.
+L’articolo 69 del Codice penale[^99] è applicabile; il giudice può ordinare che un oggetto munito illecitamente di un marchio o di un’indicazione di provenienza sia confiscato in quanto tale.
 
 ###### Art. 69 Competenze delle autorità cantonali
 
@@ -825,29 +890,29 @@ Il perseguimento penale spetta ai Cantoni.
 
 ## Capitolo 3: Intervento dell’Amministrazione delle dogane
 
-###### Art. 70[^91] Denuncia di merci sospette
+###### Art. 70[^100] Denuncia di merci sospette
 
-<sup>1</sup> L’Amministrazione delle dogane è autorizzata ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza.[^92]
+<sup>1</sup> L’Amministrazione delle dogane è autorizzata ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza.[^101]
 
 <sup>2</sup> In tali casi, l’Amministrazione delle dogane è autorizzata a trattenere la merce per tre giorni feriali, affinché il titolare del marchio, l’avente diritto a un’indicazione di provenienza oppure un’associazione professionale o economica legittimata ad agire in virtù dell’articolo 56 possa presentare una domanda secondo l’articolo 71
 
 ###### Art. 71 Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali merci.[^93]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali merci.[^102]
 
-<sup>2</sup> Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimette in particolare una descrizione esatta delle merci.[^94]
+<sup>2</sup> Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimette in particolare una descrizione esatta delle merci.[^103]
 
 <sup>3</sup> L’Amministrazione delle dogane decide definitivamente. Può riscuotere una tassa per coprire le spese amministrative.
 
-###### Art. 72[^95] Ritenzione della merce
+###### Art. 72[^104] Ritenzione della merce
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’Amministrazione delle dogane lo comunica al richiedente, nonché al dichiarante, al detentore o al proprietario della merce.[^96]
+<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’Amministrazione delle dogane lo comunica al richiedente, nonché al dichiarante, al detentore o al proprietario della merce.[^105]
 
 <sup>2</sup> L’Amministrazione delle dogane trattiene la merce al massimo per dieci giorni feriali a decorrere dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
 
 <sup>3</sup> In casi motivati, l’Amministrazione delle dogane può trattenere la merce per altri dieci giorni feriali al massimo.
 
-###### Art. 72a[^97] Campioni
+###### Art. 72a[^106] Campioni
 
 <sup>1</sup> Durante la ritenzione della merce, l’Amministrazione delle dogane è abilitata, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
 
@@ -855,7 +920,7 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
 
-###### Art. 72b[^98] Tutela dei segreti di fabbricazione e d’affari
+###### Art. 72b[^107] Tutela dei segreti di fabbricazione e d’affari
 
 <sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 72 capoverso 1, l’Amministrazione delle dogane informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 72*a* capoverso 1.
 
@@ -863,7 +928,7 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
 
-###### Art. 72c[^99] Domanda di distruzione della merce
+###### Art. 72c[^108] Domanda di distruzione della merce
 
 <sup>1</sup> Insieme con la domanda secondo l’articolo 71 capoverso 1, il richiedente può chiedere per scritto all’Amministrazione delle dogane di distruggere la merce.
 
@@ -871,29 +936,29 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> La domanda di distruzione della merce non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 72 capoversi 2 e 3.
 
-###### Art. 72d[^100] Consenso
+###### Art. 72d[^109] Consenso
 
 <sup>1</sup> Per la distruzione della merce è necessario il consenso del dichiarante, detentore o proprietario.
 
 <sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione della merce entro i termini di cui all’articolo 72 capoversi 2 e 3.
 
-###### Art. 72e[^101] Mezzi probatori
+###### Art. 72e[^110] Mezzi probatori
 
 Prima della distruzione della merce, l’Amministrazione delle dogane preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 72f[^102] Risarcimento
+###### Art. 72f[^111] Risarcimento
 
 <sup>1</sup> Se la distruzione della merce si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
 <sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
 
-###### Art. 72g[^103] Spese
+###### Art. 72g[^112] Spese
 
 <sup>1</sup> Le spese per la distruzione della merce sono a carico del richiedente.
 
 <sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 72*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 72*f* capoverso 1.
 
-###### Art. 72h[^104] Dichiarazione di responsabilità e risarcimento
+###### Art. 72h[^113] Dichiarazione di responsabilità e risarcimento
 
 <sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’Amministrazione delle dogane può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’Amministrazione delle dogane può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
@@ -911,13 +976,13 @@ Il Consiglio federale emana le disposizioni esecutive.
 
 ###### Art. 74 Diritto previgente: abrogazione
 
-La legge federale del 26 settembre 1890[^105] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
+La legge federale del 26 settembre 1890[^114] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
 
 ###### Art. 75 Modificazione del diritto in vigore
 
-<sup>1.</sup> e 2. …[^106]
+<sup>1.</sup> e 2. …[^115]
 
-<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^107] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
+<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^116] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
 
 ## Capitolo 3: Disposizioni transitorie
 
@@ -943,9 +1008,9 @@ Se le domande di registrazione concernenti marchi esclusi dalla registrazione da
 
 <sup>1</sup> Chi, prima dell’entrata in vigore della presente legge, ha usato per primo un marchio su prodotti o sul loro imballaggio o per designare servizi, gode di un diritto prioritario rispetto a quello del primo depositante, a condizione di depositare il marchio entro due anni a partire dall’entrata in vigore della presente legge e di indicare il momento a partire dal quale il marchio è stato usato.
 
-<sup>2</sup> …[^108]
+<sup>2</sup> …[^117]
 
-###### Art. 78a[^109] Legittimazione all’azione dei titolari di licenza
+###### Art. 78a[^118] Legittimazione all’azione dei titolari di licenza
 
 Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.
 
@@ -957,9 +1022,9 @@ Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai cont
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 1993[^110]
+Data dell’entrata in vigore: 1° aprile 1993[^119]
 
-Art. 36: 1° gennaio 1994[^111]
+Art. 36: 1° gennaio 1994[^120]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
@@ -970,21 +1035,21 @@ Art. 36: 1° gennaio 1994[^111]
 [^7]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^8]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^9]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^10]: Nuovo testo giusta il n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^10]: Nuovo testo giusta l’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^11]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^12]: Abrogato dal n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
-[^13]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^14]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^15]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^12]: Abrogato dall’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^13]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^14]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 (RU 2008 2551; FF 2006 1). Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^15]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^16]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
 [^17]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^18]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^19]: Nuova espr giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425). Di detta mod. è tenuto conto in tutto il presente testo.
 [^20]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^21]: RS 910.1
+[^21]: Nuovo testo giusta l’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
 [^22]: RS 910.1
-[^23]: Nuovo testo giusta il n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
-[^24]: Abrogato dal n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° ott. 1996 (RU 1995 5050; FF 1994 III 873).
+[^23]: Nuovo testo giusta l’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^24]: Abrogato dall’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° ott. 1996 (RU 1995 5050; FF 1994 III 873).
 [^25]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^26]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^27]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
@@ -993,17 +1058,17 @@ Art. 36: 1° gennaio 1994[^111]
 [^30]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^31]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^32]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^33]: Abrogato dal n. 21 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^34]: Nuovo testo giusta il n. 4 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
-[^35]: Nuovo testo giusta il n. II 3 dell’all. alla L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF FF 2000 2432).
-[^36]: Nuovo testo giusta il n. 4 dell’all. alla LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^33]: Abrogato dall’all. n. 21 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^34]: Nuovo testo giusta l’all. n. 4 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
+[^35]: Nuovo testo giusta l’all. n. II 3 della L del 5 ott. 2001 sul design, in vigore dal 1° lug. 2002 (RU 2002 1456; FF FF 2000 2432).
+[^36]: Nuovo testo giusta l’all. n. 4 della LF del 19 dic. 2003 sulla firma elettronica, in vigore dal 1° gen. 2005 (RU 2004 5085; FF 2001 5109).
 [^37]: RS 172.021
-[^38]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^39]: Nuovo testo giusta il n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
-[^40]: Introdotta dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^38]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^39]: Nuovo testo giusta l’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, in vigore dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^40]: Introdotta dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^41]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^42]: Nuovo testo giusta l’all. n. 2 del DF del 28 set. 2018 concernente l’approvazione e l’attuazione della Conv. n. 94 del Consiglio d’Europa sulla notificazione all’estero dei documenti in materia amministrativa, in vigore dal 1° apr. 2019 (RU 2019 975; FF 2017 5061).
-[^43]: Abrogato dal n. 2 dell’appendice alla LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
+[^43]: Abrogato dall’appendice n. 2 della LF del 24 mar. 1995 sullo statuto e sui compiti dell’Istituto federale della proprietà intellettuale, con effetto dal 1° gen. 1996 (RU 1995 5050; FF 1994 III 873).
 [^44]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
 [^45]: RS 0.232.112.3
 [^46]: RS 0.232.112.4
@@ -1012,63 +1077,72 @@ Art. 36: 1° gennaio 1994[^111]
 [^49]: RS 0.232.112.4
 [^50]: Nuovo testo giusta il n. I della LF del 4 ott. 1996, in vigore dal 1° maggio 1997 (RU 1997 1028; FF 1996 II 1273).
 [^51]: Introdotto dal n. I della LF del 4 ott. 1996, in vigore dal 1° mag. 1997 (RU 1997 1028; FF 1996 II 1273).
-[^52]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^53]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^54]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^55]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^52]: Nuovo testo giusta l’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
+[^53]: Introdotto dall’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
+[^54]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^55]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^56]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^57]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^58]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^57]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^58]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^59]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^60]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^61]: RS 910.1
-[^62]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^63]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^60]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^61]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^62]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^63]: RS 910.1
 [^64]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^65]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^66]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^67]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^68]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^69]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^70]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^71]: RS 220
-[^72]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^73]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^74]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^75]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^76]: Abrogato dal n. II 9 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^77]: Nuovo testo giusta il n. II 9 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^78]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^79]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^80]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^81]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^82]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^83]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^84]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^85]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^86]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^87]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^88]: RS 313.0
-[^89]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^90]: RS 311.0
-[^91]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^92]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^93]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^94]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^95]: Nuovo testo giusta il n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^96]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^97]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^98]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^99]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^100]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^101]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^102]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^103]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^104]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^105]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
-[^106]: Queste modifiche possono essere consultate alla RU 1993 274.
-[^107]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 n. I 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
-[^108]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^109]: Introdotto dal n. 3 dell’all. alla LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^110]: DCF del 23 dic. 1992.
-[^111]: O del 26 apr. 1993 (RU 1993 1839).
+[^66]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^67]: Originario art. 51.
+[^68]: Introdotto dall’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
+[^69]: Originario art. 50a (senza rubrica). Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^70]: Introdotto dall’all. del DF del 19 mar. 2021 che approva l’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni d’origine e le indicazioni geografiche e lo traspone nel diritto svizzero, in vigore dal 1° dic. 2021 (RU 2021 742; FF 2020 5215).
+[^71]: RS 0.232.111.14
+[^72]: RS 910.1
+[^73]: RS 0.232.111.14
+[^74]: RS 0.232.111.14
+[^75]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^76]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^77]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^78]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^79]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^80]: RS 220
+[^81]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^82]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^83]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^84]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^85]: Abrogato dall’all. 1 n. II 9 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^86]: Nuovo testo giusta l’all. 1 n. II 9 del Codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^87]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^88]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^89]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^90]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^91]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^92]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^93]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^94]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^95]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^96]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^97]: RS 313.0
+[^98]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^99]: RS 311.0
+[^100]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^101]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^102]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^103]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^104]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^105]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^106]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^107]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^108]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^109]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^110]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^111]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^112]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^113]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^114]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
+[^115]: Queste modifiche possono essere consultate alla RU 1993 274.
+[^116]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 n. I 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
+[^117]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^118]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^119]: DCF del 23 dic. 1992.
+[^120]: O del 26 apr. 1993 (RU 1993 1839).
