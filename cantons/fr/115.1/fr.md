@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6750/show_as_json"
+version: "2021-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'exercice des droits politiques
 
 (LEDP)
 
-du 06.04.2001 (version entrée en vigueur le 01.01.2021)
+du 06.04.2001 (version entrée en vigueur le 01.12.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -1098,7 +1098,7 @@ Décrète:
 
 <sup>4</sup> L'autorité de proclamation veille à informer les personnes candidates.
 
-<sup>5</sup> Sitôt assermentées, les personnes élues peuvent entrer en fonction.
+<sup>5</sup> Les personnes élues ne peuvent pas entrer en fonction avant leur assermentation.
 
 #### 3.3.3.2 Nombre réduit de candidatures
 
@@ -1999,6 +1999,7 @@ BL/AGS 2001 f 138 / d 141
 | 21.08.2020 | Art. 1 al. 2 | modifié | 01.01.2021 | 2020_098 |
 | 21.08.2020 | Art. 10 al. 3 | modifié | 01.01.2021 | 2020_098 |
 | 16.12.2020 | Art. 1 al. 3 | introduit | 01.01.2021 | 2020_193 |
+| 07.09.2021 | Art. 94 al. 5 | modifié | 01.12.2021 | 2021_107 |
 
 # Tableau des modifications – Par article
 
@@ -2089,6 +2090,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 90 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 91 | modifié | 07.09.2006 | 01.10.2006 | 2006_090 |
 | Art. 93 | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 94 al. 5 | modifié | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 99 | modifié | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 102 | modifié | 20.07.2001 | 01.08.2001 | ABl 2001/29 (d) |
 | Art. 102 | modifié | 07.09.2006 | 01.01.2007 | 2006_085 |
