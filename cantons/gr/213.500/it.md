@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "it"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/208081/it"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/211114/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sullo stato civile del Cantone dei Grigioni
 (OSCC)
-del 20 marzo 2007 (stato 1 luglio 2018)
+del 20 marzo 2007 (stato 1 dicembre 2021)
 
 emanata dal Governo il 20 marzo 2007
 visti l'art. 45 della Costituzione cantonale1) e l'art. 20 della legge d'introduzione al
@@ -48,7 +48,7 @@ CSC 210.100
 1
 
 213.500
-11. * Viamala con sede dell'ufficio a Cazis, comprendente la Regione Viamala.
+11. * Viamala con sede dell'ufficio a Thusis, comprendente la Regione Viamala.
 12. * …
 13. * …
 Art. 2
@@ -60,8 +60,7 @@ plurilingue corrispondono alle lingue ufficiali dell'ente responsabile. *
 2
 …*
 3
-In un circondario dello stato civile monolingue con romancio quale lingua ufficiale,
-su richiesta del richiedente gli estratti devono essere redatti in tedesco.
+In un circondario dello stato civile monolingue con romancio quale lingua ufficiale, su richiesta del richiedente gli estratti devono essere redatti in tedesco.
 Art. 3
 
 Ufficiale dello stato civile
@@ -80,7 +79,7 @@ Se esistono circostanze particolari l'autorità cantonale di vigilanza designa u
 Art. 5
 3. Corsi di perfezionamento e di istruzione
 1
-L'autorità cantonale di vigilanza organizza secondo necessità corsi di perfeziona mento e di istruzione per ufficiali dello stato civile. Essa può demandare questo
+L'autorità cantonale di vigilanza organizza secondo necessità corsi di perfezionamento e di istruzione per ufficiali dello stato civile. Essa può demandare questo
 compito anche a un'altra istituzione.
 2
 La partecipazione è obbligatoria per tutti gli ufficiali dello stato civile.
@@ -218,7 +217,7 @@ Indicazione dell'origine in caso di attinenza (aggiunta tra parentesi)
 1
 Richieste secondo l'articolo 71 capoverso 3 della legge sui comuni del Cantone dei
 Grigioni1) devono essere presentate su modulo ufficiale, allegando una fotocopia del
-passaporto o della carta d'identità, all'ufficio dello stato civile competente per il luo go di attinenza. Persone non residenti nel Cantone dei Grigioni devono inoltre allegare un certificato di domicilio. *
+passaporto o della carta d'identità, all'ufficio dello stato civile competente per il luogo di attinenza. Persone non residenti nel Cantone dei Grigioni devono inoltre allegare un certificato di domicilio. *
 2
 I coniugi o le persone che vivono in unione domestica registrata possono presentare richiesta congiunta, se il comune di attinenza precedente che deve essere iscritto
 tra parentesi è lo stesso.
@@ -325,6 +324,7 @@ Decisione
 12.12.2017
 12.12.2017
 20.02.2018
+16.11.2021
 
 Entrata in vigore
 01.04.2007
@@ -369,6 +369,7 @@ Entrata in vigore
 01.01.2018
 01.01.2018
 01.07.2018
+01.12.2021
 
 Elemento
 atto normativo
@@ -413,6 +414,7 @@ Art. 1 cpv. 2, 10.
 Art. 14a
 Art. 14b
 Art. 14a cpv. 1
+Art. 1 cpv. 2, 11.
 
 Cambiamento
 prima versione
@@ -457,6 +459,7 @@ modifica
 introduzione
 introduzione
 modifica
+modifica
 
 Rimando AGS
 2015-043
@@ -494,6 +497,7 @@ Rimando AGS
 2017-044
 2017-044
 2018-003
+2021-040
 
 7
 
@@ -516,6 +520,7 @@ Art. 1 cpv. 2, 8.
 Art. 1 cpv. 2, 9.
 Art. 1 cpv. 2, 10.
 Art. 1 cpv. 2, 10.
+Art. 1 cpv. 2, 11.
 Art. 1 cpv. 2, 11.
 Art. 1 cpv. 2, 12.
 Art. 1 cpv. 2, 13.
@@ -563,6 +568,7 @@ Decisione
 01.12.2015
 12.12.2017
 01.12.2015
+16.11.2021
 01.12.2015
 01.12.2015
 01.12.2015
@@ -607,6 +613,7 @@ Entrata in vigore
 01.01.2016
 01.01.2018
 01.01.2016
+01.12.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -636,6 +643,7 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+modifica
 modifica
 modifica
 modifica
@@ -693,6 +701,7 @@ Rimando AGS
 2015-043
 2017-044
 2015-043
+2021-040
 2015-043
 2015-043
 2015-043

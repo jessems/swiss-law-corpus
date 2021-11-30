@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/208081/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/211114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 213.500
 
 Zivilstandsverordnung des Kantons Graubünden (KZStV)
-Vom 20. März 2007 (Stand 1. Juli 2018)
+Vom 20. März 2007 (Stand 1. Dezember 2021)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) und Art. 20 des Einführungsgesetzes
 zum Schweizerischen Zivilgesetzbuch2)
@@ -38,7 +38,7 @@ Müstair;
 8. * Prättigau/Davos mit Amtssitz in Davos, umfassend die Region Prättigau/Davos;
 9. * Surselva mit Amtssitz in Ilanz/Glion, umfassend die Region Surselva;
 10. * Bernina mit Amtssitz in Poschiavo, umfassend die Region Bernina;
-11. * Viamala mit Amtssitz in Cazis, umfassend die Region Viamala.
+11. * Viamala mit Amtssitz in Thusis, umfassend die Region Viamala.
 12. * …
 13. * …
 
@@ -68,8 +68,8 @@ Art. 3
 Zivilstandsbeamtin und Zivilstandsbeamter
 1. Fachausweis
 1
-Zivilstandsbeamtinnen oder Zivilstandsbeamte, die den nach Bundesrecht erforderlichen Fachausweis nicht besitzen, haben diesen innert dreier Jahre nach der Wahl zu
-erwerben. Die kantonale Aufsichtsbehörde kann diese Frist in begründeten Ausnahmefällen verlängern.
+Zivilstandsbeamtinnen oder Zivilstandsbeamte, die den nach Bundesrecht erforderlichen Fachausweis nicht besitzen, haben diesen innert dreier Jahre nach der Wahl
+zu erwerben. Die kantonale Aufsichtsbehörde kann diese Frist in begründeten Ausnahmefällen verlängern.
 Art. 4
 2. Stellvertretung
 1
@@ -87,8 +87,9 @@ Die Teilnahme ist für alle Zivilstandsbeamtinnen und Zivilstandsbeamten obligat
 Art. 6
 Amtsräume und Öffnungszeiten
 1
-Die Trägerschaft stellt dem Zivilstandsamt mindestens ein würdiges Lokal zur Vornahme der Trauungen und zur Beurkundung von eingetragenen Partnerschaften sowie zweckdienliche Räumlichkeiten für die übrigen zivilstandsamtlichen Tätigkeiten
-zur Verfügung. *
+Die Trägerschaft stellt dem Zivilstandsamt mindestens ein würdiges Lokal zur
+Vornahme der Trauungen und zur Beurkundung von eingetragenen Partnerschaften
+sowie zweckdienliche Räumlichkeiten für die übrigen zivilstandsamtlichen Tätigkeiten zur Verfügung. *
 2
 Sie legt die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Brautleute getraut und eingetragene Partnerschaften beurkundet werden. *
 3
@@ -101,7 +102,7 @@ die Aufsichtsbehörde. *
 Art. 6a *
 Gebührenfreiheit
 1
-Die Trägerschaft kann festlegen, dass die Gebühr für die Trauung oder die Beurkundung einer eingetragenen Partnerschaft und für die in diesem Zusammenhang erfolgte Dienstreise ganz oder teilweise erlassen wird. *
+Die Trägerschaft kann festlegen, dass die Gebühr für die Trauung oder die Beur kundung einer eingetragenen Partnerschaft und für die in diesem Zusammenhang erfolgte Dienstreise ganz oder teilweise erlassen wird. *
 2
 …*
 Art. 7
@@ -263,10 +264,10 @@ BR 370.100
 213.500
 2
 
-Auf diesen Zeitpunkt wird die Verordnung über das Zivilstandswesen (kZStV) vom
-1. Februar 20053) aufgehoben.
+Auf diesen Zeitpunkt wird die Verordnung über das Zivilstandswesen (kZStV)
+vom 1. Februar 20052) aufgehoben.
 
-3)
+2)
 
 6
 
@@ -318,6 +319,7 @@ Beschluss
 12.12.2017
 12.12.2017
 20.02.2018
+16.11.2021
 
 Inkrafttreten
 01.04.2007
@@ -362,6 +364,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.07.2018
+01.12.2021
 
 Element
 Erlass
@@ -406,6 +409,7 @@ Art. 1 Abs. 2, 10.
 Art. 14a
 Art. 14b
 Art. 14a Abs. 1
+Art. 1 Abs. 2, 11.
 
 Änderung
 Erstfassung
@@ -450,6 +454,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 
 AGS Fundstelle
 2015-043
@@ -487,6 +492,7 @@ AGS Fundstelle
 2017-044
 2017-044
 2018-003
+2021-040
 
 7
 
@@ -509,6 +515,7 @@ Art. 1 Abs. 2, 8.
 Art. 1 Abs. 2, 9.
 Art. 1 Abs. 2, 10.
 Art. 1 Abs. 2, 10.
+Art. 1 Abs. 2, 11.
 Art. 1 Abs. 2, 11.
 Art. 1 Abs. 2, 12.
 Art. 1 Abs. 2, 13.
@@ -556,6 +563,7 @@ Beschluss
 01.12.2015
 12.12.2017
 01.12.2015
+16.11.2021
 01.12.2015
 01.12.2015
 01.12.2015
@@ -600,6 +608,7 @@ Inkrafttreten
 01.01.2016
 01.01.2018
 01.01.2016
+01.12.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -629,6 +638,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -686,6 +696,7 @@ AGS Fundstelle
 2015-043
 2017-044
 2015-043
+2021-040
 2015-043
 2015-043
 2015-043
