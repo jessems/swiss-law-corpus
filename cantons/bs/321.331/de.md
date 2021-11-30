@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-11-24"
-source: "https://www.lexfind.ch/tolv/210546/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19 zusätzliche Massnahmen: Verordnung
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 22. November 2021 (Stand 24. November 2021)
+Vom 22. November 2021 (Stand 1. Dezember 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 23 der Verordnung über
@@ -76,9 +76,62 @@ SG 300.100
 
 Covid-19 zusätzliche Massnahmen: Verordnung
 
-§ 3
+§ 2a 5)
 
 321.331
+
+Veranstaltungen sowie Fach- und Publikumsmessen
+
+In Innenräumen an Veranstaltungen sowie an Fach- und Publikumsmessen müssen alle Personen eine
+Gesichtsmaske tragen.
+2
+Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
+3
+Für Veranstaltungen ab dem 6. Dezember 2021 sowie für Fach- und Publikumsmessen mit 300 bis
+1'000 Teilnehmenden gilt eine Meldepflicht an das zuständige Departement.
+1
+
+§ 2b 6)
+
+Restaurationsbetriebe
+
+In Innenräumen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen, müssen alle Personen eine Gesichtsmaske tragen.
+2
+Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
+1
+
+§ 2c 7)
+
+Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
+
+In Innenräumen von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit
+und Sport müssen alle Personen eine Gesichtsmaske tragen.
+1
+
+§ 2d 8)
+
+Ausnahmen von der Maskenpflicht gemäss §§ 2a bis 2c
+
+Von der Maskenpflicht an Veranstaltungen und Fach- und Publikumsmessen sowie in Einrichtungen
+und Betrieben gemäss §§ 2a bis 2c ausgenommen sind:
+a)
+Kinder bis zum Alter von 12 Jahren;
+b)
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
+c)
+Personen an privaten Veranstaltungen gemäss Art. 14a Abs. 3 Covid-19-Verordnung besondere Lage;
+d)
+Personen während der Ausübung sportlicher oder kultureller Aktivitäten;
+e)
+Personen während der Konsumation von Speisen und Getränken, wenn sie an einem
+Tisch sitzen;
+f)
+Mitarbeiterinnen und Mitarbeiter ohne Kontakt zu Gästen oder Besuchern;
+g)
+Rednerinnen und Redner und auftretende Personen.
+1
+
+§ 3
 
 Zertifikats- und Maskenpflicht in Spitälern, Alters- und Pflegeheimen sowie Institutionen der Behindertenhilfe
 
@@ -97,7 +150,23 @@ b)
 Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 1
 
+5)
+6)
+7)
+8)
+
+Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
+Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
+Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
+Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
+
+2
+
+Covid-19 zusätzliche Massnahmen: Verordnung
+
 § 4
+
+321.331
 
 Regelung für Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der
 Behindertenhilfe sowie der Spitex
@@ -120,4 +189,4 @@ Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 24. November 2021 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 3. November 2020 aufgehoben. §§ 2 - 4 gelten befristet bis zum 31. Januar 2022.
 
-2
+3
