@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Legge federale del 19 dicembre 2003 su misure di promozione civile della pace e di rafforzamento dei diritti dell'uomo"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20170601/it/xml/fedlex-data-admin-ch-eli-cc-2004-253-20170601-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2004-253-20211201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>su misure di promozione civile della pace<br>e di rafforzamento dei diritti dell’uomo
 
-del 19 dicembre 2003 (Stato 1° giugno 2017)
+del 19 dicembre 2003 (Stato 1° dicembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -85,9 +85,9 @@ Il Consiglio federale può concludere accordi internazionali:
 - b. sulla partecipazione a missioni civili di promozione della pace;
 - c. sull’invio di esperti.
 
-###### Art. 9 Trattamento di dati
+###### Art. 9[^7] Trattamento di dati
 
-L’articolo 2 della legge federale del 24 marzo 2000[^7] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri si applica per analogia al trattamento di dati inerenti alle misure adottate in applicazione della presente legge.
+Gli articoli 18–20 della legge federale del 18 dicembre 2020[^8] sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri si applicano al trattamento di dati inerenti alle misure adottate in applicazione della presente legge.
 
 ###### Art. 10 Rapporto
 
@@ -95,7 +95,7 @@ Il Consiglio federale riferisce annualmente alle competenti commissioni delle du
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-La legge federale del 15 dicembre 2000[^8] sulla partecipazione e la concessione di aiuti finanziari della Confederazione al Centro Henry Dunant per il Dialogo umanitario è abrogata.
+La legge federale del 15 dicembre 2000[^9] sulla partecipazione e la concessione di aiuti finanziari della Confederazione al Centro Henry Dunant per il Dialogo umanitario è abrogata.
 
 ###### Art. 12 Referendum ed entrata in vigore
 
@@ -103,7 +103,7 @@ La legge federale del 15 dicembre 2000[^8] sulla partecipazione e la concessione
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2004[^9]
+Data dell’entrata in vigore: 1° maggio 2004[^10]
 
 [^1]: RS 101
 [^2]: FF 2002 6779
@@ -111,6 +111,7 @@ Data dell’entrata in vigore: 1° maggio 2004[^9]
 [^4]: Nuovo testo giusta l’art. 19 n. 1 della LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est, in vigore dal 1° giu. 2017 al 31 dic. 2024 (RU 2017 3219; FF 2016 2005).
 [^5]: RS 974.1
 [^6]: RS 510.10
-[^7]: RS 235.2
-[^8]: [RU 2002 1896]
-[^9]: DCF del 13 apr. 2004.
+[^7]: Nuovo testo giusta l’all. n. II 1 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, in vigore dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
+[^8]: RS 235.2
+[^9]: [RU 2002 1896]
+[^10]: DCF del 13 apr. 2004.
