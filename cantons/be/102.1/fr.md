@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "102.1"
-title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
+title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201946/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/220103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -14,9 +14,10 @@ format: "pdf"
 102.1
 
 Loi
-sur le statut particulier du Jura bernois et sur la minorité francophone du
-district bilingue de Bienne (Loi sur le statut particulier, LStP)
-du 13.09.2004 (état au 01.01.2021)
+sur le statut particulier du Jura bernois et sur la minorité francophone de
+l'arrondissement administratif de Biel/Bienne * (Loi sur le statut
+particulier, LStP)
+du 13.09.2004 (état au 01.12.2021)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 4 et 5 de la Constitution cantonale 1),
@@ -35,9 +36,9 @@ culturelle au sein du canton, et
 b
 de participer activement à la vie politique cantonale.
 2
-Elle vise à promouvoir le bilinguisme dans le district de Bienne et à renforcer
-la situation de la population francophone en tant que minorité linguistique et
-culturelle.
+Elle vise à promouvoir le bilinguisme dans l'arrondissement administratif de
+Biel/Bienne et à renforcer la situation de la population francophone en tant que
+minorité linguistique et culturelle. *
 3
 
 Elle a en outre pour objectif de contribuer à renforcer la cohésion du canton.
@@ -47,14 +48,13 @@ Art. 2
 1
 La présente loi institue
 a
-b
-
-1)
 
 le Conseil du Jura bernois (CJB), qui exerce les compétences qui lui sont
 attribuées en vertu du statut particulier pour la population du Jura bernois;
-le Conseil des affaires francophones du district bilingue de Bienne (CAF)
-qui exerce les compétences particulières attribuées à la minorité francophone de ce district.
+b * le Conseil des affaires francophones de l'arrondissement de Biel/Bienne
+(CAF) qui exerce les compétences particulières attribuées à la minorité
+francophone de cet arrondissement administratif.
+1)
 
 RSB 101.1
 * Tableaux des modifications à la fin du document
@@ -69,8 +69,7 @@ RSB 101.1
 Art. 3
 Composition, durée de fonction, mode et date de l’élection
 1
-Le Conseil du Jura bernois compte 24 membres élus pour une durée de
-quatre ans.
+Le CJB compte 24 membres élus pour une durée de quatre ans. *
 2
 
 L’élection se déroule selon le mode proportionnel.
@@ -80,62 +79,57 @@ L’élection se déroule selon le mode proportionnel.
 Elle a lieu en même temps que le renouvellement général ordinaire du Grand
 Conseil.
 Art. 4
-Cercles électoraux, mandats, répartition des sièges
+Cercle électoral, répartition des sièges *
 1
-Les districts de Courtelary, de Moutier et de La Neuveville constituent les
-cercles électoraux.
+La région administrative du Jura bernois constitue le cercle électoral. *
 2
 
-Les 24 mandats sont répartis de la manière suivante entre les cercles électoraux:
-a
+…*
 
-Attribution préalable: le cercle électoral de la Neuveville se voit attribuer
-trois mandats.
-b
-Répartition principale: le chiffre actuel de la population des deux autres
-cercles électoraux est divisé par 21. Chacun de ces cercles électoraux reçoit autant de mandats que le chiffre de sa population contient de fois ce
-quotient.
-c
-Répartition finale: le cercle électoral qui a obtenu le reste le plus élevé se
-voit attribuer le mandat qui reste. Si les deux cercles électoraux ont les
-mêmes restes, la répartition est faite par tirage au sort.
 3
+
 Les règles valables pour l’élection du Grand Conseil selon la législation sur
 les droits politiques s’appliquent à la répartition des sièges et à la procédure.
 Art. 5
-Droit de vote
+Droit de vote et éligibilité *
 1
-Le corps électoral est composé des citoyens et des citoyennes disposant du
-droit de vote en matière cantonale qui résident dans les districts du Jura bernois.
+Ont le droit de vote et sont éligibles *
+a * les citoyens et citoyennes disposant du droit de vote en matière cantonale
+qui résident dans la région administrative du Jura bernois;
+b * les Suisses et Suissesses de l'étranger dont la commune de vote, au sens
+de l'article 18 de la loi fédérale du 26 septembre 2014 sur les personnes
+et les institutions suisses à l'étranger (loi sur les Suisses de l'étranger,
+LSEtr)1), se situe dans la région administrative du Jura bernois.
 2
-
-Est éligible tout citoyen et toute citoyenne disposant du droit de vote en matière cantonale qui réside dans un de ces districts.
-
-3
-
-102.1
+…*
 
 3.2 Organisation
 Art. 6
 Constitution
 1
-Le Conseil du Jura bernois se constitue sur convocation de la Chancellerie
-d’Etat après que les résultats de l’élection ont été validés.
+Le CJB se constitue sur convocation de son secrétariat général (art. 12)
+après que les résultats de l’élection ont été validés. *
 2
 
 Le doyen ou la doyenne d’âge assume la présidence de la séance constitutive.
 Art. 7
 Majorité
 1
-Le Conseil du Jura bernois prend ses décisions à la majorité des voix expri mées.
+Le CJB prend ses décisions à la majorité des voix exprimées. *
+1)
+
+RS 195.1
+
+3
 2
 
+102.1
 Le président ou la présidente départage en cas d’égalité des voix.
 
 Art. 8
 Incompatibilités
 1
-Ne peuvent être simultanément membres du Conseil du Jura bernois
+Ne peuvent être simultanément membres du CJB *
 a
 b
 c
@@ -149,25 +143,40 @@ les agents et agentes du Contrôle des finances.
 Art. 9
 Bureau
 1
-Le Conseil du Jura bernois élit chaque année parmi ses membres son président ou sa présidente, son vice-président ou sa vice-présidente, ainsi que
-deux autres membres qui composent ensemble le Bureau.
+Le CJB élit chaque année parmi ses membres son président ou sa présidente, son vice-président ou sa vice-présidente, ainsi que deux autres
+membres qui composent ensemble le Bureau. *
 2
 
 Il veille à ce que les formations politiques en présence soient équitablement
 représentées au Bureau.
 Art. 10
-Règlement
+Organisation et rétribution *
 1
-Le Conseil du Jura bernois fixe son organisation et la rétribution de ses
-membres dans un règlement.
+Le CJB fixe son organisation et la rétribution de ses membres dans un règlement. *
 Art. 11
 Récusation
 1
-Les membres du Conseil du Jura bernois se récusent lorsque sont traitées
-des affaires qui les concernent directement.
+Les membres du CJB se récusent lorsque sont traitées des affaires qui les
+concernent directement. *
 2
 
 Ils sont en particulier directement concernés lorsqu’une affaire peut, directement et personnellement, leur procurer un avantage ou leur causer un inconvénient.
+3
+
+Ils sont tenus de se récuser lors de la préparation, du débat et du vote en
+commission et au conseil. La récusation est consignée au procès-verbal. *
+4
+
+Le CJB tranche en cas de litige. *
+
+Art. 12
+Secrétariat général
+1
+Le CJB dispose d’un secrétariat général dont il fixe le siège dans le Jura bernois. *
+2
+
+Il nomme le secrétaire général ou la secrétaire générale. Celui-ci ou celle-ci
+nomme son personnel.
 
 102.1
 
@@ -175,90 +184,70 @@ Ils sont en particulier directement concernés lorsqu’une affaire peut, direct
 
 3
 
-Ils sont tenus de se récuser lors de la préparation, du débat et du vote en
-section et au conseil. La récusation est consignée au procès-verbal.
+Le secrétaire général ou la secrétaire générale et son personnel sont engagés selon les dispositions de la législation sur le personnel du canton. Ils travaillent selon les instructions du CJB et sont administrativement rattachés à la
+Chancellerie d’Etat. *
 4
 
-Le Conseil du Jura bernois tranche en cas de litige.
-
-Art. 12
-Secrétariat général
-1
-Le Conseil du Jura bernois dispose d’un secrétariat général dont il fixe le
-siège dans le Jura bernois.
-2
-
-Il nomme le secrétaire général ou la secrétaire générale. Celui-ci ou celle-ci
-nomme son personnel.
-3
-
-Le secrétaire général ou la secrétaire générale et son personnel sont engagés selon les dispositions de la législation sur le personnel du canton. Ils travaillent selon les instructions du Conseil du Jura bernois et sont administrativement rattachés à la Chancellerie d’Etat.
-4
-
-Le Conseil du Jura bernois fixe les tâches de son secrétariat dans un règlement.
+Le CJB fixe les tâches de son secrétariat dans un règlement. *
 
 3.3 Rapport annuel
 Art. 13
 1
-Le Conseil du Jura bernois présente chaque année au Conseil-exécutif et à la
-Commission de gestion un rapport sur ses activités. *
+Le CJB présente chaque année au Conseil-exécutif, à la Commission de gestion et à la Commission des institutions politiques et des relations extérieures
+un rapport sur ses activités. *
 
 3.4 Finances
 Art. 14
 1
-Le canton met à la disposition du Conseil du Jura bernois et de son secrétariat général les moyens financiers nécessaires à leur fonctionnement.
+Le canton met à la disposition du CJB et de son secrétariat général les
+moyens financiers nécessaires à leur fonctionnement. *
 2
 
 Ces moyens financiers sont déterminés en fonction des possibilités financières du canton et inscrits au budget de la Chancellerie d’Etat.
+
+3.5 Compétences du CJB et enveloppe financière pour le Jura
+bernois *
+3.5.1 Subventions cantonales aux activités culturelles
+Art. 15 *
+Etendue des compétences et répartition des coûts
+1
+Le CJB octroie, à la place de la Direction de l’instruction publique et de la
+culture ou d’un service qui lui est subordonné, les subventions cantonales aux
+activités culturelles se déroulant dans le Jura bernois ou ayant un lien particulier avec le Jura bernois, prélevées sur le Fonds d’encouragement des activités
+culturelles, pour autant que la subvention ne soit pas utilisée pour des projets
+présentant un intérêt pour le pays, plusieurs cantons ou l’ensemble du canton,
+à l’exception des projets interjurassiens. *
+2
+
+Si le montant envisagé de la subvention cantonale dépasse la compétence de
+la Direction de l’instruction publique et de la culture, le CJB lui transmet l’affaire
+à l’intention de l’autorité compétente et émet une proposition. L’alinéa 3 est réservé. *
 
 5
 
 102.1
 
-3.5 Compétences du Conseil du Jura bernois et enveloppe financière
-pour le Jura bernois *
-3.5.1 Subventions cantonales aux activités culturelles
-Art. 15 *
-Etendue des compétences et répartition des coûts
-1
-Le Conseil du Jura bernois octroie, à la place de la Direction de l’instruction
-publique ou d’un service qui lui est subordonné, les subventions cantonales
-aux activités culturelles se déroulant dans le Jura bernois ou ayant un lien particulier avec le Jura bernois, prélevées sur le Fonds d’encouragement des activités culturelles, pour autant que la subvention ne soit pas utilisée pour des
-projets présentant un intérêt pour le pays, plusieurs cantons ou l’ensemble du
-canton, à l’exception des projets interjurassiens.
-2
-
-Si le montant envisagé de la subvention cantonale dépasse la compétence de
-la Direction de l’instruction publique, le Conseil du Jura bernois transmet l’affaire à l’autorité compétente en joignant éventuellement une proposition. L’alinéa 3 est réservé.
 3
 
-Le Conseil du Jura bernois statue, à la place du Conseil-exécutif, sur les
-contrats de prestations au sens de l’article 22 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC) 1) conclus avec des institutions
-culturelles qui se trouvent dans le Jura bernois. Il décide des dépenses liées
-aux contrats de prestations en même temps qu’il statue sur ces contrats. Il peut
-déroger à la répartition des coûts définie à l’article 19 LEAC moyennant l’ac cord des organes compétents de la commune-siège et des organisations régionales représentant les communes.
+Le CJB statue, à la place du Conseil-exécutif, sur les contrats de prestations
+au sens de l’article 22 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1) conclus avec des institutions culturelles qui se trouvent
+dans le Jura bernois. Il décide des dépenses liées aux contrats de prestations
+en même temps qu’il statue sur ces contrats. Il peut déroger à la répartition des
+coûts définie à l’article 19 LEAC moyennant l’accord des organes compétents
+de la commune-siège et des organisations régionales représentant les communes. *
 Art. 16
 Procédure
 1
-Le Conseil du Jura bernois mène la procédure administrative en collaboration
-avec le service compétent de la Direction de l’instruction publique qui peut
-émettre des propositions.
+Le CJB mène la procédure administrative en collaboration avec le service
+compétent de la Direction de l’instruction publique et de la culture qui peut
+émettre des propositions. *
 2
 
-Il consulte le Conseil des affaires francophones du district bilingue de Bienne
-lorsque l’affaire concerne également la population francophone du district bilingue de Bienne.
+Il consulte le CAF lorsque l’affaire concerne également la population francophone de l'arrondissement administratif de Biel/Bienne. *
 Art. 17 *
 Enveloppe financière
 1
 Chaque année, une part des ressources financières du canton est mise à disposition pour l’encouragement des activités culturelles dans le Jura bernois.
-1)
-
-RSB 423.11
-
-102.1
-
-6
-
 2
 
 Cette part est déterminée en fonction de la part que représente la population
@@ -266,49 +255,54 @@ du Jura bernois dans la population totale du canton.
 Art. 18
 Gestion des affaires
 1
-La gestion administrative des affaires incombe au service compétent de la Direction de l’instruction publique.
+La gestion administrative des affaires incombe au service compétent de la Direction de l’instruction publique et de la culture. *
 
-3.5.2 Subventions cantonales prélevées sur le Fonds de loterie et sur le
-Fonds du sport
+3.5.2 Subventions prélevées sur le Fonds de loterie et sur le Fonds du
+sport *
 Art. 19
 Etendue des compétences
 1
-Le Conseil du Jura bernois statue, à la place de la Direction de la sécurité,
-sur les demandes de subventions cantonales à prélever sur le Fonds de loterie
-ou sur le Fonds du sport lorsqu’elles proviennent du Jura bernois. *
+Le CJB statue, à la place de la Direction de la sécurité, sur les demandes de
+subventions à prélever sur le Fonds de loterie ou sur le Fonds du sport lorsqu’elles proviennent du Jura bernois. *
 1a
 
 Les dispositions des articles 50, alinéa 2 et 66, alinéa 1 de la loi cantonale du
-10 juin 2020 sur les jeux d'argent (LCJAr)1) sont réservées. *
-2
-
-Si le montant envisagé de la subvention dépasse les compétences en matière
-d’autorisation de dépenses de la Direction, le Conseil du Jura bernois lui transmet l’affaire à l’intention de l’autorité compétente et peut émettre une proposition.
-Art. 20
-Enveloppe financière
-1
-Le Conseil du Jura bernois dispose chaque année d’une part des recettes du
-Fonds de loterie et d’une part des recettes du Fonds du sport équivalant chacune au pourcentage de la population du Jura bernois par rapport à celle de
-l’ensemble du canton.
-1a
-
-Il répartit chaque année librement les moyens dont il dispose entre le Fonds
-de loterie et le Fonds du sport. Il tient compte de l'article 41, alinéa 1 LCJAr et
-consulte préalablement la Direction de la sécurité. *
-2
-
-Les subventions au sens de l’article 19 sont prélevées sur les parts attribuées
-au Conseil du Jura bernois conformément à l’alinéa 1 sauf si en raison de leurs
-montants elles relèvent de la compétence en matière d’autorisation de dépenses du Grand Conseil.
+10 juin 2020 sur les jeux d'argent (LCJAr)2) sont réservées. *
 
 1)
+2)
 
+RSB 423.11
 RSB 935.52
-
-7
 
 102.1
 
+6
+
+1b
+
+Le CJB rend ses décisions de subvention sur la base d’une conception de
+politique du sport dans le Jura bernois qu'il établit en collaboration avec le service compétent de la Direction de la sécurité. *
+2
+
+Si le montant envisagé de la subvention dépasse les compétences en matière
+d’autorisation de dépenses de la Direction de la sécurité, le CJB lui transmet
+l’affaire à l’intention de l’autorité compétente et émet une proposition. *
+Art. 20
+Enveloppe financière
+1
+Le CJB dispose chaque année d’une part des recettes du Fonds de loterie et
+d’une part des recettes du Fonds du sport équivalant chacune au pourcentage
+de la population du Jura bernois par rapport à celle de l’ensemble du canton. *
+1a
+
+…*
+
+2
+
+Les subventions au sens de l’article 19 sont prélevées sur les parts attribuées
+au CJB conformément à l’alinéa 1 sauf si en raison de leurs montants elles relèvent de la compétence en matière d’autorisation de dépenses du Grand
+Conseil. *
 Art. 21
 
 Procédure et gestion des
@@ -317,11 +311,38 @@ affaires
 Les articles 16 et 18 s’appliquent par analogie respectivement à la procédure
 et à la gestion administrative des affaires.
 
+3.5.2a Répartition des parts des recettes de loterie attribuées au Jura
+bernois entre le Fonds de loterie, le Fonds du sport et le Fonds pour
+l'encouragement des activités culturelles *
+Art. 21a * Transferts entre les fonds
+1
+Une fois par an, le CJB peut transférer des montants entre le Fonds de loterie, le Fonds du sport et le Fonds pour l'encouragement des activités culturelles, pour autant qu'il s'agisse de montants issus des parts attribuées au Jura
+bernois sur les recettes de loterie selon l'article 40, alinéas 2 et 3 LCJAr.
+Art. 21b * Conditions
+1
+Le transfert de montants d'un fonds à un autre doit répondre aux besoins en
+matière de subventions des domaines concernés dans le Jura bernois.
+2
+
+Il ne peut pas conduire à ce que la part dévolue au Jura bernois dans l'alimentation annuelle d'un des fonds soit réduite de plus de la moitié par rapport
+à celle fixée par le Conseil-exécutif selon l'article 41 LCJAr.
+
+7
+
+102.1
+
+3
+
+Le CJB soumet ses décisions de transfert au Conseil-exécutif pour approbation formelle, après consultation de la Direction de la sécurité et de la Direction
+de l'instruction publique et de la culture.
+Art. 21c * Rapport à la loi cantonale sur les jeux d'argent
+1
+Les pourcentages maximums fixés à l'article 41, alinéas 1 et 2 LCJAr ne s'appliquent pas en cas de transfert de montants entre les fonds selon l'article 21a.
+
 3.5.3 Conception de politique culturelle générale
 Art. 22
 1
-Le Conseil du Jura bernois rend ses décisions de subvention sur la base
-d’une conception de politique culturelle générale.
+Le CJB rend ses décisions de subvention sur la base d’une conception de politique culturelle générale. *
 2
 
 Pour établir cette conception, il peut recourir aux services compétents de l’administration cantonale.
@@ -330,93 +351,83 @@ Pour établir cette conception, il peut recourir aux services compétents de l�
 Art. 23
 Etendue des compétences
 1
-Le Conseil du Jura bernois est habilité, en sa qualité d’organe représentant le
-Jura bernois, à traiter directement avec les unités administratives des cantons
-membres de la Conférence intercantonale de l’instruction publique de la Suisse
-romande et du Tessin (CIIP SR+TI) pour les affaires relevant de la coordination
-scolaire.
+Le CJB est habilité, en sa qualité d’organe représentant le Jura bernois, à
+traiter directement avec les unités administratives des cantons membres de la
+Conférence intercantonale de l’instruction publique de la Suisse romande et du
+Tessin (CIIP SR+TI) pour les affaires relevant de la coordination scolaire. *
 2
 
-Pour les affaires de coordination scolaire romande et interjurassienne qui ressortissent à la Direction de l’instruction publique, la compétence de décision est
-attribuée au Conseil du Jura bernois et au Conseil des affaires francophones
-du district bilingue de Bienne conjointement.
+Pour les affaires de coordination scolaire romande et interjurassienne qui ressortissent à la Direction de l’instruction publique et de la culture, la compétence
+de décision est attribuée au CJB et au CAF conjointement. *
 Art. 24
-
-Traitement et gestion des
-affaires
+Traitement et gestion des affaires *
 1
-Le Conseil du Jura bernois et le Conseil des affaires francophones du district
-bilingue de Bienne traitent les affaires en collaboration avec les services compétents de la Direction de l’instruction publique qui peuvent émettre des propositions.
+Le CJB et le CAF traitent les affaires en collaboration avec les services compétents de la Direction de l’instruction publique et de la culture qui peuvent
+émettre des propositions. *
 2
 
 La gestion administrative des affaires incombe aux services compétents de la
-Direction de l’instruction publique.
+Direction de l’instruction publique et de la culture. *
+Art. 25
+Relations et collaboration entre les deux conseils *
+1
+Le CJB et le CAF édictent un règlement commun qui régit leurs relations et
+leur collaboration. *
 
 102.1
 
 8
 
-Art. 25
-
-Relations entre les deux
-conseils
-1
-Le Conseil du Jura bernois et le Conseil des affaires francophones du district
-bilingue de Bienne édictent un règlement commun qui régit leurs relations et
-leur collaboration.
-
 3.5.5 Nomination de représentants et de représentantes du Jura
 bernois
 Art. 26
 1
-Le Conseil du Jura bernois est compétent pour désigner les représentants et
-les représentantes du Jura bernois dans les institutions suivantes:
-a*
-b*
-c
-d
-e
-f
-g
-
-commissions instituées par la législation dans les domaines des écoles
+Le CJB est compétent pour désigner les représentants et les représentantes
+du Jura bernois dans les institutions suivantes: *
+a * commissions instituées par la législation dans les domaines des écoles
 moyennes, de la formation et de l’orientation professionnelles,
-les commissions francophones qui sont instituées dans le cadre de la législation sur l’encouragement des activités culturelles,
+b * les commissions francophones qui sont instituées dans le cadre de la législation sur l’encouragement des activités culturelles,
+c
 conseil d’administration du Centre interrégional de perfectionnement,
+d
 organes de la Fondation Mémoires d’Ici,
+e
 institutions communes interjurassiennes,
+f
 institutions transfrontalières,
-groupes de projet de l’Espace Mittelland.
+g* …
 
 3.5.6 Relations transfrontalières
 Art. 27
 
-Contacts directs avec des autorités cantonales ou régionales voisines
+Contacts directs avec les autorités et institutions cantonales ou régionales voisines *
 1
-Le Conseil du Jura bernois est habilité, en sa qualité d’organe représentant le
-Jura bernois, à traiter directement avec les unités administratives des cantons
-et des régions voisins pour autant qu’il s’agisse d’affaires relevant de la langue,
-de la culture ou de l’administration d’institutions communes.
+Le CJB est habilité, en sa qualité d’organe représentant le Jura bernois, à
+traiter directement avec les unités administratives des cantons et des régions
+voisins, en particulier de l'Arc jurassien, pour autant qu’il s’agisse d’affaires relevant de la langue, de la culture ou de l’administration d’institutions communes. *
+2
+
+Le CJB, par son secrétaire général ou sa secrétaire générale, soutient la
+Chancellerie d'Etat dans son activité en lien avec les acteurs régionaux et intercantonaux francophones. *
 Art. 28
 Contacts directs avec le Gouvernement jurassien
 1
-Le Conseil du Jura bernois est habilité à traiter directement avec le Gouvernement jurassien s’il s’agit d’affaires concernant des institutions communes
-aux cantons de Berne et du Jura.
+Le CJB est habilité à traiter directement avec le Gouvernement jurassien s’il
+s’agit d’affaires concernant des institutions communes aux cantons de Berne et
+du Jura. *
 Art. 29
-Devoir d’information
+Devoir d’information et de consultation *
 1
-Le Conseil du Jura bernois informe le Conseil-exécutif au préalable des
-contacts transfrontaliers qu’il établit et le tient au courant de ses démarches.
+Le CJB informe le Conseil-exécutif et le CAF au préalable des contacts transfrontaliers qu’il établit et les tient au courant de ses démarches. *
+2
+
+Il consulte au préalable le CAF si la minorité francophone de l'arrondissement
+administratif de Biel/Bienne est aussi concernée ou si le CAF le demande. *
 
 9
 
 102.1
 
-2
-
-Il informe de plus le Conseil des affaires francophones du district bilingue de
-Bienne dans les cas où la minorité francophone du district bilingue de Bienne
-est aussi concernée.
 Art. 30
 Pouvoir de décision
 1
@@ -431,36 +442,42 @@ La participation politique du Jura bernois porte sur les affaires suivantes:
 a
 b
 
-c
-d
-e*
-f
-g
-h
-
-1)
-2)
-3)
-4)
-
 les modifications de la Constitution cantonale;
 les actes législatifs au sens des articles 2 à 4 de la loi du 18 janvier 1993
 sur les publications officielles (LPO)1), pour autant qu’ils fassent l’objet
 d’une procédure de consultation ou qu’ils concernent spécifiquement le
 Jura bernois;
+c
 les arrêtés de principe du Grand Conseil;
+d
 les arrêtés du Grand Conseil portant sur une autorisation de dépense,
 l’octroi d’une concession ou la prise de connaissance d’un rapport, pour
 autant qu’ils concernent spécifiquement le Jura bernois;
-les fusions ordonnées au sens de l’article 108, alinéa 3 de la Constitution
+e * les fusions ordonnées au sens de l’article 108, alinéa 3 de la Constitution
 cantonale, pour autant que des communes du Jura bernois soient concernées;
+f
 les arrêtés du Conseil-exécutif pour autant qu’ils concernent spécifiquement le Jura bernois;2)
+g
 les affaires relevant de la compétence des Directions définies par voie
 d’ordonnance;3)
+h
 les décisions de nomination définies par voie d’ordonnance concernant
 des agents ou des agentes de l’administration cantonale qui ont, de par la
 législation sur l’organisation, pour tâche principale de traiter à un niveau
 hiérarchique supérieur des affaires concernant le Jura bernois. 4)
+Art. 32
+Contenu
+1
+La participation politique comprend le droit du CJB de donner son avis sur les
+affaires définies à l’article 31 et d’émettre des propositions. *
+2
+
+Le CJB peut, de sa propre initiative, émettre des propositions sur toute affaire
+d’intérêt général pour le Jura bernois. *
+1)
+2)
+3)
+4)
 
 RSB 103.1
 Anciennes lettres e à g
@@ -471,84 +488,113 @@ Anciennes lettres e à g
 
 10
 
-Art. 32
-Contenu
-1
-La participation politique comprend le droit du Conseil du Jura bernois de
-donner son avis sur les affaires définies à l’article 31 et d’émettre des propositions.
-2
-
-Le Conseil du Jura bernois peut, de sa propre initiative, émettre des propositions sur toute affaire d’intérêt général pour le Jura bernois.
 Art. 33
 Exercice
 1
-Les affaires faisant l’objet de la participation politique sont présentées au
-Conseil du Jura bernois sous la forme de projet d’une Direction, de la Chancellerie d’Etat ou d’une commission parlementaire.
+Les affaires faisant l’objet de la participation politique sont présentées au CJB
+sous la forme de projet d’une Direction, de la Chancellerie d’Etat ou d’une commission parlementaire. *
 2
 
-L’avis et la proposition du Conseil du Jura bernois sont portés à la connaissance de l’autorité qui prend la décision, par une rubrique figurant dans le rapport relatif à l’affaire.
+L’avis et la proposition du CJB sont portés à la connaissance de l’autorité qui
+prend la décision, par une rubrique figurant dans le rapport relatif à l’affaire. *
 3
 
 Le Conseil-exécutif fixe les modalités de détail de l’exercice de la participation
 politique par voie d’ordonnance.
 
-4 Conseil des affaires francophones du district bilingue de Bienne
-(CAF)
-4.1 Election
-Art. 34
-Composition1)
+3.5.8 Attribution de tâches cantonales au CJB *
+Art. 33a * Demande
 1
-Le Conseil des affaires francophones du district bilingue de Bienne est composé de 15 membres résidant dans les communes municipales de Bienne et
-d’Evilard.
+Le Conseil-exécutif peut attribuer au CJB, à sa demande, l’accomplissement
+d’une tâche cantonale pour autant
+a
+b
+c
+
+qu’elle relève d’une Direction ou de la Chancellerie d'Etat;
+qu'elle soit réglée dans une ordonnance et
+qu'elle concerne le statut particulier du Jura bernois au sens de l’article 5
+de la Constitution cantonale.
+2
+Le CJB consulte la Direction concernée ou la Chancellerie d'Etat avant de déposer sa demande au Conseil-exécutif.
+3
+
+Il consulte aussi le CAF si la minorité francophone de l'arrondissement administratif de Biel/Bienne est concernée par l’accomplissement de cette tâche.
+Art. 33b * Décision du Conseil-exécutif
+1
+S'il accepte la demande du CJB, le Conseil-exécutif règle l'accomplissement
+de la tâche concernée par voie d’ordonnance et attribue au CJB les moyens financiers nécessaires à l'accomplissement de cette tâche.
 2
 
-Dix au moins de ses membres sont inscrits au registre électoral en tant que
-francophones.
-Art. 35
-Election
-1
-Les membres représentant la commune municipale de Bienne sont élus par
-le corps électoral ou par le Conseil de ville. La commune détermine l’organe
-compétent et la procédure électorale dans un règlement.
+Si la minorité francophone de l'arrondissement administratif de Biel/Bienne
+est aussi concernée par la tâche attribuée au CJB, l'ordonnance règle l'implication du CAF dans l'accomplissement de celle-ci.
+3
 
-1)
-
-L'application de cet article est suspendue par l'article 2 de l'ordonnance exploratoire du 21 juin
-2017 sur l'extension du périmètre d'action du Conseil des affaires francophones du district bilingue de Bienne à l'arrondissement administratif de Biel/Bienne (OECAF; RSB 102.111.20)
-(ROB 17-031).
+S’il estime qu’une telle attribution de tâche n’est pas opportune, le Conseilexécutif peut prévoir par voie d'ordonnance que le CJB est associé par la Direction concernée ou la Chancellerie d'Etat à l'accomplissement de cette tâche.
 
 11
 
 102.1
 
+4 Conseil des affaires francophones de l'arrondissement de
+Biel/Bienne (CAF) *
+4.1 Election
+Art. 34
+Composition *
+1
+Le CAF est composé de 18 membres au plus résidant dans les communes de
+l'arrondissement administratif de Biel/Bienne. *
+2
+
+Treize membres sont issus des communes municipales de Biel/Bienne et
+d’Evilard. Neuf au moins de ces membres sont inscrits au registre électoral en
+tant que francophones. *
+3
+
+Cinq membres au plus sont issus des communes germanophones de l'arrondissement administratif de Biel/Bienne. Ils doivent être issus de trois communes différentes au moins. *
+Art. 35
+Election
+1
+Les membres représentant la commune municipale de Biel/Bienne sont élus
+par le corps électoral ou par le Conseil de ville. La commune détermine l’organe compétent et la procédure électorale dans un règlement. *
 2
 
 Les membres représentant la commune municipale d’Evilard sont élus par le
 corps électoral. La commune détermine la procédure électorale dans un règlement.
+3
+
+Les membres représentant les communes germanophones de l’arrondissement administratif de Biel/Bienne sont élus par l’Association seeland.biel/
+bienne. L'association fixe la procédure électorale dans un règlement. *
+4
+
+Pour la préparation et la tenue de cette élection, la Chancellerie d'Etat verse à
+l'Association seeland.biel/bienne tous les quatre ans un montant forfaitaire. *
 Art. 36
 Durée de fonction
 1
-Les membres du Conseil des affaires francophones du district bilingue de
-Bienne sont élus pour la même durée que ceux du Conseil du Jura bernois.
+Les membres du CAF sont élus pour la même durée que ceux du CJB. *
 
 4.2 Organisation
 Art. 37
 Constitution
 1
-Le Conseil des affaires francophones du district bilingue de Bienne se constitue sur convocation de la Chancellerie d’Etat.
+Le CAF se constitue sur convocation de son secrétariat général. *
 2
 
 Le doyen ou la doyenne d’âge assume la présidence de la séance constitutive.
+
+102.1
+
+12
+
 3
 
-Le Conseil des affaires francophones du district bilingue de Bienne élit parmi
-ses membres son président ou sa présidente, ainsi qu’un vice-président ou une
-vice-présidente.
+Le CAF élit parmi ses membres son président ou sa présidente, ainsi qu’un
+vice-président ou une vice-présidente. *
 Art. 38
 Majorité
 1
-Le Conseil des affaires francophones du district bilingue de Bienne prend ses
-décisions à la majorité des voix exprimées.
+Le CAF prend ses décisions à la majorité des voix exprimées. *
 2
 
 Le président ou la présidente départage en cas d’égalité des voix.
@@ -557,72 +603,42 @@ Art. 39
 Récusation
 1
 Les prescriptions sur la récusation fixées à l’article 11 s’appliquent aux
-membres du Conseil des affaires francophones du district bilingue de Bienne.
+membres du CAF. *
 Art. 40
-Règlement
+Organisation et rétribution *
 1
-Le Conseil des affaires francophones du district bilingue de Bienne fixe son
-organisation et la rétribution de ses membres dans un règlement.
+Le CAF fixe son organisation et la rétribution de ses membres dans un règlement. *
 Art. 41
 Secrétariat général
 1
-Le Conseil des affaires francophones du district bilingue de Bienne dispose
-d’un secrétariat général dont le siège est à Bienne.
+Le CAF dispose d’un secrétariat général dont le siège est à Bienne. *
 2
 
 Il nomme le secrétaire général ou la secrétaire générale qui est engagée se lon les dispositions de la législation sur le personnel du canton.
-
-102.1
-
-12
-
 3
 
 Le secrétaire général ou la secrétaire générale travaille selon les instructions
-du Conseil des affaires francophones du district bilingue de Bienne et est administrativement rattachée à la Chancellerie d’Etat.
+du CAF et est administrativement rattachée à la Chancellerie d’Etat. *
 4
 
-Le Conseil des affaires francophones du district bilingue de Bienne fixe les
-tâches de son secrétariat général dans un règlement.
+Le CAF fixe les tâches de son secrétariat général dans un règlement. *
 
 4.3 Rapport annuel
 Art. 42
 1
-Le Conseil des affaires francophones du district bilingue de Bienne présente
-chaque année au Conseil-exécutif et à la Commission de gestion un rapport
-sur ses activités. *
+Le CAF présente chaque année au Conseil-exécutif, à la Commission de gestion et à la Commission des institutions politiques et des relations extérieures
+un rapport sur ses activités. *
 2
 
-Il le présente également aux conseils municipaux des communes de Bienne
-et d’Evilard s’il accomplit des tâches que lui ont confiées ces communes. 1)
+Il le présente également aux conseils communaux des communes qui lui ont
+confié l'exécution de tâches. *
 
 4.4 Finances
 Art. 43
 Financement par le canton
 1
-Le canton met à la disposition du Conseil des affaires francophones du district
-bilingue de Bienne et de son secrétariat général les moyens financiers nécessaires à leur fonctionnement.
-2
-
-Ces moyens financiers sont déterminés en fonction des possibilités financières du canton et inscrits au budget de la Chancellerie d’Etat.
-Art. 44
-Contribution communale2)
-1
-Les communes municipales de Bienne et d’Evilard contribuent au financement du Conseil des affaires francophones du district bilingue de Bienne et de
-son secrétariat général dans la mesure où elles leur confient elles-mêmes des
-tâches.
-
-4.5 Compétences
-Art. 45
-Coordination scolaire romande et interjurassienne
-1
-Pour les affaires relevant de la coordination scolaire romande et interjurassienne, le Conseil des affaires francophones du district bilingue de Bienne dispose des mêmes compétences que le Conseil du Jura bernois (art. 23) et les
-exerce conjointement avec lui.
-1)
-2)
-
-L'application de cet alinéa est suspendue par l'article 2 OECAF (ROB 17-031).
-L'application de cet article est suspendue par l'article 2 OECAF (ROB 17-031).
+Le canton met à la disposition du CAF et de son secrétariat général les
+moyens financiers nécessaires à leur fonctionnement. *
 
 13
 
@@ -630,78 +646,95 @@ L'application de cet article est suspendue par l'article 2 OECAF (ROB 17-031).
 
 2
 
+Ces moyens financiers sont déterminés en fonction des possibilités financières du canton et inscrits au budget de la Chancellerie d’Etat.
+Art. 44
+Contribution communale *
+1
+Les communes de l'arrondissement administratif de Biel/Bienne contribuent
+au financement du CAF et de son secrétariat général dans la mesure où elles
+leur confient elles-mêmes des tâches. *
+
+4.5 Compétences
+Art. 45
+Coordination scolaire romande et interjurassienne
+1
+Pour les affaires relevant de la coordination scolaire romande et interjurassienne, le CAF dispose des mêmes compétences que le CJB (art. 23) et les
+exerce conjointement avec lui. *
+2
+
 Les décisions au sens de l’article 23, alinéa 2 sont prises par les deux
 conseils en séance commune et requièrent la majorité de chacun des conseils.
-En cas de désaccord entre les deux conseils, la décision est prise par la Direction de l’instruction publique.
+En cas de désaccord entre les deux conseils, la décision est prise par la Direction de l’instruction publique et de la culture. *
 Art. 46
 Participation politique au niveau cantonal
 1
-La participation politique exercée par le Conseil des affaires francophones du
-district bilingue de Bienne porte1)
-a
-
-sur les affaires énoncées à l’article 31, lettres a à f, pour autant qu’elles
-concernent spécifiquement la population francophone du district bilingue
-de Bienne;
-b
-sur les affaires relatives à l’octroi de subventions cantonales aux activités
-culturelles se déroulant dans le district bilingue de Bienne;
-c
-sur les affaires relatives à l’octroi de subventions cantonales prélevées sur
-le Fonds de loterie, sur le Fonds d’encouragement des activités culturelles
-ou sur le Fonds du sport, pour autant qu’elles concernent le district bilingue de Bienne;
-d
-sur les décisions de nomination au sens de l’article 31, lettre g, pour autant que la personne à nommer ait pour tâche principale de traiter à un ni veau hiérarchique supérieur des affaires concernant le district bilingue de
+La participation politique exercée par le CAF porte *
+a * sur les affaires énoncées à l’article 31, alinéa 1, lettres a à g, pour autant
+qu’elles concernent spécifiquement la population francophone de l'arrondissement administratif de Biel/Bienne;
+b * sur les affaires relatives à l’octroi de subventions cantonales aux activités
+culturelles se déroulant dans l'arrondissement administratif de Biel/
 Bienne;
-e
-sur les nominations de personnes provenant du district bilingue chargées
-de représenter le canton dans les organes énoncés à l’article 26, lettres a,
-b, f et g.
-2
-Le Conseil des affaires francophones du district bilingue de Bienne peut demander à être entendu par le Conseil du Jura bernois.
-3
-
-Les articles 32 et 33 s’appliquent par analogie au contenu et à l’exercice de la
-participation politique par le Conseil des affaires francophones du district bilingue de Bienne.
-Art. 47
-Participation politique au niveau communal2)
-1
-Les communes municipales de Bienne et d’Evilard peuvent désigner le
-Conseil des affaires francophones du district bilingue de Bienne comme leur interlocuteur représentant la minorité francophone du district bilingue de Bienne
-dans le cadre des consultations et procédures de consultation qu’elles organisent.
-1)
-2)
-
-L'application de cet alinéa est suspendue par l'article 2 OECAF (ROB 17-031).
-L'application de cet article est suspendue par l'article 2 OECAF (ROB 17-031).
+c * sur les affaires relatives à l’octroi de subventions prélevées sur le Fonds
+de loterie, sur le Fonds du sport ou sur le Fonds d’encouragement des activités culturelles, pour autant qu’elles concernent l'arrondissement administratif de Biel/Bienne;
+d * sur les décisions de nomination au sens de l’article 31, alinéa 1, lettre h,
+pour autant que la personne à nommer ait pour tâche principale de traiter
+à un niveau hiérarchique supérieur des affaires concernant l'arrondissement administratif de Biel/Bienne;
+e * sur les nominations de personnes provenant de l'arrondissement administratif de Biel/Bienne chargées de représenter le canton dans les organes
+énoncés à l’article 26, alinéa 1, lettres a, b et f;
 
 102.1
 
 14
 
-5 Unités administratives francophones de l’administration
-cantonale pour les districts du Jura bernois et le district bilingue
-de Bienne
-Art. 48
-1
-Le canton entretient une unité administrative francophone décentralisée pour
-accomplir en langue française les tâches relevant des affaires communales et
-de l’organisation du territoire dans les districts du Jura bernois et dans le district bilingue de Bienne.
-2
+f*
 
-Il entretient une unité administrative francophone dans le Jura bernois pour
-les activités relevant de la coordination francophone au sein de la Direction de
-l’instruction publique.
+sur les affaires relatives à l'application de la loi fédérale du 5 octobre 2007
+sur les langues nationales et la compréhension entre les communautés
+linguistiques (loi sur les langues, LLC)1).
+2
+Le CAF peut demander à être entendu par le CJB. *
 3
 
-Il peut entretenir des unités administratives francophones décentralisées pour
-des activités relevant d’autres domaines.
+Les articles 32 et 33 s’appliquent par analogie au contenu et à l’exercice de la
+participation politique par le CAF. *
+Art. 47
+Participation politique au niveau communal *
+1
+Les communes de l'arrondissement administratif de Biel/Bienne peuvent désigner le CAF comme leur interlocuteur représentant la minorité francophone de
+l'arrondissement administratif de Biel/Bienne dans le cadre des consultations et
+procédures de consultation qu’elles organisent. *
+
+5 Unités administratives francophones de l’administration
+cantonale pour les arrondissements administratifs du Jura bernois
+et de Biel/Bienne *
+Art. 48
+1
+Le canton entretient des unités administratives décentralisées dotées de personnel de langue française pour accomplir au profit de la population francophone des arrondissements administratifs du Jura bernois et de Biel/Bienne les
+activités relevant en particulier des domaines suivants: *
+a * affaires communales et organisation du territoire,
+b * coordination francophone au sein de la Direction de l’instruction publique
+et de la culture,
+c * monuments historiques,
+d * sécurité civile, sport et affaires militaires,
+e * impôts,
+f * promotion économique.
+2–3
+…*
 
 6 Bilinguisme
 Art. 49
 Libre choix de la langue
 1
-Toute personne peut s’adresser dans la langue officielle de son choix aux autorités compétentes pour le district bilingue de Bienne.
+Toute personne peut s’adresser dans la langue officielle de son choix aux autorités compétentes pour l'arrondissement administratif de Biel/Bienne. *
+
+1)
+
+RS 441.1
+
+15
+
+102.1
+
 Art. 50
 Promotion du bilinguisme
 1
@@ -711,7 +744,7 @@ canton.
 Art. 51
 Bilinguisme communal
 1
-Les communes municipales de Bienne et d’Evilard tiennent compte du bilin guisme dans l’accomplissement de leurs tâches et peuvent prendre des mesures pour en assurer la sauvegarde et le développement.
+Les communes municipales de Biel/Bienne et d’Evilard tiennent compte du bilinguisme dans l’accomplissement de leurs tâches et peuvent prendre des mesures pour en assurer la sauvegarde et le développement. *
 
 7 Attribution de tâches publiques à la Fondation Mémoires d’Ici
 Art. 52
@@ -722,13 +755,7 @@ a
 
 conservation et classement des éléments du patrimoine historique et
 culturel du Jura bernois,
-
-15
-
-102.1
-
 b
-
 gestion d’un centre de documentation sur l’histoire et la culture du Jura
 bernois,
 c
@@ -741,13 +768,18 @@ Les modalités de détail concernant les tâches, ainsi que le financement de la
 fondation, la représentation du canton au sein de ses organes et la surveillance
 sont régis par un contrat de prestations conclu avec le Conseil-exécutif.
 
-8 Transfert de tâches communales au Conseil du Jura bernois
+8 Transfert de tâches communales au CJB *
 Art. 53
 1
-Les communes du Jura bernois peuvent transférer l’exécution de tâches communales au Conseil du Jura bernois afin de permettre un accomplissement efficace de ces tâches.
+Les communes du Jura bernois peuvent transférer l’exécution de tâches communales au CJB afin de permettre un accomplissement efficace de ces
+tâches. *
 2
 
 La procédure et la forme du transfert sont régies par les prescriptions de la législation sur les communes.
+
+102.1
+
+16
 
 9 Initiative régionale
 Art. 54
@@ -763,21 +795,13 @@ régionale, sauf dispositions contraires de la présente loi. *
 Art. 55
 Objet
 1
-L’initiative régionale porte sur les mêmes objets que ceux admis pour l’initiative populaire (art. 58, al.1 de la Constitution cantonale), à l’exception de la demande de révision totale de la Constitution cantonale.
+L’initiative régionale porte sur les mêmes objets que ceux admis pour l’initia tive populaire (art. 58, al.1 de la Constitution cantonale), à l’exception de la demande de révision totale de la Constitution cantonale.
 Art. 56
 Examen préalable
 1
 Avant le début de la collecte de signatures, la Chancellerie d’Etat examine la
 validité de l’initiative régionale quant à son lien à l’identité ou à la spécificité linguistique ou culturelle du Jura bernois et émet un avis indicatif à l’intention du
 comité d’initiative.
-1)
-
-RSB 141.1
-
-102.1
-
-16
-
 Art. 57
 Aboutissement
 1
@@ -792,64 +816,30 @@ n’est pas lié à l’identité ou à la spécificité linguistique ou culture
 9a … *
 Art. 58a–58c *
 
+1)
+
+RSB 141.1
+
 …
-
-10 Conférence des maires du Jura bernois et du district bilingue
-de Bienne (CM)
-Art. 59
-Constitution
-1
-Les communes municipales et les communes mixtes du Jura bernois et du
-district bilingue de Bienne peuvent instituer une Conférence des maires du
-Jura bernois et du district bilingue de Bienne (Conférence des maires, CM) sur
-la base d’une convention de droit public.
-2
-
-La Conférence des maires n’est valablement constituée que si un minimum
-de 20 communes émanant de deux districts différents au moins adhèrent à la
-convention.
-Art. 60
-Tâches
-1
-La Conférence des maires assure la liaison entre les communes adhérentes
-d’une part, et le Conseil du Jura bernois et le Conseil des affaires francophones du district bilingue de Bienne d’autre part.
-2
-
-Elle peut s’attribuer d’autres tâches, notamment le développement de la collaboration entre les communes et l’organisation de l’information mutuelle des
-communes.
-3
-
-Elle peut demander à être entendue par le Conseil du Jura bernois ou le
-Conseil des affaires francophones du district bilingue de Bienne.
-Art. 61
-Financement et organisation
-1
-Les frais engendrés par la Conférence des maires sont assumés par les communes adhérentes.
 
 17
 
 102.1
 
+10 Communes du Jura bernois, de Biel/Bienne et d'Evilard *
+Art. 59
+*
+1
+Les communes municipales et les communes mixtes du Jura bernois ainsi
+que les communes municipales de Biel/Bienne et d'Evilard peuvent s'associer,
+notamment pour assurer le lien entre elles d'une part, et avec le CJB, le CAF et
+la Députation au Grand Conseil d'autre part. *
 2
 
-Les modalités de financement et l’organisation de la Conférence des maires
-sont régies par la convention.
-Art. 62
-Litiges
-1
-Les litiges découlant de l’application de la convention sont vidés au for de la
-partie défenderesse.
-Art. 62a * Conférence régionale
-1
-Si une conférence régionale Biel/Bienne-Seeland-Jura bernois est instituée
-dans les régions administratives du Jura bernois et du Seeland selon les dispositions de la loi du 16 mars 1998 sur les communes (LCo) 1), la Conférence des
-maires peut, par voie d'arrêté, se constituer en une sous-conférence pour accomplir les tâches prévues à l'article 60.
-2
+L'organisation créée selon l'alinéa 1 définit avec le CJB et le CAF les modalités de leur collaboration et la coordination de leurs activités vis-à-vis des autorités cantonales. *
+Art. 60–62a *
 
-Le transfert d'autres tâches est régi par les dispositions de la loi sur les com munes.
-3
-
-Pour le surplus, les articles 137 ss LCo sont applicables à la sous-conférence.
+…
 
 11 Aides financières
 11.1 Diffuseurs radiophoniques locaux et régionaux
@@ -858,7 +848,7 @@ Bénéficiaires
 1
 Le canton peut octroyer une aide financière à un diffuseur local ou régional
 dans le Jura bernois et à un diffuseur local ou régional d’expression française
-dans le district bilingue de Bienne.
+dans l'arrondissement administratif de Biel/Bienne. *
 Art. 64
 Conditions d’octroi
 1
@@ -876,18 +866,15 @@ général et porte en particulier sur les affaires publiques du canton et des
 communes.
 2
 L’aide financière est octroyée annuellement.
-1)
+3
 
-RSB 170.11
+Les diffuseurs concernés ne peuvent en aucun cas prétendre à l’octroi de
+l’aide financière.
 
 102.1
 
 18
 
-3
-
-Les diffuseurs concernés ne peuvent en aucun cas prétendre à l’octroi de
-l’aide financière.
 Art. 65
 Montant
 1
@@ -912,6 +899,31 @@ Art. 67
 Le canton peut octroyer une aide financière à un organe de statistique du
 Jura bernois pour l’établissement de statistiques qui concernent le Jura bernois.
 
+11.3 Organisations faîtières actives dans les domaines du
+développement et de la coopération *
+Art. 67a * Subvention
+1
+Le canton peut octroyer une subvention sous forme d'indemnité à des organisations faîtières de l'Arc jurassien actives dans les domaines du développement et de la coopération.
+2
+
+La subvention est octroyée annuellement sous la forme d'un forfait.
+
+3
+
+Aucune organisation ne peut prétendre à l’octroi de la subvention.
+
+Art. 67b * Montant
+1
+Le montant annuel de la subvention ne peut excéder la compétence du
+Conseil-exécutif en matière d’autorisation de dépenses.
+Art. 67c * Procédure
+1
+L'article 66 est applicable par analogie.
+
+19
+
+102.1
+
 12 Exécution et voies de droit *
 Art. 68
 Exécution *
@@ -924,16 +936,6 @@ sur la procédure et la juridiction administratives (LPJA)1).
 2
 
 Les dispositions dérogatoires de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) relatives aux voies de droit ne sont pas applicables.
-
-1)
-2)
-
-RSB 155.21
-RSB 641.1
-
-19
-
-102.1
 
 13 Dispositions transitoires et dispositions finales
 Art. 69
@@ -961,12 +963,28 @@ Les actes législatifs suivants sont modifiés:
 2.
 3.
 4.
+1)
+2)
+3)
+4)
+5)
+6)
 
-Loi du 5 mai 1980 sur les droits politiques (LDP):1)
-Loi du 8 novembre 1988 sur le Grand Conseil (LGC):2)
+Loi du 5 mai 1980 sur les droits politiques (LDP):3)
+Loi du 8 novembre 1988 sur le Grand Conseil (LGC):4)
 Loi du 9 avril 2003 sur le Centre interrégional de perfectionnement
-(LCIP):3)
-Loi du 4 mai 1993 sur les loteries:4)
+(LCIP):5)
+Loi du 4 mai 1993 sur les loteries:6)
+RSB 155.21
+RSB 641.1
+Abrogée par L du 5. 6. 2012 sur les droits politiques; RSB 141.1
+Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
+RSB 435.311
+RSB 935.52
+
+102.1
+
+20
 
 Art. 72
 Abrogation d’un acte législatif
@@ -981,23 +999,13 @@ La présente loi entre en vigueur le 1er janvier 2006.
 
 Berne, le 13 septembre 2004
 
-1)
-2)
-3)
-4)
-
 Au nom du Grand Conseil,
 le président: Dätwyler
 le vice-chancelier: Krähenbühl
 
-Abrogée par L du 5. 6. 2012 sur les droits politiques; RSB 141.1
-Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
-RSB 435.311
-RSB 935.52
+21
 
 102.1
-
-20
 
 Tableau des modifications par date de décision
 Décision
@@ -1112,18 +1120,57 @@ abrogé
 10.06.2020
 10.06.2020
 10.06.2020
+08.03.2021
 
 01.01.2021
 01.01.2021
 01.01.2021
-
-Art. 19 al. 1
-Art. 19 al. 1a
-Art. 20 al. 1a
+01.12.2021
 
 modifié
 introduit
 introduit
+modifié
+
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+
+Art. 19 al. 1
+Art. 19 al. 1a
+Art. 20 al. 1a
+Titre de l'acte législatif
+Art. 1 al. 2
+Art. 2 al. 1, b
+Art. 3 al. 1
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 5 al. 2
 
 05-43
 08-7
@@ -1153,8 +1200,673 @@ FOJB Nr. 50
 20-115
 20-115
 20-115
+21-094
 
-21
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+introduit
+abrogé
+
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+
+102.1
+Décision
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+
+22
+Entrée en vigueur
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 6 al. 1
+Art. 7 al. 1
+Art. 8 al. 1
+Art. 9 al. 1
+Art. 10
+Art. 10 al. 1
+Art. 11 al. 1
+Art. 11 al. 3
+Art. 11 al. 4
+Art. 12 al. 1
+Art. 12 al. 3
+Art. 12 al. 4
+Art. 13 al. 1
+Art. 14 al. 1
+Titre 3.5
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 18 al. 1
+Titre 3.5.2
+Art. 19 al. 1
+Art. 19 al. 1b
+Art. 19 al. 2
+Art. 20 al. 1
+Art. 20 al. 1a
+Art. 20 al. 2
+Titre 3.5.2a
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 25
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 26 al. 1, g
+Art. 27
+Art. 27 al. 1
+
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+
+23
+Décision
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+
+102.1
+Entrée en vigueur
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33 al. 1
+Art. 33 al. 2
+Titre 3.5.8
+Art. 33a
+Art. 33b
+Titre 4
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35 al. 1
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 36 al. 1
+Art. 37 al. 1
+Art. 37 al. 3
+Art. 38 al. 1
+Art. 39 al. 1
+Art. 40
+Art. 40 al. 1
+Art. 41 al. 1
+Art. 41 al. 3
+Art. 41 al. 4
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 43 al. 1
+Art. 44
+Art. 44 al. 1
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 46 al. 1
+Art. 46 al. 1, a
+Art. 46 al. 1, b
+Art. 46 al. 1, c
+Art. 46 al. 1, d
+Art. 46 al. 1, e
+Art. 46 al. 1, f
+
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+
+102.1
+Décision
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+
+24
+Entrée en vigueur
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 47
+Art. 47 al. 1
+Titre 5
+Art. 48 al. 1
+Art. 48 al. 1, a
+Art. 48 al. 1, b
+Art. 48 al. 1, c
+Art. 48 al. 1, d
+Art. 48 al. 1, e
+Art. 48 al. 1, f
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 49 al. 1
+Art. 51 al. 1
+Titre 8
+Art. 53 al. 1
+Titre 10
+Art. 59
+Art. 59 al. 1
+Art. 59 al. 2
+Art. 60
+Art. 61
+Art. 62
+Art. 62a
+Art. 63 al. 1
+Titre 11.3
+Art. 67a
+Art. 67b
+Art. 67c
+
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+
+25
 
 102.1
 
@@ -1168,61 +1880,719 @@ Modification
 Référence ROB
 
 13.09.2004
+08.03.2021
+
+Entrée en vigueur
+01.01.2006
+01.12.2021
+
+Texte législatif
+Titre de l'acte législatif
+Art. 1 al. 2
+Art. 2 al. 1, b
+Art. 3 al. 1
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 5 al. 2
+Art. 6 al. 1
+Art. 7 al. 1
+Art. 8 al. 1
+Art. 9 al. 1
+Art. 10
+Art. 10 al. 1
+Art. 11 al. 1
+Art. 11 al. 3
+Art. 11 al. 4
+Art. 12 al. 1
+Art. 12 al. 3
+Art. 12 al. 4
+Art. 13 al. 1
+Art. 13 al. 1
+Art. 14 al. 1
+Titre 3.5
+Titre 3.5
+Art. 15
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17
+Art. 18 al. 1
+Titre 3.5.2
+Art. 19 al. 1
+
+première version
+modifié
+
+05-43
+21-094
+
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 04.06.2013
+08.03.2021
+08.03.2021
 12.06.2012
+08.03.2021
 12.06.2012
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 12.06.2012
+08.03.2021
+08.03.2021
 10.06.2020
+
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.06.2014
+01.12.2021
+01.12.2021
+01.01.2013
+01.12.2021
+01.01.2013
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.01.2013
+01.12.2021
+01.12.2021
+01.01.2021
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+13-86
+21-094
+21-094
+12-91
+21-094
+12-91
+21-094
+21-094
+21-094
+21-094
+21-094
+12-91
+21-094
+21-094
+20-115
+
+102.1
+
+26
+
+Elément
+
+Décision
+
+Art. 19 al. 1
+Art. 19 al. 1a
+Art. 19 al. 1b
+Art. 19 al. 2
+Art. 20 al. 1
+Art. 20 al. 1a
+Art. 20 al. 1a
+Art. 20 al. 2
+Titre 3.5.2a
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 25
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 26 al. 1, a
+Art. 26 al. 1, b
+Art. 26 al. 1, g
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 31 al. 1, e
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33 al. 1
+Art. 33 al. 2
+Titre 3.5.8
+Art. 33a
+Art. 33b
+Titre 4
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+
+08.03.2021
 10.06.2020
+08.03.2021
+08.03.2021
+08.03.2021
 10.06.2020
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 27.03.2007
 12.06.2012
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 23.09.2012
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+
+Entrée en vigueur
+01.12.2021
+01.01.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.01.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.08.2008
+01.01.2013
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.01.2013
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+introduit
+
+21-094
+20-115
+21-094
+21-094
+21-094
+20-115
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+08-7
+12-91
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+12-83
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+
+27
+
+102.1
+
+Elément
+
+Décision
+
+Art. 35 al. 1
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 36 al. 1
+Art. 37 al. 1
+Art. 37 al. 3
+Art. 38 al. 1
+Art. 39 al. 1
+Art. 40
+Art. 40 al. 1
+Art. 41 al. 1
+Art. 41 al. 3
+Art. 41 al. 4
+Art. 42 al. 1
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 43 al. 1
+Art. 44
+Art. 44 al. 1
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 46 al. 1
+Art. 46 al. 1, a
+Art. 46 al. 1, b
+Art. 46 al. 1, c
+Art. 46 al. 1, d
+Art. 46 al. 1, e
+Art. 46 al. 1, f
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 47
+Art. 47 al. 1
+Titre 5
+Art. 48 al. 1
+Art. 48 al. 1, a
+Art. 48 al. 1, b
+Art. 48 al. 1, c
+Art. 48 al. 1, d
+Art. 48 al. 1, e
+Art. 48 al. 1, f
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 49 al. 1
+Art. 51 al. 1
+
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 04.06.2013
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+
+Entrée en vigueur
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.06.2014
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+13-86
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+
+102.1
+
+28
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+08.03.2021
+08.03.2021
 05.06.2012
 11.12.2013
 
 Entrée en vigueur
-01.01.2006
-01.06.2014
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2021
-01.01.2021
-01.01.2021
-01.08.2008
-01.01.2013
-01.01.2013
-01.06.2014
+01.12.2021
+01.12.2021
 01.01.2014
 11.12.2013
 
-Texte législatif
-Art. 13 al. 1
-Titre 3.5
-Art. 15
-Art. 17
-Art. 19 al. 1
-Art. 19 al. 1a
-Art. 20 al. 1a
-Art. 26 al. 1, a
-Art. 26 al. 1, b
-Art. 31 al. 1, e
-Art. 42 al. 1
+Titre 8
+Art. 53 al. 1
 Art. 54 al. 2
 Titre 9a
 
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1264,38 +2634,80 @@ Art. 58c
 introduit
 abrogé
 
+Titre 10
+Art. 59
+Art. 59 al. 1
+Art. 59 al. 2
+Art. 60
+Art. 61
+Art. 62
 Art. 62a
+Art. 62a
+Art. 63 al. 1
+Titre 11.3
+Art. 67a
+Art. 67b
+Art. 67c
 Titre 12
 Art. 68
 Art. 68a
 
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 17.06.2007
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 12.06.2012
 12.06.2012
 12.06.2012
 
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2008
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2013
 01.01.2013
 01.01.2013
 
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+abrogé
+modifié
+introduit
+introduit
+introduit
 introduit
 modifié
 titre modifié
 introduit
 
-05-43
-13-86
-12-91
-12-91
-12-91
-20-115
-20-115
-20-115
-08-7
-12-91
-12-83
-13-86
+21-094
+21-094
 13-68
 FOJB no 50 |
 FOJB Nr. 50
@@ -1308,7 +2720,20 @@ FOJB Nr. 50
 13-46
 FOJB no 50 |
 FOJB Nr. 50
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
 07-103
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
 12-91
 12-91
 12-91
