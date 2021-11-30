@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20200201-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20211201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l’exécution des relevés statistiques fédéraux
 
 (Ordonnance sur les relevés statistiques)**[^1]**
 
-du 30 juin 1993 (Etat le 1<sup>er</sup> février 2020)
+du 30 juin 1993 (Etat le 1<sup>er</sup> décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -428,12 +428,12 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | synthèse entre les données pseudonymisées sur les personnes et les ménages tirées du recensement de la population fondé sur les registres et les événements d’état civil selon la statistique du mouvement naturel de la population |
-| Type et méthode d’enquête: | exploitation secondaire; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), statistique des événements d’état civil selon la statistique du mouvement naturel de la population |
+| Objet de l’enquête: | synthèse entre les données pseudonymisées sur les personnes, les ménages, les bâtiments et les logements tirées du recensement de la population fondé sur les registres, les données anonymisées sur les personnes et les ménages tirées des recensements de la population 1990 et 2000, les données pseudonymisées de la statistique de la population résidante de nationalité étrangère de 1995 à 2010 (PETRA) et les événements d’état civil selon la statistique du mouvement naturel de la population avec l’objectif de pouvoir faire des analyses de cohortes |
+| Type et méthode d’enquête: | exploitation secondaire; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), enquête structurelle, statistique des bâtiments et des logements (StatBL), statistique des événements d’état civil selon la statistique du mouvement naturel de la population, recensements de la population 1990 et 2000, statistique de la population résidante de nationalité étrangère de 1995 à 2010 (PETRA), registres de la Centrale de compensation (CdC) |
 | Milieux interrogés: | – |
 | Renseignement: | – |
 | Date de l’enquête: | – |
-| Périodicité: | annuelle et tous les dix ans |
+| Périodicité: | annuelle |
 | Milieux participant à l’enquête: | – |
 | Dispositions particulières: | Les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée. |
 
@@ -443,7 +443,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | noms des communes politiques (avec le numéro de la commune), appartenance par canton et district. Nouvelles communes politiques, communes politiques ayant disparu |
 | Type et méthode d’enquête: | enquête exhaustive |
-| Milieux interrogés: | Direction des mensurations cadastrales |
+| Milieux interrogés: | Direction fédérale des mensurations cadastrales |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
 | Périodicité: | permanente |
@@ -480,15 +480,15 @@ Annexe
 
 ## 17. Protection sociale et marché du travail (PROSOMAT)
 
-| <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
+| <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | statut sur le marché du travail, indicateurs de la population active, recherche d’emploi, formation continue, travail non rémunéré, migrations et autres caractères socio-démographiques et économiques permettant de définir les conditions de vie d’une personne donnée et des membres de son ménage, revenus soumis à l’AVS/AI, rentes AVS/AI et autres prestations des assurances sociales; numéro d’assuré AVS |
-| Type et méthode d’enquête: | appariement de données provenant des sources suivantes: enquête suisse sur la population active (ESPA), registres des assurances sociales |
-| Milieux interrogés: | personnes dans les ménages privés (enquête), Centrale de compensation (CdC), Secrétariat d’État à l’économie (relevés fondés sur les registres) |
+| Type et méthode d’enquête: | appariement de données provenant des sources suivantes: enquête suisse sur la population active (ESPA), registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]), |
+| Milieux interrogés: | CdC, SECO (relevés fondés sur les registres) |
 | Renseignement: | – |
 | Date de l’enquête: | – |
 | Périodicité: | annuelle |
-| Milieux participant à l’enquête: | instituts de sondage, CdC, Secrétariat d’État à l’économie |
+| Milieux participant à l’enquête: | CdC, SECO |
 | Dispositions particulières: | – |
 
 ## 18. Statistique de l’emploi
@@ -587,27 +587,27 @@ Annexe
 
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | prix à la production des biens et services pour le marché intérieur et l’exportation; prix à l’importation, rabais, données structurelles |
+| Objet de l’enquête: | prix à la production des biens et services pour le marché intérieur et l’exportation; prix à l’importation, rabais, données structurelles (quantités, chiffres d’affaires) |
 | Type et méthode d’enquête: | enquête partielle; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) et Administration fédérale des douanes (AFD) |
 | Milieux interrogés: | entreprises et établissements privés et publics, organisations économiques, services administratifs, organisations faîtières |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
 | Périodicité: | mensuelle |
 | Milieux participant à l’enquête: | organisations économiques, services administratifs, organisations faîtières, mandataires privés |
-| Dispositions particulières: | – |
+| Dispositions particulières: | Les milieux interrogés qui publient leurs données de vente sur Internet doivent permettre à l’OFS de les extraire automatiquement de leur site Web. |
 
 ## 26. Indice suisse des prix à la consommation et indice des prix à la consommation harmonisé
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | prix à la consommation, rabais, données structurelles et caractéristiques significatives des biens et services qui sont importants pour les ménages privés |
+| Objet de l’enquête: | prix à la consommation, rabais, données structurelles (quantités, chiffres d’affaires) et caractéristiques significatives des biens et services qui sont importants pour les ménages privés |
 | Type et méthode d’enquête: | enquête partielle |
-| Milieux interrogés | entreprises et établissements privés et publics, services administratifs, organisations faîtières |
-| Renseignement | obligatoire |
-| Date de l’enquête | – |
-| Périodicité | mensuelle |
+| Milieux interrogés: | entreprises et établissements privés et publics, services administratifs, organisations faîtières |
+| Renseignement: | obligatoire |
+| Date de l’enquête: | – |
+| Périodicité: | mensuelle |
 | Milieux participant à l’enquête: | mandataires privés |
-| Dispositions particulières: | si les prix de vente sont disponibles sous forme électronique, les milieux interrogés sont tenus de les fournir sous la forme et dans la quantité requises |
+| Dispositions particulières: | si les prix de vente sont disponibles sous forme électronique, les milieux interrogés sont tenus de les fournir sous la forme et dans la quantité requises. Les milieux interrogés qui publient leurs données de vente sur Internet doivent permettre à l’OFS de les extraire automatiquement de leur site Web. |
 
 ## 27. Indice des loyers
 
@@ -659,7 +659,7 @@ Annexe
 | Objet de l’enquête: | données comptables, personnes occupées |
 | Type et méthode d’enquête: | enquête exhaustive à partir de 50 emplois et sondage représentatif pour les PME; appariement avec des données du Registre des entreprises et des établissements (REE) |
 | Milieux interrogés: | entreprises/AFC |
-| Renseignement: | facultatif |
+| Renseignement: | facultatif pour les entreprises / obligatoire pour l’AFC (impôt anticipé) |
 | Date de l’enquête: | – |
 | Périodicité: | annuelle |
 | Milieux participant à l’enquête: | – |
@@ -696,12 +696,12 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | revenus et fortune des ménages privés et de leurs membres, indicateurs des conditions de vie, de la pauvreté et de l’exclusion sociale, autres caractères socio-démographiques et socio-économiques permettant d’évaluer la situation des ménages et de leurs membres, thèmes spéciaux; numéro d’assuré AVS |
-| Type et méthode d’enquête: | échantillon représentatif de ménages privés, enquête téléphonique, enquête en face à face et enquête complémentaire écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE), Statistique des bâtiments et des logements (StatBL), registres des assurances sociales (Centrale de compensation, CdC), registres fiscaux cantonaux et statistique des bénéficiaires de l’aide sociale |
-| Milieux interrogés: | personnes vivant dans un ménage privé (enquête), autorités fiscales cantonales et communales et CdC (relevés fondés sur les registres) |
+| Type et méthode d’enquête: | échantillon représentatif de ménages privés, enquête téléphonique, enquête en face à face et enquête complémentaire écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE), Statistique des bâtiments et des logements (StatBL), Statistique des nouvelles rentes (NRS), registres des assurances sociales (Centrale de compensation, [CdC] et Secrétariat d’État à l’économie [SECO]), registres fiscaux cantonaux et statistique des bénéficiaires de l’aide sociale |
+| Milieux interrogés: | personnes vivant dans un ménage privé (enquête), autorités fiscales cantonales et communales, CdC et SECO (relevés fondés sur les registres) |
 | Renseignement: | facultatif pour les personnes vivant dans un ménage privé (enquête) |
 | Date de l’enquête: | – |
 | Périodicité: | annuelle |
-| Milieux participant à l’enquête: | instituts de sondage, autorités fiscales cantonales et communales et CdC |
+| Milieux participant à l’enquête: | instituts de sondage, autorités fiscales cantonales et communales, CdC et SECO |
 | Dispositions particulières: | pour les personnes et les ménages qui participent à l’enquête plusieurs années de suite, la réutilisation des éléments d’identification et des réponses fournies lors d’une interview précédente est autorisée. |
 
 ## 36. Indice des primes d’assurance
@@ -838,11 +838,11 @@ Annexe
 
 ## 46. Mise en circulation de véhicules neufs
 
-| <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
+| <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | véhicules neufs selon différentes caractéristiques |
 | Type et méthode d’enquête: | enquête exhaustive |
-| Milieux interrogés: | registre automatisé des véhicules et des détenteurs de véhicules de l’Office fédéral des routes |
+| Milieux interrogés: | Système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
 | Périodicité: | mensuelle et annuelle |
@@ -851,11 +851,11 @@ Annexe
 
 ## 47. Parc des véhicules routiers
 
-| <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
+| <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | véhicules routiers immatriculés au 30 septembre selon différentes caractéristiques |
 | Type et méthode d’enquête: | enquête exhaustive |
-| Milieux interrogés: | registre automatisé des véhicules et des détenteurs de véhicules de l’Office fédéral des routes |
+| Milieux interrogés: | Système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
 | Périodicité: | annuelle |
@@ -867,7 +867,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | véhicules de transport de choses lourds immatriculés en Suisse, prestations (kilomètres), quantité transportée (tonnes) et nature des marchandises, type de fret, genre de trafic, lieux de chargement et de déchargement, courses à vide |
-| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement avec des données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (registre SIAC) de l’Office fédéral des routes, données de la RPLP de l’Administration fédérale des douanes |
+| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement avec des données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes, données de la RPLP de l’Administration fédérale des douanes |
 | Milieux interrogés: | détenteurs de véhicules de transport de choses lourds immatriculés en Suisse |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | périodes de référence réparties sur l’année |
@@ -899,7 +899,7 @@ Annexe
 | Date de l’enquête: | – |
 | Périodicité: | permanente |
 | Milieux participant à l’enquête: | cantons, communes, police militaire, OFS |
-| Dispositions particulières: | en vertu de l’ordonnance du 14 avril 2010 sur le registre des accidents de la route (ORAR; RS *741.57*), notamment les art. 17 et 18 |
+| Dispositions particulières: | en vertu de l’ordonnance du 30 novembre 2018 sur le système d’information relatif aux accidents de la route (OSAR; RS *741.57)*, notamment les art. 12 et 13 |
 
 ## 51. Compte routier
 
@@ -931,7 +931,7 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | consommation d’énergie, infrastructures, employés, finances, moyens de transport, prestations kilométriques, volume du trafic et prestations de transport; spécifiquement pour le transport de marchandises combiné: infrastructures, contributions pour investissements et indemnités, prestations kilométriques, volume du trafic, prestations de transport |
+| Objet de l’enquête: | consommation d’énergie, production d’énergie renouvelable, infrastructures, employés, finances, moyens de transport, prestations kilométriques, volume du trafic et prestations de transport; spécifiquement pour le transport de marchandises combiné: infrastructures, contributions pour investissements et indemnités, prestations kilométriques, volume du trafic, prestations de transport |
 | Type et méthode d’enquête: | enquête exhaustive; transport de marchandises combiné: enquête partielle, combinaison de données et statistiques par mode de transport |
 | Milieux interrogés: | 1. détenteurs de concessions et d’autorisations fédérales pour le transport de personnes, de concessions pour les infrastructures ferroviaires et d’autorisations d’accès au réseau pour:– le transport de personnes– le transport de marchandises– la construction et l’exploitation d’infrastructures ferroviaires2. entreprises de transport ferroviaire, entreprises de transport routier et entreprises de navigation opérant en Suisse sur la base d’une convention internationale ou actives dans le transport frontalier3. exploitants d’installations de transbordement (transport de marchandises combiné uniquement) |
 | Renseignement: | obligatoire |
@@ -1164,7 +1164,7 @@ Annexe
 | Milieux participant à l’enquête: | cantons, établissements de formation |
 | Dispositions particulières: | Les cantons sont responsables de la réalisation de l’enquête sur leur territoire. |
 
-## 72. Fichier suisse des étudiants du SIUS (Système d’information universitaire suisse)
+## 72. Fichier suisse des étudiants du SIUS<br>(Système d’information universitaire suisse)
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
@@ -1175,12 +1175,12 @@ Annexe
 | Date de l’enquête: | – |
 | Périodicité: | semestrielle pour les étudiants, annuelle pour les examens |
 | Milieux participant à l’enquête: | Conférence des recteurs des hautes écoles suisses (swissuniversities), Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP), Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) |
-| Dispositions particulières: | avec l’accord des intéressés, il est possible d’utiliser certaines informations dans certains buts administratifs. En vertu de l’art. 10, al. 3<sup>ter</sup>, LSF, les cantons et les hautes écoles peuvent obtenir à partir du Fichier suisse des étudiants, pour chaque personne immatriculée, pour le semestre concerné, les informations suivantes: |
-|  | numéro matricule suisse; numéro d’assuré AVS; haute école; semestre d’études; catégorie, niveau et filière d’études; date, niveau et filière du dernier examen réussi; indication de la voie d’études (première ou deuxième); nombre total de semestres d’études en Suisse dans la filière d’études choisie; domicile au moment de l’obtention du titre donnant accès aux études universitaires; type, lieu et date d’obtention du titre donnant accès aux études universitaires; date de naissance et sexe de l’étudiant les résultats sont publiés par haute école les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée |
+| Dispositions particulières: | Avec l’accord des intéressés, il est possible d’utiliser certaines informations dans certains buts administratifs. En vertu de l’art. 10, al. 3<sup>ter</sup>, LSF, les cantons et les hautes écoles peuvent obtenir à partir du Fichier suisse des étudiants, pour chaque personne immatriculée, pour le semestre concerné, les informations suivantes: |
+|  | numéro matricule suisse; numéro d’assuré AVS; haute école; semestre d’études; catégorie, niveau et filière d’études; date, niveau et filière du dernier examen réussi; indication de la voie d’études (première ou deuxième); nombre total de semestres d’études en Suisse dans la filière d’études choisie; domicile au moment de l’obtention du titre donnant accès aux études universitaires; type, lieu et date d’obtention du titre donnant accès aux études universitaires; nationalité, date de naissance et sexe de l’étudiant, équivalents plein-temps des étudiants Les résultats sont publiés par haute école. Les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée. |
 
 ## 73. Enquête auprès des diplômés des hautes écoles
 
-| <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
+| <br><br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | études, recherche d’un emploi à la fin des études, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin des études, formation continue et évolution de la carrière professionnelle au cours des années; numéro d’assuré AVS |
 | Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec des données du fichier suisse des étudiants du SIUS |
@@ -1193,9 +1193,9 @@ Annexe
 
 ## 74. Enquête sur la situation sociale et économique des étudiants
 
-| Organe responsable de l’enquête: | Office fédéral de la statistique |
+| <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | études actuelles, parcours antérieur, activités rémunérées, situation financière, logement, mobilité, caractères socio-démographiques; numéro d’assuré AVS |
+| Objet de l’enquête: | études actuelles, budget-temps, activités rémunérées, situation financière, logement, mobilité, santé, caractères socio-démographiques; numéro d’assuré AVS |
 | Type et méthode d’enquête: | échantillon représentatif d’étudiants, appariement avec des données du fichier suisse des étudiants du SIUS |
 | Milieux interrogés: | étudiants des hautes écoles |
 | Renseignement: | facultatif |
@@ -1471,9 +1471,9 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | caractères visés à l’art. 6, al. 2, let. a, de la loi du 22 juin 2007 sur le recensement (RS *431.112*) et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement (RS *431.112.1*); numéro d’assuré AVS |
-| Type et méthode d’enquête: | échantillon représentatif de 200 000 personnes: enquête écrite réalisée à l’aide d’un questionnaire imprimé ou électronique; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre fédéral des bâtiments et des logements (RegBL), Registre des entreprises et des établissements (REE), liste des membres de l’Église catholique-chrétienne |
+| Type et méthode d’enquête: | échantillon représentatif de 200 000 personnes: enquête écrite réalisée à l’aide d’un questionnaire imprimé ou électronique; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre fédéral des bâtiments et des logements (RegBL), Registre des entreprises et des établissements (REE), caisses de compensation AVS, liste des membres de l’Église catholique-chrétienne |
 | Possibilité de densification: | conformément aux art. 21 et 30 de l’ordonnance sur le recensement |
-| Milieux interrogés: | personnes de 15 ans au moins vivant dans un ménage privé; registres fédéraux, cantonaux et communaux |
+| Milieux interrogés: | personnes de 15 ans au moins vivant dans un ménage privé; registres fédéraux, cantonaux et communaux, caisses de compensation AVS |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | de décembre à mars |
 | Périodicité: | annuelle; jour de référence: 31 décembre |
@@ -1513,11 +1513,11 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | caractères socio-démographiques et économiques, parcours de formation, formation complète la plus élevée, activités de formation, déterminants de la formation, efficacité des formations de base et des formations continues; numéro d’assuré AVS |
-| Type et méthode d’enquête: | échantillon représentatif d’env. 10 000 personnes; enquête téléphonique assistée par ordinateur, éventuellement complétée par une enquête en face à face assistée par ordinateur et par une enquête écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE), registres des assurances sociales (CdC) |
+| Type et méthode d’enquête: | échantillon représentatif d’env. 10 000 personnes; mixed-mode CAWI (questionnaire en ligne) et CATI (enquête téléphonique); appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE), registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]) |
 | Possibilité de densification: | autorisée au niveau cantonal |
 | Milieux interrogés: | personnes à partir de 15 ans |
 | Renseignement: | facultatif |
-| Date de l’enquête: | de janvier à décembre |
+| Date de l’enquête: | de avril à octobre |
 | Périodicité: | tous les cinq ans à partir de 2011 |
 | Milieux participant à l’enquête: | instituts de sondage |
 | Dispositions particulières: | – |
@@ -1527,7 +1527,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | caractères socio-démographiques et économiques, parentalité, vie professionnelle et familiale, réseau familial et prestations des familles; numéro d’assuré AVS |
-| Type et méthode d’enquête: | échantillon représentatif d’env. 10 000 personnes; enquête téléphonique assistée par ordinateur, éventuellement complétée par une enquête en face à face assistée par ordinateur et par une enquête écrite; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) |
+| Type et méthode d’enquête: | échantillon représentatif d’env. 10 000 personnes; mixed-mode CAWI (questionnaire en ligne) et CATI (enquête téléphonique); appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et registres des assurances sociales (Centrale de compensation [CdC]) |
 | Possibilité de densification: | autorisée au niveau cantonal |
 | Milieux interrogés: | personnes à partir de 15 ans vivant dans un ménage privé; communes, cantons et services fédéraux |
 | Renseignement: | facultatif |
@@ -1555,7 +1555,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | caractères socio-démographiques et économiques, disponibilité et utilisation de véhicules et d’abonnements des transports publics, distances parcourues et temps de déplacement, motifs des déplacements, moyens de transport utilisés; numéro d’assuré AVS |
-| Type et méthode d’enquête: | échantillon représentatif d’environ 40 000 personnes; enquête téléphonique assistée par ordinateur, éventuellement complétée par une enquête écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), système d’information relatif à l’admission à la circulation (registre SIAC), Registre des entreprises et des établissements (REE), Registre fédéral des bâtiments et des logements (RegBL), données spatiales (p. ex. distances) |
+| Type et méthode d’enquête: | échantillon représentatif d’environ 40 000 personnes; enquête téléphonique assistée par ordinateur, éventuellement complétée par une enquête écrite; appariement de données provenant des sources suivantes: Statistique de la population et des ménages (STATPOP), système d’information relatif à l’admission à la circulation (SIAC), Registre des entreprises et des établissements (REE), Registre fédéral des bâtiments et des logements (RegBL), données spatiales (p. ex. distances) |
 | Possibilité de densification: | autorisée au niveau cantonal ou régional |
 | Milieux interrogés: | personnes à partir de 6 ans vivant dans un ménage privé; communes, cantons et services fédéraux |
 | Renseignement: | facultatif |
@@ -2137,7 +2137,7 @@ Annexe
 
 ## 154. Dépouillement centralisé des données comptables et environnementales des exploitations agricoles
 
-| <br>Organe responsable de l’enquête: | Office fédéral de l’agriculture (Agroscope, Institut des sciences en durabilité) |
+| <br>Organe responsable de l’enquête: | Office fédéral de l’agriculture <br>(Agroscope) |
 |---|---|
 | Objet de l’enquête: | résultats comptables, données destinées au calcul d’indicateurs agro-environnementaux et informations supplémentaires d’exploitations agricoles |
 | Type et méthode d’enquête: | échantillon aléatoire (échantillon «situation en matière des revenus»), enquête partielle (échantillons «gestion de l’exploitation» et «indicateurs agro-environnementaux» au sens de l’art. 9, al. 1, de l’ordonnance du 7 décembre 1998 sur l’évaluation de la durabilité de l’agriculture [RS *919.118*]) |
@@ -2321,17 +2321,17 @@ Annexe
 | Milieux participant à l’enquête: | associations professionnelles |
 | Dispositions particulières: | – |
 
-## 171. Chiffres d’affaires du commerce de détail, relevé conjoncturel
+## 171. Statistique des chiffres d’affaires du commerce de détail
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | chiffres d’affaires nominaux et indicateurs de l’évolution des affaires dans le commerce de détail selon l’activité économique et le groupe de produits |
-| Type et méthode de l’enquête: | sondage représentatif |
-| Milieux interrogés: | entreprises et établissements du commerce de détail |
+| Type et méthode de l’enquête: | échantillon représentatif, enquête exhaustive auprès des grandes entreprises; appariement de données provenant des sources suivantes: Registre des entreprises et des établissements (REE), Administration fédérale des contributions (AFC) pour la TVA, Administration fédérale des douanes (AFD) |
+| Milieux interrogés: | entreprises, organisations économiques |
 | Renseignement: | obligatoire |
 | Date de l’enquête: | – |
 | Périodicité: | mensuelle |
-| Milieux participant à l’enquête: | Centre de recherches conjoncturelles de l’ETH de Zurich (KOF) |
+| Milieux participant à l’enquête: | organisations économiques, Centre de recherches conjoncturelles de l’ETH de Zurich (KOF) |
 | Dispositions particulières: | – |
 
 ## 172. Enquête sur les relations de l’homme avec l’espace, le paysage et la nature
@@ -2399,7 +2399,7 @@ Annexe
 | Milieux participant à l’enquête: | organisations économiques |
 | Dispositions particulières: | – |
 
-## 177. Statistique des chiffres d’affaires des «Autres services»
+## 177. Statistique des chiffres d’affaires des services
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
@@ -2432,7 +2432,7 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | véhicules de transport de choses légers immatriculés en Suisse (y compris tracteurs à sellette légers), prestations (kilomètres), poids (tonnes) et nature des marchandises transportées, genre de trafic, lieux d’origine et de destination, motifs des parcours, branche de l’entreprise |
-| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement de données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (registre SIAC) de l’Office fédéral des routes, données de la RPLP de l’Administration fédérale des douanes (uniquement pour les tracteurs à sellette légers) |
+| Type et méthode d’enquête: | enquête par échantillonnage (questionnaire papier ou électronique); appariement de données provenant des sources suivantes: système d’information relatif à l’admission à la circulation (SIAC) de l’Office fédéral des routes, données de la RPLP de l’Administration fédérale des douanes (uniquement pour les tracteurs à sellette légers) |
 | Milieux interrogés: | détenteurs de véhicules de transport de choses légers immatriculés en Suisse |
 | Renseignement: | obligatoire pour les véhicules utilisés à titre professionnel |
 | Date de l’enquête: | périodes de référence réparties sur l’année |
@@ -2484,14 +2484,14 @@ Annexe
 
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
-| Objet de l’enquête: | combinaison de données personnelles pseudonymisées dans le domaine de la formation, avec des données sur les personnes et les ménages provenant du recensement de la population fondé sur les registres ainsi que sur le registre des assurances sociales afin de mesurer les parcours dans le système éducatif et les transitions entre le système de formation et le marché de l’emploi |
-| Type et méthode d’enquête: | analyse secondaire; appariement de données provenant des sources suivantes: personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts, personnel des écoles, fichier suisse du personnel des hautes écoles, Statistique de la population et des ménages (STATPOP), statistique du mouvement naturel de la population, enquête structurelle, registre des assurances sociales (Caisse de compensation [CdC] et Secrétariat d’État à l’économie [SECO]) |
+| Objet de l’enquête: | combinaison de données personnelles pseudonymisées dans le domaine de la formation, avec des données sur les personnes et les ménages provenant du recensement de la population fondé sur les registres ainsi que sur les registres des assurances sociales afin de mesurer les parcours dans le système éducatif et les transitions entre le système de formation et le marché du travail |
+| Type et méthode d’enquête: | analyse secondaire; appariement de données provenant des sources suivantes: personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts, personnel des écoles, fichier suisse du personnel des hautes écoles, Statistique de la population et des ménages (STATPOP), statistique du mouvement naturel de la population, enquête structurelle, registres des assurances sociales (Centrale de compensation [CdC] et Secrétariat d’État à l’économie [SECO]), statistique structurelle des entreprises (STATENT) |
 | Milieux interrogés: | CdC, SECO |
 | Renseignement: | – |
 | Date de l’enquête: | – |
 | Périodicité: | annuelle |
 | Milieux participant à l’enquête: | – |
-| Dispositions particulières: | les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée |
+| Dispositions particulières: | Les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée. |
 
 ## 185. Paramètres d’exploitation agricole pour le calcul des émissions d’ammoniac
 
@@ -2606,11 +2606,11 @@ Annexe
 | <br>Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | données d’exploitation et financières des fournisseurs de prestations; caractères socio-démographiques et informations sur la formation et l’activité du personnel des professions de la santé; caractères socio-démographiques, données de morbidité et prestations concernant les patients et les clients des fournisseurs de prestations |
-| Type et méthode d’enquête: | appariement de données des sources suivantes: statistique des hôpitaux, statistique médicale des hôpitaux, relevé des données des patients ambulatoires des hôpitaux et maisons de naissance, relevé des données structurelles des cabinets médicaux et centres de soins ambulatoires, statistique des institutions médico-sociales, statistique de l’aide et des soins à domicile, statistique des données économiques par cas, relevés des données structurelles et des patients des fournisseurs de prestations ambulatoires, cas de décès selon la statistique du mouvement naturel de la population |
+| Type et méthode d’enquête: | appariement de données des sources suivantes: statistique des hôpitaux, statistique médicale des hôpitaux, relevé des données des patients ambulatoires des hôpitaux et maisons de naissance, relevé des données structurelles des cabinets médicaux et centres de soins ambulatoires, statistique des institutions médico-sociales, statistique de l’aide et des soins à domicile, statistique des données économiques par cas, relevés des données structurelles et des patients des fournisseurs de prestations ambulatoires, cas de décès selon la statistique du mouvement naturel de la population ; exploitation longitudinale des données |
 | Milieux interrogés: | – |
 | Renseignement: | – |
 | Date de l’enquête: | – |
-| Périodicité: | annuelle |
+| Périodicité: | permanente |
 | Milieux participant à l’enquête: | – |
 | Dispositions particulières: | – |
 
@@ -2684,11 +2684,11 @@ Annexe
 | Organe responsable de l’enquête: | Office fédéral de la statistique |
 |---|---|
 | Objet de l’enquête: | formation, satisfaction avec la formation, financement de la formation, recherche d’un emploi à la fin de la formation, parcours professionnel en considérant en particulier la situation un an et cinq ans après la fin de la formation / l’obtention du diplôme, formation continue et évolution de la carrière professionnelle au cours des années, données socio-démographiques, numéro d’assuré AVS |
-| Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec les données des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts) |
+| Type et méthode d’enquête: | enquête exhaustive, panel, appariement avec les données des sources suivantes: Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE) et divers relevés dans le domaine de la formation (personnes en cours de formation, diplômes, fichier suisse des étudiants du SIUS, bourses et prêts), registre des assurances sociales (Centrale de compensation [CdC]) |
 | Milieux interrogés: | personnes candidates et personnes diplômées des examens fédéraux et des écoles supérieures (ES) |
-| Renseignement: | Facultatif |
-| Date de l’enquête: | Première enquête: une année après la fin de la formation Deuxième enquête: cinq ans après la fin de la formation |
-| Périodicité: | Tous les deux ans |
+| Renseignement: | facultatif |
+| Date de l’enquête: | première enquête: une année après la fin de la formation deuxième enquête: cinq ans après la fin de la formation |
+| Périodicité: | tous les deux ans |
 | Milieux participant à l’enquête: | Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI), écoles supérieures (ES), instituts de sondage |
 | Dispositions particulières: | Les informations de contact nécessaires au déroulement de l’enquête (adresses électroniques des personnes diplômées de l’année considérée) peuvent être obtenues des institutions de formation et du Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI). |
 
@@ -2817,9 +2817,35 @@ Annexe
 | Type et méthode d’enquête: | enquête représentative par échantillonnage; enquête individuelle assistée par ordinateur; appariement de données provenant des sources suivantes: statistique de la population et des ménages (STATPOP), registre des entreprises et des établissements (REE), registre des assurances sociales (Centrale de compensation [CdC]) |
 | Milieux interrogés: | population résidante de 15 ans et plus |
 | Renseignement: | facultatif |
-| Date de l’enquête: | de septembre 2021 à octobre 2022 |
-| Périodicité: | 2021/2022 |
+| Date de l’enquête: | de septembre 2022 à octobre 2023 |
+| Périodicité: | 2022/2023 |
 | Milieux participant à l’enquête: | instituts de sondage |
+| Dispositions particulières: | – |
+
+# 212. Jeu de données pour les analyses relatives au système <br>de la sécurité sociale
+
+| Organe responsable de l’enquête: | Office fédéral de la statistique |
+|---|---|
+| Objet de l’enquête: | combinaison de données personnelles pseudonymisées dans le domaine des systèmes de la sécurité sociale afin de mesurer les changements et les parcours entre les principaux systèmes des assurances sociales ainsi qu’entre les systèmes de la sécurité sociale et le marché du travail. |
+| Type et méthode d’enquête: | analyse secondaire; appariement de données provenant des sources suivantes: statistique des bénéficiaires de l’aide sociale, registres des assurances sociales (Office fédéral des assurances sociales [OFAS], Centrale de compensation [CdC]), registre de l’assurance chômage (Secrétariat d’État à l’économie [SECO]), statistique de la population et des ménages (STATPOP), statistique des diplômes et relevé structurel |
+| Milieux interrogés: | CdC, SECO, OFAS (relevés fondés sur les registres) |
+| Renseignement: | – |
+| Date de l’enquête: | – |
+| Périodicité: | annuelle |
+| Milieux participant à l’enquête: | CdC, SECO, OFAS |
+| Dispositions particulières: | Les données peuvent être conservées pendant plus de 30 ans sous une forme pseudonymisée. |
+
+## 213. Statistique suisse des surfaces d’assolement
+
+| Organe responsable de l’enquête: | Office fédéral du développement territorial |
+|---|---|
+| Objet de l’enquête: | jeu de géodonnées de base ID 68 «Surfaces d’assolement»,<br>contenus conformément au modèle de géodonnées minimal |
+| Type et méthode d’enquête: | enquête exhaustive, téléchargement depuis le géoportail fédéral |
+| Milieux interrogés: | services cantonaux de l’aménagement du territoire / services cantonaux de géoinformation |
+| Renseignement: | obligatoire |
+| Date de l’enquête: | première enquête en 2023 |
+| Périodicité: | tous les quatre ans |
+| Milieux participant à l’enquête: | – |
 | Dispositions particulières: | – |
 
 But et champ d’application Art. 1
@@ -2958,7 +2984,7 @@ Entrée en vigueur Art. 15
 - 70. Examens finals
 - 71. Personnel des établissements de formation
 - 72. Fichier suisse des étudiants du SIUS (Système d’information universitaire suisse)
-- 73. Enquête auprès des diplômés des hautes écoles
+- 73. Enquête auprès des personnes diplômées des hautes écoles
 - 74. Enquête sur la situation sociale et économique des étudiants
 - 75. Bourses et prêts d’études
 - 76. Fichier suisse du personnel des hautes écoles suisses
@@ -2987,7 +3013,7 @@ Entrée en vigueur Art. 15
 - 99. Statistique de base sur les personnes et les ménages (STATPOP)
 - 100. Statistique des bâtiments et des logements (StatBL)
 - 101. Enquête thématique sur la formation de base et la formation continue
-- 102. Enquête sur les familles et les les générations (EFG)
+- 102. Enquête sur les familles et les générations (EFG)
 - 103. Enquête sur la langue, la religion et la culture (ELRC)
 - 104. Enquête thématique sur la mobilité et les transports: microrecensement sur la mobilité et les transports
 - 105. Enquête Omnibus
@@ -3056,13 +3082,13 @@ Entrée en vigueur Art. 15
 - 168. *Abrogée*
 - 169. *Abrogée*
 - 170. Enquêtes sur les investissements, l’innovation et la conjoncture
-- 171. Chiffres d’affaires du commerce de détail, relevé conjoncturel
+- 171. Statistique des chiffres d’affaires du commerce de détail
 - 172. Enquête sur les relations de l’homme avec l’espace, le paysage et la nature
 - 173. Statistiques sur le financement de la culture
 - 174. Élections communales
 - 175. Statistique de la production, des commandes et des chiffres d’affaires de la construction
 - 176. Statistique de la production, des commandes et des chiffres d’affaires de l’industrie
-- 177. Statistique des chiffres d’affaires des «Autres services»
+- 177. Statistique des chiffres d’affaires des services
 - 178. Comptage suisse automatique de la circulation routière (CSACR)
 - 179. *Abrogée*
 - 180. Trafic de marchandises par véhicule de livraison
@@ -3096,7 +3122,9 @@ Entrée en vigueur Art. 15
 - 208. Statistique des revenus AVS
 - 209. Statistique des professions médicales
 - 210. Statistique des monuments
-- 211. Enquête «Évaluation des compétences des adultes (Programme for the International Assessment of Adult Competencies, PIAAC)».
+- 211. Enquête «Évaluation des compétences des adultes (Programme for the International Assessment of Adult Competencies, PIAAC)»
+- 212. Jeu de données pour les analyses relatives au système de la sécurité sociale
+- 213. Statistique suisse des surfaces d’assolement
 
 [^1]: Introduit par le ch. I de l’O du 16 janv. 2008, en vigueur depuis le 10 fév. 2008 (RO 2008 315).
 [^2]: RS 431.01
