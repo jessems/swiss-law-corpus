@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/497"
 title: "Verordnung vom 16. August 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten (VAND)"
 short: "VAND"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20170901/de/xml/fedlex-data-admin-ch-eli-cc-2017-497-20170901-de-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2017-497-20211201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Aufsicht über die nachrichtendienstlichen Tätigkeiten
 
 (VAND)
 
-vom 16. August 2017 (Stand am 1. September 2017)
+vom 16. August 2017 (Stand am 1. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -54,7 +54,7 @@ Die AB-ND reicht den Entwurf ihres Budgets jährlich via das Eidgenössische Dep
 
 <sup>1</sup> Unterlagen betreffend nachrichtendienstliche Aktivitäten zuhanden der Vorsteherin oder des Vorstehers des VBS, des Sicherheitsausschusses des Bundesrats, des Bundesrats oder der Organe der parlamentarischen Oberaufsicht nach Artikel 81 Absatz 1 NDG werden der AB-ND angeboten; diese entscheidet, welche Unterlagen ihr in welchen Abständen zugestellt werden.
 
-<sup>2</sup> Das Bundesverwaltungsgericht stellt der AB-ND den Tätigkeitsbericht nach Artikel 29 Absatz 8 NDG zu.
+<sup>2</sup> …[^3]
 
 ###### Art. 6 Erteilung von Auskünften
 
@@ -161,7 +161,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 ###### Art. 16 Übergangsbestimmung
 
-Die Mitglieder der UKI, die nach den Bestimmungen der Verordnung vom 17. Oktober 2012[^3] über die elektronische Kriegsführung und die Funkaufklärung gewählt wurden, bleiben bis zum Ablauf der ordentlichen Amtsdauer im Amt.
+Die Mitglieder der UKI, die nach den Bestimmungen der Verordnung vom 17. Oktober 2012[^4] über die elektronische Kriegsführung und die Funkaufklärung gewählt wurden, bleiben bis zum Ablauf der ordentlichen Amtsdauer im Amt.
 
 ###### Art. 17 Inkrafttreten
 
@@ -175,9 +175,10 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^4]
+…[^5]
 
 [^1]: SR 121
 [^2]: SR 510.10
-[^3]: SR 510.292
-[^4]: Die Änderungen können unter AS 2017 4231 konsultiert werden.
+[^3]: Aufgehoben durch Ziff. II 1 der V vom 27. Okt. 2021, mit Wirkung seit 1. Dez. 2021 (AS 2021 670).
+[^4]: SR 510.292
+[^5]: Die Änderungen können unter AS 2017 4231 konsultiert werden.
