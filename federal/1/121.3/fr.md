@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/497"
 title: "Ordonnance du 16 août 2017 sur la surveillance des activités de renseignement (OSRens)"
 short: "OSRens"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20170901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-497-20170901-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/497/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-497-20211201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la surveillance des activités de renseignement
 
 (OSRens)
 
-du 16 août 2017 (Etat le 1<sup>er</sup> septembre 2017)
+du 16 août 2017 (Etat le 1<sup>er</sup> décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -54,7 +54,7 @@ L’AS-Rens remet chaque année, par l’intermédiaire du Département fédéra
 
 <sup>1</sup> Les documents concernant les activités de renseignement destinés au chef du DDPS, à la Délégation du Conseil fédéral pour la sécurité, au Conseil fédéral ou aux organes de la haute surveillance parlementaire visés à l’art. 81, al. 1, LRens sont proposés à l’AS-Rens; celle-ci décide de la nature des documents qui lui sont remis et fixe le rythme de leur remise.
 
-<sup>2</sup> Le Tribunal administratif fédéral transmet à l’AS-Rens le rapport d’activité visé à l’art. 29, al. 8, LRens.
+<sup>2</sup> …[^3]
 
 ###### Art. 6 Obligation de fournir des renseignements
 
@@ -161,7 +161,7 @@ La modification d’autres actes est réglée en annexe.
 
 ###### Art. 16 Disposition transitoire
 
-Les membres de l’OCI nommés conformément aux dispositions de l’ordonnance du 17 octobre 2012 sur la guerre électronique et l’exploration radio[^3] restent en fonction jusqu’à la fin de la durée ordinaire de leur mandat.
+Les membres de l’OCI nommés conformément aux dispositions de l’ordonnance du 17 octobre 2012 sur la guerre électronique et l’exploration radio[^4] restent en fonction jusqu’à la fin de la durée ordinaire de leur mandat.
 
 ###### Art. 17 Entrée en vigueur
 
@@ -175,9 +175,10 @@ Annexe
 
 Les ordonnances ci-après sont modifiées comme suit:
 
-…[^4]
+…[^5]
 
 [^1]: RS 121
 [^2]: RS 510.10
-[^3]: RS 510.292
-[^4]: Les mod. peuvent être consultées au RO 2017 4231.
+[^3]: Abrogé par le ch. II 1 de l’O du 27 oct. 2021, avec effet au 1er déc. 2021 (RO 2021 670).
+[^4]: RS 510.292
+[^5]: Les mod. peuvent être consultées au RO 2017 4231.
