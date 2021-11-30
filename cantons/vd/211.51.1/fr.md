@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "211.51.1"
 title: "RÈGLEMENT d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/209213/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/211123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23718"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.06.2017 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.12.2021 (Actuelle)
+Document généré le : 14.12.2021
 
 RÈGLEMENT
 211.51.1
@@ -101,8 +101,8 @@ Art. 8
 
 règlement qui entre en vigueur le 1er juillet 1987.
 
-Annexes 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15
-1. 211.51.1
+Annexes 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15, 16
+
 Modifié par le règlement du 21.06.1991 entré en vigueur le 01.07.1991
 Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
 2
@@ -125,13 +125,18 @@ Modifié par le règlement du 11.10.2002 entré en vigueur le 11.10.2002
 12 Modifié par le règlement du 01.06.2011 entré en vigueur le 01.06.2011
 13 Modifié par le règlement du 18.02.2015 entré en vigueur le 01.03.2015
 15 Modifié par le règlement du 01.03.2017 entré en vigueur le 01.06.2017
+16 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.12.2021
 1
 
 14
 
 2
 
-211.51.1
+1. Liste annexe (art. 1)
+
+3
+
+Liste annexe (art. 1)
 
 Liste annexe (art. 1)
 Aigle
@@ -172,7 +177,7 @@ Yverdon-les-Bains
 
 Ecovets – Chesières – Villars – Arveyes
 
-(uniquement le secteur du Signal, constitué des parcelles RF 116, 150, 196,
-198, 199, 201, 3158, 3229 et 3230)
+(uniquement le secteur du Signal, constitué des parcelles RF 116, 150,
+196, 198, 199, 201, 3158, 3229, 3230 et 3251)
 
 (sous réserve des restrictions introduites par l'arrêté du 01.06.2011)
