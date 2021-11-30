@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.12"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie 2"
 lang: "de"
-version: "2021-11-29"
-source: "https://www.lexfind.ch/tolv/210597/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33641"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie 2 (Covid-19 Vo BL 2)
-Vom 18. November 2021 (Stand 29. November 2021)
+Vom 18. November 2021 (Stand 1. Dezember 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -126,6 +126,36 @@ insbesondere medizinischen, keine Gesichtsmasken tragen können.
 Weitere Ausnahmen können in kantonalen Schutzkonzepten geregelt werden.
 4
 Für Schülerinnen und Schüler ab der 1. Primarschulklasse gilt eine Maskenempfehlung.
+§ 3b *
+
+Maskenpflicht an weiteren Anlässen und in weiteren Einrichtungen
+1
+An folgenden Anlässen und in folgenden Einrichtungen sind Personen verpflichtet, eine Gesichtsmaske zu tragen:
+a.
+in Innenräumen von Veranstaltungen und an Fach- und Publikumsmessen;
+b.
+in Innenräumen von Restaurationsbetrieben, einschliesslich von Bar- und
+Clubbetrieben sowie in Diskotheken und in Tanzlokalen;
+c.
+in Innenräumen von Einrichtungen und Betrieben in den Bereichen Kultur,
+Unterhaltung, Freizeit und Sport.
+2
+Von der Maskenpflicht gemäss Abs. 1 ausgenommen sind:
+a.
+Kinder bis zum Alter von 12 Jahren;
+b.
+Personen, die nachweisen können, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Gesichtsmasken tragen können.
+c.
+Personen an privaten Veranstaltungen gemäss Art. 14a Abs. 3 der Covid19-Verordnung besondere Lage1);
+d.
+Personen während der Ausübung sportlicher oder kultureller Aktivitäten;
+e.
+Personen während der Konsumation von Speisen und Getränken;
+f.
+Mitarbeiterinnen und Mitarbeiter ohne Kontakt zu Gästen oder Besuchern;
+g.
+auftretende Personen, namentlich Rednerinnen und Redner.
 § 4
 
 Testpflicht für Mitarbeitende von Spitälern, Alters- und Pflegeheimen und Einrichtungen der Behindertenhilfe *
@@ -134,14 +164,26 @@ Mitarbeitende der nachfolgenden Einrichtungen, welche direkten Kontakt mit
 Patientinnen und Patienten, Bewohnerinnen und Bewohnern oder Beziehenden von Tagesstruktur in der Behindertenhilfe haben, sind verpflichtet, sich 2mal wöchentlich auf Sars-CoV-2 testen zu lassen: *
 a.
 Spitäler;
+1) SR 818.101.26
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.100
+
+4
+
+961.12
+
 b.
+c. *
+
 Alters- und Pflegeheime;
-c. * Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
+Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
 der Behandlungspflege oder in der Betreuung von besonders gefährdeten
 Personen.
 2
 Von der Testpflicht gemäss Abs. 1 ausgenommen sind Mitarbeitende, welche
-über ein Covid-19-Genesungszertifikat gemäss Art. 16 ff. der Covid-19-Verordnung Zertifikate1) verfügen.
+über ein Covid-19-Genesungszertifikat gemäss Art. 16 ff. der Covid-19-Verordnung Zertifikate2) verfügen.
 2bis
 Die Einrichtungen der Behindertenhilfe gemäss Abs. 1 Bst. c können unter
 Beachtung der notwendigen Schutzmassnahmen weitere Ausnahmen von der
@@ -153,10 +195,10 @@ Testpflicht gemäss Abs. 1 fallen, und regelt die Einzelheiten.
 Strafbestimmung
 1
 Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss
-Art. 83 Abs. 1 Bst. j des Epidemiengesetzes2) mit Busse bestraft.
+Art. 83 Abs. 1 Bst. j des Epidemiengesetzes3) mit Busse bestraft.
 
-1) SR 818.102.2
-2) SR 818.101
+2) SR 818.102.2
+3) SR 818.101
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -164,7 +206,7 @@ GS 2021.100
 
 961.12
 
-4
+5
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -337,13 +379,23 @@ eingefügt
 
 GS 2021.103
 
+30.11.2021
+
+01.12.2021
+
+§ 3b
+
+eingefügt
+
+GS 2021.104
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.100
 
 961.12
 
-5
+6
 
 Änderungstabelle - Nach Artikel
 Element
@@ -475,6 +527,16 @@ GS 2021.103
 eingefügt
 
 GS 2021.103
+
+§ 3b
+
+30.11.2021
+
+01.12.2021
+
+eingefügt
+
+GS 2021.104
 
 §4
 
