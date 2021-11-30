@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/3058/show_as_json"
+version: "2021-12-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/3282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Krankenversicherung
 
 (EG-KVG)
 
-vom 09.11.1995 (Stand 01.01.2021)
+vom 09.11.1995 (Stand 01.12.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -102,52 +102,13 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die zuständige politische Gemeinde teilt der Sozialversicherungsanstalt mit, ob die betroffene versicherte Person finanzielle Sozialhilfe bezieht.
 
-###### Art. 8c\* Liste der betriebenen versicherten Personen a) Aufnahme und Streichung
+###### Art. 8c\* …
 
-<sup>1</sup> Die Sozialversicherungsanstalt führt eine Liste der versicherten Personen nach Art. 64 a Abs. 7 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^7], die ihrer Prämienpflicht trotz Betreibung nicht nachkommen.
+###### Art. 8d\* …
 
-<sup>2</sup> Von der Aufnahme in die Liste sind ausgenommen:
+###### Art. 8e\* …
 
-- a) versicherte Personen, die finanzielle Sozialhilfe[^8] beziehen;
-- b) versicherte Personen, die Ergänzungsleistungen beziehen;
-- c) Kinder bis zum vollendeten 18. Altersjahr.
-
-<sup>3</sup> Die Sozialversicherungsanstalt streicht die versicherte Person aus der Liste, nachdem der Versicherer die Aufhebung der Leistungssistierung mitgeteilt hat.
-
-###### Art. 8d\* b) Inhalt
-
-<sup>1</sup> Die Liste enthält:
-
-- a) Angaben über die versicherte Person nach Art. 8a Abs. 2 dieses Erlasses;
-- b) Name und Adresse des Versicherers sowie dessen Aufsichtsnummer beim Bundesamt für Gesundheit;
-- c) das Datum der verfügten Leistungssistierung.
-
-###### Art. 8e\* c) Information und Einsichtnahme
-
-<sup>1</sup> Die Sozialversicherungsanstalt informiert:
-
-- a) den Versicherer über:
-  -  das Vorliegen eines dem Verlustschein gleichzusetzenden Rechtstitels;
-  -  die Aufnahme in die Liste;
-- b) die versicherte Person über die Aufnahme in die und die Streichung aus der Liste.
-
-<sup>2</sup> Die für die Sozialhilfe zuständige Stelle der Gemeinde und die nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^9] zur Tätigkeit zulasten der obligatorischen Krankenversicherung zugelassenen Leistungserbringer sind berechtigt, die Angaben über die betroffene versicherte Person einzusehen.
-
-<sup>3</sup> Die Sozialversicherungsanstalt protokolliert die Einsichtnahme.
-
-<sup>4</sup> Die Einsichtnahme in die Liste ist kostenlos.
-
-###### Art. 8f\* d) Leistungssistierung
-
-<sup>1</sup> Der Versicherer sistiert die Leistungen, nachdem die Information der Sozialversicherungsanstalt über die Aufnahme der versicherten Person in die Liste erfolgt ist und im Betreibungsverfahren ein Fortsetzungsbegehren gestellt wurde.
-
-<sup>2</sup> Die Leistungssistierung beginnt am Tag der Mitteilung an die versicherte Person durch den Versicherer. Sie erfasst jene Leistungen, die während der Dauer der Sistierung erbracht werden.
-
-<sup>3</sup> Die Leistungssistierung endet:
-
-- a) mit dem Eintritt der versicherten Person in die finanzielle Sozialhilfe;
-- b) mit der Ausrichtung von Ergänzungsleistungen an die versicherte Person;
-- c) mit dem zustimmenden oder ablehnenden Entscheid der Sozialversicherungsanstalt über die Übernahme des nach Art. 64a Abs. 4 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^10] auf den Kanton fallenden Anteils der Forderung, die Gegenstand des Fortsetzungsbegehrens war.
+###### Art. 8f\* …
 
 ## (2.1<sup>ter</sup>.) 1ter. Uneinbringliche Prämien und Kostenbeteiligungen\*
 
@@ -159,7 +120,7 @@ als Gesetz:[^3]
 
 ###### Art. 8h\* Übernahme und Vergütung der ausstehenden Forderungen
 
-<sup>1</sup> Die Sozialversicherungsanstalt vergütet dem Versicherer den nach dem Bundesrecht festgelegten Anteil der ausstehenden Forderungen, nachdem die nach Art. 86 Abs. 1 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^11] bezeichnete externe Revisionsstelle des Versicherers die Richtigkeit der Daten bestätigt hat.
+<sup>1</sup> Die Sozialversicherungsanstalt vergütet dem Versicherer den nach dem Bundesrecht festgelegten Anteil der ausstehenden Forderungen, nachdem die nach Art. 86 Abs. 1 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^7] bezeichnete externe Revisionsstelle des Versicherers die Richtigkeit der Daten bestätigt hat.
 
 <sup>2</sup> Sie vereinnahmt Rückzahlungen des Versicherers aus der Bewirtschaftung der Verlustscheine.
 
@@ -187,7 +148,7 @@ als Gesetz:[^3]
 
 - 1.\* Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt und Grenzgängern mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen;
 - 2. nicht versicherungspflichtigen Personen, die sich freiwillig der Bundesgesetzgebung unterstellen;
-- 3.\* in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, wenn für die Person eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^12] oder nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^13] bezogen wird. Der Anspruch dieser Personen wird gemeinsam mit dem Anspruch der Eltern berechnet.
+- 3.\* in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, wenn für die Person eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^8] oder nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^9] bezogen wird. Der Anspruch dieser Personen wird gemeinsam mit dem Anspruch der Eltern berechnet.
 
 <sup>3</sup> Für folgende Personen bestimmt die Regierung den Beginn der Anspruchsberechtigung durch Verordnung:\*
 
@@ -212,7 +173,7 @@ als Gesetz:[^3]
 - a) Zuzüger aus dem Ausland und Personen mit einer Aufenthaltsberechtigung im Kanton;
 - b) Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen.
 
-<sup>3</sup> Für Anmeldungen, die nicht fristgemäss eingereicht werden, gilt Art. 41 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^14] sachgemäss.
+<sup>3</sup> Für Anmeldungen, die nicht fristgemäss eingereicht werden, gilt Art. 41 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^10] sachgemäss.
 
 ###### Art. 12 Höhe
 
@@ -220,12 +181,12 @@ als Gesetz:[^3]
 
 <sup>2</sup> Für Ergänzungsleistungen beziehende Personen entspricht die Verbilligung dem tieferen der folgenden Beträge:\*
 
-- a)\* der jährlichen Ergänzungsleistung[^15];
-- b)\* einem jährlichen Pauschalbetrag in der Höhe der kantonalen beziehungsweise regionalen Durchschnittsprämie für die obligatorische Krankenpflegeversicherung (einschliesslich Unfalldeckung), höchstens jedoch der tatsächlichen Prämie[^16].
+- a)\* der jährlichen Ergänzungsleistung[^11];
+- b)\* einem jährlichen Pauschalbetrag in der Höhe der kantonalen beziehungsweise regionalen Durchschnittsprämie für die obligatorische Krankenpflegeversicherung (einschliesslich Unfalldeckung), höchstens jedoch der tatsächlichen Prämie[^12].
 
 ###### Art. 13 Rückerstattung
 
-<sup>1</sup> Für die Rückerstattung und den Erlass der Rückerstattung einer unrechtmässig bezogenen Prämienverbilligung wird Art. 25 Abs. 1 und 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^17] sachgemäss angewendet.\*
+<sup>1</sup> Für die Rückerstattung und den Erlass der Rückerstattung einer unrechtmässig bezogenen Prämienverbilligung wird Art. 25 Abs. 1 und 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^13] sachgemäss angewendet.\*
 
 <sup>2</sup> …\*
 
@@ -258,13 +219,13 @@ als Gesetz:[^3]
 
 ###### Art. 16\* Einsprache
 
-<sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts[^18] sachgemäss angewendet.
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts[^14] sachgemäss angewendet.
 
 # (2<sup>bis</sup>.) IIbis. Mammographie-Screening-Programm\*
 
 ###### Art. 16<sup>bis</sup>\* Mammographie-Screening-Programm
 
-<sup>1</sup> Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.[^19]
+<sup>1</sup> Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.[^15]
 
 <sup>2</sup> Die Regierung kann die Durchführung des Programms mit Leistungsvereinbarung einer privaten Organisation übertragen.
 
@@ -274,17 +235,17 @@ als Gesetz:[^3]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 17 [^20]
+###### Art. 17 [^16]
 
-###### Art. 18 [^21]
+###### Art. 18 [^17]
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;[^22]
-- b) Art. 36<sup>ter</sup> Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;[^23]
-- c) Art. 25<sup>bis</sup> Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.[^24]
+- a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;[^18]
+- b) Art. 36<sup>ter</sup> Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;[^19]
+- c) Art. 25<sup>bis</sup> Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.[^20]
 
 ###### Art. 20\* Übergangsbestimmungen a) Kantonsbeiträge zur Ermässigung der Kinderprämien
 
@@ -298,15 +259,15 @@ als Gesetz:[^3]
 
 <sup>3</sup> Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch die Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre Kantonsbeiträge nach bisherigem Recht.
 
-###### Art. 21a\* c) des VIII. Nachtrags vom 17. November 2019[^25]
+###### Art. 21a\* c) des VIII. Nachtrags vom 17. November 2019[^21]
 
-<sup>1</sup> Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor Vollzugsbeginn des VIII. Nachtrags vom 17. November 2019[^26] nach Massgabe des bisherigen Rechts eingetreten sind.
+<sup>1</sup> Bei der Korrektur der Grenzwerte nach Art. 14 Abs. 3 und 4 dieses Erlasses werden Über- und Unterschreitungen der Grenzwerte nicht berücksichtigt, die vor Vollzugsbeginn des VIII. Nachtrags vom 17. November 2019[^22] nach Massgabe des bisherigen Rechts eingetreten sind.
 
 ###### Art. 22 Vollzugsbeginn
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^27]
+**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^23]
 
 II.
 
@@ -326,9 +287,13 @@ nGS 43–131
 | Art. 8a | eingefügt | 47–90 | 26.06.2012 | 01.01.2013 |
 | Art. 8b | eingefügt | 47–90 | 26.06.2012 | 01.01.2013 |
 | Art. 8c | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Art. 8c | aufgehoben | 2021-081 | 16.11.2021 | 01.12.2021 |
 | Art. 8d | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Art. 8d | aufgehoben | 2021-081 | 16.11.2021 | 01.12.2021 |
 | Art. 8e | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Art. 8e | aufgehoben | 2021-081 | 16.11.2021 | 01.12.2021 |
 | Art. 8f | eingefügt | 47–90 | 26.06.2012 | 01.01.2015 |
+| Art. 8f | aufgehoben | 2021-081 | 16.11.2021 | 01.12.2021 |
 | Gliederungstitel 2.1<sup>ter</sup>. | eingefügt | 47–90 | 26.06.2012 | *keine Angabe* |
 | Art. 8g | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
 | Art. 8h | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
@@ -421,6 +386,10 @@ nGS 43–131
 | 17.11.2020 | 01.01.2021 | Art. 12, Abs. 2 | geändert | 2020-092 |
 | 17.11.2020 | 01.01.2021 | Art. 12, Abs. 2, a) | eingefügt | 2020-092 |
 | 17.11.2020 | 01.01.2021 | Art. 12, Abs. 2, b) | eingefügt | 2020-092 |
+| 16.11.2021 | 01.12.2021 | Art. 8c | aufgehoben | 2021-081 |
+| 16.11.2021 | 01.12.2021 | Art. 8d | aufgehoben | 2021-081 |
+| 16.11.2021 | 01.12.2021 | Art. 8e | aufgehoben | 2021-081 |
+| 16.11.2021 | 01.12.2021 | Art. 8f | aufgehoben | 2021-081 |
 
 [^1]: ABl 1995, 1511.
 [^2]: eidgKVG und eidgenössische Vollzugserlasse dazu.
@@ -428,24 +397,20 @@ nGS 43–131
 [^4]: sGS 320.1.
 [^5]: Art. 89 des BG über die Krankenversicherung vom 18. März 1994 (Referendumsvorlage BBl 1994 II, 236).
 [^6]: sGS 381.1.
-[^7]: SR 832.10.
-[^8]: Art. 9 bis 27 des Sozialhilfegesetzes vom 27. September 1998, sGS 381.1.
-[^9]: SR 832.10.
-[^10]: SR 832.10.
-[^11]: SR 832.102.
-[^12]: SR 836.2.
-[^13]: SR 836.1.
-[^14]: SR 830.1.
-[^15]: Art. 9 Abs. 1 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
-[^16]: Art. 10 Abs. 3 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
-[^17]: SR 830.1.
-[^18]: Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-[^19]: SR 832.102.4.
-[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^22]: nGS 26–130 (sGS 331.11).
-[^23]: sGS 311.1.
-[^24]: sGS 381.1.
-[^25]: nGS 2019-092.
-[^26]: nGS 2019-092.
-[^27]: nGS 47–90.
+[^7]: SR 832.102.
+[^8]: SR 836.2.
+[^9]: SR 836.1.
+[^10]: SR 830.1.
+[^11]: Art. 9 Abs. 1 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+[^12]: Art. 10 Abs. 3 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30.
+[^13]: SR 830.1.
+[^14]: Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+[^15]: SR 832.102.4.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^18]: nGS 26–130 (sGS 331.11).
+[^19]: sGS 311.1.
+[^20]: sGS 381.1.
+[^21]: nGS 2019-092.
+[^22]: nGS 2019-092.
+[^23]: nGS 47–90.
