@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/123347/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les avocats et les avocates (LA)
-du 28.03.2006 (état au 01.06.2013)
+du 28.03.2006 (état au 01.12.2021)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 14 et 34 de la loi fédérale du 23 juin 2000 sur la libre circulation
@@ -396,7 +396,7 @@ d'entraîner une radiation du registre des avocats et des avocates. *
 Art. 28
 Publication
 1
-L’inscription d’une personne au registre des avocats et des avocates et sa radiation sont publiées dans l’Amtsblatt des Kantons Bern et dans la Feuille officielle du Jura bernois.
+L’inscription d’une personne au registre des avocats et des avocates et sa radiation sont publiées dans la feuille officielle cantonale. *
 
 168.11
 
@@ -443,7 +443,7 @@ Art. 32
 
 Dénonciation, communication et ouverture d’office de la procédure
 1
-Les faits qui semblent appeler une intervention contre un avocat ou une avocate peuvent être dénoncés à l’autorité de surveillance des avocats. *
+Les faits qui semblent appeler une intervention contre un avocat ou une avo cate peuvent être dénoncés à l’autorité de surveillance des avocats. *
 
 9
 
@@ -750,8 +750,8 @@ RSB 155.21
 Abrogée par L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public
 (LOJM); RSB 161.1
 Abrogée par L du 1. 2. 2012 sur la protection de l'enfant et de l'adulte (LPEA); RSB 213.316
-Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
-Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
+Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de procé dure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
+Abrogé par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de procé dure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
 Abrogée par L du 11. 6. 2009 portant introduction du code de procédure civile, du code de pro cédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1
 RSB 641.1
 RSB 711.0
@@ -1007,12 +1007,14 @@ Décision
 09.06.2010
 20.11.2012
 20.11.2012
+08.03.2021
 
 168.11
 Entrée en vigueur
 01.01.2011
 01.06.2013
 01.06.2013
+01.12.2021
 
 Elément
 
@@ -1023,14 +1025,17 @@ Référence ROB
 Art. T1-1
 Art. 42 al. 3
 Art. 42a al. 2
+Art. 28 al. 1
 
 introduit
+modifié
 modifié
 modifié
 
 10-115
 13-23
 13-23
+21-094
 
 168.11
 
@@ -1060,6 +1065,7 @@ Art. 26 al. 1
 Art. 27 al. 1
 Art. 27 al. 2
 Art. 27 al. 2
+Art. 28 al. 1
 Art. 28 al. 2
 Art. 29 al. 1
 Art. 30 al. 1
@@ -1081,7 +1087,6 @@ Art. 38 al. 3
 Art. 42
 Art. 42 al. 3
 Art. 42a
-Art. 42a al. 2
 
 28.03.2006
 09.06.2010
@@ -1102,6 +1107,7 @@ Art. 42a al. 2
 09.06.2010
 17.01.2007
 09.06.2010
+08.03.2021
 09.06.2010
 09.06.2010
 09.06.2010
@@ -1123,7 +1129,6 @@ Art. 42a al. 2
 09.06.2010
 20.11.2012
 09.06.2010
-20.11.2012
 
 Entrée en vigueur
 01.01.2007
@@ -1145,6 +1150,7 @@ Entrée en vigueur
 01.01.2011
 01.03.2007
 01.01.2011
+01.12.2021
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1166,7 +1172,6 @@ Entrée en vigueur
 01.01.2011
 01.06.2013
 01.01.2011
-01.06.2013
 
 Modification
 
@@ -1211,8 +1216,8 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
+introduit
 
 06-94
 10-115
@@ -1233,6 +1238,7 @@ modifié
 10-115
 07-23
 10-115
+21-094
 10-115
 10-115
 10-115
@@ -1254,7 +1260,6 @@ modifié
 10-115
 13-23
 10-115
-13-23
 
 19
 
@@ -1264,15 +1269,18 @@ Elément
 
 Décision
 
+Art. 42a al. 2
 Art. 43
 Titre T1
 Art. T1-1
 
+20.11.2012
 09.06.2010
 09.06.2010
 09.06.2010
 
 Entrée en vigueur
+01.06.2013
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1282,9 +1290,11 @@ Modification
 Référence ROB
 
 modifié
+modifié
 introduit
 introduit
 
+13-23
 10-115
 10-115
 10-115
