@@ -4,8 +4,8 @@ sr: "121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Ordinanza del 16 agosto 2017 sulle attività informative (OAIn)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-495-20210101-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2017-495-20211201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza <br>sulle attività informative
 
 (OAIn)
 
-del 16 agosto 2017 (Stato 1° gennaio 2021)
+del 16 agosto 2017 (Stato 1° dicembre 2021)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 8 capoverso 3, 11 capoverso 3, 19 capoverso 5, 39 capoverso 4, 43 capoverso 4, 72 capoverso 4, 80 capoverso 2, 82 capoversi 5 e 6, 84 nonché 85 capoverso 5 della legge del 25 settembre 2015[^1] sulle attività informative (LAIn); <br>visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,
+visti gli articoli 8 capoverso 3, 11 capoverso 3, 19 capoverso 5, 39 capoverso 4, <br>43 capoverso 4, 46 capoverso 3, 72 capoverso 4, 80 capoverso 2, 82 capoversi 5 e 6, 84 e 85 capoverso 5 della legge del 25 settembre 2015[^1] sulle attività informative (LAIn); <br>visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,[^3]
 
 ordina:
 
@@ -55,7 +55,7 @@ La collaborazione comprende segnatamente gli ambiti seguenti:
 
 ###### Art. 3 Collaborazione del SIC con il Servizio informazioni dell’esercito
 
-<sup>1</sup> Il SIC e il Servizio informazioni dell’esercito collaborano negli ambiti in cui i compiti di cui all’articolo 6 capoverso 1 LAIn e all’articolo 99 capoverso 1 della legge militare del 3 febbraio 1995<sup>[^3]</sup> (LM) si sovrappongono.
+<sup>1</sup> Il SIC e il Servizio informazioni dell’esercito collaborano negli ambiti in cui i compiti di cui all’articolo 6 capoverso 1 LAIn e all’articolo 99 capoverso 1 della legge militare del 3 febbraio 1995<sup>[^4]</sup> (LM) si sovrappongono.
 
 <sup>2</sup>
 
@@ -233,7 +233,7 @@ Nel caso di misure di acquisizione soggette ad autorizzazione, il SIC documenta:
 
 <sup>2</sup> La documentazione deve essere allestita per scritto o in forma elettronica ed essere consultabile in qualsiasi momento.
 
-<sup>3</sup> La procedura di autorizzazione è retta per analogia dalla legge federale del 20 dicembre 1968<sup>[^4]</sup> sulla procedura amministrativa. Per la ricusazione si applica l’articolo 38 della legge federale del 17 giugno 2005<sup>[^5]</sup> sul Tribunale amministrativo federale. La procedura è gratuita.
+<sup>3</sup> La procedura di autorizzazione è retta per analogia dalla legge federale del 20 dicembre 1968<sup>[^5]</sup> sulla procedura amministrativa. Per la ricusazione si applica l’articolo 38 della legge federale del 17 giugno 2005<sup>[^6]</sup> sul Tribunale amministrativo federale. La procedura è gratuita.
 
 <sup>4</sup> Le comunicazioni tra il SIC e il Tribunale amministrativo federale hanno luogo in forma elettronica. L’incartamento della procedura è tenuto in forma elettronica. Le decisioni ordinatorie in merito alla procedura e le decisioni di autorizzazione sono notificate al SIC in forma elettronica.
 
@@ -243,7 +243,7 @@ Nel caso di misure di acquisizione soggette ad autorizzazione, il SIC documenta:
 
 ###### Art. 23 Tutela di segreti professionali
 
-Se una persona appartenente a una delle categorie professionali secondo gli articoli 171–173 del Codice di procedura penale<sup>[^6]</sup> è sorvegliata in virtù dell’articolo 27 LAIn, deve essere garantito che il SIC non venga a conoscenza di informazioni soggette al segreto professionale che non siano in relazione con il motivo per cui è stata ordinata la sorveglianza. Nel quadro della procedura di autorizzazione secondo l’articolo 29 LAIn, il SIC segnala che deve essere eseguita la cernita delle informazioni conformemente all’articolo 58 capoverso 3 LAIn.
+Se una persona appartenente a una delle categorie professionali secondo gli articoli 171–173 del Codice di procedura penale<sup>[^7]</sup> è sorvegliata in virtù dell’articolo 27 LAIn, deve essere garantito che il SIC non venga a conoscenza di informazioni soggette al segreto professionale che non siano in relazione con il motivo per cui è stata ordinata la sorveglianza. Nel quadro della procedura di autorizzazione secondo l’articolo 29 LAIn, il SIC segnala che deve essere eseguita la cernita delle informazioni conformemente all’articolo 58 capoverso 3 LAIn.
 
 ## Sezione 4: Infiltrazione in sistemi e reti informatici ubicati all’estero
 
@@ -332,47 +332,34 @@ I contatti informativi del COE con servizi specializzati esteri avvengono per il
 
 <sup>4</sup> La comunicazione di dati personali è vietata se vi si oppongono interessi preponderanti pubblici o privati.
 
-###### Art. 33 Comunicazione di dati personali da parte di autorità d’esecuzione cantonali
+###### Art. 33[^8] Comunicazione ordinaria di valutazioni della situazione e di dati da parte di autorità d’esecuzione cantonali
 
 <sup>1</sup>
 
-Se necessario per la valutazione di misure per la salvaguardia della sicurezza o per sventare una minaccia considerevole, le autorità d’esecuzione cantonali possono comunicare caso per caso alle autorità seguenti valutazioni della situazione e dati personali ricevuti dal SIC nel quadro di una comunicazione secondo l’allegato 3:
+Le autorità d’esecuzione cantonali possono comunicare valutazioni della situazione e dati in particolare ai destinatari seguenti:
 
-- a. autorità d’esecuzione cantonali di altri Cantoni;
-- b. autorità di perseguimento penale cantonali, nel rispetto dell’articolo 60 capoversi 2–4 LAIn;
-- c. autorità cantonali preposte all’esecuzione delle pene e delle misure.
+- a. ad altre autorità cantonali per l’esecuzione della LAIn;
+- b. alle autorità d’esecuzione cantonali di altri Cantoni nell’ambito di accertamenti o di gruppi di lavoro internazionali a cui partecipano;
+- c. ai pubblici ministeri cantonali e alla polizia, nel rispetto dell’articolo 60 capoversi 2–4 LAIn per la prevenzione dei pericoli e il perseguimento penale;
+- d. alle autorità cantonali preposte all’esecuzione delle pene e delle misure per l’espletamento dei rispettivi compiti;
+- e.
+  garantendo la protezione delle fonti e la classificazione:
+  - 1. al servizio cui è subordinata l’autorità d’esecuzione cantonale, oppure
+  - 2. in singoli casi, ad altri servizi per l’adempimento dei loro compiti ufficiali, in particolare per esercitare la loro funzione in materia di valutazione della situazione, dirigenziale o governativa.
 
-<sup>2</sup>
+<sup>2</sup> Se un’autorità d’esecuzione cantonale ha ricevuto dal SIC valutazioni della situazione o dati o li ha consultati nell’INDEX SIC o nella PES, prima di comunicarli richiede il consenso del SIC. Il SIC può accordare il consenso caso per caso o per determinate categorie di dati e destinatari, se la comunicazione è necessaria per la valutazione di misure per la salvaguardia della sicurezza o per sventare una minaccia considerevole.
 
-Alle condizioni menzionate al capoverso 1, le autorità d’esecuzione cantonali possono comunicare caso per caso alle autorità seguenti dati personali che hanno acquisito in virtù del mandato generale di informazione nel quadro dell’applicazione della LAIn:
+<sup>3</sup> Le autorità d’esecuzione cantonali non possono comunicare valutazioni della situazione o dati, se vi si oppongono interessi preponderanti pubblici o privati.
 
-- a. autorità d’esecuzione cantonali di altri Cantoni;
-- b. autorità di perseguimento penale cantonali, nel rispetto dell’articolo 60 capoversi 2–4 LAIn;
-- c. autorità cantonali preposte all’esecuzione delle pene e delle misure.
+<sup>4</sup> Il SIC può accordare all’autorità di vigilanza cantonale il consenso per la consultazione di valutazioni della situazione o dati trattati dal Cantone su mandato della Confederazione per determinate categorie di dati e destinatari.
 
-<sup>3</sup>
+###### Art. 33a[^9] Comunicazione urgente di valutazioni della situazione e di dati da parte di autorità d’esecuzione cantonali
 
-Previo consenso del SIC e alle condizioni menzionate al capoverso 1, le autorità d’esecuzione cantonali possono comunicare caso per caso alle autorità seguenti dati personali che hanno acquisito sulla base di un mandato concreto del SIC:
+<sup>1</sup> In caso d’urgenza un’autorità d’esecuzione cantonale può comunicare ad altre autorità o a terzi valutazioni della situazione e dati senza il consenso del SIC, se questi non possono richiederle tempestivamente e la comunicazione è necessaria per sventare una minaccia grave e imminente per la sicurezza interna o esterna oppure per un bene giuridico importante quale la vita e l’integrità fisica o per proprietà di notevole valore.
 
-- a. autorità d’esecuzione cantonali di altri Cantoni;
-- b. autorità di perseguimento penale cantonali, nel rispetto dell’articolo 60 capoversi 2–4 LAIn;
-- c. autorità cantonali preposte all’esecuzione delle pene e delle misure.
+<sup>2</sup> Garantisce la protezione delle fonti.
 
-<sup>4</sup> Se, nei casi di cui al capoverso 3, l’autorità d’esecuzione cantonale non può, per motivi di urgenza, richiedere il previo consenso del SIC, essa ne informa senza indugio il SIC dopo la comunicazione dei dati personali.
-
-<sup>5</sup> Per sventare un pericolo per la sicurezza interna della Svizzera grave, incombente e non contrastabile altrimenti, le autorità d’esecuzione cantonali possono, garantendo la protezione delle fonti, comunicare internamente al loro corpo di polizia dati personali che esse trattano in applicazione della LAIn. Esse ne informano senza indugio il SIC.
-
-<sup>6</sup> Le autorità d’esecuzione cantonali possono comunicare caso per caso all’autorità d’esecuzione di un altro Cantone dati personali di cui quest’ultima abbisogna per l’esecuzione di accertamenti preliminari.
-
-<sup>7</sup> Esse possono comunicare al rispettivo organo superiore dati personali per l’assunzione di compiti di vigilanza sulla funzione di servizio.
-
-<sup>8</sup> Esse possono comunicare caso per caso dati personali a un’altra autorità d’esecuzione cantonale nel quadro di un gruppo di lavoro intercantonale da esse costituito.
-
-<sup>9</sup> Nel quadro di particolari organismi di collaborazione della Confederazione e dei Cantoni, il SIC può autorizzare un’autorità d’esecuzione cantonale a comunicare caso per caso a un’altra autorità federale dati personali secondo i capoversi 2 e 3.
-
-<sup>10</sup> Le autorità d’esecuzione cantonali possono comunicare ad altri organi cantonali o federali dati che non consentono di risalire all’identità di determinate persone.
-
-<sup>11</sup> Esse informano il SIC sulla comunicazione di dati personali a servizi terzi.
+<sup>3</sup> Informa immediatamente il SIC in merito alla comunicazione e al suo motivo.
 
 ###### Art. 34 Comunicazione di informazioni ad autorità di perseguimento penale
 
@@ -384,7 +371,7 @@ La comunicazione ad autorità di perseguimento penale di informazioni, per l’u
 
 <sup>2</sup> Il SIC può scambiare direttamente dati personali con autorità estere anche mediante installazioni di trasmissione comuni nonché tramite sistemi d’informazione automatizzati internazionali secondo l’articolo 12 capoverso 1 lettera e LAIn.
 
-<sup>3</sup> Per quanto concerne i rapporti con autorità di perseguimento penale estere, il SIC osserva le disposizioni della legge federale del 20 marzo 1981<sup>[^7]</sup> sull’assistenza internazionale in materia penale.
+<sup>3</sup> Per quanto concerne i rapporti con autorità di perseguimento penale estere, il SIC osserva le disposizioni della legge federale del 20 marzo 1981<sup>[^10]</sup> sull’assistenza internazionale in materia penale.
 
 <sup>4</sup> In occasione della comunicazione di dati personali, il SIC informa l’organo destinatario sull’affidabilità e l’attualità dei medesimi.
 
@@ -487,7 +474,7 @@ Le prestazioni secondo l’articolo 69 LAIn devono essere convenute oralmente o 
 
 ###### Art. 43 Emolumenti
 
-<sup>1</sup> Sempre che la presente ordinanza non preveda disposizioni specifiche, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004<sup>[^8]</sup> sugli emolumenti e dell’ordinanza dell’8 novembre 2006<sup>[^9]</sup> sugli emolumenti del DDPS.
+<sup>1</sup> Sempre che la presente ordinanza non preveda disposizioni specifiche, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004<sup>[^11]</sup> sugli emolumenti e dell’ordinanza dell’8 novembre 2006<sup>[^12]</sup> sugli emolumenti del DDPS.
 
 <sup>2</sup>
 
@@ -628,7 +615,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>1</sup> Il termine di protezione di 50 anni applicabile ad archivi provenienti dal SIC o da una delle organizzazioni che lo hanno preceduto e già consegnati all’Archivio federale al momento dell’entrata in vigore della presente ordinanza è prorogato di 30 anni.
 
-<sup>2</sup> Fatto salvo l’articolo 12 capoverso 2 della legge del 26 giugno 1998[^10] sull’archiviazione, gli archivi con un termine di protezione prorogato secondo il capoverso 1 possono essere consultati se il servizio di sicurezza estero interessato non formula riserve su una loro consultazione.
+<sup>2</sup> Fatto salvo l’articolo 12 capoverso 2 della legge del 26 giugno 1998[^13] sull’archiviazione, gli archivi con un termine di protezione prorogato secondo il capoverso 1 possono essere consultati se il servizio di sicurezza estero interessato non formula riserve su una loro consultazione.
 
 ###### Art. 58 Entrata in vigore
 
@@ -734,16 +721,16 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
     - 9.2.4 per la valutazione della situazione nei luoghi di migrazione,
   - 9.3
     fedpol:
-    - 9.3.1 per il disbrigo di compiti secondo la legge federale del 7 ottobre 1994[^11] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati,
+    - 9.3.1 per il disbrigo di compiti secondo la legge federale del 7 ottobre 1994[^14] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati,
     - 9.3.2 per l’esecuzione di accordi di cooperazione in materia di polizia bilaterali o internazionali,
     - 9.3.3 per il trattamento di richieste di assistenza giudiziaria in materia di polizia,
     - 9.3.4 per iscrizioni nel sistema di ricerca informatizzato di polizia (RIPOL),
-    - 9.3.5 per la protezione di persone ed edifici secondo l’ordinanza del 27 giugno 2001[^12] sui Servizi di sicurezza di competenza federale,
+    - 9.3.5 per la protezione di persone ed edifici secondo l’ordinanza del 27 giugno 2001[^15] sui Servizi di sicurezza di competenza federale,
     - 9.3.6 per la protezione delle rappresentanze svizzere all’estero,
     - 9.3.7 per l’attuazione di misure di protezione di oggetti, informazioni e valori in Svizzera e all’estero,
     - 9.3.8 Sezione Documenti d’identità nonché Ufficio centrale esplosivi e pirotecnica e Ufficio centrale armi: per l’adempimento dei loro compiti legali,
     - 9.3.9 per la pronuncia di misure di respingimento ed espulsioni,
-    - 9.3.10 per il sequestro di materiale di propaganda nonché per la cancellazione e il blocco di siti Internet secondo l’articolo 13*e* della legge federale del 21 marzo 1997[^13] sulle misure per la salvaguardia della sicurezza interna,
+    - 9.3.10 per il sequestro di materiale di propaganda nonché per la cancellazione e il blocco di siti Internet secondo l’articolo 13*e* della legge federale del 21 marzo 1997[^16] sulle misure per la salvaguardia della sicurezza interna,
     - 9.3.11 per la sicurezza delle persone ammesse a un programma di protezione dei testimoni e delle persone ad esse vicine,
     - 9.3.12 per la sicurezza di passeggeri di aeromobili svizzeri;
 - 10.
@@ -764,7 +751,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
   - 10.4
     Ufficio federale della protezione della popolazione:
     - 10.4.1 Divisione Politica di protezione della popolazione: in relazione con la protezione di infrastrutture critiche,
-    - 10.4.2 Centrale nazionale d’allarme: in vista dell’acquisizione, dell’analisi e della diffusione di informazioni secondo l’ordinanza dell’11 novembre 2020[^14] sulla protezione della popolazione,
+    - 10.4.2 Centrale nazionale d’allarme: in vista dell’acquisizione, dell’analisi e della diffusione di informazioni secondo l’ordinanza dell’11 novembre 2020[^17] sulla protezione della popolazione,
     - 10.4.3 Laboratorio di Spiez: in relazione a informazioni riguardanti la sicurezza NBC,
   - 10.5 servizio specializzato per i controlli di sicurezza relativi alle persone: per l’esecuzione di controlli di sicurezza relativi alle persone;
 - 11.
@@ -783,7 +770,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
   Dipartimento federale dell’economia, della formazione e della ricerca:
   - 12.1
     Segreteria di Stato dell’economia:
-    - 12.1.1 per l’esecuzione della legge del 13 dicembre 1996[^15] sul materiale bellico e della legge del 13 dicembre 1996[^16] sul controllo dei beni a duplice impiego,
+    - 12.1.1 per l’esecuzione della legge del 13 dicembre 1996[^18] sul materiale bellico e della legge del 13 dicembre 1996[^19] sul controllo dei beni a duplice impiego,
     - 12.1.2 per l’adozione di misure nel settore del diritto riguardante l’economia esterna,
     - 12.1.3 per la preparazione o l’esecuzione di un’indagine di polizia,
     - 12.1.4 per la valutazione della situazione economica e in materia di politica economica nelle aree di interesse per la Svizzera,
@@ -797,7 +784,7 @@ Il SIC può comunicare dati personali alle autorità e ai servizi svizzeri segue
     Ufficio federale dell’energia:
     - 13.2.1 per l’applicazione della legislazione sull’energia nucleare,
     - 13.2.2 per l’esercizio dei suoi diritti di partecipazione nel settore del diritto riguardante l’economia esterna,
-  - 13.3 Ispettorato federale della sicurezza nucleare: per l’esecuzione della legislazione sulla radioprotezione e dei compiti secondo l’articolo 2 capoverso 1 della legge federale del 22 giugno 2007[^17] sull’Ispettorato federale della sicurezza nucleare,
+  - 13.3 Ispettorato federale della sicurezza nucleare: per l’esecuzione della legislazione sulla radioprotezione e dei compiti secondo l’articolo 2 capoverso 1 della legge federale del 22 giugno 2007[^20] sull’Ispettorato federale della sicurezza nucleare,
   - 13.4 Ufficio federale dell’ambiente: in relazione all’esecuzione della legislazione sulla protezione dell’ambiente;
 - 14. autorità e servizi della Confederazione, dei Cantoni e dei Comuni: se necessario per la loro sicurezza o per sventare una minaccia incombente.
 
@@ -811,32 +798,35 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza LMSI del 1° dicembre 1999<sup>[^18]</sup> sulle prestazioni finanziarie;
-- 2. l’ordinanza del 4 dicembre 2009<sup>[^19]</sup> sul Servizio delle attività informative della Confederazione.
+- 1. l’ordinanza LMSI del 1° dicembre 1999<sup>[^21]</sup> sulle prestazioni finanziarie;
+- 2. l’ordinanza del 4 dicembre 2009<sup>[^22]</sup> sul Servizio delle attività informative della Confederazione.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^20]
+…[^23]
 
 [^1]: RS 121
 [^2]: RS 172.010
-[^3]: RS 510.10
-[^4]: RS 172.021
-[^5]: RS 173.32
-[^6]: RS 312.0
-[^7]: RS 351.1
-[^8]: RS 172.041.1
-[^9]: RS 172.045.103
-[^10]: RS 152.1
-[^11]: RS 360
-[^12]: RS 120.72
-[^13]: RS 120
-[^14]: RS 520.12
-[^15]: RS 514.51
-[^16]: RS 946.202
-[^17]: RS 732.2
-[^18]: [RU 2000 61, 2001 1369, 2006 5249, 2008 6305 all. n. 5, 2009 6937 all. 4 n. II 3]
-[^19]: [RU 2009 6937, 2010 3865, 2012 3767 5527 art. 15 n. 2 6731 all. n. 1, 2013 3041 n. I 2, 2014 3231 art. 46, 2016 2577 all. n. II 1, 2017 707]
-[^20]: Le mod. possono essere consultate alla RU 2017 4151.
+[^3]: Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
+[^4]: RS 510.10
+[^5]: RS 172.021
+[^6]: RS 173.32
+[^7]: RS 312.0
+[^8]: Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
+[^9]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 670).
+[^10]: RS 351.1
+[^11]: RS 172.041.1
+[^12]: RS 172.045.103
+[^13]: RS 152.1
+[^14]: RS 360
+[^15]: [RU 2001 1741; 2007 6657 all. n. 1; 2008 4295; 2014 2291; 2017 4151 all. 4 n. II 2. RU 2020 2929 art. 54]. Vedi ora l’O del 27 giu. 2001 sulla protezione di persone ed edifici di competenza federale (RS 120.72).
+[^16]: RS 120
+[^17]: RS 520.12
+[^18]: RS 514.51
+[^19]: RS 946.202
+[^20]: RS 732.2
+[^21]: [RU 2000 61, 2001 1369, 2006 5249, 2008 6305 all. n. 5, 2009 6937 all. 4 n. II 3]
+[^22]: [RU 2009 6937; 2010 3865; 2012 3767, 5527 art. 15 n. 2, 6731 all. n. 1; 2013 3041 n. I 2; 2014 3231 art. 46; 2016 2577 all. n. II 1; 2017 707]
+[^23]: Le mod. possono essere consultate alla RU 2017 4151.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Ordonnance du 16 août 2017 sur le service de renseignement (Ordonnance sur le renseignement, ORens)"
 short: "ORens"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-495-20210101-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-495-20211201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le Service de renseignement
 
 (Ordonnance sur le renseignement, ORens)
 
-du 16 août 2017 (Etat le 1<sup>er</sup> janvier 2021)
+du 16 août 2017 (Etat le 1<sup>er</sup> décembre 2021)
 
 Le Conseil fédéral suisse,
 
-vu les art. 8, al. 3, 11, al. 3, 19, al. 5, 39, al. 4, 43, al. 4, 72, al. 4, 80, al. 2, 82, al. 5 et 6, 84 et 85, al. 5, de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^1], <br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],
+vu les art. 8, al. 3, 11, al. 3, 19, al. 5, 39, al. 4, 43, al. 4, 46, al. 3, 72, al. 4, 80, al. 2, 82, al. 5 et 6, 84 et 85, al. 5 de la loi fédérale du 25 septembre 2015 <br>sur le renseignement[^1] (LRens),<br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement <br>et de l’administration[^2],[^3]
 
 arrête:
 
@@ -56,7 +56,7 @@ La collaboration porte en particulier sur les domaines suivants:
 
 ###### Art. 3 Collaboration du SRC avec le Service de renseignement de l’armée
 
-<sup>1</sup> Le SRC et le Service de renseignement de l’armée collaborent étroitement dans les domaines où se chevauchent les tâches à exécuter en vertu des art. 6, al. 1, LRens, et 99, al. 1, de la loi du 3 février 1995 sur l’armée(LAAM)[^3].
+<sup>1</sup> Le SRC et le Service de renseignement de l’armée collaborent étroitement dans les domaines où se chevauchent les tâches à exécuter en vertu des art. 6, al. 1, LRens, et 99, al. 1, de la loi du 3 février 1995 sur l’armée(LAAM)[^4].
 
 <sup>2</sup>
 
@@ -234,7 +234,7 @@ Le SRC documente pour les mesures de recherche soumises à autorisation:
 
 <sup>2</sup> La documentation doit prendre la forme écrite ou électronique et peut être consultée en tout temps.
 
-<sup>3</sup> La procédure d’autorisation est conforme à la loi fédérale du 20 décembre 1968 sur la procédure administrative<sup>[^4]</sup>. L’art. 38 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral<sup>[^5]</sup> s’applique à la récusation. La procédure n’entraîne pas de frais.
+<sup>3</sup> La procédure d’autorisation est conforme à la loi fédérale du 20 décembre 1968 sur la procédure administrative<sup>[^5]</sup>. L’art. 38 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral<sup>[^6]</sup> s’applique à la récusation. La procédure n’entraîne pas de frais.
 
 <sup>4</sup> La correspondance entre le SRC et le Tribunal administratif fédéral prend la forme électronique. Le dossier de procédure est tenu sous forme électronique. Les décisions relatives à la procédure et les décisions d’autorisation sont communiquées au SRC sous forme électronique.
 
@@ -244,7 +244,7 @@ Le SRC documente pour les mesures de recherche soumises à autorisation:
 
 ###### Art. 23 Protection de secrets professionnels
 
-Si une personne appartenant à l’un des groupes professionnels mentionnés aux art. 171 à 173 du code de procédure pénale<sup>[^6]</sup> est surveillée en vertu de l’art. 27 LRens, il convient de s’assurer que le SRC n’entre pas en possession d’informations liées à un secret professionnel et sans relation avec le motif de la surveillance. Le SRC signale dans la procédure d’autorisation au sens de l’art. 29 LRens que les informations doivent être triées conformément à l’art. 58, al. 3, LRens.
+Si une personne appartenant à l’un des groupes professionnels mentionnés aux art. 171 à 173 du code de procédure pénale<sup>[^7]</sup> est surveillée en vertu de l’art. 27 LRens, il convient de s’assurer que le SRC n’entre pas en possession d’informations liées à un secret professionnel et sans relation avec le motif de la surveillance. Le SRC signale dans la procédure d’autorisation au sens de l’art. 29 LRens que les informations doivent être triées conformément à l’art. 58, al. 3, LRens.
 
 ## Section 4 Infiltration dans des systèmes et réseaux informatiques à l’étranger
 
@@ -333,47 +333,34 @@ Les contacts du COE avec des services étrangers relevant du renseignement inter
 
 <sup>4</sup> La communication de données personnelles est interdite lorsqu’elle est contraire à des intérêts publics ou privés prépondérants.
 
-###### Art. 33 Communication de données personnelles par les autorités d’exécution cantonales
+###### Art. 33[^8] Communication ordinaire d’appréciations de la situation <br>et de données par les autorités d’exécution cantonales
 
 <sup>1</sup>
 
-Les autorités d’exécution cantonales peuvent en l’espèce, si cela s’impose pour évaluer des mesures visant au maintien de la sûreté ou pour écarter une menace importante, communiquer des appréciations de la situation et des données personnelles qu’elles ont obtenues du SRC dans le cadre d’une communication conformément à l’annexe 3, aux autorités suivantes:
+Les autorités d’exécution cantonales peuvent communiquer des appréciations de la situation et des données notamment aux destinataires suivants:
 
-- a. autorités d’exécution cantonales d’autres cantons;
-- b. autorités cantonales de poursuite pénale, dans le respect de l’art. 60, al. 2 à 4, LRens;
-- c. autorités cantonales d’exécution des peines et des mesures.
+- a. autres autorités cantonales en vue de l’exécution de la LRens;
+- b. autorités d’exécution cantonales d’autres cantons dans le cadre d’enquêtes préalables ou de groupes de travail intercantonaux auxquels elles participent;
+- c. ministères publics cantonaux et police dans le respect de l’art. 60, al. 2 à 4, LRens, à des fins de prévention des dangers et de poursuite pénale;
+- d. autorités cantonales d’exécution des peines et des mesures pour l’exécution de leurs tâches;
+- e.
+  dans le respect de la protection des sources et de la classification:
+  - 1. services auxquels est subordonnée l’autorité d’exécution pénale, ou
+  - 2. d’autres services dans des cas particuliers, en vue de l’exercice de leur tâche officielle, en particulier pour exercer leur fonction d’appréciation de la situation, de conduite ou de gouvernance.
 
-<sup>2</sup>
+<sup>2</sup> Si une autorité d’exécution cantonale a reçu des appréciations de la situation ou des données du SRC, ou qu’elle les a consultées dans le système INDEX SRC ou dans la PES, elle requiert le consentement du SRC avant toute communication. Le SRC peut donner son accord en l’espèce ou pour certaines catégories de données et de destinataires si la communication sert l’appréciation de mesures visant à préserver la sécurité ou qu’elle est nécessaire pour écarter une menace importante.
 
-Elles peuvent, en l’espèce, communiquer des données personnelles qu’elles ont obtenues sur la base du mandat général d’information en vue de l’exécution de la LRens, et aux conditions énoncées à l’al. 1, aux autorités suivantes:
+<sup>3</sup> Les autorités d’exécution cantonales ne peuvent communiquer aucune appréciation de la situation ou donnée lorsque des intérêts publics ou privés prépondérants s’y opposent.
 
-- a. autorités d’exécution cantonales d’autres cantons;
-- b. autorités cantonales de poursuite pénale, dans le respect de l’art. 60, al. 2 à 4, LRens;
-- c. autorités cantonales d’exécution des peines et des mesures.
+<sup>4</sup> Le SRC peut délivrer à l’autorité de surveillance cantonale une autorisation de consulter des appréciations de la situation ou des données traitées par le canton sur mandat de la Confédération, pour certaines catégories de données et de destinataires.
 
-<sup>3</sup>
+###### Art. 33a[^9] Communication urgente d’appréciations de la situation <br>et de données par les autorités d’exécution cantonales
 
-Elles peuvent, en l’espèce, communiquer des données personnelles qu’elles ont obtenues sur la base d’un mandat concret du SRC, avec son consentement préalable et aux conditions énoncées à l’al. 1, aux autorités suivantes:
+<sup>1</sup> En cas d’urgence, une autorité d’exécution cantonale peut communiquer des appréciations de la situation et des données à d’autres autorités ou à des tiers sans l’autorisation du SRC, pour autant qu’elle ne puisse pas l’obtenir à temps et que la communication soit nécessaire pour écarter une grave menace imminente pour la sûreté intérieure ou extérieure, ou pour des biens juridiques importants tels que l’intégrité corporelle ou la vie, ou pour des biens d’une valeur considérable.
 
-- a. autorités d’exécution cantonales d’autres cantons;
-- b. autorités cantonales de poursuite pénale, dans le respect de l’art. 60, al. 2 à 4, LRens;
-- c. autorités cantonales d’exécution des peines et des mesures.
+<sup>2</sup> Elle veille à la protection des sources.
 
-<sup>4</sup> Si l’autorité d’exécution cantonale ne peut obtenir le consentement préalable du SRC pour des raisons d’urgence dans les cas énumérés à l’al. 3, elle en informe le SRC immédiatement après la communication des données personnelles.
-
-<sup>5</sup> Les autorités d’exécution cantonales peuvent communiquer au sein de leur corps de police des données personnelles qu’elles traitent dans le cadre de l’application de la LRens et dans le respect de la protection des sources, afin de contrer une menace grave et imminente pour la sûreté intérieure de la Suisse qui ne peut être évitée par d’autres moyens. Elles en informent le SRC immédiatement.
-
-<sup>6</sup> Elles peuvent, en l’espèce, communiquer à l’autorité d’exécution d’un autre canton des données personnelles nécessaires à ses enquêtes préalables.
-
-<sup>7</sup> Elles peuvent communiquer des données personnelles à des services supérieurs à des fins d’exercice de la surveillance.
-
-<sup>8</sup> Elles peuvent, en l’espèce, communiquer des données personnelles à une autre autorité d’exécution cantonale dans le cadre de groupes de travail intercantonaux qu’elles ont mis sur pied.
-
-<sup>9</sup> Dans le cadre de groupes de collaboration particuliers entre la Confédération et les cantons, le SRC peut autoriser une autorité d’exécution cantonale à communiquer des données personnelles, en l’espèce, à une autre autorité fédérale en vertu des al. 2 et 3.
-
-<sup>10</sup> Les autorités d’exécution cantonales peuvent communiquer à d’autres services cantonaux ou fédéraux des données qui ne permettent pas d’identifier des personnes en particulier.
-
-<sup>11</sup> Elles informent le SRC de la communication de données personnelles à des services tiers.
+<sup>3</sup> Elle informe le SRC sans délai de la communication et son motif.
 
 ###### Art. 34 Communication d’informations aux autorités de poursuite pénale
 
@@ -385,7 +372,7 @@ Des informations peuvent être communiquées aux autorités de poursuite pénale
 
 <sup>2</sup> Le SRC peut également échanger directement des données personnelles avec des autorités étrangères par le biais de systèmes internationaux d’informations automatisés en vertu de l’art. 12, al. 1, let. e, LRens.
 
-<sup>3</sup> Dans le trafic avec des autorités de poursuite pénale étrangères, il observe les dispositions de la loi du 20 mars 1981 sur l’entraide pénale internationale<sup>[^7]</sup>.
+<sup>3</sup> Dans le trafic avec des autorités de poursuite pénale étrangères, il observe les dispositions de la loi du 20 mars 1981 sur l’entraide pénale internationale<sup>[^10]</sup>.
 
 <sup>4</sup> Lorsqu’il communique des données personnelles, il informe le destinataire quant à la fiabilité et l’actualité des données transmises.
 
@@ -488,7 +475,7 @@ Les prestations au sens de l’art. 69 LRens ainsi que les conditions régissant
 
 ###### Art. 43 Émoluments
 
-<sup>1</sup> Dans la mesure où la présente ordonnance ne comporte aucune réglementation particulière en la matière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments<sup>[^8]</sup> et de l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS<sup>[^9]</sup> s’appliquent.
+<sup>1</sup> Dans la mesure où la présente ordonnance ne comporte aucune réglementation particulière en la matière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments<sup>[^11]</sup> et de l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS<sup>[^12]</sup> s’appliquent.
 
 <sup>2</sup>
 
@@ -629,7 +616,7 @@ L’abrogation et la modification d’autres actes sont réglées à l’annexe 
 
 <sup>1</sup> Le délai de protection de 50 ans des archives du SRC ou de l’une des organisations qui l’ont précédé est prolongé de 30 ans pour les dossiers déjà classés aux Archives fédérales suisses au moment de l’entrée en vigueur de la présente ordonnance.
 
-<sup>2</sup> Les archives dont le délai de protection est prolongé au sens de l’al. 1 peuvent être consultées sous réserve de l’art. 12, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^10], si le service de sûreté étranger concerné par les archives en question n’émet aucune réserve quant à la consultation.
+<sup>2</sup> Les archives dont le délai de protection est prolongé au sens de l’al. 1 peuvent être consultées sous réserve de l’art. 12, al. 2, de la loi fédérale du 26 juin 1998 sur l’archivage[^13], si le service de sûreté étranger concerné par les archives en question n’émet aucune réserve quant à la consultation.
 
 ###### Art. 58 Entrée en vigueur
 
@@ -734,16 +721,16 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
     - 9.2.4 pour l’appréciation de la situation dans les lieux de migration,
   - 9.3
     fedpol:
-    - 9.3.1 pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^11] et les centres de coopération policière et douanière communs avec d’autres États,
+    - 9.3.1 pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^14] et les centres de coopération policière et douanière communs avec d’autres États,
     - 9.3.2 pour l’exécution des accords bilatéraux ou internationaux en matière de coopération policière,
     - 9.3.3 pour le traitement de demandes d’entraide policière,
     - 9.3.4 pour la saisie dans le système système de recherches informatisées de police (RIPOL),
-    - 9.3.5 pour la protection des personnes et des bâtiments au sens de l’ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale[^12],
+    - 9.3.5 pour la protection des personnes et des bâtiments au sens de l’ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale[^15],
     - 9.3.6 pour la protection de représentations suisses à l’étranger,
     - 9.3.7 pour l’exécution de mesures de protection des objets, des informations et des valeurs en Suisse et à l’étranger,
     - 9.3.8 section Documents d’identité, office central pour les explosifs et la pyrotechnie ainsi qu’office central des armes: pour accomplir les tâches dévolues par la loi;section Offices centraux: pour accomplir les tâches dévolues par la loi,
     - 9.3.9 pour ordonner des mesures d’éloignement et d’expulsion,
-    - 9.3.10 pour la saisie de matériel de propagande ainsi que suppression et blocage de sites Internet conformément à l’art. 13*e* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^13],
+    - 9.3.10 pour la saisie de matériel de propagande ainsi que suppression et blocage de sites Internet conformément à l’art. 13*e* de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^16],
     - 9.3.11 pour la sécurité de personnes faisant l’objet d’un programme de protection des témoins et de leurs proches,
     - 9.3.12 pour la sécurité des passagers voyageant à bord d’aéronefs suisses;
 - 10.
@@ -764,7 +751,7 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
   - 10.4
     Office fédéral de la protection de la population:
     - 10.4.1 division de la politique en matière protection de la population, en corrélation avec la protection des infrastructures critiques,
-    - 10.4.2 Centrale nationale d’alarme: en vue de rechercher, d’analyser et de communiquer des informations conformément à l’ordonnance du 11 novembre 2020 sur la protection de la population[^14],
+    - 10.4.2 Centrale nationale d’alarme: en vue de rechercher, d’analyser et de communiquer des informations conformément à l’ordonnance du 11 novembre 2020 sur la protection de la population[^17],
     - 10.4.3 laboratoire de Spiez: en corrélation avec des informations, des renseignements et des rapports relatifs à la sécurité NBC,
   - 10.5 service spécialisé chargé des contrôles de sécurité relatifs aux personnes: pour l’exécution des contrôles;
 - 11.
@@ -783,7 +770,7 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
   Département fédéral de l’économie, de la formation et de la recherche:
   - 12.1
     Secrétariat d’État à l’économie:
-    - 12.1.1 pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^15] et de la loi du 13 décembre 1996 sur le contrôle des biens[^16],
+    - 12.1.1 pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^18] et de la loi du 13 décembre 1996 sur le contrôle des biens[^19],
     - 12.1.2 pour la prise de mesures dans le domaine du droit du commerce extérieur,
     - 12.1.3 pour la préparation ou l’exécution de procédures d’enquête de police judiciaire,
     - 12.1.4 pour l’appréciation de la situation économique et de politique d’économie dans les zones d’intérêts du territoire national,
@@ -797,7 +784,7 @@ Le SRC peut communiquer des données personnelles aux autorités et services sui
     Office fédéral de l’énergie:
     - 13.2.1 dans le cadre de l’exécution de la législation sur l’énergie nucléaire,
     - 13.2.2 dans le cadre de ses droits de participation relevant du droit du commerce extérieur,
-  - 13.3 Inspection fédérale de la sécurité nucléaire: dans le cadre de l’exécution de la législation sur la radioprotection et de ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire[^17],
+  - 13.3 Inspection fédérale de la sécurité nucléaire: dans le cadre de l’exécution de la législation sur la radioprotection et de ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire[^20],
   - 13.4 Office fédéral de l’agriculture: en corrélation avec l’exécution de la législation sur la protection de l’environnement.
 - 14. Autorités et services de la Confédération, des cantons et des communes, lorsqu’il y a une nécessité pour leur sécurité ou pour contrer une menace imminente.
 
@@ -811,32 +798,35 @@ I
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance LMSI du 1<sup>er</sup> décembre 1999 sur les prestations financières[^18];
-- 2. ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^19].
+- 1. ordonnance LMSI du 1<sup>er</sup> décembre 1999 sur les prestations financières[^21];
+- 2. ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération[^22].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^20]
+…[^23]
 
 [^1]: RS 121
 [^2]: RS 172.010
-[^3]: RS 510.10
-[^4]: RS 172.021
-[^5]: RS 173.32
-[^6]: RS 312.0
-[^7]: RS 351.1
-[^8]: RS 172.041.1
-[^9]: RS 172.045.103
-[^10]: RS 152.1
-[^11]: RS 360
-[^12]: RS 120.72
-[^13]: RS 120
-[^14]: RS 520.12
-[^15]: RS 514.51
-[^16]: RS 946.202
-[^17]: RS 732.2
-[^18]: [RO 2000 61, 2001 1369, 2006 5249, 2008 6305 annexe ch. 5, 2009 6937 annexe 4 ch. II 3]
-[^19]: [RO 2009 6937, 2010 3865, 2012 3767 5527 art. 15 ch. 2 6731 annexe ch. 1, 2013 3041 ch. I 2, 2014 3231 art. 46, 2016 2577 annexe ch. II 1, 2017 707]
-[^20]: Les mod. peuvent être consultées au RO 2017 4151.
+[^3]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
+[^4]: RS 510.10
+[^5]: RS 172.021
+[^6]: RS 173.32
+[^7]: RS 312.0
+[^8]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
+[^9]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 670).
+[^10]: RS 351.1
+[^11]: RS 172.041.1
+[^12]: RS 172.045.103
+[^13]: RS 152.1
+[^14]: RS 360
+[^15]: [RO 2001 1741; 2007 6657 annexe ch. 1; 2008 4295; 2014 2291; 2017 4151 annexe 4 ch. II 2. RO 2020 2929 art. 54]. Voir actuellement l’O du 24 juin 2020 sur la protection des personnes et des bâtiments relevant de la compétence fédérale (RS 120.72).
+[^16]: RS 120
+[^17]: RS 520.12
+[^18]: RS 514.51
+[^19]: RS 946.202
+[^20]: RS 732.2
+[^21]: [RO 2000 61, 2001 1369, 2006 5249, 2008 6305 annexe ch. 5, 2009 6937 annexe 4 ch. II 3]
+[^22]: [RO 2009 6937, 2010 3865, 2012 3767 5527 art. 15 ch. 2 6731 annexe ch. 1, 2013 3041 ch. I 2, 2014 3231 art. 46, 2016 2577 annexe ch. II 1, 2017 707]
+[^23]: Les mod. peuvent être consultées au RO 2017 4151.
