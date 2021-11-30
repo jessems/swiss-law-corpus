@@ -4,8 +4,8 @@ sr: "974.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/323"
 title: "Lescha federala dals 30 da settember 2016 davart la collavuraziun cun ils stadis da l'Europa da l'Ost"
 lang: "rm"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20170601/rm/xml/fedlex-data-admin-ch-eli-cc-2017-323-20170601-rm-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20211201/rm/xml/fedlex-data-admin-ch-eli-cc-2017-323-20211201-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart la collavuraziun cun ils stadis da l’Europa da l’Ost
 
-dals 30 da settember 2016 (versiun dal 1. da zercladur 2017)
+dals 30 da settember 2016 (versiun dal 1. da december 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -117,48 +117,11 @@ Il Cussegl federal fixescha ils puncts centrals ed ils champs d’activitad prio
 
 Il Cussegl federal procura per la coerenza e per la coordinaziun da la politica da l’Europa da l’Ost entaifer l’administraziun.
 
-###### Art. 15 Administraziun dal persunal local
-
-<sup>1</sup>
-
-Il patrun elavura – sin palpiri ed en il sistem d’infurmaziun BV PLUS da l’Uffizi federal da persunal – las datas dal persunal dal Departament federal d’affars exteriurs (DFAE) betg transferibel ed emploià a l’exteriur sin basa d’in contract da dretg privat ed activ en il sectur da la collavuraziun cun ils stadis da l’Europa da l’Ost (persunal local), ch’el dovra per ademplir sias incumbensas sco patrun, en spezial per:
-
-- a. eruir il basegn da persunal necessari;
-- b. garantir il dumber da persunal necessari cun recrutar collavuraturs;
-- c. administrar il rendaquint dals salaris, endrizzar actas dal persunal e far las annunzias a las assicuranzas socialas;
-- d. promover e mantegnair a lunga vista ils collavuraturs;
-- e. mantegnair e meglierar la qualificaziun dals collavuraturs;
-- f. garantir la planisaziun, la regulaziun e la controlla cun agid d’analisas da las datas, da cumparegliaziuns, da rapports e da planisaziuns da mesiras.
-
-<sup>2</sup>
-
-Il patrun po elavurar las suandantas datas da ses persunal, inclusiv datas persunalas spezialmain sensiblas e profils da persunalitad, ch’èn necessarias per ademplir sias incumbensas tenor l’alinea 1:
-
-- a. indicaziuns davart la persuna;
-- b. indicaziuns davart la situaziun da la sanadad areguard la capacitad da lavurar;
-- c. indicaziuns davart la sanadad en connex cun las restituziuns da l’assicuranza da malsauns;
-- d. indicaziuns davart la prestaziun e davart il potenzial sco er davart il svilup persunal e professiunal;
-- e. datas necessarias en il rom da la cooperaziun per l’execuziun dal dretg d’assicuranza sociala;
-- f. actas da proceduras e decisiuns d’autoritads en connex cun la lavur.
-
-<sup>3</sup> Il patrun è responsabel per la protecziun e per la segirezza da las datas.
-
-<sup>4</sup> El dastga dar vinavant datas a terzas persunas mo, sch’igl exista ina basa legala correspundenta u sche la persuna pertutgada ha dà ses consentiment en scrit.
-
-<sup>5</sup> Las datas tenor l’alinea 2 literas b e c pon vegnir surdadas al cussegliader d’assicuranza dal DFAE, sch’ellas èn indispensablas per el per sclerir in tschert cas.
-
-<sup>6</sup>
-
-Il patrun decretescha disposiziuns executivas davart:
-
-- a. l’elavuraziun da las datas, en spezial l’acquisiziun, la conservaziun, l’archivaziun e la destrucziun;
-- b. las autorisaziuns d’elavurar las datas;
-- c. las categorias da datas tenor l’alinea 2;
-- d. la protecziun e la segirezza da las datas.
+###### Art. 15[^3]
 
 ###### Art. 16 Cumissiun consultativa
 
-La Cumissiun consultativa per la cooperaziun internaziunala tenor l’artitgel 14 da la Lescha federala dals 19 da mars 1976[^3] davart la cooperaziun da svilup e l’agid umanitar sin plaun internaziunal cusseglia il Cussegl federal en spezial areguard las finamiras e las prioritads da la collavuraziun.
+La Cumissiun consultativa per la cooperaziun internaziunala tenor l’artitgel 14 da la Lescha federala dals 19 da mars 1976[^4] davart la cooperaziun da svilup e l’agid umanitar sin plaun internaziunal cusseglia il Cussegl federal en spezial areguard las finamiras e las prioritads da la collavuraziun.
 
 ###### Art. 17 Evaluaziuns e rapports
 
@@ -180,7 +143,7 @@ La Cumissiun consultativa per la cooperaziun internaziunala tenor l’artitgel 1
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^4]
+...[^5]
 
 ###### Art. 20 Referendum, entrada en vigur e durada da la validitad
 
@@ -192,10 +155,11 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 
 <sup>4</sup> Las midadas tenor l’artitgel 19 cifra 2 valan illimitadamain.
 
-Data da l’entrada en vigur: 1. da zercladur 2017[^5]
+Data da l’entrada en vigur: 1. da zercladur 2017[^6]
 
 [^1]: SR 101
 [^2]: BBl 2016 2333
-[^3]: SR 974.0
-[^4]: Las midadas pon vegnir consultadas en la AS 2017 3219.
-[^5]: COCF dals 17 da matg 2017.
+[^3]: Abolì tras la cifra II 4 da l’agiunta da la LF dals 18 da dec. 2020 davart l’elavuraziun da datas persunalas tras il DFAE, cun effect dapi il 1. da dec. 2021 (AS 2021 650; BBl 2020 1349).
+[^4]: SR 974.0
+[^5]: Las midadas pon vegnir consultadas en la AS 2017 3219.
+[^6]: COCF dals 17 da matg 2017.
