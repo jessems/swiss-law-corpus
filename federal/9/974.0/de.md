@@ -4,8 +4,8 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20170601/de/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20170601-de-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20211201/de/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20211201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz <br>über die internationale <br>Entwicklungszusammenarbeit <br>und humanitäre Hilfe
 
-vom 19. März 1976 (Stand am 1. Juni 2017)
+vom 19. März 1976 (Stand am 1. Dezember 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -124,23 +124,7 @@ Der Bundesrat kann mit Kantonen, Gemeinden und öffentlichen Institutionen bei V
 
 Der Bundesrat sorgt für die verwaltungsinterne Koordination der internationalen Entwicklungszusammenarbeit und humanitären Hilfe. Er setzt ein interdepartementales Komitee ein.
 
-###### Art. 13a[^7] Datenbearbeitung
-
-<sup>1</sup>
-
-Die zuständige Verwaltungseinheit kann von natürlichen oder juristischen Personen, die mit der Durchführung von Massnahmen nach diesem Gesetz betraut oder davon betroffen sind, namentlich folgende Daten bearbeiten:
-
-- a. Name, Vorname und Geburtsdatum;
-- b. Heimatort, Staatsangehörigkeit und Passnummer;
-- c. Religion;
-- d. Zivilstand;
-- e. Versichertennummer der AHV;
-- f. Angaben zur beruflichen und militärischen Laufbahn;
-- g. Persönlichkeitsprofile;
-- h. politische und gewerkschaftliche Tätigkeiten;
-- i. Angaben zur Gesundheit.
-
-<sup>2</sup> Daten über die Gesundheit dürfen dem ärztlichen Dienst des Bundes oder der Schweizerischen Unfallversicherungsanstalt (Suva) übermittelt werden, sofern diese Stellen sie zur Erfüllung ihrer gesetzlichen Aufgabe benötigen.
+###### Art. 13a[^7]
 
 ###### Art. 14 Beratendes Organ
 
@@ -172,7 +156,7 @@ Datum des Inkrafttretens: 1. Juli 1977[^10]
 [^4]: BBl 1975 I 487
 [^5]: [BS 1 3; AS 1977 807 2228]. Es handelt sich um Abs. 4 in der Fassung vom 22. Jan. 1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141 der BV vom 18. April 1999 (SR 101).
 [^6]: Eingefügt durch Art. 21 Ziff. 3 des BG vom 24. März 2006 über die Zusammenarbeit mit den Staaten Osteuropas (AS 2007 2387; BBl 2004 1953). Fassung gemäss Art. 19 Ziff. 2 des BG vom 30. Sept. 2016 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2017 (AS 2017 3219; BBl 2016 2333).
-[^7]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von Personendaten im EDA (AS 2000 1915; BBl 1995 9005). Fassung gemäss Art. 19 Ziff. 2 des BG vom 30. Sept. 2016 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2017 (AS 2017 3219; BBl 2016 2333).
+[^7]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von Personendaten im EDA (AS 2000 1915; BBl 1995 9005). Aufgehoben durch Anhang Ziff. II 3 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, mit Wirkung seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
 [^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
 [^9]: [AS 1963 371]
 [^10]: BRB vom 29. Juni 1977
