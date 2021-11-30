@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/450"
 title: "Loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l'étranger (LPSP)"
 short: "LPSP"
 lang: "fr"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20150901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-450-20150901-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-450-20211201-fr-xml-10.xml"
 format: "akn"
 ---
 
 935.41
 
-Loi fédérale<br>sur les prestations de sécurité privées fournies à l’étranger*
+Loi fédérale<br>sur les prestations de sécurité privées fournies à l’étranger[^1]*
 
 (LPSP)
 
-du 27 septembre 2013 (Etat le 1<sup>er</sup> septembre 2015)
+du 27 septembre 2013 (État le 1<sup>er</sup> décembre 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 54, al. 1, 95, al. 1, et 173, al. 2, de la Constitution[^1],<br>vu le message du Conseil fédéral du 23 janvier 2013[^2],
+vu les art. 54, al. 1, 95, al. 1, et 173, al. 2, de la Constitution[^2],<br>vu le message du Conseil fédéral du 23 janvier 2013[^3],
 
 arrête:
 
@@ -56,7 +56,7 @@ La présente loi s’applique aux personnes morales et aux sociétés de personn
 
 <sup>1</sup>
 
-La présente loi ne s’applique pas aux entreprises qui fournissent depuis la Suisse, sur le territoire qui entre dans le champ d’application de l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes[^3] ou de la convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^4], un des types de prestations de sécurité privées suivants:
+La présente loi ne s’applique pas aux entreprises qui fournissent depuis la Suisse, sur le territoire qui entre dans le champ d’application de l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^4] ou de la convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^5], un des types de prestations de sécurité privées suivants:
 
 - a. protection de personnes;
 - b. garde et surveillance de biens et d’immeubles;
@@ -90,7 +90,7 @@ On entend par:
   - 1. le recrutement ou la formation de personnel pour des prestations de sécurité privées à l’étranger,
   - 2. la mise à disposition directe ou indirecte de personnel en faveur d’une entreprise qui offre des prestations de sécurité privées à l’étranger;
 - c. *participation directe à des hostilités:*
-- une participation directe à des hostilités à l’étranger qui se déroulent dans le cadre d’un conflit armé au sens des Conventions de Genève[^5] et des protocoles additionnels I et II[^6].
+- une participation directe à des hostilités à l’étranger qui se déroulent dans le cadre d’un conflit armé au sens des Conventions de Genève[^6] et des protocoles additionnels I et II[^7].
 
 ###### Art. 5 Contrôle d’une entreprise
 
@@ -114,11 +114,11 @@ Lorsqu’une entreprise est une société de personnes, celle-ci est réputée c
 
 <sup>1</sup> Si une entreprise sous-traite une prestation de sécurité privée ou une prestation en rapport avec une prestation de sécurité, elle doit s’assurer que le sous-traitant exerce son activité dans les limites qu’elle-même serait tenue de respecter.
 
-<sup>2</sup> La responsabilité de l’entreprise pour le dommage causé par le sous-traitant est régie par le code des obligations[^7].
+<sup>2</sup> La responsabilité de l’entreprise pour le dommage causé par le sous-traitant est régie par le code des obligations[^8].
 
-###### Art. 7 Adhésion au Code de conduite international des entreprises<br>de sécurité privées
+###### Art. 7 Adhésion au Code de conduite international des entreprises de sécurité privées
 
-<sup>1</sup> Les entreprises visées à l’art. 2, al. 1, 3 et 4, sont tenues d’adhérer au Code de conduite international des entreprises de sécurité privées (code de conduite) dans sa teneur du 9 novembre 2010[^8].
+<sup>1</sup> Les entreprises visées à l’art. 2, al. 1, 3 et 4, sont tenues d’adhérer au Code de conduite international des entreprises de sécurité privées (code de conduite) dans sa teneur du 9 novembre 2010[^9].
 
 <sup>2</sup> Le département auquel l’autorité compétente est subordonnée peut décider qu’une modification du code de conduite est applicable aux faits régis par la présente loi pour autant que cette modification ne lui contrevienne pas.
 
@@ -157,7 +157,7 @@ Toute entreprise qui envisage d’exercer une des activités visées à l’art.
 - b. indications sur le mandant et le destinataire de la prestation qui sont nécessaires à l’appréciation de la situation;
 - c. indications sur le personnel affecté à l’exécution de l’activité envisagée et sa formation;
 - d. vue d’ensemble des domaines d’activités de l’entreprise;
-- e. attestation de l’adhésion au code de conduite[^9];
+- e. attestation de l’adhésion au code de conduite[^10];
 - f. identité de toutes les personnes responsables de l’entreprise.
 
 <sup>2</sup> L’obligation d’une entreprise visée à l’art. 2, al. 1, let. d, de déclarer son activité porte aussi bien sur son activité de contrôle que sur l’activité de l’entreprise contrôlée.
@@ -184,9 +184,12 @@ L’autorité compétente ouvre une procédure d’examen dans les cas suivants:
 - b. les circonstances relatives à une activité déclarée se sont notablement modifiées depuis sa communication au sens de l’art. 12;
 - c. elle a connaissance d’une activité qui n’a pas été déclarée;
 - d. elle a connaissance d’une violation du droit suisse ou du droit international.
-- [tab] <sup>2</sup> Si l’autorité compétente apprend qu’une activité n’a pas été déclarée, elle informe l’entreprise de l’ouverture d’une procédure d’examen et l’invite à prendre position dans un délai de dix jours. L’art. 11, al. 1, est applicable par analogie.
-- [tab] <sup>3</sup> L’autorité compétente consulte les autorités concernées.
-- [tab] <sup>4</sup>Elle communique à l’entreprise l’issue de la procédure d’examen dans un délai de 30 jours. Ce délai peut être prolongé si nécessaire.
+
+<sup>2</sup> Si l’autorité compétente apprend qu’une activité n’a pas été déclarée, elle informe l’entreprise de l’ouverture d’une procédure d’examen et l’invite à prendre position dans un délai de dix jours. L’art. 11, al. 1, est applicable par analogie.
+
+<sup>3</sup> L’autorité compétente consulte les autorités concernées.
+
+<sup>4</sup> Elle communique à l’entreprise l’issue de la procédure d’examen dans un délai de 30 jours. Ce délai peut être prolongé si nécessaire.
 
 ###### Art. 14 Interdiction par l’autorité compétente
 
@@ -207,13 +210,13 @@ L’autorité compétente interdit tout ou partie d’une activité si l’entre
 
 - a. a commis par le passé de graves violations des droits de l’homme et n’a pas pris de mesures suffisantes pour garantir que de telles violations ne se reproduisent pas;
 - b. engage du personnel qui n’a pas reçu une formation adéquate au regard de l’activité envisagée;
-- c. ne respecte pas le code de conduite[^10].
+- c. ne respecte pas le code de conduite[^11].
 
 <sup>3</sup> L’autorité compétente interdit à une entreprise de sous-traiter une prestation de sécurité privée ou une prestation en rapport avec une prestation de sécurité lorsque le sous-traitant ne respecte pas les conditions visées à l’art. 6, al. 1.
 
 ###### Art. 15 Autorisation à titre exceptionnel
 
-<sup>1</sup> Le Conseil fédéral peut exceptionnellement autoriser une activité qui ne tombe pas sous le coup des art. 8 ou 9 mais qui devrait être interdite en vertu de l’art. 14, lorsque l’intérêt supérieur de l’Etat prévaut manifestement.
+<sup>1</sup> Le Conseil fédéral peut exceptionnellement autoriser une activité qui ne tombe pas sous le coup des art. 8 ou 9 mais qui devrait être interdite en vertu de l’art. 14, lorsque l’intérêt supérieur de l’État prévaut manifestement.
 
 <sup>2</sup> L’autorité compétente soumet ces cas au Conseil fédéral.
 
@@ -221,11 +224,11 @@ L’autorité compétente interdit tout ou partie d’une activité si l’entre
 
 ###### Art. 16 Coordination
 
-<sup>1</sup> Lorsqu’un état de fait entre dans le champ d’application de la présente loi et dans celui de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^11], de la loi du 13 décembre 1996 sur le contrôle des biens[^12] ou de la loi du 22 mars 2002 sur les embargos[^13], les autorités concernées déterminent l’autorité chargée de coordonner les procédures.
+<sup>1</sup> Lorsqu’un état de fait entre dans le champ d’application de la présente loi et dans celui de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^12], de la loi du 13 décembre 1996 sur le contrôle des biens[^13] ou de la loi du 22 mars 2002 sur les embargos[^14], les autorités concernées déterminent l’autorité chargée de coordonner les procédures.
 
 <sup>2</sup> L’autorité chargée de la coordination veille à ce que les procédures se déroulent de manière aussi simple que possible et prend les mesures nécessaires afin que tous les résultats soient communiqués à l’entreprise dans les délais légaux.
 
-###### Art. 17 Emoluments
+###### Art. 17 Émoluments
 
 <sup>1</sup>
 
@@ -235,7 +238,7 @@ Le Conseil fédéral règle, conformément au principe de la couverture des coû
 - b. les interdictions prononcées en vertu de l’art. 14;
 - c. les contrôles effectués selon l’art. 19.
 
-<sup>2</sup> L’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^14] est applicable pour le surplus.
+<sup>2</sup> L’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^15] est applicable pour le surplus.
 
 # Section 4 Contrôle
 
@@ -255,9 +258,7 @@ Si l’entreprise cherche à influencer l’autorité compétente ou si elle ne 
 
 <sup>2</sup> Pour ses contrôles, l’autorité compétente peut faire appel à d’autres autorités fédérales ainsi qu’aux organes de police cantonaux et communaux.
 
-###### Art. 20 Traitement de données personnelles
-
-L’autorité compétente est habilitée à traiter, pour l’accomplissement de ses tâches légales, des données sensibles relatives à des poursuites et à des sanctions pénales ou administratives, ainsi que d’autres données personnelles.
+###### Art. 20[^16]
 
 # Section 5 Sanctions
 
@@ -267,7 +268,7 @@ L’autorité compétente est habilitée à traiter, pour l’accomplissement de
 
 <sup>2</sup> Quiconque exerce une activité en violation de l’art. 9 est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>3</sup> L’auteur est punissable en vertu du code pénal[^15] ou du code pénal militaire du 13 juin 1927[^16] s’il commet une infraction plus grave en vertu de ces codes.
+<sup>3</sup> L’auteur est punissable en vertu du code pénal[^17] ou du code pénal militaire du 13 juin 1927[^18] s’il commet une infraction plus grave en vertu de ces codes.
 
 ###### Art. 22 Infractions à une interdiction d’une autorité
 
@@ -301,7 +302,7 @@ Est puni d’une amende de 100 000 francs au plus quiconque:
 
 ###### Art. 25 Infractions dans les entreprises
 
-<sup>1</sup> L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^17] s’applique aux infractions commises dans les entreprises.
+<sup>1</sup> L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^19] s’applique aux infractions commises dans les entreprises.
 
 <sup>2</sup>
 
@@ -312,7 +313,7 @@ Il est possible de renoncer à poursuivre les personnes punissables et de condam
 
 ###### Art. 26 Dissolution et liquidation
 
-<sup>1</sup> L’autorité compétente peut ordonner, conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^18], la dissolution et la liquidation d’une personne morale, d’une société en nom collectif ou d’une société en commandite qui exerce une activité en violation d’une interdiction légale ou d’une interdiction de l’autorité compétente.
+<sup>1</sup> L’autorité compétente peut ordonner, conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^20], la dissolution et la liquidation d’une personne morale, d’une société en nom collectif ou d’une société en commandite qui exerce une activité en violation d’une interdiction légale ou d’une interdiction de l’autorité compétente.
 
 <sup>2</sup> Lorsque l’entreprise est une société individuelle, l’autorité compétente peut ordonner la liquidation de sa fortune commerciale et, le cas échéant, sa radiation du registre du commerce.
 
@@ -335,13 +336,13 @@ Il est possible de renoncer à poursuivre les personnes punissables et de condam
 L’autorité compétente communique aux autorités suivantes les informations et les données personnelles nécessaires à l’accomplissement de leurs tâches légales:
 
 - a. autorités fédérales et cantonales chargées d’exécuter la présente loi;
-- b. autorités chargées d’exécuter la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^19], la loi du 13 décembre 1996 sur le contrôle des biens[^20] et la loi du 22 mars 2002 sur les embargos[^21];
+- b. autorités chargées d’exécuter la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^21], la loi du 13 décembre 1996 sur le contrôle des biens[^22] et la loi du 22 mars 2002 sur les embargos[^23];
 - c. autorités pénales lorsqu’il s’agit de poursuivre des crimes ou des délits;
 - d. autorités fédérales et cantonales compétentes en matière de sécurité intérieure;
 - e. autorités fédérales compétentes en matière d’affaires étrangères et de sécurité extérieure;
 - f. autorités cantonales compétentes en matière d’autorisation et de contrôle des prestations de sécurité privées.
 
-###### Art. 29 Assistance administrative entre autorités suisses et <br>autorités étrangères
+###### Art. 29 Assistance administrative entre autorités suisses et autorités étrangères
 
 <sup>1</sup>
 
@@ -352,12 +353,12 @@ L’autorité compétente peut requérir des autorités étrangères la communic
 
 <sup>2</sup>
 
-Si l’Etat étranger accorde la réciprocité, l’autorité compétente peut lui communiquer les données mentionnées à l’al. 1 pour autant que l’autorité étrangère donne les garanties suivantes:
+Si l’État étranger accorde la réciprocité, l’autorité compétente peut lui communiquer les données mentionnées à l’al. 1 pour autant que l’autorité étrangère donne les garanties suivantes:
 
 - a. les données ne seront traitées qu’à des fins conformes à la présente loi;
 - b. les données ne seront utilisées dans une procédure pénale que conformément aux dispositions relatives à l’entraide judiciaire internationale.
 
-# Section 7 Engagement d’entreprises de sécurité par des autorités fédérales<br>pour des tâches en matière de protection exercées à l’étranger
+# Section 7 Engagement d’entreprises de sécurité par des autorités fédérales pour des tâches en matière de protection exercées à l’étranger
 
 ###### Art. 30 Tâches en matière de protection
 
@@ -378,7 +379,7 @@ Avant d’engager une entreprise, l’autorité contractante s’assure que cett
 
 - a. elle offre les garanties nécessaires en matière de recrutement, de formation et de surveillance du personnel;
 - b.
-  sa réputation et une conduite irréprochable des affaires sont attestées par son adhésion au code de conduite[^22] et le respect de celui-ci ainsi que notamment par:
+  sa réputation et une conduite irréprochable des affaires sont attestées par son adhésion au code de conduite[^24] et le respect de celui-ci ainsi que notamment par:
   - 1. une expérience sur le terrain,
   - 2. des références, ou
   - 3. une affiliation à une association professionnelle;
@@ -417,7 +418,7 @@ La formation porte en particulier sur les points suivants:
 
 L’autorité contractante s’assure que le personnel est identifiable dans l’exercice de sa fonction.
 
-###### Art. 34 Equipement du personnel
+###### Art. 34 Équipement du personnel
 
 <sup>1</sup> Le personnel n’est en principe pas armé.
 
@@ -429,7 +430,7 @@ L’autorité contractante s’assure que le personnel est identifiable dans l�
 
 ###### Art. 35 Usage de la contrainte et de mesures policières
 
-<sup>1</sup> Lorsque la tâche en matière de protection ne peut être exécutée autrement, le Conseil fédéral peut exceptionnellement autoriser l’usage de la contrainte et de mesures policières au sens de la loi du 20 mars 2008 sur l’usage de la contrainte[^23], même en dehors d’une situation de légitime défense ou d’état de nécessité.
+<sup>1</sup> Lorsque la tâche en matière de protection ne peut être exécutée autrement, le Conseil fédéral peut exceptionnellement autoriser l’usage de la contrainte et de mesures policières au sens de la loi du 20 mars 2008 sur l’usage de la contrainte[^25], même en dehors d’une situation de légitime défense ou d’état de nécessité.
 
 <sup>2</sup> Le Conseil fédéral s’assure que le personnel a reçu la formation nécessaire.
 
@@ -456,7 +457,7 @@ Il est interdit de sous-traiter des tâches en matière de protection, sauf acco
 Le Conseil fédéral édicte les dispositions d’exécution; il règle notamment:
 
 - a. les modalités de la procédure de déclaration (art. 10);
-- b. le catalogue des données sensibles et les catégories des données personnelles traitées en vertu des art. 20 et 28 ainsi que leur durée de conservation;
+- b.[^26] le catalogue des données sensibles et les catégories des données personnelles traitées en vertu de l’art. 28 ainsi que leur durée de conservation;
 - c. les clauses contractuelles applicables à l’engagement d’une entreprise par une autorité fédérale.
 
 <sup>2</sup> Le Conseil fédéral détermine l’autorité compétente.
@@ -475,29 +476,32 @@ Le Conseil fédéral édicte les dispositions d’exécution; il règle notammen
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2015[^24]
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2015[^27]
 
-[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS 101
-[^2]: FF 2013 1573
-[^3]: RS 0.142.112.681
-[^4]: RS 0.632.31
-[^5]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
-[^6]: RS 0.518.521; 0.518.522
-[^7]: RS 220
-[^8]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc‑psp.org
-[^9]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc‑psp.org
-[^10]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc‑psp.org
-[^11]: RS 514.51
-[^12]: RS 946.202
-[^13]: RS 946.231
-[^14]: RS 172.010
-[^15]: RS 311.0
-[^16]: RS 321.0
-[^17]: RS 313.0
-[^18]: RS 281.1
-[^19]: RS 514.51
-[^20]: RS 946.202
-[^21]: RS 946.231
-[^22]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc‑psp.org
-[^23]: RS 364
-[^24]: ACF du 24 juin 2015
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2013 1573
+[^4]: RS 0.142.112.681
+[^5]: RS 0.632.31
+[^6]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
+[^7]: RS 0.518.521; 0.518.522
+[^8]: RS 220
+[^9]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc-psp.org .
+[^10]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc-psp.org .
+[^11]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc-psp.org .
+[^12]: RS 514.51
+[^13]: RS 946.202
+[^14]: RS 946.231
+[^15]: RS 172.010
+[^16]: Abrogé par l’annexe ch. II 2 de la LF du 18 déc. 2020 sur le traitement des données par le DFAE, avec effet au 1er déc. 2021 (RO 2021 650; FF 2020 1279).
+[^17]: RS 311.0
+[^18]: RS 321.0
+[^19]: RS 313.0
+[^20]: RS 281.1
+[^21]: RS 514.51
+[^22]: RS 946.202
+[^23]: RS 946.231
+[^24]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc-psp.org .
+[^25]: RS 364
+[^26]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 18 déc. 2020 sur le traitement des données par le DFAE, en vigueur depuis le 1er déc. 2021 (RO 2021 650; FF 2020 1279).
+[^27]: ACF du 24 juin 2015

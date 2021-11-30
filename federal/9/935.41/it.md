@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/450"
 title: "Legge federale del 27 settembre 2013 sulle prestazioni di sicurezza private fornite all'estero (LPSP)"
 short: "LPSP"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20150901/it/xml/fedlex-data-admin-ch-eli-cc-2015-450-20150901-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2015-450-20211201-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle prestazioni di sicurezza private fornite all’estero
 
 (LPSP)
 
-del 27 settembre 2013 (Stato 1° settembre 2015)
+del 27 settembre 2013 (Stato 1° dicembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -116,7 +116,7 @@ Se è una società di persone, un’impresa è considerata controllata se un’a
 
 <sup>2</sup> La responsabilità dell’impresa per il danno causato dal subappaltatore è retta dal Codice delle obbligazioni[^7].
 
-###### Art. 7 Adesione al Codice di condotta internazionale per i servizi privati<br>di sicurezza
+###### Art. 7 Adesione al Codice di condotta internazionale per i servizi privati di sicurezza
 
 <sup>1</sup> Le imprese di cui all’articolo 2 capoversi 1, 3 e 4 sono tenute ad aderire al Codice di condotta internazionale per i servizi privati di sicurezza (Codice di condotta) nel tenore del 9 novembre 2010[^8].
 
@@ -258,9 +258,7 @@ Se l’impresa tenta di influenzare l’autorità competente o non ottempera all
 
 <sup>2</sup> Per i controlli, l’autorità competente può far capo ad altre autorità federali e a organi di polizia cantonali e comunali.
 
-###### Art. 20 Trattamento di dati personali
-
-Per l’adempimento dei suoi compiti legali l’autorità competente è autorizzata a trattare dati personali degni di particolare protezione relativi a sanzioni o perseguimenti amministrativi o penali, nonché altri dati personali.
+###### Art. 20[^15]
 
 # Sezione 5: Sanzioni
 
@@ -270,7 +268,7 @@ Per l’adempimento dei suoi compiti legali l’autorità competente è autorizz
 
 <sup>2</sup> Chi esercita un’attività in violazione dell’articolo 9 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>3</sup> L’autore resta punibile in virtù del Codice penale[^15] o del Codice penale militare del 13 giugno 1927[^16] se commette un reato più grave secondo questi codici.
+<sup>3</sup> L’autore resta punibile in virtù del Codice penale[^16] o del Codice penale militare del 13 giugno 1927[^17] se commette un reato più grave secondo questi codici.
 
 ###### Art. 22 Infrazioni a un divieto dell’autorità
 
@@ -304,7 +302,7 @@ Chi viola un divieto pronunciato in virtù dell’articolo 14 è punito con una 
 
 ###### Art. 25 Infrazioni commesse nell’azienda
 
-<sup>1</sup> L’articolo 6 della legge federale del 22 marzo 1974[^17] sul diritto penale amministrativo (DPA) si applica alle infrazioni commesse nell’azienda.
+<sup>1</sup> L’articolo 6 della legge federale del 22 marzo 1974[^18] sul diritto penale amministrativo (DPA) si applica alle infrazioni commesse nell’azienda.
 
 <sup>2</sup>
 
@@ -315,7 +313,7 @@ Chi viola un divieto pronunciato in virtù dell’articolo 14 è punito con una 
 
 ###### Art. 26 Scioglimento e liquidazione
 
-<sup>1</sup> Se una persona giuridica, una società in nome collettivo o una società in accomandita esercita un’attività in violazione di un divieto legale o di un divieto dell’autorità, l’autorità competente può ordinarne lo scioglimento o la liquidazione conformemente alla legge federale dell’11 aprile 1889[^18] sulla esecuzione e sul fallimento.
+<sup>1</sup> Se una persona giuridica, una società in nome collettivo o una società in accomandita esercita un’attività in violazione di un divieto legale o di un divieto dell’autorità, l’autorità competente può ordinarne lo scioglimento o la liquidazione conformemente alla legge federale dell’11 aprile 1889[^19] sulla esecuzione e sul fallimento.
 
 <sup>2</sup> Nel caso di un’impresa individuale, l’autorità competente può ordinare la liquidazione della sostanza commerciale e, se del caso, la cancellazione dell’iscrizione dal registro di commercio.
 
@@ -338,7 +336,7 @@ Chi viola un divieto pronunciato in virtù dell’articolo 14 è punito con una 
 L’autorità competente comunica le informazioni e i dati personali necessari all’adempimento dei loro compiti legali alle autorità seguenti:
 
 - a. autorità federali e cantonali incaricate dell’esecuzione della presente legge;
-- b. autorità cui compete l’esecuzione della legge federale del 13 dicembre 1996[^19] sul materiale bellico, della legge del 13 dicembre 1996[^20] sul controllo dei beni a duplice impiego e della legge del 22 marzo 2002[^21] sugli embarghi;
+- b. autorità cui compete l’esecuzione della legge federale del 13 dicembre 1996[^20] sul materiale bellico, della legge del 13 dicembre 1996[^21] sul controllo dei beni a duplice impiego e della legge del 22 marzo 2002[^22] sugli embarghi;
 - c. autorità penali, nel caso di perseguimento di crimini o delitti;
 - d. autorità federali e cantonali cui compete la salvaguardia della sicurezza interna;
 - e. autorità federali cui competono gli affari esteri e la salvaguardia della sicurezza esterna;
@@ -360,7 +358,7 @@ Se lo Stato estero accorda la reciprocità, l’autorità competente può comuni
 - a. saranno trattati esclusivamente per scopi conformi alla presente legge; e
 - b. saranno utilizzati in un procedimento penale unicamente in conformità con le disposizioni sull’assistenza giudiziaria internazionale.
 
-# Sezione 7: Impiego da parte di autorità federali di imprese di sicurezza<br>per compiti di protezione all’estero
+# Sezione 7: Impiego da parte di autorità federali di imprese di sicurezza per compiti di protezione all’estero
 
 ###### Art. 30 Compiti di protezione
 
@@ -381,7 +379,7 @@ Prima di impiegare un’impresa, l’autorità committente deve assicurarsi che 
 
 - a. offra le garanzie necessarie per quanto concerne il reclutamento, la formazione e il controllo del suo personale;
 - b.
-  abbia una buona reputazione e una pratica d’affari impeccabile, comprovate dall’adesione al Codice di condotta[^22] e dal rispetto delle sue disposizioni, nonché in particolare:
+  abbia una buona reputazione e una pratica d’affari impeccabile, comprovate dall’adesione al Codice di condotta[^23] e dal rispetto delle sue disposizioni, nonché in particolare:
   - 1. dalle esperienze maturate sul campo,
   - 2. dalle referenze, o
   - 3. dall’affiliazione a un’associazione professionale;
@@ -432,7 +430,7 @@ L’autorità committente si assicura che il personale sia identificabile nell�
 
 ###### Art. 35 Coercizione di polizia e misure di polizia
 
-<sup>1</sup> Se il compito di protezione non può essere eseguito altrimenti, il Consiglio federale può autorizzare l’impiego della coercizione e di misure di polizia ai sensi della legge del 20 marzo 2008[^23] sulla coercizione anche al di fuori di una situazione di legittima difesa o stato di necessità.
+<sup>1</sup> Se il compito di protezione non può essere eseguito altrimenti, il Consiglio federale può autorizzare l’impiego della coercizione e di misure di polizia ai sensi della legge del 20 marzo 2008[^24] sulla coercizione anche al di fuori di una situazione di legittima difesa o stato di necessità.
 
 <sup>2</sup> Il Consiglio federale si assicura che il personale abbia ricevuto la formazione necessaria.
 
@@ -459,7 +457,7 @@ L’autorità committente si assicura che il personale sia identificabile nell�
 Il Consiglio federale emana le disposizioni di esecuzione; disciplina segnatamente:
 
 - a. le modalità della procedura di notificazione (art. 10);
-- b. il catalogo dei dati personali degni di particolare protezione, nonché le categorie di dati personali trattati secondo gli articoli 20 e 28 e la loro durata di conservazione;
+- b.[^25] il catalogo dei dati personali degni di particolare protezione, nonché le categorie di dati personali trattati secondo l’articolo 28 e la loro durata di conservazione;
 - c. le disposizioni contrattuali necessarie per l’impiego di un’impresa da parte di un’autorità federale.
 
 <sup>2</sup> Il Consiglio federale determina l’autorità competente.
@@ -478,7 +476,7 @@ Il Consiglio federale emana le disposizioni di esecuzione; disciplina segnatamen
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 2015[^24]
+Data dell’entrata in vigore: 1° settembre 2015[^26]
 
 [^1]: RS 101
 [^2]: FF 2013 1505
@@ -487,20 +485,22 @@ Data dell’entrata in vigore: 1° settembre 2015[^24]
 [^5]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
 [^6]: RS 0.518.521; 0.518.522
 [^7]: RS 220
-[^8]: Questo documento può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org
-[^9]: Questo documento può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org
-[^10]: Questo documento può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org
+[^8]: Questo doc. può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org.
+[^9]: Questo doc. può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org.
+[^10]: Questo doc. può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org.
 [^11]: RS 514.51
 [^12]: RS 946.202
 [^13]: RS 946.231
 [^14]: RS 172.010
-[^15]: RS 311.0
-[^16]: RS 321.0
-[^17]: RS 313.0
-[^18]: RS 281.1
-[^19]: RS 514.51
-[^20]: RS 946.202
-[^21]: RS 946.231
-[^22]: Questo documento può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org
-[^23]: RS 364
-[^24]: DCF 24 giu. 2015.
+[^15]: Abrogato dall’all. n. II 2 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, con effetto dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
+[^16]: RS 311.0
+[^17]: RS 321.0
+[^18]: RS 313.0
+[^19]: RS 281.1
+[^20]: RS 514.51
+[^21]: RS 946.202
+[^22]: RS 946.231
+[^23]: Questo doc. può essere consultato all’indirizzo Internet seguente: www.icoc-psp.org.
+[^24]: RS 364
+[^25]: Nuovo testo giusta l’all. n. II 2 della LF del 18 dic. 2020 sul trattamento dei dati personali da parte del DFAE, in vigore dal 1° dic. 2021 (RU 2021 650; FF 2020 1179).
+[^26]: DCF del 24 giu. 2015.
