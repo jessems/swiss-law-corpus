@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Ordonnance du 29 août 2012 sur la poste (OPO)"
 short: "OPO"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-586-20210101-fr-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-586-20211201-fr-xml-10.xml"
 format: "akn"
 ---
 
 783.01
 
-Ordonnance<br>sur la poste
+Ordonnance <br>sur la poste
 
 (OPO)
 
-du 29 août 2012 (Etat le 1<sup>er</sup> janvier 2021)
+du 29 août 2012 (État le 1<sup>er</sup> décembre 2021)
 
 Le Conseil fédéral suisse,
 
-vu les art. 4, al. 2, 6, al. 5, 7, al. 5, 9, al. 2, 10, 12, al. 1, 13, al. 2, 14, al. 3, 6 et 8, <br>15, 16, al. 5 et 6, 17, al. 1, 18, al. 3, 19, al. 4, 30, al. 3, 31, al. 3, 32, al. 2 et 4, 34 et 36 de la loi du 17 décembre 2010 sur la poste (LPO)[^1],
+vu les art. 4, al. 2, 6, al. 5, 7, al. 5, 9, al. 2, 10, 12, al. 1, 13, al. 2, 14, al. 3, 6 et 8, 15, 16, al. 5 et 6, 17, al. 1, 18, al. 3, 19, al. 4, 30, al. 3, 31, al. 3, 32, al. 2 et 4, 34 et 36 de la loi du 17 décembre 2010 sur la poste (LPO)[^1],
 
 arrête:
 
@@ -35,9 +35,9 @@ Au sens de la présente ordonnance, on entend par:
 - c. *la Poste:* La Poste Suisse au sens de l’art. 1 de la loi fédérale du 17 décembre 2010 sur l’organisation de la Poste (LOP)[^2];
 - d. *PostFinance:* PostFinance SA au sens de l’art. 14, al. 1, LOP;
 - e. *société du groupe Poste:* PostFinance et les entreprises contrôlées directement ou indirectement par la Poste, notamment les sociétés de capitaux;
-- f. *installation de cases postales:*installation d’un prestataire destinée à la distribution d’envois postaux, accessible uniquement à son exploitant et aux titulaires des cases postales;
+- f. *installation de cases postales:* installation d’un prestataire destinée à la distribution d’envois postaux, accessible uniquement à son exploitant et aux titulaires des cases postales;
 - g. *coûts incrémentaux:* coûts marginaux d’une prestation et coûts fixes spécifiques à la prestation;
-- h. *coûts de fourniture isolée*(stand-alone costs)*:* coûts d’une prestation pour autant qu’elle soit seule à être proposée.
+- h. *coûts de fourniture isolée* (stand-alone costs)*:* coûts d’une prestation pour autant qu’elle soit seule à être proposée.
 
 ###### Art. 2 Exécution de l’obligation de fournir le service universel
 
@@ -96,7 +96,7 @@ Le prestataire de services postaux fournit à la PostCom, sur papier et sous for
 
 Si un prestataire annoncé conformément à l’art. 3, al. 1, réalise en son nom propre un chiffre d’affaires annuel inférieur à 500 000 francs durant deux années consécutives, il informe la PostCom de cette modification dans les deux mois suivant la clôture des comptes. Les dispositions des art. 8 à 10 s’appliquent au prestataire à compter de la date où il a annoncé la modification.
 
-## Section 2 Obligation d’annonce des prestataires réalisant un <br>chiffre d’affaires annuel inférieur à 500 000 francs <br>(obligation d’annonce simplifiée)
+## Section 2 Obligation d’annonce des prestataires réalisant un chiffre d’affaires annuel inférieur à 500 000 francs (obligation d’annonce simplifiée)
 
 ###### Art. 8 Obligation d’annonce simplifiée
 
@@ -146,7 +146,7 @@ Le prestataire informe ses clients de la possibilité de saisir l’organe de co
 
 Le prestataire informe ses clients de l’utilisation des données d’adresses et des possibilités de former opposition.
 
-###### Art. 14 Identification des envois postaux, des véhicules<br>et du personnel de distribution du prestataire
+###### Art. 14 Identification des envois postaux, des véhicules et du personnel de distribution du prestataire
 
 Les envois postaux, les véhicules et le personnel de distribution doivent être munis d’un signe distinctif permettant à des tiers de les attribuer au prestataire responsable.
 
@@ -251,7 +251,7 @@ Les séquences de données comprennent:
 
 <sup>3</sup> Ils transmettent les séquences de données dans un format standard largement répandu.
 
-###### Art. 25 Coûts en cas de décision relative à la conclusion<br>d’un accord d’échange
+###### Art. 25 Coûts en cas de décision relative à la conclusion d’un accord d’échange
 
 <sup>1</sup>
 
@@ -380,7 +380,7 @@ Elle n’est pas tenue de distribuer les envois postaux à domicile conformémen
 
 Elle n’est pas tenue de respecter les délais de distribution:
 
-- a. si les journaux lui ont été livrés plus tard que convenu avec l’éditeur; le nombre d’exemplaires remis en retard doit être justifié, ou
+- a.[^21] si les journaux lui ont été livrés plus tard que convenu avec l’éditeur, ou
 - b. si des événements pour lesquels ni la Poste, ni les éditeurs ne sont responsables empêchent la distribution.
 
 <sup>3</sup> Elle est tenue de respecter à 95 % le délai de livraison fixé à l’al. 1. Ce pourcentage doit être respecté chaque année à l’échelle de la Suisse.
@@ -410,36 +410,36 @@ La Poste est tenue de respecter les délais d’acheminement des envois postaux 
 
 <sup>3</sup> La Poste fixe les heures d’ouverture en fonction des besoins d’utilisation locaux spécifiques de la population et de l’économie.
 
-<sup>4</sup> Le réseau d’offices de poste et d’agences postales doit être conçu de telle sorte que 90 % de la population résidante permanente d’un canton puisse accéder à un office de poste ou à une agence postale, à pied ou par les transports publics, en 20 minutes. Si la Poste propose un service à domicile, l’accessibilité doit être assurée en 30 minutes pour les ménages concernés.[^21]
+<sup>4</sup> Le réseau d’offices de poste et d’agences postales doit être conçu de telle sorte que 90 % de la population résidante permanente d’un canton puisse accéder à un office de poste ou à une agence postale, à pied ou par les transports publics, en 20 minutes. Si la Poste propose un service à domicile, l’accessibilité doit être assurée en 30 minutes pour les ménages concernés.[^22]
 
 <sup>5</sup> Par service à domicile, on entend la réception d’envois postaux au sens de l’art. 29, al. 1, let. a, et 2, let. a, chez l’expéditeur.
 
-<sup>5bis</sup> Au moins un point d’accès desservi doit être garanti dans les régions urbaines et les agglomérations définies selon la statistique fédérale. Si le seuil de 15 000 habitants ou emplois est dépassé, un autre point d’accès desservi doit être exploité.[^22]
+<sup>5bis</sup> Au moins un point d’accès desservi doit être garanti dans les régions urbaines et les agglomérations définies selon la statistique fédérale. Si le seuil de 15 000 habitants ou emplois est dépassé, un autre point d’accès desservi doit être exploité.[^23]
 
 <sup>6</sup> La méthode de mesure de l’accessibilité doit être reconnue scientifiquement et certifiée par un organe indépendant. Elle doit tenir compte de l’état de la technique.
 
 <sup>7</sup> La PostCom approuve la méthode et les instruments de mesure.
 
-<sup>8</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^23]
+<sup>8</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^24]
 
-<sup>9</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^24]
+<sup>9</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^25]
 
-###### Art. 34 Procédure en cas de fermeture ou de transfert d’un office<br>de poste ou d’une agence postale
+###### Art. 34 Procédure en cas de fermeture ou de transfert d’un office de poste ou d’une agence postale
 
-<sup>1</sup> La Poste consulte les autorités des communes concernées au moins six mois avant de fermer ou de transférer un office de poste ou une agence postale. Elle s’efforce de parvenir à un accord avec celles-ci.[^25]
+<sup>1</sup> La Poste consulte les autorités des communes concernées au moins six mois avant de fermer ou de transférer un office de poste ou une agence postale. Elle s’efforce de parvenir à un accord avec celles-ci.[^26]
 
 <sup>2</sup> La Poste informe le service cantonal compétent du début des entretiens et de leur résultat.
 
 <sup>3</sup> Si aucun accord n’est trouvé, les autorités des communes concernées peuvent saisir la PostCom dans les 30 jours suivant la communication de la décision de la Poste.
 
-<sup>4</sup> La PostCom organise une procédure de conciliation entre la Poste et les autorités des communes concernées. Elle peut inviter les services concernés à une séance de négociation et donner aux cantons concernés la possibilité de se prononcer.[^26]
+<sup>4</sup> La PostCom organise une procédure de conciliation entre la Poste et les autorités des communes concernées. Elle peut inviter les services concernés à une séance de négociation et donner aux cantons concernés la possibilité de se prononcer.[^27]
 
 <sup>5</sup>
 
 Après avoir été saisie, la PostCom émet une recommandation à l’attention de la Poste dans un délai de six mois. Ce faisant, elle examine:
 
 - a. si la Poste a respecté les critères fixés à l’al. 1;
-- b.[^27] si les prescriptions des art. 33 et 44 relatives à l’accessibilité sont respectées;
+- b.[^28] si les prescriptions des art. 33 et 44 relatives à l’accessibilité sont respectées;
 - c. si la décision de la Poste tient compte des spécificités régionales.
 
 <sup>6</sup> La procédure est gratuite.
@@ -460,7 +460,7 @@ La Poste peut exclure du transport les envois postaux visés à l’art. 29 s’
 
 <sup>2</sup> Elle désigne dans ses conditions générales les envois postaux exclus du transport.
 
-## Section 2 Aide à la presse régionale et locale ainsi qu’à la presse associative<br>et à la presse des fondations
+## Section 2 Aide à la presse régionale et locale ainsi qu’à la presse associative et à la presse des fondations
 
 ###### Art. 36 Journaux et périodiques ayant droit à un rabais sur la distribution
 
@@ -513,13 +513,13 @@ Afin de maintenir une presse associative et une presse des fondations diversifi�
 
 <sup>2</sup> Si l’OFCOM accepte la demande, le requérant a droit au rabais à compter du premier jour du mois suivant le dépôt de la demande.
 
-<sup>3</sup> L’ayant droit remet chaque année une déclaration à l’OFCOM.
+<sup>3</sup> L’ayant droit remet périodiquement une déclaration à l’OFCOM. Si, en dépit de tout rappel, il omet de remettre sa déclaration ou si celle-ci est lacunaire, l’octroi du rabais peut être suspendu.[^29]
 
-<sup>4</sup> L’OFCOM effectue un contrôle par sondage de ces informations. Si, en dépit de tout rappel, l’ayant droit omet de remettre sa déclaration ou si celle-ci est lacunaire, l’octroi du rabais peut être suspendu.
+<sup>4</sup> L’OFCOM peut contrôler le droit au rabais en tout temps par sondage.[^30]
 
 <sup>5</sup> L’ayant droit qui ne remplit plus les conditions d’octroi du rabais sur la distribution en avise l’OFCOM par écrit dans les 30 jours. Le droit au rabais prend fin le dernier jour du mois durant lequel les conditions n’ont plus été remplies.
 
-<sup>6</sup> Les dispositions de la loi du 5 octobre 1990 sur les subventions[^28] sont applicables au demeurant.
+<sup>6</sup> Les dispositions de la loi du 5 octobre 1990 sur les subventions[^31] sont applicables au demeurant.
 
 ## Section 3 Timbres-poste spéciaux avec ou sans supplément sur le prix de vente
 
@@ -539,7 +539,7 @@ Les organisations culturelles, sociales ou d’aide à la jeunesse d’intérêt
 
 <sup>3</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) est responsable de l’approbation des contrats.
 
-###### Art. 41 Emission de timbres-poste spéciaux avec supplément<br>pour des événements particuliers
+###### Art. 41 Emission de timbres-poste spéciaux avec supplément pour des événements particuliers
 
 La Poste peut émettre des timbres-poste spéciaux avec supplément pour des événements particuliers, notamment des expositions philatéliques nationales ou internationales.
 
@@ -571,23 +571,23 @@ Le service universel comprend, pour les personnes physiques ou morales ayant leu
 - d. le versement en espèces sur le propre compte pour le trafic des paiements;
 - e. le retrait d’espèces du propre compte pour le trafic des paiements, à condition que le montant soit disponible au point de retrait.
 
-<sup>1bis</sup> Il ne comprend pas le trafic des paiements transfrontalier avec des virements en francs suisses ou dans une monnaie étrangère.[^29]
+<sup>1bis</sup> Il ne comprend pas le trafic des paiements transfrontalier avec des virements en francs suisses ou dans une monnaie étrangère.[^32]
 
 <sup>2</sup> Sur demande, PostFinance fournit un justificatif imprimé ou électronique pour les services mentionnés à l’al. 1, let. b à e.
 
 ###### Art. 44 Accès aux services de paiement
 
-<sup>1</sup> L’accès aux services de paiement est approprié lorsque 90 % de la population résidante permanente d’un canton peut accéder en 20 minutes, à pied ou par les transports publics, aux services mentionnés à l’art. 43, al. 1, let. c à e.[^30]
+<sup>1</sup> L’accès aux services de paiement est approprié lorsque 90 % de la population résidante permanente d’un canton peut accéder en 20 minutes, à pied ou par les transports publics, aux services mentionnés à l’art. 43, al. 1, let. c à e.[^33]
 
-<sup>1bis</sup> Dans les régions ne disposant que d’une agence postale, la Poste est tenue de proposer le service de paiement en espèces au domicile du client, ou d’une autre manière appropriée.[^31]
+<sup>1bis</sup> Dans les régions ne disposant que d’une agence postale, la Poste est tenue de proposer le service de paiement en espèces au domicile du client, ou d’une autre manière appropriée.[^34]
 
 <sup>2</sup> La méthode de mesure de l’accès doit être reconnue scientifiquement et certifiée par un organe indépendant. Elle doit tenir compte de l’état de la technique.
 
 <sup>3</sup> L’OFCOM approuve la méthode et les instruments de mesure.
 
-<sup>4</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^32]
+<sup>4</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^35]
 
-<sup>5</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^33]
+<sup>5</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^36]
 
 ###### Art. 45 Exceptions
 
@@ -595,12 +595,12 @@ Le service universel comprend, pour les personnes physiques ou morales ayant leu
 
 PostFinance peut refuser à ses clients l’utilisation des services de paiement mentionnés à l’art. 43:
 
-- a.[^34] si la fourniture de ces services est en contradiction avec des dispositions nationales ou internationales des législations sur les marchés financiers, sur le blanchiment d’argent ou sur les embargos, ou si le respect de la présente législation entraîne des charges disproportionnellement élevées pour la Poste, ou
+- a.[^37] si la fourniture de ces services est en contradiction avec des dispositions nationales ou internationales des législations sur les marchés financiers, sur le blanchiment d’argent ou sur les embargos, ou si le respect de la présente législation entraîne des charges disproportionnellement élevées pour la Poste, ou
 - b. s’il y a un risque d’atteintes graves au droit et à la réputation.
 
 <sup>2</sup> Elle désigne dans ses conditions générales les cas justifiant le refus de l’utilisation des services.
 
-# Chapitre 5 Financement des services postaux et des services de paiement<br>relevant du service universel
+# Chapitre 5 Financement des services postaux et des services de paiement relevant du service universel
 
 ###### Art. 46 Principe
 
@@ -676,17 +676,17 @@ Elle définit une éventuelle compensation des coûts nets de telle sorte que le
 
 <sup>3</sup> Les recettes correspondent au produit d’exploitation apparaissant dans la comptabilité financière, déduction faite du produit étranger à l’exploitation et compte tenu d’une éventuelle compensation des coûts nets.
 
-<sup>4</sup> Les coûts correspondent aux charges d’exploitation apparaissant dans la comptabilité financière, déduction faite des charges étrangères à l’exploitation et compte tenu des coûts d’amortissement et des coûts du capital calculés ainsi que d’une éventuelle compensation des coûts nets. Les coûts du capital sont déterminés à l’aide de la méthode de calcul du coût moyen pondéré du capital (méthode WACC[^35]) sur la base de la structure du capital d’entreprises similaires et d’intérêts conformes au risque.
+<sup>4</sup> Les coûts correspondent aux charges d’exploitation apparaissant dans la comptabilité financière, déduction faite des charges étrangères à l’exploitation et compte tenu des coûts d’amortissement et des coûts du capital calculés ainsi que d’une éventuelle compensation des coûts nets. Les coûts du capital sont déterminés à l’aide de la méthode de calcul du coût moyen pondéré du capital (méthode WACC[^38]) sur la base de la structure du capital d’entreprises similaires et d’intérêts conformes au risque.
 
 <sup>5</sup> Le calcul des coûts nets au sens des art. 49 et 50 se base sur les coûts et les recettes de la comptabilité d’entreprise mentionnée aux al. 2 à 4 avant compensation des coûts nets selon l’art. 51. Les coûts et recettes après compensation des coûts nets sont déterminants pour le respect de l’interdiction des subventions croisées au sens de l’art. 48.
 
 # Chapitre 6 Surveillance
 
-## Section 1 Surveillance des services postaux et des services de paiement<br>relevant du service universel
+## Section 1 Surveillance des services postaux et des services de paiement relevant du service universel
 
 ###### Art. 53 Contrôle des exigences de qualité posées aux services postaux
 
-<sup>1</sup> La Poste charge un organe spécialisé indépendant de mesurer chaque année l’exigence visée à l’art. 31*a*, les délais d’acheminement visés à l’art. 32 et l’accessibilité visée à l’art. 33.[^36]
+<sup>1</sup> La Poste charge un organe spécialisé indépendant de mesurer chaque année l’exigence visée à l’art. 31*a*, les délais d’acheminement visés à l’art. 32 et l’accessibilité visée à l’art. 33.[^39]
 
 <sup>2</sup> Elle présente un rapport à la PostCom le 31 mars de chaque année au plus tard.
 
@@ -720,7 +720,7 @@ Elle définit une éventuelle compensation des coûts nets de telle sorte que le
 
 ###### Art. 57 Contrôle indépendant
 
-La Poste charge une entreprise de révision soumise à la surveillance de l’Etat selon l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision[^37] de contrôler pour le compte de la PostCom:
+La Poste charge une entreprise de révision soumise à la surveillance de l’Etat selon l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision[^40] de contrôler pour le compte de la PostCom:
 
 - a le calcul des coûts nets selon les art. 49 et 50 et le respect des prescriptions relatives à la compensation des coûts nets selon l’art. 51;
 - b. le respect des prescriptions comptables selon l’art. 52;
@@ -759,11 +759,11 @@ Le 31 mars de chaque année au plus tard, la Poste fournit à la PostCom un rapp
 - a. les zones desservies par un service à domicile;
 - b. l’évolution des services postaux relevant du service universel;
 - c. les envois postaux perdus et les réclamations concernant les services postaux relevant du service universel;
-- d.[^38] le nombre total de maisons visées aux art. 31, al. 2 et 2<sup>bis</sup>, et 83*a* qui ne bénéficient pas de la distribution à domicile.
+- d.[^41] le nombre total de maisons visées aux art. 31, al. 2 et 2<sup>bis</sup>, et 83*a* qui ne bénéficient pas de la distribution à domicile.
 
-<sup>2</sup> Le 31 mars de chaque année au plus tard, la Poste fournit à la PostCom un rapport sur le respect des prescriptions relatives à la distribution des quotidiens en abonnement formulées à l’art. 31*a*. Lors de l’approbation de la méthode de mesure visée à l’art. 31*a*, al. 5, la PostCom détermine les informations qui doivent figurer dans le rapport. La Poste doit présenter le rapport pour la première fois pour l’année 2021.[^39]
+<sup>2</sup> Le 31 mars de chaque année au plus tard, la Poste fournit à la PostCom un rapport sur le respect des prescriptions relatives à la distribution des quotidiens en abonnement formulées à l’art. 31*a*. Lors de l’approbation de la méthode de mesure visée à l’art. 31*a*, al. 5, la PostCom détermine les informations qui doivent figurer dans le rapport. La Poste doit présenter le rapport pour la première fois pour l’année 2022.[^42]
 
-###### Art. 61 Analyse des conditions de travail usuelles dans la branche<br>et définition d’exigences minimales
+###### Art. 61 Analyse des conditions de travail usuelles dans la branche et définition d’exigences minimales
 
 <sup>1</sup>
 
@@ -809,7 +809,7 @@ Le 31 mars de chaque année au plus tard, la Poste fournit à l’OFCOM un rappo
 
 ###### Art. 65 Nomination
 
-<sup>1</sup> La PostCom nomme l’organe de conciliation pour une durée déterminée. Elle peut le faire en lançant un appel d’offres public. Celui-ci n’est pas soumis aux art. 32 à 39 de l’ordonnance du 11 décembre 1995 sur les marchés publics[^40].
+<sup>1</sup> La PostCom nomme l’organe de conciliation pour une durée déterminée. Elle peut le faire en lançant un appel d’offres public. Celui-ci n’est pas soumis aux art. 32 à 39 de l’ordonnance du 11 décembre 1995 sur les marchés publics[^43].
 
 <sup>2</sup> Elle approuve la nomination des personnes physiques responsables de l’organe de conciliation.
 
@@ -865,7 +865,7 @@ Une requête en conciliation est recevable uniquement:
 
 <sup>1</sup> L’organe de conciliation peut traiter les données personnelles concernant les parties à un litige si cela est nécessaire à l’accomplissement de sa tâche. Il conserve ces données au maximum pendant cinq ans après la fin de la procédure de conciliation.
 
-<sup>2</sup> Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont tenues au secret de fonction au sens de l’art. 320 du code pénal[^41]. La PostCom est habilitée à délier la personne concernée du secret de fonction pour autant que le règlement du litige le requière.
+<sup>2</sup> Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont tenues au secret de fonction au sens de l’art. 320 du code pénal[^44]. La PostCom est habilitée à délier la personne concernée du secret de fonction pour autant que le règlement du litige le requière.
 
 <sup>3</sup> L’organe de conciliation peut publier ses propositions de conciliation de manière anonyme.
 
@@ -900,7 +900,7 @@ Si la PostCom constate que l’organe de conciliation ne respecte pas ses obliga
 
 # Chapitre 7 Boîtes aux lettres et batteries de boîtes aux lettres
 
-###### Art. 73 Obligation d’installer une boîte aux lettres ou une batterie<br>de boîtes aux lettres, suscriptions et dimensions
+###### Art. 73 Obligation d’installer une boîte aux lettres ou une batterie de boîtes aux lettres, suscriptions et dimensions
 
 <sup>1</sup> Pour permettre la distribution des envois postaux, le propriétaire du bien-fonds doit poser à ses frais une boîte aux lettres ou une batterie de boîtes aux lettres librement accessibles.
 
@@ -950,7 +950,7 @@ La PostCom perçoit des émoluments pour son activité, notamment pour:
 
 <sup>3</sup> La PostCom édicte un règlement des émoluments sous réserve de l’approbation du DETEC. Les émoluments de traitement et de procédure visés à l’art. 71 y sont réglés.
 
-<sup>4</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^42] s’applique au demeurant.
+<sup>4</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^45] s’applique au demeurant.
 
 ###### Art. 78 Taxes de surveillance
 
@@ -970,7 +970,7 @@ La PostCom perçoit des émoluments pour son activité, notamment pour:
 
 <sup>2</sup> En cas de contestation de la facture finale par les prestataires, la PostCom rend une décision.
 
-<sup>3</sup> L’échéance, le sursis et la prescription sont régis par les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^43].
+<sup>3</sup> L’échéance, le sursis et la prescription sont régis par les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^46].
 
 # Chapitre 9 Droit international
 
@@ -990,11 +990,11 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 ###### Art. 83 Dispositions transitoires
 
-<sup>1</sup> Les dispositions de la présente ordonnance s’appliquent à La Poste Suisse au sens de la loi du 30 avril 1997 sur l’organisation de la Poste[^44] jusqu’à la date du passage à la nouvelle forme juridique au sens de l’art. 13, al. 2, LOP.
+<sup>1</sup> Les dispositions de la présente ordonnance s’appliquent à La Poste Suisse au sens de la loi du 30 avril 1997 sur l’organisation de la Poste[^47] jusqu’à la date du passage à la nouvelle forme juridique au sens de l’art. 13, al. 2, LOP.
 
 <sup>2</sup> Les prestataires visés à l’art. 3, al. 1, ou 8, al. 1, de la présente ordonnance doivent s’annoncer auprès de la PostCom dans les deux mois suivant l’entrée en vigueur de la présente ordonnance. Il en va de même des prestataires qui sont titulaires d’une concession octroyée sous l’ancien droit ou qui se sont annoncés selon l’ancien droit.
 
-<sup>3</sup> Une demande d’annulation de la concession octroyée sur la base de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^45] doit être déposée auprès du DETEC dans les six mois suivant l’entrée en vigueur de la présente ordonnance. Le traitement de la demande est gratuit.
+<sup>3</sup> Une demande d’annulation de la concession octroyée sur la base de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^48] doit être déposée auprès du DETEC dans les six mois suivant l’entrée en vigueur de la présente ordonnance. Le traitement de la demande est gratuit.
 
 <sup>4</sup> Pour 2012, les demandes d’octroi d’un rabais sur la distribution des journaux et périodiques au sens de l’art. 36 sont examinées sur la base de l’ancien droit et des tarifs alors en vigueur.
 
@@ -1002,9 +1002,13 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 <sup>6</sup> Dans les quinze mois suivant l’entrée en vigueur de la présente ordonnance, la PostCom institue un organe de conciliation ou délègue cette tâche à un tiers.
 
-###### Art. 83a[^46] Disposition transitoire relative à la modification du 18 septembre 2020
+###### Art. 83a[^49] Disposition transitoire relative à la modification du 18 septembre 2020
 
-Les solutions de remplacement visées à l’art. 31, al. 3, qui ont été adoptées en application de l’art. 31 de la version du 29 août 2012[^47] avant l’entrée en vigueur de la modification du 18 septembre 2020 de la présente ordonnance sont soumises à l’ancien droit en ce qui concerne l’obligation pour la Poste d’assurer la distribution à domicile.
+Les solutions de remplacement visées à l’art. 31, al. 3, qui ont été adoptées en application de l’art. 31 de la version du 29 août 2012[^50] avant l’entrée en vigueur de la modification du 18 septembre 2020 de la présente ordonnance sont soumises à l’ancien droit en ce qui concerne l’obligation pour la Poste d’assurer la distribution à domicile.
+
+###### Art. 83b[^51] Disposition transitoire relative à la modification du 13 octobre 2021
+
+Pour l’année 2020, aucun ayant droit ne doit remettre de déclaration au sens de l’art. 37, al. 3.
 
 ###### Art. 84 Entrée en vigueur
 
@@ -1020,13 +1024,13 @@ Les dimensions minimales du compartiment courrier et du compartiment annexe sont
 
 Valeurs en centimètres
 
-|  | Compartiment courrier |  |  |  | Compartiment annexe |  |  |  |
+|  | Compartiment courrier | Compartiment annexe |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Hauteur | Largeur | Profondeur | Ouverture | Hauteur | Largeur | Profondeur | Ouverture |
 | Horizontal | 10 | 25 | 35,5 | 25 × 2,5 | 15 | 25 | 35,5 | 15 × 25 |
 | Transversal | 10 | 35,5 | 25 | 35,5 × 2,5 | 15 | 35,5 | 25 | 15 × 35,5 |
 | Vertical | 35,5 | 25 | 10* | 25 × 2,5 | 35,5 | 25 | 15 | 35,5 × 25 |
-| * | 8 cm s’il s’agit de compartiments courrier/compartiments annexes combinés de type vertical |  |  |  |  |  |  |  |
+| *8 cm s’il s’agit de compartiments courrier / compartiments annexes combinés de type vertical |  |  |  |  |  |  |  |  |
 
 Annexe 2
 
@@ -1038,14 +1042,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 26 novembre 2003 sur la poste[^48];
-- 2. l’ordonnance du DETEC du 18 mars 1998 relative à l’ordonnance sur la poste[^49].
+- 1. l’ordonnance du 26 novembre 2003 sur la poste[^52];
+- 2. l’ordonnance du DETEC du 18 mars 1998 relative à l’ordonnance sur la poste[^53].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^50]
+…[^54]
 
 [^1]: RS 783.0
 [^2]: RS 783.1
@@ -1067,33 +1071,37 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^18]: RO 2012 5009
 [^19]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
 [^20]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^22]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
 [^23]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
 [^24]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^25]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^28]: RS 616.1
-[^29]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^31]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^32]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^33]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^35]: Weighted Average Cost of Capital
-[^36]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^37]: RS 221.302
-[^38]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^39]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^40]: RS 172.056.11
-[^41]: RS 311.0
-[^42]: RS 172.041.1
-[^43]: RS 172.041.1
-[^44]: [RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703]. RO 2012 5043 annexe ch. I.
-[^45]: [RO 1997 2452, 2003 4297]
-[^46]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^47]: RO 2012 5009
-[^48]: [RO 2003 4753, 2006 3 4705 ch. II 78, 2007 5649, 2009 1665, 2011 5227 ch. I 7.1]
-[^49]: [RO 1998 1609]
-[^50]: Les mod. peuvent être consultées au RO 2012 5009
+[^28]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^31]: RS 616.1
+[^32]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^34]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^35]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^36]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^38]: Weighted Average Cost of Capital
+[^39]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^40]: RS 221.302
+[^41]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^42]: Introduit par le ch. I de l’O du 18 sept. 2020 (RO 2020 4125). Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^43]: RS 172.056.11
+[^44]: RS 311.0
+[^45]: RS 172.041.1
+[^46]: RS 172.041.1
+[^47]: [RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703]. RO 2012 5043 annexe ch. I.
+[^48]: [RO 1997 2452, 2003 4297]
+[^49]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^50]: RO 2012 5009
+[^51]: Introduit par le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^52]: [RO 2003 4753, 2006 3 4705 ch. II 78, 2007 5649, 2009 1665, 2011 5227 ch. I 7.1]
+[^53]: [RO 1998 1609]
+[^54]: Les mod. peuvent être consultées au RO 2012 5009
