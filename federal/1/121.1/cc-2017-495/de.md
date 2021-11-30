@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/495"
 title: "Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV)"
 short: "NDV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2017-495-20210101-de-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/495/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2017-495-20211201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über den Nachrichtendienst
 
 (Nachrichtendienstverordnung, NDV)
 
-vom 16. August 2017 (Stand am 1. Januar 2021)
+vom 16. August 2017 (Stand am 1. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 8 Absatz 3, 11 Absatz 3, 19 Absatz 5, 39 Absatz 4, 43 Absatz 4, 72 Absatz 4, 80 Absatz 2, 82 Absätze 5 und 6, 84 sowie 85 Absatz 5 des Nachrichtendienstgesetzes vom 25. September 2015[^1] (NDG) <br>und auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],
+gestützt auf die Artikel 8 Absatz 3, 11 Absatz 3, 19 Absatz 5, 39 Absatz 4, <br>43 Absatz 4, 46 Absatz 3, 72 Absatz 4, 80 Absatz 2, 82 Absätze 5 und 6, 84 sowie 85 Absatz 5 des Nachrichtendienstgesetzes vom 25. September 2015[^1] (NDG) <br>und auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],[^3]
 
 verordnet:
 
@@ -56,7 +56,7 @@ Die Zusammenarbeit umfasst insbesondere die folgenden Bereiche:
 
 ###### Art. 3 Zusammenarbeit des NDB mit dem Nachrichtendienst der Armee
 
-<sup>1</sup> Der NDB und der Nachrichtendienst der Armee arbeiten in den Bereichen zusammen, in denen sich die Aufgaben nach den Artikeln 6 Absatz 1 NDG und 99 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^3] (MG) überschneiden.
+<sup>1</sup> Der NDB und der Nachrichtendienst der Armee arbeiten in den Bereichen zusammen, in denen sich die Aufgaben nach den Artikeln 6 Absatz 1 NDG und 99 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^4] (MG) überschneiden.
 
 <sup>2</sup>
 
@@ -234,7 +234,7 @@ Der NDB dokumentiert bei genehmigungspflichtigen Beschaffungsmassnahmen:
 
 <sup>2</sup> Die Dokumentation muss schriftlich oder elektronisch erfolgen und jederzeit abrufbar sein.
 
-<sup>3</sup> Das Genehmigungsverfahren richtet sich sinngemäss nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^4]. Für den Ausstand gilt Artikel 38 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^5]. Das Verfahren ist kostenlos.
+<sup>3</sup> Das Genehmigungsverfahren richtet sich sinngemäss nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^5]. Für den Ausstand gilt Artikel 38 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^6]. Das Verfahren ist kostenlos.
 
 <sup>4</sup> Der Geschäftsverkehr zwischen dem NDB und dem Bundesverwaltungsgericht erfolgt elektronisch. Das Verfahrensdossier wird in elektronischer Form geführt. Verfahrensleitende Verfügungen sowie Genehmigungsentscheide werden dem NDB elektronisch eröffnet.
 
@@ -244,7 +244,7 @@ Der NDB dokumentiert bei genehmigungspflichtigen Beschaffungsmassnahmen:
 
 ###### Art. 23 Schutz von Berufsgeheimnissen
 
-Wird eine Person, die einer der Berufsgruppen nach den Artikeln 171−173 der Strafprozessordnung[^6] angehört, gestützt auf Artikel 27 NDG überwacht, so ist sicherzustellen, dass der NDB keine von einem Berufsgeheimnis erfassten Informationen erfährt, die nicht mit dem Grund, aus welchem die Überwachung angeordnet wurde, zusammenhängen. Der NDB weist im Genehmigungsverfahren nach Artikel 29 NDG darauf hin, dass die Selektion der Informationen nach Artikel 58 Absatz 3 NDG zu erfolgen hat.
+Wird eine Person, die einer der Berufsgruppen nach den Artikeln 171−173 der Strafprozessordnung[^7] angehört, gestützt auf Artikel 27 NDG überwacht, so ist sicherzustellen, dass der NDB keine von einem Berufsgeheimnis erfassten Informationen erfährt, die nicht mit dem Grund, aus welchem die Überwachung angeordnet wurde, zusammenhängen. Der NDB weist im Genehmigungsverfahren nach Artikel 29 NDG darauf hin, dass die Selektion der Informationen nach Artikel 58 Absatz 3 NDG zu erfolgen hat.
 
 ## 4. Abschnitt: Eindringen in Computersysteme und -netzwerke im Ausland
 
@@ -333,47 +333,34 @@ Nachrichtendienstliche Kontakte des ZEO zu ausländischen Fachstellen erfolgen �
 
 <sup>4</sup> Die Bekanntgabe von Personendaten ist untersagt, wenn ihr überwiegende öffentliche oder private Interessen entgegenstehen.
 
-###### Art. 33 Bekanntgabe von Personendaten durch kantonale Vollzugsbehörden
+###### Art. 33[^8] Ordentliche Bekanntgabe von Lagebeurteilungen <br>und Daten durch kantonale Vollzugsbehörden
 
 <sup>1</sup>
 
-Die kantonalen Vollzugsbehörden können Lagebeurteilungen und Personendaten, die sie im Rahmen einer Bekanntgabe nach Anhang 3 vom NDB erhalten haben, im Einzelfall den folgenden Behörden bekannt geben, wenn dies für die Beurteilung von Massnahmen zur Wahrung der Sicherheit oder zur Abwendung einer erheblichen Gefährdung notwendig ist:
+Die kantonalen Vollzugsbehörden können Lagebeurteilungen und Daten insbesondere den folgenden Adressaten bekanntgeben:
 
-- a. kantonalen Vollzugsbehörden anderer Kantone;
-- b. kantonalen Strafverfolgungsbehörden, unter Einhaltung von Artikel 60 Absätze 2–4 NDG;
-- c. kantonalen Straf- und Massnahmenvollzugsbehörden.
+- a. anderen kantonalen Behörden zum Vollzug des NDG;
+- b. kantonalen Vollzugsbehörden anderer Kantone im Rahmen von Vorabklärungen oder im Rahmen interkantonaler Arbeitsgruppen, an denen sie sich beteiligen;
+- c. kantonalen Staatsanwaltschaften und der Polizei, unter Einhaltung von Artikel 60 Absätze 2–4 NDG zum Zweck der Gefahrenabwehr und der Strafverfolgung;
+- d. kantonalen Straf-, Justiz- und Massnahmenvollzugsbehörden zum jeweiligen Aufgabenvollzug;
+- e.
+  unter Wahrung des Quellenschutzes und der Klassifikation:
+  - 1. der der kantonalen Vollzugsbehörde vorgesetzten Stelle, oder
+  - 2. im Einzelfall anderen Stellen zur Wahrnehmung ihrer amtlichen Aufgabe, insbesondere zur Ausübung ihrer Lage-, Führungs- oder Regierungsfunktion.
 
-<sup>2</sup>
+<sup>2</sup> Hat eine kantonale Vollzugsbehörde Lagebeurteilungen oder Daten vom NDB erhalten oder im Index NDB oder in der ELD abgerufen, so holt sie vor der Bekanntgabe die Zustimmung des NDB ein. Der NDB kann die Zustimmung im Einzelfall oder für bestimmte Kategorien von Daten und Empfängerinnen und Empfängern erteilen, wenn die Bekanntgabe zur Beurteilung von Massnahmen zur Wahrung der Sicherheit oder für die Abwendung einer erheblichen Gefährdung notwendig ist.
 
-Sie können Personendaten, die sie gestützt auf den allgemeinen Informationsauftrag zum Vollzug des NDG beschafft haben, unter Berücksichtigung der in Absatz 1 genannten Voraussetzungen im Einzelfall den folgenden Behörden bekannt geben:
+<sup>3</sup> Die kantonalen Vollzugsbehörden dürfen keine Lagebeurteilungen oder Daten bekanntgeben, wenn überwiegende öffentliche oder private Interessen entgegenstehen.
 
-- a. kantonalen Vollzugsbehörden anderer Kantone,
-- b. kantonalen Strafverfolgungsbehörden, unter Einhaltung von Artikel 60 Absätze 2–4 NDG;
-- c. kantonalen Straf- und Massnahmenvollzugsbehörden.
+<sup>4</sup> Der NDB kann der kantonalen Dienstaufsicht die Zustimmung in die Einsicht in Lagebeurteilungen oder Daten, die der Kanton im Auftrag des Bundes bearbeitet, für bestimmte Kategorien von Daten und Empfängerinnen und Empfängern erteilen.
 
-<sup>3</sup>
+###### Art. 33a[^9] Dringliche Bekanntgabe von Lagebeurteilungen <br>und Daten durch kantonale Vollzugsbehörden
 
-Sie können Personendaten, die sie gestützt auf einen konkreten Auftrag des NDB beschafft haben, mit dessen vorgängiger Zustimmung und unter Berücksichtigung der in Absatz 1 genannten Voraussetzungen im Einzelfall den folgenden Behörden bekannt geben:
+<sup>1</sup> Eine kantonale Vollzugsbehörde kann bei Dringlichkeit Lagebeurteilungen und Daten anderen Behörden oder Dritten ohne Zustimmung des NDB bekanntgeben, sofern sie diese nicht rechtzeitig einholen kann und die Bekanntgabe notwendig ist, um eine unmittelbar drohende, schwere Gefahr für die innere oder äussere Sicherheit oder für ein fundamentales Rechtsgut wie Leib und Leben oder Eigentum von erheblichem Sachwert abzuwehren.
 
-- a. kantonalen Vollzugsbehörden anderer Kantone;
-- b. kantonalen Strafverfolgungsbehörden, unter Einhaltung von Artikel 60 Absätze 2–4 NDG;
-- c. kantonalen Straf- und Massnahmenvollzugsbehörden.
+<sup>2</sup> Sie wahrt dabei den Quellenschutz.
 
-<sup>4</sup> Kann die kantonale Vollzugsbehörde in Fällen nach Absatz 3 aus Gründen der Dringlichkeit keine vorgängige Zustimmung des NDB einholen, so benachrichtigt sie den NDB darüber unverzüglich nach der Bekanntgabe der Personendaten.
-
-<sup>5</sup> Die kantonalen Vollzugsbehörden können Personendaten, die sie in Anwendung des NDG bearbeiten, unter Wahrung des Quellenschutzes zur Abwehr einer unmittelbar drohenden, nicht anders abwehrbaren schweren Gefahr für die innere Sicherheit der Schweiz innerhalb ihres Polizeikorps bekannt geben. Sie benachrichtigen den NDB unverzüglich.
-
-<sup>6</sup> Sie können der Vollzugsbehörde eines anderen Kantons im Einzelfall Personendaten bekannt geben, die diese zur Durchführung von Vorabklärungen benötigt.
-
-<sup>7</sup> Sie können ihrer vorgesetzten Stelle Personendaten zur Wahrnehmung der Dienstaufsicht bekannt geben.
-
-<sup>8</sup> Sie können einer anderen kantonalen Vollzugsbehörde Personendaten im Rahmen einer von ihnen gebildeten kantonsübergreifenden Arbeitsgruppe im Einzelfall bekannt geben.
-
-<sup>9</sup> Der NDB kann einer kantonalen Vollzugsbehörde erlauben, Personendaten nach den Absätzen 2 und 3 im Rahmen von besonderen Zusammenarbeitsgremien von Bund und Kantonen einer anderen Bundesbehörde im Einzelfall bekannt zu geben.
-
-<sup>10</sup> Die kantonalen Vollzugsbehörden können Daten, die keine Rückschlüsse auf bestimmte Personen zulassen, anderen kantonalen Stellen oder Bundesstellen bekannt geben.
-
-<sup>11</sup> Sie benachrichtigen den NDB über die Bekanntgabe von Personendaten an Drittstellen.
+<sup>3</sup> Sie orientiert den NDB umgehend über die Bekanntgabe und ihren Grund.
 
 ###### Art. 34 Bekanntgabe von Informationen an Strafverfolgungsbehörden
 
@@ -385,7 +372,7 @@ Die Bekanntgabe von Informationen an Strafverfolgungsbehörden zur Verwendung in
 
 <sup>2</sup> Der NDB kann Personendaten mit ausländischen Behörden auch mittels gemeinsamer Übermittlungseinrichtungen sowie über internationale automatisierte Informationssysteme nach Artikel 12 Absatz 1 Buchstabe e NDG direkt austauschen.
 
-<sup>3</sup> Er beachtet im Verkehr mit ausländischen Strafverfolgungsbehörden die Bestimmungen des Rechtshilfegesetzes vom 20. März 1981[^7].
+<sup>3</sup> Er beachtet im Verkehr mit ausländischen Strafverfolgungsbehörden die Bestimmungen des Rechtshilfegesetzes vom 20. März 1981[^10].
 
 <sup>4</sup> Er setzt bei der Bekanntgabe von Personendaten die empfangende Stelle über die Bewertung und die Aktualität der Daten in Kenntnis.
 
@@ -488,7 +475,7 @@ Dienstleistungen nach Artikel 69 NDG sind insbesondere hinsichtlich Anlass, Inha
 
 ###### Art. 43 Gebühren
 
-<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^8] und der Gebührenverordnung VBS vom 8. November 2006[^9].
+<sup>1</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^11] und der Gebührenverordnung VBS vom 8. November 2006[^12].
 
 <sup>2</sup>
 
@@ -629,7 +616,7 @@ Die Aufhebung und die Änderung anderer Erlasse sind in Anhang 4 geregelt.
 
 <sup>1</sup> Die 50-jährige Schutzfrist für Archivgut, das vom NDB oder einer seiner Vorgängerorganisationen stammt und sich beim Inkrafttreten dieser Verordnung bereits im Bundesarchiv befindet, wird um 30 Jahre verlängert.
 
-<sup>2</sup> In Archivgut mit nach Absatz 1 verlängerter Schutzfrist wird vorbehältlich Artikel 12 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^10] Einsicht gewährt, wenn der betroffene ausländische Sicherheitsdienst keine Vorbehalte gegen die Einsichtnahme geltend macht.
+<sup>2</sup> In Archivgut mit nach Absatz 1 verlängerter Schutzfrist wird vorbehältlich Artikel 12 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^13] Einsicht gewährt, wenn der betroffene ausländische Sicherheitsdienst keine Vorbehalte gegen die Einsichtnahme geltend macht.
 
 ###### Art. 58 Inkrafttreten
 
@@ -735,16 +722,16 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
     - 9.2.4 zur Beurteilung der Lage in den Migrationsorten,
   - 9.3
     dem fedpol:
-    - 9.3.1 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994[^11] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten
+    - 9.3.1 zur Bearbeitung von Aufgaben nach dem Bundesgesetz vom 7. Oktober 1994[^14] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten
     - 9.3.2 zum Vollzug von bilateralen oder internationalen Polizeikooperationsabkommen
     - 9.3.3 zur Behandlung polizeilicher Rechtshilfeersuchen
     - 9.3.4 zur Aufnahme in das automatisierte Polizeifahndungssystem (RIPOL)
-    - 9.3.5 zum Schutz von Personen und Gebäuden nach der Verordnung vom 27. Juni 2001[^12] über das Sicherheitswesen in Bundesverantwortung
+    - 9.3.5 zum Schutz von Personen und Gebäuden nach der Verordnung vom 27. Juni 2001[^15] über das Sicherheitswesen in Bundesverantwortung
     - 9.3.6 zum Schutz schweizerischer Vertretungen im Ausland
     - 9.3.7 zur Durchführung von Objekt-, Informations- und Wertschutzmassnahmen im In- und Ausland
     - 9.3.8 der Sektion Ausweisschriften, der Zentralstelle Sprengstoff und Pyrotechnik sowie der Zentralstelle Waffen: zur Erfüllung ihrer gesetzlichen Aufgaben
     - 9.3.9 zur Aussprechung von Fernhaltemassnahmen und Ausweisungen
-    - 9.3.10 zur Beschlagnahme von Propagandamaterial sowie zur Löschung und Sperrung von Websites nach Artikel 13*e* des Bundesgesetzes vom 21. März 1997[^13] über die Massnahmen zur Wahrung der inneren Sicherheit
+    - 9.3.10 zur Beschlagnahme von Propagandamaterial sowie zur Löschung und Sperrung von Websites nach Artikel 13*e* des Bundesgesetzes vom 21. März 1997[^16] über die Massnahmen zur Wahrung der inneren Sicherheit
     - 9.3.11 für die Sicherheit von Personen im Zeugenschutzprogramm sowie von deren nahestehenden Angehörigen
     - 9.3.12 für die Sicherheit von Passagieren schweizerischer Luftfahrzeuge;
 - 10.
@@ -765,7 +752,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
   - 10.4
     dem Bundesamt für Bevölkerungsschutz:
     - 10.4.1 dem Geschäftsbereich Bevölkerungsschutzpolitik im Zusammenhang mit dem Schutz kritischer Infrastrukturen
-    - 10.4.2 der Nationalen Alarmzentrale: im Hinblick auf die Beschaffung, Analyse und Verbreitung von Informationen nach der Bevölkerungsschutzverordnung vom 11. November 2020[^14]
+    - 10.4.2 der Nationalen Alarmzentrale: im Hinblick auf die Beschaffung, Analyse und Verbreitung von Informationen nach der Bevölkerungsschutzverordnung vom 11. November 2020[^17]
     - 10.4.3 dem Labor Spiez: im Zusammenhang mit Informationen und Erkenntnissen zur ABC-Sicherheit,
   - 10.5 der Fachstelle für Personensicherheitsprüfungen: zur Durchführung von Personensicherheitsprüfungen;
 - 11.
@@ -784,7 +771,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
   dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung:
   - 12.1
     dem Staatssekretariat für Wirtschaft:
-    - 12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^15] und des Güterkontrollgesetzes vom 13. Dezember 1996[^16]
+    - 12.1.1 zum Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^18] und des Güterkontrollgesetzes vom 13. Dezember 1996[^19]
     - 12.1.2 zur Ergreifung von Massnahmen auf dem Gebiet des Aussenwirtschaftsrechts
     - 12.1.3 zur Vorbereitung oder Durchführung eines polizeilichen Ermittlungsverfahrens
     - 12.1.4 zur Beurteilung der wirtschaftlichen und wirtschaftspolitischen Lage in den Interessensgebieten der Schweiz,
@@ -798,7 +785,7 @@ Der NDB kann den folgenden inländischen Behörden und Amtsstellen Personendaten
     dem Bundesamt für Energie:
     - 13.2.1 im Zusammenhang mit dem Vollzug der Kernenergiegesetzgebung
     - 13.2.2 im Rahmen seiner Mitwirkungsrechte auf dem Gebiet des Aussenwirtschaftsrechts,
-  - 13.3 dem Eidgenössischen Nuklearsicherheitsinspektorat: im Zusammenhang mit dem Vollzug der Strahlenschutzgesetzgebung und der Aufgaben nach Artikel 2 Absatz 1 des Bundesgesetzes vom 22. Juni 2007[^17] über das Eidgenössische Nuklearsicherheitsinspektorat,
+  - 13.3 dem Eidgenössischen Nuklearsicherheitsinspektorat: im Zusammenhang mit dem Vollzug der Strahlenschutzgesetzgebung und der Aufgaben nach Artikel 2 Absatz 1 des Bundesgesetzes vom 22. Juni 2007[^20] über das Eidgenössische Nuklearsicherheitsinspektorat,
   - 13.4 dem Bundesamt für Umwelt: im Zusammenhang mit dem Vollzug der Umweltschutzgesetzgebung;
 - 14. Behörden und Amtsstellen des Bundes, der Kantone und der Gemeinden, wenn es zu deren Sicherheit oder zur Abwehr einer unmittelbar drohenden Gefahr notwendig ist.
 
@@ -812,32 +799,35 @@ I
 
 Die folgenden Verordnungen werden aufgehoben:
 
-- 1. BWIS-Abgeltungsverordnung vom 1. Dezember 1999[^18];
-- 2. Verordnung vom 4. Dezember 2009[^19] über den Nachrichtendienst des Bundes.
+- 1. BWIS-Abgeltungsverordnung vom 1. Dezember 1999[^21];
+- 2. Verordnung vom 4. Dezember 2009[^22] über den Nachrichtendienst des Bundes.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^20]
+...[^23]
 
 [^1]: SR 121
 [^2]: SR 172.010
-[^3]: SR 510.10
-[^4]: SR 172.021
-[^5]: SR 173.32
-[^6]: SR 312.0
-[^7]: SR 351.1
-[^8]: SR 172.041.1
-[^9]: SR 172.045.103
-[^10]: SR 152.1
-[^11]: SR 360
-[^12]: SR 120.72
-[^13]: SR 120
-[^14]: SR 520.12
-[^15]: SR 514.51
-[^16]: SR 946.202
-[^17]: SR 732.2
-[^18]: [AS 2000 61, 2001 1369, 2006 5249, 2008 6305 Anhang Ziff. 5, 2009 6937 Anhang 4 Ziff. II 3]
-[^19]: [AS 2009 6937,2010 3865,2012 3767 5527 Art. 15 Ziff. 2 6731 Anhang Ziff. 1, 2013 3041 Ziff. I 2, 2014 3231 Art. 46,2016 2577 Anhang Ziff. II 1, 2017 707]
-[^20]: Die Änderungen können unter AS 2017 4151 konsultiert werden.
+[^3]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 670).
+[^4]: SR 510.10
+[^5]: SR 172.021
+[^6]: SR 173.32
+[^7]: SR 312.0
+[^8]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 670).
+[^9]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 670).
+[^10]: SR 351.1
+[^11]: SR 172.041.1
+[^12]: SR 172.045.103
+[^13]: SR 152.1
+[^14]: SR 360
+[^15]: [AS 2001 1741; 2007 6657 Anhang Ziff. 1; 2008 4295; 2014 2291; 2017 4151 Anhang 4 Ziff. II 2]. Siehe heute: die V vom 24. Juni 2020 (SR 120.72).
+[^16]: SR 120
+[^17]: SR 520.12
+[^18]: SR 514.51
+[^19]: SR 946.202
+[^20]: SR 732.2
+[^21]: [AS 2000 61; 2001 1369; 2006 5249; 2008 6305 Anhang Ziff. 5; 2009 6937 Anhang 4 Ziff. II 3]
+[^22]: [AS 2009 6937;2010 3865;2012 3767, 5527 Art. 15 Ziff. 2, 6731 Anhang Ziff. 1; 2013 3041 Ziff. I 2; 2014 3231 Art. 46;2016 2577 Anhang Ziff. II 1; 2017 707]
+[^23]: Die Änderungen können unter AS 2017 4151 konsultiert werden.
