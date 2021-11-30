@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207287/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.07.2021)
+du 05.06.2012 (état au 01.12.2021)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale 1) et vu
@@ -452,7 +452,7 @@ Les personnes élues reçoivent un avis d’élection qui mentionne les disposit
 3
 
 La Chancellerie d’Etat publie les résultats des votations et des élections dans
-les feuilles officielles cantonales au plus tard trois semaines après le scrutin.
+la feuille officielle cantonale au plus tard trois semaines après le scrutin. *
 Art. 33
 Validation des résultats
 1
@@ -472,7 +472,7 @@ L’autorité compétente valide les résultats de la votation ou de l’électi
 qu’il est établi qu’aucun recours n’a été déposé ou dès que les décisions rendues sur recours ou les jugements ont été prononcés.
 3
 
-Les résultats validés sont publiés dans les feuilles officielles cantonales.
+Les résultats validés sont publiés dans la feuille officielle cantonale. *
 
 3 Organisation des votations et des élections
 3.1 Autorités
@@ -543,8 +543,7 @@ Les membres non permanents sont désignés pour chaque scrutin parmi les
 électeurs et électrices de la commune.
 2
 
-Tout électeur et toute électrice est obligée d’assumer, périodiquement et selon
-les besoins, la charge de membre non permanent d’un bureau électoral.
+Tout électeur et toute électrice est obligée d’assumer, périodiquement et selon les besoins, la charge de membre non permanent d’un bureau électoral.
 3
 
 Sont exemptés de l’obligation d’assumer la charge de membre non permanent d’un bureau électoral
@@ -651,8 +650,8 @@ Les délais fixés aux alinéas 1 et 2 se prolongent de six mois lorsqu'ils comm
 Art. 43
 Communication
 1
-Les dates des scrutins sont publiées dans les feuilles officielles cantonales et
-sont communiquées aux préfectures et aux communes.
+Les dates des scrutins sont publiées dans la feuille officielle cantonale et sont
+communiquées aux préfectures et aux communes. *
 Art. 44
 Information des électeurs et électrices
 1
@@ -848,9 +847,7 @@ l’honneur, manifestement contraires à la vérité ou trop longs peuvent être
 
 4
 
-Après adoption du message par l’organe compétent du Grand Conseil, le secrétariat de cet organe publie le titre du message dans les feuilles officielles
-cantonales et simultanément rend accessible au public la version intégrale du
-message sur Internet. *
+Après adoption du message par l’organe compétent du Grand Conseil, le secrétariat de cet organe publie le titre du message dans la feuille officielle cantonale et simultanément rend accessible au public la version intégrale du message sur Internet. *
 Art. 55
 Manière de remplir le bulletin
 1
@@ -880,7 +877,8 @@ l’article 2 de la loi du 28 mars 2006 sur les préfets et les préfètes (LPr)
 3
 
 Les conditions d’éligibilité au Conseil du Jura bernois sont régies par l’article
-5, alinéa 2 de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne (loi sur le sta tut particulier, LStP)2).
+5, alinéa 1 de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone de l'arrondissement administratif de Biel/
+Bienne (loi sur le statut particulier, LStP)2). *
 Art. 57
 Incompatibilité et exclusion
 1
@@ -933,7 +931,7 @@ d
 au président ou à la présidente du Grand Conseil à l’intention du Conseilexécutif s’il ou elle est membre du Grand Conseil;
 au président ou à la présidente du gouvernement s’il ou elle est membre
 de celui-ci ou du Conseil des Etats;
-à la Direction de l’intérieur et de la justice s’il est préfet ou si elle est préfète;
+à la Direction de l'intérieur et de la justice s’il est préfet ou si elle est préfète;
 à la Chancellerie d’Etat s’il ou elle est membre du Conseil du Jura bernois.
 
 141.1
@@ -953,8 +951,8 @@ Art. 60
 Termes
 1
 La Chancellerie d’Etat annonce la date de l’élection du Conseil national au
-moins trois mois au préalable par publication dans les feuilles officielles cantonales et mentionne à cette occasion les dispositions applicables au dépôt des
-candidatures.
+moins trois mois au préalable par publication dans la feuille officielle cantonale
+et mentionne à cette occasion les dispositions applicables au dépôt des candidatures. *
 2
 
 Le Conseil-exécutif fixe le terme pour le dépôt des candidatures.
@@ -1021,7 +1019,7 @@ bernois se voit attribuer douze mandats; il ne participe plus à la suite de la
 répartition.
 b
 Répartition principale: le chiffre actuel de la population des cercles électoraux restants est divisé par 148. Chacun de ces cercles électoraux reçoit
-autant de mandats que le chiffre de sa population contient de fois ce quotient.
+autant de mandats que le chiffre de sa population contient de fois ce quo tient.
 c
 Répartition finale: les cercles électoraux qui ont obtenu les restes les plus
 élevés se voient attribuer chacun un des mandats qui restent.
@@ -1036,7 +1034,7 @@ dixièmes.
 4
 
 La répartition des mandats entre les cercles électoraux est arrêtée et publiée
-dans les feuilles officielles cantonales au moins cinq mois avant le scrutin.
+dans la feuille officielle cantonale au moins cinq mois avant le scrutin. *
 
 141.1
 
@@ -1109,7 +1107,7 @@ Art. 68
 1
 Les listes de candidatures peuvent être déposées à partir du 132e jour (le
 19e lundi) précédant le scrutin. Elles doivent être parvenues à la préfecture
-compétente pour le cercle électoral au plus tard le 76e jour (le 11e lundi) précé dant le scrutin.
+compétente pour le cercle électoral au plus tard le 76e jour (le 11e lundi) pré cédant le scrutin.
 Art. 69 *
 
 …
@@ -1227,8 +1225,8 @@ sous-apparentement est également autorisé entre les listes apparentées. *
 3
 
 La préfecture compétente pour le cercle électoral publie dès que possible les
-listes électorales du cercle électoral dans l’Amtsblatt des Kantons Bern ou
-dans la Feuille officielle du Jura bernois. La publication mentionne tous les apparentements et sous-apparentements de listes électorales. *
+listes électorales du cercle électoral dans la feuille officielle cantonale. La publication mentionne tous les apparentements et sous-apparentements de listes
+électorales. *
 Art. 80
 Manière de remplir les bulletins
 1
@@ -1445,7 +1443,7 @@ Conseil s’appliquent par analogie à l’élection du Conseil du Jura bernois 
 
 2
 
-Les districts de Courtelary, Moutier et La Neuveville forment les cercles électoraux pour l’élection du Conseil du Jura bernois.
+La région administrative du Jura bernois forme le cercle électoral pour l’élection du Conseil du Jura bernois. *
 3
 
 En cas d’élection tacite selon l’article 78, d’élection de viennent-ensuite selon
@@ -1543,11 +1541,11 @@ Les candidats ou candidates concernés doivent remettre leur retrait par
 Art. 102
 4. Manque de candidatures
 1
-Lorsque le nombre des candidats et candidates annoncés dans le délai est inférieur à celui des sièges à pourvoir, une publication dans les feuilles officielles
-cantonales en fait état et la procédure fixée aux articles 96 à 100 est répétée.
-Si ensuite le nombre des candidats et candidates annoncés reste inférieur à
-celui des sièges à pourvoir, toute personne qui remplit les conditions d’éligibilité
-peut être élue.
+Lorsque le nombre des candidats et candidates annoncés dans le délai est inférieur à celui des sièges à pourvoir, une publication dans la feuille officielle
+cantonale en fait état et la procédure fixée aux articles 96 à 100 est répétée. Si
+ensuite le nombre des candidats et candidates annoncés reste inférieur à celui
+des sièges à pourvoir, toute personne qui remplit les conditions d’éligibilité peut
+être élue. *
 
 141.1
 2
@@ -1560,7 +1558,7 @@ Art. 103
 5. Publication
 1
 La Chancellerie d’Etat publie les noms des candidats et des candidates dans
-les feuilles officielles cantonales.
+la feuille officielle cantonale. *
 Art. 104
 6. Présentation de la liste des noms des candidats et candidates
 1
@@ -1594,8 +1592,10 @@ Art. 107
 2. Représentation du Jura bernois au Conseil-exécutif
 1
 Le siège réservé au Jura bernois est attribué sur la base de la moyenne géométrique (art. 85, al. 4 de la Constitution cantonale). Elle se détermine comme
-suit: les suffrages recueillis par chaque candidat ou candidate sont comptés séparément à l’échelle du canton et à celle du Jura bernois, dans le but d’en cal culer le produit. La moyenne géométrique correspond à la racine carrée de ce
-produit.
+suit: les suffrages recueillis par chaque candidat ou candidate sont comptés
+séparément à l’échelle du canton et à celle du Jura bernois, dans le but d’en
+calculer le produit. La moyenne géométrique correspond à la racine carrée de
+ce produit.
 2
 
 Si le candidat ou la candidate du Jura bernois qui a obtenu la meilleure
@@ -1614,8 +1614,9 @@ Second tour
 Si le nombre des candidats ou des candidates ayant obtenu la majorité absolue au premier tour est insuffisant, un second tour (scrutin de ballottage) est organisé.
 2
 
-Au second tour, seule la majorité simple entre en considération. En cas d’égalité des suffrages, il est procédé à un tirage au sort qui est effectué en séance
-du Conseil-exécutif par son président ou sa présidente.
+Au second tour, seule la majorité simple entre en considération. En cas
+d’égalité des suffrages, il est procédé à un tirage au sort qui est effectué en
+séance du Conseil-exécutif par son président ou sa présidente.
 3
 
 Le second tour a lieu en règle générale cinq semaines après le premier tour.
@@ -1721,9 +1722,8 @@ actes de candidature.
 Art. 118
 4. Manque de candidatures
 1
-Lorsqu’aucune candidature n’est annoncée dans le délai dans un arrondissement administratif, une publication dans l’Amtsblatt des Kantons Bern ou dans
-la Feuille officielle du Jura bernois en fait état et la procédure fixée aux articles
-115 à 117 est répétée.
+Lorsqu’aucune candidature n’est annoncée dans le délai dans un arrondissement administratif, une publication dans la feuille officielle cantonale en fait état
+et la procédure fixée aux articles 115 à 117 est répétée. *
 2
 
 Une nouvelle date de scrutin n’est fixée que si plusieurs actes de candidature
@@ -1738,8 +1738,8 @@ Scrutin
 Un scrutin est organisé lorsque plusieurs actes de candidature ont été déposés valablement.
 2
 
-La Chancellerie d’Etat publie les noms des candidats ou candidates dans les
-feuilles officielles cantonales.
+La Chancellerie d’Etat publie les noms des candidats ou candidates dans la
+feuille officielle cantonale. *
 Art. 121
 Second tour
 1
@@ -1778,8 +1778,9 @@ Art. 124
 Publication
 1
 La Chancellerie d’Etat publie les titres des lois et des autres objets soumis à
-la votation facultative dans les feuilles officielles cantonales après leur adoption
-par le Grand Conseil. La publication officielle intervient au plus tard trois se maines après la clôture de la session.
+la votation facultative dans la feuille officielle cantonale après leur adoption par
+le Grand Conseil. La publication officielle intervient au plus tard trois semaines
+après la clôture de la session. *
 2
 
 Le texte intégral des objets soumis à la votation facultative doit être disponible
@@ -1902,8 +1903,8 @@ Dans les autres cas, il constate qu’aucune demande de vote populaire n’a ét
 déposée.
 3
 
-Les arrêtés du Conseil-exécutif selon les alinéas 1 et 2 sont publiés dans les
-feuilles officielles cantonales.
+Les arrêtés du Conseil-exécutif selon les alinéas 1 et 2 sont publiés dans la
+feuille officielle cantonale. *
 
 6.2 Projet populaire (contre-projet citoyen)
 Art. 133
@@ -1950,7 +1951,7 @@ du possible, lors de la prochaine session. Les dispositions sur l’examen de la
 validité des initiatives sont applicables (art. 59 de la Constitution cantonale).
 2
 
-L’arrêté du Grand Conseil statuant sur la validité du projet populaire (contreprojet citoyen) est publié dans les feuilles officielles cantonales.
+L’arrêté du Grand Conseil statuant sur la validité du projet populaire (contreprojet citoyen) est publié dans la feuille officielle cantonale. *
 3
 
 Le Grand Conseil peut recommander au corps électoral d’accepter ou de rejeter le projet populaire (contre-projet citoyen).
@@ -2019,9 +2020,8 @@ Les questions subsidiaires sont les suivantes:
 
 2.
 
-Si le projet du Grand Conseil comme le projet populaire A (contreprojet citoyen A) sont acceptés par le peuple, lequel des deux textes doit entrer en
-vigueur: le projet du Grand Conseil ou le projet populaire A (contre-projet
-citoyen A)?
+Si le projet du Grand Conseil comme le projet populaire A (contreprojet citoyen A) sont acceptés par le peuple, lequel des deux textes doit entrer
+en vigueur: le projet du Grand Conseil ou le projet populaire A (contreprojet citoyen A)?
 Si le projet du Grand Conseil comme le projet populaire B (contreprojet citoyen B) sont acceptés par le peuple, lequel des deux textes doit entrer
 en vigueur: le projet du Grand Conseil ou le projet populaire B (contreprojet citoyen B)?
 
@@ -2052,7 +2052,7 @@ est applicable.
 Si plus de deux projets sont acceptés dans les questions principales, le texte
 qui entre en vigueur est celui qui l’a emporté le plus fréquemment dans les
 questions subsidiaires à considérer; si une égalité subsiste, le texte qui entre
-en vigueur est celui qui a enregistré la plus forte somme de suffrages en sa faveur, déterminée sur l’ensemble des questions subsidiaires.
+en vigueur est celui qui a enregistré la plus forte somme de suffrages en sa fa veur, déterminée sur l’ensemble des questions subsidiaires.
 
 6.3 Initiative populaire
 Art. 140
@@ -2212,7 +2212,7 @@ Art. 155
 Publication
 1
 L’arrêté du Conseil-exécutif constatant l’aboutissement ou le non-aboutissement ainsi que celui du Grand Conseil statuant sur la validité de l’initiative sont
-publiés dans les feuilles officielles cantonales.
+publiés dans la feuille officielle cantonale. *
 Art. 156
 
 Retrait de l’initiative
@@ -2230,7 +2230,7 @@ Le retrait doit être communiqué par écrit à la Chancellerie d’Etat.
 4
 
 Le Conseil-exécutif prend acte du retrait de l’initiative et en informe le Grand
-Conseil. L’arrêté du Conseil-exécutif est publié dans les feuilles officielles cantonales.
+Conseil. L’arrêté du Conseil-exécutif est publié dans la feuille officielle cantonale. *
 Art. 157
 2. Retrait conditionnel
 1
@@ -2309,7 +2309,7 @@ contre les décisions relatives au droit de vote et sur les questions d’incomp
 2
 
 Le recours contre des actes du Grand Conseil et du Conseil-exécutif est irrecevable. Dans ce cas, le recours au Tribunal fédéral est ouvert (art. 88 de la loi
-du 17 juin 2005 sur le Tribunal fédéral [LTF]) 1).
+du 17 juin 2005 sur le Tribunal fédéral [LTF])1).
 Art. 163
 2. Instance de recours
 1
@@ -2462,10 +2462,10 @@ T1 Disposition transitoire de la modification du 19.11.2018 *
 Art. T1-1 * Péréquation financière et compensation des charges
 1
 Le transfert de charges entre le canton et les communes de 200'000 francs
-par année, résultant de l'abrogation de l’article 49, alinéa 2 LDP, est imputé à la
-compensation des charges à compter de l’entrée en vigueur de la présente
+par année, résultant de l'abrogation de l’article 49, alinéa 2 LDP, est imputé à
+la compensation des charges à compter de l’entrée en vigueur de la présente
 modification, conformément à l’article 29b de la loi du 27 novembre 2000 sur la
-péréquation financière et la compensation des charges (LPFC) 1).
+péréquation financière et la compensation des charges (LPFC) 8).
 
 A1 Annexe 1: à l'article 63, alinéa 1
 Art. A1-1
@@ -2502,7 +2502,7 @@ Fraubrunnen,
 19 Mattstetten,
 20 Meikirch,
 21 Moosseedorf,
-1)
+8)
 
 RSB 631.1
 
@@ -2861,12 +2861,52 @@ Entrée en vigueur
 06.11.2019
 06.11.2019
 16.12.2020
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 07.04.2021
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 01.07.2021
 
 Elément
@@ -2891,6 +2931,26 @@ Art. A2-1 al. 1, 18
 Art. A2-1 al. 1, 23
 Art. A2-1 al. 1, 26
 Art. A2-1 al. 1, 39
+Art. 32 al. 3
+Art. 33 al. 3
+Art. 43 al. 1
+Art. 54 al. 4
+Art. 56 al. 3
+Art. 58 al. 2, c
+Art. 60 al. 1
+Art. 64 al. 4
+Art. 79 al. 2
+Art. 79 al. 3
+Art. 94 al. 2
+Art. 102 al. 1
+Art. 103 al. 1
+Art. 118 al. 1
+Art. 120 al. 2
+Art. 124 al. 1
+Art. 132 al. 3
+Art. 136 al. 2
+Art. 155 al. 1
+Art. 156 al. 4
 Art. 58 al. 2, c
 
 modifié
@@ -2922,11 +2982,51 @@ abrogé
 abrogé
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 19-067
 19-067
 19-067
 20-140
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
+21-094
 21-033
 
 141.1
@@ -2948,37 +3048,37 @@ Art. 13 al. 2
 Art. 13 al. 3
 Art. 17 al. 1
 Art. 23 al. 3
+Art. 32 al. 3
+Art. 33 al. 3
 Art. 37a
 Art. 41 al. 1
 Art. 42 al. 1
 Art. 42 al. 3
+Art. 43 al. 1
 Art. 47 al. 2
 Art. 48 al. 3
 Art. 49 al. 2
 Art. 54 al. 4
+Art. 54 al. 4
+Art. 56 al. 3
 Art. 58 al. 2, c
+Art. 58 al. 2, c
+Art. 60 al. 1
+Art. 64 al. 4
 Art. 66 al. 5
 Art. 69
 Art. 73 al. 1
 Art. 79 al. 2
+Art. 79 al. 2
 Art. 79 al. 3
+Art. 79 al. 3
+Art. 94 al. 2
 Art. 101 al. 2
+Art. 102 al. 1
+Art. 103 al. 1
 Art. 109 al. 1
 Art. 109 al. 2
 Art. 109 al. 3
-Art. 110 al. 2
-Art. 111
-Art. 111 al. 1
-Art. 111 al. 1a
-Art. 111 al. 2
-Art. 121 al. 1
-Art. 121 al. 1a
-Art. 121 al. 2
-Art. 149
-Art. 149 al. 2
-Art. 150 al. 1
-Art. 151
-Art. 151 al. 1
 
 05.06.2012
 19.11.2018
@@ -2990,34 +3090,34 @@ Art. 151 al. 1
 19.11.2018
 19.11.2018
 19.11.2018
+08.03.2021
+08.03.2021
 19.11.2018
 19.11.2018
 19.11.2018
 19.11.2018
+08.03.2021
 19.11.2018
 19.11.2018
 19.11.2018
 19.11.2018
+08.03.2021
+08.03.2021
+08.03.2021
 07.04.2021
+08.03.2021
+08.03.2021
 19.11.2018
 19.11.2018
 19.11.2018
 19.11.2018
+08.03.2021
 19.11.2018
+08.03.2021
+08.03.2021
 19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
-19.11.2018
+08.03.2021
+08.03.2021
 19.11.2018
 19.11.2018
 19.11.2018
@@ -3033,34 +3133,34 @@ Entrée en vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+01.12.2021
+01.12.2021
 01.07.2019
 01.07.2019
 01.07.2019
 01.07.2019
+01.12.2021
 01.07.2019
 01.07.2019
 01.07.2019
 01.07.2019
+01.12.2021
+01.12.2021
+01.12.2021
 01.07.2021
+01.12.2021
+01.12.2021
 01.07.2019
 01.07.2019
 01.07.2019
 01.07.2019
+01.12.2021
 01.07.2019
+01.12.2021
+01.12.2021
 01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
-01.07.2019
+01.12.2021
+01.12.2021
 01.07.2019
 01.07.2019
 01.07.2019
@@ -3079,15 +3179,23 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 abrogé
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
 modifié
@@ -3095,21 +3203,13 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
-titre modifié
 modifié
-introduit
-abrogé
+modifié
+modifié
 modifié
 introduit
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
+introduit
 
 13-68
 19-035
@@ -3121,34 +3221,34 @@ modifié
 19-035
 19-035
 19-035
+21-094
+21-094
 19-035
 19-035
 19-035
 19-035
+21-094
 19-035
 19-035
 19-035
 19-035
+21-094
+21-094
+21-094
 21-033
+21-094
+21-094
 19-035
 19-035
 19-035
 19-035
+21-094
 19-035
+21-094
+21-094
 19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
-19-035
+21-094
+21-094
 19-035
 19-035
 19-035
@@ -3168,6 +3268,26 @@ Référence ROB
 19.11.2018
 19.11.2018
 19.11.2018
+19.11.2018
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
+19.11.2018
+08.03.2021
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+08.03.2021
+08.03.2021
+19.11.2018
+19.11.2018
 28.11.2018
 05.06.2012
 05.06.2012
@@ -3177,12 +3297,52 @@ Entrée en vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+01.07.2019
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
+01.07.2019
+01.12.2021
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.12.2021
+01.12.2021
+01.07.2019
+01.07.2019
 01.01.2019
 01.11.2013
 01.11.2013
 01.01.2020
 
+Art. 110 al. 2
+Art. 111
+Art. 111 al. 1
+Art. 111 al. 1a
+Art. 111 al. 2
+Art. 118 al. 1
+Art. 120 al. 2
+Art. 121 al. 1
+Art. 121 al. 1a
+Art. 121 al. 2
+Art. 124 al. 1
+Art. 132 al. 3
+Art. 136 al. 2
+Art. 149
+Art. 149 al. 2
+Art. 150 al. 1
+Art. 151
+Art. 151 al. 1
 Art. 152 al. 1
+Art. 155 al. 1
+Art. 156 al. 4
 Titre T1
 Art. T1-1
 Art. A1-1 al. 1, 11
@@ -3201,6 +3361,26 @@ Art. A2-1 al. 1, 41
 Art. A2-1 al. 1, 43
 
 modifié
+titre modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 abrogé
@@ -3209,6 +3389,26 @@ abrogé
 introduit
 
 19-035
+19-035
+19-035
+19-035
+19-035
+21-094
+21-094
+19-035
+19-035
+19-035
+21-094
+21-094
+21-094
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+21-094
+21-094
 19-035
 19-035
 18-100
