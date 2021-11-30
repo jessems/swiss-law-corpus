@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211129/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211129-de-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 29. November 2021)
+vom 19. Juni 2020 (Stand am 1. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
