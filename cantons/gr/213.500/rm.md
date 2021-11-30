@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/208081/rm"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/211114/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart il stadi civil dal chantun Grischun
 (OSCC)
-dals 20-03-2007 (versiun dals 01-07-2018)
+dals 20-03-2007 (versiun dals 01-12-2021)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 20 da la lescha
 introductiva tar il cudesch civil svizzer2)
@@ -40,7 +40,7 @@ Müstair;
 Partenz/Tavau;
 9. * Surselva cun sedia uffiziala a Glion, cumpigliond la regiun Surselva;
 10. * Bernina cun sedia uffiziala a Puschlav, cumpigliond la regiun Bernina;
-11. * Viamala cun sedia uffiziala a Cazas, cumpigliond la regiun Viamala.
+11. * Viamala cun sedia uffiziala a Tusaun, cumpigliond la regiun Viamala.
 12. * …
 13. * …
 1)
@@ -350,6 +350,7 @@ Conclus
 12-12-2017
 12-12-2017
 20-02-2018
+16-11-2021
 
 Entrada en vigur
 01-04-2007
@@ -394,6 +395,7 @@ Entrada en vigur
 01-01-2018
 01-01-2018
 01-07-2018
+01-12-2021
 
 Element
 relasch
@@ -438,6 +440,7 @@ Art. 1 al. 2, 10.
 Art. 14a
 Art. 14b
 Art. 14a al. 1
+Art. 1 al. 2, 11.
 
 Modificaziun
 emprima versiun
@@ -482,6 +485,7 @@ midada
 integraziun
 integraziun
 midada
+midada
 
 Publicaziun en la CUL
 2015-043
@@ -519,6 +523,7 @@ Publicaziun en la CUL
 2017-044
 2017-044
 2018-003
+2021-040
 
 7
 
@@ -541,6 +546,7 @@ Art. 1 al. 2, 8.
 Art. 1 al. 2, 9.
 Art. 1 al. 2, 10.
 Art. 1 al. 2, 10.
+Art. 1 al. 2, 11.
 Art. 1 al. 2, 11.
 Art. 1 al. 2, 12.
 Art. 1 al. 2, 13.
@@ -588,6 +594,7 @@ Conclus
 01-12-2015
 12-12-2017
 01-12-2015
+16-11-2021
 01-12-2015
 01-12-2015
 01-12-2015
@@ -632,6 +639,7 @@ Entrada en vigur
 01-01-2016
 01-01-2018
 01-01-2016
+01-12-2021
 01-01-2016
 01-01-2016
 01-01-2016
@@ -661,6 +669,7 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+midada
 midada
 midada
 midada
@@ -718,6 +727,7 @@ Publicaziun en la CUL
 2015-043
 2017-044
 2015-043
+2021-040
 2015-043
 2015-043
 2015-043
