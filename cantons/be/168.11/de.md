@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/123347/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 168.11
 
 Kantonales Anwaltsgesetz (KAG)
-vom 28.03.2006 (Stand 01.06.2013)
+vom 28.03.2006 (Stand 01.12.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 14 und 34 des Bundesgesetzes vom 23. Juni 2000 über die
@@ -93,9 +93,9 @@ weitere Befugnisse der Präsidentin oder des Präsidenten der Prüfungskommissio
 Art. 5
 Eignungsprüfung und Prüfungsgespräch
 1
-Die Prüfungskommission führt die Eignungsprüfung nach Artikel 31 BGFA und
-das Gespräch zur Prüfung der beruflichen Fähigkeiten nach Artikel 32 BGFA
-durch.
+Die Prüfungskommission führt die Eignungsprüfung nach Artikel 31 BGFA
+und das Gespräch zur Prüfung der beruflichen Fähigkeiten nach Artikel 32
+BGFA durch.
 2
 
 a
@@ -245,8 +245,8 @@ Art. 16
 Besetzung
 1
 Zur Behandlung einzelner Geschäfte setzt sich die Anwaltsaufsichtsbehörde
-jeweils aus der oder dem Vorsitzenden und der erforderlichen Anzahl Mitglieder
-zusammen, die in gleicher Zahl aus Richterinnen und Richtern und aus Vertreterinnen und Vertretern der Anwaltschaft bestellt werden. *
+jeweils aus der oder dem Vorsitzenden und der erforderlichen Anzahl Mitglieder zusammen, die in gleicher Zahl aus Richterinnen und Richtern und aus
+Vertreterinnen und Vertretern der Anwaltschaft bestellt werden. *
 2
 
 Sie entscheidet
@@ -256,8 +256,8 @@ a
 in Siebnerbesetzung über Disziplinarsanktionen gemäss Artikel 17 Absatz
 1 Buchstaben d und e BGFA,
 b
-in Fünferbesetzung über Disziplinarsanktionen gemäss Artikel 17 Absatz 1
-Buchstaben a , b und c BGFA,
+in Fünferbesetzung über Disziplinarsanktionen gemäss Artikel 17 Absatz
+1 Buchstaben a , b und c BGFA,
 c
 in Dreierbesetzung in den übrigen Fällen.
 3
@@ -354,10 +354,11 @@ Kenntnisnahme zuzustellen.
 Art. 25
 Hinweis im Geschäftsverkehr
 1
-Die im Anwaltsregister eingetragenen Anwältinnen und Anwälte verwenden im
-Geschäftsverkehr den Hinweis «Eingetragen im Anwaltsregister des Kantons
-Bern» oder «Eingetragen im Anwaltsregister» in Verbindung mit der Geschäftsadresse und einem allfälligen Hinweis auf die Mitgliedschaft im kantonalen
-oder schweizerischen Anwaltsverband.
+Die im Anwaltsregister eingetragenen Anwältinnen und Anwälte verwenden
+im Geschäftsverkehr den Hinweis «Eingetragen im Anwaltsregister des
+Kantons Bern» oder «Eingetragen im Anwaltsregister» in Verbindung mit der
+Geschäftsadresse und einem allfälligen Hinweis auf die Mitgliedschaft im
+kantonalen oder schweizerischen Anwaltsverband.
 2
 
 Während der Dauer eines Berufsausübungsverbotes darf der Hinweis auf den
@@ -372,12 +373,12 @@ Löschung
 Wenn eine Voraussetzung für den Registereintrag nicht mehr erfüllt ist, verfügt die Anwaltsaufsichtsbehörde die Löschung. *
 2
 
-Gerichte, Verwaltungs- und Strafverfolgungsbehörden melden Vorfälle der Anwaltsaufsichtsbehörde, wenn diese die Löschung der Anwältin oder des Anwalts aus dem Anwaltsregister zur Folge haben könnten. *
+Gerichte, Verwaltungs- und Strafverfolgungsbehörden melden Vorfälle der
+Anwaltsaufsichtsbehörde, wenn diese die Löschung der Anwältin oder des Anwalts aus dem Anwaltsregister zur Folge haben könnten. *
 Art. 28
 Veröffentlichung
 1
-Die Eintragung und die Löschung einer Anwältin oder eines Anwalts im Anwaltsregister werden im Amtsblatt des Kantons Bern und im Feuille officielle du
-Jura bernois veröffentlicht.
+Die Eintragung und die Löschung einer Anwältin oder eines Anwalts im Anwaltsregister werden im kantonalen Amtsblatt veröffentlicht. *
 2
 
 Die Namen und Geschäftsadressen der im Anwaltsregister eingetragenen Anwältinnen und Anwälte werden veröffentlicht. Für die Veröffentlichung im Internet trifft die Anwaltsaufsichtsbehörde die technischen und organisatorischen
@@ -387,14 +388,15 @@ Kosten
 1
 Die Kosten für das Verfahren vor der Anwaltsaufsichtsbehörde trägt die Anwältin oder der Anwalt. *
 
-168.11
-
-8
-
 6 EU/EFTA-Anwaltsliste
 Art. 30
 1
 Gesuche um Eintragung in die Liste der Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der EFTA nach Artikel 28 BGFA sind an die Anwaltsaufsichtsbehörde zu richten. *
+
+168.11
+
+8
+
 2
 
 Die Anwaltsaufsichtsbehörde verfügt die Eintragung in die Anwaltsliste, wenn
@@ -428,11 +430,6 @@ Berufspflichten verletzen könnten, richtet sich nach Artikel 15 BGFA. *
 4
 
 Die Anwaltsaufsichtsbehörde kann das Verfahren auch von Amtes wegen einleiten. *
-
-9
-
-168.11
-
 Art. 33
 Eröffnung des Disziplinarverfahrens
 1
@@ -442,6 +439,11 @@ der Anwaltsaufsichtsbehörde in der Regel eine Stellungnahme zu den Vorwürfen b
 
 Wenn die Meldung oder Anzeige offensichtlich unbegründet ist oder die Anwältin oder der Anwalt der Aufsicht der Anwaltsaufsichtsbehörde nicht untersteht, kann ohne Stellungnahme von der Eröffnung eines Disziplinarverfahrens
 abgesehen werden. *
+
+9
+
+168.11
+
 3
 
 Von der Eröffnung eines Disziplinarverfahrens kann die Anwaltsaufsichtsbehörde ebenfalls absehen, wenn aufgrund der Stellungnahme der Anwältin oder
@@ -477,11 +479,6 @@ Anwalt weder Anspruch auf Parteikostenersatz noch auf Parteientschädigung.
 
 Wird von der Eröffnung eines Verfahrens abgesehen, hat die Anwältin oder
 der Anwalt in der Regel weder Anspruch auf Parteikostenersatz noch auf Parteientschädigung. *
-
-168.11
-
-10
-
 3
 
 Wird das Verfahren aufgehoben, hat die Anwältin oder der Anwalt Anspruch
@@ -490,6 +487,11 @@ auf eine angemessene Parteientschädigung. Ein Anspruch auf Parteikostenersatz b
 
 Parteikostenersatz und Parteientschädigung können verweigert oder herabgesetzt werden, wenn die Anwältin oder der Anwalt das Verfahren mutwillig
 oder grobfahrlässig veranlasst oder dessen Durchführung in rechtlich vorwerfbarer Weise erschwert hat.
+
+168.11
+
+10
+
 5
 
 Die anzeigende Person kann zur Bezahlung des Parteikostenersatzes oder
@@ -511,10 +513,9 @@ wenn das Interesse der Anwältin oder des Anwalts an der Offenbarung wesentlich 
 der Geheimhaltung. *
 2
 
-Das Interesse an der Offenbarung ist insbesondere höher zu gewichten, wenn
-das Berufsgeheimnis die Anwältin oder den Anwalt daran hindert, sich in einem
-gegen sie oder ihn geführten Straf- oder Disziplinarverfahren zu verteidigen,
-Angriffe gegen die Ehre zurückzuweisen oder einen ungerechtfertigten erheblichen Vermögensnachteil abzuwenden.
+Das Interesse an der Offenbarung ist insbesondere höher zu gewichten,
+wenn das Berufsgeheimnis die Anwältin oder den Anwalt daran hindert, sich in
+einem gegen sie oder ihn geführten Straf- oder Disziplinarverfahren zu verteidigen, Angriffe gegen die Ehre zurückzuweisen oder einen ungerechtfertigten erheblichen Vermögensnachteil abzuwenden.
 3
 
 Kann die Einwilligung nicht eingeholt werden, entscheidet die Anwaltsaufsichtsbehörde unter Berücksichtigung des mutmasslichen Willens der Auftraggeberin oder des Auftraggebers. *
@@ -523,10 +524,6 @@ Kosten
 1
 Die Verfahrenskosten werden der unterliegenden Partei auferlegt, es sei
 denn, die besonderen Umstände rechtfertigten eine andere Verlegung.
-
-11
-
-168.11
 
 9 Honorar und Parteikostenersatz
 Art. 40
@@ -538,6 +535,11 @@ Auftraggeberin oder dem Auftraggeber massgebend.
 
 Besteht keine Honorarvereinbarung, ist die Tarifordnung gemäss Artikel 41
 anwendbar. Die wirtschaftlichen Verhältnisse der Auftraggeberin oder des Auftraggebers können bei der Bemessung des Honorars berücksichtigt werden.
+
+11
+
+168.11
+
 3
 
 Die Pflicht der Anwältin oder des Anwalts, die Auftraggeberin oder den Auftraggeber über die Grundsätze der Rechnungsstellung aufzuklären und über
@@ -567,10 +569,6 @@ sich der Parteikostenersatz ohne Rücksicht auf den Streitwert nach der Bedeutun
 
 Der Parteikostenersatz kann von der Höhe des Honorars abweichen.
 
-168.11
-
-12
-
 10 Amtlich bestellte Anwältinnen und Anwälte
 Art. 42 *
 Entschädigung
@@ -584,6 +582,11 @@ Drittel erhöht werden.
 3
 
 Die Aufwendungen für die Erlangung des Rechts auf unentgeltliche Rechtspflege sind nach den gleichen Regeln zu entschädigen. *
+
+168.11
+
+12
+
 4
 
 Der Regierungsrat regelt den Stundenansatz durch Verordnung. Dieser beträgt mindestens 190 Franken und höchstens 260 Franken.
@@ -614,10 +617,6 @@ Rechtsmittel
 Der Rechtsschutz gegen Entscheide über die Höhe der Entschädigung richtet
 sich nach dem jeweils anwendbaren Prozessrecht.
 
-13
-
-168.11
-
 11 Strafbestimmungen
 Art. 44
 1
@@ -637,6 +636,10 @@ eine andere anwaltliche Berufsbezeichnung führt, ohne nach den Artikeln
 11, 24, 27 Absatz 2 und 33 BGFA dazu berechtigt zu sein,
 sich im Geschäftsverkehr fälschlicherweise als im Anwaltsregister eingetragen bezeichnet.
 
+13
+
+168.11
+
 12 Übergangs- und Schlussbestimmungen
 Art. 45
 Führung der Berufsbezeichnung
@@ -653,36 +656,21 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
-1)
-2)
-
-3)
-
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 1)):
-Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
-Zivil- und Strafsachen (GOG2)):
-Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG 3)):
-
-BSG 155.21
-Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
-Staatsanwaltschaft; BSG 161.1
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
-
-168.11
 4.
 5.
 6.
 7.
 8.
 
-14
-
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 1)):
+Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
+Zivil- und Strafsachen (GOG2)):
+Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG 3)):
 Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO 4) ):
-Gesetz vom 15. März 1995 über das Strafverfahren (StrV 2) ):
-Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG3) ):
-Staatsbeitragsgesetz vom 16. September 1992 (StBG 4)):
-Gesetz vom 3. Oktober 1965 über die Enteignung 5):
+Gesetz vom 15. März 1995 über das Strafverfahren (StrV 5) ):
+Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG6) ):
+Staatsbeitragsgesetz vom 16. September 1992 (StBG 7)):
+Gesetz vom 3. Oktober 1965 über die Enteignung 8):
 
 Art. 48
 Aufhebung von Erlassen
@@ -693,6 +681,37 @@ Folgende Erlasse werden aufgehoben:
 
 Gesetz vom 6. Februar 1984 über die Fürsprecher (FG) (BSG 168.11),
 Dekret vom 6. November 1973 über die Anwaltsgebühren (BSG 168.81).
+
+1)
+
+BSG 155.21
+Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+BSG 641.1
+BSG 711.0
+
+2)
+
+3)
+4)
+
+5)
+
+6)
+
+7)
+8)
+
+168.11
+
+14
 
 Art. 49
 Inkrafttreten
@@ -713,27 +732,9 @@ Zeitpunkt abgeschlossen wird, richtet sich nach dem neuem Recht.
 
 Bern, 28. März 2006
 
-4)
-
-2)
-
-3)
-
-4)
-5)
-
 Im Namen des Grossen Rates
 Der Präsident: Koch
 Der Vizestaatsschreiber: Krähenbühl
-
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-BSG 641.1
-BSG 711.0
 
 15
 
@@ -964,23 +965,28 @@ BAG-Fundstelle
 Beschluss
 20.11.2012
 20.11.2012
+08.03.2021
 
 16
 Inkrafttreten
 01.06.2013
 01.06.2013
+01.12.2021
 
 Element
 Art. 42 Abs. 3
 Art. 42a Abs. 2
+Art. 28 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
 13-23
 13-23
+21-094
 
 17
 
@@ -1007,6 +1013,7 @@ Art. 26 Abs. 1
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 2
+Art. 28 Abs. 1
 Art. 28 Abs. 2
 Art. 29 Abs. 1
 Art. 30 Abs. 1
@@ -1029,7 +1036,6 @@ Art. 42
 Art. 42 Abs. 3
 Art. 42a
 Art. 42a Abs. 2
-Art. 43
 
 Beschluss
 28.03.2006
@@ -1051,6 +1057,7 @@ Beschluss
 09.06.2010
 17.01.2007
 09.06.2010
+08.03.2021
 09.06.2010
 09.06.2010
 09.06.2010
@@ -1073,7 +1080,6 @@ Beschluss
 20.11.2012
 09.06.2010
 20.11.2012
-09.06.2010
 
 Inkrafttreten
 01.01.2007
@@ -1095,6 +1101,7 @@ Inkrafttreten
 01.01.2011
 01.03.2007
 01.01.2011
+01.12.2021
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1117,7 +1124,6 @@ Inkrafttreten
 01.06.2013
 01.01.2011
 01.06.2013
-01.01.2011
 
 Änderung
 Erstfassung
@@ -1159,8 +1165,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -1183,6 +1189,7 @@ BAG-Fundstelle
 10-115
 07-23
 10-115
+21-094
 10-115
 10-115
 10-115
@@ -1205,10 +1212,10 @@ BAG-Fundstelle
 13-23
 10-115
 13-23
-10-115
 
 168.11
 Element
+Art. 43
 Titel T1
 Art. T1-1
 
@@ -1216,15 +1223,19 @@ Art. T1-1
 Beschluss
 09.06.2010
 09.06.2010
+09.06.2010
 
 Inkrafttreten
 01.01.2011
 01.01.2011
+01.01.2011
 
 Änderung
+geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+10-115
 10-115
 10-115
