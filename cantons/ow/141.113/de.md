@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.113"
 title: "Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung"
 lang: "de"
-version: "2021-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/1506/show_as_json"
+version: "2021-12-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/1536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12844"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Arbeitszeit bei der kantonalen Verwaltung
 
-vom 19.08.2008 (Stand 01.03.2021)
+vom 19.08.2008 (Stand 01.12.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -98,7 +98,7 @@ beschliesst:
 
 <sup>1</sup> Sind Mitarbeitende am Erscheinen zur Arbeit verhindert, so haben sie dies unter Angabe des Grundes, wenn möglich im Voraus, der vorgesetzten Person zu melden.
 
-<sup>2</sup> Absenzen infolge Krankheit oder Unfall, die mehr als drei Arbeitstage dauern, sind durch ein ärztliches Zeugnis zu belegen.
+<sup>2</sup> … \*
 
 ###### Art. 8 Zeiterfassung
 
@@ -211,7 +211,8 @@ Geändert durch:
 
 - Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 84),
 - Nachtrag vom 19. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019, 20),
-- Nachtrag vom 26. Februar (richtig Januar) 2021, in Kraft seit 1. März 2021 (OGS 2021, 10)
+- Nachtrag vom 26. Februar (richtig Januar) 2021, in Kraft seit 1. März 2021 (OGS 2021, 10),
+- Nachtrag vom 19. Oktober 2021, in Kraft seit 1. Dezember 2021 (OGS 2021, 33)
 
 OGS 2008, 65 und 69
 
@@ -224,6 +225,7 @@ OGS 2008, 65 und 69
 | 19.02.2019 | 01.07.2019 | Art. 3 Abs. 2 | geändert | OGS 2019, 20 |
 | 19.02.2019 | 01.07.2019 | Art. 6 Abs. 1, k. | aufgehoben | OGS 2019, 20 |
 | 26.02.2021 | 01.03.2021 | Art. 4 Abs. 2 | geändert | OGS 2021, 10 |
+| 19.10.2021 | 01.12.2021 | Art. 7 Abs. 2 | aufgehoben | OGS 2021, 33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -234,6 +236,7 @@ OGS 2008, 65 und 69
 | Art. 3a | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 84 |
 | Art. 4 Abs. 2 | 26.02.2021 | 01.03.2021 | geändert | OGS 2021, 10 |
 | Art. 6 Abs. 1, k. | 19.02.2019 | 01.07.2019 | aufgehoben | OGS 2019, 20 |
+| Art. 7 Abs. 2 | 19.10.2021 | 01.12.2021 | aufgehoben | OGS 2021, 33 |
 
 [^1]: GDB 141.11
 [^2]: Art. 13 Personalverordnung (GDB 141.11)
