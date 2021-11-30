@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200824/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 portant introduction à la loi fédérale du 16 décembre 1983 sur
 l'acquisition d'immeubles par des personnes à l'étranger (Li LFAIE)
-du 25.09.1988 (état au 01.04.2021)
+du 25.09.1988 (état au 01.12.2021)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 36 de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE1)),
@@ -65,7 +65,7 @@ RS 211.412.41
 
 3
 
-La procédure de recours est régie par les dispositions de la loi sur la procédure et la juridiction administratives1), pour autant que le droit fédéral n'en dispose pas autrement. *
+La procédure de recours est régie par les dispositions de la loi sur la procédure et la juridiction administratives3), pour autant que le droit fédéral n'en dispose pas autrement. *
 Art. 4
 Surveillance
 1
@@ -74,19 +74,19 @@ Art. 5
 Juge civil et juge pénal
 1
 La compétence du juge civil pour connaître des actions au sens de l'article
-26s LFAIE2) et celle du juge pénal pour connaître des infractions au sens de
-l'article 28ss LFAIE3) demeurent réservées.
+26s LFAIE4) et celle du juge pénal pour connaître des infractions au sens de
+l'article 28ss LFAIE5) demeurent réservées.
 
 2 Motifs d'autorisation, restrictions
 Art. 6
 Motifs d'autorisation
 1
 L'autorisation est accordée lorsque toutes les conditions énumérées à l'article
-8 LFAIE4) sont remplies.
+8 LFAIE6) sont remplies.
 2
 
 En outre, l'autorisation est accordée lorsque l'immeuble sert de résidence
-principale à une personne physique au lieu de son domicile légalement constitué et effectif, tant que celui-ci subsiste (art. 9, 1 er al. lettre b LFAIE5)).
+principale à une personne physique au lieu de son domicile légalement constitué et effectif, tant que celui-ci subsiste (art. 9, 1 er al. lettre b LFAIE7)).
 3
 
 De plus, dans les communes à vocation touristique, l'acquisition d'un logement de vacances ou d'un appartement dans un apparthôtel peut être autorisée dans les limites du contingent cantonal (art. 9, 2e al. LFAIE).
@@ -100,11 +100,11 @@ quelles sont les communes à vocation touristique au sens de l'article 9, 3 e al
 Elle consulte la Direction des travaux publics et des transports et demande
 l’approbation du Conseil fédéral. *
 
-1)
-2)
 3)
 4)
 5)
+6)
+7)
 
 RSB 155.21
 RS 211.412.41
@@ -123,7 +123,7 @@ La liste des communes à vocation touristique est publiée dans le bulletin des
 lois.
 2
 
-Elle est en outre publiée une fois par an dans la Feuille officielle cantonale. *
+Elle est en outre publiée une fois par an dans la feuille officielle cantonale. *
 
 3
 
@@ -233,9 +233,7 @@ de l'autorité communale du lieu de situation de l'immeuble,
 
 215.126.1
 
-b*
-
-du service compétent de la Direction de l’économie, de l’énergie et de
+b * du service compétent de la Direction de l’économie, de l’énergie et de
 l’environnement, dans la mesure où il doit être fait recours au contingent
 cantonal d'autorisations,
 c
@@ -654,6 +652,7 @@ Entrée en vigueur
 17.02.2021
 17.02.2021
 17.02.2021
+08.03.2021
 
 01.04.2021
 01.04.2021
@@ -666,6 +665,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.12.2021
 
 Elément
 
@@ -699,6 +699,7 @@ Art. 14 al. 2, b
 Art. 15
 Art. 15 al. 1
 Art. 15 al. 2
+Art. 8 al. 2
 
 introduit
 
@@ -741,6 +742,7 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
 
 21-016
 21-016
@@ -753,6 +755,7 @@ modifié
 21-016
 21-016
 21-016
+21-094
 
 215.126.1
 
@@ -781,6 +784,7 @@ Référence ROB
 28.03.2006
 17.02.2021
 17.02.2021
+08.03.2021
 30.06.1993
 29.10.1997
 17.02.2021
@@ -813,6 +817,7 @@ Entrée en vigueur
 01.01.2010
 01.04.2021
 01.04.2021
+01.12.2021
 01.01.1993
 01.01.1998
 01.04.2021
@@ -844,6 +849,7 @@ Art. 7 al. 1
 Art. 7 al. 2
 Art. 7 al. 2
 Art. 8 al. 2
+Art. 8 al. 2
 Art. 9 al. 2
 Art. 9 al. 2
 Art. 9 al. 2
@@ -869,8 +875,6 @@ Art. A1-1 al. 1, d,
 3.
 Art. A1-1 al. 1, d,
 4.
-Art. A1-1 al. 1, d,
-6.
 
 première version
 modifié
@@ -880,6 +884,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -917,6 +922,7 @@ introduit
 08-134
 21-016
 21-016
+21-094
 1993 d 472 | f 494
 97-94
 21-016
@@ -966,14 +972,6 @@ modifié
 
 02-56
 
-22.09.1997
-
-26.01.1998
-
-introduit
-
-98-1
-
 11
 
 215.126.1
@@ -986,11 +984,13 @@ Modification
 
 Référence ROB
 
-29.04.2005
+22.09.1997
 
 Entrée en vigueur
-25.07.2005
+26.01.1998
 
+Art. A1-1 al. 1, d,
+6.
 Art. A1-1 al. 1, d,
 7.
 Art. A1-1 al. 1, d,
@@ -1017,6 +1017,14 @@ Art. A1-1 al. 1, i,
 4.
 Art. A1-1 al. 1, k,
 4.
+
+introduit
+
+98-1
+
+29.04.2005
+
+25.07.2005
 
 introduit
 
