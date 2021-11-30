@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.1"
 title: "Gesetz über die Organisation des Staatsrates und der Verwaltung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/4991/show_as_json"
+version: "2021-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.1/versions/6968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5914"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'organisation du Conseil d'Etat et de l'administration
 
 (LOCEA)
 
-du 16.10.2001 (version entrée en vigueur le 01.01.2017)
+du 16.10.2001 (version entrée en vigueur le 01.12.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -58,7 +58,7 @@ Décrète:
 <sup>1</sup> Le Conseil d'Etat conduit la politique et dirige les affaires publiques du canton, en accomplissant notamment les tâches suivantes:
 
 - a) il prend les initiatives propres à assurer le développement durable du canton et veille à l'épanouissement de sa population;
-- b) il planifie les activités de l'Etat, notamment en adoptant simultanément un programme gouvernemental et un plan financier de législature qu'il transmet au Grand Conseil pour que celui-ci en prenne acte;
+- b) il planifie les activités de l'Etat, notamment en adoptant un programme gouvernemental et un plan financier de législature qu'il transmet au Grand Conseil pour que celui-ci en prenne acte; le plan financier est présenté 10 mois après l'entrée en fonction des membres du Conseil d'Etat;
 - c) il assume la gestion des finances de l'Etat, conformément à la législation en la matière;
 - d) il veille au maintien de l'ordre et de la sécurité publics;
 - e) il veille à la collaboration et à la coordination avec la Confédération, les autres cantons, les régions limitrophes et les communes, ainsi qu'avec l'étranger;
@@ -143,7 +143,7 @@ Décrète:
 
 <sup>1</sup> Les membres du Conseil d'Etat sont élus et assermentés conformément aux dispositions de la Constitution, de la loi sur l'exercice des droits politiques et de la loi sur le Grand Conseil.
 
-<sup>2</sup> Ils entrent en fonction dès leur assermentation.
+<sup>2</sup> Ils entrent en fonction le premier jour du mois suivant leur assermentation.
 
 <sup>3</sup> Les membres sortants restent en charge en principe jusqu'à l'entrée en fonction de leurs successeur-e-s.
 
@@ -409,13 +409,23 @@ Décrète:
 - b) de l'équilibre matériel et politique entre les Directions;
 - c) des relations avec les autres cantons et la Confédération.
 
-###### Art. 47 Directions – Répartition
+###### Art. 47 Répartition des Directions – Principes
 
 <sup>1</sup> Le Conseil d'Etat répartit les Directions entre ses membres au début de chaque législature et chaque fois que les circonstances le justifient, notamment en cas de renouvellement partiel.
 
 <sup>2</sup> Il désigne parmi ses membres un suppléant ou une suppléante à chaque chef-fe de Direction.
 
 <sup>3</sup> Lors de la répartition, le Conseil d'Etat tient compte, dans la mesure du possible, des souhaits de ses membres; toutefois, ceux-ci sont tenus d'accepter la Direction et la suppléance qui leur sont attribuées.
+
+###### Art. 47a Répartition des Directions – Procédure en cas d'élection
+
+<sup>1</sup> A la suite d'une élection, les membres du Conseil d'Etat nouvellement constitué se réunissent à bref délai pour organiser la répartition des Directions et des suppléances. Ils disposent à cet effet de l'assistance de la Chancellerie d'Etat.
+
+<sup>2</sup> Lorsque la répartition fait suite à une élection générale, la séance est présidée par le vice-président ou la vice-présidente en fonction, à condition que cette personne ait été réélue. A défaut, la présidence est assurée par le doyen ou la doyenne de fonction; au besoin, l'article 16 sur la préséance est applicable.
+
+<sup>3</sup> Lorsque la répartition fait suite à une élection complémentaire, la présidence de la séance est régie par les règles ordinaires (art. 22 et 24).
+
+<sup>4</sup> La répartition des Directions et des suppléances est arrêtée formellement après la prise de fonction du Conseil d'Etat nouvellement constitué. Elle peut toutefois être communiquée au public dès qu'elle est connue.
 
 ###### Art. 48 Chancellerie d'Etat
 
@@ -725,6 +735,10 @@ BL/AGS 2001 f 445 / d 451
 | 09.09.2009 | Art. 41 | modifié | 01.01.2011 | 2009_096 |
 | 04.10.2016 | Art. 12 | modifié | 01.01.2017 | 2016_123 |
 | 04.10.2016 | Art. 54 | modifié | 01.01.2017 | 2016_123 |
+| 07.09.2021 | Art. 3 al. 1, b) | modifié | 01.12.2021 | 2021_107 |
+| 07.09.2021 | Art. 11 al. 2 | modifié | 01.12.2021 | 2021_107 |
+| 07.09.2021 | Art. 47 | titre modifié | 01.12.2021 | 2021_107 |
+| 07.09.2021 | Art. 47a | introduit | 01.12.2021 | 2021_107 |
 
 # Tableau des modifications – Par article
 
@@ -733,12 +747,14 @@ BL/AGS 2001 f 445 / d 451
 | Acte | acte de base | 16.10.2001 | 01.01.2002 | BL/AGS 2001 f 445 / d 451 |
 | Préambule | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 2 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
+| Art. 3 al. 1, b) | modifié | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 5 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 6a | introduit | 12.06.2007 | 01.01.2008 | 2007_066 |
 | Art. 7 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 8 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 9 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 11 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
+| Art. 11 al. 2 | modifié | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 12 | modifié | 15.06.2004 | 01.09.2004 | 2004_075 |
 | Art. 12 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 12 | modifié | 04.10.2016 | 01.01.2017 | 2016_123 |
@@ -760,6 +776,8 @@ BL/AGS 2001 f 445 / d 451
 | Art. 39 | modifié | 06.09.2006 | 01.01.2007 | 2006_099 |
 | Art. 41 | modifié | 09.09.2009 | 01.01.2011 | 2009_096 |
 | Art. 46 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
+| Art. 47 | titre modifié | 07.09.2021 | 01.12.2021 | 2021_107 |
+| Art. 47a | introduit | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 48 | modifié | 19.11.2004 | 01.06.2005 | 2004_141 |
 | Art. 48 | modifié | 05.09.2006 | 01.01.2007 | 2006_083 |
 | Art. 54 | modifié | 04.10.2016 | 01.01.2017 | 2016_123 |
