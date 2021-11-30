@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200824/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den
 Erwerb von Grundstücken durch Personen im Ausland (EG BewG)
-vom 25.09.1988 (Stand 01.04.2021)
+vom 25.09.1988 (Stand 01.12.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 36 des Bundesgesetzes vom 16. Dezember 1983 über den
-Erwerb von Grundstücken durch Personen im Ausland (BewG)1),
+Erwerb von Grundstücken durch Personen im Ausland (BewG) 1),
 auf Antrag des Regierungsrats,
 beschliesst:
 
@@ -123,7 +123,7 @@ SR 211.412.41
 
 2
 
-Sie wird zusätzlich einmal jährlich im Kantonalen Amtsblatt veröffentlicht. *
+Sie wird zusätzlich einmal jährlich im kantonalen Amtsblatt veröffentlicht. *
 
 3
 
@@ -132,7 +132,7 @@ Die gesperrten Gemeinden werden besonders gekennzeichnet.
 Art. 9
 Einschränkungen nach Gemeinderecht
 1
-Die Fremdenverkehrsgemeinden können durch Beschluss der Stimmberechtigten die in Artikel 13 Absatz 1 BewG 1) festgehaltenen Einschränkungen einführen, namentlich eine befristete Bewilligungssperre für den Erwerb von Ferienwohnungen und Wohneinheiten in einem Apparthotel beschliessen.
+Die Fremdenverkehrsgemeinden können durch Beschluss der Stimmberechtigten die in Artikel 13 Absatz 1 BewG 2) festgehaltenen Einschränkungen einführen, namentlich eine befristete Bewilligungssperre für den Erwerb von Ferienwohnungen und Wohneinheiten in einem Apparthotel beschliessen.
 2
 
 Die Beschlüsse der Stimmberechtigten sind der zuständigen Stelle der
@@ -153,7 +153,7 @@ Allgemeines
 Die Grundsatzbewilligung legt fest, wie viele Ferienwohnungen bzw. Wohneinheiten einer Überbauung an Personen im Ausland verkauft werden dürfen.
 2
 
-Es besteht kein Rechtsanspruch auf eine Zuteilung aus dem kantonalen Kontingent; vorbehalten bleiben Härtefälle nach Artikel 8 Absatz 3 BewG 2).
+Es besteht kein Rechtsanspruch auf eine Zuteilung aus dem kantonalen Kontingent; vorbehalten bleiben Härtefälle nach Artikel 8 Absatz 3 BewG 3).
 Art. 11
 Kontingentszuteilung
 1
@@ -168,8 +168,8 @@ Prozent ausgeschöpft werden.
 a
 b
 
-1)
 2)
+3)
 
 Die Zuteilung des Kontingents im Einzelfall ist nur anfechtbar
 im Rahmen der Grundsatzbewilligung oder
@@ -223,10 +223,8 @@ Abklärungen zu treffen.
 Er hat einen Mitbericht bzw. Vorentscheid einzuholen:
 
 a
-b*
-
 bei der Gemeindebehörde am Ort der gelegenen Sache,
-bei der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion,
+b * bei der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion,
 sofern das kantonale Bewilligungskontingent beansprucht werden soll,
 c
 bei andern eidgenössischen und kantonalen Amtsstellen, sofern dies im
@@ -247,7 +245,7 @@ Statistik *
 1
 Das Grundbuchamt überweist dem Regierungsstatthalter zuhanden des Bundesamtes für Justiz die Formulare gemäss der eidgenössischen Verordnung
 vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im
-Ausland (BewV)1). *
+Ausland (BewV)2). *
 2
 
 Der Regierungsstatthalter meldet der zuständigen Stelle der Wirtschafts-,
@@ -266,7 +264,7 @@ wird aufgehoben.
 Art. 18
 Inkrafttreten
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 3) dieses Gesetzes.
 
 A1 Anhang 1
 Art. A1-1
@@ -276,8 +274,8 @@ a
 b
 
 c
-1)
 2)
+3)
 
 Amtsbezirk Biel
 1. Biel¹
@@ -652,6 +650,7 @@ Inkrafttreten
 17.02.2021
 17.02.2021
 17.02.2021
+08.03.2021
 
 01.04.2021
 01.04.2021
@@ -664,6 +663,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.12.2021
 
 Element
 Art. A1-1 Abs. 1,
@@ -673,8 +673,8 @@ Art. 7 Abs. 2
 Art. 15 Abs. 1
 Art. A1-1 Abs. 1,
 d, 16.
-Art. A1-1 Abs. 1, i,
-4.
+Art. A1-1 Abs. 1,
+i, 4.
 Art. 1 Abs. 2
 Art. 7 Abs. 1
 Art. A1-1 Abs. 1,
@@ -690,6 +690,7 @@ Art. 14 Abs. 2, b
 Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 2
+Art. 8 Abs. 2
 
 Änderung
 eingefügt
@@ -730,6 +731,7 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 
 21-016
 21-016
@@ -742,6 +744,7 @@ geändert
 21-016
 21-016
 21-016
+21-094
 
 215.126.1
 
@@ -762,6 +765,7 @@ Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 2
+Art. 8 Abs. 2
 Art. 8 Abs. 2
 Art. 9 Abs. 2
 Art. 9 Abs. 2
@@ -806,6 +810,7 @@ Beschluss
 28.03.2006
 17.02.2021
 17.02.2021
+08.03.2021
 30.06.1993
 29.10.1997
 17.02.2021
@@ -838,6 +843,7 @@ Inkrafttreten
 01.01.2010
 01.04.2021
 01.04.2021
+01.12.2021
 01.01.1993
 01.01.1998
 01.04.2021
@@ -879,6 +885,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -902,6 +909,7 @@ BAG-Fundstelle
 08-134
 21-016
 21-016
+21-094
 1993 d 472 | f 494
 97-94
 21-016
@@ -983,8 +991,8 @@ Art. A1-1 Abs. 1,
 d, 19.
 Art. A1-1 Abs. 1,
 h, 1.
-Art. A1-1 Abs. 1, i,
-4.
+Art. A1-1 Abs. 1,
+i, 4.
 Art. A1-1 Abs. 1,
 k, 4.
 
