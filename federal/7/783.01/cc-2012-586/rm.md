@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Ordinaziun da posta dals 29 d'avust 2012 (OPO)"
 short: "OPO"
 lang: "rm"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20210101/rm/xml/fedlex-data-admin-ch-eli-cc-2012-586-20210101-rm-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20211201/rm/xml/fedlex-data-admin-ch-eli-cc-2012-586-20211201-rm-xml-10.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun da posta
 
 (OPO)
 
-dals 29 d’avust 2012 (versiun dal 1. da schaner 2021)
+dals 29 d’avust 2012 (versiun dal 1. da december 2021)
 
 Il Cussegl federal svizzer,
 
@@ -37,7 +37,7 @@ En questa ordinaziun signifitgan:
 - c. *Posta:* Posta svizra tenor l’artitgel 1 da la Lescha davart l’organisaziun da la Posta dals 17 da december 2010[^2] (LOP);
 - d. *PostFinance:* PostFinance SA tenor l’artitgel 14 alinea 1 LOP;
 - e. *societad da la gruppa Posta:* la PostFinance e las interpresas controlladas directamain u indirectamain da la Posta, particularmain societads da chapital;
-- f. *indriz da chaschas postalas:*indriz d’ina purschidra per la distribuziun da spediziuns postalas, al qual mo la gestiunaria da l’indriz ed il possessur da la chascha postala respectiva han access;
+- f. *indriz da chaschas postalas:* indriz d’ina purschidra per la distribuziun da spediziuns postalas, al qual mo la gestiunaria da l’indriz ed il possessur da la chascha postala respectiva han access;
 - g. *custs incrementals:* custs marginals d’in servetsch e custs fixs specifics per in servetsch;
 - h. *custs unics:* custs ch’in servetsch avess, sch’el fiss l’unic che vegniss purschì.
 
@@ -57,7 +57,7 @@ En questa ordinaziun signifitgan:
 
 ###### Art. 3 Obligaziun d’annunzia ordinaria
 
-<sup>1</sup> Purschidras che realiseschan cun servetschs postals en l'agen num in retgav annual da la svieuta d'almain 500 000 francs, ston annunziar a la Cumissiun da la posta (PostCom) il cumenzament da lur activitads entaifer 2 mais ed inoltrar ad ella las indicaziuns e las cumprovas tenor ils artitgels 4 e 5.[^3]
+<sup>1</sup> Purschidras che realiseschan cun servetschs postals en l’agen num in retgav annual da la svieuta d’almain 500 000 francs, ston annunziar a la Cumissiun da la posta (PostCom) il cumenzament da lur activitads entaifer 2 mais ed inoltrar ad ella las indicaziuns e las cumprovas tenor ils artitgels 4 e 5.[^3]
 
 <sup>2</sup> La PostCom regla ils detagls administrativs.
 
@@ -108,7 +108,7 @@ Purschidras che realiseschan cun servetschs postals en l’agen num in retgav an
 
 - a. num, firma ed adressa;
 - b. descripziun dals servetschs;
-- c. indicaziuns tar il retgav annual da la svieuta cun servetschs postals en l'agen num.[^4]
+- c. indicaziuns tar il retgav annual da la svieuta cun servetschs postals en l’agen num.[^4]
 
 <sup>2</sup> La PostCom regla ils detagls administrativs.
 
@@ -216,7 +216,7 @@ Sche la PostCom ordinescha da concluder ina cunvegna d’access, sa cumpona l’
 
 ###### Art. 22 Dretg sin in barat d’unitads da datas
 
-<sup>1</sup> Las purschidras che garanteschan la distribuziun a chasa han il dretg sin in barat da las datas d'adressas che derivan d'incumbensas da la clientella (unitads da datas).[^7]
+<sup>1</sup> Las purschidras che garanteschan la distribuziun a chasa han il dretg sin in barat da las datas d’adressas che derivan d’incumbensas da la clientella (unitads da datas).[^7]
 
 <sup>2</sup>
 
@@ -382,9 +382,10 @@ La Posta n’è betg obligada da distribuir a chasa spediziuns postalas tenor l�
 
 Ella n’è betg obligada da consegnar las gasettas quotidianas abunadas entaifer il termin prescrit, sche:
 
-- a. las gasettas la vegnan surdadas pli tard che quai ch’igl è fixà cun l’editur; il dumber d’exemplars surdads memia tard sto vegnir cumprovà; u
+- a.[^21] las gasettas la vegnan surdadas pli tard che quai ch’igl è fixà cun l’editur; u
 - b. eveniments, per ils quals ni la Posta ni l’editur n’è responsabel, impedeschan quai.
-- [tab] <sup>3</sup> Ella sto observar a 95 pertschient las uras da consegna tenor l’alinea 1. Questa procentuala sto vegnir observada mintga onn en l’entira Svizra.
+
+<sup>3</sup> Ella sto observar a 95 pertschient las uras da consegna tenor l’alinea 1. Questa procentuala sto vegnir observada mintga onn en l’entira Svizra.
 
 <sup>4</sup> La metoda per mesirar la consegna da gasettas quotidianas abunadas sto esser renconuschida scientificamain e certifitgada d’in post spezialisà independent. Ella resguarda il stadi da la tecnica.
 
@@ -411,36 +412,36 @@ La Posta sto garantir ils temps da distribuziun da las spediziuns postalas tenor
 
 <sup>3</sup> Cun fixar las uras d’avertura s’orientescha la Posta vi dals basegns d’utilisaziun specifics da la populaziun e da l’economia locala.
 
-<sup>4</sup> La rait d'uffizis postals e d'agenturas postalas sto garantir che 90 pertschient da la populaziun permanenta d'in chantun pon cuntanscher in uffizi postal u in'agentura postala a pe u cun ils meds da transport publics entaifer 20 minutas. Sche la Posta porscha in servetsch a domicil, valan per las chasadas pertutgadas 30 minutas.[^21]
+<sup>4</sup> La rait d’uffizis postals e d’agenturas postalas sto garantir che 90 pertschient da la populaziun permanenta d’in chantun pon cuntanscher in uffizi postal u in’agentura postala a pe u cun ils meds da transport publics entaifer 20 minutas. Sche la Posta porscha in servetsch a domicil, valan per las chasadas pertutgadas 30 minutas.[^22]
 
 <sup>5</sup> Sco servetsch a domicil vala il prender en consegna spediziuns postalas tenor l’artitgel 29 alinea 1 litera a ed alinea 2 litera a tar il speditur.
 
-<sup>5bis</sup> En territoris urbans ed en aglomeraziuns tenor la statistica federala sto esser garantì almain in punct d'access occupà. Sche la limita da mintgamai 15 000 abitants u emploiads vegn surpassada, sto vegnir manà in ulteriur punct d'access occupà.[^22]
+<sup>5bis</sup> En territoris urbans ed en aglomeraziuns tenor la statistica federala sto esser garantì almain in punct d’access occupà. Sche la limita da mintgamai 15 000 abitants u emploiads vegn surpassada, sto vegnir manà in ulteriur punct d’access occupà.[^23]
 
 <sup>6</sup> La metoda per mesirar la cuntanschibladad sto esser renconuschida scientificamain e certifitgada d’ina post spezialisà independent. Ella resguarda il stadi da la tecnica.
 
 <sup>7</sup> La PostCom approva la metoda ed ils instruments da mesiraziun.
 
-<sup>8</sup> La Posta ed ils chantuns stattan regularmain en in dialog, sch'i sa tracta da planisar e da coordinar la rait d'uffizis postals e d'agenturas postalas en lur intschess. Ils chantuns garanteschan la communicaziun cun lur vischnancas.[^23]
+<sup>8</sup> La Posta ed ils chantuns stattan regularmain en in dialog, sch’i sa tracta da planisar e da coordinar la rait d’uffizis postals e d’agenturas postalas en lur intschess. Ils chantuns garanteschan la communicaziun cun lur vischnancas.[^24]
 
-<sup>9</sup> La Posta metta a disposiziun en l'internet in sistem interactiv cun funcziun da tschertga e cun ina charta che orientescha, nua ch'ils puncts d'access sa chattan.[^24]
+<sup>9</sup> La Posta metta a disposiziun en l’internet in sistem interactiv cun funcziun da tschertga e cun ina charta che orientescha, nua ch’ils puncts d’access sa chattan.[^25]
 
 ###### Art. 34 Procedura en connex cun la serrada u la dischlocaziun d’in uffizi postal u d’ina agentura postala
 
-<sup>1</sup> Almain 6 mais avant che serrar u dischlocar in uffizi postal u in'agentura postala taidla la Posta las autoritads da las vischnancas pertutgadas. Ella tschertga ina soluziun en enclegientscha.[^25]
+<sup>1</sup> Almain 6 mais avant che serrar u dischlocar in uffizi postal u in’agentura postala taidla la Posta las autoritads da las vischnancas pertutgadas. Ella tschertga ina soluziun en enclegientscha.[^26]
 
 <sup>2</sup> La Posta infurmescha il post chantunal responsabel davart il cumenzament dals discurs e davart il resultat.
 
 <sup>3</sup> Sch’i na vegn betg ad ina soluziun en enclegientscha, pon las autoritads da las vischnancas pertutgadas appellar a la PostCom entaifer 30 dis suenter che la Posta ha communitgà la decisiun.
 
-<sup>4</sup> La PostCom fa ina procedura da mediaziun tranter la Posta e las autoritads da las vischnancas participadas. Ella po envidar las partidas pertutgadas ad ina tractativa e dar als chantuns pertutgads la pussaivladad da prender posiziun.[^26]
+<sup>4</sup> La PostCom fa ina procedura da mediaziun tranter la Posta e las autoritads da las vischnancas participadas. Ella po envidar las partidas pertutgadas ad ina tractativa e dar als chantuns pertutgads la pussaivladad da prender posiziun.[^27]
 
 <sup>5</sup>
 
 Suenter stada appellada communitgescha la PostCom ina recumandaziun per mauns da la Posta entaifer 6 mais. En quest connex examinescha ella, sche:
 
 - a. la Posta haja observà las directivas tenor l’alinea 1;
-- b.[^27] las directivas davart la cuntanschibladad tenor ils artitgels 33 e 44 restian mantegnidas; e
+- b.[^28] las directivas davart la cuntanschibladad tenor ils artitgels 33 e 44 restian mantegnidas; e
 - c. la decisiun da la Posta tegnia quint da las circumstanzas localas.
 
 <sup>6</sup> La procedura è gratuita.
@@ -514,13 +515,13 @@ Per mantegnair ina pressa da commembranza e da fundaziuns multifara vegnan conce
 
 <sup>2</sup> Sch’il UFCOM approvescha la dumonda, ha il petent il dretg d’ina reducziun per la distribuziun a patir da l’emprim di dal mais che suonda il mais, en il qual el ha inoltrà la dumonda.
 
-<sup>3</sup> Tgi che ha il dretg da survegnir ina reducziun per la distribuziun, sto inoltrar al UFCOM mintga onn ina decleraziun persunala.
+<sup>3</sup> Tgi che ha il dretg da survegnir ina reducziun per la distribuziun, sto inoltrar periodicamain ina decleraziun persunala al UFCOM. Sche la decleraziun persunala na vegn betg inoltrada u è incumpletta malgrà in’admoniziun, po vegnir suspendida la reducziun per la distribuziun.[^29]
 
-<sup>4</sup> Il UFCOM verifitgescha las indicaziuns cun emprovas da controlla. Tgi che n’inoltrescha betg la decleraziun persunala u tgi che l’inoltrescha en moda incumpletta malgrà ch’el è vegnì admonì, po vegnir privà da la reducziun per la distribuziun.
+<sup>4</sup> Cun emprovas da controlla po il UFCOM verifitgar da tut temp, sch’’il dretg sin la reducziun per la distribuziun è avant maun.[^30]
 
 <sup>5</sup> Tgi che ha il dretg da survegnir ina reducziun per la distribuziun, ma n’ademplescha betg pli las cundiziuns per avair quest dretg, sto communitgar quai en scrit al UFCOM entaifer 30 dis. Il dretg da survegnir ina reducziun per la distribuziun finescha l’ultim di dal mais, en il qual las cundiziuns na vegnan betg pli ademplidas.
 
-<sup>6</sup> Dal rest valan las disposiziuns da la Lescha da subvenziuns dals 5 d’october 1990[^28].
+<sup>6</sup> Dal rest valan las disposiziuns da la Lescha da subvenziuns dals 5 d’october 1990[^31].
 
 ## 3. part Marcas postalas spezialas cun e senza supplement sin il pretsch da vendita
 
@@ -572,23 +573,23 @@ Il provediment da basa cumpiglia almain ina purschida per ils suandants servetsc
 - d. pajar en daner blut sin l’agen conto per il traffic da pajaments;
 - e. retrair daner blut da l’agen conto per il traffic da pajaments, cun resalva ch’il daner blut saja disponibel al lieu da retratga respectiv.
 
-<sup>1bis</sup> El na cumpiglia betg il traffic da pajaments transcunfinal cun assegns en francs svizzers u en ina valuta estra.[^29]
+<sup>1bis</sup> El na cumpiglia betg il traffic da pajaments transcunfinal cun assegns en francs svizzers u en ina valuta estra.[^32]
 
 <sup>2</sup> Per ils servetschs tenor l’alinea 1 literas b–e emetta la PostFinance sin dumonda in mussament electronic u in mussament sin palpiri.
 
 ###### Art. 44 Access als servetschs da pajament
 
-<sup>1</sup> L'access als servetschs da pajament è adequat, sch'ils servetschs tenor l'artitgel 43 alinea 1 literas c–e èn accessibels a pe u cun ils meds da transport publics entaifer 20 minutas per 90 pertschient da la populaziun permanenta d'in chantun.[^30]
+<sup>1</sup> L’access als servetschs da pajament è adequat, sch’ils servetschs tenor l’artitgel 43 alinea 1 literas c–e èn accessibels a pe u cun ils meds da transport publics entaifer 20 minutas per 90 pertschient da la populaziun permanenta d’in chantun.[^33]
 
-<sup>1bis</sup> En intschess, nua ch'igl è avant maun mo in'agentura postala, porscha la Posta il pajament en daner blut a l'adressa da domicil dal client u en in'autra moda adattada.[^31]
+<sup>1bis</sup> En intschess, nua ch’igl è avant maun mo in’agentura postala, porscha la Posta il pajament en daner blut a l’adressa da domicil dal client u en in’autra moda adattada.[^34]
 
 <sup>2</sup> La metoda per mesirar l’access sto esser renconuschida scientificamain e certifitgada d’ina post spezialisà independent. Ella resguarda il stadi da la tecnica.
 
 <sup>3</sup> Il UFCOM approva la metoda ed ils instruments da mesiraziun.
 
-<sup>4</sup> La Posta ed ils chantuns stattan regularmain en in dialog, sch'i sa tracta da planisar e da coordinar la rait d'uffizis postals e d'agenturas postalas en lur intschess. Ils chantuns garanteschan la communicaziun cun lur vischnancas.[^32]
+<sup>4</sup> La Posta ed ils chantuns stattan regularmain en in dialog, sch’i sa tracta da planisar e da coordinar la rait d’uffizis postals e d’agenturas postalas en lur intschess. Ils chantuns garanteschan la communicaziun cun lur vischnancas.[^35]
 
-<sup>5</sup> La Posta metta a disposiziun en l'internet in sistem interactiv cun funcziun da tschertga e cun ina charta che orientescha, nua ch'ils puncts d'access sa chattan.[^33]
+<sup>5</sup> La Posta metta a disposiziun en l’internet in sistem interactiv cun funcziun da tschertga e cun ina charta che orientescha, nua ch’ils puncts d’access sa chattan.[^36]
 
 ###### Art. 45 Excepziuns
 
@@ -596,7 +597,7 @@ Il provediment da basa cumpiglia almain ina purschida per ils suandants servetsc
 
 La PostFinance po excluder clients da duvrar ils servetschs da pajament tenor l’artitgel 43, sche:
 
-- a.[^34] disposiziuns naziunalas u internaziunalas en il sectur da la legislaziun concernent il martgà da finanzas, concernent la lavada da daners u concernent l’embargo s’opponan a l’adempliment dal servetsch u l’observaziun da questa legislaziun chaschuna custs sproporziunads a la Posta; u
+- a.[^37] disposiziuns naziunalas u internaziunalas en il sectur da la legislaziun concernent il martgà da finanzas, concernent la lavada da daners u concernent l’embargo s’opponan a l’adempliment dal servetsch u l’observaziun da questa legislaziun chaschuna custs sproporziunads a la Posta; u
 - b. donns gravants dal dretg e da la reputaziun smanatschan.
 
 <sup>2</sup> Ella designescha en sias cundiziuns da fatschenta generalas ils cas, nua che l’utilisaziun dals servetschs da pajament vegn excludida.
@@ -677,7 +678,7 @@ Ella fixescha in’eventuala gulivaziun dals custs nets uschia che las suandanta
 
 <sup>3</sup> Il retgav da la svieuta correspunda al retgav da manaschi tenor la contabilitad finanziala senza il retgav che n’è betg vegnì realisà en il manaschi e resguardond in’eventuala gulivaziun dals custs nets.
 
-<sup>4</sup> Ils custs correspundan a las expensas da manaschi tenor la contabilitad finanziala senza las expensas che n’èn betg resultadas en il manaschi e resguardond ils custs calculatorics da las amortisaziuns e dal chapital sco er in’eventuala gulivaziun dals custs nets. Ils custs da chapital vegnan determinads cun agid da la metoda da calcular la media valitada dals custs da chapital (metoda WACC[^35]) sin basa da la structura da chapital d’interpresas cumparegliablas e da tschains che correspundan a la ristga.
+<sup>4</sup> Ils custs correspundan a las expensas da manaschi tenor la contabilitad finanziala senza las expensas che n’èn betg resultadas en il manaschi e resguardond ils custs calculatorics da las amortisaziuns e dal chapital sco er in’eventuala gulivaziun dals custs nets. Ils custs da chapital vegnan determinads cun agid da la metoda da calcular la media valitada dals custs da chapital (metoda WACC[^38]) sin basa da la structura da chapital d’interpresas cumparegliablas e da tschains che correspundan a la ristga.
 
 <sup>5</sup> La basa per calcular ils custs nets tenor ils artitgels 49 e 50 èn ils custs ed ils retgavs da la svieuta da la contabilitad manaschiala tenor ils alineas 2−4 avant che la gulivaziun dals custs nets tenor l’artitgel 51 è vegnida fatga. Per observar il scumond d’in subvenziunament traversal tenor l’artitgel 48 èn decisivs ils custs ed ils retgavs da la svieuta suenter che la gulivaziun dals custs nets è vegnida fatga.
 
@@ -687,7 +688,7 @@ Ella fixescha in’eventuala gulivaziun dals custs nets uschia che las suandanta
 
 ###### Art. 53 Controlla da las directivas da qualitad per ils servetschs postals
 
-<sup>1</sup> La Posta incumbensescha in post spezialisà independent per mesirar mintga onn la prescripziun tenor l’artitgel 31*a*, ils temps da distribuziun tenor l’artitgel 32 e la cuntanschibladad tenor l’artitgel 33.[^36]
+<sup>1</sup> La Posta incumbensescha in post spezialisà independent per mesirar mintga onn la prescripziun tenor l’artitgel 31*a*, ils temps da distribuziun tenor l’artitgel 32 e la cuntanschibladad tenor l’artitgel 33.[^39]
 
 <sup>2</sup> Fin ils 31 da mars fa ella mintga onn in rapport per mauns da la PostCom.
 
@@ -721,7 +722,7 @@ Ella fixescha in’eventuala gulivaziun dals custs nets uschia che las suandanta
 
 ###### Art. 57 Controlla independenta
 
-La Posta incumbensescha ina interpresa da revisiun che stat sut la surveglianza dal stadi tenor l’artitgel 7 da la Lescha davart la surveglianza da la revisiun dals 16 da december 2005[^37] che controlla per mauns da la PostCom:
+La Posta incumbensescha ina interpresa da revisiun che stat sut la surveglianza dal stadi tenor l’artitgel 7 da la Lescha davart la surveglianza da la revisiun dals 16 da december 2005[^40] che controlla per mauns da la PostCom:
 
 - a. la calculaziun dals custs nets tenor ils artitgels 49 e 50 e l’observanza da las directivas per la gulivaziun dals custs nets tenor l’artitgel 51;
 - b. l’observanza da las directivas per la contabilitad tenor l’artitgel 52;
@@ -760,8 +761,9 @@ La Posta inoltrescha a la PostCom mintga onn fin ils 31 da mars in rapport davar
 - a. designar ils territoris cun servetsch a domicil;
 - b. descriver il svilup dal provediment da basa cun servetschs postals;
 - c. inditgar quantas spediziuns postalas ch’èn idas a perder e las reclamaziuns concernent il provediment da basa cun servetschs postals;
-- d.[^38] inditgar il dumber total da chasas tenor ils artitgels 31 alineas 2 e 2<sup>bis</sup> ed 83*a*, tar las qualas i n’exista nagina obligaziun da distribuir las spediziuns postalas a chasa.
-- [tab] <sup>2</sup> Ella inoltrescha a la PostCom mintga onn fin ils 31 da mars in rapport davart l’observaziun da las prescripziuns da consegna da gasettas quotidianas abunadas tenor l’artitgel 31*a*. A chaschun da l’approvaziun da la metoda da mesiraziun tenor l’artitgel 31*a* alinea 5 fixescha la PostCom las indicaziuns che ston figurar en il rapport. La Posta sto inoltrar il rapport per l’emprima giada per l’onn da rapport 2021.[^39]
+- d.[^41] inditgar il dumber total da chasas tenor ils artitgels 31 alineas 2 e 2<sup>bis</sup> ed 83*a*, tar las qualas i n’exista nagina obligaziun da distribuir las spediziuns postalas a chasa.
+
+<sup>2</sup> Ella inoltrescha a la PostCom mintga onn fin ils 31 da mars in rapport davart l’observaziun da las prescripziuns da consegna da gasettas quotidianas abunadas tenor l’artitgel 31*a*. A chaschun da l’approvaziun da la metoda da mesiraziun tenor l’artitgel 31*a* alinea 5 fixescha la PostCom las indicaziuns che ston figurar en il rapport. La Posta sto inoltrar il rapport per l’emprima giada per l’onn da rapport 2022.[^42]
 
 ###### Art. 61 Eruida da las cundiziuns da lavur usitadas en la branscha e fixaziun da standards minimals
 
@@ -809,7 +811,7 @@ La Posta inoltrescha al UFCOM mintga onn fin ils 31 da mars in rapport che di ch
 
 ###### Art. 65 Nominaziun
 
-<sup>1</sup> La PostCom nominescha il post da mediaziun per in tschert temp. Ella po far ina publicaziun uffiziala per occupar quest post. Questa publicaziun na suttastat betg als artitgels 32−39 da l’Ordinaziun dals 11 da december 1995[^40] davart las acquisiziuns publicas.
+<sup>1</sup> La PostCom nominescha il post da mediaziun per in tschert temp. Ella po far ina publicaziun uffiziala per occupar quest post. Questa publicaziun na suttastat betg als artitgels 32−39 da l’Ordinaziun dals 11 da december 1995[^43] davart las acquisiziuns publicas.
 
 <sup>2</sup> Ella sto approvar la nominaziun da las persunas natiralas ch’èn responsablas per il post da mediaziun.
 
@@ -865,7 +867,7 @@ Igl è mo admess da far ina dumonda da mediaziun, sche:
 
 <sup>1</sup> Il post da mediaziun po elavurar las datas persunalas da las partidas en dispita, uschenavant che quai è necessari per ademplir sia incumbensa. El tegna en salv questas datas, cur che la procedura da mediaziun è finida, maximalmain 5 onns.
 
-<sup>2</sup> Persunas che adempleschan ina incumbensa per il post da mediaziun èn liadas al secret d’uffizi tenor l’artitgel 320 dal Cudesch penal svizzer[^41]. La PostCom po deliberar la persuna pertutgada dal secret d’uffizi, uschenavant che quai è necessari per la mediaziun d’ina dispita.
+<sup>2</sup> Persunas che adempleschan ina incumbensa per il post da mediaziun èn liadas al secret d’uffizi tenor l’artitgel 320 dal Cudesch penal svizzer[^44]. La PostCom po deliberar la persuna pertutgada dal secret d’uffizi, uschenavant che quai è necessari per la mediaziun d’ina dispita.
 
 <sup>3</sup> Il post da mediaziun po publitgar sias propostas da mediaziun en furma anonimisada.
 
@@ -950,7 +952,7 @@ Per sia activitad incassescha la PostCom taxas, particularmain per:
 
 <sup>3</sup> La PostCom decretescha in reglament da taxas cun resalva che quel vegnia approvà dal DATEC. En quel regla ella las taxas da procedura e da tractament tenor l’artitgel 71.
 
-<sup>4</sup> Dal rest valan las disposiziuns da l’Ordinaziun generala davart las taxas dals 8 da settember 2004[^42].
+<sup>4</sup> Dal rest valan las disposiziuns da l’Ordinaziun generala davart las taxas dals 8 da settember 2004[^45].
 
 ###### Art. 78 Taxas da surveglianza
 
@@ -970,7 +972,7 @@ Per sia activitad incassescha la PostCom taxas, particularmain per:
 
 <sup>2</sup> Sche las purschidras n’èn betg perencletgas cun il quint final, decretescha la PostCom ina disposiziun.
 
-<sup>3</sup> Il termin da pajament da la taxa, la prorogaziun e la surannaziun sa drizzan tenor las disposiziuns da l’Ordinaziun generala davart las taxas dals 8 da settember 2004[^43].
+<sup>3</sup> Il termin da pajament da la taxa, la prorogaziun e la surannaziun sa drizzan tenor las disposiziuns da l’Ordinaziun generala davart las taxas dals 8 da settember 2004[^46].
 
 # 9. chapitel Fatgs internaziunals
 
@@ -990,11 +992,11 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta 2.
 
 ###### Art. 83 Disposiziuns transitoricas
 
-<sup>1</sup> Fin al mument da la midada tenor l’artitgel 13 alinea 2 LPO valan las prescripziuns da questa ordinaziun per la Posta svizra tenor la Lescha davart l’organisaziun da la Posta dals 30 d’avrigl 1997[^44].
+<sup>1</sup> Fin al mument da la midada tenor l’artitgel 13 alinea 2 LPO valan las prescripziuns da questa ordinaziun per la Posta svizra tenor la Lescha davart l’organisaziun da la Posta dals 30 d’avrigl 1997[^47].
 
 <sup>2</sup> Purschidras tenor ils artitgels 3 alinea 1 ed 8 alinea 1 da questa ordinaziun ston s’annunziar tar la PostCom entaifer 2 mais suenter che questa ordinaziun è entrada en vigur. Quai vala er per purschidras che han ina concessiun tenor il dretg vertent u ch’èn annunziadas tenor il dretg vertent.
 
-<sup>3</sup> Ina dumonda per abolir ina concessiun ch’è vegnida concedida sin basa da l’artitgel 5 da la Lescha davart l’organisaziun da la Posta dals 30 d’avrigl 1997[^45] sto vegnir inoltrada al DATEC entaifer 6 mais suenter che questa ordinaziun è entrada en vigur. La dumonda vegn tractada gratuitamain.
+<sup>3</sup> Ina dumonda per abolir ina concessiun ch’è vegnida concedida sin basa da l’artitgel 5 da la Lescha davart l’organisaziun da la Posta dals 30 d’avrigl 1997[^48] sto vegnir inoltrada al DATEC entaifer 6 mais suenter che questa ordinaziun è entrada en vigur. La dumonda vegn tractada gratuitamain.
 
 <sup>4</sup> Las dumondas per conceder ina reducziun per distribuir gasettas e revistas tenor l’artitgel 36 vegnan giuditgadas per l’onn 2012 sin basa dal dretg vertent e dals pretschs vertents.
 
@@ -1002,9 +1004,13 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta 2.
 
 <sup>6</sup> La PostCom installescha in post da mediaziun entaifer 15 mais suenter che questa ordinaziun è entrada en vigur u incumbensescha terzas persunas da far quai.
 
-###### Art. 83a[^46] Disposiziun transitorica da la midada dals 18 da settember 2020
+###### Art. 83a[^49] Disposiziun transitorica da la midada dals 18 da settember 2020
 
-Per soluziuns substitutivas tenor l’artitgel 31 alinea 3 ch’èn vegnidas fixadas avant l’entrada en vigur da la midada dals 18 da settember 2020 da questa ordinaziun en applicaziun da l’artitgel 31 en la versiun dals 29 d’avust 2012[^47], vala il dretg vertent areguard l’obligaziun da la Posta da distribuir las spediziuns postalas a chasa.
+Per soluziuns substitutivas tenor l’artitgel 31 alinea 3 ch’èn vegnidas fixadas avant l’entrada en vigur da la midada dals 18 da settember 2020 da questa ordinaziun en applicaziun da l’artitgel 31 en la versiun dals 29 d’avust 2012[^50], vala il dretg vertent areguard l’obligaziun da la Posta da distribuir las spediziuns postalas a chasa.
+
+###### Art. 83b[^51] Disposiziun transitorica da la midada dals 13 d’october 2021
+
+Per l’onn 2020 na ston las gasettas e las revistas che han il dretg da survegnir ina reducziun per la distribuziun, inoltrar nagina decleraziun persunala tenor l’artitgel 37 alinea 3.
 
 ###### Art. 84 Entrada en vigur
 
@@ -1020,13 +1026,13 @@ Per il caum per las brevs e per il caum da deposit valan las suandantas dimensiu
 
 Indicaziuns en cm
 
-|  | Caum per las brevs |  |  |  | Caum da deposit |  |  |  |
+|  | Caum per las brevs | Caum da deposit |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|
 |  | Autezza | Ladezza | Profunditad | Sfessa da brevs | Autezza | Ladezza | Profunditad | Avertura |
 | Orizontal | 10 | 25 | 35,5 | 25 × 2,5 | 15 | 25 | 35,5 | 15 × 25 |
 | Traversal | 10 | 35,5 | 25 | 35,5 × 2,5 | 15 | 35,5 | 25 | 15 × 35,5 |
 | Vertical | 35,5 | 25 | 10* | 25 × 2,5 | 35,5 | 25 | 15 | 35,5 × 25 |
-| * 8 cm sch’i sa tracta d’in caum per las brevs/caum da deposit cumbinà da tip vertical. |  |  |  |  |  |  |  |  |
+| [tab]*8 cm sch’i sa tracta d’in caum per las brevs/caum da deposit cumbinà da tip vertical. |  |  |  |  |  |  |  |  |
 
 Agiunta 2
 
@@ -1038,14 +1044,14 @@ I
 
 Las suandantas ordinaziuns vegnan abolidas:
 
-- 1. Ordinaziun da posta dals 26 da november 2003[^48]
-- 2. Ordinaziun dal DATEC dals 18 da mars 1998[^49] tar l’Ordinaziun da posta
+- 1. Ordinaziun da posta dals 26 da november 2003[^52]
+- 2. Ordinaziun dal DATEC dals 18 da mars 1998[^53] tar l’Ordinaziun da posta
 
 II
 
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-...[^50]
+…[^54]
 
 [^1]: SR 783.0
 [^2]: SR 783.1
@@ -1067,33 +1073,37 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^18]: AS 2012 5009
 [^19]: Integrà tras la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
 [^20]: Integrà tras la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
-[^21]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
-[^22]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
+[^21]: Versiun tenor la cifra I da l’O dals 13 d’oct. 2021, en vigur dapi il 1. da dec. 2021 (AS 2021 620).
+[^22]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
 [^23]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
 [^24]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
-[^25]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
+[^25]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
 [^26]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
 [^27]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
-[^28]: SR 616.1
-[^29]: Integrà tras la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
-[^30]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
-[^31]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
-[^32]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
-[^33]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
-[^34]: Versiun tenor la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
-[^35]: Weighted Average Cost of Capital
-[^36]: Versiun tenor la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
-[^37]: SR 221.302
-[^38]: Versiun tenor la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
-[^39]: Integrà tras la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
-[^40]: SR 172.056.11
-[^41]: SR 311.0
-[^42]: SR 172.041.1
-[^43]: SR 172.041.1
-[^44]: [AS 1997 2465, 2000 2355 agiunta cifra 22, 2001 707 art. 31 cifra 3, 2003 3385, 2007 4703. AS 2012 5043 agiunta cifra I]
-[^45]: [AS 1997 2452, 2003 4297]
-[^46]: Integrà tras la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
-[^47]: AS 2012 5009
-[^48]: [AS 2003 4753, 2006 3 4705 cifra II 78, 2007 5649, 2009 1665, 2011 5227 cifra I 7.1]
-[^49]: [AS 1998 1609]
-[^50]: Las midadas pon vegnir consultadas en la AS 2012 5009.
+[^28]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
+[^29]: Versiun tenor la cifra I da l’O dals 13 d’oct. 2021, en vigur dapi il 1. da dec. 2021 (AS 2021 620).
+[^30]: Versiun tenor la cifra I da l’O dals 13 d’oct. 2021, en vigur dapi il 1. da dec. 2021 (AS 2021 620).
+[^31]: SR 616.1
+[^32]: Integrà tras la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
+[^33]: Versiun tenor la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
+[^34]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
+[^35]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
+[^36]: Integrà tras la cifra I da l’O dals 30 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4675).
+[^37]: Versiun tenor la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
+[^38]: Weighted Average Cost of Capital
+[^39]: Versiun tenor la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
+[^40]: SR 221.302
+[^41]: Versiun tenor la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
+[^42]: Integrà tras la cifra I da l’O dals 18 da sett. 2020 (AS 2020 4125). Versiun tenor la cifra I da l’O dals 13 d’oct. 2021, en vigur dapi il 1. da dec. 2021 (AS 2021 620).
+[^43]: SR 172.056.11
+[^44]: SR 311.0
+[^45]: SR 172.041.1
+[^46]: SR 172.041.1
+[^47]: [AS 1997 2465, 2000 2355 agiunta cifra 22, 2001 707 art. 31 cifra 3, 2003 3385, 2007 4703. AS 2012 5043 agiunta cifra I]
+[^48]: [AS 1997 2452, 2003 4297]
+[^49]: Integrà tras la cifra I da l’O dals 18 da sett. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4125).
+[^50]: AS 2012 5009
+[^51]: Integrà tras la cifra I da l’O dals 13 d’oct. 2021, en vigur dapi il 1. da dec. 2021 (AS 2021 620).
+[^52]: [AS 2003 4753; 2006 3, 4705 cifra II 78; 2007 5649; 2009 1665; 2011 5227 cifra I 7.1]
+[^53]: [AS 1998 1609]
+[^54]: Las midadas pon vegnir consultadas en la AS 2012 5009.

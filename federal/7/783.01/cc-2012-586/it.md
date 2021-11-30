@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Ordinanza del 29 agosto 2012 sulle poste (OPO)"
 short: "OPO"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-586-20210101-it-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2012-586-20211201-it-xml-10.xml"
 format: "akn"
 ---
 
 783.01
 
-Ordinanza<br>sulle poste
+Ordinanza <br>sulle poste
 
 (OPO)
 
-del 29 agosto 2012 (Stato 1° gennaio 2021)
+del 29 agosto 2012 (Stato 1° dicembre 2021)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 4 capoverso 2, 6 capoverso 5, 7 capoverso 5, 9 capoverso 2, 10,<br>12 capoverso 1, 13 capoverso 2, 14 capoversi 3, 6 e 8, 15, 16 capoversi 5 e 6,<br>17 capoverso 1, 18 capoverso 3, 19 capoverso 4, 30 capoverso 3, 31 capoverso 3,<br>32 capoversi 2 e 4, 34 e 36 della legge del 17 dicembre 2010[^1] sulle poste (LPO),
+visti gli articoli 4 capoverso 2, 6 capoverso 5, 7 capoverso 5, 9 capoverso 2, 10, 12 capoverso 1, 13 capoverso 2, 14 capoversi 3, 6 e 8, 15, 16 capoversi 5 e 6, 17 capoverso 1, 18 capoverso 3, 19 capoverso 4, 30 capoverso 3, 31 capoverso 3, 32 capoversi 2 e 4, 34 e 36 della legge del 17 dicembre 2010[^1] sulle poste (LPO),
 
 ordina:
 
@@ -30,13 +30,13 @@ ordina:
 
 Nella presente ordinanza si intende per:
 
-- a. *fornitore*: persona fisica o giuridica che offre ai clienti, a proprio nome e a titolo professionale, tutti i servizi postali di cui all’articolo 2 lettera a LPO, indipendentemente dal fatto che tali servizi siano forniti personalmente o per il tramite di terzi;
-- b. *subappaltatore*: persona fisica o giuridica di cui il fornitore si avvale per fornire servizi postali a proprio nome;
-- c. *Posta*: Posta Svizzera secondo l’articolo 1 della legge del 17 dicembre 2010[^2] sull’organizzazione della Posta (LOP);
-- d. *PostFinance*: PostFinance SA secondo l’articolo 14 capoverso 1 LOP;
-- e. *società del gruppo Posta*: PostFinance e le imprese controllate direttamente o indirettamente dalla Posta, in particolare le società di capitali;
-- f. *impianto di caselle postali*: struttura di un fornitore finalizzata alla distribuzione di invii postali, accessibile soltanto al gestore dell’installazione e ai proprietari delle caselle postali;
-- g. *costi incrementali*: costi marginali di una prestazione e costi fissi specifici a una prestazione;
+- a. *fornitore:* persona fisica o giuridica che offre ai clienti, a proprio nome e a titolo professionale, tutti i servizi postali di cui all’articolo 2 lettera a LPO, indipendentemente dal fatto che tali servizi siano forniti personalmente o per il tramite di terzi;
+- b. *subappaltatore:* persona fisica o giuridica di cui il fornitore si avvale per fornire servizi postali a proprio nome;
+- c. *Posta:* Posta Svizzera secondo l’articolo 1 della legge del 17 dicembre 2010[^2] sull’organizzazione della Posta (LOP);
+- d. *PostFinance:* PostFinance SA secondo l’articolo 14 capoverso 1 LOP;
+- e. *società del gruppo Posta:* PostFinance e le imprese controllate direttamente o indirettamente dalla Posta, in particolare le società di capitali;
+- f. *impianto di caselle postali:* struttura di un fornitore finalizzata alla distribuzione di invii postali, accessibile soltanto al gestore dell’installazione e ai proprietari delle caselle postali;
+- g. *costi incrementali:* costi marginali di una prestazione e costi fissi specifici a una prestazione;
 - h. *costi unici*: costi che avrebbe una prestazione se fosse l’unica ad essere offerta.
 
 ###### Art. 2 Adempimento dell’obbligo di fornire il servizio universale
@@ -86,7 +86,7 @@ Il fornitore deve trasmettere alla PostCom le seguenti indicazioni in formato el
 
 <sup>3</sup> Il fornitore conviene per scritto con i subappaltatori che realizzano più del 50 per cento della cifra d’affari annua con i servizi postali che le condizioni di lavoro abituali nel settore vengono rispettate.
 
-###### Art. 6 Prova del rispetto dell’obbligo di negoziare un contratto collettivo<br>di lavoro
+###### Art. 6 Prova del rispetto dell’obbligo di negoziare un contratto collettivo di lavoro
 
 <sup>1</sup> Il fornitore deve provare alla PostCom, con documenti quali lettere, e-mail o verbali, che conduce negoziati per la conclusione di un contratto collettivo di lavoro con associazioni del personale riconosciute nel settore, rappresentative e autorizzate a negoziare un contratto collettivo di lavoro.
 
@@ -146,7 +146,7 @@ Il fornitore deve segnalare ai propri clienti la possibilità di adire l’organ
 
 Il fornitore deve informare i propri clienti in merito all’impiego dei dati di indirizzi e alle possibilità di opposizione di cui possono avvalersi.
 
-###### Art. 14 Contrassegno degli invii postali, dei veicoli e del personale di<br>distribuzione del fornitore
+###### Art. 14 Contrassegno degli invii postali, dei veicoli e del personale di distribuzione del fornitore
 
 Gli invii postali, i veicoli e il personale di distribuzione devono essere contrassegnati in modo tale che un terzo possa ascriverli al fornitore responsabile.
 
@@ -380,7 +380,7 @@ La Posta non è tenuta a distribuire a domicilio gli invii postali conformemente
 
 Non è tenuta a effettuare la distribuzione entro il termine stabilito, se:
 
-- a. i giornali le vengono recapitati più tardi di quanto concordato con l’editore; il numero di esemplari recapitati in ritardo deve essere comprovato; o
+- a.[^21] i giornali le vengono recapitati più tardi di quanto concordato con l’editore; o
 - b. ciò è impedito da situazioni che esulano dalla responsabilità della Posta e dell’editore.
 
 <sup>3</sup> Deve rispettare l’orario di distribuzione di cui al capoverso 1 nel 95 per cento dei casi. Questo valore percentuale deve essere rispettato su base annuale su tutto il territorio svizzero.
@@ -410,36 +410,36 @@ La Posta deve rispettare i tempi di consegna degli invii postali di cui all’ar
 
 <sup>3</sup> Nel definire gli orari di apertura al pubblico, la Posta tiene conto delle esigenze locali della popolazione e dell’economia.
 
-<sup>4</sup> La rete di uffici e agenzie postali deve garantire che il 90 per cento della popolazione residente permanente di un Cantone possa raggiungere, a piedi o con i mezzi pubblici, un ufficio o un’agenzia postale nell’arco di 20 minuti. Se la Posta offre un servizio a domicilio, questo arco di tempo è di 30 minuti.[^21]
+<sup>4</sup> La rete di uffici e agenzie postali deve garantire che il 90 per cento della popolazione residente permanente di un Cantone possa raggiungere, a piedi o con i mezzi pubblici, un ufficio o un’agenzia postale nell’arco di 20 minuti. Se la Posta offre un servizio a domicilio, questo arco di tempo è di 30 minuti.[^22]
 
 <sup>5</sup> Per servizio a domicilio s’intende la presa in consegna presso il mittente di invii postali di cui all’articolo 29 capoversi 1 lettera a e 2 lettera a.
 
-<sup>5bis</sup> Nelle regioni urbane e negli agglomerati secondo la statistica federale deve essere garantito almeno un punto d’accesso con servizio. Ogni volta che è superata la soglia di 15 000 abitanti o occupati, deve essere gestito un ulteriore punto d’accesso con servizio.[^22]
+<sup>5bis</sup> Nelle regioni urbane e negli agglomerati secondo la statistica federale deve essere garantito almeno un punto d’accesso con servizio. Ogni volta che è superata la soglia di 15 000 abitanti o occupati, deve essere gestito un ulteriore punto d’accesso con servizio.[^23]
 
 <sup>6</sup> Il metodo per misurare la raggiungibilità deve essere scientificamente riconosciuto e certificato da un organo indipendente. Deve inoltre tenere conto dello stato della tecnica.
 
 <sup>7</sup> La PostCom approva i metodi e gli strumenti di misurazione.
 
-<sup>8</sup> La Posta e i Cantoni intrattengono un dialogo regolare sulla pianificazione e sul coordinamento della rete di uffici e agenzie postali nel rispettivo territorio cantonale. I Cantoni assicurano la comunicazione con i propri Comuni.[^23]
+<sup>8</sup> La Posta e i Cantoni intrattengono un dialogo regolare sulla pianificazione e sul coordinamento della rete di uffici e agenzie postali nel rispettivo territorio cantonale. I Cantoni assicurano la comunicazione con i propri Comuni.[^24]
 
-<sup>9</sup> La Posta mette a disposizione in Internet un sistema interattivo dotato di funzione di ricerca e di una mappa, il quale fornisce informazioni sull’ubicazione dei punti d’accesso.[^24]
+<sup>9</sup> La Posta mette a disposizione in Internet un sistema interattivo dotato di funzione di ricerca e di una mappa, il quale fornisce informazioni sull’ubicazione dei punti d’accesso.[^25]
 
 ###### Art. 34 Procedura in caso di chiusura o trasferimento di un ufficio o un’agenzia postale
 
-<sup>1</sup> Almeno sei mesi prima di chiudere o trasferire un ufficio o un’agenzia, la Posta consulta le autorità dei Comuni interessati. Si adopera per trovare una soluzione di comune accordo.[^25]
+<sup>1</sup> Almeno sei mesi prima di chiudere o trasferire un ufficio o un’agenzia, la Posta consulta le autorità dei Comuni interessati. Si adopera per trovare una soluzione di comune accordo.[^26]
 
 <sup>2</sup> La Posta informa il servizio cantonale competente circa l’avvio dei colloqui e l’esito della procedura.
 
 <sup>3</sup> In assenza di una soluzione di comune accordo, le autorità dei Comuni interessati possono adire la PostCom entro 30 giorni dalla notificazione della decisione della Posta.
 
-<sup>4</sup> La PostCom conduce una procedura di conciliazione tra la Posta e le autorità dei Comuni in questione. Può invitare i servizi interessati ad una trattativa e dare ai Cantoni interessati la possibilità di prendere posizione.[^26]
+<sup>4</sup> La PostCom conduce una procedura di conciliazione tra la Posta e le autorità dei Comuni in questione. Può invitare i servizi interessati ad una trattativa e dare ai Cantoni interessati la possibilità di prendere posizione.[^27]
 
 <sup>5</sup>
 
 Un volta adita, la PostCom rivolge entro sei mesi una raccomandazione alla Posta. Nel far ciò, verifica se:
 
 - a. la Posta si è attenuta a quanto previsto nel capoverso 1;
-- b.[^27] sono soddisfatti i requisiti di raggiungibilità di cui agli articoli 33 e 44; e
+- b.[^28] sono soddisfatti i requisiti di raggiungibilità di cui agli articoli 33 e 44; e
 - c. la decisione della Posta tiene conto delle caratteristiche regionali.
 
 <sup>6</sup> La procedura è gratuita.
@@ -513,13 +513,13 @@ Allo scopo di garantire la varietà della stampa associativa e delle fondazioni 
 
 <sup>2</sup> Se l’UFCOM accoglie la richiesta, il richiedente ha diritto alla riduzione dal primo giorno del mese successivo a quello in cui ha presentato la richiesta.
 
-<sup>3</sup> I beneficiari della riduzione devono presentare ogni anno all’UFCOM un’autodichiarazione.
+<sup>3</sup> I beneficiari della riduzione devono presentare periodicamente all’UFCOM un’autodichiarazione. Se, nonostante sollecito, l’autodichiarazione non è presentata o è incompleta, la riduzione può essere sospesa.[^29]
 
-<sup>4</sup> L’UFCOM controlla a campione le indicazioni fornite. Se, nonostante sollecito, l’autodichiarazione non è presentata o è incompleta, la riduzione può essere sospesa.
+<sup>4</sup> L’UFCOM può controllare a campione in qualsiasi momento se i beneficiari hanno diritto alla riduzione.[^30]
 
 <sup>5</sup> I beneficiari della riduzione che non soddisfano più i requisiti richiesti devono comunicarlo all’UFCOM per scritto entro 30 giorni. Il diritto alla riduzione si estingue l’ultimo giorno del mese in cui i requisiti non sono più soddisfatti.
 
-<sup>6</sup> Per il resto si applicano le disposizioni della legge del 5 ottobre 1990[^28] sulle sovvenzioni.
+<sup>6</sup> Per il resto si applicano le disposizioni della legge del 5 ottobre 1990[^31] sulle sovvenzioni.
 
 ## Sezione 3: Francobolli speciali con e senza supplemento sul prezzo di vendita
 
@@ -539,7 +539,7 @@ Le organizzazioni dedite a compiti d’interesse nazionale culturale, sociale o 
 
 <sup>3</sup> Spetta al Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) approvare i contratti.
 
-###### Art. 41 Emissione di francobolli speciali con supplemento per <br>manifestazioni particolari
+###### Art. 41 Emissione di francobolli speciali con supplemento per manifestazioni particolari
 
 La Posta può emettere francobolli speciali con supplemento per manifestazioni particolari, segnatamente esposizioni filateliche nazionali o internazionali.
 
@@ -571,23 +571,23 @@ Il servizio universale comprende almeno l’offerta, destinata alle persone fisi
 - d. il versamento di contanti sul proprio conto per il traffico dei pagamenti;
 - e. il prelievo di contanti dal proprio conto per il traffico dei pagamenti, fatta salva la disponibilità di contanti nel punto di prelievo.
 
-<sup>1bis</sup> Non comprende il traffico dei pagamenti transfrontaliero con trasferimenti in franchi svizzeri o in valuta estera.[^29]
+<sup>1bis</sup> Non comprende il traffico dei pagamenti transfrontaliero con trasferimenti in franchi svizzeri o in valuta estera.[^32]
 
 <sup>2</sup> Su richiesta, PostFinance emette un giustificativo cartaceo o elettronico per le prestazioni di cui al capoverso 1 lettere b–e.
 
 ###### Art. 44 Accesso alle prestazioni nel settore del traffico dei pagamenti
 
-<sup>1</sup> L’accesso alle prestazioni nel settore del traffico dei pagamenti è adeguato se il 90 per cento della popolazione residente permanente di un Cantone può accedere nell’arco di 20 minuti, a piedi o con i mezzi pubblici, alle prestazioni di cui all’articolo 43 capoverso 1 lettere c–e.[^30]
+<sup>1</sup> L’accesso alle prestazioni nel settore del traffico dei pagamenti è adeguato se il 90 per cento della popolazione residente permanente di un Cantone può accedere nell’arco di 20 minuti, a piedi o con i mezzi pubblici, alle prestazioni di cui all’articolo 43 capoverso 1 lettere c–e.[^33]
 
-<sup>1bis</sup> In zone in cui vi è unicamente un’agenzia postale, la Posta offre il servizio di pagamento in contanti al domicilio del cliente o in un altro modo appropriato.[^31]
+<sup>1bis</sup> In zone in cui vi è unicamente un’agenzia postale, la Posta offre il servizio di pagamento in contanti al domicilio del cliente o in un altro modo appropriato.[^34]
 
 <sup>2</sup> Il metodo per misurare l’accesso deve essere scientificamente riconosciuto e certificato da un organo indipendente. Deve inoltre tenere conto dello stato della tecnica.
 
 <sup>3</sup> L’UFCOM approva il metodo e gli strumenti di misurazione.
 
-<sup>4</sup> La Posta e i Cantoni intrattengono un dialogo regolare sulla pianificazione e sul coordinamento della rete di uffici e agenzie postali nel rispettivo territorio cantonale. I Cantoni assicurano la comunicazione con i propri Comuni.[^32]
+<sup>4</sup> La Posta e i Cantoni intrattengono un dialogo regolare sulla pianificazione e sul coordinamento della rete di uffici e agenzie postali nel rispettivo territorio cantonale. I Cantoni assicurano la comunicazione con i propri Comuni.[^35]
 
-<sup>5</sup> La Posta mette a disposizione in Internet un sistema interattivo dotato di funzione di ricerca e di una mappa, il quale fornisce informazioni sull’ubicazione dei punti di accesso.[^33]
+<sup>5</sup> La Posta mette a disposizione in Internet un sistema interattivo dotato di funzione di ricerca e di una mappa, il quale fornisce informazioni sull’ubicazione dei punti di accesso.[^36]
 
 ###### Art. 45 Eccezioni
 
@@ -595,7 +595,7 @@ Il servizio universale comprende almeno l’offerta, destinata alle persone fisi
 
 PostFinance può precludere a determinati clienti la fruizione delle prestazioni nel settore del traffico dei pagamenti di cui all’articolo 43, se:
 
-- a.[^34] disposizioni nazionali o internazionali nell’ambito della legislazione in materia di mercati finanziari, riciclaggio di denaro o embargo si oppongono alla fornitura della prestazione o il rispetto di tale legislazione implica per la Posta un onere eccessivo; oppure
+- a.[^37] disposizioni nazionali o internazionali nell’ambito della legislazione in materia di mercati finanziari, riciclaggio di denaro o embargo si oppongono alla fornitura della prestazione o il rispetto di tale legislazione implica per la Posta un onere eccessivo; oppure
 - b. vi è il rischio di gravi danni sul piano legale e della reputazione.
 
 <sup>2</sup> Nelle proprie condizioni generali PostFinance specifica i casi che danno luogo alla preclusione delle prestazioni.
@@ -686,7 +686,7 @@ La Posta definisce un’eventuale compensazione dei costi netti in modo tale da 
 
 ###### Art. 53 Verifica del rispetto dei requisiti qualitativi dei servizi postali
 
-<sup>1</sup> La Posta incarica un organo indipendente di effettuare annualmente le misurazioni per verificare il rispetto dei requisiti di cui all’articolo 31*a*, dei tempi di consegna di cui all’articolo 32 e della raggiungibilità di cui all’articolo 33.[^35]
+<sup>1</sup> La Posta incarica un organo indipendente di effettuare annualmente le misurazioni per verificare il rispetto dei requisiti di cui all’articolo 31*a*, dei tempi di consegna di cui all’articolo 32 e della raggiungibilità di cui all’articolo 33.[^38]
 
 <sup>2</sup> Entro il 31 marzo di ogni anno la Posta presenta un rapporto alla PostCom.
 
@@ -720,7 +720,7 @@ La Posta definisce un’eventuale compensazione dei costi netti in modo tale da 
 
 ###### Art. 57 Verifica indipendente
 
-La Posta incarica un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^36] sui revisori di effettuare la verifica, destinata alla PostCom:
+La Posta incarica un’impresa di revisione sotto sorveglianza statale secondo l’articolo 7 della legge del 16 dicembre 2005[^39] sui revisori di effettuare la verifica, destinata alla PostCom:
 
 - a. del calcolo dei costi netti secondo gli articoli 49 e 50 e del rispetto dei requisiti relativi alla compensazione dei costi netti secondo l’articolo 51;
 - b. del rispetto dei requisiti relativi alla contabilità secondo l’articolo 52;
@@ -759,9 +759,9 @@ Entro il 31 marzo di ogni anno la Posta presenta alla PostCom un rapporto sul ri
 - a. specificare le zone con servizio a domicilio;
 - b. descrivere l’evoluzione del servizio universale nel settore dei servizi postali;
 - c. indicare gli invii postali persi e i reclami relativi al servizio universale nel settore dei servizi postali;
-- d.[^37] indicare il numero complessivo di case di cui agli articoli 31 capoversi 2 e 2<sup>bis</sup> e 83*a* che non beneficiano della distribuzione a domicilio.
+- d.[^40] indicare il numero complessivo di case di cui agli articoli 31 capoversi 2 e 2<sup>bis</sup> e 83*a* che non beneficiano della distribuzione a domicilio.
 
-<sup>2</sup> Entro il 31 marzo di ogni anno la Posta presenta alla PostCom un rapporto sul rispetto dei requisiti per la distribuzione dei quotidiani in abbonamento conformemente all’articolo 31*a*. La PostCom definisce nel quadro dell’approvazione del metodo di misurazione di cui all’articolo 31*a* capoverso 5 le informazioni che devono figurare nel rapporto. La Posta è tenuta a presentare il rapporto per la prima volta per l’esercizio 2021.[^38]
+<sup>2</sup> Entro il 31 marzo di ogni anno la Posta presenta alla PostCom un rapporto sul rispetto dei requisiti per la distribuzione dei quotidiani in abbonamento conformemente all’articolo 31*a*. La PostCom definisce nel quadro dell’approvazione del metodo di misurazione di cui all’articolo 31*a* capoverso 5 le informazioni che devono figurare nel rapporto. La Posta è tenuta a presentare il rapporto per la prima volta per l’esercizio 2022.[^41]
 
 ###### Art. 61 Analisi delle condizioni di lavoro abituali nel settore e definizione di standard minimi
 
@@ -809,7 +809,7 @@ Entro il 31 marzo di ogni anno la Posta presenta all’UFCOM un rapporto sul ris
 
 ###### Art. 65 Istituzione
 
-<sup>1</sup> La PostCom istituisce l’organo di conciliazione per una durata determinata. A tale scopo può indire una pubblica gara. Quest’ultima non soggiace agli articoli 32–39 dell’ordinanza dell’11 dicembre 1995[^39] sugli acquisti pubblici.
+<sup>1</sup> La PostCom istituisce l’organo di conciliazione per una durata determinata. A tale scopo può indire una pubblica gara. Quest’ultima non soggiace agli articoli 32–39 dell’ordinanza dell’11 dicembre 1995[^42] sugli acquisti pubblici.
 
 <sup>2</sup> La PostCom deve approvare la nomina delle persone fisiche designate quali responsabili dell’organo di conciliazione.
 
@@ -865,7 +865,7 @@ Una richiesta di conciliazione può essere accolta solo se:
 
 <sup>1</sup> L’organo di conciliazione può trattare i dati personali concernenti le parti della controversia purché sia necessario all’adempimento dei compiti affidatigli. Conserva i dati in questione al massimo per cinque anni dopo la conclusione della procedura di conciliazione.
 
-<sup>2</sup> Le persone incaricate dall’organo di conciliazione di svolgere un compito sono tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale[^40]. La PostCom può sciogliere una persona dal segreto d’ufficio in quanto sia necessario per la composizione della controversia.
+<sup>2</sup> Le persone incaricate dall’organo di conciliazione di svolgere un compito sono tenute a rispettare il segreto d’ufficio ai sensi dell’articolo 320 del Codice penale[^43]. La PostCom può sciogliere una persona dal segreto d’ufficio in quanto sia necessario per la composizione della controversia.
 
 <sup>3</sup> L’organo di conciliazione può pubblicare le sue proposte di conciliazione in forma anonimizzata.
 
@@ -950,7 +950,7 @@ La PostCom riscuote tasse amministrative per la propria attività, in particolar
 
 <sup>3</sup> La PostCom emana un regolamento sugli emolumenti che deve essere approvato dal DATEC. Nel regolamento disciplina anche la tassa di procedura e l’emolumento per l’esame del caso di cui all’articolo 71.
 
-<sup>4</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^41] sugli emolumenti.
+<sup>4</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^44] sugli emolumenti.
 
 ###### Art. 78 Tasse di vigilanza
 
@@ -970,7 +970,7 @@ La PostCom riscuote tasse amministrative per la propria attività, in particolar
 
 <sup>2</sup> Se i fornitori contestano la fattura loro indirizzata, la PostCom emana una decisione.
 
-<sup>3</sup> L’esigibilità, il differimento e la prescrizione sono retti dalle disposizioni dell’ordinanza generale dell’8 settembre 2004[^42] sugli emolumenti.
+<sup>3</sup> L’esigibilità, il differimento e la prescrizione sono retti dalle disposizioni dell’ordinanza generale dell’8 settembre 2004[^45] sugli emolumenti.
 
 # Capitolo 9: Relazioni internazionali
 
@@ -990,11 +990,11 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 83 Disposizioni transitorie
 
-<sup>1</sup> Le disposizioni della presente ordinanza si applicano alla Posta Svizzera ai sensi della legge del 30 aprile 1997[^43] sull’organizzazione delle poste fino alla trasformazione nella nuova forma giuridica ai sensi dell'articolo 13 capoverso 2 LOP.
+<sup>1</sup> Le disposizioni della presente ordinanza si applicano alla Posta Svizzera ai sensi della legge del 30 aprile 1997[^46] sull’organizzazione delle poste fino alla trasformazione nella nuova forma giuridica ai sensi dell’articolo 13 capoverso 2 LOP.
 
 <sup>2</sup> I fornitori di cui agli articoli 3 capoverso 1 e 8 capoverso 1 della presente ordinanza devono notificarsi presso la PostCom entro due mesi dall’entrata in vigore dell’ordinanza. Questa disposizione si applica anche ai fornitori che dispongono di una concessione oppure che sono notificati secondo il diritto anteriore.
 
-<sup>3</sup> Le richieste di annullamento delle concessioni rilasciate in virtù dell’articolo 5 della legge del 30 aprile 1997[^44] sulle poste devono essere presentate al DATEC entro sei mesi dall’entrata in vigore della presente ordinanza. Le richieste sono trattate gratuitamente.
+<sup>3</sup> Le richieste di annullamento delle concessioni rilasciate in virtù dell’articolo 5 della legge del 30 aprile 1997[^47] sulle poste devono essere presentate al DATEC entro sei mesi dall’entrata in vigore della presente ordinanza. Le richieste sono trattate gratuitamente.
 
 <sup>4</sup> Per il 2012, le richieste per la concessione di una riduzione per la distribuzione di giornali e periodici secondo l’articolo 36 sono trattate sulla base del diritto anteriore e dei prezzi allora vigenti.
 
@@ -1002,9 +1002,13 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>6</sup> Entro 15 mesi dall’entrata in vigore della presente ordinanza, la PostCom istituisce un organo di conciliazione o affida tale incarico a terzi.
 
-###### Art. 83a[^45] Disposizione transitoria della modifica del 18 settembre 2020
+###### Art. 83a[^48] Disposizione transitoria della modifica del 18 settembre 2020
 
-Per le soluzioni alternative di cui nell’articolo 31 capoverso 3 adottate prima dell’entrata in vigore della presente ordinanza nella versione del 18 settembre 2020 in applicazione dell’articolo 31 nella versione del 29 agosto 2012[^46], si applica il diritto previgente per quanto attiene all’obbligo della Posta di effettuare la distribuzione a domicilio.
+Per le soluzioni alternative di cui nell’articolo 31 capoverso 3 adottate prima dell’entrata in vigore della presente ordinanza nella versione del 18 settembre 2020 in applicazione dell’articolo 31 nella versione del 29 agosto 2012[^49], si applica il diritto previgente per quanto attiene all’obbligo della Posta di effettuare la distribuzione a domicilio.
+
+###### Art. 83b[^50] Disposizione transitoria della modifica del 13 ottobre 2021
+
+Per il 2020 i beneficiari della riduzione non devono presentare l’autodichiarazione di cui all’articolo 37 capoverso 3.
 
 ###### Art. 84 Entrata in vigore
 
@@ -1038,14 +1042,14 @@ I
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. l’ordinanza del 26 novembre 2003[^47] sulle poste,
-- 2. l’ordinanza del DATEC del 18 marzo 1998[^48] concernente l’ordinanza sulle poste.
+- 1. l’ordinanza del 26 novembre 2003[^51] sulle poste,
+- 2. l’ordinanza del DATEC del 18 marzo 1998[^52] concernente l’ordinanza sulle poste.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^49]
+…[^53]
 
 [^1]: RS 783.0
 [^2]: RS 783.1
@@ -1067,32 +1071,36 @@ Le ordinanze qui appresso sono modificate come segue:
 [^18]: RU 2012 5009
 [^19]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
 [^20]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
-[^21]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
-[^22]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+[^21]: Nuovo testo giusta il n. I dell’O del 13 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 620).
+[^22]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
 [^23]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
 [^24]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
-[^25]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+[^25]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
 [^26]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
 [^27]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
-[^28]: RS 616.1
-[^29]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
-[^30]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
-[^31]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
-[^32]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
-[^33]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
-[^34]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
-[^35]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
-[^36]: RS 221.302
+[^28]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+[^29]: Nuovo testo giusta il n. I dell’O del 13 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 620).
+[^30]: Nuovo testo giusta il n. I dell’O del 13 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 620).
+[^31]: RS 616.1
+[^32]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
+[^33]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+[^34]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+[^35]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
+[^36]: Introdotto dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4675).
 [^37]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
-[^38]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
-[^39]: RS 172.056.11
-[^40]: RS 311.0
-[^41]: RS 172.041.1
-[^42]: RS 172.041.1
-[^43]: [RU 1997 2465, 2000 2355 all. n. 22, 2001 707 art. 31 n. 3, 2003 3385, 2007 4703. RU 2012 5043 all. n. I]
-[^44]: [RU 1997 2452, 2003 4297]
-[^45]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
-[^46]: RU 2012 5009
-[^47]: [RU 2003 4753, 2006 3 4705 II 78, 2007 5649, 2009 1665, 2011 5227 I 7.1]
-[^48]: [RU 1998 1609]
-[^49]: Le mod. possono essere consultate alla RU 2012 5009.
+[^38]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
+[^39]: RS 221.302
+[^40]: Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
+[^41]: Introdotto dal n. I dell’O del 18 set. 2020 (RU 2020 4125). Nuovo testo giusta il n. I dell’O del 13 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 620).
+[^42]: RS 172.056.11
+[^43]: RS 311.0
+[^44]: RS 172.041.1
+[^45]: RS 172.041.1
+[^46]: [RU 1997 2465, 2000 2355 all. n. 22, 2001 707 art. 31 n. 3, 2003 3385, 2007 4703. RU 2012 5043 all. n. I]
+[^47]: [RU 1997 2452, 2003 4297]
+[^48]: Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 1° gen. 2021 (RU 2020 4125).
+[^49]: RU 2012 5009
+[^50]: Introdotto dal n. I dell’O del 13 ott. 2021, in vigore dal 1° dic. 2021 (RU 2021 620).
+[^51]: [RU 2003 4753, 2006 3 4705 II 78, 2007 5649, 2009 1665, 2011 5227 I 7.1]
+[^52]: [RU 1998 1609]
+[^53]: Le mod. possono essere consultate alla RU 2012 5009.
