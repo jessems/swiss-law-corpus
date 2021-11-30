@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG)"
 short: "MSchG"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20190401/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20190401-de-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20211201/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20211201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz von Marken und Herkunftsangaben
 
 (Markenschutzgesetz, MSchG)
 
-vom 28. August 1992 (Stand am 1. April 2019)
+vom 28. August 1992 (Stand am 1. Dezember 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -106,7 +106,7 @@ Wer eine mit einer Marke gekennzeichnete Ware oder Dienstleistung auf einer offi
 
 <sup>3</sup> Der Verlängerungsantrag muss innerhalb der letzten zwölf Monate vor Ablauf der Gültigkeitsdauer, spätestens jedoch innerhalb von sechs Monaten nach ihrem Ablauf beim IGE eingereicht werden.[^11]
 
-<sup>4</sup> …[^12]
+<sup>4</sup> ...[^12]
 
 ###### Art. 11 Gebrauch der Marke
 
@@ -196,7 +196,7 @@ Ist in einem Wörterbuch, in einem anderen Nachschlagewerk oder in einem ähnlic
 
 ###### Art. 20
 
-<sup>1</sup> …[^18]
+<sup>1</sup> ...[^18]
 
 <sup>2</sup> Gewähren für die Schweiz verbindliche völkerrechtliche Verträge weitergehende Rechte als dieses Gesetz, so gelten diese auch für schweizerische Staatsangehörige.
 
@@ -246,7 +246,7 @@ Die Übertragung der Garantie- oder Kollektivmarke sowie die Erteilung von Lizen
 
 In Abweichung von Artikel 2 Buchstabe a kann eine geografische Marke eingetragen werden:
 
-- a. für eine nach Artikel 16 des Landwirtschaftsgesetzes vom 29. April 1998[^21] (LwG) eingetragene Ursprungsbezeichnung oder eingetragene geografische Angabe oder für eine nach Artikel 50*a*des vorliegenden Gesetzes eingetragene geografische Angabe;
+- a.[^21] für eine nach Artikel 16 des Landwirtschaftsgesetzes vom 29. April 1998[^22] (LwG) eingetragene Ursprungsbezeichnung oder eingetragene geografische Angabe oder für eine nach Artikel 50*b* des vorliegenden Gesetzes eingetragene geografische Angabe;
 - b. für eine nach Artikel 63 LwG geschützte kontrollierte Ursprungsbezeichnung oder für eine ausländische Weinbezeichnung, die den Anforderungen im Sinne von Artikel 63 LwG entspricht;
 - c. für eine Herkunftsangabe, die Gegenstand einer Verordnung des Bundesrates nach Artikel 50 Absatz 2 ist, oder für eine ausländische Herkunftsangabe, die sich auf eine gleichwertige ausländische Regelung stützt.
 
@@ -255,7 +255,7 @@ In Abweichung von Artikel 2 Buchstabe a kann eine geografische Marke eingetragen
 Die Eintragung einer geografischen Marke kann verlangt werden:
 
 - a. von einer Gruppierung, die die Ursprungsbezeichnung oder die geografische Angabe hat eintragen lassen, oder, wenn diese Gruppierung nicht mehr besteht, von der repräsentativen Gruppierung, die sich für den Schutz dieser Ursprungsbezeichnung oder geografischen Angabe einsetzt;
-- b. vom Schweizer Kanton, der die kontrollierte Ursprungsbezeichnung schützt, oder von der ausländischen Behörde, die für die Regelung von Weinbezeichnungen zuständig ist, welche Artikel 63 LwG[^22] entsprechen, sowie von der Gruppierung, die eine solche ausländische Weinbezeichnung hat schützen lassen;
+- b. vom Schweizer Kanton, der die kontrollierte Ursprungsbezeichnung schützt, oder von der ausländischen Behörde, die für die Regelung von Weinbezeichnungen zuständig ist, welche Artikel 63 LwG[^23] entsprechen, sowie von der Gruppierung, die eine solche ausländische Weinbezeichnung hat schützen lassen;
 - c. von der Dachorganisation einer Branche, für die der Bundesrat gestützt auf Artikel 50 Absatz 2 eine Verordnung erlassen hat oder die sich auf eine gleichwertige ausländische Regelung stützt.
 
 ###### Art. 27c Markenreglement
@@ -294,9 +294,9 @@ Für die Hinterlegung sind beim IGE einzureichen:
 - b. die Wiedergabe der Marke;
 - c. das Verzeichnis der Waren oder Dienstleistungen, für welche die Marke beansprucht wird.
 
-<sup>3</sup> Für die Hinterlegung müssen die in der Verordnung dafür vorgesehenen Gebühren bezahlt werden.[^23]
+<sup>3</sup> Für die Hinterlegung müssen die in der Verordnung dafür vorgesehenen Gebühren bezahlt werden.[^24]
 
-<sup>4</sup> …[^24]
+<sup>4</sup> ...[^25]
 
 ###### Art. 29 Hinterlegungsdatum
 
@@ -316,7 +316,7 @@ Es weist das Eintragungsgesuch zurück, wenn:
 - b. die vorgeschriebenen Gebühren nicht bezahlt sind;
 - c. absolute Ausschlussgründe vorliegen;
 - d. die Garantie- oder Kollektivmarke den Erfordernissen der Artikel 21–23 nicht entspricht;
-- e.[^25] die geografische Marke den Erfordernissen der Artikel 27*a*–27*c* nicht entspricht.
+- e.[^26] die geografische Marke den Erfordernissen der Artikel 27*a*–27*c* nicht entspricht.
 
 <sup>3</sup> Es trägt die Marke ein, wenn keine Zurückweisungsgründe vorliegen.
 
@@ -326,7 +326,7 @@ Es weist das Eintragungsgesuch zurück, wenn:
 
 <sup>1</sup> Der Inhaber einer älteren Marke kann gestützt auf Artikel 3 Absatz 1 gegen die Eintragung Widerspruch erheben.
 
-<sup>1bis</sup> Er kann keinen Widerspruch gegen die Eintragung einer geografischen Marke erheben.[^26]
+<sup>1bis</sup> Er kann keinen Widerspruch gegen die Eintragung einer geografischen Marke erheben.[^27]
 
 <sup>2</sup> Der Widerspruch ist innerhalb von drei Monaten nach der Veröffentlichung der Eintragung beim IGE schriftlich mit Begründung einzureichen. Innerhalb dieser Frist ist auch die Widerspruchsgebühr zu bezahlen.
 
@@ -344,17 +344,17 @@ Mit dem Entscheid über den Widerspruch hat das IGE zu bestimmen, ob und in welc
 
 ### 3. Abschnitt: Löschung der Eintragung
 
-###### Art. 35 Voraussetzung[^27]
+###### Art. 35 Voraussetzung[^28]
 
 Das IGE löscht eine Markeneintragung ganz oder teilweise; wenn:
 
 - a. der Inhaber die Löschung beantragt;
 - b. die Eintragung nicht verlängert wird;
 - c. die Eintragung durch ein rechtskräftiges richterliches Urteil nichtig erklärt wird;
-- d.[^28] die geschützte Ursprungsbezeichnung oder die geschützte geografische Angabe, auf die sich eine geografische Marke stützt, gelöscht wird;
-- e.[^29] ein Antrag auf Löschung gutgeheissen wird.
+- d.[^29] die geschützte Ursprungsbezeichnung oder die geschützte geografische Angabe, auf die sich eine geografische Marke stützt, gelöscht wird;
+- e.[^30] ein Antrag auf Löschung gutgeheissen wird.
 
-###### Art. 35a[^30] Antrag
+###### Art. 35a[^31] Antrag
 
 <sup>1</sup> Jede Person kann beim IGE einen Antrag auf Löschung der Marke wegen Nichtgebrauchs nach Artikel 12 Absatz 1 stellen.
 
@@ -367,7 +367,7 @@ Der Antrag kann frühestens gestellt werden:
 
 <sup>3</sup> Der Antrag gilt erst als gestellt, wenn die entsprechende Gebühr bezahlt ist.
 
-###### Art. 35b[^31] Entscheid
+###### Art. 35b[^32] Entscheid
 
 <sup>1</sup>
 
@@ -380,15 +380,15 @@ Das IGE weist den Antrag ab, wenn:
 
 <sup>3</sup> Das IGE bestimmt mit dem Entscheid über den Antrag, ob und in welchem Masse die Kosten der obsiegenden Partei von der unterliegenden zu ersetzen sind.
 
-###### Art. 35c[^32] Verfahren
+###### Art. 35c[^33] Verfahren
 
 Der Bundesrat regelt die Einzelheiten des Verfahrens.
 
-### 4. Abschnitt: …
+### 4. Abschnitt: ...
 
-###### Art. 36[^33]
+###### Art. 36[^34]
 
-### 5. Abschnitt: Register, Veröffentlichungen und elektronischer Behördenverkehr[^34]
+### 5. Abschnitt: Register, Veröffentlichungen und elektronischer Behördenverkehr[^35]
 
 ###### Art. 37 Führung des Registers
 
@@ -407,7 +407,7 @@ Das IGE veröffentlicht:
 
 <sup>2</sup> Der Bundesrat legt fest, welche weiteren Eintragungen veröffentlicht werden.
 
-<sup>3</sup> Das IGE bestimmt das Publikationsorgan.[^35]
+<sup>3</sup> Das IGE bestimmt das Publikationsorgan.[^36]
 
 ###### Art. 39 Öffentlichkeit des Registers; Akteneinsicht
 
@@ -417,7 +417,7 @@ Das IGE veröffentlicht:
 
 <sup>3</sup> Der Bundesrat regelt die Fälle, in denen schon vor der Eintragung Einsicht in das Aktenheft gewährt wird.
 
-###### Art. 40[^36] Elektronischer Behördenverkehr
+###### Art. 40[^37] Elektronischer Behördenverkehr
 
 <sup>1</sup> Der Bundesrat kann das IGE ermächtigen, die elektronische Kommunikation im Rahmen der allgemeinen Bestimmungen der Bundesrechtspflege zu regeln.
 
@@ -433,9 +433,9 @@ Das IGE veröffentlicht:
 
 ###### Art. 41
 
-<sup>1</sup> Versäumt der Hinterleger oder der Rechtsinhaber eine Frist, die gegenüber dem IGE einzuhalten ist, so kann er bei diesem die Weiterbehandlung beantragen. Vorbehalten bleibt Artikel 24 Absatz 1 des Bundesgesetzes vom 20. Dezember 1968[^37] über das Verwaltungsverfahren.[^38]
+<sup>1</sup> Versäumt der Hinterleger oder der Rechtsinhaber eine Frist, die gegenüber dem IGE einzuhalten ist, so kann er bei diesem die Weiterbehandlung beantragen. Vorbehalten bleibt Artikel 24 Absatz 1 des Bundesgesetzes vom 20. Dezember 1968[^38] über das Verwaltungsverfahren.[^39]
 
-<sup>2</sup> Der Antrag muss innerhalb von zwei Monaten, nachdem der Gesuchsteller von der Fristversäumnis Kenntnis erhalten hat, spätestens jedoch innerhalb von sechs Monaten nach Ablauf der versäumten Frist eingereicht werden; innerhalb dieser Frist müssen zudem die unterbliebene Handlung vollständig nachgeholt und die in der Verordnung dafür vorgesehenen Gebühren bezahlt werden.[^39]
+<sup>2</sup> Der Antrag muss innerhalb von zwei Monaten, nachdem der Gesuchsteller von der Fristversäumnis Kenntnis erhalten hat, spätestens jedoch innerhalb von sechs Monaten nach Ablauf der versäumten Frist eingereicht werden; innerhalb dieser Frist müssen zudem die unterbliebene Handlung vollständig nachgeholt und die in der Verordnung dafür vorgesehenen Gebühren bezahlt werden.[^40]
 
 <sup>3</sup> Wird dem Antrag entsprochen, so wird dadurch der Zustand hergestellt, der bei rechtzeitiger Handlung eingetreten wäre.
 
@@ -446,12 +446,12 @@ Die Weiterbehandlung ist ausgeschlossen bei Versäumnis:
 - a. der Fristen für die Einreichung des Weiterbehandlungsantrags (Abs. 2);
 - b. der Fristen für die Inanspruchnahme einer Priorität nach den Artikeln 7 und 8;
 - c. der Frist für die Einreichung des Widerspruchs nach Artikel 31 Absatz 2;
-- d.[^40] der Frist für die Einreichung des Verlängerungsantrags nach Artikel 10 Absatz 3;
-- e.[^41] der Fristen im Löschungsverfahren nach den Artikeln 35*a*–35*c*.
+- d.[^41] der Frist für die Einreichung des Verlängerungsantrags nach Artikel 10 Absatz 3;
+- e.[^42] der Fristen im Löschungsverfahren nach den Artikeln 35*a*–35*c*.
 
 ### 7. Abschnitt: Vertretung
 
-###### Art. 42[^42]
+###### Art. 42[^43]
 
 <sup>1</sup> Wer an einem Verwaltungsverfahren nach diesem Gesetz beteiligt ist und in der Schweiz keinen Wohnsitz oder Sitz hat, muss ein Zustellungsdomizil in der Schweiz bezeichnen, es sei denn, das Völkerrecht oder die zuständige ausländische Stelle gestatte der Behörde, Schriftstücke im betreffenden Staat direkt zuzustellen.
 
@@ -463,13 +463,13 @@ Die Weiterbehandlung ist ausgeschlossen bei Versäumnis:
 
 <sup>1</sup> Ausser in den in diesem Gesetz genannten Fällen sind Gebühren zu entrichten für Amtshandlungen, die durch einen besonderen Antrag veranlasst werden.
 
-<sup>2</sup> …[^43]
+<sup>2</sup> ...[^44]
 
-## 4. Kapitel:[^44] Internationale Markenregistrierung
+## 4. Kapitel:[^45] Internationale Markenregistrierung
 
 ###### Art. 44 Anwendbares Recht
 
-<sup>1</sup> Dieses Kapitel gilt für internationale Registrierungen nach dem Madrider Abkommen vom 14. Juli 1967[^45] über die internationale Registrierung von Marken (Madrider Markenabkommen) und dem Protokoll vom 27. Juni 1989[^46] zum Madrider Abkommen über die internationale Registrierung von Marken (Madrider Protokoll), die durch Vermittlung des IGE veranlasst werden oder die für die Schweiz wirksam sind.
+<sup>1</sup> Dieses Kapitel gilt für internationale Registrierungen nach dem Madrider Abkommen vom 14. Juli 1967[^46] über die internationale Registrierung von Marken (Madrider Markenabkommen) und dem Protokoll vom 27. Juni 1989[^47] zum Madrider Abkommen über die internationale Registrierung von Marken (Madrider Protokoll), die durch Vermittlung des IGE veranlasst werden oder die für die Schweiz wirksam sind.
 
 <sup>2</sup> Die übrigen Bestimmungen dieses Gesetzes gelten, soweit sich aus dem Madrider Markenabkommen, aus dem Madrider Protokoll oder aus diesem Kapitel nichts anderes ergibt.
 
@@ -479,7 +479,7 @@ Die Weiterbehandlung ist ausgeschlossen bei Versäumnis:
 
 Durch Vermittlung des IGE können veranlasst werden:
 
-- a. die internationale Registrierung einer Marke, wenn die Schweiz Ursprungsland im Sinne von Artikel 1 Absatz 3 des Madrider Markenabkommens[^47] oder von Artikel 2 Absatz 1 des Madrider Protokolls[^48] ist;
+- a. die internationale Registrierung einer Marke, wenn die Schweiz Ursprungsland im Sinne von Artikel 1 Absatz 3 des Madrider Markenabkommens[^48] oder von Artikel 2 Absatz 1 des Madrider Protokolls[^49] ist;
 - b. die Änderung einer internationalen Registrierung, wenn die Schweiz das Land des Markeninhabers im Sinne des Madrider Markenabkommens oder des Madrider Protokolls ist;
 - c. die internationale Registrierung eines Eintragungsgesuchs, wenn die Schweiz Ursprungsland im Sinne von Artikel 2 Absatz 1 des Madrider Protokolls ist.
 
@@ -504,7 +504,9 @@ Eine internationale Registrierung kann in ein nationales Eintragungsgesuch umgew
 
 <sup>2</sup> Widersprüche gegen die Eintragung von Marken, die nach Absatz 1 hinterlegt wurden, sind unzulässig.
 
-# 2. Titel: Herkunftsangaben
+# 2. Titel: Herkunftsangaben und geografische Angaben[^50]
+
+## 1. Kapitel: Allgemeine Bestimmungen[^51]
 
 ###### Art. 47 Grundsatz
 
@@ -518,15 +520,15 @@ Unzulässig ist der Gebrauch:
 
 - a. unzutreffender Herkunftsangaben;
 - b. von Bezeichnungen, die mit einer unzutreffenden Herkunftsangabe verwechselbar sind;
-- c.[^49] eines Namens, einer Firma, einer Adresse oder einer Marke im Zusammenhang mit Waren oder Dienstleistungen fremder Herkunft, wenn sich daraus eine Täuschungsgefahr ergibt.
+- c.[^52] eines Namens, einer Firma, einer Adresse oder einer Marke im Zusammenhang mit Waren oder Dienstleistungen fremder Herkunft, wenn sich daraus eine Täuschungsgefahr ergibt.
 
-<sup>3bis</sup> Werden Herkunftsangaben zusammen mit Zusätzen wie «Art», «Typ», «Stil» oder «Nachahmung» gebraucht, so müssen die gleichen Anforderungen erfüllt werden, die für den Gebrauch der Herkunftsangaben ohne diese Zusätze gelten.[^50]
+<sup>3bis</sup> Werden Herkunftsangaben zusammen mit Zusätzen wie «Art», «Typ», «Stil» oder «Nachahmung» gebraucht, so müssen die gleichen Anforderungen erfüllt werden, die für den Gebrauch der Herkunftsangaben ohne diese Zusätze gelten.[^53]
 
-<sup>3ter</sup> Angaben zu Forschung oder Design oder anderen spezifischen Tätigkeiten, die mit dem Produkt im Zusammenhang stehen, dürfen nur verwendet werden, wenn diese Tätigkeit vollumfänglich am angegebenen Ort stattfindet.[^51]
+<sup>3ter</sup> Angaben zu Forschung oder Design oder anderen spezifischen Tätigkeiten, die mit dem Produkt im Zusammenhang stehen, dürfen nur verwendet werden, wenn diese Tätigkeit vollumfänglich am angegebenen Ort stattfindet.[^54]
 
 <sup>4</sup> Regionale oder lokale Herkunftsangaben für Dienstleistungen werden als zutreffend betrachtet, wenn diese Dienstleistungen die Herkunftskriterien für das betreffende Land als Ganzes erfüllen.
 
-###### Art. 48[^52] Herkunftsangabe für Waren
+###### Art. 48[^55] Herkunftsangabe für Waren
 
 <sup>1</sup> Die Herkunftsangabe für eine Ware ist zutreffend, wenn die Anforderungen nach den Artikeln 48*a*–48*c* erfüllt sind.
 
@@ -538,7 +540,7 @@ Unzulässig ist der Gebrauch:
 
 <sup>5</sup> Erfüllt eine ausländische Herkunftsangabe die gesetzlichen Anforderungen des entsprechenden Landes, so ist sie zutreffend. Vorbehalten bleibt eine allfällige Täuschung der Konsumenten in der Schweiz.
 
-###### Art. 48a[^53] Naturprodukte
+###### Art. 48a[^56] Naturprodukte
 
 Die Herkunft eines Naturprodukts entspricht:
 
@@ -549,9 +551,9 @@ Die Herkunft eines Naturprodukts entspricht:
 - e. für Jagdbeute und Fischfänge: dem Ort der Jagd oder des Fischfangs;
 - f. für Zuchtfische: dem Ort der Aufzucht.
 
-###### Art. 48b[^54] Lebensmittel
+###### Art. 48b[^57] Lebensmittel
 
-<sup>1</sup> Unter diese Bestimmung fallen Lebensmittel im Sinne des Lebensmittelgesetzes vom 9. Oktober 1992[^55] (LMG) mit Ausnahme der Naturprodukte nach Artikel 48*a* des vorliegenden Gesetzes. Der Bundesrat regelt die Unterscheidung im Einzelnen.
+<sup>1</sup> Unter diese Bestimmung fallen Lebensmittel im Sinne des Lebensmittelgesetzes vom 9. Oktober 1992[^58] (LMG) mit Ausnahme der Naturprodukte nach Artikel 48*a* des vorliegenden Gesetzes. Der Bundesrat regelt die Unterscheidung im Einzelnen.
 
 <sup>2</sup> Die Herkunft eines Lebensmittels entspricht dem Ort, von dem mindestens 80 Prozent des Gewichts der Rohstoffe, aus denen sich das Lebensmittel zusammensetzt, kommen. Bei Milch und Milchprodukten sind 100 Prozent des Gewichts des Rohstoffes Milch erforderlich.
 
@@ -566,7 +568,7 @@ Von der Berechnung nach Absatz 2 sind ausgeschlossen:
 
 <sup>5</sup> Die Herkunftsangabe muss ausserdem dem Ort entsprechen, an dem die Verarbeitung stattgefunden hat, die dem Lebensmittel seine wesentlichen Eigenschaften verliehen hat.
 
-###### Art. 48c[^56] Andere Produkte, insbesondere industrielle Produkte
+###### Art. 48c[^59] Andere Produkte, insbesondere industrielle Produkte
 
 <sup>1</sup> Die Herkunft eines anderen Produkts, insbesondere eines industriellen Produkts, entspricht dem Ort, an dem mindestens 60 Prozent der Herstellungskosten anfallen.
 
@@ -590,14 +592,14 @@ Von der Berechnung nach Absatz 1 sind ausgeschlossen:
 
 <sup>4</sup> Die Herkunftsangabe muss ausserdem dem Ort entsprechen, an dem die Tätigkeit vorgenommen worden ist, die dem Produkt seine wesentlichen Eigenschaften verliehen hat. In jedem Fall muss ein wesentlicher Fabrikationsschritt an diesem Ort stattgefunden haben.
 
-###### Art. 48d[^57] Ausnahmen
+###### Art. 48d[^60] Ausnahmen
 
 Den Anforderungen nach den Artikeln 48*a*–48*c* muss nicht entsprochen werden, wenn:
 
-- a. eine geografische Angabe vor dem Inkrafttreten dieser Bestimmung nach Artikel 16 LwG[^58] eingetragen wurde; oder
+- a. eine geografische Angabe vor dem Inkrafttreten dieser Bestimmung nach Artikel 16 LwG[^61] eingetragen wurde; oder
 - b. ein Hersteller den Nachweis erbringt, dass die verwendete Herkunftsangabe dem Verständnis der massgebenden Verkehrskreise entspricht.
 
-###### Art. 49[^59] Herkunftsangabe für Dienstleistungen
+###### Art. 49[^62] Herkunftsangabe für Dienstleistungen
 
 <sup>1</sup>
 
@@ -612,11 +614,11 @@ Die Herkunftsangabe einer Dienstleistung ist zutreffend, wenn:
 
 <sup>4</sup> Erfüllt eine ausländische Herkunftsangabe die gesetzlichen Anforderungen des entsprechenden Landes, so ist sie zutreffend. Vorbehalten bleibt eine allfällige Täuschung der Konsumenten in der Schweiz.
 
-###### Art. 49a[^60] Herkunftsangabe in der Werbung
+###### Art. 49a[^63] Herkunftsangabe in der Werbung
 
 Die Herkunftsangabe in der Werbung ist zutreffend, wenn diese der Herkunft aller darin beworbenen Produkte und Dienstleistungen nach den Artikeln 48–49 entspricht.
 
-###### Art. 50[^61] Besondere Bestimmungen
+###### Art. 50[^64] Besondere Bestimmungen
 
 <sup>1</sup> Rechtfertigt es das Interesse der Konsumenten, das allgemeine Interesse der Wirtschaft oder einzelner Branchen, so kann der Bundesrat die Anforderungen nach den Artikeln 48 Absatz 2 und 48*a*–49 näher umschreiben.
 
@@ -624,7 +626,13 @@ Die Herkunftsangabe in der Werbung ist zutreffend, wenn diese der Herkunft aller
 
 <sup>3</sup> Er hört vorher die beteiligten Kantone und die interessierten Berufs- und Wirtschaftsverbände sowie die Konsumentenorganisationen an.
 
-###### Art. 50a[^62] Register für geografische Angaben
+###### Art. 50a[^65] Produzentenkennzeichen
+
+Wenn die Interessen einer Wirtschaftsbranche es erfordern, kann der Bundesrat vorschreiben, dass auf den Waren dieser Wirtschaftsbranche ein Produzentenkennzeichen anzubringen ist.
+
+## 2. Kapitel: Registrierung von geografischen Angaben[^66]
+
+###### Art. 50b[^67] ...
 
 <sup>1</sup> Der Bundesrat schafft ein Register für geografische Angaben für Waren, mit Ausnahme von landwirtschaftlichen Erzeugnissen, verarbeiteten landwirtschaftlichen Erzeugnissen und Wein sowie waldwirtschaftlichen Erzeugnissen und deren Verarbeitungsprodukten.
 
@@ -659,15 +667,72 @@ Eingetragene geografische Angaben sind insbesondere geschützt gegen:
 - a. jede kommerzielle Verwendung für andere Erzeugnisse, durch die der Ruf geschützter Bezeichnungen ausgenutzt wird;
 - b. jede Anmassung, Nachmachung oder Nachahmung.
 
-###### Art. 51 Produzentenkennzeichen
+## 3. Kapitel:[^68] Internationale Registrierung von geografischen Angaben
 
-Wenn die Interessen einer Wirtschaftsbranche es erfordern, kann der Bundesrat vorschreiben, dass auf den Waren dieser Wirtschaftsbranche ein Produzentenkennzeichen anzubringen ist.
+###### Art. 50c Internationales Register für Ursprungsbezeichnungen und geografische Angaben
+
+<sup>1</sup> Die internationale Registrierung von Ursprungsbezeichnungen und geografischen Angaben richtet sich nach der Genfer Akte vom 20. Mai 2015[^69] des Lissabonner Abkommens über Ursprungsbezeichnungen und geografische Angaben (Genfer Akte) sowie nach den Bestimmungen dieses Kapitels.
+
+<sup>2</sup>
+
+Das IGE ist mit der Verwaltung der Genfer Akte für die Schweiz in den folgenden Bereichen beauftragt:
+
+- a. internationale Registrierung von Ursprungsbezeichnungen und geografischen Angaben, deren geografisches Ursprungsgebiet auf schweizerischem Staatsgebiet liegt (Art. 50*d*);
+- b. Wirksamkeit der internationalen Registrierung von Ursprungsbezeichnungen und geografischen Angaben, deren Schutz auf schweizerischem Staatsgebiet verlangt wurde (Art. 50*e*).
+
+###### Art. 50d Internationale Registrierung von Ursprungsbezeichnungen und geografischen Angaben, deren geografisches Ursprungsgebiet auf schweizerischem Staatsgebiet liegt
+
+<sup>1</sup>
+
+Die internationale Registrierung oder die Änderung der internationalen Registrierung einer Ursprungsbezeichnung oder geografischen Angabe, deren geografisches Ursprungsgebiet auf schweizerischem Staatsgebiet liegt, können beim IGE verlangt werden:
+
+- a. von der Gruppierung, die die Ursprungsbezeichnung oder geografische Angabe nach Artikel 16 LwG[^70] oder Artikel 50*b* des vorliegenden Gesetzes hat eintragen lassen, oder, wenn diese Gruppierung nicht mehr besteht, von einer repräsentativen Gruppierung, die sich für den Schutz dieser Ursprungsbezeichnung oder geografischen Angabe einsetzt;
+- b. vom Kanton, der eine kontrollierte Ursprungsbezeichnung nach Artikel 63 LwG schützt;
+- c. von der Dachorganisation einer Branche, für die der Bundesrat gestützt auf Artikel 50 Absatz 2 eine Verordnung erlassen hat;
+- d. vom Inhaber einer Marke, die eine Ursprungsbezeichnung oder geografische Angabe im Sinne von Artikel 2 der Genfer Akte[^71] darstellt, sofern die Ursprungsbezeichnung oder geografische Angabe weder nach Artikel 16 oder 63 LwG noch nach Artikel 50 Absatz 2 oder 50*b* des vorliegenden Gesetzes geschützt ist.
+
+<sup>2</sup> Der Bundesrat regelt die Einzelheiten des Verfahrens.
+
+###### Art. 50e Wirksamkeit der internationalen Registrierung von Ursprungsbezeichnungen und geografischen Angaben, deren Schutz auf schweizerischem Staatsgebiet verlangt wurde
+
+<sup>1</sup>
+
+Die Wirksamkeit der internationalen Registrierung einer Ursprungsbezeichnung oder geografischen Angabe, deren Schutz auf schweizerischem Staatsgebiet verlangt wurde, kann insbesondere aus den folgenden Gründen verweigert werden:
+
+- a. Die Bezeichnung oder Angabe entspricht nicht den Begriffsbestimmungen nach Artikel 2 der Genfer Akte[^72].
+- b. Der Schutz aufgrund der internationalen Registrierung verstösst gegen das Recht, die öffentliche Ordnung oder die guten Sitten.
+- c. Der Schutz aufgrund der internationalen Registrierung verstösst gegen eine ältere Marke, die in gutem Glauben für ein identisches oder vergleichbares Produkt eingetragen wurde.
+
+<sup>2</sup> Das IGE entscheidet von Amtes wegen, ob ein Grund nach Absatz 1 Buchstabe a oder b vorliegt.
+
+<sup>3</sup> Ein Dritter kann beim IGE alle Gründe nach Absatz 1 geltend machen.
+
+<sup>4</sup> Darüber hinaus kann er die Gewährung der Übergangsfrist nach Artikel 17 der Genfer Akte verlangen, um eine ältere, gutgläubige Verwendung einer Bezeichnung oder Angabe, die Gegenstand einer internationalen Registrierung ist, zu beenden.
+
+<sup>5</sup> Eine Marke, die in gutem Glauben hinterlegt oder registriert wurde, bevor die Bezeichnung oder Angabe, die Gegenstand der internationalen Registrierung ist, auf schweizerischem Staatsgebiet geschützt wurde, und deren Verwendung für ein identisches oder vergleichbares Produkt gegen Artikel 11 der Genfer Akte verstossen würde, kann dennoch weiterhin verwendet werden, sofern keine Nichtigkeits- oder Verwirkungsgründe nach diesem Gesetz entgegenstehen. Ihre Registrierung kann unter den gleichen Bedingungen verlängert werden.
+
+<sup>6</sup> Artikel 50*b* Absätze 6 und 7 findet sinngemäss Anwendung.
+
+<sup>7</sup> Der Bundesrat regelt die Einzelheiten des Verfahrens.
+
+###### Art. 50f Gebühren
+
+Das IGE kann mittels Verordnung vorsehen, dass gegenüber dem Gesuchsteller Gebühren erhoben werden für:
+
+- a. die Behandlung eines Gesuchs um die internationale Registrierung von Ursprungsbezeichnungen und geografischen Angaben, deren geografisches Ursprungsgebiet auf schweizerischem Staatsgebiet liegt, oder eines Gesuchs um die Änderung der genannten Registrierung (Art. 50*d* Abs. 1);
+- b. die materielle Prüfung der internationalen Registrierung einer Ursprungsbezeichnung oder geografischen Angabe, deren Schutz auf schweizerischem Staatsgebiet verlangt wird (Art. 50*e* Abs. 2);
+- c. die Behandlung eines Gesuchs um die Verweigerung der Wirksamkeit der internationalen Registrierung einer Ursprungsbezeichnung oder geografischen Angabe auf schweizerischem Staatsgebiet (Art. 50*e* Abs. 3);
+- d. die Behandlung eines Gesuchs um die Gewährung einer Übergangsfrist (Art. 50*e* Abs. 4).
+
+###### Art. 51
+
+Aufgehoben
 
 # 3. Titel: Rechtsschutz
 
 ## 1. Kapitel: Zivilrechtlicher Schutz
 
-###### Art. 51a[^63] Beweislastumkehr
+###### Art. 51a[^73] Beweislastumkehr
 
 Der Benutzer einer Herkunftsangabe muss beweisen, dass diese zutreffend ist.
 
@@ -681,11 +746,11 @@ Wer ein rechtliches Interesse nachweist, kann vom Richter feststellen lassen, da
 
 <sup>2</sup> Der Anspruch erlischt zwei Jahre nach Veröffentlichung der Eintragung oder nach Wegfall der Zustimmung des Markeninhabers gemäss Artikel 4.
 
-<sup>3</sup> Wird die Übertragung verfügt, so fallen die inzwischen Dritten eingeräumten Lizenzen oder anderen Rechte dahin; diese Dritten haben jedoch, wenn sie in gutem Glauben die Marke im Inland gewerbsmässig benützt oder besondere Anstalten dazu getroffen haben, Anspruch auf Erteilung einer nicht ausschliesslichen Lizenz.[^64]
+<sup>3</sup> Wird die Übertragung verfügt, so fallen die inzwischen Dritten eingeräumten Lizenzen oder anderen Rechte dahin; diese Dritten haben jedoch, wenn sie in gutem Glauben die Marke im Inland gewerbsmässig benützt oder besondere Anstalten dazu getroffen haben, Anspruch auf Erteilung einer nicht ausschliesslichen Lizenz.[^74]
 
-<sup>4</sup> Vorbehalten bleiben Ansprüche auf Schadenersatz.[^65]
+<sup>4</sup> Vorbehalten bleiben Ansprüche auf Schadenersatz.[^75]
 
-###### Art. 54[^66] Mitteilung von Entscheiden
+###### Art. 54[^76] Mitteilung von Entscheiden
 
 Die urteilende Behörde stellt dem IGE Entscheide, einschliesslich solcher über vorsorgliche Massnahmen, und Abschreibungsbeschlüsse nach ihrem Erlass ohne Verzug in vollständiger Ausfertigung und unentgeltlich zu.
 
@@ -697,17 +762,17 @@ Wer in seinem Recht an der Marke oder an einer Herkunftsangabe verletzt oder gef
 
 - a. eine drohende Verletzung zu verbieten;
 - b. eine bestehende Verletzung zu beseitigen;
-- c.[^67] den Beklagten zu verpflichten, Herkunft und Menge der in seinem Besitz befindlichen Gegenstände, die widerrechtlich mit der Marke oder der Herkunftsangabe versehen sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer zu nennen.
+- c.[^77] den Beklagten zu verpflichten, Herkunft und Menge der in seinem Besitz befindlichen Gegenstände, die widerrechtlich mit der Marke oder der Herkunftsangabe versehen sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer zu nennen.
 
-<sup>2</sup> Vorbehalten bleiben die Klagen nach dem Obligationenrecht[^68] auf Schadenersatz, auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
+<sup>2</sup> Vorbehalten bleiben die Klagen nach dem Obligationenrecht[^78] auf Schadenersatz, auf Genugtuung sowie auf Herausgabe eines Gewinns entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag.
 
-<sup>2bis</sup> Die Leistungsklage kann erst nach der Eintragung der Marke im Register angehoben werden. Ein Schaden kann rückwirkend auf den Zeitpunkt geltend gemacht werden, in dem der Beklagte vom Inhalt des Eintragungsgesuchs Kenntnis erhalten hat.[^69]
+<sup>2bis</sup> Die Leistungsklage kann erst nach der Eintragung der Marke im Register angehoben werden. Ein Schaden kann rückwirkend auf den Zeitpunkt geltend gemacht werden, in dem der Beklagte vom Inhalt des Eintragungsgesuchs Kenntnis erhalten hat.[^79]
 
 <sup>3</sup> Als Markenrechtsverletzung gilt auch der reglementswidrige Gebrauch einer Garantie- oder Kollektivmarke.
 
-<sup>4</sup> Wer über eine ausschliessliche Lizenz verfügt, ist unabhängig von der Eintragung der Lizenz im Register selbständig zur Klage berechtigt, sofern dies im Lizenzvertrag nicht ausdrücklich ausgeschlossen worden ist. Alle Lizenznehmer können einer Verletzungsklage beitreten, um ihren eigenen Schaden geltend zu machen.[^70]
+<sup>4</sup> Wer über eine ausschliessliche Lizenz verfügt, ist unabhängig von der Eintragung der Lizenz im Register selbständig zur Klage berechtigt, sofern dies im Lizenzvertrag nicht ausdrücklich ausgeschlossen worden ist. Alle Lizenznehmer können einer Verletzungsklage beitreten, um ihren eigenen Schaden geltend zu machen.[^80]
 
-###### Art. 56[^71] Klageberechtigung der Verbände, Konsumentenorganisationen und Behörden
+###### Art. 56[^81] Klageberechtigung der Verbände, Konsumentenorganisationen und Behörden
 
 <sup>1</sup>
 
@@ -724,13 +789,13 @@ Zu Feststellungsklagen (Art. 52) und Leistungsklagen (Art. 55 Abs. 1), die den S
 
 ###### Art. 57 Einziehung im Zivilverfahren
 
-<sup>1</sup> Der Richter kann die Einziehung von Gegenständen, die widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen sind, oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.[^72]
+<sup>1</sup> Der Richter kann die Einziehung von Gegenständen, die widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen sind, oder der vorwiegend zu ihrer Herstellung dienenden Einrichtungen, Geräte und sonstigen Mittel anordnen.[^82]
 
 <sup>2</sup> Er entscheidet darüber, ob die Marke oder die Herkunftsangabe unkenntlich zu machen ist oder ob die Gegenstände unbrauchbar zu machen, zu vernichten oder in einer bestimmten Weise zu verwenden sind.
 
-###### Art. 58[^73]
+###### Art. 58[^83]
 
-###### Art. 59[^74] Vorsorgliche Massnahmen
+###### Art. 59[^84] Vorsorgliche Massnahmen
 
 Ersucht eine Person um die Anordnung vorsorglicher Massnahmen, so kann sie insbesondere verlangen, dass das Gericht Massnahmen anordnet:
 
@@ -745,14 +810,14 @@ Der Richter kann auf Antrag der obsiegenden Partei anordnen, dass das Urteil auf
 
 ## 2. Kapitel: Strafbestimmungen
 
-###### Art. 61[^75] Markenrechtsverletzung
+###### Art. 61[^85] Markenrechtsverletzung
 
 <sup>1</sup>
 
 Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich das Markenrecht eines anderen verletzt, indem er:
 
 - a. sich die Marke des anderen anmasst oder diese nachmacht oder nachahmt;
-- b.[^76] unter der angemassten, nachgemachten oder nachgeahmten Marke Waren in Verkehr setzt oder Dienstleistungen erbringt, solche Waren anbietet, ein-, aus- oder durchführt, sie zum Zweck des Inverkehrbringens lagert oder für sie wirbt oder solche Dienstleistungen anbietet oder für sie wirbt.
+- b.[^86] unter der angemassten, nachgemachten oder nachgeahmten Marke Waren in Verkehr setzt oder Dienstleistungen erbringt, solche Waren anbietet, ein-, aus- oder durchführt, sie zum Zweck des Inverkehrbringens lagert oder für sie wirbt oder solche Dienstleistungen anbietet oder für sie wirbt.
 
 <sup>2</sup> Ebenso wird auf Antrag des Verletzten bestraft, wer sich weigert, Herkunft und Menge der in seinem Besitz befindlichen Gegenstände, die widerrechtlich mit der Marke versehen sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer zu nennen.
 
@@ -762,26 +827,26 @@ Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldst
 
 <sup>1</sup>
 
-Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer:[^77]
+Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer:[^87]
 
 - a. Waren oder Dienstleistungen zum Zwecke der Täuschung widerrechtlich mit der Marke eines anderen kennzeichnet und auf diese Weise den Anschein erweckt, es handle sich um Originalwaren oder -dienstleistungen;
 - b. widerrechtlich mit der Marke eines anderen gekennzeichnete Waren oder Dienstleistungen als Originalwaren anbietet oder in Verkehr setzt oder als Originaldienstleistungen anbietet oder erbringt.
 
-<sup>2</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^78]
+<sup>2</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^88]
 
-<sup>3</sup> …[^79]
+<sup>3</sup> ...[^89]
 
 ###### Art. 63 Reglementswidriger Gebrauch einer Garantie-<br>oder Kollektivmarke
 
-<sup>1</sup> Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer eine Garantie- oder Kollektivmarke vorsätzlich in reglementswidriger Weise gebraucht.[^80]
+<sup>1</sup> Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer eine Garantie- oder Kollektivmarke vorsätzlich in reglementswidriger Weise gebraucht.[^90]
 
 <sup>2</sup> Ebenso wird auf Antrag des Verletzten bestraft, wer sich weigert, die Herkunft der reglementswidrig mit einer Garantie- oder Kollektivmarke versehenen und in seinem Besitz befindlichen Gegenstände anzugeben.
 
 <sup>3</sup> Sind nur unwesentliche Bestimmungen des Reglements betroffen, so kann von einer Bestrafung abgesehen werden.
 
-<sup>4</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^81]
+<sup>4</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^91]
 
-###### Art. 64[^82] Gebrauch unzutreffender Herkunftsangaben
+###### Art. 64[^92] Gebrauch unzutreffender Herkunftsangaben
 
 <sup>1</sup>
 
@@ -799,7 +864,7 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer vor
 
 Wer vorsätzlich die Vorschriften über das Produzentenkennzeichen verletzt, wird mit Busse bis zu 20 000 Franken bestraft.
 
-###### Art. 65a[^83] Nicht strafbare Handlungen
+###### Art. 65a[^93] Nicht strafbare Handlungen
 
 Handlungen nach Artikel 13 Absatz 2<sup>bis</sup> sind nicht strafbar.
 
@@ -813,11 +878,11 @@ Handlungen nach Artikel 13 Absatz 2<sup>bis</sup> sind nicht strafbar.
 
 ###### Art. 67 Widerhandlungen in Geschäftsbetrieben
 
-Bei Widerhandlungen in Geschäftsbetrieben, durch Untergebene, Beauftragte oder Vertreter gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^84].
+Bei Widerhandlungen in Geschäftsbetrieben, durch Untergebene, Beauftragte oder Vertreter gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^94].
 
-###### Art. 68[^85] Einziehung im Strafverfahren
+###### Art. 68[^95] Einziehung im Strafverfahren
 
-Artikel 69 des Strafgesetzbuches[^86] ist anwendbar; der Richter kann anordnen, dass ein widerrechtlich mit einer Marke oder einer Herkunftsangabe versehener Gegenstand als Ganzes einzuziehen ist.
+Artikel 69 des Strafgesetzbuches[^96] ist anwendbar; der Richter kann anordnen, dass ein widerrechtlich mit einer Marke oder einer Herkunftsangabe versehener Gegenstand als Ganzes einzuziehen ist.
 
 ###### Art. 69 Zuständigkeit der kantonalen Behörden
 
@@ -825,29 +890,29 @@ Die Strafverfolgung ist Sache der Kantone.
 
 ## 3. Kapitel: Hilfeleistung der Zollverwaltung
 
-###### Art. 70[^87] Anzeige verdächtiger Sendungen
+###### Art. 70[^97] Anzeige verdächtiger Sendungen
 
-<sup>1</sup> Die Zollverwaltung ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^88]
+<sup>1</sup> Die Zollverwaltung ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^98]
 
 <sup>2</sup> In diesem Fall ist die Zollverwaltung ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit der Markeninhaber, der an einer Herkunftsangabe Berechtigte oder ein nach Artikel 56 klageberechtigter Berufs- oder Wirtschaftsverband einen Antrag nach Artikel 71 stellen kann.
 
 ###### Art. 71 Antrag auf Hilfeleistung
 
-<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann er oder sie der Zollverwaltung schriftlich beantragen, die Freigabe der Waren zu verweigern.[^89]
+<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann er oder sie der Zollverwaltung schriftlich beantragen, die Freigabe der Waren zu verweigern.[^99]
 
 <sup>2</sup> Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben machen, die für den Entscheid der Zollverwaltung erforderlich sind; dazu gehört eine genaue Beschreibung der Waren.
 
 <sup>3</sup> Die Zollverwaltung entscheidet über den Antrag endgültig. Sie kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
 
-###### Art. 72[^90] Zurückbehalten von Waren
+###### Art. 72[^100] Zurückbehalten von Waren
 
-<sup>1</sup> Hat die Zollverwaltung aufgrund eines Antrags nach Artikel 71 Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so teilt sie dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^91]
+<sup>1</sup> Hat die Zollverwaltung aufgrund eines Antrags nach Artikel 71 Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so teilt sie dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^101]
 
 <sup>2</sup> Sie behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
 
 <sup>3</sup> In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
 
-###### Art. 72a[^92] Proben oder Muster
+###### Art. 72a[^102] Proben oder Muster
 
 <sup>1</sup> Während des Zurückbehaltens der Ware ist die Zollverwaltung ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
 
@@ -855,7 +920,7 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster beim Antragsteller, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-###### Art. 72b[^93] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 72b[^103] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
 <sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 72 Absatz 1 informiert die Zollverwaltung den Anmelder, Besitzer oder Eigentümer der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 72*a* Absatz 1.
 
@@ -863,7 +928,7 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Die Zollverwaltung kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
 
-###### Art. 72c[^94] Antrag auf Vernichtung der Ware
+###### Art. 72c[^104] Antrag auf Vernichtung der Ware
 
 <sup>1</sup> Zusammen mit dem Antrag nach Artikel 71 Absatz 1 kann der Antragsteller bei der Zollverwaltung schriftlich beantragen, die Ware zu vernichten.
 
@@ -871,29 +936,29 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 72 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-###### Art. 72d[^95] Zustimmung
+###### Art. 72d[^105] Zustimmung
 
 <sup>1</sup> Für die Vernichtung der Ware ist die Zustimmung des Anmelders, Besitzers oder Eigentümers erforderlich.
 
 <sup>2</sup> Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 72 Absätze 2 und 3 ausdrücklich ablehnt.
 
-###### Art. 72e[^96] Beweismittel
+###### Art. 72e[^106] Beweismittel
 
 Vor der Vernichtung der Ware entnimmt die Zollverwaltung Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-###### Art. 72f[^97] Schadenersatz
+###### Art. 72f[^107] Schadenersatz
 
 <sup>1</sup> Erweist sich die Vernichtung der Ware als unbegründet, so haftet ausschliesslich der Antragsteller für den entstandenen Schaden.
 
 <sup>2</sup> Hat der Anmelder, Besitzer oder Eigentümer der Vernichtung schriftlich zugestimmt, so entstehen gegenüber dem Antragsteller auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-###### Art. 72g[^98] Kosten
+###### Art. 72g[^108] Kosten
 
 <sup>1</sup> Die Vernichtung der Ware erfolgt auf Kosten des Antragstellers.
 
 <sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 72*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 72*f* Absatz 1.
 
-###### Art. 72h[^99] Haftungserklärung und Schadenersatz
+###### Art. 72h[^109] Haftungserklärung und Schadenersatz
 
 <sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann die Zollverwaltung das Zurückbehalten davon abhängig machen, dass der Antragsteller ihr eine Haftungserklärung abgibt. An deren Stelle kann die Zollverwaltung vom Antragsteller in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
@@ -911,13 +976,13 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 74 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 26. September 1890[^100] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
+Das Bundesgesetz vom 26. September 1890[^110] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
 
 ###### Art. 75 Änderung bisherigen Rechts
 
-<sup>1.</sup> und 2. …[^101]
+<sup>1.</sup> und 2. ...[^111]
 
-<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^102] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
+<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^112] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
 
 ## 3. Kapitel: Übergangsbestimmungen
 
@@ -943,9 +1008,9 @@ Sind beim Inkrafttreten dieses Gesetzes Eintragungsgesuche für Marken hängig, 
 
 <sup>1</sup> Wer eine Marke vor dem Inkrafttreten dieses Gesetzes auf Waren oder deren Verpackung oder zur Kennzeichnung von Dienstleistungen zuerst gebraucht hat, ist gegenüber dem ersten Hinterleger besser berechtigt, sofern er die Marke innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes hinterlegt und zugleich den Zeitpunkt angibt, in dem die Marke in Gebrauch genommen wurde.
 
-<sup>2</sup> …[^103]
+<sup>2</sup> ...[^113]
 
-###### Art. 78a[^104] Klagebefugnis von Lizenznehmern
+###### Art. 78a[^114] Klagebefugnis von Lizenznehmern
 
 Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 
@@ -957,9 +1022,9 @@ Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^105]
+Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^115]
 
-Art. 36: 1. Januar 1994[^106]
+Art. 36: 1. Januar 1994[^116]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -981,89 +1046,99 @@ Art. 36: 1. Januar 1994[^106]
 [^18]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 [^19]: Ausdruck gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533). Die Änd. wurde im ganzen Text berücksichtigt.
 [^20]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^21]: SR 910.1
+[^21]: Fassung gemäss Anhang des BB vom 19. März 2021 über die Genehmigung der Genfer Akte des Lissabonner Abk. über Ursprungsbezeichnungen und geografische Angaben und über ihre Umsetzung, in Kraft seit 1. Dez. 2021 (AS 2021 742; BBl 2020 5827).
 [^22]: SR 910.1
-[^23]: Fassung gemäss Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, in Kraft seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
-[^24]: Aufgehoben durch Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, mit Wirkung seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
-[^25]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^23]: SR 910.1
+[^24]: Fassung gemäss Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, in Kraft seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
+[^25]: Aufgehoben durch Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, mit Wirkung seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
 [^26]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^27]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^28]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^27]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^28]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^29]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^30]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^31]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^32]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^33]: Aufgehoben durch Anhang Ziff. 21 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^34]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^35]: Fassung gemäss Anhang Ziff. II 3 des Designgesetzes vom 5. Okt. 2001, in Kraft seit 1. Juli 2002 (AS 2002 1456; BBl 2000 2729).
-[^36]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^37]: SR 172.021
-[^38]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^39]: Fassung gemäss Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, in Kraft seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
-[^40]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^41]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^42]: Fassung gemäss Anhang Ziff. 2 des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Übereinkommens Nr. 94 des Europarates über die Zustellung von Schriftstücken in Verwaltungssachen im Ausland, in Kraft seit 1. April 2019 (AS 2019 975; BBl 2017 5947).
-[^43]: Aufgehoben durch Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, mit Wirkung seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
-[^44]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft 1. Mai 1997 (AS 1997 1028; BBl 1996 II 1425).
-[^45]: SR 0.232.112.3
-[^46]: SR 0.232.112.4
-[^47]: SR 0.232.112.3
-[^48]: SR 0.232.112.4
-[^49]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^50]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^51]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^33]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^34]: Aufgehoben durch Anhang Ziff. 21 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^35]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^36]: Fassung gemäss Anhang Ziff. II 3 des Designgesetzes vom 5. Okt. 2001, in Kraft seit 1. Juli 2002 (AS 2002 1456; BBl 2000 2729).
+[^37]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^38]: SR 172.021
+[^39]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^40]: Fassung gemäss Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, in Kraft seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
+[^41]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^42]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^43]: Fassung gemäss Anhang Ziff. 2 des BB vom 28. Sept. 2018 über die Genehmigung und die Umsetzung des Übereinkommens Nr. 94 des Europarates über die Zustellung von Schriftstücken in Verwaltungssachen im Ausland, in Kraft seit 1. April 2019 (AS 2019 975; BBl 2017 5947).
+[^44]: Aufgehoben durch Anhang Ziff. 2 des BG vom 24. März 1995 über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum, mit Wirkung seit 1. Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
+[^45]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft 1. Mai 1997 (AS 1997 1028; BBl 1996 II 1425).
+[^46]: SR 0.232.112.3
+[^47]: SR 0.232.112.4
+[^48]: SR 0.232.112.3
+[^49]: SR 0.232.112.4
+[^50]: Fassung gemäss Anhang des BB vom 19. März 2021 über die Genehmigung der Genfer Akte des Lissabonner Abk. über Ursprungsbezeichnungen und geografische Angaben und über ihre Umsetzung, in Kraft seit 1. Dez. 2021 (AS 2021 742; BBl 2020 5827).
+[^51]: Eingefügt durch Anhang des BB vom 19. März 2021 über die Genehmigung der Genfer Akte des Lissabonner Abk. über Ursprungsbezeichnungen und geografische Angaben und über ihre Umsetzung, in Kraft seit 1. Dez. 2021 (AS 2021 742; BBl 2020 5827).
 [^52]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^53]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^54]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^55]: [AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94 2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
+[^55]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^56]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^57]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^58]: SR 910.1
-[^59]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^58]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
+[^59]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^60]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^61]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^62]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^61]: SR 910.1
+[^62]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^63]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^64]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^65]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^66]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^67]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^68]: SR 220
-[^69]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^70]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^71]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^72]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^73]: Aufgehoben gemäss Anhang 1 Ziff. II 10 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^74]: Fassung gemäss Anhang 1 Ziff. II 10 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^75]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^64]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^65]: Ursprünglich Art. 51.
+[^66]: Eingefügt durch Anhang des BB vom 19. März 2021 über die Genehmigung der Genfer Akte des Lissabonner Abk. über Ursprungsbezeichnungen und geografische Angaben und über ihre Umsetzung, in Kraft seit 1. Dez. 2021 (AS 2021 742; BBl 2020 5827).
+[^67]: Ursprünglich Art. 50a (ohne Sachüberschrift). Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^68]: Eingefügt durch Anhang des BB vom 19. März 2021 über die Genehmigung der Genfer Akte des Lissabonner Abk. über Ursprungsbezeichnungen und geografische Angaben und über ihre Umsetzung, in Kraft seit 1. Dez. 2021 (AS 2021 742; BBl 2020 5827).
+[^69]: SR 0.232.111.14
+[^70]: SR 910.1
+[^71]: SR 0.232.111.14
+[^72]: SR 0.232.111.14
+[^73]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^74]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^75]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^76]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^77]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^78]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^79]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^80]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^81]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^82]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^83]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^84]: SR 313.0
+[^78]: SR 220
+[^79]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^80]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^81]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^82]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^83]: Aufgehoben gemäss Anhang 1 Ziff. II 10 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^84]: Fassung gemäss Anhang 1 Ziff. II 10 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^85]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^86]: SR 311.0
+[^86]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^87]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^88]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^89]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^88]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^89]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^90]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^91]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^92]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^91]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^92]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^93]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^94]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^95]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^96]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^97]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^98]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^99]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^100]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1988 1776 Anhang Ziff. I Bst. e]
-[^101]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
-[^102]: [AS 48 1, 2006 2197 Anhang Ziff. 25, 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
-[^103]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^94]: SR 313.0
+[^95]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^96]: SR 311.0
+[^97]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^98]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^99]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^100]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^101]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^102]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^104]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^105]: BRB vom 23. Dez. 1992
-[^106]: V vom 26. April 1993 (AS 1993 1839)
+[^105]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^106]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^107]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^108]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^109]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^110]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1988 1776 Anhang Ziff. I Bst. e]
+[^111]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
+[^112]: [AS 48 1, 2006 2197 Anhang Ziff. 25, 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
+[^113]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^114]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^115]: BRB vom 23. Dez. 1992
+[^116]: V vom 26. April 1993 (AS 1993 1839)
