@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206743/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches * (EG
 ZGB)
-vom 28.05.1911 (Stand 01.06.2021)
+vom 28.05.1911 (Stand 01.12.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetzbuches1),
@@ -33,7 +33,7 @@ Art. 5 *
 Verwaltungsbehörden
 1 Präsident des Einwohnergemeinderates
 1
-Der Präsident des Einwohnergemeinderates oder die von der Gemeinde hierfür bezeichnete Amtsstelle ist die zuständige Behörde in folgenden vom Zivilgesetzbuch vorgesehenen Fällen:
+Der Präsident des Einwohnergemeinderates oder die von der Gemeinde hierfür bezeichnete Amtsstelle ist die zuständige Behörde in folgenden vom Zivil gesetzbuch vorgesehenen Fällen:
 a
 
 Art. 720 und 721 Abs. 2 ZGB: Entgegennahme von Fundanzeigen und
@@ -81,7 +81,9 @@ i
 Art. 246 Abs. 2 OR: Begehren um Vollziehung von im Interesse der
 Gemeinde liegenden Auflagen gegenüber einem Beschenkten.
 2
-Die Gemeinde kann die Aufsicht über die ihrer Bestimmung nach der Gemeinde angehörenden Stiftungen (Art. 84 ZGB) der Bernischen BVG- und Stiftungsaufsicht (BBSA) übertragen. *
+Die Gemeinde kann die Aufsicht über die ihrer Bestimmung nach der
+Gemeinde angehörenden Stiftungen (Art. 84 ZGB) der Bernischen BVG- und
+Stiftungsaufsicht (BBSA) übertragen. *
 3
 
 In den Fällen der Art. 259 Abs. 2 Ziff. 3, 260a, und 550 des Zivilgesetzbuches
@@ -195,7 +197,7 @@ Vorinstanzen des Obergerichts entscheiden, richtet sich nach den Bestimmungen de
 Art. 11
 Öffentliche Beurkundung *
 1
-Die öffentliche Beurkundung sowie die Beurkundung der öffentlichen letztwilligen Verfügungen erfolgen durch die im Notariatsregister des Kantons Bern eingetragenen Notarinnen und Notare. *
+Die öffentliche Beurkundung sowie die Beurkundung der öffentlichen letztwilligen Verfügungen erfolgen durch die im Notariatsregister des Kantons Bern ein getragenen Notarinnen und Notare. *
 2
 
 Die Zuständigkeit sowie die Amtspflichten der im Notariatsregister des
@@ -226,10 +228,11 @@ SR 173.110
 Art. 14
 
 2 Besondere Bekanntmachung
-2.1 Im Amtsblatt *
+2.1 Im kantonalen Amtsblatt *
 1
 In den Fällen der Artikel 36, 555, 558, 582, 662 ZGB, 43 Schlusstitel ZGB,
-des Artikels 359a OR und des Artikels 68 EG ZGB hat die Veröffentlichung ausserdem stets in den kantonalen Amtsblättern zu erfolgen. *
+des Artikels 359a OR und des Artikels 68 hat die Veröffentlichung ausserdem
+stets im kantonalen Amtsblatt zu erfolgen. *
 Art. 15
 2.2 Dreimalige Bekanntmachung
 1
@@ -348,14 +351,12 @@ und Justiz erheben. *
 
 Gegen Verfügungen der Umwandlungs- und Abänderungsbehörde können
 die Betroffenen *
-a*
-
-Beschwerde an die Direktion für Inneres und Justiz erheben, wenn die
+a * Beschwerde an die Direktion für Inneres und Justiz erheben, wenn die
 BBSA verfügt hat, und
 b * Einsprache erheben, wenn die Direktion für Inneres und Justiz verfügt hat.
 3
-Der Beschwerdeentscheid oder die neue Verfügung kann binnen 30 Tagen an
-das Obergericht weitergezogen werden. *
+Der Beschwerdeentscheid oder die neue Verfügung kann binnen 30 Tagen
+an das Obergericht weitergezogen werden. *
 
 2.3 Familienrecht *
 Art. 20b * Beratungsstellen
@@ -432,8 +433,8 @@ Geschäftsleitung der Kindes- und Erwachsenenschutzbehörden. Er ist der Direkti
 2
 
 Die burgerliche Kindes- und Erwachsenenschutzbehörde führt die Aufsicht
-über Tages- und Pflegeeltern, die einer Burgergemeinde angehören, für welche
-die Kindes- und Erwachsenenschutzbehörde zuständig ist, sowie über Einrichtungen und Tageseltern- und Pflegeelterndienste, die von einer solchen Burgergemeinde betrieben werden oder in ihrem Auftrag tätig sind.
+über Tages- und Pflegeeltern, die einer Burgergemeinde angehören, für welche die Kindes- und Erwachsenenschutzbehörde zuständig ist, sowie über Einrichtungen und Tageseltern- und Pflegeelterndienste, die von einer solchen
+Burgergemeinde betrieben werden oder in ihrem Auftrag tätig sind.
 3
 
 Die Kindes- und Erwachsenenschutzbehörde ist berechtigt, bei der zuständigen Stelle der Direktion für Inneres und Justiz Anträge für ausländische Kinder
@@ -447,16 +448,16 @@ Art. 26b *
 3.2.2 durch die zuständige Stelle der Direktion für Inneres und
 Justiz *
 1
-Die zuständige Stelle der Direktion für Inneres und Justiz übt die Aufsicht über
-die Heimpflegebetriebe aus. *
+Die zuständige Stelle der Direktion für Inneres und Justiz übt die Aufsicht
+über die Heimpflegebetriebe aus. *
 2
 
 Ihr obliegt zudem die Oberaufsicht über das gesamte Pflegekinderwesen gemäss Artikel 316 ZGB und den entsprechenden Ausführungsbestimmungen.
 Art. 26c * 3.3 Verfahren und Rechtspflege *
 1
 Gegen Verfügungen der kantonalen Kindes- und Erwachsenenschutzbehörden und der burgerlichen Kindes- und Erwachsenenschutzbehörde betreffend die Aufnahme von inländischen Pflegekindern, die nicht zum Zweck der
-späteren Adoption aufgenommen werden (Art. 26 Abs. 1), kann Beschwerde an
-das Kindes- und Erwachsenenschutzgericht geführt werden.
+späteren Adoption aufgenommen werden (Art. 26 Abs. 1), kann Beschwerde
+an das Kindes- und Erwachsenenschutzgericht geführt werden.
 2
 
 Gegen Verfügungen betreffend die Aufnahme von ausländischen Pflegekindern (Art. 26 Abs. 2 EG ZGB) und die Aufnahme eines Kindes zur späteren Adoption (Art. 26 Abs. 3 EG ZGB) kann bei der Direktion für Inneres und Justiz
@@ -568,9 +569,7 @@ Art. 61
 1
 Das Erbschaftsinventar wird durch eine im Notariatsregister des Kantons
 Bern eingetragene Notarin oder einen im Notariatsregister des Kantons Bern
-eingetragenen Notar aufgenommen und soll ein möglichst genaues Verzeichnis
-der Erbschaftsgegenstände mit Schätzung und der auf der Erbschaft lastenden
-Verpflichtungen enthalten. *
+eingetragenen Notar aufgenommen und soll ein möglichst genaues Verzeichnis der Erbschaftsgegenstände mit Schätzung und der auf der Erbschaft lastenden Verpflichtungen enthalten. *
 2
 
 Der Regierungsrat regelt das Verfahren des Erbschaftsinventars durch Verordnung. *
@@ -618,8 +617,7 @@ Der Regierungsrat regelt das Verfahren des öffentlichen Inventars durch Verordn
 Art. 66
 2.3 Vermögensverwaltung
 1
-Der Massaverwalter hat die Erbschaft bis zur Abgabe der Erklärung der Erben
-(Art. 588 ZGB) zu verwalten.
+Der Massaverwalter hat die Erbschaft bis zur Abgabe der Erklärung der Erben (Art. 588 ZGB) zu verwalten.
 2
 
 Fahrnisgegenstände, die leicht entwendet werden könnten, bares Geld und
@@ -691,7 +689,8 @@ Erbinnen oder Erben) so trägt die Gemeinde die Kosten.
 2
 
 Die Kosten des öffentlichen Inventars im Sinne von Artikel 398 Absatz 3 ZGB
-trägt das Mündel. Reicht das Vermögen des Mündels nicht aus, trägt die Wohnsitzgemeinde die Kosten.
+trägt das Mündel. Reicht das Vermögen des Mündels nicht aus, trägt die
+Wohnsitzgemeinde die Kosten.
 3
 
 Die Kosten des öffentlichen Inventars im Sinne von Artikel 580 ZGB trägt die
@@ -821,8 +820,7 @@ Vorspringende offene Bauteile, wie Vordächer, Vortreppen, Balkone, dürfen
 von der Umfassungsmauer aus gemessen höchstens 1,20 m in den Grenzabstand hineinragen.
 Art. 79c * 1.4 Abort- und Düngergruben
 1
-Anlagen zur Aufnahme von Abortstoffen, Jauche, Dünger und anderen übelriechenden Abfällen sind in einem Abstand von wenigstens 3 m von der Grenze
-zu erstellen.
+Anlagen zur Aufnahme von Abortstoffen, Jauche, Dünger und anderen übelriechenden Abfällen sind in einem Abstand von wenigstens 3 m von der Grenze zu erstellen.
 2
 
 Werden diese Anlagen so gebaut, dass keine Beeinträchtigung der Nachbarn
@@ -986,8 +984,8 @@ Art. 83 *
 Öffentlich-rechtliche Beschränkungen
 1 Liste der Anmerkungstatbestände *
 1
-Die Liste der Anmerkungstatbestände nach Artikel 962 Absatz 3 ZGB wird von
-der Direktion für Inneres und Justiz erstellt und nachgeführt. *
+Die Liste der Anmerkungstatbestände nach Artikel 962 Absatz 3 ZGB wird
+von der Direktion für Inneres und Justiz erstellt und nachgeführt. *
 Art. 84–100 *
 
 …
@@ -1096,31 +1094,28 @@ Art. 109 *
 Zu Gunsten des Kantons besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht zur Sicherung
 a
 
+der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer
+der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des laufenden Jahres an den der
+Steuer unterworfenen Grundstücken und Wasserkräften,
 b
+der Grundstückgewinnsteuer am veräusserten Grundstück,
 c
+der Erbschafts- oder Schenkungssteuer an dem von Todes wegen oder
+durch Schenkung erworbenen Grundstück,
 d
+der Handänderungssteuer an dem von der Handänderung betroffenen
+Grundstück,
 e
-
+der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens verfallenen und der laufenden Wasserrechtsabgaben an den Anlagen und Bauten des Wasserwerkes und am dazu gehörenden Grund
+und Boden,
 f
-g*
+der Rückforderung von Strukturverbesserungsbeiträgen nach dem Kantonalen Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG)2),
+g * der Rückforderung von Beiträgen oder Darlehen nach dem Gesetz vom 7.
+Februar 1978 über die Verbesserung des Wohnungsangebotes 3),
 
 1)
 2)
 3)
-
-der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer
-der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des laufenden Jahres an den der
-Steuer unterworfenen Grundstücken und Wasserkräften,
-der Grundstückgewinnsteuer am veräusserten Grundstück,
-der Erbschafts- oder Schenkungssteuer an dem von Todes wegen oder
-durch Schenkung erworbenen Grundstück,
-der Handänderungssteuer an dem von der Handänderung betroffenen
-Grundstück,
-der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens verfallenen und der laufenden Wasserrechtsabgaben an den Anlagen und Bauten des Wasserwerkes und am dazu gehörenden Grund
-und Boden,
-der Rückforderung von Strukturverbesserungsbeiträgen nach dem Kantonalen Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG)2),
-der Rückforderung von Beiträgen oder Darlehen nach dem Gesetz vom 7.
-Februar 1978 über die Verbesserung des Wohnungsangebotes 3),
 
 Aufgehoben durch BAG 03–108
 BSG 910.1
@@ -1130,12 +1125,9 @@ BSG 854.1
 
 211.1
 
-h*
-
-seiner Forderungen, die ihm aus der Untersuchung, Überwachung und
+h * seiner Forderungen, die ihm aus der Untersuchung, Überwachung und
 Sanierung eines belasteten Standorts gegenüber den Eigentümerinnen
 und Eigentümern des betroffenen Grundstücks entstehen.
-
 Art. 109a * 3.2 Zu Gunsten der Gemeinden
 1
 Zu Gunsten der Gemeinden besteht ohne Eintragung in das Grundbuch ein
@@ -1361,8 +1353,8 @@ Art. 127 *
 Art. 128
 4.3 Anmeldung der Eintragung durch den Notar
 1
-Der Notar hat die von ihm beurkundeten Geschäfte binnen 30 Tagen nach der
-Beurkundung von Amtes wegen zur Eintragung in das Grundbuch anzumelden.
+Der Notar hat die von ihm beurkundeten Geschäfte binnen 30 Tagen nach
+der Beurkundung von Amtes wegen zur Eintragung in das Grundbuch anzumelden.
 
 211.1
 
@@ -1382,12 +1374,10 @@ Die Anordnung der Bereinigung erfolgt durch Verfügung. In der Verfügung
 werden der örtliche und der sachliche Umfang der Bereinigung festgelegt.
 3
 
-Die Verfügung wird in den kantonalen Amtsblättern veröffentlicht und den
-Eigentümerinnen und Eigentümern der Grundstücke im Bereinigungsperimeter
-schriftlich mitgeteilt.
+Die Verfügung wird im kantonalen Amtsblatt veröffentlicht und den Eigentümerinnen und Eigentümern der Grundstücke im Bereinigungsperimeter schriftlich mitgeteilt. *
 4
 
-Gegen die Verfügung der Direktion für Inneres und Justiz kann innert 30 Ta gen Beschwerde beim Regierungsrat geführt werden. *
+Gegen die Verfügung der Direktion für Inneres und Justiz kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden. *
 Art. 130 * 5.2 Durchführung der Bereinigung *
 1
 Die Bereinigung wird durch das zuständige Grundbuchamt durchgeführt. Sie
@@ -1454,8 +1444,7 @@ Art. 132 *
 Versteigerung
 1 Öffentliche Versteigerung *
 1
-Eine öffentliche Versteigerung muss wenigstens acht Tage vor ihrer Abhaltung
-öffentlich bekanntgemacht werden. Aus wichtigen Gründen kann der Regierungsstatthalter diese Frist verkürzen.
+Eine öffentliche Versteigerung muss wenigstens acht Tage vor ihrer Abhaltung öffentlich bekanntgemacht werden. Aus wichtigen Gründen kann der Regierungsstatthalter diese Frist verkürzen.
 2
 
 An der Versteigerung wirken ein Notar als Protokollführer und der örtlich zuständige Betreibungsweibel als Ausrufer mit. Ist dieser verhindert, so bezeichnet der Regierungsstatthalter als Ausrufer eine dazu geeignete Person. *
@@ -1525,7 +1514,8 @@ Das Exmissionsgut ist während längstens drei Monaten einzulagern. Offensichtli
 Sofern die Eigentümerin oder der Eigentümer die Gegenstände nicht herausverlangt, können sie nach Ablauf der Frist von drei Monaten verwertet oder entsorgt werden.
 3
 
-Die Regierungsstatthalterin oder der Regierungsstatthalter organisiert die Verwertung oder Entsorgung.
+Die Regierungsstatthalterin oder der Regierungsstatthalter organisiert die
+Verwertung oder Entsorgung.
 Art. 137d * 4. Kosten und Abrechnung
 1
 Die Kosten für die Räumung, den Abtransport und die Einlagerung sowie
@@ -1612,7 +1602,7 @@ Art. 140 *
 Art. 140a * 3 Veröffentlichung der Eintragung eines Gemeinderschaftsvertreters
 1
 Die Eintragungen über die Gemeinderschaftsvertreter (Art. 341 Abs. 3 ZGB)
-sind einmal im kantonalen Amtsblatt zu veröffentlichen.
+sind einmal im kantonalen Amtsblatt zu veröffentlichen. *
 
 3 Übergangsbestimmungen
 3.1 Familienrecht
@@ -1793,11 +1783,10 @@ Die Artikel 129 bis 131b gelten auch für die Bereinigung der kantonalen
 Grundbücher und die Einführung des schweizerischen Grundbuchs. Die weiteren Vorschriften erlässt der Regierungsrat durch Verordnung. *
 2
 
-Durch die Verordnung soll namentlich auch festgesetzt werden, unter welchen
-Bedingungen allfällig nicht eingegebene dingliche Rechte nachträglich noch im
-kantonalen Grundbuch eingetragen werden können und wie die Eintragung der
-Pfandrechte in denjenigen Fällen zu ordnen ist, in denen nur ein Teil eines
-Grundstückes oder mehrere nicht demselben Eigentümer gehörende Grundstücke haften oder der Rang eines Pfandrechtes unsicher ist.
+Durch die Verordnung soll namentlich auch festgesetzt werden, unter welchen Bedingungen allfällig nicht eingegebene dingliche Rechte nachträglich
+noch im kantonalen Grundbuch eingetragen werden können und wie die Eintragung der Pfandrechte in denjenigen Fällen zu ordnen ist, in denen nur ein Teil
+eines Grundstückes oder mehrere nicht demselben Eigentümer gehörende
+Grundstücke haften oder der Rang eines Pfandrechtes unsicher ist.
 
 3.3 Verschiedene Bestimmungen
 Art. 172
@@ -1810,7 +1799,7 @@ Teil: Obligationenrecht) als ergänzendes Recht.
 Art. 173
 Innerkantonales Recht
 1
-Das Bundesgesetz vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter 1) findet entsprechende Anwendung auf die in einem Kantonsteil wohnenden Niedergelassenen und Aufenthalter des andern Kantonsteils (Art. 61 Abs. 1 2) Schlusstitel ZGB).
+Das Bundesgesetz vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter 1) findet entsprechende Anwendung auf die in einem Kantonsteil wohnenden Niedergelassenen und Aufenthalter des andern Kantonsteils (Art. 61 Abs. 12) Schlusstitel ZGB).
 Art. 174
 
 Abänderung des Artikels 36 des Gemeindegesetzes3)
@@ -2064,10 +2053,10 @@ geändert
 geändert
 
 BAG-Fundstelle
-GS II/457 | BL
-II/391
-GS V/441 | BL
-V/421
+GS II/457 | BL II/
+391
+GS V/441 | BL V/
+421
 1944 d 153 | f 141
 1952 d 30 | f 33
 1961 d 210 | f 235
@@ -2275,8 +2264,8 @@ geändert
 Titel geändert
 aufgehoben
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -2744,8 +2733,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -3005,8 +2994,8 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 
 BAG-Fundstelle
 95-64
@@ -3212,8 +3201,8 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 Titel geändert
 eingefügt
@@ -3927,8 +3916,8 @@ geändert
 Titel geändert
 aufgehoben
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3941,8 +3930,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4154,8 +4143,8 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 Titel geändert
 geändert
 aufgehoben
@@ -4494,6 +4483,10 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+08.03.2021
+08.03.2021
+08.03.2021
+08.03.2021
 
 211.1
 Inkrafttreten
@@ -4510,6 +4503,10 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 
 Element
 Art. 122 Abs. 4
@@ -4525,6 +4522,10 @@ Art. 139 Abs. 3
 Art. 139 Abs. 4
 Art. 167 Abs. 1
 Art. 167 Abs. 3
+Art. 14
+Art. 14 Abs. 1
+Art. 129 Abs. 3
+Art. 140a Abs. 1
 
 Änderung
 geändert
@@ -4537,6 +4538,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -4555,6 +4560,10 @@ BAG-Fundstelle
 20-088
 20-088
 20-088
+21-094
+21-094
+21-094
+21-094
 
 211.1
 
@@ -4738,8 +4747,8 @@ geändert
 geändert
 
 BAG-Fundstelle
-GS II/457 | BL
-II/391
+GS II/457 | BL II/
+391
 99-60
 1990 d 38 | f 40
 09-148 | 10-44
@@ -4771,8 +4780,8 @@ II/391
 99-60
 14-70
 06-40
-GS V/441 | BL
-V/421
+GS V/441 | BL V/
+421
 1978 d 47 | f 47
 1990 d 38 | f 40
 1990 d 79 | f 84
@@ -4812,6 +4821,8 @@ Art. 12
 Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 14
+Art. 14
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
@@ -4826,8 +4837,6 @@ Art. 17 Abs. 3
 Art. 17 Abs. 4
 Art. 17 Abs. 4
 Art. 17 Abs. 4
-Art. 18
-Art. 18
 
 211.1
 Beschluss
@@ -4860,9 +4869,11 @@ Beschluss
 14.03.1995
 24.03.2010
 01.02.2012
+08.03.2021
 08.02.1978
 11.06.2009
 01.02.2012
+08.03.2021
 14.03.1995
 28.03.2006
 28.03.2006
@@ -4874,8 +4885,6 @@ Beschluss
 10.04.2008
 11.06.2009
 02.09.2020
-26.11.1998
-26.11.1998
 
 Inkrafttreten
 01.01.2011
@@ -4907,9 +4916,11 @@ Inkrafttreten
 01.01.1997
 01.11.2010
 01.01.2013
+01.12.2021
 01.01.1979
 01.01.2011
 01.01.2013
+01.12.2021
 01.01.1997
 01.01.2010
 01.01.2010
@@ -4921,8 +4932,6 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.11.2020
-01.01.2000
-01.01.2000
 
 Änderung
 aufgehoben
@@ -4954,6 +4963,8 @@ aufgehoben
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4968,8 +4979,6 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-Titel geändert
 
 BAG-Fundstelle
 09-148 | 10-44
@@ -5001,9 +5010,11 @@ BAG-Fundstelle
 95-64
 10-75
 12-47
+21-094
 1978 d 47 | f 47
 09-148 | 10-44
 12-47
+21-094
 95-64
 08-134 | 09-90
 08-134 | 09-90
@@ -5015,11 +5026,11 @@ BAG-Fundstelle
 08-109
 09-148 | 10-44
 20-088
-99-60
-99-60
 
 211.1
 Element
+Art. 18
+Art. 18
 Art. 18a
 Art. 19
 Art. 19
@@ -5063,11 +5074,11 @@ Art. 26
 Art. 26
 Art. 26
 Art. 26
-Art. 26 Abs. 1
-Art. 26 Abs. 2
 
 52
 Beschluss
+26.11.1998
+26.11.1998
 28.11.2006
 08.02.1978
 08.02.1978
@@ -5111,10 +5122,10 @@ Beschluss
 22.11.1989
 14.03.1995
 01.02.2012
-01.02.2012
-29.10.1997
 
 Inkrafttreten
+01.01.2000
+01.01.2000
 01.07.2007
 01.01.1979
 01.01.1979
@@ -5158,22 +5169,22 @@ Inkrafttreten
 01.01.1991
 01.01.1997
 01.01.2013
-01.01.2013
-01.01.1998
 
 Änderung
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
 geändert
 Titel geändert
 eingefügt
 geändert
 Titel geändert
 geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -5205,10 +5216,10 @@ Titel geändert
 geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
 
 BAG-Fundstelle
+99-60
+99-60
 07-50
 1978 d 47 | f 47
 1978 d 47 | f 47
@@ -5252,11 +5263,11 @@ BAG-Fundstelle
 1990 d 38 | f 40
 95-64
 12-47
-12-47
-97-96
 
 53
 Element
+Art. 26 Abs. 1
+Art. 26 Abs. 2
 Art. 26 Abs. 2
 Art. 26 Abs. 3
 Art. 26 Abs. 3
@@ -5300,11 +5311,11 @@ Art. 27
 Art. 27
 Art. 27
 Art. 27
-Art. 27
-Art. 28
 
 211.1
 Beschluss
+01.02.2012
+29.10.1997
 02.09.2020
 19.02.2004
 02.09.2020
@@ -5348,10 +5359,10 @@ Beschluss
 23.06.1993
 29.10.1997
 20.11.2002
-01.02.2012
-22.11.1989
 
 Inkrafttreten
+01.01.2013
+01.01.1998
 01.11.2020
 01.01.2005
 01.11.2020
@@ -5395,17 +5406,17 @@ Inkrafttreten
 01.01.1994
 01.01.1998
 01.08.2003
-01.01.2013
-01.01.1991
 
 Änderung
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 Titel geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -5441,11 +5452,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 geändert
 
 BAG-Fundstelle
+12-47
+97-96
 20-088
 04-70
 20-088
@@ -5489,11 +5500,11 @@ BAG-Fundstelle
 1993 d 425 | f 445
 97-96
 03-44
-12-47
-1990 d 79 | f 84
 
 211.1
 Element
+Art. 27
+Art. 28
 Art. 28
 Art. 28
 Art. 29
@@ -5537,11 +5548,11 @@ Art. 41
 Art. 41
 Art. 42
 Art. 42
-Art. 42
-Art. 43
 
 54
 Beschluss
+01.02.2012
+22.11.1989
 19.02.2004
 01.02.2012
 19.02.2004
@@ -5585,10 +5596,10 @@ Beschluss
 01.02.2012
 14.03.1995
 11.06.2009
-01.02.2012
-22.11.1989
 
 Inkrafttreten
+01.01.2013
+01.01.1991
 01.01.2005
 01.01.2013
 01.01.2005
@@ -5632,10 +5643,10 @@ Inkrafttreten
 01.01.2013
 01.01.1997
 01.01.2011
-01.01.2013
-01.01.1991
 
 Änderung
+aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -5678,11 +5689,11 @@ geändert
 Titel geändert
 aufgehoben
 Titel geändert
-geändert
-aufgehoben
 geändert
 
 BAG-Fundstelle
+12-47
+1990 d 79 | f 84
 04-70
 12-47
 04-70
@@ -5726,11 +5737,11 @@ BAG-Fundstelle
 12-47
 95-64
 09-148 | 10-44
-12-47
-1990 d 38 | f 40
 
 55
 Element
+Art. 42
+Art. 43
 Art. 43
 Art. 43
 Art. 44
@@ -5774,11 +5785,11 @@ Art. 70
 Art. 70
 Art. 72
 Art. 72
-Art. 73
-Art. 73
 
 211.1
 Beschluss
+01.02.2012
+22.11.1989
 14.03.1995
 01.02.2012
 10.11.1993
@@ -5822,10 +5833,10 @@ Beschluss
 21.05.2000
 05.12.1986
 21.05.2000
-05.12.1986
-21.05.2000
 
 Inkrafttreten
+01.01.2013
+01.01.1991
 01.01.1997
 01.01.2013
 01.01.1994
@@ -5869,10 +5880,10 @@ Inkrafttreten
 01.01.2001
 01.07.1987
 01.01.2001
-01.07.1987
-01.01.2001
 
 Änderung
+aufgehoben
+geändert
 Titel geändert
 aufgehoben
 geändert
@@ -5914,12 +5925,12 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-eingefügt
 aufgehoben
 eingefügt
 
 BAG-Fundstelle
+12-47
+1990 d 38 | f 40
 95-64
 12-47
 1993 d 696 | f 714
@@ -5963,11 +5974,11 @@ BAG-Fundstelle
 00-124
 1987 d 6 | f 8
 00-124
-1987 d 6 | f 8
-00-124
 
 211.1
 Element
+Art. 73
+Art. 73
 Art. 73a
 Art. 73b
 Art. 74
@@ -6011,11 +6022,11 @@ Art. 93
 Art. 94
 Art. 95
 Art. 96
-Art. 97
-Art. 98
 
 56
 Beschluss
+05.12.1986
+21.05.2000
 21.05.2000
 21.05.2000
 21.06.1995
@@ -6059,10 +6070,10 @@ Beschluss
 26.05.1963
 26.05.1963
 26.05.1963
-26.05.1963
-26.05.1963
 
 Inkrafttreten
+01.07.1987
+01.01.2001
 01.01.2001
 01.01.2001
 01.01.1996
@@ -6106,10 +6117,10 @@ Inkrafttreten
 01.10.1963
 01.10.1963
 01.10.1963
-01.10.1963
-01.10.1963
 
 Änderung
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -6140,8 +6151,6 @@ geändert
 geändert
 Titel geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6157,6 +6166,8 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+1987 d 6 | f 8
+00-124
 00-124
 00-124
 95-109
@@ -6200,11 +6211,11 @@ BAG-Fundstelle
 1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
-1963 d 73 | f 81
-1963 d 73 | f 81
 
 57
 Element
+Art. 97
+Art. 98
 Art. 99
 Art. 100
 Art. 101
@@ -6248,11 +6259,11 @@ Art. 117
 Art. 117
 Art. 118
 Art. 118
-Art. 119
-Art. 120
 
 211.1
 Beschluss
+26.05.1963
+26.05.1963
 26.05.1963
 26.05.1963
 11.06.2009
@@ -6277,6 +6288,8 @@ Beschluss
 Inkrafttreten
 01.10.1963
 01.10.1963
+01.10.1963
+01.10.1963
 01.01.2010
 01.01.1996
 01.11.2020
@@ -6299,6 +6312,8 @@ Inkrafttreten
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -6319,6 +6334,8 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+1963 d 73 | f 81
+1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
 09-148 | 10-5
@@ -6362,8 +6379,6 @@ BAG-Fundstelle
 11.06.2009
 22.11.1989
 11.06.2009
-11.06.2009
-22.11.1989
 
 01.01.2012
 01.01.2012
@@ -6387,8 +6402,6 @@ BAG-Fundstelle
 01.01.2011
 01.01.1991
 01.01.2011
-01.01.2011
-01.01.1991
 
 eingefügt
 eingefügt
@@ -6399,10 +6412,10 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 Titel geändert
 geändert
 geändert
-geändert
 aufgehoben
 geändert
 geändert
@@ -6412,8 +6425,6 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-geändert
 
 11-116
 11-116
@@ -6437,11 +6448,11 @@ geändert
 09-148 | 10-44
 1990 d 38 | f 40
 09-148 | 10-44
-09-148 | 10-44
-1990 d 38 | f 40
 
 211.1
 Element
+Art. 119
+Art. 120
 Art. 120
 Art. 121
 Art. 121a
@@ -6485,11 +6496,11 @@ Art. 125 Abs. 1
 Art. 127
 Art. 129
 Art. 129
-Art. 129
-Art. 129
 
 58
 Beschluss
+11.06.2009
+22.11.1989
 11.06.2009
 14.03.1995
 22.11.1989
@@ -6533,10 +6544,10 @@ Beschluss
 07.06.1970
 21.06.1995
 24.06.1995
-20.11.2002
-14.12.2004
 
 Inkrafttreten
+01.01.2011
+01.01.1991
 01.01.2011
 01.01.1997
 01.01.1991
@@ -6580,11 +6591,11 @@ Inkrafttreten
 01.01.1971
 01.01.1996
 01.01.1996
-01.08.2003
-01.08.2005
 
 Änderung
 aufgehoben
+geändert
+aufgehoben
 Titel geändert
 eingefügt
 Titel geändert
@@ -6627,10 +6638,10 @@ geändert
 aufgehoben
 Titel geändert
 geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
+09-148 | 10-44
+1990 d 38 | f 40
 09-148 | 10-44
 95-64
 1990 d 38 | f 40
@@ -6674,13 +6685,14 @@ BAG-Fundstelle
 1970 d 203 | f 168
 95-109
 95-109
-03-44
-05-46
 
 59
 Element
 Art. 129
+Art. 129
+Art. 129
 Art. 129 Abs. 1
+Art. 129 Abs. 3
 Art. 129 Abs. 4
 Art. 130
 Art. 130
@@ -6721,14 +6733,14 @@ Art. 138a
 Art. 139
 Art. 139
 Art. 139
-Art. 139 Abs. 1
-Art. 139 Abs. 1
-Art. 139 Abs. 1
 
 211.1
 Beschluss
+20.11.2002
+14.12.2004
 16.06.2011
 02.09.2020
+08.03.2021
 02.09.2020
 24.03.1994
 14.03.1995
@@ -6769,13 +6781,13 @@ Beschluss
 05.03.1972
 22.11.1989
 10.04.2008
-14.03.1995
-28.03.2006
-21.09.2007
 
 Inkrafttreten
+01.08.2003
+01.08.2005
 01.01.2012
 01.11.2020
+01.12.2021
 01.11.2020
 01.01.1995
 01.01.1997
@@ -6816,12 +6828,12 @@ Inkrafttreten
 01.04.1972
 01.01.1991
 01.01.2009
-01.01.1997
-01.09.2007
-01.12.2007
 
 Änderung
+geändert
+aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -6838,38 +6850,38 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-geändert
-Titel geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+Titel geändert
 
 BAG-Fundstelle
+03-44
+05-46
 11-116
 20-088
+21-094
 20-088
 94-89
 95-64
@@ -6910,12 +6922,12 @@ BAG-Fundstelle
 1972 d 85 | f 81
 1990 d 38 | f 40
 08-109
-95-64
-08-134 | 07-73
-07-101
 
 211.1
 Element
+Art. 139 Abs. 1
+Art. 139 Abs. 1
+Art. 139 Abs. 1
 Art. 139 Abs. 2
 Art. 139 Abs. 2
 Art. 139 Abs. 2
@@ -6943,6 +6955,7 @@ Art. 140
 Art. 140
 Art. 140
 Art. 140a
+Art. 140a Abs. 1
 Art. 141
 Art. 142
 Art. 143
@@ -6957,13 +6970,12 @@ Art. 151
 Art. 152
 Art. 153
 Art. 154
-Art. 155
-Art. 156
-Art. 158
-Art. 158
 
 60
 Beschluss
+14.03.1995
+28.03.2006
+21.09.2007
 14.03.1995
 28.03.2006
 21.09.2007
@@ -6991,6 +7003,7 @@ Beschluss
 22.11.1989
 11.06.2009
 22.11.1989
+08.03.2021
 22.11.1989
 22.11.1989
 22.11.1989
@@ -7005,12 +7018,11 @@ Beschluss
 22.11.1989
 22.11.1989
 22.11.1989
-22.11.1989
-22.11.1989
-14.03.1995
-11.06.2009
 
 Inkrafttreten
+01.01.1997
+01.09.2007
+01.12.2007
 01.01.1997
 01.09.2007
 01.12.2007
@@ -7038,6 +7050,7 @@ Inkrafttreten
 01.01.1991
 01.01.2010
 01.01.1991
+01.12.2021
 01.01.1991
 01.01.1991
 01.01.1991
@@ -7052,30 +7065,29 @@ Inkrafttreten
 01.01.1991
 01.01.1991
 01.01.1991
-01.01.1991
-01.01.1991
-01.01.1997
-01.01.2010
 
 Änderung
 geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -7085,6 +7097,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -7098,13 +7111,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 aufgehoben
 
 BAG-Fundstelle
+95-64
+08-134 | 07-73
+07-101
 95-64
 08-134 | 07-73
 07-101
@@ -7132,6 +7144,7 @@ BAG-Fundstelle
 1990 d 38 | f 40
 09-148 | 10-5
 1990 d 38 | f 40
+21-094
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
@@ -7146,13 +7159,13 @@ BAG-Fundstelle
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
-95-64
-09-148 | 10-5
 
 61
 Element
+Art. 155
+Art. 156
+Art. 158
+Art. 158
 Art. 159
 Art. 162 Abs. 3
 Art. 167 Abs. 1
@@ -7169,6 +7182,10 @@ Art. 177 Abs. 2
 
 211.1
 Beschluss
+22.11.1989
+22.11.1989
+14.03.1995
+11.06.2009
 14.03.1995
 28.03.2006
 02.09.2020
@@ -7184,6 +7201,10 @@ Beschluss
 21.06.1978
 
 Inkrafttreten
+01.01.1991
+01.01.1991
+01.01.1997
+01.01.2010
 01.01.1997
 01.01.2010
 01.11.2020
@@ -7200,6 +7221,10 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -7214,6 +7239,10 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+1990 d 38 | f 40
+1990 d 38 | f 40
+95-64
+09-148 | 10-5
 95-64
 08-134 | 09-90
 20-088
