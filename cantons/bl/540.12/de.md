@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "540.12"
 title: "Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes"
 lang: "de"
-version: "2017-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/540.12/versions/1961/show_as_json"
+version: "2021-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/540.12/versions/3101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2215"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes \*
 
-Vom 28.04.1998 (Stand 01.12.2017)
+Vom 28.04.1998 (Stand 01.12.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -60,7 +60,7 @@ beschliesst:
 - b. Gastgewerbegesetz und Alkoholgesetz;
 - c. Arbeitsrecht (LGAV und Ausländerrecht);
 - d. Steuerrecht und Buchführungsvorschriften;
-- e. Betriebsführung (Betriebsübernahmen, Mietrecht, Haftung, Mitarbeiterführung usw.);
+- e. \* …
 - f. Lohnwesen und Sozialversicherungsrecht.
 
 <sup>2</sup> Der Prüfungsstoff bestimmt sich nach den Richtlinien der Berufsverbände (Gastro-Suisse).
@@ -116,6 +116,7 @@ GS 33.0121
 | 31.10.2017 | 01.12.2017 | § 4 Abs. 1 | geändert | GS 2017.059 |
 | 31.10.2017 | 01.12.2017 | § 4 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.059 |
 | 31.10.2017 | 01.12.2017 | § 4 Abs. 1<sup>ter</sup> | eingefügt | GS 2017.059 |
+| 28.09.2021 | 01.12.2021 | § 5 Abs. 1, Bst. e. | aufgehoben | GS 2021.084 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -131,6 +132,7 @@ GS 33.0121
 | § 4 Abs. 1<sup>ter</sup> | 31.10.2017 | 01.12.2017 | eingefügt | GS 2017.059 |
 | § 4 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
 | § 5 Abs. 1 | 11.04.2006 | 01.05.2006 | geändert | GS 35.923 |
+| § 5 Abs. 1, Bst. e. | 28.09.2021 | 01.12.2021 | aufgehoben | GS 2021.084 |
 | § 5 Abs. 3 | 18.01.2000 | 01.02.2000 | geändert | GS 33.1058 |
 | § 6 Abs. 1 | 12.03.2002 | 15.03.2002 | geändert | GS 34.452 |
 | § 6 Abs. 2 | 11.04.2006 | 01.05.2006 | geändert | GS 35.923 |
