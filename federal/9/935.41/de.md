@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/450"
 title: "Bundesgesetz vom 27. September 2013 über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS)"
 short: "BPS"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20150901/de/xml/fedlex-data-admin-ch-eli-cc-2015-450-20150901-de-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2015-450-20211201-de-xml-10.xml"
 format: "akn"
 ---
 
 935.41
 
-Bundesgesetz<br>über die im Ausland erbrachten privaten <br>Sicherheitsdienstleistungen
+Bundesgesetz<br>über die im Ausland erbrachten privaten Sicherheitsdienstleistungen
 
 (BPS)
 
-vom 27. September 2013 (Stand am 1. September 2015)
+vom 27. September 2013 (Stand am 1. Dezember 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -86,7 +86,7 @@ In diesem Gesetz bedeuten:
   - 8. Beratung oder Ausbildung von Angehörigen von Streit- oder Sicherheitskräften,
   - 9. nachrichtendienstliche Tätigkeiten, Spionage und Spionageabwehr;
 - b.
-  *mit einer privaten Sicherheitsdienstleistung zusammenhängende Dienst**leistung:*
+  *mit einer privaten Sicherheitsdienstleistung zusammenhängende Dienstleistung:*
   - 1. Rekrutierung oder Ausbildung von Personal für private Sicherheitsdienstleistungen im Ausland,
   - 2. Vermittlung oder Zurverfügungstellung von Personal zugunsten eines Unternehmens, das private Sicherheitsdienstleistungen im Ausland anbietet;
 - c. *unmittelbare Teilnahme an Feindseligkeiten*:
@@ -116,7 +116,7 @@ Handelt sich beim Unternehmen um eine Personengesellschaft, so gilt sie als kont
 
 <sup>2</sup> Die Haftung des vergebenden Unternehmens für Schäden, die das andere Unternehmen verursacht, richtet sich nach dem Obligationenrecht[^7].
 
-###### Art. 7 Beitritt zum internationalen Verhaltenskodex<br>für private Sicherheitsdienstleister
+###### Art. 7 Beitritt zum internationalen Verhaltenskodex für private Sicherheitsdienstleister
 
 <sup>1</sup> Unternehmen, die unter Artikel 2 Absätze 1, 3 und 4 fallen, sind verpflichtet, dem internationalen Verhaltenskodex für private Sicherheitsdienstleister (Verhaltenskodex) in seiner Fassung vom 9. November 2010[^8] beizutreten.
 
@@ -258,9 +258,7 @@ Versucht das Unternehmen die zuständige Behörde zu beeinflussen oder kommt es 
 
 <sup>2</sup> Die zuständige Behörde kann dazu andere Bundesbehörden sowie die Polizeiorgane der Kantone und der Gemeinden beiziehen.
 
-###### Art. 20 Bearbeiten von Personendaten
-
-Die zuständige Behörde ist befugt, zur Wahrnehmung der ihr gesetzlich zugewiesenen Aufgaben besonders schützenswerte Personendaten im Zusammenhang mit administrativen oder strafrechtlichen Verfolgungen und Sanktionen sowie andere Personendaten zu bearbeiten.
+###### Art. 20[^15]
 
 # 5. Abschnitt: Sanktionen
 
@@ -270,7 +268,7 @@ Die zuständige Behörde ist befugt, zur Wahrnehmung der ihr gesetzlich zugewies
 
 <sup>2</sup> Wer eine Tätigkeit ausübt, die gegen Artikel 9 verstösst, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>3</sup> Die vorliegende Bestimmung schliesst eine Bestrafung der Täterin oder des Täters nach dem Strafgesetzbuch[^15] oder dem Militärstrafgesetz vom 13. Juni 1927[^16] nicht aus, wenn eine schwerere Straftat im Sinne dieser Gesetze vorliegt.
+<sup>3</sup> Die vorliegende Bestimmung schliesst eine Bestrafung der Täterin oder des Täters nach dem Strafgesetzbuch[^16] oder dem Militärstrafgesetz vom 13. Juni 1927[^17] nicht aus, wenn eine schwerere Straftat im Sinne dieser Gesetze vorliegt.
 
 ###### Art. 22 Widerhandlungen gegen ein behördliches Verbot
 
@@ -304,7 +302,7 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer:
 
 ###### Art. 25 Widerhandlungen in Geschäftsbetrieben
 
-<sup>1</sup> Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^17] über das Verwaltungsstrafrecht (VStrR) anwendbar.
+<sup>1</sup> Auf Widerhandlungen in Geschäftsbetrieben ist Artikel 6 des Bundesgesetzes vom 22. März 1974[^18] über das Verwaltungsstrafrecht (VStrR) anwendbar.
 
 <sup>2</sup>
 
@@ -315,7 +313,7 @@ Von der Ermittlung der strafbaren Personen kann nach Artikel 7 VStR Umgang genom
 
 ###### Art. 26 Auflösung und Liquidation
 
-<sup>1</sup> Verstösst die Tätigkeit einer juristischen Person, einer Kollektiv- oder einer Kommanditgesellschaft gegen ein gesetzliches oder behördliches Verbot, so kann die zuständige Behörde die Auflösung und die Liquidation nach dem Bundesgesetz vom 11. April 1889[^18] über Schuldbetreibung und Konkurs anordnen.
+<sup>1</sup> Verstösst die Tätigkeit einer juristischen Person, einer Kollektiv- oder einer Kommanditgesellschaft gegen ein gesetzliches oder behördliches Verbot, so kann die zuständige Behörde die Auflösung und die Liquidation nach dem Bundesgesetz vom 11. April 1889[^19] über Schuldbetreibung und Konkurs anordnen.
 
 <sup>2</sup> Handelt es sich beim Unternehmen um ein Einzelunternehmen, so kann die zuständige Behörde die Liquidation des Geschäftsvermögens und gegebenenfalls die Löschung des Eintrags im Handelsregister anordnen.
 
@@ -338,7 +336,7 @@ Von der Ermittlung der strafbaren Personen kann nach Artikel 7 VStR Umgang genom
 Die zuständige Behörde gibt Informationen und Personendaten folgenden Behörden zur Erfüllung von deren gesetzlichen Aufgaben bekannt:
 
 - a. den für den Vollzug dieses Gesetzes verantwortlichen Behörden des Bundes und der Kantone;
-- b. den für den Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^19], des Güterkontrollgesetzes vom 13. Dezember 1996[^20] und des Embargogesetzes vom 22. März 2002[^21] zuständigen Behörden;
+- b. den für den Vollzug des Kriegsmaterialgesetzes vom 13. Dezember 1996[^20], des Güterkontrollgesetzes vom 13. Dezember 1996[^21] und des Embargogesetzes vom 22. März 2002[^22] zuständigen Behörden;
 - c. den Strafbehörden, sofern es um die Verfolgung von Verbrechen oder Vergehen geht;
 - d. den für die Wahrung der inneren Sicherheit zuständigen Behörden des Bundes und der Kantone;
 - e. den für die auswärtigen Angelegenheiten und für die Wahrung der äusseren Sicherheit zuständigen Bundesbehörden;
@@ -381,7 +379,7 @@ Bevor die einsetzende Behörde ein Unternehmen einsetzt, vergewissert sie sich, 
 
 - a. Es bietet die notwendigen Garantien hinsichtlich Rekrutierung, Ausbildung und Kontrolle seines Personals.
 - b.
-  Sein guter Ruf und sein einwandfreies Geschäftsgebaren sind nachgewiesen durch seinen Beitritt zum Verhaltenskodex[^22] und die Einhaltung von dessen Bestimmungen sowie insbesondere durch:
+  Sein guter Ruf und sein einwandfreies Geschäftsgebaren sind nachgewiesen durch seinen Beitritt zum Verhaltenskodex[^23] und die Einhaltung von dessen Bestimmungen sowie insbesondere durch:
   - 1. seine Felderfahrung;
   - 2. Referenzen; oder
   - 3. seine Mitgliedschaft in einem Berufsverband.
@@ -432,7 +430,7 @@ Die einsetzende Behörde stellt sicher, dass das Personal bei der Ausübung sein
 
 ###### Art. 35 Polizeilicher Zwang und polizeiliche Massnahmen
 
-<sup>1</sup> Kann die Schutzaufgabe nur erfüllt werden, indem polizeilicher Zwang oder polizeiliche Massnahmen im Sinne des Zwangsanwendungsgesetzes vom 20. März 2008[^23] angewendet werden, so kann der Bundesrat dies auch ausserhalb von Notwehr- oder Notstandssituationen gestatten.
+<sup>1</sup> Kann die Schutzaufgabe nur erfüllt werden, indem polizeilicher Zwang oder polizeiliche Massnahmen im Sinne des Zwangsanwendungsgesetzes vom 20. März 2008[^24] angewendet werden, so kann der Bundesrat dies auch ausserhalb von Notwehr- oder Notstandssituationen gestatten.
 
 <sup>2</sup> Der Bundesrat stellt sicher, dass das Personal die entsprechende Ausbildung erhalten hat.
 
@@ -459,7 +457,7 @@ Die vertragliche Weitervergabe von Schutzaufgaben ist verboten, es sei denn, die
 Der Bundesrat erlässt die Ausführungsbestimmungen; insbesondere regelt er:
 
 - a. die Einzelheiten des Meldeverfahrens (Art. 10);
-- b. den Katalog der besonders schützenswerten Personendaten sowie die Kategorien der nach den Artikeln 20 und 28 bearbeiteten Personendaten und ihre Aufbewahrungsdauer;
+- b.[^25] den Katalog der besonders schützenswerten Personendaten sowie die Kategorien der nach Artikel 28 bearbeiteten Personendaten und ihre Aufbewahrungsdauer;
 - c. die für den Einsatz eines Unternehmens durch eine Bundesbehörde notwendigen Vertragsbestimmungen.
 
 <sup>2</sup> Der Bundesrat bestimmt die zuständige Behörde.
@@ -478,7 +476,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen; insbesondere regelt er:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. September 2015[^24]
+Datum des Inkrafttretens: 1. September 2015[^26]
 
 [^1]: SR 101
 [^2]: BBl 2013 1745
@@ -487,20 +485,22 @@ Datum des Inkrafttretens: 1. September 2015[^24]
 [^5]: SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
 [^6]: SR 0.518.521; 0.518.522
 [^7]: SR 220
-[^8]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc‑psp.org
-[^9]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc‑psp.org
-[^10]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc‑psp.org
+[^8]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc-psp.org.
+[^9]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc-psp.org.
+[^10]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc-psp.org.
 [^11]: SR 514.51
 [^12]: SR 946.202
 [^13]: SR 946.231
 [^14]: SR 172.010
-[^15]: SR 311.0
-[^16]: SR 321.0
-[^17]: SR 313.0
-[^18]: SR 281.1
-[^19]: SR 514.51
-[^20]: SR 946.202
-[^21]: SR 946.231
-[^22]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc‑psp.org
-[^23]: SR 364
-[^24]: BRB vom 24. Juni 2015
+[^15]: Aufgehoben durch Anhang Ziff. II 2 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, mit Wirkung seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
+[^16]: SR 311.0
+[^17]: SR 321.0
+[^18]: SR 313.0
+[^19]: SR 281.1
+[^20]: SR 514.51
+[^21]: SR 946.202
+[^22]: SR 946.231
+[^23]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc-psp.org.
+[^24]: SR 364
+[^25]: Fassung gemäss Anhang Ziff. II 2 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, in Kraft seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
+[^26]: BRB vom 24. Juni 2015

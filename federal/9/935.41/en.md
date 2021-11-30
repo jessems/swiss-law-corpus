@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/450"
 title: "Federal Act of 27 September 2013 on Private Security Services provided Abroad (PSSA)"
 short: "PSSA"
 lang: "en"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20150901/en/xml/fedlex-data-admin-ch-eli-cc-2015-450-20150901-en-xml-1.xml"
+version: "2021-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/450/20211201/en/xml/fedlex-data-admin-ch-eli-cc-2015-450-20211201-en-xml-10.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act <br>on Private Security Services provided Abroad
 
 (PSSA)
 
-of 27 September 2013 (Status as of 1 September 2015)
+of 27 September 2013 (Status as of 1 December 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on Article 54 paragraph 1, Article 95 paragraph 1 and Article 173 paragraph 2 of the Federal Constitution[^1], <br>and having considered the Federal Council Dispatch dated 23 January 2013[^2],
+based on Articles 54 paragraph 1, 95 paragraph 1 and 173 paragraph 2 <br>of the Federal Constitution[^1], <br>and having considered the Federal Council Dispatch dated 23 January 2013[^2],
 
 decrees:
 
@@ -58,11 +58,11 @@ This Act applies to legal entities and business associations (companies) that en
 
 <sup>1</sup>
 
-This Act does not apply to companies that provide, from Switzerland, in territories subject to the Agreement of 21 June 1999, between the Swiss Confederation, of the one part, and the European Community and its Member States[^3], of the other, on the Free Movement of Persons or subject to the Convention of 4 January 1960 establishing the European Free Trade Association[^4], any of the following private security services:
+This Act does not apply to companies that provide, from Switzerland, in territories subject to the Agreement of 21 June 1999[^3], between the Swiss Confederation, of the one part, and the European Community and its Member States, of the other, on the Free Movement of Persons or subject to the Convention of 4 January 1960[^4] establishing the European Free Trade Association, any of the following private security services:
 
 - a. the protection of persons;
 - b. the guarding or surveillance of goods and properties;
-- c. security services at events,
+- c. security services at events.
 
 <sup>2</sup>
 
@@ -162,13 +162,13 @@ Any company intending to carry out an activity under Article 2 paragraph 1 shall
 - e. proof of accession to the Code of Conduct[^9];
 - f. the identity of all persons bearing responsibility for the company.
 
-<sup>2</sup> For companies under Article 2 paragraph 1 letter d, the declaration requirement applies both to the company's own exercise of control and to the activities of the controlled company.
+<sup>2</sup> For companies under Article 2 paragraph 1 letter d, the declaration requirement applies both to the company’s own exercise of control and to the activities of the controlled company.
 
 <sup>3</sup> If any significant change in circumstances occurs subsequent to the declaration, the company shall notify the competent authority without delay. The competent authority shall inform the company forthwith as to whether it may continue to carry out the activity in question.
 
 ###### Art. 11 Requirement to refrain from activities
 
-<sup>1</sup> Until such time as the company has received from the competent authority notification or a decision pursuant to Articles 12-14, it shall refrain from carrying out the declared activities.
+<sup>1</sup> Until such time as the company has received from the competent authority notification or a decision pursuant to Articles 12–14, it shall refrain from carrying out the declared activities.
 
 <sup>2</sup> Where the competent authority initiates a review procedure pursuant to Article 13, it may, by way of exception, release the company from its duty to refrain from activities for the duration of the procedure, if there is overriding public or private interest in doing so.
 
@@ -186,9 +186,12 @@ The competent authority shall initiate a review procedure where:
 - b. a significant change in the circumstances relating to a declared activity has occurred subsequent to notification pursuant to article 12;
 - c. it becomes aware of the exercise of an activity that has not been declared;
 - d. it becomes aware of a violation of Swiss law or of international law.
-- [tab] <sup>2</sup> Where the competent authority becomes aware of the exercise of an activity that has not been declared, it shall inform the company of the initiation of a review procedure, and shall allow the company an opportunity to submit within ten days a statement in that regard. Article 11 paragraph 1 applies *mutatis mutandis*.
-- [tab] <sup>3</sup> The competent authority shall consult with the authorities concerned.
-- [tab] <sup>4</sup> It shall inform the company of the outcome of the review procedure within thirty days. This time limit may be extended as circumstances require.
+
+<sup>2</sup> Where the competent authority becomes aware of the exercise of an activity that has not been declared, it shall inform the company of the initiation of a review procedure, and shall allow the company an opportunity to submit within ten days a statement in that regard. Article 11 paragraph 1 applies *mutatis mutandis*.
+
+<sup>3</sup> The competent authority shall consult with the authorities concerned.
+
+<sup>4</sup> It shall inform the company of the outcome of the review procedure within thirty days. This time limit may be extended as circumstances require.
 
 ###### Art. 14 Prohibition by the competent authority
 
@@ -201,7 +204,7 @@ The competent authority shall prohibit in full or in part any activity that is c
 - c. operational or logistical support for foreign armed or security forces;
 - d. services in the domain of military expertise in connection with a private security service;
 - e. private security services, or a service in connection therewith, that may be of service to terrorist groups or criminal organisations;
-- f. the establishment, basing, operating, management, or control of a company that provides such services as set out under the foregoing letters a-e.
+- f. the establishment, basing, operating, management, or control of a company that provides such services as set out under the foregoing letters a–e.
 
 <sup>2</sup>
 
@@ -210,7 +213,8 @@ The competent authority shall prohibit in full or in part the exercise of an act
 - a. has in the past committed serious human rights violations and has not taken sufficient precautions to ensure that there is no recurrence thereof;
 - b. deploys personnel who do not possess the required training for the intended activity;
 - c. does not comply with the provisions of the Code of Conduct[^10].
-- [tab] <sup>3</sup> The competent authority shall prohibit a company from subcontracting the providing of a private security service, or a service in connection therewith, where the company that is to provide that service fails to comply with the constraints set out in Article 6, paragraph 1.
+
+<sup>3</sup> The competent authority shall prohibit a company from subcontracting the providing of a private security service, or a service in connection therewith, where the company that is to provide that service fails to comply with the constraints set out in Article 6, paragraph 1.
 
 ###### Art. 15 Exceptional authorisation
 
@@ -236,7 +240,7 @@ The Federal Council shall regulate the charging of cost-covering fees for:
 - b. prohibitions issued under Article 14;
 - c. control measures under Article 19.
 
-<sup>2</sup> For the rest, Article 46a of the Government and Administration Organisation Act of 21 March 1997[^14] applies.
+<sup>2</sup> For the rest, Article 46*a* of the Government and Administration Organisation Act of 21 March 1997[^14] applies.
 
 # Section 4 Oversight
 
@@ -256,9 +260,7 @@ Where a company attempts to influence the competent authority or fails to satisf
 
 <sup>2</sup> The competent authority may to that end call on the assistance of other federal authorities as well as cantonal and communal police forces.
 
-###### Art. 20 Processing of personal data
-
-The competent authority, in the performance of its legally assigned tasks, shall be authorised to process sensitive personal data in connection with administrative or criminal prosecutions and sanctions, and other personal data.
+###### Art. 20[^15]
 
 # Section 5 Sanctions
 
@@ -268,7 +270,7 @@ The competent authority, in the performance of its legally assigned tasks, shall
 
 <sup>2</sup> Any person who carries out an activity in contravention of Article 9 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>3</sup> This provision does not preclude the prosecution of the person concerned under the Criminal Code[^15] or to the Military Criminal Code of 13 July 1927[^16] for a more serious offence under those codes.
+<sup>3</sup> This provision does not preclude the prosecution of the person concerned under the Criminal Code[^16] or to the Military Criminal Code of 13 July 1927[^17] for a more serious offence under those codes.
 
 ###### Art. 22 Offences against prohibitions by the competent authority
 
@@ -306,7 +308,7 @@ shall be liable to a fine not exceeding 100,00 francs.
 
 ###### Art. 25 Offences within a business undertaking
 
-<sup>1</sup> Article 6 of the Federal Act of 22 March 1974 on Administrative Criminal Law (ACLA)[^17] applies to offences committed within a business undertaking.
+<sup>1</sup> Article 6 of the Federal Act of 22 March 1974[^18] on Administrative Criminal Law (ACLA) applies to offences committed within a business undertaking.
 
 <sup>2</sup>
 
@@ -317,7 +319,7 @@ Pursuant to Article 7 of ACLA, an investigation to identify the offenders may be
 
 ###### Art. 26 Dissolution and liquidation
 
-<sup>1</sup> Where the activity of a legal entity, or of a general or limited partnership, contravenes a statutory or official prohibition, the competent authority may order the dissolution and liquidation of the legal entity or partnership concerned in accordance with the Federal Act of 11 April 1889 on Debt Enforcement and Bankruptcy[^18].
+<sup>1</sup> Where the activity of a legal entity, or of a general or limited partnership, contravenes a statutory or official prohibition, the competent authority may order the dissolution and liquidation of the legal entity or partnership concerned in accordance with the Federal Act of 11 April 1889[^19] on Debt Enforcement and Bankruptcy.
 
 <sup>2</sup> Where the business undertaking is a sole proprietorship, the competent authority may order the liquidation of the business assets and, as the case may be, deletion of the undertaking from the commercial register.
 
@@ -340,7 +342,7 @@ Pursuant to Article 7 of ACLA, an investigation to identify the offenders may be
 The competent authority shall disclose information and personal data to the following public authorities for the performance of their legal tasks:
 
 - a. the federal and cantonal public authorities responsible for the enforcement of this Act;
-- b. the public authorities responsible for enforcing the War Material Act of 13 December 1996[^19], the Control of Goods Act of 13 December 1996[^20], and the Embargo Act of 22 March 2002[^21];
+- b. the public authorities responsible for enforcing the War Material Act of 13 December 1996[^20], the Control of Goods Act of 13 December 1996[^21], and the Embargo Act of 22 March 2002[^22];
 - c. the criminal authorities, insofar as the prosecution of felonies or misdemeanours is at issue;
 - d. the federal and cantonal authorities responsible for maintaining internal security;
 - e. the federal authorities responsible for foreign affairs and for maintaining external security;
@@ -383,7 +385,7 @@ Prior to contracting with a company, the contracting authority shall ascertain t
 
 - a. it is able to provide the required guarantees concerning the recruitment, training, and oversight of its personnel;
 - b.
-  its good reputation and irreproachable conduct in business are attested to both by its adherence to the Code of Conduct[^22] and compliance with the provisions therein and, in particular, by:
+  its good reputation and irreproachable conduct in business are attested to both by its adherence to the Code of Conduct[^23] and compliance with the provisions therein and, in particular, by:
   - 1. experience in the field,
   - 2. references, or
   - 3. membership of a professional association;
@@ -434,7 +436,7 @@ The contracting authority shall make certain that personnel are identifiable whe
 
 ###### Art. 35 Use of force and other police measures
 
-<sup>1</sup> Where it is possible to accomplish a protection task only through the use of force or other police measures as defined in the Use of Force Act of 20 March 2008[^23], the Federal Council may grant permission to do so even in situations other than those of self-defence or of necessity.
+<sup>1</sup> Where it is possible to accomplish a protection task only through the use of force or other police measures as defined in the Use of Force Act of 20 March 2008[^24], the Federal Council may grant permission to do so even in situations other than those of self-defence or of necessity.
 
 <sup>2</sup> The Federal Council shall make certain that the personnel have received the appropriate training.
 
@@ -461,7 +463,7 @@ The subcontracting of protection tasks is prohibited without the prior written c
 The Federal Council shall enact provisions for the implementation of this Act. In particular, it shall determine:
 
 - a. the specifics of the declaration procedure (art. 10);
-- b. the list of particularly sensitive personal data and the categories of data to be processed under Articles 20 and 28, as well as their retention periods;
+- b.[^25] the list of particularly sensitive personal data and the categories of data to be processed under Article 28, as well as their retention periods;
 - c. the required terms and conditions of contracts by a federal authority for the services of a company.
 
 <sup>2</sup> It shall appoint the competent authority.
@@ -480,7 +482,7 @@ The Federal Council shall enact provisions for the implementation of this Act. I
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement Date: 1 September 2015[^24]
+Commencement Date: 1 September 2015[^26]
 
 [^1]: SR 101
 [^2]: BBl 2013 1745
@@ -489,20 +491,22 @@ Commencement Date: 1 September 2015[^24]
 [^5]: SR 0.518.12;0.518.23; 0.518.42; 0.518.51
 [^6]: SR 0.518.521; 0.518.522
 [^7]: SR 220
-[^8]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc psp.org
-[^9]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc psp.org
-[^10]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc psp.org
+[^8]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc-psp.org.
+[^9]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc-psp.org.
+[^10]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc-psp.org.
 [^11]: SR 514.51
 [^12]: SR 946.202
 [^13]: SR 946.231
 [^14]: SR 172.010
-[^15]: SR 311.0
-[^16]: SR 321.0
-[^17]: SR 313.0
-[^18]: SR 281.1
-[^19]: SR 514.51
-[^20]: SR 946.202
-[^21]: SR 946.231
-[^22]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc psp.org
-[^23]: SR 364
-[^24]: Federal Council Decree of 24 June 2015
+[^15]: Repealed by Annex No II 2 of the FA of 18 Dec. 2020 on the Processing of Personal Data by the FDFA, with effect from 1 Dec. 2021 (AS 2021 650; BBl 2020 1349).
+[^16]: SR 311.0
+[^17]: SR 321.0
+[^18]: SR 313.0
+[^19]: SR 281.1
+[^20]: SR 514.51
+[^21]: SR 946.202
+[^22]: SR 946.231
+[^23]: The International Code of Conduct for Private Security Service Providers may be consulted at the following Internet address: www.icoc-psp.org.
+[^24]: SR 364
+[^25]: Amended by Annex No II 2 of the FA of 18 Dec. 2020 on the Processing of Personal Data by the FDFA, in force since 1 Dec. 2021 (AS 2021 650; BBl 2020 1349).
+[^26]: FCD of 24 June 2015.
