@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/201991/fr"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 426.11
 
 Loi
-sur la protection de la nature
-du 15.09.1992 (état au 01.04.2021)
+sur la protection de la nature * (LCPN)
+du 15.09.1992 (état au 01.12.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -303,42 +303,36 @@ ou que le Conseil-exécutif n'adopte pas de réglementation particulière.
 3
 
 Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement *
-a*
+a * prépare les décisions de mise sous protection par la Direction de l’économie, de l’énergie et de l’environnement;
 b
-c
-d
-e
-
-f
-g
-h
-i*
-k
-l
-m
-n
-
-prépare les décisions de mise sous protection par la Direction de l’économie, de l’énergie et de l’environnement;
 rend les décisions nécessaires;
+c
 accorde des dérogations dans la mesure où des réserves naturelles ou
 des objets naturels protégés d'importance locale ne sont pas touchés;
+d
 s'occupe des mesures d'aménagement et d'entretien nécessaires dans
 les réserves naturelles d'importance nationale et régionale;
+e
 conclut, dans les limites de sa compétence financière, des conventions
 stipulant la conservation, l'affectation et l'exploitation de réserves naturelles et d'objets naturels protégés ainsi que de surfaces de compensation
 d'importance nationale ou régionale;
+f
 verse, dans les limites de sa compétence financière, des dédommagements, des indemnités ou des contributions;
+g
 conseille et soutient les communes dans le domaine de la protection de la
 nature;
+h
 tient les inventaires des zones et des objets dignes de protection qui sont
 d'importance nationale ou régionale;
-attribue des tâches de la protection de la nature aux organes de surveillance de la protection de la nature d'entente avec les services spécialisés;
+i * attribue des tâches de la protection de la nature aux organes de surveillance de la protection de la nature d'entente avec les services spécialisés;
+k
 rédige des corapports sur des plans et des projets;
+l
 procure les données nécessaires à la protection de la nature;
-renseigne la population et les organes d'exécution sur les exigences de la
+m renseigne la population et les organes d'exécution sur les exigences de la
 protection de la nature et organise des cours de formation et
+n
 contrôle le succès des mesures ordonnées.
-
 Art. 16
 4 Communes
 1
@@ -372,9 +366,7 @@ Art. 17
 5 Surveillance de la protection de la nature
 1
 La surveillance de la protection de la nature est assurée par *
-a*
-
-les surveillants et surveillantes volontaires de la protection de la nature et,
+a * les surveillants et surveillantes volontaires de la protection de la nature et,
 de manière subsidiaire,
 b * les autres organes de police du canton et des communes.
 c–d *
@@ -726,9 +718,7 @@ l'enquête.
 
 Ont qualité pour former opposition
 
-a*
-
-les personnes particulièrement atteintes et touchées dans leurs intérêts
+a * les personnes particulièrement atteintes et touchées dans leurs intérêts
 dignes de protection par la décision de mise sous protection;
 b * les organisations privées visées aux articles 35a et 35c, alinéa 3 de la loi
 du 9 juin 1985 sur les constructions (LC)1);
@@ -817,7 +807,7 @@ Dès l'adoption de mesures provisoires, l'autorité compétente introduit la pro
 3
 
 Une autorisation du service compétent de la Direction de l’économie, de
-l’énergie et de l’environnement est nécessaire pour procéder à des interventions affectant le régime des eaux ou pour exécuter des travaux soumis à l'oc troi d'un permis de construire dans des biotopes, répertoriés dans les inventaires fédéraux, mais dont l'existence n'est pas encore garantie par des obligations liant les propriétaires fonciers. *
+l’énergie et de l’environnement est nécessaire pour procéder à des interventions affectant le régime des eaux ou pour exécuter des travaux soumis à l'octroi d'un permis de construire dans des biotopes, répertoriés dans les inventaires fédéraux, mais dont l'existence n'est pas encore garantie par des obligations liant les propriétaires fonciers. *
 Art. 45
 3 Rétablissement de l'état conforme à la loi
 1
@@ -1015,16 +1005,46 @@ Elle jouit des droits de partie dans la procédure pénale.
 Art. 60 *
 Compétence et procédure
 1
-Les décisions rendues en application de la législation sur la protection de la
-nature sont susceptibles de recours devant la Direction de l’économie, de
-l’énergie et de l’environnement. *
+Les décisions d'octroi de contributions en vertu des articles 22 ss ainsi que de
+dédommagement et d'indemnisation en vertu de l'article 53 qui sont rendues
+en grand nombre sont susceptibles d'opposition devant le service décisionnaire
+dans les 30 jours suivant leur notification. *
+1a
+
+Les décisions et décisions sur opposition rendues en application de la législation sur la protection de la nature sont susceptibles de recours devant la Direction de l'économie, de l'énergie et de l'environnement dans les 30 jours suivant leur notification. *
 2
 
 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
+Art. 60a * Notification électronique
+1
+Les décisions d'octroi de contributions en vertu des articles 22 ss ainsi que
+les décisions de dédommagement et d'indemnisation en vertu de l'article 53 qui
+sont rendues en grand nombre sont notifiées par voie électronique.
+2
+
+Elles sont consultables dans la zone protégée du système d'information agricole. Leur publication est notifiée par un message électronique envoyé à leurs
+destinataires.
+3
+
+Le délai pour saisir la voie de droit commence à courir dès que la notification
+de la publication de la décision a été remise par voie électronique.
+4
+
+Le Conseil-exécutif peut, par voie d'ordonnance, prévoir des notifications
+électroniques pour d'autres procédures en rapport avec les décisions rendues
+en vertu de l'alinéa 1.
 Art. 61 *
 Qualité pour recourir des communes et des organisations *
 1
 Ont également qualité pour recourir contre les décisions concernant des mesures provisoires, des autorisations, des dérogations, la saisie, le rétablissement de l’état conforme à la loi ou la réparation du dommage les autorités communales compétentes et les organisations privées visées à l’article 40a LC 1).
+
+1)
+
+RSB 721.0
+
+21
+
+426.11
 
 6 Exécution
 Art. 62
@@ -1049,17 +1069,6 @@ Modification d'un texte législatif
 1
 Avec l'entrée en vigueur du présent texte, la loi du 27 août 1981 instituant des
 contributions à l'exploitation2) est modifiée comme suit:
-
-1)
-2)
-
-RSB 721.0
-Abrogée par L cantonale du 16. 6. 1997 sur l'agriculture; RSB 910.1
-
-21
-
-426.11
-
 Art. 66
 Adaptation de prescriptions et de plans
 1
@@ -1067,10 +1076,28 @@ Les prescriptions et les plans des communes et des régions seront, si nécessai
 complète du plan d'aménagement local.
 2
 
-L'article 146 de la loi sur les constructions 1) s'applique par analogie à la procédure.
+L'article 146 de la loi sur les constructions 3) s'applique par analogie à la procédure.
 
+T1 Disposition transitoire de la modification du 15.06.2021 *
+Art. T1-1 *
+1
+Les destinataires de la décision peuvent demander à ce que cette dernière
+leur soit notifiée sous forme imprimée et non sous forme électronique au sens
+de l'article 60a pour les années de subventionnement 2021 à 2023.
+2
+
+La demande doit être soumise par écrit, par courrier postal ou électronique,
+au service compétent de la Direction de l'économie, de l'énergie et de l'environnement d'ici au 15 décembre de l'année de subventionnement.
+2)
+3)
+
+Abrogée par L cantonale du 16. 6. 1997 sur l'agriculture; RSB 910.1
+RSB 721.0
+
+426.11
 Berne, le 15 septembre 1992
 
+22
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
@@ -1078,13 +1105,9 @@ le vice-chancelier: Krähenbühl
 ACE n° 3993 du 17 novembre 1993:
 entrée en vigueur le 1er janvier 1994
 
-1)
-
-RSB 721.0
+23
 
 426.11
-
-22
 
 Tableau des modifications par date de décision
 Décision
@@ -1305,7 +1328,7 @@ modifié
 08-109
 08-109
 
-23
+426.11
 Décision
 10.04.2008
 10.04.2008
@@ -1352,7 +1375,7 @@ Décision
 17.02.2021
 17.02.2021
 
-426.11
+24
 Entrée en vigueur
 01.01.2009
 01.01.2009
@@ -1540,22 +1563,25 @@ modifié
 21-016
 21-016
 
-426.11
+25
 Décision
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
-17.02.2021
 
-24
+426.11
+
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+15.06.2021
+
 Entrée en vigueur
 01.04.2021
 01.04.2021
@@ -1569,6 +1595,19 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.12.2021
+
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 
 Elément
 
@@ -1588,6 +1627,12 @@ Art. 53 al. 4
 Art. 54 al. 2
 Art. 56 al. 1
 Art. 60 al. 1
+Titre de l'acte législatif
+Art. 60 al. 1
+Art. 60 al. 1a
+Art. 60a
+Titre T1
+Art. T1-1
 
 modifié
 modifié
@@ -1601,6 +1646,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 21-016
 21-016
@@ -1614,17 +1660,42 @@ modifié
 21-016
 21-016
 21-016
+21-100
 
-25
+modifié
+introduit
+introduit
+introduit
+introduit
+
+21-100
+21-100
+21-100
+21-100
+21-100
 
 426.11
+
+26
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+15.09.1992
+15.06.2021
+
+Entrée en vigueur
+01.01.1994
+01.12.2021
+
 Texte législatif
+Titre de l'acte législatif
 Art. 9 al. 3
 Art. 11 al. 3
 Art. 11 al. 3
@@ -1663,10 +1734,13 @@ Art. 26 al. 2
 Art. 26 al. 3
 Art. 27 al. 2
 Art. 27 al. 2
-Art. 31 al. 3
-Art. 31 al. 4
 
-15.09.1992
+première version
+modifié
+
+1993 d 5 | f 6
+21-100
+
 17.02.2021
 29.10.1997
 17.02.2021
@@ -1705,11 +1779,7 @@ Art. 31 al. 4
 17.02.2021
 29.10.1997
 17.02.2021
-17.02.2021
-29.10.1997
 
-Entrée en vigueur
-01.01.1994
 01.04.2021
 01.01.1998
 01.04.2021
@@ -1748,14 +1818,7 @@ Entrée en vigueur
 01.04.2021
 01.01.1998
 01.04.2021
-01.04.2021
-01.01.1998
 
-Modification
-
-Référence ROB
-
-première version
 modifié
 modifié
 modifié
@@ -1794,10 +1857,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
-1993 d 5 | f 6
 21-016
 97-94
 21-016
@@ -1836,17 +1896,17 @@ modifié
 21-016
 97-94
 21-016
-21-016
-97-94
+
+27
 
 426.11
-
-26
 
 Elément
 
 Décision
 
+Art. 31 al. 3
+Art. 31 al. 4
 Art. 31 al. 4
 Art. 32 al. 1
 Art. 32 al. 1
@@ -1889,9 +1949,9 @@ Art. 46 al. 2
 Art. 48
 Art. 52
 Art. 52
-Art. 52
-Art. 53
 
+17.02.2021
+29.10.1997
 17.02.2021
 29.10.1997
 17.02.2021
@@ -1934,10 +1994,10 @@ Art. 53
 10.04.2008
 18.06.1997
 27.11.2000
-23.11.2011
-23.11.2011
 
 Entrée en vigueur
+01.04.2021
+01.01.1998
 01.04.2021
 01.01.1998
 01.04.2021
@@ -1980,8 +2040,6 @@ Entrée en vigueur
 01.01.2009
 01.01.1998
 01.01.2002
-01.01.2013
-01.01.2013
 
 Modification
 
@@ -2008,30 +2066,32 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
+21-016
+97-94
 21-016
 97-94
 21-016
@@ -2074,17 +2134,17 @@ titre modifié
 08-109
 97-130
 01-48
-12-29
-12-29
-
-27
 
 426.11
+
+28
 
 Elément
 
 Décision
 
+Art. 52
+Art. 53
 Art. 53 al. 1
 Art. 53 al. 4
 Art. 53 al. 4
@@ -2095,9 +2155,16 @@ Art. 57 al. 1
 Art. 57 al. 2
 Art. 60
 Art. 60 al. 1
+Art. 60 al. 1
+Art. 60 al. 1a
+Art. 60a
 Art. 61
 Art. 61
+Titre T1
+Art. T1-1
 
+23.11.2011
+23.11.2011
 23.11.2011
 29.10.1997
 17.02.2021
@@ -2108,10 +2175,17 @@ Art. 61
 14.12.2004
 10.04.2008
 17.02.2021
+15.06.2021
+15.06.2021
+15.06.2021
 10.04.2008
 28.01.2009
+15.06.2021
+15.06.2021
 
 Entrée en vigueur
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.1998
 01.04.2021
@@ -2122,26 +2196,40 @@ Entrée en vigueur
 01.01.2007
 01.01.2009
 01.04.2021
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2009
 01.09.2009
+01.12.2021
+01.12.2021
 
 Modification
 
 Référence ROB
 
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 titre modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
 
+12-29
+12-29
 12-29
 97-94
 21-016
@@ -2152,5 +2240,10 @@ modifié
 06-129
 08-109
 21-016
+21-100
+21-100
+21-100
 08-109
 09-64
+21-100
+21-100

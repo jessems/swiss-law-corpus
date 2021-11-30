@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/201991/de"
+version: "2021-12-01"
+source: "https://www.lexfind.ch/tolv/210616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 426.11
 
-Naturschutzgesetz
-vom 15.09.1992 (Stand 01.04.2021)
+Naturschutzgesetz * (NSchG)
+vom 15.09.1992 (Stand 01.12.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -80,8 +80,8 @@ m
 
 die Sicherung von schutzwürdigen Gebieten,
 die Sicherung von schutzwürdigen botanischen und geologischen Objekten,
-die Bezeichnung der seltenen oder bedrohten Pflanzen- und Tierarten und
-die Umschreibung ihres Schutzes,
+die Bezeichnung der seltenen oder bedrohten Pflanzen- und Tierarten
+und die Umschreibung ihres Schutzes,
 der Landerwerb zur Erfüllung und Durchführung von naturschützerischen
 Aufgaben und Massnahmen,
 der Abschluss von Vereinbarungen zur angepassten Nutzung von Ausgleichsflächen,
@@ -133,8 +133,7 @@ Schutzbeschlüsse
 Die Sicherung von schutzwürdigen Gebieten und Objekten erfolgt durch Unterschutzstellung, wenn
 a
 
-die betroffenen Grundeigentümer und Gemeinden der Unterschutzstellung
-schriftlich zustimmen;
+die betroffenen Grundeigentümer und Gemeinden der Unterschutzstellung schriftlich zustimmen;
 b
 in Gebieten von nationaler oder regionaler Bedeutung eine vertragliche
 Regelung nicht möglich oder nicht wirksam ist. Der Regierungsrat regelt
@@ -273,19 +272,17 @@ Regierungsrat keine besondere Regelung trifft.
 
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion *
 
-a*
+a * bereitet die Unterschutzstellungen durch die Wirtschafts-, Energie- und
+Umweltdirektion vor;
 b
+erlässt die erforderlichen Verfügungen;
 c
+erteilt Ausnahmebewilligungen, soweit nicht Naturschutzgebiete oder Naturschutzobjekte von lokaler Bedeutung betroffen sind;
 d
+sorgt für die nötigen Gestaltungs- und Unterhaltsmassnahmen in Naturschutzgebieten von nationaler und regionaler Bedeutung;
 
 1)
 2)
-
-bereitet die Unterschutzstellungen durch die Wirtschafts-, Energie- und
-Umweltdirektion vor;
-erlässt die erforderlichen Verfügungen;
-erteilt Ausnahmebewilligungen, soweit nicht Naturschutzgebiete oder Naturschutzobjekte von lokaler Bedeutung betroffen sind;
-sorgt für die nötigen Gestaltungs- und Unterhaltsmassnahmen in Naturschutzgebieten von nationaler und regionaler Bedeutung;
 
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
@@ -323,14 +320,13 @@ Den Gemeinden obliegt der Vollzug der Naturschutzgesetzgebung auf lokaler
 Ebene.
 2
 
-Die Gemeinden
-
 a
 b
 c
 d
 e
 
+Die Gemeinden
 sichern die schutzwürdigen Gebiete und Objekte von lokaler Bedeutung
 und beschliessen über ihre Unterschutzstellung;
 erlassen die erforderlichen Verfügungen;
@@ -344,9 +340,7 @@ Art. 17
 5 Naturschutzaufsicht
 1
 Die Naturschutzaufsicht wird ausgeübt durch *
-a*
-
-die freiwilligen Naturschutzaufseherinnen und -aufseher sowie subsidiär
+a * die freiwilligen Naturschutzaufseherinnen und -aufseher sowie subsidiär
 durch die
 b * übrigen kantonalen und kommunalen Polizeiorgane.
 c–d *
@@ -681,9 +675,7 @@ Während der Auflagefrist kann bei der Gemeinde Einsprache erhoben werden.
 
 Zur Einsprache sind befugt
 
-a*
-
-Personen, die durch den Schutzbeschluss besonders berührt und in
+a * Personen, die durch den Schutzbeschluss besonders berührt und in
 schutzwürdigen Interessen betroffen sind,
 b * die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni 1985 (BauG1)),
 c
@@ -919,7 +911,8 @@ a
 b
 
 ein Naturschutzgebiet oder Naturschutzobjekt beschädigt oder zerstört;
-einem Verbot oder einer Massnahme zuwiderhandelt, die aufgrund der Artikel 31, 36 oder 41 angeordnet worden sind;
+einem Verbot oder einer Massnahme zuwiderhandelt, die aufgrund der
+Artikel 31, 36 oder 41 angeordnet worden sind;
 c
 unbefugt eine Handlung vornimmt, die nach diesem Gesetz bewilligungspflichtig ist;
 d
@@ -954,16 +947,39 @@ Im Strafverfahren stehen ihr die Rechte einer Partei zu.
 Art. 60 *
 Zuständigkeit und Verfahren
 1
-Gegen Verfügungen gestützt auf die Naturschutzgesetzgebung kann bei der
-Wirtschafts-, Energie- und Umweltdirektion Beschwerde geführt werden. *
-2
-
-Im Übrigen gilt das VRPG.
+Gegen Verfügungen über die Ausrichtung von Beiträgen nach Artikel 22 ff.
+sowie von Abgeltungen und Entschädigungen nach Artikel 53, die als Massenverfügungen ergehen, kann innert 30 Tagen seit Eröffnung bei der verfügenden
+Stelle Einsprache erhoben werden. *
 
 19
 
 426.11
 
+1a
+
+Gegen Verfügungen und Einspracheverfügungen gestützt auf die Naturschutzgesetzgebung kann innert 30 Tagen seit Eröffnung bei der Wirtschafts-,
+Energie- und Umweltdirektion Beschwerde geführt werden. *
+2
+
+Im Übrigen gilt das VRPG.
+
+Art. 60a * Elektronische Eröffnung
+1
+Die Verfügungen über die Ausrichtung von Beiträgen nach Artikel 22 ff. sowie
+von Abgeltungen und Entschädigungen nach Artikel 53, die als Massenverfügungen ergehen, werden auf dem elektronischen Weg eröffnet.
+2
+
+Sie sind im geschützten Bereich des Agrarinformationssystems abrufbar. Ihre
+Eröffnung erfolgt durch eine elektronische Mitteilung über die Abrufbarkeit an
+die Verfügungsadressatinnen und -adressaten.
+3
+
+Der Fristenlauf zur Erhebung eines Rechtsmittels beginnt mit dem Zugang
+der elektronischen Mitteilung über die Abrufbarkeit der Verfügung.
+4
+
+Der Regierungsrat kann die elektronische Eröffnung auch für weitere Verfahren im Zusammenhang mit Verfügungen gemäss Absatz 1 durch Verordnung
+vorsehen.
 Art. 61 *
 Beschwerdebefugnis von Gemeinden und Organisationen *
 1
@@ -984,6 +1000,14 @@ bisherigem Recht zuständigen Behörde nach neuem Recht erledigt.
 
 Für ein allfälliges Rechtsmittelverfahren gilt die Zuständigkeitsordnung des
 neuen Rechts.
+1)
+
+BSG 721.0
+
+426.11
+
+20
+
 Art. 64
 Inkrafttreten
 1
@@ -1000,26 +1024,32 @@ Die Vorschriften und Pläne der Gemeinden und Regionen sind, soweit nötig,
 spätestens bei der nächsten umfassenden Revision der Ortsplanung den Bestimmungen dieses Gesetzes anzupassen.
 2
 
-1)
-2)
-3)
-
 Für das Verfahren gilt Artikel 146 des Baugesetzes3) sinngemäss.
 
-BSG 721.0
-Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1
-BSG 721.0
+T1 Übergangsbestimmung der Änderung vom 15.06.2021 *
+Art. T1-1 *
+1
+Die Verfügungsadressatinnen und -adressaten können für die Beitragsjahre
+2021 bis 2023 statt der elektronischen Eröffnung gemäss Artikel 60a eine Eröffnung der Verfügung in Papierform beantragen.
+2
 
-426.11
+Der Antrag ist bis zum 15. Dezember des Beitragsjahres schriftlich auf dem
+Postweg oder per E-Mail bei der zuständigen Stelle der Wirtschafts-, Energieund Umweltdirektion einzureichen.
+
 Bern, 15. September 1992
 
-20
 Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Vizestaatsschreiber: Krähenbühl
 
 RRB Nr. 3993 vom 17. November 1993:
 Inkraftsetzung auf den 1. Januar 1994
+
+2)
+3)
+
+Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1
+BSG 721.0
 
 21
 
@@ -1495,6 +1525,12 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
+15.06.2021
 
 426.11
 Inkrafttreten
@@ -1508,6 +1544,12 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
+01.12.2021
 
 Element
 Art. 41 Abs. 3
@@ -1520,6 +1562,12 @@ Art. 53 Abs. 4
 Art. 54 Abs. 2
 Art. 56 Abs. 1
 Art. 60 Abs. 1
+Erlasstitel
+Art. 60 Abs. 1
+Art. 60 Abs. 1a
+Art. 60a
+Titel T1
+Art. T1-1
 
 Änderung
 geändert
@@ -1532,6 +1580,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 21-016
@@ -1544,6 +1598,12 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
+21-100
+21-100
+21-100
+21-100
+21-100
+21-100
 
 426.11
 
@@ -1552,6 +1612,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 9 Abs. 3
 Art. 11 Abs. 3
 Art. 11 Abs. 3
@@ -1592,10 +1653,10 @@ Art. 27 Abs. 2
 Art. 27 Abs. 2
 Art. 31 Abs. 3
 Art. 31 Abs. 4
-Art. 31 Abs. 4
 
 Beschluss
 15.09.1992
+15.06.2021
 17.02.2021
 29.10.1997
 17.02.2021
@@ -1636,10 +1697,10 @@ Beschluss
 17.02.2021
 17.02.2021
 29.10.1997
-17.02.2021
 
 Inkrafttreten
 01.01.1994
+01.12.2021
 01.04.2021
 01.01.1998
 01.04.2021
@@ -1680,13 +1741,13 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.01.1998
-01.04.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1708,7 +1769,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -1728,6 +1788,7 @@ geändert
 
 BAG-Fundstelle
 1993 d 5 | f 6
+21-100
 21-016
 97-94
 21-016
@@ -1768,10 +1829,10 @@ BAG-Fundstelle
 21-016
 21-016
 97-94
-21-016
 
 25
 Element
+Art. 31 Abs. 4
 Art. 32 Abs. 1
 Art. 32 Abs. 1
 Art. 33 Abs. 1
@@ -1816,10 +1877,10 @@ Art. 52
 Art. 52
 Art. 53
 Art. 53 Abs. 1
-Art. 53 Abs. 4
 
 426.11
 Beschluss
+17.02.2021
 29.10.1997
 17.02.2021
 29.10.1997
@@ -1864,9 +1925,9 @@ Beschluss
 23.11.2011
 23.11.2011
 23.11.2011
-29.10.1997
 
 Inkrafttreten
+01.04.2021
 01.01.1998
 01.04.2021
 01.01.1998
@@ -1911,7 +1972,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.1998
 
 Änderung
 geändert
@@ -1934,33 +1994,34 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
+21-016
 97-94
 21-016
 97-94
@@ -2005,10 +2066,10 @@ BAG-Fundstelle
 12-29
 12-29
 12-29
-97-94
 
 426.11
 Element
+Art. 53 Abs. 4
 Art. 53 Abs. 4
 Art. 54 Abs. 2
 Art. 56 Abs. 1
@@ -2017,11 +2078,17 @@ Art. 57 Abs. 1
 Art. 57 Abs. 2
 Art. 60
 Art. 60 Abs. 1
+Art. 60 Abs. 1
+Art. 60 Abs. 1a
+Art. 60a
 Art. 61
 Art. 61
+Titel T1
+Art. T1-1
 
 26
 Beschluss
+29.10.1997
 17.02.2021
 17.02.2021
 29.10.1997
@@ -2030,10 +2097,16 @@ Beschluss
 14.12.2004
 10.04.2008
 17.02.2021
+15.06.2021
+15.06.2021
+15.06.2021
 10.04.2008
 28.01.2009
+15.06.2021
+15.06.2021
 
 Inkrafttreten
+01.01.1998
 01.04.2021
 01.04.2021
 01.01.1998
@@ -2042,8 +2115,13 @@ Inkrafttreten
 01.01.2007
 01.01.2009
 01.04.2021
+01.12.2021
+01.12.2021
+01.12.2021
 01.01.2009
 01.09.2009
+01.12.2021
+01.12.2021
 
 Änderung
 geändert
@@ -2054,10 +2132,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 Titel geändert
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+97-94
 21-016
 21-016
 97-94
@@ -2066,5 +2151,10 @@ BAG-Fundstelle
 06-129
 08-109
 21-016
+21-100
+21-100
+21-100
 08-109
 09-64
+21-100
+21-100
