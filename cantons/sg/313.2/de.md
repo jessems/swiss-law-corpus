@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zu den eidgenössischen Covid-19-Verordnungen besondere Lage und internationaler Personenverkehr"
 lang: "de"
-version: "2021-11-29"
-source: "https://www.lexfind.ch/tolv/210595/de"
+version: "2021-12-02"
+source: "https://www.lexfind.ch/tolv/210683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zu den eidgenössischen Covid-19-Verordnungen besondere Lage
 und internationaler Personenverkehr*
-vom 29. Juni 2021 (Stand 29. November 2021)
+vom 29. Juni 2021 (Stand 2. Dezember 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -198,8 +198,11 @@ Art. 9*
 Erweiterung der Zertifikatspflicht
 
 In Ergänzung zur Zertifikatspflicht nach der Covid-19-Verordnung besondere
-Lage benötigen Personen über 16 Jahren für den Besuch in einem Spital (Akutspi tal, psychiatrische Klinik, Reha-Klinik) oder einem Betagten- und Pflegeheim ein
-Zertifikat.
+Lage benötigen Personen über 16 Jahren ein Zertifikat:*
+a)* für den Besuch in einem Spital (Akutspital, psychiatrische Klinik, Reha-Klinik) oder einem Betagten- und Pflegeheim;
+b)* für den Zugang zum Aussenbereich eines Restaurations-, Bar- und Clubbetriebs nach Art. 12 Abs. 1 der Covid-19-Verordnung besondere Lage, wenn
+der Aussenbereich im Rahmen einer Veranstaltung, eines Markts oder einer
+Fach- und Publikumsmesse betrieben wird. Ausgenommen sind TakeawayBetriebe, bei denen die Konsumation nicht vor Ort erfolgt.
 1
 
 Als Zertifikat gelten Zertifikate nach Art. 3 Abs. 1 der Covid-19-Verordnung besondere Lage.
@@ -210,25 +213,45 @@ Art. 10*
 Erweiterung der Maskentragpflicht
 
 In Ergänzung zur Maskentragpflicht nach der Covid-19-Verordnung besondere
-Lage ist das Tragen einer Gesichtsmaske obligatorisch für:
-a) Mitarbeitende sowie Besucherinnen und Besucher von Betagten- und Pflegeheimen;
-b) Mitarbeitende von Organisationen zur Hilfe und Pflege zu Hause, während
-ihres Einsatzes bei der unterstützten Person.
+Lage ist das Tragen einer Gesichtsmaske obligatorisch:*
+a)* für Mitarbeitende sowie Besucherinnen und Besucher von Betagten- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderung;
+b)* für Mitarbeitende von Organisationen zur Hilfe und Pflege zu Hause, während ihres Einsatzes bei der unterstützten Person;
+c)* in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben,
+wenn der Zugang auf Personen mit einem Zertifikat beschränkt ist. Ausgenommen sind Bildungseinrichtungen nach Art. 2 Abs. 2 und Art. 19a der
+Covid-19-Verordnung besondere Lage;
 1
-
-Von der Maskentragpflicht nach Abs. 1 dieser Bestimmung ausgenommen sind:
-a) Kinder vor ihrem 12. Geburtstag;
-b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können. Für den Nachweis medizinischer Gründe gilt Art. 5 Abs. 1 Bst. b der Covid-19-Verordnung
-besondere Lage;
-c) Personen, die gestützt auf eine Vorgabe in der Covid-19-Verordnung besondere Lage in den Bereichen Sport und Kultur von der Maskentragpflicht ausgenommen sind.
-2
 
 4
 
 313.2
-Die Arbeitgeberin oder der Arbeitgeber der in Abs. 1 genannten Personen kann
-gestützt auf Art. 25 der Covid-19-Verordnung besondere Lage weitergehende Anordnungen betreffend Maskentragpflicht treffen.
+d)* in Warte- und Zugangsbereichen des öffentlichen Verkehrs, soweit die Maskentragpflicht nicht schon aus Art. 5 Abs. 1 oder Art. 6 Abs. 1 der Covid-19Verordnung besondere Lage folgt;
+e)* an Veranstaltungen, Märkten sowie an Fach- und Publikumsmessen, soweit
+die Maskentragpflicht nicht schon aus Art. 6 der Covid-19-Verordnung besondere Lage folgt.
+2
+
+…*
+
+Von der Maskentragpflicht nach Abs. 1 dieser Bestimmung ausgenommen
+sind:*
+a) Personen nach Art. 6 Abs. 2 bis 6 der Covid-19-Verordnung besondere Lage
+mit Ausnahme der Personen nach Art. 6 Abs. 2 Bst. g Covid-19-Verordnung
+besondere Lage;
+b) Gäste von Restaurations-, Bar- und Clubbetrieben, wenn sie an ihrem Tisch
+sitzen;
+c) Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern,
+in den Fällen nach Abs. 1 Bst. c bis e dieser Bestimmung;
+d) Personen an privaten Veranstaltungen mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und Betrieben
+stattfinden.
+2bis
+
 3
+
+…*
+
+Die Maskentragpflicht in Bildungseinrichtungen wird von den nach Art. 2 Abs. 2
+und Art. 19a der Covid-19-Verordnung besondere Lage zuständigen Stellen des
+Kantons oder der Institutionen des Hochschulbereichs geregelt.*
+4
 
 5
 
@@ -254,7 +277,20 @@ Art. 8, Abs. 1
 Art. 8, Abs. 2
 Gliederungstitel 3.
 Art. 9
+Art. 9, Abs. 1
+Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, b)
 Art. 10
+Art. 10, Abs. 1
+Art. 10, Abs. 1, a)
+Art. 10, Abs. 1, b)
+Art. 10, Abs. 1, c)
+Art. 10, Abs. 1, d)
+Art. 10, Abs. 1, e)
+Art. 10, Abs. 2
+Art. 10, Abs. 2bis
+Art. 10, Abs. 3
+Art. 10, Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -275,6 +311,19 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 
 nGS-Fundstelle
@@ -296,7 +345,20 @@ nGS-Fundstelle
 2021-077
 2021-088
 2021-088
+2021-089
+2021-089
+2021-089
 2021-088
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
 
 Erlassdatum
 29.06.2021
@@ -317,7 +379,20 @@ Erlassdatum
 28.09.2021
 27.11.2021
 27.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 27.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 
 Vollzugsbeginn
 30.06.2021
@@ -338,62 +413,36 @@ Vollzugsbeginn
 01.10.2021
 29.11.2021
 29.11.2021
+02.12.2021
+02.12.2021
+02.12.2021
 29.11.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
 2021-062
 2021-077
 2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-088
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 29.06.2021
 28.09.2021
 28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-27.11.2021
 
 6
 
@@ -401,6 +450,45 @@ Vollzugsbeginn
 30.06.2021
 01.10.2021
 01.10.2021
+
+Bestimmung
+Erlass
+Erlasstitel
+Art. 2, Abs. 1
+
+313.2
+Erlassdatum
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+
+Vollzugsbeginn
 01.10.2021
 01.10.2021
 01.10.2021
@@ -414,11 +502,24 @@ Vollzugsbeginn
 01.10.2021
 01.10.2021
 29.11.2021
+29.11.2021
+29.11.2021
+29.11.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
 
 Bestimmung
-Erlass
-Erlasstitel
-Art. 2, Abs. 1
 Art. 2, Abs. 1, a)
 Art. 2, Abs. 1, b)
 Art. 4, Abs. 1
@@ -432,31 +533,83 @@ Art. 6, Abs. 1
 Art. 8, Abs. 1
 Art. 8, Abs. 2
 Art. 5a, Abs. 1, a)
-
-313.2
-Erlassdatum
-27.11.2021
-27.11.2021
-27.11.2021
-
-Vollzugsbeginn
-29.11.2021
-29.11.2021
-29.11.2021
-
-Bestimmung
 Gliederungstitel 3.
 Art. 9
 Art. 10
+Art. 9, Abs. 1
+Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, b)
+Art. 10, Abs. 1
+Art. 10, Abs. 1, a)
+Art. 10, Abs. 1, b)
+Art. 10, Abs. 1, c)
+Art. 10, Abs. 1, d)
+Art. 10, Abs. 1, e)
+Art. 10, Abs. 2
+Art. 10, Abs. 2bis
+Art. 10, Abs. 3
+Art. 10, Abs. 4
 
 Änderungstyp
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 
 nGS-Fundstelle
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
 2021-088
 2021-088
 2021-088
+2021-088
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
 
 7
