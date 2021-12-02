@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2020-12-21"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1914/show_as_json"
+version: "2021-12-03"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona
 
 (StKB COVID-19)
 
-vom 14.04.2020 (Stand 21.12.2020)
+vom 14.04.2020 (Stand 03.12.2021)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -57,13 +57,13 @@ beschliesst:
 
 <sup>2</sup> Für die Kontrolle von Schutzkonzepten ist das Arbeitsinspektorat zuständig.
 
-<sup>3</sup> Bewilligungen für das Betreiben eines Skigebiets stellt das Bau- und Umweltdepartement aus. Es ist gebunden an den Entscheid der Standeskommission über die für eine Bewilligung vorausgesetzten Kapazitäten, über die epidemiologische Lage und über die Abstimmung mit den Nachbarkantonen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Über Erleichterungen von Bundesmassnahmen entscheidet die Standeskommission.
 
 ###### Art. 5c \* Pflichten bei positivem Testergebnis
 
-<sup>1</sup> Wer positiv auf eine Infektion mi dem Corona-Virus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation.
+<sup>1</sup> Wer positiv auf eine Infektion mi dem Coronavirus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation. \*
 
 <sup>2</sup> Die benachrichtigte Person begibt sich unverzüglich in Quarantäne und lässt sich testen, wenn Symptome auftreten.
 
@@ -100,6 +100,56 @@ beschliesst:
 ###### Art. 9e \* …
 
 ###### Art. 10 \* …
+
+###### Art. 10a \* Maskenpflicht an Veranstaltungen
+
+<sup>1</sup> Jede Person trägt während einer Veranstaltung, an Märkten sowie an Fach- und Publikumsmessen eine Gesichtsmaske; diese Pflicht gilt unabhängig davon, ob eine Zertifikatspflicht besteht.
+
+<sup>2</sup> Die Begriffe Veranstaltung, Märkte, Fach- und Publikumsmessen entsprechen jenen gemäss der COVID-19-Verordnung besondere Lage.
+
+<sup>3</sup> Von der Pflicht nach Abs. 1 sind ausgenommen:
+
+- a) Kinder vor ihrem 12. Geburtstag;
+- b) Personen mit einem Nachweis, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
+- c) Auftretende Personen, namentlich Rednerinnen und Redner;
+- d) Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20 COVID-19-Verordnung besondere Lage ausüben;
+- e) Gäste für die Zeit, während welcher sie Speisen und Getränke konsumieren;
+- f) Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
+- g) Personen an privaten Veranstaltungen.
+
+###### Art. 10b \* Maskenpflicht im öffentlicher Verkehr und in Fussgängerbereichen
+
+<sup>1</sup> In den Warte- und Zugangsbereichen des öffentlichen Verkehrs sowie in belebten Fussgängerbereichen von Dorfkernen gilt eine Maskenpflicht.
+
+<sup>2</sup> Von der Pflicht nach Abs. 1 sind ausgenommen:
+
+- a) Kinder vor ihrem 12. Geburtstag;
+- b) Personen mit einem Nachweis, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können.
+
+###### Art. 10c \* Besuche von Gesundheits- und Sozialinstitutionen
+
+<sup>1</sup> Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen ein gültiges Zertifikat gemäss Art. 3 der COVID-19-Verordnung besondere Lage:
+
+- a) Kantonales Gesundheitszentrum Appenzell;
+- b) Klinik im Hof, Weissbad;
+- c) Alters- und Pflegeheime;
+- d) Wohnheime für Menschen mit Beeinträchtigung.
+
+Die Pflicht gilt im Innen- und Aussenbereich dieser Institutionen.
+
+<sup>2</sup> Die Institutionen sorgen für eine wirksame Kontrolle der Zertifikate.
+
+<sup>3</sup> Die Institutionen können in Ausnahmefällen vom Erfordernis eines Zertifikats absehen oder Ersatzmassnahmen anordnen, namentlich in Krisensituationen oder wenn anders die notwendige Begleitung oder Betreuung eines Kindes oder einer besonders schutzbedürftigen Person nicht möglich ist.
+
+<sup>4</sup> Für Besucherinnen und Besucher der Institutionen gilt im Innen- und Aussenbereich eine Maskenpflicht, ausser während einer Konsumation von Speisen und Getränken; befreit von dieser Pflicht sind Kinder bis zum 12. Geburtstag und Personen mit einem Nachweis, dass sie aus besonderen Gründen keine Gesichtsmaske tragen können.
+
+###### Art. 10d \* Mitarbeitende von Gesundheits- und Sozialinstitutionen
+
+<sup>1</sup> Mitarbeitende von Institutionen nach Art. 10c Abs. 1 sowie von Spitex-Organisationen müssen zur Ausübung ihrer beruflichen Tätigkeit den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind.
+
+<sup>2</sup> Der Testnachweis kann mittels gepoolter Speichel-PCR-Tests im Betrieb erbracht werden.
+
+<sup>3</sup> Bei beruflichen Tätigkeiten mit direktem Kontakt zu anderen Personen tragen die Mitarbeitenden eine Maske.
 
 ###### Art. 11 \* …
 
@@ -152,6 +202,12 @@ cGS 2020-10
 | 15.12.2020 | 21.12.2020 | Art. 9c | aufgehoben | 2020-48 |
 | 15.12.2020 | 21.12.2020 | Art. 9d | aufgehoben | 2020-48 |
 | 15.12.2020 | 21.12.2020 | Art. 9e | aufgehoben | 2020-48 |
+| 30.11.2021 | 03.12.2021 | Art. 5b Abs. 3 | aufgehoben | 2021-39 |
+| 30.11.2021 | 03.12.2021 | Art. 5c Abs. 1 | geändert | 2021-39 |
+| 30.11.2021 | 03.12.2021 | Art. 10a | eingefügt | 2021-39 |
+| 30.11.2021 | 03.12.2021 | Art. 10b | eingefügt | 2021-39 |
+| 30.11.2021 | 03.12.2021 | Art. 10c | eingefügt | 2021-39 |
+| 30.11.2021 | 03.12.2021 | Art. 10d | eingefügt | 2021-39 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -169,7 +225,9 @@ cGS 2020-10
 | Art. 5 Abs. 2 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 5a | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
 | Art. 5b | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
+| Art. 5b Abs. 3 | 30.11.2021 | 03.12.2021 | aufgehoben | 2021-39 |
 | Art. 5c | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
+| Art. 5c Abs. 1 | 30.11.2021 | 03.12.2021 | geändert | 2021-39 |
 | Art. 6 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 7 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 8 Abs. 3 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
@@ -195,4 +253,8 @@ cGS 2020-10
 | Art. 9e | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
 | Art. 9e | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
 | Art. 10 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
+| Art. 10a | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10b | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10c | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10d | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
 | Art. 11 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
