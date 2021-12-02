@@ -1,0 +1,168 @@
+---
+jurisdiction: "AR"
+number: "113.6"
+title: "Covid-19-Verordnung über kantonale Schutzmassnahmen"
+lang: "de"
+version: "2021-12-03"
+source: "https://www.lexfind.ch/tolv/211032/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33659"
+format: "pdf"
+---
+
+113.6
+
+Covid-19-Verordnung über kantonale
+Schutzmassnahmen
+vom 30. November 2021 (Stand 3. Dezember 2021)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 40 des Epidemiengesetzes vom 28. September 20121),
+Art. 23 der Covid-19-Verordnung besondere Lage vom 23. Juni 20212) und
+Art. 60 des Gesundheitsgesetzes vom 25. November 20073),
+verordnet:
+Art. 1
+
+Gegenstand und Zweck
+
+1
+
+Diese Verordnung sieht kantonale Schutzmassnahmen vor, welche die
+Massnahmen des Bundes zur Bekämpfung der Covid-19-Epidemie ergänzen.
+2
+
+Die Massnahmen bezwecken, die Verbreitung des Coronavirus (Covid-19)
+zu verhindern, Übertragungsketten zu unterbrechen und einer Überlastung
+des Gesundheitswesens vorzubeugen.
+Art. 2
+
+Maskenpflicht an Veranstaltungen
+
+1
+
+Jede Person muss während einer Veranstaltung, an Märkten sowie an
+Fach- und Publikumsmessen eine Gesichtsmaske tragen, unabhängig davon, ob der Zugang auf Personen mit einem Zertifikat beschränkt ist.
+2
+
+Von der Pflicht nach Abs. 1 sind ausgenommen:
+
+a)
+b)
+
+c)
+
+Kinder vor ihrem 12. Geburtstag;
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
+auftretende Personen, namentlich Rednerinnen und Redner;
+
+1)
+
+SR 818.101
+SR 818.101.26
+3)
+bGS 811.1
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1444 / 03.12.2021
+2)
+
+1
+
+113.6
+d)
+e)
+f)
+g)
+Art. 3
+
+Ausserrhodische Gesetzessammlung
+
+Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20
+Covid-19-Verordnung besondere Lage1) ausüben;
+Gäste, während der Konsumation von Speisen und Getränken;
+Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
+Personen an privaten Veranstaltungen.
+Maskenpflicht an Bahnhöfen und Haltestellen
+
+1
+
+An Bahnhöfen und Haltestellen sowie in anderen Warte- und Zugangsbereichen des öffentlichen Verkehrs ist das Tragen einer Gesichtsmaske obligatorisch.
+2
+
+Die Maskenpflicht gilt nicht für Personen nach Art. 2 Abs. 2 lit. a und b.
+
+Art. 4
+
+Besuche in Gesundheits- und Sozialinstitutionen
+
+1
+
+Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen
+ein gültiges Zertifikat gemäss Art. 3 der Covid-19-Verordnung besondere
+Lage2):
+a)
+b)
+c)
+
+Spitäler und Kliniken;
+Alters- und Pflegeheime;
+Wohnheime für Menschen mit Behinderung.
+
+2
+
+Die Institutionen kontrollieren die Einhaltung der Zertifikatspflicht. Sie gilt im
+Innen- und Aussenbereich ihrer Einrichtungen.
+3
+
+In Ausnahmefällen können die Institutionen von der Einhaltung der Zertifikatspflicht absehen und den Zutritt aufgrund eines negativen AntigenSchnelltests gewähren, namentlich bei Geburten, in der Betreuung von Menschen mit Behinderung oder in Krisen- und Palliativsituationen.
+4
+
+Personen, die eine Institution nach Abs. 1 besuchen, haben im Innen- und
+Aussenbereich der Einrichtungen eine Gesichtsmaske zu tragen. Die Maskenpflicht gilt nicht für Personen nach Art. 2 Abs. 2 lit. a und b und während
+der Konsumation von Speisen und Getränken.
+
+1)
+2)
+
+2
+
+SR 818.101.26
+SR 818.101.26
+
+Ausserrhodische Gesetzessammlung
+
+Art. 5
+
+113.6
+
+Mitarbeitende der Gesundheits- und Sozialinstitutionen
+
+1
+
+Mitarbeitende von Institutionen nach Art. 4 Abs. 1 sowie von Spitex-Organisationen müssen den Nachweis erbringen, dass sie geimpft, genesen oder
+negativ getestet sind. Davon ausgenommen sind Mitarbeitende, die bei der
+Ausübung ihrer Tätigkeit keinen direkten Kontakt zu anderen Personen haben.
+2
+
+Der Nachweis, dass eine Person negativ getestet ist, kann erbracht werden
+durch:
+a)
+b)
+c)
+
+PCR-Test;
+Antigen-Schnelltest;
+gepoolter Speichel-PCR-Test im Betrieb.
+
+3
+
+Die Mitarbeitenden haben bei Tätigkeiten mit direktem Kontakt zu anderen
+Personen eine Gesichtsmaske zu tragen.
+Art. 6
+
+Übergangsbestimmung
+
+1
+
+Die Gesundheits- und Sozialinstitutionen vollziehen die Massnahmen nach
+Art. 4 und 5 ab dem 6. Dezember 2021.
+
+3
