@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2020-12-21"
-source: "https://www.lexfind.ch/tolv/200540/de"
+version: "2021-12-03"
+source: "https://www.lexfind.ch/tolv/211031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss betreffend
 die Massnahmen zur Bekämpfung der
 Corona-Pandemie
 (StKB COVID-19)
-vom 14. April 2020 (Stand 21. Dezember 2020)
+vom 14. April 2020 (Stand 3. Dezember 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 3 lit. d und Art. 34 des Gesundheitsgesetzes vom 26. April 1998
@@ -95,25 +95,24 @@ Für die Prüfung von Schutzkonzepten im Wirkungsbereich des Arbeitsinspektorats
 Für die Kontrolle von Schutzkonzepten ist das Arbeitsinspektorat zuständig.
 2
 
-Bewilligungen für das Betreiben eines Skigebiets stellt das Bau- und Umweltdepartement aus. Es ist gebunden an den Entscheid der Standeskommission über die für eine Bewilligung vorausgesetzten Kapazitäten, über die
-epidemiologische Lage und über die Abstimmung mit den Nachbarkantonen.
 3
 
-2
-
-Kanton Appenzell Innerrhoden
-
-120.001
+…*
 
 Über Erleichterungen von Bundesmassnahmen entscheidet die Standeskommission.
 4
 
+2
+
+Kanton Appenzell Innerrhoden
 Art. 5c *
+
+120.001
 
 Pflichten bei positivem Testergebnis
 
-Wer positiv auf eine Infektion mi dem Corona-Virus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden
-vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation.
+Wer positiv auf eine Infektion mi dem Coronavirus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden
+vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation. *
 1
 
 Die benachrichtigte Person begibt sich unverzüglich in Quarantäne und
@@ -158,15 +157,15 @@ Zur Abfederung der durch die Bekämpfung der Corona-Pandemie im Kulturbereich en
 Fr. 189'000.-- aus dem Swisslos-Fonds zur Verfügung.
 1
 
+Für die Zeit vom 1. November 2020 bis zum 31. Dezember 2021 steht ein
+weiterer Betrag aus dem Swisslos-Fonds von Fr. 174'500.-- zur Verfügung. *
+1a
+
 3
 
 120.001
 
 Kanton Appenzell Innerrhoden
-
-Für die Zeit vom 1. November 2020 bis zum 31. Dezember 2021 steht ein
-weiterer Betrag aus dem Swisslos-Fonds von Fr. 174'500.-- zur Verfügung. *
-1a
 
 Die Leistung von Unterstützungsbeiträgen richtet sich nach den mit dem
 Bund abgeschlossenen Leistungsvereinbarungen. *
@@ -196,6 +195,106 @@ Art. 10 *
 
 …
 
+Art. 10a * Maskenpflicht an Veranstaltungen
+Jede Person trägt während einer Veranstaltung, an Märkten sowie an
+Fach- und Publikumsmessen eine Gesichtsmaske; diese Pflicht gilt unabhängig davon, ob eine Zertifikatspflicht besteht.
+1
+
+Die Begriffe Veranstaltung, Märkte, Fach- und Publikumsmessen entsprechen jenen gemäss der COVID-19-Verordnung besondere Lage.
+2
+
+3
+
+Von der Pflicht nach Abs. 1 sind ausgenommen:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+4
+
+Kinder vor ihrem 12. Geburtstag;
+Personen mit einem Nachweis, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Gesichtsmaske tragen können;
+Auftretende Personen, namentlich Rednerinnen und Redner;
+Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20
+COVID-19-Verordnung besondere Lage ausüben;
+Gäste für die Zeit, während welcher sie Speisen und Getränke konsumieren;
+Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
+Personen an privaten Veranstaltungen.
+
+Kanton Appenzell Innerrhoden
+
+120.001
+
+Art. 10b * Maskenpflicht im öffentlicher Verkehr und in Fussgängerbereichen
+In den Warte- und Zugangsbereichen des öffentlichen Verkehrs sowie in
+belebten Fussgängerbereichen von Dorfkernen gilt eine Maskenpflicht.
+1
+
+2
+
+Von der Pflicht nach Abs. 1 sind ausgenommen:
+
+a)
+b)
+
+Kinder vor ihrem 12. Geburtstag;
+Personen mit einem Nachweis, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Gesichtsmaske tragen können.
+
+Art. 10c * Besuche von Gesundheits- und Sozialinstitutionen
+Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen
+ein gültiges Zertifikat gemäss Art. 3 der COVID-19-Verordnung besondere
+Lage:
+1
+
+a)
+b)
+c)
+d)
+
+Kantonales Gesundheitszentrum Appenzell;
+Klinik im Hof, Weissbad;
+Alters- und Pflegeheime;
+Wohnheime für Menschen mit Beeinträchtigung.
+
+Die Pflicht gilt im Innen- und Aussenbereich dieser Institutionen.
+2
+
+Die Institutionen sorgen für eine wirksame Kontrolle der Zertifikate.
+
+Die Institutionen können in Ausnahmefällen vom Erfordernis eines Zertifikats absehen oder Ersatzmassnahmen anordnen, namentlich in Krisensituationen oder wenn anders die notwendige Begleitung oder Betreuung eines
+Kindes oder einer besonders schutzbedürftigen Person nicht möglich ist.
+3
+
+Für Besucherinnen und Besucher der Institutionen gilt im Innen- und Aussenbereich eine Maskenpflicht, ausser während einer Konsumation von
+Speisen und Getränken; befreit von dieser Pflicht sind Kinder bis zum 12.
+Geburtstag und Personen mit einem Nachweis, dass sie aus besonderen
+Gründen keine Gesichtsmaske tragen können.
+4
+
+Art. 10d * Mitarbeitende von Gesundheits- und Sozialinstitutionen
+Mitarbeitende von Institutionen nach Art. 10c Abs. 1 sowie von SpitexOrganisationen müssen zur Ausübung ihrer beruflichen Tätigkeit den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind.
+1
+
+Der Testnachweis kann mittels gepoolter Speichel-PCR-Tests im Betrieb
+erbracht werden.
+2
+
+5
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Bei beruflichen Tätigkeiten mit direktem Kontakt zu anderen Personen tragen die Mitarbeitenden eine Maske.
+3
+
 Art. 11 *
 
 …
@@ -208,7 +307,7 @@ Dieser Beschluss tritt am 14. April 2020 in Kraft; Art. 2 Abs. 4, Art. 5 und
 Art. 10 treten rückwirkend auf den 16. März 2020 in Kraft.
 1
 
-4
+6
 
 120.001
 
@@ -535,7 +634,7 @@ eingefügt
 
 2020-34
 
-5
+7
 
 120.001
 
@@ -631,7 +730,67 @@ aufgehoben
 
 2020-48
 
-6
+30.11.2021
+
+03.12.2021
+
+Art. 5b Abs. 3
+
+aufgehoben
+
+2021-39
+
+30.11.2021
+
+03.12.2021
+
+Art. 5c Abs. 1
+
+geändert
+
+2021-39
+
+30.11.2021
+
+03.12.2021
+
+Art. 10a
+
+eingefügt
+
+2021-39
+
+30.11.2021
+
+03.12.2021
+
+Art. 10b
+
+eingefügt
+
+2021-39
+
+30.11.2021
+
+03.12.2021
+
+Art. 10c
+
+eingefügt
+
+2021-39
+
+30.11.2021
+
+03.12.2021
+
+Art. 10d
+
+eingefügt
+
+2021-39
+
+8
 
 120.001
 
@@ -768,6 +927,16 @@ eingefügt
 
 2020-48
 
+Art. 5b Abs. 3
+
+30.11.2021
+
+03.12.2021
+
+aufgehoben
+
+2021-39
+
 Art. 5c
 
 15.12.2020
@@ -777,6 +946,16 @@ Art. 5c
 eingefügt
 
 2020-48
+
+Art. 5c Abs. 1
+
+30.11.2021
+
+03.12.2021
+
+geändert
+
+2021-39
 
 Art. 6
 
@@ -938,6 +1117,22 @@ aufgehoben
 
 2020-48
 
+9
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 9c Abs. 1
 
 20.10.2020
@@ -957,22 +1152,6 @@ Art. 9c Abs. 2
 geändert
 
 2020-34
-
-7
-
-120.001
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 9c Abs. 2, a)
 
@@ -1044,6 +1223,46 @@ aufgehoben
 
 2020-15
 
+Art. 10a
+
+30.11.2021
+
+03.12.2021
+
+eingefügt
+
+2021-39
+
+Art. 10b
+
+30.11.2021
+
+03.12.2021
+
+eingefügt
+
+2021-39
+
+Art. 10c
+
+30.11.2021
+
+03.12.2021
+
+eingefügt
+
+2021-39
+
+Art. 10d
+
+30.11.2021
+
+03.12.2021
+
+eingefügt
+
+2021-39
+
 Art. 11
 
 09.06.2020
@@ -1054,4 +1273,4 @@ aufgehoben
 
 2020-15
 
-8
+10
