@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "131.11"
-title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2018)"
+title: "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2022)"
 lang: "de"
-version: "2017-12-08"
-source: "https://www.lexfind.ch/tolv/106995/de"
+version: "2021-12-04"
+source: "https://www.lexfind.ch/tolv/211045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20293"
 format: "pdf"
 ---
@@ -14,20 +14,19 @@ Kanton Zug
 131.11
 
 Kantonsratsbeschluss betreffend Anzahl
-Kantonsratsmandate für die einzelnen Gemeinden
-(Wahlen 2018)
-Vom 30. November 2017 (Stand 8. Dezember 2017)
+Kantonsratsmandate für die einzelnen Gemeinden (Wahlen
+2022)
+Vom 25. November 2021 (Stand 4. Dezember 2021)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 38 Abs. 3 der Kantonsverfassung1),
 beschliesst:
 § 1
 1
-Für die im Jahr 2018 vorzunehmende Erneuerungswahl des Kantonsrats
-wählen die Einwohnergemeinden aufgrund der am 30. August 2017 vom
-Bundesamt für Statistik per 31. Dezember 2016 nachgeführten Bevölke­
-rungsstatistik (ständige Wohnbevölkerung) auf je 1559 und für Restmanda­
-te auf je 780 und mehr Einwohnerinnen und Einwohner ein Mitglied in den
+Für die im Jahr 2022 vorzunehmende Erneuerungswahl des Kantonsrats
+wählen die Einwohnergemeinden aufgrund der am 1. September 2021 vom
+Bundesamt für Statistik per 31. Dezember 2020 nachgeführten Bevölkerungsstatistik (ständige Wohnbevölkerung) auf je 1622 und für Restmandate
+auf je 811 und mehr Einwohnerinnen und Einwohner ein Mitglied in den
 Kantonsrat.
 2
 Jede Gemeinde erhält mindestens zwei Vertreterinnen bzw. Vertreter. Die
@@ -36,8 +35,7 @@ Kantonsratsmandat erhalten würde, wählt dementsprechend zwei Mitglieder
 in den Kantonsrat.
 § 2
 1
-Demgemäss wählen die einzelnen Gemeinden folgende Anzahl Mitglie­
-der:
+Demgemäss wählen die einzelnen Gemeinden folgende Anzahl Mitglieder:
 Gemeinde
 
 Einwohnerinnen / Einwohner
@@ -48,7 +46,7 @@ Mitglieder
 
 Zug
 
-29'804
+30'934
 
 19
 
@@ -56,25 +54,17 @@ Zug
 
 Oberägeri
 
-5994
+6382
 
 4
 
 4
-
-Unterägeri
-
-8576
-
-6
-
-6
 
 1)
 
 BGS 111.1
 
-GS 2017/073
+GS 2021/061
 
 1
 
@@ -90,9 +80,17 @@ Mitglieder
 
 (bisher)
 
+Unterägeri
+
+8972
+
+6
+
+6
+
 Menzingen
 
-4467
+4540
 
 3
 
@@ -100,7 +98,7 @@ Menzingen
 
 Baar
 
-24'129
+24'686
 
 15
 
@@ -108,23 +106,23 @@ Baar
 
 Cham
 
-16'216
+17'042
 
-10
+11
 
 10
 
 Hünenberg
 
-8827
+8768
 
-6
+5
 
 6
 
 Steinhausen
 
-9735
+10'198
 
 6
 
@@ -132,7 +130,7 @@ Steinhausen
 
 Risch
 
-10'355
+11'212
 
 7
 
@@ -140,7 +138,7 @@ Risch
 
 Walchwil
 
-3626
+3820
 
 2
 
@@ -148,7 +146,7 @@ Walchwil
 
 Neuheim
 
-2219
+2240
 
 2
 
@@ -156,7 +154,7 @@ Neuheim
 
 Total
 
-123'948
+128'794
 
 80
 
@@ -164,12 +162,12 @@ Total
 
 131.11
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
-30.11.2017
+25.11.2021
 
 Inkrafttreten
-08.12.2017
+04.12.2021
 
 Element
 Erlass
@@ -178,26 +176,26 @@ Erlass
 Erstfassung
 
 GS Fundstelle
-GS 2017/073
+GS 2021/061
 
 3
 
 131.11
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
 
 4
 
 Beschluss
-30.11.2017
+25.11.2021
 
 Inkrafttreten
-08.12.2017
+04.12.2021
 
 Änderung
 Erstfassung
 
 GS Fundstelle
-GS 2017/073
+GS 2021/061
