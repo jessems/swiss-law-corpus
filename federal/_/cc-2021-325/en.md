@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2021-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211130/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211130-en-xml-1.xml"
+version: "2021-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211206/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211206-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove <br>COVID-19 Vaccination, COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 30 November 2021)
+of 4 June 2021 (Status as of 6 December 2021)
 
 The Swiss Federal Council,
 
@@ -212,7 +212,7 @@ All COVID-19 certificates shall contain the following information in accordance 
 COVID-19 certificates in human-readable form shall also contain the following information:
 
 - a. a general statement on the meaning of the certificate in accordance with Annex 1 number 3;
-- b.[^16] in the case of a COVID-19 vaccination certificate pursuant to Article 15 paragraph 3 a COVID-19 recovery certificate pursuant to Article 16 paragraph 3 ...[^17]: a reference to the certificate being valid for a limited period and only in certain geographical areas.[^18]
+- b.[^16] in the case of a COVID-19 vaccination certificate pursuant to Article 15 paragraph 3, a COVID-19 recovery certificate pursuant to Article 16 paragraph 3 ...[^17]: a reference to the certificate being valid for a limited period and only in certain geographical areas in accordance with Annex 1 number 4.[^18]
 
 # Section 4 COVID-19 Vaccination Certificates
 
@@ -637,7 +637,7 @@ Annex 4
 - [tab]
   The duration is calculated from the time the sample is taken and is as follows:
   - a. for PCR tests: 72 hours;
-  - b. for Sars-CoV-2 rapid tests for specialist use: 48 hours.
+  - b. for Sars-CoV-2 rapid tests for specialist use: 24 hours.
 
 ## 3 Details of the test carried out
 
@@ -709,7 +709,7 @@ Annex 5
 [^14]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 AS 2021 564).
 [^15]: Repealed by No I of the O of 3 Nov. 2021, with effect from 16 Nov. 2021 (AS 2021 653).
 [^16]: Correction of 24 Nov. 2021 (AS 2021 750).
-[^17]: Comes into force on 14 Dec. 2021 (AS 2021 653, 750).
+[^17]: Comes into force on 10 Jan 2022 (AS 2021 813).
 [^18]: Inserted by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
 [^19]: Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU) No 2019/5, OJ L 4, 7.1.2018, p. 24.
 [^20]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 564).
@@ -742,7 +742,7 @@ Annex 5
 [^47]: Amended by No I of the O of 1 Sept. 2021, in force since 7 Sept. 2021 (AS 2021 522).
 [^48]: Regulation (EC) No. 726/2004 of the European Parliament and of the Council of 31 March 2004 laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136 of 30.04.2004, p. 1; last amended by Regulation (EC) No. 2019/5, OJ L 4 of 7.1.2018, p. 24.
 [^49]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 564).
-[^50]: Inserted by No I of the O of 3 Nov. 2021, in force since 16 Nov., let. a since 30 Nov. and let. c since 14 Dec. 2021 (AS 2021 653, 750).
+[^50]: Inserted by No I of the O of 3 Nov. 2021, in force since 16 Nov. 2021, let. a since 30 Nov. and let. c from 10 Jan. 2022 (AS 2021 653, 750, 813).
 [^51]: Inserted by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 592).
 [^52]: SR 172.041.1
 [^53]: Amended by No I of the O of 30 June 2021, in force since 12 July 2021 (AS 2021 410).
