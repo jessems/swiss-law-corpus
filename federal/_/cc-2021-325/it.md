@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211130/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211130-it-xml-1.xml"
+version: "2021-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211206/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211206-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 30 novembre 2021) (Stato 30 novembre 2021)
+del 4 giugno 2021 (Stato 6 dicembre 2021) (Stato 6 dicembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -635,7 +635,7 @@ Allegato 4
 La durata è calcolata a partire dal prelievo del campione ed è di:
 
 - a. 72 ore per il test PCR;
-- b. 48 ore per il test rapido SARS-CoV-2 per uso professionale.
+- b. 24 ore per il test rapido SARS-CoV-2 per uso professionale.
 
 ## 3 Informazioni sul test eseguito
 
@@ -708,7 +708,7 @@ Allegato 5
 [^16]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
 [^17]: Abrogata dal n. I dell’O del 3 nov. 2021, con effetto dal 16 nov. 2021 (RU 2021 653).
 [^18]: Correzione del 24 nov. 2021 (RU 2021 750).
-[^19]: In vigore dal 14 dic. 2021.
+[^19]: In vigore dal 10 gen. 2022 (RU 2021 813).
 [^20]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
 [^21]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
 [^22]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
@@ -743,7 +743,7 @@ Allegato 5
 [^51]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
 [^52]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
 [^53]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
-[^54]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021, la lett. a il 30 nov. 2021, la lett. c il 14 dic. 2021 (RU 2021 653, 750).
+[^54]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021, la lett. a il 30 nov. 2021, la lett. c il 10 gen. 2022 (RU 2021 653, 750, 813).
 [^55]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
 [^56]: RS 172.041.1
 [^57]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).

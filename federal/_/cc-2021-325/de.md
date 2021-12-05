@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211130/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211130-de-xml-1.xml"
+version: "2021-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211206/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211206-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 30. November 2021)
+vom 4. Juni 2021 (Stand am 6. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -203,14 +203,14 @@ Alle Covid-19-Zertifikate enthalten die folgenden Angaben nach Anhang 1:
 
 - a. Angaben zur Identität der Inhaberin oder des Inhabers;
 - b. Angaben zum Herausgeber;
-- c.[^15] ...
+- c.[^15] …
 
 <sup>2</sup>
 
 In menschenlesbarer Form enthalten Covid-19-Zertifikate zusätzlich die folgenden Angaben:
 
 - a. einen allgemeinen Hinweis zur Bedeutung des Zertifikats nach Anhang 1 Ziffer 3;
-- b.[^16] wenn es sich um ein Covid-19-Impfzertifikat nach Artikel 15 Absatz 3, ein Covid-19-Genesungszertifikat nach Artikel 16 Absatz 3 ...[^17] handelt: einen Hinweis auf die beschränkte zeitliche und örtliche Gültigkeit des Zertifikats nach Anhang 1 Ziffer 4.[^18]
+- b.[^16] wenn es sich um ein Covid-19-Impfzertifikat nach Artikel 15 Absatz 3, ein Covid-19-Genesungszertifikat nach Artikel 16 Absatz 3 …[^17] handelt: einen Hinweis auf die beschränkte zeitliche und örtliche Gültigkeit des Zertifikats nach Anhang 1 Ziffer 4.[^18]
 
 # 4. Abschnitt: Covid-19-Impfzertifikate
 
@@ -238,7 +238,7 @@ Ein Covid-19-Impfzertifikat wird für jede Dosis ausgestellt:
   - 3. Impfausweis mit Angabe des verabreichten Impfstoffs und mit der Unterschrift oder dem Stempel der verantwortlichen Stelle in der Schweiz,
   - 4. sonstiger in- oder ausländischer Nachweis, der einem der in den Ziffern 1–3 genannten Belege gleichwertig ist.
 
-<sup>2bis</sup> ...[^22]
+<sup>2bis</sup> …[^22]
 
 <sup>2ter</sup>
 
@@ -386,7 +386,7 @@ Für folgende Covid-19-Zertifikate werden Signaturzertifikate nicht an ausländi
 
 - a. Covid-19-Impfzertifikate nach Artikel 15 Absatz 3;
 - b. Covid-19-Genesungszertifikate nach Artikel 16 Absatz 3;
-- c. ... .[^50]
+- c. … .[^50]
 
 ###### Art. 26 System zur Ausstellung von Covid-19-Zertifikaten
 
@@ -627,14 +627,14 @@ Anhang 4
 
 # Besondere Bestimmungen über Covid-19-Testzertifikate
 
-## 1 ...
+## 1 …
 
 ## 2 Dauer der Gültigkeit
 
 - [tab]
   Die Dauer wird ab der Probeentnahme berechnet und beträgt:
   - a. für PCR-Tests: 72 Stunden;
-  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung: 48 Stunden.
+  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung: 24 Stunden.
 
 ## 3 Angaben zum durchgeführten Test
 
@@ -705,7 +705,7 @@ Anhang 5
 [^14]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 564).
 [^15]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 16. Nov. 2021 (AS 2021 653).
 [^16]: Berichtigung vom 24. Nov. 2021 (AS 2021 750).
-[^17]: Tritt am 14. Dez. 2021 in Kraft.
+[^17]: Tritt am 10. Jan. 2022 in Kraft (AS 2021 813).
 [^18]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
 [^19]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
 [^20]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 564).
@@ -738,7 +738,7 @@ Anhang 5
 [^47]: Fassung gemäss Ziff. I der V vom 1. Sept. 2021, in Kraft seit 7. Sept. 2021 (AS 2021 522).
 [^48]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
 [^49]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 564).
-[^50]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov., Bst. a seit 30. Nov. und Bst. c seit 14. Dez. 2021 (AS 2021 653, 750).
+[^50]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021, Bst. a seit 30. Nov. und Bst. c seit 10. Jan. 2022 (AS 2021 653, 750, 813).
 [^51]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 592).
 [^52]: SR 172.041.1
 [^53]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
