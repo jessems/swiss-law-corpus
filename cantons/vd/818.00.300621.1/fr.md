@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.300621.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-12-04"
-source: "https://www.lexfind.ch/tolv/211047/fr"
+version: "2021-12-06"
+source: "https://www.lexfind.ch/tolv/211072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33529"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 04.12.2021 (Future)
-Document généré le : 02.12.2021
+Entrée en vigueur dès le 06.12.2021 (Actuelle)
+Document généré le : 06.12.2021
 
 ARRÊTÉ
 818.00.300621.1
@@ -23,7 +23,7 @@ vu l'ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l'é
 arrête
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS, 818.101.26
 
 Art. 1
 
@@ -32,8 +32,12 @@ Objet 3
 1 Le présent arrêté contient les dispositions d'application de l'ordonnance fédérale du 23 juin 2021 sur
 
 les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (ordonnance
-COVID-19 situation particulière) et les mesures cantonales complémentaires prises en vertu de l'article
-23 de ladite ordonnance.
+COVID-19 situation particulière)[A] et les mesures cantonales complémentaires prises en vertu de
+l'article 23 de ladite ordonnance.
+
+[A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière, RS, 818.101.26
 
 Art. 2
 
@@ -51,34 +55,29 @@ santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'aut
 dispenses.
 [B] Loi du 23.11.2004 sur la protection de la population (BLV 510.11)
 
-Art. 2a
-
-Port du masque facial 3
-
-1 Doivent porter un masque facial :
-
 3
 
 Modifié par le arrêté du 01.12.2021 entré en vigueur le 02.12.2021
 
 1
 
+Art. 2a
+
+Port du masque facial 3, 4
+
+1 Doivent porter un masque facial :
+
 a.
 
-les personnes assistant à des manifestations publiques, sportives ou culturelles se déroulant à
-l'intérieur, quel que soit le nombre des participants; l'obligation s'étend également au personnel dédié
-à l'organisation;
+...
 
 b.
 
-les personnes fréquentant les espaces intérieurs des installations et les établissements accessibles
-au public des domaines de la culture, du divertissement, des loisirs et du sport; l'obligation ne
-s'étend pas aux personnes pratiquant des activités sportives ou culturelles en ces lieux;
+...
 
 c.
 
-les personnes assistant à des services religieux, y compris les funérailles et les mariages, qui se
-déroulent à l'intérieur;
+...
 
 d.
 
@@ -126,7 +125,7 @@ préalablement l'office du Médecin cantonal.
 
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS, 818.101.26
 
 Art. 4
 
@@ -137,14 +136,16 @@ Quarantaine-contact
 et d'isolement au sens des articles 7 à 9 de l'ordonnance COVID-19 situation particulière[A].
 
 3
+4
 
 Modifié par le arrêté du 01.12.2021 entré en vigueur le 02.12.2021
+Modifié par le arrêté du 06.12.2021 entré en vigueur le 06.12.2021
 
 2
 
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS, 818.101.26
 
 Art. 5
 
@@ -171,7 +172,7 @@ l'ordonnance COVID-19 situation particulière[A].
 
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS, 818.101.26
 
 Art. 5a
 
@@ -187,13 +188,28 @@ municipalité au moyen d'un formulaire mis à disposition par le service en char
 
 Art. 5b
 
-Mesures liées à l'activité professionnelle 3
+Mesures liées à l'activité professionnelle 3, 4
 
-1 Le télétravail est recommandé.
-2 Dans les espaces clos, y compris les véhicules, où se tiennent plus d'une personne, toutes les
+1 ...
+2 ...
 
-personnes doivent porter un masque facial, dans la mesure où cela est compatible avec l'exercice de
-l'activité.
+Art. 5c
+
+Visites dans les établissements pénitentiaires 4
+
+1 Les visites aux personnes détenues en établissements pénitentiaires sont limitées, pour les
+
+personnes de 16 ans et plus, aux personnes disposant d'un certificat.
+
+1
+3
+4
+
+Modifié par le arrêté du 13.10.2021 entré en vigueur le 13.10.2021
+Modifié par le arrêté du 01.12.2021 entré en vigueur le 02.12.2021
+Modifié par le arrêté du 06.12.2021 entré en vigueur le 06.12.2021
+
+3
 
 Art. 6
 
@@ -203,15 +219,6 @@ Allégements ponctuels et mesures complémentaires
 
 et pour ordonner des mesures supplémentaires au sens des articles 22 et 23 de l'Ordonnance COVID-19
 situation particulière.
-
-1
-3
-
-Modifié par le arrêté du 13.10.2021 entré en vigueur le 13.10.2021
-Modifié par le arrêté du 01.12.2021 entré en vigueur le 02.12.2021
-
-3
-
 2 En matière de formation, ces compétences, ainsi que celles laissées aux cantons par l'article 2, alinéa
 
 2 de l'ordonnance COVID-19 situation particulière[A], sont exercées conjointement avec le Département
@@ -219,7 +226,7 @@ de la formation, de la jeunesse et de la culture.
 
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS, 818.101.26
 
 Art. 7
 
@@ -264,7 +271,13 @@ manifestations.
 
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
+situation particulière, RS, 818.101.26
+
+2
+
+Modifié par le arrêté du 03.11.2021 entré en vigueur le 09.11.2021
+
+4
 
 Art. 9
 
@@ -276,13 +289,7 @@ de l'ordonnance COVID-19 situation particulière[A].
 
 [A] Ordonnance du 23.06.2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-situation particulière (RS 818.101.26)
-
-2
-
-Modifié par le arrêté du 03.11.2021 entré en vigueur le 09.11.2021
-
-4
+situation particulière, RS, 818.101.26
 
 Art. 10
 
