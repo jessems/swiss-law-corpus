@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210680/de"
+version: "2021-12-06"
+source: "https://www.lexfind.ch/tolv/211058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19 zusätzliche Massnahmen: Verordnung
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 22. November 2021 (Stand 1. Dezember 2021)
+Vom 22. November 2021 (Stand 6. Dezember 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 23 der Verordnung über
@@ -45,9 +45,8 @@ Keine Maskenpflicht gilt:
 a)
 für Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie
 besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
-b)
-für Personen, die nachweisen, dass sie über ein gültiges Covid-19-Zertifikat für Geimpfte
-oder Genesene verfügen;
+b) 5)
+…
 c)
 für Personen, die nachweisen, dass sie aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum
 Schutz vor Ansteckung zu treffen sind;
@@ -59,24 +58,29 @@ der Mindestabstand gegenüber den Schülerinnen und Schülern oder anderen Erwac
 der Schutz durch andere Schutzmassnahmen gewährleistet wird.
 1
 
-Der Nachweis nach Abs. 2 lit. b und c wird gegenüber der Schulleitung oder einer von dieser bezeichneten Stelle erbracht.
+Der Nachweis nach Abs. 2 lit. c wird gegenüber der Schulleitung oder einer von dieser bezeichneten
+Stelle erbracht. 6)
 3
 
 1)
 2)
 3)
 4)
+5)
+6)
 
 SR 818.101
 SR 818.101.26
 SR 818.101.1
 SG 300.100
+Aufgehoben am 2. Dezember 2021, in Kraft seit 6. Dezember 2021 (KB 04.12.2021)
+Fassung vom 2. Dezember 2021, in Kraft seit 6. Dezember 2021 (KB 04.12.2021)
 
 1
 
 Covid-19 zusätzliche Massnahmen: Verordnung
 
-§ 2a 5)
+§ 2a 7)
 
 321.331
 
@@ -91,7 +95,7 @@ Für Veranstaltungen ab dem 6. Dezember 2021 sowie für Fach- und Publikumsmesse
 1'000 Teilnehmenden gilt eine Meldepflicht an das zuständige Departement.
 1
 
-§ 2b 6)
+§ 2b 8)
 
 Restaurationsbetriebe
 
@@ -100,7 +104,7 @@ In Innenräumen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieb
 Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
 1
 
-§ 2c 7)
+§ 2c 9)
 
 Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
@@ -108,7 +112,7 @@ In Innenräumen von Einrichtungen und Betrieben in den Bereichen Kultur, Unterha
 und Sport müssen alle Personen eine Gesichtsmaske tragen.
 1
 
-§ 2d 8)
+§ 2d 10)
 
 Ausnahmen von der Maskenpflicht gemäss §§ 2a bis 2c
 
@@ -150,10 +154,10 @@ b)
 Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 1
 
-5)
-6)
 7)
 8)
+9)
+10)
 
 Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
 Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
