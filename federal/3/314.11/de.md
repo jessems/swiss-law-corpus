@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210920/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210920-de-xml-1.xml"
+version: "2021-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20211206/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20211206-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 20. September 2021)
+vom 16. Januar 2019 (Stand am 6. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -121,7 +121,7 @@ Anhang 1
 | a. bis 2 Stunden | 40 |
 | b. um mehr als 2, aber nicht mehr als 4 Stunden | 60 |
 | c. um mehr als 4, aber nicht mehr als 10 Stunden | 100 |
-| 201. ... |  |
+| 201. … |  |
 | 202. Nicht oder nicht gut sichtbares Anbringen |  |
 | 1. der Parkscheibe am Fahrzeug (Art. 48*a* Abs. 4 SSV) | 40 |
 | 2. des Parkzettels am Fahrzeug (Art. 48*b* Abs. 2 SSV) | 40 |
@@ -160,7 +160,7 @@ Anhang 1
 | 218. 1. Parkieren näher als 10 m nach einer Haltestellentafel öffentlicher Verkehrsbetriebe (Art. 18 Abs. 3 und 19 Abs. 2 Bst. a VRV) bis 60 Minuten | 120 |
 | 2. Behinderndes Halten zum Ein- und Aussteigenlassen von Personen näher als 10 m nach einer Haltestellentafel öffentlicher Verkehrsbetriebe (Art. 18 Abs. 3 VRV) | 80 |
 | 3. Halten zum Güterumschlag näher als 10 m nach einer Haltestellentafel öffentlicher Verkehrsbetriebe (Art. 18 Abs. 3 VRV) | 80 |
-| 219. ... |  |
+| 219. … |  |
 | 220. 1. Parkieren vor Feuerwehrlokalen und Löschgerätemagazinen (Art. 18 Abs. 3 und Art. 19 Abs. 2 Bst. a VRV) bis 60 Minuten | 120 |
 | 2. Halten zum Güterumschlag vor Feuerwehrlokalen oder Löschgerätemagazinen (Art. 18 Abs. 3 VRV) | 80 |
 | 3. Behinderndes Halten zum Ein- und Aussteigenlassen von Personen vor Feuerwehrlokalen und Löschgerätemagazinen (Art. 18 Abs. 3 VRV) | 80 |
@@ -213,7 +213,7 @@ Anhang 1
 | a. bis 2 Stunden | 40 |
 | b. während mehr als 2, aber nicht mehr als 4 Stunden | 60 |
 | c. während mehr als 4, aber nicht mehr als 10 Stunden | 100 |
-| 244. ... |  |
+| 244. … |  |
 | 245. Parkieren näher als 20 m bei einem Bahnübergang (Art. 19 Abs. 2 Bst. e VRV) |  |
 | a. bis 2 Stunden | 40 |
 | b. während mehr als 2, aber nicht mehr als 4 Stunden | 60 |
@@ -351,7 +351,7 @@ Anhang 1
 | 3. Missbräuchliche Verwendung der Warnblinklichter am stehenden Fahrzeug (Art. 23 Abs. 3 Bst. a VRV) | 40 |
 | 4. Missbräuchliche Verwendung der Warnblinklichter am fahrenden Fahrzeug (Art. 23 Abs. 3 Bst. b VRV) | 40 |
 | 5. Nichtanbringen des Pannensignals an der Rückseite des abgeschleppten Fahrzeugs (Art. 23 Abs. 6 VRV) | 40 |
-| 319. ... |  |
+| 319. … |  |
 | 320. 1. Lernfahrten ohne Anbringen der L-Tafel (Art. 27 Abs. 1 VRV) | 20 |
 | 2. Nichtentfernen der L-Tafel, wenn keine Lernfahrt stattfindet (Art. 27 Abs. 1 VRV) | 20 |
 | 321. 1. Unterlassen der Richtungsanzeige (Art. 28 Abs. 1 VRV) | 100 |
@@ -440,7 +440,7 @@ Anhang 1
 | 507. Inverkehrbringen eines Motorrades ohne fest angebrachte Rückstrahler (Art. 140 Abs. 1 Bst. b und 148 Abs. 1 VTS) | 60 |
 | 6. Radfahrerinnen und Radfahrer sowie Führerinnen und Führer von Motorfahrrädern und Elektro-Rikschas, Verkehrsregeln |  |
 | 600. 1. Loslassen der Lenkvorrichtung (Art. 3 Abs. 3 VRV) | 20 |
-| 2. ... |  |
+| 2. … |  |
 | 601. Nichttragen des Schutzhelmes durch Personen auf Motorfahrrädern (Art. 3*b* Abs. 1 VRV) | 30 |
 | 602. Halten auf dem Fussgängerstreifen, wenn der Verkehr stockt (Art. 12 Abs. 3 VRV) | 20 |
 | 603. Unnötiges Laufenlassen des Motors eines stillstehenden Motorfahrrades (Art. 22 Abs. 1 und Art. 33 Bst. a VRV) | 20 |
@@ -510,11 +510,11 @@ Anhang 1
 | 623. Nichtgewähren des Vortritts bei Fussgängerstreifen (Art. 33 SVG, Art. 6 Abs. 1 und 2 VRV) | 40 |
 | 624. Verwenden eines Telefons ohne Freisprecheinrichtung während der Fahrt (Art. 3 Abs. 1 VRV) | 40 |
 | 7. Radfahrerinnen und Radfahrer sowie Führerinnen und Führer von Motorfahrrädern und Elektro-Rikschas, Bau- und Ausrüstungsvorschriften und administrative Bestimmungen |  |
-| 700. 1. ... |  |
+| 700. 1. … |  |
 | 2. Benützen eines Motorfahrrades oder einer Elektro-Rikscha ohne Kontrollschild oder ohne gültige Vignette bei bestehender Versicherung (Art. 90 und 94 Abs. 6 VZV; Art. 176 Abs. 4 VTS) | 60 |
 | 3. Benützen eines Motorfahrrades oder einer Elektro-Rikscha ohne den erforderlichen Fahrzeugausweis (Art. 90 VZV; Art. 96 SVG) | 80 |
 | 4. Benützen eines Motorfahrrades ohne bestehende Versicherung (Art. 90 VZV) | 120 |
-| 701. 1. ... |  |
+| 701. 1. … |  |
 | 2. Überlassen eines Motorfahrrades oder einer Elektro-Rikscha ohne Kontrollschild oder ohne gültige Vignette bei bestehender Versicherung zum Gebrauch (Art. 90 VZV; Art. 176 Abs. 4 VTS) | 60 |
 | 3. Überlassen eines Motorfahrrades oder einer Elektro-Rikscha ohne den erforderlichen Fahrzeugausweis zum Gebrauch (Art. 90 VZV; Art. 96 SVG) | 80 |
 | 4. Überlassen eines Motorfahrrades ohne bestehende Versicherung zum Gebrauch (Art. 90 VZV) | 120 |
@@ -690,13 +690,17 @@ Anhang 2
 | 14001. Ausübung des Reisendengewerbes ohne Bewilligung (Art. 14 Abs. 1 Bst. b und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
-| XV. ... |  |
+| XV. … |  |
 | XVI. Covid-19-Verordnung besondere Lage vom 23. Juni 2021**<sup>[^38]</sup>** |  |
-| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 28 Bst. c i.V.m. Art. 14 Abs. 2 oder 14*a* Abs. 3 Covid-19-Verordnung besondere Lage) | [tab]200 |
-| 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 14*a* Abs. 1 Bst. d Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16003. ... | [tab] |
-| 16004. Verstoss als Besucherin oder Besucher gegen die Sitzpflicht bei Veranstaltungen im Freien ohne Zugangsbeschränkung (Art. 28 Bst. g i.V.m. Art. 14 Abs. 1 Bst. a Ziff. 1 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16001. … | [tab] |
+| 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 15 Abs. 2 Bst. b Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16003. … | [tab] |
+| 16004. … | [tab]100 |
+|  | [tab] |
 | 16005. Unberechtigter Zutritt ohne gültiges Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein solches Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage) | [tab]100 |
+| [tab] | [tab] |
+| 16006. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben (Art. 28 Bst. g i.V.m. Art. 12 Abs. 1 Bst. a Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16007. Durchführung einer privaten Veranstaltung mit mehr Personen als zulässig sind (Art. 28 Bst. c i.V.m. Art. 14 Abs. 3 und 15 Abs. 3 Bst. a Covid-19-Verordnung besondere Lage) | [tab]200 |
 | **XVII.****Epidemiengesetz vom 28. September 2012**[^39]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^40] | [tab] |
 | 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 200 |
 | 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
@@ -711,7 +715,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^41]
+…[^41]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
