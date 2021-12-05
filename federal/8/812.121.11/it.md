@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20201215/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20201215-it-xml-1.xml"
+version: "2021-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20211206/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20211206-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli elenchi degli stupefacenti, delle sostanze psicotrope
 
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
 
-del 30 maggio 2011 (Stato 15 dicembre 2020) (Stato 15 dicembre 2020)
+del 30 maggio 2011 (Stato 6 dicembre 2021) (Stato 6 dicembre 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -195,7 +195,7 @@ Allegato 1
 | **coca, foglie** | 7611746999478 | a |
 | **cocaina, tinture** | 7611746999454 | a |
 | **cocaina** | 7611746021001 | a |
-| **codeina***(fatte salve le disposizioni**applicabili ai prep**a**rati contenenti codeina)* | 7611746022008 | a |
+| **codeina***(fatte salve le disposizioni applicabili ai prep**a**rati contenenti codeina)* | 7611746022008 | a |
 | I preparati contenenti **codeina** sono esclusi parzialmente dalle misure di controllo quando contengono una o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di codeina, calcolata come base, non supera i 100 mg per unità di somministrazione o la concentrazione non è superiore al 2,5 % nelle forme non divise. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018[^5] sui medicamenti). |  | c |
 | **codeina-N-ossido** | 7611746023005 | a |
 | **codossima** | 7611746024002 | a |
@@ -214,7 +214,7 @@ Allegato 1
 | **delorazepam** | 7611746180005 | b |
 | **desomorfina** | 7611746025009 | a |
 | **destromoramide** | 7611746026006 | a |
-| **destropropossifene***(fatte salve le disposizioni**applic**a**bili**ai preparati contenenti destropropossifene)* | 7611746027003 | a |
+| **destropropossifene***(fatte salve le disposizioni applic**a**bili ai preparati contenenti destropropossifene)* | 7611746027003 | a |
 | I preparati contenenti **destropropossifene** sono esclusi parzialmente dalle misure di controllo quando sono destinati a un’applicazione per via orale e quando la dose, calcolata come base, non supera i 135 mg per unità di somministrazione o quando la concentrazione non è superiore a 2,5 % nei preparati non suddivisi. Non devono contenere altri stupefacenti o sostanze psicotrope. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere art. 40 cpv. 1–3 dell’O del 21 settembre 2018 sui medicamenti). |  | c |
 | **DET**vedere sotto N,N-dietiltriptamina | 7611746135005 | d |
 | **dexanfetamina**[(+)-isomero] | 7611746119005 | a |
@@ -634,9 +634,9 @@ Allegato 2
 | **diossafetilbutirrato** | 7611746037002 | a |
 | **dipipanone** | 7611746039006 | a |
 | **drotebanolo** | 7611746040002 | a |
-| **ecgonina e suoi esteri e derivati trasformabili in****ecgonina****e cocaina** | 7611746041009 | a |
+| **ecgonina e suoi esteri e derivati trasformabili in ecgonina e cocaina** | 7611746041009 | a |
 | **etilmetiltiambutene** | 7611746042006 | a |
-| **etilmorfina***(fatte salve le disposizioni applic**a**bili ai**preparati**contenenti etilmorfina)* | 7611746043003 | a |
+| **etilmorfina***(fatte salve le disposizioni applic**a**bili ai preparati contenenti etilmorfina)* | 7611746043003 | a |
 | **etonitazene** | 7611746044000 | a |
 | **etorfina** | 7611746045007 | a |
 | **etoxeridina** | 7611746046004 | a |
@@ -651,7 +651,7 @@ Allegato 2
 | **fenoperidina** | 7611746102007 | a |
 | **fentanile** | 7611746047001 | a |
 | **p-fluorofentanile** | 7611746048008 | a |
-| **folcodina***(fatte salve le disposizioni applicab**i**li ai**preparati**contenenti folcodina)* | 7611746103004 | a |
+| **folcodina***(fatte salve le disposizioni applicab**i**li ai preparati contenenti folcodina)* | 7611746103004 | a |
 | **furetidina** | 7611746049005 | a |
 | **GHB**vedere sotto acido 4-idrossibutirrico | 7611746400004 | a |
 | **idrocodone** | 7611746051008 | a |
@@ -710,7 +710,7 @@ Allegato 2
 | **opii extractum sicc 20 % morfina <br>**vedere sotto oppio, estratto secco 20 % morfina | 7611746157908 | a |
 | **opii pulvis normatus 10 % morfina <br>**vedere sotto oppio, polvere standardizzata 10 % morfina | 7611746078302 | a |
 | **opii tinctura normata 1 % morfina <br>**vedere sotto oppio, tintura standardizzata 1 % morfina | 7611746158905 | a |
-| **oppio/oppio grezzo***(fatte salve le disposizioni**applicabiliai**preparati contenenti oppio)* | 7611746160007 | a |
+| **oppio/oppio grezzo***(fatte salve le disposizioni applicabiliai preparati contenenti oppio)* | 7611746160007 | a |
 | **oppio, estratto secco 20 % morfina** | 7611746157908 | a |
 | **oppio, polvere standardizzata 10 % morfina** | 7611746078302 | a |
 | **oppio, tintura crocata 1 % morfina** | 7611746091905 | a |
@@ -1090,10 +1090,10 @@ Allegato 6
 |---|---|
 | 1 | Catinoni Qualsiasi sostanza (tranne bupropione, catinone, amfepramone, pirovalerone o le sostanze controllate degli elenchi a, b, d, f nonché g) la cui struttura deriva dal 2-amino-1-fenil-1-propanone con una o più delle seguenti modifiche:– per sostituzione, di qualsiasi portata, nell’anello fenilico con gruppi alchilici, alcossi, alchilenediossi, aloalchili o alogenuri, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nell’anello fenilico, da uno o più sostituenti univalenti di altro tipo;– per sostituzione sulla posizione 3 con un sostituente alchilico;– per sostituzione sull’atomo di azoto con gruppi alchilici o dialchilici oppure per inclusione dell’atomo di azoto in una struttura ciclica. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i catinoni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del <br>25 maggio 2011[^6] sul controllo degli stupefacenti. Queste aziende non <br>necessitano di un’autorizzazione di importazione o di esportazione per <br>quantitativi fino a 100 g. |
 | 2 | Naftilpirovaleroni Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) la cui struttura deriva dal 2-aminopropan-1-one per sostituzione sulla posizione 1 con qualsiasi sistema ad anello monociclico o policiclico coniugato (che non sia un sistema ad anello fenilico o alchilenediossifenilico), indipendentemente dal fatto che il composto sia ulteriormente modificato in uno dei seguenti modi:– per sostituzione, di qualsiasi portata, nel sistema ad anello con gruppi alchilici, alcossi, aloalchili o alogenuri, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nel sistema ad anello, da uno o più sostituenti univalenti di altro tipo;– per sostituzione sulla posizione 3 con un sostituente alchilico;– per sostituzione sull’atomo di azoto del gruppo 2-amino con gruppi alchilici o dialchilici oppure per inclusione dell’atomo di azoto del gruppo 2-amino in una struttura ciclica. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftilpirovaleroni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
-| 3 | Naftoilindoli e naftilmetilindoli Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) <br>la cui struttura deriva dal 3-(1-naftoil)indolo o dall’1H-indol-3-il-(1-naftil)metano per sostituzione sull’atomo di azoto dell’anello indolico con gruppi alchilici, alchenilici, cicloalchilmetilici, cicloalchiletilici o <br>2-(4-morfolinil)etilici, indipendentemente da ulteriori sostituzioni, di <br>qualsiasi portata, sull’anello indolico o sull’anello naftilico. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftoilindoli e i naftilmetilindoli sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
+| 3 | … |
 | 4 | Naftoilpirroli Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) la cui struttura deriva dal 3-(1-naftoil)pirrolo per sostituzione sull’atomo di azoto dell’anello pirrolico con gruppi alchilici, alchenilici, cicloalchilmetilici, cicloalchiletilici o 2-(4-morfolinil)etilici, indipendentemente da ulteriori sostituzioni, di qualsiasi portata, sull’anello pirrolico o sull’anello naftilico. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftoilpirroli sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
 | 5 | Naftilmetilindeni Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) <br>la cui struttura deriva dall’1-(1-naftilmetil)indene per sostituzione sulla posizione 3 dell’anello indenico con gruppi alchilici, alchenilici, cicloalchilmetilici, cicloalchiletilici o 2-(4-morfolinil)etilici, indipendentemente da ulteriori sostituzioni, di qualsiasi portata, sull’anello indenico o sull’anello naftilico. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i naftilmetilindeni sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
-| 6 | Fenilacetilindoli Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) <br>la cui struttura deriva dal 3-fenilacetilindolo per sostituzione sull’atomo di azoto dell’anello indolico con gruppi alchilici, alchenilici, cicloalchilmetilici, cicloalchiletilici o 2-(4-morfolinil)etilici, indipendentemente da ulteriori sostituzioni, di qualsiasi portata, sull’anello indolico o sull’anello fenilico. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i fenilacetilindoli sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
+| 6 | … |
 | 7 | Cicloesilfenoli Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d, f, g) <br>la cui struttura deriva dal 2-(3-idrossicicloesil)fenolo per sostituzione sulla posizione 5 dell’anello fenolico con gruppi alchilici, alchenilici, cicloalchilmetilici, cicloalchiletilici o 2-(4-morfolinil)etilici, indipendentemente da ulteriori sostituzioni, di qualsiasi portata, sull’anello cicloesilico. Quando sono utilizzati a scopo industriale dalle aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco e, i cicloesilfenoli sono esclusi dalle verifiche di cui ai capitoli 5 e 6 dell’ordinanza del 25 maggio 2011 sul controllo degli stupefacenti. Queste aziende non necessitano di un’autorizzazione di importazione o di esportazione per quantitativi fino a 100 g. |
 | 8 | 2C-E 2,5-Dimetossi-4-etilfenetilamina 2-(2,5-Dimetossi-4-etilfenil)etanamina |
 | 9 | 2C-D 2,5-Dimetossi-4-metilfenetilamina 2-(2,5-Dimetossi-4-metilfenil)etanamina |
@@ -1367,6 +1367,19 @@ Allegato 6
 | 276 | MMB-022 MMB-4en-PICA metil-2-[1-(pent-4-en-1-il)-1H-indol-3-carbossamide]-3-metilbutanoato |
 | 277 | Metossipropamina MXPr 2-(3-metossifenil)-2-(propilamina)cicloesan-1-one |
 | 278 | BOH-2C-B beta-idrossi-2C-B α- (amminometil) - 4- bromo- 2, 5- dimetossifenilmetanolo |
+| 279 | 4F-MDMB-BICA metil-2-(1-(4-fluorobutil)-1H-indolo-3-carbossamide)-3,3-dimetilbutanoato |
+| 280 | 5F-EDMB-PICA etil-2-(1-(5-fluoropentil)-1H-indolo-3-carbossamide)-3,3-dimetilbutanoato |
+| 281 | 5F-EMB-PICA etil-2-(1-(5-fluoropentil)-1H-indolo-3-carbossamide)-3-metilbutanoato |
+| 282 | MMB-FUBICA metil-2-(1-(4‐fluorobenzil)-1H-indolo‐3-carbossamide)-3-metilbutanoato AMB-FUBICA |
+| 283 | ADB-BINACA N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-butil-1H-indazolo-3-carbossamide |
+| 284 | ADB-4en-PINACA N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-pent-4en-1-il-1H-indazolo-3-carbossamide |
+| 285 | EDMB-PINACA etil-2-(1-pentil)-1H-indazolo-3-carbossamide)-3,3-dimetilbutanoato |
+| 286 | Desalchilflurazepam 7-cloro-5-(2-fluorofenil)-1,3-diidro-1,4-benzodiazepin-2-one Norflurazepam, norfludiazepam L**’**uso industriale e scientifico è escluso dalle misure di controllo. L**’**impiego privato non è escluso dalle misure di controllo. |
+| 287 | Deossimetossietamina 2-etilamino-2-(3-metilfenil)cicloesan-1-one DMXE |
+| 288 | 3-Me-PCP 3-metilfenciclidina 1-[1-(3-metilfenil)cicloesil]piperidina |
+| 289 | Mefedrene N-metil-1-(5-metiltiofen-2-il)propan-2-ammina 5-metilmetiopropamina 5-MMPA |
+| 290 | Metossisopropamina 2-isopropilamino-2-(3-metossifenil)cicloesan-1-one MXiPr |
+| 291 | Arilcicloesilammine Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d ed f) la cui struttura deriva dalla fenilcicloesilammina, con una o più delle seguenti sostituzioni: [Bild] – sull’atomo di azoto del gruppo amminico con strutture alchiliche, alcheniliche in qualsiasi misura oppure strutture cicliche ed eterocicliche incluso l’atomo di azoto;– sull’anello cicloesilico con gruppi alchilici, arilici, arilalchilici, idrossilici, alcossi oppure gruppi osso in qualsiasi misura;– sul composto aromatico con gruppi alogeni, alcossi, alchilici o idrossilici in qualsiasi misura, con qualsiasi sistema aromatico. L**’**uso industriale e scientifico è escluso dalle misure di controllo. L**’**impiego privato non è escluso dalle misure di controllo. |
 
 Allegato 7
 
@@ -1401,7 +1414,7 @@ Allegato 7
 | 23 | 3-osso-2-fenilbutanammide (APAA, alfa-fenilacetoacetamide) |
 | 24 | metilestere dell’acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico |
 | 25 | acido 2-metil-3-[3’,4’-(metilendiossi)fenil]ossirancarbonico |
-| 26 | **Metil-alfa-fenilacetoacetato (metil-alfa-fenilacetoacetato, MAPA, <br>****metil-3-osso-2-fenilbutanoato****)** |
+| 26 | **Metil-alfa-fenilacetoacetato (metil-alfa-fenilacetoacetato, MAPA, <br>metil-3-osso-2-fenilbutanoato)** |
 | 100 | preparati contenenti pseudoefedrina Sono esclusi dalle misure di controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di pseudoefedrina, calcolata come base, che non supera i 50 mg per unità di somministrazione. |
 | 101 | preparati contenenti efedrina Sono esclusi dal controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di efedrina, calcolata come base, che non supera i 15 mg per unità di somministrazione, o non è superiore ai 10 mg/ml nelle forme non divise. |
 | 102 | cloroefedrina Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
