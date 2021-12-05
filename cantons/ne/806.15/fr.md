@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2021-02-22"
-source: "https://www.lexfind.ch/tolv/200565/fr"
+version: "2021-12-06"
+source: "https://www.lexfind.ch/tolv/213421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les émoluments perçus par le service de la
 consommation et des affaires vétérinaires (SCAV)
 
 Etat au
-22 février 2021
+6 décembre 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -104,6 +104,7 @@ Art. 217) Le service de la consommation et des affaires vétérinaires (SCAV)
 perçoit les émoluments suivants:
 1.
 
+Photocopie par page
 Sécurité alimentaire
 
 1.1.
@@ -127,6 +128,7 @@ selon les tarifs pour le contrôle officiel
 
 16)
 
+-.20
 selon arrêté spécial
 
 des denrées alimentaires de
@@ -167,14 +169,13 @@ Fr.
 Teneur selon A du 22 avril 2009 (FO 2009 N° 16), A du 18 décembre 2013 (FO 2013 N° 51)
 avec effet au 1er janvier 2014 et A du 15 février 2017 (FO 2017 N° 7) avec effet rétroactif au
 1er janvier 2017
-17) Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
-dans la FO, soit le 5 mai 2018, A du 29 janvier 2020 (FO 2020 N° 5) avec effet rétroactif au 1 er
-janvier 2020 et A du 22 février 2021 (FO 2021 N° 8) avec effet immédiat
+17) Teneur selon A du 29 janvier 2020 (FO 2020 N° 5) avec effet rétroactif au 1 er janvier 2020, A
+du 22 février 2021 (FO 2021 N° 8) avec effet immédiat et A du 6 décembre 2021 (FO 2021 N°
+49) avec effet immédiat
 
 2
 
 806.15
-
 2.
 
 Santé animale
@@ -292,6 +293,7 @@ zoologique
 d'animaux
 – autorisation de faire de la publicité au moyen
 d'animaux
+– autorisations diverses
 
 Fr.
 
@@ -308,12 +310,13 @@ Fr.
 100.–
 
 Fr.
+Fr.
 
 100.–
+100.– à 300.–
 3
 
 806.15
-– autorisations diverses
 3.4
 
 3.5.
@@ -335,10 +338,6 @@ Animaux trouvés:
 – frais administratifs
 – frais de déplacement
 – émolument téléphonique
-
-100.– à 300.–
-
-Fr.
 
 50.–
 
@@ -427,7 +426,8 @@ Fr.
 
 Fr.
 
-90.-
+90.- Fr.maximum
+250.- par
 
 – plus de 1.000 kg jusqu'à 2.000 kg
 
@@ -455,8 +455,7 @@ client et par
 jour
 
 au
-maximum
-Fr. 250.- par
+
 client et par
 jour
 
@@ -614,7 +613,6 @@ selon temps consacré
 6.1.
 
 6.2.
-
 6.3.
 
 6
@@ -625,11 +623,7 @@ Contrôle ayant donné lieu à contestation
 – frais administratifs
 – frais de déplacement
 (les contrôles de routine sont exemptés)
-Autorisation
-– autorisation d'exploiter une piscine publique
-neuve
-– autorisation d'exploiter une piscine publique
-après transformation
+Abrogé
 Prestations spéciales et autres contrôles qui ne
 sont pas effectués d'office et qui occasionnent un
 surcroît de travail dépassant le cadre des
@@ -658,14 +652,6 @@ Fr.
 
 30.–
 1.- Fr./km
-
-Fr.
-
-500.–
-
-Fr.
-
-300.–
 
 Fr.
 
@@ -719,6 +705,14 @@ pharmacie privée de vétérinaire
 – autorisation de remise de médicaments
 vétérinaires à des apiculteurs
 
+7.4.
+
+Blocs d'ordonnances vétérinaires:
+
+8.
+
+Importation
+
 Fr.
 
 400.– à 600.–
@@ -749,26 +743,17 @@ Fr.
 
 100.– à 300.–
 
-806.15
-7.4.
-
-Blocs d'ordonnances vétérinaires:
-
-8.
-
-Importation
-
-8.1
-
-Importation d'animaux nécessitant des mesures
-de surveillance, mise en quarantaine:
-
-8.2.
-
 Fr.
 
 15.– la pièce
 
+806.15
+8.1
+
+8.2.
+
+Importation d'animaux nécessitant des mesures
+de surveillance, mise en quarantaine:
 a. frais de traitement
 selon le tarif horaire (art. 1)
 b. frais administratifs
@@ -883,14 +868,23 @@ contraire au droit, prestations spéciales et autres
 contrôles qui ne sont pas effectués d’office et qui
 occasionnent un surcroît de travail dépassant le
 cadre des contrôles ordinaires:
+– frais de contrôle et d’établissement de
+décisions:
+selon tarif horaire (art. 1), mais au maximum
+
+Fr.
+
+– frais administratifs
+
+Fr.
+
+1.000.–
+par contrôle
+30.–
 
 7
 
 806.15
-– frais de contrôle et d’établissement de
-décisions:
-selon tarif horaire (art. 1), mais au maximum
-– frais administratifs
 – frais de déplacement (les contrôles de routine
 sont exemptés):
 11.2.
@@ -941,13 +935,10 @@ CO)
 – Organiser des activités sportives à risque
 – Organiser des activités sportives à risque,
 renouvellement
-
-Fr.
-Fr.
-
-1.000.–
-par contrôle
-30.–
+– Vendre des engins pyrotechniques au public
+de manière permanente
+– Vendre des engins pyrotechniques au public
+de manière temporaire
 
 Fr.
 
@@ -1025,11 +1016,15 @@ Fr.
 
 50.–
 
+Fr.
+
+500.–
+
+Fr.
+
+100.–
+
 806.15
-– Vendre des engins pyrotechniques au public
-de manière permanente
-– Vendre des engins pyrotechniques au public
-de manière temporaire
 – Permis d’exploitation (art. 11 LEP) à
 l’exception des structures d’accueil de la petite
 enfance, pour lesquelles il n’est pas perçu
@@ -1041,6 +1036,9 @@ personnes
 – Etablissement d'un duplicata en cas de perte
 de l'autorisation
 – Autres autorisations
+– Utiliser une installation de sonorisation
+– Organiser un loto ou une tombola
+– Exploiter une piscine publique
 11.4
 
 11.5
@@ -1071,27 +1069,18 @@ fonction de l'importance du retard et de l'activité
 soumise à autorisation.
 Retrait d’autorisations
 Examen et validation du concept d'autocontrôle:
-- Remise de boissons
-- Remise de denrées alimentaires préemballées
+– Remise de boissons
+– Remise de denrées alimentaires préemballées
 acquises de tiers
-- Préparation et remise de denrées alimentaires
-- Tatouage, maquillage permanent et perçage
-- Etablissement d’hôtellerie ou de parahôtellerie
+– Préparation et remise de denrées alimentaires
+– Tatouage, maquillage permanent et perçage
+– Etablissement d’hôtellerie ou de parahôtellerie
 d’une capacité inférieure ou égale à 6
 personnes
-- Nouvel examen suite à demandes de
+– Nouvel examen suite à demandes de
 correction:
 selon tarif horaire fixé à l’article premier
-Encaissement de redevances redistribuées à des
-tiers:
-
-Fr.
-
-500.–
-
-Fr.
-
-100.–
+– Exploitation d’une piscine publique
 
 Fr.
 
@@ -1102,10 +1091,12 @@ Fr.
 150.–
 
 Fr.
-Fr.
-
 50.–
+Fr.
 100.–
+Fr.
+100.Fr.
+50.Fr. 500.- à 1’000.-
 
 Fr.
 
@@ -1145,6 +1136,12 @@ Fr.
 
 50.–
 
+Fr.
+
+250.- à 500.-
+
+Encaissement de redevances redistribuées à des
+tiers:
 9
 
 806.15
@@ -1155,13 +1152,13 @@ Fr.
 
 Exceptions
 
-- Par entité taxée et par année, à charge du
+– Par entité taxée et par année, à charge du
 tiers bénéficiaire
 Dérogations
-- Dérogation d'horaire pour expositions
+– Dérogation d'horaire pour expositions
 commerciales, pour une année
 Encaissement des taxes de séjour:
-- Par entité taxée et par année, à charge du
+– Par entité taxée et par année, à charge du
 tiers bénéficiaire
 
 Fr.
