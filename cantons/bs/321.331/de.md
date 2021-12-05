@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5373/show_as_json"
+version: "2021-12-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5376/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 22. November 2021 (Stand 1. Dezember 2021)
+Vom 22. November 2021 (Stand 6. Dezember 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -36,13 +36,13 @@ beschliesst:
 <sup>2</sup> Keine Maskenpflicht gilt:
 
 - a) für Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
-- b) für Personen, die nachweisen, dass sie über ein gültiges Covid-19-Zertifikat für Geimpfte oder Genesene verfügen;
+- b) \* …
 - c) für Personen, die nachweisen, dass sie aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind;
 - d) in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, wenn
   -  der Mindestabstand gegenüber den Schülerinnen und Schülern oder anderen Erwachsenen eingehalten wird oder
   -  der Schutz durch andere Schutzmassnahmen gewährleistet wird.
 
-<sup>3</sup> Der Nachweis nach Abs. 2 lit. b und c wird gegenüber der Schulleitung oder einer von dieser bezeichneten Stelle erbracht.
+<sup>3</sup> Der Nachweis nach Abs. 2 lit. c wird gegenüber der Schulleitung oder einer von dieser bezeichneten Stelle erbracht. \*
 
 ###### § 2a \* Veranstaltungen sowie Fach- und Publikumsmessen
 
@@ -112,12 +112,16 @@ KB 24.11.2021
 | 30.11.2021 | 01.12.2021 | § 2b | eingefügt | KB 01.12.2021 |
 | 30.11.2021 | 01.12.2021 | § 2c | eingefügt | KB 01.12.2021 |
 | 30.11.2021 | 01.12.2021 | § 2d | eingefügt | KB 01.12.2021 |
+| 02.12.2021 | 06.12.2021 | § 2 Abs. 2, lit. b) | aufgehoben | KB 04.12.2021 |
+| 02.12.2021 | 06.12.2021 | § 2 Abs. 3 | geändert | KB 04.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2021 | 24.11.2021 | Erstfassung | KB 24.11.2021 |
+| § 2 Abs. 2, lit. b) | 02.12.2021 | 06.12.2021 | aufgehoben | KB 04.12.2021 |
+| § 2 Abs. 3 | 02.12.2021 | 06.12.2021 | geändert | KB 04.12.2021 |
 | § 2a | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
 | § 2b | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
 | § 2c | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
