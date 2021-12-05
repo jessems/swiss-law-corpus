@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2021-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211130/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211130-fr-xml-1.xml"
+version: "2021-12-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211206/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211206-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 23 juin 2021 (Etat le 30 novembre 2021)
+du 23 juin 2021 (Etat le 6 décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -51,11 +51,20 @@ Sont considérées comme personnes disposant d’un certificat au sens de la pr�
 
 <sup>3</sup> ...[^5]
 
+###### Art. 3a[^6] Personnes disposant d’un certificat de vaccination ou de guérison
+
+Sont considérées comme personnes disposant d’un certificat de vaccination ou de guérison au sens de la présente ordonnance les personnes qui disposent de l’un des certificats suivants:
+
+- a. un certificat de vaccination COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^7];
+- b. un certificat de guérison COVID-19 au sens de l’art. 1, let. a, ch. 2, de l’ordonnance COVID-19 certificats;
+- c. ...[^8]
+- d. un certificat étranger de vaccination ou de guérison reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats.
+
 # Section 2 Mesures visant des personnes
 
 ###### Art. 4 Principe
 
-Chaque personne respecte les recommandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et de conduite pendant l’épidémie de <br>COVID-19[^6].
+Chaque personne respecte les recommandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et de conduite pendant l’épidémie de <br>COVID-19[^9].
 
 ###### Art. 5 Voyageurs dans les transports publics
 
@@ -64,14 +73,14 @@ Chaque personne respecte les recommandations de l’Office fédéral de la sant�
 Les voyageurs dans les véhicules de transports publics comme les trains, les trams, les bus, les bateaux, les aéronefs et les remontées mécaniques doivent porter un masque facial dans les espaces fermés des véhicules. Sont exemptés:
 
 - a. les enfants de moins de 12 ans;
-- b. les personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales; pour justifier de raisons médicales, la personne exemptée de l’obligation de porter un masque doit présenter une attestation délivrée par un spécialiste habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^7] ou de la loi du 18 mars 2011 sur les professions de la psychologie[^8].
+- b. les personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales; pour justifier de raisons médicales, la personne exemptée de l’obligation de porter un masque doit présenter une attestation délivrée par un spécialiste habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^10] ou de la loi du 18 mars 2011 sur les professions de la psychologie[^11].
 
 <sup>2</sup>
 
 Sont réputés véhicules de transports publics:
 
-- a. les véhicules des entreprises titulaires d’une concession au sens de l’art. 6 ou d’une autorisation au sens de l’art. 7 ou 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^9];
-- b. les aéronefs d’entreprises titulaires d’une autorisation d’exploitation conformément à l’art. 27 ou 29 de la loi fédérale du 21 décembre 1948 sur l’aviation[^10], utilisés pour le trafic de lignes ou charter.
+- a. les véhicules des entreprises titulaires d’une concession au sens de l’art. 6 ou d’une autorisation au sens de l’art. 7 ou 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^12];
+- b. les aéronefs d’entreprises titulaires d’une autorisation d’exploitation conformément à l’art. 27 ou 29 de la loi fédérale du 21 décembre 1948 sur l’aviation[^13], utilisés pour le trafic de lignes ou charter.
 
 ###### Art. 6 Personnes dans les espaces accessibles au public des installations et des établissements
 
@@ -86,10 +95,12 @@ Les personnes suivantes sont exemptées de l’obligation prévue à l’al. 1:
 - c. les personnes dans les structures d’accueil extrafamilial ou les établissements de formation, dans la mesure où le port d’un masque facial complique considérablement la prise en charge ou l’enseignement;
 - d. les personnes faisant l’objet d’une prestation médicale ou cosmétique au visage;
 - e. les personnes qui se produisent devant un public, notamment les orateurs;
-- f.[^11] les personnes qui, sur la base d’une prescription de la présente ordonnance, sont exemptées de l’obligation de porter un masque facial dans les domaines du sport et de la culture;
-- g.[^12] les personnes dans les installations et les établissements accessibles au public ou les manifestations auxquels l’accès est limité aux personnes disposant d’un certificat.
+- f.[^14] les personnes qui, sur la base d’une prescription de la présente ordonnance, sont exemptées de l’obligation de porter un masque facial dans les domaines du sport et de la culture;
+- g.[^15] les personnes dans les établissements de restauration, les bars et les boîtes de nuit lorsqu’elles sont attablées;
+- h.[^16] les personnes dans la zone réservée au public des manifestations lorsqu’elles consomment assisent à leur place;
+- i.[^17] les personnes dans les installations et les établissements accessibles au public ou les manifestations auxquels l’accès est limité aux personnes disposant d’un certificat de vaccination ou de guérison.
 
-<sup>3</sup> et <sup>4</sup> ...[^13]
+<sup>3</sup> et <sup>4</sup> ...[^18]
 
 <sup>5</sup>
 
@@ -127,7 +138,7 @@ Sont exemptées de la quarantaine-contact pour se rendre au travail et exercer l
 
 - a. le plan permet au personnel de se faire tester facilement et prévoit de l’informer régulièrement des avantages que le test procure;
 - b. le personnel peut se faire tester au minimum une fois par semaine;
-- c. les conditions pour la prise en charge des tests par la Confédération au sens de l’annexe 6, ch. 3.1 et 3.2, de l’ordonnance 3 COVID-19 du 19 juin 2020[^14] sont remplies.
+- c. les conditions pour la prise en charge des tests par la Confédération au sens de l’annexe 6, ch. 3.1 et 3.2, de l’ordonnance 3 COVID-19 du 19 juin 2020[^19] sont remplies.
 
 <sup>5</sup> Les personnes visées à l’al. 4 doivent respecter la quarantaine-contact en dehors de leur activité professionnelle et du trajet pour se rendre au travail.
 
@@ -184,16 +195,20 @@ L’autorité cantonale compétente lève l’isolement au plus tôt après 10 j
 
 <sup>2</sup>
 
-Lorsque, pour les personnes de 16 ans et plus, l’accès n’est pas limité aux seules personnes disposant d’un certificat, le plan de protection est soumis aux règles suivantes:
+Le plan de protection doit prévoir:
 
-- a. il doit prévoir, pour l’installation, l’établissement ou la manifestation, des mesures en matière d’hygiène et de distance;
-- b. il doit prévoir des mesures garantissant le respect de l’obligation de porter un masque facial conformément à l’art. 6;
-- c.
-  il doit prévoir la collecte des coordonnées des personnes présentes au sens de l’art. 11 si, dans les espaces clos:
-  - 1. le port du masque facial et le respect de la distance requise ne sont pas obligatoires en vertu des prescriptions de la présente ordonnance, et que
-  - 2. aucune mesure de protection efficace, comme l’installation de séparations adéquates, n’est mise en œuvre.
+- a. des mesures d’hygiène et d’aération;
+- b. des mesures concernant le respect de l’obligation de porter un masque facial conformément à l’art. 6;
+- c. la collecte des coordonnées des personnes présentes au sens de l’art. 11, là où la présente ordonnance le prescrit;
+- d. des mesures concernant les personnes qui ne sont pas tenues de porter un masque facial en vertu de l’art. 6, al. 2;
+- e. des mesures concernant le respect de la distance sauf si, pour les personnes de 16 ans et plus, l’accès est limité aux seules personnes disposant d’un certificat.[^20]
 
-<sup>3</sup> Lorsque, pour les personnes de 16 ans et plus, l’accès est limité aux seules personnes disposant d’un certificat, le plan de protection doit prévoir des mesures concernant l’hygiène et l’application des restrictions d’accès.
+<sup>3</sup>
+
+Lorsque, pour les personnes de 16 ans et plus, l’accès est limité aux seules personnes disposant d’un certificat, le plan de protection doit prévoir en outre:
+
+- a. des mesures visant à mettre en œuvre la limitation de l’accès;
+- b.[^21] … .[^22]
 
 <sup>4</sup> Les prescriptions visées aux al. 2 et 3 sont détaillées à l’annexe 1.
 
@@ -213,59 +228,54 @@ Lorsque, pour les personnes de 16 ans et plus, l’accès n’est pas limité au
 
 Les établissements de restauration, les bars et les boîtes de nuit dans lesquels la consommation a lieu sur place sont soumis aux règles suivantes:
 
-- a. pour les personnes de 16 ans et plus, les établissements doivent limiter l’accès à l’intérieur à celles disposant d’un certificat;
-- b. pour les personnes de 16 ans et plus, les établissements peuvent limiter l’accès à l’extérieur à celles disposant d’un certificat; l’art. 15, al. 1<sup>bis</sup>, est réservé. Si un établissement ne prévoit pas de limiter l’accès à l’extérieur, la distance requise entre les groupes doit être respectée ou des séparations efficaces doivent être installées.[^15]
+- a. pour les personnes de 16 ans et plus, les exploitants doivent limiter l’accès à l’intérieur à celles disposant d’un certificat; les exploitants doivent veiller à garantir une aération efficace des locaux; les clients ont l’obligation de s’asseoir, sauf si l’accès est limité aux personnes de 16 ans et plus disposant d’un certificat de vaccination ou de guérison;
+- b. pour les personnes de 16 ans et plus, les exploitants peuvent limiter l’accès à l’extérieur à celles disposant d’un certificat; si un exploitant ne prévoit pas de limiter l’accès à l’extérieur, la distance requise entre les groupes doit être respectée ou des séparations efficaces doivent être installées;
+- c. pour les manifestations à l’extérieur dont l’accès, pour les personnes de plus de 16 ans, est limité à celles disposant d’un certificat, cette limitation s’applique également aux espaces extérieurs des établissements de restauration, des bars et des clubs rattachés à la manifestation.[^23]
 
-<sup>2</sup> ...[^16]
+<sup>2</sup> ...[^24]
 
-<sup>3</sup> Les restaurants d’entreprise, les établissements de restauration dans les zones de transit des aéroports et dans les installations sociales, notamment les centres d’accueil, peuvent, pour les personnes de 16 ans et plus, déroger à l’obligation de restreindre l’accès à celles disposant d’un certificat. Dans ce cas, ils doivent prévoir des mesures de protection adéquates, notamment faire respecter la distance requise entre les clients ou les groupes et l’obligation de s’asseoir pour consommer.[^17]
+<sup>3</sup> Les restaurants d’entreprise, les établissements de restauration dans les zones de transit des aéroports et dans les installations sociales, notamment les centres d’accueil, peuvent, pour les personnes de 16 ans et plus, déroger à l’obligation de restreindre l’accès à celles disposant d’un certificat. Dans ce cas, ils doivent prévoir des mesures de protection adéquates, notamment faire respecter la distance requise entre les clients ou les groupes et l’obligation de s’asseoir pour consommer.[^25]
 
-<sup>4</sup> Les discothèques et les salles de danse sont soumises à l’art. 13.
+<sup>4</sup> …[^26]
 
-###### Art. 13[^18] Dispositions particulières pour les discothèques et les salles de danse et pour les installations et les établissements des domaines de la culture, du divertissement, des loisirs et du sport
+###### Art. 13[^27] Dispositions particulières pour les discothèques et les salles de danse et pour les installations et les établissements des domaines de la culture, du divertissement, des loisirs et du sport
 
 <sup>1</sup> Les discothèques et les salles de danse doivent limiter l’accès, pour les personnes de 16 ans et plus, à celles disposant d’un certificat et collecter les coordonnées des clients.
 
-<sup>2</sup> Pour les personnes de 16 ans et plus, les installations et les établissements accessibles au public des domaines de la culture, du divertissement, des loisirs et du sport dans lesquels les espaces extérieurs ne sont pas les seuls à être ouverts aux visiteurs doivent limiter l’accès à celles disposant d’un certificat. L’art. 20 est réservé.
+<sup>2</sup> Pour les personnes de 16 ans et plus, les installations et les établissements accessibles au public des domaines de la culture, du divertissement, des loisirs et du sport dans lesquels les espaces extérieurs ne sont pas les seuls à être ouverts aux visiteurs doivent limiter l’accès à celles disposant d’un certificat.[^28]
 
-###### Art. 14[^19] Manifestations à l’extérieur dont l’accès n’est pas limité aux personnes disposant d’un certificat
+<sup>3</sup> Les discothèques et les salles de danse, mais aussi les installations et les établissements visés à l’al. 2 peuvent limiter l’accès aux personnes de 16 ans et plus disposant d’un certificat de vaccination ou de guérison.[^29]
 
-<sup>1</sup>
+###### Art. 14[^30] Manifestations à l’extérieur
 
-Pour les manifestations à l’extérieur, il peut être dérogé à l’obligation de limiter l’accès, pour les personnes de 16 ans et plus, à celles disposant d’un certificat si les conditions suivantes sont remplies:
+<sup>1</sup> L’accès aux manifestations à l’extérieur doit être limité, pour les personnes de 16 ans et plus, à celles disposant d’un certificat. Les organisateurs peuvent limiter l’accès aux personnes de 16 ans et plus disposant d’un certificat de vaccination ou de guérison.
 
-- a.
-  le nombre maximal de personnes autorisées, qu’il s’agisse de visiteurs ou de participants, s’élève à 1000, auquel cas les règles suivantes s’appliquent:
-  - 1. si les visiteurs ont l’obligation de s’asseoir, leur nombre peut être de 1000 au maximum;
-  - 2. si les visiteurs disposent de places debout ou s’ils peuvent se déplacer librement, leur nombre peut être de 500 au maximum.
-- b. l’installation est remplie aux deux tiers de sa capacité au maximum;
-- c. les visiteurs ne dansent pas.
+<sup>2</sup>
 
-<sup>2</sup> Pour les manifestations organisées dans le cercle familial ou amical (manifestations privées) de 50 personnes au plus qui ont lieu à l’extérieur mais non dans des installations ou des établissements accessibles au public, seul l’art. 4 s’applique; l’obligation d’élaborer et de mettre en œuvre un plan de protection ne s’applique pas.
+Il est possible de déroger à une obligation de limiter l’accès si les conditions suivantes sont remplies:
 
-###### Art. 14a[^20] Manifestations qui se déroulent à l’intérieur et dont l’accès n’est pas limité aux personnes disposant d’un certificat
+- a. le nombre maximal de personnes autorisées, qu’il s’agisse de visiteurs ou de participants, s’élève à 300;
+- b. les visiteurs ne dansent pas.
 
-<sup>1</sup>
+<sup>3</sup> Pour les manifestations organisées dans le cercle familial ou amical (manifestations privées) de 50 personnes au plus qui ont lieu à l’extérieur mais non dans des installations ou des établissements accessibles au public, il est possible de déroger à une obligation de limiter l’accès et à l’obligation d’élaborer et de mettre en œuvre un plan de protection; seul l’art. 4 s’applique.
 
-Pour les manifestations qui se déroulent à l’intérieur, il est possible de déroger à l’obligation de limiter l’accès, pour les personnes de 16 ans et plus, à celles disposant d’un certificat, si les conditions suivantes sont remplies:
+###### Art. 14a[^31]
 
-- a. le nombre maximal de personnes autorisées, qu’il s’agisse de visiteurs ou de participants, s’élève à 30;
-- b. il s’agit d’une manifestation d’une association ou d’un autre groupe fixe dont les membres sont connus de l’organisateur;
-- c. l’installation est remplie aux deux tiers de sa capacité au maximum;
-- d. l’obligation de porter un masque facial visée à l’art. 6 est respectée; au surplus, la distance requise est autant que possible respectée;
-- e. aucune nourriture ni boisson ne sont consommées.
+###### Art. 15[^32] Manifestations à l’intérieur
 
-<sup>2</sup> Pour les manifestations religieuses, les funérailles, les manifestations organisées dans le cadre des activités usuelles et des prestations des autorités, les manifestations servant à la formation de l’opinion politique ainsi que les rencontres de groupes d’entraide établis dans le domaine de la lutte contre les addictions et de la santé psychique, les règles visées à l’al. 1, let. c à e s’appliquent; par ailleurs, les coordonnées des personnes présentes doivent être collectées. Le nombre maximal de personnes autorisées, qu’il s’agisse de visiteurs ou de participants, s’élève à 50.
+<sup>1</sup> L’accès aux manifestations à l’intérieur doit être limité, pour les personnes de 16 ans et plus, à celles disposant d’un certificat. Les organisateurs peuvent limiter l’accès aux personnes de 16 ans et plus disposant d’un certificat de vaccination ou de guérison*.*
 
-<sup>3</sup> Pour les manifestations privées limitées à 30 personnes qui se déroulent à l’intérieur d’installations ou d’établissements non accessibles au public, seul l’art. 4 s’applique; l’obligation d’élaborer et de mettre en œuvre un plan de protection ne s’applique pas.
+<sup>2</sup>
 
-###### Art. 15 Manifestations dont l’accès est limité aux personnes disposant d’un certificat
+Pour les manifestations religieuses, les funérailles, les manifestations organisées dans le cadre des activités usuelles et des prestations des autorités, les manifestations servant à la formation de l’opinion politique ainsi que les rencontres de groupes d’entraide établis dans le domaine de la lutte contre les addictions et de la santé psychique qui se déroulent à l’intérieur, il est possible de déroger à une obligation de limiter l’accès si les conditions suivantes sont remplies:
 
-<sup>1</sup> Sous réserve de l’al. 2, les manifestations dont l’accès est limité, pour les personnes de 16 ans et plus, aux seules personnes disposant d’un certificat ne sont soumises à aucune restriction prévue par la présente ordonnance, hormis l’obligation d’élaborer et de mettre en œuvre un plan de protection au sens de l’art. 10, al. 3.
+- a. le nombre maximal de personnes présentes, qu’il s’agisse de visiteurs ou de participants, s’élève à 50;
+- b. l’obligation de porter un masque facial visée à l’art. 6 est respectée; au surplus, la distance requise est respectée autant que possible;
+- c. il est interdit de consommer de la nourriture ou des boissons;
+- d. l’organisateur élabore et met en œuvre un plan de protection au sens de l’art. 10;
+- e. l’organisateur collecte les coordonnées des personnes présentes.
 
-<sup>1bis</sup> Pour les manifestations à l’extérieur dont l’accès, pour les personnes de 16 ans et plus, est limité à celles disposant d’un certificat, cette limitation d’accès s’applique également aux espaces extérieurs des établissements de restauration, des bars et des boîtes de nuit rattachés à la manifestation.[^21]
-
-<sup>2</sup> Les manifestations de plus de 1000 personnes sont soumises aux art. 16 et 17.
+<sup>3</sup> Pour les manifestations privées limitées à 30 personnes qui se déroulent à l’intérieur d’installations ou d’établissements non accessibles au public, il est possible de déroger à une obligation de limiter l’accès et à l’élaboration d’un plan de protection; seul l’art. 4 s’applique. Il est toutefois recommandé de limiter l’accès aux personnes disposant d’un certificat, lorsque plus de 10 personnes sont présentes.
 
 ###### Art. 16 Dispositions particulières pour les grandes manifestations: autorisation
 
@@ -280,7 +290,7 @@ L’autorisation est délivrée si:
   on peut considérer qu’à la date de la manifestation, le canton disposera des capacités nécessaires dans les domaines suivants:
   - 1. pour identifier et informer les personnes présumées infectées, conformément à l’art. 33 LEp,
   - 2. pour pouvoir soigner sans réserve aussi bien des patients atteints du COVID-19 que d’autres patients; ce qui implique notamment que des interventions médicales non urgentes puissent aussi être effectuées;
-- c. l’organisateur présente un plan de protection au sens de l’art. 10, al. 3.
+- c.[^33] l’organisateur présente un plan de protection au sens de l’art. 10.
 
 <sup>3</sup> Si une grande manifestation se déroule dans deux cantons ou plus, l’autorisation de chaque canton concerné est requise. Les cantons se concertent pour coordonner la procédure.
 
@@ -295,11 +305,11 @@ Le canton révoque une autorisation ou émet des restrictions supplémentaires:
 
 ###### Art. 17 Dispositions particulières pour les grandes manifestations: mesures de protection
 
-<sup>1</sup> Pour les personnes de 16 ans et plus, l’accès aux grandes manifestations n’est autorisé que sur présentation d’un certificat,
+<sup>1</sup> Pour les personnes de 16 ans et plus, l’accès aux grandes manifestations n’est autorisé que sur présentation d’un certificat. Les organisateurs peuvent limiter l’accès aux personnes de 16 ans et plus disposant d’un certificat de vaccination ou de guérison.[^34]
 
 <sup>2</sup> Pour les manifestations sportives en plein air qui se déroulent sur de longs parcours ou sur des parcours en terrain ouvert, les cantons peuvent prévoir des exceptions à la limitation fixée à l’al. 1, lorsqu’en raison des particularités du lieu de la manifestation, il n’est pas possible d’en contrôler ni d’en bloquer l’accès.
 
-###### Art. 18[^22] Dispositions particulières pour les foires spécialisées et les foires tout public
+###### Art. 18[^35] Dispositions particulières pour les foires spécialisées et les foires tout public
 
 Pour les foires spécialisées et les foires tout public, les dispositions suivantes s’appliquent:
 
@@ -315,36 +325,30 @@ Le nombre de personnes n’est pas limité pour les manifestations suivantes:
 
 - a. les assemblées législatives aux niveaux fédéral, cantonal et communal;
 - b. les assemblées de corporation de droit public ne pouvant être reportées;
-- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^23].
+- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^36].
 
 <sup>2</sup> Les art. 10 et 11 ne s’appliquent ni aux manifestations politiques ou de la société civile ni aux récoltes de signatures.
 
 <sup>3</sup> Les art. 14 à 17 ne s’appliquent pas aux manifestations visées aux al. 1 et 2.
 
-###### Art. 19a[^24] Dispositions spéciales pour les établissements de formation dans le domaine des hautes écoles
+###### Art. 19a[^37] Dispositions spéciales pour les établissements de formation dans le domaine des hautes écoles
 
-<sup>1</sup> Si le canton ou une institution du domaine des hautes écoles restreint l’accès aux activités d’enseignement et de recherche du bachelor, du master et du doctorat aux personnes disposant d’un certificat, aucune restriction prévue par la présente ordonnance ne s’applique, hormis l’obligation d’élaborer et de mettre en œuvre un plan de protection conformément à l’art. 10, al. 3.
-
-<sup>2</sup>
-
-Si l’accès aux activités d’enseignement et de recherche au sens de l’al. 1 n’est pas limité, les dispositions suivantes s’appliquent:
-
-- a. les locaux peuvent être remplis aux deux tiers de leur capacité au maximum;
-- b. l’obligation de porter un masque facial est régie par l’art. 6; de plus, la distance requise doit autant que possible être respectée.
+Si le canton ou une institution du domaine des hautes écoles restreint l’accès aux activités d’enseignement et de recherche du bachelor, du master et du doctorat aux personnes disposant d’un certificat, cela n’exempte pas de l’obligation de prévoir des mesures de protection appropriées, notamment une obligation de porter un masque au sens de l’art. 6.
 
 ###### Art. 20 Dispositions particulières pour les personnes qui pratiquent des activités sportives ou culturelles
 
 Pour les personnes qui pratiquent des activités sportives ou culturelles, les dispositions suivantes s’appliquent:
 
 - a. l’obligation de porter un masque facial ne s’applique pas ni celle de respecter la distance requise;
-- b.[^25] si les activités se déroulent dans le cadre d’une manifestation, les restrictions d’accès, du nombre de personnes et de capacités sont régies par les art. 14 à 15;
+- b.[^38] si les activités se déroulent dans le cadre d’une manifestation, la limitation du nombre de personnes et les restrictions d’accès sont régies par les art. 14 et 15;
 - c. il ne faut élaborer et mettre en œuvre un plan de protection que si les activités se déroulent en groupes de plus de cinq personnes; l’art. 25 s’applique pour les personnes qui exercent ces activités dans le cadre d’un rapport de travail;
-- d.[^26]
-  si les activités se déroulent à l’intérieur, il est en outre obligatoire:
-  - 1. pour les personnes de 16 ans et plus, de limiter l’accès aux seules personnes disposant d’un certificat; sont exemptées les activités ayant lieu dans des locaux séparés dans le cadre d’une association ou d’un autre groupe fixe de 30 personnes au plus qui sont connues de l’organisateur et qui pratiquent régulièrement ensemble des entraînements et des répétitions,
-  - 2. de prévoir une aération efficace.
+- d.[^39]
+  si les activités se déroulent à l’intérieur, les dispositions suivantes s’appliquent en outre:
+  - 1. l’accès doit être limité, pour les personnes de 16 ans et plus, à celles disposant d’un certificat,
+  - 2. il doit y avoir une aération efficace,
+  - 3. si l’activité se pratique sans port du masque, l’exploitant de l’installation ou l’organisateur de l’activité doit collecter les coordonnées.
 
-###### Art. 21[^27] Dispositions particulières pour l’animation socioculturelle de l’enfance et de la jeunesse
+###### Art. 21[^40] Dispositions particulières pour l’animation socioculturelle de l’enfance et de la jeunesse
 
 Pour les activités des organisations et des institutions de l’animation socioculturelle enfance et jeunesse destinées à des enfants et à des adolescents de moins de 16 ans, seule s’applique l’obligation d’élaborer et de mettre en œuvre un plan de protection au sens de l’art. 10. Le plan de protection mentionne les activités autorisées.
 
@@ -386,17 +390,24 @@ Les exploitants et les organisateurs doivent:
 
 <sup>1</sup> L’employeur garantit que les employés puissent respecter les recommandations de l’OFSP en matière d’hygiène et de distance. À cette fin, les mesures correspondantes doivent être prévues et mises en œuvre.
 
+<sup>1bis</sup>
+
+Dans les espaces intérieurs, y compris les véhicules, où se tiennent plus d’une personne, chaque personne est tenue de porter un masque facial. Cette obligation ne s’applique pas:
+
+- a. aux activités pour lesquelles il est impossible de porter un masque pour des raisons de sécurité ou à cause de la nature de l’activité;
+- b. aux personnes qui ne sont pas tenues de porter un masque facial en vertu de l’art. 6, al. 2.[^41]
+
 <sup>2</sup> L’employeur prend d’autres mesures en vertu du principe STOP (substitution, technique, organisation, personnel), notamment la possibilité de travailler à domicile, la mise en place de séparations physiques, la séparation des équipes, l’aération régulière ou le port d’un masque facial.
 
-<sup>2bis</sup> Il est habilité à vérifier que son personnel dispose d’un certificat au sens de l’art. 3 si cela permet de définir des mesures de protection appropriées ou de mettre en œuvre le plan de dépistage prévu à l’art. 7, al. 4. Le résultat de la vérification ne peut pas être utilisé à d’autres fins.[^28]
+<sup>2bis</sup> Il est habilité à vérifier que son personnel dispose d’un certificat au sens de l’art. 3 si cela permet de définir des mesures de protection appropriées ou de mettre en œuvre le plan de dépistage prévu à l’art. 7, al. 4. Le résultat de la vérification ne peut pas être utilisé à d’autres fins.[^42]
 
-<sup>2ter</sup> Si l’employeur prévoit de vérifier que son personnel dispose d’un certificat conformément à l’al. 2<sup>bis</sup>, il doit le préciser par écrit, ainsi que les mesures qui en découlent. Les employés ou leurs représentants doivent être consultés au préalable.[^29]
+<sup>2ter</sup> Si l’employeur prévoit de vérifier que son personnel dispose d’un certificat conformément à l’al. 2<sup>bis</sup>, il doit le préciser par écrit, ainsi que les mesures qui en découlent. Les employés ou leurs représentants doivent être consultés au préalable.[^43]
 
-<sup>3</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^30] s’applique en sus à la protection des employés vulnérables.
+<sup>3</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^44] s’applique en sus à la protection des employés vulnérables.
 
 ###### Art. 26 Exécution, contrôles et obligations de collaborer
 
-<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^31], l’exécution de l’art. 25 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^32].
+<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^45], l’exécution de l’art. 25 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^46].
 
 <sup>2</sup> Les autorités d’exécution compétentes peuvent en tout temps effectuer des contrôles sans préavis dans les établissements et dans des lieux.
 
@@ -423,14 +434,14 @@ Les cantons ont l’obligation de communiquer régulièrement au Service sanitai
 
 Est puni de l’amende quiconque:
 
-- a.[^33] en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence les obligations qui lui incombent en vertu des art. 10, al. 1 à 3, 12, 13, 14, al. 1, 14*a*, al. 1 et 2, 15, al. 1 et 1<sup>bis</sup>, 17, al. 1, 18, let. a et b, et 20;
+- a.[^47] en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence les obligations qui lui incombent en vertu des art. 10, al. 1 à 3, 12, 13, 14, al. 1 et 2, 15, al. 1 et 2, 17, al. 1, 18, let. a et b, et 20;
 - b. en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence l’art. 11, al. 3, en traitant les coordonnées collectées en vertu de l’art. 11 à d’autres fins ou en les conservant pendant plus de 14 jours suivant la manifestation ou la visite de l’installation ou de l’établissement;
-- c.[^34] organise intentionnellement une manifestation rassemblant plus de personnes que le nombre autorisé en vertu des art. 14, al. 1, let. a, et 2, et 14*a*, al. 1, let. a, 2 et 3;
-- d.[^35] organise intentionnellement une grande manifestation au sens de l’art. 16, al. 1, ou une foire spécialisée ou tout public au sens de l’art. 18, let. c, sans disposer de l’autorisation requise ou en dérogeant au plan de protection approuvé;
-- e.[^36] enfreint intentionnellement ou par négligence les art. 5, al. 1, 6, al. 1, ou 14*a*, al. 1, let. d, en ne portant pas de masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public d’installations ou d’établissements, ou lors de manifestations, à moins qu’une exemption ne soit applicable en vertu de l’art. 5, al. 1, ou 6, al. 2;
-- f.[^37] ...
-- g.[^38] en tant que visiteur d’une manifestation à l’extérieur sans restriction d’accès enfreint intentionnellement l’obligation de s’asseoir prévue à l’art. 14, al. 1, let. a, ch. 1;
-- h.[^39] ayant plus de 16 ans et ne disposant pas d’un certificat valide au sens de l’art. 3, accède intentionnellement à une installation, à un établissement ou à une manifestation pour lesquels un tel certificat est exigé.
+- c.[^48] organise intentionnellement une manifestation rassemblant plus de personnes que le nombre autorisé en vertu des art. 14, al. 2 et 3, et 15, al. 2 et 3, let. a;
+- d.[^49] organise intentionnellement une grande manifestation au sens de l’art. 16, al. 1, ou une foire spécialisée ou tout public au sens de l’art. 18, let. c, sans disposer de l’autorisation requise ou en dérogeant au plan de protection approuvé;
+- e.[^50] enfreint intentionnellement ou par négligence l’art. 5, al. 1, 6, al. 1, ou 15, al. 2, let. b, en ne portant pas de masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public d’installations ou d’établissements, ou lors de manifestations, à moins qu’une exemption ne soit applicable en vertu de l’art. 5, al. 1, ou 6, al. 2;
+- f.[^51] ...
+- g.[^52] en tant que client d’un établissement de restauration enfreint intentionnellement l’obligation de rester assis applicable en vertu de l’art. 12, al. 1, let. a;
+- h.[^53] pénètre intentionnellement, en étant âgé de 16 ans et plus, dans une installation, un établissement ou une manifestation qui exige la présentation d’un certificat, sans certificat valable au sens de l’art. 3, sauf s’il s’agit d’une manifestation privée au sens de l’art. 15, al. 3, let. a.
 
 # Section 8 Actualisation des annexes
 
@@ -444,7 +455,7 @@ Est puni de l’amende quiconque:
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance COVID-19 du 19 juin 2020 situation particulière[^40] est abrogée.
+L’ordonnance COVID-19 du 19 juin 2020 situation particulière[^54] est abrogée.
 
 ###### Art. 31 Modification d’autres actes
 
@@ -452,11 +463,13 @@ La modification d’autres actes est réglée dans l’annexe 3.
 
 ###### Art. 32 Disposition transitoire
 
-Les autorisations octroyées pour des projets pilotes en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^41] ont effet jusqu’au 30 juin 2021.
+Les autorisations octroyées pour des projets pilotes en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^55] ont effet jusqu’au 30 juin 2021.
 
-###### Art. 32a[^42] Disposition transitoire relative à la modification du 3 novembre 2021
+###### Art. 32a[^56] Disposition transitoire relative à la modification du 3 décembre 2021
 
-Jusqu’au 31 décembre 2021, les attestations certifiant que, pour des raisons médicales, une personne ne peut ni se faire vacciner ni se faire tester sont assimilées à un certificat au sens de l’art. 3, al. 1. Pour justifier de raisons médicales, la personne doit présenter une attestation délivrée par un médecin habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^43].
+<sup>1</sup> Jusqu’au 24 janvier 2022, les attestations certifiant que, pour des raisons médicales, une personne ne peut ni se faire vacciner ni se faire tester sont assimilées à un certificat au sens des art. 3, al. 1, et 3*a*. Pour justifier de raisons médicales, la personne doit présenter une attestation délivrée par un médecin habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^57].
+
+<sup>2</sup> Concernant les manifestations, les installations et les établissements qui limitent l’accès aux personnes de 16 ans et plus disposant d’un certificat de vaccination ou de guérison, il est possible, jusqu’au 12 décembre 2021, de vérifier par un autre moyen qu’il s’agit d’un certificat au sens de l’art. 3*a*, let. c, en dérogation à l’annexe 1, ch. 2, let. a.
 
 ###### Art. 33 Entrée en vigueur et durée de validité
 
@@ -491,32 +504,33 @@ Annexe 1
 ### 1.3 Distance
 
 - 1.3.1 La distance à respecter entre deux personnes est de 1,5 mètre au minimum (distance requise).
-- 1.3.2 Là où des places assises sont attribuées, en dérogation au ch. 1.3.1, les places doivent être disposées ou occupées de sorte que, dans les limites de capacité des places existantes, il y ait dans la mesure du possible soit une place vide soit une distance équivalente entre les sièges occupés.
-- 1.3.3 Dans les établissements de restauration, les bars et les boîtes de nuit, les groupes doivent être placés aux tables de façon à ce que la distance requise entre chacun d’entre eux soit respectée.
+- 1.3.2 Là où des places assises sont attribuées, en dérogation au ch. 1.3.1, les places doivent être disposées ou occupées de sorte qu’il y ait dans la mesure du possible soit une place vide soit une distance équivalente entre les sièges occupés.
+- 1.3.3 …
 - 1.3.4 Les flux de personnes doivent être gérés de manière à pouvoir maintenir la distance requise entre toutes les personnes.
 - 1.3.5 Les règles de distance ne s’appliquent pas aux groupes de personnes pour lesquels elles ne sont pas appropriées, notamment les enfants en âge scolaire, les familles ou les personnes faisant ménage commun.
 
 ### 1.4 Collecte des coordonnées
 
-- 1.4.1 Les coordonnées des personnes présentes doivent être collectées si la distance requise cesse d’être maintenue durant plus de 15 minutes sans mesures de protection.
+- 1.4.1 …
 - 1.4.2
-  L’exploitant ou l’organisateur est tenu d’informer les personnes présentes des points suivants:
+  Lorsque les coordonnées sont collectées, l’exploitant ou l’organisateur est tenu d’informer les personnes présentes des points suivants:
   - a. la probabilité que la distance requise puisse ne pas être maintenue et le risque d’infection accru qui en découle;
   - b. la possibilité que le service cantonal compétent prenne contact avec elles et sa compétence d’ordonner une quarantaine en cas de contacts avec des personnes atteintes du COVID-19.
 - 1.4.3 Les coordonnées peuvent être collectées notamment à l’aide de systèmes de gestion des réservations ou des membres ou au moyen de formulaires de contact.
 - 1.4.4
   Les données suivantes doivent être collectées:
-  - a. nom, prénom, domicile et numéro de téléphone;
-  - b. dans les établissements, notamment les établissements de restauration et les cinémas, et lors des manifestations proposant des places assises, le numéro du siège ou de la table.
+  - a. nom et prénom;
+  - b. domicile;
+  - c. numéro de téléphone.
 - 1.4.5 L’exploitant ou l’organisateur doit prendre les dispositions appropriées pour s’assurer que les coordonnées collectées sont correctes.
 - 1.4.6 Pour les familles et les autres groupes de personnes qui se connaissent, les coordonnées d’un seul membre de la famille ou du groupe suffisent.
 - 1.4.7 L’exploitant ou l’organisateur doit garantir la confidentialité des coordonnées qu’il collecte et la sécurité des données, notamment durant leur conservation.
 
-## 2 Plan de protection pour les installations et les établissements accessibles au public ainsi que pour les manifestations limitant l’accès, pour les personnes de 16 ans et plus, aux seules personnes disposant d’un certificat
+## 2 Plans de protection pour les installations et les manifestations accessibles au public et les manifestations qui limitent l’accès aux personnes de 16 ans et plus disposant d’un certificat ou à celles disposant d’un certificat de vaccination ou de guérison
 
 Le plan de protection comprend des mesures concernant les points suivants:
 
-- a. l’organisation ordonnée et complète du contrôle d’accès, formation du personnel comprise, et la vérification électronique des certificats au moyen de l’application de vérification visée à l’art. 29 de l’ordonnance COVID-19 du 4 juin 2021 certificats[^44] ou d’une autre application apte à valider les certificats ne contenant que les données strictement nécessaires visés à l’art. 28 de l’ordonnance COVID-19 certificats et correspondant aux principes énoncés à l’art. 29, al. 2, let. a et b, de l’ordonnance COVID-19 certificats;
+- a. l’organisation ordonnée et complète du contrôle d’accès, formation du personnel comprise, et la vérification électronique des certificats au moyen de l’application de vérification visée à l’art. 29 de l’ordonnance COVID-19 du 4 juin 2021 certificats[^58] ou d’une autre application apte à valider les certificats ne contenant que les données strictement nécessaires visés à l’art. 28 de l’ordonnance COVID-19 certificats et correspondant aux principes énoncés à l’art. 29, al. 2, let. a et b, de l’ordonnance COVID-19 certificats;
 - a<sup>bis</sup>. la vérification de l’identité des personnes lors du contrôle d’accès visé à la let. a; la vérification se fait à l’aide d’un document d’identité adapté avec photo;
 - a<sup>ter</sup>.
   le traitement des données personnelles lors du contrôle d’accès visé à la let. a; les règles suivantes s’appliquent:
@@ -549,7 +563,7 @@ Annexe 2
 Les résidents guéris des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. b) et les personnes guéries sont exemptées de la quarantaine-contact (art. 7, al. 2, let. b) pendant la durée suivantes:
 
 - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2 ou d’un test rapide SARS-CoV-2 selon le «standard diagnostic»: du 11<sup>e</sup> au 365<sup>e</sup> jour à compter de la confirmation de leur infection;
-- b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^45]: pendant la durée de validité du certificat.
+- b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^59]: pendant la durée de validité du certificat.
 
 Annexe 3
 
@@ -559,51 +573,65 @@ Annexe 3
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^46]
+...[^60]
 
 [^1]: RS 818.101
 [^2]: RS 818.102.2
 [^3]: Introduit par le ch. III de l’O du 17 sept. 2021, en vigueur du 20 sept. au 24 oct. 2021 (RO 2021 564, 590).
 [^4]: Introduit par le ch. I de l’O du 1er oct. 2021 (Attestations des personnes qui, pour des raisons médicales, ne peuvent ni se faire vacciner ni se faire tester) (RO 2021 590). Abrogé par l’annexe ch. 2 de l’O du 3 nov. 2021, avec effet au 16 nov. 2021 (RO 2021 653).
 [^5]: Introduit par le ch. III de l’O du 17 sept. 2021, en vigueur du 20 sept. au 24 oct. 2021 (RO 2021 564, 590).
-[^6]: En ligne à l’adresse: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Voici comment nous protéger
-[^7]: RS 811.11
-[^8]: RS 935.81
-[^9]: RS 745.1
-[^10]: RS 748.0
-[^11]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^12]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^13]: Abrogés par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^14]: RS 818.101.24
-[^15]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^16]: Abrogé par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542, 547).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^20]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^21]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^23]: RS 192.12
-[^24]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^6]: Introduit par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^7]: RS 818.102.2
+[^8]: Entre en vigueur le 10 janv. 2021 (RO 2021 813).
+[^9]: En ligne à l’adresse: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Voici comment nous protéger
+[^10]: RS 811.11
+[^11]: RS 935.81
+[^12]: RS 745.1
+[^13]: RS 748.0
+[^14]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^15]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^16]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^17]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^18]: Abrogés par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^19]: RS 818.101.24
+[^20]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^21]: Entre en vigueur le 10 janv. 2022 (RO 2021 813).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^24]: Abrogé par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^28]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^29]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^30]: RS 818.101.24
-[^31]: RS 822.11
-[^32]: RS 832.20
-[^33]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^26]: Abrogé par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), avec effet du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542, 547).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^29]: Introduit par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^31]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Abrogé par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), avec effet du 6 déc. 2021 (RO 2021 813).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
 [^35]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^37]: Abrogée par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^38]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^39]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^40]: [RO 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^41]: RO 2021 297
-[^42]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^43]: RS 811.11
-[^44]: RS 808.102.2
-[^45]: RS 818.102.2
-[^46]: Les mod. peuvent être consultées au RO 2021 379.
+[^36]: RS 192.12
+[^37]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^41]: Introduit par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^42]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^43]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^44]: RS 818.101.24
+[^45]: RS 822.11
+[^46]: RS 832.20
+[^47]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^51]: Abrogée par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^52]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^53]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^54]: [RO 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^55]: RO 2021 297
+[^56]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021(RO 2021 653). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^57]: RS 811.11
+[^58]: RS 808.102.2
+[^59]: RS 818.102.2
+[^60]: Les mod. peuvent être consultées au RO 2021 379.
