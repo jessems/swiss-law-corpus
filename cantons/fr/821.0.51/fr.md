@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.51"
 title: "Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/5476/show_as_json"
+version: "2021-12-07"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/7009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6644"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe
 
-du 14.03.2016 (version entrée en vigueur le 01.01.2018)
+du 14.03.2016 (version entrée en vigueur le 07.12.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -50,11 +50,11 @@ Arrête:
 
 <sup>2</sup> Demeure réservé le remplacement d'un équipement autorisé par un appareil du même genre.
 
-<sup>3</sup> Demeure en outre réservée l'autorisation d'un équipement dont la mise en service est indispensable à la prise en charge en urgence de la population.
+<sup>3</sup> Demeure en outre réservée l'autorisation d'un équipement dont la mise en service répond à un intérêt public prépondérant, notamment pour la recherche ou la prise en charge en urgence de la population.
 
-###### Art. 5 Entrée en vigueur et durée de validité
+###### Art. 5 Durée de validité
 
-<sup>1</sup> La présente ordonnance entre en vigueur immédiatement et porte effet jusqu'au 31 décembre 2017.[^1]
+<sup>1</sup> La présente ordonnance porte effet jusqu'au 31 décembre 2026.
 
 2016_040
 
@@ -64,12 +64,16 @@ Arrête:
 |---|---|---|---|---|
 | 14.03.2016 | Acte | acte de base | 14.03.2016 | 2016_040 |
 | 11.12.2017 | Art. 5 | modifié | 01.01.2018 | 2017_112 |
+| 07.12.2021 | Art. 4 al. 3 | modifié | 07.12.2021 | 2021_168 |
+| 07.12.2021 | Art. 5 | titre modifié | 07.12.2021 | 2021_168 |
+| 07.12.2021 | Art. 5 al. 1 | modifié | 07.12.2021 | 2021_168 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.03.2016 | 14.03.2016 | 2016_040 |
+| Art. 4 al. 3 | modifié | 07.12.2021 | 07.12.2021 | 2021_168 |
 | Art. 5 | modifié | 11.12.2017 | 01.01.2018 | 2017_112 |
-
-[^1]: Prorogé jusqu'au 31.12.2021 par ordonnance du 11.12.2017 (ROF 2017_112).
+| Art. 5 | titre modifié | 07.12.2021 | 07.12.2021 | 2021_168 |
+| Art. 5 al. 1 | modifié | 07.12.2021 | 07.12.2021 | 2021_168 |

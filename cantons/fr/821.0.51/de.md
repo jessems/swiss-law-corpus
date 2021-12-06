@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.51"
 title: "Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/5476/show_as_json"
+version: "2021-12-07"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/7009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6644"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen
 
-vom 14.03.2016 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.03.2016 (Fassung in Kraft getreten am 07.12.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -50,11 +50,11 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleibt der Ersatz einer bewilligten Ausrüstung durch eine gleichartige Anlage.
 
-<sup>3</sup> Vorbehalten bleibt des Weiteren die Bewilligung von Ausrüstungen, die für die Notfallversorgung der Bevölkerung unerlässlich sind.
+<sup>3</sup> Vorbehalten bleibt des Weiteren die Bewilligung von Ausrüstungen im überwiegenden öffentlichen Interesse, namentlich für die Forschung und für die Notfallversorgung der Bevölkerung.
 
-###### Art. 5 Inkrafttreten und Geltungsdauer
+###### Art. 5 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung tritt sofort in Kraft und gilt bis 31. Dezember 2017.[^1]
+<sup>1</sup> Diese Verordnung gilt bis 31. Dezember 2026.
 
 2016_040
 
@@ -64,12 +64,16 @@ beschliesst:
 |---|---|---|---|---|
 | 14.03.2016 | Erlass | Grunderlass | 14.03.2016 | 2016_040 |
 | 11.12.2017 | Art. 5 | geändert | 01.01.2018 | 2017_112 |
+| 07.12.2021 | Art. 4 Abs. 3 | geändert | 07.12.2021 | 2021_168 |
+| 07.12.2021 | Art. 5 | Titel geändert | 07.12.2021 | 2021_168 |
+| 07.12.2021 | Art. 5 Abs. 1 | geändert | 07.12.2021 | 2021_168 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.03.2016 | 14.03.2016 | 2016_040 |
+| Art. 4 Abs. 3 | geändert | 07.12.2021 | 07.12.2021 | 2021_168 |
 | Art. 5 | geändert | 11.12.2017 | 01.01.2018 | 2017_112 |
-
-[^1]: Verlängert bis 31.12.2021 durch Verordnung vom 11.12.2017 (ASF 2017_112).
+| Art. 5 | Titel geändert | 07.12.2021 | 07.12.2021 | 2021_168 |
+| Art. 5 Abs. 1 | geändert | 07.12.2021 | 07.12.2021 | 2021_168 |
