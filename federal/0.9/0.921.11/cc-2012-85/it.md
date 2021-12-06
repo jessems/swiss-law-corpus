@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accordo internazionale del 2006 sui legni tropicali del 27 gennaio 2006 (con all.)"
 lang: "it"
-version: "2018-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20180125/it/xml/fedlex-data-admin-ch-eli-cc-2012-85-20180125-it-xml-1.xml"
+version: "2021-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20211207/it/xml/fedlex-data-admin-ch-eli-cc-2012-85-20211207-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo internazionale del 2006<br>sui legni tropicali
 
-Concluso a Ginevra il 27 gennaio 2006
+Concluso a Ginevra il 27 gennaio 2006<br>Approvato dall’Assemblea federale il 12 marzo 2007[^1]<br>Ratificato dalla Svizzera con strumento depositato il 27 aprile 2007<br>Entrato in vigore per la Svizzera il 7 dicembre 2011
 
-Approvato dall’Assemblea federale il 12 marzo 2007[^1]
-
-Ratificato dalla Svizzera con strumento depositato il 27 aprile 2007
-
-Entrato in vigore per la Svizzera il 7 dicembre 2011
-
-(Stato 25 gennaio 2018)
+(Stato 7 dicembre 2021)
 
 *Preambolo*
 
@@ -597,9 +591,9 @@ Il Consiglio provvede alla liquidazione dei conti di un membro che cessi di far 
 
 ###### Art. 44 Durata, proroga e risoluzione
 
-<sup>1.</sup> Il presente accordo resta in vigore per un periodo di dieci anni a decorrere dalla data dell’entrata in vigore, a meno che il Consiglio non decida, con voto speciale in conformità dell’articolo 12, di prorogarlo, di rinegoziarlo o di risolverlo in conformità delle disposizioni del presente articolo.
+<sup>1.</sup> Il presente accordo resta in vigore per un periodo di dieci anni a decorrere dalla data dell’entrata in vigore[^8], a meno che il Consiglio non decida, con voto speciale in conformità dell’articolo 12, di prorogarlo, di rinegoziarlo o di risolverlo in conformità delle disposizioni del presente articolo.
 
-<sup>2.</sup> Il Consiglio può decidere, con voto speciale in conformità dell’articolo 12, di prorogare il presente accordo per due periodi, di cui un periodo iniziale di cinque anni e un periodo aggiuntivo di tre anni.
+<sup>2.</sup> Il Consiglio può decidere, con voto speciale in conformità dell’articolo 12, di prorogare il presente accordo per due periodi, di cui un periodo iniziale di cinque anni e un periodo aggiuntivo di tre anni
 
 <sup>3.</sup> Se, prima della scadenza del periodo di dieci anni di cui al paragrafo 1 o prima della scadenza del periodo di proroga di cui al paragrafo 2, a seconda dei casi, un nuovo accordo, inteso a sostituire il presente accordo, è stato negoziato ma non è ancora entrato in vigore a titolo provvisorio o definitivo, il Consiglio può, con voto speciale in conformità dell’articolo 12, prorogare il presente accordo fino all’entrata in vigore a titolo provvisorio o definitivo del nuovo accordo.
 
@@ -833,3 +827,4 @@ Campo d’applicazione il 25 gennaio 2018
 [^5]: RS 0.451.43
 [^6]: RS 0.451.1
 [^7]: RS 0.120
+[^8]: Con Dec. 4 (LVII), adottata il 3 dic. 2021 in occasione della sua cinquantasettesima sessione, il Consiglio internazionale dei legni tropicali ha deciso, in applicazione del para. 2, di prorogare l’Acc. fino al 6 dic. 2026 (RU 2022 31).
