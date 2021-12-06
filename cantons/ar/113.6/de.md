@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "113.6"
 title: "Covid-19-Verordnung über kantonale Schutzmassnahmen"
 lang: "de"
-version: "2021-12-03"
-source: "https://www.lexfind.ch/tolv/211032/de"
+version: "2021-12-07"
+source: "https://www.lexfind.ch/tolv/211084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33659"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Covid-19-Verordnung über kantonale
 Schutzmassnahmen
-vom 30. November 2021 (Stand 3. Dezember 2021)
+vom 30. November 2021 (Stand 7. Dezember 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 40 des Epidemiengesetzes vom 28. September 20121),
@@ -39,20 +39,16 @@ Maskenpflicht an Veranstaltungen
 
 1
 
-Jede Person muss während einer Veranstaltung, an Märkten sowie an
-Fach- und Publikumsmessen eine Gesichtsmaske tragen, unabhängig davon, ob der Zugang auf Personen mit einem Zertifikat beschränkt ist.
+Jede Person muss an Veranstaltungen, an Märkten sowie an Fach- und
+Publikumsmessen eine Gesichtsmaske tragen, unabhängig davon, ob der
+Zugang auf Personen mit einem Zertifikat4) (3G) beschränkt ist. Wird der Zugang auf Personen mit einem Impf- oder Genesungszertifikat 5) (2G) beschränkt, kann auf die Maskenpflicht verzichtet werden. *
 2
 
 Von der Pflicht nach Abs. 1 sind ausgenommen:
 
 a)
-b)
-
-c)
 
 Kinder vor ihrem 12. Geburtstag;
-Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
-auftretende Personen, namentlich Rednerinnen und Redner;
 
 1)
 
@@ -60,6 +56,10 @@ SR 818.101
 SR 818.101.26
 3)
 bGS 811.1
+4)
+Art. 3 Covid-19-Verordnung besondere Lage (818.101.26)
+5)
+Art. 3a Covid-19-Verordnung besondere Lage (818.101.26)
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 1444 / 03.12.2021
 2)
@@ -67,6 +67,9 @@ Lf. Nr. / Abl. 1444 / 03.12.2021
 1
 
 113.6
+b)
+
+c)
 d)
 e)
 f)
@@ -75,8 +78,10 @@ Art. 3
 
 Ausserrhodische Gesetzessammlung
 
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
+auftretende Personen, namentlich Rednerinnen und Redner;
 Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20
-Covid-19-Verordnung besondere Lage1) ausüben;
+Covid-19-Verordnung besondere Lage3) ausüben;
 Gäste, während der Konsumation von Speisen und Getränken;
 Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
 Personen an privaten Veranstaltungen.
@@ -97,7 +102,7 @@ Besuche in Gesundheits- und Sozialinstitutionen
 
 Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen
 ein gültiges Zertifikat gemäss Art. 3 der Covid-19-Verordnung besondere
-Lage2):
+Lage4):
 a)
 b)
 c)
@@ -113,14 +118,9 @@ Innen- und Aussenbereich ihrer Einrichtungen.
 3
 
 In Ausnahmefällen können die Institutionen von der Einhaltung der Zertifikatspflicht absehen und den Zutritt aufgrund eines negativen AntigenSchnelltests gewähren, namentlich bei Geburten, in der Betreuung von Menschen mit Behinderung oder in Krisen- und Palliativsituationen.
-4
 
-Personen, die eine Institution nach Abs. 1 besuchen, haben im Innen- und
-Aussenbereich der Einrichtungen eine Gesichtsmaske zu tragen. Die Maskenpflicht gilt nicht für Personen nach Art. 2 Abs. 2 lit. a und b und während
-der Konsumation von Speisen und Getränken.
-
-1)
-2)
+3)
+4)
 
 2
 
@@ -129,9 +129,14 @@ SR 818.101.26
 
 Ausserrhodische Gesetzessammlung
 
-Art. 5
-
 113.6
+
+4
+
+Personen, die eine Institution nach Abs. 1 besuchen, haben im Innen- und
+Aussenbereich der Einrichtungen eine Gesichtsmaske zu tragen. Die Maskenpflicht gilt nicht für Personen nach Art. 2 Abs. 2 lit. a und b und während
+der Konsumation von Speisen und Getränken.
+Art. 5
 
 Mitarbeitende der Gesundheits- und Sozialinstitutionen
 
@@ -166,3 +171,47 @@ Die Gesundheits- und Sozialinstitutionen vollziehen die Massnahmen nach
 Art. 4 und 5 ab dem 6. Dezember 2021.
 
 3
+
+113.6
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+07.12.2021
+
+4
+
+Inkrafttreten
+07.12.2021
+
+Element
+Art. 2 Abs. 1
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1446 / 10.12.2021
+
+Ausserrhodische Gesetzessammlung
+
+113.6
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 2 Abs. 1
+
+Beschluss
+07.12.2021
+
+Inkrafttreten
+07.12.2021
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1446 / 10.12.2021
+
+5
