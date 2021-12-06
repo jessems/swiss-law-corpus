@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.51"
 title: "Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/32446/de"
+version: "2021-12-07"
+source: "https://www.lexfind.ch/tolv/211139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6644"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.0.51
 Verordnung über die Inbetriebnahme schwerer technischer
 und anderer spitzenmedizinischer Ausrüstungen
-vom 14.03.2016 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.03.2016 (Fassung in Kraft getreten am 07.12.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 20a des Gesundheitsgesetzes vom 16. November 1999;
@@ -23,8 +23,9 @@ beschliesst:
 Art. 1
 Zweck und Geltungsbereich
 1
-Diese Verordnung bezweckt, das Verzeichnis der schweren technischen
-und anderen spitzenmedizinischen Ausrüstungen, deren Inbetriebnahme bewilligt werden muss, zu erstellen.
+Diese Verordnung bezweckt, das Verzeichnis der schweren technischen und
+anderen spitzenmedizinischen Ausrüstungen, deren Inbetriebnahme bewilligt
+werden muss, zu erstellen.
 2
 Sie bestimmt insbesondere den Zeitraum, während dessen keine neuen Bewilligungen erteilt werden (Moratorium).
 3
@@ -39,8 +40,8 @@ b) Anlagen für Computertomographie (CT).
 Art. 3
 Register
 1
-Ausrüstungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits in Betrieb sind, müssen dem Amt für Gesundheit (GesA) gemeldet
-werden; das GesA trägt diese in ein entsprechendes Register ein. Solcher massen gemeldete Ausrüstungen gelten als bewilligt.
+Ausrüstungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits in Betrieb sind, müssen dem Amt für Gesundheit (GesA) gemeldet werden; das GesA trägt diese in ein entsprechendes Register ein. Solchermassen
+gemeldete Ausrüstungen gelten als bewilligt.
 2
 Die Ausserbetriebnahme von Ausrüstungen und ihr Ersatz müssen zur Aktualisierung des Registers ebenfalls dem GesA gemeldet werden.
 1
@@ -54,16 +55,13 @@ Während der Geltungsdauer dieser Verordnung werden keine Bewilligungen zur Inbe
 Vorbehalten bleibt der Ersatz einer bewilligten Ausrüstung durch eine
 gleichartige Anlage.
 3
-Vorbehalten bleibt des Weiteren die Bewilligung von Ausrüstungen, die für
-die Notfallversorgung der Bevölkerung unerlässlich sind.
+Vorbehalten bleibt des Weiteren die Bewilligung von Ausrüstungen im
+überwiegenden öffentlichen Interesse, namentlich für die Forschung und für
+die Notfallversorgung der Bevölkerung.
 Art. 5
-Inkrafttreten und Geltungsdauer
+Geltungsdauer
 1
-Diese Verordnung tritt sofort in Kraft und gilt bis 31. Dezember 2017. 1)
-
-1)
-
-Verlängert bis 31.12.2021 durch Verordnung vom 11.12.2017 (ASF 2017_112).
+Diese Verordnung gilt bis 31. Dezember 2026.
 
 2
 
@@ -72,38 +70,72 @@ Verlängert bis 31.12.2021 durch Verordnung vom 11.12.2017 (ASF 2017_112).
 Beschluss
 14.03.2016
 11.12.2017
+07.12.2021
+07.12.2021
+07.12.2021
 
 Berührtes Element
 Erlass
 Art. 5
+Art. 4 Abs. 3
+Art. 5
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+Titel geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 14.03.2016
-2016_040
 01.01.2018
+07.12.2021
+07.12.2021
+07.12.2021
+
+Quelle (ASF seit 2002)
+2016_040
 2017_112
+2021_168
+2021_168
+2021_168
+
+Inkrafttreten
+14.03.2016
+07.12.2021
+01.01.2018
+07.12.2021
+07.12.2021
+
+Quelle (ASF seit 2002)
+2016_040
+2021_168
+2017_112
+2021_168
+2021_168
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4 Abs. 3
 Art. 5
+Art. 5
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+Titel geändert
+geändert
 
 Beschluss
 14.03.2016
+07.12.2021
 11.12.2017
+07.12.2021
+07.12.2021
 
 3
-
-Inkrafttreten Quelle (ASF seit 2002)
-14.03.2016
-2016_040
-01.01.2018
-2017_112
