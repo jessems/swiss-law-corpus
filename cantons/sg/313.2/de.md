@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zu den eidgenössischen Covid-19-Verordnungen besondere Lage und internationaler Personenverkehr"
 lang: "de"
-version: "2021-12-02"
-source: "https://www.lexfind.ch/tolv/210683/de"
+version: "2021-12-08"
+source: "https://www.lexfind.ch/tolv/211070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zu den eidgenössischen Covid-19-Verordnungen besondere Lage
 und internationaler Personenverkehr*
-vom 29. Juni 2021 (Stand 2. Dezember 2021)
+vom 29. Juni 2021 (Stand 8. Dezember 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -199,13 +199,14 @@ Erweiterung der Zertifikatspflicht
 
 In Ergänzung zur Zertifikatspflicht nach der Covid-19-Verordnung besondere
 Lage benötigen Personen über 16 Jahren ein Zertifikat:*
-a)* für den Besuch in einem Spital (Akutspital, psychiatrische Klinik, Reha-Klinik) oder einem Betagten- und Pflegeheim;
-b)* für den Zugang zum Aussenbereich eines Restaurations-, Bar- und Clubbetriebs nach Art. 12 Abs. 1 der Covid-19-Verordnung besondere Lage, wenn
-der Aussenbereich im Rahmen einer Veranstaltung, eines Markts oder einer
-Fach- und Publikumsmesse betrieben wird. Ausgenommen sind TakeawayBetriebe, bei denen die Konsumation nicht vor Ort erfolgt.
+a)* für den Besuch in einem Spital (Akutspital, psychiatrische Klinik, Reha-Klinik), einem Betagten- und Pflegeheim oder einer Einrichtung für Menschen
+mit Behinderung;
+b)* für den Zugang zum Aussenbereich eines Restaurations-, Bar- und Clubbetriebs, wenn der Aussenbereich im Rahmen eines Markts oder einer Fachund Publikumsmesse betrieben wird. Ausgenommen sind Takeaway-Betriebe,
+bei denen die Konsumation nicht vor Ort erfolgt.
 1
 
-Als Zertifikat gelten Zertifikate nach Art. 3 Abs. 1 der Covid-19-Verordnung besondere Lage.
+Als Zertifikat gelten Zertifikate nach Art. 3 Abs. 1 der Covid-19-Verordnung besondere Lage. Der Betrieb oder die Einrichtung nach Abs. 1 dieser Bestimmung
+kann von Besucherinnen und Besuchern sowie Gästen ein Impf- oder Genesungszertifikat nach Art. 3a der Covid-19-Verordnung besondere Lage verlangen.*
 2
 
 Art. 10*
@@ -216,32 +217,29 @@ In Ergänzung zur Maskentragpflicht nach der Covid-19-Verordnung besondere
 Lage ist das Tragen einer Gesichtsmaske obligatorisch:*
 a)* für Mitarbeitende sowie Besucherinnen und Besucher von Betagten- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderung;
 b)* für Mitarbeitende von Organisationen zur Hilfe und Pflege zu Hause, während ihres Einsatzes bei der unterstützten Person;
-c)* in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben,
-wenn der Zugang auf Personen mit einem Zertifikat beschränkt ist. Ausgenommen sind Bildungseinrichtungen nach Art. 2 Abs. 2 und Art. 19a der
-Covid-19-Verordnung besondere Lage;
+c)* …
+d)* in Warte- und Zugangsbereichen des öffentlichen Verkehrs, soweit die Maskentragpflicht nicht schon aus Art. 5 Abs. 1 oder Art. 6 Abs. 1 der Covid-19Verordnung besondere Lage folgt;
 1
 
 4
 
 313.2
-d)* in Warte- und Zugangsbereichen des öffentlichen Verkehrs, soweit die Maskentragpflicht nicht schon aus Art. 5 Abs. 1 oder Art. 6 Abs. 1 der Covid-19Verordnung besondere Lage folgt;
 e)* an Veranstaltungen, Märkten sowie an Fach- und Publikumsmessen, soweit
-die Maskentragpflicht nicht schon aus Art. 6 der Covid-19-Verordnung besondere Lage folgt.
+die Maskentragpflicht nicht schon aus Art. 6 der Covid-19-Verordnung besondere Lage folgt;
+f)* für Gäste in Aussenbereichen von Restaurations-, Bar- und Clubbetrieben,
+wenn sie nicht am Tisch sitzen.
 2
 
 …*
 
 Von der Maskentragpflicht nach Abs. 1 dieser Bestimmung ausgenommen
 sind:*
-a) Personen nach Art. 6 Abs. 2 bis 6 der Covid-19-Verordnung besondere Lage
-mit Ausnahme der Personen nach Art. 6 Abs. 2 Bst. g Covid-19-Verordnung
-besondere Lage;
-b) Gäste von Restaurations-, Bar- und Clubbetrieben, wenn sie an ihrem Tisch
-sitzen;
-c) Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern,
-in den Fällen nach Abs. 1 Bst. c bis e dieser Bestimmung;
-d) Personen an privaten Veranstaltungen mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und Betrieben
-stattfinden.
+a)* Personen nach Art. 6 Abs. 2 bis 6 der Covid-19-Verordnung besondere Lage;
+b)* …
+c)* …
+d)* Personen an privaten Veranstaltungen:
+1.* mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und Betrieben stattfinden;
+2.* mit höchstens 50 Personen, die im Freien, aber nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden.
 2bis
 
 3
@@ -279,18 +277,28 @@ Gliederungstitel 3.
 Art. 9
 Art. 9, Abs. 1
 Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, a)
 Art. 9, Abs. 1, b)
+Art. 9, Abs. 1, b)
+Art. 9, Abs. 2
 Art. 10
 Art. 10, Abs. 1
 Art. 10, Abs. 1, a)
 Art. 10, Abs. 1, b)
 Art. 10, Abs. 1, c)
+Art. 10, Abs. 1, c)
 Art. 10, Abs. 1, d)
 Art. 10, Abs. 1, e)
+Art. 10, Abs. 1, e)
+Art. 10, Abs. 1, f)
 Art. 10, Abs. 2
 Art. 10, Abs. 2bis
-Art. 10, Abs. 3
-Art. 10, Abs. 4
+Art. 10, Abs. 2bis, a)
+Art. 10, Abs. 2bis, b)
+Art. 10, Abs. 2bis, c)
+Art. 10, Abs. 2bis, d)
+
+6
 
 Änderungstyp
 Grunderlass
@@ -313,18 +321,26 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
+geändert
+eingefügt
 aufgehoben
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 nGS-Fundstelle
 2021-062
@@ -347,18 +363,26 @@ nGS-Fundstelle
 2021-088
 2021-089
 2021-089
+2021-090
 2021-089
+2021-090
+2021-090
 2021-088
 2021-089
 2021-089
 2021-089
 2021-089
+2021-090
 2021-089
 2021-089
+2021-090
+2021-090
 2021-089
 2021-089
-2021-089
-2021-089
+2021-090
+2021-090
+2021-090
+2021-090
 
 Erlassdatum
 29.06.2021
@@ -381,18 +405,26 @@ Erlassdatum
 27.11.2021
 30.11.2021
 30.11.2021
+07.12.2021
 30.11.2021
+07.12.2021
+07.12.2021
 27.11.2021
 30.11.2021
 30.11.2021
 30.11.2021
 30.11.2021
+07.12.2021
 30.11.2021
 30.11.2021
+07.12.2021
+07.12.2021
 30.11.2021
 30.11.2021
-30.11.2021
-30.11.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
 
 Vollzugsbeginn
 30.06.2021
@@ -415,16 +447,55 @@ Vollzugsbeginn
 29.11.2021
 02.12.2021
 02.12.2021
+08.12.2021
 02.12.2021
+08.12.2021
+08.12.2021
 29.11.2021
 02.12.2021
 02.12.2021
 02.12.2021
 02.12.2021
+08.12.2021
 02.12.2021
 02.12.2021
+08.12.2021
+08.12.2021
 02.12.2021
 02.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+
+313.2
+Bestimmung
+Art. 10, Abs. 2bis, d), 1.
+Art. 10, Abs. 2bis, d), 2.
+Art. 10, Abs. 3
+Art. 10, Abs. 4
+
+Änderungstyp
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+2021-090
+2021-090
+2021-089
+2021-089
+
+Erlassdatum
+07.12.2021
+07.12.2021
+30.11.2021
+30.11.2021
+
+Vollzugsbeginn
+08.12.2021
+08.12.2021
 02.12.2021
 02.12.2021
 
@@ -432,94 +503,155 @@ Vollzugsbeginn
 Grunderlass
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2021-062
 2021-077
 2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-077
+2021-088
+2021-088
+2021-088
+2021-088
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-089
+2021-090
+2021-090
+2021-090
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 29.06.2021
 28.09.2021
 28.09.2021
-
-6
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+28.09.2021
+27.11.2021
+27.11.2021
+27.11.2021
+27.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+07.12.2021
+07.12.2021
+07.12.2021
 
 Vollzugsbeginn
 30.06.2021
 01.10.2021
 01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+01.10.2021
+29.11.2021
+29.11.2021
+29.11.2021
+29.11.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+02.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
 
 Bestimmung
 Erlass
 Erlasstitel
 Art. 2, Abs. 1
-
-313.2
-Erlassdatum
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-28.09.2021
-27.11.2021
-27.11.2021
-27.11.2021
-27.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-30.11.2021
-
-Vollzugsbeginn
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-01.10.2021
-29.11.2021
-29.11.2021
-29.11.2021
-29.11.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-
-Bestimmung
 Art. 2, Abs. 1, a)
 Art. 2, Abs. 1, b)
 Art. 4, Abs. 1
@@ -549,67 +681,66 @@ Art. 10, Abs. 2
 Art. 10, Abs. 2bis
 Art. 10, Abs. 3
 Art. 10, Abs. 4
+Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, b)
+Art. 9, Abs. 2
+
+7
+
+313.2
+Erlassdatum
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
+07.12.2021
+
+8
+
+Vollzugsbeginn
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+
+Bestimmung
+Art. 10, Abs. 1, c)
+Art. 10, Abs. 1, e)
+Art. 10, Abs. 1, f)
+Art. 10, Abs. 2bis, a)
+Art. 10, Abs. 2bis, b)
+Art. 10, Abs. 2bis, c)
+Art. 10, Abs. 2bis, d)
+Art. 10, Abs. 2bis, d), 1.
+Art. 10, Abs. 2bis, d), 2.
 
 Änderungstyp
-eingefügt
-eingefügt
+aufgehoben
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
+geändert
 eingefügt
-aufgehoben
 eingefügt
 
 nGS-Fundstelle
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-077
-2021-088
-2021-088
-2021-088
-2021-088
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-2021-089
-
-7
+2021-090
+2021-090
+2021-090
+2021-090
+2021-090
+2021-090
+2021-090
+2021-090
+2021-090
