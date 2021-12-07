@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.12"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie 2"
 lang: "de"
-version: "2021-12-01"
-source: "https://www.lexfind.ch/tolv/210615/de"
+version: "2021-12-08"
+source: "https://www.lexfind.ch/tolv/211063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33641"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie 2 (Covid-19 Vo BL 2)
-Vom 18. November 2021 (Stand 1. Dezember 2021)
+Vom 18. November 2021 (Stand 8. Dezember 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -104,7 +104,7 @@ Von der Maskenpflicht ausgenommen sind:
 a.
 Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser wenn sie eine Mehrjahrgangsklasse mit Schülerinnen und
 Schülern der 5. oder 6. Primarschule besuchen;
-
+b. * …
 4) SR 818.101.26
 5) SR 818.102.2
 
@@ -112,50 +112,42 @@ Schülern der 5. oder 6. Primarschule besuchen;
 
 GS 2021.100
 
-3
-
 961.12
 
-b.
-
-Schülerinnen und Schüler sowie Lehrpersonen während dem Sportunterricht, sofern die in den jeweiligen Schutzkonzepten vorgesehenen Massnahmen eingehalten werden;
+3
 c.
+
 Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können.
 3
 Weitere Ausnahmen können in kantonalen Schutzkonzepten geregelt werden.
 4
 Für Schülerinnen und Schüler ab der 1. Primarschulklasse gilt eine Maskenempfehlung.
-§ 3b *
-
-Maskenpflicht an weiteren Anlässen und in weiteren Einrichtungen
+§ 3abis * Maskenpflicht in Einrichtungen der Kinderbetreuung
 1
-An folgenden Anlässen und in folgenden Einrichtungen sind Personen verpflichtet, eine Gesichtsmaske zu tragen:
-a.
-in Innenräumen von Veranstaltungen und an Fach- und Publikumsmessen;
-b.
-in Innenräumen von Restaurationsbetrieben, einschliesslich von Bar- und
-Clubbetrieben sowie in Diskotheken und in Tanzlokalen;
-c.
-in Innenräumen von Einrichtungen und Betrieben in den Bereichen Kultur,
-Unterhaltung, Freizeit und Sport.
+In Innenräumen aller staatlichen und privaten Einrichtungen der Kinderbetreuung (Kindertagesstätten, schulergänzende Kinderbetreuung, Kinder- und Jugendheime) sind alle Personen verpflichtet, eine Gesichtsmaske zu tragen.
 2
-Von der Maskenpflicht gemäss Abs. 1 ausgenommen sind:
+Davon ausgenommen sind:
 a.
-Kinder bis zum Alter von 12 Jahren;
+Kinder bis und mit 4. Primarschulklasse;
 b.
 Personen, die nachweisen können, dass sie aus besonderen Gründen,
-insbesondere medizinischen, keine Gesichtsmasken tragen können.
+insbesondere medizinischen, keine Gesichtsmasken tragen können;
 c.
-Personen an privaten Veranstaltungen gemäss Art. 14a Abs. 3 der Covid19-Verordnung besondere Lage1);
+die Wohnräume (private Zimmer und Gruppengemeinschaftsräume) in
+Kinder- und Jugendheimen;
 d.
-Personen während der Ausübung sportlicher oder kultureller Aktivitäten;
+gut dokumentierte Ausnahmen in Kindertagesstätten, in der schulergänzenden Kinderbetreuung und in Kinder- und Jugendheimen in der direkten Betreuung von Kindern;
 e.
-Personen während der Konsumation von Speisen und Getränken;
-f.
-Mitarbeiterinnen und Mitarbeiter ohne Kontakt zu Gästen oder Besuchern;
-g.
-auftretende Personen, namentlich Rednerinnen und Redner.
+Kinder und Jugendliche ab der 5. Primarschulklasse und Erwachsene bei
+Mahlzeiten, sobald sie am Sitzplatz sind.
+3
+Die Bildungs-, Kultur- und Sportdirektion kann weiterführende Eckwerte für
+die Schutzkonzepte der Einrichtungen der Kinderbetreuung festlegen.
+§ 3b *
+
+…
+
 § 4
 
 Testpflicht für Mitarbeitende von Spitälern, Alters- und Pflegeheimen und Einrichtungen der Behindertenhilfe *
@@ -164,7 +156,11 @@ Mitarbeitende der nachfolgenden Einrichtungen, welche direkten Kontakt mit
 Patientinnen und Patienten, Bewohnerinnen und Bewohnern oder Beziehenden von Tagesstruktur in der Behindertenhilfe haben, sind verpflichtet, sich 2mal wöchentlich auf Sars-CoV-2 testen zu lassen: *
 a.
 Spitäler;
-1) SR 818.101.26
+b.
+Alters- und Pflegeheime;
+c. * Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
+der Behandlungspflege oder in der Betreuung von besonders gefährdeten
+Personen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -174,16 +170,10 @@ GS 2021.100
 
 961.12
 
-b.
-c. *
-
-Alters- und Pflegeheime;
-Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
-der Behandlungspflege oder in der Betreuung von besonders gefährdeten
-Personen.
 2
+
 Von der Testpflicht gemäss Abs. 1 ausgenommen sind Mitarbeitende, welche
-über ein Covid-19-Genesungszertifikat gemäss Art. 16 ff. der Covid-19-Verordnung Zertifikate2) verfügen.
+über ein Covid-19-Genesungszertifikat gemäss Art. 16 ff. der Covid-19-Verordnung Zertifikate1) verfügen.
 2bis
 Die Einrichtungen der Behindertenhilfe gemäss Abs. 1 Bst. c können unter
 Beachtung der notwendigen Schutzmassnahmen weitere Ausnahmen von der
@@ -195,10 +185,10 @@ Testpflicht gemäss Abs. 1 fallen, und regelt die Einzelheiten.
 Strafbestimmung
 1
 Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss
-Art. 83 Abs. 1 Bst. j des Epidemiengesetzes3) mit Busse bestraft.
+Art. 83 Abs. 1 Bst. j des Epidemiengesetzes2) mit Busse bestraft.
 
-2) SR 818.102.2
-3) SR 818.101
+1) SR 818.102.2
+2) SR 818.101
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -389,6 +379,36 @@ eingefügt
 
 GS 2021.104
 
+07.12.2021
+
+08.12.2021
+
+§ 3a Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2021.108
+
+07.12.2021
+
+08.12.2021
+
+§ 3abis
+
+eingefügt
+
+GS 2021.108
+
+07.12.2021
+
+08.12.2021
+
+§ 3b
+
+aufgehoben
+
+GS 2021.108
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.100
@@ -528,6 +548,26 @@ eingefügt
 
 GS 2021.103
 
+§ 3a Abs. 2, lit. b.
+
+07.12.2021
+
+08.12.2021
+
+aufgehoben
+
+GS 2021.108
+
+§ 3abis
+
+07.12.2021
+
+08.12.2021
+
+eingefügt
+
+GS 2021.108
+
 § 3b
 
 30.11.2021
@@ -537,6 +577,16 @@ GS 2021.103
 eingefügt
 
 GS 2021.104
+
+§ 3b
+
+07.12.2021
+
+08.12.2021
+
+aufgehoben
+
+GS 2021.108
 
 §4
 
