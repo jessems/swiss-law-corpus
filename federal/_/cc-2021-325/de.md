@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211206/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211206-de-xml-1.xml"
+version: "2021-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211208/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211208-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 6. Dezember 2021)
+vom 4. Juni 2021 (Stand am 8. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -668,6 +668,7 @@ Anhang 5
   - – Albanien
   - – Andorra
   - – Armenien
+  - – El Salvador
   - – Färöer-Inseln
   - – Georgien
   - – Heiliger Stuhl

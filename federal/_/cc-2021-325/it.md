@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211206/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211206-it-xml-1.xml"
+version: "2021-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211208/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211208-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 6 dicembre 2021) (Stato 6 dicembre 2021)
+del 4 giugno 2021 (Stato 8 dicembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -669,6 +669,7 @@ Allegato 5
   - – Albania
   - – Andorra
   - – Armenia
+  - – El Salvador
   - – Georgia
   - – Isole Färöer
   - – Israele

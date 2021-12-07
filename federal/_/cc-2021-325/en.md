@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211206/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211206-en-xml-1.xml"
+version: "2021-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211208/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211208-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove <br>COVID-19 Vaccination, COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 6 December 2021)
+of 4 June 2021 (Status as of 8 December 2021)
 
 The Swiss Federal Council,
 
@@ -671,6 +671,7 @@ Annex 5
 - – Albania
 - – Andorra
 - – Armenia
+- – El Salvador
 - – Faroe Islands
 - – Georgia
 - – Holy See
