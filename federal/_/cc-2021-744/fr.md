@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/744"
 title: "Règlement d’exécution commun du 2 octobre 2018 à l’Arrangement de Lisbonne concernant la protection des appellations d’origine et leur enregistrement international et à l’Acte de Genève de l’Arrangement de Lisbonne sur les appellations d’origine et les indications géographiques"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-744-20211201-fr-xml-2.xml"
+version: "2021-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/744/20211208/fr/xml/fedlex-data-admin-ch-eli-cc-2021-744-20211208-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Règlement d’exécution commun<br>à l’Arrangement de Lisbonne concernant la
 
 Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> décembre 2021
 
-(Etat le 1<sup>er</sup> décembre 2021)
+(État le 8 décembre 2021)
 
 # Chapitre I Dispositions générales et liminaires
 
@@ -50,6 +50,12 @@ Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré 
 <sup>2.</sup> Tout délai exprimé en mois expire dans le mois subséquent le même jour que le jour de l’événement qui fait courir le délai; toutefois, si le mois subséquent à prendre en considération n’a pas de jour ayant le même quantième, le délai expire le dernier jour de ce mois.
 
 3. Si un délai applicable au Bureau international ou à une administration compétente expire un jour non ouvrable pour le Bureau international ou pour une administration compétente, ce délai, nonobstant les al. 1) et 2), expire pour le Bureau international ou l’administration compétente, selon le cas, le premier jour ouvrable subséquent.
+
+###### Règle 2<sup>bis</sup>[^2] Excuse de retard dans l’observation de délais
+
+<sup>1.</sup> L’inobservation, par une administration compétente ou, dans le cas de l’art. 5.3) de l’Acte de Genève, par les bénéficiaires ou une personne physique ou morale visée à l’art. 5.2)ii) de cet Acte, du délai prescrit dans le règlement d’exécution pour l’accomplissement d’un acte devant le Bureau international est excusée si l’administration compétente ou, dans le cas de l’art. 5.3) de l’Acte de Genève, les bénéficiaires ou la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte, apportent la preuve, d’une façon satisfaisante pour le Bureau international, que ce délai n’a pas été respecté pour raison de guerre, de révolution, de désordre civil, de grève, de calamité naturelle, de perturbations dans les services postaux, d’une entreprise d’acheminement du courrier ou de communication électronique dues à des circonstances indépendantes de la volonté de l’administration compétente ou, dans le cas de l’art. 5.3) de l’Acte de Genève, des bénéficiaires ou d’une personne physique ou morale visée à l’art. 5.2)ii) de cet acte ou pour une autre cause de force majeure.
+
+<sup>2.</sup> L’inobservation d’un délai n’est excusée en vertu de la présente règle que si la preuve et l’acte visés à l’alinéa 1) sont reçus par le Bureau international, et accomplis devant celui-ci, dès qu’il est raisonnablement possible de le faire et au plus tard six mois après l’expiration du délai applicable.
 
 ###### Règle 3 Langues de travail
 
@@ -84,7 +90,7 @@ Adopté par l’Assemblée de l’Union de Lisbonne le 2 octobre 2018<br>Entré 
   - i) la Partie contractante d’origine;
   - ii) l’administration compétente qui présente la demande ou, dans le cas visé à l’art. 5.3) de l’Acte de Genève, les coordonnées des bénéficiaires ou de la personne physique ou morale visée à l’art. 5.2)ii) de cet Acte;
   - iii) les bénéficiaires, désignés de façon collective ou, si une désignation collective est impossible, de façon nominative, ou, dans le cas d’une demande régie par l’Acte de Genève, la personne physique ou morale habilitée en vertu de la législation de la Partie contractante d’origine à revendiquer les droits des bénéficiaires ou d’autres droits relatifs à l’appellation d’origine ou à l’indication géographique;
-  - iv) l’appellation d’origine ou l’indication géographique dont l’enregistrement est demandé, dans la langue officielle de la Partie contractante d’origine ou, si la Partie contractante d’origine a plusieurs langues officielles, dans la ou les langues officielles dans lesquelles l’appellation d’origine ou l’indication géographique figure dans l’enregistrement, l’acte ou la décision en vertu duquel la protection est accordée dans la Partie contractante d’origine[^2];
+  - iv) l’appellation d’origine ou l’indication géographique dont l’enregistrement est demandé, dans la langue officielle de la Partie contractante d’origine ou, si la Partie contractante d’origine a plusieurs langues officielles, dans la ou les langues officielles dans lesquelles l’appellation d’origine ou l’indication géographique figure dans l’enregistrement, l’acte ou la décision en vertu duquel la protection est accordée dans la Partie contractante d’origine[^3];
   - v) le produit ou les produits auxquels s’applique cette appellation d’origine ou cette indication géographique, aussi précisément que possible;
   - vi) l’aire géographique de production ou l’aire géographique d’origine du ou des produits;
   - vii) les données servant à identifier l’enregistrement, y compris sa date et, le cas échéant, son numéro, l’acte législatif ou réglementaire ou la décision judiciaire ou administrative en vertu duquel la protection est accordée à l’appellation d’origine ou à l’indication géographique dans la Partie contractante d’origine.
@@ -164,7 +170,7 @@ la date de l’enregistrement international est la date à laquelle la dernière
 
 1. Le Bureau international perçoit les taxes suivantes, payables en francs suisses:
 
-- i) taxe d’enregistrement international[^3]∗ 1000
+- i) taxe d’enregistrement international[^4]∗ 1000
 - ii) taxe pour chaque modification d’un enregistrement international 500
 - iii) taxe pour la fourniture d’un extrait du registre international 150
 - iv) taxe pour la fourniture d’une attestation ou de tout autre<br> renseignement par écrit sur le contenu du registre international 100
@@ -367,7 +373,7 @@ Toute notification du Bureau international visée dans le présent règlement d�
 
 ###### Règle 25 Entrée en vigueur; dispositions transitoires
 
-<sup>1.</sup> Le présent règlement d’exécution entre en vigueur le [*la date d’entrée en vigueur du présent règlement d’exécution coïncidera avec l’entrée en vigueur de l’Acte de Genève de l’Arrangement de Lisbonne sur les appellations d’origine et les indications géographiques*[^4]] et remplace, à compter de cette date, le règlement d’exécution de l’Acte de 1967 concernant la protection des appellations d’origine et leur enregistrement international en vigueur au 1<sup>er</sup> janvier 2016 (ci-après dénommé «règlement d’exécution de l’Arrangement»).
+<sup>1.</sup> Le présent règlement d’exécution entre en vigueur le [*la date d’entrée en vigueur du présent règlement d’exécution coïncidera avec l’entrée en vigueur de l’Acte de Genève de l’Arrangement de Lisbonne sur les appellations d’origine et les indications géographiques*[^5]] et remplace, à compter de cette date, le règlement d’exécution de l’Acte de 1967 concernant la protection des appellations d’origine et leur enregistrement international en vigueur au 1<sup>er</sup> janvier 2016 (ci-après dénommé «règlement d’exécution de l’Arrangement»).
 
 <sup>2.</sup>
 
@@ -377,6 +383,7 @@ Nonobstant l’al. 1):
 - ii) toute communication de refus, retrait de refus, déclaration d’octroi de la protection, notification d’invalidation des effets d’un enregistrement international dans une Partie contractante, période de transition accordée à des tiers, modification, renonciation à la protection ou radiation d’un enregistrement international effectué en vertu de l’Acte de 1967 qui a été reçu par le Bureau international avant la date visée à l’al. 1) est réputé, dans la mesure où il satisfait aux exigences du règlement d’exécution de l’Acte de 1967, satisfaire aux conditions applicables aux fins des règles 9.3), 11.3), 12.3), 13.2), 14.3), 15.3), 16.3) et 17.2), respectivement.
 
 [^1]: RS 0.232.111.14
-[^2]: L’application de la règle 5.2)a)iv) et de la règle 5.2)b) est subordonnée aux dispositions de la règle 3.3) et 4).
-[^3]: ∗ Pour un enregistrement international désignant une aire géographique située dans un pays de la catégorie des pays les moins avancés (PMA), conformément aux listes établies par l’Organisation des Nations Unies, la taxe est ramenée à 50% du montant prescrit (arrondi au nombre entier le plus proche). Dans ce cas, la taxe sera de 500 francs suisses pour un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA, et de 250 francs suisses pour chaque modification d’un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA. Ces réductions de taxes seront applicables pendant une durée de trois ans à compter de la date d’entrée en vigueur de l’Acte de Genève de l’Arrangement de Lisbonne.
-[^4]: Voir la décision de l’Assemblée de l’Union de Lisbonne figurant dans le document LI/A/34/4.
+[^2]: Introduite par la mod. adoptée par l’Assemblée de l’Union de Lisbonne le 8 déc. 2021, en vigueur depuis le 8 déc. 2021 (RO 2026 328).
+[^3]: L’application de la règle 5.2)a)iv) et de la règle 5.2)b) est subordonnée aux dispositions de la règle 3.3) et 4).
+[^4]: ∗ Pour un enregistrement international désignant une aire géographique située dans un pays de la catégorie des pays les moins avancés (PMA), conformément aux listes établies par l’Organisation des Nations Unies, la taxe est ramenée à 50% du montant prescrit (arrondi au nombre entier le plus proche). Dans ce cas, la taxe sera de 500 francs suisses pour un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA, et de 250 francs suisses pour chaque modification d’un enregistrement international désignant une aire géographique d’origine située dans un pays de la catégorie des PMA. Ces réductions de taxes seront applicables pendant une durée de trois ans à compter de la date d’entrée en vigueur de l’Acte de Genève de l’Arrangement de Lisbonne.
+[^5]: Voir la décision de l’Assemblée de l’Union de Lisbonne figurant dans le document LI/A/34/4.
