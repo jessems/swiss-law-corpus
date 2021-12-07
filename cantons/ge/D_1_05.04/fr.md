@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2021-05-05"
-source: "https://www.lexfind.ch/tolv/206430/fr"
+version: "2021-12-08"
+source: "https://www.lexfind.ch/tolv/218351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 
-Texte en vigueur
-Dernières modifications au 5 mai 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 8 décembre 2021
 
 Règlement sur la planification
 financière et le contrôle
@@ -75,10 +76,10 @@ Art. 6
 Processus de planification financière
 1 La planification financière comporte deux processus distincts :
 a) le processus d’élaboration du plan financier quadriennal;
-b) le processus d’élaboration du projet de budget.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
+b) le processus d’élaboration du projet de budget.
 2 Le calendrier administratif des processus, les rôles des intervenants ainsi que les principales étapes sont
 
 précisés par voie de directives transversales édictées par le département des finances et des ressources
@@ -142,7 +143,7 @@ Pilotage de l’action publique et contrôle de gestion
 
 Arborescence de l’action publique
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 1 L’arborescence des politiques publiques et des programmes est publiée en annexe du présent règlement. Elle
@@ -211,7 +212,7 @@ Budget de fonctionnement et droit des crédits
 Section 1
 
 Budget de fonctionnement
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 
@@ -276,7 +277,7 @@ a) le Conseil d’Etat, pour :
 la loi;
 b) le département des finances et des ressources humaines (6), pour les charges inférieures à 20 000 francs.
 En cas de désaccord, le Conseil d'Etat tranche;(4)
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 c) la commission des finances, pour tous les autres crédits supplémentaires relatifs au budget de
@@ -341,24 +342,27 @@ générales et les offices cantonaux(7) transversaux, sont responsables de leur 
 Chapitre IV
 
 Procédures en cas d’absence de vote de la loi budgétaire annuelle
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 Art. 25
 Principes et calcul des douzièmes provisoires
 1 Le montant des crédits budgétaires par programme figurant au dernier budget voté est mensualisé, chaque
 tranche constituant une autorisation mensuelle de dépense appelée douzième provisoire. (2)
-2 L’ensemble des natures budgétaires, à l’exception de celles mentionnées ci-après, constituent le périmètre
+2 Les charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle ne sont pas prises en
+compte dans l'établissement du montant mentionné à l'alinéa 1.(11)
+3 L’ensemble des natures budgétaires, à l’exception de celles mentionnées ci-après, constituent le périmètre
 d’application des douzièmes provisoires :
 a) les engagements découlant des dispositions du droit fédéral;
 b) les subventions aux personnes physiques faisant l’objet d’une loi de portée générale;
 c) les accords internationaux ou intercantonaux;
 d) les provisions, les dépréciations d’actifs et les amortissements;
 e) les intérêts financiers;
-f) les autres charges découlant de l’application des normes comptables.
-3 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits
-accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application. (2)
-4 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat.
+f) les autres charges découlant de l’application des normes comptables.(11)
+4 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits
+accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application,
+sauf s'ils concernent des charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle. (11)
+5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat. (11)
 Art. 26
 Exécution budgétaire sous le régime des douzièmes provisoires
 1 Le Conseil d’Etat peut engager les montants relevant de l’accomplissement de son activité ordinaire en
@@ -406,14 +410,16 @@ ainsi que des règlements qu’il adopte.
 2 On entend par conséquence financière tout effet que peut avoir un projet de loi ou de règlement sur le budget,
 sur le bilan ou sur les comptes d’investissement et de fonctionnement.
 Art. 30
+
 Préavis financiers
+Source SILGENEVE PUBLIC, 6
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 1 Tout projet de loi susceptible de générer des conséquences financières fait l’objet d’un préavis financier établi
+
 par le département concerné conformément aux modèles édictés par la direction générale des finances de
 l’Etat.
 2 Le préavis est de nature technique et vise à :
-silgeneve, 6
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 a) attester de la conformité du projet de loi au cadre légal, aux règlements et aux directives en vigueur en
 matière financière;
 b) informer le Conseil d’Etat de la prise en compte ou non des conséquences financières du projet de loi dans
@@ -452,7 +458,7 @@ l’information financière et extra-financière s’appliquant aux département
 Art. 34
 Compétences en matière de système de contrôle interne transversal
 La compétence de définir les systèmes de contrôle interne transversaux mentionnés à l’article 52 de la loi est
-déléguée aux directions générales et aux offices cantonaux(7) mentionnés à l’article 37 du présent règlement,
+déléguée aux directions générales et aux offices cantonaux (7) mentionnés à l’article 37 du présent règlement,
 chacun dans leur domaine de compétences.
 
 Chapitre VIII
@@ -479,14 +485,14 @@ budgétaires.
 Chapitre IX
 
 Compétences
+Source SILGENEVE PUBLIC, 7
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 
 Art. 36
 Conseil d’Etat
 1 Le Conseil d’Etat est notamment responsable :
 a) de la planification financière globale et de sa cohérence;
-silgeneve, 7
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 b) de l’éventuelle modification de la liste et de la définition des prestations, à l’intérieur d’un programme, lors
 de la préparation du budget de l’exercice suivant;
 c) de la conclusion de mandats de prestations avec les unités administratives prévus à l’article 28, alinéa 5,
@@ -499,7 +505,7 @@ Art. 37
 
 Directions générales et offices cantonaux(7) disposant de compétences à caractère
 transversal
-1 Les directions générales et les offices cantonaux (7) suivants exercent des compétences à caractère transversal
+1 Les directions générales et les offices cantonaux(7) suivants exercent des compétences à caractère transversal
 dans le cadre de l’application de la loi ainsi que du présent règlement :
 a) la direction générale des finances de l’Etat, dépendant du département des finances et des ressources
 humaines(6);
@@ -508,7 +514,7 @@ ressources humaines(6);
 c) l’office cantonal des bâtiments(7), dépendant du département des infrastructures(6);
 d) l’office cantonal des systèmes d’information et du numérique (7), dépendant du département des
 infrastructures(6).
-2 Les directions générales et les offices cantonaux(7) mentionnés à l’alinéa 1 doivent communiquer aux
+2 Les directions générales et les offices cantonaux (7) mentionnés à l’alinéa 1 doivent communiquer aux
 départements et autres entités les décisions relatives aux mécanismes financiers transversaux.
 Art. 38
 Direction générale des finances de l’Etat
@@ -546,13 +552,13 @@ a) du contrôle de gestion transversal en matière de bâtiments et de terrains;
 b) du système de contrôle interne transversal en matière de bâtiments et de terrains;
 c) de l’évaluation financière des bâtiments et terrains pour les comptes et la planification financière ainsi que
 pour les besoins internes de l’administration; dans ce cadre, il peut recourir à des experts externes;
+Source SILGENEVE PUBLIC, 8
+
+rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 d) de la communication à la direction générale des finances de l’Etat et aux autres départements concernés
 des opérations liées aux bâtiments et aux terrains susceptibles d’avoir des conséquences financières sur
 les comptes et la planification financière;
 e) de l’inventaire des bâtiments et des terrains;
-silgeneve, 8
-
-rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 f) du calcul du coût moyen des locaux dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées
 à la lettre d.
@@ -572,7 +578,7 @@ e) de l’inventaire des actifs corporels et incorporels des systèmes d’infor
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées
 à la lettre d.
-2 Pour le surplus, l’office cantonal des systèmes d’information et du numérique(7) exerce les compétences qui lui
+2 Pour le surplus, l’office cantonal des systèmes d’information et du numérique (7) exerce les compétences qui lui
 sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes d’information et de
 communication, du 26 juin 2013.
 Art. 42
@@ -612,14 +618,12 @@ Département du territoire(6)
 1 Le département du territoire(6), soit pour lui l’office de l’urbanisme, est notamment responsable :
 – de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et
 aux autres départements concernés des opérations en matière de modifications de limites de zones et des
-étapes ultérieures d’aménagement et de développement susceptibles d’avoir des conséquences
-financières pour les comptes et la planification financière.
-
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
+étapes ultérieures d’aménagement et de développement susceptibles d’avoir des conséquences
+financières pour les comptes et la planification financière.
 2 Le département du territoire(6), soit pour lui l’office cantonal du logement et de la planification foncière, est
-
 notamment responsable :
 a) de l’évaluation financière des terrains acquis et des dotations octroyées dans le cadre de la loi pour la
 construction de logements d’utilité publique, du 24 mai 2007, pour les comptes et la planification financière;
@@ -633,10 +637,10 @@ de logements d’utilité publique, du 24 mai 2007;
 d) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées
 à la lettre b.
 Département des infrastructures(6)
-3 Le département des infrastructures (6), soit pour lui l’office cantonal du génie civil(7), est notamment responsable :
+3 Le département des infrastructures(6), soit pour lui l’office cantonal du génie civil(7), est notamment responsable :
 a) de l’évaluation financière des ouvrages et infrastructures de génie civil pour les comptes et la planification
 financière. Dans ce cadre, il peut recourir à des experts externes;
-b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments(7) et
+b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et
 aux autres départements concernés des opérations liées aux ouvrages et infrastructures de génie civil
 susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
 c) de l’inventaire des ouvrages et infrastructures de génie civil;
@@ -677,15 +681,12 @@ C Cohésion sociale
 C01 Mesures et soutien financier individuel en matière d'action sociale
 C02 Soutien financier individuel en faveur des personnes âgées
 C03 Actions et soutien financier individuel en faveur des personnes handicapées
-C04 Soutien à la famille et à l'intégration
-C05 Actions en matière d’asile et de migration
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
-C06
-
-Protection des personnes adultes sous curatelle
-
+C04 Soutien à la famille et à l'intégration
+C05 Actions en matière d’asile et de migration
+C06 Protection des personnes adultes sous curatelle
 D Culture, sport et loisirs
 D01 Culture
 D02 Sport et loisirs
@@ -730,8 +731,7 @@ M Mobilité
 M01 Transport et mobilité
 M02 Infrastructures routières et de transports publics
 M03 Admission à la circulation routière et à la navigation
-
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 
@@ -759,6 +759,8 @@ Modifications :
 8. a. : 27A
 9. n.t. : 5
 10. n.t. : annexe (sous-titre, lettres A, I, L)
+11. n. : (d. : 25/2-4 >> 25/3-5) 25/2;
+n.t. : 25/4
 
 Date
 d'adoption
@@ -791,9 +793,11 @@ vigueur
 18.12.2019
 19.08.2020
 30.04.2021
+01.12.2021
 
 21.12.2019
 26.08.2020
 05.05.2021
+08.12.2021
 
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
