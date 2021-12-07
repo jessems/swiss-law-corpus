@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201242/fr"
+version: "2021-12-08"
+source: "https://www.lexfind.ch/tolv/218355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
-Texte en vigueur
-Dernières modifications au 27 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 8 décembre 2021
 
 Règlement sur l'établissement
 des états financiers
@@ -75,10 +76,11 @@ Art. 4(6)
 
 Application des référentiels comptables
 Référentiel comptable principal
-1 Le référentiel comptable principal doit être appliqué par :
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
+1 Le référentiel comptable principal doit être appliqué par :
+
 a) l'Etat;
 b) les entités consolidées.
 Référentiels comptables subsidiaires
@@ -118,19 +120,16 @@ Normes IPSAS
 Normes applicables
 1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2019, à savoir les normes
 IPSAS 1 à 5, 9 à 14, 16 à 24 et 26 à 40.(12)
-Normes non applicables par anticipation
-2 Les normes IPSAS 41 et 42 ainsi que les améliorations publiées postérieurement à l'entrée en vigueur du
-présent règlement ne sont pas applicables par anticipation.(12)
 Liste
-3 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le
-régime qui leur est applicable.
+2 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le
+régime qui leur est applicable.(15)
 Art. 7
 Dérogations aux normes IPSAS
 Les dérogations aux normes IPSAS pour l'établissement des états financiers sont les suivantes :
 a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi ne sont pas comptabilisés
 selon la norme IPSAS 39;(8)
 b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des
-principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20);(12)
+principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20); (12)
 c) les mises à disposition de moyens à titre gratuit ou à des conditions préférentielles ne sont pas
 comptabilisées dans les états financiers (IPSAS 23 et 29);(12)
 d) les moins-values réalisées lors d'aliénations d'immeubles au titre d'apports en nature effectués par l'Etat
@@ -139,16 +138,16 @@ appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17). 
 Art. 7A(2) Information financière liée aux dérogations
 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
 a) l'incidence de la dérogation à la norme IPSAS 39 se basant sur les données produites par les caisses de
-pension (taux de couverture, capitaux de prévoyance, découvert).(8) Les autres entités ne sont pas tenues
+pension (taux de couverture, capitaux de prévoyance, découvert). (8) Les autres entités ne sont pas tenues
 de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire
 mention, pour autant qu'elles se fondent sur des données produites par les caisses de pension et que
 l'information fournie n'induise pas en erreur l'utilisateur des états financiers;
-silgeneve, 2
-
-rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 b) l'incidence de la dérogation aux normes IPSAS 23 et 29, évaluée selon les modalités définies à l'article 8,
 alinéa 2. Les autres entités sont également tenues de mentionner l'incidence de cette dérogation dans
 leurs états financiers;(6)
+Source SILGENEVE PUBLIC, 2
+
+rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 c) l'incidence de la dérogation à la norme IPSAS 17, selon les moins-values non comptabilisées l'année en
 cours.(6)
 
@@ -206,13 +205,14 @@ Art. 13C(3) Financements spéciaux et fonds affectés
 1 Les fonds affectés et financements spéciaux énumérés à l'annexe IV, faisant partie intégrante du présent
 règlement, sont gérés au bilan sans passage par les comptes de résultat ou d'investissement de l'Etat (approche
 dite « bilan/bilan »). Ils font l'objet d'une comptabilité distincte.
-silgeneve, 3
+2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée
+selon les règles édictées par le département des finances et des ressources humaines (7).
+
+Source SILGENEVE PUBLIC, 3
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée
-
-selon les règles édictées par le département des finances et des ressources humaines (7).
 3 Lorsqu'un fonds ou un financement spécial est dissous en raison de l'abrogation de la loi qui l'instituait, son
+
 produit éventuel est liquidé.(6)
 Art. 13D(3) Libéralités de tiers affectées
 1 On entend par libéralités de tiers au sens du présent article les dispositions à titre gratuit effectuées par des
@@ -226,7 +226,7 @@ plus exécuter la charge.
 4 Les libéralités dont seuls les produits font l'objet d'une affectation peuvent voir leur capital entamé lorsque les
 dépenses engendrées ne sont plus couvertes.
 5 Les libéralités effectuées sous la forme d'un bien mobilier ou immobilier peuvent être évaluées à la juste valeur
-directement par les fonds propres. Les réévaluations peuvent être effectuées au plus une fois tous les 5 ans. (6)
+directement par les fonds propres. Les réévaluations peuvent être effectuées au plus une fois tous les 5 ans.(6)
 6 Les libéralités de tiers affectées dont le bénéficiaire est l'Etat sont gérées au bilan sans passage par les
 comptes de résultat ou d'investissement, à concurrence de la part qui ne concerne pas le financement d’une
 prestation faisant partie de l’arborescence des prestations de l'Etat.(6)
@@ -269,16 +269,15 @@ plan financier à moyen terme, approuvé par les organes compétents.
 3 Les estimations effectuées dans le plan financier de l'entité doivent être cohérentes avec celles du plan
 financier quadriennal de l'Etat.
 4 Il revient au département chargé de la surveillance de l'entité concernée de s'assurer de cette cohérence.
-silgeneve, 4
-
-rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
 Chapitre V
 
 (3)
 
 Organisation et compétences
+Source SILGENEVE PUBLIC, 4
 
+rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 Art. 18
 Bouclement des comptes
 1 L'Etat et les entités du périmètre de consolidation effectuent le bouclement annuel de leurs comptes au 31
@@ -325,9 +324,10 @@ Art. 23
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Annexe I
-A.
 
 Périmètre de consolidation
+
+A.
 
 Tableau des entités consolidées
 
@@ -341,6 +341,7 @@ Entités consolidées
 4
 5
 6
+7
 
 Etablissements de droit public
 Services industriels de Genève (SIG)
@@ -349,6 +350,8 @@ Aéroport international de Genève (AIG)
 Transports publics genevois (TPG)
 Université de Genève (UNIGE)
 Hospice général (HG)
+Institution genevoise de maintien à
+domicile(14) (IMAD)
 
 Méthode de
 consolidation
@@ -358,13 +361,10 @@ Intégration globale
 Intégration globale
 Intégration globale
 Intégration globale
-silgeneve, 5
+Intégration globale
+Source SILGENEVE PUBLIC, 5
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-7
-
-Institution genevoise de maintien à
-domicile(14) (IMAD)
 Fondations de droit public
 Etablissements publics pour l’intégration
 (EPI)
@@ -374,7 +374,7 @@ Fondation des parkings (FdP)
 9
 10
 
-12
+13
 
 Fondation pour les terrains industriels de
 Genève (FTI)
@@ -382,27 +382,31 @@ Fondation pour la promotion du logement
 bon marché et de l'habitat coopératif
 (FPLC)
 Fondations immobilières de droit public
+Fondation PAV (Praille-Acacias-Vernets)
+(FPAV)
 Fondation HBM Camille Martin
-
-13
-
-Fondation HBM Emma Kammacher
 
 14
 
-Fondation HBM Jean Dutoit
+Fondation HBM Emma Kammacher
 
 15
 
-Fondation HBM Emile Dupont
+Fondation HBM Jean Dutoit
 
 16
+
+Fondation HBM Emile Dupont
+
+17
 
 Fondation René et Kate Block
 
 11
 
-18
+12
+
+19
 
 Fondation de droit privé
 Fondation des immeubles pour les
@@ -410,13 +414,12 @@ organisations internationales (FIPOI)
 Sociétés anonymes(3)
 Palexpo SA
 
-19
+20
 
 Ports Francs et Entrepôts de Genève SA
 
-17
+18
 
-Intégration globale
 Intégration
 globale(12)
 Intégration
@@ -426,21 +429,23 @@ globale(12)
 Intégration
 globale(12)
 Intégration
-globale(12)
+globale(15)
 Intégration
-globale(12)
+globale(15)
 Intégration
-globale(12)
+globale(15)
 Intégration
-globale(12)
+globale(15)
 Intégration
-globale(12)
+globale(15)
+Intégration
+globale(15)
 Mise en
-équivalence(12)
+équivalence(15)
 Intégration
-globale(12)
+globale(15)
 Intégration
-globale(12)
+globale(15)
 
 B.
 Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
@@ -485,7 +490,8 @@ Publiée, en vigueur
 Publiée, en vigueur
 
 Publiée, en vigueur
-silgeneve, 6
+
+Source SILGENEVE PUBLIC, 6
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
@@ -614,6 +620,7 @@ Publiée, en vigueur
 Publiée, en vigueur
 Publiée, en vigueur
 Publiée, en vigueur
+
 Publiée, en vigueur(6)
 Publiée, en vigueur(6)
 Publiée, en vigueur(6)
@@ -623,7 +630,7 @@ Publiée, en vigueur(6)
 
 Publiée, en vigueur(6)
 Publiée, en vigueur(8)
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
@@ -631,26 +638,10 @@ N°
 40
 
 Libellé
-
-41
-
 Regroupements d'entreprises
 dans le secteur public
-Instruments financiers
-
-42
-
-Avantages sociaux
 
 Annexe III
-N°
-1
-2
-3
-4
-5
-6
-7
 
 8
 9
@@ -663,20 +654,27 @@ N°
 15
 16
 17
-
 18
-19
 
-Statut au 01.01.2019(12)
+19
+20
+
 Publiée, en vigueur(12)
-Publiée, non en vigueur
-(non applicable par
-anticipation)(8)
-Publiée, non en vigueur
-(non applicable par
-anticipation)(12)
 
 Référentiels comptables applicables aux entités
+
+N°
+
+1
+2
+3
+4
+5
+6
+7
+
+Statut au 01.01.2019(12)
+
 Référentiel
 comptable
 
@@ -698,6 +696,8 @@ Genève (FTI)
 Fondation pour la promotion du logement bon
 marché et de l'habitat coopératif (FPLC)
 Fondations immobilières de droit public
+Fondation PAV (Praille-Acacias-Vernets)
+(FPAV)
 Fondation HBM Camille Martin
 Fondation HBM Emma Kammacher
 Fondation HBM Jean Dutoit
@@ -721,44 +721,50 @@ IPSAS*(12)
 IPSAS*(12)
 IFRS(12)
 IPSAS*(12)
-IPSAS*(12)
-IPSAS*(12)
-IPSAS*(12)
-IPSAS*(12)
-IPSAS*(12)
 
-IPSAS*(12)
+IPSAS*(15)
+IPSAS*(15)
+IPSAS*(15)
+IPSAS*(15)
+IPSAS*(15)
+IPSAS*(15)
 
-IPSAS*(12)
+IPSAS*(15)
+
+IPSAS*(15)
 IFRS pour
-les PME(12)
-IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement(6)
-Annexe IV(3) Fonds affectés et financements spéciaux gérés au bilan dans une comptabilité distincte
+les PME(15)
+IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement (6)
+Annexe IV(3) Fonds affectés et financements spéciaux(15)
 N°
 
 Dénomination
+
+Référence légale
 
 1
 
 Fonds cantonal pour la gestion des
 déchets
 
-Référence légale
+2
+
+Fonds viti-vinicole
+
 L 1 20
 Loi sur la gestion des
 déchets (LGD), du 20
 mai 1999
-silgeneve, 8
+M 2 50
+Loi sur la viticulture
+(LVit), du 17 mars 2000
+Source SILGENEVE PUBLIC, 8
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
 N°
 
 Dénomination
-
-2
-
-Fonds viti-vinicole
 
 3
 
@@ -777,37 +783,36 @@ formation professionnelle
 
 6
 
-Fonds constitué aux fins
-d’améliorer les conditions sociales
-de la profession de chauffeur de
-taxi
-
-7
-
 Fonds de compensation des
 mesures d'aménagement du
 territoire
 
-8
+7
 
 Fonds énergie des collectivités
 publiques
 
-9
+8
 
 Fonds de compensation des
 prestations cantonales en cas
 d'incapacité passagère, totale ou
 partielle de travail – PCM
 
-10
+9
 
 Fonds de mise en œuvre LTVTC
 
+10
+
+Fonds forestier cantonal
+
+11
+
+Fonds de compensation pour les
+arbres
+
 Référence légale
-M 2 50
-Loi sur la viticulture
-(LVit), du 17 mars 2000
 M 2 05
 Loi sur la promotion de
 l'agriculture (LPromAgr),
@@ -826,20 +831,12 @@ pour chaque centre de
 formation professionnelle
 (LFPCFP), du
 14 novembre 2014
-H 1 30
-Loi sur les taxis et
-limousines (transport
-professionnel de
-personnes au moyen de
-voitures automobiles)
-(LTaxis), du 21 janvier
-2005
 L 1 30
 Loi d'application de la loi
 fédérale sur
 l'aménagement du
 territoire (LaLAT), du
-4 juin 1987
+4 juin 1987(15)
 L 2 35
 Loi sur l’organisation des
 Services industriels de
@@ -852,46 +849,32 @@ des énergies
 renouvelables et les
 économies d’énergie
 (LFDER), du 20
-novembre 1998(4)
+novembre 1998(15)
 J 2 20
 Loi en matière de
 chômage (LMC), du 11
-novembre 1983(4)
+novembre 1983(15)
 H 1 31
 Loi sur les taxis et les
 voitures de transport
-silgeneve, 9
+avec chauffeur (LTVTC),
+du 13 octobre 2016(15)
+M 5 10
+Loi sur les forêts
+(LForêts), du 20 mai
+1999(15)
+M 5 15
+Loi sur la biodiversité
+(LBio), du 14 septembre
+2012(15)
+
+Source SILGENEVE PUBLIC, 9
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-
-N°
-
-Dénomination
-
-11
-
-Fonds forestier cantonal
-
-12
-
-Fonds de compensation pour les
-arbres
 
 RSG
 
 Intitulé
-
-Référence légale
-avec chauffeur (LTVTC),
-du 13 octobre 2016(5)
-M 5 10
-Loi sur les forêts
-(LForêts), du 20 mai
-1999(11)
-M 5 15
-Loi sur la biodiversité
-(LBio), du 14 septembre
-2012(13)
 
 D 1 05.15 R sur l'établissement des états
 financiers
@@ -934,6 +917,21 @@ a. : annexe II (ch. 25)
 11. n. : annexe IV (ch. 11)
 12. n. : (d. : annexe I (tableau A, ch. 8-18) >>
 annexe I (tableau A, ch. 9-19)) annexe I
+(tableau A, ch. 8), annexe II (ch. 42),
+(d. : annexe III (ch. 8-18) >> annexe III
+(ch. 9-19)) annexe III (ch. 8);
+n.t. : 6/1, 6/2, annexe II (barre de titre,
+ch. 40);
+a. : 7/b (d. : 7/c-e >> 7/b-d)
+13. n. : annexe IV (ch. 12)
+14. n.t. : rectification selon 7C/1, B 2 05
+(annexe I (tableau A, ch. 7), annexe III
+(ch. 7))
+15. n. : (d. : annexe I (tableau A, ch. 12-19)
+>> annexe I (tableau A, ch. 13-20))
+annexe I (tableau A, ch. 12),
+(d. : annexe III (ch. 12-19) >> annexe III
+(ch. 13-20)) annexe III (ch. 12);
 
 Date
 d'adoption
@@ -984,19 +982,6 @@ vigueur
 
 01.10.2019
 18.12.2019
-silgeneve, 10
-
-rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-(tableau A, ch. 8), annexe II (ch. 42),
-(d. : annexe III (ch. 8-18) >> annexe III
-(ch. 9-19)) annexe III (ch. 8);
-n.t. : 6/1, 6/2, annexe II (barre de titre,
-ch. 40);
-a. : 7/b (d. : 7/c-e >> 7/b-d)
-13. n. : annexe IV (ch. 12)
-14. n.t. : rectification selon 7C/1, B 2 05
-(annexe I (tableau A, ch. 7), annexe III
-(ch. 7))
 
 22.01.2020
 27.03.2021
@@ -1004,4 +989,17 @@ a. : 7/b (d. : 7/c-e >> 7/b-d)
 29.01 2020
 27.03.2021
 
-silgeneve, 11
+01.12.2021
+
+08.12.2021
+
+Source SILGENEVE PUBLIC, 10
+
+rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
+n.t. : annexe IV (intitulé);
+a. : 6/2 (d. : 6/3 >> 6/2), annexe II
+(ch. 41, 42), annexe IV (ch. 6)
+(d. : annexe IV (ch. 7-12) >> annexe IV
+(ch. 6-11))
+
+Source SILGENEVE PUBLIC, 11
