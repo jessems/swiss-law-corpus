@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.20"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2021-12-02"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.20/versions/2280/show_as_json"
+version: "2021-12-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.20/versions/2291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der COVID-19-Epidemie
 
 (COVID-19-Verordnung)
 
-Vom 1. Juni 2021 (Stand 2. Dezember 2021)
+Vom 1. Juni 2021 (Stand 10. Dezember 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -45,21 +45,11 @@ beschliesst:
 - b) zu dessen Kapazitäten zur Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Art. 33 EpG[^7] sowie
 - c) zu dessen Kapazitäten in der Gesundheitsversorgung, um sowohl COVID-19-Patientinnen und -Patienten als auch andere Patientinnen und Patienten uneingeschränkt versorgen zu können, unter Einschluss der Durchführung medizinisch nicht dringender Eingriffe.
 
-###### § 3 \* Massnahmen in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben
-
-<sup>1</sup> Jede Person muss in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben eine Gesichtsmaske tragen.
-
-<sup>2</sup> Diese Regelung gilt auch für Veranstaltungen, deren Zugang auf Personen mit einem Zertifikat beschränkt ist.
-
-<sup>3</sup> Von der Pflicht nach Abs. 1 ausgenommen sind folgende Personen:
-
-- a) Kinder vor ihrem 12. Geburtstag;
-- b) Personen, die sich in einem Restaurationsbetrieb zum Zweck der Konsumation an einem Tisch niedergelassen haben;
-- c) Personen, die aufgrund der Bestimmungen des Bundesrechts von der Maskentragepflicht ausgenommen sind. Abs. 2 ist vorbehalten.
+###### § 3 \* …
 
 ###### § 4 \* Massnahmen in Schulen ab Primarstufe
 
-<sup>1</sup> In den Innenräumen der Schulen ab Primarstufe muss jede Person eine Gesichtsmaske tragen.
+<sup>1</sup> In den Innenräumen der Schulen ab Primarstufe muss jede Person eine Gesichtsmaske tragen. \*
 
 <sup>2</sup> Keine Maskentragepflicht nach Abs. 1 gilt:
 
@@ -81,6 +71,8 @@ GS 2021/029
 | 30.11.2021 | 02.12.2021 | § 1 Abs. 4 | aufgehoben | GS 2021/063 |
 | 30.11.2021 | 02.12.2021 | § 3 | eingefügt | GS 2021/063 |
 | 30.11.2021 | 02.12.2021 | § 4 | eingefügt | GS 2021/063 |
+| 07.12.2021 | 10.12.2021 | § 3 | aufgehoben | GS 2021/070 |
+| 07.12.2021 | 10.12.2021 | § 4 Abs. 1 | geändert | GS 2021/070 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -93,7 +85,9 @@ GS 2021/029
 | § 1 Abs. 1, c) | 30.11.2021 | 02.12.2021 | geändert | GS 2021/063 |
 | § 1 Abs. 4 | 30.11.2021 | 02.12.2021 | aufgehoben | GS 2021/063 |
 | § 3 | 30.11.2021 | 02.12.2021 | eingefügt | GS 2021/063 |
+| § 3 | 07.12.2021 | 10.12.2021 | aufgehoben | GS 2021/070 |
 | § 4 | 30.11.2021 | 02.12.2021 | eingefügt | GS 2021/063 |
+| § 4 Abs. 1 | 07.12.2021 | 10.12.2021 | geändert | GS 2021/070 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
