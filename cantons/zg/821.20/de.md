@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.20"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2021-12-02"
-source: "https://www.lexfind.ch/tolv/210676/de"
+version: "2021-12-10"
+source: "https://www.lexfind.ch/tolv/211113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33481"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über Massnahmen zur Bekämpfung der COVID-19Epidemie
 (COVID-19-Verordnung)
-Vom 1. Juni 2021 (Stand 2. Dezember 2021)
+Vom 1. Juni 2021 (Stand 10. Dezember 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
@@ -72,24 +72,12 @@ Patienten uneingeschränkt versorgen zu können, unter Einschluss der
 Durchführung medizinisch nicht dringender Eingriffe.
 § 3*
 
-Massnahmen in öffentlich zugänglichen Innenräumen von
-Einrichtungen und Betrieben
-1
-Jede Person muss in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben eine Gesichtsmaske tragen.
-2
-Diese Regelung gilt auch für Veranstaltungen, deren Zugang auf Personen
-mit einem Zertifikat beschränkt ist.
-3
-Von der Pflicht nach Abs. 1 ausgenommen sind folgende Personen:
-a) Kinder vor ihrem 12. Geburtstag;
-b) Personen, die sich in einem Restaurationsbetrieb zum Zweck der Konsumation an einem Tisch niedergelassen haben;
-c) Personen, die aufgrund der Bestimmungen des Bundesrechts von der
-Maskentragepflicht ausgenommen sind. Abs. 2 ist vorbehalten.
+…
+
 § 4*
 Massnahmen in Schulen ab Primarstufe
 1
-In den Innenräumen der Schulen ab Primarstufe muss jede Person eine
-Gesichtsmaske tragen.
+In den Innenräumen der Schulen ab Primarstufe muss jede Person eine Gesichtsmaske tragen. *
 2
 Keine Maskentragepflicht nach Abs. 1 gilt:
 a) für den Unterricht, wenn dieser sitzend am Pult erfolgt;
@@ -114,6 +102,8 @@ Beschluss
 30.11.2021
 30.11.2021
 30.11.2021
+07.12.2021
+07.12.2021
 
 Inkrafttreten
 01.06.2021
@@ -124,6 +114,8 @@ Inkrafttreten
 02.12.2021
 02.12.2021
 02.12.2021
+10.12.2021
+10.12.2021
 
 Element
 Erlass
@@ -134,6 +126,8 @@ Ingress
 § 1 Abs. 4
 §3
 §4
+§3
+§ 4 Abs. 1
 
 Änderung
 Erstfassung
@@ -144,6 +138,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 2021/029
@@ -154,6 +150,8 @@ GS 2021/063
 GS 2021/063
 GS 2021/063
 GS 2021/063
+GS 2021/070
+GS 2021/070
 
 3
 
@@ -168,7 +166,9 @@ Ingress
 § 1 Abs. 1, c)
 § 1 Abs. 4
 §3
+§3
 §4
+§ 4 Abs. 1
 
 4
 
@@ -180,7 +180,9 @@ Beschluss
 30.11.2021
 30.11.2021
 30.11.2021
+07.12.2021
 30.11.2021
+07.12.2021
 
 Inkrafttreten
 01.06.2021
@@ -190,7 +192,9 @@ Inkrafttreten
 02.12.2021
 02.12.2021
 02.12.2021
+10.12.2021
 02.12.2021
+10.12.2021
 
 Änderung
 Erstfassung
@@ -200,7 +204,9 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2021/029
@@ -210,4 +216,6 @@ GS 2021/063
 GS 2021/063
 GS 2021/063
 GS 2021/063
+GS 2021/070
 GS 2021/063
+GS 2021/070
