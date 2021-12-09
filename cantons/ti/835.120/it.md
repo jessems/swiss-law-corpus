@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "835.120"
 title: "Decreto esecutivo che stabilisce le indennità ai corpi pompieri"
 lang: "it"
-version: "2021-05-07"
-source: "https://www.lexfind.ch/tolv/206479/it"
+version: "2021-12-10"
+source: "https://www.lexfind.ch/tolv/211102/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20967"
 format: "pdf"
 ---
@@ -95,9 +95,8 @@ bosco.
 3Il tempo effettivo impiegato dev’essere arrotondato alla mezz’ora superiore quando sorpassa i quindici
 minuti; se esso non supera 1 quarto d’ora dev’essere arrotondato alla mezz’ora inferiore.
 4Per ogni intervento è corrisposto, ai singoli partecipanti, il soldo minimo di un’ora e mezzo.
-5Per la sussistenza, pranzi e cene, vengono versate le indennità previste dal Regolamento concernente
-le indennità ai dipendenti dello Stato e agli altri rappresentanti in organi cantonali del 05.02.97 nei
-seguenti casi:
+5Per la sussistenza, pranzi e cene, vengono versate le indennità previste dal regolamento
+concernente le indennità ai dipendenti dello Stato del 27 settembre 2011 nei seguenti casi:7
 –
 per ogni intervento dopo le 12.00 (comprese), se la partenza non avviene dopo le 13.00;
 –
@@ -132,12 +131,13 @@ l)
 fr. 20.–
 per ricarica di ogni estintore;
 m) fr. 16.–
-per tubo, per la riparazione e l’adattamento del raccordo.7
+per tubo, per la riparazione e l’adattamento del raccordo;8
+n) fr. 8.– per il ripristino di un dispositivo polmonare (erogatore).9
 2Per quanto non previsto dal seguente decreto, per prestazioni speciali, valgono le tariffe riconosciute
 dalla Società svizzera impresari costruttori, Sezione Ticino.
 Manutenzione automezzi e attrezzature antincendio
 a) per incendi
-Art. 48
+Art. 410
 Per la manutenzione del perfetto stato d’esercizio degli automezzi e delle attrezzature di
 proprietà del Fondo Incendi in dotazione ai Corpi, vengono versate al Comune, al Corpo o al Consorzio,
 alla fine di ogni anno, le seguenti indennità:
@@ -151,22 +151,25 @@ combustione;
 g) fr. 120.– per apparecchio per la protezione della respirazione ad aria compressa (controlli);
 h) fr. 280.– per apparecchio per la protezione della respirazione a circuito chiuso (controlli).
 b) per inquinamento
+
+Frase modificata dal DE 7.12.2021; in vigore dal 10.12.2021 - BU 2021, 366.
+Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+9 Lett. introdotta dal DE 7.12.2021; in vigore dal 10.12.2021 - BU 2021, 366.
+10 Art. modificato dal DE 19.11.2003; in vigore dal 1.1.2004 - BU 2003, 328.
+7
+8
+
+2
+
+835.120
 Art. 5
 Resta riservata al Consiglio di Stato la facoltà di stipulare convenzioni particolari per indennità
 forfetarie da corrispondere ai Corpi pompieri, in particolare per quanto attiene alla manutenzione degli
 autoveicoli, delle attrezzature ed alla garanzia del servizio per interventi in caso d’inquinamento.
-7
-8
-
-Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
-Art. modificato dal DE 19.11.2003; in vigore dal 1.1.2004 - BU 2003, 328.
-2
-
-835.120
 Riparazione e controlli
 a) riparazioni
-1Le riparazioni dei meccanici cantonali, operanti presso l’officina del corpo pompieri di
-Art. 69
+1Le riparazioni dei meccanici cantonali, operanti presso l’Officina del corpo pompieri di
+Art. 611
 Lugano, per le riparazioni dei veicoli, aggregati e attrezzi in dotazione ai corpi pompieri, sono retribuite
 in ragione di fr. 58.– all’ora (uso dell’Officina e piccolo materiale compreso); la fatturazione delle
 prestazioni deve avvenire sulla base di cartelle di lavoro, da allegare alla fattura.
@@ -189,17 +192,17 @@ Adeguamento delle indennità
 Art. 7
 punti 105 dell’indice nazionale dei prezzi al consumo; il Dipartimento delle finanze e dell’economia
 d’intesa con il Dipartimento del territorio è autorizzato ad adeguarle ogni qualvolta l’aumento dell’indice sarà
-stato di almeno il 10%.10
+stato di almeno il 10%.12
 2Il Dipartimento delle finanze e dell’economia d’intesa con il Dipartimento del territorio, è pure autorizzato
 ad adeguare le indennità per l’uso dei mezzi meccanici in base al costo del carburante.
 Finanziamento
 1In caso di inquinamenti e incidenti chimici il versamento delle indennità ai corpi pompieri,
-Art. 811
+Art. 813
 compresi i relativi oneri sociali, e delle spese degli interventi, così come il loro recupero presso i
 responsabili, è di competenza della Sezione per la protezione dell’aria, dell’acqua e del suolo.
 2Per gli altri interventi il versamento delle indennità ai corpi pompieri, compresi i relativi oneri sociali, e delle
 spese, è di competenza dell’Ufficio della difesa contro gli incendi.
-Entrata in vigore12
+Entrata in vigore14
 Art. 9
 Il presente decreto, che abroga quello del 12 dicembre 1990, è pubblicato nel Bollettino
 ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra in vigore con effetto 1° gennaio 1995.
@@ -207,10 +210,9 @@ Pubblicato nel BU 1994, 654.
 
 Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
 Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
-11 Art. modificato dal DE 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
-12 Nota marginale introdotta dal DE 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
-9
-
-10
+13 Art. modificato dal DE 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
+14 Nota marginale introdotta dal DE 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
+11
+12
 
 3
