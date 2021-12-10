@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.141"
 title: "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)"
 lang: "de"
-version: "2021-04-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2224/show_as_json"
+version: "2021-12-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32620"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)
 
-Vom 18. Mai 2020 (Stand 10. April 2021)
+Vom 18. Mai 2020 (Stand 11. Dezember 2021)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>1</sup> Zuständig für die Bearbeitung der Gesuche ist das Amt für Sport und Gesundheitsförderung (Anlaufstelle). Die Gesuche werden in einem ersten Schritt formal auf die Anspruchsberechtigung geprüft. Im Anschluss werden formal zugelassene Gesuche inhaltlich geprüft. Geprüft wird insbesondere, ob die beantragte Summe plausibel und nachvollziehbar ist. \*
 
-<sup>2</sup> Es kann eine maximale Finanzhilfe von 100 000 Franken pro Antragsteller bzw. Antragstellerin ausgerichtet werden.
+<sup>2</sup> Es kann eine maximale Finanzhilfe von 150 000 Franken pro Antragsteller bzw. Antragstellerin ausgerichtet werden. \*
 
 <sup>3</sup> Erfüllt der Gesuchsteller die formalen und inhaltlichen Kriterien, beantragt das Amt für Sport und Gesundheitsförderung 80 Prozent der anrechenbaren Schadenssumme via Sportfonds (GD3300.0001 «Massnahmen Coronavirus (COVID-19)» als Soforthilfe bei der zuständigen Instanz. \*
 
@@ -110,6 +110,7 @@ GS 2020/026
 | 01.04.2021 | 10.04.2021 | § 4 Abs. 1 | geändert | GS 2021/016 |
 | 01.04.2021 | 10.04.2021 | § 7 Abs. 1, b) | geändert | GS 2021/016 |
 | 01.04.2021 | 10.04.2021 | § 7 Abs. 1, c) | aufgehoben | GS 2021/016 |
+| 24.11.2021 | 11.12.2021 | § 6 Abs. 2 | geändert | GS 2021/067 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -120,6 +121,7 @@ GS 2020/026
 | § 4 Abs. 1 | 01.04.2021 | 10.04.2021 | geändert | GS 2021/016 |
 | § 5 Abs. 2 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 6 Abs. 2 | 24.11.2021 | 11.12.2021 | geändert | GS 2021/067 |
 | § 6 Abs. 3 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 5 | 01.02.2021 | 06.02.2021 | eingefügt | GS 2021/008 |
 | § 7 Abs. 1, b) | 01.04.2021 | 10.04.2021 | geändert | GS 2021/016 |
