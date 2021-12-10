@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2021-12-03"
-source: "https://www.lexfind.ch/tolv/211031/de"
+version: "2021-12-11"
+source: "https://www.lexfind.ch/tolv/211107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss betreffend
 die Massnahmen zur Bekämpfung der
 Corona-Pandemie
 (StKB COVID-19)
-vom 14. April 2020 (Stand 3. Dezember 2021)
+vom 14. April 2020 (Stand 11. Dezember 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 3 lit. d und Art. 34 des Gesundheitsgesetzes vom 26. April 1998
@@ -197,7 +197,10 @@ Art. 10 *
 
 Art. 10a * Maskenpflicht an Veranstaltungen
 Jede Person trägt während einer Veranstaltung, an Märkten sowie an
-Fach- und Publikumsmessen eine Gesichtsmaske; diese Pflicht gilt unabhängig davon, ob eine Zertifikatspflicht besteht.
+Fach- und Publikumsmessen eine Gesichtsmaske. Diese Pflicht gilt auch
+dann, wenn eine Zertifikatspflicht (3G) besteht; ist der Zugang auf Personen
+mit einem Impf- oder Genesungszertifikat (2G) beschränkt, kann auf eine
+Maske verzichtet werden. *
 1
 
 Die Begriffe Veranstaltung, Märkte, Fach- und Publikumsmessen entsprechen jenen gemäss der COVID-19-Verordnung besondere Lage.
@@ -214,7 +217,6 @@ d)
 e)
 f)
 g)
-
 4
 
 Kinder vor ihrem 12. Geburtstag;
@@ -790,6 +792,16 @@ eingefügt
 
 2021-39
 
+09.12.2021
+
+11.12.2021
+
+Art. 10a Abs. 1
+
+geändert
+
+2021-40
+
 8
 
 120.001
@@ -1232,6 +1244,16 @@ Art. 10a
 eingefügt
 
 2021-39
+
+Art. 10a Abs. 1
+
+09.12.2021
+
+11.12.2021
+
+geändert
+
+2021-40
 
 Art. 10b
 
