@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-04"
-source: "https://www.lexfind.ch/tolv/211056/de"
+version: "2021-12-11"
+source: "https://www.lexfind.ch/tolv/211106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über zusätzliche Massnahmen des Kantons Aargau zur
 Bekämpfung der Covid-19-Epidemie (Covid-19-V AG)
-Vom 1. Dezember 2021 (Stand 4. Dezember 2021)
+Vom 1. Dezember 2021 (Stand 11. Dezember 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1),
@@ -26,8 +26,7 @@ eidgenössischen Epidemiengesetzgebung (VV EpG) vom 28. Oktober 2015 4),
 beschliesst:
 § 1
 Gegenstand und Zweck
-1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale
-Massnahmen zur Bekämpfung der Covid-19-Epidemie.
+1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale Massnahmen zur Bekämpfung der Covid-19-Epidemie.
 2 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 
 1)
@@ -54,11 +53,11 @@ I und II sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung
 eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht:
 a)
 für noch nicht schulpflichtige Kinder;
-b)
-für Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse,
-ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern
-der 5. beziehungsweise 6. Primarschulklasse und/oder eine Gruppe der familien- und schulergänzenden Kinderbetreuung, zu der auch Schülerinnen und
-Schüler der 5. beziehungsweise 6. Primarschulklasse gehören;
+b) * für Schülerinnen und Schüler des Kindergartens und der Primarstufe bis und
+mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit
+Schülerinnen und Schülern der 5. beziehungsweise 6. Primarschulklasse
+und/oder eine Gruppe der familien- und schulergänzenden Kinderbetreuung, zu
+der auch Schülerinnen und Schüler der 5. beziehungsweise 6. Primarschulklasse gehören;
 c)
 in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer
 Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, sofern der Mindestabstand eingehalten wird oder der Schutz durch andere Schutzmassnahmen gewährleistet wird; dazu gehören namentlich folgende
@@ -117,12 +116,13 @@ direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern
 müssen ein Covid-19-Zertifikat gemäss Art. 3 Covid-19-Verordnung besondere Lage
 vorweisen oder sich ein Mal pro Woche im Rahmen des repetitiven Testens auf eine
 Covid-19-Infektion testen lassen. Die genannten Betriebe und Einrichtungen ermöglichen den Mitarbeitenden die kostenlose Teilnahme am repetitiven Testen.
-2 Mitarbeitende müssen in den Innenräumen von Spitälern und Kliniken, stationären
-Pflegeeinrichtungen und Betreuungseinrichtungen sowie in den Innenräumen von Patientinnen und Patienten der ambulanten Leistungserbringer (Hilfe und Pflege zu
-Hause) eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht für Personen, die
-nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen,
-keine Gesichtsmaske tragen können; für den Nachweis medizinischer Gründe gilt § 3
-Abs. 3 lit. b.
+2…*
+§ 5
+Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale
+1…*
+2 Speisen und Getränke dürfen sowohl in Innenräumen als auch in Aussenbereichen
+von Restaurations-, Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen nur
+sitzend konsumiert werden.
 
 1)
 
@@ -135,64 +135,35 @@ SR 935.81 Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, Psy
 3
 
 320.114
-§ 5
-Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale
-1 Jede Person muss in öffentlich zugänglichen Innenräumen von Restaurations-, Barund Clubbetrieben sowie Diskotheken und Tanzlokalen eine Gesichtsmaske tragen.
-Die Maskentragpflicht gilt nicht:
-a)
-für Kinder vor ihrem 12. Geburtstag;
-b)
-während der Konsumation von Speisen und Getränken;
-c)
-für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis
-medizinischer Gründe gilt § 3 Abs. 3 lit. b;
-d)
-für auftretende Personen, namentlich Rednerinnen und Redner;
-2 Speisen und Getränke dürfen sowohl in Innenräumen als auch in Aussenbereichen
-von Restaurations-, Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen nur
-sitzend konsumiert werden.
 3 Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale können
+
 den Zugang für Personen ab 16 Jahren auf Inhaberinnen und Inhaber eines Impf- oder
-Genesungszertifikats beschränken. In diesem Fall gilt weder die Maskentragpflicht
-gemäss Absatz 1 noch die Sitzpflicht während der Konsumation gemäss Absatz 2. *
+Genesungszertifikats gemäss Art. 3a Covid-19-Verordnung besondere Lage beschränken. In diesem Fall gilt weder die Maskentragpflicht (Art. 6 Abs. 2 lit. i Covid19-Verordnung besondere Lage) noch die Sitzpflicht während der Konsumation gemäss Absatz 2. *
 § 6
 
 Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
-1 Jede Person muss in öffentlich zugänglichen Innenräumen von Einrichtungen und
-Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und Sport eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht:
-a)
-für Kinder vor ihrem 12. Geburtstag;
-b)
-für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis
-medizinischer Gründe gilt § 3 Abs. 3 lit. b;
-c)
-für Personen, die sportliche oder kulturelle Aktivitäten ausüben;
-d)
-für auftretende Personen, namentlich Rednerinnen und Redner;
-e)
-während der Konsumation von Speisen und Getränken.
+
+1…*
 2 Speisen und Getränke dürfen sowohl in Innenräumen als auch in Aussenbereichen
-von Einrichtungen und Betrieben gemäss Absatz 1 nur sitzend konsumiert werden.
+
+von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und
+Sport nur sitzend konsumiert werden. *
+3 Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und
+Sport können den Zugang für Personen ab 16 Jahren auf Inhaberinnen und Inhaber
+eines Impf- oder Genesungszertifikats gemäss Art. 3a Covid-19-Verordnung besondere Lage beschränken. In diesem Fall gilt weder die Maskentragpflicht (Art. 6 Abs. 2
+lit. i Covid-19-Verordnung besondere Lage) noch die Sitzpflicht während der Konsumation gemäss Absatz 2. *
 § 7
 Veranstaltungen sowie Fach- und Publikumsmessen
 1 Jede Person muss eine Gesichtsmaske tragen:
-a)
-an Veranstaltungen in Innenräumen;
-b)
-an Grossveranstaltungen im Sinn von Art. 16 Abs. 1 Covid-19-Verordnung besondere Lage sowohl in Innenräumen als auch im Aussenbereich beziehungsweise im Freien;
-c)
-auf Fach- und Publikumsmessen in Innenräumen und, wenn pro Tag mehr als
-1000 Personen (seien es Besucherinnen und Besucher oder Teilnehmende) anwesend sind, auch im Aussenbereich beziehungsweise im Freien.
-
-4
-
-320.114
+a) * …
+b) * an Grossveranstaltungen im Sinn von Art. 16 Abs. 1 Covid-19-Verordnung besondere Lage im Aussenbereich beziehungsweise im Freien;
+c) * auf Fach- und Publikumsmessen im Aussenbereich beziehungsweise im Freien,
+wenn pro Tag mehr als 1000 Personen (seien es Besucherinnen und Besucher
+oder Teilnehmende) anwesend sind.
 2 Die Maskentragpflicht gilt nicht:
-
 a)
-b)
-
 für Kinder vor ihrem 12. Geburtstag;
+b)
 für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis
 medizinischer Gründe gilt § 3 Abs. 3 lit. b;
 c)
@@ -206,15 +177,26 @@ während der Konsumation von Speisen und Getränken;
 g)
 für Veranstaltungen im Familien- und Freundeskreis mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und
 Betrieben stattfinden.
+
+4
+
+320.114
 3 Speisen und Getränke dürfen an Veranstaltungen und Grossveranstaltungen sowie
-auf Fach- und Publikumsmessen nur sitzend konsumiert werden.
+
+auf Fach- und Publikumsmessen sowohl in Innenräumen als auch im Aussenbereich
+beziehungsweise im Freien nur sitzend konsumiert werden. Dies gilt auch für Speisen
+und Getränke, die an Veranstaltungen und Grossveranstaltungen sowie auf Fach- und
+Publikumsmessen zur Konsumation in restaurantähnlichen Konstellationen wie namentlich an Apéros angeboten werden. *
+3bis Organisatoren von Veranstaltungen, Grossveranstaltungen sowie Fach- und Publikumsmessen können den Zugang für Personen ab 16 Jahren auf Inhaberinnen und
+Inhaber eines Impf- oder Genesungszertifikats gemäss Art. 3a Covid-19-Verordnung
+besondere Lage beschränken. In diesem Fall gilt weder die Maskentragpflicht gemäss
+Absatz 1 noch die Sitzpflicht während der Konsumation gemäss Absatz 3. *
 4 Wer eine Veranstaltung, eine Fach- oder Publikumsmesse mit mehr als 300 Personen, seien es Besucherinnen und Besucher oder Teilnehmende, durchführen will,
 muss diese vor Durchführung der zuständigen kantonalen Behörde melden.
 § 8
 Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 1 Den Arbeitgeberinnen und Arbeitgebern wird empfohlen, ihren Arbeitnehmerinnen
-und Arbeitnehmern Homeoffice zu ermöglichen sowie in Mehrpersonenbüros und vor
-Ort stattfindenden Sitzungen eine Maskentragpflicht vorzusehen.
+und Arbeitnehmern Homeoffice zu ermöglichen. *
 § 9
 Zwangsweise Durchsetzung
 1 Die Vollzugsorgane können zur Durchsetzung vorliegender Massnahmen nötigenfalls die Hilfe der Polizei beiziehen sowie Mahnungen aussprechen, Einrichtungen
@@ -231,6 +213,8 @@ Abs. 1 lit. j und Abs. 2 EpG mit Busse bestraft.
 Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 4. Dezember 2021, 06.00 Uhr, in Kraft.
 1bis § 5 Abs. 3 tritt am 4. Dezember 2021, 06.00 Uhr, in Kraft. *
+1ter Die Änderungen der §§ 2, 4, 5, 6, 7 und 8 treten am 11. Dezember 2021, 06.00 Uhr,
+in Kraft. *
 2 Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Massnahmen nicht mehr notwendig sind.
 
 Aarau, 1. Dezember 2021
@@ -248,45 +232,185 @@ FILIPPI
 Beschluss
 03.12.2021
 03.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
 
 Inkrafttreten
 04.12.2021
 04.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
 
 Element
 § 5 Abs. 3
 § 11 Abs. 1bis
+§ 2 Abs. 1, lit. b)
+§ 4 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 7 Abs. 1, lit. a)
+§ 7 Abs. 1, lit. b)
+§ 7 Abs. 1, lit. c)
+§ 7 Abs. 3
+§ 7 Abs. 3bis
+§ 8 Abs. 1
+§ 11 Abs. 1ter
 
 Änderung
 eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
 2021/15-01
 2021/15-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
 
 7
 
 320.114
 Änderungstabelle - Nach Paragraph
 Element
+§ 2 Abs. 1, lit. b)
+§ 4 Abs. 2
+§ 5 Abs. 1
 § 5 Abs. 3
+§ 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 7 Abs. 1, lit. a)
+§ 7 Abs. 1, lit. b)
+§ 7 Abs. 1, lit. c)
+§ 7 Abs. 3
+§ 7 Abs. 3bis
+§ 8 Abs. 1
 § 11 Abs. 1bis
+§ 11 Abs. 1ter
 
 8
 
 Beschluss
+08.12.2021
+08.12.2021
+08.12.2021
 03.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
+08.12.2021
 03.12.2021
+08.12.2021
 
 Inkrafttreten
+11.12.2021
+11.12.2021
+11.12.2021
 04.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
+11.12.2021
 04.12.2021
+11.12.2021
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2021/16-01
+2021/16-01
+2021/16-01
 2021/15-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
+2021/16-01
 2021/15-01
+2021/16-01
