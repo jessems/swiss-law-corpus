@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.141"
 title: "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)"
 lang: "de"
-version: "2021-04-10"
-source: "https://www.lexfind.ch/tolv/201873/de"
+version: "2021-12-11"
+source: "https://www.lexfind.ch/tolv/211101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32620"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zur Beurteilung von Gesuchen zu
 Unterstützungsmassnahmen im Bereich Sport gemäss
 Verordnung zur Äufnung des Lotteriefonds und des
 Sportfonds in Folge des Coronavirus (COVID-19-Lotterieund Sportfondsverordnung)
-Vom 18. Mai 2020 (Stand 10. April 2021)
+Vom 18. Mai 2020 (Stand 11. Dezember 2021)
 
 Die Gesundheitsdirektion des Kantons Zug,
 gestützt auf § 5 der Verordnung zur Äufnung des Lotteriefonds und des
@@ -75,12 +75,10 @@ nicht eingetreten. *
 Verfahren
 1
 Zuständig für die Bearbeitung der Gesuche ist das Amt für Sport und Gesundheitsförderung (Anlaufstelle). Die Gesuche werden in einem ersten
-Schritt formal auf die Anspruchsberechtigung geprüft. Im Anschluss werden
-formal zugelassene Gesuche inhaltlich geprüft. Geprüft wird insbesondere,
-ob die beantragte Summe plausibel und nachvollziehbar ist. *
+Schritt formal auf die Anspruchsberechtigung geprüft. Im Anschluss werden formal zugelassene Gesuche inhaltlich geprüft. Geprüft wird insbesondere, ob die beantragte Summe plausibel und nachvollziehbar ist. *
 2
-Es kann eine maximale Finanzhilfe von 100 000 Franken pro Antragsteller
-bzw. Antragstellerin ausgerichtet werden.
+Es kann eine maximale Finanzhilfe von 150 000 Franken pro Antragsteller
+bzw. Antragstellerin ausgerichtet werden. *
 3
 Erfüllt der Gesuchsteller die formalen und inhaltlichen Kriterien, beantragt
 das Amt für Sport und Gesundheitsförderung 80 Prozent der anrechenbaren
@@ -119,8 +117,7 @@ von ausgebliebenen Mieteinnahmen, eines abgesagten Dorffests, eines
 Ausfalls von Geldeinnahmen vorgesehener Vereinsaktivitäten wie
 Sammelaktionen usw. entstanden;
 c) Ausgaben für Fixkosten bei vereinseigenen Anlagen oder anfallende
-und ungedeckte Mietkosten bei vom Verein genutzten Anlagen können
-aufgrund der aktuellen Situation nicht mehr gedeckt werden;
+und ungedeckte Mietkosten bei vom Verein genutzten Anlagen können aufgrund der aktuellen Situation nicht mehr gedeckt werden;
 d) Verpflichtungen gegenüber Personen mit Nebenämtern kann aufgrund
 der aktuellen Situation nicht nachgekommen werden.
 § 9
@@ -152,6 +149,14 @@ Beschluss
 01.12.2020
 01.12.2020
 01.12.2020
+01.12.2020
+01.02.2021
+01.02.2021
+01.02.2021
+01.04.2021
+01.04.2021
+01.04.2021
+24.11.2021
 
 Inkrafttreten
 19.05.2020
@@ -159,47 +164,43 @@ Inkrafttreten
 05.12.2020
 05.12.2020
 05.12.2020
-
-01.12.2020
-01.02.2021
-01.02.2021
-01.02.2021
-01.04.2021
-01.04.2021
-
 05.12.2020
 06.02.2021
 06.02.2021
 06.02.2021
 10.04.2021
 10.04.2021
-
-01.04.2021
-
 10.04.2021
+11.12.2021
 
 Element
 Erlass
 § 5 Abs. 2
 § 6 Abs. 1
 § 6 Abs. 3
-§ 7 Abs. 1,
-c)
+§ 7 Abs. 1, c)
 § 9 Abs. 1
 § 4 Abs. 1
 § 6 Abs. 5
 § 7 Abs. 2
 § 4 Abs. 1
-§ 7 Abs. 1,
-b)
-§ 7 Abs. 1,
-c)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 6 Abs. 2
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
 geändert
 
 GS Fundstelle
@@ -208,24 +209,14 @@ GS 2020/081
 GS 2020/081
 GS 2020/081
 GS 2020/081
-
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-
 GS 2020/081
 GS 2021/008
 GS 2021/008
 GS 2021/008
 GS 2021/016
 GS 2021/016
-
-aufgehoben
-
 GS 2021/016
+GS 2021/067
 
 5
 
@@ -238,6 +229,7 @@ Erlass
 § 4 Abs. 1
 § 5 Abs. 2
 § 6 Abs. 1
+§ 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 5
 § 7 Abs. 1, b)
@@ -254,6 +246,7 @@ Beschluss
 01.04.2021
 01.12.2020
 01.12.2020
+24.11.2021
 01.12.2020
 01.02.2021
 01.04.2021
@@ -268,6 +261,7 @@ Inkrafttreten
 10.04.2021
 05.12.2020
 05.12.2020
+11.12.2021
 05.12.2020
 06.02.2021
 10.04.2021
@@ -278,6 +272,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -296,6 +291,7 @@ GS 2021/008
 GS 2021/016
 GS 2020/081
 GS 2020/081
+GS 2021/067
 GS 2020/081
 GS 2021/008
 GS 2021/016
