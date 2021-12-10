@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2021-12-03"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1971/show_as_json"
+version: "2021-12-11"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona
 
 (StKB COVID-19)
 
-vom 14.04.2020 (Stand 03.12.2021)
+vom 14.04.2020 (Stand 11.12.2021)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -103,7 +103,7 @@ beschliesst:
 
 ###### Art. 10a \* Maskenpflicht an Veranstaltungen
 
-<sup>1</sup> Jede Person trägt während einer Veranstaltung, an Märkten sowie an Fach- und Publikumsmessen eine Gesichtsmaske; diese Pflicht gilt unabhängig davon, ob eine Zertifikatspflicht besteht.
+<sup>1</sup> Jede Person trägt während einer Veranstaltung, an Märkten sowie an Fach- und Publikumsmessen eine Gesichtsmaske. Diese Pflicht gilt auch dann, wenn eine Zertifikatspflicht (3G) besteht; ist der Zugang auf Personen mit einem Impf- oder Genesungszertifikat (2G) beschränkt, kann auf eine Maske verzichtet werden. \*
 
 <sup>2</sup> Die Begriffe Veranstaltung, Märkte, Fach- und Publikumsmessen entsprechen jenen gemäss der COVID-19-Verordnung besondere Lage.
 
@@ -208,6 +208,7 @@ cGS 2020-10
 | 30.11.2021 | 03.12.2021 | Art. 10b | eingefügt | 2021-39 |
 | 30.11.2021 | 03.12.2021 | Art. 10c | eingefügt | 2021-39 |
 | 30.11.2021 | 03.12.2021 | Art. 10d | eingefügt | 2021-39 |
+| 09.12.2021 | 11.12.2021 | Art. 10a Abs. 1 | geändert | 2021-40 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -254,6 +255,7 @@ cGS 2020-10
 | Art. 9e | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
 | Art. 10 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 10a | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10a Abs. 1 | 09.12.2021 | 11.12.2021 | geändert | 2021-40 |
 | Art. 10b | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
 | Art. 10c | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
 | Art. 10d | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
