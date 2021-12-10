@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "911.610"
 title: "Verordnung zum Waldgesetz Basel-Stadt"
 lang: "de"
-version: "2020-10-21"
-source: "https://www.lexfind.ch/tolv/202082/de"
+version: "2021-12-11"
+source: "https://www.lexfind.ch/tolv/240752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2906"
 format: "pdf"
 ---
@@ -13,22 +13,21 @@ format: "pdf"
 
 Waldverordnung
 
-Verordnung zum Waldgesetz Basel-Stadt
+Verordnung zum Waldgesetz Basel-Stadt *
 (WaV BS)
+1)
 
-1) 2)
-
-Vom 18. Dezember 2001 (Stand 21. Oktober 2020)
+Vom 18. Dezember 2001 (Stand 11. Dezember 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991 3), das
-Waldgesetz Basel-Stadt (WaG BS) vom 16. Februar 2000 4), die Bundesverordnung über den Wald
-(Waldverordnung, WaV) vom 30. November 1992 5) und die Bundesverordnung über Pflanzenschutz
-(Pflanzenschutzverordnung, PSV) vom 28. Februar 2001 6),
+gestützt auf das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991 2), das
+Waldgesetz Basel-Stadt (WaG BS) vom 16. Februar 2000 3), die Bundesverordnung über den Wald
+(Waldverordnung, WaV) vom 30. November 1992 4) und die Bundesverordnung über Pflanzenschutz
+(Pflanzenschutzverordnung, PSV) vom 28. Februar 2001 5),
 beschliesst:
 
 A. Zuständigkeit
 § 1
-Das Forstamt beider Basel (kurz: Forstamt) nimmt sämtliche Aufgaben und Befugnisse der eidgenössischen und kantonalen Waldgesetzgebung wahr, die nicht ausdrücklich einer anderen Behörde zuge ordnet sind. Es ist zuständig für die Koordinierung aller Ansprüche an den Wald.
+Das Forstamt beider Basel (kurz: Forstamt) nimmt sämtliche Aufgaben und Befugnisse der eidgenössischen und kantonalen Waldgesetzgebung wahr, die nicht ausdrücklich einer anderen Behörde zugeordnet sind. Es ist zuständig für die Koordinierung aller Ansprüche an den Wald.
 2
 Dem Departement für Wirtschaft, Soziales und Umwelt (kurz: Departement) obliegen
 a)
@@ -39,7 +38,7 @@ c)
 die Aufsicht über das Forstamt.
 1
 
-B. Rodung und Waldfeststellung (Art. 4–10 WaG)
+B. Rodung und Waldfeststellung (Art. 4 - 10 WaG)
 § 2
 1
 
@@ -65,21 +64,19 @@ Tagen öffentlich auf. Die Auflage ist im Kantonsblatt und in den amtlichen Publ
 betroffenen Gemeinden Bettingen und Riehen anzuzeigen.
 2
 Gegen das Rodungsgesuch kann innert der Auflagefrist schriftlich und begründet bei der für die Auflage zuständigen Behörde Einsprache erhoben werden.
+3
+Das Forstamt versucht, Einsprachen einvernehmlich zu bereinigen.
+4
+Über unerledigte Einsprachen entscheidet das Departement bei der Erteilung der Ausnahmebewilligung.
 1
 
 1)
 2)
-
 3)
 4)
 5)
-6)
 
-§§ 13 und 23–28 vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 21. 6. 2002.
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der
-Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 121 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende
-Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 4 Abs. 1; 10 Abs. 1 Einleitungssatz, lit. a und b;
-11 Abs. 2; 15 Abs. 1; 18; 29 Abs. 1).
+§§ 13 und 23 - 28 vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 21. 6. 2002.
 SR 921.0.
 SG 911.600.
 SR 921.01.
@@ -90,11 +87,6 @@ SR 916.20.
 911.610
 
 Waldverordnung
-
-Das Forstamt versucht, Einsprachen einvernehmlich zu bereinigen.
-Über unerledigte Einsprachen entscheidet das Departement bei der Erteilung der Ausnahmebewilligung.
-3
-4
 
 § 5
 
@@ -113,7 +105,7 @@ Rodungsbewilligung zu verwenden.
 
 Vorteilsausgleich (§ 4 Abs. 2 WaG BS)
 
-Bei der Berechnung des Ausgleichs für durch die Rodungsbewilligung entstehende erhebliche Vorteile sind die Aufwendungen für die Ersatzleistungen im Sinne von Art. 7 f. WaG in Abzug zu bringen.
+Bei der Berechnung des Ausgleichs für durch die Rodungsbewilligung entstehende erhebliche Vorteile sind die Aufwendungen für die Ersatzleistungen im Sinne von Art. 7 f. WaG in Abzug zu brin gen.
 1
 
 § 7
@@ -147,21 +139,11 @@ Grundsätze (§ 5 WaG BS)
 
 Die Waldgrenzen werden durch das Departement festgesetzt.
 Die Waldgrenzen werden von der zuständigen Fachstelle im Kataster der öffentlich-rechtlichen
-Eigentumsbeschränkungen geführt. Die Waldgrenzenkarten geben die vermessene Waldgrenze wieder. 7)
+Eigentumsbeschränkungen geführt. Die Waldgrenzenkarten geben die vermessene Waldgrenze wieder. *
 3
-Die Kosten für das gesamte Verfahren zur Festsetzung der Waldgrenzen, einschliesslich der Nach führung der betroffenen Karten- und Planwerke, sind in der Regel von den betroffenen Einwohnerge meinden zu tragen.
+Die Kosten für das gesamte Verfahren zur Festsetzung der Waldgrenzen, einschliesslich der Nachführung der betroffenen Karten- und Planwerke, sind in der Regel von den betroffenen Einwohnergemeinden zu tragen.
 1
 2
-
-7)
-
-Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-
-2
-
-911.610
-
-Waldverordnung
 
 § 10
 
@@ -176,9 +158,17 @@ Gemeinden Bettingen und Riehen aufgelegt;
 b)
 die Auflage ist im Kantonsblatt sowie im amtlichen Publikationsorgan der betroffenen
 Gemeinden Bettingen und Riehen anzuzeigen;
-c)
-Grundeigentümerinnen und Grundeigentümer, deren Grundstücke eine Änderung in Bezug auf die Waldfläche erfahren, werden schriftlich über die Auflage informiert.
 1
+
+2
+
+911.610
+
+Waldverordnung
+
+c)
+
+Grundeigentümerinnen und Grundeigentümer, deren Grundstücke eine Änderung in Bezug auf die Waldfläche erfahren, werden schriftlich über die Auflage informiert.
 
 Gegen den Entwurf der Waldgrenzenkarte kann innert der Auflagefrist schriftlich und begründet
 beim Forstamt Einsprache erhoben werden.
@@ -197,8 +187,7 @@ Rechtskräftig festgesetzte Waldgrenzen sind vom Forstamt den zuständigen Ämte
 a)
 Darstellung in den Nutzungsplänen gemäss Bundesgesetz über die Raumplanung vom 22.
 Juni 1979;
-8)
-b)
+b) *
 Darstellung im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen und im
 Plan für das Grundbuch.
 
@@ -235,8 +224,6 @@ E. Begehen und Befahren des Waldes
 1
 2
 
-8)
-
 Einzäunungsbewilligung (§ 8 Abs. 2 und 3 WaG BS)
 
 Das Forstamt ist zuständig für die Bewilligung von Einzäunungen von Wald.
@@ -245,18 +232,9 @@ a)
 der Schutz von seltenen Tier- und Pflanzenarten;
 b)
 der Schutz von Zoll-, Militär- und Fernmeldeanlagen;
-Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-
-3
-
-911.610
-
-Waldverordnung
-
 c)
-d)
-
 der Schutz von Ver- und Entsorgungsanlagen wie Wasseranlagen, Energieanlagen, Deponien und dergleichen;
+d)
 andere wichtige, im öffentlichen Interesse liegende Gründe.
 
 Die Beschaffenheit der Einzäunung darf Menschen und Tiere nicht gefährden und das Waldbild nicht
@@ -269,7 +247,14 @@ Veranstaltungsbewilligung (§ 9 Abs. 4 WaG BS)
 
 Für die Bewilligung von Veranstaltungen ist die Revierförsterin oder der Revierförster zuständig.
 Betrifft eine Veranstaltung mehr als ein Revier, entscheidet das Forstamt nach Anhörung der zuständigen Revierförsterinnen oder Revierförster über das Gesuch.
-2
+1
+
+3
+
+911.610
+
+Waldverordnung
+
 Das Gesuch für eine Veranstaltung ist spätestens zwei Monate vor der Veranstaltung der zuständigen
 Behörde einzureichen.
 3
@@ -278,7 +263,7 @@ Die Bewilligung kann mit Auflagen und Bedingungen versehen werden.
 Die Revierförsterin oder der Revierförster bzw. das Forstamt informiert die betroffenen Waldeigentümerinnen und Waldeigentümer in geeigneter Weise über erteilte Veranstaltungsbewilligungen.
 5
 Kann eine Veranstaltungsbewilligung erteilt werden, ist das wichtige private Interesse für eine beschränkte Fahrbewilligung gemäss § 10 Abs. 2 WaG BS in der Regel gegeben.
-1
+2
 
 § 16
 1
@@ -288,7 +273,7 @@ Ausnahmen von der Bewilligungspflicht (§ 9 Abs. 4 WaG BS)
 Keine Bewilligungspflicht besteht für:
 a)
 fasnächtliche Marschübungen auf den Waldstrassen in den Langen Erlen während der
-vier Wochen vor dem Beginn der Basler Fasnacht; 9)
+vier Wochen vor dem Beginn der Basler Fasnacht;
 b)
 private und nichtkommerzielle, örtlich begrenzte Veranstaltungen ohne technische Hilfsmittel an den dafür bezeichneten Orten bzw. Plätzen.
 
@@ -330,17 +315,6 @@ die Benutzung von Geräten und Fahrzeugen.
 Die Lagerung von Leseholz im Wald über die in der Bewilligung gesetzte Frist hinaus ist verboten.
 1
 
-9)
-
-Die temporäre Anpassung der Dauer der Marschübungen auf sieben Wochen tritt am 21. Oktober 2020 in Kraft und gilt vom 4. Januar 2021 bis
-zum 21. Februar 2021; RRB vom 13. 10. 2020 (KB 17. 10. 2020).
-
-4
-
-911.610
-
-Waldverordnung
-
 F. Schutz vor Beeinträchtigungen
 § 20
 1
@@ -362,6 +336,12 @@ die Anordnung von Massnahmen zur Sicherung der Anrissgebiete von Rutsch-, Erosio
 b)
 die Anordnung der Sicherstellung einer minimalen Waldpflege, wo es die Schutzfunktion
 erfordert.
+
+4
+
+911.610
+
+Waldverordnung
 
 Es führt die Gefahrenhinweiskarte über Rutsch-, Erosions- und Steinschlaggebiete sowie das entsprechende Ereigniskataster und sorgt zusammen mit dem Hochbau- und Planungsamt für die Erarbeitung
 der Gefahrenkarten.
@@ -420,7 +400,7 @@ Angaben unentgeltlich zur Verfügung.
 1
 2
 
-Waldentwicklungsplan (§ 21 WaG BS
+Waldentwicklungsplan (§ 21 WaG BS)
 
 Der Waldentwicklungsplan umfasst das gesamte Kantonsgebiet.
 Der Waldentwicklungsplan enthält:
@@ -430,18 +410,11 @@ b)
 die Entwicklungsziele bestimmter Gebiete und die darin möglichen Nutzungen;
 c)
 die Beschreibung von Nutzungskonflikten und deren anzustrebende Lösung;
-5
-
-911.610
-
-Waldverordnung
-
 d)
-e)
-f)
-
 die Beschreibung der zulässigen Erschliessungsanlagen;
+e)
 die Beschreibung der anzustrebenden Vervollständigung von Rad-, Reit- und Wanderwegnetzen;
+f)
 Angaben zur Überprüfung der nachhaltigen Erfüllung der Waldfunktionen.
 
 Die Beschreibung und Gewichtung der Waldfunktionen nehmen Bezug auf die vom Wald verlangten
@@ -451,6 +424,12 @@ Waldes auch ausserhalb des Planungsperimeters.
 Der Waldentwicklungsplan ist alle 15 Jahre bzw. bei grundlegend veränderten Verhältnissen ganz
 oder teilweise zu revidieren.
 3
+
+5
+
+911.610
+
+Waldverordnung
 
 § 25
 
@@ -492,7 +471,7 @@ die waldbaulichen Ziele, die waldbauliche Planung, die Nutzungsfläche, die Nutz
 1
 2
 
-Die Planungspflichtigen haben den Betriebsplan innerhalb von zwei Jahren nach Erlass des Waldentwicklungsplanes zu revidieren und dem Forstamt zur Genehmigung einzureichen.
+Die Planungspflichtigen haben den Betriebsplan innerhalb von zwei Jahren nach Erlass des Waldent wicklungsplanes zu revidieren und dem Forstamt zur Genehmigung einzureichen.
 4
 Das Forstamt kann bei stark veränderten Verhältnissen eine vorzeitige Revision anordnen.
 3
@@ -510,18 +489,8 @@ Das Pflegeprogramm bezeichnet die geplante Eingriffsart und die Zielsetzung pro 
 4
 Vor der Ausführung von Holzschlägen in Waldflächen ist durch das zuständige Amt sicherzustellen,
 dass Interessierte die Gelegenheit erhalten, sich über die geplanten Massnahmen zu informieren und
-sich dazu zu äussern. 10)
+sich dazu zu äussern. *
 1
-
-10)
-
-§ 28 Abs. 4 beigefügt durch RRB vom 9. 8. 2011 (wirksam seit 1. 9. 2011).
-
-6
-
-911.610
-
-Waldverordnung
 
 H. Ausbildung (§§ 27 und 28 WaG BS)
 § 29
@@ -536,6 +505,12 @@ Holzhauerei, der Holzbringung und der Waldökologie. Dabei ist das Schwergewicht
 Das Forstamt bietet Praktikaplätze für angehende Forstingenieurinnen und Forstingenieure sowie für
 angehende Försterinnen und Förster an.
 1
+
+6
+
+911.610
+
+Waldverordnung
 
 I. Beiträge, Vergütungen und Gebühren
 § 30
@@ -563,8 +538,8 @@ Vergütungen an das Forstrevier Riehen-Bettingen (§ 30 Abs. 2 WaG BS)
 Die Vergütungen des Kantons an das Forstrevier Riehen-Bettingen für die Ausübung der Forstaufsicht im Forstrevier sowie für die Erteilung der Holzschlagbewilligungen für die nicht-betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer und deren Beratung werden vom Forstamt
 jährlich festgelegt.
 2
-Die entsprechenden Ansätze betragen CHF 10.– pro ha Waldfläche, CHF 2.– pro Silve Hiebsatz und
-CHF 1.– pro Einwohnerin oder Einwohner.
+Die entsprechenden Ansätze betragen CHF 10.- pro ha Waldfläche, CHF 2.- pro Silve Hiebsatz und
+CHF 1.- pro Einwohnerin oder Einwohner.
 3
 Durch die Vergütungen sind abgegolten:
 a)
@@ -590,24 +565,11 @@ Gebühren
 Nach Massgabe des kantonalen Gesetzes über die Verwaltungsgebühren werden Gebühren erhoben
 für:
 a)
-Rodungsbewilligungen (§ 2); CHF 500.– bis CHF 1000.–
-b)
-Waldfeststellungsverfügungen (§ 7); CHF 500.– bis CHF 1000.–
-c)
-Einzäunungsbewilligungen (§ 14); CHF 100.– bis CHF 500.–
-1
-
-7
-
-911.610
-
-Waldverordnung
-
-d)
-e)
-
-Bewilligungen zum Befahren von Waldstrassen (§ 17); bis CHF 500.–
-Bewilligungen zur Veräusserung oder Teilung von Wald (§ 20); CHF 100.–
+Rodungsbewilligungen (§ 2); CHF 500.- bis CHF 1000.b)
+Waldfeststellungsverfügungen (§ 7); CHF 500.- bis CHF 1000.c)
+Einzäunungsbewilligungen (§ 14); CHF 100.- bis CHF 500.d)
+Bewilligungen zum Befahren von Waldstrassen (§ 17); bis CHF 500.e)
+Bewilligungen zur Veräusserung oder Teilung von Wald (§ 20); CHF 100.1
 
 Die Gebühren für Rekursentscheide des Departements gemäss § 36 WaG BS richten sich nach dem
 Gesetz und der Verordnung über die Verwaltungsgebühren.
@@ -618,8 +580,14 @@ K. Betriebliche Forstorganisation
 
 Genehmigung (§ 34 WaG BS)
 
-Das Departement ist zuständig für die Genehmigung der Anstellung der Revierförsterin oder des Re vierförsters.
+Das Departement ist zuständig für die Genehmigung der Anstellung der Revierförsterin oder des Revierförsters.
 1
+
+7
+
+911.610
+
+Waldverordnung
 
 § 35
 
@@ -655,3 +623,137 @@ wird aufgehoben.
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2002 wirksam.
 
 8
+
+911.610
+
+Waldverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.12.2001
+
+01.01.2002
+
+Erlass
+
+Erstfassung
+
+KB 29.12.2001
+
+09.12.2008
+
+01.01.2009
+
+Erlasstitel
+
+geändert
+
+-
+
+09.08.2011
+
+01.09.2011
+
+§ 28 Abs. 4
+
+eingefügt
+
+-
+
+22.05.2018
+
+01.01.2019
+
+§ 9 Abs. 2
+
+geändert
+
+KB 26.05.2018
+
+22.05.2018
+
+01.01.2019
+
+§ 11 Abs. 1, lit. b)
+
+geändert
+
+KB 26.05.2018
+
+9
+
+911.610
+
+Waldverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+18.12.2001
+
+01.01.2002
+
+Erstfassung
+
+KB 29.12.2001
+
+Erlasstitel
+
+09.12.2008
+
+01.01.2009
+
+geändert
+
+-
+
+§ 9 Abs. 2
+
+22.05.2018
+
+01.01.2019
+
+geändert
+
+KB 26.05.2018
+
+§ 11 Abs. 1, lit. b)
+
+22.05.2018
+
+01.01.2019
+
+geändert
+
+KB 26.05.2018
+
+§ 28 Abs. 4
+
+09.08.2011
+
+01.09.2011
+
+eingefügt
+
+-
+
+10
