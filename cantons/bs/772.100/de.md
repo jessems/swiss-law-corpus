@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188907/de"
+version: "2021-12-13"
+source: "https://www.lexfind.ch/tolv/235997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "pdf"
 ---
@@ -18,9 +18,9 @@ Energiegesetz
 
 1)
 
-Vom 16. November 2016 (Stand 1. Juli 2020)
+Vom 16. November 2016 (Stand 13. Dezember 2021)
 Der Grosse Rat des Kantons Basel-Stadt,
-im Sinne eines Gegenvorschlags zur formulierten Volksinitiative "Basel erneuerbar - Für eine sichere, saubere und günstige Energieversorgung" und nach Einsichtnahme in den Ratschlag des Regie rungsrates Nr. 15.2004.01 vom 12. Januar 2016 sowie in den Bericht der Umwelt-, Verkehrs- und
+im Sinne eines Gegenvorschlags zur formulierten Volksinitiative "Basel erneuerbar - Für eine sichere, saubere und günstige Energieversorgung" und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 15.2004.01 vom 12. Januar 2016 sowie in den Bericht der Umwelt-, Verkehrs- und
 Energiekommission Nr. 15.2004.02 vom 21 September 2016,
 beschliesst: 2)
 
@@ -31,7 +31,8 @@ I. Zweck
 Dieses Gesetz bezweckt:
 a)
 die effiziente, umweltschonende und wirtschaftliche Verwendung der Energie zu fördern;
-b) die Energieversorgung zu sichern;
+b)
+die Energieversorgung zu sichern;
 c)
 im Sinne der Ressourcenschonung erneuerbare Energien zu fördern und die Abhängigkeit
 von importierter Energie zu mindern.
@@ -40,8 +41,10 @@ II. Zielsetzung
 § 2
 Der Kanton Basel-Stadt setzt sich im Rahmen seiner Zuständigkeit für eine nachhaltige Energiever sorgung ein, insbesondere für
 a)
-eine effiziente Energienutzung, welche langfristig zu mindestens 90% auf erneuerbaren Energien und nicht anders nutzbarer Abwärme beruht;
-b) eine Reduktion des CO₂-Ausstosses auf höchstens eine Tonne pro Einwohnerin oder
+eine effiziente Energienutzung, welche langfristig zu mindestens 90% auf erneuerbaren
+Energien und nicht anders nutzbarer Abwärme beruht;
+b)
+eine Reduktion des CO₂-Ausstosses auf höchstens eine Tonne pro Einwohnerin oder
 Einwohner und Jahr bis 2050.
 1
 
@@ -88,12 +91,9 @@ IV. Massnahmen
 Der Regierungsrat kann in einer Verordnung Zielwerte für den Energieverbrauch vorschreiben und
 erlässt dem Stand der Technik entsprechende Vorschriften über folgende Massnahmen:
 a)
-Für die Energieeinsparung an Gebäuden, wie insbesondere für den Wärme- und Kälteschutz,
-den Anteil erneuerbarer Energien, die verbrauchsabhängige Wärmekostenverteilung sowie
-für Energieanalysen.
-b) Für die Energieeinsparung und den Umweltschutz an technischen Anlagen, wie insbesondere
-Wirkungsgrade, Leistungsziffern, die rationelle Wärme- und Kälteerzeugung und -nutzung in
-der Haustechnik sowie für Wärmerückgewinnung.
+Für die Energieeinsparung an Gebäuden, wie insbesondere für den Wärme- und Kälteschutz, den Anteil erneuerbarer Energien, die verbrauchsabhängige Wärmekostenverteilung sowie für Energieanalysen.
+b)
+Für die Energieeinsparung und den Umweltschutz an technischen Anlagen, wie insbesondere Wirkungsgrade, Leistungsziffern, die rationelle Wärme- und Kälteerzeugung und nutzung in der Haustechnik sowie für Wärmerückgewinnung.
 c)
 Für die Energieeinsparung im Bereich Verkehr.
 1
@@ -207,7 +207,7 @@ Der Ersatz eines zentralen, direkt elektrisch beheizten Brauchwarmwassererwärme
 Der Neueinbau oder Ersatz von zentralen, ausschliesslich direkt elektrisch beheizten Brauchwarmwassererwärmern ist verboten.
 3
 Bestehende zentrale Brauchwarmwassererwärmer, die ausschliesslich direkt elektrisch beheizt werden, sind bei Wohnnutzungen innerhalb von 15 Jahren nach Wirksamwerden dieses Gesetzes durch
-Anlagen so zu ersetzen oder durch andere Einrichtungen zu ergänzen, dass sie den Anforderungen die ses Gesetzes entsprechen.
+Anlagen so zu ersetzen oder durch andere Einrichtungen zu ergänzen, dass sie den Anforderungen dieses Gesetzes entsprechen.
 1
 
 3
@@ -296,10 +296,10 @@ Ausnahmen können nur gewährt werden, wenn dadurch keine öffentlichen oder üb
 1
 
 § 17
-Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als einer halben Gigawattstunde werden durch die zuständige kantonale Behörde verpflichtet, ihren Energieverbrauch zu analysieren und zumutbare Mass nahmen zur Verbrauchsreduktion zu realisieren.
+Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als fünf Gigawattstunden oder einem jährlichen Elektrizitätsverbrauch von mehr als einer halben Gigawattstunde werden durch die zuständige kantonale Behörde verpflichtet, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsreduktion zu realisieren.
 2
 Diese Regelung ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in
-einer Gruppe von der zuständigen Behörde vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie die zuständige Behörde von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden. Bestehende Vereinbarungen mit dem Bund werden
+einer Gruppe von der zuständigen Behörde vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie die zuständige Behörde von der Einhaltung näher zu bezeich nender energietechnischer Vorschriften entbinden. Bestehende Vereinbarungen mit dem Bund werden
 hierbei anerkannt.
 1
 
@@ -353,7 +353,7 @@ eine Durchleitungspflicht für leitungsgebundene Energien festlegen.
 9
 Die im Rahmen einer Anschlusspflicht entstehenden Kosten für den Wärmepreis dürfen längerfristig
 für die Gebäudeeigentümerschaft nicht wesentlich höher sein, als eine andere Wärmeversorgung. Der
-Versorger hat diesen Nachweis sowie den Nachweis der Versorgungssicherheit im Fernwärmeversor gungsperimeter zu erbringen.
+Versorger hat diesen Nachweis sowie den Nachweis der Versorgungssicherheit im Fernwärmeversorgungsperimeter zu erbringen.
 10
 Der Regierungsrat evaluiert im Rahmen der Energieplanung die Auswirkung der Massnahmen für
 Wohneigentümerinnen und Wohneigentümer, die Mieterinnen und Mieter und das Gewerbe, insbesondere hinsichtlich Mietzinsen, Heiz- und Betriebskosten.
@@ -374,7 +374,7 @@ Drittperson führen, wie etwa Investitionen einer Mietpartei in die Mietsache, s
 Der Kanton fördert Finanzierungs- und Planungsinstrumente, wie insbesondere Planungswettbewerbe, Programme, Konzepte, Studien sowie Aktionen zur Motivation der Bevölkerung, und führt diese
 auch selber durch.
 2
-Der Kanton bietet die von ihm eingesetzten Finanzierungsinstrumente nach markt- und betriebswirtschaftlichen Grundsätzen an, so dass ein ausreichender Wettbewerb unter den verschiedenen Anbie tenden möglich ist.
+Der Kanton bietet die von ihm eingesetzten Finanzierungsinstrumente nach markt- und betriebswirtschaftlichen Grundsätzen an, so dass ein ausreichender Wettbewerb unter den verschiedenen Anbietenden möglich ist.
 1
 
 2. Information und Beratung
@@ -490,7 +490,7 @@ Zum Zwecke der Verbrauchslenkung erhebt der Kanton eine Lenkungsabgabe auf dem S
 
 5. Lenkungsabgabe
 § 28
-Die Verbraucherinnen und Verbraucher der Bezugskategorien Haushalte und Betriebe, ohne Gross bezüger, unterliegen einer Lenkungsabgabe auf ihrem Stromverbrauch.
+Die Verbraucherinnen und Verbraucher der Bezugskategorien Haushalte und Betriebe, ohne Grossbezüger, unterliegen einer Lenkungsabgabe auf ihrem Stromverbrauch.
 2
 Für die Bezugskategorie Grossbezüger kann die Lenkungsabgabe durch Branchenvereinbarungen
 ebenfalls eingeführt werden.
@@ -575,14 +575,108 @@ Bei der Auszahlung ist über Höhe, Sinn und Zweck des Strompreis-Bonus zu infor
 
 9
 
-Energiegesetz
-
 772.100
+
+Energiegesetz
 
 § 37
 Wer einen Anspruch auf Auszahlung des Strompreis-Bonus geltend macht, hat der zuständigen Behörde die für die Berechnung der Höhe des Strompreis-Bonus notwendigen Angaben bekanntzugeben.
 2
 Der vollziehenden Behörde sind die notwendigen Daten durch die Steuerverwaltung bekanntzugeben.
+1
+
+VIIIbis. Entschädigung bei Einstellung der Gasversorgung 3)
+§ 37a 4)
+
+Grundsatz
+
+Bei Einstellung der Gasversorgung haben betroffene Gasbezügerinnen und Gasbezüger Anspruch auf
+eine Entschädigung gemäss den nachfolgenden Bestimmungen.
+1
+
+§ 37b 5)
+
+Gaszentralheizungen
+
+Eigentümerinnen und Eigentümer von Gaszentralheizungen, deren Anlagen aufgrund der Einstellung
+der Gasversorgung nicht mehr genutzt werden können, haben Anspruch auf eine Entschädigung, so fern die durchschnittliche Lebensdauer der Anlage noch nicht erreicht ist.
+2
+Die Entschädigung wird pauschal ausgerichtet. Die Pauschale orientiert sich an den durchschnittlichen Kosten für die Neuerstellung von Heizungsanlagen vergleichbarer Leistung, an der durchschnittlichen Lebensdauer sowie an der bisherigen Nutzungsdauer.
+3
+Kann eine Gaszentralheizung aus technischen Gründen nicht mehr weiter betrieben werden und ist
+der Anschluss der betroffenen Liegenschaft an ein Fern- oder Nahwärmenetz noch nicht möglich,
+kann ein Beitrag an die Installationskosten eines Mietheizkessels gewährt werden. Entscheidet sich die
+Anlageneigentümerin oder der Anlageneigentümer stattdessen für den Ersatz der bestehenden Heizungsanlage, reduziert sich bei einer späteren Einstellung der Gasversorgung die Entschädigung gemäss Abs. 1 auf maximal denjenigen Betrag, der für die Kesselmiete angefallen wäre.
+1
+
+§ 37c 6)
+
+Gasherde und Gasbacköfen in Privathaushalten
+
+Können Gasherde und Gasbacköfen in Privathaushalten aufgrund der Einstellung der Gasversorgung
+nicht mehr genutzt werden, besteht Anspruch auf eine Entschädigung, sofern die durchschnittliche
+Lebensdauer des Geräts noch nicht erreicht ist.
+2
+Die Entschädigung wird pauschal ausgerichtet. Die Pauschale orientiert sich an den durchschnittlichen Kosten für die Neuanschaffung eines vergleichbaren Geräts, an der durchschnittlichen Lebensdauer sowie an der bisherigen Nutzungsdauer.
+3
+Erfordert der Ersatz eines Gasherds oder eines Gasbackofens durch einen Elektroherd oder Elektrobackofen eine Anpassung der in der Liegenschaft vorhandenen Elektroinstallationen, insbesondere
+einen Wechsel von einem einphasigen auf einen dreiphasigen Anschluss, werden die dadurch entstehenden Kosten abgegolten. Der Regierungsrat legt in der Verordnung einen Maximalbetrag fest, der
+sich an den durchschnittlichen Installationskosten orientiert. In begründeten Ausnahmefällen kann eine höhere Entschädigung ausgerichtet werden. Der Betrag kann reduziert werden, wenn die vorhandenen Elektroinstallationen nicht mehr den aktuell geltenden Vorschriften entsprechen.
+4
+Für Gasherde und Gasbacköfen, die nach Inkrafttreten dieser Bestimmung installiert werden, kann
+die Entschädigung reduziert oder verweigert werden.
+1
+
+§ 37d 7)
+
+Industrielle und gewerbliche Anlagen
+
+Können gasbetriebene Anlagen für industrielle und gewerbliche Anwendungen aufgrund der Einstellung der Gasversorgung nicht mehr genutzt werden, besteht Anspruch auf eine Entschädigung, sofern
+ein Betrieb der Anlage mit Flaschengas nicht möglich oder nicht zumutbar ist.
+1
+
+3)
+4)
+5)
+6)
+7)
+
+Eingefügt am 20. Oktober 2021, in Kraft seit 13. Dezember 2021 (KB 23.10.2021)
+Eingefügt am 20. Oktober 2021, in Kraft seit 13. Dezember 2021 (KB 23.10.2021)
+Eingefügt am 20. Oktober 2021, in Kraft seit 13. Dezember 2021 (KB 23.10.2021)
+Eingefügt am 20. Oktober 2021, in Kraft seit 13. Dezember 2021 (KB 23.10.2021)
+Eingefügt am 20. Oktober 2021, in Kraft seit 13. Dezember 2021 (KB 23.10.2021)
+
+10
+
+772.100
+
+Energiegesetz
+
+Die Entschädigung wird pauschal ausgerichtet. Die Pauschale orientiert sich an den durchschnittlichen Investitionskosten einer Anlage der gleichen Leistungskategorie, der durchschnittlichen Lebensdauer einer vergleichbaren Anlage sowie an der bisherigen Nutzungsdauer.
+3
+Erfordert die Einstellung der Gasversorgung einen Umstieg auf elektrisch betriebene Anlagen und erfordert dies einen Wechsel von einem einphasigen auf einen dreiphasigen Hausanschluss, werden die
+dadurch entstehenden Kosten abgegolten. Der Regierungsrat legt in der Verordnung einen Maximalbetrag fest, der sich an den durchschnittlichen Installationskosten orientiert. In begründeten Ausnahmefällen kann eine höhere Entschädigung ausgerichtet werden.
+4
+Für Anlagen, die nach Inkrafttreten dieser Bestimmung neu erstellt werden, kann die Entschädigung
+reduziert oder verweigert werden.
+2
+
+§ 37e 8)
+
+Andere gasbetriebene Geräte und Anlagen
+
+Können andere gasbetriebene Geräte und Anlagen aufgrund der Einstellung der Gasversorgung nicht
+mehr genutzt werden, kann zur Verminderung von Härtefällen eine angemessene Entschädigung
+gewährt werden.
+1
+
+§ 37f 9)
+
+Vollzug
+
+Der Regierungsrat regelt die Einzelheiten betreffend die Entschädigungen aufgrund der Einstellung
+der Gasversorgung in einer Verordnung.
 1
 
 IX. Vollzug, Kontrolle, Statistik
@@ -611,8 +705,20 @@ Hochschulen bzw. Fachhochschulen.
 Die Kommission erlässt Empfehlungen, insbesondere über die Höhe der Beitragssätze und Schwerpunkte bei den Förderungsmassnahmen. Sie überwacht den effizienten und zukunftsgerichteten Einsatz der Mittel.
 1
 
-IXbis Strafbestimmungen 3)
-§ 40a 4)
+8)
+9)
+
+Eingefügt am 20. Oktober 2021, in Kraft seit 13. Dezember 2021 (KB 23.10.2021)
+Eingefügt am 20. Oktober 2021, in Kraft seit 13. Dezember 2021 (KB 23.10.2021)
+
+11
+
+Energiegesetz
+
+772.100
+
+IXbis Strafbestimmungen 10)
+§ 40a 11)
 1
 
 Wer den Energiesparvorschriften zuwiderhandelt, wird mit Busse bestraft.
@@ -624,23 +730,14 @@ X. Übergangs- und Schlussbestimmungen
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen auf dem Verordnungsweg.
 
 Schlussbestimmung
+Dieses Gesetz ist zu publizieren und unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 12)
 
-3)
-4)
+10)
+11)
+12)
 
 Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
 Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
-
-10
-
-Energiegesetz
-
-772.100
-
-Dieses Gesetz ist zu publizieren und unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 5)
-
-5)
-
 In Kraft seit 1. 10. 2017.
 
-11
+12
