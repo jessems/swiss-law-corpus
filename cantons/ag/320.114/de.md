@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-11"
-source: "https://www.lexfind.ch/tolv/211106/de"
+version: "2021-12-14"
+source: "https://www.lexfind.ch/tolv/211116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über zusätzliche Massnahmen des Kantons Aargau zur
 Bekämpfung der Covid-19-Epidemie (Covid-19-V AG)
-Vom 1. Dezember 2021 (Stand 11. Dezember 2021)
+Vom 1. Dezember 2021 (Stand 14. Dezember 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1),
@@ -26,7 +26,8 @@ eidgenössischen Epidemiengesetzgebung (VV EpG) vom 28. Oktober 2015 4),
 beschliesst:
 § 1
 Gegenstand und Zweck
-1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale Massnahmen zur Bekämpfung der Covid-19-Epidemie.
+1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale
+Massnahmen zur Bekämpfung der Covid-19-Epidemie.
 2 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 
 1)
@@ -53,11 +54,7 @@ I und II sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung
 eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht:
 a)
 für noch nicht schulpflichtige Kinder;
-b) * für Schülerinnen und Schüler des Kindergartens und der Primarstufe bis und
-mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit
-Schülerinnen und Schülern der 5. beziehungsweise 6. Primarschulklasse
-und/oder eine Gruppe der familien- und schulergänzenden Kinderbetreuung, zu
-der auch Schülerinnen und Schüler der 5. beziehungsweise 6. Primarschulklasse gehören;
+b) * für Schülerinnen und Schüler des Kindergartens;
 c)
 in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer
 Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, sofern der Mindestabstand eingehalten wird oder der Schutz durch andere Schutzmassnahmen gewährleistet wird; dazu gehören namentlich folgende
@@ -86,6 +83,11 @@ dass sie keine Gesichtsmaske tragen können;
 in Sonderschulen, wenn die Schulleitung eine Schülerin oder einen Schüler von der Maskentragpflicht befreit.
 2 Sämtliche Teilnehmende von Lagern haben unmittelbar vor der Abreise ein gültiges
 Covid-19-Zertifikat oder ein aktuelles negatives Testergebnis (PCR-Test) vorzuweisen.
+§ 2a * Entfallen des Schulunterrichts in der Volksschule
+1 Für Schülerinnen und Schüler der Volksschule entfällt der Schulunterricht vom
+20. bis zum 23. Dezember 2021. Die Schulen stellen in dieser Zeit in den Schulen ein
+bedarfsgerechtes Betreuungsangebot sicher. Dieses umfasst für das einzelne Kind die
+Zeiten seines Stundenplans.
 
 2
 
@@ -205,18 +207,20 @@ oder Betriebe schliessen oder Veranstaltungen verbieten oder auflösen.
 Strafbestimmung
 1 Widerhandlungen gegen die §§ 2–7 dieser Verordnung werden gemäss Art. 83
 Abs. 1 lit. j und Abs. 2 EpG mit Busse bestraft.
-
-5
-
-320.114
 § 11
 Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 4. Dezember 2021, 06.00 Uhr, in Kraft.
 1bis § 5 Abs. 3 tritt am 4. Dezember 2021, 06.00 Uhr, in Kraft. *
-1ter Die Änderungen der §§ 2, 4, 5, 6, 7 und 8 treten am 11. Dezember 2021, 06.00 Uhr,
-in Kraft. *
-2 Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Massnahmen nicht mehr notwendig sind.
+1ter Die Änderungen der §§ 2, 4, 5, 6, 7 und 8 treten am 11. Dezember 2021, 06.00
+Uhr, in Kraft. *
+1quater Die Änderung von § 2 tritt am 10. Januar 2022, 06.00 Uhr, in Kraft. *
+1quinquies § 2a tritt am 14. Dezember 2021, 06.00 Uhr, in Kraft. *
+2
+Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Massnahmen nicht mehr notwendig sind.
 
+5
+
+320.114
 Aarau, 1. Dezember 2021
 
 Regierungsrat Aargau
@@ -246,6 +250,10 @@ Beschluss
 08.12.2021
 08.12.2021
 08.12.2021
+10.12.2021
+10.12.2021
+10.12.2021
+10.12.2021
 
 Inkrafttreten
 04.12.2021
@@ -264,6 +272,10 @@ Inkrafttreten
 11.12.2021
 11.12.2021
 11.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 
 Element
 § 5 Abs. 3
@@ -282,6 +294,10 @@ Element
 § 7 Abs. 3bis
 § 8 Abs. 1
 § 11 Abs. 1ter
+§ 2 Abs. 1, lit. b)
+§ 2a
+§ 11 Abs. 1quater
+§ 11 Abs. 1quinquies
 
 Änderung
 eingefügt
@@ -299,6 +315,10 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -318,6 +338,10 @@ AGS Fundstelle
 2021/16-01
 2021/16-01
 2021/16-01
+2021/17-01
+2021/17-01
+2021/17-01
+2021/17-01
 
 7
 
@@ -325,6 +349,8 @@ AGS Fundstelle
 Änderungstabelle - Nach Paragraph
 Element
 § 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. b)
+§ 2a
 § 4 Abs. 2
 § 5 Abs. 1
 § 5 Abs. 3
@@ -340,11 +366,15 @@ Element
 § 8 Abs. 1
 § 11 Abs. 1bis
 § 11 Abs. 1ter
+§ 11 Abs. 1quater
+§ 11 Abs. 1quinquies
 
 8
 
 Beschluss
 08.12.2021
+10.12.2021
+10.12.2021
 08.12.2021
 08.12.2021
 03.12.2021
@@ -360,9 +390,13 @@ Beschluss
 08.12.2021
 03.12.2021
 08.12.2021
+10.12.2021
+10.12.2021
 
 Inkrafttreten
 11.12.2021
+14.12.2021
+14.12.2021
 11.12.2021
 11.12.2021
 04.12.2021
@@ -378,9 +412,13 @@ Inkrafttreten
 11.12.2021
 04.12.2021
 11.12.2021
+14.12.2021
+14.12.2021
 
 Änderung
 geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
@@ -394,11 +432,15 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
 2021/16-01
+2021/17-01
+2021/17-01
 2021/16-01
 2021/16-01
 2021/15-01
@@ -414,3 +456,5 @@ AGS Fundstelle
 2021/16-01
 2021/15-01
 2021/16-01
+2021/17-01
+2021/17-01
