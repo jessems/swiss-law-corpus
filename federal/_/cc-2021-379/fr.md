@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211206/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211206-fr-xml-1.xml"
+version: "2021-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211214/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211214-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 23 juin 2021 (Etat le 6 décembre 2021)
+du 23 juin 2021 (Etat le 14 décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -97,7 +97,7 @@ Les personnes suivantes sont exemptées de l’obligation prévue à l’al. 1:
 - e. les personnes qui se produisent devant un public, notamment les orateurs;
 - f.[^14] les personnes qui, sur la base d’une prescription de la présente ordonnance, sont exemptées de l’obligation de porter un masque facial dans les domaines du sport et de la culture;
 - g.[^15] les personnes dans les établissements de restauration, les bars et les boîtes de nuit lorsqu’elles sont attablées;
-- h.[^16] les personnes dans la zone réservée au public des manifestations lorsqu’elles consomment assisent à leur place;
+- h.[^16] les personnes dans la zone réservée au public des manifestations lorsqu’elles consomment assises à leur place;
 - i.[^17] les personnes dans les installations et les établissements accessibles au public ou les manifestations auxquels l’accès est limité aux personnes disposant d’un certificat de vaccination ou de guérison.
 
 <sup>3</sup> et <sup>4</sup> ...[^18]
@@ -540,7 +540,7 @@ Le plan de protection comprend des mesures concernant les points suivants:
 - b. l’information des visiteurs et des participants sur la nécessité d’un certificat et sur les mesures d’hygiène et de conduite en vigueur;
 - c. l’hygiène, notamment la mise à disposition de désinfectant, les nettoyages périodiques et l’aération;
 - d. l’obligation éventuelle de porter un masque facial pour les employés et les autres personnes actives lors de la manifestation ayant sur place un contact avec les visiteurs;
-- e. la présence de titulaires d’une attestation au sens de l’art. 3, al. 2<sup>bis</sup>, telle que l’obligation pour ces personnes de porter un masque facial ou, si elles disposent également d’une attestation les exemptant de l’obligation de porter un masque en vertu de l’art. 5, al. 1, let. b, des consignes concernant le respect de la distance requise.
+- e.[^59] ...
 
 Annexe 2
 
@@ -563,7 +563,7 @@ Annexe 2
 Les résidents guéris des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. b) et les personnes guéries sont exemptées de la quarantaine-contact (art. 7, al. 2, let. b) pendant la durée suivantes:
 
 - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2 ou d’un test rapide SARS-CoV-2 selon le «standard diagnostic»: du 11<sup>e</sup> au 365<sup>e</sup> jour à compter de la confirmation de leur infection;
-- b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^59]: pendant la durée de validité du certificat.
+- b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^60]: pendant la durée de validité du certificat.
 
 Annexe 3
 
@@ -573,7 +573,7 @@ Annexe 3
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^60]
+...[^61]
 
 [^1]: RS 818.101
 [^2]: RS 818.102.2
@@ -633,5 +633,6 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^56]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021(RO 2021 653). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
 [^57]: RS 811.11
 [^58]: RS 808.102.2
-[^59]: RS 818.102.2
-[^60]: Les mod. peuvent être consultées au RO 2021 379.
+[^59]: Entre en vigueur le 10 janv. 2022 (RO 2021 813 ch. V).
+[^60]: RS 818.102.2
+[^61]: Les mod. peuvent être consultées au RO 2021 379.
