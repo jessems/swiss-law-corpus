@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2021-04-19"
-source: "https://www.lexfind.ch/tolv/206197/de"
+version: "2021-12-14"
+source: "https://www.lexfind.ch/tolv/211227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Massnahmen für die Wahrung der
 Kapazitäten im Gesundheitsbereich im Rahmen der
 Bekämpfung des Coronavirus (VMWKG)
-vom 28.10.2020 (Fassung in Kraft getreten am 19.04.2021)
+vom 14.12.2021 (Fassung in Kraft getreten am 14.12.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 3 Abs. 4 des Bundesgesetzes vom 25. September 2020
@@ -22,7 +22,7 @@ gestützt auf Artikel 25 der Verordnung 3 des Bundes vom 19. Juni 2020 über
 Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19Verordnung-3);
 gestützt auf das Gesundheitsgesetz vom 16. November 1999 (GesG);
 in Erwägung:
-Die Entwicklung der gesundheitlichen Lage ist aktuell besorgniserregend und
+Die Entwicklung der gesundheitlichen Lage ist derzeit besorgniserregend und
 die Zahl der Hospitalisierungen aufgrund des Coronavirus hat eine kritische
 Höhe erreicht, die das Ergreifen von Massnahmen für die Wahrung der Kapazitäten des Gesundheitswesens im Kanton erfordert.
 Auf Antrag der Direktion für Gesundheit und Soziales,
@@ -46,19 +46,18 @@ COVID-19, Wahrung der Kapazitäten im Gesundheitsbereich – V
 821.40.74
 
 Art. 3
-Spitalkoordinierungsstelle – Auftrag
+Spitalkoordinationsstelle – Auftrag
 1
-Der Auftrag der Spitalkoordinationsstelle besteht in der Koordination der
-Operationsplanung mit den verschiedenen Einrichtungen im Kanton Freiburg.
+Der Auftrag der Spitalkoordinationsstelle besteht darin, die Operationsplanung zwischen den verschiedenen Einrichtungen im Kanton Freiburg zu koordinieren.
 2
 Sie stellt sicher, dass der Kanton so weit wie möglich über ausreichende Kapazitäten für die Betreuung der mit Coronavirus infizierten Patientinnen und
-Patienten verfügt, sowie für andere dringende Untersuchungen und Behandlungen.
+Patienten sowie für andere dringende Untersuchungen und Behandlungen
+verfügt.
 Art. 4
 
-Kapazität des Gesundheitswesens – Suspendierung der nichtdringlichen Eingriffe
+Kapazität des Gesundheitswesens – Sistierung der nichtdringlichen Eingriffe
 1
-Grundsätzlich werden die nicht dringenden Eingriffe oder die Eingriffe, deren Verschiebung zu keinen langfristig schädlichen Auswirkungen auf die
-Gesundheit der Patientinnen und Patienten führt, suspendiert.
+Grundsätzlich werden nicht dringende Eingriffe und Eingriffe, deren Verschiebung zu keinen langfristig schädlichen Auswirkungen auf die Gesundheit der Patientinnen und Patienten führt, sistiert.
 2
 Eine Ausnahme von Absatz 1 ist möglich, wenn die Erreichung des in Artikel 3 Abs. 2 festgelegten Ziels sichergestellt werden kann und die von der
 Spitalkoordinationsstelle erstellte Operationsplanung angewandt wird.
@@ -66,25 +65,18 @@ Spitalkoordinationsstelle erstellte Operationsplanung angewandt wird.
 Dringende Eingriffe werden weiter durchgeführt.
 Art. 5
 
-Kapazität des Gesundheitswesens – Teilbeschlagnahme von privaten Kliniken
+Kapazität des Gesundheitswesens – Teilrequisition von privaten
+Kliniken
 1
-Mit dem Ziel der Einhaltung der in Artikel 3 beschriebenen Planung kann
-der Staatsrat abhängig vom Bedarf die infrastrukturellen, personellen und
-materiellen Kapazitäten des Spitals Daler und der Clinique Générale –
-Sainte-Anne beschlagnahmen.
-2
-Die Beschlagnahmekompetenz betrifft auch juristisch selbstständige Unternehmen, die mit Leistungen wie z. B. Anästhesie zum Betrieb der Spitäler
-beitragen.
-3
-In einer Notsituation kann die Direktion für Gesundheit und Soziales solche
-Massnahmen für eine Dauer von höchstens einem Monat treffen. Die Kompetenz zur Verlängerung einer Beschlagnahmung liegt beim Staatsrat.
+Mit dem Ziel, die Planung nach Artikel 3 umzusetzen, kann der Staatsrat
+nach Bedarf infrastrukturelle, personelle und materielle Kapazitäten des
+Spitals Daler und der Clinique Générale – Sainte-Anne requirieren.
 Art. 6
 Geltungsdauer
 1
-Diese Verordnung bleibt bis 31. Mai 2021 um Mitternacht in Kraft; Artikel
-117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
+Diese Verordnung bleibt bis 30. Juni 2022 in Kraft; Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
 2
-Sollte die gesundheitliche Lage dies erfordern, kann die Geltungsdauer verlängert werden.
+Sollte es aufgrund der gesundheitlichen Lage nötig sein, so kann die Geltungsdauer verlängert werden.
 
 2
 
@@ -94,104 +86,30 @@ COVID-19, Wahrung der Kapazitäten im Gesundheitsbereich – V
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-28.10.2020
-14.12.2020
-22.12.2020
-22.12.2020
-19.01.2021
-02.03.2021
-22.03.2021
-15.04.2021
+14.12.2021
 
 Berührtes Element
 Erlass
-Art. 6 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
-Inkrafttreten
-29.10.2020
-14.12.2020
-22.12.2020
-22.12.2020
-19.01.2021
-01.03.2021
-01.04.2021
-19.04.2021
-
-Quelle (ASF seit 2002)
-2020_136
-2020_182
-2020_189
-2020_189
-2021_006
-2021_028
-2021_039
-2021_046
-
-Inkrafttreten
-29.10.2020
-22.12.2020
-22.12.2020
-14.12.2020
-19.01.2021
-01.03.2021
-01.04.2021
-19.04.2021
-
-Quelle (ASF seit 2002)
-2020_136
-2020_189
-2020_189
-2020_182
-2021_006
-2021_028
-2021_039
-2021_046
+Inkrafttreten Quelle (ASF seit 2002)
+14.12.2021
+2021_177
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
-Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Beschluss
-28.10.2020
-22.12.2020
-22.12.2020
-14.12.2020
-19.01.2021
-02.03.2021
-22.03.2021
-15.04.2021
+14.12.2021
 
 3
+
+Inkrafttreten Quelle (ASF seit 2002)
+14.12.2021
+2021_177
