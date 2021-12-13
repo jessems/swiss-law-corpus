@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2021/22"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2022/23"
 lang: "fr"
-version: "2021-01-26"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/6754/show_as_json"
+version: "2021-12-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.14/versions/7070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "lexwork"
 ---
 
 431.1.14
 
-Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2021/22
+Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2022/23
 
-du 26.01.2021 (version entrée en vigueur le 26.01.2021)
+du 14.12.2021 (version entrée en vigueur le 14.12.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ En sa séance du 12 octobre 2006, la CUS a recommandé aux cantons universitaire
 
 Demeurent réservées les conditions d'admission générales de l'Université de Fribourg.
 
-La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 23 novembre 2020.
+La présente ordonnance a été préavisée favorablement par le Rectorat de l'Université de Fribourg, en sa séance du 8 novembre 2021.
 
 Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2021/22.
+<sup>1</sup> La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2022/23.
 
 <sup>2</sup> Elle règle la limitation de l'accès des candidats et candidates étrangers aux études de médecine humaine.
 
@@ -69,16 +69,16 @@ Arrête:
 
 <sup>3</sup> Demeurent réservées les conditions d'admission générales de l'Université de Fribourg ainsi qu'une éventuelle limitation fondée sur un test d'aptitudes.
 
-2021_008
+2021_181
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 26.01.2021 | Acte | acte de base | 26.01.2021 | 2021_008 |
+| 14.12.2021 | Acte | acte de base | 14.12.2021 | 2021_181 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 26.01.2021 | 26.01.2021 | 2021_008 |
+| Acte | acte de base | 14.12.2021 | 14.12.2021 | 2021_181 |
