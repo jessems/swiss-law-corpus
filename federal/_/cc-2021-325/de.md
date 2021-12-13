@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211208/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211208-de-xml-1.xml"
+version: "2021-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211214/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211214-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 8. Dezember 2021)
+vom 4. Juni 2021 (Stand am 14. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -706,7 +706,7 @@ Anhang 5
 [^14]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 564).
 [^15]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 16. Nov. 2021 (AS 2021 653).
 [^16]: Berichtigung vom 24. Nov. 2021 (AS 2021 750).
-[^17]: Tritt am 10. Jan. 2022 in Kraft (AS 2021 813).
+[^17]: Tritt am 10. Jan. 2022 in Kraft (AS 2021 653, 750, 813).
 [^18]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
 [^19]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
 [^20]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 564).
