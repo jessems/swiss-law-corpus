@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211206/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211206-de-xml-1.xml"
+version: "2021-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211214/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211214-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 23. Juni 2021 (Stand am 6. Dezember 2021)
+vom 23. Juni 2021 (Stand am 14. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -541,7 +541,8 @@ Das Schutzkonzept enthält Massnahmen in Bezug auf:
 - b. die Information der Besucherinnen und Besucher sowie der Teilnehmenden über das Erfordernis eines Zertifikats sowie über geltende Hygiene- und Verhaltensmassnahmen;
 - c. die Hygiene, insbesondere die Bereitstellung von Desinfektionsmitteln, periodische Reinigungen, Lüftung;
 - d. eine allfällige Pflicht zum Tragen einer Gesichtsmaske für Arbeitnehmerinnen und Arbeitnehmer und weitere an der Veranstaltung tätige Personen, die vor Ort Kontakt haben zu Besucherinnen und Besuchern;
-- e. die Anwesenheit von Personen mit einem Attest nach Artikel 3 Absatz 2<sup>bis</sup>, etwa die Pflicht dieser Personen zum Tragen einer Gesichtsmaske oder, bei gleichzeitigem Vorliegen eines Attests zur Befreiung von der Pflicht zum Tragen einer Gesichtsmaske nach Artikel 5 Absatz 1 Buchstabe b, Vorgaben zur Einhaltung des erforderlichen Abstands.
+- e.[^59] …
+- [tab]
 
 Anhang 2
 
@@ -564,7 +565,7 @@ Anhang 2
 Während der folgenden Zeitdauern sind genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) und genesene Personen von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen:
 
 - a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2 oder eines Sars-CoV-2-Schnelltests gemäss diagnostischem Standard: vom 11. bis zum 365. Tag ab Bestätigung der Ansteckung;
-- b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^59]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
+- b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^60]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
 
 Anhang 3
 
@@ -574,7 +575,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^60]
+…[^61]
 
 [^1]: SR 818.101
 [^2]: SR 818.102.2
@@ -634,5 +635,6 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^56]: Eingefügt durch Anhang Ziff. 2 der V vom 3. Nov. 2021 (AS 2021 653). Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
 [^57]: SR 811.11
 [^58]: SR 818.102.2
-[^59]: SR 818.102.2
-[^60]: Die Änderungen können unter AS 2021 379 konsultiert werden.
+[^59]: Tritt am 10. Jan. 2022 in Kraft (AS 2021 813 Ziff. V).
+[^60]: SR 818.102.2
+[^61]: Die Änderungen können unter AS 2021 379 konsultiert werden.

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinance of 23 June 2021 on Measures during the Special Situation to combat the COVID-19 Epidemic"
 short: "COVID-19 Special Situation Ordinance"
 lang: "en"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211206/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211206-en-xml-1.xml"
+version: "2021-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211214/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211214-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 23 June 2021 (Status as of 6 December 2021)
+of 23 June 2021 (Status as of 14 December 2021)
 
 The Swiss Federal Council,
 
@@ -542,8 +542,8 @@ The precautionary measures plan shall include measures related to:
   - 3. The data may only be retained if this is required for the purposes of the entry check; it must be destroyed no later than 12 hours after the end of the event.
 - b. the provision of information to visitors and participants on the requirement to have a certificate and on the applicable hygiene and social distancing measures;
 - c. hygiene, in particular the provision of disinfectant, regular cleaning, and ventilation;
-- d. a requirement to wear a face mask for staff and other persons working at the event who come into contact with visitors on the premises.
-- e. the presence of persons with a medical certificate pursuant to Article 3 paragraph 2<sup>bis</sup>, such as the requirement for these persons to wear a face mask or, if they also have a medical certificate exempting them from wearing a face mask pursuant to Article 5 paragraph 1 letter b, rules on maintaining the required distance.
+- d. a requirement to wear a face mask for staff and other persons working at the event who come into contact with visitors on the premises;
+- e. ...[^59]
 
 Annex 2
 
@@ -566,7 +566,7 @@ Annex 2
 Residents of socio-medical institutions who have recovered are exempt from the requirement to wear a mask (Art. 6 para. 5 let. b) and persons who have recovered are exempt from contact quarantine (Art. 7 para. 2 let. b) for the following periods:
 
 - a. when based on a molecular-biological analysis for Sars-CoV-2 or a Sars-CoV-2-rapid test according to the diagnostic standard: from the 11th to the 365th day after confirmation of infection;
-- b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^59]: for the term of validity of the certificate concerned.
+- b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^60]: for the term of validity of the certificate concerned.
 
 Annex 3
 
@@ -576,7 +576,7 @@ Annex 3
 
 The legislation below is amended as follows:
 
-...[^60]
+...[^61]
 
 [^1]: SR 818.101
 [^2]: SR 818.102.2
@@ -636,5 +636,6 @@ The legislation below is amended as follows:
 [^56]: Inserted by Annex No 2 of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
 [^57]: SR 811.11
 [^58]: SR 818.102.2
-[^59]: SR 818.102.2
-[^60]: The amendments may be consulted under AS 2021 379.
+[^59]: Comes into force 10 Jan. 2022 (AS 2021 813 No V).
+[^60]: SR 818.102.2
+[^61]: The amendments may be consulted under AS 2021 379.
