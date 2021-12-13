@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "fr"
-version: "2021-04-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/6820/show_as_json"
+version: "2021-12-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/7069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative aux mesures de préservation de la capacité sanitaire dans 
 
 (OMPCS)
 
-du 28.10.2020 (version entrée en vigueur le 19.04.2021)
+du 14.12.2021 (version entrée en vigueur le 14.12.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -61,40 +61,22 @@ Arrête:
 
 <sup>1</sup> Dans le but de réaliser la planification décrite à l'article 3, le Conseil d'Etat peut faire réquisitionner, selon les besoins, les capacités en infrastructure, en personnel et en matériel de l'Hôpital Daler et de la Clinique Générale – Sainte-Anne.
 
-<sup>2</sup> La compétence de réquisitionner porte également sur les sociétés juridiquement indépendantes qui contribuent au fonctionnement des hôpitaux avec des prestations telles que notamment l'anesthésie.
-
-<sup>3</sup> En situation d'urgence, la Direction de la santé et des affaires sociales peut prendre de telles mesures pour une durée de un mois au maximum. La compétence de prolonger une telle réquisition appartient au Conseil d'Etat.
-
 ###### Art. 6 Durée de validité
 
-<sup>1</sup> Sous réserve de l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004, la présente ordonnance reste en vigueur jusqu'au 31 mai 2021, à minuit.
+<sup>1</sup> Sous réserve de l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004, la présente ordonnance reste en vigueur jusqu'au 30 juin 2022.
 
 <sup>2</sup> Si la situation sanitaire l'exige, sa durée de validité peut être prolongée.
 
-2020_136
+2021_177
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 28.10.2020 | Acte | acte de base | 29.10.2020 | 2020_136 |
-| 14.12.2020 | Art. 6 al. 1 | modifié | 14.12.2020 | 2020_182 |
-| 22.12.2020 | Art. 5 al. 2 | introduit | 22.12.2020 | 2020_189 |
-| 22.12.2020 | Art. 5 al. 3 | introduit | 22.12.2020 | 2020_189 |
-| 19.01.2021 | Art. 6 al. 1 | modifié | 19.01.2021 | 2021_006 |
-| 02.03.2021 | Art. 6 al. 1 | modifié | 01.03.2021 | 2021_028 |
-| 22.03.2021 | Art. 6 al. 1 | modifié | 01.04.2021 | 2021_039 |
-| 15.04.2021 | Art. 6 al. 1 | modifié | 19.04.2021 | 2021_046 |
+| 14.12.2021 | Acte | acte de base | 14.12.2021 | 2021_177 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 28.10.2020 | 29.10.2020 | 2020_136 |
-| Art. 5 al. 2 | introduit | 22.12.2020 | 22.12.2020 | 2020_189 |
-| Art. 5 al. 3 | introduit | 22.12.2020 | 22.12.2020 | 2020_189 |
-| Art. 6 al. 1 | modifié | 14.12.2020 | 14.12.2020 | 2020_182 |
-| Art. 6 al. 1 | modifié | 19.01.2021 | 19.01.2021 | 2021_006 |
-| Art. 6 al. 1 | modifié | 02.03.2021 | 01.03.2021 | 2021_028 |
-| Art. 6 al. 1 | modifié | 22.03.2021 | 01.04.2021 | 2021_039 |
-| Art. 6 al. 1 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Acte | acte de base | 14.12.2021 | 14.12.2021 | 2021_177 |
