@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211206/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211206-it-xml-1.xml"
+version: "2021-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211214/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211214-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia <br>di COVID-19 nella
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 6 dicembre 2021)
+del 23 giugno 2021 (Stato 14 dicembre 2021) (Stato 14 dicembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -541,7 +541,7 @@ Il piano di protezione prevede misure per quanto riguarda:
 - b. l’informazione di visitatori e partecipanti sulla necessità di presentare un certificato e sulle misure di igiene e di comportamento in vigore;
 - c. l’igiene, in particolare la messa a disposizione di disinfettanti, le pulizie periodiche, l’aerazione;
 - d. un eventuale obbligo per i lavoratori e per le altre persone che lavorano per la manifestazione che hanno contatti sul posto con i visitatori di portare una mascherina facciale;
-- e. la presenza di persone con un attestato secondo l’articolo 3 capoverso 2bis, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
+- e.[^61] ...
 
 Allegato 2
 
@@ -565,7 +565,7 @@ Allegato 2
 Durante il seguente lasso di tempo gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b):
 
 - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2 o di test rapido SARS-CoV-2 secondo lo standard diagnostico: dall’11° al 365° giorno dalla conferma del contagio;
-- b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^61] sui certificati COVID-19: per la durata di validità del relativo certificato.
+- b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^62] sui certificati COVID-19: per la durata di validità del relativo certificato.
 
 Allegato 3
 
@@ -575,7 +575,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^62]
+...[^63]
 
 [^1]: RS 818.101
 [^2]: RS 818.102.2
@@ -597,7 +597,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^18]: Abrogati dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
 [^19]: RS 818.101.24
 [^20]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^21]: In vigore dal 10 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^21]: In vigore dal 10 gen. 2022 (RU 2021 813).
 [^22]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^23]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^24]: Abrogato dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
@@ -637,5 +637,6 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^58]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^59]: RS 811.11
 [^60]: RS 818.102.2
-[^61]: RS 818.102.2
-[^62]: Le mod. possono essere consultate alla RU 2021 379.
+[^61]: In vigore dal 10 gen. 2022 (RU 2021 813 n. V).
+[^62]: RS 818.102.2
+[^63]: Le mod. possono essere consultate alla RU 2021 379.
