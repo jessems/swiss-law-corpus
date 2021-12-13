@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2021/22"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2022/23"
 lang: "de"
-version: "2021-01-26"
-source: "https://www.lexfind.ch/tolv/196823/de"
+version: "2021-12-14"
+source: "https://www.lexfind.ch/tolv/211226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.14
 Verordnung über die Zulassung ausländischer
 Kandidatinnen und Kandidaten zum Medizinstudium
-an der Universität Freiburg im akademischen Jahr 2021/22
-vom 26.01.2021 (Fassung in Kraft getreten am 26.01.2021)
+an der Universität Freiburg im akademischen Jahr 2022/23
+vom 14.12.2021 (Fassung in Kraft getreten am 14.12.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
@@ -33,7 +33,8 @@ In ihrer Sitzung vom 12. Oktober 2006 hat die SHK den betroffenen Universitätsk
 Kandidatinnen und Kandidaten zum Medizinstudium in der Kantonsgesetzgebung zu verankern. Dieses Vorgehen wird beibehalten.
 Vorbehalten bleiben die allgemeinen Zulassungsbedingungen der Universität
 Freiburg.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 23. November 2020 dieser Verordnung zugestimmt.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 8. November
+2021 dieser Verordnung zugestimmt.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 1
 
@@ -45,21 +46,21 @@ beschliesst:
 Art. 1
 Geltungsbereich und Zweck
 1
-Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2021/22.
+Diese Verordnung gilt für das Studium der Humanmedizin an der Universität Freiburg im akademischen Jahr 2022/23.
 2
 In ihr wird die Zugangsbeschränkung zum Studium der Humanmedizin für
 ausländische Kandidatinnen und Kandidaten geregelt.
 Art. 2
 Zulassung zum Medizinstudium
 1
-Bezüglich Zugang zum Medizinstudium werden wie Schweizerinnen und
-Schweizer behandelt:
+Was den Zugang zum Medizinstudium betrifft, werden wie Schweizerinnen
+und Schweizer behandelt:
 a) Staatsangehörige des Fürstentums Liechtenstein;
 b) in der Schweiz oder im Fürstentum Liechtenstein niedergelassene Ausländerinnen und Ausländer;
-c) Staatsangehörige eines Mitgliedstaates der Europäischen Union, von Island oder Norwegen, mit einer Schweizer Aufenthaltsbewilligung EU/
+c) Staatsangehörige eines Mitgliedstaates der Europäischen Union, von Island und Norwegen, mit einer Schweizer Aufenthaltsbewilligung EU/
 EFTA mit dem Vermerk «Erwerbstätigkeit», die eine berufliche Tätigkeit in engem Zusammenhang mit dem Medizinstudium nachweisen
-können (gemäss Freizügigkeitsabkommen [FZA; SR 0.142.112.681]
-mit der EU, Anhang I, Art. 9 Abs. 3); als berufliche Tätigkeit in engem
+können (gemäss Freizügigkeitsabkommen mit der EU, Anhang I, Art. 9
+Abs. 3 [FZA; SR 0.142.112.681]); als berufliche Tätigkeit in engem
 Zusammenhang mit dem Medizinstudium gilt eine mindestens einjährige Erwerbstätigkeit in der Schweiz in einem der Berufe gemäss Artikel 2 des Bundesgesetzes über die universitären Medizinalberufe
 (MedBG; SR 811.11);
 d) Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und
@@ -69,7 +70,7 @@ FZA Anhang I, Art. 3 Abs. 6);
 e) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz, gemäss
 Artikel 23–26 des Schweizerischen Zivilgesetzbuches (ZGB; SR 210):
 1.
-die seit mindestens fünf Jahren ununterbrochen über eine Aufenthaltsbewilligung in der Schweiz mit dem Hauptau-fenthaltszweck
+die seit mindestens fünf Jahren ununterbrochen über eine Aufenthaltsbewilligung in der Schweiz mit dem Hauptaufenthaltszweck
 «Erwerbstätigkeit» verfügen;
 
 2
@@ -87,7 +88,7 @@ Anerkennung von gymnasialen Maturitätsausweisen) verfügen;
 3.
 die über eines der folgenden Zeugnisse verfügen: Eidgenössisches
 Berufsmaturitätszeugnis, vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) anerkanntes liechtensteinisches
-Berufsmaturitätszeugnis, gesamtschweizerisch anerkanntes Fachmaturitätszeugnis, die genannten Zeugnisse müssen mit dem Ausweis über die bestandene Ergänzungsprüfung (nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die
+Berufsmaturitätszeugnis, gesamtschweizerisch anerkanntes Fachmaturitätszeugnis; die genannten Zeugnisse müssen mit dem Ausweis über die bestandene Ergänzungsprüfung (nach der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die
 Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
 Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen; SR 413.14) ergänzt werden;
 4.
@@ -106,7 +107,7 @@ deren Eltern in der Schweiz niedergelassen sind;
 deren Eltern seit mindestens fünf Jahren Wohnsitz in der Schweiz
 haben und ununterbrochen über eine Aufenthaltsbewilligung mit
 dem Hauptaufenthaltszweck «Erwerbstätigkeit» verfügen;
-g) Kinder, deren Eltern in der Schweiz über einen Diplomatenstatus verfügen (Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten Typ «B», «C» und «D blau»);
+g) Kinder, deren Eltern in der Schweiz über einen Diplomatenstatus verfügen (Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten Typ «B», «C» oder «D blau»);
 h) von der Schweiz anerkannte Flüchtlinge.
 2
 Es gelten folgende Voraussetzungen:
@@ -136,7 +137,7 @@ Universität, Zulassung der Ausländer zum Medizinstudium – V
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-26.01.2021
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -145,8 +146,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-26.01.2021
-2021_008
+14.12.2021
+2021_181
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -156,10 +157,10 @@ Erlass
 Grunderlass
 
 Beschluss
-26.01.2021
+14.12.2021
 
 5
 
 Inkrafttreten Quelle (ASF seit 2002)
-26.01.2021
-2021_008
+14.12.2021
+2021_181

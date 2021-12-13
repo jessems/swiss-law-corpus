@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.14"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2021/22"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2022/23"
 lang: "fr"
-version: "2021-01-26"
-source: "https://www.lexfind.ch/tolv/196823/fr"
+version: "2021-12-14"
+source: "https://www.lexfind.ch/tolv/211226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.14
 Ordonnance concernant l'admission des candidats
 et candidates étrangers aux études de médecine
-à l'Université de Fribourg pour l'année académique 2021/22
-du 26.01.2021 (version entrée en vigueur le 26.01.2021)
+à l'Université de Fribourg pour l'année académique 2022/23
+du 14.12.2021 (version entrée en vigueur le 14.12.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
@@ -34,7 +34,7 @@ maintenu.
 Demeurent réservées les conditions d'admission générales de l'Université de
 Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l'Université de Fribourg, en sa séance du 23 novembre 2020.
+l'Université de Fribourg, en sa séance du 8 novembre 2021.
 Sur la proposition de la Direction de l'instruction publique, de la culture et du
 sport,
 
@@ -48,7 +48,7 @@ Arrête:
 Art. 1
 Champ d'application et but
 1
-La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2021/22.
+La présente ordonnance s'applique aux études de médecine humaine à l'Université de Fribourg pour l'année académique 2022/23.
 2
 Elle règle la limitation de l'accès des candidats et candidates étrangers aux
 études de médecine humaine.
@@ -152,7 +152,7 @@ Adoption
 
 Elément touché
 
-26.01.2021
+14.12.2021
 
 Acte
 
@@ -162,17 +162,17 @@ acte de base
 
 Entrée en
 vigueur
-26.01.2021
+14.12.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-26.01.2021
+14.12.2021
 
 Source (ROF depuis 2002)
 
-2021_008
+2021_181
 
 Tableau des modifications – Par article
 Elément touché
@@ -183,8 +183,8 @@ modification
 acte de base
 
 Adoption
-26.01.2021
+14.12.2021
 
 5
 
-2021_008
+2021_181
