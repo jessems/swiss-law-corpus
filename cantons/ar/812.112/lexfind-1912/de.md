@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.112"
 title: "Rahmenvertrag zwischen dem Kanton Appenzell Ausserrhoden und dem Spitalverbund Appenzell Ausserrhoden (SVAR)"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/187971/de"
+version: "2021-12-14"
+source: "https://www.lexfind.ch/tolv/232328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1912"
 format: "pdf"
 ---
@@ -269,3 +269,63 @@ Fonds und Separatvermögen
 Gemäss Beschluss vom 3. Juli 2018 werden die Anhänge nicht publiziert.
 
 4
+
+812.112
+
+Nachtrag
+zum Rahmenvertrag vom 3. Juli 2018
+zwischen dem Kanton Appenzell
+Ausserrhoden und dem Spitalverbund
+Appenzell Ausserrhoden (SVAR)
+vom 14. Dezember 2021 (Stand 14. Dezember 2021)
+
+Der Rahmenvertrag vom 3. Juli 2018 wird wie folgt ergänzt und geändert:
+Art. 1
+
+Aufgabe des Betriebsstandortes Heiden
+
+1 Der SVAR stellt den Betrieb im Spital Heiden bis spätestens 31. Dezember
+
+2021 ein.
+Art. 2
+
+Rückübertragung des Baurechts
+
+1 Mit der Betriebsaufgabe wird das für die betriebsnotwendigen Bauten des
+
+Spitals Heiden eingeräumte Baurecht auf den Kanton Appenzell Ausserrhoden zurückübertragen.
+2 Die Übertragung erfolgt mit Kaufvertrag gemäss Anhang I zum Übertragungswert von Fr. 12'908'766.
+
+Art. 3
+
+Übernahme Mobilien
+
+1 Der Kanton Appenzell Ausserrhoden übernimmt Mobilien, für die der SVAR
+
+infolge der Schliessung des Betriebsstandortes Heiden keine Verwendung
+mehr hat und die nicht an Dritte veräussert werden können.
+2 Die
+
+Einzelheiten der Übernahme werden mit einem separaten Vertrag
+geregelt.
+Art. 4
+
+1 Die
+
+Ausleihe von Kunstwerken
+
+dem SVAR zum unentgeltlichen Gebrauch zur Verfügung gestellten
+Kunstwerke werden gemäss Anhang 2 bereinigt.
+
+812.112
+Anhänge
+1
+2
+
+
+
+Kaufvertrag Baurecht
+bereinigte Kunstsammlung SVAR
+
+Gemäss Beschluss vom 14. Dezember 2021 werden die Anhänge nicht publiziert
+(RRB-2021-551).
