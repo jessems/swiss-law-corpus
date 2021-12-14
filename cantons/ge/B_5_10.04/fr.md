@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209091/fr"
+version: "2021-12-15"
+source: "https://www.lexfind.ch/tolv/222497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er octobre 2021
+Dernières modifications au 15 décembre 2021
 
 Règlement fixant le statut des
 membres du corps enseignant
@@ -76,7 +76,7 @@ enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence
 cantonaux de l'instruction publique;(46)
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 b) par des maîtresses et maîtres d'enseignement professionnel, titulaires d'un titre professionnel reconnu et
 d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation professionnelle;
 c) par des maîtresses et maîtres de discipline spéciale pour l'économie familiale et les travaux manuels,
@@ -94,7 +94,7 @@ cantonaux de l'instruction publique;
 e) par des maîtresses et maîtres de métier titulaires d'un titre professionnel reconnu et d'un diplôme ou
 certificat pédagogique conforme à la législation fédérale sur la formation professionnelle;
 f) par des maîtresses et maîtres de formation professionnelle, titulaires d'un titre professionnel reconnu et
-d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation professionnelle. (48)
+d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation professionnelle.(48)
 
 Chapitre II
 
@@ -139,7 +139,7 @@ y a lieu, les limitations fonctionnelles.(49)
 Art. 5A(43) Conditions de réputation et extrait des casiers judiciaires
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 Les membres du corps enseignant doivent apporter la preuve de leur bonne réputation et fournir un extrait des
 casiers judiciaires avant tout engagement.
 Art. 6(32) Cahiers des charges
@@ -157,7 +157,7 @@ prévues à l'article 25, alinéa 3.
 4 Une fiche d'engagement annuel précise, pour l'année scolaire concernée, le taux d'activité de la maîtresse ou
 du maître, l'affectation et, le cas échéant, les périodes d'enseignement, les disciplines enseignées et les
 dégrèvements.
-Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
+Art. 7A(32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
 primaire
 1 Le temps de travail en présence des élèves est de 24 heures hebdomadaires pleines, pour un temps plein,
 durant les 38,5 semaines d'enseignement. Les heures de présence pour les postes à temps partiel sont
@@ -168,9 +168,7 @@ de 57 ans, d'une décharge correspondant à une demi-journée de travail tous le
 3 Cette décharge n'affecte pas le salaire de la maîtresse ou du maître.
 4 Les modalités de cette décharge sont fixées d'entente avec la direction de l'enseignement primaire, en tenant
 compte des nécessités de l'enseignement.
-Art. 7A(32)
-
-Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
+Art. 7B(32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
 secondaire I et II
 1 La charge de travail est fixée selon le système des postes lorsque la charge d'enseignement s'élève à 10
 périodes ou plus par semaine.
@@ -198,11 +196,9 @@ correspond aux moyennes suivantes pour les maîtresses et maîtres dès l'âge d
 a) de 21 périodes pour le poste complet;
 b) de 16,5 périodes pour le poste à 80% du temps plein;
 c) de 13,5 périodes pour le poste à 63% du temps plein;
-Art. 7B(32)
-
 Source SILGENEVE PUBLIC, 3
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 d) de 10,5 périodes pour le poste à 50% du temps plein.(45)
 7 Les postes sont calculés aux 100es de période. A titre exceptionnel, la fourchette d'un poste peut être dépassée
 
@@ -217,8 +213,8 @@ d'enseignement général après avoir appliqué un rapport de conversion de pér
 9 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue aux alinéas 5 et 6,
 est égale à zéro au minimum tous les 5 ans et au moment du départ à la retraite planifié. Dans tous les cas, la
 réserve individuelle de carrière ne peut être supérieure à 4 périodes. (45)
-10 La durée d'une période d'enseignement correspond à 45 minutes. (45)
-Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
+10 La durée d'une période d'enseignement correspond à 45 minutes.(45)
+Art. 7C(32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
 spécialisé
 1 Pour les classes spécialisées, le temps de travail en présence des élèves est de 24 heures hebdomadaires
 pleines, pour un temps plein, durant les 38,5 semaines d'enseignement. Les heures de présence pour les
@@ -231,8 +227,6 @@ du personnel et le département.
 correspondant à une demi-journée de travail tous les 15 jours.(43)
 4 Cette décharge n'affecte pas le salaire de la maîtresse ou du maître.
 5 Les modalités de cette décharge sont fixées d'entente avec la direction générale de l'office médicopédagogique, en tenant compte des nécessités de l'enseignement spécialisé.
-Art. 7C(32)
-
 Art. 8(32)
 Art. 9
 Heures supplémentaires
@@ -264,7 +258,7 @@ leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs d
 Art. 12(35) Exercice d’un mandat électif
 Source SILGENEVE PUBLIC, 4
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 1 Les membres du corps enseignant ne peuvent exercer un mandat électif incompatible avec leur fonction ou
 
 qui porte préjudice à l'accomplissement des devoirs de service.
@@ -323,10 +317,10 @@ Inventions
 ou un maître a réalisés ou auxquels il a participé en exécution d’un mandat prévu par son cahier des charges,
 appartiennent à l’Etat.
 2 Si l'invention a une réelle importance économique pour l'Etat, son auteur a droit à une récompense spéciale
-équitable fixée par la conseillère ou le conseiller d'Etat chargé du département.(11)
+équitable fixée par la conseillère ou le conseiller d'Etat chargé du département. (11)
 Source SILGENEVE PUBLIC, 5
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 3 Par accord écrit, l’Etat peut se réserver un droit sur les inventions qu’un membre du personnel enseignant a
 
 réalisées dans l’exercice de son activité au service de l’Etat, mais en dehors de l’exécution de son cahier des
@@ -392,7 +386,7 @@ et avec diligence.
 2 Ils se doivent de respecter leur horaire de travail.
 Source SILGENEVE PUBLIC, 6
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 3 Ils se doivent d’assumer personnellement leur travail et de s’abstenir de toute occupation étrangère au service
 
 pendant les heures de travail.
@@ -455,10 +449,10 @@ vue de leur admission ou participer à des séances organisées par l'établisse
 4 Durant la semaine qui précède la rentrée scolaire, les maîtresses et maîtres en formation dans l'enseignement
 professionnel, les maîtresses et maîtres stagiaires en responsabilité, les deux catégories de suppléantes et
 suppléants dans l'enseignement secondaire, les remplaçantes et remplaçants ainsi que les vacataires peuvent
-être convoqués pour participer à des séances organisées par l'établissement scolaire.(20)
+être convoqués pour participer à des séances organisées par l'établissement scolaire. (20)
 Source SILGENEVE PUBLIC, 7
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 
 Art. 26(37) Compensation – vacances
 1 En cas de maladie, d’accident, de maternité ou de service militaire ne permettant pas de bénéficier de 4
@@ -528,7 +522,7 @@ g) décès d’un frère, d’une soeur, d’un beau-frère,
 d’une belle-soeur, d’un gendre, d’une bru
 Source SILGENEVE PUBLIC, 8
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 h) décès d’autres personnes : temps nécessaire pour ½ jour à 1 jour(53)
 assister aux obsèques
 i) prise en charge
@@ -542,7 +536,7 @@ ou 3° d’une personne en faveur de laquelle le
 membre du personnel remplit une obligation
 légale d’entretien,
 atteint dans sa santé : le congé est limité au temps nécessaire à la prise en charge
-et à 15 jours par année civile au total, moyennant un certificat médical dès le 1er
+et à 15 jours par année civile au total, moyennant un certificat médical dès le 1 er
 jour (sauf pour les enfants jusqu’à 10 ans)(55)
 j) déménagement
 2 jours(55)
@@ -593,7 +587,7 @@ selon la loi fédérale sur les allocations pour perte de gain(56), du 25 septem
 l'absence visée à l'alinéa 1.
 Source SILGENEVE PUBLIC, 9
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 Art. 30
 Congé maternité
 1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant
@@ -604,7 +598,7 @@ b) au-delà du 6e mois, à 20 semaines.
 3 En cas d’hospitalisation ininterrompue du nouveau-né durant 2 semaines au moins immédiatement après sa
 naissance, la durée du congé est prolongée d’une durée équivalente à celle de l’hospitalisation, mais de
 8 semaines au plus.(54)
-4 Le jour de l’accouchement est compté dans la période de congé maternité.(54)
+4 Le jour de l’accouchement est compté dans la période de congé maternité. (54)
 5 Si, pour des raisons médicales attestées par le médecin-conseil de l'Etat, l'absence doit durer plus de 20
 semaines, les dispositions relatives à la maladie sont applicables dès le premier jour d'absence. (54)
 6 Le congé maternité ne peut être cumulé avec celui octroyé selon l'article 31.(54)
@@ -650,10 +644,9 @@ avec ledit parent et qui n'a pas déjà bénéficié du congé prévu à la lett
 c) qui est parent adoptif d’un enfant de moins de 10 ans;
 d) qui accueille avec hébergement de manière permanente un enfant de moins de 8 ans, pour autant que ce
 dernier ne s'absente pas plus de 10 jours par mois.(55)
-
 Source SILGENEVE PUBLIC, 10
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 2 Si l’événement qui justifie le congé parental survient pendant une période de vacances scolaires, le droit au
 
 congé court pendant la période de vacances scolaires, et l'éventuel congé résiduel est pris de manière
@@ -693,19 +686,31 @@ de cette décharge sont désignés chaque année. Ils bénéficient de temps lib
 information donnée à leur hiérarchie en principe 24 heures à l’avance.(52)
 Art. 33
 Congés extraordinaires sans traitement(55)
-1 La conseillère ou le conseiller d’Etat chargé du département peut, à titre exceptionnel, accorder aux membres
-du corps enseignant un congé extraordinaire, sans traitement, n’excédant pas 2 semaines, aux conditions fixées
-par voie de directive.(40)
-2 La conseillère ou le conseiller d’Etat chargé du département peut, à titre très exceptionnel, accorder aux
-fonctionnaires un congé extraordinaire, sans traitement, n’excédant pas 1 semestre d'enseignement, aux
-conditions fixées par voie de directive.(40)
-3 Elle ou il peut, si la bonne marche du service le permet, accorder un congé d'une année sans traitement à tout
-fonctionnaire nommé depuis 1 an au moins, renouvelable deux fois au cours d'une carrière. (32)
-4 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir aux directions générales
-concernées avant le 28 février.(32)
-5 Dès que le ou les congés extraordinaires sans traitement dépassent 6 mois durant l'année scolaire,
-l’augmentation ordinaire du traitement par le jeu des annuités est interrompue. (55)
+1 La directrice ou le directeur d'établissement scolaire, agissant d'entente avec le service des ressources
+humaines de la direction générale concernée, peut, à titre exceptionnel, accorder aux membres du corps
+enseignant un congé extraordinaire, sans traitement, n'excédant pas 2 semaines, aux conditions fixées par voie
+de directive.(57)
+2 La conseillère ou le conseiller d'Etat chargé du département peut, à titre exceptionnel, accorder aux
+fonctionnaires un congé extraordinaire sans traitement n'excédant pas 1 semestre d'enseignement, aux
+conditions fixées par voie de directive. Elle ou il peut déléguer cette compétence à la directrice générale ou au
+directeur général agissant d'entente avec le service des ressources humaines de la direction générale
+concernée.(57)
+3 La conseillère ou le conseiller d’Etat chargé du département peut, si la bonne marche du service le permet,
+accorder un congé d'une année sans traitement à tout fonctionnaire nommé depuis 1 an au moins, renouvelable
+deux fois au cours d'une carrière. Elle ou il peut déléguer cette compétence à la directrice générale ou au
+directeur général agissant d’entente avec le service des ressources humaines de la direction générale
+concernée.(57)
+4 La demande doit être présentée à la directrice ou au directeur d'établissement scolaire, sauf cas d'urgence :
+a) 1 mois à l'avance pour les congés jusqu'à 2 semaines;
+b) 3 mois à l'avance pour les congés jusqu'à 1 semestre;
+c) avant le 28 février pour les congés d'une année.(57)
+5 Pour les congés d'une année, l'augmentation ordinaire du traitement par le jeu des annuités est interrompue. (57)
+
+Source SILGENEVE PUBLIC, 11
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 6 Le droit aux vacances est réduit au prorata dès 1 mois de congé extraordinaire sans traitement. Toutefois, les
+
 vacances des membres du corps enseignant devant être prises durant les vacances scolaires, une réduction
 proportionnelle du traitement est opérée.(55)
 7 Les bénéficiaires du congé extraordinaire sans traitement ne peuvent exercer d'activité rémunérée de nature
@@ -713,11 +718,7 @@ concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du 
 8 A l’expiration du congé extraordinaire sans traitement, le droit au travail est garanti. (55)
 9 Les membres du personnel qui obtiennent un congé extraordinaire sans traitement d’un semestre ou plus sont
 réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction.(55)
-Source SILGENEVE PUBLIC, 11
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 10 En dérogation aux alinéas 1, 2, 3 et 8, les membres du corps enseignant qui atteignent l'âge leur donnant
-
 droit à une rente temporaire au sens de la loi sur la rente-pont AVS, du 3 octobre 2013, entre le 1er septembre
 et le 31 décembre de l'année concernée et qui remplissent les autres conditions légales permettant l'octroi de
 ladite rente peuvent bénéficier d'un congé extraordinaire sans traitement sur décision de la conseillère ou du
@@ -775,8 +776,14 @@ Assurances
 
 Art. 38(4)
 Art. 39
+
 Assurance-accidents
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 1 L’Etat pourvoit à l’assurance des membres du personnel enseignant contre les accidents professionnels et
+
 non professionnels, conformément aux dispositions de la loi fédérale sur l’assurance-accidents, du 20 mars
 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel
@@ -784,10 +791,6 @@ enseignant.
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas
 échéant, par le règlement concernant les prestations complémentaires aux magistrats et aux membres du
 personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
-
-Source SILGENEVE PUBLIC, 12
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Chapitre IX
 
@@ -806,7 +809,7 @@ lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
 rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences
 éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du personnel dans un délai de
-14 jours, dès réception du compte rendu de l'entretien de service.(25)
+14 jours, dès réception du compte rendu de l'entretien de service. (25)
 Procédure écrite
 6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
 se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
@@ -819,7 +822,6 @@ Art. 40A(7) Résiliation en temps inopportun
 2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
 3 Les cas de révocation, selon l'article 142, alinéa 1, lettre c, chiffre 2, de la loi sur l'instruction publique, et de
 résiliation pour motif fondé (période probatoire), avec effet immédiat, demeurent réservés. (42)
-Art. 40B(48)
 Art. 41
 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
@@ -843,6 +845,9 @@ La nomination est un acte administratif soumis à l’accord de l’intéressée
 Art. 45
 Conditions
 1 Peut être nommée fonctionnaire toute personne qui remplit les conditions suivantes :
+Source SILGENEVE PUBLIC, 13
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 a) avoir satisfait aux dispositions légales et réglementaires relatives à la formation pédagogique des
 maîtresses et maîtres;
 b) être majeure, capable d’exercer ses droits civils, et jouir d’une bonne réputation;
@@ -851,9 +856,6 @@ c) être occupée à 50% au moins de l’horaire normal de travail, sauf dans de
 l'enseignement primaire ou spécialisé, peut exceptionnellement, et pour autant qu'elle remplisse les conditions
 suivantes, être nommée fonctionnaire toute personne qui :
 a) est titulaire d'une maîtrise universitaire;
-Source SILGENEVE PUBLIC, 13
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 b) est au bénéfice des niveaux de langues requis pour l'enseignement primaire;
 c) a suivi avec succès une formation pédagogique complémentaire en emploi en vue d'exercer une activité
 de maîtresse ou maître dans l'enseignement primaire ou spécialisé;
@@ -905,6 +907,9 @@ l’évaluation des candidatures, des tests de la personnalité ou des tests d�
 effectués.
 2 Le consentement explicite préalable des candidats est requis pour :
 a) les tests de personnalité et d’évaluation des potentiels;
+Source SILGENEVE PUBLIC, 14
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 b) les demandes d’information auprès d’anciens employeurs;
 c) les expertises graphologiques.
 3 Préalablement à l’expression de leur consentement, les candidats doivent être informés du but des tests ou
@@ -912,11 +917,7 @@ expertises, de l’usage qui sera fait des résultats de ceux-ci et du cercle de
 de ces résultats.
 4 Chaque candidat soumis aux tests ou expertises visés à l’alinéa 2 reçoit copie des résultats et des éventuels
 commentaires ou analyses de ceux-ci.
-Source SILGENEVE PUBLIC, 14
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 5 Les documents et renseignements obtenus sur les candidats en application de l’alinéa 2 sont détruits à la fin
-
 de la procédure d’engagement, sauf accord explicite contraire de la personne concernée. Une éventuelle
 conservation ne saurait excéder 1 an pour un candidat non retenu.
 Art. 51(43)
@@ -929,7 +930,6 @@ associations professionnelles concernées de l'école et un expert du domaine d'
 écoles. La commission comprend si possible au moins une personne du sexe sous-représenté.(43)
 2 La représentante ou le représentant du corps enseignant veille en particulier au déroulement régulier de la
 procédure et vérifie si la candidate ou le candidat est titulaire des titres exigés.
-Art. 51B(17)
 
 Chapitre III
 
@@ -976,13 +976,14 @@ Responsabilité disciplinaire pour faute(7)
 peut faire l'objet d'une sanction disciplinaire.(7)
 2 L’action disciplinaire est sans effet sur l’action civile pour dommages causés par le fonctionnaire et sur les
 poursuites pénales dont il peut être l’objet.
+Source SILGENEVE PUBLIC, 15
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
+
 Art. 55A(7) Prescription en matière disciplinaire
 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service
 ou de fonction et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant,
 pendant la durée de l'enquête administrative.
-Source SILGENEVE PUBLIC, 15
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 Art. 56(7) Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit
 intentionnellement, soit par négligence, peuvent faire l'objet des sanctions suivantes dans l'ordre croissant de
@@ -1037,19 +1038,20 @@ Administrative
 1 Lorsque les faits reprochés à un fonctionnaire relèvent également d’une autre autorité disciplinaire
 administrative, celle-ci est saisie préalablement.
 Civile et pénale
+Source SILGENEVE PUBLIC, 16
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 2 Lorsque les faits reprochés à un fonctionnaire peuvent faire l’objet d’une action civile ou pénale, l’autorité
+
 disciplinaire administrative applique, dans les meilleurs délais, les dispositions des articles 56 à 58, sans
 préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
 Chapitre VI
-Art. 60
 
 Fin des rapports de service
 
+Art. 60
 Démission
-Source SILGENEVE PUBLIC, 16
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 Le fonctionnaire peut résilier les rapports de service sous préavis donné 6 mois à l’avance pour la fin d’une
 année scolaire.
 Art. 61
@@ -1100,6 +1102,9 @@ c) la disparition durable d'un motif d'engagement.
 d'entente avec l'office du personnel de l'Etat peut prendre des mesures provisoires et en particulier éloigner le
 membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de
 traitement de l'intéressé.
+Source SILGENEVE PUBLIC, 17
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 Art. 64A(7) Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service,
 un reclassement selon l'article 141, alinéa 2, de la loi sur l'instruction publique est proposé pour autant qu’un
@@ -1107,13 +1112,9 @@ poste soit disponible au sein de l’administration et que l’intéressé au b�
 capacités nécessaires pour l’occuper.(42)
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont
 proposées.
-Source SILGENEVE PUBLIC, 17
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
 5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa
-
 nouvelle fonction.
 6 En cas de refus, d’échec ou d'absence de reclassement, une décision motivée de résiliation des rapports de
 service pour motif fondé intervient.
@@ -1129,7 +1130,7 @@ Art. 65(16) Recours
 l'instruction publique (respectivement les articles 63, 62, 64, 56, alinéa 1, lettres b et c, et 58, alinéa 1, du présent
 règlement), ainsi que par l'article 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir auprès
 de la chambre administrative de la Cour de justice.(48)
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
@@ -1168,20 +1169,18 @@ fédérale sur la formation professionnelle, du 13 décembre 2002, est à pourvo
 scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre
 aux candidates et candidats de prendre connaissance du cahier des charges, du classement dans l’échelle des
 traitements et de toutes conditions d’accès à la fonction.
+Source SILGENEVE PUBLIC, 18
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 Art. 68
 Nature de l’engagement
 Le contrat d’engagement est un contrat de droit public. Les chargées et chargés d’enseignement ont les mêmes
 droits et les mêmes devoirs que les fonctionnaires.
 Art. 69(37)
 Art. 70
-
 Contrat
-Source SILGENEVE PUBLIC, 18
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 1 Le contrat d’engagement fait l’objet d’une lettre adressée à l’intéressé par l’autorité d’engagement.
 2 La lettre d’engagement mentionne notamment :
-
 a) la délégation de compétence du département à l’autorité d’engagement;(37)
 b) l’engagement en qualité de chargée ou chargé d'enseignement;
 c) le fait que l’engagement est de durée indéterminée. Exceptionnellement, le contrat peut être de durée
@@ -1189,7 +1188,7 @@ déterminée. Dans ce cas, l’engagement correspond à une période dûment pr�
 au maximum;(43)
 d) l’indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, de 2 ans ou, si le contrat est de durée déterminée,
-le fait qu’il prend fin à son échéance, sous réserve de l’article 76;(43)
+le fait qu’il prend fin à son échéance, sous réserve de l’article 76; (43)
 f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le nombre de périodes hebdomadaires confiées à la chargée ou au chargé d’enseignement dépend
@@ -1238,14 +1237,14 @@ gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
+Source SILGENEVE PUBLIC, 19
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 75A(30) Procédure
 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants). La sanction est notifiée par lettre motivée après que l'intéressé a été entendu.
-Source SILGENEVE PUBLIC, 19
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Chapitre IV
 
@@ -1300,16 +1299,18 @@ Art. 80(16) Recours
 administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+
+Source SILGENEVE PUBLIC, 20
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
+
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
 recours à la chambre administrative de la Cour de justice.(48)
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au
 Conseil d'Etat.(48)
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour
 de justice.(48)
-Source SILGENEVE PUBLIC, 20
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Titre IV
 
@@ -1337,7 +1338,7 @@ professionnel ainsi que le suivi et l'évolution de la formation professionnelle
 de Genève et avec d'autres partenaires.(20)
 Formation professionnelle
 3 Demeurent réservées les exigences découlant de la législation fédérale sur la formation professionnelle
-s'appliquant aux enseignantes et enseignants de la formation professionnelle. (10)
+s'appliquant aux enseignantes et enseignants de la formation professionnelle.(10)
 Art. 83
 Perfectionnement professionnel
 1 Le perfectionnement professionnel des maîtresses et maîtres est garanti.
@@ -1370,16 +1371,17 @@ de formation professionnelle ou de métier, qui est au bénéfice du titre profe
 alinéa 7, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un
 diplôme ou un certificat pédagogique conforme à la législation fédérale sur la formation professionnelle.
 Art. 85(20) Autorité d'engagement
+Source SILGENEVE PUBLIC, 21
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort
+
 de la direction générale de l’enseignement secondaire II, selon les directives du département. Celles-ci
 précisent en particulier les conditions d'engagement (titres et taux d'activité) de la maîtresse ou du maître en
 formation.(43)
 2 L'engagement n'est possible que pour suppléer à un manque de candidats détenteurs d'une certification
 reconnue complète.
 Art. 85A(20) Inscription avant engagement
-Source SILGENEVE PUBLIC, 21
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 Lorsqu'une fonction permanente d'enseignante ou d'enseignant de formation professionnelle au sens de la loi
 fédérale sur la formation professionnelle, du 13 décembre 2002, est à pourvoir, la direction de l'établissement
 scolaire ouvre une inscription interne au sein du département et une inscription publique, qui doivent permettre
@@ -1402,8 +1404,8 @@ déterminée. Dans ce cas, l’engagement correspond à une période dûment pr�
 au maximum;(43)
 d) l'indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, d’un an après l'obtention du titre professionnel requis,
-acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance; (43)
-f) la charge de l'enseignement et la répartition des périodes hebdomadaires;(37)
+acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance;(43)
+f) la charge de l'enseignement et la répartition des périodes hebdomadaires; (37)
 g) l'obligation de tenir l'employeur régulièrement informé de la progression de la formation en vue de
 l'obtention du titre requis, notamment de tout arrêt, suspension, élimination ou échec définitif de la
 formation;(20)
@@ -1432,11 +1434,17 @@ lorsque la maladie est due à une faute grave du membre du personnel enseignant.
 54 sont applicables.
 
 Chapitre III
+Art. 91(7)
 
 Responsabilité disciplinaire et sanctions
 
-Art. 91(7) Responsabilité disciplinaire pour faute
-1 Les maîtresses et maîtres en formation qui enfreignent leurs devoirs de service ou de fonction, soit
+Responsabilité disciplinaire pour faute
+Source SILGENEVE PUBLIC, 22
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
+1 Les
+
+maîtresses et maîtres en formation qui enfreignent leurs devoirs de service ou de fonction, soit
 intentionnellement, soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la maîtresse ou le maître
 en formation et sur les poursuites pénales dont elle ou il peut être l'objet.
@@ -1444,9 +1452,6 @@ en formation et sur les poursuites pénales dont elle ou il peut être l'objet.
 ou de fonction et en tout cas par 5 ans après la dernière violation.
 Art. 92(7) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
-Source SILGENEVE PUBLIC, 22
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
@@ -1496,7 +1501,11 @@ maîtresse ou un maître en formation n'est plus en mesure, pour des raisons de 
 les devoirs de sa fonction.(11)
 2 Il ne peut être mis fin aux rapports de service que s'il s'est avéré impossible de reclasser la maîtresse ou le
 maître en formation dans une autre fonction.
+Source SILGENEVE PUBLIC, 23
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par le
+
 département, la caisse de prévoyance et la maîtresse ou le maître en formation, doit être constatée par le
 médecin-conseil de l'Etat, à la suite d'un examen médical approfondi pratiqué en collaboration avec le médecin
 de la caisse de prévoyance et le ou les médecins traitants de l'intéressé.
@@ -1504,9 +1513,6 @@ Art. 96A(48) Démission
 La maîtresse ou le maître en formation peut résilier les rapports de service sous préavis donné 1 mois à l’avance
 pour la fin d’un mois durant la première année de service, de 3 mois à l'avance pour la fin d'un mois
 ultérieurement.
-Source SILGENEVE PUBLIC, 23
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Chapitre V
 
@@ -1520,7 +1526,7 @@ administrative de la Cour de justice.(48)
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
-recours auprès de la chambre administrative de la Cour de justice (23).
+recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au
 Conseil d'Etat.(48)
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour
@@ -1560,11 +1566,14 @@ formation continue.(37)
 Art. 101(20) Contrat
 Le contrat fait l'objet d'une lettre de l'autorité d'engagement qui mentionne notamment :
 a) la délégation de compétence du département à l’autorité d’engagement;(37)
-b) l'engagement en qualité de maîtresse ou maître stagiaire en responsabilité; (27)
+b) l'engagement en qualité de maîtresse ou maître stagiaire en responsabilité;(27)
 c) le genre de formation à acquérir;(27)
 d) la durée du stage;(27)
 e) la désignation du responsable de stage;(27)
 f) le montant de la rémunération;(27)
+Source SILGENEVE PUBLIC, 24
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 g) les délais de congé;(37)
 h) les établissements scolaires de stage;(37)
 i) le cahier des charges;(37)
@@ -1573,11 +1582,7 @@ k) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 Art. 102(20) Organisation
 1 Les modalités du stage sont déterminées par l’Institut universitaire de formation des enseignants (ci-après :
 l’institut universitaire), d'entente avec les directions d'établissements scolaires.
-Source SILGENEVE PUBLIC, 24
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 2 Les directions doivent tenir compte en priorité des exigences de la formation, notamment en ce qui concerne
-
 l'horaire et le calendrier scolaire.
 Art. 103(20) Surveillance
 Les directions d'établissements scolaires surveillent l'accomplissement du stage et désignent pour chaque
@@ -1631,6 +1636,9 @@ stagiaire en responsabilité et sur les poursuites pénales dont elle ou il peut
 ou de fonction et en tout cas par 5 ans après la dernière violation.
 Art. 109(20) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
+Source SILGENEVE PUBLIC, 25
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 a) prononcé par la supérieure ou le supérieur hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcée par la conseillère ou le conseiller d'Etat chargé du département :
@@ -1639,9 +1647,6 @@ Art. 110(20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et
 suivants).
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
-Source SILGENEVE PUBLIC, 25
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Chapitre IV
 
@@ -1674,7 +1679,7 @@ Art. 112(20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 109, lettre b, et 111 du
 présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès de la chambre administrative de la
 Cour de justice.(48)
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
@@ -1684,20 +1689,16 @@ Conseil d'Etat.(48)
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour
 de justice.(48)
 
-Titre
+Titre VII
 
-VII
-
-(27)
+Dispositions relatives aux suppléantes et suppléants dans
+l'enseignement primaire et dans l'enseignement spécialisé
 
 Chapitre I
 
-Dispositions relatives aux suppléantes et suppléants
-l'enseignement primaire et dans l'enseignement spécialisé
-
-dans
-
 Définition, engagement
+
+(27)
 
 Art. 113(27) Suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé
 1 Est suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé la maîtresse ou
@@ -1710,16 +1711,17 @@ engagés que dans la mesure où il y a pénurie de fonctionnaires et de chargée
 spécialisé doivent :
 a) être titulaires d'une maîtrise universitaire;
 b) être au bénéfice d'une expérience professionnelle dans l'enseignement public primaire ou spécialisé;
-c) être au bénéfice des niveaux de langues requis pour l'enseignement primaire.(48)
+Source SILGENEVE PUBLIC, 26
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
+c) être au bénéfice des niveaux de langues requis pour l'enseignement primaire. (48)
 4 Tant que la formation pédagogique complémentaire n'est pas acquise, l'activité s'exerce à temps partiel. (48)
+
 Art. 114(27) Autorité d’engagement
 1 L'engagement d'une suppléante ou d'un suppléant est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions
 d’engagement (titres et taux d’activité) et les conditions de formation pédagogique élémentaire et
 d'encadrement de la suppléante ou du suppléant.
-Source SILGENEVE PUBLIC, 26
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 Art. 115(20) Nature de l’engagement
 Le contrat d’engagement est un contrat de droit public. Les suppléantes et les suppléants ont les mêmes droits
 et les mêmes devoirs que les fonctionnaires.
@@ -1732,7 +1734,7 @@ b) l’engagement en qualité de suppléante ou de suppléant;
 c) la durée de l’engagement qui, en principe, correspond à une année scolaire ou à une période inférieure
 dûment précisée;
 d) l’indication du traitement;
-e) les conditions de renouvellement et de résiliation des rapports de service;(43)
+e) les conditions de renouvellement et de résiliation des rapports de service; (43)
 f) le taux d'activité;(20)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le renouvellement éventuel de l’engagement n'implique pas nécessairement un nombre de périodes
@@ -1771,6 +1773,9 @@ Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravit
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
+Source SILGENEVE PUBLIC, 27
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 122(20) Procédure
@@ -1781,9 +1786,7 @@ suivants).
 Chapitre IV
 
 Fin des rapports de service
-Source SILGENEVE PUBLIC, 27
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 Art. 123(43)
 Art. 124(43) Résiliation des rapports de service
 1 La direction d’établissement scolaire, agissant d’entente avec la direction des ressources humaines
@@ -1806,7 +1809,7 @@ Art. 125(20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 Le département peut compenser les indemnités pour vacances non prises en nature et pour compensation
 des heures par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui
-abandonne son poste en cours d’année sans raison valable. (48)
+abandonne son poste en cours d’année sans raison valable.(48)
 Art. 126(20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque
 la suppléante ou le suppléant n'est plus en mesure, pour des raisons de santé ou d'invalidité, de remplir ses
@@ -1828,9 +1831,13 @@ Art. 127(20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 121, lettre b, 124, alinéa
 3, et 126 du présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès de la chambre
 administrative de la Cour de justice.(48)
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+Source SILGENEVE PUBLIC, 28
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
+
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
 recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au
@@ -1838,26 +1845,12 @@ Conseil d'Etat.(48)
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour
 de justice.(48)
 
-Titre
+Titre VIII
 
-VIII
-
-(20)
-
-Dispositions relatives aux
+Dispositions relatives aux suppléantes et suppléants dans
 l'enseignement secondaire
 
-suppléantes
-
-et
-
-suppléants
-
-dans
-
-Source SILGENEVE PUBLIC, 28
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+(20)
 
 Chapitre I
 
@@ -1868,7 +1861,7 @@ Définition, engagement
 Art. 128(20) Suppléante ou suppléant dans l'enseignement secondaire
 1 Est suppléante ou suppléant dans l’enseignement secondaire la maîtresse ou le maître détenteur du titre d'une
 haute école exigé pour l'enseignement secondaire, engagé pour une durée dûment précisée inférieure à une
-année scolaire ou engagé pour une durée égale à une année scolaire. (37)
+année scolaire ou engagé pour une durée égale à une année scolaire.(37)
 2 Les suppléantes et les suppléants ne sont engagés que dans la mesure où il y a pénurie de fonctionnaires,
 de chargées et chargés d’enseignement et de maîtresses et maîtres stagiaires en responsabilité.
 3 Ils sont encadrés par la direction de l'établissement scolaire. (37)
@@ -1891,7 +1884,7 @@ année scolaire et exceptionnellement à une année scolaire;
 d) l’indication du traitement;
 e) les conditions d'engagement dans une autre catégorie de personnel enseignant et de résiliation de
 l’engagement;(43)
-f) la charge de l’enseignement et la répartition des périodes hebdomadaires;(37)
+f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le renouvellement ne peut avoir lieu que si l'engagement d'une ou d'un fonctionnaire, d'une chargée ou d'un
 chargé d'enseignement, ou d'une maîtresse ou d'un maître stagiaire ne se révèle pas possible. (37)
@@ -1911,8 +1904,12 @@ Art. 134(20) Absence pour cause de maladie ou d'accident
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4e mois sans imputation de la période prévue au point précédent;
+Source SILGENEVE PUBLIC, 29
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou
+
 lorsque la maladie est due à une faute grave du membre du personnel enseignant.
 3 En cas d'accident ou lorsque la suppléance a duré plus d'une année, les dispositions de l'article 54 sont
 applicables.
@@ -1926,11 +1923,7 @@ Responsabilité disciplinaire et sanctions
 Art. 135(20) Responsabilité disciplinaire pour faute
 1 Les suppléantes ou suppléants qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement,
 soit par négligence, peuvent faire l'objet d'une sanction disciplinaire.
-Source SILGENEVE PUBLIC, 29
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 2 L'action disciplinaire est sans effet sur l'action civile pour les dommages causés par la suppléante ou le
-
 suppléant et sur les poursuites pénales dont elle ou il peut être l'objet.
 3 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service
 ou de fonction et en tout cas 5 ans après la dernière violation.
@@ -1979,7 +1972,11 @@ Art. 140(20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque
 la suppléante ou le suppléant n'est plus en mesure, pour des raisons de santé ou d'invalidité, de remplir ses
 devoirs de fonction.
+Source SILGENEVE PUBLIC, 30
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la suppléante ou le
+
 suppléant dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le
 département, la caisse de prévoyance et la suppléante ou le suppléant, doit être constatée par le médecinconseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la
@@ -1992,12 +1989,7 @@ Chapitre V
 Voies de recours
 
 Art. 141(20) Recours
-
-Source SILGENEVE PUBLIC, 30
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 136, lettre b, et 138,
-
 alinéa 3, et 140 du présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès de la chambre
 administrative de la Cour de justice.(48)
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
@@ -2053,7 +2045,12 @@ Traitement, absence pour cause de maladie ou d'accident
 
 Art. 147(20) Principe
 1 Le traitement est fixé par la loi sur le traitement.
+
+Source SILGENEVE PUBLIC, 31
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 2 La rémunération de la suppléante ou du suppléant auxiliaire est fixée à la journée ou à l'heure. Toutefois,
+
 lorsque la suppléance porte sur une période dépassant 3 mois, la rémunération est fixée sur une base
 mensuelle.
 Art. 148(20) Absence pour cause de maladie ou d'accident
@@ -2067,9 +2064,7 @@ Chapitre III
 (20)
 
 Fin des rapports de service
-Source SILGENEVE PUBLIC, 31
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 Art. 149(20) Fin des rapports de service
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 Le contrat est révocable en tout temps par les deux parties avec effet immédiat.
@@ -2086,14 +2081,13 @@ la compétence des Tribunaux des prud'hommes.
 
 Titre X
 
-Dispositions relatives aux remplaçantes et remplaçants,
-subsidiairement aux vacataires des centres de formation
-professionnelle
-
 (43)
 
 Chapitre I
 
+Dispositions relatives aux remplaçantes et remplaçants,
+subsidiairement aux vacataires des centres de formation
+professionnelle
 Définition, engagement
 
 Art. 151(20) Remplaçante ou remplaçant
@@ -2126,6 +2120,9 @@ Art. 156(20) Absences
 service obligatoire, seul la remplaçante ou le remplaçant faisant l’objet d’une rétribution mensuelle ont droit à
 une indemnité se substituant au salaire.
 2 Dans ce cas, les articles 37 et 73 s’appliquent.
+Source SILGENEVE PUBLIC, 32
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 
 Chapitre III
 
@@ -2145,9 +2142,6 @@ Chapitre IV
 Voie judiciaire
 
 Art. 158(20) Juridiction compétente
-Source SILGENEVE PUBLIC, 32
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 Les litiges éventuels pouvant naître entre une remplaçante ou un remplaçant et le département sont de la
 compétence des Tribunaux des prud’hommes.
 
@@ -2164,7 +2158,7 @@ un volume de 154 h par année scolaire.
 2 Les vacataires du centre sont engagés à l'heure et rémunérés à la facture. La rémunération fait l'objet d'un
 tarif établi par le département qui tient compte du niveau de complexité de la prestation fournie ainsi que des
 qualifications professionnelles requises à cet effet.
-3 Pour le surplus, les articles 153, 154, 157 et 158 du présent règlement s’appliquent par analogie. (27)
+3 Pour le surplus, les articles 153, 154, 157 et 158 du présent règlement s’appliquent par analogie.(27)
 
 Titre XI
 
@@ -2203,7 +2197,11 @@ représentantes et représentants du Conseil d’Etat et 9 représentantes ou re
 représentante ou son représentant.
 3 La commission s’organise librement. Elle peut, en particulier, créer des sous-commissions, présidées par l’un
 de ses membres et recourir au service d’autres fonctionnaires en qualité d’experts.
+Source SILGENEVE PUBLIC, 33
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 4 Le secrétariat de la commission est assuré par le département.
+
 Art. 163(20) Décharge
 Les membres de la commission paritaire sont mis au bénéfice d’une décharge pour l’exercice de leur mandat.
 Art. 164(20) Durée, désignation, élection
@@ -2212,11 +2210,7 @@ d’Etat. Elle entre en fonction le 1er décembre suivant.(41)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition du cartel
 intersyndical qui veille à une représentation équitable des associations professionnelles intéressées.
-Source SILGENEVE PUBLIC, 33
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 4 La commission paritaire se réunit au moins une fois par trimestre sur convocation de la présidente ou du
-
 président ou en tout temps sur demande de la moitié de ses membres.
 
 Titre XII
@@ -2244,7 +2238,7 @@ Modification du 10 novembre 2010
 la maîtrise universitaire d'études avancées en enseignement secondaire qui étaient sous le statut de maîtresses
 ou maîtres en formation durant l'année scolaire 2009-2010 voient, pour l'année scolaire 2010-2011, leur statut
 de stagiaire adapté de la manière suivante, et ce en dérogation aux articles 100, alinéa 2, et 101 :
-a) la durée de leur contrat d'engagement s'étend du 1 er septembre 2010 au 31 août 2011;
+a) la durée de leur contrat d'engagement s'étend du 1er septembre 2010 au 31 août 2011;
 b) le paiement du salaire annuel (13e salaire inclus) est effectué sur 12 mois;
 c) une fiche d'engagement annuel leur est remise.
 En dérogation à l’article 112, alinéa 1, s'agissant des voies de recours, l’intéressé a le droit de recourir dans un
@@ -2266,6 +2260,15 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+Source SILGENEVE PUBLIC, 34
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 B 5 10.04 R fixant le statut des membres
 du corps enseignant primaire,
 secondaire et tertiaire B
@@ -2279,27 +2282,6 @@ Modifications et commentaire :
 n.t. : 94/3;
 a. : 94/2c
 2. n.t. : 30/2a
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-12.06.2002
-
-01.09.2002
-
-21.04.2004
-
-29.04.2004
-
-11.05.2005
-
-01.07.2005
-Source SILGENEVE PUBLIC, 34
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 3. n.t. : 1/2
 4. a. : 38, 118
 5. n.t. : 29/1a, 29/1b, 29/1d, 29/1f, 29/1g,
@@ -2345,25 +2327,21 @@ chap. IV du titre VI, 111, chap. V du
 titre VI, (d. : 112-120A >> 151-159) 112,
 117/3, (d. : titre VIII >> titre XI) titre VIII,
 chap. I du titre VIII, 128, 129, 130, 131,
-132, chap. II du titre VIII, 133, 134,
-chap. III du titre VIII, 135, 136, 137,
-chap. IV du titre VIII, 138, 139, 140,
-chap. V du titre VIII, 141, (d. : titre IX >>
-titre XII) titre IX, chap. I du titre IX, 142,
-143, 144, 145, 146, chap. II du titre IX,
-147, 148, chap. III du titre IX, 149,
-chap. IV du titre IX, 150, 165/d,
-(d. : chap. IV-VI du titre X >> chap. III-V
-du titre X) chap. III du titre X;
-n.t. : chap. I du titre I, 1/c, 1/d, , 6/2, 9/5,
-25/2, 25/4, 33/3, 35/2, 46/2, 54/2, 67A,
-77/1, 82/2, 83/2c, titre V, 84, 85, 85A,
-88/2b, 88/2g, 88/2h, 93 phr. 1, 93/a, 94,
 
+12.06.2002
+
+01.09.2002
+
+21.04.2004
+
+29.04.2004
+
+11.05.2005
 18.05.2005
 23.11.2005
 01.11.2006
 
+01.07.2005
 26.05.2005
 01.01.2006
 01.01.2007
@@ -2410,7 +2388,21 @@ n.t. : chap. I du titre I, 1/c, 1/d, , 6/2, 9/5,
 
 Source SILGENEVE PUBLIC, 35
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
+132, chap. II du titre VIII, 133, 134,
+chap. III du titre VIII, 135, 136, 137,
+chap. IV du titre VIII, 138, 139, 140,
+chap. V du titre VIII, 141, (d. : titre IX >>
+titre XII) titre IX, chap. I du titre IX, 142,
+143, 144, 145, 146, chap. II du titre IX,
+147, 148, chap. III du titre IX, 149,
+chap. IV du titre IX, 150, 165/d,
+(d. : chap. IV-VI du titre X >> chap. III-V
+du titre X) chap. III du titre X;
+n.t. : chap. I du titre I, 1/c, 1/d, , 6/2, 9/5,
+25/2, 25/4, 33/3, 35/2, 46/2, 54/2, 67A,
+77/1, 82/2, 83/2c, titre V, 84, 85, 85A,
+88/2b, 88/2g, 88/2h, 93 phr. 1, 93/a, 94,
 titre VII, 113, 114, 117/2f, 117/2g, 123,
 127/1, 167;
 Renumérotation des articles :
@@ -2457,19 +2449,6 @@ n.t. : 1B/4, 26, 44, 46, 47/1d, 65/1, 70/2a,
 a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7,
 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 98/3,
 100/4, 101/l, 116, 126/4, 131, 140/4, 146
-38. n.t. : 27/2
-39. n.t. : 81/1, 81/2
-40. n.t. : 33/1, 33/2, 33/6
-41. n.t. : 164/1
-42. n.t. : 4°cons., 17/4, 40A/3, 49/1, 57/3,
-64A/1, 65/1, 80/1, 84, 97/1, 112/1, 141/1,
-157/2, 167/2
-43. n. : 167/3, 167/4;
-n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7,
-7C/3, 40B/2, chap. I du titre II, 42, 43, 44,
-46/2, 47/1 phr. 1, 49/1, 51A (note),
-51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e,
-70/3, 76, 78, 80/1, 85/1, 88/1, 88/2c,
 
 31.08.2010
 
@@ -2521,25 +2500,22 @@ n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7,
 02.04.2014
 25.08.2014
 
-12.11.2014
-14.01.2015
-13.05.2015
-16.12.2015
-20.01.2016
-
-19.11.2014
-21.01.2015
-20.05.2015
-19.12.2015
-27.01.2016
-
-24.02.2016
-
-02.03.2016
-
 Source SILGENEVE PUBLIC, 36
 
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
+38. n.t. : 27/2
+39. n.t. : 81/1, 81/2
+40. n.t. : 33/1, 33/2, 33/6
+41. n.t. : 164/1
+42. n.t. : 4°cons., 17/4, 40A/3, 49/1, 57/3,
+64A/1, 65/1, 80/1, 84, 97/1, 112/1, 141/1,
+157/2, 167/2
+43. n. : 167/3, 167/4;
+n.t. : 1B/2, 1B/4, 5A, 7A/2, 7B/5, 7B/7,
+7C/3, 40B/2, chap. I du titre II, 42, 43, 44,
+46/2, 47/1 phr. 1, 49/1, 51A (note),
+51A/1, 56/1c, 62/2, 67/1, 70/2c, 70/2e,
+70/3, 76, 78, 80/1, 85/1, 88/1, 88/2c,
 88/2e, 88/3, 93, 95, 97/1, 111/1, 111/4,
 113/1, 114/1, 117/2e, 117/3, 124, 127/1,
 129, 132/2e, 132/4, 138, 141/1, 143, titre
@@ -2579,6 +2555,23 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 33/10
 56. n.t. : rectification selon 7C/1, B 2 05
 (29A/1, 29A/2, 30/2a)
+57. n.t. : 33/1, 33/2, 33/3, 33/4, 33/5
+
+12.11.2014
+14.01.2015
+13.05.2015
+16.12.2015
+20.01.2016
+
+19.11.2014
+21.01.2015
+20.05.2015
+19.12.2015
+27.01.2016
+
+24.02.2016
+
+02.03.2016
 
 22.06.2016
 
@@ -2625,5 +2618,9 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 31.08.2021
 
 31.08.2021
+
+08.12.2021
+
+15.12.2021
 
 Source SILGENEVE PUBLIC, 37
