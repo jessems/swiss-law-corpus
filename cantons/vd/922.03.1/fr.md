@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "922.03.1"
 title: "RÈGLEMENT d'exécution de la loi du 28 février 1989 sur la faune"
 lang: "fr"
-version: "2020-05-27"
-source: "https://www.lexfind.ch/tolv/209532/fr"
+version: "2021-12-15"
+source: "https://www.lexfind.ch/tolv/211169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19316"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 27.05.2020 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 15.12.2021 (Actuelle)
+Document généré le : 17.12.2021
 
 RÈGLEMENT
 d'exécution de la loi du 28 février 1989 sur la faune
@@ -189,7 +189,7 @@ Titre III
 Art. 8
 
 Conservation des biotopes
-Autorisation (loi, art. 22) 3
+Autorisation (loi, art. 22) 3, 5
 
 a) généralités
 
@@ -207,17 +207,20 @@ par la faune.
 
 2 Les travaux d'entretien des haies et bosquets protégés au sens de la loi sur la protection de la nature,
 
-des monuments et des sites ne peuvent être effectués que du 1er septembre au 31 janvier, afin
-d'assurer la protection de la faune pendant la période de reproduction.
-3 Les dispositions de la législation sur la protection de la nature sont applicables.
+des monuments et des sites ne peuvent être effectués que du 1er septembre au 1er mars, afin
+d'assurer la protection de la faune pendant la période de reproduction
 
 3
 2
+5
 
 Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
 Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
 
 3
+
+3 Les dispositions de la législation sur la protection de la nature sont applicables.
 
 [A] Loi du 28.02.1989 sur la faune (BLV 922.03)
 
@@ -284,19 +287,19 @@ Réalisation du plan de tir (loi, art. 26)
 
 1 Pour réaliser le plan de tir, le département peut :
 
-2
-
 a.
 
+2
+
 limiter le nombre de chasseurs autorisés à chasser une espèce ;
-
-b.
-
-limiter le nombre d'individus d'une espèce que chaque chasseur est autorisé à tirer ;
 
 Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
 
 4
+
+b.
+
+limiter le nombre d'individus d'une espèce que chaque chasseur est autorisé à tirer ;
 
 c.
 
@@ -377,6 +380,12 @@ invertébrés qui causent des dommages avérés aux forêts, aux cultures et aux
 une gêne grave pour l'homme ou pour les animaux domestiques ou un danger pour leur santé peuvent
 être détruits ou capturés sans autorisation spéciale.
 
+3
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+5
+
 Art. 17
 
 Travaux spéciaux (loi, art. 26)
@@ -385,11 +394,6 @@ Travaux spéciaux (loi, art. 26)
 
 et pour des personnes qualifiées, des dérogations au présent règlement. Il fixe dans chaque cas les
 conditions d'autorisation.
-3
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-5
 
 Titre V
 
@@ -463,7 +467,6 @@ sur le lac de Neuchâtel et sur le lac de Morat, réglementé par les concordats
 le lac Léman, réglementé par la directive départementale sur la chasse.
 
 2 Les permis des lettres g à i et l ne donnent le droit de chasser qu'en bateau.
-3 Il n'y a pas de chasse en bateau sur les autres lacs.
 
 1
 3
@@ -474,6 +477,8 @@ Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
 Modifié par le règlement du 12.02.2020 entré en vigueur le 27.05.2020
 
 6
+
+3 Il n'y a pas de chasse en bateau sur les autres lacs.
 
 Art. 19
 
@@ -493,18 +498,13 @@ Conditions générales (loi, art. 30)
 
 Art. 21
 
-Conditions spéciales (loi, art. 30) 2, 3
+Conditions spéciales (loi, art. 30) 2, 3, 5
 
 1 Seuls les titulaires d'un permis de chasse A peuvent obtenir les permis B, E et F.
 2 Les titulaires d'un permis de chasse C qui ne prennent pas de permis A ne sont pas autorisés à
 
-participer à des chasses spéciales.
-
-3 Seules les personnes domiciliées dans le canton peuvent obtenir un permis C ou F. Toutefois, toutes
-
-les personnes ayant déjà obtenu dix permis vaudois de chasse générale consécutifs ou ayant déjà
-obtenu un permis permettant la chasse du chamois durant l'une des trois dernières années sont
-autorisées à acquérir un permis C.
+participer au tir du bouquetin.
+3 ...
 
 4 Celui qui a commis une infraction aux dispositions de la législation sur la faune[A], sur la protection
 
@@ -530,7 +530,7 @@ de 5 ans et plus en cas d'infraction volontaire ou grave.
 
 Art. 21a
 
-Permis temporaire de chasser 1, 3
+Permis temporaire de chasser 1, 3, 5
 
 1 Un permis temporaire de chasser (permis J) peut être délivré à des chasseurs qui remplissent les
 
@@ -538,6 +538,7 @@ conditions suivantes :
 
 3
 2
+5
 1
 
 a.
@@ -552,11 +553,16 @@ sont réunies.
 
 Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
 Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
 Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
 
 7
 
-2 Le permis temporaire de chasser est valable pour une journée. Le chasseur invité peut obtenir deux
+c.
+
+avoir subi avec succès les tirs périodiques.
+
+2 Le permis temporaire de chasser est valable pour une journée. Le chasseur invité peut obtenir trois
 
 permis temporaires au maximum au cours d'une saison de chasse.
 
@@ -584,12 +590,13 @@ l'accompagne.
 
 Art. 22
 
-Modalités de délivrance des permis (loi, art. 30) 3
+Modalités de délivrance des permis (loi, art. 30) 3, 5
 
-1 Le permis est délivré par la préfecture du district de domicile du requérant, excepté le permis
+1 Les permis sont délivrés par la préfecture du district de domicile du requérant.
+1bis Font exception
 
-provisoire qui est délivré par le service.
-
+à l'alinéa premier, le permis temporaire qui peut être délivré par toutes les
+préfectures et le permis provisoire qui est délivré par le service.
 2 Les personnes qui ne sont pas domiciliées dans le canton s'adressent :
 
 -
@@ -622,11 +629,17 @@ limite pour l'acquisition des permis.
 
 Art. 23
 
-Pièces à produire (loi, art. 31)
+Pièces à produire (loi, art. 31) 5
 
 1 En demandant son permis, le requérant produit :
 
 3
+5
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
+
+8
 
 a.
 
@@ -634,12 +647,8 @@ le permis ou l'attestation de réussite de l'examen de chasse;
 
 b.
 
-l'attestation prouvant qu'il a subi avec succès la dernière épreuve périodique de tir, sauf pour les
-personnes désirant acquérir un permis sans port d'arme;
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-8
+la confirmation dans son permis de chasse qu'il a subi avec succès la dernière épreuve périodique de
+tir, sauf pour les personnes désirant acquérir un permis sans port d'arme;
 
 c.
 
@@ -688,6 +697,10 @@ Examen de chasse (loi, art. 32) 4
 1 L'examen pour l'obtention d'un permis de chasse au sens de l'article 18, alinéa 1, lettres a à i du
 
 présent règlement porte sur les disciplines suivantes :
+
+1
+4
+
 1.
 
 tir sur silhouette d'ongulé à l'arme rayée;
@@ -716,6 +729,11 @@ législation en matière de faune[A];
 
 connaissance de la faune et de sa biologie;
 
+Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
+Modifié par le règlement du 12.02.2020 entré en vigueur le 27.05.2020
+
+9
+
 8.
 
 connaissance des modes de chasse, de la recherche des animaux blessés, des chiens, de la gestion
@@ -725,14 +743,6 @@ parcours de chasse, lecture de carte.
 2 L'examen pour l'obtention du permis de chasse spécial destiné aux pêcheurs professionnels, au sens
 
 de l'article 18, alinéa 1, lettre l du présent règlement, porte sur les disciplines suivantes :
-1
-4
-
-Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
-Modifié par le règlement du 12.02.2020 entré en vigueur le 27.05.2020
-
-9
-
 1.
 
 connaissance des armes, des munitions de chasse et des distances de tir ainsi que maniement des
@@ -799,6 +809,14 @@ questions à l'intérieur d'une discipline.
 
 ailleurs les résultats obtenus dans la discipline considérée.
 
+3
+4
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+Modifié par le règlement du 12.02.2020 entré en vigueur le 27.05.2020
+
+10
+
 Art. 28
 
 Notes requises (loi, art. 32) 3
@@ -812,13 +830,6 @@ Déroulement de l'examen (loi, art. 32)
 1 L'examen se déroule en 2 parties : une première partie consacrée aux disciplines figurant à l'article 25,
 
 chiffres 1 à 4, une deuxième partie pour les autres disciplines prévues dans ce même article.
-3
-4
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-Modifié par le règlement du 12.02.2020 entré en vigueur le 27.05.2020
-
-10
 
 2 Le candidat qui, lors de la première partie, n'obtient pas le minimum requis peut la répéter. Il peut
 
@@ -876,6 +887,12 @@ Inscription (loi, art. 32) 3
 
 débute l'année suivante.
 
+3
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+11
+
 2 Le candidat doit être âgé de dix-huit ans révolus pour pouvoir s'inscrire à l'examen.
 
 Art. 34
@@ -886,12 +903,6 @@ Emolument d'examen (loi, art. 32)
 
 fixé par décision annuelle du département et qui reste acquis à l'Etat, quel que soit le résultat de
 l'examen.
-
-3
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-11
 
 Art. 35
 
@@ -950,16 +961,17 @@ doit être renouvelée.
 chasse.
 
 3 Le candidat doit apporter sa munition qui doit être conforme aux prescriptions.
-4 Le département fixe les modalités des épreuves périodiques et les résultats qui doivent être obtenus.
-5 Les dispositions de l'article 31, dernier alinéa, de la loi [A] sont réservées.
-
-[A] Loi du 28.02.1989 sur la faune (BLV 922.03)
 
 3
 
 Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
 
 12
+
+4 Le département fixe les modalités des épreuves périodiques et les résultats qui doivent être obtenus.
+5 Les dispositions de l'article 31, dernier alinéa, de la loi [A] sont réservées.
+
+[A] Loi du 28.02.1989 sur la faune (BLV 922.03)
 
 Art. 39
 
@@ -1031,6 +1043,12 @@ le samedi.
 
 3 Toute chasse est interdite les jours de fêtes religieuses et le 1er janvier.
 
+3
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+13
+
 Art. 44
 
 Heures de chasse (loi, art. 53) 2
@@ -1038,15 +1056,8 @@ Heures de chasse (loi, art. 53) 2
 1 Les heures d'ouverture de la chasse sont fixées par le concordat du 22 mai 1978 sur l'exercice et la
 
 surveillance de la chasse[E] .
-3
-2
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
-
-13
-
 2…
+
 3 Les dispositions concernant le piégeage sont réservées.
 
 [E] Concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (BLV 922.91)
@@ -1093,26 +1104,28 @@ Exercice de la chasse - Terrain de chasse et accompagnants (loi, art. 39, 46) 3
 
 1 Pour les titulaires d'un permis de chasse avec ou sans port d'armes et leurs accompagnants :
 
+a.
+
+2
 1
 3
-
-a.
 
 est considéré comme prenant une part active à la chasse, tout accompagnant ou aide qui, en dehors
 des 200 m définis aux articles 74 et 75, utilise un véhicule pour la recherche de traces de gibier ou
 déplace les véhicules des chasseurs, avant ou pendant les heures d'ouverture de la chasse afin de
 favoriser l'action de chasse;
 
+Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
+Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+14
+
 b.
 
 est considéré comme s'étant rendu sur le terrain de chasse et ayant pris une part active à la chasse,
 tout titulaire d'un permis de chasse, qui durant la journée a porté une arme ou du gibier ou s'est
 trouvé en dehors des limites définies ci-dessus.
-
-Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-14
 
 2 Les candidats qui effectuent leur formation pour l'obtention d'un permis de chasse sont autorisés à
 
@@ -1172,6 +1185,12 @@ immédiatement s'il se réfugie dans un endroit interdit à la chasse énuméré
 faune[A], au surveillant de la faune qui décide des mesures à prendre.
 [A] Loi du 28.02.1989 sur la faune (BLV 922.03)
 
+3
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+15
+
 Art. 52
 
 Jumelles (loi, art. 49) 2, 3
@@ -1179,14 +1198,6 @@ Jumelles (loi, art. 49) 2, 3
 1 Le port d'une paire de jumelles ou d'une longue-vue est obligatoire pour la chasse du bouquetin et du
 
 chamois, ainsi que pour celle du cerf, du chevreuil et du sanglier à l'arme rayée à l'affût.
-
-3
-2
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
-
-15
 
 Art. 53
 
@@ -1252,14 +1263,15 @@ b) chasse (loi, art. 26)
 1 La chasse du gibier d'eau ne peut être exercée qu'à pied, réserve faite des titulaires de permis de
 
 chasse sur les lacs Léman, de Neuchâtel et de Morat.
-
-2 Le chasseur peut toutefois utiliser un bateau pour recueillir le gibier.
-
+2
 3
 
+Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
 Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
 
 16
+
+2 Le chasseur peut toutefois utiliser un bateau pour recueillir le gibier.
 
 Art. 59
 
@@ -1272,18 +1284,18 @@ autorisée uniquement sur les lacs et cours d'eau, dans un rayon maximum de 100 
 
 Art. 60
 
-d) interdiction en cas de gel (loi, art. 27)
+d) interdiction en cas de gel (loi, art. 27) 5
 
 1 La chasse du gibier d'eau depuis les bords et sur les lacs et étangs est interdite, dès que plus de la
 
 moitié de leur surface est gelée.
 
-2 Lorsque les eaux situées devant les roselières du Vieux Port d'Yvonand (coord : 547 100/183 800)
+2 Lorsque les eaux situées devant les roselières du Vieux Port d'Yvonand (coord : 2.547 100/1.183 800)
 
 gèlent sur une largeur minimum de 50 m, la chasse du gibier d'eau est fermée en aval de la voie CFF, en
-rive nord du lac, entre les embouchures de l'Arnon (coord : 542 300/186 200) et du ruisseau de la Dia
-(coord : 546 600/189 700), jusqu'à une distance de 400 m au large de la rive. L'interdiction est levée
-lorsque ces conditions de gel des eaux ne sont plus remplies.
+rive nord du lac, entre les embouchures de l'Arnon (coord : 2.542 300/1.186 200) et du ruisseau de la
+Dia (coord : 2.546 600/1.189 700), jusqu'à une distance de 400 m au large de la rive. L'interdiction est
+levée lorsque ces conditions de gel des eaux ne sont plus remplies.
 
 Art. 61
 
@@ -1316,30 +1328,30 @@ leur confier des armes, ni les laisser tirer.
 
 titulaires d'un permis.
 
+5
+4
+
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
+Modifié par le règlement du 12.02.2020 entré en vigueur le 27.05.2020
+
+17
+
 Chapitre IV
 Art. 62
 
 Chiens de chasse 3
 
-Types de chiens de chasse (loi, art. 54) 3
+Types de chiens de chasse (loi, art. 54) 3, 5
 
 1 Seuls les chiens d'arrêt, les teckels, les terriers, les chiens courants qui donnent de la voix, les chiens
 
 rapporteurs, les chiens leveurs de gibier, les chiens de recherche au sang, les chiens nordiques de
 chasse et les croisements de ces races peuvent être utilisés pour la chasse.
 
-4
-3
-
-Modifié par le règlement du 12.02.2020 entré en vigueur le 27.05.2020
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-17
-
 1bis Après avoir entendu le service en charge des affaires vétérinaires, le service réglemente l'éducation
 
-des chiens de chasse et leur utilisation, en particulier pour la recherche, l'arrêt et le rapport, la chasse
-au terrier et la chasse au sanglier.
+des chiens de chasse et leur utilisation, en particulier pour la recherche, l'arrêt et le rapport et la chasse
+au sanglier.
 2 Il est notamment interdit d'utiliser les chiens potentiellement dangereux et les croisements de ces
 
 races, ainsi que les chiens dangereux, au sens de la loi sur la police des chiens[G].
@@ -1354,8 +1366,7 @@ spécialement éduqués pour la pratique de chasses particulières.
 
 5 Chaque chien de chasse doit porter un collier sur lequel est indiqué lisiblement le numéro de
 
-téléphone du propriétaire de l'animal, à l'exception des chiens de rapport à l'eau ou utilisés lors de la
-chasse au terrier.
+téléphone du propriétaire de l'animal, à l'exception des chiens de rapport à l'eau.
 [G] Loi du 31.10.2006 sur la police des chiens ( BLV 133.75)
 
 Art. 63
@@ -1393,7 +1404,15 @@ Lâchers de chiens de chasse (loi, art. 54) 3
 
 a.
 
+3
+5
+
 durant la chasse, tous les jours de chasse ;
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
+
+18
 
 b.
 
@@ -1402,8 +1421,6 @@ la date qu'il fixe.
 
 2 Il est interdit de lâcher les chiens de chasse :
 
-3
-
 a.
 
 dans les lieux où la chasse est interdite;
@@ -1411,10 +1428,6 @@ dans les lieux où la chasse est interdite;
 b.
 
 en tous lieux le dimanche;
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-18
 
 c.
 
@@ -1480,6 +1493,12 @@ correspondant aux routes de 1ère et 2ème classe selon les signes conventionnel
 suisse au 1 : 25'000, dernier état de mise à jour de l'Office fédéral de la topographie publié avant le 31
 juillet de l'année en cours.
 
+3
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+19
+
 Art. 69
 
 b) routes assimilées à des routes à libre circulation
@@ -1487,12 +1506,6 @@ b) routes assimilées à des routes à libre circulation
 1 Les routes assimilées à des routes à libre circulation sont mentionnées dans l'annexe I du présent
 
 règlement.
-
-3
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-19
 
 Art. 70
 
@@ -1557,11 +1570,11 @@ se rend sur le terrain de chasse.
 circulation pour cause d'enneigement ou en raison du balisage des pistes de ski de fond. L'accès aux
 lieux de travail en forêt, notamment coupes de bois, châblage, débardage, chemins en transformation
 et constructions diverses, est interdit à toute personne étrangère au chantier.
+20
+
 3 Le véhicule doit en tous les cas être garé de manière à ne pas entraver l'usage de la route ou du
 
 chemin de même que leurs abords lorsqu'ils sont occupés par des dépôts de bois.
-
-20
 
 4 Après avoir pratiqué la chasse, le titulaire d'un permis ne peut utiliser un véhicule pendant les heures
 
@@ -1655,23 +1668,21 @@ de revenir à son lieu de stationnement précédent ou de rejoindre une route à
 
 Art. 79
 
-e) chasse au terrier
+... 5
 
-1 Les chasseurs pratiquant la chasse du renard et du blaireau au terrier dans le cadre du permis D sont
+1 ...
 
-autorisés à circuler sur les routes et chemins de classe 1 à 5, à condition :
 a.
 
-d'être accompagnés de chiens de terrier et uniquement de tels chiens;
+...
 
 b.
 
-de ne pas transporter dans le véhicule d'autres armes qu'un fusil à grenaille à un ou deux coups, un
-fusil à grenaille semi-automatique à trois coups ou une arme de poing;
+...
 
 c.
 
-de ne transporter aucun autre gibier que du renard ou du blaireau.
+...
 
 Art. 80
 
@@ -1702,20 +1713,22 @@ Armes interdites (loi, art. 47)
 
 1 Sont interdites pour l'exercice de la chasse :
 
+1
+5
+
 1.
 
-1
-
 les armes ayant plus de 3 canons ou pouvant tirer plus de 3 coups à grenaille;
-
-Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
-
-22
 
 2.
 
 les armes à canon lisse d'un calibre inférieur à 15,7 mm (calibre 20) et supérieur à 18,2 mm (calibre
 12);
+
+Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
+
+22
 
 3.
 
@@ -1727,15 +1740,13 @@ les armes à percussion annulaire.
 
 Art. 82
 
-Arme pour chasse du chamois, du cerf et du gibier de montagne (loi, art.47) 1, 3
+Arme pour chasse du bouquetin, du chamois et du cerf (loi, art.47) 1, 3, 5
 
 1 Pour la chasse du chamois et du bouquetin, seules les carabines à balle à un coup ou à répétition
 
 manuelle sont autorisées..
 
-1bis Pour la chasse du cerf, seules les carabines à balle à un coup, à répétition manuelle et double
-
-express sont autorisées.
+1bis Pour la chasse du cerf, seules les carabines à balle et le double express sont autorisés.
 2 ...
 
 Art. 83
@@ -1780,19 +1791,20 @@ Fréquence des contrôles (loi, art. 48)
 utilise sur le terrain de chasse, y compris l'arme de poing.
 
 2 Pour chaque contrôle, un émolument de Fr. 20.- est perçu par l'expert.
-
-1
-3
-
-Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-23
-
 3 Des contrôles peuvent en outre être exigés par le département, en tout temps, dans les cas qu'il
 
 estime justifiés; les frais sont à la charge du chasseur si l'arme est déclarée impropre à l'exercice de la
 chasse.
+
+1
+3
+5
+
+Modifié par le règlement du 09.08.2006 entré en vigueur le 15.08.2006
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
+
+23
 
 Art. 87
 
@@ -1844,8 +1856,6 @@ Fiche de contrôle (loi, art. 48)
 1 Une carte de contrôle sera délivrée pour chaque arme reconnue conforme.
 2 Elle portera les indications suivantes :
 
-3
-
 a.
 
 type d'arme;
@@ -1874,10 +1884,6 @@ g.
 
 timbre et signature de l'expert.
 
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-24
-
 Art. 90
 
 Recours (loi, art. 48)
@@ -1886,11 +1892,17 @@ Recours (loi, art. 48)
 
 10 jours dès sa notification.
 
+3
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+24
+
 Section III
 Art. 91
 
 Munitions
-Munitions interdites (loi, art. 47)
+Munitions interdites (loi, art. 47) 5
 
 1 Sont interdites pour l'exercice de la chasse :
 
@@ -1910,7 +1922,7 @@ les projectiles dont la chemise métallique est d'un calibre inférieur à 7 mm;
 
 la chevrotine.
 
-2 Est considéré comme chevrotine tout plomb d'un diamètre supérieur à 5 mm.
+2 Est considéré comme chevrotine tout plomb d'un diamètre supérieur à 4.5 mm.
 3 Le port de ces munitions sur le terrain de chasse et leur transport dans un véhicule utilisé pour se
 
 rendre sur le terrain de chasse ou en revenir sont également interdits.
@@ -1947,17 +1959,19 @@ Tir à balle ou à grenaille (loi, art. 47) 3
 
 1 Il est permis de tirer le chevreuil, le blaireau et le renard à balle ou à grenaille.
 
-3
-
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-25
-
 Art. 95
 
 Tir à grenaille (loi, art. 47)
 
 1 Le tir à grenaille est obligatoire pour les autres espèces de gibier.
+
+5
+3
+
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+
+25
 
 Art. 96
 
@@ -2147,32 +2161,32 @@ Titre VIII
 Art. 108
 
 Dommages causés par le gibier
-Protection des cultures et des biens (loi, art. 58) 3
+Protection des cultures et des biens (loi, art. 58) 3, 5
 
-1 Les préfets peuvent donner l'autorisation de capturer ou de tirer dans les habitations, leurs
+1 Les préfets peuvent autoriser des mesures individuelles de lutte contre les animaux protégés ou
 
-dépendances directes et les cultures les animaux des espèces suivantes :
+pouvant être chassés appartenant aux espèce suivantes, lorsqu'ils causent des dégâts dans les
+cultures, les habitations et leurs dépendances directes ou dans certains ouvrages techniques :
 -
 
 blaireau, renard, fouine, pigeon domestique, pigeon ramier, tourterelle turque, corbeau freux, corneille
-noire, pie, geai, étourneau et moineau domestique.
+noire et étourneau.
 
-2 Les tirs ne peuvent être exécutés qu'avec une arme admise dans l'exercice de la chasse et la capture
+2 ...
 
-qu'au moyen d'une chatière.
+3
+5
+
+Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
+
+28
 
 3 Les préfets fixent les conditions de tir ou de capture conformément aux directives du département et
 
 les mentionnent sur l'autorisation.
-3
 
-Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
-
-28
-
-4 Avant de délivrer une autorisation, ils consultent le surveillant permanent de la faune. Ils peuvent lui
-
-déléguer leurs compétences en la matière.
+4 Avant de délivrer une autorisation, ils consultent le surveillant permanent de la faune.
 
 Art. 109
 
@@ -2242,20 +2256,19 @@ c) Cultures, prairies et pâturages 2
 1 Le montant des subventions pour la prévention des dommages causés aux cultures, aux prairies et
 
 aux pâturages représente :
+a.
 
 2
 
-a.
-
 dans les zones à risque, 80 pour cent du prix d'acquisition du matériel de protection ;
-
-b.
-
-hors des zones à risque, 40 pour cent du prix d'acquisition du matériel de protection.
 
 Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
 
 29
+
+b.
+
+hors des zones à risque, 40 pour cent du prix d'acquisition du matériel de protection.
 
 2 Une directive départementale fixe le montant forfaitaire des subventions pour la pose et l'entretien
 
@@ -2328,21 +2341,21 @@ Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
 Art. 112a
 
 Fonds de prévention et d'indemnisation des dégâts causés par la faune (loi, art.
-59) 2
+59) 2, 5
 
 1 La compétence pour décider du financement d'une opération appartient :
 
 a.
 
-au service jusqu'à CHF 50'000.- ;
+au service jusqu'à CHF 200'000.- ;
 
 b.
 
-au département si le montant est compris entre CHF 50'001.- et CHF 250'000.- ;
+au département si le montant dépasse CHF 200'000.- ;
 
 c.
 
-au Conseil d'Etat si le montant dépasse CHF 250'000.-.
+...
 
 2 Le service est compétent pour prélever les montants nécessaires à l'exécution des décisions prises.
 
@@ -2372,6 +2385,7 @@ Tâches des surveillants de la faune (loi, art. 74) 3
 suivantes :
 
 2
+5
 3
 
 a.
@@ -2409,6 +2423,7 @@ h.
 information du public sur la faune;
 
 Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
+Modifié par le règlement du 01.12.2021 entré en vigueur le 15.12.2021
 Modifié par le règlement du 03.07.2019 entré en vigueur le 01.07.2019
 
 31
