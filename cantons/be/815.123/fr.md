@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-12-09"
-source: "https://www.lexfind.ch/tolv/211097/fr"
+version: "2021-12-16"
+source: "https://www.lexfind.ch/tolv/211137/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 09.12.2021)
+du 04.11.2020 (état au 16.12.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
@@ -355,6 +355,37 @@ Art. 16i *
 
 …
 
+Art. 16k * Obligation de présenter un certificat
+1
+Les employés et les employées des hôpitaux, des foyers pour personnes
+âgées et des établissements médico-sociaux, ainsi que des organisations
+d'aide et de soins à domicile doivent disposer d'un certificat COVID-19 valable
+ou se faire tester régulièrement.
+2
+
+a
+b
+
+Les institutions au sens de l'alinéa 1
+offrent aux collaborateurs et aux collaboratrices sans certificat valable la
+possibilité de se soumettre gratuitement à des tests répétés;
+vérifient que les collaborateurs et collaboratrices disposent d'un certificat
+valable ou d'un résultat de test négatif;
+
+815.123
+
+8
+
+c
+
+peuvent enregistrer les nom, prénom, date de naissance ainsi que la date
+d'expiration du certificat et, le cas échéant, le résultat du test afin d'éviter
+les vérifications répétées. Ces données doivent être supprimées immédiatement au terme de la durée du certificat ou du résultat du test.
+3
+Les tests répétés se font au moyen d'une analyse de biologie moléculaire
+(test PCR) ou d'une analyse des antigènes du SARS-CoV-2 par immunologie
+dans la zone nasopharyngée (test rapide antigénique).
+
 3 Compétences et exécution
 3.1 Généralités
 Art. 17
@@ -366,11 +397,6 @@ La Police cantonale effectue les contrôles dans les infrastructures et les éta
 Sous réserve de l’article 26, alinéa 1 de l’ordonnance COVID-19 situation particulière, le domaine spécialisé Sécurité et santé au travail de la Direction de
 l'économie, de l'énergie et de l'environnement est responsable des contrôles
 dans les établissements non publics. *
-
-815.123
-
-8
-
 3
 
 Les compétences de la Direction de la santé, des affaires sociales et de l’intégration dans le domaine de la santé ainsi que celles d'autres services cantonaux sont réservées.
@@ -393,6 +419,11 @@ Art. 17a * Mesures
 1
 Les préfets et les préfètes sont compétents pour ordonner des mesures au
 titre de l'article 24, alinéa 3 de l'ordonnance COVID-19 situation particulière. *
+
+9
+
+815.123
+
 2
 
 La Police cantonale ordonne les mesures prévues à l’article 24, alinéa 3 de
@@ -417,11 +448,6 @@ Art. 17c * Quarantaine-contact et isolement
 La Direction de la santé, des affaires sociales et de l'intégration est l'autorité
 compétente pour les mesures de quarantaine-contact et d'isolement au sens
 de la section 3 de l'ordonnance COVID-19 situation particulière. *
-
-9
-
-815.123
-
 Art. 18
 Allégements
 1
@@ -438,6 +464,11 @@ titre de l’article 23 de l'ordonnance COVID-19 situation particulière: *
 a * l'Office de la santé (ODS) si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et limitées dans le temps;
 b
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
+
+815.123
+
+10
+
 Art. 20
 Capacités sanitaires dans les hôpitaux et les cliniques
 1
@@ -463,11 +494,6 @@ Le préfet ou la préfète est compétente pour octroyer l'autorisation prévue 
 l’article 16, alinéas 1 à 4 et à l'article 18, alinéa 1, lettre a de l'ordonnance COVID-19 situation particulière et pour la révoquer ou pour édicter des restrictions
 supplémentaires selon l'article 16, alinéa 5 de l’ordonnance COVID-19 situation
 particulière. *
-
-815.123
-
-10
-
 2
 
 Il ou elle doit se tenir à l'évaluation, faite par la Direction de la santé, des affaires sociales et de l’intégration, de la situation épidémiologique, des capacités nécessaires à l'identification et à l’information des personnes présumées infectées, ainsi que des capacités nécessaires à la couverture de soins (art. 16,
@@ -480,6 +506,11 @@ telle autorisation, sont soumises au préalable à l’approbation du Conseil-ex
 4
 
 Les demandes doivent être déposées à la commune, qui les transmet au préfet ou à la préfète.
+
+11
+
+815.123
+
 Art. 20c2 * …
 Art. 20d * Vaccination contre le COVID-19 en pharmacie *
 1
@@ -497,16 +528,6 @@ Art. 20d1 * Certificats COVID-19
 La Direction de la santé, des affaires sociales et de l'intégration est l'autorité
 cantonale compétente pour l'exécution de l'ordonnance du 4 juin 2021 sur les
 certificats attestant la vaccination contre le COVID-19, la guérison du COVID19 ou la réalisation d’un test de dépistage du COVID-19 (ordonnance COVID19 certificats)2) *
-
-1)
-2)
-
-RSB 811.111
-RS 818.102.2
-
-11
-
-815.123
 
 3.2 Communes
 Art. 21
@@ -530,6 +551,16 @@ Les communes effectuent les contrôles sur une base volontaire, sauf disposition
 2
 
 Elles conviennent de leurs contrôles avec la Police cantonale et les autres autorités de contrôle.
+1)
+2)
+
+RSB 811.111
+RS 818.102.2
+
+815.123
+
+12
+
 Art. 23
 Contrôles
 1
@@ -553,11 +584,6 @@ effectués et les éventuelles contestations.
 La Police cantonale transmet les déclarations des communes au secrétariat
 général des préfectures et lui déclare les contrôles qu’elle a effectués et les
 éventuelles contestations.
-
-815.123
-
-12
-
 3
 
 Le secrétariat général des préfectures rassemble ces rapports et communique ses conclusions aux communes, à la Police cantonale ainsi qu'à la Direction de la santé, des affaires sociales et de l’intégration.
@@ -577,14 +603,21 @@ Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 a
+1)
 
 ordonnance du 9 juillet 2020 sur les mesures destinées à lutter contre
 l’épidémie de COVID-191),
-ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
-lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
-obligatoire)2).
+RSB 815.123
+
+13
+
+815.123
 
 b
+
+ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
+lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
+obligatoire)1).
 
 Art. 27
 Abrogation d'un arrêté du Conseil-exécutif
@@ -608,8 +641,7 @@ L'article 6a est valable jusqu'au 31 mai 2021. *
 
 2c
 
-Les articles 3 à 5, 8f, 12a et 12b ainsi que 16b1 à 16h sont valables jusqu'au
-24 janvier 2022. *
+Les articles 3 à 5, 8f, 12a et 12b, 16b1 à 16h, ainsi que 16k sont valables jusqu'au 24 janvier 2022. *
 2d
 
 …*
@@ -620,23 +652,13 @@ L'article 20c2 est valable jusqu'au 30 juin 2021. *
 
 2f–3a
 
-1)
-2)
-
 …*
-
-RSB 815.123
-RSB 815.124
-
-13
-
-815.123
 
 Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
 
 T1 Disposition transitoire de la modification du 28.04.2021 *
 Art. T1-1 * Base de données centrale
@@ -649,19 +671,23 @@ Art. T2-1 * Obligation de porter un masque
 1
 La modification de l'article 12a est applicable à partir du 20 septembre 2021.
 
-Berne, le 4 novembre 2020
+1)
+2)
 
-3)
-
+RSB 815.124
 RSB 103.1
 
+815.123
+Berne, le 4 novembre 2020
+
+14
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-815.123
+15
 
-14
+815.123
 
 Tableau des modifications par date de décision
 Décision
@@ -882,7 +908,7 @@ introduit
 20-136
 20-136
 
-15
+815.123
 Décision
 11.12.2020
 18.12.2020
@@ -929,7 +955,7 @@ Décision
 19.03.2021
 16.04.2021
 
-815.123
+16
 Entrée en vigueur
 12.12.2020
 19.12.2020
@@ -1117,7 +1143,7 @@ abrogé
 21-025
 21-034
 
-815.123
+17
 Décision
 16.04.2021
 16.04.2021
@@ -1164,7 +1190,7 @@ Décision
 24.06.2021
 24.06.2021
 
-16
+815.123
 Entrée en vigueur
 19.04.2021
 19.04.2021
@@ -1352,7 +1378,7 @@ modifié
 21-054
 21-054
 
-17
+815.123
 Décision
 24.06.2021
 24.06.2021
@@ -1399,7 +1425,7 @@ Décision
 15.09.2021
 15.09.2021
 
-815.123
+18
 Entrée en vigueur
 26.06.2021
 26.06.2021
@@ -1587,7 +1613,7 @@ introduit
 21-071
 21-071
 
-815.123
+19
 Décision
 15.09.2021
 15.09.2021
@@ -1624,8 +1650,10 @@ Décision
 08.12.2021
 08.12.2021
 08.12.2021
+15.12.2021
+15.12.2021
 
-18
+815.123
 Entrée en vigueur
 13.09.2021
 13.09.2021
@@ -1662,6 +1690,8 @@ Entrée en vigueur
 09.12.2021
 09.12.2021
 09.12.2021
+16.12.2021
+16.12.2021
 
 Elément
 
@@ -1704,6 +1734,8 @@ Art. 16i
 Art. 20d1 al. 1
 Art. 28 al. 2c
 Art. 28 al. 2f
+Art. 16k
+Art. 28 al. 2c
 
 introduit
 modifié
@@ -1740,6 +1772,8 @@ abrogé
 modifié
 modifié
 abrogé
+introduit
+modifié
 
 21-071
 21-071
@@ -1776,10 +1810,12 @@ abrogé
 21-128
 21-128
 21-128
-
-19
+21-130
+21-130
 
 815.123
+
+20
 
 Tableau des modifications par disposition
 Elément
@@ -2001,9 +2037,9 @@ introduit
 20-116
 20-116
 
-815.123
+21
 
-20
+815.123
 
 Elément
 
@@ -2239,9 +2275,9 @@ abrogé
 20-136
 20-136
 
-21
-
 815.123
+
+22
 
 Elément
 
@@ -2477,9 +2513,9 @@ abrogé
 21-004
 21-054
 
-815.123
+23
 
-22
+815.123
 
 Elément
 
@@ -2490,6 +2526,7 @@ Art. 16h al. 1, a
 Titre 2.8
 Art. 16i
 Art. 16i
+Art. 16k
 Art. 17 al. 1
 Art. 17 al. 1
 Art. 17 al. 2
@@ -2528,13 +2565,13 @@ Art. 20d1
 Art. 20d1 al. 1
 Art. 22 al. 1
 Art. 23 al. 1
-Art. 24a
 
 20.01.2021
 24.06.2021
 26.11.2021
 26.11.2021
 08.12.2021
+15.12.2021
 10.12.2020
 24.06.2021
 24.06.2021
@@ -2573,7 +2610,6 @@ Art. 24a
 08.12.2021
 10.12.2020
 24.06.2021
-10.12.2020
 
 Entrée en vigueur
 21.01.2021
@@ -2581,6 +2617,7 @@ Entrée en vigueur
 29.11.2021
 29.11.2021
 09.12.2021
+16.12.2021
 11.12.2020
 26.06.2021
 26.06.2021
@@ -2619,7 +2656,6 @@ Entrée en vigueur
 09.12.2021
 11.12.2020
 26.06.2021
-11.12.2020
 
 Modification
 
@@ -2630,6 +2666,7 @@ abrogé
 introduit
 introduit
 abrogé
+introduit
 modifié
 modifié
 modifié
@@ -2668,13 +2705,13 @@ introduit
 modifié
 modifié
 modifié
-introduit
 
 21-004
 21-054
 21-115
 21-115
 21-128
+21-130
 20-134
 21-054
 21-054
@@ -2713,16 +2750,16 @@ introduit
 21-128
 20-134
 21-054
-20-134
-
-23
 
 815.123
+
+24
 
 Elément
 
 Décision
 
+Art. 24a
 Art. 24a
 Art. 28 al. 2
 Art. 28 al. 2
@@ -2735,6 +2772,7 @@ Art. 28 al. 2b
 Art. 28 al. 2b
 Art. 28 al. 2b
 Art. 28 al. 2b
+Art. 28 al. 2c
 Art. 28 al. 2c
 Art. 28 al. 2c
 Art. 28 al. 2c
@@ -2759,6 +2797,7 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+10.12.2020
 24.06.2021
 19.11.2020
 27.11.2020
@@ -2776,6 +2815,7 @@ Art. T2-1
 25.08.2021
 15.09.2021
 08.12.2021
+15.12.2021
 27.05.2021
 24.06.2021
 24.06.2021
@@ -2796,6 +2836,7 @@ Art. T2-1
 15.09.2021
 
 Entrée en vigueur
+11.12.2020
 26.06.2021
 20.11.2020
 30.11.2020
@@ -2813,6 +2854,7 @@ Entrée en vigueur
 26.08.2021
 13.09.2021
 09.12.2021
+16.12.2021
 28.05.2021
 26.06.2021
 26.06.2021
@@ -2836,6 +2878,7 @@ Modification
 
 Référence ROB
 
+introduit
 abrogé
 modifié
 modifié
@@ -2849,6 +2892,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -2872,6 +2916,7 @@ introduit
 introduit
 introduit
 
+20-134
 21-054
 20-120
 20-128
@@ -2889,6 +2934,7 @@ introduit
 21-064
 21-071
 21-128
+21-130
 21-047
 21-054
 21-054
