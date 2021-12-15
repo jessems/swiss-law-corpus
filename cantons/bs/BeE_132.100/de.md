@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 132.100"
 title: "Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/186609/de"
+version: "2021-12-16"
+source: "https://www.lexfind.ch/tolv/240857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5073"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BeE 132.100
 
 Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde
 Bettingen
-Vom 3. Dezember 1996 (Stand 1. Mai 2017)
+Vom 3. Dezember 1996 (Stand 16. Dezember 2021)
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 1), auf Antrag des Gemeinderates, beschliesst folgende Ordnung über die Wahlen und Abstimmungen in der Einwohnergemeinde Bettingen:
 
@@ -124,7 +124,7 @@ Gemeindeverwaltung eingetroffen sein. Später eintreffende Wahl- und Stimmzettel
 Stimmabgabe durch Dritte
 
 Stimmberechtigte, die infolge einer körperlichen Behinderung nicht in der Lage sind, die für die
-Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- und Stimmzettel usw.) selbst vorzu nehmen, können diese durch andere Stimmberechtigte ausführen lassen.
+Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- und Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
 2
 Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
 3
@@ -370,8 +370,7 @@ Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so a
 Gemeinderat seine Tätigkeit im Mai beginnen kann.
 2
 Ersatzwahlen sind beförderlich anzuordnen. Die Ersatzwahl kann bis zum nächsten eidgenössischen
-oder kantonalen Wahl- und Abstimmungstag hinausgeschoben werden, sofern die Vakanz deswegen
-nicht länger als drei Monate andauert.
+oder kantonalen Wahl- und Abstimmungstag hinausgeschoben werden. *
 3
 Eine Ersatzwahl des Gemeindepräsidenten oder der Gemeindepräsidentin oder einzelner Mitglieder
 des Gemeinderates erfolgt für den Rest der laufenden Amtsdauer.
@@ -381,7 +380,7 @@ des Gemeinderates erfolgt für den Rest der laufenden Amtsdauer.
 
 Stille Wahl
 
-Beim ersten Wahlgang für den Gemeindepräsidenten oder für die Gemeindepräsidentin und die wei teren Mitglieder des Gemeinderates ist stille Wahl ausgeschlossen.
+Beim ersten Wahlgang für den Gemeindepräsidenten oder für die Gemeindepräsidentin und die weiteren Mitglieder des Gemeinderates ist stille Wahl ausgeschlossen.
 1
 
 III.C.2. Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin, der weiteren Mitglieder des
@@ -512,7 +511,7 @@ entscheidet über die Gültigkeit der Wahlen auf den Bericht dieser Kommission h
 Die Validierung der Gemeinderatswahlen nimmt der Regierungsrat nach Erhalt des Berichtes der
 Wahlprüfungskommission sowie der Genehmigung durch den Gemeinderat vor.
 4
-Die Beschlüsse über die Gültigkeit der Wahlen und Abstimmungen sind im Kantonsblatt zu veröf fentlichen.
+Die Beschlüsse über die Gültigkeit der Wahlen und Abstimmungen sind im Kantonsblatt zu veröffentlichen.
 1
 2
 
@@ -534,12 +533,14 @@ Ungültigkeit
 Wahlen und Abstimmungen sind ungültig:
 1.
 wenn durch gerichtliches Urteil festgestellt wird, dass Gesetzesübertretungen gemäss Art.
-279ff. des Schweizerischen Strafgesetzbuches vorgekommen sind und dadurch auf das Ergebnis wesentlicher Einfluss ausgeübt wurde oder dies nicht mit Sicherheit als ausgeschlossen betrachtet werden kann;
+279ff. des Schweizerischen Strafgesetzbuches vorgekommen sind und dadurch auf das
+Ergebnis wesentlicher Einfluss ausgeübt wurde oder dies nicht mit Sicherheit als ausgeschlossen betrachtet werden kann;
 2.
-wenn mehr abgestempelte Stimm- oder Wahlzettel als Stimmrechtsausweise abgegeben worden sind und dies das Resultat der Abstimmung oder der Wahl entscheidend beeinflussen
-kann;
+wenn mehr abgestempelte Stimm- oder Wahlzettel als Stimmrechtsausweise abgegeben
+worden sind und dies das Resultat der Abstimmung oder der Wahl entscheidend beeinflussen kann;
 3.
-wenn sonst die gesetzlichen Vorschriften in einer Weise verletzt worden sind, die die Richtigkeit des Ergebnisses der Abstimmung oder Wahl als zweifelhaft erscheinen lässt.
+wenn sonst die gesetzlichen Vorschriften in einer Weise verletzt worden sind, die die
+Richtigkeit des Ergebnisses der Abstimmung oder Wahl als zweifelhaft erscheinen lässt.
 
 Die Befugnis, eine Wahl oder Abstimmung für ungültig zu erklären, steht derjenigen Behörde zu, die
 über die Gültigkeit zu entscheiden hat.
@@ -577,9 +578,10 @@ Die Stimmberechtigten können Beschwerde erheben:
 1.
 wegen Verletzung des Stimmrechts gemäss den §§ 2–10 dieser Ordnung;
 2.
-wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen.
+wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und
+Abstimmungen.
 
-Die Beschwerde ist schriftlich und begründet innert fünf Tagen seit Entdeckung des Beschwerdegrundes, jedoch spätestens am fünften Tag nach der Veröffentlichung des Wahl- oder Abstimmungser gebnisses im Kantonsblatt an den Gemeinderat zu richten.
+Die Beschwerde ist schriftlich und begründet innert fünf Tagen seit Entdeckung des Beschwerdegrundes, jedoch spätestens am fünften Tag nach der Veröffentlichung des Wahl- oder Abstimmungsergebnisses im Kantonsblatt an den Gemeinderat zu richten.
 2
 
 § 48
@@ -597,10 +599,10 @@ für begründet, so kann er ihr ausnahmsweise aufschiebende Wirkung gewähren.
 
 Entscheid
 
-Der Entscheid des Gemeinderates ist dem Beschwerdeführer oder der Beschwerdeführerin unverzüg lich schriftlich zu eröffnen.
+Der Entscheid des Gemeinderates ist dem Beschwerdeführer oder der Beschwerdeführerin unverzüglich schriftlich zu eröffnen.
 2
 Gegen den Entscheid des Gemeinderates kann innert 5 Tagen Rekurs an den Regierungsrat ergriffen
-werden. Auf das Rekursrecht ist im Entscheid hinzuweisen. 3)
+werden. Auf das Rekursrecht ist im Entscheid hinzuweisen. *
 1
 
 VI. Schlussbestimmungen
@@ -609,7 +611,7 @@ VI. Schlussbestimmungen
 Änderung des bisherigen Rechts
 
 Die Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 wird wie folgt
-geändert: 4)
+geändert: 3)
 1
 
 § 51
@@ -630,7 +632,7 @@ Mit Inkrafttreten dieser Ordnung ist die Ordnung über Wahlen und Abstimmungen d
 
 Inkrafttreten
 
-Diese Ordnung ersetzt diejenige vom 19. November 1985 und wird auf den 1. Januar 1997 wirksam. 5)
+Diese Ordnung ersetzt diejenige vom 19. November 1985 und wird auf den 1. Januar 1997 wirksam. 4)
 2
 Die Amtsperiode der im Zeitpunkt des Inkrafttretens dieser Ordnung im Amte stehenden Mitglieder
 des Gemeinderates inklusive diejenige dessen Präsidenten verlängert sich bis zu den Gesamterneuerungswahlen im Frühjahr 1999.
@@ -642,10 +644,102 @@ Diese Ordnung ist zu publizieren.
 
 3)
 4)
-5)
 
-Fassung vom 13. Dezember 2016, in Kraft seit 1. Mai 2017 (KB 07.01.2017)
 Diese Änderung wird hier nicht abgedruckt.
 Publiziert am 8. 2. 1997.
 
 8
+
+BeE 132.100
+
+Wahl- und Abstimmungsordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.12.1996
+
+01.01.1997
+
+Erlass
+
+Erstfassung
+
+KB 08.02.1997
+
+13.12.2016
+
+01.05.2017
+
+§ 49 Abs. 2
+
+geändert
+
+KB 07.01.2017
+
+07.12.2021
+
+16.12.2021
+
+§ 29 Abs. 2
+
+geändert
+
+KB 11.12.2021
+
+9
+
+BeE 132.100
+
+Wahl- und Abstimmungsordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.12.1996
+
+01.01.1997
+
+Erstfassung
+
+KB 08.02.1997
+
+§ 29 Abs. 2
+
+07.12.2021
+
+16.12.2021
+
+geändert
+
+KB 11.12.2021
+
+§ 49 Abs. 2
+
+13.12.2016
+
+01.05.2017
+
+geändert
+
+KB 07.01.2017
+
+10
