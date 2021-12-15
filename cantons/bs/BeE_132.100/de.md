@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 132.100"
 title: "Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20132.100/versions/4380/show_as_json"
+version: "2021-12-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20132.100/versions/5386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5073"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BeE 132.100
 
 Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen
 
-Vom 3. Dezember 1996 (Stand 1. Mai 2017)
+Vom 3. Dezember 1996 (Stand 16. Dezember 2021)
 
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 
@@ -227,7 +227,7 @@ gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^1], auf Antrag des
 
 <sup>1</sup> Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so anzuordnen, dass der Gemeinderat seine Tätigkeit im Mai beginnen kann.
 
-<sup>2</sup> Ersatzwahlen sind beförderlich anzuordnen. Die Ersatzwahl kann bis zum nächsten eidgenössischen oder kantonalen Wahl- und Abstimmungstag hinausgeschoben werden, sofern die Vakanz deswegen nicht länger als drei Monate andauert.
+<sup>2</sup> Ersatzwahlen sind beförderlich anzuordnen. Die Ersatzwahl kann bis zum nächsten eidgenössischen oder kantonalen Wahl- und Abstimmungstag hinausgeschoben werden. \*
 
 <sup>3</sup> Eine Ersatzwahl des Gemeindepräsidenten oder der Gemeindepräsidentin oder einzelner Mitglieder des Gemeinderates erfolgt für den Rest der laufenden Amtsdauer.
 
@@ -384,12 +384,14 @@ KB 08.02.1997
 |---|---|---|---|---|
 | 03.12.1996 | 01.01.1997 | Erlass | Erstfassung | KB 08.02.1997 |
 | 13.12.2016 | 01.05.2017 | § 49 Abs. 2 | geändert | KB 07.01.2017 |
+| 07.12.2021 | 16.12.2021 | § 29 Abs. 2 | geändert | KB 11.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.12.1996 | 01.01.1997 | Erstfassung | KB 08.02.1997 |
+| § 29 Abs. 2 | 07.12.2021 | 16.12.2021 | geändert | KB 11.12.2021 |
 | § 49 Abs. 2 | 13.12.2016 | 01.05.2017 | geändert | KB 07.01.2017 |
 
 [^1]: SG 170.100.
