@@ -4,14 +4,14 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convention du 26 septembre 1986 sur la notification rapide d'un accident nucléaire"
 lang: "fr"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20200526/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20200526-fr-xml-1.xml"
+version: "2021-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20211217/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20211217-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.732.321.1
 
-RO **1988** 1360
+RO **1988** 1360; FF **1987** III 105
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 31 mai 1988
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 1988
 
-(Etat le 26 mai 2020)
+(État le 17 décembre 2021)
 
 Les États Parties à la présente Convention,
 
@@ -185,7 +185,7 @@ Adoptée par la Conférence générale de l’Agence internationale de l’éner
 
 (Suivent les signatures)
 
-Champ d’application le 26 mai 2020
+Champ d’application le 17 décembre 2021
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -212,14 +212,16 @@ Champ d’application le 26 mai 2020
 | Burkina Faso | 7 août | 2014 A | 6 septembre | 2014 |
 | Cambodge | 5 avril | 2012 A | 5 mai | 2012 |
 | Cameroun | 17 janvier | 2006 | 16 février | 2006 |
-| Canada* | 18 janvier | 1990 | 18 février | 1990 |
+| Canada | 18 janvier | 1990 | 18 février | 1990 |
 | Chili | 15 novembre | 2005 | 15 décembre | 2005 |
 | Chine* | 10 septembre | 1987 | 11 octobre | 1987 |
 | Chypre | 4 janvier | 1989 A | 4 février | 1989 |
 | Colombie | 28 mars | 2003 A | 28 avril | 2003 |
 | Communauté européenne de l’énergie atomique (CEEA/EURATOM)* | 14 novembre | 2006 A | 14 décembre | 2006 |
+| Congo (Brazzaville) | 3 septembre | 2021 A | 3 octobre | 2021 |
 | Corée (Sud) | 8 juin | 1990 A | 9 juillet | 1990 |
 | Costa Rica | 16 septembre | 1991 | 17 octobre | 1991 |
+| Côte d’Ivoire | 21 septembre | 2020 | 21 octobre | 2020 |
 | Croatie | 29 septembre | 1992 S | 8 octobre | 1991 |
 | Cuba* | 8 janvier | 1991 | 8 février | 1991 |
 | Danemark | 26 septembre | 1986 Si | 27 octobre | 1986 |
@@ -273,7 +275,9 @@ Champ d’application le 26 mai 2020
 | Monténégro | 21 mars | 2007 S | 3 juin | 2006 |
 | Mozambique | 30 octobre | 2009 A | 29 novembre | 2009 |
 | Myanmar* | 18 décembre | 1997 A | 18 janvier | 1998 |
+| Namibie* | 27 juillet | 2020 A | 26 août | 2020 |
 | Nicaragua* | 11 novembre | 1993 A | 12 décembre | 1993 |
+| Niger | 19 novembre | 2021 | 19 décembre | 2021 |
 | Nigéria | 10 août | 1990 | 10 septembre | 1990 |
 | Norvège | 26 septembre | 1986 Si | 27 octobre | 1986 |
 | Nouvelle-Zélande | 11 mars | 1987 A | 11 avril | 1987 |
@@ -299,6 +303,7 @@ Champ d’application le 26 mai 2020
 | Roumanie* | 12 juin | 1990 A | 13 juillet | 1990 |
 | Royaume-Uni* | 9 février | 1990 | 12 mars | 1990 |
 | Russie* | 23 décembre | 1986 | 24 janvier | 1987 |
+| Rwanda | 23 septembre | 2021 A | 23 octobre | 2021 |
 | Saint-Vincent-et-les Grenadines | 18 septembre | 2001 A | 19 octobre | 2001 |
 | Sénégal | 24 décembre | 2008 | 23 janvier | 2009 |
 | Serbie | 5 février | 2002 S | 27 avril | 1992 |
@@ -318,7 +323,8 @@ Champ d’application le 26 mai 2020
 | Uruguay | 21 décembre | 1989 A | 21 janvier | 1990 |
 | Venezuela* | 22 septembre | 2014 A | 22 octobre | 2014 |
 | Vietnam* | 29 septembre | 1987 A | 30 octobre | 1987 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au ROLes textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Zimbabwe | 20 septembre | 2021 | 20 octobre | 2021 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1988 1359
 [^2]: RS 0.732.011
