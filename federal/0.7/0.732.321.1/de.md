@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Übereinkommen vom 26. September 1986 über die frühzeitige Benachrichtigung bei nuklearen Unfällen"
 lang: "de"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20200526/de/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20200526-de-xml-1.xml"
+version: "2021-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20211217/de/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20211217-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1988** 1360; BBl **1987** III 105
 
 Abgeschlossen in Wien am 26. September 1986 <br>Von der Bundesversammlung genehmigt am 3. März 1988[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988 <br>In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 26. Mai 2020)
+(Stand am 17. Dezember 2021)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -177,7 +177,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie‑Organisati
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Mai 2020
+Geltungsbereich am 17. Dezember 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -202,6 +202,7 @@ Geltungsbereich am 26. Mai 2020
 | Chile | 15. November | 2005 | 15. Dezember | 2005 |
 | China* | 10. September | 1987 | 11. Oktober | 1987 |
 | Costa Rica | 16. September | 1991 | 17. Oktober | 1991 |
+| Côte d’Ivoire | 21. September | 2020 | 21. Oktober | 2020 |
 | Dänemark | 26. September | 1986 U | 27. Oktober | 1986 |
 | Deutschland* | 14. September | 1989 | 15. Oktober | 1989 |
 | Dominikanische Republik | 29. April | 2010 B | 29. Mai | 2010 |
@@ -230,10 +231,11 @@ Geltungsbereich am 26. Mai 2020
 | Jordanien | 11. Dezember | 1987 | 11. Januar | 1988 |
 | Kambodscha | 5. April | 2012 B | 5. Mai | 2012 |
 | Kamerun | 17. Januar | 2006 | 16. Februar | 2006 |
-| Kanada* | 18. Januar | 1990 | 18. Februar | 1990 |
+| Kanada | 18. Januar | 1990 | 18. Februar | 1990 |
 | Kasachstan | 10. März | 2010 B | 9. April | 2010 |
 | Katar | 4. November | 2005 B | 4. Dezember | 2005 |
 | Kolumbien | 28. März | 2003 B | 28. April | 2003 |
+| Kongo (Brazzaville) | 3. September | 2021 B | 3. Oktober | 2021 |
 | Korea (Süd-) | 8. Juni | 1990 B | 9. Juli | 1990 |
 | Kroatien | 29. September | 1992 N | 8. Oktober | 1991 |
 | Kuba* | 8. Januar | 1991 | 8. Februar | 1991 |
@@ -259,6 +261,7 @@ Geltungsbereich am 26. Mai 2020
 | Montenegro | 21. März | 2007 N | 3. Juni | 2006 |
 | Mosambik | 30. Oktober | 2009 B | 29. November | 2009 |
 | Myanmar* | 18. Dezember | 1997 B | 18. Januar | 1998 |
+| Namibia* | 27. Juli | 2020 B | 26. August | 2020 |
 | Neuseeland | 11. März | 1987 B | 11. April | 1987 |
 | Nicaragua* | 11. November | 1993 B | 12. Dezember | 1993 |
 | Niederlande | 23. September | 1991 | 24. Oktober | 1991 |
@@ -266,6 +269,7 @@ Geltungsbereich am 26. Mai 2020
 | Curaçao | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Sint Maarten | 10. Oktober | 2010 | 10. Oktober | 2010 |
+| Niger | 19. November | 2021 | 19. Dezember | 2021 |
 | Nigeria | 10. August | 1990 | 10. September | 1990 |
 | Nordmazedonien | 20. September | 1996 N | 17. September | 1991 |
 | Norwegen | 26. September | 1986 U | 27. Oktober | 1986 |
@@ -278,6 +282,7 @@ Geltungsbereich am 26. Mai 2020
 | Philippinen | 5. Mai | 1997 B | 5. Juni | 1997 |
 | Polen | 24. März | 1988 | 24. April | 1988 |
 | Portugal | 30. April | 1993 | 31. Mai | 1993 |
+| Ruanda | 23. September | 2021 B | 23. Oktober | 2021 |
 | Rumänien* | 12. Juni | 1990 B | 13. Juli | 1990 |
 | Russland* | 23. Dezember | 1968 | 24. Januar | 1987 |
 | Saudi-Arabien* | 3. November | 1989 B | 4. Dezember | 1989 |
@@ -285,6 +290,7 @@ Geltungsbereich am 26. Mai 2020
 | Schweiz | 31. Mai | 1988 | 1. Juli | 1988 |
 | Senegal | 24. Dezember | 2008 | 23. Januar | 2009 |
 | Serbien | 5. Februar | 2002 N | 27. April | 1992 |
+| Simbabwe | 20. September | 2021 | 20. Oktober | 2021 |
 | Singapur | 15. Dezember | 1997 B | 15. Januar | 1998 |
 | Slowakei* | 10. Februar | 1993 N | 1. Januar | 1993 |
 | Slowenien | 7. Juli | 1992 N | 25. Juni | 1991 |
@@ -292,7 +298,7 @@ Geltungsbereich am 26. Mai 2020
 | Sri Lanka* | 11. Januar | 1991 B | 11. Februar | 1991 |
 | St. Vincent und die Grenadinen | 18. September | 2001 B | 19. Oktober | 2001 |
 | Südafrika* | 10. August | 1987 | 10. September | 1987 |
-| Syrien<sup>*</sup> | 17. September | 2018 | 17. Oktober | 2018 |
+| Syrien* | 17. September | 2018 | 17. Oktober | 2018 |
 | Tadschikistan | 1. September | 2011 B | 1. Oktober | 2011 |
 | Tansania | 27. Januar | 2005 B | 26. Februar | 2005 |
 | Thailand* | 21. März | 1989 | 21. April | 1989 |
@@ -310,7 +316,7 @@ Geltungsbereich am 26. Mai 2020
 | [tab]Weltgesundheitsorganisation (WHO)* | 10. August | 1988 B | 10. September | 1988 |
 | [tab]Weltorganisation für <br>Meteorologie (WMO)* | 17. April | 1990 B | 18. Mai | 1990 |
 | Zypern | 4. Januar | 1989 B | 4. Februar | 1989 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA) www.iaea.org > Ressources > Traités > Les traités liés aux activités de l’AIEA eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA) www.iaea.org/> Ressources > Traités > Les traités liés aux activités de l’AIEA eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
 [^1]: AS 1988 1359
 [^2]: SR 0.732.011
