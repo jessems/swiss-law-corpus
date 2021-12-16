@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
 lang: "it"
-version: "2021-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20210630/it/xml/fedlex-data-admin-ch-eli-cc-2002-257-20210630-it-xml-1.xml"
+version: "2021-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20211217/it/xml/fedlex-data-admin-ch-eli-cc-2002-257-20211217-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Testo originale
 
 Accordo<br>fra la Confederazione Svizzera e la Comunità europea**[^1]**<br>sul trasporto di merci e di passeggeri su strada<br>e per ferrovia
 
-Concluso il 21 giugno 1999
+Concluso il 21 giugno 1999<br>Approvato dall’Assemblea federale l’8 ottobre 1999[^2]<br>Ratificato con strumenti depositati il 16 ottobre 2000<br>Entrato in vigore il 1° giugno 2002
 
-Approvato dall’Assemblea federale l’8 ottobre 1999[^2]
-
-Ratificato con strumenti depositati il 16 ottobre 2000
-
-Entrato in vigore il 1° giugno 2002
-
-(Stato 30 giugno 2021)
+(Stato 17 dicembre 2021)
 
 La Confederazione Svizzera,
 
@@ -87,7 +81,7 @@ Ai fini del presente Accordo si intende per:
 
 - – *impresa ferroviaria*: qualsiasi impresa, privata o pubblica, la cui attività principale sia la prestazione di servizi di trasporto di merci e/o passeggeri per ferrovia e che garantisca obbligatoriamente la trazione. Per la trazione si può usare materiale non di proprietà dell’impresa ferroviaria interessata, e si può far ricorso a personale ad essa non appartenente;
 - – *raggruppamento internazionale*: qualsiasi associazione comprendente almeno due imprese ferroviarie stabilite in Stati membri diversi della Comunità, o di cui una abbia sede in Svizzera, che abbia lo scopo di fornire servizi di trasporto internazionale fra la Comunità e la Svizzera;
-- – *gestore dell’infrastruttura*: qualsiasi ente pubblico o impresa incaricati in particolare della creazione e della manutenzione dell’infrastruttura ferroviaria e della gestione dei sistemi di controllo e di sicurezza;
+- – *gestore dell’in**frastruttura*: qualsiasi ente pubblico o impresa incaricati in particolare della creazione e della manutenzione dell’infrastruttura ferroviaria e della gestione dei sistemi di controllo e di sicurezza;
 - – *licenza*: un’autorizzazione rilasciata dall’autorità competente di una parte contraente ad un’impresa cui è riconosciuta la qualità di impresa ferroviaria. Tale qualità può essere limitata alla prestazione di determinati tipi di servizi di trasporto;
 - – *autorità responsabile della licenza*: gli organismi incaricati da ciascuna parte contraente di rilasciare le licenze;
 - – *tracciato*: capacità d’infrastruttura necessaria per far viaggiare un convoglio ferroviario tra due località in un determinato momento;
@@ -96,7 +90,7 @@ Ai fini del presente Accordo si intende per:
 - – *servizi urbani ed extraurbani*: i servizi di trasporto che soddisfano le esigenze di un centro urbano o di un agglomerato, nonché le esigenze in materia di trasporto fra detto centro o agglomerato e le sue zone periferiche;
 - – *servizi regionali*: i servizi di trasporto destinati a soddisfare le esigenze di trasporto di una regione;
 - – *trasporto combinato*: il trasporto di merci effettuato da veicoli stradali o da unità di carico viaggianti per ferrovia per una parte del tragitto e su strada per i percorsi iniziali e/o terminali.
-- – *prezzi ferroviari competitivi*: i prezzi ferroviari sono considerati competitivi quando i prezzi ferroviari medi in Svizzera non sono più elevati dei costi stradali, quali definiti all’allegato 9, per un analogo tragitto.
+- – *prezzi ferro**viari competitivi*: i prezzi ferroviari sono considerati competitivi quando i prezzi ferroviari medi in Svizzera non sono più elevati dei costi stradali, quali definiti all’allegato 9, per un analogo tragitto.
 
 ###### Art. 4 Riserva dell’Accordo del 1992
 
@@ -688,7 +682,7 @@ Elenco dei diritti esistenti, derivanti dagli accordi bilaterali in vigore
 
 Esenzioni dal limite di peso e dal divieto di circolare la notte e la domenica
 
-*Allegato 7*articoli 17, 18 e 21:
+*Al**legato 7*articoli 17, 18 e 21:
 
 Servizi di trasporto internazionale di viaggiatori e procedure relative alle autorizzazioni
 
@@ -742,7 +736,7 @@ Regolamento (UE) 2016/403 della Commissione, del 18 marzo 2016, che integra il r
 
 Direttiva 2002/15/CE del Parlamento europeo e del Consiglio, dell’11 marzo 2002, concernente l’organizzazione dell’orario di lavoro delle persone che effettuano operazioni mobili di autotrasporto (GU L 80 del 23.3.2002, pag. 35).
 
-Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003, sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE) n. 3820/85 del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga la direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).
+Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003, sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE) n. 3820/85 del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga la direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).[^14]
 
 Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del 15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore dei trasporti su strada e che modifica i regolamenti del Consiglio (CEE) n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102 dell’11.4.2006, pag. 1), modificato da ultimo dal regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio del 4 febbraio 2014 (GU L 60 del 28.2.2014, pag. 1).
 
@@ -1003,7 +997,7 @@ In Svizzera si applicano i seguenti casi specifici di cui all’articolo 6 della
     un confronto con un riferimento in cui la soluzione di alimentazione sia stata utilizzata su percorrenze di un treno simili o più impegnative. Il riferimento deve presentare una maggiore o uguale:
     - – distanza dalla barra di distribuzione a tensione controllata (stazione di conversione di frequenza),
     - – impedenza del sistema della catenaria;
-  - – una stima approssimativa di U<sub>utile media</sub> per i casi semplici, che generi un aumento della capacità aggiuntiva per la futura crescita del traffico.
+  - – una stima approssimativa di U<sub>utile me</sub><sub>dia</sub> per i casi semplici, che generi un aumento della capacità aggiuntiva per la futura crescita del traffico.
 
 Regolamento (UE) n. 1302/2014 della Commissione, del 18 novembre 2014, relativo a una specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – Locomotive e materiale rotabile per il trasporto di passeggeri» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 228), modificato da ultimo dal regolamento di esecuzione (UE) 2019/776 della Commissione del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108).
 
@@ -1041,23 +1035,23 @@ In Svizzera si applicano le seguenti disposizioni nazionali di cui all’articol
 - – CH-TSI LOC&PAS-003 (versione 2.0, giugno 2021): Raggi di curvatura stretti r < 250 m;
 - – CH-TSI LOC&PAS-006 (versione 2.0, giugno 2021): Approvazione di veicoli con tecnica d’inclinazione secondo la categoria N;
 - – CH-TSI LOC&PAS-007 (versione 2.0, giugno 2021): Ungibordini;
-- – CH-TSI LOC&PAS-009 (versione 1.0, giugno 2015): Emissioni dei gas di scarico dei veicoli termici (norma potenzialmente incompatibile con il regolamento (UE) 2016/1628, da verificare entro il 31 dicembre 2021);
+- – CH-TSI LOC&PAS-009 (versione 1.0, giugno 2015): Emissioni dei gas di scarico dei veicoli termici (norma potenzialmente incompatibile con il regolamento (UE) 2016/1628, da verificare entro il 31 dicembre 2022);
 - – CH-TSI LOC&PAS-011 (versione 2.0, giugno 2021): Limitazione della potenza di trazione;
 - – CH-TSI LOC&PAS-012 (versione 1.0, luglio 2016): Ammettenza;
 - – CH-TSI LOC&PAS 013 (versione 1.0, luglio 2016): Interazione pantografo/linea di contatto;
 - – CH-TSI LOC&PAS-014*a* (versione 2.0, giugno 2021): Caratteristiche del materiale rotabile per la compatibilità con il sistema di rilevamento del treno basato su circuiti;
 - – CH-TSI LOC&PAS-014*b* (versione 2.0, giugno 2021): Caratteristiche del materiale rotabile per la compatibilità con il sistema di rilevamento del treno basato su conta-assi;
-- – CH-TSI LOC&PAS-019 (versione 2.0, giugno 2019): Il «non leading input signal» (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021);
-- – CH-TSI LOC&PAS-020 (versione 2.0, giugno 2019): Segnale «sleeping» in comando multiplo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021);
+- – CH-TSI LOC&PAS-019 (versione 2.0, giugno 2019): Il «non leading input signal» (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022);
+- – CH-TSI LOC&PAS-020 (versione 2.0, giugno 2019): Segnale «sleeping» in comando multiplo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022);
 - – CH-TSI LOC&PAS-022 (versione 2.1, giugno 2021): Richiamo della frenatura imposta;
-- – CH-TSI LOC&PAS-025 (versione 2.0, giugno 2019): Azionamento impedito per la separazione dell’equipaggiamento ETCS di bordo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021);
+- – CH-TSI LOC&PAS-025 (versione 2.0, giugno 2019): Azionamento impedito per la separazione dell’equipaggiamento ETCS di bordo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022);
 - – CH-TSI LOC&PAS-026 (versione 2.0, giugno 2019): Divieto di SIGNUM/ZUB su veicoli con ERTMS/ETCS Baseline 3;
-- – CH-TSI LOC&PAS-027 (versione 2.0, giugno 2019): Radiotelecomando manuale nel servizio di manovra (regime d’esercizio «Shunting») (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021);
+- – CH-TSI LOC&PAS-027 (versione 2.0, giugno 2019): Radiotelecomando manuale nel servizio di manovra (regime d’esercizio «Shunting») (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022);
 - – CH-TSI LOC&PAS-030 (versione 2.0, giugno 2021): Impiego di sistemi di frenatura che non generano forze di aderenza;
-- – CH-TSI LOC&PAS-031 (versione 2.1, novembre 2020): Disinserimento sicuro della trazione (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021);
-- – CH-TSI LOC&PAS-035 (versione 2.1, novembre 2020): Sufficienti prestazioni di frenatura in caso di frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021);
-- – CH-TSI LOC&PAS-036 (versione 2.0, giugno 2019): Veicoli con banco di guida per entrambe le direzioni di marcia (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021);
-- – CH-TSI LOC&PAS-037 (versione 1.0, giugno 2019): ETCS Service Brake (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2021).
+- – CH-TSI LOC&PAS-031 (versione 2.1, novembre 2020): Disinserimento sicuro della trazione (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022);
+- – CH-TSI LOC&PAS-035 (versione 2.1, novembre 2020): Sufficienti prestazioni di frenatura in caso di frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022);
+- – CH-TSI LOC&PAS-036 (versione 2.0, giugno 2019): Veicoli con banco di guida per entrambe le direzioni di marcia (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022);
+- – CH-TSI LOC&PAS-037 (versione 1.0, giugno 2019): ETCS Service Brake (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2022).
 
 Regolamento (UE) n. 1303/2014 della Commissione, del 18 novembre 2014, relativo alla specifica tecnica di interoperabilità concernente la «sicurezza nelle gallerie ferroviarie» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 394), modificato da ultimo dal regolamento di esecuzione (UE) 2019/776 della Commissione del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108).
 
@@ -1078,25 +1072,25 @@ Regolamento (UE) 2016/919 della Commissione, del 27 maggio 2016, relativo alla s
 In Svizzera si applicano le seguenti norme nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
 
 - – CH-TSI CCS-003 (versione 2.0, giugno 2019): Attivazione / disattivazione della trasmissione del pacchetto 44 al sistema SIGNUM/ZUB;
-- – CH-TSI CCS-006 (versione 2.1, novembre 2020): Perdita «non leading permitted» nel regime d’esercizio «Non Leading» (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
+- – CH-TSI CCS-006 (versione 2.1, novembre 2020): Perdita «non leading permitted» nel regime d’esercizio «Non Leading» (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
 - – CH-TSI CCS-007 (versione 3.0, novembre 2020): Norme concernenti le curve di frenatura per ERTMS/ETCS Baseline 2;
 - – CH-TSI CCS-008 (versione 3.0, giugno 2021): Implementazione minima di «Change Request»;
 - – CH-TSI CCS-011 (versione 2.0, giugno 2019): Funzionalità degli Euroloop;
 - – CH-TSI CCS-015 (versione 2.0, giugno 2019): Controllo contemporaneo di due canali dati GSM-R;
 - – CH-TSI CCS-016 (versione 3.0, giugno 2021): Impiego di una progettazione specifica del paese;
 - – CH-TSI CCS-018 (versione 2.0, giugno 2019): Divieto del Level STM/NTC per SIGNUM/ZUB;
-- – CH-TSI CCS-019 (versione 3.0, novembre 2020): Ripresa e visualizzazione automatica di dati treno (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
+- – CH-TSI CCS-019 (versione 3.0, novembre 2020): Ripresa e visualizzazione automatica di dati treno (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
 - – CH-TSI CCS-022 (versione 2.0, giugno 2019): Circolazione a ritroso nel regime d’esercizio «Unfitted»;
 - – CH-TSI CCS-023 (versione 2.0, giugno 2019): Visualizzazione di messaggi di testo;
 - – CH-TSI CCS-024 (versione 3.0, giugno 2021): Immissione flessibile dei dati;
-- – CH-TSI CCS-026 (versione 2.1, novembre 2020): Online Monitoring dell’equipaggiamento della tratta sul veicolo (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
-- – CH-TSI CCS-032 (versione 2.1, novembre 2020): Immissione unica del numero di treno per l’equipaggiamento ETCS di bordo e la GSM-RCabRadio (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
-- – CH-TSI CCS-033 (versione 1.1, novembre 2020): Funzionalità GSM-R Voice (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
+- – CH-TSI CCS-026 (versione 2.1, novembre 2020): Online Monitoring dell’equipaggiamento della tratta sul veicolo (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
+- – CH-TSI CCS-032 (versione 2.1, novembre 2020): Immissione unica del numero di treno per l’equipaggiamento ETCS di bordo e la GSM-RCabRadio (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
+- – CH-TSI CCS-033 (versione 1.1, novembre 2020): Funzionalità GSM-R Voice (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
 - – CH-TSI CCS-034 (versione 1.0, giugno 2019): Regime d’esercizio «Non Leading»;
-- – CH-TSI CCS-035 (versione 1.0, giugno 2019): Testi da visualizzare sulla DMI (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
-- – CH-TSI CCS-038 (versione 1.1, novembre 2020): Rivelazione in caso di notevole ampliamento dell’intervallo di confidenza dell’odometria (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
-- – CH-CSM-RA-001 (versione 1.0, giugno 2019): Programma di attestazione della sicurezza per l’ottenimento di un’omologazione ETCS in Svizzera (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021);
-- – CH-CSM-RA-002 (versione 1.0, giugno 2019): Requisiti in caso di velocità superiori a 200 km/h (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2021).
+- – CH-TSI CCS-035 (versione 1.0, giugno 2019): Testi da visualizzare sulla DMI (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
+- – CH-TSI CCS-038 (versione 1.1, novembre 2020): Rivelazione in caso di notevole ampliamento dell’intervallo di confidenza dell’odometria (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
+- – CH-CSM-RA-001 (versione 1.0, giugno 2019): Programma di attestazione della sicurezza per l’ottenimento di un’omologazione ETCS in Svizzera (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022);
+- – CH-CSM-RA-002 (versione 1.0, giugno 2019): Requisiti in caso di velocità superiori a 200 km/h (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2022).
 
 Regolamento di esecuzione (UE) 2018/545 della Commissione, del 4 aprile 2018, che stabilisce modalità pratiche per la procedura di autorizzazione dei veicoli ferroviari e la procedura di autorizzazione dei tipi di veicoli ferroviari a norma della direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio (GU L 90 del 6.4.2018, pag. 66).
 
@@ -1155,14 +1149,14 @@ Allegato 3
 
 (Testo redatto nella/nelle o in una delle lingue ufficiali dello Stato membro che rilascia la licenza)
 
-| Sigla distintiva dello Stato membro che rilascia la licenza[^14] | Denominazione dell’autorità o dell’organismo competente |
+| Sigla distintiva dello Stato membro che rilascia la licenza[^15] | Denominazione dell’autorità o dell’organismo competente |
 |---|---|
 
 **Licenza n. …<br>o<br>copia certificata conforme n. …**
 
 per il trasporto internazionale di merci su strada per conto terzi
 
-La presente licenza autorizza[^15]
+La presente licenza autorizza[^16]
 
 a effettuare, su tutte le relazioni di traffico, per i tragitti effettuati sul territorio della Comunità, trasporti internazionali di merci su strada per conto terzi secondo la definizione del regolamento (CE) n. 1072/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale del trasporto di merci su strada, conformemente alle disposizioni generali della presente licenza.
 
@@ -1170,7 +1164,7 @@ a effettuare, su tutte le relazioni di traffico, per i tragitti effettuati sul t
 |---|---|
 | La presente licenza è valida dal ....................................................................... | al ………………………………………....... |
 | Rilasciata a: …………........................................................ | il ………...…………….................................... |
-| ………………………………………………………………………..[^16] |  |
+| ………………………………………………………………………..[^17] |  |
 
 (b)
 
@@ -1201,7 +1195,7 @@ L’autorità competente dello Stato membro che l’ha rilasciata può ritirarla
 
 L’originale della licenza deve essere conservato dall’impresa di trasporto.
 
-Una copia certificata conforme della licenza deve trovarsi a bordo del veicolo[^17]. Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio non siano immatricolati o ammessi alla circolazione a nome del titolare della licenza stessa o siano immatricolati o ammessi alla circolazione in un altro Stato.
+Una copia certificata conforme della licenza deve trovarsi a bordo del veicolo[^18]. Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio non siano immatricolati o ammessi alla circolazione a nome del titolare della licenza stessa o siano immatricolati o ammessi alla circolazione in un altro Stato.
 
 La licenza deve essere esibita ogniqualvolta gli agenti preposti al controllo ne facciano richiesta.
 
@@ -1222,7 +1216,7 @@ Allegato 4
 - a) le merci trasportate appartengono all’impresa o sono state da essa vendute, acquistate, date o prese in affitto, prodotte, estratte, trasformate o riparate;
 - b) il trasporto serve a far affluire le merci all’impresa, a spedirle dall’impresa stessa, oppure a spostarle all’interno dell’impresa o, per esigenze aziendali, all’esterno dell’impresa stessa;
 - c) gli autoveicoli adibiti a tale trasporto sono guidati da personale impiegato dall’impresa o messo a disposizione da quest’ultima conformemente a un obbligo contrattuale;
-- d) i veicoli che trasportano le merci appartengono all’impresa o sono stati da questa acquistati a credito o noleggiati, a condizione che in quest’ultimo caso essi soddisfino le condizioni previste dalla direttiva 2006/1/CE[^18];
+- d) i veicoli che trasportano le merci appartengono all’impresa o sono stati da questa acquistati a credito o noleggiati, a condizione che in quest’ultimo caso essi soddisfino le condizioni previste dalla direttiva 2006/1/CE[^19];
 - Questa disposizione non si applica in caso di uso di un veicolo di sostituzione durante un guasto di breve durata del veicolo usato normalmente;
 - e) il trasporto deve costituire soltanto un’attività accessoria nell’ambito di tutte le attività dell’impresa.
 
@@ -1234,21 +1228,21 @@ Allegato 5
 
 | Paese: | Accordo firmato il: | Entrato in vigore il: | Condizioni: |
 |---|---|---|---|
-| Germania | 17.12.1953[^19] | 1.2.1954 | *Articolo 7<br>*Secondo il diritto nazionale: traffico triangolare propriamente detto autorizzato; traffico triangolare impropriamente detto vietato. |
-| Austria | 22.10.1958[^20] | 4.4.1959 | *Articolo 8*<br>Gli imprenditori che hanno il diritto di effettuare trasporti di merci sono autorizzati a trasportare, su veicoli immatricolati in uno degli Stati contraenti:a. merci a destinazione o in provenienza da uno degli Stati Traffico triangolare propriamente detto autorizzato. Traffico triangolare impropriamente detto vietato. |
-| Belgio | 25.2.1975[^21] | 24.7.1975 | *Articolo 4, paragrafo 1, lettera b<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
-| Danimarca | 27.8.1981[^22] | 25.3.1982 | *Articolo 4, paragrafo 2<br>*I trasporti in provenienza da un paese terzo a destinazione dell’altra parte contraente, o in partenza dall’altra parte contraente e a destinazione di un paese terzo sono soggetti ad autorizzazione rilasciata caso per caso dall’altra parte contraente. |
-| Spagna | 23.1.1963[^23] | 21.8.1963 | *Protocollo del 29 ottobre 1971:<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
-| Finlandia | 16.1.1980[^24] | 28.5.1981 | *Articolo 6, paragrafo 2* *+ verbale* della riunione della Commissione mista elvetico-finlandese del 23 e 24 maggio 1989 punto 2.2.:<br>traffico triangolare propriamente detto e impropriamente detto consentito previa autorizzazione. |
-| Francia | 20.11.1951[^25] | 1.4.1952 | Secondo il diritto nazionale. *Trasportatori svizzeri*: traffico triangolare propriamente e impropriamente detto vietato in Francia. *Trasportatori francesi*: traffico triangolare propriamente e impropriamente detto autorizzato in Svizzera. |
-| Grecia | 8.8.1970[^26] | 6.9.1971 | *Articolo 3 + verbale*della riunione della Commissione mista greco-svizzera, svoltasi dall’11 al 13 dicembre 1972 = Traffico triangolare propriamente e impropriamente detto consentito (con autorizzazioni speciali contingentate). |
+| Germania | 17.12.1953[^20] | 1.2.1954 | *Articolo 7<br>*Secondo il diritto nazionale: traffico triangolare propriamente detto autorizzato; traffico triangolare impropriamente detto vietato. |
+| Austria | 22.10.1958[^21] | 4.4.1959 | *Articolo 8*<br>Gli imprenditori che hanno il diritto di effettuare trasporti di merci sono autorizzati a trasportare, su veicoli immatricolati in uno degli Stati contraenti:a. merci a destinazione o in provenienza da uno degli Stati Traffico triangolare propriamente detto autorizzato. Traffico triangolare impropriamente detto vietato. |
+| Belgio | 25.2.1975[^22] | 24.7.1975 | *Articolo 4, paragrafo 1, lettera b<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
+| Danimarca | 27.8.1981[^23] | 25.3.1982 | *Articolo 4, paragrafo 2<br>*I trasporti in provenienza da un paese terzo a destinazione dell’altra parte contraente, o in partenza dall’altra parte contraente e a destinazione di un paese terzo sono soggetti ad autorizzazione rilasciata caso per caso dall’altra parte contraente. |
+| Spagna | 23.1.1963[^24] | 21.8.1963 | *Protocollo del 29 ottobre 1971:<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
+| Finlandia | 16.1.1980[^25] | 28.5.1981 | *Articolo 6, paragrafo 2* *+ verbale* della riunione della Commissione mista elvetico-finlandese del 23 e 24 maggio 1989 punto 2.2.:<br>traffico triangolare propriamente detto e impropriamente detto consentito previa autorizzazione. |
+| Francia | 20.11.1951[^26] | 1.4.1952 | Secondo il diritto nazionale. *Trasportatori svizzeri*: traffico triangolare propriamente e impropriamente detto vietato in Francia. *Trasportatori francesi*: traffico triangolare propriamente e impropriamente detto autorizzato in Svizzera. |
+| Grecia | 8.8.1970[^27] | 6.9.1971 | *Articolo 3 + verbale*della riunione della Commissione mista greco-svizzera, svoltasi dall’11 al 13 dicembre 1972 = Traffico triangolare propriamente e impropriamente detto consentito (con autorizzazioni speciali contingentate). |
 | Italia | –– | –– | Verbale della riunione della Commissione mista italo-svizzera del 14 giugno 1993. *Trasportatori svizzeri*: autorizzazioni contingentate per il traffico triangolare propriamente detto. Il traffico triangolare impropriamente detto è vietato. *Trasportatori italiani*: traffico triangolare propriamente detto consentito, senza necessità di autorizzazione. Autorizzazioni contingentate per il traffico triangolare impropriamente detto. |
 | Irlanda | –– | –– | Secondo il diritto nazionale. *Trasportatori svizzeri*: traffico triangolare propriamente e impropriamente detto vietato, salvo autorizzazione rilasciata dalle autorità irlandesi. *Trasportatori irlandesi*: traffico triangolare propriamente e impropriamente detto consentito nel traffico con la Svizzera. |
-| Lussemburgo | 17.5.1972[^27] | 1.6.1972 | L’Accordo si applica esclusivamente al trasporto di viaggiatori. Non sono stati presi accordi sul trasporto di merci. Traffico triangolare consentito secondo il diritto nazionale. (Applicazione del principio della reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito. |
-| Paesi Bassi | 20.5.1952[^28] | 15.6.1952 | L’Accordo si applica esclusivamente al trasporto di viaggiatori. Non sono stati presi accordi sul trasporto di merci. Traffico triangolare consentito secondo il diritto nazionale. (Applicazione del principio della reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito. |
-| Portogallo | 28.6.1973[^29] | 1.1.1974 | Traffico triangolare propriamente ed impropriamente detto liberalizzato in virtù della decisione presa nella riunione della Commissione mista elvetico-portoghese del <br>6 giugno 1996. |
-| Regno Unito | 20.12.1974[^30] | 21.11.1975 | *Articolo 3, lettera b<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
-| Svezia | 12.12.1973[^31] | 22.4.1974 | *Articolo 4, paragrafi 1 e 2<br>*Traffico triangolare consentito con autorizzazioni speciali contingentate. |
+| Lussemburgo | 17.5.1972[^28] | 1.6.1972 | L’Accordo si applica esclusivamente al trasporto di viaggiatori. Non sono stati presi accordi sul trasporto di merci. Traffico triangolare consentito secondo il diritto nazionale. (Applicazione del principio della reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito. |
+| Paesi Bassi | 20.5.1952[^29] | 15.6.1952 | L’Accordo si applica esclusivamente al trasporto di viaggiatori. Non sono stati presi accordi sul trasporto di merci. Traffico triangolare consentito secondo il diritto nazionale. (Applicazione del principio della reciprocità). Traffico triangolare, propriamente ed impropriamente detto, consentito. |
+| Portogallo | 28.6.1973[^30] | 1.1.1974 | Traffico triangolare propriamente ed impropriamente detto liberalizzato in virtù della decisione presa nella riunione della Commissione mista elvetico-portoghese del <br>6 giugno 1996. |
+| Regno Unito | 20.12.1974[^31] | 21.11.1975 | *Articolo 3, lettera b<br>*Traffico triangolare propriamente detto autorizzato.<br>Traffico triangolare impropriamente detto vietato. |
+| Svezia | 12.12.1973[^32] | 22.4.1974 | *Articolo 4, paragrafi 1 e 2<br>*Traffico triangolare consentito con autorizzazioni speciali contingentate. |
 | Traffico triangolare propriamente detto = quando il veicolo transita, secondo l’itinerario normale, nel paese in cui è immatricolato. Per esempio, un veicolo svizzero che effettua un trasporto dalla Germania all’Italia passando per la Svizzera. [tab]Traffico triangolare impropriamente detto = quando il veicolo non transita nel paese in cui è immatricolato. Per esempio un veicolo svizzero che effettua un trasporto dalla Germania all’Italia passando per l’Austria. |  |  |  |
 
 Allegato 6
@@ -1257,11 +1251,11 @@ Allegato 6
 
 ## I. Esenzione dal limite di peso per il periodo che scade il 31 dicembre 2004
 
-Per viaggi che hanno origine all’estero a destinazione della zona svizzera vicina alla frontiera[^32] (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino ad un peso totale di 40 t e, per il trasporto di contenitori ISO di 40 piedi in traffico combinato, fino a 44 t. Alcuni uffici doganali applicano pesi inferiori in funzione delle caratteristiche della rete stradale.
+Per viaggi che hanno origine all’estero a destinazione della zona svizzera vicina alla frontiera[^33] (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino ad un peso totale di 40 t e, per il trasporto di contenitori ISO di 40 piedi in traffico combinato, fino a 44 t. Alcuni uffici doganali applicano pesi inferiori in funzione delle caratteristiche della rete stradale.
 
 ## II. Altre esenzioni dal limite di peso
 
-Per viaggi che hanno origine all’estero e destinati ad una località situata oltre la zona svizzera vicina alla frontiera[^33] (e viceversa) e per il transito attraverso la Svizzera può essere autorizzato un peso totale superiore al peso massimo autorizzato in Svizzera nel caso di trasporti non contemplati dall’articolo 8.
+Per viaggi che hanno origine all’estero e destinati ad una località situata oltre la zona svizzera vicina alla frontiera[^34] (e viceversa) e per il transito attraverso la Svizzera può essere autorizzato un peso totale superiore al peso massimo autorizzato in Svizzera nel caso di trasporti non contemplati dall’articolo 8.
 
 - a) per il trasporto di merci indivisibili quando, nonostante l’uso di un veicolo appropriato, le prescrizioni non possono essere rispettate;
 - b) per il trasferimento o l’uso di veicoli speciali, in particolare veicoli da lavoro che, tenuto conto dell’uso cui sono destinati, non possono rispettare le prescrizioni in materia di pesi;
@@ -1337,7 +1331,7 @@ L’autorizzazione definisce quanto segue:
 - c) il periodo di validità dell’autorizzazione;
 - d) le fermate e gli orari.
 
-<sup>4.</sup> L’autorizzazione deve essere conforme al modello fissato dal regolamento (UE) n. 361/2014[^34].
+<sup>4.</sup> L’autorizzazione deve essere conforme al modello fissato dal regolamento (UE) n. 361/2014[^35].
 
 <sup>5.</sup> L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari sul territorio delle Parti contraenti.
 
@@ -1351,7 +1345,7 @@ In tal caso, il trasportatore deve provvedere affinché i documenti seguenti si 
 
 ###### Art. 3 Presentazione delle domande di autorizzazione
 
-<sup>1.</sup> La presentazione delle domande di autorizzazione da parte degli operatori dell’Unione europea è effettuata conformemente alle disposizioni dell’articolo 7 del regolamento (CE) n. 1073/2009[^35] e la presentazione delle domande di autorizzazione da parte degli operatori svizzeri conformemente alle disposizioni del capitolo 3 dell’ordinanza del 4 novembre 2009[^36] sul trasporto di viaggiatori (OTV). Per i servizi esonerati da autorizzazione in Svizzera ma soggetti ad autorizzazione nell’Unione europea, la presentazione delle domande di autorizzazione da parte degli operatori svizzeri sarà effettuata presso le autorità competenti svizzere se il punto di partenza di questi servizi è situato in Svizzera.
+<sup>1.</sup> La presentazione delle domande di autorizzazione da parte degli operatori dell’Unione europea è effettuata conformemente alle disposizioni dell’articolo 7 del regolamento (CE) n. 1073/2009[^36] e la presentazione delle domande di autorizzazione da parte degli operatori svizzeri conformemente alle disposizioni del capitolo 3 dell’ordinanza del 4 novembre 2009[^37] sul trasporto di viaggiatori (OTV). Per i servizi esonerati da autorizzazione in Svizzera ma soggetti ad autorizzazione nell’Unione europea, la presentazione delle domande di autorizzazione da parte degli operatori svizzeri sarà effettuata presso le autorità competenti svizzere se il punto di partenza di questi servizi è situato in Svizzera.
 
 <sup>2.</sup> Le domande devono essere conformi al modello fissato dal regolamento (UE) n. 361/2014.
 
@@ -1451,7 +1445,7 @@ Nel caso di un trasporto per conto proprio, deve trovarsi a bordo del veicolo ed
 
 ###### Art. 12 Assistenza reciproca e sanzioni
 
-<sup>1.</sup> Le autorità competenti delle Parti contraenti si prestano reciproca assistenza ai fini dell’applicazione e del controllo sull’applicazione stessa delle disposizioni previste dal presente allegato. Esse procedono a scambi d’informazioni tramite i punti di contatto nazionali istituiti conformemente all’articolo 18 del regolamento (CE) n. 1071/2009[^37].
+<sup>1.</sup> Le autorità competenti delle Parti contraenti si prestano reciproca assistenza ai fini dell’applicazione e del controllo sull’applicazione stessa delle disposizioni previste dal presente allegato. Esse procedono a scambi d’informazioni tramite i punti di contatto nazionali istituiti conformemente all’articolo 18 del regolamento (CE) n. 1071/2009[^38].
 
 <sup>2.</sup>
 
@@ -1490,21 +1484,21 @@ Allegato 8
 
 | Paese: | Accordo firmato il: | Entrato in vigore il: | Condizioni: |
 |---|---|---|---|
-| Germania | 17.12.1953[^38] | 1.2.1954 | Articoli 4 e 5 – secondo il diritto nazionale– rispetto della reciprocità |
-| Austria | 22.10.1958[^39] | 4.4.1959 | Articolo 6 – secondo il diritto nazionale– rispetto della reciprocità |
-| Belgio | 25.2.1975[^40] | 24.7.1975 | Articolo 3 – secondo il diritto nazionale |
-| Danimarca | 27.8.1981[^41] | 25.3.1982 | Articoli 3 e 5 – secondo il diritto nazionale |
-| Spagna | 23.1.1963[^42] | 21.8.1963 | Articoli 2 e 3 – autorizzazione esplicita dell’altra parte contraente– di comune accordo (reciprocità) |
-| Finlandia | 16.1.1980[^43] | 28.5.1981 | Articolo 3 – secondo il diritto nazionale |
-| Francia | 20.11.1951[^44] | 1.4.1952 | Capitolo II – di comune accordo– rispetto della reciprocità |
-| Grecia | 8.8.1970[^45] | 6.9.1971 | Articolo 2 – di comune accordo (reciprocità) |
+| Germania | 17.12.1953[^39] | 1.2.1954 | Articoli 4 e 5 – secondo il diritto nazionale– rispetto della reciprocità |
+| Austria | 22.10.1958[^40] | 4.4.1959 | Articolo 6 – secondo il diritto nazionale– rispetto della reciprocità |
+| Belgio | 25.2.1975[^41] | 24.7.1975 | Articolo 3 – secondo il diritto nazionale |
+| Danimarca | 27.8.1981[^42] | 25.3.1982 | Articoli 3 e 5 – secondo il diritto nazionale |
+| Spagna | 23.1.1963[^43] | 21.8.1963 | Articoli 2 e 3 – autorizzazione esplicita dell’altra parte contraente– di comune accordo (reciprocità) |
+| Finlandia | 16.1.1980[^44] | 28.5.1981 | Articolo 3 – secondo il diritto nazionale |
+| Francia | 20.11.1951[^45] | 1.4.1952 | Capitolo II – di comune accordo– rispetto della reciprocità |
+| Grecia | 8.8.1970[^46] | 6.9.1971 | Articolo 2 – di comune accordo (reciprocità) |
 | Italia | – | – | Secondo il diritto nazionale (non esistono accordi bilaterali) |
 | Irlanda | – | – | Secondo il diritto nazionale (non esistono accordi bilaterali) |
-| Lussemburgo | 17.5.1972[^46] | 1.6.1972 | Articolo 3 – secondo il diritto nazionale |
-| Paesi Bassi | 20.5.1952[^47] | 15.6.1952 | Paragrafo 2, punto 2 – secondo il diritto nazionale |
-| Portogallo | 28.6.1973[^48] | 1.1.1974 | Protocollo dell’Accordo, punti 5 e 6 – intesa reciproca– reciprocità |
-| Regno Unito | 20.12.1974[^49] | 21.11.1975 | Secondo il diritto nazionale (l’accordo concerne esclusivamente il trasporto di merci) |
-| Svezia | 12.12.1973[^50] | 22.4.1974 | Articolo 3 – secondo il diritto nazionale |
+| Lussemburgo | 17.5.1972[^47] | 1.6.1972 | Articolo 3 – secondo il diritto nazionale |
+| Paesi Bassi | 20.5.1952[^48] | 15.6.1952 | Paragrafo 2, punto 2 – secondo il diritto nazionale |
+| Portogallo | 28.6.1973[^49] | 1.1.1974 | Protocollo dell’Accordo, punti 5 e 6 – intesa reciproca– reciprocità |
+| Regno Unito | 20.12.1974[^50] | 21.11.1975 | Secondo il diritto nazionale (l’accordo concerne esclusivamente il trasporto di merci) |
+| Svezia | 12.12.1973[^51] | 22.4.1974 | Articolo 3 – secondo il diritto nazionale |
 
 Allegato 9
 
@@ -1569,7 +1563,7 @@ Le Parti contraenti dichiarano che le disposizioni dell’articolo 38, paragrafo
 
 # Dichiarazione comune in merito a futuri negoziati supplementari
 
-La Comunità europea e la Confederazione Svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali l’aggiornamento del protocollo n. 2[^51] dell’Accordo di libero scambio del 1972 e la partecipazione svizzera a determinati programmi comunitari per la formazione, la gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
+La Comunità europea e la Confederazione Svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali l’aggiornamento del protocollo n. 2[^52] dell’Accordo di libero scambio del 1972 e la partecipazione svizzera a determinati programmi comunitari per la formazione, la gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
 
 # Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 
@@ -1582,7 +1576,7 @@ Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di
 
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 
-Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dai presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’Accordo SEE[^52].
+Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dai presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’Accordo SEE[^53].
 
 # Dichiarazione della Svizzera relativa all’utilizzazione dei contingenti (40 t)
 
@@ -1616,42 +1610,43 @@ Per facilitare le operazioni di sdoganamento ai punti di frontiera tra l’Union
 [^11]: RS 0.946.526.81
 [^12]: RS 0.172.052.68
 [^13]: RS 0.420.513.1
-[^14]: Sigla distintiva dello Stato: (A) Austria, (B) Belgio, (BG) Bulgaria, (CY) Cipro, (CZ) Repubblica Ceca, (D) Germania, (DK) Danimarca, (E) Spagna, (EST) Estonia, (GR) Grecia, (F) Francia, (FIN) Finlandia, (HR) Croazia, (I) Italia, (IRL) Irlanda, (H) Ungheria, (L) Lussemburgo, (LT) Lituania, (LV) Lettonia, (MT) Malta, (NL) Paesi Bassi, (P) Portogallo, (PL) Polonia, (RO) Romania, (S) Svezia, (SLO) Slovenia, (SK) Slovacchia, (UK) Regno Unito.
-[^15]: Nome o ragione sociale e indirizzo completo del trasportatore.
-[^16]: Firma e timbro dell’autorità o organismo competente che rilascia la licenza.
-[^17]: Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato membro, adibiti esclusivamente al trasporto merci.
-[^18]: Direttiva 2006/1/CE del Parlamento europeo e del Consiglio, del 18 gennaio 2006, relativa all’utilizzazione di veicoli noleggiati senza conducente per il trasporto di merci su strada (versione codificata) (GU L 33 del 4.2.2006, pag. 82).
-[^19]: RS 0.741.619.136
-[^20]: RS 0.741.619.163
-[^21]: RS 0.741.619.172
-[^22]: RS 0.741.619.314
-[^23]: RS 0.741.619.332
-[^24]: RS 0.741.619.345
-[^25]: RS 0.741.619.349.1
-[^26]: RS 0.741.619.372
-[^27]: RS 0.741.619.518
-[^28]: RS 0.741.619.636
-[^29]: RS 0.741.619.654
-[^30]: RS 0.741.619.367
-[^31]: RS 0.741.619.714
-[^32]: La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio doganale.
+[^14]: Questa direttiva è stata sostituita dal 12 gennaio 2023 da: Direttiva (UE) 2022/2561 del Parlamento europeo e del Consiglio del 14 dicembre 2022 sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli stradali adibiti al trasporto di merci o passeggeri, GU L 330 del 23.12.2022, pag. 46.
+[^15]: Sigla distintiva dello Stato: (A) Austria, (B) Belgio, (BG) Bulgaria, (CY) Cipro, (CZ) Repubblica Ceca, (D) Germania, (DK) Danimarca, (E) Spagna, (EST) Estonia, (GR) Grecia, (F) Francia, (FIN) Finlandia, (HR) Croazia, (I) Italia, (IRL) Irlanda, (H) Ungheria, (L) Lussemburgo, (LT) Lituania, (LV) Lettonia, (MT) Malta, (NL) Paesi Bassi, (P) Portogallo, (PL) Polonia, (RO) Romania, (S) Svezia, (SLO) Slovenia, (SK) Slovacchia, (UK) Regno Unito.
+[^16]: Nome o ragione sociale e indirizzo completo del trasportatore.
+[^17]: Firma e timbro dell’autorità o organismo competente che rilascia la licenza.
+[^18]: Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato membro, adibiti esclusivamente al trasporto merci.
+[^19]: Direttiva 2006/1/CE del Parlamento europeo e del Consiglio, del 18 gennaio 2006, relativa all’utilizzazione di veicoli noleggiati senza conducente per il trasporto di merci su strada (versione codificata) (GU L 33 del 4.2.2006, pag. 82).
+[^20]: RS 0.741.619.136
+[^21]: RS 0.741.619.163
+[^22]: RS 0.741.619.172
+[^23]: RS 0.741.619.314
+[^24]: RS 0.741.619.332
+[^25]: RS 0.741.619.345
+[^26]: RS 0.741.619.349.1
+[^27]: RS 0.741.619.372
+[^28]: RS 0.741.619.518
+[^29]: RS 0.741.619.636
+[^30]: RS 0.741.619.654
+[^31]: RS 0.741.619.367
+[^32]: RS 0.741.619.714
 [^33]: La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio doganale.
-[^34]: Regolamento (UE) n. 361/2014 della Commissione, del 9 aprile 2014, recante modalità di esecuzione del regolamento (CE) n. 1073/2009 con riguardo ai documenti per il trasporto internazionale di passeggeri mediante autobus e che abroga il regolamento (CE) n. 2121/98 della Commissione (GU L 107 del 10.4.2014, pag. 39).
-[^35]: Regolamento (CE) n. 1073/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale dei servizi di trasporto effettuati con autobus e che modifica il regolamento (CE) n. 561/2006 (GU L 300 del 14.11.2009, pag. 88), modificato da ultimo dal regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
-[^36]: RS 745.11
-[^37]: Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio (GU L 300 del 14.11.2009, pag. 51), modificata da ultimo dal regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
-[^38]: RS 0.741.619.136
-[^39]: RS 0.741.619.163
-[^40]: RS 0.741.619.172
-[^41]: RS 0.741.619.314
-[^42]: RS 0.741.619.332
-[^43]: RS 0.741.619.345
-[^44]: RS 0.741.619.349.1
-[^45]: RS 0.741.619.372
-[^46]: RS 0.741.619.518
-[^47]: RS 0.741.619.636
-[^48]: RS 0.741.619.654
-[^49]: RS 0.741.619.367
-[^50]: RS 0.741.619.714
-[^51]: RS 0.632.401.2
-[^52]: FF 1992 IV 481
+[^34]: La zona vicina alla frontiera è definita nell’all. 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Acc. del 1992, svoltasi a Bruxelles il 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a partire dall’ufficio doganale.
+[^35]: Regolamento (UE) n. 361/2014 della Commissione, del 9 aprile 2014, recante modalità di esecuzione del regolamento (CE) n. 1073/2009 con riguardo ai documenti per il trasporto internazionale di passeggeri mediante autobus e che abroga il regolamento (CE) n. 2121/98 della Commissione (GU L 107 del 10.4.2014, pag. 39).
+[^36]: Regolamento (CE) n. 1073/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale dei servizi di trasporto effettuati con autobus e che modifica il regolamento (CE) n. 561/2006 (GU L 300 del 14.11.2009, pag. 88), modificato da ultimo dal regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+[^37]: RS 745.11
+[^38]: Regolamento (CE) n. 1071/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, che stabilisce norme comuni sulle condizioni da rispettare per esercitare l’attività di trasportatore su strada e abroga la direttiva 96/26/CE del Consiglio (GU L 300 del 14.11.2009, pag. 51), modificata da ultimo dal regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
+[^39]: RS 0.741.619.136
+[^40]: RS 0.741.619.163
+[^41]: RS 0.741.619.172
+[^42]: RS 0.741.619.314
+[^43]: RS 0.741.619.332
+[^44]: RS 0.741.619.345
+[^45]: RS 0.741.619.349.1
+[^46]: RS 0.741.619.372
+[^47]: RS 0.741.619.518
+[^48]: RS 0.741.619.636
+[^49]: RS 0.741.619.654
+[^50]: RS 0.741.619.367
+[^51]: RS 0.741.619.714
+[^52]: RS 0.632.401.2
+[^53]: FF 1992 IV 481
