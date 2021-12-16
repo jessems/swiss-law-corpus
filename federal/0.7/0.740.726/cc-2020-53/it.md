@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Decisione n. 2/2019 del Comitato dei trasporti terrestri Comunità/Svizzera del 13 dicembre 2019 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera e l'Unione europea"
 lang: "it"
-version: "2021-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210630/it/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210630-it-xml-1.xml"
+version: "2021-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20211217/it/xml/fedlex-data-admin-ch-eli-cc-2020-53-20211217-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,11 @@ format: "akn"
 
 RU **2020** 287
 
-Decisione n. 2/2019<br>del Comitato dei trasporti terrestri Comunità/Svizzera <br>del 13 dicembre 2019 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera <br>e l’Unione europea
+Decisione n. 2/2019<br>del Comitato dei trasporti terrestri Comunità/Svizzera <br>relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera <br>e l’Unione europea
 
-Adottata il 13 dicembre 2019
+Adottata il 13 dicembre 2019<br>Entrata in vigore per la Svizzera il 13 dicembre 2019
 
-Entrata in vigore per la Svizzera il 13 dicembre 2019
-
-(Stato 30 giugno 2021)
+(Stato 17 dicembre 2021)
 
 Testo originale
 
@@ -129,7 +127,7 @@ La Commissione europea provvede alla pubblicazione dell’elenco degli organismi
 
 <sup>2.</sup> La Svizzera comunica all’ERA le norme nazionali di cui al paragrafo 1 ai fini della loro pubblicazione utilizzando il sistema informatico di cui all’articolo 27 del regolamento (UE) 2016/796.
 
-<sup>3.</sup> L’allegato 1 riporta le norme nazionali e i casi specifici applicabili che sono potenzialmente incompatibili con il diritto europeo. Se non se ne stabilisce la compatibilità entro il 31 dicembre 2021, tali norme nazionali e casi specifici non possono più essere applicati, salvo decisione contraria del Comitato misto.[^11]
+<sup>3.</sup> L’allegato 1 riporta le norme nazionali e i casi specifici applicabili che sono potenzialmente incompatibili con il diritto europeo. Se non se ne stabilisce la compatibilità entro il 31 dicembre 2022, tali norme nazionali e casi specifici non possono più essere applicati, salvo decisione contraria del Comitato misto.[^11]
 
 ###### Art. 7
 
@@ -147,7 +145,7 @@ La Commissione europea provvede alla pubblicazione dell’elenco degli organismi
 
 La presente decisione entra in vigore il giorno dell’adozione.
 
-Gli articoli 2, 3, 4 e 5 restano in vigore fino al 31 dicembre 2021.[^14]
+Gli articoli 2, 3, 4 e 5 restano in vigore fino al 31 dicembre 2022.[^14]
 
 Fatto a Bruxelles, il 13 dicembre 2019.
 
@@ -168,8 +166,8 @@ Allegato 1
 [^8]: Regolamento di esecuzione (UE) 2018/763 della Commissione, del 9 aprile 2018, che stabilisce le modalità pratiche per il rilascio dei certificati di sicurezza unici alle imprese ferroviarie a norma della direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 653/2007 della Commissione (GU L 129 del 25.5.2018, pag. 49).
 [^9]: Regolamento di esecuzione (UE) 2018/545 della Commissione, del 4 aprile 2018, che stabilisce modalità pratiche per la procedura di autorizzazione dei veicoli ferroviari e la procedura di autorizzazione dei tipi di veicoli ferroviari a norma della direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio (GU L 90 del 6.4.2018, pag. 66).
 [^10]: Nuovo testo giusta l’art. 2 della Dec. n. 2/2020 del Comitato dei trasporti terrestri Comunità/Svizzera dell’11 dic. 2020 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera e l’Unione europea, in vigore per la Svizzera dall’11 dic. 2020 (RU 2021 14).
-[^11]: Nuovo testo giusta l’art. 2 della Dec. n. 1/2021 del Comitato dei trasporti terrestri Comunità/Svizzera del del 30 giu. 2021, in vigore per la Svizzera dal 30 giu. 2021 (RU 2021 477).
+[^11]: Nuovo testo giusta l’art. 2 della Dec. n. 2/2021 del Comitato dei trasporti terrestri Comunità/Svizzera del 17 dic. 2021, in vigore per la Svizzera dal 17 dic. 2021 (RU 2022 93).
 [^12]: [RU 2014 225]
 [^13]: Introdotto dall’art. 1 della Dec. del Comitato dei trasporti terrestri Comunità/Svizzera del 19 giu. 2020, in vigore per la Svizzera dal 19 giu. 2020 (RU 2020 2899).
-[^14]: Nuovo testo giusta l’art. 3 della Dec. n. 2/2020 del Comitato dei trasporti terrestri Comunità/Svizzera dell’11 dic. 2020 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera e l’Unione europea, in vigore per la Svizzera dall’11 dic. 2020 (RU 2021 14).
+[^14]: Nuovo testo giusta l’art. 3 della Dec. n. 2/2021 del Comitato dei trasporti terrestri Comunità/Svizzera del 17 dic. 2021, in vigore per la Svizzera dal 17 dic. 2021 (RU 2022 93).
 [^15]: Il contenuto dell’all. è stato introdotto nella RS 0.740.72 e può essere consultato anche alla RU 2020 287.
