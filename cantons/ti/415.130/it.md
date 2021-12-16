@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "415.130"
-title: "Decreto esecutivo sulle professioni insegnate nelle scuole professionali nell’anno scolastico 2020/2021"
+title: "Decreto esecutivo sulle professioni insegnate nelle scuole professionali nell’anno scolastico 2021/2022"
 lang: "it"
-version: "2021-01-29"
-source: "https://www.lexfind.ch/tolv/195111/it"
+version: "2021-12-17"
+source: "https://www.lexfind.ch/tolv/211148/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23443"
 format: "pdf"
 ---
@@ -13,62 +13,64 @@ format: "pdf"
 
 Decreto esecutivo
 sulle professioni insegnate nelle scuole professionali nell’anno scolastico
-2020/2021
-(del 27 gennaio 2021)
+2021/2022
+(del 15 dicembre 2021)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-–
-
 visto l’art. 7 del regolamento delle scuole professionali del 1° luglio 2015;
-richiamate le offerte formative riconosciute che portano al conseguimento di un certificato
-federale di formazione pratica (CFP), di un attestato federale di capacità (AFC) con o senza
-maturità professionale o di un diploma di scuola specializzata superiore;
+richiamate le offerte formative riconosciute che portano al conseguimento di un certificato federale
+di formazione pratica (CFP), di un attestato federale di capacità (AFC) con o senza maturità
+professionale o di un diploma di scuola specializzata superiore;
 ritenuto che nelle professioni dove non vi è un’adeguata offerta di scuole professionali la
-scolarizzazione delle persone in formazione avviene fuori cantone in applicazione dell’accordo
-sulle scuole professionali di base del 22 giugno 2006,
+scolarizzazione delle persone in formazione avviene fuori cantone in applicazione dell’accordo sulle
+scuole professionali di base del 22 giugno 2006,
 decreta:
-
 Centri professionali tecnici (CPT)
 1Le professioni insegnate alle scuole professionali artigianali e industriali (SPAI) tecniche
 Art. 1
 dei CPT sono le seguenti:
 PROFESSIONE
-ADDETTA/O ALLA COSTRUZIONE
-STRADALE CFP
-ADDETTA/O ALLA LAVORAZIONE
-DEL LEGNO CFP
-ADDETTA/O ALLA LOGISTICA CFP
-ADDETTA/O ALLA TECNICA
-DELLA COSTRUZIONE CFP
-(IMPIANTI
-SANITARI)
-ADDETTA/O ALLA TECNICA
-DELLA COSTRUZIONE CFP
-(LATTONERIA)
-ADDETTA/O ALLA TECNICA
-DELLA COSTRUZIONE CFP
-(RISCALDAMENTI)
-ADDETTA/O ALLA TECNICA
-DELLA COSTRUZIONE CFP
-(VENTILAZIONE)
-ADDETTA/O D’ALBERGO CFP
-ADDETTA/O D’ECONOMIA
-DOMESTICA CFP
-ADDETTA/O DEL PNEUMATICO CFP
-ADDETTA/O DI CUCINA CFP
-ADDETTA/O DI RISTORAZIONE CFP
-ADDETTA/O OPERATORE DI
-EDIFICI E INFRASTRUTTURE CFP
-AGENTE TECNICO DI MATERIE
-SINTETICHE AFC (ESTRUSIONE)
-AGENTE TECNICO DI MATERIE
-SINTETICHE AFC (STAMPAGGIO
-PER INIEZIONE/STAMPAGGIO
-PER COMPRESSIONE)
-AIUTO GESSATRICE/TORE CFP
-AIUTO MECCANICA/O CFP
+Addetta/o alla costruzione stradale CFP
+Addetta/o alla lavorazione del legno CFP
+Addetta/o alla logistica CFP
+Addetta/o alla tecnica della costruzione CFP (impianti
+sanitari)
+Addetta/o alla tecnica della costruzione CFP
+(riscaldamenti)
+Addetta/o d’albergo CFP
+Addetta/o d’economia domestica CFP
+Addetta/o del pneumatico CFP
+Addetta/o di cucina CFP
+Addetta/o di ristorazione CFP
+Addetta/o operatore di edifici e infrastrutture CFP
+Agente tecnico di materie sintetiche AFC (estrusione)
+Agente tecnico di materie sintetiche AFC (stampaggio per
+iniezione/stampaggio per compressione)
+Aiuto gessatrice/tore CFP
+Aiuto meccanica/o CFP
+Aiuto metalcostruttrice/tore CFP
+Aiuto muratrice/tore CFP
+Aiuto pittrice/tore CFP
+Armaiola/o AFC
+Artigiana/o del cuoio e dei tessili AFC (veicoli e tecnica)
+Assistente di manutenzione per automobili CFP
+Assistente verniciatrice/tore CFP
+Autista di veicoli pesanti AFC
+Carpentiera/e AFC
+Carrozziera/e lattoniera/e AFC
+Carrozziera/e verniciatrice/tore AFC
+Copritetto AFC
+Costruttrice/tore di binari AFC
+Costruttrice/tore di impianti di ventilazione AFC
+(montaggio)
+Costruttrice/tore di impianti di ventilazione AFC
+(produzione)
+Costruttrice/tore di ponteggi AFC
+Costruttrice/tore d’impianti e apparecchi AFC
+Costruttrice/tore stradale AFC
+Cuoca/o AFC
+Cuoca/o in dietetica AFC
+Disegnatrice/tore AFC (architettura)
 
 CPT
 Bellinzona
@@ -90,98 +92,118 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 1
 
 415.130
-PROFESSIONE
-AIUTO
-METALCOSTRUTTRICE/TORE CFP
-AIUTO MURATRICE/TORE CFP
-AIUTO PIASTRELLISTA CFP
-AIUTO PITTRICE/TORE CFP
-ARMAIOLA/O AFC
-ARTIGIANA/O DEL CUOIO
-E DEI TESSILI AFC
-(VEICOLI E TECNICA)
-ASSISTENTE ALLA STAMPA E
-ALL’ALLESTIMENTO CFP
-ASSISTENTE DI MANUTENZIONE
-PER AUTOMOBILI CFP
-ASSISTENTE
-VERNICIATRICE/TORE CFP
-AUTISTA DI VEICOLI PESANTI AFC
-CARPENTIERA/E AFC
-CARROZZIERA/E LATTONIERA/E
-AFC
-CARROZZIERA/E
-VERNICIATRICE/TORE AFC
-COPRITETTA/O AFC
-COSTRUTTRICE/TORE
-DI BINARI AFC
-COSTRUTTRICE/TORE DI
-IMPIANTI DI VENTILAZIONE AFC
-(MONTAGGIO)
-COSTRUTTRICE/TORE
-DI PONTEGGI AFC
-COSTRUTTRICE/TORE D’IMPIANTI
-E APPARECCHI AFC
-COSTRUTTRICE/TORE STRADALE
-AFC
-CUOCA/O AFC
-CUOCA/O IN DIETETICA AFC
-DISEGNATRICE/TORE AFC
-(ARCHITETTURA)
-DISEGNATRICE/TORE AFC
-(INGEGNERIA CIVILE)
-DISEGNATRICE/TORE AFC
-(PIANIFICAZIONE DEL
-TERRITORIO)
-DISEGNATRICE/TOREMETALCOSTRUTTRICE/TORE AFC
-ELETTRICISTA DI MONTAGGIO AFC
-ELETTRICISTA PER RETI DI
-DISTRIBUZIONE AFC
-(ENERGIA)
-ELETTRICISTA PER RETI
-DI DISTRIBUZIONE AFC
-(TELECOMUNICAZIONI)
-ELETTRONICA/O AFC
-ELETTRONICA/O MULTIMEDIALE
-AFC
-FABBRA/O DI VEICOLI AFC
-FALEGNAME AFC
-(COSTRUZIONE/FINESTRE)
+Disegnatrice/tore AFC (ingegneria civile)
+Disegnatrice/tore AFC (pianificazione del territorio)
+Disegnatrice/tore-metalcostruttrice/tore AFC
+Elettricista di montaggio AFC
+Elettricista per reti di distribuzione AFC (catenarie)
+Elettricista per reti di distribuzione AFC (energia)
+Elettricista per reti di distribuzione AFC (telecomunicazioni)
+Elettronica/o AFC
+Elettronica/o multimediale AFC
+Falegname AFC (costruzione/finestre)
+Falegname AFC (mobili/arredamenti interni)
+Falegname CFP
+Geomatica/o AFC
+Gessatrice/tore-costruttrice/tore a secco AFC
+Impermeabilizzatrice/tore AFC
+Impiegata/o d’albergo AFC
+Impiegata/o d’economia domestica AFC
+Impiegata/o di gastronomia standardizzata AFC
+Impiegata/o di ristorazione AFC
+Impiegata/o in comunicazione alberghiera AFC
+Impiegata/o in logistica AFC (distribuzione)
+Impiegata/o in logistica AFC (magazzino)
+Impiegata/o in logistica AFC (trasporto)
+Informatica/o AFC (informatica aziendale)
+Informatica/o AFC (sviluppo di applicazioni)
+Informatica/o AFC (tecnica dei sistemi)
+Informatica/o AFC (gestione infrastrutture)
+Informatica/o degli edifici AFC (domotica)
+Installatrice/tore di impianti sanitari AFC
+Installatrice/tore di riscaldamenti AFC
+Installatrice/tore di sistemi di refrigerazione AFC
+Installatrice/tore elettricista AFC
+Laboratorista AFC (biologia)
+Laboratorista AFC (chimica)
+Lattoniera/e AFC
+Macellaia/o-salumiera/e AFC (commercializzazione)
+Macellaia/o-salumiera/e AFC (produzione)
+Macellaia/o-salumiera/e AFC (trasformazione)
+Macellaia/o-salumiera/e CFP
+Manutentrice/tore nautico AFC
+Marmista AFC
+Meccanica/o d’apparecchi a motore AFC
+Meccanica/o di biciclette AFC
+Meccanica/o di macchine agricole AFC
+Meccanica/o di macchine edili AFC
+Meccanica/o di manutenzione per automobili AFC (veicoli
+leggeri)
+Meccanica/o di manutenzione per automobili AFC (veicoli
+utilitari)
+Meccanica/o di motoleggere e biciclette AFC
+Meccanica/o di motoveicoli AFC
+Meccanica/o di produzione AFC
+Meccatronica/o d’automobili AFC (veicoli leggeri)
+Meccatronica/o d’automobili AFC (veicoli utilitari)
+Mediamatica/o AFC
+Metalcostruttrice/tore AFC (costruzioni in acciaio)
+Metalcostruttrice/tore AFC (metalcostruzione)
+Montatrice/tore di avvolgibili AFC
+Montatrice/tore in automazione AFC
+Muratrice/tore AFC
+Odontotecnica/o AFC
+Operatrice/tore della pietra AFC
+Operatrice/tore di edifici e infrastrutture AFC (servizi di
+portineria)
+Operatrice/tore di edifici
+e infrastrutture AFC (servizi generali)
+Operatrice/tore di palcoscenico AFC
+Operatrice/tore in automazione AFC
+Operatrice/tore in orologeria CFP (assemblaggio)
+Operatrice/tore informatico AFC
+Operatrice/tore per la pulizia ordinaria e manutentiva AFC
+Operatrice/tore per la pulizia ordinaria e manutentiva CFP
+Operatrice/tore postpress AFC (allest. di prodotti stampati)
+
 2
 
-CPT
-Bellinzona
-
-CPT
-Biasca
-
-CPT
-Locarno
-
-CPT
-Lugano
-Trevano
-
-CPT
-Mendrisio
-
 X
 X
 X
@@ -214,82 +236,6 @@ X
 X
 X
 X
-
-415.130
-PROFESSIONE
-FALEGNAME AFC
-(MOBILI/ARREDAMENTI INTERNI)
-FALEGNAME CFP
-GEOMATICA/O AFC
-GESSATTRICE/TORECOSTRUTTRICE/TORE
-A SECCO AFC
-IMPERMEABILIZZATRICE/TORE AFC
-IMPIEGATA/O D’ALBERGO AFC
-IMPIEGATA/O D’ECONOMIA
-DOMESTICA AFC
-IMPIEGATA/O DI GASTRONOMIA
-STANDARDIZZATA AFC
-IMPIEGATA/O DI RISTORAZIONE
-AFC
-IMPIEGATA/O IN COMUNICAZIONE
-ALBERGHIERA AFC
-IMPIEGATA/O IN LOGISTICA AFC
-(DISTRIBUZIONE)
-IMPIEGATA/O IN LOGISTICA AFC
-(MAGAZZINO)
-IMPIEGATA/O IN LOGISTICA AFC
-(TRASPORTO)
-INFORMATICA/O AFC
-(INFORMATICA AZIENDALE)
-INFORMATICA/O AFC
-(SVILUPPO DI APPLICAZIONI)
-INFORMATICA/O AFC
-(TECNICA DEI SISTEMI)
-INSTALLATRICE/TORE
-DI IMPIANTI SANITARI AFC
-INSTALLATRICE/TORE
-DI RISCALDAMENTI AFC
-INSTALLATRICE/TORE DI
-SISTEMI DI REFRIGERAZIONE AFC
-INSTALLATRICE/TORE
-ELETTRICISTA AFC
-LABORATORISTA AFC (BIOLOGIA)
-LABORATORISTA AFC (CHIMICA)
-LATTONIERA/E AFC
-MACELLAIA/O-SALUMIERA/E AFC
-(COMMERCIALIZZAZIONE)
-MACELLAIA/O-SALUMIERA/E AFC
-(PRODUZIONE)
-MACELLAIA/O-SALUMIERA/E AFC
-(TRASFORMAZIONE)
-MANUTENTRICE/TORE
-NAUTICO AFC
-MARMISTA AFC
-MECCANICA/O D’APPARECCHI
-A MOTORE AFC
-MECCANICA/O DI BICICLETTE AFC
-MECCANICA/O DI MACCHINE
-AGRICOLE AFC
-MECCANICA/O DI MACCHINE
-EDILI AFC
-MECCANICA/O DI
-
-CPT
-Bellinzona
-
-CPT
-Biasca
-
-CPT
-Locarno
-
-CPT
-Lugano
-Trevano
-
-CPT
-Mendrisio
-
 X
 X
 X
@@ -299,109 +245,9 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-3
-
-415.130
-PROFESSIONE
-MANUTENZIONE
-PER AUTOMOBILI AFC
-(VEICOLI LEGGERI)
-MECCANICA/O DI
-MANUTENZIONE
-PER AUTOMOBILI AFC
-(VEICOLI UTILITARI)
-MECCANICA/O DI MOTOLEGGERE
-E BICICLETTE AFC
-MECCANICA/O DI MOTOVEICOLI
-AFC
-MECCANICA/O DI PRODUZIONE
-AFC
-MECCATRONICA/O
-D’AUTOMOBILI AFC
-(VEICOLI LEGGERI)
-MECCATRONICA/O
-D’AUTOMOBILI AFC
-(VEICOLI UTILITARI)
-MEDIAMATICA/O AFC
-METALCOSTRUTTRICE/TORE AFC
-(COSTRUZIONI IN ACCIAIO)
-METALCOSTRUTTRICE/TORE AFC
-(METALCOSTRUZIONE)
-MONTATRICE/TORE DI
-AVVOLGIBILI AFC
-MONTATRICE/TORE IN
-AUTOMAZIONE AFC
-MURATORA/E AFC
-ODONTOTECNICA/O AFC
-OPERATRICE/TORE DELLA
-PIETRA AFC
-OPERATRICE/TORE DI EDIFICI
-E INFRASTRUTTURE AFC
-(SERVIZI DI PORTINERIA)
-OPERATRICE/TORE DI
-PALCOSCENICO AFC
-OPERATRICE/TORE IN
-AUTOMAZIONE AFC
-OPERATRICE/TORE
-IN OROLOGERIA CFP
-(ASSEMBLAGGIO)
-OPERATRICE/TORE
-IN OROLOGERIA CFP
-(REGOLAZIONE)
-OPERATRICE/TORE INFORMATICO
-AFC
-OPERATRICE/TORE PER LA
-PULIZIA ORDINARIA
-E MANUTENTIVA AFC
-OPERATRICE/TORE POSTPRESS
-AFC (ALLEST. DI PRODOTTI
-STAMPATI)
-OPERATRICE/TORE POSTPRESS
-AFC (LEGATURA INDUSTRIALE)
-ORAFA/O AFC (INCASTONATURA)
-ORAFA/O AFC (OREFICERIA)
-4
-
-CPT
-Bellinzona
-
-CPT
-Biasca
-
-CPT
-Locarno
-
-CPT
-Lugano
-Trevano
-
-CPT
-Mendrisio
-
+X
+X
+X
 X
 X
 X
@@ -429,154 +275,101 @@ X
 X
 
 415.130
-PROFESSIONE
-OROLOGIAIA/O DI PRODUZIONE
+Operatrice/tore postpress AFC (legatura industriale)
+Orafa/o AFC (incastonatura)
+Orafa/o AFC (oreficeria)
+Orologiaia/o di produzione AFC
+Ottica/o AFC
+Panettiera/e-pasticciera/e-confettiera/e AFC (panetteriapasticceria)
+Panettiera/e-pasticciera/e-confettiera/e AFC (pasticceriaconfetteria)
+Panettiera/e-pasticciera/e-confettiera/e CFP
+Parrucchiera/e AFC
+Parrucchiera/e CFP
+Pianificatrice/tore elettricista AFC
+Piastrellista AFC
+Pittrice/tore AFC
+Poligrafa/o AFC
+Polimeccanica/o AFC (profilo e)
+Polimeccanica/o AFC (profilo g)
+Posatrice/tore di pavimenti-parquet AFC (rivestimenti
+tessili ed elastici)
+Produttrice/tore di elementi prefabbricati AFC
+Progettista meccanico AFC
+Progettista nella tecnica della costruzione impianti sanitari
 AFC
-OTTICA/O AFC
-PANETTIERA/E-PASTICCIERA/ECONFETTIERA/E AFC
-(PANETTERIA-PASTICCERIA)
-PANETTIERA/E-PASTICCIERA/ECONFETTIERA/E AFC
-(PASTICCERIA-CONFETTERIA)
-PANETTIERA/E-PASTICCIERA/ECONFETTIERA/E CFP
-PARRUCCHIERA/E AFC
-PARRUCCHIERA/E CFP
-PIANIFICATRICE/TORE
-ELETTRICISTA AFC
-PIASTRELLISTA AFC
-PITTRICE/TORE AFC
-POLIGRAFA/O AFC
-POLIMECCANICA/O AFC
-(PROFILO E)
-POSATRICE/TORE
-DI PAVIMENTI-PARQUET AFC
-(RIVESTIMENTI TESSILI
-ED ELASTICI)
-PROGETTISTA MECCANICO AFC
-PROGETTISTA NELLA TECNICA
-DELLA COSTRUZIONE IMPIANTI
-SANITARI AFC
-PROGETTISTA NELLA TECNICA
-DELLA COSTRUZIONE
-RISCALDAMENTO AFC
-PROGETTISTA NELLA TECNICA
-DELLA COSTRUZIONE
-VENTILAZIONE AFC
-RICICLATRICE/TORE AFC
-SELCIATRICE/TORE AFC
-SPAZZACAMINA/O AFC
-TECNICA/O ALIMENTARISTA AFC
-(CIOCCOLATO)
-TECNICA/O ALIMENTARISTA AFC
-(PRODOTTI DA FORNO)
-TECNICA/O ALIMENTARISTA AFC
-(PRODOTTI PRONTI)
-TECNOLOGA/O DEI MEDIA AFC
-(PRINT)
-TECNOLOGA/O DI CHIMICA E
-CHIMICA FARMACEUTICA AFC
-(BIOTECNOLOGIA)
-TECNOLOGA/O DI CHIMICA E
-CHIMICA FARMACEUTICA AFC
-(TECNOLOGIA CHIMICA)
-TECNOLOGA/O DI CHIMICA E
-CHIMICA FARMACEUTICA AFC
-(TECNOLOGIA FARMACEUTICA)
-TECNOLOGA/O DI STAMPA AFC
-(STAMPA IN ROTATIVA)
-TECNOLOGA/O D’IMBALLAGGIO
-
-CPT
-Bellinzona
-
-CPT
-Biasca
-
-CPT
-Locarno
-
-CPT
-Lugano
-Trevano
-
-CPT
-Mendrisio
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-5
-
-415.130
-PROFESSIONE
+Progettista nella tecnica della costruzione riscaldamento
 AFC
-TELEMATICA/O AFC
-VETRAIA/O AFC
+Progettista nella tecnica della costruzione ventilazione
+AFC
+Riciclatrice/tore AFC
+Selciatrice/tore AFC
+Scalpellina/o AFC (industria)
+Scalpellina/o AFC (edilizia e restauro)
+Spazzacamino AFC
+Tecnica/o alimentarista AFC (cioccolato)
+Tecnica/o alimentarista AFC (prodotti da forno)
+Tecnologa/o dei media AFC (print)
+Tecnologa/o di chimica e chimica farmaceutica AFC
+(tecnologia chimica)
+Tecnologa/o di chimica e chimica farmaceutica AFC
+(tecnologia farmaceutica)
+Tecnologa/o di stampa AFC (stampa in rotativa)
+Telematica/o AFC
+Verniciatrice/tore industriale AFC
+Vetraia/o AFC
 
-CPT
-Bellinzona
-
-CPT
-Biasca
-
-CPT
-Locarno
-
-CPT
-Lugano
-Trevano
-
-CPT
-Mendrisio
 X
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
 2Le professioni insegnate alle scuole d’arti e mestieri tecniche presso i CPT sono le seguenti:
-
 PROFESSIONE
-ADDETTA/O ALLA CUCITURA CFP*
-CREATRICE/ORE
-D’ABBIGLIAMENTO AFC*
-DISEGNATRICE/ORE AFC
-(ARCHITETTURA)
-DISEGNATRICE/ORE AFC
-(INGEGNERIA CIVILE)
-ELETTRONICA/O AFC
-ELETTRONICA/O MULTIMEDIALE
-AFC
-INFORMATICA/O AFC
-(INFORMATICA AZIENDALE)
-LABORATORISTA AFC (CHIMICA)
-OPERATRICE/ORE IN
-AUTOMAZIONE AFC
-POLIMECCANICA/O AFC
-PROGETTISTA MECCANICA/O AFC
+Addetta/o alla cucitura CFP*
+Creatrice/ore d’abbigliamento AFC* (abbigliamento da
+donna)
+Disegnatrice/ore AFC (architettura)
+Disegnatrice/ore AFC (ingegneria civile)
+Elettronica/o AFC
+Elettronica/o multimediale AFC
+Informatica/o AFC (informatica aziendale)
+Laboratorista AFC (chimica)
+Operatrice/ore in automazione AFC
+Polimeccanica/o AFC
+Progettista meccanica/o AFC
+* Il regolamento degli studi definisce i circondari.
 
 CPT
 Bellinzona
@@ -609,33 +402,15 @@ X
 X
 X
 
-* Il regolamento degli studi definisce i circondari.
 3Le professioni insegnate alle scuole specializzate superiori (SSS) tecniche presso i CPT sono le
-
 seguenti:
 PROFESSIONE
-TECNICA/O DIPL. SSS IN
-ELETTROTECNICA
-TECNICA/O DIPL. SSS IN
-COSTRUZIONI MECCANICHE
-TECNICA/O DIPL. SSS IN PROCESSI
-AZIENDALI
-TECNICA/O DIPL. SSS IN
-CONDUZIONE DI LAVORI EDILI
-TECNICA/O DIPL. SSS IN
-PROGETTAZIONE LAVORI EDILI
-TECNICA/O DIPL. SSS IN TECNICA
-DEGLI EDIFICI
-TECNICA/O DIPL. SSS IN TECNICA
-DEI SISTEMI INDIRIZZO CHIMICOFARMACEUTICA
-TECNICA/O DEL TESSILE DIPL. SSS
-MODA E TECNOLOGIA
-TECNICA/O DELLA MODA
-PROGETTAZIONE
-COLLEZIONE
-TECNICA/O DEL TESSILE DIPL. SSS
-MODA E TECNOLOGIA
-6
+
+Tecnica/o dipl. SSS in elettrotecnica
+Tecnica/o dipl. SSS in costruzioni meccaniche
+Tecnica/o dipl. SSS in processi aziendali
+Tecnica/o dipl. SSS in conduzione di lavori edili
+Tecnica/o dipl. SSS in progettazione lavori edili
 
 CPT
 Bellinzona
@@ -653,44 +428,43 @@ X
 X
 X
 X
-X
-X
 
-X
-
-X
+3
 
 415.130
-TECNICA/O DELL’ABBIGLIAMENTO
-GESTIONE DEL PRODOTTO
+Tecnica/o dipl. SSS in tecnica degli edifici
+Tecnica/o dipl. SSS in tecnica dei sistemi, tecnica chimicofarmaceutica
+Tecnica/o dipl. SSS tessile, moda e tecnologia
+Tecnica/o dipl. SSS tessile, creazione tessili e tecnologia
+
+X
+X
+X
+X
+
 Centro professionale del verde (CPV)
 Art. 2
 Le professioni insegnate alla SPAI delle professioni della natura presso il CPV sono le
 seguenti:
 PROFESSIONE
-ADDETTA/O ALLE ATTIVITÀ AGRICOLE CFP
-(AGRICOLTURA)
-ADDETTA/O ALLE ATTIVITÀ AGRICOLE CFP (COLTURE
-SPECIALI)
-ADDETTA/O ALLE ATTIVITÀ AGRICOLE CFP
-(VINIFICAZIONE)
-AGRICOLTRICE/TORE AFC
-CANTINIERA/E AFC
-CUSTODE DI CAVALLI CFP
-FIORISTA AFC
-FIORISTA CFP
-GIARDINIERA/E AFC (PAESAGGISMO)
-GIARDINIERA/E AFC (VIVAISMO)
-GIARDINIERA/E CFP (PAESAGGISMO)
-GIARDINIERA/E CFP (PRODUZIONE DI PIANTE)
-ORTICOLTRICE/TORE AFC
-SELVICOLTRICE/TORE AFC
-TECNOLOGA/O DEL LATTE AFC
-VITICOLTRICE/TORE
+Addetta/o alle attività agricole CFP (agricoltura)
+Addetta/o alle attività agricole CFP (colture speciali)
+Addetta/o selvicoltrice/ore CFP
+Agricoltrice/tore AFC
+Cantiniera/e AFC
+Custode di cavalli CFP
+Fiorista AFC
+Giardiniera/e AFC (paesaggismo)
+Giardiniera/e AFC (vivaismo)
+Giardiniera/e AFC (floritcoltura)
+Giardiniera/e CFP (paesaggismo)
+Giardiniera/e CFP (produzione di piante)
+Orticoltrice/tore AFC
+Selvicoltrice/tore AFC
+Viticoltrice/tore AFC
 
 CPV
 Mezzana
-X
 X
 X
 X
@@ -711,19 +485,23 @@ Centro scolastico per le industrie artistiche (CSIA)
 1Le professioni insegnate alla SPAI artistica presso il CSIA sono le seguenti:
 Art. 3
 PROFESSIONE
-COSTRUTTRICE/TORE DI PLASTICI ARCHITETTONICI AFC
-DECORATRICE/TORE 3D AFC (CREAZIONE)
-DECORATRICE/TORE 3D AFC (REALIZZAZIONE)
-DECORATRICE/TORE 3D AFC (STYLING)
-DECORATRICE/TORE D’INTERNI AFC (IMBOTTITURA)
-DISEGNATRICE/TORE AFC (ARCHITETTURA D’INTERNI)
-GRAFICA/O AFC
-INTERACTIVE MEDIA DESIGNER AFC
-OPERATRICE/TORE PUBBLICITARIO/A AFC
-SPECIALISTA IN FOTOGRAFIA AFC
+Costruttrice/tore di plastici architettonici AFC
+Decoratrice/tore 3D AFC (Creazione)
+Decoratrice/tore 3D AFC (Realizzazione)
+Decoratrice/tore 3D AFC (Styling)
+Decoratrice/tore d’interni AFC (Imbottitura)
+Disegnatrice/tore AFC (Architettura d’interni)
+Grafica/o AFC
+Interactive media designer AFC
+Operatrice/tore pubblicitario/a AFC
+Specialista in fotografia AFC (fotografia)
+Specialista in fotografia AFC (finisher)
+Tappezziera/e-decoratrice/tore AFC
 
 CSIA
 Lugano
+X
+X
 X
 X
 X
@@ -736,15 +514,14 @@ X
 X
 
 2Le professioni insegnate alla scuola d’arte applicata del CSIA sono le seguenti:
-
 PROFESSIONE
-CREATRICE/TORE DI TESSUTI AFC
-DECORATRICE/TORE AFC (CREAZIONE)
-DISEGNATRICE/TORE AFC (ARCHITETTURA D’INTERNI)
-GRAFICA/O AFC
-INTERACTIVE MEDIA DESIGNER AFC
-PITTRICE/TORE DI SCENARI AFC
-TECNOLOGA/O TESSILE AFC (DESIGN)
+Creatrice/tore di tessuti AFC
+Decoratrice/tore AFC (creazione)
+Disegnatrice/tore AFC (architettura d’interni)
+Grafica/o AFC
+Interactive media designer AFC
+Pittrice/tore di scenari AFC
+Tecnologa/o tessile AFC (design)
 
 CSIA
 Lugano
@@ -757,23 +534,13 @@ X
 X
 
 3Le professioni insegnate alla SSS di arti applicate del CSIA sono le seguenti:
-
-7
-
-415.130
 PROFESSIONE
+Designer dipl. SSS, design visivo
+Designer dipl. SSS, design di prodotto, technical industrial
+design
 
 CSIA
 Lugano
-
-DESIGNER DIPL. SSS, DESIGN VISIVO,
-GRAFICA DIGITALE WEB DESIGN
-DESIGNER DIPL. SSS, DESIGN VISIVO,
-GRAFICA DIGITALE COMPUTER ANIMATION
-DESIGNER DIPL. SSS, DESIGN DI PRODOTTO,
-TECHNICAL INDUSTRIAL DESIGN
-
-X
 X
 X
 
@@ -782,20 +549,10 @@ Centri professionali commerciali (CPC)
 Art. 4
 seguenti:
 PROFESSIONE
-ASSISTENTE DEL COMMERCIO
-AL DETTAGLIO CFP*
-ASSISTENTE DI FARMACIA AFC
-ASSISTENTE D’UFFICIO CFP
-GESTRICE/TORE
-DELL’INFORMAZIONE
-E DELLA DOCUMENTAZIONE AFC
-IMPIEGATA/O DEL COMMERCIO
-AL DETTAGLIO AFC*
-IMPIEGATA/O DI COMMERCIO AFC*
-LIBRAIA/OA AFC
-OPERATRICE/ORE PER LA
-COMUNICAZIONE CON LA
-CLIENTELA AFC
+Assistente del commercio al dettaglio CFP*
+Assistente di farmacia AFC
+
+4
 
 CPC
 Bellinzona
@@ -811,78 +568,83 @@ X
 X
 
 X
+X
 
 CPC
 Lugano
 
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
+415.130
+Assistente d’ufficio CFP
+Gestrice/tore dell’informazione e della documentazione
+AFC
+Impiegata/o del commercio al dettaglio AFC*
+Impiegata/o di commercio AFC*
+Libraia/o AFC
+Operatrice/ore per la comunicazione con la clientela AFC
 * Il regolamento degli studi definisce i circondari.
-2Le professioni insegnate alle scuole medie di commercio presso i CPC e alla Scuola professionale
-per sportivi d’élite sono le seguenti:
 
+X
+X
+X
+X
+X
+
+X
+X
+
+X
+X
+
+X
+X
+
+2Le professioni insegnate alle scuole medie di commercio presso i CPC e alla Scuola professionale
+
+per sportivi d’élite sono le seguenti:
 PROFESSIONE
-IMPIEGATA/O DI COMMERCIO AFC*
+Impiegata/o di commercio AFC*
+* Il regolamento degli studi definisce i circondari.
 
 CPC
 Chiasso
-X
 
 CPC
 Locarno
-X
 
 CPC
 Lugano
-X
 
 SPSE
 Tenero
+
 X
 
-* Il regolamento degli studi definisce i circondari.
+X
+
+X
+
+X
+
 Centri professionali sociosanitari (CPS)
 1Le professioni insegnate alle scuole medico tecniche presso i CPS sono le seguenti:
 Art. 5
 PROFESSIONE
 
-ASSISTENTE DENTALE AFC
-ASSISTENTE DI STUDIO MEDICO
-AFC
-ASSISTENTE DI STUDIO
-VETERINARIO AFC
-ESTETISTA AFC
-GUARDIANA/O DI ANIMALI AFC
-OPERATRICE/ORE PER LA
-PROMOZIONE DELL’ATTIVITÀ
-FISICA E DELLE SALUTE AFC
-TECNOLOGA/O PER DISPOSITIVI
-MEDICI AFC
-8
+Assistente dentale AFC
+Assistente di studio medico AFC
+Assistente di studio veterinario AFC
+Estetista AFC
+Guardiana/o di animali AFC
+Operatrice/ore per la promozione dell’attività fisica e delle
+salute AFC
+Tecnologa/o per dispositivi medici AFC
 
 CPS
 medicotecnico
 Locarno
 
 CPS
-medicotecnico
+medico-tecnico
 Lugano
 X
 
@@ -891,30 +653,25 @@ X
 X
 X
 X
-X
-
-415.130
+x
 
 2Le professioni insegnate alla Scuola specializzata per le professioni sanitarie e sociali e alla Scuola
 per operatori sociosanitari presso i CPS sono le seguenti:
-
 PROFESSIONE
-ADDETTA/O ALLE CURE
-SOCIOSANITARIE CFP
-OPERATRICE/ORE
-SOCIOASSISTENZIALE
-INDIRIZZO INFANZIA AFC
-OPERATRICE/ORE
-SOCIOASSISTENZIALE
-INDIRIZZO HANDICAP AFC
-OPERATRICE/ORE
-SOCIOSANITARIA/O AFC
+Addetta/o alle cure sociosanitarie CFP
+Operatrice/ore socioassistenziale
+indirizzo infanzia AFC
+Operatrice/ore socioassistenziale
+indirizzo handicap AFC
+Operatrice/ore sociosanitaria/o AFC
 
 CPS
-CPS
-Giubiasco Mendrisio
+Giubiasco
 Canobbio
 X
+
+CPS
+Mendrisio
 
 X
 
@@ -931,35 +688,27 @@ X
 X
 
 3Le professioni insegnate alle SSS presso i CPS sono le seguenti:
-
 PROFESSIONE
 
-EDUCATRICE/ORE DELL’INFANZIA
-DIPL. SSS
-INFERMIERA/E DIPL. SSS
-PODOLOGA /ODIPL. SSS
-SOCCORRITRICE/ORE DIPL. SSS
-SPECIALISTA IN ATTIVAZIONE
-DIPL. SSS
-TECNICA/O IN ANALISI
-BIOMEDICHE DIPL. SSS
-TECNICA/O DI RADIOLOGIA
-MEDICA DIPL. SSS
-TECNICA/O DI SALA OPERATORIA
-DIPL. SSS
-TECNICA/O IN CURE ANESTESIA
-DIPLOMATA SPD SSS
-ESPERTA/O IN CURE INTENSE
-DIPLOMATA SPD SSS SPD SSS
-ESPERTA/O IN CURE URGENTI
-DIPLOMATO SPD SSS
+Educatrice/ore dell’infanzia dipl. SSS
+Infermiera/e dipl. SSS
+Podologa/o dipl. SSS
+Soccorritrice/ore dipl. SSS
+Specialista in attivazione dipl. SSS
+Tecnica/o in analisi biomediche dipl. SSS
+Tecnica/o di radiologia medica dipl. SSS
+Tecnica/o di sala operatoria dipl. SSS
+Tecnica/o in cure anestesia diplomata SPD SSS
+Esperta/o in cure intense diplomata SPD SSS SPD SSS
+Esperta/o in cure urgenti diplomato SPD SSS
 
 CPS
+infermieristico
+BellinzonaLugano
+
 CPS
-infermieristi medico co
-tecnico
-Bellinzona- Locarno
-Lugano
+medicotecnico
+Locarno
 
 CPS
 medicotecnico
@@ -967,8 +716,8 @@ Lugano
 
 CPS
 Mendrisio
-
 X
+
 X
 X
 X
@@ -984,10 +733,8 @@ Scuola specializzata superiore alberghiera e del turismo (SSSAT)
 Art. 6
 Le professioni insegnate alla SSSAT sono le seguenti:
 PROFESSIONE
-ALBERGATRICE/ORE /
-RISTORATRICE/ORE DIPL. SSS
-SPECIALISTA TURISTICA/O DIPL.
-SSS
+Albergatrice/ore / ristoratrice/ore dipl. SSS
+Specialista turistica/o dipl. SSS
 
 SSAT
 Bellinzona
@@ -1001,16 +748,13 @@ PROFESSIONE
 
 SSSE
 Bellinzona
-9
+
+5
 
 415.130
-INFORMATICA/O DI GESTIONE
-DIPL. SSS
-ECONOMISTA AZIENDALE DIPL.
-SSS
-SPECIALISTA IN SOLUZIONI
-MOBILE AZIENDALI
-DIPL. SPD SSS
+Informatica/o di gestione dipl. SSS
+Economista aziendale dipl. SSS
+Specialista in soluzioni mobile aziendali dipl. SPD SSS
 
 X
 X
@@ -1024,11 +768,7 @@ di riferimento.
 Entrata in vigore
 Art. 9
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi, entra in
-vigore immediatamente1 ed è valido per l’anno scolastico 2020/21.
-Pubblicato nel BU 2021, 53.
+vigore immediatamente ed è valido per l’anno scolastico 2021/22.
+Pubblicato nel BU 2021, 388.
 
-1
-
-Entrata in vigore: 29 gennaio 2021 - BU 2021, 53.
-
-10
+6
