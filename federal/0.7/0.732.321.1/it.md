@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convenzione del 26 settembre 1986 sulla tempestiva notifica di un incidente nucleare"
 lang: "it"
-version: "2020-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20200526/it/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20200526-it-xml-1.xml"
+version: "2021-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20211217/it/xml/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20211217-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sulla tempestiva notifica di un incidente nucleare
 
-Conclusa a Vienna il 26 settembre 1986
+Conclusa a Vienna il 26 settembre 1986<br>Approvata dall’Assemblea federale il 3 marzo 1988[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988<br>Entrata in vigore per la Svizzera il 1° luglio 1988
 
-Approvata dall’Assemblea federale il 3 marzo 1988[^1]
-
-Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
-
-Entrata in vigore per la Svizzera il 1° luglio 1988
-
-(Stato 26 maggio 2020)
+(Stato 17 dicembre 2021)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -189,7 +183,7 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 26 maggio 2020
+Campo d’applicazione il 17 dicembre 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -214,14 +208,16 @@ Campo d’applicazione il 26 maggio 2020
 | Burkina Faso | 7 agosto | 2014 A | 6 settembre | 2014 |
 | Cambogia | 5 aprile | 2012 A | 5 maggio | 2012 |
 | Camerun | 17 gennaio | 2006 | 16 febbraio | 2006 |
-| Canada<sup>*</sup> | 18 gennaio | 1990 | 18 febbraio | 1990 |
+| Canada | 18 gennaio | 1990 | 18 febbraio | 1990 |
 | Ceca, Repubblica | 24 marzo | 1993 S | 1° gennaio | 1993 |
 | Cile | 15 novembre | 2005 | 15 dicembre | 2005 |
 | Cina<sup>*</sup> | 10 settembre | 1987 | 11 ottobre | 1987 |
 | Cipro | 4 gennaio | 1989 A | 4 febbraio | 1989 |
 | Colombia | 28 marzo | 2003 A | 28 aprile | 2003 |
 | Comunità Europea dell’Energia Atomica (CEEA/EURATOM)<sup>*</sup> | 14 novembre | 2006 A | 14 dicembre | 2006 |
+| Congo (Brazzaville) | 3 settembre | 2021 A | 3 ottobre | 2021 |
 | Corea (Sud) | 8 giugno | 1990 A | 9 luglio | 1990 |
+| Costa d’Avorio | 21 settembre | 2020 | 21 ottobre | 2020 |
 | Costa Rica | 16 settembre | 1991 | 17 ottobre | 1991 |
 | Croazia | 29 settembre | 1992 S | 8 ottobre | 1991 |
 | Cuba<sup>*</sup> | 8 gennaio | 1991 | 8 febbraio | 1991 |
@@ -276,7 +272,9 @@ Campo d’applicazione il 26 maggio 2020
 | Montenegro | 21 marzo | 2007 S | 3 giugno | 2006 |
 | Mozambico | 30 ottobre | 2009 A | 29 novembre | 2009 |
 | Myanmar<sup>*</sup> | 18 dicembre | 1997 A | 18 gennaio | 1998 |
+| Namibia<sup>*</sup> | 27 luglio | 2020 A | 26 agosto | 2020 |
 | Nicaragua<sup>*</sup> | 11 novembre | 1993 A | 12 dicembre | 1993 |
+| Niger | 19 novembre | 2021 | 19 dicembre | 2021 |
 | Nigeria | 10 agosto | 1990 | 10 settembre | 1990 |
 | Norvegia | 26 settembre | 1986 F | 27 ottobre | 1986 |
 | Nuova Zelanda | 11 marzo | 1987 A | 11 aprile | 1987 |
@@ -298,6 +296,7 @@ Campo d’applicazione il 26 maggio 2020
 | Qatar | 4 novembre | 2005 A | 4 dicembre | 2005 |
 | Regno Unito<sup>*</sup> | 9 febbraio | 1990 | 12 marzo | 1990 |
 | Romania<sup>*</sup> | 12 giugno | 1990 A | 13 luglio | 1990 |
+| Ruanda | 23 settembre | 2021 A | 23 ottobre | 2021 |
 | Russia<sup>*</sup> | 23 dicembre | 1986 | 24 gennaio | 1987 |
 | Saint Vincent e Grenadine | 18 settembre | 2001 A | 19 ottobre | 2001 |
 | Senegal | 24 dicembre | 2008 | 23 gennaio | 2009 |
@@ -322,9 +321,8 @@ Campo d’applicazione il 26 maggio 2020
 | Uruguay | 21 dicembre | 1989 A | 21 gennaio | 1990 |
 | Venezuela<sup>*</sup> | 22 settembre | 2014 A | 22 ottobre | 2014 |
 | Vietnam<sup>*</sup> | 29 settembre | 1987 A | 30 ottobre | 1987 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-
-- [tab]
+| Zimbabwe | 20 settembre | 2021 | 20 ottobre | 2021 |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Resources > Treaties, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1988 1359
 [^2]: RS 0.732.011
