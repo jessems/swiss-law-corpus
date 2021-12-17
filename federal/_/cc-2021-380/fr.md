@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre la pandémie de COVID-19 dans le domaine du transport international de voyageurs (Ordonnance COVID-19 transport international de voyageurs)"
 lang: "fr"
-version: "2021-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211204/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211204-fr-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20211218/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20211218-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre la pandémie<br>de COV
 
 (Ordonnance COVID-19 transport international de voyageurs)**[^1]**
 
-du 23 juin 2021 (Etat le 4 décembre 2021)
+du 23 juin 2021 (Etat le 18 décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -144,37 +144,38 @@ Elles peuvent transporter les passagers suivants en l’absence d’un résultat
 Les personnes qui ne peuvent pas présenter de résultat de test négatif au sens de l’al. 1 lorsqu’elles entrent en Suisse doivent se faire tester immédiatement après leur arrivée:[^26]
 
 - a. par une analyse de biologie moléculaire pour le SARS-CoV-2, ou
-- b.[^27] par un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020[^28], à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire.
+- b.[^27] par un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020<sup>[^28]</sup>, à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire, ou
+- c.[^29] par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats<sup>[^30]</sup>.
 
-<sup>2bis</sup> Les personnes visées aux al. 1 et 2 doivent également se soumettre à un test entre le 4<sup>e</sup> et le 7<sup>e</sup> jour qui suit leur arrivée. L’annexe 2*a* détermine les exigences applicables aux tests et aux résultats de test.[^29]
+<sup>2bis</sup> Les personnes visées aux al. 1 et 2 doivent également se soumettre à un test entre le 4<sup>e</sup> et le 7<sup>e</sup> jour qui suit leur arrivée. L’annexe 2*a* détermine les exigences applicables aux tests et aux résultats de test.[^31]
 
-<sup>3</sup> Les personnes testées négatives lors du dépistage effectué entre le 4<sup>e</sup> et le 7<sup>e</sup> jour qui suit leur arrivée doivent présenter au canton le certificat de test COVID-19 prévu par l’ordonnance COVID-19 du 4 juin 2021 certificats[^30]. Les personnes testées positives doivent déclarer le résultat du test au canton.[^31]
+<sup>3</sup> Les personnes testées négatives lors du dépistage effectué entre le 4<sup>e</sup> et le 7<sup>e</sup> jour qui suit leur arrivée doivent présenter au canton le certificat de test COVID-19 prévu par l’ordonnance COVID-19 du 4 juin 2021 certificats[^32]. Les personnes testées positives doivent déclarer le résultat du test au canton.[^33]
 
-<sup>4</sup> Lors de l’entrée depuis un État ou une zone au sens de l’annexe 1, ch. 1, l’al. 1 s’applique également aux personnes dès 6 ans.[^32]
+<sup>4</sup> Lors de l’entrée depuis un État ou une zone au sens de l’annexe 1, ch. 1, l’al. 1 s’applique également aux personnes dès 6 ans.[^34]
 
-###### Art. 9[^33] Obligation de quarantaine
+###### Art. 9[^35] Obligation de quarantaine
 
-<sup>1</sup> Les personnes qui ont séjourné dans un État ou une zone au sens de l’annexe 1 au cours des 10 jours précédant leur arrivée doivent se rendre sans délai et directement après être entrées en Suisse dans leur logement ou dans un autre hébergement adapté et y rester en permanence pendant 10 jours après leur entrée en Suisse (quarantaine-voyage).[^34]
+<sup>1</sup> Les personnes qui ont séjourné dans un État ou une zone au sens de l’annexe 1 au cours des 10 jours précédant leur arrivée doivent se rendre sans délai et directement après être entrées en Suisse dans leur logement ou dans un autre hébergement adapté et y rester en permanence pendant 10 jours après leur entrée en Suisse (quarantaine-voyage).[^36]
 
 <sup>2</sup> Si la personne est entrée en Suisse en passant par un État ou une zone sans variant préoccupant du virus, l’autorité cantonale compétente peut réduire la durée de la quarantaine-voyage de la durée du séjour dans cet État ou cette zone.
 
-<sup>3</sup> Les personnes en quarantaine-voyage qui arrivent d’un État ou d’une zone qui ne figure pas dans l’annexe 1, ch. 1, peuvent y mettre fin de manière anticipée si elles font faire une analyse de biologie moléculaire pour le SARS-CoV-2 ou un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020[^35] et que le résultat de test est négatif. Le test peut être effectué au plus tôt le 7<sup>e</sup> jour de la quarantaine. L’autorité cantonale compétente peut, dans des cas justifiés, suspendre la levée anticipée de la quarantaine-voyage.[^36]
+<sup>3</sup> Les personnes en quarantaine-voyage qui arrivent d’un État ou d’une zone qui ne figure pas dans l’annexe 1, ch. 1, peuvent y mettre fin de manière anticipée si elles font faire une analyse de biologie moléculaire pour le SARS-CoV-2, un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020<sup>[^37]</sup> ou par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^38] et que le résultat de test est négatif. Le test peut être effectué au plus tôt le 7<sup>e</sup> jour de la quarantaine. L’autorité cantonale compétente peut, dans des cas justifiés, suspendre la levée anticipée de la quarantaine-voyage.[^39]
 
-<sup>3bis</sup> Les personnes visées à l’al. 3 peuvent interrompre la quarantaine pour se soumettre à un test. Elles doivent alors porter un masque facial et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.[^37]
+<sup>3bis</sup> Les personnes visées à l’al. 3 peuvent interrompre la quarantaine pour se soumettre à un test. Elles doivent alors porter un masque facial et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.[^40]
 
 <sup>4</sup> Les personnes qui mettent fin à la quarantaine-voyage de manière anticipée doivent, jusqu’au moment où celle-ci aurait dû normalement se terminer, porter un masque facial à l’extérieur de leur logement ou de leur lieu d’hébergement et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.
 
-###### Art. 9a[^38] Exemption de l’obligation de test et de l’obligation de quarantaine
+###### Art. 9a[^41] Exemption de l’obligation de test et de l’obligation de quarantaine
 
 <sup>1</sup>
 
 Sont exemptées de l’obligation de test prévue à l’art. 8 et de l’obligation de quarantaine prévue à l’art. 9 les personnes:
 
-- a.[^39] …
+- a.[^42] …
 - b. qui, dans le cadre de leur activité professionnelle, transportent des voyageurs ou des biens en traversant la frontière;
-- c.[^40] ...
+- c.[^43] ...
 - d. qui traversent la Suisse sans faire de halte;
-- e. et f.[^41] ...
+- e. et f.[^44] ...
 - g. dont l’entrée en Suisse ne peut être différée pour des raisons médicales importantes;
 - h. qui entrent en tant que frontaliers.
 
@@ -182,11 +183,11 @@ Sont exemptées de l’obligation de test prévue à l’art. 8 et de l’obliga
 
 Sont en outre exemptées de l’obligation de test visée à l’art. 8:
 
-- a.[^42] les personnes de moins de 16 ans; sauf si elles arrivent d’un État ou d’une zone au sens de l’annexe 1, ch. 1;
+- a.[^45] les personnes de moins de 16 ans; sauf si elles arrivent d’un État ou d’une zone au sens de l’annexe 1, ch. 1;
 - b. les personnes munies d’une attestation médicale prouvant que, pour des raisons médicales, elles ne peuvent pas se soumettre à un test SARS-CoV-2;
-- c.[^43] les personnes en provenance de zones mentionnées à l’annexe 1*a*, pour autant que l’État ou la zone en question ne figure pas à l’annexe 1, ch. 1;
-- d.[^44] les personnes dont l’activité en Suisse est absolument nécessaire au maintien du fonctionnement des bénéficiaires institutionnels au sens de l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^45] et qui peuvent le prouver par une attestation du Département fédéral des affaires étrangères (DFAE);
-- e.[^46] les personnes dont l’activité en Suisse est absolument nécessaire au maintien des relations diplomatiques et consulaires de la Suisse et qui peuvent le prouver par une attestation du DFAE.
+- c.[^46] les personnes en provenance de zones mentionnées à l’annexe 1*a*, pour autant que l’État ou la zone en question ne figure pas à l’annexe 1, ch. 1;
+- d.[^47] les personnes dont l’activité en Suisse est absolument nécessaire au maintien du fonctionnement des bénéficiaires institutionnels au sens de l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^48] et qui peuvent le prouver par une attestation du Département fédéral des affaires étrangères (DFAE);
+- e.[^49] les personnes dont l’activité en Suisse est absolument nécessaire au maintien des relations diplomatiques et consulaires de la Suisse et qui peuvent le prouver par une attestation du DFAE.
 
 <sup>2bis</sup>
 
@@ -202,43 +203,43 @@ Sont exemptées de l’obligation de quarantaine prévue à l’art. 9 les perso
 - c. qui reviennent en Suisse après avoir participé à une manifestation dans un État ou une zone au sens de l’annexe 1, ch. 1, si elles peuvent fournir la preuve que la participation et le séjour se sont déroulés dans le respect d’un plan de protection spécifique; la participation à titre professionnel à une compétition sportive, à une manifestation culturelle ou à un congrès spécialisé est considérée comme une participation à une manifestation;
 - d. qui arrivent en Suisse d’un État ou d’une zone au sens de l’annexe 1 pour participer à une manifestation en Suisse; la participation à titre professionnel à une compétition sportive, à une manifestation culturelle ou à un congrès spécialisé est considérée comme une participation à une manifestation;
 - e. qui arrivent d’États ou de zones qui ne figurent pas dans l’annexe 1, ch. 1, et peuvent fournir la preuve qu’elles sont vaccinées contre le SARS-CoV-2; l’annexe 2 détermine les personnes considérées comme vaccinées, la durée pour laquelle la vaccination est valable et les types de preuves autorisés;
-- f. qui arrivent d’États ou de zones qui ne figurent pas dans l’annexe 1, ch. 1, et qui peuvent fournir la preuve qu’elles ont contracté le SARS-CoV-2 et qu’elles sont considérées comme guéries; l’annexe 2 détermine la durée de la dérogation et les types de preuve autorisés.[^47]
+- f. qui arrivent d’États ou de zones qui ne figurent pas dans l’annexe 1, ch. 1, et qui peuvent fournir la preuve qu’elles ont contracté le SARS-CoV-2 et qu’elles sont considérées comme guéries; l’annexe 2 détermine la durée de la dérogation et les types de preuve autorisés.[^50]
 
-<sup>3</sup> Les exemptions visées aux al. 1 à 2<sup>bis</sup> ne s’appliquent pas aux personnes qui présentent des symptômes du COVID‑19 à moins que celles-ci puissent prouver, attestation médicale à l’appui, que les symptômes peuvent être attribués à une autre cause.[^48]
+<sup>3</sup> Les exemptions visées aux al. 1 à 2<sup>bis</sup> ne s’appliquent pas aux personnes qui présentent des symptômes du COVID‑19 à moins que celles-ci puissent prouver, attestation médicale à l’appui, que les symptômes peuvent être attribués à une autre cause.[^51]
 
 <sup>4</sup> Dans des cas fondés, l’autorité cantonale compétente peut autoriser d’autres dérogations à l’obligation de test et de quarantaine ou accorder des allégements.
 
-###### Art. 10[^49] Obligations de déclaration
+###### Art. 10[^52] Obligations de déclaration
 
 <sup>1</sup>
 
-Toute personne assujettie à l’obligation de test visée à l’art. 8, al. 3, doit présenter le certificat de test COVID-19 prévu par l’ordonnance COVID-19 du 4 juin 2021 certificats[^50] ou le résultat de test positif à l’autorité cantonale compétente dans un délai de 2 jours et:[^51]
+Toute personne assujettie à l’obligation de test visée à l’art. 8, al. 3, doit présenter le certificat de test COVID-19 prévu par l’ordonnance COVID-19 du 4 juin 2021 certificats[^53] ou le résultat de test positif à l’autorité cantonale compétente dans un délai de 2 jours et:[^54]
 
 - a. lui communiquer le numéro du formulaire d’entrée en Suisse visé à l’art. 4, al. 1, let. a, ou
 - b. lui présenter une copie de la carte de contact visée à l’art. 4, al. 1, let. b.
 
 <sup>2</sup> Toute personne obligée de se mettre en quarantaine-voyage en vertu de l’art. 9 doit déclarer son entrée en Suisse à l’autorité cantonale compétente dans un délai de 2 jours et suivre ses instructions.
 
-# Section 6 Contrôles et signalements[^52]
+# Section 6 Contrôles et signalements[^55]
 
-###### Art. 11 Autorités chargées des contrôles à la frontière[^53]
+###### Art. 11 Autorités chargées des contrôles à la frontière[^56]
 
 <sup>1</sup>
 
-Les autorités chargées de contrôles à la frontière peuvent effectuer des contrôles basés sur les risques sur les personnes entrant dans le pays. Dans ce cas, elles vérifient:[^54]
+Les autorités chargées de contrôles à la frontière peuvent effectuer des contrôles basés sur les risques sur les personnes entrant dans le pays. Dans ce cas, elles vérifient:[^57]
 
-- a.[^55] l’existence d’un test négatif conformément à l’art. 8, al. 1;
+- a.[^58] l’existence d’un test négatif conformément à l’art. 8, al. 1;
 - b. l’enregistrement des coordonnées conformément à l’art. 4, al. 1.
 
 <sup>2</sup> Si la personne contrôlée n’est pas en mesure de fournir un résultat de test négatif ou de prouver qu’elle a enregistré ses coordonnées, l’autorité chargée des contrôles à la frontière la signale à l’autorité cantonale compétente. Le signalement comprend des informations concernant la personne entrée dans le pays, l’heure et le lieu du contrôle, le lieu de séjour prévu en Suisse et le résultat du contrôle.
 
 <sup>3</sup> Les autorités chargées des contrôles à la frontière peuvent percevoir des amendes d’ordre.
 
-###### Art. 11a[^56] Cantons
+###### Art. 11a[^59] Cantons
 
 Les cantons peuvent vérifier l’existence d’un résultat de test conformément à l’art. 8, al. 3.
 
-###### Art. 11b[^57] Obligation de contrôle des particuliers
+###### Art. 11b[^60] Obligation de contrôle des particuliers
 
 <sup>1</sup> Toute personne qui accueille à titre professionnel des individus qui séjournent en Suisse pour des raisons touristiques ou professionnelles doit vérifier l’existence d’un résultat de test négatif au sens de l’art. 8, al. 1, 2<sup>bis</sup> et 4.
 
@@ -252,13 +253,13 @@ Les cantons peuvent vérifier l’existence d’un résultat de test conforméme
 
 <sup>2</sup> Il actualise l’annexe 2 selon les connaissances scientifiques actuelles et après avoir consulté la Commission fédérale pour les vaccinations.
 
-<sup>3</sup> Il actualise l’annexe 2*a* selon les connaissances scientifiques actuelles.[^58]
+<sup>3</sup> Il actualise l’annexe 2*a* selon les connaissances scientifiques actuelles.[^61]
 
 # Section 8 Dispositions finales
 
 ###### Art. 13 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance COVID‑19 du 27 janvier 2021 mesures dans le domaine du transport international de voyageurs[^59] est abrogée.
+<sup>1</sup> L’ordonnance COVID‑19 du 27 janvier 2021 mesures dans le domaine du transport international de voyageurs[^62] est abrogée.
 
 <sup>2</sup> La modification d’un autre acte est réglée dans l’annexe 3.
 
@@ -270,7 +271,7 @@ Annexe 1
 
 (art. 2, al. 2 et 3, 3, al. 1, let. a, 7, al. 4, let. c, et 5, 8, al. 4, 9, al. 1 et 3, <br>9*a,* al. 2, let. a et c, et 2<sup>bis</sup>, let. b à f, et 12, al. 1)
 
-# Liste des États et zones avec un variant préoccupant du virus[^60]
+# Liste des États et zones avec un variant préoccupant du virus[^63]
 
 ## 1. états ou zones avec un variant préoccupant du virus résistant aux anticorps ou dont on ne sait pas encore s’il résiste aux anticorps (art. 2, al. 1 et 2)
 
@@ -328,7 +329,7 @@ Annexe 2
   - c. autorisé selon la liste des situations d’urgences de l’OMS et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée, ou
   - d. dont il peut être prouvé qu’il a la même composition qu’un vaccin autorisé au sens des let. a, b ou c, mais qui est mis en circulation par un preneur de licence sous un autre nom et qui a été complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée.
 - 1.2 La durée de validité d’une vaccination est de 365 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 365 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
-- 1.3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^61] ou d’un certificat étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats.
+- 1.3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^64] ou d’un certificat étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats.
 - 1.4
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 1.3. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir les informations suivantes:
   - a. la date du vaccin;
@@ -339,7 +340,7 @@ Annexe 2
 - 2.1
   Une guérison est valable pendant la durée suivante:
   - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2: du 11<sup>e</sup> au 365<sup>e</sup> jour à compter de la confirmation de l’infection;
-  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^62]: pendant la durée de validité du certificat correspondant.
+  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^65]: pendant la durée de validité du certificat correspondant.
 - 2.2 La guérison peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 2, de l’ordonnance COVID-19 du 4 juin 2021 certificats ou d’un certificat étranger reconnu au sens de 7 de l’ordonnance COVID-19 certificats.
 - 2.3
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 2.2. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir une des informations suivantes:
@@ -355,7 +356,7 @@ Annexe 2a
 - 1.
   Le résultat de test doit être basé sur une analyse répondant à l’état de la science et de la technique. Le prélèvement ne doit pas avoir été réalisé depuis:
   - a. plus de 72 heures dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2;
-  - b. plus de 24 heures dans le cas d’un test rapide SARS-CoV-2 avec application par un professionnel.
+  - b. plus de 24 heures dans le cas d’un test rapide SARS-CoV-2 avec application par un professionnel ou d’une analyse immunologique en laboratoire des antigènes du SARS-CoV-2.
 - 2.
   Le document contenant le résultat du test doit contenir les informations suivantes:
   - a. le nom, le prénom et la date de naissance de la personne testée;
@@ -369,7 +370,7 @@ Annexe 3
 
 # Modification d’un autre acte
 
-...[^63]
+...[^66]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
 [^2]: RS 818.101
@@ -397,40 +398,43 @@ Annexe 3
 [^24]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^27]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
 [^28]: RS 818.101.24
-[^29]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^29]: Introduite par l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
 [^30]: RS 818.102.2
-[^31]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^32]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^35]: RS 818.101.24
+[^31]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^32]: RS 818.102.2
+[^33]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^34]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^37]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^38]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^39]: Abrogée par le ch. I de l’O du 1er oct. 2021, avec effet au 4 oct. 2021 (RO 2021 591).
-[^40]: Abrogée par le ch. I de l’O du 3 déc. 2021, avec effet au 4 déc. 2021 (RO 2021 814).
-[^41]: Abrogées par le ch. I de l’O du 3 déc. 2021, avec effet au 4 déc. 2021 (RO 2021 814).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^44]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^45]: RS 192.12
-[^46]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^47]: Introduit par le ch. I de l’O du 1er oct. 2021 (RO 2021 591). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^50]: RS 818.102.2
-[^51]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^37]: RS 818.101.24
+[^38]: RS 818.102.2
+[^39]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^40]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^41]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^42]: Abrogée par le ch. I de l’O du 1er oct. 2021, avec effet au 4 oct. 2021 (RO 2021 591).
+[^43]: Abrogée par le ch. I de l’O du 3 déc. 2021, avec effet au 4 déc. 2021 (RO 2021 814).
+[^44]: Abrogées par le ch. I de l’O du 3 déc. 2021, avec effet au 4 déc. 2021 (RO 2021 814).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^47]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^48]: RS 192.12
+[^49]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^50]: Introduit par le ch. I de l’O du 1er oct. 2021 (RO 2021 591). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^53]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^53]: RS 818.102.2
+[^54]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
 [^55]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
 [^56]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^57]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^58]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^59]: [RO 2021 61, 94, 276, 298, 352]
-[^60]: Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont concernés, même s’ils n’y sont pas nommés séparément.
-[^61]: RS 818.102.2
-[^62]: RS 818.102.2
-[^63]: La mod. peut être consultée au RO 2021 380.
+[^57]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^59]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^60]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^61]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^62]: [RO 2021 61, 94, 276, 298, 352]
+[^63]: Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont concernés, même s’ils n’y sont pas nommés séparément.
+[^64]: RS 818.102.2
+[^65]: RS 818.102.2
+[^66]: La mod. peut être consultée au RO 2021 380.
