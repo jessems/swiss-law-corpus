@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Federal Act of 25 September 2020 on the Statutory Principles for Federal Council Ordinances on Combating the COVID-19 Epidemic (COVID-19 Act)"
 lang: "en"
-version: "2021-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211019/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211019-en-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211218/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211218-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act<br>on the Statutory Principles <br>for Federal Council Ordinances on
 
 (COVID-19 Act)
 
-of 25 September 2020 (Status as of 19 October 2021)
+of 25 September 2020 (Status as of 18 December 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -47,13 +47,13 @@ decrees:
 
 <sup>2</sup> If a sufficient number of adults in the population who are willing to be vaccinated have been vaccinated, the capacity restrictions for publicly accessible establishments and businesses, and for events and private gatherings shall be lifted. Appropriate precautionary measures plans are permitted, provided they are proportionate.[^7]
 
-###### Art. 2 Measures relating to political rights
+###### Art. 2[^8] Measures relating to political rights
 
-<sup>1</sup> In order to support the democratic process, the Federal Council may permit popular initiatives and requests for a referendum to be submitted to the Federal Chancellery within the deadline for a popular initiative or requesting a referendum with the required number of signatures, but without the certificate of eligibility to vote.[^8]
+<sup>1</sup> In order to support the democratic process, the Federal Council may permit popular initiatives and requests for a referendum to be submitted to the Federal Chancellery within the deadline for a popular initiative or requesting a referendum with the required number of signatures, but without the certificate of eligibility to vote.[^9]
 
 <sup>2</sup> If necessary, the Federal Chancellery shall send the signature lists to the office that is responsible under cantonal law for the certificate of eligibility to vote.
 
-###### Art. 3 Measures relating to healthcare provision
+###### Art. 3[^10] Measures relating to healthcare provision
 
 <sup>1</sup> The Federal Council may require manufacturers, distributors, laboratories, healthcare facilities and other cantonal facilities to report their stocks of therapeutic products, protective equipment and other medical goods required for healthcare provision (essential medical goods).
 
@@ -65,7 +65,7 @@ In order to guarantee a sufficient supply of essential medical goods for the pub
 - b. provide for exceptions to the requirement of authorisation for activities in connection with essential medical goods or adapt the licensing requirements;
 - c. provide for exceptions to the requirement of authorisation for medicinal products or adapt the authorisation requirements or authorisation procedure;
 - d. provide for exceptions to the provisions on the conformity assessment of medical devices and the provisions on the conformity assessment procedure and the placing on the market of protective equipment;
-- e.[^9] procure essential medical goods or have them manufactured itself; in this case, it shall regulate the funding of procurement or manufacture and the repayment of the costs by the cantons and facilities to which the goods are supplied;
+- e.[^11] procure essential medical goods or have them manufactured itself; in this case, it shall regulate the funding of procurement or manufacture and the repayment of the costs by the cantons and facilities to which the goods are supplied;
 - f. provide for the allocation, delivery and distribution of essential medical goods;
 - g. provide for the direct marketing of essential medical goods;
 - h. order the requisitioning of essential medical goods in return for compensation;
@@ -80,50 +80,61 @@ In order to guarantee the capacities required to treat COVID-19 cases and to car
 - a. to prohibit or restrict non-urgent medical tests and treatment;
 - b. to take further measures to guarantee the capacities required.
 
+<sup>4bis</sup> In order to support the health care services placed under stress by the COVID-19 crisis, the cantons shall finance the capacity reserves required to cope with peaks in activity. The cantons shall define the required capacities in consultation with the Confederation.[^12]
+
 <sup>5</sup> It may regulate the payment of the costs of COVID-19 tests.
 
-<sup>6</sup> The Confederation shall support and pay the uncovered costs of testing for COVID-19. The Federal Council shall regulate the details in cooperation with the cantons.[^10]
+<sup>6</sup>
+
+The Confederation shall support and pay the costs of testing for COVID-19 unless they are paid by a social insurance scheme. The Federal Council shall regulate the details in cooperation with the cantons. It may provide for exceptions to the commitment to pay in the case of:
+
+- a. individual molecular-biological analyses;
+- b. rapid tests for personal use;
+- c. antibody tests that are not carried out by order of the canton;
+- d. other analyses, if this is necessary to guarantee the testing and laboratory capacities required to control the COVID-19 epidemic.[^13]
+
+<sup>6bis</sup> Persons who test negative in pooled molecular-biological analyses as part of repetitive testing in businesses, educational institutions and healthcare facilities are entitled to be issued a certificate in accordance with Article 6*a*.[^14]
 
 <sup>7</sup>
 
 The Confederation shall take the following measures in close consultation with the cantons:
 
-- a. comprehensive, effective and digital contact tracing;
+- a.[^15] comprehensive, effective and digital contact tracing; the data from contact tracing must be anonymised or deleted after they have been evaluated, but at the latest two years after they are collected;
 - b. daily monitoring as the basis for decisions in a step-by-step plan for relaxing or tightening measures;
 - c. measures, criteria and threshold values shall be based on national and international scientific experiences, in particular with regard to reducing virus transmission in aerosols;
-- d. a vaccination plan that guarantees the most widespread coverage of those willing to vaccinated by the end of May 2021 at the latest;
-- e. opportunities to relax, shorten the application of or lift quarantine requirements step-by-step if a comparable reduction in transmission can be guaranteed by alternatives such as vaccination, regular testing or other measures.[^11]
+- d.[^16] a vaccination plan that guarantees the most widespread coverage of those willing to vaccinated by the end of May 2021 at the latest;
+- e. opportunities to relax, shorten the application of or lift quarantine requirements step-by-step if a comparable reduction in transmission can be guaranteed by alternatives such as vaccination, regular testing or other measures.[^17]
 
-###### Art. 3a[^12] Persons who have been vaccinated
+###### Art. 3a[^18] Persons who have been vaccinated
 
-<sup>1</sup> Persons who have received a COVID-19 vaccine that is approved and is proven to protect against transmission are not required to quarantine.
+<sup>1</sup> Persons who have received a COVID-19 vaccine that is approved and provides adequate protection against transmission are not required to quarantine.[^19]
 
 <sup>2</sup> The Federal Council may make exceptions.
 
-###### Art. 3b[^13] Testing and contact tracing system
+###### Art. 3b[^20] Testing and contact tracing system
 
-The Confederation in cooperation with the cantons shall provide a testing and contact tracing system (TTIQ system[^14]) that operates throughout Switzerland. The Confederation may for this purpose in particular:
+The Confederation in cooperation with the cantons shall provide a testing and contact tracing system (TTIQ system[^21]) that operates throughout Switzerland. The Confederation may for this purpose in particular:
 
 - a. require the cantons to improve the data situation in relation to suspected clusters and sources of infection in contact tracing and compensate the cantons for the related expenditure;
 - b. make subsidiary federal resources available that may be called on at any time if the TTIQ system is no longer operational in a canton.
 
-###### Art. 4 Measures relating to employee protection
+###### Art. 4[^22] Measures relating to employee protection
 
 <sup>1</sup> The Federal Council may order measures to protect employees at high risk and may in particular impose obligations on employers related to this. If an employee must temporarily stop working because of an official measure and the employer is required to continue paying the employee’s salary, the employer has an equivalent right to a reimbursement of the salary paid in accordance with Article 15.
 
-<sup>2</sup> If the Federal Council takes measures under paragraph 1, it shall provide that the implementing bodies under the Employment Act of 13 March 1964[^15] and the Swiss National Accident Insurance Fund (Suva) are responsible for implementation and that the implementation costs incurred are financed from the premium surcharge for the prevention of occupational accidents and occupational illnesses under Article 87 of the Federal Act of 20 March 1981[^16] on Accident Insurance.
+<sup>2</sup> If the Federal Council takes measures under paragraph 1, it shall provide that the implementing bodies under the Employment Act of 13 March 1964[^23] and the Swiss National Accident Insurance Fund (Suva) are responsible for implementation and that the implementation costs incurred are financed from the premium surcharge for the prevention of occupational accidents and occupational illnesses under Article 87 of the Federal Act of 20 March 1981[^24] on Accident Insurance.
 
-<sup>3</sup> The Federal Council shall ensure that despite the officially ordered closure of restaurant-type establishments, persons working in the agricultural sector and the construction industry, tradespersons and assembly workers have the opportunity to eat in restaurant-type establishments. The same conditions on precautionary measures and opening hours apply as in the case of staff canteens in private companies and public institutions.[^17]
+<sup>3</sup> The Federal Council shall ensure that despite the officially ordered closure of restaurant-type establishments, persons working in the agricultural sector and the construction industry, tradespersons and assembly workers have the opportunity to eat in restaurant-type establishments. The same conditions on precautionary measures and opening hours apply as in the case of staff canteens in private companies and public institutions.[^25]
 
-<sup>4</sup> The Federal Council shall ensure that professional drivers have sufficient access to sanitary facilities despite the officially ordered closure of restaurant-type establishments and that professional drivers can eat in restaurant-type establishments.[^18]
+<sup>4</sup> The Federal Council shall ensure that professional drivers have sufficient access to sanitary facilities despite the officially ordered closure of restaurant-type establishments and that professional drivers can eat in restaurant-type establishments.[^26]
 
-###### Art. 4a[^19] Entering the employment market
+###### Art. 4a[^27] Entering the employment market
 
 The Federal Council may fund measures by the cantons aimed at making it easier for school leavers to enter the employment market where this has been made more difficult by the COVID-19 epidemic.
 
-###### Art. 5 Measures relating to foreign nationals and asylum
+###### Art. 5[^28] Measures relating to foreign nationals and asylum
 
-The Federal Council may introduce derogations from the Foreign Nationals and Integration Act of 16 December 2005[^20] (FNIA) and from the Asylum Act of 26 June 1998[^21] (AsylA) on:
+The Federal Council may introduce derogations from the Foreign Nationals and Integration Act of 16 December 2005[^29] (FNIA) and from the Asylum Act of 26 June 1998[^30] (AsylA) on:
 
 - a. restricting the entry of foreign nationals and their admission to stay in Switzerland, with the exception of family reunification in accordance with Articles 42–45 FNIA and the entry into Switzerland of unmarried partners and their children;
 - b.
@@ -136,17 +147,17 @@ The Federal Council may introduce derogations from the Foreign Nationals and Int
   - 6. the expiry of temporary admission (Art. 84 para. 4 FNIA);
 - c. accommodating asylum seekers in federal centres and conducting asylum and removal procedures; in doing so it shall take appropriate account of the need to protect the health of the persons concerned.
 
-###### Art. 6 Measures relating to the closure of borders
+###### Art. 6[^31] Measures relating to the closure of borders
 
 In relation to the closure of borders, the Federal Council shall wherever possible take the measures required to guarantee the freedom to travel of cross-border commuters and residents who have special ties to the border region.
 
-###### Art. 6a[^22] Vaccination, test and recovery certificates
+###### Art. 6a[^32] Vaccination, test and recovery certificates
 
 <sup>1</sup> The Federal Council shall stipulate the requirements for certifying that a person has received a COVID-19 vaccination or has recovered from COVID-19 or for certifying the result of a test for COVID-19.
 
 <sup>2</sup> The certificate shall be issued in response to an application.
 
-<sup>3</sup> The certificate must be personal, forgery-proof, verifiable while complying with data protection requirements and designed so that only decentralised or local verification of its authenticity and validity is possible and, if possible, so that it can be used when entering or leaving other countries.[^23]
+<sup>3</sup> The certificate must be personal, forgery-proof, verifiable while complying with data protection requirements and designed so that only decentralised or local verification of its authenticity and validity is possible and, if possible, so that it can be used when entering or leaving other countries.[^33]
 
 <sup>4</sup> The Federal Council may regulate who is to pay the cost of the certificate.
 
@@ -157,23 +168,23 @@ In relation to the closure of borders, the Federal Council shall wherever possib
 In order to guarantee the operation of the justice system and the procedural guarantees under the Federal Constitution, the Federal Council may issue provisions that derogate from the federal procedural law on civil and administrative matters in the following areas:
 
 - a. suspending, extending or restoring statutory or official limitation periods and deadlines;
-- b. using technical solutions or aids such as video and telephone conferencing in judicial procedures that involve the participation of parties, witnesses or third parties, in particular court proceedings and the questioning of parties and witnesses*;*
+- b.[^34] using technical solutions or aids such as video and telephone conferencing in judicial procedures that involve the participation of parties, witnesses or third parties, in particular court proceedings and the questioning of parties and witnesses*;*
 - c. the form and service of submissions, communications and decisions and the use of online auction platforms in debt enforcement and bankruptcy proceedings.
 
-###### Art. 8[^24] Measures relating to company meetings
+###### Art. 8[^35] Measures relating to company meetings
 
-The Federal Council may, insofar as it may be required in order to exercise rights at company meetings, issue provisions that derogate from the Swiss Civil Code[^25] and the Swiss Code of Obligations[^26] on the exercise of rights:
+The Federal Council may, insofar as it may be required in order to exercise rights at company meetings, issue provisions that derogate from the Swiss Civil Code[^36] and the Swiss Code of Obligations[^37] on the exercise of rights:
 
 - a. in written or in electronic form;
 - b. by an independent proxy.
 
-###### Art. 8a[^27] Cantonal relaxations
+###### Art. 8a[^38] Cantonal relaxations
 
 The Federal Council shall permit relaxations in cantons that have a stable or improving epidemiological situation and which apply a COVID-19 testing strategy or other suitable measures to manage the epidemic.
 
 ###### Art. 9 Insolvency measures
 
-The Federal Council may, insofar as it may be required in order to prevent mass bankruptcies and to stabilise the Swiss economy and society, issue provisions that derogate from the Federal Act of 11 April 1889[^28] on Debt Enforcement and Bankruptcy (DEBA) and from the Swiss Code of Obligations[^29] on:
+The Federal Council may, insofar as it may be required in order to prevent mass bankruptcies and to stabilise the Swiss economy and society, issue provisions that derogate from the Federal Act of 11 April 1889[^39] on Debt Enforcement and Bankruptcy (DEBA) and from the Swiss Code of Obligations[^40] on:
 
 - a. composition agreements (Art. 293 ff. DEBA);
 - b. the requirements for, effects of and the procedure for a special moratorium;
@@ -183,21 +194,21 @@ The Federal Council may, insofar as it may be required in order to prevent mass 
 
 The Federal Council is authorised to exempt persons who issue customs declarations on a commercial basis or transporters from liability for customs debts if the recipient or importer becomes unable to pay due to bankruptcy, a moratorium on debt enforcement, liquidation or obvious insolvency as a result of federal measures in connection with the COVID-19 epidemic.
 
-###### Art. 11 Measures relating to the cultural sector
+###### Art. 11[^41] Measures relating to the cultural sector
 
 <sup>1</sup> The Confederation may provide financial assistance to cultural businesses, creative artists and amateur cultural associations.
 
-<sup>2</sup> In order to support cultural businesses and creative artists, the Federal Office of Culture (FOC) may enter into service agreements with one or more cantons.[^30] The contributions shall be paid on application to the cultural businesses and creative artists as cancellation compensation and to cultural businesses for transformation projects.[^31]
+<sup>2</sup> In order to support cultural businesses and creative artists, the Federal Office of Culture (FOC) may enter into service agreements with one or more cantons.[^42] The contributions shall be paid on application to the cultural businesses and creative artists as cancellation compensation and to cultural businesses for transformation projects.[^43]
 
 <sup>3</sup> Within the limits of the authorised credits, the Confederation shall contribute half of the funding for cancellation compensation and transformation projects that the cantons implement on the basis of the service agreements.
 
-<sup>4</sup> Creative artists shall on application receive non-repayable cash payments from the Suisseculture Sociale association to cover their immediate living expenses, unless they can cover these expenses themselves. The Confederation shall make the required financial resources available to Suisseculture Sociale on the basis of a service agreement so that it can make the cash payments.[^32]
+<sup>4</sup> Creative artists shall on application receive non-repayable cash payments from the Suisseculture Sociale association to cover their immediate living expenses, unless they can cover these expenses themselves. The Confederation shall make the required financial resources available to Suisseculture Sociale on the basis of a service agreement so that it can make the cash payments.[^44]
 
 <sup>5</sup> The FOC shall compensate Suisseculture Sociale on the basis of the service agreement for the administrative costs of making the cash payments under paragraph 4.
 
 <sup>6</sup> The modalities for making the cash payments and the rules for their calculation are governed by the Suisseculture Sociale funding regulations. The funding regulations require approval by the FOC.
 
-<sup>7</sup> Amateur cultural associations shall on application receive compensation from the umbrella organisations recognised by the Federal Department of Home Affairs for the financial losses associated with their reduced programme of events. The compensation shall amount to a maximum of 10 000 francs per cultural association. The Confederation shall on the basis of service agreements make the required financial resources available to the umbrella organisations in order to pay the compensation.[^33]
+<sup>7</sup> Amateur cultural associations shall on application receive compensation from the umbrella organisations recognised by the Federal Department of Home Affairs for the financial losses associated with their reduced programme of events. The compensation shall amount to a maximum of 10 000 francs per cultural association. The Confederation shall on the basis of service agreements make the required financial resources available to the umbrella organisations in order to pay the compensation.[^45]
 
 <sup>8</sup> The FOC shall compensate the umbrella organisations on the basis of the service agreement for the administrative costs of paying the compensation under paragraph 7.
 
@@ -205,11 +216,11 @@ The Federal Council is authorised to exempt persons who issue customs declaratio
 
 <sup>10</sup> Applications in accordance with the paragraphs 2, 4 and 7 must be submitted at the latest one month before this Act is repealed. Applications that arrive after this deadline shall not be considered.
 
-<sup>11</sup> The Federal Council shall determine the cultural sectors that will be receive financial support in an ordinance and regulate therein the requirements for filing a claim in detail. It shall set out the criteria for contributions and the principles for setting the level of the financial assistance and regulate the number of instalments in which disbursement of the contributions in accordance with paragraph 2 shall take place. It shall ensure that all creative artists, in particular those who are self-employed, have access to cancellation compensation.[^34]
+<sup>11</sup> The Federal Council shall determine the cultural sectors that will be receive financial support in an ordinance and regulate therein the requirements for filing a claim in detail. It shall set out the criteria for contributions and the principles for setting the level of the financial assistance and regulate the number of instalments in which disbursement of the contributions in accordance with paragraph 2 shall take place. It shall ensure that all creative artists, in particular those who are self-employed, have access to cancellation compensation.[^46]
 
-###### Art. 11a[^35] Measures relating to public events
+###### Art. 11a[^47] Measures relating to public events
 
-<sup>1</sup> The Confederation may in response to an application contribute to the uncovered costs incurred by organisers of public events of supra-cantonal importance between 1 June 2021 and 30 April 2022 that have been authorised by a canton and which have been cancelled or postponed by official order as part of measures to manage the COVID-19 epidemic.
+<sup>1</sup> The Confederation may in response to an application contribute to the uncovered costs incurred by organisers of public events of supra-cantonal importance between 1 June 2021 and 31 December 2022 that have been authorised by a canton and which have been cancelled or postponed by official order as part of measures to manage the COVID-19 epidemic.[^48]
 
 <sup>2</sup> If a charge is made for entry, the organisers must prove that paid entrance charges are fully refunded in the event of cancellation.
 
@@ -217,31 +228,35 @@ The Federal Council is authorised to exempt persons who issue customs declaratio
 
 <sup>4</sup> Account shall be taken of the organiser’s costs that cannot be covered by other public sector support measures, by insurance or by cancellation agreements.
 
-<sup>5</sup> The Confederation may call on the assistance of the cantons and third parties with implementation. The involvement of third parties shall be based on the direct award procedure under Article 21 of the Federal Act of 21 June 2019[^36] on Public Procurement.
+<sup>5</sup> The Confederation may call on the assistance of the cantons and third parties with implementation. The involvement of third parties shall be based on the direct award procedure under Article 21 of the Federal Act of 21 June 2019[^49] on Public Procurement.
 
 <sup>6</sup> The Federal Council shall regulate the details in the Ordinance, in particular the organiser’s obligations to provide information and to accept certain costs. Article 12*a* applies by analogy to measures in the events industry.
 
 <sup>7</sup> Support for regional and local events is a matter for the cantons.
 
-###### Art. 12 Hardship assistance for businesses: Requirements[^37]
+###### Art. 11b[^50] Fairground workers
 
-<sup>1</sup> The Confederation may at the request of one or more cantons support hardship assistance provided by these cantons to assist sole proprietorships, partnerships or legal entities registered in Switzerland (companies) that were established or began their business operations before 1 October 2020, which were registered in the canton concerned on 1 October 2020 and which suffer particular hardship as a consequence of COVID-19 owing to the nature of their economic activity, in particular businesses connected with the event industry, travelling fairs, service providers in the travel industry, restaurants and hotels, and tourism businesses.[^38]
+The Confederation may support the viability of businesses in the context of the COVID-19 epidemic by means of a-fonds-perdu contributions in accordance with Article 2 letter c of the Ordinance of 4 September 2002[^51] on Itinerant Trade of 4 September 2002.
 
-<sup>1bis</sup> A case of hardship under paragraph 1 arises where a business’s annual turnover is less than 60 per cent of its multi-annual average. The entire asset and capital situation must be considered, together with the share of fixed costs that is not covered.[^39]
+###### Art. 12[^52] Hardship assistance for businesses: Requirements[^53]
+
+<sup>1</sup> The Confederation may at the request of one or more cantons support hardship assistance provided by these cantons to assist sole proprietorships, partnerships or legal entities registered in Switzerland (companies) that were established or began their business operations before 1 October 2020, which were registered in the canton concerned on 1 October 2020 and which suffer particular hardship as a consequence of COVID-19 owing to the nature of their economic activity, in particular businesses connected with the event industry, travelling fairs, service providers in the travel industry, restaurants and hotels, and tourism businesses.[^54]
+
+<sup>1bis</sup> A case of hardship under paragraph 1 arises where a business’s annual turnover is less than 60 per cent of its multi-annual average. The entire asset and capital situation must be considered, together with the share of fixed costs that is not covered.[^55]
 
 <sup>1ter</sup>
 
 Granting hardship assistance is conditional on the business that receives support in the financial year in which the hardship assistance is granted and for the three subsequent years:
 
 - a. not distributing or deciding to distribute dividends and shares of profits; and
-- b. not repaying or deciding to repay capital contributions.[^40]
+- b. not repaying or deciding to repay capital contributions.[^56]
 
 <sup>1quater</sup>
 
 The Confederation shall pay the cantons a financial contribution of:
 
 - a. 70 per cent of the hardship assistance granted under paragraph 1 to companies with an annual turnover of up to 5 million francs;
-- b. 100 per cent of the hardship assistance granted under paragraph 1 to companies with an annual turnover of over 5 million francs.[^41]
+- b. 100 per cent of the hardship assistance granted under paragraph 1 to companies with an annual turnover of over 5 million francs.[^57]
 
 <sup>1quinquies</sup>
 
@@ -251,37 +266,37 @@ In the case of hardship assistance granted to companies with an annual turnover 
 - b. calculating the contribution; the contribution must be based on the costs that are uncovered as a result of the fall in turnover;
 - c. the maximum levels for contributions; the Federal Council shall provide for higher maximum contributions to be made to companies that experience a fall in turnover of more than 70 per cent;
 - d. the personal contribution to be made by the owners of the company if the amount exceeds 5 million francs; in calculating personal contributions, personal contributions that have been made since 1 March 2020 and paragraph 1<sup>bis</sup> shall be taken into account;
-- e. the procedures for loans, loan guarantees and other guarantees.[^42]
+- e. the procedures for loans, loan guarantees and other guarantees.[^58]
 
-<sup>1sexies</sup> The provision of support for cantonal measures for companies with an annual turnover of up to 5 million francs is conditional on compliance with the minimum federal requirements. For companies with an annual turnover of over 5 million francs, full compliance with the eligibility requirements of federal law is required in all cantons; the foregoing does not apply to hardship measures taken by canton that go further, provided the canton finances these measures itself in full.[^43]
+<sup>1sexies</sup> The provision of support for cantonal measures for companies with an annual turnover of up to 5 million francs is conditional on compliance with the minimum federal requirements. For companies with an annual turnover of over 5 million francs, full compliance with the eligibility requirements of federal law is required in all cantons; the foregoing does not apply to hardship measures taken by canton that go further, provided the canton finances these measures itself in full.[^59]
 
-<sup>1septies</sup> Companies with an annual turnover of over 5 million francs that make a taxable annual profit in accordance with Articles 58–67 of the Federal Act of 14 December 1990[^44] on Direct Federal Taxation in the year in which they are paid a non-repayable contribution shall pay the profit to the canton concerned; however, this payment shall not exceed the contribution received. The canton shall pay 95 per cent of the monies received to the Confederation. The Federal Council shall regulate the details, in particular the consideration given to losses made in previous years and their treatment in the accounts.[^45]
+<sup>1septies</sup> Companies with an annual turnover of over 5 million francs that make a taxable annual profit in accordance with Articles 58–67 of the Federal Act of 14 December 1990[^60] on Direct Federal Taxation in the year in which they are paid a non-repayable contribution shall pay the profit to the canton concerned; however, this payment shall not exceed the contribution received. The canton shall pay 95 per cent of the monies received to the Confederation. The Federal Council shall regulate the details, in particular the consideration given to losses made in previous years and their treatment in the accounts.[^61]
 
-<sup>2</sup> In addition to the financial assistance under paragraph 1<sup>quater</sup> letter a, the Confederation may make additional contributions towards cantonal hardship measures in cantons that are particularly affected without the cantons paying part of these additional contributions. The Federal Council shall regulate the details.[^46]
+<sup>2</sup> In addition to the financial assistance under paragraph 1<sup>quater</sup> letter a, the Confederation may make additional contributions towards cantonal hardship measures in cantons that are particularly affected without the cantons paying part of these additional contributions. The Federal Council shall regulate the details.[^62]
 
-<sup>2bis</sup> The provision of federal support is conditional on a business having been profitable or viable before the COVID-19 outbreak and not being entitled to other Covid-19 financial assistance from the Confederation. This financial assistance does not include short-time work compensation, compensation for loss of earnings or loans granted under the COVID-19 Financial Guarantees Ordinance of 25 March 2020[^47] and the COVID-19 Financial Guarantees Act of 18 December 2020[^48].[^49]
+<sup>2bis</sup> The provision of federal support is conditional on a business having been profitable or viable before the COVID-19 outbreak and not being entitled to other COVID-19 financial assistance from the Confederation. This financial assistance does not include short-time work compensation, compensation for loss of earnings or loans granted under the COVID-19 Financial Guarantees Ordinance of 25 March 2020[^63] and the COVID-19 Financial Guarantees Act of 18 December 2020[^64].[^65]
 
-<sup>2ter</sup> If the activities of a business are clearly defined, it must be possible to grant different types of assistance, provided there is no overlap.[^50]
+<sup>2ter</sup> If the activities of a business are clearly defined, it must be possible to grant different types of assistance, provided there is no overlap.[^66]
 
-<sup>2quater</sup> In order to expedite the processing of claims, advance payments not exceeding the probable claims are permitted provided due diligence is exercised.[^51]
+<sup>2quater</sup> In order to expedite the processing of claims, advance payments not exceeding the probable claims are permitted provided due diligence is exercised.[^67]
 
-<sup>3</sup> ... [^52]
+<sup>3</sup> ... [^68]
 
-<sup>4</sup> The Federal Council shall regulate the details in an ordinance; it shall consider businesses that achieved an average turnover in 2018 and 2019 of at least 50 000 francs.[^53]
+<sup>4</sup> The Federal Council shall regulate the details in an ordinance; it shall consider businesses that achieved an average turnover in 2018 and 2019 of at least 50 000 francs.[^69]
 
-<sup>5</sup> For businesses that are required to cease operating from 1 November 2020 for several weeks as a result of measures taken by the Confederation or the cantons to control the COVID-19 epidemic or whose operations are considerably restricted during this period, the Federal Council may relax the requirements that businesses must meet in order to file a claim under this Article.[^54]
+<sup>5</sup> For businesses that are required to cease operating from 1 November 2020 for several weeks as a result of measures taken by the Confederation or the cantons to control the COVID-19 epidemic or whose operations are considerably restricted during this period, the Federal Council may relax the requirements that businesses must meet in order to file a claim under this Article.[^70]
 
-<sup>6</sup> If a canton claims federal funding for its hardship measures, all companies registered in the canton must be treated equally, irrespective of whether they conduct their business operations in that canton.[^55]
+<sup>6</sup> If a canton claims federal funding for its hardship measures, all companies registered in the canton must be treated equally, irrespective of whether they conduct their business operations in that canton.[^71]
 
-<sup>7</sup> In order to fulfil their tasks, the cantons may on their own initiative instigate and conduct civil and criminal proceedings in the competent courts and through the competent prosecution authorities and act as a private claimant in criminal proceedings; they shall have all the associated rights and obligations.[^56]
+<sup>7</sup> In order to fulfil their tasks, the cantons may on their own initiative instigate and conduct civil and criminal proceedings in the competent courts and through the competent prosecution authorities and act as a private claimant in criminal proceedings; they shall have all the associated rights and obligations.[^72]
 
-###### Art. 12a[^57] Hardship measures for businesses: Personal data and information
+###### Art. 12a[^73] Hardship measures for businesses: Personal data and information
 
-<sup>1</sup> The responsible federal and cantonal offices, the Swiss Federal Audit Office (SFAO) and the cantonal audit authorities may process and disclose to each other personal data, including data about administrative or criminal proceedings and sanctions, and information required to administer, supervise and process the financial assistance under Article 12 and to prevent, combat and prosecute abuse. In this context, the SFAO may systematically use OASI numbers pursuant to Article 50*c* of the Federal Act of 20 December 1946[^58] on Old-Age and Survivors' Insurance.
+<sup>1</sup> The responsible federal and cantonal offices, the Swiss Federal Audit Office (SFAO) and the cantonal audit authorities may process and disclose to each other personal data, including data about administrative or criminal proceedings and sanctions, and information required to administer, supervise and process the financial assistance under Article 12 and to prevent, combat and prosecute abuse. In this context, the SFAO may systematically use OASI numbers pursuant to Article 50*c* of the Federal Act of 20 December 1946[^74] on Old-Age and Survivors' Insurance.
 
 <sup>2</sup>
 
-The following entities and persons are obliged to provide the competent cantonal offices on request with the personal data and information that they require to administer, supervise and process the financial assistance under Article 12 and to prevent, combat and prosecute abuse:
+The following entities and persons are obliged to provide the competent cantonal offices, the State Secretariat for Economic Affairs (SECO) and third parties designated by SECO on request with the personal data and information that they require to administer, supervise and process the financial assistance under Article 12 and to prevent, combat and prosecute abuse:[^75]
 
 - a. the competent federal and cantonal public offices;
 - b. the businesses that claim or receive financial assistance, their auditors and the persons and businesses they engage to carry out accounting and fiduciary activities.
@@ -290,11 +305,11 @@ The following entities and persons are obliged to provide the competent cantonal
 
 <sup>4</sup> Neither official secrecy nor the confidentiality of bank customer, tax, statistical or audit data may be invoked in order to prevent the processing or disclosure of personal data and information pursuant to this Article.
 
-###### Art. 12b[^59] Measures in the sports sector: Non-repayable contributions to clubs playing professional and semi-professional team sports
+###### Art. 12b[^76] Measures in the sports sector: Non-repayable contributions to clubs playing professional and semi-professional team sports
 
 <sup>1</sup>
 
-The Confederation may provide non-repayable contributions to support:[^60]
+The Confederation may provide non-repayable contributions to support:[^77]
 
 - a. football and ice hockey clubs with a team playing in one of the two professional leagues;
 - b. basketball, handball, floorball, volleyball, women’s football and women’s ice hockey clubs with a team playing in the highest league for their sport.
@@ -305,24 +320,24 @@ The Confederation may provide non-repayable contributions to support:[^60]
 
 <sup>4</sup> They shall amount for each match to a maximum of two thirds of the average ticket revenues that the club received from matches in the national championship in the 2018/2019 season. The effective revenues from any ticket sales since 29 October 2020 shall be deducted from the amount.
 
-<sup>5</sup> ...[^61]
+<sup>5</sup> ...[^78]
 
 <sup>6</sup>
 
 The contributions are conditional on the following:
 
 - a. The club must not distribute dividends or shares of profits and must not repay capital contributions for five years following receipt of the contributions.
-- b. At the time that the contributions are paid, the club must reduce the average salary including premiums, bonuses and other financial benefits to the maximum insured salary for the purposes of compulsory accident insurance or reduce the average salary that exceeds this amount by at least 20 per cent. The average salary shall be calculated on the basis of the employees’ income in the 2018/2019 season. The Federal Council may on request also take account of employees’ income up to 13 March 2020. Salary reductions that have already been made in response to federal measures related to the COVID-19 epidemic shall be taken into account. The Federal Council may make exceptions for clubs whose total salary bill is considerably lower than the league average. If a club does not reduce its salaries or does not do so to the required extent, it shall receive a contribution not exceeding 50 per cent of the loss in ticket revenues in accordance with paragraph 4.[^62]
-- c.[^63] The total salary bill for all employees and all players based on the 2019/2020 season may increase in the five years following receipt of the contributions by a maximum of the increase in the Swiss Retail Price Index. The Federal Council may make exceptions for clubs that are promoted to a higher league.
+- b. At the time that the contributions are paid, the club must reduce the average salary including premiums, bonuses and other financial benefits to the maximum insured salary for the purposes of compulsory accident insurance or reduce the average salary that exceeds this amount by at least 20 per cent. The average salary shall be calculated on the basis of the employees’ income in the 2018/2019 season. The Federal Council may on request also take account of employees’ income up to 13 March 2020. Salary reductions that have already been made in response to federal measures related to the COVID-19 epidemic shall be taken into account. The Federal Council may make exceptions for clubs whose total salary bill is considerably lower than the league average. If a club does not reduce its salaries or does not do so to the required extent, it shall receive a contribution not exceeding 50 per cent of the loss in ticket revenues in accordance with paragraph 4.[^79]
+- c.[^80] The total salary bill for all employees and all players based on the 2019/2020 season may increase in the five years following receipt of the contributions by a maximum of the increase in the Swiss Retail Price Index. The Federal Council may make exceptions for clubs that are promoted to a higher league.
 - d. The promotion of young talent and of women players must continue for five years to the same extent at least as in the 2018/2019 season.
 
-<sup>7</sup> The club shall report to the Confederation annually on its compliance with the conditions under paragraph 6. The Federal Council shall specify the details of what must be included in the report and the publication requirements. It may issue provisions to prevent abuses.[^64]
+<sup>7</sup> The club shall report to the Confederation annually on its compliance with the conditions under paragraph 6. The Federal Council shall specify the details of what must be included in the report and the publication requirements. It may issue provisions to prevent abuses.[^81]
 
-<sup>8</sup> If the conditions specified in paragraph 6 letter a or d or the duty in the first sentence of paragraph 7 are not complied with, the contributions may be reclaimed in accordance with the Subsidies Act of 5 October 1990[^65]. If the conditions specified in paragraph 6 letter b or c are not complied with, the club concerned must repay the contributions that exceed 50 per cent of the lost ticket revenues in accordance with paragraph 4.[^66]
+<sup>8</sup> If the conditions specified in paragraph 6 letter a or d or the duty in the first sentence of paragraph 7 are not complied with, the contributions may be reclaimed in accordance with the Subsidies Act of 5 October 1990[^82]. If the conditions specified in paragraph 6 letter b or c are not complied with, the club concerned must repay the contributions that exceed 50 per cent of the lost ticket revenues in accordance with paragraph 4.[^83]
 
-<sup>9</sup> Applications for matches between 29 October 2020 and 31 December 2020 must be submitted by 30 April 2021.[^67]
+<sup>9</sup> Applications for matches between 29 October 2020 and 31 December 2020 must be submitted by 30 April 2021.[^84]
 
-###### Art. 13[^68] Measures in the sports sector: Loan for clubs playing professional or semi-professional team sports
+###### Art. 13[^85] Measures in the sports sector: Loan for clubs playing professional or semi-professional team sports
 
 <sup>1</sup> The Confederation may support clubs pursuant to Article 12*b* paragraph 1 that are basically solvent but which face cash flow problems even after being granted contributions under Article 12*b* with interest-free loans amounting to a maximum of 235 million francs. These must be repaid within ten years at the latest. The borrower shall provide collateral recognised by the Confederation amounting to at least 25 per cent of the loan amount.
 
@@ -336,16 +351,16 @@ The contributions are conditional on the following:
 
 The Federal Council shall take the following measures in the media industry:
 
-- a. The Confederation shall bear the full cost of the delivery to subscription holders of daily and weekly newspapers from the local and regional press (Art. 16 para. 4 let. a of the Postal Services Act of 17 Dec. 2010[^69]) by Swiss Post at the tariffs applicable on 1 June 2020.
+- a. The Confederation shall bear the full cost of the delivery to subscription holders of daily and weekly newspapers from the local and regional press (Art. 16 para. 4 let. a of the Postal Services Act of 17 Dec. 2010[^86]) by Swiss Post at the tariffs applicable on 1 June 2020.
 - b. It shall contribute to the cost of the delivery to subscription holders of daily and weekly newspapers from the supra-regional and national press by Swiss Post to the extent of 27 cents per copy.
 - c. The subscription costs for the basic text services from the news agency Keystone-SDA shall, in relation to the rights of use for electronic media, be covered at the tariffs applicable on 1 June 2020 from as yet unused revenues from the radio and television charges; a cost ceiling of 10 million francs must be complied with.
-- d.[^70]
+- d.[^87]
   The Federal Office of Communications may in response to an application make payments from radio and television fee revenues to the following private radio and television companies:
   - 1. commercial radio stations with a valid FM licence;
   - 2. complementary radio stations with a licence;
   - 3. licensed regional TV stations.
 
-<sup>1bis</sup> The payments under paragraph 1 letter d shall be made on the basis of the documented fall in revenues from advertising and sponsorship between 2019 and 2021, whereby a maximum of 20 million francs may be paid. The provision of this assistance is conditional on the recipient providing a written assurance to the Federal Office of Communications that it will repay the money received if it pays a dividend for 2021.[^71]
+<sup>1bis</sup> The payments under paragraph 1 letter d shall be made on the basis of the documented fall in revenues from advertising and sponsorship between 2019 and 2021, whereby a maximum of 20 million francs may be paid. The provision of this assistance is conditional on the recipient providing a written assurance to the Federal Office of Communications that it will repay the money received if it pays a dividend for 2021.[^88]
 
 <sup>2</sup> The Federal Council shall terminate the measures at the latest when a federal act that provides for measures in favour of the media comes into force.
 
@@ -355,11 +370,11 @@ The Federal Council shall take the following measures in the media industry:
 
 <sup>5</sup> OFCOM shall pay the subscription costs for the basic text services from the news agency Keystone-SDA directly to the news agency Keystone-SDA. Keystone-SDA shall reduce its invoices to the subscribers by the corresponding amount.
 
-###### Art. 15 Measures to compensate for loss of earnings
+###### Art. 15[^89] Measures to compensate for loss of earnings
 
-<sup>1</sup> The Federal Council may provide for the payment of compensation for loss of earnings to persons who must suspend or significantly reduce their gainful economic activity as a result of measures in connection with controlling the COVID-19 epidemic. Only persons with a loss of earnings or income that in their business represents a drop in turnover of at least 30 per cent in comparison with the average turnover in the years 2015–2019 are deemed to have suffered a significant reduction in their gainful economic activity.[^72]
+<sup>1</sup> The Federal Council may provide for the payment of compensation for loss of earnings to persons who must suspend or significantly reduce their gainful economic activity as a result of measures in connection with controlling the COVID-19 epidemic. Only persons with a loss of earnings or income that in their business represents a drop in turnover of at least 30 per cent in comparison with the average turnover in the years 2015–2019 are deemed to have suffered a significant reduction in their gainful economic activity.[^90]
 
-<sup>2</sup> The persons entitled to claim also include in particular self-employed persons in accordance with Article 12 of the Federal Act of 6 October 2000[^73] on General Aspects of Social Security Law (GSSLA) as well as persons in a position similar to employers.
+<sup>2</sup> The persons entitled to claim also include in particular self-employed persons in accordance with Article 12 of the Federal Act of 6 October 2000[^91] on General Aspects of Social Security Law (GSSLA) as well as persons in a position similar to employers.
 
 <sup>3</sup>
 
@@ -383,24 +398,24 @@ In order to overcome cash flow problems, the Federal Council may authorise emplo
 
 <sup>1</sup>
 
-The Federal Council may issue provisions in derogation from the Unemployment Insurance Act of 25 June 1982[^74] (UIA) on:
+The Federal Council may issue provisions in derogation from the Unemployment Insurance Act of 25 June 1982[^92] (UIA) on:
 
 - a. the right to and payment of the short-time work compensation for vocational trainers who supervise apprentices;
-- b.[^75] the non-consideration of accounting periods from 1 March 2020 in which the person concerned was unable to work for more than 85 per cent of normal working hours (Art. 35 para. 1<sup>bis</sup> UIA);
+- b.[^93] the non-consideration of accounting periods from 1 March 2020 in which the person concerned was unable to work for more than 85 per cent of normal working hours (Art. 35 para. 1<sup>bis</sup> UIA);
 - c. the extension of the period for claiming payments and of the contribution period for insured persons who between 1 March 2020 and 31 August 2020 were entitled to claim a maximum of 120 additional daily allowance payments;
-- d. the procedure for giving advance notice of short-time work and for paying short-time work compensation, as well as the form in which it is paid;
-- e. the right to and payment of short-time work compensation for employees on call in permanent employment;
-- f.[^76] the right to and payment of short-time work compensation for persons pursuant to Article 33 paragraph 1 letter e UIA;
-- g.[^77] the waiting time under Article 32 paragraph 2 UIA;
-- h.[^78] the maximum duration of short-time work compensation under Article 35 paragraph 2 UIA.
+- d.[^94] the procedure for giving advance notice of short-time work and for paying short-time work compensation, as well as the form in which it is paid;
+- e.[^95] the right to and payment of short-time work compensation for employees on call in permanent employment;
+- f.[^96] the right to and payment of short-time work compensation for persons pursuant to Article 33 paragraph 1 letter e UIA;
+- g.[^97] the waiting time under Article 32 paragraph 2 UIA;
+- h.[^98] the maximum duration of short-time work compensation under Article 35 paragraph 2 UIA.
 
-<sup>2</sup> All persons entitled to claim under the UIA shall receive a maximum of 66 additional daily allowance payments for March, April and May 2021. The current right to the maximum number of daily allowances under Article 27 UIA shall not be reduced thereby.[^79]
+<sup>2</sup> All persons entitled to claim under the UIA shall receive a maximum of 66 additional daily allowance payments for March, April and May 2021. The current right to the maximum number of daily allowances under Article 27 UIA shall not be reduced thereby.[^99]
 
-<sup>3</sup> For insured persons who are entitled to additional daily allowance payments under paragraph 2, the timeframe for claiming payment shall be extended for as long as the additional daily allowance is paid. The timeframe for the contribution period shall be extended by the same duration if required.[^80]
+<sup>3</sup> For insured persons who are entitled to additional daily allowance payments under paragraph 2, the timeframe for claiming payment shall be extended for as long as the additional daily allowance is paid. The timeframe for the contribution period shall be extended by the same duration if required.[^100]
 
-###### Art. 17a[^81] Amount of short-time work compensation for persons on low incomes
+###### Art. 17a[^101] Amount of short-time work compensation for persons on low incomes
 
-In derogation from the UIA[^82], short-time work compensation is calculated as follows:
+In derogation from the UIA[^102], short-time work compensation is calculated as follows:
 
 - a.
   where the monthly income of a person working full-time:
@@ -409,15 +424,11 @@ In derogation from the UIA[^82], short-time work compensation is calculated as f
   - 3. exceeds 4340 francs, Article 34 paragraph 1 UIA applies unchanged;
 - b. in the case of part-time work, the income and the minimum amount for the short-time work compensation in accordance with letter a is calculated in proportion to the full-time equivalent.
 
-###### Art. 17b[^83] Advance notice, duration and retroactive authorisation of short-time work
+###### Art. 17b[^103] Advance notice and duration
 
-<sup>1</sup> In derogation from Article 36 paragraph 1 UIA[^84], there shall be no deadline for giving advance notice of short-time work. Notice must be given if the short-time work lasts for longer than six months. From 1 July 2021, short-time work with a duration of more than three months may be authorised until 31 December 2021 at the latest. An application for retroactive amendments to an existing advance notice must be submitted to the official cantonal body by 30 April 2021.
+In derogation from Article 36 paragraph 1 UIA[^104], there shall be no deadline for giving advance notice of short-time work. Notice must be given if the short-time work lasts for longer than six months. From 1 July 2021, short-time work with a duration of more than three months may be authorised until 31 December 2021 at the latest.
 
-<sup>2</sup> Businesses that have been affected by short-time work since the official measures were adopted on 18 December 2020 shall on application and in derogation from Article 36 paragraph 1 UIA be retroactively authorised to introduce short-time work from the time at which the relevant measure came into effect. The application must be submitted to the official cantonal body by 30 April 2021.
-
-<sup>3</sup> In derogation from Article 38 paragraph 1 UIA, rights to payment that have been newly created paragraphs 1 and 2 must be claimed by 30 April 2021 from the responsible unemployment insurance fund.
-
-###### Art. 17c[^85] Measures for publicly run extra-familial childcare facilities
+###### Art. 17c[^105] Measures for publicly run extra-familial childcare facilities
 
 <sup>1</sup> The Confederation shall grant financial assistance to cantons that have compensated publicly run extra-familial childcare institutions for a reduction in the childcare fees paid by parents as a result of the measures to combat the COVID-19 epidemic.
 
@@ -425,7 +436,7 @@ In derogation from the UIA[^82], short-time work compensation is calculated as f
 
 <sup>3</sup> The Federal Council shall regulate the details in an ordinance.
 
-###### Art. 17d[^86] Advance payments
+###### Art. 17d[^106] Advance payments
 
 If an application for COVID-19 assistance (short-time work payments, hardship cases, sectoral support) cannot be processed within 30 days because calculating the value of the claim is difficult because of the activities of the person concerned, the responsible authorities may make advance payments under a simplified procedure.
 
@@ -435,13 +446,19 @@ If an application for COVID-19 assistance (short-time work payments, hardship ca
 
 <sup>2</sup> The Federal Council may stipulate that certain offences under paragraph 1 carry a fixed penalty not exceeding 300 francs, and it shall determine the amount of the fine.
 
-###### Art. 19 Implementation
+###### Art. 19[^107] Implementation
 
-The Federal Council shall regulate the implementation of the measures under this Act.
+<sup>1</sup> The Federal Council shall regulate the implementation of the measures under this Act.
+
+<sup>2</sup> The Federal Council shall regulate the accounting, management and implementation of cantonal claims to federal contributions towards hardship measures for the years 2020, 2021 und 2022 in accordance with Article 12.[^108]
+
+###### Art. 19a[^109] Statistics
+
+The Confederation shall keep regularly updated statistics on the financial assistance granted under this Act. It shall inform the public about the financial assistance paid out, broken down by type, canton and sector, and shall evaluate the extent to which the objectives of the financial assistance have been achieved. It shall publish statistics on cases of abuse that have been identified.
 
 ###### Art. 20 Amendment of other legislation
 
-...[^87]
+...[^110]
 
 ###### Art. 21 Referendum, commencement and duration
 
@@ -455,105 +472,131 @@ The Federal Council shall regulate the implementation of the measures under this
 
 <sup>5</sup> Article 15 applies until 30 June 2021.
 
-<sup>6</sup> The term of application of Article 1 pursuant to paragraph 4 is extended until 31 December 2031.[^88]
+<sup>6</sup> The term of application of Article 1 pursuant to paragraph 4 is extended until 31 December 2031.[^111]
 
-<sup>7</sup> The term of application of Article 17 letters a and c pursuant to paragraph 4 is extended until 31 December 2023.[^89]
+<sup>7</sup> The term of application of Article 17 letters a and c pursuant to paragraph 4 is extended until 31 December 2023.[^112]
 
-<sup>8</sup> The term of application of Article 9 letter c is extended until 31 December 2031.[^90]
+<sup>8</sup> The term of application of Article 9 letter c is extended until 31 December 2031.[^113]
 
-<sup>9</sup> In derogation from paragraph 2, Article 17 letter e comes into force with retrospective effect on 1 September 2020 and applies until 31 December 2021.[^91]
+<sup>9</sup> In derogation from paragraph 2, Article 17 letter e comes into force with retrospective effect on 1 September 2020 and applies until 31 December 2021.[^114]
 
-<sup>10</sup> The term of application of Article 15 in accordance with paragraph 5 is extended until 31 December 2021.[^92]
+<sup>10</sup> The term of application of Article 15 in accordance with paragraph 5 is extended until 31 December 2021.[^115]
+
+<sup>11</sup> The term of application of Article 15 in accordance with paragraph 10 is extended until 31 December 2022.[^116]
 
 [^1]: SR 101
 [^2]: BBl 2020 6563
 [^3]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^4]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines) (AS 2020 5821; BBl 2020 8819). Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^5]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^6]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^7]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
-[^8]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^9]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
-[^10]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^11]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^12]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^13]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^14]: TTIQ = Testing, Tracing, Isolation, Quarantine
-[^15]: SR 822.11
-[^16]: SR 832.20
-[^17]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^18]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^19]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^20]: SR 142.20
-[^21]: SR 142.31
-[^22]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
-[^23]: German version corrected by the FA Drafting Committee on 15 Oct. 2021, published on 19 Oct. 2021 (AS 2021 619).
-[^24]: Art. 8 applies until the provisions on the conduct of general meetings in the Amendment of 19 June 2020 to the Swiss Code of Obligations (Company Law) comes into force, but at the latest until 31 Dec. 2023 (AS 2021 354).
-[^25]: SR 210
-[^26]: SR 220
-[^27]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^28]: SR 281.1
-[^29]: SR 220
-[^30]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Nov. 2020 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^31]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^32]: Second sentence amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^33]: Third sentence amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^34]: Third sentence inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^35]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 30 April 2022 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
-[^36]: SR 172.056.1
-[^37]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^38]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^39]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^40]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines) (AS 2020 5821; BBl 2020 8819). Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^41]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^42]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^43]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^44]: SR 642.11
-[^45]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^46]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^47]: AS 2020 1077 1207 1233 3799
-[^48]: SR 951.26
-[^49]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^50]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^51]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^52]: Repealed by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), with effect from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^53]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^54]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^55]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines) (AS 2020 5821; BBl 2020 8819). Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^56]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^57]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2031 (AS 2020 5821; BBl 2020 8819).
-[^58]: SR 831.10
-[^59]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^60]: Amended by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
-[^61]: Repealed by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), with effect from 1 Jan 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^62]: Sixth sentence inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^63]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^64]: Third sentence inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^65]: SR 616.1
-[^66]: Amended by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
-[^67]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^68]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^69]: SR 783.0
-[^70]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^71]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^72]: Second sentence amended by No I of the FA of 19 March 2021 Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 April 2021 to 31 dic. 2021 (AS 2021 153 354; BBl 2021 285).
-[^73]: SR 830.1
-[^74]: SR 837.0
-[^75]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Sept. 2020 to 31 Dec. 2023 (AS 2020 5821; BBl 2020 8819).
-[^76]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^77]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^78]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
-[^79]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
-[^80]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
-[^81]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285 1093). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
-[^82]: SR 837.0
-[^83]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021, para. 1 in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2021 153 354; BBl 2021 285).
-[^84]: SR 837.0
-[^85]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
-[^86]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
-[^87]: The amendments may be consulted under AS 2020 3835.
-[^88]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^89]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^90]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^91]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2021 (AS 2020 5821; BBl 2020 8819).
-[^92]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
+[^4]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines) (AS 2020 5821; BBl 2020 8819). Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2031 (AS 2021 153, 878 No II para. 3; BBl 2021 285, 2515).
+[^5]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2031 (AS 2021 153, 878 No II para. 3; BBl 2021 285, 2515).
+[^6]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153, 878 No II para. 2; BBl 2021 285, 2515).
+[^7]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force since 19 June 2021 (AS 2021 354; BBl 2021 1093).
+[^8]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^9]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^10]: In force until 31 Dec. 2022, with the exception of para. 7 let. d (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^11]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
+[^12]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^13]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events) (AS 2021 153; BBl 2021 285). Amended by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^14]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^15]: Amended by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^16]: In force until 31 Dec. 2022 (AS 2021 153).
+[^17]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^18]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153, 878 No II para. 2; BBl 2021 285, 2515).
+[^19]: Amended by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^20]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153, 878 No II para. 2; BBl 2021 285, 2515).
+[^21]: TTIQ = Testing, Tracing, Isolation, Quarantine
+[^22]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^23]: SR 822.11
+[^24]: SR 832.20
+[^25]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^26]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^27]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153, 878 No II para. 2; BBl 2021 285, 2515).
+[^28]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^29]: SR 142.20
+[^30]: SR 142.31
+[^31]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^32]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
+[^33]: German version corrected by the FA Drafting Committee on 15 Oct. 2021, published on 19 Oct. 2021 (AS 2021 619).
+[^34]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^35]: Art. 8 applies until the provisions on the conduct of general meetings in the Amendment of 19 June 2020 to the Swiss Code of Obligations (Company Law) comes into force, but at the latest until 31 Dec. 2023 (AS 2021 354).
+[^36]: SR 210
+[^37]: SR 220
+[^38]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
+[^39]: SR 281.1
+[^40]: SR 220
+[^41]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^42]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 1 Nov. 2020 (AS 2021 153; BBl 2021 285).
+[^43]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^44]: Second sentence amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^45]: Third sentence amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
+[^46]: Third sentence inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^47]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153, 878 No II para. 2; BBl 2021 285, 2515). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
+[^48]: Amended by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^49]: SR 172.056.1
+[^50]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^51]: SR 943.11
+[^52]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^53]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^54]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^55]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^56]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines) (AS 2020 5821; BBl 2020 8819). Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^57]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^58]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^59]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^60]: SR 642.11
+[^61]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^62]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^63]: AS 2020 1077 1207 1233 3799
+[^64]: SR 951.26
+[^65]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^66]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^67]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^68]: Repealed by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), with effect from 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^69]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^70]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^71]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines) (AS 2020 5821; BBl 2020 8819). Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^72]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^73]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2031 (AS 2020 5821; BBl 2020 8819).
+[^74]: SR 831.10
+[^75]: Amended by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2031 (AS 2021 878; BBl 2021 2515).
+[^76]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 30 June 2022 (AS 2020 5821; 2021 878 No II para. 1; BBl 2020 8819; 2021 2515).
+[^77]: Amended by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 30 June 2022 (AS 2021 354, 878 No II para. 1; BBl 2021 1093, 2515).
+[^78]: Repealed by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), with effect from 1 Jan 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
+[^79]: Sixth sentence inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 30 June 2022 (AS 2021 153, 878 No II para. 1; BBl 2021 285; 2021 2515).
+[^80]: Amended by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 30 June 2022 (AS 2021 153, 878 No II para. 1; BBl 2021 285; 2021 2515).
+[^81]: Third sentence inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 30 June 2022 (AS 2021 153, 878 No II para. 1; BBl 2021 285; 2021 2515).
+[^82]: SR 616.1
+[^83]: Amended by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 to 31 Dec. 2027 (AS 2021 878; BBl 2021 2515).
+[^84]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 1 Jan 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
+[^85]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 30 June 2022 (AS 2021 153, 878 No II para. 1; BBl 2021 285; 2021 2515).
+[^86]: SR 783.0
+[^87]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^88]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 20 March 2021 (AS 2021 153; BBl 2021 285).
+[^89]: Applies until 31 Dec. 2022 (Art. 21 para. 11).
+[^90]: Second sentence amended by No I of the FA of 19 March 2021 Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force since 1 April 2021 (AS 2021 153, 354; BBl 2021 285).
+[^91]: SR 830.1
+[^92]: SR 837.0
+[^93]: Amended by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Sept. 2020 to 31 Dec. 2023 (AS 2020 5821; BBl 2020 8819).
+[^94]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^95]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
+[^96]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2022 (AS 2020 5821, 2021 878 No II para. 2; BBl 2020 8819, 2021 2515).
+[^97]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from Sept. 2020 to 31 Dec. 2022 (AS 2020 5821; 2021 878 No II para. 2; BBl 2020 8819; 2021 2515)
+[^98]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
+[^99]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
+[^100]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
+[^101]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Dec. 2020 to 31 Dec. 2022 (AS 2020 5821; 2021 153, 878 No II para. 2; BBl 2020 8819; 2021 285, 1093, 2515). Correction by the FA Drafting Committee dated 25 Aug. 2021, published 2 Sept. 2021 (AS 2021 527).
+[^102]: SR 837.0
+[^103]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events) (AS 2021 153, 354; BBl 2021 285). Amended by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^104]: SR 837.0
+[^105]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
+[^106]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March to 31 Dec. 2022 (AS 2021 153, 878 No II para. 2; BBl 2021 285, 2515).
+[^107]: In force until 31 Dec. 2031 (AS 2021 878 No II para. 3; BBl 2021 2515).
+[^108]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2031 (AS 2021 878; BBl 2021 2515).
+[^109]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
+[^110]: The amendments may be consulted under AS 2020 3835.
+[^111]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^112]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^113]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^114]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^115]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
+[^116]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
