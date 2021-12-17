@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG)"
 short: "AVIG"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20210701-de-xml-2.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20211218/de/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20211218-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die obligatorische Arbeitslosenversicherung <br>und die I
 
 (Arbeitslosenversicherungsgesetz, AVIG)
 
-vom 25. Juni 1982 (Stand am 1. Juli 2021)
+vom 25. Juni 1982 (Stand am 18. Dezember 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -64,7 +64,7 @@ Für die Arbeitslosenversicherung (Versicherung) ist beitragspflichtig:
 
 Von der Beitragspflicht ausgenommen sind:
 
-- a. ...[^15]
+- a. …[^15]
 - b.[^16] mitarbeitende Familienglieder nach Artikel 1*a* Absatz 2 Buchstaben a und b des Bundesgesetzes vom 20. Juni 1952[^17] über die Familienzulagen in der Landwirtschaft, die den selbstständigen Landwirten gleichgestellt sind;
 - c.[^18] Arbeitnehmer ab Ende des Monats, in dem sie das Rentenalter nach Artikel 21 AHVG erreichen;
 - d.[^19] Arbeitgeber für Lohnzahlungen an Personen nach den Buchstaben b und c;
@@ -118,7 +118,7 @@ Zur Verhütung und Bekämpfung der Arbeitslosigkeit leistet die Versicherung fin
 Die Versicherung richtet folgende Leistungen aus:
 
 - a. Arbeitslosenentschädigung;
-- b. ...[^33]
+- b. …[^33]
 - c. Kurzarbeitsentschädigung;
 - d. Schlechtwetterentschädigung;
 - e. Entschädigung bei Zahlungsunfähigkeit des Arbeitgebers (Insolvenzentschädigung).
@@ -206,7 +206,7 @@ Als teilweise arbeitslos gilt, wer:
 
 <sup>1</sup> Der Arbeitsausfall ist anrechenbar, wenn er einen Verdienstausfall zur Folge hat und mindestens zwei aufeinander folgende volle Arbeitstage dauert.
 
-<sup>2</sup> ...[^41]
+<sup>2</sup> …[^41]
 
 <sup>3</sup> Nicht anrechenbar ist ein Arbeitsausfall, für den dem Arbeitslosen Lohnansprüche oder wegen vorzeitiger Auflösung des Arbeitsverhältnisses Entschädigungsansprüche zustehen.
 
@@ -239,7 +239,7 @@ Angerechnet werden auch:
 - c.[^48] Zeiten, in denen der Versicherte zwar in einem Arbeitsverhältnis steht, aber wegen Krankheit (Art. 3 ATSG[^49]) oder Unfalls (Art. 4 ATSG) keinen Lohn erhält und daher keine Beiträge bezahlt;
 - d.[^50] Arbeitsunterbrüche wegen Mutterschaft (Art. 5 ATSG), soweit sie durch Arbeitnehmerschutzbestimmungen vorgeschrieben oder gesamtarbeitsvertraglich vereinbart sind.
 
-<sup>2</sup> <sup>bis</sup><sup>–2</sup><sup>ter</sup> ...[^51]
+<sup>2</sup> <sup>bis</sup><sup>–2</sup><sup>ter</sup> …[^51]
 
 <sup>3</sup> Um den ungerechtfertigten gleichzeitigen Bezug von Altersleistungen der beruflichen Vorsorge und von Arbeitslosenentschädigung zu verhindern, kann der Bundesrat die Anrechnung von Beitragszeiten für diejenigen Personen abweichend regeln, die vor Erreichen des Rentenalters nach Artikel 21 Absatz 1 AHVG[^52] pensioniert wurden, jedoch weiterhin als Arbeitnehmer tätig sein wollen.[^53]
 
@@ -261,9 +261,9 @@ Von der Erfüllung der Beitragszeit befreit sind Personen, die innerhalb der Rah
 
 <sup>3</sup> Schweizer, die nach einem Auslandaufenthalt von über einem Jahr in einem Staat, der sowohl ausserhalb der Europäischen Gemeinschaft als auch der Europäischen Freihandelsassoziation (EFTA) liegt, in die Schweiz zurückkehren, sind während eines Jahres von der Erfüllung der Beitragszeit befreit, sofern sie sich über eine entsprechende Beschäftigung als Arbeitnehmer im Ausland ausweisen können und während mindestens sechs Monaten in der Schweiz eine beitragspflichtige Beschäftigung ausgeübt haben.[^61] Unter den gleichen Voraussetzungen sind Angehörige von Staaten der Europäischen Gemeinschaft und der EFTA, deren Niederlassungsbewilligung nicht erloschen ist, von der Erfüllung der Beitragszeit befreit. Der Bundesrat bestimmt zudem, unter welchen Voraussetzungen Ausländer, die nicht Angehörige eines Staates der Europäischen Gemeinschaft oder der EFTA sind, und deren Niederlassungsbewilligung nicht erloschen ist, nach einem Auslandaufenthalt von über einem Jahr von der Erfüllung der Beitragszeit befreit sind.[^62]
 
-<sup>4</sup> ...[^63]
+<sup>4</sup> …[^63]
 
-<sup>5</sup> <sup>–</sup><sup>5</sup><sup>bis</sup> ...[^64]
+<sup>5</sup> <sup>–</sup><sup>5</sup><sup>bis</sup> …[^64]
 
 ###### Art. 15 Vermittlungsfähigkeit
 
@@ -335,9 +335,9 @@ Der Anspruch beginnt nach einer Wartezeit von fünf Tagen kontrollierter Arbeits
 
 <sup>3</sup> Wird der Versicherte arbeitslos im Anschluss an eine Saisontätigkeit oder an eine Tätigkeit in einem Beruf, in dem häufig wechselnde oder befristete Anstellungen üblich sind, so wird der Arbeitsausfall während einer vom Bundesrat bestimmten Wartezeit nicht angerechnet.[^79]
 
-<sup>4</sup> ...[^80]
+<sup>4</sup> …[^80]
 
-<sup>5</sup> ...[^81]
+<sup>5</sup> …[^81]
 
 ###### Art. 18a[^82] Kontrollperiode
 
@@ -363,7 +363,7 @@ Der Bundesrat regelt, wie der Entschädigungsanspruch für Personen bestimmt wir
 
 <sup>3</sup> Der Anspruch erlischt, wenn er nicht innert dreier Monate nach dem Ende der Kontrollperiode, auf die er sich bezieht, geltend gemacht wird. Unzustellbare Entschädigungen verfallen drei Jahre nach dem Ende der Kontrollperiode.
 
-<sup>4</sup> ...[^86]
+<sup>4</sup> …[^86]
 
 ###### Art. 21 Form der Arbeitslosenentschädigung
 
@@ -388,7 +388,7 @@ Ein Taggeld in der Höhe von 70 Prozent des versicherten Verdienstes erhalten Ve
 
 <sup>3</sup> Der Bundesrat passt den Mindestansatz nach Absatz 2 Buchstabe b in der Regel alle zwei Jahre auf Beginn des Kalenderjahres nach den Grundsätzen der AHV an.[^92]
 
-<sup>4</sup> und <sup>5</sup> ...[^93]
+<sup>4</sup> und <sup>5</sup> …[^93]
 
 ###### Art. 22a[^94] Beiträge an die Sozialversicherungen
 
@@ -412,15 +412,15 @@ Ein Taggeld in der Höhe von 70 Prozent des versicherten Verdienstes erhalten Ve
 
 <sup>3bis</sup> Nicht versichert ist auch ein Verdienst, den eine Person durch Teilnahme an einer von der öffentlichen Hand finanzierten arbeitsmarktlichen Massnahme erzielt. Ausgenommen sind Massnahmen nach den Artikeln 65 und 66*a*.[^105]
 
-<sup>4</sup> ...[^106]
+<sup>4</sup> …[^106]
 
-<sup>5</sup> ...[^107]
+<sup>5</sup> …[^107]
 
 ###### Art. 24[^108] Anrechnung von Zwischenverdienst
 
 <sup>1</sup> Als Zwischenverdienst gilt jedes Einkommen aus unselbstständiger oder selbstständiger Erwerbstätigkeit, das der Arbeitslose innerhalb einer Kontrollperiode erzielt. Der Versicherte hat Anspruch auf Ersatz des Verdienstausfalls. Der anzuwendende Entschädigungssatz bestimmt sich nach Artikel 22. Der Bundesrat regelt, wie das Einkommen aus selbstständiger Erwerbstätigkeit ermittelt wird.[^109]
 
-<sup>2</sup> ...[^110]
+<sup>2</sup> …[^110]
 
 <sup>3</sup> Als Verdienstausfall gilt die Differenz zwischen dem in der Kontrollperiode erzielten Zwischenverdienst, mindestens aber dem berufs- und ortsüblichen Ansatz für die betreffende Arbeit, und dem versicherten Verdienst. Ein Nebenverdienst (Art. 23 Abs. 3) bleibt unberücksichtigt.
 
@@ -455,7 +455,7 @@ Die versicherte Person hat Anspruch auf:
 
 <sup>4</sup> Anspruch auf höchstens 90 Taggelder haben Personen, die von der Erfüllung der Beitragszeit befreit sind.[^119]
 
-<sup>5</sup> ...[^120]
+<sup>5</sup> …[^120]
 
 <sup>5bis</sup> Anspruch auf höchstens 200 Taggelder haben Personen bis zum zurückgelegten 25. Altersjahr ohne Unterhaltspflichten gegenüber Kindern.[^121]
 
@@ -463,7 +463,7 @@ Die versicherte Person hat Anspruch auf:
 
 <sup>1</sup> Versicherte, die wegen Krankheit (Art. 3 ATSG[^122]), Unfall (Art. 4 ATSG) oder Schwangerschaft vorübergehend nicht oder nur vermindert arbeits- und vermittlungsfähig sind und deshalb die Kontrollvorschriften nicht erfüllen können, haben, sofern sie die übrigen Anspruchsvoraussetzungen erfüllen, Anspruch auf das volle Taggeld. Dieser dauert längstens bis zum 30. Tag nach Beginn der ganzen oder teilweisen Arbeitsunfähigkeit und ist innerhalb der Rahmenfrist auf 44 Taggelder beschränkt.[^123]
 
-<sup>1bis</sup> ...[^124]
+<sup>1bis</sup> …[^124]
 
 <sup>2</sup> Taggelder der Kranken- oder Unfallversicherung, die Erwerbsersatz darstellen, werden von der Arbeitslosenentschädigung abgezogen.[^125]
 
@@ -652,13 +652,13 @@ Der Arbeitgeber reicht der Kasse ein:
 
 ###### Art. 41 Zwischenbeschäftigung
 
-<sup>1</sup> und <sup>2</sup> ...[^158]
+<sup>1</sup> und <sup>2</sup> …[^158]
 
 <sup>3</sup> Der Arbeitnehmer muss das während der Kurzarbeit durch Zwischenbeschäftigung oder selbständige Tätigkeit erzielte Einkommen dem Arbeitgeber mitteilen. Dieser benachrichtigt die Kasse.
 
 <sup>4</sup> Der Bundesrat bestimmt, auf welche Weise und in welchem Umfange das durch Zwischenbeschäftigung erzielte Einkommen bei der Festlegung des anrechenbaren Verdienstausfalles berücksichtigt wird.
 
-<sup>5</sup> ...[^159]
+<sup>5</sup> …[^159]
 
 ## Viertes Kapitel: Schlechtwetterentschädigung
 
@@ -691,7 +691,7 @@ Der Arbeitsausfall ist anrechenbar, wenn:
 
 <sup>4</sup> Als Abrechnungsperiode gilt ein Zeitraum von einem Monat oder von vier zusammenhängenden Wochen.
 
-<sup>5</sup> ...[^164]
+<sup>5</sup> …[^164]
 
 ###### Art. 43a[^165] Nicht anrechenbarer Arbeitsausfall
 
@@ -716,7 +716,7 @@ Die Bemessung der Entschädigung richtet sich nach Artikel 34.
 
 <sup>1</sup> Der Bundesrat regelt das Meldeverfahren.[^169]
 
-<sup>2–3</sup> ...[^170]
+<sup>2–3</sup> …[^170]
 
 <sup>4</sup> Hat die kantonale Amtsstelle Zweifel an der Anrechenbarkeit des Arbeitsausfalles, so nimmt sie die geeigneten Abklärungen vor. Erachtet sie den Arbeitsausfall als nicht anrechenbar oder ist er zu spät gemeldet worden, so erhebt sie durch Verfügung Einspruch gegen die Auszahlung der Schlechtwetterentschädigung. Sie benachrichtigt in jedem Fall den Arbeitgeber und die von ihm bezeichnete Kasse.
 
@@ -903,7 +903,7 @@ Die Versicherung gewährt zudem:
 
 ### 2. Abschnitt: Bildungsmassnahmen[^201]
 
-###### Art. 60[^202] ...[^203]
+###### Art. 60[^202] …[^203]
 
 <sup>1</sup> Als Bildungsmassnahmen gelten namentlich individuelle oder kollektive Kurse zur Umschulung, Weiterbildung oder Eingliederung sowie Übungsfirmen und Ausbildungspraktika.
 
@@ -946,7 +946,7 @@ Als Beschäftigungsmassnahmen gelten namentlich vorübergehende Beschäftigungen
 
 ###### Art. 64b Umfang der Leistungen
 
-<sup>1</sup> ...[^212]
+<sup>1</sup> …[^212]
 
 <sup>2</sup> Der Bundesrat kann für die vorübergehende Beschäftigung im Rahmen von Berufspraktika Minimalvorschriften über die finanzielle Beteiligung der Arbeitgeber erlassen.
 
@@ -956,7 +956,7 @@ Als Beschäftigungsmassnahmen gelten namentlich vorübergehende Beschäftigungen
 
 Versicherten, deren Vermittlung erschwert ist, können für die Einarbeitung in einem Betrieb bei vermindertem Lohn Einarbeitungszuschüsse gewährt werden, wenn:[^215]
 
-- a. ...[^216]
+- a. …[^216]
 - b. der verminderte Lohn mindestens der während der Einarbeitungszeit erbrachten Arbeitsleistung entspricht und
 - c. der Versicherte nach der Einarbeitung mit einer Anstellung zu orts- und branchenüblichen Bedingungen, allenfalls unter Berücksichtigung einer dauernd verminderten Leistungsfähigkeit, rechnen kann.
 
@@ -980,7 +980,7 @@ Versicherten, deren Vermittlung erschwert ist, können für die Einarbeitung in 
 
 Die Versicherung kann Zuschüsse an eine höchstens dreijährige Ausbildung von Versicherten gewähren, welche:
 
-- a. ...[^226]
+- a. …[^226]
 - b. mindestens 30 Jahre alt sind; und
 - c.[^227] über keine abgeschlossene oder in der Schweiz anerkannte berufliche Ausbildung verfügen oder in ihrem erlernten Beruf erhebliche Schwierigkeiten haben, eine Stelle zu finden.
 
@@ -1045,7 +1045,7 @@ Der Beitrag an Wochenaufenthalter deckt Kosten, die dem Versicherten dadurch ent
 Versicherte können die Unterstützung nach Artikel 71*a* Absatz 1 beanspruchen, wenn sie:
 
 - a.[^246] ohne eigenes Verschulden arbeitslos sind;
-- b. ...[^247]
+- b. …[^247]
 - c. mindestens 20 Jahre alt sind; und
 - d. ein Grobprojekt zur Aufnahme einer wirtschaftlich tragfähigen und dauerhaften selbständigen Erwerbstätigkeit vorweisen.
 
@@ -1130,7 +1130,7 @@ Mit der Durchführung der Versicherung sind beauftragt:
 
 <sup>2</sup> Träger der Kasse ist der Kanton.
 
-<sup>3</sup> ...[^267]
+<sup>3</sup> …[^267]
 
 <sup>4</sup> Mehrere Kantone können mit Zustimmung des Staatssekretariats für Wirtschaft (SECO)[^268] für ihre Gebiete eine gemeinsame öffentliche Kasse führen.
 
@@ -1218,13 +1218,13 @@ Die Ausgleichsstelle:
 - f.[^287] entscheidet über Ersatzansprüche des Bundes gegenüber dem Träger, dem Kanton, dem Arbeitgeber und der AHV-Ausgleichskasse (Art. 82, 85*d*, 88 und 89*a*);
 - g. weist den Kassen nach den Vorschriften dieses Gesetzes und der Verordnung die nötigen Mittel aus dem Ausgleichsfonds zu;
 - h.[^288] trifft Vorkehren zur Verhinderung ungerechtfertigter Bezüge und setzt dazu bei andauernder und erheblicher Arbeitslosigkeit ausserordentliche Inspektoren ein;
-- i.[^289] ...
+- i.[^289] …
 - k.[^290] trifft die Entscheide nach Artikel 59*c* Absatz 3 und richtet die Beiträge nach den Artikeln 62 und 64*b* aus;
 - l. überwacht die Entscheide der kantonalen Amtsstellen;
 - [tab] m.[^291] entscheidet über die Anrechenbarkeit von Verwaltungskosten der Kassen, der kantonalen Amtsstelle, der Regionalen Arbeitsvermittlungszentren und der Logistikstellen für arbeitsmarktliche Massnahmen;
 - n. sorgt für die Koordination mit den übrigen Sozialversicherungen;
 - [tab] n<sup>bis</sup>.[^292] sorgt zusammen mit den Kantonen für die Zusammenarbeit im Rahmen des EURES-Netzes (European Employment Services) nach Artikel 11 des Anhangs I zum Abkommen vom 21. Juni 1999[^293] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen);
-- o.[^294] ...
+- o.[^294] …
 - p.[^295] koordiniert die Durchführung von arbeitsmarktlichen Massnahmen und kann solche konzeptionell vorbereiten;
 - q.[^296] trifft Vorkehren zur Anwendung von Artikel 59*a*;
 - r.[^297] entscheidet in Abweichung von Artikel 35 ATSG[^298] Streitigkeiten über die örtliche Zuständigkeit der kantonalen Amtsstellen;
@@ -1291,7 +1291,7 @@ Die kantonalen Amtsstellen:
 - j.[^312] erstatten der Ausgleichsstelle zuhanden der Aufsichtskommission periodisch Bericht über ihre Entscheide im Bereich der arbeitsmarktlichen Massnahmen;
 - k.[^313] legen nach den Weisungen der Ausgleichsstelle zuhanden der Aufsichtskommission periodisch Rechnung ab über die Verwaltungskosten der kantonalen Amtsstelle, der Regionalen Arbeitsvermittlungszentren und der Logistikstellen für arbeitsmarktliche Massnahmen.
 
-<sup>2</sup> ...[^314]
+<sup>2</sup> …[^314]
 
 ###### Art. 85a[^315]
 
@@ -1414,7 +1414,7 @@ Die Arbeitgeber:
 
 <sup>3</sup> Der Schadenersatzanspruch verjährt nach den Bestimmungen des Obligationenrechts[^337] über die unerlaubten Handlungen.[^338]
 
-<sup>4</sup> ...[^339]
+<sup>4</sup> …[^339]
 
 <sup>5</sup> Die Haftung nach Artikel 78 ATSG ist ausgeschlossen.[^340]
 
@@ -1456,7 +1456,7 @@ Die Versicherung wird finanziert durch:
 
 <sup>2</sup> Zur Förderung der Wiedereingliederung inländischer Arbeitskräfte wird die Beteiligung des Bundes für den Zeitraum von 2020 bis 2022 um 69,5 Millionen Franken pro Jahr erhöht.[^351]
 
-<sup>3</sup> Der Bund leistet in den Jahren 2020 und 2021 jeweils einen ausserordentlichen Beitrag an den Ausgleichsfonds. Die Gesamtsummen der ausserordentlichen Beiträge für die Jahre 2020 und 2021 bemessen sich nach den Aufwendungen für die Kurzarbeitsentschädigung für die Abrechnungsperioden des jeweiligen Jahres.[^352]
+<sup>3</sup> Der Bund leistet in den Jahren 2020, 2021 und 2022 jeweils einen ausserordentlichen Beitrag an den Ausgleichsfonds. Die Gesamtsummen der ausserordentlichen Beiträge für die Jahre 2020, 2021 und 2022 bemessen sich nach den Aufwendungen für die Kurzarbeitsentschädigung für die Abrechnungsperioden des jeweiligen Jahres.[^352]
 
 <sup>4</sup> Ist vorauszusehen, dass der Schuldenstand des Ausgleichsfonds Ende des Jahres 2021 2,5 Prozent der von der Beitragspflicht erfassten Lohnsumme überschreiten wird, und ist diese Überschreitung auf die Covid-19-Epidemie zurückzuführen, so kann der Bund einen ausserordentlichen Beitrag an den Ausgleichsfonds leisten.[^353]
 
@@ -1568,11 +1568,11 @@ Folgende Personen können sich auf der Zugangsplattform für elektronische Diens
 - b. arbeitssuchende Personen für die Anmeldung und die Beratung durch das RAV;
 - c. Arbeitgeber für die Geltendmachung von Leistungen nach den Artikeln 31 und 42 sowie für die Erfüllung ihrer Pflichten nach Artikel 88 Absatz 1.[^394]
 
-<sup>2</sup> ...[^395]
+<sup>2</sup> …[^395]
 
 <sup>2bis</sup> Soweit es für den Vollzug dieses Gesetzes und des AVG notwendig ist, dürfen Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zwischen den Informationssystemen der Arbeitslosenversicherung (Art. 83 Abs. 1<sup>bis</sup>) und den Informationssystemen der öffentlichen Arbeitsvermittlung (Art. 35 AVG) ausgetauscht werden.[^396]
 
-<sup>2ter</sup> ...[^397]
+<sup>2ter</sup> …[^397]
 
 <sup>3</sup> Der Bundesrat regelt die Verantwortung für den Datenschutz, die zu erfassenden Daten und deren Aufbewahrungsfristen, den Zugriff auf die Daten, die Organisation und den Betrieb der Informationssysteme, die Zusammenarbeit zwischen den in Absatz 1 aufgeführten Behörden und die Datensicherheit.
 
@@ -1607,7 +1607,7 @@ Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Organe, die mi
   - 5. Steuerbehörden, wenn die Daten für die Anwendung der Steuergesetze erforderlich sind,
   - 6.[^414] den Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 ZGB[^415];
   - 7.[^416] den Ausländerbehörden, wenn die Daten für den Vollzug des AIG sowie zum Vollzug des Abkommens vom 21. Juni 1999[^417] zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit samt Anhängen und Protokollen sowie der dazugehörigen schweizerischen Ausführungsgesetzgebung notwendig sind,
-  - 8.[^418] ...[^419]
+  - 8.[^418] …[^419]
 
 <sup>2</sup> Die zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den betroffenen Behörden des Bundes, der Kantone und der Gemeinden nach den Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005[^420] gegen die Schwarzarbeit bekannt gegeben werden.[^421]
 
@@ -1738,7 +1738,7 @@ Die Kantone:
 - f.[^456] sorgen für eine wirksame Zusammenarbeit der für die Versicherung und für die Arbeitsvermittlung zuständigen Stellen;
 - g.[^457] bezeichnen fünf Feiertage, für die nach Artikel 19[^458] Anspruch auf Arbeitslosenentschädigung besteht.
 
-<sup>3</sup> ...[^459]
+<sup>3</sup> …[^459]
 
 ## Zweites Kapitel: Änderung, Aufhebung und Verlängerung bisherigen Rechts
 
@@ -1748,17 +1748,17 @@ Die Kantone:
 
 ###### Art. 115 Versicherungsvertragsgesetz
 
-...[^461]
+…[^461]
 
 ###### Art. 116[^462]
 
 ###### Art. 117 Obligationenrecht
 
-...[^463]
+…[^463]
 
 ###### Art. 117a[^464] Bundesgesetz über die berufliche Alters‑, Hinterlassenen- und <br>Invalidenvorsorge
 
-...[^465]
+…[^465]
 
 ### 2. Abschnitt: Aufhebung bisherigen Rechts
 
@@ -1775,7 +1775,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Die aufgehobenen Bestimmungen gelten weiterhin für Tatsachen, die vor dem Inkrafttreten dieses Gesetzes eingetreten sind.
 
-### 3. Abschnitt: ...
+### 3. Abschnitt: …
 
 ###### Art. 119[^471]
 
@@ -2191,7 +2191,7 @@ Bis zum Jahresende, an welchem das Eigenkapital des Ausgleichsfonds abzüglich d
 [^349]: Fassung gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003 (AS 2003 1728; BBl 2001 2245).
 [^350]: Eingefügt durch Ziff. I des BG vom 22. März 2002 (AS 2003 1728; BBl 2001 2245). Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. April 2011 (AS 2011 1167; BBl 2008 7733).
 [^351]: Eingefügt durch Ziff. I 3 des BG vom 30. Sept. 2011 über Massnahmen zur Abfederung der Frankenstärke und zur Verbesserung der Wettbewerbsfähigkeit (AS 2011 4497; BBl 2011 6749). Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Juli 2021 (AS 2021 373; BBl 2019 8251).
-[^352]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020 (Zusatzfinanzierung Arbeitslosenversicherung) (AS 2020 3847; BBl 2020 6685). Fassung gemäss Ziff. I des BG vom 19. März 2021 (Ausserordentlicher Beitrag 2021 an den Ausgleichsfonds), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 154; BBl 2021 285).
+[^352]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020 (Zusatzfinanzierung Arbeitslosenversicherung) (AS 2020 3847; BBl 2020 6685). Fassung gemäss Ziff. III 4 des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).
 [^353]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020 (Zusatzfinanzierung Arbeitslosenversicherung), in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3847; BBl 2020 6685).
 [^354]: Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Juli 2003 (AS 2003 1728; BBl 2001 2245).
 [^355]: [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471,2003 535, 3543 Anhang Ziff. II 7 4265 5191, 2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute das Finanzhaushaltgesetz vom 7. Oktober 2005 (SR 611.0).
