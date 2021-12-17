@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211214/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211214-it-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211218/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211218-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia <br>di COVID-19 nella
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 14 dicembre 2021) (Stato 14 dicembre 2021)
+del 23 giugno 2021 (Stato 18 dicembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -161,8 +161,9 @@ Le persone sottoposte alla quarantena dei contatti possono concluderla anticipat
 
 - a.
   la persona presenta all’autorità cantonale competente il risultato negativo di una delle seguenti analisi, purché l’analisi sia stata eseguita al più presto il settimo giorno di quarantena:
-  - [tab] 1. analisi di biologia molecolare per il SARS-CoV-2,
-  - [tab] 2. test rapido SARS-CoV-2 secondo lo standard diagnostico;
+  - 1. analisi di biologia molecolare per il SARS-CoV-2,
+  - 2.[^20] test rapido SARS-CoV-2 per uso professionale,
+  - 3.[^21] analisi immunologica di laboratorio degli antigeni SARS-CoV-2;
 - b. l’autorità cantonale competente acconsente alla conclusione anticipata della quarantena.
 
 <sup>3</sup> Le persone a partire dai 12 anni che concludono anticipatamente la quarantena dei contatti secondo il capoverso 2 devono portare una mascherina facciale e tenersi a una distanza di almeno 1,5 metri da altre persone al di fuori del proprio domicilio o del proprio alloggio sino al giorno in cui sarebbe dovuta durare la quarantena.
@@ -201,14 +202,14 @@ Il piano di protezione deve prevedere i seguenti provvedimenti:
 - b. provvedimenti concernenti il rispetto dell’obbligo di portare una mascherina facciale secondo l’articolo 6;
 - c. il rilevamento dei dati di contatto delle persone presenti secondo l’articolo 11, ove la presente ordinanza lo prescriva;
 - d. rovvedimenti concernenti le persone che secondo l’articolo 6 capoverso 2 non devono portare una mascherina facciale;
-- e. provvedimenti concernenti il rispetto della distanza, a meno che per le persone a partire dai 16 anni l’accesso non sia limitato alle persone con un certificato.[^20]
+- e. provvedimenti concernenti il rispetto della distanza, a meno che per le persone a partire dai 16 anni l’accesso non sia limitato alle persone con un certificato.[^22]
 
 <sup>3</sup>
 
 Se per le persone a partire dai 16 anni l’accesso è limitato alle persone con un certificato, il piano di protezione deve contenere in aggiunta i seguenti provvedimenti:
 
 - a. provvedimenti per l’attuazione della limitazione dell’accesso;
-- b.[^21] ... [^22]
+- b.[^23] ... [^24]
 
 <sup>4</sup> Le prescrizioni secondo i capoversi 2 e 3 sono precisate nell’allegato 1.
 
@@ -230,23 +231,23 @@ Per strutture della ristorazione, bar e club nei quali la consumazione avviene s
 
 - a. i gestori devono limitare l’accesso ai luoghi chiusi a persone con un certificato per persone a partire dai 16 anni. I gestori devono provvedere a un’aerazione efficace dei locali. Per gli ospiti vige l’obbligo di stare seduti, salvo che l’accesso sia limitato a persone a partire dai 16 anni con un certificato di vaccinazione o guarigione;
 - b. i gestori possono limitare l’accesso alle aree esterne a persone con un certificato per persone a partire dal 16 anni. Se un gestore non prevede una limitazione dell’accesso alle aree esterne, tra gruppi di ospiti deve essere rispettata la distanza necessaria o devono essere installate barriere efficaci;
-- c. alle manifestazioni all’aperto alle quali l’accesso è limitato a persone con un certificato per persone a partire dai 16 anni, tale limitazione si applica anche alle aree esterne di strutture della ristorazione, bar e club appartenenti alla manifestazione.[^23]
+- c. alle manifestazioni all’aperto alle quali l’accesso è limitato a persone con un certificato per persone a partire dai 16 anni, tale limitazione si applica anche alle aree esterne di strutture della ristorazione, bar e club appartenenti alla manifestazione.[^25]
 
-<sup>2</sup> *...*[^24]
+<sup>2</sup> *...*[^26]
 
-<sup>3</sup> Le mense aziendali, le strutture della ristorazione nella zona di transito degli aeroporti nonché in strutture sociali, in particolare nei centri di consulenza, possono rinunciare a limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato. In questo caso devono prevedere misure di protezione adeguate, segnatamente il rispetto della distanza obbligatoria tra gli ospiti o gruppi di ospiti e l’obbligo di stare seduti durante la consumazione.[^25]
+<sup>3</sup> Le mense aziendali, le strutture della ristorazione nella zona di transito degli aeroporti nonché in strutture sociali, in particolare nei centri di consulenza, possono rinunciare a limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato. In questo caso devono prevedere misure di protezione adeguate, segnatamente il rispetto della distanza obbligatoria tra gli ospiti o gruppi di ospiti e l’obbligo di stare seduti durante la consumazione.[^27]
 
-<sup>4</sup> ...[^26]
+<sup>4</sup> ...[^28]
 
-###### Art. 13[^27] Disposizioni particolari per le discoteche e le sale da ballo e per le strutture culturali, ricreative, per il tempo libero e sportive
+###### Art. 13[^29] Disposizioni particolari per le discoteche e le sale da ballo e per le strutture culturali, ricreative, per il tempo libero e sportive
 
 <sup>1</sup> Le discoteche e le sale da ballo devono limitare l’accesso delle persone a partire dai 16 anni alle persone con un certificato e registrare i dati di contatto degli ospiti.
 
-<sup>2</sup> Nelle strutture culturali, ricreative, per il tempo libero e sportive accessibili al pubblico nelle quali non sono rese accessibili ai visitatori esclusivamente le aree esterne, per le persone a partire dai 16 anni l’accesso deve essere limitato a persone con un certificato.[^28]
+<sup>2</sup> Nelle strutture culturali, ricreative, per il tempo libero e sportive accessibili al pubblico nelle quali non sono rese accessibili ai visitatori esclusivamente le aree esterne, per le persone a partire dai 16 anni l’accesso deve essere limitato a persone con un certificato.[^30]
 
-<sup>3</sup> Le discoteche, le sale da ballo come anche le strutture secondo il capoverso 2, per le persone a partire dai 16 anni, possono limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione.[^29]
+<sup>3</sup> Le discoteche, le sale da ballo come anche le strutture secondo il capoverso 2, per le persone a partire dai 16 anni, possono limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione.[^31]
 
-###### Art. 14[^30] Manifestazioni all’aperto
+###### Art. 14[^32] Manifestazioni all’aperto
 
 <sup>1</sup> Alle manifestazioni all’aperto per le persone a partire dai 16 anni l’accesso deve essere limitato alle persone con un certificato. Per le persone a partire dai 16 anni gli organizzatori possono limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione.
 
@@ -259,9 +260,9 @@ Per strutture della ristorazione, bar e club nei quali la consumazione avviene s
 
 <sup>3</sup> Alle manifestazioni nella cerchia familiare e degli amici (manifestazioni private) a cui partecipano fino a 50 persone e che si svolgono all’aperto ma non in strutture accessibili al pubblico è possibile rinunciare alla limitazione dell’accesso e all’elaborazione e attuazione di un piano di protezione; si applica solamente l’articolo 4.
 
-###### Art. 14a[^31]
+###### Art. 14a[^33]
 
-###### Art. 15[^32] Manifestazioni in luoghi chiusi
+###### Art. 15[^34] Manifestazioni in luoghi chiusi
 
 <sup>1</sup> Alle manifestazioni in luoghi chiusi l’accesso deve essere limitato a persone con un certificato per persone a partire dai 16 anni. Per le persone a partire dai 16 anni gli organizzatori possono limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione.
 
@@ -283,14 +284,14 @@ A manifestazioni religiose, funerali, manifestazioni svolte nel quadro delle ord
 
 <sup>2</sup>
 
-L’autorizzazione è concessa se:[^33]
+L’autorizzazione è concessa se:[^35]
 
 - a. si può presumere che la situazione epidemiologica nel Cantone o nella regione interessata permetterà lo svolgimento;
 - b.
   si può presumere che al momento dello svolgimento della manifestazione il Cantone disporrà delle capacità necessarie per:
   - 1. identificare e informare le persone sospette contagiate secondo l’articolo 33 LEp,
   - 2. garantire un’assistenza sanitaria senza restrizioni sia ai pazienti COVID-19 sia agli altri pazienti; questo significa che possono essere eseguiti anche interventi non urgenti dal punto di vista medico;
-- c.[^34] l’organizzatore presenta un piano di protezione secondo l’articolo 10.
+- c.[^36] l’organizzatore presenta un piano di protezione secondo l’articolo 10.
 
 <sup>3</sup> Se una grande manifestazione si svolge in due o più Cantoni, è richiesta l’autorizzazione di ciascun Cantone. I Cantoni coordinano tra di loro le procedure.
 
@@ -305,11 +306,11 @@ Il Cantone revoca un’autorizzazione o emana ulteriori restrizioni se:
 
 ###### Art. 17 Disposizioni particolari per grandi manifestazioni: misure di protezione
 
-<sup>1</sup> L’accesso a una grande manifestazione è consentito alle persone a partire dai 16 anni se presentano un certificato. Per le persone a partire dai 16 anni gli organizzatori possono limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione.[^35]
+<sup>1</sup> L’accesso a una grande manifestazione è consentito alle persone a partire dai 16 anni se presentano un certificato. Per le persone a partire dai 16 anni gli organizzatori possono limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione.[^37]
 
 <sup>2</sup> I Cantoni possono accordare deroghe alla limitazione dell’accesso di cui al capoverso 1 per manifestazioni sportive all’aperto che si svolgono su percorsi più lunghi o su percorsi in terreno aperto e per le quali, a causa delle peculiarità locali, non sono possibili né controlli all’ingresso né sbarramenti.
 
-###### Art. 18[^36] Disposizioni particolari per le fiere specialistiche e le fiere aperte al pubblico
+###### Art. 18[^38] Disposizioni particolari per le fiere specialistiche e le fiere aperte al pubblico
 
 Alle fiere specialistiche e alle fiere aperte al pubblico si applica quanto segue:
 
@@ -325,30 +326,30 @@ Le seguenti manifestazioni non sono soggette ad alcuna limitazione del numero di
 
 - a. le assemblee degli organi legislativi federali, cantonali e comunali;
 - b. le assemblee inderogabili di enti di diritto pubblico;
-- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^37] sullo Stato ospite.
+- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^39] sullo Stato ospite.
 
 <sup>2</sup> Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono applicabili gli articoli 10 e 11.
 
 <sup>3</sup> Alle manifestazioni di cui ai capoversi 1 e 2 non si applicano gli articoli 14–17.
 
-###### Art. 19a[^38] Disposizioni particolari destinate a istituzioni di formazione del settore universitario
+###### Art. 19a[^40] Disposizioni particolari destinate a istituzioni di formazione del settore universitario
 
 Se il Cantone o una istituzione del settore universitario limita lʼaccesso ad attività di insegnamento e ricerca degli studi di bachelor e master nonché di dottorato alle persone con un certificato, ciò non esonera dall’obbligo di prevedere provvedimenti di protezione adeguati, in particolare l’obbligo di portare una mascherina facciale secondo l’articolo 6.
 
 ###### Art. 20 Disposizioni particolari per le persone che svolgono attività sportive o culturali
 
-Per persone che svolgono attività sportive o culturali si applica quanto segue:[^39]
+Per persone che svolgono attività sportive o culturali si applica quanto segue:[^41]
 
 - a. non vige l’obbligo né di portare una mascherina facciale né di rispettare la distanza obbligatoria;
-- [tab] b.[^40] se le attività sono svolte nel quadro di manifestazioni, si applicano gli articoli 14 e 15 per quanto riguarda le limitazioni dell’accesso e del numero di persone;
+- [tab] b.[^42] se le attività sono svolte nel quadro di manifestazioni, si applicano gli articoli 14 e 15 per quanto riguarda le limitazioni dell’accesso e del numero di persone;
 - c. deve essere elaborato e attuato un piano di protezione soltanto se le attività in gruppo sono svolte da più di cinque persone; alle persone che svolgono le attività in un rapporto d’impiego si applicano le prescrizioni di cui all’articolo 25;
-- d.[^41]
+- d.[^43]
   se le attività sono svolte in luoghi chiusi si applica inoltre quanto segue:
   - 1. per persone a partire dai 16 anni l’accesso deve essere limitato a persone con un certificato;
   - 2. deve essere presente un’aerazione efficace;
   - 3. se durante l’attività non si porta la mascherina facciale, il gestore della struttura o l’organizzatore dell’attività deve rilevare i dati di contatto.
 
-###### Art. 21[^42] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
+###### Art. 21[^44] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
 
 Per le attività di organizzazioni o istituzioni di animazione socioculturale dell’infanzia e della gioventù svolte con bambini e giovani al di sotto di 16 anni vige unicamente l’obbligo di elaborare e attuare un piano di protezione secondo l’articolo 10. Nel piano di protezione sono definite le attività consentite.
 
@@ -395,19 +396,19 @@ I gestori e gli organizzatori devono:
 Nei luoghi chiusi, compresi i veicoli, in cui si trova più di una persona, ogni persona deve portare una mascherina facciale. Il presente obbligo non si applica per:
 
 - a. le attività durante le quali, per motivi di sicurezza o a causa della natura dell’attività, non può essere portata una mascherina;
-- b. persone che non devono portare una mascherina facciale secondo l’articolo 6 capoverso 2.[^43]
+- b. persone che non devono portare una mascherina facciale secondo l’articolo 6 capoverso 2.[^45]
 
 <sup>2</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la possibilità del telelavoro, la separazione fisica, squadre separate, la regolare aerazione o l’uso di mascherine.
 
-<sup>2bis</sup> Sono autorizzati a verificare se i loro lavoratori possiedono un certificato di cui all’articolo 3, se questo serve a stabilire misure di protezione opportune o all’attuazione del piano di test di cui all’articolo 7 capoverso 4. Il risultato della verifica non può essere utilizzato per altri scopi.[^44]
+<sup>2bis</sup> Sono autorizzati a verificare se i loro lavoratori possiedono un certificato di cui all’articolo 3, se questo serve a stabilire misure di protezione opportune o all’attuazione del piano di test di cui all’articolo 7 capoverso 4. Il risultato della verifica non può essere utilizzato per altri scopi.[^46]
 
-<sup>2ter</sup> Se il datore di lavoro prevede la verifica del possesso di un certificato secondo il capoverso 2<sup>bis</sup>, questa deve essere documentata per scritto così come le misure da essa scaturite. I lavoratori o i loro rappresentanti devono essere preventivamente sentiti.[^45]
+<sup>2ter</sup> Se il datore di lavoro prevede la verifica del possesso di un certificato secondo il capoverso 2<sup>bis</sup>, questa deve essere documentata per scritto così come le misure da essa scaturite. I lavoratori o i loro rappresentanti devono essere preventivamente sentiti.[^47]
 
-<sup>3</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^46]</sup>.
+<sup>3</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^48]</sup>.
 
 ###### Art. 26 Esecuzione, controlli e obblighi di collaborazione
 
-<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^47] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^48] sull’assicurazione contro gli infortuni.
+<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^49] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^50] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Le autorità esecutive competenti possono effettuare in ogni momento e senza preavviso controlli nelle strutture e nei luoghi.
 
@@ -434,14 +435,14 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 È punito con la multa chi:
 
-- a.[^49] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta una delle seguenti disposizioni: articolo 10 capoversi 1–3, 12, 13, 14 capoversi 1 e 2, 15 capoversi 1 e 2, 17 capoverso 1, 18 lettere a e b nonché 20;
+- a.[^51] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta una delle seguenti disposizioni: articolo 10 capoversi 1–3, 12, 13, 14 capoversi 1 e 2, 15 capoversi 1 e 2, 17 capoverso 1, 18 lettere a e b nonché 20;
 - b. in qualità di gestore o organizzatore intenzionalmente o per negligenza tratta i dati di contatto rilevati secondo l’articolo 11 per altri scopi o li conserva per più di 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura in violazione dell’articolo 11 capoverso 3;
-- c.[^50] intenzionalmente svolge una manifestazione con un numero di persone superiore a quello ammesso secondo gli articoli 14 capoversi 2 e 3 nonché 15 capoversi 2 e 3 lettera a;
-- d.[^51] intenzionalmente svolge una grande manifestazione di cui all’articolo 16 capoverso 1 oppure svolge una grande fiera specialistica o una grande fiera aperta al pubblico di cui all’articolo 18 lettera c senza essere in possesso dell’autorizzazione necessaria o in deroga al piano di protezione autorizzato;
-- e.[^52] in violazione degli articoli 5 capoverso 1, 6 capoverso 1 o 15 capoverso 2 lettera b, in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di strutture o a manifestazioni intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile una deroga secondo l’articolo 5 capoverso 1 o 6 capoverso 2;
-- f.[^53] *...*
-- g.[^54] intenzionalmente viola, in qualità di ospite di una struttura della ristorazione, l’obbligo di stare seduti secondo l’articolo 12 capoverso 1 lettera a;
-- h.[^55] intenzionalmente accede come persona con più di 16 anni senza un certificato valido ai sensi dell’articolo 3 a una struttura o a una manifestazione per le quali l’accesso è limitato alle persone con un simile certificato, a meno che non si tratti di una manifestazione privata secondo l’articolo 15 capoverso 3 lettera a.
+- c.[^52] intenzionalmente svolge una manifestazione con un numero di persone superiore a quello ammesso secondo gli articoli 14 capoversi 2 e 3 nonché 15 capoversi 2 e 3 lettera a;
+- d.[^53] intenzionalmente svolge una grande manifestazione di cui all’articolo 16 capoverso 1 oppure svolge una grande fiera specialistica o una grande fiera aperta al pubblico di cui all’articolo 18 lettera c senza essere in possesso dell’autorizzazione necessaria o in deroga al piano di protezione autorizzato;
+- e.[^54] in violazione degli articoli 5 capoverso 1, 6 capoverso 1 o 15 capoverso 2 lettera b, in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di strutture o a manifestazioni intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile una deroga secondo l’articolo 5 capoverso 1 o 6 capoverso 2;
+- f.[^55] *...*
+- g.[^56] intenzionalmente viola, in qualità di ospite di una struttura della ristorazione, l’obbligo di stare seduti secondo l’articolo 12 capoverso 1 lettera a;
+- h.[^57] intenzionalmente accede come persona con più di 16 anni senza un certificato valido ai sensi dell’articolo 3 a una struttura o a una manifestazione per le quali l’accesso è limitato alle persone con un simile certificato, a meno che non si tratti di una manifestazione privata secondo l’articolo 15 capoverso 3 lettera a.
 
 # Sezione 8: Aggiornamento degli allegati
 
@@ -455,7 +456,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 ###### Art. 30 Modifica di un altro atto normativo
 
-L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^56] è abrogata.
+L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^58] è abrogata.
 
 ###### Art. 31 Modifica di altri atti normativi
 
@@ -463,11 +464,11 @@ La modifica di altri atti normativi è disciplinata nell’allegato 3.
 
 ###### Art. 32 Disposizione transitoria
 
-Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^57]</sup> restano valide sino al 30 giugno 2021.
+Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^59]</sup> restano valide sino al 30 giugno 2021.
 
-###### Art. 32a[^58] Disposizione transitoria alla modifica del 3 dicembre 2021
+###### Art. 32a[^60] Disposizione transitoria alla modifica del 3 dicembre 2021
 
-<sup>1</sup> Fino al 24 gennaio 2022, i documenti attestanti che una persona, per motivi medici, non può farsi vaccinare né testare sono equiparati ai certificati di cui all’articolo 3 capoverso 1 nonché all’articolo 3*a*. Per l’attestazione è richiesto un certificato rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^59] sulle professioni mediche.
+<sup>1</sup> Fino al 24 gennaio 2022, i documenti attestanti che una persona, per motivi medici, non può farsi vaccinare né testare sono equiparati ai certificati di cui all’articolo 3 capoverso 1 nonché all’articolo 3*a*. Per l’attestazione è richiesto un certificato rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^61] sulle professioni mediche.
 
 <sup>2</sup> Nelle manifestazioni e strutture in cui l’accesso delle persone al di sopra dei 16 anni è ulteriormente limitato a chi è provvisto di un certificato di vaccinazione o guarigione, fino al 12 dicembre 2021, in deroga all’allegato 1 numero 2 lettera a, è possibile verificare anche con altri mezzi che si tratti di un certificato secondo l’articolo 3*a* lettera c.
 
@@ -531,7 +532,7 @@ Allegato 1
 
 Il piano di protezione prevede misure per quanto riguarda:
 
-- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale e la verifica elettronica dei certificati con l’applicazione per la verifica di cui all’articolo 29 dell’ordinanza del 4 giugno 2021[^60] sui certificati COVID-19 o un’altra applicazione che possa validare i certificati contenenti soltanto i dati strettamente necessari di cui all’articolo 28 dell’ordinanza sui certificati COVID-19 e corrisponda ai principi di cui all’articolo 29 capoverso 2 lettere a e b dell’ordinanza sui certificati COVID-19;
+- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale e la verifica elettronica dei certificati con l’applicazione per la verifica di cui all’articolo 29 dell’ordinanza del 4 giugno 2021[^62] sui certificati COVID-19 o un’altra applicazione che possa validare i certificati contenenti soltanto i dati strettamente necessari di cui all’articolo 28 dell’ordinanza sui certificati COVID-19 e corrisponda ai principi di cui all’articolo 29 capoverso 2 lettere a e b dell’ordinanza sui certificati COVID-19;
 - a<sup>bis</sup>. la verifica dell’identità di persone nel quadro dei controlli all’ingresso secondo la lettera a; questa deve avvenire mediante un documento d’identità appropriato con foto;
 - a<sup>ter</sup>.
   il trattamento di dati personali nel quadro dei controlli all’ingresso secondo la lettera a; in questo caso si applica quanto segue:
@@ -541,7 +542,7 @@ Il piano di protezione prevede misure per quanto riguarda:
 - b. l’informazione di visitatori e partecipanti sulla necessità di presentare un certificato e sulle misure di igiene e di comportamento in vigore;
 - c. l’igiene, in particolare la messa a disposizione di disinfettanti, le pulizie periodiche, l’aerazione;
 - d. un eventuale obbligo per i lavoratori e per le altre persone che lavorano per la manifestazione che hanno contatti sul posto con i visitatori di portare una mascherina facciale;
-- e.[^61] ...
+- e.[^63] ...
 
 Allegato 2
 
@@ -564,8 +565,8 @@ Allegato 2
 
 Durante il seguente lasso di tempo gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b):
 
-- a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2 o di test rapido SARS-CoV-2 secondo lo standard diagnostico: dall’11° al 365° giorno dalla conferma del contagio;
-- b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^62] sui certificati COVID-19: per la durata di validità del relativo certificato.
+- a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2, di test rapido SARS-CoV-2 per uso professionale o di analisi immunologica di laboratorio degli antigeni SARS-CoV-2: dall’11° al 365° giorno dalla conferma del contagio;
+- b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^64] sui certificati COVID-19: per la durata di validità del relativo certificato.
 
 Allegato 3
 
@@ -575,7 +576,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^63]
+...[^65]
 
 [^1]: RS 818.101
 [^2]: RS 818.102.2
@@ -596,47 +597,49 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^17]: Introdotta dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^18]: Abrogati dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
 [^19]: RS 818.101.24
-[^20]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^21]: In vigore dal 10 gen. 2022 (RU 2021 813).
+[^20]: Nuovo testo giusta l’all. n. 1 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
+[^21]: Introdotto dall’all. n. 1 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
 [^22]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^23]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^24]: Abrogato dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^25]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^26]: Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^27]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542, 547).
-[^28]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^29]: Introdotto dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^23]: In vigore dal 10 gen. 2022 (RU 2021 813).
+[^24]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^25]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^26]: Abrogato dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^27]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^28]: Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^29]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542, 547).
 [^30]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^31]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 (RU 2021 813).
+[^31]: Introdotto dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^32]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^33]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^33]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 (RU 2021 813).
 [^34]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^35]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^36]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^37]: RS 192.12
-[^38]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^39]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^40]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^36]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^37]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^38]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^39]: RS 192.12
+[^40]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^41]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^42]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^43]: Introdotto dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^44]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^45]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^46]: RS 818.101.24
-[^47]: RS 822.11
-[^48]: RS 832.20
-[^49]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^50]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^51]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^42]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^43]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^44]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^45]: Introdotto dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^46]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^47]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^48]: RS 818.101.24
+[^49]: RS 822.11
+[^50]: RS 832.20
+[^51]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^52]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^53]: Abrogata dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^54]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^55]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^56]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^57]: RU 2021 297
-[^58]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^59]: RS 811.11
-[^60]: RS 818.102.2
-[^61]: In vigore dal 10 gen. 2022 (RU 2021 813 n. V).
+[^53]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^54]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^55]: Abrogata dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^56]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^57]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^58]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^59]: RU 2021 297
+[^60]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^61]: RS 811.11
 [^62]: RS 818.102.2
-[^63]: Le mod. possono essere consultate alla RU 2021 379.
+[^63]: In vigore dal 10 gen. 2022 (RU 2021 813 n. V).
+[^64]: RS 818.102.2
+[^65]: Le mod. possono essere consultate alla RU 2021 379.
