@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/273"
 title: "Verordnung vom 12. Mai 2021 über die Stimmrechtsbescheinigung bei eidgenössischen Volksreferenden und Volksinitiativen in Zeiten der Covid-19-Epidemie (Covid-19-Verordnung Stimmrechtsbescheinigung)"
 lang: "de"
-version: "2021-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/273/20210513/de/xml/fedlex-data-admin-ch-eli-cc-2021-273-20210513-de-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/273/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2021-273-20211218-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung <br>über die Stimmrechtsbescheinigung <br>bei eidgenössischen Volks
 
 (Covid-19-Verordnung Stimmrechtsbescheinigung)
 
-vom 12. Mai 2021 (Stand am 13. Mai 2021)
+vom 12. Mai 2021 (Stand am 18. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -35,14 +35,14 @@ Diese Verordnung regelt für die Zeit der Covid-19-Epidemie die Bescheinigung de
 
 Sie gilt für:
 
-- a. Referendumsbegehren gegen Erlasse, die zwischen dem 30. März 2021 und dem 31. Juli 2021 im Bundesblatt veröffentlicht werden;
-- b. Volksinitiativen, die zwischen dem 13. Mai 2021 und dem 30. November 2021 bei der Bundeskanzlei eingereicht werden.
+- a. Referendumsbegehren gegen Erlasse, die zwischen dem 30. März 2021 und dem 31. März 2022 im Bundesblatt veröffentlicht werden;
+- b. Volksinitiativen, die zwischen dem 13. Mai 2021 und dem 30. Juni 2022 bei der Bundeskanzlei eingereicht werden.[^3]
 
-###### Art. 2 Einreichung bei der Bundeskanzlei
+###### Art. 2[^4] Einreichung bei der Bundeskanzlei
 
-<sup>1</sup> Die Unterschriftenlisten für das Referendumsbegehren oder die Volksinitiative müssen innerhalb der Frist für das Sammeln der Unterschriften mit der nötigen Anzahl Unterschriften nach Kantonen getrennt und, im Falle einer Volksinitiative, gesamthaft bei der Bundeskanzlei eingereicht werden.
+<sup>1</sup> Die Unterschriftenlisten für das Referendumsbegehren oder die Volksinitiative müssen innerhalb der Frist für das Sammeln der Unterschriften mit der nötigen Anzahl Unterschriften nach Kantonen und Gemeinden getrennt und, im Falle einer Volksinitiative, gesamthaft bei der Bundeskanzlei eingereicht werden.
 
-<sup>2</sup> In Abweichung von Artikel 59*a* BPR können Unterschriftenlisten mit oder ohne Stimmrechtsbescheinigung eingereicht werden.
+<sup>2</sup> Unterschriftenlisten, die nicht gemäss Artikel 62 BPR rechtzeitig vor Ablauf der Sammelfrist der zuständigen Amtsstelle zur Stimmrechtsbescheinigung zugestellt werden konnten, können auch ohne Stimmrechtsbescheinigung eingereicht werden.
 
 ###### Art. 3 Einholen der Stimmrechtsbescheinigung
 
@@ -67,17 +67,22 @@ Sie verzichtet auf die Zustellung der Listen, wenn:
 
 ###### Art. 5 Ergänzende Bestimmungen
 
-Die Bestimmungen des BPR und der Verordnung vom 24. Mai 1978[^3] über die politischen Rechte sind anwendbar, soweit die vorliegende Verordnung keine abweichende Regelung enthält.
+Die Bestimmungen des BPR und der Verordnung vom 24. Mai 1978[^5] über die politischen Rechte sind anwendbar, soweit die vorliegende Verordnung keine abweichende Regelung enthält.
 
 ###### Art. 6 Aufhebung eines anderen Erlasses
 
-Die Covid-19-Verordnung Stimmrechtsbescheinigung vom 7. Oktober 2020[^4] wird aufgehoben.
+Die Covid-19-Verordnung Stimmrechtsbescheinigung vom 7. Oktober 2020[^6] wird aufgehoben.
 
 ###### Art. 7 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 13. Mai 2021 um 00.00 Uhr in Kraft und gilt bis zum 31. Dezember 2021.
+<sup>1</sup> Diese Verordnung tritt am 13. Mai 2021 um 00.00 Uhr in Kraft und gilt bis zum 31. Dezember 2021.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. August 2022 verlängert.[^7]
 
 [^1]: SR 818.102
 [^2]: SR 161.1
-[^3]: SR 161.11
-[^4]: [AS 2020 3975]
+[^3]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 879).
+[^4]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 879).
+[^5]: SR 161.11
+[^6]: [AS 2020 3975]
+[^7]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 879).
