@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211214/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211214-de-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211218-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 14. Dezember 2021)
+vom 4. Juni 2021 (Stand am 18. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -319,11 +319,17 @@ Covid-19-Genesungszertifikate enthalten neben dem allgemeinen Inhalt aller Covid
 Ein Covid-19-Testzertifikat wird ausgestellt bei einem negativen Ergebnis:
 
 - a. einer molekularbiologischen Analyse auf Sars-CoV-2;
-- b.[^42] eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^43], ausser er basiert auf einer Probeentnahme nur aus dem Nasenraum oder auf einer Speichelprobe.
+- b.[^42] eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^43], ausser er basiert auf einer Probeentnahme nur aus dem Nasenraum oder auf einer Speichelprobe;
+- c.[^44]
+  einer laborbasierten immunologischen Analyse auf Sars-CoV-2-Antigene, sofern:
+  - 1. die Analyse durch ein nach Artikel 16 des Epidemiengesetzes vom 28. September 2012[^45] bewilligtes Laboratorium durchgeführt wurde,
+  - 2. der Test in der EU für die Ausstellung eines digitalen COVID-Zertifikats der EU zugelassen ist,
+  - 3. die Probe von einer Einrichtung nach Anhang 6 Ziffer 1.4.3 Buchstabe a der Covid-19-Verordnung 3 entnommen wurde, und
+  - 4. der Test weder auf einer Probenentnahme nur aus dem Nasenraum noch auf einer Speichelprobe basiert.
 
-<sup>1bis</sup> Das BAG führt eine aktualisierte Liste der Sars-CoV-2-Schnelltests nach Absatz 1 Buchstabe b und veröffentlicht sie auf seiner Website[^44].[^45]
+<sup>1bis</sup> Das BAG führt eine aktualisierte Liste der Sars-CoV-2-Schnelltests nach Absatz 1 Buchstabe b und der laborbasierten immunologischen Analysen auf Sars-CoV-2-Antigene nach Absatz 1 Buchstabe c und veröffentlicht sie auf seiner Website.[^46]
 
-<sup>1ter</sup> In Abweichung von Absatz 1 dürfen für Analysen auf Sars-CoV-2, bei denen der Bund nach Anhang 6 Ziffern 1.1.1 Buchstaben a–e, h, i Ziffer 1 und j, 1.2.1, 1.4.1 Buchstaben a–e, h Ziffer 1, i und m, 2.1.1 Buchstabe c, 2.2.1 Buchstabe c, 3.1.1 Buchstabe c sowie 3.2.1 Buchstabe c der Covid-19-Verordnung 3 die Kosten übernimmt, keine Zertifikate ausgestellt werden.[^46]
+<sup>1ter</sup> In Abweichung von Absatz 1 dürfen für Analysen auf Sars-CoV-2, bei denen der Bund nach Anhang 6 Ziffern 1.1.1 Buchstaben a–e, h, i Ziffer 1 und j, 1.2.1, 1.4.1 Buchstaben a–e, h Ziffer 1, i und m, 2.1.1 Buchstabe c, 2.2.1 Buchstabe c, 3.1.1 Buchstabe c sowie 3.2.1 Buchstabe c der Covid-19-Verordnung 3 die Kosten übernimmt, keine Zertifikate ausgestellt werden.[^47]
 
 <sup>2</sup> Anträge auf Ausstellung von Testzertifikaten können spätestens anlässlich der Probeentnahme gestellt werden.
 
@@ -345,15 +351,15 @@ Covid-19-Testzertifikate enthalten neben dem allgemeinen Inhalt aller Covid-19-Z
 
 <sup>1</sup> Die anerkannten Zertifikate zur Bescheinigung von Impfungen, der Genesung oder von Tests, die von einem Mitgliedstaat der Europäischen Union (EU) oder einem Staat der Europäischen Freihandelsassoziation (EFTA) ausgestellt wurden, werden in Anhang 5 aufgeführt.
 
-<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) führt Anhang 5 nach Anhörung des Eidgenössischen Finanzdepartements (EFD) und des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) laufend nach.[^47]
+<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) führt Anhang 5 nach Anhörung des Eidgenössischen Finanzdepartements (EFD) und des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) laufend nach.[^48]
 
-<sup>3</sup> Es nimmt diejenigen Zertifikate in den Anhang auf, die gemäss den in der EU anwendbaren Bestimmungen ausgestellt wurden und deren Herkunftsstaaten Gegenrecht gewähren. Es kann jedoch darauf verzichten, Zertifikate für Impfstoffe aufzunehmen, die über keine Zulassung der Europäischen Arzneimittelagentur für die EU gemäss der Verordnung (EG) Nr. 726/2004[^48] verfügen.
+<sup>3</sup> Es nimmt diejenigen Zertifikate in den Anhang auf, die gemäss den in der EU anwendbaren Bestimmungen ausgestellt wurden und deren Herkunftsstaaten Gegenrecht gewähren. Es kann jedoch darauf verzichten, Zertifikate für Impfstoffe aufzunehmen, die über keine Zulassung der Europäischen Arzneimittelagentur für die EU gemäss der Verordnung (EG) Nr. 726/2004[^49] verfügen.
 
 ###### Art. 23 Anerkennung weiterer ausländischer Zertifikate
 
 <sup>1</sup> Die anerkannten ausländischen Zertifikate zur Bescheinigung von Impfungen, der Genesung oder von Tests, die nicht von einem Mitgliedstaat der EU oder einem EFTA-Staat ausgestellt wurden, werden in Anhang 5 aufgeführt.
 
-<sup>2</sup> Sobald die Europäische Kommission über die Gleichwertigkeit eines oder mehrerer interoperabler Zertifikate eines Drittstaates entscheidet, führt das EDI Anhang 5 entsprechend nach. Es nimmt jedoch nur Zertifikate aus Drittstaaten in Anhang 5 auf, die der Schweiz das Gegenrecht gewähren.[^49]
+<sup>2</sup> Sobald die Europäische Kommission über die Gleichwertigkeit eines oder mehrerer interoperabler Zertifikate eines Drittstaates entscheidet, führt das EDI Anhang 5 entsprechend nach. Es nimmt jedoch nur Zertifikate aus Drittstaaten in Anhang 5 auf, die der Schweiz das Gegenrecht gewähren.[^50]
 
 <sup>3</sup>
 
@@ -386,7 +392,7 @@ Für folgende Covid-19-Zertifikate werden Signaturzertifikate nicht an ausländi
 
 - a. Covid-19-Impfzertifikate nach Artikel 15 Absatz 3;
 - b. Covid-19-Genesungszertifikate nach Artikel 16 Absatz 3;
-- c. … .[^50]
+- c. … .[^51]
 
 ###### Art. 26 System zur Ausstellung von Covid-19-Zertifikaten
 
@@ -396,7 +402,7 @@ Für folgende Covid-19-Zertifikate werden Signaturzertifikate nicht an ausländi
 
 <sup>3</sup> Zur Erkennung und Verhinderung von Missbräuchen sowie zum Zweck eines allfälligen späteren Widerrufs von Zertifikaten wird im System protokolliert, welche Ausstellerin oder welcher Aussteller wann welche Zertifikate abgerufen hat.
 
-###### Art. 26a[^51] System zur Beantragung von Covid-19-Zertifikaten für im Ausland verabreichte Impfungen oder durchgemachte Erkrankungen
+###### Art. 26a[^52] System zur Beantragung von Covid-19-Zertifikaten für im Ausland verabreichte Impfungen oder durchgemachte Erkrankungen
 
 <sup>1</sup> Das BIT betreibt ein System, das zur Einreichung von Anträgen nach Artikel 7 Absatz 1 Buchstabe b und zur Bearbeitung und Erledigung dieser Anträge durch die Ausstellerinnen und Aussteller genutzt werden kann.
 
@@ -407,7 +413,7 @@ Das System teilt die Anträge wie folgt zu:
 - a. Anträge auf Ausstellung eines Zertifikats an eine Person mit Wohnsitz oder Heimatort in der Schweiz: dem Wohnsitzkanton oder im Falle von Auslandschweizerinnen und Auslandschweizern, dem letzten Wohnsitzkanton oder, wenn die Person nie Wohnsitz in der Schweiz hatte, dem Kanton des Heimatorts;
 - b. Anträge auf Ausstellung eines Zertifikats an eine Person, die nicht unter Buchstabe a fällt: dem Kanton, in dem die Person ihre erste Nacht in der Schweiz verbringt oder zu verbringen gedenkt.
 
-<sup>3</sup> Für die Behandlung eines Antrags auf Ausstellung eines Zertifikats an eine Person nach Absatz 2 Buchstabe b erhebt der Bund von der Antragstellerin oder dem Antragsteller im Voraus eine Gebühr von 30 Franken. Er leitet dem Kanton am Ende jedes Quartals die Einnahmen aus der Gebühr weiter. Anträge, für die keine Gebühr entrichtet wurde, können abgelehnt werden. Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^52].
+<sup>3</sup> Für die Behandlung eines Antrags auf Ausstellung eines Zertifikats an eine Person nach Absatz 2 Buchstabe b erhebt der Bund von der Antragstellerin oder dem Antragsteller im Voraus eine Gebühr von 30 Franken. Er leitet dem Kanton am Ende jedes Quartals die Einnahmen aus der Gebühr weiter. Anträge, für die keine Gebühr entrichtet wurde, können abgelehnt werden. Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^53].
 
 <sup>4</sup> Die Anträge einschliesslich der eingereichten Unterlagen sowie die eindeutigen Zertifikatskennungen werden für 30 Tage aufbewahrt und anschliessend vom System gelöscht.
 
@@ -417,7 +423,7 @@ Das System teilt die Anträge wie folgt zu:
 
 <sup>2</sup> Die Liste der widerrufenen Zertifikatskennungen wird Apps, die der Überprüfung und der Aufbewahrung von Covid-19-Zertifikaten dienen, zur Verfügung gestellt.
 
-###### Art. 28 Aufbewahrungs-App: Allgemeines[^53]
+###### Art. 28 Aufbewahrungs-App: Allgemeines[^54]
 
 <sup>1</sup> Das BIT stellt eine Software zur Verfügung, welche die Inhaberinnen und Inhaber von Covid-19-Zertifikaten auf ihrem Mobiltelefon oder einem ähnlichen Gerät installieren und die sie zur gesicherten Übermittlung und elektronischen Aufbewahrung der Zertifikate nutzen können.
 
@@ -429,7 +435,7 @@ Für die Software gelten die folgenden Grundsätze:
 - b. Die Inhalte von Zertifikaten müssen durch angemessene Massnahmen vor unbefugten Zugriffen geschützt sein.
 - c. Das BIT veröffentlicht den Quellcode und die technischen Spezifikationen der von ihm zur Verfügung gestellten Software.
 
-###### Art. 28a[^54] Aufbewahrungs-App: Abruf datenminimierter Zertifikate
+###### Art. 28a[^55] Aufbewahrungs-App: Abruf datenminimierter Zertifikate
 
 <sup>1</sup> Die Aufbewahrungs-App ermöglicht es, ein datenminimiertes Zertifikat für die Verwendung in der Schweiz zu erhalten.
 
@@ -447,7 +453,7 @@ Das datenminimierte Zertifikat enthält:
 
 ###### Art. 29 Überprüfungs-App
 
-<sup>1</sup> Das BIT stellt eine oder mehrere Softwares zur Verfügung, die auf Mobiltelefonen oder ähnlichen Geräten installiert und zur elektronischen Überprüfung von Covid-19-Zertifikaten, einschliesslich datenminimierter Zertifikate, und von anerkannten ausländischen Zertifikaten auf Authentizität, Integrität und Gültigkeit verwendet werden können.[^55]
+<sup>1</sup> Das BIT stellt eine oder mehrere Softwares zur Verfügung, die auf Mobiltelefonen oder ähnlichen Geräten installiert und zur elektronischen Überprüfung von Covid-19-Zertifikaten, einschliesslich datenminimierter Zertifikate, und von anerkannten ausländischen Zertifikaten auf Authentizität, Integrität und Gültigkeit verwendet werden können.[^56]
 
 <sup>2</sup>
 
@@ -462,11 +468,11 @@ Für die Softwares gelten die folgenden Grundsätze:
 - d. Sie können die Authentizität, Integrität und Gültigkeit der Zertifikate ohne eine im Moment der Prüfung bestehende Internetverbindung überprüfen; eine Überprüfung der Gültigkeit setzt jedoch eine aktualisierte Liste aus dem System zur Abfrage von widerrufenen Zertifikaten voraus, wozu eine Internetverbindung bestehen muss.
 - e. Das BIT veröffentlicht den Quellcode und die technischen Spezifikationen der von ihm zur Verfügung gestellten Softwares.
 
-<sup>3</sup> Wer ein Zertifikat zur Überprüfung erhält, darf dieses und die daraus ausgelesenen Informationen nicht aufbewahren oder zu einem anderen Zweck als der Überprüfung verwenden. Ausgenommen ist die Hinterlegung der Gültigkeitsdauer des Zertifikats bei Einrichtungen, zu denen nur Personen Zugang haben, die über eine persönliche Berechtigung für einen wiederholten Zugang verfügen. Die betroffene Person muss vorgängig über die Art und den Umfang der Datenbearbeitung angemessen informiert werden und in diese ausdrücklich einwilligen.[^56]
+<sup>3</sup> Wer ein Zertifikat zur Überprüfung erhält, darf dieses und die daraus ausgelesenen Informationen nicht aufbewahren oder zu einem anderen Zweck als der Überprüfung verwenden. Ausgenommen ist die Hinterlegung der Gültigkeitsdauer des Zertifikats bei Einrichtungen, zu denen nur Personen Zugang haben, die über eine persönliche Berechtigung für einen wiederholten Zugang verfügen. Die betroffene Person muss vorgängig über die Art und den Umfang der Datenbearbeitung angemessen informiert werden und in diese ausdrücklich einwilligen.[^57]
 
 ###### Art. 30 Zugriff auf die Systeme zur Ausstellung von Covid-19-Zertifikaten und zur Abfrage von widerrufenen Covid-19-Zertifikaten
 
-<sup>1</sup> Die Anmeldung am System zur Ausstellung von Covid-19- Zertifikaten erfolgt über das zentrale Zugriffs- und Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 2016[^57] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV) sind anwendbar.
+<sup>1</sup> Die Anmeldung am System zur Ausstellung von Covid-19- Zertifikaten erfolgt über das zentrale Zugriffs- und Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 2016[^58] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV) sind anwendbar.
 
 <sup>2</sup> Das BIT kann über Artikel 21 IAMV hinaus weitere externe IAM-Systeme an die IAM-Systeme des Bundes anschliessen, sofern diese eine sichere Identifizierung erlauben.
 
@@ -479,7 +485,7 @@ Das BIT ist das datenschutzrechtlich verantwortliche Bundesorgan im Rahmen:
 - a. der Umsetzung der erforderlichen technischen und organisatorischen Massnahmen für die von ihm betriebenen Systeme;
 - b. der von ihm zur Verfügung gestellten Apps.
 
-###### Art. 32 Kosten der Informationssysteme und Apps[^58]
+###### Art. 32 Kosten der Informationssysteme und Apps[^59]
 
 <sup>1</sup> Der Bund übernimmt die Kosten für die Beschaffung und den Betrieb der Informationssysteme sowie für die Bereitstellung der Apps.
 
@@ -487,7 +493,7 @@ Das BIT ist das datenschutzrechtlich verantwortliche Bundesorgan im Rahmen:
 
 # 9. Abschnitt: Schlussbestimmungen
 
-###### Art. 33[^59] Nachführung der Anhänge 1–4
+###### Art. 33[^60] Nachführung der Anhänge 1–4
 
 Das EDI führt nach Anhörung des EFD und des EDA die Anhänge 1–4 entsprechend den international harmonisierten Normen nach, um die Interoperabilität mit den Zertifikaten möglichst vieler Staaten und die internationale Anerkennung der nach dieser Verordnung ausgestellten Zertifikate zu erreichen.
 
@@ -574,8 +580,9 @@ Anhang 2
   - a.
     Der Befund, dass die Person sich angesteckt hat, muss sich auf eine der folgenden Untersuchungen stützen:
     - 1. positives Ergebnis einer molekularbiologischen Analyse auf Sars-CoV‑2;
-    - 2. positives Ergebnis eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^60];
-    - 3. positive Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3.
+    - 2. positives Ergebnis eines Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a* Absatz 1 der Covid-19-Verordnung 3 vom 19. Juni 2020[^61];
+    - 3. positive Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3;
+    - 4. positives Ergebnis einer laborbasierten immunologischen Analyse auf Sars-CoV-2-Antigene.
   - b. Zwischen der Probeentnahme und Impfung müssen mindestens 28 Tage vergangen sein.
 - 3.4 Als vollständige Impfung gilt der Erhalt der folgenden Kombinationen von Impfstoffen
   - a. BNT162b2 / Comirnaty / Tozinameran und mRNA-1273 / Spikevax / Covid-19 Vaccine Moderna;
@@ -634,14 +641,15 @@ Anhang 4
 - [tab]
   Die Dauer wird ab der Probeentnahme berechnet und beträgt:
   - a. für PCR-Tests: 72 Stunden;
-  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung: 24 Stunden.
+  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung: 24 Stunden;
+  - c. für laborbasierte immunologische Analyse auf Sars-CoV-2-Antigene: 24 Stunden.
 
 ## 3 Angaben zum durchgeführten Test
 
 - a. Krankheit, auf die hin getestet wurde («Covid-19»)
-- b. Art des Tests («PCR» oder «Sars-CoV-2-Schnelltest»)
-- c. Name des Tests (sofern Sars-CoV-2-Schnelltest)
-- d. Hersteller des Tests (sofern Sars-CoV-2-Schnelltest)
+- b. Art des Tests («PCR», «Sars-CoV-2-Schnelltest» oder «laborbasierte immunologische Analyse auf Sars-CoV-2-Antigene»)
+- c. Name des Tests (sofern Sars-CoV-2-Schnelltest oder laborbasierte immunologische Analyse auf Sars-CoV-2-Antigene)
+- d. Hersteller des Tests (sofern Sars-CoV-2-Schnelltest oder laborbasierte immunologische Analyse auf Sars-CoV-2-Antigene)
 - e. Datum und Uhrzeit der Entnahme der Testprobe
 - f. Testergebnis («negativ»)
 - g. Testzentrum oder Institution, wo der Test durchgeführt wurde
@@ -654,7 +662,7 @@ Anhang 5
 
 ## 1 Anerkannte Zertifikate, die von einem Mitgliedstaat der EU oder der EFTA ausgestellt wurden
 
-- 1.1. Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die von einem Mitgliedstaat der EU oder der EFTA nach der Verordnung (EU) 2021/953[^61] sowie den gestützt darauf erlassenen EU-Rechtsakten ausgestellt wurden.
+- 1.1. Anerkannt sind die Impf-, Genesungs- und Testzertifikate, die von einem Mitgliedstaat der EU oder der EFTA nach der Verordnung (EU) 2021/953[^62] sowie den gestützt darauf erlassenen EU-Rechtsakten ausgestellt wurden.
 - 1.2
   Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der:
   - a. über eine Zulassung der Europäischen Arzneimittelagentur für die EU verfügt;
@@ -733,21 +741,22 @@ Anhang 5
 [^41]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
 [^42]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
 [^43]: SR 818.101.24
-[^44]: www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > Informationen für Gesundheitsfachpersonen > Fachinformationen über die Covid-19-Testung.
-[^45]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 3. Juli 2021 (AS 2021 410).
-[^46]: Eingefügt durch Ziff. IV der V vom 25. Aug. 2021 (AS 2021 507). Fassung gemäss Ziff. III der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 594).
-[^47]: Fassung gemäss Ziff. I der V vom 1. Sept. 2021, in Kraft seit 7. Sept. 2021 (AS 2021 522).
-[^48]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
-[^49]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 564).
-[^50]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021, Bst. a seit 30. Nov. und Bst. c seit 10. Jan. 2022 (AS 2021 653, 750, 813).
-[^51]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 592).
-[^52]: SR 172.041.1
-[^53]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
-[^54]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
-[^55]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
-[^56]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
-[^57]: SR 172.010.59
-[^58]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 592).
-[^59]: Fassung gemäss Ziff. I der V vom 1. Sept. 2021, in Kraft seit 7. Sept. 2021 (AS 2021 522).
-[^60]: SR 818.101.24
-[^61]: Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie, Fassung gemäss ABl. L 211 vom 15.6.2021, S. 1.
+[^44]: Eingefügt durch Anhang Ziff. 3 der V vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 881).
+[^45]: SR 818.101
+[^46]: Eingefügt durch Ziff. I der V vom 30. Juni 2021 (AS 2021 410). Fassung gemäss Anhang Ziff. 3 der V vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 881).
+[^47]: Eingefügt durch Ziff. IV der V vom 25. Aug. 2021 (AS 2021 507). Fassung gemäss Ziff. III der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 594).
+[^48]: Fassung gemäss Ziff. I der V vom 1. Sept. 2021, in Kraft seit 7. Sept. 2021 (AS 2021 522).
+[^49]: Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur, ABl. L 136 vom 30.04.2004, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 2019/5, ABl. L 4 vom 7.1.2018, S. 24.
+[^50]: Fassung gemäss Ziff. I der V vom 17. Sept. 2021, in Kraft seit 20. Sept. 2021 (AS 2021 564).
+[^51]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021, Bst. a seit 30. Nov. und Bst. c seit 10. Jan. 2022 (AS 2021 653, 750, 813).
+[^52]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 592).
+[^53]: SR 172.041.1
+[^54]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
+[^55]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
+[^56]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 12. Juli 2021 (AS 2021 410).
+[^57]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
+[^58]: SR 172.010.59
+[^59]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 592).
+[^60]: Fassung gemäss Ziff. I der V vom 1. Sept. 2021, in Kraft seit 7. Sept. 2021 (AS 2021 522).
+[^61]: SR 818.101.24
+[^62]: Verordnung (EU) 2021/953 des Europäischen Parlaments und des Rates vom 14. Juni 2021 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie, Fassung gemäss ABl. L 211 vom 15.6.2021, S. 1.
