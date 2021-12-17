@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Loi du 18 mars 2016 sur les amendes d'ordre (LAO)"
 short: "LAO"
 lang: "fr"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20201219-fr-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20211218/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20211218-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur les amendes d’ordre[^1]*
 
 (LAO)
 
-du 18 mars 2016 (Etat le 19 décembre 2020)
+du 18 mars 2016 (Etat le 18 décembre 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -236,7 +236,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^13]: RS 812.121
 [^14]: RS 814.01
 [^15]: RS 817.0
-[^16]: Introduit par le ch. II 1 de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^16]: Introduit par le ch. II 1 de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2022 (RO 2020 5821; 2021 878 ch. III 2; FF 2020 8505; 2021 2515).
 [^17]: RS 818.101
 [^18]: RS 818.31
 [^19]: RS 921.0
