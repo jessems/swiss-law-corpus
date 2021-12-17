@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211204/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211204-fr-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211218/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211218-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 4 décembre 2021)
+du 19 juin 2020 (Etat le 18 décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -400,9 +400,9 @@ Si l’analyse pour le SARS-CoV-2 est effectuée conformément à l’annexe 6, 
 
 <sup>1</sup> Si un assureur est le débiteur de la rémunération de la prestation au sens de l’art. 26*a,* al. 1 et 3, let. a, les fournisseurs de prestations envoient à l’assureur compétent la facture relative aux prestations visées à l’annexe 6 par personne testée, au cas par cas ou de manière groupée sur une base trimestrielle, au plus tard 9 mois après la fourniture des prestations. La facture ne peut contenir que les prestations visées à l’annexe 6. Dans l’idéal, la transmission se fait par voie électronique.
 
-<sup>2</sup> Les fournisseurs de prestations ne peuvent pas facturer les prestations visées à l’annexe 6 selon la position 3186.00 de l’annexe 3 de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins (OPAS)[^82].
+<sup>2</sup> Les fournisseurs de prestations ne peuvent pas facturer les prestations visées à l’annexe 6 selon les positions 3186.00, 3188.00 et 3189.00 de l’annexe 3 de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins (OPAS)<sup>[^82]</sup>.[^83]
 
-<sup>3</sup> Les assureurs contrôlent les factures et vérifient si le fournisseur de prestations a facturé correctement les prestations au sens de l’annexe 6. Ils traitent les données conformément aux art. 84 à 84*b* LAMal[^83].
+<sup>3</sup> Les assureurs contrôlent les factures et vérifient si le fournisseur de prestations a facturé correctement les prestations au sens de l’annexe 6. Ils traitent les données conformément aux art. 84 à 84*b* LAMal[^84].
 
 <sup>4</sup> Ils communiquent à l’OFSP le nombre d’analyses qu’ils ont remboursées aux fournisseurs de prestations, ainsi que le montant remboursé au début des mois de janvier, d’avril, de juillet et d’octobre. Les services de révision externes des assureurs procèdent à un contrôle annuel des communications et de l’existence de contrôles appropriés au sens de l’al. 3 et font rapport à l’OFSP. L’OFSP peut demander aux assureurs des informations supplémentaires relatives aux montants remboursés par fournisseur de prestations.
 
@@ -410,17 +410,17 @@ Si l’analyse pour le SARS-CoV-2 est effectuée conformément à l’annexe 6, 
 
 <sup>6</sup> Si la prestation a été indûment facturée par le fournisseur de prestations, l’assureur peut exiger de lui la restitution du montant déjà remboursé. Avec le paiement de la prestation par la Confédération au sens de l’al. 5, un éventuel droit au remboursement échoit à la Confédération. Les assureurs communiquent à la Confédération les données nécessaires pour faire valoir le droit au remboursement. Les données ne doivent pas contenir de données sensibles.
 
-<sup>6bis</sup> et <sup>6ter</sup> …[^84]
+<sup>6bis</sup> et <sup>6ter</sup> …[^85]
 
 <sup>7</sup> Tous les trois mois, l’institution commune facture à l’OFSP ses frais administratifs liés à son activité en tant qu’assureur au sens de l’art. 26*a*, al. 1, let. c, et 3, let. a, sur la base de ses coûts effectifs. Le tarif horaire est de 95 francs et comprend les coûts liés aux salaires, aux prestations sociales et aux infrastructures. S’agissant des dépenses qui ne sont pas incluses dans les frais administratifs concernant d’éventuels révisions, modifications du système et intérêts négatifs, les coûts effectifs sont remboursés.
 
 <sup>8</sup> Les factures des analyses pour le SARS-CoV-2 qui ne remplissent pas les conditions de l’annexe 6 doivent porter la mention «analyse pour le SARS-CoV-2 hors critères de prélèvement».
 
-###### Art. 26c[^85] Procédure à suivre lorsque le canton est le débiteur de la rémunération de la prestation
+###### Art. 26c[^86] Procédure à suivre lorsque le canton est le débiteur de la rémunération de la prestation
 
 <sup>1</sup> Si le canton est le débiteur de la rémunération de la prestation au sens de l’art. 26*a*, al. 2, 3, let. b, et 4, les fournisseurs de prestations envoient la facture au canton compétent, au plus tard neuf mois après la fourniture des prestations, de manière groupée et sur une base trimestrielle. La facture ne peut contenir que les prestations visées à l’annexe 6. Dans l’idéal, la transmission se fait par voie électronique.
 
-<sup>2</sup> Les fournisseurs de prestations ne peuvent pas facturer les prestations visées à l’annexe 6 selon la position 3186.00 de l’annexe 3 de l’OPAS[^86].
+<sup>2</sup> Les fournisseurs de prestations ne peuvent pas facturer les prestations visées à l’annexe 6 selon la position 3186.00 de l’annexe 3 de l’OPAS[^87].
 
 <sup>3</sup> Les cantons contrôlent les factures et vérifient si le fournisseur de prestations a correctement facturé les prestations au sens de l’annexe 6. Ils sont tenus de respecter les dispositions cantonales en matière de protection des données.
 
@@ -441,9 +441,9 @@ L’organisateur d’une assemblée de société peut, quel que soit le nombre p
 - a. par écrit ou sous forme électronique, ou
 - b. par l’intermédiaire d’un représentant indépendant désigné par l’organisateur.
 
-<sup>2</sup> Il doit notifier sa décision par écrit ou la publier sous forme électronique au plus tard 4 jours avant l’assemblée.[^87]
+<sup>2</sup> Il doit notifier sa décision par écrit ou la publier sous forme électronique au plus tard 4 jours avant l’assemblée.[^88]
 
-# Chapitre 4a[^88] Mesures de protection des employés vulnérables
+# Chapitre 4a[^89] Mesures de protection des employés vulnérables
 
 ###### Art. 27a
 
@@ -468,14 +468,14 @@ Si, pour des raisons dʼexploitation, la présence dʼemployés vulnérables sur
 
 <sup>8</sup> Les employés font valoir leur vulnérabilité moyennant une déclaration personnelle. Lʼemployeur peut exiger un certificat médical.
 
-<sup>9</sup> L’octroi des allocations pour perte de gain COVID-19 est régi par l’art. 2, al. 3<sup>quater</sup>, de l’ordonnance du 20 mars 2020 sur les pertes de gain COVID-19[^89].
+<sup>9</sup> L’octroi des allocations pour perte de gain COVID-19 est régi par l’art. 2, al. 3<sup>quater</sup>, de l’ordonnance du 20 mars 2020 sur les pertes de gain COVID-19[^90].
 
 <sup>10</sup>
 
 Sont considérées comme vulnérables:
 
 - a. les femmes enceintes;
-- b. les personnes qui souffrent des pathologies ou des anomalies génétiques énumérées à l’annexe 7 et qui ne peuvent pas se faire vacciner pour des raisons médicales.[^90]
+- b. les personnes qui souffrent des pathologies ou des anomalies génétiques énumérées à l’annexe 7 et qui ne peuvent pas se faire vacciner pour des raisons médicales.[^91]
 
 <sup>10bis</sup>
 
@@ -485,25 +485,25 @@ Ne sont pas considérées comme vulnérables:
 - b.
   les personnes visées à l’al. 10 qui ont contracté le SARS-CoV-2 et sont considérées comme guéries:
   - 1. sur la base d’une analyse de biologie moléculaire pour le SARS-CoV-2: durant 365 jours à compter du 11<sup>e</sup> jour suivant la confirmation de l’infection;
-  - 2. sur la base d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^91]: durant la validité du certificat correspondant.[^92]
+  - 2. sur la base d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^92]: durant la validité du certificat correspondant.[^93]
 
-<sup>11</sup> Les pathologies et anomalies génétiques visées à lʼal. 10, let. b, sont précisées à lʼannexe 7 à lʼaide de critères médicaux. La liste de ces critères n’est pas exhaustive. Une évaluation clinique de la vulnérabilité dans le cas d’espèce est réservée et peut aussi avoir pour conséquence que des personnes visées à l’al. 10<sup>bis</sup> soient considérées comme vulnérables.[^93]
+<sup>11</sup> Les pathologies et anomalies génétiques visées à lʼal. 10, let. b, sont précisées à lʼannexe 7 à lʼaide de critères médicaux. La liste de ces critères n’est pas exhaustive. Une évaluation clinique de la vulnérabilité dans le cas d’espèce est réservée et peut aussi avoir pour conséquence que des personnes visées à l’al. 10<sup>bis</sup> soient considérées comme vulnérables.[^94]
 
-<sup>12</sup> Le DFI actualise en permanence lʼannexe 7 selon l’état des connaissances scientifiques.[^94]
+<sup>12</sup> Le DFI actualise en permanence lʼannexe 7 selon l’état des connaissances scientifiques.[^95]
 
-<sup>13</sup> L’art. 25 de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^95] [^96] s’applique à la protection générale des employés.
+<sup>13</sup> L’art. 25 de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^96] [^97] s’applique à la protection générale des employés.
 
 # Chapitre 5 Dispositions finales
 
 ###### Art. 28 Abrogation d’un autre acte
 
-L’ordonnance 2 COVID-19 du 13 mars 2020[^97] est abrogée.
+L’ordonnance 2 COVID-19 du 13 mars 2020[^98] est abrogée.
 
-###### Art. 28a[^98] Disposition transitoire de la modification du 11 septembre 2020
+###### Art. 28a[^99] Disposition transitoire de la modification du 11 septembre 2020
 
 Les équipements de protection individuelle autorisés en vertu de l’art. 24 de l’ancien droit peuvent continuer à être mis sur le marché jusqu’au 30 juin 2021.
 
-###### Art. 28b[^99] Dispositions transitoires de la modification du 23 juin 2021
+###### Art. 28b[^100] Dispositions transitoires de la modification du 23 juin 2021
 
 <sup>1</sup> Les autorisations de mise sur le marché d’autotests SARS-CoV-2 accordées par Swissmedic sur la base de l’art. 23*a* de l’ancien droit restent valables jusqu’à l’expiration de la durée d’autorisation.
 
@@ -511,7 +511,7 @@ Les équipements de protection individuelle autorisés en vertu de l’art. 24 d
 
 <sup>3</sup> Les demandes en suspens au moment de l’entrée en vigueur de la modification du 23 juin 2021 sont traitées conformément à l’art. 23*a* de l’ancien droit.
 
-###### Art. 28c[^100] Disposition transitoire relative de la modification du 25 août 2021
+###### Art. 28c[^101] Disposition transitoire relative de la modification du 25 août 2021
 
 Les tests rapides SARS-CoV-2 avec application par un professionnel autorisés en vertu de l’art. 24*a* du droit en vigueur peuvent continuer à être utilisés jusqu’au 25 octobre 2021 dans le respect des exigences visées à l’art. 24.
 
@@ -519,13 +519,13 @@ Les tests rapides SARS-CoV-2 avec application par un professionnel autorisés en
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 22 juin 2020 à 0 h 00.
 
-<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^101]
+<sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^102]
 
-<sup>3</sup> ...[^102]
+<sup>3</sup> ...[^103]
 
-<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021, sous réserve de l’al. 5.[^103]
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021, sous réserve de l’al. 5.[^104]
 
-<sup>5</sup> L’art. 27 a effet jusqu’à l’entrée en vigueur des dispositions relatives au déroulement de l’assemblée générale prévues par la modification du 19 juin 2020[^104] du code des obligations[^105] (droit de la société anonyme), mais au plus tard jusqu’au 31 décembre 2023.[^106]
+<sup>5</sup> L’art. 27 a effet jusqu’à l’entrée en vigueur des dispositions relatives au déroulement de l’assemblée générale prévues par la modification du 19 juin 2020[^105] du code des obligations[^106] (droit de la société anonyme), mais au plus tard jusqu’au 31 décembre 2023.[^107]
 
 Annexe 1
 
@@ -590,7 +590,7 @@ Annexe 1a
   - c. autorisé selon la liste des situations d’urgences de l’OMS et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée, ou
   - d. dont il peut être prouvé qu’il a la même composition qu’un vaccin autorisé au sens des let. a, b ou c, mais qui est mis en circulation par un preneur de licence sous un autre nom et qui a été complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée.
 - 2 La durée pendant laquelle la personne vaccinée est exemptée de l’interdiction d’entrée au sens de l’art. 4, al. 1, est de 365 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 365 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
-- 3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^107] ou d’un certificat étranger reconnu conformément à la section 7 de l’ordonnance COVID-19 certificats.
+- 3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^108] ou d’un certificat étranger reconnu conformément à la section 7 de l’ordonnance COVID-19 certificats.
 - 4
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 3. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir les informations suivantes:
   - a. la date du vaccin;
@@ -711,7 +711,7 @@ Annexe 4
 
 49. Sotrovimab
 
-## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^108]
+## 2. Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001 <br>sur les dispositifs médicaux[^109]
 
 1. Appareils de respiration
 
@@ -735,7 +735,7 @@ Annexe 4
 
 ## 3. Équipements de protection individuelle et autres équipements
 
-### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^109]
+### 3.1 Équipements de protection individuelle au sens de l’ordonnance <br>du 25 octobre 2017 sur les EPI[^110]
 
 - 1. Masques de protection respiratoire (FFP2 et FFP3)
 - 2. Surblouses
@@ -775,10 +775,10 @@ Annexe 6
 - 1.1.1
   La Confédération ne prend en charge les coûts des analyses de biologie moléculaire pour le SARS-CoV-2 que dans les cas suivants:
   - a. pour les personnes symptomatiques;
-  - b. pour les personnes-contacts qui sont en quarantaine;
-  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 8 de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^110] [^111];
+  - b. pour les personnes qui ont eu un contact étroit au sens de l’art. 7, al. 1, de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^111];
+  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 8 de l’ordonnance COVID-19 situation particulière;
   - d. ...
-  - e. pour les personnes qui reçoivent une notification de l’application SwissCovid selon laquelle elles ont potentiellement eu un contact étroit avec une personne infectée au SARS-CoV-2; la Confédération prend en charge les coûts pour un test unique, qui peut être effectué au plus tôt le 5<sup>e</sup> jour après la notification de l’application SwissCovid;
+  - e. pour les personnes qui reçoivent une notification de l’application SwissCovid selon laquelle elles ont potentiellement été en contact étroit avec une personne infectée au SARS-CoV-2;
   - f. pour les personnes domiciliées à l’étranger qui travaillent ou suivent une formation en Suisse, à condition qu’elles aient l’obligation, à l’entrée dans leur pays de domicile, de présenter un résultat négatif à un test de biologie moléculaire pour le SARS-CoV-2 et que les coûts ne soient pas pris en charge autrement;
   - g. pour les personnes domiciliées en Suisse qui travaillent ou suivent une formation à l’étranger, à condition qu’elles aient l’obligation, à l’entrée dans le pays étranger, de présenter un résultat négatif à un test de biologie moléculaire pour le SARS-CoV-2 et que les coûts ne soient pas pris en charge autrement;
   - h.
@@ -886,7 +886,7 @@ Annexe 6
 - 1.3.1
   La Confédération prend en charge les coûts pour les analyses des anticorps contre le SARS-CoV-2:
   - a. si elles ont été ordonnées par le service cantonal compétent;
-  - b. sur ordonnance médicale quatre semaines après la deuxième vaccination chez les personnes fortement immunosupprimées;
+  - b. sur ordonnance médicale quatre semaines après la vaccination complète selon les recommandations de l’OFSP chez les personnes fortement immunodéficientes;
   - c. sur ordonnance médicale en vue de décider si chez certaines personnes une thérapie par anticorps monoclonaux doit être effectuée.
 - 1.3.2
   Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
@@ -928,10 +928,10 @@ Annexe 6
 ### 1.4 Analyses des antigènes du SARS-CoV-2 par immunologie et tests rapides SARS-CoV-2 avec application par un professionnel
 
 - 1.4.1
-  La Confédération prend en charge les coûts pour les analyses des antigènes du SARS-CoV-2 par immunologie et pour les tests rapides SARS-CoV-2 avec application par un professionnel uniquement dans les cas suivants:
+  La Confédération prend en charge les coûts pour les analyses des antigènes du SARS-CoV-2 par immunologie et pour les tests rapides SARS-CoV-2 avec application par un professionnel dans les cas suivants:
   - a. pour les personnes symptomatiques;
-  - b. pour les personnes-contacts qui sont en quarantaine,
-  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 3*e* de l’ordonnance COVID-19 situation particulière;
+  - b. pour les personnes qui ont eu un contact étroit au sens de l’art. 7, al. 1, de l’ordonnance COVID-19 situation particulière;
+  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 8 de l’ordonnance COVID-19 situation particulière;
   - d. ...
   - e. pour les personnes qui reçoivent une notification de l’application SwissCovid selon laquelle elles ont potentiellement eu un contact étroit avec une personne infectée au SARS-CoV-2; la Confédération prend en charge les coûts pour un test unique;
   - f. pour les personnes domiciliées à l’étranger qui travaillent ou suivent une formation en Suisse, à condition qu’elles aient l’obligation, à l’entrée dans leur pays de domicile, de présenter un résultat négatif à une analyse des antigènes du SARS-CoV-2 par immunologie ou à un test rapide SARS-CoV-2 avec application par un professionnel et que les coûts ne soient pas pris en charge autrement;
@@ -944,7 +944,8 @@ Annexe 6
   - k. pour les enfants de moins de 16 ans;
   - l. pour les personnes pouvant attester qu’elles ne peuvent pas se faire vacciner pour des motifs médicaux; l’invocation de raisons médicales doit pouvoir être attestée par un certificat délivré par un médecin titulaire d’une autorisation d’exercer sa profession sous sa propre responsabilité professionnelle au sens de la loi du 23 juin 2006 sur les professions médicales[^117];
   - m. pour les visiteurs des hôpitaux, des établissements médico-sociaux et des autres institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation;
-  - n. pour les personnes qui ne remplissent pas les critères des let. a à m, si elles ont reçu une dose de vaccin mais qu’elles ne sont pas encore vaccinées conformément à l’annexe 1*a*, ch. 1, pendant 6 semaines à compter de l’administration du vaccin; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen pendant 22 jours.
+  - n. pour les personnes qui ne remplissent pas les critères des let. a à m, si elles ont reçu une dose de vaccin mais qu’elles ne sont pas encore vaccinées conformément à l’annexe 1*a*, ch. 1, pendant 6 semaines à compter de l’administration du vaccin; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen pendant 22 jours;
+  - o. pour toutes les personnes qui ne sont pas visées par les let. a à n.
 - 1.4.2 ...
 - 1.4.3
   Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
@@ -1001,8 +1002,8 @@ Annexe 6
 ### 1.6 Séquençage diagnostique du SARS-CoV-2
 
 - 1.6.1 La Confédération prend en charge les coûts pour le séquençage diagnostique du SARS-CoV-2 à l’aide d’un séquençage complet du génome uniquement sur ordre du service cantonal compétent et uniquement dans les cas suivants:
-- a. en cas de soupçon fondé concernant la présence d’un variant préoccupant du SARS-CoV-2, notamment en cas d’infection après une vaccination, de réinfection après avoir guéri de la maladie ou de retour depuis un pays ou une région où un variant préoccupant du SARS-CoV-2 est répandu;
-- b. séquençages ciblés en cas de flambées frappantes;
+- a. en cas de soupçon fondé concernant la présence d’un variant préoccupant du SARS-CoV-2, notamment en cas de formes individuelles graves dans les hôpitaux et, dans certains cas, chez des personnes fortement immunosupprimées;
+- b. séquençages ciblés de prélèvements en cas de flambées dans les hôpitaux et les établissements médicaux-sociaux;
 - c. séquençages ciblés et par échantillonnage lors d’importantes flambées.
 - 1.6.2
   Elle prend en charge les coûts uniquement si les prestations sont fournies par:
@@ -1022,7 +1023,8 @@ Annexe 6
   La Confédération prend en charge les coûts de participation individuelle aux analyses poolées de biologie moléculaire pour le SARS-CoV-2 au moyen d’échantillons salivaires des personnes asymptomatiques suivantes:
   - a. personnes visées au ch. 1.4.1, let. k;
   - b. personnes visées au ch. 1.4.1, let l;
-  - c. personnes visées au ch. 1.4.1, let. n.
+  - c. personnes visées au ch. 1.4.1, let. n;
+  - d. toutes les personnes qui ne sont pas visées par les let. a à c.
 - 1.7.2
   Elle ne prend en charge les coûts que si les prestations ont été fournies par les fournisseurs suivants:
   - a.
@@ -1202,12 +1204,12 @@ Annexe 6
 | – pour l’analyse avec taille minimale du pool = 4 | 82 francs |
 | – pour le traitement du mandat, les frais généraux et le matériel de prélèvement | 24 francs |
 | – supplément par prélèvement supplémentaire jusqu’à une taille maximale du pool = 25 | 8 francs |
-| – pour la réalisation d’un pooling centralisé dans les cas visés au ch. 3.2.1, let. b et c, par création de pool | 18,50 francs |
+| – pour la réalisation d’un pooling centralisé dans les cas visés au ch. 3.2.1, par création de pool | 18,50 francs |
 | Pour la réalisation sans mandat d’un autre fournisseur de prestations, à savoir: | 255 francs |
 | – pour l’analyse avec taille minimale du pool = 4 | 82 francs |
 | – pour le traitement du mandat, les frais généraux et le matériel de prélèvement | 5 francs |
 | – supplément par prélèvement supplémentaire jusqu’à une taille maximale du pool = 25 | 8 francs |
-| – Pour la réalisation d’un pooling centralisé dans les cas visés au ch. 3.2.1, let. b et c, par création de pool | 18,50 francs |
+| – pour la réalisation d’un pooling centralisé dans les cas visés au ch. 3.2.1, par création de pool | 18,50 francs |
 | Pour l’établissement du certificat de test COVID-19 | 2,50 francs |
 
 ### 3.3[^118] …
@@ -1409,35 +1411,35 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^80]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
 [^81]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire) (RO 2021 54). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
 [^82]: RS 832.112.31
-[^83]: RS 832.10
-[^84]: Introduits par le ch. I de l’O du 12 mai 2021 (RO 2021 274). Abrogés par le ch. I de l’O du 25 août 2021, avec effet au 1er oct. 2021 (RO 2021 507).
-[^85]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire) (RO 2021 54). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^86]: RS 832.112.31
-[^87]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 28 oct. 2021 (RO 2021 634).
-[^88]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 déc. 2021 (RO 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
-[^89]: RS 830.31
-[^90]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
-[^91]: RS 818.102.2
-[^92]: Introduit par le ch. I de l’O du 12 mai 2021 (RO 2021 274). Nouvelle teneur selon l’annexe ch. 1 de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 17 mai 2021 (RO 2021 274).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^84]: RS 832.10
+[^85]: Introduits par le ch. I de l’O du 12 mai 2021 (RO 2021 274). Abrogés par le ch. I de l’O du 25 août 2021, avec effet au 1er oct. 2021 (RO 2021 507).
+[^86]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire) (RO 2021 54). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^87]: RS 832.112.31
+[^88]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 28 oct. 2021 (RO 2021 634).
+[^89]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 déc. 2021 (RO 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^90]: RS 830.31
+[^91]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
+[^92]: RS 818.102.2
+[^93]: Introduit par le ch. I de l’O du 12 mai 2021 (RO 2021 274). Nouvelle teneur selon l’annexe ch. 1 de l’O du 3 nov. 2021, en vigueur depuis le 16 nov. 2021 (RO 2021 653).
 [^94]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 17 mai 2021 (RO 2021 274).
-[^95]: RS 818.101.26
-[^96]: Le renvoi a été adapté au 26 juin 2021 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^97]: [RO 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 ch. 2]
-[^98]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 18 sept. 2020 (RO 2020 3695).
-[^99]: Introduit par le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
-[^100]: Introduit par le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
-[^101]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
-[^102]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
-[^103]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests (RO 2020 3695). Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 28 oct. 2021 (RO 2021 634).
-[^104]: RO 2020 4005
-[^105]: RS 220
-[^106]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 28 oct. 2021 (RO 2021 634).
-[^107]: RS 818.102.2
-[^108]: RS 812.213
-[^109]: RS 930.115
-[^110]: RS 818.101.26
-[^111]: Le renvoi a été adapté au 26 juin 2021 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 17 mai 2021 (RO 2021 274).
+[^96]: RS 818.101.26
+[^97]: Le renvoi a été adapté au 26 juin 2021 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^98]: [RO 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 ch. 2]
+[^99]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 18 sept. 2020 (RO 2020 3695).
+[^100]: Introduit par le ch. I de l’O du 23 juin 2021, en vigueur depuis le 26 juin 2021 (RO 2021 378).
+[^101]: Introduit par le ch. I de l’O du 25 août 2021, en vigueur depuis le 30 août 2021 (RO 2021 507).
+[^102]: Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
+[^103]: Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+[^104]: Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests (RO 2020 3695). Nouvelle teneur selon le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 28 oct. 2021 (RO 2021 634).
+[^105]: RO 2020 4005
+[^106]: RS 220
+[^107]: Introduit par le ch. I de l’O du 27 oct. 2021, en vigueur depuis le 28 oct. 2021 (RO 2021 634).
+[^108]: RS 818.102.2
+[^109]: RS 812.213
+[^110]: RS 930.115
+[^111]: RS 818.101.26
 [^112]: RS 832.10
 [^113]: RS 832.102
 [^114]: RS 831.20
