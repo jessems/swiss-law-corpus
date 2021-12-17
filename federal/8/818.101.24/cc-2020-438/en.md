@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211204/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211204-en-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211218/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211218-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 4 December 2021)
+of 19 June 2020 (Status as of 18 December 2021)
 
 The Swiss Federal Council,
 
@@ -402,9 +402,9 @@ Where the analysis for Sars-CoV-2 is conducted in accordance with Annex 6 Sectio
 
 <sup>1</sup> Where an insurer is liable to pay for the service under Article 26*a*paragraphs 1 and 3 letter a, the service providers under Article 26 paragraph 2 shall send an invoice for services under Annex 6 for each person tested to the insurer concerned on a case-by-case basis or collectively every quarter at the latest nine months after providing the services. The invoice may only cover services under Annex 6. The invoice shall preferably be sent electronically.
 
-<sup>2</sup> Service providers shall not charge for services under Annex 6 as Position 3186.00 of Annex 3 to the Health Insurance Benefits Ordinance of 29 September 1995[^82] (HIBO).
+<sup>2</sup> Service providers shall not charge for services under Annex 6 as Positions 3186.00, 3188.00 and 3189.00 of Annex 3 to the Health Insurance Benefits Ordinance of 29 September 1995[^82] (HIBO).[^83]
 
-<sup>3</sup> The insurers shall check the invoices and ascertain whether the service provider has charged correctly for the services under Annex 6. They shall comply with Articles 84–84*b* HIA[^83] in processing the data.
+<sup>3</sup> The insurers shall check the invoices and ascertain whether the service provider has charged correctly for the services under Annex 6. They shall comply with Articles 84–84*b* HIA[^84] in processing the data.
 
 <sup>4</sup> At the start of January, April, July and October, they shall notify the FOPH of the number of analyses for which they have paid the service providers, and of the amount paid in each case. The external auditors for the insurers shall each year review the figures and confirm that suitable checks in accordance with paragraph 3 are being made and submit a report to the FOPH. The FOPH may request additional information from the insurers on the amounts paid to each service provider.
 
@@ -412,17 +412,17 @@ Where the analysis for Sars-CoV-2 is conducted in accordance with Annex 6 Sectio
 
 <sup>6</sup> If the invoice for the service sent by the service provider is incorrect, the insurer may claim back any payments already made. Once the Confederation has paid for the service in accordance with paragraph 5, the right to reimbursement passes to the Confederation. The insurers shall provide the Confederation with the data required to exercise its right to reimbursement. The data may not include any sensitive personal data.
 
-<sup>6bis</sup> and<sup>6ter</sup> ...[^84]
+<sup>6bis</sup> and<sup>6ter</sup> ...[^85]
 
 <sup>7</sup> The joint institution shall invoice the FOPH every quarter on a time and material basis for the administrative costs of its activities as an insurer under Article 26*a* paragraphs 1 letter c and 3 letter a. The hourly rate shall be 95 francs and includes salary costs, social insurance payments and infrastructure costs. The actual costs of any expenditure on audits, system modifications and negative interest not included in the administrative costs shall be reimbursed.
 
 <sup>8</sup> Invoices for analyses for Sars-CoV-2 that meet the requirements of Annex 6 must be marked «Analysis for Sars-CoV-2 without meeting the testing criteria».
 
-###### Art. 26c[^85] Procedure where the canton is liable to pay for the service
+###### Art. 26c[^86] Procedure where the canton is liable to pay for the service
 
 <sup>1</sup> Where the canton is liable to pay for the service under Article 26*a* paragraphs 2, 3 letter b and 4, the service providers shall send a collective invoice on a quarterly basis to the canton concerned no later than nine months after the services were provided. The invoice may only cover services under Annex 6. The invoice shall preferably be sent electronically.
 
-<sup>2</sup> Service providers shall not charge for services under Annex 6 as Position 3186.00 of Annex 3 HIBO[^86].
+<sup>2</sup> Service providers shall not charge for services under Annex 6 as Position 3186.00 of Annex 3 HIBO[^87].
 
 <sup>3</sup> The cantons shall check the invoices and ascertain whether the service provider has charged correctly for the services under Annex 6. They shall comply with the relevant cantonal data protection provisions.
 
@@ -443,9 +443,9 @@ In the case of company meetings, the organiser may, regardless of the probable n
 - a. in writing or online; or
 - b. through an independent proxy appointed by the organiser.
 
-<sup>2</sup> Notification of the order must be given in writing or published online no later than four days before the event.[^87]
+<sup>2</sup> Notification of the order must be given in writing or published online no later than four days before the event.[^88]
 
-# Chapter 4a[^88] Measures to protect Employees at High Risk
+# Chapter 4a[^89] Measures to protect Employees at High Risk
 
 ###### Art. 27a
 
@@ -470,14 +470,14 @@ Where for operational reasons the presence of employees at high risk in the work
 
 <sup>8</sup> Employees shall give notice that they are at high risk by making a personal declaration. The employer may request a medical certificate.
 
-<sup>9</sup> Article 2 paragraph 3<sup>quater</sup> of the COVID-19 Loss of Earnings Ordinance of 20 March 2020[^89] governs claims for compensation for loss of earnings related to the corona pandemic.
+<sup>9</sup> Article 2 paragraph 3<sup>quater</sup> of the COVID-19 Loss of Earnings Ordinance of 20 March 2020[^90] governs claims for compensation for loss of earnings related to the corona pandemic.
 
 <sup>10</sup>
 
 The following persons are regarded as being at high risk:
 
 - a. pregnant women;
-- b. persons with the diseases or genetic anomalies listed in Annex 7 who cannot be vaccinated on medical grounds.[^90]
+- b. persons with the diseases or genetic anomalies listed in Annex 7 who cannot be vaccinated on medical grounds.[^91]
 
 <sup>10bis</sup>
 
@@ -487,25 +487,25 @@ The following persons are not regarded as being at high risk:
 - b.
   persons specified in paragraph 10 who have been infected with Sars-CoV-2 and have recovered:
   - 1. when based on a molecular-biological analysis for Sars-CoV-2: for 365 days from the eleventh day after confirmation of infection,
-  - 2. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^91]: for the term of validity of the certificate concerned.[^92]
+  - 2. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^92]: for the term of validity of the certificate concerned.[^93]
 
-<sup>11</sup> The diseases and genetic anomalies referred to in paragraph 10 are defined in Annex 7 on the basis of medical criteria. The list of these criteria is not exhaustive. A clinical assessment of the risk in specific cases remains reserved and may lead to persons being classed as being at high risk under paragraph 10<sup>bis</sup>.[^93]
+<sup>11</sup> The diseases and genetic anomalies referred to in paragraph 10 are defined in Annex 7 on the basis of medical criteria. The list of these criteria is not exhaustive. A clinical assessment of the risk in specific cases remains reserved and may lead to persons being classed as being at high risk under paragraph 10<sup>bis</sup>.[^94]
 
-<sup>12</sup> The FDHA shall continually update Annex 7 based on the state of science.[^94]
+<sup>12</sup> The FDHA shall continually update Annex 7 based on the state of science.[^95]
 
-<sup>13</sup> For the general protection of employees, Article 25 of the COVID-19 Special Situation Ordinance of 23 June 2021[^95] applies.[^96]
+<sup>13</sup> For the general protection of employees, Article 25 of the COVID-19 Special Situation Ordinance of 23 June 2021[^96] applies.[^97]
 
 # Chapter 5 Final Provisions
 
 ###### Art. 28 Repeal of another enactment
 
-The COVID-19 Ordinance 2 of 13 March 2020[^97] is repealed.
+The COVID-19 Ordinance 2 of 13 March 2020[^98] is repealed.
 
-###### Art. 28a[^98] Transitional provision to the Amendment of 11 September 2020
+###### Art. 28a[^99] Transitional provision to the Amendment of 11 September 2020
 
 Personal protective equipment that was permitted under Article 24 of the previous law may continue to be placed on the market until 30 June 2021.
 
-###### Art. 28b[^99] Transitional provisions to the Amendment of 23 June 2021
+###### Art. 28b[^100] Transitional provisions to the Amendment of 23 June 2021
 
 <sup>1</sup> Licences for placing Sars-CoV-2 self-tests on the market that Swissmedic has granted based on Article 23*a* of the previous law remain valid until the licence expires.
 
@@ -513,7 +513,7 @@ Personal protective equipment that was permitted under Article 24 of the previou
 
 <sup>3</sup> Applications that are pending when the Amendment of 23 June 2021 comes into force shall be processed in accordance with Article 23*a* of the previous law.
 
-###### Art. 28c[^100] Transitional provision to the Amendment of 25 August 2021
+###### Art. 28c[^101] Transitional provision to the Amendment of 25 August 2021
 
 Sars-CoV-2 rapid tests for specialist use that are permitted based on Article 24*a* of the previous law may continue to be used until 25 October 2021 provided the requirements of Article 24 are met.
 
@@ -521,13 +521,13 @@ Sars-CoV-2 rapid tests for specialist use that are permitted based on Article 24
 
 <sup>1</sup> This Ordinance comes into force on 22 June 2020 at 00.00.
 
-<sup>2</sup> It applies until 13 September 2020.[^101]
+<sup>2</sup> It applies until 13 September 2020.[^102]
 
-<sup>3</sup> ...[^102]
+<sup>3</sup> ...[^103]
 
-<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021, subject to paragraph 5.[^103]
+<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021, subject to paragraph 5.[^104]
 
-<sup>5</sup> Article 27 applies until the provisions on the conduct of general meetings in the Amendment of 19 June 2020[^104] to the Swiss Code of Obligations[^105] (Company Law) comes into force, but at the latest until 31 December 2023.[^106]
+<sup>5</sup> Article 27 applies until the provisions on the conduct of general meetings in the Amendment of 19 June 2020[^105] to the Swiss Code of Obligations[^106] (Company Law) comes into force, but at the latest until 31 December 2023.[^107]
 
 Annex 1
 
@@ -592,7 +592,7 @@ Annex 1a
   - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - d. has been shown to have the same composition as a vaccine licensed under letters a, b or c, but marketed by the licence holder under another name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
 - 2 The period during which persons who have been vaccinated are exempt from the ban on entry under Article 4 paragraph 1 amounts to 365 days from the date of vaccination in full; the Janssen Ad26.COV2.S / Covid-19 Vaccinevaccine is regarded as being effective for 365 days from the 22nd day after it was administered in full.
-- 3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^107] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
+- 3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^108] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
 - 4
   Proof may also be provided in a different form from that in number 3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
@@ -714,7 +714,7 @@ Annex 4
 
 49. Sotrovimab
 
-## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^108]
+## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^109]
 
 1. Ventilators
 
@@ -738,7 +738,7 @@ Annex 4
 
 ## 3. Personal protective equipment and other equipment
 
-### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^109]
+### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^110]
 
 1. Respirators (FFP2 and FFP3)
 
@@ -785,8 +785,8 @@ Annex 6
 - 1.1.1
   The Confederation shall pay the costs of molecular-biological analyses for Sars-CoV-2 in following cases only:
   - a. persons who have symptoms;
-  - b. contact persons who are in quarantine;
-  - c. persons who wish to leave contact quarantine early in accordance with Article 8 of the COVID-19 Special Situation Ordinance of 19 June 2020[^110] [^111];
+  - b. persons who have been in close contact with an infected person as defined in Article 7 paragraph 1 of the COVID-19 Special Situation Ordinance of 23 June 2021[^111];
+  - c. persons who wish to leave contact quarantine early in accordance with Article 8 of the COVID-19 Special Situation Ordinance;
   - d. ...
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
@@ -896,7 +896,7 @@ Annex 6
 - 1.3.1
   The Confederation shall pay the costs of analyses for Sars-CoV-2 antibodies:
   - a. if instructed to do so by the responsible cantonal body;
-  - b. if instructed to do so by a doctor four weeks after the second vaccination in the case of persons with severe immosuppression;
+  - b. if instructed to do so by a doctor four weeks after full vaccination in accordance with FOPH recommendations in the case of persons with severe immodeficiency;
   - c. if instructed to do so by a doctor with a view to deciding whether a specific person should undergo therapy with monoclonal antibodies.
 - 1.3.2
   It shall pay the costs only if the services are provided:
@@ -940,8 +940,8 @@ Annex 6
 - 1.4.1.
   The Confederation shall pay the costs of immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard in the following cases only:
   - a. persons who have symptoms;
-  - b. contact persons who are in quarantine;
-  - c. persons who wish to leave contact quarantine early in accordance with Article 3*e* of the COVID-19 Special Situation Ordinance;
+  - b. persons who have been in close contact with an infected person as defined in Article 7 paragraph 1 of the COVID-19 Special Situation Ordinance;
+  - c. persons who wish to leave contact quarantine early in accordance with Article 8 of the COVID-19 Special Situation Ordinance;
   - d. ...
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
@@ -953,8 +953,9 @@ Annex 6
   - j.[^115] ...
   - k. children under the age of 16;
   - l. persons who can prove that they cannot be vaccinated on medical grounds; as proof, a medical certificate is required from a doctor who who is authorised to practise their profession under their own professional responsibility under the Medical Professions Act of 23 June 2006[^116];
-  - m. vistors to hospitals, homes for the elderly and care homes and other socio-medical institutions that admit persons for treatment or care, rehabilitation or for socio-professional rehabilitation or employment;
+  - m. visitors to hospitals, homes for the elderly and care homes and other socio-medical institutions that admit persons for treatment or care, rehabilitation or for socio-professional rehabilitation or employment;
   - n. persons who do not fall under letters a–m, provided they have already received one dose of a vaccine but they are not vaccinated in accordance with Annex 1*a* number 1, for six weeks from receiving the single dose of the vaccine, in the case of the Janssen Ad26.COV2.S / Covid-19 vaccine, for 22 days.
+  - o. any persons who do not fall under letters a–n.
 - 1.4.2 ...
 - 1.4.3
   It shall pay the costs only if the services are provided:
@@ -1013,8 +1014,8 @@ Annex 6
 
 - 1.6.1
   The Confederation shall pay the costs of diagnostic sequencing for Sars-CoV-2 2 by means of whole genome sequencing only if ordered by the competent cantonal authority and only in the following cases:
-  - a. in cases where there is reasonable suspicion of the presence of a Sars-CoV-2 variant, in particular in the case of infection following vaccination, reinfection following previous disease or return from a country or region where a Sars-CoV-2 variant of concern is prevalent;
-  - b. targeted sequencing in the case of conspicuous outbreaks;
+  - a. in cases where there is reasonable suspicion of the presence of a Sars-CoV-2 variant, in particular in the case of specific severe cases in hospitals and in selected cases in persons suffering from severe immunosuppression;
+  - b. the targeted sequencing of samples in the case of outbreaks in hospitals, homes for the elderly and care homes;
   - c. targeted and random sequencing in the event of major outbreaks.
 - 1.6.2
   It shall pay the costs only if the services are provided by:
@@ -1034,7 +1035,8 @@ Annex 6
   The Confederation shall pay the costs of pooled molecular-biological saliva analyses for Sars-CoV-2 for the following persons on an individual basis, provided they are not symptomatic:
   - a. persons in accordance with Number 1.4.1 letter k;
   - b. persons in accordance with Number 1.4.1 letter l;
-  - c. persons in accordance with Number 1.4.1 letter n.
+  - c. persons in accordance with Number 1.4.1 letter n;
+  - d. all persons who do not fall under letters a–c.
 - 1.7.2
   It shall pay the costs only if the services are provided by the following service providers:
   - a.
@@ -1169,7 +1171,7 @@ Annex 6
 ### 3.1 Sars-CoV-2 rapid tests for specialist use
 
 - 3.1.1
-  The Confederation shall pay the costs of Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard only in following cases:
+  The Confederation shall pay the costs of Sars-CoV-2 rapid tests for specialist use only in following cases:
   - a. where targeted and repetitive testing is carried out in hospitals, homes for the elderly and care homes and other socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment;
   - b. where targeted and repetitive testing is carried out in businesses and clubs, provided the responsible authority or organisation in the canton submits a plan to the FOPH;
   - c. where a contact person is in quarantine and targeted and repetitive testing is carried in the business where the contact person works, with at least one test per week;
@@ -1417,35 +1419,35 @@ According to the current state of science, a high risk can only be assumed for c
 [^80]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
 [^81]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^82]: SR 832.112.31
-[^83]: SR 832.10
-[^84]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Repealed by No I of the O of 25 Aug. 2021, with effect from 1 Oct. 2021 (AS 2021 507).
-[^85]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^86]: SR 832.112.31
-[^87]: Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^88]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 Dec. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
-[^89]: SR 830.31
-[^90]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^91]: SR 818.102.2
-[^92]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Amended by Annex No 1 of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
-[^93]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
+[^83]: Amended by No I of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
+[^84]: SR 832.10
+[^85]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Repealed by No I of the O of 25 Aug. 2021, with effect from 1 Oct. 2021 (AS 2021 507).
+[^86]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^87]: SR 832.112.31
+[^88]: Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^89]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 Dec. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^90]: SR 830.31
+[^91]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
+[^92]: SR 818.102.2
+[^93]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Amended by Annex No 1 of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
 [^94]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
-[^95]: SR 818.101.26
-[^96]: The reference was modified on 26 June 2021 pursuant to Art. 12 para. 2 of the the Publications Act of 18 June 2004 (SR 170.512).
-[^97]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
-[^98]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
-[^99]: Inserted by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^100]: Inserted by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^101]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
-[^102]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
-[^103]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs) (AS 2020 3695). Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^104]: AS 2020 4005
-[^105]: SR 220
-[^106]: Inserted by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^107]: SR 818.102.2
-[^108]: SR 812.213
-[^109]: SR 930.115
-[^110]: SR 818.101.26
-[^111]: The reference was amended on 26 June 2021 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
+[^95]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
+[^96]: SR 818.101.26
+[^97]: The reference was modified on 26 June 2021 pursuant to Art. 12 para. 2 of the the Publications Act of 18 June 2004 (SR 170.512).
+[^98]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
+[^99]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
+[^100]: Inserted by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
+[^101]: Inserted by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^102]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+[^103]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+[^104]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs) (AS 2020 3695). Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^105]: AS 2020 4005
+[^106]: SR 220
+[^107]: Inserted by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^108]: SR 818.102.2
+[^109]: SR 812.213
+[^110]: SR 930.115
+[^111]: SR 818.101.26
 [^112]: SR 832.10
 [^113]: SR 832.102
 [^114]: SR 831.20
