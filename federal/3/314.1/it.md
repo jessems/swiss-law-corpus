@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Legge del 18 marzo 2016 sulle multe disciplinari (LMD)"
 short: "LMD"
 lang: "it"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20201219/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20201219-it-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20211218/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20211218-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle multe disciplinari
 
 (LMD)
 
-del 18 marzo 2016 (Stato 19 dicembre 2020)
+del 18 marzo 2016 (Stato 18 dicembre 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -235,7 +235,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^12]: RS 812.121
 [^13]: RS 814.01
 [^14]: RS 817.0
-[^15]: Introdotto dal n. II 1 della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^15]: Introdotto dal n. II 1 della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2022 (RU 2020 5821, 2021 878 n. III 2; FF 2020 7713, 2021 2515).
 [^16]: RS 818.101
 [^17]: RS 818.31
 [^18]: RS 921.0

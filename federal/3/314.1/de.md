@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Ordnungsbussengesetz vom 18. März 2016 (OBG)"
 short: "OBG"
 lang: "de"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20201219-de-xml-1.xml"
+version: "2021-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20211218-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussengesetz
 
 (OBG)
 
-vom 18. März 2016 (Stand am 19. Dezember 2020)
+vom 18. März 2016 (Stand am 18. Dezember 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -197,7 +197,7 @@ Mit Inkrafttreten des Lebensmittelgesetzes vom 20. Juni 2014[^34] lautet die nac
 
 Art. 1 Abs. 1 Bst. a Ziff. 12
 
-...[^35]
+…[^35]
 
 ###### Art. 18 Referendum und Inkrafttreten
 
@@ -221,7 +221,7 @@ II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^38]
+…[^38]
 
 [^1]: SR 101
 [^2]: BBl 2015 959
@@ -238,7 +238,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^13]: SR 814.01
 [^14]: Fassung gemäss Art. 17.
 [^15]: SR 817.0
-[^16]: Eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^16]: Eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2022 (AS 2020 5821; 2021 878 Ziff. III 2; BBl 2020 8819; 2021 2515).
 [^17]: SR 818.101
 [^18]: SR 818.31
 [^19]: SR 921.0
