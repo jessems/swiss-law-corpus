@@ -3,115 +3,258 @@ jurisdiction: "BL"
 number: "790.419"
 title: "Verordnung über das Naturschutzgebiet «Oltme», Liesberg"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.419/versions/683/show_as_json"
+version: "2021-12-18"
+source: "https://www.lexfind.ch/tolv/222145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3941"
-format: "lexwork"
+format: "pdf"
 ---
+
+1
 
 790.419
 
-Verordnung<br>über das Naturschutzgebiet «Oltme», Liesberg
+Verordnung
+über das Naturschutzgebiet «Oltme», Liesberg
+Vom 30. November 2021 (Stand 18. Dezember 2021)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes über den Natur- und Landschaftsschutz vom
+20. November 19911),
+beschliesst:
+§ 1
+Schutzgebiet
+1
+Das Naturschutzgebiet «Oltme», Gemeinde Liesberg, durch Regierungsratsbeschluss als Objekt von nationaler Bedeutung in das Inventar der geschützten
+Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus der
+Parzelle Nr. 1306 sowie Teilflächen der Parzellen Nr. 340, 342 und 1307 des
+Grundbuchs Liesberg.
+2
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+einen integralen Bestandteil dieser Verordnung bildet und auf dem Geoportal
+des Kantons Basel-Landschaft eingesehen werden kann. Die Gesamtfläche
+des Naturschutzgebiets beträgt 21,91 ha, davon sind 13,86 ha Wald.
+§ 2
+Schutzziele
+1
+Für das Naturschutzgebiet gelten folgende Schutzziele:
+a.
+Erhaltung und Förderung der Magerwiesen und -weiden von nationaler
+Bedeutung mit ihren spezifischen Lebensgemeinschaften;
+b.
+Förderung lichter Waldbestände als Lebensraum für Licht und Wärme liebende Tier- und Pflanzenarten;
+c.
+Erhaltung und Förderung unerschlossener Rückzugsgebiete für störungsempfindliche Arten;
+d.
+Erhaltung und Förderung von Alt- und Totholz bewohnenden Arten;
+e.
+Erhaltung und Förderung von Hecken und Dornengebüschen sowie der
+Einzelbäume und Kleinstrukturen;
+f.
+Erhaltung und Förderung der seltenen und der geschützten Tier- und
+Pflanzenarten, insbesondere der Orchideen, Schmetterlinge und Reptilien
+sowie generell der Arten der Magerwiesen und -weiden;
+g.
+Erhaltung und Förderung des Biotop-Verbundes.
+1) SGS 790
 
-Vom 02.12.1997 (Stand 01.01.2007)
+* Änderungstabellen am Schluss des Erlasses
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
+GS 2022.007
 
-###### § 1 Schutzgebiet
+2
 
-<sup>1</sup> Das Gebiet «Oltme», bestehend aus einer Teilfläche von Parzelle Nr. 340, im Eigentum der Burgerkorporation Liesberg, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+790.419
 
-<sup>2</sup> Der Perimeter des Naturschutzgebietes ist im beiliegenden Plan eingetragen. Der Plan kann bei der kantonalen Naturschutzfachstelle eingesehen werden.
+§ 3
+Schutzmassnahmen
+1
+Verboten sind insbesondere:
+a.
+Bauten, Anlagen sowie Einrichtungen jeglicher Art;
+b.
+Boden- und Terrainveränderungen, sofern sie nicht den Schutzzielen entsprechen;
+c.
+Freizeitaktivitäten, welche die gebietsspezifischen Naturwerte gefährden,
+oder solche mit übermässig starken Immissionen auf das Naturschutzgebiet wie Lärm, grossflächige Störungen oder Schädigungen von
+Standorten seltener oder geschützter Arten;
+d.
+das Durchführen von Veranstaltungen jeglicher Art;
+e.
+das Campieren, Lagern in Gruppen sowie Entfachen von Feuer;
+f.
+das Befliegen mit Modellflugzeugen oder Drohnen;
+g.
+das Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und
+Flüssigkeiten aller Art;
+h.
+das Radfahren, Biken und Reiten sowie das unberechtigte Befahren mit
+Motorfahrzeugen abseits der erlaubten Wege;
+i.
+das Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeglicher Art sowie das Ausbringen von Düngemitteln;
+j.
+das Pflücken, Ausgraben oder unbewilligte Ansiedeln von Pflanzen sowie
+das Stören und unbewilligte Sammeln, Fangen oder Aussetzen von Tieren.
+2
+Massnahmen, Veränderungen, Eingriffe und Störungen, welche die Schutzziele gefährden, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
+4
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald beider Basel
+und der Grundeigentümerschaft vorgenommen werden.
+5
+Als Ausnahme vom Veranstaltungsverbot gemäss § 3 Abs. 1 Bst. d bleibt die
+Nutzung der Wege erlaubt.
+6
+Als Ausnahme vom Veranstaltungsverbot gemäss § 3 Abs. 1 Bst. d können
+im Zeitraum von November bis Februar im ganzen Schutzgebiet innerhalb von
+3 Jahren maximal 2 bewilligungspflichtige Orientierungsläufe von hohem öffentlichem Interesse (nationaler OL, Weltcup OL u. ä.) im Rahmen einer Veranstaltungsbewilligung freigegeben werden.
+7
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald beider Basel weitere Ausnahmen von den
+Schutzbestimmungen bewilligen.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 5,4 ha.
+GS 2022.007
 
-###### § 2 Schutzziel
+3
 
-<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
+790.419
 
-- a. Erhaltung und Förderung des Trespen-Halbtrockenrasens mit dessen charakteristischen Lebensgemeinschaft;
-- b. Erhaltung und Förderung naturnaher, standortgemässer Waldbestände mit extensiver forstlicher Pflege;
-- c. Förderung stufig aufgebauter Waldränder;
-- d. Erhaltung und Förderung der Grenzhecke als Lebensraum für seltene Tierarten;
-- e. Erhaltung unerschlossener Rückzugsgebiete für störungsempfindliche Tierarten;
-- f. Erhöhung des Totholzanteils sowie Förderung seltener Arten, insbesondere licht- und wärmeliebender Arten.
+§ 4
+Aufsicht, Pflege und Unterhalt
+1
+Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der Burgerkorporation Liesberg, dem Amt für Wald beider Basel, den Bewirtschaftern und
+der Gemeinde Liesberg für die Betreuung und Pflege des Naturschutzgebiets
+gemäss §§ 17, 27 und 28 des Gesetzes über den Natur- und Landschaftsschutz vom 20. November 19912). Die verantwortlichen Stellen können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
+2
+Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. Die den
+Schutzzielen entsprechende Pflege der Offenlandbereiche wird mittels Bewirtschaftungsvereinbarungen sichergestellt. In gegenseitigem Einverständnis
+können Pflege und Aufsicht auch geeigneten Dritten übertragen werden.
+3
+Das Nutz- und Schutzkonzept vom 18. August 2020 für die Wald-Naturschutzgebiete Liesberg sowie die zugehörige Abgeltungsberechnung vom
+26. April 2021 bilden die Grundlage für die Nutzung, Pflege und Unterhalt des
+geschützten Gebiets. Die Schutzziele sind nach 25 Jahren von den beiden
+kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für
+die nächste Periode zu entrichten.
+4
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+§ 5
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+§ 6
+Waldareal
+1
+Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
+§ 7
+Jagd
+1
+Die Jagd bleibt im Rahmen der einschlägigen gesetzlichen Bestimmungen
+gewährleistet. Der Einsatz von Jagdhunden zu Jagdzwecken ist weiterhin erlaubt.
+2) SGS 790
 
-###### § 3 Schutzmassnahmen
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+GS 2022.007
 
-<sup>2</sup> Verboten sind insbesondere:
+4
 
-- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen, sofern diese nicht im Nutzungs- und Pflegeplan vorgesehen sind;
-- b. Entfachen von Feuer ohne Bewilligung;
-- c. Campieren, Lagern in Gruppen, Modellfliegen sowie Durchführen von sportlichen Veranstaltungen;
-- d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-- e. Verlassen der Wege, Laufenlassen von Hunden und Reiten abseits der Wege;
-- f. Verwenden von chemischen Schädlingsbekämpfungsmitteln sowie Ausbringen von Düngemitteln;
-- g. Befahren mit Motorfahrzeugen ohne Berechtigung oder mit Mountainbikes abseits der Wege;
-- h. Pflücken, Ausgraben oder Ansiedeln von Pflanzen, Sammeln von Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- i. Erstellen neuer Wald- und Maschinenwege.
+790.419
 
-<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Pflege- und Nutzungsplan.
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+2
 
-<sup>4</sup> Der Unterhalt bestehender Wald- und Maschinenwege bleibt gewährleistet.
+§ 8
+Übertretungen
+1
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+2
+Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustands innert angemessener Frist
+verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
+Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
+durchführen zu lassen.
 
-###### § 4 Aufsicht, Pflege und Unterhalt
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Aufsicht, Pflege und Unterhalt obliegen dem jeweiligen Grundeigentümer und dem Bewirtschafter in Zusammenarbeit mit dem Forstamt beider Basel und der kantonalen Naturschutzfachstelle.
+GS 2022.007
 
-<sup>2</sup> Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+790.419
 
-<sup>3</sup> Der vom Forstamt gmeinsam mit der kantonalen Naturschutzfachstelle und der Grundeigentümerin erarbeitete Pflege- und Nutzungsplan bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes. Darin enthalten sind auch die Bestockungsziele für die Magerwiesen-Fläche.
+5
 
-<sup>4</sup> Der Pflege- und Nutzungsplan ist periodisch in Zusammenarbeit mit den Grundeigentümern und dem Forstamt zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
-<sup>5</sup> Holzhauerei- und Pflegearbeiten sind schonend und nur bei trockenen oder gefrorenen Bodenverhältnissen auszuführen.
+Inkraft seit
 
-###### § 5 Haftung
+Element
 
-<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Nutzung und Pflege des Naturschutzgebietes sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+Wirkung
 
-<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen des Naturschutzgebietes oder bei Gewässerverunreinigungen.
+Publiziert mit
 
-###### § 6 Waldareal
+30.11.2021
 
-<sup>1</sup> Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze des naturnahen Waldbaus. Der Pflege- und Nutzungsplan bildet die Grundlage für die Nutzung. Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Waldwirtschaftsplanes in die forstliche Planung zu integrieren.
+18.12.2021
 
-###### § 7 Veränderungen im Schutzgebiet
+Erlass
 
-<sup>1</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle und des Forstamtes vorgenommen werden.
+Erstfassung
 
-###### § 8 Jagd
+GS 2022.007
 
-<sup>1</sup> Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>2</sup> Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich verjüngt werden können.
+GS 2022.007
 
-###### § 9 Übertretungen
+790.419
 
-<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. \*
+6
 
-<sup>2</sup> Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die Naturschutzfachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+Änderungstabelle - Nach Artikel
+Element
 
-###### § 10 Inkrafttreten
+Beschlussdatum
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+Inkraft seit
 
-GS 32.996
+Wirkung
 
-# Änderungstabelle - Nach Beschlussdatum
+Publiziert mit
 
-| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| 02.12.1997 | 01.01.1998 | Erlass | Erstfassung | GS 32.996 |
-| 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
+Erlass
 
-# Änderungstabelle - Nach Paragraf
+30.11.2021
 
-| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| Erlass | 02.12.1997 | 01.01.1998 | Erstfassung | GS 32.996 |
-| § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
+18.12.2021
 
-[^1]: GS 31.59, SGS 790
+Erstfassung
+
+GS 2022.007
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.007
+
+Vom Regierungsrat des Kantons Basel-Landschaft
+genehmigt
+
+Naturschutzgebiet "Oltme", Liesberg
+
+mit Beschluss Nr. 2021-1732 vom 30. November 2021
+
+Legende
+Perimeter Naturschutzgebiet
+
+Die Landschreiberin:
+
+Totalwaldreservat (>5ha)
+
+Format: A4
+
+Altholzinsel (<5ha)
+_________________________________________
+VGD, Ebenrain, Abt. NL, 09.09.2021 / pf
