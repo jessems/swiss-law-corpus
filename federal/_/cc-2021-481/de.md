@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/481"
 title: "Verordnung vom 11. August 2021 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2021-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210930/de/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210930-de-xml-1.xml"
+version: "2021-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20211220/de/xml/fedlex-data-admin-ch-eli-cc-2021-481-20211220-de-xml-1.xml"
 format: "akn"
 ---
 
-946.231.116.9
+946.231.116.9 (Stand am 20. Dezember 2021)946.231.116.9
 
 Verordnung <br>über Massnahmen gegenüber Belarus
 
-vom 11. August 2021 (Stand am 30. September 2021)
+vom 11. August 2021 (Stand am 20. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
