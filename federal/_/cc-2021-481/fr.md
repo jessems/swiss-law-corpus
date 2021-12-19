@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/481"
 title: "Ordonnance du 11 août 2021 instituant des mesures à l’encontre du Bélarus"
 lang: "fr"
-version: "2021-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210930/fr/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210930-fr-xml-1.xml"
+version: "2021-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20211220/fr/xml/fedlex-data-admin-ch-eli-cc-2021-481-20211220-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Bélarus
 
-du 11 août 2021 (Etat le 30 septembre 2021)
+du 11 août 2021 (Etat le 20 décembre 2021)
 
 Le Conseil fédéral suisse,
 

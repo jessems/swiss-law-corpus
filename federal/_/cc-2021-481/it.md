@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/481"
 title: "Ordinanza dell’11 agosto 2021 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2021-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20210930/it/xml/fedlex-data-admin-ch-eli-cc-2021-481-20210930-it-xml-1.xml"
+version: "2021-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/481/20211220/it/xml/fedlex-data-admin-ch-eli-cc-2021-481-20211220-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Bielorussia
 
-dell’11 agosto 2021 (Stato 30 settembre 2021)
+dell’11 agosto 2021 (Stato 20 dicembre 1921) (Stato 20 dicembre 1921)
 
 Il Consiglio federale svizzero,
 
@@ -398,5 +398,5 @@ Allegato 8
 [^5]: RS 514.511
 [^6]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 [^7]: Il testo dell’all. non è pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera.
-[^8]: Il testo dell’all. non è pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera.
-[^9]: Il testo dell’all. non è pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi > Sanzioni della Svizzera.
+[^8]: Il testo dell’all. non è pubblicato nella RU. È possibile ordinarne il contenuto, presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^9]: Il testo dell’all. non è pubblicato nella RU. È possibile ordinarne il contenuto, presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
