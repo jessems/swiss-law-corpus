@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-12-08"
-source: "https://www.lexfind.ch/tolv/211136/fr"
+version: "2021-12-20"
+source: "https://www.lexfind.ch/tolv/211212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -112,33 +112,10 @@ COVID-19 en situation particulière2).
 
 Règles
 cantonales
-a) Mesures
-visant les
-espaces clos
+a) …
 
-Art. 620)21)23) 1 En complément aux dispositions figurant dans l’ordonnance
-COVID-19 situation particulière2) (art. 6, al. 2, lettre i), l’exemption de l’obligation
-de porter un masque facial ne s’applique pas dans les espaces intérieurs des
-installations et des établissements accessibles au public ainsi que des
-manifestations, qui réunissent simultanément plus de 300 personnes dans le
-même espace, même si l’accès est limité aux personnes disposant d’un
-certificat de vaccination ou de guérison.
-2 Les exemptions prévues à l’article 6, alinéa 2, lettres a à h, de l’ordonnance
+Art. 620)21)23)26)
 
-COVID-19 situation particulière2) restent applicables.
-3 Les spectateurs debout lors d’une manifestation sportive ou culturelle, qui
-
-réunit simultanément plus de 300 personnes dans le même espace intérieur et
-dont l’accès est limité aux personnes disposant d’un certificat de vaccination ou
-de guérison, peuvent retirer brièvement le masque facial pour consommer.
-4 Les exploitants des installations et établissements accessibles au public et les
-
-organisateurs de manifestations, qui réunissent simultanément jusqu’à 300
-personnes dans le même espace intérieur, doivent collecter les données de
-tous les clients de manière numérique en application de l’article 11 et de
-l’annexe 1, chiffre 1.4, de l’ordonnance COVID-19 situation particulière2)
-lorsqu’ils limitent l’accès aux personnes disposant d’un certificat de vaccination
-ou de guérison.
 b) Mesures
 concernant les
 écoles et les
@@ -160,18 +137,9 @@ particulière2), s’applique à l’attestation médicale;
 c) les personnes exemptées de l’obligation de porter un masque facial en
 application de l’article 6, alinéa 2, lettre c, de l’ordonnance COVID-19
 situation particulière2).
-c) Manifestations
-privées
+c) …
 
-Art. 817)21)
-Les manifestations privées qui se déroulent à l’intérieur
-d’installations ou d’établissements non accessibles au public sont limitées à 10
-personnes sauf si tous les participants de plus de 16 ans disposent d’un
-certificat COVID-19.
-
-3
-
-818.101.26
+Art. 817)21)26)
 
 d) Grandes
 manifestations,
@@ -193,8 +161,7 @@ personnes prises liés au maintien à domicile, les centres de jour, les apparte
 en charge dans
 établissements médico-sociaux, les unités de vie de psychogériatrie, ainsi que
 des institutions
-les institutions sociales prenant en charge des personnes vulnérables.
-1. Institutions et
+1. Institutions et les institutions sociales prenant en charge des personnes vulnérables.
 personnes
 2 Sont soumis à des mesures particulières le personnel et les personnes
 concernées
@@ -204,6 +171,10 @@ externes intervenant dans les institutions visées à l’alinéa 1, qui sont en
 Est considérée comme un contact étroit l’activité qui ne permet pas de
 conserver une distance de 1,50 m avec la personne prise en charge.
 3
+
+3
+
+818.101.26
 
 2. Mesures
 particulières
@@ -235,10 +206,6 @@ l’institution au médecin cantonal.
 7 Le département auquel est rattaché le Service de la santé publique précise,
 
 par voie de directive, les modalités d’exécution nécessaires.
-4
-
-818.101.26
-
 3. Certificat
 COVID-19 pour
 les personnes
@@ -261,6 +228,10 @@ l’ordonnance COVID-19 certificats19), ainsi qu’une pièce d’identité.
 
 de la validité de son certificat au moyen des outils mis à disposition au sens de
 l’article 29 de l’ordonnance COVID-19 certificats19).
+
+4
+
+818.101.26
 3 Le port du masque facial est obligatoire pour les visiteurs à partir de 6 ans.
 
 Les personnes pouvant attester qu’elles ne peuvent pas porter de masque
@@ -273,7 +244,8 @@ certificat
 Art. 147)24) 1 Les établissements et les installations accessibles au public ainsi
 que les manifestations indiquent dans leur plan de protection s’ils entendent
 limiter l’accès aux personnes disposant d’un certificat de vaccination ou de
-guérison ou à toutes les personnes disposant d’un certificat COVID-19.
+guérison ou à celles disposant à la fois d’un certificat de vaccination ou de
+guérison et d’un certificat de test.27)
 2 Ils l’indiquent également de manière visible à l’entrée de leur établissement,
 
 installation ou manifestation.
@@ -284,10 +256,6 @@ L’ordonnance du 25 novembre 2020 portant introduction de
 l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière est abrogée.
 
-5
-
-818.101.26
-
 Entrée en
 vigueur et durée
 de validité
@@ -297,9 +265,9 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
 3 …25)
-4 Les articles 10 à 13 déploient leurs effets jusqu’au 31 mars 2022.18)
+4 Les articles 10 à 13 déploient leurs effets jusqu’au 31 mars 2022. 18)
 5 Les articles 6, 7 et 13 déploient leurs effets jusqu’au 24 janvier 2022. 21)
-6 L’article 8 déploie ses effets jusqu’au 17 décembre 2021. 21)
+6 …26)
 
 Delémont, le 21 décembre 2020
 
@@ -307,6 +275,10 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
+
+5
+
+818.101.26
 
 1)
 
@@ -330,21 +302,13 @@ vigueur immédiatement.
 14) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai
 2021
 15) Introduit par le ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai 2021
-2)
-
-6
-
-818.101.26
 16) Nouvelle teneur selon ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin
-
 2021
 17) Abrogé par le ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin 2021
 18) Introduit par le ch. I de l’ordonnance du 17 août 2021, en vigueur depuis le 1 er septembre
-
 2021
 19) RS 818.102.2
-
-par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
+20) Abrogé par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
 13 septembre 2021
 21) Introduit par le ch. I de l’ordonnance du 26 novembre 2021, en vigueur depuis le
 29 novembre 2021
@@ -356,10 +320,10 @@ par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
 8 décembre 2021
 25) Abrogé par le ch. I de l’ordonnance du 7 décembre 2021, en vigueur depuis le
 8 décembre 2021
-20) Abrogé
+26) Abrogé par le ch. I de l’ordonnance du 18 décembre 2021, en vigueur depuis le
+20 décembre 2021
+27) Nouvelle teneur selon ch. I de l’ordonnance du 18 décembre 2021, en vigueur depuis le
+20 décembre 2021
+2)
 
-7
-
-818.101.26
-
-8
+6
