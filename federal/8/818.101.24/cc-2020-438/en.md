@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211218/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211218-en-xml-1.xml"
+version: "2021-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211220/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211220-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 18 December 2021)
+of 19 June 2020 (Status as of 20 December 2021)
 
 The Swiss Federal Council,
 
@@ -531,7 +531,7 @@ Sars-CoV-2 rapid tests for specialist use that are permitted based on Article 24
 
 Annex 1
 
-(Art. 3 para. 3, 4 para. 2<sup>ter</sup> and art. 5)
+(Art. 3 para. 3, 4 para. 2<sup>ter</sup> and Art. 5)
 
 # List of high-risk countries and regions
 
@@ -553,7 +553,6 @@ All countries and regions outside the Schengen area, with the exception of:
 - – Hong Kong
 - – Indonesia
 - – Ireland
-- – Jordan
 - – Kuwait
 - – Macau
 - – Monaco
