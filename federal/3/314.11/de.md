@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20211206/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20211206-de-xml-1.xml"
+version: "2021-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20211220/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20211220-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 6. Dezember 2021)
+vom 16. Januar 2019 (Stand am 20. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -203,8 +203,8 @@ Anhang 1
 | 3. Halten auf einer Zickzacklinie zum Güterumschlag (Art. 79*a* Abs. 3 SSV) | 80 |
 | 240. 1. Parkieren eines nichtberechtigten Fahrzeugs auf einem für gehbehinderte Personen reservierten Parkfeld (Art. 65 Abs. 5 und 79 Abs. 4 SSV) bis 60 Minuten | 120 |
 | 2. Unberechtigtes Verwenden der «Parkkarte für behinderte Personen» (Art. 20*a* VRV) | 120 |
-| 241. 1. Parkieren auf einer Halteverbotslinie (Art. 79 Abs. 6 SSV und Art. 19 Abs. 2 Bst. a VRV) bis 60 Minuten | 120 |
-| 2. Halten auf einer Halteverbotslinie (Art. 79 Abs. 6 SSV) | 80 |
+| 241.[^12] 1. Parkieren auf einer Halteverbotslinie (Art. 79*a* Abs. 2 SSV und Art. 19 Abs. 2 Bst. a VRV) bis 60 Minuten | 120 |
+| 2. Halten auf einer Halteverbotslinie (Art. 79*a* Abs. 2 SSV) | 80 |
 | 242. Parkieren auf einer Hauptstrasse ausserorts (Art. 19 Abs. 2 Bst. b VRV) |  |
 | a. bis 2 Stunden | 40 |
 | b. während mehr als 2, aber nicht mehr als 4 Stunden | 60 |
@@ -405,10 +405,10 @@ Anhang 1
 | [tab] |  |
 | 4. Motorfahrzeugführerinnen und ‑führer, Bau- und Ausrüstungsvorschriften |  |
 | 400. Nichtmitführen |  |
-| 1. des Pannendreiecks (Art. 90 Abs. 2 VTS[^12]) | 40 |
+| 1. des Pannendreiecks (Art. 90 Abs. 2 VTS[^13]) | 40 |
 | 2. des Unterlegkeils bei schweren Motorwagen (Art. 114 Abs. 1 VTS) | 40 |
 | 3. der Bordapotheke bei Gesellschaftswagen (Art. 123 Abs. 4 VTS) | 40 |
-| 4. eines vorgeschriebenen Feuerlöschers (Art. 114 Abs. 2 und 3 VTS und Abschnitt 8.1.4 ADR[^13]) | 40 |
+| 4. eines vorgeschriebenen Feuerlöschers (Art. 114 Abs. 2 und 3 VTS und Abschnitt 8.1.4 ADR[^14]) | 40 |
 | 5. des Unterlegkeils bei Anhängern, deren Gesamtgewicht 0,75 t übersteigt (Art. 195 Abs. 3 VTS) | 40 |
 | 401. Führen oder Abstellen eines Fahrzeugs mit nicht vorschriftsgemäss angebrachten Kontrollschildern (Art. 45 Abs. 2, 96, 124 Abs. 1, 136 Abs. 4, 162 Abs. 1, 167 und 185 VTS) | 60 |
 | 402. 1. Führen eines Motorfahrzeugs mit einem mangelhaften Reifen (Art. 58 Abs. 4 VTS) | 100 |
@@ -568,33 +568,33 @@ Anhang 2
 
 |  | Fr. |
 |---|---|
-| I. Ausländer- und Integrationsgesetz vom 16. Dezember 2005**[^14]** (AIG) |  |
+| I. Ausländer- und Integrationsgesetz vom 16. Dezember 2005**[^15]** (AIG) |  |
 | 1001. Missachtung der Mitwirkungspflicht bei der Beschaffung der Ausweispapiere (Art. 120 Abs. 1 Bst. e AIG) | [tab]100 |
-| II. Asylgesetz vom 26. Juni 1998**[^15]** (AsylG) |  |
+| II. Asylgesetz vom 26. Juni 1998**[^16]** (AsylG) |  |
 | 2001. Verletzung der Auskunftspflicht durch Verweigerung von Angaben (Art. 116 Bst. a AsylG) | [tab]200 |
-| III. Bundesgesetz vom 19. Dezember 1986**[^16]** gegen den unlauteren Wettbewerb (UWG) |  |
+| III. Bundesgesetz vom 19. Dezember 1986**[^17]** gegen den unlauteren Wettbewerb (UWG) |  |
 | 3001. Verletzung der Pflicht zur Preisbekanntgabe oder zur Grundpreisbekanntgabe (Art. 24 Abs. 1 Bst. a und Abs. 2 UWG) | [tab]200 |
-| IV. Bundesgesetz vom 1. Juli 1966**[^17]** über den Natur- und Heimatschutz (NHG) |  |
-| 4001. Unberechtigtes Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten von nicht mehr als fünf Stück wildlebender Pflanzen der in Anhang 2 zur NHV[^18] aufgeführten Arten (Art. 24*a* Abs. 1 Bst. b NHG, Art. 20 Abs. 1 und 5 NHV) | [tab]100 |
-| V. Waffengesetz vom 20. Juni 1997**[^19]** (WG) |  |
+| IV. Bundesgesetz vom 1. Juli 1966**[^18]** über den Natur- und Heimatschutz (NHG) |  |
+| 4001. Unberechtigtes Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten von nicht mehr als fünf Stück wildlebender Pflanzen der in Anhang 2 zur NHV[^19] aufgeführten Arten (Art. 24*a* Abs. 1 Bst. b NHG, Art. 20 Abs. 1 und 5 NHV) | [tab]100 |
+| V. Waffengesetz vom 20. Juni 1997**[^20]** (WG) |  |
 | 5001. Nichtmitführen der Waffentragbewilligung (Art. 34 Abs. 1 Bst. h WG) | [tab]20 |
 | 5002. Transportieren von Feuerwaffen, ohne Waffe und Munition zu trennen (Art. 34 Abs. 1 Bst. n WG) | [tab]300 |
-| VI. Nationalstrassenabgabegesetz vom 19. März 2010**[^20]** (NSAG) |  |
+| VI. Nationalstrassenabgabegesetz vom 19. März 2010**[^21]** (NSAG) |  |
 | 6001. Benutzung einer abgabepflichtigen Nationalstrasse ohne die für die Abgabeperiode erforderliche Vignette (Art. 14 Abs. 1 i. V. m. Art. 7 und 8 NSAG) | [tab]200 |
 | 6002. Benutzung einer abgabepflichtigen Nationalstrasse mit einer für die Abgabeperiode erforderlichen Vignette, die nicht oder nicht an der vorgeschriebenen Stelle direkt am Fahrzeug aufgeklebt oder beschädigt ist (Art. 14 Abs. 1 i. V. m. Art. 7 und 8 NSAG) | [tab]200 |
-| VII. Bundesgesetz vom 3. Oktober 1975**[^21]** über die Binnenschifffahrt (BSG) |  |
+| VII. Bundesgesetz vom 3. Oktober 1975**[^22]** über die Binnenschifffahrt (BSG) |  |
 | **1.****Administrative Bestimmungen** | [tab] |
-| 7100. Nichtmitführen der erforderlichen Ausweise oder Urkunden (Art. 45 und 46 BSG, Art. 8 BSV[^22], Art. 1.06 BSO[^23]) |  |
+| 7100. Nichtmitführen der erforderlichen Ausweise oder Urkunden (Art. 45 und 46 BSG, Art. 8 BSV[^23], Art. 1.06 BSO[^24]) |  |
 | 1. Nichtmitführen des erforderlichen Führerausweises oder Schifferpatentes (Art. 45 BSG, Art. 8 BSV, Art. 1.06 BSO) | 20 |
 | 2. Nichtmitführen des Schiffsausweises oder der Zulassungsurkunde (Art. 46 BSG, Art. 8 BSV, Art. 1.06 BSO) | 20 |
-| 3. Nichtmitführen des Abgaswartungsdokuments (Art. 48 BSG, Art. 14 Abs. 3 AB-VASm[^24]) | 20 |
+| 3. Nichtmitführen des Abgaswartungsdokuments (Art. 48 BSG, Art. 14 Abs. 3 AB-VASm[^25]) | 20 |
 | 7101. 1. Nicht rechtzeitiges Melden von Tatsachen, die eine Änderung, Ergänzung, den Ersatz oder die Neuerteilung eines Ausweises oder der Zulassungsurkunde erfordern (Art. 48 BSG, Art. 85 Abs. 2 und 98 Abs. 2 BSV, Art. 14.07 BSO) | [tab]20 |
 | 2. Nicht rechtzeitiges Melden eines Wohnsitzwechsels am neuen schweizerischen Wohnsitz (Art. 48 BSG, Art. 84 Abs. 3 BSV, Art. 12.07 BSO) | 20 |
 | 7102. Führen oder Überlassen eines kennzeichnungspflichtigen, nicht-versicherungspflichtigen Schiffes ohne Schiffsausweis oder Zulassungsurkunde, ohne Kennzeichen oder mit falschem Kennzeichen (Art. 48 und 46 BSG, Art. 16 Abs. 1, 92 und 157 BSV, Art. 2.01 und 14.01 Abs. 1 und 4 BSO) | [tab]100 |
 | 7103. Nichtanbringen oder nicht vorschriftsgemässes Anbringen der Kennzeichen (Art. 48 BSG, Art. 16 Abs. 1 und 17 BSV, Art. 2.01 und 2.02 BSO) | [tab]40 |
 | 7104. Nichtbeschriften oder nicht vorschriftsgemässes Beschriften von Schiffen, die kürzer sind als 2.50 m, von Strandbooten und dergleichen, von Paddelbooten, Rennruderbooten, Segelbrettern und Drachensegelbrettern und weiteren von der Kennzeichnungspflicht ausgenommenen Booten (Art. 48 BSG, Art. 16 Abs. 3 und 163 Abs. 3 BSV; Art. 2.01 Abs. 1 BSO) | [tab]40 |
 | 7105. Einsetzen oder Stationieren eines Schiffs mit ausländischem Standort ohne eine Bewilligung (Art. 46 BSG, Art. 105 BSV) | [tab]50 |
-| 7106. Überschreiten der Frist für die obligatorische Abgasnachuntersuchung oder die periodische Kontrolle des Partikelfilter-Systems um mehr als 3, aber nicht mehr als 6 Monate (Art. 48 BSG, Art. 17 Bst. a Ziff. 4 VASm[^25], Art. 8 Abs. 2 AB-VASm) | [tab]100 |
+| 7106. Überschreiten der Frist für die obligatorische Abgasnachuntersuchung oder die periodische Kontrolle des Partikelfilter-Systems um mehr als 3, aber nicht mehr als 6 Monate (Art. 48 BSG, Art. 17 Bst. a Ziff. 4 VASm[^26], Art. 8 Abs. 2 AB-VASm) | [tab]100 |
 | 2. Regeln für das Stillliegen |  |
 | 7200. Stillliegen |  |
 | 1. im Bereich von Wasserpflanzen wie Schilf, Binsen oder Seerosen (Art. 48 BSG, Art. 59 Abs. 1 BSV) | 100 |
@@ -622,6 +622,9 @@ Anhang 2
 | 7303. Nichtanbringen des vorgeschriebenen Zeichens (Bst. «A» der Internationalen Flaggenordnung) beim Tauchen oder unwirksames Anleuchten des Zeichens bei Nacht (Art. 40 Abs. 1 BSG, Art. 32 BSV, Art. 3.13 BSO) | 50 |
 | 4. Regeln für die Fahrt |  |
 | 7401. Nichteinhalten des Sicherheitsabstandes gegenüber Vorrangschiffen und Schiffen von Berufsfischern, welche die vorgeschriebenen Zeichen führen (Art. 40 Abs. 1 BSG, Art. 48 BSV, Art. 6.06 BSO) | 50 |
+| [tab] |  |
+| [tab] |  |
+| [tab] |  |
 | 7402. Fahren in der Uferzone |  |
 | 1. Verbotene Längsfahrt mit Motorschiff innerhalb der inneren Uferzone oder innerhalb eines Uferabstandes von 150 m (Art. 40 Abs. 1 BSG, Art. 53 Abs. 1 Bst. a BSV, Art. 6.11 Abs. 1 BSO) | 100 |
 | 2. Verbotene Längsfahrt mit einem Schiff mit Maschinenantrieb innerhalb Uferzone, aber ausserhalb eines Uferabstandes von 150 m (Art. 40 Abs. 1 BSG, Art. 6.11 Abs. 1 BSO) | 50 |
@@ -660,21 +663,21 @@ Anhang 2
 | 7504. Tauchen in markierten Fahrwassern (Art. 40 Abs. 1 BSG, Art. 11.04 Abs. 2 BSO) | 100 |
 | 7505. Nichtbeachten des Verbotszeichens A14 nach Anhang 4 BSV (Art. 40 Abs. 1 BSG i. V. m. Art. 36 Abs. 1 BSV) | 50 |
 | 7506. Unberechtigtes Verwenden eines Tauchscooters (Art. 40 Abs. 1 BSG, Art. 54*a* Abs. 1 und 2 BSV) | 100 |
-| VIII. Betäubungsmittelgesetz vom 3. Oktober 1951**[^26]** (BetmG) |  |
+| VIII. Betäubungsmittelgesetz vom 3. Oktober 1951**[^27]** (BetmG) |  |
 | 8001. Unbefugter vorsätzlicher Konsum von Betäubungsmitteln des Wirkungstyps Cannabis (Art. 19*a* Ziff. 1 BetmG) | [tab]100 |
-| IX. Umweltschutzgesetz vom 7. Oktober 1983**[^27]** (USG) |  |
+| IX. Umweltschutzgesetz vom 7. Oktober 1983**[^28]** (USG) |  |
 | 9001. Benutzen einer öffentlichen Wertstoffsammelstelle ausserhalb der vorgeschriebenen Betriebszeiten (Art. 61 Abs. 1 Bst. a, Art. 12 Abs. 1 Bst. c USG) | [tab]50 |
-| 9002. Nichtmitführen des Begleitscheins beim Transport von Abfällen (Art. 61 Abs. 1 Bst. k USG, Art. 31 Abs. 4<sup>bis</sup> und 6 VeVA[^28]) | [tab]100 |
-| X. Bundesgesetz vom 3. Oktober 2008**[^29]** zum Schutz vor Passivrauchen |  |
+| 9002. Nichtmitführen des Begleitscheins beim Transport von Abfällen (Art. 61 Abs. 1 Bst. k USG, Art. 31 Abs. 4<sup>bis</sup> und 6 VeVA[^29]) | [tab]100 |
+| X. Bundesgesetz vom 3. Oktober 2008**[^30]** zum Schutz vor Passivrauchen |  |
 | 10001. Rauchen in geschlossenen, öffentlich zugänglichen Räumen <br>(Art. 2 Abs. 1, Art. 5 Abs. 1 Bst. a des Bundesgesetzes zum Schutz vor Passivrauchen) | [tab]80 |
-| XI. Waldgesetz vom 4. Oktober 1991**[^30]** (WaG) |  |
+| XI. Waldgesetz vom 4. Oktober 1991**[^31]** (WaG) |  |
 | 11001. Missachtung von Zugänglichkeitsbeschränkungen in bestimmten Waldgebieten (Art. 14 Abs. 2 Bst. a und 43 Abs. 1 Bst. c WaG) | [tab]100 |
 | 11002. Unberechtigtes Befahren von Wald oder Waldstrassen mit Motorfahrzeugen (Art. 15 und 43 Abs. 1 Bst. d WaG) | [tab]100 |
-| XII. Jagdgesetz vom 20. Juni 1986**[^31]** (JSG) |  |
+| XII. Jagdgesetz vom 20. Juni 1986**[^32]** (JSG) |  |
 | 12001. Betreten von Jagdgebieten ohne ausreichenden Grund mit einer Schusswaffe (Art. 18 Abs. 1 Bst. b und Abs. 3 JSG) | [tab]200 |
 | 12002. Wildernlassen von Hunden (Art. 18 Abs. 1 Bst. d und Abs. 3 JSG) | [tab]150 |
-| 12003. Betreten oder Befahren von Ruhezonen für Wildtiere ausserhalb der bezeichneten Routen und Wege (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 4<sup>ter</sup> JSV[^32]) | [tab]150 |
-| 12004. Missachtung der Leinenpflicht in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c VEJ[^33]) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c WZVV[^34]) | [tab]150 |
+| 12003. Betreten oder Befahren von Ruhezonen für Wildtiere ausserhalb der bezeichneten Routen und Wege (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 4<sup>ter</sup> JSV[^33]) | [tab]150 |
+| 12004. Missachtung der Leinenpflicht in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c VEJ[^34]) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. c WZVV[^35]) | [tab]150 |
 | 12005. Freies Zelten oder Campieren in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. e VEJ) | [tab]150 |
 | 12006. Betrieb von zivilen, unbemannten Luftfahrzeugen in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. f<sup>bis</sup> VEJ) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. f<sup>bis</sup> WZVV) | [tab]150 |
 | 12007. Skifahren ausserhalb von markierten Pisten, Routen oder Loipen in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. g VEJ) | [tab]150 |
@@ -682,27 +685,25 @@ Anhang 2
 | 12009. Fahren mit Drachensegelbrettern oder ähnlichen Geräten und Betreiben von Modellbooten in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. g WZVV) | [tab]150 |
 | 12010. Füttern von wildlebenden Tieren und das Einrichten von Salzlecken in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> VEJ) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> WZVV) | [tab]150 |
 | 12011. Nichtmitführen der vorgeschriebenen Ausweise während der Jagd (Art. 18 Abs. 4 JSG), je fehlender Ausweis | [tab]20 |
-| XIII. Bundesgesetz vom 21. Juni 1991**[^35]** über die Fischerei (BGF) |  |
-| 13001. Fangen von Fischen oder Krebsen während der Schonzeit (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 1 Abs. 1–3 VBGF[^36]), je Fisch <br>oder Krebs | [tab]100 |
+| XIII. Bundesgesetz vom 21. Juni 1991**[^36]** über die Fischerei (BGF) |  |
+| 13001. Fangen von Fischen oder Krebsen während der Schonzeit (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 1 Abs. 1–3 VBGF[^37]), je Fisch <br>oder Krebs | [tab]100 |
 | 13002. Unterschreiten der Fangmindestmasse (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2 Abs. 1 und 4 VBGF), je Fisch oder Krebs | [tab]100 |
 | 13003. Missachtung von Fangverboten (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2*a* VBGF), je Fisch oder Krebs | [tab]150 |
-| XIV. Bundesgesetz vom 23. März 2001**[^37]** über das Gewerbe der Reisenden |  |
+| XIV. Bundesgesetz vom 23. März 2001**[^38]** über das Gewerbe der Reisenden |  |
 | 14001. Ausübung des Reisendengewerbes ohne Bewilligung (Art. 14 Abs. 1 Bst. b und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. … |  |
-| XVI. Covid-19-Verordnung besondere Lage vom 23. Juni 2021**<sup>[^38]</sup>** |  |
+| XVI. Covid-19-Verordnung besondere Lage vom 23. Juni 2021**<sup>[^39]</sup>** |  |
 | 16001. … | [tab] |
 | 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 15 Abs. 2 Bst. b Covid-19-Verordnung besondere Lage) | [tab]100 |
 | 16003. … | [tab] |
 | 16004. … | [tab]100 |
-|  | [tab] |
-| 16005. Unberechtigter Zutritt ohne gültiges Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein solches Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage) | [tab]100 |
-| [tab] | [tab] |
+| 16005. Unberechtigter Zutritt ohne das erforderliche Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein bestimmtes Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage) | 100 |
 | 16006. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben (Art. 28 Bst. g i.V.m. Art. 12 Abs. 1 Bst. a Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16007. Durchführung einer privaten Veranstaltung mit mehr Personen als zulässig sind (Art. 28 Bst. c i.V.m. Art. 14 Abs. 3 und 15 Abs. 3 Bst. a Covid-19-Verordnung besondere Lage) | [tab]200 |
-| **XVII.****Epidemiengesetz vom 28. September 2012**[^39]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^40] | [tab] |
-| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 200 |
+| 16007. Durchführung einer privaten Veranstaltung mit mehr Personen, als zulässig sind (Art. 28 Bst. c i.V.m. Art. 14 Abs. 3 und 15 Abs. 3 Covid-19-Verordnung besondere Lage) | 200 |
+| **XVII.****Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^41] | [tab] |
+| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 und 4 Covid-19-Verordnung internationaler Personenverkehr) | [tab]200 |
 | 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
 | 17003. Nichtdurchführung eines Tests zwischen dem vierten und siebten Tag nach der Einreise (Art. 83 Abs. 1 Bst. k EpG und Art. 8 Abs. 3 Covid-19-Verordnung internationaler Personenverkehr) | 200 |
 | 17004. Fehlende Meldung eines Testergebnisses des zwischen dem vierten und siebten Tag nach der Einreise durchgeführten Tests (Art. 83 <br>Abs. 1 Bst. k EpG und Art. 10 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
@@ -715,7 +716,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^41]
+…[^42]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -728,33 +729,34 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^9]: V vom 29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse (SR 741.621)
 [^10]: Verkehrszulassungsverordnung vom 27. Okt. 1976 (SR 741.51)
 [^11]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2021 angepasst.
-[^12]: V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (SR 741.41)
-[^13]: Der Text der Allgemeinen Vorschriften und Vorschriften für gefährliche Stoffe und Gegenstände ist im Internet abrufbar unter: www.astra.admin.ch > Fachleute und Verwaltung > Fahrzeuge und Gefahrgut > Gefährliche Güter > Recht international.
-[^14]: SR 142.20
-[^15]: SR 142.31
-[^16]: SR 241
-[^17]: SR 451
-[^18]: V vom 16. Jan. 1991 über den Natur- und Heimatschutz (SR 451.1)
-[^19]: SR 514.54
-[^20]: SR 741.71
-[^21]: SR 747.201
-[^22]: Binnenschifffahrtsverordnung vom 8. Nov. 1978 (SR 747.201.1)
-[^23]: Bodensee-Schifffahrts-Ordnung vom 17. März 1976 (SR 747.223.1)
-[^24]: Ausführungsbestimmungen des UVEK vom 28. Aug. 2017 zur Verordnung über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.31)
-[^25]: V vom 14. Okt. 2015 über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.3)
-[^26]: SR 812.121
-[^27]: SR 814.01
-[^28]: V vom 22. Juni 2005 über den Verkehr mit Abfällen (SR 814.610)
-[^29]: SR 818.31
-[^30]: SR 921.0
-[^31]: SR 922.0
-[^32]: Jagdverordnung vom 29. Febr. 1988 (SR 922.01)
-[^33]: V vom 30. Sept. 1991 über die eidgenössischen Jagdbanngebiete (SR 922.31)
-[^34]: V vom 21. Jan. 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (SR 922.32)
-[^35]: SR 923.0
-[^36]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
-[^37]: SR 943.1
-[^38]: SR 818.101.26
-[^39]: SR 818.101
-[^40]: SR 818.101.27
-[^41]: Die Änderungen können unter AS 2019 529 konsultiert werden.
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2021 angepasst.
+[^13]: V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (SR 741.41)
+[^14]: Der Text der Allgemeinen Vorschriften und Vorschriften für gefährliche Stoffe und Gegenstände ist im Internet abrufbar unter: www.astra.admin.ch > Fachleute und Verwaltung > Fahrzeuge und Gefahrgut > Gefährliche Güter > Recht international.
+[^15]: SR 142.20
+[^16]: SR 142.31
+[^17]: SR 241
+[^18]: SR 451
+[^19]: V vom 16. Jan. 1991 über den Natur- und Heimatschutz (SR 451.1)
+[^20]: SR 514.54
+[^21]: SR 741.71
+[^22]: SR 747.201
+[^23]: Binnenschifffahrtsverordnung vom 8. Nov. 1978 (SR 747.201.1)
+[^24]: Bodensee-Schifffahrts-Ordnung vom 17. März 1976 (SR 747.223.1)
+[^25]: Ausführungsbestimmungen des UVEK vom 28. Aug. 2017 zur Verordnung über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.31)
+[^26]: V vom 14. Okt. 2015 über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (SR 747.201.3)
+[^27]: SR 812.121
+[^28]: SR 814.01
+[^29]: V vom 22. Juni 2005 über den Verkehr mit Abfällen (SR 814.610)
+[^30]: SR 818.31
+[^31]: SR 921.0
+[^32]: SR 922.0
+[^33]: Jagdverordnung vom 29. Febr. 1988 (SR 922.01)
+[^34]: V vom 30. Sept. 1991 über die eidgenössischen Jagdbanngebiete (SR 922.31)
+[^35]: V vom 21. Jan. 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (SR 922.32)
+[^36]: SR 923.0
+[^37]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
+[^38]: SR 943.1
+[^39]: SR 818.101.26
+[^40]: SR 818.101
+[^41]: SR 818.101.27
+[^42]: Die Änderungen können unter AS 2019 529 konsultiert werden.
