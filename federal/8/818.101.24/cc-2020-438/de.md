@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211218-de-xml-1.xml"
+version: "2021-12-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211220/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211220-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 18. Dezember 2021)
+vom 19. Juni 2020 (Stand am 20. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -529,7 +529,7 @@ Gestützt auf Artikel 24*a* des bisherigen Rechts zulässige Sars-CoV-2-Schnellt
 
 Anhang 1
 
-(Art. 3 Abs. 3, Art. 4 Abs. 2<sup>ter</sup> und Art. 5)
+(Art. 3 Abs. 3, 4 Abs. 2<sup>ter</sup> und Art. 5)
 
 # Liste der Risikoländer und -regionen
 
@@ -547,7 +547,6 @@ Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 - – Hongkong
 - – Indonesien
 - – Irland
-- – Jordanien
 - – Kanada
 - – Katar
 - – Kolumbien
