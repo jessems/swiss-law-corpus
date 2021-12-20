@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordonnance de l’OSAV du 15 octobre 2021 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord"
 lang: "fr"
-version: "2021-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20211210/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20211210-fr-xml-1.xml"
+version: "2021-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20211221/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20211221-fr-xml-1.xml"
 format: "akn"
 ---
 
 916.443.102.1
 
-Ordonnance de l’OSAV<br>instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne
+Ordonnance de l’OSAV<br>instituant des mesures destinées à prévenir l’introduction <br>de l’influenza aviaire présente dans certains États membres <br>de l’Union européenne et en Irlande du Nord**[^1]**
 
-du 15 octobre 2021 (Etat le 10 décembre 2021)
+du 15 octobre 2021 (Etat le 21 décembre 2021)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
-vu l’art. 24, al. 3, let. a, de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^1], <br>vu l’art. 5, al. 4, de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec <br>les États membres de l’UE, l’Islande et la Norvège[^2],
+vu l’art. 24, al. 3, let. a, de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^2], <br>vu l’art. 5, al. 4, de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec <br>les États membres de l’UE, l’Islande et la Norvège[^3],
 
 arrête :
 
@@ -28,7 +28,7 @@ L’importation de volailles vivantes et de poussins d’un jour en provenance d
 
 <sup>1</sup> L’importation de viande de volaille en provenance des zones réglementées visées dans l’annexe est interdite.
 
-<sup>2</sup> L’impotation de viande de volaille est admise si la viande a été soumise à l’un des traitements thermiques prévus à l’annexe VII du règlement délégué (UE) 2020/687[^3] visant à éliminer l’agent de l’influenza aviaire.
+<sup>2</sup> L’impotation de viande de volaille est admise si la viande a été soumise à l’un des traitements thermiques prévus à l’annexe VII du règlement délégué (UE) 2020/687[^4] visant à éliminer l’agent de l’influenza aviaire.
 
 ###### Art. 3 Interdiction d’importer des œufs de table, des œufs de fabrication et des œufs à couver
 
@@ -36,7 +36,7 @@ L’importation d’œufs de table, d’œufs de fabrication et d’œufs à cou
 
 ###### Art. 4 Importation de produits à base d’œufs de fabrication
 
-L’importation de produits à base d’œufs de fabrication en provenance des zones réglementées visées dans l’annexe est admise si les œufs ont été soumis à l’un des traitements thermiques prévus à l’annexe VII du règlement délégué (UE) 2020/687[^4] visant à éliminer l’agent de l’influenza aviaire.
+L’importation de produits à base d’œufs de fabrication en provenance des zones réglementées visées dans l’annexe est admise si les œufs ont été soumis à l’un des traitements thermiques prévus à l’annexe VII du règlement délégué (UE) 2020/687[^5] visant à éliminer l’agent de l’influenza aviaire.
 
 ###### Art. 5 Interdiction d’importer des sous-produits animaux
 
@@ -44,11 +44,11 @@ L’importation de sous-produits animaux en provenance des zones réglementées 
 
 ###### Art. 6 Certificats sanitaires
 
-Les lots de viande de volaille et de produits à base d’œufs de fabrication en provenance de zones réglementées doivent être accompagnés d’un certificat sanitaire selon l’art. 7, par. 1, du règlement d’exécution (UE) 2020/2235[^5].
+Les lots de viande de volaille et de produits à base d’œufs de fabrication en provenance de zones réglementées doivent être accompagnés d’un certificat sanitaire selon l’art. 7, par. 1, du règlement d’exécution (UE) 2020/2235[^6].
 
 ###### Art. 7 Abrogation d’un autre acte
 
-L’ordonnance de l’OSAV du 15 décembre 2020 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord[^6] est abrogée.
+L’ordonnance de l’OSAV du 15 décembre 2020 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord[^7] est abrogée.
 
 ###### Art. 8 Entrée en vigueur
 
@@ -56,29 +56,35 @@ La présente ordonnance entre en vigueur le 19 octobre 2021.
 
 Annexe
 
-(art. 1, 2, al. 1, et 3 à 6)
+(art. 1, 2, al. 1, et 3 à 5)
 
-# États membres et zones réglementées
+# Région et zones réglementées
 
-## 1 Zones réglementées dans les États membres de l’UE concernés
+## 1 Zones réglementées dans les États membres de l’UE concernés <br>et en Irlande du Nord
 
-Les États membres de l’UE concernés ainsi que les zones réglementées sont inscrits dans la décision d’exécution suivante:
+Les États membres de l’UE concernés ainsi que leurs zones réglementées et les zones réglementées d’Irlande du Nord sont inscrits dans la décision d’exécution suivante:
 
-| Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication des actes modificateurs |
+| Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication <br>des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2021/2100, JO L 428 du 30.11.2021, p. 3 |
+| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2021/2186, JO L 444 du 10.12.2021, p. 110 |
 
-## 2 États membres de l’UE concernés
+## 2 États membres de l’UE et Irlande du Nord
 
-Des zones réglementées ont été délimitées dans les États membres de l’UE suivants:
+Des zones réglementées ont été délimitées en Irlande du Nord et dans les États membres de l’UE suivants:
 
 Allemagne
 
 Autriche
 
+Belgique
+
 Bulgarie
 
+Croatie
+
 Danemark
+
+France
 
 Hongrie
 
@@ -90,13 +96,16 @@ Pays-Bas
 
 Pologne
 
+Portugal
+
 Slovaquie
 
 Tchéquie
 
-[^1]: RS 916.40
-[^2]: RS 916.443.11
-[^3]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles-ci, JO L 174 du 3.6.2020, p. 64 ; modifié par le règlement délégué (UE) 2021/1140, JO L 247 du 13.7.2021, p. 50
-[^4]: Voir note de bas de page relative à l’art. 2, al. 2.
-[^5]: Règlement d’exécution (UE) 2020/2235 de la Commission du 16 décembre 2020 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire, les modèles de certificat officiel et les modèles de certificat zoosanitaire/officiel pour l’entrée dans l’Union et les mouvements au sein de l’Union d’envois de certaines catégories d’animaux et de biens, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant le règlement (CE) n° 599/2004, les règlements d’exécution (UE) n° 636/2014 et (UE) 2019/628, la directive 98/68/CE et les décisions 2000/572/CE, 2003/779/CE et 2007/240/CE, JO L 442 du 30.12.2020, p. 1 ; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1471, JO L 326 du 15.9.2021, p. 1
-[^6]: [RO 2020 5779; 2021 90, 204]
+[^1]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 déc. 2021, en vigueur depuis le 21 déc. 2021 (RO 2021 889).
+[^2]: RS 916.40
+[^3]: RS 916.443.11
+[^4]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles-ci, JO L 174 du 3.6.2020, p. 64 ; modifié par le règlement délégué (UE) 2021/1140, JO L 247 du 13.7.2021, p. 50
+[^5]: Voir note de bas de page relative à l’art. 2, al. 2.
+[^6]: Règlement d’exécution (UE) 2020/2235 de la Commission du 16 décembre 2020 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire, les modèles de certificat officiel et les modèles de certificat zoosanitaire/officiel pour l’entrée dans l’Union et les mouvements au sein de l’Union d’envois de certaines catégories d’animaux et de biens, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant le règlement (CE) n° 599/2004, les règlements d’exécution (UE) n° 636/2014 et (UE) 2019/628, la directive 98/68/CE et les décisions 2000/572/CE, 2003/779/CE et 2007/240/CE, JO L 442 du 30.12.2020, p. 1 ; modifié en dernier lieu par le règlement d’exécution (UE) 2021/1471, JO L 326 du 15.9.2021, p. 1
+[^7]: [RO 2020 5779; 2021 90, 204]

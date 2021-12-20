@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordinanza dell’USAV del 15 ottobre 2021 che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall'Irlanda nel Nord"
 lang: "it"
-version: "2021-12-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20211210/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20211210-it-xml-1.xml"
+version: "2021-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20211221/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20211221-it-xml-1.xml"
 format: "akn"
 ---
 
 916.443.102.1
 
-Ordinanza dell’USAV<br>che istituisce provvedimenti per evitare <br>l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea
+Ordinanza dell’USAV<br>che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall’Irlanda del Nord**[^1]**
 
-del 15 ottobre 2021 (Stato 10 dicembre 2021)
+del 15 ottobre 2021 (Stato 21 dicembre 2021)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
-visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 1966[^1] sulle epizoozie;<br>visto l’articolo 5 capoverso 4 dell’ordinanza del 18 novembre 2015[^2] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia,
+visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 1966[^2] sulle epizoozie;<br>visto l’articolo 5 capoverso 4 dell’ordinanza del 18 novembre 2015[^3] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia,
 
 ordina:
 
@@ -28,7 +28,7 @@ L’importazione di pollame vivo e pulcini di un giorno dalle zone soggette a re
 
 <sup>1</sup> L’importazione di carni di pollame dalle zone soggette a restrizioni stabilite nell’allegato è vietata.
 
-<sup>2</sup> È autorizzata l’importazione di carni di pollame sottoposte a un trattamento termico ai sensi dell’allegato VII del regolamento delegato (UE) 2020/687[^3] che elimina l’agente patogeno dell’influenza aviaria.
+<sup>2</sup> È autorizzata l’importazione di carni di pollame sottoposte a un trattamento termico ai sensi dell’allegato VII del regolamento delegato (UE) 2020/687[^4] che elimina l’agente patogeno dell’influenza aviaria.
 
 ###### Art. 3 Divieto di importazione di uova da consumo, di trasformazione e da cova
 
@@ -36,7 +36,7 @@ L’importazione di uova da consumo, di trasformazione e da cova dalle zone sogg
 
 **Art. 4**Importazione di prodotti ottenuti da uova di trasformazione
 
-È autorizzata l’importazione di prodotti ottenuti da uova di trasformazione dalle zone soggette a restrizioni stabilite nellʼallegato se le uova sono sottoposte a un trattamento termico ai sensi dell’allegato VII del regolamento delegato (UE) 2020/687[^4] che elimina l’agente patogeno dell’influenza aviaria
+È autorizzata l’importazione di prodotti ottenuti da uova di trasformazione dalle zone soggette a restrizioni stabilite nellʼallegato se le uova sono sottoposte a un trattamento termico ai sensi dell’allegato VII del regolamento delegato (UE) 2020/687[^5] che elimina l’agente patogeno dell’influenza aviaria
 
 ###### Art. 5 Divieto di importazione di sottoprodotti di origine animale
 
@@ -44,11 +44,11 @@ L’importazione di sottoprodotti di origine animale dalle zone soggette a restr
 
 ###### Art. 6 Certificati sanitari
 
-Le carni di pollame e i prodotti ottenuti da uova di trasformazione dalle zone soggette a restrizioni devono essere accompagnate da un certificato sanitario di cui all’articolo 7 numero 1 del regolamento di esecuzione (UE) 2020/2235[^5].
+Le carni di pollame e i prodotti ottenuti da uova di trasformazione dalle zone soggette a restrizioni devono essere accompagnate da un certificato sanitario di cui all’articolo 7 numero 1 del regolamento di esecuzione (UE) 2020/2235[^6].
 
 ###### Art. 7 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’USAV del 15 dicembre 2020[^6] che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall’Irlanda del Nord è abrogata.
+L’ordinanza dell’USAV del 15 dicembre 2020[^7] che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall’Irlanda del Nord è abrogata.
 
 ###### Art. 8 Entrata in vigore
 
@@ -56,27 +56,33 @@ La presente ordinanza entra in vigore il 19 ottobre 2021.
 
 Allegato
 
-(art. 1, 2 cpv. 1 nonché 3–6)
+(art. 1, 2 cpv. 1 nonché 3–5)
 
-# Stati membri e zone interessati
+# Territori interessati e zone soggette a restrizioni
 
-## 1 Zone soggette a restrizioni negli Stati membri dell’UE interessati
+## 1 Zone soggette a restrizioni negli Stati membri dell’UE interessati e in Irlanda del Nord
 
-Gli Stati membri dell’UE nonché le zone soggette a restrizioni sono stabiliti nella decisione di esecuzione seguente:
+Gli Stati membri dell’UE interessati nonché le zone soggette a restrizioni nellʼUE e in Irlanda del Nord sono stabiliti nella decisione di esecuzione seguente:
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20.4.2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2021/2100, GU L 428 del 30.11.2021, pag. 3. |
+| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20.4.2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2021/2186, GU L 444 del 10.12.2021, pag. 110. |
 
-## 2 Stati membri dell’UE interessati
+## 2 Stati membri dell’UE interessati e Irlanda del Nord
 
-Nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni:
+In Irlanda del Nord e nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni:
 
 Austria
 
+Belgio
+
 Bulgaria
 
+Croazia
+
 Danimarca
+
+Francia
 
 Germania
 
@@ -88,15 +94,18 @@ Paesi Bassi
 
 Polonia
 
+Portogallo
+
 Repubblica Ceca
 
 Slovacchia
 
 Ungheria
 
-[^1]: RS 916.40
-[^2]: RS 916.443.11
-[^3]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate, GU L 174 del 3.6.2020, pag. 64; modificato dal regolamento delegato (UE) 2021/1140, GU L 247 del 13.7.2021, pag. 50.
-[^4]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
-[^5]: Regolamento di esecuzione (UE) 2020/2235 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari, i modelli di certificati ufficiali e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di determinate categorie di animali e merci nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 599/2004, i regolamenti di esecuzione (UE) n. 636/2014 e (UE) 2019/628, la direttiva 98/68/CE e le decisioni 2000/572/CE, 2003/779/CE e 2007/240/CE; GU L 326 del 15.9.2021, pag. 1
-[^6]: [RU 2020 5779; 2021 90, 204]
+[^1]: Nuovo testo giusta il n. I dell’O dell’USAV del 16 dic. 2021, in vigore dal 21 dic. 2021 (RU 2021 889).
+[^2]: RS 916.40
+[^3]: RS 916.443.11
+[^4]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate, GU L 174 del 3.6.2020, pag. 64; modificato dal regolamento delegato (UE) 2021/1140, GU L 247 del 13.7.2021, pag. 50.
+[^5]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2.
+[^6]: Regolamento di esecuzione (UE) 2020/2235 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari, i modelli di certificati ufficiali e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di determinate categorie di animali e merci nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 599/2004, i regolamenti di esecuzione (UE) n. 636/2014 e (UE) 2019/628, la direttiva 98/68/CE e le decisioni 2000/572/CE, 2003/779/CE e 2007/240/CE; GU L 326 del 15.9.2021, pag. 1
+[^7]: [RU 2020 5779; 2021 90, 204]
