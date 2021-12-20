@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207439/de"
+version: "2021-12-21"
+source: "https://www.lexfind.ch/tolv/211200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33135"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII A/61/5
 Verordnung zum Spezialfonds Härtefallunterstützungen
 für Unternehmen im Zusammenhang mit der Covid-19Pandemie
 (kantonale Härtefallverordnung, kHFV)
-Vom 22. Dezember 2020 (Stand 1. Juli 2021)
+Vom 22. Dezember 2020 (Stand 21. Dezember 2021)
 
 Der Regierungsrat,
 gestützt auf die Covid-19-Härtefallverordnung1),
@@ -157,6 +157,8 @@ Art. 4
 Beitragsgesuche
 
 Beitragsgesuche sind bis spätestens am 30. September 2021 bei der Kontaktstelle für Wirtschaft einzureichen. *
+1a
+Gesuche um eine ergänzende Unterstützung nach Artikel 3b sind bis spätestens am 31. März 2022 einzureichen. *
 2
 Die Gesuche sind digital einzureichen. Es werden keine Einzelberatungen
 angeboten.
@@ -168,15 +170,17 @@ b.
 Handelsregisterauszug sofern eingetragen (max. 3 Monate alt);
 c.
 Betreibungsregisterauszug (max. 3 Monate alt);
-d. *
-Jahresrechnungen 2018 und 2019 (falls vorhanden revidiert) sowie
-provisorische Jahresrechnung 2020 oder mindestens Abrechnung
-zum mehrwertsteuerpflichtigen Umsatz über 12 konsekutive Monate 2020/21;
 1
 
 3
 
 VIII A/61/5
+d. *
+
+Jahresrechnungen 2018 und 2019 (falls vorhanden revidiert) sowie
+provisorische Jahresrechnung 2020 oder mindestens Abrechnung
+zum mehrwertsteuerpflichtigen Umsatz über 12 konsekutive Monate 2020/21;
+e.
 unterschriebene Kopie der Identitätskarte (hinten und vorne, farbig);
 e1. *
 Beleg über nötige Massnahmen, welche zum Schutz der Liquidität
@@ -203,8 +207,6 @@ gegebenenfalls weitere Dokumente, namentlich Bestätigungen
 4
 Unternehmen nach Artikel 5b Covid-19-Härtefallverordnung haben den
 Umsatz des Jahres 2020 nicht zu belegen (Bst. d) und brauchen die in Absatz 3 Buchstabe e1 und i bezeichneten Unterlagen nicht einzureichen. *
-e.
-
 Art. 5
 
 Gesuchprüfung, Auszahlung
@@ -221,6 +223,9 @@ Die Beiträge werden gemäss Entscheid einmalig oder gestaffelt ausbezahlt. *
 Die Staatskasse zeigt dem Bund die Auszahlung der Beiträge an und fordert den Bundesanteil ein.
 1
 
+4
+
+VIII A/61/5
 Art. 6
 
 Missbrauchbekämpfung
@@ -228,11 +233,7 @@ Missbrauchbekämpfung
 Die kantonale Finanzkontrolle führt laufend Stichproben durch. Sie kann
 Hilfspersonen beiziehen. Dabei überprüft sie die Gesuchunterlagen vertieft
 und namentlich auch die Mittelverwendung nach Artikel 6 Covid-19-Härtefallverordnung. *
-1
-
-4
-
-VIII A/61/5
+2
 Sie kann Beiträge zurückfordern, namentlich wenn: *
 a.
 sich Gesuchangaben als unrichtig oder unvollständig erweisen;
@@ -243,7 +244,7 @@ verwendet.
 3
 Verstösse gegen diese Verordnung können mit Busse bis zu 5000 Franken
 geahndet werden. In schweren Fällen erfolgt eine Verzeigung.
-2
+1
 
 5
 
@@ -773,6 +774,16 @@ geändert
 
 SBE 2021 18
 
+21.12.2021
+
+21.12.2021
+
+Art. 4 Abs. 1a
+
+eingefügt
+
+SBE 2021 37
+
 7
 
 VIII A/61/5
@@ -1240,6 +1251,16 @@ Art. 4 Abs. 1
 geändert
 
 SBE 2021 18
+
+Art. 4 Abs. 1a
+
+21.12.2021
+
+21.12.2021
+
+eingefügt
+
+SBE 2021 37
 
 Art. 4 Abs. 3, d.
 
