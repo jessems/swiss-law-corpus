@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/5/versions/2243/show_as_json"
+version: "2021-12-21"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/5/versions/2261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33135"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusam
 
 (kantonale Härtefallverordnung, kHFV)
 
-Vom 22.12.2020 (Stand 01.07.2021)
+Vom 22.12.2020 (Stand 21.12.2021)
 
 Der Regierungsrat,
 
@@ -101,6 +101,8 @@ H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.15 (A1 + A2) ≤ 1 500 000 ≤ 120 000 p
 ###### Art. 4 Beitragsgesuche
 
 <sup>1</sup> Beitragsgesuche sind bis spätestens am 30. September 2021 bei der Kontaktstelle für Wirtschaft einzureichen. \*
+
+<sup>1a</sup> Gesuche um eine ergänzende Unterstützung nach Artikel 3b sind bis spätestens am 31. März 2022 einzureichen. \*
 
 <sup>2</sup> Die Gesuche sind digital einzureichen. Es werden keine Einzelberatungen angeboten.
 
@@ -200,6 +202,7 @@ SBE 2020 51
 | 29.06.2021 | 01.07.2021 | Art. 3 Abs. 3c | eingefügt | SBE 2021 18 |
 | 29.06.2021 | 01.07.2021 | Art. 3b | eingefügt | SBE 2021 18 |
 | 29.06.2021 | 01.07.2021 | Art. 4 Abs. 1 | geändert | SBE 2021 18 |
+| 21.12.2021 | 21.12.2021 | Art. 4 Abs. 1a | eingefügt | SBE 2021 37 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -250,6 +253,7 @@ SBE 2020 51
 | Art. 3a | 27.04.2021 | 27.04.2021 | eingefügt | SBE 2021 11 |
 | Art. 3b | 29.06.2021 | 01.07.2021 | eingefügt | SBE 2021 18 |
 | Art. 4 Abs. 1 | 29.06.2021 | 01.07.2021 | geändert | SBE 2021 18 |
+| Art. 4 Abs. 1a | 21.12.2021 | 21.12.2021 | eingefügt | SBE 2021 37 |
 | Art. 4 Abs. 3, d. | 01.02.2021 | 01.02.2021 | geändert | SBE 2021 04 |
 | Art. 4 Abs. 3, e1. | 01.02.2021 | 01.02.2021 | eingefügt | SBE 2021 04 |
 | Art. 4 Abs. 4 | 01.02.2021 | 01.02.2021 | eingefügt | SBE 2021 04 |
