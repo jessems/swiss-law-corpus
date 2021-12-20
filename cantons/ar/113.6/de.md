@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "113.6"
 title: "Covid-19-Verordnung über kantonale Schutzmassnahmen"
 lang: "de"
-version: "2021-12-07"
-source: "https://ar.clex.ch/api/de/texts_of_law/113.6/versions/1376/show_as_json"
+version: "2021-12-21"
+source: "https://ar.clex.ch/api/de/texts_of_law/113.6/versions/1394/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33659"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Covid-19-Verordnung über kantonale Schutzmassnahmen
 
-vom 30.11.2021 (Stand 07.12.2021)
+vom 30.11.2021 (Stand 21.12.2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -29,14 +29,14 @@ verordnet:
 
 ###### Art. 2 Maskenpflicht an Veranstaltungen
 
-<sup>1</sup> Jede Person muss an Veranstaltungen, an Märkten sowie an Fach- und Publikumsmessen eine Gesichtsmaske tragen, unabhängig davon, ob der Zugang auf Personen mit einem Zertifikat[^4] (3G) beschränkt ist. Wird der Zugang auf Personen mit einem Impf- oder Genesungszertifikat[^5] (2G) beschränkt, kann auf die Maskenpflicht verzichtet werden. \*
+<sup>1</sup> Jede Person muss an Veranstaltungen im Freien, an Märkten sowie an Fach- und Publikumsmessen im Freien eine Gesichtsmaske tragen. Wird der Zugang auf Personen mit einem Impf- oder Genesungszertifikat (2G) beschränkt, kann auf die Maskenpflicht verzichtet werden. \*
 
 <sup>2</sup> Von der Pflicht nach Abs. 1 sind ausgenommen:
 
 - a) Kinder vor ihrem 12. Geburtstag;
-- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
+- b) \* Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis gilt Art. 5 Abs. 1 lit. b der Covid-19-Verordnung besondere Lage[^4];
 - c) auftretende Personen, namentlich Rednerinnen und Redner;
-- d) Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20 Covid-19-Verordnung besondere Lage[^6] ausüben;
+- d) Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20 Covid-19-Verordnung besondere Lage[^5] ausüben;
 - e) Gäste, während der Konsumation von Speisen und Getränken;
 - f) Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
 - g) Personen an privaten Veranstaltungen.
@@ -49,7 +49,7 @@ verordnet:
 
 ###### Art. 4 Besuche in Gesundheits- und Sozialinstitutionen
 
-<sup>1</sup> Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen ein gültiges Zertifikat gemäss Art. 3 der Covid-19-Verordnung besondere Lage[^7]:
+<sup>1</sup> Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen ein gültiges Zertifikat gemäss Art. 3 der Covid-19-Verordnung besondere Lage[^6]:
 
 - a) Spitäler und Kliniken;
 - b) Alters- und Pflegeheime;
@@ -71,7 +71,7 @@ verordnet:
 - b) Antigen-Schnelltest;
 - c) gepoolter Speichel-PCR-Test im Betrieb.
 
-<sup>3</sup> Die Mitarbeitenden haben bei Tätigkeiten mit direktem Kontakt zu anderen Personen eine Gesichtsmaske zu tragen.
+<sup>3</sup> Für die Mitarbeitenden gilt die Maskenpflicht nach Art. 25 Abs. 2 der Covid-19-Verordnung besondere Lage[^7]. \*
 
 ###### Art. 6 Übergangsbestimmung
 
@@ -85,6 +85,9 @@ Lf. Nr. / Abl. 1444 / 03.12.2021
 |---|---|---|---|---|
 | 30.11.2021 | 03.12.2021 | Erlass | Erstfassung | 1444 / 03.12.2021 |
 | 07.12.2021 | 07.12.2021 | Art. 2 Abs. 1 | geändert | 1446 / 10.12.2021 |
+| 21.12.2021 | 21.12.2021 | Art. 2 Abs. 1 | geändert | 1449 / 24.12.2021 |
+| 21.12.2021 | 21.12.2021 | Art. 2 Abs. 2, b) | geändert | 1449 / 24.12.2021 |
+| 21.12.2021 | 21.12.2021 | Art. 5 Abs. 3 | geändert | 1449 / 24.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -92,11 +95,14 @@ Lf. Nr. / Abl. 1444 / 03.12.2021
 |---|---|---|---|---|
 | Erlass | 30.11.2021 | 03.12.2021 | Erstfassung | 1444 / 03.12.2021 |
 | Art. 2 Abs. 1 | 07.12.2021 | 07.12.2021 | geändert | 1446 / 10.12.2021 |
+| Art. 2 Abs. 1 | 21.12.2021 | 21.12.2021 | geändert | 1449 / 24.12.2021 |
+| Art. 2 Abs. 2, b) | 21.12.2021 | 21.12.2021 | geändert | 1449 / 24.12.2021 |
+| Art. 5 Abs. 3 | 21.12.2021 | 21.12.2021 | geändert | 1449 / 24.12.2021 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: bGS 811.1
-[^4]: Art. 3 Covid-19-Verordnung besondere Lage (818.101.26)
-[^5]: Art. 3a Covid-19-Verordnung besondere Lage (818.101.26)
+[^4]: SR 818.101.26
+[^5]: SR 818.101.26
 [^6]: SR 818.101.26
 [^7]: SR 818.101.26
