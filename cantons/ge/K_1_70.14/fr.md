@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 70.14"
 title: "Règlement sur les substances dangereuses dans l'environnement bâti"
 lang: "fr"
-version: "2018-09-19"
-source: "https://www.lexfind.ch/tolv/201704/fr"
+version: "2021-12-22"
+source: "https://www.lexfind.ch/tolv/246913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
 format: "pdf"
 ---
 
 rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
 
-Texte en vigueur
-Dernières modifications au 19 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 22 décembre 2021
 
 Règlement sur les substances
 dangereuses dans
@@ -67,11 +68,11 @@ les éventuelles directives cantonales complémentaires.
 2 Il accomplit les tâches et prend les mesures prévues dans le présent règlement.
 3 Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des
 relations du travail, l’office des autorisations de construire, l’office cantonal de la protection de la population et
-des affaires militaires, le service du pharmacien cantonal, le service de géologie, sols et déchets et le secteur
-santé du personnel de l'Etat.(3)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
+des affaires militaires, le service du pharmacien cantonal, le service de géologie, sols et déchets et le secteur
+santé du personnel de l'Etat.(3)
 Art. 4
 Définitions
 1 Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et
@@ -95,8 +96,7 @@ Art. 6
 Plan de mesures
 1 Le département établit le plan des mesures nécessaires en matière de substances dangereuses et autres
 substances dans l'environnement bâti.
-2 Le Conseil d'Etat arrête le plan de mesures proposé, après soumission au conseil du développement durable
-institué par la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997.
+2 Le Conseil d'Etat arrête le plan de mesures proposé. (6)
 3 Le département est chargé du suivi du plan de mesures.
 4 Il prépare, à l'intention du Conseil d'Etat, un bilan tous les 4 ans et, au besoin, une révision du plan de mesures.
 Art. 7
@@ -134,11 +134,11 @@ a) amiante dans les matériaux;
 b) amiante dans l'air, prélèvement VDI;
 c) solvants dans l'air;
 d) brouillards d'huile;
-e) composés organiques volatils (COV) dans l'air;
-f) composés carbonylés dans l'air;
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
+e) composés organiques volatils (COV) dans l'air;
+f) composés carbonylés dans l'air;
 g) métaux dans l'air prélevés sur filtre (ICP/MS);
 h) métaux dans plastiques, bois, peintures (ICP/MS);
 i) biphényles polychlorés (PCB) dans joints de mastic;
@@ -201,27 +201,30 @@ Art. 16
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
+Source SILGENEVE PUBLIC, 3
+
+rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
+
 RSG
 
 Intitulé
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-silgeneve, 3
-
-rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
-K 1 70.14 R sur les substances dangereuses
-dans l’environnement bâti
+K 1 70.14 R sur les substances
+dangereuses dans
+l’environnement bâti
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 3. n.t. : 3/3
 4. n.t. : 2/2, 15
 5. n.t. : 15
+6. n.t. : 6/2
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 10.09.2008
 
@@ -232,11 +235,13 @@ Modifications :
 29.10.2014
 15.06.2016
 12.09.2018
+15.12.2021
 
 03.09.2012
 04.03.2013
 05.11.2014
 01.07.2016
 19.09.2018
+22.12.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
