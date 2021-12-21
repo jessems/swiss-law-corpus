@@ -3,20 +3,20 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-06"
-source: "https://www.lexfind.ch/tolv/211058/de"
+version: "2021-12-22"
+source: "https://www.lexfind.ch/tolv/211214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
 
-Covid-19 zusätzliche Massnahmen: Verordnung
+Übertragbare Krankheiten
 
 321.331
 
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 22. November 2021 (Stand 6. Dezember 2021)
+Vom 22. November 2021 (Stand 22. Dezember 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 23 der Verordnung über
@@ -78,7 +78,7 @@ Fassung vom 2. Dezember 2021, in Kraft seit 6. Dezember 2021 (KB 04.12.2021)
 
 1
 
-Covid-19 zusätzliche Massnahmen: Verordnung
+Übertragbare Krankheiten
 
 § 2a 7)
 
@@ -86,54 +86,25 @@ Covid-19 zusätzliche Massnahmen: Verordnung
 
 Veranstaltungen sowie Fach- und Publikumsmessen
 
-In Innenräumen an Veranstaltungen sowie an Fach- und Publikumsmessen müssen alle Personen eine
-Gesichtsmaske tragen.
-2
-Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
+… 8)
+… 9)
 3
 Für Veranstaltungen ab dem 6. Dezember 2021 sowie für Fach- und Publikumsmessen mit 300 bis
 1'000 Teilnehmenden gilt eine Meldepflicht an das zuständige Departement.
 1
+2
 
-§ 2b 8)
+§ 2b 10)
 
 Restaurationsbetriebe
 
-In Innenräumen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen, müssen alle Personen eine Gesichtsmaske tragen.
-2
-Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
-1
-
-§ 2c 9)
+§ 2c 11)
 
 Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
-In Innenräumen von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit
-und Sport müssen alle Personen eine Gesichtsmaske tragen.
-1
-
-§ 2d 10)
+§ 2d 12)
 
 Ausnahmen von der Maskenpflicht gemäss §§ 2a bis 2c
-
-Von der Maskenpflicht an Veranstaltungen und Fach- und Publikumsmessen sowie in Einrichtungen
-und Betrieben gemäss §§ 2a bis 2c ausgenommen sind:
-a)
-Kinder bis zum Alter von 12 Jahren;
-b)
-Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
-c)
-Personen an privaten Veranstaltungen gemäss Art. 14a Abs. 3 Covid-19-Verordnung besondere Lage;
-d)
-Personen während der Ausübung sportlicher oder kultureller Aktivitäten;
-e)
-Personen während der Konsumation von Speisen und Getränken, wenn sie an einem
-Tisch sitzen;
-f)
-Mitarbeiterinnen und Mitarbeiter ohne Kontakt zu Gästen oder Besuchern;
-g)
-Rednerinnen und Redner und auftretende Personen.
-1
 
 § 3
 
@@ -154,23 +125,7 @@ b)
 Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 1
 
-7)
-8)
-9)
-10)
-
-Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
-Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
-Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
-Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
-
-2
-
-Covid-19 zusätzliche Massnahmen: Verordnung
-
 § 4
-
-321.331
 
 Regelung für Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der
 Behindertenhilfe sowie der Spitex
@@ -188,6 +143,26 @@ Strafbestimmung
 Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Art. 83 Abs. 1 Bst. j des
 Epidemiengesetzes mit Busse bestraft.
 1
+
+7)
+8)
+9)
+10)
+11)
+12)
+
+Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
+Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
+Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
+Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
+Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
+Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
+
+2
+
+Übertragbare Krankheiten
+
+321.331
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 24. November 2021 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
