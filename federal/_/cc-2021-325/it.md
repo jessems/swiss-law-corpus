@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211218/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211218-it-xml-1.xml"
+version: "2021-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 18 dicembre 2021) (Stato 18 dicembre 2021)
+del 4 giugno 2021 (Stato 22 dicembre 2021) (Stato 22 dicembre 2021)
 
 Il Consiglio federale svizzero,
 
@@ -676,6 +676,7 @@ Allegato 5
   - – Albania
   - – Andorra
   - – Armenia
+  - – Capo Verde
   - – El Salvador
   - – Georgia
   - – Isole Färöer
@@ -693,10 +694,14 @@ Allegato 5
   - – Ucraina
 - 2.2
   Sono riconosciuti i certificati di vaccinazione e di test che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi in uno dei seguenti Paesi:
+  - – Emirati Arabi Uniti
   - – Nuova Zelanda
   - – Singapore
   - – Togo
-- 2.3 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
+- 2.3
+  Sono riconosciuti i certificati di vaccinazione che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi in uno dei seguenti Paesi:
+  - – Libano
+- 2.4 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
 
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).

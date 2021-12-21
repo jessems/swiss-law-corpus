@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211218-de-xml-1.xml"
+version: "2021-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 18. Dezember 2021)
+vom 4. Juni 2021 (Stand am 22. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -676,6 +676,7 @@ Anhang 5
   - – Albanien
   - – Andorra
   - – Armenien
+  - – Cabo Verde
   - – El Salvador
   - – Färöer-Inseln
   - – Georgien
@@ -696,7 +697,11 @@ Anhang 5
   - – Neuseeland
   - – Singapur
   - – Togo
-- 2.3 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
+  - – Vereinigte Arabische Emirate
+- 2.3
+  Anerkannt sind die Impfzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von einem der folgenden Länder ausgestellt wurden:
+  - – Libanon
+- 2.4 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
 
 [^1]: SR 818.102
 [^2]: Eingefügt durch Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 592).
