@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5376/show_as_json"
+version: "2021-12-22"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 22. November 2021 (Stand 6. Dezember 2021)
+Vom 22. November 2021 (Stand 22. Dezember 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -46,33 +46,17 @@ beschliesst:
 
 ###### § 2a \* Veranstaltungen sowie Fach- und Publikumsmessen
 
-<sup>1</sup> In Innenräumen an Veranstaltungen sowie an Fach- und Publikumsmessen müssen alle Personen eine Gesichtsmaske tragen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für Veranstaltungen ab dem 6. Dezember 2021 sowie für Fach- und Publikumsmessen mit 300 bis 1'000 Teilnehmenden gilt eine Meldepflicht an das zuständige Departement.
 
-###### § 2b \* Restaurationsbetriebe
+###### § 2b \* …
 
-<sup>1</sup> In Innenräumen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen, müssen alle Personen eine Gesichtsmaske tragen.
+###### § 2c \* …
 
-<sup>2</sup> Die Konsumation von Speisen und Getränken muss sitzend an Tischen erfolgen.
-
-###### § 2c \* Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
-
-<sup>1</sup> In Innenräumen von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und Sport müssen alle Personen eine Gesichtsmaske tragen.
-
-###### § 2d \* Ausnahmen von der Maskenpflicht gemäss §§ 2a bis 2c
-
-<sup>1</sup> Von der Maskenpflicht an Veranstaltungen und Fach- und Publikumsmessen sowie in Einrichtungen und Betrieben gemäss §§ 2a bis 2c ausgenommen sind:
-
-- a) Kinder bis zum Alter von 12 Jahren;
-- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
-- c) Personen an privaten Veranstaltungen gemäss Art. 14a Abs. 3 Covid-19-Verordnung besondere Lage;
-- d) Personen während der Ausübung sportlicher oder kultureller Aktivitäten;
-- e) Personen während der Konsumation von Speisen und Getränken, wenn sie an einem Tisch sitzen;
-- f) Mitarbeiterinnen und Mitarbeiter ohne Kontakt zu Gästen oder Besuchern;
-- g) Rednerinnen und Redner und auftretende Personen.
+###### § 2d \* …
 
 ###### § 3 Zertifikats- und Maskenpflicht in Spitälern, Alters- und Pflegeheimen sowie Institutionen der Behindertenhilfe
 
@@ -114,6 +98,11 @@ KB 24.11.2021
 | 30.11.2021 | 01.12.2021 | § 2d | eingefügt | KB 01.12.2021 |
 | 02.12.2021 | 06.12.2021 | § 2 Abs. 2, lit. b) | aufgehoben | KB 04.12.2021 |
 | 02.12.2021 | 06.12.2021 | § 2 Abs. 3 | geändert | KB 04.12.2021 |
+| 21.12.2021 | 22.12.2021 | § 2a Abs. 1 | aufgehoben | KB 22.12.2021 |
+| 21.12.2021 | 22.12.2021 | § 2a Abs. 2 | aufgehoben | KB 22.12.2021 |
+| 21.12.2021 | 22.12.2021 | § 2b | aufgehoben | KB 22.12.2021 |
+| 21.12.2021 | 22.12.2021 | § 2c | aufgehoben | KB 22.12.2021 |
+| 21.12.2021 | 22.12.2021 | § 2d | aufgehoben | KB 22.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -123,9 +112,14 @@ KB 24.11.2021
 | § 2 Abs. 2, lit. b) | 02.12.2021 | 06.12.2021 | aufgehoben | KB 04.12.2021 |
 | § 2 Abs. 3 | 02.12.2021 | 06.12.2021 | geändert | KB 04.12.2021 |
 | § 2a | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
+| § 2a Abs. 1 | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
+| § 2a Abs. 2 | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
 | § 2b | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
+| § 2b | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
 | § 2c | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
+| § 2c | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
 | § 2d | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
+| § 2d | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
