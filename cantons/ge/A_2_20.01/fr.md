@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2021-06-30"
-source: "https://www.lexfind.ch/tolv/207410/fr"
+version: "2021-12-22"
+source: "https://www.lexfind.ch/tolv/218168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
-Texte en vigueur
-Dernières modifications au 30 juin 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 22 décembre 2021
 
 Règlement sur les commissions
 officielles
@@ -66,12 +67,14 @@ l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
 n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (59)
 o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (60)
-Art. 4(49) Département de la sécurité, de la population et de la santé(58)
-Dépendent du département de la sécurité, de la population et de la santé :(58)
-a) le conseil consultatif de sécurité;
-silgeneve, 1
+Art. 4(49)
+
+Département de la sécurité, de la population et de la santé(58)
+Source SILGENEVE PUBLIC, 1
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+Dépendent du département de la sécurité, de la population et de la santé :(58)
+a) le conseil consultatif de sécurité;
 b) la commission consultative de sécurité municipale;
 c) la commission d'évaluation de la dangerosité;
 d) la commission de la protection de la population;
@@ -93,20 +96,20 @@ r) la commission de taxation des agents d'affaires;
 s) la commission de taxation des agents intermédiaires;
 t) la commission de surveillance des agents en fonds de commerce;
 u) la commission consultative en matière de planification hospitalière; (58)
-v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée; (58)
+v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;(58)
 w) la commission de coordination du réseau de soins;(58)
 x) la commission consultative en matière d'addictions;(58)
 y) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(58)
-z) la commission consultative chargée d’évaluer les formations des psychologues;(58)
-aa) la commission de surveillance des professions de la santé et des droits des patients; (58)
+z) la commission consultative chargée d’évaluer les formations des psychologues; (58)
+aa) la commission de surveillance des professions de la santé et des droits des patients;(58)
 bb) la commission chargée de statuer sur les demandes de levée du secret professionnel; (58)
 cc) la commission de surveillance en matière d’assistance au suicide;(58)
 dd) la commission cantonale d’éthique de la recherche;(58)
 ee) la commission de contrôle du fonds des épizooties;(58)
-ff) la commission consultative en matière de gestion des chiens;(58)
+ff) la commission consultative en matière de gestion des chiens; (58)
 gg) la commission cantonale pour la protection des animaux;(58)
-hh) la commission cantonale pour les expériences sur les animaux;(58)
+hh) la commission cantonale pour les expériences sur les animaux; (58)
 ii) la commission cantonale d’évaluation des équipements médico-techniques lourds.(58)
 Art. 5(44) Département du territoire
 Dépendent du département du territoire :
@@ -130,12 +133,12 @@ m) la commission des monuments, de la nature et des sites;
 n) la commission cantonale de nomenclature;
 o) la commission de gestion globale des déchets;
 p) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
-q) la commission cantonale de protection contre le bruit;
-r) la commission de suivi des projets d'assainissement du bruit des routes;
-s) la commission consultative pour la gestion du Rhône et de l’Arve;
-silgeneve, 2
+q) la commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog; (61)
+Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+r) la commission de suivi des projets d'assainissement du bruit des routes;
+s) la commission consultative pour la gestion du Rhône et de l’Arve;
 t) la commission des ports;
 u) la commission de la pêche;
 v) la commission foncière agricole;
@@ -196,8 +199,7 @@ informations requises par la loi. Un curriculum vitae doit permettre à l’auto
 candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
 3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
 défaut, la candidature est radiée.
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
@@ -261,7 +263,7 @@ fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des
 pièces nécessaires.
 Art. 18A(52) Recours à la vidéoconférence
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
@@ -323,10 +325,10 @@ b) pour les membres, à raison de 65 francs par heure.
 par heure :
 a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
 b) chambre des architectes et des ingénieurs;(36)
-c) commission de surveillance des professions de la santé et des droits des patients. (36)
+c) commission de surveillance des professions de la santé et des droits des patients.(36)
 4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
@@ -344,7 +346,7 @@ sur la base d'un mandat.(21)
 9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité
 sont rémunérés à raison de 200 francs par heure.(25)
 10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de
-65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent. (37)
+65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent.(37)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
 12 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
@@ -358,7 +360,7 @@ base d’un décompte détaillé dûment établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect
 du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (48).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12(48).
 Art. 26
 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont
@@ -390,7 +392,7 @@ de l’institution ou dépasse 100 000 francs.
 Chapitre V
 
 Information du public
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 Art. 31
@@ -502,7 +504,7 @@ vigueur
 
 29.08.2012
 01.01.2013
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 15. n. : 8/u; a. : 7/j
@@ -668,8 +670,13 @@ a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 
 16.06.2021
 30.06.2021
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+61. n.t. : 5/q
 
-silgeneve, 9
+15.12.2021
+
+22.12.2021
+
+Source SILGENEVE PUBLIC, 9
