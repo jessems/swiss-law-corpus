@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2021-03-20"
-source: "https://www.lexfind.ch/tolv/201700/fr"
+version: "2021-12-22"
+source: "https://www.lexfind.ch/tolv/220708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
 
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
 
-Texte en vigueur
-Dernières modifications au 20 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 22 décembre 2021
 
 Règlement sur la protection
 contre le bruit et les vibrations
@@ -67,10 +68,11 @@ sensible au bruit sont définis à l'article 2 OPB.
 Art. 4(12) Service de l’air, du bruit et des rayonnements non ionisants(13)
 1 Le service de l’air, du bruit et des rayonnements non ionisants (13) (ci-après : service spécialisé) est le service
 spécialisé en matière de protection contre le bruit, les vibrations et les rayonnements non ionisants.
-2 Dans ce cadre, le service spécialisé a notamment pour tâches :
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
+2 Dans ce cadre, le service spécialisé a notamment pour tâches :
+
 a) d'élaborer le plan de mesures de protection contre le bruit en vue de son adoption par le Conseil d'Etat
 (art. 12 de la loi cantonale);
 b) d'élaborer les cadastres du bruit qui ne relèvent pas de la compétence des autorités fédérales;
@@ -87,7 +89,7 @@ compétence.(15)
 vibrations lorsque cette compétence n'est pas dévolue à une autre autorité.
 4 En application du principe de prévention et de l'article 15 de la loi fédérale, après avoir consulté le département
 chargé de la santé, le service spécialisé peut fixer des valeurs admissibles indicatives pour les nuisances
-sonores pour lesquelles le Conseil fédéral n'a pas édicté de valeurs limites d'immission. (15)
+sonores pour lesquelles le Conseil fédéral n'a pas édicté de valeurs limites d'immission.(15)
 5 Le service spécialisé peut être consulté par les communes au sujet de l'octroi d'autorisations pour des
 procédés de réclame au sens de l'article 21 du règlement d'application de la loi sur les procédés de réclame,
 du 11 octobre 2000.(15)
@@ -96,11 +98,11 @@ Chapitre II
 
 Coordination en matière de protection contre les nuisances sonores
 
-Art. 5
-Commission cantonale de protection contre le bruit
-La commission cantonale de protection contre le bruit est rattachée au département chargé de
-l’environnement(6). Sa composition, ses compétences et son mode de fonctionnement sont fixés par le règlement
-instituant une commission cantonale de protection contre le bruit, du 20 août 2002.
+Art. 5(26) Commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog
+La commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog est rattachée au
+département chargé de l’environnement. Sa composition, ses compétences et son mode de fonctionnement
+sont fixés par le règlement instituant une commission de protection contre les pollutions atmosphériques,
+sonores et l'électrosmog, du 15 décembre 2021.
 Art. 6
 Commission de suivi des projets d'assainissement du bruit des routes
 1 Le Conseil d'Etat institue une commission interdépartementale pour le suivi des projets d'assainissement du
@@ -132,11 +134,11 @@ aux travaux de la commission. Pour le surplus, la commission s’organise librem
 5 Les membres de la commission émettent des préavis sectoriels portant sur la conformité du projet au plan
 d'assainissement du bruit routier. Ces préavis sont retranscrits dans un préavis de synthèse, conformément à
 l'alinéa 2, lettre e. Les membres de la commission s'assurent de la cohérence de leurs préavis sectoriels avec
-les préavis émis notamment dans le cadre des procédures d'autorisation de construire ou d'approbation des
-plans auxquelles les projets doivent ultérieurement être soumis. (12)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
+les préavis émis notamment dans le cadre des procédures d'autorisation de construire ou d'approbation des
+plans auxquelles les projets doivent ultérieurement être soumis.(12)
 Art. 7
 Commission de suivi et de coordination relative aux établissements publics
 1 Le Conseil d'Etat institue une commission interdépartementale chargée du suivi de la protection contre le bruit
@@ -166,7 +168,7 @@ Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux
 mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en œuvre. (3)
 2 Le service spécialisé est chargé de la publication et de la mise à jour des cadastres des immissions sonores
-qui relèvent de sa compétence, notamment par le biais du système d'information du territoire genevois. (12)
+qui relèvent de sa compétence, notamment par le biais du système d'information du territoire genevois.(12)
 
 Chapitre III
 
@@ -201,16 +203,15 @@ a) le bruit extérieur, dans la mesure où les valeurs limites d'immissions sont
 b) l'affectation des locaux;
 c) les éléments extérieurs des bâtiments et les éléments de séparation des locaux à usage sensible au bruit;
 d) les mesures prévues pour respecter les valeurs limites d'immissions conformément à l'article 31 OPB.
-2 Sur demande de l'autorité compétente le requérant établit un pronostic des émissions et des immissions du
-bruit des installations et des équipements.
-Art. 12
-
-Protection contre le bruit produit par des installations de tir civiles et militaires
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
-1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il
+2 Sur demande de l'autorité compétente le requérant établit un pronostic des émissions et des immissions du
 
+bruit des installations et des équipements.
+Art. 12
+Protection contre le bruit produit par des installations de tir civiles et militaires
+1 L'office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il
 s'agit de nuisances sonores et de vibrations produites par des installations de tir civiles. (18)
 2 Le département chargé des affaires militaires est compétent pour l'exécution de l'OPB lorsqu'il s'agit de
 nuisances sonores et de vibrations produites par des installations de tir militaires. (12)
@@ -261,16 +262,19 @@ boissons, l'hébergement et le divertissement, du 28 octobre 2015, sont applicab
 2 Dans le cadre de sa mission de suivi et de contrôle des installations fixes, le service spécialisé rend notamment
 les décisions ordonnant un assainissement. L'élaboration et la réalisation des projets d'assainissement
 incombent au détenteur de l'installation.
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
 3 Les contrôles d'exposition du public aux nuisances sonores, au sens de l'ordonnance son et laser, dans les
+
 établissements publics définis à l'article 3, alinéa 2, sont effectués par la police routière, qui fait procéder aux
-expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.(21)
+expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé. (21)
 
 Chapitre V
 
 Appareils et machines mobiles
-silgeneve, 4
 
-rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
 Art. 16
 Protection contre le bruit des machines mobiles
 1 L’office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il
@@ -312,8 +316,8 @@ a) l'expertise aux frais du requérant;
 b) l'assainissement ou la mise en conformité d'une installation fixe;
 c) la remise d'informations ou de données;
 d) la surveillance d'une installation fixe.(15)
-3 Au besoin, les autorités invoquent la menace de la peine prévue par l'article 292 du code pénal suisse pour
-insoumission à un acte de l'autorité.(12)
+3 Au besoin, les autorités invoquent la menace de la peine prévue par l'article 292 du code pénal suisse, du 21
+décembre 1937, pour insoumission à un acte de l'autorité.(12)
 Art. 19
 Sanctions
 1 Les autorités compétentes dénoncent les infractions qu'elles constatent et infligent les amendes qui relèvent
@@ -332,6 +336,9 @@ administrative, du 12 septembre 1985, sont applicables aux recours contre les d�
 du département de l’aménagement, du logement et de l’énergie (17) et par la direction générale du génie civil du
 département de l'environnement, des transports et de l’agriculture (17). Le recours préalable auprès du Tribunal
 administratif de première instance demeure réservé, lorsque celui-ci est prévu par une loi cantonale.
+Source SILGENEVE PUBLIC, 5
+
+rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
 
 Chapitre VIII
 
@@ -340,9 +347,6 @@ Dispositions finales et transitoires
 Art. 22
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-silgeneve, 5
-
-rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
 
 RSG
 
@@ -398,12 +402,6 @@ rayonnements non ionisants » : 4 (note),
 4/1
 14. n.t. : rectification selon 7C/1, B 2 05
 (7/3e, 16/3)
-15. n. : 7/3g;
-n.t. : 4/2h, 7/2a, 15, 15A, 18/2;
-a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
-16. n.t. : 16/3
-17. n.t. : rectification selon 7C/1, B 2 05
-(6/3b, 6/3e, 14/1, 17/1, 21/2)
 
 Date
 d'adoption
@@ -461,18 +459,15 @@ vigueur
 
 04.03.2013
 
-04.12.2013
-
-01.06.2014
-
-16.04.2014
-15.05.2014
-
-23.04.2014
-15.05.2014
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE K 1 70.10: Règlement sur la protection contre le bruit et les vibrations (RPBV)
+15. n. : 7/3g;
+n.t. : 4/2h, 7/2a, 15, 15A, 18/2;
+a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
+16. n.t. : 16/3
+17. n.t. : rectification selon 7C/1, B 2 05
+(6/3b, 6/3e, 14/1, 17/1, 21/2)
 18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
 n.t. : 7/3b, 10/1, 12/1, 13, 16/1
 19. n.t. : 7/3
@@ -485,6 +480,17 @@ n.t. : 7/3b, 10/1, 12/1, 13, 16/1
 7/3g, 7/3h, 7/3i, 14A;
 n.t. : 7/3 phr. 1, 7/3d, 7/3f
 25. n.t. : 16/3
+26. n.t. : 5
+
+04.12.2013
+
+01.06.2014
+
+16.04.2014
+15.05.2014
+
+23.04.2014
+15.05.2014
 
 29.10.2014
 
@@ -507,7 +513,9 @@ n.t. : 7/3 phr. 1, 7/3d, 7/3f
 30.05.2018
 
 17.03.2021
+15.12.2021
 
 20.03.2021
+22.12.2021
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
