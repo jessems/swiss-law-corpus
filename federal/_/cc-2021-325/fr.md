@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211218/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211218-fr-xml-1.xml"
+version: "2021-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 18 décembre 2021)
+du 4 juin 2021 (Etat le 22 décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -677,6 +677,7 @@ Annexe 5
   - – Albanie
   - – Andorre
   - – Arménie
+  - – Cabo Verde
   - – El Salvador
   - – Géorgie
   - – Îles Féroé
@@ -694,10 +695,14 @@ Annexe 5
   - – Ukraine
 - 2.2
   Sont reconnus les certificats de vaccination ou de test qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par l’un des pays suivants:
+  - – Émirats arabes unis
   - – Nouvelle-Zélande
   - – Singapour
   - – Togo
-- 2.3 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
+- 2.3
+  Sont reconnus les certificats de vaccination qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par l’un des pays suivants:
+  - – Liban
+- 2.4 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
 
 [^1]: RS 818.102
 [^2]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 11 oct. 2021 (RO 2021 592).

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211218/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211218-en-xml-1.xml"
+version: "2021-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove <br>COVID-19 Vaccination, COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 18 December 2021)
+of 4 June 2021 (Status as of 22 December 2021)
 
 The Swiss Federal Council,
 
@@ -665,7 +665,7 @@ Annex 5
 
 ## 1 Recognised certificates issued by an EU member state or an EFTA state
 
-- 1.1. Vaccination, recovery and test certificates issued by an EU member state or EFTA state in accordance with Regulation (EU) 2021/953[^62] and the EU legislative acts adopted on the basis thereof are recognised.
+- 1.1 Vaccination, recovery and test certificates issued by an EU member state or EFTA state in accordance with Regulation (EU) 2021/953[^62] and the EU legislative acts adopted on the basis thereof are recognised.
 - 1.2
   Vaccination certificates are recognised only if they have been issued for vaccinations with a vaccine that:
   - a. has authorisation for the EU from the European Medicines Agency;
@@ -679,6 +679,7 @@ Annex 5
 - – Albania
 - – Andorra
 - – Armenia
+- – Cape Verde
 - – El Salvador
 - – Faroe Islands
 - – Georgia
@@ -700,7 +701,11 @@ Annex 5
   - – New Zealand
   - – Singapore
   - – Togo
-- 2.3 Vaccination certificates are only recognised if they have been issued for vaccinations with a vaccine that meets the requirements of number 1.2.
+  - – United Arab Emirates
+- 2.3
+  Vaccination certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following countries are recognised:
+  - – Lebanon
+- 2.4 Vaccination certificates are only recognised if they have been issued for vaccinations with a vaccine that meets the requirements of number 1.2.
 
 [^1]: SR 818.102
 [^2]: Inserted by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 592).
