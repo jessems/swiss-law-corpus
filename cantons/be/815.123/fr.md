@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-12-16"
-source: "https://www.lexfind.ch/tolv/211137/fr"
+version: "2021-12-23"
+source: "https://www.lexfind.ch/tolv/212863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 16.12.2021)
+du 04.11.2020 (état au 23.12.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
@@ -201,9 +201,8 @@ pour enfants et pour adolescents.
 Art. 9–12 * …
 Art. 12a * Obligation de porter un masque
 1
-En complément de l'article 6 de l'ordonnance COVID-19 situation particulière,
-toute personne est tenue de porter un masque dans tous les espaces clos des
-écoles.
+En complément de l'article 2, alinéa 2 et de l'article 6 de l'ordonnance COVID19 situation particulière, toute personne est tenue de porter un masque dans
+tous les espaces clos des écoles. *
 2
 
 Cette obligation s’applique aux écoles visées par la législation sur l’école obligatoire, la législation sur les écoles moyennes, la législation sur la formation
@@ -224,16 +223,21 @@ que d’autres mesures de protection appropriées soient prises;
 b * toutes les personnes se trouvant dans une situation dans laquelle le port
 d'un masque facial entrave considérablement l’enseignement, pour autant
 que d’autres mesures de protection appropriées soient prises;
-c * les élèves de l’école enfantine et de la 1 re à la 4e années du degré primaire (3H à 6H).
+c * les élèves de l’école enfantine.
+4
+L'article 5, alinéa 1, lettre b de l'ordonnance COVID-19 situation particulière
+s'applique à l'attestation médicale au sens de l'alinéa 3, lettre a. *
 Art. 12b * Obligation de présenter un certificat
 1
 En vertu de la législation sur l'université, de la législation sur la Haute Ecole
-spécialisée bernoise et de la législation sur la Haute Ecole pédagogique germanophone, les hautes écoles sont compétentes pour limiter l'accès aux activités d'enseignement et de recherche conformément à l'article 19a de l'ordonnance COVID-19 situation particulière.
+spécialisée bernoise, de la législation sur la Haute Ecole pédagogique germanophone et de la législation sur la formation professionnelle, la formation continue et l'orientation professionnelle, les hautes écoles et les institutions qui proposent des programmes de formation professionnelle supérieure ou de formation continue sont compétentes pour limiter l'accès aux activités d'enseignement et de recherche conformément à l'article 19a de l'ordonnance COVID-19
+situation particulière. *
 2
 
 L'Université de Berne, la Haute Ecole spécialisée bernoise et la Haute Ecole
-pédagogique de Berne sont habilitées à enregistrer les nom, prénom et date de
-naissance ainsi que la date d'expiration du certificat afin d'éviter des vérifications répétées. Ces données doivent être supprimées immédiatement à l'expiration du certificat.
+pédagogique de Berne ainsi que les institutions qui proposent des programmes
+de formation professionnelle supérieure ou de formation continue sont habilitées à enregistrer les nom, prénom et date de naissance ainsi que la date d'expiration du certificat afin d'éviter des vérifications répétées. Ces données
+doivent être supprimées immédiatement à l'expiration du certificat. *
 
 2.4 … *
 Art. 13–15 *
@@ -250,14 +254,14 @@ Art. 16a *
 
 …
 
+815.123
+
+6
+
 2.7 Exécution judiciaire *
 Art. 16b *
 
 …
-
-815.123
-
-6
 
 Art. 16b1 * Obligation de porter un masque
 1
@@ -310,11 +314,6 @@ L'octroi de sorties et de congés peut être limité pour des raisons d'organisa
 
 Font exception les sorties et congés motivés par des affaires ne pouvant être
 reportées au sens de l'article 75, alinéa 1, lettres b et e OEJ.
-3
-
-Les sorties et congés qui n'ont pas été effectués ne sont pas pris en compte
-dans le cadre de l'exécution progressive.
-
 1)
 
 RSB 341.11
@@ -323,6 +322,10 @@ RSB 341.11
 
 815.123
 
+3
+
+Les sorties et congés qui n'ont pas été effectués ne sont pas pris en compte
+dans le cadre de l'exécution progressive.
 Art. 16e1 * Procédure à suivre après une sortie ou un congé
 1
 Après leur retour au sein de l'établissement d'exécution, les personnes détenues sont soumises à un test de dépistage du coronavirus. *
@@ -491,9 +494,8 @@ Art. 20a–20c *
 Art. 20c1 * Autorisation pour les grandes manifestations, les foires spécialisées et tout public
 1
 Le préfet ou la préfète est compétente pour octroyer l'autorisation prévue à
-l’article 16, alinéas 1 à 4 et à l'article 18, alinéa 1, lettre a de l'ordonnance COVID-19 situation particulière et pour la révoquer ou pour édicter des restrictions
-supplémentaires selon l'article 16, alinéa 5 de l’ordonnance COVID-19 situation
-particulière. *
+l’article 16, alinéas 1 à 4bis et à l'article 18, lettre c de l'ordonnance COVID-19
+situation particulière et pour la révoquer ou pour édicter des restrictions supplémentaires selon l'article 16, alinéa 5 de l’ordonnance COVID-19 situation particulière. *
 2
 
 Il ou elle doit se tenir à l'évaluation, faite par la Direction de la santé, des affaires sociales et de l’intégration, de la situation épidémiologique, des capacités nécessaires à l'identification et à l’information des personnes présumées infectées, ainsi que des capacités nécessaires à la couverture de soins (art. 16,
@@ -617,7 +619,7 @@ b
 
 ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
 lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
-obligatoire)1).
+obligatoire)2).
 
 Art. 27
 Abrogation d'un arrêté du Conseil-exécutif
@@ -658,7 +660,7 @@ Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
 
 T1 Disposition transitoire de la modification du 28.04.2021 *
 Art. T1-1 * Base de données centrale
@@ -671,8 +673,8 @@ Art. T2-1 * Obligation de porter un masque
 1
 La modification de l'article 12a est applicable à partir du 20 septembre 2021.
 
-1)
 2)
+3)
 
 RSB 815.124
 RSB 103.1
@@ -1652,6 +1654,12 @@ Décision
 08.12.2021
 15.12.2021
 15.12.2021
+22.12.2021
+22.12.2021
+22.12.2021
+22.12.2021
+22.12.2021
+22.12.2021
 
 815.123
 Entrée en vigueur
@@ -1692,6 +1700,12 @@ Entrée en vigueur
 09.12.2021
 16.12.2021
 16.12.2021
+23.12.2021
+23.12.2021
+23.12.2021
+23.12.2021
+23.12.2021
+23.12.2021
 
 Elément
 
@@ -1736,6 +1750,12 @@ Art. 28 al. 2c
 Art. 28 al. 2f
 Art. 16k
 Art. 28 al. 2c
+Art. 12a al. 1
+Art. 12a al. 3, c
+Art. 12a al. 4
+Art. 12b al. 1
+Art. 12b al. 2
+Art. 20c1 al. 1
 
 introduit
 modifié
@@ -1773,6 +1793,12 @@ modifié
 modifié
 abrogé
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 modifié
 
 21-071
@@ -1812,6 +1838,12 @@ modifié
 21-128
 21-130
 21-130
+22-002
+22-002
+22-002
+22-002
+22-002
+22-002
 
 815.123
 
@@ -2071,10 +2103,15 @@ Art. 11 al. 1
 Art. 12
 Art. 12 al. 1
 Art. 12a
+Art. 12a al. 1
 Art. 12a al. 2
 Art. 12a al. 3, b
 Art. 12a al. 3, c
+Art. 12a al. 3, c
+Art. 12a al. 4
 Art. 12b
+Art. 12b al. 1
+Art. 12b al. 2
 Titre 2.4
 Art. 13
 Art. 14
@@ -2084,11 +2121,6 @@ Art. 16
 Art. 16 al. 1
 Art. 16 al. 1, a
 Art. 16 al. 1, b
-Art. 16 al. 1, c
-Art. 16 al. 1, d
-Art. 16 al. 1, e
-Art. 16 al. 1, f
-Art. 16 al. 1, g
 
 18.12.2020
 20.01.2021
@@ -2116,21 +2148,21 @@ Art. 16 al. 1, g
 16.04.2021
 03.02.2021
 15.09.2021
+22.12.2021
 26.11.2021
 26.11.2021
 26.11.2021
+22.12.2021
+22.12.2021
 15.09.2021
+22.12.2021
+22.12.2021
 11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
 20.01.2021
 20.01.2021
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -2162,21 +2194,21 @@ Entrée en vigueur
 19.04.2021
 10.02.2021
 13.09.2021
+23.12.2021
 29.11.2021
 29.11.2021
 29.11.2021
+23.12.2021
+23.12.2021
 13.09.2021
+23.12.2021
+23.12.2021
 12.12.2020
 12.12.2020
 12.12.2020
 12.12.2020
 21.01.2021
 21.01.2021
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
 12.12.2020
 12.12.2020
 12.12.2020
@@ -2213,8 +2245,13 @@ modifié
 introduit
 modifié
 modifié
+modifié
+introduit
+modifié
 introduit
 introduit
+modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -2222,11 +2259,6 @@ abrogé
 abrogé
 abrogé
 modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
 abrogé
 abrogé
 
@@ -2256,21 +2288,21 @@ abrogé
 21-034
 21-010
 21-071
+22-002
 21-115
 21-115
 21-115
+22-002
+22-002
 21-071
+22-002
+22-002
 20-136
 20-136
 20-136
 20-136
 21-004
 21-004
-20-136
-20-136
-20-136
-20-136
-20-136
 20-136
 20-136
 20-136
@@ -2283,6 +2315,11 @@ Elément
 
 Décision
 
+Art. 16 al. 1, c
+Art. 16 al. 1, d
+Art. 16 al. 1, e
+Art. 16 al. 1, f
+Art. 16 al. 1, g
 Art. 16 al. 1, h
 Art. 16 al. 1, i
 Art. 16 al. 1, k
@@ -2322,17 +2359,17 @@ Art. 16e1
 Art. 16e1 al. 1
 Art. 16e1 al. 1
 Art. 16e1 al. 2
-Art. 16e1 al. 3
-Art. 16f
-Art. 16f al. 1
-Art. 16g
-Art. 16g
 
 11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
 25.11.2020
 25.11.2020
 24.06.2021
@@ -2366,11 +2403,6 @@ Art. 16g
 28.04.2021
 24.06.2021
 08.12.2021
-24.06.2021
-24.06.2021
-20.01.2021
-28.04.2021
-20.01.2021
 24.06.2021
 
 Entrée en vigueur
@@ -2379,6 +2411,11 @@ Entrée en vigueur
 12.12.2020
 12.12.2020
 12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
 25.11.2020
 25.11.2020
 26.06.2021
@@ -2412,17 +2449,17 @@ Entrée en vigueur
 01.05.2021
 26.06.2021
 09.12.2021
-26.06.2021
-26.06.2021
-21.01.2021
-01.05.2021
-21.01.2021
 26.06.2021
 
 Modification
 
 Référence ROB
 
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 abrogé
 abrogé
 modifié
@@ -2462,17 +2499,17 @@ introduit
 modifié
 modifié
 modifié
-abrogé
-introduit
-modifié
-introduit
-abrogé
 
 20-136
 20-136
 20-136
 20-136
 20-136
+20-136
+20-136
+20-136
+20-136
+20-136
 20-123
 20-123
 21-054
@@ -2506,11 +2543,6 @@ abrogé
 21-035
 21-054
 21-128
-21-054
-21-054
-21-004
-21-035
-21-004
 21-054
 
 23
@@ -2521,6 +2553,11 @@ Elément
 
 Décision
 
+Art. 16e1 al. 3
+Art. 16f
+Art. 16f al. 1
+Art. 16g
+Art. 16g
 Art. 16h
 Art. 16h al. 1, a
 Titre 2.8
@@ -2555,17 +2592,17 @@ Art. 20c
 Art. 20c
 Art. 20c1
 Art. 20c1 al. 1
+Art. 20c1 al. 1
 Art. 20c1 al. 2
 Art. 20c2
 Art. 20d
 Art. 20d
-Art. 20d al. 2
-Art. 20d al. 2
-Art. 20d1
-Art. 20d1 al. 1
-Art. 22 al. 1
-Art. 23 al. 1
 
+24.06.2021
+20.01.2021
+28.04.2021
+20.01.2021
+24.06.2021
 20.01.2021
 24.06.2021
 26.11.2021
@@ -2600,18 +2637,18 @@ Art. 23 al. 1
 24.06.2021
 27.05.2021
 24.06.2021
+22.12.2021
 24.06.2021
 27.05.2021
 03.02.2021
 16.04.2021
-16.04.2021
-27.10.2021
-24.06.2021
-08.12.2021
-10.12.2020
-24.06.2021
 
 Entrée en vigueur
+26.06.2021
+21.01.2021
+01.05.2021
+21.01.2021
+26.06.2021
 21.01.2021
 26.06.2021
 29.11.2021
@@ -2646,36 +2683,24 @@ Entrée en vigueur
 26.06.2021
 28.05.2021
 26.06.2021
+23.12.2021
 26.06.2021
 28.05.2021
 10.02.2021
 19.04.2021
-19.04.2021
-28.10.2021
-26.06.2021
-09.12.2021
-11.12.2020
-26.06.2021
 
 Modification
 
 Référence ROB
 
-introduit
-abrogé
-introduit
-introduit
 abrogé
 introduit
 modifié
-modifié
-modifié
 introduit
-modifié
 abrogé
 introduit
-modifié
-modifié
+abrogé
+introduit
 introduit
 abrogé
 introduit
@@ -2683,6 +2708,18 @@ modifié
 modifié
 modifié
 introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
 abrogé
 modifié
 modifié
@@ -2694,18 +2731,18 @@ abrogé
 introduit
 abrogé
 introduit
+modifié
 modifié
 modifié
 introduit
 introduit
 titre modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
 
+21-054
+21-004
+21-035
+21-004
+21-054
 21-004
 21-054
 21-115
@@ -2740,16 +2777,11 @@ modifié
 21-054
 21-047
 21-054
+22-002
 21-054
 21-047
 21-010
 21-034
-21-034
-21-090
-21-054
-21-128
-20-134
-21-054
 
 815.123
 
@@ -2759,6 +2791,12 @@ Elément
 
 Décision
 
+Art. 20d al. 2
+Art. 20d al. 2
+Art. 20d1
+Art. 20d1 al. 1
+Art. 22 al. 1
+Art. 23 al. 1
 Art. 24a
 Art. 24a
 Art. 28 al. 2
@@ -2797,6 +2835,12 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+16.04.2021
+27.10.2021
+24.06.2021
+08.12.2021
+10.12.2020
+24.06.2021
 10.12.2020
 24.06.2021
 19.11.2020
@@ -2836,6 +2880,12 @@ Art. T2-1
 15.09.2021
 
 Entrée en vigueur
+19.04.2021
+28.10.2021
+26.06.2021
+09.12.2021
+11.12.2020
+26.06.2021
 11.12.2020
 26.06.2021
 20.11.2020
@@ -2879,6 +2929,12 @@ Modification
 Référence ROB
 
 introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
 abrogé
 modifié
 modifié
@@ -2916,6 +2972,12 @@ introduit
 introduit
 introduit
 
+21-034
+21-090
+21-054
+21-128
+20-134
+21-054
 20-134
 21-054
 20-120
