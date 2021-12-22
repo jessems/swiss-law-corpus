@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo"
 lang: "de"
-version: "2020-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20201222/de/xml/fedlex-data-admin-ch-eli-cc-2005-442-20201222-de-xml-1.xml"
+version: "2021-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20211223/de/xml/fedlex-data-admin-ch-eli-cc-2005-442-20211223-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der <br>Demokratischen Republik Kongo
 
-vom 22. Juni 2005 (Stand am 22. Dezember 2020)
+vom 22. Juni 2005 (Stand am 23. Dezember 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -130,7 +130,7 @@ Anhang 2
 
 (Art. 2 Abs. 1 sowie 4 Abs. 1 und 3)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^16]
 
 [^1]: SR 946.231
 [^2]: Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 21. Febr. 2018 (AS 2018 863).
@@ -147,3 +147,4 @@ Anhang 2
 [^13]: Eingefügt durch Ziff. I 6 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [^14]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Democratic Republic of Congo Sanctions Committee > Sanctions List Materials.
 [^15]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^16]: Dieser Anhang wird in der AS nicht veröffentlicht. Sein Inhalt kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.

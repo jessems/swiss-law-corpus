@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2020-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20201222/fr/xml/fedlex-data-admin-ch-eli-cc-2005-442-20201222-fr-xml-1.xml"
+version: "2021-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20211223/fr/xml/fedlex-data-admin-ch-eli-cc-2005-442-20211223-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République<br>démocratique du Congo
 
-du 22 juin 2005 (Etat le 22 décembre 2020)
+du 22 juin 2005 (Etat le 23 décembre 2021)
 
 Le Conseil fédéral suisse,
 
@@ -132,7 +132,7 @@ Annexe 2
 
 (art. 2, al. 1, et 4, al. 1 et 3)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit et entreprises et entités visées par les sanctions financières[^18]
 
 [^1]: RS 946.231
 [^2]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 21 fév. 2018 (RO 2018 863).
@@ -151,3 +151,4 @@ Annexe 2
 [^15]: Introduit par le ch. I 6 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 [^16]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité du Conseil concernant la République démocratique du Congo > Matériaux relatifs à la liste de sanctions.
 [^17]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^18]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse
