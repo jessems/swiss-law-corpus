@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "741.270"
-title: "Decreto esecutivo concernente l’accesso agli incentivi in ambito energetico"
+title: "Decreto esecutivo concernente l'accesso agli incentivi in ambito energetico"
 lang: "it"
-version: "2021-07-12"
-source: "https://www.lexfind.ch/tolv/207701/it"
+version: "2021-12-24"
+source: "https://www.lexfind.ch/tolv/211223/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22958"
 format: "pdf"
 ---
@@ -159,8 +159,8 @@ licenza edilizia.
 contenute nelle «Linee guida al Risanamento Base ed Edifici Certificati», pubblicate nel sito internet
 www.ti.ch/incentivi.
 5Gli edifici soggetti all’obbligo del rispetto degli articoli 11 e 15 del regolamento sull’utilizzazione
-dell’energia del 16 settembre 2008 (RUEn) non possono beneficiare degli incentivi di cui agli articoli
-7 e 8.
+dell’energia del 16 settembre 2008 (RUEn) possono beneficiare degli incentivi di cui agli articoli 7 e
+8 solo se il risanamento raggiunge e ottiene una certificazione Minergie.1
 6Il diritto all’incentivo di cui agli articoli 7 e 8 decade se entro 24 mesi dalla data della decisione di
 incentivo i lavori non sono stati realizzati e la loro conclusione confermata alla SPAAS tramite
 l’apposito modulo di dichiarazione di fine lavori, debitamente compilato e corredato della
@@ -180,7 +180,8 @@ raggiunto un coefficiente U ≤ 0.25 W/m2K.
 essere corredate da un rapporto di consulenza CECE Plus, allestito e presentato prima dell’inizio
 dei lavori. Per le richieste di incentivo relative ad edifici che non possono essere etichettati dal
 sistema CECE dovrà essere redatto un rapporto di analisi sulla base del mansionario dell’Ufficio
-Federale dell’Energia UFE, pubblicato nel sito internet www.ti.ch/incentivi.
+Federale dell’Energia UFE, pubblicato nel sito internet www.ti.ch/incentivi. La dichiarazione di fine
+lavori deve essere corredata dell’etichettatura CECE dell’edificio risanato.2
 3In linea di principio, tutti i lavori possono essere eseguiti per conto proprio. La prestazione propria
 non può essere rivendicata e vengono pertanto riconosciuti tutti i m2 fino all’importo massimo dei
 costi dei materiali.
@@ -208,13 +209,20 @@ edifici che non possono essere etichettati dal sistema CECE dovrà essere redatt
 analisi sulla base del mansionario dell’Ufficio Federale dell’Energia UFE, pubblicato nel sito internet
 www.ti.ch/incentivi. La dichiarazione di fine lavori deve essere corredata dell’etichettatura CECE
 dell’edificio risanato.
-5Le singole richieste di cui al capoverso 2 devono essere corredate da una certificazione provvisoria
-Minergie, allestita e presentata prima dell’inizio dei lavori. La dichiarazione di fine lavori deve essere
-corredata dalla certificazione definitiva Minergie.
-Nuovi edifici con standard Minergie-P o Minergie-A
+
+1
+2
+
+Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
+Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
 3
 
 741.270
+5Le singole richieste di cui al capoverso 2 devono essere corredate da una certificazione provvisoria
+Minergie, allestita e presentata prima dell’inizio dei lavori. La dichiarazione di fine lavori deve essere
+corredata dalla certificazione definitiva Minergie.
+
+Nuovi edifici con standard Minergie-P o Minergie-A
 1Per la realizzazione di nuovi edifici o di ampliamenti di edifici esistenti certificati
 Art. 9
 Minergie-P o Minergie-A è accordato un incentivo pari a fr. 100.–/m2 della nuova AE (superficie di
@@ -227,7 +235,6 @@ deve essere corredata dalla certificazione definitiva Minergie.
 4Il diritto all’incentivo decade se entro 24 mesi dalla data della decisione di incentivo i lavori non
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l’apposito modulo di
 dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
-
 Processi industriali, commercio e servizi
 1Per la realizzazione di studi di analisi energetica di grandi consumatori e piccole-medie
 Art. 10
@@ -273,17 +280,16 @@ Impianti solari termici
 1Per l’installazione su edifici esistenti di impianti solari termici per il riscaldamento e la
 Art. 12
 produzione di acqua calda sanitaria è accordato un incentivo di fr. 2’500.– + fr. 500.–/kWth. I collettori
+4
+
+741.270
 solari devono essere repertoriati sul sito internet www.listacollettori.ch e deve essere fornita la
 Garanzia di prestazione validata (GPV) di Swissolar/SvizzeraEnergia. L’incentivo viene concesso
 unicamente per impianti con potenza termica nominale di almeno 2 kWth.
 2Gli impianti la cui potenza termica nominale supera i 20 kWth devono essere dotati di un sistema di
 sorveglianza attiva secondo le prescrizioni di Swissolar.
-4
-
-741.270
 3L’incentivo non può essere cumulato con gli incentivi di cui all’articolo 8.
 4Il diritto all’incentivo decade se entro 12 mesi dalla data della decisione di incentivo i lavori non
-
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l’apposito modulo di
 dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
 Impianti per lo sfruttamento della biomassa
@@ -314,30 +320,31 @@ Conversione di impianti di riscaldamento elettrici diretti o alimentati con comb
 combustibile o gas)
 1Per la conversione di impianti di riscaldamento elettrici diretti o alimentati con
 Art. 15
-combustibili fossili (olio combustibile o gas) a uso principale (primari) sono accordati i seguenti
-incentivi se la sostituzione avviene con una pompa di calore (aria-acqua, acqua-acqua, salamoiaacqua), con un impianto a pellet o con l’allacciamento dell’edificio a una rete di teleriscaldamento:
-–
-pompa di calore aria/acqua fino a 15 kWth: fr. 7’000.– + fr. 140.–/kWth;
-–
-pompa di calore aria/acqua superiore a 15 kWth: fr. 6’000.– + fr. 180.–/kWth;
-–
-pompa di calore acqua/acqua fino a 15 kWth: fr. 7’000.– + fr. 180.–/ kWth;
-–
-pompa di calore acqua/acqua superiore a 15 kWth: fr. 6’000.– + fr. 180.–/ kWth;
-–
-pompa di calore salamoia/acqua fino a 15 kWth: fr. 7’000.– + fr. 180.–/ kWth;
-–
-pompa di calore salamoia/acqua superiore a 15 kWth: fr. 6’000.– + fr. 180.–/ kWth;
-–
-stufa a pellet a carica manuale, importo forfetario: fr. 3’000.–;
-–
-impianto a pellet automatizzato: fr. 5’000.– + 100.–/kWth;
-–
+combustibili fossili (olio combustibile o gas) a uso principale (primari) in edifici esistenti sono
+accordati i seguenti incentivi se la sostituzione avviene con una pompa di calore (aria-acqua, acquaacqua, salamoia-acqua), con un impianto a pellet o con l’allacciamento dell’edificio a una rete di
 teleriscaldamento:
 –
-potenza allacciata fino a 500 kWth: fr. 5’000.– + fr. 50.–/kWth;
+pompa di calore aria/acqua fino a 15 kWth: fr. 7’000.- + fr. 180.-/kWth;
 –
-potenza allacciata da 500 kWth: fr. 20’000.– + fr. 20.–/kWth.
+pompa di calore aria/acqua superiore a 15 kWth: fr. 6’000.- + fr. 180.-/kWth;
+–
+pompa di calore acqua/acqua fino a 15 kWth: fr. 7’000.- + fr. 180.-/ kWth;
+–
+pompa di calore acqua/acqua superiore a 15 kWth: fr. 6’000.- + fr. 180.-/ kWth;
+–
+pompa di calore salamoia/acqua fino a 15 kWth: fr. 7’000.- + fr. 180.-/ kWth;
+–
+pompa di calore salamoia/acqua superiore a 15 kWth: fr. 6’000.- + fr. 180.-/ kWth;
+–
+stufa a pellet a carica manuale, importo forfetario: fr. 3’000.-;
+–
+impianto a pellet automatizzato fino a 70 kWth di potenza nominale: fr. 5’000.- + 100.-/kWth;
+–
+impianto a pellet automatizzato superiore a 70 kWth di potenza nominale: fr. 2’000.- + 180./kWth;
+–
+teleriscaldamento, potenza allacciata fino a 500 kWth: fr. 5’000.- + fr. 50.-/kWth;
+–
+teleriscaldamento, potenza allacciata da 500 kWth: fr. 20’000.- + fr. 20.-/kWth.3
 2Per l’allacciamento dell’edificio a una rete di teleriscaldamento a basse temperature per la quale è
 richiesta l’installazione di una pompa di calore sono accordati i seguenti incentivi, non cumulabili
 con gli incentivi di cui al capoverso 1:
@@ -349,7 +356,14 @@ potenza allacciata da 500 kWth: fr. 27’000.– + fr. 20.–/kWth.
 –
 per impianti di riscaldamento con pompa di calore fino a 15 kWth è richiesta la Certificazione
 dell’impianto secondo Modulo di sistema (www.pdc-modulo-sistema.ch);
+3
+
+Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
+5
+
+741.270
 –
+
 per impianti di riscaldamento con pompa di calore da 15 kWth fino a 100 kWth è richiesto il
 Marchio di qualità internazionale dell’Associazione professionale svizzera delle pompe di calore
 APP e deve essere fornita la Garanzia di prestazione Pompe termiche di SvizzeraEnergia;
@@ -359,12 +373,12 @@ possesso del Marchio di qualità per le imprese di perforazione di sonde geoterm
 –
 gli impianti di riscaldamento a pellet devono essere dotati del Marchio di qualità Energia legno
 Svizzera o equivalente e deve essere fornita la Garanzia di prestazione Riscaldamenti a legna
-di SvizzeraEnergia. A partire dal 1° gennaio 2022 deve essere comprovato l’impiego di pellet
+di SvizzeraEnergia. Per impianti con potenza superiore a 70 kWth la progettazione deve essere
+conforme alle direttive QM-Holzheizwerke (www.qmholzheizwerke.ch);
+–
+per impianti a pellet, a partire dal 1° gennaio 2023 deve essere comprovato l’impiego di pellet
 prodotto con legno di produzione ticinese tramite sottoscrizione di un contratto di fornitura della
-durata di almeno 5 anni con un’azienda produttrice ticinese.
-5
-
-741.270
+durata di almeno 5 anni.4
 4Qualora la conversione implicasse l’installazione, per la prima volta, di un sistema idraulico per la
 distribuzione del calore all’interno dell’edificio è concesso un ulteriore bonus di fr. 5’000.– + fr. 100.–
 /kWth.
@@ -373,7 +387,6 @@ articoli 8, 16 e 17.
 6Il diritto all’incentivo decade se entro 12 mesi dalla data della decisione di incentivo i lavori non
 sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l’apposito modulo di
 dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
-
 Sostituzione di una pompa di calore
 1Per la sostituzione di una pompa di calore esistente (installata prima del 2000) usata
 Art. 16
@@ -419,7 +432,16 @@ potenza allacciata fino a 500 kWth: fr. 12’000.– + fr. 50.–/ kWth;
 –
 potenza allacciata da 500 kWth: fr. 27’000.– + fr. 20.–/ kWth.
 5Per gli incentivi di cui al capoverso 4 valgono le seguenti condizioni:
+
+4
+
+6
+
+Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
+
+741.270
 –
+
 per impianti di riscaldamento con pompa di calore fino a 15 kWth è richiesta la Certificazione
 dell’impianto secondo Modulo di sistema (www.pdc-modulo-sistema.ch);
 –
@@ -435,9 +457,6 @@ lavori non sono stati realizzati. La conclusione dei lavori deve essere conferma
 l’apposito modulo di dichiarazione di fine lavori, debitamente compilato e corredato della
 documentazione richiesta.
 Certificazioni/Consulenze
-6
-
-741.270
 1Per l’allestimento di un’etichetta energetica CECE è concesso un incentivo forfetario di
 Art. 18
 200 franchi.
@@ -451,12 +470,12 @@ un incentivo forfetario di 500 franchi. L’incentivo non è cumulabile con gli 
 un incentivo forfetario di 500 franchi.
 5Per la consulenza energetica «Bussola energia» promossa da TicinoEnergia viene riconosciuto un
 incentivo forfetario di 500 franchi per consulenza.
-6Per la consulenza energetica «Calore Rinnovabile» promossa da SvizzeraEnergia viene
-riconosciuto un incentivo forfetario di 200 franchi per consulenza.
+6Per una prima consulenza energetica «Calore Rinnovabile» promossa da SvizzeraEnergia viene
+riconosciuto un incentivo forfetario di 200 franchi per edifici fino a 6 unità abitative o di 700 franchi
+per edifici con più di 6 unità abitative.5
 7Le richieste di incentivo del presente articolo vanno inoltrate alla SPAAS tramite l’apposito modulo
-al più tardi 2 mesi dopo il pagamento delle prestazioni. Ogni tipologia di incentivo è riconosciuta una
-sola volta per oggetto.
-
+al più tardi 2 mesi dopo l’emissione della fattura. Ogni tipologia di incentivo è riconosciuta una sola
+volta per oggetto.6
 Politica energetica nei Comuni
 1Ai Comuni sono concessi incentivi per le seguenti attività approvate dal competente
 Art. 19
@@ -488,6 +507,15 @@ attività non sono stati realizzati e la loro conclusione confermata alla SPAAS 
 dichiarazione di fine lavori, debitamente compilato e corredato della documentazione richiesta.
 Capitolo quarto
 Disposizioni finali
+
+5
+6
+
+Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
+Cpv. modificato dal DE 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 417.
+7
+
+741.270
 Norma transitoria
 Art. 20
 Gli incentivi del presente decreto esecutivo sono accordati anche per lavori eseguiti tra
@@ -503,4 +531,4 @@ vigore il 12 luglio 2021.
 2Esso decade con l’esaurimento del credito o al più tardi il 31 dicembre 2025.
 Pubblicato nel BU 2021, 228.
 
-7
+8
