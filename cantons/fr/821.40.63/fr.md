@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208502/fr"
+version: "2021-12-24"
+source: "https://www.lexfind.ch/tolv/211669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien aux cas de
 rigueur (OMECR COVID-19)
-du 16.11.2020 (version entrée en vigueur le 31.08.2021)
+du 16.11.2020 (version entrée en vigueur le 24.12.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
@@ -913,8 +913,7 @@ COVID-19, soutien aux cas de rigueur – O
 Art. 26
 Durée de validité
 1
-La présente ordonnance reste en vigueur jusqu'au 31 décembre 2021. Selon
-l'évolution de la situation, sa durée de validité peut être prolongée.
+La présente ordonnance reste en vigueur jusqu'au 31 août 2022. Selon l'évolution de la situation, sa durée de validité peut être prolongée.
 
 21
 
@@ -1778,6 +1777,7 @@ Elément touché
 28.06.2021
 31.08.2021
 31.08.2021
+21.12.2021
 
 Art. 12 al. 2
 Art. 12 al. 3
@@ -1819,6 +1819,7 @@ Art. 24b
 Art. 15 al. 1c
 Art. 17 al. 2, i)
 Art. 18 al. 4
+Art. 26 al. 1
 
 Type de
 modification
@@ -1861,6 +1862,7 @@ modifié
 introduit
 introduit
 abrogé
+modifié
 modifié
 
 Entrée en
@@ -1905,13 +1907,13 @@ vigueur
 19.06.2021
 31.08.2021
 31.08.2021
+24.12.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 16.11.2020
-12.02.2021
 12.02.2021
 
 Source (ROF depuis 2002)
@@ -1956,34 +1958,32 @@ Source (ROF depuis 2002)
 2021_074
 2021_101
 2021_101
+2021_190
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 2a
-Art. 1 al. 4
 
 Type de
 modification
 acte de base
 introduit
-introduit
 
 Adoption
 16.11.2020
-08.02.2021
 08.02.2021
 
 25
 
 2020_148
 2021_015
-2021_015
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 1 al. 4
 Art. 2 al. 1
 Art. 2 al. 1a
 Art. 2 al. 1b
@@ -2034,10 +2034,10 @@ Art. 9 al. 1, a), 1.
 Art. 9 al. 1, a), 2.
 Art. 9 al. 1, b)
 Art. 9 al. 1, c)
-Art. 10 al. 1
 
 Type de
 modification
+introduit
 modifié
 introduit
 introduit
@@ -2088,12 +2088,12 @@ modifié
 modifié
 abrogé
 introduit
-modifié
 
 Adoption
 08.02.2021
 08.02.2021
 08.02.2021
+08.02.2021
 01.12.2020
 08.02.2021
 01.12.2020
@@ -2141,7 +2141,6 @@ Adoption
 08.02.2021
 01.12.2020
 01.12.2020
-16.03.2021
 
 26
 
@@ -2150,6 +2149,7 @@ vigueur
 12.02.2021
 12.02.2021
 12.02.2021
+12.02.2021
 01.12.2020
 12.02.2021
 01.12.2020
@@ -2197,12 +2197,12 @@ vigueur
 12.02.2021
 01.12.2020
 01.12.2020
-05.03.2021
 
 Source (ROF depuis 2002)
 2021_015
 2021_015
 2021_015
+2021_015
 2020_170
 2021_015
 2020_170
@@ -2250,12 +2250,12 @@ Source (ROF depuis 2002)
 2021_015
 2020_170
 2020_170
-2021_037
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 10 al. 1
 Art. 10 al. 1a
 Art. 10 al. 2
 Art. 10 al. 2, b)
@@ -2306,10 +2306,10 @@ Art. 13c
 Art. 13c al. 1
 Art. 13c al. 1
 Art. 14
-Art. 14 al. 1
 
 Type de
 modification
+modifié
 introduit
 modifié
 modifié
@@ -2360,10 +2360,10 @@ introduit
 modifié
 modifié
 titre modifié
-modifié
 
 Adoption
 16.03.2021
+16.03.2021
 01.12.2020
 08.02.2021
 08.02.2021
@@ -2413,13 +2413,13 @@ Adoption
 16.03.2021
 04.05.2021
 04.05.2021
-08.02.2021
 
 27
 
 Entrée en
 vigueur
 05.03.2021
+05.03.2021
 01.12.2020
 12.02.2021
 12.02.2021
@@ -2469,10 +2469,10 @@ vigueur
 05.03.2021
 14.05.2021
 14.05.2021
-12.02.2021
 
 Source (ROF depuis 2002)
 2021_037
+2021_037
 2020_170
 2021_015
 2021_015
@@ -2522,12 +2522,12 @@ Source (ROF depuis 2002)
 2021_037
 2021_049
 2021_049
-2021_015
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 2
 Art. 14 al. 3
@@ -2578,13 +2578,13 @@ Art. 17b al. 3
 Art. 17b al. 4
 Art. 17c
 Art. 17c al. 1
-Art. 17c al. 2
 
 Type de
 modification
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -2631,10 +2631,10 @@ introduit
 introduit
 introduit
 introduit
-modifié
 modifié
 
 Adoption
+08.02.2021
 04.05.2021
 08.02.2021
 08.02.2021
@@ -2685,12 +2685,12 @@ Adoption
 16.03.2021
 08.02.2021
 04.05.2021
-16.03.2021
 
 28
 
 Entrée en
 vigueur
+12.02.2021
 14.05.2021
 12.02.2021
 12.02.2021
@@ -2741,9 +2741,9 @@ vigueur
 05.03.2021
 12.02.2021
 14.05.2021
-05.03.2021
 
 Source (ROF depuis 2002)
+2021_015
 2021_049
 2021_015
 2021_015
@@ -2794,12 +2794,12 @@ Source (ROF depuis 2002)
 2021_037
 2021_015
 2021_049
-2021_037
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 17c al. 2
 Art. 17c al. 4
 Art. 17d
 Art. 18 al. 1
@@ -2835,18 +2835,20 @@ Art. 25 al. 1
 Art. 25 al. 1a
 Art. 25 al. 1b
 Art. 26 al. 1
+Art. 26 al. 1
 
 Type de
 modification
+modifié
 introduit
 introduit
 modifié
+modifié
+abrogé
 modifié
 abrogé
 modifié
 abrogé
-modifié
-abrogé
 introduit
 abrogé
 introduit
@@ -2872,9 +2874,11 @@ introduit
 modifié
 introduit
 introduit
+modifié
 modifié
 
 Adoption
+16.03.2021
 16.03.2021
 04.05.2021
 08.02.2021
@@ -2910,12 +2914,14 @@ Adoption
 08.02.2021
 08.02.2021
 08.02.2021
+21.12.2021
 
 29
 
 Entrée en
 vigueur
 05.03.2021
+05.03.2021
 14.05.2021
 12.02.2021
 14.05.2021
@@ -2950,8 +2956,10 @@ vigueur
 12.02.2021
 12.02.2021
 12.02.2021
+24.12.2021
 
 Source (ROF depuis 2002)
+2021_037
 2021_037
 2021_049
 2021_015
@@ -2987,3 +2995,4 @@ Source (ROF depuis 2002)
 2021_015
 2021_015
 2021_015
+2021_190

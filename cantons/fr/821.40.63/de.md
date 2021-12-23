@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "de"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208502/de"
+version: "2021-12-24"
+source: "https://www.lexfind.ch/tolv/211669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über wirtschaftliche Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Beiträge für Härtefälle (WMHV-COVID-19)
-vom 16.11.2020 (Fassung in Kraft getreten am 31.08.2021)
+vom 16.11.2020 (Fassung in Kraft getreten am 24.12.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -888,8 +888,8 @@ Wirtschaft (SECO) genehmigt werden.
 Art. 26
 Geltungsdauer
 1
-Diese Verordnung gilt bis am 31. Dezember 2021. Je nach Entwicklung der
-Lage kann ihre Geltungsdauer verlängert werden.
+Diese Verordnung gilt bis 31. August 2022. Je nach Entwicklung der Lage
+kann ihre Geltungsdauer verlängert werden.
 
 21
 
@@ -1750,6 +1750,7 @@ Beschluss
 28.06.2021
 31.08.2021
 31.08.2021
+21.12.2021
 
 Berührtes Element
 Art. 13a Abs. 1a
@@ -1789,6 +1790,7 @@ Art. 24b
 Art. 15 Abs. 1c
 Art. 17 Abs. 2, i)
 Art. 18 Abs. 4
+Art. 26 Abs. 1
 
 Änderungstyp
 eingefügt
@@ -1827,6 +1829,7 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
 geändert
 
 Inkrafttreten
@@ -1867,6 +1870,7 @@ Inkrafttreten
 19.06.2021
 31.08.2021
 31.08.2021
+24.12.2021
 
 Quelle (ASF seit 2002)
 2021_049
@@ -1906,6 +1910,7 @@ Quelle (ASF seit 2002)
 2021_074
 2021_101
 2021_101
+2021_190
 
 Inkrafttreten
 16.11.2020
@@ -1915,7 +1920,6 @@ Inkrafttreten
 12.02.2021
 12.02.2021
 01.12.2020
-12.02.2021
 
 Quelle (ASF seit 2002)
 2020_148
@@ -1925,7 +1929,6 @@ Quelle (ASF seit 2002)
 2021_015
 2021_015
 2020_170
-2021_015
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1936,7 +1939,6 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1a
 Art. 2 Abs. 1b
 Art. 2 Abs. 2
-Art. 2 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1945,7 +1947,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 
 Beschluss
@@ -1956,7 +1957,6 @@ Beschluss
 08.02.2021
 08.02.2021
 01.12.2020
-08.02.2021
 
 25
 
@@ -1964,6 +1964,7 @@ Beschluss
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 2 Abs. 2
 Art. 2 Abs. 3
 Art. 2 Abs. 3
 Art. 2 Abs. 4
@@ -2015,63 +2016,63 @@ Art. 10 Abs. 2
 Art. 10 Abs. 2, b)
 Art. 10 Abs. 3
 Art. 10 Abs. 3
-Art. 10 Abs. 3
 
 Änderungstyp
 geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 eingefügt
 geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 
 Beschluss
+08.02.2021
 01.12.2020
 08.02.2021
 08.02.2021
@@ -2123,11 +2124,11 @@ Beschluss
 08.02.2021
 08.02.2021
 16.03.2021
-04.05.2021
 
 26
 
 Inkrafttreten
+12.02.2021
 01.12.2020
 12.02.2021
 12.02.2021
@@ -2179,9 +2180,9 @@ Inkrafttreten
 12.02.2021
 12.02.2021
 05.03.2021
-14.05.2021
 
 Quelle (ASF seit 2002)
+2021_015
 2020_170
 2021_015
 2021_015
@@ -2233,12 +2234,12 @@ Quelle (ASF seit 2002)
 2021_015
 2021_015
 2021_037
-2021_049
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 10 Abs. 3
 Art. 11 Abs. 1
 Art. 11 Abs. 1a
 Art. 11 Abs. 1a
@@ -2290,10 +2291,10 @@ Art. 14 Abs. 3
 Art. 14 Abs. 4
 Art. 14 Abs. 6
 Art. 14 Abs. 6
-Art. 14 Abs. 7
 
 Änderungstyp
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -2344,13 +2345,13 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-eingefügt
 
 Beschluss
-01.12.2020
-08.02.2021
 04.05.2021
 01.12.2020
+08.02.2021
+04.05.2021
+01.12.2020
 01.12.2020
 16.03.2021
 04.05.2021
@@ -2398,15 +2399,15 @@ Beschluss
 08.02.2021
 08.02.2021
 04.05.2021
-08.02.2021
 
 27
 
 Inkrafttreten
-01.12.2020
-12.02.2021
 14.05.2021
 01.12.2020
+12.02.2021
+14.05.2021
+01.12.2020
 01.12.2020
 05.03.2021
 14.05.2021
@@ -2454,13 +2455,13 @@ Inkrafttreten
 12.02.2021
 12.02.2021
 14.05.2021
-12.02.2021
 
 Quelle (ASF seit 2002)
-2020_170
-2021_015
 2021_049
 2020_170
+2021_015
+2021_049
+2020_170
 2020_170
 2021_037
 2021_049
@@ -2508,12 +2509,12 @@ Quelle (ASF seit 2002)
 2021_015
 2021_015
 2021_049
-2021_015
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 14 Abs. 7
 Art. 14 Abs. 7
 Art. 15 Abs. 1
 Art. 15 Abs. 1
@@ -2565,9 +2566,9 @@ Art. 18 Abs. 1
 Art. 18 Abs. 1, a)
 Art. 18 Abs. 1, b)
 Art. 18 Abs. 1, b)
-Art. 18 Abs. 1, c)
 
 Änderungstyp
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -2619,9 +2620,9 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-geändert
 
 Beschluss
+08.02.2021
 04.05.2021
 01.12.2020
 08.02.2021
@@ -2673,11 +2674,11 @@ Beschluss
 08.02.2021
 08.02.2021
 04.05.2021
-08.02.2021
 
 28
 
 Inkrafttreten
+12.02.2021
 14.05.2021
 01.12.2020
 12.02.2021
@@ -2729,9 +2730,9 @@ Inkrafttreten
 12.02.2021
 12.02.2021
 14.05.2021
-12.02.2021
 
 Quelle (ASF seit 2002)
+2021_015
 2021_049
 2020_170
 2021_015
@@ -2783,12 +2784,12 @@ Quelle (ASF seit 2002)
 2021_015
 2021_015
 2021_049
-2021_015
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 Berührtes Element
+Art. 18 Abs. 1, c)
 Art. 18 Abs. 1, c)
 Art. 18 Abs. 1, d)
 Art. 18 Abs. 1, d)
@@ -2816,8 +2817,10 @@ Art. 25 Abs. 1
 Art. 25 Abs. 1a
 Art. 25 Abs. 1b
 Art. 26 Abs. 1
+Art. 26 Abs. 1
 
 Änderungstyp
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -2844,9 +2847,11 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 Beschluss
+08.02.2021
 04.05.2021
 08.02.2021
 04.05.2021
@@ -2874,10 +2879,12 @@ Beschluss
 08.02.2021
 08.02.2021
 08.02.2021
+21.12.2021
 
 29
 
 Inkrafttreten
+12.02.2021
 14.05.2021
 12.02.2021
 14.05.2021
@@ -2905,8 +2912,10 @@ Inkrafttreten
 12.02.2021
 12.02.2021
 12.02.2021
+24.12.2021
 
 Quelle (ASF seit 2002)
+2021_015
 2021_049
 2021_015
 2021_049
@@ -2934,3 +2943,4 @@ Quelle (ASF seit 2002)
 2021_015
 2021_015
 2021_015
+2021_190
