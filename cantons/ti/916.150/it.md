@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento sulla viticoltura"
 lang: "it"
-version: "2021-10-29"
-source: "https://www.lexfind.ch/tolv/209978/it"
+version: "2021-12-24"
+source: "https://www.lexfind.ch/tolv/211222/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -367,9 +367,9 @@ sulle bevande del 16 dicembre 2016 e dal Codice delle buone pratiche enologiche 
 non venga superato il tenore alcolico totale di 15% vol.
 3Il taglio mediante vini di uguale colore e della medesima categoria è ammesso nei limiti previsti
 dall’ordinanza del DFI sulle bevande del 16 dicembre 2016. Il taglio con vini provenienti da fuori
-cantone non è ammesso. L’aumento di volume, entro il limite massimo dell’8%, ottenuto con
-arricchimento mediante l’aggiunta di mosto d’uva concentrato (rettificato o non rettificato) è
-computato nel limite di taglio.6
+cantone non è ammesso, ad eccezione che per i vini bianchi DOC dell’annata 2021. L’aumento di
+volume, entro il limite massimo dell’8%, ottenuto con arricchimento mediante l’aggiunta di mosto
+d’uva concentrato (rettificato o non rettificato) è computato nel limite di taglio.6
 4L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) di rovere destinati
 all’aromatizzazione dei vini non è ammessa.7
 5I vini DOC, oltre ai vitigni citati all’art. 23, possono contenere fino ad un 10% di qualsiasi vitigno a
@@ -395,8 +395,8 @@ mosto concentrato, possono essere DOC. L’alcool utilizzato per bloccare la fer
 essere unicamente di provenienza svizzera.11
 Analisi e esame organolettico
 Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310.
-Cpv. modificato dal R 27.10.2021; in vigore dal 29.10.2021 - BU 2021, 310; precedente modifica: BU
-2020, 213.
+Cpv. modificato dal R 22.12.2021; in vigore dal 24.12.2021 - BU 2021, 416; precedente modifica: BU
+2020, 213; BU 2021, 310.
 7 Cpv. modificato dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
 8 Cpv. introdotto dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 213.
 9 Cpv. introdotto dal R 13.11.2019; in vigore dal 1.1.2020 - BU 2019, 382.
