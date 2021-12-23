@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2021-08-31"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6902/show_as_json"
+version: "2021-12-24"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/7080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMECR COVID-19)
 
-du 16.11.2020 (version entrée en vigueur le 31.08.2021)
+du 16.11.2020 (version entrée en vigueur le 24.12.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -524,7 +524,7 @@ Arrête:
 
 ###### Art. 26 Durée de validité
 
-<sup>1</sup> La présente ordonnance reste en vigueur jusqu'au 31 décembre 2021. Selon l'évolution de la situation, sa durée de validité peut être prolongée.
+<sup>1</sup> La présente ordonnance reste en vigueur jusqu'au 31 août 2022. Selon l'évolution de la situation, sa durée de validité peut être prolongée.
 
 2020_148
 
@@ -723,6 +723,7 @@ Arrête:
 | 28.06.2021 | Art. 15 al. 1c | introduit | 19.06.2021 | 2021_074 |
 | 31.08.2021 | Art. 17 al. 2, i) | abrogé | 31.08.2021 | 2021_101 |
 | 31.08.2021 | Art. 18 al. 4 | modifié | 31.08.2021 | 2021_101 |
+| 21.12.2021 | Art. 26 al. 1 | modifié | 24.12.2021 | 2021_190 |
 
 # Tableau des modifications – Par article
 
@@ -919,3 +920,4 @@ Arrête:
 | Art. 25 al. 1a | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 25 al. 1b | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 26 al. 1 | modifié | 08.02.2021 | 12.02.2021 | 2021_015 |
+| Art. 26 al. 1 | modifié | 21.12.2021 | 24.12.2021 | 2021_190 |

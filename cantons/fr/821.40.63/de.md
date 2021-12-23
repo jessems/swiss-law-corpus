@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "de"
-version: "2021-08-31"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6902/show_as_json"
+version: "2021-12-24"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/7080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des 
 
 (WMHV-COVID-19)
 
-vom 16.11.2020 (Fassung in Kraft getreten am 31.08.2021)
+vom 16.11.2020 (Fassung in Kraft getreten am 24.12.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -522,7 +522,7 @@ beschliesst:
 
 ###### Art. 26 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2021. Je nach Entwicklung der Lage kann ihre Geltungsdauer verlängert werden.
+<sup>1</sup> Diese Verordnung gilt bis 31. August 2022. Je nach Entwicklung der Lage kann ihre Geltungsdauer verlängert werden.
 
 2020_148
 
@@ -721,6 +721,7 @@ beschliesst:
 | 28.06.2021 | Art. 15 Abs. 1c | eingefügt | 19.06.2021 | 2021_074 |
 | 31.08.2021 | Art. 17 Abs. 2, i) | aufgehoben | 31.08.2021 | 2021_101 |
 | 31.08.2021 | Art. 18 Abs. 4 | geändert | 31.08.2021 | 2021_101 |
+| 21.12.2021 | Art. 26 Abs. 1 | geändert | 24.12.2021 | 2021_190 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -917,3 +918,4 @@ beschliesst:
 | Art. 25 Abs. 1a | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 25 Abs. 1b | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 26 Abs. 1 | geändert | 08.02.2021 | 12.02.2021 | 2021_015 |
+| Art. 26 Abs. 1 | geändert | 21.12.2021 | 24.12.2021 | 2021_190 |
