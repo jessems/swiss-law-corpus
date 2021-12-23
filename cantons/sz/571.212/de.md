@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.212"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-08"
-source: "https://www.lexfind.ch/tolv/211071/de"
+version: "2021-12-24"
+source: "https://www.lexfind.ch/tolv/211219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33006"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ verhindern, Übertragungsketten zu unterbrechen und besonders gefährdete Person
 1
 
 II. Massnahmen 7
-§28
+§2
 
 Massnahmen in Alters- und Pflegeheimen sowie Spitälern
 a) Zertifikats- oder Testpflicht für Besucher
@@ -53,7 +53,7 @@ Die Heime und Spitäler können Personen ohne Zertifikat den Zutritt ausnahmswei
 anders ausgeübt werden kann.
 1
 
-§39
+§3
 
 b) Zertifikats- oder Testpflicht für Mitarbeitende
 
@@ -71,15 +71,15 @@ repetitiven Testen.
 
 3
 
-§ 3a 10
-§ 3b 11
-§ 4 12
+§ 3a 8
+§ 3b 9
+§ 4 10
 
 Schulen
 
 An den Schulen gelten die Vorgaben des Bildungsdepartementes.
-III. Zuständigkeiten 13
-§ 5 14
+III. Zuständigkeiten 11
+§ 5 12
 
 Kontrollen und Vollzugshilfe
 a) Kantonale Behörden
@@ -95,7 +95,7 @@ Die Kantonspolizei ist insbesondere für die Kontrolle von Bar- und Clubbetriebe
 Das Amt für Arbeit ist insbesondere für die Kontrolle von gewerblichen und industriellen Betrieben, Gastronomiebetrieben sowie von Skibetrieben und Wintersportorten zuständig.
 1
 
-§ 5a 15
+§ 5a 13
 
 b) Kommunale Behörden
 
@@ -105,16 +105,16 @@ Sie setzen im Rahmen ihrer Zuständigkeiten, namentlich beim gesteigerten
 Gemeingebrauch, die Massnahmen zur Bekämpfung der Covid-19-Epidemie um.
 1
 
-§ 5b 16
+§ 5b 14
 
 c) Apotheker
 
 Apotheker, die nach § 15 Abs. 3 der Gesundheitsverordnung vom 23. Dezember
-2003 (GesV) 17 über eine Bewilligung des Amtes für Gesundheit und Soziales verfügen, sind berechtigt, ohne ärztliche Verschreibung an gesunden Personen ab
+2003 (GesV) 15 über eine Bewilligung des Amtes für Gesundheit und Soziales verfügen, sind berechtigt, ohne ärztliche Verschreibung an gesunden Personen ab
 16 Jahren Impfungen gegen Covid-19 vorzunehmen.
 2
 Mit Bewilligung der Kantonsapothekerin dürfen sie den technischen Impfvorgang unter ihrer fachlichen Aufsicht an geschultes Personal im Sinne von § 25
-Abs. 2 des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG) 18 delegieren.
+Abs. 2 des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG) 16 delegieren.
 1
 
 2
@@ -123,8 +123,8 @@ Abs. 2 des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG) 18 delegieren.
 Die Kantonsapothekerin kann Weisungen über Covid-19-Impfungen in Apotheken erlassen.
 3
 
-IV. Schlussbestimmungen 19
-§ 6 20
+IV. Schlussbestimmungen 17
+§ 6 18
 
 Strafbestimmungen
 
@@ -135,15 +135,15 @@ das Ordnungsbussenverfahren zur Anwendung gelangt.
 
 Inkrafttreten und Veröffentlichung
 
-Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 21
+Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 19
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 1
 2
 
 GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623), vom 30. Oktober 2020 (GS 26-24), vom 15. Dezember 2020 (GS 26-34), vom 2. Februar
-2021 (GS 26-41), vom 23. Februar 2021 (GS 26-43), vom 30. November 2021 (GS 26-58) und
-vom 7. Dezember 2021 (GS 26-61).
+2021 (GS 26-41), vom 23. Februar 2021 (GS 26-43), vom 30. November 2021 (GS 26-58), vom
+7. Dezember 2021 (GS 26-61) und vom 21. Dezember 2021 (GS 26-64).
 2
 SR 818.101.
 3
@@ -158,38 +158,35 @@ zu Abs. 3.
 7
 Haupttitel neu eingefügt am 2. Februar 2021.
 8
-Überschrift, Abs. 1 und 2 in der Fassung vom 7 Dezember 2021, gültig bis 24. Dezember 2021.
+Aufgehoben am 7. Dezember 2021.
 9
-Überschrift, Abs. 1 bis 3 in der Fassung vom 7 Dezember 2021, gültig bis 24. Dezember 2021.
+Aufgehoben am 7. Dezember 2021.
 10
-Aufgehoben am 7. Dezember 2021.
-11
-Aufgehoben am 7. Dezember 2021.
-12
 Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
+11
+Haupttitel neu eingefügt am 2. Februar 2021.
+12
+Neu eingefügt am 2. Februar 2021.
 13
-Haupttitel neu eingefügt am 2. Februar 2021.
+Neu eingefügt am 2. Februar 2021.
 14
-Neu eingefügt am 2. Februar 2021.
-15
-Neu eingefügt am 2. Februar 2021.
-16
 Neu eingefügt am 23. Februar 2021.
-17
+15
 SRSZ 571.111.
-18
+16
 SRSZ 571.110.
-19
+17
 Haupttitel neu eingefügt am 2. Februar 2021.
-20
+18
 Fassung vom 2. Februar 2021.
-21
+19
 Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
 2020 am 26. Oktober 2020 (Abl 2020 2674), vom 30. Oktober 2020 am 3. November 2020 (Abl
 2020 2722), vom 15. Dezember 2020 am 16. Dezember 2020 (Abl 2020 3154), vom 2. Februar
 2021 am 5. Februar 2021 (Abl 2021 291), vom 23. Februar 2021 am 15. März 2021 (Abl 2021
-661), vom 30. November 2021 am 2. Dezember 2021 (Abl 2021 3192) und vom 7. Dezember
-2021 am 8. Dezember 2021 (Abl 2021 3251) in Kraft getreten.
+661), vom 30. November 2021 am 2. Dezember 2021 (Abl 2021 3192), vom 7. Dezember 2021
+am 8. Dezember 2021 (Abl 2021 3251) und vom 21. Dezember 2021 am 24. Dezember 2021
+(Abl 2021 3396) in Kraft getreten.
 1
 
 SRSZ 1.2.2022
