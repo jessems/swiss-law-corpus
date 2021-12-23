@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-14"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.114/versions/3096/show_as_json"
+version: "2021-12-24"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.114/versions/3137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung d
 
 (Covid-19-V AG)
 
-Vom 01.12.2021 (Stand 14.12.2021)
+Vom 01.12.2021 (Stand 24.12.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Schulen und Angebote der familien- und schulergänzenden Kinderbetreuung sowie Lager
 
-<sup>1</sup> Jede Person muss in den Innenräumen von Schulen der Primar- und Sekundarstufe I und II sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht:
+<sup>1</sup> Jede Person muss in den Innenräumen von Schulen der Primar- und Sekundarstufe I sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht: \*
 
 - a) für noch nicht schulpflichtige Kinder;
 - b) \* für Schülerinnen und Schüler des Kindergartens;
@@ -44,7 +44,11 @@ beschliesst:
   -  für Schülerinnen und Schüler, die ein ärztliches Attest vorweisen können, dass sie keine Gesichtsmaske tragen können;
   -  in Sonderschulen, wenn die Schulleitung eine Schülerin oder einen Schüler von der Maskentragpflicht befreit.
 
-<sup>2</sup> Sämtliche Teilnehmende von Lagern haben unmittelbar vor der Abreise ein gültiges Covid-19-Zertifikat oder ein aktuelles negatives Testergebnis (PCR-Test) vorzuweisen.
+<sup>2</sup> Sämtliche Teilnehmende von Lagern haben unmittelbar vor der Abreise ein gültiges Covid-19-Zertifikat oder ein aktuelles negatives Testergebnis (PCR-Test oder Antigen-Schnelltest) vorzuweisen. \*
+
+<sup>3</sup> An Schulen der Primar- und Sekundarstufe I und II und in Angeboten der familien- oder schulergänzenden Kinderbetreuung tätige Personen mit einem ärztlich bescheinigten Maskentragdispens sind verpflichtet, am wöchentlichen repetitiven Testen in der Schule teilzunehmen, wenn sie keinen Nachweis erbringen, dass sie über ein gültiges Covid-19-Impfzertifikat oder ein gültiges Covid-19-Genesungszertifikat verfügen. Bietet die Schule oder das Betreuungsangebot kein repetitives Testen an, sind sie verpflichtet, sich wöchentlich mittels molekularbiologischer Analyse testen zu lassen (PCR-Test). Die Testkosten gehen dabei zulasten des Schulträgers oder des Trägers des Betreuungsangebots. \*
+
+<sup>4</sup> Die vorgesetzte Person kontrolliert die Einhaltung der Verpflichtung gemäss Absatz 3. Sie kann das Testdatum oder die Gültigkeitsdauer eines vorgelegten Covid-19-Impfzertifikats beziehungsweise eines Covid-19-Genesungszertifikats erfassen. \*
 
 ###### § 2a \* Entfallen des Schulunterrichts in der Volksschule
 
@@ -61,6 +65,10 @@ beschliesst:
 - a) für Kinder vor ihrem 12. Geburtstag;
 - b) für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis medizinischer Gründe ist ein Attest einer Fachperson erforderlich, die nach dem Medizinalberufegesetz vom 23. Juni 2006[^5] oder dem Psychologieberufegesetz vom 18. März 2011[^6] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
 
+###### § 3a \* Spitäler und Kliniken, Pflegeheime, Betreuungseinrichtungen: Wichtige Dienstleistungen
+
+<sup>1</sup> Bei wichtigen Einsätzen oder in Fällen zeitlicher Dringlichkeit darf Personen, die für die Institution unabdingbare Dienstleistungen erbringen, der Zugang ohne Covid-19-Zertifikat beziehungsweise ohne vergleichbare Bescheinigungen gewährt werden.
+
 ###### § 4 Spitäler und Kliniken, stationäre Pflegeeinrichtungen, Leistungserbringer der Hilfe und Pflege zu Hause, Betreuungseinrichtungen: Mitarbeitende
 
 <sup>1</sup> Mitarbeitende von Spitälern und Kliniken, stationären Pflegeeinrichtungen, Leistungserbringern der Hilfe und Pflege zu Hause sowie Betreuungseinrichtungen mit direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern müssen ein Covid-19-Zertifikat gemäss Art. 3 Covid-19-Verordnung besondere Lage vorweisen oder sich ein Mal pro Woche im Rahmen des repetitiven Testens auf eine Covid-19-Infektion testen lassen. Die genannten Betriebe und Einrichtungen ermöglichen den Mitarbeitenden die kostenlose Teilnahme am repetitiven Testen.
@@ -71,9 +79,9 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Speisen und Getränke dürfen sowohl in Innenräumen als auch in Aussenbereichen von Restaurations-, Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen nur sitzend konsumiert werden.
+<sup>2</sup> Speisen und Getränke dürfen in Aussenbereichen von Restaurations-, Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen nur sitzend konsumiert werden. \*
 
-<sup>3</sup> Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale können den Zugang für Personen ab 16 Jahren auf Inhaberinnen und Inhaber eines Impf- oder Genesungszertifikats gemäss Art. 3a Covid-19-Verordnung besondere Lage beschränken. In diesem Fall gilt weder die Maskentragpflicht (Art. 6 Abs. 2 lit. i Covid-19-Verordnung besondere Lage) noch die Sitzpflicht während der Konsumation gemäss Absatz 2. \*
+<sup>3</sup> … \*
 
 ###### § 6 Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
@@ -81,7 +89,7 @@ beschliesst:
 
 <sup>2</sup> Speisen und Getränke dürfen sowohl in Innenräumen als auch in Aussenbereichen von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und Sport nur sitzend konsumiert werden. \*
 
-<sup>3</sup> Einrichtungen und Betriebe ​in den Bereichen Kultur, Unterhaltung, Freizeit und Sport können den Zugang für Personen ab 16 Jahren auf Inhaberinnen und Inhaber eines Impf- oder Genesungszertifikats gemäss Art. 3a Covid-19-Verordnung besondere Lage beschränken. In diesem Fall gilt weder die Maskentragpflicht (Art. 6 Abs. 2 lit. i Covid-19-Verordnung besondere Lage) noch die Sitzpflicht während der Konsumation gemäss Absatz 2. \*
+<sup>3</sup> … \*
 
 ###### § 7 Veranstaltungen sowie Fach- und Publikumsmessen
 
@@ -103,13 +111,13 @@ beschliesst:
 
 <sup>3</sup> ​Speisen und Getränke dürfen an Veranstaltungen und Grossveranstaltungen sowie auf Fach- und Publikumsmessen sowohl in Innenräumen als auch im Aussenbereich beziehungsweise im Freien nur sitzend konsumiert werden. Dies gilt auch für Speisen und Getränke, die an Veranstaltungen und Grossveranstaltungen sowie auf Fach- und Publikumsmessen zur Konsumation in restaurantähnlichen Konstellationen wie namentlich an Apéros angeboten werden. \*
 
-<sup>3<sup>bis</sup></sup> Organisatoren von Veranstaltungen, Grossveranstaltungen sowie Fach- und Publikumsmessen können den Zugang für Personen ab 16 Jahren auf Inhaberinnen und Inhaber eines Impf- oder Genesungszertifikats gemäss Art. 3a Covid-19-Verordnung besondere Lage beschränken. In diesem Fall gilt weder die Maskentragpflicht gemäss Absatz 1 noch die Sitzpflicht während der Konsumation gemäss Absatz 3. \*
+<sup>3<sup>bis</sup></sup> … \*
 
 <sup>4</sup> Wer eine Veranstaltung, eine Fach- oder Publikumsmesse mit mehr als 300 Personen, seien es Besucherinnen und Besucher oder Teilnehmende, durchführen will, muss diese vor Durchführung der zuständigen kantonalen Behörde melden.
 
 ###### § 8 Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
-<sup>1</sup> Den Arbeitgeberinnen und Arbeitgebern wird empfohlen, ihren Arbeitnehmerinnen und Arbeitnehmern Homeoffice zu ermöglichen. \*
+<sup>1</sup> … \*
 
 ###### § 9 Zwangsweise Durchsetzung
 
@@ -130,6 +138,8 @@ beschliesst:
 <sup>1<sup>quater</sup></sup> Die Änderung von § 2 tritt am 10. Januar 2022, 06.00 Uhr, in Kraft. \*
 
 <sup>1<sup>quinquies</sup></sup> § 2a tritt am 14. Dezember 2021, 06.00 Uhr, in Kraft. \*
+
+<sup>1<sup>sexies</sup></sup> Die Änderungen der §§ 2, 3a, 5, 6, 7 und 8 treten am 24. Dezember 2021, 06.00 Uhr in Kraft. \*
 
 <sup>2</sup> Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Massnahmen nicht mehr notwendig sind.
 
@@ -172,32 +182,54 @@ Filippi
 | 10.12.2021 | 14.12.2021 | § 2a | eingefügt | 2021/17-01 |
 | 10.12.2021 | 14.12.2021 | § 11 Abs. 1<sup>quater</sup> | eingefügt | 2021/17-01 |
 | 10.12.2021 | 14.12.2021 | § 11 Abs. 1<sup>quinquies</sup> | eingefügt | 2021/17-01 |
+| 22.12.2021 | 24.12.2021 | § 2 Abs. 1 | geändert | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 2 Abs. 2 | geändert | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 2 Abs. 3 | eingefügt | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 2 Abs. 4 | eingefügt | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 3a | eingefügt | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 5 Abs. 2 | geändert | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 5 Abs. 3 | aufgehoben | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 6 Abs. 3 | aufgehoben | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 7 Abs. 3<sup>bis</sup> | aufgehoben | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 8 Abs. 1 | aufgehoben | 2021/19-01 |
+| 22.12.2021 | 24.12.2021 | § 11 Abs. 1<sup>sexies</sup> | eingefügt | 2021/19-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.12.2021 | 04.12.2021 | Erstfassung | 2021/14-01 |
+| § 2 Abs. 1 | 22.12.2021 | 24.12.2021 | geändert | 2021/19-01 |
 | § 2 Abs. 1, lit. b) | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
 | § 2 Abs. 1, lit. b) | 10.12.2021 | 14.12.2021 | geändert | 2021/17-01 |
+| § 2 Abs. 2 | 22.12.2021 | 24.12.2021 | geändert | 2021/19-01 |
+| § 2 Abs. 3 | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
+| § 2 Abs. 4 | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
 | § 2a | 10.12.2021 | 14.12.2021 | eingefügt | 2021/17-01 |
+| § 3a | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
 | § 4 Abs. 2 | 08.12.2021 | 11.12.2021 | aufgehoben | 2021/16-01 |
 | § 5 Abs. 1 | 08.12.2021 | 11.12.2021 | aufgehoben | 2021/16-01 |
+| § 5 Abs. 2 | 22.12.2021 | 24.12.2021 | geändert | 2021/19-01 |
 | § 5 Abs. 3 | 03.12.2021 | 04.12.2021 | eingefügt | 2021/15-01 |
 | § 5 Abs. 3 | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
+| § 5 Abs. 3 | 22.12.2021 | 24.12.2021 | aufgehoben | 2021/19-01 |
 | § 6 Abs. 1 | 08.12.2021 | 11.12.2021 | aufgehoben | 2021/16-01 |
 | § 6 Abs. 2 | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
 | § 6 Abs. 3 | 08.12.2021 | 11.12.2021 | eingefügt | 2021/16-01 |
+| § 6 Abs. 3 | 22.12.2021 | 24.12.2021 | aufgehoben | 2021/19-01 |
 | § 7 Abs. 1, lit. a) | 08.12.2021 | 11.12.2021 | aufgehoben | 2021/16-01 |
 | § 7 Abs. 1, lit. b) | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
 | § 7 Abs. 1, lit. c) | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
 | § 7 Abs. 3 | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
 | § 7 Abs. 3<sup>bis</sup> | 08.12.2021 | 11.12.2021 | eingefügt | 2021/16-01 |
+| § 7 Abs. 3<sup>bis</sup> | 22.12.2021 | 24.12.2021 | aufgehoben | 2021/19-01 |
 | § 8 Abs. 1 | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
+| § 8 Abs. 1 | 22.12.2021 | 24.12.2021 | aufgehoben | 2021/19-01 |
 | § 11 Abs. 1<sup>bis</sup> | 03.12.2021 | 04.12.2021 | eingefügt | 2021/15-01 |
 | § 11 Abs. 1<sup>ter</sup> | 08.12.2021 | 11.12.2021 | eingefügt | 2021/16-01 |
 | § 11 Abs. 1<sup>quater</sup> | 10.12.2021 | 14.12.2021 | eingefügt | 2021/17-01 |
 | § 11 Abs. 1<sup>quinquies</sup> | 10.12.2021 | 14.12.2021 | eingefügt | 2021/17-01 |
+| § 11 Abs. 1<sup>sexies</sup> | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
