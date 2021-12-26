@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.20"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2021-12-24"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.20/versions/2300/show_as_json"
+version: "2021-12-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.20/versions/2301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der COVID-19-Epidemie
 
 (COVID-19-Verordnung)
 
-Vom 1. Juni 2021 (Stand 24. Dezember 2021)
+Vom 1. Juni 2021 (Stand 27. Dezember 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -59,6 +59,10 @@ beschliesst:
 
 ###### § 5 \* Massnahmen im Gesundheitsbereich
 
+<sup>1</sup> Spitäler sowie Alters- und Pflegeheime müssen den Zugang zu Innenbereichen für Besucherinnen und Besucher ab 16 Jahren auf Personen mit einem Zertifikat oder einem negativen Testnachweis beschränken. \*
+
+<sup>2</sup> Das Personal von Spitälern, Alters- und Pflegeheimen muss über ein Zertifikat verfügen oder sich regelmässig testen lassen. Die Institutionen dürfen zur Kontrolle die Gültigkeitsdauer der Zertifikate sowie die Testdaten erfassen. Tests haben mindestens zweimal wöchentlich zu erfolgen; bei Arbeitseinsätzen an einem oder zwei Tagen pro Woche beziehungsweise an drei Tagen pro Woche, sofern diese aufeinanderfolgen, genügt eine wöchentliche Testung. Der Zeitpunkt der Tests ist so zu wählen, dass sich ihre Gültigkeitsdauer über einen möglichst grossen Teil der Arbeitszeit erstreckt. \*
+
 <sup>3</sup> Besucherinnen und Besucher sowie das Personal in Spitälern, Alters- und Pflegeheimen müssen in allen Innenbereichen dieser Einrichtungen eine Gesichtsmaske tragen. Kinder vor ihrem 7. Geburtstag sind von der Maskentragepflicht ausgenommen. Für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können sowie in Restaurationsbetrieben gelten die Ausnahmen des Bundesrechts analog.
 
 <sup>4</sup> Spitäler müssen für einen stationären Aufenthalt eintretende Patientinnen und Patienten ohne Zertifikat auf eine Infektion mit dem Coronavirus testen. Bei einem positiven Ergebnis oder wenn der Test verweigert wird, sind angemessene Vorkehrungen zum Schutz der übrigen Patientinnen und Patienten zu treffen.
@@ -84,6 +88,8 @@ GS 2021/029
 | 07.12.2021 | 10.12.2021 | § 3 | aufgehoben | GS 2021/070 |
 | 07.12.2021 | 10.12.2021 | § 4 Abs. 1 | geändert | GS 2021/070 |
 | 21.12.2021 | 24.12.2021 | § 5 | eingefügt | GS 2021/076 |
+| 21.12.2021 | 27.12.2021 | § 5 Abs. 1 | eingefügt | GS 2021/076 |
+| 21.12.2021 | 27.12.2021 | § 5 Abs. 2 | eingefügt | GS 2021/076 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -100,6 +106,8 @@ GS 2021/029
 | § 4 | 30.11.2021 | 02.12.2021 | eingefügt | GS 2021/063 |
 | § 4 Abs. 1 | 07.12.2021 | 10.12.2021 | geändert | GS 2021/070 |
 | § 5 | 21.12.2021 | 24.12.2021 | eingefügt | GS 2021/076 |
+| § 5 Abs. 1 | 21.12.2021 | 27.12.2021 | eingefügt | GS 2021/076 |
+| § 5 Abs. 2 | 21.12.2021 | 27.12.2021 | eingefügt | GS 2021/076 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
