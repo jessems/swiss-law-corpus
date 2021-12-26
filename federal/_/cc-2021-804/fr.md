@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Ordonnance de l’OSAV du 3 décembre 2021 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2021-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20211204/fr/xml/fedlex-data-admin-ch-eli-cc-2021-804-20211204-fr-xml-1.xml"
+version: "2021-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20211227/fr/xml/fedlex-data-admin-ch-eli-cc-2021-804-20211227-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir <br>la propagation de l’influenza aviaire
 
-du 3 décembre 2021 (Etat le 4 décembre 2021)
+du 3 décembre 2021 (Etat le 27 décembre 2021)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -119,75 +119,7 @@ Annexe 1
 
 # Zones de protection et de surveillance
 
-Des zones de protection et de surveillance ont été délimitées dans les cantons ci-après:
-
-## 1. Canton d’Argovie
-
-Zones de surveillance:
-
-Fisibach
-
-Kaiserstuhl
-
-Rümikon
-
-## 2. Canton de Schaffhouse
-
-Zones de surveillance:
-
-Buchberg: tout le territoire communal
-
-Neunkirch: au sud de la ligne ferroviaire
-
-Rüdlingen: tout le territoire communal
-
-Trasadingen: au sud de la ligne ferroviaire
-
-Wilchingen, y c. Osterfingen: au sud de la ligne ferroviaire
-
-## 3. Canton de Zurich
-
-Zones de protection:
-
-Hüntwangen
-
-Wasterkingen
-
-Wil (ZH)
-
-Zones de surveillance:
-
-Bachs
-
-Berg am Irchel
-
-Bülach
-
-Eglisau
-
-Flaach
-
-Freienstein-Teufen
-
-Glattfelden
-
-Hochfelden
-
-Höri
-
-Marthalen: seulement la partie ouest de la commune (Ellikon am Rhein)
-
-Neerach
-
-Rafz
-
-Rheinau
-
-Rorbas
-
-Stadel
-
-Weiach
+Aucune zone de protection ou de surveillance ni aucun canton ou commune ne sont mentionnés.
 
 Annexe 2
 

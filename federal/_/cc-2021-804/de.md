@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Verordnung des BLV vom 3. Dezember 2021 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2021-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20211204/de/xml/fedlex-data-admin-ch-eli-cc-2021-804-20211204-de-xml-1.xml"
+version: "2021-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20211227/de/xml/fedlex-data-admin-ch-eli-cc-2021-804-20211227-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 3. Dezember 2021 (Stand am 4. Dezember 2021)
+vom 3. Dezember 2021 (Stand am 27. Dezember 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
-gestützt auf die Artikel 24 Absatz 3 Buchstabe a und 57 Absatz 2 Buchstabe b des Tierseuchengesetzes vom 1. Juli 1966[^1],<br>auf die Artikel 88 Absatz 1 und 122*f*Absätze 1 und 2 der Tierseuchenverordnung vom 27. Juni 1995[^2] (TSV) und<br>auf die Artikel 5 Absatz 4 und 25 Absatz 1 Buchstabe a der Verordnung <br>vom 18. November 2015[^3] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen,
+gestützt auf die Artikel 24 Absatz 3 Buchstabe a und 57 Absatz 2 Buchstabe b des Tierseuchengesetzes vom 1. Juli 1966[^1], <br>auf die Artikel 88 Absatz 1 und 122*f*Absätze 1 und 2 der Tierseuchenverordnung vom 27. Juni 1995[^2] (TSV) und <br>auf die Artikel 5 Absatz 4 und 25 Absatz 1 Buchstabe a der Verordnung <br>vom 18. November 2015[^3] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen,
 
 verordnet:
 
@@ -119,75 +119,7 @@ Anhang 1
 
 # Schutz- und Überwachungszonen
 
-In den folgenden Kantonen sind die folgenden Schutz- und Überwachungszonen festgelegt:
-
-## 1. Kanton Aargau
-
-Überwachungszonen:
-
-Fisibach
-
-Kaiserstuhl
-
-Rümikon
-
-## 2. Kanton Schaffhausen
-
-Überwachungszonen:
-
-Buchberg: ganzes Gemeindegebiet
-
-Neunkirch: südlich der Bahnlinie
-
-Rüdlingen: ganzes Gemeindegebiet
-
-Trasadingen: südlich der Bahnlinie
-
-Wilchingen, inkl. Osterfingen: südlich der Bahnlinie
-
-## 3. Kanton Zürich
-
-Schutzzonen:
-
-Hüntwangen
-
-Wasterkingen
-
-Wil (ZH)
-
-Überwachungszonen:
-
-Bachs
-
-Berg am Irchel
-
-Bülach
-
-Eglisau
-
-Flaach
-
-Freienstein-Teufen
-
-Glattfelden
-
-Hochfelden
-
-Höri
-
-Marthalen: nur der westliche Gemeindeteil (Ellikon am Rhein)
-
-Neerach
-
-Rafz
-
-Rheinau
-
-Rorbas
-
-Stadel
-
-Weiach
+Es sind keine Schutz- und Überwachungszonen und davon betroffenen Kantone und Gemeinden festgelegt.
 
 Anhang 2
 
