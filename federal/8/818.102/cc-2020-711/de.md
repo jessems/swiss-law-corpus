@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)"
 lang: "de"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211218/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211218-de-xml-1.xml"
+version: "2021-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211230/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211230-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die gesetzlichen Grundlagen <br>für Verordnungen des Bund
 
 (Covid-19-Gesetz)
 
-vom 25. September 2020 (Stand am 18. Dezember 2021)
+vom 25. September 2020 (Stand am 30. Dezember 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -592,9 +592,9 @@ Der Bund führt eine regelmässig aktualisierte Statistik über die im Rahmen de
 [^108]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2031 (AS 2021 878; BBl 2021 2515).
 [^109]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).
 [^110]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
-[^111]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^112]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^113]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^111]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2031 (AS 2020 5821; BBl 2020 8819). Berichtigung der RedK der BVers vom 22. Dez. 2021, publiziert am 30. Dez. 2021 (AS 2021 924).
+[^112]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2023 (AS 2020 5821; BBl 2020 8819). Berichtigung der RedK der BVers vom 22. Dez. 2021, publiziert am 30. Dez. 2021 (AS 2021 924).
+[^113]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2031 (AS 2020 5821; BBl 2020 8819). Berichtigung der RedK der BVers vom 22. Dez. 2021, publiziert am 30. Dez. 2021 (AS 2021 924).
 [^114]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
 [^115]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen), in Kraft vom 19. Juni 2021 bis zum 31. Dez. 2021 (AS 2021 354; BBl 2021 1093).
 [^116]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft vom 18. Dez. 2021 bis zum 31. Dez. 2022 (AS 2021 878; BBl 2021 2515).

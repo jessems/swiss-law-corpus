@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211218/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211218-fr-xml-1.xml"
+version: "2021-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211230/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211230-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (Etat le 18 décembre 2021)
+du 25 septembre 2020 (Etat le 30 décembre 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -594,9 +594,9 @@ La Confédération tient à jour une statistique relative aux aides apportées d
 [^112]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2031 (RO 2021 878; FF 2021 2515).
 [^113]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515).
 [^114]: La mod. peut-être consultée au RO 2020 3835.
-[^115]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^116]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
-[^117]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^115]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2031 (RO 2020 5821; FF 2020 8505). Erratum de la CdR de l’Ass. féd. du 22 déc. 2021, publié le 30 déc. 2021 (RO 2021 924).
+[^116]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2023 (RO 2020 5821; FF 2020 8505). Erratum de la CdR de l’Ass. féd. du 22 déc. 2021, publié le 30 déc. 2021 (RO 2021 924).
+[^117]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2031 (RO 2020 5821; FF 2020 8505). Erratum de la CdR de l’Ass. féd. du 22 déc. 2021, publié le 30 déc. 2021 (RO 2021 924).
 [^118]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
 [^119]: Introduit par le ch. I de la LF du 18 juin 2021 (Allocations pour perte de gain, sport et restrictions de capacité), en vigueur du 19 juin au 31 déc. 2021 (RO 2021 354; FF 2021 1093).
 [^120]: Introduit par le ch. I de la LF du 17 déc. 2021, en vigueur du 18 déc. 2021 au 31 déc. 2022 (RO 2021 878; FF 2021 2515).
