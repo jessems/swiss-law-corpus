@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Federal Act of 25 September 2020 on the Statutory Principles for Federal Council Ordinances on Combating the COVID-19 Epidemic (COVID-19 Act)"
 lang: "en"
-version: "2021-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211218/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211218-en-xml-1.xml"
+version: "2021-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20211230/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20211230-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act<br>on the Statutory Principles <br>for Federal Council Ordinances on
 
 (COVID-19 Act)
 
-of 25 September 2020 (Status as of 18 December 2021)
+of 25 September 2020 (Status as of 30 December 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -580,7 +580,7 @@ The Confederation shall keep regularly updated statistics on the financial assis
 [^94]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
 [^95]: In force until 31 Dec. 2022 (AS 2021 878 No II para. 2; BBl 2021 2515).
 [^96]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 to 31 Dec. 2022 (AS 2020 5821, 2021 878 No II para. 2; BBl 2020 8819, 2021 2515).
-[^97]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from Sept. 2020 to 31 Dec. 2022 (AS 2020 5821; 2021 878 No II para. 2; BBl 2020 8819; 2021 2515)
+[^97]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from Sept. 2020 to 31 Dec. 2022 (AS 2020 5821; 2021 878 No II para. 2; BBl 2020 8819; 2021 2515).
 [^98]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
 [^99]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
 [^100]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
@@ -594,9 +594,9 @@ The Confederation shall keep regularly updated statistics on the financial assis
 [^108]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2031 (AS 2021 878; BBl 2021 2515).
 [^109]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
 [^110]: The amendments may be consulted under AS 2020 3835.
-[^111]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
-[^112]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
-[^113]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
+[^111]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 until 31 Dec. 2031 (AS 2020 5821; BBl 2020 8819). Correction by the FA Drafting Committee of 22 Dec. 2021, published on 30 Dec. 2021 (AS 2021 924).
+[^112]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 19 Dec. 2020 until 31 Dec. 2023 (AS 2020 5821; BBl 2020 8819). Correction by the FA Drafting Committee of 22 Dec. 2021, published on 30 Dec. 2021 (AS 2021 924).
+[^113]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), ), in force from 19 Dec. 2020 until 31 Dec. 2031 (AS 2020 5821; BBl 2020 8819). Correction by the FA Drafting Committee of 22 Dec. 2021, published on 30 Dec. 2021 (AS 2021 924).
 [^114]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force since 19 Dec. 2020 (AS 2020 5821; BBl 2020 8819).
 [^115]: Inserted by No I of the FA of 18 June 2021 (Loss of Earnings Compensation, Sport and Capacity Restrictions), in force from 19 June 2021 to 31 Dec. 2021 (AS 2021 354; BBl 2021 1093).
 [^116]: Inserted by No I of the FA of 17 Dec. 2021, in force from 18 Dec. 2021 until 31 Dec. 2022 (AS 2021 878; BBl 2021 2515).
