@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49746/de"
+version: "2021-12-31"
+source: "https://www.lexfind.ch/tolv/211245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.450
 
 Gesetz über die Pensionskasse Graubünden (PKG)
-Vom 23. April 2013 (Stand 1. Januar 2015)
+Vom 23. April 2013 (Stand 31. Dezember 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -23,9 +23,10 @@ beschliesst:
 Art. 1
 Name, Rechtsform, Zweck
 1
-Die Pensionskasse Graubünden (Pensionskasse) ist eine selbstständige öffentlich-rechtliche Anstalt des Kantons Graubünden mit Sitz in Chur. Sie ist im Handelsregister des Kantons Graubünden eingetragen.
+Die Pensionskasse Graubünden (Pensionskasse) ist eine selbstständige öffentlichrechtliche Anstalt des Kantons Graubünden mit Sitz in Chur. Sie ist im Handelsregister des Kantons Graubünden eingetragen.
 2
-Sie bietet ihren Versicherten und deren Hinterlassenen Schutz gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
+Sie bietet ihren Versicherten und deren Hinterlassenen Schutz gegen die
+wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 Art. 2
 Aufsicht, Grosser Rat
 1
@@ -37,7 +38,7 @@ Art. 3
 Verwaltungskommission
 1
 Das oberste Organ der Pensionskasse ist die Verwaltungskommission. Sie besteht
-aus zehn Mitgliedern. Die fünf Vertreterinnen und Vertreter der Arbeitgebenden be stimmt die Regierung, wobei den Gemeinden mindestens ein Sitz zusteht. Die fünf
+aus zehn Mitgliedern. Die fünf Vertreterinnen und Vertreter der Arbeitgebenden bestimmt die Regierung, wobei den Gemeinden mindestens ein Sitz zusteht. Die fünf
 Vertreterinnen und Vertreter der Arbeitnehmenden werden von den Arbeitnehmenden gewählt.
 1)
 2)
@@ -176,6 +177,16 @@ Insbesondere können von den angeschlossenen Arbeitgebenden und den versicherten
 3
 
 Die Arbeitgebenden haben mindestens die Hälfte der Sanierungsbeiträge zu übernehmen. Die Sanierungsbeiträge zählen nicht zum Sparguthaben.
+Art. 12a *
+Garantie für laufende Renten
+1
+Der Kanton garantiert unbefristet alle am 31. Dezember 2021 laufenden Renten.
+Der zu diesem Zeitpunkt bestehende Rentnerbestand wird in einem geschlossenen
+Vorsorgewerk geführt. Zur Sicherung der laufenden Rentenzahlungen gewährt der
+Kanton der Pensionskasse für das geschlossene Vorsorgewerk zinslose und bedingt
+rückzahlbare Darlehen. Gewährte Darlehen sind soweit zurückzuzahlen, als der Deckungsgrad 100 Prozent übersteigt.
+2
+Die Regierung regelt die Einzelheiten in einem Vertrag mit der Pensionskasse.
 Art. 13
 Öffentliches Submissionsrecht
 1
@@ -211,21 +222,25 @@ Mit RB vom 15. Oktober 2013 auf den 1. Januar 2014 in Kraft gesetzt.
 Beschluss
 23.04.2013
 12.06.2014
+26.08.2021
 
 Inkrafttreten
 01.01.2014
 01.01.2015
+31.12.2021
 
 Element
 Erlass
 Art. 8 Abs. 1
+Art. 12a
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 AGS Fundstelle
--
+2021-045
 
 5
 
@@ -235,20 +250,24 @@ AGS Fundstelle
 Element
 Erlass
 Art. 8 Abs. 1
+Art. 12a
 
 6
 
 Beschluss
 23.04.2013
 12.06.2014
+26.08.2021
 
 Inkrafttreten
 01.01.2014
 01.01.2015
+31.12.2021
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 AGS Fundstelle
--
+2021-045

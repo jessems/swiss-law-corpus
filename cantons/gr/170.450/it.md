@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49746/it"
+version: "2021-12-31"
+source: "https://www.lexfind.ch/tolv/211245/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 170.450
 
 Legge sulla Cassa pensioni dei Grigioni (LCPG)
-del 23 aprile 2013 (stato 1 gennaio 2015)
+del 23 aprile 2013 (stato 31 dicembre 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2), visto il messaggio del Governo del
 15 gennaio 20133),
 decide:
@@ -81,7 +81,7 @@ Datori di lavoro affiliati
 1
 Il Cantone dei Grigioni e i suoi istituti autonomi di diritto pubblico, assicurano obbligatoriamente presso la Cassa pensioni i loro collaboratori.
 2
-La Banca Cantonale Grigione, i comuni, le corporazioni di comuni e altri enti di diritto pubblico sono considerati affiliati a titolo facoltativo.
+La Banca Cantonale Grigione, i comuni, le corporazioni di comuni e altri enti di di ritto pubblico sono considerati affiliati a titolo facoltativo.
 3
 La Commissione amministrativa può ammettere come affiliati a titolo facoltativo
 istituzioni di diritto privato che assolvono prevalentemente compiti pubblici.
@@ -179,6 +179,16 @@ quello minimo prescritto per gli interessi sull'avere a risparmio.
 3
 I datori di lavoro devono assumersi almeno la metà dei contributi di risanamento. I
 contributi di risanamento non fanno parte dell'avere a risparmio.
+Art. 12a *
+Garanzia per rendite in corso
+1
+Il Cantone garantisce a tempo indeterminato tutte le rendite in corso al 31 dicembre
+2021. L'effettivo di beneficiari di rendite in tale data viene gestito in una cassa di
+previdenza chiusa. A garanzia del pagamento delle rendite in corso, il Cantone concede alla Cassa pensioni mutui senza interessi e rimborsabili condizionalmente per
+la cassa di previdenza chiusa. I mutui concessi devono essere rimborsati se il grado
+di copertura supera il 100 per cento.
+2
+Il Governo disciplina i dettagli in un contratto con la Cassa pensioni.
 Art. 13
 Diritto sugli appalti pubblici
 1
@@ -214,21 +224,25 @@ Tabella modifiche - Secondo decisione
 Decisione
 23.04.2013
 12.06.2014
+26.08.2021
 
 Entrata in vigore
 01.01.2014
 01.01.2015
+31.12.2021
 
 Elemento
 atto normativo
 Art. 8 cpv. 1
+Art. 12a
 
 Cambiamento
 prima versione
 modifica
+introduzione
 
 Rimando AGS
--
+2021-045
 
 5
 
@@ -238,20 +252,24 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 8 cpv. 1
+Art. 12a
 
 6
 
 Decisione
 23.04.2013
 12.06.2014
+26.08.2021
 
 Entrata in vigore
 01.01.2014
 01.01.2015
+31.12.2021
 
 Cambiamento
 prima versione
 modifica
+introduzione
 
 Rimando AGS
--
+2021-045

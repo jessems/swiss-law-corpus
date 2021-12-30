@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49746/rm"
+version: "2021-12-31"
+source: "https://www.lexfind.ch/tolv/211245/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.450
 
 Lescha davart la cassa da pensiun dal Grischun (LCPG)
-dals 23-04-2013 (versiun dals 01-01-2015)
+dals 23-04-2013 (versiun dals 31-12-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -195,10 +195,22 @@ entaifer in termin adequat.
 2
 En spezial pon vegnir incassadas contribuziuns da sanaziun da las patrunas e dals
 patruns affiliads sco er da las persunas assicuradas, e per tschainsir ils dabuns da
-spargn po vegnir sutpassà il tschains minimal tenor la LPP 1).
+spargn po vegnir sutpassà il tschains minimal tenor la LPP1).
 3
 Las patrunas ed ils patruns ston surpigliar almain la mesadad da las contribuziuns
 da sanaziun. Las contribuziuns da sanaziun na quintan betg tar il dabun da spargn.
+Art. 12a *
+Garanzia per rentas currentas
+1
+Il chantun garantescha senza limitaziun da temp tut las rentas currentas dals 31 da
+december 2021. L'effectiv da persunas pensiunadas ch'è avant maun quel mument
+vegn manà en ina instituziun da provediment serrada. Per segirar ils pajaments da las
+rentas currentas conceda il chantun a la Cassa da pensiun, per l'instituziun da
+provediment serrada, emprests senza tschains ch'èn restituibels sut tschertas
+cundiziuns. Emprests concedids ston vegnir restituids uschenavant ch'il grad da
+cuvrida surpassa 100 pertschient.
+2
+La Regenza regla ils detagls en in contract cun la Cassa da pensiun.
 Art. 13
 Dretg da submissiun public
 1
@@ -215,6 +227,16 @@ Aboliziun dal dretg vertent
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la cassa da
 pensiun chantunala dal Grischun (LCPG) dals 16 da zercladur 2005.
+
+1)
+2)
+
+4
+
+CS 831.40
+DG 370.100
+
+170.450
 Art. 16
 Referendum ed entrada en vigur
 1
@@ -222,19 +244,15 @@ Questa lescha è suttamessa al referendum facultativ 3).
 2
 La regenza fixescha il termin da l'entrada en vigur 4) da questa lescha.
 
-1)
-2)
 3)
 
 4)
 
-4
-
-CS 831.40
-DG 370.100
 Il termin da referendum è scadì ils 31 da fanadur 2013. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
 messa en vigur cun CR dals 15 d'october 2013 per il 1. da schaner 2014
+
+5
 
 170.450
 
@@ -242,23 +260,27 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 23-04-2013
 12-06-2014
+26-08-2021
+
+6
 
 Entrada en vigur
 01-01-2014
 01-01-2015
+31-12-2021
 
 Element
 relasch
 Art. 8 al. 1
+Art. 12a
 
 Modificaziun
 emprima versiun
 midada
+integraziun
 
 Publicaziun en la CUL
--
-
-5
+2021-045
 
 170.450
 
@@ -266,20 +288,24 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 8 al. 1
-
-6
+Art. 12a
 
 Conclus
 23-04-2013
 12-06-2014
+26-08-2021
 
 Entrada en vigur
 01-01-2014
 01-01-2015
+31-12-2021
 
 Modificaziun
 emprima versiun
 midada
+integraziun
 
 Publicaziun en la CUL
--
+2021-045
+
+7
