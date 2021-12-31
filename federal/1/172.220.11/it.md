@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2001-124-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-124-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza quadro<br>relativa alla legge sul personale federale
 
 (Ordinanza quadro LPers)
 
-del 20 dicembre 2000 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 20 dicembre 2000 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -107,46 +107,41 @@ Fanno rapporto:
 
 ###### Art. 5 Personale sottoposto al diritto delle obbligazioni (art. 6 cpv. 5 e 6 LPers)
 
-<sup>1</sup> I datori di lavoro possono sottoporre il loro personale ausiliario, i loro stagisti nonché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)[^19].
+<sup>1</sup> I datori di lavoro possono sottoporre i loro stagisti, i loro dottorandi, i loro postdottorandi, il loro personale ausiliario nonché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)[^19].[^20]
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> ...[^21]
 
-<sup>3</sup> Le FFS convengono con le associazioni del personale gli standard minimi in materia sociale e di diritto del lavoro per il personale sottoposto al CO. Ne sono esclusi i quadri superiori. Il Consiglio dei PF disciplina gli standard minimi nelle sue disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il rendiconto è disciplinato nell’articolo 4.[^21]
+<sup>3</sup> Le FFS convengono con le associazioni del personale gli standard minimi in materia sociale e di diritto del lavoro per il personale sottoposto al CO. Ne sono esclusi i quadri superiori. Il Consiglio dei PF disciplina gli standard minimi nelle sue disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il rendiconto è disciplinato nell’articolo 4.[^22]
 
 <sup>3bis</sup>
 
-Le FFS possono sottoporre in particolare il personale seguente al CO:[^22]
+Le FFS possono sottoporre in particolare il personale seguente al CO:[^23]
 
 - a. i quadri superiori;
 - b. i quadri di livello alto;
 - c. i quadri di livello medio, per quanto giustificato dall’incidenza sul risultato finanziario, dalla responsabilità gestionale e dalla responsabilità specialistica;
-- d. le persone che devono soddisfare requisiti speciali, segnatamente nel campo dell’informatica e in settori chiave.[^23]
+- d. le persone che devono soddisfare requisiti speciali, segnatamente nel campo dell’informatica e in settori chiave.[^24]
 
-<sup>3ter</sup> La Posta e le FFS disciplinano le condizioni di assunzione di tale personale tenendo conto del mercato del lavoro. Coinvolgono le associazioni del personale che rappresentano gli impiegati di cui al capoverso 3<sup>bis</sup> lettere b, c e d nell’elaborazione delle condizioni di assunzione di tali categorie di personale.[^24]
+<sup>3ter</sup> La Posta e le FFS disciplinano le condizioni di assunzione di tale personale tenendo conto del mercato del lavoro. Coinvolgono le associazioni del personale che rappresentano gli impiegati di cui al capoverso 3<sup>bis</sup> lettere b, c e d nell’elaborazione delle condizioni di assunzione di tali categorie di personale.[^25]
 
-<sup>4</sup>
+<sup>4</sup> ...[^26]
 
-L’Istituto universitario federale per la formazione professionale può sottoporre il personale seguente al CO:
-
-- a. dottorandi che occupano un posto di promozione scientifica;
-- b. postdottorandi che occupano un posto finanziato con fondi di terzi.[^25]
-
-###### Art. 6 Rapporti di lavoro di durata determinata (art. 9 LPers)[^26]
+###### Art. 6 Rapporti di lavoro di durata determinata (art. 9 LPers)[^27]
 
 <sup>1</sup>
 
-L’articolo 9 LPers sui rapporti di lavoro di durata determinata non si applica:[^27]
+L’articolo 9 LPers sui rapporti di lavoro di durata determinata non si applica:[^28]
 
 - a. agli assistenti e agli assistenti in capo dei PF né ad altri impiegati dei PF che esercitano una funzione simile;
-- a<sup>bis</sup>.[^28] agli assistenti dell’Accademia militare (ACMIL) presso il PFZ; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di cinque anni;
+- a<sup>bis</sup>.[^29] agli assistenti dell’Accademia militare (ACMIL) presso il PFZ; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di cinque anni;
 - b. agli impiegati che lavorano in progetti d’insegnamento e di ricerca né a persone che collaborano a progetti finanziati da terzi;
-- b<sup>bis</sup>.[^29] agli impiegati che lavorano in progetti il cui finanziamento è limitato nel tempo;
-- c.[^30] ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
-- c<sup>bis</sup>.[^31] ai sostituti dei comandanti delle divisioni territoriali dell’esercito; il rapporto di lavoro di durata determinata può essere prorogato fino a un massimo di cinque anni;
-- d.[^32] ai militari a contratto temporaneo; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di cinque anni;
-- e.[^33] ai militari a contratto temporaneo nella funzione di sportivi di punta; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
-- f.[^34] al personale impiegato per la promozione civile della pace, il rafforzamento dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe straniere all’estero; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
-- g.[^35] al rimanente personale dei dipartimenti e della Cancelleria federale impiegato all’estero; il rapporto di lavoro di durata determinata può essere prorogato fino a un massimo di cinque anni.
+- b<sup>bis</sup>.[^30] agli impiegati che lavorano in progetti il cui finanziamento è limitato nel tempo;
+- c.[^31] ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
+- c<sup>bis</sup>.[^32] ai sostituti dei comandanti delle divisioni territoriali dell’esercito; il rapporto di lavoro di durata determinata può essere prorogato fino a un massimo di cinque anni;
+- d.[^33] ai militari a contratto temporaneo; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di cinque anni;
+- e.[^34] ai militari a contratto temporaneo nella funzione di sportivi di punta; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
+- f.[^35] al personale impiegato per la promozione civile della pace, il rafforzamento dei diritti dell’uomo, l’aiuto umanitario e l’istruzione di truppe straniere all’estero; il rapporto di lavoro di durata determinata può essere prorogato fino ad un massimo di dieci anni;
+- g.[^36] al rimanente personale dei dipartimenti e della Cancelleria federale impiegato all’estero; il rapporto di lavoro di durata determinata può essere prorogato fino a un massimo di cinque anni.
 
 <sup>2</sup> I datori di lavoro tengono un elenco dei rapporti di lavoro secondo il capoverso 1. Essi rendono conto di detti rapporti di lavoro secondo l’articolo 4.
 
@@ -161,11 +156,11 @@ I datori di lavoro possono ridurre questo ammontare come segue:
 - a. del 20 per cento al massimo per gli impiegati di meno di 18 anni;
 - b. del 50 per cento al massimo per gli impiegati che seguono la loro formazione presso la Confederazione.
 
-###### Art. 8[^36] Vacanze (art. 17a LPers)
+###### Art. 8[^37] Vacanze (art. 17a LPers)
 
-La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO[^37].
+La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO[^38].
 
-###### Art. 9[^38] Congedo parentale[^39] (art. 17a cpv. 4 LPers)
+###### Art. 9[^39] Congedo parentale[^40] (art. 17a cpv. 4 LPers)
 
 <sup>1</sup>
 
@@ -174,15 +169,15 @@ Alla nascita del figlio, l’impiegata beneficia di un congedo pagato o parzialm
 - a. almeno 98 giorni se il giorno del parto non ha ancora terminato il suo primo anno di servizio;
 - b. almeno quattro mesi se ha al suo attivo più di un anno di servizio.
 
-<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 25 settembre 1952[^40] sulle indennità di perdita di guadagno o delle leggi cantonali.
+<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 25 settembre 1952[^41] sulle indennità di perdita di guadagno o delle leggi cantonali.
 
-<sup>3</sup> Alla nascita del figlio, al padre è accordato un congedo pagato di almeno cinque giorni lavorativi.[^41]
+<sup>3</sup> Alla nascita del figlio, al padre è accordato un congedo pagato di almeno cinque giorni lavorativi.[^42]
 
-<sup>4</sup> In caso di interruzione del lavoro dovuta ad accoglimento di bambini in tenera età per curarli ed educarli in vista di un’adozione futura è accordato un congedo pagato di almeno cinque giorni lavorativi.[^42]
+<sup>4</sup> In caso di interruzione del lavoro dovuta ad accoglimento di bambini in tenera età per curarli ed educarli in vista di un’adozione futura è accordato un congedo pagato di almeno cinque giorni lavorativi.[^43]
 
-###### Art. 10[^43] Assegni familiari e prestazioni integrative
+###### Art. 10[^44] Assegni familiari e prestazioni integrative
 
-<sup>1</sup> Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del 24 marzo 2006[^44] sugli assegni familiari (LAFam).
+<sup>1</sup> Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del 24 marzo 2006[^45] sugli assegni familiari (LAFam).
 
 <sup>2</sup> Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni esecutive relative alla LPers. La LAFam è applicabile per analogia alle prestazioni integrative.
 
@@ -192,7 +187,7 @@ L’importo annuo dell’assegno familiare, sommato alle prestazioni integrative
 
 - a. 3800 franchi per il primo figlio che ha diritto all’assegno;
 - b. 2400 franchi per ogni ulteriore figlio che ha diritto all’assegno;
-- c.[^45] 3000 franchi per ogni ulteriore figlio che ha diritto all’assegno, ha compiuto il quindicesimo anno d’età e segue una formazione.
+- c.[^46] 3000 franchi per ogni ulteriore figlio che ha diritto all’assegno, ha compiuto il quindicesimo anno d’età e segue una formazione.
 
 <sup>4</sup> Il diritto alle prestazioni integrative cessa con l’estinzione del diritto all’assegno familiare.
 
@@ -208,9 +203,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2001.
 [^6]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
 [^7]: Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 [^8]: Introdotto dall’all. n. 2 all’O del 14 set. 2005 sull’IUFFP (RU 2005 4607). Nuovo testo giusta l’all n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
-[^9]: Introdotto dall’all. n. 3 all’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
-[^10]: Introdotto dall’all. n. 3 all’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
-[^11]: Introdotto dall’all. n. 3 all’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione (RU 2007 2235). Abrogato dall n. II dell’O del 27 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 575).
+[^9]: Introdotto dall’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
+[^10]: Introdotto dall’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
+[^11]: Introdotto dall’all. n. 3 dell’O del 2 mag. 2007 concernente l’organo paritetico della cassa di previdenza della Confederazione (RU 2007 2235). Abrogato dall n. II dell’O del 27 gen. 2016, con effetto dal 1° mar. 2016 (RU 2016 575).
 [^12]: Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
 [^13]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 [^14]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5099).
@@ -219,29 +214,30 @@ La presente ordinanza entra in vigore il 1° gennaio 2001.
 [^17]: Abrogata dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 [^18]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 [^19]: RS 220
-[^20]: Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
-[^21]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
+[^20]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 842).
+[^21]: Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1511).
 [^22]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
-[^23]: Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
-[^24]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
-[^25]: Nuovo testo giusta il n. II dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 575).
-[^26]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^23]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ott. 2012 sull’organizzazione della Posta Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
+[^24]: Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 240). Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
+[^25]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2209).
+[^26]: Abrogato dall’art 5 cpv. 2 dell’O del 18 giu. 2021 sulla SUFFP, con effetto dal 1° gen. 2022 (RU 2021 405).
 [^27]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^28]: Introdotta dall’art. 15 cpv. 2 dell’O del 6 set. 2017 concernente l’Accademia militare presso il Politecnico federale di Zurigo e la formazione degli ufficiali di professione, in vigore dal 1° ott. 2017 (RU 2017 4877).
-[^29]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^30]: Introdotta dal n. I dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2819).
-[^31]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).
-[^32]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^28]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^29]: Introdotta dall’art. 15 cpv. 2 dell’O del 6 set. 2017 concernente l’Accademia militare presso il Politecnico federale di Zurigo e la formazione degli ufficiali di professione, in vigore dal 1° ott. 2017 (RU 2017 4877).
+[^30]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^31]: Introdotta dal n. I dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2819).
+[^32]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).
 [^33]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
 [^34]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^35]: Introdotta dal n. I dell’O del 1° mag. 2013 (RU 2013 1511). Nuovo testo giusta il n. I dell’O del 24 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4007).
-[^36]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^37]: RS 220
-[^38]: Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di maternità nella legislazione sul personale federale, in vigore dal 1° lug. 2005 (RU 2005 2479).
-[^39]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^40]: RS 834.1
-[^41]: Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^35]: Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^36]: Introdotta dal n. I dell’O del 1° mag. 2013 (RU 2013 1511). Nuovo testo giusta il n. I dell’O del 24 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4007).
+[^37]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^38]: RS 220
+[^39]: Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di maternità nella legislazione sul personale federale, in vigore dal 1° lug. 2005 (RU 2005 2479).
+[^40]: Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^41]: RS 834.1
 [^42]: Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
-[^43]: Nuovo testo giusta l’all. n. 1 dell’O del 31 ott. 2007 sugli assegni familiari, in vigore dal 1° gen. 2009, in vigore dal 1° gen. 2009 (RU 2008 145).
-[^44]: RS 836.2
-[^45]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).
+[^43]: Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1511).
+[^44]: Nuovo testo giusta l’all. n. 1 dell’O del 31 ott. 2007 sugli assegni familiari, in vigore dal 1° gen. 2009, in vigore dal 1° gen. 2009 (RU 2008 145).
+[^45]: RS 836.2
+[^46]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5393).

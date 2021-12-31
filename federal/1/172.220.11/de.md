@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2001-124-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-124-20220101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Rahmenverordnung <br>zum Bundespersonalgesetz
 
 (Rahmenverordnung BPG)
 
-vom 20. Dezember 2000 (Stand am 1. Januar 2021)
+vom 20. Dezember 2000 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -35,7 +35,7 @@ verordnet:
 
 <sup>2</sup> Der ETH-Rat regelt die für das Personal des ETH-Bereichs erforderlichen sozialen und arbeitsrechtlichen Mindeststandards in Ausführungsbestimmungen. Er kann die Regelung von Einzelheiten den Leitungen der ETH und der Forschungsanstalten übertragen.
 
-<sup>3</sup> ...[^7]
+<sup>3</sup> …[^7]
 
 <sup>4</sup> Der ETH-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die Organisation des paritätischen Organs für das Vorsorgewerk des ETH-Bereichs. Bei gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen gemeinsam fest.[^8]
 
@@ -43,7 +43,7 @@ verordnet:
 
 <sup>6</sup> Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der Kassenkommission von PUBLICA festgelegt.[^10]
 
-<sup>7</sup> ...[^11]
+<sup>7</sup> …[^11]
 
 ###### Art. 2a[^12] Arbeitgeberin PUBLICA (Art. 3 Abs. 2 und 32e Abs. 3 BPG)
 
@@ -99,7 +99,7 @@ Bericht erstatten:
 - a.[^15] die Schweizerischen Bundesbahnen (SBB) dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK);
 - b. der ETH-Rat dem Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^16];
 - c. die Einheiten der zentralen und der dezentralen Bundesverwaltung dem Departement, dem sie zugeordnet sind, beziehungsweise der Bundeskanzlei;
-- d.[^17] ...
+- d.[^17] …
 
 <sup>5</sup> Die Departemente und die Bundeskanzlei liefern dem Eidgenössischen Personalamt die für das Reporting nötigen Angaben. Das Personalamt wertet die Angaben strategieorientiert aus und schafft Bezüge zur Entwicklung in Wirtschaft und Gesellschaft, damit der Bundesrat eine vorausschauende Personalpolitik betreiben kann.
 
@@ -107,46 +107,41 @@ Bericht erstatten:
 
 ###### Art. 5 Dem Obligationenrecht unterstelltes Personal (Art. 6 Abs. 5 und 6 BPG)
 
-<sup>1</sup> Die Arbeitgeber können ihr Aushilfspersonal, ihre Praktikantinnen und Praktikanten sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht[^19] unterstellen.
+<sup>1</sup> Die Arbeitgeber können ihre Praktikantinnen und Praktikanten, ihre Doktorandinnen und Doktoranden, ihre Postdoktorandinnen und Postdoktoranden, ihr Aushilfspersonal sowie ihre Heimarbeiterinnen und Heimarbeiter dem Obligationenrecht[^19] unterstellen.[^20]
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> …[^21]
 
-<sup>3</sup> Die SBB vereinbaren die sozialen und arbeitsrechtlichen Mindeststandards für das dem Obligationenrecht unterstehende Personal mit den Personalverbänden. Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in seinen Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting richtet sich nach Artikel 4.[^21]
+<sup>3</sup> Die SBB vereinbaren die sozialen und arbeitsrechtlichen Mindeststandards für das dem Obligationenrecht unterstehende Personal mit den Personalverbänden. Ausgenommen ist das oberste Kader. Der ETH-Rat regelt diese Mindeststandards in seinen Ausführungsbestimmungen nach Artikel 2 Absätze 2 und 3. Das Reporting richtet sich nach Artikel 4.[^22]
 
 <sup>3bis</sup>
 
-Die SBB können insbesondere das folgende Personal dem Obligationenrecht unterstellen:[^22]
+Die SBB können insbesondere das folgende Personal dem Obligationenrecht unterstellen:[^23]
 
 - a. oberstes Kader;
 - b. oberes Kader;
 - c. mittleres Kader, soweit dies vom Einfluss auf den finanziellen Erfolg sowie von der Führungs- und Fachverantwortung her gerechtfertigt ist;
-- d. Personen, an die spezielle Anforderungen gestellt werden, namentlich in der Informatik und in Schlüsselbereichen.[^23]
+- d. Personen, an die spezielle Anforderungen gestellt werden, namentlich in der Informatik und in Schlüsselbereichen.[^24]
 
-<sup>3ter</sup> Sie regeln die Anstellungsbedingungen dieses Personals unter Berücksichtigung des Arbeitsmarktes. Sie beteiligen die Personalverbände, die Angestellte nach Absatz 3<sup>bis</sup> Buchstabe b, c oder d vertreten, an der Erarbeitung der Anstellungsbedingungen dieser Personalkategorien.[^24]
+<sup>3ter</sup> Sie regeln die Anstellungsbedingungen dieses Personals unter Berücksichtigung des Arbeitsmarktes. Sie beteiligen die Personalverbände, die Angestellte nach Absatz 3<sup>bis</sup> Buchstabe b, c oder d vertreten, an der Erarbeitung der Anstellungsbedingungen dieser Personalkategorien.[^25]
 
-<sup>4</sup>
+<sup>4</sup> …[^26]
 
-Das Eidgenössische Hochschulinstitut für Berufsbildung kann folgendes Personal dem Obligationenrecht unterstellen:
-
-- a. Doktorandinnen und Doktoranden auf wissenschaftlichen Förderstellen;
-- b. Postdoktorandinnen und Postdoktoranden auf drittmittelfinanzierten Stellen.[^25]
-
-###### Art. 6 Befristete Arbeitsverhältnisse (Art. 9 BPG)[^26]
+###### Art. 6 Befristete Arbeitsverhältnisse (Art. 9 BPG)[^27]
 
 <sup>1</sup>
 
-Artikel 9 BPG über die Befristung der Arbeitsverhältnisse gilt nicht für:[^27]
+Artikel 9 BPG über die Befristung der Arbeitsverhältnisse gilt nicht für:[^28]
 
 - a. die Assistentinnen und Assistenten sowie die Oberassistentinnen und Oberassistenten der ETH und für weitere Angestellte der ETH mit gleichartiger Funktion;
-- a<sup>bis</sup>.[^28] die Assistentinnen und Assistenten der Militärakademie (MILAK) an der ETH Zürich; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
+- a<sup>bis</sup>.[^29] die Assistentinnen und Assistenten der Militärakademie (MILAK) an der ETH Zürich; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
 - b. die Angestellten in Lehr- und Forschungsprojekten sowie für Personen in Projekten, die mit Drittmitteln finanziert werden;
-- b<sup>bis</sup>.[^29] die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert werden;
-- c.[^30] die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-- c<sup>bis</sup>.[^31] die Stellvertreterinnen und Stellvertreter der Kommandantinnen und Kommandanten der Territorialdivisionen der Armee; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
-- d.[^32] die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
-- e.[^33] die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-- f.[^34] das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen im Ausland eingesetzt wird; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
-- g.[^35] das übrige im Ausland eingesetzte Personal der Departemente und der Bundeskanzlei; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden.
+- b<sup>bis</sup>.[^30] die Angestellten in Projekten, die mit zeitlich befristeten Mitteln finanziert werden;
+- c.[^31] die Angehörigen des Armee-Aufklärungsdetachements; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
+- c<sup>bis</sup>.[^32] die Stellvertreterinnen und Stellvertreter der Kommandantinnen und Kommandanten der Territorialdivisionen der Armee; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
+- d.[^33] die Zeitmilitärs; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden;
+- e.[^34] die Zeitmilitärs in der Funktion Spitzensportler oder Spitzensportlerin; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
+- f.[^35] das Personal, das für die Friedensförderung, die Stärkung der Menschenrechte, die humanitäre Hilfe und die Ausbildung von ausländischen Truppen im Ausland eingesetzt wird; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von zehn Jahren verlängert werden;
+- g.[^36] das übrige im Ausland eingesetzte Personal der Departemente und der Bundeskanzlei; das befristete Arbeitsverhältnis kann bis zu einer Maximaldauer von fünf Jahren verlängert werden.
 
 <sup>2</sup> Die Arbeitgeber führen über die Arbeitsverhältnisse nach Absatz 1 eine Liste. Sie erstatten über die Arbeitsverhältnisse nach Absatz 1 Bericht nach Artikel 4.
 
@@ -161,11 +156,11 @@ Die Arbeitgeber können diesen Betrag wie folgt kürzen:
 - a. um höchstens 20 Prozent für die unter 18-jährigen Angestellten;
 - b. um höchstens 50 Prozent für die Angestellten während ihrer im Bundesdienst absolvierten Ausbildung.
 
-###### Art. 8[^36] Ferien (Art. 17a BPG)
+###### Art. 8[^37] Ferien (Art. 17a BPG)
 
-Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts[^37].
+Der Mindestanspruch auf Ferien richtet sich nach den Artikeln 329 ff. des Obligationenrechts[^38].
 
-###### Art. 9[^38] Elternurlaub[^39] (Art. 17a Abs. 4 BPG)[^40]
+###### Art. 9[^39] Elternurlaub[^40] (Art. 17a Abs. 4 BPG)[^41]
 
 <sup>1</sup>
 
@@ -174,15 +169,15 @@ Bei der Geburt eines Kindes erhält die Arbeitnehmerin einen bezahlten oder teil
 - a. mindestens 98 Tagen, wenn sie am Tag der Geburt das erste Dienstjahr noch nicht vollendet hat;
 - b. mindestens 4 Monaten bei mehr als einem Dienstjahr.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. September 1952[^41] oder kantonaler Gesetze.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Erwerbsersatzgesetzes vom 25. September 1952[^42] oder kantonaler Gesetze.
 
-<sup>3</sup> Bei der Geburt eines Kindes wird dem Vater ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^42]
+<sup>3</sup> Bei der Geburt eines Kindes wird dem Vater ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^43]
 
-<sup>4</sup> Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erziehung zwecks späterer Adoption wird ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^43]
+<sup>4</sup> Bei Arbeitsaussetzung wegen Aufnahme von Kleinkindern zur Pflege und Erziehung zwecks späterer Adoption wird ein bezahlter Urlaub von mindestens fünf Arbeitstagen gewährt.[^44]
 
-###### Art. 10[^44] Familienzulagen und ergänzende Leistungen
+###### Art. 10[^45] Familienzulagen und ergänzende Leistungen
 
-<sup>1</sup> Der Arbeitgeber richtet der angestellten Person die Familienzulage nach dem Familienzulagengesetz vom 24. März 2006[^45] (FamZG) aus.
+<sup>1</sup> Der Arbeitgeber richtet der angestellten Person die Familienzulage nach dem Familienzulagengesetz vom 24. März 2006[^46] (FamZG) aus.
 
 <sup>2</sup> Ist die Familienzulage tiefer als der massgebende Betrag nach Absatz 3, so richtet der Arbeitgeber der angestellten Person ergänzende Leistungen gemäss Ausführungsbestimmungen zum BPG aus. Das FamZG ist auf die ergänzenden Leistungen sinngemäss anwendbar.
 
@@ -192,7 +187,7 @@ Die Familienzulage und die ergänzenden Leistungen betragen zusammen pro Jahr mi
 
 - a. 3800 Franken für das erste zulagenberechtigte Kind;
 - b. 2400 Franken für jedes weitere zulagenberechtigte Kind;
-- c.[^46] 3000 Franken für jedes weitere zulagenberechtigte Kind, welches das 15. Altersjahr vollendet hat und in Ausbildung steht.
+- c.[^47] 3000 Franken für jedes weitere zulagenberechtigte Kind, welches das 15. Altersjahr vollendet hat und in Ausbildung steht.
 
 <sup>4</sup> Der Anspruch auf ergänzende Leistungen erlischt mit dem Anspruch auf die Familienzulage.
 
@@ -219,30 +214,31 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 [^17]: Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1511).
 [^18]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 [^19]: SR 220
-[^20]: Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1511).
-[^21]: Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6089).
+[^20]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 842).
+[^21]: Aufgehoben durch Ziff. I der V vom 1. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1511).
 [^22]: Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6089).
-[^23]: Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240). Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
-[^24]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
-[^25]: Fassung gemäss Ziff. II der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 575).
-[^26]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^23]: Fassung gemäss Anhang Ziff. 1 der Postorganisationsverordnung vom 24. Okt. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6089).
+[^24]: Eingefügt durch Ziff. I der V vom 18. Dez. 2002 (AS 2003 240). Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
+[^25]: Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010 (AS 2010 2209).
+[^26]: Aufgehoben durch Art. 5 Abs. 2 der EHB-Verordnung vom 18. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 405).
 [^27]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^28]: Eingefügt durch Art. 15 Abs. 2 der V vom 6. Sept. 2017 über die Militärakademie an der ETH Zürich und über die Ausbildung der Berufsoffiziere, in Kraft seit 1. Okt. 2017 (AS 2017 4877).
-[^29]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^30]: Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 2819).
-[^31]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5393).
-[^32]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^28]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^29]: Eingefügt durch Art. 15 Abs. 2 der V vom 6. Sept. 2017 über die Militärakademie an der ETH Zürich und über die Ausbildung der Berufsoffiziere, in Kraft seit 1. Okt. 2017 (AS 2017 4877).
+[^30]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^31]: Eingefügt durch Ziff. I der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 2819).
+[^32]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5393).
 [^33]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
 [^34]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^35]: Eingefügt durch Ziff. I der V vom 1. Mai 2013 (AS 2013 1511). Fassung gemäss Ziff. I der V vom 24. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4007).
-[^36]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^37]: SR 220
-[^38]: Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2005 (AS 2005 2479).
-[^39]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^35]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^36]: Eingefügt durch Ziff. I der V vom 1. Mai 2013 (AS 2013 1511). Fassung gemäss Ziff. I der V vom 24. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4007).
+[^37]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^38]: SR 220
+[^39]: Fassung gemäss Ziff. I 1 der V vom 10. Juni 2005 über die Einführung der Mutterschaftsentschädigung im Bundespersonalrecht, in Kraft seit 1. Juli 2005 (AS 2005 2479).
 [^40]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^41]: SR 834.1
-[^42]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^41]: Fassung gemäss Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^42]: SR 834.1
 [^43]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
-[^44]: Fassung gemäss Anhang Ziff. 1 der Familienzulagenverordnung vom 31. Okt. 2007, in Kraft seit 1. Jan. 2009 (AS 2008 145).
-[^45]: SR 836.2
-[^46]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5393).
+[^44]: Eingefügt durch Ziff. I der V vom 1. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1511).
+[^45]: Fassung gemäss Anhang Ziff. 1 der Familienzulagenverordnung vom 31. Okt. 2007, in Kraft seit 1. Jan. 2009 (AS 2008 145).
+[^46]: SR 836.2
+[^47]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5393).
