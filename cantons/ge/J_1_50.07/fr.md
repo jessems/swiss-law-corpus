@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 1 50.07"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur de la mécatronique"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201575/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32069"
 format: "pdf"
 ---
 
 rsGE J 1 50.07: Contrat-type de travail avec salaires minimaux impératifs pour le ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -68,10 +69,10 @@ tous les travailleurs, y compris les apprentis et les travailleurs dont les serv
 travaux relevant de la mécatronique dans les entreprises, secteurs et parties d’entreprises mentionnés cidessus, et ce quels que soient leur mode de rémunération et leur qualification professionnelle.
 2 Le contrat-type de travail ne s'applique pas :
 – aux cadres exerçant une fonction dirigeante élevée;
-– aux stagiaires encadrés-es par une institution de formation reconnue;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.07: Contrat-type de travail avec salaires minimaux impératifs pour le ...
+– aux stagiaires encadrés-es par une institution de formation reconnue;
 – aux travailleurs-euses soumis à une convention collective de travail étendue à Genève dans le secteur du
 bâtiment, notamment celle de la métallurgie du bâtiment;
 – aux travailleurs-euses soumis à la convention collective nationale de travail étendue pour l’artisanat du
@@ -84,233 +85,300 @@ Obligations de l’employeur
 
 Art. 2
 Salaires (art. 322 et 360a CO)
-1 Les salaires minimaux mensuels bruts versés 13 fois l'an, pour une durée hebdomadaire de travail de 40 h 00,
-sont les suivants :
-Catégories par
-niveau de formation
-requis
-Collaborateur- A1
-trice-s sans
-A2
-CFC
-A3
-A4
-Collaborateur- B1
-trice-s avec
-B2
-CFC
-B3
-B4
-Collaborateur- C1
-trice-s
-C2
-niveau Ecoles
-C3
-supérieures ES
-C4
-Ingénieur-e-s
-D1
-universitaire-s D2
-ou HES 180
-D3
-ECTS
-D4
-(Bachelor)
+1 Les salaires minimaux bruts, pour une durée hebdomadaire de travail de 40 h 00, sont les suivants :
+Collaborateur-trice-s sans CFC
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+Moins d’un an d’expérience
 
-Expérience
-professionnelle
+4 272,67
 
-fr./mois
-fr./
-x 13
-annuel
+3 944,00
 
-fr./
-horaire
+24,65
 
-Moins d'1 an
-De 1 à 4 ans
-De 5 à 10 ans
-Plus de 10 ans
-Moins d'1 an
-De 1 à 4 ans
-De 5 à 10 ans
-Plus de 10 ans
-Moins d'1 an
-De 1 à 4 ans
-De 5 à 10 ans
-Plus de 10 ans
-Moins d'1 an
-De 1 à 4 ans
-De 5 à 10 ans
-Plus de 10 ans
+De 1 à 4 ans d’expérience
 
-3 897
-4 197
-4 340
-4 540
-4 540
-4 790
-4 990
-5 290
-5 290
-5 540
-5 990
-6 440
-5 490
-5 990
-6 490
-7 090
+4 597,67
 
-50 661
-54 561
-56 420
-59 020
-59 020
-62 270
-64 870
-68 770
-68 770
-72 020
-77 870
-83 720
-71 370
-77 870
-84 370
-92 170
+4 244,00
 
-22,48
-24,21
-25,04
-26,19
-26,19
-27,64
-28,79
-30,52
-30,52
-31,96
+26,53
+
+De 5 à 10 ans d’expérience
+
+4 745,00
+
+4 380,00
+
+27,38
+
+Plus de 10 ans d’expérience
+
+4 961,67
+
+4 580,00
+
+28,63
+
+Collaborateur-trice-s avec CFC
+Catégories salariales
+fr. x 12
+
+fr. x 13
+
+fr./h.
+
+Moins d’un an d’expérience
+
+4 961,67
+
+4 580,00
+
+28,63
+
+De 1 à 4 ans d’expérience
+
+5 232,50
+
+4 830,00
+
+30,19
+
+De 5 à 10 ans d’expérience
+
+5 449,17
+
+5 030,00
+
+31,44
+
+Plus de 10 ans d’expérience
+
+5 774,17
+
+5 330,00
+
+33,31
+
+Collaborateur-trice-s niveau Ecoles supérieures ES
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+Moins d’un an d’expérience
+
+5 774,17
+
+5 330,00
+
+33,31
+
+De 1 à 4 ans d’expérience
+
+6 045,00
+
+5 580,00
+
+34,88
+
+De 5 à 10 ans d’expérience
+
+6 532,50
+
+6 030,00
+
+37,69
+
+Plus de 10 ans d’expérience
+
+7 020,00
+
+6 480,00
+
+40,50
+
+Ingénieur-e-s, Universitaires ou HES 180 ECTS (Bachelor)
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+Moins d’un an d’expérience
+
+5 990,83
+
+5 530,00
+
 34,56
-37,15
-31,67
-34,56
-37,44
-40,90
 
-Ingénieur-e-s
-universitaire-s
-ou HES 300
-ECTS (Master)
+De 1 à 4 ans d’expérience
 
-Moins d'1 an
-De 1 à 4 ans
-De 5 à 10 ans
-Plus de 10 ans
+6 532,50
 
-6 090
-6 390
-6 990
-7 490
+6 030,00
 
-79 170
-83 070
-90 870
-97 370
+37,69
 
-35,14
-36,87
-40,33
-43,21
+De 5 à 10 ans d’expérience
 
-E1
-E2
-E3
-E4
+7 074,17
 
-Apprenti-e-s
+6 530,00
 
-Nombre
-d'années
+40,81
+
+Plus de 10 ans d’expérience
+
+7 724,17
+
+7 130,00
+
+44,56
+
+Ingénieur-e-s, Universitaires ou HES 300 ECTS (Master)
+Catégories salariales
+fr. x 12
+fr. x 13
+fr./h.
+Moins d’un an d’expérience
+
+6 640,83
+
+6 130,00
+
+38,31
+
+De 1 à 4 ans d’expérience
+
+6 965,83
+
+6 430,00
+
+40,19
+
+De 5 à 10 ans d’expérience
+
+7 615,83
+
+7 030,00
+
+43,94
+
+Plus de 10 ans d’expérience
+
+8 157,50
+
+7 530,00
+
+47,06
 
 Apprenti-e-s Techniques
+Catégories salariales
+fr. x 12
 
-1re année
-2e année
-3e année
-4e année
-1re année
-2e année
-3e année
+fr. x 13
 
-Apprenti-e-s Commerce
-
-Job d'été
-
-Classe
-d'âge
-
-Job d'été : enfants des
-collaborateur-trice-s de
-l'entreprise, engagé-e-s
-
-Dès 15 ans
-révolus
-Dès 16 ans
-révolus
-
-Salaire
 Vacances
-mensuel
-x 13
-325 fr. 13 semaines
-850 fr.
+
+352,08
+
+325,00
+
+13
+semaines
+
+2e année
+
+920,83
+
+850,00
+
 6 semaines
-1 175 fr. 5 semaines
-1 600 fr. 5 semaines
-670 fr.
+
+3e année
+
+1 272,92
+
+1 175,00
+
+5 semaines
+
+4e année
+
+1 733,33
+
+1 600,00
+
+5 semaines
+
+1re année
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 1 50.07: Contrat-type de travail avec salaires minimaux impératifs pour le ...
+Apprenti-e-s Commerce
+Catégories salariales
+fr. x 12
+1re année
+2e année
+3e année
+
+fr. x 13
+
+Vacances
+
+725,83
+
+670,00
+
 8 semaines
-875 fr.
+
+947,92
+
+875,00
+
 6 semaines
-1 200 fr. 5 semaines
-Salaire
-horaire
-13e
-inclus
 
-Salaire
-horaire
-vacances
-incluses
+1 300,00
 
-15,74 fr.
+1 200,00
+
+5 semaines
+
+Jobs d’été pour enfants de collaborateur-trice-s durant les vacances scolaires, réalisant les
+autres conditions mentionnées à l’article 56E, al. 2, RIRT (rs/GE J 1 05.01)
+Salaire horaire indemnités
+Catégories salariales
+vacances incluses
+Dès 15 ans révolus
 
 17,40 fr.
 
-16,54 fr.
+Dès 16 ans révolus
 
 18,30 fr.
-silgeneve, 2
 
-rsGE J 1 50.07: Contrat-type de travail avec salaires minimaux impératifs pour le ...
-durant les vacances
-scolaires
+Dès 17 ans révolus
 
-Dès 17 ans
-17,44 fr.
 19,30 fr.
-révolus
-Dès 18 ans
-18,62 fr.
-révolus
+
+Dès 18 ans révolus
+
 20,60 fr.
-Dès 19 ans
-19,25 fr.
-21,30 fr.(1)
-révolus
-1bis L'attribution à une catégorie salariale des détenteurs d'un diplôme français s'effectue conformément à
+
+Dès 19 ans révolus
+
+21,30 fr.(2)
+
+1bis L'attribution
+
+à une catégorie salariale des détenteurs d'un diplôme français s'effectue conformément à
 l'avenant du 9 juillet 2020 à la convention collective de travail de l'industrie mécatronique. Ce dernier est publié
 sur le site Internet du canton de Genève à l'adresse suivante : https://www.ge.ch/document/cct-mecatroniqueuig-geneve.(1)
 2 Les salaires minimaux prévus à l'alinéa 1 ont un caractère impératif au sens de l'article 360a CO.
-3 Le caractère impératif des salaires est valable jusqu’au 31 décembre 2021.
+3 Le caractère impératif des salaires est valable jusqu’au 31 décembre 2023. (2)
 
 Chapitre III
 
@@ -348,6 +416,7 @@ a. contrat-type édicté par la Chambre des
 relations collectives de travail
 Modifications :
 1. n. : 2/1bis; n.t. : 2/1
+2. n.t. : 2/1, 2/3
 
 Date
 d'adoption
@@ -360,7 +429,9 @@ vigueur
 01.11.2019
 
 15.12.2020
+17.12.2021
 
 01.01.2021
+01.01.2022
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
