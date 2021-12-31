@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/259"
 title: "Bundesgesetz vom 18. Dezember 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAG)"
 short: "AIAG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-259-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-259-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über den internationalen automatischen <br>Informationsaustau
 
 (AIAG)
 
-vom 18. Dezember 2015 (Stand am 1. Januar 2021)
+vom 18. Dezember 2015 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -51,12 +51,12 @@ In diesem Gesetz bedeuten:
   - 1. ein in der Schweiz ansässiges Finanzinstitut, jedoch nicht eine Zweigniederlassung dieses Finanzinstituts, die sich ausserhalb der Schweiz befindet, oder
   - 2. eine Zweigniederlassung eines nicht in der Schweiz ansässigen Finanzinstituts, die sich in der Schweiz befindet;
 - e. *nicht dokumentiertes Konto:* ein bestehendes Konto natürlicher Personen, bei welchem ein meldendes schweizerisches Finanzinstitut in Anwendung der Bestimmungen des anwendbaren Abkommens die steuerliche Ansässigkeit des Kontoinhabers oder der Kontoinhaberin nicht feststellen kann;
-- f. *schweizerische Steueridentifikationsnummer für natürliche Personen:* die AHV-Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung;
-- g. *schweizerische Steueridentifikationsnummer für Rechtsträger (UID):* die Unternehmens-Identifikationsnummer nach dem Bundesgesetz vom 18. Juni 2010[^5] über die Unternehmens-Identifikationsnummer;
+- f. *schweizerische Steueridentifikationsnummer für natürliche Personen:* die AHV-Nummer[^4] nach dem Bundesgesetz vom 20. Dezember 1946[^5] über die Alters- und Hinterlassenenversicherung;
+- g. *schweizerische Steueridentifikationsnummer für Rechtsträger (UID):* die Unternehmens-Identifikationsnummer nach dem Bundesgesetz vom 18. Juni 2010[^6] über die Unternehmens-Identifikationsnummer;
 - h. *ausländische Steueridentifikationsnummer:* die Identifikationsnummer einer steuerpflichtigen Person nach dem Recht des Staates oder Hoheitsgebiets, in dem sie steuerlich ansässig ist;
 - i. *bestehendes Konto:* ein Finanzkonto, das am Tag vor Beginn der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat von einem meldenden schweizerischen Finanzinstitut geführt wird;
 - j. *Neukonto:* ein von einem meldenden schweizerischen Finanzinstitut geführtes Finanzkonto, das am Tag der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat oder später eröffnet wird;
-- k. *Konto von geringerem Wert:* ein bestehendes Konto einer natürlichen Person, das am 31. Dezember vor Beginn der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat einen Gesamtsaldo oder Gesamtwert von höchstens einer Million US-Dollar[^6] aufweist;
+- k. *Konto von geringerem Wert:* ein bestehendes Konto einer natürlichen Person, das am 31. Dezember vor Beginn der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat einen Gesamtsaldo oder Gesamtwert von höchstens einer Million US-Dollar[^7] aufweist;
 - l. *Konto von hohem Wert:* ein bestehendes Konto einer natürlichen Person, das am 31. Dezember vor Beginn der Anwendbarkeit des automatischen Informationsaustauschs mit einem Partnerstaat oder am 31. Dezember eines Folgejahres einen Gesamtsaldo oder Gesamtwert von mehr als einer Million US-Dollar aufweist.
 - [tab] <sup>2</sup> Der Bundesrat kann den in den anwendbaren Abkommen verwendeten Begriff «teilnehmender Staat» für eine befristete Dauer breiter definieren als die Abkommen.
 
@@ -75,7 +75,7 @@ Als nicht meldendes Finanzinstitut, das ein staatlicher Rechtsträger ist, gelte
 Als nicht meldendes Finanzinstitut, das eine internationale Organisation ist, gelten namentlich:
 
 - a. Partnerorganisationen eines internationalen Sitzabkommens mit der Schweizerischen Eidgenossenschaft;
-- b. diplomatische Missionen, ständige Missionen oder andere Vertretungen bei internationalen Organisationen, konsularische Vertretungen oder Sondermissionen, deren Status, Privilegien und Immunitäten im Wiener Übereinkommen vom 18. April 1961[^7] über diplomatische Beziehungen, im Wiener Übereinkommen von 24. April 1963[^8] über konsularische Beziehungen oder im Übereinkommen vom 8. Dezember 1969[^9] über Sondermissionen festgelegt sind.
+- b. diplomatische Missionen, ständige Missionen oder andere Vertretungen bei internationalen Organisationen, konsularische Vertretungen oder Sondermissionen, deren Status, Privilegien und Immunitäten im Wiener Übereinkommen vom 18. April 1961[^8] über diplomatische Beziehungen, im Wiener Übereinkommen von 24. April 1963[^9] über konsularische Beziehungen oder im Übereinkommen vom 8. Dezember 1969[^10] über Sondermissionen festgelegt sind.
 
 <sup>3</sup> Als nicht meldendes Finanzinstitut, das eine Zentralbank ist, gelten namentlich die Schweizerische Nationalbank und die sich in ihrem Alleineigentum befindenden Einrichtungen.
 
@@ -85,8 +85,8 @@ Als nicht meldendes Finanzinstitut, das eine internationale Organisation ist, ge
 
 Als nicht meldendes Finanzinstitut, das ein Altersvorsorgefonds mit breiter Beteiligung, ein Altersvorsorgefonds mit geringer Beteiligung, ein Pensionsfonds eines staatlichen Rechtsträgers, einer internationalen Organisation oder einer Zentralbank oder ein Rechtsträger ist, bei dem ein geringes Risiko besteht, dass er zur Steuerhinterziehung missbraucht wird, und der im Wesentlichen ähnliche Eigenschaften aufweist wie die nicht meldenden Finanzinstitute nach dem anwendbaren Abkommen, gelten namentlich die folgenden Institute der beruflichen Vorsorge:
 
-- a.[^10] die Vorsorgeeinrichtungen und anderen Vorsorgeformen, die gestützt auf die Artikel 48 und 49 des Bundesgesetzes vom 25. Juni 1982[^11] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG), Artikel 89*a* Absatz 6 oder 7 des Zivilgesetzbuches (ZGB)[^12] oder Artikel 331 Absatz 1 des Obligationenrechts (OR)[^13] in der Schweiz errichtet worden sind;
-- b. die Freizügigkeitseinrichtungen, die in Umsetzung der Artikel 4 Absatz 1 und 26 Absatz 1 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^14] (FZG) errichtet worden sind;
+- a.[^11] die Vorsorgeeinrichtungen und anderen Vorsorgeformen, die gestützt auf die Artikel 48 und 49 des Bundesgesetzes vom 25. Juni 1982[^12] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG), Artikel 89*a* Absatz 6 oder 7 des Zivilgesetzbuches (ZGB)[^13] oder Artikel 331 Absatz 1 des Obligationenrechts (OR)[^14] in der Schweiz errichtet worden sind;
+- b. die Freizügigkeitseinrichtungen, die in Umsetzung der Artikel 4 Absatz 1 und 26 Absatz 1 des Freizügigkeitsgesetzes vom 17. Dezember 1993[^15] (FZG) errichtet worden sind;
 - c. die Auffangeinrichtung nach Artikel 60 BVG;
 - d. der Sicherheitsfonds nach den Artikeln 56–59 BVG;
 - e. Einrichtungen der anerkannten Vorsorgeformen nach Artikel 82 BVG;
@@ -94,7 +94,7 @@ Als nicht meldendes Finanzinstitut, das ein Altersvorsorgefonds mit breiter Bete
 
 <sup>6</sup> Sieht das anwendbare Abkommen keine Frist vor, so gilt ein Kreditkartenanbieter als qualifizierter Kreditkartenanbieter und somit als nicht meldendes Finanzinstitut, wenn er bei Inkrafttreten dieses Gesetzes die Voraussetzungen nach dem anwendbaren Abkommen erfüllt. Nimmt ein Kreditkartenanbieter die Geschäftstätigkeit nach Inkrafttreten dieses Gesetzes auf, so gilt er als nicht meldendes Finanzinstitut, wenn er die Voraussetzungen nach dem anwendbaren Abkommen spätestens sechs Monate nach Aufnahme der Geschäftstätigkeit erfüllt.
 
-<sup>7</sup> Als nicht meldendes Finanzinstitut, das ein ausgenommener Organismus für gemeinsame Anlagen ist, gelten namentlich schweizerische kollektive Kapitalanlagen, die dem Kollektivanlagengesetz vom 23. Juni 2006[^15] unterstehen und die Voraussetzungen im anwendbaren Abkommen betreffend Beteiligungen am Organismus für gemeinsame Anlagen sowie betreffend Anteilsscheine, die als auf den Inhaber oder die Inhaberin lautende Wertpapiere ausgestaltet sind, erfüllen. Der Bundesrat legt die Kriterien fest, nach denen ein Organismus für gemeinsame Anlagen als nicht meldendes Finanzinstitut gilt. Er bezeichnet die Organismen.
+<sup>7</sup> Als nicht meldendes Finanzinstitut, das ein ausgenommener Organismus für gemeinsame Anlagen ist, gelten namentlich schweizerische kollektive Kapitalanlagen, die dem Kollektivanlagengesetz vom 23. Juni 2006[^16] unterstehen und die Voraussetzungen im anwendbaren Abkommen betreffend Beteiligungen am Organismus für gemeinsame Anlagen sowie betreffend Anteilsscheine, die als auf den Inhaber oder die Inhaberin lautende Wertpapiere ausgestaltet sind, erfüllen. Der Bundesrat legt die Kriterien fest, nach denen ein Organismus für gemeinsame Anlagen als nicht meldendes Finanzinstitut gilt. Er bezeichnet die Organismen.
 
 <sup>8</sup>
 
@@ -105,7 +105,7 @@ Sieht das anwendbare Abkommen keine Frist vor, so erfüllen Organismen für geme
 
 <sup>9</sup> Sieht das anwendbare Abkommen es vor, so gilt ein Trust als nicht meldendes Finanzinstitut, soweit der Treuhänder oder die Treuhänderin des Trusts (Trustee) ein meldendes Finanzinstitut ist und sämtliche nach dem anwendbaren Abkommen zu meldenden Informationen zu sämtlichen meldepflichtigen Konten des Trusts meldet.
 
-<sup>10</sup> ...[^16]
+<sup>10</sup> ...[^17]
 
 <sup>11</sup> Der Bundesrat kann weitere Rechtsträger als nicht meldende Finanzinstitute bezeichnen, wenn bei diesen ein geringes Risiko besteht, dass sie zur Steuerhinterziehung missbraucht werden, und die im Wesentlichen ähnliche Eigenschaften aufweisen wie die nicht meldenden Finanzinstitute nach dem anwendbaren Abkommen. Er legt die Kriterien fest, nach denen weitere Rechtsträger als nicht meldende Finanzinstitute gelten.
 
@@ -116,15 +116,15 @@ Sieht das anwendbare Abkommen keine Frist vor, so erfüllen Organismen für geme
 Als ausgenommenes Konto, das ein Altersvorsorgekonto oder ein Konto ist, bei dem ein geringes Risiko besteht, dass es zur Steuerhinterziehung missbraucht wird, und das im Wesentlichen ähnliche Eigenschaften aufweist wie die ausgenommenen Konten nach dem anwendbaren Abkommen, gelten namentlich:
 
 - a. Konten im Rahmen der beruflichen Vorsorge, einschliesslich Gruppenversicherungsverträge, die von einem oder mehreren nicht meldenden schweizerischen Finanzinstituten geführt oder gehalten werden;
-- b. zulässige Formen zur Erhaltung des Vorsorgeschutzes, Freizügigkeitspolicen und -konten, die gestützt auf die Artikel 4 Absatz 1 und 26 Absatz 1 FZG[^17] errichtet worden sind;
-- c.[^18] gebundene Vorsorgeversicherungen bei Versicherungseinrichtungen und gebundene Vorsorgevereinbarungen mit Bankstiftungen als anerkannte Vorsorgeformen im Sinne von Artikel 82 Absatz 2 BVG[^19].
+- b. zulässige Formen zur Erhaltung des Vorsorgeschutzes, Freizügigkeitspolicen und -konten, die gestützt auf die Artikel 4 Absatz 1 und 26 Absatz 1 FZG[^18] errichtet worden sind;
+- c.[^19] gebundene Vorsorgeversicherungen bei Versicherungseinrichtungen und gebundene Vorsorgevereinbarungen mit Bankstiftungen als anerkannte Vorsorgeformen im Sinne von Artikel 82 Absatz 2 BVG[^20].
 
 <sup>2</sup>
 
 Als ausgenommenes Konto, bei dem ein geringes Risiko besteht, dass es zur Steuerhinterziehung missbraucht wird, und das im Wesentlichen ähnliche Eigenschaften aufweist wie die ausgenommenen Konten nach dem anwendbaren Abkommen, gelten namentlich:
 
 - a. Konten, die von einem oder mehreren nicht meldenden schweizerischen Finanzinstituten geführt oder gehalten werden;
-- b. Mietzinskautionskonten nach Artikel 257*e* OR[^20].
+- b. Mietzinskautionskonten nach Artikel 257*e* OR[^21].
 
 <sup>3</sup> Der Bundesrat kann weitere Konten als ausgenommene Konten bezeichnen, wenn bei diesen ein geringes Risiko besteht, dass sie zur Steuerhinterziehung missbraucht werden, und die im Wesentlichen ähnliche Eigenschaften aufweisen wie die ausgenommenen Konten nach dem anwendbaren Abkommen. Er legt die Kriterien fest, nach denen weitere Konten als ausgenommene Konten gelten.
 
@@ -148,13 +148,13 @@ Finanzinstitute, die in keinem Staat oder Hoheitsgebiet steuerlich ansässig sin
 
 ###### Art. 6 Vereinbarungen über den Datenschutz
 
-Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem Schutzniveau des Bundesgesetzes vom 19. Juni 1992[^21] über den Datenschutz (DSG) und dieses Gesetzes entsprechen.
+Sieht das anwendbare Abkommen vor, dass die informierende Behörde Datenschutzbestimmungen bezeichnen kann, die von der empfangenden Behörde einzuhalten sind, so kann der Bundesrat Vereinbarungen über den Datenschutz abschliessen. Die einzuhaltenden Datenschutzbestimmungen müssen mindestens dem Schutzniveau des Bundesgesetzes vom 19. Juni 1992[^22] über den Datenschutz (DSG) und dieses Gesetzes entsprechen.
 
 # 2. Abschnitt: Gemeinsamer Meldestandard
 
 ###### Art. 7 Anwendung und Weiterentwicklung der AIA-Vereinbarung
 
-<sup>1</sup> Die Rechte und Pflichten der meldenden schweizerischen Finanzinstitute richten sich im Rahmen der Umsetzung der AIA-Vereinbarung[^22] nach der Beilage zur AIA-Vereinbarung und nach diesem Gesetz.
+<sup>1</sup> Die Rechte und Pflichten der meldenden schweizerischen Finanzinstitute richten sich im Rahmen der Umsetzung der AIA-Vereinbarung[^23] nach der Beilage zur AIA-Vereinbarung und nach diesem Gesetz.
 
 <sup>2</sup> Der Bundesrat kann Änderungen des GMS in die Beilage zur AIA-Vereinbarung aufnehmen, wenn diese von beschränkter Tragweite sind. Er unterbreitet der Bundesversammlung die übrigen Änderungen zur Genehmigung.
 
@@ -189,7 +189,7 @@ Meldende schweizerische Finanzinstitute können:
 
 ###### Art. 10 Präzisierung der allgemeinen Meldepflichten
 
-<sup>1</sup> Zur Bestimmung des Saldos oder Werts eines Finanzkontos oder eines sonstigen Betrags muss das meldende schweizerische Finanzinstitut den Betrag unter Verwendung des Kassakurses in US-Dollar umrechnen.[^23] Zum Zweck der Meldung eines Kontos ermittelt das meldende schweizerische Finanzinstitut den Kassakurs zum letzten Tag des Kalenderjahres oder eines anderen geeigneten Zeitraums, für welches oder für welchen das Konto gemeldet wird.
+<sup>1</sup> Zur Bestimmung des Saldos oder Werts eines Finanzkontos oder eines sonstigen Betrags muss das meldende schweizerische Finanzinstitut den Betrag unter Verwendung des Kassakurses in US-Dollar umrechnen.[^24] Zum Zweck der Meldung eines Kontos ermittelt das meldende schweizerische Finanzinstitut den Kassakurs zum letzten Tag des Kalenderjahres oder eines anderen geeigneten Zeitraums, für welches oder für welchen das Konto gemeldet wird.
 
 <sup>2</sup>
 
@@ -215,13 +215,13 @@ Bestehende Konten natürlicher Personen müssen ab Beginn der Anwendbarkeit des 
 
 <sup>4</sup> Das meldende schweizerische Finanzinstitut kann die Fristen nach den Absätzen 2 und 3 ab Inkrafttreten dieses Gesetzes anwenden.
 
-<sup>5</sup> ...[^24]
+<sup>5</sup> ...[^25]
 
 <sup>6</sup>
 
 Bei den folgenden bestehenden Konten natürlicher Personen gilt die in den Unterlagen des meldenden schweizerischen Finanzinstituts erfasste Adresse im Rahmen des Hausanschriftverfahrens als aktuell:
 
-- a. bei Konten, die nach Artikel 37*l* Absatz 4 des Bankengesetzes vom 8. November 1934[^25] als nachrichtenlose Konten gelten;
+- a. bei Konten, die nach Artikel 37*l* Absatz 4 des Bankengesetzes vom 8. November 1934[^26] als nachrichtenlose Konten gelten;
 - b.
   bei anderen Konten, bei denen es sich nicht um Rentenversicherungsverträge handelt, wenn:
   - 1. der Kontoinhaber oder die Kontoinhaberin in den letzten drei Jahren keine Transaktion in Bezug auf dieses oder ein anderes seiner beziehungsweise ihrer Konten beim meldenden schweizerischen Finanzinstitut vorgenommen hat,
@@ -235,17 +235,17 @@ Bei den folgenden bestehenden Konten natürlicher Personen gilt die in den Unter
 Ein meldendes schweizerisches Finanzinstitut kann ein Neukonto nur dann ohne Vorliegen einer Selbstauskunft des Kontoinhabers oder der Kontoinhaberin eröffnen, wenn:
 
 - a. der Kontoinhaber ein Rechtsträger ist und es anhand der ihm vorliegenden oder der öffentlich verfügbaren Informationen in vertretbarer Weise feststellt, dass er eine nicht meldepflichtige Person ist; oder
-- b. ein anderer Ausnahmefall vorliegt; in diesem Fall muss es die Selbstauskunft innerhalb von 90 Tagen erhalten haben und plausibilisieren; der Bundesrat umschreibt die Ausnahmefälle näher.[^26]
+- b. ein anderer Ausnahmefall vorliegt; in diesem Fall muss es die Selbstauskunft innerhalb von 90 Tagen erhalten haben und plausibilisieren; der Bundesrat umschreibt die Ausnahmefälle näher.[^27]
 
-<sup>9</sup> Liegen einem meldenden schweizerischen Finanzinstitut 90 Tage nach Eröffnung eines Neukontos die nach dem anwendbaren Abkommen und diesem Gesetz zur Plausibilisierung der Selbstauskunft notwendigen Informationen oder in einem Ausnahmefall nach Absatz 8 Buchstabe b die Selbstauskunft nicht vor, so muss es das Konto schliessen oder für alle Zu- und Abgänge so lange sperren, bis ihm alle Informationen vorliegen. Es steht ihm ein ausserordentliches Kündigungsrecht zu. Vorbehalten sind Fälle nach Artikel 9 des Geldwäschereigesetzes vom 10. Oktober 1997[^27] (GwG).[^28]
+<sup>9</sup> Liegen einem meldenden schweizerischen Finanzinstitut 90 Tage nach Eröffnung eines Neukontos die nach dem anwendbaren Abkommen und diesem Gesetz zur Plausibilisierung der Selbstauskunft notwendigen Informationen oder in einem Ausnahmefall nach Absatz 8 Buchstabe b die Selbstauskunft nicht vor, so muss es das Konto schliessen oder für alle Zu- und Abgänge so lange sperren, bis ihm alle Informationen vorliegen. Es steht ihm ein ausserordentliches Kündigungsrecht zu. Vorbehalten sind Fälle nach Artikel 9 des Geldwäschereigesetzes vom 10. Oktober 1997[^28] (GwG).[^29]
 
-<sup>10</sup> ...[^29]
+<sup>10</sup> ...[^30]
 
 ###### Art. 12 Präzisierung der besonderen Sorgfaltsvorschriften
 
 <sup>1</sup> Ein Konto mit einem negativen Saldo oder Wert gilt als ein Konto mit einem Saldo oder Wert von null.
 
-<sup>2–4</sup> ...[^30]
+<sup>2–4</sup> ...[^31]
 
 # 3. Abschnitt: Registrierungspflicht der meldenden schweizerischen Finanzinstitute
 
@@ -264,7 +264,7 @@ In der Anmeldung hat das meldende schweizerische Finanzinstitut anzugeben:
 
 <sup>3</sup> Endet die Eigenschaft als meldendes schweizerisches Finanzinstitut nach einem Abkommen nach Artikel 1 Absatz 1 und nach diesem Gesetz oder wird die Geschäftstätigkeit aufgegeben, so hat sich das Finanzinstitut bei der ESTV unaufgefordert abzumelden.
 
-<sup>4</sup> Der oder die Trustee muss einen Trust nach Artikel 3 Absatz 9 anmelden. Der Bundesrat regelt die Einzelheiten der Anmeldung.[^31]
+<sup>4</sup> Der oder die Trustee muss einen Trust nach Artikel 3 Absatz 9 anmelden. Der Bundesrat regelt die Einzelheiten der Anmeldung.[^32]
 
 # 4. Abschnitt: Informationspflicht der meldenden schweizerischen Finanzinstitute
 
@@ -278,7 +278,7 @@ Die meldenden schweizerischen Finanzinstitute informieren die meldepflichtigen P
 - b. die Abkommen nach Artikel 1 Absatz 1 und deren Inhalt, insbesondere über die aufgrund der Abkommen auszutauschenden Informationen;
 - c. die Liste der Partnerstaaten der Schweiz und den Ort der Veröffentlichung der jeweils aktualisierten Liste;
 - d. die in Anwendung der Abkommen nach Artikel 1 Absatz 1 zulässige Nutzung dieser Informationen;
-- e. die Rechte der meldepflichtigen Personen nach dem DSG[^32] und diesem Gesetz.
+- e. die Rechte der meldepflichtigen Personen nach dem DSG[^33] und diesem Gesetz.
 
 <sup>2</sup> Bei meldepflichtigen Konten, die geschlossen worden sind, erfolgt die Information einmalig an die letzte bekannte Adresse. Bei Konten, die die Kriterien nach Artikel 11 Absatz 6 Buchstabe a oder b erfüllen, kann die Information ausbleiben.
 
@@ -312,11 +312,11 @@ Die meldenden schweizerischen Finanzinstitute informieren die meldepflichtigen P
 
 Gilt ein Trust in einem anderen Staat nach dessen Recht als meldendes Finanzinstitut, so ist jeder oder jede in der Schweiz ansässige Trustee ermächtigt, für den Trust die Meldung an die zuständige Behörde dieses Staates vorzunehmen.
 
-# 5a. Abschnitt:[^33] Aufbewahrungspflicht der meldenden schweizerischen Finanzinstitute
+# 5a. Abschnitt:[^34] Aufbewahrungspflicht der meldenden schweizerischen Finanzinstitute
 
 ###### Art. 17a
 
-Die meldenden schweizerischen Finanzinstitute müssen die zur Erfüllung der Pflichten nach der Beilage zur AIA-Vereinbarung[^34] und nach diesem Gesetz erstellten Unterlagen und eingeholten Belege gemäss den Vorgaben von Artikel 958*f*OR[^35] aufbewahren.
+Die meldenden schweizerischen Finanzinstitute müssen die zur Erfüllung der Pflichten nach der Beilage zur AIA-Vereinbarung[^35] und nach diesem Gesetz erstellten Unterlagen und eingeholten Belege gemäss den Vorgaben von Artikel 958*f*OR[^36] aufbewahren.
 
 # 6. Abschnitt: Rechte und Pflichten der meldepflichtigen Personen
 
@@ -326,9 +326,9 @@ Wer eine Selbstauskunft nach dem anwendbaren Abkommen und diesem Gesetz erteilt 
 
 ###### Art. 19 Ansprüche und Verfahren im Datenschutz
 
-<sup>1</sup> In Bezug auf Informationen, die von meldenden schweizerischen Finanzinstituten gesammelt werden, und auf deren Übermittlung an die zuständigen Behörden der Partnerstaaten stehen den meldepflichtigen Personen die Rechte nach dem DSG[^36] zu.
+<sup>1</sup> In Bezug auf Informationen, die von meldenden schweizerischen Finanzinstituten gesammelt werden, und auf deren Übermittlung an die zuständigen Behörden der Partnerstaaten stehen den meldepflichtigen Personen die Rechte nach dem DSG[^37] zu.
 
-<sup>2</sup> Gegenüber der ESTV können meldepflichtige Personen ausschliesslich das Auskunftsrecht geltend machen und verlangen, dass unrichtige Daten, die auf Übermittlungsfehlern beruhen, berichtigt werden. Sofern die Übermittlung der Daten für die meldepflichtige Person Nachteile zur Folge hätte, die ihr aufgrund fehlender rechtsstaatlicher Garantien nicht zugemutet werden können, stehen ihr die die Ansprüche nach Artikel 25*a*des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^37] zu.
+<sup>2</sup> Gegenüber der ESTV können meldepflichtige Personen ausschliesslich das Auskunftsrecht geltend machen und verlangen, dass unrichtige Daten, die auf Übermittlungsfehlern beruhen, berichtigt werden. Sofern die Übermittlung der Daten für die meldepflichtige Person Nachteile zur Folge hätte, die ihr mangels rechtsstaatlicher Garantien nicht zugemutet werden können, stehen ihr die Ansprüche nach Artikel 25*a*des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^38] (VwVG) zu.[^39]
 
 <sup>3</sup> Werden die der zuständigen Behörde eines Partnerstaates übermittelten Informationen infolge eines rechtskräftigen Entscheids berichtigt, so übermittelt das meldende schweizerische Finanzinstitut die berichtigten Informationen der ESTV. Diese leitet die berichtigten Informationen der betroffenen Behörde weiter.
 
@@ -336,7 +336,7 @@ Wer eine Selbstauskunft nach dem anwendbaren Abkommen und diesem Gesetz erteilt 
 
 ###### Art. 20 Verwendung der schweizerischen Steueridentifikationsnummer für natürliche Personen
 
-Meldende Finanzinstitute und die zuständigen Behörden eines Partnerstaates verwenden im Rahmen der Übermittlung der für den automatischen Informationsaustausch erforderlichen Informationen betreffend natürliche Personen die AHV-Versichertennummer.
+Meldende Finanzinstitute und die zuständigen Behörden eines Partnerstaates verwenden im Rahmen der Übermittlung der für den automatischen Informationsaustausch erforderlichen Informationen betreffend natürliche Personen die AHV-Nummer.
 
 ###### Art. 21 Weiterleitung von Informationen
 
@@ -439,9 +439,17 @@ Auf Antrag erlässt die ESTV eine Feststellungsverfügung über:
 - a. die Eigenschaft als Finanzinstitut nach den anwendbaren Abkommen und diesem Gesetz;
 - b. den Inhalt der Meldungen nach den anwendbaren Abkommen und diesem Gesetz.
 
-###### Art. 29 Anwendbares Verfahrensrecht
+###### Art. 28a[^40] Elektronische Verfahren
 
-Soweit dieses Gesetz nichts anderes bestimmt, ist das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^38] anwendbar.
+<sup>1</sup> Der Bundesrat kann die elektronische Durchführung von Verfahren nach diesem Gesetz vorschreiben. Dabei regelt er die Modalitäten der Durchführung.
+
+<sup>2</sup> Die ESTV stellt bei der elektronischen Durchführung von Verfahren die Authentizität und Integrität der übermittelten Daten sicher.
+
+<sup>3</sup> Sie kann bei der elektronischen Einreichung von Eingaben, deren Unterzeichnung gesetzlich vorgeschrieben ist, anstelle der qualifizierten elektronischen Signatur eine andere elektronische Bestätigung der Angaben durch die eingebende Person anerkennen.
+
+###### Art. 29[^41] Anwendbares Verfahrensrecht
+
+Soweit dieses Gesetz nichts anderes bestimmt, ist das VwVG[^42] anwendbar.
 
 ###### Art. 30 Rechtsmittel
 
@@ -464,7 +472,7 @@ Die zuständige schweizerische Behörde darf nur mit Zustimmung des Bundesrates 
 - a. den automatischen Informationsaustaustauch gegenüber einem Partnerstaat aussetzt oder kündigt;
 - b. das Abkommen kündigt.
 
-<sup>2</sup> Sie setzt den automatischen Informationsaustausch gegenüber einem Partnerstaat in eigener Kompetenz aus, solange der Partnerstaat die Anforderungen der OECD an die Vertraulichkeit und die Datensicherheit nicht erfüllt.[^39]
+<sup>2</sup> Sie setzt den automatischen Informationsaustausch gegenüber einem Partnerstaat in eigener Kompetenz aus, solange der Partnerstaat die Anforderungen der OECD an die Vertraulichkeit und die Datensicherheit nicht erfüllt.[^43]
 
 # 10. Abschnitt: Strafbestimmungen
 
@@ -483,7 +491,7 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer im Rahmen einer Überprüfung
 
 ###### Art. 34 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 50 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^40] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
+Fällt eine Busse von höchstens 50 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^44] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
 
 ###### Art. 35 Falsche Selbstauskunft
 
@@ -503,7 +511,7 @@ Zeigt der Täter oder die Täterin eine Pflichtverletzung aus eigenem Antrieb an
 
 ###### Art. 37 Verfahren
 
-<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das VStrR[^41] anwendbar.
+<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen dieses Gesetz ist das VStrR[^45] anwendbar.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist die ESTV.
 
@@ -517,18 +525,18 @@ Der Bundesrat analysiert die in den möglichen Partnerstaaten anwendbaren Datens
 
 Die Bundesversammlung genehmigt mit einfachem Bundesbeschluss:
 
-- a. die Aufnahme eines Staates in die Liste nach Abschnitt 7 Absatz 1 Buchstabe f der AIA-Vereinbarung[^42];
+- a. die Aufnahme eines Staates in die Liste nach Abschnitt 7 Absatz 1 Buchstabe f der AIA-Vereinbarung[^46];
 - b. in ihre Zuständigkeit fallende völkerrechtliche Verträge mit Staaten, die in diese Liste aufgenommen werden sollen, über den Marktzugang für Finanzdienstleister und über die Regularisierung der Steuersituation von Steuerpflichtigen.
 
 ###### Art. 40 Änderung eines anderen Erlasses
 
-...[^43]
+...[^47]
 
 ###### Art. 41 Koordination mit der Änderung vom 25. September 2015 des ZGB (Personalfürsorgestiftungen)
 
-Mit Inkrafttreten der Änderung vom 25. September 2015*[^44]* des ZGB*[^45]* (Personalfürsorgestiftungen) lautet Art. 3 Abs. 5 Bst. a des vorliegenden Gesetzes wie folgt:
+Mit Inkrafttreten der Änderung vom 25. September 2015*[^48]* des ZGB*[^49]* (Personalfürsorgestiftungen) lautet Art. 3 Abs. 5 Bst. a des vorliegenden Gesetzes wie folgt:
 
-...[^46]
+...[^50]
 
 ###### Art. 42 Referendum und Inkrafttreten
 
@@ -536,52 +544,56 @@ Mit Inkrafttreten der Änderung vom 25. September 2015*[^44]* des ZGB*[^45]* (Pe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^47] 1. Jan. 2017 <br>Art. 39: 27. Mai 2016
+Datum des Inkrafttretens:[^51] 1. Jan. 2017 <br>Art. 39: 27. Mai 2016
 
 [^1]: SR 101
 [^2]: BBl 2015 5437
 [^3]: SR 0.653.1
-[^4]: SR 831.10
-[^5]: SR 431.03
-[^6]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^7]: SR 0.191.01
-[^8]: SR 0.191.02
-[^9]: SR 0.191.2
-[^10]: Siehe Art. 41.
-[^11]: SR 831.40
-[^12]: SR 210
-[^13]: SR 220
-[^14]: SR 831.42
-[^15]: SR 951.31
-[^16]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^17]: SR 831.42
-[^18]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^19]: SR 831.40
-[^20]: SR 220
-[^21]: SR 235.1
-[^22]: SR 0.653.1
-[^23]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^24]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^25]: SR 952.0
-[^26]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^27]: SR 955.0
-[^28]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^29]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^4]: Ausdruck gemäss Anhang Ziff. 21 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^5]: SR 831.10
+[^6]: SR 431.03
+[^7]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^8]: SR 0.191.01
+[^9]: SR 0.191.02
+[^10]: SR 0.191.2
+[^11]: Siehe Art. 41.
+[^12]: SR 831.40
+[^13]: SR 210
+[^14]: SR 220
+[^15]: SR 831.42
+[^16]: SR 951.31
+[^17]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^18]: SR 831.42
+[^19]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^20]: SR 831.40
+[^21]: SR 220
+[^22]: SR 235.1
+[^23]: SR 0.653.1
+[^24]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^25]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^26]: SR 952.0
+[^27]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^28]: SR 955.0
+[^29]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
 [^30]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^31]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^32]: SR 235.1
-[^33]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^34]: SR 0.653.1
-[^35]: SR 220
-[^36]: SR 235.1
-[^37]: SR 172.021
+[^31]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^32]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^33]: SR 235.1
+[^34]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^35]: SR 0.653.1
+[^36]: SR 220
+[^37]: SR 235.1
 [^38]: SR 172.021
-[^39]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^40]: SR 313.0
-[^41]: SR 313.0
-[^42]: SR 0.653.1
-[^43]: Die Änderung kann unter AS 2016 1297 konsultiert werden.
-[^44]: AS 2016 935
-[^45]: SR 210
-[^46]: Eingefügt hiervor.
-[^47]: BRB vom 20. April 2016
+[^39]: Fassung des zweiten Satzes gemäss Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^40]: Eingefügt durch Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^41]: Fassung gemäss Ziff. I 7 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^42]: SR 172.021
+[^43]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^44]: SR 313.0
+[^45]: SR 313.0
+[^46]: SR 0.653.1
+[^47]: Die Änderung kann unter AS 2016 1297 konsultiert werden.
+[^48]: AS 2016 935
+[^49]: SR 210
+[^50]: Eingefügt hiervor.
+[^51]: BRB vom 20. April 2016

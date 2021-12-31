@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/259"
 title: "Federal Act of 18 December 2015 on the International Automatic Exchange of Information in Tax Matters (AEOIA)"
 short: "AEOIA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2016-259-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2016-259-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the International Automatic Exchange <br>of Information in Ta
 
 (AEOIA)
 
-of 18 December 2015 (Status as of 1 January 2021)
+of 18 December 2015 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -53,12 +53,12 @@ In this Act:
   - 1. a financial institution resident in Switzerland, but excluding any branch of that financial institution that is located outside Switzerland; or
   - 2. a branch of a financial institution not resident in Switzerland if that branch is located in Switzerland;
 - e. *undocumented account* means a preexisting individual account for which a reporting Swiss financial institution is unable to determine the tax residence of the account holder in accordance with the provisions of the applicable agreement;
-- f. *Swiss tax identification number for individuals* means the OASI insurance number in accordance with the Federal Act of 20 December 1946[^4] on Old-Age and Survivors Insurance;
-- g. *Swiss tax identification number for entities (BIN)* means the business identification number within the meaning of the Federal Act of 18 June 2010[^5] on the Business Identification Number;
+- f. *Swiss tax identification number for individuals* means the OASI number[^4] in accordance with the Federal Act of 20 December 1946[^5] on Old-Age and Survivors Insurance;
+- g. *Swiss tax identification number for entities (BIN)* means the business identification number within the meaning of the Federal Act of 18 June 2010[^6] on the Business Identification Number;
 - h. *foreign tax identification number* means the identification number of a taxpayer according to the law of the state or sovereign territory where that taxpayer is resident for tax purposes;
 - i. *preexisting account* means a financial account maintained by a reporting Swiss financial institution on the day before the automatic exchange of information with a partner jurisdiction came into force;
 - j. *new account* means a financial account maintained by a reporting Swiss financial institution that was opened on or after the day that the automatic exchange of information with a partner jurisdiction came into force;
-- k. *lower value account* means a preexisting individual account with an aggregate balance or value that does not exceed USD[^6] 1,000,000 as of 31 December of the year prior to the implementation of the automatic exchange of information with a partner jurisdiction;
+- k. *lower value account* means a preexisting individual account with an aggregate balance or value that does not exceed USD[^7] 1,000,000 as of 31 December of the year prior to the implementation of the automatic exchange of information with a partner jurisdiction;
 - l. *high value account* means a preexisting individual account with an aggregate balance or value that exceeds USD 1,000,000 as of 31 December of the year prior to the implementation of the automatic exchange of information with a partner jurisdiction or 31 December of any subsequent year.
 - [tab] <sup>2</sup> The Federal Council may, for a limited duration, define the term «participating jurisdiction» used in applicable agreements in a broader sense than the agreements do.
 
@@ -77,7 +77,7 @@ The following in particular are treated as a non-reporting financial institution
 The following in particular are treated as a non-reporting financial institution that is an international organisation:
 
 - a. any partner organisation of the Swiss Confederation to an international headquarters agreement;
-- b. any diplomatic mission, permanent mission or other representation to international organisations, consular post or special mission whose status, privileges and immunities are governed by the Vienna Convention of 18 April 1961[^7] on Diplomatic Relations, the Vienna Convention of 24 April 1963[^8] on Consular Relations or the Convention of 8 December 1969[^9] on Special Missions.
+- b. any diplomatic mission, permanent mission or other representation to international organisations, consular post or special mission whose status, privileges and immunities are governed by the Vienna Convention of 18 April 1961[^8] on Diplomatic Relations, the Vienna Convention of 24 April 1963[^9] on Consular Relations or the Convention of 8 December 1969[^10] on Special Missions.
 
 <sup>3</sup> The Swiss National Bank and any of its wholly owned bodies are treated as non-reporting financial institutions that are a central bank.
 
@@ -87,8 +87,8 @@ The following in particular are treated as a non-reporting financial institution
 
 The following occupational benefit institutions in particular are treated as a non-reporting financial institution that is a broad participation retirement fund, a narrow participation retirement fund, a pension fund of a governmental entity, international organisation or central bank or an entity that presents a low risk of being used to evade tax and has substantially similar characteristics to any of the non-reporting financial institutions according to the applicable agreement:
 
-- a.[^10] pension institutions and other retirement arrangements established in Switzerland according to Articles 48 and 49 of the Federal Act of 25 June 1982[^11] on Occupational Old Age, Survivors' and Invalidity Pension Provision (OPA), Article 89*a* paragraph 6 or 7 of the Swiss Civil Code (CC)[^12] or Article 331 paragraph 1 of the Swiss Code of Obligations (CO)[^13];
-- b. vested benefits institutions established in implementation of Article 4 paragraph 1 and Article 26 paragraph 1 of the Vested Benefits Act of 17 December 1993 (VBA)[^14];
+- a.[^11] pension institutions and other retirement arrangements established in Switzerland according to Articles 48 and 49 of the Federal Act of 25 June 1982[^12] on Occupational Old Age, Survivors' and Invalidity Pension Provision (OPA), Article 89*a* paragraph 6 or 7 of the Swiss Civil Code (CC)[^13] or Article 331 paragraph 1 of the Swiss Code of Obligations (CO)[^14];
+- b. vested benefits institutions established in implementation of Article 4 paragraph 1 and Article 26 paragraph 1 of the Vested Benefits Act of 17 December 1993 (VBA)[^15];
 - c. the substitute occupational benefits institution under Article 60 of the OPA;
 - d. the guarantee fund under Articles 56 to 59 of the OPA;
 - e. institutions for recognised forms of pension benefits under Article 82 of the OPA;
@@ -96,7 +96,7 @@ The following occupational benefit institutions in particular are treated as a n
 
 <sup>6</sup> If the applicable agreement does not provide for a deadline, a credit card issuer shall be treated as a qualified credit card issuer and thus as a non-reporting financial institution if it fulfils the conditions set out in the applicable agreement at the time this Act comes into force. If a credit card issuer commences its commercial activity after this Act comes into force, it shall be treated as a non-reporting financial institution if it fulfils the conditions set out in the applicable agreement within six months of commencing commercial activity, at the latest.
 
-<sup>7</sup> Swiss collective investment schemes subject to the Collective Investment Schemes Act of 23 June 2006[^15] that fulfil the conditions set out in the applicable agreement with respect to interests in the collective investment vehicle and to unit certificates which are structured as shares in bearer form are in particular treated as a non-reporting financial institution that is an exempt undertaking for collective investment vehicles. The Federal Council shall set the conditions according to which a collective investment vehicle is treated as a non-reporting financial institution. It determines the vehicles.
+<sup>7</sup> Swiss collective investment schemes subject to the Collective Investment Schemes Act of 23 June 2006[^16] that fulfil the conditions set out in the applicable agreement with respect to interests in the collective investment vehicle and to unit certificates which are structured as shares in bearer form are in particular treated as a non-reporting financial institution that is an exempt undertaking for collective investment vehicles. The Federal Council shall set the conditions according to which a collective investment vehicle is treated as a non-reporting financial institution. It determines the vehicles.
 
 <sup>8</sup>
 
@@ -107,7 +107,7 @@ If the applicable agreement does not provide for a deadline, collective investme
 
 <sup>9</sup> If the applicable agreement so provides, a trust is treated as a non-reporting financial institution to the extent that the trustee of the trust is a reporting financial institution and reports all information required to be reported under the applicable agreement with respect to all reportable accounts of the trust.
 
-<sup>10</sup> ...[^16]
+<sup>10</sup> ...[^17]
 
 <sup>11</sup> The Federal Council may designate further entities as non-reporting financial institutions if they present a low risk of being used to evade tax and have substantially similar characteristics to any of the non-reporting financial institutions according to the applicable agreement. It shall set the conditions according to which other entities are treated as non-reporting financial institutions.
 
@@ -118,15 +118,15 @@ If the applicable agreement does not provide for a deadline, collective investme
 The following accounts in particular are treated as an excluded account that is a retirement or pension account or an account that presents a low risk of being used to evade tax and that has substantially similar characteristics to any of the excluded accounts according to the applicable agreement:
 
 - a. accounts within the framework of occupational benefit plans, including group insurance contracts, maintained or held by one or more non-reporting Swiss financial institutions;
-- b. vested benefits policies and accounts established on the basis of Article 4 paragraph 1 and Article 26 paragraph 1 of the VBA[^17];
-- c.[^18] blocked insurance policies with insurance institutions or blocked bank accounts with bank foundations recognised as forms of pension scheme in accordance with Article 82 paragraph 2 of the OPA[^19].
+- b. vested benefits policies and accounts established on the basis of Article 4 paragraph 1 and Article 26 paragraph 1 of the VBA[^18];
+- c.[^19] blocked insurance policies with insurance institutions or blocked bank accounts with bank foundations recognised as forms of pension scheme in accordance with Article 82 paragraph 2 of the OPA[^20].
 
 <sup>2</sup>
 
 The following accounts in particular are treated as an excluded account that presents a low risk of being used to evade tax and that has substantially similar characteristics to any of the excluded accounts according to the applicable agreement:
 
 - a. accounts maintained or held by one or more non-reporting Swiss financial institutions;
-- b. rent security deposit accounts in accordance with Article 257*e* of the CO[^20].
+- b. rent security deposit accounts in accordance with Article 257*e* of the CO[^21].
 
 <sup>3</sup> The Federal Council may designate further accounts as excluded accounts if they present a low risk of being used to evade tax and have substantially similar characteristics to any of the the excluded accounts according to the applicable agreement. It sets the conditions according to which other accounts are treated as excluded accounts.
 
@@ -150,13 +150,13 @@ Financial institutions that are not resident for tax purposes in any jurisdictio
 
 ###### Art. 6 Agreements on data protection
 
-If the applicable agreement allows the sending authority to set out data protection provisions that are to be respected by the receiving authority, the Federal Council may enter into agreements on data protection. The data protection provisions to be respected must provide at least the same level of protection as the Federal Act of 19 June 1992[^21] on Data Protection (FADP) and this Act.
+If the applicable agreement allows the sending authority to set out data protection provisions that are to be respected by the receiving authority, the Federal Council may enter into agreements on data protection. The data protection provisions to be respected must provide at least the same level of protection as the Federal Act of 19 June 1992[^22] on Data Protection (FADP) and this Act.
 
 # Section 2 Common Reporting Standard
 
 ###### Art. 7 Application and further development of the MCAA
 
-<sup>1</sup> In implementing the MCAA[^22], the rights and obligations of reporting Swiss financial institutions shall be governed by the annex to the MCAA and by this Act.
+<sup>1</sup> In implementing the MCAA[^23], the rights and obligations of reporting Swiss financial institutions shall be governed by the annex to the MCAA and by this Act.
 
 <sup>2</sup> The Federal Council may include amendments to the CRS in the annex to the MCAA, provided that the amendments are limited in scope. It shall submit any other amendments to the Federal Assembly for approval.
 
@@ -191,7 +191,7 @@ Reporting Swiss financial institutions may:
 
 ###### Art. 10 Further details on the general reporting requirements
 
-<sup>1</sup> In order to determine the balance or value of a financial account or other amount, the reporting Swiss financial institution must convert the amount into US dollars by applying a spot rate.[^23] For the purpose of account reporting, the reporting Swiss financial institution shall determine the spot rate as of the last day of the calendar year or other appropriate reporting period for which the account is being reported.
+<sup>1</sup> In order to determine the balance or value of a financial account or other amount, the reporting Swiss financial institution must convert the amount into US dollars by applying a spot rate.[^24] For the purpose of account reporting, the reporting Swiss financial institution shall determine the spot rate as of the last day of the calendar year or other appropriate reporting period for which the account is being reported.
 
 <sup>2</sup>
 
@@ -217,13 +217,13 @@ From the time the automatic exchange of information with a partner jurisdiction 
 
 <sup>4</sup> The reporting Swiss financial institution may apply the time frames in paragraphs 2 and 3 from the time this Act comes into force.
 
-<sup>5</sup> ...[^24]
+<sup>5</sup> ...[^25]
 
 <sup>6</sup>
 
 Within the framework of the residence address test, the address listed in the records of the reporting Swiss financial institution is treated as the current address for the following preexisting individual accounts:
 
-- a. accounts which are deemed to be dormant accounts under Article 37*l* paragraph 4 of the Banking Act of 8 November 1934[^25];
+- a. accounts which are deemed to be dormant accounts under Article 37*l* paragraph 4 of the Banking Act of 8 November 1934[^26];
 - b.
   other accounts which are not annuity contracts:
   - 1. if the account holder has not initiated a transaction with regard to the account or any other account held by the account holder with the reporting Swiss financial institution in the past three years,
@@ -237,17 +237,17 @@ Within the framework of the residence address test, the address listed in the re
 A reporting Swiss financial institution may only open a new account without obtaining self-certification from the account holder if:
 
 - a. the account holder is an entity and the institution reasonably establishes, based on information that is in its possession or publicly available, that it is a non-reportable person; or
-- b. another exception applies; in this case, it must receive the self-certification and check its plausibility within 90 days; the Federal Council shall describe the exceptions in more detail.[^26]
+- b. another exception applies; in this case, it must receive the self-certification and check its plausibility within 90 days; the Federal Council shall describe the exceptions in more detail.[^27]
 
-<sup>9</sup> If, within 90 days of a new account being opened, a reporting Swiss financial institution does not have the information required under the applicable agreement and this Act to check the plausibility of the self-certification or, in an exceptional case in accordance with paragraph 8 letter b, does not have the self-certification, it must close the account or block all transfers to and from the account until all the information has been received. The institution shall have an extraordinary right of termination. Cases pursuant to Article 9 of the Anti-Money Laundering Act of 10 October 1997[^27] (AMLA) are reserved.[^28]
+<sup>9</sup> If, within 90 days of a new account being opened, a reporting Swiss financial institution does not have the information required under the applicable agreement and this Act to check the plausibility of the self-certification or, in an exceptional case in accordance with paragraph 8 letter b, does not have the self-certification, it must close the account or block all transfers to and from the account until all the information has been received. The institution shall have an extraordinary right of termination. Cases pursuant to Article 9 of the Anti-Money Laundering Act of 10 October 1997[^28] (AMLA) are reserved.[^29]
 
-<sup>10</sup> ...[^29]
+<sup>10</sup> ...[^30]
 
 ###### Art. 12 Further details on the special due diligence requirements
 
 <sup>1</sup> An account with a negative balance or value is deemed to be an account with a balance or value equal to zero.
 
-<sup>2–4</sup> ...[^30]
+<sup>2–4</sup> ...[^31]
 
 # Section 3 Registration Duty for Reporting Swiss Financial Institutions
 
@@ -266,7 +266,7 @@ The reporting Swiss financial institution must include in the registration:
 
 <sup>3</sup> If its capacity as a reporting Swiss financial institution in accordance with an agreement under Article 1 paragraph 1 and this Act ceases to apply, or if it ceases its commercial activity, the financial institution is required to unsolicitedly inform the FTA.
 
-<sup>4</sup> The trustee must report a trust pursuant to Article 3 paragraph 9. The Federal Council shall regulate the reporting requirements.[^31]
+<sup>4</sup> The trustee must report a trust pursuant to Article 3 paragraph 9. The Federal Council shall regulate the reporting requirements.[^32]
 
 # Section 4 Duty of Reporting Swiss Financial Institutions to Inform
 
@@ -280,7 +280,7 @@ Reporting Swiss financial institutions shall provide reportable persons, either 
 - b. the agreements under Article 1 paragraph 1 and their content, particularly the information to be exchanged based on the agreements;
 - c. the list of Switzerland's partner jurisdictions and the place of publication of the updated list;
 - d. the permissible use of this information in application of the agreements according to Article 1 paragraph 1;
-- e. the rights of the reportable persons according to the FADP[^32] and this Act.
+- e. the rights of the reportable persons according to the FADP[^33] and this Act.
 
 <sup>2</sup> In the case of reportable accounts that have been closed, the information shall be sent once to the last known address. There is no duty to inform for accounts that meet the criteria under Article 11 paragraph 6 letter a or b.
 
@@ -314,11 +314,11 @@ Reporting Swiss financial institutions shall provide reportable persons, either 
 
 If a trust is deemed to be a reporting financial institution in another jurisdiction under that jurisdiction's law, each trustee resident in Switzerland is entitled to make reports to the competent authority of that jurisdiction on behalf of the trust.
 
-# Section 5a[^33] Retention Obligation for Reporting Swiss Financial Institutions
+# Section 5a[^34] Retention Obligation for Reporting Swiss Financial Institutions
 
 ###### Art. 17a
 
-Reporting Swiss financial institutions must retain the records issued and vouchers obtained in order to fulfil their obligations under the Annex to the MCAA[^34] and this Act in accordance with the requirements of Article 958*f*CO[^35].
+Reporting Swiss financial institutions must retain the records issued and vouchers obtained in order to fulfil their obligations under the Annex to the MCAA[^35] and this Act in accordance with the requirements of Article 958*f*CO[^36].
 
 # Section 6 Rights and Obligations of Reportable Persons
 
@@ -328,9 +328,9 @@ In the event of a change in circumstances, any person who has submitted a self-c
 
 ###### Art. 19 Data protection claims and procedure
 
-<sup>1</sup> With regard to information collected by reporting Swiss financial institutions and their transmission to the competent authorities of partner jurisdictions, the rights of the reportable persons are defined in the FADP[^36].
+<sup>1</sup> With regard to information collected by reporting Swiss financial institutions and their transmission to the competent authorities of partner jurisdictions, the rights of the reportable persons are defined in the FADP[^37].
 
-<sup>2</sup> Before the FTA, reportable persons may only assert their right to information and request that incorrect data caused by transmission errors be corrected. If the transmission of data creates disadvantages for the reportable person that could be unreasonable due to a lack of constitutional guarantees, the rights under Article 25*a* of the Administrative Procedure Act of 20 December 1968[^37] apply.
+<sup>2</sup> Before the FTA, reportable persons may only assert their right to information and request that incorrect data caused by transmission errors be corrected. If the transmission of data creates disadvantages for the reportable person that could be unreasonable due to a lack of constitutional guarantees, the rights under Article 25*a* of the Administrative Procedure Act of 20 December 1968[^38] (APA) apply.[^39]
 
 <sup>3</sup> If information transmitted to a partner jurisdiction’s competent authority is corrected by virtue of a final judgment, the reporting Swiss financial institution shall transmit the corrected information to the FTA, which shall forward the corrected information to the relevant authority.
 
@@ -338,7 +338,7 @@ In the event of a change in circumstances, any person who has submitted a self-c
 
 ###### Art. 20 Use of the Swiss tax identification number for individuals
 
-Reporting financial institutions and a partner jurisdiction’s competent authorities shall use the OASI Insurance number when transmitting the information regarding individuals required within the framework of the automatic exchange of information.
+Reporting financial institutions and a partner jurisdiction’s competent authorities shall use the OASI number when transmitting the information regarding individuals required within the framework of the automatic exchange of information.
 
 ###### Art. 21 Forwarding of information
 
@@ -441,9 +441,17 @@ On request, the FTA shall issue a declaratory ruling on:
 - a. the status of financial institution under the applicable agreements and this Act;
 - b. the content of reports made in accordance with the applicable agreements and this Act.
 
-###### Art. 29 Applicable procedural law
+###### Art. 28a[^40] Electronic procedures
 
-Unless otherwise specified in this Act, the Administrative Procedure Act of 20 December 1968[^38] applies.
+<sup>1</sup> The Federal Council may stipulate the electronic conduct of procedures under this Act. In doing so, it shall regulate the modalities of such conduct.
+
+<sup>2</sup> The FTA shall ensure the authenticity and integrity of the data in electronic procedures.
+
+- [tab] <sup>3</sup> For the electronic filing of submissions whose signature is required by law, it may accept a different electronic confirmation of the information by the person submitting it from a qualified electronic signature.
+
+###### Art. 29[^41] Applicable procedural law
+
+Unless otherwise specified in this Act, the APA[^42] applies.
 
 ###### Art. 30 Legal remedies
 
@@ -466,7 +474,7 @@ The competent Swiss authority may only act with the approval of the Federal Coun
 - a. suspends or terminates the automatic exchange of information with a partner jurisdiction;
 - b. terminates the agreement.
 
-<sup>2</sup> It shall suspend the automatic exchange of information with a partner jurisdiction on its own authority for as long as the partner state does not meet the OECD's requirements for confidentiality and data security.[^39]
+<sup>2</sup> It shall suspend the automatic exchange of information with a partner jurisdiction on its own authority for as long as the partner state does not meet the OECD's requirements for confidentiality and data security.[^43]
 
 # Section 10 Criminal Provisions
 
@@ -485,7 +493,7 @@ A fine not exceeding CHF 50,000 shall be imposed on any person who, in the cours
 
 ###### Art. 34 Offences in businesses
 
-If a fine not exceeding CHF 50,000 is appropriate and if investigative measures against the offenders under Article 6 of the Federal Act of 22 March 1974[^40] on Administrative Criminal Law (ACLA) would require investigations that are disproportionate relative to the applicable penalty, it is possible to refrain from prosecuting the offenders and instead order the business to pay the fine (Art. 7 of the ACLA).
+If a fine not exceeding CHF 50,000 is appropriate and if investigative measures against the offenders under Article 6 of the Federal Act of 22 March 1974[^44] on Administrative Criminal Law (ACLA) would require investigations that are disproportionate relative to the applicable penalty, it is possible to refrain from prosecuting the offenders and instead order the business to pay the fine (Art. 7 of the ACLA).
 
 ###### Art. 35 Incorrect self-certification
 
@@ -505,7 +513,7 @@ An offender who voluntarily discloses a duty violation shall not be penalised if
 
 ###### Art. 37 Procedure
 
-<sup>1</sup> The ACLA[^41] applies to the prosecution and adjudication of violations of this Act.
+<sup>1</sup> The ACLA[^45] applies to the prosecution and adjudication of violations of this Act.
 
 <sup>2</sup> The FTA is the prosecuting and adjudicating authority.
 
@@ -519,18 +527,18 @@ The Federal Council shall analyse the applicable data protection provisions and 
 
 The Federal Assembly shall approve with a simple federal decree:
 
-- a. the inclusion of a jurisdiction on the list described in Section 7 paragraph 1 letter 1 of the MCAA[^42];
+- a. the inclusion of a jurisdiction on the list described in Section 7 paragraph 1 letter 1 of the MCAA[^46];
 - b. international treaties within its remit entered into with jurisdictions that are to be included on the list regarding market access for financial service providers and the regularisation of taxpayers' tax situations.
 
 ###### Art. 40 Amendment of other legislation
 
-…[^43]
+…[^47]
 
 ###### Art. 41 Coordination with the amendment of 25 September 2015 to the CC (Employee benefits schemes)
 
-With the entry into force of the amendment of 25 September 2015*[^44]*to the CC*[^45]* (Employee benefits schemes), Article 3 paragraph 5 letter a of this Act shall read as follows:
+With the entry into force of the amendment of 25 September 2015*[^48]*to the CC*[^49]* (Employee benefits schemes), Article 3 paragraph 5 letter a of this Act shall read as follows:
 
-…[^46]
+…[^50]
 
 ###### Art. 42 Referendum and commencement
 
@@ -538,52 +546,56 @@ With the entry into force of the amendment of 25 September 2015*[^44]*to the CC*
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^47] 1 Jan. 2017 <br>Art. 39: 27 May 2016
+Commencement date:[^51] 1 Jan. 2017 <br>Art. 39: 27 May 2016
 
 [^1]: SR 101
 [^2]: BBl 2015 5437
 [^3]: SR 0.653.1
-[^4]: SR 831.10
-[^5]: SR 431.03
-[^6]: Denomination in accordance with No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135). This amendment has been made in the provisions specified in the AS.
-[^7]: SR 0.191.01
-[^8]: SR 0.191.02
-[^9]: SR 0.191.2
-[^10]: See Art. 41.
-[^11]: SR 831.40
-[^12]: SR 210
-[^13]: SR 220
-[^14]: SR 831.42
-[^15]: SR 951.31
-[^16]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^17]: SR 831.42
-[^18]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^19]: SR 831.40
-[^20]: SR 220
-[^21]: SR 235.1
-[^22]: SR 0.653.1
-[^23]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^24]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^25]: SR 952.0
-[^26]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^27]: SR 955.0
-[^28]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^29]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^4]: Term in accordance with Annex No 21 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359). This change has been made in the provisions specified in the AS.
+[^5]: SR 831.10
+[^6]: SR 431.03
+[^7]: Denomination in accordance with No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135). This amendment has been made in the provisions specified in the AS.
+[^8]: SR 0.191.01
+[^9]: SR 0.191.02
+[^10]: SR 0.191.2
+[^11]: See Art. 41.
+[^12]: SR 831.40
+[^13]: SR 210
+[^14]: SR 220
+[^15]: SR 831.42
+[^16]: SR 951.31
+[^17]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^18]: SR 831.42
+[^19]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^20]: SR 831.40
+[^21]: SR 220
+[^22]: SR 235.1
+[^23]: SR 0.653.1
+[^24]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^25]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^26]: SR 952.0
+[^27]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^28]: SR 955.0
+[^29]: Amended by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
 [^30]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^31]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^32]: SR 235.1
-[^33]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^34]: SR 0.653.1
-[^35]: SR 220
-[^36]: SR 235.1
-[^37]: SR 172.021
+[^31]: Repealed by No I of the FA of 19 June 2020, with effect from 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^32]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^33]: SR 235.1
+[^34]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^35]: SR 0.653.1
+[^36]: SR 220
+[^37]: SR 235.1
 [^38]: SR 172.021
-[^39]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
-[^40]: SR 313.0
-[^41]: SR 313.0
-[^42]: SR 0.653.1
-[^43]: The amendment may be consulted under AS 2016 1297.
-[^44]: AS 2016 935
-[^45]: SR 210
-[^46]: Inserted above.
-[^47]: FCD of 20 April 2016.
+[^39]: Second sentence amended by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^40]: Inserted by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^41]: Amended by No I 7 of the FA of 18 June 2021 on Electronic Procedures in the Field of Taxation, in force since 1 Jan. 2022 (AS 2021 673; BBl 2020 4705).
+[^42]: SR 172.021
+[^43]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 5247; BBl 2019 8135).
+[^44]: SR 313.0
+[^45]: SR 313.0
+[^46]: SR 0.653.1
+[^47]: The amendment may be consulted under AS 2016 1297.
+[^48]: AS 2016 935
+[^49]: SR 210
+[^50]: Inserted above.
+[^51]: FCD of 20 April 2016.
