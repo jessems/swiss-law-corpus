@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2533/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/11/1/versions/2534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7223"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz \*
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.01.2017)
+Vom 06.05.2007 (Stand 01.01.2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -434,9 +434,19 @@ Vom 06.05.2007 (Stand 01.01.2017)
 
 <sup>4</sup> Ergibt die Prüfung, dass es bei der gemeldeten Person an hinreichenden Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte fehlt, werden die über sie erhobenen Personendaten gelöscht.
 
+###### Art. 32c \* Datenschutzberatung
+
+<sup>1</sup> Die Kantonspolizei bezeichnet eine für die Datenschutzberatung zuständige Person.
+
+<sup>2</sup> Diese hat folgende Aufgaben:
+
+- a. sie berät und unterstützt die Mitarbeitenden der Kantonspolizei bei der Bearbeitung von Personendaten;
+- b. sie nimmt Datenschutz-Folgenabschätzungen gemäss dem kantonalen Datenschutzrecht vor;
+- c. sie ist Ansprechperson der oder des Beauftragten für Datenschutz und arbeitet mit dieser oder diesem zusammen.
+
 ###### Art. 33 Weitere Bestimmungen \*
 
-<sup>1</sup> Der Regierungsrat erlässt nähere ausführende Bestimmungen, insbesondere zum Zweck und Inhalt der Datenbearbeitung, zur Zugriffsberechtigung, zum Datenaustausch mit anderen Behörden und zur Aufbewahrungsdauer und Löschung von Daten und Aufzeichnungen. \*
+<sup>1</sup> Der Regierungsrat erlässt nähere ausführende Bestimmungen, insbesondere zum Zweck und Inhalt der Datenbearbeitung, zur Zugriffsberechtigung, zum Datenaustausch mit anderen Behörden und zur Aufbewahrungsdauer und Löschung von Daten und Aufzeichnungen. Die Kantonspolizei führt ein Register über ihre Datenbearbeitungstätigkeiten. \*
 
 <sup>2</sup> … \*
 
@@ -633,6 +643,8 @@ SBE X/5 279
 | 01.05.2016 | 01.01.2017 | Art. 33 Abs. 1 | geändert | SBE 2016 14 |
 | 01.05.2016 | 01.01.2017 | Art. 33 Abs. 2 | aufgehoben | SBE 2016 14 |
 | 01.05.2016 | 01.01.2017 | Art. 34a | eingefügt | SBE 2016 14 |
+| 05.09.2021 | 01.01.2022 | Art. 32c | eingefügt | SBE 2021 31 |
+| 05.09.2021 | 01.01.2022 | Art. 33 Abs. 1 | geändert | SBE 2021 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -677,8 +689,10 @@ SBE X/5 279
 | Art. 32 | 01.05.2016 | 01.01.2017 | aufgehoben | SBE 2016 14 |
 | Art. 32a | 01.05.2011 | 01.07.2011 | eingefügt | SBE XII/2 96 |
 | Art. 32b | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
+| Art. 32c | 05.09.2021 | 01.01.2022 | eingefügt | SBE 2021 31 |
 | Art. 33 | 01.05.2016 | 01.01.2017 | Sachüberschrift geänd. | SBE 2016 14 |
 | Art. 33 Abs. 1 | 01.05.2016 | 01.01.2017 | geändert | SBE 2016 14 |
+| Art. 33 Abs. 1 | 05.09.2021 | 01.01.2022 | geändert | SBE 2021 31 |
 | Art. 33 Abs. 2 | 01.05.2011 | 01.07.2011 | eingefügt | SBE XII/2 96 |
 | Art. 33 Abs. 2 | 01.05.2016 | 01.01.2017 | aufgehoben | SBE 2016 14 |
 | Art. 34a | 01.05.2016 | 01.01.2017 | eingefügt | SBE 2016 14 |
