@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.20"
 title: "Spitalplanungs- und -finanzierungsgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://zh.odat.ch/cc/813.20-109.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/813.20-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23869"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,23 +28,24 @@ Dieses Gesetz bezweckt die Sicherstellung einer ausreichenden und langfristig fi
 
 *Begriffe*
 
-| § 2. In diesem Gesetz bedeuten: |  |
+| § 2.<sup>[^5]</sup> In diesem Gesetz bedeuten: |  |
 |---|---|
-| Direktion: | die für das Gesundheitswesen zuständige Direktion des Regierungsrates, |
-| Spital: | Gesamtheit der stationären und ihnen angegliederten ambulanten Untersuchungs- und Behandlungseinrichtungen eines Leistungserbringers der somatischen oder psychiatrischen Akutversorgung einschliesslich rehabilitative Versorgung, |
-| Listenspital: | Spital oder Geburtshaus, das auf einer Zürcher Spitalliste gemäss Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)<sup>[^5]</sup> geführt wird, |
-| Vertragsspital: | Nichtlistenspital, das mit Versicherern Verträge über die Vergütung von Leistungen aus der obligatorischen Krankenpflegeversicherung abgeschlossen hat, |
-| Spital ohne KVG-Bezug: | Spital oder Geburtshaus mit einer gesundheitspolizeilichen Betriebsbewilligung, aber ohne Berechtigung zur Abrechnung nach KVG, |
-| Medizinische Leistungseinheit: | auf Tarifstrukturen ausgerichteter Zusammenzug von Diagnosen und Behandlungen, |
-| Leistungsgruppen: | Zusammenzug von medizinischen Leistungseinheiten nach medizinischen und ökonomischen Kriterien zur Vergabe von Leistungsaufträgen, |
+| a. Direktion: | die für das Gesundheitswesen zuständige Direktion des Regierungsrates, |
+| b. Spital: | Betrieb zur stationären und damit verbundenen ambulanten Untersuchung, Behandlung und Pflege von Patientinnen und Patienten in der akutsomatischen, akutpsychiatrischen oder rehabilitativen Versorgung, |
+| c. Nebenstandort: | kleinerer, vom Hauptstandort eines Listenspitals örtlich getrennter Spitalbetrieb des gleichen Rechtsträgers, der einen Teil des Leistungsauftrags des Listenspitals erfüllt, |
+| d. Listenspital: | Spital oder Geburtshaus, das auf einer Zürcher Spitalliste gemäss Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)<sup>[^6]</sup> geführt wird, |
+| e. Vertragsspital: | Nichtlistenspital, das mit Versicherern Verträge über die Vergütung von Leistungen aus der obligatorischen Krankenpflegeversicherung abgeschlossen hat, |
+| f. Spital ohne KVG-Bezug: | Spital oder Geburtshaus mit einer gesundheitspolizeilichen Betriebsbewilligung, aber ohne Berechtigung zur Abrechnung nach KVG, |
 
-Zusatzleistungen: Leistungen bei stationärer Behandlung von Patientinnen und Patienten, die über die Grundleistungen gemäss Sozialversicherungsgesetzgebung hinausgehen.
+| g. Leistungsgruppen: | Zusammenzug von Diagnosen und Behandlungen nach medizinischen und ökonomischen Kriterien zur Vergabe von Leistungsaufträgen, |
+|---|---|
+| h. Zusatzleistungen: § 3. <sup>1</sup> | Leistungen bei stationärer Behandlung von Patientinnen und Patienten, die über die Grundleistungen gemäss Sozialversicherungsgesetzgebung hinausgehen. Der Kanton stellt die notwendige Spitalversorgung sicher. |
 
-###### § 3 Grundsätze
+<sup>2</sup>
 
-<sup>1</sup> Der Kanton stellt die notwendige Spitalversorgung sicher.
+*Grundsätze*
 
-<sup>2</sup> Private, Gemeinden und der Kanton können Spitäler und Geburtshäuser errichten und betreiben.
+Private, Gemeinden und der Kanton können Spitäler und Geburtshäuser errichten und betreiben.
 
 # B. Planung der stationären Spitalversorgung
 
@@ -85,7 +86,7 @@ Zusatzleistungen: Leistungen bei stationärer Behandlung von Patientinnen und Pa
 - b. mit denen die Zielsetzungen gemäss § 4 bestmöglich verwirklicht werden können,
 - c. welche die Anforderungen gemäss § 5 bestmöglich erfüllen.
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> ...[^7]
 
 ###### § 7 d. Spitalliste
 
@@ -110,11 +111,29 @@ Die Leistungsaufträge werden grundsätzlich unbefristet erteilt. Kündigungsmod
 
 ###### § 9 Weitere Leistungsbereiche
 
-<sup>1</sup> Listenspitäler können weitere Leistungen anbieten, sofern dadurch die Erfüllung der kantonalen Leistungsaufträge nicht beeinträchtigt wird.
+<sup>1</sup> Listenspitäler können weitere Leistungen anbieten, sofern dadurch die Erfüllung der kantonalen Leistungsaufträge nicht beeinträchtigt wird. Ausgeschlossen sind stationäre Leistungen des Leistungskatalogs der Zürcher Spitalliste, für die sie keinen Leistungsauftrag haben.[^5]
 
 <sup>2</sup> Die Direktion kann weitere Versorgungsleistungen im Bereich der Unfall-, Invaliden- und Militärversicherung in die Planung einbeziehen.
 
-# C. Finanzierung der Listenspitäler
+# C. Erfüllung des Leistungsauftrags[^8]
+
+###### § 9a[^8] Sicherstellung der Erfüllung
+
+<sup>1</sup> Das Listenspital stellt die einwandfreie Erfüllung des Leistungsauftrags sowie der Anforderungen gemäss § 5 und gemäss den Anhängen zur Spitalliste sicher. Es weist dies gegenüber der Direktion nach.
+
+<sup>2</sup> Das Listenspital darf den Leistungsauftrag weder ganz noch teilweise auf einen anderen Leistungserbringer übertragen.
+
+<sup>3</sup> Die Direktion kann einem Listenspital in begründeten Fällen bewilligen, einen Teil der Behandlungen einer Leistungsgruppe nicht anzubieten. Das Ziel der Spitalplanung und die Anforderungen an die Leistungserbringer gemäss §§ 6 und 7 dürfen dadurch nicht beeinträchtigt werden.
+
+###### § 9b[^8] Erfüllungsort
+
+<sup>1</sup> Ein Listenspital erfüllt den Leistungsauftrag am zugelassenen Standort gemäss gesundheitspolizeilicher Bewilligung.
+
+<sup>2</sup> Die Direktion kann einem Listenspital bewilligen, einen Teil der Leistungen ausschliesslich an einem Nebenstandort zu erbringen, sofern die einwandfreie Erfüllung des Leistungsauftrags gewährleistet bleibt und das Ziel der Spitalplanung sowie die Erfüllung der Anforderungen gemäss § 5 und gemäss den Anhängen zur Spitalliste nicht beeinträchtigt werden.
+
+<sup>3</sup> Die gesundheitspolizeiliche Bewilligung des Nebenstandortes bleibt vorbehalten.
+
+# D.[^5] Finanzierung der Listenspitäler
 
 ###### § 10 Stationäre Leistungen gemäss KVG
 
@@ -122,19 +141,22 @@ Die Leistungsaufträge werden grundsätzlich unbefristet erteilt. Kündigungsmod
 
 <sup>2</sup> Bei der Genehmigung der Tarifverträge bzw. der Festsetzung der Tarife berücksichtigt der Regierungsrat die Ergebnisse der vom Bundesrat durchgeführten Betriebsvergleiche sowie die inner- und ausserkantonale Kosten- und Preisentwicklung.
 
-###### § 11 Weitere Leistungen
+###### § 11[^5] Weitere Leistungen
 
-<sup>1</sup> Decken die Tarife die Kosten einer wirtschaftlichen Leistungserbringung nicht, kann der Kanton Listenspitälern mit Betriebsstandorten im Kanton Subventionen bis zu 100% der ungedeckten Kosten an folgende Leistungen gewähren:
+<sup>1</sup> Decken die Tarife die Kosten einer wirtschaftlichen Leistungserbringung nicht, kann der Kanton den Listenspitälern Subventionen bis zu 100% der ungedeckten Kosten folgender Leistungen gewähren:
 
-- a. stationäre und spitalgebundene ambulante Pflichtleistungen bei Personen bis zum vollendeten 18. Altersjahr, soweit sie versorgungspolitisch sinnvoll sind,
-- b. spitalgebundene ambulante Pflichtleistungen bei Personen ab vollendetem 18. Lebensjahr in psychiatrischen Kliniken, soweit sie versorgungspolitisch sinnvoll sind,
-- c. in Zusammenhang mit kantonalen Leistungsaufträgen stehende gemeinwirtschaftliche Leistungen für das Gesundheitswesen,
-- d. Nichtpflichtleistungen, die im Rahmen neuer Untersuchungs- und Behandlungsmethoden erbracht werden,
-- e. Leistungen, die im Rahmen neuer Versorgungsmodelle erbracht werden.
+- a. stationäre und spitalgebundene ambulante Pflichtleistungen, soweit sie versorgungspolitisch sinnvoll sind,
+- b. in Zusammenhang mit kantonalen Leistungsaufträgen stehende gemeinwirtschaftliche Leistungen für das Gesundheitswesen,
+- c. Nichtpflichtleistungen, die im Rahmen neuer Untersuchungs- und Behandlungsmethoden erbracht werden,
+- d. Leistungen, die im Rahmen neuer Versorgungsmodelle erbracht werden.
 
-<sup>2</sup> Subventionen nach Abs. 1 lit. a werden in der Regel nur in dem Umfang gewährt, in dem die ungedeckten Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt werden können.
+<sup>2</sup> Subventionen bis zu 100% der ungedeckten Kosten können für weitere Versorgungsangebote gewährt werden, sofern sie versorgungspolitisch sinnvoll sind, insbesondere die Versorgungskette verbessern oder die stationäre Spitalversorgung entlasten.
 
-<sup>3</sup> Subventionen werden in der Regel in der Form von leistungsbezogenen Pauschalen gewährt.
+<sup>3</sup> Subventionen nach Abs. 1 lit. a werden in der Regel nur in dem Umfang gewährt, in dem die ungedeckten Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt werden können.
+
+<sup>4</sup> Subventionen werden in der Regel in der Form von leistungsbezogenen Pauschalen gewährt.
+
+<sup>5</sup> Der Kanton entschädigt Spitäler für angeordnete Vorhalteleistungen in ausserordentlichen Lagen.
 
 ###### § 12 Finanzierung von Anlagen – a. Leistungen
 
@@ -158,7 +180,7 @@ Die Leistungsaufträge werden grundsätzlich unbefristet erteilt. Kündigungsmod
 
 <sup>5</sup> Einzelheiten werden vertraglich geregelt.
 
-# D. Finanzierung von Behandlungen in weiteren Spitälern
+# E.[^5] Finanzierung von Behandlungen in weiteren Spitälern
 
 ###### § 14 Hospitalisationen in Listenspitälern anderer Kantone
 
@@ -168,7 +190,7 @@ Die Direktion überprüft, ob die Voraussetzungen nach KVG für die Übernahme d
 
 Die Direktion kann einen angemessenen Beitrag bis zu 100% an die ungedeckten Kosten von Behandlungen von Zürcher Patientinnen und Patienten ausrichten, wenn diese aus medizinischen Gründen in Vertragsspitälern oder Spitälern ohne KVG-Bezug hospitalisiert werden müssen.
 
-# E. Weitere Bestimmungen
+# F.[^5] Weitere Bestimmungen
 
 ###### § 16 Gebühren öffentlich-rechtlicher Spitäler
 
@@ -185,20 +207,21 @@ Die Direktion kann einen angemessenen Beitrag bis zu 100% an die ungedeckten Kos
 
 <sup>4</sup> Für die kantonalen Spitäler ohne eigene Rechtspersönlichkeit erlässt der Regierungsrat eine Taxordnung.
 
-###### § 17 Datenbearbeitung – a. Zweck und Dateninhalt
+###### § 17[^5] Datenbearbeitung – a. Zweck und Dateninhalt
 
-<sup>1</sup> Die Direktion kann betriebs- und patientenbezogene Daten der Spitäler und Geburtshäuser bearbeiten, soweit sie für den Vollzug dieses Gesetzes und des KVG benötigt werden, insbesondere für
+<sup>1</sup> Die Direktion kann betriebs- und patientenbezogene Daten von Spitälern und Geburtshäusern sowie solche aus Registern von Behörden und Fachorganisationen bearbeiten, soweit sie für den Vollzug dieses Gesetzes und des KVG benötigt werden, insbesondere für
 
 - a. die Durchführung der Spitalplanung,
-- b. die Überprüfung der Preis- und Kostenentwicklung sowie der Wirtschaftlichkeit, Qualität und Zweckmässigkeit der Leistungserbringung.
+- b. die Überprüfung der Preis- und Kostenentwicklung sowie der Wirtschaftlichkeit, Qualität und Zweckmässigkeit der Leistungserbringung,
+- c. die Erstellung von Qualitätsvergleichen und die Information der Bevölkerung über die Ergebnisse.
 
 <sup>2</sup> Betriebsbezogene Daten sind insbesondere Daten betreffend Zusatzhonorare, Personalbestand und die fallbezogene Kostenträgerrechnung. Sie dürfen ohne Anonymisierung bearbeitet werden.
 
-<sup>3</sup> Patientenbezogene Daten sind insbesondere Name, Alter, Geschlecht, Wohnort, AHV-Nummer sowie Art und Umfang der bezogenen medizinischen Leistung. Diese Daten sind nach der Erhebung zu anonymisieren, soweit sie nicht für die Rechnungskontrolle, die Kodierrevision oder die Leistungsstatistik verwendet werden.
+<sup>3</sup> Patientenbezogene Daten sind insbesondere Name, Alter, Geburts- und Todesdatum, Geschlecht, Wohnort, AHV-Nummer sowie Art und Umfang der bezogenen medizinischen Leistung. Diese Daten sind nach der Erhebung zu anonymisieren, soweit sie nicht für die Rechnungskontrolle, die Kodierrevision oder die Leistungsstatistik verwendet werden.
 
-###### § 17a[^7] b. Ausserkantonale Hospitalisation
+###### § 17a[^5] b. Ausserkantonale Hospitalisation
 
-Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 15 vom Spital und von der antragstellenden Ärztin oder dem antragstellenden Arzt Auskunft über die Personalien der Patientin oder des Patienten, die gestellte Diagnose, die vorgesehene oder durchgeführte Behandlung und die Dauer des Spitalaufenthaltes und von der Gemeinde Auskunft über die Meldeverhältnisse verlangen.
+Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 15 vom Spital und von der antragstellenden Ärztin oder dem antragstellenden Arzt Auskunft über die Personalien der Patientin oder des Patienten, die gestellte Diagnose, die vorgesehene oder durchgeführte Behandlung und die Dauer des Spitalaufenthaltes verlangen.
 
 ###### § 18 c. Bearbeiten und Veröffentlichen
 
@@ -214,11 +237,11 @@ Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 1
 
 ###### § 19 KVG-Finanzierungsanteil der öffentlichen Hand – a. Allgemeines
 
-<sup>1</sup> Der Regierungsrat legt jährlich den nach KVG für alle Kantonseinwohnerinnen und -einwohner geltenden Anteil des Kantons an den Vergütungen der Leistungen von Listenspitälern gemäss § 10 fest.
+<sup>1</sup> Der Regierungsrat legt den nach KVG für alle Kantonseinwohnerinnen und -einwohner geltenden Anteil des Kantons an den Vergütungen der Leistungen von Listenspitälern gemäss § 10 fest.[^5]
 
-<sup>2</sup> Der Finanzierungsanteil der öffentlichen Hand geht zulasten des Kantons, gilt als Kostenanteil gemäss Staatsbeitragsgesetz[^8] und wird durch die Direktion ausgerichtet.
+<sup>2</sup> Der Finanzierungsanteil der öffentlichen Hand geht zulasten des Kantons, gilt als Kostenanteil gemäss Staatsbeitragsgesetz[^9] und wird durch die Direktion ausgerichtet.
 
-###### § 19a[^9] b. Förderung ambulanter Behandlungen
+###### § 19a[^10] b. Förderung ambulanter Behandlungen
 
 <sup>1</sup> Die Direktion bezeichnet Untersuchungen und Behandlungen, bei denen die ambulante Durchführung in der Regel wirksamer, zweckmässiger oder wirtschaftlicher ist als die stationäre.
 
@@ -239,7 +262,7 @@ Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 1
 
 - a. Darlehen oder Subventionen bis zu 100% der für den Betriebserhalt notwendigen Mittel gewähren,
 - b. sich an der Trägerschaft privater Spitäler beteiligen,
-- c. betriebsnotwendige Infrastrukturen oder Betriebsgesellschaften nach dem Gesetz betreffend die Abtretung von Privatrechten[^10] enteignen.
+- c. betriebsnotwendige Infrastrukturen oder Betriebsgesellschaften nach dem Gesetz betreffend die Abtretung von Privatrechten[^11] enteignen.
 
 <sup>2</sup> Die Massnahmen können mit Bedingungen und Auflagen verbunden werden, wie insbesondere:
 
@@ -249,13 +272,15 @@ Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 1
 
 <sup>3</sup> Die Gemeinden können bei von ihnen betriebenen Listenspitälern gleichartige Massnahmen ergreifen.
 
-###### § 21 Kontrolle
+###### § 21[^5] Kontrolle
 
-<sup>1</sup> Die Direktion überprüft regelmässig die Einhaltung der Auflagen, Bedingungen und Anforderungen nach diesem Gesetz.
+<sup>1</sup> Die Direktion überprüft regelmässig die Erfüllung der Leistungsaufträge und die Einhaltung der Auflagen, Bedingungen und Anforderungen. Sie kann von den Leistungserbringern Auskunft verlangen und Unterlagen einfordern. Bei Bedarf kann die Überprüfung vor Ort erfolgen.
 
 <sup>2</sup> Sie bezeichnet eine Stelle, bei der Beschwerden eingereicht werden können, wenn Patientinnen und Patienten die Aufnahme in ein Listenspital in Verletzung von § 5 Abs. 1 lit. d verwehrt wurde. Sie kann die Stelle selbst betreiben oder Dritte damit beauftragen.
 
 <sup>3</sup> Sie kann Rechnungs- und Kodierrevisionen durchführen. Die Leistungserbringer erteilen die dazu erforderlichen Auskünfte und gewähren Einsicht in die Bücher und Belege.
+
+<sup>4</sup> Bei der Rechnungsrevision eines Listenspitals gemäss Abs. 3 werden die ihm nahestehenden natürlichen oder juristischen Personen in die Prüfung miteinbezogen.
 
 ###### § 22 Sanktionen
 
@@ -274,7 +299,7 @@ Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 1
 
 <sup>3</sup> Bei schweren oder wiederholten Verletzungen kann der Regierungsrat den Leistungsauftrag ganz oder teilweise entziehen.
 
-# F. Schlussbestimmungen
+# G.[^5] Schlussbestimmungen
 
 ###### § 23 Fehlende Tarifstruktur
 
@@ -282,9 +307,9 @@ Die Direktion kann für die Bewilligung einer Hospitalisation nach §§ 14 und 1
 
 <sup>2</sup> Können sich Leistungserbringer und Versicherer nicht einigen oder legen sie keine KVG-konforme Regelung vor, setzt der Regierungsrat das Abgeltungssystem für stationäre Grundversicherungsleistungen nach den Grundsätzen des KVG fest.
 
-###### § 24 Fehlende Betriebsvergleiche
+###### § 24[^5] Betriebsvergleiche
 
-Solange die Ergebnisse der vom Bundesrat anzuordnenden schweizweiten Betriebsvergleiche zu Kosten und medizinischer Ergebnisqualität nicht vorliegen, führt die Direktion jährlich solche Vergleiche für Zürcher Listenspitäler und bei Bedarf für weitere Spitäler durch.
+Die Direktion kann jährlich Betriebsvergleiche für Zürcher Listenspitäler und bei Bedarf für weitere Spitäler durchführen. Sie kann die Betriebsvergleiche veröffentlichen.
 
 ###### § 25 Qualitätsvorgaben
 
@@ -326,31 +351,33 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 <sup>2</sup> Die Restbuchwerte gemäss Abs. 1 lit. a und lit. b können auch als unverzinsliche Beteiligungen eingebracht werden.
 
-<sup>3</sup> §§ 28 Abs. 2 und 29 gelten sinngemäss. In Fällen von § 29 Abs. 2 oder 3 entscheidet der Gemeindevorstand[^11] anstelle der Direktion. Das Gesetz wird nach Art. 37 der Kantonsverfassung[^12] als dringlich erklärt und tritt auf den 1. Januar 2012 in Kraft. Wird das Referendum ergriffen, die Volksabstimmung aber erst nach dem 31. Dezember 2011 durchgeführt, tritt auf den 1. Januar 2012 die Hauptvorlage in Kraft. Wird in der Volksabstimmung die Variante gemäss Teil B der Vorlage angenommen, tritt diese rückwirkend auf den 1. Januar 2012 in Kraft ( ABl 2011, 1392).
+<sup>3</sup> §§ 28 Abs. 2 und 29 gelten sinngemäss. In Fällen von § 29 Abs. 2 oder 3 entscheidet der Gemeindevorstand[^12] anstelle der Direktion. Das Gesetz wird nach Art. 37 der Kantonsverfassung[^13] als dringlich erklärt und tritt auf den 1. Januar 2012 in Kraft. Wird das Referendum ergriffen, die Volksabstimmung aber erst nach dem 31. Dezember 2011 durchgeführt, tritt auf den 1. Januar 2012 die Hauptvorlage in Kraft. Wird in der Volksabstimmung die Variante gemäss Teil B der Vorlage angenommen, tritt diese rückwirkend auf den 1. Januar 2012 in Kraft ( ABl 2011, 1392).
 
 # Anhang
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gemeindegesetz vom 6. Juni 1926 ( LS 131.1 ): . . .[^13]
-- b. Gesundheitsgesetz vom 2. April 2007 ( LS 810.1 ): . . .[^13]
-- c. Gesetz über die ärztlichen Zusatzhonorare vom 12. Juni 2006 ( LS 813.14 ): . . .[^13]
-- d. Gesetz über das Universitätsspital Zürich vom 19. September 2005 ( LS 813.15 ): . . .[^13]
-- e. Gesetz über das Kantonsspital Winterthur vom 19. September 2005 ( LS 813.16 ): . . .[^13]
-- f. Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni 1999 ( LS 832.01 ): . . .[^13]
-- g. Pflegegesetz vom 27. September 2010 ( LS 855.1 ): . . .[^13]
+- a. Gemeindegesetz vom 6. Juni 1926 ( LS 131.1 ): . . .[^14]
+- b. Gesundheitsgesetz vom 2. April 2007 ( LS 810.1 ): . . .[^14]
+- c. Gesetz über die ärztlichen Zusatzhonorare vom 12. Juni 2006 ( LS 813.14 ): . . .[^14]
+- d. Gesetz über das Universitätsspital Zürich vom 19. September 2005 ( LS 813.15 ): . . .[^14]
+- e. Gesetz über das Kantonsspital Winterthur vom 19. September 2005 ( LS 813.16 ): . . .[^14]
+- f. Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni 1999 ( LS 832.01 ): . . .[^14]
+- g. Pflegegesetz vom 27. September 2010 ( LS 855.1 ): . . .[^14]
 
 [^1]: OS 66, 513.
 [^2]: Inkrafttreten: 1. Januar 2012.
 [^3]: ABl 2011, 291.
 [^4]: ABl 2011, 1187.
-[^5]: SR 832.10.
-[^6]: Aufgehoben durch G vom 30. September 2019 (OS 75, 326; ABl 2018-11-02). In Kraft seit 1. Juli 2020.
-[^7]: Eingefügt durch Einführungsgesetz zum Krankenversicherungsgesetz vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
-[^8]: LS 132.2.
-[^9]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 562; ABl 2016-07-08). In Kraft seit 1. Januar 2018.
-[^10]: LS 781.
-[^11]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
-[^12]: LS 101.
-[^13]: Text siehe OS 66, 513.
-[^14]: Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
+[^5]: Fassung gemäss G vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2022.
+[^6]: SR 832.10.
+[^7]: Aufgehoben durch G vom 30. September 2019 (OS 75, 326; ABl 2018-11-02). In Kraft seit 1. Juli 2020.
+[^8]: Eingefügt durch G vom 5. Juli 2021 (OS 76, 612; ABl 2020-07-17). In Kraft seit 1. Januar 2022.
+[^9]: LS 132.2.
+[^10]: Eingefügt durch G vom 12. Juni 2017 (OS 72, 562; ABl 2016-07-08). In Kraft seit 1. Januar 2018.
+[^11]: LS 781.
+[^12]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^13]: LS 101.
+[^14]: Text siehe OS 66, 513.
+[^15]: Eingefügt durch Einführungsgesetz zum Krankenversicherungsgesetz vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
+[^16]: Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom 14. Januar 2013 (OS 68, 470; ABl 2011, 3771). In Kraft seit 1. Januar 2014.
