@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207632/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Ordonnance sur la gouvernance de la digitalisation et des
 systèmes d'information de l'Etat
-du 28.06.2021 (version entrée en vigueur le 01.07.2021)
+du 28.06.2021 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA);
@@ -635,9 +635,10 @@ Art. A2-2 Domaine de compétence
 1
 Le domaine de compétence de la CIEns s'étend:
 a) aux écoles secondaires du deuxième degré, aux écoles professionnelles,
-au Centre de perfectionnement interprofessionnel, aux centres de formation de l'Institut agricole de l'Etat de Fribourg, à la Haute Ecole pédagogique, au Conservatoire ainsi qu'aux autres écoles et services qui
-font usage des moyens informatiques mis à leur disposition par le SITel
-dans le domaine de l'enseignement;
+au Centre de perfectionnement interprofessionnel, à la section en charge
+de la formation de Grangeneuve, à la Haute Ecole pédagogique, au
+Conservatoire ainsi qu'aux autres écoles et services qui font usage des
+moyens informatiques mis à leur disposition par le SITel dans le domaine de l'enseignement;
 b) aux enseignants et enseignantes, élèves, étudiants et étudiantes ainsi
 qu'au personnel technique ou administratif faisant usage des systèmes
 d'information des écoles de tous les degrés d'enseignement mentionnés
@@ -923,38 +924,48 @@ Adoption
 Elément touché
 
 28.06.2021
+14.12.2021
 
 Acte
+Art. A2-2 al. 1, a)
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.07.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2021
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2021_087
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. A2-2 al. 1, a)
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 28.06.2021
+14.12.2021
 
 22
 
 2021_087
+2021_186

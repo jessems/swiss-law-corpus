@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207632/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Verordnung über die Governance der Digitalisierung und
 der Informationssysteme des Staates
-vom 28.06.2021 (Fassung in Kraft getreten am 01.07.2021)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -630,7 +630,8 @@ Governance der Digitalisierung und der Informationssysteme des Staates – V
 Art. A2-2 Zuständigkeitsbereich
 1
 Der Zuständigkeitsbereich der IKU erstreckt sich auf:
-a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die Bildungszentren des Landwirtschaftlichen Instituts des Kantons Freiburg, die Pädagogische Hochschule, das Konservatorium sowie die sonstigen Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
+a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die für die Ausbildung zuständige
+Sektion von Grangeneuve, die Pädagogische Hochschule, das Konservatorium sowie die sonstigen Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
 b) die Lehrpersonen, Schülerinnen und Schüler, Studierenden sowie auf
 die technischen und Verwaltungsangestellten, welche die Informationssysteme der Schulen aller Unterrichtsstufen nach Buchstabe a nutzen.
 2
@@ -915,29 +916,39 @@ Governance der Digitalisierung und der Informationssysteme des Staates – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 28.06.2021
+14.12.2021
 
 Berührtes Element
 Erlass
+Art. A2-2 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.07.2021
 2021_087
+01.01.2022
+2021_186
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. A2-2 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 28.06.2021
+14.12.2021
 
 22
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.07.2021
 2021_087
+01.01.2022
+2021_186
