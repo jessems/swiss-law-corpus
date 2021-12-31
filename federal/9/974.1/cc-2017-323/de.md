@@ -4,8 +4,8 @@ sr: "974.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/323"
 title: "Bundesgesetz vom 30. September 2016 über die Zusammenarbeit mit den Staaten Osteuropas"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2017-323-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/323/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-323-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz<br>über die Zusammenarbeit mit den Staaten Osteuropas
 
-vom 30. September 2016 (Stand am 1. Dezember 2021)
+vom 30. September 2016 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -87,7 +87,7 @@ Verschiedene Formen der Zusammenarbeit und der finanziellen Leistungen des Bunde
 
 ###### Art. 10
 
-Die Mittel zur Finanzierung der Massnahmen nach diesem Gesetz werden als Rahmenkredite für jeweils mehrere Jahre von der Bundesversammlung mit einfachem Bundesbeschluss bewilligt.
+Die Mittel zur Finanzierung der Massnahmen nach diesem Gesetz werden als Verpflichtungskredite[^3] für jeweils mehrere Jahre von der Bundesversammlung mit einfachem Bundesbeschluss bewilligt.
 
 # 4. Abschnitt: Vollzug
 
@@ -115,11 +115,11 @@ Der Bundesrat legt die Schwerpunkte und die vorrangigen Tätigkeitsbereiche der 
 
 Der Bundesrat sorgt für eine verwaltungsinterne Kohärenz und Koordination der Osteuropapolitik.
 
-###### Art. 15[^3]
+###### Art. 15[^4]
 
 ###### Art. 16 Beratende Kommission
 
-Die Beratende Kommission für internationale Zusammenarbeit nach Artikel 14 des Bundesgesetzes vom 19. März 1976[^4] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe berät den Bundesrat namentlich hinsichtlich der Ziele und der Prioritäten der Zusammenarbeit.
+Die Beratende Kommission für internationale Zusammenarbeit nach Artikel 14 des Bundesgesetzes vom 19. März 1976[^5] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe berät den Bundesrat namentlich hinsichtlich der Ziele und der Prioritäten der Zusammenarbeit.
 
 ###### Art. 17 Evaluationen und Berichterstattung
 
@@ -141,7 +141,7 @@ Die Beratende Kommission für internationale Zusammenarbeit nach Artikel 14 des 
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^5]
+...[^6]
 
 ###### Art. 20 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -153,11 +153,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>4</sup> Die Änderungen gemäss Artikel 19 Ziffer 2 gelten unbefristet.
 
-Datum des Inkrafttretens: 1. Juni 2017[^6]
+Datum des Inkrafttretens: 1. Juni 2017[^7]
 
 [^1]: SR 101
 [^2]: BBl 2016 2333
-[^3]: Aufgehoben durch Anhang Ziff. II 4 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, mit Wirkung seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
-[^4]: SR 974.0
-[^5]: Die Änderungen können unter AS 2017 3219 konsultiert werden.
-[^6]: BRB vom 17. Mai 2017
+[^3]: Ausdruck gemäss Anhang Ziff. 13 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349).
+[^4]: Aufgehoben durch Anhang Ziff. II 4 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, mit Wirkung seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
+[^5]: SR 974.0
+[^6]: Die Änderungen können unter AS 2017 3219 konsultiert werden.
+[^7]: BRB vom 17. Mai 2017
