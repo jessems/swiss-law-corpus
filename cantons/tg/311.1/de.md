@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/311.1/versions/1588/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/311.1/versions/2436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18468"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Strafrecht
 
 (EG StGB)
 
-vom 17.08.2005 (Stand 01.01.2011)
+vom 17.08.2005 (Stand 01.01.2022)
 
 # 1. Einrichtungen für den Strafvollzug
 
@@ -29,11 +29,11 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 <sup>2</sup> Der Grosse Rat entscheidet abschliessend über die Errichtung und den Umbau von Vollzugseinrichtungen.
 
-<sup>3</sup> Der Regierungsrat kann Verträge über den Straf- und Massnahmenvollzug und Freiheitsentzüge im Sinne von Absatz 1 in anderen geeigneten Einrichtungen abschliessen.
+<sup>3</sup> Der Regierungsrat kann Verträge über den Straf- und Massnahmenvollzug und Freiheitsentzüge im Sinne von Abs. 1 in anderen geeigneten Einrichtungen abschliessen.
 
 ###### § 2 Massnahmenzentrum für junge Erwachsene Kalchrain
 
-<sup>1</sup> Das Massnahmenzentrum für junge Erwachsene Kalchrain dient dem Vollzug von Massnahmen für junge Erwachsene sowie dem Vollzug von Schutzmassnahmen und dem Freiheitsentzug für Jugendliche.
+<sup>1</sup> Das Massnahmenzentrum für junge Erwachsene Kalchrain dient dem Vollzug von Massnahmen für junge Erwachsene sowie dem Vollzug von Schutzmassnahmen für Jugendliche. \*
 
 ###### § 3 Kantonalgefängnis
 
@@ -61,7 +61,7 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 ###### § 6 Ausnahmen
 
-<sup>1</sup> Wenn wichtige Gründe vorliegen, ist das Departement ermächtigt, von den Bestimmungen der §§ 2 bis 5 abzuweichen.
+<sup>1</sup> Wenn wichtige Gründe vorliegen, ist das Departement ermächtigt, von den Bestimmungen von § 2 bis § 5 abzuweichen.
 
 ###### § 7 Finanzierung
 
@@ -85,7 +85,7 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 - 1. die Bestimmung der Zahlungsfrist bei Geldstrafe oder Busse und deren Bezug;
 - 2. die Anordnung sofortiger Bezahlung oder Sicherheitsleistung;
-- 3. die Anordnung der Ersatzfreiheitsstrafe bei Nichtbezahlung der Geldstrafe oder Busse.
+- 3. \* …
 
 ###### § 11 Departement
 
@@ -93,7 +93,7 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 ###### § 12 Jugendanwaltschaft
 
-<sup>1</sup> Die Jugendanwaltschaft ist Vollzugsbehörde im Bereich des Bundesgesetzes über das Jugendstrafrecht[^2].
+<sup>1</sup> Die Jugendanwaltschaft ist Vollzugsbehörde im Bereich des Bundesgesetzes über das Jugendstrafrecht (JStG)[^2].
 
 # 3. Durchführung des Vollzugs
 
@@ -119,7 +119,7 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 ###### § 17 Kostgelder
 
-<sup>1</sup> Der Regierungsrat setzt die Kostgelder für die Unterbringung in kantonalen Vollzugseinrichtungen fest, soweit nicht Bestimmungen des Ostschweizerischen Strafvollzugskonkordates[^3] gelten.
+<sup>1</sup> Der Regierungsrat setzt die Kostgelder für die Unterbringung in kantonalen Vollzugseinrichtungen fest, soweit nicht Bestimmungen des Ostschweizerischen Strafvollzugskonkordates gelten.
 
 ###### § 18 Kostenträger
 
@@ -192,11 +192,11 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 ###### § 26 Allgemeiner Teil des Strafgesetzbuches
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches (StGB)[^4] finden auch Anwendung auf Tatbestände, die im kantonalen Recht mit Strafe bedroht sind, sofern die betreffenden Gesetze nicht selbst spezielle Bestimmungen aufstellen.
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches (StGB)[^3] finden auch Anwendung auf Tatbestände, die im kantonalen Recht mit Strafe bedroht sind, sofern die betreffenden Gesetze nicht selbst spezielle Bestimmungen aufstellen.
 
 ###### § 27 Übertretungen
 
-<sup>1</sup> Auf Übertretungen des kantonalen Strafrechts finden die Bestimmungen der Artikel 103 bis 109 StGB Anwendung, soweit im Folgenden nichts Abweichendes bestimmt wird.
+<sup>1</sup> Auf Übertretungen des kantonalen Strafrechts finden die Bestimmungen von Art. 103 bis Art. 109 StGB Anwendung, soweit im Folgenden nichts Abweichendes bestimmt wird.
 
 ###### § 28 Fahrlässigkeit
 
@@ -240,9 +240,11 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 <sup>1</sup> Wer Behörden oder Personen in amtlichen Funktionen, die sich gehörig ausweisen, auf berechtigte Aufforderung hin zur Person oder zum Wohnsitz Angaben verweigert oder darüber vorsätzlich unrichtige Angaben macht, wird mit Busse bestraft.
 
-###### § 38 Verweigerung der Lenkerangabe
+###### § 37a \* Missachtung einer polizeilichen Anordnung
 
-<sup>1</sup> Wer es als Halterin oder Halter eines Fahrzeuges auf behördliche Anfrage unterlässt, die Lenkerin oder den Lenker des Fahrzeuges zu benennen, wird mit Busse bestraft.
+<sup>1</sup> Wer Anordnungen der Kantonspolizei missachtet, die sie im Rahmen ihrer Befugnisse erlässt, wird mit Busse bestraft.
+
+###### § 38 \* …
 
 ###### § 39 Vermummungsverbot
 
@@ -258,7 +260,7 @@ vom 17.08.2005 (Stand 01.01.2011)
 
 ###### § 41 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^4].
 
 ABl. 35/2005
 
@@ -267,10 +269,13 @@ ABl. 35/2005
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 17.08.2005 | 01.01.2007 | Erstfassung | ABl. 35/2005 |
+| § 2 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 10 Abs. 1 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
+| § 10 Abs. 1, 3. | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
+| § 37a | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 38 | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 
-[^1]: 341.1
+[^1]: RB 341.1
 [^2]: SR 311.1
-[^3]: 341.1
-[^4]: SR 311.0
-[^5]: In Kraft gesetzt auf den 1. Januar 2007.
+[^3]: SR 311.0
+[^4]: In Kraft gesetzt auf den 1. Januar 2007.
