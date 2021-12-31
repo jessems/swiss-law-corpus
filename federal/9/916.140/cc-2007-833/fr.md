@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-833-20200701-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-833-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la viticulture et l’importation de vin
 
 (Ordonnance sur le vin)
 
-du 14 novembre 2007 (Etat le 1<sup>er</sup> juillet 2020)
+du 14 novembre 2007 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -612,11 +612,11 @@ L’organe de contrôle a en outre les obligations suivantes:
 
 <sup>2</sup> Il communique aux autorités compétentes toute infraction à la législation agricole ou à celle sur les denrées alimentaires.
 
-<sup>3</sup> L’Administration fédérale des douanes communique à l’organe de contrôle les données relatives au dédouanement qui sont nécessaires à l’exécution de la présente ordonnance.
+<sup>3</sup> L’Office fédéral de la douane et de la sécurité des frontières[^51] communique à l’organe de contrôle les données relatives au dédouanement qui sont nécessaires à l’exécution de la présente ordonnance.
 
 <sup>4</sup> Sur demande, les services fédéraux et cantonaux transmettent à l’organe de contrôle tout renseignement utile à son activité.
 
-###### Art. 41[^51] Surveillance
+###### Art. 41[^52] Surveillance
 
 L’organe de contrôle est soumis à la surveillance du DEFR.
 
@@ -634,9 +634,9 @@ L’organe de contrôle est soumis à la surveillance du DEFR.
 
 Un permis général d’importation (PGI) n’est pas nécessaire dans les cas suivants:
 
-- a.[^52] importations, dans le cadre du «contingent particulier», de vins naturels correspondant aux numéros du tarif douanier 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 et 2934;
+- a.[^53] importations, dans le cadre du «contingent particulier», de vins naturels correspondant aux numéros du tarif douanier 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 et 2934;
 - b. importations provenant de vignes en propre, effectuées en vertu de l’art. 46;
-- c.[^53] importations de vins doux, de spécialités et de mistelles du numéro du tarif douanier 2204.2150.
+- c.[^54] importations de vins doux, de spécialités et de mistelles du numéro du tarif douanier 2204.2150.
 
 ###### Art. 44 Conditions particulières pour l’attribution des parts de contingent tarifaire
 
@@ -660,13 +660,13 @@ Les parts du «contingent particulier» ne sont attribuées qu’aux personnes:
 
 <sup>2</sup> La répartition du contingent tarifaire de jus de raisin n’est pas réglementée.
 
-<sup>3</sup> Les parts du «contingent particulier» sont attribuées chaque année pour un volume de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la gestion du contingent de vins français destinés à la clientèle particulière suisse[^54]. Les importations ne sont pas imputées au contingent tarifaire.
+<sup>3</sup> Les parts du «contingent particulier» sont attribuées chaque année pour un volume de 10 000 hl en vertu du protocole franco-suisse du 11 juin 1965 concernant la gestion du contingent de vins français destinés à la clientèle particulière suisse[^55]. Les importations ne sont pas imputées au contingent tarifaire.
 
 ###### Art. 46 Importations provenant de vignes en propre
 
 <sup>1</sup>
 
-Une quantité de 100 litres de vin provenant de vignes en propre figurant aux numéros du tarif douanier 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 et 2934 peut être importée annuellement par ménage ou par entreprise au TC à condition:[^55]
+Une quantité de 100 litres de vin provenant de vignes en propre figurant aux numéros du tarif douanier 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 et 2934 peut être importée annuellement par ménage ou par entreprise au TC à condition:[^56]
 
 - a. que les vins soient importés dans des récipients d’une contenance supérieure à 2 litres, et
 - b. qu’un document prouvant la propriété et authentifié par l’autorité étrangère compétente soit adressé à l’OFAG avec la demande d’importation au TC.
@@ -675,11 +675,11 @@ Une quantité de 100 litres de vin provenant de vignes en propre figurant aux nu
 
 # Section 8 Dispositions finales
 
-###### Art. 47[^56] Exécution
+###### Art. 47[^57] Exécution
 
 <sup>1</sup> L’OFAG exécute la présente ordonnance pour autant que d’autres instances n’en soient pas chargées.
 
-<sup>2</sup> L’organe de contrôle visé à l’art. 36 exécute, dans le cadre du contrôle du commerce des vins, les art. 19, 21 à 24, 27*a* à 27*f*et 34 à 34*e*.[^57]
+<sup>2</sup> L’organe de contrôle visé à l’art. 36 exécute, dans le cadre du contrôle du commerce des vins, les art. 19, 21 à 24, 27*a* à 27*f*et 34 à 34*e*.[^58]
 
 <sup>3</sup>
 
@@ -697,19 +697,19 @@ Il édicte notamment les mesures suivantes:
 
 <sup>3</sup> Les cantons doivent adapter leurs dispositions relatives aux vins d’appellation d’origine contrôlée le 1<sup>er</sup> juin 2009 au plus tard.
 
-###### Art. 48a[^58] Dispositions transitoires relatives à la modification du 18 octobre 2017
+###### Art. 48a[^59] Dispositions transitoires relatives à la modification du 18 octobre 2017
 
 <sup>1</sup> À partir du 1<sup>er</sup> janvier 2020 au plus tard, les cantons doivent disposer d’un système informatique correspondant aux dispositions prévues aux art. 24*b*, 30, 30*a* et 30*b*. En attendant que les cantons satisfassent aux dispositions prévues aux art. 24*b*, 30, 30*a* et 30*b*, les encaveurs sont soumis aux obligations prévues à l’art. 29 de l’ancien droit.
 
 <sup>2</sup> Les organes de contrôle relevant de la responsabilité des cantons et reconnus comme équivalents au contrôle du commerce des vins par l’OFAG peuvent exercer leur activité de contrôle selon l’ancien droit fédéral jusqu’au 31 décembre 2018 au plus tard. Les entreprises leur étant assujetties seront soumises au contrôle de l’organe de contrôle visé à l’art. 36 à partir du 1<sup>er</sup> janvier 2019 au plus tard.
 
-###### Art. 48b[^59] Disposition transitoire relative à la modification du 31 octobre 2018
+###### Art. 48b[^60] Disposition transitoire relative à la modification du 31 octobre 2018
 
 Les vins suisses d’appellation d’origine contrôlée (AOC) obtenus à partir de raisins des années 2018 et antérieures doivent satisfaire aux exigences en matière d’édulcoration fixées dans l’ancien droit fédéral et les anciens droits cantonaux.
 
 ###### Art. 49 Abrogation du droit en vigueur
 
-L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins[^60] et l’ordonnance du 7 décembre 1998 sur le vin[^61] sont abrogées.
+L’ordonnance du 28 mai 1997 sur le contrôle du commerce des vins[^61] et l’ordonnance du 7 décembre 1998 sur le vin[^62] sont abrogées.
 
 ###### Art. 50 Entrée en vigueur
 
@@ -724,7 +724,7 @@ Annexe 1
 | Désignations | Définitions |
 |---|---|
 | Auslese/Sélection/ Selezione | Dénomination pour un vin d’appellation d’origine contrôlée définie par la législation cantonale. |
-| Beerenauslese/Sélection de grains nobles | Vin d’appellation d’origine contrôlée élaboré avec des raisins atteints par la pourriture noble. La teneur naturelle minimale en sucre est fixée par les cantons. Elle est au minimum de 26,0 °Brix[^62]. Tout enrichissement ou concentration est interdit. |
+| Beerenauslese/Sélection de grains nobles | Vin d’appellation d’origine contrôlée élaboré avec des raisins atteints par la pourriture noble. La teneur naturelle minimale en sucre est fixée par les cantons. Elle est au minimum de 26,0 °Brix[^63]. Tout enrichissement ou concentration est interdit. |
 | Beerli/Beerliwein | Vin rouge d’appellation d’origine contrôlée vinifié sans les rafles. |
 | Château/Castello/Schloss | Dénomination pour un vin d’appellation d’origine contrôlée définie par la législation cantonale. |
 | Eiswein/Vin de glace | Vin d’appellation d’origine contrôlée issu de raisins gelés sur souche au moment de la récolte et pressés avant leur dégel. La récolte doit avoir lieu à une température inférieure ou égale à –7 °C. Tout enrichissement ou concentration est interdit. Minimum 15 % vol. d’alcool en puissance, soit 25,3 °Brix minimum. |
@@ -868,22 +868,23 @@ Païen ou Heida (VS)
 [^41]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
 [^42]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
-[^44]: RS 817.042
+[^44]: [RO 2017 359; 2018 1251. RO 2020 2465 art. 116]. Voir actuellement l’O du 27 mai 2020 (RS 817.042).
 [^45]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
 [^47]: Abrogé par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5843).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
 [^49]: Abrogé par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6123).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
-[^52]: Nouvelle teneur selon l’annexe 3 ch. 12 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
-[^53]: Nouvelle teneur selon l’annexe 7 ch. 8 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
-[^54]: RS 0.946.293.492.1
-[^55]: Nouvelle teneur selon l’annexe 3 ch. 12 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4195).
-[^58]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
-[^59]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4195).
-[^60]: [RO 1997 1182, 1999 303 ch. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705 ch. II 102]
-[^61]: [RO 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 annexe 4 ch. 53]
-[^62]: Nouvelle expression selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123). Il a été tenu compte de cette mod dans tout le texte.
+[^51]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
+[^53]: Nouvelle teneur selon l’annexe 3 ch. 12 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
+[^54]: Nouvelle teneur selon l’annexe 7 ch. 8 de l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+[^55]: RS 0.946.293.492.1
+[^56]: Nouvelle teneur selon l’annexe 3 ch. 12 de l’O du 10 juin 2016 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2017 (RO 2016 2445).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4195).
+[^59]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123).
+[^60]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4195).
+[^61]: [RO 1997 1182; 1999 303 ch. I 9; 2002 1382; 2003 1761; 2004 4911; 2006 4705 ch. II 102]
+[^62]: [RO 1999 86; 2002 1097; 2003 1757, 4915; 2005 2159; 2007 1469 annexe 4 ch. 53]
+[^63]: Nouvelle expression selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6123). Il a été tenu compte de cette mod dans tout le texte.

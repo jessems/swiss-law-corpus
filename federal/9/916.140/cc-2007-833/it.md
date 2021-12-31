@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2007-833-20200701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-833-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente la viticoltura e l’importazione di vino
 
 (Ordinanza sul vino)
 
-del 14 novembre 2007 (Stato 1° luglio 2020)
+del 14 novembre 2007 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -612,11 +612,11 @@ L’organo di controllo ha inoltre i seguenti obblighi:
 
 <sup>2</sup> Esso annuncia alle autorità competenti tutte le osservazioni su infrazioni alla legislazione agricola o sulle derrate alimentari.
 
-<sup>3</sup> L’Amministrazione federale delle dogane comunica all’organo di controllo i dati relativi allo sdoganamento necessari ai fini dell’esecuzione della presente ordinanza.
+<sup>3</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^57] comunica all’organo di controllo i dati relativi allo sdoganamento necessari ai fini dell’esecuzione della presente ordinanza.
 
 <sup>4</sup> I servizi federali e cantonali forniscono all’organo di controllo, su sua domanda, ogni informazione utile alla sua attività.
 
-###### Art. 41[^57] Vigilanza
+###### Art. 41[^58] Vigilanza
 
 L’organo di controllo sottostà alla vigilanza del DEFR.
 
@@ -634,9 +634,9 @@ L’organo di controllo sottostà alla vigilanza del DEFR.
 
 Un permesso generale d’importazione (PGI) non è necessario nei seguenti casi:
 
-- a.[^58] importazioni di vini naturali delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 nell’ambito del «contingent particulier»;
+- a.[^59] importazioni di vini naturali delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 nell’ambito del «contingent particulier»;
 - b. importazioni provenienti dai vigneti propri secondo l’articolo 46;
-- c.[^59] importazioni di vini dolci, di specialità e di mistelle della voce di tariffa 2204.2150.
+- c.[^60] importazioni di vini dolci, di specialità e di mistelle della voce di tariffa 2204.2150.
 
 ###### Art. 44 Condizioni speciali per l’assegnazione di quote del contingente<br>doganale
 
@@ -660,13 +660,13 @@ Le quote del «contingent particulier» sono assegnate solo a persone che:
 
 <sup>2</sup> Si rinuncia a disciplinare la ripartizione del contingente doganale per il succo d’uva.
 
-<sup>3</sup> Le quote del «contingent particulier» sono assegnate ogni anno per un volume di 10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 1965[^60] concernente l’amministrazione di vini francesi destinati alla clientela particolare svizzera. Le importazioni non sono computate nel contingente doganale.
+<sup>3</sup> Le quote del «contingent particulier» sono assegnate ogni anno per un volume di 10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 1965[^61] concernente l’amministrazione di vini francesi destinati alla clientela particolare svizzera. Le importazioni non sono computate nel contingente doganale.
 
 ###### Art. 46 Importazioni provenienti da vigneti propri
 
 <sup>1</sup>
 
-Ogni anno possono essere importati 100 litri di vino proveniente da vigneti propri delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 per economia domestica o azienda all’ADC a condizione che:[^61]
+Ogni anno possono essere importati 100 litri di vino proveniente da vigneti propri delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 per economia domestica o azienda all’ADC a condizione che:[^62]
 
 - a. i vini siano importati in recipienti di capacità superiore a 2 litri, e
 - b. sia presentato all’UFAG, assieme alla domanda di importazione all’ADC, un attestato ufficiale di proprietà, autenticato dall’autorità estera competente.
@@ -675,11 +675,11 @@ Ogni anno possono essere importati 100 litri di vino proveniente da vigneti prop
 
 # Sezione 8: Disposizioni finali
 
-###### Art. 47[^62] Esecuzione
+###### Art. 47[^63] Esecuzione
 
 <sup>1</sup> L’UFAG esegue la presente ordinanza per quanto altri organi non ne siano incaricati.
 
-<sup>2</sup> L’organo di controllo di cui all’articolo 36 esegue, nel quadro del controllo del commercio dei vini, gli articoli 19, 21–24, 27*a*–27*f,* 34–34*e**.*[^63]
+<sup>2</sup> L’organo di controllo di cui all’articolo 36 esegue, nel quadro del controllo del commercio dei vini, gli articoli 19, 21–24, 27*a*–27*f,* 34–34*e**.*[^64]
 
 <sup>3</sup>
 
@@ -697,19 +697,19 @@ Esso adotta in particolare i seguenti provvedimenti:
 
 <sup>3</sup> I Cantoni devono adattare le loro disposizioni relative ai vini a denominazione di origine controllata entro il 1° giugno 2009.
 
-###### Art. 48a[^64] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 48a[^65] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup> I Cantoni devono disporre al più tardi dal 1° gennaio 2020 di un sistema informatico che corrisponda alle disposizioni di cui agli articoli 24*b*, 30, 30*a* e 30*b*. Fintanto che il Cantone non adempie alle disposizioni di cui agli articoli 24*b*, 30, 30*a* e 30*b*, i vinificatori sono soggetti agli obblighi di cui all’articolo 29 nel tenore previgente.
 
 <sup>2</sup> Gli organi di controllo del commercio dei vini sotto la responsabilità dei Cantoni, riconosciuti come equivalenti dall’UFAG, possono esercitare la loro attività di controllo secondo il diritto federale previgente al più tardi fino al 31 dicembre 2018. Le aziende finora ad essi subordinate sottostanno, al più tardi dal 1° gennaio 2019, all’organo di controllo di cui all’articolo 36.
 
-###### Art. 48b[^65] Disposizione transitoria della modifica del 31 ottobre 2018
+###### Art. 48b[^66] Disposizione transitoria della modifica del 31 ottobre 2018
 
 I vini svizzeri a denominazione di origine controllata (DOC) prodotti con uve della vendemmia 2018 e di anni precedenti devono adempiere le esigenze in materia di edulcorazione stabilite dal diritto federale e cantonale previgente.
 
 ###### Art. 49 Diritto vigente: abrogazione
 
-L’ordinanza del 28 maggio 1997[^66] sul controllo del commercio dei vini e l’ordinanza del 7 dicembre 1998[^67] sul vino sono abrogate.
+L’ordinanza del 28 maggio 1997[^67] sul controllo del commercio dei vini e l’ordinanza del 7 dicembre 1998[^68] sul vino sono abrogate.
 
 ###### Art. 50 Entrata in vigore
 
@@ -724,7 +724,7 @@ Allegato 1
 | Diciture | Definizioni |
 |---|---|
 | Auslese/Sélection/<br>Selezione | Denominazione per un vino a denominazione di origine controllata definita dalla legislazione cantonale. |
-| Beerenauslese/<br>Sélection<br>de grains nobles | Vino a denominazione di origine controllata elaborato con uve colpite da marciume nobile. Il tenore naturale minimo di zucchero è fissato dai Cantoni. Esso è di almeno 26,0 °Brix[^68]. L’arricchimento e la concentrazione sono vietati. |
+| Beerenauslese/<br>Sélection<br>de grains nobles | Vino a denominazione di origine controllata elaborato con uve colpite da marciume nobile. Il tenore naturale minimo di zucchero è fissato dai Cantoni. Esso è di almeno 26,0 °Brix[^69]. L’arricchimento e la concentrazione sono vietati. |
 | Beerli/Beerliwein | Vino rosso a denominazione di origine controllata <br>vinificato senza i raspi. |
 | Château/Castello/<br>Schloss | Denominazione per un vino a denominazione di origine controllata definita dalla legislazione cantonale. |
 | Eiswein/Vin de glace | Vino a denominazione di origine controllata ottenuto da uve gelate sulla pianta al momento della raccolta e pressate prima del loro disgelo. La vendemmia deve essere effettuata a una temperatura inferiore o uguale a –7 °C. L’arricchimento e la concentrazione sono vietati. Almeno 15 % di volume di alcol potenziale, ossia almeno 25,3 °Brix. |
@@ -810,22 +810,23 @@ Allegato 4
 [^47]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
 [^48]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
 [^49]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^50]: RS 817.042
+[^50]: [RU 2017 359, 2018 1251. RU 2020 2465 art. 116.]. Vedi ora l’O del 27 mag. 2020 (RS 817.042).
 [^51]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
 [^52]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
 [^53]: Abrogato dal n. I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5843).
 [^54]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
 [^55]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6123).
 [^56]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^57]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^58]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-[^59]: Nuovo testo giusta l’all. 7 n. 8 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
-[^60]: RS 0.946.293.492.1
-[^61]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-[^62]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^63]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
-[^64]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^65]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
-[^66]: [RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705 n. II 102]
-[^67]: [RU 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 all. 4 n. 53]
-[^68]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
+[^57]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^58]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^59]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^60]: Nuovo testo giusta l’all. 7 n. 8 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^61]: RS 0.946.293.492.1
+[^62]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^63]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^64]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
+[^65]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^66]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
+[^67]: [RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705 n. II 102]
+[^68]: [RU 1999 86; 2002 1097; 2003 1757, 4915; 2005 2159; 2007 1469 all. 4 n. 53]
+[^69]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
