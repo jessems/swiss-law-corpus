@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193129/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
@@ -117,7 +117,7 @@ das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 (Art. 9 e und 10 b Schlusstitel ZGB21).
 2 Es verwahrt das geschlossene Güterrechtsregister.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 3
 
@@ -190,12 +190,12 @@ im Schweizerischen Handelsamtsblatt.
 
 Zweiter Titel: Kantonales Zivilrecht
 Erster Abschnitt: Personenrecht
-§ 48.
-§ 49. 1 Wald-, Flur-, Viehbesitzer-, Brunnen-, Meliorationsgenossenschaften und Genossenschaften zu ähnlichen Zwecken erhalten das
-Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
-soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
-bestehen, aus den Statuten ersichtlich ist.
-1. 1. 21 - 111
+A. Elektronische Überwachung zum Schutz gewaltbetroffener
+Personen82
+§ 48.82 1 Die für den Justizvollzug zuständige Direktion vollzieht
+die gerichtlich angeordnete elektronische Überwachung zum Schutz gewaltbetroffener Personen (Art. 28 c Abs. 1 ZGB21 und Art. 343 Abs. 1bis
+Schweizerische Zivilprozessordnung vom 19. Dezember 200826).
+1. 1. 22 - 115
 
 5
 
@@ -203,9 +203,17 @@ bestehen, aus den Statuten ersichtlich ist.
 
 EG ZGB
 
+2 Das Gericht, das die elektronische Überwachung anordnet, auferlegt die Kosten des Vollzugs der gefährdenden Person unter Berücksichtigung ihrer finanziellen Verhältnisse.
+3 Zuständiges Gericht für die Verlängerung der elektronischen Überwachung ist das Einzelgericht gemäss § 24 lit. e GOG2.
+4 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+
+B. Weitere Bestimmungen zum Personenrecht82
+§ 49. 1 Wald-, Flur-, Viehbesitzer-, Brunnen-, Meliorationsgenossenschaften und Genossenschaften zu ähnlichen Zwecken erhalten das
+Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
+soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
+bestehen, aus den Statuten ersichtlich ist.
 2 Die Art. 53–58 und 64–79 ZGB21 finden entsprechende Anwendung, soweit sich nicht aus dem Bestehen von Teilrechten (Gerechtsamen) der Genossenschafter oder aus den besonderen Gesetzen oder
 den folgenden Bestimmungen Abweichungen ergeben.
-
 § 50. 1 In den Versammlungen von Korporationen mit Teilrechten der Mitglieder ist nicht nach Personen, sondern nach Teilrechten
 zu stimmen.
 2 Bei Wahlen und Beschlüssen entscheidet die Mehrheit der in der
@@ -220,19 +228,23 @@ der Mitglieder mehr als einen Drittel sämtlicher Teilrechte vertreten.
 2 Die Teilrechte der Korporationsmitglieder sind in ein besonderes,
 beim Grundbuchamt des Sitzes der Korporation zu führendes Verzeichnis aufzunehmen. Sie sind in allen Beziehungen wie Grundstücke
 zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Eintragung in das genannte Verzeichnis.
-3 Die näheren Vorschriften7 erlässt das Obergericht.
-4 Die Gebühren für den Verkehr mit Teilrechten richten sich nach
-dem Notariatsgesetz4.40
-§ 55. Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen
-Mitglied zustehen.
-§ 56. Bei der Auflösung wird das Vermögen der Korporation an
-die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
-
 6
 
 EG ZGB
 
 230
+
+3
+
+Die näheren Vorschriften7 erlässt das Obergericht.
+Die Gebühren für den Verkehr mit Teilrechten richten sich nach
+dem Notariatsgesetz4.40
+4
+
+§ 55. Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen
+Mitglied zustehen.
+§ 56. Bei der Auflösung wird das Vermögen der Korporation an
+die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
 Zweiter Abschnitt: Familienrecht
 A. Allgemeine Bestimmungen51
@@ -254,16 +266,8 @@ an.72
 2 Die Inkassohilfe wird auch gewährleistet für Unterhaltsansprüche
 aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder
 Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB21).
-3 Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4
-PartG23).59
-§§ 58–63.74
-§ 64.
-§ 65.74
-§§ 66–69.
-§ 70.74
-§ 71.53
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 7
 
@@ -271,6 +275,15 @@ PartG23).59
 
 EG ZGB
 
+3 Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4
+PartG23).59
+
+§§ 58–63.74
+§ 64.
+§ 65.74
+§§ 66–69.
+§ 70.74
+§ 71.53
 § 72.53
 §§ 73–75.74
 §§ 76–81.74
@@ -287,8 +300,16 @@ EG ZGB
 
 C. Findelkinder
 § 118. 1 Findelkinder erhalten das Gemeindebürgerrecht derjenigen Gemeinde, in welcher sie gefunden worden sind.
+
+8
+
+EG ZGB
+
+230
+
 2 Vorbehalten bleibt die nachherige Ausmittlung des dem Kinde
 angeborenen Gemeindebürgerrechts.
+
 § 119. Der Staat bezahlt der Gemeinde, welche vier Jahre lang ein
 Findelkind versorgt hat, ohne dass dessen Herkunft entdeckt wurde,
 einen einmaligen Betrag von Fr. 800.
@@ -298,12 +319,6 @@ D. Betreibungsrechtliche Bestimmungen
 Eigenschuld betrieben und ist sein Anteil am Gesamtgut gepfändet
 worden, teilt dies der Betreibungsbeamte der unteren Aufsichtsbehörde
 in Betreibungssachen mit.
-8
-
-EG ZGB
-
-230
-
 § 121.38
 § 122.73 1 Der Konkurs- oder Betreibungsbeamte befragt den
 Schuldner in jedem Konkurs- oder Pfändungsfall, ob gegen ihn zugunsten folgender Personen Eigentums- oder Forderungsansprüche bestehen:
@@ -321,6 +336,14 @@ Betreibungsbeamte der zuständigen KESB Anzeige.
 E. Konkubinat
 § 123.
 
+1. 1. 22 - 115
+
+9
+
+230
+
+EG ZGB
+
 Dritter Abschnitt: Erbrecht
 A. Erbrecht des Gemeinwesens
 § 124. Fällt eine Erbschaft aufgrund des Art. 466 ZGB21 an den
@@ -330,14 +353,6 @@ Gemeinde abzugeben.
 
 Abis.38
 § 124 a.38
-
-1. 1. 21 - 111
-
-9
-
-230
-
-EG ZGB
 
 B. Sicherung des Erbganges
 § 125.73 1 Die Zuständigkeit für die Anordnung von Massregeln
@@ -355,6 +370,13 @@ KESR3.
 § 127.73 Die KESB oder der Beistand der betroffenen Person
 beantragt dem Einzelgericht andere zur Sicherung des Erbganges
 nötige Massnahmen gemäss Art. 551 ZGB21.
+
+10
+
+EG ZGB
+
+230
+
 § 128.73 1 Das Einzelgericht ordnet die Siegelung des Nachlasses
 an, wenn die Inventaraufnahme zur Sicherung des Nachlasses nicht
 ausreicht. Es prüft eine Siegelung insbesondere wenn
@@ -368,13 +390,6 @@ c. Ungewissheit über die Erbberechtigten herrscht und ein gerichtlicher Aufruf 
 
 C. Öffentliches Inventar
 § 129.
-
-10
-
-EG ZGB
-
-230
-
 § 130. Der Rechnungsruf ist im Amtsblatt zu veröffentlichen und
 am Wohnsitz und in der Heimatgemeinde des Erblassers öffentlich
 bekannt zu machen; der Notar kann, wenn erforderlich, die Veröffentlichung auch in andern Blättern anordnen.
@@ -388,23 +403,25 @@ D. Teilung der Erbschaft30
 § 133. 1 Ein zusammenhängendes Stück landwirtschaftlichen Bodens, welches weniger als 60 Aren umfasst, ist nicht weiter teilbar. Es
 ist bei der Teilung einem der Miterben gegen Entschädigung an die
 übrigen zuzuteilen.
-2 Gelangt ein landwirtschaftliches Grundstück von 60 oder mehr
-Aren zur Teilung, so muss der einzelne Teil mindestens 30 Aren ausmachen.
-3 Bei der Teilung von Weinbergen darf der einzelne Teil nicht weniger als fünf Aren betragen.
-4 Auf Gärten, Pünten und Bauplätzen findet diese Bestimmung
-keine Anwendung.
-§ 134. Sind ausnahmsweise Gründe für weitere Teilung landwirtschaftlichen Bodens vorhanden, so kann der Richter sie ungeachtet
-der Einsprachen einzelner Erben anordnen.
-§ 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB21
-erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 11
 
 230
 
 EG ZGB
+
+2 Gelangt ein landwirtschaftliches Grundstück von 60 oder mehr
+Aren zur Teilung, so muss der einzelne Teil mindestens 30 Aren ausmachen.
+3 Bei der Teilung von Weinbergen darf der einzelne Teil nicht weniger als fünf Aren betragen.
+4 Auf Gärten, Pünten und Bauplätzen findet diese Bestimmung
+keine Anwendung.
+
+§ 134. Sind ausnahmsweise Gründe für weitere Teilung landwirtschaftlichen Bodens vorhanden, so kann der Richter sie ungeachtet
+der Einsprachen einzelner Erben anordnen.
+§ 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB21
+erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
 Vierter Abschnitt: Sachenrecht
 A. Allgemeine Bestimmungen
@@ -422,6 +439,13 @@ Aufzüge, elektrische Leitungen, Kessel, Ventilatoren, Röhrenleitungen, Hammer,
 § 136. Zugehör von Liegenschaften sind unter den Voraussetzungen des Art. 644 ZGB21 nach Ortsgebrauch:
 die zu einem Gebäude oder eine Einfriedigung gehörenden Schlüssel,
 Vorfenster, Fensterladen,
+
+12
+
+EG ZGB
+
+230
+
 bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute
 oder mit einer Feuermauer in feste Verbindung gebrachte Öfen
 und Herde vorhanden sind,
@@ -434,13 +458,6 @@ der auf einem landwirtschaftlichen Gute erzeugte und daselbst vorhandene Dünger
 bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden
 Liegenschaft (Fabrik, Mühle, Säge, Stampfe, Trotte, Käserei, Werkstatt usw.) die eigens für dieselbe konstruierten oder ihrer besonderen Einrichtung angepassten oder sonst zur dauernden Benutzung für dieselbe bestimmten Vorrichtungen, wie Spinnstühle,
 nebst Spindeln und Spulen, mechanische Webstühle, Strickmaschinen, Mahlgänge und dergleichen, sowie die dazu gehörenden Gerätschaften und Werkzeuge.
-
-12
-
-EG ZGB
-
-230
-
 B. Öffentliche Sachen
 § 137.64
 §§ 137bis–144.
@@ -456,11 +473,21 @@ die Berggerechtigkeit verleihen.
 nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten
 Ausdehnung, wobei auf Ermöglichung einer rationellen Ausbeutung
 Rücksicht zu nehmen und das Heimfallsrecht zu regeln ist.
+
+1. 1. 22 - 115
+
+13
+
+230
+
+EG ZGB
+
 3 Der Regierungsrat kann eine angemessene Konzessionsgebühr
 festsetzen, die nach der nutzbaren Förderung und der örtlichen und
 zeitlichen Ausdehnung der Verleihung zu bemessen ist.
 4 Der Staat kann die Ausbeutung selbst betreiben. In diesem Falle
 hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
+
 § 150. 1 Der Grundeigentümer hat Anspruch auf Ersatz allen
 Schadens.
 2 Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen
@@ -472,14 +499,6 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB21), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 1. 21 - 111
-
-13
-
-230
-
-EG ZGB
-
 II. Pflanzen von Bäumen
 § 169. 1 Gegen den Willen des Nachbars dürfen Gartenbäume,
 kleinere Zierbäume, Zwergobstbäume und Sträucher nicht näher als
@@ -495,6 +514,13 @@ so ist auch für die Bäume der letzteren Art ein Zwischenraum von 8 m
 zu beobachten.
 2 Baumschulpflanzungen dürfen nicht näher als 1 m an die nachbarliche Grenze gesetzt werden. Die in § 173 festgesetzte Verjährung läuft
 nicht, solange die Baumschule besteht.
+
+14
+
+EG ZGB
+
+230
+
 § 171. Besteht das angrenzende Land aus Waldboden, so dürfen
 Sträucher und Bäume jeder Art nicht näher als 50 cm an der Grenze
 stehen und fällt die Pflicht, sie unter der Schere zu halten, weg.
@@ -511,13 +537,6 @@ welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gesta
 Landes zu; sie verjährt
 a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes
 oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes,
-
-14
-
-EG ZGB
-
-230
-
 b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt
 sind.
 § 174. Bäume, welche infolge des früheren Rechts oder der
@@ -527,6 +546,14 @@ ihrem Bestand geschützt; wenn sie aber abgehen, so tritt für die Neupflanzung 
 öffentlichen Strassen, Plätzen und Fusswegen kann keine privatrechtliche Einsprache erhoben werden, wenn eine Entfernung von mindestens 5 m von der Verkehrsbaulinie oder der sonstigen Baubegrenzungslinie beobachtet wird. Auf bestehenden derartigen Anlagen
 dürfen abgehende Bäume und Sträucher auch bei geringerem Abstand
 durch neue ersetzt werden.
+
+1. 1. 22 - 115
+
+15
+
+230
+
+EG ZGB
 
 III. Tretrecht
 § 175. Soweit übungsgemäss das Tretrecht besteht, ist der Pflüger
@@ -543,15 +570,6 @@ V. Einfriedigung
 § 177. Grünhecken dürfen gegen den Willen des nachbarlichen
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
-
-1. 1. 21 - 111
-
-15
-
-230
-
-EG ZGB
-
 § 178. Andere Einfriedigungen, wie sogenannte tote Hecken,
 Holzwände oder Mauern, welche die Höhe von 150 cm nicht übersteigen, darf der Eigentümer an der Grenze anbringen und daran auch
 Spaliere ziehen. Wenn die Einfriedigungen aber jene Höhe überschreiten, so kann der Nachbar begehren, dass sie je um die Hälfte der Höhe
@@ -564,6 +582,13 @@ in Kenntnis gesetzt hat. Entsteht dem Nachbar ein Schaden, so ist dafür Ersatz 
 VI. Weitere Beschränkungen
 § 180. Es bleiben vorbehalten die Bestimmungen über die Flurund Feldwege, das Planungs- und Baugesetz10, das Strassengesetz12,
 das Wassergesetz13, das Forstgesetz19 und die Bestimmungen zur Förderung der Landwirtschaft18.
+
+16
+
+EG ZGB
+
+230
+
 § 181.37
 § 182.
 § 183.71
@@ -575,13 +600,6 @@ der Betroffene berechtigt, vom Gemeinwesen, das die Eigentumsbeschränkung erlas
 3 Für die Entschädigungspflicht und die Bemessung der Entschädigung sind die Verhältnisse bei Inkrafttreten der Eigentumsbeschränkung massgebend. Die Entschädigung wird zum jeweiligen Zinsfuss
 der Zürcher Kantonalbank für bestehende erste Hypotheken auf
 Wohnliegenschaften von dem Zeitpunkt an verzinst, in dem der Berechtigte sie geltend macht.
-
-16
-
-EG ZGB
-
-230
-
 § 183ter. 1 Der Betroffene hat seine Ansprüche innert zehn Jahren
 seit dem Inkrafttreten der Eigentumsbeschränkung dem Gemeinwesen schriftlich anzumelden.
 2 Werden die Ansprüche ganz oder teilweise bestritten, so hat das
@@ -598,6 +616,15 @@ gemildert oder beseitigt wird. Bei Handänderungen geht die Rückerstattungspfli
 die Verhältnisse des Betroffenen Rücksicht zu nehmen. Wo Gründe
 der Billigkeit es rechtfertigen, ist die Rückerstattung bis spätestens auf
 den Zeitpunkt der Realisierung des erwirkten Vorteils durch Veräusserung oder Überbauung zu verschieben.
+
+1. 1. 22 - 115
+
+17
+
+230
+
+EG ZGB
+
 3 Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 4 Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von
 Privatrechten15 Anwendung.
@@ -609,15 +636,6 @@ treiben. Indessen ist, wenn nicht aus den Umständen auf ein ausgedehntes Recht 
 nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
-
-1. 1. 21 - 111
-
-17
-
-230
-
-EG ZGB
-
 § 185. Gebahnter Wege durch offenes Feld und Wald darf jeder
 Fussgänger sich bedienen, wenn kein besonderes Verbot im Wege steht.
 § 186. Wer ein Fahrwegrecht hat, darf auch über den Weg reiten
@@ -632,6 +650,13 @@ da an auch über offenen (apern) Boden mit Wagen gefahren werden,
 insofern kein anderer Weg ohne namhafte Erschwerung benutzt werden kann.
 § 188. Die Breite der Wege und das Mass des freien Luftraumes
 über denselben werden durch die Landessitte und das Bedürfnis bestimmt.
+
+18
+
+EG ZGB
+
+230
+
 § 189. Das Weiderecht ist von seiten des belasteten Grundeigentümers jederzeit ablösbar gegen volle Entschädigung des Berechtigten,
 sei es durch Bezahlung oder einstweilige Versicherung und Verzinsung
 einer dem schatzungsmässigen Werte des Rechts entsprechenden
@@ -646,13 +671,6 @@ ebenfalls zu unterziehen.
 § 191. 1 Ebenso sind Holzungsrechte von seiten des belasteten
 Waldeigentümers ablösbar.
 2 Die forstgesetzlichen Bestimmungen27 bleiben vorbehalten.
-
-18
-
-EG ZGB
-
-230
-
 § 192. Insofern die Weid- oder Holzungsrechte aus der ursprünglichen Gemeindeverbindung hervorgegangen sind und einer Genossenschaft von Gerechtigkeitsbesitzern zustehen, während der Boden
 der ursprünglich gemeinen Weide oder Waldung einer Gemeinde zugehört, so ist sowohl die Gemeinde als die Genossenschaft der Gerechtigkeitsbesitzer berechtigt, eine Auseinandersetzung ihrer verschiedenen Ansprüche durch Teilung des Bodens zu fordern. Ist die
 Realteilung wegen forstgesetzlicher Bestimmungen nicht zulässig, so
@@ -662,13 +680,29 @@ liegenden Rechte und der Beschränkung des Gerechtigkeitsbesitzes zu
 einem Sechstel bis zu einem Achtel des gesamten Grundstückes anzuschlagen.
 
 E. Grundpfandrechtliche Bestimmungen
+
+a.
+
 § 194. Von Gesetzes wegen bestehen folgende Pfandrechte:
 zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung17),
-b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des
+
+1. 1. 22 - 115
+
+19
+
+230
+b.
+
+c.42
+
+EG ZGB
+
+für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des
 genannten Gesetzes,
-c.42 zugunsten des Staates oder der Gemeinden für Forderungen, die
+zugunsten des Staates oder der Gemeinden für Forderungen, die
 ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen
 einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz13),
+
 d.
 e.47 zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz9),
 42
@@ -677,27 +711,13 @@ zugunsten des Staates, der Gemeinden und der Werkträger für
 Beiträge und Anschlussgebühren für öffentliche Unternehmungen
 und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz13),
-a.
-
-1. 1. 21 - 111
-
-19
-
-230
-g.
-
-h.81
-
-EG ZGB
-
-zugunsten der öffentlichrechtlichen Genossenschaften und der
+g. zugunsten der öffentlichrechtlichen Genossenschaften und der
 vertraglich zusammengeschlossenen Grundeigentümer, welche
 gemeinschaftlich eine Verbesserungsmassnahme im Sinne der
 §§ 45 bis 140 des Landwirtschaftsgesetzes18 durchführen oder ein
 geschaffenes Werk unterhalten oder betreiben, für die Ansprüche
 gegen die Beteiligten,
-zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz11).
-
+h.81 zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz11).
 § 195.47 Die gesetzlichen Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung. Die in § 194 lit. c und f genannten erlöschen
 jedoch, wenn sie nicht innerhalb von sechs Monaten nach der Fälligkeit der Forderung eingetragen werden, diejenigen nach § 194 lit. e,
 wenn sie nicht eingetragen werden innerhalb von drei Jahren nach der
@@ -710,6 +730,13 @@ nach dem Zeitpunkt der Entstehung der Forderung. Sie gehen allen
 übrigen Pfandrechten vor. Ihre eigene Rangordnung bestimmt sich
 nach der Reihenfolge ihrer Aufzählung in § 194. Die in § 194 lit. f
 genannten Pfandrechte stehen untereinander im gleichen Rang.
+
+20
+
+EG ZGB
+
+230
+
 § 197. Einen gesetzlichen Anspruch auf Errichtung eines Grundpfandrechts haben:
 a und b.
 c. die Gemeinden für die Kosten des Vollzugs und der Ausführung
@@ -720,13 +747,6 @@ e.41 der Staat für Staatsbeiträge an Investitionen, soweit nicht von
 Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen
 und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
 § 198. Auf Grundstücke, die zur Erfüllung der gemäss der Gesetzgebung unerlässlichen öffentlichen Aufgaben der Gemeinde bestimmt sind, darf ohne Zustimmung des Regierungsrates ein Grundpfand nicht errichtet werden.29
-
-20
-
-EG ZGB
-
-230
-
 § 199. Will der Eigentümer eines durch Brand zerstörten oder
 beschädigten Gebäudes dasselbe nicht wiederherstellen, so sind die
 Pfandgläubiger verpflichtet, die Versicherungssumme anzunehmen und
@@ -744,6 +764,15 @@ Bewilligung des Regierungsrates. Sie darf nur vertrauenswürdigen
 Personen erteilt werden.
 2 Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907
 ZGB21).
+
+1. 1. 22 - 115
+
+21
+
+230
+
+EG ZGB
+
 § 203. 1 Der Pfandleiher darf an Zins nicht mehr als 1% für den
 Monat beziehen.
 2 Der Zins darf nicht vorausgenommen werden.
@@ -759,15 +788,6 @@ vor Ablauf von sechs Monaten seit dessen Hingabe zurückgefordert
 werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
-
-1. 1. 21 - 111
-
-21
-
-230
-
-EG ZGB
-
 § 206. Der Pfandleiher hat die bei ihm hinterlegten Pfänder
 gegen Feuergefahr zu versichern.
 § 207. Der Verkauf der Pfandgegenstände erfolgt ohne vorgängige Betreibung durch das Betreibungsamt.
@@ -782,6 +802,13 @@ bestimmen, in welcher sie auf die Gant zu bringen sind.
 § 210. Ist der Anspruch des Verpfänders auf den Überschuss des
 Pfanderlöses durch Verjährung erloschen, so fällt der hinterlegte Betrag in das Armengut der Gemeinde.
 § 211.64
+
+22
+
+EG ZGB
+
+230
+
 § 212.56, 63 1 Pfandleiher sind zu ordnungsgemässer Führung von
 Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
 2 Die Verordnung20 regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
@@ -791,13 +818,6 @@ Verordnungen wiederholt oder in grober Weise zuwidergehandelt,
 kann die Bewilligung entzogen werden.
 § 214.56 Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates,
 soweit das Bundesgesetz über den Konsumkredit25 sie der Bewilligungspflicht unterstellt.
-
-22
-
-EG ZGB
-
-230
-
 § 215.55 1 Bei Kreditgeschäften, die nicht dem Bundesgesetz über
 den Konsumkredit unterstehen, dürfen die jährlichen Kreditkosten
 höchstens 18 Prozent betragen. Als Kreditkosten gelten die Beträge,
@@ -817,6 +837,14 @@ G. Grundbuchwesen56
 § 217. Die Anlage des Grundbuches erfolgt nach politischen
 Gemeinden. Das Obergericht kann für einzelne Gemeinden andere
 Vorschriften aufstellen.
+1. 1. 22 - 115
+
+23
+
+230
+
+EG ZGB
+
 § 218. Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere mit Rücksicht auf die bisherigen Einrichtungen und nach Massgabe des Bedürfnisses weiter erforderlichen
 Vorschriften werden durch eine Verordnung des Obergerichtes7 festgestellt.
 § 219. Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Belege für die Grundbucheintragung ein Urkundenprotokoll treten soll, dessen Einschreibungen die öffentliche
@@ -825,14 +853,6 @@ Beurkundung herstellen (Art. 948 ZGB21).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 1. 21 - 111
-
-23
-
-230
-
-EG ZGB
-
 § 221.40 Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach
 dem Notariatsgesetz4.
 § 222.71
@@ -842,6 +862,12 @@ A. Versteigerung
 § 223. Freiwillige öffentliche Versteigerungen bedürfen der Mitwirkung des Gemeindeammanns. Ausgenommen sind die Versteigerungen von Staatsbehörden und die Versteigerungen von Gemeinden
 und öffentlichrechtlichen Korporationen über den Ertrag der Gemeinde- oder Korporationsgüter, die Jahresnutzungen, die Verpachtung der gemeinsamen Grundstücke und über das Halten von Zuchttieren.
 §§ 224–229.
+
+24
+
+EG ZGB
+
+230
 
 B. Miete und Pacht67
 § 229 a.67 1 Der Mäkler (Art. 412 ff. OR24) von Wohnräumen im
@@ -853,13 +879,6 @@ nach Abschluss des Mäklervertrages kein Mietvertrag zustande, ist die
 Sicherheitsleistung dem Mietinteressenten zurückzuerstatten.
 § 229 b.54, 75 1 Beträgt der Leerwohnungsbestand im Kanton höchstens 1,5%, sind Vermieterinnen und Vermieter von Wohnräumen verpflichtet, beim Abschluss eines Mietvertrages das in Art. 270 Abs. 2
 OR24 vorgesehene Formular zu verwenden.
-
-24
-
-EG ZGB
-
-230
-
 2 Das kantonale statistische Amt ermittelt jeweils per 1. Juni den
 Leerwohnungsbestand im Kanton. Liegt der Leerwohnungsbestand
 gegenüber dem Vorjahr neu unter dem Wert von 1,5%, ordnet der
@@ -875,6 +894,15 @@ Aufsicht aus (Art. 406 c Abs. 1 OR24).
 
 D. Vorlegung von beweglichen Sachen oder Urkunden67
 § 230. Wer ein rechtliches Interesse an der Vorzeigung einer beweglichen Sache hat und das Vorhandensein dieses Interesses bescheinigt, darf vom Inhaber fordern, dass er sie zur Einsichtnahme vorlege.
+
+1. 1. 22 - 115
+
+25
+
+230
+
+EG ZGB
+
 § 231. Die Einsicht gerichtlicher oder notarialischer Akten und
 Protokolle oder anderer öffentlicher Urkunden ist Privatpersonen gestattet, sofern ein rechtliches Interesse an der Einsichtnahme bescheinigt wird.
 § 232. Die Einsichtnahme in eine Privaturkunde kann von jedermann, der nach dem Inhalt der Urkunde als Beteiligter erscheint, insoweit verlangt werden, als ein rechtliches Interesse an der Einsichtnahme bescheinigt wird. Insbesondere gilt dies für:
@@ -887,15 +915,7 @@ die Bücher der Börsenagenten und Sensale für die Personen, deren
 Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
-
-1. 1. 21 - 111
-
-25
-
-230
 § 233.
-
-EG ZGB
 
 Gefahr und Kosten der Vorlegung trägt der Gesuchsteller.
 
@@ -907,6 +927,12 @@ die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch21 vorgesehenen Regist
 Kaufleuten.
 §§ 235bis–235quater.
 § 235 a.46
+
+26
+
+EG ZGB
+
+230
 
 Sechster Abschnitt: Beurkundung und Beglaubigung
 A. Öffentliche Beurkundung
@@ -926,28 +952,31 @@ Tatsachen und für die Beobachtung der vorgeschriebenen Formen verantwortlich.
 Notar die Identität und gegebenenfalls die Vertretungsbefugnis der
 mitwirkenden Personen, ihre Urteilsfähigkeit und soweit erforderlich
 ihre Handlungsfähigkeit.
-26
-
-EG ZGB
-
-230
-
 2 Fehlt es an den Voraussetzungen oder erscheinen diese als zweifelhaft, lehnt der Notar die Beurkundung ab. Auf Verlangen der
 Parteien kann er sie gleichwohl vornehmen, hat aber in der Urkunde
 einen entsprechenden Vorbehalt anzubringen.
 3 Der Notar vergewissert sich, dass der Inhalt der von den Parteien
 vorgelegten oder für sie von ihm aufgesetzten Urkunde dem wirklichen Parteiwillen entspricht, und er sorgt dafür, dass die Urkunde
 diesen klar und vollständig zum Ausdruck bringt.
-
 § 240. 1 Der Notar verliest den Parteien die Urkunde oder lässt
 sie von diesen unter seiner Aufsicht durchlesen. Die Parteien haben
 ausdrücklich zu erklären, dass die Urkunde ihrem Willen entspreche,
 und diese zu unterzeichnen.
+
+1. 1. 22 - 115
+
+27
+
+230
+
+EG ZGB
+
 2 Sodann vollzieht der Notar die Beurkundung, indem er auf der
 Urkunde erklärt, diese enthalte den ihm mitgeteilten Parteiwillen, sei
 von den Parteien zur Kenntnis genommen, von ihnen genehmigt und
 unterzeichnet worden. Er siegelt und unterzeichnet die Urkunde unter
 Angabe von Ort und Zeit der Beurkundung.
+
 § 241. Beurkundungshandlungen gemäss § 240 haben im Beisein
 aller beteiligten Personen in der Regel im Amtslokal des Notars zu
 geschehen und sind ohne wesentliche Unterbrechung zu Ende zu führen.
@@ -965,14 +994,6 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 1. 21 - 111
-
-27
-
-230
-
-EG ZGB
-
 B. Beglaubigungen
 § 246. 1 Jeder Gemeindeammann34 und jeder Notar des Kantons
 ist zur Vornahme von Beglaubigungen ermächtigt.
@@ -981,6 +1002,13 @@ andern Stellen übertragen ist, bleibt vorbehalten.
 3 Auf Verlangen beglaubigt die vom Regierungsrat bezeichnete
 Stelle die Unterschriften der in Abs. 1 und 2 aufgeführten Personen
 und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.49
+
+28
+
+EG ZGB
+
+230
+
 § 247. 1 Die Beglaubigung einer Unterschrift oder eines Handzeichens erfolgt nur, wenn die Unterschrift oder das Handzeichen in
 Gegenwart des Beamten vollzogen oder vom Aussteller persönlich
 anerkannt worden ist.
@@ -998,13 +1026,6 @@ ist erforderlich,
 der Beglaubigung ausdrücklich zu erwähnen,
 2. dass die Abschrift oder Kopie mit dem Original verglichen wurde.
 2 Finden sich im Original Streichungen, Einschaltungen und dergleichen, so werden diese Umstände in der Abschrift vermerkt.
-
-28
-
-EG ZGB
-
-230
-
 § 249. 1 Bei Auszügen aus Urkunden wird in gleicher Weise verfahren, und es wird in der Abschrift nicht nur vermerkt, dass sie nur
 einen Auszug enthält, sondern es werden auch die Auslassungen hervorgehoben. Ausserdem kann im Zeugnis bescheinigt werden, dass nach
 Ansicht des Beamten nichts zur Sache Gehöriges weggelassen worden
@@ -1013,6 +1034,15 @@ sei.
 § 250. Die Sicherung des Datums einer Privaturkunde erfolgt
 durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung,
 wann und durch wen die Urkunde vorgelegt wurde.
+
+1. 1. 22 - 115
+
+29
+
+230
+
+EG ZGB
+
 § 250 a.77 Wer zur Vornahme von Beglaubigungen ermächtigt ist,
 darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von
 Unterschriften elektronisch beglaubigen.
@@ -1031,14 +1061,6 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
-1. 1. 21 - 111
-
-29
-
-230
-
-EG ZGB
-
 § 257. Vormundschaften über Personen, deren Aufenthalt unbekannt ist, werden als Beistandschaften fortgeführt.
 § 258.
 
@@ -1046,7 +1068,15 @@ V. Grundpfandrecht
 § 259. 1 Dem Inhaberschuldbrief des neuen Rechts werden gleichgestellt: die Schuldbriefe sowie diejenigen Kaufschuldbriefe, welche die
 Bemerkung enthalten, dass bei dem dem Titel zu Grunde liegenden
 Rechtsgeschäft die Nachwährschaft wegbedungen worden ist.
+
+30
+
+EG ZGB
+
+230
+
 2 Der Grundpfandverschreibung des neuen Rechts werden die Versicherungsbriefe gleichgestellt (Kreditversicherungsbriefe, Weibergutsversicherungsbriefe, Bürgschaftsversicherungsbriefe und dergleichen).
+
 § 260. 1 Gülten, die unter dem früheren Rechte errichtet worden
 sind, können, auch wo ursprünglich an eine ewige Gült gedacht war,
 nach den für Schuldbriefe geltenden Aufkündigungsfristen und Terminen abgelöst werden.
@@ -1066,19 +1096,24 @@ Schuld der Wert ihrer Grundstücke zur Zeit der Geschreiung.
 oder teilweise zur Befriedigung des Gläubigers verwendet worden, so
 hat der Geschreite das Rückgriffsrecht gegen den eigentlichen Schuldner, nicht aber gegen die Mitgeschreiten.
 §§ 263–265.
-30
-
-EG ZGB
-
-230
 
 VI. Einführung des Grundbuches
 § 266. 1 Das Grundbuch wird aufgrund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel
 ZGB21).
+
+1. 1. 22 - 115
+
+31
+
+230
+
+EG ZGB
+
 2 Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder
 Gemeindeteile (§ 217) wird durch das Obergericht bestimmt32; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB21) und trifft die erforderlichen
 Anordnungen.
 3 . . .71
+
 § 267. Zur Bereinigung der Pfandbelastungen kann vor der Anlegung des Grundbuches die Ablösung aller ältern Pfandrechte, unter
 Beobachtung der gesetzlichen Aufkündigungsfristen und Termine,
 angeordnet werden, auch wenn nach dem Inhalt der Pfandtitel die
@@ -1098,20 +1133,18 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 § 270. Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird dies nach Anweisung des Obergerichtes öffentlich bekannt gemacht. Damit ist die Anzeige zu verbinden, dass alle
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB21).
-
-1. 1. 21 - 111
-
-31
-
-230
-
-EG ZGB
-
 § 271.65 1 Streitigkeiten, die sich bei der Anlegung des Grundbuches über die Eintragung dinglicher Rechte ergeben, werden vom
 Grundbuchverwalter, wenn ein von ihm anzustellender Sühnversuch
 erfolglos bleibt, ungeachtet des Streitwerts an das Einzelgericht gewiesen.
 2 Das Gericht teilt den rechtskräftigen Entscheid dem Grundbuchverwalter mit.
 § 272.71
+
+32
+
+EG ZGB
+
+230
+
 § 273. Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden,
 soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des
 Obergerichts6 festgestellt.
@@ -1135,16 +1168,7 @@ denn, dass sich aus dem Zivilgesetzbuch21 oder dem Einführungsgesetz
 der Fortbestand desselben ergibt.
 2 Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht
 aus dem Zivilgesetzbuch21 oder dem Einführungsgesetz Abänderungen ergeben.
-
-32
-
-EG ZGB
-
-230
-
-3
-
-Insbesondere sind aufgehoben:
+3 Insbesondere sind aufgehoben:
 a. das Privatrechtliche Gesetzbuch vom 4. September 1887,
 b. vom Gesetz betreffend die Einführung des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 5. Juli 1891 §§ 19–36, 38, 40–
@@ -1153,6 +1177,14 @@ c. das Gesetz betreffend die Gewerbe der Pfandleiher, Feilträger und
 Gelddarleiher vom 21. Mai 1882,
 d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach
 vom 23. Juni 1831,
+1. 1. 22 - 115
+
+33
+
+230
+
+EG ZGB
+
 e. die Verordnung betreffend die Rekurs- und Appellationsfristen im
 Verwaltungsfach vom 29. Juni 1844,
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
@@ -1178,26 +1210,25 @@ LS 211.1.
 4 LS 242.
 5 LS 242.2.
 6 LS 252.
-2
-
-1. 1. 21 - 111
-
-33
-
-230
-7
-
-EG ZGB
-
-LS 252.1.
-LS 351.
+7 LS 252.1.
+8 LS 351.
 9 LS 631.1.
 10 LS 700.1.
 11 LS 700.9.
 12 LS 722.1.
 13 LS 724.11.
-14 LS 781.
-15 LS 833.1.
+2
+
+34
+
+EG ZGB
+
+230
+
+14
+
+LS 781.
+LS 833.1.
 16 LS 852.1.
 17 LS 862.1.
 18 LS 910.1.
@@ -1208,7 +1239,7 @@ LS 351.
 23 SR 211.231.
 24 SR 220.
 25 SR 221.214.1.
-26 SR 831.40.
+26 SR 312.0.
 27 SR 921.0; 921.01.
 28 Direktion der Justiz und des Innern.
 29 Vgl. Art. 7–10 des BG über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts vom 4. Dezember
@@ -1230,24 +1261,25 @@ Kraft seit 1. Januar 1983 (OS 48, 618).
 1. Januar 1989 (OS 50, 530).
 41 Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
 seit 1. Januar 1991 (OS 51, 350).
-8
-
-34
-
-EG ZGB
-
-230
-
-42
-
-Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
+42 Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
 Kraft seit 1. Januar 1993 (OS 52, 255).
 43 Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
 44 Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar
 1996 (OS 53, 170).
 45 Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996
 (OS 53, 170).
-46 Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit
+15
+
+1. 1. 22 - 115
+
+35
+
+230
+46
+
+EG ZGB
+
+Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit
 1. Januar 1996 (OS 53, 301).
 47 Fassung gemäss G vom 8. Juni 1997 (OS 54, 193). In Kraft seit 1. Januar 1999.
 48 Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999
@@ -1281,23 +1313,22 @@ Kraft seit 1. Januar 2008.
 Kraft seit 1. Januar 2008.
 61 Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
-
-1. 1. 21 - 111
-
-35
-
-230
-62
-
-EG ZGB
-
-Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
+62 Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
 63 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 64 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-65 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+
+36
+
+EG ZGB
+
+230
+
+65
+
+Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 574; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
 66 Eingefügt durch G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft
@@ -1330,5 +1361,9 @@ seit 1. April 2016.
 80 Fassung gemäss Gewaltschutzgesetz vom 13. Januar 2020 (OS 75, 301; ABl 201903-22). In Kraft seit 1. Juli 2020.
 81 Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626;
 ABl 2018-02-16). In Kraft seit 1. Januar 2021.
+82 Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft
+seit 1. Januar 2022.
 
-36
+1. 1. 22 - 115
+
+37
