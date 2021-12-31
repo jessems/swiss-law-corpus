@@ -4,8 +4,8 @@ sr: "0.741.531.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/473"
 title: "Accordo del 18 giugno 2015 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo alla circolazione stradale (con Prot.)"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/473/20191001/it/xml/fedlex-data-admin-ch-eli-cc-2015-473-20191001-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/473/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-473-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e il <br>Principato del Liechtenstein relativo alla <br>circolazione stradale
 
-Concluso il 18 giugno 2015
+Concluso il 18 giugno 2015<br>Entrato in vigore mediante scambio di note il 1° agosto 2015
 
-Entrato in vigore mediante scambio di note il 1° agosto 2015
-
-(Stato 1° ottobre 2019)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero <br>e<br>il Governo del Principato del Liechtenstein,
 
@@ -197,7 +195,7 @@ Il rilascio delle carte per odocronografo è di competenza all’Ufficio federal
 
 ###### Art. 22 Riconoscimento delle officine, controlli di officina, rilascio di carte dell’officina
 
-L’Amministrazione federale delle dogane è competente per:
+L’Amministrazione federale delle dogane[^12] è competente per:
 
 - a) il riconoscimento delle officine nell’ambito dell’installazione, del collaudo e della riparazione di odocronografi digitali e/o analogici, dispositivi di limitazione della velocità e apparecchi di rilevazione TTPCP;
 - b) i controlli di officina corrispondenti;
@@ -233,8 +231,8 @@ Le autorità competenti degli Stati contraenti stabiliscono le modalità di attu
 
 Con l’entrata in vigore del presente Accordo sono abrogati:
 
-- a) lo Scambio di note del 15 dicembre 1977[^12] tra la Svizzera e il Principato del Liechtenstein sul riconoscimento reciproco delle licenze di condurre e delle licenze di circolazione nonché sulle misure amministrative; e
-- b) l’Accordo del 25 ottobre 2006[^13] sotto forma di scambio di note tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein concernente la partecipazione del Liechtenstein alla gestione e all’utilizzazione dei registri automatizzati svizzeri nel settore della circolazione stradale.
+- a) lo Scambio di note del 15 dicembre 1977[^13] tra la Svizzera e il Principato del Liechtenstein sul riconoscimento reciproco delle licenze di condurre e delle licenze di circolazione nonché sulle misure amministrative; e
+- b) l’Accordo del 25 ottobre 2006[^14] sotto forma di scambio di note tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein concernente la partecipazione del Liechtenstein alla gestione e all’utilizzazione dei registri automatizzati svizzeri nel settore della circolazione stradale.
 
 ###### Art. 28 Entrata in vigore e validità
 
@@ -267,12 +265,12 @@ L’autorità competente per la Confederazione Svizzera è il Controllo federale
 
 La legislazione federale svizzera sull’IVZ applicabile comprende i seguenti atti e disposizioni normativi, ciascuno nella versione vigente il giorno dell’entrata in vigore dell’Accordo:
 
-- a) articoli 104*a*–104*d* della legge federale del 19 dicembre 1958[^14] sulla circolazione stradale;
-- b) ordinanza del 19 giugno 1995[^15] concernente l’approvazione del tipo di veicoli stradali;
-- c) ordinanza del 23 agosto 2000[^16] concernente il registro delle autorizzazioni a condurre;
-- d) ordinanza del 18 ottobre 2000[^17] sul registro ADMAS;
-- e) ordinanza del 3 settembre 2003[^18] sul registro MOFIS;
-- f) ordinanza del 29 marzo 2006[^19] sul registro delle carte per l’odocronografo.
+- a) articoli 104*a*–104*d* della legge federale del 19 dicembre 1958[^15] sulla circolazione stradale;
+- b) ordinanza del 19 giugno 1995[^16] concernente l’approvazione del tipo di veicoli stradali;
+- c) ordinanza del 23 agosto 2000[^17] concernente il registro delle autorizzazioni a condurre;
+- d) ordinanza del 18 ottobre 2000[^18] sul registro ADMAS;
+- e) ordinanza del 3 settembre 2003[^19] sul registro MOFIS;
+- f) ordinanza del 29 marzo 2006[^20] sul registro delle carte per l’odocronografo.
 
 # 3. Competenza per l’odocronografo digitale (art. 21–23 dell’Accordo)
 
@@ -323,11 +321,12 @@ Berna, 18 giugno 2015, in due esemplari originali in lingua tedesca.
 [^9]: RS 235.1
 [^10]: LR 235.1
 [^11]: Nuova denominazione giusta la comunicazione del Principato del Liechtenstein del 13 dic. 2019, in vigore dal 1° ott. 2019 (RU 2020 143). Di detta mod. è tenuto conto in tutto il testo.
-[^12]: [RU 1978 45]
-[^13]: [RU 2007 433]
-[^14]: RS 741.01
-[^15]: RS 741.511
-[^16]: [RU 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2008 5575, 2010 1653, 2011 3903. RU 2018 4967 all. 4 n. I 1] . Vedi ora l’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione (RS 751.58).
-[^17]: [RU 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655. RU 2018 4967 all. 4 n. I 2]
-[^18]: [RU 2003 3376, 2007 109, 2008 4943, 2010 1657. RU 2018 4967 all. 4 n. I 3]
-[^19]: [RU 2006 1703, 2011 3911 n. II. RU 2018 4967 all. 4 n. I 4]
+[^12]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^13]: [RU 1978 45]
+[^14]: [RU 2007 433]
+[^15]: RS 741.01
+[^16]: RS 741.511
+[^17]: [RU 2000 2300, 2002 3316, 2003 3375, 2004 5071, 2006 1685, 2007 105, 2008 5575, 2010 1653, 2011 3903. RU 2018 4967 all. 4 n. I 1] . Vedi ora l’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione (RS 751.58).
+[^18]: [RU 2000 2800, 2002 3320, 2004 2871 5073, 2007 107 5043, 2010 1655. RU 2018 4967 all. 4 n. I 2]
+[^19]: [RU 2003 3376, 2007 109, 2008 4943, 2010 1657. RU 2018 4967 all. 4 n. I 3]
+[^20]: [RU 2006 1703, 2011 3911 n. II. RU 2018 4967 all. 4 n. I 4]
