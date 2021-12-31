@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordinanza del DFI del 1° dicembre 2015 sulla dichiarazione di osservazioni relative alle malattie trasmissibili dell'essere umano (ODMT)"
 lang: "it"
-version: "2020-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20201102/it/xml/fedlex-data-admin-ch-eli-cc-2015-892-20201102-it-xml-5.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-892-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulla dichiarazione di osservazioni relative alle malattie trasmissibili dell’essere umano
 
-del 1° dicembre 2015 (Stato 2 novembre 2020) (Stato 2 novembre 2020)
+del 1° dicembre 2015 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -101,13 +101,9 @@ Se del caso, devono inoltre trasmettere, oltre ai dati di cui al capoverso 1, an
 - a. nome e cognome;
 - b. indirizzo postale.
 
-###### Art. 5 Statistiche dei referti delle analisi di laboratorio
+###### Art. 5[^4]
 
-<sup>1</sup> Le statistiche dei referti delle analisi di laboratorio relative ai singoli agenti patogeni che devono essere trasmesse sono menzionate nell’allegato 4.
-
-<sup>2</sup> I laboratori soggetti all’obbligo di dichiarazione devono trasmettere, oltre a quanto stabilito dal capoverso 1, anche i dati di cui all’articolo 4 capoverso 2.
-
-###### Art. 5a[^4] Dichiarazioni di referti epidemiologici
+###### Art. 5a[^5] Dichiarazioni di referti epidemiologici
 
 <sup>1</sup> I referti epidemiologici da dichiarare sono menzionati nell’allegato 5.
 
@@ -130,7 +126,7 @@ Le istituzioni soggette all’obbligo di dichiarazione devono trasmettere, oltre
 
 ###### Art. 6 Dichiarazioni di osservazioni che indicano un pericolo per la salute pubblica
 
-<sup>1</sup> Le autorità cantonali competenti nonché i conduttori di navi e i piloti di aeromobili devono dichiarare eventi quali casi di malattia, decesso o contaminazione insoliti, inaspettati o concentrati che indicano un pericolo per la salute pubblica in applicazione dello strumento decisionale di cui all’allegato 2 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^5] (RSI).
+<sup>1</sup> Le autorità cantonali competenti nonché i conduttori di navi e i piloti di aeromobili devono dichiarare eventi quali casi di malattia, decesso o contaminazione insoliti, inaspettati o concentrati che indicano un pericolo per la salute pubblica in applicazione dello strumento decisionale di cui all’allegato 2 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^6] (RSI).
 
 <sup>2</sup>
 
@@ -148,17 +144,17 @@ Devono trasmettere i seguenti dati:
 
 <sup>2</sup> Se dell’analisi è stato incaricato un laboratorio all’estero, all’obbligo di dichiarazione è soggetto il laboratorio committente.
 
-###### Art. 8[^6] Criteri di dichiarazione
+###### Art. 8[^7] Criteri di dichiarazione
 
 I criteri specifici per l’agente patogeno utilizzati nelle dichiarazioni di referti clinici, le dichiarazioni complementari di referti clinici, le dichiarazioni di referti delle analisi di laboratorio e le dichiarazioni di referti epidemiologici sono elencati negli allegati 1–3 e 5.
 
 ###### Art. 9 Momento della dichiarazione
 
-<sup>1</sup> Un’osservazione deve essere dichiarata non appena sono soddisfatti i criteri di dichiarazione specifici per l’agente patogeno secondo l’allegato 1, 2, 3 o 5.[^7]
+<sup>1</sup> Un’osservazione deve essere dichiarata non appena sono soddisfatti i criteri di dichiarazione specifici per l’agente patogeno secondo l’allegato 1, 2, 3 o 5.[^8]
 
 <sup>2</sup> Un’osservazione deve essere dichiarata anche se mancano alcuni dati sull’osservazione o sulla persona. I dati mancanti devono essere dichiarati il più presto possibile.
 
-###### Art. 10[^8] Termine di dichiarazione
+###### Art. 10[^9] Termine di dichiarazione
 
 <sup>1</sup> Un’osservazione deve essere dichiarata entro il termine specifico per l’agente patogeno secondo l’allegato 1, 2, 3 o 5. I termini di dichiarazione con indicazione delle ore valgono anche al di fuori dei giorni feriali.
 
@@ -178,19 +174,17 @@ Se il medico cantonale deve inoltrare una dichiarazione all’Ufficio federale d
 
 <sup>3</sup> Le dichiarazioni elettroniche devono essere inviate esclusivamente all’UFSP; quest’ultimo le inoltra senza indugio ai medici cantonali.
 
-###### Art. 12 Modalità di dichiarazione per referti delle analisi di laboratorio e di test rapidi dell’antigene SARS-CoV-2[^9]
+###### Art. 12 Modalità di dichiarazione per referti delle analisi di laboratorio e di test rapidi dell’antigene SARS-CoV-2[^10]
 
-<sup>1</sup> I referti delle analisi di laboratorio e di test rapidi dell’antigene SARS-CoV-2 devono essere dichiarati all’UFSP e contemporaneamente al medico cantonale del Cantone di domicilio o di dimora della persona interessata. Se il luogo di domicilio o di dimora della persona interessata non è noto, il referto deve essere dichiarato al medico cantonale del Cantone in cui è stata eseguita l’osservazione.[^10]
+<sup>1</sup> I referti delle analisi di laboratorio e di test rapidi dell’antigene SARS-CoV-2 devono essere dichiarati all’UFSP e contemporaneamente al medico cantonale del Cantone di domicilio o di dimora della persona interessata. Se il luogo di domicilio o di dimora della persona interessata non è noto, il referto deve essere dichiarato al medico cantonale del Cantone in cui è stata eseguita l’osservazione.[^11]
 
 <sup>2</sup> I referti delle analisi di laboratorio di campioni ambientali devono essere dichiarati all’UFSP e contemporaneamente al medico cantonale del Cantone in cui è avvenuto il prelievo.
 
-<sup>3</sup> Le dichiarazioni elettroniche di referti delle analisi di laboratorio e di test rapidi dell’antigene SARS-CoV-2 devono essere inviate esclusivamente all’UFSP; quest’ultimo le inoltra senza indugio ai medici cantonali.[^11]
+<sup>3</sup> Le dichiarazioni elettroniche di referti delle analisi di laboratorio e di test rapidi dell’antigene SARS-CoV-2 devono essere inviate esclusivamente all’UFSP; quest’ultimo le inoltra senza indugio ai medici cantonali.[^12]
 
-###### Art. 13 Trasmissione di statistiche delle analisi di laboratorio
+###### Art. 13[^13]
 
-Le statistiche delle analisi di laboratorio devono essere trasmesse annualmente all’UFSP entro il 31 gennaio dell’anno successivo.
-
-###### Art. 13a[^12] Modalità di dichiarazione per referti epidemiologici
+###### Art. 13a[^14] Modalità di dichiarazione per referti epidemiologici
 
 <sup>1</sup> I referti epidemiologi devono essere dichiarati al medico cantonale del Cantone in cui risiede il medico o ha sede l’ospedale o l’istituzione sanitaria pubblica o privata che ha eseguito l’osservazione.
 
@@ -216,7 +210,7 @@ Se necessario, ma almeno una volta all’anno, l’UFSP verifica in collaborazio
 
 ###### Art. 17 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 13 gennaio 1999[^13] concernente le dichiarazioni di medici e laboratori è abrogata.
+L’ordinanza del DFI del 13 gennaio 1999[^15] concernente le dichiarazioni di medici e laboratori è abrogata.
 
 ###### Art. 18 Entrata in vigore
 
@@ -234,14 +228,14 @@ Elenco delle osservazioni che i medici, gli ospedali e le altre istituzioni pubb
 |---|---|---|---|---|---|---|
 | 1 Concentrazione di referti clinici* | Casi di malattia o decesso che – sono superiori all’entità attesa per un determinato periodo di tempo o luogo, *e*– sono presumibilmente attribuibili a malattie trasmissibili, *e*– potrebbero richiedere misure di protezione della salute pubblica. | 24 ore | – diagnosi e manifestazione– numero di persone interessate– diagnostica di laboratorio disposta– decorso– esposizione– misure– nome e indirizzo dell’istituzione eventualmente interessata |  | no | * vale anche per i referti che nel caso specifico non sono soggetti all’obbligo di dichiarazione o non vi sono soggetti entro 24 ore. |
 | 2 Referto clinico insolito* | Referto clinico o caso di 0decesso, che – faccia pensare a una malattia trasmissibile insolita o inattesa (agente patogeno, livello di gravità)**, *e*– potrebbe richiedere misure di protezione della salute pubblica | 2 ore, telefonicamente | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– misure– nome e indirizzo dell’istituzione eventualmente interessata | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità | Ja | * vale anche per i referti che nel caso specifico non sono soggetti all’obbligo di dichiarazione o che non vi sono soggetti entro 2 ore.** a seconda dell’agente patogeno presunto si devono osservare le necessarie disposizioni concernenti imballaggi e spedizioni. |
-| 3 Aids | Criteri clinici soddisfatti* | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– appartenenza a un gruppo di persone con elevato rischio d’infezione– comportamenti a rischio o fattori di rischio– misure | – codice nome, luogo di domicilio– data di nascita, sesso, nazionalità– Paese di origine | no | * secondo la definizione europea di caso di AIDS (decisione 2002/253/CE[^14]) |
+| 3 Aids | Criteri clinici soddisfatti* | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– appartenenza a un gruppo di persone con elevato rischio d’infezione– comportamenti a rischio o fattori di rischio– misure | – codice nome, luogo di domicilio– data di nascita, sesso, nazionalità– Paese di origine | no | * secondo la definizione europea di caso di AIDS (decisione 2002/253/CE[^16]) |
 | 4 Antrace | Sospetto clinico *e* consultazione di uno specialista per le malattie infettive *e* disposizione di una diagnostica di laboratorio specifica per l’agente patogeno* | 2 ore, telefonicamente | – diagnosi e manifestazione– diagnostica di laboratorio disposta– esposizione– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | sì | I campioni vanno inviati al centro di riferimento indicato dall’UFSP. * o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio. |
 | 5 Botulismo | Sospetto clinico *e* somministrazione dell’antitossina | 2 ore, telefonicamente | – diagnosi e manifestazione– diagnostica di laboratorio disposta– esposizione– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | sì | Non dichiarare: botulismo da ferita e botulismo del lattante. I campioni devono essere inviati a uno dei laboratori all’estero raccomandati dall’UFSP. |
 | 5*a* Brucellose | Referto positivo delle analisi di laboratorio | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– comportamenti a rischio o fattori di rischio | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso, nazionalità– attività professionale | no | [tab] |
 | 6 *Enterobacteriaceae*producenti Carbapenemasi | Referto positivo delle analisi di laboratorio | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– appartenenza a un gruppo di persone con elevato rischio d’infezione– comportamenti a rischio o fattori di rischio– misure | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso, nazionalità– attività professionale | no | * Non dichiarare: referti positivi della stessa specie nel medesimo paziente dopo la prima dichiarazione (controlli del decorso) |
 | 7 Febbre della chikungunya | Referto positivo delle analisi di laboratorio | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità | no |  |
 | 8 Colera | Referto positivo delle analisi di laboratorio | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– stato vaccinale– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | no |  |
-| 9 Malattia di Creutzfeldt-Jakob | Sospetto clinico di una forma di malattia di Creutzfeldt-Jakob (MCJ)* | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– appartenenza a un gruppo di persone con elevato rischio d’infezione– comportamenti a rischio o fattori di rischio– misure | – nome, cognome, indirizzo e numero di telefono– data di nascita, sesso, nazionalità | no | * Vanno notificate tutte le forme di MCJ (vMCJ, sMCJ, fMCJ, iMCJ), secondo la definizione europea di caso di MCJ (decisione 2002/253/CE[^15]) nonché le definizioni di caso complementari del Centro europeo per la prevenzione e il controllo delle malattie. In caso di sospetto di vMCJ, i campioni o i cadaveri vanno inviati al centro di riferimento indicato dall’UFSP. |
+| 9 Malattia di Creutzfeldt-Jakob | Sospetto clinico di una forma di malattia di Creutzfeldt-Jakob (MCJ)* | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– appartenenza a un gruppo di persone con elevato rischio d’infezione– comportamenti a rischio o fattori di rischio– misure | – nome, cognome, indirizzo e numero di telefono– data di nascita, sesso, nazionalità | no | * Vanno notificate tutte le forme di MCJ (vMCJ, sMCJ, fMCJ, iMCJ), secondo la definizione europea di caso di MCJ (decisione 2002/253/CE[^17]) nonché le definizioni di caso complementari del Centro europeo per la prevenzione e il controllo delle malattie. In caso di sospetto di vMCJ, i campioni o i cadaveri vanno inviati al centro di riferimento indicato dall’UFSP. |
 | 10 Febbre dengue | Referto positivo delle analisi di laboratorio | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità | no |  |
 | 11 Difterite | Sospetto clinico *e* disposizione di una diagnostica di laboratorio specifica per l’agente patogeno *oppure*referto positivo delle analisi di laboratorio | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– stato vaccinale– comportamenti a rischio o fattori di rischio– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | no |  |
 | 12 Febbre di Ebola | Sospetto clinico *e* consultazione di uno specialista per le malattie infettive *e* disposizione di una diagnostica di laboratorio specifica per l’agente patogeno* | 2 ore, telefonicamente | – diagnosi e manifestazione– diagnostica di laboratorio disposta– esposizione– stato vaccinale– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità | sì | I campioni vanno inviati al centro di riferimento indicato dall’UFSP. Si devono osservare le disposizioni del centro di riferimento concernenti imballaggi e spedizioni. * o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio. |
@@ -266,7 +260,7 @@ Elenco delle osservazioni che i medici, gli ospedali e le altre istituzioni pubb
 | 30 Morbillo | Sospetto clinico provocato dalla triade*:1. febbre,2. esantema maculo-papuloso,3. tosse, rinite o congiuntivite | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– stato vaccinale– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità | no | Su richiesta del medico cantonale, occorre inviare un campione per la genotipizzazione al centro di riferimento indicato dall’UFSP. * o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio. |
 | 31 Malattia invasiva da meningococchi | Sospetto clinico *e*disposizione di una diagnostica di laboratorio specifica per l’agente patogeno* ** | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– stato vaccinale– comportamenti a rischio o fattori di rischio– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità | no | * solo da materiale normalmente sterile (p. es. sangue, liquor, liquido sinoviale; *non* da urina).** o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio. |
 | 32 MERS-Coronavirus | Sospetto clinico* *e* disposizione di una diagnostica di laboratorio specifica per l’agente patogeno *e* legame epidemiologico** | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– esposizione– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | no | I campioni vanno inviati al centro di riferimento indicato dall’UFSP. * o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio.** criteri definiti a seconda dell’epidemia. |
-| 32*a* nuovo Coronavirus (COVID-19) | Criteri clinici soddisfatti* *e* referto positivo delle analisi di laboratorio* *oppure*TC compatibile con la COVID-19 *oppure*criteri epidemiologici soddisfatti* | 24 ore** | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– stato vaccinale, stato immunitario– comportamenti a rischio e fattori di rischio– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | si | * criteri definiti a seconda dell’epidemia.** L’UFSP designa gli strumenti di dichiarazione. |
+| 32*a* COVID-19 | Referto positivo delle analisi di laboratorio* | 24 ore** | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– stato vaccinale, stato immunitario– comportamenti a rischio e fattori di rischio– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | sì | Su richiesta del medico cantonale, occorre inviare un campione per il sequenziamento a un servizio indicato dall’UFSP. * secondo i criteri di sospetto, di prelievo di campioni e di dichiarazione definiti dall’UFSP del 1° gennaio 2022.** L’UFSP designa gli strumenti di dichiarazione. |
 | 33 Peste | Sospetto clinico *e* consultazione di uno specialista per le malattie infettive *e* disposizione di una diagnostica di laboratorio specifica per l’agente patogeno* | 2 ore, telefonicamente | – diagnosi e manifestazione– diagnostica di laboratorio disposta– esposizione– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | sì | I campioni vanno inviati al centro di riferimento indicato dall’UFSP. * o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio. |
 | 34 Malattia invasiva da pneumococchi | Referto positivo delle analisi di laboratorio* | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– stato vaccinale– comportamenti a rischio o fattori di rischio | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso, nazionalità | no | * solo da materiale normalmente sterile (p. es. sangue, liquor, liquido sinoviale; *non* da urina). |
 | 35 Vaiolo | Sospetto clinico *e* consultazione di uno specialista per le malattie infettive *e* disposizione di una diagnostica di laboratorio specifica per l’agente patogeno* | 2 ore, telefonicamente | – diagnosi e manifestazione– diagnostica di laboratorio disposta– esposizione– stato vaccinale– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– attività professionale | sì | I campioni vanno inviati al centro di riferimento indicato dall’UFSP. * o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio. |
@@ -280,7 +274,7 @@ Elenco delle osservazioni che i medici, gli ospedali e le altre istituzioni pubb
 | 43 Tubercolosi | inizio di una terapia* con ≥ 3 antitubercolotici diversi** *oppure* rilevamento di micobatteri del complesso tubercolare nel materiale clinico | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– misure– referto delle analisi di laboratorio | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità– Paese di origine | no | * Non dichiarare: diagnosi o terapia dell’infezione latente (reazione positiva alla tubercolina o test del rilascio di interferone gamma positivo).** o, in caso di espressione clinica assente o aspecifica oppure di referto casuale, al più tardi in presenza del referto positivo delle analisi di laboratorio. |
 | 44 Tularemia | Referto positivo delle analisi di laboratorio | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– esposizione | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso, nazionalità– attività professionale | no |  |
 | 45 Tifo addominale / paratifo | Referto positivo delle analisi di laboratorio | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– stato vaccinale– comportamenti a rischio o fattori di rischio | – nome, cognome, indirizzo e numero di telefono– data di nascita, sesso, nazionalità– attività professionale | no |  |
-| 46 Febbre del Nilo occidentale | Referto positivo delle analisi di laboratorio | 1 settimana | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso, nazionalità | no |  |
+| 46 Febbre del Nilo occidentale | Referto positivo delle analisi di laboratorio | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso, nazionalità | no |  |
 | 47 Febbre da virus Zika | Referto positivo delle analisi di laboratorio | 24 ore | – diagnosi e manifestazione– diagnostica di laboratorio disposta– decorso– esposizione– comportamenti a rischio o fattori di rischio– stato vaccinale– misure | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso, nazionalità | no | i campioni prelevati da donne incinte vanno inoltrati a un centro di riferimento indicato dall’UFSP. |
 
 Allegato 2
@@ -296,11 +290,11 @@ Elenco delle osservazioni che i medici, gli ospedali e le altre istituzioni pubb
 | 1 Malattia di Creutzfeldt-Jakob | Decesso di un paziente con sospetto di MCJ *oppure* conferma di un caso di MCJ mediante autopsia | 1 settimana | – diagnosi e manifestazione– decorso | – nome, cognome– data di nascita, sesso |  |
 | 2 Morbillo | Dimissione di un paziente ospedalizzato con referto positivo delle analisi di laboratorio *oppure* decesso di un caso (sospetto) di morbillo | 1 settimana | – diagnosi e manifestazione– decorso– comportamenti a rischio o fattori di rischio | – nome, cognome– data di nascita, sesso |  |
 | 3 Rosolia, congenita | Infezione da virus della rosolia durante la gravidanza *e* alla fine della gravidanza confermata in laboratorio* oppure infezione da virus della rosolia su neonato o nato morto confermata in laboratorio oppure Sindrome da rosolia congenita su neonato, nato morto o infante o relativo sospetto** | 1 settimana | – diagnosi e manifestazione– decorso– misure– diagnostica di laboratorio disposta– referto di laboratorio: tutti i risultati, incluso test di avidità delle IgG per madre *e* bambino | – cognome, nome di madre e bambino nonché indirizzo e numero di telefono; eventualmente luogo di dimora– sesso del bambino, data di nascita di madre *e*bambino | * con parto, aborto spontaneo o aborto procurato** anche senza conferma del laboratorio o indipendentemente da una dichiarazione sul referto clinico |
-| 4 Tubercolosi | Invito da parte del medico cantonale a dichiarare il risultato della terapia* | 1 settimana | – decorso– risultato della terapia– misure | – nome, cognome– data di nascita, sesso | * Le indicazioni sul risultato della terapia vanno dichiarate 12 mesi dopo l’inizio della terapia, nel caso di una tubercolosi multiresistente 24 mesi dopo l’inizio della terapia. |
+| 4 Tubercolosi | Fine della terapia* *e/o* cambio di terapia con passaggio da agenti terapeutici di prima scelta (isoniazide, rifampicina, etambutolo, pirazinamide) a medicamenti di riserva (fluorochinoloni, amikacina, kanamicina, bedaquilina, delamanid, linezolid) *e/o* cambio di Cantone *e/o* invito da parte del medico cantonale a dichiarare il risultato della terapia | 1 settimana | – decorso– risultato della terapia– misure | – nome, cognome– data di nascita, sesso | * Per fine della terapia si intendono: successo, interruzione o fallimento della stessa, trasferimento del paziente o decesso. |
 
 Allegato 3
 
-(art. 4 cpv. 1 e 4*a* cpv. 1)
+(art. 4 cpv. 1)
 
 # Dichiarazioni di referti delle analisi di laboratorio
 
@@ -359,8 +353,8 @@ Elenco delle osservazioni che i laboratori devono dichiarare ai medici cantonali
 | [tab] | Referto negativo<br>per mezzo di un esame PCR | 24 ore | – risultato con interpretazione– esame: materiale, metodo | – nome, cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso |  | [tab] |
 | 31 MERS-Coronavirus | Referto positivo | 2 ore, telefonicamente | – risultato con interpretazione– esame: materiale, metodo | – nome cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | [tab] |
 | [tab] | Referto negativo | 2 ore, telefonicamente | – risultato con interpretazione– esame: materiale, metodo | – nome cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | [tab] |
-| 31*a* nuovo Coronavirus (SARS-CoV-2) | Referto positivo* | 2 ore** | – risultato con interpretazione– esame: materiale, metodo | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | * criteri definiti a seconda dell’epidemia.** L’UFSP designa gli strumenti di dichiarazione. |
-| [tab] | Referto negativo* | 24 ore** | – risultato con interpretazione – esame: materiale, metodo | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | * criteri definiti a seconda dell’epidemia.** L’UFSP designa gli strumenti di dichiarazione. |
+| 31*a* SARS-CoV-2 | Referto positivo* | 2 ore** | – risultato con interpretazione: se nota, caratterizzazione della variante del genoma– esame: materiale, metodo | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso | Una selezione di campioni va inoltrata al servizio indicato dall’UFSP. Su richiesta del medico cantonale, occorre inviare un campione per il sequenziamento a un servizio indicato dall’UFSP. | * secondo i criteri di sospetto, di prelievo di campioni e di dichiarazione, definiti dall’UFSP del 1° gennaio 2022.** L’UFSP designa gli strumenti di dichiarazione. |
+| [tab] | Referto negativo* | 24 ore** | – risultato con interpretazione– esame: materiale, metodo | – nome, cognome, indirizzo e numero di telefono; eventualmente luogo di dimora– data di nascita, sesso | [tab] | * secondo i criteri di sospetto, di prelievo di campioni e di dichiarazione, definiti dall’UFSP del 1° gennaio 2022.** L’UFSP designa gli strumenti di dichiarazione. |
 | 32 Complesso*Mycobacterium tuberculosis* | Referto positivo* | 24 ore | – risultato con interpretazione: specie, profilo di resistenza**– esame: materiale, metodo | – nome, cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso | In caso di resistenza alla rifampicina, i campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | * Microscopia *o* rilevamento diretto biologico-molecolare *e/o* coltura** Dichiarare in ogni caso: resistenza a isoniazide, rifampicina, etambutolo, pirazinamide. In caso di resistenza all’isoniazide *e* alla rifampicina, anche i risultati dell’esame di resistenza sono soggetti all’obbligo di dichiarazione. |
 | 33 *Neisseria gonorrhoeae* | Referto positivo | 1 settimana | – risultato con interpretazione– esame: materiale, metodo | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso |  | [tab] |
 | 34 *Neisseria meningitidis* | Referto positivo* | 24 ore | – risultato con interpretazione: sierogruppo, se noto– esame: materiale, metodo | – nome cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso | Gli isolati o i campioni con risultato positivo alla PCR vanno inoltrati al centro di riferimento indicato dall’UFSP. | * Solo da materiale normalmente sterile (p. es. sangue, liquor, liquido sinoviale; *non* da urina). |
@@ -382,7 +376,7 @@ Elenco delle osservazioni che i laboratori devono dichiarare ai medici cantonali
 | 45 *Treponema pallidum* | Referto positivo | 1 settimana | – risultato | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso |  | [tab] |
 | 46 *Trichinella spiralis* | Referto positivo | 1 settimana | – risultato con interpretazione– esame: materiale, metodo | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso |  | [tab] |
 | 47 *Vibrio cholerae* | Referto positivo | 24 ore | – risultato con interpretazione: sierotipo e rilevamento della tossina– esame: materiale, metodo | – cognome, nome, indirizzo e numero di telefono, eventualmente luogo di dimora– sesso, data di nascita | Gli isolati vanno inoltrati al centro di riferimento indicato dall’UFSP. | [tab] |
-| 48 Virus del Nilo occidentale | Referto positivo | 1 settimana | – risultato con interpretazione: tipo, se conosciuto– esame: materiale, metodo | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | [tab] |
+| 48 Virus del Nilo occidentale | Referto positivo | 24 ore | – risultato con interpretazione: tipo se noto– esame: materiale, metodo | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | [tab] |
 | 49 *Yersinia pestis* | Referto positivo | 2 ore, telefonicamente | – risultato con interpretazione– esame: materiale, metodo | – nome, cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | [tab] |
 | [tab] | Referto negativo | 2 ore, telefonicamente | – risultato con interpretazione– esame: materiale, metodo | – nome, cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso | I campioni vanno inoltrati al centro di riferimento indicato dall’UFSP. | [tab] |
 | 50 Virus dell’encefalite da zecche | Referto positivo* | 1 settimana | – risultato con interpretazione– esame: materiale, metodo | – iniziali di nome e cognome, luogo di domicilio– data di nascita, sesso |  | * Non dichiarare: accertamenti sullo stato immunitario. |
@@ -390,26 +384,6 @@ Elenco delle osservazioni che i laboratori devono dichiarare ai medici cantonali
 | 51 Virus Zika | Referto positivo | 24 ore | – risultato con interpretazione– esame: materiale, metodo | – nome, cognome e indirizzo; eventualmente luogo di dimora– data di nascita, sesso | I campioni prelevati da donne incinte vanno inoltrati a un centro di riferimento indicato dall’UFSP. Su richiesta dell’UFSP, campioni ottenuti da altri casi sospetti vanno inoltrati al centro di riferimento. | [tab] |
 
 Allegato 4
-
-(art. 5 cpv. 1)
-
-# Statistiche dei referti delle analisi di laboratorio
-
-Elenco delle statistiche soggette all’obbligo di dichiarazione all’UFSP da parte dei laboratori
-
-| Osservazione |  |
-|---|---|
-| *Campylobacter spp.* | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi |
-| *Enterobacteriaceae* producenti carbapenemasi | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi |
-| *Chlamydia trachomatis* | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi |
-| *Francisella tularensis* | Totale complessivo di tutti i test eseguiti durante un anno civile, specificando il numero di referti positivi e negativi |
-| *Virus HI* | Totale complessivo di tutti i test eseguiti durante un anno civile, specificando il numero di test reattivi e il numero di referti positivi confermati. Statistica basata soltanto sui test diagnostici (senza i test eseguiti nel quadro della donazione di sangue). |
-| *Legionella spp.* | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi |
-| *Neisseria gonorrhoeae* | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi |
-| *Salmonella spp.* | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi |
-| Virus dell’epatite C | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi. |
-| Virus dell’epatite E | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi. |
-| *Virus Zika* | Totale complessivo di tutti i test eseguiti durante un anno civile (per metodo e mese), specificando il numero di referti positivi. |
 
 Allegato 5
 
@@ -426,15 +400,17 @@ Elenco delle osservazioni che i medici, gli ospedali e le altre istituzioni pubb
 [^1]: RS 818.101.1
 [^2]: Introdotto dal n. I dell’O del DFI del 28 ott. 2020, in vigore dal 2 nov. 2020 (RU 2020 4493).
 [^3]: RS 818.101.24
-[^4]: Introdotto dal n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
-[^5]: RS 0.818.103
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
+[^4]: Abrogato dal n. I dell’O del DFI del 25 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 852).
+[^5]: Introdotto dal n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
+[^6]: RS 0.818.103
 [^7]: Nuovo testo giusta il n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
 [^8]: Nuovo testo giusta il n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 28 ott. 2020, in vigore dal 2 nov. 2020 (RU 2020 4493).
+[^9]: Nuovo testo giusta il n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
 [^10]: Nuovo testo giusta il n. I dell’O del DFI del 28 ott. 2020, in vigore dal 2 nov. 2020 (RU 2020 4493).
 [^11]: Nuovo testo giusta il n. I dell’O del DFI del 28 ott. 2020, in vigore dal 2 nov. 2020 (RU 2020 4493).
-[^12]: Introdotto dal n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
-[^13]: [RU 1999 1100, 2003 5205, 2006 105, 2013 3847]
-[^14]: Decisione 2002/253/CE della Commissione, del 19 marzo 2002, che stabilisce la definizione dei casi ai fini della dichiarazione delle malattie trasmissibili alla rete di sorveglianza comunitaria istituita ai sensi della decisione n. 2119/98/CE del Parlamento europeo e del Consiglio, GU L 86 del 3.4.2002, pag. 44; modificata da ultimo dalla decisione di esecuzione 2012/506/UE, GU L 262 del 27.9.2012, pag. 1.
-[^15]: Vedi nota a piè di pagina al n. 3.
+[^12]: Nuovo testo giusta il n. I dell’O del DFI del 28 ott. 2020, in vigore dal 2 nov. 2020 (RU 2020 4493).
+[^13]: Abrogato dal n. I dell’O del DFI del 25 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 852).
+[^14]: Introdotto dal n. I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
+[^15]: [RU 1999 1100, 2003 5205, 2006 105, 2013 3847]
+[^16]: Decisione 2002/253/CE della Commissione, del 19 marzo 2002, che stabilisce la definizione dei casi ai fini della dichiarazione delle malattie trasmissibili alla rete di sorveglianza comunitaria istituita ai sensi della decisione n. 2119/98/CE del Parlamento europeo e del Consiglio, GU L 86 del 3.4.2002, pag. 44; modificata da ultimo dalla decisione di esecuzione 2012/506/UE, GU L 262 del 27.9.2012, pag. 1.
+[^17]: Vedi nota a piè di pagina al n. 3.
