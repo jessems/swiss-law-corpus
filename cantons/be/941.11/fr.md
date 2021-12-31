@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/202016/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.04.2021)
+du 16.08.2000 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
@@ -154,19 +154,18 @@ RSB 155.21
 A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
 Art. A2-1 * Office de vérification BE+3
 1
-Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Clavaleyres, Dürrenroth,
-Ferenbalm, Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach,
-Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen,
-Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen
-b. Bern, Zollikofen. *
+Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Dürrenroth, Ferenbalm,
+Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz,
+Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen, Rüegsau,
+Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen b. Bern,
+Zollikofen. *
 
 A3 Annexe 3: Office de vérification BE+4 (à l'art. 3, lit. d) *
 Art. A3-1 * Office de vérification BE+4
 1
-Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee,
-Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank, Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach, Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti
-b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf,
-Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
+Aefligen, Alchenstorf, Bäriswil, Bätterkinden, Burgdorf, Deisswil b. M´buchsee, Diemerswil, Ersigen, Fraubrunnen, Heimiswil, Hellsau, Hindelbank,
+Höchstetten, Iffwil, Jegenstorf, Kernenried, Kirchberg (BE), Koppigen, Lyssach,
+Mattstetten, Moosseedorf, Münchenbuchsee, Rüdtligen-Alchenflüh, Rumendingen, Rüti b. Lyssach, Urtenen-Schönbühl, Utzenstorf, Wiggiswil, Wiler b. Utzenstorf, Willadingen, Wynigen, Zielebach, Zuzwil (BE). *
 
 Berne, le 16 août 2000
 
@@ -412,6 +411,7 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+20.10.2021
 
 6
 Entrée en vigueur
@@ -425,6 +425,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
 
 Elément
 
@@ -442,7 +443,9 @@ Art. 5 al. 1
 Art. 8 al. 2
 Art. 9 al. 1
 Art. 9 al. 2
+Art. A2-1 al. 1
 
+modifié
 modifié
 modifié
 modifié
@@ -464,6 +467,7 @@ modifié
 21-017
 21-017
 21-017
+21-089
 
 7
 
@@ -701,6 +705,7 @@ Art. A1-1 al. 1
 Titre A2
 Art. A2-1
 Art. A2-1 al. 1
+Art. A2-1 al. 1
 Titre A3
 Art. A3-1
 Art. A3-1 al. 1
@@ -712,6 +717,7 @@ Art. A3-1 al. 1
 16.09.2009
 16.09.2009
 28.11.2018
+20.10.2021
 16.09.2009
 16.09.2009
 06.11.2013
@@ -724,6 +730,7 @@ Entrée en vigueur
 01.01.2010
 01.01.2010
 01.01.2019
+01.01.2022
 01.01.2010
 01.01.2010
 01.01.2014
@@ -739,6 +746,7 @@ modifié
 introduit
 introduit
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -750,6 +758,7 @@ modifié
 09-106
 09-106
 18-101
+21-089
 09-106
 09-106
 13-98
