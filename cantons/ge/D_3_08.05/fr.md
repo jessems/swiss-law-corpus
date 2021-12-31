@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201272/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
 
 rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
 
-Texte en vigueur
-Refonte
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement relatif à la
 compensation des effets de la
@@ -33,9 +34,9 @@ Chapitre I
 
 Adaptation au renchérissement
 
-Art. 1
+Art. 1(1)
 Indice de renchérissement
-L'indice de renchérissement est, pour la période fiscale 2021 (année t), de 104,4.
+L'indice de renchérissement est, pour la période fiscale 2022 (année t), de 104,1.
 Art. 2
 Adaptation des montants légaux et des barèmes
 1 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence.
@@ -73,11 +74,11 @@ Le montant maximal de la déduction des primes d'assurances sur la vie et des in
 d'épargne prévu à l'article 31, lettre d, de la loi s'élève à :
 a) 3 348 francs pour les époux vivant en ménage commun, respectivement 2 232 francs pour le contribuable
 célibataire, veuf, divorcé, séparé de corps ou de fait.
-Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire,
-veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
+Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire,
+veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de
 prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle
 institution, la limite prévue pour les époux est portée à une fois et demie;
 b) 913 francs supplémentaires pour chaque charge de famille.
@@ -159,7 +160,9 @@ rentiers)
 8 117 fr.
 
 9 334 fr.
+Source SILGENEVE PUBLIC, 2
 
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
 66 151 fr.
 
 à
@@ -169,9 +172,7 @@ rentiers)
 6 087 fr.
 
 7 001 fr.
-silgeneve, 2
 
-rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
 74 674 fr.
 
 à
@@ -262,7 +263,9 @@ artisanale ou industrielle, prévu à l'article 58, alinéa 2, de la loi s'élè
 
 Chapitre III
 
-Barèmes indexés pour l'année fiscale 2021
+(1)
+
+Barèmes indexés pour l'année fiscale 2022
 
 Art. 16
 Taux de l'impôt sur le revenu (art. 41 de la loi)
@@ -276,143 +279,143 @@ la tranche
 
 à
 
-17 748 fr.
+17 697 fr.
 
 0,00%
 
-17 749 fr.
+17 698 fr.
 
 à
 
-21 383 fr.
+21 322 fr.
 
 8,00%
 
-21 384 fr.
+21 323 fr.
 
 à
 
-23 522 fr.
+23 454 fr.
 
 9,00%
 
-23 523 fr.
+23 455 fr.
 
 à
 
-25 660 fr.
+25 586 fr.
 
 10,00%
 
-25 661 fr.
+25 587 fr.
 
 à
 
-27 798 fr.
+27 719 fr.
 
 11,00%
 
-27 799 fr.
+27 720 fr.
 
 à
 
-33 144 fr.
+33 049 fr.
 
 12,00%
 
-33 145 fr.
+33 050 fr.
 
 à
 
-37 421 fr.
+37 313 fr.
 
 13,00%
 
-37 422 fr.
+37 314 fr.
 
 à
 
-41 698 fr.
+41 578 fr.
 
 14,00%
 
-41 699 fr.
+41 579 fr.
 
 à
 
-45 975 fr.
+45 842 fr.
 
 14,50%
 
-45 976 fr.
+45 843 fr.
 
 à
 
-73 773 fr.
+73 561 fr.
 
 15,00%
 
-73 774 fr.
+73 562 fr.
 
 à
 
-120 817 fr.
+120 470 fr.
 
 15,50%
 
-120 818 fr.
+120 471 fr.
 
 à
 
-162 514 fr.
+162 047 fr.
 
 16,00%
+Source SILGENEVE PUBLIC, 3
 
-162 515 fr.
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
+162 048 fr.
 
 à
 
-183 898 fr.
+183 370 fr.
 
 16,50%
 
-183 899 fr.
+183 371 fr.
 
 à
 
-263 017 fr.
+262 261 fr.
 
 17,00%
-silgeneve, 3
 
-rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
-263 018 fr.
+262 262 fr.
 
 à
 
-280 124 fr.
+279 319 fr.
 
 17,50%
 
-280 125 fr.
+279 320 fr.
 
 à
 
-394 525 fr.
+393 392 fr.
 
 18,00%
 
-394 526 fr.
+393 393 fr.
 
 à
 
-617 982 fr.
+616 206 fr.
 
 18,50%
 
-Plus de 617 982 fr.
+Plus de 616 206 fr.
 
-19,00%
+19,00%(1)
 
 Art. 17
 Taux de l'impôt sur la fortune (art. 59 de la loi)
@@ -431,122 +434,122 @@ Impôt total
 
 à
 
-112 678 fr.
+112 354 fr.
 
 1,75‰
 
-197,20 fr.
+196,60 fr.
 
-197,20 fr.
+196,60 fr.
 
-112 679 fr.
+112 355 fr.
 
 à
 
-225 355 fr.
+224 707 fr.
 
 2,25‰
 
-253,50 fr.
+252,80 fr.
 
-450,70 fr.
+449,40 fr.
 
-225 356 fr.
+224 708 fr.
 
 à
 
-338 033 fr.
+337 061 fr.
 
 2,75‰
 
-309,85 fr.
+308,95 fr.
 
-760,55 fr.
+758,35 fr.
 
-338 034 fr.
+337 062 fr.
 
 à
 
-450 710 fr.
+449 415 fr.
 
 3,00‰
 
-338,05 fr.
+337,05 fr.
 
-1 098,60 fr.
+1 095,40 fr.
 
-450 711 fr.
+449 416 fr.
 
 à
 
-676 066 fr.
+674 123 fr.
 
 3,25‰
 
-732,40 fr.
+730,30 fr.
 
-1 831,00 fr.
+1 825,70 fr.
 
-676 067 fr.
+674 124 fr.
 
 à
 
-901 420 fr.
+898 830 fr.
 
 3,50‰
 
-788,75 fr.
+786,45 fr.
 
-2 619,75 fr.
+2 612,15 fr.
 
-901 421 fr.
+898 831 fr.
 
 à
 
-1 126 775 fr.
+1 123 537 fr.
 
 3,75‰
 
-845,10 fr.
+842,65 fr.
 
-3 464,85 fr.
+3 454,80 fr.
 
-1 126 776 fr.
+1 123 538 fr.
 
 à
 
-1 352 130 fr.
+1 348 245 fr.
 
 4,00‰
 
-901,40 fr.
+898,85 fr.
 
-4 366,25 fr.
+4 353,65 fr.
 
-1 352 131 fr.
+1 348 246 fr.
 
 à
 
-1 690 163 fr.
+1 685 306 fr.
 
 4,25‰
 
-1 436,65 fr.
+1 432,50 fr.
 
-5 802,90 fr.
+5 786,15 fr.
 
-plus de 1 690 163 fr.
+plus de 1 685 306 fr.
 
-4,50‰
+4,50‰(1)
 
 2 Le barème de l'article 59, alinéa 2, de la loi est adapté comme suit :
-
-Tranches
 
 Impôt
 maximum
 de la
 tranche
+
+Tranches
 
 Impôt
 total
@@ -565,7 +568,7 @@ tranche
 
 à
 
-112 678 fr.
+112 354 fr.
 
 0,00 fr.
 
@@ -575,137 +578,137 @@ tranche
 
 0,0000‰
 
-112 679 fr.
+112 355 fr.
 
 à
 
-225 355 fr.
+224 707 fr.
 
-12,70 fr.
+12,65 fr.
 
-12,70 fr.
+12,65 fr.
 
 0,1125‰
 
-0,0564‰
+0,0563‰
 
-225 356 fr.
+224 708 fr.
 
 à
 
-338 033 fr.
+337 061 fr.
 
-15,50 fr.
+15,45 fr.
 
-28,20 fr.
+28,10 fr.
 
 0,1375‰
 
 0,0834‰
 
-338 034 fr.
+337 062 fr.
 
 à
 
-450 710 fr.
+449 415 fr.
 
-33,80 fr.
+33,70 fr.
 
-62,00 fr.
+61,80 fr.
 
 0,3000‰
 
-0,1376‰
+0,1375‰
 
-450 711 fr.
+449 416 fr.
 
 à
 
-676 066 fr.
+674 123 fr.
 
-73,25 fr.
+73,05 fr.
 
-135,25 fr.
+134,85 fr.
 
 0,3250‰
 
-0,2001‰
+0,2000‰
 
-676 067 fr.
+674 124 fr.
 
 à
 
-901 420 fr.
+898 830 fr.
 
-118,30 fr.
+117,95 fr.
 
-253,55 fr.
+252,80 fr.
 
 0,5250‰
 
 0,2813‰
 
-901 421 fr.
+898 831 fr.
 
 à
 
-1 126 775 fr.
+1 123 537 fr.
 
-126,75 fr.
+126,40 fr.
 
-380,30 fr.
+379,20 fr.
 
 0,5625‰
 
 0,3375‰
 
-1 126 776 fr.
+1 123 538 fr.
 
 à
 
-1 352 130 fr.
+1 348 245 fr.
 
-180,30 fr.
+179,75 fr.
 
-560,60 fr.
+558,95 fr.
 
 0,8000‰
 
 0,4146‰
 
-1 352 131 fr.
+1 348 246 fr.
 
 à
 
-1 690 163 fr.
+1 685 306 fr.
 
-287,35 fr.
+286,50 fr.
 
-847,95 fr.
+845,45 fr.
 
 0,8500‰
 
 0,5017‰
 
-1 690 164 fr.
+1 685 307 fr.
 
 à
 
-3 380 326 fr. 1 901,45 fr.
+3 370 612 fr. 1 895,95 fr.
 
-2 749,40 fr.
+2 741,40 fr.
 
 1,1250‰
 
-0,8134‰
+0,8133‰
 
 1,3500‰
 
 tendant
 vers
-1,3500‰
+1,3500‰(1)
 
-plus de 3 380 326 fr.
+plus de 3 370 612 fr.
 
 Chapitre IV
 
@@ -724,7 +727,7 @@ Intitulé
 
 D 3 08.05 R relatif à la compensation des
 effets de la progression à froid
-Modification : néant
+Modifications :
 
 Date
 d'adoption
@@ -736,4 +739,14 @@ vigueur
 
 01.01.2021
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
+
+rsGE D 3 08.05: Règlement relatif à la compensation des effets de la progression ...
+1. n.t. : 1, chap. III, 16 (tableau),
+17/1 (tableau), 17/2 (tableau)
+
+13.10.2021
+
+01.01.2022
+
+Source SILGENEVE PUBLIC, 5
