@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/172.1-099.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/172.1-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -445,13 +445,31 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann im eigenen Zuständi
 
 <sup>3</sup> Zu den Personendaten haben alle Stellen der kantonalen Verwaltung Zugang, soweit sie diese zur Erfüllung ihrer Aufgaben brauchen.
 
-## D. Bezirksverwaltung
+## D. Administrativuntersuchung[^14]
+
+###### § 44a[^14]
+
+<sup>1</sup> Die Direktionen und die Staatskanzlei können eine Administrativuntersuchung einleiten, wenn in ihrem Zuständigkeitsbereich
+
+- a. erhebliche Mängel vorliegen oder schwerwiegende Pflichtverletzungen begangen wurden,
+- b. ein entsprechender Verdacht besteht.
+
+<sup>2</sup> Sie können die Einleitung der Administrativuntersuchung an eine unterstellte Verwaltungseinheit delegieren.
+
+<sup>3</sup> Wer eine Administrativuntersuchung führt, ist berechtigt,
+
+- a. die für die Sicherstellung des Untersuchungszwecks erforderlichen Daten, einschliesslich Personendaten und besonderer Personendaten, zu bearbeiten und
+- b. diese Daten an Behörden, die mit der Administrativuntersuchung zusammenhängende straf- und verwaltungsrechtliche Verfahren führen, weiterzuleiten.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+
+## E.[^15] Bezirksverwaltung
 
 ###### § 45
 
 <sup>1</sup> Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
 
-<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^14] keine abweichenden Bestimmungen enthält.
+<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^16] keine abweichenden Bestimmungen enthält.
 
 # Dritter Teil: Übergangs- und Schlussbestimmungen
 
@@ -473,10 +491,10 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation un
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Kantonsratsgesetz vom 5. April 1981[^7]: . . .[^15]
-- b. Das Planungs- und Baugesetz vom 7. September 1975[^16]: . . .[^15]
+- a. Das Kantonsratsgesetz vom 5. April 1981[^7]: . . .[^17]
+- b. Das Planungs- und Baugesetz vom 7. September 1975[^18]: . . .[^17]
 
-## Übergangsbestimmung zur Änderung vom 2. November 2015[^17]
+## Übergangsbestimmung zur Änderung vom 2. November 2015[^19]
 
 (OS 71, 153)
 
@@ -499,7 +517,9 @@ bis zum 1. Juli 2016 zur Genehmigung vor.
 [^11]: Eingefügt durch G vom 24. Oktober 2016 (OS 72, 148; ABl 2015-08-28). In Kraft seit 1. Mai 2017.
 [^12]: Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
 [^13]: LS 172.11.
-[^14]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
-[^15]: Text siehe OS 60, 334.
-[^16]: LS 700.1.
-[^17]: Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2016.
+[^14]: Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^15]: Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^16]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
+[^17]: Text siehe OS 60, 334.
+[^18]: LS 700.1.
+[^19]: Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2016.
