@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/31"
 title: "Bundesgesetz vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)"
 short: "BÜPF"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-31-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>betreffend die Überwachung des Post- und<br>Fernmeldeverkehrs
 
 (BÜPF)
 
-vom 18. März 2016 (Stand am 1. Januar 2021)
+vom 18. März 2016 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -288,7 +288,7 @@ Die Anbieterinnen von Fernmeldediensten liefern dem Dienst folgende Angaben übe
 
 <sup>2</sup> Er regelt die Form und die Aufbewahrung der Auskunftsbegehren.
 
-<sup>3</sup> Er kann vorsehen, dass die Daten nach den Artikeln 21 und 22 für die Behörden nach Artikel 15 im Abrufverfahren zugänglich sind und dass die Mitteilung der Daten kostenlos und rund um die Uhr zu erfolgen hat.
+<sup>3</sup> Er kann vorsehen, dass die Daten nach den Artikeln 21 und 22 den Behörden nach Artikel 15 jederzeit im Abrufverfahren zugänglich sein müssen.[^29]
 
 ###### Art. 24 Informationen vor Anordnung einer Überwachung
 
@@ -420,7 +420,7 @@ Als vermisst gilt eine Person:
 - a. deren Aufenthalt unbekannt oder unverhältnismässig schwer zu ermitteln ist; und
 - b. bei der begründete Anhaltspunkte für eine schwere Gefährdung ihrer Gesundheit oder ihres Lebens bestehen.
 
-<sup>3</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^29] einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Suche mit diesen Massnahmen aussichtslos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach Artikel 269<sup>bis</sup> StPO.
+<sup>3</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^30] einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Suche mit diesen Massnahmen aussichtslos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach Artikel 269<sup>bis</sup> StPO.
 
 <sup>4</sup> Die zuständige Behörde kann auch Daten über Dritte einsehen, sofern dies aufgrund der Umstände erforderlich erscheint, um die vermisste Person aufzufinden.
 
@@ -428,34 +428,46 @@ Als vermisst gilt eine Person:
 
 <sup>1</sup> Ausserhalb von Strafverfahren kann die zuständige Behörde eine Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine Person zu finden, gegen die in einem rechtskräftigen und vollstreckbaren Entscheid eine Freiheitsstrafe verhängt oder eine freiheitsentziehende Massnahme angeordnet worden ist, sofern die bisherigen Fahndungsmassnahmen erfolglos geblieben sind oder die Fahndung ohne Überwachung aussichtslos wäre oder unverhältnismässig erschwert würde.
 
-<sup>2</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^30] und Informatikprogramme nach Artikel 269<sup>ter</sup> StPO einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Fahndung mit diesen Massnahmen aussichtlos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach den Artikeln 269<sup>bis</sup> und 269<sup>ter</sup> StPO.
+<sup>2</sup> Die zuständige Behörde kann technische Geräte nach Artikel 269<sup>bis</sup> StPO[^31] und Informatikprogramme nach Artikel 269<sup>ter</sup> StPO einsetzen, sofern die bisherigen Massnahmen zur Überwachung des Fernmeldeverkehrs nach Artikel 269 StPO erfolglos geblieben sind oder die Fahndung mit diesen Massnahmen aussichtlos wäre oder unverhältnismässig erschwert würde. Sie führt eine Statistik über die Überwachungen nach den Artikeln 269<sup>bis</sup> und 269<sup>ter</sup> StPO.
 
 <sup>3</sup> Sie kann auch Daten über Dritte einsehen, sofern die Voraussetzungen von Artikel 270 StPO sinngemäss erfüllt sind.
 
 ###### Art. 37 Verfahren
 
-<sup>1</sup> Für das Verfahren gelten die Artikel 271, 272 und 274–279 StPO[^31] sinngemäss.
+<sup>1</sup> Für das Verfahren gelten die Artikel 271, 272 und 274–279 StPO[^32] sinngemäss.
 
 <sup>2</sup> Bei der Notsuche werden die überwachten Personen abweichend von Artikel 279 StPO so bald als möglich informiert.
 
 <sup>3</sup> Der Bund und die Kantone bezeichnen die anordnende Behörde, die Genehmigungsbehörde und die Beschwerdeinstanz. Die Anordnung der Überwachung bedarf der Genehmigung durch eine richterliche Behörde.
 
-# 9. Abschnitt: Kosten und Gebühren
+# 9. Abschnitt:[^33] Kosten
 
-###### Art. 38
+###### Art. 38 Grundsätze
 
-<sup>1</sup> Die Kosten der Einrichtungen, die für die Erfüllung der Pflichten nach diesem Gesetz benötigt werden, gehen zulasten der Mitwirkungspflichtigen.
+<sup>1</sup> Die Mitwirkungspflichtigen tragen die Kosten der Einrichtungen, die sie zur Erfüllung ihrer Pflichten nach diesem Gesetz benötigen.
 
-<sup>2</sup> Die Mitwirkungspflichtigen erhalten vom Dienst eine angemessene Entschädigung für die Kosten der einzelnen Überwachung.
+<sup>2</sup> Sie erhalten vom Dienst eine angemessene Entschädigung für die Kosten, die ihnen durch die Durchführung der Überwachungen und die Erteilung der Auskünfte nach den Artikeln 21 und 22 entstehen.
 
-<sup>3</sup>
+<sup>3</sup> Die Kantone beteiligen sich an den Kosten, die dem Dienst durch seine Leistungen und durch die Entschädigungen an die Mitwirkungspflichtigen entstehen.
 
-Die anordnende Behörde bezahlt dem Dienst eine Gesamtgebühr bestehend aus:
+<sup>4</sup>
 
-- a. einer Gebühr für die Leistungen des Dienstes;
-- b. der Entschädigung für die Leistungen der Mitwirkungspflichtigen.
+Der Bundesrat kann vorsehen, dass:
 
-<sup>4</sup> Der Bundesrat setzt die Entschädigungen und die Gebühren fest.
+- a. den Mitwirkungspflichtigen für die Erteilung aller oder eines Teils der Auskünfte keine Entschädigung ausgerichtet wird;
+- b. Leistungen des Dienstes im Zusammenhang mit der Erteilung aller oder eines Teils der Auskünfte bei der Bemessung der Kostenbeteiligung der Kantone nicht berücksichtigt werden.
+
+###### Art. 38a Modalitäten
+
+<sup>1</sup> Der Bundesrat regelt die Bemessung und Ausrichtung der Entschädigungen sowie die Bemessung und Erhebung der Kostenbeteiligungen.
+
+<sup>2</sup> Er kann vorsehen, dass die Entschädigungen und Kostenbeteiligungen einzelfallweise oder in Form von Pauschalen bemessen werden.
+
+<sup>3</sup> Für die einzelfallweise Bemessung legt er die Tarife fest.
+
+<sup>4</sup> Bei der Bemessung in Form von Pauschalen berücksichtigt er, inwieweit die Kosten dem Bund oder den einzelnen Kantonen nach dem Nutzen der Auskünfte und der Überwachungen zuzurechnen sind. Haben die Kantone eine Verteilung des von ihnen gesamthaft zu tragenden Kostenanteils vereinbart, so richtet sich die Verteilung nach dieser Vereinbarung.
+
+<sup>5</sup> Bei Entschädigungen und Kostenbeteiligungen in Form von Pauschalen erstellt der Dienst für seine Leistungen und diejenigen der Mitwirkungspflichtigen Abrechnungen über die Beträge, die bei einer einzelfallweisen Bemessung anfallen würden.
 
 # 10. Abschnitt: Strafbestimmungen
 
@@ -476,7 +488,7 @@ Sofern keine schwerere strafbare Handlung nach einem anderen Gesetz vorliegt, ka
 
 ###### Art. 40 Gerichtsbarkeit
 
-<sup>1</sup> Straftaten nach Artikel 39 werden gemäss dem Bundesgesetz vom 22. März 1974[^32] über das Verwaltungsstrafrecht verfolgt und beurteilt.
+<sup>1</sup> Straftaten nach Artikel 39 werden gemäss dem Bundesgesetz vom 22. März 1974[^34] über das Verwaltungsstrafrecht verfolgt und beurteilt.
 
 <sup>2</sup> Für die Verfolgung und Beurteilung ist der Dienst zuständig.
 
@@ -486,7 +498,7 @@ Sofern keine schwerere strafbare Handlung nach einem anderen Gesetz vorliegt, ka
 
 <sup>1</sup> Der Dienst wacht über die Einhaltung der Gesetzgebung betreffend die Überwachung des Post- und Fernmeldeverkehrs.
 
-<sup>2</sup> Stellt er eine Rechtsverletzung fest, so kann er gegenüber den Anbieterinnen von Fernmeldediensten sinngemäss die Massnahmen nach Artikel 58 Absatz 2 Buchstabe a FMG[^33] ergreifen. Er kann vorsorgliche Massnahmen anordnen.
+<sup>2</sup> Stellt er eine Rechtsverletzung fest, so kann er gegenüber den Anbieterinnen von Fernmeldediensten sinngemäss die Massnahmen nach Artikel 58 Absatz 2 Buchstabe a FMG[^35] ergreifen. Er kann vorsorgliche Massnahmen anordnen.
 
 ###### Art. 42 Rechtsschutz
 
@@ -518,15 +530,15 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 46 Koordination mit dem Nachrichtendienstgesetz vom 25. September 2015
 
-Unabhängig davon, ob zuerst dieses Gesetz oder das Nachrichtendienstgesetz vom 25. September 2015*[^34]* in Kraft tritt, lauten mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgend aufgeführten Bestimmungen wie folgt:
+Unabhängig davon, ob zuerst dieses Gesetz oder das Nachrichtendienstgesetz vom 25. September 2015*[^36]* in Kraft tritt, lauten mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die nachfolgend aufgeführten Bestimmungen wie folgt:
 
-<sup>1.</sup> Bundesgesetz vom 18. März 2016**[^35]** betreffend die Überwachung des Post- und Fernmeldeverkehrs
-
-...[^36]
-
-<sup>2.</sup> Nachrichtendienstgesetz vom 25. September 2015**[^37]**
+<sup>1.</sup> Bundesgesetz vom 18. März 2016**[^37]** betreffend die Überwachung des Post- und Fernmeldeverkehrs
 
 ...[^38]
+
+<sup>2.</sup> Nachrichtendienstgesetz vom 25. September 2015**[^39]**
+
+...[^40]
 
 ###### Art. 47 Referendum und Inkrafttreten
 
@@ -534,7 +546,7 @@ Unabhängig davon, ob zuerst dieses Gesetz oder das Nachrichtendienstgesetz vom 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. März 2018[^39]
+Inkrafttreten: 1. März 2018[^41]
 
 Anhang
 
@@ -544,13 +556,13 @@ Anhang
 
 I
 
-Das Bundesgesetz vom 6. Oktober 2000[^40] betreffend die Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
+Das Bundesgesetz vom 6. Oktober 2000[^42] betreffend die Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...**[^41]**
+...**[^43]**
 
 [^1]: SR 101
 [^2]: BBl 2013 2683
@@ -580,16 +592,18 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^26]: SR 784.10
 [^27]: Siehe Art. 46 Ziff. 1
 [^28]: Siehe Art. 46 Ziff. 1
-[^29]: SR 312.0
+[^29]: Fassung gemäss Ziff. I 9 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
 [^30]: SR 312.0
 [^31]: SR 312.0
-[^32]: SR 313.0
-[^33]: SR 784.10
-[^34]: SR 121
-[^35]: SR 780.1
-[^36]: Diese Bestimmungen sind im Text integriert.
-[^37]: SR 121
-[^38]: Die Bestimmungen können unter AS 2018 117 konsultiert werden.
-[^39]: BRB vom 15. Nov. 2017.
-[^40]: [AS 2001 3096, 2003 3043 Ziff. I 2, 2004 3693, 2007 921 Anhang Ziff. 3, 2010 1881 Anhang 1 Ziff. II 26 3267 Anhang Ziff. II 14, 2017 4095 Anhang Ziff. II 12]
-[^41]: Die Änderungen können unter AS 2018 117 konsultiert werden.
+[^32]: SR 312.0
+[^33]: Fassung gemäss Ziff. I 9 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^34]: SR 313.0
+[^35]: SR 784.10
+[^36]: SR 121
+[^37]: SR 780.1
+[^38]: Diese Bestimmungen sind im Text integriert.
+[^39]: SR 121
+[^40]: Die Bestimmungen können unter AS 2018 117 konsultiert werden.
+[^41]: BRB vom 15. Nov. 2017.
+[^42]: [AS 2001 3096; 2003 3043 Ziff. I 2; 2004 3693; 2007 921 Anhang Ziff. 3; 2010 1881 Anhang 1 Ziff. II 26, 3267 Anhang Ziff. II 14; 2017 4095 Anhang Ziff. II 12]
+[^43]: Die Änderungen können unter AS 2018 117 konsultiert werden.

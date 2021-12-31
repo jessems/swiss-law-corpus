@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/31"
 title: "Loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)"
 short: "LSCPT"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-31-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la surveillance de la correspondance par poste et téléco
 
 (LSCPT)
 
-du 18 mars 2016 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 mars 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -288,7 +288,7 @@ Les fournisseurs de services de télécommunication livrent au Service les donn�
 
 <sup>2</sup> Il règle la forme et la conservation des demandes de renseignements.
 
-<sup>3</sup> Il peut prévoir que les données mentionnées aux art. 21 et 22 sont rendues accessibles en ligne aux autorités visées à l’art. 15 et que la communication des données a lieu gratuitement et 24 heures sur 24.
+<sup>3</sup> Il peut prévoir que les données visées aux art. 21 et 22 doivent être en permanence accessibles en ligne aux autorités visées à l’art. 15.[^30]
 
 ###### Art. 24 Informations préalables à un ordre de surveillance
 
@@ -420,7 +420,7 @@ Une personne est réputée disparue si les conditions suivantes sont réunies:
 - a. il est impossible ou excessivement difficile de la localiser;
 - b. des indices sérieux donnent lieu de penser que sa santé ou sa vie est gravement menacée.
 
-<sup>3</sup> L’autorité compétente peut avoir recours aux dispositifs techniques visés à l’art. 269<sup>bis</sup> CPP[^30] lorsque les mesures de surveillance de la correspondance par télécommunication au sens de l’art. 269 CPP prises jusqu’alors sont restées sans succès ou lorsque ces mesures n’auraient aucune chance d’aboutir ou rendraient la recherche excessivement difficile. Elle tient une statistique des surveillances visées à l’art. 269<sup>bis</sup> CPP.
+<sup>3</sup> L’autorité compétente peut avoir recours aux dispositifs techniques visés à l’art. 269<sup>bis</sup> CPP[^31] lorsque les mesures de surveillance de la correspondance par télécommunication au sens de l’art. 269 CPP prises jusqu’alors sont restées sans succès ou lorsque ces mesures n’auraient aucune chance d’aboutir ou rendraient la recherche excessivement difficile. Elle tient une statistique des surveillances visées à l’art. 269<sup>bis</sup> CPP.
 
 <sup>4</sup> Elle peut aussi consulter des données relatives à des tiers, dans la mesure où cela paraît nécessaire, au vu des circonstances, pour retrouver la personne disparue.
 
@@ -428,34 +428,46 @@ Une personne est réputée disparue si les conditions suivantes sont réunies:
 
 <sup>1</sup> En dehors d’une procédure pénale, l’autorité compétente peut ordonner une surveillance de la correspondance par poste et télécommunication pour retrouver une personne condamnée à une peine privative de liberté ou qui fait l’objet d’une mesure entraînant une privation de liberté, sur la base d’un jugement définitif et exécutoire, lorsque les autres mesures prises jusqu’alors à cet effet sont restées sans succès ou lorsque la recherche n’aurait aucune chance d’aboutir ou serait excessivement difficile en l’absence de surveillance.
 
-<sup>2</sup> L’autorité compétente peut avoir recours aux dispositifs techniques visés à l’art. 269<sup>bis</sup> CPP[^31] et aux programmes informatiques visés à l’art. 269<sup>ter</sup> CPP lorsque les mesures de surveillance de la correspondance par télécommunication au sens de l’art. 269 CPP prises jusqu’alors sont restées sans succès ou lorsque ces mesures n’auraient aucune chance d’aboutir ou rendraient la recherche excessivement difficile. Elle tient une statistique des surveillances visées aux art. 269<sup>bis</sup> et 269<sup>ter</sup> CPP.
+<sup>2</sup> L’autorité compétente peut avoir recours aux dispositifs techniques visés à l’art. 269<sup>bis</sup> CPP[^32] et aux programmes informatiques visés à l’art. 269<sup>ter</sup> CPP lorsque les mesures de surveillance de la correspondance par télécommunication au sens de l’art. 269 CPP prises jusqu’alors sont restées sans succès ou lorsque ces mesures n’auraient aucune chance d’aboutir ou rendraient la recherche excessivement difficile. Elle tient une statistique des surveillances visées aux art. 269<sup>bis</sup> et 269<sup>ter</sup> CPP.
 
 <sup>3</sup> Elle peut aussi consulter des données relatives à des tiers, lorsque des conditions analogues à celles prévues à l’art. 270 CPP sont remplies.
 
 ###### Art. 37 Procédure
 
-<sup>1</sup> La procédure est régie par analogie par les art. 271, 272 et 274 à 279 CPP[^32].
+<sup>1</sup> La procédure est régie par analogie par les art. 271, 272 et 274 à 279 CPP[^33].
 
 <sup>2</sup> En dérogation à l’art. 279 CPP, les personnes surveillées sont informées dans les meilleurs délais lors d’une recherche en cas d’urgence.
 
 <sup>3</sup> La Confédération et les cantons désignent l’autorité qui ordonne la surveillance, celle qui autorise la surveillance et l’autorité de recours. L’ordre de surveillance est soumis à l’autorisation d’une autorité judiciaire.
 
-# Section 9 Frais et émoluments
+# Section 9[^34] Frais
 
-###### Art. 38
+###### Art. 38 Principes
 
-<sup>1</sup> Les frais des équipements nécessaires à l’exécution des obligations découlant de la présente loi sont à la charge des personnes obligées de collaborer.
+<sup>1</sup> Les personnes obligées de collaborer assument les frais des équipements dont elles ont besoin pour remplir les obligations qui leur incombent en vertu de la présente loi.
 
-<sup>2</sup> Les personnes obligées de collaborer reçoivent du Service une indemnité équitable pour les frais occasionnés par chaque surveillance.
+<sup>2</sup> Elles reçoivent du Service une indemnité équitable pour les frais qui leur sont occasionnés par l’exécution des surveillances et par la fourniture des renseignements visés aux art. 21 et 22.
 
-<sup>3</sup>
+<sup>3</sup> Les cantons participent aux frais du Service occasionnés par les prestations qu’il fournit et par les indemnités qu’il verse aux personnes obligées de collaborer.
 
-L’autorité qui a ordonné la surveillance verse au Service un émolument global comprenant:
+<sup>4</sup>
 
-- a. un émolument pour les prestations du Service;
-- b. l’indemnité pour les prestations des personnes obligées de collaborer.
+Le Conseil fédéral peut prévoir:
 
-<sup>4</sup> Le Conseil fédéral fixe les indemnités et les émoluments.
+- a. que les personnes obligées de collaborer ne sont pas indemnisées pour la fourniture de tout ou partie des renseignements;
+- b. que les prestations du Service en relation avec la fourniture de tout ou partie des renseignements ne sont pas prises en compte dans le calcul de la participation des cantons aux frais.
+
+###### Art. 38a Modalités
+
+<sup>1</sup> Le Conseil fédéral règle les modalités de calcul et de versement des indemnités ainsi que les modalités de calcul et de recouvrement des participations aux frais.
+
+<sup>2</sup> Il peut prévoir que les indemnités et participations aux frais sont calculées au cas par cas ou sous forme de forfaits.
+
+<sup>3</sup> En ce qui concerne le calcul au cas par cas, il fixe les tarifs.
+
+<sup>4</sup> En ce qui concerne le calcul sous forme de forfaits, il tient compte de la mesure dans laquelle les frais sont imputables à la Confédération ou aux cantons selon l’utilité des renseignements et des surveillances. Si les cantons ont convenu de la façon dont l’ensemble des frais qui leur incombent seront répartis, cette convention s’applique.
+
+<sup>5</sup> En ce qui concerne les indemnités et participations aux frais qui sont calculées sous forme de forfaits, le Service comptabilise pour ses prestations et celles des personnes obligées de collaborer les montants qui résulteraient d’un calcul au cas par cas.
 
 # Section 10 Dispositions pénales
 
@@ -476,7 +488,7 @@ Est puni d’une amende de 100 000 francs au plus, à moins qu’il n’ait comm
 
 ###### Art. 40 Juridiction
 
-<sup>1</sup> Les infractions au sens de l’art. 39 sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^33].
+<sup>1</sup> Les infractions au sens de l’art. 39 sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^35].
 
 <sup>2</sup> Le Service est l’autorité compétente pour poursuivre et juger.
 
@@ -486,7 +498,7 @@ Est puni d’une amende de 100 000 francs au plus, à moins qu’il n’ait comm
 
 <sup>1</sup> Le Service veille à ce que la législation relative à la surveillance de la correspondance par poste et télécommunication soit respectée.
 
-<sup>2</sup> S’il constate une violation du droit, il peut, par analogie, prendre à l’encontre des fournisseurs de services de télécommunication les mesures prévues à l’art. 58, al. 2, let. a, LTC[^34]. Il peut ordonner des mesures provisionnelles.
+<sup>2</sup> S’il constate une violation du droit, il peut, par analogie, prendre à l’encontre des fournisseurs de services de télécommunication les mesures prévues à l’art. 58, al. 2, let. a, LTC[^36]. Il peut ordonner des mesures provisionnelles.
 
 ###### Art. 42 Voies de droit
 
@@ -518,15 +530,15 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 46 Coordination avec la loi du 25 septembre 2015 sur le renseignement
 
-Quel que soit l’ordre dans lequel la présente loi et la loi du 25 septembre 2015 sur le renseignement*[^35]* entrent en vigueur, à l’entrée en vigueur du second de ces actes ou à leur entrée en vigueur simultanée, les dispositions ci-après auront la teneur suivante:
+Quel que soit l’ordre dans lequel la présente loi et la loi du 25 septembre 2015 sur le renseignement*[^37]* entrent en vigueur, à l’entrée en vigueur du second de ces actes ou à leur entrée en vigueur simultanée, les dispositions ci-après auront la teneur suivante:
 
 <sup>1.</sup> Loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication
 
-…[^36]
-
-<sup>2.</sup> Loi fédérale du 25 septembre 2015 sur le renseignement**[^37]**
-
 …[^38]
+
+<sup>2.</sup> Loi fédérale du 25 septembre 2015 sur le renseignement**[^39]**
+
+…[^40]
 
 ###### Art. 47 Référendum et entrée en vigueur
 
@@ -534,7 +546,7 @@ Quel que soit l’ordre dans lequel la présente loi et la loi du 25 septembre 2
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entre en vigueur: le 1<sup>er</sup> mars 2018[^39]
+Entre en vigueur: le 1<sup>er</sup> mars 2018[^41]
 
 Annexe
 
@@ -544,13 +556,13 @@ Annexe
 
 I
 
-La loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication[^40] est abrogée.
+La loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication[^42] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^41]
+…[^43]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -581,15 +593,17 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^27]: RS 784.10
 [^28]: Voir art. 46 ch. 1
 [^29]: Voir art. 46 ch. 1
-[^30]: RS 312.0
+[^30]: Nouvelle teneur selon le ch. I 9 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
 [^31]: RS 312.0
 [^32]: RS 312.0
-[^33]: RS 313.0
-[^34]: RS 784.10
-[^35]: RS 121
-[^36]: Les disp. ont été insérées dans le présent texte
+[^33]: RS 312.0
+[^34]: Nouvelle teneur selon le ch. I 9 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^35]: RS 313.0
+[^36]: RS 784.10
 [^37]: RS 121
-[^38]: Les mod. peuvent être consultées au RO 2018 117.
-[^39]: ACF du 15 nov. 2017.
-[^40]: [RO 2001 3096, 2003 3043 ch. I 2, 2004 3693, 2007 921 annexe ch. 3, 2010 1881 annexe 1 ch. II 26 3267 annexe ch. II 14, 2017 4095 annexe ch. II 12]
-[^41]: Les mod. peuvent être consultées au RO 2018 117.
+[^38]: Les disp. ont été insérées dans le présent texte
+[^39]: RS 121
+[^40]: Les mod. peuvent être consultées au RO 2018 117.
+[^41]: ACF du 15 nov. 2017.
+[^42]: [RO 2001 3096, 2003 3043 ch. I 2, 2004 3693, 2007 921 annexe ch. 3, 2010 1881 annexe 1 ch. II 26 3267 annexe ch. II 14, 2017 4095 annexe ch. II 12]
+[^43]: Les mod. peuvent être consultées au RO 2018 117.
