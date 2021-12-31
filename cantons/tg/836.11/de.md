@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201895/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Familienzulagen * (TG FamZV)
-vom 11. November 2008 (Stand 1. Januar 2021)
+vom 11. November 2008 (Stand 1. Januar 2022)
 
 § 1
 Pflichten des Arbeitgebers
@@ -31,7 +31,7 @@ kann die Anmeldung durch diejenige Person oder Institution erfolgen, die für da
 Kind sorgt.
 § 3
 Anerkennung von Familienausgleichskassen
-1 Gesuche um Anerkennung sind mit dem kantonalen Formular und den darin aufgeführten Unterlagen beim Departement für Inneres und Volkswirtschaft einzureichen.
+1 Gesuche um Anerkennung sind beim Departement für Finanzen und Soziales einzureichen. *
 2 Mit der Anerkennung einer Familienausgleichskasse übernimmt der Kanton keine
 Garantie für die Erfüllung ihrer Verpflichtungen.
 § 4
@@ -66,7 +66,7 @@ Arbeitgeber andererseits sind separat auszuweisen. *
 § 7a *
 Finanzierung der Familienzulagen für Nichterwerbstätige
 1 Nichterwerbstätige haben einen Anteil von 34 % ihrer AHV-Beiträge zu leisten,
-sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Altersund Hinterlassenenversicherung1) übersteigen. *
+sofern diese den Mindestbeitrag nach Art. 10 des Bundesgesetzes über die Altersund Hinterlassenenversicherung1) übersteigen. *
 § 8
 Vergütung
 1 Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich die an
@@ -88,6 +88,7 @@ TG FamZV
 Element
 Erlass
 Erlasstitel
+§ 3 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1
@@ -100,6 +101,7 @@ Erlasstitel
 Beschluss
 11.11.2008
 19.05.2020
+26.10.2021
 03.05.2011
 18.12.2012
 19.05.2020
@@ -112,6 +114,7 @@ Beschluss
 Inkrafttreten
 01.01.2009
 01.01.2021
+01.01.2022
 01.01.2012
 01.01.2013
 01.01.2021
@@ -127,6 +130,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -136,6 +140,7 @@ aufgehoben
 Amtsblatt
 ABl. 47/2008
 22/2020
+43/2021
 18/2011
 51/2012
 22/2020
