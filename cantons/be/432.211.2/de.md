@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189540/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.08.2020)
+vom 28.05.2008 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -143,11 +143,8 @@ Art. 8
 Normlohnkosten
 1
 Die Normlohnkosten für die Betreuung je Kind und Stunde betragen
-a*
-b*
-
-10.55 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-5.28 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+a * 10.55 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+b * 5.28 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 2
 Die Normlohnkosten für eine Betreuungsstunde von Kindern mit besonderen
 Massnahmen oder besonderen Betreuungsanforderungen können bis zum eineinhalbfachen Ansatz von Absatz 1 Buchstabe a betragen. *
@@ -217,14 +214,11 @@ Art. 12 *
 Massgebendes Einkommen
 1
 Das für die Berechnung der Gebühr massgebende Jahreseinkommen der Eltern, die mit dem Kind in einem gemeinsamen Haushalt wohnen, umfasst
-a
+a * den Nettolohn,
 b
-c
-d
-
-den Nettolohn gemäss Lohnausweis,
 das steuerpflichtige Ersatzeinkommen,
-die erhaltenen Unterhaltsbeiträge,
+c * die erhaltenen Unterhaltsbeiträge, soweit sie nach kantonaler Steuergesetzgebung versteuert werden müssen,
+d
 fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
 
 5
@@ -234,25 +228,25 @@ fünf Prozent des Nettovermögens (Bruttovermögen abzüglich Schulden),
 e
 
 den in der Steuererklärung ausgewiesenen Geschäftsgewinn (Durchschnitt der vergangenen drei Jahre),
-f
-Familienzulagen, soweit sie nicht bereits im Nettolohn enthalten sind.
+f * Bruttoerträge aus beweglichem und unbeweglichem Vermögen,
+g * weitere steuerbare Einkünfte.
 2
 Zur Ermittlung des massgebenden Einkommens sind die Verhältnisse des
 Vorjahrs zu berücksichtigen.
 3
 
-Wenn das Einkommen des laufenden Jahres voraussichtlich um mehr als 20
-Prozent tiefer ist als das Vorjahreseinkommen, ist auf Antrag der Eltern auf das
-reduzierte Einkommen abzustellen. Die Anpassung erfolgt auf den Folgemonat
-nach Einreichung aller Belege. *
+Auf Antrag der Eltern und nach Einreichung aller Belege wird ab dem Folgemonat auf das laufende Jahr abgestellt, wenn *
+a * das massgebende Einkommen des Vorjahres nach Berücksichtigung der
+Abzüge gemäss Artikel 14 weniger als 80'000 Franken beträgt und
+b * das massgebende Einkommen des laufenden Jahres voraussichtlich um
+mehr als 20 Prozent tiefer ist als dasjenige des Vorjahres.
 4
-
-Vom massgebenden Einkommen abzuziehen sind Unterhaltsbeiträge, an geschiedene, gerichtlich oder tatsächlich getrennt lebende Ehegatten sowie die
-Unterhaltsbeiträge an einen getrennt lebenden Elternteil für die unter dessen
-Obhut stehenden Kinder.
+Vom massgebenden Einkommen abzuziehen sind *
+a * Unterhaltsbeiträge an geschiedene oder gerichtlich oder tatsächlich getrennt lebende Ehegatten,
+b * Unterhaltsbeiträge an einen getrennt lebenden Elternteil für die unter dessen Obhut stehenden Kinder,
+c * die steuerlich berücksichtigten Schuldzinsen und Gewinnungskosten.
 5
-
-Bei Konkubinatspaaren mit gemeinsamen Kindern werden die beiden Einkommen zusammengerechnet. Bei Konkubinatspaaren ohne gemeinsame Kinder erfolgt die Zusammenrechnung erst nach fünf Jahren faktischen Zusammenlebens.
+Bei Konkubinatspaaren mit gemeinsamen Kindern werden die beiden Einkommen zusammengerechnet. Bei Konkubinatspaaren ohne gemeinsame Kinder erfolgt die Zusammenrechnung erst nach zwei Jahren faktischen Zusammenlebens. *
 Art. 13
 Nachweis
 1
@@ -271,19 +265,16 @@ c * 7000 Franken bei einer Familiengrösse von fünf Personen,
 d * 7700 Franken bei einer Familiengrösse von sechs oder mehr Personen.
 2
 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern und Kinder, denen gegenüber sie unterstützungspflichtig sind).
-3
-
-Kinder, die nicht im gleichen Haushalt leben, werden mitgezählt, sofern für sie
-der Kinderabzug gemäss Artikel 40 Absätze 3 und 4 des Steuergesetzes vom
-21. Mai 2000 (StG1)) zulässig ist.
-1)
-
-BSG 661.11
 
 432.211.2
 
 6
 
+3
+
+Kinder, die nicht im gleichen Haushalt leben, werden mitgezählt, sofern für sie
+der Kinderabzug gemäss Artikel 40 Absätze 3 und 4 des Steuergesetzes vom
+21. Mai 2000 (StG1)) zulässig ist.
 Art. 15 *
 Gebührenansatz
 1
@@ -292,11 +283,8 @@ Der Minimalansatz beträgt 0.79 Franken je verrechenbare Betreuungsstunde. *
 
 Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
 
-a*
-b*
-
-12.35 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-6.17 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+a * 12.35 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+b * 6.17 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 3
 Bis zu einem massgebenden Einkommen von 43'000 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 160'000 Franken wird der Maximalansatz erhoben. *
 4
@@ -320,16 +308,19 @@ dieser Verordnung vorgeschrieben von den Eltern verlangen.
 
 Erheben die Gemeinden tiefere Gebühren von den Eltern, haben sie die Differenz zum Ertrag, den sie hätten, wenn sie Gebühren gemäss dieser Verordnung erheben würden, selber zu tragen.
 
-9 Übergangs- und Schlussbestimmungen
-Art. 18
-Ausbildungen von Leiterinnen und Leitern
-1
-Leiterinnen und Leiter von Tagesschulangeboten, die über keine abgeschlossene pädagogische oder sozialpädagogische Ausbildung verfügen, haben diese bis spätestens 1. August 2012 zu absolvieren. *
+1)
+
+BSG 661.11
 
 7
 
 432.211.2
 
+9 Übergangs- und Schlussbestimmungen
+Art. 18
+Ausbildungen von Leiterinnen und Leitern
+1
+Leiterinnen und Leiter von Tagesschulangeboten, die über keine abgeschlossene pädagogische oder sozialpädagogische Ausbildung verfügen, haben diese bis spätestens 1. August 2012 zu absolvieren. *
 Art. 19
 
 Tagesschulen, Mittagstische und Tageshorte nach der Sozialhilfegesetzgebung
@@ -353,21 +344,28 @@ Art. T1-1 *
 1
 Die Änderung der Artikel 14 und 15 werden erst ab 1. August 2019 anwendbar.
 
-Bern, 28. Mai 2008
+T2 Übergangsbestimmung der Änderung vom 24.11.2021 *
+Art. T2-1 *
+1
+Die Änderungen von Artikel 12 sind ab dem 1. August 2022 anwendbar.
 
 1)
 2)
-
-Im Namen des Regierungsrates
-Der Präsident: Gasche
-Der Staatsschreiber: Nuspliger
 
 Aufgehoben durch V vom 2.11.2011 über die Angebote zur sozialen Integration, BSG 860.113
 Aufgehoben durch V vom 2.11.2011 über die Angebote zur sozialen Integration, BSG 860.113
 
 432.211.2
+Bern, 28. Mai 2008
 
 8
+Im Namen des Regierungsrates
+Der Präsident: Gasche
+Der Staatsschreiber: Nuspliger
+
+9
+
+432.211.2
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -590,7 +588,7 @@ BAG-Fundstelle
 16-015
 16-015
 
-9
+432.211.2
 Beschluss
 29.01.2016
 06.02.2017
@@ -635,8 +633,10 @@ Beschluss
 03.03.2020
 03.03.2020
 03.03.2020
+24.11.2021
+24.11.2021
 
-432.211.2
+10
 Inkrafttreten
 01.08.2016
 01.08.2017
@@ -681,6 +681,8 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.01.2022
+01.01.2022
 
 Element
 Art. 15 Abs. 3
@@ -726,6 +728,8 @@ Art. 8 Abs. 1, b
 Art. 15 Abs. 1
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
+Art. 12 Abs. 1, a
+Art. 12 Abs. 1, c
 
 Änderung
 geändert
@@ -762,6 +766,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -816,10 +822,84 @@ BAG-Fundstelle
 20-042
 20-042
 20-042
+21-123
+21-123
+
+11
+Beschluss
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+23.02.2022
+23.02.2022
+
+432.211.2
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Element
+Art. 12 Abs. 1, f
+Art. 12 Abs. 1, g
+Art. 12 Abs. 3
+Art. 12 Abs. 3, a
+Art. 12 Abs. 3, b
+Art. 12 Abs. 4
+Art. 12 Abs. 4, a
+Art. 12 Abs. 4, b
+Art. 12 Abs. 4, c
+Art. 12 Abs. 5
+Titel T2
+Art. T2-1
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+22-015
+22-015
 
 432.211.2
 
-10
+12
 
 Änderungstabelle - nach Artikel
 Element
@@ -849,22 +929,22 @@ Art. 9 Abs. 3
 Art. 9 Abs. 4
 Art. 11 Abs. 3
 Art. 12
+Art. 12 Abs. 1, a
+Art. 12 Abs. 1, c
+Art. 12 Abs. 1, f
+Art. 12 Abs. 1, g
 Art. 12 Abs. 3
+Art. 12 Abs. 3
+Art. 12 Abs. 3, a
+Art. 12 Abs. 3, b
+Art. 12 Abs. 4
+Art. 12 Abs. 4, a
+Art. 12 Abs. 4, b
+Art. 12 Abs. 4, c
+Art. 12 Abs. 5
 Art. 14
 Art. 14 Abs. 1
 Art. 14 Abs. 1
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, b
-Art. 14 Abs. 1, b
-Art. 14 Abs. 1, b
-Art. 14 Abs. 1, b
-Art. 14 Abs. 1, b
-Art. 14 Abs. 1, b
 
 Beschluss
 28.05.2008
@@ -893,22 +973,22 @@ Beschluss
 29.01.2020
 18.01.2012
 18.01.2012
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 13.02.2019
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 18.01.2012
 03.09.2008
 18.01.2012
-18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
-13.02.2019
-18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
-13.02.2019
 
 Inkrafttreten
 01.08.2008
@@ -937,22 +1017,22 @@ Inkrafttreten
 01.03.2020
 01.08.2012
 01.08.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2012
 01.08.2008
 01.08.2012
-01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
-01.04.2019
-01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
-01.04.2019
 
 Änderung
 Erstfassung
@@ -982,19 +1062,19 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 
@@ -1025,25 +1105,37 @@ BAG-Fundstelle
 20-015
 12-20
 12-20
+21-123
+21-123
+21-123
+21-123
 19-009
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
 12-20
 08-98
 12-20
-12-20
-14-30
-16-015
-17-016
-18-022
-19-009
-12-20
-14-30
-16-015
-17-016
-18-022
-19-009
 
-11
+13
 Element
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, b
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
@@ -1077,16 +1169,6 @@ Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
-Art. 15 Abs. 3
-Art. 15 Abs. 3
-Art. 15 Abs. 3
-Art. 15 Abs. 3
-Art. 15 Abs. 3
-Art. 15 Abs. 5
-Art. 18 Abs. 1
-Titel T1
-Art. T1-1
-Anhang 1
 
 432.211.2
 Beschluss
@@ -1107,6 +1189,18 @@ Beschluss
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
+18.01.2012
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
+13.02.2019
+18.01.2012
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
 08.02.2019
 03.03.2020
 22.04.2009
@@ -1123,16 +1217,6 @@ Beschluss
 30.01.2018
 08.02.2019
 03.03.2020
-20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
-13.02.2019
-29.01.2020
-18.01.2012
-13.02.2019
-13.02.2019
-18.01.2012
 
 Inkrafttreten
 01.08.2012
@@ -1152,6 +1236,18 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
+01.08.2012
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
+01.04.2019
+01.08.2012
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
 01.08.2019
 01.08.2020
 01.08.2009
@@ -1168,16 +1264,6 @@ Inkrafttreten
 01.08.2018
 01.08.2019
 01.08.2020
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
-01.04.2019
-01.03.2020
-01.08.2012
-01.04.2019
-01.04.2019
-01.08.2012
 
 Änderung
 eingefügt
@@ -1192,37 +1278,39 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
-eingefügt
-Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-20
@@ -1242,9 +1330,14 @@ BAG-Fundstelle
 16-015
 17-016
 18-022
-19-008
-20-042
-09-48
+19-009
+12-20
+14-30
+16-015
+17-016
+18-022
+19-009
+12-20
 14-30
 16-015
 17-016
@@ -1258,6 +1351,73 @@ BAG-Fundstelle
 18-022
 19-008
 20-042
+09-48
+14-30
+16-015
+17-016
+18-022
+19-008
+20-042
+
+432.211.2
+Element
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 5
+Art. 18 Abs. 1
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Anhang 1
+
+14
+Beschluss
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
+13.02.2019
+29.01.2020
+18.01.2012
+13.02.2019
+13.02.2019
+23.02.2022
+23.02.2022
+18.01.2012
+
+Inkrafttreten
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
+01.04.2019
+01.03.2020
+01.08.2012
+01.04.2019
+01.04.2019
+01.01.2022
+01.01.2022
+01.08.2012
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
 14-30
 16-015
 17-016
@@ -1267,6 +1427,8 @@ BAG-Fundstelle
 12-20
 19-009
 19-009
+22-015
+22-015
 12-20
 
 1
