@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/4836/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/5264/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 19.12.2018 (Stand 01.09.2019)
+Vom 19.12.2018 (Stand 01.01.2022)
 
 Der Kantonsrat von Solothurn
 
@@ -488,6 +488,16 @@ beschliesst:
 
 <sup>3</sup> Der Kanton kann Einrichtungen, Massnahmen und Projekte anderer öffentlich-rechtlicher Körperschaften, öffentlich-rechtlicher und privater Institutionen, Organisationen oder Einrichtungen sowie weiterer Personen durch Beiträge unterstützen.
 
+###### § 43<sup>bis</sup>\* Selbsthilfe
+
+<sup>1</sup> Der Kanton fördert die Selbsthilfe und damit die Verantwortung eines jeden für sich selbst und andere.
+
+<sup>2</sup> Er gewährleistet den Zugang zu Angeboten und vermittelt interessierte Personen.
+
+<sup>3</sup> Er unterstützt geeignete Angebote sowie Projekte und sorgt dafür, dass diese der Allgemeinheit bekannt gemacht werden.
+
+<sup>4</sup> Er koordiniert und vernetzt Angebote sowie Projekte.
+
 ###### § 44 Tabakprävention
 
 <sup>1</sup> Der Verkauf von Tabakwaren an Kinder und Jugendliche unter 18 Jahren ist verboten. Das Verkaufspersonal kann in Zweifelsfällen einen Ausweis verlangen, um das Alter des Kunden oder der Kundin zu überprüfen.
@@ -548,6 +558,10 @@ beschliesst:
 
 <sup>4</sup> Die Kosten der durch den Schulzahnarzt oder die Schulzahnärztin durchgeführten Behandlungen sind von den Erziehungsberechtigten entsprechend ihrer finanziellen Leistungsfähigkeit und der Anzahl ihrer Kinder teilweise oder ganz zu übernehmen. Die Gemeinden legen die Modalitäten und die Höhe der Beiträge der Erziehungsberechtigten in ihren Reglementen fest.
 
+###### § 48<sup>bis</sup>\* Bundes- und Drittmittel
+
+<sup>1</sup> Der Regierungsrat verwendet Bundes- und Drittmittel, insbesondere die Abgabe gemäss Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^31] für die allgemeine Krankheitsverhütung, im Rahmen der Zweckbestimmung zur Finanzierung von Projekten der Prävention und Gesundheitsförderung im Sozial- und Gesundheitsbereich.
+
 # 8. Bekämpfung übertragbarer Krankheiten des Menschen
 
 ###### § 49 Zuständigkeiten
@@ -562,17 +576,17 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann öffentliche Impfungen durchführen lassen.
 
-<sup>2</sup> Er kann Impfungen gemäss Artikel 22 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^31] für obligatorisch erklären.
+<sup>2</sup> Er kann Impfungen gemäss Artikel 22 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^32] für obligatorisch erklären.
 
 ###### § 51 Datenbearbeitung und -bekanntgabe
 
-<sup>1</sup> Die Bearbeitung und der gegenseitige Austausch der zur Bekämpfung übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten durch die für den Vollzug zuständigen Stellen gemäss § 49 richten sich nach den Artikeln 58 und 59 Absätze 1 und 2 EpG[^32].
+<sup>1</sup> Die Bearbeitung und der gegenseitige Austausch der zur Bekämpfung übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten durch die für den Vollzug zuständigen Stellen gemäss § 49 richten sich nach den Artikeln 58 und 59 Absätze 1 und 2 EpG[^33].
 
 <sup>2</sup> Die für den Vollzug zuständigen Stellen gemäss § 49 können Einrichtungen mit einem erhöhten Expositions- und Übertragungsrisiko, wie namentlich Schulen und Kindertagesstätten, die zur Verhinderung der Weiterverbreitung übertragbarer Krankheiten notwendigen Personen- und Gesundheitsdaten übermitteln.
 
-<sup>3</sup> Das Departement kann, sofern eine Person die ihr gegenüber angeordneten Einschränkungen einer bestimmten Tätigkeit oder der Berufsausübung gemäss Artikel 38 EpG[^33] missachtet, deren Arbeitgeber oder Arbeitgeberin sowie Personen, die für deren Tätigkeit verantwortlich sind, über diese Einschränkungen informieren.
+<sup>3</sup> Das Departement kann, sofern eine Person die ihr gegenüber angeordneten Einschränkungen einer bestimmten Tätigkeit oder der Berufsausübung gemäss Artikel 38 EpG[^34] missachtet, deren Arbeitgeber oder Arbeitgeberin sowie Personen, die für deren Tätigkeit verantwortlich sind, über diese Einschränkungen informieren.
 
-<sup>4</sup> Einrichtungen mit einem erhöhten Expositions- oder Übertragungsrisiko sind berechtigt, den für den Vollzug zuständigen Stellen gemäss § 49 auf Anfrage hin die zur Bekämpfung von übertragbaren Krankheiten gemäss Artikel 12 Absatz 6 EpG[^34] notwendigen Personen- und Gesundheitsdaten gemäss Artikel 59 Absatz 2 EpG[^35] mitzuteilen.
+<sup>4</sup> Einrichtungen mit einem erhöhten Expositions- oder Übertragungsrisiko sind berechtigt, den für den Vollzug zuständigen Stellen gemäss § 49 auf Anfrage hin die zur Bekämpfung von übertragbaren Krankheiten gemäss Artikel 12 Absatz 6 EpG[^35] notwendigen Personen- und Gesundheitsdaten gemäss Artikel 59 Absatz 2 EpG[^36] mitzuteilen.
 
 ###### § 52 Ergänzende Vorschriften
 
@@ -587,9 +601,9 @@ beschliesst:
 
 ###### § 53 Zuständigkeiten
 
-<sup>1</sup> Das Departement ist für den Vollzug des HMG[^36] zuständig, sofern diese Aufgaben nicht ausdrücklich anderen Behörden oder Organen übertragen sind.
+<sup>1</sup> Das Departement ist für den Vollzug des HMG[^37] zuständig, sofern diese Aufgaben nicht ausdrücklich anderen Behörden oder Organen übertragen sind.
 
-<sup>2</sup> Es ist zudem für den Vollzug des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951[^37] in insbesondere den folgenden Bereichen zuständig:
+<sup>2</sup> Es ist zudem für den Vollzug des Bundesgesetzes über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) vom 3. Oktober 1951[^38] in insbesondere den folgenden Bereichen zuständig:
 
 - a) die Erteilung von Bewilligungen für:
   -  die Verschreibung, die Abgabe und die Verabreichung von Betäubungsmitteln zur Behandlung von betäubungsmittelabhängigen Personen;
@@ -597,7 +611,7 @@ beschliesst:
   -  den Bezug, die Aufbewahrung, die Verwendung, die Verordnung oder die Abgabe von Betäubungsmitteln, insbesondere im Rahmen der Tätigkeit von kantonalen und kommunalen Behörden;
 - b) die Entgegennahme von Meldungen über Abgaben und Verordnungen von Betäubungsmitteln zu anderen als den zugelassenen Indikatoren;
 - c) den Entzug der Befugnis zum Bezug, zur Lagerung, zur Verwendung und zur Abgabe von Betäubungsmitteln;
-- d) die Kontrolle der dem BetmG[^38] unterstehenden Personen, Firmen und Einrichtungen.
+- d) die Kontrolle der dem BetmG[^39] unterstehenden Personen, Firmen und Einrichtungen.
 
 <sup>3</sup> Das Departement kann einzelne Kontrolltätigkeiten besonderen Fachstellen übertragen oder Fachstellen beiziehen.
 
@@ -686,9 +700,9 @@ beschliesst:
 
 <sup>1</sup> Für folgende, in eigener fachlicher Verantwortung ausgeübte Tätigkeiten richten sich die Disziplinarmassnahmen abschliessend nach dem Bundesrecht:
 
-- a) Medizinalberufe gemäss dem MedBG[^39];
-- b) Psychologieberufe gemäss dem PsyG[^40];
-- c) Gesundheitsberufe gemäss dem GesBG[^41].
+- a) Medizinalberufe gemäss dem MedBG[^40];
+- b) Psychologieberufe gemäss dem PsyG[^41];
+- c) Gesundheitsberufe gemäss dem GesBG[^42].
 
 <sup>2</sup> Verletzen die übrigen Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, oder bewilligungspflichtige Einrichtungen des Gesundheitswesens die Berufspflichten, weitere im Zusammenhang mit der Berufsausübung stehende bundesrechtliche oder interkantonale Vorschriften oder die Bestimmungen dieses Gesetzes sowie darauf abgestützter Verordnungen, kann das Departement von Amtes wegen oder auf Antrag Dritter folgende Disziplinarmassnahmen anordnen:
 
@@ -759,7 +773,7 @@ beschliesst:
 
 <sup>5</sup> Personen, die beim Inkrafttreten dieses Gesetzes eine bewilligungspflichtige Tätigkeit im Bereich des Gesundheitswesens ausüben und über 75 Jahre alt sind, müssen innert sechs Monaten seit dem Inkrafttreten dieses Gesetzes ein Gesuch um Verlängerung der Bewilligung stellen.
 
-<sup>6</sup> Bis zum Inkrafttreten des GesBG[^42]:
+<sup>6</sup> Bis zum Inkrafttreten des GesBG[^43]:
 
 - a) richten sich die Bewilligungspflicht, die Bewilligungsvoraussetzungen, die Entzugsgründe, die Berufspflichten und die Disziplinarmassnahmen für die Bereiche Pflege, Hebammenwesen, Physiotherapie, Ergotherapie, Ernährungsberatung, Optometrie und Osteopathie nach § 8 Absatz 1 Buchstabe e, § 11 Absatz 2, § 12 Absätze 2 und 3, § 14 Absatz 2, § 61 Absätze 2-4 und § 62;
 - b) benötigen Personen mit universitären Medizinalberufen und Psychologieberufen für die privatwirtschaftliche Ausübung ihrer Tätigkeit in eigener fachlicher Verantwortung eine Berufsausübungsbewilligung;
@@ -770,7 +784,7 @@ beschliesst:
 <sup>8</sup> Bis zum Inkrafttreten der Krebsregistrierungsgesetzgebung des Bundes können Ärzte und Ärztinnen, Spitäler und andere private oder öffentlich-rechtliche Einrichtungen des Gesundheitswesens, die eine Krebserkrankung diagnostizieren oder behandeln, folgende Personen- und Gesundheitsdaten erheben und diese, zusammen mit den zu ihrer Identifikation erforderlichen Daten, dem Betreiber oder der Betreiberin des Krebsregisters melden:
 
 - a) Name und Vorname;
-- b) Versichertennummer gemäss Artikel 50c AHVG[^43];
+- b) Versichertennummer gemäss Artikel 50c AHVG[^44];
 - c) Wohnadresse;
 - d) Geburtsdatum;
 - e) Geschlecht;
@@ -808,12 +822,16 @@ GS 2018, 34
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 19.12.2018 | 01.09.2019 | Erlass | Erstfassung | GS 2018, 34 |
+| 31.08.2021 | 01.01.2022 | § 43<sup>bis</sup> | eingefügt | GS 2021, 36 |
+| 31.08.2021 | 01.01.2022 | § 48<sup>bis</sup> | eingefügt | GS 2021, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2018 | 01.09.2019 | Erstfassung | GS 2018, 34 |
+| § 43<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 48<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 
 [^1]: BGS 111.1.
 [^2]: SR 810.30.
@@ -845,16 +863,17 @@ GS 2018, 34
 [^28]: BGS 817.11.
 [^29]: BGS 831.1.
 [^30]: SR 831.10.
-[^31]: SR 818.101.
+[^31]: SR 832.10.
 [^32]: SR 818.101.
 [^33]: SR 818.101.
 [^34]: SR 818.101.
 [^35]: SR 818.101.
-[^36]: SR 812.21.
-[^37]: SR 812.121.
+[^36]: SR 818.101.
+[^37]: SR 812.21.
 [^38]: SR 812.121.
-[^39]: SR 811.11.
-[^40]: SR 935.81.
-[^41]: SR 811.21.
+[^39]: SR 812.121.
+[^40]: SR 811.11.
+[^41]: SR 935.81.
 [^42]: SR 811.21.
-[^43]: SR 831.10.
+[^43]: SR 811.21.
+[^44]: SR 831.10.
