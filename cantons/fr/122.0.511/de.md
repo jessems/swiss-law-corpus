@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.511"
 title: "Richtlinie SK über die Information und die Kommunikation"
 lang: "de"
-version: "2015-04-28"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/5002/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/7106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Richtlinie SK über die Information und die Kommunikation
 
 (InfoRL)
 
-vom 30.03.2015 (Fassung in Kraft getreten am 28.04.2015)
+vom 30.03.2015 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Staatskanzlei des Kantons Freiburg
 
@@ -44,7 +44,7 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleiben:
 
-- a) allgemein die unabhängige Stellung der Behörde für Öffentlichkeit und Datenschutz (Art. 31 InfoV);
+- a) allgemein die unabhängige Stellung der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation (Art. 31 InfoV);
 - b) für die Vorschriften über die Websites die Ausnahmen aufgrund der besonderen Situation der Einheiten, die ihre Sites nicht mit dem Content Management des Staates (CMS) verwalten müssen (Art. 35 Abs. 2 InfoV) und die nicht die Anforderungen des Corporate Design erfüllen müssen (Art. 3 Abs. 1 CDV).
 
 ###### Art. 3 Geltungsbereich – Ausserordentliche Situationen
@@ -378,12 +378,14 @@ Diese Richtlinie ist am 28.4.2015 vom Staatsrat genehmigt worden.
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 30.03.2015 | Erlass | Grunderlass | 28.04.2015 | 2015_041 |
+| 31.01.2022 | Art. 2 Abs. 2, a) | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 30.03.2015 | 28.04.2015 | 2015_041 |
+| Art. 2 Abs. 2, a) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 
 [^1]: Dieser Anhang kann gemäss Artikel 39 Abs. 3 InfoRL auf der Website der Staatskanzlei (www.fr.ch/sk) oder beim Büro für Information eingesehen werden.
 [^2]: Dieser Anhang kann gemäss Artikel 39 Abs. 3 InfoRL auf der Website der Staatskanzlei (www.fr.ch/sk) oder beim Büro für Information eingesehen werden.
