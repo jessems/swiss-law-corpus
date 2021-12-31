@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Ordinanza del 25 settembre 2020 concernente il sistema d'informazione Plato (Ordinanza Plato)"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2020-747-20201101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-747-20220101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>concernente il sistema d’informazione Plato
 
 (Ordinanza Plato)
 
-del 25 settembre 2020 (Stato 1° novembre 2020)
+del 25 settembre 2020 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 6 della legge federale del 24 marzo 2000[^1] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri;<br>visto l’articolo 57*h* capoverso 3 della legge federale del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,
+visto l’articolo 29 della legge federale del 18 dicembre 2020[^1] sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri,[^2] <br>visto l’articolo 57*h* capoverso 3 della legge federale del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione,
 
 ordina:
 
@@ -31,7 +31,7 @@ La presente ordinanza disciplina la gestione e l’utilizzo del sistema d’info
 
 ###### Art. 2 Scopo del sistema d’informazione
 
-Plato serve al DFAE per adempiere i compiti che gli competono e che sono delegati alla Divisione Sicurezza umana (DSU) presso la Direzione politica e al Settore Aiuto umanitario e Corpo svizzero di aiuto umanitario (Settore AU/CSA) presso la Direzione dello sviluppo e della cooperazione (DSC) in applicazione della legge federale del 19 dicembre 2003[^3] su misure di promozione civile della pace e di rafforzamento dei diritti dell’uomo e dell’ordinanza dell’11 maggio 1988[^4] concernente il Corpo svizzero di aiuto umanitario. In particolare serve per:
+Plato serve al DFAE per adempiere i compiti che gli competono e che sono delegati alla Divisione Sicurezza umana (DSU) presso la Direzione politica e al Settore Aiuto umanitario e Corpo svizzero di aiuto umanitario (Settore AU/CSA) presso la Direzione dello sviluppo e della cooperazione (DSC) in applicazione della legge federale del 19 dicembre 2003[^4] su misure di promozione civile della pace e di rafforzamento dei diritti dell’uomo e dell’ordinanza dell’11 maggio 1988[^5] concernente il Corpo svizzero di aiuto umanitario. In particolare serve per:
 
 - a. gestire e amministrare i membri del Pool di esperti per la promozione civile della pace presso la DSU e il CSA;
 - b. reclutare esperti per il Pool di esperti;
@@ -154,7 +154,7 @@ Allegato
 - 18. Lingua di corrispondenza
 - 19. Conoscenze linguistiche
 - 20. Diplomi e certificati linguistici
-- 21. Numero d’assicurato ai sensi dell’articolo 50*c* della legge federale del 20 dicembre 1946[^5] su l’assicurazione per la vecchiaia e per i superstiti
+- 21. Numero AVS ai sensi dell’articolo 50*c* della legge federale del 20 dicembre 1946[^6] su l’assicurazione per la vecchiaia e per i superstiti
 - 22. Numero personale
 - 23. Indicazioni su documenti (data e luogo del deposito)
 - 24. Professione e formazione
@@ -261,7 +261,8 @@ Allegato
 - 28. Risarcimenti e indennità
 
 [^1]: RS 235.2
-[^2]: RS 172.010
-[^3]: RS 193.9
-[^4]: RS 172.211.31
-[^5]: RS 831.10
+[^2]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° dic. 2021.
+[^3]: RS 172.010
+[^4]: RS 193.9
+[^5]: RS 172.211.31
+[^6]: RS 831.10
