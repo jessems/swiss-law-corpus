@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "741.100"
-title: "Reglement betreffend die Strassensignalisation und -reklamen"
+title: "Reglement der Kantonalen Kommission für Strassensignalisation"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/97243/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/244258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19124"
 format: "pdf"
 ---
@@ -12,316 +12,449 @@ format: "pdf"
 741.100
 
 Reglement
-betreffend die Strassensignalisation und
--reklamen
-vom 08.11.1989 (Stand 01.01.2018)
+der Kantonalen Kommission für
+Strassensignalisation
+vom 16.02.2022 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 3 Absatz 2 des Ausführungsgesetzes über die Bundesgesetzgebung betreffend den Strassenverkehr vom 30. September 1987
-(AGSVG);
-auf Vorschlag des Justiz-, Polizei- und Militärdepartementes,
-beschliesst:
+eingesehen die Artikel 1 Absatz 1 Buchstabe g, Artikel 3 Absatz 2 und Artikel 30 des Ausführungsgesetzes über die Bundesgesetzgebung betreffend
+den Strassenverkehr vom 30. September 1987 (AGSVG);
+auf Antrag des für die Mobilität zuständigen Departements,
+verordnet: 1)
 
-1 Strassensignalisation
+1 Allgemeine Bestimmungen
 Art. 1
 
-Zuständige Behörden
+Gegenstand
 
-Auf öffentlichen Strassen und in der Nähe derselben können Verkehrsignale nur mit Bewilligung der zuständigen kantonalen Behörden aufgestellt
-werden, welche sind:
+Dieses Reglement regelt die Organisation der Kantonalen Kommission für
+Strassensignalisation (nachstehend: die Kommission) und das Genehmigungsverfahren für Strassensignalisationen- und Reklamen im Bereich öffentlicher Strassen in Übereinstimmung mit der Signalisationsverordnung
+des Bundes (SSV).
 1
 
-a)
-b)
-c)
-d)
+2 Kantonale Kommission für Stassensignalisation
+Art. 2
+1
 
-der Staatsrat (Art. 1 und 2 AGSVG);
-die kantonale Kommission für Strassensignalisation (Art. 3 AGSVG);
-die Urversammlung, unter Vorbehalt der Genehmigung durch den
-Staatsrat (Art. 8 AGSVG);
-der Gemeinderat, unter Vorbehalt der Genehmigung durch die kantonale Kommission für die Strassensignalisation (Art. 9 AGSVG).
+Ernennung, Zusammensetzung und Entschädigung
 
+Die Kommission wird vom Staatsrat ernannt.
+
+Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts, oder der
+Funktion in gleicher Weise für Frau und Mann.
 * Änderungstabellen am Schluss des Erlasses
+1)
 
 1
 
 741.100
-Art. 2
-
-Verkehrspolizei
-
-Die Agenten der Kantons- oder Gemeindepolizei sind in Ausnahmefällen
-für die notwendigen Massnahmen zuständig, insbesondere zur Verkehrsverminderung oder zur zeitlich begrenzten Verkehrsumleitung, dies entsprechend den Artikeln 3 Absatz 6, des Bundesgesetzes über den
-Strassenverkehr (SVG) und 107 Absatz 4 der Verordnung über die
-Strassensignalisation (SSV).
-1
-
-Die Agenten der Kantonspolizei sind beauftragt, ausserordentliche Bewilligungen zu erteilen (Art. 17 Abs. 1 SSV), unter Vorbehalt von Artikel 6
-AGSVG in Bezug auf die Nationalstrassen und die Kantonsstrassen und
--wege.
 2
+
+Sie setzt sich aus 5 Mitgliedern zusammen:
+
+a)
+
+b)
+
+einem Präsidenten und einem Vizepräsidenten, die nicht der Kantonsverwaltung angehören und aus den beiden Sprachregionen des
+Kantons stammen;
+3 verwaltungsinternen Mitgliedern, von denen je eines der Kantonspolizei, der Dienststelle für Mobilität sowie dem Verwaltungs- und
+Rechtsdienst des für die Mobilität zuständigen Departements, angehört.
+
+Für jedes verwaltungsinterne Mitglied gibt es eine Ersatzperson als Vertretung bei Abwesenheit.
+3
+
+Die Mitglieder der Kommission werden vom Staatsrat für die Dauer einer
+Verwaltungsperiode von 4 Jahren ernannt, und ihr Mandat kann erneuert
+werden.
+4
+
+Die vom Staatsrat ernannten staatlichen Vertreter beziehen keine Sitzungsgelder.
+5
+
+Die Entschädigungen der verwaltungsexternen Kommissionsmitglieder für
+Sitzungen und die dafür aufgewendete Zeit (Dossierstudium, Vorbereitungsarbeiten usw.) werden folgendermassen festgesetzt:
+6
+
+a)
+b)
+c)
+
+pro Tag
+pro Halbtag
+pro Einzelstunde
+
+Fr. 600.Fr. 300.Fr. 70.-
+
+Über die oben aufgeführten Entschädigungen hinaus beziehen der Präsident und der Vizepräsident der Kommission eine Jahrespauschale von 4000
+bzw. 2000 Franken.
+7
 
 Art. 3
 
-Kommission für Strassensignalisation
-a) Zusammensetzung
+Status
 
-Die Kommission für Strassensignalisation setzt sich zusammen aus einem
-Präsidenten, einem Vizepräsidenten, einem Sekretär und acht Mitgliedern.
+Die Kommission ist ein unabhängiges Entscheindungsorgan und
+administrativ dem Verwaltungs- und Rechtsdienst des für die Mobilität zuständigen Departements angegliedert.
 1
-
-Sie kann eine Unterkommission bestimmen, die sich zusammensetzt aus
-dem Präsidenten oder dem Vizepräsidenten, dem Sekretär und zwei technischen Inspektoren, die mit der Annahme der verschiedenen Baustellensignalisationen beauftragt sind und die der für das Bauwesen zuständigen
-Behörde eine Vormeinung abzugeben haben, wenn es sich um Werbebauten auf der Strasse handelt.
-2
 
 Art. 4
-
-b) Zuständigkeiten
-
-Zusätzlich zu den in Artikel 3 AGSVG umschriebenen Aufgaben, ist die
-Kommission für Strassensignalisation beauftragt:
 1
+
+Die Kommission handelt nach den folgenden Grundsätzen:
+
+a)
+
+2
+
+Grundsätze
+
+zur Anbringung einer ortsgerechten und klaren Strassensignalisation
+beizutragen, die gesetzeskonform ist und den technischen Normen
+entspricht;
+
+741.100
+b)
+
+c)
+d)
+e)
+
+sicherzustellen, dass Begleitmassnahmen für die Vorbereitung von
+Dossiers, den technischen Standards und gesetzlichen Anforderungen
+entsprechen;
+die Kommunikation mit den kantonalen Stellen und den Gemeinden
+aktiv zu pflegen und zu fördern;
+die Sicherheit auf den öffentlichen Strassen durch die vertikale und horizontale Signalisation zu gewährleisten;
+eine kohärente kantonale Vision der Strassensignalisation als Element
+zur Verbesserung des öffentlichen Raums zu pflegen.
+
+Art. 5
+1
+
+Die Kommission ist befugt:
 
 a)
 b)
 c)
 d)
-
+e)
+f)
+g)
+h)
+i)
 2
 
-den Bauunternehmern Weisungen für die Signalisation der Baustellen
-zu erteilen (Art. 81 SSV);
-die Aufsicht über die Strassensignalisation zu führen (Art. 105 SSV);
-periodische Besichtigungen der Signalisation auf den Durchgangsstrassen vorzunehmen (Art. 105 Abs. 3 SSV);
-das Verfahren zur Anbringung der Signalisation auf Kantonsstrassen
-und -wegen durchzuführen (Art. 107 SSV).
+Befugnisse
 
-741.100
-Art. 5
+bei Anhörungen zu Ausführungsprojekten im Strassenbau Antworten
+abzugeben;
+das Verfahren zur Genehmigung einer Strassensignalisation auf öffentlichen Strassen durchzuführen (Art. 3 und 4 SVG; Art. 107 SSV);
+Signale und Markierungen auf öffentlichen Strassen zu genehmigen
+(Art. 3 und 4 SVG; Art. 107 SSV);
+das Entfernen bewilligter Signale oder Markierungen zu genehmigen;
+die genehmigte Strassensignalisation zu beaufsichtigen und bei sich
+ändernder Sachlage deren Anpassung zu verlangen (Art. 105 SSV);
+den Unternehmungen Anweisungen für die Baustellensignalisation zu
+erteilen (Art. 81 SSV);
+die Baustellensignalisation zu genehmigen und zu kontrollieren (Art.
+81 SSV);
+Spezialbewilligungen für Strassenreklamen im Bereich öffentlicher
+Strassen zu erteilen;
+interne Arbeitshilfen, Richtlinien und Weisungen zur Festlegung des
+Ablaufs von Verfahren in ihrer Zuständigkeit zu erlassen.
 
-Baudepartement
-
-Ausser der Obliegenheiten gemäss den Artikeln 6 und 21 AGSVG, ist das
-Baudepartement beauftragt:
-1
+Die Kommission kann ausserdem:
 
 a)
-
 b)
+
+unter Vorgabe eines gewünschten Ausführungsrahmens einzelne ihrer
+Befugnisse delegieren;
+eine Unterkommission ernennen, die sich aus dem Präsidenten oder
+dem Vizepräsidenten, dem Sekretär und 2 technischen Inspektoren
+zusammensetzt und für die Genehmigung zuständig ist;
+
+3
+
+741.100
 c)
 
-das zulässige Gewicht und die zulässigen Masse für Ausnahmefahrzeuge und Ausnahmetransporte auf Durchgangsstrassen zu bestimmen (Art. 110 Abs. 4 SSV);
-den Informationsmedien Auskünfte über die Verkehrsbedingungen zu
-erteilen (Art. 110 Abs. 5 SSV);
-die Lieferung, das Anbringen und den Unterhalt der Signale, Markierungen und Abschrankungen auf den Nationalstrassen, auf den
-Kantons-strassen und -wegen sowie auf Kreuzungen zwischen
-Gemeindestrassen und -wegen mit Nationalstrassen und Kantonsstrassen und -wegen zu gewährleisten.
+im Rahmen einer erweiterten Kommission die Fachkompetenzen der
+im Bereich der Strassensignalisation tätigen Partner in Anspruch nehmen.
 
 Art. 6
 
-Gemeinderat
+Sitzungen und Abstimmungen
 
-Unter Vorbehalt der Genehmigung der Kommission für Strassensignalisation ist der Gemeinderat ermächtigt, Privaten das Anbringen von zweckmässigen Signalisationen auf ihren Privatgrundstücken zu bewilligen (Art.
-104 Abs. 5 SSV).
+Die Kommission hält ihre ordentlichen Sitzungen zweimal monatlich ab.
+Wenn die Tragweite oder die Zahl der Dossiers dies erfordert, können die
+Sitzungen auch häufiger abgehalten werden.
 1
 
-Unter Vorbehalt von Artikel 6 AGSVG, kann er Ausnahmebewilligungen
-auf Gemeindestrassen und -wegen (Art. 17 Abs. 1 SSV) gewähren. Er kann
-diese Befugnis an die Gemeindepolizei übertragen.
+Die Kommission ist beschlussfähig, wenn ein Mitglied des Präsidiums und
+mindestens 2 Mitglieder der Kantonsverwaltung anwesend sind.
 2
 
-Auf diesen Strassen und Wegen besorgt er die Lieferung, das Anbringen
-und den Unterhalt der Signale, Markierungen und Abschrankungsvorrichtungen.
+Die Sitzungen in erweiterter Zusammensetzung mit ihren offiziellen Partnern werden zweimal jährlich abgehalten.
 3
 
-Er leitet das Anbringen der Signalisation auf den Gemeindestrassen und
--wegen (Art. 107 SSV) und auf den Privatgrundstücken.
 4
+
+Jedes Mitglied der Kommission hat eine Stimme.
+
+5
+
+Die Kommission kann ihre Entscheide auf dem Zirkulationsweg erlassen.
+
+Bei Stimmengleichheit fällt der Präsident, und in dessen Abwesenheit der
+Vizepräsident, mit seiner Stimme den Stichentscheid.
+6
 
 Art. 7
 
-Kostenbelastung
+Verpflichtungsform
 
-Die Signalisationskosten, die während des Baues oder der Korrektion von
-öffentlichen kantonalen Verkehrsadern entstehen, sind in denen des Werkes einzubeziehen und auf gleiche Weise zu verteilen.
+Die Kommission verpflichtet sich rechtsgültig durch die Kollektivunterschrift
+des Präsidenten, bzw. in dessen Abwesenheit des Vizepräsidenten, und des
+Sekretärs.
 1
 
-3
-
-741.100
-Ausser diesen Fällen, sind die Kosten für Lieferung, Aufstellen und Unter halt der Verkehrssignale, Markierungen und Abschrankungen zu übernehmen:
-2
-
-a)
-
-b)
-c)
-
-vom Staat und von den Gemeinden, für Nationalstrassen und kantonale Verkehrsadern im gleichen Verhältnis wie die Kosten für den Unterhalt der Strassen;
-durch die Gemeinden, für Gemeindestrassen und -wege;
-durch die Eigentümer für Privatstrassen und -plätze.
-
-2 Strassenreklamen
 Art. 8
 
-Zuständige Behörden
+Sekretariat
 
-Das Aufstellen oder das Ändern von Strassenreklamen auf öffentlichen
-Verkehrsadern und innerhalb 30 Metern von deren Rand unterliegt der
-Baubewilligungspflicht. Die Baubewilligung wird vom Gemeinderat erteilt,
-die auch als Bewilligung gemäss der eidgenössischen Signalisationsverordnung gilt. *
+Das Sekretariat der Kommission ist an den Verwaltungs- und Rechtsdienst
+des für die Mobilität zuständigen Departements angegliedert.
 1
 
-Die Kantonale Kommission für Strassensignalisation erteilt eine Spezialbewilligung aus Sicht der Strassensicherheit. Zusätzlich erteilt die Kantonale Baukommission eine Spezialbewilligung für Strassenreklamen ausserhalb der Bauzone. Diese Spezialbewilligungen, die für den Gemeinderat
-verbindlich sind, werden in die Bewilligung integriert. *
+Es setzt sich aus dem Sekretär, administrativen Mitarbeitern und Inspektoren zusammen. Es nimmt alle Gesuche entgegen, die der Kommission zu
+unterbreiten sind.
 2
 
-Der Staatsrat übt die Oberaufsicht über die Strassenreklamen durch das
-zuständige Departement aus, das Massnahmen zur Beseitigung der Gefährdung anordnen und bei Bedarf selber ergreifen kann, wenn die säumige
-Behörde trotz angemessener Frist ihrer Pflicht nicht nachkommt. *
+Als Sekretär ernennt der Staatsrat den Sektionchef. Er sorgt für die Führung des Sekretariats, unterstützt das Präsidium und nimmt ohne Stimmrecht an den Sitzungen teil. Bei Abwesenheit wird er mit der Einwilligung der
+Kommission für den betreffenden Zeitraum ersetzt.
 3
 
-Ausserhalb der Zone von 30 Metern sind die Bestimmungen des Raumplanungsrechts und der Baugesetzgebung anwendbar. *
 4
 
-Die Kantonspolizei ist für die Erteilung von zeitlich begrenzten Bewilligungen von maximal 60 Tagen zuständig (Plakate, Spruchbänder usw.). *
-5
-
-4
-
-741.100
-3 Allgemeine Bestimmungen
-Art. 9
-
-Rechtsmittel
-
-Gegen die Entscheide der kantonalen Kommission für Strassensignalisation kann innert 30 Tagen nach Zustellung an den Staatsrat Rekurs eingereicht werden.
-1
-
-Im übrigen sind die Rechtsmittel gegen Entscheide aufgrund des vorliegenden Reglementes durch das Gesetz über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege, das Gesetz über die Gemeindeordnung
-und die Baugesetzgebung geregelt.
-2
-
-Art. 10 *
-
-Kosten
-
-Die kantonale Strassensignalisationskommission (KSSK) erhebt bei der
-Eröffnung einer Signalisationsbewilligung oder eines Entscheides Kosten
-und Gebühren, die gemäss nachstehendem Ansatz festgesetzt werden:
-1
+Das Sekretariat hat insbesondere die folgenden Aufgaben:
 
 a)
 
-Baustellen:
-1.
-Autobahn
-2.
-Kantonsstrasse I
-3.
-Kantonsstrasse II (mit geringem Verkehr)
-4.
-5.
-6.
-7.
-8.
+4
 
-Gemeindestrassen
-Dauer der Baustelle bis zu 7 Tagen
-Dauer der Baustelle bis zu 1 Monat
-Dauer der Baustelle bis zu 6 Monate
-Dauer der Baustelle mehr als 6 Monate
+Erledigung der operativen Angelegenheiten der Kommission;
 
-9.
+741.100
+b)
+c)
+d)
 
-Dauer der Baustelle mehr als ein Jahr
+Zusammentragung der Stellungnahmen der kantonalen Fachstellen zu
+den von der Kommission zu treffenden Entscheide;
+Bereitstellung der Dossiers, die eine Genehmigung der Kommission
+benötigen;
+Beratung, Hilfestellung und Auskunftserteilung für Gesuchsteller
+betreffend die Verfahrensabwicklung.
 
-Fr. 200
-Fr. 80
-Fr. 50
-Fr. 40
-Fr. 30
-Fr. 50
-Fr. 80
-Fr. 100
-Fr. 200
+3 Genehmigungsverfahren für Strassensignalisationen und
+Markierungen
+Art. 9
 
-10.
-11.
-12.
+Verfahren
 
-Signalisationsart: Autobahn: Pannenstreifen
-Signalisationsart: Autobahn: einspuriger
-Verkehr
-Signalisationsart: Autobahn: Gegenverkehr
+Das Anbringen oder Entfernen von Strassensignalisationen und Markierungen muss von der Kommission, auf Gesuch des Strasseneigentümers, genehmigt werden
+1
 
-Fr. 30
-Fr. 100
-Fr. 200
+Wenn die Strassensignalisation privaten Interessen dient, namentlich Sicherheitsinteressen, wie das Anbringen eines Verkehrsspiegels, einer Markierung oder einer Vorschriftstafel, muss das Gesuch beim Gemeinderat eingereicht werden, welcher dann eine Vormeinung dazu abgibt und das Dossier für den Entscheid an die Kommission weiterleitet.
+2
 
+Das Dossier hat je nach dem betreffenden Projekt die folgenden Unterlagen und Angaben zu enthalten:
+3
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+i)
+j)
+
+das Gesuch des Antragstellers;
+das Begründungsschreiben;
+einen Situationsplan im Massstab 1:25’000;
+einen Detailplan im Massstab 1:500;
+einen Detailplan im Massstab 1:200 im Falle einer besonderen Verzweigung;
+den Katasterplan im Massstab 1:1000 im Falle eines grosse Projektperimeters;
+den Bauplan und allenfalls, sofern dem besseren Projektverständnis
+dienlich, eine Fotosimulation;
+bei Vorhaben für ein Abweichen von den allgemeinen Höchstgeschwindigkeiten das Gutachten eines im Bereich Verkehrsplanung
+kompetenten Fachbüros;
+Fotodossier;
+Einwilligung der Grundeigentümer.
 5
 
 741.100
-13.
+Das eingereichte Projekt muss dem Katalog der einschlägigen Gesetze,
+den geltenden technischen Normen und den Regeln der Kunst entsprechen.
+4
 
-b)
+Die Gemeinde kann die Bevölkerung über ihre Projekte und über Projekte
+des Kantons durch eine Publikation im Amtsblatt informieren. Eine solche
+Publikation begründet jedoch kein Einspracherecht.
+5
 
-Signalisationsart: Kantonsstrasse: ohne
-Eingriff auf die Fahrbahn (Gehsteige Fahrbahnrand)
-14. Signalisationsart: Kantonsstrasse: Baustellen ohne Leuchten oder Drehkellen
-15. Signalisationsart: Kantonsstrasse: Baustellen mit Leuchten oder Drehkellen
-16. Vorgesehener Eingriff der KSSK oder der
-Polizei, pro Intervention
-private Signalisation:
-1.
-pro Signal oder Wegweiser
-2.
-für Hotelsignalisation: pro Pfosten
+4 Verfahren für Strassenreklamen (Art. 95 SSV)
+Art. 10
 
-Fr. 20
-Fr. 40
-Fr. 90
-Fr. 100
-Fr. 40
-Fr. 40
+Spezialbewilligungspflicht
 
-Die Baustellen dürfen erst beginnen, nachdem die Bewilligung zur Aufstellung der Baustellensignalisation erteilt worden ist.
+Das Anbringen, Abändern oder Entfernen von Strassenreklamen im Bereich von Strassen bis zu einem Abstand von 30 Meter zur Fahrbahn unterliegt einer Spezialbewilligung nach dem vorliegenden Reglement.
+1
+
+Ausserhalb dieses Bereichs gelten die Bestimmungen des Raumplanungsund des Baurechts.
 2
-
-3
-
-Die Gemeinden sind von den Gebühren befreit.
 
 Art. 11
 
-Aufhebung der bisherigen Bestimmungen und Inkrafttreten
+Verfahren
 
-Das vorliegende Reglement hebt alle gegenteiligen Bestimmungen auf,
-insbesondere den Beschluss vom 31. Mai 1966 betreffend die Strassensignalisation und -reklamen und den Beschluss betreffend die Entscheidsgebühren der kantonalen Kommission für Strassensignalisation vom 25. Mai
-1983.
+Der Gesuchsteller leitet das Verfahren durch die Einreichung eines Baugesuchs bei der zuständigen Behörde ein.
+1
+
+Der Gemeinderat ist die zuständige Behörde für die Bewilligung von
+Strassenreklameprojekten, die von Privatpersonen ausgehen.
+2
+
+Die kantonale Baukommission (nachstehend: KBK) ist die zuständige Behörde für Strassenreklameprojekte, die von der Gemeinde ausgehen oder
+an denen diese beteiligt ist.
+3
+
+Die zuständige Behörde holt bei der Kommission eine Spezialbewilligung
+bezüglich der Verkehrssicherheit ein, und auch eine Bewilligung der KBK,
+wenn das Projekt von einer Privatperson ausgeht und ausserhalb der Bauzone liegt. Diese Entscheide sind für die zuständige Behörde bindend und
+integraler Bestandteil der Baubewilligung.
+4
+
+6
+
+741.100
+5 Entscheid der Kommission
+Art. 12
+
+Entscheid
+
+Gemäss Artikel 107 SSV veröffentlicht die Kommission ihre Entscheide
+über örtliche Verkehrsanordnungen, die durch Vorschrifts- oder Vortrittssignale oder durch andere Signale mit Vorschriftscharakter angezeigt werden,
+im Amtsblatt.
 1
 
 2
 
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht.
+Der Entscheid enthält die folgenden Angaben:
 
+a)
+b)
+c)
 3
 
-Es tritt gleichzeitig mit dem AGSVG in Kraft.
+den Namen des Antragstellers;
+den Ort und die Lage der Verkehrsanordnung;
+eine Beschreibung der Verkehrsanordnung.
 
-6
+Der Entscheid kann an Auflagen und Bedingungen geknüpft werden.
+
+Art. 13
+
+Kosten – Kantonale Kommission für Strassensignalisation
+
+Die Kosten setzen sich aus Gebühren und Auslagen der Behörde zusammen.
+1
+
+Als Auslagen verrechnet die Behörde die Kosten, die ihr aus Leistungen
+Dritter entstehen, so etwa Honorare für Experten, Dolmetscher und übersetzer sowie weitere notwendige Ausgaben.
+2
+
+Als Gebühr verrechnet die Behörde den Aufwand an Personal, Gerätschaften, Laboranalysen, Sekretariatsarbeiten und ähnlichem, der ihr bei Erbringung einer behördlichen Leistung entsteht.
+3
+
+Die Kommission erhebt die Gebühren, die ihr im Rahmen der Verfahren in
+ihrer Zuständigkeit entstehen, gemäss dem folgenden Tarif:
+4
+
+a)
+1.
+2.
+3.
+4.
+5.
+6.
+
+Baustellensignalisation:
+Allgemeine Verwaltungskosten für das Gesuch
+Verwaltungskosten für die Veröffentlichung im
+Amtsblatt
+Anfordern von zur Gesuchsbehandlung erforderlichen Unterlagen
+Anpassungsmassnahmen für Fussgänger und
+zur Einhaltung des BehiG
+Verkehrsumleitung
+Verlängerung oder Aufschub der Signalisationsbewilligung
+
+Fr.100.Fr. 80.Fr. 100.Fr. 80.Fr. 100.Fr. 50.7
+
+741.100
+7.
+b)
+8.
+9.
+10.
+c)
+11.
+
+Kontrolle der Signalisation auf Verlangen der Behörde
+Fr. 100.-/St
+Genehmigung für Signale und Markierungen gemäss der SSV:
+Allgemeine Verwaltungskosten für das Gesuch
+Fr. 100.Verwaltungskosten für die Veröffentlichung im
+Amtsblatt
+Fr. 80.Bearbeitungskosten bei aufwändigen Dossiers
+Fr. 100.- à Fr. 600.Spezialbewilligung für Strassenreklamen:
+Allgemeine Verwaltungskosten für das Gesuch
+Fr. 100.-
+
+6 Rechtsmittel
+Art. 14
+
+Beschwerde
+
+Entscheide der Kommission können innert 30 Tagen nach ihrer Publikation
+mit schriftlicher und begründeter Beschwerde beim Staatsrat angefochten
+werden.
+1
+
+Während der Beschwerdefrist kann bei der Kommission und auf dem
+Gemeindebüro der Standortgemeinde Einsicht in das Dossier genommen
+werden.
+2
+
+Ausserdem sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) anwendbar.
+3
+
+8
 
 741.100
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-08.11.1989
+16.02.2022
 
 Inkrafttreten
-01.01.1990
+01.01.2022
 
 Element
 Erlass
@@ -329,66 +462,10 @@ Erlass
 Änderung
 Erstfassung
 
-20.01.1999
-15.12.2016
-
-08.02.1999
-01.01.2018
-
-Art. 10
-Art. 8 Abs. 1
-
-totalrevidiert
-geändert
-
-15.12.2016
-
-01.01.2018
-
-Art. 8 Abs. 2
-
-geändert
-
-15.12.2016
-
-01.01.2018
-
-Art. 8 Abs. 3
-
-geändert
-
-15.12.2016
-
-01.01.2018
-
-Art. 8 Abs. 4
-
-geändert
-
-15.12.2016
-
-01.01.2018
-
-Art. 8 Abs. 5
-
-eingefügt
-
 Quelle Publikation
-RO/AGS 1989 f 285,
-175 | d 289, 178
-BO/Abl. 6/1999
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
+RO/AGS 2022-001
 
-7
+9
 
 741.100
 
@@ -396,76 +473,16 @@ BO/Abl. 1/2017,
 Element
 Erlass
 
+10
+
 Beschluss
-08.11.1989
+16.02.2022
 
 Inkrafttreten
-01.01.1990
+01.01.2022
 
 Änderung
 Erstfassung
 
-Art. 8 Abs. 1
-
-15.12.2016
-
-01.01.2018
-
-geändert
-
-Art. 8 Abs. 2
-
-15.12.2016
-
-01.01.2018
-
-geändert
-
-Art. 8 Abs. 3
-
-15.12.2016
-
-01.01.2018
-
-geändert
-
-Art. 8 Abs. 4
-
-15.12.2016
-
-01.01.2018
-
-geändert
-
-Art. 8 Abs. 5
-
-15.12.2016
-
-01.01.2018
-
-eingefügt
-
-Art. 10
-
-20.01.1999
-
-08.02.1999
-
-totalrevidiert
-
-8
-
 Quelle Publikation
-RO/AGS 1989 f 285,
-175 | d 289, 178
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 6/1999
+RO/AGS 2022-001
