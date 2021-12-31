@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.100"
 title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/43924/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/245023/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge d'applicazione della legislazione federale sugli
 stranieri e sull'asilo (LAdLSA)
-del 10 dicembre 2008 (stato 1 gennaio 2020)
+del 10 dicembre 2008 (stato 1 gennaio 2022)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 31 della Costituzione cantonale1) e l'art. 124 cpv. 2 della legge federale sugli stranieri2), visto il messaggio del Governo del 26 agosto 20083),
@@ -66,7 +66,7 @@ Il Governo può obbligare i comuni ad accogliere richiedenti l'asilo, stranieri 
 Il Cantone può gestire propri centri di accoglienza e strutture per fornire l'aiuto
 d'urgenza.
 3
-In caso di oneri finanziari eccessivi di singoli comuni dovuti alla scelta del colloca mento, il Governo concede una compensazione finanziaria.
+In caso di oneri finanziari eccessivi di singoli comuni dovuti alla scelta del collocamento, il Governo concede una compensazione finanziaria.
 Art. 5
 2. Controllo degli stranieri
 1
@@ -74,11 +74,11 @@ I comuni esercitano un controllo sugli stranieri. Essi designano l'autorità com
 Art. 5a *
 Procedura di multa disciplinare secondo il diritto federale
 1
-I comuni riscuotono multe disciplinari in caso di violazione dell'obbligo di notificare l'arrivo o la partenza (art. 120 cpv. 1 lett. a LStr1)).
+I comuni riscuotono multe disciplinari in caso di violazione dell'obbligo di notificare l'arrivo o la partenza (art. 120 cpv. 1 lett. a LStr4)).
 2
 La Polizia cantonale riscuote multe disciplinari in caso di infrazioni all'articolo 120 capoverso 1 lettere a-e LStr.
 3
-La procedura si conforma alla legge federale sulle multe disciplinari 2).
+La procedura si conforma alla legge federale sulle multe disciplinari5).
 
 2. Obblighi e procedure
 Art. 6
@@ -95,8 +95,8 @@ Il servizio competente decide il rimborso delle spese risultate all'ente pubblic
 caso di persone che hanno rilasciato una dichiarazione di garanzia nell'ambito di una
 procedura d'entrata di una terza persona.
 
-1)
-2)
+4)
+5)
 
 2
 
@@ -128,8 +128,7 @@ Promozione
 Il Cantone e i comuni promuovono l'integrazione degli stranieri nel quadro delle
 disposizioni della legislazione sugli stranieri e sull'asilo.
 2
-Nei limiti delle loro possibilità, i datori di lavoro promuovono l'integrazione dei
-loro dipendenti stranieri.
+Nei limiti delle loro possibilità, i datori di lavoro promuovono l'integrazione dei loro dipendenti stranieri.
 3
 Si tiene particolarmente conto delle necessità d'integrazione di donne, bambini e
 giovani.
@@ -137,8 +136,7 @@ Art. 11
 Doveri
 1
 Gli stranieri sono tenuti a familiarizzarsi con le condizioni di vita e sociali locali, a
-rispettare i principi dello stato di diritto e i principi democratici, a osservare l'ordinamento giuridico svizzero, ad apprendere una lingua cantonale e a partecipare alla
-vita economica nei limiti delle loro capacità.
+rispettare i principi dello stato di diritto e i principi democratici, a osservare l'ordinamento giuridico svizzero, ad apprendere una lingua cantonale e a partecipare alla vita economica nei limiti delle loro capacità.
 2
 Essi devono provvedere affinché i loro coniugi, i loro partner registrati e i loro figli
 ricevano la formazione necessaria per l'integrazione e le pari opportunità. Devono
@@ -221,7 +219,7 @@ Art. 19
 1
 Lo straniero incarcerato ha diritto di ricorrere a un patrocinatore legale privato.
 2
-L'autorità giudiziaria mette a disposizione dello straniero incarcerato un patrocinatore d'ufficio, se lo straniero è privo di mezzi, se esistono difficoltà giuridiche o con crete, se la durata effettiva o richiesta dell'incarcerazione supera i tre mesi e se è formulata la richiesta di avere un patrocinatore legale.
+L'autorità giudiziaria mette a disposizione dello straniero incarcerato un patrocinatore d'ufficio, se lo straniero è privo di mezzi, se esistono difficoltà giuridiche o concrete, se la durata effettiva o richiesta dell'incarcerazione supera i tre mesi e se è formulata la richiesta di avere un patrocinatore legale.
 3
 Prima dell'udienza, il servizio competente informa lo straniero incarcerato sulla
 possibilità di ricorrere a un patrocinatore legale.
@@ -291,8 +289,7 @@ consumo di radio e TV;
 limitazione o revoca del diritto di visita e delle telefonate;
 6.
 isolamento in cella fino a un massimo di dieci giorni;
-7.
-arresto fino a 20 giorni.
+7. * arresto fino a 14 giorni.
 3
 È lecito disporre contemporaneamente diverse misure disciplinari. Isolamento in
 cella e arresto non possono essere ordinati contemporaneamente.
@@ -304,8 +301,8 @@ Di norma lo straniero deve assumersi tutte le spese della partenza e dell'esecuz
 Per incentivare il ritorno di uno straniero tenuto a lasciare la Svizzera, il servizio
 competente può versare un aiuto al ritorno una tantum dell'ammontare di al massimo
 3000 franchi. Sono escluse dalla concessione di questo aiuto al ritorno le persone
-che ricevono prestazioni di aiuto al ritorno conformemente alla legge sull'asilo 1).
-1)
+che ricevono prestazioni di aiuto al ritorno conformemente alla legge sull'asilo6).
+6)
 
 6
 
@@ -322,7 +319,7 @@ Art. 27
 Procedura
 1
 Per quanto la presente legge non preveda prescrizioni particolari, si applicano per
-analogia le disposizioni della legge sulla giustizia amministrativa 1).
+analogia le disposizioni della legge sulla giustizia amministrativa7).
 Art. 28
 
 Rimedi giuridici, obbligo di notifica, divieto di abbandonare o di accedere a un dato territorio
@@ -342,16 +339,16 @@ penale, se nell'esecuzione della legislazione sugli stranieri e sull'asilo vengo
 Art. 30
 Disposizioni penali
 1
-Infrazioni contro la presente legge e le relative disposizioni esecutive 2) vengono punite con la multa fino a 2000 franchi.
+Infrazioni contro la presente legge e le relative disposizioni esecutive 8) vengono punite con la multa fino a 2000 franchi.
 
 6. Disposizioni finali
 Art. 31
 
-1)
-2)
-3)
+7)
+8)
+9)
 
-Modifica di atti normativi3)
+Modifica di atti normativi9)
 
 CSC 370.100
 CSC 618.120
@@ -370,12 +367,12 @@ entrata in vigore non è ancora scaduto il termine d'impugnazione.
 Art. 33
 Referendum, entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo10).
 2
-Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore11) della presente legge.
 
-1)
-2)
+10)
+11)
 
 8
 
@@ -393,6 +390,7 @@ Decisione
 16.06.2010
 16.06.2010
 31.08.2018
+27.08.2021
 
 Entrata in vigore
 01.08.2009
@@ -402,6 +400,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2020
+01.01.2022
 
 Elemento
 atto normativo
@@ -411,6 +410,7 @@ Art. 2 cpv. 2
 Art. 21a
 Art. 24 cpv. 2
 Art. 5a
+Art. 25 cpv. 2, 7.
 
 Cambiamento
 prima versione
@@ -420,9 +420,11 @@ abrogazione
 introduzione
 modifica
 introduzione
+modifica
 
 Rimando AGS
 2019-029
+2021-049
 
 9
 
@@ -437,6 +439,7 @@ Art. 5a
 Art. 6 cpv. 2
 Art. 21a
 Art. 24 cpv. 2
+Art. 25 cpv. 2, 7.
 
 10
 
@@ -448,6 +451,7 @@ Decisione
 15.06.2010
 16.06.2010
 16.06.2010
+27.08.2021
 
 Entrata in vigore
 01.08.2009
@@ -457,6 +461,7 @@ Entrata in vigore
 01.12.2010
 01.01.2011
 01.01.2011
+01.01.2022
 
 Cambiamento
 prima versione
@@ -466,7 +471,8 @@ introduzione
 modifica
 introduzione
 modifica
+modifica
 
 Rimando AGS
 2019-029
--
+2021-049
