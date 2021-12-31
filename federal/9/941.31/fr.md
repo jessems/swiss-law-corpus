@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Loi fédérale du 20 juin 1933 sur le contrôle du commerce des métaux précieux et des ouvrages en métaux précieux (Loi sur le contrôle des métaux précieux, LCMP)"
 short: "LCMP"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le contrôle du commerce des métaux précieux et des ouvr
 
 (Loi sur le contrôle des métaux précieux, LCMP)**[^1]**
 
-du 20 juin 1933 (Etat le 1<sup>er</sup> janvier 2020)
+du 20 juin 1933 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -619,9 +619,11 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1934[^79]
 
 Les ouvrages fabriqués avant l’entrée en vigueur de la modification du 17 juin 1994 et qui sont conformes aux anciennes prescriptions, mais non aux nouvelles, peuvent être mis professionnellement dans le commerce dans un délai d’une année au plus après l’entrée en vigueur de cette modification.
 
-# Disposition finale relative à la modification du 15 juin 2018[^81]
+# Dispositions finales de la modification du 15 juin 2018[^81]
 
-Les essayeurs du commerce qui ne sont pas soumis à l’obligation d’obtenir une autorisation en vertu de l’ancien droit mais sont tenus d’en obtenir une en vertu de la modification du 15 juin 2018 doivent s’annoncer à la FINMA dans les six mois qui suivent l’entrée en vigueur. Ils doivent satisfaire aux exigences de la présente loi et demander une autorisation dans les deux ans à compter de l’entrée en vigueur de cette modification. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur l’autorisation.
+<sup>1</sup> Les essayeurs du commerce et les sociétés de groupe qui, à l’entrée en vigueur de la modification du 15 juin 2018, disposent d’une autorisation de la FINMA en vertu de l’art. 14 LBA[^82] dans sa teneur du 1<sup>er</sup> janvier 2009[^83] doivent charger une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a* de la loi du 16 décembre 2005 sur la surveillance de la révision[^84] de procéder à un audit conformément à l’art. 24 LFINMA[^85].
+
+<sup>2</sup> Les essayeurs du commerce et les sociétés de groupe qui, à l’entrée en vigueur de la modification du 15 juin 2018, sont affiliés à un organisme d’autorégulation reconnu au sens de l’art. 24 LBA restent soumis à sa surveillance.
 
 Annexe 1
 
@@ -744,4 +746,8 @@ Annexe 2
 [^78]: [RO 9 222]
 [^79]: ACF du 8 mai 1934 (RO 50 357)
 [^80]: RO 1995 3102
-[^81]: RO 2018 5247, 2019 4631; FF 2015 8101
+[^81]: RO 2018 5247, 2019 4631; FF 2015 8101. Nouvelle teneur selon l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
+[^82]: RS 955.0
+[^83]: RO 2008 5207
+[^84]: RS 221.302
+[^85]: RS 956.1

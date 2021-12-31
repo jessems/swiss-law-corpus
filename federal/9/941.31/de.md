@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Bundesgesetz vom 20. Juni 1933 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollgesetz, EMKG)"
 short: "EMKG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20200101/de/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20220101/de/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Kontrolle des Verkehrs mit Edelmetallen <br>und Edelme
 
 (Edelmetallkontrollgesetz, EMKG)**[^1]**
 
-vom 20. Juni 1933 (Stand am 1. Januar 2020)
+vom 20. Juni 1933 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -617,7 +617,9 @@ Waren, die vor Inkrafttreten der Änderung vom 17. Juni 1994 hergestellt wurden 
 
 # Schlussbestimmung zur Änderung vom 15. Juni 2018[^87]
 
-Handelsprüfer, die nach bisherigem Recht keiner Bewilligungspflicht unterstehen, die aber bei Inkrafttreten der Änderung vom 15. Juni 2018 neu einer Bewilligungspflicht unterstehen, melden sich innert sechs Monaten ab Inkrafttreten der Änderung bei der FINMA. Sie müssen innert zweier Jahre ab Inkrafttreten dieser Änderung den Anforderungen dieses Gesetzes genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilligung können sie ihre Tätigkeit fortführen.
+<sup>1</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA nach Artikel 14 GwG[^88] in der Fassung vom 1. Januar 2009[^89] verfügen, müssen eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^90] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^91] beauftragen.
+
+<sup>2</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 einer anerkannten Selbstregulierungsorganisation gemäss Artikel 24 GwG angeschlossen sind, bleiben deren Aufsicht unterstellt.
 
 Anhang 1
 
@@ -692,7 +694,7 @@ Anhang 2
 [^28]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^29]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^30]: Fassung gemäss Anhang Ziff. 19 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^31]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
+[^31]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 Ziff. III; 1973 644; 1974 1857 Anhang Ziff. 7; 1980 1793 Ziff. I 1; 1992 1670 Ziff. III; 1994 1634 Ziff. I 3; 1995 1816; 1996 3371 Anhang 2 Ziff. 2; 1997 2465 Anhang Ziff. 13; 2000 1300 Art. 92, 1891 Ziff. VI 6; 2002 248 Ziff. I 1 Art. 41; 2004 4763 Anhang Ziff. II 1; 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
 [^32]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^33]: Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992, in Kraft seit 1. April 1993 (AS 1993 274; BBl 1991 I 1).
 [^34]: Fassung gemäss Anhang Ziff. 19 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
@@ -721,7 +723,7 @@ Anhang 2
 [^57]: SR 954.1
 [^58]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^59]: Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^60]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+[^60]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 [^61]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^62]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^63]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
@@ -736,7 +738,7 @@ Anhang 2
 [^72]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
 [^73]: SR 312.4
 [^74]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^75]: [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48. SR 3 203 Art. 398 Abs. 2 Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
+[^75]: [AS III 404; VI 312 Art. 5; 19 253; 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342 Abs. 2 Ziff. 3; 4 766 Art. 61; 7 754 Art. 69 Ziff. 4, 867 Art. 48. SR 3 203 Art. 398 Abs. 2 Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
 [^76]: Aufgehoben (Art. 342 Abs. 1 BStP – BS 3 303; BBl 1929 II 575). Siehe heute : die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
 [^77]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 32 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^78]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
@@ -748,4 +750,8 @@ Anhang 2
 [^84]: [AS 9 266]
 [^85]: BRB vom 8. Mai 1934 (AS 50 345)
 [^86]: AS 1995 3102
-[^87]: AS 2018 5247, 2019 4631; BBl 2015 8901
+[^87]: AS 2018 5247, 2019 4631; BBl 2015 8901. Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^88]: SR 955.0
+[^89]: AS 2008 5207
+[^90]: SR 221.302
+[^91]: SR 956.1
