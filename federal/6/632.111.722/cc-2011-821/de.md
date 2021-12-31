@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Verordnung vom 23. November 2011 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-821-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-821-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Industrieschutzelemente und <br>die beweglichen Teilbeträge bei der Einfuhr <br>von Erzeugnissen aus Landwirtschaftsprodukten
 
-vom 23. November 2011 (Stand am 1. Januar 2021)
+vom 23. November 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -62,11 +62,11 @@ Für andere als präferenzberechtigte Einfuhren aus EU-Mitgliedstaaten wird der 
 
 ###### Art. 6 Veröffentlichung
 
-Die Eidgenössische Zollverwaltung veröffentlicht die jeweiligen Quellen der repräsentativen Grundstoffpreise und die der Berechnung der beweglichen Teilbeträge zugrunde liegenden inländischen und ausländischen Grundstoffpreise.
+Das Bundesamt für Zoll und Grenzsicherheit[^6] veröffentlicht die jeweiligen Quellen der repräsentativen Grundstoffpreise und die der Berechnung der beweglichen Teilbeträge zugrunde liegenden inländischen und ausländischen Grundstoffpreise.
 
 ###### Art. 7 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Dezember 2004[^6] über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
+Die Verordnung vom 22. Dezember 2004[^7] über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
 
 ###### Art. 8 Inkrafttreten
 
@@ -81,8 +81,8 @@ Anhang
 | Nummer <br>des schweizerischen Zolltarifs | Industrieschutzelement | Weichweizen | Hartweizen | Roggen | Gerste | Mais | Weichweizenmehl | Vollmilchpulver | Magermilchpulver | Butter | Kristallzucker | Eier | Frischkartoffeln | Pflanzenfett |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Fr. je 100 kg brutto | Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0403.1010 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 20 |  |  |  |
-| 0403.1020 | 10.— |  |  |  |  |  |  | 10 | 8 |  | 15 |  |  |  |
+| 0403.2091 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 20 |  |  |  |
+| 0403.2099 | 10.— |  |  |  |  |  |  | 10 | 8 |  | 15 |  |  |  |
 | 0403.9031 | 10.— |  |  |  |  |  |  | 20 |  | 18 |  |  |  |  |
 | 0403.9041 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
 | 0403.9049 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
@@ -319,4 +319,5 @@ Anhang
 [^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^4]: SR 0.632.401.2
 [^5]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6431).
-[^6]: [AS 2005 523, 2006 2861, 2010 3543]
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst.
+[^7]: [AS 2005 523; 2006 2861; 2010 3543]

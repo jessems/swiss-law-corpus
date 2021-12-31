@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Ordinanza del 23 novembre 2011 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-821-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-821-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente gli elementi di protezione industriale<br>e gli elementi mobili applicabili all’importazione<br>di prodotti agricoli trasformati
 
-del 23 novembre 2011 (Stato 1° gennaio 2021)
+del 23 novembre 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -62,11 +62,11 @@ Fatti salvi gli obblighi internazionali contrari, per le importazioni in regime 
 
 ###### Art. 6 Pubblicazione
 
-L’Amministrazione federale delle dogane pubblica le fonti rispettive dei prezzi rappresentativi dei prodotti di base nonché i prezzi nazionali ed esteri dei prodotti di base su cui si fonda il calcolo degli elementi mobili.
+L’Ufficio federale della dogana e della sicurezza dei confini[^6] pubblica le fonti rispettive dei prezzi rappresentativi dei prodotti di base nonché i prezzi nazionali ed esteri dei prodotti di base su cui si fonda il calcolo degli elementi mobili.
 
 ###### Art. 7 Diritto previgente: abrogazione
 
-L’ordinanza del 22 dicembre 2004[^6] concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
+L’ordinanza del 22 dicembre 2004[^7] concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
 
 ###### Art. 8 Entrata in vigore
 
@@ -81,8 +81,8 @@ Allegato
 | Voce della tariffa doganale svizzera | Elemento di protezione industriale | Grano tenero | Grano duro | Segala | Orzo | Mais | Farina di grano tenero | Latte intero in polvere | Latte scremato in polvere | Burro | Zucchero cristallizzato | Uova | Patate fresche | Grasso vegetale |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | Fr. per 100 kg lordi | Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito |  |  |  |  |  |  |  |  |  |  |  |  |
-| 0403.1010 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 20 |  |  |  |
-| 0403.1020 | 10.— |  |  |  |  |  |  | 10 | 8 |  | 15 |  |  |  |
+| 0403.2091 | 10.— |  |  |  |  |  |  | 6 | 8 |  | 20 |  |  |  |
+| 0403.2099 | 10.— |  |  |  |  |  |  | 10 | 8 |  | 15 |  |  |  |
 | 0403.9031 | 10.— |  |  |  |  |  |  | 20 |  | 18 |  |  |  |  |
 | 0403.9041 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
 | 0403.9049 | 10.— |  |  |  |  |  |  | 10 | 8 |  |  |  |  |  |
@@ -319,4 +319,5 @@ Allegato
 [^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^4]: RS 0.632.401.2
 [^5]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6431).
-[^6]: [RU 2005 523, 2006 2861, 2010 3543]
+[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022.
+[^7]: [RU 2005 523, 2006 2861, 2010 3543]
