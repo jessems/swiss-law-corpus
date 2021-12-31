@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Ordinanza del Consiglio delle scuole universitarie del 28 maggio 2015 per l'accreditamento nel settore universitario svizzero (Ordinanza per l'accreditamento LPSU)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-362-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del Consiglio delle scuole universitarie<br>per l’accreditamento nel
 
 (Ordinanza per l’accreditamento LPSU)**[^1]**
 
-del 28 maggio 2015 (Stato 1° gennaio 2021)
+del 28 maggio 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio delle scuole universitarie,
 
@@ -219,9 +219,9 @@ Il Consiglio di accreditamento può:
 
 <sup>4</sup> Informa la scuola universitaria o l’altro istituto accademico e l’agenzia di accreditamento in merito alla sua decisione.
 
-<sup>5</sup> Conformemente all’articolo 65 capoverso 2 LPSU le decisioni di accreditamento non sono impugnabili. La scuola universitaria o l’altro istituto accademico può presentare una domanda di riesame al Consiglio di accreditamento.
+<sup>5</sup> ...[^19]
 
-###### Art. 15a[^19] Verifica dell’adempimento degli oneri
+###### Art. 15a[^20] Verifica dell’adempimento degli oneri
 
 <sup>1</sup> La scuola universitaria o l’altro istituto accademico presenta al Consiglio di accreditamento un rapporto sull’adempimento degli oneri entro il termine stabilito nella decisione relativa all’accreditamento. Il Consiglio di accreditamento inoltra il rapporto all’agenzia.
 
@@ -245,7 +245,7 @@ Il Consiglio di accreditamento può:
 
 La scuola universitaria o l’altro istituto accademico deve notificare immediatamente al Consiglio di accreditamento ogni cambiamento che impedisce l’osservanza delle condizioni di cui all’articolo 6 o all’articolo 7.
 
-###### Art. 18[^20] Provvedimenti amministrativi
+###### Art. 18[^21] Provvedimenti amministrativi
 
 Se le condizioni dell’accreditamento non sono più soddisfatte, il Consiglio di accreditamento adotta i provvedimenti necessari conformemente all’articolo 64 capoversi 1 e 2 LPSU.
 
@@ -281,7 +281,7 @@ Gli standard di qualità per l’accreditamento di programmi di studio comprendo
 
 ###### Art. 24 Disposizione transitoria
 
-Le scuole universitarie e gli altri istituti accademici riconosciuti come aventi diritto ai sussidi secondo la LAU[^21] o la LSUP[^22] possono fare accreditare i programmi di studio, di cui la legge del 23 giugno 2006[^23] sulle professioni mediche prevede l’accreditamento secondo la LPSU, o i cicli di studio delle scuole universitarie professionali nel settore sanitario al più tardi entro il 31 dicembre 2022 senza dover soddisfare le condizioni previste nell’articolo 5 capoverso 1 lettera a.
+Le scuole universitarie e gli altri istituti accademici riconosciuti come aventi diritto ai sussidi secondo la LAU[^22] o la LSUP[^23] possono fare accreditare i programmi di studio, di cui la legge del 23 giugno 2006[^24] sulle professioni mediche prevede l’accreditamento secondo la LPSU, o i cicli di studio delle scuole universitarie professionali nel settore sanitario al più tardi entro il 31 dicembre 2022 senza dover soddisfare le condizioni previste nell’articolo 5 capoverso 1 lettera a.
 
 ###### Art. 25 Entrata in vigore
 
@@ -373,8 +373,9 @@ Allegato 2
 [^16]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
 [^17]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
 [^18]: RS 172.021
-[^19]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
-[^20]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
-[^21]: [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18, 2011 5871, 2012 3655 n. 10. RU 2014 4103 all. n. I 1]
-[^22]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11. RU 2014 4103 all. n. I 2]
-[^23]: RS 811.11
+[^19]: Abrogato dal n. I dell’O del Consiglio delle scuole universitarie del 25 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 788).
+[^20]: Introdotto dal n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
+[^21]: Nuovo testo giusta il n. I dell’O del Consiglio delle scuole universitarie del 26 nov. 2020, in vigore il 1° gen. 2021 (RU 2020 5929).
+[^22]: [RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18, 2011 5871, 2012 3655 n. 10. RU 2014 4103 all. n. I 1]
+[^23]: [RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11. RU 2014 4103 all. n. I 2]
+[^24]: RS 811.11

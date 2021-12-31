@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Ordonnance du Conseil des hautes écoles du 28 mai 2015 pour l'accréditation dans le domaine des hautes écoles (Ordonnance d'accréditation LEHE)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-362-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du Conseil des hautes écoles <br>pour l’accréditation dans le dom
 
 (Ordonnance d’accréditation LEHE)**[^1]**
 
-du 28 mai 2015 (Etat le 1<sup>er</sup> janvier 2021)
+du 28 mai 2015 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil des hautes écoles,
 
@@ -219,9 +219,9 @@ Le conseil d’accréditation peut:
 
 <sup>4</sup> Il informe la haute école ou l’autre institution du domaine des hautes écoles et l’agence d’accréditation de sa décision.
 
-<sup>5</sup> Les décisions du conseil d’accréditation concernant l’accréditation ne sont pas sujettes à recours en vertu de l’art. 65, al. 2, LEHE. La haute école ou l’autre institution du domaine des hautes écoles peut déposer une demande de reconsidération auprès du conseil d’accréditation.
+<sup>5</sup> …[^18]
 
-###### Art. 15a[^18] Contrôle de la réalisation des conditions
+###### Art. 15a[^19] Contrôle de la réalisation des conditions
 
 <sup>1</sup> La haute école ou l’autre institution du domaine des hautes écoles remet au Conseil d’accréditation un rapport sur la réalisation des conditions dans le délai fixé par la décision d’accréditation. Le Conseil d’accréditation transmet le rapport sur la réalisation des conditions à l’agence d’accréditation.
 
@@ -245,7 +245,7 @@ Le conseil d’accréditation peut:
 
 La haute école ou l’autre institution du domaine des hautes écoles doit immédiatement communiquer au conseil d’accréditation toute modification entraînant le non-respect des conditions visées à l’art. 6 ou à l’art. 7.
 
-###### Art. 18[^19] Mesures administratives
+###### Art. 18[^20] Mesures administratives
 
 Si les conditions pour l’accréditation ne sont plus remplies, le Conseil d’accréditation prend des mesures conformément à l’art. 64, al. 1 et 2, LEHE.
 
@@ -281,7 +281,7 @@ Les standards pour l’accréditation de programmes d’études comprennent les 
 
 ###### Art. 24 Disposition transitoire
 
-Les hautes écoles ou les autres institutions du domaine des hautes écoles qui étaient reconnues comme ayant droit aux subventions en vertu de la LAU[^20] ou de la LHES[^21] peuvent faire accréditer jusqu’au 31 décembre 2022 les programmes d’études dont l’accréditation selon la LEHE est prévue dans la loi du 23 juin 2006 sur les professions médicales[^22], et les filières des hautes écoles spécialisées dans le domaine d’études Santé, sans remplir les exigences visées à l’art. 5, al. 1, let. a.
+Les hautes écoles ou les autres institutions du domaine des hautes écoles qui étaient reconnues comme ayant droit aux subventions en vertu de la LAU[^21] ou de la LHES[^22] peuvent faire accréditer jusqu’au 31 décembre 2022 les programmes d’études dont l’accréditation selon la LEHE est prévue dans la loi du 23 juin 2006 sur les professions médicales[^23], et les filières des hautes écoles spécialisées dans le domaine d’études Santé, sans remplir les exigences visées à l’art. 5, al. 1, let. a.
 
 ###### Art. 25 Entrée en vigueur
 
@@ -371,8 +371,9 @@ Annexe 2
 [^15]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
 [^16]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
 [^17]: RS 172.021
-[^18]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^19]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
-[^20]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
-[^21]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]
-[^22]: RS 811.11
+[^18]: Abrogé par le ch. I de l’O du Conseil des hautes écoles du 25 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 788).
+[^19]: Introduit par le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^20]: Nouvelle teneur selon le ch. I de l’O du Conseil des hautes écoles du 26 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5929).
+[^21]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 I 10. RO 2014 4103 annexe ch. I 1]
+[^22]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]
+[^23]: RS 811.11
