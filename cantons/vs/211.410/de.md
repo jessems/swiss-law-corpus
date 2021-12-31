@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.410"
 title: "Reglement über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.410/versions/2399/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.410/versions/3003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19086"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über den Erwerb von Grundstücken durch Personen im Ausland
 
 (REwG)
 
-vom 21.11.2012 (Stand 01.01.2018)
+vom 21.11.2012 (Stand 01.01.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -289,7 +289,7 @@ beschliesst:
 | Lens \* | Crans, Prarion, Plans-Mayens, Trionnaz, Montana-Station, Le Zotzet \* |
 | Ayent \* | Anzère \* |
 | Evolène \* | \* |
-| Hérémence \* | Les Collons, Les Masses, Pachié, La Comba, Ayer, Prolin, Riod, Cerise, Mâche, La Crettaz \* |
+| Hérémence \* | Les Masses, Les Granges, La Comba, Ayer, Prolin, Riod, Cerise, Mâche, La Crettaz \* |
 | Mont-Noble \* |  |
 | Saint-Martin \* | \* |
 | Vex \* | Thyon 2000, Thyon Alpage, Les Collons, Les Rindouets \* |
@@ -544,6 +544,7 @@ CSW BO/Abl. 48/2012
 | 20.12.2017 | 01.01.2018 | Art. A3-1 Abs. 1, Tabelle, "Oberwallis" / "Anzahl Einheiten" | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A3-1 Abs. 1, Tabelle, "Zentralwallis" / "Anzahl Einheiten" | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A3-1 Abs. 1, Tabelle, "Unterwallis" / "Anzahl Einheiten" | geändert | BO/Abl. 52/2017 |
+| 22.12.2021 | 01.01.2022 | Art. A1-1 Abs. 2, Tabelle, "Hérémence" / "Region" | geändert | RO/AGS 2021-179 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -649,6 +650,7 @@ CSW BO/Abl. 48/2012
 | Art. A1-1 Abs. 2, Tabelle, "Evolène" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Hérémence" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Hérémence" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. A1-1 Abs. 2, Tabelle, "Hérémence" / "Region" | 22.12.2021 | 01.01.2022 | geändert | RO/AGS 2021-179 |
 | Art. A1-1 Abs. 2, Tabelle, "Mont-Noble" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Saint-Martin" | 20.12.2017 | 01.01.2018 | umbenannt | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 2, Tabelle, "Saint-Martin" / "Region" | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
