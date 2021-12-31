@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° dicembre 2021)
+del 4 aprile 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Dipartimento federale delle finanze (DFF),
 
-visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 2005[^1] <br>sulle dogane (LD); <br>visto l’articolo 54 dell’ordinanza del 1° novembre 2006[^2] sulle dogane (OD),
+visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 2005[^1] sulle dogane (LD); <br>visto l’articolo 54 dell’ordinanza del 1° novembre 2006[^2] sulle dogane (OD),
 
 ordina:
 
@@ -93,7 +93,7 @@ Il beneficiario deve inoltre:
 
 ###### Art. 7 Prova dell’impiego
 
-<sup>1</sup> Su richiesta dell’Amministrazione delle dogane, il beneficiario deve comprovare di aver utilizzato le merci conformemente all’impegno d’impiego.
+<sup>1</sup> Su richiesta dell’Ufficio federale della dogana e della sicurezza dei confini[^7], il beneficiario deve comprovare di aver utilizzato le merci conformemente all’impegno d’impiego.
 
 <sup>2</sup> Se utilizza le merci nella propria azienda, egli deve tenere un controllo della fabbricazione o addurre la prova in un altro modo confacente.
 
@@ -138,8 +138,8 @@ Se le premesse per la restituzione non sono adempite o lo sono solo parzialmente
 
 Sono ammesse in franchigia doganale le merci secondo:
 
-- a.[^7] l’allegato 2 all’ordinanza del 26 ottobre 2011[^8] sulle importazioni agricole, se sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione di animali»;
-- b.[^9] l’allegato 2 cifra 1 all’ordinanza del DEFR[^10] del 7 dicembre 1998[^11] concernente le agevolazioni doganali, i valori di resa e le ricette standard, se sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione umana», «per usi tecnici» o «per la fabbricazione di derrate alimentari».
+- a.[^8] l’allegato 2 all’ordinanza del 26 ottobre 2011[^9] sulle importazioni agricole, se sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione di animali»;
+- b.[^10] l’allegato 2 cifra 1 all’ordinanza del DEFR[^11] del 7 dicembre 1998[^12] concernente le agevolazioni doganali, i valori di resa e le ricette standard, se sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione umana», «per usi tecnici» o «per la fabbricazione di derrate alimentari».
 
 <sup>2</sup>
 
@@ -205,7 +205,7 @@ Valgono come prove dell’impiego:
   - 2. l’indicazione circa la provenienza delle materie prime;
 - c. i documenti di vendita e di fornitura.
 
-<sup>3</sup> Per le merci consegnate per le quali è stata accordata o viene accordata una restituzione occorre apporre sui documenti di vendita e di fornitura la riserva d’impiego secondo l’allegato 2.[^12]
+<sup>3</sup> Per le merci consegnate per le quali è stata accordata o viene accordata una restituzione occorre apporre sui documenti di vendita e di fornitura la riserva d’impiego secondo l’allegato 2.[^13]
 
 ###### Art. 18 Controllo della fabbricazione e statistica di vendita
 
@@ -242,7 +242,7 @@ La statistica di vendita deve contenere almeno i seguenti dati concernenti il pr
 
 ###### Art. 21 Controlli
 
-L’Amministrazione delle dogane può verificare mediante controlli a domicilio se sussiste il diritto alla restituzione secondo l’articolo 19.
+L’Ufficio federale della dogana e della sicurezza dei confini può verificare mediante controlli a domicilio se sussiste il diritto alla restituzione secondo l’articolo 19.
 
 ###### Art. 22 Consenso preliminare per un impiego diverso
 
@@ -324,8 +324,8 @@ Essa deve avvenire entro i seguenti termini:
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. Ordinanza del 20 settembre 1999[^13] sulle agevolazioni doganali;
-- 2. Ordinanza del 20 maggio 1996[^14] concernente la restituzione di dazi riscossi sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
+- 1. Ordinanza del 20 settembre 1999[^14] sulle agevolazioni doganali;
+- 2. Ordinanza del 20 maggio 1996[^15] concernente la restituzione di dazi riscossi sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
 
 ###### Art. 29 Entrata in vigore
 
@@ -379,10 +379,10 @@ Allegato 1
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.–– |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.–– |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 1.50 |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 1.50 |
-| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.50 |
-| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 1.50 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.50 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.50 |
+| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 3.50 |
+| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.50 |
 | 1102. 20 10 | Farina di granturco | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 51 | Farina di riso | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 61 | Farine di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
@@ -402,15 +402,15 @@ Allegato 1
 | 1104. 19 99 | Cereali schiacciati o in fiocchi di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 22 20 | Altri cereali lavorati di avena | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 22 20 | Altri cereali lavorati di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 10.20 |
-| 1104. 22 20 | Avena per farina, mondata, contenente ancora circa 10 % di grani non mondati | per la fabbricazione di prodotti finiti di avena per l’alimentazione umana | —.60 |
-| 1104. 22 20 | Altri cereali lavorati di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 9.60 |
+| 1104. 22 20 | Avena per farina, mondata, contenente ancora circa 10 per cento di grani non mondati | per la fabbricazione di prodotti finiti di avena per l’alimentazione umana | —.60 |
+| 1104. 23 90 | Altri cereali lavorati di granoturco | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 23 90 | Cosiddetto tritello di granoturco, cioè chicchi di granoturco spezzati grossolanamente, degerminati e mondati | per la fabbricazione di corn flakes | —.20 |
 | 1104. 23 90 | Cereali di granoturco spezzati | per usi tecnici | 1.— |
 | 1104. 29 13 | Altri cereali lavorati di spelta, mondati o perlati | per usi tecnici | 40.— |
 | 1104. 29 18 | Altri cereali lavorati di frumento (grano), di segala, di frumento segalato o di triticale, mondati o perlati | per usi tecnici | 40.— |
 | 1104. 29 22 | Altri cereali lavorati di miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.85 |
 | 1104. 29 22 | Altri cereali lavorati di miglio | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
-| 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.–– |
+| 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.40 |
 | 1104. 29 32 | Altri cereali lavorati di orzo | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 29 99 | Altri cereali lavorati di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 30 89 | Germi di frumento | per la sgrassatura parziale, per l’alimentazione umana | 28.80 |
@@ -448,10 +448,10 @@ Allegato 1
 | 1508. 10 9090 1890 1990 9890 99 | Olio di arachide e sue frazioni, anche raffinati, ma non modificati chimicamente | per usi tecnici | 1.— |
 | 1508. 10 9090 1890 1990 9890 99 | Olio di arachide e sue frazioni, anche raffinati, ma non modificati chimicamente | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 | 1.— |
 | 1508. 90 98 | Olio di arachide e sue frazioni, anche raffinati, ma non modificati chimicamente | per raffinazione successiva e poi fabbricazione di grassi ed oli commestibili (La raffinazione successiva comprende una o più delle seguenti fasi della raffinazione: desacidificazione, decolorazione, deodorizzazione) | 133.15 |
-| 1509. 10 9110 9990 9190 99 | Olio di oliva e sue frazioni, anche raffinati, ma non modificati chimicamente | per usi tecnici | 1.— |
-| 1509. 10 9990 99 | Olio di oliva e sue frazioni, anche affinati, ma non modificati chimicamente | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 | 1.— |
-| 1510. 00 9100 99 | Altri oli e loro frazioni, ottenuti esclusivamente dalle olive, anche raffinati, ma non modificati chimicamente e miscele di tali oli o frazioni con gli oli o le frazioni della voce 1509 | per usi tecnici | 1.— |
-| 1510. 00 9100 99 | Altri oli e loro frazioni, ottenuti esclusivamente dalle olive, anche raffinati, ma non modificati chimicamente e miscele di tali oli o frazioni con gli oli o le frazioni della voce 1509 | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 | 1.— |
+| 1509. 20 9120 9930 9130 9940 9140 9990 9190 99 | Olio di oliva e sue frazioni, anche<br>raffinati, ma non modificati chimicamente | per usi tecnici | 1.— |
+| 1509. 20 9930 9940 9990 99 | Olio di oliva e sue frazioni, anche<br>raffinati, ma non modificati chimicamente | per la fabbricazione industriale di prodotti della voce di tariffa <br>2103.9000 | 1.— |
+| 1510. 10 9090 9190 99 | Altri oli e loro frazioni, ottenuti esclusivamente dalle olive, anche raffinati, ma non modificati chimicamente e <br>miscele di tali oli o frazioni con gli oli o le frazioni della voce 1509 | per usi tecnici | 1.— |
+| 1510. 10 9090 9190 99 | Altri oli e loro frazioni, ottenuti esclu-sivamente dalle olive, anche raffinati, ma non modificati chimicamente e <br>miscele di tali oli o frazioni con gli oli o le frazioni della voce 1509 | per la fabbricazione <br>industriale di prodotti della voce di tariffa 2103.9000 | 1.— |
 | 1511. 10 90 | Olio di palma, greggio | per la fabbricazione di prodotti della voce di tariffa 2104.1000 | —.10 |
 | 1511. 10 90 | Olio di palma, greggio | per la fabbricazione di paste da spalmare delle voci di tariffa 2106.9050, 2106.9073 o 2106.9074 | 6.— |
 | 1511. 10 9090 1890 1990 9890 99 | Olio di palma e sue frazioni, anche raffinati, ma non modificati chimicamente | per usi tecnici | 1.— |
@@ -475,15 +475,16 @@ Allegato 1
 | 1514. 11 9019 9119 9991 9099 9199 99 | Oli di colza, di ravizzone o di senape, e loro frazioni, anche raffinati, ma non modificati chimicamente | per usi technici | 1.— |
 | 1514. 11 9019 9119 9991 9099 9199 99 | Oli di colza, di ravizzone o di senape, e loro frazioni, anche raffinati, ma non modificati chimicamente | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 | 1.— |
 | 1514. 19 9199 91 | Oli di colza, di ravizzone o di senape, e loro frazioni, anche raffinati, ma non modificati chimicamente | per raffinazione successiva e poi fabbricazione di grassi ed oli commestibili (La raffinazione successiva comprende una o più delle seguenti fasi della raffinazione: desacidificazione, decolorazione, deodorizzazione) | 133.15 |
-| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Altri grassi e oli vegetali (compreso l’olio di ioioba) e loro frazioni, fissi, anche raffinati, ma non modificati chimicamente | per usi tecnici | 1.— |
+| 1515. 11 9019 9119 9921 9029 9129 9930 9130 9950 1950 9150 9960 9160 9990 1390 1890 1990 2890 2990 3890 3990 9890 99 | Altri grassi e oli di origine vegetale o microbica (compreso l’olio di ioioba) <br>e loro frazioni, fissi, anche raffinati, <br>ma non modificati chimicamente | per usi tecnici | 1.— |
 | 1515. 29 9129 9950 9150 9990 9890 99 | Grassi e oli di granturco, sesamo e altri oli vegetali e loro frazioni, anche raffinati, ma non modificati chimicamente | per la fabbricazione industriale di prodotti della voce di tariffa 2103.9000 | 1.— |
 | 1515. 19 9129 9130 9150 9190 1890 2890 3890 98 | Altri grassi e oli vegetali (compreso l’olio di ioioba) e loro frazioni, fissi, anche raffinati, ma non modificati chimicamente | per raffinazione successiva e poi fabbricazione di grassi ed oli commestibili (La raffinazione successiva comprende una o più delle seguenti fasi della raffinazione: desacidificazione, decolorazione, deodorizzazione) | 133.15 |
-| 1516. 10 9110 9920 9220 9320 9720 98 | Grassi e oli animali o vegetali e loro frazioni, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti preparati | per usi technici | 1.— |
+| 1516. 10 9110 9920 9220 9320 9720 9830 9330 99 | Grassi e oli di origine animale, <br>vegetale o microbica e loro frazioni, parzialmente o totalmente idrogenati, interesterificati, riesterificati o <br>elaidinizzati, anche raffinati, ma non altrimenti preparati | per usi tecnici | 1.— |
 | 1516. 10 9120 93 | Grassi e oli animali o vegetali e loro frazioni, diversi dagli oli di cocco o di salmisti, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti preparati | per raffinazione successiva e poi fabbricazione di grassi ed oli commestibili (La raffinazione successiva comprende una o più delle seguenti fasi della raffinazione: desacidificazione, decolorazione, deodorizzazione) | 132.70 |
 | 1516. 10 9120 93 | Grassi e oli animali o vegetali e loro frazioni, diversi dagli oli di cocco o di salmisti, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, raffinati, ma non altrimenti preparati, raffinati Osservazione: L’agevolazione doganale è accordata solo se le frazioni subiscono un procedimento di fabbricazione per effetto della loro miscelazione con altre materie prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più piccoli o in determinate forme per la vendita al minuto non basta. | per la fabbricazione di grassi o di oli commestibili | 137.65 |
 | 1516. 10 9920 98 | Grassi e oli animali o vegetali e loro frazioni, diversi dagli oli di cocco o di salmisti, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti preparati | per raffinazione successiva e poi fabbricazione di grassi ed oli commestibili (La raffinazione successiva comprende una o più delle seguenti fasi della raffinazione: desacidificazione, decolorazione, deodorizzazione) | 133.30 |
 | 1516. 10 9920 98 | Grassi e oli animali o vegetali e loro frazioni, diversi dagli oli di cocco o di salmisti, parzialmente o totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, raffinati, ma non altrimenti preparati, raffinati Osservazione: L’agevolazione doganale è accordata solo se le frazioni subiscono un procedimento di fabbricazione per effetto della loro miscelazione con altre materie prime e sostanze. Un semplice travaso – dopo la rifusione – in recipienti più piccoli o in determinate forme per la vendita al minuto non basta. | per la fabbricazione di grassi o di oli commestibili | 138.30 |
-| 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 | Miscele liquide o preparazioni alimentari liquide di grassi o di oli animali o vegetali o di frazioni di differenti grassi o oli di questo capitolo | per usi tecnici | 1.— |
+| 1517.90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 [tab] | Miscele liquide o preparazioni alimentari liquide di grassi o di oli di origine animale, vegetale o microbica o di <br>frazioni di differenti grassi o oli di <br>questo capitolo | per usi tecnici | 1.— |
+| 1517. 90 6290 6390 6790 6890 7190 7990 8190 8990 9190 99 |  |  |  |
 | 1518. 00 19 | Miscele non alimentari di oli vegetali | per usi tecnici | 1.— |
 | 1518. 00 97 | Miscele non alimentari di grassi animali | per usi tecnici | 1.— |
 | 1602. 50 98 | Carne di manzo, cotta e congelata, in cubi di una lunghezza laterale di circa 2 cm | per la fabbricazione di minestra gulasch | ––.10 |
@@ -492,7 +493,7 @@ Allegato 1
 | 1701. 12 0013 0014 00 | Zuccheri greggi, allo stato solido, non lavorati, senza aggiunta di aromatizzanti o di coloranti | per la raffinazione | esente |
 | 1702. 30 2930 38 | Glucosio, allo stato solido, chimicamente puro o no | per usi tecnici | —.80 |
 | 1702. 30 48 | Sciroppo di glucosio | utilizzato come sostanza nutritiva per i batteri nell’ambito della fabbricazione di prodotti farmaceutici | —.10 |
-| 1904. 90 90 | Grani di cereali, frantumati e preparati Osservazione: Aliquota di dazio per le merci provenienti dall’Unione europea (UE) e dall’Associazione europea di libero scambio (AELS) (O del 18 giu. 2008[^15] sul libero scambio 1) e di altri partner di libero scambio (O del 27 giu. 1995[^16] sul libero scambio 2): fr. 4.80. | per la fabbricazione di corn flakes e prodotti simili | 6.–– |
+| 1904. 90 90 | Grani di cereali, frantumati e preparati Osservazione: Aliquota di dazio per le merci provenienti dall’Unione europea (UE) e dall’Associazione europea di libero scambio (AELS) (O del 18 giu. 2008[^16] sul libero scambio 1) e di altri partner di libero scambio (O del 27 giu. 1995[^17] sul libero scambio 2): fr. 4.80. | per la fabbricazione di corn flakes e prodotti simili | 6.–– |
 | 2001. 10 10 | Cetriolini, in recipienti eccedenti 10 kg | per l’ulteriore lavorazione industriale | 3.–– |
 | 2001. 90 91 | Cetriolini, in recipienti eccedenti 50 kg | per l’ulteriore lavorazione industriale | 3.— |
 | 2001. 90 98 | Peperoncini (*capsicum annuum L.*), in recipienti eccedenti 50 kg | per l’ulteriore lavorazione industriale | 3.— |
@@ -585,7 +586,7 @@ Allegato 2
 
 # Testo della riserva d’impiego (art. 8 cpv. 1)
 
-La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere utilizzata solo per [[^17]]. Un’eventuale modifica dello scopo d’impiego deve essere previamente notificata alla Direzione generale delle dogane e la differenza dei tributi d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
+La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere utilizzata solo per [[^18]]. Un’eventuale modifica dello scopo d’impiego deve essere previamente notificata alla Direzione generale delle dogane e la differenza dei tributi d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
 # Testo della riserva d’impiego per gli alimenti destinati ad animali di giardini zoologici, di laboratorio e altri (art. 17 cpv. 3)
 
@@ -599,14 +600,15 @@ Per animali da reddito nell’agricoltura s’intendono gli animali delle specie
 [^4]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
 [^5]: RS 916.01
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 26 ott. 2011 sulle importazioni agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
-[^8]: RS 916.01
-[^9]: Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3503).
-[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^11]: RS 916.112.231
-[^12]: Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009 (RU 2009 3731).
-[^13]: [RU 1999 2474, 2001 129, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485 731 1301]
-[^14]: [RU 1996 2122, 1997 1476, 1999 1068]
-[^15]: RS 632.421.0
-[^16]: RS 632.319
-[^17]: Inserire lo scopo d’impiego per il quale la merce è stata tassata.
+[^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta l’all. 7 n. 2 dell’O del 26 ott. 2011 sulle importazioni agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
+[^9]: RS 916.01
+[^10]: Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3503).
+[^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^12]: RS 916.112.231
+[^13]: Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009 (RU 2009 3731).
+[^14]: [RU 1999 2474, 2001 129, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485 731 1301]
+[^15]: [RU 1996 2122, 1997 1476, 1999 1068]
+[^16]: RS 632.421.0
+[^17]: RS 632.319
+[^18]: Inserire lo scopo d’impiego per il quale la merce è stata tassata.
