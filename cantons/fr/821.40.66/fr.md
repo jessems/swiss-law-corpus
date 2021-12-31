@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.66"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung"
 lang: "fr"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190972/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32658"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien à
 l'orientation et à la formation professionnelle (OMEF
 COVID-19)
-du 03.06.2020 (version entrée en vigueur le 11.09.2020)
+du 03.06.2020 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -119,8 +119,7 @@ former. En dérogation aux articles 1 et 1a de l'ordonnance du 2 juillet
 école professionnelle au sens des articles 31 et 32 OFPr. Les montants
 non perçus, de l'ordre de 200'000 francs, extraits de celui qui est prévu à
 l'article 2 al. 1 let. b de la présente ordonnance, sont versés directement
-au SFP et à l'Institut agricole de l'Etat de Fribourg (IAG), au prorata des
-personnes concernées.
+au SFP et à Grangeneuve, au prorata des personnes concernées.
 
 3
 
@@ -218,7 +217,6 @@ d) en aidant les personnes faiblement ou non qualifiées à réfléchir à entre
 dans une formation professionnelle initiale leur permettant d'acquérir de
 nouvelles compétences professionnelles et de se replacer sur le marché
 du travail.
-
 5
 
 COVID-19, soutien à l'orientation et à la formation professionnelle – O
@@ -254,47 +252,57 @@ Elément touché
 
 03.06.2020
 01.09.2020
+14.12.2021
 
 Acte
 Art. 7
+Art. 3 al. 2, 4.
 
 Type de
 modification
 acte de base
 introduit
+modifié
 
 Entrée en
 vigueur
 03.06.2020
 11.09.2020
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 03.06.2020
+01.01.2022
 11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_072
 2020_106
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 2, 4.
 Art. 7
 
 Type de
 modification
 acte de base
+modifié
 introduit
 
 Adoption
 03.06.2020
+14.12.2021
 01.09.2020
 
 7
 
 2020_072
+2021_186
 2020_106

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.66"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung"
 lang: "de"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190972/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32658"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch die
 Unterstützung der Berufsberatung und der Berufsbildung
 (WMV-Bildung-COVID-19)
-vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -139,8 +139,7 @@ Berufsfachschule im Sinne von Artikel 31 und 32 BBV in Rechnung
 gestellt. Die nicht in Rechnung gestellten Kosten in der Höhe von etwa
 200'000 Franken werden dem Betrag gemäss Artikel 2 Abs. 1 Bst. b
 entnommen und im Verhältnis zu den betroffenen Personen direkt dem
-BBA und dem Landwirtschaftlichen Institut des Kantons Freiburg
-(LIG) ausgezahlt.
+BBA und Grangeneuve ausgezahlt.
 Unterzeichnung der Lehrverträge: Die Einsendefrist für die unterzeichneten Lehrverträge wird bis Ende Oktober 2020 verlängert. Das BBA
 informiert die Ausbildungsbetriebe darüber, dass die Möglichkeit zur
 Anstellung von Lernenden bis zum Ende der Herbstferien verlängert
@@ -246,38 +245,52 @@ COVID-19, Unterstützung der Berufsberatung und der Berufsbildung – V
 Beschluss
 03.06.2020
 01.09.2020
+14.12.2021
 
 Berührtes Element
 Erlass
 Art. 7
+Art. 3 Abs. 2, 4.
 
 Änderungstyp
 Grunderlass
 eingefügt
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 03.06.2020
-2020_072
 11.09.2020
+01.01.2022
+
+Quelle (ASF seit 2002)
+2020_072
+2020_106
+2021_186
+
+Inkrafttreten
+03.06.2020
+01.01.2022
+11.09.2020
+
+Quelle (ASF seit 2002)
+2020_072
+2021_186
 2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 2, 4.
 Art. 7
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 
 Beschluss
 03.06.2020
+14.12.2021
 01.09.2020
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-03.06.2020
-2020_072
-11.09.2020
-2020_106
