@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)"
 short: "ORNI"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-2000-38-20190601-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-38-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre le rayonnement non ionisant
 
 (ORNI)
 
-du 23 décembre 1999 (Etat le 1<sup>er</sup> juin 2019)
+du 23 décembre 1999 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -458,18 +458,14 @@ Les dispositions du présent chiffre s’appliquent aux installations émettrice
 
 <sup>3</sup> Deux groupes d’antennes émettent dans des conditions de proximité spatiale lorsqu’au moins une antenne de chaque groupe se trouve dans le périmètre de l’autre groupe.
 
-<sup>4</sup> Le périmètre d’un groupe d’antennes est une surface horizontale formée par les cercles de rayon *r* autour de chaque antenne du groupe d’antennes. La valeur du rayon *r,*exprimée en mètres, se calcule selon la formule:
-
-[Bild]
-
-Explication des symboles:
+<sup>4</sup> Le périmètre d’un groupe d’antennes est une surface horizontale formée par les cercles de rayon *r* autour de chaque antenne du groupe d’antennes. La valeur du rayon*r*, exprimée en mètres, se calcule selon la formule: <sub>[Bild]</sub>; explication des symboles:
 
 - a.
   F: facteur de fréquence. Il vaut:
   - 1. 2,63 pour les groupes d’antennes qui émettent exclusivement dans la gamme de fréquence autour de 900 MHz ou dans des gammes de fréquence plus basses,
   - 2. 1,76 pour les groupes d’antennes qui émettent exclusivement dans la gamme de fréquence autour de 1800 MHz ou dans des gammes de fréquence plus élevées,
   - 3. 2,10 pour tous les autres groupes d’antennes;
-- b. ERP<sub>90</sub>: ERP cumulée, exprimée en W, émise par les antennes d’un groupe d’antennes dans un secteur azimutal de 90°. Le secteur azimutal déterminant est celui dans lequel est émise l’ERP cumulée la plus élevée.
+- b. ERP<sub>90</sub>: ERP cumulée, exprimée en W, émise par les antennes d’un groupe d’antennes dans un secteur azimutal de 90° dans le mode d’exploitation déterminant; le secteur azimutal déterminant est celui dans lequel est émise l’ERP cumulée la plus élevée.
 
 <sup>5</sup> Par modification d’une installation, on entend:
 
@@ -479,11 +475,26 @@ Explication des symboles:
 - d. l’augmentation de l’ERP au-delà de la valeur maximale autorisée, ou
 - e. la modification des directions d’émission au-delà du domaine angulaire autorisé.
 
-<sup>6</sup> Par antennes adaptatives, on entend les antennes émettrices dont la direction d’émission ou le diagramme d’antenne est adapté automatiquement selon une périodicité rapprochée.
+<sup>5bis</sup> L’application d’un facteur de correction aux antennes émettrices adaptatives existantes en vertu du ch. 63, al. 2, n’est pas considérée comme une modification d’une installation.
+
+<sup>6</sup> Par antennes émettrices adaptatives, on entend les antennes émettrices exploitées de sorte que leur direction d’émission ou leur diagramme d’antenne est adapté automatiquement selon une périodicité rapprochée.
 
 ### 63 Mode d’exploitation déterminant
 
-Par mode d’exploitation déterminant, on entend le mode d’exploitation dans lequel un maximum de conversations et de données est transféré, l’émetteur étant au maximum de sa puissance; s’agissant des antennes adaptatives, la variabilité des directions d’émission et des diagrammes d’antenne est prise en considération.
+<sup>1</sup> Par mode d’exploitation déterminant, on entend le mode d’exploitation dans lequel un maximum de conversations et de données est transféré, l’émetteur étant au maximum de sa puissance.
+
+<sup>2</sup> S’agissant des antennes émettrices adaptatives qui possèdent au moins huit sous-ensembles d’antennes commandés séparément (*sub arrays*), un facteur de correction K<sub>AA</sub> peut être appliqué à l’ERP maximale lorsque les antennes émettrices sont équipées d’une limitation de puissance automatique. Cette limitation vise à garantir que, durant l’exploitation, l’ERP moyenne sur une durée de six minutes ne dépasse pas l’ERP corrigée.
+
+<sup>3</sup> Les facteurs de correction K<sub>AA</sub> suivants s’appliquent:
+
+| **Nombre de*****sub arrays*** | **Facteur de correction K**<sub>AA</sub> |
+|---|---|
+| 64 et plus | ≥ 0,10 |
+| 32 à 63 | ≥ 0,13 |
+| 16 à 31 | ≥ 0,20 |
+| 8 à 15 | ≥ 0,40 |
+
+<sup>4</sup> Si un facteur de correction K<sub>AA</sub> est appliqué aux antennes émettrices adaptatives existantes, le détenteur de l’installation remet à l’autorité compétente une fiche de données spécifique au site adaptée.
 
 ### 64 Valeur limite de l’installation
 
