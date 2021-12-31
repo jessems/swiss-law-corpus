@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-124-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-124-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance-cadre<br>relative à la loi sur le personnel de la Confédération
 
 (Ordonnance-cadre LPers)
 
-du 20 décembre 2000 (Etat le 1<sup>er</sup> janvier 2021)
+du 20 décembre 2000 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -107,46 +107,41 @@ Le rapport est adressé aux autorités suivantes:
 
 ###### Art. 5 Personnel soumis au droit des obligations (art. 6, al. 5 et 6, LPers)
 
-<sup>1</sup> Les employeurs peuvent soumettre leur personnel auxiliaire, leurs stagiaires et leurs travailleurs à domicile au droit des obligations[^19].
+<sup>1</sup> Les employeurs peuvent soumettre leurs stagiaires, leurs doctorants, leurs post-doctorants, leur personnel auxiliaire et leurs travailleurs à domicile au droit des obligations[^19].[^20]
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^21]
 
-<sup>3</sup> Pour le personnel soumis au droit des obligations, les CFF conviennent avec les associations du personnel des exigences minimales à respecter en matière de règles sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting est régi par l’art. 4.[^21]
+<sup>3</sup> Pour le personnel soumis au droit des obligations, les CFF conviennent avec les associations du personnel des exigences minimales à respecter en matière de règles sociales et de droit du travail. Ces exigences ne s’appliquent pas aux cadres du plus haut niveau hiérarchique. Le Conseil des EPF, quant à lui, fixe ces exigences minimales dans les dispositions d’exécution visées à l’art. 2, al. 2 et 3. Le reporting est régi par l’art. 4.[^22]
 
 <sup>3bis</sup>
 
-Les CFF peuvent notamment soumettre le personnel suivant au code des obligations:[^22]
+Les CFF peuvent notamment soumettre le personnel suivant au code des obligations:[^23]
 
 - a. cadres du plus haut niveau hiérarchique;
 - b. cadres supérieurs;
 - c. cadres moyens pour autant que cela se justifie dans l’optique de l’influence sur le résultat financier, de la responsabilité de gestion et de la responsabilité technique;
-- d. personnes appelées à satisfaire à des exigences spéciales, notamment dans l’informatique et dans d’autres secteurs clés.[^23]
+- d. personnes appelées à satisfaire à des exigences spéciales, notamment dans l’informatique et dans d’autres secteurs clés.[^24]
 
-<sup>3ter</sup> Ils définissent les conditions d’engagement de ce personnel en tenant compte du marché de l’emploi. Ils impliquent les associations du personnel représentant les employés visés à l’al. 3<sup>bis</sup>, let. b, c et d, dans la définition des conditions d’engagement de ces catégories de personnel.[^24]
+<sup>3ter</sup> Ils définissent les conditions d’engagement de ce personnel en tenant compte du marché de l’emploi. Ils impliquent les associations du personnel représentant les employés visés à l’al. 3<sup>bis</sup>, let. b, c et d, dans la définition des conditions d’engagement de ces catégories de personnel.[^25]
 
-<sup>4</sup>
+<sup>4</sup> ...[^26]
 
-L’Institut fédéral des hautes études en formation professionnelle peut soumettre le personnel suivant au code des obligations:
-
-- a. doctorants à des postes de promotion scientifique;
-- b. post-doctorants à des postes financés par des fonds de tiers.[^25]
-
-###### Art. 6 Contrats de durée déterminée (art. 9 LPers)<sup>[^26]</sup>
+###### Art. 6 Contrats de durée déterminée (art. 9 LPers)<sup>[^27]</sup>
 
 <sup>1</sup>
 
-L’art. 9 LPers sur les contrats de durée déterminée ne vaut pas pour[^27]:
+L’art. 9 LPers sur les contrats de durée déterminée ne vaut pas pour[^28]:
 
 - a. les assistants et les maîtres-assistants des EPF ni pour les autres employés des EPF exerçant des fonctions similaires;
-- a<sup>bis</sup>.[^28] les assistants de l’Académie militaire (ACAMIL) à l’EPF de Zurich; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
+- a<sup>bis</sup>.[^29] les assistants de l’Académie militaire (ACAMIL) à l’EPF de Zurich; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
 - b. les employés engagés dans des projets d’enseignement ou de recherche et les personnes travaillant à des projets financés par des tiers;
-- b<sup>bis</sup>.[^29] les employés engagés dans des projets dont le financement est de durée limitée;
-- c.[^30] les membres du détachement d’exploration de l’armée: le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
-- c<sup>bis</sup>.[^31] les remplaçants des commandants des divisions territoriales de l’armée; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
-- d.[^32] les militaires contractuels; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
-- e.[^33] les militaires contractuels dans la fonction de sportif d’élite; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
-- f.[^34] le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme, à l’aide humanitaire et à la formation de troupes étrangères à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
-- g.[^35] le reste du personnel des départements et de la Chancellerie fédérale affecté à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans.
+- b<sup>bis</sup>.[^30] les employés engagés dans des projets dont le financement est de durée limitée;
+- c.[^31] les membres du détachement d’exploration de l’armée: le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
+- c<sup>bis</sup>.[^32] les remplaçants des commandants des divisions territoriales de l’armée; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
+- d.[^33] les militaires contractuels; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans;
+- e.[^34] les militaires contractuels dans la fonction de sportif d’élite; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
+- f.[^35] le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme, à l’aide humanitaire et à la formation de troupes étrangères à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de dix ans;
+- g.[^36] le reste du personnel des départements et de la Chancellerie fédérale affecté à l’étranger; le contrat de durée déterminée peut être prolongé pour une durée maximale de cinq ans.
 
 <sup>2</sup> Les employeurs établissent une liste des contrats de travail relevant de l’al. 1. Ils rendent compte de ces contrats conformément à l’art. 4.
 
@@ -161,11 +156,11 @@ Les employeurs peuvent réduire ce montant:
 - a. de 20 % au maximum pour les employés de moins de 18 ans;
 - b. de 50 % au maximum pour les employés qui sont formés par la Confédération, pendant la durée de cette formation.
 
-###### Art. 8[^36] Vacances (art. 17a LPers)
+###### Art. 8[^37] Vacances (art. 17a LPers)
 
-La durée de vacances minimale est régie par les art. 329 ss du code des obligations[^37].
+La durée de vacances minimale est régie par les art. 329 ss du code des obligations[^38].
 
-###### Art. 9[^38] Congé parental[^39] (art. 17a, al. 4 LPers)
+###### Art. 9[^39] Congé parental[^40] (art. 17a, al. 4 LPers)
 
 <sup>1</sup>
 
@@ -174,15 +169,15 @@ La durée de vacances minimale est régie par les art. 329 ss du code des obliga
 - a. 98 jours au minimum si elle ne peut justifier d’une année de service le jour de l’accouchement;
 - b. quatre mois au minimum si elle justifie de plus d’une année de service.
 
-<sup>2</sup> Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain[^40] ou des lois cantonales sont réservées.
+<sup>2</sup> Les dispositions de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain[^41] ou des lois cantonales sont réservées.
 
-<sup>3</sup> À la naissance d’un enfant, un congé payé de cinq jours de travail au minimum est accordé au père.[^41]
+<sup>3</sup> À la naissance d’un enfant, un congé payé de cinq jours de travail au minimum est accordé au père.[^42]
 
-<sup>4</sup> S’il est absent parce qu’il accueille de jeunes enfants dont il assure l’entretien et l’éducation en vue d’une adoption ultérieure, l’employé bénéficie d’un congé payé de cinq jours de travail au minimum.[^42]
+<sup>4</sup> S’il est absent parce qu’il accueille de jeunes enfants dont il assure l’entretien et l’éducation en vue d’une adoption ultérieure, l’employé bénéficie d’un congé payé de cinq jours de travail au minimum.[^43]
 
-###### Art. 10[^43] Allocations familiales et allocations complémentaires (art. 31, al. 1, LPers)
+###### Art. 10[^44] Allocations familiales et allocations complémentaires (art. 31, al. 1, LPers)
 
-<sup>1</sup> L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^44].
+<sup>1</sup> L’employeur octroie à l’employé l’allocation familiale prévue par la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^45].
 
 <sup>2</sup> Si l’allocation familiale est inférieure au montant correspondant indiqué à l’al. 3, l’employeur verse à l’employé des allocations complémentaires conformément aux dispositions d’exécution de la Lpers. La LAFam est applicable par analogie aux allocations complémentaires.
 
@@ -192,7 +187,7 @@ L’allocation familiale et les allocations complémentaires correspondent ensem
 
 - a. 3800 francs pour le premier enfant donnant droit aux allocations;
 - b. 2400 francs pour tout enfant supplémentaire donnant droit aux allocations;
-- c.[^45] 3000 francs pour tout enfant supplémentaire donnant droit aux allocations qui a atteint l’âge de 15 ans et qui suit une formation.
+- c.[^46] 3000 francs pour tout enfant supplémentaire donnant droit aux allocations qui a atteint l’âge de 15 ans et qui suit une formation.
 
 <sup>4</sup> Le droit aux allocations complémentaires s’éteint en même temps que le droit à l’allocation familiale.
 
@@ -219,29 +214,30 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2001.
 [^17]: Abrogée par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
 [^19]: RS 220
-[^20]: Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
-[^21]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 oct. 2012 relative à la loi sur l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 842).
+[^21]: Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1511).
 [^22]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 oct. 2012 relative à la loi sur l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
-[^23]: Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240). Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2209).
-[^24]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2209).
-[^25]: Nouvelle teneur selon le ch. II de l’O du 27 janv. 2016, en vigueur depuis le 1er mars 2016 (RO 2016 575).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^23]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 oct. 2012 relative à la loi sur l’organisation de la Poste, en vigueur depuis le 1er déc. 2012 (RO 2012 6089).
+[^24]: Introduit par le ch. I de l’O du 18 déc. 2002 (RO 2003 240). Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2209).
+[^25]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2209).
+[^26]: Abrogé par l’art. 5 al. 2 de l’O sur la HEFP du 18 juin 2021, avec effet au 1er janv. 2022 (RO 2021 405).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^28]: Introduite par l’art. 15 al. 2 de l’O du 6 sept. 2017 concernant l’Académie militaire à l’EPF de Zurich et l’instruction des officiers de carrière, en vigueur depuis le 1er oct. 2017 (RO 2017 4877).
-[^29]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^30]: Introduite par le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 2819).
-[^31]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
-[^32]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^29]: Introduite par l’art. 15 al. 2 de l’O du 6 sept. 2017 concernant l’Académie militaire à l’EPF de Zurich et l’instruction des officiers de carrière, en vigueur depuis le 1er oct. 2017 (RO 2017 4877).
+[^30]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^31]: Introduite par le ch. I de l’O du 18 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 2819).
+[^32]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
 [^33]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
 [^34]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^35]: Introduite par le ch. I de l’O du 1er mai 2013 (RO 2013 1511). Nouvelle teneur selon le ch. I de l’O du 24 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4007).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^37]: RS 220
-[^38]: Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le 1er juil. 2005 (RO 2005 2479).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^40]: RS 834.1
-[^41]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^35]: Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^36]: Introduite par le ch. I de l’O du 1er mai 2013 (RO 2013 1511). Nouvelle teneur selon le ch. I de l’O du 24 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4007).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^38]: RS 220
+[^39]: Nouvelle teneur selon le ch. I 1 de l’O du 10 juin 2005 portant introduction de l’allocation de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le 1er juil. 2005 (RO 2005 2479).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^41]: RS 834.1
 [^42]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
-[^43]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 31 oct. 2007 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-[^44]: RS 836.2
-[^45]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
+[^43]: Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1511).
+[^44]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 31 oct. 2007 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+[^45]: RS 836.2
+[^46]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5393).
