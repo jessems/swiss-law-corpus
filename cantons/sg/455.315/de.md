@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "455.315"
-title: "Verordnung über den Sport-Toto-Fonds"
+title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/3210/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/3289/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "lexwork"
 ---
 
 455.315
 
-Verordnung<br>über den Sport-Toto-Fonds
+Verordnung<br>über den Sportfonds\*
 
-vom 08.04.2008 (Stand 01.07.2021)
+vom 08.04.2008 (Stand 01.01.2022)
 
 Die Regierung des Kantons St.Gallen
 
@@ -23,11 +23,11 @@ in Ausführung von Art. 24 ff. der Interkantonalen Vereinbarung über die Aufsic
 
 als Verordnung:[^2]
 
-# (1.) I. Sport-Toto-Fonds
+# (1.) I. Sportfonds\*
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Der Kanton St.Gallen führt einen Sport-Toto-Fonds:
+<sup>1</sup> Der Kanton St.Gallen führt einen Sportfonds:\*
 
 - a) zur Förderung des Sports im Kanton St.Gallen;
 - b)\* zur Unterstützung des Breiten- und Leistungssports in den Verbänden und deren Vereinen sowie der in diesen geleisteten ehrenamtlichen Tätigkeit. Sportvereinigungen, für die der entsprechende nationale Sportverband eine Aktiengesellschaft als Rechtsform vorschreibt, werden wie Vereine behandelt, soweit die Unterstützung den Nachwuchs betrifft.
@@ -44,7 +44,7 @@ als Verordnung:[^2]
 
 ###### Art. 3 Verwendung
 
-<sup>1</sup> Die Beiträge sind für Sportarten bestimmt, die in den Verbänden der Swiss Olympic Association ausgeübt werden.
+<sup>1</sup> Die Beiträge sind für Sportarten bestimmt, die bei den Mitgliedern der Swiss Olympic Association ausgeübt werden.\*
 
 <sup>2</sup> Beiträge können geleistet werden an:
 
@@ -58,7 +58,11 @@ als Verordnung:[^2]
 
 <sup>3</sup> Betriebsbeiträge können an Anlagen von überregionaler Bedeutung geleistet werden.
 
-<sup>4</sup> Das Bildungsdepartement kann zur Überbrückung oder Abwendung einer durch höhere Gewalt drohenden Zahlungsunfähigkeit Verbänden und Vereinen nach Art. 1 Abs. 1 Bst. b dieses Erlasses zinslose Darlehen aus dem Sport-Toto-Fonds gewähren. Die Regierung bemisst den zur Verfügung stehenden Betrag.\*
+<sup>4</sup> Das Bildungsdepartement kann zur Überbrückung oder Abwendung einer durch höhere Gewalt drohenden Zahlungsunfähigkeit Verbänden und Vereinen nach Art. 1 Abs. 1 Bst. b dieses Erlasses zinslose Darlehen aus dem Sportfonds gewähren. Die Regierung bemisst den zur Verfügung stehenden Betrag.\*
+
+###### Art. 3a\* Bemessung
+
+<sup>1</sup> Die Bemessung von Beiträgen für Projekte mit anrechenbaren Gesamtkosten von mehr als Fr. 400 000.– erfolgt gemäss Berechnungsformel im Anhang zu diesem Erlass.
 
 ###### Art. 4 Ausschluss
 
@@ -66,8 +70,9 @@ als Verordnung:[^2]
 
 - a) hoch riskante Sportarten;
 - b) Anlagen, die auf eine vorwiegend kommerzielle Nutzung ausgerichtet sind;
+- b<sup>bis</sup>)\* Anlagen, für die in den 24 Monaten vor Einreichung eines neuen Gesuchs bereits Beiträge gesprochen wurden;
 - c) die Ausrüstung für den Sportunterricht an Schulen;
-- d)\* Veranstaltungen, die Jugend+Sport unterstützt. Vorbehalten sind kantonale Kurse sowie von der Sport-Toto-Kommission bewilligte Projekte und Programme;
+- d)\* Veranstaltungen, die Jugend+Sport unterstützt. Vorbehalten sind kantonale Kurse sowie von der Sportfonds-Kommission bewilligte Projekte und Programme;
 - d<sup>bis</sup>)\* Geldleistungen und Löhne;
 - e) vorwiegend gesellschaftliche Anlässe;
 - f) Investitionen und Auslagen zur Erfüllung öffentlicher Aufgaben.
@@ -94,15 +99,15 @@ als Verordnung:[^2]
 <sup>1</sup> Diesen Erlass setzen um:
 
 - a) Bildungsdepartement;
-- b) Sport-Toto-Kommission.
+- b)\* Sportfonds-Kommission.
 
 <sup>2</sup> Vorbehalten bleibt Art. 11 dieses Erlasses.
 
-###### Art. 8 b) Sport-Toto-Kommission
+###### Art. 8 b) Sportfonds-Kommission\*
 
-<sup>1</sup> Die Sport-Toto-Kommission besteht aus dem Vorstand der Interessengemeinschaft St.Galler Sportverbände. Die Leiterin oder der Leiter des Amtes für Sport hat beratende Stimme.
+<sup>1</sup> Die Sportfonds-Kommission besteht aus dem Vorstand der Interessengemeinschaft St.Galler Sportverbände. Die Leiterin oder der Leiter des Amtes für Sport hat beratende Stimme.\*
 
-<sup>2</sup> Bildungsdepartement und Interessengemeinschaft St.Galler Sportverbände schliessen für die Erfüllung der Aufgabe der Sport-Toto-Kommission eine Leistungsvereinbarung insbesondere über:
+<sup>2</sup> Bildungsdepartement und Interessengemeinschaft St.Galler Sportverbände schliessen für die Erfüllung der Aufgabe der Sportfonds-Kommission eine Leistungsvereinbarung insbesondere über:\*
 
 - a) das Verfahren zur Prüfung der Gesuche, zur Antragstellung an das Bildungsdepartement und zum Vollzug der Beitragsleistungen;
 - b) eine Ermächtigung, Beiträge zu leisten;
@@ -115,15 +120,15 @@ als Verordnung:[^2]
 
 ###### Art. 9 Verfahren a) Verteilung der Mittel
 
-<sup>1</sup> Das Bildungsdepartement verteilt die Mittel aus dem Fonds nach der Vereinbarung.[^7]
+<sup>1</sup> Das Bildungsdepartement verteilt die Mittel aus dem Sportfonds nach der Vereinbarung.[^7] Beiträge von mehr als Fr. 500 000.– bedürfen der Genehmigung der Regierung.\*
 
-<sup>2</sup> Die Sport-Toto-Kommission prüft die Gesuche und sorgt für den Vollzug der Beitragsleistungen.
+<sup>2</sup> Die Sportfonds-Kommission prüft die Gesuche und sorgt für den Vollzug der Beitragsleistungen.\*
 
-<sup>3</sup> Das Bildungsdepartement kann die Sport-Toto-Kommission ermächtigen, jährlich Beiträge von höchstens 75 Prozent des Fondsbestandes am Ende des Vorjahrs und Fr. 200 000.– im Einzelfall selbst auszurichten.
+<sup>3</sup> Das Bildungsdepartement kann die Sportfonds-Kommission ermächtigen, jährlich Beiträge von höchstens 75 Prozent des Fondsbestandes am 30. Juni des laufenden Jahres und Fr. 500 000.– im Einzelfall selbst auszurichten.\*
 
 ###### Art. 10 b) Ablehnung, Aussetzung und Rückforderung
 
-<sup>1</sup> Ist ein Gesuch abzulehnen oder sind Beitragsleistungen auszusetzen oder geleistete Beiträge zurückzufordern, gibt die Sport-Toto-Kommission der Gesuchstellerin oder dem Gesuchsteller schriftlich Bescheid.
+<sup>1</sup> Ist ein Gesuch abzulehnen oder sind Beitragsleistungen auszusetzen oder geleistete Beiträge zurückzufordern, gibt die Sportfonds-Kommission der Gesuchstellerin oder dem Gesuchsteller schriftlich Bescheid.\*
 
 <sup>2</sup> Sie weist die Gesuchstellerin oder den Gesuchsteller auf das Recht hin, eine anfechtbare Verfügung des Bildungsdepartementes nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^8] zu erwirken.
 
@@ -136,7 +141,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Art. 3 bis 6 und Art. 10 dieses Erlasses werden sachgemäss angewendet.
 
-<sup>3</sup> Regierung oder Bildungsdepartement können die Sport-Toto-Kommission zur Stellungnahme einladen oder die Gesuchstellerin oder den Gesuchsteller auf das Verfahren nach Art. 9 und 10 dieses Erlasses verweisen.
+<sup>3</sup> Regierung oder Bildungsdepartement können die Sportfonds-Kommission zur Stellungnahme einladen oder die Gesuchstellerin oder den Gesuchsteller auf das Verfahren nach Art. 9 und 10 dieses Erlasses verweisen.\*
 
 # (4.) IV. Schlussbestimmung
 
@@ -146,20 +151,42 @@ als Verordnung:[^2]
 
 nGS 43–152
 
+# Anhänge
+
+- [Anhang –: Beiträge für Projekte von mehr als Fr. 400 000.–](https://www.gesetzessammlung.sg.ch/api/annex_document_dictionaries/2652)
+
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 43–152 | 08.04.2008 | 01.01.2009 |
+| Erlasstitel | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Gliederungstitel 1. | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 1, Abs. 1 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
 | Art. 1, Abs. 1, b) | geändert | 2019-012 | 16.10.2018 | 01.01.2019 |
+| Art. 3, Abs. 1 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
 | Art. 3, Abs. 2, c<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 3, Abs. 2, c<sup>ter</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 3, Abs. 4 | eingefügt | 2020-022 | 07.04.2020 | 08.04.2020 |
 | Art. 3, Abs. 4 | geändert | 2020-055 | 30.06.2020 | 01.07.2020 |
 | Art. 3, Abs. 4 | geändert | --- | 30.06.2020 | 01.07.2021 |
+| Art. 3, Abs. 4 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 3a | eingefügt | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 4, Abs. 1, b<sup>bis</sup>) | eingefügt | 2021-072 | 31.08.2021 | 01.01.2022 |
 | Art. 4, Abs. 1, d) | geändert | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 4, Abs. 1, d) | geändert | 2019-059 | 03.09.2019 | 01.09.2019 |
+| Art. 4, Abs. 1, d) | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
 | Art. 4, Abs. 1, d<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
+| Art. 7, Abs. 1, b) | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 8 | Artikeltitel geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 8, Abs. 1 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 8, Abs. 2 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 9, Abs. 1 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 9, Abs. 2 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 9, Abs. 3 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 10, Abs. 1 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Art. 11, Abs. 3 | geändert | 2021-072 | 31.08.2021 | 01.01.2022 |
+| Anhang – | eingefügt | 2021-072 | 31.08.2021 | 01.01.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -175,6 +202,24 @@ nGS 43–152
 | 07.04.2020 | 08.04.2020 | Art. 3, Abs. 4 | eingefügt | 2020-022 |
 | 30.06.2020 | 01.07.2020 | Art. 3, Abs. 4 | geändert | 2020-055 |
 | 30.06.2020 | 01.07.2021 | Art. 3, Abs. 4 | geändert | --- |
+| 31.08.2021 | 01.01.2022 | Erlasstitel | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Gliederungstitel 1. | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 1, Abs. 1 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 3, Abs. 1 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 3, Abs. 4 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 3a | eingefügt | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 4, Abs. 1, b<sup>bis</sup>) | eingefügt | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 4, Abs. 1, d) | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 7, Abs. 1, b) | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 8 | Artikeltitel geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 8, Abs. 1 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 8, Abs. 2 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 9, Abs. 1 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 9, Abs. 2 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 9, Abs. 3 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 10, Abs. 1 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Art. 11, Abs. 3 | geändert | 2021-072 |
+| 31.08.2021 | 01.01.2022 | Anhang – | eingefügt | 2021-072 |
 
 [^1]: sGS 455.31.
 [^2]: In Vollzug ab 1. Januar 2009.
