@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "664.1"
 title: "Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/212117/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/252357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1911"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Vertrag zwischen den Kantonen Basel-Landschaft und
 Basel-Stadt über die gemeinsame Trägerschaft der
 Universität Basel
-Vom 27. Juni 2006 (Stand 1. Januar 2007)
+Vom 27. Juni 2006 (Stand 1. Januar 2022)
 Die Kantone Basel-Landschaft und Basel-Stadt vereinbaren:1)
 
 1 Allgemeine Bestimmungen
@@ -117,9 +117,15 @@ GS 36.0072
 
 664.1
 
+Die Universität kann Angebote im Bereich der Forschung, Lehre oder Dienstleistung im Auftrag eines einzelnen Vertragskantons führen.
 5
 
-Die Universität kann Angebote im Bereich der Forschung, Lehre oder Dienstleistung im Auftrag eines einzelnen Vertragskantons führen.
+§ 7a *
+Eigentümerstrategie
+1
+Die Regierungen beschliessen und veröffentlichen unter Berücksichtigung der
+jeweiligen kantonalen Vorgaben eine gemeinsame Eigentümerstrategie für die
+Universität.
 § 8
 Akademische Grade und Titel
 1
@@ -154,10 +160,6 @@ Bei denjenigen Objekten der Universitätsbibliothek, die vor dem 1. Januar
 1996 erworben wurden, gelangt § 9 Absatz 3 des vorliegenden Vertrags zur
 Anwendung. Über spätere Erwerbungen kann die Universität im Rahmen des
 Leistungsauftrags frei verfügen.
-§ 11
-Archivierung
-1
-Die Universität sorgt für die Archivierung ihrer Dokumente unter Berücksichtigung der Archivgesetzgebungen der Vertragskantone.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -166,6 +168,11 @@ GS 36.0072
 4
 
 664.1
+
+§ 11
+Archivierung
+1
+Die Universität sorgt für die Archivierung ihrer Dokumente unter Berücksichtigung der Archivgesetzgebungen der Vertragskantone.
 
 2 Zulassung zum Studium und Gebühren
 § 12
@@ -196,14 +203,7 @@ Die Universität erlässt eine Regelung über die Erhebung von Universitätsgeb�
 a.
 Die Gebühren tragen zur Deckung der Kosten der Universität bei und
 sind so zu bemessen, dass sie den Zugang zum Studium nicht beeinträchtigen.
-b.
-Die Höhe der Gebühren für Studierende orientiert sich an den Gebühren
-an anderen Hochschulen in der Schweiz. Die Höhe der Studiengebühren
-darf die gemäss der Interkantonalen Universitätsvereinbarung festgesetzte Höchstgrenze für Studiengebühren nicht überschreiten.
-c.
-Für Studierende, die ihren Wohnsitz im Sinne der Interkantonalen Universitätsvereinbarung ausserhalb der Vereinbarungskantone haben und für
-die kein Kanton oder Staat Lastenausgleichszahlungen leistet, kann die
-Universität höhere Studiengebühren bis hin zur Kostendeckung erheben.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0072
@@ -212,11 +212,21 @@ GS 36.0072
 
 664.1
 
-d.
+b.
 
+Die Höhe der Gebühren für Studierende orientiert sich an den Gebühren
+an anderen Hochschulen in der Schweiz. Die Höhe der Studiengebühren
+darf die gemäss der Interkantonalen Universitätsvereinbarung festgesetzte Höchstgrenze für Studiengebühren nicht überschreiten.
+Für Studierende, die ihren Wohnsitz im Sinne der Interkantonalen Universitätsvereinbarung ausserhalb der Vereinbarungskantone haben und für
+die kein Kanton oder Staat Lastenausgleichszahlungen leistet, kann die
+Universität höhere Studiengebühren bis hin zur Kostendeckung erheben.
 Erfolgt eine Zulassungsbeschränkung durch das Verfahren eines Aufnahme- oder Eignungstests, können dafür von den Studienanwärterinnen
 und Studienanwärtern Gebühren bis hin zur Kostendeckung verlangt werden.
 Leistungen im Bereich der universitären Aus- und Weiterbildung, Leistungen sozialer und kultureller Einrichtungen sowie die Nutzung der Infrastruktur der Universität sind kostendeckend in Rechnung zu stellen. Ausnahmen beschliesst der Universitätsrat.
+
+c.
+
+d.
 
 e.
 
@@ -241,14 +251,6 @@ Soziale und kulturelle Einrichtungen
 1
 Die Universität kann für ihre Angehörigen soziale und kulturelle Einrichtungen
 führen oder unterstützen.
-§ 18
-Anstellungsverhältnisse
-1
-Die Anstellungsverhältnisse mit den Mitarbeitenden der Universität werden
-durch öffentlich-rechtliche Verträge geregelt. Bei Vorliegen triftiger Gründe
-kann die Universität in Einzelfällen privatrechtliche Arbeitsverhältnisse begründen.
-2
-Der Universitätsrat regelt die Anstellungs- und Dienstverhältnisse. Die Eckwerte der Anstellungsbedingungen werden durch die Regierungen der Vertragskantone genehmigt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -258,8 +260,15 @@ GS 36.0072
 
 664.1
 
+§ 18
+Anstellungsverhältnisse
+1
+Die Anstellungsverhältnisse mit den Mitarbeitenden der Universität werden
+durch öffentlich-rechtliche Verträge geregelt. Bei Vorliegen triftiger Gründe
+kann die Universität in Einzelfällen privatrechtliche Arbeitsverhältnisse begründen.
+2
+Der Universitätsrat regelt die Anstellungs- und Dienstverhältnisse. Die Eckwerte der Anstellungsbedingungen werden durch die Regierungen der Vertragskantone genehmigt.
 3
-
 Die Universität stellt im Rahmen der von den Vertragskantonen dafür zur Verfügung gestellten Mittel die berufliche Vorsorge ihres Personals sicher. Über
 die Wahl der Vorsorgeinstitution entscheidet der Universitätsrat im Einverständnis mit dem Personal oder der allfälligen Arbeitnehmervertretung.
 4
@@ -292,7 +301,15 @@ kantonalen Legislaturperiode sieben Parlamentsmitglieder in die interparlamentar
 4
 Die interparlamentarische Geschäftsprüfungskommission konstituiert sich
 selbst.
-5
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+7
+
+664.1
+
 Die interparlamentarische Geschäftsprüfungskommission hat folgende Aufgaben und Befugnisse:
 a.
 Sie überprüft den Vollzug des Staatsvertrags und erstattet den Parlamenten Bericht.
@@ -302,18 +319,12 @@ c.
 Sie lässt sich vom Universitätsrat im Rahmen ihrer Zuständigkeiten rechtzeitig und umfassend informieren.
 d.
 Sie kann die Regierungen ersuchen, den Parlamenten der Vertragskantone Änderungen des Staatsvertrags oder besondere oberaufsichtsrechtliche Massnahmen zu beantragen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-7
-
-664.1
-
 e.
 Sie kann den Finanzkontrollen der Vertragskantone Aufträge erteilen.
 6
 Die Parlamente der Vertragskantone können ihr im Rahmen des Oberaufsichtsrechts gemeinsam weitere Zuständigkeiten und Kompetenzen übertragen.
+5
+
 § 21
 Regierungen der Vertragskantone
 1
@@ -322,6 +333,8 @@ Universität sicher. Ihnen obliegen insbesondere folgende Aufgaben, die sie
 durch übereinstimmende Beschlüsse wahrnehmen:
 a.
 Beschluss über den Leistungsauftrag zuhanden der Parlamente;
+abis. * Beschluss über die jährliche Aufteilung des verbleibenden Restdefizits
+gemäss § 33 Abs. 3;
 b.
 Wahl des Präsidenten bzw. der Präsidentin des Universitätsrats;
 c.
@@ -344,6 +357,15 @@ a.
 Für ein Mitglied des Universitätsrats besteht ein Vorschlagsrecht der Regenz.
 b.
 Das Präsidium wird von den beiden Regierungen gemeinsam bestimmt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+8
+
+664.1
+
 § 22
 Finanzaufsicht
 1
@@ -359,13 +381,6 @@ Ihre Berichterstattung richtet sich nach den Bestimmungen im Vertragskanton.
 4
 Zusätzlich unterbreiten die Finanzkontrollen ihren Bericht den Regierungen,
 dem Universitätsrat, dem Rektorat, den Spitaldirektionen und der Finanzkontrolle des anderen Vertragskantons.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-8
-
-664.1
 
 5 Organe der Universität und ihre Aufgaben
 § 23
@@ -393,25 +408,7 @@ Er besteht aus neun oder elf stimmberechtigten Mitgliedern und setzt sich zusamm
 Auf einen angemessenen Frauenanteil ist zu achten. Rektor bzw. Rektorin,
 Verwaltungsdirektor bzw. Verwaltungsdirektorin und Sekretär bzw. Sekretärin
 des Universitätsrates sind Mitglieder mit beratender Stimme.
-3
-Aus wichtigen Gründen können die Regierungen der Vertragskantone die von
-ihnen gewählten Mitglieder des Universitätsrats jederzeit abberufen. Der Präsident bzw. die Präsidentin kann durch übereinstimmende Beschlüsse der Regierungen abberufen werden.
-§ 25
-Aufgaben des Universitätsrates
-1
-Der Universitätsrat
-a.
-ist verantwortlich für die Umsetzung des Leistungsauftrags und die Einhaltung des Budgets;
-b.
-definiert in Absprache mit dem Rektorat und nach Anhörung der betroffe nen Fakultäten und der Regenz die strategische Ausrichtung und die Entwicklungsschwerpunkte der Universität;
-c.
-regelt die Organisation der Universität in einem Statut, das insbesondere
-die Zusammensetzung und Kompetenzen der verschiedenen universitären Organe und die Ausgestaltung der inneruniversitären Rechtswege
-festlegt;
-d.
-legt die Personalpolitik fest und unterbreitet den Regierungen der Vertragskantone die Eckwerte der Anstellungsbedingungen zur Genehmigung;
-e.
-überwacht die Qualität der Leistungen der Universität;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0072
@@ -420,8 +417,29 @@ GS 36.0072
 
 664.1
 
-f.
+Aus wichtigen Gründen können die Regierungen der Vertragskantone die von
+ihnen gewählten Mitglieder des Universitätsrats jederzeit abberufen. Der Präsident bzw. die Präsidentin kann durch übereinstimmende Beschlüsse der Regierungen abberufen werden.
+3
 
+§ 25
+Aufgaben des Universitätsrates
+1
+Der Universitätsrat
+a.
+ist verantwortlich für die Umsetzung des Leistungsauftrags und die Einhaltung des Budgets;
+b.
+definiert in Absprache mit dem Rektorat und nach Anhörung der betroffenen Fakultäten und der Regenz die strategische Ausrichtung und die Entwicklungsschwerpunkte der Universität;
+bbis. * definiert in Absprache mit dem Immobiliengremium die Immobilienstrategie der Universität;
+bter. * ist verantwortlich für die Bauherrenrolle bei Bauprojekten der Universität;
+c.
+regelt die Organisation der Universität in einem Statut, das insbesondere
+die Zusammensetzung und Kompetenzen der verschiedenen universitären Organe und die Ausgestaltung der inneruniversitären Rechtswege
+festlegt;
+d.
+legt die Personalpolitik fest und unterbreitet den Regierungen der Vertragskantone die Eckwerte der Anstellungsbedingungen zur Genehmigung;
+e.
+überwacht die Qualität der Leistungen der Universität;
+f.
 entscheidet
 1.
 nach Anhörung der entsprechenden Fakultäten und für die Medizinische Fakultät nach der Vorberatung im Strategischen Ausschuss
@@ -429,6 +447,7 @@ Medizin (SAM) über die Schaffung und Aufhebung von Extraordinariaten und Ordina
 2.
 nach Anhörung der entsprechenden Fakultäten über die Schaffung
 und Aufhebung von Studiengängen;
+g.
 ist Wahlbehörde für
 1.
 die Ordinarien und Extraordinarien nach Anhörung der Fakultäten
@@ -442,6 +461,17 @@ den Sekretär oder die Sekretärin des Universitätsrats;
 die Rekurskommission für Verfügungen aller inneruniversitären Instanzen;
 5.
 die Revisionsstelle;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+10
+
+664.1
+
+h.
+
 kann nach Anhörung der Fakultäten und für die Medizinische Fakultät
 nach Vorberatung im SAM die von ihm gewählten Personen aus wichtigen Gründen abberufen, resp. in der Medizinischen Fakultät die Professur aberkennen;
 erlässt die notwendigen Ordnungen, insbesondere
@@ -472,10 +502,11 @@ die Grundsätze für die sozialen und kulturellen Leistungen
 schliesst Vereinbarungen ab, insbesondere die Vereinbarung über die
 Aufgaben und Kompetenzen des gemeinsamen Steuerungsausschusses
 Medizin;
-
-g.
-
-h.
+stellt den Regierungen und den Finanzkontrollen der Vertragskantone
+den Revisionsbericht zu;
+erfüllt die weiteren Aufgaben, die ihm durch diesen Vertrag zugewiesen
+sind.
+Für Entscheide, Beschlüsse und Wahlen im Bereich der Medizin gilt § 31.
 
 i.
 
@@ -484,23 +515,7 @@ j.
 k.
 
 l.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-10
-
-664.1
-
 m.
-
-stellt den Regierungen und den Finanzkontrollen der Vertragskantone
-den Revisionsbericht zu;
-erfüllt die weiteren Aufgaben, die ihm durch diesen Vertrag zugewiesen
-sind.
-Für Entscheide, Beschlüsse und Wahlen im Bereich der Medizin gilt § 31.
-
 n.
 o.
 
@@ -518,13 +533,22 @@ Regenz
 1
 Die Regenz nimmt Stellung zu gesamtuniversitären akademischen Fragen
 sowie zu Entwicklungsschwerpunkten und Zielvorgaben.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+11
+
+664.1
+
 Sie wählt unter dem Vorbehalt der Genehmigung des Universitätsrats die Mitglieder des Rektorats mit Ausnahme des Verwaltungsdirektors bzw. der Verwaltungsdirektorin.
 3
 Sie hat bei der Wahl eines stimmberechtigten Mitglieds des Universitätsrates
 das Vorschlagsrecht an die Regierungen.
 4
 Sie wird angehört bei Änderungen des Universitätsstatuts.
+2
+
 § 28
 Fakultäten
 1
@@ -550,14 +574,6 @@ Universität über ihre Tätigkeit erarbeitet werden;
 b.
 das richtige und zweckmässige Funktionieren der Planungs-, Kontroll-,
 Steuerungs- und Berichtssysteme der Universität.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-11
-
-664.1
-
 § 30
 Rekurskommission
 1
@@ -569,6 +585,14 @@ Ihre Mitglieder werden vom Universitätsrat auf eine Amtsdauer von je vier
 Jahren gewählt und dürfen nicht der Universität angehören.
 3
 Die Leitung der Rekurskommission obliegt einer Gerichtspräsidentin oder einem Gerichtspräsidenten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+12
+
+664.1
 
 6 Medizin
 § 31
@@ -604,16 +628,7 @@ a.
 Beiträge der Vertragskantone;
 b.
 Beiträge des Bundes;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-12
-
-664.1
-
 c.
-
 Beiträge der Herkunftskantone von Studierenden aus Nicht-Vertragskantonen;
 d.
 nationale, europäische und andere internationale Förderungsmittel;
@@ -624,9 +639,17 @@ Entgelte für Leistungen an Dritte;
 g.
 Fonds, Schenkungen, Legate und weitere Drittmittel.
 2
-Für einmalige Investitionen können die Vertragskantone der Universität Darlehen zur Verfügung stellen.
+Für einmalige Investitionen können die Vertragskantone der Universität Darlehen oder Garantien zur Verfügung stellen. *
 3
 Dienstleistungen sind grundsätzlich mindestens kostendeckend und zu branchenüblichen Ansätzen zu erbringen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+13
+
+664.1
+
 § 33
 Finanzierungsbeiträge der Vertragskantone
 1
@@ -634,8 +657,21 @@ Grundlage für die Ermittlung der Beiträge der Vertragskantone bildet die Vollk
 2
 Die Vertragskantone finanzieren die Vollkosten ihrer Studierenden.
 3
-Das Restdefizit wird unter Berücksichtigung der Erträge der Universität und
-eines Standortvorteils berechnet und von den Vertragskantonen je zur Hälfte finanziert.
+Das Restdefizit wird auf der Basis der Vollkosten unter Abzug der Erträge der
+Universität einschliesslich der Beiträge der Vertragskantone gemäss Abs. 2 berechnet. Die Vertragskantone finanzieren das Restdefizit des jeweiligen Beitragsjahres nach Abzug eines Standortvorteils von 10 % zulasten des Kantons
+Basel-Stadt. Sie teilen das verbleibende Restdefizit im Verhältnis ihrer von der
+Eidgenössischen Finanzverwaltung (EFV) für das Vorjahr errechneten und publizierten Standardisierten Steuererträge (SSE) vor Ressourcenausgleich auf. *
+3bis
+Die Regierungen überprüfen die Höhe des Standortvorteils bei erheblichen
+und langfristig wirkenden Änderungen der örtlichen Ansiedlung der Universität
+oder in Folge des Einflusses anderweitiger standortbezogener Parameter. *
+3ter
+Sie überprüfen die Aufteilung des verbleibenden Restdefizits aufgrund der
+SSE, wenn sich der prozentuale Anteil eines Vertragskantons am verbleibenden Restdefizit über eine Leistungsperiode um mehr als 5 Prozentpunkte verändert. *
+3quater
+Sie können den Parlamenten mit Vorlage des Berichts zum Globalbeitrag
+eine Änderung der Höhe des Standortvorteils gemäss Abs. 3bis beziehungsweise eine Änderung der Aufteilung des verbleibenden Restdefizits gemäss
+Abs. 3ter beantragen. *
 4
 Die Regierungen der Vertragskantone einigen sich hinsichtlich der Detailregelungen.
 5
@@ -650,25 +686,28 @@ Die Universität kann aus Ertragsüberschüssen Rücklagen bilden. Diese sind
 offen auszuweisen.
 3
 Die Universität kann Verpflichtungen über die Dauer einer Leistungsauftragsperiode hinaus eingehen, sofern dafür keine Erhöhung des Globalbeitrags nötig ist. Benötigt sie neben dem Globalbeitrag zusätzliche ausserordentliche Mittel, beantragt sie den Regierungen der Vertragskantone ausserordentliche Beiträge gemäss den kantonalen Vorschriften.
-§ 35
-Rechnungswesen
-1
-Das Rechnungswesen der Universität wird nach anerkannten kaufmännischen Grundsätzen und den einschlägigen Regeln der Schweizerischen Universitätskonferenz geführt.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0072
 
-13
+14
 
 664.1
 
+§ 35
+Rechnungswesen
+1
+Die Universität wendet einen allgemein anerkannten Rechnungslegungsstandard an, der ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage vermittelt. Dabei beachtet sie die einschlägigen Regeln der Schweizerischen Hochschulkonferenz (SHK). *
 § 36
 Umgang mit Ertrags- und Aufwandüberschüssen
 1
-Erzielt die Universität einen Ertragsüberschuss, so wird dieser im Eigenkapital mittels Rücklagen oder freier Reserven auf die Folgejahre vorgetragen.
+Zur Wahrung der Entwicklungs- und Risikofähigkeit bildet und verwendet die
+Universität Eigenkapital gemäss den Vorgaben der Regierungen der Vertragskantone. *
 2
-Die Leistungsperioden sind jeweils ohne Verlustvortrag abzuschliessen.
+Erzielt die Universität einen Ertragsüberschuss, so wird dieser im Eigenkapital mittels Rücklagen oder freier Reserven auf die Folgejahre vorgetragen. *
+3
+Die Leistungsperioden sind grundsätzlich ohne Verlust abzuschliessen. *
 § 37
 Steuerfreiheit
 1
@@ -686,72 +725,8 @@ Staates und seines Personals.
 Aus Forderungen gegenüber der Universität, deren Ursachen vor dem 1. Januar 2007 gesetzt wurden und für die bis zu diesem Datum die Universität oder
 der Kanton Basel-Stadt haftbar waren, darf dem Kanton Basel-Landschaft keine finanzielle Belastung erwachsen, die über dessen ordentliche Beitragsleistungen hinausgeht.
 4
-Für per 31. Dezember 2006 vorhandene Mängel an Liegenschaften (zum Beispiel Asbest) bleibt der Kanton Basel-Stadt als Eigentümer direkt haftbar, sofern diese nicht durch die übliche Abnutzung oder den Gebrauch durch die Universität entstanden sind und es sich nicht um aus dem Immobilienfonds finanzierte Installationen handelt.
-
-8 Immobilien
-§ 39
-Liegenschaften
-1
-Die Vertragskantone tragen im Rahmen des Gesamtsbudgets der Universität
-gemeinsam die laufenden Kosten (betrieblicher Raumaufwand, Kosten für Unterhalt und Veränderung) für die von der Universität genutzten Liegenschaften
-sowie die Mietabgeltung für die von der Universität genutzten Liegenschaften
-im Eigentum eines Vertragskantons oder von Dritten.
-2
-Neuinvestitionen ausserhalb des Gesamtbudgets der Universität werden von
-den Kantonen grundsätzlich je zur Hälfte finanziert. Beiträge Dritter werden vor
-der Kostenaufteilung in Abzug gebracht.
-3
-Der Erwerb, die Veräusserung und der Neubau von Liegenschaften durch die
-Universität bedürfen der Genehmigung der Regierungen der Vertragskantone.
-Die entsprechenden Kompetenzen der Parlamente bleiben gewährleistet.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-14
-
-664.1
-
-4
-
-Die Regierungen der Vertragskantone prüfen Optionen von gemeinsamem
-Eigentum der Vertragskantone oder der Universität an den von der Universität
-genutzten Liegenschaften.
-5
-Eine gesonderte Vereinbarung enthält weitere Bestimmungen über die Liegenschaften. Der endgültige Abschluss der Vereinbarung obliegt den Regierungen der Vertragskantone.
-§ 40
-Immobilienfonds
-1
-Der Unterhalt und die Veränderungen der Liegenschaften werden vollständig
-aus einem von der Universität zu führenden, zweckgebundenen Fonds (Immobilienfonds) finanziert. Die Universität führt über den Immobilienfonds separat
-Rechnung und weist diese im Jahresbericht aus.
-2
-Die Regierungen der Vertragskantone legen den Anteil des Globalbeitrags,
-der dem Immobilienfonds zugeführt wird, im Leistungsauftrag fest.
-3
-Der Universitätsrat entscheidet im Rahmen der strategischen Ausrichtung der
-Universität und der Zweckbestimmung des Immobilienfonds über die Verwendung des Fonds.
-4
-Soweit die Mittel nicht für die Finanzierung von Unterhalt und Veränderungen
-benötigt werden, kann der Universitätsrat den Regierungen der Vertragskantone auch Erwerb und Neubau von Liegenschaften aus dem Immobilienfonds beantragen.
-5
-Als beratendes Gremium bestellt der Universitätsrat eine Fachkommission.
-Deren Zusammensetzung und Aufgaben regelt die Vereinbarung gemäss
-§ 39 Absatz 5.
-6
-Subventionen des Bundes für Investitionen der Universität fliessen in den Immobilienfonds, soweit die Vorhaben aus den Mitteln des Immobilienfonds finanziert wurden.
-7
-In der Vereinbarung gemäss § 39 Absatz 5 konkretisieren die Regierungen
-der Vertragskantone die Bestimmungen über den Immobilienfonds.
-
-9 Verwaltungsverfahren und Verwaltungsrechtspflege
-§ 41
-Verwaltungsverfahren und Verwaltungsrechtspflege
-1
-Für das Verwaltungsverfahren, namentlich den Erlass von Verfügungen, gilt
-das Recht des Kantons Basel-Stadt.
-2
-Die Verfügungen der universitären Instanzen können bei der Rekurskommission angefochten werden.
+Für per 31. Dezember 2006 vorhandene Mängel an Liegenschaften (zum Beispiel Asbest) bleibt der Kanton Basel-Stadt als Eigentümer direkt haftbar, sofern diese nicht durch die übliche Abnutzung oder den Gebrauch durch die Universität entstanden sind und es sich nicht um durch die Universität finanzierte
+Installationen handelt. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -761,22 +736,113 @@ GS 36.0072
 
 664.1
 
+8 Immobilien
+§ 39
+Liegenschaften
+1
+Die Vertragskantone tragen im Rahmen des Gesamtbudgets der Universität
+gemeinsam: *
+a. * die Mietabgeltungen für Liegenschaften im Eigentum eines Vertragskantons oder Dritter einschliesslich der Aufwendungen der Universität für den
+Mieterausbau und dessen Unterhalt;
+b. * die Kosten des Unterhalts und von Veränderungen in Liegenschaften im
+Eigentum der Universität;
+c. * die laufenden Kosten des Betriebs der von der Universität genutzten Liegenschaften und der Finanzierung der Liegenschaften im Eigentum der
+Universität.
+2
+Investitionen werden grundsätzlich finanziert: *
+a. * bei Liegenschaften im Eigentum der Universität durch paritätische Beiträge, im Falle der Fremdfinanzierung paritätische Garantien der Vertragskantone;
+b. * bei Liegenschaften im Eigentum eines Vertragskantons durch diesen
+selbst.
+2bis
+Die Regierungen können gemeinsame Investitionen in Liegenschaften für
+die Universität und Miteigentum der Vertragskantone daran prüfen. *
 3
+Der Erwerb und der Neubau von Liegenschaften durch die Universität ausserhalb des Gesamtbudgets sowie die Veräusserung von Liegenschaften durch
+die Universität bedürfen der Genehmigung der Regierungen der Vertragskantone. Die entsprechenden Kompetenzen der Parlamente bleiben gewährleistet. *
+4
+…*
+5
+Die Regierungen der Vertragskantone schliessen zur Ausgestaltung des Immobilienwesens eine Vereinbarung ab. *
+§ 40
+Mittelverwendung *
+1
+Die Universität führt eine separate Immobilienrechnung (Spartenrechnung)
+über alle Immobilienkosten. Die Immobilienrechnung wird im Jahresbericht
+ausgewiesen. *
+2
+Die Regierungen der Vertragskantone legen den Anteil des Globalbeitrags,
+der dem Immobilienwesen zugeführt wird, im Leistungsauftrag fest. *
+3
+Der Universitätsrat entscheidet im Rahmen der strategischen Ausrichtung der
+Universität über die Verwendung der dem Immobilienwesen zugeführten Mittel.
+Er berücksichtigt dabei die Empfehlungen des Immobiliengremiums. *
+4
+…*
+5
+…*
+* Änderungstabellen am Schluss des Erlasses
 
+GS 36.0072
+
+16
+
+664.1
+
+Subventionen des Bundes für Investitionen der Universität fliessen in die Immobilienrechnung ein. *
+7
+In der Vereinbarung gemäss § 39 Abs. 5 konkretisieren die Regierungen der
+Vertragskantone die Bestimmungen über die Immobilienrechnung. *
+6
+
+§ 40a * Immobiliengremium
+1
+Die Regierungen der Vertragskantone setzen gemeinsam mit dem Universitätsrat ein Fachgremium Immobilien (Immobiliengremium) ein.
+2
+Das Immobiliengremium setzt sich paritätisch aus mindestens 2 Fachpersonen jedes Vertragskantons und der Universität zusammen. Die Leitung obliegt
+alternierend den Vertragskantonen.
+3
+Es berät den Universitätsrat und die Regierungen der Vertragskantone in
+strategie- und kostenrelevanten Immobiliengeschäften der Universität und gibt
+hierzu Empfehlungen ab. Es geniesst hierfür ein umfassendes Einsichtsrecht in
+sämtliche Immobiliengeschäfte der Universität.
+4
+Es sorgt für die Abstimmung und Koordination der Interessen zwischen den
+beiden Trägerkantonen und der Universität.
+5
+In der Vereinbarung gemäss § 39 Abs. 5 konkretisieren die Regierungen der
+Vertragskantone die näheren Bestimmungen über das Immobiliengremium.
+
+9 Verwaltungsverfahren und Verwaltungsrechtspflege
+§ 41
+Verwaltungsverfahren und Verwaltungsrechtspflege
+1
+Für das Verwaltungsverfahren, namentlich den Erlass von Verfügungen, gilt
+das Recht des Kantons Basel-Stadt.
+2
+Die Verfügungen der universitären Instanzen können bei der Rekurskommission angefochten werden.
+3
 Entscheide der Rekurskommission in Examenssachen sind endgültig. Die übrigen Verfügungen können nach den allgemeinen Bestimmungen über die Verwaltungsrechtspflege des Kantons Basel-Stadt an dessen Verwaltungsgericht
 weitergezogen werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+17
+
+664.1
 
 10 Schluss- und Übergangsbestimmungen
 § 42
 Ausserkraftsetzung bisheriger Bestimmungen
 1
-Dieser Vertrag ersetzt den bisherigen Vertrag vom 30. März 1994 1) zwischen
+Dieser Vertrag ersetzt den bisherigen Vertrag vom 30. März 19942) zwischen
 den Kantonen Basel-Stadt und Basel-Landschaft über die Beteiligung des
 Kantons Basel-Landschaft an der Universität Basel (Universitätsvertrag) sowie
-den Vertrag vom 25./23. September 20032) über die Ausleihe von Liegenschaften im Eigentum des Kantons Basel-Stadt an die Universität und die finanzielle
+den Vertrag vom 25./23. September 20033) über die Ausleihe von Liegenschaften im Eigentum des Kantons Basel-Stadt an die Universität und die finanzielle
 Beteiligung am Unterhalt und an Veränderungen der von der Universität genutzten Liegenschaften (Immobilienvertrag).
 2
-Aufgehoben wird zudem § 16 Absatz 2 des Vertrages vom 16. Februar 19983)
+Aufgehoben wird zudem § 16 Absatz 2 des Vertrages vom 16. Februar 19984)
 zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitätskinderspital beider Basel (Kinderspitalvertrag).
 § 43
 Subsidiäres Recht
@@ -786,36 +852,37 @@ Regelung enthalten, findet subsidiär und sinngemäss das Recht des Sitzkantons 
 § 44
 Übergangsbestimmungen betreffend Finanzierung
 1
-Der Kanton Basel-Landschaft erhält gemäss § 33 Absatz 3 des vorliegenden
-Vertrags eine standortbezogene finanzielle Ermässigung zu Lasten des
-Standortkantons. Diese Ermässigung berechnet sich auf der Basis des Restdefizits und beträgt 10%. Nach zehn Jahren reduziert sie sich auf 5%.
+…*
 2
-Der Kostenbeitrag des Kantons Basel-Landschaft an die Universität wird für
-2007 auf maximal 127.5 Millionen Franken fixiert.
+…*
 3
-Das Kostendach gemäss Absatz 2 für den Kanton Basel-Landschaft wird
-durch einen zeitlich befristeten, durch Basel-Stadt zu tragenden höheren Anteil
-am Restdefizit sichergestellt. Die Abfederung dauert sieben Jahre. Sie ist linear
-abnehmend.
+…*
+4
+Zur Vorfinanzierung der Beiträge des Bundes gemäss dem Universitätsförderungsgesetz stellen die beiden Trägerkantone der Universität per 1. Januar
+2007 ein unverzinsliches Darlehen aus dem Verwaltungsvermögen von je 30
+Millionen Franken zur Verfügung. Die Regierungen der Vertragskantone
+schliessen eine Darlehensvereinbarung ab.
+§ 44a *
 
-1) GS 32.186, SGS 664.1
-2) GS 35.195, SGS 664.12
-3) GS 33.272, SGS 932.4
+Übergangsbestimmungen betreffend Auflösung des Immobilienfonds
+1
+Im Hinblick auf die Auflösung des Immobilienfonds veranlassen die Regierungen der Vertragskantone die Durchführung einer externen Due Diligence-Prüfung bis Ende 2023.
+2
+Über die Zuweisung der Mittel des Immobilienfonds an die Universität und die
+Vertragskantone entscheiden die Regierungen der Vertragskantone nach Vorliegen der Ergebnisse der Due Diligence-Prüfung.
+
+2) GS 32.186, SGS 664.1
+3) GS 35.195, SGS 664.12
+4) GS 33.272, SGS 932.4
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0072
 
-16
+18
 
 664.1
 
-4
-
-Zur Vorfinanzierung der Beiträge des Bundes gemäss dem Universitätsförderungsgesetz stellen die beiden Trägerkantone der Universität per 1. Januar
-2007 ein unverzinsliches Darlehen aus dem Verwaltungsvermögen von je 30
-Millionen Franken zur Verfügung. Die Regierungen der Vertragskantone
-schliessen eine Darlehensvereinbarung ab.
 § 45
 Eröffnungsbilanz
 1
@@ -834,59 +901,20 @@ Die Regierungen der Vertragskantone bezeichnen im Streitfall je eine Richterin o
 § 47
 Vertragsbeginn und Ende
 1
-Nach der Genehmigung des Vertrags durch die Parlamente der Vertragskantone1) und nach Annahme in allfälligen Volksabstimmungen sowie nach der
+Nach der Genehmigung des Vertrags durch die Parlamente der Vertragskantone5) und nach Annahme in allfälligen Volksabstimmungen sowie nach der
 Genehmigung des ersten Leistungsauftrags durch die Parlamente bestimmen
 die Regierungen der Vertragskantone im gegenseitigen Einvernehmen den
-Zeitpunkt des Inkrafttretens des Vertrags2).
+Zeitpunkt des Inkrafttretens des Vertrags6).
 2
-Der Vertrag gilt ab Inkrafttreten für zwei Leistungsauftragsperioden fest. Anschliessend ist er jeweils auf das Ende einer Leistungsauftragsperiode kündbar. Einigen sich die Vertragskantone nach Ablauf einer Leistungsauftragsperiode nicht auf einen neuen Leistungsauftrag, ist er auf das Ende eines Kalen derjahres kündbar. Die Kündigungsfrist beträgt zwei Jahre.
-
-1) Vom Landrat am 13. Dezember 2006 genehmigt.
-2) Vom Regierungsrat am 27. März 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-17
-
-664.1
-
+Der Vertrag gilt ab Inkrafttreten für zwei Leistungsauftragsperioden fest. Anschliessend ist er jeweils auf das Ende einer Leistungsauftragsperiode kündbar. Einigen sich die Vertragskantone nach Ablauf einer Leistungsauftragsperiode nicht auf einen neuen Leistungsauftrag, ist er auf das Ende eines Kalenderjahres kündbar. Die Kündigungsfrist beträgt zwei Jahre.
 3
-
 Im Falle der Kündigung einigen sich die Regierungen der Vertragskantone
 über die Modalitäten der Auflösung der gemeinsamen Trägerschaft der Universität Basel. Dabei ist den bestehenden Verpflichtungen und den Anteilen der
 von den Kantonen eingebrachten Güter Rechnung zu tragen. Ein allfälliger
 Auflösungs- und Liquidationserlös wird gemäss dem effektiven Finanzierungsanteil zwischen den Vertragskantonen aufgeteilt.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0072
-
-664.1
-
-18
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-27.06.2006
-
-01.01.2007
-
-Erlass
-
-Erstfassung
-
-GS 36.0072
+5) Vom Landrat am 13. Dezember 2006 genehmigt.
+6) Vom Regierungsrat am 27. März 2007 rückwirkend auf den 1. Januar 2007 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -896,10 +924,446 @@ GS 36.0072
 
 19
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+27.06.2006
+
+01.01.2007
+
+Erlass
+
+Erstfassung
+
+GS 36.0072
+
+25.05.2021
+
+01.01.2022
+
+§ 7a
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 21 Abs. 1, Bst. abis.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 25 Abs. 1, Bst. bbis.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 25 Abs. 1, Bst. bter.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 32 Abs. 2
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3bis
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3ter
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 33 Abs. 3quater
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 36 Abs. 2
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 36 Abs. 3
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 38 Abs. 4
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1, Bst. a.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1, Bst. b.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 1, Bst. c.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2, Bst. a.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2, Bst. b.
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 2bis
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 3
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 4
+
+aufgehoben
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 39 Abs. 5
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40
+
+Titel geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 1
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 2
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 3
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 4
+
+aufgehoben
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 5
+
+aufgehoben
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 6
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40 Abs. 7
+
+geändert
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 40a
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 44 Abs. 1
+
+aufgehoben
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 44 Abs. 2
+
+aufgehoben
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+§ 44 Abs. 3
+
+aufgehoben
+
+GS 2022.002
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+664.1
+
+20
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+25.05.2021
+
+01.01.2022
+
+§ 44a
+
+eingefügt
+
+GS 2022.002
+
+25.05.2021
+
+01.01.2022
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2022.002
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+664.1
+
+21
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -917,14 +1381,422 @@ Erstfassung
 
 GS 36.0072
 
+§ 7a
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 21 Abs. 1, Bst. abis.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 25 Abs. 1, Bst. bbis.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 25 Abs. 1, Bst. bter.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 32 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 33 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 33 Abs. 3bis
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 33 Abs. 3ter
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 33 Abs. 3quater
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 35 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 36 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 36 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 36 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 38 Abs. 4
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 39 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 39 Abs. 1, Bst. a.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 39 Abs. 1, Bst. b.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 39 Abs. 1, Bst. c.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 39 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 39 Abs. 2, Bst. a.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 39 Abs. 2, Bst. b.
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 39 Abs. 2bis
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 39 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 39 Abs. 4
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2022.002
+
+§ 39 Abs. 5
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 40
+
+25.05.2021
+
+01.01.2022
+
+Titel geändert
+
+GS 2022.002
+
+§ 40 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 40 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 40 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 40 Abs. 4
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2022.002
+
+§ 40 Abs. 5
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2022.002
+
+§ 40 Abs. 6
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 40 Abs. 7
+
+25.05.2021
+
+01.01.2022
+
+geändert
+
+GS 2022.002
+
+§ 40a
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+§ 44 Abs. 1
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2022.002
+
+§ 44 Abs. 2
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2022.002
+
+§ 44 Abs. 3
+
+25.05.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2022.002
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0072
 
+664.1
+
+22
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 44a
+
+25.05.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2022.002
+
+Anhang 1
+
+25.05.2021
+
+01.01.2022
+
+Name und Inhalt geändert
+
+GS 2022.002
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0072
+
+Vademecum SGS 664.1
+
 Erlasstitel:
 
-Vertrag zwischen den Kantonen Basel-Landschaft und
-Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel
+Vertrag zwischen den Kantonen Basel-Landschaft und BaselStadt über die gemeinsame Trägerschaft der Universität Basel
 
 SGS-Nr.
 
@@ -934,21 +1806,31 @@ GS-Nr.
 
 36.72
 
-Erlassdatum 27. Juni 2006 (LRV 2006-179)
+Erlassdatum
+
+27.06.2006 (2006/179, Gemeinsame Trägerschaft der Universität
+Basel, vom Landrat zuhanden der Volksabstimmung genehmigt am
+13.12.2006, in der Volksabstimmung vom 11.03.2007 angenommen)
+
 In Kraft seit
 
-1. Januar 2007
+01.01.2007
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+25.05.2021 2022.023
 
-Bemerkungen
+In Kraft seit Bemerkungen
+01.01.2022 2021/349, Teilrevision des Vertrags, vom
+Landrat genehmigt am 21.10.2021, vom
+Grossen Rat genehmigt am 27.10.2021
+
+1/1
