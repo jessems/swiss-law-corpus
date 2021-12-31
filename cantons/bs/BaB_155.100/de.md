@@ -3,358 +3,305 @@ jurisdiction: "BS"
 number: "BaB 155.100"
 title: "Reglement über die Organisation der E. Zünfte der Stadt Basel"
 lang: "de"
-version: "1991-04-28"
-source: "https://www.lexfind.ch/tolv/186586/de"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.100/versions/5339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5078"
-format: "pdf"
+format: "lexwork"
 ---
-
-Zünfte: Reglement
 
 BaB 155.100
 
 Reglement über die Organisation der E. Zünfte der Stadt Basel
+
 (Zunftordnung)
-Vom 20. Februar 1990 (Stand 28. April 1991)
+
+Vom 20. Februar 1990 (Stand 1. Januar 2022)
+
 Der Bürgerrat der Stadt Basel,
-gestützt auf § 5 des Ausscheidungsvertrages vom 6. Juni 1876 1), § 21 Abs. 1 lit. c des Gemeindegesetzes vom 17. Oktober 1984 2) und § 34 der Gemeindeordnung der Bürgergemeinde der Stadt Basel
-vom 22. Oktober 1985 3),
+
+gestützt auf § 5 des Ausscheidungsvertrages vom 6. Juni 1876[^1], § 21 Abs. 1 lit. c des Gemeindegesetzes vom 17. Oktober 1984[^2] und § 34 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985[^3],
+
 erlässt folgendes Reglement über die Organisation der Zünfte der Stadt Basel (Zunftordnung):
 
-I. Zweck der Zünfte
-§ 1
-Als Zeugen des wirtschaftlich-politischen Werdens der Stadt Basel fördern die Zünfte in ihren überkommenen Formen einen aktiven Bürgersinn und ein Bewusstsein der Verantwortlichkeit für Basel.
-Sie unterstützen die auf das Gedeihen des städtischen Gemeinwesens gerichteten Tätigkeiten, und sie
-pflegen die Geselligkeit.
-1
-
-II. Bestand der Zünfte
-§ 2
-In der Stadt Basel bestehen folgende Zünfte:
-Zunft zum Schlüssel, Zunft zu Hausgenossen, Zunft zu Weinleuten, Zunft zu Safran, Zunft zu Rebleuten, Zunft zu Brotbecken, Zunft zu Schmieden, Zunft zu Schuhmachern, Zunft zu Gerbern, Zunft zu
-Schneidern, Zunft zu Kürschnern, Zunft zu Gartnern, Zunft zu Metzgern, Zunft zu Spinnwettern,
-Zunft zum Goldenen Stern, Zunft zum Himmel, Zunft zu Webern, Zunft zu Fischern, Zunft zu
-Schiffleuten, Akademische Zunft.
-2
-Dieser Bestand kann mit Genehmigung des Bürgerrates verändert werden.
-1
-
-III. Mitgliedschaft
-§ 3
-
-Aufnahme
-
-In eine Zunft kann jeder männliche und wohlbeleumdete Bürger der Stadt Basel aufgenommen werden, der das 18. Altersjahr zurückgelegt hat, nicht entmündigt ist und nicht bereits einer andern Zunft,
-ausgenommen die Akademische Zunft, angehört.
-2
-Eine Zunft kann durch Beschluss der Zunftversammlung Frauen den Männern gleichstellen. In diesem Fall gelten die in diesem Reglement umschriebenen Rechte und Pflichten von Zunftbrüdern und
-Vorgesetzten auch für Frauen.
-3
-Über die Aufnahme entscheidet der Vorstand auf schriftliches Gesuch des Bewerbers hin, das an den
-Meister oder den Schreiber zu richten ist.
-4
-Für die Aufnahme ist eine Gebühr von höchstens Fr. 200.- an die Zunftkasse zu entrichten; weitere
-finanzielle Leistungen dürfen für die Aufnahme nicht verlangt werden.
-1
-
-1)
-2)
-3)
-
-BaB 172.200.
-SG 170.100.
-BaB 111.100.
-
-1
-
-Zünfte: Reglement
-
-§ 4
-
-BaB 155.100
-
-Wahl der Zunft
-
-Eine Zunft soll vornehmlich diejenigen Bewerber, die ihr nach Beruf oder Gewerbe am nächsten stehen, sodann die Nachkommen von Zunftbrüdern aufnehmen. Nach ihrem Ermessen und ihren Möglichkeiten berücksichtigt sie auch andere Bewerber.
-2
-Voraussetzung für die Aufnahme in die Akademische Zunft ist ein akademisches Studium. Einem
-akademischen Studium gleichgestellt ist die Ernennung zum Ehrendoktor durch eine allgemein anerkannte Universität.
-3
-Die Zunftversammlung kann beschliessen, dass die Zahl der Angehörigen der Zunft eine bestimmte
-Grenze nicht überschreiten darf, wenn sonst ein gedeihliches Leben der Zunft beeinträchtigt würde;
-dieser Beschluss unterliegt der Genehmigung durch den Bürgerrat.
-1
-
-§ 5
-1
-2
-
-Austritt
-
-Der Austritt aus der Zunft ist schriftlich an den Meister oder an den Schreiber zu richten.
-Der Austritt wird auf Ende des dritten Monats nach Eingang des Austrittschreibens wirksam.
-
-§ 6
-
-Streichung
-
-Mit dem Wegfall der Voraussetzungen für die Aufnahme nach § 3 erlischt die Mitgliedschaft; der
-Vorstand kann jedoch einem Entmündigten gestatten, weiter der Zunft anzugehören.
-2
-Zunftbrüder, deren Adresse geändert hat und die nicht innert Jahresfrist dem Meister oder dem
-Schreiber ihrer Zunft die neue Adresse mitteilen, sowie Zunftbrüder, die dauernd in Ausland verzogen
-sind, können vom Vorstand aus der Liste der Zunftangehörigen gestrichen werden.
-1
-
-IV. Rechte und Pflichten der Zunftbrüder
-§ 7
-
-Stimm- und Wahlrecht
-
-Jeder Zunftbruder ist teilnahmeberechtigt an den Zunftversammlungen und hat dort Stimm- und
-Wahlrecht.
-2
-Jeder Zunftbruder ist in den Vorstand wählbar, doch dürfen Verwandte und Verschwägerte in aufund absteigender Linie und Brüder nicht gleichzeitig Mitglieder des Vorstandes sein.
-3
-Die Mehrheit der Vorgesetzten soll Wohnsitz im Kanton Basel-Stadt haben. 4)
-4
-... 5)
-1
-
-§ 8
-
-Einberufung der Zunftversammlung
-
-Zur Behandlung der vorliegenden Geschäfte beruft der Meister oder der Vorstand Versammlungen
-der Zunftbrüder ein.
-2
-Eine Zunftversammlung ist binnen drei Monaten auch durchzuführen, wenn ein Zehntel der Zunftbrüder, mindestens jedoch zwanzig, dies unter Angabe der Verhandlungsgegenstände unterschriftlich
-verlangt.
-3
-Zunftversammlungen sind unter Mitteilung der Verhandlungsgegenstände durch persönliche und
-schriftliche Einladung an die Zunftbrüder einzuberufen.
-4
-Sendungen an die letzte dem Meister oder Schreiber der Zunft bekanntgegebene Adresse gelten als
-richtig zugestellt.
-1
+# I. Zweck der Zünfte
 
-§ 9
+###### § 1
 
-Leitung der Versammlung
+<sup>1</sup> Als Zeugen des wirtschaftlich-politischen Werdens der Stadt Basel fördern die Zünfte in ihren überkommenen Formen einen aktiven Bürgersinn und ein Bewusstsein der Verantwortlichkeit für Basel. Sie unterstützen die auf das Gedeihen des städtischen Gemeinwesens gerichteten Tätigkeiten, und sie pflegen die Geselligkeit.
 
-Die Zunftversammlung wird vom Meister oder im Falle seiner Verhinderung vom Statthalter geleitet.
-Die Versammlung kann indessen in offener Abstimmung und mit einfachem Mehr für die ganze Versammlung oder für einzelne Geschäfte einen Tagespräsidenten wählen.
-1
-2
+# II. Bestand der Zünfte
 
-4)
-5)
+###### § 2
 
-§ 7 Abs. 3 geändert durch BB vom 12. 3. 1991 (wirksam seit 5. 4. 1991).
-§ 7 Abs. 4 gestrichen durch BB vom 16. 4. 1991 (wirksam seit 21. 4. 1991).
+<sup>1</sup> In der Stadt Basel bestehen folgende Zünfte:
 
-2
+Zunft zum Schlüssel, Zunft zu Hausgenossen, Zunft zu Weinleuten, Zunft zu Safran, Zunft zu Rebleuten, Zunft zu Brotbecken, Zunft zu Schmieden, Zunft zu Schuhmachern, Zunft zu Gerbern, Zunft zu Schneidern, Zunft zu Kürschnern, Zunft zu Gartnern, Zunft zu Metzgern, Zunft zu Spinnwettern, Zunft zum Goldenen Stern, Zunft zum Himmel, Zunft zu Webern, Zunft zu Fischern, Zunft zu Schiffleuten, Akademische Zunft.
 
-Zünfte: Reglement
+<sup>2</sup> Dieser Bestand kann mit Genehmigung des Bürgerrates verändert werden.
 
-§ 10
+# III. Mitgliedschaft
 
-BaB 155.100
+###### § 3 Aufnahme
 
-Abstimmungen
+<sup>1</sup> In eine Zunft kann jede wohlbeleumdete Person aufgenommen werden, die das 18. Altersjahr zurückgelegt hat, das Bürgerrecht der Stadt Basel besitzt, nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht und nicht bereits einer andern Zunft, ausgenommen die Akademische Zunft, angehört. \*
 
-Abstimmungen erfolgen offen, wenn nicht die Zunftversammlung mit einfachem Mehr schriftliche
-Abstimmung beschliesst; in diesem Fall gelten für die Auszählung der Stimmen die Vorschriften von
-§ 11 betreffend Wahlen.
-2
-Der Vorsitzende, der als Zunftbruder ebenfalls stimmberechtigt ist, gibt im Falle der Stimmengleichheit den Stichentscheid.
-1
+<sup>2</sup> … \*
 
-§ 11
+<sup>3</sup> Über die Aufnahme entscheidet der Vorstand auf schriftliches Gesuch der bewerbenden Person hin, das an die Meisterin bzw. den Meister oder die Schreiberin bzw. den Schreiber zu richten ist. \*
 
-Wahlen
+<sup>4</sup> Für die Aufnahme ist eine Gebühr von höchstens Fr. 200.- an die Zunftkasse zu entrichten; weitere finanzielle Leistungen dürfen für die Aufnahme nicht verlangt werden.
 
-Die Wahlen werden geheim durchgeführt; vorbehalten bleibt § 12.
-Der Vorsitzende schlägt der Versammlung die Stimmenzähler und einen Schreiber vor; werden aus
-der Mitte der Versammlung dafür andere Zunftbrüder vorgeschlagen, so bestimmt die Versammlung
-in offener Abstimmung.
-3
-Die Stimmenzähler teilen die Wahlzettel aus, ziehen sie nach Ausfüllung durch die Zunftbrüder wieder ein und zählen sie.
-4
-Gewählt ist, wer das absolute Mehr erreicht, wobei ungültige Stimmen und leere Stimmzettel bei der
-Berechnung des absoluten Mehr von der Gesamtzahl der eingegangenen Stimmzettel abgezogen werden.
-5
-Ergibt der erste Wahlgang kein absolutes Mehr, so wird ein zweiter Wahlgang durchgeführt, bei dem
-nur wählbar ist, wer im ersten Wahlgang Stimmen erhalten hat.
-6
-Wird auch im zweiten Wahlgang das absolute Mehr nicht erreicht, so findet ein dritter Wahlgang
-statt, bei dem wählbar ist, wer auch im zweiten Walgang wählbar war, und bei dem das relative Mehr,
-bei Stimmengleichheit das Los, entscheidet.
-7
-Mehrere gleichartige Wahlen, insbesondere die Wahl mehrerer Vorgesetzter, müssen zusammen vor genommen werden. Das absolute Mehr wird dann ermittelt aus der Zahl der Stimmzettel, die wenigs tens den Namen eines Wählbaren enthalten. Enthält ein Wahlzettel mehr Namen als Personen zu wählen sind, so werden die am Schluss überschiessenden nicht gezählt. Der gleiche Name wird nur einmal
-gezählt. Sollten mehr Personen, als zu wählen sind, das absolute Mehr erreichen, entscheidet unter den
-Verbleibenden das relative Mehr oder bei Stimmengleichheit das Los.
-8
-Die ganze Wahlhandlung wird im Zunftprotokoll festgehalten, vom Vorsitzenden und von den Stimmenzählern unterschrieben, und das Ergebnis ist innert zehn Tagen dem Bürgerrat unter Angabe der
-jeweiligen Amtsdauer der Gewählten zu melden. 6)
-1
-2
+###### § 4 Wahl der Zunft
 
-§ 12
+<sup>1</sup> Eine Zunft soll vornehmlich diejenigen Bewerbenden, die ihr nach Beruf oder Gewerbe am nächsten stehen, sodann deren Nachkommen aufnehmen. Nach ihrem Ermessen und ihren Möglichkeiten berücksichtigt sie auch andere Bewerbende. \*
 
-Offene Wahl
+<sup>2</sup> Voraussetzung für die Aufnahme in die Akademische Zunft ist ein akademisches Studium. Einem akademischen Studium gleichgestellt ist die Ernennung zur Ehrendoktorin oder zum Ehrendoktor durch eine allgemein anerkannte Universität. \*
 
-Wenn nicht mehr Kandidaten vorgeschlagen sind, als gewählt werden können, kann die Zunftversammlung mit zwei Dritteln der Stimmen offene Wahl beschliessen.
-2
-Bei offener Wahl ist über jeden Kandidaten einzeln abzustimmen; im Übrigen gelten sinngemäss die
-Vorschriften von § 11.
-1
+<sup>3</sup> Die Zunftversammlung kann beschliessen, dass die Zahl der Angehörigen der Zunft eine bestimmte Grenze nicht überschreiten darf, wenn sonst ein gedeihliches Leben der Zunft beeinträchtigt würde; dieser Beschluss unterliegt der Genehmigung durch den Bürgerrat.
 
-V. Vorstand
-§ 13
+###### § 5 Austritt
 
-Wahl und Grösse
+<sup>1</sup> Der Austritt aus der Zunft ist schriftlich an die Meisterin bzw. den Meister oder an die Schreiberin bzw. den Schreiber zu richten. \*
 
-Die Zunftbrüder jeder Zunft wählen aus ihrer Mitte einen Vorstand, bestehend aus sieben bis zehn
-Vorgesetzten, und daraus den Meister.
-1
+<sup>2</sup> Der Austritt wird auf Ende des dritten Monats nach Eingang des Austrittschreibens wirksam.
 
-§ 14
-1
-2
+###### § 6 Streichung
 
-6)
+<sup>1</sup> Mit dem Wegfall der Voraussetzungen für die Aufnahme nach § 3 erlischt die Mitgliedschaft; der Vorstand kann jedoch einer unter umfassender Beistandschaft stehenden Person gestatten, weiter der Zunft anzugehören. \*
 
-Amtsdauer
+<sup>2</sup> Zunftmitglieder, deren Adresse geändert hat und die nicht innert Jahresfrist der Meisterin bzw. dem Meister oder der Schreiberin bzw. dem Schreiber ihrer Zunft die neue Adresse mitteilen, sowie Zunftmitglieder, die dauernd ins Ausland verzogen sind, können vom Vorstand aus der Liste der Zunftangehörigen gestrichen werden. \*
 
-Die Amtsdauer des Meisters und der übrigen Vorstandsmitglieder beträgt sechs Jahre.
-Alle drei Jahre, jeweils im März, steht die Hälfte des Vorstandes zu Wahl.
+# IV. Rechte und Pflichten der Zunftmitglieder \*
 
-§ 11 Abs. 8 gestrichen durch BB vom 12. 3. 1991 (wirksam seit 5. 4. 1991); dadurch wurde der bisherige Abs. 9 zu Abs. 8.
+###### § 7 Stimm- und Wahlrecht
 
-3
+<sup>1</sup> Jedes Zunftmitglied ist teilnahmeberechtigt an den Zunftversammlungen und hat dort Stimm- und Wahlrecht. \*
 
-Zünfte: Reglement
+<sup>2</sup> Jedes Zunftmitglied ist in den Vorstand wählbar, doch dürfen Verwandte und Verschwägerte in auf- und absteigender Linie und Geschwister nicht gleichzeitig Mitglieder des Vorstandes sein. \*
 
-BaB 155.100
+<sup>3</sup> Die Mehrheit der Vorgesetzten soll Wohnsitz im Kanton Basel-Stadt haben. \*
 
-Ersatzwahlen finden anlässlich der sonstigen Zunftversammlungen statt, jedenfalls aber, wenn der
-Meister ausgefallen ist oder wenn der Vorstand nicht mehr drei Viertel der vollen Mitgliederzahl um fasst; bei Ersatzwahlen tritt der Gewählte in die Amtsdauer seines Vorgängers ein. Dabei gilt für den
-Gewählten mit der geringsten Stimmenzahl die kürzeste Amtsdauer; bei Stimmgleichheit entscheidet
-das Los.
-3
+<sup>4</sup> ... \*
 
-§ 15
+###### § 8 Einberufung der Zunftversammlung
 
-Aufgaben der einzelnen Vorstandsmitglieder
+<sup>1</sup> Zur Behandlung der vorliegenden Geschäfte beruft die Meisterin bzw. der Meister oder der Vorstand Versammlungen der Zunftmitglieder ein. \*
 
-Der Meister führt den Vorsitz in der Zunftversammlung und im Vorstand und leitet die Geschäfte
-von Zunft und Vorstand.
-2
-Der Vorstand wählt aus seiner Mitte einen Statthalter, der bei Verhinderung des Meisters oder bei
-dessen Ausscheiden bis zur Ersatzwahl dessen Aufgaben erfüllt.
-3
-Weiter wählt der Vorstand aus seiner Mitte einen Seckelmeister, einen Schreiber und nach Bedarf
-weitere Amtsträger und umschreibt deren Pflichten.
-1
+<sup>2</sup> Eine Zunftversammlung ist binnen drei Monaten auch durchzuführen, wenn ein Zehntel der Zunftmitglieder, mindestens jedoch zwanzig, dies unter Angabe der Verhandlungsgegenstände unterschriftlich verlangt. \*
 
-§ 16
+<sup>3</sup> Zunftversammlungen sind unter Mitteilung der Verhandlungsgegenstände durch persönliche und schriftliche Einladung an die Zunftmitglieder einzuberufen. \*
 
-Aufgaben des Gesamtvorstandes
+<sup>4</sup> Sendungen an die letzte der Meisterin bzw. dem Meister oder der Schreiberin bzw. dem Schreiber der Zunft bekanntgegebene Adresse gelten als richtig zugestellt. \*
 
-Der Vorstand hat die Interessen der Zunft zu wahren und ihre Geschäfte zu führen.
-Insbesondere obliegt ihm die Verwaltung des Zunftvermögens und die Genehmigung der Jahresrechnung zuhanden des Bürgerrates; er entscheidet über die Verwendung der Einkünfte zum Unterhalt des
-Zunfthauses und anderer Liegenschaften, zugunsten gemeinnütziger, wohltätigter, gewerblicher, geselliger und sonstiger bürgerlicher Zwecke.
-1
-2
+###### § 9 Leitung der Versammlung
 
-§ 17
+<sup>1</sup> Die Zunftversammlung wird von der Meisterin bzw. vom Meister oder im Falle ihrer oder seiner Verhinderung von der Statthalterin bzw. vom Statthalter geleitet. \*
 
-Vorstandssitzungen
+<sup>2</sup> Die Versammlung kann indessen in offener Abstimmung und mit einfachem Mehr für die ganze Versammlung oder für einzelne Geschäfte eine Tagespräsidentin oder einen Tagespräsidenten wählen. \*
 
-Der Meister beruft Vorstandssitzungen ein, wenn es die Geschäfte erfordern.
-Zu einer Vorstandssitzung ist auch zu laden, wenn drei Vorgesetzte dies unter Angabe der Verhandlungsgegenstände unterschriftlich verlangen.
-3
-Der Vorstand ist beschlussfähig, wenn die Mehrheit der Vorgesetzten anwesend ist.
-4
-Die Abstimmungen erfolgen offen und mit einfachem Mehr; der Vorsitzende, der ebenfalls stimmberechtigt ist, gibt bei Stimmengleichheit den Stichentscheid.
-1
-2
+###### § 10 Abstimmungen
 
-§ 18
+<sup>1</sup> Abstimmungen erfolgen offen, wenn nicht die Zunftversammlung mit einfachem Mehr schriftliche Abstimmung beschliesst; in diesem Fall gelten für die Auszählung der Stimmen die Vorschriften von § 11 betreffend Wahlen.
 
-Rücktritt eines Vorgesetzten
+<sup>2</sup> Die Vorsitzende oder der Vorsitzende, die als Zunftmitglied ebenfalls stimmberechtigt sind, geben im Falle der Stimmengleichheit den Stichentscheid. \*
 
-Will der Meister oder ein anderer Vorgesetzter vor Ablauf seiner Amtsdauer zurücktreten, so hat er
-dies dem Vorstand nach Möglichkeit wenigstens drei Monate zum Voraus anzuzeigen.
-1
+###### § 11 Wahlen
 
-VI. Aufsicht durch den Bürgerrat
-§ 19
+<sup>1</sup> Die Wahlen werden geheim durchgeführt; vorbehalten bleibt § 12.
 
-Vermögensverwaltung
+<sup>2</sup> Die Vorsitzende oder der Vorsitzende schlägt der Versammlung die Stimmenzählenden und eine Schreiberin oder einen Schreiber vor; werden aus der Mitte der Versammlung dafür andere Zunftmitglieder vorgeschlagen, so bestimmt die Versammlung in offener Abstimmung. \*
 
-Das Zunftvermögen ist gemäss besonderem Reglement des Bürgerrates zu verwalten.
-Spätestens bis 15. März ist die Zunftrechnung für das vergangene Jahr dem Bürgerrat einzureichen,
-der die Vermögensverwaltung prüft, nötig erscheinende Aufschlüsse einholt und die Vermögensverwaltung genehmigt, wenn er sie für richtig erachtet, oder sonst erforderliche Beschlüsse fasst.
-3
-Der Erwerb und Verkauf von Liegenschaften, deren Verpfändung und Belastung mit Baurechten sowie die Verwendung von Vermögenswerten für Neubauten und grössere Umbauten oder für andere
-Unternehmungen bedürfen ausser der Zustimmung der Zunftversammlung auch der Genehmigung
-durch den Bürgerrat.
-4
-Ausserdem unterliegen der Genehmigung durch den Bürgerrat Veräusserung und Verpfändung von
-Altertümern, Dokumenten, Kunst- und Wertgegenständen.
-1
-2
+<sup>3</sup> Die Stimmenzählenden teilen die Wahlzettel aus, ziehen sie nach Ausfüllung durch die Zunftmitglieder wieder ein und zählen sie. \*
 
-§ 20
+<sup>4</sup> Gewählt ist, wer das absolute Mehr erreicht, wobei ungültige Stimmen und leere Stimmzettel bei der Berechnung des absoluten Mehr von der Gesamtzahl der eingegangenen Stimmzettel abgezogen werden.
 
-Ergänzung dieser Zunftordnung
+<sup>5</sup> Ergibt der erste Wahlgang kein absolutes Mehr, so wird ein zweiter Wahlgang durchgeführt, bei dem nur wählbar ist, wer im ersten Wahlgang Stimmen erhalten hat.
 
-Die Zunftversammlung kann mit einfachem Mehr diese Zunftordnung für den Gebrauch ihrer Zunft
-ergänzen.
-1
+<sup>6</sup> Wird auch im zweiten Wahlgang das absolute Mehr nicht erreicht, so findet ein dritter Wahlgang statt, bei dem wählbar ist, wer auch im zweiten Walgang wählbar war, und bei dem das relative Mehr, bei Stimmengleichheit das Los, entscheidet.
 
-4
+<sup>7</sup> Mehrere gleichartige Wahlen, insbesondere die Wahl mehrerer Vorgesetzter, müssen zusammen vorgenommen werden. Das absolute Mehr wird dann ermittelt aus der Zahl der Stimmzettel, die wenigstens den Namen eines wählbaren Mitglieds enthalten. Enthält ein Wahlzettel mehr Namen als Personen zu wählen sind, so werden die am Schluss überschiessenden nicht gezählt. Der gleiche Name wird nur einmal gezählt. Sollten mehr Personen, als zu wählen sind, das absolute Mehr erreichen, entscheidet unter den Verbleibenden das relative Mehr oder bei Stimmengleichheit das Los. \*
 
-Zünfte: Reglement
+<sup>8</sup> Die ganze Wahlhandlung wird im Zunftprotokoll festgehalten, von der Vorsitzenden oder vom Vorsitzenden und von den Stimmenzählenden unterschrieben, und das Ergebnis ist innert zehn Tagen dem Bürgerrat unter Angabe der jeweiligen Amtsdauer der Gewählten zu melden. \*
 
-BaB 155.100
+###### § 12 Offene Wahl
 
-Beschlüsse über solche Ergänzungen und über deren Aufhebung unterliegen der Genehmigung durch
-den Bürgerrat und treten erst mit dieser Genehmigung in Kraft.
-3
-Die Genehmigung darf nur wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit verweigert werden.
-2
+<sup>1</sup> Wenn nicht mehr Personen vorgeschlagen sind, als gewählt werden können, kann die Zunftversammlung mit zwei Dritteln der Stimmen offene Wahl beschliessen. \*
 
-§ 21
+<sup>2</sup> Bei offener Wahl ist über jede Person einzeln abzustimmen; im Übrigen gelten sinngemäss die Vorschriften von § 11. \*
 
-Rekurs an den Bürgerrat
+# V. Vorstand
 
-Gegen Beschlüsse der Zunftversammlung oder des Vorstandes kann jeder Zunftbruder wegen
-Rechtswidrigkeit oder offensichtlicher Unangemessenheit Rekurs an den Bürgerrat erheben.
-2
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes betreffend die Organisation des Re gierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) 7).
-1
+###### § 13 Wahl und Grösse
 
-VII. Einführungs- und Übergangsbestimmungen
-§ 22
-Dieses Reglement wird am 1. Juli 1990 wirksam, für die Akademische Zunft jedoch nicht vor der
-rechtskräftigen Aufhebung des Gesetzes über Organisation der Zunft der akademischen Bürger vom 6.
-April 1836. 8)
-2
-Mit dem Wirksamwerden dieses Reglements ist der Beschluss des Weitern Bürgerrates betreffend
-Orgsanisation der E. Zünfte vom 17. Februar 1881 aufgehoben.
-3
-... 9)
-1
+<sup>1</sup> Die Zunftmitglieder jeder Zunft wählen aus ihrer Mitte einen Vorstand, bestehend aus sieben bis zehn Vorgesetzten, und daraus die Meisterin oder den Meister. \*
 
-7)
-8)
-9)
+###### § 14 Amtsdauer
 
-SG 153.100.
-§ 22 Abs. 1: Das in Abs. 1 erwähnte kantonale Gesetz wurde durch GRB vom 13. 3. 1991 (wirksam seit 28. 4. 1991) aufgehoben.
-§ 22 Abs. 3 gestrichen durch BB vom 12. 3. 1991 (wirksam seit 5. 4. 1991).
+<sup>1</sup> Die Amtsdauer der Meisterin oder des Meisters und der übrigen Vorstandsmitglieder beträgt sechs Jahre. \*
 
-5
+<sup>2</sup> Alle drei Jahre, jeweils im März, steht die Hälfte des Vorstandes zu Wahl.
+
+<sup>3</sup> Ersatzwahlen finden anlässlich der sonstigen Zunftversammlungen statt, jedenfalls aber, wenn die Meisterin oder der Meister ausgefallen ist oder wenn der Vorstand nicht mehr drei Viertel der vollen Mitgliederzahl umfasst; bei Ersatzwahlen tritt das gewählte Mitglied in die Amtsdauer der Vorgängerin oder des Vorgängers ein. Dabei gilt für das gewählte Mitglied mit der geringsten Stimmenzahl die kürzeste Amtsdauer; bei Stimmgleichheit entscheidet das Los. \*
+
+###### § 15 Aufgaben der einzelnen Vorstandsmitglieder
+
+<sup>1</sup> Die Meisterin oder der Meister führt den Vorsitz in der Zunftversammlung und im Vorstand und leitet die Geschäfte von Zunft und Vorstand. \*
+
+<sup>2</sup> Der Vorstand wählt aus seiner Mitte eine Statthalterin oder einen Statthalter, die oder der bei Verhinderung der Meisterin oder des Meisters oder bei ihrem bzw. seinem Ausscheiden bis zur Ersatzwahl ihre bzw. seine Aufgaben erfüllt. \*
+
+<sup>3</sup> Weiter wählt der Vorstand aus seiner Mitte eine Seckelmeisterin oder einen Seckelmeister, eine Schreiberin oder einen Schreiber und nach Bedarf weitere Amtsträgerinnen oder Amtsträger und umschreibt ihre Pflichten. \*
+
+###### § 16 Aufgaben des Gesamtvorstandes
+
+<sup>1</sup> Der Vorstand hat die Interessen der Zunft zu wahren und ihre Geschäfte zu führen.
+
+<sup>2</sup> Insbesondere obliegt ihm die Verwaltung des Zunftvermögens und die Genehmigung der Jahresrechnung zuhanden des Bürgerrates; er entscheidet über die Verwendung der Einkünfte zum Unterhalt des Zunfthauses und anderer Liegenschaften, zugunsten gemeinnütziger, wohltätigter, gewerblicher, geselliger und sonstiger bürgerlicher Zwecke.
+
+###### § 17 Vorstandssitzungen
+
+<sup>1</sup> Die Meisterin oder der Meister beruft Vorstandssitzungen ein, wenn es die Geschäfte erfordern. \*
+
+<sup>2</sup> Zu einer Vorstandssitzung ist auch zu laden, wenn drei Vorgesetzte dies unter Angabe der Verhandlungsgegenstände unterschriftlich verlangen.
+
+<sup>3</sup> Der Vorstand ist beschlussfähig, wenn die Mehrheit der Vorgesetzten anwesend ist.
+
+<sup>4</sup> Die Abstimmungen erfolgen offen und mit einfachem Mehr; die Vorsitzende oder der Vorsitzende, die ebenfalls stimmberechtigt sind, gibt bei Stimmengleichheit den Stichentscheid. \*
+
+###### § 18 Rücktritt von Vorgesetzten \*
+
+<sup>1</sup> Will die Meisterin oder der Meister oder ein anderes Vorgesetztenmitglied vor Ablauf der Amtsdauer zurücktreten, so hat sie oder er dies dem Vorstand nach Möglichkeit wenigstens drei Monate zum Voraus anzuzeigen. \*
+
+# VI. Aufsicht durch den Bürgerrat
+
+###### § 19 Vermögensverwaltung
+
+<sup>1</sup> Das Zunftvermögen ist gemäss besonderem Reglement des Bürgerrates zu verwalten.
+
+<sup>2</sup> Spätestens bis 15. März ist die Zunftrechnung für das vergangene Jahr dem Bürgerrat einzureichen, der die Vermögensverwaltung prüft, nötig erscheinende Aufschlüsse einholt und die Vermögensverwaltung genehmigt, wenn er sie für richtig erachtet, oder sonst erforderliche Beschlüsse fasst.
+
+<sup>3</sup> Der Erwerb und Verkauf von Liegenschaften, deren Verpfändung und Belastung mit Baurechten sowie die Verwendung von Vermögenswerten für Neubauten und grössere Umbauten oder für andere Unternehmungen bedürfen ausser der Zustimmung der Zunftversammlung auch der Genehmigung durch den Bürgerrat.
+
+<sup>4</sup> Ausserdem unterliegen der Genehmigung durch den Bürgerrat Veräusserung und Verpfändung von Altertümern, Dokumenten, Kunst- und Wertgegenständen.
+
+###### § 20 Ergänzung dieser Zunftordnung
+
+<sup>1</sup> Die Zunftversammlung kann mit einfachem Mehr diese Zunftordnung für den Gebrauch ihrer Zunft ergänzen.
+
+<sup>2</sup> Beschlüsse über solche Ergänzungen und über deren Aufhebung unterliegen der Genehmigung durch den Bürgerrat und treten erst mit dieser Genehmigung in Kraft.
+
+<sup>3</sup> Die Genehmigung darf nur wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit verweigert werden.
+
+###### § 21 Rekurs an den Bürgerrat
+
+<sup>1</sup> Gegen Beschlüsse der Zunftversammlung oder des Vorstandes kann jedes Zunftmitglied wegen Rechtswidrigkeit oder offensichtlicher Unangemessenheit Rekurs an den Bürgerrat erheben. \*
+
+<sup>2</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz)[^4].
+
+# VII. Einführungs- und Übergangsbestimmungen
+
+###### § 22
+
+<sup>1</sup> Dieses Reglement wird am 1. Juli 1990 wirksam, für die Akademische Zunft jedoch nicht vor der rechtskräftigen Aufhebung des Gesetzes über Organisation der Zunft der akademischen Bürger vom 6. April 1836. \*
+
+<sup>2</sup> Mit dem Wirksamwerden dieses Reglements ist der Beschluss des Weitern Bürgerrates betreffend Orgsanisation der E. Zünfte vom 17. Februar 1881 aufgehoben.
+
+<sup>3</sup> ... \*
+
+KB 11.04.1990
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.02.1990 | 01.07.1990 | Erlass | Erstfassung | KB 11.04.1990 |
+| 12.03.1991 | 05.04.1991 | § 7 Abs. 3 | geändert | - |
+| 12.03.1991 | 05.04.1991 | § 11 Abs. 8 | geändert | - |
+| 12.03.1991 | 05.04.1991 | § 22 Abs. 3 | aufgehoben | - |
+| 13.03.1991 | 28.04.1991 | § 22 Abs. 1 | aufgehoben | - |
+| 16.04.1991 | 21.04.1991 | § 7 Abs. 4 | aufgehoben | - |
+| 24.08.2021 | 01.01.2022 | § 3 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 3 Abs. 2 | aufgehoben | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 3 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 4 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 4 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 5 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 6 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 6 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | Titel IV. | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 7 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 8 Abs. 4 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 9 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 9 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 10 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 11 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 11 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 11 Abs. 7 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 11 Abs. 8 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 12 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 12 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 13 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 14 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 14 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 15 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 15 Abs. 2 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 15 Abs. 3 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 17 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 17 Abs. 4 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 18 | Titel geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 18 Abs. 1 | geändert | KB 11.09.2021 |
+| 24.08.2021 | 01.01.2022 | § 21 Abs. 1 | geändert | KB 11.09.2021 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.02.1990 | 01.07.1990 | Erstfassung | KB 11.04.1990 |
+| § 3 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 3 Abs. 2 | 24.08.2021 | 01.01.2022 | aufgehoben | KB 11.09.2021 |
+| § 3 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 4 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 4 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 5 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 6 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 6 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| Titel IV. | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 7 Abs. 3 | 12.03.1991 | 05.04.1991 | geändert | - |
+| § 7 Abs. 4 | 16.04.1991 | 21.04.1991 | aufgehoben | - |
+| § 8 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 8 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 8 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 8 Abs. 4 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 9 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 9 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 10 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 11 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 11 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 11 Abs. 7 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 11 Abs. 8 | 12.03.1991 | 05.04.1991 | geändert | - |
+| § 11 Abs. 8 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 12 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 12 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 13 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 14 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 14 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 15 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 15 Abs. 2 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 15 Abs. 3 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 17 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 17 Abs. 4 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 18 | 24.08.2021 | 01.01.2022 | Titel geändert | KB 11.09.2021 |
+| § 18 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 21 Abs. 1 | 24.08.2021 | 01.01.2022 | geändert | KB 11.09.2021 |
+| § 22 Abs. 1 | 13.03.1991 | 28.04.1991 | aufgehoben | - |
+| § 22 Abs. 3 | 12.03.1991 | 05.04.1991 | aufgehoben | - |
+
+[^1]: BaB 172.200.
+[^2]: SG 170.100.
+[^3]: BaB 111.100.
+[^4]: SG 153.100.
