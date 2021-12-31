@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "552.5"
 title: "Kantonale Sprengstoffverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/552.5-072.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/552.5-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22126"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,9 +28,7 @@ Das kantonale Feuerpolizeirecht[^5] bleibt vorbehalten.
 
 Der Vollzug der Bestimmungen über pyrotechnische Gegenstände für Vergnügungszwecke obliegt der Feuerpolizei.
 
-###### § 4 Prüfungen (Art. 14 Abs. 4 SprstG)
-
-Soweit die Prüfungen zur Erlangung des Ausweises für die Verwendung von Sprengmitteln und pyrotechnischen Gegenständen nicht durch Organisationen der Wirtschaft erfolgen, obliegen sie dem Wissenschaftlichen Dienst der Stadtpolizei Zürich.
+###### § 4[^6]
 
 ###### § 5 Fabrikationsbetriebe und Herstellerlager (Art. 18 SprstG)
 
@@ -66,3 +64,4 @@ Die Strafverfolgung von Übertretungen des Sprengstoffrechts des Bundes obliegt 
 [^3]: SR 941.41.
 [^4]: SR 941.411.
 [^5]: LS 861.1 ff.
+[^6]: Aufgehoben durch RRB vom 7. Juli 2021 (OS 76, 397; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
