@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189540/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.08.2020)
+du 28.05.2008 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -112,7 +112,7 @@ d’école à journée continue et conçus de manière à répondre aux besoins 
 
 2
 
-Il y a lieu de prévoir un espace suffisant pour les repas et les devoirs sur veillés ainsi que pour permettre des occupations communautaires, des possibilités de s’isoler et des activités en plein air. En règle générale, les locaux offriront au moins deux pièces séparées.
+Il y a lieu de prévoir un espace suffisant pour les repas et les devoirs surveillés ainsi que pour permettre des occupations communautaires, des possibilités de s’isoler et des activités en plein air. En règle générale, les locaux offri ront au moins deux pièces séparées.
 3
 
 Il y a lieu d’observer les prescriptions en matière de construction, d’hygiène et
@@ -145,9 +145,7 @@ Art. 8
 Coûts de traitements normatifs
 1
 Les coûts de traitements normatifs par heure et par enfant se montent à
-a*
-
-10,55 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+a * 10,55 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
 b * 5,28 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 2
@@ -231,38 +229,44 @@ Revenu déterminant
 1
 Le revenu annuel des parents vivant sous le même toit que l’enfant pris en
 compte pour calculer le montant des émoluments comprend
-a
+a * le salaire net;
 b
-c
-d
-e
-
-le salaire net selon le certificat de salaire;
 le revenu de remplacement imposable;
-les contributions d’entretien perçues;
+c * les contributions d’entretien reçues pour autant qu’elles soient imposables
+conformément à la législation cantonale sur les impôts;
+d
 cinq pour cent de la fortune nette (fortune brute moins les dettes);
+e
 le bénéfice commercial imposable figurant dans la déclaration d’impôt
 (moyenne des trois dernières années);
-f
-les allocations familiales si elles ne sont pas déjà incluses dans le salaire
-net.
+f * les revenus bruts de la fortune mobilière et de la fortune immobilière;
+g * les autres revenus imposables.
 2
 Le revenu déterminant est calculé en prenant en compte la situation financière de l’année précédente.
 3
 
-S’il est probable que le revenu de l’année en cours soit inférieur de plus de 20
-pour cent à celui de l’année précédente, le calcul est effectué sur cette base
-pour autant que les parents en fassent la demande. L’adaptation est effective
-le mois suivant la remise de l’ensemble des justificatifs requis. *
+Pour autant que les parents en fassent la demande et que l'ensemble des justificatifs requis aient été remis, l'année en cours sert de base pour le calcul à
+compter du mois suivant *
+a * si le revenu déterminant de l'année précédente est inférieur à
+80'000 francs une fois les déductions visées à l'article 14 prises en
+compte et
+b * s’il est probable que le revenu déterminant de l’année en cours soit inférieur de plus de 20 pour cent à celui de l’année précédente.
 4
-
-Les contributions d’entretien versées à des conjoints divorcés ou à des
-conjoints séparés judiciairement ou de fait ainsi que les contributions d’entre tien versées à un des membres du couple vivant séparément pour les enfants
-placés sous sa garde doivent être déduites du revenu déterminant.
+Doivent être déduits du revenu déterminant *
+a * les contributions d’entretien versées à des conjoints divorcés ou à des
+conjoints séparés judiciairement ou de fait,
+b * les contributions d’entretien versées à un des membres du couple vivant
+séparément pour les enfants placés sous sa garde,
+c * les intérêts de la dette et les frais d'obtention du revenu pris en compte
+fiscalement.
 5
-
 Pour les couples vivant en concubinage et ayant des enfants en commun ainsi que pour les concubins sans enfants en commun vivant sous le même toit
-depuis cinq ans, le tarif est fixé en prenant en compte les deux revenus.
+depuis deux ans, le tarif est fixé en prenant en compte les deux revenus. *
+
+432.211.2
+
+6
+
 Art. 13
 Attestation
 1
@@ -270,10 +274,6 @@ Les parents sont tenus d’attester de leur revenu déterminant.
 2
 
 A défaut d’indications sur le revenu et la fortune, le tarif maximal est appliqué.
-
-432.211.2
-
-6
 
 Art. 14
 Déductions *
@@ -302,9 +302,7 @@ en charge. *
 Le tarif maximal pouvant être facturé par heure de prise en charge se monte
 
 à
-a*
-
-12,35 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+a * 12,35 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
 b * 6,17 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 3
@@ -320,12 +318,6 @@ d’éventuelles déductions.
 Au début de chaque année scolaire, la Direction de l’instruction publique et de
 la culture peut adapter les tarifs à hauteur des coûts de traitements normatifs
 conformément à l’article 8, alinéa 4. *
-Art. 16
-Formule de calcul
-1
-Le calcul du tarif horaire pour la prise en charge d’un enfant est effectué selon
-la formule indiquée à l’annexe 1.
-
 1)
 
 RSB 661.11
@@ -334,6 +326,11 @@ RSB 661.11
 
 432.211.2
 
+Art. 16
+Formule de calcul
+1
+Le calcul du tarif horaire pour la prise en charge d’un enfant est effectué selon
+la formule indiquée à l’annexe 1.
 Art. 17
 Emoluments moins élevés
 1
@@ -370,7 +367,6 @@ Art. 21
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er août 2008.
-
 1)
 2)
 
@@ -385,6 +381,11 @@ T1 Disposition transitoire de la modification du 13.02.2019 *
 Art. T1-1 *
 1
 La modification des articles 14 et 15 s’applique à partir du 1 er août 2019.
+
+T2 Disposition transitoire de la modification du 24.11.2021 *
+Art. T2-1 *
+1
+La modification de l'article 12 s'applique à partir du 1 er août 2022.
 
 Berne, le 28 mai 2008
 
@@ -851,8 +852,93 @@ modifié
 20-042
 
 11
+Décision
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+23.02.2022
+23.02.2022
 
 432.211.2
+Entrée en vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 12 al. 1, a
+Art. 12 al. 1, c
+Art. 12 al. 1, f
+Art. 12 al. 1, g
+Art. 12 al. 3
+Art. 12 al. 3, a
+Art. 12 al. 3, b
+Art. 12 al. 4
+Art. 12 al. 4, a
+Art. 12 al. 4, b
+Art. 12 al. 4, c
+Art. 12 al. 5
+Titre T2
+Art. T2-1
+
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+22-015
+22-015
+
+432.211.2
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -885,21 +971,21 @@ Art. 9 al. 3
 Art. 9 al. 4
 Art. 11 al. 3
 Art. 12
+Art. 12 al. 1, a
+Art. 12 al. 1, c
+Art. 12 al. 1, f
+Art. 12 al. 1, g
 Art. 12 al. 3
+Art. 12 al. 3
+Art. 12 al. 3, a
+Art. 12 al. 3, b
+Art. 12 al. 4
+Art. 12 al. 4, a
+Art. 12 al. 4, b
+Art. 12 al. 4, c
+Art. 12 al. 5
 Art. 14
 Art. 14 al. 1
-Art. 14 al. 1
-Art. 14 al. 1, a
-Art. 14 al. 1, a
-Art. 14 al. 1, a
-Art. 14 al. 1, a
-Art. 14 al. 1, a
-Art. 14 al. 1, a
-Art. 14 al. 1, b
-Art. 14 al. 1, b
-Art. 14 al. 1, b
-Art. 14 al. 1, b
-Art. 14 al. 1, b
 
 28.05.2008
 22.04.2009
@@ -927,21 +1013,21 @@ Art. 14 al. 1, b
 29.01.2020
 18.01.2012
 18.01.2012
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 13.02.2019
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 18.01.2012
 03.09.2008
-18.01.2012
-18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
-13.02.2019
-18.01.2012
-20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
 
 Entrée en vigueur
 01.08.2008
@@ -970,21 +1056,21 @@ Entrée en vigueur
 01.03.2020
 01.08.2012
 01.08.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.08.2012
 01.08.2008
-01.08.2012
-01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
-01.04.2019
-01.08.2012
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
 
 Modification
 
@@ -1017,19 +1103,19 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
 titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 
 08-64
@@ -1058,30 +1144,42 @@ modifié
 20-015
 12-20
 12-20
+21-123
+21-123
+21-123
+21-123
 19-009
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
+21-123
 12-20
 08-98
-12-20
-12-20
-14-30
-16-015
-17-016
-18-022
-19-009
-12-20
-14-30
-16-015
-17-016
-18-022
+
+13
 
 432.211.2
-
-12
 
 Elément
 
 Décision
 
+Art. 14 al. 1
+Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, b
+Art. 14 al. 1, b
+Art. 14 al. 1, b
+Art. 14 al. 1, b
+Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, c
 Art. 14 al. 1, c
@@ -1114,19 +1212,19 @@ Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
 Art. 15 al. 2, b
-Art. 15 al. 2, b
-Art. 15 al. 2, b
-Art. 15 al. 3
-Art. 15 al. 3
-Art. 15 al. 3
-Art. 15 al. 3
-Art. 15 al. 3
-Art. 15 al. 5
-Art. 18 al. 1
-Titre T1
-Art. T1-1
-Annexe 1
 
+18.01.2012
+18.01.2012
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
+13.02.2019
+18.01.2012
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
 13.02.2019
 18.01.2012
 20.02.2014
@@ -1159,20 +1257,20 @@ Annexe 1
 29.01.2016
 06.02.2017
 30.01.2018
-08.02.2019
-03.03.2020
-20.02.2014
-29.01.2016
-06.02.2017
-30.01.2018
-13.02.2019
-29.01.2020
-18.01.2012
-13.02.2019
-13.02.2019
-18.01.2012
 
 Entrée en vigueur
+01.08.2012
+01.08.2012
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
+01.04.2019
+01.08.2012
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
 01.04.2019
 01.08.2012
 01.08.2014
@@ -1205,18 +1303,6 @@ Entrée en vigueur
 01.08.2016
 01.08.2017
 01.08.2018
-01.08.2019
-01.08.2020
-01.08.2014
-01.08.2016
-01.08.2017
-01.08.2018
-01.04.2019
-01.03.2020
-01.08.2012
-01.04.2019
-01.04.2019
-01.08.2012
 
 Modification
 
@@ -1235,6 +1321,13 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -1259,46 +1352,125 @@ modifié
 modifié
 modifié
 modifié
+
+12-20
+12-20
+14-30
+16-015
+17-016
+18-022
+19-009
+12-20
+14-30
+16-015
+17-016
+18-022
+19-009
+12-20
+14-30
+16-015
+17-016
+18-022
+19-009
+12-20
+14-30
+16-015
+17-016
+18-022
+19-009
+12-20
+14-30
+16-015
+17-016
+18-022
+19-008
+20-042
+09-48
+14-30
+16-015
+17-016
+18-022
+19-008
+20-042
+09-48
+14-30
+16-015
+17-016
+18-022
+
+432.211.2
+
+14
+
+Elément
+
+Décision
+
+Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 3
+Art. 15 al. 3
+Art. 15 al. 3
+Art. 15 al. 3
+Art. 15 al. 3
+Art. 15 al. 5
+Art. 18 al. 1
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+Annexe 1
+
+08.02.2019
+03.03.2020
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
+13.02.2019
+29.01.2020
+18.01.2012
+13.02.2019
+13.02.2019
+23.02.2022
+23.02.2022
+18.01.2012
+
+Entrée en vigueur
+01.08.2019
+01.08.2020
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
+01.04.2019
+01.03.2020
+01.08.2012
+01.04.2019
+01.04.2019
+01.01.2022
+01.01.2022
+01.08.2012
+
+Modification
+
+Référence ROB
+
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 Contenu modifié
 
-19-009
-12-20
-14-30
-16-015
-17-016
-18-022
-19-009
-12-20
-14-30
-16-015
-17-016
-18-022
-19-009
-12-20
-14-30
-16-015
-17-016
-18-022
-19-008
-20-042
-09-48
-14-30
-16-015
-17-016
-18-022
-19-008
-20-042
-09-48
-14-30
-16-015
-17-016
-18-022
 19-008
 20-042
 14-30
@@ -1310,11 +1482,9 @@ Contenu modifié
 12-20
 19-009
 19-009
+22-015
+22-015
 12-20
-
-13
-
-432.211.2
 
 1
 
