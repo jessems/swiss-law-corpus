@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2019-08-01"
-source: "https://zh.odat.ch/cc/412.105-105.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/412.105-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -81,7 +81,7 @@ Führt eine Gemeinde Jahreskurse gemäss § 8 VSG[^2], leistet der Kanton Kosten
 
 <sup>3</sup> Der Kanton leistet überdies jährlich pauschale Kostenanteile von Fr. 720 pro Schülerin oder Schüler. Treten Schülerinnen oder Schüler während eines Schuljahres ein oder aus, leistet der Kanton die Kostenanteile anteilmässig.
 
-<sup>4</sup> Er übernimmt bei einer Spitalschulung die Versorgertaxe gemäss § 10 der Spitalschulverordnung vom 28. August 2013[^12].
+<sup>4</sup> Er übernimmt bei einer Spitalschulung die Kosten.[^12]
 
 ###### § 16a[^13] b. zusätzliche Kostenanteile
 
@@ -109,7 +109,7 @@ Führt eine Gemeinde Jahreskurse gemäss § 8 VSG[^2], leistet der Kanton Kosten
 - a. diese für die Gewährung eines ausreichenden Grundschulunterrichts notwendig sind und
 - b. das Volksschulamt sie vorgängig bewilligt hat.
 
-<sup>4</sup> Er übernimmt bei einer Spitalschulung die Versorgertaxe gemäss § 10 der Spitalschulverordnung[^12].
+<sup>4</sup> Er übernimmt bei einer Spitalschulung die Kosten.[^12]
 
 ###### § 17 Leistungen im Einzelfall
 
@@ -173,8 +173,9 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^9]: LS 412.101.
 [^10]: Fassung gemäss RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. August 2019.
 [^11]: LS 412.103.
-[^12]: LS 412.107.
+[^12]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 596; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
 [^13]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. August 2019.
 [^14]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. Januar 2019.
-[^15]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
-[^16]: Aufgehoben durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. Januar 2019.
+[^15]: LS 412.107.
+[^16]: Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^17]: Aufgehoben durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In Kraft seit 1. Januar 2019.
