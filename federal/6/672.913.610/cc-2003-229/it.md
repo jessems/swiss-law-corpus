@@ -4,8 +4,8 @@ sr: "672.913.610"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/229"
 title: "Ordinanza del 30 aprile 2003 concernente la convenzione germano-svizzera di doppia imposizione"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20070101/it/xml/fedlex-data-admin-ch-eli-cc-2003-229-20070101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-229-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza<br>concernente la convenzione germano-svizzera<br>di doppia imposizione
 
-del 30 aprile 2003 (Stato 1° gennaio 2007)
+del 30 aprile 2003 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visto il decreto federale del 22 giugno 1951[^1] concernente l’esecuzione delle <br>convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di <br>doppia imposizione;<br>in esecuzione della convenzione dell’11 agosto 1971[^2] tra la Confederazione <br>Svizzera e la Repubblica federale di Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza (convenzione),
+visto l’articolo 35 capoverso 1 della legge federale del 18 giugno 2021[^1] concernente l’esecuzione delle convenzioni internazionali in ambito fiscale; <br>in esecuzione della convenzione dell’11 agosto 1971[^2] tra la Confederazione Svizzera e la Repubblica federale di Germania per evitare la doppia imposizione in materia di imposte sul reddito e sulla sostanza (convenzione),[^3]
 
 ordina:
 
@@ -25,25 +25,25 @@ ordina:
 
 ###### Art. 1 Sgravio in via di rimborso
 
-<sup>1</sup> Lo sgravio delle imposte sui dividendi e sugli interessi, previsto negli articoli 10 e 11 della convenzione, è concesso dalla Svizzera sotto forma di rimborso totale o parziale dell’imposta preventiva. Sono riservate le disposizioni degli articoli 3 e 3*a*.[^3]
+<sup>1</sup> Lo sgravio delle imposte sui dividendi e sugli interessi, previsto negli articoli 10 e 11 della convenzione, è concesso dalla Svizzera sotto forma di rimborso totale o parziale dell’imposta preventiva. Sono riservate le disposizioni degli articoli 3 e 3*a*.[^4]
 
 <sup>2</sup> La presente ordinanza non si applica al rimborso dell’imposta preventiva cui le persone residenti nella Repubblica federale di Germania possono pretendere già in virtù della legislazione federale svizzera.
 
-###### Art. 2 Procedura di rimborso[^4]
+###### Art. 2 Procedura di rimborso[^5]
 
 <sup>1</sup> L’istanza di rimborso dell’imposta preventiva va presentata dagli aventi diritto residenti nella Repubblica federale di Germania su modulo 85.
 
 <sup>2</sup> Il richiedente deve fare l’istanza in doppio e sottomettere i due esemplari al <br>competente ufficio finanziario germanico. Quest’ultimo trattiene l’esemplare a lui destinato e ritorna al richiedente l’esemplare per l’Amministrazione federale delle contribuzioni con l’attestazione prevista sul modulo.
 
-<sup>3</sup> Il richiedente deve presentare l’esemplare dell’istanza con l’attestazione all’Amministrazione federale delle contribuzioni, Berna, nei tre anni successivi alla fine <br>dell’anno civile in cui i dividendi o gli interessi sono scaduti.
+<sup>3</sup> Il richiedente deve presentare l’esemplare dell’istanza con l’attestazione all’Amministrazione federale delle contribuzioni, Berna, nei tre anni successivi alla fine dell’anno civile in cui i dividendi o gli interessi sono scaduti.
 
-<sup>4</sup> L’Amministrazione federale delle contribuzioni verifica la fondatezza e l’esattezza dell’istanza. Essa domanda direttamente al richiedente le informazioni e le prove che fossero necessarie.[^5]
+<sup>4</sup> L’Amministrazione federale delle contribuzioni verifica la fondatezza e l’esattezza dell’istanza. Essa domanda direttamente al richiedente le informazioni e le prove che fossero necessarie.[^6]
 
-<sup>5</sup> L’Amministrazione federale delle contribuzioni notifica per scritto il risultato della verifica al richiedente e paga l’ammontare del rimborso all’indirizzo indicato <br>nell’istanza.[^6]
+<sup>5</sup> L’Amministrazione federale delle contribuzioni notifica per scritto il risultato della verifica al richiedente e paga l’ammontare del rimborso all’indirizzo indicato nell’istanza.[^7]
 
-<sup>6</sup> Se l’istanza è respinta in tutto o in parte, il richiedente può esigere dall’Amministrazione federale delle contribuzioni una decisione, che deve essere notificata, con indicazione dei motivi e dei rimedi giuridici.[^7]
+<sup>6</sup> Se l’istanza è respinta in tutto o in parte, il richiedente può esigere dall’Amministrazione federale delle contribuzioni una decisione, che deve essere notificata, con indicazione dei motivi e dei rimedi giuridici.[^8]
 
-###### Art. 3[^8] Procedura di dichiarazione per dividendi da partecipazioni determinanti
+###### Art. 3[^9] Procedura di dichiarazione per dividendi da partecipazioni determinanti
 
 <sup>1</sup> Su istanza l’Amministrazione federale delle contribuzioni può rilasciare a una società svizzera l’autorizzazione di versare senza la ritenuta dell’imposta preventiva i dividendi pagati a una società di capitali tedesca, purché siano adempiute le condizioni dell’articolo 10 paragrafo 3 della convenzione.
 
@@ -55,7 +55,7 @@ ordina:
 
 <sup>5</sup> Se i presupposti per il diritto alla procedura di dichiarazione non sono più adempiuti, la società svizzera che paga i dividendi deve informarne tempestivamente l’Amministrazione federale delle contribuzioni.
 
-###### Art. 3a[^9] Dichiarazione all’Amministrazione federale delle contribuzioni
+###### Art. 3a[^10] Dichiarazione all’Amministrazione federale delle contribuzioni
 
 <sup>1</sup> Se dispone di un’autorizzazione, la società svizzera che paga i dividendi ne dichiara spontaneamente entro 30 giorni il pagamento mediante il modulo 108. Esso deve essere presentato all’Amministrazione federale delle contribuzioni unitamente al modulo ufficiale di riscossione.
 
@@ -63,7 +63,7 @@ ordina:
 
 <sup>3</sup> L’Amministrazione federale delle contribuzioni può trasmettere copia del modulo 108 all’autorità tedesca competente.
 
-###### Art. 4[^10] Rimedio giuridico
+###### Art. 4[^11] Rimedio giuridico
 
 I ricorsi contro le decisioni dell’Amministrazione federale delle contribuzioni sono retti dalle disposizioni generali concernenti l’organizzazione giudiziaria.
 
@@ -73,12 +73,11 @@ I ricorsi contro le decisioni dell’Amministrazione federale delle contribuzion
 
 Le persone residenti in Svizzera, che pretendono gli sgravi delle imposte germaniche alla fonte previste negli articoli 10 a 12 della convenzione, devono chiedere tali sgravi per mezzo dei seguenti moduli:
 
-|  | a. | R-D 1: | Dividenden und Zinsen, natürliche Personen; |
-|---|---|---|---|
-|  | b. | R-D 2: | Dividenden und Zinsen, juristische Personen und Personengesellschaften; |
-|  | c. | R-D 3: | Lizenzgebühren, natürliche Personen; |
-|  | d. | R-D 4: | Lizenzgebühren, juristische Personen und Personengesellschaften; |
-|  | e. | R-D 5: | Dividenden, Kapitalgesellschaften mit unmittelbarer Beteiligung von mindestens 10 Prozent, |
+- a. R-D 1: Dividenden und Zinsen, natürliche Personen
+- b. R-D 2: Dividenden und Zinsen, juristische Personen und Personengesellschaften;
+- c. R-D 3: Lizenzgebühren, natürliche Personen;
+- d. R-D 4: Lizenzgebühren, juristische Personen und Personengesellschaften;
+- e. R-D 5: Dividenden, Kapitalgesellschaften mit unmittelbarer Beteiligung von mindestens 10 Prozent,
 
 emessi a tali scopi dalle autorità germaniche.
 
@@ -111,7 +110,7 @@ L’autorità fiscale cantonale invia gli esemplari attestati:
 
 <sup>2</sup> L’Amministrazione federale delle contribuzioni decide sulle contestazioni che sorgono in merito alla comunicazione d’informazioni di tale genere.
 
-<sup>3</sup> Il ricorso contro la decisione dell’Amministrazione federale delle contribuzioni è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^11]
+<sup>3</sup> Il ricorso contro la decisione dell’Amministrazione federale delle contribuzioni è retto dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^12]
 
 # Sezione 4: Scambio di informazioni in caso di delitti in materia di frode fiscale
 
@@ -141,7 +140,7 @@ L’autorità fiscale cantonale invia gli esemplari attestati:
 
 La persona interessata può partecipare alla procedura e consultare gli atti. La consultazione degli atti e la partecipazione alla procedura possono essere rifiutate soltanto:
 
-- a. per documenti e atti procedurali per i quali esistono motivi di segretezza <br> secondo l’articolo 80*b* capoverso 2 della legge federale del 20 marzo 1981[^12] sull’assistenza in materia penale;
+- a. per documenti e atti procedurali per i quali esistono motivi di segretezza <br> secondo l’articolo 80*b* capoverso 2 della legge federale del 20 marzo 1981[^13] sull’assistenza in materia penale;
 - b. se lo esige l’articolo 27 della convenzione.
 
 <sup>4</sup> Oggetti, documenti e atti che sono stati consegnati all’Amministrazione federale delle contribuzioni o che quest’ultima si è procurata non possono essere utilizzati ai fini dell’applicazione del diritto fiscale svizzero. È fatto salvo l’articolo 16 paragrafo 4.
@@ -160,7 +159,7 @@ La persona interessata può partecipare alla procedura e consultare gli atti. La
 
 <sup>1</sup> Si può procedere alla perquisizione di locali soltanto se è probabile che in essi si trovino gli oggetti, i documenti e gli atti che sono in relazione con la richiesta di scambio di informazioni.
 
-<sup>2</sup> L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale del 22 marzo 1974[^13] sul diritto penale amministrativo.
+<sup>2</sup> L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale del 22 marzo 1974[^14] sul diritto penale amministrativo.
 
 ###### Art. 14 Sequestro di oggetti, documenti e atti
 
@@ -176,7 +175,7 @@ La persona interessata può partecipare alla procedura e consultare gli atti. La
 
 <sup>1</sup> Se la persona interessata acconsente di fornire le informazioni alla competente autorità germanica, può informarne per scritto l’Amministrazione federale delle contribuzioni. Tale consenso è irrevocabile.
 
-<sup>2</sup> L’Amministrazione federale delle contribuzioni constata per scritto il consenso e chiude la procedura con la trasmissione delle informazioni alla competente autorità.[^14]
+<sup>2</sup> L’Amministrazione federale delle contribuzioni constata per scritto il consenso e chiude la procedura con la trasmissione delle informazioni alla competente autorità.[^15]
 
 <sup>3</sup> Se il consenso riguarda solo una parte delle informazioni, i rimanenti oggetti, documenti e atti vengono trasmessi con decisione finale conformemente agli articoli 10 e seguenti.
 
@@ -192,11 +191,11 @@ La persona interessata può partecipare alla procedura e consultare gli atti. La
 
 ###### Art. 17 Rimedi giuridici
 
-<sup>1</sup> La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla trasmissione delle informazioni può essere impugnata con ricorso secondo le disposizioni generali concernenti l’organizzazione giudiziaria.[^15]
+<sup>1</sup> La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla trasmissione delle informazioni può essere impugnata con ricorso secondo le disposizioni generali concernenti l’organizzazione giudiziaria.[^16]
 
 <sup>2</sup> Anche il detentore delle informazioni è autorizzato al ricorso, per quanto faccia valere interessi propri.
 
-<sup>3</sup> ...[^16]
+<sup>3</sup> ...[^17]
 
 <sup>4</sup> Ogni decisione anteriore alla decisione finale, compresa quella relativa a misure coercitive, è immediatamente esecutiva e può essere impugnata solo congiuntamente alla decisione finale.
 
@@ -204,7 +203,7 @@ La persona interessata può partecipare alla procedura e consultare gli atti. La
 
 ###### Art. 18 Diritto previgente: abrogazione
 
-L’ordinanza del 7 febbraio 1973[^17] concernente la convenzione germano-svizzera di doppia imposizione è abrogata.
+L’ordinanza del 7 febbraio 1973[^18] concernente la convenzione germano-svizzera di doppia imposizione è abrogata.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -218,18 +217,19 @@ La presente ordinanza entra in vigore il 1° luglio 2003.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.913.62
-[^3]: Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 19).
-[^4]: Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 19).
-[^5]: Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 19).
-[^6]: Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 19).
-[^7]: Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 19).
-[^8]: Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 19).
-[^9]: Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 19).
-[^10]: Nuovo testo giusta il n. II 51 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^3]: Nuovo testo giusta il n. II 4 dell’O del 10 nov. 2021 concernente l’adeguamento del diritto federale nell’ambito dell’esecuzione delle convenzioni internazionali in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 704).
+[^4]: Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 19).
+[^5]: Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 19).
+[^6]: Introdotto dal n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 19).
+[^7]: Introdotto dal n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 19).
+[^8]: Introdotto dal n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 19).
+[^9]: Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 19).
+[^10]: Introdotto dal n. I dell’O del 22 dic. 2004, in vigore dal 1° gen. 2005 (RU 2005 19).
 [^11]: Nuovo testo giusta il n. II 51 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^12]: RS 351.1
-[^13]: RS 313.0
-[^14]: RU 2004 4243
-[^15]: Nuovo testo giusta il n. II 51 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^16]: Abrogato dal n. II 51 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^17]: [RU 1973 296]
+[^12]: Nuovo testo giusta il n. II 51 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^13]: RS 351.1
+[^14]: RS 313.0
+[^15]: RU 2004 4243
+[^16]: Nuovo testo giusta il n. II 51 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^17]: Abrogato dal n. II 51 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^18]: [RU 1973 296]

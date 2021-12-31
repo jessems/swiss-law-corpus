@@ -4,8 +4,8 @@ sr: "672.913.610"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/229"
 title: "Ordonnance du 30 avril 2003 relative à la convention germano-suisse de double imposition"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-229-20070101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/229/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-229-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordonnance<br>relative à la convention germano-suisse de double imposition
 
-du 30 avril 2003 (Etat le 1<sup>er</sup> janvier 2007)
+du 30 avril 2003 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’arrêté fédéral du 22 juin 1951 concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions[^1],<br>vu la Convention du 11 août 1971 entre la Confédération suisse et la République fédérale d’Allemagne en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (Convention)[^2],
+vu l’art. 35, al. 1, de la loi fédérale du 18 juin 2021 relative à l’exécution des conventions internationales dans le domaine fiscal[^1], <br>vu la Convention du 11 août 1971 entre la Confédération suisse et la République fédérale d’Allemagne en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (Convention)[^2],[^3]
 
 arrête:
 
@@ -25,11 +25,11 @@ arrête:
 
 ###### Art. 1 Dégrèvement par voie de remboursement
 
-<sup>1</sup> Le dégrèvement des impôts sur les dividendes et les intérêts, que prévoient les art. 10 et 11 de la Convention, est accordé par la Suisse sous forme de remboursement entier ou partiel de l’impôt anticipé. Les art. 3 et 3*a* sont réservés.[^3]
+<sup>1</sup> Le dégrèvement des impôts sur les dividendes et les intérêts, que prévoient les art. 10 et 11 de la Convention, est accordé par la Suisse sous forme de remboursement entier ou partiel de l’impôt anticipé. Les art. 3 et 3*a* sont réservés.[^4]
 
 <sup>2</sup> La présente ordonnance n’est pas applicable au remboursement de l’impôt anticipé auquel des résidents de la République fédérale d’Allemagne peuvent prétendre en vertu de la législation fédérale suisse.
 
-###### Art. 2 Procédure de remboursement[^4]
+###### Art. 2 Procédure de remboursement[^5]
 
 <sup>1</sup> L’ayant droit, qui est un résident de la République fédérale d’Allemagne, doit demander le remboursement de l’impôt anticipé au moyen de la formule 85.
 
@@ -37,13 +37,13 @@ arrête:
 
 <sup>3</sup> Le requérant doit présenter l’exemplaire certifié de la demande à l’Administration fédérale des contributions à Berne dans les trois ans suivant la fin de l’année civile en laquelle les dividendes ou les intérêts sont échus.
 
-<sup>4</sup> L’Administration fédérale des contributions vérifie le bien-fondé et l’exactitude de la demande. Elle s’adresse directement au requérant pour obtenir les renseignements et les preuves complémentaires dont elle a besoin. [^5]
+<sup>4</sup> L’Administration fédérale des contributions vérifie le bien-fondé et l’exactitude de la demande. Elle s’adresse directement au requérant pour obtenir les renseignements et les preuves complémentaires dont elle a besoin. [^6]
 
-<sup>5</sup> Elle communique par écrit le résultat de l’examen au requérant et verse le montant qu’elle doit rembourser à l’adresse indiquée dans la demande. [^6]
+<sup>5</sup> Elle communique par écrit le résultat de l’examen au requérant et verse le montant qu’elle doit rembourser à l’adresse indiquée dans la demande. [^7]
 
-<sup>6</sup> Si la demande est rejetée en tout ou en partie par l’Administration fédérale des contributions, le requérant peut exiger d’elle une décision. Cette décision lui sera notifiée avec l’indication des motifs et des voies de droit. [^7]
+<sup>6</sup> Si la demande est rejetée en tout ou en partie par l’Administration fédérale des contributions, le requérant peut exiger d’elle une décision. Cette décision lui sera notifiée avec l’indication des motifs et des voies de droit. [^8]
 
-###### Art. 3[^8] Procédure de déclaration des dividendes provenant de participations importantes
+###### Art. 3[^9] Procédure de déclaration des dividendes provenant de participations importantes
 
 <sup>1</sup> L’Administration fédérale des contributions peut autoriser une société suisse, sur demande, à verser les dividendes destinés à une société allemande sans retenir l’impôt anticipé, pour autant que les conditions de l’art. 10, par. 3, de la Convention soient remplies.
 
@@ -55,7 +55,7 @@ arrête:
 
 <sup>5</sup> La société suisse doit aviser immédiatement l’Administration fédérale des contributions dès que les conditions à remplir pour avoir droit à la procédure de déclaration ne sont plus réunies.
 
-###### Art. 3a[^9] Déclaration à l’Administration fédérale des contributions
+###### Art. 3a[^10] Déclaration à l’Administration fédérale des contributions
 
 <sup>1</sup> Si elle dispose d’une autorisation, la société suisse qui paie les dividendes déclare spontanément le paiement des dividendes à l’Administration fédérale des contributions, dans les 30 jours qui suivent l’échéance, à l’aide de la formule 108 qu’elle joint à la déclaration officielle.
 
@@ -63,7 +63,7 @@ arrête:
 
 <sup>3</sup> L’Administration fédérale des contributions peut transmettre un double de la formule 108 aux autorités allemandes compétentes.
 
-###### Art. 4[^10] Voies de droit
+###### Art. 4[^11] Voies de droit
 
 Les décisions de l’Administration fédérale des contributions sont sujettes à recours conformément aux dispositions générales de la procédure fédérale.
 
@@ -98,7 +98,7 @@ Les personnes, qui sont des résidents de Suisse et qui prétendent aux dégrèv
 
 <sup>4</sup> Les autorités fiscales cantonales et l’Administration fédérale des contributions sont en droit de procéder à des enquêtes complémentaires.
 
-# Section 3 Echange de renseignements en général
+# Section 3 Échange de renseignements en général
 
 ###### Art. 8
 
@@ -106,9 +106,9 @@ Les personnes, qui sont des résidents de Suisse et qui prétendent aux dégrèv
 
 <sup>2</sup> L’Administration fédérale des contributions statue sur les contestations qui s’élèvent au sujet de la communication de renseignements de ce genre.
 
-<sup>3</sup> La décision de l’Administration fédérale des contributions est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^11]
+<sup>3</sup> La décision de l’Administration fédérale des contributions est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^12]
 
-# Section 4 Echange de renseignements en cas de fraude fiscale
+# Section 4 Échange de renseignements en cas de fraude fiscale
 
 ###### Art. 9 Examen préliminaire des demandes allemandes
 
@@ -136,7 +136,7 @@ Les personnes, qui sont des résidents de Suisse et qui prétendent aux dégrèv
 
 La personne concernée peut prendre part à la procédure et consulter le dossier. La consultation du dossier et la participation à la procédure ne peuvent être refusées que:
 
-- a. pour les pièces et les actes de procédure qu’il y a lieu de garder secrets en vertu de l’art. 80*b*, al. 2, de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^12]; ou
+- a. pour les pièces et les actes de procédure qu’il y a lieu de garder secrets en vertu de l’art. 80*b*, al. 2, de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^13], ou
 - b. si l’art. 27 de la Convention l’exige.
 
 <sup>4</sup> Les objets, documents et pièces qui ont été remis à l’Administration fédérale des contributions ou que cette dernière a obtenus ne doivent pas être utilisés à des fins d’application du droit fiscal suisse. L’art. 16, al. 4, est réservé.
@@ -155,7 +155,7 @@ La personne concernée peut prendre part à la procédure et consulter le dossie
 
 <sup>1</sup> Des locaux ne peuvent être perquisitionnés que s’il est vraisemblable que les objets, documents et pièces en relation avec la demande d’échange de renseignements s’y trouvent.
 
-<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^13].
+<sup>2</sup> La perquisition est régie par l’art. 49 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^14].
 
 ###### Art. 14 Saisie d’objets, de documents et de pièces
 
@@ -187,11 +187,11 @@ La personne concernée peut prendre part à la procédure et consulter le dossie
 
 ###### Art. 17 Voies de droit
 
-<sup>1</sup> La décision finale de l’Administration fédérale des contributions relative à la transmission de renseignements est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^14]
+<sup>1</sup> La décision finale de l’Administration fédérale des contributions relative à la transmission de renseignements est sujette à recours conformément aux dispositions générales de la procédure fédérale.[^15]
 
 <sup>2</sup> Le détenteur de renseignements a également qualité pour recourir dans la mesure où il fait valoir des intérêts propres.
 
-<sup>3</sup> …[^15]
+<sup>3</sup> …[^16]
 
 <sup>4</sup> Toute décision précédant la décision finale, y compris une décision relative à des mesures de contrainte, est immédiatement exécutoire et ne peut être attaquée que conjointement avec la décision finale.
 
@@ -199,7 +199,7 @@ La personne concernée peut prendre part à la procédure et consulter le dossie
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance du 7 février 1973 relative à la convention germano-suisse de double imposition[^16] est abrogée.
+L’ordonnance du 7 février 1973 relative à la convention germano-suisse de double imposition[^17] est abrogée.
 
 ###### Art. 19 Dispositions transitoires
 
@@ -213,17 +213,18 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2003.
 
 [^1]: RS 672.2
 [^2]: RS 0.672.913.62
-[^3]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
+[^3]: Nouvelle teneur selon le ch. II 4 de l’O du 10 nov. 2021 modifiant le droit fédéral dans le domaine de l’exécution des conventions internationales dans le domaine fiscal, en vigueur depuis le 1er janv. 2022 (RO 2021 704).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
-[^5]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
 [^6]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
 [^7]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
-[^9]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
-[^10]: Nouvelle teneur selon le ch. II 51 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^8]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
+[^10]: Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2005 19).
 [^11]: Nouvelle teneur selon le ch. II 51 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^12]: RS 351.1
-[^13]: RS 313.0
-[^14]: Nouvelle teneur selon le ch. II 51 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^15]: Abrogé par le ch. II 51 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^16]: [RO 1973 294]
+[^12]: Nouvelle teneur selon le ch. II 51 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^13]: RS 351.1
+[^14]: RS 313.0
+[^15]: Nouvelle teneur selon le ch. II 51 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^16]: Abrogé par le ch. II 51 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^17]: [RO 1973 294]
