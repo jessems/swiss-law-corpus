@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.13"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Rechtspflege der Thurgauischen Landeskirche"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/184589/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18436"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung der Evangelischen Synode des Kantons
 Thurgau über die Rechtspflege der Thurgauischen
 Landeskirche
-vom 23. Juni 2003 (Stand 1. Oktober 2017)
+vom 23. Juni 2003 (Stand 1. Januar 2022)
 
 1. Geltungsbereich und Begriffe
 1.1. Geltungsbereich
@@ -22,15 +22,16 @@ vom 23. Juni 2003 (Stand 1. Oktober 2017)
 Grundsatz
 1 Diese Verordnung regelt:
 1.
-das Verfahren vor dem Kirchenrat;
+das Verfahren vor dem Kirchenrat
 2.
-das Verfahren vor der Rekurs- und Beschwerdekommission;
+das Verfahren vor der Rekurs- und Beschwerdekommission
 3.
 das Aufsichtsbeschwerdeverfahren vor der Kirchenvorsteherschaft oder der
-Aufsichtskommission der Kirchgemeinden.
+Aufsichtskommission der Kirchgemeinden
 § 2
 Verwaltungsrechtspflegegesetz
-1 Für das Verfahren vor kirchlichen Behörden gilt das Gesetz über die Verwaltungsrechtspflege des Kantons Thurgau vom 23. Februar 1981 (Verwaltungsrechtspflegegesetz)1), soweit diese Verordnung nichts anderes regelt.
+1 Für das Verfahren vor kirchlichen Behörden gilt das Gesetz über die Verwaltungsrechtspflege des Kantons Thurgau (VRG)1), soweit diese Verordnung nichts anderes
+regelt.
 
 1.2. Begriffe
 § 3
@@ -40,7 +41,7 @@ Kirchgemeinden, der Kirchenrat sowie die Rekurs- und Beschwerdekommission.
 
 1)
 
-170.1
+RB 170.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -49,7 +50,7 @@ Kirchgemeinden, der Kirchenrat sowie die Rekurs- und Beschwerdekommission.
 187.13
 § 4
 
-Rechtspflege Landeskirche - V der Evangelischen Synode
+Rechtspflegeverordnung
 
 Entscheid
 
@@ -57,21 +58,21 @@ Entscheide sind Anordnungen von Behörden im Einzelfall, die sich auf das Recht
 der evangelischen Landeskirche des Kantons Thurgau oder das öffentliche Recht
 stützen und zum Gegenstand haben:
 1.
-die Begründung, Änderung oder Aufhebung von Rechten oder Pflichten;
+die Begründung, Änderung oder Aufhebung von Rechten oder Pflichten
 2.
-die Feststellung des Bestehens, Nichtbestehens oder des Umfanges von Rechten oder Pflichten;
+die Feststellung des Bestehens, Nichtbestehens oder des Umfanges von Rechten oder Pflichten
 3.
 die Abweisung von Begehren auf Begründung, Änderung, Aufhebung oder
 Feststellung von Rechten oder Pflichten sowie das Nichteintreten auf solche
-Begehren.
+Begehren
 2 Als Entscheide gelten auch Vollstreckungs- und Zwischenverfügungen.
 1
 
 2. Allgemeine Verfahrensbestimmungen
 § 5
 Ausstand
-1 Es gilt die Ausstandsregel gemäss Verwaltungsrechtspflegegesetz 2). Ein Mitglied
-der Rekurs- und Beschwerdekommission hat überdies in Angelegenheiten der eigenen Kirchgemeinde den Ausstand zu wahren.
+1 Es gilt die Ausstandsregel gemäss VRG. Ein Mitglied der Rekurs- und Beschwer dekommission hat überdies in Angelegenheiten der eigenen Kirchgemeinde den
+Ausstand zu wahren.
 § 6
 Rechtliches Gehör
 1 Die Betroffenen sind vor Erlass eines Entscheides anzuhören, ausgenommen im
@@ -89,13 +90,10 @@ geben, als die zu schützenden Interessen es erlauben.
 Ermittlung des Sachverhaltes
 1 Die Behörde ermittelt den Sachverhalt und erhebt, wo nötig, die Beweise von
 Amtes wegen.
-2)
 
 2
 
-170.1
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
+Rechtspflegeverordnung
 
 187.13
 
@@ -111,22 +109,22 @@ von Amtes wegen an.
 Inhalt des Entscheides
 1 Ein Entscheid muss enthalten:
 1.
-die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt,
+die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt
 2.
-die Bezeichnung der entscheidenden Behörde und bei Organen der Verwaltungsrechtspflege deren Zusammensetzung,
+die Bezeichnung der entscheidenden Behörde und bei Organen der Verwaltungsrechtspflege deren Zusammensetzung
 3.
-das Erkenntnis,
+das Erkenntnis
 4.
-die Kostenregelung,
+die Kostenregelung
 5.
 den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe von Frist
-und Instanz,
+und Instanz
 6.
-die Adressaten,
+die Adressaten
 7.
-die Daten des Entscheides und des Versandes,
+die Daten des Entscheides und des Versandes
 8.
-die erforderlichen Unterschriften.
+die erforderlichen Unterschriften
 § 11
 Zustellung
 1 Der Entscheid wird mit eingeschriebenem Brief zugestellt.
@@ -136,24 +134,17 @@ Beginn der Rechtsmittelfrist
 2 Bei Beschlüssen der Kirchgemeinde beginnt sie am Tag nach dem Beschlussdatum.
 § 13
 Fristen
-1 Die Bestimmungen des Verwaltungsrechtspflegegesetzes 1) über die Wahrung der
-Fristen, die Fristerstreckung, sowie die Wiederherstellung der Fristen gelten auch für
-das Rekurs- und Beschwerdeverfahren vor dem Kirchenrat und der Rekurs- und Beschwerdekommission.
-
-1)
-
-170.1
+1 Die Bestimmungen des VRG über die Wahrung der Fristen, die Fristerstreckung,
+sowie die Wiederherstellung der Fristen gelten auch für das Rekurs- und Beschwerdeverfahren vor dem Kirchenrat und der Rekurs- und Beschwerdekommission.
+2 Fällt der Ablauf der Frist zur Einreichung eines Rekurses oder einer Beschwerde in
+die Gerichtsferien, gilt sie bis zum siebenten Tag nach deren Ende als verlängert.
+3 Die Gerichtsferien gemäss dem Verwaltungsrechtspflegegesetz gelten für das Rekurs- und Beschwerdeverfahren.
 
 3
 
 187.13
 
-Rechtspflege Landeskirche - V der Evangelischen Synode
-
-Fällt der Ablauf der Frist zur Einreichung eines Rekurses oder einer Beschwerde in
-die Gerichtsferien, gilt sie bis zum siebenten Tag nach deren Ende als verlängert.
-3 Die Gerichtsferien gemäss dem Verwaltungsrechtspflegegesetz gelten für das Rekurs- und Beschwerdeverfahren.
-2
+Rechtspflegeverordnung
 
 3. Organisation der Rekurs- und Beschwerdeinstanzen
 3.1. Der Kirchenrat als Rekurs- und Aufsichtsbeschwerdeinstanz
@@ -179,31 +170,32 @@ auch im Beschwerdeverfahren in Fünferbesetzung, welcher zwei Geistliche und
 mindestens eine juristische Fachperson angehören. Jedes Kommissionsmitglied ist
 dabei zur Stimmabgabe verpflichtet. *
 2 In Siebenerbesetzung wählt sie den Vizepräsidenten oder die Vizepräsidentin sowie den Aktuar oder die Aktuarin.
-
-1)
-
-4
-
-187.11
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
-
-187.13
-
-Mitglieder einer Aufsichtskommission sind nicht in die Rekurs- und Beschwerdekommission wählbar. *
-3
-
+3 Mitglieder einer Aufsichtskommission sind nicht in die Rekurs- und Beschwerdekommission wählbar. *
 § 17
 Präsidium
 1 Der Präsident oder die Präsidentin vertritt die Kommission nach aussen. Er oder sie
 bestimmt und beaufsichtigt das Kanzleipersonal.
 2 Der Präsident oder die Präsidentin führt eine Geschäftskontrolle.
+1)
+
+4
+
+RB 187.11
+
+Rechtspflegeverordnung
+
 § 18
+
+187.13
+
 Aktuariat
-1 Als Aktuar oder Aktuarin amtet ein Mitglied der Kommission. Er oder sie führt die
+
+Als Aktuar oder Aktuarin amtet ein Mitglied der Kommission. Er oder sie führt die
 Protokolle und redigiert die Entscheide.
 2 Die Rekurs- und Beschwerdekommission kann in Fünfer-Besetzung für besondere
 Fälle einen ausserordentlichen Aktuar oder eine ausserordentliche Aktuarin beiziehen. *
+1
+
 § 19
 Verhandlung
 1 Mündliche Verhandlungen finden nur auf Ersuchen einer Partei oder auf Anordnung der Verfahrensleitung statt.
@@ -219,12 +211,6 @@ einen selbständigen Präsidialentscheid ab.
 Berichterstattung
 1 Die Rekurs- und Beschwerdekommission erstattet im Jahresbericht des Kirchenrates der Synode jährlich Bericht über ihre Tätigkeit.
 
-5
-
-187.13
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
-
 3.3. Die Aufsichtskommission der Kirchgemeinde
 § 22
 Organisation
@@ -234,6 +220,15 @@ Organisation
 Adressen
 1 Die Adressen des Präsidiums und des Aktuariates der Aufsichtskommission sind
 innert drei Monaten nach Beginn ihrer Amtsdauer dem Kirchenrat schriftlich mitzuteilen.
+1)
+
+RB 187.131
+
+5
+
+187.13
+
+Rechtspflegeverordnung
 
 4. Rekurs-, Beschwerde- und Aufsichtsbeschwerdeverfahren
 4.1. Das Rekursverfahren
@@ -247,44 +242,40 @@ Rekursberechtigung
 Rekursinstanz
 1 Rekursinstanzen sind:
 1.
-Der Kirchenrat für Entscheide der Kirchenvorsteherschaften und für Beschlüsse der Kirchgemeinden;
+der Kirchenrat für Entscheide der Kirchenvorsteherschaften und für Beschlüsse der Kirchgemeinden
 2.
 die Rekurs- und Beschwerdekommission für erstinstanzliche Entscheide des
-Kirchenrates und Entscheide der Aufsichtskommissionen.
-
-1)
-
-6
-
-187.131
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
-
+Kirchenrates und Entscheide der Aufsichtskommissionen
 § 27
-
-187.13
-
 Frist und Form
-
-Die Rekursschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz
-unterzeichnet und im Doppel schriftlich einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen.
+1 Die Rekursschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz
+unterzeichnet und im Doppel schriftlich einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. *
 2 Bei mangelhaften Rekurseingaben setzt das Präsidium der rekursführenden Person
 eine Frist zur Ergänzung und teilt ihr gleichzeitig mit, dass nach Ablauf der unbenützten Frist aufgrund der Akten entschieden oder, wenn Antrag, Begründung oder
 Unterschrift fehlt, auf den Rekurs nicht eingetreten werde.
-1
-
 § 28
 Rekursgründe
 1 Mit dem Rekurs können alle Mängel des Verfahrens und des angefochtenen Entscheides geltend gemacht werden.
 2 In Angelegenheiten des eigenen Wirkungskreises der Kirchgemeinde und der Kirchenvorsteherschaft kann sich die rekursführende Person nicht auf Unangemessenheit des Entscheides berufen.
+
+6
+
+Rechtspflegeverordnung
+
 § 29
+
+187.13
+
 Vernehmlassung
-1 Erweist sich der Rekurs nicht zum vornherein als unzulässig oder unbegründet, ist
+
+Erweist sich der Rekurs nicht zum vornherein als unzulässig oder unbegründet, ist
 er der Vorinstanz und allfälligen weiteren Beteiligten, die durch das Rekursbegehren
 in ihren schutzwürdigen Interessen berührt werden, zur schriftlichen Vernehmlassung zuzustellen.
 2 Mit der Vernehmlassung überweist die Vorinstanz die Akten.
 3 Die Rekursinstanz kann einen weiteren Schriftenwechsel oder eine mündliche Verhandlung anordnen.
 4 Die Rekursinstanz strebt in geeigneten Fällen eine gütliche Verständigung an.
+1
+
 § 30
 Erledigung durch Entscheid oder Abschreibung
 1 Die Rekursinstanz entscheidet, ohne an die Anträge der Beteiligten gebunden zu
@@ -293,12 +284,6 @@ Entscheidung an die Vorinstanz zurückweisen.
 2 Wegen Unangemessenheit darf der angefochtene Entscheid zu Ungunsten der rekursführenden Person nur geändert werden, sofern die Änderung zugunsten eines
 anderen Beteiligten erfolgt. Die Betroffenen sind zuvor anzuhören.
 3 Wird der Rekurs durch Vergleich, Rückzug oder Anerkennung erledigt oder gegenstandslos, wird er am Protokoll abgeschrieben.
-
-7
-
-187.13
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
 
 4.2. Das Beschwerdeverfahren
 § 31
@@ -310,26 +295,35 @@ Beschwerdeinstanz
 1 Beschwerdeinstanzen sind:
 1.
 Die Rekurs- und Beschwerdekommission der Landeskirche bei Beschwerden
-gegen Rekursentscheide des Kirchenrates,
+gegen Rekursentscheide des Kirchenrates
 2.
-das Verwaltungsgericht bei Beschwerden gegen Rekursentscheide der Rekursund Beschwerdekommission der Landeskirche.
+das Verwaltungsgericht bei Beschwerden gegen Rekursentscheide der Rekursund Beschwerdekommission der Landeskirche
 § 33
 Beschwerdegründe
 1 Mit der Beschwerde können Rechtsverletzungen, sowie unrichtige oder unvollständige Feststellung des Sachverhaltes geltend gemacht werden.
-2 Als Rechtsverletzungen gelten insbesondere:
+
+7
+
+187.13
+
+Rechtspflegeverordnung
+
+Als Rechtsverletzungen gelten insbesondere:
 1.
 die unrichtige Anwendung oder die Nichtanwendung eines Rechtssatzes oder
-eines allgemeinen anerkannten Rechtsgrundsatzes,
+eines allgemeinen anerkannten Rechtsgrundsatzes
 2.
-die unrichtige rechtliche Beurteilung einer Tatsache,
+die unrichtige rechtliche Beurteilung einer Tatsache
 3.
-die Ermessensüberschreitung und der Ermessensmissbrauch,
+die Ermessensüberschreitung und der Ermessensmissbrauch
 4.
-die Missachtung wesentlicher Verfahrensvorschriften.
+die Missachtung wesentlicher Verfahrensvorschriften
+2
+
 § 34
 Frist und Form
-1 Die Beschwerdeschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen
-Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen.
+1 Die Beschwerdeschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen
+Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. *
 § 35
 Neue Vorbringen
 1 Neue Begehren sind vor der Beschwerdeinstanz nicht zulässig.
@@ -338,12 +332,6 @@ Neue Vorbringen
 Entscheidungsbereich
 1 Die Rekurs- und Beschwerdekommission als Beschwerdeinstanz darf über die Begehren der beschwerdeführenden Person nicht hinausgehen und den angefochtenen
 Entscheid nicht zu deren Nachteil ändern.
-
-8
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
-
-187.13
 
 4.3. Aufsichtsbeschwerde und Anzeige *
 § 37
@@ -354,12 +342,21 @@ Aufsichtsbeschwerdeinstanz
 1 Die Aufsichtskommission der Kirchgemeinde entscheidet in erster Instanz über
 Aufsichtsbeschwerden betreffend die Amtstätigkeit der Pfarrer, Pfarrerinnen, Diakone oder Diakoninnen in organisatorischer und administrativer Hinsicht.
 2 Die Kirchenvorsteherschaft ist zuständig für Aufsichtsbeschwerden gegen ihre übrigen Mitglieder und gegen das von der Kirchgemeinde angestellte Personal.
-3 Der Kirchenrat entscheidet in erster Instanz über Aufsichtsbeschwerden gegen die
+
+8
+
+Rechtspflegeverordnung
+
+187.13
+
+Der Kirchenrat entscheidet in erster Instanz über Aufsichtsbeschwerden gegen die
 Amtstätigkeit von Kirchenvorsteherschaften und grundsätzlich über Aufsichtsbeschwerden gegen die Tätigkeit von landeskirchlichen Ämtern oder Beauftragten.
 Nimmt ein Mitglied des Kirchenrates gleichzeitig ein landeskirchliches Amt wahr,
 obliegt die Aufsicht über das entsprechende Amt den übrigen Kirchenratsmitgliedern, die dazu eine spezielle Aufsichtskommission bilden. Aufsichtbeschwerden gegen alle Mitarbeiter des betreffenden landeskirchlichen Amtes sind an diese kirchenrätliche Aufsichtskommission zu richten.
 4 Über Aufsichtsbeschwerden gegen die Amtsführung von Pfarrern oder Pfarrerinnen, Diakonen oder Diakoninnen entscheidet der Kirchenrat nur in geistlich-theologischer Hinsicht.
 5 Der Kirchenrat entscheidet über Aufsichtsbeschwerden gegen Aufsichtskommissionen. *
+3
+
 § 39
 Frist und Form
 1 Die Aufsichtsbeschwerde ist an keine Frist gebunden.
@@ -371,17 +368,9 @@ Amtes wegen erfordern, können Gegenstand einer Anzeige bilden. *
 2 Eine Anzeige kann von jedermann jederzeit bei der Aufsichtsbehörde im Sinne von
 § 38 dieser Verordnung erhoben werden.
 3 Wer eine Anzeige erstattet, ist damit nicht am Verfahren beteiligt.
-
-9
-
-187.13
 § 41
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
-
 Massnahmen
-
-Die Aufsichtskommission kann unter anderem als Massnahmen eine Weiterbildung
+1 Die Aufsichtskommission kann unter anderem als Massnahmen eine Weiterbildung
 oder Supervision anordnen, eine Neuordnung des Pflichtenheftes veranlassen oder
 einen Verweis aussprechen.
 2 Dem Kirchenrat stehen dieselben Massnahmen zur Verfügung. Überdies kann er
@@ -390,9 +379,16 @@ Aufsichtskommission Besoldungskürzungen oder Sistierung von Besoldungserhöhung
 3 Bei arger Misswirtschaft einer Kirchenvorsteherschaft oder beharrlicher Nichtbefolgung von angeordneten Massnahmen kann der Kirchenrat Neuwahlen anordnen.
 4 Die Kirchenvorsteherschaft kann in ihrer Funktion als Aufsichtsinstanz dieselben
 Massnahmen anordnen wie der Kirchenrat.
-5 Die Aufsichtsinstanzen beachten bei der Festsetzung von Art und Umfang der
+
+9
+
+187.13
+
+Rechtspflegeverordnung
+
+Die Aufsichtsinstanzen beachten bei der Festsetzung von Art und Umfang der
 Massnahmen den Grundsatz der Verhältnismässigkeit. Massnahmen mit Auswirkungen auf die Besoldung oder von grosser Tragweite für die betroffenen Personen dürfen nur mit vorausgegangener Androhung ausgesprochen werden.
-1
+5
 
 5. Die Kosten
 § 42
@@ -410,29 +406,27 @@ Kosten.
 Sonderfälle
 1 Sofern es die Umstände rechtfertigen, kann auf die Erhebung amtlicher Kosten verzichtet werden.
 2 Von den Kirchgemeinden und dem Kirchenrat werden in der Regel keine amtlichen Kosten erhoben.
-
-10
-
-Rechtspflege Landeskirche - V der Evangelischen Synode
-
 § 45
-
-187.13
-
 Verfahrensgebühr
-
-Die Verfahrensgebühr ist innerhalb des vorgesehenen Rahmens nach dem Aufwand der Behörde zu bemessen. Zu berücksichtigen sind die Bedeutung des Falles,
+1 Die Verfahrensgebühr ist innerhalb des vorgesehenen Rahmens nach dem Aufwand der Behörde zu bemessen. Zu berücksichtigen sind die Bedeutung des Falles,
 die Vermögensverhältnisse der kostenpflichtigen Partei und der Streitwert.
 2 In besonders aufwändigen Verfahren kann die Gebühr bis auf höchstens das Doppelte erhöht werden.
 3 Bei Abschreibung erheblich fortgeschrittener Prozesse kann höchstens die halbe
 Urteilsgebühr belastet werden.
-1
-
 § 46
 Gebührenhöhe
-1 Für das Rekursverfahren erhebt der Kirchenrat eine Verfahrensgebühr von
-Fr. 100.– bis 500.–.
-2 Die Rekurs- und Beschwerdekommission erhebt für das Rekurs- und Beschwerdeverfahren eine Verfahrensgebühr von Fr. 100.– bis Fr. 5 000.–.
+1 Für das Rekursverfahren erhebt der Kirchenrat eine Verfahrensgebühr von Fr. 100
+bis Fr. 500.
+
+10
+
+Rechtspflegeverordnung
+
+187.13
+
+Die Rekurs- und Beschwerdekommission erhebt für das Rekurs- und Beschwerdeverfahren eine Verfahrensgebühr von Fr. 100 bis Fr. 5'000.
+2
+
 § 47
 Barauslagen
 1 Die Barauslagen umfassen die im Verfahren entstandenen Kosten für Zeugenentschädigungen, Gutachten, Übersetzungen und andere Ausgaben.
@@ -442,17 +436,16 @@ Barauslagen
 6. Übergangs- und Schlussbestimmungen
 § 48
 Hängige Verfahren
-1 Verfahren welche vor der Inkraftsetzung dieser Verordnung anhängig gemacht
-worden sind, werden nach bisherigem Recht zu Ende geführt.
-§ 49
-Inkraftsetzung
-1 Diese Verordnung tritt auf den 1. Juni 2004 in Kraft.
+1 Die neuen Rechtsmittelfristen gemäss § 27 und § 34 sind ab Publikation im Amtsblatt für alle Verfahren gültig. *
+§ 49 *
+
+…
 
 11
 
 187.13
 
-Rechtspflege Landeskirche - V der Evangelischen Synode
+Rechtspflegeverordnung
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -462,9 +455,13 @@ Erlass
 § 18 Abs. 2
 § 22 Abs. 1
 § 22 Abs. 2
+§ 27 Abs. 1
+§ 34 Abs. 1
 Titel 4.3.
 § 38 Abs. 5
 § 40 Abs. 1
+§ 48 Abs. 1
+§ 49
 
 12
 
@@ -475,9 +472,13 @@ Beschluss
 26.06.2017
 15.03.2004
 15.03.2004
+05.07.2021
+05.07.2021
 15.03.2004
 15.03.2004
 15.03.2004
+05.07.2021
+05.07.2021
 
 Inkrafttreten
 01.06.2004
@@ -486,9 +487,13 @@ Inkrafttreten
 01.10.2017
 01.06.2004
 01.06.2004
+01.01.2022
+01.01.2022
 01.06.2004
 01.06.2004
 01.06.2004
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
@@ -498,8 +503,15 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 Amtsblatt
 keine Angabe
 33/2017
--
+51/2021
+51/2021
+51/2021
+51/2021
