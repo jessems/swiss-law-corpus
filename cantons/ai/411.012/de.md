@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189526/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Landesschulkommissionsbeschluss zum
 Schulgesetz *
 (LSKB SchG)
-vom 18. Mai 2005 (Stand 1. August 2020)
+vom 18. Mai 2005 (Stand 1. Januar 2022)
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG) sowie
 Art. 6 Abs. 2 und 3 des Finanzausgleichsgesetzes vom 28. April 2002
@@ -2320,27 +2320,27 @@ Für die Beurteilung des Härtefalls sind insbesondere eines oder mehrere
 der folgenden Kriterien massgebend:
 1
 
-a)
+a) *
 b)
 c) *
 d) *
 e) *
-f)
 40
 
-hohe Gesamtsteuerbelastung (Bezirk, Kirche, Schule)
+hohe Gesamtsteuerbelastung (Kanton, Bezirk, Schule) oder tiefe Finanzkraft je Einwohner
 geringes Eigenkapital bzw. die Nettoverschuldung
 Intensivweiterbildung von Lehrpersonen während des Rechnungsjahres
 längere Stellvertretungen wegen Krankheit oder Unfall einer Lehrperson mit zusätzlicher Belastung für die Schulgemeinde
 Altersstruktur der Lehrpersonen
-ausserkantonale Schulkosten
 
 Kanton Appenzell Innerrhoden
+f)
 g)
 h)
 
 411.012
 
+ausserkantonale Schulkosten
 verhältnismässig viele Schüler in den Kleinklassen
 übermässig hohe Transportkosten und Mittagsverpflegungen
 
@@ -2385,7 +2385,6 @@ I.III. Beiträge an die Aktion Freizeitgestaltung *
 Art. 99 *
 
 …
-
 41
 
 411.012
@@ -7834,6 +7833,16 @@ aufgehoben
 
 2020-19
 
+16.12.2021
+
+01.01.2022
+
+Art. 95 Abs. 1, a)
+
+geändert
+
+2021-51
+
 60
 
 411.012
@@ -12387,6 +12396,16 @@ geändert
 
 -
 
+Art. 95 Abs. 1, a)
+
+16.12.2021
+
+01.01.2022
+
+geändert
+
+2021-51
+
 Art. 95 Abs. 1, c)
 
 19.12.2018
@@ -12417,16 +12436,6 @@ geändert
 
 ---
 
-Art. 96
-
-07.12.2005
-
-07.12.2005
-
-geändert
-
--
-
 73
 
 411.012
@@ -12442,6 +12451,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 96
+
+07.12.2005
+
+07.12.2005
+
+geändert
+
+-
 
 Titel I.II.
 
@@ -12773,16 +12792,6 @@ eingefügt
 
 -
 
-Art. 108
-
-19.12.2018
-
-01.01.2019
-
-aufgehoben
-
----
-
 74
 
 411.012
@@ -12797,6 +12806,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 108
+
+19.12.2018
+
+01.01.2019
+
+aufgehoben
+
+---
 
 Art. 109
 
