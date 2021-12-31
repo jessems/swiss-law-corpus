@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192727/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211693/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinaziun tar la lescha per promover la tgira da persunas
 malsaunas e l'assistenza da persunas attempadas e da
 persunas che basegnan tgira (ordinaziun tar la lescha per
 promover la tgira da persunas malsaunas, OLTM)
-dals 19-12-2017 (versiun dals 01-01-2021)
+dals 19-12-2017 (versiun dals 01-01-2022)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 19 da december 2017
@@ -73,8 +73,8 @@ Chasas da persunas attempadas e da tgira sco er gruppas da tgira
 1
 Il quint annual sto vegnir fatg tenor ils princips davart il rendaquint che vegnan
 relaschads da la fundaziun per las recumandaziuns tecnicas per il rendaquint (Swiss
-GAAP RRQ) e tenor il manual da la federaziun grischuna "chasas ed ospitals" che sa
-basa sin quai. Il manual sto vegnir approvà da l'uffizi.
+GAAP RRQ) e tenor il manual da la federaziun grischuna "chasas ed ospitals" che
+sa basa sin quai. Il manual sto vegnir approvà da l'uffizi.
 2
 Las reservas libras na dastgan betg surpassar ina mesa svieuta annuala.
 3
@@ -410,19 +410,14 @@ DG 506.000
 7
 
 506.060
-5. Regiuns da planisaziun per la tgira ed assistenza
-Art. 13
-Regiuns da chasas da persunas attempadas e da tgira
-1
-La divisiun dal territori chantunal en regiuns da planisaziun per la tgira ed
-assistenza staziunara e l'attribuziun da las vischnancas a las regiuns da planisaziun
-vegnan fixadas en l'agiunta 4.
-Art. 14
-Regiuns da spitex
-1
-La divisiun dal territori chantunal en regiuns da planisaziun per la tgira ed
-assistenza ambulanta e l'attribuziun da las vischnancas a las regiuns da planisaziun
-vegnan fixadas en l'agiunta 5.
+5. … *
+Art. 13 *
+
+…
+
+Art. 14 *
+
+…
 
 6. Contribuziuns a las purschidas per la tgira ed assistenza
 staziunara da pazientas stablas e da pazients stabels sco er da
@@ -441,7 +436,8 @@ la regenza, sch'ina contribuziun chantunala è giustifitgada e quant gronda ch'e
 duai esser.
 3
 Contribuziuns d'investiziun vegnan concedidas mo, sch'il basegn è cumprovà e
-sch'igl è avant maun ina posiziun positiva da la regiun da planisaziun.
+sch'igl è avant maun ina posiziun positiva da la regiun da provediment da la
+sanadad. *
 Art. 16
 Custs da gestiun renconuschids
 1
@@ -453,16 +449,7 @@ custs che dastgan vegnir adossads maximalmain a las abitantas ed als abitants te
 l'artitgel 33 alinea 1 da la lescha 1) è decisiva la media aritmetica graduada da la
 media dals custs da las chasas da persunas attempadas e da tgira economicas sco er
 da las gruppas da tgira economicas.
-
-1)
-
-8
-
-DG 506.000
-
-506.060
 3
-
 Sco chasas da persunas attempadas e da tgira sco er sco gruppas da tgira
 economicas valan las instituziuns che han la media la pli bassa dals custs per di da
 tgira e che:
@@ -472,7 +459,16 @@ b)
 han realisà durant l'onn che preceda l'onn, en il qual è vegnì prendì il conclus,
 almain 80 pertschient dals dis da tgira ch'èn vegnids cumprovads da las
 instituziuns tenor la litera a.
+
+1)
+
+8
+
+DG 506.000
+
+506.060
 4
+
 Abitantas ed abitants pon chaschunar lavur extraordinaria da tgira e/u d'assistenza
 en ils suandants cas:
 a)
@@ -521,14 +517,14 @@ la fin dal mais che suonda il quartal.
 2
 La determinaziun definitiva da las contribuziuns da prestaziun tras l'uffizi vegn
 fatga suenter la controlla da las datas decisivas.
-9
-
-506.060
 3
-
 Sch'ils dis da tgira annunziads surpassan il maximum da dis da tgira pussaivels
 tenor ils letgs attribuids sin la glista da las chasas da tgira, vegnan deducids ils dis da
 tgira che surpassan il maximum, e quai cumenzond cun il stgalim da tgira il pli bass.
+
+9
+
+506.060
 Art. 18
 2. reducziun da las contribuziuns
 1
@@ -559,7 +555,7 @@ Contribuziuns da gestiun da las vischnancas
 En quai che concerna la finanziaziun da la part che la vischnanca sto pajar dals
 custs da tgira da persunas che entran directamain da l'exteriur en ina chasa da
 persunas attempadas e da tgira u en in gruppa da tgira ston las vischnancas da la
-regiun da planisaziun respectiva s'accordar ina cun l'autra.
+regiun da provediment da la sanadad respectiva s'accordar ina cun l'autra. *
 
 1)
 2)
@@ -691,6 +687,7 @@ b)
 sin maximalmain 168 uras per emna tar persunas, per las qualas i n'è betg
 pussaivel d'entrar en ina instituziun staziunara, sco er en cas da persunas
 grevamain malsaunas u en cas da persunas muribundas;
+
 12
 
 506.060
@@ -739,7 +736,7 @@ da la federaziun grischuna da spitex per prestaziuns da scolaziun che n'èn betg
 vegnidas furnidas.
 4
 Il reglament dal fond da scolaziun e l'import da las contribuziuns d'indemnisaziun
-che ston vegnir pajadas ston vegnir approvads da la regenza.
+che ston vegnir pajadas ston vegnir approvads da l'uffizi. *
 5
 La repartiziun dals imports, per ils quals las contribuziuns vegnan reducidas
 applitgond l'artitgel 44 alinea 1 literas g e h da la lescha, sin ils auters furniturs da
@@ -1066,6 +1063,14 @@ Conclus
 15-12-2020
 15-12-2020
 15-12-2020
+14-12-2021
+14-12-2021
+14-12-2021
+14-12-2021
+14-12-2021
+14-12-2021
+14-12-2021
+14-12-2021
 
 Entrada en vigur
 01-01-2018
@@ -1109,6 +1114,14 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2021
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 
 Element
 relasch
@@ -1150,6 +1163,14 @@ Art. 12d
 Art. 12e
 Art. 12f
 Art. 12g
+Agiunta 1
+Agiunta 2
+Titel 5.
+Art. 13
+Art. 14
+Art. 15 al. 3
+Art. 19 al. 1
+Art. 28 al. 4
 Agiunta 1
 Agiunta 2
 
@@ -1195,6 +1216,14 @@ integraziun
 integraziun
 midada dal cuntegn
 midada dal cuntegn
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2017-051
@@ -1238,6 +1267,14 @@ Publicaziun en la CUL
 2020-061
 2020-061
 2020-061
+2021-044
+2021-044
+2021-044
+2021-044
+2021-044
+2021-044
+2021-044
+2021-044
 
 19
 
@@ -1262,13 +1299,19 @@ Art. 12d
 Art. 12e
 Art. 12f
 Art. 12g
+Titel 5.
+Art. 13
+Art. 14
+Art. 15 al. 3
 Art. 16 al. 4, d)
 Art. 16 al. 4, e)
 Art. 16 al. 5bis
+Art. 19 al. 1
 Art. 22 al. 1
 Art. 25 al. 2
 Art. 26 al. 1
 Art. 27 al. 1
+Art. 28 al. 4
 Art. 31 al. 2, a)
 Art. 31 al. 2, b)
 Art. 31 al. 2, c)
@@ -1282,6 +1325,8 @@ Art. 47 al. 1, b)
 Agiunta 1
 Agiunta 1
 Agiunta 1
+Agiunta 1
+Agiunta 2
 Agiunta 2
 Agiunta 2
 Agiunta 2
@@ -1307,13 +1352,19 @@ Conclus
 15-12-2020
 15-12-2020
 15-12-2020
+14-12-2021
+14-12-2021
+14-12-2021
+14-12-2021
 11-12-2018
 11-12-2018
 11-12-2018
+14-12-2021
 17-12-2019
 17-12-2019
 17-12-2019
 17-12-2019
+14-12-2021
 17-12-2019
 17-12-2019
 17-12-2019
@@ -1327,9 +1378,11 @@ Conclus
 11-12-2018
 17-12-2019
 15-12-2020
+14-12-2021
 11-12-2018
 17-12-2019
 15-12-2020
+14-12-2021
 11-12-2018
 
 Entrada en vigur
@@ -1350,13 +1403,19 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2021
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 01-01-2019
 01-01-2019
 01-01-2019
+01-01-2022
 01-01-2020
 01-01-2020
 01-01-2020
 01-01-2020
+01-01-2022
 01-01-2020
 01-01-2020
 01-01-2020
@@ -1370,9 +1429,11 @@ Entrada en vigur
 01-01-2019
 01-01-2020
 01-01-2021
+01-01-2022
 01-01-2019
 01-01-2020
 01-01-2021
+01-01-2022
 01-01-2019
 
 Modificaziun
@@ -1393,9 +1454,15 @@ integraziun
 integraziun
 integraziun
 integraziun
+aboliziun
+aboliziun
+aboliziun
+midada
 midada
 integraziun
 integraziun
+midada
+midada
 midada
 midada
 midada
@@ -1410,6 +1477,8 @@ midada
 midada
 midada
 midada
+midada dal cuntegn
+midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
 midada dal cuntegn
@@ -1436,13 +1505,19 @@ Publicaziun en la CUL
 2020-061
 2020-061
 2020-061
+2021-044
+2021-044
+2021-044
+2021-044
 2018-020
 2018-020
 2018-020
+2021-044
 2019-034
 2019-034
 2019-034
 2019-034
+2021-044
 2019-034
 2019-034
 2019-034
@@ -1456,16 +1531,18 @@ Publicaziun en la CUL
 2018-020
 2019-034
 2020-061
+2021-044
 2018-020
 2019-034
 2020-061
+2021-044
 2018-020
 
 506.060-A1
 
 Agiunta 1: Chasas da persunas attempadas e da tgira e
 gruppas da tgira (art. 16 al. 7)
-(versiun dal 1. da schaner 2021)
+(versiun dal 1. da schaner 2022)
 
 Assistenza
 
@@ -1549,39 +1626,39 @@ fr./di
 40.–
 
 0.–
-12.40
-37.20
-62.–
-86.80
-111.60
-136.40
-161.20
-186.–
-210.80
-235.60
-260.40
-285.20
+12.70
+38.10
+63.50
+88.90
+114.30
+139.70
+165.10
+190.50
+215.90
+241.30
+266.70
+292.10
 
 171.–
-183.40
-208.20
-233.–
-257.80
-282.60
-307.40
-332.20
-357.–
-381.80
-406.60
-431.40
-456.20
+183.70
+209.10
+234.50
+259.90
+285.30
+310.70
+336.10
+361.50
+386.90
+412.30
+437.70
+463.10
 
 1
 
 506.060-A1
 
 Per la tgira ed assistenza d'abitantas e d'abitants che dovran extraordinariamain
-blera tgira u assistenza pon vegnir renconuschids supplementarmain 74.40
+blera tgira u assistenza pon vegnir renconuschids supplementarmain 76.20
 francs per ura.
 Custs supplementars pon vegnir renconuschids fin ad in temp da lavur da
 7,5 uras per di minus la lavur tenor il stgalim dal basegn da tgira fixà.
@@ -1592,7 +1669,7 @@ Assistenza
 
 Tgira
 
-Total
+total
 
 Basegn da tgira en minutas
 
@@ -1671,8 +1748,8 @@ fr./di
 40.–
 
 0.–
-2.80
-18.–
+3.10
+18.90
 23.–
 23.–
 23.–
@@ -1685,8 +1762,8 @@ fr./di
 23.–
 
 171.–
-173.80
-189.–
+174.10
+189.90
 194.–
 194.–
 194.–
@@ -1702,50 +1779,49 @@ fr./di
 3. Supplements e reducziuns sin ils custs renconuschids
 Sin ils custs renconuschids pon vegnir incassads maximalmain ils suandants
 supplements:
-a) retschavidras e retschaviders da prestaziuns extrachantunals: 20 francs per di da
-tgira;
-b) infrastructura: locaziun d'ina chombra cun ina surfatscha da basa da passa 30m2
+a) infrastructura: locaziun d'ina chombra cun ina surfatscha da basa da passa 30m2
 inclusiv ina plazza davantvart ed in local sanitar respectivamain d'ina chombra
 supplementara: 1 franc per m2 e di da tgira per la surfatscha da basa che surpassa
 ils 30m2;
-c) supplements individuals per prestaziuns da confort (p.ex. service en la stanza che
-na vegn betg chaschunà da la malsogna resp. da l'impediment): supplement da 20
-pertschient sin ils custs cumplains cumprovads;
-d) per ina dimora da vacanzas che dura main che 4 emnas: 250 francs u 10 francs per
-di.
+b) supplements individuals per prestaziuns da confort (p.ex. service en la stanza
+che na vegn betg chaschunà da la malsogna resp. da l'impediment): supplement
+da 20 pertschient sin ils custs cumplains cumprovads;
+c) per ina dimora da vacanzas che dura main che 4 emnas: 250 francs u 10 francs
+per di.
 Ils supplements individuals ston vegnir cumprovads mintgin per sasez e na dastgan
 betg vegnir incassads generalmain per stgalim dal basegn da tgira. Els ston vegnir
-fixads en moda clera e chapaivla en ils contracts tranter la chasa da tgira e las abitantas
-ed ils abitants da la chasa da tgira. I sto er vegnir resguardada la situaziun finanziala
-da las abitantas e dals abitants da la chasa da tgira, damai ch'ils supplements per
-l'infrastructura e per il confort individual na vegnan betg finanziads cun contribuziuns
-da prestaziuns supplementaras.
+fixads en moda clera e chapaivla en ils contracts tranter la chasa da tgira e las
+abitantas ed ils abitants da la chasa da tgira. I sto er vegnir resguardada la situaziun
+finanziala da las abitantas e dals abitants da la chasa da tgira, damai ch'ils
+supplements per l'infrastructura e per il confort individual na vegnan betg finanziads
+cun contribuziuns da prestaziuns supplementaras.
 L'incassament d'ulteriurs supplements n'è betg admess.
-Tar ils supplements individuals na tutgan betg ils servetschs persunals sco p.ex. l'attatg
-da telefon, taxas per discurs al telefon, taxas per la televisiun a cabel, taxas per l'attatg
-d'internet, transports da taxi e.u.v. Servetschs persunals giavischads da las persunas
-che retiran prestaziuns pon vegnir mess a quint supplementarmain tenor ils custs
-chaschunads.
+Tar ils supplements individuals na tutgan betg ils servetschs persunals sco p.ex.
+l'attatg da telefon, taxas per discurs al telefon, taxas per la televisiun a cabel, taxas
+per l'attatg d'internet, transports da taxi e.u.v. Servetschs persunals giavischads da
+las persunas che retiran prestaziuns pon vegnir mess a quint supplementarmain tenor
+ils custs chaschunads.
 Dals custs renconuschids ston vegnir fatgas almain las suandantas reducziuns:
 a) per chombras dublas e per chombras da trais: 10 francs per di da tgira;
 b) nagin agen local sanitar: 10 francs per di da tgira;
 c) en cas d'absenzas dastgan vegnir mess a quint – a partir da l'emprim di d'absenza
 – mo ils custs da pensiun minus 15 francs (maximalmain 116.– francs per di).
 
+4. Structuras da di e da notg da las chasas da persunas
+attempadas e da tgira sco er da las gruppas da tgira
+Per la dimora en las structuras da di u da notg vegnan renconuschids ils custs tenor
+la tabella "Custs renconuschids da las chasas da persunas attempadas e da tgira sco
+er da las gruppas da tgira" sco suonda:
+a) custs da pensiun: 50 %;
 3
 
 506.060-A1
-4. Structuras da di e da notg da las chasas da persunas
-attempadas e da tgira sco er da las gruppas da tgira
-Per la dimora en las structuras da di u da notg vegnan renconuschids ils custs tenor la
-tabella "Custs renconuschids da las chasas da persunas attempadas e da tgira sco er da
-las gruppas da tgira" sco suonda:
-a) custs da pensiun: 50 %;
 b) custs d'assistenza: 100 %.
 Las persunas che retiran prestaziuns ston, sch'ellas prendan dimora en las structuras
 da di u da notg, sa participar sco suonda vi da las contribuziuns menziunadas en la
-tabella "Custs che dastgan vegnir adossads maximalmain a las abitantas ed als abitants
-da las chasas da persunas attempadas e da tgira sco er da las gruppas da tgira":
+tabella "Custs che dastgan vegnir adossads maximalmain a las abitantas ed als
+abitants da las chasas da persunas attempadas e da tgira sco er da las gruppas da
+tgira":
 a) custs da pensiun: 50 %;
 b) custs d'assistenza: 100 %.
 
@@ -1755,7 +1831,7 @@ b) custs d'assistenza: 100 %.
 
 Agiunta 2: Servetschs da la tgira ed assistenza a chasa
 (art. 20 al. 3)
-(versiun dal 1. da schaner 2021)
+(versiun dal 1. da schaner 2022)
 
 1. Custs renconuschids dals servetschs da la tgira ed assistenza a chasa
 
@@ -1763,22 +1839,22 @@ Media da las
 prestaziuns da tgira
 (fr. per ura)
 
-109.50
+108.30
 
-88.40
+88.70
 
-(96.80)
+(98.50)
 
 Servetschs da la
 tgira ed assistenza a
 chasa senza ina incarica da prestaziun
 communala
 
-106.10
+104.–
 
-93.10
+93.40
 
-75.10
+76.80
 
 Tgirunzas e tgirunzs
 diplomads
@@ -1790,7 +1866,7 @@ Servetsch da pasts
 Prestaziuns OPMc3
 (fr. per ura)
 
-124.80
+120.70
 
 Prestaziuns da tegnairchasa
 e d'assistenza
@@ -1815,13 +1891,13 @@ Prestaziuns da tgira
 
 100.–
 
-77.–
+76.50
 
-21.30
+21.60
 
 85.–
 
-87.10
+88.70
 
 90.–
 
