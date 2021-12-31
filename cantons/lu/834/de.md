@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/3359/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/3875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11105"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Chemikaliengesetzgebung
 
-vom 28.04.2009 (Stand 01.01.2019)
+vom 28.04.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -65,11 +65,19 @@ beschliesst:
 
 <sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^5].
 
+# 3a Rechtsschutz \*
+
+###### § 6a \*
+
+<sup>1</sup> Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann innert 10 Tagen schriftlich und begründet Einsprache erhoben werden.
+
+<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^6], soweit das eidgenössische Recht nichts anderes vorsieht.
+
 # 4 Schlussbestimmungen
 
 ###### § 7 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973[^6] wird aufgehoben.
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973[^7] wird aufgehoben.
 
 ###### § 8 Inkrafttreten
 
@@ -85,6 +93,8 @@ G 2009 125
 | § 2 | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-079 |
 | § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
 | § 2 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
+| Titel 3a | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-085 |
+| § 6a | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-085 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -94,10 +104,13 @@ G 2009 125
 | 20.11.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-079 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-079 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-079 |
+| 30.11.2021 | 01.01.2022 | Titel 3a | eingefügt | G 2021-085 |
+| 30.11.2021 | 01.01.2022 | § 6a | eingefügt | G 2021-085 |
 
 [^1]: SR 813.1
 [^2]: SRL Nr. 20
 [^3]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 1, 2 sowie 4–6 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 [^4]: SR 813.11
 [^5]: SRL Nr. 681
-[^6]: V XVIII 675 (SRL Nr. 834)
+[^6]: SRL Nr. 40
+[^7]: V XVIII 675 (SRL Nr. 834)
