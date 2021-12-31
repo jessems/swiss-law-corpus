@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (Loi sur la chasse, LChP)"
 short: "LChP"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20170501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la chasse et la protection des mammifères et oiseaux sau
 
 (Loi sur la chasse, LChP)
 
-du 20 juin 1986 (Etat le 1<sup>er</sup> mai 2017)
+du 20 juin 1986 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -304,11 +304,11 @@ Le retrait de l’autorisation de chasser est prononcé par le juge, pour une an
 
 <sup>1</sup> La poursuite pénale et le jugement des infractions sont du ressort des cantons.
 
-<sup>2</sup> L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires[^20] poursuit et juge les infractions commises lors de l’importation, du transit ou de l’exportation. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^21] ou à la loi du 12 juin 2009 sur la TVA[^22], l’Administration fédérale des douanes poursuit et juge ces infractions.[^23]
+<sup>2</sup> L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires poursuit et juge les infractions commises lors de l’importation, du transit ou de l’exportation. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^20] ou à la loi du 12 juin 2009 sur la TVA[^21], l’Office fédéral de la douane et de la sécurité des frontières poursuit et juge ces infractions.[^22]
 
-<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^24], à la loi fédérale du 16 décembre 2005 sur la protection des animaux[^25], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^26] ou à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^27] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^28]
+<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^23], à la loi fédérale du 16 décembre 2005 sur la protection des animaux[^24], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^25] ou à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^26] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^27]
 
-###### Art. 22[^29] Communication obligatoire
+###### Art. 22[^28] Communication obligatoire
 
 <sup>1</sup> Tout retrait de l’autorisation de chasser prononcé par le juge doit être communiqué à l’Office fédéral.
 
@@ -318,23 +318,23 @@ Le retrait de l’autorisation de chasser est prononcé par le juge, pour une an
 
 ###### Art. 23 Dommages-intérêts
 
-Le locataire de la chasse, dans les régions où la chasse est affermée, le canton ou la commune, dans les autres régions, ont le droit d’exiger la réparation du dommage causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions du code des obligations[^30] sur les actes illicites sont applicables.
+Le locataire de la chasse, dans les régions où la chasse est affermée, le canton ou la commune, dans les autres régions, ont le droit d’exiger la réparation du dommage causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions du code des obligations[^29] sur les actes illicites sont applicables.
 
-# Chapitre 9 Exécution et procédure[^31]
+# Chapitre 9 Exécution et procédure[^30]
 
-###### Art. 24 Exécution par laConfédération[^32]
+###### Art. 24 Exécution par laConfédération[^31]
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-###### Art. 25 Exécution par les cantons[^33]
+###### Art. 25 Exécution par les cantons[^32]
 
 <sup>1</sup> Les cantons exécutent la présente loi, sous la surveillance de la Confédération. Ils délivrent toutes autorisations qui ne ressortissent pas à une autorité fédérale en vertu de la loi.
 
-<sup>2</sup> Les dispositions cantonales d’exécution concernant la prolongation de la période de protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été approuvées par la Confédération[^34].
+<sup>2</sup> Les dispositions cantonales d’exécution concernant la prolongation de la période de protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été approuvées par la Confédération[^33].
 
 <sup>3</sup> Toutes les prescriptions légales des cantons relatives à la chasse seront communiquées à l’Office fédéral avant leur entrée en vigueur.
 
-###### Art. 25a[^35]
+###### Art. 25a[^34]
 
 ###### Art. 26 Droit de perquisition et confiscation
 
@@ -344,13 +344,13 @@ Les cantons règlent le droit de perquisitionner dans les locaux et installation
 
 ###### Art. 27 Abrogation et modification de lois fédérales
 
-### La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux[^36] est abrogée.
+### La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux[^35] est abrogée.
 
 ### et 3.
 
-…[^37]
+…[^36]
 
-###### Art. 28[^38]
+###### Art. 28[^37]
 
 ###### Art. 29 Référendum et entrée en vigueur
 
@@ -358,7 +358,7 @@ Les cantons règlent le droit de perquisitionner dans les locaux et installation
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1988[^39]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1988[^38]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
@@ -372,30 +372,29 @@ Date de l’entrée en vigueur: 1<sup>er</sup> avril 1988[^39]
 [^10]: Introduit par le ch. 9 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 [^11]: Phrase introduite par le ch. 2 de l’annexe à la L du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
 [^12]: Nouvelle teneur selon le ch. 2 de l’annexe à la L du 18 mars 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3207; FF 2014 4775).
-[^13]: Nouvelle teneur selon le ch. 43 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^13]: Nouvelle teneur selon le ch. 43 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^14]: RS 220
 [^15]: RS 221.229.1
 [^16]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008 (RO 2008 5499 art. 2 let. d; FF 2006 2643).
 [^17]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 12 déc. 2008 (RO 2008 5499 art. 2 let. d; FF 2006 2643).
 [^18]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 [^19]: RS 313.0
-[^20]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^21]: RS 631.0
-[^22]: RS 641.20
-[^23]: Nouvelle teneur selon le ch. 5 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
-[^24]: RS 453
-[^25]: RS 455
-[^26]: RS 817.0
-[^27]: RS 916.40
-[^28]: Nouvelle teneur selon le ch. II 8 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^29]: Nouvelle teneur selon le ch.VIII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381)
-[^30]: RS 220
+[^20]: RS 631.0
+[^21]: RS 641.20
+[^22]: Nouvelle teneur selon le ch. I 35 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^23]: RS 453
+[^24]: RS 455
+[^25]: RS 817.0
+[^26]: RS 916.40
+[^27]: Nouvelle teneur selon le ch. II 8 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^28]: Nouvelle teneur selon le ch.VIII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381)
+[^29]: RS 220
+[^30]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^31]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^32]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^33]: Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^34]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^35]: Introduit par le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie génétique (RO 2003 4803; FF 2000 2283). Abrogé par le ch. 128 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^36]: [RS 9 535; RO 1954 573 ch. I 7, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907 art. 1, 2, 1981 497 art. 1]
-[^37]: Les mod. peuvent être consultées au RO 1988 506.
-[^38]: Abrogé par le ch. II 50 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^39]: ACF du 29 fév. 1988
+[^33]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^34]: Introduit par le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie génétique (RO 2003 4803; FF 2000 2283). Abrogé par le ch. 128 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^35]: [RS 9 535; RO 1954 573 ch. I 7, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907 art. 1, 2, 1981 497 art. 1]
+[^36]: Les mod. peuvent être consultées au RO 1988 506.
+[^37]: Abrogé par le ch. II 50 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^38]: ACF du 29 fév. 1988
