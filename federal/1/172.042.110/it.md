@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordinanza del 27 ottobre 1999 sugli emolumenti in materia di stato civile (OESC)"
 short: "OESC"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20200101/it/xml/fedlex-data-admin-ch-eli-cc-1999-490-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1999-490-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Ordinanza<br>sugli emolumenti in materia di stato civile<br>(OESC)
 
-del 27 ottobre 1999 (Stato 1° gennaio 2020)
+del 27 ottobre 1999 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -209,12 +209,12 @@ Il trasferimento dei dati personali dal registro delle famiglie al registro dell
 | 3. Altre prestazioni in relazione alla divulgazione dei dati dello stato civile |  |
 | 3.1 Ricerche nei registri dello stato civile e nei documenti giustificativi basati su un mandato di ricerca al fine di accertare un fatto, per mezz’ora | <br><br>75 |
 | 3.2 Collaborazione alla consultazione dei registri cartacei dello stato civile da parte degli interessati (art. 92*b* cpv. 4 OSC), per mezz’ora | 75 |
-| 3.3 Allestimento di una copia o trascrizione di un documento giustificativo archiviato: |  |
+| 3.3 Allestimento di una copia o trascrizione di un documento giustificativo archiviato (art. 47 cpv. 2 lett. c e f OSC): |  |
+| – emolumento di base (compresa eventuale autenticazione secondo l’art. 18*a* cpv. 2 in combinato disposto con l’art. 47 cpv. 2 lett. c OSC) | 30 |
 | – per pagina | 2 |
-| – autenticazione (art. 18*a* cpv. 2 in combinato disposto con l’art. 47 cpv. 2 lett. c OSC) | 30 |
 | II. Ricevimento di dichiarazioni |  |
 | L’emolumento comprende la consulenza e le informazioni concernenti le condizioni e gli effetti giuridici delle dichiarazioni nonché l’eventuale domanda d’autorizzazione del ricevimento presentata dall’ufficio dello stato civile all’autorità di vigilanza |  |
-| 4. Cognome |  |
+| 4. Cognome e sesso |  |
 | 4.1 Dichiarazione concernente il cognome prima della celebrazione del matrimonio (art. 12 OSC), fatta al di fuori della procedura preparatoria: |  |
 | – se la dichiarazione è fatta congiuntamente | 75 |
 | – se la dichiarazione è fatta singolarmente, per dichiarante | 60 |
@@ -227,6 +227,8 @@ Il trasferimento dei dati personali dal registro delle famiglie al registro dell
 | 4.6 Dichiarazione concernente il cognome del figlio, se non è fatta al momento della notificazione della nascita (art. 37, 37*a* OSC) | <br>75 |
 | 4.7 Dichiarazione concernente il cognome di cui all’art. 14*a* OSC | 75 |
 | 4.8 Comunicazione della venuta al mondo di un infante privo di vita e rilascio di una conferma | 30 |
+| 4.9 Dichiarazione concernente il cambiamento del sesso e, se del caso, dei prenomi iscritti nel registro dello stato civile (art. 14b cpv. 1 OSC) | <br>75 |
+| 4.10 Consenso del rappresentante legale (art. 14*b* cpv. 2 OSC) | 30 |
 | 5. Riconoscimento |  |
 | 5.1 Dichiarazione concernente il riconoscimento di un figlio (art. 11 cpv. 5 OSC) | <br>75 |
 | 5.2 Consenso del rappresentante legale (art. 11 cpv. 4 OSC) | 30 |
@@ -269,8 +271,8 @@ Il trasferimento dei dati personali dal registro delle famiglie al registro dell
 | 19. Audizione di una persona o della coppia al fine di accertare fatti che indicano che l’interessato manifestamente non intende costituire l’unione coniugale o una comunione di vita, bensì eludere le disposizioni in materia di soggiorno degli stranieri (art. 97*a* CC; art. 6 cpv. 2 LUD), se la domanda della coppia interessata è respinta per abuso di diritto, per mezz’ora | <br><br><br><br><br>75 |
 | 20. Trasmissione di una copia per fax o per e-mail, oltre all’emolumento e ai disborsi per l’allestimento e per la trasmissione del documento | 20 |
 | 21. Allestimento di una copia o trascrizione di un documento su richiesta: |  |
+| – emolumento di base (compresa l’eventuale autenticazione secondo l’art. 18*a* cpv. 2 OSC) | 30 |
 | – per pagina | 2 |
-| – autenticazione (art. 18a cpv. 2 in combinato disposto con l’art. 47 cpv. 2 lett. c OSC) | 30 |
 | 22. Allestimento di una copia di un documento di identità ad uso amministrativo (p.es. passaporto, carta d’identità, libretto per stranieri) | gratuito |
 | 23. Mandato precauzionale (art. 23*a* OSC): |  |
 | – Iscrizione della costituzione di un mandato precauzionale e del luogo in cui lo stesso è depositato | <br>75 |
@@ -281,7 +283,7 @@ Il trasferimento dei dati personali dal registro delle famiglie al registro dell
 
 Allegato 2
 
-(art. 4 lett. b)
+(art. 4 cpv. 1 lett. b)
 
 # Prestazioni delle autorità cantonali di vigilanza in materia di stato civile
 
@@ -304,7 +306,7 @@ Il riconoscimento di una decisione o un atto estero concernenti lo stato civile 
 
 Allegato 3
 
-(art. 4 lett. c)
+(art. 4 cpv. 1 lett. c)
 
 # Prestazioni delle rappresentanze svizzere all’estero
 
@@ -320,7 +322,7 @@ Allegato 3
 | *Non è riscosso alcun emolumento per l’ordinazione* |  |
 | II. Ricevimento di dichiarazioni |  |
 | *L’emolumento comprende la consulenza e le informazioni co**n**cernenti le condizioni e gli effetti giuridici (art. 5 cpv. 1 lett. a OSC*[^31]) |  |
-| 3. Dichiarazioni concernenti il cognome |  |
+| 3. Dichiarazioni concernenti il cognome e il sesso |  |
 | 3.1 Dichiarazione concernente il cognome prima della celebrazione del matrimonio, ricevuta indipendentemente dalla domanda di esecuzione della procedura preparatoria del matrimonio (art. 63 cpv. 2 OSC) o dalla dichiarazione concernente l’adempimento delle condizioni per la celebrazione del matrimonio (art. 98 cpv. 3 CC; art. 69 cpv. 2 OSC): |  |
 | – se la dichiarazione è fatta congiuntamente | 75 |
 | – se la dichiarazione è fatta singolarmente, per dichiarante | 60 |
@@ -331,8 +333,12 @@ Allegato 3
 | – se la dichiarazione è fatta singolarmente, per dichiarante | 60 |
 | 3.5 Dichiarazione concernente il cognome dopo lo scioglimento dell’unione domestica registrata (art. 13*a* OSC) | <br>75 |
 | 3.6 Dichiarazione concernente il cognome del figlio, se non è fatta al momento della notificazione della nascita (art. 37, 37*a* OSC) | <br>75 |
-| 3.7 Dichiarazione concernente il cognome di cui all’art. 14*a* OSC | 75 |
-| 4. Dichiarazione concernente il riconoscimento di un figlio (art. 11 cpv. 6 OSC) | <br>75 |
+| 3.7 Dichiarazione concernente il cognome di cui all’art. 14*a* OSC | <br>75 |
+| 3.8 Dichiarazione concernente il cambiamento del sesso e, se del caso, dei prenomi iscritti nel registro dello stato civile (art. 14*b* cpv. 1 OSC) | <br>75 |
+| 3.9 Consenso del rappresentante legale (art. 14*b* cpv. 2 OSC) | 30 |
+| 4. Ulteriori dichiarazioni |  |
+| 4.1 Dichiarazione concernente il riconoscimento di un figlio (art. 11 cpv. 6 OSC) | 75 |
+| 4.2 Consenso del rappresentante legale (art. 11 cpv. 4 OSC) | 30 |
 | III. Procedura preparatoria del matrimonio e procedura preliminare alla costituzione dell’unione domestica registrata |  |
 | 5. Celebrazione del matrimonio o costituzione dell’unione domestica registrata prevista in Svizzera |  |
 | 5.1 Ricevimento della domanda di esecuzione della procedura preparatoria del matrimonio presentata singolarmente o congiuntamente dai fidanzati (art. 63 cpv. 2 OSC), ricevimento della dichiarazione concernente l’adempimento delle condizioni per <br>la celebrazione del matrimonio (art. 98 cpv. 3 CC; art. 69 cpv. 2 OSC), nonché ricevimento della dichiarazione concernente il cognome prima della celebrazione del matrimonio (art. 12 OSC) oppure dell’assoggettamento del cognome al diritto nazionale (art. 14 cpv. 2 OSC) | <br><br><br><br><br><br><br><br>150 |
@@ -348,7 +354,7 @@ Allegato 3
 
 Allegato 4
 
-(art. 4 lett. d)
+(art. 4 cpv. 1 lett. d)
 
 # Prestazioni dell’Ufficio federale dello stato civile
 
@@ -367,8 +373,8 @@ Allegato 4
 | 4.1 Informazioni sulle generalità del donatore di sperma conformemente all’articolo 27 della legge federale del 18 dicembre 1998[^32] concernente la procreazione con assistenza medica, per mezz’ora | <br><br>75 |
 | 4.2 Informazioni sulle generalità dei genitori biologici conformemente all’articolo. 268*c* CC, per mezz’ora | <br>75 |
 | 5. Allestimento di una copia o trascrizione di un documento su richiesta: |  |
+| – emolumento di base (compresa l’eventuale autenticazione secondo<br>l’art. 18*a* cpv. 2 OSC) | 30 |
 | – per pagina | 2 |
-| – autenticazione (art. 18*a* cpv. 2 in combinato disposto con l’art. 47 cpv. 2 lett. c OSC) | 30 |
 | 6. Recupero di emolumenti non pagati<br>Diffida scritta all’assoggettato alla scadenza del termine di pagamento (al più tardi dopo tre solleciti) | <br><br>20 |
 
 [^1]: RS 210
@@ -384,7 +390,7 @@ Allegato 4
 [^11]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
 [^12]: RS 211.112.2
 [^13]: Introdotta dal n. I dell’O del 28 apr. 2004 (RU 2004 2903). Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).
-[^14]: Introdotta dal n. II 1 dell’all. all’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^14]: Introdotta dall’all. n. II 1 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
 [^15]: RS 211.435.1
 [^16]: RS 151.3
 [^17]: Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3037).

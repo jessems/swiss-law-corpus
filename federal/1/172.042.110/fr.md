@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-490-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-490-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments en matière d’état civil
 
 (OEEC)
 
-du 27 octobre 1999 (Etat le 1<sup>er</sup> janvier 2020)
+du 27 octobre 1999 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -86,7 +86,7 @@ Les émoluments sont fixés:
 
 L’émolument est majoré:
 
-- a. de 50 % lorsque la demande doit être traitée d’urgence; ou
+- a. de 50 % lorsque la demande doit être traitée d’urgence, ou
 - b.
   de 100 %:
   - 1. lorsqu’une opération doit être exécutée entre 18 heures et 7 heures, le dimanche ou un jour férié ordinaire,
@@ -137,7 +137,7 @@ Pour payer l’émolument, l’assujetti dispose d’un délai de 30 jours à co
 
 <sup>1</sup> Les émoluments peuvent être perçus contre remboursement lorsque l’assujetti y consent ou que les circonstances le justifient.
 
-<sup>2</sup> A l’étranger, les émoluments sont payables dans la monnaie locale. Le cours de change est fixé par les représentations selon les instructions du Département fédéral des affaires étrangères.
+<sup>2</sup> À l’étranger, les émoluments sont payables dans la monnaie locale. Le cours de change est fixé par les représentations selon les instructions du Département fédéral des affaires étrangères.
 
 <sup>3</sup> Les émoluments perçus pour les rappels sont régis par le droit cantonal, sauf s’ils relèvent d’une autorité fédérale.[^23]
 
@@ -212,12 +212,12 @@ Aucun émolument n’est perçu pour le transfert des données du registre des f
 | 3. Autres prestations résultant de la divulgation de données d’état civil |  |
 | 3.1 Recherches dans les registres de l’état civil et dans les pièces justificatives, sur la base d’un mandat de vérification d’un fait, par demi-heure | 75 |
 | 3.2 Collaboration à la consultation par des personnes intéressées des registres tenus sur papier (art. 92*b*, al. 4, OEC), par demi-heure | 75 |
-| 3.3 Établissement d’une copie ou d’une photocopie d’une pièce justificative archivée |  |
+| 3.3 Établissement d’une copie ou d’une photocopie d’une pièce justificative archivée (art. 47, al. 2, let. c et f, OEC): |  |
+| – émolument de base (y c. éventuelle légalisation selon l’art. 18*a*, al. 2, en relation avec l’art. 47, al. 2, let. c, OEC) | 30 |
 | – par page | 2 |
-| – légalisation (art. 18*a*, al. 2, en relation avec l’art. 47, al. 2, let. c, OEC) | 30 |
 | II. Réception de déclarations d’état civil |  |
 | Les conseils et les informations sur les conditions et les conséquences légales des déclarations et la demande d’autorisation de réception de la déclaration adressée par l’office de l’état civil à l’autorité de surveillance compétente sont compris dans l’émolument. |  |
-| 4. Nom |  |
+| 4. Nom et sexe |  |
 | 4.1 Déclaration concernant le nom avant le mariage (art. 12 OEC), faite indépendamment de la procédure préparatoire du mariage: |  |
 | – si la déclaration est faite conjointement | 75 |
 | – si la déclaration est faite individuellement, par personne | 60 |
@@ -230,6 +230,8 @@ Aucun émolument n’est perçu pour le transfert des données du registre des f
 | 4.6 Déclaration concernant le nom de l’enfant faite indépendamment de l’annonce de la naissance (art. 37, 37*a* OEC) | 75 |
 | 4.7 Déclaration concernant le nom au sens de l’art. 14*a* OEC | 75 |
 | 4.8 Annonce de la venue au monde d’un enfant né sans vie et délivrance d’une confirmation par l’office de l’état civil | 30 |
+| 4.9 Déclaration concernant le changement de sexe et, le cas échéant, de prénoms inscrits dans le registre de l’état civil (art. 14*b*, al. 1, OEC) | 75 |
+| 4.10 Consentement du représentant légal (art. 14*b*, al. 2, OEC) | 30 |
 | 5. Reconnaissance d’un enfant |  |
 | 5.1 Déclaration de reconnaissance d’un enfant (art. 11, al. 5, OEC) | 75 |
 | 5. 2 Consentement du représentant légal (art. 11, al. 4, OEC) | 30 |
@@ -239,7 +241,7 @@ Aucun émolument n’est perçu pour le transfert des données du registre des f
 | 7. Déclaration relative aux conditions de conclusion du partenariat enregistré (art. 5, al. 3, LPart) effectuée auprès d’un office de l’état civil coopérant (art. 75*h*, al. 1, OEC) | 75 |
 | 8. Déclaration des données d’état civil non litigieuses (art. 41 CC et 17, al. 1, OEC), par demi-heure | 75 |
 | III. Mariage et partenariat enregistré |  |
-| *Les conseils et les inf**ormations sur les conditions et les cons**é**quences**légales**du mariage ou du partenariat enregistré sont co**m**pris dans l’émolument.* |  |
+| *Les conseils et les informations sur les conditions et les cons**é**quences**légales**du mariage ou du partenariat enregistré sont co**m**pris dans l’émolument.* |  |
 | 9. Procédure préparatoire du mariage et procédure préliminaire de la conclusion du partenariat enregistré |  |
 | 9.1 Examen de la demande d’exécution de la procédure préparatoire du mariage (art. 63, al. 1, OEC), réception des déclarations relatives aux conditions (art. 98, al. 3, CC et art. 65, al. 1, OEC) et de la déclaration concernant le nom (art. 12, ou 14, al. 1, OEC) et communication de la clôture de la procédure (art. 67, al. 2, OEC) |  |
 | – si les deux déclarations relatives aux conditions sont reçues par l’office de l’état civil auprès duquel la demande a été déposée | 150 |
@@ -272,8 +274,8 @@ Aucun émolument n’est perçu pour le transfert des données du registre des f
 | 19. Audition d’une personne ou d’un couple pour clarifier les faits indiquant que la personne concernée ne veut manifestement pas fonder une communauté conjugale ou mener une vie commune mais éluder les dispositions sur l’admission et le séjour des étrangers (art. 97*a* CC et 6, al. 2, LPart), si la demande du couple est rejetée en raison de l’abus de droit constaté, par demi-heure | 75 |
 | 20. Transmission d’une copie par télécopie ou par courrier électronique, en plus de l’émolument et des débours pour l’établissement et la remise du document | 20 |
 | 21. Établissement d’une copie ou d’une photocopie d’un document sur demande: |  |
+| – émolument de base (y c. éventuelle légalisation selon l’art. 18*a*, al. 2 OEC) | 30 |
 | – par page | 2 |
-| – légalisation (art. 18*a*, al. 2, en relation avec l’art. 47, al. 2, let. c, OEC) | 30 |
 | 22. Établissement d’une copie d’une pièce d’identité à des fins administratives (par ex. passeport, carte d’identité ou permis pour étrangers) | gratuit |
 | 23. Mandat pour cause d’inaptitude (art. 23*a* OEC): | 75 |
 | – Inscription de la constitution d’un mandat pour cause d’inaptitude et inscription du lieu de dépôt | 75 |
@@ -307,7 +309,7 @@ Aucun émolument n’est perçu pour la reconnaissance d’une décision ou d’
 
 Annexe 3
 
-(art. 4, let. c)
+(art. 4, al. 1, let. c)
 
 # Prestations des représentations de la Suisse à l’étranger
 
@@ -323,7 +325,7 @@ Annexe 3
 | Aucun émolument n’est perçu pour la commande |  |
 | II. Réception de déclarations |  |
 | *Les conseils et les informations sur les conditions et conséque**n**ces légales des déclarations sont compris dans l’émolument (art. 5, al. 1, let. a, OEC*[^31]*)* |  |
-| 3. Déclarations concernant le nom |  |
+| 3. Déclarations concernant le nom et le sexe |  |
 | 3.1 Déclaration concernant le nom porté avant le mariage faite indépendamment de la demande de préparation du mariage (art. 63, al. 2, OEC) ou de la déclaration relative aux conditions du mariage (art. 98, al. 3, CC et art. 69, al. 2, OEC): |  |
 | – si la déclaration est faite conjointement | 75 |
 | – si la déclaration est faite individuellement, par personne | 60 |
@@ -335,7 +337,11 @@ Annexe 3
 | 3.5 Déclaration concernant le nom après la dissolution du partenariat enregistré (art. 13*a* OEC) | 75 |
 | 3.6 Déclaration concernant le nom de l’enfant si elle n’est pas faite avec l’annonce de la naissance (art. 37, 37*a* OEC) | 75 |
 | 3.7 Déclaration concernant le nom au sens de l’art. 14*a* OEC | 75 |
-| 4. Déclaration de reconnaissance d’un enfant (art. 11, al. 6, OEC) | 75 |
+| 3.8 Déclaration concernant le changement de sexe et, le cas échéant, de prénoms inscrits dans le registre de l’état civil (art. 14*b*, al. 1, OEC) | 75 |
+| 3.9 Consentement du représentant légal (art. 14*b*, al. 2, OEC) | 30 |
+| 4. Autres déclarations |  |
+| 4.1 Déclaration de reconnaissance d’un enfant (art. 11, al. 6, OEC) | 75 |
+| 4.2 Consentement du représentant légal (art. 11, al. 4, OEC) | 30 |
 | III. Préparation du mariage et du partenariat enregistré |  |
 | 5. Célébration du mariage ou conclusion du partenariat prévue en Suisse |  |
 | 5.1 Réception de la demande d’exécution de la procédure préparatoire du mariage (art. 63, al. 2, OEC), remise individuellement ou conjointement par les fiancés, des déclarations relatives aux conditions du mariage (art. 98, al. 3, CC et art. 69, al. 2, OEC) et de la déclaration concernant le nom avant le mariage (art. 12 OEC) ou de soumission du nom au droit national (art. 14, al. 2, OEC) | 150 |
@@ -351,7 +357,7 @@ Annexe 3
 
 Annexe 4
 
-(art. 4, let. d)
+(art. 4, al. 1, let. d)
 
 # Prestations de l’Office fédéral de l’état civil
 
@@ -370,8 +376,8 @@ Annexe 4
 | 4.1 Renseignements sur l’identité du donneur de sperme selon l’art. 27 de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^32], par demi-heure | 75 |
 | 4.2 Renseignements sur l’identité des parents biologiques selon l’art. 268*c* CC, par demi-heure | 75 |
 | 5. Établissement d’une copie ou d’une photocopie d’un document sur demande: |  |
+| – émolument de base (y c. éventuelle légalisation selon l’art. 18*a*, al. 2 OEC) | 30 |
 | – par page | 2 |
-| – légalisation (art. 18*a*, al. 2, en relation avec l’art. 47, al. 2, let. c, OEC) | 30 |
 | 6. Recouvrement d’émoluments impayés Mise en demeure écrite de l’assujetti au terme du délai de paiement (au plus tard après trois rappels) | 20 |
 
 [^1]: RS 210
@@ -387,7 +393,7 @@ Annexe 4
 [^11]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037).
 [^12]: RS 211.112.2
 [^13]: Introduite par le ch. I de l’O du 28 avr. 2004 (RO 2004 2903). Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037).
-[^14]: Introduite par le ch. II 1 de l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+[^14]: Introduite par l’annexe ch. II 1 de l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
 [^15]: RS 211.435.1
 [^16]: RS 151.3
 [^17]: Introduit par le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037).
