@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Verordnung vom 20. März 2020 über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Erwerbsausfall)"
 lang: "de"
-version: "2021-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20211028/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20211028-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coron
 
 (Covid-19-Verordnung Erwerbsausfall)[^1]
 
-vom 20. März 2020 (Stand am 28. Oktober 2021)
+vom 20. März 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -61,7 +61,7 @@ Die Personen nach Absatz 1 sind anspruchsberechtigt, sofern sie die folgenden Vo
 
 <sup>2</sup> Eltern, die ihre Erwerbstätigkeit unterbrechen müssen, um ihr Kind während der Schulferien zu betreuen, sind nur anspruchsberechtigt, wenn die für die Betreuung vorgesehene Einrichtung geschlossen wurde oder die dafür vorgesehene Person unter Quarantäne gestellt wurde.[^12]
 
-<sup>2bis</sup> Der Erwerbsausfall aufgrund einer Einreisequarantäne im Sinne von Artikel 7 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021[^13] begründet keinen Anspruch auf Entschädigung.[^14]
+<sup>2bis</sup> Der Erwerbsausfall aufgrund einer Einreisequarantäne im Sinne von Artikel 9 der Covid-19-Verordnung internationaler Personenverkehr vom 23. Juni 2021[^13] begründet keinen Anspruch auf Entschädigung.[^14]
 
 <sup>3</sup>
 
@@ -82,11 +82,11 @@ Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 
 
 <sup>3quater</sup> Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^19] sind anspruchsberechtigt, wenn es nicht möglich ist, sie nach Artikel 27*a* Absätze 1–4 der Covid-19-Verordnung 3 zu beschäftigen, oder wenn diese die zugewiesene Arbeit im Sinne von Artikel 27*a* Absatz 6 der Covid-19-Verordnung 3 ablehnen. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^20]
 
-<sup>3quinquies</sup> Selbstständigerwerbende im Sinne von Artikel 12 ATSG, die besonders gefährdet sind, sind anspruchsberechtigt, wenn sie ihre Arbeit nicht von zuhause aus verrichten können. Zur Definition von besonders gefährdeten Personen gilt Artikel 27*a* Absätze 10 und 11 der Covid-19-Verordnung 3 analog. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^21]
+<sup>3quinquies</sup> Selbstständigerwerbende im Sinne von Artikel 12 ATSG, die besonders gefährdet sind, sind anspruchsberechtigt, wenn sie ihre Arbeit nicht von zuhause aus verrichten können. Für die Definition von besonders gefährdeten Personen gilt Artikel 27*a* Absätze 10–12 der Covid-19-Verordnung 3 sinngemäss. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^21]
 
 <sup>4</sup> Die Entschädigung ist subsidiär zu sämtlichen Leistungen von Sozialversicherungen und Versicherungen nach dem Versicherungsvertragsgesetz vom 2. April 1908[^22]. Dies gilt nicht für Leistungen nach Artikel 12 des Covid-19-Gesetzes vom 25. September 2020.[^23]
 
-<sup>5</sup> ...[^24]
+<sup>5</sup> …[^24]
 
 <sup>6</sup> Es können beide Elternteile aufgrund des Ausfalls der Fremdbetreuung anspruchsberechtigt sein. Pro Erwerbstag kann jedoch nur ein Taggeld beansprucht werden.
 
@@ -131,11 +131,11 @@ Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 
 
 <sup>3</sup> Die Entschädigung beträgt höchstens 196 Franken pro Tag.
 
-<sup>4</sup> ...[^40]
+<sup>4</sup> …[^40]
 
 ###### Art. 6[^41] Erlöschen des Anspruchs
 
-In Abweichung von Artikel 24 Absatz 1 ATSG[^42] erlischt der Anspruch auf ausstehende Leistungen am 31. März 2022.
+In Abweichung von Artikel 24 Absatz 1 ATSG[^42] erlischt der Anspruch auf ausstehende Leistungen am 31. März 2023.
 
 ###### Art. 7[^43] Geltendmachung
 
@@ -187,21 +187,25 @@ Auf der Entschädigung werden Beiträge bezahlt:
 
 <sup>2</sup> Die Entschädigung, die bei den Ausgleichskassen anfallenden Durchführungskosten sowie die Kosten für die periodische Überprüfung und für Stichproben werden durch den Bund finanziert.[^48]
 
-###### Art. 10a[^49] Aufsicht und Kontrolle
+###### Art. 10a[^49] Besonderheiten des Rechtspflegeverfahrens
+
+Über Beschwerden gegen Verfügungen und Einspracheentscheide kantonaler Ausgleichskassen entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG[^50] das Versicherungsgericht am Ort der Ausgleichskasse.
+
+###### Art. 10a<sup>bis</sup>[^51] Aufsicht und Kontrolle
 
 <sup>1</sup> Das Bundesamt für Sozialversicherungen (BSV) überwacht die Durchführung der vorliegenden Verordnung. Die AHV-Ausgleichskassen sowie deren Beauftragte haben dem BSV und weiteren Aufsichtsbehörden die Auskünfte zu erteilen, die diese zur Erfüllung ihrer Aufgabe benötigen.
 
 <sup>2</sup> Die Eidgenössische Finanzkontrolle arbeitet mit dem BSV zusammen, um Risiken zu ermitteln und unrechtmässige Leistungsbezüge zu vermeiden. Sie kann die AHV-Ausgleichskassen gezielt kontrollieren und hat zu diesem Zweck Zugang zu den notwendigen Daten über den Covid-19-Erwerbsersatz.
 
-###### Art. 10b[^50] Statistische Erhebungen
+###### Art. 10b[^52] Statistische Erhebungen
 
 <sup>1</sup> Die AHV-Ausgleichskassen stellen der Zentralen Ausgleichsstelle (ZAS) zum Zweck von statistischen Erhebungen Daten über den Covid-19-Erwerbsersatz zur Verfügung.
 
 <sup>2</sup> Die ZAS übermittelt die Daten zu diesem Zweck dem Bundesamt für Sozialversicherungen.
 
-###### Art. 10c[^51] Übergangsbestimmungen zur Änderung vom 4. November 2020
+###### Art. 10c[^53] Übergangsbestimmungen zur Änderung vom 4. November 2020
 
-<sup>1</sup> In Abweichung von Artikel 24 Absatz 1 ATSG[^52] erlischt der Anspruch auf Entschädigungen, die nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 oder 2 dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren, am 30. Juni 2021.
+<sup>1</sup> In Abweichung von Artikel 24 Absatz 1 ATSG[^54] erlischt der Anspruch auf Entschädigungen, die nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 oder 2 dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren, am 30. Juni 2021.
 
 <sup>2</sup> In Abweichung von Artikel 24 Absatz 1 ATSG ist der Anspruch auf andere Entschädigungen erloschen, die nach dieser Verordnung in der bis zum 16. September 2020 geltenden Fassung geschuldet waren. Personen, die beim Inkrafttreten der Änderung vom 4. November 2020 Anspruch auf solche Entschädigungen hatten und die nach dieser Verordnung in der ab dem 17. September 2020 geltenden Fassung einen Anspruch auf Entschädigung geltend machen, müssen ein neues Gesuch einreichen.
 
@@ -209,15 +213,19 @@ Auf der Entschädigung werden Beiträge bezahlt:
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 17. März 2020 in Kraft.
 
-<sup>2</sup> ...[^53]
+<sup>2</sup> …[^55]
 
-<sup>3</sup> ...[^54]
+<sup>3</sup> …[^56]
 
-<sup>4</sup> ...[^55]
+<sup>4</sup> …[^57]
 
-<sup>5</sup> ...[^56]
+<sup>5</sup> …[^58]
 
-<sup>6</sup> Sie gilt bis zum 31. Dezember 2021.[^57]
+<sup>6</sup> …[^59]
+
+<sup>7</sup> Sie gilt unter Vorbehalt von Absatz 8 bis zum 31. Dezember 2022.[^60]
+
+<sup>8</sup> Die Artikel 2 Absätze 3<sup>quater</sup> und 3<sup>quinquies</sup>, 3 Absätze 5 und 6 sowie 5 Absatz 2<sup>quinquies</sup> gelten bis zum 31. März 2022.[^61]
 
 [^1]: Ausdruck gemäss Ziff. I 7 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
@@ -232,14 +240,14 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^11]: Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
 [^12]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
 [^13]: SR 818.101.27
-[^14]: Eingefügt durch Art. 6 Ziff. 2 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 2020 (AS 2020 2737). Fassung gemäss Anhang 2 Ziff. 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Jan. 2021, in Kraft seit 8. Febr. 2021 (AS 2021 61).
+[^14]: Eingefügt durch Art. 6 Ziff. 2 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 2020 (AS 2020 2737). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
 [^15]: SR 837.0
 [^16]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^17]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^18]: Eingefügt durch Ziff. I der V vom 1. Juli 2020 (AS 2020 2729). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 183).
 [^19]: SR 818.101.24
-[^20]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
-[^21]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^20]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
+[^21]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
 [^22]: SR 221.229.1
 [^23]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^24]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
@@ -248,18 +256,18 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^27]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^28]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^29]: SR 818.101.24
-[^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
-[^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
+[^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
 [^32]: SR 834.1
 [^33]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
 [^34]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^35]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
-[^36]: Eingefügt durch Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
+[^35]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
+[^36]: Eingefügt durch Ziff. I der V vom 18. Juni 2021 (AS 2021 390). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
 [^37]: SR 830.1
 [^38]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^39]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^39]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
 [^40]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
-[^41]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
+[^41]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
 [^42]: SR 830.1
 [^43]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
 [^44]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
@@ -267,12 +275,16 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^46]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
 [^47]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
 [^48]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^49]: Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
-[^50]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^51]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^52]: SR 830.1
-[^53]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
-[^54]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch Ziff. I der vom 22. April 2020, mit Wirkung seit 23. April 2020 (AS 2020 1335).
-[^55]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
-[^56]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020 (AS 2020 4571). Aufgehoben durch Ziff. I der V vom 18. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 390).
-[^57]: Eingefügt durch Ziff. I der V vom 18. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 390).
+[^49]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
+[^50]: SR 830.1
+[^51]: Ursprünglich: Art. 10a. Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
+[^52]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^53]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^54]: SR 830.1
+[^55]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
+[^56]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch Ziff. I der vom 22. April 2020, mit Wirkung seit 23. April 2020 (AS 2020 1335).
+[^57]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (AS 2020 3705). Aufgehoben durch Ziff. I der V vom 4. Nov. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 4571).
+[^58]: Eingefügt durch Ziff. I der V vom 4. Nov. 2020 (AS 2020 4571). Aufgehoben durch Ziff. I der V vom 18. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 390).
+[^59]: Eingefügt durch Ziff. I der V vom 18. Juni 2021 (AS 2021 390). Aufgehoben durch Ziff. I der V vom 17. Dez. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 906).
+[^60]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
+[^61]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
