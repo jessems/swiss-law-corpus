@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.322.1"
 title: "Verordnung über die Organisation und Steuerung der dezentralen Verwaltung der Direktion für Inneres und Justiz"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207277/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23577"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und Steuerung der dezentralen Verwaltung der
 Direktion für Inneres und Justiz * (OSDV)
-vom 09.09.2009 (Stand 01.07.2021)
+vom 09.09.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 14 Absatz 1 und Artikel 17 Absatz 6 des Gesetzes vom 1.
@@ -303,9 +303,7 @@ Personalrechtliche Bewilligungen
 Vorbehältlich abweichender Abmachungen in der Leistungsvereinbarung sind
 die Geschäftsleitung der Betreibungs- und Konkursämter, die Vorsteherin oder
 der Vorsteher des kantonalen Grundbuchamts sowie die Ausschüsse der Geschäftsleitung der KESB und der Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter befugt, die folgenden personalrechtlichen Bewilligungen zu erteilen: *
-a*
-
-Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung
+a * Festlegung des Ortes der tatsächlichen Erbringung der Arbeitsleistung
 (Art. 8 Abs. 2 der Personalverordnung vom 18. Mai 2005 [PV] 1)),
 b
 Bewilligung von bezahltem Urlaub für eine ärztlich verordnete Bade- oder
@@ -316,11 +314,11 @@ d
 Bewilligung zur dienstlichen Benützung von privaten Motorfahrzeugen
 (Art. 113 Abs. 1 PV),
 e
-Anordnen einer Abweichung vom ordentlichen Arbeitszeitrahmen (Art. 125
-PV) und vom Jahresarbeitszeitmodell (Art. 128 Abs. 1 und 2 PV),
+Anordnen einer Abweichung vom ordentlichen Arbeitszeitrahmen (Art.
+125 PV) und vom Jahresarbeitszeitmodell (Art. 128 Abs. 1 und 2 PV),
 f
-Bewilligung von unbezahltem Urlaub sowie Urlaub für den Besuch von externen Weiterbildungsveranstaltungen (Art. 157 Abs. 1 sowie Art. 175 Abs.
-2 Bst. b PV).
+Bewilligung von unbezahltem Urlaub sowie Urlaub für den Besuch von externen Weiterbildungsveranstaltungen (Art. 157 Abs. 1 sowie Art. 175
+Abs. 2 Bst. b PV).
 2
 Die zuständigen Stellen können die Befugnisse gemäss Absatz 1 Buchstaben
 d bis f generell oder im Einzelfall an Personen mit Führungsaufgaben in den regionalen Organisationseinheiten übertragen. *
@@ -335,15 +333,12 @@ Einzelfall an Personen mit Führungsaufgaben übertragen. *
 
 Ist ein Mitglied der Geschäftsleitung oder die Vorsteherin oder der Vorsteher
 des kantonalen Grundbuchamts betroffen, erteilt die personalrechtliche Bewilligung gemäss den Absätzen 1 und 3 *
-a*
-b*
+a * das Kantonale Jugendamt (KJA) für die Mitglieder der Geschäftsleitung
+der KESB,
+b * die Direktion für Inneres und Justiz für die Vorsitzende oder den Vorsitzenden der übrigen Geschäftsleitungen sowie für die Vorsteherin oder
+den Vorsteher des kantonalen Grundbuchamts,
 
 1)
-
-das Kantonale Jugendamt (KJA) für die Mitglieder der Geschäftsleitung
-der KESB,
-die Direktion für Inneres und Justiz für die Vorsitzende oder den Vorsitzenden der übrigen Geschäftsleitungen sowie für die Vorsteherin oder
-den Vorsteher des kantonalen Grundbuchamts,
 
 BSG 153.011.1
 
@@ -416,8 +411,8 @@ für die Bewilligung zuständigen Organ vorzulegen.
 3
 
 Die Geschäftsleitungen und Ausschüsse sowie die Vorsteherin oder der Vorsteher des kantonalen Grundbuchamts können die Befugnisse gemäss Absatz
-1 an einzelne Personen mit Führungsfunktionen in den Regionen oder den Verwaltungskreisen generell oder im Einzelfall delegieren. Solche Delegationen
-sind der Direktion für Inneres und Justiz zur Kenntnis zu bringen. *
+1 an einzelne Personen mit Führungsfunktionen in den Regionen oder den
+Verwaltungskreisen generell oder im Einzelfall delegieren. Solche Delegationen sind der Direktion für Inneres und Justiz zur Kenntnis zu bringen. *
 
 3.3 Informatik
 Art. 16
@@ -426,8 +421,8 @@ Die Geschäftsleitungen sowie die Vorsteherin oder der Vorsteher des kantonalen 
 notwendigen Fachapplikationen. *
 2
 
-Sie können sich bei diesen Geschäften durch das ADR beraten lassen oder
-diesem gewisse Aufgaben mit einer Leistungsvereinbarung übertragen. *
+Sie können sich bei diesen Geschäften durch das Generalsekretariat (GS
+DIJ) beraten lassen oder diesem gewisse Aufgaben mit einer Leistungsvereinbarung übertragen. *
 3
 
 Sie teilen jedem Bereich die notwendigen und möglichen Informatikmittel zu,
@@ -473,16 +468,15 @@ Die Geschäftsleitungen im Sinne von Artikel 4 Absatz 1 und 4 können für ihren
 Durchführung bestellen sie Ausbildungskommissionen. Sie wählen insbesondere das Präsidium sowie die notwendige Anzahl an Mitgliedern. *
 2
 
-Sie haben Regeln über die Organisation der Ausbildung, den zu vermittelnden
-Stoff, den Teilnehmerkreis, die Kostentragung und weitere Fragen in einem Reglement zu erlassen. Die Kosten der Ausbildung sind zu budgetieren. *
+Sie haben Regeln über die Organisation der Ausbildung, den zu vermittelnden Stoff, den Teilnehmerkreis, die Kostentragung und weitere Fragen in einem Reglement zu erlassen. Die Kosten der Ausbildung sind zu budgetieren. *
 Art. 18b * Finanzielles
 1
 Für die Entschädigung der Referentinnen und Referenten gilt sinngemäss Artikel 10 der Verordnung vom 20. Dezember 2006 über die Ausbildung der Betreibungs- und Konkursbeamtinnen sowie Betreibungs- und Konkursbeamten
 (AUV)1).
 2
 
-Für die Gebühren der Teilnehmenden gelten sinngemäss die Artikel 9 und 10a
-AUV. Die Ansätze sind an die jeweilige Kursdauer anzupassen.
+Für die Gebühren der Teilnehmenden gelten sinngemäss die Artikel 9 und
+10a AUV. Die Ansätze sind an die jeweilige Kursdauer anzupassen.
 
 1)
 
@@ -510,11 +504,13 @@ Personal
 Die Direktion für Inneres und Justiz legt die Grundsätze ihrer Personalstrategie fest. Diese ist in den Leistungsvereinbarungen zu konkretisieren. *
 2
 
-Das ADR ist für die Personalgeschäfte verantwortlich, die mit anderen Direktionen und der Staatskanzlei, insbesondere der Finanzdirektion, abgesprochen
-werden müssen. Das gilt insbesondere für Anstellungen ausserhalb des Stellenplans einer Produktgruppe, für Neueinreihungen von im Stellenplan enthaltenen Stellen sowie bei entsprechender Abmachung in der Leistungsvereinbarung. *
+Das GS DIJ ist für das Personalmanagement verantwortlich und hat sich dabei mit den anderen Direktionen, insbesondere der Finanzdirektion, und der
+Staatskanzlei abzustimmen. Das gilt insbesondere für Anstellungen ausserhalb
+des Stellenplans einer Produktgruppe, für Neueinreihungen von im Stellenplan
+enthaltenen Stellen sowie bei entsprechender Abmachung in der Leistungsvereinbarung. *
 3
 
-Das ADR sorgt für die Kommunikation und die einheitliche Umsetzung der
+Das GS DIJ sorgt für die Kommunikation und die einheitliche Umsetzung der
 Vorgaben im Fachbereich Personal. *
 4
 
@@ -523,7 +519,9 @@ in Personalbelangen. *
 Art. 21
 Finanzen
 1
-Das ADR bestimmt für alle dezentralen Organisationseinheiten die Grundsätze im Bereich Finanzen und Rechnungswesen. Es erlässt diesbezügliche Weisungen und ist verantwortlich für den korrekten Ablauf des Finanz- und Rechnungswesens. *
+Das GS DIJ bestimmt für alle dezentralen Organisationseinheiten die Grundsätze im Bereich Finanzen und Rechnungswesen. Es erlässt diesbezügliche
+Weisungen und ist verantwortlich für den korrekten Ablauf des Finanz- und
+Rechnungswesens. *
 2
 
 Es koordiniert die Erstellung des Voranschlags, des Aufgaben- und Finanzplans, des Investitionsplans, der Hochrechnung, des Jahresabschlusses sowie
@@ -540,17 +538,16 @@ Informatik
 Die Direktion für Inneres und Justiz legt die Grundsätze ihrer ICT-Strategie fest. Diese ist in den Leistungsvereinbarungen zu konkretisieren. *
 2
 
-Das ADR ist das für die Fach- und Konzernapplikationen der Direktion für Inneres und Justiz verantwortliche Fachamt. *
+Das GS DIJ ist das für die Fach- und Konzernapplikationen der Direktion für
+Inneres und Justiz verantwortliche Fachamt. *
 3
 
-Es betreut die zentral anfallenden ICT-Aufgaben und sorgt zusammen mit den
-Geschäftsleitungen sowie der Vorsteherin oder dem Vorsteher des kantonalen
-Grundbuchamts für deren Umsetzung. Es sorgt zudem für die Kommunikation,
-Beratung und Steuerung in diesem Fachbereich. *
+Es betreut die zentral anfallenden ICT-Aufgaben und sorgt zusammen mit
+den Geschäftsleitungen sowie der Vorsteherin oder dem Vorsteher des kantonalen Grundbuchamts für deren Umsetzung. Es sorgt zudem für die Kommunikation, Beratung und Steuerung in diesem Fachbereich. *
 Art. 23 *
 Infrastruktur und Logistik
 1
-Das ADR vertritt und koordiniert die Interessen und Bedürfnisse der Geschäftsleitungen sowie der Vorsteherin oder des Vorstehers des kantonalen
+Das GS DIJ vertritt und koordiniert die Interessen und Bedürfnisse der Geschäftsleitungen sowie der Vorsteherin oder des Vorstehers des kantonalen
 Grundbuchamts und der Ausschüsse bei der Bau- und Verkehrsdirektion. Im
 Rahmen seiner Controllingtätigkeit sorgt es für die Einhaltung der regierungsrätlichen Vorgaben in den Bereichen Raum und Arbeitsplatz. *
 Art. 24 *
@@ -1292,6 +1289,12 @@ Beschluss
 24.03.2021
 24.03.2021
 24.03.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
 16
 Inkrafttreten
@@ -1314,6 +1317,12 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 15 Abs. 1, d
@@ -1335,6 +1344,12 @@ Art. 19 Abs. 1
 Art. 20 Abs. 4
 Art. 22 Abs. 3
 Art. 23 Abs. 1
+Art. 16 Abs. 2
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 21 Abs. 1
+Art. 22 Abs. 2
+Art. 23 Abs. 1
 
 Änderung
 geändert
@@ -1349,6 +1364,12 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1377,6 +1398,12 @@ BAG-Fundstelle
 21-028
 21-028
 21-028
+21-119
+21-119
+21-119
+21-119
+21-119
+21-119
 
 17
 
@@ -1861,6 +1888,7 @@ Art. 16 Abs. 1
 Art. 16 Abs. 2
 Art. 16 Abs. 2
 Art. 16 Abs. 2
+Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 17
 Art. 17 Abs. 1
@@ -1886,7 +1914,6 @@ Art. 19 Abs. 1
 Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 20 Abs. 2
-Art. 20 Abs. 3
 
 152.322.1
 Beschluss
@@ -1909,6 +1936,7 @@ Beschluss
 29.08.2012
 23.10.2019
 24.03.2021
+24.11.2021
 24.03.2021
 24.03.2021
 24.03.2021
@@ -1934,7 +1962,6 @@ Beschluss
 23.10.2019
 29.08.2012
 23.10.2019
-29.08.2012
 
 Inkrafttreten
 01.07.2021
@@ -1956,6 +1983,7 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.07.2021
+01.01.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1981,10 +2009,10 @@ Inkrafttreten
 01.01.2020
 01.01.2013
 01.01.2020
-01.01.2013
 
 Änderung
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2028,7 +2056,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
 21-028
@@ -2050,6 +2077,7 @@ BAG-Fundstelle
 12-64
 19-062
 21-028
+21-119
 21-028
 21-028
 21-028
@@ -2075,18 +2103,22 @@ BAG-Fundstelle
 19-062
 12-64
 19-062
-12-64
 
 152.322.1
 Element
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 3
 Art. 20 Abs. 3
 Art. 20 Abs. 3
 Art. 20 Abs. 4
 Art. 20 Abs. 4
 Art. 21 Abs. 1
 Art. 21 Abs. 1
+Art. 21 Abs. 1
 Art. 22 Abs. 1
 Art. 22 Abs. 1
+Art. 22 Abs. 2
 Art. 22 Abs. 2
 Art. 22 Abs. 2
 Art. 22 Abs. 2
@@ -2096,49 +2128,62 @@ Art. 22 Abs. 3
 Art. 23
 Art. 23 Abs. 1
 Art. 23 Abs. 1
+Art. 23 Abs. 1
 Art. 24
 Art. 24 Abs. 1
 
 20
 Beschluss
+24.11.2021
+29.08.2012
 08.11.2017
 23.10.2019
+24.11.2021
 29.08.2012
 24.03.2021
 29.08.2012
 23.10.2019
+24.11.2021
 24.01.2018
 23.10.2019
 29.08.2012
 24.01.2018
 23.10.2019
+24.11.2021
 29.08.2012
 24.01.2018
 24.03.2021
 29.08.2012
 23.10.2019
 24.03.2021
+24.11.2021
 08.11.2017
 29.08.2012
 
 Inkrafttreten
+01.01.2022
+01.01.2013
 01.01.2018
 01.01.2020
+01.01.2022
 01.01.2013
 01.07.2021
 01.01.2013
 01.01.2020
+01.01.2022
 01.03.2018
 01.01.2020
 01.01.2013
 01.03.2018
 01.01.2020
+01.01.2022
 01.01.2013
 01.03.2018
 01.07.2021
 01.01.2013
 01.01.2020
 01.07.2021
+01.01.2022
 01.01.2018
 01.01.2013
 
@@ -2160,26 +2205,38 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 
 BAG-Fundstelle
+21-119
+12-64
 17-054
 19-062
+21-119
 12-64
 21-028
 12-64
 19-062
+21-119
 18-012
 19-062
 12-64
 18-012
 19-062
+21-119
 12-64
 18-012
 21-028
 12-64
 19-062
 21-028
+21-119
 17-054
 12-64

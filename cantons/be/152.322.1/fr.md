@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.322.1"
 title: "Verordnung über die Organisation und Steuerung der dezentralen Verwaltung der Direktion für Inneres und Justiz"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207277/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23577"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et le pilotage de l'administration décentralisée de la
 Direction de l'intérieur et de la justice * (OOPAD)
-du 09.09.2009 (état au 01.07.2021)
+du 09.09.2009 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14, alinéa 1 et 17, alinéa 6 de la loi du 1 er février 2012 sur la protection de l’enfant et de l’adulte (LPEA) 1), 6a, alinéa 4 et 6b de la loi du 28 mars
@@ -35,10 +35,11 @@ La présente ordonnance règle l’organisation et le pilotage de l’administra
 décentralisée de la Direction de l'intérieur et de la justice. *
 2
 
-Elle fixe les droits et les devoirs du directoire des offices des poursuites et des
-faillites, de celui des autorités de protection de l’enfant et de l’adulte (APEA) et
-de celui des préfectures d’une part, et de la Direction de l'intérieur et de la justice d’autre part, dans leurs relations mutuelles selon le modèle de la Nouvelle
-gestion publique. *
+Elle fixe les droits et les devoirs du directoire des offices des poursuites et
+des faillites, de celui des autorités de protection de l’enfant et de l’adulte
+(APEA) et de celui des préfectures d’une part, et de la Direction de l'intérieur et
+de la justice d’autre part, dans leurs relations mutuelles selon le modèle de la
+Nouvelle gestion publique. *
 
 1)
 
@@ -119,7 +120,7 @@ APEA en vue de leur pilotage. *
 3
 
 Elle assume les tâches de surveillance et de contrôle prescrites aux cantons
-par le droit fédéral à l'égard des offices des poursuites et des faillites et des bu reaux du registre foncier dans le cadre de conventions de prestations en application de l’alinéa 2. *
+par le droit fédéral à l'égard des offices des poursuites et des faillites et des bureaux du registre foncier dans le cadre de conventions de prestations en application de l’alinéa 2. *
 4
 
 Au niveau de la Direction, les tâches décrites aux alinéas 1 et 2 ressortissent
@@ -177,8 +178,8 @@ Le directeur exécutif ou la directrice exécutive du bureau cantonal du registr
 foncier fait office de président ou présidente du directoire des bureaux du registre foncier. *
 3
 
-Les dispositions de l’article 17 LPEA s’appliquent à la présidence du directoire
-des APEA et celles de l’article 6a LPr à la présidence du directoire des préfectures. *
+Les dispositions de l’article 17 LPEA s’appliquent à la présidence du directoire des APEA et celles de l’article 6a LPr à la présidence du directoire des
+préfectures. *
 4
 
 Sous réserve d'une autre réglementation, le président ou la présidente a la
@@ -319,9 +320,7 @@ Autorisations prévues dans la législation sur le personnel
 Sous réserve de dispositions contraires de la convention de prestations, le directoire des offices des poursuites et des faillites, le directeur exécutif ou la directrice exécutive du bureau cantonal du registre foncier ainsi que les comités
 des directoires des APEA et des préfectures sont compétents pour octroyer les
 autorisations prévues dans la législation sur le personnel suivantes: *
-a*
-
-définition du lieu de travail effectif (art. 8, al. 2 de l’ordonnance du 18 mai
+a * définition du lieu de travail effectif (art. 8, al. 2 de l’ordonnance du 18 mai
 2005 sur le personnel [OPers]1)),
 b
 congé payé pour une cure thermale ou de convalescence prescrite par un
@@ -344,23 +343,19 @@ unités administratives des régions. *
 3
 
 Les autorisations relevant du droit du personnel que l’OPers octroie aux chefs
-et cheffes d’office sont de la compétence des chefs et cheffes des unités admi nistratives régionales ainsi que du directeur exécutif ou de la directrice exécutive du bureau cantonal du registre foncier. Ils peuvent déléguer cette compétence à des cadres, d’une manière générale ou au cas par cas. *
+et cheffes d’office sont de la compétence des chefs et cheffes des unités administratives régionales ainsi que du directeur exécutif ou de la directrice exécutive du bureau cantonal du registre foncier. Ils peuvent déléguer cette compétence à des cadres, d’une manière générale ou au cas par cas. *
 4
 
 Si le membre d’un directoire, le directeur exécutif ou la directrice exécutive du
 bureau cantonal du registre foncier sont concernés, la compétence pour accorder les autorisations relevant du droit du personnel conformément aux alinéas
 1 et 3 relève de *
-a*
-b*
-c*
-
-1)
-
-l’Office des mineurs (OM) pour les membres du Directoire des APEA,
-la Direction de l'intérieur et de la justice pour les présidents et présidentes
+a * l’Office des mineurs (OM) pour les membres du Directoire des APEA,
+b * la Direction de l'intérieur et de la justice pour les présidents et présidentes
 des autres directoires ainsi que pour le directeur exécutif ou la directrice
 exécutive du bureau cantonal du registre foncier,
-les présidents et présidentes pour les membres des autres directoires.
+c * les présidents et présidentes pour les membres des autres directoires.
+
+1)
 
 RSB 153.011.1
 
@@ -443,8 +438,8 @@ cantonal du registre foncier participent à l’évaluation et à la budgétisat
 applications spécialisées requises. *
 2
 
-Ils peuvent faire appel pour ces questions aux conseils de l’OSR, ou lui
-confier certaines tâches dans une convention de prestations. *
+Ils peuvent faire appel pour ces questions aux conseils du Secrétariat général
+(SG DIJ) ou lui confier certaines tâches dans une convention de prestations. *
 3
 
 Ils attribuent à chaque domaine les moyens informatiques nécessaires et disponibles. Ils procèdent au controlling et établissent les rapports requis. *
@@ -530,14 +525,14 @@ La Direction de l'intérieur et de la justice fixe les principes de sa stratégi
 matière de personnel. Ces derniers doivent être concrétisés dans les conventions de prestations. *
 2
 
-L’OSR est compétent pour les questions de personnel devant être réglées
-d’entente avec la Chancellerie d’Etat ou d’autres Directions, notamment avec
-la Direction des finances. Cela vaut en particulier pour les engagements effectués en dehors de l’état des postes d’un groupe de produits, pour le reclassement de postes prévus dans l’état des postes, ainsi que pour des dispositions
-de la convention de prestations en la matière. *
+Le SG DIJ est compétent pour les questions de gestion du personnel et doit
+s’entendre à cet égard avec les autres Directions, notamment avec la Direction
+des finances et la Chancellerie d’Etat. Cela vaut en particulier pour les engagements effectués en dehors de l’état des postes d’un groupe de produits, pour le
+reclassement de postes prévus dans l’état des postes, ainsi que pour des dispositions de la convention de prestations en la matière. *
 3
 
-L’OSR assure la communication et la mise en œuvre uniforme des consignes
-dans le domaine du personnel. *
+Le SG DIJ assure la communication et la mise en œuvre uniforme des
+consignes dans le domaine du personnel. *
 4
 
 Il est l’interlocuteur des directoires et de leur comité ainsi que du directeur
@@ -546,8 +541,10 @@ les conseille dans le domaine du personnel. *
 Art. 21
 Finances
 1
-L’OSR fixe les principes de base pour toutes les unités administratives décentralisées dans le domaine des finances et de la comptabilité. Il édicte des directives en la matière et est responsable du déroulement correct des affaires dans
-ce domaine. *
+Le SG DIJ fixe les principes de base pour toutes les unités administratives
+décentralisées dans le domaine des finances et de la comptabilité. Il édicte des
+directives en la matière et est responsable du déroulement correct des affaires
+dans ce domaine. *
 2
 
 Il coordonne l’établissement du budget, du plan intégré «mission-financement», du plan des investissements, de l’extrapolation, de la clôture des
@@ -564,8 +561,8 @@ La Direction de l'intérieur et de la justice fixe les principes de sa stratégi
 Ces derniers doivent être concrétisés dans les conventions de prestations. *
 2
 
-L’OSR est l'office spécialisé responsable des applications spécialisées et des
-applications de groupe de la Direction de l'intérieur et de la justice. *
+Le SG DIJ est responsable des applications spécialisées et des applications
+de groupe de la Direction de l'intérieur et de la justice. *
 3
 
 Il effectue les tâches TIC devant être centralisées et veille à leur mise en
@@ -575,8 +572,8 @@ communication, le conseil et le pilotage dans ce domaine. *
 Art. 23 *
 Infrastructure et logistique
 1
-L’OSR représente et coordonne les intérêts et les besoins des directoires et
-de leur comité ainsi que du directeur exécutif ou de la directrice exécutive du
+Le SG DIJ représente et coordonne les intérêts et les besoins des directoires
+et de leur comité ainsi que du directeur exécutif ou de la directrice exécutive du
 bureau cantonal du registre foncier auprès de la Direction des travaux publics
 et des transports. Dans le cadre de son activité de controlling, il veille au respect des consignes du Conseil-exécutif en matière de locaux et de postes de
 travail. *
@@ -587,7 +584,7 @@ Art. 24 *
 Art. 25
 Abrogation d’un acte législatif
 1
-L’ordonnance du 26 juin 2002 sur le Comité directeur des préfets et des préfètes (RSB 152.321.3) est abrogée.
+L’ordonnance du 26 juin 2002 sur le Comité directeur des préfets et des pré fètes (RSB 152.321.3) est abrogée.
 Art. 26
 Entrée en vigueur
 1
@@ -1318,6 +1315,12 @@ Décision
 24.03.2021
 24.03.2021
 24.03.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
 16
 Entrée en vigueur
@@ -1344,6 +1347,12 @@ Entrée en vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -1374,6 +1383,12 @@ Art. 19 al. 1
 Art. 20 al. 4
 Art. 22 al. 3
 Art. 23 al. 1
+Art. 16 al. 2
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 21 al. 1
+Art. 22 al. 2
+Art. 23 al. 1
 
 modifié
 modifié
@@ -1398,6 +1413,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 21-028
 21-028
@@ -1422,6 +1443,12 @@ modifié
 21-028
 21-028
 21-028
+21-119
+21-119
+21-119
+21-119
+21-119
+21-119
 
 17
 
@@ -1914,6 +1941,7 @@ Art. 16 al. 1
 Art. 16 al. 2
 Art. 16 al. 2
 Art. 16 al. 2
+Art. 16 al. 2
 Art. 16 al. 3
 Art. 17
 Art. 17 al. 1
@@ -1935,7 +1963,6 @@ Titre 4
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 1
-Art. 19 al. 1
 
 08.11.2017
 23.10.2019
@@ -1959,6 +1986,7 @@ Art. 19 al. 1
 29.08.2012
 23.10.2019
 24.03.2021
+24.11.2021
 24.03.2021
 24.03.2021
 24.03.2021
@@ -1980,7 +2008,6 @@ Art. 19 al. 1
 29.08.2012
 08.11.2017
 23.10.2019
-24.03.2021
 
 Entrée en vigueur
 01.01.2018
@@ -2005,6 +2032,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2020
 01.07.2021
+01.01.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2026,7 +2054,6 @@ Entrée en vigueur
 01.01.2013
 01.01.2018
 01.01.2020
-01.07.2021
 
 Modification
 
@@ -2036,6 +2063,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -2075,7 +2103,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
 17-054
 19-062
@@ -2099,6 +2126,7 @@ modifié
 12-64
 19-062
 21-028
+21-119
 21-028
 21-028
 21-028
@@ -2120,7 +2148,6 @@ modifié
 12-64
 17-054
 19-062
-21-028
 
 152.322.1
 
@@ -2130,9 +2157,12 @@ Elément
 
 Décision
 
+Art. 19 al. 1
 Art. 20 al. 1
 Art. 20 al. 2
 Art. 20 al. 2
+Art. 20 al. 2
+Art. 20 al. 3
 Art. 20 al. 3
 Art. 20 al. 3
 Art. 20 al. 3
@@ -2140,8 +2170,10 @@ Art. 20 al. 4
 Art. 20 al. 4
 Art. 21 al. 1
 Art. 21 al. 1
+Art. 21 al. 1
 Art. 22 al. 1
 Art. 22 al. 1
+Art. 22 al. 2
 Art. 22 al. 2
 Art. 22 al. 2
 Art. 22 al. 2
@@ -2151,55 +2183,68 @@ Art. 22 al. 3
 Art. 23
 Art. 23 al. 1
 Art. 23 al. 1
+Art. 23 al. 1
 Art. 24
 Art. 24 al. 1
 
+24.03.2021
 23.10.2019
 29.08.2012
 23.10.2019
+24.11.2021
 29.08.2012
 08.11.2017
 23.10.2019
+24.11.2021
 29.08.2012
 24.03.2021
 29.08.2012
 23.10.2019
+24.11.2021
 24.01.2018
 23.10.2019
 29.08.2012
 24.01.2018
 23.10.2019
+24.11.2021
 29.08.2012
 24.01.2018
 24.03.2021
 29.08.2012
 23.10.2019
 24.03.2021
+24.11.2021
 08.11.2017
 29.08.2012
 
 Entrée en vigueur
+01.07.2021
 01.01.2020
 01.01.2013
 01.01.2020
+01.01.2022
 01.01.2013
 01.01.2018
 01.01.2020
+01.01.2022
 01.01.2013
 01.07.2021
 01.01.2013
 01.01.2020
+01.01.2022
 01.03.2018
 01.01.2020
 01.01.2013
 01.03.2018
 01.01.2020
+01.01.2022
 01.01.2013
 01.03.2018
 01.07.2021
 01.01.2013
 01.01.2020
 01.07.2021
+01.01.2022
 01.01.2018
 01.01.2013
 
@@ -2228,29 +2273,41 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 
+21-028
 19-062
 12-64
 19-062
+21-119
 12-64
 17-054
 19-062
+21-119
 12-64
 21-028
 12-64
 19-062
+21-119
 18-012
 19-062
 12-64
 18-012
 19-062
+21-119
 12-64
 18-012
 21-028
 12-64
 19-062
 21-028
+21-119
 17-054
 12-64
