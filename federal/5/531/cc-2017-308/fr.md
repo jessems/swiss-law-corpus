@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’approvisionnement économique du pays
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (Etat le 1<sup>er</sup> janvier 2020)
+du 17 juin 2016 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -529,9 +529,9 @@ Quiconque, en cas de pénurie grave, déclarée ou imminente, avance ou propage 
 
 <sup>1</sup> Les cantons poursuivent et jugent les infractions à la présente loi.
 
-<sup>2</sup> L’Administration fédérale des douanes (AFD) poursuit et juge les infractions aux prescriptions concernant le régime des permis d’importation (art. 7, al. 3) et concernant les restrictions des exportations (art. 31, al. 2, let. i).
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions aux prescriptions concernant le régime des permis d’importation (art. 7, al. 3) et les restrictions des exportations (art. 31, al. 2, let. i).[^11]
 
-<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction poursuivie par l’AFD, la peine prévue pour l’infraction la plus grave est appliquée. L’AFD peut augmenter cette peine de manière appropriée.
+<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction poursuivie par l’OFDF, la peine prévue pour l’infraction la plus grave est appliquée. L’OFDF peut augmenter cette peine de manière appropriée.[^12]
 
 ###### Art. 56 Qualité de partie de l’OFAE
 
@@ -605,9 +605,9 @@ Quiconque concourt à l’exécution de la présente loi est tenu de garder le s
 
 <sup>1</sup> Chacun doit fournir aux autorités compétentes et aux organisations des milieux économiques tous les renseignements requis pour l’exécution de la présente loi, mettre à leur disposition tous les documents nécessaires et leur donner libre accès à ses locaux et terrains.
 
-<sup>2</sup> L’art. 169 du code de procédure pénale[^11] s’applique par analogie.
+<sup>2</sup> L’art. 169 du code de procédure pénale[^13] s’applique par analogie.
 
-<sup>3</sup> Indépendamment de l’obligation de garder le secret, l’AFD met les justificatifs et les données à la disposition de l’OFAE, des domaines, des organismes chargés de gérer les fonds de garantie et des organisations des milieux économiques, pour autant qu’ils soient indispensables à l’exécution la présente loi.
+<sup>3</sup> Indépendamment de l’obligation de garder le secret, l’OFDF met les justificatifs et les données à la disposition de l’OFAE, des domaines, des organismes chargés de gérer les fonds de garantie et des organisations des milieux économiques, pour autant qu’ils soient indispensables à l’exécution la présente loi.[^14]
 
 # Chapitre 9 Dispositions finales
 
@@ -621,7 +621,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^12]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^15]
 
 Annexe 1
 
@@ -631,7 +631,7 @@ Annexe 1
 
 Le Conseil fédéral peut suspendre les dispositions suivantes:
 
-- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^13].
+- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^16].
 
 Annexe 2
 
@@ -641,13 +641,13 @@ Annexe 2
 
 I
 
-La loi du 8 octobre 1982 sur l’approvisionnement du pays[^14] est abrogée.
+La loi du 8 octobre 1982 sur l’approvisionnement du pays[^17] est abrogée.
 
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-…[^15]
+...[^18]
 
 [^1]: RS 101
 [^2]: FF 2014 6859
@@ -659,8 +659,11 @@ Les actes ci-après sont modifiés comme suit:
 [^8]: RS 311.0
 [^9]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^10]: RS 313.0
-[^11]: RS 312.0
-[^12]: ACF du 10 mai 2017
-[^13]: RS 741.01
-[^14]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
-[^15]: Les mod. peuvent être consultées au RO 2017 3097.
+[^11]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^12]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^13]: RS 312.0
+[^14]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^15]: ACF du 10 mai 2017
+[^16]: RS 741.01
+[^17]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
+[^18]: Les mod. peuvent être consultées au RO 2017 3097.
