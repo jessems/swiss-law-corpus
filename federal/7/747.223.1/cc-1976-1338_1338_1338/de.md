@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338"
 title: "Verordnung vom 17. März 1976 über die Schifffahrt auf dem Bodensee (Bodensee-Schifffahrts-Ordnung, BSO)"
 short: "BSO"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20140101/de/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20140101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1338_1338_1338/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1976-1338_1338_1338-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 Verordnung <br>über die Schifffahrt auf dem Bodensee
 
-(Bodensee-Schifffahrts-Ordnung, BSO)**[^1]**
+(Bodensee-Schifffahrts-Ordnung, BSO)[^1]
 
-vom 17. März 1976[^2] (Stand am 1. Januar 2014)
+vom 17. März 1976[^2] (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
 gestützt auf Artikel 56 des Bundesgesetzes vom 3. Oktober 1975[^3] <br>über die Binnenschifffahrt <br>und auf Artikel 5 des Übereinkommens vom 1. Juni 1973[^4] über die Schifffahrt <br>auf dem Bodensee, <br>die von der Internationalen Schifffahrtskommission am 13. Januar 1976 <br>verabschiedete Bodensee-Schifffahrts-Ordnung genehmigend,
 
-verordnet:*[^5]*
+verordnet:[^5]
 
 # Erster Teil: Allgemeine Vorschriften
 
@@ -1102,35 +1102,35 @@ Die Probe- und Überstellungszulassung darf nur verwendet werden:
 
 Fahrzeuge, die für hoheitliche Aufgaben oder im gewässerkundlichen Dienst eingesetzt werden, und Fahrzeuge, die Zwecken der Rettung und Hilfeleistung dienen, sind von den Vorschriften der Abschnitte V bis VII, X, XI und XIII bis XV so weit befreit, als es die Erfüllung ihrer Aufgaben unbedingt erfordert.
 
-Fahrzeuge der Polizei, der Zollverwaltung und der Fischereiaufsicht sind darüber hinaus unter den Voraussetzungen des ersten Satzes von den Vorschriften des Artikels 3.06 befreit, soweit die Sicherheit der Schifffahrt dadurch nicht beeinträchtigt wird.
+Fahrzeuge der Polizei, des Bundesamts für Zoll und Grenzsicherheit[^122] und der Fischereiaufsicht sind darüber hinaus unter den Voraussetzungen des ersten Satzes von den Vorschriften des Artikels 3.06 befreit, soweit die Sicherheit der Schifffahrt dadurch nicht beeinträchtigt wird.
 
 ###### Art. 16.02 Ausnahmen
 
-<sup>1</sup> Die zuständige Behörde kann für den Einzelfall Ausnahmen von den Vorschriften der Artikel 3.06, 5.02 Absätze 1, 2, 4 und 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03 Absatz 1 Buchstabe a, 12.04, 13.03 letzter Satzteil, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 und 14.08 zulassen, wenn hierdurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden sowie Gefahren oder Nachteile, die durch die Schifffahrt verursacht werden können, nicht zu erwarten sind. [^122]
+<sup>1</sup> Die zuständige Behörde kann für den Einzelfall Ausnahmen von den Vorschriften der Artikel 3.06, 5.02 Absätze 1, 2, 4 und 5, 6.02, 6.11, 6.15, 9.01, 10.03, 10.08, 11.02, 11.04, 12.03 Absatz 1 Buchstabe a, 12.04, 13.03 letzter Satzteil, 13.05, 13.06, 13.10, 13.11, 13.11*a*, 13.11*b*, 13.18, 13.19 und 14.08 zulassen, wenn hierdurch die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt werden sowie Gefahren oder Nachteile, die durch die Schifffahrt verursacht werden können, nicht zu erwarten sind. [^123]
 
 <sup>2</sup> Bei der Genehmigung von Veranstaltungen nach Artikel 11.05 sowie zur Durchführung von Versuchen und zur Erprobung technischer Entwicklungen auf dem Gebiet der Schifffahrt kann die zuständige Behörde unter den Voraussetzungen des Absatzes 1 Ausnahmen von einzelnen in Absatz 1 nicht genannten Vorschriften dieser Verordnung zulassen.
 
-<sup>3</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 für Fahrzeuge mit Aussenbordmotoren, für Fahrzeuge mit einer zulässigen Anzahl von nicht mehr als 12 Fahrgästen und für Fahrgastschiffe mit neuen Antriebstechnologien Ausnahmen von der Vorschrift des Artikels 13.17 zulassen.[^123]
+<sup>3</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 für Fahrzeuge mit Aussenbordmotoren, für Fahrzeuge mit einer zulässigen Anzahl von nicht mehr als 12 Fahrgästen und für Fahrgastschiffe mit neuen Antriebstechnologien Ausnahmen von der Vorschrift des Artikels 13.17 zulassen.[^124]
 
 <sup>4</sup> Die zuständige Behörde kann Ausnahmen von Artikel 13.20 Absatz 1 zulassen, wenn nach der Bauart des Fahrzeuges eine ausreichende Schwimmfähigkeit bei Havarie gewährleistet ist.
 
-<sup>5</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 in bestimmten Uferbereichen die Verwendungen von Vergnügungsfahrzeugen, die den Bestimmungen des Abschnittes XIII nicht entsprechen, z.B. Segelsurfbretter oder Drachensegelbretter, zulassen.[^124]
+<sup>5</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 in bestimmten Uferbereichen die Verwendungen von Vergnügungsfahrzeugen, die den Bestimmungen des Abschnittes XIII nicht entsprechen, z.B. Segelsurfbretter oder Drachensegelbretter, zulassen.[^125]
 
-<sup>6</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 Ausnahmen vom Verbot des Artikels 8.01 Absatz 1 zulassen. Vor der Erteilung einer solchen Ausnahme sind im Einvernehmen mit den zuständigen Behörden der anderen Bodenseeuferstaaten gleiche Bedingungen für den Transport der Stoffe bzw. Güter festzusetzen. Dies gilt auch, wenn die Beförderung im Gebiet ein- und desselben Anrainerstaates durchgeführt wird.[^125]
+<sup>6</sup> Die zuständige Behörde kann unter den Voraussetzungen des Absatzes 1 Ausnahmen vom Verbot des Artikels 8.01 Absatz 1 zulassen. Vor der Erteilung einer solchen Ausnahme sind im Einvernehmen mit den zuständigen Behörden der anderen Bodenseeuferstaaten gleiche Bedingungen für den Transport der Stoffe bzw. Güter festzusetzen. Dies gilt auch, wenn die Beförderung im Gebiet ein- und desselben Anrainerstaates durchgeführt wird.[^126]
 
 ###### Art. 16.03 Übergangsvorschriften
 
 <sup>1</sup> Nach bisherigem Recht erteilte Schifferpatente gelten weiter.
 
-<sup>2–</sup> <sup>6</sup> …[^126]
+<sup>2–</sup> <sup>6</sup> …[^127]
 
-###### Art. 16.03a[^127] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
+###### Art. 16.03a[^128] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
 
 <sup>1</sup> Für den Erwerb des amtlichen Radarpatentes oder eines diesem gleichwertigen Patentes (Art. 6.12 Abs. 1 Bst. a) gilt eine Übergangsfrist von zwei Jahren ab Inkrafttreten der Änderung vom 23. Oktober 2013.
 
 <sup>2</sup>
 
-Gemische[^128], die nach den Artikeln 8.02 und 8.03 befördert werden und die nach der Richtlinie 1999/45/EG[^129] eingestuft, gekennzeichnet und verpackt sind, dürfen gestützt auf Artikel 61 Ziffer 4 Absatz 2 der Verordnung (EG) Nr. 1272/2008[^130]:
+Gemische[^129], die nach den Artikeln 8.02 und 8.03 befördert werden und die nach der Richtlinie 1999/45/EG[^130] eingestuft, gekennzeichnet und verpackt sind, dürfen gestützt auf Artikel 61 Ziffer 4 Absatz 2 der Verordnung (EG) Nr. 1272/2008[^131]:
 
 - a. bis zum 1. Juni 2015 in Verkehr gebracht werden; und
 - b. bis zum 1. Juni 2017 befördert werden.
@@ -1152,11 +1152,11 @@ Abweichend von Absatz 1 treten für Fahrzeuge, die am 31. März 1976 nach bisher
 - c. die Artikel 13.10 und 13.17 am 1. April 1979;
 - d. der Artikel 13.11 zweiter Satz am 1. April 1981.
 
-# Schlussbestimmungen der Änderung vom 4. Juni 1991[^131]
+# Schlussbestimmungen der Änderung vom 4. Juni 1991[^132]
 
 Diese Änderung gilt für Fahrzeuge mit Schiffsmotoren, die erstmals nach dem 1. Januar 1993 nach der Bodensee-Schifffahrts-Ordnung zugelassen werden.
 
-# Schlussbestimmungen der Änderung vom 23. Juni 1995[^132]
+# Schlussbestimmungen der Änderung vom 23. Juni 1995[^133]
 
 Die in Artikel 13.20 Absätze 3 und 6 gestellte Anforderung an den Auftrieb der Rettungsmittel gilt nur für Rettungsmittel auf Fahrzeugen, die nach Inkrafttreten dieser Novellierung erstmals zugelassen werden.
 
@@ -1184,7 +1184,7 @@ Anlage A
 
 Anlage B
 
-# Schifffahrtszeichen<sup>[^133]</sup>
+# Schifffahrtszeichen<sup>[^134]</sup>
 
 Allgemeines
 
@@ -1274,7 +1274,7 @@ Die Hauptzeichen können durch zusätzliche Tafeln, Schilder oder Aufschriften i
 
 [Bild]
 
-## H. Starkwind- und Sturmwarnungen[^134]
+## H. Starkwind- und Sturmwarnungen[^135]
 
 H.1 Starkwindwarnung
 
@@ -1413,16 +1413,17 @@ Anlage C
 [^119]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
 [^120]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
 [^121]: Eingefügt durch Ziff. I der V der Internationalen Schifffahrtskommission vom 23. Juni 1995, vom BR genehmigt am 29. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1996 976 984).
-[^122]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^123]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
-[^124]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^125]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
-[^126]: Aufgehoben durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5739 6681).
-[^127]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
-[^128]: Entspricht in der Schweiz der Zubereitung.
-[^129]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 2.
-[^130]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 1.
-[^131]: AS 1992 83
-[^132]: AS 1996 976
-[^133]: Farblegende siehe am Schluss des Anhangs.
-[^134]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^122]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^123]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^124]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
+[^125]: Fassung gemäss Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^126]: Eingefügt durch den Beschluss der Internationalen Schifffahrtskommission vom 23. Okt. 2003, genehmigt vom BR am 24. März 2004, in Kraft seit 1. Mai 2004 (AS 2004 2081 2079).
+[^127]: Aufgehoben durch Beschluss der Internationalen Schifffahrtskommission vom 16. Juni 2005, genehmigt vom BR am 2. Dez. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5739 6681).
+[^128]: Eingefügt durch Beschluss der Internationalen Schifffahrtskommission vom 18. April 2013, genehmigt vom BR am 23. Okt. 2013 und in Kraft seit 1. Jan. 2014 (AS 2013 3659).
+[^129]: Entspricht in der Schweiz der Zubereitung.
+[^130]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 2.
+[^131]: Siehe Fussn. zu Art. 0.02 Bst. q Ziff. 1.
+[^132]: AS 1992 83
+[^133]: AS 1996 976
+[^134]: Farblegende siehe am Schluss des Anhangs.
+[^135]: Fassung gemäss Ziff. I der V der Internationalen Schifffahrtskommission vom 27. Juni 2001, genehmigt vom BR am 21. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 284 283).
