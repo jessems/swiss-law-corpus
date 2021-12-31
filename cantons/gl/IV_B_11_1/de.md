@@ -3,17 +3,17 @@ jurisdiction: "GL"
 number: "IV B/11/1"
 title: "Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/194037/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/243256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7201"
 format: "pdf"
 ---
 
 IV B/11/1
 Verordnung über die Gesundheitspflege und die
-Zahnpflege während der obligatorischen Schulzeit
-(Schulgesundheits- und -zahnpflegeverordnung)
-Vom 26. Juni 2012 (Stand 1. August 2015)
+Zahnpflege während der obligatorischen Schulzeit *
+(Schulgesundheits- und -zahnpflegeverordnung; SGZV)
+Vom 26. Juni 2012 (Stand 1. Januar 2022)
 
 Der Regierungsrat,
 gestützt auf Artikel 11 des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz),
@@ -52,11 +52,8 @@ Art. 4
 
 Schulbehörde
 
-Die zuständige Schulbehörde ernennt zur selbstständigen Berufsausübung
-im Kanton zugelassene Haus- oder Kinderärztinnen und -ärzte zu Schulärztinnen oder Schulärzten und zugelassene Zahnärztinnen oder -ärzte zu
-Schulzahnärztinnen oder Schulzahnärzten.
-2
-Sie meldet die Ernannten dem Departement.
+Die zuständige Schulbehörde ernennt zur Berufsausübung in eigener fachlicher Verantwortung im Kanton zugelassene Haus- oder Kinderärztinnen
+und -ärzte zu Schulärztinnen oder Schulärzten und zugelassene Zahnärztinnen oder -ärzte zu Schulzahnärztinnen oder Schulzahnärzten. *
 1
 
 SBE XII/4 312
@@ -64,6 +61,14 @@ SBE XII/4 312
 1
 
 IV B/11/1
+Die zuständige Schulbehörde kann die schulärztlichen Untersuchungen
+(Art. 8) auch Pflegefachfrauen oder -männern mit einer Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung im Kanton und einer
+nachgewiesenen praktischen Tätigkeit im Bereich Kinder und Jugendliche
+von fünf Jahren übertragen. *
+2
+Sie meldet die Ernannten dem Departement.
+1a
+
 Art. 5
 
 Kantonsärztin oder Kantonsarzt
@@ -77,7 +82,7 @@ c.
 berät Schulbehörden sowie Schulärztinnen und Schulärzte in der
 Gesundheitsförderung, Prävention und Gesundheitserziehung;
 d. *
-……
+…
 1
 
 Art. 6
@@ -85,8 +90,12 @@ Art. 6
 Schulärztinnen und -ärzte; Schulzahnärztinnen und -ärzte
 
 Die Schulärztinnen oder -ärzte führen die gesundheitspflegerischen Leistungen durch.
+1a
+Pflegefachfrauen oder -männer gemäss Artikel 4 Absatz 1a sind den
+Schulärztinnen oder -ärzten betreffend die schulärztlichen Untersuchungen
+(Art. 8) gleichgestellt. *
 2–3
-…… *
+…*
 4
 Die Schulzahnärztinnen oder -ärzte führen den Untersuchungsteil der
 zahnpflegerischen Leistungen durch.
@@ -110,28 +119,28 @@ gemäss den geltenden Richtlinien der Gesellschaft für Pädiatrie untersucht.
 Ebenso wird ihr Impfstatus kontrolliert. *
 2
 Abklärungsbedürftige Befunde sind den Erziehungsberechtigten mit Empfehlungen für das weitere Vorgehen mitzuteilen.
-3
+1
+
+2
+
+IV B/11/1
 Die Erziehungsberechtigen können die Untersuchungen auf ihre Kosten bei
 einer Ärztin oder einem Arzt ihrer Wahl durchführen lassen. Die Schule orientiert die Erziehungsberechtigten über diese Möglichkeit. Wer davon Gebrauch macht, hat dies unter Angabe der selber gewählten Arztperson der
 Schulärztin oder dem Schularzt mitzuteilen und die Durchführung der Untersuchung zu bestätigen.
-1
+3
 
 Art. 9
 
 Impfungen
 
 Die untersuchende Ärztin oder der untersuchende Arzt führt Impfungen gemäss dem eidgenössischen Impfplan durch.
-1
-
 2
-
-IV B/11/1
 Vor Durchführung der Impfungen werden die Erziehungsberechtigten um
 die Zustimmung angefragt, ebenso die Lernenden, wenn ihre Urteilsfähigkeit
 zu vermuten ist. Sind sich Erziehungsberechtigte und Lernende nicht einig,
 ist die Meinung der Lernenden massgebend, wenn sich die Urteilsfähigkeit
 bestätigt.
-2
+1
 
 4. Zahnpflege
 Art. 10
@@ -168,20 +177,21 @@ Die Durchführung von Leistungen der Gesundheitspflege oder der Zahnpflege wird 
 Die Schulärzte- sowie die Schulzahnärzteschaft und die Schule sorgen
 gemeinsam für Organisation und Durchführung der Gesundheitspflege und
 Zahnpflege.
-3
-Sie erfolgt während den Schulstunden.
-4
-Die Schule meldet der Hauptabteilung Gesundheit bis zum 30. April des
-laufenden Schuljahres die Schülerzahlen je Schulstufe unter Angabe der zuständigen Schulärztin oder des zuständigen Schularztes bzw. Schulzahnärztin oder Schulzahnarztes. *
 1
-
-Art. 13 *
-
-……
 
 3
 
 IV B/11/1
+Sie erfolgt während den Schulstunden.
+Die Schule meldet der Hauptabteilung Gesundheit bis zum 30. April des
+laufenden Schuljahres die Schülerzahlen je Schulstufe unter Angabe der zuständigen Schulärztin oder des zuständigen Schularztes bzw. Schulzahnärztin oder Schulzahnarztes. *
+3
+4
+
+Art. 13 *
+
+…
+
 6. Kostentragung und Vergütung
 Art. 14
 
@@ -361,6 +371,46 @@ eingefügt
 
 SBE 2015 12
 
+21.12.2021
+
+01.01.2022
+
+Erlasstitel
+
+geändert
+
+SBE 2021 43
+
+21.12.2021
+
+01.01.2022
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2021 43
+
+21.12.2021
+
+01.01.2022
+
+Art. 4 Abs. 1a
+
+eingefügt
+
+SBE 2021 43
+
+21.12.2021
+
+01.01.2022
+
+Art. 6 Abs. 1a
+
+eingefügt
+
+SBE 2021 43
+
 5
 
 IV B/11/1
@@ -376,6 +426,16 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Erlasstitel
+
+21.12.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 43
+
 Art. 2 Abs. 1
 
 05.05.2015
@@ -386,6 +446,26 @@ geändert
 
 SBE 2015 12
 
+Art. 4 Abs. 1
+
+21.12.2021
+
+01.01.2022
+
+geändert
+
+SBE 2021 43
+
+Art. 4 Abs. 1a
+
+21.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 43
+
 Art. 5 Abs. 1, d.
 
 05.05.2015
@@ -395,6 +475,16 @@ Art. 5 Abs. 1, d.
 aufgehoben
 
 SBE 2015 12
+
+Art. 6 Abs. 1a
+
+21.12.2021
+
+01.01.2022
+
+eingefügt
+
+SBE 2021 43
 
 Art. 6 Abs. 2
 
