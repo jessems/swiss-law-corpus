@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAKOM <br>über Fernmeldedienste und Adressierungselemente**<sup>[^1]</sup>**
 
-vom 9. Dezember 1997 (Stand am 1. Januar 2021)
+vom 9. Dezember 1997 (Stand am 1. Januar 2022)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -43,7 +43,7 @@ Anhang 1
 - 2. Technische und administrative Vorschriften betreffend die Dienstqualität der Grundversorgung (Ausgabe 9)
 - 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe (Ausgabe 15)
 - 4. Technische und administrative Vorschriften betreffend Schnittstellen von Fernmeldenetzen und -diensten (Ausgabe 7)
-- 5. ...
+- 5. …
 - 6. Technische und administrative Vorschriften betreffend die Eigenschaften von Schnittstellen der Grundversorgung (Ausgabe 7)
 - 7. Technische und administrative Vorschriften betreffend die Identifikation des anrufenden Anschlusses (Ausgabe 3)
 - 8. Technische und administrative Vorschriften betreffend die Meldung von Netzstörungen (Ausgabe 1)
@@ -58,18 +58,18 @@ Anhang 2
 
 # Nationale Nummerierungspläne und technische und administrative Vorschriften zu den Adressierungselementen<sup>[^8]</sup>
 
-- 1. ...
+- 1. …
 - 2. Technische und administrative Vorschriften betreffend Nummerierungsplan und Aufteilung der E.164-Nummern (Ausgabe 7)
 - 3. Technische und administrative Vorschriften betreffend Nummerierungsplan Telex F.69 (Ausgabe 3)
 - 4. Technische und administrative Vorschriften betreffend Nummerierungsplan X.121 (Ausgabe 2)
-- 5. ...
-- 6. ...
+- 5. …
+- 6. …
 - 7. Technische und administrative Vorschriften betreffend die Verwaltung der Kommunikationsparameter (Ausgabe 8)
-- 8. ...
-- 9. ...
+- 8. …
+- 9. …
 - 10. Technische und administrative Vorschriften betreffend Einzelnummernzuteilung (Ausgabe 9)
-- 11. ...
-- 12. Technische und administrative Vorschriften betreffend die Kurznummern der Auskunftsdienste über die Verzeichnisse (Ausgabe 8)
+- 11. …
+- 12. Technische und administrative Vorschriften betreffend die Kurznummern der Auskunftsdienste über die Verzeichnisse (Ausgabe 9)
 - 13. Technische und administrative Vorschriften betreffend die Zuteilung und Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain «.ch» untergeordnet sind (Ausgabe 8)
 - 14. Technische und administrative Vorschriften betreffend die Zuteilung und Verwaltung der Domain-Namen der zweiten Ebene, die der Internet-Domain «.swiss» untergeordnet sind (Ausgabe 3)
 - 15. Technische und administrative Vorschriften betreffend Verwendung von Adressierungselementen ohne formelle Zuteilung (Ausgabe 6)
