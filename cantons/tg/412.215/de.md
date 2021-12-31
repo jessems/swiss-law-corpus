@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.215"
 title: "Verordnung des Regierungsrates über die Berufsmaturität an den Berufsfachschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/184636/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Berufsmaturität
 an den Berufsfachschulen (BbM)
-vom 27. April 2015 (Stand 1. August 2015)
+vom 27. April 2015 (Stand 1. Januar 2022)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -48,7 +48,7 @@ des Amtes Bericht über den Prüfungsverlauf.
 412.215
 § 4
 
-RRV Berufsmaturität Berufsfachschulen (BbM)
+BbM
 
 Fachexpertinnen und -experten
 
@@ -63,8 +63,8 @@ Fachs.
 2 Die Berufsmaturitätskommissionen entscheiden über den Dispens einer Abschlussprüfung in einem Fach.
 § 6
 Ergänzendes Recht
-1 Die §§ 1 bis 10, 16, 24 bis 31 und 37 der Verordnung des Regierungsrates über die
-berufliche Grundbildung (BbG)1) gelten sinngemäss.
+1 § 1 bis § 10, § 16, § 24 bis § 31 und § 37 der Verordnung des Regierungsrates über
+die berufliche Grundbildung (BbG)1) gelten sinngemäss.
 
 2. Aufnahme in den Berufsmaturitätsunterricht während der
 beruflichen Grundbildung (BM 1)
@@ -86,9 +86,9 @@ Vertretern der Sekundarstufe I, der Sekundarstufe II und der beteiligten Ämter.
 
 2
 
-412.212
+RB 412.212
 
-RRV Berufsmaturität Berufsfachschulen (BbM)
+BbM
 
 412.215
 
@@ -99,32 +99,32 @@ Diese stellt die Koordination des Übertritts von der Sekundarstufe I in die Sek
 Empfehlung
 1 Die Lehrpersonen der von der Kandidatin oder vom Kandidaten zuletzt besuchten
 Schule geben mit der Anmeldung eine der folgenden Empfehlungen ab:
-Empfehlung A: vorbehaltlos empfohlen;
-Empfehlung B: empfohlen;
-Empfehlung C: bedingt empfohlen;
-Empfehlung D: nicht empfohlen.
+Empfehlung A: vorbehaltlos empfohlen
+Empfehlung B: empfohlen
+Empfehlung C: bedingt empfohlen
+Empfehlung D: nicht empfohlen
 2 Für Kandidatinnen und Kandidaten, welche die Prüfung während des ersten Lehrjahres absolvieren, wird eine Empfehlung der Berufsfachschullehrpersonen eingeholt.
 § 10
 Prüfung
 1 Es werden folgende Fächer schriftlich geprüft:
 1.
-Deutsch;
+Deutsch
 2.
-Französisch;
+Französisch
 3.
-Mathematik.
+Mathematik
 2 Die Aufnahmeprüfung wird in der Regel in der 3. Klasse der Sekundarstufe I oder
 während des ersten Lehrjahres abgelegt.
 3 Die Prüfung beinhaltet den Schulstoff der 3. Klasse der Sekundarstufe I, soweit er
 bis zum Prüfungszeitpunkt zu erarbeiten war.
 § 11
 Bestehen der Prüfung
-1 Die Aufnahmeprüfung hat bestanden:
+1 Die Aufnahmeprüfung hat bestanden,
 1.
-wer einen Notendurchschnitt von 4.0 erreicht hat;
+wer einen Notendurchschnitt von 4.0 erreicht hat,
 2.
 wer einen Notendurchschnitt von 3.7 erreicht hat und eine Empfehlung A
-besitzt;
+besitzt,
 3.
 wer einen Notendurchschnitt von 3.8 erreicht hat und eine Empfehlung B
 besitzt.
@@ -137,7 +137,7 @@ Departement kann Empfehlungen privater Schulen für wirksam erklären.
 
 412.215
 
-RRV Berufsmaturität Berufsfachschulen (BbM)
+BbM
 
 Die Schule kann ausnahmsweise eine Kandidatin oder einen Kandidaten trotz nicht
 bestandener Aufnahmeprüfung aufnehmen, wenn auf Grund besonderer Umstände
@@ -159,13 +159,15 @@ Aufnahmeverfahren bestanden hat.
 § 14
 Aufnahmeverfahren
 1 Wer während der beruflichen Grundbildung eine Durchschnittsnote von 5.0 in den
-schulischen Fächern aufweist, den Berufsmaturitätsunterricht im gleichen Berufsfeld
-wie die berufliche Grundbildung besuchen will und die Empfehlung A oder B gemäss § 9 Absatz 1 aufweist, wird prüfungsfrei zur entsprechenden Ausrichtung BM
-2 zugelassen.
+schulischen Fächern aufweist und den Berufsmaturitätsunterricht im gleichen
+Berufsfeld wie die berufliche Grundbildung besuchen will, wird prüfungsfrei zur
+entsprechenden Ausrichtung BM 2 zugelassen. Mit Abschluss Kaufmann / Kauffrau
+EFZ genügt ein Durchschnitt von 4.7 für die prüfungsfreie Aufnahme zur BM 2
+Wirtschaft und Dienstleistungen, Typ Wirtschaft. *
 2 Alle übrigen Personen haben eine Aufnahmeprüfung der ausbildenden Schule zu
 bestehen, welche sich auf die Ausrichtung der Berufsmaturität bezieht. Genügende
-Vorleistungen können zur Dispensation von einzelnen Teilprüfungen führen.
-Die Schulen bieten Vorkurse und Beratung an.
+Vorleistungen können zur Dispensation von einzelnen Teilprüfungen führen. Die
+Schulen bieten Vorkurse und Beratung an.
 3 Das Amt bestimmt die für die Durchschnittsnote massgebenden Fächer, die
 massgebenden Berufsfelder zur entsprechenden Ausrichtung der Berufsmaturität,
 die Fächer der Aufnahmeprüfungen, die anrechenbaren Vorleistungen sowie die Fächer, welche von den Berufsfachschullehrpersonen zur Empfehlung führen.
@@ -173,7 +175,7 @@ die Fächer der Aufnahmeprüfungen, die anrechenbaren Vorleistungen sowie die F�
 
 4
 
-RRV Berufsmaturität Berufsfachschulen (BbM)
+BbM
 
 412.215
 
@@ -216,7 +218,7 @@ SR 412.103.1
 412.215
 § 22
 
-RRV Berufsmaturität Berufsfachschulen (BbM)
+BbM
 
 Rechtsmittel
 
@@ -224,35 +226,50 @@ Die Anfechtbarkeit von Entscheiden richtet sich nach § 44 des Gesetzes über di
 Berufsbildung und die Mittelschulen (Sekundarstufe II)1).
 1
 
-5. Schlussbestimmung
-§ 23
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. August 2015 in Kraft.
+5. … *
+§ 23 *
 
 1)
 
 6
 
-413.11
+…
+
+RB 413.11
 
 412.215
 
-RRV Berufsmaturität Berufsfachschulen (BbM)
+BbM
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 14 Abs. 1
+Titel 5.
+§ 23
 
 Beschluss
 27.04.2015
+21.12.2021
+21.12.2021
+21.12.2021
 
 Inkrafttreten
 01.08.2015
+01.01.2022
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+aufgehoben
 
 Amtsblatt
 18/2015
+51/2021
+51/2021
+51/2021
 
 7
