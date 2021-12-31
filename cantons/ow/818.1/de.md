@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.1"
 title: "Veterinärgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/818.1/versions/95/show_as_json"
+version: "2022-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/818.1/versions/1697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13293"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Veterinärgesetz
 
-vom 02.12.2010 (Stand 01.01.2011)
+(VetG)
+
+vom 02.12.2010 (Stand 01.01.2022)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -217,31 +219,17 @@ beschliesst:
 
 <sup>2</sup> In anderen Kantonen rechtskräftig verfügte Massnahmen gelten auch im Kanton Obwalden.
 
-# 5. Tiergesundheitsberufe
+# 5. Tiergesundheitsberufe und Tierarzneimittel \*
 
 ###### Art. 27 Zuständigkeit
 
-<sup>1</sup> Die Bestimmungen der Gesundheitsgesetzgebung[^6] zur Ausübung von Berufen im Bereich der Tierheilkunde werden vom Kantonstierarzt oder von der Kantonstierärztin vollzogen.
+<sup>1</sup> Für die Tiergesundheitsberufe und die Tierarzneimittel gelten die Bestimmungen der Gesundheitsgesetzgebung[^6]. Die betreffenden Aufgaben werden vom Kantonstierarzt bzw. der Kantonstierärztin wahrgenommen. \*
 
-<sup>2</sup> Der Regierungsrat kann in Ausführungsbestimmungen weitere Tiergesundheitsberufe als meldepflichtig erklären sowie deren Tätigkeitsgebiet und Verpflichtungen festlegen.
+<sup>2</sup> … \*
 
-# 6. Tierarzneimittel
+# 6. … \*
 
-###### Art. 28 Allgemeine Bestimmungen
-
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin vollzieht die Bestimmungen über die Abgabe und Anwendung von Tierarzneimitteln nach der Gesundheitsgesetzgebung[^7] und erteilt insbesondere die Detailhandelsbewilligung.
-
-<sup>2</sup> Den Betreibern von Zoofachhandlungen und Imkereifachgeschäften können Detailhandelsbewilligungen erteilt werden, wenn die gesetzlichen Voraussetzungen hierfür erfüllt sind.
-
-<sup>3</sup> In begründeten Einzelfällen kann eine Detailhandelsbewilligung für bestimmte Arzneimittel, wie komplementärmedizinische Arzneimittel, weiteren Personen erteilt werden, die über eine angemessene Ausbildung verfügen.
-
-###### Art. 29 Anwendung und Abgabe von Tierarzneimitteln
-
-<sup>1</sup> Die Anwendung von buchführungspflichtigen Tierarzneimitteln ist Tierärzten und Tierärztinnen vorbehalten. Deren Abgabe darf nur durch Tierärzte und Tierärztinnen sowie Apotheker und Apothekerinnen auf tierärztliche Verschreibung erfolgen.
-
-<sup>2</sup> Übrigen Personen, die einen melde- oder bewilligungspflichtigen Beruf ausüben, ist lediglich die unmittelbare Anwendung nicht buchführungspflichtiger Tierarzneimittel erlaubt.
-
-<sup>3</sup> In begründeten Einzelfällen kann der Kantonstierarzt oder die Kantonstierärztin für Personen, die über eine angemessene Ausbildung verfügen, die Anwende- bzw. Abgabeberechtigung von Tierarzneimitteln erweitern.
+###### Art. 28–29 \* …
 
 # 7. Finanzierung
 
@@ -281,21 +269,21 @@ beschliesst:
 
 ###### Art. 33 Findeltiere
 
-<sup>1</sup> Der Kanton trägt die Kosten für die Unterbringung von Findeltieren im Rahmen des Konkordats betreffend das Laboratorium der Urkantone, sofern die Findeltiere einem Tierheim im Sinne der Bestimmungen von Art. 722 Abs. 1ter ZGB[^8] anvertraut werden.
+<sup>1</sup> Der Kanton trägt die Kosten für die Unterbringung von Findeltieren im Rahmen des Konkordats betreffend das Laboratorium der Urkantone, sofern die Findeltiere einem Tierheim im Sinne der Bestimmungen von Art. 722 Abs. 1ter ZGB[^7] anvertraut werden.
 
 ###### Art. 34 Beiträge der Tierhalter und Tierhalterinnen
 
-<sup>1</sup> Tierhalter und Tierhalterinnen im Kanton haben an die Aufwendungen des Kantons im Veterinärwesen Beiträge von höchstens Fr. 5.– je Grossvieheinheit (GVE)[^9] beziehungsweise von höchstens Fr. 1.50 je Bienenvolk zu leisten. Für die Anzahl der Grossvieheinheiten ist die Berechnungsmethode der Direktzahlungsverordnung[^10] massgebend.
+<sup>1</sup> Tierhalter und Tierhalterinnen im Kanton haben an die Aufwendungen des Kantons im Veterinärwesen Beiträge von höchstens Fr. 5.– je Grossvieheinheit (GVE)[^8] beziehungsweise von höchstens Fr. 1.50 je Bienenvolk zu leisten. Für die Anzahl der Grossvieheinheiten ist die Berechnungsmethode der Direktzahlungsverordnung[^9] massgebend.
 
-<sup>2</sup> Diese können mit den Direktzahlungen[^11] verrechnet werden.
+<sup>2</sup> Diese können mit den Direktzahlungen[^10] verrechnet werden.
 
 # 8. Übergangs- und Schlussbestimmungen
 
 ###### Art. 35 Gebühren
 
-<sup>1</sup> Für die Leistungen der Vollzugsorgane, soweit diese nicht gebührenfrei sind, werden Gebühren nach der Gebührengesetzgebung[^12] erhoben.
+<sup>1</sup> Für die Leistungen der Vollzugsorgane, soweit diese nicht gebührenfrei sind, werden Gebühren nach der Gebührengesetzgebung[^11] erhoben.
 
-<sup>2</sup> Die Gebühren werden gemäss der Gebührenordnung des Laboratoriums der Urkantone[^13] erhoben, soweit diese anwendbar ist. Für die Schlachttier- und Fleischuntersuchung werden die Gebühren den Schlachtbetrieben in Rechnung gestellt.
+<sup>2</sup> Die Gebühren werden gemäss der Gebührenordnung des Laboratoriums der Urkantone[^12] erhoben, soweit diese anwendbar ist. Für die Schlachttier- und Fleischuntersuchung werden die Gebühren den Schlachtbetrieben in Rechnung gestellt.
 
 ###### Art. 36 Strafbestimmung
 
@@ -320,34 +308,38 @@ beschliesst:
 
 ###### Art. 38 Übergangsbestimmungen
 
-<sup>1</sup> Die Tierseuchenkasse gemäss Art. 26 bis 31 des Einführungsgesetzes zum Tierseuchengesetz vom 25. Juni 1999[^14] wird aufgehoben.
+<sup>1</sup> Die Tierseuchenkasse gemäss Art. 26 bis 31 des Einführungsgesetzes zum Tierseuchengesetz vom 25. Juni 1999[^13] wird aufgehoben.
 
 <sup>2</sup> Der beim Inkrafttreten dieses Gesetzes vorhandene Bestand der Tierseuchenkasse wird von der Staatskasse übernommen.
 
 ###### Art. 39 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^15]
+<sup>1</sup> ...[^14]
 
 ###### Art. 40 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Einführungsgesetz zum Tierseuchengesetz vom 25. Juni 1999[^16];
-- b. die Ausführungsbestimmungen zum eidgenössischen Tierschutzgesetz vom 12. Juni 1984[^17];
-- c. die Ausführungsbestimmungen über die Tierseuchenkasse vom 1. Februar 2005[^18];
-- d. die Ausführungsbestimmungen über die Meldung von Vorfällen mit Hunden vom 2. Mai 2006[^19];
-- e. die Ausführungsbestimmungen über die Kennzeichnung der Hunde vom 27. September 2005[^20];
-- f. die Ausführungsbestimmungen über gefundene Tiere vom 18. September 2007[^21].
+- a. das Einführungsgesetz zum Tierseuchengesetz vom 25. Juni 1999[^15];
+- b. die Ausführungsbestimmungen zum eidgenössischen Tierschutzgesetz vom 12. Juni 1984[^16];
+- c. die Ausführungsbestimmungen über die Tierseuchenkasse vom 1. Februar 2005[^17];
+- d. die Ausführungsbestimmungen über die Meldung von Vorfällen mit Hunden vom 2. Mai 2006[^18];
+- e. die Ausführungsbestimmungen über die Kennzeichnung der Hunde vom 27. September 2005[^19];
+- f. die Ausführungsbestimmungen über gefundene Tiere vom 18. September 2007[^20].
 
 ###### Art. 41 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^22] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^21] Es unterliegt dem fakultativen Referendum.
 
-<sup>2</sup> Dieses Gesetz ist dem Eidgenössischen Volkswirtschaftsdepartement, dem Bundesamt für Veterinärwesen und dem Vorort des Viehhandelskonkordats zur Kenntnis zu bringen[^23].
+<sup>2</sup> Dieses Gesetz ist dem Eidgenössischen Volkswirtschaftsdepartement, dem Bundesamt für Veterinärwesen und dem Vorort des Viehhandelskonkordats zur Kenntnis zu bringen[^22].
 
 **Informationen zum Erlass**
 
 Ursprüngliche Fundstelle: OGS 2010, 75 und OGS 2011, 3
+
+Geändert durch:
+
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
 
 OGS 2010, 75
 
@@ -356,12 +348,24 @@ OGS 2010, 75
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.12.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 75 |
+| 25.06.2021 | 01.01.2022 | Titel 5. | geändert | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Art. 27 Abs. 1 | geändert | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Art. 27 Abs. 2 | aufgehoben | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Titel 6. | aufgehoben | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Art. 28 | aufgehoben | OGS 2021, 23 |
+| 25.06.2021 | 01.01.2022 | Art. 29 | aufgehoben | OGS 2021, 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.12.2010 | 01.01.2011 | Erstfassung | OGS 2010, 75 |
+| Titel 5. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 27 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 27 Abs. 2 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
+| Titel 6. | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
+| Art. 28 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
+| Art. 29 | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
 
 [^1]: SR 916.40
 [^2]: SR 455
@@ -369,20 +373,19 @@ OGS 2010, 75
 [^4]: Art. 8b Konkordat betreffend das Laboratorium der Urkantone (GDB 816.2)
 [^5]: GDB 816.2
 [^6]: GDB 810.1, GDB 811.11
-[^7]: GDB 810.1, GDB 814.21
-[^8]: SR 210
-[^9]: Art. 27 Landwirtschaftliche Begriffsverordnung (SR 910.91)
+[^7]: SR 210
+[^8]: Art. 27 Landwirtschaftliche Begriffsverordnung (SR 910.91)
+[^9]: SR 910.13
 [^10]: SR 910.13
-[^11]: SR 910.13
-[^12]: GDB 643.1, 643.11, 643.111
-[^13]: GDB 816.272
-[^14]: OGS 1999, 89
-[^15]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 75 konsultiert werden
-[^16]: OGS 1999, 89, OGS 2003, 50, OGS 2007, 13, OGS 2008, 15
-[^17]: OGS 1986, 14, OGS 1991, 92, OGS 1999, 89
-[^18]: OGS 2005, 16, OGS 2005, 82, OGS 2006, 37, OGS 2007, 75
-[^19]: OGS 2006, 32
-[^20]: OGS 2005, 82
-[^21]: OGS 2007, 59
-[^22]: Vom Regierungsrat auf den 1. Januar 2011 in Kraft gesetzt
-[^23]: Art. 42 TSchG (SR 455), Art. 60 TSG (SR 916.40), Art. 32 Viehhandelskonkordat (GDB 818.4)
+[^11]: GDB 643.1, 643.11, 643.111
+[^12]: GDB 816.272
+[^13]: OGS 1999, 89
+[^14]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 75 konsultiert werden
+[^15]: OGS 1999, 89, OGS 2003, 50, OGS 2007, 13, OGS 2008, 15
+[^16]: OGS 1986, 14, OGS 1991, 92, OGS 1999, 89
+[^17]: OGS 2005, 16, OGS 2005, 82, OGS 2006, 37, OGS 2007, 75
+[^18]: OGS 2006, 32
+[^19]: OGS 2005, 82
+[^20]: OGS 2007, 59
+[^21]: Vom Regierungsrat auf den 1. Januar 2011 in Kraft gesetzt
+[^22]: Art. 42 TSchG (SR 455), Art. 60 TSG (SR 916.40), Art. 32 Viehhandelskonkordat (GDB 818.4)
