@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "903.1"
 title: "Gesetz über die wirtschaftliche Landesversorgung"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/903.1/versions/6014/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/903.1/versions/7704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6501"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirtschaftliche Landesversorgung
 
 (WLG)
 
-vom 09.02.2012 (Fassung in Kraft getreten am 01.04.2019)
+vom 09.02.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -73,8 +73,8 @@ beschliesst:
 - b) Feuerwehr;
 - c) Amt für Gesundheit;
 - d) Kantonsarztamt;
-- e) Amt für Bevölkerungsschutz und Militär;
-- f) Amt für Landwirtschaft;
+- e) Amt für zivile Sicherheit und Militär;
+- f) Grangeneuve;
 - g) Amt für Wald und Natur;
 - h) Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierärztin oder Kantonstierarzt;
 - i) Amt für Umwelt;
@@ -160,6 +160,7 @@ beschliesst:
 | 09.02.2012 | Erlass | Grunderlass | 01.05.2012 | 2012_015 |
 | 03.12.2012 | Art. 6 | geändert | 01.01.2013 | 2012_115 |
 | 02.04.2019 | Art. 6 Abs. 1, g) | geändert | 01.04.2019 | 2019_023 |
+| 05.11.2021 | Art. 6 Abs. 1, f) | geändert | 01.01.2022 | 2021_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -167,7 +168,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.02.2012 | 01.05.2012 | 2012_015 |
 | Art. 6 | geändert | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 6 Abs. 1, f) | geändert | 05.11.2021 | 01.01.2022 | 2021_144 |
 | Art. 6 Abs. 1, g) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 
-[^1]: Heute: Volkswirtschaftsdirektion.
+[^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^2]: Datum des Inkrafttretens: 1. Mai 2012 (StRB 03.04.2012).
