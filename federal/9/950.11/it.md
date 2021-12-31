@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Ordinanza del 6 novembre 2019 sui servizi finanziari (OSerFi)"
 short: "OSerFi"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2019-759-20220101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi finanziari
 
 (OSerFi)
 
-del 6 novembre 2019 (Stato 1° agosto 2021)
+del 6 novembre 2019 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -900,8 +900,10 @@ I seguenti cambiamenti devono essere comunicati previamente alla FINMA:
 
 - a. la sostituzione di un membro dell’organo di gestione;
 - b. le modifiche delle basi organizzative.
-- [tab] <sup>4</sup> I cambiamenti di cui al capoverso 3 non devono essere approvati dalla FINMA.
-- [tab] <sup>5</sup> Se abilita più organi di verifica, la FINMA provvede a un coordinamento adeguato della loro prassi.
+
+<sup>4</sup> I cambiamenti di cui al capoverso 3 non devono essere approvati dalla FINMA.
+
+<sup>5</sup> Se abilita più organi di verifica, la FINMA provvede a un coordinamento adeguato della loro prassi.
 
 ###### Art. 73 Luogo della direzione (art. 52 cpv. 2 LSerFi)
 
@@ -953,7 +955,7 @@ c. della procedura di revoca dell’abilitazione.
 
 ###### Art. 77 Termine di conservazione (art. 52 LSerFi)
 
-- [tab] L’organo di verifica conserva per dieci anni i documenti e gli atti sui quali si basa la verifica.
+L’organo di verifica conserva per dieci anni i documenti e gli atti sui quali si basa la verifica.
 
 ### Sezione 9: Emolumenti
 
@@ -1214,7 +1216,7 @@ I consulenti alla clientela devono adempiere i requisiti relativi alle conoscenz
 Fino alla data di cui al capoverso 2, ai fornitori di servizi finanziari in questione si applicano le norme di comportamento secondo:
 
 - a. l’articolo 11 della legge del 24 marzo 1995[^15] sulle borse;
-- b. l’articolo 20 della legge del 23 giugno 2006[^16] sugli investimenti collettivi (LICol) nella versione del 1° marzo 2013[^17];
+- b. l’articolo 20 della legge del 23 giugno 2006[^16] sugli investimenti collettivi <br> (LICol) nella versione del 1° marzo 2013[^17];
 - c. gli articoli 21–23 LICol;
 - d. l’articolo 24 LICol nella versione del 1° gennaio 2014[^18];
 - e. l’articolo 120 capoverso 4 LICol nella versione del 1° marzo 2013[^19];
@@ -1249,7 +1251,7 @@ Fino alla data di cui al capoverso 2, ai fornitori di servizi finanziari in ques
 
 ###### Art. 107 Servizi di registrazione (art. 31 e 95 cpv. 2 LSerFi)
 
-- [tab] Se al momento dell’entrata in vigore della LSerFi non esiste un servizio di registrazione adeguato, il termine di annuncio presso il servizio di registrazione decorre dall’abilitazione di tale servizio da parte della FINMA o dalla designazione di quest’ultimo da parte del Consiglio federale. Il termine è rispettato con la presentazione della domanda.
+Se al momento dell’entrata in vigore della LSerFi non esiste un servizio di registrazione adeguato, il termine di annuncio presso il servizio di registrazione decorre dall’abilitazione di tale servizio da parte della FINMA o dalla designazione di quest’ultimo da parte del Consiglio federale. Il termine è rispettato con la presentazione della domanda.
 
 ###### Art. 108 Organi di mediazione (art. 77 e 97 cpv. 3 LSerFi)
 
@@ -1268,16 +1270,16 @@ Fino a quel momento, se non è redatto un prospetto secondo la LSerFi, si applic
 
 ###### Art. 110 Foglio informativo di base per fondi immobiliari, fondi in valori mobiliari e altri fondi per investimenti tradizionali (art. 95 LSerFi)
 
-Per due anni dall’entrata in vigore della LSerFi è possibile:
+Fino al 31 dicembre 2022 è possibile:[^33]
 
-- a. per i fondi immobiliari offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato ai sensi dell’allegato 2 dell’ordinanza del 22 novembre 2006[^33] sugli investimenti collettivi (OICol) nella versione del 1° marzo 2013[^34];
-- b. per i fondi in valori mobiliari e gli altri fondi per investimenti tradizionali offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato (informazioni chiave per gli investitori) ai sensi dell’allegato 3 OICol nella versione del 15 luglio 2011[^35].
+- a. per i fondi immobiliari offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato ai sensi dell’allegato 2 dell’ordinanza del 22 novembre 2006[^34] sugli investimenti collettivi (OICol) nella versione del 1° marzo 2013[^35];
+- b. per i fondi in valori mobiliari e gli altri fondi per investimenti tradizionali offerti a clienti privati dopo l’entrata in vigore della LSerFi redigere e pubblicare, al posto di un foglio informativo di base secondo l’allegato 9, un prospetto semplificato (informazioni chiave per gli investitori) ai sensi dell’allegato 3 OICol nella versione del 15 luglio 2011[^36].
 
-###### Art. 111 Foglio informativo di base per prodotti strutturati e altri strumenti finanziari (art. 95 LSerFi)
+###### Art. 111[^37] Foglio informativo di base per prodotti strutturati e altri strumenti finanziari (art. 95 LSerFi)
 
-<sup>1</sup> Per i prodotti strutturati offerti a clienti privati dopo l’entrata in vigore della LSerFi, al posto di un foglio informativo di base secondo l’allegato 9, è possibile redigere e pubblicare, per due anni dall’entrata in vigore della LSerFi, un prospetto semplificato ai sensi dell’articolo 5 capoverso 2 LICol[^36] nella versione del 1° marzo 2013[^37].
+<sup>1</sup> Per i prodotti strutturati offerti a clienti privati dopo l’entrata in vigore della LSerFi, al posto di un foglio informativo di base secondo l’allegato 9, è possibile redigere e pubblicare, fino al 31 dicembre 2022, un prospetto semplificato ai sensi dell’articolo 5 capoverso 2 LICol[^38] nella versione del 1° marzo 2013[^39].
 
-<sup>2</sup> Per gli altri strumenti finanziari offerti dopo l’entrata in vigore della LSerFi l’obbligo di pubblicare un foglio informativo di base si applica due anni dopo l’entrata in vigore della presente ordinanza.
+<sup>2</sup> Per gli altri strumenti finanziari offerti dopo l’entrata in vigore della LSerFi l’obbligo di pubblicare un foglio informativo di base si applica dal 1° gennaio 2023.
 
 ## Capitolo 3: Entrata in vigore
 
@@ -1368,10 +1370,10 @@ Allegato 1
   - b. indicazioni su eventuali limitazioni del diritto di alienare per le persone di cui al numero 2.3.1;
   - c. eventuale precisazione secondo cui la data di riferimento di queste indicazioni non coincide con la data del prospetto;
   - d. eventuali modifiche sostanziali di queste indicazioni intervenute dalla data di riferimento.
-- 2.3.5 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^38]
+- 2.3.5 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^40]
   - a. Ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 della legge del 16 dicembre 2005[^39] sui revisori (LSR) e l’allegato 2 dell’ordinanza del 22 agosto 2007[^40] sui revisori (OSRev) [×];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 della legge del 16 dicembre 2005[^41] sui revisori (LSR) e l’allegato 2 dell’ordinanza del 22 agosto 2007[^42] sui revisori (OSRev) [×];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 
@@ -1438,7 +1440,7 @@ Allegato 1
 - 2.6.9 Titoli di partecipazione propri [◊][#]
 - Numero dei titoli di partecipazione propri detenuti dall’emittente stesso o su suo incarico, compresi i titoli di partecipazione propri detenuti da un’altra società in cui esso possiede la maggioranza delle quote.
 - 2.6.10 Azionisti importanti
-- Indicazioni secondo gli articoli 120 e 121 LInFi[^41] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^42] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
+- Indicazioni secondo gli articoli 120 e 121 LInFi[^43] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^44] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
 - 2.6.11 Partecipazioni incrociate
 - Partecipazioni incrociate, se la partecipazione al capitale o i diritti di voto superano per entrambe le parti il valore soglia del 5 per cento.
 - 2.6.12 Offerte pubbliche d’acquisto
@@ -1587,7 +1589,7 @@ Allegato 2
 - 1.1.4 Ragione sociale dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.5 Sede dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.6 Forma giuridica dell’emittente e di eventuali garanti o prestatori di cauzioni
-- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^43] e l’articolo 2 dell’ordinanza del 23 agosto 2017 sulla comunicazione ASR[^44] [×]
+- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^45] e l’articolo 2 dell’ordinanza del 23 agosto 2017 sulla comunicazione ASR[^46] [×]
 - 1.1.8 Genere dei titoli di credito
 - 1.1.9 Se disponibile: codice identificativo dei titoli come il numero di valore o l’ISIN
 - 1.1.10 Nel caso di un’offerta pubblica: le indicazioni principali relative all’offerta
@@ -1634,10 +1636,10 @@ Allegato 2
   - c. membri di eventuali altri organi, compresa la loro composizione;
   - d. eventuali soci che rispondono personalmente, segnatamente in caso di società in accomandita per azioni;
   - e. soci fondatori in caso di società fondate da meno di cinque anni.
-- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^45]
+- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^47]
   - a. Ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR e l’allegato 2 OSRev[^46];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR e l’allegato 2 OSRev[^48];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 - 2.3.3 Se l’emittente o un’eventuale garante o prestatore di cauzioni è un Paese, un Comune o un altro ente di diritto pubblico, occorre fornire le pertinenti indicazioni.
@@ -1841,7 +1843,7 @@ Allegato 2
   - c. eventualmente indicare la natura delle operazioni nonché il numero – se stabilito – e le caratteristiche dei valori mobiliari cui esse si riferiscono se contemporaneamente o quasi contemporaneamente all’emissione vengono sottoscritti o collocati privatamente valori mobiliari della medesima categoria o vengono emessi valori mobiliari di altre categorie in vista di un collocamento pubblico o privato.
 - 3.13.4 Ricavo netto
 - Ricavo netto stimato dell’emissione, suddiviso in funzione degli usi principali.
-- 3.13.5 Restrizioni di vendita *(selling restrictions)*
+- 3.13.5 Restrizioni di vendita *(selling**restrictions)*
 - Evidenziare eventuali restrizioni di vendita previste dal diritto estero.
 
 ## 4 Responsabilità per il prospetto (nel caso di un prospetto di base inserire queste informazioni anche nelle condizioni definitive)
@@ -1888,7 +1890,7 @@ Allegato 3
 - 1.1.4 Ragione sociale dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.5 Sede dell’emittente e di eventuali garanti o prestatori di cauzioni
 - 1.1.6 Forma giuridica dell’emittente e di eventuali garanti o prestatori di cauzioni
-- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^47] e l’allegato 2 OSRev[^48] [×]
+- 1.1.7 Eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^49] e l’allegato 2 OSRev[^50] [×]
 - 1.1.8 Genere di valori mobiliari
 - 1.1.9 Se disponibile: codice identificativo dei titoli come il numero di valore o l’ISIN
 - 1.1.10 Nel caso di un’offerta pubblica: le indicazioni principali relative all’offerta
@@ -1935,7 +1937,7 @@ Allegato 3
   - c. membri di eventuali altri organi, compresa la loro composizione;
   - d. eventuali soci che rispondono personalmente, segnatamente in caso di società in accomandita per azioni;
   - e. soci fondatori in caso di società fondate da meno di cinque anni.
-- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^49]
+- 2.3.2 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^51]
   - a. Nome o ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - c. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
@@ -1963,7 +1965,7 @@ Allegato 3
   - b. numero, genere e valore nominale dei valori mobiliari con indicazione delle caratteristiche principali come i diritti di voto, il diritto al dividendo, i diritti di prelazione e diritti simili, segnalando la parte non versata sul capitale ordinario;
   - c. eventuale indicazione che i diritti di partecipazione sono ammessi al commercio presso una sede di negoziazione o sistema di negoziazione TRD.
 - 2.5.2 Prestiti in essere, per i quali è fornita una presentazione sommaria, sempre che quest’ultima non sia fuorviante [#]
-  - [tab] Se rilevanti, prestiti in essere, facendo una distinzione tra prestiti garantiti tramite garanzie reali o in altro modo dall’emittente o da terzi e prestiti non garantiti con indicazione del tasso d’interesse, della data di scadenza e della valuta.
+- Se rilevanti, prestiti in essere, facendo una distinzione tra prestiti garantiti tramite garanzie reali o in altro modo dall’emittente o da terzi e prestiti non garantiti con indicazione del tasso d’interesse, della data di scadenza e della valuta.
 - 2.5.3 Titoli di partecipazione propri [#]
 - Numero dei titoli di partecipazione propri detenuti personalmente dall’emittente o da eventuali garanti o prestatori di cauzioni oppure su loro incarico, compresi i titoli di partecipazione propri detenuti da un’altra società in cui essi possiedono la maggioranza delle quote.
 
@@ -2236,10 +2238,10 @@ Allegato 4
   - b. indicazioni su eventuali limitazioni del diritto di alienare per le persone di cui al numero 2.3.1;
   - c. eventuale precisazione secondo cui la data di riferimento di queste indicazioni non coincide con la data del prospetto;
   - d. eventuali modifiche sostanziali di queste indicazioni intervenute dalla data di riferimento.
-- 2.3.7 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^50]
+- 2.3.7 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^52]
   - a. Ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^51] e l’allegato 2 OSRev[^52] [×];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^53] e l’allegato 2 OSRev[^54] [×];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 
@@ -2342,7 +2344,7 @@ Allegato 4
 - 2.6.9 Titoli di partecipazione propri [◊][#]
 - Numero dei titoli di partecipazione propri detenuti dall’emittente stesso o su suo incarico, compresi i titoli di partecipazione propri detenuti da un’altra società in cui esso possiede la maggioranza delle quote.
 - 2.6.10 Azionisti importanti
-- Indicazioni secondo gli articoli 120 e 121 LInFi[^53] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^54] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
+- Indicazioni secondo gli articoli 120 e 121 LInFi[^55] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^56] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
 - 2.6.11 Partecipazioni incrociate
 - Partecipazioni incrociate, se la partecipazione al capitale o i diritti di voto superano per entrambe le parti il 5 per cento.
 - 2.6.12 Offerte pubbliche d’acquisto [×]
@@ -2555,10 +2557,10 @@ Allegato 5
   - b. indicazioni su eventuali limitazioni del diritto di alienare per le persone di cui al numero 2.3.1;
   - c. eventuale precisazione secondo cui la data di riferimento di queste indicazioni non coincide con la data del prospetto;
   - d. eventuali modifiche sostanziali di queste indicazioni intervenute dalla data di riferimento.
-- 2.3.6 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^55]
+- 2.3.6 Organo di revisione o precisazione secondo cui l’emittente rinuncia alla revisione limitata di cui all’articolo 727*a* capoverso 2 CO[^57]
   - a. Nome o ragione sociale e indirizzo dell’organo di revisione abilitato per legge;
   - b. nome dell’autorità di sorveglianza dei revisori competente per l’organo di revisione;
-  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^56] e l’allegato 2 OSRev[^57] [×];
+  - c. eventualmente evidenziare l’indicazione secondo cui l’impresa di revisione dell’emittente o di eventuali garanti o prestatori di cauzioni non è sottoposta alla sorveglianza da parte di un’autorità di sorveglianza dei revisori estera riconosciuta dal Consiglio federale secondo l’articolo 8 LSR[^58] e l’allegato 2 OSRev[^59] [×];
   - d. indicare se per l’esercizio corrente è stato scelto un altro organo di revisione;
   - e. se durante il periodo di riferimento dei conti annuali pubblicati nel prospetto l’organo di revisione è stato destituito, non è stato rieletto o si è ritirato spontaneamente: indicare i relativi motivi.
 - 2.3.7 Gestori dell’emittente
@@ -2647,7 +2649,7 @@ Allegato 5
 - 2.7.9 Diritti di partecipazione propri [◊][#]
 - Numero dei diritti di partecipazione propri detenuti dall’emittente stesso o su suo incarico, compresi i suoi diritti di partecipazione detenuti da un’altra società in cui esso possiede la maggioranza delle quote.
 - 2.7.10 Azionisti importanti
-- Indicazioni secondo gli articoli 120 e 121 LInFi[^58] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^59] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
+- Indicazioni secondo gli articoli 120 e 121 LInFi[^60] e le relative disposizioni di esecuzione dell’ordinanza FINMA del 3 dicembre 2015[^61] sull’infrastruttura finanziaria, sempre che siano note all’emittente.
 - 2.7.11 Partecipazioni incrociate
 - Partecipazioni incrociate, se la partecipazione al capitale o i diritti di voto superano per entrambe le parti il valore soglia del 5 per cento.
 - 2.7.12 Offerte pubbliche d’acquisto [×]
@@ -2796,7 +2798,7 @@ Allegato 6
 ## 1 Informazioni sugli investimenti collettivi di capitale
 
 - 1.1 Data della costituzione e indicazione dello Stato in cui è stato costituito l’investimento collettivo di capitale
-- 1.2 Durata degli investimenti collettivi di capitale con scadenza determinata (art. 43 LICol[^60])
+- 1.2 Durata degli investimenti collettivi di capitale con scadenza determinata (art. 43 LICol[^62])
 - 1.3 Menzione delle prescrizioni fiscali rilevanti per l’investimento collettivo di capitale, comprese le deduzioni dell’imposta preventiva
 - 1.4 Esercizio contabile
 - 1.5 Nome della società di audit
@@ -2808,7 +2810,7 @@ Allegato 6
 - 1.11 Indicazioni sulle regole applicabili per il calcolo del valore netto di inventario
 - 1.12
   Indicazioni su rimunerazioni, costi ed emolumenti:
-  - a. indicazioni sul calcolo e sull’entità delle rimunerazioni addebitate all’investimento collettivo di capitale e versate alla direzione del fondo, alla banca depositaria, al gestore patrimoniale di investimenti collettivi di capitale e ai fornitori di servizi finanziari incaricati dell’offerta secondo l’articolo 37 OICol[^61],
+  - a. indicazioni sul calcolo e sull’entità delle rimunerazioni addebitate all’investimento collettivo di capitale e versate alla direzione del fondo, alla banca depositaria, al gestore patrimoniale di investimenti collettivi di capitale e ai fornitori di servizi finanziari incaricati dell’offerta secondo l’articolo 37 OICol[^63],
   - b. indicazioni sulle spese accessorie, sul coefficiente dei costi complessivi imputati in maniera corrente al patrimonio del fondo (*total expense**ratio*, TER),
   - c. eventuali indicazioni sulla retrocessione e altri vantaggi patrimoniali;
   - d. indicazioni sul calcolo e sull’entità delle rimunerazioni a carico degli investitori secondo l’articolo 38 OICol,
@@ -2915,18 +2917,18 @@ Allegato 9
 
 ## 2 Modello
 
-| **Foglio informativo di base** |
+| Foglio informativo di base |
 |---|
-| **Scopo** «Il presente foglio informativo di base mette a Sua[^62] disposizione informazioni essenziali su questo strumento finanziario (sul «prodotto»). Non si tratta di materiale pubblicitario. Le presenti informazioni sono prescritte dalla legge allo scopo di aiutarla a capire il genere, i rischi, i costi, gli utili e le perdite possibili di questo prodotto e a confrontarlo con altri prodotti.» |
-| **Prodotto** **Nome del prodotto**: *[**nome del prodotto assegnato dal produttore ed eventualmente relativo codice internazionale di identificazione dei titoli o identificativo unico del prodotto.]* **Nome del produttore**: *[ragione sociale e sede del produttore.]* **Nome dell’emittente**: *[se l’emittente è una persona diversa dal produttore, indicare ragione sociale e sede dell’emittente.]* **Nome del garante**: *[**se il garante è una persona diversa dal produttore, indicare ragione sociale e sede del garante.]* **Autorità di vigilanza**: *[**indicare se il produttore, l’emittente o il garante è sottoposto a una vigilanza prudenziale ed eventualmente il nome dell’autorità di vigilanza.]* **Approvazione / autorizzazione del prodotto**: *[indicare se per il prodotto vige un eventuale obbligo legale di approvazione o autorizzazione.]* **Sito Internet e numero di telefono del produttore.** **Data di redazione del foglio informativo di base**: *[data di redazione o, se il foglio informativo di base è stato successivamente rivisto, data dell’ultima revisione.]* |
+| Scopo «Il presente foglio informativo di base mette a Sua[^64] disposizione informazioni essenziali su questo strumento finanziario (sul «prodotto»). Non si tratta di materiale pubblicitario. Le presenti informazioni sono prescritte dalla legge allo scopo di aiutarla a capire il genere, i rischi, i costi, gli utili e le perdite possibili di questo prodotto e a confrontarlo con altri prodotti.» |
+| Prodotto **Nome del prodotto**: *[**nome del prodotto assegnato dal produttore ed eventualmente relativo codice internazionale di identificazione dei titoli o**identificativo unico del prodotto.]* **Nome del produttore**: *[ragione sociale e sede del produttore.]* **Nome dell’emittente**: *[se l’emittente è una persona diversa dal produttore, indicare ragione sociale e sede dell’emittente.]* **Nome del garante**: *[**se il garante è una persona diversa dal produttore, indicare ragione sociale e sede del garante.]* **Autorità di vigilanza**: *[**indicare se il produttore, l’emittente o il garante è sottoposto a una vigilanza prudenziale ed eventualmente il nome dell’autorità di vigilanza.]* **Approvazione / autorizzazione del prodotto**: *[indicare se per il prodotto vige un eventuale obbligo legale di approvazione o autorizzazione.]* **Sito Internet e numero di telefono del produttore.** **Data di redazione del foglio informativo di base**: *[data di**redazione o, se il foglio informativo di base è stato successivamente rivisto, data dell’ultima revisione.]* |
 | ***Avvertenza****: «È in procinto di acquistare un prodotto complesso, che potrebbe essere difficile capire.»* |
-| **Che genere di prodotto è?** *[Fornire le indicazioni secondo il numero 3.]* |
-| **Quali sono i rischi e cosa potrei ottenere in cambio?** *[Fornire le indicazioni secondo il numero 4.]* |
-| **Cosa accade se*****[nome dell’emittente]*****non è in grado di effettuare il pagamento?** *[Indicare se il cliente privato può subire una perdita finanziaria a causa del fallimento dell’emittente o del garante e, in caso affermativo, se è prevista una protezione dei depositi o una garanzia e se sussistono condizioni o limitazioni per tale protezione o garanzia.]* |
-| **Quali sono i costi?** *[Fornire le indicazioni secondo il numero 5.]* |
-| **Per quanto tempo devo mantenere l’investimento e posso ritirare il capitale anticipatamente?** *[Fornire le indicazioni secondo il numero 6.]* |
-| **Come posso presentare reclamo?** *[Indicare le modalità con cui il cliente privato può presentare reclami relativi al prodotto o alla condotta del produttore o della persona che fornisce consulenza sul prodotto o lo vende, nonché il luogo dove può inviare i reclami, inserendo (i) un link verso il sito web pertinente come pure (ii) un indirizzo postale e un indirizzo di posta elettronica aggiornati.]* |
-| **Altre indicazioni pertinenti** *[Altre indicazioni pertinenti facoltative, in particolare:**–**un rimando a documenti supplementari che contengono informazioni,**–**informazioni sull’imposizione del prodotto,**–**se del caso, precisazione secondo cui l’impresa di revisione dell’emittente non è sottoposta alla sorveglianza di un’autorità estera di sorveglianza dei revisori riconosciuta dal Consiglio federale.]* |
+| Che genere di prodotto è? *[Fornire le indicazioni secondo il numero 3.]* |
+| Quali sono i rischi e cosa potrei ottenere in cambio? *[Fornire le indicazioni secondo il numero 4.]* |
+| Cosa accade se *[nome dell’emittente]* non è in grado di effettuare il pagamento? *[Indicare se il cliente privato può subire una perdita finanziaria a causa del fallimento dell’emittente o del garante e, in caso affermativo, se è prevista una protezione dei depositi o una garanzia e se sussistono condizioni o limitazioni per tale protezione o garanzia.]* |
+| Quali sono i costi? *[Fornire le indicazioni secondo il numero 5.]* |
+| Per quanto tempo devo mantenere l’investimento e posso ritirare il capitale anticipatamente? *[Fornire le**indicazioni secondo il numero 6.]* |
+| Come posso presentare reclamo? *[Indicare le modalità con cui il cliente privato può presentare reclami relativi al prodotto o alla condotta del produttore o della persona che fornisce consulenza sul prodotto o lo vende, nonché il luogo dove può inviare i reclami, inserendo (i) un link verso il sito web pertinente come pure (ii) un indirizzo postale e un indirizzo di posta elettronica aggiornati.]* |
+| Altre indicazioni pertinenti *[Altre indicazioni pertinenti**facoltative, in particolare:**–* *un rimando a documenti supplementari che contengono informazioni,**–* *informazioni sull’imposizione del prodotto,**–* *se del caso, precisazione secondo cui l’impresa di revisione dell’emittente non è sottoposta alla**sorveglianza di un’autorità estera di sorveglianza dei revisori riconosciuta dal Consiglio federale.]* |
 
 ## 3 Indicazioni sul genere di prodotto
 
@@ -2987,7 +2989,7 @@ Allegato 9
 
 - Le indicazioni di cui al numero 3 possono essere presentate, come nell’esempio seguente, sotto forma di tabella.
 
-| Sottostante<br>(ISIN) | Azione della Z-SA<br>(CH0001234565) | Prezzo di riferimento | Corso di chiusura dell’azione nella borsa rilevante nel giorno di valutazione |
+| Sottostante<br>(ISIN) | Azione della Z-SA<br>(CH0001234565) | Prezzo di riferimento | Corso di chiusura dell’azione nella borsa rilevante nel giorno di <br>valutazione |
 |---|---|---|---|
 | Valuta del prodotto | CHF | Borsa rilevante | SIX Swiss Exchange |
 | Valuta del sottostante | CHF | Giorno di valutazione | 1° aprile 2019 |
@@ -3128,7 +3130,7 @@ Allegato 10
 
 # Documenti secondo il diritto estero, riconosciuti come equivalenti al foglio informativo di base
 
-- 1. Fogli informativi di base secondo il regolamento (UE) n. 1286/2014[^63] e il regolamento delegato (UE) 2017/653[^64]
+- 1. Fogli informativi di base secondo il regolamento (UE) n. 1286/2014[^65] e il regolamento delegato (UE) 2017/653[^66]
 - 2. …
 - 3. …
 - 4. …
@@ -3139,7 +3141,7 @@ Allegato 11
 
 # Modifica di altri atti normativi
 
-...[^65]
+...[^67]
 
 [^1]: RS 950.1
 [^2]: RS 952.0
@@ -3173,36 +3175,38 @@ Allegato 11
 [^30]: RS 220
 [^31]: RU 2007 4791
 [^32]: RU 27 377
-[^33]: RS 951.311
-[^34]: RU 2013 607
-[^35]: RU 2011 3177
-[^36]: RS 951.31
-[^37]: RU 2013 585
-[^38]: RS 220
-[^39]: RS 221.302
-[^40]: RS 221.302.3
-[^41]: RS 958.1
-[^42]: RS 958.111
-[^43]: RS 221.302
-[^44]: RS 221.302.34
-[^45]: RS 220
-[^46]: RS 221.302.3
-[^47]: RS 221.302
+[^33]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^34]: RS 951.311
+[^35]: RU 2013 607
+[^36]: RU 2011 3177
+[^37]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^38]: RS 951.31
+[^39]: RU 2013 585
+[^40]: RS 220
+[^41]: RS 221.302
+[^42]: RS 221.302.3
+[^43]: RS 958.1
+[^44]: RS 958.111
+[^45]: RS 221.302
+[^46]: RS 221.302.34
+[^47]: RS 220
 [^48]: RS 221.302.3
-[^49]: RS 220
-[^50]: RS 220
-[^51]: RS 221.302
-[^52]: RS 221.302.3
-[^53]: RS 958.1
-[^54]: RS 958.111
-[^55]: RS 220
-[^56]: RS 221.302
-[^57]: RS 221.302.3
-[^58]: RS 958.1
-[^59]: RS 958.111
-[^60]: RS 951.31
-[^61]: RS 951.311
-[^62]: In alternativa è possibile utilizzare in tutte le parti del foglio informativo di base il termine «investitore» o «cliente privato».
-[^63]: Regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio, del 26 novembre 2014, relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati, GU L 352/1 del 9.12.2014.
-[^64]: Regolamento delegato (UE) 2017/653 della Commissione, dell’8 marzo 2017, che integra il regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati stabilendo norme tecniche di regolamentazione per quanto riguarda la presentazione, il contenuto, il riesame e la revisione dei documenti contenenti le informazioni chiave e le condizioni per adempiere l’obbligo di fornire tali documenti, GU L 100/1 del 12.4.2017.
-[^65]: Le mod. possono essere consultate alla RU 2019 4459.
+[^49]: RS 221.302
+[^50]: RS 221.302.3
+[^51]: RS 220
+[^52]: RS 220
+[^53]: RS 221.302
+[^54]: RS 221.302.3
+[^55]: RS 958.1
+[^56]: RS 958.111
+[^57]: RS 220
+[^58]: RS 221.302
+[^59]: RS 221.302.3
+[^60]: RS 958.1
+[^61]: RS 958.111
+[^62]: RS 951.31
+[^63]: RS 951.311
+[^64]: In alternativa è possibile utilizzare in tutte le parti del foglio informativo di base il termine «investitore» o «cliente privato».
+[^65]: Regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio, del 26 novembre 2014, relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati, GU L 352/1 del 9.12.2014.
+[^66]: Regolamento delegato (UE) 2017/653 della Commissione, dell’8 marzo 2017, che integra il regolamento (UE) n. 1286/2014 del Parlamento europeo e del Consiglio relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento al dettaglio e assicurativi preassemblati stabilendo norme tecniche di regolamentazione per quanto riguarda la presentazione, il contenuto, il riesame e la revisione dei documenti contenenti le informazioni chiave e le condizioni per adempiere l’obbligo di fornire tali documenti, GU L 100/1 del 12.4.2017.
+[^67]: Le mod. possono essere consultate alla RU 2019 4459.

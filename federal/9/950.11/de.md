@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Verordnung vom 6. November 2019 über die Finanzdienstleistungen (Finanzdienstleistungsverordnung, FIDLEV)"
 short: "FIDLEV"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-759-20220101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Finanzdienstleistungen
 
 (Finanzdienstleistungsverordnung, FIDLEV)
 
-vom 6. November 2019 (Stand am 1. August 2021)
+vom 6. November 2019 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1269,16 +1269,16 @@ Bis zu diesem Zeitpunkt gelten, soweit kein Prospekt nach FIDLEG erstellt wird:
 
 ###### Art. 110 Basisinformationsblatt für Immobilienfonds, Effektenfonds und übrige Fonds für traditionelle Anlagen (Art. 95 FIDLEG)
 
-Während zwei Jahren nach Inkrafttreten des FIDLEG kann:
+Bis zum 31. Dezember 2022 kann:[^33]
 
-- a. für Immobilienfonds, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Anhang 2 der Kollektivanlagenverordnung vom 22. November 2006[^33] (KKV) in der Fassung vom 1. März 2013[^34] erstellt und veröffentlicht werden;
-- b. für Effektenfonds und für übrige Fonds für traditionelle Anlagen, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 der vereinfachte Prospekt (wesentlichen Informationen für die Anlegerinnen und Anleger) nach Anhang 3 der KKV in der Fassung vom 15. Juli 2011[^35] erstellt und veröffentlicht werden.
+- a. für Immobilienfonds, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Anhang 2 der Kollektivanlagenverordnung vom 22. November 2006[^34] (KKV) in der Fassung vom 1. März 2013[^35] erstellt und veröffentlicht werden;
+- b. für Effektenfonds und für übrige Fonds für traditionelle Anlagen, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, anstelle eines Basisinformationsblatts nach Anhang 9 der vereinfachte Prospekt (wesentlichen Informationen für die Anlegerinnen und Anleger) nach Anhang 3 der KKV in der Fassung vom 15. Juli 2011[^36] erstellt und veröffentlicht werden.
 
-###### Art. 111 Basisinformationsblatt für strukturierte Produkte und übrige Finanzinstrumente (Art. 95 FIDLEG)
+###### Art. 111[^37] Basisinformationsblatt für strukturierte Produkte und übrige Finanzinstrumente (Art. 95 FIDLEG)
 
-<sup>1</sup> Für strukturierte Produkte, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, kann während zwei Jahren nach Inkrafttreten des FIDLEG anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Artikel 5 Absatz 2 KAG[^36] in der Fassung vom 1. März 2013[^37] erstellt und veröffentlicht werden.
+<sup>1</sup> Für strukturierte Produkte, die nach Inkrafttreten des FIDLEG an Privatkundinnen und -kunden angeboten werden, kann bis zum 31. Dezember 2022 anstelle eines Basisinformationsblatts nach Anhang 9 ein vereinfachter Prospekt nach Artikel 5 Absatz 2 KAG[^38] in der Fassung vom 1. März 2013[^39] erstellt und veröffentlicht werden.
 
-<sup>2</sup> Für die übrigen Finanzinstrumente, die nach Inkrafttreten des FIDLEG angeboten werden, gilt die Pflicht zur Erstellung eines Basisinformationsblatts nach Ablauf von zwei Jahren seit dem Inkrafttreten dieser Verordnung.
+<sup>2</sup> Für die übrigen Finanzinstrumente, die nach Inkrafttreten des FIDLEG angeboten werden, gilt die Pflicht zur Erstellung eines Basisinformationsblatts ab dem 1. Januar 2023.
 
 ## 3. Kapitel: Inkrafttreten
 
@@ -1369,10 +1369,10 @@ Anhang 1
   - b. Angaben über Veräusserungsbeschränkungen für Personen nach Ziffer 2.3.1;
   - c. gegebenenfalls Hinweis, dass der Stichtag für diese Angaben nicht das Datum des Prospektes ist;
   - d. allfällige wesentliche Änderungen dieser Angaben seit dem Stichtag.
-- 2.3.5 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^38]
+- 2.3.5 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^40]
   - a. Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^39] (RAG) und Anhang 2 der Revisionsaufsichtsverordnung vom 22. August 2007[^40] (RAV) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
+  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^41] (RAG) und Anhang 2 der Revisionsaufsichtsverordnung vom 22. August 2007[^42] (RAV) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
   - d. wurde während des laufenden Geschäftsjahrs ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüsse abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: die Gründe für diesen Wechsel.
 
@@ -1439,7 +1439,7 @@ Anhang 1
 - 2.6.9 Eigene Beteiligungspapiere [◊][#]
 - Anzahl der vom Emittenten selber oder in seinem Auftrag gehaltenen eigenen Beteiligungspapiere, einschliesslich der eigenen Beteiligungspapiere, die eine andere Gesellschaft hält, an der er mehrheitlich beteiligt ist.
 - 2.6.10 Bedeutende Aktionärinnen und Aktionäre
-- Angaben nach den Artikeln 120 und 121 FinfraG[^41] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^42], sofern sie dem Emittenten bekannt sind.
+- Angaben nach den Artikeln 120 und 121 FinfraG[^43] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^44], sofern sie dem Emittenten bekannt sind.
 - 2.6.11 Kreuzbeteiligungen
 - Kreuzbeteiligungen, soweit die kapital- oder stimmenmässigen Beteiligungen auf beiden Seiten einen Grenzwert von 5 Prozent überschreiten.
 - 2.6.12 Öffentliche Kaufangebote
@@ -1586,7 +1586,7 @@ Anhang 2
 - 1.1.4 Firma des Emittenten und allfälliger Garantie- oder Sicherheitengeber;
 - 1.1.5 Sitz des Emittenten und allfälliger Garantie- oder Sicherheitengeber;
 - 1.1.6 Rechtsform des Emittenten und allfälliger Garantie- oder Sicherheitengeber;
-- 1.1.7 hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^43] und Artikel 2 der Bekanntmachungsverordnung RAB vom 23. August 2017[^44] (BekV-RAB) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
+- 1.1.7 hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^45] und Artikel 2 der Bekanntmachungsverordnung RAB vom 23. August 2017[^46] (BekV-RAB) anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
 - 1.1.8 Art der Forderungspapiere;
 - 1.1.9 sofern vorhanden Wertpapierkennnummern wie Valorennummer oder ISIN;
 - 1.1.10 bei einem öffentlichen Angebot: die wichtigsten Angaben zum Angebot;
@@ -1633,10 +1633,10 @@ Anhang 2
   - c. allfällige weitere Organe einschliesslich deren personelle Zusammensetzung;
   - d. allfällige persönlich haftende Gesellschafterinnen oder Gesellschafter namentlich bei Kommanditaktiengesellschaften;
   - e. der Gründerinnen oder der Gründer bei Gesellschaften, welche seit weniger als fünf Jahren bestehen.
-- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^45]
+- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^47]
   - a. Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG und Anhang 2 RAV[^46] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird;
+  - c. Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG und Anhang 2 RAV[^48] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird;
   - d. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüssen abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
 - 2.3.3 Ist der Emittent oder ein allfälliger Garantie- oder Sicherheitengeber ein Staat, eine Gemeinde oder eine andere öffentlich-rechtliche Körperschaft, so sind die Angaben sinngemäss aufzuführen.
@@ -1886,7 +1886,7 @@ Anhang 3
 - 1.1.4 Firma des Emittenten und allfälliger Garantie- oder Sicherheitengeber.
 - 1.1.5 Sitz des Emittenten und allfälliger Garantie- oder Sicherheitengeber.
 - 1.1.6 Rechtsform des Emittenten und allfälliger Garantie- oder Sicherheitengeber.
-- 1.1.7 Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^47] und Anhang 2 RAV[^48] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
+- 1.1.7 Hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^49] und Anhang 2 RAV[^50] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×].
 - 1.1.8 Art der Effekten.
 - 1.1.9 Sofern vorhanden Wertpapierkennnummern wie Valorennummer oder ISIN.
 - 1.1.10 Bei einem öffentlichen Angebot: die wichtigsten Angaben zum Angebot.
@@ -1933,7 +1933,7 @@ Anhang 3
   - c. allfällige weitere Organe einschliesslich deren personelle Zusammensetzung;
   - d. allfällige persönlich haftende Gesellschafterinnen oder Gesellschafter namentlich bei Kommanditaktiengesellschaften;
   - e. der Gründerinnen oder der Gründer bei Gesellschaften, welche seit weniger als fünf Jahren bestehen.
-- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^49]
+- 2.3.2 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^51]
   - a. Name oder Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - c. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüssen abgewählt bzw. entlassen, nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
@@ -2056,7 +2056,7 @@ Anhang 3
 - 3.3.4 Zusätzliche Angaben bei Effekten auf Indizes
   - a. Namen der Stelle, welche den Index berechnet und publiziert (Indexsponsor), sofern diese Informationen nicht öffentlich zugänglich sind;
   - b. Angaben darüber, wo Informationen über das Titeluniversum und die Berechnungsweise des Index öffentlich zugänglich sind;
-  - c. Angabe, ob es sich um einen Preis (*Price*)- oder Performanceindex (*Total-Return-Index*) handelt.
+  - c. Angabe, ob es sich um einen Preis (*Price*)- oder Performanceindex (*Total**-Return-Index*) handelt.
 - 3.3.5 Zusätzliche Angaben bei Effekten auf standardisierte Optionen und Terminkontrakte
   - a. Kontraktmonate, einschliesslich der Laufzeit und dem Verfall oder Angaben zum Umschichtungsmechanismus;
   - b. Kontrakteinheit und Preisnotierung.
@@ -2231,10 +2231,10 @@ Anhang 4
   - b. Angaben über Veräusserungsbeschränkungen für Personen nach Ziffer 2.3.1;
   - c. gegebenenfalls Hinweis, dass der Stichtag für diese Angaben nicht das Datum des Prospektes ist;
   - d. allfällige wesentliche Änderungen dieser Angaben seit dem Stichtag.
-- 2.3.7 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^50]
+- 2.3.7 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^52]
   - a. Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^51] und Anhang 2 RAV[^52] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
+  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^53] und Anhang 2 RAV[^54] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
   - d. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüsse abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
 
@@ -2337,7 +2337,7 @@ Anhang 4
 - 2.6.9 Eigene Beteiligungsrechte [◊][#]
 - Anzahl der vom Emittenten selber oder in seinem Auftrag gehaltenen eigenen Beteiligungsrechte, einschliesslich seiner Beteiligungsrechte, die eine andere Gesellschaft hält, an der er mehrheitlich beteiligt ist.
 - 2.6.10 Bedeutende Aktionärinnen und Aktionäre
-- Angaben nach den Artikeln 120 und 121 FinfraG[^53] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^54], sofern sie dem Emittenten bekannt sind.
+- Angaben nach den Artikeln 120 und 121 FinfraG[^55] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^56], sofern sie dem Emittenten bekannt sind.
 - 2.6.11 Kreuzbeteiligungen
 - Kreuzbeteiligungen, soweit die kapital- oder stimmenmässigen Beteiligungen auf beiden Seiten 5 Prozent überschreiten.
 - 2.6.12 Öffentliche Kaufangebote [×]
@@ -2375,7 +2375,7 @@ Anhang 4
 - 2.8.7 Anhang
 -
   Zusätzliche Angaben im Anhang des Abschlusses:
-  - a. Inventar des Gesellschaftsvermögens zum inneren Wert (*Net Asset Value*) und den daraus errechneten Wert der Effekten auf den letzten Tag des Berichtszeitraums;
+  - a. Inventar des Gesellschaftsvermögens zum inneren Wert (*Net Asset**Value*) und den daraus errechneten Wert der Effekten auf den letzten Tag des Berichtszeitraums;
   - b. von externen Schätzungsexperten ermittelter aktueller Wert (*Fair Value*) des Immobilienportefeuilles aufgeteilt nach für den betreffenden Emittenten geeigneten Anlagekategorien, wie Wohn-, Büro-, Gewerbeimmobilien oder Entwicklungsliegenschaften;
   - c. Angabe der Anfangs- und Endbestände sowie der Veränderungen der Art der Anlagen während des Berichtszeitraums auf Basis der aktuellen Werte mit separater Darstellung der Zu- und Abgänge sowie der realisierten und unrealisierten Gewinne und Verluste gesamthaft je Anlagekategorie;
   - d. Angaben zu denjenigen einzelnen Zu- und Abgängen welche mehr als 5 Prozent zum Wert des Gesamtportefeuilles beitragen;
@@ -2552,10 +2552,10 @@ Anhang 5
   - b. Angaben über Veräusserungsbeschränkungen für Personen nach Ziffer 2.3.1;
   - c. gegebenenfalls Hinweis, dass der Stichtag für diese Angaben nicht das Datum des Prospektes ist;
   - d. allfällige wesentliche Änderungen dieser Angaben seit dem Stichtag.
-- 2.3.6 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^55]
+- 2.3.6 Revisionsorgan oder Hinweis auf einen Verzicht auf die eingeschränkte Revision nach Artikel 727*a* Absatz 2 OR[^57]
   - a. Name oder Firma und Adresse des gesetzlich zugelassenen Revisionsorgans;
   - b. Name der für das Revisionsorgan zuständigen Revisionsaufsichtsbehörde;
-  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^56] und Anhang 2 RAV[^57] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
+  - c. hervorgehobener Hinweis, sofern das Revisionsunternehmen des Emittenten oder allfälliger Garantie- oder Sicherheitengeber nicht von einer vom Bundesrat nach Artikel 8 RAG[^58] und Anhang 2 RAV[^59] anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird [×];
   - d. wurde für das laufende Geschäftsjahr ein anderes Revisionsorgan gewählt, so ist dies anzugeben;
   - e. falls das Revisionsorgan während des Zeitraums der von im Prospekt veröffentlichten Jahresabschlüsse abgewählt, entlassen oder nicht wiedergewählt wurde oder es sich von selbst zurückgezogen hat: Offenlegung der entsprechenden Gründe.
 - 2.3.7 Verwalter des Emittenten
@@ -2644,7 +2644,7 @@ Anhang 5
 - 2.7.9 Eigene Beteiligungsrechte [◊][#]
 - Anzahl der vom Emittenten selber oder in seinem Auftrag gehaltenen eigenen Beteiligungsrechte, einschliesslich seiner Beteiligungsrechte, die eine andere Gesellschaft hält, an der er mehrheitlich beteiligt ist.
 - 2.7.10 Bedeutende Aktionärinnen und Aktionäre
-- Angaben nach den Artikeln 120 und 121 FinfraG[^58] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^59], sofern sie dem Emittenten bekannt sind.
+- Angaben nach den Artikeln 120 und 121 FinfraG[^60] und den entsprechenden Ausführungsbestimmungen der Finanzmarktinfrastrukturverordnung-FINMA vom 3. Dezember 2015[^61], sofern sie dem Emittenten bekannt sind.
 - 2.7.11 Kreuzbeteiligungen
 - Kreuzbeteiligungen, soweit die kapital- oder stimmenmässigen Beteiligungen auf beiden Seiten einen Grenzwert von 5 Prozent überschreiten.
 - 2.7.12 Öffentliche Kaufangebote [×]
@@ -2701,7 +2701,7 @@ Anhang 5
   - c. Die Offenlegung richtet sich nach der von der zuständigen Prüfstelle zu erlassenden Richtlinie zu Pro forma-Finanzinformationen.
   - d. Entsprechende Negativerklärung, falls beim Emittenten keine wesentlichen Änderungen eingetreten sind.
 - 2.10.7 Anhang
-  - a. Inventar des Gesellschaftsvermögens zum inneren Wert (*Net Asset Value*) und den daraus errechneten Wert der Effekten auf den letzten Tag des Berichtszeitraums;
+  - a. Inventar des Gesellschaftsvermögens zum inneren Wert (*Net Asset**Value*) und den daraus errechneten Wert der Effekten auf den letzten Tag des Berichtszeitraums;
   - b. Angabe der Anfangs- und Endbestände sowie der Veränderungen der Art der Anlagen während des Berichtszeitraums auf Basis der aktuellen Werte; separate Darstellung der Zu- und Abgänge sowie der realisierten und nicht realisierten Gewinne und Verluste je Anlagekategorie;
   - c. Angabe der einzelnen Zu- und Abgänge die mehr als 5 Prozent zum Wert des Gesamtportefeuilles beitragen;
   - d. Offenlegung und Begründung einer allfälligen Abweichung von der Anlagepolitik während des Berichtszeitraums;
@@ -2792,7 +2792,7 @@ Anhang 6
 ## 1 Informationen über die kollektive Kapitalanlage
 
 - 1.1 Gründungsdatum und Staat, in dem die kollektive Kapitalanlage gegründet wurde.
-- 1.2 Bei kollektiven Kapitalanlagen mit bestimmter Laufzeit: deren Dauer (Art. 43 KAG[^60]).
+- 1.2 Bei kollektiven Kapitalanlagen mit bestimmter Laufzeit: deren Dauer (Art. 43 KAG[^62]).
 - 1.3 Hinweis auf die für die kollektive Kapitalanlage relevanten Steuervorschriften einschliesslich der Verrechnungssteuerabzüge.
 - 1.4 Rechnungsjahr.
 - 1.5 Name der Prüfgesellschaft.
@@ -2803,7 +2803,7 @@ Anhang 6
 - 1.10 Umschreibung der Anlageziele, der Anlagepolitik, der zulässigen Anlagen, der angewandten Anlagetechniken, der Anlagebeschränkungen und anderer anwendbarer Regeln im Bereich des Risikomanagements.
 - 1.11 Angaben über die anwendbaren Regeln zur Berechnung des Nettoinventarwertes.
 - 1.12 Angaben über Vergütungen, Kosten und Gebühren
-  - a. Angaben über die Berechnung und die Höhe der zulasten der kollektiven Kapitalanlage gehenden Vergütungen an die Fondsleitung, die Depotbank, den Vermögensverwalter kollektiver Kapitalanlagen, die mit dem Anbieten beauftragten Finanzdienstleister nach Artikel 37 KKV [^61];
+  - a. Angaben über die Berechnung und die Höhe der zulasten der kollektiven Kapitalanlage gehenden Vergütungen an die Fondsleitung, die Depotbank, den Vermögensverwalter kollektiver Kapitalanlagen, die mit dem Anbieten beauftragten Finanzdienstleister nach Artikel 37 KKV [^63];
   - b. Angaben über die Nebenkosten, über den Koeffizienten der gesamten, laufend dem Fondsvermögen belasteten Kosten (*Total Expense Ratio*, TER);
   - c. gegebenenfalls Angaben über Retrozessionen und andere Vermögensvorteile;
   - d. Angaben über die Berechnung und die Höhe der Vergütungen zulasten der Anlegerinnen und Anleger nach Artikel 38 KKV;
@@ -2910,18 +2910,18 @@ Anhang 9
 
 ## 2 Mustervorlage
 
-| **Basisinformationsblatt** |
+| Basisinformationsblatt |
 |---|
-| **Zweck** «Dieses Basisinformationsblatt stellt Ihnen[^62] wesentliche Informationen über dieses Finanzinstrument (das «Produkt») zur Verfügung. Es handelt sich nicht um Werbematerial. Diese Informationen sind gesetzlich vorgeschrieben, um Ihnen dabei zu helfen, die Art, das Risiko, die Kosten sowie die möglichen Gewinne und Verluste dieses Produkts zu verstehen und es mit anderen Produkten zu vergleichen.» |
-| **Produkt** **Name des Produkts**: *[**Name des Produkts, der vom Ersteller vergeben wurde, und gegebenenfalls die Internationale Wertpapierkennnummer oder die eindeutige Produktekennung für das Finanzinstrument.]* **Name des Erstellers**: *[**Firma und Sitz des Erstellers.]* **Name des Emittenten**: *[**Sofern der Emittent und der Ersteller nicht identisch sind: Firma und Sitz des Emittenten.]* **Name des Garanten**: *[**Sofern der Garant und der Ersteller nicht identisch sind: Firma und Sitz des Garanten.]* **Aufsichtsbehörde:***[Hinweis darauf, ob**der Ersteller, der Emittent und der Garant einer prudenziellen Aufsicht untersteht oder nicht und ggf. Angabe der Aufsichtsbehörde.]* **Produktegenehmigung / -bewilligung:** *[**Hinweis auf eine allfällige gesetzlichen Genehmigungs- oder Bewilligungspflicht für das Produkt.]* **Website und Telefonnummer des Erstellers.** **Erstellungsdatum des Basisinformationsblatts**: *[**Datum der Erstellung oder, sofern das Basisinformationsblatt anschliessend überarbeitet wurde, Datum der letzten Überarbeitung des Basisinformationsblatts.]* |
+| Zweck «Dieses Basisinformationsblatt stellt Ihnen[^64] wesentliche Informationen über dieses Finanzinstrument (das «Produkt») zur Verfügung. Es handelt sich nicht um Werbematerial. Diese Informationen sind gesetzlich vorgeschrieben, um Ihnen dabei zu helfen, die Art, das Risiko, die Kosten sowie die möglichen Gewinne und Verluste dieses Produkts zu verstehen und es mit anderen Produkten zu vergleichen.» |
+| Produkt **Name des Produkts**: *[**Name des Produkts, der vom Ersteller vergeben wurde, und gegebenenfalls die Internationale Wertpapierkennnummer oder die eindeutige Produktekennung für das Finanzinstrument.]* **Name des Erstellers**: *[**Firma und Sitz des Erstellers.]* **Name des Emittenten**: *[**Sofern der Emittent und der Ersteller nicht identisch sind: Firma und Sitz des Emittenten.]* **Name des Garanten**: *[**Sofern der Garant und der Ersteller nicht identisch sind: Firma und Sitz des Garanten.]* **Aufsichtsbehörde:***[Hinweis darauf, ob**der Ersteller, der Emittent und der Garant**einer**prudenziellen Aufsicht untersteht oder nicht und ggf. Angabe der Aufsichtsbehörde.]* **Produktegenehmigung / -bewilligung:** *[**Hinweis auf eine allfällige gesetzlichen Genehmigungs- oder Bewilligungspflicht für das Produkt.]* **Website und Telefonnummer des Erstellers.** **Erstellungsdatum des Basisinformationsblatts**: *[**Datum der Erstellung oder,**sofern**das Basisinformationsblatt anschliessend überarbeitet wurde, Datum der letzten Überarbeitung des Basisinformationsblatts.]* |
 | ***Warnhinweis****: «Sie sind im Begriff, ein Produkt zu erwerben, das nicht einfach ist und schwer zu verstehen sein kann.»* |
-| **Um welche Art von Produkt handelt es sich?** *[Angaben gemäss Ziffer 3]* |
-| **Welche Risiken bestehen und was könnte ich im Gegenzug dafür bekommen?** *[Angaben gemäss Ziffer 4]* |
-| **Was geschieht, wenn*****[Name des Emittenten*****] nicht in der Lage ist, die Auszahlung vorzunehmen?** *[Angabe, ob die Privatkundin oder der Privatkunde aufgrund des Ausfalls des Emittenten oder des Garanten einen finanziellen Verlust erleiden kann, und falls ja, ob ein Einlageschutz oder eine Sicherheit vorhanden ist, sowie die Bedingungen und Einschränkungen des Einlageschutzes oder der Sicherheit.]* |
-| **Welche Kosten entstehen?** *[Angaben gemäss Ziffer 5]* |
-| **Wie lange muss ich die Anlage halten und kann ich vorzeitig Geld entnehmen?** *[Angaben gemäss Ziffer 6]* |
-| **Wie kann ich mich beschweren?** *[Hinweis darauf, wie und wo die Privatkundin oder der Privatkunde sich über das Produkt oder über das Verhalten des Erstellers oder der Person, die zu dem Produkt berät oder es verkauft, beschweren kann, unter Aufnahme (i) eines Links zur entsprechenden Website für solche Beschwerden und (ii) einer aktuellen Anschrift und einer E-Mail-Adresse, unter der solche Beschwerden eingereicht werden können.]* |
-| **Sonstige zweckdienliche Angaben** *[Optional sonstige zweckdienliche Angaben. Insbesondere:**–**ein Verweis auf zusätzliche Unterlagen, welche Informationen beinhalten;**–**Informationen zur Besteuerung des Produkts;**–**gut sichtbarer Hinweis, sofern das Revisionsunternehmen des Emittenten nicht von einer durch den Bundesrat anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird.]* |
+| Um welche Art von Produkt handelt es sich? *[Angaben gemäss Ziffer 3]* |
+| Welche Risiken bestehen und was könnte ich im Gegenzug dafür bekommen? *[Angaben gemäss Ziffer 4]* |
+| Was geschieht, wenn *[Name des Emittenten*] nicht in der Lage ist, die Auszahlung vorzunehmen? *[Angabe, ob die Privatkundin oder der Privatkunde aufgrund des Ausfalls des Emittenten oder des Garanten einen finanziellen Verlust erleiden kann, und falls ja, ob ein Einlageschutz oder eine Sicherheit vorhanden ist, sowie die Bedingungen und Einschränkungen des Einlageschutzes oder der Sicherheit.]* |
+| Welche Kosten entstehen? *[Angaben gemäss Ziffer 5]* |
+| Wie lange muss ich die Anlage halten und kann ich vorzeitig Geld entnehmen? *[Angaben gemäss Ziffer 6]* |
+| Wie kann ich mich beschweren? *[Hinweis darauf, wie und wo die Privatkundin oder der Privatkunde sich über das Produkt oder über das Verhalten des Erstellers oder der Person, die zu dem Produkt berät oder es verkauft, beschweren kann, unter Aufnahme (i) eines Links zur entsprechenden Website für solche Beschwerden und (ii) einer aktuellen Anschrift und einer E-Mail-Adresse, unter der solche Beschwerden eingereicht werden können.]* |
+| Sonstige zweckdienliche Angaben *[Optional sonstige zweckdienliche Angaben. Insbesondere:**–* *ein Verweis auf zusätzliche Unterlagen, welche Informationen beinhalten;**–* *Informationen zur Besteuerung des Produkts;**–* *gut sichtbarer Hinweis, sofern das Revisionsunternehmen des Emittenten nicht von einer durch den Bundesrat anerkannten ausländischen Revisionsaufsichtsbehörde beaufsichtigt wird.]* |
 
 ## 3 Angaben zur Art des Produkts
 
@@ -3100,7 +3100,7 @@ Anhang 9
   Als empfohlene Haltedauer ist anzugeben:
   - a. bei Anlageprodukten mit fester Laufzeit: «bis zur Fälligkeit»;
   - b. bei Anlageprodukten ohne feste Laufzeit: «für 5 Jahre»;
-  - c. bei Hebelprodukten: «bis [...]».
+  - c. bei Hebelprodukten: «bis […]».
 - 6.1.3 Die bei Hebelprodukten anzugebende empfohlene Haltedauer kann von einem Kalendertag bis hin zu wenigen Kalenderwochen, bei Hebelprodukten mit fester Laufzeit auch bis zur Fälligkeit reichen.
 
 ### 6.2 Desinvestitionsverfahren
@@ -3122,10 +3122,10 @@ Anhang 10
 
 # Dokumente nach ausländischem Recht, die als dem Basisinformationsblatt gleichwertig anerkannt werden
 
-- 1. Basisinformationsblätter nach der Verordnung (EU) Nr. 1286/2014[^63] und der Delegierten Verordnung (EU) 2017/653[^64]
-- 2. ...
-- 3. ...
-- 4. ...
+- 1. Basisinformationsblätter nach der Verordnung (EU) Nr. 1286/2014[^65] und der Delegierten Verordnung (EU) 2017/653[^66]
+- 2. …
+- 3. …
+- 4. …
 
 Anhang 11
 
@@ -3133,7 +3133,7 @@ Anhang 11
 
 # Änderung anderer Erlasse
 
-...[^65]
+…[^67]
 
 [^1]: SR 950.1
 [^2]: SR 952.0
@@ -3167,36 +3167,38 @@ Anhang 11
 [^30]: SR 220
 [^31]: AS 2007 4791
 [^32]: AS 27 317
-[^33]: SR 951.311
-[^34]: AS 2013 607
-[^35]: AS 2011 3177
-[^36]: SR 951.31
-[^37]: AS 2013 585
-[^38]: SR 220
-[^39]: SR 221.302
-[^40]: SR 221.302.3
-[^41]: SR 958.1
-[^42]: SR 958.111
-[^43]: SR 221.302
-[^44]: SR 221.302.34
-[^45]: SR 220
-[^46]: SR 221.302.3
-[^47]: SR 221.302
+[^33]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^34]: SR 951.311
+[^35]: AS 2013 607
+[^36]: AS 2011 3177
+[^37]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^38]: SR 951.31
+[^39]: AS 2013 585
+[^40]: SR 220
+[^41]: SR 221.302
+[^42]: SR 221.302.3
+[^43]: SR 958.1
+[^44]: SR 958.111
+[^45]: SR 221.302
+[^46]: SR 221.302.34
+[^47]: SR 220
 [^48]: SR 221.302.3
-[^49]: SR 220
-[^50]: SR 220
-[^51]: SR 221.302
-[^52]: SR 221.302.3
-[^53]: SR 958.1
-[^54]: SR 958.111
-[^55]: SR 220
-[^56]: SR 221.302
-[^57]: SR 221.302.3
-[^58]: SR 958.1
-[^59]: SR 958.111
-[^60]: SR 951.31
-[^61]: SR 951.311
-[^62]: Alternativ können im gesamten Basisinformationsblatt auch die Bezeichnungen «Anleger», «Investor» oder «Privatkunde» verwendet werden.
-[^63]: Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), Abl. L 352/1 vom 9.12.2014.
-[^64]: Delegierte Verordnung (EU) 2017/653 der Kommission zur Ergänzung der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) durch technische Regulierungsstandards in Bezug auf die Darstellung, den Inhalt, die Überprüfung und die Überarbeitung dieser Basisinformationsblätter sowie die Bedingungen für die Erfüllung der Verpflichtung zu ihrer Bereitstellung, Abl. L 100/1 vom 12.4.2017.
-[^65]: Die Änderungen können unter AS 2019 4459 konsultiert werden.
+[^49]: SR 221.302
+[^50]: SR 221.302.3
+[^51]: SR 220
+[^52]: SR 220
+[^53]: SR 221.302
+[^54]: SR 221.302.3
+[^55]: SR 958.1
+[^56]: SR 958.111
+[^57]: SR 220
+[^58]: SR 221.302
+[^59]: SR 221.302.3
+[^60]: SR 958.1
+[^61]: SR 958.111
+[^62]: SR 951.31
+[^63]: SR 951.311
+[^64]: Alternativ können im gesamten Basisinformationsblatt auch die Bezeichnungen «Anleger», «Investor» oder «Privatkunde» verwendet werden.
+[^65]: Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), Abl. L 352/1 vom 9.12.2014.
+[^66]: Delegierte Verordnung (EU) 2017/653 der Kommission zur Ergänzung der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) durch technische Regulierungsstandards in Bezug auf die Darstellung, den Inhalt, die Überprüfung und die Überarbeitung dieser Basisinformationsblätter sowie die Bedingungen für die Erfüllung der Verpflichtung zu ihrer Bereitstellung, Abl. L 100/1 vom 12.4.2017.
+[^67]: Die Änderungen können unter AS 2019 4459 konsultiert werden.
