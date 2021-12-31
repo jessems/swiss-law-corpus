@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.1"
 title: "Règlement d’études et d’examens des Bachelors of Science de la Faculté des sciences économiques"
 lang: "fr"
-version: "2020-09-14"
-source: "https://www.lexfind.ch/tolv/206463/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12038"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’études et d’examens des Bachelors of Science de la Faculté des
 sciences économiques
 
 État au
-14 septembre 2020
+1er janvier 2022
 
 Le Conseil de faculté de la Faculté des sciences économiques,
 vu les articles 32, alinéa 2, et 71, alinéa 2, de la loi sur l’Université (LUNE), du 2
@@ -223,7 +223,7 @@ Inscription aux
 sessions
 d'examens
 
-Art. 12 1Conformément à l’article 11, alinéa 3, la première inscription aux
+Art. 123) 1Conformément à l’article 11, alinéa 3, la première inscription aux
 évaluations est automatique.
 2L’inscription aux évaluations pour les enseignements suivis dans une autre
 
@@ -248,6 +248,12 @@ précisées dans les descriptifs de cours. Le décanat peut organiser des sessio
 extraordinaires.
 6
 
+Lorsque l’évaluation n’est plus possible avec l’enseignant-e dont l’étudiant-e a
+suivi le cours, l’intéressé-e peut suivre le cours du nouveau ou de la nouvelle
+enseignant-e et s’inscrire à l’examen concerné lors des évaluations ultérieures.
+Le nombre maximal de tentatives reste de trois.
+7
+
 Retrait de la
 session
 d'examens
@@ -259,53 +265,62 @@ L’inscription est alors caduque pour tous les examens de la session.
 
 2
 
-Retrait avant le
-premier examen
+Absence pour
+Art. 144) 1Passé le délai fixé à l'article 13, la personne candidate ne peut se
+justes motifs avant retirer que pour un juste motif (par exemple maladie, accident, décès d'un
+le premier examen
 
-Art. 14 1Passé le délai fixé à l'article 13, la personne candidate ne peut se
-retirer que pour un juste motif (par exemple maladie, accident, décès d'un
 proche), moyennant une requête écrite. Celle-ci doit être adressée au doyen au
 plus tard dans les trois jours qui suivent l’apparition du cas de force majeure,
 accompagnée des justificatifs nécessaires.
 2
 
 La doyenne ou le doyen décide dans les trois jours, mais au plus tard la veille
-du premier examen de la personne concernée, si le retrait est admis ou non.
+du premier examen de la personne concernée, si l’absence pour justes motifs
+est admise ou non.
+Lorsque l’absence pour justes motifs est admise, l'inscription à tous les
+examens de la session est caduque.
 3
 
-Lorsque le retrait est admis, l'inscription à tous les examens de la session est
-caduque.
+Si, en revanche, l’absence pour justes motifs n'est pas admise, l'inscription est
+valable et la personne concernée doit se présenter aux examens. À défaut, elle
+est réputée avoir échoué.
 4
 
-Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la personne
-concernée doit se présenter aux examens. À défaut, elle est réputée avoir
-échoué.
-Retrait en cours de Art. 15
+Absence pour
+Art. 155) 1Lorsque la personne candidate se retire après avoir déjà passé un
+justes motifs après ou plusieurs examens, les notes obtenues pour chaque examen passé sont
+le début de la
+maintenues, que l’absence pour justes motifs soit admise ou non.
 session
 
-1
+3)
+4)
+5)
 
-Lorsque la personne candidate se retire après avoir déjà passé un ou
-plusieurs examens, les notes obtenues pour chaque examen passé sont
-maintenues, que le retrait soit admis ou non.
+4
+
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+
+416.331.1
+Lorsque l’absence pour justes motifs n'est pas admise ou que la personne
+concernée ne se présente pas, sans un juste motif, à un ou plusieurs examens,
+elle est réputée avoir échoué aux examens auxquels elle ne s'est pas présentée.
+Cela ne l'empêche pas de se présenter aux examens ultérieurs de la session.
 2
 
-Lorsque le retrait n'est pas admis ou que la personne concernée ne se présente
-pas, sans un juste motif, à un ou plusieurs examens, elle est réputée avoir
-échoué aux examens auxquels elle ne s'est pas présentée. Cela ne l'empêche
-pas de se présenter aux examens ultérieurs de la session.
 3
 
-Lorsque l'absence ou le retrait est admis, l'inscription est réputée caduque pour
-le ou les examens auxquels la personne concernée ne s'est pas présentée.
-Celle-ci peut toutefois se présenter aux examens ultérieurs de la session.
+Lorsque l'absence pour justes motifs est admise, l'inscription est réputée
+caduque pour le ou les examens auxquels la personne concernée ne s'est pas
+présentée. Celle-ci peut toutefois se présenter aux examens ultérieurs de la
+session.
 L’article 14, alinéa 1, deuxième phrase, s'applique au surplus.
 
 4
 
-4
-
-416.331.1
 Fraude
 
 Art. 16 1En cas de fraude à un examen, l’étudiante ou l’étudiant est réputé-e
@@ -368,6 +383,10 @@ année
 Art. 19 1L’étudiante ou l’étudiant doit avoir acquis tous les crédits ECTS des
 enseignements des 1er et 2e semestres, avant de pouvoir faire valider les crédits
 ECTS relatifs aux 3e semestre et aux suivants. Toutefois l’étudiante ou l’étudiant
+
+5
+
+416.331.1
 qui en fait la demande par écrit peut être autorisé-e par le décanat à poursuivre
 en deuxième année si elle ou il a acquis les crédits de trois modules et a obtenu
 au moins une note suffisante dans chacun des autres modules.
@@ -381,11 +400,8 @@ Tous les autres crédits doivent être acquis dans le délai prévu à l’artic
 alinéa 2.
 3
 
-5
-
-416.331.1
 Conditions de
-Art. 203) 1Toute évaluation dont la note est inférieure à 3 entraîne un échec et
+Art. 20 1Toute évaluation dont la note est inférieure à 3 entraîne un échec et
 réussite des
 doit être répétée, si l’enseignement est obligatoire.
 modules ordinaires
@@ -450,8 +466,12 @@ leur propre chef les notes décernées.
 Communication
 des résultats
 
+6
+
 Art. 23 1Les résultats des examens ne sont pas communiqués avant la fin de
 la session.
+
+416.331.1
 2
 
 Chaque étudiante ou étudiant reçoit la communication de ses résultats par voie
@@ -464,13 +484,6 @@ de l’étudiant, les autres résultats peuvent aussi être communiqués par cou
 postal accompagné du relevé de notes.
 Mention
 
-3)
-
-6
-
-Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
-
-416.331.1
 Art. 24 1Le titre de Bachelor délivré porte la mention « excellent (summa cum
 laude) » si la moyenne générale est d’au moins 5,75, la mention « très bien
 (magna cum laude) » si la moyenne générale est d’au moins 5,5, la mention
@@ -484,11 +497,13 @@ obtenu, sur l’ensemble de son cursus d’études, plus de deux notes insuffisa
 la note ait été repassée ou compensée.
 Échec simple
 
-Art. 25 Subit un échec à un examen d’une session la personne candidate :
-a) qui, inscrit, ne s'est pas présentée à l'examen et dont le retrait n'a pas été
+Art. 256) Subit un échec à un examen d’une session la personne candidate :
+a) qui, inscrite, ne s'est pas présentée à l'examen et dont le retrait n'a pas été
 admis par la doyenne ou le doyen ;
 b) qui a obtenu, à une évaluation, une note inférieure à 4, sous réserve de
-l’article 20, alinéa 2.
+l’article 20, alinéa 2 ;
+c) qui, inscrite, ne s'est pas présentée à l'examen et dont l’absence pour justes
+motifs n'a pas été admise par la doyenne ou le doyen.
 
 Échec définitif
 
@@ -523,6 +538,14 @@ de recours
 
 Art. 27 1La notification des résultats se fait par voie électronique à la fin de
 chaque session et vaut décision.
+
+6)
+
+Teneur selon A du 28 septembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022
+
+7
+
+416.331.1
 Les autres mesures prises en application du présent règlement font l’objet
 d’une décision du décanat, lesquelles et sont considérées comme des décisions
 de faculté au sens des articles 98 et 99 de la LUNE.
@@ -531,24 +554,17 @@ de faculté au sens des articles 98 et 99 de la LUNE.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19794).
+et la juridiction administratives (LPJA), du 27 juin 19797).
 Les décisions d’élimination de pilier ou de cursus sont communiquées par
 courrier postal recommandé, accompagné du relevé de notes.
 4
 
-4)
-
-RSN 152.130
-
-7
-
-416.331.1
 Entrée en vigueur
 
 Art. 28 1Le présent règlement entre en vigueur au début de l’année
 académique 2020-2021, soit le 14 septembre 2020.
 Il abroge et remplace le règlement d’études et d’examens du Bachelor en
-sciences économiques du 29 mai 20135).
+sciences économiques du 29 mai 20138).
 2
 
 3
@@ -571,8 +587,12 @@ du module à option.
 
 Approuvé par le rectorat le 6 juillet 2020
 
-5)
-
 8
+
+7)
+
+RSN 152.130
+
+8)
 
 FO 2013 N° 35
