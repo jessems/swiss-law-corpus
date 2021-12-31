@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209582/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Pflegefinanzierung
-vom 14. Dezember 2010 (Stand 1. Oktober 2021)
+vom 14. Dezember 2010 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -67,19 +67,6 @@ nGS 46–8
 331.21
 Pflegestufe
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
 Pflegebedarf in Franken je Tag Produkte auf
 Minuten
 der MiGeL7 in
@@ -122,6 +109,19 @@ bis 20
 288.–*
 …
 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+
 Gesamt Franken je Tag*
 …*
 …*
@@ -145,33 +145,14 @@ Art. 3
 b) Bedarfsermittlungssysteme
 
 Die zugelassenen Leistungserbringer wenden zur Erfassung des Pflegebedarfs die
-Bedarfsermittlungssysteme BESA oder RAI/RUG an.
+Bedarfsermittlungssysteme BESA LK 2020 oder RAI/RUG (CH-Index 2016 und
+Index 2016 LTCF) an.*
 1
 
-Art. 4
+Art. 4*
 
-c) Harmonisierungstabelle
+…
 
-Leistungserbringer und Krankenversicherer vereinbaren die für die Anwendung
-der Bedarfsermittlungssysteme zu verwendende Harmonisierungstabelle.
-1
-
-Die Regierung:
-a) genehmigt die vereinbarte Harmonisierungstabelle;
-b) legt die Harmonisierungstabelle fest, wenn keine Vereinbarung zustande
-kommt.
-2
-
-7
-8
-
-2
-
-Mittel- und Gegenstände-Liste des Bundesamtes für Gesundheit.
-Anhang zum Regierungsbeschluss über die Pflegeheimliste vom 20. Dezember 2011, sGS
-381.181.
-
-331.21
 Art. 4a*
 
 Durchführung
@@ -184,6 +165,20 @@ b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7 des
 Gesetzes über die Pflegefinanzierung vom 13. Februar 2011 10.
 1
 
+7
+8
+9
+10
+
+2
+
+Mittel- und Gegenstände-Liste des Bundesamtes für Gesundheit.
+Anhang zum Regierungsbeschluss über die Pflegeheimliste vom 20. Dezember 2011, sGS
+381.181.
+sGS 331.2.
+sGS 331.2.
+
+331.21
 Art. 5
 
 abis) Antrag der versicherten Person*
@@ -218,21 +213,6 @@ vom 13. Februar 201113 die bei Erstellung der Abrechnung als zuständig geltende
 politische Gemeinde mit.
 1
 
-9
-10
-11
-12
-13
-
-sGS 331.2.
-sGS 331.2.
-sGS 331.2.
-sGS 331.2.
-sGS 331.2.
-
-3
-
-331.21
 Art. 6
 
 b) Meldepflicht
@@ -254,6 +234,19 @@ Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom
 13. Februar 201114.
 1
 
+11
+12
+13
+14
+
+sGS 331.2.
+sGS 331.2.
+sGS 331.2.
+sGS 331.2.
+
+3
+
+331.21
 Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
 des Folgejahres die Jahresabrechnung über die an die Leistungserbringer erstatteten Pflegekostenbeiträge ein. Die Jahresabrechnung enthält wenigstens folgende
 Angaben über die erstatteten Pflegekostenbeiträge:*
@@ -285,13 +278,6 @@ b)* stellt den politischen Gemeinden ihren Kostenanteil am Verwaltungsaufwand
 in Rechnung.
 2
 
-14
-
-4
-
-sGS 331.2.
-
-331.21
 Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
 des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsaufwands
 ein.*
@@ -314,6 +300,9 @@ a) Gestaltung
 Die Leistungserbringer weisen die Pflegekosten jährlich aufgrund einer Kostenrechnung aus.
 1
 
+4
+
+331.21
 Sie wenden für die Führung und den Ausweis der Kostenrechnung die Richtlinien im Handbuch «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime» der Koordinationsgruppe Langzeitpflege Schweiz (KGL) an.
 2
 
@@ -428,11 +417,19 @@ Art. 15
 
 19
 
+Art. 15a*
+
+Übergangsbestimmung des VI. Nachtrags vom 28. September 2021
+
+(3.)
+
+Die Bedarfsermittlung in Pflegeheimen kann bis zum 31. Dezember 2023 nach
+bisherigem Recht durchgeführt werden.
+1
+
 Art. 16
 
 Aufhebung bisherigen Rechts
-
-(3.)
 
 Der Regierungsbeschluss über den Kantonsanteil für Leistungen der Akut- und
 Übergangspflege vom 30. März 201020 wird aufgehoben.
@@ -688,6 +685,8 @@ Art. 2, Abs. 1, Tabelle,
 "12" / "Gesamt Franken
 je Tag"
 Art. 2, Abs. 2
+Art. 3, Abs. 1
+Art. 4
 Art. 4a
 Art. 5
 Art. 5, Abs. 2
@@ -703,8 +702,6 @@ Art. 7, Abs. 3
 Art. 8
 Art. 8, Abs. 1bis
 Art. 8, Abs. 1bis
-Art. 8, Abs. 2
-Art. 8, Abs. 2, a)
 
 Änderungstyp
 geändert
@@ -797,6 +794,8 @@ geändert
 01.01.2019
 
 eingefügt
+geändert
+aufgehoben
 eingefügt
 Artikeltitel geändert
 eingefügt
@@ -812,18 +811,22 @@ geändert
 Artikeltitel geändert
 eingefügt
 geändert
-geändert
-eingefügt
 
 2018-041
+2021-078
+2021-078
 2014–029
 2014–029
 
 03.04.2018
+28.09.2021
+28.09.2021
 17.12.2013
 17.12.2013
 
 01.07.2018
+01.01.2022
+01.01.2022
 01.01.2014
 01.01.2014
 
@@ -865,23 +868,19 @@ eingefügt
 
 2014–029
 2021-010
-2014–029
-2014–029
 
 17.12.2013
 09.02.2021
-17.12.2013
-17.12.2013
 
 01.01.2014
 01.01.2021
-01.01.2014
-01.01.2014
 
 9
 
 331.21
 Bestimmung
+Art. 8, Abs. 2
+Art. 8, Abs. 2, a)
 Art. 8, Abs. 2, b)
 Art. 8, Abs. 3
 Art. 8a
@@ -893,13 +892,17 @@ Art. 10, Abs. 1, k)
 Art. 10, Abs. 1, l)
 Art. 10, Abs. 2
 Art. 10a
+Art. 15a
 
 Änderungstyp
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -911,6 +914,8 @@ nGS-Fundstelle
 2014–029
 2014–029
 2014–029
+2014–029
+2014–029
 2021-043
 2021-043
 2021-043
@@ -919,11 +924,14 @@ nGS-Fundstelle
 2021-043
 2021-043
 2021-043
+2021-078
 
 Erlassdatum
 17.12.2013
 17.12.2013
 17.12.2013
+17.12.2013
+17.12.2013
 25.05.2021
 25.05.2021
 25.05.2021
@@ -932,11 +940,14 @@ Erlassdatum
 25.05.2021
 25.05.2021
 25.05.2021
+28.09.2021
 
 Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
+01.01.2014
 01.07.2021
 01.07.2021
 01.07.2021
@@ -945,6 +956,7 @@ Vollzugsbeginn
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2022
 
 Änderungstyp
 Grunderlass
@@ -1038,10 +1050,6 @@ Art. 8
 
 01.01.2019
 
-03.04.2018
-
-01.01.2019
-
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
@@ -1056,10 +1064,6 @@ eingefügt
 Art. 2, Abs. 1, Tabelle,
 geändert
 "1" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-geändert
-"1" / "Gesamt Franken je
-Tag"
 
 10
 
@@ -1080,10 +1084,14 @@ Tag"
 2018-020
 2018-020
 2018-041
-2018-041
 
 331.21
 Erlassdatum Vollzugsbeginn Bestimmung
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"1" / "Gesamt Franken je
+Tag"
 03.04.2018
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
@@ -1169,11 +1177,6 @@ je Tag"
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
 "11" / "Franken je Tag"
-03.04.2018
-01.01.2019
-Art. 2, Abs. 1, Tabelle,
-"11" / "Gesamt Franken
-je Tag"
 
 Änderungstyp
 geändert
@@ -1264,6 +1267,11 @@ Erlassdatum Vollzugsbeginn Bestimmung
 03.04.2018
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
+"11" / "Gesamt Franken
+je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
 "12" / "Franken je Tag"
 03.04.2018
 01.01.2019
@@ -1323,6 +1331,15 @@ Art. 2, Abs. 1, Tabelle,
 01.10.2021
 Art. 2, Abs. 1, Tabelle,
 "Gesamt Franken je Tag"
+28.09.2021
+01.01.2022
+Art. 3, Abs. 1
+28.09.2021
+01.01.2022
+Art. 4
+28.09.2021
+01.01.2022
+Art. 15a
 
 12
 
@@ -1330,6 +1347,10 @@ Art. 2, Abs. 1, Tabelle,
 geändert
 
 nGS-Fundstelle
+2018-041
+
+geändert
+
 2018-041
 
 geändert
@@ -1372,4 +1393,12 @@ aufgehoben
 
 aufgehoben
 
+2021-078
+
+geändert
+aufgehoben
+eingefügt
+
+2021-078
+2021-078
 2021-078
