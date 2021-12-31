@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/7906/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Anstellung der Lehrenden an den
 Volksschulen
 (Anstellungsverordnung Volksschule)
-vom 2. Juni 2008 (Stand 1. Januar 2017)
+vom 2. Juni 2008 (Stand 1. Januar 2022)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 30 des Gesetzes vom 24. September 2000 über Schule und
@@ -139,7 +139,8 @@ Ausserrhodische Gesetzessammlung
 
 Aus wichtigen Gründen kann das Anstellungsverhältnis von jeder Partei mit
 sofortiger Wirkung aufgelöst werden. Als wichtige Gründe gelten insbesondere die Unfähigkeit, die Lehrtätigkeit im Sinne der Vorgaben auszuüben,
-und jeder Umstand, der die Fortsetzung des Arbeitsverhältnisses für die kündigende Partei unzumutbar macht.
+und jeder Umstand, der die Fortsetzung des Arbeitsverhältnisses für die
+kündigende Partei unzumutbar macht.
 3
 
 Der oder dem Lehrenden wird bei der Kündigung das rechtliche Gehör
@@ -187,8 +188,8 @@ weil die oder der Lehrende schweizerischen obligatorischen Militäroder Schutzdi
 nicht freiwillig übernommene, gesetzliche Pflicht erfüllt;
 weil die oder der Lehrende einem Arbeitnehmerverband angehört,
 oder nicht angehört, oder weil sie oder er eine gewerkschaftliche Tätigkeit rechtmässig ausübt;
-diskriminierend ist nach den Vorschriften des zweiten Abschnittes des
-Gleichstellungsgesetzes1).
+diskriminierend ist nach den Vorschriften des zweiten Abschnittes
+des Gleichstellungsgesetzes1).
 
 GIG (SR 151.1)
 
@@ -322,8 +323,7 @@ Auskunft gibt. Auf Verlangen hat sich das Zeugnis auf Angaben über die Art
 und Dauer des Arbeitsverhältnisses zu beschränken.
 2
 
-Bei kleinen Arbeitspensen oder bei befristeten Anstellungen unter drei Monaten kann anstelle eines Zeugnisses eine Arbeitsbestätigung ohne Wertung
-der Leistung ausgestellt werden.
+Bei kleinen Arbeitspensen oder bei befristeten Anstellungen unter drei Monaten kann anstelle eines Zeugnisses eine Arbeitsbestätigung ohne Wertung der Leistung ausgestellt werden.
 Art. 14
 
 Übertritt in den Ruhestand
@@ -401,8 +401,8 @@ welche die Anrechenbarkeit von Pausen und Auffangzeiten separat regeln.
 3
 
 Die wöchentlich zu unterrichtende Zeit bei vollem Pensum beträgt für alle
-Lehrenden 22.5 Stunden pro Woche (873 Jahresstunden). Abweichungen im
-Rahmen von Abs. 1 sind möglich.
+Lehrenden 22.5 Stunden pro Woche (873 Jahresstunden). Abweichungen
+im Rahmen von Abs. 1 sind möglich.
 4
 
 Die Schulleitung kann für einzelne Lehrende zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den einzelnen Aufgabenbereichen bewilligen oder anordnen. Kriterien sind insbesondere:
@@ -440,9 +440,9 @@ Ausserrhodische Gesetzessammlung
 
 7
 
-Für Lehrende mit Teilpensen werden die Abs. 1–6 sachgemäss angewendet. Die Präsenzpflicht gemäss Abs. 6 gilt auch für Teilpensen über 75%. Bei
-Teilpensen zwischen 25% und 75% wird sie in der Regel um die Hälfte und
-bei Teilpensen unter 25% um drei Viertel reduziert.
+Für Lehrende mit Teilpensen werden die Abs. 1–6 sachgemäss angewendet. Die Präsenzpflicht gemäss Abs. 6 gilt auch für Teilpensen über 75%.
+Bei Teilpensen zwischen 25% und 75% wird sie in der Regel um die Hälfte
+und bei Teilpensen unter 25% um drei Viertel reduziert.
 
 IV. Mitarbeitendengespräch, Beratung
 Art. 19
@@ -519,7 +519,7 @@ Besoldungshöhe
 1
 
 Die Arbeitgeber richten den Lehrenden der einzelnen Stufen bei vollem
-Pensum jährlich folgende Besoldung aus: 1)
+Pensum jährlich folgende Besoldung aus: *
 Stufe
 
 I.
@@ -528,33 +528,33 @@ II.
 
 A1
 
-72'224
+78‘800 *
 
-93'209
+94'500 *
 
 A2
 
-76'289
+81'600 *
 
-97'237
+97'300 *
 
 A3
 
-79'706
+82‘000 *
 
-101'264
+101'300 *
 
 A4
 
-79'706
+82‘600 *
 
-101'264
+101'300 *
 
 B1
 
-83'120
+85‘000 *
 
-105'292
+105'300 *
 
 B2
 
@@ -616,23 +616,6 @@ C3
 
 129'712
 
-1)
-
-Mit Beschluss des Regierungsrates vom 17. Dezember 2019 (RRB-2019-566) wurden die Werte gemäss Art. 22 Abs. 4 per 1. Januar 2020 um 0.6 % erhöht;
-Abl. 2019, S. 1705)
-
-9
-
-412.21
-
-Ausserrhodische Gesetzessammlung
-
-Stufe
-
-I.
-
-II.
-
 C4
 
 107'813
@@ -650,6 +633,17 @@ C6
 110'776
 
 138'053
+9
+
+412.21
+
+Ausserrhodische Gesetzessammlung
+
+Stufe
+
+I.
+
+II.
 
 C7
 
@@ -725,18 +719,18 @@ A besoldet.
 Müssen ausnahmsweise Personen mit einem Lehrdiplom für eine Lehrtätigkeit auf einer anderen Stufe eingesetzt werden, werden sie nach der Stufe
 besoldet, für welche sie ein Lehrdiplom besitzen, höchstens aber auf der
 Höhe der zu unterrichtenden Stufe.
+9
+
+Ändern sich die Ausbildungsvoraussetzungen für einzelne Kategorien von
+Lehrenden wesentlich, kann der Regierungsrat die Besoldungen anpassen.
 
 10
 
 Ausserrhodische Gesetzessammlung
 
-412.21
-
-9
-
-Ändern sich die Ausbildungsvoraussetzungen für einzelne Kategorien von
-Lehrenden wesentlich, kann der Regierungsrat die Besoldungen anpassen.
 Art. 23
+
+412.21
 
 Besoldungseinstufung
 
@@ -789,16 +783,16 @@ durchschnittlichen Beschäftigungsgrad der letzten zehn Jahre.
 3
 
 …*
-11
-
-412.21
-
-Ausserrhodische Gesetzessammlung
 
 4
 
 Andere als die gesetzlich vorgesehenen Zulagen zu den Besoldungen dürfen nicht ausgerichtet werden. Ausgenommen sind Besoldungsabweichungen gemäss Art. 25 Abs. 1.
+11
+
+412.21
 Art. 25
+
+Ausserrhodische Gesetzessammlung
 
 Besoldungsabweichung
 
@@ -828,8 +822,7 @@ Grundsätze
 
 1
 
-Lehrpersonen und Schulleitung haben das Recht und die Pflicht auf Fortund Weiterbildung. Planung, Realisierung und Auswertung der Weiterbildung
-sind Teil des Berufsauftrags und stehen mit diesem im Zusammenhang.
+Lehrpersonen und Schulleitung haben das Recht und die Pflicht auf Fortund Weiterbildung. Planung, Realisierung und Auswertung der Weiterbildung sind Teil des Berufsauftrags und stehen mit diesem im Zusammenhang.
 2
 
 Für die Fort- und Weiterbildung ist in der Regel die unterrichtsfreie Zeit zu
@@ -843,6 +836,9 @@ a)
 b)
 c) *
 d)
+e)
+f)
+
 12
 
 in gemeinde- oder schulinternen Fort- und Weiterbildungen;
@@ -850,16 +846,12 @@ durch individuelle Fort- und Weiterbildung in Kursen öffentlicher oder
 privater Anbieterinnen und Anbieter;
 an Arbeitstagungen oder Kursen, welche die Schule oder das Departement Bildung und Kultur anordnet;
 in der Intensivweiterbildung;
+an Veranstaltungen der Organisationen von Lehrenden;
+in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
 
 Ausserrhodische Gesetzessammlung
 
-e)
-f)
-
 412.21
-
-an Veranstaltungen der Organisationen von Lehrenden;
-in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
 
 4
 
@@ -907,6 +899,7 @@ Die Angebote gemäss Art. 27 und 28 gelten grundsätzlich auch für Lehrende mit
 
 Bei der Verpflichtung zur Weiterbildung, bei der Bewilligung von freiwilligen
 Weiterbildungen und bei der Kostenbeteiligung der Lehrenden wird das Teilpensum angemessen berücksichtigt. Der Regierungsrat erlässt dazu Weisungen.
+
 13
 
 412.21
@@ -947,7 +940,8 @@ b) Kosten
 
 Die Besoldungskosten inkl. Kosten der Stellvertretung sowie die Kosten
 der Intensivweiterbildung gehen zulasten der Arbeitgeber. Die Lehrenden
-haben einen Teil der Spesen (Reisen, Verpflegung, Unterkunft) selber zu tragen.
+haben einen Teil der Spesen (Reisen, Verpflegung, Unterkunft) selber zu
+tragen.
 2
 
 Treten Lehrende vor Ablauf von drei Jahren nach der Intensivweiterbildung
@@ -958,7 +952,8 @@ schwerer Krankheit, Invalidität oder Schwangerschaft.
 3
 
 Wechseln Lehrende vor drei Jahren nach der Intensivweiterbildung die
-Stelle innerhalb des Kantons, hat der neue Arbeitgeber dem früheren die Besoldungs- und Weiterbildungskosten anteilmässig zurückzuerstatten.
+Stelle innerhalb des Kantons, hat der neue Arbeitgeber dem früheren die
+Besoldungs- und Weiterbildungskosten anteilmässig zurückzuerstatten.
 4
 
 Der Regierungsrat regelt Einzelheiten zur Kostenbeteiligung der Lehrenden
@@ -1096,9 +1091,8 @@ lit. a, b oder c erfolgt.
 
 2
 
-Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer
-finanziellen Notlage, kann der Gemeinderat die Dauer der Leistungen bis auf
-sechs Monate ausdehnen. Der Gemeinderat entscheidet endgültig.
+Führt der Todesfall bei den anspruchsberechtigten Hinterbliebenen zu einer finanziellen Notlage, kann der Gemeinderat die Dauer der Leistungen
+bis auf sechs Monate ausdehnen. Der Gemeinderat entscheidet endgültig.
 Art. 38
 
 Lohnfortzahlung bei Mutterschaft
@@ -1129,7 +1123,7 @@ Für Lehrerinnen mit Teilpensen gelten diese Bestimmungen sachgemäss.
 Art. 38a * Vaterschaftsurlaub
 1
 
-Der Vaterschaftsurlaub richtet sich nach dem Personalgesetz3) und dessen
+Der Vaterschaftsurlaub richtet sich nach dem Personalgesetz 3) und dessen
 Ausführungsbestimmungen.
 
 1)
@@ -1174,7 +1168,8 @@ vorgesetzten Stelle gemeldet werden.
 2
 
 Dauert eine krankheits- oder unfallbedingte Arbeitsverhinderung länger als
-drei Arbeitstage, ist in der Regel ein ärztliches Zeugnis zu verlangen; in jedem Fall aber, wenn die Arbeitsverhinderung länger als fünf Arbeitstage dauert. *
+drei Arbeitstage, ist in der Regel ein ärztliches Zeugnis zu verlangen; in jedem Fall aber, wenn die Arbeitsverhinderung länger als fünf Arbeitstage
+dauert. *
 Art. 41
 
 Öffentliche Ämter und Nebentätigkeiten
@@ -1192,8 +1187,7 @@ Art. 17 durch das Lehrpensum und die Nebenbeschäftigung zusammen
 3
 
 Der Arbeitgeber kann die Bewilligung mit Auflagen, wie namentlich der
-Kompensation beanspruchter Arbeitszeit, der Abgabe von Nebeneinkommen
-oder der Reduktion des Beschäftigungsgrades, verknüpfen.
+Kompensation beanspruchter Arbeitszeit, der Abgabe von Nebeneinkommen oder der Reduktion des Beschäftigungsgrades, verknüpfen.
 
 2)
 
@@ -1219,8 +1213,8 @@ Datenschutz und Datenbearbeitung *
 1
 
 Der Arbeitgeber bearbeitet Personendaten, soweit diese für Begründung,
-Durchführung und Beendigung des Arbeitsverhältnisses notwendig sind. Das
-Datenschutzgesetz1) findet Anwendung. *
+Durchführung und Beendigung des Arbeitsverhältnisses notwendig sind.
+Das Datenschutzgesetz1) findet Anwendung. *
 2
 
 Der Arbeitgeber ist berechtigt, den im Versicherungsverhältnis mit ihm stehenden Versicherungsgesellschaften, die für die Bearbeitung der Versicherungsfälle notwendigen Personendaten zu melden. *
@@ -1237,8 +1231,8 @@ Pflichtverletzung
 Art. 43
 1
 
-Genügen Leistung oder Verhalten der oder des Lehrenden den Anforderungen nicht oder werden Pflichten aus dem Arbeitsverhältnis verletzt, so trifft
-der Arbeitgeber die erforderlichen Massnahmen zur Sicherung eines geordneten Aufgabenvollzuges. *
+Genügen Leistung oder Verhalten der oder des Lehrenden den Anforderungen nicht oder werden Pflichten aus dem Arbeitsverhältnis verletzt, so
+trifft der Arbeitgeber die erforderlichen Massnahmen zur Sicherung eines geordneten Aufgabenvollzuges. *
 2
 
 In erheblichen Fällen kann der Arbeitgeber insbesondere:
@@ -1348,8 +1342,7 @@ b)
 Altersjahr vollendet wird.
 Sofern das Anstellungsverhältnis zum Zeitpunkt der Pensionierung
 mindestens fünf Jahre gedauert hat, bezahlt der Arbeitgeber bis zum
-Eintritt der ordentlichen AHV-Rente eine der mutmasslichen einfachen AHV-Altersrente entsprechende Überbrückungsrente. Die individuell berechnete Überbrückungsrente ergibt sich aus der mutmasslichen einfachen AHV-Altersrente im Verhältnis zum durchschnittlichen
-Beschäftigungsgrad der letzten fünf Jahre.
+Eintritt der ordentlichen AHV-Rente eine der mutmasslichen einfachen AHV-Altersrente entsprechende Überbrückungsrente. Die individuell berechnete Überbrückungsrente ergibt sich aus der mutmasslichen einfachen AHV-Altersrente im Verhältnis zum durchschnittlichen Beschäftigungsgrad der letzten fünf Jahre.
 
 …*
 
@@ -1494,6 +1487,8 @@ Beschluss
 26.09.2016
 26.09.2016
 26.09.2016
+29.03.2021
+29.03.2021
 
 Inkrafttreten
 01.01.2016
@@ -1524,6 +1519,44 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2022
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
+
+29.03.2021
+
+01.01.2022
 
 Element
 Art. 3 Abs. 3
@@ -1554,6 +1587,17 @@ Art. 42 Abs. 3
 Art. 43 Abs. 1
 Art. 43 Abs. 2, a)
 Art. 47 Abs. 2
+Art. 22 Abs. 1
+Art. 22 Abs. 1, Tabelle, "A1" / "I."
+Art. 22 Abs. 1, Tabelle, "A1" / "II."
+Art. 22 Abs. 1, Tabelle, "A2" / "I."
+Art. 22 Abs. 1, Tabelle, "A2" / "II."
+Art. 22 Abs. 1, Tabelle, "A3" / "I."
+Art. 22 Abs. 1, Tabelle, "A3" / "II."
+Art. 22 Abs. 1, Tabelle, "A4" / "I."
+Art. 22 Abs. 1, Tabelle, "A4" / "II."
+Art. 22 Abs. 1, Tabelle, "B1" / "I."
+Art. 22 Abs. 1, Tabelle, "B1" / "II."
 
 Änderung
 geändert
@@ -1584,6 +1628,8 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
@@ -1614,6 +1660,44 @@ Lf. Nr. / Abl.
 1320 / 2016, S. 1323
 1320 / 2016, S. 1323
 1320 / 2016, S. 1323
+1428 / 01.04.2021
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
+
+geändert
+
+1428 / 01.04.2021
 
 23
 
@@ -1629,6 +1713,17 @@ Art. 11 Abs. 3
 Art. 14 Abs. 2
 Art. 15
 Art. 19 Abs. 3
+Art. 22 Abs. 1
+Art. 22 Abs. 1, Tabelle, "A1" / "I."
+Art. 22 Abs. 1, Tabelle, "A1" / "II."
+Art. 22 Abs. 1, Tabelle, "A2" / "I."
+Art. 22 Abs. 1, Tabelle, "A2" / "II."
+Art. 22 Abs. 1, Tabelle, "A3" / "I."
+Art. 22 Abs. 1, Tabelle, "A3" / "II."
+Art. 22 Abs. 1, Tabelle, "A4" / "I."
+Art. 22 Abs. 1, Tabelle, "A4" / "II."
+Art. 22 Abs. 1, Tabelle, "B1" / "I."
+Art. 22 Abs. 1, Tabelle, "B1" / "II."
 Art. 24 Abs. 3
 Art. 25 Abs. 2
 Art. 26 Abs. 2
@@ -1661,28 +1756,8 @@ Beschluss
 26.09.2016
 26.09.2016
 11.05.2015
-26.09.2016
-26.09.2016
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
-26.09.2016
+29.03.2021
+29.03.2021
 
 Inkrafttreten
 01.01.2016
@@ -1691,28 +1766,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2016
-01.01.2017
-01.01.2017
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2022
+01.01.2022
 
 Änderung
 geändert
@@ -1721,6 +1776,137 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1320 / 2016, S. 1323
+1287 / 2015, S. 588
+1428 / 01.04.2021
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+29.03.2021
+
+01.01.2022
+
+geändert
+
+1428 / 01.04.2021
+
+26.09.2016
+26.09.2016
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+26.09.2016
+
+01.01.2017
+01.01.2017
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
 aufgehoben
 geändert
 geändert
@@ -1744,13 +1930,6 @@ geändert
 geändert
 aufgehoben
 
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
-1320 / 2016, S. 1323
-1320 / 2016, S. 1323
-1320 / 2016, S. 1323
-1320 / 2016, S. 1323
-1287 / 2015, S. 588
 1320 / 2016, S. 1323
 1320 / 2016, S. 1323
 1287 / 2015, S. 588
@@ -1773,3 +1952,9 @@ Lf. Nr. / Abl.
 1320 / 2016, S. 1323
 1320 / 2016, S. 1323
 1320 / 2016, S. 1323
+
+Ausserrhodische Gesetzessammlung
+
+412.21
+
+25
