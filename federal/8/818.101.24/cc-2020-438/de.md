@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20211220/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20211220-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 20. Dezember 2021)
+vom 19. Juni 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -453,7 +453,7 @@ Bei Versammlungen von Gesellschaften kann der Veranstalter ungeachtet der voraus
 
 <sup>3</sup>
 
-Ist aus betrieblichen Gründen die Präsenz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer vor Ort ganz oder teilweise unabdingbar, so dürfen diese in ihrer angestammten Tätigkeit vor Ort beschäftigt werden, wenn die folgenden <br>Voraussetzungen erfüllt sind:
+Ist aus betrieblichen Gründen die Präsenz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer vor Ort ganz oder teilweise unabdingbar, so dürfen diese in ihrer angestammten Tätigkeit vor Ort beschäftigt werden, wenn die folgenden Voraussetzungen erfüllt sind:
 
 - a. Der Arbeitsplatz ist so ausgestaltet, dass jeder enge Kontakt mit anderen Personen ausgeschlossen ist, namentlich indem ein Einzelraum oder ein klar abgegrenzter Arbeitsbereich zur Verfügung gestellt wird.
 - b. In Fällen, in denen ein enger Kontakt nicht jederzeit vermieden werden kann, werden weitere Schutzmassnahmen nach dem STOP-Prinzip ergriffen (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung).
@@ -468,16 +468,16 @@ Ist aus betrieblichen Gründen die Präsenz besonders gefährdeter Arbeitnehmeri
 
 <sup>8</sup> Arbeitnehmerinnen und Arbeitnehmer machen ihre besondere Gefährdung durch eine persönliche Erklärung geltend. Der Arbeitgeber kann ein ärztliches Attest verlangen.
 
-<sup>9</sup> Für die Geltendmachung des Anspruchs auf Corona-Erwerbsersatz gilt Artikel 2 Absatz 3<sup>quater</sup> der Covid-19-Verordnung Erwerbsausfall vom 20. März 2020[^90].
+<sup>9</sup> Für die Geltendmachung des Anspruchs auf Corona-Erwerbsersatz gilt Artikel 2 Absatz 3<sup>quater</sup> der Covid-19-Verordnung Erwerbsausfall vom 20. März 2020<sup>[^90]</sup>.
 
 <sup>10</sup>
 
 Als besonders gefährdet gelten:
 
 - a. schwangere Frauen;
-- b. Personen mit den Erkrankungen oder genetischen Anomalien nach Anhang 7, die sich aus medizinischen Gründen nicht impfen lassen können.[^91]
+- b. Personen mit den Erkrankungen oder genetischen Anomalien nach Anhang 7, die sich aus medizinischen Gründen nicht impfen lassen können.
 
-<sup>10bis</sup>
+<sup>11</sup>
 
 Nicht als besonders gefährdet gelten:
 
@@ -485,25 +485,25 @@ Nicht als besonders gefährdet gelten:
 - b.
   Personen nach Absatz 10, die sich mit Sars-CoV-2 angesteckt haben und als genesen gelten:
   - 1. aufgrund einer molekularbiologischen Analyse auf Sars-CoV-2: während 365 Tagen ab dem elften Tag nach der Bestätigung der Ansteckung,
-  - 2. aufgrund einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^92]: während der Gültigkeit des entsprechenden Zertifikats.[^93]
+  - 2. aufgrund einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021<sup>[^91]</sup>: während der Gültigkeit des entsprechenden Zertifikats.
 
-<sup>11</sup> Die Erkrankungen und genetischen Anomalien nach Absatz 10 Buchstabe b werden in Anhang 7 anhand medizinischer Kriterien präzisiert. Die Liste dieser Kriterien ist nicht abschliessend. Eine klinische Beurteilung der Gefährdung im Einzelfall bleibt vorbehalten und kann dazu führen, dass auch Personen nach Absatz 10<sup>bis</sup> als besonders gefährdet eingestuft werden.[^94]
+<sup>12</sup> Die Erkrankungen und genetischen Anomalien nach Absatz 10 Buchstabe b werden in Anhang 7 anhand medizinischer Kriterien präzisiert. Die Liste dieser Kriterien ist nicht abschliessend. Eine klinische Beurteilung der Gefährdung im Einzelfall bleibt vorbehalten und kann dazu führen, dass auch Personen nach Absatz 11 als besonders gefährdet eingestuft werden.
 
-<sup>12</sup> Das EDI führt Anhang 7 gestützt auf den Stand der Wissenschaften laufend nach.[^95]
+<sup>13</sup> Das EDI führt Anhang 7 gestützt auf den Stand der Wissenschaften laufend nach.
 
-<sup>13</sup> Für den generellen Schutz der Arbeitnehmerinnen und Arbeitnehmer gilt Artikel 25 der Covid-19-Verordnung besondere Lage vom vom 23. Juni 2021[^96] [^97].
+<sup>14</sup> Für den generellen Schutz der Arbeitnehmerinnen und Arbeitnehmer gilt Artikel 25 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021<sup>[^92]</sup>.
 
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 28 Aufhebung eines anderen Erlasses
 
-Die COVID-19-Verordnung 2 vom 13. März 2020[^98] wird aufgehoben.
+Die COVID-19-Verordnung 2 vom 13. März 2020[^93] wird aufgehoben.
 
-###### Art. 28a[^99] Übergangsbestimmung zur Änderung vom 11. September 2020
+###### Art. 28a[^94] Übergangsbestimmung zur Änderung vom 11. September 2020
 
 Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Rechts zugelassen wurden, dürfen noch bis zum 30. Juni 2021 in Verkehr gebracht werden.
 
-###### Art. 28b[^100] Übergangsbestimmungen zur Änderung vom 23. Juni 2021
+###### Art. 28b[^95] Übergangsbestimmungen zur Änderung vom 23. Juni 2021
 
 <sup>1</sup> Bewilligungen für das Inverkehrbringen von Sars-CoV-2-Selbsttests, die Swissmedic gestützt auf Artikel 23*a* des bisherigen Rechts erteilt hat, behalten ihre Gültigkeit bis zum Ablauf der Bewilligungsdauer.
 
@@ -511,7 +511,7 @@ Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Re
 
 <sup>3</sup> Gesuche, die beim Inkrafttreten der Änderung vom 23. Juni 2021 hängig sind, werden nach Artikel 23*a* des bisherigen Rechts behandelt.
 
-###### Art. 28c[^101] Übergangsbestimmung zur Änderung vom 25. August 2021
+###### Art. 28c[^96] Übergangsbestimmung zur Änderung vom 25. August 2021
 
 Gestützt auf Artikel 24*a* des bisherigen Rechts zulässige Sars-CoV-2-Schnelltests zur Fachanwendung dürfen bis zum 25. Oktober 2021 weiter verwendet werden, sofern die Anforderungen nach Artikel 24 erfüllt sind.
 
@@ -519,13 +519,17 @@ Gestützt auf Artikel 24*a* des bisherigen Rechts zulässige Sars-CoV-2-Schnellt
 
 <sup>1</sup> Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
 
-<sup>2</sup> Sie gilt bis zum 13. September 2020.[^102]
+<sup>2</sup> Sie gilt bis zum 13. September 2020.[^97]
 
-<sup>3</sup> …[^103]
+<sup>3</sup> …[^98]
 
-<sup>4</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 5 bis zum 31. Dezember 2021 verlängert.[^104]
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 5 bis zum 31. Dezember 2021 verlängert.[^99]
 
-<sup>5</sup> Artikel 27 gilt bis zur Inkraftsetzung der Bestimmungen über die Durchführung der Generalversammlung der Änderung vom 19. Juni 2020[^105] des Obligationenrechts[^106] (Aktienrecht), längstens aber bis zum 31. Dezember 2023.[^107]
+<sup>5</sup> Artikel 27 gilt bis zur Inkraftsetzung der Bestimmungen über die Durchführung der Generalversammlung der Änderung vom 19. Juni 2020[^100] des Obligationenrechts[^101] (Aktienrecht), längstens aber bis zum 31. Dezember 2023.[^102]
+
+<sup>6</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt der Absätze 5 und 7 bis zum 31. Dezember 2022 verlängert.[^103]
+
+<sup>7</sup> Artikel 27*a* und Anhang 7 gelten bis zum 31. März 2022.[^104]
 
 Anhang 1
 
@@ -589,7 +593,7 @@ Anhang 1a
   - c. gemäss dem «WHO Emergency use listing» zugelassen ist und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde; oder
   - d. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a, b oder c zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
 - 2 Die Dauer, während der geimpfte Personen vom Einreiseverbot nach Artikel 4 Absatz 1 ausgenommen sind, beträgt 365 Tage ab der vollständig erfolgten Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 365 Tage ab dem 22. Tag nach erfolgter Impfung.
-- 3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^108] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
+- 3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^105] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
 - 4
   Der Nachweis kann auch anders als gemäss Ziffer 3 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
   - a. Datum der Impfung;
@@ -663,7 +667,7 @@ Anhang 4
 - 48. Infusionslösungen
 - 49. Sotrovimab
 
-## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^109]
+## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^106]
 
 - 1. Beatmungsgeräte
 - 2. Überwachungsgeräte in der Intensivmedizin
@@ -678,7 +682,7 @@ Anhang 4
 
 ## 3. Persönliche Schutzausrüstungen und weitere Ausrüstung
 
-### 3.1 Persönliche Schutzausrüstungen im Sinne <br>der PSA-Verordnung vom 25. Oktober 2017[^110]
+### 3.1 Persönliche Schutzausrüstungen im Sinne <br>der PSA-Verordnung vom 25. Oktober 2017[^107]
 
 - 1. Atemschutzmasken (FFP2 und FFP3)
 - 2. Überschürzen
@@ -719,7 +723,7 @@ Anhang 6
 - 1.1.1
   Der Bund übernimmt die Kosten für molekularbiologische Analysen auf Sars-CoV-2 nur in folgenden Fällen:
   - a. bei Personen, die symptomatisch sind;
-  - b. bei Personen, die einen engen Kontakt im Sinne von Artikel 7 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^111] hatten;
+  - b. bei Personen, die einen engen Kontakt im Sinne von Artikel 7 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^108] hatten;
   - c. bei Personen, die die Kontaktquarantäne nach Artikel 8 der Covid-19-Verordnung besondere Lage vorzeitig beenden möchten;
   - d. …
   - e. bei Personen, die von der SwissCovid-App benachrichtigt werden, dass sie potenziell mit einer mit Sars-CoV-2 infizierten Person engeren Kontakt hatten; der Bund übernimmt die Kosten für einen einzigen Test;
@@ -739,16 +743,16 @@ Anhang 6
   - a.
     bei der Probenentnahme durch:
     - 1.
-      folgende Leistungserbringer nach dem KVG<sup>[^112]</sup>:
+      folgende Leistungserbringer nach dem KVG<sup>[^109]</sup>:
       - – Ärztinnen und Ärzte
       - – Apothekerinnen und Apotheker
       - – Spitäler
-      - – Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni 1995[^113] über die Krankenversicherung (KVV) und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni 1995[^110] über die Krankenversicherung (KVV) und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
       - – Pflegeheime
       - – Organisationen der Krankenpflege und Hilfe zu Hause,
     - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
     - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
-    - 4. Assistenzpersonen nach dem IVG[^114];
+    - 4. Assistenzpersonen nach dem IVG[^111];
   - b. bei der Analyse durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallabo-ratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
 - 1.1.3
   Für molekularbiologische Analysen auf Sars-CoV-2 übernimmt er höchstens 153.50 Franken. In diesem Betrag sind folgende Leistungen und Kostenanteile enthalten:
@@ -884,9 +888,9 @@ Anhang 6
     - 1. nach Ziffer 1.2,
     - 2. nach den Ziffern 1.7, 2.2 und 3.2;
   - i. bei einer ärztlich angeordneten Ausbruchsuntersuchung und -kontrolle;
-  - j.[^115] …
+  - j.[^112] …
   - k. bei Kindern vor ihrem 16. Geburtstag;
-  - l. bei Personen, die nachweisen können, dass sie sich aus medizinischen Gründen nicht impfen lassen können; für den Nachweis ist ein Attest einer Ärztin oder eines Arztes erforderlich, die oder der über eine Bewilligung nach dem Medizinalberufegesetz vom 23. Juni 2006[^116] zur Berufsausübung in eigener fachlicher Verantwortung verfügt;
+  - l. bei Personen, die nachweisen können, dass sie sich aus medizinischen Gründen nicht impfen lassen können; für den Nachweis ist ein Attest einer Ärztin oder eines Arztes erforderlich, die oder der über eine Bewilligung nach dem Medizinalberufegesetz vom 23. Juni 2006[^113] zur Berufsausübung in eigener fachlicher Verantwortung verfügt;
   - m. bei Besucherinnen und Besuchern von Spitälern, Alters- und Pflegeheimen sowie anderen sozialmedizinischen Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen;
   - n. bei Personen, die nicht unter die Buchstaben a–m fallen, sofern ihnen bereits eine Impfdosis verabreicht wurde, sie aber noch nicht gemäss Anhang 1*a* Ziffer 1 geimpft sind, während sechs Wochen ab Erhalt der Impfdosis, im Falle des Impfstoffes Ad26.COV2.S / Covid-19 Vaccine Janssen während 22 Tagen;
   - o. bei allen Personen, die nicht unter die Buchstaben a–n fallen.
@@ -1158,7 +1162,7 @@ Anhang 6
 | – für die Durchführung eines zentralisierten Poolings in Fällen nach Ziffer 3.2.1 pro Poolerstellung | [tab] 18.50 Fr. |
 | Für die Ausstellung des Covid-19-Testzertifikats | 2.50 Fr. |
 
-### 3.3[^117] …
+### 3.3[^114] …
 
 ## 4 Limitationen
 
@@ -1169,7 +1173,7 @@ Anhang 6
 
 Anhang 7
 
-(Art. 27*a* Abs. 10 und 11)
+(Art. 27*a* Abs. 10 Bst. b, 12 und 13 sowie 29 Abs. 7)
 
 # Erkrankungen und genetische Anomalien, welche die Betroffenen zu besonders gefährdeten Personen machen
 
@@ -1178,7 +1182,7 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 ## 1. Bluthochdruck
 
 - – Arterielle Hypertonie mit Endorganschaden
-- – Therapie-resistente arterielle Hypertonie
+- – Therapieresistente arterielle Hypertonie
 
 ## 2. Herz-Kreislauf-Erkrankungen
 
@@ -1187,7 +1191,7 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 - – Patient/innen mit Dyspnoe funktionelle Klasse NYHA II–IV und NT-Pro BNP > 125 pg/ml
 - – Patient/innen mit mindestens zwei kardiovaskulären Risikofaktoren (einer davon Diabetes oder arterielle Hypertonie)
 - – Vorgängiger Schlaganfall und/oder symptomatische Vaskulopathie
-- – Chronische Niereninsuffizienz (Stadium 3, GFR <60ml/min)
+- – Chronische Niereninsuffizienz (Stadium 3, GFR < 60 ml/min)
 
 ### 2.2 Andere Kriterien
 
@@ -1199,18 +1203,18 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 #### 2.2.2 Erkrankung der Herzklappen
 
 - – Mittelschwere oder schwere Stenose und/oder Regurgitation zusätzlich zu mindestens einem generellen Kriterium
-- – Jeglicher chirurgischer oder perkutaner Klappenersatz zusätzlich zu mindestens einem generellen Kriterium
+- – Jeglicher chirurgische oder perkutane Klappenersatz zusätzlich zu mindestens einem generellen Kriterium
 
 #### 2.2.3 Herzinsuffizienz
 
-- – Patient/innen mit Dyspnoe funktionelle Klasse NYHA II–IV oder NT-Pro BNP > 125pg/ml trotz medizinischer Therapie jeglicher LVEF (HFpEF, HFmrEF, HFrEF)
+- – Patient/innen mit Dyspnoe funktionelle Klasse NYHA II–IV oder NT-Pro BNP > 125 pg/ml trotz medizinischer Therapie jeglicher LVEF (HFpEF, HFmrEF, HFrEF)
 - – Kardiomyopathie jeglicher Ursache
 - – Pulmonalarterielle Hypertonie
 
 #### 2.2.4 Arrhythmie
 
-- – Vorhofflimmern mit einem CHA2DS2-VASc Score von mindestens 2 Punkten
-- – Vorgängige Schrittmachereinlage (inkl. ICD und/oder CRT Implantation) zusätzlich zu einem generellen Kriterium
+- – Vorhofflimmern mit einem CHA2DS2-VASc-Score von mindestens 2 Punkten
+- – Vorgängige Schrittmachereinlage (inkl. ICD- und/oder CRT-Implantation) zusätzlich zu einem generellen Kriterium
 
 #### 2.2.5 Erwachsene mit kongenitaler Herzerkrankung
 
@@ -1263,17 +1267,17 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 
 ## 7. Adipositas
 
-- – Patient/innen mit einem Body-Mass-Index (BMI) von 35 kg/m<sup>2</sup> oder mehr
+- – Patient/innen mit einem Body-Mass-Index (BMI) von 35 kg/m2 oder mehr
 
-### 8. Lebererkrankung
+## 8. Lebererkrankung
 
 - – Leberzirrhose
 
-### 9. Nierenerkrankung
+## 9. Nierenerkrankung
 
-- – chronische Niereninsuffizienz ab GFR < 60 ml/min
+- – Chronische Niereninsuffizienz ab GFR < 60 ml/min
 
-### 10. Trisomie 21
+## 10. Trisomie 21
 
 [^1]: SR 818.102
 [^2]: SR 812.21
@@ -1363,32 +1367,29 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^86]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^87]: SR 832.112.31
 [^88]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
-[^89]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 5, 109, 167, 218, 296, 378, 507, 563, 634).
+[^89]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 881; Art. 29 Abs. 7).
 [^90]: SR 830.31
-[^91]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
-[^92]: SR 818.102.2
-[^93]: Eingefügt durch Ziff. I der V vom 12. Mai 2021 (AS 2021 274). Fassung gemäss Anhang Ziff. 1 der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
-[^94]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
-[^95]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
-[^96]: SR 818.101.26
-[^97]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 26. Juni 2021 angepasst.
-[^98]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 Art. 14 Ziff. 2]
-[^99]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020 (AS 2020 3695).
-[^100]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
-[^101]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^102]: Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
-[^103]: Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
-[^104]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten) (AS 2020 3695). Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
-[^105]: AS 2020 4005
-[^106]: SR 220
-[^107]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
-[^108]: SR 818.102.2
-[^109]: SR 812.213
-[^110]: SR 930.115
-[^111]: SR 818.101.26
-[^112]: SR 832.10
-[^113]: SR 832.102
-[^114]: SR 831.20
-[^115]: In Kraft bis zum 10. Okt. 2021 (AS 2021 145, 507, 582).
-[^116]: SR 811.11
-[^117]: In Kraft bis zum 30. Sept. 2021 (AS 2021 507).
+[^91]: SR 818.102.2
+[^92]: SR 818.101.26
+[^93]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 Art. 14 Ziff. 2]
+[^94]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020 (AS 2020 3695).
+[^95]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
+[^96]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^97]: Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
+[^98]: Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+[^99]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten) (AS 2020 3695). Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
+[^100]: AS 2020 4005
+[^101]: SR 220
+[^102]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
+[^103]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 881).
+[^104]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 881).
+[^105]: SR 818.102.2
+[^106]: SR 812.213
+[^107]: SR 930.115
+[^108]: SR 818.101.26
+[^109]: SR 832.10
+[^110]: SR 832.102
+[^111]: SR 831.20
+[^112]: In Kraft bis zum 10. Okt. 2021 (AS 2021 145, 507, 582).
+[^113]: SR 811.11
+[^114]: In Kraft bis zum 30. Sept. 2021 (AS 2021 507).
