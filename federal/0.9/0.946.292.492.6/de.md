@@ -4,32 +4,26 @@ sr: "0.946.292.492.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/500"
 title: "Abkommen vom 16. Januar 2017 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China über die gegenseitige Anerkennung des Programms für zugelassene Wirtschaftsbeteiligte in der Schweiz und des Programms «Enterprise Credit Management» in China"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/500/20170901/de/xml/fedlex-data-admin-ch-eli-cc-2017-500-20170901-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/500/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-500-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 0.946.292.492.6
 
-AS **2017** 4251
+<sup></sup>AS **2017** 4251
 
 Originaltext
 
 Abkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China über die gegenseitige Anerkennung des Programms für zugelassene Wirtschaftsbeteiligte in der Schweiz und des Programms «Enterprise Credit Management» in China
 
-Abgeschlossen in Bern am 16. Januar 2017
+Abgeschlossen in Bern am 16. Januar 2017<br>In Kraft getreten durch Notenaustausch am 1. September 2017
 
-In Kraft getreten durch Notenaustausch am 1. September 2017
+(Stand am 1. Januar 2022)
 
-(Stand am 1. September 2017)
+Der Schweizerische Bundesrat,<br>einerseits
 
-Der Schweizerische Bundesrat,
-
-einerseits
-
-und die Regierung der Volksrepublik China,
-
-andererseits,
+und die Regierung der Volksrepublik China,<br>andererseits,
 
 nachstehend jeweils «die Schweiz» und «China» beziehungsweise gemeinsam «die Vertragsparteien» genannt,
 
@@ -68,7 +62,7 @@ Dieses Abkommen betrifft die folgenden Programme und Einheiten:
 # 3. Gegenseitige Anerkennung
 
 - 3.1 Hiermit wird gegenseitig anerkannt, dass die Programme der Schweiz und Chinas miteinander vereinbar und gleichwertig sind. Die dementsprechend zuerkannten Einstufungen als Programmteilnehmer werden gegenseitig akzeptiert.
-- 3.2 Für die Durchführung dieses Abkommens sind die Eidgenössische Zollverwaltung und die Allgemeine Zollverwaltung der Volksrepublik China (nachstehend «Zollbehörden» genannt) zuständig.
+- 3.2 Für die Durchführung dieses Abkommens sind die Eidgenössische Zollverwaltung[^2] und die Allgemeine Zollverwaltung der Volksrepublik China (nachstehend «Zollbehörden» genannt) zuständig.
 
 # 4. Vereinbarkeit
 
@@ -85,7 +79,8 @@ Zum Zweck der Wahrung der Kohärenz zwischen den Programmen sorgen die Zollbehö
 # 5. Vorteile
 
 - 5.1 Jede Zollbehörde räumt Programmteilnehmern der anderen Zollbehörde vergleichbare Vorteile ein.
-  - [tab] Diese Vorteile umfassen namentlich Folgendes:
+-
+  Diese Vorteile umfassen namentlich Folgendes:
   - a) positive Berücksichtigung des von der anderen Zollbehörde zuerkannten Status des Programmteilnehmers bei der Risikobewertung, um Inspektionen, Prüfungen oder Kontrollen und andere sicherheitsbezogene Massnahmen auf eingeführten Waren zu reduzieren;
   - b) Berücksichtigung des von der anderen Zollbehörde zuerkannten Status des Programmteilnehmers, um bei der Prüfung der im Rahmen des jeweils eigenen Programms an Antragsteller zu richtenden Anforderungen an Geschäftspartner Programmteilnehmer als sichere Partner zu behandeln;
   - c) Berücksichtigung des von der anderen Zollbehörde zuerkannten Status des Programmteilnehmers, um in Fällen, in denen der Programmteilnehmer beteiligt ist, für Vorzugsbehandlung, zügigere Bearbeitung, und zügigere Freigabe von Einfuhrsendungen zu sorgen;
@@ -131,7 +126,7 @@ Zum Zweck der Wahrung der Kohärenz zwischen den Programmen sorgen die Zollbehö
 # 9. Zuständigkeiten des Gemischten Ausschusses
 
 - 9.1 Der Gemischte Ausschuss hat die Aufgabe, dieses Abkommen zu verwalten und seine ordnungsgemässe Anwendung sicherzustellen. Hierfür spricht er Empfehlungen aus und fasst Beschlüsse.
-- 9.2 Durch seine Beschlüsse kann der Gemischte Ausschuss Artikel 5-6 dieses Abkommens nach Abschluss der jeweiligen innerstaatlichen Verfahren der Vertragsparteien ändern.
+- 9.2 Durch seine Beschlüsse kann der Gemischte Ausschuss Artikel 5–6 dieses Abkommens nach Abschluss der jeweiligen innerstaatlichen Verfahren der Vertragsparteien ändern.
 - 9.3 Die Beschlüsse werden von den Vertragsparteien nach deren eigenen nationalen Rechtsvorschriften umgesetzt.
 - 9.4 Zur reibungslosen Durchführung des Abkommens teilen die Vertragsparteien dem Gemischten Ausschuss regelmässig die bei der Anwendung dieses Abkommens gemachten Erfahrungen mit und konsultieren einander auf Antrag einer Vertragspartei im Gemischten Ausschuss.
 - 9.5 Der Gemischte Ausschuss bemüht sich um die Lösung sämtlicher Angelegenheiten, die aus Verpflichtungen aus diesem Abkommen entstehen.
@@ -171,7 +166,8 @@ Dieses Abkommen wird von den Vertragsparteien nach ihren eigenen innerstaatliche
 
 Unterzeichnet im Doppel zu Bern am 16. Januar 2017.
 
-| Für den <br>Schweizerischen Bundesrat: Doris Leuthard | Für die Regierung <br>der Volksrepublik China XI Jingping |
+| Für den <br>Schweizerischen Bundesrat: Doris Leuthard | Für die Regierung <br>der Volksrepublik China: XI Jingping |
 |---|---|
 
 [^1]: SR 0.946.292.492
+[^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
