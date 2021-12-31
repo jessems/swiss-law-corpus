@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "17.1"
 title: "Gesetz über den Datenschutz"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/211168/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4251"
 format: "pdf"
 ---
 
 17.1
 Loi sur la protection des données (LPrD)
-du 25.11.1994 (version entrée en vigueur le 01.03.2021)
+du 25.11.1994 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat du 13 septembre 1994;
@@ -140,7 +140,6 @@ tiers que si une disposition légale le prévoit, si la nature de la tâche l'ex
 si des circonstances particulières le justifient.
 2
 La collecte de données doit être reconnaissable comme telle pour la personne auprès de laquelle elle est effectuée.
-
 3
 
 17.1
@@ -808,6 +807,15 @@ Elément touché
 18.12.2020
 18.12.2020
 18.12.2020
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 Acte
 Art. 24
@@ -848,6 +856,15 @@ Art. 12f
 Art. 18
 Art. 18 al. 1
 Art. 34a
+Art. 20 al. 2
+Art. 22 al. 2
+Art. 29 al. 1
+Art. 29a al. 1
+Art. 29a al. 3
+Art. 30 al. 1
+Art. 30a al. 1, ater)
+Art. 30a al. 2
+Art. 32 al. 1
 
 Type de
 modification
@@ -890,6 +907,17 @@ introduit
 titre modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+
+17
 
 Entrée en
 vigueur
@@ -932,16 +960,17 @@ vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.07.1995
-01.03.2021
-
-Source (ROF depuis 2002)
-
 BL/AGS 1994 f 599 / d 604
 BL/AGS 1999 f 430 / d 439
 2002_120
@@ -981,30 +1010,23 @@ BL/AGS 1999 f 430 / d 439
 2020_195
 2020_195
 2020_195
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 3 al. 1, d)
-
-Type de
-modification
-acte de base
-modifié
-
-Adoption
-25.11.1994
-18.12.2020
-
-17
-
-BL/AGS 1994 f 599 / d 604
-2020_195
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
 
 17.1
 
 Protection des données – L
+Tableau des modifications – Par article
 Elément touché
+Acte
+Art. 3 al. 1, d)
 Art. 3 al. 1, e1)
 Art. 3 al. 1, i)
 Art. 10
@@ -1020,7 +1042,9 @@ Art. 18
 Art. 18
 Art. 18 al. 1
 Art. 20
+Art. 20 al. 2
 Art. 22
+Art. 22 al. 2
 Art. 22a
 Art. 23
 Art. 24
@@ -1029,22 +1053,31 @@ Art. 27
 Art. 28
 Art. 29
 Art. 29
+Art. 29 al. 1
 Art. 29a
+Art. 29a al. 1
+Art. 29a al. 3
 Art. 30
 Art. 30
 Art. 30
 Art. 30
+Art. 30 al. 1
 Art. 30a
 Art. 30a
+Art. 30a al. 1, ater)
+Art. 30a al. 2
 Art. 31
 Art. 31
 Art. 32
 Art. 32
 Art. 32
+Art. 32 al. 1
 Art. 34a
 
 Type de
 modification
+acte de base
+modifié
 introduit
 introduit
 modifié
@@ -1061,6 +1094,17 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1071,10 +1115,8 @@ modifié
 modifié
 introduit
 modifié
-modifié
-modifié
-modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1084,6 +1126,8 @@ modifié
 introduit
 
 Adoption
+25.11.1994
+18.12.2020
 18.12.2020
 18.12.2020
 08.05.2008
@@ -1099,7 +1143,9 @@ Adoption
 18.12.2020
 18.12.2020
 17.06.2011
+07.10.2021
 17.06.2011
+07.10.2021
 08.05.2008
 08.05.2008
 16.11.1999
@@ -1108,24 +1154,33 @@ Adoption
 08.05.2008
 08.05.2008
 09.09.2009
+07.10.2021
 09.09.2009
+07.10.2021
+07.10.2021
 08.05.2008
 09.09.2009
 17.06.2011
 05.10.2016
+07.10.2021
 08.05.2008
 09.09.2009
+07.10.2021
+07.10.2021
 08.05.2008
 09.09.2009
 14.11.2002
 08.05.2008
 09.09.2009
+07.10.2021
 18.12.2020
 
 18
 
 Entrée en
 vigueur
+01.07.1995
+01.03.2021
 01.03.2021
 01.03.2021
 01.12.2008
@@ -1141,7 +1196,9 @@ vigueur
 01.03.2021
 01.03.2021
 01.01.2011
+01.01.2022
 01.01.2011
+01.01.2022
 01.12.2008
 01.12.2008
 01.01.2001
@@ -1150,21 +1207,30 @@ vigueur
 01.12.2008
 01.12.2008
 01.01.2011
+01.01.2022
 01.01.2011
+01.01.2022
+01.01.2022
 01.12.2008
 01.01.2011
 01.01.2011
 01.01.2017
+01.01.2022
 01.12.2008
 01.01.2011
+01.01.2022
+01.01.2022
 01.12.2008
 01.01.2011
 01.01.2003
 01.12.2008
 01.01.2011
+01.01.2022
 01.03.2021
 
 Source (ROF depuis 2002)
+BL/AGS 1994 f 599 / d 604
+2020_195
 2020_195
 2020_195
 2008_053
@@ -1180,7 +1246,9 @@ Source (ROF depuis 2002)
 2020_195
 2020_195
 2009_096a
+2021_121
 2009_096a
+2021_121
 2008_053
 2008_053
 BL/AGS 1999 f 430 / d 439
@@ -1189,16 +1257,23 @@ BL/AGS 1999 f 430 / d 439
 2008_053
 2008_053
 2009_096
+2021_121
 2009_096
+2021_121
+2021_121
 2008_053
 2009_096
 2009_096a
 2016_125
+2021_121
 2008_053
 2009_096
+2021_121
+2021_121
 2008_053
 2009_096
 2002_120
 2008_053
 2009_096
+2021_121
 2020_195

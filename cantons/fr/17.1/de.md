@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "17.1"
 title: "Gesetz über den Datenschutz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/211168/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4251"
 format: "pdf"
 ---
 
 17.1
 Gesetz über den Datenschutz (DSchG)
-vom 25.11.1994 (Fassung in Kraft getreten am 01.03.2021)
+vom 25.11.1994 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 nach Einsicht in die Botschaft des Staatsrates vom 13. September 1994;
@@ -132,7 +132,6 @@ dürfen nur dann bei einem öffentlichen Organ oder einem Dritten eingeholt
 werden, wenn eine gesetzliche Bestimmung es vorsieht, die Natur der Aufgabe es erfordert oder wenn besondere Umstände es rechtfertigen.
 2
 Das Beschaffen von Daten muss für die Person, die um die Daten angegangen wird, als solches erkennbar sein.
-
 3
 
 17.1
@@ -722,7 +721,6 @@ des Staatspersonals
 1
 Das Gesetz vom 22. Mai 1975 über das Dienstverhältnis des Staatspersonals
 (SGF 122.70.1) wird wie folgt geändert:
-
 16
 
 17.1
@@ -813,6 +811,15 @@ Beschluss
 18.12.2020
 18.12.2020
 18.12.2020
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
+07.10.2021
 
 Berührtes Element
 Erlass
@@ -854,6 +861,15 @@ Art. 12f
 Art. 18
 Art. 18 Abs. 1
 Art. 34a
+Art. 20 Abs. 2
+Art. 22 Abs. 2
+Art. 29 Abs. 1
+Art. 29a Abs. 1
+Art. 29a Abs. 3
+Art. 30 Abs. 1
+Art. 30a Abs. 1, ater)
+Art. 30a Abs. 2
+Art. 32 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -895,6 +911,17 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+18
 
 Inkrafttreten
 01.07.1995
@@ -936,6 +963,15 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1994 f 599 / d 604
@@ -977,44 +1013,25 @@ BL/AGS 1999 f 430 / d 439
 2020_195
 2020_195
 2020_195
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
+2021_121
 
-Inkrafttreten
-01.07.1995
-01.03.2021
-01.03.2021
-01.03.2021
+17.1
 
-Quelle (ASF seit 2002)
-BL/AGS 1994 f 599 / d 604
-2020_195
-2020_195
-2020_195
-
+Datenschutz – G
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, e1)
 Art. 3 Abs. 1, i)
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-eingefügt
-
-Beschluss
-25.11.1994
-18.12.2020
-18.12.2020
-18.12.2020
-
-18
-
-17.1
-
-Datenschutz – G
-Berührtes Element
 Art. 10
 Art. 12
 Art. 12a
@@ -1028,7 +1045,9 @@ Art. 18
 Art. 18
 Art. 18 Abs. 1
 Art. 20
+Art. 20 Abs. 2
 Art. 22
+Art. 22 Abs. 2
 Art. 22a
 Art. 23
 Art. 24
@@ -1037,21 +1056,32 @@ Art. 27
 Art. 28
 Art. 29
 Art. 29
+Art. 29 Abs. 1
 Art. 29a
+Art. 29a Abs. 1
+Art. 29a Abs. 3
 Art. 30
 Art. 30
 Art. 30
 Art. 30
+Art. 30 Abs. 1
 Art. 30a
 Art. 30a
+Art. 30a Abs. 1, ater)
+Art. 30a Abs. 2
 Art. 31
 Art. 31
 Art. 32
 Art. 32
 Art. 32
+Art. 32 Abs. 1
 Art. 34a
 
 Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1066,6 +1096,17 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1076,10 +1117,8 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1089,6 +1128,10 @@ geändert
 eingefügt
 
 Beschluss
+25.11.1994
+18.12.2020
+18.12.2020
+18.12.2020
 08.05.2008
 09.09.2009
 08.05.2008
@@ -1102,7 +1145,9 @@ Beschluss
 18.12.2020
 18.12.2020
 17.06.2011
+07.10.2021
 17.06.2011
+07.10.2021
 08.05.2008
 08.05.2008
 16.11.1999
@@ -1111,23 +1156,34 @@ Beschluss
 08.05.2008
 08.05.2008
 09.09.2009
+07.10.2021
 09.09.2009
+07.10.2021
+07.10.2021
 08.05.2008
 09.09.2009
 17.06.2011
 05.10.2016
+07.10.2021
 08.05.2008
 09.09.2009
+07.10.2021
+07.10.2021
 08.05.2008
 09.09.2009
 14.11.2002
 08.05.2008
 09.09.2009
+07.10.2021
 18.12.2020
 
 19
 
 Inkrafttreten
+01.07.1995
+01.03.2021
+01.03.2021
+01.03.2021
 01.12.2008
 01.01.2011
 01.12.2008
@@ -1141,7 +1197,9 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.01.2011
+01.01.2022
 01.01.2011
+01.01.2022
 01.12.2008
 01.12.2008
 01.01.2001
@@ -1150,21 +1208,32 @@ Inkrafttreten
 01.12.2008
 01.12.2008
 01.01.2011
+01.01.2022
 01.01.2011
+01.01.2022
+01.01.2022
 01.12.2008
 01.01.2011
 01.01.2011
 01.01.2017
+01.01.2022
 01.12.2008
 01.01.2011
+01.01.2022
+01.01.2022
 01.12.2008
 01.01.2011
 01.01.2003
 01.12.2008
 01.01.2011
+01.01.2022
 01.03.2021
 
 Quelle (ASF seit 2002)
+BL/AGS 1994 f 599 / d 604
+2020_195
+2020_195
+2020_195
 2008_053
 2009_096
 2008_053
@@ -1178,7 +1247,9 @@ Quelle (ASF seit 2002)
 2020_195
 2020_195
 2009_096a
+2021_121
 2009_096a
+2021_121
 2008_053
 2008_053
 BL/AGS 1999 f 430 / d 439
@@ -1187,16 +1258,23 @@ BL/AGS 1999 f 430 / d 439
 2008_053
 2008_053
 2009_096
+2021_121
 2009_096
+2021_121
+2021_121
 2008_053
 2009_096
 2009_096a
 2016_125
+2021_121
 2008_053
 2009_096
+2021_121
+2021_121
 2008_053
 2009_096
 2002_120
 2008_053
 2009_096
+2021_121
 2020_195
