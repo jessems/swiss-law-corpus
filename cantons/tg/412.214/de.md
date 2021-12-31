@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "412.214"
-title: "Verordnung des Regierungsrates über die Brückenangebote, das niederschwellige Ausbildungsangebot und die kantonalen Integrationskurse"
+title: "Verordnung des Regierungsrates über die Brückenange-bote, das niederschwellige Ausbildungsangebot und die kantonalen Integrationskurse"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.214/versions/1461/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.214/versions/2372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18566"
 format: "lexwork"
 ---
 
 412.214
 
-Verordnung des Regierungsrates über die Brücken-angebote, das niederschwellige Ausbildungsangebot und die kantonalen Integrationskurse \*
+Verordnung des Regierungsrates über die Brückenange-bote, das niederschwellige Ausbildungsangebot und die kantonalen Integrationskurse \*
 
 (BbB)
 
-vom 25.11.2014 (Stand 01.01.2018)
+vom 25.11.2014 (Stand 01.01.2022)
 
 # 1. Brückenangebote \*
 
@@ -49,12 +49,12 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 <sup>1</sup> Aufnahmevoraussetzungen sind namentlich:
 
-- 1. abgeschlossene obligatorische Schule;
-- 2. Alter zwischen 15 und 17 Jahre, ausnahmsweise bis höchstens 20 Jahre;
-- 3. Nachweis genügender Berufswahlbemühungen;
-- 4. ausgewiesener individueller Unterstützungsbedarf;
-- 5. genügender Lern- und Leistungswille;
-- 6. fristgerechter Eingang von Anmeldegebühr und vollständiger Bewerbung.
+- 1. abgeschlossene obligatorische Schule
+- 2. Alter zwischen 15 und 17 Jahre, ausnahmsweise bis höchstens 20 Jahre
+- 3. Nachweis genügender Berufswahlbemühungen
+- 4. ausgewiesener individueller Unterstützungsbedarf
+- 5. genügender Lern- und Leistungswille
+- 6. fristgerechter Eingang von Anmeldegebühr und vollständiger Bewerbung
 
 <sup>2</sup> … \*
 
@@ -72,7 +72,13 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 <sup>1</sup> Ergeben sich in der Berufsfachschule oder am Praxisplatz Streitfälle, kann das Amt um Vermittlung angerufen werden.
 
-<sup>2</sup> Bei disziplinwidrigem Verhalten in der Schule oder am Praxisplatz, bei ungenügender Leistungsbereitschaft oder wenn keine Aussicht mehr auf Erreichen der Ziele besteht, kann die Schule einen vorzeitigen Austritt aus dem Brückenangebot anordnen.
+<sup>2</sup> Das Amt kann auf Antrag der Schule den vorzeitigen Austritt aus der Schule anordnen: \*
+
+- 1. \* bei disziplinwidrigem Verhalten in der Schule oder am Praxisplatz
+- 2. \* bei ungenügender Leistungsbereitschaft
+- 3. \* bei Aussichtslosigkeit, die Ziele zu erreichen
+
+<sup>3</sup> Der Antrag auf Schulausschluss setzt ein Ultimatum voraus, ausser wenn die Beschulung nicht mehr zumutbar oder möglich ist. \*
 
 ###### § 9 Gebühren
 
@@ -204,9 +210,7 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 ###### § 30 \* Verordnung über die berufliche Grundbildung
 
-<sup>1</sup> Die §§ 1 bis 10 der Verordnung des Regierungsrates über die berufliche Grundbildung[^1] gelten sinngemäss, soweit diese Verordnung keine anderslautende Regelung trifft.
-
-*Diese Verordnung tritt auf den 1. Januar 2015 in Kraft.*
+<sup>1</sup> § 1 bis § 10 der Verordnung des Regierungsrates über die berufliche Grundbildung (BbG)[^1] gelten sinngemäss, soweit diese Verordnung keine anderslautende Regelung trifft.
 
 48/2014
 
@@ -216,10 +220,16 @@ vom 25.11.2014 (Stand 01.01.2018)
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
 | Erlasstitel | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| Erlasstitel | 21.12.2021 | 01.01.2022 | geändert | 51/2021 |
 | Titel 1. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 4 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 6 Abs. 2 | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
 | § 7 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 8 Abs. 2 | 21.12.2021 | 01.01.2022 | geändert | 51/2021 |
+| § 8 Abs. 2, 1. | 21.12.2021 | 01.01.2022 | eingefügt | 51/2021 |
+| § 8 Abs. 2, 2. | 21.12.2021 | 01.01.2022 | eingefügt | 51/2021 |
+| § 8 Abs. 2, 3. | 21.12.2021 | 01.01.2022 | eingefügt | 51/2021 |
+| § 8 Abs. 3 | 21.12.2021 | 01.01.2022 | eingefügt | 51/2021 |
 | § 9 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | Titel 2. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 12 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
@@ -245,4 +255,4 @@ vom 25.11.2014 (Stand 01.01.2018)
 | Titel 4. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 30 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 
-[^1]: 412.212
+[^1]: RB 412.212
