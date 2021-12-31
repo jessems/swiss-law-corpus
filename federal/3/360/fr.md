@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres Etats (LOC)"
 short: "LOC"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20211001-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les Offices centraux de police criminelle de la Confédér
 
 (LOC)**[^2]**
 
-du 7 octobre 1994 (Etat le 1<sup>er</sup> octobre 2021)
+du 7 octobre 1994 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -116,7 +116,7 @@ Le Conseil fédéral règle par voie d’ordonnance les modalités et l’ampleu
 
 <sup>1</sup> Les agents de liaison détachés auprès de certaines représentations suisses à l’étranger ou d’organisations internationales apportent leur soutien aux autorités chargées de la poursuite pénale des infractions qui sont de la compétence des offices centraux. Ils collaborent directement, en tant que membres de l’office central et dans les limites des dispositions suivantes, avec les autorités compétentes de l’État de résidence et de certains États tiers.
 
-<sup>1bis</sup> L’Office fédéral de la police (fedpol) peut, en accord avec l’Administration fédérale des douanes (AFD), déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’AFD. Dans le cadre des tâches déléguées par fedpol, les agents de liaison de l’AFD sont assimilés aux agents de liaison de fedpol en ce qui concerne l’accès aux systèmes d’information et le droit de traiter les données pour autant que cela soit nécessaire à l’accomplissement des tâches.[^13]
+<sup>1bis</sup> L’Office fédéral de la police (fedpol) peut, en accord avec l’Office fédéral de la douane et de la sécurité des frontières (OFDF), déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’OFDF. Dans le cadre des tâches déléguées par fedpol, les agents de liaison de l’OFDF sont assimilés aux agents de liaison de fedpol en ce qui concerne l’accès aux systèmes d’information et le droit de traiter les données pour autant que cela soit nécessaire à l’accomplissement des tâches.[^13]
 
 <sup>2</sup> Les agents de liaison peuvent aussi être engagés dans des investigations et des enquêtes concernant des crimes et des délits pour lesquels la Suisse peut accorder l’entraide judiciaire.
 
@@ -162,7 +162,7 @@ Le Conseil fédéral règle par voie d’ordonnance les modalités et l’ampleu
 
 <sup>2</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP[^23].[^24]
 
-<sup>3</sup> …[^25]
+<sup>3</sup> ...[^25]
 
 ###### Art. 10 Obligation d’informer
 
@@ -210,7 +210,7 @@ Date de l’entrée en vigueur: 15 mars 1995[^31]
 [^10]: RS 173.71
 [^11]: RS 312.0
 [^12]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133; FF 2001 4000).
-[^13]: Introduit par le ch. 2 de l’annexe à l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891).
+[^13]: Introduit par le ch. 2 de l’annexe à l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), (RO 2018 3161; FF 2017 3891). Nouvelle teneur selon le ch. I 8 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^14]: Introduit par l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691).
 [^15]: RS 311.0
 [^16]: RS 312.0
