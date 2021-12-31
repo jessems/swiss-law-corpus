@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordinanza sull'energia del 1° novembre 2017 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-763-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’energia
 
 (OEn)
 
-del 1° novembre 2017 (Stato 1° gennaio 2021)
+del 1° novembre 2017 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -115,7 +115,7 @@ I gestori di rete devono notificare ogni trimestre all’organo d’esecuzione l
 - a. né di un sistema di misurazione intelligente in base all’articolo 8*a* dell’ordinanza del 14 marzo 2008[^11] sull’approvvigionamento elettrico (OAEl);
 - b. né di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati in base all’articolo 8 capoverso 5 dell’ordinanza sull’approvvigionamento elettrico nella versione del 1° marzo 2008.
 
-# Capitolo 3: Guichet unique, interesse nazionale e costruzioni e impianti non soggetti ad autorizzazione edilizia[^12]
+# Capitolo 3: Guichet unique, progetti nel settore idroelettrico e piani direttori cantonali, interesse nazionale e costruzioni e impianti non soggetti ad autorizzazione edilizia[^12]
 
 ## Sezione 1: Guichet unique[^13]
 
@@ -124,6 +124,14 @@ I gestori di rete devono notificare ogni trimestre all’organo d’esecuzione l
 <sup>1</sup> Per gli impianti eolici, il coordinamento dei pareri e delle procedure di autorizzazione secondo l’articolo 14 capoverso 4 LEne compete all’Ufficio federale dell’energia (UFE).
 
 <sup>2</sup> I servizi federali competenti devono presentare all’UFE i propri pareri e le proprie autorizzazioni entro due mesi dalla richiesta dell’UFE, sempre che altri atti legislativi federali non prevedano termini diversi. In caso di procedure particolarmente complesse, l’UFE può prorogare il termine di due mesi di al massimo due mesi.[^14]
+
+## Sezione 1a:[^15] Progetti nel settore idroelettrico e piani direttori cantonali
+
+###### Art. 7a
+
+<sup>1</sup> Per il rilascio di concessioni o di autorizzazioni per impianti idroelettrici non è necessaria la definizione delle sezioni di corsi d’acqua adeguate di cui all’articolo 10 LEne. I progetti con ripercussioni considerevoli sul territorio e sull’ambiente continuano a necessitare, come finora, di una base nel piano direttore (art. 8 cpv. 2 della legge del 22 giugno 1979[^16] sulla pianificazione del territorio).
+
+<sup>2</sup> Gli impianti idroelettrici privi di ripercussioni considerevoli sul territorio e sull’ambiente non necessitano di una base nel piano direttore, anche se sono considerati di interesse nazionale.
 
 ## Sezione 2: Interesse nazionale
 
@@ -138,10 +146,21 @@ I nuovi impianti idroelettrici sono considerati di interesse nazionale se presen
 
 <sup>2</sup>
 
-Gli impianti idroelettrici esistenti sono considerati di interesse nazionale se attraverso l’ampliamento o il rinnovamento:
+Gli impianti idroelettrici esistenti sono considerati di interesse nazionale se:
 
 - a. raggiungono una produzione media prevista di almeno 10 GWh all’anno; oppure
-- b. raggiungono una produzione media prevista di almeno 5 GWh all’anno e presentano una durata di invaso di almeno 400 ore a piena potenza.
+- b. raggiungono una produzione media prevista di almeno 5 GWh all’anno e una durata di invaso di almeno 400 ore a piena potenza.[^17]
+
+<sup>2bis</sup> Gli impianti idroelettrici esistenti che vengono rinnovati o ampliati mantengono l’interesse nazionale anche se i valori soglia secondo il capoverso 2 sono raggiunti solo prima o dopo il rinnovamento o l’ampliamento.[^18]
+
+<sup>2ter</sup>
+
+Se un ampliamemto o un rinnovamento causa un nuovo grave pregiudizio a un oggetto di importanza nazionale inserito in un inventario federale secondo l’articolo 5 capoverso 1 della legge federale del 1° luglio 1966[^19] sulla protezione della natura e del paesaggio (LPN) o una deroga agli scopi di protezione di un biotopo di importanza nazionale secondo l’articolo 18*a* LPN, l’impianto idroelettrico è considerato di interesse nazionale se, oltre ai valori soglia secondo il capoverso 2, sono soddisfatte le seguenti condizioni:
+
+- a. nel caso di un ampliamento viene aumentata la potenza, la produzione o la durata di invaso di almeno il 20 per cento o di 10 GWh;
+- b. nel caso di un rinnovamento viene evitata la perdita di almeno il 20 per cento della produzione o della durata di invaso o di almeno 10 GWh.[^20]
+
+<sup>2quater</sup> Le centrali ad accumulazione esistenti i cui bacini di accumulo vengono ampliati sono di interesse nazionale se la capacità di ritenuta aggiuntiva del lago è di almeno 10 GWh.[^21]
 
 <sup>3</sup> Se la produzione media prevista è compresa tra 10 e 20 GWh all’anno per i nuovi impianti idroelettrici e tra 5 e 10 GWh all’anno per gli impianti idroelettrici esistenti, il requisito della durata di invaso si riduce in maniera lineare.
 
@@ -160,7 +179,7 @@ Per valutare se un impianto eolico è di interesse nazionale è possibile consid
 
 <sup>3</sup> Gli impianti eolici e i parchi eolici esistenti sono considerati di interesse nazionale se attraverso il loro ampliamento o rinnovamento si raggiunge una produzione media prevista di almeno 20 GWh all’anno.
 
-## Sezione 3:[^15] Costruzioni e impianti non soggetti ad autorizzazione edilizia
+## Sezione 3:[^22] Costruzioni e impianti non soggetti ad autorizzazione edilizia
 
 ###### Art. 9a
 
@@ -185,7 +204,7 @@ I produttori di energia secondo l’articolo 15 LEne e i gestori di rete stabili
 
 <sup>2</sup> I produttori sono tenuti a prendere a proprie spese provvedimenti volti a evitare perturbazioni tecniche al punto di raccordo alla rete.
 
-<sup>3</sup> Se il capoverso 2 è soddisfatto, i gestori di rete sono tenuti a raccordare gli impianti al punto di raccordo alla rete più conveniente dal punto di vista tecnico ed economico e in modo tale da assicurare l’immissione e il prelievo di energia. Il produttore sostiene i costi per la costruzione delle necessarie linee di raccordo fino al punto di raccordo alla rete nonché i costi di trasformazione eventualmente necessari. Per il rimborso delle spese relative al necessario potenziamento della rete si applica l’articolo 22 capoverso 3 OAEl[^16].
+<sup>3</sup> Se il capoverso 2 è soddisfatto, i gestori di rete sono tenuti a raccordare gli impianti al punto di raccordo alla rete più conveniente dal punto di vista tecnico ed economico e in modo tale da assicurare l’immissione e il prelievo di energia. Il produttore sostiene i costi per la costruzione delle necessarie linee di raccordo fino al punto di raccordo alla rete nonché i costi di trasformazione eventualmente necessari. Per il rimborso delle spese relative al necessario potenziamento della rete si applica l’articolo 22 capoverso 3 OAEl[^23].
 
 ###### Art. 11 Elettricità da ritirare e da rimunerare
 
@@ -211,7 +230,7 @@ Il gestore di rete deve ritirare e rimunerare:
 
 <sup>1</sup> La potenza di un impianto fotovoltaico si misura in base alla potenza di punta normalizzata in corrente continua del generatore solare.
 
-<sup>2</sup> La potenza di un impianto idroelettrico si riferisce alla potenza meccanica lorda media. Per il suo calcolo si applica l’articolo 51 della legge del 22 dicembre 1916[^17] sulle forze idriche.
+<sup>2</sup> La potenza di un impianto idroelettrico si riferisce alla potenza meccanica lorda media. Per il suo calcolo si applica l’articolo 51 della legge del 22 dicembre 1916[^24] sulle forze idriche.
 
 <sup>3</sup> La potenza degli impianti a biomassa, eolici e geotermici si misura in base alla potenza nominale del generatore elettrico.
 
@@ -221,11 +240,11 @@ Il gestore di rete deve ritirare e rimunerare:
 
 <sup>1</sup> Il luogo di produzione è il fondo su cui è ubicato l’impianto di produzione.
 
-<sup>2</sup> Sono considerati luogo di produzione anche i fondi contigui dei quali almeno uno confinante con il fondo su cui è ubicato l’impianto di produzione. I fondi separati gli uni dagli altri unicamente da una strada, una ferrovia o un corso d’acqua, con riserva dell’approvazione del rispettivo proprietario del fondo valgono ugualmente come contigui.[^18]
+<sup>2</sup> Sono considerati luogo di produzione anche i fondi contigui dei quali almeno uno confinante con il fondo su cui è ubicato l’impianto di produzione. I fondi separati gli uni dagli altri unicamente da una strada, una ferrovia o un corso d’acqua, con riserva dell’approvazione del rispettivo proprietario del fondo valgono ugualmente come contigui.[^25]
 
 <sup>3</sup> È considerata utilizzata nel luogo di produzione soltanto l’elettricità che tra l’impianto di produzione e il consumo non ha utilizzato la rete di distribuzione del gestore di rete.
 
-###### Art. 15[^19] Requisito per il raggruppamento ai fini del consumo proprio
+###### Art. 15[^26] Requisito per il raggruppamento ai fini del consumo proprio
 
 <sup>1</sup> Il raggruppamento ai fini del consumo proprio è ammesso se la potenza di produzione dell’impianto o degli impianti è pari ad almeno il 10 per cento della potenza allacciata del raggruppamento.
 
@@ -244,13 +263,15 @@ Il proprietario fondiario addebita ai singoli locatari e affittuari i seguenti c
   - 1. i costi del capitale computabili dell’impianto,
   - 2. i costi per l’esercizio e la manutenzione dell’impianto;
 - b. i costi per l’elettricità acquistata esternamente; e
-- c. i costi per la misurazione interna, la fornitura dei dati, l’amministrazione e la contabilizzazione.[^20]
+- c. i costi per la misurazione interna, la fornitura dei dati, l’amministrazione e la contabilizzazione.[^27]
 
-<sup>1bis</sup> I costi di cui al capoverso 1 lettere a e b vengono addebitati in funzione del consumo; i costi di cui al capoverso 1 lettera c possono essere addebitati in funzione del consumo o proporzionalmente.[^21]
+<sup>1bis</sup> I costi di cui al capoverso 1 lettere a e b vengono addebitati in funzione del consumo; i costi di cui al capoverso 1 lettera c possono essere addebitati in funzione del consumo o proporzionalmente.[^28]
 
 <sup>2</sup> I costi del capitale computabili non possono superare l’aliquota adeguata per gli interessi e l’ammortamento dell’investimento.
 
-<sup>3</sup> I costi interni di cui al capoverso 1 lettere a e c addebitati ai locatari non possono superare i costi del prodotto elettrico standard esterno che essi pagherebbero se non facessero parte del raggruppamento. Se tali costi interni sono inferiori ai costi di questo prodotto elettrico standard esterno, il proprietario fondiario può addebitare ai locatari a titolo aggiuntivo al massimo la metà del risparmio conseguito.[^22]
+<sup>2bis</sup> Se un soggetto terzo si assume il finanziamento dell’impianto e a tale scopo ricorre a capitale di debito, il proprietario fondiario può scegliere se fatturare i costi del capitale calcolati secondo il capoverso 2 oppure gli interessi passivi effettivamente sostenuti.[^29]
+
+<sup>3</sup> I costi interni di cui al capoverso 1 lettere a e c addebitati ai locatari non possono superare i costi del prodotto elettrico standard esterno che essi pagherebbero se non facessero parte del raggruppamento. Se tali costi interni sono inferiori ai costi di questo prodotto elettrico standard esterno, il proprietario fondiario può addebitare ai locatari a titolo aggiuntivo al massimo la metà del risparmio conseguito.[^30]
 
 <sup>4</sup>
 
@@ -269,7 +290,7 @@ I locatari e gli affittuari possono uscire dal raggruppamento soltanto se:
 
 <sup>6</sup> L’uscita dal raggruppamento deve essere comunicata al proprietario fondiario per scritto con un preavviso di tre mesi e corredata di una motivazione.
 
-<sup>7</sup> I proprietari fondiari a cui spetta l’approvvigionamento elettrico di locatari o affittuari sono esentati dall’obbligo di pubblicazione delle tariffe e dalla tenuta di una contabilità per unità finale di imputazione di cui all’articolo 4 OAEl[^23].
+<sup>7</sup> I proprietari fondiari a cui spetta l’approvvigionamento elettrico di locatari o affittuari sono esentati dall’obbligo di pubblicazione delle tariffe e dalla tenuta di una contabilità per unità finale di imputazione di cui all’articolo 4 OAEl[^31].
 
 ###### Art. 17 Impiego di sistemi di accumulazione di elettricità nei raggruppamenti ai fini del consumo proprio
 
@@ -279,7 +300,7 @@ I locatari e gli affittuari possono uscire dal raggruppamento soltanto se:
 
 <sup>3</sup> I sistemi di accumulazione che possono solo prelevare elettricità dalla rete di distribuzione o solo cedere elettricità alla rete di distribuzione non devono necessariamente disporre di un dispositivo di misurazione separato.
 
-<sup>4</sup> Il gestore di rete deve gestire i dispositivi di misurazione nel punto di misurazione di cui all’articolo 2 capoverso 1 lettera c OAEl[^24] con la modalità basata sul saldo di tutte le fasi.
+<sup>4</sup> Il gestore di rete deve gestire i dispositivi di misurazione nel punto di misurazione di cui all’articolo 2 capoverso 1 lettera c OAEl[^32] con la modalità basata sul saldo di tutte le fasi.
 
 ###### Art. 18 Rapporto con il gestore di rete
 
@@ -287,12 +308,12 @@ I locatari e gli affittuari possono uscire dal raggruppamento soltanto se:
 
 I proprietari fondiari sono tenuti a notificare al gestore di rete con un anticipo di tre mesi:
 
-- a. la costituzione di un raggruppamento ai fini del consumo proprio e i nominativi degli eventuali locatari e affittuari che partecipano a tale raggruppamento nonché del rappresentante del raggruppamento;
+- a.[^33] la costituzione di un raggruppamento ai fini del consumo proprio, il nominativo del rappresentante di questo raggruppamento e dei locatari e affittuari che partecipano a tale raggruppamento e che dopo la costituzione dello stesso non risultano più come consumatori finali;
 - b. lo scioglimento di un raggruppamento;
 - c. l’impiego di un sistema di accumulazione e le relative modalità;
-- d.[^25] il superamento in senso negativo del valore di cui all’articolo 15 capoverso 1.
+- d.[^34] il superamento in senso negativo del valore di cui all’articolo 15 capoverso 1.
 
-<sup>2</sup> I proprietari fondiari sono tenuti a notificare senza indugio al gestore di rete l’eventuale uscita dal raggruppamento di un locatario o di un affittuario. Il gestore di rete è tenuto ad accogliere nel servizio universale secondo l’articolo 6 o 7 della legge del 23 marzo 2007[^26] sull’approvvigionamento elettrico (LAEl), entro tre mesi, tale locatario o affittuario.
+<sup>2</sup> I proprietari fondiari sono tenuti a notificare senza indugio al gestore di rete l’eventuale uscita dal raggruppamento di un locatario o di un affittuario. Il gestore di rete è tenuto ad accogliere nel servizio universale secondo l’articolo 6 o 7 della legge del 23 marzo 2007[^35] sull’approvvigionamento elettrico (LAEl), entro tre mesi, tale locatario o affittuario.
 
 <sup>3</sup> Se il proprietario fondiario non è in grado di approvvigionare di elettricità i membri e i partecipanti del raggruppamento, il gestore di rete deve intervenire immediatamente per garantire tale approvvigionamento.
 
@@ -380,7 +401,7 @@ La garanzia per la geotermia è versata previa presentazione della domanda se un
 
 ###### Art. 27 Restituzione
 
-<sup>1</sup> Per la restituzione dei contributi per l’esplorazione geotermica e delle garanzie per la geotermia si applicano per analogia gli articoli 28–30 della legge del 5 ottobre 1990[^27] sui sussidi (LSu).
+<sup>1</sup> Per la restituzione dei contributi per l’esplorazione geotermica e delle garanzie per la geotermia si applicano per analogia gli articoli 28–30 della legge del 5 ottobre 1990[^36] sui sussidi (LSu).
 
 <sup>2</sup> L’UFE può inoltre disporre la restituzione dei contributi per l’esplorazione geotermica, se l’esercizio di un impianto ha prodotto utili tali da dimostrare a posteriori che il contributo non sarebbe stato necessario.
 
@@ -398,9 +419,9 @@ Prima di un utilizzo per altri scopi o di un’alienazione l’UFE deve essere i
 
 ###### Art. 28 Domanda
 
-<sup>1</sup> Il titolare di un impianto idroelettrico può presentare alla competente autorità cantonale una domanda di rimborso dei costi per le misure di cui all’articolo 83*a* della legge federale del 24 gennaio 1991[^28] sulla protezione delle acque (LPAc) o all’articolo 10 della legge federale del 21 giugno 1991[^29] sulla pesca (LFSP).
+<sup>1</sup> Il titolare di un impianto idroelettrico può presentare alla competente autorità cantonale una domanda di rimborso dei costi per le misure di cui all’articolo 83*a* della legge federale del 24 gennaio 1991[^37] sulla protezione delle acque (LPAc) o all’articolo 10 della legge federale del 21 giugno 1991[^38] sulla pesca (LFSP).
 
-<sup>2</sup> Tale domanda va presentata prima di iniziare i lavori o di procedere ad acquisti importanti (art. 26 cpv. 1 LSu[^30]).
+<sup>2</sup> Tale domanda va presentata prima di iniziare i lavori o di procedere ad acquisti importanti (art. 26 cpv. 1 LSu[^39]).
 
 <sup>3</sup> I requisiti della domanda sono disciplinati nell’allegato 3 numero 1.
 
@@ -459,7 +480,7 @@ Dopo il ricevimento della domanda, l’autorità cantonale comunica immediatamen
 
 ###### Art. 34 Applicabilità della legge sui sussidi
 
-Per il resto, si applica per analogia il capitolo 3 LSu[^31].
+Per il resto, si applica per analogia il capitolo 3 LSu[^40].
 
 # Capitolo 6: Supplemento rete
 
@@ -469,7 +490,7 @@ Per il resto, si applica per analogia il capitolo 3 LSu[^31].
 
 <sup>1</sup> Il supplemento rete ammonta a 2,3 ct./kWh.
 
-<sup>2</sup> L’organo d’esecuzione addebita con cadenza almeno trimestrale ai gestori di rete e ai consumatori finali direttamente allacciati alla rete di trasporto il supplemento rete in funzione dell’elettricità prelevata dai consumatori finali e lo versa immediatamente nel Fondo per il supplemento rete.[^32]
+<sup>2</sup> L’organo d’esecuzione addebita con cadenza almeno trimestrale ai gestori di rete e ai consumatori finali direttamente allacciati alla rete di trasporto il supplemento rete in funzione dell’elettricità prelevata dai consumatori finali e lo versa immediatamente nel Fondo per il supplemento rete.[^41]
 
 <sup>3</sup> Se, in base alla regola di cui all’articolo 38 LEne, risulta una modifica del fabbisogno di mezzi di almeno 0,05 ct./kWh, il DATEC presenta al Consiglio federale una domanda di ridefinizione del supplemento rete. In tale domanda indica le modalità con cui il supplemento è presumibilmente ripartito tra i singoli tipi di utilizzo.
 
@@ -494,6 +515,8 @@ L’eventuale diritto del consumatore finale al rimborso è valutato in relazion
 ###### Art. 39 Convenzione sugli obiettivi
 
 <sup>1</sup> Chi intende presentare una domanda di rimborso del supplemento rete deve elaborare, in collaborazione con un terzo incaricato ai sensi dell’articolo 49 capoverso 1 lettera a, una proposta di convenzione sugli obiettivi e sottoporla all’esame dell’UFE al più tardi tre mesi prima della fine dell’anno contabile per il quale intende chiedere il rimborso.
+
+<sup>1bis</sup> La convenzione sugli obiettivi ingloba tutte le misure che presentano una durata di ammortamento non superiore a sei anni. Nel caso di misure infrastrutturali, in particolare misure relative a edifici, a impianti a lunga durata di vita o orientati su diversi prodotti o processi, vale una durata di ammortamento non superiore a dodici anni.[^42]
 
 <sup>2</sup> La convenzione sugli obiettivi ha una durata minima di dieci anni a decorrere dal 1° gennaio. La convenzione deve comprendere interamente ogni anno contabile per il quale è richiesto il rimborso.
 
@@ -555,9 +578,9 @@ Per i consumatori finali di cui all’articolo 39 capoverso 3 secondo periodo LE
 
 <sup>4</sup> L’UFE può richiedere altri giustificativi e documenti oltre a quelli indicati ai capoversi 2 e 3.
 
-###### Art. 43[^33] Plusvalore lordo
+###### Art. 43[^43] Plusvalore lordo
 
-<sup>1</sup> Il plusvalore lordo deve essere determinato sulla base del conto annuale dell’impresa soggetta all’obbligo di tenuta della contabilità e presentazione dei conti conformemente all’articolo 957 capoverso 1 del Codice delle obbligazioni (CO)[^34].
+<sup>1</sup> Il plusvalore lordo deve essere determinato sulla base del conto annuale dell’impresa soggetta all’obbligo di tenuta della contabilità e presentazione dei conti conformemente all’articolo 957 capoverso 1 del Codice delle obbligazioni (CO)[^44].
 
 <sup>2</sup> Se, ai sensi dell’articolo 962 CO, un’impresa ha l’obbligo di allestire un conto in base a una norma contabile riconosciuta, il plusvalore lordo deve essere determinato sulla base di questo conto.
 
@@ -773,7 +796,7 @@ Per la promozione delle seguenti misure costruttive non è necessaria la present
 
 ###### Art. 59 Rendiconto
 
-<sup>1</sup> I Cantoni presentano all’UFE entro il 31 marzo dell’anno successivo un rapporto sullo svolgimento dei programmi promossi attraverso i contributi globali.
+<sup>1</sup> I Cantoni presentano all’UFE entro il 15 marzo dell’anno successivo un rapporto sullo svolgimento dei programmi promossi attraverso i contributi globali.[^45]
 
 <sup>2</sup>
 
@@ -860,6 +883,8 @@ Le domande di contributi globali devono contenere tutte le informazioni e tutti 
 - a. una descrizione del programma di promozione cantonale con l’indicazione delle relative basi giuridiche;
 - b. l’importo del credito cantonale stanziato o richiesto.
 
+<sup>1bis</sup> Eventuali mezzi finanziari di terzi confluiti nel credito cantonale di cui al capoverso 1 lettera b devono essere dichiarati. Questi mezzi devono essere vincolanti, irrevocabili e messi a disposizione su tutto il territorio del Cantone per il programma di promozione cantonale.[^46]
+
 <sup>2</sup>
 
 Le domande di aiuti finanziari per progetti individuali devono contenere tutte le informazioni e tutti i documenti necessari alla verifica delle condizioni legali, tecniche, economiche e d’esercizio, in particolare:
@@ -904,13 +929,13 @@ L’UFE sottopone per parere al Cantone di ubicazione interessato le domande di 
 
 ###### Art. 68
 
-<sup>1</sup> Il DATEC è autorizzato, nell’ambito dell’Agenzia internazionale dell’energia e dell’Agenzia per l’energia nucleare dell’Organizzazione per la cooperazione e lo sviluppo economico, a concludere trattati internazionali di portata limitata in materia di cooperazione nella ricerca energetica ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^35] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Il DATEC è autorizzato, nell’ambito dell’Agenzia internazionale dell’energia e dell’Agenzia per l’energia nucleare dell’Organizzazione per la cooperazione e lo sviluppo economico, a concludere trattati internazionali di portata limitata in materia di cooperazione nella ricerca energetica ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^47] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> Esso può attribuire questa competenza all’UFE e all’Ispettorato federale della sicurezza nucleare.
 
 <sup>3</sup> L’organo d’esecuzione rappresenta la Svizzera in materia di certificati di origine nell’ambito della collaborazione con le corrispondenti autorità partner a livello internazionale, in particolare con l’Association of Issuing Bodies (AIB).
 
-# Capitolo 10: Verifica degli effetti, geodati e trattamento dei dati[^36]
+# Capitolo 10: Verifica degli effetti, geodati e trattamento dei dati[^48]
 
 ###### Art. 69 Monitoraggio
 
@@ -931,7 +956,7 @@ Nell’ambito del monitoraggio l’UFE osserva in particolare i seguenti ambiti:
 
 <sup>3</sup> Se non ricavabili da statistiche federali, l’UFE reperisce i dati necessari per il monitoraggio da altre autorità federali, dai Cantoni e dai Comuni nonché da altre persone giuridiche di diritto pubblico e, nella misura del possibile, rinuncia a svolgere ulteriori rilevamenti diretti. Esso può inoltre accordarsi con gli organi menzionati nell’articolo 56 LEne affinché, nell’ambito dei loro rilevamenti, questi rilevino anche i dati necessari all’adempimento dei suoi compiti di monitoraggio.
 
-###### Art. 69a[^37] Panoramica territoriale degli impianti di produzione dell’elettricità
+###### Art. 69a[^49] Panoramica territoriale degli impianti di produzione dell’elettricità
 
 <sup>1</sup> L’organo d’esecuzione documenta conformemente alle disposizioni dell’UFE tutti gli impianti di produzione dell’elettricità registrati sotto forma di geodati e fornisce i geodati all’UFE.
 
@@ -991,9 +1016,9 @@ I dati personali, inclusi i dati degni di particolare protezione concernenti i p
 
 <sup>1</sup> L’anno contabile corrisponde all’anno civile.
 
-<sup>2</sup> Il conto annuale viene redatto conformemente alle prescrizioni del CO[^38] in materia di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)[^39] della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
+<sup>2</sup> Il conto annuale viene redatto conformemente alle prescrizioni del CO[^50] in materia di tenuta della contabilità commerciale e presentazione dei conti e alle «Raccomandazioni concernenti la presentazione dei conti» (Swiss GAAP FER)[^51] della Fondazione per le raccomandazioni concernenti la presentazione dei conti.
 
-###### Art. 76[^40] Rendiconto
+###### Art. 76[^52] Rendiconto
 
 L’organo d’esecuzione trasmette all’UFE entro il 6 gennaio dell’anno successivo le indicazioni necessarie al rendiconto finanziario dell’Amministrazione federale.
 
@@ -1013,7 +1038,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> L’etichettatura dell’elettricità per contratti di fornitura pluriennali conclusi prima del 1° novembre 2017 può essere effettuata fino all’anno di fornitura 2020 secondo le disposizioni del diritto previgente.
 
-<sup>3</sup> Il mix del fornitore può essere pubblicato per l’anno di fornitura 2018 entro la fine del 2019 secondo l’articolo 4 capoverso 3.[^41]
+<sup>3</sup> Il mix del fornitore può essere pubblicato per l’anno di fornitura 2018 entro la fine del 2019 secondo l’articolo 4 capoverso 3.[^53]
 
 ###### Art. 80 Disposizione transitoria relativa al rimborso del supplemento rete
 
@@ -1100,7 +1125,7 @@ Allegato 1
   La domanda di un contributo per le attività di perforazione può essere presentata soltanto se:
   - a. nell’area in questione è stata effettuata una prospezione;
   - b. è disponibile un rapporto sulla prospezione relativo alla probabilità di individuare un presunto serbatoio geotermico; e
-  - c. il requisito minimo di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^42] sulla promozione della produzione di elettricità generata a partire da energie rinnovabili sarà presumibilmente soddisfatto.
+  - c. il requisito minimo di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^54] sulla promozione della produzione di elettricità generata a partire da energie rinnovabili sarà presumibilmente soddisfatto.
 - 4.2 Domanda
 -
   La domanda deve fornire informazioni su aspetti del progetto tecnici, economici, legali, organizzativi e rilevanti per la sicurezza e la protezione dell’ambiente, in particolare in merito a:
@@ -1148,7 +1173,7 @@ Allegato 1
 ## 5 Geodati
 
 - 5.1 Il richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 5.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^43] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^44] sulla geologia nazionale, swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 5.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^55] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^56] sulla geologia nazionale, swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 5.3 Esso mette a disposizione del pubblico i geodati primari e i geodati primari processati al più tardi entro 24 mesi dalla fine della prospezione ed entro 12 mesi dalla fine delle attività di perforazione.
 
 Allegato 2
@@ -1159,7 +1184,7 @@ Allegato 2
 
 ## 1 Requisiti minimi
 
-- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^45] sulla promozione dell’energia.
+- Le garanzie per la geotermia possono essere prestate soltanto se l’impianto previsto rispetterà presumibilmente i requisiti minimi di cui all’allegato 1.4 numero 3 dell’ordinanza del 1° novembre 2017[^57] sulla promozione dell’energia.
 
 ## 2 Costi d’investimento computabili
 
@@ -1230,12 +1255,12 @@ Allegato 2
 - 3.4.5 Su richiesta, l’UFE accerta se si è in presenza di un successo, un successo parziale o un insuccesso ed eventualmente stabilisce l’ammontare dell’importo da versare in virtù della garanzia per la geotermia. A tal fine esso si orienta ai criteri raccomandati dal gruppo di esperti e al rapporto sui risultati da questo redatto.
 - 3.5 Calcolo dell’importo da versare
 - 3.5.1 In caso di versamento proporzionale l’UFE calcola il relativo importo sulla base di un’analisi del valore attuale netto di tutti gli afflussi e i deflussi di cassa scontati.
-- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’articolo 66 dell’ordinanza del 1° novembre 2017[^46] sulla promozione dell’energia.
+- 3.5.2 I tassi d’interesse calcolatori del capitale si ottengono moltiplicando il capitale necessario all’esercizio per il tasso d’interesse calcolatorio secondo l’articolo 66 dell’ordinanza del 1° novembre 2017[^58] sulla promozione dell’energia.
 
 ## 4 Geodati
 
 - 4.1 Il richiedente fornisce a titolo gratuito a swisstopo e al Cantone di ubicazione, entro al massimo sei mesi dopo il rilevamento effettuato secondo le disposizioni tecniche di swisstopo, i rispettivi geodati.
-- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^47] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^48] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
+- 4.2 Nel quadro degli obiettivi della legge del 5 ottobre 2007[^59] sulla geoinformazione e dell’ordinanza del 21 maggio 2008[^60] sulla geologia nazionale swisstopo può utilizzare ed elaborare questi geodati; lo stesso vale per i Cantoni di ubicazione secondo le rispettive regolamentazioni cantonali.
 - 4.3 Se la garanzia per la geotermia viene versata, swisstopo mette a disposizione del pubblico i geodati primari e i geodati primari processati.
 
 Allegato 3
@@ -1266,7 +1291,7 @@ Allegato 3
 
 -
   L’autorità cantonale competente e l’UFAM valutano la domanda in relazione ai seguenti aspetti:
-  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^49] nonché all’articolo 10 LFSP[^50];
+  - a. adempimento dei requisiti di cui agli articoli 39*a* e 43*a* LPAc[^61] nonché all’articolo 10 LFSP[^62];
   - b. economicità delle misure.
 
 ## 3 Costi computabili
@@ -1305,7 +1330,7 @@ Allegato 5
 
 # Calcolo del plusvalore lordo
 
-Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^51] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
+Per le imprese che soggiacciono alla revisione ordinaria secondo l’articolo 727 capoverso 1 CO[^63] (art. 43 cpv. 1), il plusvalore lordo si calcola nel modo seguente:
 
 - a. secondo il procedimento della sottrazione:
 
@@ -1356,13 +1381,13 @@ Allegato 7
 
 I
 
-L’ordinanza del 7 dicembre 1998[^52] sull’energia è abrogata.
+L’ordinanza del 7 dicembre 1998[^64] sull’energia è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^53]
+...[^65]
 
 [^1]: RS 730.0
 [^2]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
@@ -1375,45 +1400,57 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^9]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
 [^10]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
 [^11]: RS 734.71
-[^12]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
+[^12]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
 [^13]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
 [^14]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3465).
-[^15]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
-[^16]: RS 734.71
-[^17]: RS 721.80
-[^18]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^19]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^20]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^21]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^22]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3465).
+[^15]: Introdotta dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^16]: RS 700
+[^17]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^18]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^19]: RS 451
+[^20]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^21]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^22]: Introdotta dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
 [^23]: RS 734.71
-[^24]: RS 734.71
-[^25]: Introdotta dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^26]: RS 734.7
-[^27]: RS 616.1
-[^28]: RS 814.20
-[^29]: RS 923.0
-[^30]: RS 616.1
-[^31]: RS 616.1
-[^32]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^33]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3465).
-[^34]: RS 220
-[^35]: RS 172.010
-[^36]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
-[^37]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
-[^38]: RS 220
-[^39]: www.fer.ch
-[^40]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
-[^41]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
-[^42]: RS 730.03
-[^43]: RS 510.62
-[^44]: RS 510.624
-[^45]: RS 730.03
-[^46]: RS 730.03
-[^47]: RS 510.62
-[^48]: RS 510.624
-[^49]: RS 814.20
-[^50]: RS 923.0
-[^51]: RS 220
-[^52]: [RU 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 n. II 4889 all. 2 n. 2, 2007 4477 n. IV 19 4525 n. II 4, 2008 1223 all. n. 2, 2009 3473, 2010 809 6125 n. II, 2011 1955 all. n. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 all. n. 2 4593 art. 62 cpv. 2 n. 2, 2014 611 2193 n. II 2229 3683, 2015 1415 4781, 2016 2479 n. II 2729 2871 4617]
-[^53]: Le mod. possono essere consultate alla RU 2017 6889.
+[^24]: RS 721.80
+[^25]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^26]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^27]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^28]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^29]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^30]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3465).
+[^31]: RS 734.71
+[^32]: RS 734.71
+[^33]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^34]: Introdotta dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^35]: RS 734.7
+[^36]: RS 616.1
+[^37]: RS 814.20
+[^38]: RS 923.0
+[^39]: RS 616.1
+[^40]: RS 616.1
+[^41]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^42]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^43]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3465).
+[^44]: RS 220
+[^45]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^46]: Introdotto dal n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 828).
+[^47]: RS 172.010
+[^48]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
+[^49]: Introdotto dal n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
+[^50]: RS 220
+[^51]: www.fer.ch
+[^52]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6121).
+[^53]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 913).
+[^54]: RS 730.03
+[^55]: RS 510.62
+[^56]: RS 510.624
+[^57]: RS 730.03
+[^58]: RS 730.03
+[^59]: RS 510.62
+[^60]: RS 510.624
+[^61]: RS 814.20
+[^62]: RS 923.0
+[^63]: RS 220
+[^64]: [RU 1999 207; 2002 181, 3005 II; 2004 4709; 2006 2411 n. II, 4889 all. 2 n. 2; 2007 4477 n. IV 19, 4525 n. II 4; 2008 1223 all. n. 2; 2009 3473; 2010 809, 6125 n. II; 2011 1955 all. n. 2, 3477, 4067, 4799; 2012 607, 4555; 2013 3631, 4479 all. n. 2, 4593 art. 62 cpv. 2 n. 2; 2014 611, 2193 n. II, 2229, 3683; 2015 1415, 4781; 2016 2479 n. II 2729, 2871, 4617]
+[^65]: Le mod. possono essere consultate alla RU 2017 6889.
