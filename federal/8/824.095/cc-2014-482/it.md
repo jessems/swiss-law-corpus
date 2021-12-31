@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordinanza del 20 agosto 2014 sul sistema d'informazione del servizio civile"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-482-20210401-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-482-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul sistema d’informazione del servizio civile
 
-del 20 agosto 2014 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 20 agosto 2014 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -250,7 +250,7 @@ Allegato
 | 4. Data di nascita | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 5. Attinenza | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 6. Cantone d’origine | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
-| 7. Numero di assicurato AVS | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
+| 7. Numero AVS | A | A | A |  | A | A | A | A | A | A | A |  |  | A | B | B |  |  |  |  |  |
 | 1.2 Iscrizione e registrazione della domanda |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 8. Cognome | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 9. Nome | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
@@ -258,7 +258,7 @@ Allegato
 | 11. Data di nascita | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 12. Attinenza | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 13. Cantone d’origine | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
-| 14. Numero di assicurato AVS | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
+| 14. Numero AVS | A | A | B |  | A | A | B | A | B | A | A |  |  | A | B | A |  |  |  |  |  |
 | 1.3 Dati personali della persona soggetta all’obbligo di prestare servizio civile |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 15. Numero di sistema del richiedente / della persona soggetta all’obbligo di prestare servizio civile | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |
 | 16. Cognome | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
@@ -267,8 +267,8 @@ Allegato
 | 19. Data di nascita | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 20. Attinenza | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 21. Cantone d’origine | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
-| 22. Numero di assicurato AVS vecchio | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
-| 23. Numero di assicurato AVS nuovo | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
+| 22. Numero AVS vecchio | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
+| 23. Numero AVS nuovo | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
 | 24. Attività professionali | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | B | A | A | A | A |  |
 | 25. Campo annotazioni per informazioni e contatti | A | A | B | A | B | A | B | A | B | B | A | A | A |  | B |  |  |  | A |  |  |
 | 26. Lingua di corrispondenza | A | A | B | A | B | A | B | A | B | B | A | A | A | A | B | A | A | A | A | A |  |
