@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "220.3"
 title: "Gesetz über das Handelsregisteramt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/29167/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6149"
 format: "pdf"
 ---
 
 220.3
 Gesetz über das Handelsregisteramt (HRAG)
-vom 07.03.2001 (Fassung in Kraft getreten am 01.01.2009)
+vom 07.03.2001 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Artikel 927 ff. des Obligationenrechts (OR);
@@ -46,7 +46,7 @@ Bundes- oder die kantonale Gesetzgebung einer anderen Behörde übertragen
 werden.
 1)
 
-Heute: Volkswirtschaftsdirektion.
+Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 
 1
 
@@ -54,8 +54,8 @@ Heute: Volkswirtschaftsdirektion.
 
 Handelsregisteramt – G
 
-Sie oder er spricht die Ordnungsbussen im Sinne der Artikel 943 OR und 2
-HRegV aus. Die Beschwerde an die Aufsichtsbehörde bleibt vorbehalten.
+Sie oder er spricht die Bussen im Sinne der Artikel 943 OR und 2 HRegV
+aus. Die Beschwerde an die Aufsichtsbehörde bleibt vorbehalten.
 2
 
 Art. 5
@@ -153,6 +153,7 @@ Beschluss
 14.11.2002
 14.11.2002
 09.10.2008
+06.10.2021
 
 Berührtes Element
 Erlass
@@ -162,6 +163,7 @@ Art. 2
 Art. 3
 Art. 10
 Art. 9
+Art. 4 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -171,6 +173,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.2003
@@ -180,6 +183,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2009
+01.01.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 63 / d 63
@@ -189,6 +193,7 @@ BL/AGS 2001 f 63 / d 63
 2002_120
 2002_120
 2008_118
+2021_120
 
 Inkrafttreten
 01.01.2003
@@ -196,6 +201,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2022
 01.01.2009
 01.01.2003
 
@@ -205,6 +211,7 @@ BL/AGS 2001 f 63 / d 63
 2002_120
 2002_120
 2002_120
+2021_120
 2008_118
 2002_120
 
@@ -215,11 +222,13 @@ Erlasstitel
 Art. 1
 Art. 2
 Art. 3
+Art. 4 Abs. 2
 Art. 9
 Art. 10
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -233,6 +242,7 @@ Beschluss
 14.11.2002
 14.11.2002
 14.11.2002
+06.10.2021
 09.10.2008
 14.11.2002
 

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "220.3"
 title: "Gesetz über das Handelsregisteramt"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/29167/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6149"
 format: "pdf"
 ---
 
 220.3
 Loi sur le Service du registre du commerce (LSRC)
-du 07.03.2001 (version entrée en vigueur le 01.01.2009)
+du 07.03.2001 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu les articles 927 et suivants du code des obligations (CO);
@@ -45,11 +45,11 @@ Attributions du ou de la préposé-e
 Le ou la préposé-e exerce toutes les attributions relevant de la tenue du re gistre du commerce qui, aux termes de la législation fédérale ou cantonale, ne
 sont pas du ressort d'une autre autorité.
 2
-Il ou elle inflige les amendes d'ordre conformément aux articles 943 CO et 2
-ORC. Le recours à l'autorité de surveillance est réservé.
+Il ou elle inflige les amendes conformément aux articles 943 CO et 2 ORC.
+Le recours à l'autorité de surveillance est réservé.
 1)
 
-Actuellement: Direction de l'économie et de l'emploi.
+Actuellement: Direction de l'économie, de l'emploi et de la formation professionnelle.
 
 1
 
@@ -158,6 +158,7 @@ Elément touché
 14.11.2002
 14.11.2002
 09.10.2008
+06.10.2021
 
 Acte
 Titre de l'acte
@@ -166,10 +167,12 @@ Art. 2
 Art. 3
 Art. 10
 Art. 9
+Art. 4 al. 2
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -186,6 +189,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2009
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -196,6 +200,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2022
 01.01.2009
 01.01.2003
 
@@ -208,6 +213,7 @@ BL/AGS 2001 f 63 / d 63
 2002_120
 2002_120
 2008_118
+2021_120
 
 Tableau des modifications – Par article
 Elément touché
@@ -216,12 +222,14 @@ Titre de l'acte
 Art. 1
 Art. 2
 Art. 3
+Art. 4 al. 2
 Art. 9
 Art. 10
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -235,6 +243,7 @@ Adoption
 14.11.2002
 14.11.2002
 14.11.2002
+06.10.2021
 09.10.2008
 14.11.2002
 
@@ -245,5 +254,6 @@ BL/AGS 2001 f 63 / d 63
 2002_120
 2002_120
 2002_120
+2021_120
 2008_118
 2002_120
