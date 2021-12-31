@@ -1,781 +1,266 @@
 ---
 jurisdiction: "GL"
 number: "VIII B/3/3"
-title: "Statuten des Zweckverbandes Kehrichtgebühren Glarnerland (Sackgebühr-Verband)"
+title: "Statuten des Zweckverbandes Abfallentsorgung Glarnerland"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/194194/de"
+version: "2022-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/3/3/versions/2469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7140"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII B/3/3
-Statuten des Zweckverbandes Kehrichtgebühren
-Glarnerland (Sackgebühr-Verband)
-Vom 29. Mai 1991 (Stand 1. Januar 2011)
-
-(Erlassen von der Gründungsversammlung am 29. Mai 1991)
-(Genehmigt vom Regierungsrat am 3. September 1991)
-
-1. Zusammenschluss, Sitz und Zweck
-Art. 1 *
-
-Verbandsbildung
-
-Die Gemeinden des Kantons Glarus (nachfolgend «Verbandsgemeinden»
-genannt) bilden unter der Bezeichnung «Zweckverband Kehrichtgebühren
-Glarnerland» (nachfolgend «Verband» genannt), auf unbestimmte Dauer
-einen Zweckverband mit eigener Rechtspersönlichkeit.
-1
-
-Art. 2
-
-Sitz
-
-Der Sitz des Verbandes befindet sich am jeweiligen Ort der Geschäftsstel le.
-1
-
-Art. 3
-
-Zweck
-
-Die Verbandsgemeinden erheben für die Abfuhr und Verbrennung des Kehrichts einheitliche Gebühren nach dem Verursacherprinzip (Sackgebühr und
-Containergebühr). *
-2
-Der Verband verwaltet die zweckgebundenen Gebühren und rechnet im
-Auftrag der Verbandsgemeinden mit allen Abnehmern, Lieferanten und
-Transporteuren ab. *
-3
-Die Verbandsgemeinden benützen die offiziellen Kehrichtsäcke und Gebührenmarken der Region. Der Verband besorgt deren Einkauf und organisiert deren Verteilung.
-4
-Der Verband sorgt für die gemeinsame Einsammlung und den Transport
-der Siedlungsabfälle zur Kehrichtverbrennungsanlage Niederurnen (KVA)
-und schliesst die entsprechenden Verträge ab. Er regelt unter Berücksichtigung eines Transportkostenausgleichs die Kostenanteile der Verbandsgemeinden. *
-5
-…… *
-1
-
-2. Organisation
-Art. 4
-
-Organe
-
-Die Organe des Verbandes sind:
-a.
-die Abgeordnetenversammlung;
-1
-
-SBE V/2 52
-
-1
-
-VIII B/3/3
-b.
-c.
-Art. 5 *
-
-die Geschäftsstelle;
-die Rechnungsprüfungsstelle.
-Abgeordnetenversammlung
-
-Die Abgeordnetenversammlung setzt sich aus Vertretern (Abgeordneten)
-aller Verbandsgemeinden zusammen.
-2
-Jede Verbandsgemeinde hat drei Abgeordnete. Jeder, resp. jede Abgeordnete hat eine Stimme.
-3
-Die Wahl der Abgeordneten erfolgt durch die Verbandsgemeinden.
-1
-
-Art. 6
-
-Einberufung der Abgeordnetenversammlung
-
-Die Abgeordnetenversammlung tritt auf Einladung des Präsidenten/der
-Präsidentin oder auf Antrag einer Verbandsgemeinde jährlich, aber mindestens einmal, zwischen dem 15. April und 15. Juni zusammen.
-2
-Die Abgeordnetenversammlungen sind unter Angabe der Traktanden mindestens 30 Tage zum Voraus anzukünden.
-3
-Anträge von Gemeinden zuhanden der ordentlichen Abgeordnetenversammlung müssen bis spätestens am 31. Januar schriftlich bei der Geschäftsstelle eingereicht werden.
-4
-Der Führer/die Führerin der Geschäftsstelle (Geschäftsführer/-in) nimmt an
-den Abgeordnetenversammlungen mit beratender Stimme teil. Die Abgeordnetenversammlung kann zu ihren Beratungen auch Sachverständige beiziehen.
-1
-
-Art. 7
-
-Zuständigkeit der Abgeordnetenversammlung
-
-Die Abgeordnetenversammlung ist zuständig für alle Aufgaben, die in diesen Statuten nicht ausdrücklich der Geschäfts- oder der Rechnungsprüfungsstelle zugewiesen werden.
-2
-Sie ist insbesondere zuständig für: *
-a.
-Wahl des Präsidenten/der Präsidentin und des Vizepräsidenten/
-der Vizepräsidentin (Art. 9);
-b.
-Wahl des Geschäftsführers oder der Geschäftsführerin (Art. 9);
-c.
-Wahl der Rechnungsprüfungsstelle (Art. 12);
-d.
-Genehmigung von Budget, Rechnung und Jahresbericht;
-e.
-Genehmigung des Protokolls;
-f.
-verbandsinterne Festsetzung der Entsorgungsgebühren (Art. 15);
-g.
-Genehmigung von Informationskampagnen;
-h.
-Festlegung der von den Verbandsgemeinden zu zahlenden Vorschüsse (Art. 17);
-i.
-Änderung der Verbandsstatuten unter Vorbehalt der Zustimmung
-der Verbandsgemeinden;
-j.
-Aufsicht über die Geschäftsstelle;
-k.
-Neuaufnahme und Ausschluss von Gemeinden (Art. 19);
-1
-
-2
-
-VIII B/3/3
-Auflösung des Verbandes;
-Festlegung der Bedingungen für den Transportkostenausgleich
-nach den Grundsätzen von Artikel 16;
-Ausgaben, welche die Kompetenzen der Geschäftsleitung übersteigen bis maximal 250'000 Franken einmalig und 50'000 Franken
-wiederkehrend, für welche die Zustimmung der Gemeinden notwendig ist. Für höhere Ausgaben sind die Gemeinden zuständig.
-
-l.
-m
-n.
-
-Art. 8
-
-Beschlussfähigkeit, Beschlussfassung
-
-Die Abgeordnetenversammlung ist beschlussfähig, wenn die Mehrheit der
-Abgeordneten anwesend ist.
-2
-Bei Wahlen und Abstimmungen entscheidet die einfache Mehrheit der abgegebenen Stimmen. Für Statutenänderungen, Ausschlüsse von Verbandsgemeinden und Auflösung des Verbandes ist die Zwei-Drittel-Mehrheit der
-Anwesenden erforderlich. Bei Statutenänderungen bleibt die Zustimmung
-der Verbandsgemeinden vorbehalten.
-1
-
-Art. 9 *
-
-Geschäftsstelle
-
-Ausführendes Organ ist die Geschäftsstelle. Sie setzt sich aus dem Präsidenten bzw. Vizepräsidenten der Abgeordnetenversammlung, dem Geschäftsführer und einem Mitglied des Departements Bau und Umwelt mit
-beratender Stimme zusammen.
-2
-Die Amtsdauer von Präsident, Vizepräsident und Geschäftsführer entspricht derjenigen für die kantonalen Behördenmitglieder (Art. 78 Abs. 1 und
-2 Kantonsverfassung)1).
-1
-
-Art. 10 *
-
-Zuständigkeit der Geschäftsstelle
-
-In die Zuständigkeit der Geschäftsstelle fallen:
-a.
-Vollzug der Beschlüsse der Abgeordnetenversammlung;
-b.
-Erstellung von Budget, Jahresrechnung und Jahresbericht;
-c.
-Führung der Verbandsrechnung;
-d.
-Organisation von Sitzungen der Abgeordnetenversammlung;
-e.
-Protokollführung an den Abgeordnetenversammlungen;
-f.
-Beschlussfassung über neue Ausgaben bis höchstens 5000 Franken im Einzelfall bzw. im Geschäftsjahr insgesamt höchstens
-10'000 Franken;
-g.
-Vertretung des Verbandes nach aussen;
-h.
-alljährliche Anpassung der Transportkosten im Rahmen der Transportverträge;
-i.
-Entscheid über Einkauf der Kehrichtsäcke und Marken;
-j.
-Entschädigung der Geschäftsstelle;
-k.
-Abschluss von Transportverträgen.
-1
-
-1)
-
-GS I A /1/1
-
-3
-
-VIII B/3/3
-Art. 11
-
-Zeichnungsberechtigung
-
-Der Verbandspräsident bzw. der Vizepräsident und der Geschäftsführer
-zeichnen für den Verband kollektiv zu zweien.
-1
-
-Art. 12
-
-Rechnungsprüfungsstelle
-
-Der Rechnungsprüfungsstelle obliegt die Kontrolle der Jahresrechnung.
-2
-Mit dieser Aufgabe kann auch eine Treuhandgesellschaft beauftragt werden.
-1
-
-3. Zweckerfüllung
-Art. 13 *
-
-Aufgaben der Gemeinden
-
-Die Verbandsgemeinden sorgen dafür, dass die Standorte der Container
-mit den Kehrichtfahrzeugen problemlos angefahren werden können.
-1
-
-Art. 14 *
-
-Bereitstellung des Kehrichts
-
-Die Bereitstellung des Kehrichts hat in den Verbandsgemeinden wie nachstehend umschrieben zu erfolgen:
-a.
-gebührenpflichtige Kehrichtsäcke in den Grössen 17, 35, 60 und
-110 Liter;
-b.
-Einzelstücke, Sperrgut (Höchstmass: 150 cm Länge, 100 cm Breite, 50 cm Höhe, 15 kg Gewicht) mit einer Sperrgutmarke versehen;
-c.
-Normcontainer für gewerbliche Abfälle, die pro Leerung verrechnet werden, müssen mit einer Plombe versehen sein;
-d.
-Normcontainer für Haushaltabfälle, die nur gebührenpflichtige Säcke enthalten dürfen, werden mit einem blauen Kleber bezeichnet,
-der von der Ketrag AG angebracht wird.
-1
-
-Art. 15
-
-Gebühren
-
-Die Kehrichtgebühren sind so zu bemessen, dass alle Kosten im Zusammenhang mit der Abfuhr und Verbrennung des Kehrichts gedeckt werden
-können.
-2
-Allfällige Rechnungsüberschüsse sind in eine Reserve für künftige Ausgaben oder Investitionen einzulegen.
-1
-
-Art. 16
-
-Transportkostenausgleich
-
-Die Kosten für die Sammlung und den Transport des Siedlungsabfalls zur
-KVA sind für alle Gemeinden im Sinne eines solidarischen Transportkostenausgleichs anzugleichen. *
-1
-
-4
-
-VIII B/3/3
-Diejenigen Verbandsgemeinden, bei denen nur einmal wöchentlich eine
-Kehrichtabfuhr durchgeführt wird, erhalten jährlich die Differenz der Transportkosten zur zweimal wöchentlich durchgeführten Kehrichtabfuhr zurückerstattet. *
-2
-
-Art. 17
-
-Defizitdeckung
 
-Wenn in einer Jahresrechnung grössere Fehlbeträge auftreten, so haben
-die Verbandsgemeinden rückzahlbare Vorschüsse zu leisten. Diese sind proportional zur Bevölkerungszahl der Verbandsgemeinden festzulegen.
-1
+Statuten des Zweckverbandes Abfallentsorgung Glarnerland
 
-Art. 18
-1
+(ZAG)
 
-Rechnungsjahr
+Vom 10.06.2020 (Stand 01.01.2022)
 
-Das Rechnungsjahr entspricht dem Kalenderjahr.
+(Erlassen von der Delegiertenversammlung am 10. Juni 2020)
 
-4. Mitgliedschaft
-Art. 19
+# 1. Verband
 
-Aufnahme und Ausschluss von Gemeinden
+###### Art. 1 Name, Rechtsnatur, Verbandsgemeinden
 
-Der Beitritt von Gemeinden bedarf der Zustimmung der Abgeordnetenversammlung. Voraussetzung ist, dass die aufzunehmenden Gemeinden Einrichtungen für die Separatsammlungen aufweisen, welche dem Standard der
-Verbandsgemeinden entsprechen, und dass sie die Einführung der Sackgebühr beschlossen haben. Über eine allfällige Einkaufsgebühr entscheidet die
-Abgeordnetenversammlung.
-2
-Verbandsgemeinden, die sich Verbandsbeschlüssen auf Dauer widersetzen
-oder die ihre Kontrollaufgaben ungenügend wahrnehmen, können durch Beschluss der Abgeordnetenversammlung (Art. 8 Abs. 2) ausgeschlossen werden.
-1
+<sup>1</sup> Der Zweckverband Abfallentsorgung Glarnerland (ZAG) ist eine Körperschaft des kantonalen Rechts mit eigener Rechtspersönlichkeit im Sinne des kantonalen Gemeindegesetzes[^1].
 
-Art. 20
+<sup>2</sup> Er besteht aus den drei Gemeinden des Kantons Glarus. Vorbehalten bleibt die Aufnahme von weiteren Gemeinden sowie der Ausschluss oder der Austritt von Verbandsgemeinden (Art. 19 und Art. 20).
 
-Austritt
+###### Art. 2 Sitz
 
-Jede Verbandsgemeinde kann unter Einhaltung einer Kündigungsfrist von
-sechs Monaten aus dem Verband austreten. Die Kündigung muss schriftlich
-erfolgen.
-2
-Erwächst dem Verband aus dem Austritt einer Verbandsgemeinde ein
-nachweisbarer Nachteil, so hat die austretende Gemeinde dem Verband
-eine entsprechende Entschädigung zu leisten.
-1
+<sup>1</sup> Der Sitz des Zweckverbandes befindet sich am jeweiligen Ort des Präsidiums.
 
-5. Schluss- und Übergangsbestimmungen
-Art. 21
+###### Art. 3 Zweck
 
-Liquidationsanteile
+<sup>1</sup> Der Zweck des Verbandes besteht in:
 
-Im Falle einer Auflösung des Verbandes wird ein allfälliger Vorschlag bzw.
-Rückschlag nach Massgabe von Artikel 17 unter den Verbandsgemeinden
-verteilt.
-1
+- a. der Abfuhr des Hauskehrichts im Verbandsgebiet; und
+- b. der einheitlichen Überbindung der Kosten für Sammlung, Transport und Verbrennung des Hauskehrichts auf die Verursacher mittels Gebühren.
 
-5
+<sup>2</sup> Der Verband kann im Auftrag der Verbandsgemeinden die Sammlung und den Transport weiterer Abfallarten organisieren und durchführen.
 
-VIII B/3/3
-Art. 22
+# 2. Zweckerfüllung
 
-Anwendung übergeordneten Rechts
+###### Art. 4 Kernaufgaben des Verbandes
 
-Soweit diese Statuten keine Regelung enthalten, sind die Vorschriften des
-Gesetzes über das Gemeindewesen 1) und die Einführungserlasse zur eidgenössischen Gesetzgebung über den Gewässerschutz und den Umweltschutz2) sinngemäss anzuwenden.
-1
+<sup>1</sup> Der Verband erhebt für die Entsorgung des Kehrichts und für Sperrgut einheitliche Gebühren nach dem Verursacherprinzip (Sack-, Sperrgut- und Containergebühren).
 
-Art. 23
+<sup>2</sup> Er bestimmt die Kostenanteile der Verbandsgemeinden nach Massgabe der in ihrem Gebiet pro Woche durchgeführten Abfuhren.
 
-Rechtsschutz, Streitigkeiten
+###### Art. 5 Zweckerfüllung
 
-Die Anfechtung von Beschlüssen der Abgeordnetenversammlung richtet
-sich nach den einschlägigen kantonalen Verfahrensbestimmungen.
-2
-Im Übrigen entscheidet über Streitigkeiten betreffend die Auslegung dieser
-Statuten der Regierungsrat als Verbandsschiedsgericht. Für das Verfahren
-gelten sinngemäss die Vorschriften des Verwaltungsrechtspflegegesetzes 3).
-3
-Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes über die öffentlich-rechtliche Klage.
-1
+<sup>1</sup> Der Verband bezweckt die Sammlung und den Transport folgender Abfallarten im Siedlungsgebiet nach ökologischen und wirtschaftlichen Kriterien im Rahmen der gesetzlichen Vorgaben sowie die administrative und finanzielle Entlastung der Verbandsgemeinden:
 
-Art. 24
+- a. Hauskehricht einschliesslich Sperrgut (Art. 3 Abs. 1 Bst. a);
+- b. weiterer Abfallarten wie Altglas, Altpapier, Karton und Kunststoffe, usw., wenn die Verbandsgemeinden einen entsprechenden Auftrag erteilen und die Delegiertenversammlung die Annahme des Auftrages beschliesst (Art. 3 Abs. 2).
 
-Inkrafttreten, Beitritt der Gründergemeinden
+<sup>2</sup> Er kann zuhanden der Verbandsgemeinden Beiträge an Einrichtungen leisten, die zur besseren Aufgabenerfüllung des Verbandes dienen (Unter- oder Oberflurbehälter oder andere geeignete gemeinschaftliche Sammelstellen).
 
-Diese Statuten treten unter Vorbehalt der Genehmigung durch den Regierungsrat auf den 1. Januar 1992 in Kraft.
-2
-…… *
-1
+###### Art. 6 Verbandsvorschriften
 
-1)
-2)
-3)
+<sup>1</sup> Die Delegiertenversammlung regelt im Rahmen dieser Statuten die Organisation des Verbandes.
 
-6
+<sup>2</sup> Sie regelt zudem insbesondere:
 
-GS II E/2
-GS VIII B
-GS III G/1
+- a. die Art der Bereitstellung des Hauskehrichts;
+- b. die Schnittstelle zwischen Zweckverband und Gemeinden;
+- c. die Höhe der Sack-, Sperrgut- und Containergebühren (Art. 4 Abs. 1);
+- d. die Gewährung von Beiträgen an die Verbandsgemeinden zur Erstellung zentraler Unter- und Oberflursammelbehälter sowie anderer geeigneter Sammelstellen (Art. 5 Abs. 2).
 
-VIII B/3/3
+<sup>3</sup> Sie erlässt Vorschriften für den Bau von zentralen Unter- oder Oberflursammelstellen.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+###### Art. 7 Ablieferungspflicht und Abnahmeanspruch
 
-Inkrafttreten
+<sup>1</sup> Die Verbandsgemeinden sorgen dafür, dass ihre Bevölkerung dem Zweckverband die Abfälle gemäss den Vorgaben des Verbandes (Art. 6 Abs. 2 Bst. a und b) abliefert.
 
-Element
+<sup>2</sup> Die Verbandsgemeinden haben Anspruch darauf, dass der Zweckverband die Entsorgung der Abfälle gemäss Artikel 4 und 5 Absatz 1 gewährleistet.
 
-Änderung
+# 3. Verbandsorganisation
 
-SBE Fundstelle
+###### Art. 8 Organe
 
-09.06.1993
+<sup>1</sup> Die Organe des Zweckverbandes sind:
 
-09.06.1993
+- a. die Verbandsgemeinden;
+- b. die Delegiertenversammlung;
+- c. die Vorsteherschaft;
+- d. die Verwaltung;
+- e. das Rechnungsprüfungsorgan.
 
-Art. 3 Abs. 4
+## 3.1. Delegiertenversammlung
 
-eingefügt
+###### Art. 9 Zusammensetzung, Stimmrecht
 
-SBE V/5 318
+<sup>1</sup> Die Delegiertenversammlung setzt sich aus Vertretungen aller Gemeinden zusammen.
 
-09.06.1993
+<sup>2</sup> Jede Verbandsgemeinde hat pro 6000 Einwohner, oder einen Bruchteil davon, je einen Delegierten. Massgebend ist die jeweils neueste Volkszählung.
 
-09.06.1993
+<sup>3</sup> Jeder Delegierte hat eine Stimme.
 
-Art. 3 Abs. 5
+<sup>4</sup> Die Verbandsgemeinden wählen nach Massgabe des Gemeindegesetzes und ihrer Gemeindeordnung ihre Delegierten in den Verband.
 
-eingefügt
+<sup>5</sup> Die Stellvertretung der Delegierten regeln die Gemeinden.
 
-SBE V/5 318
+###### Art. 10 Zuständigkeit der Delegiertenversammlung
 
-09.06.1993
+<sup>1</sup> Der Delegiertenversammlung stehen die im Gemeindegesetz vorgesehenen Befugnisse zu, namentlich:
 
-09.06.1993
+- a. die Wahl des Präsidiums und der weiteren Mitglieder der Vorsteherschaft;
+- b. die Wahl des Rechnungsprüfungsorgans;
+- c. die Genehmigung von Jahresbericht und Jahresrechnung der Vorsteherschaft;
+- d. die Genehmigung des Berichts des Rechnungsprüfungsorgans;
+- e. die Genehmigung des Protokolls der Delegiertenversammlung;
+- f. der Erlass der Verbandsvorschriften (Art. 6);
+- g. der Entscheid über die Erfüllung weiterer Aufgaben im Auftrag der Verbandsgemeinden (Art. 5 Abs. 1 Bst. b);
+- h. der Abschluss von Verträgen zwecks Erfüllung der Verbandsaufgaben, welche die Grenzbeträge zu den Kompetenzen der Vorsteherschaft für frei bestimmbare Ausgaben überschreiten (Art. 13 Abs. 2 Bst. f);
+- i. Genehmigung des Budgets;
+- j. die Beschlussfassung über neue bestimmbare Ausgaben, einmalig bis 250 000 Franken und wiederkehrende bis 50 000 Franken, soweit nicht die Vorsteherschaft zuständig ist;
+- k. die Änderung der Statuten unter Vorbehalt der Zustimmung der Stimmberechtigten der Verbandsgemeinden;
+- l. die Aufnahme von weiteren Gemeinden (Art. 19 Abs. 1) unter Vorbehalt der Zustimmung der Stimmberechtigten der Verbandsgemeinden und der Ausschluss von Verbandsgemeinden (Art. 19 Abs. 2);
+- m. die Auflösung des Zweckverbandes (Art. 21) unter Vorbehalt der Zustimmung der Stimmberechtigten der Verbandsgemeinden.
 
-Art. 7 Abs. 2
+<sup>2</sup> Die Delegiertenversammlung kann Rechtsetzungsbefugnisse gemäss Absatz 1 Buchstabe f und Vertragsbefugnisse gemäss Absatz 1 Buchstabe h auf die Vorsteherschaft übertragen. Solche Ermächtigungen müssen auf ein bestimmtes Gebiet beschränkt und nach Zweck und Umfang näher umschrieben sein.
 
-geändert
+###### Art. 11 Einberufung, Durchführung
 
-SBE V/5 318
+<sup>1</sup> Die Delegiertenversammlung tritt auf Einladung der Vorsteherschaft oder auf Verlangen einer Verbandsgemeinde, jährlich aber mindestens einmal, im 2. Quartal, zusammen. Sie ist mindestens 30 Tage im Voraus anzukünden.
 
-09.06.1993
+<sup>2</sup> Sie wird durch das Verbandspräsidium oder, im Verhinderungsfall, durch die Stellvertretung geleitet.
 
-09.06.1993
+<sup>3</sup> Anträge von Gemeinden zuhanden der ordentlichen Delegiertenversammlung müssen bis spätestens am letzten Tag im Februar eines jeden Jahres bei der Vorsteherschaft eingereicht werden.
 
-Art. 10
+<sup>4</sup> Die Anwesenheit von Interessenvertretern an Delegiertenversammlungen bedarf der Zustimmung der einfachen Mehrheit der abgegebenen Stimmen.
 
-totalrevidiert
+<sup>5</sup> Bei Wahlen oder Abstimmungen entscheidet die einfache Mehrheit der abgegebenen Stimmen.
 
-SBE V/5 318
+<sup>6</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die politischen Rechte[^2] und des Gemeindegesetzes über die Durchführung der Gemeindeversammlungen sinngemäss.
 
-09.06.1993
+## 3.2. Vorsteherschaft
 
-09.06.1993
+###### Art. 12 Zusammensetzung und Organisation
 
-Art. 16 Abs. 1
+<sup>1</sup> Die Vorsteherschaft besteht aus dem Präsidium und aus zwei weiteren Mitgliedern sowie einer Fachvertretung des Kantons Glarus mit beratender Stimme. Jede Verbandsgemeinde hat Anrecht auf eine Vertretung in der Vorsteherschaft. Sie kann zu ihren Sitzungen weitere Personen zur Beratung oder zur administrativen Betreuung beiziehen, wie Vertretungen der Verwaltung.
 
-geändert
+<sup>2</sup> Das Präsidium und die Mitglieder dürfen nicht Delegierte sein.
 
-SBE V/5 318
+<sup>3</sup> Die Wahl erfolgt auf die verfassungsmässige Amtsdauer (Art. 78 der Kantonsverfassung[^3]).
 
-09.06.1993
+<sup>4</sup> Mit Ausnahme des Präsidiums konstituiert sich die Vorsteherschaft selber.
 
-09.06.1993
+###### Art. 13 Zuständigkeit der Vorsteherschaft
 
-Art. 16 Abs. 2
+<sup>1</sup> Die Vorsteherschaft ist unter Vorbehalt der Befugnisse der Delegiertenversammlung das Führungsorgan des Verbandes.
 
-eingefügt
+<sup>2</sup> Sie ist namentlich zuständig für:
 
-SBE V/5 318
+- a. das Führen der Verbandsgeschäfte;
+- b. die Vertretung des Verbandes gegen innen und aussen;
+- c. die Vorbereitung der Delegiertenversammlung;
+- d. das Anstellen von Mitarbeitenden;
+- e. den Abschluss von Verträgen zwecks Erfüllung der Verbandsausgaben, im Rahmen der Grenzbeträge zu seinen Kompetenzen für frei bestimmbare Aufgaben (Art. 13 Abs. 2 Bst. f);
+- f. die Beschlussfassung über frei bestimmbare Ausgaben bis höchstens 50 000 Franken einmalig und 10 000 Franken wiederkehrend;
+- g. die Entscheide über Beiträge zur Erstellung zentraler Unter- und Oberflursammelstellen sowie anderer Sammelstellen gemäss Artikel 5 Absatz 2.
 
-23.05.2007
+<sup>3</sup> Die Vorsteherschaft kann einzelne ihrer Befugnisse auf die Verwaltung übertragen.
 
-01.01.2008
+<sup>4</sup> Die Unterschriftenberechtigung besteht kollektiv zu zweien. Die Vorsteherschaft bestimmt die unterschriftenberechtigten Personen.
 
-Art. 1
+## 3.3. Verwaltung
 
-totalrevidiert
+###### Art. 14 Bestand der Verwaltung
 
-SBE X/7 452
+<sup>1</sup> Die Verwaltung besteht aus einer oder mehreren Personen, welche durch einen Arbeitsvertrag angestellt sind.
 
-23.05.2007
+<sup>2</sup> Die Vorsteherschaft kann statt der Beschäftigung von Angestellten geeignete Organisationen mit der Erfüllung von Verwaltungsaufgaben beauftragen.
 
-01.01.2008
+###### Art. 15 Aufgaben und Befugnisse der Verwaltung
 
-Art. 3 Abs. 1
+<sup>1</sup> Der Verwaltung obliegt die operative Aufgabenerfüllung.
 
-geändert
+<sup>2</sup> Sie nimmt die Befugnisse wahr, die ihr von der Vorsteherschaft zugewiesen oder übertragen sind.
 
-SBE X/7 452
+<sup>3</sup> Gegen Entscheide der Verwaltung kann Beschwerde bei der Vorsteherschaft erhoben werden. Im Übrigen sind die Bestimmungen des kantonalen Verwaltungsrechtspflegegesetzes[^4] anwendbar.
 
-23.05.2007
+## 3.4. Rechnungsprüfungsorgan
 
-01.01.2008
+###### Art. 16 Wahlvoraussetzungen, Unvereinbarkeiten, Amtsdauer
 
-Art. 3 Abs. 2
+<sup>1</sup> Als Rechnungsprüfungsorgan amtet eine externe Revisionsstelle, welche die Anforderungen nach dem Revisionsaufsichtsgesetz[^5] erfüllt.
 
-geändert
+<sup>2</sup> Die Leitung und die mit der Revision befassten Personen dürfen im Verband keine andere Funktion ausführen.
 
-SBE X/7 452
+<sup>3</sup> Das Rechnungsprüfungsorgan wird auf die verfassungsmässige Amtsdauer gewählt.
 
-23.05.2007
+# 4. Finanzierung, Finanzhaushalt
 
-01.01.2008
+###### Art. 17 Deckung der Verbandskosten
 
-Art. 3 Abs. 5
+<sup>1</sup> Die Verbandskosten bestehen aus den Aufwendungen für die Eigenleistungen des Verbandes, einschliesslich Administration und Öffentlichkeitsarbeit, sowie aus der Abgeltung der weiteren Träger der Entsorgung (Kehrichtverbrennungsanlage, Transportunternehmen usw.). Sie werden durch die verursachergerechten Entsorgungsgebühren gedeckt.
 
-aufgehoben
+<sup>2</sup> Allfällige Rechnungsüberschüsse sind in eine Reserve für künftige Ausgaben oder Investitionen einzulegen.
 
-SBE X/7 452
+<sup>3</sup> Allfällige Defizite sind durch die Reserve auszugleichen.
 
-23.05.2007
+# 5. Weitere Bestimmungen
 
-01.01.2008
+###### Art. 18 Rechnungsjahr
 
-Art. 5
+<sup>1</sup> Das Rechnungsjahr des Verbandes entspricht dem Standard-Kalenderjahr.
 
-totalrevidiert
+###### Art. 19 Aufnahme und Ausschluss von Gemeinden
 
-SBE X/7 452
+<sup>1</sup> Voraussetzung für die Aufnahme von Gemeinden (Art. 10 Abs. 1 Bst. l Teil 1) ist, dass der Entsorgungsstandard dem der Verbandsgemeinden entspricht.
 
-23.05.2007
+<sup>2</sup> Der Ausschluss einer Verbandsgemeinde (Art. 10 Abs. 1 Bst. l Teil 2) kann beschlossen werden, wenn sich diese auf Dauer Verbandsbestimmungen oder Beschlüssen widersetzt.
 
-01.01.2008
+###### Art. 20 Austritte
 
-Art. 7 Abs. 2
+<sup>1</sup> Jede Verbandsgemeinde kann unter Einhaltung einer Kündigungsfrist von einem Jahr auf Ende eines Rechnungsjahres aus dem Verband austreten.
 
-geändert
+<sup>2</sup> Erwächst dem Verband aus dem Austritt einer Verbandsgemeinde ein nachweisbarer Nachteil, so hat die austretende Gemeinde dem Verband eine angemessene Entschädigung zu leisten.
 
-SBE X/7 452
+###### Art. 21 Auflösung des Zweckverbandes
 
-23.05.2007
+<sup>1</sup> Eine allfällige Auflösung des Verbandes (Art. 10 Abs. 1 Bst. m) erfolgt auf Ende eines Rechnungsjahres.
 
-01.01.2008
+<sup>2</sup> Die Liquidation richtet sich nach den Vorschriften des Gemeindegesetzes. Soweit denselben keine Regelung zu entnehmen ist, gelangen für die Durchführung die Bestimmungen des Schweizerischen Obligationenrechts[^6] über die Auflösung der Aktiengesellschaft sinngemäss zur Anwendung.
 
-Art. 9
+###### Art. 22 Rechtsschutz, Streitigkeiten
 
-totalrevidiert
+<sup>1</sup> Die Entscheide der Vorsteherschaft über Beiträge zur Erstellung zentraler Unter- und Oberflursammelstellen sowie anderer Sammelstellen (Art. 13 Abs. 2 Bst. g) unterliegen dem Beschwerdeverfahren gemäss dem kantonalen Verwaltungsrechtspflegegesetz.
 
-SBE X/7 452
+<sup>2</sup> Im Übrigen ist bei Streitigkeiten über die Anwendung dieser Statuten zunächst eine Schlichtung unter Beizug von Behördenmitgliedern oder Fachpersonen des Kantons anzustreben. Kommt keine Einigung zustande, kann jede Streitpartei zwecks Durchführung des Klageverfahrens (nach dem kantonalen Verwaltungsrechtspflegesetz) an das Verwaltungsgericht gelangen.
 
-23.05.2007
+# 6. Übergangs- und Schlussbestimmungen
 
-01.01.2008
+###### Art. 23 Aufhebung der bisherigen Statuten, Übergangsbestimmung
 
-Art. 10
+<sup>1</sup> Mit dem Inkrafttreten dieser Statuten werden die bisherigen Statuten vom 29. Mai 1991 aufgehoben.
 
-totalrevidiert
+<sup>2</sup> Bis zur Wahl der Verbandsorgane nach diesen Statuten bleiben die Verbandsorgane gemäss den bisherigen Statuten tätig.
 
-SBE X/7 452
+###### Art. 24 Inkrafttreten
 
-23.05.2007
+<sup>1</sup> Diese Statuten treten nach der Zustimmung durch die Delegiertenversammlung und durch die Stimmberechtigten der Verbandsgemeinden sowie der Genehmigung durch den Regierungsrat auf das nächstfolgende Jahr in Kraft.
 
-01.01.2008
+SBE 2023 52
 
-Art. 13
+# Änderungstabelle - Nach Beschluss
 
-totalrevidiert
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 10.06.2020 | 01.01.2022 | Erlass | Erstfassung | SBE 2023 52 |
 
-SBE X/7 452
+# Änderungstabelle - Nach Artikel
 
-23.05.2007
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.06.2020 | 01.01.2022 | Erstfassung | SBE 2023 52 |
 
-01.01.2008
-
-Art. 14
-
-totalrevidiert
-
-SBE X/7 452
-
-23.05.2007
-
-01.01.2008
-
-Art. 16 Abs. 1
-
-geändert
-
-SBE X/7 452
-
-23.05.2007
-
-01.01.2008
-
-Art. 24 Abs. 2
-
-aufgehoben
-
-SBE X/7 452
-
-05.05.2010
-
-01.01.2011
-
-Art. 5
-
-totalrevidiert
-
-SBE XII
-
-7
-
-VIII B/3/3
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Art. 1
-
-23.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/7 452
-
-Art. 3 Abs. 1
-
-23.05.2007
-
-01.01.2008
-
-geändert
-
-SBE X/7 452
-
-Art. 3 Abs. 2
-
-23.05.2007
-
-01.01.2008
-
-geändert
-
-SBE X/7 452
-
-Art. 3 Abs. 4
-
-09.06.1993
-
-09.06.1993
-
-eingefügt
-
-SBE V/5 318
-
-Art. 3 Abs. 5
-
-09.06.1993
-
-09.06.1993
-
-eingefügt
-
-SBE V/5 318
-
-Art. 3 Abs. 5
-
-23.05.2007
-
-01.01.2008
-
-aufgehoben
-
-SBE X/7 452
-
-Art. 5
-
-23.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/7 452
-
-Art. 5
-
-05.05.2010
-
-01.01.2011
-
-totalrevidiert
-
-SBE XII
-
-Art. 7 Abs. 2
-
-09.06.1993
-
-09.06.1993
-
-geändert
-
-SBE V/5 318
-
-Art. 7 Abs. 2
-
-23.05.2007
-
-01.01.2008
-
-geändert
-
-SBE X/7 452
-
-Art. 9
-
-23.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/7 452
-
-Art. 10
-
-09.06.1993
-
-09.06.1993
-
-totalrevidiert
-
-SBE V/5 318
-
-Art. 10
-
-23.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/7 452
-
-Art. 13
-
-23.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/7 452
-
-Art. 14
-
-23.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/7 452
-
-Art. 16 Abs. 1
-
-09.06.1993
-
-09.06.1993
-
-geändert
-
-SBE V/5 318
-
-Art. 16 Abs. 1
-
-23.05.2007
-
-01.01.2008
-
-geändert
-
-SBE X/7 452
-
-Art. 16 Abs. 2
-
-09.06.1993
-
-09.06.1993
-
-eingefügt
-
-SBE V/5 318
-
-Art. 24 Abs. 2
-
-23.05.2007
-
-01.01.2008
-
-aufgehoben
-
-SBE X/7 452
-
-8
+[^1]: GS II E/2
+[^2]: GS I D/22/2
+[^3]: GS I A/1/1
+[^4]: GS III G/1
+[^5]: SR 221.302
+[^6]: SR 220
