@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Verordnung vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen (Medizinalberufeverordnung, MedBV)"
 short: "MedBV"
 lang: "de"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2007-538-20211101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-538-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 811.112.0
 
-Verordnung<br>über Diplome, Ausbildung, Weiterbildung<br>und Berufsausübung in den<br>universitären Medizinalberufen
+Verordnung <br>über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen
 
-(Medizinalberufeverordnung, MedBV)**[^1]**
+(Medizinalberufeverordnung, MedBV)[^1]
 
-vom 27. Juni 2007 (Stand am 1. November 2021)
+vom 27. Juni 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 5 Absätze 2 und 3, 18 Absatz 3, 25 Absatz 2, 33 Absatz 3, 33*a* Absatz 4, 35 Absatz 1, 36 Absatz 3, 39, 47 Absatz 1, 48 Absatz 2, 50 Absatz 2, 60 und 65 Absatz 2 des Medizinalberufegesetzes vom 23. Juni 2006[^2] (MedBG) sowie auf Artikel 46*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3],[^4]
+gestützt auf die Artikel 5 Absätze 2 und 3, 18 Absatz 3, 25 Absatz 2, 33 Absatz 3, 33*a* Absatz 4, 35 Absatz 1, 36 Absatz 3, 39, 47 Absatz 1, 48 Absatz 2, 50 Absatz 2, 60 und 65 Absatz 2 des Medizinalberufegesetzes vom 23. Juni 2006[^2] (MedBG) <br>sowie auf Artikel 46*a* Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3],[^4]
 
 verordnet:
 
@@ -65,7 +65,7 @@ Die anerkannten ausländischen Diplome und Weiterbildungstitel aus Mitgliedstaat
 
 <sup>2</sup> Diplome werden von der MEBEKO, Ressort Ausbildung, Weiterbildungstitel von der MEBEKO, Ressort Weiterbildung, anerkannt.[^10]
 
-<sup>3–4</sup> ...[^11]
+<sup>3–4</sup> …[^11]
 
 ###### Art. 5[^12] Datenbank der MEBEKO
 
@@ -81,7 +81,7 @@ Die MEBEKO trägt in einer Datenbank die relevanten Daten ein zu:
 - f. den anerkannten ausländischen Weiterbildungstiteln nach Artikel 21 Absatz 1 MedBG;
 - g. den nachgeprüften Weiterbildungstiteln nach Artikel 35 Absatz 1 MedBG;
 - h. den gleichwertigen Weiterbildungstiteln nach Artikel 36 Absatz 3 MedBG;
-- i.[^13] ...
+- i.[^13] …
 
 <sup>2</sup>
 
@@ -91,12 +91,12 @@ Das Sekretariat des Ressorts Ausbildung der MEBEKO erfasst folgende Daten zu den
 - b. Geburtsdatum und Geschlecht;
 - c. Korrespondenzsprache;
 - d. Heimatorte und Nationalitäten;
-- e. Versichertennummer nach Artikel 50*e*Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^14] über die Alters- und Hinterlassenenversicherung;
+- e. AHV-Nummer[^14];
 - f. eine eindeutige Identifikationsnummer für die Medizinalpersonen (GLN[^15]);
 - g. Adresse, Telefonnummer und E-Mail-Adresse;
 - h. die vorhandenen Sprachkenntnisse.
 
-<sup>2bis</sup> ...[^16]
+<sup>2bis</sup> …[^16]
 
 <sup>3</sup>
 
@@ -158,7 +158,7 @@ Die Dauer der Weiterbildung für jeden einzelnen Weiterbildungstitel richtet sic
 
 <sup>2</sup> Die verantwortliche Weiterbildungsorganisation hat das Akkreditierungsgesuch spätestens zwei Jahre vor Ablauf der Geltungsdauer der Akkreditierung einzureichen.[^26]
 
-<sup>3</sup> ...[^27]
+<sup>3</sup> …[^27]
 
 <sup>4</sup> Sobald das Akkreditierungsgesuch vorliegt, nimmt das Akkreditierungsorgan die Fremdevaluation auf.
 
@@ -235,7 +235,7 @@ Eidgenössische und anerkannte ausländische Weiterbildungstitel müssen für di
 
 ###### Art. 13[^36]
 
-###### Art. 14 Berufsausübung für Inhaberinnen und Inhaber von Diplomen und Weiterbildungstiteln aus Nicht-EU-Staaten und aus Nicht‑EFTA-Staaten[^37]
+###### Art. 14 Berufsausübung für Inhaberinnen und Inhaber von Diplomen und Weiterbildungstiteln aus Nicht‑EU-Staaten und aus Nicht‑EFTA-Staaten[^37]
 
 <sup>1</sup>
 
@@ -268,21 +268,21 @@ Die Verordnung vom 17. Oktober 2001[^40] über die Weiterbildung und die Anerken
 
 ###### Art. 17 Änderung bisherigen Rechts
 
-...[^41]
+…[^41]
 
 ###### Art. 18 Übergangsbestimmungen
 
-<sup>1–8</sup> ...[^42]
+<sup>1–8</sup> …[^42]
 
 <sup>9</sup> Die bestandene erste interkantonale Prüfung in Chiropraktik entspricht für die Zulassung zur Weiterbildung gemäss Artikel 19 Absatz 1 MedBG einem entsprechenden eidgenössischen Diplom.
 
 ###### Art. 18a[^43] Übergangsbestimmungen zur Änderung vom 17. November 2010
 
-<sup>1</sup> ...[^44]
+<sup>1</sup> …[^44]
 
 <sup>2</sup> Personen, die vor Inkrafttreten der Änderung vom 17. November 2010 dieser Verordnung einen eidgenössischen Weiterbildungstitel in Allgemeinmedizin oder Innerer Medizin erworben haben, können entweder den bisherigen eidgenössischen Weiterbildungstitel weiter verwenden oder den neuen eidgenössischen Weiterbildungstitel in Allgemeiner Innerer Medizin auf Antrag hin voraussetzungslos erwerben.
 
-<sup>3</sup> ...[^45]
+<sup>3</sup> …[^45]
 
 <sup>4</sup> Personen, die vor der Schaffung der eidgenössischen Weiterbildungstitel in Spital- bzw. Offizinpharmazie einen entsprechenden privatrechtlichen Weiterbildungstitel erworben haben, dürfen sich als Fachapothekerin/Fachapotheker in Spital- bzw. Offizinpharmazie bezeichnen.
 
@@ -316,7 +316,7 @@ Anhang 1
 
 # Weiterbildung für Ärztinnen und Ärzte
 
-## 1. Weiterbildungsbereiche und -dauer nach Artikel 25 <br>der Richtlinie 2005/36/EG[^47]
+## 1. Weiterbildungsbereiche und -dauer nach Artikel 25 der Richtlinie 2005/36/EG[^47]
 
 | Anästhesiologie | 5 Jahre |
 |---|---|
@@ -358,7 +358,7 @@ Anhang 1
 | Medizinische Genetik | 5 Jahre |
 | Medizinische Onkologie | 6 Jahre |
 
-## 2. Weiterbildungsbereich und -dauer nach Artikel 28 <br>der Richtlinie 2005/36/EG
+## 2. Weiterbildungsbereich und -dauer nach Artikel 28 der Richtlinie 2005/36/EG
 
 | Praktische Ärztin oder Praktischer Arzt | 3 Jahre |
 |---|---|
@@ -380,7 +380,7 @@ Anhang 2
 
 # Weiterbildung für Zahnärztinnen und Zahnärzte
 
-## 1. Weiterbildungsbereiche und -dauer nach Artikel 35 <br>der Richtlinie 2005/36/EG[^48]
+## 1. Weiterbildungsbereiche und -dauer nach Artikel 35 der Richtlinie 2005/36/EG[^48]
 
 | Kieferorthopädie | 4 Jahre |
 |---|---|
@@ -398,7 +398,7 @@ Anhang 3
 
 # Weiterbildung für Chiropraktorinnen und Chiropraktoren
 
-## Weiterbildungsbereiche und -dauer in Chiropraktik <br>nach den Artikeln 10–15 der Richtlinie 2005/36/EG[^49]
+## Weiterbildungsbereiche und -dauer in Chiropraktik nach den Artikeln 10–15 der Richtlinie 2005/36/EG[^49]
 
 | Fachchiropraktik | 2½ Jahre |
 |---|---|
@@ -425,33 +425,32 @@ Anhang 5
 
 Es werden folgende Gebühren festgelegt:
 
-| 1. für das eidgenössische Diplom und den Eintrag in die Datenbank der MEBEKO: | Franken |
+|  | Franken |
 |---|---|
+| 1. für das eidgenössische Diplom und den Eintrag in die Datenbank der MEBEKO: |  |
 | a. Erteilung inklusive Ausweis | 500 |
 | b. Duplikat | 150 |
 | c. Faksimile | 500 |
 | d. Diplombestätigung | 50 |
 | e. separate Ausweiserteilung | 50 |
-| 2. für die Anerkennung ausländischer Diplome und den Eintrag in die Datenbank der MEBEKO: | [tab] |
-| a. Verfahren gemäss Artikel 15 Absatz 1 MedBG inklusive Ausweis | <br>800–1000 |
+| 2. für die Anerkennung ausländischer Diplome und den Eintrag in die Datenbank der MEBEKO: |  |
+| a. Verfahren gemäss Artikel 15 Absatz 1 MedBG inklusive Ausweis | 800–1000 |
 | b. Verfahren gemäss Artikel 15 Absatz 4 MedBG | 800–1000 |
 | c. Duplikat | 150 |
 | d. Faksimile | 500 |
 | e. separate Ausweiserteilung | 50 |
-| 2*a*. für die Prüfung von Diplomen und den Eintrag in die Datenbank der MEBEKO gemäss Artikel 33a Absatz 2 MedBG | <br>800–1200 |
+| 2*a*. für die Prüfung von Diplomen und den Eintrag in die Datenbank der MEBEKO gemäss Artikel 33*a* Absatz 2 MedBG | 800–1200 |
 | 3. für die Anerkennung ausländischer Weiterbildungstitel und den Eintrag in die Datenbank der MEBEKO: |  |
 | a. Verfahren gemäss Artikel 21 Absatz 1 MedBG | 800–1000 |
-| b. ... |  |
+| b. … |  |
 | c. Duplikat | 150 |
 | d. Faksimile | 500 |
 | 3*a*. für die Nachprüfung der Berufsqualifikation der Dienstleistungserbringer gemäss Artikel 35 Absatz 1 MedBG |  |
 | a. Erste Meldung | 800–1000 |
 | b. Erneuerung der Meldung | 150 |
-| [tab]3*b*.für die Prüfung der vorhandenen Sprachkenntnisse und deren Eintrag ins Medizinalberuferegister gemäss Artikel 11*c* | <br>50–100 |
-| 4. Ausstellen von Richtlinien-Konformitätsbescheinigungen für eidgenössische Diplome und eidgenössische Weiterbildungstitel | <br>150 |
-| [tab] |  |
-| [tab] |  |
-| 5. für das Ausstellen von Gleichwertigkeitsbescheinigungen nach Artikel 36 Absatz 3 MedBG und den Eintrag in die Datenbank der MEBEKO | <br><br>680–790 |
+| 3*b*. für die Prüfung der vorhandenen Sprachkenntnisse und deren Eintrag ins Medizinalberuferegister gemäss Artikel 11*c* | 50–100 |
+| 4. Ausstellen von Richtlinien-Konformitätsbescheinigungen für eidgenössische Diplome und eidgenössische Weiterbildungstitel | 150 |
+| 5. für das Ausstellen von Gleichwertigkeitsbescheinigungen nach Artikel 36 Absatz 3 MedBG und den Eintrag in die Datenbank der MEBEKO | 680–790 |
 | 6. Verfügungen gemäss Artikel 28 in Verbindung mit Artikel 47 Absatz 2 MedBG | 10 000–50 000 |
 
 [^1]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
@@ -462,23 +461,23 @@ Es werden folgende Gebühren festgelegt:
 [^6]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
 [^7]: SR 0.142.112.681
 [^8]: SR 0.632.31
-[^9]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2421).
+[^9]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2421).
 [^10]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
-[^11]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
+[^11]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
 [^12]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^13]: Eingefügt durch Ziff. I 1 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
-[^14]: SR 831.10
+[^14]: Ausdruck gemäss Anhang Ziff. II 28 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^15]: GLN steht für Global Location Number.
 [^16]: Eingefügt durch Ziff. I 1 der Covid-19-Verordnung eidgenössische Prüfung in Humanmedizin vom 27. Mai 2020, in Kraft vom 28. Mai 2020 bis zum 31. Okt. 2021 (AS 2020 1811).
 [^17]: SR 811.117.3
 [^18]: SR 414.20
-[^19]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^19]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und ‑koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
 [^20]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^21]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^22]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^23]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
 [^24]: SR 414.20
-[^25]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und -koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+[^25]: Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und ‑koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
 [^26]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^27]: Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4651).
 [^28]: Eingefügt durch Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
@@ -489,11 +488,11 @@ Es werden folgende Gebühren festgelegt:
 [^33]: Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
 [^34]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
 [^35]: Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4651).
-[^36]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
+[^36]: Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
 [^37]: Fassung gemäss Ziff. I der V vom 5. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 2705).
 [^38]: Fassung gemäss Ziff. I der V vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 49).
 [^39]: SR 172.041.1
-[^40]: [AS 2002 1189 1403, 2004 3869]
+[^40]: [AS 2002 1189, 1403; 2004 3869]
 [^41]: Die Änderung kann unter AS 2007 4055 konsultiert werden.
 [^42]: Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5419).
 [^43]: Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5419).
