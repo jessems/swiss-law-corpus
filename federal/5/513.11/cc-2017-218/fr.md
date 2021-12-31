@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Ordonnance du 29 mars 2017 sur les structures de l'armée (OStrA)"
 short: "OStrA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-218-20200101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-218-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les structures de l’armée
 
 (OStrA)
 
-du 29 mars 2017 (Etat le 1<sup>er</sup> janvier 2020)
+du 29 mars 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -123,11 +123,13 @@ Annexe 1
 |---|---|---|---|
 | Chef de l’Armée |  |  |  |
 | État-major de l’armée |  |  |  |
+|  |  |  | Instruction opérative |
 | Commandement des Opérations |  |  |  |
 |  | Renseignement militaire |  |  |
 |  | Forces terrestres |  |  |
 |  |  |  | Centre de compétences des systèmes techniques et de conduite |
 |  |  |  | Bataillon d’état-major des Forces terrestres 20 |
+|  |  |  | État-major d’ingénieurs des Forces terrestres |
 |  |  | Brigade mécanisée 1 |  |
 |  |  |  | Bataillon d’état-major de la brigade mécanisée 1 |
 |  |  |  | Bataillon de chars 12 |
@@ -222,6 +224,7 @@ Annexe 1
 |  | Centre de compétences SWISSINT |  |  |
 |  | Commandement des Forces spéciales |  |  |
 |  |  |  | Bataillon d’état-major du commandement des Forces spéciales |
+|  |  |  | Détachement d’engagement 104 (204) des Forces spéciales |
 |  |  |  | Bataillon de grenadiers 20 |
 |  |  |  | Bataillon de grenadiers 30 |
 |  |  |  | Commandement du Centre d’instruction des Forces spéciales |
@@ -242,9 +245,10 @@ Annexe 1
 |  |  |  | Bataillon de logistique sanitaire 81 |
 |  |  |  | Bataillon de support sanitaire 9 |
 |  | Domaine sanitaire |  |  |
+|  | État-major des Affaires sanitaires |  |  |
 | Base d’aide au commandement |  |  |  |
 |  | Brigade d’aide au commandement 41 |  |  |
-|  |  |  | Commandement Systèmes/instruction des cadres/support |
+|  |  |  | Commandement Systèmes/Instruction des cadres/Support |
 |  |  |  | Bataillon d’aide au commandement 41 |
 |  |  |  | Bataillon de quartier général 11 |
 |  |  |  | Bataillon de quartier général 22 |
@@ -257,14 +261,14 @@ Annexe 1
 |  |  |  | Groupe de l’électronique 46 |
 |  |  |  | Groupe de guerre électronique 51 |
 |  |  |  | Groupe de guerre électronique 52 |
+|  |  |  | Bataillon cyber 42 |
 | Commandement de l’Instruction |  |  |  |
 |  |  |  | Commandement du Centre d’instruction de l’armée |
 |  | Formation supérieure des cadres de l’armée |  |  |
-|  |  |  | Instruction opérative |
 |  |  |  | Commandement de l’École d’état-major général |
 |  |  |  | Commandement de l’École centrale |
 |  |  |  | Commandement de l’Académie militaire |
-|  |  |  | Commandement de l’École de sous-officiers de carrière de l’armée |
+|  |  |  | Commandement de l’École des sous-officiers de carrière de l’armée |
 |  | Formation d’application de l’infanterie |  |  |
 |  |  |  | Bataillon d’intervention d’infanterie 104 (204) |
 |  |  |  | Centre de compétences du service alpin de l’armée, y compris groupe de spécialistes de montagne 1 |

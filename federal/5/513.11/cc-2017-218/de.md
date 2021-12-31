@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Verordnung vom 29. März 2017 über die Strukturen der Armee (VSA)"
 short: "VSA"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2017-218-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-218-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Strukturen der Armee
 
 (VSA)
 
-vom 29. März 2017 (Stand am 1. Januar 2020)
+vom 29. März 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -123,11 +123,13 @@ Anhang 1
 |---|---|---|---|
 | Chef der Armee |  |  |  |
 | Armeestab |  |  |  |
+|  |  |  | Operative Schulung |
 | Kommando Operationen |  |  |  |
 |  | Militärischer Nachrichtendienst |  |  |
 |  | Heer |  |  |
 |  |  |  | Kompetenzzentrum Führungs- und Fachsysteme |
 |  |  |  | Heeresstabsbataillon 20 |
+|  |  |  | Ingenieurstab Heer |
 |  |  | Mechanisierte Brigade 1 |  |
 |  |  |  | Mechanisierte Brigade Stabsbataillon 1 |
 |  |  |  | Panzerbataillon 12 |
@@ -222,6 +224,7 @@ Anhang 1
 |  | Kompetenzzentrum SWISSINT |  |  |
 |  | Kommando Spezialkräfte |  |  |
 |  |  |  | Kommando Spezialkräfte Stabsbataillon |
+|  |  |  | Spezialkräfte Bereitschaftsdetachement 104 (204) |
 |  |  |  | Grenadierbataillon 20 |
 |  |  |  | Grenadierbataillon 30 |
 |  |  |  | Kommando Ausbildungszentrum Spezialkräfte |
@@ -241,10 +244,10 @@ Anhang 1
 |  |  |  | Spitalbataillon 75 |
 |  |  |  | Sanitätslogistikbataillon 81 |
 |  |  |  | Sanitätssupportbataillon 9 |
-|  | Bereich Sanität |  |  |
+|  | Stab Sanität |  |  |
 | Führungsunterstützungsbasis |  |  |  |
 |  | Führungsunterstützungsbrigade 41 |  |  |
-|  |  |  | Kommando Systeme/Kaderausbildung/Support |
+|  |  |  | Kommando Systeme/Kaderausbildung/<br>Support |
 |  |  |  | Führungsunterstützungsbataillon 41 |
 |  |  |  | HQ Bataillon 11 |
 |  |  |  | HQ Bataillon 22 |
@@ -255,12 +258,12 @@ Anhang 1
 |  |  |  | Richtstrahlbataillon 21 |
 |  |  |  | Richtstrahlbataillon 32 |
 |  |  |  | Elektronikabteilung 46 |
-|  |  |  | EKF Abteilung 51 |
+|  |  |  | EFK Abteilung 51 |
 |  |  |  | EKF Abteilung 52 |
+|  |  |  | Cyber Bataillon 42 |
 | Kommando Ausbildung |  |  |  |
 |  |  |  | Kommando Ausbildungszentrum der Armee |
 |  | Höhere Kaderausbildung der Armee |  |  |
-|  |  |  | Operative Schulung |
 |  |  |  | Kommando Generalstabsschule |
 |  |  |  | Kommando Zentralschule |
 |  |  |  | Kommando Militärakademie |

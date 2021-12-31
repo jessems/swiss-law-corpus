@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Ordinanza del 29 marzo 2017 sulle strutture dell'esercito (OStrE)"
 short: "OStrE"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2017-218-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-218-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle strutture dell’esercito
 
 (OStrE)
 
-del 29 marzo 2017 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 29 marzo 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -123,11 +123,18 @@ Allegato 1
 |---|---|---|---|
 | Capo dell’esercito |  |  |  |
 | Stato maggiore dell’esercito |  |  |  |
+|  |  |  | Istruzione operativa |
 | Comando Operazioni |  |  |  |
 |  | Servizio informazioni militare |  |  |
 |  | Forze terrestri |  |  |
 |  |  |  | Centro di competenza sistemi di condotta e specialistici |
 |  |  |  | Battaglione di stato maggiore delle Forze terrestri 20 |
+|  |  |  | Stato maggiore di ingegneri delle Forze terrestri |
+|  |  |  | Battaglione di stato maggiore del comando forze speciali |
+|  |  |  | Distaccamento d’intervento delle forze speciali 104 (204) |
+|  |  |  | Battaglione di granatieri 20 |
+|  |  |  | Battaglione di granatieri 30 |
+|  |  |  | Comando del Centro d’istruzione delle forze speciali |
 |  |  | Brigata meccanizzata 1 |  |
 |  |  |  | Battaglione di stato maggiore della brigata meccanizzata 1 |
 |  |  |  | Battaglione di blindati 12 |
@@ -242,6 +249,7 @@ Allegato 1
 |  |  |  | Battaglione della logistica sanitaria 81 |
 |  |  |  | Battaglione di supporto sanitario 9 |
 |  | Ambito sanitario |  |  |
+|  | Stato maggiore sanitario |  |  |
 | Base d’aiuto alla condotta dell’esercito |  |  |  |
 |  | Brigata d’aiuto alla condotta 41 |  |  |
 |  |  |  | Comando Sistemi/Istruzione dei quadri/Supporto |
@@ -257,6 +265,7 @@ Allegato 1
 |  |  |  | Gruppo d’elettronica 46 |
 |  |  |  | Gruppo GE 51 |
 |  |  |  | Gruppo GE 52 |
+|  |  |  | Battaglione ciber 42 |
 | Comando Istruzione |  |  |  |
 |  |  |  | Comando del Centro d’istruzione dell’esercito |
 |  | Istruzione superiore dei quadri dell’esercito |  |  |
@@ -279,6 +288,10 @@ Allegato 1
 |  |  |  | Centro di competenza servizio veterinario e animali dell’esercito, ivi compreso gruppo veterinario e animali dell’esercito 13 |
 |  | Personale dell’esercito |  |  |
 |  |  |  | Comando del reclutamento |
+|  | Formazione superiore dei quadri dell’esercito |  |  |
+|  |  |  | Comando della Scuola di stato maggiore generale |
+|  |  |  | Comando della Scuola centrale |
+|  |  |  | Comando dell’Accademia militare |
 
 Allegato 2
 
