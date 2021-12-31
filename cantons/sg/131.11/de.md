@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3108/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 01.06.2020)
+vom 24.10.1979 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -554,6 +554,10 @@ als Reglement:[^7]
 ###### Art. 49\* Arbeitsräume
 
 <sup>1</sup> Den Mitgliedern des Kantonsrates stehen für die parlamentarische Tätigkeit Arbeitsräume zur Verfügung.
+
+###### Art. 49<sup>bis</sup>\* Zutritt
+
+<sup>1</sup> Zur Wahrung der Sicherheit, zum Schutz der Gesundheit und zur Sicherstellung eines ungestörten Sitzungsbetriebs kann das Präsidium beschliessen, den Zutritt zu den Sitzungen des Kantonsrates und seiner Organe an Auflagen zu knüpfen.
 
 # (2.) II. Verfahren der Kommissionen
 
@@ -1687,6 +1691,7 @@ nGS 14–85
 | Art. 46<sup>bis</sup>, Abs. 1, e<sup>bis</sup>) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 48 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 49 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 49<sup>bis</sup> | eingefügt | 2021-091 | 01.12.2021 | 01.01.2022 |
 | Art. 50, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 50, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 51 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
@@ -2334,6 +2339,7 @@ nGS 14–85
 | 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | eingefügt | 2020-040 |
 | 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, b) | geändert | 2020-040 |
 | 20.05.2020 | 01.06.2020 | Art. 45<sup>bis</sup>, Abs. 2, c) | geändert | 2020-040 |
+| 01.12.2021 | 01.01.2022 | Art. 49<sup>bis</sup> | eingefügt | 2021-091 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
