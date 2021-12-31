@@ -4,8 +4,8 @@ sr: "0.362.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/181"
 title: "Abkommen vom 24. September 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt (mit Anhängen)"
 lang: "de"
-version: "2011-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/181/20110629/de/xml/fedlex-data-admin-ch-eli-cc-2006-181-20110629-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/181/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-181-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,9 +23,9 @@ Von der Bundesversammlung genehmigt am 7. Oktober 2005[^1]
 
 In Kraft getreten durch Notenaustausch am 1. März 2006
 
-(Stand am 29. Juni 2011)
+(Stand am 1. Januar 2022)
 
-Präambel
+*Präambel*
 
 Die Schweizerische Eidgenossenschaft,
 
@@ -329,8 +329,8 @@ Die nach innerstaatlichem Recht für die Verhütung und Bekämpfung von unter Ar
 
 - – die Polizei-, Strafverfolgungs- und Ausländerbehörden der Schweizerischen Eidgenossenschaft;
 - – die Polizei-, Strafverfolgungs- und Ausländerbehörden der Kantone;
-- – die Eidgenössische Zollverwaltung;
-- – die Verwaltungseinheiten[^10] des Nachrichtendienstes des Bundes (NDB), die mit den Aufgaben des ehemaligen Dienstes für Analyse und Prävention (DAP) betraut sind.
+- – die Eidgenössische Zollverwaltung[^10];
+- – die Verwaltungseinheiten[^11] des Nachrichtendienstes des Bundes (NDB), die mit den Aufgaben des ehemaligen Dienstes für Analyse und Prävention (DAP) betraut sind.
 
 Anhang III
 
@@ -381,4 +381,5 @@ Aufgabe des Verbindungsbeamten ist es, die Zusammenarbeit zwischen der Schweiz u
 [^7]: SR 0.732.031
 [^8]: SR 0.311.51
 [^9]: SR 0.311.53
-[^10]: Beschaffung Inland (NDBB-I), Direktionsberiech Auswertung (NDBA), Direktionsbereich Steuerung und Lage (NDBS), Ausländerdienst einschliesslich OIC MELANI (NDBI).
+[^10]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
+[^11]: Beschaffung Inland (NDBB-I), Direktionsberiech Auswertung (NDBA), Direktionsbereich Steuerung und Lage (NDBS), Ausländerdienst einschliesslich OIC MELANI (NDBI).
