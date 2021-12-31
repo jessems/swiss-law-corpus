@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/677"
 title: "Ordinanza generale sugli emolumenti dell' 8 settembre 2004 (OgeEm)"
 short: "OgeEm"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2004-677-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-677-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
 172.041.1
 
-Ordinanza generale sugli emolumenti
+Ordinanza generale<br>sugli emolumenti
 
 (OgeEm)
 
-dell’8 settembre 2004 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+dell’8 settembre 2004 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -30,7 +30,7 @@ ordina:
 
 <sup>2</sup> La riscossione di emolumenti per le decisioni e le prestazioni del Consiglio federale si conforma alla presente ordinanza.
 
-<sup>3</sup> La presente ordinanza non si applica alle prestazioni commerciali accessorie effettuate dalle unità organizzative in concorrenza con privati.
+<sup>3</sup> La presente ordinanza non si applica alle prestazioni commerciali accessorie effettuate dalle unità amministrative in concorrenza con privati.[^2]
 
 <sup>4</sup> Sono fatte salve le normative di diritto speciale. Possono essere emanate deroghe per quanto siano necessarie a un ambito amministrativo.
 
@@ -40,20 +40,22 @@ ordina:
 
 <sup>2</sup> Se più persone hanno congiuntamente occasionato una decisione o domandato una prestazione esse rispondono solidalmente dell’emolumento.
 
-###### Art. 3 Rinuncia alla riscossione degli emolumenti
+###### Art. 3[^3] Nessuna riscossione di emolumenti
 
-<sup>1</sup> L’Amministrazione federale non riscuote emolumenti dagli organi intercantonali, dai Cantoni e dai Comuni per quanto gli stessi concedano il diritto di reciprocità.
-
-<sup>2</sup>
+<sup>1</sup>
 
 È possibile rinunciare alla riscossione degli emolumenti se:
 
 - a. vi è un interesse pubblico preponderante per la decisione o la prestazione; oppure
 - b. si tratta di decisioni o prestazioni che comportano un dispendio irrilevante, segnatamente di semplici informazioni.
 
-###### Art. 4 Base di calcolo degli emolumenti
+<sup>2</sup> L’Amministrazione federale non riscuote emolumenti dagli organi intercantonali, dai Cantoni e dai Comuni per quanto gli stessi concedano il diritto di reciprocità.
 
-<sup>1</sup> Gli emolumenti vengono calcolati in modo che il provento totale dei medesimi non ecceda i costi complessivi di un’unità amministrativa.
+<sup>3</sup> Le unità dell’Amministrazione federale centrale non si fatturano reciprocamente emolumenti.
+
+###### Art. 4 Base di calcolo per i disciplinamenti degli emolumenti[^4]
+
+<sup>1</sup> Il calcolo degli emolumenti è disciplinato in modo che il provento totale dei medesimi non ecceda i costi complessivi di un’unità amministrativa.[^5]
 
 <sup>2</sup>
 
@@ -66,13 +68,17 @@ I costi complessivi si compongono:
 
 <sup>3</sup> L’amministrazione federale delle finanze (AFF) calcola ogni anno i costi diretti di personale e di posti di lavoro dell’Amministrazione federale.
 
-###### Art. 5 Determinazione delle aliquote degli emolumenti
+###### Art. 5 Aliquote nei disciplinamenti degli emolumenti[^6]
 
 <sup>1</sup> Le aliquote degli emolumenti sono stabilite secondo il dispendio di tempo o forfetariamente.
 
 <sup>2</sup> Per la determinazione delle aliquote degli emolumenti vengono presi in considerazione l’interesse pubblico e l’interesse o il tornaconto della persona tenuta a pagarli.
 
 <sup>3</sup> Per le decisioni e le prestazioni di eccezionale entità, particolare difficoltà o urgenza può essere previsto un supplemento di diritto speciale all’aliquota ordinaria dell’emolumento.
+
+###### Art. 5a[^7] Consultazione della Sorveglianza dei prezzi nei disciplinamenti degli emolumenti
+
+Quando prepara proposte volte a emanare o modificare disciplinamenti degli emolumenti, l’unità amministrativa responsabile invita la Sorveglianza dei prezzi a esprimere un parere entro un congruo termine.
 
 ###### Art. 6 Esborsi
 
@@ -129,9 +135,11 @@ L’emolumento è esigibile:
 
 <sup>2</sup> Il termine di pagamento è di trenta giorni a decorrere dall’inizio dell’esigibilità. In casi speciali l’unità amministrativa può prorogare il termine di pagamento.
 
-<sup>3</sup> Trascorso infruttuoso il termine di pagamento, l’unità amministrativa concede alla persona tenuta a pagare l’emolumento, di massima mediante lettera raccomandata, un termine supplementare di 20 giorni, con l’indicazione che alla scadenza di siffatto termine supplementare l’AFF è incaricata della riscossione del credito.
+<sup>3</sup> Trascorso infruttuosamente il termine di pagamento, l’unità amministrativa concede alla persona tenuta a pagare l’emolumento, per scritto o in un’altra forma che consenta la prova per testo, un termine supplementare di 20 giorni. L’unità amministrativa indica alla persona tenuta a pagare l’emolumento che alla scadenza di tale termine l’AFF è incaricata della riscossione del credito.[^8]
 
 <sup>4</sup> Con la fissazione del termine supplementare la persona tenuta a pagare l’emolumento è costituita in mora. L’interesse di mora è del 5 per cento.
+
+<sup>5</sup> Per la fissazione del termine supplementare è possibile prevedere nel disciplinamento degli emolumenti la riscossione di emolumenti per i solleciti. Il loro importo è determinato in base al tempo supplementare impiegato e alle spese di trasmissione.[^9]
 
 ###### Art. 13 Differimento, riduzione e condono
 
@@ -147,7 +155,7 @@ L’unità amministrativa può differire, ridurre o condonare l’emolumento per
 
 ###### Art. 15 Diritto previgente: modifica
 
-…[^2]
+…[^10]
 
 ###### Art. 16 Disposizioni transitorie
 
@@ -158,4 +166,12 @@ Le ordinanze di diritto speciale della Confederazione in materia di emolumenti d
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 [^1]: RS 172.010
-[^2]: La mod. può essere consultata alla RU 2004 4471.
+[^2]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 711).
+[^3]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 711).
+[^4]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 711).
+[^5]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 711).
+[^6]: Nuovo testo giusta il n. I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 711).
+[^7]: Introdotto dal n. I dell’O del 24 nov. 2022, in vigore dal 1° gen. 2021 (RU 2021 711).
+[^8]: Nuovo testo giusta il n. I dell’O del 24 nov. 2022, in vigore dal 1° gen. 2021 (RU 2021 711).
+[^9]: Introdotto dal n. I dell’O del 24 nov. 2022, in vigore dal 1° gen. 2021 (RU 2021 711).
+[^10]: La mod. può essere consultata alla RU 2004 4471.
