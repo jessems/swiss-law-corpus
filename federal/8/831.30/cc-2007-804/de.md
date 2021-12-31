@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)"
 short: "ELG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2007-804-20210101-de-xml-7.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-804-20220101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Ergänzungsleistungen zur Alters-, <br>Hinterlassenen- un
 
 (ELG)
 
-vom 6. Oktober 2006 (Stand am 1. Januar 2021)
+vom 6. Oktober 2006 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -477,22 +477,21 @@ Die folgenden Bestimmungen des AHVG[^80] mit ihren allfälligen Abweichungen vom
 
 - a. das Bearbeiten von Personendaten (Art. 49*a* AHVG[^82]);
 - b. die Datenbekanntgabe (Art. 50*a* AHVG);
-- c. die Versichertennummer (Art. 50*c* AHVG);
-- d. die systematische Verwendung der Versichertennummer als Sozialversicherungsnummer (Art. 50*d* AHVG);
-- e. die Bekanntgabe der Versichertennummer beim Vollzug kantonalen Rechts (Art. 50*f* AHVG);
-- f. die sichernden Massnahmen (Art. 50*g* AHVG).
+- c.[^83] die AHV-Nummer (Art. 50*c*AHVG);
+- d.[^84] die systematische Verwendung der AHV-Nummer (Art. 153*b*–153*i* AHVG);
+- e. und f.[^85] ...
 
 <sup>2</sup> Die Organe nach Artikel 21 Absatz 2 haben durch Abrufverfahren Zugriff auf das zentrale Register der laufenden Leistungen der Zentralen Ausgleichsstelle (Art. 50*b*AHVG).
 
-###### Art. 26a[^83] Datenbekanntgabe an die Migrationsbehörden
+###### Art. 26a[^86] Datenbekanntgabe an die Migrationsbehörden
 
-Zur Prüfung der Voraussetzungen für den Familiennachzug sowie des Anspruchs auf Aufenthalt melden die für die Festsetzung und die Auszahlung der Ergänzungsleistungen zuständigen Organe nach Artikel 97 Absatz 3 Buchstabe d<sup>ter</sup> des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^84] und in Abweichung von Artikel 33 ATSG[^85] den Migrationsbehörden unaufgefordert den Bezug einer jährlichen Ergänzungsleistung nach Artikel 3 Absatz 1 Buchstabe a durch Ausländerinnen und Ausländer. Werden nur Krankheits- und Behinderungskosten nach Artikel 3 Absatz 1 Buchstabe b vergütet, so sind den Migrationsbehörden Fälle grösserer Vergütungen zu melden.
+Zur Prüfung der Voraussetzungen für den Familiennachzug sowie des Anspruchs auf Aufenthalt melden die für die Festsetzung und die Auszahlung der Ergänzungsleistungen zuständigen Organe nach Artikel 97 Absatz 3 Buchstabe d<sup>ter</sup> des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^87] und in Abweichung von Artikel 33 ATSG[^88] den Migrationsbehörden unaufgefordert den Bezug einer jährlichen Ergänzungsleistung nach Artikel 3 Absatz 1 Buchstabe a durch Ausländerinnen und Ausländer. Werden nur Krankheits- und Behinderungskosten nach Artikel 3 Absatz 1 Buchstabe b vergütet, so sind den Migrationsbehörden Fälle grösserer Vergütungen zu melden.
 
-###### Art. 26b[^86] EL-Informationssystem
+###### Art. 26b[^89] EL-Informationssystem
 
-Die Zentrale Ausgleichsstelle nach Artikel 71 AHVG[^87] führt ein Informationssystem zur Bearbeitung von Daten im Bereich Ergänzungsleistungen (EL-Informationssystem), insbesondere um Transparenz über bezogene Ergänzungsleistungen herzustellen und die Stellen nach Artikel 21 Absatz 2 beim Vollzug dieses Gesetzes zu unterstützen.
+Die Zentrale Ausgleichsstelle nach Artikel 71 AHVG[^90] führt ein Informationssystem zur Bearbeitung von Daten im Bereich Ergänzungsleistungen (EL-Informationssystem), insbesondere um Transparenz über bezogene Ergänzungsleistungen herzustellen und die Stellen nach Artikel 21 Absatz 2 beim Vollzug dieses Gesetzes zu unterstützen.
 
-###### Art. 26c[^88] Zugriff mittels Abrufverfahren
+###### Art. 26c[^91] Zugriff mittels Abrufverfahren
 
 <sup>1</sup>
 
@@ -504,7 +503,7 @@ Mittels Abrufverfahren haben Zugriff auf das EL-Informationssystem:
 
 <sup>2</sup> Zur Erfüllung der Aufgaben nach Artikel 18 haben die schweizerische Stiftung Pro Senectute, die schweizerische Vereinigung Pro Infirmis und die schweizerische Stiftung Pro Juventute mittels Abrufverfahren Zugriff auf die Informationen, ob eine Person eine jährliche Ergänzungsleistung bezieht oder in die Berechnung einer solchen eingeschlossen ist und welche Stelle die Ergänzungsleistung ausrichtet.
 
-###### Art. 27[^89]
+###### Art. 27[^92]
 
 ###### Art. 28 Aufsicht des Bundes
 
@@ -520,18 +519,18 @@ Mittels Abrufverfahren haben Zugriff auf das EL-Informationssystem:
 
 ###### Art. 30 Ausschluss des Rückgriffs
 
-Die Artikel 72–75 ATSG[^90] sind nicht anwendbar.
+Die Artikel 72–75 ATSG[^93] sind nicht anwendbar.
 
 ###### Art. 31 Strafbestimmungen
 
 <sup>1</sup>
 
-Sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Strafgesetzbuch[^91] vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
+Sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Strafgesetzbuch[^94] vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
 
 - a. durch unwahre oder unvollständige Angaben oder in anderer Weise von einem Kanton oder einer gemeinnützigen Institution für sich oder eine andere Person eine Leistung auf Grund dieses Gesetzes erwirkt, die ihm oder der anderen Person nicht zukommt;
 - b. durch unwahre oder unvollständige Angaben oder in anderer Weise unrechtmässig einen Beitrag auf Grund dieses Gesetzes erwirkt;
 - c. die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes seine amtliche oder berufliche Stellung zum Nachteil Dritter oder zum eigenen Vorteil missbraucht;
-- d.[^92] die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG[^93]) verletzt.
+- d.[^95] die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG[^96]) verletzt.
 
 <sup>2</sup>
 
@@ -540,24 +539,24 @@ Falls nicht ein Tatbestand gemäss Absatz 1 vorliegt, wird mit Busse bis zu 5000
 - a. in Verletzung der Auskunftspflicht wissentlich unwahre Auskunft erteilt oder die Auskunft verweigert;
 - b. sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht.
 
-<sup>3</sup> Artikel 90 AHVG[^94] findet Anwendung.
+<sup>3</sup> Artikel 90 AHVG[^97] findet Anwendung.
 
 # 5. Kapitel: Verhältnis zum europäischen Recht
 
-###### Art. 32[^95]
+###### Art. 32[^98]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^96] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^99] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^97];
-- b. Verordnung (EG) Nr. 987/2009[^98];
-- c. Verordnung (EWG) Nr. 1408/71[^99];
-- d. Verordnung (EWG) Nr. 574/72[^100].
+- a. Verordnung (EG) Nr. 883/2004[^100];
+- b. Verordnung (EG) Nr. 987/2009[^101];
+- c. Verordnung (EWG) Nr. 1408/71[^102];
+- d. Verordnung (EWG) Nr. 574/72[^103].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^101] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^104] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -576,19 +575,19 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 34 Übergangsbestimmungen
 
-Solange die Kantone die Kosten, welche nach Artikel 14 Absatz 1 vergütet werden können, nicht bezeichnet haben, gelten die Artikel 3–18 der Verordnung vom 29. Dezember 1997[^102] über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen in der am 31. Dezember des Jahres vor dem Inkrafttreten des Bundesgesetzes vom 6. Oktober 2006[^103] über die Schaffung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen gültigen Fassung sinngemäss weiterhin, längstens jedoch für die Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
+Solange die Kantone die Kosten, welche nach Artikel 14 Absatz 1 vergütet werden können, nicht bezeichnet haben, gelten die Artikel 3–18 der Verordnung vom 29. Dezember 1997[^105] über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen in der am 31. Dezember des Jahres vor dem Inkrafttreten des Bundesgesetzes vom 6. Oktober 2006[^106] über die Schaffung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen gültigen Fassung sinngemäss weiterhin, längstens jedoch für die Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
 
 ###### Art. 35 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 19. März 1965[^104] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
+Das Bundesgesetz vom 19. März 1965[^107] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
 
-Datum des Inkrafttreten: 1. Januar 2008[^105]
+Datum des Inkrafttreten: 1. Januar 2008[^108]
 
-# Übergangsbestimmung zur Änderung vom 19. März 2010<sup>[^106]</sup>
+# Übergangsbestimmung zur Änderung vom 19. März 2010<sup>[^109]</sup>
 
-Die Kantone sind befugt, Artikel 21*a*erst mit der Änderung des Systems der Prämienverbilligung nach Artikel 65 Absatz 1 KVG[^107] anzuwenden.
+Die Kantone sind befugt, Artikel 21*a*erst mit der Änderung des Systems der Prämienverbilligung nach Artikel 65 Absatz 1 KVG[^110] anzuwenden.
 
-# Übergangsbestimmungen zur Änderung vom 22. März 2019 <br>(EL-Reform)[^108]
+# Übergangsbestimmungen zur Änderung vom 22. März 2019 <br>(EL-Reform)[^111]
 
 <sup>1</sup> Für Bezügerinnen und Bezüger von Ergänzungsleistungen, für die die EL-Reform insgesamt einen tieferen Betrag der jährlichen Ergänzungsleistungen oder einen Verlust des Anspruchs auf eine jährliche Ergänzungsleistung zur Folge hat, gilt während dreier Jahren ab Inkrafttreten dieser Änderung das bisherige Recht.
 
@@ -596,7 +595,7 @@ Die Kantone sind befugt, Artikel 21*a*erst mit der Änderung des Systems der Pr�
 
 <sup>3</sup> Artikel 11*a* Absätze 3 und 4 gilt nur für Vermögen, das nach Inkrafttreten dieser Änderung verbraucht worden ist.
 
-# Übergangsbestimmung zur Änderung vom 20. Dezember 2019[^109]
+# Übergangsbestimmung zur Änderung vom 20. Dezember 2019[^112]
 
 Für Bezügerinnen und Bezüger von Ergänzungsleistungen, die im Zeitpunkt des Inkrafttretens der Änderung vom 22. März 2019 (EL-Reform) bereits eine jährliche Ergänzungsleistung bezogen haben, gilt Artikel 10 Absatz 1<sup>ter</sup> nach Ablauf der Dreijahresfrist, die in den Übergangsbestimmungen der Änderung vom 22. März 2019 vorgesehen ist.
 
@@ -682,30 +681,33 @@ Für Bezügerinnen und Bezüger von Ergänzungsleistungen, die im Zeitpunkt des 
 [^80]: SR 831.10
 [^81]: SR 830.1
 [^82]: Siehe heute: Art. 49b.
-[^83]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
-[^84]: SR 142.20
-[^85]: SR 830.1
-[^86]: Ursprünglich: Art. 26a. Eingefügt durch Anhang Ziff. 3 des BG vom 17. Juni 2011 (Verbesserung der Durchführung) (AS 2011 4745; BBl 2011 543). Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^87]: SR 831.10
-[^88]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^89]: Aufgehoben durch Anhang Ziff. 3 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^90]: SR 830.1
-[^91]: SR 311.0
-[^92]: Eingefügt durch Ziff. IV des BG vom 6. Okt. 2006, in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^83]: Fassung gemäss Anhang Ziff. 28 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^84]: Fassung gemäss Anhang Ziff. 28 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^85]: Aufgehoben durch Anhang Ziff. 28 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^86]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
+[^87]: SR 142.20
+[^88]: SR 830.1
+[^89]: Ursprünglich: Art. 26a. Eingefügt durch Anhang Ziff. 3 des BG vom 17. Juni 2011 (Verbesserung der Durchführung) (AS 2011 4745; BBl 2011 543). Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^90]: SR 831.10
+[^91]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^92]: Aufgehoben durch Anhang Ziff. 3 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
 [^93]: SR 830.1
-[^94]: SR 831.10
-[^95]: Fassung gemäss Anhang Ziff. 3 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
-[^96]: SR 0.142.112.681
-[^97]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
-[^98]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
-[^99]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^100]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^101]: SR 0.632.31
-[^102]: [AS 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. AS 2007 5823 Ziff. II 9].
-[^103]: AS 2007 5779
-[^104]: [AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2, 1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8]
-[^105]: BRB vom 7. Nov. 2007
-[^106]: AS 2011 3523; BBl 2009 6617 6631
-[^107]: SR 832.10
-[^108]: AS 2020 585; BBl 2016 7465
-[^109]: AS 2020 4525; BBl 2019 4103
+[^94]: SR 311.0
+[^95]: Eingefügt durch Ziff. IV des BG vom 6. Okt. 2006, in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^96]: SR 830.1
+[^97]: SR 831.10
+[^98]: Fassung gemäss Anhang Ziff. 3 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
+[^99]: SR 0.142.112.681
+[^100]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
+[^101]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
+[^102]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^103]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^104]: SR 0.632.31
+[^105]: [AS 1998 239; 2000 81; 2002 3728; 2003 4299; 2004 5399. AS 2007 5823 Ziff. II 9].
+[^106]: AS 2007 5779
+[^107]: [AS 1965 537; 1971 32; 1972 2483 Ziff. III; 1974 1589 Ziff. II; 1978 391 Ziff. II 2; 1985 2017; 1986 699; 1996 2466 Anhang Ziff. 4; 1997 2952; 2000 2687; 2002 701 Ziff. I 6, 3371 Anhang Ziff. 9, 3453; 2003 3837 Anhang Ziff. 4; 2006 979 Art. 2 Ziff. 8]
+[^108]: BRB vom 7. Nov. 2007
+[^109]: AS 2011 3523; BBl 2009 6617 6631
+[^110]: SR 832.10
+[^111]: AS 2020 585; BBl 2016 7465
+[^112]: AS 2020 4525; BBl 2019 4103
