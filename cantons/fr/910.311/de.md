@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.311"
 title: "Verordnung ILFD über die örtlichen Landwirtschaftsverantwortlichen"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.311/versions/6937/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.311/versions/7444/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6416"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung ILFD über die örtlichen Landwirtschaftsverantwortlichen
 
-vom 23.09.2010 (Fassung in Kraft getreten am 01.01.2021)
+vom 23.09.2010 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
 gestützt auf Artikel 9 des Landwirtschaftsgesetzes vom 3. Oktober 2006 (LandwG);
 
-gestützt auf Artikel 2 Bst. c des Ausführungsbeschlusses vom 9. Februar 1971 zur Bundesgesetzgebung über die Tierseuchen (ABTSG);
+gestützt auf Artikel 14 die Tierseuchenverordnung vom 08. April 2014 (TiersV);
 
 beschliesst:
 
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### Art. 7 Behandlung von Personalfragen
 
-<sup>1</sup> Das Generalsekretariat der Direktion (das Generalsekretariat) ist für sämtliche Personalfragen im Zusammenhang mit den Verantwortlichen zuständig.
+<sup>1</sup> Grangeneuve ist für sämtliche Personalfragen im Zusammenhang mit den Verantwortlichen zuständig.
 
 <sup>2</sup> Die Verantwortlichen unterstehen seiner Aufsicht.
 
@@ -74,11 +74,11 @@ beschliesst:
 
 ###### Art. 9 Anstellungsverfahren – Ausschreibung
 
-<sup>1</sup> Freie Stellen von Verantwortlichen und von Stellvertreterinnen oder Stellvertretern werden auf Ersuchen des Generalsekretariats von der oder den Gemeinden des betreffenden Tätigkeitsgebietes ausgeschrieben; das Generalsekretariat entscheidet über die Einzelheiten der Ausschreibung.
+<sup>1</sup> Freie Stellen von Verantwortlichen und von Stellvertreterinnen oder Stellvertretern werden auf Ersuchen von Grangeneuve von der oder den Gemeinden des betreffenden Tätigkeitsgebietes ausgeschrieben; Grangeneuve entscheidet über die Einzelheiten der Ausschreibung.
 
-<sup>2</sup> Nachdem sie die interessierten lokalen Kreise konsultiert haben, übermitteln die Gemeinden alle eingegangenen Bewerbungen mit ihrer Stellungnahme an das Generalsekretariat.
+<sup>2</sup> Nachdem sie die interessierten lokalen Kreise konsultiert haben, übermitteln die Gemeinden alle eingegangenen Bewerbungen mit ihrer Stellungnahme Grangeneuve.
 
-<sup>3</sup> Werden keine Bewerbungen eingereicht, so fragen die Gemeinden geeignete Personen an. Gelingt es ihnen auch auf diesem Weg nicht, Kandidatinnen oder Kandidaten zu finden, so informieren sie das Generalsekretariat, das insbesondere die Einteilung der Gebiete ändern kann.
+<sup>3</sup> Werden keine Bewerbungen eingereicht, so fragen die Gemeinden geeignete Personen an. Gelingt es ihnen auch auf diesem Weg nicht, Kandidatinnen oder Kandidaten zu finden, so informieren sie Grangeneuve, das insbesondere die Einteilung der Gebiete ändern kann.
 
 ###### Art. 10 Anstellungsverfahren – Anstellung
 
@@ -104,26 +104,26 @@ beschliesst:
 
 ###### Art. 14 Entlöhnung und Entschädigung – Allgemeine Aufgaben
 
-<sup>1</sup> Für die allgemeinen Aufgaben werden die Verantwortlichen vom Amt für Landwirtschaft entlöhnt.
+<sup>1</sup> Für die allgemeinen Aufgaben werden die Verantwortlichen von Grangeneuve entlöhnt.
 
 <sup>2</sup> Die global und pauschal berechnete Entlöhnung beträgt:
 
-- a) je landwirtschaftlichen Betrieb, der Direktzahlungen beantragt: Fr. 75
-- b) je landwirtschaftlichen Betrieb ohne Direktzahlungen: Fr. 30
-- c) je Tierhalterin oder Tierhalter ohne landwirtschaftlichen Betrieb: Fr. 30
-- d) je Sömmerungsbetrieb, der Sömmerungsbeiträge beantragt: Fr. 40
+- a) je landwirtschaftlichen Betrieb, der Direktzahlungen beantragt:
+- b) je landwirtschaftlichen Betrieb ohne Direktzahlungen:
+- c) je Tierhalterin oder Tierhalter ohne landwirtschaftlichen Betrieb:
+- d) je Sömmerungsbetrieb, der Sömmerungsbeiträge beantragt:
 
 <sup>3</sup> Alle Auskünfte und Kontrollen im Zusammenhang mit den landwirtschaftlichen Erhebungen sind in dieser Entlöhnung inbegriffen.
 
 <sup>4</sup> …
 
-<sup>5</sup> Werden die Arbeiten nicht korrekt ausgeführt, so kann das Amt für Landwirtschaft die Entlöhnung kürzen.
+<sup>5</sup> Werden die Arbeiten nicht korrekt ausgeführt, so kann Grangeneuve die Entlöhnung kürzen.
 
 ###### Art. 15 Entlöhnung und Entschädigung – Besondere Aufgaben
 
 <sup>1</sup> Die von den Verwaltungseinheiten des Staates angeordneten besonderen Aufgaben werden mit 40 Franken je Stunde entlöhnt. Zudem wird eine Reiseentschädigung gemäss dem Reglement über das Staatspersonal ausbezahlt.
 
-<sup>2</sup> Diese Entlöhnungen und Entschädigungen werden vom Amt für Landwirtschaft ausbezahlt. Sie gehen zulasten des Budgets der Verwaltungseinheit, die den Auftrag erteilt hat.
+<sup>2</sup> Diese Entlöhnungen und Entschädigungen werden von Grangeneuve ausbezahlt. Sie gehen zulasten des Budgets der Verwaltungseinheit, die den Auftrag erteilt hat.
 
 <sup>3</sup> Für die besonderen Aufgaben, die ihnen die Gemeinden übertragen haben, werden die Verantwortlichen und ihre Stellvertreterinnen und Stellvertreter von den Gemeinden nach deren eigenen Tarifen entlöhnt und entschädigt.
 
@@ -159,14 +159,30 @@ beschliesst:
 | 25.10.2021 | Art. 14 Abs. 2, d) | geändert | 01.01.2021 | 2021_132 |
 | 25.10.2021 | Art. 14 Abs. 4 | aufgehoben | 01.01.2021 | 2021_132 |
 | 25.10.2021 | Art. 15 Abs. 1 | geändert | 01.01.2021 | 2021_132 |
+| 26.11.2021 | Ingress | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 7 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 9 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 9 Abs. 2 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 9 Abs. 3 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 14 Abs. 1 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 14 Abs. 5 | geändert | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 15 Abs. 2 | geändert | 01.01.2022 | 2021_161 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.09.2010 | 01.01.2011 | 2010_100 |
+| Ingress | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 7 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 9 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 9 Abs. 2 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 9 Abs. 3 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
+| Art. 14 Abs. 1 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 14 Abs. 2, a) | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
 | Art. 14 Abs. 2, c) | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
 | Art. 14 Abs. 2, d) | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
 | Art. 14 Abs. 4 | aufgehoben | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 14 Abs. 5 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 15 Abs. 1 | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 15 Abs. 2 | geändert | 26.11.2021 | 01.01.2022 | 2021_161 |
