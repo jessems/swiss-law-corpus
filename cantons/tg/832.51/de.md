@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "832.51"
-title: "Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung (befristet vom 1. Januar 2021 bis 31. Dezember 2021)"
+title: "Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung (befristet vom 1. Januar 2022 bis 31. Dezember 2022)"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.51/versions/1914/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.51/versions/2284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18583"
 format: "lexwork"
 ---
 
 832.51
 
-Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung (befristet vom 1. Januar 2021 bis 31. Dezember 2021)
+Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung (befristet vom 1. Januar 2022 bis 31. Dezember 2022)
 
-vom 07.11.2020 (Stand 01.01.2021)
+vom 14.09.2021 (Stand 01.01.2022)
 
-*Beschlossen von den Gesundheitsdirektorinnen und ‑direktoren der Kantone der GDK-Ost (AI, AR, GL, GR, SG, SH, TG und ZH).[^1]*
+*Beschlossen von den Gesundheitsdirektorinnen und -direktoren der Kantone GDK-Ost (AI, AR, GL, GR, SG, SH, TG und ZH).[^1]*
 
 ###### Art. 1 Zweck
 
@@ -27,28 +27,28 @@ vom 07.11.2020 (Stand 01.01.2021)
 
 |  | Bevölkerung[^4] | VZÄ[^5] | zu beziehen (Fr.) | zu zahlen (Fr.) | Netto-Betrag (Fr.) |
 |---|---|---|---|---|---|
-| AI | 16'105 | 0 | 0 | 181'164 | - 181'164 |
-| AR | 55'178 | 69.08 | 621'720 | 620'693 | 1'027 |
-| GL | 40'349 | 26.46 | 238'140 | 453'883 | - 215'743 |
-| GR | 197'888 | 246.57 | 2'219'130 | 2'226'027 | -6'897 |
-| SG | 504'686 | 633.62 | 5'702'580 | 5'677'174 | 25'406 |
-| SH | 81'351 | 54.66 | 491'940 | 915'111 | -423'171 |
-| TG | 273'801 | 244.59 | 2'201'310 | 3'079'966 | -878'656 |
-| ZH | 1'504'346 | 2066.83 | 18'601'470 | 16'922'272 | 1'679'198 |
-|  | 2'673'703 | 3341.81 | 30'076'290 | 30'076'290 | 0 |
+| AI | 16'128 | 0 | 0 | 185'101 | -185'101 |
+| AR | 55'445 | 63.16 | 568'440 | 636'344 | -67'904 |
+| GL | 40'590 | 34 | 306'000 | 465'852 | -159'852 |
+| GR | 199'021 | 244.81 | 2'203'290 | 2'284'169 | -80'879 |
+| SG | 510'734 | 661.22 | 5'950'980 | 5'861'707 | 89'273 |
+| SH | 82'348 | 57.71 | 519'390 | 945'110 | -425'720 |
+| TG | 279'547 | 263.55 | 2'371'950 | 3'208'368 | -836'418 |
+| ZH | 1'539'275 | 2148.1 | 19'332'900 | 17'666'298 | 1'666'602 |
+|  | 2'723'088 | 3472.55 | 31'252'950 | 31'252'950 | 0 |
 
-<sup>2</sup> Die Vereinbarungskantone mit einem negativen Netto-Betrag überweisen diesen bis Ende Oktober 2021 dem Kanton Zürich. Der Kanton Zürich überweist den Vereinbarungskantonen mit einem positiven Netto-Betrag deren Beitrag bis Ende November 2021.
+<sup>2</sup> Die Vereinbarungskantone mit einem negativen Netto-Betrag überweisen diesen bis Ende Oktober 2022 dem Kanton Zürich. Der Kanton Zürich überweist den Vereinbarungskantonen mit einem positiven Netto-Betrag deren Beitrag bis Ende November 2022.
 
-44/2020
+37/2021
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 07.11.2020 | 01.01.2021 | Erstfassung | 44/2020 |
+| Erlass | 14.09.2021 | 01.01.2022 | Erstfassung | 37/2021 |
 
-[^1]: Beitritt des Kantons Thurgau mit RRB Nr. 618/2020 vom 27. Oktober 2020.
+[^1]: Beitritt des Kantons Thurgau mit RRB Nr. 542 vom 14. September 2021.
 [^2]: RB 832.40
 [^3]: Noch nicht in Kraft getreten. Die Vereinbarung tritt erst in Kraft, wenn ihr 18 Kantone beigetreten sind.
-[^4]: Ständige Wohnbevölkerung am 31.12.2017, BFS.
-[^5]: Quelle: Krankhausstatistik BFS 2017.
+[^4]: Ständige Wohnbevölkerung am 31.12.2019, BFS.
+[^5]: Quelle: Krankhausstatistik BFS 2019.
