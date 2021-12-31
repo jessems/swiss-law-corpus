@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Federal Act of 7 October 1983 on the Protection of the Environment (Environmental Protection Act, EPA)"
 short: "EPA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20210101/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Protection of the Environment
 
 (Environmental Protection Act, EPA)
 
-of 7 October 1983 (Status as of 1 January 2021)
+of 7 October 1983 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -831,11 +831,13 @@ The following persons are liable:
 
 <sup>4</sup> Any person who in Switzerland produces substances or organisms that are subject to the tax must declare them.
 
-## Chapter 7[^78] Putting Biogenic Motor and Thermal Fuels into Circulation
+## Chapter 7[^78] Putting Raw Materials and Products into Circulation[^79]
 
-###### Art. 35d
+## Section 1 Biogenic Motor and Thermal Fuels<sup>[^80]</sup>
 
-<sup>1</sup> If a substantial volume of biogenic motor and thermal fuels or mixtures that contain biogenic motor and thermal fuels that do not meet the requirements of Article 12*b* paragraphs 1 and 3 of the Mineral Oil Tax Act of 21 June 1996[^79] are put into circulation, the Federal Council may provide that certain biogenic motor and thermal fuels that it designates may only be put into circulation if they meet specific ecological or social requirements.
+###### Art. 35d<sup>[^81]</sup>
+
+<sup>1</sup> If a substantial volume of biogenic motor and thermal fuels or mixtures that contain biogenic motor and thermal fuels that do not meet the requirements of Article 12*b* paragraphs 1 and 3 of the Mineral Oil Tax Act of 21 June 1996[^82] are put into circulation, the Federal Council may provide that certain biogenic motor and thermal fuels that it designates may only be put into circulation if they meet specific ecological or social requirements.
 
 <sup>2</sup> Ethanol used for thermal purposes is exempted from the authorisation requirement.
 
@@ -843,8 +845,46 @@ The following persons are liable:
 
 The Federal Council shall stipulate the following, taking account of the provisions of the legislation on the mineral oil tax:
 
-- a. the ecological and social requirements that biogenic motor and thermal requiring authorisation must meet;
+- a. the ecological and social requirements that biogenic motor and thermal fuels requiring authorisation must meet;
 - b. the authorisation procedure.
+
+### Section 2<sup>[^83]</sup> Timber and Wood Products and other Raw Materials and Products
+
+###### Art. 35e Requirements for putting into circulation
+
+<sup>1</sup> The putting into circulation for the first time of timber and wood products that have not been harvested or traded in accordance with the regulations of the country of origin is prohibited.
+
+<sup>2</sup> The Federal Council shall lay down the requirements for putting timber and wood products into circulation in line with the rules of the European Union.
+
+<sup>3</sup> In line with international standards, it may impose requirements for putting other raw materials and products into circulation or prohibit their being put into circulation if their cultivation, extraction or production significantly pollutes the environment or significantly jeopardises the sustainable use of natural resources.
+
+###### Art. 35f Duty of care
+
+<sup>1</sup> Any person who puts timber or wood products or other raw materials and products specified by the Federal Council pursuant to Article 35*e*paragraph 3 into circulation for the first time must exercise the required care to ensure that the goods meet the requirements under Article 35*e*.
+
+<sup>2</sup>
+
+The Federal Council regulates:
+
+- a. the nature, content and scope of the duty of care;
+- b. the monitoring of compliance with the duty of care;
+- c. the recognition of organisations that support and verify compliance with the duty of care, and the monitoring of their activities.
+
+<sup>3</sup> It may impose reporting obligations on those who put timber or wood products in circulation for the first time.
+
+<sup>4</sup> It may provide for the return, seizure or forfeiture of timber or wood products and other raw materials and products that it specifies pursuant to Article 35*e* paragraph 3 in cases of infringement of paragraphs 1 and 2 and of Article 35*e*. It may also provide for a ban on the marketing of timber and wood products in particularly serious cases.
+
+###### Art. 35g Traceability and declaration
+
+<sup>1</sup> Traders must document the supplier from which they have obtained timber or wood products and the purchaser to which they have supplied them; the Federal Council may impose a documentation requirement for timber or wood products and other raw materials and products that it specifies pursuant to Article 35*e* paragraph 3.
+
+<sup>2</sup> Any person who supplies timber or wood products to consumers must declare the type of timber and its origin. The Federal Council shall determine the timber and wood products to which this declaration obligation applies.
+
+###### Art. 35h Data processing
+
+<sup>1</sup> The authorities or third parties entrusted with the implementation of this Act or with the control or supervision of its implementation may process personal data, including sensitive personal data relating to administrative or criminal sanctions, in so far as is necessary to implement this section.
+
+<sup>2</sup> The domestic authorities may disclose personal data, including sensitive personal data relating to administrative or criminal sanctions, to foreign authorities and international institutions for the purpose of implementing the provisions of the European Union concerning the putting into circulation of timber and wood products.
 
 # Title 3 Enforcement, Promotional Measures and Procedure
 
@@ -856,7 +896,7 @@ The Federal Council shall stipulate the following, taking account of the provisi
 
 Subject to the reservation of Article 41, the enforcement of this Act is the responsibility of the cantons.
 
-###### Art. 37[^80] Cantonal implementing provisions
+###### Art. 37[^84] Cantonal implementing provisions
 
 Cantonal implementing provisions on disaster prevention (Art. 10), the environmental impact assessment (Art. 10*a*), improvement (Art. 16–18), soundproofing of buildings (Art. 20 and 21) and waste (Art. 30–32 and 32*a*<sup>bis</sup>–32*e*) require the approval of the Confederation to be valid.
 
@@ -879,22 +919,22 @@ Cantonal implementing provisions on disaster prevention (Art. 10), the environme
 In doing so, it may declare internationally harmonised technical regulations and standards to be applicable and:
 
 - a. authorise the Federal Office responsible to declare subordinate amendments to these regulations and standards to be applicable;
-- b. provide that the regulations and standards declared to be applicable are published in a specific manner and that translation into the official languages is dispensed with.[^81]
+- b. provide that the regulations and standards declared to be applicable are published in a specific manner and that translation into the official languages is dispensed with.[^85]
 
 <sup>2</sup>
 
-It may conclude international agreements on:[^82]
+It may conclude international agreements on:[^86]
 
 - a. technical regulations;
-- [tab] a<sup>bis</sup>.[^83] environmentally hazardous substances (Art. 26–29);
-- b.[^84] waste avoidance and disposal;
+- [tab] a<sup>bis</sup>.[^87] environmentally hazardous substances (Art. 26–29);
+- b.[^88] waste avoidance and disposal;
 - c. cooperation in frontier zones by the establishment of international commissions with advisory status;
 - d. data collections and surveys;
 - e. research and training.
 
-<sup>3</sup> ...[^85]
+<sup>3</sup> ...[^89]
 
-###### Art. 40[^86] Placing series-produced installations on the market
+###### Art. 40[^90] Placing series-produced installations on the market
 
 <sup>1</sup> The Federal Council may make placing series-produced installations on the market dependent on conformity assessments, labelling, registration or licensing according to the environmental pollution they produce.
 
@@ -902,15 +942,15 @@ It may conclude international agreements on:[^82]
 
 ###### Art. 41 Enforcement powers of the Confederation
 
-<sup>1</sup> The Confederation enforces Article 12 paragraph 1 letter e (Regulations on thermal and motor fuels), 26 (self-regulation), 27 (Information for recipients), 29 (Regulations on substances), 29*a*–29*h*(Environmentally hazardous organisms), 30*b* paragraph 3 (Deposit compensation fund), 30*f*and 30*g*(Import and export of waste), 31*a* paragraph 2 and 31*c* paragraph 3 (Federal waste disposal measures), 32*a*<sup>bis</sup> (Pre-paid disposal fee), 32*e*paragraphs 1–4 (Charge to finance remediation), 35*a*–35*c* (Incentive taxes), 35*d* (Putting biogenic motor and thermal fuels into circulation), 39 (Implementing provisions and international law agreements), 40 (Placing series-produced installations on the market) and 46 paragraph 3 (Information on substances and organisms); it may require the cantons to carry out certain duties.[^87]
+<sup>1</sup> The Confederation enforces Article 12 paragraph 1 letter e (Regulations on thermal and motor fuels), 26 (self-regulation), 27 (Information for recipients), 29 (Regulations on substances), 29*a*–29*h*(Environmentally hazardous organisms), 30*b* paragraph 3 (Deposit compensation fund), 30*f*and 30*g*(Import and export of waste), 31*a* paragraph 2 and 31*c* paragraph 3 (Federal waste disposal measures), 32*a*<sup>bis</sup> (Pre-paid disposal fee), 32*e*paragraphs 1–4 (Charge to finance remediation), 35*a*–35*c* (Incentive taxes), 35*d* (Biogenic motor and thermal fuels), 35*e*–35*h* (Timber or wood products or other raw materials and products), 39 (Implementing provisions and international law agreements), 40 (Placing series-produced installations on the market) and 46 paragraph 3 (Information on substances and organisms); it may require the cantons to carry out certain duties.[^91]
 
-<sup>2</sup> Any federal authority that enforces another Federal Act or an international agreement is, in fulfilling this duty, also responsible for the enforcement of the Environmental Protection Act. It must consult the cantons concerned before making its decision. The Federal Office and the other federal agencies concerned cooperate in accordance with Articles 62*a* and 62*b* of the Government and Administration Organisation Act of 21 March 1997[^88] in relation to enforcement.[^89]
+<sup>2</sup> Any federal authority that enforces another Federal Act or an international agreement is, in fulfilling this duty, also responsible for the enforcement of the Environmental Protection Act. It must consult the cantons concerned before making its decision. The Federal Office and the other federal agencies concerned cooperate in accordance with Articles 62*a* and 62*b* of the Government and Administration Organisation Act of 21 March 1997[^92] in relation to enforcement.[^93]
 
-<sup>3</sup> If the procedure under paragraph 2 is not suitable for certain duties, the Federal Council regulates enforcement by the federal agencies concerned.[^90]
+<sup>3</sup> If the procedure under paragraph 2 is not suitable for certain duties, the Federal Council regulates enforcement by the federal agencies concerned.[^94]
 
-<sup>4</sup> The federal enforcement authorities must take account of cantonal environmental protection measures.[^91]
+<sup>4</sup> The federal enforcement authorities must take account of cantonal environmental protection measures.[^95]
 
-### Section 2a[^92] Cooperation with the Private Sector
+### Section 2a[^96] Cooperation with the Private Sector
 
 ###### Art. 41a
 
@@ -926,13 +966,13 @@ It may conclude international agreements on:[^82]
 
 <sup>1</sup> The cantons shall set up a specialist agency to consider environmental questions or designate existing public agencies to carry out this task.
 
-<sup>2</sup> The Federal Office is the specialist agency for the Confederation.[^93]
+<sup>2</sup> The Federal Office is the specialist agency for the Confederation.[^97]
 
-###### Art. 43 Delegation of enforcement duties[^94]
+###### Art. 43 Delegation of enforcement duties[^98]
 
 The enforcement authorities may entrust public corporations or private entities with enforcement duties, and in particular with control and monitoring.
 
-###### Art. 43a[^95] Eco-labelling and environmental management
+###### Art. 43a[^99] Eco-labelling and environmental management
 
 <sup>1</sup>
 
@@ -949,9 +989,9 @@ The Federal Council may issue regulations on the introduction of:
 
 <sup>2</sup> The Federal Council coordinates the federal and cantonal surveys and data collections.
 
-<sup>3</sup> It decides what information on substances and organisms collected in terms of the legislation on gene technology, foodstuffs, therapeutic products, chemicals, agriculture, epidemics and epizootic diseases is made available to the Federal Office.[^96]
+<sup>3</sup> It decides what information on substances and organisms collected in terms of the legislation on gene technology, foodstuffs, therapeutic products, chemicals, agriculture, epidemics and epizootic diseases is made available to the Federal Office.[^100]
 
-###### Art. 44a[^97] Action plans for air pollution
+###### Art. 44a[^101] Action plans for air pollution
 
 <sup>1</sup> If several sources of air pollution cause or are expected to cause harmful effects or nuisances, the authority concerned must draw up a plan of the measures that will contribute to reducing or eliminating these effects within a set time (action plan).
 
@@ -959,7 +999,7 @@ The Federal Council may issue regulations on the introduction of:
 
 <sup>3</sup> If a plan provides for measures which come within the area of responsibility of the Confederation, the cantons must make the necessary applications to the Federal Council.
 
-###### Art. 45[^98] Regular inspections
+###### Art. 45[^102] Regular inspections
 
 The Federal Council may require the regular inspection of installations such as oil-fired furnaces, waste disposal facilities and construction machinery.
 
@@ -967,17 +1007,17 @@ The Federal Council may require the regular inspection of installations such as 
 
 <sup>1</sup> Everyone is obliged to provide the authorities with the information required to enforce this Act and, if necessary, to conduct or acquiesce in the conduct of enquiries.
 
-<sup>2</sup> The Federal Council or the cantons may order that registers be kept on air pollution, noise and vibrations, waste and its disposal, and the types, amounts and assessment of substances and organisms, and that such registers be stored and made available to the authorities on request.[^99]
+<sup>2</sup> The Federal Council or the cantons may order that registers be kept on air pollution, noise and vibrations, waste and its disposal, and the types, amounts and assessment of substances and organisms, and that such registers be stored and made available to the authorities on request.[^103]
 
-<sup>3</sup> The Federal Council may order that information be provided on substances and organisms that may present a threat to the environment or which are being put into circulation for the first time.[^100]
+<sup>3</sup> The Federal Council may order that information be provided on substances and organisms that may present a threat to the environment or which are being put into circulation for the first time.[^104]
 
-###### Art. 47 Information and professional secrecy[^101]
+###### Art. 47 Information and professional secrecy[^105]
 
-<sup>1</sup> and<sup>2</sup> ...[^102]
+<sup>1</sup> and<sup>2</sup> ...[^106]
 
 <sup>3</sup> All those responsible for enforcing this Act as well as experts and members of commissions and technical committees are bound by official secrecy.
 
-<sup>4</sup> Confidential information obtained in the implementation of this Act may be disclosed to foreign authorities and international organisations only if this is provided for in an international agreement, decisions of international organisations, or a federal act.[^103] The Federal Council regulates responsibilities and the procedure.[^104]
+<sup>4</sup> Confidential information obtained in the implementation of this Act may be disclosed to foreign authorities and international organisations only if this is provided for in an international agreement, decisions of international organisations, or a federal act.[^107] The Federal Council regulates responsibilities and the procedure.[^108]
 
 ###### Art. 48 Fees
 
@@ -989,19 +1029,19 @@ The Federal Council may require the regular inspection of installations such as 
 
 ###### Art. 49 Training and research
 
-<sup>1</sup> The Confederation may promote the basic and continuing education and training of personnel entrusted with duties in terms of this Act.[^105]
+<sup>1</sup> The Confederation may promote the basic and continuing education and training of personnel entrusted with duties in terms of this Act.[^109]
 
-<sup>2</sup> It may commission or support research studies and technology assessments.[^106]
+<sup>2</sup> It may commission or support research studies and technology assessments.[^110]
 
-<sup>3</sup> It may promote the development of installations and processes that can reduce pollution in the public interest. Financial aid may not normally exceed 50 per cent of the costs. In the event of the commercial exploitation of the development results, it must be refunded in proportion to the earnings made. The Federal Council makes a general assessment of the effect of the promotion and reports to the Federal Assembly on the results at five-yearly intervals.[^107]
+<sup>3</sup> It may promote the development of installations and processes that can reduce pollution in the public interest. Financial aid may not normally exceed 50 per cent of the costs. In the event of the commercial exploitation of the development results, it must be refunded in proportion to the earnings made. The Federal Council makes a general assessment of the effect of the promotion and reports to the Federal Assembly on the results at five-yearly intervals.[^111]
 
-###### Art. 50[^108] Contributions towards environmental protection measures along roads
+###### Art. 50[^112] Contributions towards environmental protection measures along roads
 
 <sup>1</sup>
 
 As part of the use of the net revenue from the mineral oil tax and the national highways charge, the Confederation shall contribute to the cost:
 
-- a. of environmental protection measures along national roads and main roads to be upgraded with federal aid according to the provisions of the Federal Act of 22 March 1985[^109] on the Application of the Earmarked Mineral Oil Tax (MinOA); in the case of main roads, these contributions are part of the global contributions under the MinOA;
+- a. of environmental protection measures along national roads and main roads to be upgraded with federal aid according to the provisions of the Federal Act of 22 March 1985[^113] on the Application of the Earmarked Mineral Oil Tax (MinOA); in the case of main roads, these contributions are part of the global contributions under the MinOA;
 - b. of noise abatement and soundproofing measures as part of the upgrading of the remainder of the road network on the basis of programme agreements with the cantons; the level of the contributions is based on the effectiveness of the measures.
 
 <sup>2</sup> The cantons shall report to the Confederation on the use of the contributions towards environmental protection measures along main roads that are to be upgraded with federal aid, and along other roads.
@@ -1010,13 +1050,9 @@ As part of the use of the net revenue from the mineral oil tax and the national 
 
 The Confederation may contribute towards the cost of building and equipping the measuring, control and monitoring installations required to enforce this Act, provided these installations are used by two or more cantons.
 
-###### Art. 52 Waste disposal facilities
+###### Art. 52[^114]
 
-<sup>1</sup> The Confederation may provide credit guarantees for the construction of waste disposal facilities, especially those which are used by holders of waste from two or more cantons, provided financing cannot be secured in any other way.[^110]
-
-<sup>2</sup> The Federal Assembly authorises the maximum amount of credit guaranteed by means of a commitment credit over several years.[^111]
-
-###### Art. 53[^112] International cooperation on the protection of the environment
+###### Art. 53[^115] International cooperation on the protection of the environment
 
 <sup>1</sup>
 
@@ -1033,15 +1069,15 @@ The Confederation may make contributions:
 
 ## Chapter 3 Procedures
 
-### Section 1 Appeals[^113]
+### Section 1 Appeals[^116]
 
-###### Art. 54[^114] ...[^115]
+###### Art. 54[^117] ...[^118]
 
 Appeal proceedings are governed by the general provisions on the administration of federal justice.
 
-### Section 2 Organisations’ Right of Appeal against Rulings on Installations[^116]
+### Section 2 Organisations’ Right of Appeal against Rulings on Installations[^119]
 
-###### Art. 55[^117] Organisations with the right to appeal
+###### Art. 55[^120] Organisations with the right to appeal
 
 <sup>1</sup>
 
@@ -1058,15 +1094,15 @@ Environmental protection organisations have the right of appeal against rulings 
 
 <sup>5</sup> The organisations may authorise their legally independent cantonal and supra-cantonal subsidiary organisations to file objections and on a case-by-case basis to file appeals that relate to their local field of activity.
 
-###### Art. 55a[^118] Notification of the ruling
+###### Art. 55a[^121] Notification of the ruling
 
 <sup>1</sup> The authority notifies the organisations of its ruling under Article 55 paragraph 1 by written notice or by publication in the Official Federal Gazette or in the cantonal organ of publication.
 
 <sup>2</sup> If federal or cantonal law provides for an objection procedure, applications must also be published in accordance with paragraph 1.
 
-###### Art. 55b[^119] Loss of the right to appeal
+###### Art. 55b[^122] Loss of the right to appeal
 
-<sup>1</sup> Organisations that have not sought legal recourse may only participate in subsequent proceedings as a party if they are prejudiced by a change in the ruling. For compulsory purchases, the Federal Act of 20 June 1930[^120] on Compulsory Purchase applies.
+<sup>1</sup> Organisations that have not sought legal recourse may only participate in subsequent proceedings as a party if they are prejudiced by a change in the ruling. For compulsory purchases, the Federal Act of 20 June 1930[^123] on Compulsory Purchase applies.
 
 <sup>2</sup> If an organisation has not participated in objection proceedings under federal or cantonal law, it may no longer file an appeal.
 
@@ -1074,9 +1110,9 @@ Environmental protection organisations have the right of appeal against rulings 
 
 <sup>4</sup> Paragraphs 2 and 3 also apply to objections and appeals under cantonal law against land use plans.
 
-###### Art. 55c[^121] Agreements between applicants and organisations
+###### Art. 55c[^124] Agreements between applicants and organisations
 
-<sup>1</sup> If an applicant and organisation enter into an agreement on obligations that relate to public law matters, these agreements are deemed exclusively to be joint applications to the authority. The authority takes account of the result in its ruling or in its decision. It does not take account of the result if it is defective in terms of Article 49 of the Federal Act of 20 December 1968[^122] on Administrative Procedure.
+<sup>1</sup> If an applicant and organisation enter into an agreement on obligations that relate to public law matters, these agreements are deemed exclusively to be joint applications to the authority. The authority takes account of the result in its ruling or in its decision. It does not take account of the result if it is defective in terms of Article 49 of the Federal Act of 20 December 1968[^125] on Administrative Procedure.
 
 <sup>2</sup>
 
@@ -1088,15 +1124,15 @@ Agreements between applicants and organisations on financial or other benefits a
 
 <sup>3</sup> The appeal authority does not consider an appeal if it constitutes an abuse of the law or if the organisation has demanded unlawful benefits in terms of paragraph 2.
 
-###### Art. 55d[^123] Early start to construction work
+###### Art. 55d[^126] Early start to construction work
 
 Construction work may begin before conclusion of the proceedings provided the outcome of the proceedings cannot have any influence on the work.
 
-###### Art. 55e[^124] Procedural costs
+###### Art. 55e[^127] Procedural costs
 
 If the organisation loses the proceedings, it is liable for the costs of conducting the appeal before the federal authorities.
 
-### Section 3[^125] Organisations’ Right of Appeal against the Authorisation of Organisms
+### Section 3[^128] Organisations’ Right of Appeal against the Authorisation of Organisms
 
 ###### Art. 55f
 
@@ -1111,15 +1147,15 @@ Environmental protection organisations have a right of appeal against any author
 
 <sup>3</sup> The Articles 55*a* and 55*b* paragraphs 1 and 2 apply.
 
-### Section 4 Public Authority Appeals and Appeals by Communal Authorities, Compulsory Purchase, Costs of Safety and Remedial Measures[^126]
+### Section 4 Public Authority Appeals and Appeals by Communal Authorities, Compulsory Purchase, Costs of Safety and Remedial Measures[^129]
 
 ###### Art. 56 Public authority appeal
 
-<sup>1</sup> The Federal Office has a right of appeal under federal and cantonal law against rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.[^127]
+<sup>1</sup> The Federal Office has a right of appeal under federal and cantonal law against rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.[^130]
 
 <sup>2</sup> The cantons also have this right in cases where effects from neighbouring cantons on their territory are a matter of contention.
 
-<sup>3</sup> ...[^128]
+<sup>3</sup> ...[^131]
 
 ###### Art. 57 Appeal by communal authorities
 
@@ -1127,21 +1163,21 @@ Communes have the right of appeal under federal and cantonal law against rulings
 
 ###### Art. 58 Compulsory purchase
 
-<sup>1</sup> Where enforcement of this law so requires, the Confederation and the cantons have a right of compulsory purchase or may assign this right to third parties.[^129]
+<sup>1</sup> Where enforcement of this law so requires, the Confederation and the cantons have a right of compulsory purchase or may assign this right to third parties.[^132]
 
-<sup>2</sup> The cantons may declare the Federal Act of 20 June 1930[^130] on Compulsory Purchase Act to be applicable in their implementing provisions. They shall provide that the cantonal government decide on objections that remain in dispute.[^131]
+<sup>2</sup> The cantons may declare the Federal Act of 20 June 1930[^133] on Compulsory Purchase Act to be applicable in their implementing provisions. They shall provide that the cantonal government decide on objections that remain in dispute.[^134]
 
-<sup>3</sup> Federal legislation on compulsory purchase applies to projects located on the territory of more than one canton.[^132] The Federal Department of the Environment, Transport, Energy and Communications decides on the compulsory purchase in such cases.
+<sup>3</sup> Federal legislation on compulsory purchase applies to projects located on the territory of more than one canton.[^135] The Federal Department of the Environment, Transport, Energy and Communications decides on the compulsory purchase in such cases.
 
-###### Art. 59[^133] Cost of safety and remedial measures
+###### Art. 59[^136] Cost of safety and remedial measures
 
 The cost of measures taken by the authorities to prevent imminent pollution of the environment, to establish its existence, or to remedy it are charged to the person responsible for the pollution.
 
-# Title 4[^134] Liability
+# Title 4[^137] Liability
 
-###### Art. 59a General provisions[^135]
+###### Art. 59a General provisions[^138]
 
-<sup>1</sup> The operator of an establishment or an installation that represents a special threat to the environment is liable for the loss or damage arising from effects that occur when this threat becomes reality. In the case of loss or damage that arises from the handling of pathogenic organisms, Article 59*a*<sup>bis</sup> applies.[^136]
+<sup>1</sup> The operator of an establishment or an installation that represents a special threat to the environment is liable for the loss or damage arising from effects that occur when this threat becomes reality. In the case of loss or damage that arises from the handling of pathogenic organisms, Article 59*a*<sup>bis</sup> applies.[^139]
 
 <sup>2</sup>
 
@@ -1150,17 +1186,17 @@ As a rule, the following establishments and installations are regarded as repres
 - a. those that the Federal Council makes subject to the implementing provisions in terms of Article 10 on the basis of the substances or organisms used or the waste produced;
 - b. those that are used for waste disposal;
 - c. those in which liquids which may pollute water are handled;
-- d.[^137] those in which substances are present for which the Federal Council has introduced a licensing requirement or other special regulations to protect the environment.
+- d.[^140] those in which substances are present for which the Federal Council has introduced a licensing requirement or other special regulations to protect the environment.
 
 <sup>3</sup> Any person who proves that the loss or damage was caused by force majeure or by gross negligence on the part of the injured party or of a third party is relieved of liability.
 
-<sup>4</sup> Articles 42–47 and 49–53 of the Code of Obligations[^138] apply.[^139]
+<sup>4</sup> Articles 42–47 and 49–53 of the Code of Obligations[^141] apply.[^142]
 
 <sup>5</sup> The reservation in Article 3 applies to liability provisions in other federal acts.
 
 <sup>6</sup> The Confederation, cantons and communes may also be held liable in accordance with paragraphs 1–5.
 
-###### Art. 59a<sup>bis</sup>[^140] Pathogenic organisms
+###### Art. 59a<sup>bis</sup>[^143] Pathogenic organisms
 
 <sup>1</sup> Persons subject to an authorisation or notification obligation who handle pathogenic organisms in a contained system, release such organisms for experimental purposes or put them into circulation without authorisation are liable for any loss or damage that arises from such conduct.
 
@@ -1168,7 +1204,7 @@ As a rule, the following establishments and installations are regarded as repres
 
 The person required to obtain authorisation is exclusively liable for any loss or damage occasioned to an agricultural or forestry establishment or customers of products from such establishments by pathogenic organisms that are authorised to be put into circulation if the organisms:
 
-- a. are contained in auxiliary agents used in agriculture or forestry[^141]; or
+- a. are contained in auxiliary agents used in agriculture or forestry[^144]; or
 - b. originate from such auxiliary agents.
 
 <sup>3</sup> In the case of liability under paragraph 2, recourse is reserved against persons who have handled such organisms improperly or have otherwise contributed to causing or aggravating the loss or damage.
@@ -1193,7 +1229,7 @@ Pathogenic organisms are defective if they do not offer the level of safety that
 
 <sup>10</sup> Any person who proves that the loss or damage was caused by force majeure or by gross negligence on the part of the injured party or of a third party is relieved of liability.
 
-<sup>11</sup> Articles 42–47 and 49–53 of the Code of Obligations[^142] apply.
+<sup>11</sup> Articles 42–47 and 49–53 of the Code of Obligations[^145] apply.
 
 <sup>12</sup> The Confederation, cantons and communes may also be held liable in accordance with paragraphs 1–11.
 
@@ -1201,15 +1237,15 @@ Pathogenic organisms are defective if they do not offer the level of safety that
 
 For the protection of injured parties, the Federal Council may:
 
-- a.[^143] require that the operators of certain establishments or installations as well as the persons required to obtain authorisation or file a report that handle pathogenic organisms to provide a guarantee for their potential liability through insurance or in another manner;
+- a.[^146] require that the operators of certain establishments or installations as well as the persons required to obtain authorisation or file a report that handle pathogenic organisms to provide a guarantee for their potential liability through insurance or in another manner;
 - b. determine the extent and the duration of this guarantee or leave this to the authority to decide on a case-by-case basis;
 - c. require those providing a guarantee for liability to notify the enforcement authority of the existence, suspension and termination of the guarantee;
 - d. provide that the guarantee must not be suspended or terminated until 60 days after receipt of the notification;
 - e. provide that land on which a waste disposal site is situated becomes the property of the canton when the site is closed, and enact regulations concerning any compensation.
 
-###### Art. 59c[^144] Prescription
+###### Art. 59c[^147] Prescription
 
-<sup>1</sup> The right to damages prescribes in accordance with Article 60 of the Code of Obligations[^145].
+<sup>1</sup> The right to damages prescribes in accordance with Article 60 of the Code of Obligations[^148].
 
 <sup>2</sup>
 
@@ -1218,43 +1254,44 @@ If the loss or damage occurs due to the handling of pathogenic organisms, the ri
 - a. the event that caused the loss or damage occurred in the establishment or in the installation or came to an end; or
 - b. the pathogenic organisms were put into circulation.
 
-###### Art. 59d[^146] Prescription of the right of recourse
+###### Art. 59d[^149] Prescription of the right of recourse
 
 The right of recourse prescribes in accordance with Article 59*c*. The three-year period begins to run as soon as payment of the damages has been made in full and the identity of the person jointly liable is known.
 
-# Title 5[^147] Criminal Provisions
+# Title 5[^150] Criminal Provisions
 
 ###### Art. 60 Misdemeanours
 
 <sup>1</sup>
 
-Liable to a custodial sentence not exceeding three years or a monetary penalty is any person who wilfully:[^148]
+Liable to a custodial sentence not exceeding three years or a monetary penalty is any person who wilfully:[^151]
 
 - a. fails to take the safety measures prescribed for the prevention of disasters or fails to comply with the prohibition of certain production methods or the keeping of certain stocks (Art. 10);
 - b. puts substances into circulation which he knows or must assume may present a danger to the environment or indirectly endanger people when used in a certain manner (Art. 26);
 - c. puts substances into circulation without informing recipients about their environment-related properties (Art. 27 para. 1 let. a) or providing instructions on their required handling (Art. 27 para. 1 let. b);
 - d. handles substances contrary to instructions in such a manner that they, their derivatives or waste may present a danger to the environment or indirectly endanger people (Art. 28);
-- e.[^149] infringes regulations on substances or organisms (Art. 29, 29*b* para. 2, 29*f*, 30*a* let. b and 34 para. 1);
-- f.[^150] handles organisms in such a manner that the principles contained in Article 29*a* paragraph 1 are infringed;
-- g.[^151] fails to take all the containment measures required when handling pathogenic organisms (Art. 29*b* para. 1);
-- h.[^152] without authorisation, releases pathogenic organisms for experimental purposes or puts them into circulation for uses in the environment (Art. 29*c* para. 1 and 29*d* paras. 3 and 4);
-- i.[^153] puts organisms into circulation that he knows or must assume will infringe the principles contained in Article 29a paragraph 1 when used in a certain manner (Art. 29*d* para. 1);
-- j.[^154] puts organisms into circulation without providing recipients with the required information and instructions (Art. 29*e* para. 1);
-- k.[^155] handles organisms contrary to the instructions (Art. 29*e* para. 2);
-- l.[^156] ...
+- e.[^152] infringes regulations on substances or organisms (Art. 29, 29*b* para. 2, 29*f*, 30*a* let. b and 34 para. 1);
+- f.[^153] handles organisms in such a manner that the principles contained in Article 29*a* paragraph 1 are infringed;
+- g.[^154] fails to take all the containment measures required when handling pathogenic organisms (Art. 29*b* para. 1);
+- h.[^155] without authorisation, releases pathogenic organisms for experimental purposes or puts them into circulation for uses in the environment (Art. 29*c* para. 1 and 29*d* paras. 3 and 4);
+- i.[^156] puts organisms into circulation that he knows or must assume will infringe the principles contained in Article 29a paragraph 1 when used in a certain manner (Art. 29*d* para. 1);
+- j.[^157] puts organisms into circulation without providing recipients with the required information and instructions (Art. 29*e* para. 1);
+- k.[^158] handles organisms contrary to the instructions (Art. 29*e* para. 2);
+- l.[^159] ...
 - m. constructs or operates a landfill without authorisation (Art. 30*e* para. 2);
 - n. fails to mark special waste as such for transfer (Art. 30*f* para. 2 let. a) or hands it over to an undertaking that does not hold the relevant authorisation (Art. 30*f* para. 2 let. b);
 - o. accepts, imports or exports special waste without authorisation (Art. 30*f* para. 2 let. c and d);
 - p. infringes regulations on the movement of special waste (Art. 30*f* para. 1);
-- q.[^157] infringes regulations on waste (Art. 30*a* let. b).
+- q.[^160] infringes regulations on waste (Art. 30*a* let. b);
+- r.[^161] infringes regulations on the putting into circulation for the first time of timber and wood products and raw materials and products specified by the Federal Council pursuant to Article 35*e*paragraph 3 (Art. 35*e* and 35*f*para. 1 and 2 let. a).
 
-<sup>2</sup> If the offender acts negligently, he or she is liable to a monetary penalty not exceeding 180 daily penalty units.[^158]
+<sup>2</sup> If the offender acts negligently, he or she is liable to a monetary penalty not exceeding 180 daily penalty units.[^162]
 
 ###### Art. 61 Contraventions
 
 <sup>1</sup>
 
-Liable to a fine not exceeding 20,000 francs is any person who wilfully:[^159]
+Liable to a fine not exceeding 20,000 francs is any person who wilfully:[^163]
 
 - a. fails to comply with the limitations of emissions stipulated in this Act (Art. 12 and 34 para. 1);
 - b. fails to comply with remediation orders (Art. 16 and 32*c* para. 1);
@@ -1268,35 +1305,36 @@ Liable to a fine not exceeding 20,000 francs is any person who wilfully:[^159]
 - k. infringes the regulations on the movement of other forms of waste (Art. 30*g*para. 1);
 - l. fails to guarantee coverage of the costs of closure, after-care and remediation of a landfill (Art. 32*b* para. 1);
 - m. infringes the regulations on physical impacts on and the use of the soil (Art. 33 para. 2 and 34 para. 1 and 2) or on measures to reduce the soil pollution (Art. 34 para. 3);
-- n. infringes the regulations on placing series-produced installations[^160] on the market (Art. 40);
+- m<sup>bis</sup>.[^164] infringes regulations on the traceability of timber and wood products and raw materials and products specified by the Federal Council pursuant to Article 35*e*paragraph 3 and for which a documentation requirement has been imposed (Art. 35*g* para. 1);
+- n. infringes the regulations on placing series-produced installations[^165] on the market (Art. 40);
 - o. refuses to provide information to the competent authority or provides incorrect information (Art. 46);
-- p.[^161] infringes the regulations on providing a guarantee for liability (Art. 59*b*).
+- p.[^166] infringes the regulations on providing a guarantee for liability (Art. 59*b*).
 
 <sup>2</sup> If the offender acts negligently, the penalty is a fine.
 
 <sup>3</sup> Attempts and complicity are also offences.
 
-###### Art. 61a[^162] Offences against the regulations on incentive taxes and on biogenic motor and thermal fuels[^163]
+###### Art. 61a[^167] Offences against the regulations on incentive taxes and on biogenic motor and thermal fuels[^168]
 
-<sup>1</sup> Any person who wilfully or negligently evades payment or obstructs the collection of a tax in terms of Articles 35*a*, 35*b* or 35*b*<sup>bis</sup> or obtains for himself or another an unlawful tax advantage (exemption from or refund of tax) is liable to a fine not exceeding five times the amount of the tax that is evaded or the collection of which is obstructed, or of the advantage gained. If the amount of tax cannot be precisely quantified, it must be estimated.[^164]
+<sup>1</sup> Any person who wilfully or negligently evades payment or obstructs the collection of a tax in terms of Articles 35*a*, 35*b* or 35*b*<sup>bis</sup> or obtains for himself or another an unlawful tax advantage (exemption from or refund of tax) is liable to a fine not exceeding five times the amount of the tax that is evaded or the collection of which is obstructed, or of the advantage gained. If the amount of tax cannot be precisely quantified, it must be estimated.[^169]
 
-<sup>2</sup> Any person who wilfully or negligently puts biogenic motor or thermal fuels into circulation without authorisation in terms of Article 35*d* or obtains authorisation by providing false, inaccurate or incomplete information is liable to a fine not exceeding 500 000 francs.[^165]
+<sup>2</sup> Any person who wilfully or negligently puts biogenic motor or thermal fuels into circulation without authorisation in terms of Article 35*d* or obtains authorisation by providing false, inaccurate or incomplete information is liable to a fine not exceeding 500 000 francs.[^170]
 
-<sup>3</sup> Any attempt to commit an offence under paragraphs 1 and 2 is an offence.[^166]
+<sup>3</sup> Any attempt to commit an offence under paragraphs 1 and 2 is an offence.[^171]
 
-<sup>4</sup> The Customs Administration is the prosecuting and adjudicating authority.[^167]
+<sup>4</sup> The Federal Office for Customs and Border Security (FOCBS)[^172] is the prosecuting and adjudicating authority.[^173]
 
-<sup>5</sup> If any act is an offence in accordance with paragraphs 1 to 3 and at the same time another offence against federal legislation that must be judged by the Customs Administration, the penalty carried by the more serious offence applies; this may be increased appropriately.[^168]
+<sup>5</sup> If any act is an offence in accordance with paragraphs 1 to 3 and at the same time another offence against federal legislation that must be judged by the FOCBS[^174], the penalty carried by the more serious offence applies; this may be increased appropriately.[^175]
 
 ###### Art. 62 Application of administrative criminal law
 
-<sup>1</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^169] on Administrative Criminal Law apply to offences under this Act.
+<sup>1</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^176] on Administrative Criminal Law apply to offences under this Act.
 
-<sup>2</sup> For offences against Article 61*a*, the other provisions of the Federal Act of 22 March 1974 on Administrative Criminal Law also apply.[^170]
+<sup>2</sup> For offences against Article 61*a*, the other provisions of the Federal Act of 22 March 1974 on Administrative Criminal Law also apply.[^177]
 
-# Title 6[^171] Final Provisions
+# Title 6[^178] Final Provisions
 
-###### Art. 63[^172]
+###### Art. 63[^179]
 
 ###### Art. 64 Adaptation of federal ordinances
 
@@ -1306,15 +1344,15 @@ If regulations relating to environmental protection enacted under other federal 
 
 <sup>1</sup> Unless and until the Federal Council expressly exercises its power to enact ordinances, the cantons may enact their own regulations in terms of this Act, after consulting the Federal Department of the Environment, Transport, Energy and Communications.
 
-<sup>2</sup> The cantons may not stipulate any new ambient limit values, alarm levels or planning values nor enact any new regulations governing conformity assessments for series-produced installations or for the handling of substances or organisms.[^173] Existing cantonal regulations apply until related Federal Council regulations come into force.
+<sup>2</sup> The cantons may not stipulate any new ambient limit values, alarm levels or planning values nor enact any new regulations governing conformity assessments for series-produced installations or for the handling of substances or organisms.[^180] Existing cantonal regulations apply until related Federal Council regulations come into force.
 
-###### Art. 65a[^174] Transitional provision to the Amendment of 26 September 2014
+###### Art. 65a[^181] Transitional provision to the Amendment of 26 September 2014
 
-Applications for payments towards the costs of measures under Article 32*e* paragraph 4 letter b number 2 shall in derogation from Article 36 of the Subsidies Act of 5 October 1990[^175] be assessed in accordance with the law applicable after the date on which the application is filed if work began on the measures before the Amendment of 26 September 2014 comes into force. The applications must be filed two years at the latest after the Amendment comes into force.
+Applications for payments towards the costs of measures under Article 32*e* paragraph 4 letter b number 2 shall in derogation from Article 36 of the Subsidies Act of 5 October 1990[^182] be assessed in accordance with the law applicable after the date on which the application is filed if work began on the measures before the Amendment of 26 September 2014 comes into force. The applications must be filed two years at the latest after the Amendment comes into force.
 
 ###### Art. 66 Amendment of federal legislation
 
-...[^176]
+...[^183]
 
 ###### Art. 67 Referendum and commencement
 
@@ -1322,7 +1360,7 @@ Applications for payments towards the costs of measures under Article 32*e* para
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 January 1985[^177]
+Commencement date: 1 January 1985[^184]
 
 [^1]: SR 101.
 [^2]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
@@ -1401,103 +1439,110 @@ Commencement date: 1 January 1985[^177]
 [^75]: Amended by Annex 2 No 6 of the Mineral Oil Tax Act of 21 June 1996, in force since 1 Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^76]: Amended by Annex 2 No 6 of the Mineral Oil Tax Act of 21 June 1996, in force since 1 Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 [^77]: Inserted by Annex 2 No 6 of the Mineral Oil Tax Act of 21 June 1996 (AS 1996 3371; BBl 1995 III 137). Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^78]: Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737 5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^79]: SR 641.61
-[^80]: Amended by No I of the FA of 20 December 2006, in force since 1 July 2007 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
-[^81]: Inserted by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Jan. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
-[^82]: Amended by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
-[^83]: Inserted by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
-[^84]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^85]: Repealed by Art. 12 No 2 of the Consultation Procedure Act of 18 March 2005, with effect from 1 Sept. 2005 (AS 2005 4099; BBl 2004 533).
-[^86]: Amended by Annex No 2 of the FA of 6 Oct. 1995 on Technical Barriers to Trade, in force since 1 July 1996 (AS 1996 1725; BBl 1995 II 521).
-[^87]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^88]: SR 172.010
-[^89]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^90]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^91]: Originally para. 3.
-[^92]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^93]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^94]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^95]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^96]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^97]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^78]: Inserted by the Annex to the FA of 21 March 2014, in force since 1 August 2016 (AS 2016 2661; BBl 2013 5737 5783).
+[^79]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^80]: Inserted by No II of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^81]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^82]: SR 641.61
+[^83]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^84]: Amended by No I of the FA of 20 December 2006, in force since 1 July 2007 (AS 2007 2701, 2012 2389; BBl 2005 5351 5391).
+[^85]: Inserted by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Jan. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
+[^86]: Amended by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
+[^87]: Inserted by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
+[^88]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^89]: Repealed by Art. 12 No 2 of the Consultation Procedure Act of 18 March 2005, with effect from 1 Sept. 2005 (AS 2005 4099; BBl 2004 533).
+[^90]: Amended by Annex No 2 of the FA of 6 Oct. 1995 on Technical Barriers to Trade, in force since 1 July 1996 (AS 1996 1725; BBl 1995 II 521).
+[^91]: Amended by No II of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^92]: SR 172.010
+[^93]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^94]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^95]: Originally para. 3.
+[^96]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^97]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^98]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^99]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^100]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^101]: Amended by Art. 2 No I of the FD of 27 Sept. 2013 (Aarhus Convention), in force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
-[^102]: Repealed by Art. 2 No I of the FD of 27 Sept. 2013 (Aarhus Convention), with effect from 1 June 2014 (AS 2014 1021; BBl 2012 4323).
-[^103]: Amended by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
-[^104]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^105]: Amended by Annex No 18 of the FA of 5 Oct. 1990 on Financial Aid and Subsidies (Subsidies Act), in force since 1 April 1991 (AS 1991 857; BBl 1997 I 369). The amendment in accordance with the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017, relates to the French and Italian texts only (AS 2016 689; BBl 2013 3729).
-[^106]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^107]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^108]: Amended by No II 22 of the FA of 6 Oct. 2006 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^109]: SR 725.116.2
-[^110]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^111]: Inserted by Annex No 18 of the Subsidies Act of 5 Oct. 1990, in force since 1 April 1991 (AS 1991 857; BBl 1997 I 369).
-[^112]: Repealed by Annex No 18 of the Subsidies Act of 5 Oct. 1990 (AS 1991 857; BBl 1997 I 369). Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4062; BBl 2002 7911).
-[^113]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^114]: Amended by Annex No 91 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2004 4202).
-[^115]: Repealed by No I of the FA of 20 Dec. 2006, with effect from 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^99]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^100]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^101]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^102]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^103]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^104]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^105]: Amended by Art. 2 No I of the FD of 27 Sept. 2013 (Aarhus Convention), in force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
+[^106]: Repealed by Art. 2 No I of the FD of 27 Sept. 2013 (Aarhus Convention), with effect from 1 June 2014 (AS 2014 1021; BBl 2012 4323).
+[^107]: Amended by Annex No II 2 of the Chemicals Act of 15 Dec. 2000, in force since 1 Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
+[^108]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^109]: Amended by Annex No 18 of the FA of 5 Oct. 1990 on Financial Aid and Subsidies (Subsidies Act), in force since 1 April 1991 (AS 1991 857; BBl 1997 I 369). The amendment in accordance with the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017, relates to the French and Italian texts only (AS 2016 689; BBl 2013 3729).
+[^110]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^111]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^112]: Amended by No II 22 of the FA of 6 Oct. 2006 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and the Cantons (NFE), in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^113]: SR 725.116.2
+[^114]: Inserted by No 18 of the Subsidies Act of 5 Oct. 1990 (AS 1991 857; BBl 1987 I 369). Repealed by No I of the FA of 19 March 2021 on Administrative Simplifications and Federal Budget Relief, with effect from 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^115]: Repealed by Annex No 18 of the Subsidies Act of 5 Oct. 1990 (AS 1991 857; BBl 1997 I 369). Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4062; BBl 2002 7911).
 [^116]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^117]: Amended by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391). The provision on economic activity in para. 1 let. b comes into force on 1 July 2010 (see No III para. 3 of the said amendment).
-[^118]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^117]: Amended by Annex No 91 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2004 4202).
+[^118]: Repealed by No I of the FA of 20 Dec. 2006, with effect from 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
 [^119]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^120]: SR 711
+[^120]: Amended by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391). The provision on economic activity in para. 1 let. b comes into force on 1 July 2010 (see No III para. 3 of the said amendment).
 [^121]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^122]: SR 172.021
-[^123]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^122]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^123]: SR 711
 [^124]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^125]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^125]: SR 172.021
 [^126]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
-[^127]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^128]: Repealed by Annex No 91 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2004 4202).
-[^129]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^130]: SR 711
-[^131]: Amended by Annex No 17 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^127]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^128]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^129]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351 5391).
+[^130]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^131]: Repealed by Annex No 91 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2004 4202).
 [^132]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^133]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^134]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^135]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^136]: Wording of the second sentence according to Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^137]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^138]: SR 220
-[^139]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^140]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^141]: Expression in German version in accordance with No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the Act.
-[^142]: SR 220
-[^143]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^144]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^133]: SR 711
+[^134]: Amended by Annex No 17 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^135]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^136]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^137]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^138]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^139]: Wording of the second sentence according to Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^140]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^141]: SR 220
+[^142]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^143]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^144]: Expression in German version in accordance with No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the Act.
 [^145]: SR 220
-[^146]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^147]: Originally Title 4.
-[^148]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^149]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^150]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^151]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^146]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^147]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^148]: SR 220
+[^149]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^150]: Originally Title 4.
+[^151]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^152]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^153]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^154]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^155]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^156]: Repealed by Annex No 4 of the Gene Technology Act of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^157]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^158]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^159]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^160]: Previously: type approval testing and labelling
-[^161]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^162]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^163]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^164]: Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4215; BBl 2002 6464).
-[^165]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^166]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^167]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 AS 2020 1269; BBl 2019 5679 5813).
-[^168]: Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737 5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^169]: SR 313.0
-[^170]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by the Annex to the FA of 21 March 2014 Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
-[^171]: Originally Title 5.
-[^172]: Repealed by No II 32 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^173]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^174]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 April 2015 (AS 2015 865; BBl 2014 3673 3685).
-[^175]: SR 616.1
-[^176]: The amendments may be consulted under AS 1984 1122.
-[^177]: FCD of 12 Sept. 1984.
+[^156]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^157]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^158]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^159]: Repealed by Annex No 4 of the Gene Technology Act of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^160]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^161]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^162]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^163]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^164]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^165]: Previously: type approval testing and labelling
+[^166]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^167]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^168]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^169]: Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4215; BBl 2002 6464).
+[^170]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^171]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^172]: Name in accordance with No I 31 of the Ordinance of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^173]: Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 AS 2020 1269; BBl 2019 5679 5813).
+[^174]: Name in accordance with No I 31 of the Ordinance of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^175]: Inserted by the Annex to the FA of 21 March 2014 (AS 2016 2661; BBl 2013 5737 5783). Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^176]: SR 313.0
+[^177]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by the Annex to the FA of 21 March 2014 Amended by No I 3 of the FA of 20 Dec. 2019 on the Extension of the Time Limit for Tax Relief for Natural Gas, Liquid Gas and Biogenic Fuels and on the Amendment of the Federal Act on the Reduction of CO2 Emissions, in force from 1 July 2020 to 31 Dec. 2023 (AS 2020 1269; BBl 2019 5679 5813).
+[^178]: Originally Title 5.
+[^179]: Repealed by No II 32 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^180]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^181]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 April 2015 (AS 2015 865; BBl 2014 3673 3685).
+[^182]: SR 616.1
+[^183]: The amendments may be consulted under AS 1984 1122.
+[^184]: FCD of 12 Sept. 1984.
