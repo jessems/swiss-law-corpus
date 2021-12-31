@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.21.61"
 title: "Beschluss über die Stellung und die Aufgaben des Amtes für Drucksachen und Material"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.21.61/versions/5006/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.21.61/versions/7026/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5889"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté sur le statut et les attributions du Service d'achat du matériel et des imprimés
 
-du 18.11.1985 (version entrée en vigueur le 01.01.2012)
+du 18.11.1985 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -55,7 +55,7 @@ Arrête:
 
 <sup>1</sup> Les établissements et services de l'Etat ainsi que les écoles cantonales doivent recourir au Service.
 
-<sup>2</sup> L'Université, l'Etablissement cantonal d'assurance des bâtiments, les Etablissements de Bellechasse, l'Institut agricole de l'Etat de Fribourg, l'hôpital fribourgeois, le Réseau fribourgeois de soins en santé mentale et l'Etablissement cantonal des assurances sociales peuvent procéder librement au choix du matériel, des machines, des appareils et des travaux prévus à l'article 2 let. a et b. Les exigences de l'ordonnance relative à l'identité visuelle de l'Etat de Fribourg sont toutefois réservées.
+<sup>2</sup> L'Université, l'Etablissement cantonal d'assurance des bâtiments, les Etablissements de Bellechasse, Grangeneuve, l'hôpital fribourgeois, le Réseau fribourgeois de soins en santé mentale et l'Etablissement cantonal des assurances sociales peuvent procéder librement au choix du matériel, des machines, des appareils et des travaux prévus à l'article 2 let. a et b. Les exigences de l'ordonnance relative à l'identité visuelle de l'Etat de Fribourg sont toutefois réservées.
 
 <sup>3</sup> Les commandes sont passées par le Service qui peut, dans certains cas, déléguer cette compétence aux établissements et aux écoles cantonales.
 
@@ -88,6 +88,7 @@ BL/AGS 1985 f 411 / d 420
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
 | 03.12.2002 | Art. 3 | modifié | 01.01.2003 | 2002_132 |
 | 06.12.2011 | Art. 3 | modifié | 01.01.2012 | 2011_140 |
+| 14.12.2021 | Art. 3 al. 2 | modifié | 01.01.2022 | 2021_186 |
 
 # Tableau des modifications – Par article
 
@@ -101,4 +102,5 @@ BL/AGS 1985 f 411 / d 420
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 3 | modifié | 06.12.2011 | 01.01.2012 | 2011_140 |
+| Art. 3 al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
