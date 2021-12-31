@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20200825/de/xml/fedlex-data-admin-ch-eli-cc-2014-761-20200825-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-761-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Jemen
 
-vom 5. Dezember 2014 (Stand am 25. August 2020)
+vom 5. Dezember 2014 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -94,27 +94,27 @@ Das Staatssekretariat für Migration (SEM)[^11] kann Ausnahmen gewähren:
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^14].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
 ###### Art. 5 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 1*a* Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^14]
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 1*a* Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^15]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
 ###### Art. 6 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 1*a* oder 3 verstösst, wird nach Artikel 9 EmbG bestraft.[^15]
+<sup>1</sup> Wer gegen Artikel 1, 1*a* oder 3 verstösst, wird nach Artikel 9 EmbG bestraft.[^16]
 
 <sup>2</sup> Wer gegen Artikel 5 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^16]
+# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^17]
 
-###### Art. 7[^17] Automatische Übernahme von Listen der natürlichen und juristischen Personen, Gruppen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 7[^18] Automatische Übernahme von Listen der natürlichen und juristischen Personen, Gruppen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche und juristische Personen, Gruppen und Organisationen erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
@@ -130,9 +130,9 @@ Anhang
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.*[^18]*
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.[^19]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.*[^19]*
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^20]
 
 [^1]: SR 946.231
 [^2]: Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
@@ -147,9 +147,10 @@ Anhang
 [^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^12]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
 [^13]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
-[^14]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^15]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
-[^16]: Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^16]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
 [^17]: Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^18]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 2140 Sanctions Committee (Yemen) > Sanctions List Materials.
-[^19]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^18]: Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^19]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 2140 Sanctions Committee (Yemen) > Sanctions List Materials.
+[^20]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
