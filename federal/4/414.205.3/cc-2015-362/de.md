@@ -4,8 +4,8 @@ sr: "414.205.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/362"
 title: "Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-362-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/362/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-362-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des Hochschulrates <br>über die Akkreditierung im Hochschulbereich
 
 (Akkreditierungsverordnung HFKG)**[^1]**
 
-vom 28. Mai 2015 (Stand am 1. Januar 2021)
+vom 28. Mai 2015 (Stand am 1. Januar 2022)
 
 Der Hochschulrat,
 
@@ -68,7 +68,7 @@ Eine Hochschule oder eine andere Institution des Hochschulbereichs wird zur inst
 - d. Sie verfügt über ein Qualitätssicherungssystem (Art. 30 Abs. 1 Bst. a HFKG).
 - e. Sie ist mit dem europäischen Hochschulraum kompatibel.
 - f. Sie verfügt in der Schweiz abgestimmt auf ihren Typ und auf ihr Profil über Infrastruktur und Personal für Lehre, Forschung und Dienstleistung.
-- g.[^9] ...
+- g.[^9] …
 - h. Sie verfügt über die Ressourcen, ihre Tätigkeit langfristig aufrechtzuerhalten (Art. 30 Abs. 1 Bst. c HFKG), und hat Vorkehrungen getroffen, damit die Studierenden ein einmal aufgenommenes Studienprogramm bis zu Ende absolvieren können.
 - i. Sie ist eine juristische Person in der Schweiz.
 
@@ -184,7 +184,7 @@ Sie erstellt einen Bericht. Dieser umfasst:
 
 Für die Zusammensetzung der Gutachtergruppe gilt überdies Folgendes:
 
-- a. Bei einer institutionellen Akkreditierung setzt sich die Gutachtergruppe aus mindestens fünf Gutachterinnen und Gutachtern zusammen. Die Gruppe verfügt insgesamt über aktuelle und internationale Erfahrung in der Leitung oder Steuerung einer Hochschule oder einer anderen Institution des Hochschulbereichs, in der hochschulinternen Qualitätssicherung, in der Lehre und Forschung sowie je nach Hochschule oder anderer Institution des Hochschulbereichs in der Berufspraxis oder in einer ausserakademischen Perspektive.
+- a. Bei einer institutionellen Akkreditierung setzt sich die Gutachtergruppe aus mindestens fünf Gutachterinnen und Gutachtern zusammen. Die Gruppe verfügt insgesamt über aktuelle und internationale Erfahrung in der Leitung <br> oder Steuerung einer Hochschule oder einer anderen Institution des Hochschulbereichs, in der hochschulinternen Qualitätssicherung, in der Lehre und Forschung sowie je nach Hochschule oder anderer Institution des Hochschulbereichs in der Berufspraxis oder in einer ausserakademischen Perspektive.
 - b. Führt die zu akkreditierende Hochschule eine integrierte pädagogische Hochschule, so müssen die entsprechenden Kompetenzen in der Gutachtergruppe vertreten sein.
 - c. Bei einer Programmakkreditierung setzt sich die Gutachtergruppe aus mindestens vier Gutachterinnen und Gutachtern zusammen, die auf adäquate Weise die Lehre sowie die Berufspraxis repräsentieren.[^16] Bei reglementierten Berufen sind die zusätzlichen Anforderungen der Spezialgesetze zu berücksichtigen.
 - d. Für die institutionelle Akkreditierung und für die Programmakkreditierung von grundständigen Studiengängen (Bachelor- und Masterstudiengänge) muss ein Mitglied der Gutachtergruppe aus dem Kreis der Studierenden kommen.
@@ -219,9 +219,9 @@ Der Akkreditierungsrat hat die Möglichkeit:
 
 <sup>4</sup> Er informiert die Hochschule oder die andere Institution des Hochschulbereichs sowie die Akkreditierungsagentur über seinen Entscheid.
 
-<sup>5</sup> Die Akkreditierungsentscheide sind gemäss Artikel 65 Absatz 2 HFKG nicht anfechtbar. Die Hochschule oder die andere Institution des Hochschulbereichs kann ein Wiedererwägungsgesuch beim Akkreditierungsrat einreichen.
+<sup>5</sup> …[^18]
 
-###### Art. 15a[^18] Überprüfung der Erfüllung der Auflagen
+###### Art. 15a[^19] Überprüfung der Erfüllung der Auflagen
 
 <sup>1</sup> Die Hochschule oder die andere Institution des Hochschulbereichs reicht innerhalb der im Akkreditierungsentscheid festgelegten Frist beim Akkreditierungsrat einen Bericht zur Auflagenerfüllung ein. Der Akkreditierungsrat leitet den Bericht an die Agentur weiter.
 
@@ -245,7 +245,7 @@ Der Akkreditierungsrat hat die Möglichkeit:
 
 Die Hochschule oder die andere Institution des Hochschulbereichs muss jede Änderung, die dazu führt, dass die Anforderungen gemäss Artikel 6 oder 7 nicht mehr erfüllt sind, dem Akkreditierungsrat unverzüglich zur Kenntnis bringen.
 
-###### Art. 18[^19] Verwaltungsmassnahmen
+###### Art. 18[^20] Verwaltungsmassnahmen
 
 Sind die Voraussetzungen für die Akkreditierung nicht mehr erfüllt, so trifft der Akkreditierungsrat Massnahmen nach Artikel 64 Absätze 1 und 2 HFKG.
 
@@ -281,7 +281,7 @@ Die Qualitätsstandards für die Programmakkreditierung umfassen die Standards, 
 
 ###### Art. 24 Übergangsbestimmung
 
-Die Hochschulen und die anderen Institutionen des Hochschulbereichs, die nach UFG[^20] oder FHSG[^21] als beitragsberechtigt anerkannt waren, können die Studienprogramme, deren Akkreditierung nach HFKG im Medizinalberufegesetz vom 23. Juni 2006[^22] vorgesehen ist, oder die Fachhochschulstudiengänge im Fachbereich Gesundheit längstens bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die Voraussetzungen nach Artikel 5 Absatz 1 Buchstabe a nicht erfüllen.
+Die Hochschulen und die anderen Institutionen des Hochschulbereichs, die nach UFG[^21] oder FHSG[^22] als beitragsberechtigt anerkannt waren, können die Studienprogramme, deren Akkreditierung nach HFKG im Medizinalberufegesetz vom 23. Juni 2006[^23] vorgesehen ist, oder die Fachhochschulstudiengänge im Fachbereich Gesundheit längstens bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die Voraussetzungen nach Artikel 5 Absatz 1 Buchstabe a nicht erfüllen.
 
 ###### Art. 25 Inkrafttreten
 
@@ -363,16 +363,17 @@ Anhang 2
 [^7]: ECTS = European Credit Transfer System
 [^8]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
 [^9]: Aufgehoben durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5929).
-[^10]: [AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307 3437 Ziff. II 18, 2012 3655 Ziff. I 10, 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
-[^11]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
+[^10]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10; 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
+[^11]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
 [^12]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
 [^13]: Fassung gemäss Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375).
 [^14]: Eingefügt durch Ziff. I der V des Hochschulrats vom 23. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7375).
 [^15]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
 [^16]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
 [^17]: SR 172.021
-[^18]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^19]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
-[^20]: [AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307 3437 Ziff. II 18, 2012 3655 Ziff. I 10, 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
-[^21]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
-[^22]: SR 811.11
+[^18]: Aufgehoben durch Ziff. I der V des Hochschulrats vom 25. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 788).
+[^19]: Eingefügt durch Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^20]: Fassung gemäss Ziff. I der V des Hochschulrats vom 26. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5929).
+[^21]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2012 3655 Ziff. I 10; 2011 5871. AS 2014 4103 Anhang Ziff. I 1]
+[^22]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]
+[^23]: SR 811.11
