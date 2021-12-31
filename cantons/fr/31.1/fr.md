@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/190066/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
 
 31.1
 Loi d'application du code pénal (LACP)
-du 06.10.2006 (version entrée en vigueur le 01.07.2020)
+du 06.10.2006 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu le code pénal suisse du 21 décembre 1937, dans sa teneur selon les modifications du 13 décembre 2002 et du 24 mars 2006 (ci-après: le code pénal);
@@ -170,22 +170,21 @@ b) les infractions au droit cantonal administratif et de procédure prévues
 par la législation spéciale.
 2
 La poursuite et le jugement des infractions ont lieu conformément à la loi
-sur la justice. Les lois prévoyant une procédure d'amendes d'ordre sont réservées.
+sur la justice. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 3
 Seules les contraventions de droit cantonal commises sur le territoire du
 canton sont réprimées par le droit fribourgeois.
 Art. 10
 Droit applicable
 1
-Les dispositions des articles 103 à 109 du code pénal sont applicables par
-analogie aux infractions au droit cantonal. Les lois prévoyant une procédure
-d'amendes d'ordre sont réservées.
+Les dispositions des articles 103 à 109 et 79a du code pénal sont applicables
+par analogie aux infractions au droit cantonal. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 2
 Toutefois, sauf disposition légale contraire, les infractions au droit cantonal
 sont punissables même quand elles ont été commises par négligence.
 3
-Les dispositions concernant la responsabilité de l'entreprise (art. 102 et 102a
-du code pénal) s'appliquent par analogie.
+Les règles du code pénal concernant la responsabilité de l'entreprise (art.
+102 CP) s'appliquent par analogie.
 4
 Le minimum de l'amende est toujours de 50 francs.
 3.2
@@ -455,6 +454,9 @@ Elément touché
 07.10.2016
 24.06.2020
 24.06.2020
+06.10.2021
+06.10.2021
+06.10.2021
 
 Acte
 Art. 4
@@ -474,6 +476,9 @@ Art. 17
 Art. 21
 Art. 8a
 Art. 8b
+Art. 9 al. 2
+Art. 10 al. 1
+Art. 10 al. 3
 
 Type de
 modification
@@ -495,6 +500,9 @@ abrogé
 abrogé
 introduit
 introduit
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -516,6 +524,9 @@ vigueur
 01.01.2018
 01.07.2020
 01.07.2020
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -532,13 +543,15 @@ vigueur
 01.07.2020
 01.01.2011
 01.07.2015
+01.01.2022
 01.07.2015
+01.01.2022
+01.01.2022
 01.01.2014
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2011
-01.01.2018
 
 Source (ROF depuis 2002)
 
@@ -560,6 +573,9 @@ Source (ROF depuis 2002)
 2016_127
 2020_085
 2020_085
+2021_120
+2021_120
+2021_120
 
 Tableau des modifications – Par article
 Elément touché
@@ -574,13 +590,15 @@ Art. 8a
 Art. 8b
 Art. 9
 Art. 9
+Art. 9 al. 2
 Art. 10
+Art. 10 al. 1
+Art. 10 al. 3
 Art. 12a
 Art. 15
 Art. 16
 Art. 17
 Art. 19
-Art. 21
 
 Type de
 modification
@@ -596,12 +614,14 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
 abrogé
 abrogé
 modifié
-abrogé
 
 Adoption
 06.10.2006
@@ -615,13 +635,15 @@ Adoption
 24.06.2020
 31.05.2010
 19.12.2014
+06.10.2021
 19.12.2014
+06.10.2021
+06.10.2021
 11.09.2013
 07.10.2016
 07.10.2016
 07.10.2016
 31.05.2010
-07.10.2016
 
 9
 
@@ -636,10 +658,34 @@ Adoption
 2020_085
 2010_066
 2014_103
+2021_120
 2014_103
+2021_120
+2021_120
 2013_070
 2016_127
 2016_127
 2016_127
 2010_066
+
+31.1
+
+Code pénal – Loi d'application
+Elément touché
+Art. 21
+
+Type de
+modification
+abrogé
+
+Adoption
+07.10.2016
+
+10
+
+Entrée en
+vigueur
+01.01.2018
+
+Source (ROF depuis 2002)
 2016_127
