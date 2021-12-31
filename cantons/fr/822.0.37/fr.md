@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/6688/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.37/versions/7473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les tarifs de référence des hôpitaux et des maisons de naissance
 
-du 09.12.2020 (version entrée en vigueur le 01.01.2021)
+du 07.12.2021 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -21,37 +21,32 @@ Vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal);
 
 Considérant:
 
-L'article 41 al. 1<sup>bis</sup>, 2<sup>e</sup> phr., LAMal dispose que, en cas de traitement hospitalier par convenance personnelle dans un hôpital répertorié hors canton, l'assureur-maladie et le canton de résidence prennent en charge leur part respective de rémunération au sens de l'article 49a LAMal, jusqu'à concurrence du tarif applicable pour ce traitement dans un hôpital répertorié du canton de résidence.
+L'article 41 al. 1bis, 2<sup>e</sup> phr. LAMal dispose que, en cas de traitement hospitalier par convenance personnelle dans un hôpital répertorié hors canton, l'assureur-maladie et le canton de résidence prennent en charge leur part respective de rémunération au sens de l'article 49a LAMal, jusqu'à concurrence du tarif applicable pour ce traitement dans un hôpital répertorié du canton de résidence.
 
 Les tarifs de référence doivent dès lors être fixés.
 
-A la suite de l'adaptation des paramètres servant de base pour le calcul des tarifs de référence, le tarif de référence (*baserate*) pour les prestations qui peuvent être fournies par un hôpital ou une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise, le forfait journalier pour la réadaptation en paraplégie ainsi que le *baserate* pour les hospitalisations psychiatriques sont adaptés.
+A la suite de l'adaptation des paramètres servant de base pour le calcul des tarifs de référence et en vue de l'introduction de la nouvelle structure tarifaire uniforme au niveau Suisse ST Reha dans le domaine de la réadaptation, le tarif de référence (baserate) pour les prestations qui peuvent être fournies par un hôpital ou une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise ainsi que les tarifs pour la réadaptation sont adaptés.
 
-Sur la proposition de la Direction de la santé et des affaires sociales,
+Sur proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Les tarifs de référence (*baserates*) selon l'article 41 al. 1<sup>bis</sup>, 2<sup>e</sup> phr., LAMal pour les hospitalisations somatiques aiguës sont fixés comme il suit:
+<sup>1</sup> Les tarifs de référence (baserates) selon l'article 41 al. 1bis, 2<sup>e</sup> phr. LAMal pour les hospitalisations somatiques aiguës sont fixés comme il suit:
 
-- a) prestations qui peuvent être fournies par un hôpital ou une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise
-- b) autres prestations
+- a) pour les prestations qui peuvent être fournies par un hôpital ou une maison de naissance du canton de Fribourg répertoriés dans la liste hospitalière fribourgeoise
+- b) pour les autres prestations
 
 ###### Art. 2
 
-<sup>1</sup> Les tarifs de référence selon l'article 41 al. 1<sup>bis</sup>, 2<sup>e</sup> phr., LAMal pour les hospitalisations somatiques non aiguës sont des forfaits journaliers et sont fixés comme il suit:
+<sup>1</sup> Le tarif de référence (baserate) selon l'article 41 al. 1bis, 2<sup>e</sup> phr. LAMal pour les hospitalisations somatiques non aiguës est fixé comme il suit:
 
-- a) réadaptation générale, générale de type neurologique et pulmonaire
-- b) réadaptation gériatrique
-- c) réadaptation cardio-vasculaire
-- d) réadaptation en paraplégie
-- e) neuroréhabilitation intensive
-- f) autres formes de réadaptation
+- a) réadaptation (à l'exception des réadaptations en paraplégie et précoces pour lesquelles s'applique le tarif LAMal en vigueur du fournisseur de prestations)
 
 ###### Art. 3
 
-<sup>1</sup> Le tarif de référence (*baserate*) selon l'article 41 al. 1<sup>bis</sup>, 2<sup>e</sup> phr., LAMal pour les hospitalisations psychiatriques est fixé comme il suit:
+<sup>1</sup> Le tarif de référence (baserate) selon l'article 41 al. 1bis, 2<sup>e</sup> phr. LAMal pour les hospitalisations psychiatriques est fixé comme il suit:
 
 - a) psychiatrie
 
@@ -63,16 +58,16 @@ Arrête:
 
 <sup>1</sup> Les tarifs de référence peuvent être modifiés à tout moment. Une modification ainsi que des rétrocessions financières rétroactives sont toutefois exclues.
 
-2020_176
+2021_169
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 09.12.2020 | Acte | acte de base | 01.01.2021 | 2020_176 |
+| 07.12.2021 | Acte | acte de base | 01.01.2022 | 2021_169 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 09.12.2020 | 01.01.2021 | 2020_176 |
+| Acte | acte de base | 07.12.2021 | 01.01.2022 | 2021_169 |
