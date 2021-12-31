@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188928/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.1
 Gesetz zur Ausführung der Bundesgesetzgebung über den
 Strassenverkehr (AGSVG)
-vom 12.11.1981 (Fassung in Kraft getreten am 01.07.2020)
+vom 12.11.1981 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG) und
@@ -31,8 +31,7 @@ Anwendungsbereich
 Art. 1
 Anwendungsbereich
 1
-Dieses Gesetz regelt die Anwendung des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr (SVG) und des Bundesgesetzes vom 24.
-Juni 1970 über Ordnungsbussen im Strassenverkehr (OBG) sowie deren Ausführungsvorschriften.
+Dieses Gesetz regelt die Anwendung des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr (SVG) und seine Ausführungsvorschriften.
 2
 Das Gesetz über die Reklamen, das Gesetz über die Besteuerung der
 Motorfahrzeuge und Anhänger sowie das Strassengesetz bleiben vorbehalten.
@@ -45,6 +44,7 @@ a) er gibt die Stellungnahme oder das Einverständnis des Kantons oder
 macht in dessen Namen Vorschläge in den Fällen nach Bundesgesetzgebung; wenn nötig befragt er die betroffenen Gemeinden;
 b) er ernennt die Mitglieder der in den Artikeln 8 und 10 dieses Gesetzes
 vorgesehenen Kommissionen;
+
 1
 
 781.1
@@ -99,7 +99,7 @@ d) die Neuprüfung und die Nachprüfungen der Fahrzeuge.
 
 1)
 
-Heute: Sicherheits- und Justizdirektion.
+Heute: Sicherheits-, Justiz- und Sportdirektion.
 
 2
 
@@ -150,7 +150,7 @@ Die Kommission für administrative Massnahmen ist zuständig für die Entscheide
 a) die Verweigerung oder den Entzug des Führer- oder Lernfahrausweises;
 2)
 
-Heute: Raumplanungs-, Umwelt- und Baudirektion.
+Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 
 3
 
@@ -238,7 +238,7 @@ Art. 16
 Art. 17
 Kompetenz im Allgemeinen
 1
-Zuwiderhandlungen werden unter Vorbehalt der nachfolgenden Bestimmungen nach dem Justizgesetz verfolgt und beurteilt.
+Zuwiderhandlungen werden unter Vorbehalt der nachfolgenden Bestimmungen nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 Art. 18
 Kompetenz des Oberamtmannes
 1
@@ -279,49 +279,24 @@ bezeichneten Widerhandlungen eine Busse von 50 bis 2000 Franken vorsehen.
 Die Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 6
 
-Ordnungsbussen
+…
 
 Art. 23
-Kantonspolizei
-1
-Die Kantonspolizei ist für die Verhängung von Ordnungsbussen im
-Strassenverkehr gemäss OBG und OBV zuständig.
-2
-Wird die Busse nicht sofort oder innert 30 Tagen bezahlt, so wird die Zuwiderhandlung dem Oberamtmann angezeigt; dieser entscheidet nach dem Justizgesetz.
-Art. 24
-Gemeinden – Anweisung der Kompetenz
-1
-Die Zuständigkeit zur Verhängung von Ordnungsbussen an die Strassenbenützer für Zuwiderhandlungen gegen Vorschriften über das Parkieren mit beschränkter Parkzeit (blaue Zonen, Parkometer) wird vom Staatsrat den
-Gemeinden übertragen, die ein entsprechendes Gesuch einreichen und diese
-Parkzonen auf eigene Kosten erstellen und unterhalten.
-2
-Der Staatsrat kann zeitweise und unter gewissen Bedingungen den Gemeinden die Zuständigkeit zur Verhängung anderer Ordnungsbussen übertragen,
-sofern sie es verlangen. Er erstellt in jedem Falle die Liste der Bussen, die
-verhängt werden können.
-Art. 25
-Gemeinden – Verfahren
-1
-Die Ordnungsbusse wird vom Gemeindebeamten eingezogen, der von der
-Gemeinde hierfür ermächtigt ist.
-6
 
-781.1
-
-Strassenverkehr – G
-
-Wird die Busse nicht sofort oder innert 30 Tagen gezahlt, so wird die Zuwiderhandlung dem Gemeinderat angezeigt.
-3
 …
-4
-Im Übrigen gilt Artikel 86 des Gesetzes vom 25. September 1980 über die
-Gemeinden.
-2
+
+Art. 24
+
+…
+
+Art. 25
+
+…
 
 Art. 26
-Gemeinden – Ertrag der Ordnungsbussen
-1
-Der Ertrag der von den Gemeinden eingezogenen Ordnungsbussen verbleibt
-den Gemeinden.
+
+…
+
 7 Schluss- und Übergangsbestimmungen
 Art. 27
 Aufhebung und Übergangsrecht
@@ -340,7 +315,7 @@ Datum seines Inkrafttretens fest. 3)
 
 Datum des Inkrafttretens: 1. September 1982 (StRB 16.03.1982).
 
-7
+6
 
 781.1
 
@@ -502,7 +477,7 @@ geändert
 geändert
 geändert
 
-8
+7
 
 Inkrafttreten
 01.09.1982
@@ -618,6 +593,13 @@ Beschluss
 31.05.2010
 11.09.2013
 16.10.2019
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
 
 Berührtes Element
 Art. 19
@@ -626,6 +608,13 @@ Art. 22
 Art. 23
 Art. 18
 Art. 18 Abs. 1
+Art. 1 Abs. 1
+Art. 17 Abs. 1
+Abschnitt 6
+Art. 23
+Art. 24
+Art. 25
+Art. 26
 
 Änderungstyp
 geändert
@@ -634,6 +623,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Inkrafttreten
 01.01.2011
@@ -642,6 +638,13 @@ Inkrafttreten
 01.01.2011
 01.01.2014
 01.07.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2010_066
@@ -650,6 +653,13 @@ Quelle (ASF seit 2002)
 2010_066
 2013_070
 2019_082
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
 
 Inkrafttreten
 01.09.1982
@@ -657,6 +667,7 @@ Inkrafttreten
 01.01.1999
 01.04.1987
 01.01.1999
+01.01.2022
 01.04.1987
 01.01.1992
 01.01.1999
@@ -683,14 +694,6 @@ Inkrafttreten
 01.01.1992
 01.01.1992
 01.01.2008
-01.01.1992
-01.01.1999
-01.01.1992
-01.01.1992
-01.01.1992
-01.12.1998
-01.01.2011
-01.12.1998
 
 Quelle (ASF seit 2002)
 BL/AGS 1981 f 279 / d 279
@@ -698,6 +701,7 @@ BL/AGS 1998 f 103 / d 105
 BL/AGS 1998 f 103 / d 105
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1998 f 103 / d 105
+2021_120
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 103 / d 105
@@ -724,14 +728,6 @@ BL/AGS 1998 f 103 / d 105
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2008_001
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 103 / d 105
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1997 f 376 / d 383
-2010_066
-BL/AGS 1997 f 376 / d 383
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -740,6 +736,7 @@ Erlasstitel
 Ingress
 Art. 1
 Art. 1
+Art. 1 Abs. 1
 Art. 2
 Art. 2
 Art. 2
@@ -766,14 +763,6 @@ Art. 11
 Abschnitt 4
 Art. 12
 Art. 12
-Art. 13
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 17
-Art. 17
-Art. 18
 
 Änderungstyp
 Grunderlass
@@ -799,19 +788,12 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -822,6 +804,7 @@ Beschluss
 17.02.1998
 06.11.1986
 17.02.1998
+06.10.2021
 06.11.1986
 25.09.1991
 17.02.1998
@@ -848,21 +831,22 @@ Beschluss
 25.09.1991
 25.09.1991
 08.01.2008
-25.09.1991
-17.02.1998
-25.09.1991
-25.09.1991
-25.09.1991
-18.09.1997
-31.05.2010
-18.09.1997
 
-9
+8
 
 781.1
 
 Strassenverkehr – G
 Berührtes Element
+Art. 13
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 17
+Art. 17 Abs. 1
+Art. 18
 Art. 18
 Art. 18
 Art. 18
@@ -876,13 +860,22 @@ Art. 22
 Art. 22
 Art. 22
 Art. 22
+Abschnitt 6
 Art. 23
 Art. 23
+Art. 23
+Art. 24
 Art. 25
+Art. 25
+Art. 26
 Art. 26
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -899,8 +892,27 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
 
 Beschluss
+25.09.1991
+17.02.1998
+25.09.1991
+25.09.1991
+25.09.1991
+18.09.1997
+31.05.2010
+06.10.2021
+18.09.1997
 14.11.2002
 31.05.2010
 11.09.2013
@@ -914,14 +926,28 @@ Beschluss
 17.02.1998
 06.10.2006
 31.05.2010
+06.10.2021
 17.02.1998
 31.05.2010
+06.10.2021
+06.10.2021
 18.09.1997
+06.10.2021
 07.02.1996
+06.10.2021
 
-10
+9
 
 Inkrafttreten
+01.01.1992
+01.01.1999
+01.01.1992
+01.01.1992
+01.01.1992
+01.12.1998
+01.01.2011
+01.01.2022
+01.12.1998
 01.01.2005
 01.01.2011
 01.01.2014
@@ -935,12 +961,26 @@ Inkrafttreten
 01.01.1999
 01.01.2007
 01.01.2011
+01.01.2022
 01.01.1999
 01.01.2011
+01.01.2022
+01.01.2022
 01.12.1998
+01.01.2022
 01.01.1997
+01.01.2022
 
 Quelle (ASF seit 2002)
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1998 f 103 / d 105
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1997 f 376 / d 383
+2010_066
+2021_120
+BL/AGS 1997 f 376 / d 383
 2002_120
 2010_066
 2013_070
@@ -954,7 +994,12 @@ BL/AGS 1997 f 376 / d 383
 BL/AGS 1998 f 103 / d 105
 2006_120
 2010_066
+2021_120
 BL/AGS 1998 f 103 / d 105
 2010_066
+2021_120
+2021_120
 BL/AGS 1997 f 376 / d 383
+2021_120
 BL/AGS 1996 f 65 / d 66
+2021_120

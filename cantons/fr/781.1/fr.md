@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188928/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 781.1
 Loi d'application de la législation fédérale sur la circulation
 routière (LALCR)
-du 12.11.1981 (version entrée en vigueur le 01.07.2020)
+du 12.11.1981 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) et
@@ -30,8 +30,7 @@ Art. 1
 Champ d'application
 1
 La présente loi régit l'application de la loi fédérale du 19 décembre 1958 sur
-la circulation (LCR) et de la loi fédérale du 24 juin 1970 sur les amendes
-d'ordre (LAO) ainsi que de leurs dispositions d'exécution.
+la circulation routière (LCR) ainsi que de ses dispositions d'exécution.
 2
 La loi sur les réclames, la loi sur l'imposition des véhicules automobiles et
 des remorques ainsi que la loi sur les routes sont réservées.
@@ -48,14 +47,14 @@ nom de celui-ci dans les cas prévus par la législation fédérale; il
 consulte s'il y a lieu les communes intéressées;
 b) il nomme les membres des commissions prévues aux articles 8 et 10 de
 la présente loi;
-
+c) il arrête le tarif des émoluments dus en matière de circulation routière et
+celui des taxes à percevoir pour l'utilisation accrue des routes par des
+transports spéciaux;
 1
 
 781.1
 
 Circulation routière – L
-
-c)
 
 d)
 e)
@@ -67,9 +66,6 @@ i)
 
 j)
 
-il arrête le tarif des émoluments dus en matière de circulation routière et
-celui des taxes à percevoir pour l'utilisation accrue des routes par des
-transports spéciaux;
 il peut édicter des prescriptions complémentaires de la législation fédérale, notamment au sens de l'article 106 al. 3 LCR;
 il prend les dispositions pour interdire, restreindre ou régler la circulation des véhicules automobiles ou d'autres catégories de véhicules ou
 d'usagers en dehors des routes, lorsque ces mesures relèvent du droit
@@ -108,9 +104,10 @@ Il exerce en outre toutes les tâches et compétences qui lui sont attribuées p
 les dispositions d'exécution de la présente loi.
 4
 L'organisation et la gestion de l'Office sont régies par une loi spéciale.
+
 1)
 
-Actuellement: Direction de la sécurité et de la justice.
+Actuellement: Direction de la sécurité, de la justice et du sport.
 
 2
 
@@ -158,12 +155,11 @@ c) l'interdiction de faire usage d'un permis de conduire étranger ou internatio
 2
 La Commission est composée d'un président, d'un président suppléant et de
 huit membres. Elle siège à trois membres.
-3
-La Commission est présidée par le directeur de l'Office de la circulation et
-de la navigation ou le chef de son service juridique. Son secrétariat est assumé par cet Office.
+
 2)
 
-Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de
+l'environnement.
 
 3
 
@@ -171,9 +167,12 @@ Actuellement: Direction de l'aménagement, de l'environnement et des constructio
 
 Circulation routière – L
 
+La Commission est présidée par le directeur de l'Office de la circulation et
+de la navigation ou le chef de son service juridique. Son secrétariat est assumé par cet Office.
+4
 Le Conseil d'Etat fixe les règles d'organisation et de fonctionnement de la
 Commission.
-4
+3
 
 Art. 9
 
@@ -205,6 +204,13 @@ décide sur le préavis du Service des communes; le règlement peut prévoir des
 b) elles accordent les exceptions prévues à l'article 20 de l'ordonnance du
 13 novembre 1962 sur les règles de la circulation routière;
 c) elles exercent les autres tâches qui leur sont déléguées par les dispositions d'exécution de la présente loi.
+
+4
+
+781.1
+
+Circulation routière – L
+
 4
 
 Recours
@@ -214,17 +220,9 @@ Principe
 1
 Les décisions prises en application de la présente loi sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
-
-4
-
-781.1
-
-Circulation routière – L
-
+2
 En particulier, les décisions de la Commission des mesures administratives
 peuvent faire l'objet d'un recours au Tribunal cantonal.
-2
-
 Art. 13
 
 …
@@ -251,7 +249,7 @@ Art. 17
 Compétence en général
 1
 La poursuite et le jugement des infractions ont lieu conformément à la loi
-sur la justice, sous réserve des dispositions qui suivent.
+sur la justice, sous réserve des dispositions qui suivent. La législation cantonale et fédérale sur les amendes d'ordre demeure réservée.
 Art. 18
 Compétence du préfet
 1
@@ -267,13 +265,6 @@ Attraction de compétence
 1
 Lorsque plusieurs personnes sont impliquées dans un accident et qu'elles relèvent de différentes autorités pénales, elles sont toutes déférées à l'autorité
 compétente pour connaître de l'infraction la plus grave.
-Art. 20
-Maintien de compétence
-1
-Lorsque l'autorité compétente pour connaître de l'infraction la plus grave a
-été régulièrement saisie, elle reste compétente pour connaître du cas, même si
-l'infraction devait se révéler moins grave par la suite et entrer de ce fait dans
-la compétence d'une autre autorité.
 
 5
 
@@ -281,6 +272,13 @@ la compétence d'une autre autorité.
 
 Circulation routière – L
 
+Art. 20
+Maintien de compétence
+1
+Lorsque l'autorité compétente pour connaître de l'infraction la plus grave a
+été régulièrement saisie, elle reste compétente pour connaître du cas, même si
+l'infraction devait se révéler moins grave par la suite et entrer de ce fait dans
+la compétence d'une autre autorité.
 Art. 21
 Mesures probatoires
 1
@@ -294,49 +292,24 @@ Les dispositions d'exécution de la présente loi peuvent prévoir pour les infr
 L'amende est prononcée par le préfet conformément à la loi sur la justice.
 6
 
-Amendes d'ordre
+…
 
 Art. 23
-Gendarmerie
-1
-La compétence de percevoir les amendes d'ordre auprès des usagers de la
-route conformément à la LAO et l'OAO est attribuée à la gendarmerie.
-2
-A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au préfet, qui statue conformément à la loi sur la justice.
-Art. 24
-Communes – Délégation de compétence
-1
-La compétence d'infliger les amendes d'ordre aux usagers de la route pour
-les infractions aux dispositions régissant le stationnement à durée limitée
-(zones bleues et parcomètres) est déléguée par le Conseil d'Etat aux communes qui en font la demande et qui aménagent et entretiennent ces zones de
-parcage à leurs frais.
-2
-Le Conseil d'Etat peut déléguer, à titre temporaire et à certaines conditions,
-la compétence d'infliger d'autres amendes d'ordre, aux communes qui en font
-la demande. Il arrête, dans chaque cas, la liste des amendes qui peuvent être
-infligées.
-Art. 25
-Communes – Procédure
-1
-L'amende d'ordre est perçue par l'agent communal préposé à cette tâche par
-la commune.
-2
-A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au conseil communal.
-3
+
 …
-4
-Pour le surplus, l'article 86 de la loi du 25 septembre 1980 sur les communes est applicable.
 
-6
+Art. 24
 
-781.1
+…
 
-Circulation routière – L
+Art. 25
+
+…
 
 Art. 26
-Communes – Produit de l'amende
-1
-Le produit des amendes d'ordre que les communes encaissent leur est acquis.
+
+…
+
 7
 
 Dispositions finales et transitoires
@@ -358,7 +331,7 @@ de son entrée en vigueur. 3)
 
 Date d'entrée en vigueur: 1er septembre 1982 (ACE 16.03.1982).
 
-7
+6
 
 781.1
 
@@ -572,7 +545,7 @@ vigueur
 01.01.2011
 01.01.2011
 
-8
+7
 
 Source (ROF depuis 2002)
 BL/AGS 1981 f 279 / d 279
@@ -639,6 +612,13 @@ Elément touché
 31.05.2010
 11.09.2013
 16.10.2019
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
+06.10.2021
 
 Art. 18
 Art. 19
@@ -647,6 +627,13 @@ Art. 22
 Art. 23
 Art. 18
 Art. 18 al. 1
+Art. 1 al. 1
+Art. 17 al. 1
+Section 6
+Art. 23
+Art. 24
+Art. 25
+Art. 26
 
 Type de
 modification
@@ -657,6 +644,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 
 Entrée en
 vigueur
@@ -667,6 +661,13 @@ vigueur
 01.01.2011
 01.01.2014
 01.07.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -677,6 +678,7 @@ vigueur
 01.01.1999
 01.04.1987
 01.01.1999
+01.01.2022
 01.04.1987
 01.01.1992
 01.01.1999
@@ -700,14 +702,6 @@ vigueur
 01.01.2003
 01.01.1999
 01.01.2003
-01.01.1992
-01.01.1992
-01.01.2008
-01.01.1992
-01.01.1999
-01.01.1992
-01.01.1992
-01.01.1992
 
 Source (ROF depuis 2002)
 
@@ -718,6 +712,13 @@ Source (ROF depuis 2002)
 2010_066
 2013_070
 2019_082
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
+2021_120
 
 Tableau des modifications – Par article
 Elément touché
@@ -726,6 +727,7 @@ Titre de l'acte
 Préambule
 Art. 1
 Art. 1
+Art. 1 al. 1
 Art. 2
 Art. 2
 Art. 2
@@ -749,14 +751,6 @@ Art. 10
 Art. 10
 Art. 11
 Art. 11
-Section 4
-Art. 12
-Art. 12
-Art. 13
-Art. 13
-Art. 14
-Art. 15
-Art. 16
 
 Type de
 modification
@@ -783,19 +777,12 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
 modifié
-abrogé
-abrogé
+modifié
+modifié
+modifié
 
 Adoption
 12.11.1981
@@ -803,6 +790,7 @@ Adoption
 17.02.1998
 06.11.1986
 17.02.1998
+06.10.2021
 06.11.1986
 25.09.1991
 17.02.1998
@@ -826,22 +814,15 @@ Adoption
 14.11.2002
 17.02.1998
 14.11.2002
-25.09.1991
-25.09.1991
-08.01.2008
-25.09.1991
-17.02.1998
-25.09.1991
-25.09.1991
-25.09.1991
 
-9
+8
 
 BL/AGS 1981 f 279 / d 279
 BL/AGS 1998 f 103 / d 105
 BL/AGS 1998 f 103 / d 105
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1998 f 103 / d 105
+2021_120
 BL/AGS 1986 f 325 / d 334
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1998 f 103 / d 105
@@ -865,21 +846,22 @@ BL/AGS 1998 f 103 / d 105
 2002_120
 BL/AGS 1998 f 103 / d 105
 2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-2008_001
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1998 f 103 / d 105
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1991 f 448 / d 455
 
 781.1
 
 Circulation routière – L
 Elément touché
+Section 4
+Art. 12
+Art. 12
+Art. 13
+Art. 13
+Art. 14
+Art. 15
+Art. 16
 Art. 17
 Art. 17
+Art. 17 al. 1
 Art. 18
 Art. 18
 Art. 18
@@ -894,9 +876,14 @@ Art. 22
 Art. 22
 Art. 22
 Art. 22
+Section 6
 Art. 23
 Art. 23
+Art. 23
+Art. 24
 Art. 25
+Art. 25
+Art. 26
 Art. 26
 
 Type de
@@ -905,6 +892,10 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -921,10 +912,29 @@ modifié
 modifié
 modifié
 modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
 
 Adoption
+25.09.1991
+25.09.1991
+08.01.2008
+25.09.1991
+17.02.1998
+25.09.1991
+25.09.1991
+25.09.1991
 18.09.1997
 31.05.2010
+06.10.2021
 18.09.1997
 14.11.2002
 31.05.2010
@@ -939,17 +949,31 @@ Adoption
 17.02.1998
 06.10.2006
 31.05.2010
+06.10.2021
 17.02.1998
 31.05.2010
+06.10.2021
+06.10.2021
 18.09.1997
+06.10.2021
 07.02.1996
+06.10.2021
 
-10
+9
 
 Entrée en
 vigueur
+01.01.1992
+01.01.1992
+01.01.2008
+01.01.1992
+01.01.1999
+01.01.1992
+01.01.1992
+01.01.1992
 01.12.1998
 01.01.2011
+01.01.2022
 01.12.1998
 01.01.2005
 01.01.2011
@@ -964,14 +988,28 @@ vigueur
 01.01.1999
 01.01.2007
 01.01.2011
+01.01.2022
 01.01.1999
 01.01.2011
+01.01.2022
+01.01.2022
 01.12.1998
+01.01.2022
 01.01.1997
+01.01.2022
 
 Source (ROF depuis 2002)
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+2008_001
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1998 f 103 / d 105
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
+BL/AGS 1991 f 448 / d 455
 BL/AGS 1997 f 376 / d 383
 2010_066
+2021_120
 BL/AGS 1997 f 376 / d 383
 2002_120
 2010_066
@@ -986,7 +1024,12 @@ BL/AGS 1997 f 376 / d 383
 BL/AGS 1998 f 103 / d 105
 2006_120
 2010_066
+2021_120
 BL/AGS 1998 f 103 / d 105
 2010_066
+2021_120
+2021_120
 BL/AGS 1997 f 376 / d 383
+2021_120
 BL/AGS 1996 f 65 / d 66
+2021_120
