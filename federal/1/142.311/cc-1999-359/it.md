@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210501/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 1° maggio 2021)
+dell’11 agosto 1999 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -741,17 +741,17 @@ Allegato 3
 
 |  | percentuale |  | percentuale |
 |---|---|---|---|
-| Appenzello Esterno | 0,6 | Nidvaldo | 0,5 |
-| Appenzello Interno | 0,2 | Obvaldo | 0,4 |
-| Argovia | 8,0 | San Gallo | 5,9 |
-| Basilea Campagna | 3,4 | Sciaffusa | 1,0 |
+| Argovia | 8,0 | Nidvaldo | 0,5 |
+| Appenzello Esterno | 0,6 | Obvaldo | 0,4 |
+| Appenzello Interno | 0,2 | Sciaffusa | 1,0 |
+| Basilea Campagna | 3,4 | Svitto | 1,9 |
 | Basilea Città | 2,3 | Soletta | 3,2 |
-| Berna | 12,1 | Svitto | 1,9 |
-| Friburgo | 3,7 | Ticino | 4,1 |
-| Ginevra | 5,9 | Turgovia | 3,2 |
-| Giura | 0,8 | Uri | 0,4 |
-| Glarona | 0,5 | Vallese | 4,0 |
+| Berna | 12,0 | San Gallo | 5,9 |
+| Friburgo | 3,8 | Ticino | 4,0 |
+| Ginevra | 5,8 | Turgovia | 3,3 |
+| Glarona | 0,5 | Uri | 0,4 |
 | Grigioni | 2,3 | Vaud | 9,4 |
+| Giura | 0,9 | Vallese | 4,0 |
 | Lucerna | 4,8 | Zugo | 1,5 |
 | Neuchâtel | 2,0 | Zurigo | 17,9 |
 
