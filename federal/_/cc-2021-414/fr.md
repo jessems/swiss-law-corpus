@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/414"
 title: "Loi fédérale du 25 septembre 2020 sur la Haute école fédérale en formation professionnelle (Loi sur la HEFP)"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-414-20210801-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-414-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Loi fédérale<br>sur la Haute école fédérale en formation professionnelle*
 
 (Loi sur la HEFP)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> août 2021)
+du 25 septembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -211,11 +211,29 @@ Les personnes relevant de la haute école sont:
 
 # Section 5 Personnel et droits sur les biens immatériels
 
-###### Art. 14 et 15[^9]
+###### Art. 14 Rapport de travail relevant de la LPers
+
+<sup>1</sup> Les membres de la direction et les autres membres du personnel sont soumis à la LPers[^9], pour autant que la présente loi n’en dispose pas autrement.
+
+<sup>2</sup> La HEFP est l’employeur au sens de l’art. 3, al. 2, LPers.
+
+<sup>3</sup> Les contrats de travail des employés engagés dans des projets pédagogiques ou de recherche et des personnes participant à des projets financés par des tiers peuvent être conclus pour une durée déterminée et résiliés selon la procédure ordinaire; ils peuvent être renouvelés pendant neuf ans au plus.
+
+###### Art. 15 Rapports de travail relevant du CO
+
+<sup>1</sup>
+
+La HEFP peut soumettre au CO[^10] le contrat de travail du personnel suivant:
+
+- a. doctorants;
+- b. employés participant à des projets financés par des fonds de tiers;
+- c. chargés de cours externes.
+
+<sup>2</sup> Le contrat de travail des personnes visées à l’al. 1 peut, s’il est soumis au CO, être conclu et renouvelé pour une durée déterminée et résilié selon la procédure ordinaire pendant une durée totale de neuf ans au plus. Au-delà de cette durée totale, il est réputé de durée indéterminée.
 
 ###### Art. 16 Caisse de pensions
 
-<sup>1</sup> Les membres de la direction et les autres membres du personnel sont assurés auprès de PUBLICA conformément aux art. 32*a*à 32*m* LPers[^10].
+<sup>1</sup> Les membres de la direction et les autres membres du personnel sont assurés auprès de PUBLICA conformément aux art. 32*a*à 32*m* LPers[^11].
 
 <sup>2</sup> La HEFP est l’employeur au sens de l’art. 32*b*, al. 2, LPers. Elle est affiliée à la Caisse de prévoyance de la Confédération. L’art. 32*d*, al. 3, LPers s’applique.
 
@@ -254,7 +272,7 @@ La HEFP perçoit des émoluments:
 
 <sup>2</sup> Les émoluments pour les formations et les filières d’études doivent être fixés de manière à ce qu’ils contribuent à couvrir les coûts sans restreindre pour autant l’accès aux études.
 
-<sup>3</sup> Les émoluments pour les formations continues sont fixés conformément aux principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^11].
+<sup>3</sup> Les émoluments pour les formations continues sont fixés conformément aux principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^12].
 
 <sup>4</sup> Les émoluments pour les autres prestations doivent couvrir les coûts. Il peut cependant être dérogé à ce principe lorsqu’il s’agit de prestations présentant un intérêt public prépondérant.
 
@@ -414,7 +432,7 @@ Est puni d’une amende quiconque:
 
 <sup>3</sup> Elle peut communiquer ou rendre accessibles en ligne les données contenues dans les systèmes d’information si cela est nécessaire pour l’accomplissement de tâches légales. Les données sensibles et les profils de la personnalité sont communiqués uniquement aux services chargés de la gestion des études au sein de la HEFP, et ceux-ci sont seuls à pouvoir y accéder en ligne.
 
-<sup>4</sup> Elle est habilitée à utiliser systématiquement le numéro d’assuré AVS au sens de l’art. 50*c* de la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^12] dans l’accomplissement de ses tâches légales.
+<sup>4</sup> Elle est habilitée à utiliser systématiquement le numéro d’assuré AVS au sens de l’art. 50*c* de la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^13] dans l’accomplissement de ses tâches légales.
 
 <sup>5</sup> Le droit du personnel de la Confédération s’applique au traitement des données du personnel de la HEFP.
 
@@ -436,11 +454,11 @@ Le Conseil fédéral édicte les dispositions d’exécution, pour autant que la
 
 ###### Art. 36 Modification d’un autre acte
 
-...[^13]
+...[^14]
 
 ###### Art. 37 Coordination avec la loi fédérale sur la protection des données
 
-À l’entrée en vigueur de la loi fédérale du 25 septembre 2020 sur la protection des données*[^14]*, les dispositions ci-après de la présente loi auront la teneur suivante:
+À l’entrée en vigueur de la loi fédérale du 25 septembre 2020 sur la protection des données*[^15]*, les dispositions ci-après de la présente loi auront la teneur suivante:
 
 Art. 33, al. 1, 2<sup>e</sup> phrase et 3, 2<sup>e</sup> phrase
 
@@ -458,7 +476,7 @@ Art. 34, al. 1
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Dates de l’entrée en vigueur:[^15]<br>art. 1 à 13 et 16 à 38 le 1<sup>er</sup> août 2021;<br>art. 14 et 15 le 1<sup>er</sup> janvier 2022.
+Dates de l’entrée en vigueur:[^16]<br>art. 1 à 13 et 16 à 38 le 1<sup>er</sup> août 2021;<br>art. 14 et 15 le 1<sup>er</sup> janvier 2022.
 
 [^1]: RS 101
 [^2]: FF 2020 641
@@ -468,10 +486,11 @@ Dates de l’entrée en vigueur:[^15]<br>art. 1 à 13 et 16 à 38 le 1<sup>er</s
 [^6]: RS 414.20
 [^7]: RS 220
 [^8]: RS 172.220.1
-[^9]: Entrée en vigueur: 1er janv. 2022
-[^10]: RS 172.220.1
-[^11]: RS 419.1
-[^12]: RS 831.10
-[^13]: La mod. peut être consultée au RO 2021 414.
-[^14]: RS 235.1; FF 2020 7397
-[^15]: ACF du 18 juin 2021
+[^9]: RS 172.220.1
+[^10]: RS 220
+[^11]: RS 172.220.1
+[^12]: RS 419.1
+[^13]: RS 831.10
+[^14]: La mod. peut être consultée au RO 2021 414.
+[^15]: RS 235.1; FF 2020 7397
+[^16]: ACF du 18 juin 2021
