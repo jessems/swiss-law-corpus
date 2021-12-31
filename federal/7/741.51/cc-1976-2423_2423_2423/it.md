@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Ordinanza del 27 ottobre 1976 sull'ammissione alla circolazione di persone e veicoli (Ordinanza sull'ammissione alla circolazione, OAC)"
 short: "OAC"
 lang: "it"
-version: "2021-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20210707/it/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20210707-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’ammissione alla circolazione di persone e veicoli
 
 (Ordinanza sull’ammissione alla circolazione, OAC)**[^1]**
 
-del 27 ottobre 1976 (Stato 7 luglio 2021)
+del 27 ottobre 1976 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1411,7 +1411,7 @@ L’autorità d’immatricolazione del Cantone di stanza del veicolo rilascia la
 
 <sup>4</sup> I rapporti di perizia o il loro contenuto, come pure i dati tecnici allegati, devono essere conservati dall’autorità durante 15 anni a far data dalla prima messa in circolazione dei veicoli.
 
-<sup>5</sup> L’USTRA, d’intesa con i Cantoni, l’autorità competente in seno al Dipartimento federale della difesa, della protezione della popolazione e dello sport e l’Amministrazione federale delle dogane[^238], stabilisce la forma da dare al rapporto di perizia ed emana le istruzioni sul modo di compilarlo.[^239]
+<sup>5</sup> L’USTRA, d’intesa con i Cantoni, l’autorità competente in seno al Dipartimento federale della difesa, della protezione della popolazione e dello sport e l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^238], stabilisce la forma da dare al rapporto di perizia ed emana le istruzioni sul modo di compilarlo.[^239]
 
 ###### Art. 76[^240] Controllo dell’imposizione doganale e dell’avvenuta tassazione
 
@@ -1419,7 +1419,7 @@ L’autorità d’immatricolazione del Cantone di stanza del veicolo rilascia la
 
 <sup>2</sup> Il diritto di utilizzare in Svizzera un veicolo per il quale non vi è stata un’imposizione doganale o per il quale non vi è stata una tassazione deve fondarsi su un’autorizzazione delle autorità doganali.
 
-<sup>3</sup> L’Amministrazione federale delle dogane comunica alle autorità d’immatricolazione i generi di veicoli per i quali non sono necessari la prova dell’imposizione doganale e dell’avvenuta tassazione secondo il capoverso 1 o un’autorizzazione secondo il capoverso 2.
+<sup>3</sup> L’UDSC comunica alle autorità d’immatricolazione i generi di veicoli per i quali non sono necessari la prova dell’imposizione doganale e dell’avvenuta tassazione secondo il capoverso 1 o un’autorizzazione secondo il capoverso 2.
 
 ###### Art. 77 Luogo di stanza
 
@@ -1648,7 +1648,7 @@ La licenza di circolazione è rilasciata se:
 
 <sup>3</sup> I Cantoni consegnano ai costruttori o gli importatori il numero di licenze di circolazione corrispondente a quello dei ciclomotori indicati sugli elenchi. I costruttori o gli importatori devono iscrivere nella licenza di circolazione[^290] i dati tecnici relativi a ogni ciclomotore e confermare che esso è conforme al tipo approvato.
 
-<sup>4</sup> I Cantoni tengono dei registri relativi alle licenze di circolazione rilasciate ai costruttori o agli importatori i quali vanno conservati unitamente agli elenchi durante cinque anni. Essi inviano una copia degli elenchi all’USTRA. L’USTRA e l’Amministrazione federale delle dogane sono autorizzati a consultare in ogni momento i registri e gli elenchi.
+<sup>4</sup> I Cantoni tengono dei registri relativi alle licenze di circolazione rilasciate ai costruttori o agli importatori i quali vanno conservati unitamente agli elenchi durante cinque anni. Essi inviano una copia degli elenchi all’USTRA. L’USTRA e l’UDSC sono autorizzati a consultare in ogni momento i registri e gli elenchi.
 
 <sup>5</sup> I ciclomotori esaminati per gruppi possono essere messi in commercio soltanto con le licenze di circolazione loro attribuite. In sostituzione di licenze perse il Cantone competente per il rilascio (art. 91 cpv. 3 prima frase) ne emette delle nuove fondandosi sugli elenchi.
 
@@ -1849,11 +1849,11 @@ I veicoli stranieri sono tassati dal Cantone di stanza a partire dal giorno in c
 
 ###### Art. 121[^327]
 
-###### Art. 122[^328] Controllo da parte dell’Amministrazione federale delle dogane
+###### Art. 122[^328] Controllo da parte dell’UDSC
 
-<sup>1</sup> L’Amministrazione federale delle dogane fissa con i Cantoni le norme da applicare per il controllo posticipato dell’imposizione doganale e dell’avvenuta tassazione secondo la LIAut[^329], nonché per la tenuta dei controlli in generale. Essa è autorizzata ad effettuare le rispettive verifiche.
+<sup>1</sup> L’UDSC fissa con i Cantoni le norme da applicare per il controllo posticipato dell’imposizione doganale e dell’avvenuta tassazione secondo la LIAut[^329], nonché per la tenuta dei controlli in generale. Esso è autorizzato ad effettuare le rispettive verifiche.
 
-<sup>2</sup> In caso di immatricolazione provvisoria di veicoli per i quali non vi è stata un’imposizione doganale o una tassazione, i Cantoni consegnano al Controllo federale dei veicoli i documenti relativi all’esenzione, richiesti dall’Amministrazione federale delle dogane. D’intesa con il Controllo federale dei veicoli l’Amministrazione federale delle dogane può prevedere un sistema elettronico di trasmissione delle informazioni.
+<sup>2</sup> In caso di immatricolazione provvisoria di veicoli per i quali non vi è stata un’imposizione doganale o una tassazione, i Cantoni consegnano al Controllo federale dei veicoli i documenti relativi all’esenzione, richiesti dall’UDSC. D’intesa con il Controllo federale dei veicoli l’UDSC può prevedere un sistema elettronico di trasmissione delle informazioni.
 
 ### 313 Notificazione di infrazioni e di altri fatti
 
@@ -1892,7 +1892,7 @@ La statistica dei veicoli comprende:
 - d. l’effettivo dei ciclomotori e dei velocipedi a fine anno;
 - e. il numero di ciclomotori e veicoli a motore, secondo la lettera a, importato ogni mese.
 
-<sup>3</sup> In conformità di quanto previsto dall’Ufficio federale di statistica, la documentazione per la statistica dei veicoli a motore, giusta il capoverso 2 lettere a e b, è messa a disposizione dal Controllo federale dei veicoli, mentre la documentazione per la statistica dei rimorchi nonché dei ciclomotori e velocipedi (cpv. 2 lett. c e d), dai Cantoni e per la statistica dell’importazione (cpv. 2 lett. e), dall’Amministrazione federale delle dogane.[^337]
+<sup>3</sup> In conformità di quanto previsto dall’Ufficio federale di statistica, la documentazione per la statistica dei veicoli a motore, giusta il capoverso 2 lettere a e b, è messa a disposizione dal Controllo federale dei veicoli, mentre la documentazione per la statistica dei rimorchi nonché dei ciclomotori e velocipedi (cpv. 2 lett. c e d), dai Cantoni e per la statistica dell’importazione (cpv. 2 lett. e), dall’UDSC.[^337]
 
 <sup>4</sup> I moduli necessari per i rilevamenti statistici sono forniti dall’Ufficio federale di statistica. Su domanda di quell’ufficio l’USTRA può disciplinare diversamente la procedura di notificazione.
 
@@ -2017,7 +2017,7 @@ L’USTRA può:[^358]
 
 <sup>7</sup> L’USTRA riconosce come corsi per condurre trattori ai sensi dell’articolo 4 capoverso 3 i corsi di perfezionamento durante i quali ai partecipanti sono insegnate la necessaria comprensione di base della dinamica di condotta per la guida nella circolazione e la padronanza del veicolo. L’USTRA emana direttive sull’esecuzione di questi corsi.[^364]
 
-<sup>8</sup> In casi motivati, e in deroga alle disposizioni dell’articolo 115 capoverso 1 lettera d, l’Amministrazione federale delle dogane può autorizzare trasporti interni con veicoli esteri, sempre che sia garantita la riscossione della tassa dovuta.[^365]
+<sup>8</sup> In casi motivati, e in deroga alle disposizioni dell’articolo 115 capoverso 1 lettera d, l’UDSC può autorizzare trasporti interni con veicoli esteri, sempre che sia garantita la riscossione della tassa dovuta.[^365]
 
 ###### Art. 151 Disposizioni transitorie
 
@@ -2179,9 +2179,9 @@ Fino al 31 dicembre 2019, le autorità cantonali possono incaricare di effettuar
 
 <sup>2</sup> Chi il 31 dicembre 2019 è titolare di una licenza di condurre in prova deve seguire soltanto un giorno di formazione complementare. L’articolo 27*c*non è applicabile.
 
-<sup>4</sup> Le persone che hanno ottenuto la licenza per allievo conducente della sottocategoria A1 prima del 1° gennaio 2021 e hanno svolto la formazione pratica di base della durata di otto ore conformemente al diritto previgente sono ammesse all’esame pratico di conducente. Se già titolari di una licenza di condurre della categoria B o della sottocategoria B1, tali persone ottengono la licenza di condurre senza dover superare l’esame pratico di conducente<sup>.</sup>
+<sup>3</sup> A chi ha conseguito prima del 1° gennaio 2021 la licenza di condurre di categoria A limitata a una potenza del motore di 35 kW e un rapporto tra questa e il peso a vuoto non superiore a 0,20 kW/kg, continua ad applicarsi l’articolo 24 capoverso 5 del diritto previgente.
 
-<sup>5</sup> Alle persone la cui licenza di condurre è limitata alla guida di veicoli provvisti di dispositivi che agevolano il cambio di marcia o a trazione elettrica la limitazione è soppressa, su richiesta, se non vi sono carenze nell’idoneità alla guida.
+<sup>4</sup> Le persone che hanno ottenuto la licenza per allievo conducente della sottocategoria A1 prima del 1° gennaio 2021 e hanno svolto la formazione pratica di base della durata di otto ore conformemente al diritto previgente sono ammesse all’esame pratico di conducente. Se già titolari di una licenza di condurre della categoria B o della sottocategoria B1, tali persone ottengono la licenza di condurre senza dover superare l’esame pratico di conducente<sup>.</sup>
 
 <sup>5</sup> Alle persone la cui licenza di condurre è limitata alla guida di veicoli provvisti di dispositivi che agevolano il cambio di marcia o a trazione elettrica la limitazione è soppressa, su richiesta, se non vi sono carenze nell’idoneità alla guida.
 
@@ -2335,7 +2335,7 @@ B. Risultato dell’esame
 - Anomalie del setto nasale:
 - Macchie epatiche:
 - Altre anomalie:
-- 4 *Psiche*
+- 4 *Psich**e*
 - Umore:
 - Stato di eccitazione:
 - Attenzione:
@@ -2386,7 +2386,7 @@ Allegato 2a
 
 # Risultato dell’esame medico
 
-**Categorie C o D, sottocategorie C1 o D1, permesso per il trasporto professionale di persone, esperti della circolazione**
+**Categ****orie C o D, sottocategorie C1 o D1, permesso per il trasporto professionale di persone, esperti della circolazione**
 
 (copia per il medico)
 
@@ -2440,7 +2440,7 @@ B. Risultato dell’esame
 - Sensibilità (senso della vibrazione e senso della posizione):
 - Camminata lungo una linea:
 - Segni vegetativi/tremore:
-- 7 *Sistema cardiovascolare*
+- 7 *Siste**ma cardiovascolare*
 - Polso:
 - Pressione arteriosa: Eventuale valore diastolico:
 - Polsi periferici:
@@ -3164,7 +3164,7 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^13]: RS 641.51
 [^14]: RS 822.221
 [^15]: RS 822.222
-[^16]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^16]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^17]: Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
 [^18]: Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
 [^19]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 191).
@@ -3179,7 +3179,7 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^28]: Nuova espressione giusta il n. I dell’O del 21 nov. 2018 in vigore dal 1° feb. 2019 (RU 2019 321). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^29]: Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
 [^30]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
-[^31]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^31]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^32]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4941).
 [^33]: Introdotta dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
 [^34]: Introdotta dal n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
@@ -3216,13 +3216,13 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^65]: Introdotto dal n. I dell’O del 27 ott. 2004 (RU 2004 5057). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2016 (RU 2015 2599).
 [^66]: Abrogato dal n. I dell’O del 1° lug. 2015, con effetto dal 1° lug. 2016 (RU 2015 2599).
 [^67]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2016 (RU 2015 2599).
-[^68]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^68]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^69]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2016 (RU 2015 2599).
-[^70]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^70]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^71]: Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4519).
 [^72]: Introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
 [^73]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° gen. 2021 (RU 2019 191).
-[^74]: Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^74]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^75]: La correzione del 7 lug. 2021 concerne soltanto il testo francese (RU 2021 419).
 [^76]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° gen. 2021 (RU 2019 191).
 [^77]: Introdotto dal n. I dell’O del 14 dic. 2018, in vigore dal 1° gen. 2021 (RU 2019 191).
@@ -3329,7 +3329,7 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^178]: Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 726).
 [^179]: Introdotta dal n. I dell’O del 7 mar. 1994 (RU 1994 726). Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
 [^180]: RS 192.12
-[^181]: Introdotto dal n. 11 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^181]: Introdotto dall’all. n. 11 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
 [^182]: Nuovo testo giusta il n. I dell’O del 14 dic. 2018, in vigore dal 1° gen. 2021 (RU 2019 191).
 [^183]: Nuova espressione giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259). Di detta mod. è tenuto conto in tutto il presente testo.
 [^184]: Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 726).
@@ -3352,19 +3352,19 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^201]: Nuovo testo giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
 [^202]: Introdotto dal n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
 [^203]: Introdotto dal n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
-[^204]: Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
-[^205]: Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+[^204]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+[^205]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
 [^206]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
 [^207]: RS 641.51
-[^208]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^208]: Nuovo testo giusta l’all. 4 n. 35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^209]: Introdotta dal n. II dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 769).
 [^210]: RS 641.81
-[^211]: Nuovo testo giusta il n. 5 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
+[^211]: Nuovo testo giusta l’appendice n. 5 dell’O del 20 nov. 1996 sull’imposizione degli autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
 [^212]: RS 741.41
 [^213]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
 [^214]: RS 741.31
 [^215]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
-[^216]: Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
+[^216]: Nuovo testo giusta l’all. 1 n. 3 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
 [^217]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
 [^218]: Nuovo testo giusta il n. II 4 dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 816).
 [^219]: Introdotta dal n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 726).
@@ -3372,23 +3372,23 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^221]: RS 741.31
 [^222]: Introdotta dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
 [^223]: Introdotta dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
-[^224]: Introdotta dal il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
+[^224]: Introdotta dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
 [^225]: Nuova espressione giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
 [^226]: Abrogato dal n. I dell’O del 12 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4941).
 [^227]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
 [^228]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
 [^229]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2183).
-[^230]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^231]: Nuovo testo giusta il n. 5 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
+[^230]: Nuovo testo giusta l’all. 4 n. 35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^231]: Nuovo testo giusta l’appendice n. 5 dell’O del 20 nov. 1996 sull’imposizione degli autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
 [^232]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
 [^233]: RS 741.511
 [^234]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
 [^235]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
 [^236]: RS 741.41
-[^237]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^238]: Nuova espressione giusta il n. I dell’O del 21 nov. 2018 in vigore dal 1° feb. 2019 (RU 2019 321). Di detta mod. é tenuto conto in tutto il presente testo.
+[^237]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^238]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^239]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° ott. 2003 (RU 2003 3373).
-[^240]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^240]: Nuovo testo giusta dell’all. 4 n. 35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^241]: RS 641.51
 [^242]: Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2853).
 [^243]: RS 741.31
@@ -3397,34 +3397,34 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^246]: Ora: art. 96 cpv. 1 lett. c.
 [^247]: Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
 [^248]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
-[^249]: Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1387). Nuovo testo giusta il n. II 8 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^249]: Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1387). Nuovo testo giusta l’all. 4 n. II 8 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^250]: Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1387). Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
 [^251]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
 [^252]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
 [^253]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
-[^254]: Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
-[^255]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^256]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^257]: Abrogata dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 4425).
+[^254]: Nuovo testo giusta l’all. 1 n. 3 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2352).
+[^255]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^256]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^257]: Abrogata dall’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 4425).
 [^258]: RS 741.31
 [^259]: Abrogata dal n. I dell’O dell’11 apr. 2001, con effetto dal 1° giu. 2001 (RU 2001 1387).
-[^260]: Introdotta dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^260]: Introdotta dall’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^261]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
 [^262]: Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987 (RU 1987 628).
 [^263]: Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987 (RU 1987 628).
 [^264]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° lug. 2013 (RU 2012 7149).
 [^265]: Cantone introdotto dal n. I dell’O del 15 nov. 1978, in vigore dal 1° gen. 1979 (RU 1978 1805).
-[^266]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^267]: Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
-[^268]: Nuovo testo dei per. 1 e 2 giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^269]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^270]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^266]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^267]: Nuovo testo giusta l’all.n. II 4 dell’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+[^268]: Nuovo testo dei per. 1 e 2 giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^269]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^270]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^271]: Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987 (RU 1987 628).
-[^272]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^273]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^274]: Nuovo testo giusta il n. 11 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del DATEC, in vigore dal 1° gen. 2000, in vigore dal 1° gen. 2000 (RU 2000 243).
-[^275]: Nuovo testo giusta il n. 11 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^276]: Nuovo testo giusta il n. 11 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^272]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^273]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^274]: Nuovo testo giusta l’all. n. 11 dell’O del 6 dic. 1999 sull’organizzazione del DATEC, in vigore dal 1° gen. 2000, in vigore dal 1° gen. 2000 (RU 2000 243).
+[^275]: Nuovo testo giusta l’all. n. 11 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^276]: Nuovo testo giusta l’all. n. 11 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
 [^277]: RS 192.12
 [^278]: Nuovo testo giusta il n. I 17 dell’O del 15 ott. 2008 (sistemi d’informazione di polizia della Confederazione), in vigore dal 5 dic. 2008 (RU 2008 4943).
 [^279]: Introdotto dal n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987 (RU 1987 628).
@@ -3435,12 +3435,12 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^284]: Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
 [^285]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5013).
 [^286]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4941).
-[^287]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^287]: Nuovo testo giusta l’all. 4 n. 35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^288]: Per. abrogato dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
-[^289]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^289]: Nuovo testo giusta l’all. 4 n. 35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^290]: RU 1978 20
-[^291]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^292]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^291]: Nuovo testo giusta l’all. 4 n. 35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^292]: Nuovo testo giusta l’all. 4 n. 35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^293]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4941).
 [^294]: RS 741.31
 [^295]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4941).
@@ -3453,18 +3453,18 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^302]: Introdotta dal n. II dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 769).
 [^303]: RS 641.81
 [^304]: RS 741.41
-[^305]: Nuovo testo della frase giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^305]: Nuovo testo della frase giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^306]: RS 741.41
-[^307]: Nuovo testo della frase giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^307]: Nuovo testo della frase giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^308]: Abrogato dal n. II 64 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
 [^309]: Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2183).
 [^310]: RS 0.741.11. Vedi anche la Conv. dell’8 nov. 1968 sulla circolazione stradale (RS 0.741.10) e l’Acc. europeo del 1° mag. 1971 (RS 0.741.101).
 [^311]: Nuovo testo giusta il n. I dell’O del 13 nov. 1991, in vigore dal 1° gen. 1992 (RU 1991 2536).
-[^312]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^312]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^313]: Nuovo testo giusta l’art. 59 n. 3 dell’O del 6 mar. 2000 sul traffico pesante, in vigore dal 1° gen. 2001 (RU 2000 1170).
 [^314]: Abrogato dal n. I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 726).
-[^315]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-[^316]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^315]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^316]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^317]: Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
 [^318]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2183).
 [^319]: RS 741.31
@@ -3476,15 +3476,15 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^325]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
 [^326]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 321).
 [^327]: Abrogato dal n. I dell’O del 3 set. 2003, con effetto dal 1° ott. 2003 (RU 2003 3373).
-[^328]: Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^328]: Nuovo testo giusta l’all. 4 n.35 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^329]: RS 641.51
 [^330]: Nuovo testo giusta il n. I dell’O del 13 nov. 1991, in vigore dal 1° gen. 1992 (RU 1991 2536).
 [^331]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2183).
 [^332]: Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2853).
 [^333]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2183).
 [^334]: Abrogato dal n. I dell’O del 13 nov. 1991, con effetto dal 1° gen. 1992 (RU 1991 2536).
-[^335]: Abrogati dal n. II 8 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, con effetto dal 1° gen. 2019 (RU 2018 4997).
-[^336]: Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^335]: Abrogati dall’all. 4 n. II 8 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, con effetto dal 1° gen. 2019 (RU 2018 4997).
+[^336]: Nuovo testo giusta l’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^337]: Nuovo testo giusta il n. II 1 dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 [^338]: Abrogato dal n. I dell’O del 14 apr. 2010, con effetto dal 1° gen. 2011 (RU 2010 1651).
 [^339]: Abrogato dall’art. 22 dell’O del 18 ott. 2000 sul registro ADMAS, con effetto dal 1° gen. 2001 (RU 2000 2800).
@@ -3518,7 +3518,7 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^367]: Nuovo testo giusta il n. III cpv. 3 dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987 (RU 1987 628).
 [^368]: Nuovo testo giusta il n. I dell’O del 17 ott. 1979, in vigore dal 1° gen. 1980 (RU 1979 1753).
 [^369]: Per. introdotto dal n. I dell’O del 17 ott. 1979, in vigore dal 1° gen. 1980 (RU 1979 1753).
-[^370]: Introdotto dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^370]: Introdotto dall’all. n. II 10 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^371]: Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
 [^372]: Introdotto dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1821).
 [^373]: Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
@@ -3529,7 +3529,7 @@ La parte d’esame di valutazione riservata alle manovre particolari può essere
 [^378]: Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° nov. 2003 (RU 2003 3719).
 [^379]: Introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
 [^380]: Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
-[^381]: Introdotto dal n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+[^381]: Introdotto dall’all. n. II 4 dell’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
 [^382]: Introdotto dal n. I dell’O del 28 mar. 2007 (RU 2007 2183). Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5013).
 [^383]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
 [^384]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2016 (RU 2015 2599).
