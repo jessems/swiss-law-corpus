@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "de"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192094/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsreglement zum kantonalen
 Wiederankurbelungsplan zur Bewältigung der Gesundheitsund Wirtschaftskrise infolge des Coronavirus («Beitrag an
 den Lohn von Lernenden im 1. Lehrjahr»)
-vom 24.11.2020 (Fassung in Kraft getreten am 24.11.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 22–25 und 36 des Dekrets vom 13. Oktober 2020 zum
@@ -75,9 +75,8 @@ Der Gutschein kann nur für Verträge genehmigt werden, die auf ein im vorliegen
 Das Gesuch ist für das jeweilige Schuljahr bis spätestens am 31. März 2021,
 31. März 2022 oder 20. November 2022 einzureichen.
 4
-Die Gesuche für Landwirtinnen und Landwirte EFZ, die jedes Jahr den Bildungsbetrieb wechseln, werden vom Landwirtschaftlichen Institut des
-Kantons Freiburg (LIG) bearbeitet. Der gesamte Betrag des Gutscheins wird
-vom LIG auf die Lehrbetriebe im Verhältnis zur Dauer des Lehrvertrags aufgeteilt.
+Die Gesuche für Landwirtinnen und Landwirte EFZ, die jedes Jahr den Bildungsbetrieb wechseln, werden von Grangeneuve bearbeitet. Der gesamte
+Betrag des Gutscheins wird von Grangeneuve auf die Lehrbetriebe im Verhältnis zur Dauer des Lehrvertrags aufgeteilt.
 Art. 5
 1
 Der Gutschein beträgt 1000 Franken pro lernende Person im ersten Lehrjahr
@@ -85,6 +84,7 @@ gemäss Artikel 3 dieses Reglements.
 2
 Der Betrag wird vom BBA ab dem 15. November des entsprechenden
 Jahres ausgezahlt.
+
 2
 
 COVID-19, Wiederankurbelungsplan – Lohn von Lernenden – R
@@ -133,29 +133,39 @@ COVID-19, Wiederankurbelungsplan – Lohn von Lernenden – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 24.11.2020
+14.12.2021
 
 Berührtes Element
 Erlass
+Art. 4 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 24.11.2020
 2020_164
+01.01.2022
+2021_186
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 24.11.2020
+14.12.2021
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
 24.11.2020
 2020_164
+01.01.2022
+2021_186

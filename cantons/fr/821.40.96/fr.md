@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "fr"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192094/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Règlement d'exécution du plan cantonal de relance en vue de
 contrer les effets de la crise sanitaire et économique due au
 coronavirus («Contribution au financement des salaires des
 apprenti-e-s de première année»)
-du 24.11.2020 (version entrée en vigueur le 24.11.2020)
+du 24.11.2020 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 22 à 25 et 36 du décret du 13 octobre 2020 relatif au plan can tonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus dans le canton de Fribourg;
@@ -79,12 +79,12 @@ Les demandes doivent parvenir au plus tard, pour chacune des rentrées scolaires
 4
 Les demandes concernant les CFC d'agriculteurs et agricultrices changeant
 chaque année de formateurs et formatrices en entreprise sont traitées par
-l'Institut agricole de l'Etat de Fribourg (IAG). En effet, le montant global est
-réparti par l'IAG entre les entreprises formatrices, proportionnellement à la
-durée du contrat.
+Grangeneuve. En effet, le montant global est réparti par Grangeneuve entre
+les entreprises formatrices, proportionnellement à la durée du contrat.
 Art. 5
 1
 Le montant du chèque s'élève à 1000 francs par apprenti-e de première année selon l'article 3 du présent règlement.
+
 2
 
 COVID-19, plan de relance – Salaires des apprenti-e-s – R
@@ -143,38 +143,48 @@ Adoption
 Elément touché
 
 24.11.2020
+14.12.2021
 
 Acte
+Art. 4 al. 4
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 24.11.2020
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.11.2020
+01.01.2022
 
 Source (ROF depuis 2002)
 
 2020_164
+2021_186
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 4 al. 4
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 24.11.2020
+14.12.2021
 
 4
 
 2020_164
+2021_186
