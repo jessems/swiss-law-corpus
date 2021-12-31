@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/578"
 title: "Ordinanza del 24 agosto 2011 concernente la tassa per l'utilizzazione delle strade nazionali (Ordinanza sul contrassegno stradale, OUSN)"
 short: "OUSN"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/578/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2011-578-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/578/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-578-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la tassa per l’utilizzazione <br>delle strade naziona
 
 (Ordinanza sul contrassegno stradale, OUSN)
 
-del 24 agosto 2011 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 24 agosto 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -35,7 +35,7 @@ La presente ordinanza disciplina le modalità di riscossione, mediante il contra
 Il contrassegno può essere acquistato presso:
 
 - a. i punti di vendita designati dai Cantoni o da organizzazioni da essi incaricate;
-- b. gli uffici di servizio dell’Amministrazione federale delle dogane (AFD);
+- b. gli uffici di servizio dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^2];
 - c. i punti di vendita all’estero designati da organizzazioni con le quali la Direzione generale delle dogane (DGD) ha concluso un pertinente accordo.
 
 <sup>2</sup> Il contrassegno può essere venduto o messo in circolazione al più presto il 1° dicembre dell’anno precedente.
@@ -65,7 +65,7 @@ Il contrassegno è considerato annullato ai sensi dell’articolo 7 capoverso 4 
 
 <sup>2</sup> La DGD può stipulare un accordo con l’Associazione Svizzera d’Assicurazioni nel quale sono disciplinate la sostituzione e il rimborso del contrassegno in caso di sostituzione del parabrezza.
 
-<sup>3</sup> Se i costi di sostituzione del contrassegno non sono assunti da una compagnia d’assicurazioni, l’ufficio di servizio dell’AFD sostituisce il contrassegno dietro presentazione del vecchio contrassegno e della fattura relativa alla sostituzione del parabrezza.
+<sup>3</sup> Se i costi di sostituzione del contrassegno non sono assunti da una compagnia d’assicurazioni, l’ufficio di servizio dell’UDSC sostituisce il contrassegno dietro presentazione del vecchio contrassegno e della fattura relativa alla sostituzione del parabrezza.
 
 ###### Art. 5 Conteggio (art. 9 LUSN)
 
@@ -77,7 +77,7 @@ Il contrassegno è considerato annullato ai sensi dell’articolo 7 capoverso 4 
 
 ###### Art. 6 Controlli (art. 11 LUSN)
 
-<sup>1</sup> Gli organi di controllo istituiti dall’AFD o dai Cantoni possono fermare i veicoli ed entrarvi al fine di verificare la validità del contrassegno.
+<sup>1</sup> Gli organi di controllo istituiti dall’UDSC o dai Cantoni possono fermare i veicoli ed entrarvi al fine di verificare la validità del contrassegno.
 
 <sup>2</sup> In caso di contravvenzione, tali organi di controllo possono chiedere i documenti di legittimazione del conducente per accertarne l’identità.
 
@@ -89,11 +89,11 @@ Il contrassegno è considerato annullato ai sensi dell’articolo 7 capoverso 4 
 
 <sup>3</sup> Se non è stato possibile fermare il veicolo o identificarne il conducente, il detentore del veicolo deve provare all’organo di controllo, entro 30 giorni, che nel frattempo il contrassegno è stato incollato sul veicolo conformemente all’articolo 3.
 
-###### Art. 8[^2]
+###### Art. 8[^3]
 
 ###### Art. 9 Esecuzione
 
-<sup>1</sup> L’esecuzione della presente ordinanza compete all’AFD e ai Cantoni.
+<sup>1</sup> L’esecuzione della presente ordinanza compete all’UDSC ai Cantoni.
 
 <sup>2</sup> La DGD è l’ente centrale preposto al conteggio e l’organo di sorveglianza.
 
@@ -101,17 +101,17 @@ Il contrassegno è considerato annullato ai sensi dell’articolo 7 capoverso 4 
 
 ###### Art. 10 Diritto previgente: abrogazione
 
-L’ordinanza del 26 ottobre 1994[^3] concernente una tassa per l’utilizzazione delle strade nazionali è abrogata.
+L’ordinanza del 26 ottobre 1994[^4] concernente una tassa per l’utilizzazione delle strade nazionali è abrogata.
 
 ###### Art. 11 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^4]
+…[^5]
 
 ###### Art. 12 Disposizione transitoria
 
-Ai contrassegni 2011 sono applicabili, fino al 31 gennaio 2012, le disposizioni dell’ordinanza del 26 ottobre 1994[^5] sul contrassegno stradale.
+Ai contrassegni 2011 sono applicabili, fino al 31 gennaio 2012, le disposizioni dell’ordinanza del 26 ottobre 1994[^6] sul contrassegno stradale.
 
 ###### Art. 13 Entrata in vigore
 
@@ -120,7 +120,8 @@ La presente ordinanza entra in vigore il 1° dicembre 2011.
 Allegato
 
 [^1]: RS 741.71
-[^2]: Abrogato dall’all. 3 n. 2 dell’O del 16 gen. 2019 concernente le multe disciplinari, con effetto dal 1° gen. 2020 (RU 2019 529).
-[^3]: [RU 1994 2518, 1995 4425 all. 1 n. II 13]
-[^4]: Le mod. possono essere consultate alla RU 2011 4111.
-[^5]: [RU 1994 2518, 1995 4425 all. 1 n. II 13]
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^3]: Abrogato dall’all. 3 n. 2 dell’O del 16 gen. 2019 concernente le multe disciplinari, con effetto dal 1° gen. 2020 (RU 2019 529).
+[^4]: [RU 1994 2518, 1995 4425 all. 1 n. II 13]
+[^5]: Le mod. possono essere consultate alla RU 2011 4111.
+[^6]: [RU 1994 2518, 1995 4425 all. 1 n. II 13]
