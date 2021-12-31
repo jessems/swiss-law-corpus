@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinance of 18 March 2004 on the Federal Act on the Swiss National Bank (National Bank Ordinance, NBO)"
 short: "NBO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2004-233-20210101-en-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2004-233-20220101-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>to the Federal Act on the Swiss National Bank
 
 (National Bank Ordinance, NBO)
 
-of 18 March 2004 (Status as of 1 January 2021)
+of 18 March 2004 (Status as of 1 January 2022)
 
 The Swiss National Bank (SNB),
 
@@ -151,7 +151,7 @@ If the National Bank calls in third persons to conduct surveys, these shall, in 
 
 <sup>2</sup> Any exception from these obligations shall require the written permission of the National Bank.
 
-<sup>3</sup> Third persons must provide evidence of the fact that they have taken the necessary technical and organisational measures for the processing of these data according to the Ordinance of 14 June 1993[^31] on the Federal Act on Data Protection.
+<sup>3</sup> Third persons must provide evidence of the fact that they have taken the necessary technical and organisational measures for the processing of these data according to the Ordinance of 21 August 2022[^31] on the Federal Act on Data Protection.
 
 ###### Art. 10 Form of reporting
 
@@ -890,7 +890,7 @@ Annex
 
 | Name of survey: | Current account survey |
 |---|---|
-| Coverage: | Cross-border trade in goods (excluding foreign trade according to the statistics of the Federal Customs Administration) and services, merchanting, trade related to manufacturing services on physical inputs and production abroad, cross-border labour income and investment income, and transfers according to the guidelines of the International Monetary Fund and the European Union (EU) requirements under the Agreement of 26 October 2004[^87] between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. Breakdown by country, type of transaction and economic sector |
+| Coverage: | Cross-border trade in goods (excluding foreign trade according to statistics from the Federal Office for Customs and Border Security[^87]) and services, merchanting, trade related to manufacturing services on physical inputs and production abroad, cross-border labour income and investment income, and transfers according to the guidelines of the International Monetary Fund and the European Union (EU) requirements under the Agreement of 26 October 2004[^88] between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. Breakdown by country, type of transaction and economic sector |
 | Type of survey: | Partial sample survey |
 | Reporting institutions: | Legal entities and companies where the transaction value per reporting item exceeds CHF 100,000 |
 | Reporting entity: | – |
@@ -900,7 +900,7 @@ Annex
 
 | Name of survey: | Survey on cross-border capital linkages |
 |---|---|
-| Coverage: | Cross-border capital flows (transactions), capital stocks (foreign assets and liabilities) and investment income according to the guidelines of the Inter-national Monetary Fund (IMF) and the European Union (EU) requirements under the Agreement of 26 October 2004[^88] between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. Breakdown by country, size of stocks and economic sector. The survey covers both intragroup relations (direct investment) and relations with third parties |
+| Coverage: | Cross-border capital flows (transactions), capital stocks (foreign assets and liabilities) and investment income according to the guidelines of the Inter-national Monetary Fund (IMF) and the European Union (EU) requirements under the Agreement of 26 October 2004[^89] between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. Breakdown by country, size of stocks and economic sector. The survey covers both intragroup relations (direct investment) and relations with third parties |
 | Type of survey: | Partial sample survey |
 | Reporting institutions: | Legal entities and companies where the transaction value exceeds CHF 1 million per reporting item, or where the foreign assets or liabilities at the time of the survey exceed CHF 10 million per reporting item |
 | Reporting entity: | – |
@@ -978,7 +978,7 @@ Annex
 [^28]: Amended by No I of the SNB O of 2 July 2020, in force since 1 Jan. 2021 (AS 2020 4627).
 [^29]: Amended by No I of the SNB O of 26 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5307).
 [^30]: Repealed by No I of the SNB O of 10 June 2013, with effect from 1 July 2013 (AS 2013 1987).
-[^31]: SR 235.11
+[^31]: SR 235.11. The reference was adjusted to 1 Sept. 2023 in application of art. 12 para. 2 of the Publication Act of 18 June 2004 (SR 170.512).
 [^32]: SR 152.1
 [^33]: Amended by No I of the SNB O of 7 May 2014, in force since 1 Jan. 2015 (AS 2014 3023).
 [^34]: Repealed by No I of the SNB O of 31 Oct. 2019, with effect from 1 Jan. 2020 (AS 2019 3909).
@@ -1034,5 +1034,6 @@ Annex
 [^84]: Chap. 4, Art. 25–42 of the Banking O of 30 April 2014 (SR 952.02).
 [^85]: FINMA Accounting O of 31 Oct. 2019 (SR 952.024.1), as well as FINMA Circular 2020/1 ‘Accounting – Banks’ of 31 Oct. 2019.
 [^86]: SR 951.31
-[^87]: SR 0.431.026.81
+[^87]: The name of this administrative unit was modified on 1 Jan.2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589).
 [^88]: SR 0.431.026.81
+[^89]: SR 0.431.026.81
