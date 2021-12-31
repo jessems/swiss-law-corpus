@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.6"
 title: "Loi concernant le tarif des émoluments du registre foncier"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57018/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10793"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant le tarif des émoluments du registre foncier
 (LERF)1)
 
 Etat au
-er
-1 août 2013
+1er janvier 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 954 du code civil suisse2);
@@ -43,17 +42,17 @@ arrêté du Conseil d'Etat.
 
 Les émoluments et les débours sont dus par le requérant.
 
-Art. 3 1Les émoluments perçus par les bureaux du registre foncier sont fixes
-et proportionnels. Ils sont arrondis au franc supérieur.
+Art. 3 1Les émoluments perçus par les bureaux du registre foncier sont fixes et
+proportionnels. Ils sont arrondis au franc supérieur.
 2
 
-Le montant sur lequel est perçu l'émolument est arrondi à la tranche de 1000
+Le montant sur lequel est perçu l'émolument est arrondi à la tranche de 1'000
 francs supérieure.
 3
 
-Si un acte entraîne plusieurs opérations soumises chacune à un émolument
-ou si un acte tombe sous le coup de plusieurs dispositions du présent tarif, il y
-a cumul des différents émoluments.
+Si un acte entraîne plusieurs opérations soumises chacune à un émolument ou
+si un acte tombe sous le coup de plusieurs dispositions du présent tarif, il y a
+cumul des différents émoluments.
 Compétences du
 Conseil d'Etat
 
@@ -62,25 +61,20 @@ Art. 53)
 
 Art. 80 LP
 
-Art. 6 Les émoluments prévus par la présente loi et ceux arrêtés par le
-Conseil d'Etat valent titre exécutoire au sens de l'article 80, alinéa 2, de la loi
-fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18894).
+Art. 6 Les émoluments prévus par la présente loi et ceux arrêtés par le Conseil
+d'Etat valent titre exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale
+sur la poursuite pour dettes et la faillite, du 11 avril 18894).
 
 Exonération
 
 Art. 7 Aucun émolument n'est perçu:
 1)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011
 RLN XIII 280
-2)
-RS 210
-3)
-Abrogé par L du 3 décembre 2002 (FO 2002 N° 96)
-4)
-RS 281.1
+2) RS 210
+3) Abrogé par L du 3 décembre 2002 (FO 2002 N° 96)
+4) RS 281.1
 
 1
 
@@ -109,14 +103,16 @@ Art. 99) 1Les inscriptions relatives au droit de propriété sont soumises aux
 émoluments suivants:
 2
 
-En cas de vente, échange, donation, fusion de sociétés, apport en société,
-modification dans la composition d'une société simple, etc., soit pour tout
-transfert entre vifs, ainsi qu'en cas de transfert résultant de l'ouverture d'une
-succession, partage successoral ou autre, dévolution d'un legs, il est perçu un
-émolument calculé sur la valeur de l'immeuble, soit:
-– 1,5‰ jusqu'à 800.000 francs et
-– 0,8‰ sur l'excédent;
-– minimum 50 francs.
+En cas de vente, échange, donation, apport en société, modification dans la
+composition d'une société simple, etc. soit pour tout transfert entre vifs, ainsi
+qu’en cas de transfert résultant de l’ouverture d’une succession, partage
+successoral ou autre, dévolution d’un legs, d’une fusion, d’une scission ou d’un
+transfert de patrimoine au sens de la loi fédérale du 3 octobre 2003 sur la fusion,
+la scission, la transformation et le transfert de patrimoine (LFus)10), il est perçu
+un émolument calculé sur la valeur de l’immeuble, soit:
+– 1,5‰ jusqu’à 800'000 francs et
+– 0,8‰ sur l’excédent;
+– minimum 50 francs, maximum 40’000 francs.
 3
 
 La valeur du mobilier ou des accessoires n'est pas déduite.
@@ -127,45 +123,46 @@ En cas d'échange, l'émolument est calculé sur la valeur de chaque immeuble.
 
 5
 
-A défaut de prix de vente ou d'indication de valeur dans l'acte, le conservateur
-perçoit l'émolument en se fondant sur l'estimation cadastrale si la base de
-calcul prise en considération par le service des droits de mutation et du timbre
-pour la perception des lods n'est pas encore connue.
-Gage immobilier
-a) inscription
+Lors de contrats de vente d'une construction ou d'une unité d'étage clés en
+main ou lors de contrats de vente liés à un contrat d'entreprise assimilable à
+l'acquisition d'une construction ou d'une unité d'étage clés en main, l'émolument
+est calculé sur le prix global, comprenant le prix du terrain et le prix de l'ouvrage.
+6
 
-Art. 1010) Pour toute inscription et augmentation de gage immobilier
-(hypothèque, cédule hypothécaire, cédule hypothécaire de registre et
-hypothèque légale), il est dû un émolument calculé sur le montant de la
-somme garantie dont l'inscription est requise, soit:
+A défaut de prix de vente ou d'indication de valeur dans l'acte, le conservateur
+perçoit l'émolument en se fondant sur l'estimation cadastrale si la base de calcul
+
 5)
 
 RLN VII 983; actuellement L du 10 novembre 1999 (RSN 913.1)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011. La désignation du département a
+janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011. La désignation du département a
 été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
-7)
-RSN 152.100
-8)
-RSN 152.130
-9)
-Teneur selon L du 3 décembre 2002 (FO 2002 N° 96) et L du 7 décembre 2004 (FO 2004 N°
-96)
-10)
-er
-Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er
+août 2013.
+7) RSN 152.100
+8) RSN 152.130
+9) Teneur selon L du 3 décembre 2002 (FO 2002 N° 96), L du 7 décembre 2004 (FO 2004 N°
+96) et L du 2 novembre 2021 (FO 2021 N° 46) avec effet au 1er janvier 2022
+10) RS 221.301
 6)
 
 2
 
 215.411.6
-– 2‰ jusqu'à 2 millions de francs et
-– 1,5‰ sur l'excédent;
-– minimum 50 francs.
+prise en considération par le service des droits de mutation et du timbre pour la
+perception des lods n'est pas encore connue.
+Gage immobilier
+a) inscription
+
+Art. 1011) Pour toute inscription et augmentation de gage immobilier
+(hypothèque, cédule hypothécaire, cédule hypothécaire de registre et
+hypothèque légale), il est dû un émolument calculé sur le montant de la somme
+garantie dont l’inscription est requise, soit:
+– 2‰ jusqu’à 2 millions de francs et
+– 1,5‰ sur l’excédent;
+– minimum 50 francs, maximum 40’000 francs.
+
 b) Augmentation
 
 Art. 11 1En cas d'augmentation du capital d'un gage immobilier, l'émolument
@@ -204,5 +201,10 @@ Loi approuvée par le Conseil fédéral le 2 mars 1988.
 
 Loi promulguée par le Conseil d'Etat le 21 mars 1988.
 L'entrée en vigueur est fixée avec effet au 1er avril 1988.
+
+11)
+
+Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013 et L du 2
+novembre 2021 (FO 2021 N° 46) avec effet au 1 er janvier 2022
 
 3
