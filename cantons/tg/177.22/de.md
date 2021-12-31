@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/184618/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals (Besoldungsverordnung; BesVO)
-vom 18. November 1998 (Stand 1. September 2018)
+vom 18. November 1998 (Stand 1. Januar 2022)
 
 1. Allgemeine Bestimmungen
 1.1. Grundlagen
@@ -88,7 +88,7 @@ Sozialzulagen (Familienzulage, Kinderzulage, Ausbildungszulage) 1);
 Zulagen gemäss § 2 dieser Verordnung.
 2 Als Grundbesoldung gelten der Ansatz nach der Besoldungsklasse sowie die Ansätze nach den Besonderen Bestimmungen dieser Verordnung, soweit diese nicht als
 Zulagen bezeichnet werden.
-3 Zulagen gemäss Absatz 1 Ziffer 3 werden nur gewährt, wenn ihre Voraussetzungen
+3 Zulagen gemäss Abs. 1 Ziff. 3 werden nur gewährt, wenn ihre Voraussetzungen
 nicht in der Grundbesoldung berücksichtigt sind, namentlich bei Erschwernissen
 oder Belastungen vorübergehender Natur.
 
@@ -96,7 +96,8 @@ oder Belastungen vorübergehender Natur.
 
 2
 
-Jetzt Familienzulagen; SR 836.2.
+Heute: Familienzulagen, vgl. Bundesgesetz über die Familienzulagen und Finanzhilfen an
+Familienorganisationen (FamZG; SR 836.2)
 
 177.22
 
@@ -165,8 +166,9 @@ allgemeine Lohnentwicklung in den öffentlichen Verwaltungen und der Privatwirts
 Wettbewerbsfähigkeit des Kantons auf dem Arbeitsmarkt;
 3.
 Finanzlage des Kantons.
-2 Für individuelle Besoldungsanpassungen stehen dem Regierungsrat jährlich bis
-zu 1 % der Gesamtlohnsumme zur Verfügung. Der Grosse Rat beschliesst im Rahmen des Voranschlages vor Ende November über einen allfällig höheren Prozentsatz. *
+2 Für individuelle Besoldungsanpassungen stehen dem Regierungsrat jährlich bis zu
+1 % der Gesamtlohnsumme zur Verfügung. Der Grosse Rat beschliesst im Rahmen
+des Voranschlages vor Ende November über einen allfällig höheren Prozentsatz. *
 3 Der Regierungsrat erlässt jährlich Richtlinien, welche die Bandbreiten für die individuellen, leistungsbezogenen Besoldungsanpassungen innerhalb der finanziellen
 Vorgabe umschreiben.
 4 Er hört vor seinen Entscheiden den Dachverband der Personalverbände und die
@@ -231,7 +233,7 @@ Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Kinder- und Ausbildungsz
 
 § 19 *
 Familienzulage
-1 Mitarbeiterinnen und Mitarbeiter mit Anspruch auf eine Kinder- oder Ausbildungszulage erhalten eine Familienzulage von Fr. 225.– pro Monat.
+1 Mitarbeiterinnen und Mitarbeiter mit Anspruch auf eine Kinder- oder Ausbildungszulage erhalten eine Familienzulage von Fr. 225 pro Monat.
 2 Der Regierungsrat regelt die Einzelheiten.
 
 1.3. Besoldung unter besonderen Umständen
@@ -266,7 +268,7 @@ Anrechnung und Abtretung von Leistungen anderer Leistungserbringer,
 
 6
 
-Jetzt Gesetz über die Familienzulagen; 836.1.
+Heute: Gesetz über die Familienzulagen (Familienzulagengesetz, TG FamZG; RB 836.1)
 
 BesVO
 
@@ -278,10 +280,9 @@ Kanton kann verlangen, dass ihm diese direkt ausbezahlt werden.
 2
 
 § 22 *
-Schwangerschaft und Mutterschaft
-1 Mitarbeiterinnen, welche die Voraussetzungen für die Mutterschaftsentschädigung
-gemäss dem Bundesgesetz über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz 1) erfüllen, haben Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss
-dem Beschäftigungsgrad vor der Niederkunft. *
+Schwangerschafts- und Mutterschaftsurlaub *
+1 Mitarbeiterinnen, die gemäss Art. 16b des Erwerbsersatzgesetzes (EOG) 1) für eine
+Mutterschaftsentschädigung anspruchsberechtigt sind, haben Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss dem Beschäftigungsgrad vor der Niederkunft. *
 2 Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Nie derkunftstermin.
 3 … *
 4 Der Regierungsrat regelt insbesondere:
@@ -294,13 +295,16 @@ vor oder nach dem errechneten Termin;
 die Folgen der vorzeitigen Beendigung des Schwangerschafts- und Mutterschaftsurlaubes;
 4.
 die Anrechnung von Sozialversicherungsleistungen.
-§ 23
-Militärdienst
-1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf die volle Besoldung
-während des obligatorischen Militärdienstes. Der Regierungsrat kann Fälle besonders regeln, in denen die Dauer der Abwesenheit im Vergleich zur Dauer des Dienstverhältnisses unverhältnismässig wird.
-2 Der Zivilschutzdienst, der Zivildienst und der Militärische Frauendienst sind dem
-Militärdienst gleichgestellt.
-3 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungsdiensten, können die Bestimmungen sinngemäss angewendet werden.
+§ 22a * Vaterschaftsurlaub
+1 Mitarbeiter, die gemäss Art. 16i EOG für eine Vaterschaftsentschädigung anspruchsberechtigt sind, haben Anspruch auf zwei Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss dem Beschäftigungsgrad zum Zeitpunkt der Geburt des Kindes.
+2 Der Vaterschaftsurlaub muss innert sechs Monaten ab Geburt des Kindes bezogen
+werden. Er kann wochen- oder tageweise bezogen werden.
+3 Der Regierungsrat regelt insbesondere:
+1.
+den Anspruch auf Nachgewährung des Urlaubs bei Krankheit oder Unfall;
+2.
+weitere Bezugsmodalitäten sowie die Folgen eines unvollständigen Bezugs
+des Urlaubs bis zum Austritt.
 
 1)
 
@@ -309,29 +313,61 @@ SR 834.1
 7
 
 177.22
-§ 24
+§ 22b *
 
 BesVO
 
-Nichtwiederwahl durch das Volk oder den Grossen Rat
+Betreuungsurlaub
 
-Eine vom Volk oder vom Grossen Rat gewählte Amtsperson, die aus Gründen, für
+Mitarbeiterinnen oder Mitarbeiter, die als Eltern gemäss Art. 16n EOG für die
+Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten minderjährigen Kindes anspruchsberechtigt sind, haben Anspruch auf einen
+Betreuungsurlaub von höchstens 14 Wochen. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss dem Beschäftigungsgrad vor Beginn des Entschädigungsanspruchs.
+2 Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Bezug des ersten Urlaubstags. Der Urlaub
+kann am Stück oder tageweise bezogen werden.
+3 Sind beide Elternteile erwerbstätig, so hat jeder Elternteil Anspruch auf höchstens
+die Hälfte des Urlaubs. Sie können eine abweichende Aufteilung wählen.
+4 Der Regierungsrat regelt insbesondere:
+1.
+den Anspruch auf Nachgewährung bei Krankheit oder Unfall;
+2.
+weitere Bezugsmodalitäten.
+1
+
+§ 23
+Militärdienst
+1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf die volle Besoldung
+während des obligatorischen Militärdienstes. Der Regierungsrat kann Fälle besonders regeln, in denen die Dauer der Abwesenheit im Vergleich zur Dauer des Dienstverhältnisses unverhältnismässig wird.
+2 Der Zivilschutzdienst, der Zivildienst und der Militärische Frauendienst sind dem
+Militärdienst gleichgestellt.
+3 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungsdiensten, können die Bestimmungen sinngemäss angewendet werden.
+§ 24
+Nichtwiederwahl durch das Volk oder den Grossen Rat
+1 Eine vom Volk oder vom Grossen Rat gewählte Amtsperson, die aus Gründen, für
 die sie nicht einzustehen hat, nicht wiedergewählt wird, erhält die bisherige Besoldung während längstens drei Monaten nach Ablauf der Amtsdauer, sofern das Rentenalter gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung noch
 nicht erreicht ist.
 2 Ersatzeinkünfte aus Erwerbstätigkeit oder Sozialversicherung werden an die Besoldung angerechnet.
-1
-
 § 25
 Besoldungsnachgenuss
 1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird den Hinterbliebenen,
 deren Versorgung der verstorbenen Person oblag, die Besoldung bis zum Ende des
 dritten Monats, der dem Sterbemonat folgt, weiter ausbezahlt.
+
+8
+
+177.22
+
+BesVO
+
 § 26
+
 Personalhilfsfonds
-1 Der Kanton führt einen Personalhilfsfonds.
-2 Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur
+
+Der Kanton führt einen Personalhilfsfonds.
+Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur
 Deckung schwerwiegender materieller Schäden, die Mitarbeiterinnen und Mitarbeitern aus beruflicher Tätigkeit erwachsen, finanzielle Leistungen gewährt werden.
 3 Der Regierungsrat regelt die Einzelheiten.
+1
+2
 
 1.4. Besoldungsadministration
 § 27
@@ -343,21 +379,11 @@ Auszahlung
 Verrechnung
 1 Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Vorsorgeeinrichtungen sowie weitere Sozialabgaben werden von der Besoldung abgezogen.
 2 Ansprüche des Kantons aus dem Dienstverhältnis können mit der Besoldung verrechnet werden.
-
-8
-
-177.22
-
-BesVO
-
 § 29
-
 Ablieferung an den Kanton
-
-Gebühren und Entschädigungen aus amtlicher Tätigkeit sowie Besoldungsbeiträge
+1 Gebühren und Entschädigungen aus amtlicher Tätigkeit sowie Besoldungsbeiträge
 vom Bund oder von Dritten fallen in die Staatskasse. Der Regierungsrat regelt die
 Ausnahmen.
-1
 
 1.5. Mitwirkung weiterer Stellen
 § 30
@@ -367,9 +393,17 @@ hört der Regierungsrat das Obergericht beziehungsweise das Verwaltungsgericht a
 2 Die kantonalen Gerichte legen die Anstellungsbedingungen für ihr Personal im
 Rahmen dieser Verordnung im Einvernehmen mit dem zuständigen Departement
 fest. Vorbehalten bleibt die Zuständigkeit des Regierungsrates gemäss dieser Verordnung.
+
+9
+
+177.22
 § 31
+
+BesVO
+
 Mitwirkung
-1 Das Personalamt sorgt nach den Weisungen des Regierungsrates für den Vollzug
+
+Das Personalamt sorgt nach den Weisungen des Regierungsrates für den Vollzug
 dieser Verordnung nach einheitlichen Grundsätzen.
 2 Der Regierungsrat wählt eine Personalkommission. Er legt ihre Aufgaben und Befugnisse fest.
 3 Der Dachverband der Personalverbände ist das Bindeglied zwischen den Personalverbänden und dem Regierungsrat und als solcher ständiger Verhandlungspartner.
@@ -378,6 +412,7 @@ Bestimmungen frühzeitig informiert und zur Vernehmlassung eingeladen. *
 4 Dem Dachverband nicht angeschlossene Personalverbände, die eine eigene Rechtspersönlichkeit und Statuten haben und wesentliche Teile des betroffenen Personals
 vertreten, werden vor Änderungen der personalrechtlichen Bestimmungen, die ihre
 Mitglieder in wesentlichen Bereichen betreffen, zur Vernehmlassung eingeladen. *
+1
 
 2. Besondere Bestimmungen
 2.1. Magistratspersonen
@@ -387,13 +422,6 @@ Regierung, Staatskanzlei
 1.
 die Mitglieder des Regierungsrates
 130 %
-
-9
-
-177.22
-
-BesVO
-
 2.
 die Staatsschreiberin oder der Staatsschreiber
 110 %
@@ -415,13 +443,22 @@ die Vizepräsidentin oder der Vizepräsident des Obergerichtes
 3. * die übrigen Mitglieder des Obergerichtes
 105 %
 4. * …
+
+10
+
+BesVO
+
 5.
-die Präsidentin oder der Präsident des Verwaltungsgerichtes
-115 %
 6.
+7. *
+
+die Präsidentin oder der Präsident des Verwaltungsgerichtes
 die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichtes
+die übrigen Mitglieder des Verwaltungsgerichtes (Anstellungsgrad 35 % bis 60 %)
+
+177.22
+115 %
 110 %
-7. * die übrigen Mitglieder des Verwaltungsgerichtes (Anstellungsgrad 35 % bis 60 %)
 100 %
 
 2.2. Zentrale Justizinstanzen, Rekurskommissionen, Bezirksgerichte,
@@ -434,18 +471,9 @@ Erwachsenenschutzbehörden sowie der Friedensrichter- und Betreibungsämter werd
 entsprechend ihrer Beanspruchung unter Berücksichtigung der Geschäftslast oder
 nach festen Stundenansätzen. Für die Bezirksgerichte, die Kindes- und Erwachsenenschutzbehörden und das Zwangsmassnahmengericht sowie die Friedensrichterund Betreibungsämter stellt das Obergericht Antrag, für die Rekurskommissionen
 das Verwaltungsgericht.
-
-10
-
-177.22
-
-BesVO
-
 § 35
-
 Besoldungshöhe
-
-Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von Ausbildung,
+1 Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von Ausbildung,
 Berufs- und Lebenserfahrung sowie besonderen Kenntnissen.
 2 Die Besoldungsanpassung findet erfahrungsbezogen statt. Das Ausmass wird unter
 Berücksichtigung der jährlichen Richtlinien des Regierungsrates für das übrige
@@ -453,8 +481,6 @@ Staatspersonal festgelegt.
 3 Funktionen mit erfahrungsbezogener Besoldungsanpassung dürfen 145 % des
 massgebenden Klassenminimums nicht überschreiten.
 4 … *
-1
-
 § 36
 Weiteres Personal
 1 Der Regierungsrat regelt unter Berücksichtigung der Geschäftslast den Anspruch
@@ -462,8 +488,16 @@ auf weiteres Personal.
 2 Das weitere Personal der Gerichte und der Rekurskommissionen wird von der
 leitenden Amtsperson angestellt.
 3 Das weitere Personal wird nach den für das übrige Staatspersonal geltenden Vorschriften angestellt und besoldet.
-4 Die Anfangsbesoldungen für das weitere Personal der Bezirksgerichte, der Kindesund Erwachsenenschutzbehörden und des Zwangsmassnahmengerichtes werden mit
+
+11
+
+177.22
+
+BesVO
+
+Die Anfangsbesoldungen für das weitere Personal der Bezirksgerichte, der Kindesund Erwachsenenschutzbehörden und des Zwangsmassnahmengerichtes werden mit
 Zustimmung des zuständigen Departementes festgelegt. *
+4
 
 2.3. Ständeräte
 § 37
@@ -476,20 +510,10 @@ Mitglieder des Nationalrates.
 Verfahren
 1 Der Regierungsrat regelt die Überführung der bisherigen Besoldung in das Besoldungssystem dieser Verordnung.
 2 Er kann den Besitzstand gewähren.
-
-11
-
-177.22
 § 39 *
-
-BesVO
-
 Aufhebung bisherigen Rechtes
-
-Die Verordnung des Grossen Rates über den Teuerungsausgleich für das Staatspersonal und die Lehrkräfte an Volksschule und Kindergärten vom 4. Juni 1993 wird
+1 Die Verordnung des Grossen Rates über den Teuerungsausgleich für das Staatspersonal und die Lehrkräfte an Volksschule und Kindergärten vom 4. Juni 1993 wird
 aufgehoben.
-1
-
 § 39a *
 
 ...1)
@@ -500,7 +524,18 @@ per 1. Januar 2004 zur anteiligen Ausgleichung des Rückstandes beim Teuerungsau
 2 Die als Inspektorinnen und Inspektoren angestellten Personen werden per 1. Januar
 2004 als Fachexpertinnen und Fachexperten des Funktionsbereiches Erziehung eingereiht. Die bisherige Grundbesoldung wird als Besitzstand per 1. Januar 2004
 gewährleistet. Die künftige Anpassung der Besoldung richtet sich nach den Grundsätzen dieser Verordnung.
-3 Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und Niederkunft vor
+
+1)
+
+12
+
+Änderung bisherigen Rechtes, ABl. 2003, Seite 2281.
+
+177.22
+
+BesVO
+
+Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und Niederkunft vor
 dem 1. Juli 2005 antreten, richtet sich der Anspruch während der ganzen Dauer des
 Urlaubes nach bisherigem Recht.
 4 Für die Präsidentinnen und Präsidenten, Vizepräsidentinnen und Vizepräsidenten,
@@ -513,17 +548,13 @@ Bei einer Funktionsänderung innerhalb der gleichen Behörde verbunden mit einem
 Aufstieg in eine höhere Besoldungsklasse bildet die bisherige Besoldung die Basis
 für die weitere Besoldungsanpassung, sofern sie höher ist als die vom Regierungsrat
 für die neue Funktion festgelegte Anfangsbesoldung. Die Besoldungsanpassung erfolgt in der neuen Funktion erfahrungsbezogen. *
-§ 40
-Inkrafttreten
-1 Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft2).
+3
 
-1)
-2)
+§ 40 *
 
-12
+…
 
-Änderung bisherigen Rechtes, ABl. 2003, Seite 2281.
-In Kraft gesetzt auf den 1. Januar 2000.
+13
 
 177.22
 
@@ -547,8 +578,12 @@ Erlass
 § 20 Abs. 3
 § 21
 § 22
+§ 22
+§ 22 Abs. 1
 § 22 Abs. 1
 § 22 Abs. 3
+§ 22a
+§ 22b
 § 31 Abs. 3
 § 31 Abs. 4
 § 32 Abs. 3
@@ -571,9 +606,8 @@ Titel 2.2.
 § 36 Abs. 4
 § 39
 § 39a
-§ 39b
-§ 39b
-§ 39b Abs. 4
+
+14
 
 Beschluss
 18.11.1998
@@ -592,8 +626,12 @@ Beschluss
 13.09.2006
 22.10.2003
 22.06.2005
+01.09.2021
 25.04.2007
+01.09.2021
 25.04.2007
+01.09.2021
+01.09.2021
 22.10.2003
 22.10.2003
 22.04.2015
@@ -616,9 +654,6 @@ Beschluss
 29.02.2012
 22.10.2003
 22.10.2003
-22.10.2003
-22.06.2005
-12.06.2013
 
 Inkrafttreten
 01.01.2000
@@ -637,8 +672,12 @@ Inkrafttreten
 01.01.2007
 01.01.2004
 01.07.2005
+01.01.2022
 01.01.2007
+01.01.2022
 01.01.2007
+01.01.2022
+01.01.2022
 01.06.2004
 01.06.2004
 01.01.2016
@@ -661,9 +700,6 @@ Inkrafttreten
 30.06.2012
 01.01.2004
 01.01.2004
-01.01.2004
-01.07.2005
-01.08.2013
 
 Änderung
 Erstfassung
@@ -682,31 +718,32 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
 geändert
 aufgehoben
-geändert
+eingefügt
 eingefügt
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
-eingefügt
+geändert
+geändert
 geändert
 eingefügt
 
@@ -727,8 +764,12 @@ ABl. 49/1998
 38/2006
 43/2003
 25/2005
+48/2021
 18/2007
+48/2021
 18/2007
+48/2021
+48/2021
 43/2003
 43/2003
 18/2015
@@ -751,35 +792,54 @@ ABl. 49/1998
 10/2012
 43/2003
 43/2003
-43/2003
-25/2005
-25/2013
-
-13
 
 177.22
-Element
-Anhang 1
-
-14
 
 BesVO
 
+Element
+§ 39b
+§ 39b
+§ 39b Abs. 4
+§ 40
+Anhang 1
+
 Beschluss
+22.10.2003
+22.06.2005
+12.06.2013
+01.09.2021
 12.06.2013
 
 Inkrafttreten
+01.01.2004
+01.07.2005
+01.08.2013
+01.01.2022
 01.08.2013
 
 Änderung
-Amtsblatt
-Name und Inhalt 25/2013
+eingefügt
 geändert
+eingefügt
+aufgehoben
+Name und Inhalt
+geändert
+
+Amtsblatt
+43/2003
+25/2005
+25/2013
+48/2021
+25/2013
+
+15
+
+BesVO
 
 177.22
 
-Anhang 11):
-Einreihungsplan gemäss § 7 Absatz 1
+Anhang 1 1): Einreihungsplan gemäss § 7 Abs. 1
 Administration
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
 Abteilungsleiter und Abteilungsleiterinnen
@@ -828,28 +888,29 @@ Technisches Hilfspersonal
 
 Handwerk und Hauswirtschaft
 Hauswirtschaftliche Betriebsleiter und Betriebsleiterinnen
-1)
-
-15–19
-
-Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni 2004.
-
-1
-
-177.22
 Meister und Meisterinnen
 Vorarbeiter und Vorarbeiterinnen
 Spezialhandwerker und Spezialhandwerkerinnen
 Gruppenleiter und Gruppenleiterinnen
+
+15–19
+15–18
+13–16
+12–16
+9–13
+
+1) Fassung gemäss GRV vom 22. Oktober 2003, in Kraft gesetzt auf den 1. Juni 2004.
+
+1
+
+177.22
 Handwerker und Handwerkerinnen
 angelernte Handwerker und Handwerkerinnen
 Betriebspersonal
 Hauspersonal
 
-15–18
-13–16
-12–16
-9–13
+BesVO
+
 9–13
 5– 9
 1– 8
@@ -897,8 +958,6 @@ Gruppenleiter und Gruppenleiterinnen
 Unterrichtsassistenten und Unterrichtsassistentinnen
 Hilfspersonal
 
-2
-
 22–27
 19–25
 15–19
@@ -907,9 +966,15 @@ Hilfspersonal
 13–16
 1– 8
 
-177.22
 Erziehung (ohne Lehrkräfte; vgl. § 3 LBV)
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
+
+2
+
+22–27
+
+BesVO
+
 Abteilungsleiter und Abteilungsleiterinnen
 Landwirtschaftsschullehrkräfte
 Fachexperten und Fachexpertinnen
@@ -919,7 +984,7 @@ Ressortleiter und Ressortleiterinnen
 Sozialpädagogen und Sozialpädagoginnen
 Erziehungspersonal
 
-22–27
+177.22
 19–25
 19–23
 19–23
@@ -929,7 +994,7 @@ Erziehungspersonal
 15–19
 12–15
 
-Justiz und Polizei1)
+Justiz und Polizei 1)
 Generalstaatsanwalt oder Generalstaatsanwältin
 Polizei-Kommandant (Oberst)
 Hauptabteilungsleiter und Hauptabteilungsleiterinnen
@@ -950,7 +1015,9 @@ Präsidenten oder Präsidentinnen der Kindes- und Erwachsenenschutzbehörden
 Präsident oder Präsidentin der Enteignungskommission
 Jugendanwälte und Jugendanwältinnen
 Staatsanwälte und Staatsanwältinnen
-1)
+Polizei-Major
+Polizei-Hauptmann
+Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
 
 26-27
 26-27
@@ -972,15 +1039,18 @@ Staatsanwälte und Staatsanwältinnen
 24
 20-24
 20-24
+22-23
+22-23
+22
 
-Fassung gemäss GRV vom 12. Juni 2013, in Kraft gesetzt auf den 1. August 2013.
+1) Fassung gemäss GRV vom 12. Juni 2013, in Kraft gesetzt auf den 1. August 2013.
 
 3
 
 177.22
-Polizei-Major
-Polizei-Hauptmann
-Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
+
+BesVO
+
 Mitglieder und Ersatzmitglieder der Rekurskommissionen
 Mitglieder der Kindes- und Erwachsenenschutzbehörden
 Polizei-Oberleutnant
@@ -993,11 +1063,6 @@ Polizei-Korporal
 Polizei-Gefreiter
 Polizei-Beamter oder Polizei-Beamtin
 
-4
-
-22-23
-22-23
-22
 22
 22
 20-21
@@ -1010,8 +1075,13 @@ Polizei-Beamter oder Polizei-Beamtin
 14
 13
 
+4
+
 177.22
-Anhang 2: Lohntabelle gemäss § 9 Absatz 2 1)
+
+BesVO
+
+Anhang 2: Lohntabelle gemäss § 9 Abs. 2
 Lohnklasse
 27
 26
@@ -1041,63 +1111,65 @@ Lohnklasse
 02
 01
 
+1)
+
 Jahresgrundbesoldung inklusive 13. Monatslohn
 Minimum
 Maximum
-128 297
-189 878
-122 902
-181 896
-115 739
-171 288
-106 951
-158 288
-97 201
-143 858
-90 844
-134 446
-84 981
-125 775
-79 573
-117 767
-74 594
-110 396
-70 018
-103 623
-65 806
-97 396
-61 958
-91 702
-58 552
-86 658
-55 432
-82 043
-52 559
-77 792
-49 946
-73 918
-47 593
-70 434
-45 396
-67 184
-43 420
-64 259
-41 717
-61 737
-40 131
-59 397
-38 701
-57 278
-37 440
-55 406
-36 322
-53 755
-35 334
-52 299
-34 476
-51 025
-33 774
-49 985
+Fr. 128'297
+Fr. 189'878
+Fr. 122'902
+Fr. 181'896
+Fr. 115'739
+Fr. 171'288
+Fr. 106'951
+Fr. 158'288
+Fr. 97'201
+Fr. 143'858
+Fr. 90'844
+Fr. 134'446
+Fr. 84'981
+Fr. 125'775
+Fr. 79'573
+Fr. 117'767
+Fr. 74'594
+Fr. 110'396
+Fr. 70'018
+Fr. 103'623
+Fr. 65'806
+Fr. 97'396
+Fr. 61'958
+Fr. 91'702
+Fr. 58'552
+Fr. 86'658
+Fr. 55'432
+Fr. 82'043
+Fr. 52'559
+Fr. 77'792
+Fr. 49'946
+Fr. 73'918
+Fr. 47'593
+Fr. 70'434
+Fr. 45'396
+Fr. 67'184
+Fr. 43'420
+Fr. 64'259
+Fr. 41'717
+Fr. 61'737
+Fr. 40'131
+Fr. 59'397
+Fr. 38'701
+Fr. 57'278
+Fr. 37'440
+Fr. 55'406
+Fr. 36'322
+Fr. 53'755
+Fr. 35'334
+Fr. 52'299
+Fr. 34'476
+Fr. 51'025
+Fr. 33'774
+Fr. 49'985
 
 1) Es handelt sich um die vom Grossen Rat am 18. November 1998 festgelegten
 
