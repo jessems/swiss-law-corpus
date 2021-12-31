@@ -4,8 +4,8 @@ sr: "946.231.138.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/374"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 instituant des mesures à l'encontre de la Guinée-Bissau"
 lang: "fr"
-version: "2021-08-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20210824/fr/xml/fedlex-data-admin-ch-eli-cc-2012-374-20210824-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/374/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-374-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre <br>de la Guinée-Bissau
 
-du 1<sup>er</sup> juin 2012 (Etat le 24 août 2021)
+du 1<sup>er</sup> juin 2012 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -71,7 +71,7 @@ Le SEM peut, pour des personnes physiques visées à l’annexe 2, accorder des 
 
 <sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 3.
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^6].
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, par exemple la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
@@ -89,17 +89,17 @@ Le SEM peut, pour des personnes physiques visées à l’annexe 2, accorder des 
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Reprise automatique de listes, publication et entrée en vigueur[^6]
+# Section 3 Reprise automatique de listes, publication et entrée en vigueur[^7]
 
-###### Art. 6a[^7] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
+###### Art. 6a[^8] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement.
 
-###### Art. 6b[^8] Publication
+###### Art. 6b[^9] Publication
 
 Les inscriptions figurant aux annexes 1 et 2 ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
-###### Art. 7 Entrée en vigueur[^9]
+###### Art. 7 Entrée en vigueur[^10]
 
 La présente ordonnance entre en vigueur le 2 juin 2012.
 
@@ -111,25 +111,26 @@ Annexe 1
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent*[^10]*.
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^11].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies)*[^11]*.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies)[^12].
 
 Annexe 2
 
 (art. 1, al. 1, et 3, al. 1 et 3)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^12]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^13]
 
 [^1]: RS 946.231
 [^2]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juin 2012 (RO 2012 3589).
 [^3]: Erratum du 25 août 2020 (RO 2020 3607).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 15 juin 2012, en vigueur depuis le 16 juin 2012 (RO 2012 3589).
 [^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^7]: Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^8]: Introduit par le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^9]: Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^10]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant la Guinée-Bissau > Matériaux relatifs à la liste de sanctions.
-[^11]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^12]: Cette annexe n’est pas publiée au RO. Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^7]: Nouvelle teneur selon le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^8]: Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^9]: Introduit par le ch. I 11 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^10]: Introduit par le ch. I 14 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^11]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions concernant la Guinée-Bissau > Matériaux relatifs à la liste de sanctions.
+[^12]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^13]: Cette annexe n’est pas publiée au RO. Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
