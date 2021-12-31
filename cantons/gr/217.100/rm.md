@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "217.100"
 title: "Verordnung über das Grundbuch im Kanton Graubünden"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48966/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/242147/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9239"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart il register funsil en il chantun Grischun
 (OCRF)
-dals 20-10-2014 (versiun dals 01-01-2015)
+dals 20-10-2014 (versiun dals 01-01-2022)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 20 d'october 2014
@@ -32,7 +32,7 @@ La dumonda da reunir pliras vischnancas ad in circul da register funsil sto vegn
 inoltrada al post spezialisà.
 2
 Il post spezialisà coordinescha il conclus correspundent cun l'approvaziun dals
-statuts tenor la lescha da vischnancas 2).
+statuts tenor la lescha da vischnancas2).
 Art. 3
 Communicaziun da l'elecziun
 1
@@ -99,10 +99,10 @@ Art. 9
 Restricziuns da la proprietad da dretg public
 1
 Il post spezialisà fa ina glista da las categorias da menziuns dal dretg chantunal e
-communal tenor l'artitgel 962 dal cudesch civil svizzer (CCS) 1) e communitgescha
+communal tenor l'artitgel 962 dal cudesch civil svizzer (CCS)3) e communitgescha
 questa glista a la confederaziun.
 
-1)
+3)
 
 2
 
@@ -118,6 +118,19 @@ manglusa dal register funsil. Ils custs d'assicuranza vegnan adossads
 proporziunalmain als circuls da register funsil.
 
 3. Register funsil informatisà
+Art. 10a *
+Access public electronic
+1
+L'access public electronic a las datas dal register principal che pon vegnir
+consultadas senza stuair cumprovar in interess è pussaivel mo sur il center chantunal
+da geodatas.
+2
+La protecziun cunter consultaziuns da seria vegn garantida en general cun agid
+d'ina dumonda da segirezza sco er cun limitar il dumber da consultaziuns che sa
+refereschan a bains immobigliars a diesch per di.
+3
+Sche las datas vegnan consultadas suenter in'autentificaziun, è il dumber da
+consultaziuns che sa refereschan a bains immobigliars limità a 50 per di.
 Art. 11
 Correspundenza electronica
 1
@@ -145,6 +158,10 @@ lur impurtanza
 vegnir supplitgadas d'annunziar quai en scrit a l'uffizi dal register funsil.
 3
 Il termin d'annunzia importa almain 2 mais dapi l'emprima publicaziun.
+
+3
+
+217.100
 Art. 13
 Annunzias
 1
@@ -161,9 +178,6 @@ l'uffizi dal register funsil las annunzias entradas.
 Sche inscripziuns existentas ston vegnir renovadas, midadas u cumplettadas,
 supplitgescha l'uffizi dal register funsil las persunas ch'èn participadas a la relaziun
 giuridica da rectifitgar quellas.
-3
-
-217.100
 Art. 15
 2. transferiment
 1
@@ -203,7 +217,12 @@ Per regla vegn la rolla d'accusadra u d'accusader attribuida:
 a)
 a la persuna appellanta che fa valair in dretg betg exequì en il register funsil u
 che propona da midar ina inscripziun;
+
+4
+
+217.100
 b)
+
 quella persuna che contesta cumplainamain u parzialmain in dretg ch'è inscrit
 en il register funsil.
 3
@@ -215,15 +234,7 @@ Sch'il termin scada senza che la chaussa saja vegnida rendida pendenta, vegn il 
 tractà confurm a l'attribuziun da la rolla d'accusadra u d'accusader.
 5
 Cun fixar il termin stoi vegnir rendì attent a la pussaivladad da garanzia tras ina
-registraziun provisorica tenor l'artitgel 961 CCS1), per il cas ch'i vegn purtà plant.
-
-1)
-
-4
-
-CS 210
-
-217.100
+registraziun provisorica tenor l'artitgel 961 CCS4), per il cas ch'i vegn purtà plant.
 Art. 18
 Publicaziun da la terminaziun
 1
@@ -261,6 +272,13 @@ dretgs parzials da las commembras e dals commembers.
 Per endrizzar e per manar ils registers da dretgs parzials èn applitgablas
 analogamain las prescripziuns davart l'indriz e la gestiun dal register funsil federal.
 
+4)
+
+CS 210
+
+5
+
+217.100
 6. Attest da qualificaziun
 Art. 21
 Examen
@@ -278,17 +296,13 @@ Cumissiun d'examen
 1
 Il post da surveglianza elegia la presidenta u il president, duas commembras e
 commembers e trais persunas sco substituziuns.
-5
-
-217.100
 2
-
 Supplementarmain po il post da surveglianza eleger ina secretaria u in secretari per
 la cumissiun d'examen.
 3
 Las commembras ed ils commembers da la cumissiun d'examen vegnan
 indemnisads tenor il temp impundì sin basa da l'ordinaziun davart las taxas dals
-uffizis dal register funsil1).
+uffizis dal register funsil5).
 Art. 23
 Premissas d'admissiun
 1
@@ -314,7 +328,16 @@ d'examen.
 2
 L'annunzia a l'examen sto vegnir inoltrada cun ils attests necessaris tenor
 l'artitgel 23 a la presidenta u al president da la cumissiun d'examen.
+
+5)
+
+6
+
+DG 217.200
+
+217.100
 3
+
 La taxa d'examen importa 500 francs. Sche la candidata u il candidat retira
 l'annunzia avant l'examen a bucca u sch'ella u el na vegn betg admess a l'examen a
 bucca, vegn restituida la mesadad da la taxa.
@@ -328,22 +351,13 @@ b)
 dretg da persunas, da famiglia e d'ierta sco er dretgs reals inclusiv dretg dal
 register funsil e dretg da notariat;
 c)
-disposiziuns generalas dal dretg d'obligaziuns 2), singulas relaziuns
+disposiziuns generalas dal dretg d'obligaziuns6), singulas relaziuns
 contractualas, dretg da societads, dretg dal register da commerzi, dretg fiscal e
 dretg da scussiun e da concurs, uschenavant che quai è impurtant per la
 gestiun e per il notariat dal register funsil;
 d)
 relaschs federals, chantunals e communals concernent la gestiun ed il notariat
 dal register funsil.
-1)
-2)
-
-6
-
-DG 217.200
-CS 220
-
-217.100
 Art. 27
 Andament dals examens
 1
@@ -380,7 +394,16 @@ d)
 4,0 fin sut 4,5: reussì;
 e)
 sut 4,0: betg reussì.
+
+6)
+
+CS 220
+
+7
+
+217.100
 4
+
 La cumissiun d'examen communitgescha ils resultats da l'examen al post
 spezialisà. Quel propona ils attests da qualificaziun.
 5
@@ -397,28 +420,21 @@ Art. 30
 Aboliziun dal dretg vertent
 1
 L'ordinaziun davart l'attest da qualificaziun da las administraturas e dals
-administraturs dal register funsil dals 3 da settember 1990 1) vegn abolida.
-
-1)
-
-CUL 1990, 2367
-
-7
-
-217.100
+administraturs dal register funsil dals 3 da settember 19907) vegn abolida.
 2
-
 L'ordinaziun per endrizzar e per manar registers davart ils dretgs parzials da
-corporaziuns dals 20 da matg 19972) vegn abolida.
+corporaziuns dals 20 da matg 19978) vegn abolida.
 Art. 31
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da schaner 2015.
 
-2)
+7)
+8)
 
 8
 
+CUL 1990, 2367
 CUL 1997, 3876
 
 217.100
@@ -426,18 +442,22 @@ CUL 1997, 3876
 Tabella da las modificaziuns - tenor conclus
 Conclus
 20-10-2014
+30-11-2021
 
 Entrada en vigur
 01-01-2015
+01-01-2022
 
 Element
 relasch
+Art. 10a
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
--
+2021-043
 
 9
 
@@ -446,17 +466,21 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 10a
 
 10
 
 Conclus
 20-10-2014
+30-11-2021
 
 Entrada en vigur
 01-01-2015
+01-01-2022
 
 Modificaziun
 emprima versiun
+integraziun
 
 Publicaziun en la CUL
--
+2021-043
