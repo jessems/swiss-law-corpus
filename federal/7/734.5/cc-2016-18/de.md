@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Verordnung vom 25. November 2015 über die elektromagnetische Verträglichkeit (VEMV)"
 short: "VEMV"
 lang: "de"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210716/de/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210716-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-18-20220101-de-xml-10.xml"
 format: "akn"
 ---
 
 734.5
 
-Verordnung<br>über die elektromagnetische Verträglichkeit
+Verordnung <br>über die elektromagnetische Verträglichkeit
 
 (VEMV)
 
-vom 25. November 2015 (Stand am 16. Juli 2021)
+vom 25. November 2015 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 3 Absatz 2 Buchstabe d des Elektrizitätsgesetzes <br>vom 24. Juni 1902[^1], <br>in Ausführung des Fernmeldegesetzes vom 30. April 1997[^2] (FMG) <br>und des Bundesgesetzes vom 6. Oktober 1995[^3] über die technischen Handelshemmnisse (THG),
+gestützt auf Artikel 3 Absatz 2 Buchstabe d des Elektrizitätsgesetzes vom 24. Juni 1902[^1], <br>in Ausführung des Fernmeldegesetzes vom 30. April 1997[^2] (FMG) <br>und des Bundesgesetzes vom 6. Oktober 1995[^3] über die technischen Handelshemmnisse (THG),
 
 verordnet:
 
@@ -172,7 +172,7 @@ Die technischen Unterlagen müssen gegebenenfalls mindestens die folgenden Eleme
 - a. eine allgemeine Beschreibung des Geräts;
 - b. Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen, Schaltkreisen usw.;
 - c. Beschreibungen und Erläuterungen, die zum Verständnis dieser Zeichnungen und Pläne sowie des Funktionierens des Geräts erforderlich sind;
-- d. eine Aufstellung, welche technischen Normen nach Artikel 5 vollständig <br> oder in Teilen angewendet worden sind, und, wenn diese Normen nicht <br> angewendet wurden, eine Beschreibung, mit welchen Lösungen den grundlegenden Anforderungen dieser Verordnung entsprochen wurde, einschliesslich einer Aufstellung, welche anderen einschlägigen technischen Spezifikationen angewendet wurden; im Fall von teilweise angewendeten technischen Normen nach Artikel 5 sind die angewendeten Teile in den technischen Unterlagen anzugeben;
+- d. eine Aufstellung, welche technischen Normen nach Artikel 5 vollständig oder in Teilen angewendet worden sind, und, wenn diese Normen nicht angewendet wurden, eine Beschreibung, mit welchen Lösungen den grundlegenden Anforderungen dieser Verordnung entsprochen wurde, einschliesslich einer Aufstellung, welche anderen einschlägigen technischen Spezifikationen angewendet wurden; im Fall von teilweise angewendeten technischen Normen nach Artikel 5 sind die angewendeten Teile in den technischen Unterlagen anzugeben;
 - e. die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.;
 - f. die Prüfberichte.
 
@@ -326,9 +326,9 @@ Solange sich ein Gerät in der Verantwortung der Importeurinnen und der Händler
 
 <sup>3</sup> Um die Erfüllung dieser Verordnung zu kontrollieren, hat das BAKOM kostenlosen Zugang zu den Orten, an denen sich die Betriebsmittel befinden. Es kann die unentgeltliche Übergabe von Geräten verlangen.
 
-<sup>4</sup> Es kann von der Eidgenössischen Zollverwaltung (EZV) verlangen, ihm für einen bestimmten Zeitraum Auskünfte über den Import von Geräten zu erteilen.
+<sup>4</sup> Es kann vom Bundesamt für Zoll und Grenzsicherheit (BAZG)[^24] verlangen, ihm für einen bestimmten Zeitraum Auskünfte über den Import von Geräten zu erteilen.
 
-<sup>5</sup> Stösst die EZV im Rahmen ihrer normalen Tätigkeiten auf Geräte, bei denen sie aufgrund einer vom BAKOM erstellten Kontrollliste den Verdacht hat, dass sie diese Verordnung nicht erfüllen, so erhebt sie ein Muster und übermittelt es unverzüglich dem BAKOM.
+<sup>5</sup> Stösst das BAZG im Rahmen ihrer normalen Tätigkeiten auf Geräte, bei denen sie aufgrund einer vom BAKOM erstellten Kontrollliste den Verdacht hat, dass sie diese Verordnung nicht erfüllen, so erhebt sie ein Muster und übermittelt es unverzüglich dem BAKOM.
 
 ###### Art. 25 Befugnisse
 
@@ -347,7 +347,7 @@ Bei den Kontrollen müssen die Betreiberinnen und Betreiber sowie die Benutzerin
 
 <sup>1</sup>
 
-Das BAKOM lässt ein Betriebsmittel von einer Stelle prüfen, die eine der Voraussetzungen nach Artikel 7 Absatz 1 Buchstaben a–c erfüllt, wenn:[^24]
+Das BAKOM lässt ein Betriebsmittel von einer Stelle prüfen, die eine der Voraussetzungen nach Artikel 7 Absatz 1 Buchstaben a–c erfüllt, wenn:[^25]
 
 - a. die Prüfungen, die das BAKOM durchgeführt hat, belegen, dass dieses Betriebsmittel die grundlegenden Anforderungen nicht erfüllt; und
 - b. das Gesuch von der für die Bereitstellung des Geräts auf dem Markt verantwortlichen Person oder der Eigentümerin oder dem Eigentümer einer ortsfesten Anlage gestellt wird.
@@ -383,7 +383,7 @@ Das BAKOM kann die Bevölkerung über die technische Nichtkonformität eines Ger
 - d. Fotografien des Geräts und dessen Verpackung;
 - e. das Datum der Verfügung betreffend Nichtkonformität.
 
-<sup>5</sup> Es kann sich an internationalen Datenbanken für den Informationsaustausch zwischen Marktaufsichtsbehörden beteiligen und dort die in Absatz 4 genannten Informationen erfassen.[^25]
+<sup>5</sup> Es kann sich an internationalen Datenbanken für den Informationsaustausch zwischen Marktaufsichtsbehörden beteiligen und dort die in Absatz 4 genannten Informationen erfassen.[^26]
 
 # 8. Kapitel: Störungen
 
@@ -414,15 +414,15 @@ Das BAKOM erhebt Gebühren für:
 
 <sup>3</sup> Die für die Ermittlung der Störungsherkunft zu erhebende Gebühr beträgt mindestens 175 Franken. Die Zeit, die benötigt wird, um sich vor Ort zu begeben, wird nicht berücksichtigt.
 
-<sup>4</sup> Im Übrigen ist die Allgemeine Gebührenverordnung vom 8. September 2004[^26] anwendbar.
+<sup>4</sup> Im Übrigen ist die Allgemeine Gebührenverordnung vom 8. September 2004[^27] anwendbar.
 
 # 10. Kapitel: Schlussbestimmungen
 
 ###### Art. 30 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 18. November 2009[^27] über die elektromagnetische Verträglichkeit wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 18. November 2009[^28] über die elektromagnetische Verträglichkeit wird aufgehoben.
 
-<sup>2</sup> und <sup>3</sup> ...[^28]
+<sup>2 und <sup>3</sup></sup> …[^29]
 
 ###### Art. 31 Inkrafttreten
 
@@ -438,14 +438,19 @@ Anhang 1
 
 - 1.1 Das schweizerische Konformitätskennzeichen setzt sich aus den zwei grossen lateinischen Buchstaben «C» und «H» zusammen: «CH». Die Buchstaben müssen in einer Ellipse angebracht werden; die Hauptachse der Ellipse ist horizontal.
 
-| [Bild] | Mindestgrössen: Höhe der Ellipse Breite der Ellipse Höhe der Buchstaben Breite der Buchstaben Durchmesser des Strichs | 7,2 mm 11 mm 5 mm 2,5 mm 0,6 mm |
+| [Bild] | Mindestgrössen: |  |
 |---|---|---|
+|  | Höhe der Ellipse | 7,2 mm |
+|  | Breite der Ellipse | 11 mm |
+|  | Höhe der Buchstaben | 5 mm |
+|  | Breite der Buchstaben | 2,5 mm |
+|  | Durchmesser des Strichs | 0,6 mm |
 
 - 1.2 Bei einer Vergrösserung des Konformitätskennzeichens müssen seine Proportionen beibehalten werden.
 
 ## 2. Ausländisches Konformitätskennzeichen
 
-- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008[^29] festgelegt ist. Die Illustration dient Informationszwecken.
+- 2.1 Zugelassen ist das Konformitätskennzeichen, das in Anhang II der Verordnung (EG) Nr. 765/2008[^30] festgelegt ist. Die Illustration dient Informationszwecken.
 
 [Bild]
 
@@ -534,14 +539,13 @@ Anhang 4
 - 4. Gegenstand der Erklärung (Bezeichnung des Geräts zwecks Rückverfolgbarkeit; dazu kann eine hinreichend deutliche Farbabbildung gehören, wenn dies zur Identifikation des Geräts notwendig ist):
 - 5. Der oben beschriebene Gegenstand der Erklärung erfüllt die anwendbaren Rechtsvorschriften der Schweiz:
 - 6. Angabe der anwendbaren technischen Normen, die zugrunde gelegt wurden, einschliesslich deren Daten, oder Angabe anderer technischer Spezifikationen, für die die Konformität erklärt wird, einschliesslich deren Daten:
-- 7. Gegebenenfalls: Die Konformitätsbewertungsstelle ... (Name, Identifikationsnummer) hat ... (Beschreibung der Massnahme) und folgende Bescheinigung ausgestellt: ...
-- 8.
-  Zusatzangaben:
-  - [tab] Unterzeichnet für und im Namen von:
-  - [tab] (Ort und Datum der Ausstellung):
-  - [tab] (Name, Funktion) (Unterschrift):
+- 7. Gegebenenfalls: Die Konformitätsbewertungsstelle … (Name, Identifikationsnummer) hat … (Beschreibung der Massnahme) und folgende Bescheinigung ausgestellt: …
+- 8. Zusatzangaben:
+- Unterzeichnet für und im Namen von:
+- (Ort und Datum der Ausstellung):
+- (Name, Funktion) (Unterschrift):
 
-<sup>2</sup> Die Konformitätserklärung für ein Gerät, das das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang IV der Richtlinie 2014/30/EU[^30] ausgestellt werden.
+<sup>2</sup> Die Konformitätserklärung für ein Gerät, das das ausländische Konformitätskennzeichen gemäss Anhang 1 Ziffer 2 trägt, muss nach der Vorlage gemäss Anhang IV der Richtlinie 2014/30/EU[^31] ausgestellt werden.
 
 [^1]: SR 734.0
 [^2]: SR 784.10
@@ -566,10 +570,11 @@ Anhang 4
 [^21]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
 [^22]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
 [^23]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 16. Juli 2021 (AS 2020 6137).
-[^24]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
-[^25]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
-[^26]: SR 172.041.1
-[^27]: [AS 2009 6243, 2014 4159]
-[^28]: Die Änderungen können unter AS 2016 119 konsultiert werden.
-[^29]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30.
-[^30]: Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, Fassung gemäss ABl. L 96, vom 26.02.2014, S. 79.
+[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^25]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
+[^26]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6137).
+[^27]: SR 172.041.1
+[^28]: [AS 2009 6243, 2014 4159]
+[^29]: Die Änderungen können unter AS 2016 119 konsultiert werden.
+[^30]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218, vom 13.08.2008, S. 30.
+[^31]: Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, Fassung gemäss ABl. L 96, vom 26.02.2014, S. 79.

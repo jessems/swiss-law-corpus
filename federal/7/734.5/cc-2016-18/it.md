@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Ordinanza del 25 novembre 2015 sulla compatibilità elettromagnetica (OCEM)"
 short: "OCEM"
 lang: "it"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210716/it/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210716-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-18-20220101-it-xml-10.xml"
 format: "akn"
 ---
 
 734.5
 
-Ordinanza<br>sulla compatibilità elettromagnetica
+Ordinanza <br>sulla compatibilità elettromagnetica
 
 (OCEM)
 
-del 25 novembre 2015 (Stato 16 luglio 2021) (Stato 16 luglio 2021)
+del 25 novembre 2015 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -125,7 +125,7 @@ Le apparecchiature devono essere progettate e prodotte secondo lo stato della te
 
 Gli organismi di valutazione della conformità che redigono rapporti o rilasciano dichiarazioni devono essere:[^15]
 
-- a. accreditati secondo l’ordinanza del 17 giungo 1996[^16] sull’accreditamento e sulla designazione;
+- a. accreditati secondo l’ordinanza del 17 giugno 1996[^16] sull’accreditamento e sulla designazione;
 - b. riconosciuti in Svizzera in virtù di accordi internazionali; oppure
 - c. autorizzati in altro modo dal diritto svizzero.
 
@@ -258,7 +258,7 @@ Su richiesta dell’UFCOM, gli operatori economici indicano tutti gli operatori 
 
 ###### Art. 17 Obblighi in materia di trasporto e stoccaggio
 
-- [tab] Fintanto che un apparecchio è sotto la responsabilità degli importatori e dei distributori, questi ultimi devono garantire che le condizioni del suo stoccaggio o del suo trasporto non compromettano la sua conformità ai requisiti essenziali della presente ordinanza.
+Fintanto che un apparecchio è sotto la responsabilità degli importatori e dei distributori, questi ultimi devono garantire che le condizioni del suo stoccaggio o del suo trasporto non compromettano la sua conformità ai requisiti essenziali della presente ordinanza.
 
 ###### Art. 18 Obblighi di controllo
 
@@ -274,16 +274,19 @@ Su richiesta dell’UFCOM, gli operatori economici indicano tutti gli operatori 
 
 <sup>1</sup> Su richiesta motivata dell’UFCOM, gli operatori economici devono fornirgli tutte le informazioni e la documentazione necessarie a dimostrare la conformità dell’apparecchio alla presente ordinanza.
 
-- [tab] <sup>2</sup> Le informazioni e la documentazione devono essere trasmesse per scritto in formato cartaceo o elettronico in una lingua che può essere facilmente compresa dall’UFCOM.
-- [tab] <sup>3</sup> Su richiesta dell’UFCOM, gli operatori economici e i fornitori di servizi della società dell’informazione collaborano nell’esecuzione di tutte le misure volte a eliminare i rischi che gli apparecchi da essi messi a disposizione sul mercato presentano. Quest’obbligo si applica anche al mandatario per gli apparecchi che rientrano nel suo mandato.[^23]
+<sup>2</sup> Le informazioni e la documentazione devono essere trasmesse per scritto in formato cartaceo o elettronico in una lingua che può essere facilmente compresa dall’UFCOM.
+
+<sup>3</sup> Su richiesta dell’UFCOM, gli operatori economici e i fornitori di servizi della società dell’informazione collaborano nell’esecuzione di tutte le misure volte a eliminare i rischi che gli apparecchi da essi messi a disposizione sul mercato presentano. Quest’obbligo si applica anche al mandatario per gli apparecchi che rientrano nel suo mandato.[^23]
 
 # Capitolo 3: Impianti fissi
 
 ###### Art. 20
 
-- [tab] <sup>1</sup> Gli impianti fissi devono essere installati secondo le regole tecniche riconosciute e conformemente alla guida per l’utilizzazione prevista dei suoi componenti, nonché soddisfare i requisiti essenziali della presente ordinanza.
-- [tab] <sup>2</sup> Le regole tecniche riconosciute devono essere documentate dalla persona che ha eseguito il montaggio. Questi documenti sono consegnati al proprietario degli impianti fissi.
-- [tab] <sup>3</sup> Il proprietario deve conservare questa documentazione finché l’impianto è in servizio. Deve fornirla all’UFCOM su sua richiesta.
+<sup>1</sup> Gli impianti fissi devono essere installati secondo le regole tecniche riconosciute e conformemente alla guida per l’utilizzazione prevista dei suoi componenti, nonché soddisfare i requisiti essenziali della presente ordinanza.
+
+<sup>2</sup> Le regole tecniche riconosciute devono essere documentate dalla persona che ha eseguito il montaggio. Questi documenti sono consegnati al proprietario degli impianti fissi.
+
+<sup>3</sup> Il proprietario deve conservare questa documentazione finché l’impianto è in servizio. Deve fornirla all’UFCOM su sua richiesta.
 
 # Capitolo 4: Messa in servizio e utilizzo delle apparecchiature
 
@@ -323,9 +326,9 @@ Su richiesta dell’UFCOM, gli operatori economici indicano tutti gli operatori 
 
 <sup>3</sup> Può accedere gratuitamente ai locali in cui si trovano le apparecchiature allo scopo di verificare l’adempimento delle prescrizioni della presente ordinanza. Può esigere la consegna di apparecchi a titolo gratuito.
 
-<sup>4</sup> L’UFCOM può esigere che l’Amministrazione federale delle dogane (AFD) gli fornisca, per un periodo determinato, informazioni sull’importazione di apparecchi.
+<sup>4</sup> L’UFCOM può esigere che Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^24] gli fornisca, per un periodo determinato, informazioni sull’importazione di apparecchi.
 
-<sup>5</sup> Se, nel quadro delle sue attività ordinarie, l’AFD scopre apparecchi dei quali, in base a una lista di controllo allestita dall’UFCOM, sospetta che non adempiono le prescrizioni della presente ordinanza, ne preleva un campione e lo trasmette all’UFCOM senza indugio.
+<sup>5</sup> Se, nel quadro delle sue attività ordinarie, l’UDSC scopre apparecchi dei quali, in base a una lista di controllo allestita dall’UFCOM, sospetta che non adempiono le prescrizioni della presente ordinanza, ne preleva un campione e lo trasmette all’UFCOM senza indugio.
 
 ###### Art. 25 Competenze
 
@@ -344,7 +347,7 @@ In occasione dei controlli i gestori e gli utilizzatori devono presentare:
 
 <sup>1</sup>
 
-L’UFCOM fa esaminare un’apparecchiatura da un laboratorio che adempie una delle condizioni di cui all’articolo 7 capoverso 1 lettere a–c:[^24]
+L’UFCOM fa esaminare un’apparecchiatura da un laboratorio che adempie una delle condizioni di cui all’articolo 7 capoverso 1 lettere a–c:[^25]
 
 - a. dalle prove da esso stesso effettuate risulta che tale apparecchiatura non rispetta i requisiti essenziali; e
 - b. la richiesta è presentata dalla persona responsabile della messa a disposizione sul mercato dell’apparecchio o dal proprietario dell’impianto fisso.
@@ -380,7 +383,7 @@ L’UFCOM può informare la popolazione della non conformità tecnica di un appa
 - d. le fotografie dell’apparecchio e del suo imballaggio;
 - e. la data della decisione di non conformità.
 
-<sup>5</sup> L’UFCOM può partecipare a banche dati internazionali per lo scambio di informazioni tra autorità di sorveglianza del mercato e raccogliervi le informazioni di cui al capoverso 4.[^25]
+<sup>5</sup> L’UFCOM può partecipare a banche dati internazionali per lo scambio di informazioni tra autorità di sorveglianza del mercato e raccogliervi le informazioni di cui al capoverso 4.[^26]
 
 # Capitolo 8: Interferenze
 
@@ -411,15 +414,15 @@ L’UFCOM percepisce una tassa per:
 
 <sup>3</sup> La tassa riscossa per determinare l’origine di un’interferenza ammonta ad almeno 175 franchi. Essa non comprende il tempo necessario per recarsi sul posto.
 
-<sup>4</sup> Si applicano inoltre le disposizioni dell’ordinanza generale dell’8 settembre 2004[^26] sugli emolumenti.
+<sup>4</sup> Si applicano inoltre le disposizioni dell’ordinanza generale dell’8 settembre 2004[^27] sugli emolumenti.
 
 # Capitolo 10: Disposizioni finali
 
 ###### Art. 30 Abrogazione e modifica di altri atti
 
-<sup>1</sup> L’ordinanza del 18 novembre 2009[^27] sulla compatibilità elettromagnetica è abrogata.
+<sup>1</sup> L’ordinanza del 18 novembre 2009[^28] sulla compatibilità elettromagnetica è abrogata.
 
-<sup>2</sup> e <sup>3</sup>…[^28]
+<sup>2 e <sup>3</sup></sup> …[^29]
 
 ###### Art. 31 Entrata in vigore
 
@@ -435,14 +438,19 @@ Allegato 1
 
 - 1.1 Il marchio di conformità svizzero è composto di due lettere latine maiuscole susseguenti, «C» e «H»: «CH». Le lettere, devono essere applicate in una forma ellittica con l’asse principale orizzontale.
 
-| [Bild] | Dimensioni minime: Altezza dell’ellissi Larghezza dell’ellissi Altezza delle lettere Larghezza delle lettere Spessore del tratto | 7,2 mm 11 mm 5 mm 2,5 mm 0,6 mm |
+| [Bild] | Dimensioni minime: |  |
 |---|---|---|
+|  | Altezza dell’ellissi | 7,2 mm |
+|  | Larghezza dell’ellissi | 11 mm |
+|  | Altezza delle lettere | 5 mm |
+|  | Larghezza delle lettere | 2,5 mm |
+|  | Spessore del tratto | 0,6 mm |
 
 - 1.2 In caso di ingrandimento del marchio di conformità, devono essere mantenute le sue proporzioni.
 
 ## 2. Marchio di conformità estero
 
-- 2.1 È ammesso il marchio di conformità definito nell’allegato 2 del regolamento (CE) n. 765/2008<sup>[^29]</sup>. L’illustrazione ha carattere informativo.
+- 2.1 È ammesso il marchio di conformità definito nell’allegato 2 del regolamento (CE) n. 765/2008<sup>[^30]</sup>. L’illustrazione ha carattere informativo.
 
 [Bild]
 
@@ -533,13 +541,12 @@ Allegato 4
 - 5. L’oggetto della dichiarazione di cui sopra è conforme alla legislazione svizzera applicabile:
 - 6. Riferimento alle pertinenti norme tecniche applicate, compresa la data delle norme, o riferimenti ad altre specifiche tecniche in relazione alle quali è dichiarata la conformità, compresa la data delle stesse:
 - 7. Eventualmente: l’organismo di valutazione della conformità … (denominazione, numero d’identificazione) ha effettuato … (descrizione della misura) e rilasciato il seguente certificato:
-- 8.
-  Informazioni supplementari:
-  - [tab] Firmato a nome e per conto di:
-  - [tab] (luogo e data del rilascio):
-  - [tab] (nome, funzione) (firma):
+- 8. Informazioni supplementari:
+- Firmato a nome e per conto di:
+- (luogo e data del rilascio):
+- (nome, funzione) (firma):
 
-<sup>2</sup> La dichiarazione di conformità per un apparecchio con il marchio di conformità estero secondo l’allegato 1 numero 2 va redatta in base al modello di cui all’allegato IV della direttiva 2014/30/UE[^30].
+<sup>2</sup> La dichiarazione di conformità per un apparecchio con il marchio di conformità estero secondo l’allegato 1 numero 2 va redatta in base al modello di cui all’allegato IV della direttiva 2014/30/UE[^31].
 
 [^1]: RS 734.0
 [^2]: RS 784.10
@@ -564,10 +571,11 @@ Allegato 4
 [^21]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6137).
 [^22]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6137).
 [^23]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 16 lug. 2021 (RU 2020 6137).
-[^24]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6137).
-[^25]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6137).
-[^26]: RS 172.041.1
-[^27]: [RU 2009 6243, 2010 3619, 2014 4159]
-[^28]: Le mod. possono essere consultate alla RU 2016 119.
-[^29]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, nella versione del GU L 218, del 13.08.2008, pag. 30.
-[^30]: Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica, nella versione GU L 96, del 26.02.2014, pag. 79.
+[^24]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^25]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6137).
+[^26]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6137).
+[^27]: RS 172.041.1
+[^28]: [RU 2009 6243, 2010 3619, 2014 4159]
+[^29]: Le mod. possono essere consultate alla RU 2016 119.
+[^30]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93 del Consiglio, nella versione del GU L 218, del 13.08.2008, pag. 30.
+[^31]: Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica, nella versione GU L 96, del 26.02.2014, pag. 79.

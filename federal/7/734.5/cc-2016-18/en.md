@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/18"
 title: "Ordinance of 25 November 2015 on Electromagnetic Compatibility (OEMC)"
 short: "OEMC"
 lang: "en"
-version: "2021-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20210716/en/xml/fedlex-data-admin-ch-eli-cc-2016-18-20210716-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/18/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2016-18-20220101-en-xml-10.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance<br>on Electromagnetic Compatibility
+Ordinance <br>on Electromagnetic Compatibility
 
 (OEMC)
 
-of 25 November 2015 (Status as of 16 July 2021)
+of 25 November 2015 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
-based on Article 3 paragraph 2 letter d of the Electricity Act of 24 June 1902[^1] (ELA), <br>in aplication of the Telecommunications Act of 30 April 1997[^2] (TCA) and <br>the Federal Act of 6 October 1995[^3] on Technical Barriers to Trade (TBTA),
+based on Article 3 paragraph 2 letter d of the Electricity Act of 24 June 1902[^1] (ELA), <br>in application of the Telecommunications Act of 30 April 1997[^2] ( TCA ) and <br>the Federal Act of 6 October 1995[^3] on Technical Barriers to Trade (TBTA),
 
 ordains:
 
@@ -328,9 +328,9 @@ Importers or distributors shall ensure that, while apparatus is under their resp
 
 <sup>3</sup> In order to confirm compliance with this Ordinance, OFCOM shall have access free of charge to the places where the equipment is located. It may require that apparatus be handed over free of charge.
 
-<sup>4</sup> It may request the Federal Customs Administration (FCA) to provide information on imports of apparatus for a specific period.
+<sup>4</sup> It may request the Federal Office for Customs and Border Security (FOCBS)[^24] to provide information on imports of apparatus for a specific period.
 
-<sup>5</sup> If the FCA encounters apparatus in the course of its normal activities that it suspects, on the basis of a checklist from OFCOM, does not comply with this Ordinance, it shall obtain a sample and send it immediately to OFCOM.
+<sup>5</sup> If the FOCBS encounters apparatus in the course of its normal activities that it suspects, on the basis of a checklist from OFCOM, does not comply with this Ordinance, it shall obtain a sample and send it immediately to OFCOM.
 
 ###### Art. 25 Powers
 
@@ -349,7 +349,7 @@ With regard to the inspections, operators and users must disclose the following:
 
 <sup>1</sup>
 
-OFCOM shall arrange for a body that meets one of the requirements of Article 7 paragraph 1 letters a–c oar to test equipment if:[^24]
+OFCOM shall arrange for a body that meets one of the requirements of Article 7 paragraph 1 letters a–c oar to test equipment if:[^25]
 
 - a. the tests carried out by OFCOM suggest that the equipment does not meet the essential requirements; and
 - b. the request is made by the person responsible for making the apparatus available on the market or the owner of a fixed installation.
@@ -384,7 +384,8 @@ OFCOM may inform the public of the technical non-conformity of an apparatus, in 
 - c. the information that allow it to be identified, such as the manufacturer, brand and type;
 - d. photographs of the apparatus and its packaging;
 - e. the date of the decision on non-conformity.
-- [tab] <sup>5</sup> It may participate in international databases for the exchange of information between market supervisory authorities and record therein the information referred to in paragraph 4.[^25]
+
+<sup>5</sup> It may participate in international databases for the exchange of information between market supervisory authorities and record therein the information referred to in paragraph 4.[^26]
 
 # Chapter 8 Disturbance
 
@@ -415,15 +416,15 @@ OFCOM shall charge fees for:
 
 <sup>3</sup> The fee charged for ascertaining the cause of disturbance is at least 175 francs. No charge is made for travelling time.
 
-<sup>4</sup> In addition, the General Fees Ordinance of 8 September 2004[^26] applies.
+<sup>4</sup> In addition, the General Fees Ordinance of 8 September 2004[^27] applies.
 
 # Chapter 10 Final Provisions
 
 ###### Art. 30 Repeal and amendment of existing legislation
 
-<sup>1</sup> The Ordinance of 18 November 2009[^27] on Electromagnetic Compatibility is repealed.
+<sup>1</sup> The Ordinance of 18 November 2009[^28] on Electromagnetic Compatibility is repealed.
 
-<sup>2</sup> and <sup>3</sup> ...[^28]
+<sup>2 and <sup>3</sup></sup> …[^29]
 
 ###### Art. 31 Commencement
 
@@ -451,7 +452,7 @@ Annex 1
 
 ## 2. Foreign conformity marking
 
-- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^29] is permitted. The illustration below is for information purposes only.
+- 2.1 The use of the conformity marking set out in Annex II to Regulation (EC) No 765/2008[^30] is permitted. The illustration below is for information purposes only.
 
 [Bild]
 
@@ -541,14 +542,13 @@ Annex 4
 - 4. The object of the declaration (identification of apparatus allowing traceability; it may include a colour image of sufficient clarity where necessary for the identification of the apparatus):
 - 5. The object of the declaration described above is in conformity with the applicable legislation in Switzerland:
 - 6. References to the relevant technical standards used, including the date of the standard, or references to the other technical specifications, including the date of the specification, in relation to which conformity is declared:
-- 7. If applicable: the conformity assessment body ... (name, identification number) performed ... (description of measure) and the issued following certificate: ...
-- 8.
-  Additional details:
-  - [tab] Signed for and on behalf of:
-  - [tab] (Place and date of signature):
-  - [tab] (Name, function) (Signature):
+- 7. If applicable: the conformity assessment body … (name, identification number) performed … (description of measure) and the issued following certificate: …
+- 8. Additional details:
+- Signed for and on behalf of:
+- (Place and date of signature):
+- (Name, function) (Signature):
 
-<sup>2</sup> The declaration of conformity for an apparatus that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex IV of Directive 2014/30/EU[^30].
+<sup>2</sup> The declaration of conformity for an apparatus that bears the foreign conformity marking in accordance with Annex 1 point 2 must be issued according to the template in Annex IV of Directive 2014/30/EU[^31].
 
 [^1]: SR 734.10
 [^2]: SR 784.10
@@ -573,10 +573,11 @@ Annex 4
 [^21]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
 [^22]: Inserted by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
 [^23]: Amended by No I of the O of 18 Nov. 2020, in force since 16 July 2021 (AS 2020 6137).
-[^24]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
-[^25]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
-[^26]: SR 172.041.1
-[^27]: [AS 2009 6243, 2014 4159]
-[^28]: The amendments may be consulted under AS 2016 119.
-[^29]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
-[^30]: Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, version according to OJ. L 96, of 26.2.2014, p. 79.
+[^24]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
+[^25]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
+[^26]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6137).
+[^27]: SR 172.041.1
+[^28]: [AS 2009 6243, 2014 4159]
+[^29]: The amendments may be consulted under AS 2016 119.
+[^30]: Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealed Regulation (EEC) No 339/93 of the Council, version in accordance with OJ L 218, of 13.8.2008, p. 30.
+[^31]: Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, version according to OJ. L 96, of 26.2.2014, p. 79.
