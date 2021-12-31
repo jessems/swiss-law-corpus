@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/650"
 title: "Legge federale del’18 dicembre 2020 sul trattamento dei dati personali da parte del Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/650/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2021-650-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/650/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-650-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 235.2
 
-Legge federale*<br>*sul trattamento dei dati personali da parte<br>del Dipartimento federale degli affari esteri
+Legge federale*<br>*sul trattamento dei dati personali da parte <br>del Dipartimento federale degli affari esteri
 
-del 18 dicembre 2020 (Stato 1° dicembre 2021)
+del 18 dicembre 2020 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 40 capoverso 2, 54 capoverso 1, 87 e 173 capoverso 2<br>della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 15 gennaio 2020[^2],
+visti gli articoli 40 capoverso 2, 54 capoverso 1, 87 e 173 capoverso 2 <br>della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 15 gennaio 2020[^2],
 
 decreta:
 
@@ -48,7 +48,7 @@ Il DFAE può trattare i seguenti dati degni di particolare protezione nell’amb
 - b. dati concernenti procedimenti o sanzioni amministrativi e penali;
 - c. dati concernenti misure di aiuto sociale.
 
-<sup>2</sup> Il numero d’assicurato di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^4] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) serve allo scambio elettronico di dati tra i registri ufficiali di persone.
+<sup>2</sup> Il numero AVS di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^4] sull’assicurazione per la vecchiaia e per i superstiti (LAVS) serve allo scambio elettronico di dati tra i registri ufficiali di persone.[^5]
 
 ###### Art. 4 Comunicazione dei dati
 
@@ -61,15 +61,15 @@ A titolo eccezionale, il DFAE può comunicare dati a terzi:
 
 ###### Art. 5 Scopo e persone
 
-Il DFAE tratta i dati concernenti i proprietari, armatori e marittimi di navi sotto bandiera svizzera necessari per adempiere i compiti che gli spettano in virtù della legge federale del 23 settembre 1953[^5] sulla navigazione marittima sotto bandiera svizzera.
+Il DFAE tratta i dati concernenti i proprietari, armatori e marittimi di navi sotto bandiera svizzera necessari per adempiere i compiti che gli spettano in virtù della legge federale del 23 settembre 1953[^6] sulla navigazione marittima sotto bandiera svizzera.
 
 ###### Art. 6 Dati
 
 Il DFAE può trattare i seguenti dati degni di particolare protezione:
 
-- a. dati concernenti l’appartenenza sindacale, purché la persona interessata vi abbia acconsentito, per agire quale mediatore tra il marittimo e l’armatore conformemente alla Convenzione del 23 febbraio 2006[^6] sul lavoro marittimo;
+- a. dati concernenti l’appartenenza sindacale, purché la persona interessata vi abbia acconsentito, per agire quale mediatore tra il marittimo e l’armatore conformemente alla Convenzione del 23 febbraio 2006[^7] sul lavoro marittimo;
 - b. dati concernenti la salute dei marittimi, per poter allestire i documenti necessari alla navigazione;
-- c. dati concernenti procedimenti o sanzioni amministrativi e penali nell’ambito delle multe pronunciate in virtù della legge federale del 23 settembre 1953[^7] sulla navigazione marittima sotto bandiera svizzera;
+- c. dati concernenti procedimenti o sanzioni amministrativi e penali nell’ambito delle multe pronunciate in virtù della legge federale del 23 settembre 1953[^8] sulla navigazione marittima sotto bandiera svizzera;
 - d. dati concernenti misure di aiuto sociale a favore dei marittimi che navigano sotto bandiera svizzera o che erano in attività su una nave sotto bandiera svizzera.
 
 ###### Art. 7 Comunicazione dei dati
@@ -82,7 +82,7 @@ Il DFAE può trattare i seguenti dati degni di particolare protezione:
 
 ###### Art. 8 Scopo e persone
 
-Oltre ai dati concernenti gli impiegati della Confederazione di cui alla legge del 24 marzo 2000[^8] sul personale federale, il DFAE tratta i dati concernenti i propri impiegati in servizio all’estero o che si prevede di inviare in servizio all’estero, nonché i dati concernenti i loro congiunti, necessari per adempiere i suoi compiti quale datore di lavoro, segnatamente per:
+Oltre ai dati concernenti gli impiegati della Confederazione di cui alla legge del 24 marzo 2000[^9] sul personale federale, il DFAE tratta i dati concernenti i propri impiegati in servizio all’estero o che si prevede di inviare in servizio all’estero, nonché i dati concernenti i loro congiunti, necessari per adempiere i suoi compiti quale datore di lavoro, segnatamente per:
 
 - a. valutare la possibilità di inviare in servizio all’estero un impiegato accompagnato dai suoi congiunti;
 - b. garantire la sicurezza delle persone interessate;
@@ -92,7 +92,9 @@ Oltre ai dati concernenti gli impiegati della Confederazione di cui alla legge d
 
 <sup>1</sup> Il DFAE può trattare i dati concernenti la salute dei suoi impiegati in servizio all’estero o che si prevede di inviare in servizio all’estero e dei loro congiunti.
 
-<sup>2</sup> Se circostanze particolari del luogo d’impiego lo rendono indispensabile, il DFAE può, nel caso specifico, trattare anche dati degni di particolare protezione concernenti:
+<sup>2</sup>
+
+Se circostanze particolari del luogo d’impiego lo rendono indispensabile, il DFAE può, nel caso specifico, trattare anche dati degni di particolare protezione concernenti:
 
 - a. le opinioni e attività religiose;
 - b. la sfera intima.
@@ -210,7 +212,7 @@ Il DFAE può comunicare i dati necessari concernenti gli esperti, compresi dati 
 
 ###### Art. 21 Scopo e persone
 
-Il DFAE tratta i dati concernenti le persone beneficiarie di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^9] sullo Stato ospite (LSO) necessari per adempiere i compiti che gli spettano in virtù della LSO.
+Il DFAE tratta i dati concernenti le persone beneficiarie di cui all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^10] sullo Stato ospite (LSO) necessari per adempiere i compiti che gli spettano in virtù della LSO.
 
 ###### Art. 22 Dati
 
@@ -221,11 +223,11 @@ Il DFAE può trattare i seguenti dati degni di particolare protezione:
 - a. dati concernenti procedimenti o sanzioni amministrativi e penali, per contribuire alla composizione delle controversie in cui sono coinvolte le persone beneficiarie;
 - b. dati concernenti misure di aiuto sociale, per garantire l’applicazione della legislazione in materia di assicurazioni sociali e il rilascio e la gestione delle carte di legittimazione.
 
-<sup>2</sup> Il numero d’assicurato di cui all’articolo 50*c* LAVS[^10] serve allo scambio elettronico di dati tra i registri ufficiali di persone.
+<sup>2</sup> Il numero AVS di cui all’articolo 50*c* LAVS[^11] serve allo scambio elettronico di dati tra i registri ufficiali di persone.[^12]
 
 ###### Art. 23 Comunicazione dei dati
 
-<sup>1</sup> Il DFAE può comunicare alle autorità federali, cantonali e comunali i dati necessari per adempiere i loro compiti o che possono contribuire alla composizione delle controversie in cui sono coinvolti persone di cui all’articolo 21 della presente legge o beneficiari istituzionali di cui all’articolo 2 capoverso 1 LSO[^11].
+<sup>1</sup> Il DFAE può comunicare alle autorità federali, cantonali e comunali i dati necessari per adempiere i loro compiti o che possono contribuire alla composizione delle controversie in cui sono coinvolti persone di cui all’articolo 21 della presente legge o beneficiari istituzionali di cui all’articolo 2 capoverso 1 LSO[^13].
 
 <sup>2</sup> Il DFAE può comunicare ai beneficiari istituzionali dati concernenti le persone che impiegano e le persone che le accompagnano.
 
@@ -250,7 +252,7 @@ Le persone interessate possono accedere in linea ai propri dati, nonché consult
 
 ###### Art. 27 Scopo e persone
 
-Il DFAE tratta i dati concernenti le persone operanti nel settore delle prestazioni di sicurezza private fornite all’estero necessari per adempiere i compiti che gli spettano in virtù della legge federale del 27 settembre 2013[^12] sulle prestazioni di sicurezza private fornite all’estero.
+Il DFAE tratta i dati concernenti le persone operanti nel settore delle prestazioni di sicurezza private fornite all’estero necessari per adempiere i compiti che gli spettano in virtù della legge federale del 27 settembre 2013[^14] sulle prestazioni di sicurezza private fornite all’estero.
 
 ###### Art. 28 Dati
 
@@ -281,7 +283,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° dicembre 2021[^13]
+Data dell’entrata in vigore: 1° dicembre 2021[^15]
 
 Allegato
 
@@ -291,26 +293,28 @@ Allegato
 
 I
 
-La legge federale del 24 marzo 2000[^14] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri è abrogata.
+La legge federale del 24 marzo 2000[^16] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^15]
+…[^17]
 
 [^1]: RS 101
 [^2]: FF 2020 1179
 [^3]: RS 195.1
 [^4]: RS 831.10
-[^5]: RS 747.30
-[^6]: RS 0.822.81
-[^7]: RS 747.30
-[^8]: RS 172.220.1
-[^9]: RS 192.12
-[^10]: RS 831.10
-[^11]: RS 192.12
-[^12]: RS 935.41
-[^13]: DCF del 28 ott. 2021.
-[^14]: [RU 2000 1915; 2005 2881 n. II cpv. 1 lett. a;2006 4165 all. n. 3;2008 3437 n. II 16;2015 3857 all. n. III 2; 2018 4017 n. II]
-[^15]: Le mod. possono essere consultate alla RU 2021 650.
+[^5]: Nuovo testo giusta l’all. n. 6 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^6]: RS 747.30
+[^7]: RS 0.822.81
+[^8]: RS 747.30
+[^9]: RS 172.220.1
+[^10]: RS 192.12
+[^11]: RS 831.10
+[^12]: Nuovo testo giusta l’all. n. 6 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^13]: RS 192.12
+[^14]: RS 935.41
+[^15]: DCF del 28 ott. 2021.
+[^16]: [RU 2000 1915; 2005 2881 n. II cpv. 1 lett. a;2006 4165 all. n. 3;2008 3437 n. II 16;2015 3857 all. n. III 2; 2018 4017 n. II]
+[^17]: Le mod. possono essere consultate alla RU 2021 650.

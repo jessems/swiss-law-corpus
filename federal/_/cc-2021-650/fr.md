@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/650"
 title: "Loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/650/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-650-20211201-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/650/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-650-20220101-fr-xml-6.xml"
 format: "akn"
 ---
 
 235.2
 
-Loi fédérale<br>sur le traitement des données personnelles<br>par le Département fédéral des affaires étrangères
+Loi fédérale<br>sur le traitement des données personnelles <br>par le Département fédéral des affaires étrangères
 
-du 18 décembre 2020 (Etat le 1<sup>er</sup> décembre 2021)
+du 18 décembre 2020 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 40, al. 2, 54, al. 1, 87 et 173, al. 2, de la Constitution[^1],<br>vu le message du Conseil fédéral du 15 janvier 2020[^2],
+vu les art. 40, al. 2, 54, al. 1, 87 et 173, al. 2, de la Constitution[^1], <br>vu le message du Conseil fédéral du 15 janvier 2020[^2],
 
 arrête:
 
@@ -48,7 +48,7 @@ Le DFAE peut traiter les données sensibles suivantes dans le cadre de la protec
 - b. données sur des poursuites ou sanctions pénales et administratives;
 - c. données sur des mesures d’aide sociale.
 
-<sup>2</sup> Le numéro AVS au sens de l’art. 50*c*de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^4] sert à l’échange électronique de données entre les registres officiels de personnes.
+<sup>2</sup> Le numéro AVS au sens de l’art. 50*c*de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^4] sert à l’échange électronique de données entre les registres officiels de personnes.[^5]
 
 ###### Art. 4 Communication des données
 
@@ -61,15 +61,15 @@ Le DFAE peut traiter les données sensibles suivantes dans le cadre de la protec
 
 ###### Art. 5 But et personnes
 
-Le DFAE traite les données relatives aux propriétaires, armateurs et marins de navires sous pavillon suisse qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^5].
+Le DFAE traite les données relatives aux propriétaires, armateurs et marins de navires sous pavillon suisse qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^6].
 
 ###### Art. 6 Données
 
 Le DFAE peut traiter les données sensibles suivantes:
 
-- a. données sur l’appartenance syndicale, pour autant que la personne concernée ait donné son consentement, afin d’agir en qualité de médiateur entre le marin et l’armateur conformément à la Convention du 23 février 2006 du travail maritime[^6];
+- a. données sur l’appartenance syndicale, pour autant que la personne concernée ait donné son consentement, afin d’agir en qualité de médiateur entre le marin et l’armateur conformément à la Convention du 23 février 2006 du travail maritime[^7];
 - b. données sur la santé des marins afin de pouvoir établir les documents nécessaires à la navigation;
-- c. données sur des poursuites ou sanctions pénales et administratives dans le cadre des amendes prononcées en vertu de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^7];
+- c. données sur des poursuites ou sanctions pénales et administratives dans le cadre des amendes prononcées en vertu de la loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse[^8];
 - d. données sur des mesures d’aide sociale en faveur des marins naviguant sous pavillon suisse ou qui ont été en activité sur un navire sous pavillon suisse.
 
 ###### Art. 7 Communication des données
@@ -82,7 +82,7 @@ Le DFAE peut traiter les données sensibles suivantes:
 
 ###### Art. 8 But et personnes
 
-En sus des traitements de données relatives aux employés de la Confédération prévus par la loi fédérale du 24 mars 2000 sur le personnel de la Confédération[^8], le DFAE traite les données sur ses employés qui sont affectés ou qu’on envisage d’affecter à l’étranger et sur leurs proches qui lui sont nécessaires pour exécuter les tâches qui lui incombent en sa qualité d’employeur, notamment pour:
+En sus des traitements de données relatives aux employés de la Confédération prévus par la loi fédérale du 24 mars 2000 sur le personnel de la Confédération[^9], le DFAE traite les données sur ses employés qui sont affectés ou qu’on envisage d’affecter à l’étranger et sur leurs proches qui lui sont nécessaires pour exécuter les tâches qui lui incombent en sa qualité d’employeur, notamment pour:
 
 - a. apprécier la possibilité d’affecter à l’étranger un employé accompagné de ses proches;
 - b. assurer la sécurité des personnes concernées;
@@ -212,7 +212,7 @@ Le DFAE peut communiquer les données nécessaires relatives aux experts, y comp
 
 ###### Art. 21 But et personnes
 
-Le DFAE traite les données relatives aux personnes bénéficiaires au sens de l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte (LEH)[^9] qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de cette loi.
+Le DFAE traite les données relatives aux personnes bénéficiaires au sens de l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’État hôte (LEH)[^10] qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de cette loi.
 
 ###### Art. 22 Données
 
@@ -223,11 +223,11 @@ Le DFAE peut traiter les données sensibles suivantes:
 - a. données sur des poursuites ou sanctions pénales et administratives afin de contribuer au règlement des litiges dans lesquels les personnes bénéficiaires sont impliquées;
 - b. données sur des mesures d’aide sociale afin d’assurer l’application de la législation en matière d’assurances sociales ainsi que l’établissement et la gestion des cartes de légitimation.
 
-<sup>2</sup> Le numéro AVS au sens de l’art. 50*c*LAVS[^10] sert à l’échange électronique de données entre les registres officiels de personnes.
+<sup>2</sup> Le numéro AVS au sens de l’art. 50*c*LAVS[^11] sert à l’échange électronique de données entre les registres officiels de personnes.[^12]
 
 ###### Art. 23 Communication des données
 
-<sup>1</sup> Le DFAE peut communiquer aux autorités fédérales, cantonales et communales les données qui sont nécessaires à l’exécution de leurs tâches ou qui peuvent contribuer au règlement de litiges dans lesquels sont impliqués des personnes mentionnées à l’art. 21 de la présente loi ou des bénéficiaires institutionnels au sens de l’art. 2, al. 1, LEH[^11].
+<sup>1</sup> Le DFAE peut communiquer aux autorités fédérales, cantonales et communales les données qui sont nécessaires à l’exécution de leurs tâches ou qui peuvent contribuer au règlement de litiges dans lesquels sont impliqués des personnes mentionnées à l’art. 21 de la présente loi ou des bénéficiaires institutionnels au sens de l’art. 2, al. 1, LEH[^13].
 
 <sup>2</sup> Il peut communiquer aux bénéficiaires institutionnels des données concernant les personnes qu’ils emploient et les personnes qui les accompagnent.
 
@@ -252,7 +252,7 @@ Les personnes concernées peuvent accéder en ligne à leurs propres données ai
 
 ###### Art. 27 But et personnes
 
-Le DFAE traite les données relatives aux personnes actives dans le domaine des prestations de sécurité privées fournies à l’étranger qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger[^12].
+Le DFAE traite les données relatives aux personnes actives dans le domaine des prestations de sécurité privées fournies à l’étranger qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger[^14].
 
 ###### Art. 28 Données
 
@@ -283,7 +283,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2021[^13]
+Date de l’entrée en vigueur: 1<sup>er</sup> décembre 2021[^15]
 
 Annexe
 
@@ -293,26 +293,28 @@ Annexe
 
 I
 
-La loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^14] est abrogée.
+La loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^16] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^15]
+…[^17]
 
 [^1]: RS 101
 [^2]: FF 2020 1279
 [^3]: RS 195.1
 [^4]: RS 831.10
-[^5]: RS 747.30
-[^6]: RS 0.822.81
-[^7]: RS 747.30
-[^8]: RS 172.220.1
-[^9]: RS 192.12
-[^10]: RS 831.10
-[^11]: RS 192.12
-[^12]: RS 935.41
-[^13]: ACF du 28 oct. 2021
-[^14]: [RO 2000 1915; 2005 2881 ch. II al. 1 let. a;2006 4165 annexe ch. 3; 2008 3437 ch. II 16;2015 3857 annexe ch. III 2; 2018 4017 ch. II]
-[^15]: Les mod. peuvent être consultées au RO 2021 650.
+[^5]: La mod. entrée en vigueur le 1er janv. 2022 ne concerne que les textes allemand et italien (RO 2021 758; FF 2019 6955).
+[^6]: RS 747.30
+[^7]: RS 0.822.81
+[^8]: RS 747.30
+[^9]: RS 172.220.1
+[^10]: RS 192.12
+[^11]: RS 831.10
+[^12]: La mod. entrée en vigueur le 1er janv. 2022 ne concerne que les textes allemand et italien (RO 2021 758; FF 2019 6955).
+[^13]: RS 192.12
+[^14]: RS 935.41
+[^15]: ACF du 28 oct. 2021
+[^16]: [RO 2000 1915; 2005 2881 ch. II al. 1 let. a;2006 4165 annexe ch. 3; 2008 3437 ch. II 16;2015 3857 annexe ch. III 2; 2018 4017 ch. II]
+[^17]: Les mod. peuvent être consultées au RO 2021 650.
