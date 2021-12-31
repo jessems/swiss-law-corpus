@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.010"
 title: "Schulverordnung"
 lang: "de"
-version: "2017-10-23"
-source: "https://ai.clex.ch/api/de/texts_of_law/411.010/versions/1540/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/411.010/versions/1992/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/731"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Schulverordnung
 
 (SchV)
 
-vom 21.06.2004 (Stand 23.10.2017)
+vom 21.06.2004 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -33,10 +33,10 @@ beschliesst:
 - b) Brülisau
 - c) Eggerstanden
 - d) Gonten
-- e) Haslen
+- e) \*
 - f) Meistersrüte
 - g) Oberegg
-- h) Schlatt
+- h) \* Schlatt-Haslen
 - i) Schwende
 - j) Steinegg
 
@@ -360,6 +360,8 @@ cGS -
 | 23.10.2017 | 23.10.2017 | Art. 23 | geändert | - |
 | 23.10.2017 | 23.10.2017 | Art. 28a | eingefügt | - |
 | 23.10.2017 | 23.10.2017 | Art. 30 | aufgehoben | - |
+| 25.10.2021 | 01.01.2022 | Art. 1 Abs. 1, e) | geändert | 2021-37 |
+| 25.10.2021 | 01.01.2022 | Art. 1 Abs. 1, h) | geändert | 2021-37 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -369,6 +371,8 @@ cGS -
 | Ingress | 23.10.2017 | 23.10.2017 | geändert | - |
 | Art. 1 | 19.10.2010 | 01.01.2010 | geändert | - |
 | Art. 1 | 23.10.2017 | 23.10.2017 | geändert | - |
+| Art. 1 Abs. 1, e) | 25.10.2021 | 01.01.2022 | geändert | 2021-37 |
+| Art. 1 Abs. 1, h) | 25.10.2021 | 01.01.2022 | geändert | 2021-37 |
 | Art. 2 Abs. 3 | 22.10.2012 | 01.01.2013 | geändert | - |
 | Art. 2 Abs. 4 | 22.10.2012 | 01.01.2013 | aufgehoben | - |
 | Art. 4 | 22.10.2012 | 01.01.2013 | geändert | - |
