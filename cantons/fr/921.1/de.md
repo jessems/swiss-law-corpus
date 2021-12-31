@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/6345/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/6949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Wald und den Schutz vor Naturereignissen
 
 (WSG)
 
-vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2019)
+vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -732,48 +732,34 @@ beschliesst:
 
 ###### Art. 77 Übertretungen des kantonalen Rechts
 
-<sup>1</sup> Mit einer Busse bis zu 20'000 Franken und in schweren Fällen bis zu 50'000 Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen:
+<sup>1</sup> Mit einer Busse bis zu 20'000 Franken und in schweren Fällen bis zu 50'000 Franken wird bestraft, wer gegen:
 
-- a) die Bestimmungen der Artikel 26, 27 Abs. 2, 28 Abs. 1 und 58 Abs. 3 dieses Gesetzes verstösst;
+- a) die Bestimmungen der Artikel 26 und 58 Abs. 3 dieses Gesetzes verstösst;
 - b) die Vollzugsbestimmungen verstösst.
 
 <sup>2</sup> Fällt jedoch der fragliche Sachverhalt unter die Strafbestimmungen des Bundesgesetzes, so sind nur diese anwendbar.
 
 <sup>3</sup> Als Strafverschärfungsgrund gilt insbesondere jede Beeinträchtigung eines Waldes mit einer wichtigen Schutzfunktion oder eines wertvollen Lebensraums.
 
-<sup>4</sup> Versuch und Gehilfenschaft sind strafbar.
+<sup>3a</sup> Verstösse gegen Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden, bleiben vorbehalten.
+
+<sup>4</sup> Versuch und Gehilfenschaft sind strafbar; ausgenommen sind Widerhandlungen, die gemäss kantonaler Ordnungsbussengesetzgebung mit Ordnungsbusse bestraft werden.
 
 <sup>5</sup> …
 
-<sup>6</sup> Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben vorbehalten.
+<sup>6</sup> …
 
-###### Art. 77a Ordnungsbussen – Grundsatz
+###### Art. 77a …
 
-<sup>1</sup> Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
+###### Art. 77b …
 
-<sup>2</sup> Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
+###### Art. 77c …
 
-###### Art. 77b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
-
-<sup>1</sup> Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt und es wird eine Gesamtbusse auferlegt.
-
-###### Art. 77c Ordnungsbussen – Zuständigkeit und Art der Strafe
-
-<sup>1</sup> Neben den Beamtinnen und Beamten der Kantonspolizei stellt das Aufsichtspersonal des Amts, das in einer speziellen Verordnung bezeichnet wird, die Übertretungen fest.
-
-<sup>2</sup> Gegebenenfalls verhängen diese Personen Ordnungsbussen mit offiziellem Formular.
-
-###### Art. 77d Ordnungsbussen – Bezahlung oder Anzeige
-
-<sup>1</sup> Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse sofort oder innert 30 Tagen bezahlen.
-
-<sup>2</sup> Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
-
-<sup>3</sup> Wird die Busse weder sofort noch während der folgenden 30 Tage bezahlt, so wird die Widerhandlung der Oberamtsperson angezeigt, die gemäss dem Justizgesetz entscheidet.
+###### Art. 77d …
 
 ###### Art. 78 Verfahren
 
-<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 <sup>2</sup> Auf Verlangen der Strafbehörde nimmt das Amt Stellung.
 
@@ -1038,6 +1024,16 @@ BL/AGS 1999 f 58 / d 59
 | 12.09.2018 | Art. 79 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 79 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
 | 12.09.2018 | Art. 79a | eingefügt | 01.01.2019 | 2018_074 |
+| 06.10.2021 | Art. 77 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77 Abs. 1, a) | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77 Abs. 3a | eingefügt | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77 Abs. 4 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77 Abs. 6 | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77a | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77b | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77c | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 77d | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 78 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1168,14 +1164,24 @@ BL/AGS 1999 f 58 / d 59
 | Art. 76 | geändert | 02.12.2008 | 01.01.2010 | 2008_154 |
 | Art. 76 Abs. 1<sup>bis</sup> | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 77 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 77 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 77 Abs. 1, a) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77 Abs. 1, a) | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 77 Abs. 3a | eingefügt | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 77 Abs. 4 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 77 Abs. 6 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77 Abs. 6 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 77a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77a | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 77b | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77b | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 77c | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77c | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 77d | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77d | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 78 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 78 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 78 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 78 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 79 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 79 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
