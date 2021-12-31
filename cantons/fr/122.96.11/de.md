@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/6884/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7031/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates
 
-vom 28.06.2021 (Fassung in Kraft getreten am 01.07.2021)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -389,7 +389,7 @@ beschliesst:
 
 <sup>1</sup> Der Zuständigkeitsbereich der IKU erstreckt sich auf:
 
-- a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die Bildungszentren des Landwirtschaftlichen Instituts des Kantons Freiburg, die Pädagogische Hochschule, das Konservatorium sowie die sonstigen Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
+- a) die Schulen der Sekundarstufe 2, die Berufsfachschulen, das Interprofessionelle Weiterbildungszentrum, die für die Ausbildung zuständige Sektion von Grangeneuve, die Pädagogische Hochschule, das Konservatorium sowie die sonstigen Schulen und Dienststellen, die im Unterrichtswesen vom ITA bereitgestellte Informatikmittel nutzen;
 - b) die Lehrpersonen, Schülerinnen und Schüler, Studierenden sowie auf die technischen und Verwaltungsangestellten, welche die Informationssysteme der Schulen aller Unterrichtsstufen nach Buchstabe a nutzen.
 
 <sup>2</sup> Die Bereiche in der Zuständigkeit der Gemeinden bleiben vorbehalten.
@@ -556,9 +556,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 28.06.2021 | Erlass | Grunderlass | 01.07.2021 | 2021_087 |
+| 14.12.2021 | Art. A2-2 Abs. 1, a) | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.06.2021 | 01.07.2021 | 2021_087 |
+| Art. A2-2 Abs. 1, a) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
