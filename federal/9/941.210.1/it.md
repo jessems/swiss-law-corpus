@@ -4,8 +4,8 @@ sr: "941.210.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/639"
 title: "Ordinanza del DFGP del 24 settembre 2010 concernente gli strumenti di misurazione del livello sonoro"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20131201/it/xml/fedlex-data-admin-ch-eli-cc-2010-639-20131201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-639-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFGP<br>concernente gli strumenti di misurazione del livello sonoro
 
-del 24 settembre 2010 (Stato 1° dicembre 2013)
+del 24 settembre 2010 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -35,8 +35,8 @@ La presente ordinanza si applica agli strumenti di misurazione utilizzati per:
 
 - a. misurare il rumore secondo l’ordinanza del 19 giugno 1995[^3] concernente le esigenze tecniche per i veicoli stradali;
 - b. misurare le immissioni foniche secondo l’ordinanza del 15 dicembre 1986[^4] contro l’inquinamento fonico;
-- c. le misurazioni delle immissioni sonore effettuate dalle autorità esecutive secondo l’ordinanza del 28 febbraio 2007[^5] sugli stimoli sonori e i raggi laser;
-- d.[^6] misurare le immissioni foniche secondo l’ordinanza del 25 aprile 2012[^7] sulle tasse aeroportuali.
+- c.[^5] le misurazioni delle immissioni sonore effettuate dalle autorità esecutive secondo l’ordinanza del 27 febbraio 2019[^6] concernente la legge federale sulla protezione dai pericoli delle radiazioni non ionizzanti e degli stimoli sonori;
+- d.[^7] misurare le immissioni foniche secondo l’ordinanza del 25 aprile 2012[^8] sulle tasse aeroportuali.
 
 ###### Art. 3 Definizione
 
@@ -74,51 +74,50 @@ Allegato
 
 (art. 4)
 
-# Requisiti specifici degli strumenti di misurazione<br>del livello sonoro
+# Requisiti specifici degli strumenti di misurazione del livello sonoro
 
 1. I fonometri devono rispondere ai seguenti requisiti:
 
 - a. permettono di misurare il livello sonoro ponderato A, L<sub>A</sub>;
 - b. permettono di determinare direttamente o indirettamente il livello sonoro medio L<sub>eq</sub>.
 
-2. Gli strumenti di misurazione del livello sonoro devono rispondere ai seguenti requisiti[^8]:
+2. Gli strumenti di misurazione del livello sonoro devono rispondere ai seguenti requisiti[^9]:
 
 Fonometri
 
-| IEC 61672-1 | edizione 1.0, 2002, Electroacoustics – Sound level meters – <br>Part 1: Specifications |
-|---|---|
-| IEC 61672-2 | edizione 1.0, 2003, Electroacoustics – Sound level meters – <br>Part 2: Pattern evaluation tests |
-| IEC 61672-3 | edizione 1.0, 2006, Electroacoustics – Sound level meters – <br>Part 3: Periodic tests |
+- IEC 61672-1 edizione 2.0, 2013, Electroacoustics – Sound level meters – <br> Part 1: Specifications
+- IEC 61672-2 edizione 2.1, 2017, Electroacoustics – Sound level meters – <br> Part 2: Pattern evaluation tests
+- IEC 61672-3 edizione 2.0, 2013, Electroacoustics – Sound level meters – <br> Part 3: Periodic tests
 
 Filtri
 
-| IEC 61260-1 | edizione 1.0, 1995-08, Electroacoustics – Octave-band and <br>fractional-octave-band filters |
-|---|---|
-| IEC 61260-am1 | edizione 1.0, 2001-09, Amendment 1 – Electroacoustics – <br>Octave-band and fractional-octave-band filters |
+- IEC 61260-1 edizione 1.0, 2014, Electroacoustics – Octave-band and <br> fractional-octave-band filters – Part 1: Specifications
+- IEC 61260-2 edizione 1.1, 2017, Electroacoustics – Octave-band and <br> fractional-octave-band filters – Part 2: Pattern evaluation tests
+- IEC 61260-3 edizione 1.0, 2016, Electroacoustics – Octave-band and <br> fractional-octave-band filters – Part 3: Periodic tests
 
 Calibratori
 
-| IEC 60942 | edizione 3.0, 2003, Electroacoustics – Sound calibrators |
-|---|---|
+- IEC 60942 edizione 4.0, 2017, Electroacoustics – Sound calibrators
 
 3. I fonometri devono appartenere alle seguenti classi di precisione conformemente alle norme della IEC menzionate al numero 2:
 
 | Campo d’applicazione | Classe di precisione |
 |---|---|
-| Ordinanza del 19 giugno 1995<sup>[^9]</sup> concernente le esigenze tecniche<br>per i veicoli stradali | Classe 1 |
-| Ordinanza del 15 dicembre 1986<sup>[^10]</sup> contro l’inquinamento fonico | Classe 1 |
-| Ordinanza del 28 febbraio 2007<sup>[^11]</sup> sugli stimoli sonori e i raggi laser | Classe 2 |
-| Ordinanza del 25 aprile 2012<sup>[^12]</sup> sulle tasse aeroportuali | Classe 1 |
+| Ordinanza del 19 giugno 1995[^10] concernente le esigenze tecniche<br>per i veicoli stradali | Classe 1 |
+| Ordinanza del 15 dicembre 1986[^11] contro l’inquinamento fonico | Classe 1 |
+| Ordinanza del 27 febbraio 2019[^12] concernente la legge federale sulla protezione dai pericoli delle radiazioni non ionizzanti e degli stimoli sonori | Classe 2 |
+| Ordinanza del 25 aprile 2012[^13] sulle tasse aeroportuali | Classe 1 |
 
 [^1]: RS 941.210
 [^2]: Nuovo testo giusta il n. I 2 dell’O del DFGP del 7 dic. 2012 (Nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 [^3]: RS 741.41
 [^4]: RS 814.41
-[^5]: RS 814.49
-[^6]: Introdotta dal n. I dell’O del DFGP del 5 nov. 2013, in vigore dal 1° dic. 2013 (RU 2013 4027).
-[^7]: RS 748.131.3
-[^8]: Queste norme tecniche possono essere ordinate a pagamento presso Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf o all’indirizzo Internet www.electrosuisse.ch. Esse possono essere consultate gratuitamente presso l’Istituto federale di metrologia (METAS), 3003 Berna.
-[^9]: RS 741.41
-[^10]: RS 814.41
-[^11]: RS 814.49
-[^12]: RS 748.131.3
+[^5]: Nuovo testo giusta il n. I dell’O del DFGP del 16 ago. 2021, in vigore dal 1° gen. 2022 (RU 2021 505).
+[^6]: RS 814.711
+[^7]: Introdotta dal n. I dell’O del DFGP del 5 nov. 2013, in vigore dal 1° dic. 2013 (RU 2013 4027).
+[^8]: RS 748.131.3
+[^9]: Queste norme tecniche possono essere ordinate a pagamento presso Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf o all’indirizzo Internet www.electrosuisse.ch. Esse possono essere consultate gratuitamente presso l’Istituto federale di metrologia (METAS), 3003 Berna.
+[^10]: RS 741.41
+[^11]: RS 814.41
+[^12]: RS 814.711
+[^13]: RS 748.131.3
