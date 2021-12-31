@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "410.611"
 title: "Standeskommissionsbeschluss über die Leistung von Beiträgen an die familienexterne Kinderbetreuung"
 lang: "de"
-version: "2018-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/410.611/versions/1184/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/410.611/versions/1973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1300"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Leistung von Beiträgen an die familienexterne Kinderbetreuung \*
 
-vom 24.09.2002 (Stand 01.08.2018)
+vom 24.09.2002 (Stand 01.01.2022)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -56,7 +56,8 @@ beschliesst:
 - c) Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20% der entsprechenden Erträge übersteigen;
 - d) Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a);
 - e) Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
-- f) sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden.
+- f) \* sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden;
+- g) \* Dividenden, die infolge Teilbesteuerung in Abzug gebracht werden.
 
 <sup>3</sup> Lebt der anspruchsberechtigte Inhaber der elterlichen Sorge im Konkubinat, werden die massgebenden Gesamteinkommen beider zusammengezählt.
 
@@ -143,6 +144,8 @@ cGS -
 | 16.09.2014 | 16.09.2014 | Art. 1a | geändert | - |
 | 19.06.2018 | 01.08.2018 | Art. 3 Abs. 1 | geändert | - |
 | 19.06.2018 | 01.08.2018 | Art. 3 Abs. 2 | geändert | - |
+| 23.11.2021 | 01.01.2022 | Art. 3 Abs. 2, f) | geändert | 2021-41 |
+| 23.11.2021 | 01.01.2022 | Art. 3 Abs. 2, g) | eingefügt | 2021-41 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -161,6 +164,8 @@ cGS -
 | Art. 3 Abs. 1 | 30.05.2005 | 30.05.2005 | geändert | - |
 | Art. 3 Abs. 1 | 19.06.2018 | 01.08.2018 | geändert | - |
 | Art. 3 Abs. 2 | 19.06.2018 | 01.08.2018 | geändert | - |
+| Art. 3 Abs. 2, f) | 23.11.2021 | 01.01.2022 | geändert | 2021-41 |
+| Art. 3 Abs. 2, g) | 23.11.2021 | 01.01.2022 | eingefügt | 2021-41 |
 | Art. 4 | 29.11.2011 | 01.01.2012 | geändert | - |
 | Art. 4 Abs. 1 | 19.01.2010 | 01.01.2010 | geändert | - |
 
