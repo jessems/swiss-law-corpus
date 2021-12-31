@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.22"
 title: "Verordnung über die Durchführung eines Pilotversuchs für die elektronische Umzugsmeldung"
 lang: "de"
-version: "2021-02-23"
-source: "https://www.lexfind.ch/tolv/200520/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33397"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 114.21.22
 Verordnung über die Durchführung eines Pilotversuchs
 für die elektronische Umzugsmeldung
-vom 23.02.2021 (Fassung in Kraft getreten am 23.02.2021)
+vom 23.02.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 2, letzter Satz, des Gesetzes vom 23. Mai 1986
@@ -180,7 +180,7 @@ Staat Freiburg und eOperations Schweiz AG sichergestellt.
 Elektronische Umzugsmeldung – V
 
 Im Falle eines Datenlecks oder einer Funktionsstörung informiert eOperations Schweiz AG sofort das Amt für Informatik und Telekommunikation
-(ITA). Das ITA informiert seinerseits unverzüglich die SJD und die kantonale Behörde für Öffentlichkeit und Datenschutz.
+(ITA). Das ITA informiert seinerseits unverzüglich die SJD und die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation.
 2
 
 Art. 13
@@ -199,9 +199,9 @@ eUmzugCH.
 Nach einem ausreichend langen Zeitraum, spätestens aber zwei Jahre nach
 Beginn der Pilotphase, legt die SJD dem Staatsrat in Zusammenarbeit mit der
 Staatskanzlei einen Evaluationsbericht vor, in dem sie die Ausweitung des
-Projekts auf den gesamten Kanton oder dessem Einstellung vorschlägt. Der
-Bericht wird der kantonalen Behörde für Öffentlichkeit und Datenschutz
-übermittelt.
+Projekts auf den gesamten Kanton oder dessen Einstellung vorschlägt. Der
+Bericht wird der kantonalen Behörde für Öffentlichkeit, Datenschutz und
+Mediation übermittelt.
 Art. 15
 Geltungsdauer
 1
@@ -216,29 +216,53 @@ Elektronische Umzugsmeldung – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 23.02.2021
+31.01.2022
+31.01.2022
 
 Berührtes Element
 Erlass
+Art. 12 Abs. 2
+Art. 14 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 23.02.2021
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
 2021_024
+2022_010
+2022_010
+
+Inkrafttreten
+23.02.2021
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_024
+2022_010
+2022_010
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 12 Abs. 2
+Art. 14 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 23.02.2021
+31.01.2022
+31.01.2022
 
 6
-
-Inkrafttreten Quelle (ASF seit 2002)
-23.02.2021
-2021_024
