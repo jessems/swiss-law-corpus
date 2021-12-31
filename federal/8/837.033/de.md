@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Verordnung vom 20. März 2020 über Massnahmen im Bereich der Arbeitslosenversicherung im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Arbeitslosenversicherung)"
 lang: "de"
-version: "2021-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20211220/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20211220-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen im Bereich der Arbeitslosenversicherung im Zusam
 
 (Covid-19-Verordnung Arbeitslosenversicherung)**[^1]**
 
-vom 20. März 2020 (Stand am 20. Dezember 2021)
+vom 20. März 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -27,11 +27,13 @@ verordnet:
 
 ###### Art. 3[^5]
 
-###### Art. 4[^6]
+In Abweichung von den Artikeln 32 Absatz 2 und 37 Buchstabe b des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^6] (AVIG) wird keine Karenzzeit vom anrechenbaren Arbeitsausfall abgezogen.
 
-<sup>1</sup> In Abweichung von Artikel 33 Absatz 1 Buchstabe e AVIG[^7] ist ein Arbeitsausfall anrechenbar, soweit er Personen betrifft, die in einem Arbeitsverhältnis auf bestimmte Dauer oder in einem Lehrverhältnis stehen.
+###### Art. 4[^7]
 
-<sup>2</sup> Personen, die in einem Arbeitsverhältnis auf bestimmte Dauer stehen, haben Anspruch auf Kurzarbeitsentschädigung, wenn der Betrieb gemäss der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^8] den Zugang auf Personen beschränken muss, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
+<sup>1</sup> In Abweichung von Artikel 33 Absatz 1 Buchstabe e AVIG[^8] ist ein Arbeitsausfall anrechenbar, soweit er Personen betrifft, die in einem Arbeitsverhältnis auf bestimmte Dauer oder in einem Lehrverhältnis stehen.
+
+<sup>2</sup> Personen, die in einem Arbeitsverhältnis auf bestimmte Dauer stehen, haben Anspruch auf Kurzarbeitsentschädigung, wenn der Betrieb gemäss der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^9] den Zugang auf Personen beschränken muss, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
 
 <sup>3</sup>
 
@@ -41,58 +43,58 @@ Personen, die in einem Lehrverhältnis stehen, haben Anspruch auf Kurzarbeitsent
 - b. der Betrieb gemäss der Covid-19-Verordnung besondere Lage den Zugang auf Personen beschränken muss, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen; und
 - c. der Betrieb keine anderweitige finanzielle Unterstützung zur Deckung des Lohnes der Lernenden erhält.
 
-###### Art. 5[^9]
+###### Art. 5[^10]
 
-###### Art. 6[^10]
+###### Art. 6[^11]
 
-###### Art. 7
+###### Art. 7[^12]
 
-In Abweichung von Artikel 38 Absatz 3 Buchstaben b und c AVIG[^11] reicht der Arbeitgeber der Arbeitslosenkasse nicht die Abrechnung über die an seine Arbeitnehmerinnen und Arbeitnehmer ausgerichtete Kurzarbeitsentschädigung und die Bestätigung ein, dass er die Verpflichtung zur Fortzahlung der Sozialversicherungsbeiträge übernimmt.
+In Abweichung von Artikel 38 Absatz 3 Buchstaben b und c AVIG[^13] reicht der Arbeitgeber der Arbeitslosenkasse nicht die Abrechnung über die an seine Arbeitnehmerinnen und Arbeitnehmer ausgerichtete Kurzarbeitsentschädigung und die Bestätigung ein, dass er die Verpflichtung zur Fortzahlung der Sozialversicherungsbeiträge übernimmt.
 
-###### Art. 8[^12]
+###### Art. 8[^14]
 
-###### Art. 8a[^13]
+###### Art. 8a[^15]
 
-<sup>1</sup> ...[^14]
+<sup>1</sup> …[^16]
 
-<sup>2</sup> Für Versicherte, die zwischen dem 1. März 2020 und dem 31. August 2020 Anspruch auf maximal 120 zusätzliche Taggelder gehabt haben, wird die Rahmenfrist für den Leistungsbezug um die Dauer verlängert, für die die versicherte Person Anspruch auf zusätzliche Taggelder hatte, höchstens jedoch um 6 Monate.[^15]
+<sup>2</sup> Für Versicherte, die zwischen dem 1. März 2020 und dem 31. August 2020 Anspruch auf maximal 120 zusätzliche Taggelder gehabt haben, wird die Rahmenfrist für den Leistungsbezug um die Dauer verlängert, für die die versicherte Person Anspruch auf zusätzliche Taggelder hatte, höchstens jedoch um 6 Monate.[^17]
 
-<sup>3</sup> Die versicherte Person, deren Rahmenfrist für den Leistungsbezug nach Absatz 2 verlängert wird, hat bei Bedarf Anspruch auf eine Verlängerung der Rahmenfrist für die Beitragszeit, wenn eine neue Rahmenfrist für den Leistungsbezug eröffnet wird. Die Dauer der Verlängerung der Rahmenfrist für die Beitragszeit entspricht der Dauer der Verlängerung der Rahmenfrist für den Leistungsbezug nach Absatz 2.[^16]
+<sup>3</sup> Die versicherte Person, deren Rahmenfrist für den Leistungsbezug nach Absatz 2 verlängert wird, hat bei Bedarf Anspruch auf eine Verlängerung der Rahmenfrist für die Beitragszeit, wenn eine neue Rahmenfrist für den Leistungsbezug eröffnet wird. Die Dauer der Verlängerung der Rahmenfrist für die Beitragszeit entspricht der Dauer der Verlängerung der Rahmenfrist für den Leistungsbezug nach Absatz 2.[^18]
 
-###### Art. 8b[^17]
+###### Art. 8b[^19]
 
-###### Art. 8c–8e[^18]
+###### Art. 8c–8e[^20]
 
-###### Art. 8f[^19]
+###### Art. 8f[^21]
 
 <sup>1</sup>
 
-In Abweichung von den Artikeln 31 Absatz 3 Buchstabe a und 33 Absatz 1 Buchstabe b AVIG[^20] haben Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt (mehr als 20 Prozent), ebenfalls Anspruch auf Kurzarbeitsentschädigung, sofern:
+In Abweichung von den Artikeln 31 Absatz 3 Buchstabe a und 33 Absatz 1 Buchstabe b AVIG[^22] haben Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt (mehr als 20 Prozent), ebenfalls Anspruch auf Kurzarbeitsentschädigung, sofern:
 
 - a. sie seit mindestens 6 Monaten unbefristet in dem Unternehmen arbeiten, das Kurzarbeit anmeldet; und
-- b. der Betrieb gemäss der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^21] den Zugang auf Personen beschränken muss, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
+- b. der Betrieb gemäss der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^23] den Zugang auf Personen beschränken muss, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
 
 <sup>2</sup> Der Arbeitsausfall wird auf der Basis der letzten 6 oder 12 Monate vor Beginn der Kurzarbeit für die betroffene Arbeitnehmerin auf Abruf oder den betroffenen Arbeitnehmer auf Abruf berechnet; der für die Arbeitnehmerin oder den Arbeitnehmer günstigste Arbeitsausfall wird berücksichtigt.
 
-<sup>3</sup> Artikel 57 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^22] ist auf Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt, nicht anwendbar.
+<sup>3</sup> Artikel 57 der Arbeitslosenversicherungsverordnung vom 31. August 1983[^24] ist auf Arbeitnehmerinnen und Arbeitnehmer auf Abruf, deren Beschäftigungsgrad starken Schwankungen unterliegt, nicht anwendbar.
 
-###### Art. 8g[^23]
+###### Art. 8g[^25]
 
-<sup>1</sup> In Abweichung von Artikel 35 Absatz 1<sup>bis</sup>AVIG[^24] darf der Arbeitsausfall von über 85 Prozent der normalen betrieblichen Arbeitszeit zwischen dem 1. März 2020 und dem 31. März 2021 vier Abrechnungsperioden überschreiten.
+<sup>1</sup> In Abweichung von Artikel 35 Absatz 1<sup>bis</sup>AVIG[^26] darf der Arbeitsausfall von über 85 Prozent der normalen betrieblichen Arbeitszeit zwischen dem 1. März 2020 und dem 31. März 2021 und zwischen dem 1. Januar 2022 und dem 31. März 2022 vier Abrechnungsperioden überschreiten.
 
-<sup>2</sup> Die Abrechnungsperioden für Kurzarbeitsentschädigung, für die zwischen dem 1. März 2020 und dem 31. März 2021 der Arbeitsausfall von 85 Prozent der betrieblichen Arbeitszeit überschritten wurde, werden für die Berechnung des Anspruchs von vier Abrechnungsperioden nach Artikel 35 Absatz 1<sup>bis</sup> AVIG ab 1. April 2021 nicht berücksichtigt.
+<sup>2</sup> Die Abrechnungsperioden für Kurzarbeitsentschädigung, für die zwischen dem 1. März 2020 und dem 31. März 2021 und zwischen dem 1. Januar 2022 und dem 31. März 2022 der Arbeitsausfall von 85 Prozent der betrieblichen Arbeitszeit überschritten wurde, werden für die Berechnung des Anspruchs von vier Abrechnungsperioden nach Artikel 35 Absatz 1<sup>bis</sup> AVIG vom 1. April 2021 bis zum 31. Dezember 2021 und ab dem 1. April 2022 nicht berücksichtigt.
 
-###### Art. 8h[^25]
+###### Art. 8h[^27]
 
-###### Art. 8i[^26]
+###### Art. 8i[^28]
 
-<sup>1</sup> In Abweichung von den Artikeln 34 Absatz 2 und 38 Absatz 3 Buchstabe b AVIG[^27] wird der anrechenbare Verdienstausfall im summarischen Verfahren berechnet, und die Kurzarbeitsentschädigung wird als Pauschale ausgerichtet.[^28]
+<sup>1</sup> In Abweichung von den Artikeln 34 Absatz 2 und 38 Absatz 3 Buchstabe b AVIG[^29] wird der anrechenbare Verdienstausfall im summarischen Verfahren berechnet, und die Kurzarbeitsentschädigung wird als Pauschale ausgerichtet.
 
 <sup>2</sup> Der prozentuale wirtschaftlich bedingte Arbeitsausfall bestimmt sich aus dem Verhältnis der Summe wirtschaftlich bedingter Ausfallstunden der von Kurzarbeit betroffenen Personen zur Summe der Sollstunden aller anspruchsberechtigten Personen.
 
 <sup>3</sup> Der anrechenbare Verdienstausfall entspricht dem Anteil des wirtschaftlich bedingten Arbeitsausfalls an der Summe der massgebenden Verdienste aller anspruchsberechtigen Personen.
 
-<sup>4</sup> Weist der Betrieb tiefe Einkommen nach Artikel 17*a* Buchstabe a Ziffern 1 und 2 des Covid-19-Gesetzes vom 25. September 2020 aus, so wird der anrechenbare Verdienstausfall im summarischen Verfahren für jede Einkommenskategorie einzeln berechnet.[^29]
+<sup>4</sup> Weist der Betrieb tiefe Einkommen nach Artikel 17*a* Buchstabe a Ziffern 1 und 2 des Covid-19-Gesetzes vom 25. September 2020 aus, so wird der anrechenbare Verdienstausfall im summarischen Verfahren für jede Einkommenskategorie einzeln berechnet.
 
 ###### Art. 8j[^30]
 
@@ -142,35 +144,39 @@ Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperiode
 
 <sup>8</sup> Artikel 8*k* gilt bis zum 28. Februar 2022.[^47]
 
+<sup>9</sup> Die Geltungsdauer nach Absatz 8 wird bis zum 30. Juni 2022 verlängert.[^48]
+
+<sup>10</sup> Die Artikel 3, 4, 7, 8*f* und 8*i* gelten bis zum 31. März 2022.[^49]
+
 [^1]: Ausdruck gemäss Ziff. I 8 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
 [^3]: Fassung gemäss Ziff. I 8 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
 [^4]: Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juni 2020 (AS 2020 1777).
-[^5]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Sept. 2020 (AS 2021 16). Siehe Art. 9 Abs. 6 und 6bis.
-[^6]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 20. Dez. 2021 (AS 2022 39).
-[^7]: SR 837.0
-[^8]: SR 818.101.26
-[^9]: Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juni 2020 (AS 2020 1777).
-[^10]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
-[^11]: SR 837.0
-[^12]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
-[^13]: Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020 (AS 2020 1075).
+[^5]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 1. Jan. 2022 (AS 2022 39).
+[^6]: SR 837.0
+[^7]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 20. Dez. 2021 (AS 2022 39).
+[^8]: SR 837.0
+[^9]: SR 818.101.26
+[^10]: Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juni 2020 (AS 2020 1777).
+[^11]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
+[^12]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 1. Jan. 2022 (AS 2022 39).
+[^13]: SR 837.0
 [^14]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
-[^15]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
-[^16]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
-[^17]: Eingefügt durch Ziff. I der V vom 25. März 2020 (AS 2020 1075). Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juni 2020 (AS 2020 1777).
-[^18]: Eingefügt durch Ziff. I der V vom 25. März 2020 (AS 2020 1075). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
-[^19]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 26. Jan. 2022(Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 20. Dez. 2021 (AS 2022 39).
-[^20]: SR 837.0
-[^21]: SR 818.101.26
-[^22]: SR 837.02
-[^23]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 1. Sept. 2020 (AS 2021 16).
-[^24]: SR 837.0
-[^25]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
-[^26]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft vom 9. April 2020 bis zum 31. Dez. 2021 (AS 2020 1201, 3569, 6449; 2021 169, 382, 593).
-[^27]: SR 837.0
-[^28]: Fassung gemäss Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
-[^29]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^15]: Eingefügt durch Ziff. I der V vom 25. März 2020, in Kraft seit 26. März 2020 (AS 2020 1075).
+[^16]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
+[^17]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
+[^18]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
+[^19]: Eingefügt durch Ziff. I der V vom 25. März 2020 (AS 2020 1075). Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juni 2020 (AS 2020 1777).
+[^20]: Eingefügt durch Ziff. I der V vom 25. März 2020 (AS 2020 1075). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
+[^21]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 20. Dez. 2021 (AS 2022 39).
+[^22]: SR 837.0
+[^23]: SR 818.101.26
+[^24]: SR 837.02
+[^25]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 26. Jan. 2022(Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 1. Jan. 2022 (AS 2022 39).
+[^26]: SR 837.0
+[^27]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung seit 1. Sept. 2020 (AS 2020 3569).
+[^28]: Eingefügt durch Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung (AS 2020 1201). Fassung gemäss Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 1. Jan. 2022 (AS 2022 39).
+[^29]: SR 837.0
 [^30]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
 [^31]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
 [^32]: Fassung gemäss Ziff. I 1 der V vom 8. April 2020 über ergänzende Massnahmen im Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft vom 9. April 2020 (AS 2020 1201).
@@ -189,3 +195,5 @@ Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperiode
 [^45]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
 [^46]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
 [^47]: Eingefügt durch Ziff. I der V vom 23. Juni 2021 (Erhöhung der Höchstdauer für den Bezug von Kurzarbeitsentschädigung und Verlängerung der Geltungsdauer weiterer Massnahmen), in Kraft seit 1. Juli 2021 (AS 2021 382).
+[^48]: Eingefügt durch Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 1. Jan. 2022 (AS 2022 39).
+[^49]: Eingefügt durch Ziff. I der V vom 26. Jan. 2022 (Verlängerung des summarischen Abrechnungsverfahrens und Wiedereinführung weiterer Massnahmen), in Kraft seit 1. Jan. 2022 (AS 2022 39).
