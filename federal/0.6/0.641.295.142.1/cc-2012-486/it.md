@@ -4,8 +4,8 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accordo del 12 luglio 2012 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo al Trattato concernente l'imposta sul valore aggiunto nel Principato del Liechtenstein (con all.)"
 lang: "it"
-version: "2019-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20191222/it/xml/fedlex-data-admin-ch-eli-cc-2012-486-20191222-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-486-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e il Principato del <br>Liechtenstein relativo al Trattato concernente l’imposta <br>sul valore aggiunto nel Principato del Liechtenstein
 
-Concluso il 12 luglio 2012
+Concluso il 12 luglio 2012<br>Entrato in vigore il mediante scambio di note il 17 agosto 2012
 
-Entrato in vigore il mediante scambio di note il 17 agosto 2012
-
-(Stato 22 dicembre 2019)
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero <br>e<br>il Governo del Principato del Liechtenstein,
 
@@ -57,7 +55,7 @@ Per il diritto alla deduzione dell’imposta precedente è irrilevante da quale 
 
 <sup>(2)</sup> In singoli casi, le amministrazioni delle contribuzioni dei due Stati contraenti possono convenire di assoggettare un’impresa come contribuente nell’altro Stato contraente.
 
-<sup>(3)</sup> L’imposta sulle importazioni di beni è riscossa nel territorio d’applicazione comune dall’Amministrazione federale delle dogane secondo le prescrizioni enumerate nell’Allegato II del presente Accordo. Modifiche e complementi dell’Allegato II sono effettuati, ad eccezione della legislazione doganale, secondo la procedura prevista dall’articolo 1 capoverso 2 del Trattato.
+<sup>(3)</sup> L’imposta sulle importazioni di beni è riscossa nel territorio d’applicazione comune dall’Amministrazione federale delle dogane[^2] secondo le prescrizioni enumerate nell’Allegato II del presente Accordo. Modifiche e complementi dell’Allegato II sono effettuati, ad eccezione della legislazione doganale, secondo la procedura prevista dall’articolo 1 capoverso 2 del Trattato.
 
 ###### Art. 6 Prassi amministrativa e registro dei contribuenti
 
@@ -67,7 +65,7 @@ Per il diritto alla deduzione dell’imposta precedente è irrilevante da quale 
 
 ###### Art. 7 Cassa comune per le entrate IVA
 
-Le entrate IVA contabilizzate dalle amministrazioni delle contribuzioni dei due Stati contraenti e dall’Amministrazione federale delle dogane affluiscono in una cassa comune istituita dal Dipartimento federale delle finanze secondo criteri uniformi.
+Le entrate IVA contabilizzate dalle amministrazioni delle contribuzioni dei due Stati contraenti e dall’Amministrazione federale delle dogane[^3] affluiscono in una cassa comune istituita dal Dipartimento federale delle finanze secondo criteri uniformi.
 
 ###### Art. 8 Garanzia di liquidità da parte dell’Amministrazione delle<br>contribuzioni del Liechtenstein
 
@@ -81,13 +79,13 @@ Se nell’arco di un mese dovesse presentare difficoltà di liquidità, l’Ammi
 
 ###### Art. 10 Assistenza reciproca
 
-<sup>(1)</sup> Le amministrazioni delle contribuzioni dei due Stati contraenti nonché, nell’ambito dell’imposta sull’importazione, l’Amministrazione federale delle dogane e l’Amministrazione delle contribuzioni del Liechtenstein si prestano reciproca assistenza nell’adempimento dei loro compiti.[^2] Esse si mettono gratuitamente a disposizione tutte le pubblicazioni relative alla prassi, i moduli e i documenti giustificativi appropriati oppure vi concedono l’accesso.
+<sup>(1)</sup> Le amministrazioni delle contribuzioni dei due Stati contraenti nonché, nell’ambito dell’imposta sull’importazione, l’Amministrazione federale delle dogane[^4] e l’Amministrazione delle contribuzioni del Liechtenstein si prestano reciproca assistenza nell’adempimento dei loro compiti.[^5] Esse si mettono gratuitamente a disposizione tutte le pubblicazioni relative alla prassi, i moduli e i documenti giustificativi appropriati oppure vi concedono l’accesso.
 
 <sup>(2)</sup> Le amministrazioni delle contribuzioni dei due Stati contraenti si comunicano reciprocamente le informazioni che possono avere importanza in relazione ad autotassazioni di contribuenti inesatte, incomplete o che possono dar adito a dubbi, nella misura in cui concernono gli interessi dell’altro Stato contraente.
 
 <sup>(3)</sup> Per il controllo del pagamento e della riscossione dell’IVA nei casi previsti dall’articolo 3 capoverso 2 e per il controllo delle prestazioni effettuate e acquisite, su richiesta dell’Amministrazione federale delle contribuzioni svizzera, le transazioni possono essere verificate da parte dell’Amministrazione delle contribuzioni del Liechtenstein sul suo territorio e, su richiesta dell’Amministrazione delle contribuzioni del Liechtenstein, l’Amministrazione federale delle contribuzioni svizzera può verificare determinate transazioni nel rimanente territorio d’applicazione.
 
-(3*a*) In deroga al capoverso 3, l’amministrazione delle contribuzioni di uno degli Stati contraenti può controllare contribuenti iscritti nel proprio registro dei contribuenti IVA anche nel territorio dell’altro Stato. L’amministrazione delle contribuzioni dell’altro Stato deve essere informata previamente.[^3]
+(3*a*) In deroga al capoverso 3, l’amministrazione delle contribuzioni di uno degli Stati contraenti può controllare contribuenti iscritti nel proprio registro dei contribuenti IVA anche nel territorio dell’altro Stato. L’amministrazione delle contribuzioni dell’altro Stato deve essere informata previamente.[^6]
 
 <sup>(4)</sup> Le contestazioni sulla reciproca assistenza fra le amministrazioni delle contribuzioni dei due Stati contraenti dovranno essere sottoposte alla Commissione mista. In caso di mancato consenso, le controversie dovranno essere composte per via diplomatica.
 
@@ -95,9 +93,9 @@ Se nell’arco di un mese dovesse presentare difficoltà di liquidità, l’Ammi
 
 <sup>(1)</sup> I due Stati contraenti si comunicano reciprocamente i dati necessari all’esecuzione del presente Accordo.
 
-(1<sup>bis</sup>) L’Amministrazione delle contribuzioni del Liechtenstein può, mediante procedura di richiamo, rendere accessibili al personale dell’Amministrazione federale delle dogane incaricato della determinazione e riscossione dell’imposta sul valore aggiunto e dell’esecuzione di procedimenti penali e amministrativi i dati per i quali la legge del Principato del Liechtenstein concernente l’imposta sul valore aggiunto prevede la comunicazione.[^4]
+(1<sup>bis</sup>) L’Amministrazione delle contribuzioni del Liechtenstein può, mediante procedura di richiamo, rendere accessibili al personale dell’Amministrazione federale delle dogane incaricato della determinazione e riscossione dell’imposta sul valore aggiunto e dell’esecuzione di procedimenti penali e amministrativi i dati per i quali la legge del Principato del Liechtenstein concernente l’imposta sul valore aggiunto prevede la comunicazione.[^7]
 
-(1<sup>ter</sup>) L’Amministrazione federale delle dogane può, mediante procedura di richiamo, rendere accessibili al personale dell’Amministrazione delle contribuzioni del Liechtenstein incaricato della determinazione e riscossione dell’imposta sul valore aggiunto i dati che, al momento dell’importazione ed esportazione di beni da parte di persone iscritte nel registro IVA del Liechtenstein, sono necessari ai fini dell’imposizione doganale.[^5]
+(1<sup>ter</sup>) L’Amministrazione federale delle dogane[^8] può, mediante procedura di richiamo, rendere accessibili al personale dell’Amministrazione delle contribuzioni del Liechtenstein incaricato della determinazione e riscossione dell’imposta sul valore aggiunto i dati che, al momento dell’importazione ed esportazione di beni da parte di persone iscritte nel registro IVA del Liechtenstein, sono necessari ai fini dell’imposizione doganale.[^9]
 
 <sup>(2)</sup> I dati comunicati ai sensi del presente Accordo devono essere elaborati e salvaguardati conformemente alle disposizioni in materia di protezione dei dati vigenti nei due Stati contraenti.
 
@@ -111,9 +109,9 @@ A tale scopo:
 
 <sup>(4)</sup> Gli Stati contraenti si impegnano a registrare la comunicazione, il ricevimento e la trasmissione di dati nonché a proteggere gli stessi da un trattamento abusivo mediante adeguate misure tecniche ed organizzative. Le autorità degli Stati contraenti competenti per la protezione dei dati esaminano l’elaborazione dei dati comunicati.
 
-<sup>(5)</sup> Alla persona interessata devono essere fornite, su richiesta, informazioni sui dati esistenti sulla sua persona nonché sull’utilizzazione prevista. Le amministrazioni delle contribuzioni dei due Stati contraenti nonché l’Amministrazione federale delle dogane possono rifiutare, limitare o differire la comunicazione delle informazioni, nella misura in cui l’interesse pubblico preponderante lo esiga o la comunicazione delle informazioni comprometta lo scopo di un’istruzione penale o di un’altra procedura d’inchiesta. Appena cessano i motivi di rifiuto, limitazione o differimento, le amministrazioni delle contribuzioni dei due Stati contraenti nonché l’Amministrazione federale delle dogane forniscono le informazioni, a meno che ciò sia impossibile, o possibile soltanto con mezzi sproporzionati.[^6]
+<sup>(5)</sup> Alla persona interessata devono essere fornite, su richiesta, informazioni sui dati esistenti sulla sua persona nonché sull’utilizzazione prevista. Le amministrazioni delle contribuzioni dei due Stati contraenti nonché l’Amministrazione federale delle dogane[^10] possono rifiutare, limitare o differire la comunicazione delle informazioni, nella misura in cui l’interesse pubblico preponderante lo esiga o la comunicazione delle informazioni comprometta lo scopo di un’istruzione penale o di un’altra procedura d’inchiesta. Appena cessano i motivi di rifiuto, limitazione o differimento, le amministrazioni delle contribuzioni dei due Stati contraenti nonché l’Amministrazione federale delle dogane[^11] forniscono le informazioni, a meno che ciò sia impossibile, o possibile soltanto con mezzi sproporzionati.[^12]
 
-###### Art. 12[^7] Potere giurisdizionale del Tribunale federale
+###### Art. 12[^13] Potere giurisdizionale del Tribunale federale
 
 Le decisioni prese in ultima istanza da un tribunale del Liechtenstein in merito a prescrizioni materiali concernenti la legislazione in materia di IVA possono essere impugnate con ricorso in materia di diritto pubblico dinanzi al Tribunale federale svizzero, entro il termine di 30 giorni dalla loro notificazione. La procedura è disciplinata dal diritto svizzero. Sono eccettuate dall’impugnazione le decisioni di diritto penale in materia fiscale.
 
@@ -137,7 +135,7 @@ Le decisioni prese in ultima istanza da un tribunale del Liechtenstein in merito
 
 ###### Art. 15 Entrata in vigore e durata di validità
 
-<sup>(1)</sup> Il presente Accordo sostituisce quello del 28 novembre 1994[^8]. Esso entra in vigore il trentesimo giorno successivo alla data in cui le parti contraenti notificano di aver adempiuto le rispettive procedure costituzionali necessarie per l’entrata in vigore. È determinante il giorno di ricezione dell’ultima notifica.
+<sup>(1)</sup> Il presente Accordo sostituisce quello del 28 novembre 1994[^14]. Esso entra in vigore il trentesimo giorno successivo alla data in cui le parti contraenti notificano di aver adempiuto le rispettive procedure costituzionali necessarie per l’entrata in vigore. È determinante il giorno di ricezione dell’ultima notifica.
 
 <sup>(2)</sup> Il presente Accordo è valido fintanto che rimane in vigore il Trattato.
 
@@ -152,13 +150,13 @@ Allegato I
 
 # Legislazione svizzera applicabile in materia d’IVA
 
-Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; articolo 15 capoversi 1, 2, 4 e 5; articoli 16 e 17; articolo 18 capoversi 1 e 2 lettere a, b e d–1; articoli 19 e 20; articolo 21 capoversi 1, 2 numeri 1–24 e 26–30, nonché capoversi 3–7; articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 24*a*–36; articolo 37 capoversi 1, 2, 3 primo periodo, 4 e 5; articoli 38–49; articolo 63; articoli 107 e 108; articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115*a* nonché articolo 116 capoverso 2 della legge federale del 12 giugno 2009[^9] concernente l’imposta sul valore aggiunto, comprese le relative ordinanze d’esecuzione.
+Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; articolo 15 capoversi 1, 2, 4 e 5; articoli 16 e 17; articolo 18 capoversi 1 e 2 lettere a, b e d–1; articoli 19 e 20; articolo 21 capoversi 1, 2 numeri 1–24 e 26–30, nonché capoversi 3–7; articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 24*a*–36; articolo 37 capoversi 1, 2, 3 primo periodo, 4 e 5; articoli 38–49; articolo 63; articoli 107 e 108; articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115*a* nonché articolo 116 capoverso 2 della legge federale del 12 giugno 2009[^15] concernente l’imposta sul valore aggiunto, comprese le relative ordinanze d’esecuzione.
 
 Allegato II
 
 # Disposizioni concernenti l’imposta sull’importazione
 
-Articoli 50–62 e 64 della legge federale del 12 giugno 2009[^10] concernente l’imposta sul valore aggiunto.
+Articoli 50–62 e 64 della legge federale del 12 giugno 2009[^16] concernente l’imposta sul valore aggiunto.
 
 Allegato III
 
@@ -169,12 +167,18 @@ Allegato IV
 # Ripartizione delle entrate IVA
 
 [^1]: RS 0.641.295.142
-[^2]: Nuovo testo giusta la Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
-[^3]: Introdotto dalla Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
-[^4]: Introdotto dalla Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
-[^5]: Introdotto dalla Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
-[^6]: Nuovo testo giusta la Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
-[^7]: Correzione dell’11 ott. 2016 (RU 2016 3415).
-[^8]: [RU 1996 1217, 2009 7107]
-[^9]: RS 641.20
-[^10]: RS 641.20
+[^2]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^3]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^4]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^5]: Nuovo testo giusta la Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
+[^6]: Introdotto dalla Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
+[^7]: Introdotto dalla Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
+[^8]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^9]: Introdotto dalla Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
+[^10]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^11]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^12]: Nuovo testo giusta la Dec. approvata dalla Commissione mista il 29 mag. 2019, in vigore dal 22 dic. 2019 (RU 2019 4283).
+[^13]: Correzione dell’11 ott. 2016 (RU 2016 3415).
+[^14]: [RU 1996 1217, 2009 7107]
+[^15]: RS 641.20
+[^16]: RS 641.20
