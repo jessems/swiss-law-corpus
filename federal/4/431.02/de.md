@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Bundesgesetz vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)"
 short: "RHG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2006-619-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2006-619-20220101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Harmonisierung der Einwohnerregister <br>und anderer a
 
 (Registerharmonisierungsgesetz, RHG)
 
-vom 23. Juni 2006 (Stand am 1. Januar 2021)
+vom 23. Juni 2006 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -98,7 +98,7 @@ Die Register müssen in Bezug auf den erfassten Personenkreis aktuell, richtig u
 
 Die Einwohnerregister enthalten von jeder Person, die sich niedergelassen hat oder aufhält, mindestens die Daten zu den folgenden Identifikatoren und Merkmalen:
 
-- a. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^10] über die Alters- und Hinterlassenenversicherung (AHVG);
+- a. AHV-Nummer[^10] nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^11] über die Alters- und Hinterlassenenversicherung (AHVG);
 - b. Gemeindenummer des Bundesamtes und amtlicher Gemeindename;
 - c. Gebäudeidentifikator nach dem eidgenössischen Gebäude- und Wohnungsregister (GWR) des Bundesamtes;
 - d. Wohnungsidentifikator nach dem GWR, Haushaltszugehörigkeit und Haushaltsart;
@@ -142,7 +142,7 @@ Die Kantone bestimmen eine Amtsstelle, die für die Koordination, Durchführung 
 
 <sup>1</sup> Die Kantone erlassen die notwendigen Vorschriften, damit im Fall des Weg- oder Zuzugs von Einwohnerinnen und Einwohnern die Daten nach Artikel 6 zwischen den Einwohnerregistern ausgetauscht werden.
 
-<sup>2</sup> Der Austausch findet elektronisch und in verschlüsselter Form statt. Die Verschlüsselung richtet sich nach dem Bundesgesetz vom 19. Dezember 2003[^11] über die elektronische Signatur. Der Bundesrat legt die Modalitäten des Datenaustauschs und die Schnittstellen fest.
+<sup>2</sup> Der Austausch findet elektronisch und in verschlüsselter Form statt. Die Verschlüsselung richtet sich nach dem Bundesgesetz vom 19. Dezember 2003[^12] über die elektronische Signatur. Der Bundesrat legt die Modalitäten des Datenaustauschs und die Schnittstellen fest.
 
 <sup>3</sup> Der Bund stellt den zuständigen Amtsstellen und Behörden für den Austausch eine Informatik- und Kommunikations-Plattform zur Verfügung.
 
@@ -169,7 +169,7 @@ Die Kantone erlassen die notwendigen Vorschriften, damit die nachfolgenden Perso
 
 ###### Art. 13
 
-<sup>1</sup> Die registerführenden Stellen nach Artikel 2 Absatz 1 Buchstaben a–d führen die Versichertennummer nach Artikel 50*c* AHVG[^12].
+<sup>1</sup> Die registerführenden Stellen nach Artikel 2 Absatz 1 Buchstaben a–d führen die AHV-Nummer nach Artikel 50*c* AHVG[^13].
 
 <sup>2</sup> Die Führung anderer Merkmale richtet sich nach den massgebenden Bestimmungen des Bundes und nach den Anforderungen des Katalogs nach Artikel 4 Absatz 4, sofern das Merkmal im Katalog aufgeführt ist.
 
@@ -183,7 +183,7 @@ Die Kantone erlassen die notwendigen Vorschriften, damit die nachfolgenden Perso
 
 <sup>2</sup> Die Kantone und Gemeinden stellen dem Bundesamt zur Entlastung der Befragten bei Erhebungen auf Anfrage hin Daten nach Artikel 7 unentgeltlich zur Verfügung, sofern das kantonale Recht deren Verwendung für statistische Zwecke nicht ausdrücklich ausschliesst. Der Bundesrat legt die notwendigen Daten fest.
 
-<sup>3</sup> Die Daten werden mittels elektronischer Datenträger oder in elektronischer Form geliefert. Im letzteren Fall sind die Daten nach dem Bundesgesetz vom 19. Dezember 2003[^13] über die elektronische Signatur zu verschlüsseln.
+<sup>3</sup> Die Daten werden mittels elektronischer Datenträger oder in elektronischer Form geliefert. Im letzteren Fall sind die Daten nach dem Bundesgesetz vom 19. Dezember 2003[^14] über die elektronische Signatur zu verschlüsseln.
 
 <sup>4</sup> Das Bundesamt regelt in Zusammenarbeit mit den Kantonen die technischen Rahmenbedingungen der Datenlieferung sowie den Aufbau der Schnittstellen.
 
@@ -207,11 +207,11 @@ Die Kantone erlassen die notwendigen Vorschriften, damit die nachfolgenden Perso
 
 ###### Art. 17 Weitergabe der Daten durch das Bundesamt für Zwecke <br>der Statistik, Forschung und Planung
 
-<sup>1</sup> Um den Statistik- und Forschungsstellen des Bundes sowie den statistischen Ämtern der Kantone und Gemeinden die Durchführung statistischer Auswertungen zu ermöglichen, gibt das Bundesamt die Daten ohne Personenbezeichnungen und ohne Versichertennummer kostenlos weiter oder erlaubt durch Abrufverfahren einen Zugriff auf diese Daten.
+<sup>1</sup> Um den Statistik- und Forschungsstellen des Bundes sowie den statistischen Ämtern der Kantone und Gemeinden die Durchführung statistischer Auswertungen zu ermöglichen, gibt das Bundesamt die Daten ohne Personenbezeichnungen und ohne AHV-Nummer kostenlos weiter oder erlaubt durch Abrufverfahren einen Zugriff auf diese Daten.
 
 <sup>2</sup> Das Bundesamt stellt den statistischen Ämtern der Kantone und Gemeinden die Daten nach Artikel 6 Buchstaben a–h, j, k und m über ihr eigenes Hoheitsgebiet für die Durchführung statistischer Erhebungen kostenlos zur Verfügung.
 
-<sup>3</sup> Es kann die Daten ohne Personenbezeichnungen und ohne Versichertennummer anderen Amtsstellen des Bundes, der Kantone und der Gemeinden sowie Privaten für Zwecke der Statistik, Forschung und Planung weitergeben.
+<sup>3</sup> Es kann die Daten ohne Personenbezeichnungen und ohne AHV-Nummer anderen Amtsstellen des Bundes, der Kantone und der Gemeinden sowie Privaten für Zwecke der Statistik, Forschung und Planung weitergeben.
 
 <sup>4</sup> Die Empfängerinnen und Empfänger nach Absatz 3 müssen die erhaltenen Daten nach Abschluss der Arbeiten dem Bundesamt zurückgeben oder diesem die Vernichtung der Daten schriftlich bestätigen. Die Weitergabe der Daten an Dritte ist nur mit schriftlicher Zustimmung des Bundesamtes zulässig.
 
@@ -249,7 +249,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: <br>Art. 1–5, 6 Bst. b–u, 7–12, 13 Abs. 2 und 3, Art. 14–23 sowie Ziff. 4 des Anhangs: 1. Nov. 2006[^14] <br>Art. 6 Bst. a, 13 Abs. 1 und Ziff. 1–3 des Anhangs: 1. Januar 2008[^15]
+Datum des Inkrafttretens: <br>Art. 1–5, 6 Bst. b–u, 7–12, 13 Abs. 2 und 3, Art. 14–23 sowie Ziff. 4 des Anhangs: 1. Nov. 2006[^15] <br>Art. 6 Bst. a, 13 Abs. 1 und Ziff. 1–3 des Anhangs: 1. Januar 2008[^16]
 
 Anhang
 
@@ -259,7 +259,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^16]
+…[^17]
 
 [^1]: SR 101
 [^2]: BBl 2006 427
@@ -270,10 +270,11 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^7]: SR 831.10
 [^8]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2011 (Verbesserung der Durchführung) (AS 2011 4745; BBl 2011 543). Fassung gemäss Ziff. II 1 des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^9]: SR 210
-[^10]: SR 831.10
-[^11]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
-[^12]: SR 831.10
-[^13]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
-[^14]: BRB vom 18. Okt. 2006
-[^15]: V vom 21. Nov. 2007 (AS 2007 6717)
-[^16]: Die Änderungen können unter AS 2006 4165 konsultiert werden.
+[^10]: Ausdruck gemäss Anhang Ziff. 11 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^11]: SR 831.10
+[^12]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
+[^13]: SR 831.10
+[^14]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
+[^15]: BRB vom 18. Okt. 2006
+[^16]: V vom 21. Nov. 2007 (AS 2007 6717)
+[^17]: Die Änderungen können unter AS 2006 4165 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Legge federale del 23 giugno 2006 sull'armonizzazione dei registri degli abitanti e di altri registri ufficiali di persone (Legge sull'armonizzazione dei registri, LArRa)"
 short: "LArRa"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2006-619-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-619-20220101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sull’armonizzazione dei registri degli abitanti<br>e di altr
 
 (Legge sull’armonizzazione dei registri, LArRa)
 
-del 23 giugno 2006 (Stato 1° gennaio 2021)
+del 23 giugno 2006 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 38 capoverso 1, 39 capoverso 1, 40 capoverso 2, 65 capoverso 2, 121 capoverso 1 e 122 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 23 novembre 2005[^2],
+visti gli articoli 38 capoverso 1, 39 capoverso 1, 40 capoverso 2, 65 capoverso 2, 121 capoverso 1 e 122 capoverso 1 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 23 novembre 2005[^2],
 
 decreta:
 
@@ -69,7 +69,7 @@ La presente legge si applica inoltre:
 Nella presente legge, le seguenti espressioni significano:
 
 - a. *registro degli abitanti:* registro gestito manualmente o elettronicamente dal Cantone o dal Comune, in cui sono iscritte tutte le persone che risiedono o dimorano nel Cantone o nel Comune;
-- b. *Comune di reside**n**za:*Comune in cui una persona risiede con l’intenzione di stabilirvisi durevolmente per costituirvi il centro della propria vita in modo riconoscibile agli occhi di terzi; una persona è considerata residente nel Comune in cui ha depositato il documento richiesto e può avere soltanto un Comune di residenza;
+- b. *Comune di residenza:*Comune in cui una persona risiede con l’intenzione di stabilirvisi durevolmente per costituirvi il centro della propria vita in modo riconoscibile agli occhi di terzi; una persona è considerata residente nel Comune in cui ha depositato il documento richiesto e può avere soltanto un Comune di residenza;
 - c. *Comune di soggiorno:* Comune in cui una persona dimora per un determinato scopo almeno per tre mesi consecutivi o per tre mesi sull’arco di un anno, senza l’intenzione di stabilirvisi durevolmente; il Comune in cui una persona dimora allo scopo di frequentarvi una scuola o in cui si trova l’istituto di educazione, l’ospizio, la casa di cura o lo stabilimento penitenziario in cui essa è collocata costituisce un Comune di soggiorno;
 - d. *economia domestica:* insieme di tutte le persone che vivono nella stessa abitazione;
 - e. *identificatore:* numero inespressivo e invariabile che funge da elemento funzionale per consentire l’identificazione univoca di una persona o di una cosa all’interno di un insieme di dati;
@@ -98,7 +98,7 @@ In relazione al gruppo di persone registrato, i registri devono essere attuali, 
 
 Per ogni persona residente o dimorante, i registri degli abitanti contengono almeno i dati sui seguenti identificatori e caratteristiche:
 
-- a. numero di assicurazione secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^10] sull’assicurazione per la vecchiaia e per i superstiti (LAVS);
+- a. numero AVS[^10] secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^11] sull’assicurazione per la vecchiaia e per i superstiti (LAVS);
 - b. numero del Comune secondo la classificazione dell’Ufficio federale e nome ufficiale del Comune;
 - c. identificatore dell’edificio in base al Registro federale degli edifici e delle abitazioni (REA) dell’Ufficio federale;
 - d. identificatore dell’abitazione in base al REA, economia domestica d’appartenenza e tipo di economia domestica;
@@ -142,7 +142,7 @@ I Cantoni designano un servizio ufficiale competente per il coordinamento, la re
 
 <sup>1</sup> I Cantoni emanano le norme necessarie affinché, nel caso di arrivi e partenze di abitanti, i dati di cui all’articolo 6 siano scambiati tra i registri degli abitanti.
 
-<sup>2</sup> Lo scambio ha luogo per via elettronica e in forma criptata. Il criptaggio avviene conformemente alla legge del 19 dicembre 2003[^11] sulla firma elettronica. Il Consiglio federale stabilisce le modalità dello scambio dei dati e le interfacce.
+<sup>2</sup> Lo scambio ha luogo per via elettronica e in forma criptata. Il criptaggio avviene conformemente alla legge del 19 dicembre 2003[^12] sulla firma elettronica. Il Consiglio federale stabilisce le modalità dello scambio dei dati e le interfacce.
 
 <sup>3</sup> La Confederazione mette a disposizione dei servizi ufficiali e delle autorità competenti una piattaforma informatica e di comunicazione per lo scambio dei dati.
 
@@ -169,7 +169,7 @@ I Cantoni emanano le norme necessarie affinché, su richiesta, nei casi in cui l
 
 ###### Art. 13
 
-<sup>1</sup> Gli organi che tengono i registri di cui all’articolo 2 capoverso 1 lettere a–d gestiscono il numero di assicurato conformemente all’articolo 50*c* LAVS[^12].
+<sup>1</sup> Gli organi che tengono i registri di cui all’articolo 2 capoverso 1 lettere a–d gestiscono il numero AVS conformemente all’articolo 50*c* LAVS[^13].
 
 <sup>2</sup> La gestione di altre caratteristiche è retta dalle disposizioni federali determinanti, nonché dai requisiti del catalogo di cui all’articolo 4 capoverso 4, a condizione che la caratteristica figuri nel catalogo.
 
@@ -183,7 +183,7 @@ I Cantoni emanano le norme necessarie affinché, su richiesta, nei casi in cui l
 
 <sup>2</sup> Per alleggerire l’onere delle persone interrogate nell’ambito delle rilevazioni, su richiesta i Cantoni e i Comuni mettono gratuitamente a disposizione dell’Ufficio federale i dati di cui all’articolo 7, eccetto che la legislazione cantonale ne escluda espressamente l’utilizzazione per scopi statistici. Il Consiglio federale stabilisce i dati necessari.
 
-<sup>3</sup> I dati sono trasmessi mediante supporto elettronico o in forma elettronica. Nel secondo caso, i dati devono essere criptati conformemente alla legge del 19 dicembre 2003[^13] sulla firma elettronica.
+<sup>3</sup> I dati sono trasmessi mediante supporto elettronico o in forma elettronica. Nel secondo caso, i dati devono essere criptati conformemente alla legge del 19 dicembre 2003[^14] sulla firma elettronica.
 
 <sup>4</sup> L’Ufficio federale disciplina, in collaborazione con i Cantoni, le condizioni tecniche generali della consegna dei dati, nonché la realizzazione delle interfacce.
 
@@ -207,11 +207,11 @@ I Cantoni emanano le norme necessarie affinché, su richiesta, nei casi in cui l
 
 ###### Art. 17 Comunicazione dei dati da parte dell’Ufficio federale per scopi di statistica, ricerca e pianificazione
 
-<sup>1</sup> Per permettere ai servizi di statistica e di ricerca della Confederazione come pure agli uffici statistici dei Cantoni e dei Comuni di effettuare elaborazioni statistiche, l’Ufficio federale comunica loro gratuitamente i dati, senza denominazioni personali e senza numeri d’assicurato, o consente loro di accedervi tramite procedura di richiamo.
+<sup>1</sup> Per permettere ai servizi di statistica e di ricerca della Confederazione come pure agli uffici statistici dei Cantoni e dei Comuni di effettuare elaborazioni statistiche, l’Ufficio federale comunica loro gratuitamente i dati, senza denominazioni personali e senza numero AVS, o consente loro di accedervi tramite procedura di richiamo.
 
 <sup>2</sup> L’Ufficio federale mette gratuitamente a disposizione degli uffici statistici dei Cantoni e dei Comuni, per l’esecuzione di rilevazioni statistiche, i dati di cui all’articolo 6 lettere a–h, j, k e m concernenti il loro territorio.
 
-<sup>3</sup> L’Ufficio federale può comunicare i dati, senza denominazioni personali e senza numeri d’assicurato, ad altri servizi ufficiali della Confederazione, dei Cantoni e dei Comuni, nonché a privati per scopi di statistica, ricerca e pianificazione.
+<sup>3</sup> L’Ufficio federale può comunicare i dati, senza denominazioni personali e senza numero AVS, ad altri servizi ufficiali della Confederazione, dei Cantoni e dei Comuni, nonché a privati per scopi di statistica, ricerca e pianificazione.
 
 <sup>4</sup> Al termine dei lavori, i destinatari di cui al capoverso 3 sono tenuti a restituire all’Ufficio federale i dati ricevuti o a confermargliene per scritto la distruzione. I dati possono essere trasmessi a terzi soltanto con l’approvazione scritta dell’Ufficio federale.
 
@@ -249,7 +249,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: <br>art. 1 a 5, 6, lett. b a u, 7 a 12, 13 cpv. 2 e 3, art. 14 a 23 e all. n. 4: 1° novembre 2006[^14]<br>art. 6 lett. a, 13 cpv. 1 e all. n. 1 a 3: 1° gennaio 2008[^15]
+Data dell’entrata in vigore: <br>art. 1 a 5, 6, lett. b a u, 7 a 12, 13 cpv. 2 e 3, art. 14 a 23 e all. n. 4: 1° novembre 2006[^15] <br>art. 6 lett. a, 13 cpv. 1 e all. n. 1 a 3: 1° gennaio 2008[^16]
 
 Allegato
 
@@ -259,7 +259,7 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^16]
+...[^17]
 
 [^1]: RS 101
 [^2]: FF 2006 397
@@ -270,10 +270,11 @@ Le leggi federali qui appresso sono modificate come segue:
 [^7]: RS 831.10
 [^8]: Introdotta dall’all. n. 1 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione) (RU 2011 4745; FF 2011 497). Nuovo testo giusta il n. II 1 della LF del 22 mar. 2019 (Riforma delle PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^9]: RS 210
-[^10]: RS 831.10
-[^11]: [RU 2004 5085, 2008 3437 II 55. RU 2016 4651 all. n.I]. Vedi ora la L del 18 mar. 2016 (RS 943.03).
-[^12]: RS 831.10
-[^13]: RS 943.03
-[^14]: DCF del 18 ott. 2006.
-[^15]: O del 21 nov. 2007 (RU 2007 6717).
-[^16]: La mod. può essere consultata alla RU 2006 4165.
+[^10]: Nuova espr. giusta l’all. n. 11 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^11]: RS 831.10
+[^12]: [RU 2004 5085, 2008 3437 II 55. RU 2016 4651 all. n.I]. Vedi ora la L del 18 mar. 2016 (RS 943.03).
+[^13]: RS 831.10
+[^14]: RS 943.03
+[^15]: DCF del 18 ott. 2006.
+[^16]: O del 21 nov. 2007 (RU 2007 6717).
+[^17]: La mod. può essere consultata alla RU 2006 4165.
