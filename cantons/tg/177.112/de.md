@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1665/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/2416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
 
 (RSV)
 
-vom 09.12.2003 (Stand 01.01.2020)
+vom 09.12.2003 (Stand 01.01.2022)
 
 # 1. Allgemeine Bestimmungen
 
@@ -45,10 +45,10 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind:
 
-- 1. Angestellte, die auf unbestimmte oder bestimmte Zeit in einem Dienstverhältnis beim Kanton stehen;
-- 2. die auf Amtsdauer gewählten Personen;
-- 3. Auszubildende, die eine Berufslehre nach den eidgenössischen und kantonalen Bestimmungen über das berufliche Bildungswesen und den Vorschriften der Berufsverbände absolvieren;
-- 4. Praktikantinnen und Praktikanten, die sich in der Regel während längstens zwei Jahren zur Vorbereitung oder Ergänzung ihrer Ausbildung im praktischen Berufseinsatz befinden.
+- 1. Angestellte, die auf unbestimmte oder bestimmte Zeit in einem Dienstverhältnis beim Kanton stehen
+- 2. die auf Amtsdauer gewählten Personen
+- 3. Auszubildende, die eine Berufslehre nach den eidgenössischen und kantonalen Bestimmungen über das berufliche Bildungswesen und den Vorschriften der Berufsverbände absolvieren
+- 4. Praktikantinnen und Praktikanten, die sich in der Regel während längstens zwei Jahren zur Vorbereitung oder Ergänzung ihrer Ausbildung im praktischen Berufseinsatz befinden
 
 ###### § 4 Voll- und Teilzeitbeschäftigte, Ein- oder Austritt während des Kalenderjahres
 
@@ -148,7 +148,9 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> Befristete Dienstverhältnisse sind insbesondere bei zeitlich eingrenzbaren Projekten, zur Überbrückung von ausserordentlichem Arbeitsanfall oder längerer Krankheitsabsenzen vorzusehen.
 
-<sup>3</sup> Ein befristetes Dienstverhältnis ist grundsätzlich insgesamt für längstens zwei Jahre zulässig. Eine Fortführung kann nur als unbefristetes Anstellungsverhältnis erfolgen und ergeht mittels Entscheid.
+<sup>3</sup> Vorbehältlich der saisonalen Anstellungen ist ein befristetes Dienstverhältnis grundsätzlich insgesamt für längstens zwei Jahre zulässig. Eine Fortführung kann nur als unbefristetes Anstellungsverhältnis erfolgen und ergeht mittels Entscheid. \*
+
+<sup>4</sup> Für bestimmte Bereiche und Funktionen, bei denen der Arbeitsanfall während bestimmter Monate im Jahr deutlich höher ist als in anderen Monaten, können mit Zustimmung des Departements saisonale Anstellungen bewilligt werden. Saisonale Anstellungen sind befristete Dienstverhältnisse mit einer Dauer von höchstens neun Monaten. Sie können wiederkehrend mit denselben Mitarbeiterinnen und Mitarbeitern besetzt werden. \*
 
 ###### § 15 Probezeit
 
@@ -172,15 +174,15 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>1</sup> Das Dienstverhältnis endet:
 
-- 1. durch Kündigung;
-- 2. mit Fristablauf bei einer befristeten Anstellung;
-- 3. im gegenseitigen Einvernehmen;
-- 4. \* mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder Krankheit im Sinne von § 20 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^3] unter Beachtung der Wiederherstellung;
-- 5. durch Altersrücktritt;
-- 6. mit der Vollendung des 65. Altersjahres;
-- 7. zufolge Nichtwiederwahl von auf Amtsdauer gewählten Personen;
-- 8. durch Entlassung von auf Amtsdauer gewählten Personen;
-- 9. mit dem Tod.
+- 1. durch Kündigung
+- 2. mit Fristablauf bei einer befristeten Anstellung
+- 3. im gegenseitigen Einvernehmen
+- 4. \* mit Ablauf der maximalen Lohnfortzahlung infolge Unfall oder Krankheit im Sinne von § 20 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals (BesVO)[^3]
+- 5. durch Altersrücktritt
+- 6. mit der Vollendung des 65. Altersjahres
+- 7. zufolge Nichtwiederwahl von auf Amtsdauer gewählten Personen
+- 8. durch Entlassung von auf Amtsdauer gewählten Personen
+- 9. mit dem Tod
 
 ###### § 18 Formvorschriften
 
@@ -198,15 +200,15 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> Unter Vorbehalt abweichender Regelungen kann ein Anstellungs- oder Praktikumsverhältnis nach Ablauf der Probezeit beidseitig auf das Ende eines Monats unter Einhaltung folgender Fristen aufgelöst werden:
 
-- 1. 1 Monat im 1. Dienstjahr;
-- 2. \* 3 Monate ab dem 2. Dienstjahr.
+- 1. 1 Monat im 1. Dienstjahr
+- 2. \* 3 Monate ab dem 2. Dienstjahr
 - 3. \* …
 
 ###### § 20 Kündigungsfristen und -termine im Besonderen
 
 <sup>1</sup> Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung richtet sich die Kündigungsfrist nach den insgesamt beim Kanton ununterbrochen geleisteten Dienstjahren.
 
-<sup>2</sup> Der Kündigungstermin gemäss § 19 Absatz 2 gilt nicht für Mitarbeiterinnen, die ihr Dienstverhältnis aufgrund von Schwangerschaft beziehungsweise Mutterschaft vor oder nach der Niederkunft künden.
+<sup>2</sup> Der Kündigungstermin gemäss § 19 Abs. 2 gilt nicht für Mitarbeiterinnen, die ihr Dienstverhältnis aufgrund von Schwangerschaft beziehungsweise Mutterschaft vor oder nach der Niederkunft künden.
 
 ###### § 21 Ordentliche Kündigung durch den Kanton
 
@@ -214,10 +216,10 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> Sachliche Gründe sind insbesondere:
 
-- 1. Aufhebung einer Stelle aus betrieblichen oder wirtschaftlichen Gründen;
-- 2. ungenügende Leistungen oder unbefriedigendes Verhalten;
-- 3. Verletzung gesetzlicher oder vereinbarter Pflichten;
-- 4. fehlende Eignung oder Wegfall beziehungsweise Nichterfüllen gesetzlicher oder vereinbarter Anstellungsvoraussetzungen.
+- 1. Aufhebung einer Stelle aus betrieblichen oder wirtschaftlichen Gründen
+- 2. ungenügende Leistungen oder unbefriedigendes Verhalten
+- 3. Verletzung gesetzlicher oder vereinbarter Pflichten
+- 4. fehlende Eignung oder Wegfall beziehungsweise Nichterfüllen gesetzlicher oder vereinbarter Anstellungsvoraussetzungen
 
 <sup>3</sup> Bevor eine Kündigung aufgrund ungenügender Leistungen oder unbefriedigenden Verhaltens ausgesprochen wird, ist in der Regel ein Standortgespräch zu führen und eine Frist zur positiven Veränderung anzusetzen.
 
@@ -239,6 +241,8 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> Jedes befristete Dienstverhältnis kann beidseitig unter Einhaltung der Kündigungsfristen und -termine für unbefristete Dienstverhältnisse oder bei Vorliegen eines wichtigen Grundes jederzeit fristlos aufgelöst werden.
 
+<sup>3</sup> Saisonale Anstellungen können vorbehältlich abweichender Regelung beidseitig unter Einhaltung einer Kündigungsfrist von einem Monat jeweils auf das Ende eines Monats aufgelöst werden. \*
+
 ###### § 24 Auflösung des Lehrverhältnisses
 
 <sup>1</sup> Die vorzeitige Beendigung eines Lehrverhältnisses richtet sich nach den Bestimmungen des Bundes und des Kantons über das berufliche Bildungswesen.
@@ -251,10 +255,11 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>1</sup> Der Kanton darf das Dienstverhältnis von Mitarbeiterinnen und Mitarbeitern während folgender Sperrfristen nicht kündigen:
 
-- 1. während schweizerischem obligatorischen Militär- oder Schutzdienst oder schweizerischem Zivildienst, sowie, sofern die Dienstleistung mehr als elf Kalendertage dauert, während vier Wochen vorher und nachher;
-- 2. während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung durch Unfall oder Krankheit ohne eigenes, mindestens grobfahrlässiges Verschulden, und zwar während längstens zwei Jahren beziehungsweise bis der Lohnfortzahlungsanspruch bei Krankheit und Unfall erlischt;
-- 3. während der Schwangerschaft und in den 16 Wochen nach der Niederkunft;
-- 4. während der Teilnahme an einer von einer Bundes-, Kantons- oder Gemeindebehörde angeordneten Dienstleistung für eine Hilfsaktion.
+- 1. während schweizerischem obligatorischen Militär- oder Schutzdienst oder schweizerischem Zivildienst, sowie, sofern die Dienstleistung mehr als elf Kalendertage dauert, während vier Wochen vorher und nachher
+- 2. während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung durch Unfall oder Krankheit ohne eigenes, mindestens grobfahrlässiges Verschulden, und zwar während längstens zwei Jahren beziehungsweise bis der Lohnfortzahlungsanspruch bei Krankheit und Unfall erlischt
+- 3. während der Schwangerschaft und in den 16 Wochen nach der Niederkunft
+- 4. \* während der Teilnahme an einer von einer Bundes-, Kantons- oder Gemeindebehörde angeordneten Dienstleistung für eine Hilfsaktion
+- 5. \* solange der Anspruch auf Betreuungsurlaub nach § 22b BesVO besteht, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist gemäss Art. 16p Abs. 2 des Bundesgesetzes über den Erwerbsersatz (EOG)[^6] zu laufen beginnt
 
 <sup>2</sup> Eine während einer solchen Sperrfrist ergangene Kündigung ist nichtig.
 
@@ -264,9 +269,9 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 26 Folgen bei missbräuchlicher oder ungerechtfertigter Kündigung
 
-<sup>1</sup> Bei missbräuchlicher oder ohne hinreichenden Grund ausgesprochener Kündigung gelten für die Folgen und die Verwirkung der Ansprüche die Bestimmungen des Schweizerischen Obligationenrechts[^6] sinngemäss.
+<sup>1</sup> Bei missbräuchlicher oder ohne hinreichenden Grund ausgesprochener Kündigung gelten für die Folgen und die Verwirkung der Ansprüche die Bestimmungen des Schweizerischen Obligationenrechts[^7] sinngemäss.
 
-<sup>2</sup> Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten sich nach den Bestimmungen des Gleichstellungsgesetzes[^7], wobei auch eine Entschädigung geltend gemacht werden kann.
+<sup>2</sup> Die Folgen einer diskriminierenden Kündigung aufgrund des Geschlechts richten sich nach den Bestimmungen des Gleichstellungsgesetzes[^8], wobei auch eine Entschädigung geltend gemacht werden kann.
 
 ###### § 27 Abgangsentschädigung in Härtefällen \*
 
@@ -290,9 +295,9 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 27a \* Sonderleistungen anstelle einer Abgangsentschädigung bei vorzeitiger Pensionierung
 
-<sup>1</sup> Tritt eine Mitarbeiterin oder ein Mitarbeiter im Einvernehmen mit dem Kanton nach Vollendung des 60. Altersjahres in den Ruhestand, kann anstelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassensparguthaben oder – alternativ oder kumulativ – eine Vorzusatzrente in der Höhe der Zusatzrente mit Alter 63 gemäss den Bestimmungen des Reglements der Pensionskasse Thurgau[^8] gewährt werden.
+<sup>1</sup> Tritt eine Mitarbeiterin oder ein Mitarbeiter im Einvernehmen mit dem Kanton nach Vollendung des 60. Altersjahres in den Ruhestand, kann anstelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassensparguthaben oder – alternativ oder kumulativ – eine Vorzusatzrente in der Höhe der Zusatzrente mit Alter 63 gemäss den Bestimmungen des Reglements der Pensionskasse Thurgau[^9] gewährt werden.
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten. Er kann insbesondere vorsehen, dass die Regelung gemäss Absatz 1 in Ausnahmefällen ab vollendetem 58. Altersjahr gewährt wird.
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten. Er kann insbesondere vorsehen, dass die Regelung gemäss Abs. 1 in Ausnahmefällen ab vollendetem 58. Altersjahr gewährt wird.
 
 ###### § 28 Sozialplan
 
@@ -314,7 +319,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 30 Beendigung zufolge Ausschöpfung des Leistungsanspruches bei Krankheit und Unfall \*
 
-<sup>1</sup> Sofern eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad nicht möglich ist, endet das Dienstverhältnis bei voller oder teilweiser Arbeitsunfähigkeit mit dem Erlöschen des maximalen Anspruchs auf Leistungen bei Krankheit und Unfall unter Berücksichtigung einer allfälligen Wiederherstellung. Es besteht kein Anspruch auf eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad. \*
+<sup>1</sup> Sofern eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad nicht möglich ist, endet das Dienstverhältnis bei voller oder teilweiser Arbeitsunfähigkeit mit dem Erlöschen des maximalen Anspruchs auf Leistungen bei Krankheit und Unfall. Es besteht kein Anspruch auf eine Weiterbeschäftigung mit reduziertem Beschäftigungsgrad. \*
 
 <sup>2</sup> Bei voraussichtlich andauernder Arbeitsunfähigkeit kann die Stelle in der Regel frühestens nach einem Jahr seit Eintritt der Arbeitsunfähigkeit unbefristet besetzt werden. Bei Wiedererlangung der Arbeitsfähigkeit ist diesfalls der Mitarbeiterin oder dem Mitarbeiter nach Möglichkeit eine andere, zumutbare Stelle zuzuweisen.
 
@@ -350,11 +355,11 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 34 Entlassung von auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter
 
-<sup>1</sup> Soweit nicht speziell geregelt, sind die §§ 18 bis 32 auf die Dienstverhältnisse der vom Regierungsrat auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter anwendbar.
+<sup>1</sup> Soweit nicht speziell geregelt, sind § 18 bis § 32 auf die Dienstverhältnisse der vom Regierungsrat auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter anwendbar.
 
-<sup>2</sup> Für die Dienstverhältnisse der vom Grossen Rat gewählten Mitarbeiterinnen und Mitarbeiter sind, sofern nichts abweichend geregelt ist, die §§ 27 bis 30 massgebend. Eine Entlassung vor Ablauf der Amtsdauer ist möglich, wenn ein Amt oder eine Stelle aus betrieblichen Gründen aufgehoben werden muss und eine interne Versetzung nicht möglich ist. Eine solche Entlassung ist mindestens drei Monate im Voraus anzuzeigen.
+<sup>2</sup> Für die Dienstverhältnisse der vom Grossen Rat gewählten Mitarbeiterinnen und Mitarbeiter sind, sofern nichts abweichend geregelt ist, § 27 bis § 30 massgebend. Eine Entlassung vor Ablauf der Amtsdauer ist möglich, wenn ein Amt oder eine Stelle aus betrieblichen Gründen aufgehoben werden muss und eine interne Versetzung nicht möglich ist. Eine solche Entlassung ist mindestens drei Monate im Voraus anzuzeigen.
 
-<sup>3</sup> Die Dienstverhältnisse der vom Volk gewählten Mitarbeiterinnen und Mitarbeiter können, sofern nichts abweichend geregelt ist, seitens des Kantons einzig in Anwendung von § 30 Absatz 1 vor Ablauf der Amtsdauer aufgelöst werden. Auf das Verantwortlichkeitsgesetz[^9] abgestützte Massnahmen bleiben vorbehalten.
+<sup>3</sup> Die Dienstverhältnisse der vom Volk gewählten Mitarbeiterinnen und Mitarbeiter können, sofern nichts abweichend geregelt ist, seitens des Kantons einzig in Anwendung von § 30 Abs. 1 vor Ablauf der Amtsdauer aufgelöst werden. Auf das Verantwortlichkeitsgesetz[^10] abgestützte Massnahmen bleiben vorbehalten.
 
 <sup>4</sup> Die vom Grossen Rat oder Regierungsrat auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter können auf ihr begründetes Gesuch hin vor Ablauf der Amtsdauer aus dem Staatsdienst entlassen werden, sofern dadurch keine wesentlichen Interessen des Staates beeinträchtigt werden. Das Gesuch ist unter Berücksichtigung der Kündigungsfristen gemäss § 19 einzureichen.
 
@@ -369,6 +374,14 @@ vom 09.12.2003 (Stand 01.01.2020)
 <sup>2</sup> Der Kanton sorgt durch geeignete Massnahmen für ihren Schutz gegen psychische und physische Belästigung am Arbeitsplatz, insbesondere gegen sexuelle Belästigung, Mobbing und Diskriminierung.
 
 <sup>3</sup> Bei Verdacht auf Belästigung, Mobbing oder Diskriminierung haben die Leiterinnen und Leiter der Ämter, Anstalten und Gerichte auf Hinweis der Betroffenen den Vorwürfen nachzugehen und geeignete Massnahmen in die Wege zu leiten. Es besteht ein Anspruch auf Unterstützung sowie Beratung durch vom Kanton bezeichnete Beratungspersonen und durch das Personalamt gemäss den Weisungen des Regierungsrates.
+
+###### § 35a \* Case Management
+
+<sup>1</sup> Der Kanton unterstützt gesundheitlich beeinträchtigte Mitarbeiterinnen und Mitarbeiter mit geeigneten Massnahmen im Rahmen des Case Managements. Für das Case Management ist das Personalamt zuständig.
+
+<sup>2</sup> Ein Case Management wird in der Regel auf Antrag der vorgesetzten Stelle geprüft bei längeren oder wiederholt auftretenden krankheits- oder unfallbedingten Abwesenheiten, krankheits- oder unfallbedingter verminderter Leistungsfähigkeit oder festgestellten Anzeichen von Suchtverhalten.
+
+<sup>3</sup> Im Rahmen der Treuepflicht sind die betroffenen Mitarbeiterinnen und Mitarbeiter zur Teilnahme und Mitwirkung am Case Management verpflichtet. Die unbegründete Verweigerung der Teilnahme oder Mitwirkung führt zur Kürzung oder Sistierung der Leistungen des Kantons.
 
 ###### § 36 Rechtliche Unterstützung
 
@@ -388,7 +401,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>3</sup> Nach dem Austritt einer Mitarbeiterin oder eines Mitarbeiters bewahren die zuständigen Stellen die notwendigen Personendaten gemäss den gesetzlichen Bestimmungen während der festgelegten Dauer auf. Danach werden sie vorbehältlich der Bestimmungen über die Archivierung vernichtet.
 
-<sup>4</sup> Im Übrigen sind die Bestimmungen des Gesetzes über den Datenschutz[^10] anwendbar.
+<sup>4</sup> Im Übrigen sind die Bestimmungen des Gesetzes über den Datenschutz[^11] anwendbar.
 
 ###### § 38 Rechte bezüglich Personendaten
 
@@ -400,17 +413,17 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 39 Besoldung
 
-<sup>1</sup> Die Besoldung, einschliesslich Zulagen, richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^11] sowie den Vollzugsbestimmungen des Regierungsrates[^12].
+<sup>1</sup> Die Besoldung, einschliesslich Zulagen, richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^12] sowie den Vollzugsbestimmungen des Regierungsrates[^13].
 
 ## 5.4. Personalvorsorge
 
 ###### § 40 Vorsorge für Alter, Invalidität und Tod
 
-<sup>1</sup> Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod richtet sich nach dem Reglement des Regierungsrates für die Pensionskasse des Thurgauischen Staatspersonals[^13].
+<sup>1</sup> Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod richtet sich nach dem Reglement des Regierungsrates für die Pensionskasse des Thurgauischen Staatspersonals[^14].
 
 ###### § 41 Unfallversicherung
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung[^14] gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind gemäss den Bestimmungen des Bundesgesetzes über die Unfallversicherung[^15] gegen Berufs- und Nichtberufsunfall sowie gegen Berufskrankheit versichert.
 
 <sup>2</sup> Für die Versicherung gegen Nichtberufsunfälle haben die Mitarbeiterinnen und Mitarbeiter einen persönlichen Prämienanteil zu leisten.
 
@@ -420,11 +433,11 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>1</sup> Den Mitarbeiterinnen und Mitarbeitern steht pro Kalenderjahr folgender Ferienanspruch zu:
 
-- 1. \* 30 Arbeitstage während der Ausbildungszeit, längstens jedoch bis zum vollendeten 25. Altersjahr. Vorbehalten bleibt die Verwendung von fünf Ferientagen innerhalb der Ausbildungszeit für das obligatorische Lehrlingslager oder für gleichwertige Veranstaltungen gemäss den Richtlinien des Personalamtes;
-- 2. \* 27 Arbeitstage bis und mit dem Kalenderjahr, in welchem das 20. Altersjahr vollendet wird;
-- 3. \* 23 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr vollendet wird;
-- 4. \* 27 Arbeitstage bis zum Kalenderjahr, in welchem das 59. Altersjahr vollendet wird;
-- 5. 30 Arbeitstage ab dem Kalenderjahr, in welchem das 60. Altersjahr vollendet wird.
+- 1. \* 30 Arbeitstage während der Ausbildungszeit, längstens jedoch bis zum vollendeten 25. Altersjahr. Vorbehalten bleibt die Verwendung von fünf Ferientagen innerhalb der Ausbildungszeit für das obligatorische Lehrlingslager oder für gleichwertige Veranstaltungen gemäss den Richtlinien des Personalamtes
+- 2. \* 27 Arbeitstage bis und mit dem Kalenderjahr, in welchem das 20. Altersjahr vollendet wird
+- 3. \* 23 Arbeitstage bis zum Kalenderjahr, in welchem das 49. Altersjahr vollendet wird
+- 4. \* 27 Arbeitstage bis zum Kalenderjahr, in welchem das 59. Altersjahr vollendet wird
+- 5. 30 Arbeitstage ab dem Kalenderjahr, in welchem das 60. Altersjahr vollendet wird
 
 ###### § 43 Ferienbezug
 
@@ -456,7 +469,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>1</sup> Übersteigt der Arbeitsausfall wegen obligatorischen Militär- oder Schutzdienstes oder schweizerischen Zivildienstes, Krankheit, Nichtberufsunfalls oder bezahlten Urlaubes im gleichen Kalenderjahr oder bei zusammenhängendem Arbeitsausfall über den Jahreswechsel hinaus 90 Kalendertage beziehungsweise 120 Kalendertage bei Schwangerschaft und Mutterschaft, so wird der Ferienanspruch anteilsmässig gekürzt. Gekürzt wird die 90 beziehungsweise 120 Kalendertage übersteigende Anzahl Tage.
 
-<sup>2</sup> Die Abwesenheiten sind zusammenzuzählen und in ganze Tage umzurechnen. Als Ausnahme gilt, dass Abwesenheiten, die vor der Niederkunft einer Mitarbeiterin eingetreten sind, nicht mit dem Schwangerschafts- und Mutterschaftsurlaub zusammengezählt werden.
+<sup>2</sup> Die Abwesenheiten sind zusammenzuzählen und in ganze Tage umzurechnen. Als Ausnahme gilt, dass Abwesenheiten, die vor der Niederkunft einer Mitarbeiterin eingetreten sind, nicht mit dem Schwangerschafts- und Mutterschaftsurlaub zusammengezählt werden. Abwesenheiten infolge eines Vaterschaftsurlaubs oder eines Betreuungsurlaubs gemäss § 22b BesVO werden bei der Ferienkürzung nicht berücksichtigt. \*
 
 <sup>3</sup> Übersteigen unbezahlte Urlaube 30 Kalendertage pro Kalenderjahr, wird der Ferienanspruch anteilsmässig gekürzt.
 
@@ -464,7 +477,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 47 Urlaub allgemein
 
-<sup>1</sup> Als Urlaub gilt jede aus anderen Gründen als Ferien, Krankheit, Unfall, Schwangerschaft und Niederkunft oder obligatorischem Militär- oder Schutzdienst sowie schweizerischem Zivildienst bewilligte Dienstabwesenheit.
+<sup>1</sup> Als Urlaub gilt jede aus anderen Gründen als Ferien, Krankheit, Unfall, Schwangerschaft und Niederkunft, Vaterschaft oder obligatorischem Militär- oder Schutzdienst sowie schweizerischem Zivildienst bewilligte Dienstabwesenheit. Abwesenheiten zur Betreuung eines gesundheitlich schwer beeinträchtigten minderjährigen Kindes im Sinne von § 22b BesVO gelten ebenfalls nicht als Urlaub. \*
 
 <sup>2</sup> Durch den Urlaub wird das Dienstverhältnis nicht unterbrochen.
 
@@ -494,7 +507,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 - 1. Eigene Hochzeit:
 - 2. Hochzeit eines eigenen oder eines Stiefkindes:
-- 3. \* Geburt eines eigenen Kindes:
+- 3. \* …
 - 4. Adoption eines Kindes:
 - 5. Wohnungswechsel:
 - 6. Orientierungstag über Militär-, Schutz- und Zivildienst:
@@ -513,17 +526,31 @@ vom 09.12.2003 (Stand 01.01.2020)
   -  Grosseltern:
   -  Arbeitskollegin/Arbeitskollege (Begräbnis):
 
-<sup>2</sup> Für die Organisation der Pflege eines eigenen oder eines Stiefkindes und die Pflege während der Organisationsphase besteht pro Ereignis Anspruch auf bis zu zwei Tage bezahlter Urlaub; nach Ablauf dieser zwei Tage besteht für die weitere Pflege Anspruch auf unbezahlten Urlaub. Auf Verlangen ist ein ärztliches Zeugnis über die Pflegebedürftigkeit des Kindes vorzuweisen.
+<sup>2</sup> Für die Betreuung eines eigenen Kindes oder eines Stiefkindes mit gesundheitlicher Beeinträchtigung besteht pro Ereignis Anspruch auf bis zu drei Tage bezahlten Urlaub; nach Ablauf dieser drei Tage besteht für die weitere Betreuung Anspruch auf unbezahlten Urlaub. \*
 
-<sup>3</sup> Bei ausreichender Begründung kann bezahlter Urlaub über das in Absatz 1 vorgesehene Mass hinaus gewährt werden.
+<sup>2<sup>bis</sup></sup> Für die Betreuung eines weiteren Familienmitglieds oder der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher Beeinträchtigung besteht ein Anspruch auf bis zu drei Tage bezahlten Urlaub pro Ereignis und höchstens zehn Tage pro Jahr. \*
+
+<sup>3</sup> Bei ausreichender Begründung kann bezahlter Urlaub über das in Abs. 1 vorgesehene Mass hinaus gewährt werden.
+
+###### § 50a \* Vaterschaftsurlaub
+
+<sup>1</sup> Kann der Vaterschaftsurlaub gemäss § 22a BesVO infolge Krankheit oder Unfall nicht bezogen werden, besteht Anspruch auf Nachgewährung, sofern ein Arztzeugnis vorgelegt wird.
+
+<sup>2</sup> Der Vaterschaftsurlaub ist bis zum Austritt zu beziehen. Es erfolgt keine Verlängerung des Dienstverhältnisses um nicht bezogene Urlaubstage.
+
+###### § 50b \* Betreuungsurlaub
+
+<sup>1</sup> Wird der Betreuungsurlaub gemäss § 22b BesVO am Stück bezogen, führen Ausfälle zufolge Krankheit oder Unfall, Urlaube sowie Feier- und öffentliche Ruhetage nicht zu einer Unterbrechung des Betreuungsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
+
+<sup>2</sup> Erfolgt der Bezug des Betreuungsurlaubs tageweise, besteht Anspruch auf Nachgewährung der Urlaubstage, die aufgrund von Krankheit oder Unfall nicht angetreten werden konnten. Es ist ein Artzeugnis vorzulegen.
 
 ###### § 51 Unbezahlter Urlaub
 
 <sup>1</sup> Liegt der Urlaubsgrund vorwiegend im Interesse der Mitarbeiterin oder des Mitarbeiters, kann unbezahlter Urlaub bis zu einer Dauer von zwölf Monaten gewährt werden.
 
-<sup>2</sup> Der Anspruch auf unbezahlten Urlaub von Mitarbeiterinnen nach der Niederkunft richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^15] sowie den Vollzugsbestimmungen des Regierungsrates[^16].
+<sup>2</sup> Der Anspruch auf unbezahlten Urlaub von Mitarbeiterinnen nach der Niederkunft richtet sich nach der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^16] sowie den Vollzugsbestimmungen des Regierungsrates[^17].
 
-<sup>3</sup> Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er längstens während 12 Monaten, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen nach Massgabe der Vorgaben der Pensionskasse des Staatspersonals[^17] kompensiert werden.
+<sup>3</sup> Bei unbezahltem Urlaub leistet der Arbeitgeber seinen Beitragsanteil an die Sparversicherung bis zu einem Monat weiter. Die Risikobeiträge leistet er längstens während 12 Monaten, wenn die Beiträge arbeitnehmerseitig auch bezahlt werden. Die fehlenden Sparbeiträge können durch freiwillige Einlagen nach Massgabe der Vorgaben der Pensionskasse des Staatspersonals[^18] kompensiert werden.
 
 ## 5.6. Mitarbeiterbeurteilung und Förderung
 
@@ -539,16 +566,17 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>5</sup> Die Potenzialbeurteilung dient einer gezielten Förderung der Mitarbeiterinnen und Mitarbeiter.
 
-###### § 53 Beurteilungsprädikate
+###### § 53 Qualifikationen \*
 
-<sup>1</sup> Es werden folgende vier Beurteilungsprädikate eingesetzt: \*
+<sup>1</sup> Für die Leistungs- und Gesamtbeurteilung werden folgende fünf Qualifikationen eingesetzt: \*
 
-- 1. \* «A»: Die Anforderungen wurden sehr gut erfüllt;
-- 2. \* «B»: Die Anforderungen wurden gut erfüllt;
-- 3. «C»: Die Anforderungen wurden teilweise erfüllt;
-- 4. «D»: Die Anforderungen wurden nicht erfüllt.
+- 1. \* «sehr gut erfüllt»
+- 2. \* «gut erfüllt»
+- 3. \* «erfüllt»
+- 4. \* «teilweise erfüllt»
+- 5. \* «nicht erfüllt»
 
-<sup>2</sup> Wurden die Anforderungen in jeder Beziehung herausragend erfüllt, wird das Prädikat «A» mit dem Zusatzprädikat «A+» ergänzt. \*
+<sup>2</sup> … \*
 
 ###### § 54 Vorgehen bei Uneinigkeit
 
@@ -574,8 +602,8 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> An den Kosten der freiwilligen Weiterbildung kann sich der Kanton je nach seinem Interesse beteiligen durch:
 
-- 1. gänzliche oder teilweise Lohnfortzahlung bei Dienstausfall;
-- 2. gänzliche oder teilweise Übernahme der übrigen Kosten, namentlich der Kurskosten, Prüfungsgebühren und Spesen.
+- 1. gänzliche oder teilweise Lohnfortzahlung bei Dienstausfall
+- 2. gänzliche oder teilweise Übernahme der übrigen Kosten, namentlich der Kurskosten, Prüfungsgebühren und Spesen
 
 ###### § 57 Verfahren zur Kostenübernahme
 
@@ -590,12 +618,12 @@ vom 09.12.2003 (Stand 01.01.2020)
 <sup>2</sup> Die Pflichtzeit beginnt nach Abschluss der Weiterbildung. Sie ist abhängig von der Höhe der Aufwendungen des Kantons:
 
 - 1. Aufwendungen des Kantons
-  -  bis Fr. 5 000.-
-  -  Fr. 5 001.- bis Fr. 15 000.-
-  -  Fr. 15 001.- bis Fr. 30 000.-
-  -  über Fr. 30 000.-
+  -  bis Fr. 5'000
+  -  Fr. 5'001 bis Fr. 15'000
+  -  Fr. 15'001 bis Fr. 30'000
+  -  über Fr. 30'000
 
-<sup>3</sup> Als Aufwendungen des Kantons gelten die Kosten gemäss § 56 Absatz 2. Die Kosten für die Lohnfortzahlung bei Dienstausfall berechnen sich aufgrund der Grundbesoldung und allfälliger Funktionszulagen.
+<sup>3</sup> Als Aufwendungen des Kantons gelten die Kosten gemäss § 56 Abs. 2. Die Kosten für die Lohnfortzahlung bei Dienstausfall berechnen sich aufgrund der Grundbesoldung und allfälliger Funktionszulagen.
 
 <sup>4</sup> Die Pflichtzeit wird durch unbezahlte Urlaube von über 30 Tagen unterbrochen. \*
 
@@ -603,7 +631,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 59 Rückzahlungspflicht
 
-<sup>1</sup> Bei selbst verschuldetem Nichtantritt und Abbruch der Weiterbildung sowie im Falle der Auflösung des Dienstverhältnisses während der Weiterbildung sind die vom Kanton zugesprochenen Leistungen an die freiwillige Weiterbildung unabhängig von deren Höhe in vollem Umfang zurückzuerstatten. \*
+<sup>1</sup> Bei selbst verschuldetem Nichtantritt und Abbruch der Weiterbildung sowie im Falle der Auflösung des Dienstverhältnisses während der Weiterbildung sind die vom Kanton zugesprochenen Leistungen an die freiwillige und die obligatorische Weiterbildung unabhängig von deren Höhe in vollem Umfang zurückzuerstatten. \*
 
 <sup>2</sup> Bei Austritt aus dem Dienstverhältnis mit dem Kanton vor Ablauf der Pflichtzeit besteht eine anteilsmässige Rückzahlungspflicht für die nicht geleisteten Monate. Bei einer Änderung des Beschäftigungsgrades wird die Pflichtzeit anteilsmässig bis maximal 48 Monate angepasst. \*
 
@@ -619,7 +647,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> Auf ihr besonderes Verlangen hat sich das Zeugnis auf Angaben über die Art und Dauer des Dienstverhältnisses zu beschränken.
 
-<sup>3</sup> Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen des Schweizerischen Obligationenrechts[^18].
+<sup>3</sup> Der Anspruch auf ein Lehrzeugnis richtet sich nach den Bestimmungen des Schweizerischen Obligationenrechts[^19].
 
 # 6. Pflichten der Mitarbeiterinnen und Mitarbeiter
 
@@ -691,7 +719,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 65a \* Kaderarbeitszeit
 
-<sup>1</sup> Für die Leiterinnen und Leiter der Generalsekretariate, Ämter, Anstalten und Betriebe sowie für die Präsidentinnen und Präsidenten der Bezirksgerichte, des Zwangsmassnahmengerichts und der Kindes- und Erwachsenenschutzbehörden gilt das Modell der Kaderarbeitszeit. Sie sind von der Erfassung der Arbeitszeit befreit. Sie können keine Mehrstunden und Überstunden geltend machen.
+<sup>1</sup> Für die Leiterinnen und Leiter der Generalsekretariate, Ämter, Anstalten und Betriebe, die Kantonsärztin und den Kantonsarzt, die Kantonsapothekerin und den Kantonsapotheker, die Kantonsveterinärin und den Kantonsveterinär sowie für die Präsidentinnen und Präsidenten der Bezirksgerichte, des Zwangsmassnahmengerichts und der Kindes- und Erwachsenenschutzbehörden gilt das Modell der Kaderarbeitszeit. Sie sind von der Erfassung der Arbeitszeit befreit. Sie können keine Mehrstunden und Überstunden geltend machen. \*
 
 <sup>2</sup> Anstelle des Anspruchs auf Kompensation von Mehrstunden und Überstunden werden ihnen jeweils am Ende eines Kalenderjahres 42 Stunden auf ein Langzeitkonto gutgeschrieben.
 
@@ -737,13 +765,13 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> Bei der Ausgestaltung der Arbeitszeit sind folgende Grundsätze zu beachten:
 
-- 1. die Arbeitszeit ist auf fünf Arbeitstage zu verteilen, wobei Samstag und Sonntag arbeitsfrei sind;
-- 2. die Zeit zwischen 06.30 und 19.00 Uhr gilt als Tagesrahmen, innerhalb welchem die Arbeitsleistung zu erbringen ist;
-- 3. die Ansprechzeiten sind jeweils von Montag bis Freitag von 8.00 bis 11.30 Uhr und von 13.30 bis 17.00 Uhr zu gewährleisten;
-- 4. bei einer Arbeitsleistung von mehr als sechs Stunden ist eine nicht zur Arbeitszeit zu rechnende Pause von mindestens 30 Minuten einzuhalten;
-- 5. für weitere Pausen können pro Halbtag höchstens 15 Minuten an die Arbeitszeit angerechnet werden.
+- 1. die Arbeitszeit ist auf fünf Arbeitstage zu verteilen, wobei Samstag und Sonntag arbeitsfrei sind
+- 2. die Zeit zwischen 06.30 und 19.00 Uhr gilt als Tagesrahmen, innerhalb welchem die Arbeitsleistung zu erbringen ist
+- 3. die Ansprechzeiten sind jeweils von Montag bis Freitag von 8.00 bis 11.30 Uhr und von 13.30 bis 17.00 Uhr zu gewährleisten
+- 4. bei einer Arbeitsleistung von mehr als sechs Stunden ist eine nicht zur Arbeitszeit zu rechnende Pause von mindestens 30 Minuten einzuhalten
+- 5. für weitere Pausen können pro Halbtag höchstens 15 Minuten an die Arbeitszeit angerechnet werden
 
-<sup>3</sup> Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter, Anstalten und Gerichte können in begründeten Fällen für einzelne Betriebe oder Mitarbeiterinnen und Mitarbeiter Ausnahmen von den Regeln in Absatz 2 vorsehen.
+<sup>3</sup> Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter, Anstalten und Gerichte können in begründeten Fällen für einzelne Betriebe oder Mitarbeiterinnen und Mitarbeiter Ausnahmen von den Regeln in Abs. 2 vorsehen.
 
 ###### § 71 Anrechenbare Arbeitszeit
 
@@ -757,7 +785,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 72 Feier- und öffentliche Ruhetage
 
-<sup>1</sup> Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes über die öffentlichen Ruhetage[^19] werden an die Arbeitszeit angerechnet, sofern sie nicht auf Samstage oder Sonntage fallen.
+<sup>1</sup> Feier- und öffentliche Ruhetage gemäss § 1 Ziff. 2 und Ziff. 3 des Gesetzes über die öffentlichen Ruhetage[^20] werden an die Arbeitszeit angerechnet, sofern sie nicht auf Samstage oder Sonntage fallen.
 
 <sup>2</sup> Vor Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr und vor Karfreitag sowie Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor 1. Mai, 1. August und 24. Dezember. \*
 
@@ -771,7 +799,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>1</sup> Als Arbeitsort gilt grundsätzlich der Ort, an welchem sich die Dienststelle der Mitarbeiterinnen und Mitarbeiter befindet.
 
-<sup>2</sup> Wenn es die betrieblichen Bedürfnisse zulassen, kann Telearbeit bewilligt werden. Das Personalamt erlässt Richtlinien.
+<sup>2</sup> Wenn es die betrieblichen Bedürfnisse zulassen, kann ortsunabhängiges Arbeiten bewilligt werden. Das Personalamt erlässt Richtlinien. \*
 
 ## 6.4. Nebenbeschäftigungen, öffentliche Ämter
 
@@ -807,7 +835,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 77 Ausstandspflicht
 
-<sup>1</sup> Die Ausstandspflicht der Mitarbeiterinnen und Mitarbeiter richtet sich, soweit keine anderen Erlasse anwendbar sind, nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^20].
+<sup>1</sup> Die Ausstandspflicht der Mitarbeiterinnen und Mitarbeiter richtet sich, soweit keine anderen Erlasse anwendbar sind, nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^21].
 
 ###### § 78 Verbot zur Annahme von Geschenken und anderen Vorteilen
 
@@ -835,7 +863,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 83 Verantwortlichkeit
 
-<sup>1</sup> Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Gesetz über die Verantwortlichkeit[^21], soweit keine anderen Erlasse anwendbar sind.
+<sup>1</sup> Die vermögens- und strafrechtliche Verantwortlichkeit der Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Gesetz über die Verantwortlichkeit[^22], soweit keine anderen Erlasse anwendbar sind.
 
 <sup>2</sup> Die disziplinarische Verantwortlichkeit der auf Amtsdauer gewählten Personen richtet sich nach dem Gesetz über die Verantwortlichkeit.
 
@@ -847,11 +875,11 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 ###### § 85 Rechtsschutz
 
-<sup>1</sup> Soweit diese Verordnung nichts Abweichendes regelt, richtet sich der Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz über die Verwaltungsrechtspflege[^22].
+<sup>1</sup> Soweit diese Verordnung nichts Abweichendes regelt, richtet sich der Rechtsschutz betreffend personalrechtlicher Entscheide nach dem Gesetz über die Verwaltungsrechtspflege[^23].
 
 # 9. Schlussbestimmungen
 
-###### § 86 ...[^23]
+###### § 86 ...[^24]
 
 ###### § 87 \* Übergangsrecht
 
@@ -875,9 +903,7 @@ vom 09.12.2003 (Stand 01.01.2020)
 
 <sup>2</sup> Kündigungen, welche nach Inkrafttreten der vorliegenden Verordnung und vor dem 1. Juli 2014 ausgesprochen werden, richten sich nach bisherigem Recht. \*
 
-###### § 89 Inkraftsetzung
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. Juni 2004 in Kraft.
+###### § 89 …
 
 ABl. 50/2003
 
@@ -890,9 +916,15 @@ ABl. 50/2003
 | § 4a | 16.01.2006 | 01.01.2006 | eingefügt | ABl. 3/2006 |
 | § 6 Abs. 1 | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
 | § 8 Abs. 2 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
+| § 14 Abs. 3 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 14 Abs. 4 | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
 | § 17 Abs. 1, 4. | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
+| § 17 Abs. 1, 4. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 19 Abs. 2, 2. | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 19 Abs. 2, 3. | 19.11.2013 | 01.01.2014 | aufgehoben | ABl. 47/2013 |
+| § 23 Abs. 3 | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
+| § 25 Abs. 1, 4. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 25 Abs. 1, 5. | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
 | § 25 Abs. 4 | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 27 | 28.11.2017 | 01.01.2018 | Titel geändert | ABl. 48/2017 |
 | § 27 Abs. 1, 1. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
@@ -907,25 +939,43 @@ ABl. 50/2003
 | Titel 4.6. | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 30 | 16.01.2006 | 01.01.2006 | Titel geändert | ABl. 3/2006 |
 | § 30 Abs. 1 | 19.11.2019 | 01.01.2020 | geändert | ABl. 47/2019 |
+| § 30 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 31 Abs. 1 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 32 Abs. 2 | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 32 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | ABl. 48/2017 |
 | § 35 Abs. 1 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
+| § 35a | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
 | § 36 Abs. 1 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 42 Abs. 1, 1. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 1. | 19.11.2013 | 01.01.2014 | geändert | ABl. 47/2013 |
 | § 42 Abs. 1, 2. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 3. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 4. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
+| § 46 Abs. 2 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 47 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 49 Abs. 3 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 50 Abs. 1, 3. | 25.09.2018 | 01.01.2019 | geändert | ABl. 39/2018 |
+| § 50 Abs. 1, 3. | 30.11.2021 | 01.01.2022 | aufgehoben | ABl. 48/2021 |
+| § 50 Abs. 2 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 50 Abs. 2<sup>bis</sup> | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
+| § 50a | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
+| § 50b | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
+| § 53 | 30.11.2021 | 01.01.2022 | Titel geändert | ABl. 48/2021 |
 | § 53 Abs. 1 | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
+| § 53 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 53 Abs. 1, 1. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
+| § 53 Abs. 1, 1. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 53 Abs. 1, 2. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
+| § 53 Abs. 1, 2. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 53 Abs. 1, 3. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 53 Abs. 1, 4. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 53 Abs. 1, 5. | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
 | § 53 Abs. 2 | 15.03.2016 | 01.01.2018 | eingefügt | ABl. 39/2016 |
+| § 53 Abs. 2 | 30.11.2021 | 01.01.2022 | aufgehoben | ABl. 48/2021 |
 | § 58 Abs. 4 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 58 Abs. 5 | 23.11.2010 | 01.01.2011 | eingefügt | ABl. 47/2010 |
 | § 59 Abs. 1 | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
+| § 59 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 59 Abs. 2 | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
 | § 59 Abs. 3 | 16.01.2006 | 01.01.2006 | geändert | ABl. 3/2006 |
 | § 59 Abs. 4 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
@@ -933,7 +983,9 @@ ABl. 50/2003
 | § 64a | 13.12.2011 | 01.01.2012 | eingefügt | ABl. 51/2011 |
 | § 65 Abs. 1 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 65a | 25.09.2012 | 01.01.2013 | eingefügt | ABl. 40/2012 |
+| § 65a Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 72 Abs. 2 | 25.09.2018 | 01.01.2019 | geändert | ABl. 39/2018 |
+| § 73 Abs. 2 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 74 Abs. 1<sup>bis</sup> | 19.11.2013 | 01.01.2014 | eingefügt | ABl. 47/2013 |
 | § 87 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 88a | 16.01.2006 | 01.01.2006 | eingefügt | ABl. 3/2006 |
@@ -945,21 +997,22 @@ ABl. 50/2003
 [^3]: RB 177.22
 [^4]: RB 170.1
 [^5]: SR 220
-[^6]: SR 220
-[^7]: SR 151.1
-[^8]: RB 177.42
-[^9]: RB 170.3
-[^10]: RB 170.7
-[^11]: RB 177.22
-[^12]: RB 177.223
-[^13]: Jetzt Reglement der Pensionskasse Thurgau; RB 177.42.
-[^14]: SR 832.20
-[^15]: RB 177.22
-[^16]: RB 177.223
-[^17]: Jetzt Pensionskasse Thurgau.
-[^18]: SR 220
-[^19]: RB 822.9
-[^20]: RB 170.1
-[^21]: RB 170.3
-[^22]: RB 170.1
-[^23]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl. 2006, Seite 128 ff.; ABl. 2007, Seite 2636 f.
+[^6]: SR 834.1
+[^7]: SR 220
+[^8]: SR 151.1
+[^9]: RB 177.42
+[^10]: RB 170.3
+[^11]: RB 170.7
+[^12]: RB 177.22
+[^13]: RB 177.223
+[^14]: Heute: Pensionskassenreglement (R PKTG; RB 177.42)
+[^15]: SR 832.20
+[^16]: RB 177.22
+[^17]: RB 177.223
+[^18]: Heute: Pensionskasse Thurgau
+[^19]: SR 220
+[^20]: RB 822.9
+[^21]: RB 170.1
+[^22]: RB 170.3
+[^23]: RB 170.1
+[^24]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl. 2006, Seite 128 ff.; ABl. 2007, Seite 2636 f.
