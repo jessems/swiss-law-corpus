@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.172"
 title: "Verordnung des Kirchenrates zur Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.172/versions/1778/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.172/versions/2422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18529"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Kirchenrates zur Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden
 
-vom 24.02.2010 (Stand 01.01.2020)
+vom 24.02.2010 (Stand 01.01.2022)
 
 # 1. Statistische Grundlagen
 
@@ -42,9 +42,9 @@ Die Statistik „Mitgliederzahlen der Kirchgemeinden“ wird vom Kirchenrat aufg
 
 ###### § 4 Genehmigte Bauten und Renovationen
 
-<sup>1</sup> Als „genehmigte Bauten und Renovationen“ gelten Investitionen in Gebäude, die vom Kirchenrat vor deren Ausführung genehmigt worden sind und für die eine Investitionsrechnung erstellt worden ist.
+<sup>1</sup> Als «genehmigte Bauten und Renovationen» gelten Investitionen in Gebäude, die vom Kirchenrat vor der Genehmigung des Baukredits durch die Kirchgemeinde genehmigt worden sind und für die eine Investitionsrechnung erstellt worden ist. \*
 
-<sup>2</sup> Ist bei Beschlussfassung und Ausführung noch nicht absehbar, dass die Gemeinde baubeitragsberechtigt werden könnte, hat das Genehmigungsverfahren nachträglich zu erfolgen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Baubeiträge können nur an Bauten und Renovationen für jene Gebäude entrichtet werden, die gemäss Rechnungswesenverordnung[^1] im Verwaltungsvermögen zu führen sind.
 
@@ -75,6 +75,16 @@ Die Statistik „Mitgliederzahlen der Kirchgemeinden“ wird vom Kirchenrat aufg
 - 4. Nachweis der Schulden und der daraus resultierenden Zinsbelastung;
 - 5. Zusammenstellung der auf Kirchgemeindegebiet bestehenden Gesamtsteuerfüsse;
 - 6. Hinweise auf allfällige weitere anstehende dringende Bauvorhaben.
+
+###### § 7a \* Kirchenrätliche Baukommission
+
+<sup>1</sup> Die kirchenrätliche Kommission gemäss § 8 Abs. 3 der Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden[^2] beurteilt die Gesuche um Baubeiträge zu Handen des Kirchenrates im Blick auf die Notwendigkeit, die Finanzierbarkeit und die Beachtung von ästhetischen, kirchlich-praktischen, denkmalpflegerischen und ökologischen Gesichtspunkten der eingereichten Projekte.
+
+<sup>2</sup> Sie kann auch zur Beratung von Kirchgemeinden beigezogen werden im Blick auf Projekte, die nicht beitragsberechtigt sind.
+
+<sup>3</sup> Sie besteht aus 3-5 Mitgliedern. Für besondere Aufgaben wie Expertisen betreffend Glocken oder Orgeln kann sie Fachleute zuziehen.
+
+<sup>4</sup> Der Kirchenrat bezeichnet eine Fachperson, die nach einheitlichen Kriterien die ortsübliche Miete der Privaträume von Pfarrhäusern ermittelt. Wenn diese Person nicht Mitglied der Kommission ist, kann sie für fachliche Fragen betreffend Bauvorhaben bei Pfarrhäusern zugezogen werden.
 
 ###### § 8 Verwendung der Baubeiträge
 
@@ -111,6 +121,10 @@ Die Statistik „Mitgliederzahlen der Kirchgemeinden“ wird vom Kirchenrat aufg
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 24.02.2010 | 01.01.2011 | Erstfassung | 9/2010 |
+| § 4 Abs. 1 | 30.06.2021 | 01.01.2022 | geändert | 29/2021 |
+| § 4 Abs. 2 | 30.06.2021 | 01.01.2022 | aufgehoben | 29/2021 |
 | § 6 Abs. 1 | 28.05.2019 | 01.01.2020 | geändert | 23/2019 |
+| § 7a | 30.06.2021 | 01.01.2022 | eingefügt | 29/2021 |
 
 [^1]: RB 187.191
+[^2]: RB 187.171
