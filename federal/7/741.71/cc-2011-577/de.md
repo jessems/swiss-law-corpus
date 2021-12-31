@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/577"
 title: "Bundesgesetz vom 19. März 2010 über die Abgabe für die Benützung von Nationalstrassen (Nationalstrassenabgabegesetz, NSAG)"
 short: "NSAG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2011-577-20200101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-577-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Abgabe für die Benützung <br>von Nationalstrassen
 
 (Nationalstrassenabgabegesetz, NSAG)
 
-vom 19. März 2010 (Stand am 1. Januar 2020)
+vom 19. März 2010 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -98,7 +98,7 @@ Sie gilt als entwertet, wenn sie:
 
 ###### Art. 9 Zuständigkeit für die Abgabeerhebung
 
-<sup>1</sup> Die Eidgenössische Zollverwaltung (Zollverwaltung) gibt die Vignette heraus. Sie erhebt die Abgabe an der Grenze und im Ausland.
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) gibt die Vignette heraus. Es erhebt die Abgabe an der Grenze und im Ausland.[^6]
 
 <sup>2</sup> Die Kantone erheben die Abgabe im Landesinnern.
 
@@ -106,7 +106,7 @@ Sie gilt als entwertet, wenn sie:
 
 ###### Art. 10
 
-<sup>1</sup> Der Reinertrag der Abgabe wird nach den Bestimmungen des Bundesgesetzes vom 22. März 1985[^6] über die Verwendung der zweckgebundenen Mineralölsteuer verwendet.
+<sup>1</sup> Der Reinertrag der Abgabe wird nach den Bestimmungen des Bundesgesetzes vom 22. März 1985[^7] über die Verwendung der zweckgebundenen Mineralölsteuer verwendet.
 
 <sup>2</sup> Als Reinertrag gilt der Ertrag nach Abzug der Aufwandsentschädigungen gemäss Artikel 19.
 
@@ -116,10 +116,10 @@ Sie gilt als entwertet, wenn sie:
 
 Zur Durchsetzung der Abgabe führen Kontrollen durch:
 
-- a. die Zollverwaltung an der Grenze;
+- a. das BAZG[^8] an der Grenze;
 - b. die Kantone im Landesinnern.
 
-###### Art. 12[^7] Sicherheitsleistung
+###### Art. 12[^9] Sicherheitsleistung
 
 Bestreitet eine Person, die nicht in der Schweiz Wohnsitz hat, bei einer Kontrolle die Abgabepflicht oder bezahlt sie die Abgabe nicht sofort, so muss sie die entsprechenden Beträge hinterlegen oder eine andere angemessene Sicherheit leisten.
 
@@ -133,27 +133,27 @@ Bestreitet eine Person, die nicht in der Schweiz Wohnsitz hat, bei einer Kontrol
 
 # 7. Abschnitt: Strafbestimmungen
 
-###### Art. 14 Vergehen und Übertretungen[^8]
+###### Art. 14 Vergehen und Übertretungen[^10]
 
 <sup>1</sup> Wer entgegen den Artikeln 3–5, 7 und 8 vorsätzlich oder fahrlässig mit einem Fahrzeug eine abgabepflichtige Nationalstrasse benützt oder die Vignette vorschriftswidrig verwendet, wird mit einer Busse von 200 Franken bestraft.
 
-<sup>2</sup> …[^9]
+<sup>2</sup> ...[^11]
 
-<sup>3</sup> Artikel 245 des Strafgesetzbuchs[^10] ist anwendbar.
+<sup>3</sup> Artikel 245 des Strafgesetzbuchs[^12] ist anwendbar.
 
-###### Art. 15[^11] Strafverfolgung durch die Zollverwaltung
+###### Art. 15[^13] Strafverfolgung durch das BAZG
 
-<sup>1</sup> Die Zollverwaltung verfolgt und beurteilt Übertretungen, die sie in ihrem Zuständigkeitsbereich feststellt (Art. 11 Bst. a). Verstösse gegen Artikel 245 des Strafgesetzbuchs[^12] werden von den Kantonen verfolgt und beurteilt.
+<sup>1</sup> Das BAZG verfolgt und beurteilt Übertretungen, die es in seinem Zuständigkeitsbereich feststellt (Art. 11 Bst. a). Verstösse gegen Artikel 245 des Strafgesetzbuchs[^14] werden von den Kantonen verfolgt und beurteilt.
 
-<sup>2</sup> Für das Verfahren der Zollverwaltung gilt das Ordnungsbussengesetz vom 18. März 2016[^13].
+<sup>2</sup> Für das Verfahren des BAZG gilt das Ordnungsbussengesetz vom 18. März 2016[^15].
 
-<sup>3</sup> Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder wird die Busse nicht innerhalb von 30 Tagen bezahlt, so verfolgt und beurteilt die Zollverwaltung die Übertretung nach dem Bundesgesetz vom 22. März 1974[^14] über das Verwaltungsstrafrecht.
+<sup>3</sup> Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder wird die Busse nicht innerhalb von 30 Tagen bezahlt, so verfolgt und beurteilt das BAZG die Übertretung nach dem Bundesgesetz vom 22. März 1974[^16] über das Verwaltungsstrafrecht.
 
 ###### Art. 16 Strafverfolgung durch die Kantone
 
 <sup>1</sup> Die Kantone verfolgen Übertretungen, die sie in ihrem Zuständigkeitsbereich feststellen (Art. 11 Bst. b).
 
-<sup>2</sup> und <sup>3</sup> …[^15]
+<sup>2</sup> und <sup>3</sup> ...[^17]
 
 <sup>4</sup> Der Bussenertrag fällt den Kantonen zu.
 
@@ -169,13 +169,13 @@ Die Strafverfolgung und die Strafe für Übertretungen verjähren in drei Jahren
 
 <sup>2</sup> Er kann völkerrechtliche Vereinbarungen abschliessen über die grenzüberschreitende Zusammenarbeit mit ausländischen Behörden zur Durchsetzung der Abgabe.
 
-<sup>3</sup> Das Eidgenössische Finanzdepartement kann die Kontrolle und die Strafverfolgung im Ordnungsbussenverfahren durch Vertrag ganz oder teilweise Dritten übertragen.[^16]
+<sup>3</sup> Das Eidgenössische Finanzdepartement kann die Kontrolle und die Strafverfolgung im Ordnungsbussenverfahren durch Vertrag ganz oder teilweise Dritten übertragen.[^18]
 
-<sup>4</sup> Die Zollverwaltung und die Kantone können die Abgabeerhebung durch Vertrag ganz oder teilweise Dritten übertragen.
+<sup>4</sup> Das BAZG und die Kantone können die Abgabeerhebung durch Vertrag ganz oder teilweise Dritten übertragen.
 
 ###### Art. 19 Aufwandsentschädigung
 
-Die Zollverwaltung, die Kantone und beauftragte Dritte erhalten eine Aufwandsentschädigung. Diese wird vom Eidgenössischen Finanzdepartement festgelegt.
+Das BAZG, die Kantone und beauftragte Dritte erhalten eine Aufwandsentschädigung. Diese wird vom Eidgenössischen Finanzdepartement festgelegt.
 
 ###### Art. 20 Referendum und Inkrafttreten
 
@@ -183,22 +183,24 @@ Die Zollverwaltung, die Kantone und beauftragte Dritte erhalten eine Aufwandsent
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Dezember 2011[^17]
+Inkrafttreten: 1. Dezember 2011[^19]
 
 [^1]: SR 101
 [^2]: BBl 2008 1337
 [^3]: Fassung gemäss Anhang Ziff. II 6 des BG vom 30. Sept. 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr, in Kraft seit 1. Jan. 2020 (AS 2017 6825; BBl 2015 2065).
 [^4]: BBl 2017 7807
 [^5]: SR 641.81
-[^6]: SR 725.116.2
-[^7]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^8]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^9]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^10]: SR 311.0
-[^11]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020, Abs. 1 seit 1. Jan. 2018 (AS 2017 6559; BBl 2015 959).
+[^6]: Fassung gemäss Ziff. I 27 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^7]: SR 725.116.2
+[^8]: Ausdruck gemäss Ziff. I 27 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^10]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^11]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
 [^12]: SR 311.0
-[^13]: SR 314.1
-[^14]: SR 313.0
-[^15]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^16]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^17]: BRB vom 24. Aug. 2011
+[^13]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020, Abs. 1 seit 1. Jan. 2018 (AS 2017 6559; BBl 2015 959).
+[^14]: SR 311.0
+[^15]: SR 314.1
+[^16]: SR 313.0
+[^17]: Aufgehoben durch Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^18]: Fassung gemäss Anhang Ziff. II 2 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^19]: BRB vom 24. Aug. 2011

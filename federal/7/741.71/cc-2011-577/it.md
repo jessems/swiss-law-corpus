@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/577"
 title: "Legge federale del 19 marzo 2010 concernente la tassa per l'utilizzazione delle strade nazionali (Legge sul contrassegno stradale, LUSN)"
 short: "LUSN"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2011-577-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/577/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-577-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la tassa per l’utilizzazione<br>delle strade naz
 
 (Legge sul contrassegno stradale, LUSN)
 
-del 19 marzo 2010 (Stato 1° gennaio 2020)
+del 19 marzo 2010 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -98,7 +98,7 @@ Il contrassegno è considerato annullato se:
 
 ###### Art. 9 Competenza per la riscossione della tassa
 
-<sup>1</sup> Il contrassegno è rilasciato dall’Amministrazione federale delle dogane (Amministrazione delle dogane). Essa riscuote la tassa al confine e all’estero.
+<sup>1</sup> Il contrassegno è rilasciato dall’Ufficio federale delle dogane (UDSC). Esso riscuote la tassa al confine e all’estero.[^6]
 
 <sup>2</sup> I Cantoni riscuotono la tassa all’interno del Paese.
 
@@ -106,7 +106,7 @@ Il contrassegno è considerato annullato se:
 
 ###### Art. 10
 
-<sup>1</sup> Il prodotto netto della tassa è utilizzato secondo le disposizioni della legge federale del 22 marzo 1985[^6] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
+<sup>1</sup> Il prodotto netto della tassa è utilizzato secondo le disposizioni della legge federale del 22 marzo 1985[^7] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
 
 <sup>2</sup> Il prodotto netto è il prodotto dopo deduzione dei compensi di cui all’articolo 19.
 
@@ -116,10 +116,10 @@ Il contrassegno è considerato annullato se:
 
 Ai fini dell’applicazione della tassa eseguono controlli:
 
-- a. l’Amministrazione delle dogane al confine;
+- a. l’UDSC[^8] al confine;
 - b. i Cantoni all’interno del Paese.
 
-###### Art. 12[^7] Prestazione di garanzia
+###### Art. 12[^9] Prestazione di garanzia
 
 Le persone non domiciliate in Svizzera che, durante un controllo, contestano l’assoggettamento o non pagano immediatamente la tassa devono depositare gli importi corrispondenti oppure fornire un’altra garanzia appropriata.
 
@@ -133,27 +133,27 @@ Le persone non domiciliate in Svizzera che, durante un controllo, contestano l�
 
 # Sezione 7: Disposizioni penali
 
-###### Art. 14 Delitti e contravvenzioni[^8]
+###### Art. 14 Delitti e contravvenzioni[^10]
 
 <sup>1</sup> Chiunque, in violazione degli articoli 3–5, 7 e 8, utilizza intenzionalmente o per negligenza, al volante di un veicolo, una strada nazionale assoggettata alla tassa o utilizza il contrassegno in modo non conforme alle prescrizioni è punito con una multa di 200 franchi.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^11]
 
-<sup>3</sup> è applicabile l’articolo 245 del codice penale[^10].
+<sup>3</sup> è applicabile l’articolo 245 del codice penale[^12].
 
-###### Art. 15[^11] Perseguimento penale da parte dell’Amministrazione delle dogane
+###### Art. 15[^13] Perseguimento penale da parte dell’UDSC
 
-<sup>1</sup> L’Amministrazione delle dogane persegue e giudica le contravvenzioni che rientrano nella sua sfera di competenza (art. 11 lett. a). Le violazioni dell’articolo 245 del Codice penale[^12] sono perseguite e giudicate dai Cantoni.
+<sup>1</sup> L’UDSC persegue e giudica le contravvenzioni che rientrano nella sua sfera di competenza (art. 11 lett. a). Le violazioni dell’articolo 245 del Codice penale[^14] sono perseguite e giudicate dai Cantoni.
 
-<sup>2</sup> La procedura dinnanzi all’Amministrazione delle dogane è retta dalla legge del 18 marzo 2016[^13] sulle multe disciplinari.
+<sup>2</sup> La procedura dinnanzi all’UDSC è retta dalla legge del 18 marzo 2016[^15] sulle multe disciplinari.
 
-<sup>3</sup> Se il contravventore rifiuta la procedura della multa disciplinare o non paga la multa entro 30 giorni, l’Amministrazione delle dogane persegue e giudica la contravvenzione conformemente alla legge federale del 22 marzo 1974[^14] sul diritto penale amministrativo.
+<sup>3</sup> Se il contravventore rifiuta la procedura della multa disciplinare o non paga la multa entro 30 giorni, l’UDSC persegue e giudica la contravvenzione conformemente alla legge federale del 22 marzo 1974[^16] sul diritto penale amministrativo.
 
 ###### Art. 16 Perseguimento penale da parte dei Cantoni
 
 <sup>1</sup> I Cantoni perseguono le contravvenzioni che rientrano nella loro sfera di competenza (art. 11 lett. b).
 
-<sup>2</sup> e <sup>3</sup> ... [^15]
+<sup>2</sup> e <sup>3</sup> ... [^17]
 
 <sup>4</sup> Il provento delle multe è devoluto ai Cantoni.
 
@@ -169,13 +169,13 @@ Il perseguimento penale delle contravvenzioni e la pena si prescrivono in tre an
 
 <sup>2</sup> Il Consiglio federale può stipulare accordi internazionali sulla collaborazione transfrontaliera con autorità estere ai fini dell’applicazione della tassa.
 
-<sup>3</sup> Il Dipartimento federale delle finanze può delegare interamente o parzialmente a terzi, mediante contratto, il controllo e il perseguimento penale nella procedura della multa disciplinare.[^16]
+<sup>3</sup> Il Dipartimento federale delle finanze può delegare interamente o parzialmente a terzi, mediante contratto, il controllo e il perseguimento penale nella procedura della multa disciplinare.[^18]
 
-<sup>4</sup> L’Amministrazione delle dogane e i Cantoni possono delegare interamente o parzialmente a terzi, mediante contratto, la riscossione della tassa.
+<sup>4</sup> L’UDSC e i Cantoni possono delegare interamente o parzialmente a terzi, mediante contratto, la riscossione della tassa.
 
 ###### Art. 19 Compenso
 
-L’Amministrazione delle dogane, i Cantoni e i terzi incaricati ricevono un compenso per le loro prestazioni. Il compenso è fissato dal Dipartimento federale delle finanze.
+L’UDSC, i Cantoni e i terzi incaricati ricevono un compenso per le loro prestazioni. Il compenso è fissato dal Dipartimento federale delle finanze.
 
 ###### Art. 20 Referendum ed entrata in vigore
 
@@ -183,22 +183,24 @@ L’Amministrazione delle dogane, i Cantoni e i terzi incaricati ricevono un com
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° dicembre 2011[^17]
+Data dell'entrata in vigore: 1° dicembre 2011[^19]
 
 [^1]: RS 101
 [^2]: FF 2008 1151
 [^3]: Nuovo testo giusta l’all. n. II 6 della LF del 30 set. 2016 concernente il Fondo per le strade nazionali e il traffico d’agglomerato, in vigore dal 1° gen. 2020 (RU 2017 6825; FF 2015 1717).
 [^4]: FF 2017 6695
 [^5]: RS 641.81
-[^6]: RS 725.116.2
-[^7]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^8]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^9]: Abrogato dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^10]: RS 311.0
-[^11]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020, il cpv. 1 dal 1° gen. 2018 (RU 2017 6559, 2019 527; FF 2015 869).
+[^6]: Nuovo testo giusta il n. I 27 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^7]: RS 725.116.2
+[^8]: Nuova espr. giusta il n. I 27 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^10]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^11]: Abrogato dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
 [^12]: RS 311.0
-[^13]: RS 314.1
-[^14]: RS 313.0
-[^15]: Abrogati dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^16]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^17]: DFC del 24 ago. 2011.
+[^13]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020, il cpv. 1 dal 1° gen. 2018 (RU 2017 6559, 2019 527; FF 2015 869).
+[^14]: RS 311.0
+[^15]: RS 314.1
+[^16]: RS 313.0
+[^17]: Abrogati dall’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^18]: Nuovo testo giusta l’all. n. II 2 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^19]: DFC del 24 ago. 2011.
