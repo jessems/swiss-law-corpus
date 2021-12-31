@@ -4,22 +4,22 @@ sr: "811.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/20"
 title: "Verordnung vom 13. Dezember 2019 über das Register der Gesundheitsberufe (Registerverordnung GesBG)"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/20/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2020-20-20200201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/20/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-20-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 811.216
 
-Verordnung<br>über das Register der Gesundheitsberufe
+Verordnung <br>über das Register der Gesundheitsberufe
 
 (Registerverordnung GesBG)
 
-vom 13. Dezember 2019 (Stand am 1. Februar 2020)
+vom 13. Dezember 2019 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 23 Absatz 3, 24 Absatz 4, 26 Absatz 5 und 28 Absatz 2 <br>des Gesundheitsberufegesetzes vom 30. September 2016[^1] (GesBG),
+gestützt auf die Artikel 23 Absatz 3, 24 Absatz 4, 26 Absatz 5 und 28 Absatz 2 des Gesundheitsberufegesetzes vom 30. September 2016[^1] (GesBG),
 
 verordnet:
 
@@ -61,7 +61,7 @@ Das SRK trägt die folgenden Daten zu Gesundheitsfachpersonen in das Gesundheits
 - b. Geburtsdatum und Geschlecht;
 - c. Korrespondenzsprache;
 - d. Nationalitäten;
-- e. Versichertennummer nach Artikel 50*e*Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^2] über die Alters- und Hinterlassenenversicherung;
+- e. AHV-Nummer[^2];
 - f. inländische Bildungsabschlüsse nach Artikel 12 Absatz 2 GesBG mit Ausstellungsdatum und -land;
 - g. anerkannte ausländische Bildungsabschlüsse nach Artikel 10 Absatz 1 GesBG mit Ausstellungsdatum und -land sowie dem Anerkennungsdatum;
 - h. nachgeprüfte ausländische Bildungsabschlüsse nach Artikel 15 Absatz 1 GesBG mit Ausstellungsdatum und -land sowie dem Nachprüfungsdatum;
@@ -106,7 +106,7 @@ Sie können zudem folgende Angaben eintragen:
 
 Sie tragen zu den 90-Tage-Dienstleistungserbringerinnen und ‑erbringern nach Artikel 15 GesBG folgende Daten ein:
 
-- a. die Meldungen von Dienstleistungserbringerinnen und -erbringern nach Artikel 15 GesBG;
+- a. die Meldungen von Dienstleistungserbringerinnen und ‑erbringern nach Artikel 15 GesBG;
 - b. das Datum der Meldung;
 - c. die Tatsache, dass die Dienstleistungserbringerin oder der -erbringer die 90 Tage im entsprechenden Kalenderjahr ausgeschöpft hat;
 - d. die Angaben nach den Absätzen 1 Buchstabe d und 6 Buchstaben c–g.
@@ -190,7 +190,7 @@ Die öffentlich zugänglichen Daten aus dem Gesundheitsberuferegister werden fol
 
 <sup>1</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 26 Absatz 1 GesBG muss elektronisch innerhalb des Gesundheitsberuferegisters gestellt werden.
 
-<sup>2</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 26 Absatz 2 GesBG kann in Papierform oder per E-Mail gestellt werden.
+<sup>2</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 26 Absatz 2 GesBG kann in Papierform oder per E‑Mail gestellt werden.
 
 <sup>3</sup> Das SRK gibt den zuständigen Behörden die beantragten besonders schützenswerten Personendaten nach Artikel 5 Absatz 6 über eine sichere Verbindung bekannt.
 
@@ -277,7 +277,7 @@ Anhang
 |---|---|
 | B | Änderungsantrag, lesen |
 | C | Lesen |
-| D | Melden, Änderungsantrag per E-Mail |
+| D | Melden, Änderungsantrag per E‑Mail |
 | S | Melden via eine sichere Verbindung von besonders schützenswerten Personendaten nach Art. 5 Abs. 6, elektronischer Änderungsantrag, elektronischer Antrag auf Auskunft über besonders schützenswerte Personendaten, die durch einen anderen Kanton verfügt wurden |
 | I | Öffentlich zugänglich im Abrufverfahren |
 | O | Öffentlich zugänglich auf Anfrage |
@@ -296,9 +296,9 @@ Anhang
 | BFS | Bundesamt für Statistik |
 | Refdata | Stiftung Refdata |
 
-|  | Datenfelder Gesundheitsberuferegister | Inhalt und Zugriff |  |  | Verantwortlicher Datenlieferant |  |  |  |  |  |  |
+|  | Datenfelder <br>Gesundheitsberuferegister | Inhalt und Zugriff | Verantwortlicher Datenlieferant |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  | Inhalt | Öffentlich zugänglich via Abrufverfahren (Internet) | Öffentlich zugängliche Daten (auf Anfrage) | BAG | SRK | Refdata | BFS | Kantone | Hochschulen | Höhere Fachschulen |
+|  |  | Inhalt | Öffentlich zugänglich <br>via Abrufverfahren <br>(Internet) | Öffentlich zugängliche Daten <br>(auf Anfrage) | BAG | SRK | Refdata | BFS | Kantone | Hochschulen | Höhere Fachschulen |
 | 1 | Personenstammdaten |  |  |  |  |  |  |  |  |  |  |
 | 1.1 | Vornamen, Name | X | I |  | C | A | B | B | B | D | D |
 | 1.2 | Frühere Namen | X | I |  | C | A | B | B | B | D | D |
@@ -307,7 +307,7 @@ Anhang
 | 1.5 | Geschlecht | X | I |  | C | A | B | B | B | D | D |
 | 1.6 | Korrespondenzsprache | X |  | O | C | A | B | B | B | D | D |
 | 1.7 | Nationalitäten | X | I |  | C | A | B | B | B | D | D |
-| 1.8 | Versichertennummer der AHV | X |  |  | C | A |  |  | B |  |  |
+| 1.8 | AHV-Nummer | X |  |  | C | A |  |  | B |  |  |
 | 1.9 | Personen-Identifikationsnummer (GLN) | X | I |  | C | B | A | C | B |  |  |
 | 1.10 | Unternehmensidentifikationsnummer (UID) | X | I |  | C | B | B | A | B |  |  |
 | 1.11 | Registrierungsnummer-SRK | Y | I |  | C | A | B | B | B |  |  |
@@ -357,7 +357,7 @@ Anhang
 | 5.10 | Disziplinarmassnahmen nach Art. 25 Abs. 1 GesBG gestützt auf kantonales Recht mit Grund und Datum des Entscheids | X |  |  | C | C |  |  | S |  |  |
 
 [^1]: SR 811.21
-[^2]: SR 831.10
+[^2]: Ausdruck gemäss Anhang Ziff. II 30 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^3]: SR 414.20
 [^4]: GLN steht für Global Location Number.
 [^5]: SR 172.041.1
