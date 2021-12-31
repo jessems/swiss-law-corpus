@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/1890/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.1/versions/2691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 23.02.1981 (Stand 01.01.2018)
+vom 23.02.1981 (Stand 01.01.2022)
 
 # 1. Abschnitt: Geltungsbereich und Begriffe
 
@@ -131,7 +131,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 12a \* Amtshilfe
 
-<sup>1</sup> Die Behörden im Sinne von § 1 Absatz 1 Ziffern 1 und 3 sind zu gegenseitiger Amtshilfe verpflichtet, soweit nichts anderes bestimmt ist.
+<sup>1</sup> Die Behörden im Sinne von § 1 Abs. 1 Ziff. 1 und Ziff. 3 sind zu gegenseitiger Amtshilfe verpflichtet, soweit nichts anderes bestimmt ist.
 
 ###### § 13 Rechtliches Gehör
 
@@ -177,7 +177,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 - 2. die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt;
 - 3. das Erkenntnis;
 - 4. die Kostenregelung;
-- 5. den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe von Frist und Instanz;
+- 5. \* den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe von Frist und Instanz sowie bei Beschwerden auf allfällige Ausnahmen von den Gerichtsferien;
 - 6. die Bezeichnung der Adressaten;
 - 7. die Daten des Entscheides und des Versandes;
 - 8. die erforderlichen Unterschriften.
@@ -255,7 +255,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 27 Ordnungsbussen
 
-<sup>1</sup> Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand verletzt, kann mit einer Ordnungsbusse bis zu 1 000 Franken bestraft werden.
+<sup>1</sup> Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand verletzt, kann mit einer Ordnungsbusse bis zu Fr. 1'000 bestraft werden.
 
 # 3. Abschnitt: Rechtsschutz in Verwaltungsstreitsachen
 
@@ -305,7 +305,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 <sup>1</sup> Der Grosse Rat wählt die Mitglieder des Verwaltungsgerichtes und aus deren Mitte den Präsidenten und den Vizepräsidenten sowie die ordentlichen Ersatzmitglieder. \*
 
-<sup>2</sup> Das Verwaltungsgericht stellt den Gerichtsschreiber und das Kanzleipersonal an. Die Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals[^5] findet sinngemäss Anwendung. \*
+<sup>2</sup> Das Verwaltungsgericht stellt den Gerichtsschreiber und das Kanzleipersonal an. Die Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^5] findet sinngemäss Anwendung. \*
 
 <sup>3</sup> Personalrechtliche Streitigkeiten beurteilt das Obergericht als einzige Instanz im Beschwerdeverfahren. \*
 
@@ -407,7 +407,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 45 Frist und Form
 
-<sup>1</sup> Die Rekursschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Rekursinstanz unterzeichnet und im Doppel einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. \*
+<sup>1</sup> Die Rekursschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage desselben bei der Rekursinstanz unterzeichnet in je einem Exemplar für die Rekursinstanz und die Beteiligten einzureichen. Der Rekurs muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. \*
 
 <sup>2</sup> Rechtsschriften dürfen nicht unleserlich, ungebührlich, unverständlich, übermässig weitschweifig oder in einer anderen Sprache als der Amtssprache verfasst sein. \*
 
@@ -475,9 +475,22 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 54 \* Verwaltungsgericht
 
-<sup>1</sup> Unter Vorbehalt der Zuständigkeit des Grossen Rates und des Regierungsrates gemäss § 55 können alle Entscheide der für die Handelsregisterführung verantwortlichen Amtsstelle, der Rekursinstanzen, der Enteignungskommission und der Departemente mit Beschwerde beim Verwaltungsgericht angefochten werden, sofern nicht das Bundesrecht die Beschwerde an das Bundesgericht, das Bundesverwaltungsgericht oder eine andere Bundesbehörde zulässt, der Entscheid nicht aufgrund eines Gesetzes endgültig oder die Weiterzugsmöglichkeit ausdrücklich ausgeschlossen ist. \*
+<sup>1</sup> Mit Beschwerde beim Verwaltungsgericht können Entscheide der folgenden Behörden angefochten werden: \*
 
-<sup>2</sup> Personalrechtliche Entscheide des Regierungsrates und des Obergerichtes im Sinne von § 42 Absatz 1 können mit Beschwerde beim Verwaltungsgericht angefochten werden. § 42 Absatz 2 ist analog anwendbar.
+- 1. \* Amtsstelle, die für die Handelsregisterführung verantwortlich ist
+- 2. \* Zwangsmassnahmengericht im Bereich der ausländerrechtlichen Zwangsmassnahmen, wobei der Beschwerde keine aufschiebende Wirkung zukommt
+- 3. \* Rekursinstanzen
+- 4. \* Enteignungskommission
+- 5. \* Departemente.
+
+<sup>1<sup>bis</sup></sup> Die Beschwerde ist ausgeschlossen, wenn \*
+
+- 1. das Bundesrecht die direkte Beschwerde an das Bundesgericht, das Bundesverwaltungsgericht oder eine andere Bundesbehörde zulässt
+- 2. der Entscheid endgültig ist
+- 3. eine Beschwerde an den Regierungsrat gemäss § 55 erhoben werden kann
+- 4. der Grosse Rat zuständig ist.
+
+<sup>2</sup> Personalrechtliche Entscheide des Regierungsrates und des Obergerichtes im Sinne von § 42 Abs. 1 können mit Beschwerde beim Verwaltungsgericht angefochten werden. § 42 Abs. 2 ist analog anwendbar.
 
 <sup>3</sup> Entscheide des Grossen Rates im Bereich der Bürgerrechtsgesetzgebung können mit Beschwerde beim Verwaltungsgericht angefochten werden. \*
 
@@ -485,7 +498,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 <sup>1</sup> Soweit nicht das Bundesrecht die Beschwerde an das Bundesverwaltungsgericht oder eine andere Bundesbehörde vorsieht, können beim Regierungsrat mit Beschwerde angefochten werden: \*
 
-- 1. \* Entscheide gemäss § 45 Absatz 2 Ziffern 2 und 3 des Gesetzes über das Stimm- und Wahlrecht[^9];
+- 1. \* Entscheide gemäss § 45 Abs. 2 Ziff. 2 und Ziff. 3 des Gesetzes über das Stimm- und Wahlrecht (StWG)[^9];
 - 2. Entscheide des Departementes gemäss dem Gesetz über die Kulturförderung und die Kulturpflege[^10];
 - 3. Entscheide der Departemente über den Finanzausgleich und über Beiträge des Staates an Gemeinden und andere öffentlich-rechtliche Körperschaften;
 - 4. Entscheide der Departemente über Beiträge an Private, auf die kein Rechtsanspruch besteht;
@@ -519,7 +532,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 57 Frist und Form
 
-<sup>1</sup> Die Beschwerdeschrift ist innert 20 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage oder genauer Bezeichnung desselben bei der Beschwerdeinstanz unterzeichnet und im Doppel einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. \*
+<sup>1</sup> Die Beschwerdeschrift ist innert 30 Tagen seit der Eröffnung des angefochtenen Entscheides unter Beilage desselben bei der Beschwerdeinstanz unterzeichnet in je einem Exemplar für die Beschwerdeinstanz und die Beteiligten einzureichen. Die Beschwerde muss einen Antrag und eine Begründung enthalten sowie die Beweismittel aufführen. Akten sind nummeriert und mit einem Aktenverzeichnis einzureichen. \*
 
 <sup>2</sup> Rechtsschriften dürfen nicht unleserlich, ungebührlich, unverständlich, übermässig weitschweifig oder in einer anderen Sprache als der Amtssprache verfasst sein. \*
 
@@ -533,13 +546,11 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 59 Verfahrensleitung und Instruktion
 
-<sup>1</sup> Der Präsident oder ein von ihm als Instruktionsrichter bestimmtes Mitglied des Verwaltungsgerichtes leitet das Vorverfahren und trifft die vorsorglichen Massnahmen.
+<sup>1</sup> Ein Mitglied des Verwaltungsgerichtes leitet das Vorverfahren und trifft die vorsorglichen Massnahmen. \*
 
 <sup>2</sup> Der Instruktionsrichter kann Beweise abnehmen, soweit nicht die Beweisabnahme durch das Gericht angezeigt ist.
 
-<sup>3</sup> Zeugeneinvernahmen und Parteibefragungen haben in der Regel vor dem Gericht zu erfolgen. \*
-
-<sup>4</sup> … \*
+<sup>3–4</sup> … \*
 
 ###### § 60 Beweiswürdigung
 
@@ -567,9 +578,9 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 <sup>3</sup> Gerichtssitzungen und Augenscheine können auch während der Gerichtsferien durchgeführt werden, sofern die zur Teilnahme Berechtigten zustimmen. \*
 
-<sup>4</sup> Die Gerichtsferien gelten nicht in Verfahren betreffend aufschiebende Wirkung und andere vorsorgliche Massnahmen, in Verfahren betreffend Erteilung oder Verweigerung einer Bewilligung für Bauten oder Anlagen, im Submissions- sowie im Steuerverfahren. \*
+<sup>4</sup> Die Gerichtsferien gelten nicht in Verfahren betreffend aufschiebende Wirkung und andere vorsorgliche Massnahmen, in Verfahren betreffend Erteilung oder Verweigerung einer Bewilligung für Bauten oder Anlagen, im Submissions-, im Steuer-, im Zwangsvollstreckungsverfahren sowie im Bereich der ausländerrechtlichen Zwangsmassnahmen. Fehlt in der Rechtsmittelbelehrung der Hinweis auf diese Bestimmung, gelten die Gerichtsferien. \*
 
-<sup>5</sup> In den Fällen vor Versicherungsgericht gilt Artikel 38 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^14]. \*
+<sup>5</sup> In den Fällen vor Versicherungsgericht gilt Art. 38 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^14]. \*
 
 ## 3.4. Die Klage beim Verwaltungsgericht
 
@@ -581,10 +592,10 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 - 1. Streitigkeiten aus öffentlichem Recht mit Ausnahme von solchen über Staatsbeiträge zwischen dem Staat Thurgau und Gemeinden, Gemeindezweckverbänden, öffentlich-rechtlichen Korporationen und selbständigen öffentlich-rechtlichen Anstalten sowie zwischen diesen untereinander;
 - 1a. \* Streitigkeiten aus verwaltungsrechtlichen Verträgen;
-- 2. Streitigkeiten zwischen Verleihungsbehörde und Konzessionär, zwischen Konzessionären untereinander sowie zwischen Konzessionären und anderen Nutzungsberechtigten;
+- 2. \* …
 - 3. Entschädigungsansprüche aus der Änderung oder dem Widerruf einer Verwaltungsverfügung;
-- 3a. \* vermögensrechtliche Ansprüche eines Behördenmitgliedes aus dem Dienstverhältnis gegen Körperschaften des kantonalen öffentlichen Rechtes einschliesslich Schadenersatzforderungen;
-- 4. \* Klagen gemäss § 12 Absatz 1 des Gesetzes über die Verantwortlichkeit sowie vermögensrechtliche Ansprüche gegen öffentliche Versicherungskassen;
+- 3a. \* …
+- 4. \* Klagen gemäss § 12 Abs. 1 des Gesetzes über die Verantwortlichkeit[^15] sowie vermögensrechtliche Ansprüche gegen öffentliche Versicherungskassen;
 - 5. \* Streitigkeiten aus öffentlichem Recht zwischen Familienausgleichskassen.
 
 ### 3.4.2. Das Verfahren
@@ -621,20 +632,20 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt als einzige kantonale Instanz:
 
-- 1. sämtliche Streitigkeiten gemäss Artikel 57 ATSG[^15];
-- 2. Klagen gemäss Artikel 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^16];
-- 3. Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung[^17];
+- 1. sämtliche Streitigkeiten gemäss Art. 57 ATSG[^16];
+- 2. Klagen gemäss Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^17];
+- 3. Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung[^18];
 - 4. Streitigkeiten gemäss der Sozialversicherungsgesetzgebung des Kantons.
 
-<sup>2</sup> Das Verwaltungsgericht ist kantonales Schiedsgericht gemäss Artikel 27<sup>bis</sup> des Bundesgesetzes über die Invalidenversicherung[^18], Artikel 89 des Bundesgesetzes über die Krankenversicherung und Artikel 57 des Bundesgesetzes über die Unfallversicherung[^19]. Es führt eine Liste mit geeigneten Schiedsrichtern zur Vertretung der beteiligten Versicherer und Leistungserbringer.
+<sup>2</sup> Das Verwaltungsgericht ist kantonales Schiedsgericht gemäss Art. 27<sup>bis</sup> des Bundesgesetzes über die Invalidenversicherung[^19], Art. 89 des Bundesgesetzes über die Krankenversicherung und Art. 57 des Bundesgesetzes über die Unfallversicherung[^20]. Es führt eine Liste mit geeigneten Schiedsrichtern zur Vertretung der beteiligten Versicherer und Leistungserbringer.
 
-<sup>3</sup> In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage beurteilt der Präsident des Verwaltungsgerichtes als Einzelrichter Streitigkeiten bis zu 8 000 Franken.
+<sup>3</sup> In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage beurteilt ein Mitglied des Verwaltungsgerichtes als Einzelrichter Streitigkeiten bis zu Fr. 8'000. \*
 
 ###### § 69b \* Verfahren
 
 <sup>1</sup> Unter Vorbehalt der besonderen Verfahrensvorschriften des Bundes gelten sinngemäss die Bestimmungen über das Beschwerde- und Klageverfahren vor dem Verwaltungsgericht.
 
-<sup>2</sup> Die Artikel 34 bis 54 und 61 Buchstaben a bis c und e bis i ATSG[^20] finden mit Ausnahme der Kostenlosigkeit auf alle Verfahren vor Versicherungsgericht sinngemäss Anwendung. \*
+<sup>2</sup> Art. 34 bis Art. 54 und Art. 61 lit. a bis lit. c und lit. e bis lit. i ATSG[^21] finden mit Ausnahme der Kostenlosigkeit auf alle Verfahren vor Versicherungsgericht sinngemäss Anwendung. \*
 
 # 4. Abschnitt: Ausserordentliche Rechtsmittel, Rechtsbehelfe
 
@@ -642,7 +653,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 70 Anwendung der Zivilprozessordnung
 
-<sup>1</sup> Die Revision und die Erläuterung von Entscheiden sind zulässig. Die Bestimmungen der Zivilprozessordnung[^21] gelten sinngemäss.
+<sup>1</sup> Die Revision und die Erläuterung von Entscheiden sind zulässig. Die Bestimmungen der Zivilprozessordnung[^22] gelten sinngemäss.
 
 ## 4.2. Die Aufsichtsbeschwerde
 
@@ -718,7 +729,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 <sup>2</sup> Stehen sich in einem Rekursverfahren Privatparteien gegenüber, hat die obsiegende Privatpartei in der Regel Anspruch auf Ersatz der ausseramtlichen Kosten durch die unterliegende Privatpartei. Im Übrigen wird Ersatz ausseramtlicher Kosten nur zugesprochen, wenn sich dies bei komplizierter Sachlage oder schwierigen Rechtsfragen rechtfertigt. \*
 
-<sup>3</sup> Wird Ersatz ausseramtlicher Kosten zugesprochen, sind die unterliegende Partei oder das unterliegende Gemeinwesen zur Bezahlung der Entschädigung verpflichtet. Artikel 106 ZPO[^22] wird sinngemäss angewendet. \*
+<sup>3</sup> Wird Ersatz ausseramtlicher Kosten zugesprochen, sind die unterliegende Partei oder das unterliegende Gemeinwesen zur Bezahlung der Entschädigung verpflichtet. Art. 106 ZPO[^23] wird sinngemäss angewendet. \*
 
 <sup>4</sup> In der Regel wird Gemeinwesen keine Parteientschädigung zugesprochen.
 
@@ -736,7 +747,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 81a \* Nachzahlung
 
-<sup>1</sup> Eine besondere, der Finanzverwaltung angegliederte Stelle überprüft regelmässig, ob Beteiligte, denen die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt bewilligt worden ist, zur Nachzahlung im Sinne von § 81 Absatz 3 verpflichtet werden können. Die Instanzen gemäss § 81 Absatz 3 teilen entsprechende rechtskräftige Entscheide dieser Stelle mit.
+<sup>1</sup> Eine besondere, der Finanzverwaltung angegliederte Stelle überprüft regelmässig, ob Beteiligte, denen die unentgeltliche Rechtspflege oder ein unentgeltlicher Anwalt bewilligt worden ist, zur Nachzahlung im Sinne von § 81 Abs. 3 verpflichtet werden können. Die Instanzen gemäss § 81 Abs. 3 teilen entsprechende rechtskräftige Entscheide dieser Stelle mit.
 
 <sup>2</sup> Die Beteiligten haben ihre Einkommens- und Vermögensverhältnisse umfassend darzulegen. Die Steuerbehörden und die übrigen Behörden des Kantons und der Gemeinden sowie die öffentlich-rechtlichen Körperschaften und Anstalten, ausgenommen die Kantonalbank, sind zur unentgeltlichen Auskunftserteilung sowie Offenlegung von Unterlagen verpflichtet, soweit dies zum Vollzug dieser Bestimmung erforderlich ist.
 
@@ -744,7 +755,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 82 Ergänzende Vorschriften
 
-<sup>1</sup> Das Nähere regelt der Grosse Rat durch Verordnung[^23].
+<sup>1</sup> Das Nähere regelt der Grosse Rat durch Verordnung[^24].
 
 # 6. Abschnitt: Vollzug
 
@@ -762,7 +773,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 ###### § 85 Geldzahlung, Sicherheitsleistung
 
-<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs[^24] gleichgestellt.
+<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs[^25] gleichgestellt.
 
 <sup>2</sup> Entsprechende Forderungen verjähren zehn Jahre nach Eintritt der Rechtskraft des Entscheides, soweit nichts anderes bestimmt ist. \*
 
@@ -778,7 +789,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 <sup>1</sup> Neben den Zwangsmitteln gemäss § 86 kann die für den Fall des Ungehorsams vorgesehene Strafe angedroht werden.
 
-<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung mit Busse gemäss Artikel 292 des Schweizerischen Strafgesetzbuches[^25] angedroht werden. \*
+<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung mit Busse gemäss Art. 292 des Schweizerischen Strafgesetzbuches[^26] angedroht werden. \*
 
 ###### § 88 Verwaltungsgerichtliche Klagen
 
@@ -790,7 +801,7 @@ vom 23.02.1981 (Stand 01.01.2018)
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben.
 
-###### § 90 \* ...[^26]
+###### § 90 \* ...[^27]
 
 # 8. Abschnitt: Übergangs- und Schlussbestimmungen
 
@@ -829,6 +840,7 @@ ABl. 41/1981
 | § 15a | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
 | § 17 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 18 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
+| § 18 Abs. 1, 5. | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 19 Abs. 2 | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
 | § 20a | 21.03.2007 | 01.01.2008 | eingefügt | ABl. 13/2007 |
 | § 20b | 17.06.2009 | 01.01.2011 | eingefügt | ABl. 26/2009 |
@@ -865,6 +877,7 @@ ABl. 41/1981
 | § 42 Abs. 1, 4. | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 42 Abs. 1, 5. | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 45 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 45 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 45 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 45 Abs. 3 | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
 | § 46 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
@@ -879,6 +892,13 @@ ABl. 41/1981
 | § 54 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
 | § 54 Abs. 1 | 30.06.2004 | 01.01.2005 | geändert | ABl. 26/2004 |
 | § 54 Abs. 1 | 21.03.2007 | 01.01.2008 | geändert | ABl. 13/2007 |
+| § 54 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
+| § 54 Abs. 1, 1. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 54 Abs. 1, 2. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 54 Abs. 1, 3. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 54 Abs. 1, 4. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 54 Abs. 1, 5. | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
+| § 54 Abs. 1<sup>bis</sup> | 24.03.2021 | 01.01.2022 | eingefügt | ABl. 13/2021 |
 | § 54 Abs. 3 | 06.12.2017 | 01.01.2018 | eingefügt | ABl. 50/2017 |
 | § 55 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 55 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
@@ -888,9 +908,12 @@ ABl. 41/1981
 | § 55a Abs. 1 | 06.12.2017 | 01.01.2018 | geändert | ABl. 50/2017 |
 | § 56 Abs. 3 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 57 Abs. 1 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
+| § 57 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 57 Abs. 2 | 23.04.2014 | 01.10.2014 | geändert | ABl. 18/2014 |
 | § 57 Abs. 3 | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
+| § 59 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 59 Abs. 3 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
+| § 59 Abs. 3 | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 | § 59 Abs. 4 | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 59 Abs. 4 | 23.04.2014 | 01.10.2014 | aufgehoben | ABl. 18/2014 |
 | § 61a | 23.04.2014 | 01.10.2014 | eingefügt | ABl. 18/2014 |
@@ -899,15 +922,19 @@ ABl. 41/1981
 | § 63 Abs. 3 | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
 | § 63 Abs. 4 | 21.11.2001 | 01.04.2002 | eingefügt | ABl. 48/2001 |
 | § 63 Abs. 4 | 10.09.2008 | 01.01.2009 | geändert | ABl. 38/2008 |
+| § 63 Abs. 4 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 63 Abs. 5 | 21.03.2007 | 01.01.2008 | eingefügt | ABl. 13/2007 |
 | § 64 Abs. 1, 1a. | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
+| § 64 Abs. 1, 2. | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 | § 64 Abs. 1, 3a. | 10.09.2008 | 01.01.2009 | eingefügt | ABl. 38/2008 |
+| § 64 Abs. 1, 3a. | 24.03.2021 | 01.01.2022 | aufgehoben | ABl. 13/2021 |
 | § 64 Abs. 1, 4. | 18.08.1993 | 01.01.1994 | geändert | ABl. 34/1993 |
 | § 64 Abs. 1, 4. | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 64 Abs. 1, 5. | 29.09.1986 | 01.01.1987 | eingefügt | ABl. 41/1986 |
 | Titel 3.5. | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
 | § 69a | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
 | § 69a | 21.03.2007 | 01.01.2008 | geändert | ABl. 13/2007 |
+| § 69a Abs. 3 | 24.03.2021 | 01.01.2022 | geändert | ABl. 13/2021 |
 | § 69b | 18.08.1993 | 01.01.1994 | eingefügt | ABl. 34/1993 |
 | § 69b Abs. 2 | 03.07.2002 | 01.01.2003 | aufgehoben | ABl. 28/2002 |
 | § 69b Abs. 2 | 21.03.2007 | 01.01.2008 | eingefügt | ABl. 13/2007 |
@@ -931,26 +958,27 @@ ABl. 41/1981
 [^1]: SR 935.61
 [^2]: SR 272
 [^3]: SR 935.61
-[^4]: 173.31
-[^5]: 177.112
-[^6]: 173.21
+[^4]: RB 173.31
+[^5]: RB 177.112
+[^6]: RB 173.21
 [^7]: SR 211.412.11
 [^8]: SR 916.351.0
-[^9]: 161.1
-[^10]: 442.1
-[^11]: Jetzt § 17 des Gesetzes über die Förderung des öffentlichen Verkehrs; 742.1.
-[^12]: 837.1
-[^13]: 842.1
+[^9]: RB 161.1
+[^10]: RB 442.1
+[^11]: Heute: § 17 des Gesetzes über die Förderung des öffentlichen Verkehrs (FöVG; RB 742.1)
+[^12]: RB 837.1
+[^13]: RB 842.1
 [^14]: SR 830.1
-[^15]: SR 830.1
-[^16]: SR 831.40
-[^17]: SR 832.10
-[^18]: SR 831.20
-[^19]: SR 832.20
-[^20]: SR 830.1
-[^21]: Vom 6. Juli 1988; aufgehoben; jetzt SR 272.
-[^22]: SR 272
-[^23]: 631.1; 638.1
-[^24]: SR 281.1
-[^25]: SR 311.0
-[^26]: Die ursprünglich in §§ 89 bis 128 festgehaltenen Aufhebungen, Änderungen und Ergänzungen bisherigen Rechtes in ABl. 1981, Seiten 874-889. § 90 wieder eingefügt; Änderung bisherigen Rechtes ABl. 2008 Seiten 2234-2236.
+[^15]: RB 170.3
+[^16]: SR 830.1
+[^17]: SR 831.40
+[^18]: SR 832.10
+[^19]: SR 831.20
+[^20]: SR 832.20
+[^21]: SR 830.1
+[^22]: Heute: Schweizerische Zivilprozessordnung (ZPO; SR 272)
+[^23]: SR 272
+[^24]: RB 631.1; RB 638.1
+[^25]: SR 281.1
+[^26]: SR 311.0
+[^27]: Die ursprünglich in § 89 bis § 128 festgehaltenen Aufhebungen, Änderungen und Ergänzungen bisherigen Rechtes in ABl. 1981, Seiten 874-889. § 90 wieder eingefügt; Änderung bisherigen Rechtes ABl. 2008 Seiten 2234-2236.
