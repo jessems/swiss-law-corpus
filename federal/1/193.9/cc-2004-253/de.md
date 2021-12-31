@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Bundesgesetz vom 19. Dezember 2003 über Massnahmen zur zivilen Friedensförderung und Stärkung der Menschenrechte"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2004-253-20211201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-253-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz <br>über Massnahmen zur zivilen Friedensförderung <br>und Stärkung der Menschenrechte
 
-vom 19. Dezember 2003 (Stand am 1. Dezember 2021)
+vom 19. Dezember 2003 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -59,7 +59,7 @@ Der Bund kann Finanzhilfen leisten und andere Massnahmen ergreifen, wie:
 
 ###### Art. 4 Finanzierung
 
-Die Mittel für die Massnahmen nach diesem Gesetz werden als Rahmenkredite für jeweils mehrere Jahre bewilligt.
+Die Mittel für die Massnahmen nach diesem Gesetz werden als Verpflichtungskredite[^7] für jeweils mehrere Jahre bewilligt.
 
 ###### Art. 5 Evaluation
 
@@ -81,13 +81,13 @@ Der Bundesrat wacht über die wirksame Verwendung der bewilligten Mittel. Er ver
 
 Der Bundesrat kann völkerrechtliche Verträge abschliessen über:
 
-- a. die Verwendung der Gelder aus den Rahmenkrediten;
+- a. die Verwendung der Gelder aus den Verpflichtungskrediten;
 - b. die Beteiligung an zivilen friedensfördernden Missionen;
 - c. die Entsendung von Expertinnen und Experten.
 
-###### Art. 9[^7] Datenbearbeitung
+###### Art. 9[^8] Datenbearbeitung
 
-Für die Bearbeitung von Daten im Zusammenhang mit Massnahmen nach diesem Gesetz gelten die Artikel 18–20 des Bundesgesetzes vom 18. Dezember 2020[^8] über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten.
+Für die Bearbeitung von Daten im Zusammenhang mit Massnahmen nach diesem Gesetz gelten die Artikel 18–20 des Bundesgesetzes vom 18. Dezember 2020[^9] über die Bearbeitung von Personendaten durch das Eidgenössische Departement für auswärtige Angelegenheiten.
 
 ###### Art. 10 Berichterstattung
 
@@ -95,7 +95,7 @@ Der Bundesrat erstattet den zuständigen Kommissionen der eidgenössischen Räte
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 15. Dezember 2000[^9] über die Teilnahme und die Finanzhilfe des Bundes an das Henry-Dunant-Zentrum für den humanitären Dialog wird aufgehoben.
+Das Bundesgesetz vom 15. Dezember 2000[^10] über die Teilnahme und die Finanzhilfe des Bundes an das Henry-Dunant-Zentrum für den humanitären Dialog wird aufgehoben.
 
 ###### Art. 12 Referendum und Inkrafttreten
 
@@ -103,7 +103,7 @@ Das Bundesgesetz vom 15. Dezember 2000[^9] über die Teilnahme und die Finanzhil
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 2004[^10]
+Datum des Inkrafttretens: 1. Mai 2004[^11]
 
 [^1]: SR 101
 [^2]: BBl 2002 7611
@@ -111,7 +111,8 @@ Datum des Inkrafttretens: 1. Mai 2004[^10]
 [^4]: Fassung gemäss Art. 19 Ziff. 1 des BG vom 30. Sept. 2016 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft vom 1. Juni 2017 bis zum 31. Dez. 2024 (AS 2017 3219; BBl 2016 2333).
 [^5]: SR 974.1
 [^6]: SR 510.10
-[^7]: Fassung gemäss Anhang Ziff. II 1 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, in Kraft seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
-[^8]: SR 235.2
-[^9]: [AS 2002 1896]
-[^10]: BRB vom 13. April 2004
+[^7]: Ausdruck gemäss Anhang Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 662; BBl 2020 349). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^8]: Fassung gemäss Anhang Ziff. II 1 des BG vom 18. Dez. 2020 über die Bearbeitung von Personendaten durch das EDA, in Kraft seit 1. Dez. 2021 (AS 2021 650; BBl 2020 1349).
+[^9]: SR 235.2
+[^10]: [AS 2002 1896]
+[^11]: BRB vom 13. April 2004
