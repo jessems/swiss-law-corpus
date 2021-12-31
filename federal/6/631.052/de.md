@@ -4,8 +4,8 @@ sr: "631.052"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/118"
 title: "Verordnung vom 11. Februar 2009 über die Kontrolle des grenzüberschreitenden Barmittelverkehrs"
 lang: "de"
-version: "2009-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/118/20090301/de/xml/fedlex-data-admin-ch-eli-cc-2009-118-20090301-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/118/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-118-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Kontrolle des grenzüberschreitenden <br>Barmittelverkehrs
 
-vom 11. Februar 2009 (Stand am 1. März 2009)
+vom 11. Februar 2009 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -23,7 +23,7 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-Diese Verordnung regelt die durch die Eidgenössische Zollverwaltung (EZV) vorgenommene Kontrolle des grenzüberschreitenden Barmittelverkehrs zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Art. 95 Abs. 1<sup>bis</sup> ZG).
+Diese Verordnung regelt die durch das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^2] vorgenommene Kontrolle des grenzüberschreitenden Barmittelverkehrs zur Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Art. 95 Abs. 1<sup>bis</sup> ZG).
 
 ###### Art. 2 Begriffsbestimmungen
 
@@ -76,25 +76,26 @@ Die Zollstellen melden der Oberzolldirektion:
 
 ###### Art. 7 Informationssystem
 
-Die Meldungen nach Artikel 6 werden in einem besonderen Bereich des Informationssystems des Grenzwachtkorps (Anhang A 8 zur Datenbearbeitungsverordnung für die EZV vom 4. April 2007[^2]) erfasst.
+Die Meldungen nach Artikel 6 werden in einem besonderen Bereich des Informationssystems des Grenzwachtkorps (Anhang A 8 zur Datenbearbeitungsverordnung für das BAZG vom 4. April 2007[^3]) erfasst.
 
 ###### Art. 8 Amtshilfe
 
-Die Oberzolldirektion gibt Daten aus dem Informationssystem im Einzelfall der Meldestelle für Geldwäscherei (Art. 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^3]) sowie den zuständigen Polizeibehörden bekannt.
+Die Oberzolldirektion gibt Daten aus dem Informationssystem im Einzelfall der Meldestelle für Geldwäscherei (Art. 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^4]) sowie den zuständigen Polizeibehörden bekannt.
 
 ###### Art. 9 Analyse
 
-Die Oberzolldirektion führt regelmässig Analysen über den Inhalt des Informationssystems durch.
+Das BAZG führt regelmässig Analysen über den Inhalt des Informationssystems durch.
 
 ###### Art. 10 Änderung bisherigen Rechts
 
-Anhang A 8 Datenbearbeitungsverordnung für die EZV vom 4. April 2007[^4] erhält die neue Fassung gemäss Beilage.
+...[^5]
 
 ###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2009 in Kraft.
 
 [^1]: SR 631.0
-[^2]: SR 631.061
-[^3]: SR 955.0
-[^4]: SR 631.061. Die aufgeführte Änd. ist eingefügt im genannten Erlass.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen
+[^3]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1, 6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4. AS 2017 4891 Art. 15]. Siehe heute: die Datenbearbeitungsverordnung für das BAZG vom 23. Aug. 20217 (SR 631.061).
+[^4]: SR 955.0
+[^5]: Die Änderung kann unter AS 2009 709 konsultiert werden.
