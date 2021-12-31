@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Verordnung vom 21. November 2018 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2018-732-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-732-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die persönliche Ausrüstung der Armeeangehörigen
 
 (VPAA)
 
-vom 21. November 2018 (Stand am 1. Januar 2021)
+vom 21. November 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -362,7 +362,7 @@ Angehörige der Armee erhalten beim Ausscheiden aus der Armee eine Pistole ohne 
 Die LBA erfasst bei der Überlassung des Sturmgewehres oder der Pistole zu Eigentum:
 
 - a. den Namen und den Vornamen des oder der Berechtigten;
-- b. die AHV-Versichertennummer;
+- b. die AHV-Nummer[^12];
 - c. die Adresse;
 - d. die Waffennummer; und
 - e. das Überlassungsjahr.
@@ -406,8 +406,8 @@ Schutzdienstpflichtige Personen können das durch die LBA definierte Ordonnanzsc
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Die Verordnung vom 5. Dezember 2003[^12] über die persönliche Ausrüstung der Armeeangehörigen;
-- 2. Die Verordnung des VBS vom 9. Dezember 2003[^13] über die persönliche Ausrüstung der Armeeangehörigen.
+- 1. Die Verordnung vom 5. Dezember 2003[^13] über die persönliche Ausrüstung der Armeeangehörigen;
+- 2. Die Verordnung des VBS vom 9. Dezember 2003[^14] über die persönliche Ausrüstung der Armeeangehörigen.
 
 ###### Art. 38 Übergangsbestimmung
 
@@ -428,5 +428,6 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^9]: SR 824.0
 [^10]: SR 514.54
 [^11]: SR 514.54
-[^12]: [AS 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 Ziff. I 12, 2014 4493, 2017 7405 Anhang 7 Ziff. II 5]
-[^13]: [AS 2004 69, 2005 1479, 2006 4795, 2007 6801 Art. 36, 2008 69, 2009 6735, 2014 4495]
+[^12]: Ausdruck gemäss Anhang Ziff. II 20 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^13]: [AS 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 Ziff. I 12; 2014 4493; 2017 7405 Anhang 7 Ziff. II 5]
+[^14]: [AS 2004 69; 2005 1479; 2006 4795; 2007 6801 Art. 36; 2008 69; 2009 6735; 2014 4495]
