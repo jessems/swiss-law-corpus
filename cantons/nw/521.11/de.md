@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/210839/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Gesetz über die Steuern des Kantons und der
 Gemeinden *
 (Steuerverordnung, StV)
-vom 19. Dezember 2000 (Stand 1. Januar 2021)
+vom 19. Dezember 2000 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281
@@ -951,6 +951,9 @@ Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse
 die Regeln für interkantonale Sachverhalte.
 2
 
+17
+
+521.11
 § 51
 
 Steuerbefreiung
@@ -970,13 +973,6 @@ Mitteilung zu machen. Im Unterlassungsfall finden die Vorschriften über
 die Nach- und Strafsteuer Anwendung.
 2
 
-21)
-
-NG 521.1
-
-17
-
-521.11
 § 52
 
 Steuererleichterungen
@@ -1014,8 +1010,17 @@ Ermässigung für Patentboxerträge (Art. 77a des Steuergesetzes).
 
 § 54 *
 
+21)
+22)
+
+NG 521.1
+NG 521.1
+
+18
+
 …
 
+521.11
 § 55
 
 Abschreibungen, Wertberichtigungen, Rückstellungen
@@ -1036,15 +1041,6 @@ Ein qualifizierter Fehlbetrag im Sinne von Art. 670 des Obligationenrechts23) is
 Sanierungsleistungen.
 2
 
-22)
-23)
-
-NG 521.1
-SR 220
-
-18
-
-521.11
 § 57 *
 
 Kapitalgewinne auf Beteiligungen
@@ -1071,6 +1067,16 @@ Der Betrag gemäss Art. 118 Abs. 1 Ziff. 1 des Steuergesetzes25) richtet
 sich nach Art. 9 der Quellensteuerverordnung.
 2
 
+SR 220
+SR 642.118.2
+25)
+NG 521.1
+23)
+24)
+
+19
+
+521.11
 § 59
 
 Steuertarife
@@ -1099,16 +1105,6 @@ Die in den Steuertarifen berücksichtigten Abzüge werden im Anhang
 festgelegt.
 1
 
-SR 642.118.2
-NG 521.1
-26)
-SR 642.118.2
-24)
-25)
-
-19
-
-521.11
 § 61–62 *
 
 …
@@ -1136,6 +1132,16 @@ Anwendbares Recht
 Für die Erhebung der Quellensteuer sind Art. 2–4 und Art. 7 der Quellensteuerverordnung28) sinngemäss anwendbar.
 1
 
+SR 642.118.2
+SR 642.118.2
+28)
+SR 642.118.2
+26)
+27)
+
+20
+
+521.11
 § 64
 
 Abrechnungsperiode
@@ -1167,15 +1173,6 @@ Schuldner der steuerbaren Leistung kann diese bei der Einzahlung der
 Quellensteuer direkt abziehen. *
 1
 
-27)
-28)
-
-SR 642.118.2
-SR 642.118.2
-
-20
-
-521.11
 Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. *
 2
 
@@ -1197,8 +1194,15 @@ die Erhebung der Quellensteuer massgebend sind. Die Arbeitgeberinnen und Arbeitg
 
 § 66–67 *
 
+29)
+
 …
 
+NG 521.1
+
+21
+
+521.11
 3.4 Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des
 Steuergesetzes,30) *
 § 67a *
@@ -1214,18 +1218,6 @@ Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 22–24 der
 Quellensteuerverordnung32). *
 2
 
-NG 521.1
-NG 521.1
-31)
-NG 521.1
-32)
-SR 642.118.2
-29)
-30)
-
-21
-
-521.11
 4 Verkehrssteuern auf Grundstücken
 § 68 *
 
@@ -1262,6 +1254,18 @@ Bei teilweisem Steueraufschub wird die Eigentumsdauer lediglich auf
 dem aufgeschobenen Gewinnanteil nicht unterbrochen.
 1
 
+NG 521.1
+NG 521.1
+32)
+SR 642.118.2
+33)
+NG 521.1
+30)
+31)
+
+22
+
+521.11
 5 Erbschafts- und Schenkungssteuern
 § 71
 1
@@ -1276,13 +1280,6 @@ Schenkung erfolgt die Besteuerung lediglich auf dem unentgeltlich zugewendeten A
 
 § 72–72a * …
 
-33)
-
-NG 521.1
-
-22
-
-521.11
 6 Verfahrensrecht
 6.1 Organisation und Zuständigkeiten
 § 73
@@ -1325,15 +1322,17 @@ Die Verwaltungskosten beinhalten:
 den Kostenanteil des Amtes für Informatik;
 3.
 den Kostenanteil des Grundbuchamtes;
-4.
-den Kostenanteil der Finanzverwaltung;
-5.
-eine leistungsbezogene Entschädigung der politischen Gemeinden für die Führung der Gemeindesteuerämter.
 2
 
 23
 
 521.11
+4.
+5.
+
+den Kostenanteil der Finanzverwaltung;
+eine leistungsbezogene Entschädigung der politischen Gemeinden für die Führung der Gemeindesteuerämter.
+
 6.2 Allgemeine Verfahrensgrundsätze
 § 76
 
@@ -2083,12 +2082,12 @@ Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozen
 1
 
 Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte
-Steuern gemäss § 83 beträgt 0.1 Prozent.
+Steuern gemäss § 83 beträgt 0 Prozent. *
 2
 
 Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern,
-Gebühren und Bussen gemäss § 84 beträgt 0.1 Prozent. Der gleiche
-Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.
+Gebühren und Bussen gemäss § 84 beträgt 0 Prozent. Der gleiche
+Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. *
 3
 
 A1.9 Quellensteuern
@@ -3496,6 +3495,26 @@ totalrevidiert
 
 A 2020, 2392
 
+30.11.2021
+
+01.01.2022
+
+§ A1-18 Abs. 2
+
+geändert
+
+A 2021, 2212
+
+30.11.2021
+
+01.01.2022
+
+§ A1-18 Abs. 3
+
+geändert
+
+A 2021, 2212
+
 43
 
 521.11
@@ -4607,6 +4626,26 @@ totalrevidiert
 
 A 2020, 2392
 
+§ A1-18 Abs. 2
+
+30.11.2021
+
+01.01.2022
+
+geändert
+
+A 2021, 2212
+
+§ A1-18 Abs. 3
+
+30.11.2021
+
+01.01.2022
+
+geändert
+
+A 2021, 2212
+
 § A1-19
 
 16.11.2010
@@ -4618,26 +4657,6 @@ totalrevidiert
 A 2010, 2003
 
 § A1-20
-
-31.10.2006
-
-01.01.2007
-
-totalrevidiert
-
-A 2006, 1894
-
-§ A1-20
-
-01.12.2020
-
-01.01.2021
-
-totalrevidiert
-
-A 2020, 2392
-
-§ A1-21
 
 31.10.2006
 
@@ -4659,6 +4678,26 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ A1-20
+
+01.12.2020
+
+01.01.2021
+
+totalrevidiert
+
+A 2020, 2392
+
+§ A1-21
+
+31.10.2006
+
+01.01.2007
+
+totalrevidiert
+
+A 2006, 1894
 
 § A1-21
 
