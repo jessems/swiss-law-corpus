@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201997/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 811.01
 
 Gesundheitsgesetz * (GesG)
-vom 02.12.1984 (Stand 01.03.2021)
+vom 02.12.1984 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -198,8 +198,7 @@ Den Gemeinden obliegt die örtliche Gesundheitspflege und -polizei. Sie erfülle
 und Organe.
 2
 
-Staatliche Aufgaben im Bereiche des öffentlichen Gesundheitswesens können
-auf Gemeinden übertragen werden.
+Staatliche Aufgaben im Bereiche des öffentlichen Gesundheitswesens können auf Gemeinden übertragen werden.
 3
 
 Die Gemeinden können sich zur Bewältigung von Aufgaben des öffentlichen
@@ -216,8 +215,8 @@ Aufgaben des Staates und der Gemeinden können öffentlichen und privaten
 Institutionen übertragen werden.
 2
 
-Der Regierungsrat erlässt eine Verordnung über die Anforderungen an die Organisation, Rechnungsführung, Leitung und Beaufsichtigung subventionierter
-Institutionen.
+Der Regierungsrat erlässt eine Verordnung über die Anforderungen an die
+Organisation, Rechnungsführung, Leitung und Beaufsichtigung subventionierter Institutionen.
 3
 
 Einzelheiten werden in den jeweiligen Beschlüssen geregelt.
@@ -266,20 +265,22 @@ Art. 15a * 2 Ausnahmen
 Von der Bewilligungspflicht nach Artikel 15 sind diejenigen Fachpersonen
 ausgenommen, die
 a
-b
 
 1)
 
-unter fachlicher Aufsicht und Verantwortung einer Fachperson mit der entsprechenden Berufsausübungsbewilligung stehen; die Fachpersonen unter Aufsicht müssen ihrer Tätigkeit entsprechend fachlich ausgebildet sein;
-in anderen Kantonen oder im Ausland zur Berufsausübung berechtigt sind
-und in Einzelfällen von einer behandelnden Fachperson mit der entsprechenden Berufsausübungsbewilligung beigezogen werden;
+unter fachlicher Aufsicht und Verantwortung einer Fachperson mit der entsprechenden Berufsausübungsbewilligung stehen; die Fachpersonen unter Aufsicht müssen ihrer Tätigkeit entsprechend fachlich ausgebildet
+sein;
+
 SR 811.11
 
 811.01
+b
 c
 
 6
 
+in anderen Kantonen oder im Ausland zur Berufsausübung berechtigt sind
+und in Einzelfällen von einer behandelnden Fachperson mit der entsprechenden Berufsausübungsbewilligung beigezogen werden;
 nach internationaler Übereinkunft berufstätig sein dürfen.
 
 Art. 15b * 3 Bewilligungsvoraussetzungen
@@ -307,7 +308,9 @@ Die Gesuchstellerin oder der Gesuchsteller hat alle erforderlichen Unterlagen
 zur Beurteilung des Gesuchs oder der Einhaltung von Auflagen und Bedingungen beizubringen.1)
 5
 
-Der Regierungsrat bestimmt durch Verordnung unter Vorbehalt anders lautender staatsvertraglicher Bestimmungen, unter welchen Voraussetzungen ausländische Fähigkeitsausweise anerkannt werden können. Er kann die Anerkennung insbesondere davon abhängig machen, dass der ausländische Staat Gegenrecht hält.2)
+Der Regierungsrat bestimmt durch Verordnung unter Vorbehalt anders lautender staatsvertraglicher Bestimmungen, unter welchen Voraussetzungen
+ausländische Fähigkeitsausweise anerkannt werden können. Er kann die Anerkennung insbesondere davon abhängig machen, dass der ausländische Staat
+Gegenrecht hält.2)
 Art. 16 *
 
 Betriebsbewilligung
@@ -319,7 +322,6 @@ Einrichtungen oder die angebotenen Dienstleistungen zum Schutz der Gesundheit ei
 
 Der Regierungsrat bezeichnet die bewilligungspflichtigen Betriebe und regelt
 die Qualitätskontrollen.
-
 1)
 2)
 
@@ -332,7 +334,8 @@ Die Absätzen 4 und 5 entsprechen den bisherigen Absätze 3 und 4
 
 Art. 16a * 2 Ausnahmen
 1
-Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer Betriebsbewilligung nach Spital- oder Fürsorgegesetzgebung oder nach anderen kantonalen oder eidgenössischen Spezialbestimmungen sind.
+Keine Betriebsbewilligung nach diesem Gesetz benötigen diejenigen Betriebe, die im Besitz einer Betriebsbewilligung nach der Spitalgesetzgebung, der
+Gesetzgebung über die sozialen Leistungsangebote oder nach anderen kantonalen oder eidgenössischen Spezialbestimmungen sind. *
 Art. 16b * 3 Bewilligungsvoraussetzungen
 1
 Die Betriebsbewilligung wird erteilt, wenn
@@ -521,8 +524,9 @@ liegt.
 
 3
 
-Bei Praxisaufgabe besteht die Aufbewahrungspflicht im Rahmen von Absatz 2
-weiter. Die Fachperson hat zu gewährleisten, dass die Behandlungsdokumentation unter Wahrung der Schweigepflicht verwaltet und den berechtigten Patientinnen und Patienten der Zugang dazu ermöglicht wird.
+Bei Praxisaufgabe besteht die Aufbewahrungspflicht im Rahmen von Absatz
+2 weiter. Die Fachperson hat zu gewährleisten, dass die Behandlungsdokumentation unter Wahrung der Schweigepflicht verwaltet und den berechtigten
+Patientinnen und Patienten der Zugang dazu ermöglicht wird.
 4
 
 Die Fachperson kann sich auf Grund einer schriftlichen Vereinbarung mit der
@@ -565,7 +569,8 @@ behandelten Person auf Gemeingefährlichkeit oder bei erkannter Gemeingefährlic
 
 3a
 
-Sie ist im Rahmen des Justizvollzugs zur Meldung gemäss Artikel 27 des Gesetzes vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz,
+Sie ist im Rahmen des Justizvollzugs zur Meldung gemäss Artikel 27 des
+Gesetzes vom 23. Januar 2018 über den Justizvollzug (Justizvollzugsgesetz,
 JVG)1) verpflichtet. *
 4
 
@@ -606,7 +611,8 @@ sie von dieser Pflicht ausschliessen.
 2
 
 Von der Notfalldienstpflicht befreite oder ausgeschlossene Fachpersonen
-können wieder in Pflicht genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur Sicherstellung der Versorgung notwendig ist.
+können wieder in Pflicht genommen werden, wenn der Befreiungs- oder Ausschlussgrund weggefallen oder wenn es zur Sicherstellung der Versorgung
+notwendig ist.
 1)
 2)
 
@@ -729,8 +735,8 @@ Art. 36 *
 Art. 37
 Todesfeststellung
 1
-Die Todesfeststellung richtet sich nach der Transplantationsgesetzgebung des
-Bundes. *
+Die Todesfeststellung richtet sich nach der Transplantationsgesetzgebung
+des Bundes. *
 Art. 38 *
 Ausführungsbestimmungen
 1
@@ -972,16 +978,15 @@ T1 Übergangsbestimmungen der Änderung vom 16.03.1993 *
 Art. T1-1 *
 1
 Der Fonds zur Krankheitsbekämpfung wird auf den 1. Januar 1994 aufgelöst.
-Ein allfälliger Aktiv- oder Passivsaldo ist im Jahre 1994 bei der Lastenverteilung
-zwischen Staat und Gemeinden gemäss Artikel 43 des Gesundheitsgesetzes
-zu berücksichtigen.
+Ein allfälliger Aktiv- oder Passivsaldo ist im Jahre 1994 bei der Lastenverteilung zwischen Staat und Gemeinden gemäss Artikel 43 des Gesundheitsgesetzes zu berücksichtigen.
 
 T2 Übergangsbestimmungen der Änderung vom 06.02.2001 *
 Art. T2-1 *
 1
 Die für Ärztinnen und Ärzte geltenden Bestimmungen dieses Gesetzes und
-seiner Ausführungserlasse sind auf Tierärztinnen und Tierärzte sinngemäss anwendbar, solange diese nicht einer speziellen Gesetzgebung des Kantons oder
-des Bundes unterstehen.
+seiner Ausführungserlasse sind auf Tierärztinnen und Tierärzte sinngemäss
+anwendbar, solange diese nicht einer speziellen Gesetzgebung des Kantons
+oder des Bundes unterstehen.
 2
 
 Die vor Inkrafttreten dieser Gesetzesbestimmungen ausgestellten Bewilligungen behalten ihre Gültigkeit. Vorbehalten bleiben
@@ -1724,6 +1729,7 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+09.03.2021
 
 24
 Inkrafttreten
@@ -1745,6 +1751,7 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.01.2022
 
 Element
 Art. 17b Abs. 1
@@ -1765,8 +1772,10 @@ Art. 35 Abs. 3
 Art. 38 Abs. 1
 Art. 49a Abs. 1
 Art. 50 Abs. 1
+Art. 16a Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1805,6 +1814,7 @@ BAG-Fundstelle
 21-001
 21-001
 21-001
+21-121
 
 25
 
@@ -2034,6 +2044,7 @@ BAG-Fundstelle
 811.01
 Element
 Art. 16a
+Art. 16a Abs. 1
 Art. 16b
 Art. 17
 Art. 17 Abs. 1
@@ -2077,11 +2088,11 @@ Art. 28 Abs. 4
 Art. 29
 Art. 30
 Art. 30a
-Art. 30a Abs. 3
 
 26
 Beschluss
 06.02.2001
+09.03.2021
 06.02.2001
 19.01.2010
 16.12.2020
@@ -2125,10 +2136,10 @@ Beschluss
 19.01.2010
 19.01.2010
 06.02.2001
-16.12.2020
 
 Inkrafttreten
 01.01.2002
+01.01.2022
 01.01.2002
 01.01.2011
 01.03.2021
@@ -2172,10 +2183,10 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2002
-01.03.2021
 
 Änderung
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -2219,10 +2230,10 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-geändert
 
 BAG-Fundstelle
 01-83
+21-121
 01-83
 10-86
 21-001
@@ -2266,10 +2277,10 @@ BAG-Fundstelle
 10-86
 10-86
 01-83
-21-001
 
 27
 Element
+Art. 30a Abs. 3
 Art. 30b
 Art. 30b Abs. 3
 Art. 31
@@ -2314,10 +2325,10 @@ Art. 43a
 Art. 45a
 Art. 45a
 Art. 45b
-Art. 45b
 
 811.01
 Beschluss
+16.12.2020
 06.02.2001
 19.01.2010
 19.01.2010
@@ -2362,9 +2373,9 @@ Beschluss
 29.11.2000
 05.06.2005
 29.11.2000
-05.06.2005
 
 Inkrafttreten
+01.03.2021
 01.01.2002
 01.01.2011
 01.01.2011
@@ -2409,9 +2420,9 @@ Inkrafttreten
 01.08.2001
 01.01.2006
 01.08.2001
-01.01.2006
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -2456,9 +2467,9 @@ aufgehoben
 geändert
 aufgehoben
 geändert
-aufgehoben
 
 BAG-Fundstelle
+21-001
 01-83
 10-86
 10-86
@@ -2503,10 +2514,10 @@ BAG-Fundstelle
 01-43
 05-106
 01-43
-05-106
 
 811.01
 Element
+Art. 45b
 Art. 45c
 Art. 45c
 Art. 45d
@@ -2528,6 +2539,7 @@ Art. T2-1
 
 28
 Beschluss
+05.06.2005
 29.11.2000
 05.06.2005
 29.11.2000
@@ -2548,6 +2560,7 @@ Beschluss
 06.02.2001
 
 Inkrafttreten
+01.01.2006
 01.08.2001
 01.01.2006
 01.08.2001
@@ -2568,6 +2581,7 @@ Inkrafttreten
 01.01.2002
 
 Änderung
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -2588,6 +2602,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+05-106
 01-43
 05-106
 01-43
