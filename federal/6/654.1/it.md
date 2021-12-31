@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/645"
 title: "Legge federale del 16 giugno 2017 sullo scambio automatico internazionale delle rendicontazioni Paese per Paese di gruppi di imprese multinazionali (LSRPP)"
 short: "LSRPP"
 lang: "it"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/645/20171201/it/xml/fedlex-data-admin-ch-eli-cc-2017-645-20171201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/645/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-645-20220101-it-xml-9.xml"
 format: "akn"
 ---
 
 654.1
 
-Legge federale <br>sullo scambio automatico internazionale<br>delle rendicontazioni Paese per Paese di gruppi<br>di imprese multinazionali
+Legge federale <br>sullo scambio automatico internazionale delle rendicontazioni Paese per Paese di gruppi di imprese multinazionali
 
 (LSRPP)
 
-del 16 giugno 2017 (Stato 1° dicembre 2017)
+del 16 giugno 2017 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -43,7 +43,7 @@ Nella presente legge s’intende per:
 
 - a. *accordo applicabile:* l’accordo secondo l’articolo 1 capoverso 1 lettera a o b applicabile nel singolo caso;
 - b. *Stato partner:* uno Stato o un territorio con cui la Svizzera ha convenuto di scambiare automaticamente le rendicontazioni Paese per Paese;
-- c. *gruppo di imprese:* un insieme di imprese controllate da una persona giuridica tenuta ad allestire un conto di gruppo secondo l’articolo 963 capoversi <br> 1–3 del Codice delle obbligazioni (CO)[^4];
+- c. *gruppo di imprese:* un insieme di imprese controllate da una persona giuridica tenuta ad allestire un conto di gruppo secondo l’articolo 963 capoversi 1–3 del Codice delle obbligazioni (CO)[^4];
 - d.
   *ente costitutivo:*
   - 1. un’unità aziendale distinta di un gruppo di imprese multinazionale che è inclusa nel conto di gruppo a fini di informativa finanziaria o lo sarebbe se le partecipazioni in tale unità aziendale di un gruppo di imprese multinazionale fossero quotate in borsa,
@@ -122,7 +122,11 @@ L’ente notificante è tenuto a iscriversi spontaneamente presso l’AFC, indic
 - b. la ragione sociale e la sede;
 - c. il numero IDI;
 - d. la data dell’inizio della sua attività.
-- [tab] <sup>2</sup> Se l’ente notificante ha la sua sede statutaria all’estero e la sua amministrazione effettiva in Svizzera, la direzione deve iscrivere l’ente notificante presso l’AFC, indicando:
+
+<sup>2</sup>
+
+Se l’ente notificante ha la sua sede statutaria all’estero e la sua amministrazione effettiva in Svizzera, la direzione deve iscrivere l’ente notificante presso l’AFC, indicando:
+
 - a. se l’ente notificante è la società madre o la società madre supplente;
 - b. la ragione sociale, il luogo della sede principale e l’indirizzo della direzione in Svizzera;
 - c. il numero IDI;
@@ -264,6 +268,14 @@ Su richiesta, l’AFC pronuncia una decisione di accertamento:
 - a. della qualità dell’ente in quanto ente notificante secondo l’accordo applicabile e la presente legge;
 - b. del contenuto delle rendicontazioni Paese per Paese secondo l’accordo applicabile e la presente legge.
 
+###### Art. 22a[^9] Procedure elettroniche
+
+<sup>1</sup> Il Consiglio federale può prescrivere lo svolgimento per via elettronica delle procedure previste dalla presente legge. Ne disciplina le modalità.
+
+<sup>2</sup> In caso di svolgimento di procedure per via elettronica, l’AFC garantisce l’autenticità e l’integrità dei dati trasmessi.
+
+<sup>3</sup> In caso di presentazione per via elettronica di atti scritti per i quali la legge prescrive la firma, l’AFC può riconoscere, invece della firma elettronica qualificata, un’altra modalità di conferma dei dati per via elettronica da parte della persona che li trasmette.
+
 # Sezione 7: Sospensione e denuncia
 
 ###### Art. 23 Competenza
@@ -287,7 +299,7 @@ Il Dipartimento federale delle finanze (DFF) può agire soltanto con l’autoriz
 
 <sup>1</sup> È punito con la multa sino a 100 000 franchi chiunque nella rendicontazione Paese per Paese fornisce intenzionalmente informazioni errate o incomplete che falsano in modo sostanziale le informazioni richieste e danno un’immagine non veritiera della situazione.
 
-<sup>2</sup> Se la multa applicabile non supera i 25 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge del 22 marzo 1974[^9] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’impresa al pagamento della multa (art. 7 DPA).
+<sup>2</sup> Se la multa applicabile non supera i 25 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge del 22 marzo 1974[^10] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’impresa al pagamento della multa (art. 7 DPA).
 
 ###### Art. 26 Infrazioni contro decisioni dell’autorità
 
@@ -295,7 +307,7 @@ Il Dipartimento federale delle finanze (DFF) può agire soltanto con l’autoriz
 
 ###### Art. 27 Procedura
 
-<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla DPA[^10].
+<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla DPA[^11].
 
 <sup>2</sup> L’autorità di perseguimento e di giudizio è l’AFC.
 
@@ -303,7 +315,7 @@ Il Dipartimento federale delle finanze (DFF) può agire soltanto con l’autoriz
 
 ###### Art. 28 Competenza di approvazione
 
-Il Consiglio federale è competente per l’inclusione di uno Stato o un territorio nell’elenco delle Giurisdizioni secondo la sezione 8 paragrafo 1 lettera e dell’Accordo SRPP[^11].
+Il Consiglio federale è competente per l’inclusione di uno Stato o un territorio nell’elenco delle Giurisdizioni secondo la sezione 8 paragrafo 1 lettera e dell’Accordo SRPP[^12].
 
 ###### Art. 29 Modifiche dell’accordo applicabile
 
@@ -311,7 +323,7 @@ L’Assemblea federale approva mediante decreto federale semplice le modifiche d
 
 ###### Art. 30 Trasmissione di rendicontazioni Paese per Paese relative a periodi fiscali anteriori all’entrata in vigore della presente legge
 
-<sup>1</sup> L’AFC trasmette, secondo le modalità dell’Accordo SRPP[^12], alle autorità competenti degli Stati partner in cui risiedono enti costitutivi dello stesso gruppo di imprese multinazionale le rendicontazioni Paese per Paese relative a periodi fiscali anteriori all’entrata in vigore della presente legge fornite su base volontaria da una società madre residente in Svizzera a partire dall’entrata in vigore della presente legge.
+<sup>1</sup> L’AFC trasmette, secondo le modalità dell’Accordo SRPP[^13], alle autorità competenti degli Stati partner in cui risiedono enti costitutivi dello stesso gruppo di imprese multinazionale le rendicontazioni Paese per Paese relative a periodi fiscali anteriori all’entrata in vigore della presente legge fornite su base volontaria da una società madre residente in Svizzera a partire dall’entrata in vigore della presente legge.
 
 <sup>2</sup> L’AFC segnala alle autorità competenti degli Stati partner le restrizioni inerenti all’impiego delle rendicontazioni Paese per Paese trasmesse e l’obbligo del segreto previsto dall’Accordo SRPP.
 
@@ -329,7 +341,7 @@ Per i periodi fiscali oggetto di rendicontazione l’obbligo di presentare una r
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° dicembre 2017[^13]
+Data dell’entrata in vigore: 1° dicembre 2017[^14]
 
 [^1]: RS 101
 [^2]: FF 2017 33
@@ -339,8 +351,9 @@ Data dell’entrata in vigore: 1° dicembre 2017[^13]
 [^6]: RS 642.14
 [^7]: RS 431.03
 [^8]: RS 0.654.1; FF 2017 103
-[^9]: RS 313.0
+[^9]: Introdotto dal n. I 8 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
 [^10]: RS 313.0
-[^11]: RS 0.654.1; FF 2017 103
+[^11]: RS 313.0
 [^12]: RS 0.654.1; FF 2017 103
-[^13]: DCF del 18 ott. 2017.
+[^13]: RS 0.654.1; FF 2017 103
+[^14]: DCF del 18 ott. 2017.
