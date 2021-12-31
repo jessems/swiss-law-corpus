@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/209989/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.11.2021)
+du 28.03.2007 (état au 01.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -777,10 +777,11 @@ La législation spéciale est applicable au corps enseignant des établissements
 du degré secondaire II et des écoles supérieures. *
 Art. 45a * Indemnisation du corps enseignant
 1
-Tout membre du corps enseignant de l’école obligatoire qui, en raison de mesures pédagogiques particulières selon l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école enfantine et à l’école
-obligatoire (OMPP)1), voit sa charge de travail augmenter considérablement
-parce qu’il doit s’entretenir avec des spécialistes ou se déplacer d’un lieu de
-travail à un autre, est indemnisé à raison de deux leçons par semaine au maximum. *
+Tout membre du corps enseignant de l’école obligatoire qui, en raison de mesures pédagogiques particulières selon l’ordonnance du 19 septembre 2007 régissant les mesures de pédagogie spécialisée ordinaires et les mesures de
+soutien relevant de l'offre ordinaire de l'école obligatoire (OMO) 1), voit sa
+charge de travail augmenter considérablement parce qu’il doit s’entretenir avec
+des spécialistes ou se déplacer d’un lieu de travail à un autre, est indemnisé à
+raison de deux leçons par semaine au maximum. *
 2
 
 Les inspecteurs et inspectrices scolaires décident de la charge de travail exceptionnelle et du montant de l’indemnisation.
@@ -1532,7 +1533,7 @@ Les prescriptions de calcul ainsi que les principes applicables à l’utilisati
 à la répartition des ressources attribuées aux pools sont fixés à l’annexe 4. *
 3
 
-Le service désigné de la Direction de l’instruction et de la culture publique fixe
+Le service désigné de la Direction de l’instruction publique et de la culture fixe
 le pool de direction ainsi que le pool destiné à la direction de l’enseignement
 spécialisé. *
 
@@ -3473,6 +3474,8 @@ Décision
 01.09.2021
 01.09.2021
 01.09.2021
+10.11.2021
+10.11.2021
 
 430.251.0
 Entrée en vigueur
@@ -3488,6 +3491,8 @@ Entrée en vigueur
 01.11.2021
 01.11.2021
 01.11.2021
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -3507,6 +3512,8 @@ Art. 95 al. 2
 Art. 95 al. 4
 Art. 96 al. 1
 Art. 97 al. 1
+Art. 45a al. 1
+Art. 91 al. 3
 
 modifié
 modifié
@@ -3520,6 +3527,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 21-067
 21-067
@@ -3533,6 +3542,8 @@ modifié
 21-067
 21-067
 21-067
+21-114
+21-114
 
 430.251.0
 
@@ -4268,6 +4279,7 @@ Art. 45 al. 2
 Art. 45a
 Art. 45a al. 1
 Art. 45a al. 1
+Art. 45a al. 1
 Art. 45a al. 3
 Art. 46 al. 1
 Art. 47 al. 2
@@ -4285,7 +4297,6 @@ Art. 49 al. 1, c
 Art. 49 al. 1, d
 Art. 49 al. 3
 Art. 49 al. 3, d
-Art. 49 al. 4
 
 26.02.2014
 01.09.2021
@@ -4313,6 +4324,7 @@ Art. 49 al. 4
 19.09.2007
 10.01.2013
 01.09.2021
+10.11.2021
 01.09.2021
 01.09.2021
 01.09.2021
@@ -4330,7 +4342,6 @@ Art. 49 al. 4
 17.10.2012
 17.10.2012
 11.11.2020
-22.10.2014
 
 Entrée en vigueur
 01.08.2014
@@ -4359,6 +4370,7 @@ Entrée en vigueur
 01.01.2008
 01.08.2013
 01.11.2021
+01.01.2022
 01.11.2021
 01.11.2021
 01.11.2021
@@ -4376,7 +4388,6 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2021
-01.01.2015
 
 Modification
 
@@ -4411,6 +4422,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -4425,7 +4437,6 @@ modifié
 introduit
 modifié
 modifié
-introduit
 
 14-31
 21-067
@@ -4453,6 +4464,7 @@ introduit
 07-99
 13-9
 21-067
+21-114
 21-067
 21-067
 21-067
@@ -4470,7 +4482,6 @@ introduit
 12-93
 12-93
 20-117
-14-96
 
 430.251.0
 
@@ -4480,6 +4491,7 @@ Elément
 
 Décision
 
+Art. 49 al. 4
 Art. 49 al. 5
 Art. 49 al. 6
 Art. 50 al. 1
@@ -4523,8 +4535,8 @@ Art. 75 al. 1
 Art. 75 al. 1
 Art. 75 al. 1
 Art. 75 al. 2
-Art. 75 al. 2
 
+22.10.2014
 26.02.2014
 01.09.2021
 03.03.2010
@@ -4568,9 +4580,9 @@ Art. 75 al. 2
 10.01.2013
 01.09.2021
 10.01.2013
-01.09.2021
 
 Entrée en vigueur
+01.01.2015
 01.08.2014
 01.11.2021
 01.08.2010
@@ -4614,12 +4626,12 @@ Entrée en vigueur
 01.08.2013
 01.11.2021
 01.08.2013
-01.11.2021
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
 modifié
 modifié
@@ -4654,7 +4666,6 @@ modifié
 modifié
 introduit
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -4665,6 +4676,7 @@ modifié
 modifié
 modifié
 
+14-96
 14-31
 21-067
 10-27
@@ -4708,7 +4720,6 @@ modifié
 13-9
 21-067
 13-9
-21-067
 
 51
 
@@ -4718,6 +4729,7 @@ Elément
 
 Décision
 
+Art. 75 al. 2
 Art. 75 al. 3
 Art. 75 al. 3
 Art. 76 al. 1
@@ -4749,6 +4761,7 @@ Art. 91 al. 1
 Art. 91 al. 2
 Art. 91 al. 2
 Art. 91 al. 3
+Art. 91 al. 3
 Art. 92
 Art. 92 al. 1
 Art. 92 al. 2
@@ -4760,9 +4773,8 @@ Titre 9.2b
 Art. 92a
 Art. 92a al. 3
 Art. 93
-Art. 93
-Art. 93 al. 1, a
 
+01.09.2021
 03.03.2010
 01.09.2021
 01.09.2021
@@ -4794,6 +4806,7 @@ Art. 93 al. 1, a
 10.01.2013
 26.02.2014
 01.09.2021
+10.11.2021
 26.02.2014
 26.02.2014
 10.01.2013
@@ -4805,10 +4818,9 @@ Art. 93 al. 1, a
 26.02.2014
 01.09.2021
 03.03.2010
-26.02.2014
-10.01.2013
 
 Entrée en vigueur
+01.11.2021
 01.08.2010
 01.11.2021
 01.11.2021
@@ -4840,6 +4852,7 @@ Entrée en vigueur
 01.08.2013
 01.08.2015
 01.11.2021
+01.01.2022
 01.08.2015
 01.08.2015
 01.08.2013
@@ -4851,8 +4864,6 @@ Entrée en vigueur
 01.08.2015
 01.11.2021
 01.08.2010
-01.08.2015
-01.08.2013
 
 Modification
 
@@ -4877,32 +4888,33 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-titre modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
 modifié
 abrogé
+titre modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
 modifié
 
+21-067
 10-27
 21-067
 21-067
@@ -4934,6 +4946,7 @@ modifié
 13-9
 14-31
 21-067
+21-114
 14-31
 14-31
 13-9
@@ -4945,8 +4958,6 @@ modifié
 14-31
 21-067
 10-27
-14-31
-13-9
 
 430.251.0
 
@@ -4956,6 +4967,8 @@ Elément
 
 Décision
 
+Art. 93
+Art. 93 al. 1, a
 Art. 93 al. 2, a
 Titre 9.2c
 Art. 94
@@ -4998,9 +5011,9 @@ Annexe 1A
 Annexe 1A
 Annexe 1A
 Annexe 1A
-Annexe 2
-Annexe 2
 
+26.02.2014
+10.01.2013
 10.01.2013
 26.02.2014
 26.02.2014
@@ -5043,10 +5056,10 @@ Annexe 2
 26.10.2016
 15.02.2017
 30.05.2018
-03.03.2010
-26.02.2014
 
 Entrée en vigueur
+01.08.2015
+01.08.2013
 01.08.2013
 01.08.2015
 01.08.2015
@@ -5089,13 +5102,13 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2018
-01.08.2010
-01.08.2014
 
 Modification
 
 Référence ROB
 
+abrogé
+modifié
 modifié
 introduit
 titre modifié
@@ -5138,9 +5151,9 @@ introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
+14-31
+13-9
 13-9
 14-31
 14-31
@@ -5183,8 +5196,6 @@ Contenu modifié
 16-071
 17-010
 18-044
-10-27
-14-31
 
 53
 
@@ -5194,6 +5205,8 @@ Elément
 
 Décision
 
+Annexe 2
+Annexe 2
 Annexe 2
 Annexe 3A
 Annexe 3A
@@ -5207,6 +5220,8 @@ Annexe 4
 Annexe 4
 Annexe 4
 
+03.03.2010
+26.02.2014
 26.10.2016
 03.03.2010
 26.02.2014
@@ -5221,6 +5236,8 @@ Annexe 4
 19.09.2018
 
 Entrée en vigueur
+01.08.2010
+01.08.2014
 01.08.2017
 01.08.2010
 01.08.2014
@@ -5250,7 +5267,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 
+10-27
+14-31
 16-071
 10-27
 14-31
