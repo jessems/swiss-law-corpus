@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "fr"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/187983/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
 
 910.11
 Règlement sur l'agriculture (RAgri)
-du 27.03.2007 (version entrée en vigueur le 01.05.2020)
+du 27.03.2007 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture et ses ordonnances d'exécution;
@@ -52,11 +52,11 @@ Art. 2
 Dénominations
 1
 Dans le présent règlement, sont dénommés:
-a) AOP/IGP: l'ordonnance fédérale du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles et des produits agricoles transformés (ordonnance sur les
-AOP et les IGP)
+a) AOP/IGP: l'ordonnance fédérale du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (ordonnance sur les AOP et
+les IGP)
 b) LAgr: la loi fédérale du 29 avril 1998 sur l'agriculture
 c) LAgri: la loi du 3 octobre 2006 sur l'agriculture
-d) LIAG: la loi du 23 juin 2006 sur l'Institut agricole de l'Etat de Fribourg
+d) LGn: la loi du 23 juin 2006 sur Grangeneuve
 e) OAS: l'ordonnance fédérale du 7 décembre 1998 sur les améliorations
 structurelles dans l'agriculture (ordonnance sur les améliorations structurelles)
 f)
@@ -67,30 +67,32 @@ d'accompagnement social dans l'agriculture
 h) OPPr: l'ordonnance fédérale du 23 novembre 2005 sur la production
 primaire
 i)
-OQL: l'ordonnance fédérale du 23 novembre 2005 sur la qualité du lait
+OCL: l'ordonnance fédérale du 20 octobre 2010 sur le contrôle du lait
 j)
 OTerm: l'ordonnance fédérale du 7 décembre 1998 sur la terminologie
 agricole et la reconnaissance des formes d'exploitation (ordonnance sur
 la terminologie agricole)
 k) Direction: la Direction des institutions, de l'agriculture et des forêts
 l)
-Service: le Service de l'agriculture
-m) IAG: l'Institut agricole de l'Etat de Fribourg, à Grangeneuve
+…
+m) …
 n) OFAG: l'Office fédéral de l'agriculture.
 Art. 3
 Compétences financières
 1
 Pour les aides financières accordées sous forme de prêts et/ou de crédits
-d'investissements, le montant devant être pris en considération pour la détermination de la compétence décisionnelle correspond à la somme des prêts et/
-ou des crédits d'investissements octroyés par le canton (y compris le solde
+d'investissements, le montant devant être pris en considération pour la détermination de la compétence décisionnelle correspond à la somme des prêts
+et/ou des crédits d'investissements octroyés par le canton (y compris le solde
 des prêts et des crédits d'investissements alloués antérieurement).
-2
-En cas d'aide combinée (aides remboursables et contributions à fonds perdu), les contributions allouées à fonds perdu s'ajoutent au total des aides financières remboursables.
+
 2
 
 910.11
 
 Agriculture – R
+
+En cas d'aide combinée (aides remboursables et contributions à fonds perdu), les contributions allouées à fonds perdu s'ajoutent au total des aides financières remboursables.
+2
 
 2
 
@@ -106,9 +108,9 @@ LAgr)
 Dispositions économiques générales (art. 8ss LAgr)
 
 Art. 4
-Assurance de la qualité (art. 11 LAgr et 12 OQL)
+Assurance de la qualité (art. 11 LAgr)
 1
-Les tâches en relation avec l'assurance de la qualité sont en principe exécutées par l'IAG.
+Les tâches en relation avec l'assurance de la qualité sont en principe exécutées par Grangeneuve.
 2
 Les contrôles du respect des règles d'hygiène dans les unités d'élevage et des
 exigences en matière de protection des animaux doivent être coordonnés avec
@@ -171,13 +173,11 @@ charges cantonales.
 Production végétale (art. 54ss LAgr)
 
 Art. 9
-
-Oléagineux, légumineuses à graines et plantes à fibres (art. 56,
-57 et 59 LAgr)
+Cultures particulières (art. 54 et 55 LAgr)
 1
-Les demandes de contributions à la surface et à la transformation dans la
-culture des champs font l'objet de la procédure prévue en matière de paiements directs et de contributions, conformément aux articles 13 et suivants du
-présent règlement.
+Les demandes de contributions à des cultures particulières et au supplément
+pour les céréales font l'objet de la procédure prévue en matière de paiements
+directs et de contributions, conformément aux articles 13 et suivants du présent règlement.
 2.1.4
 
 Economie vitivinicole (art. 60ss LAgr)
@@ -195,6 +195,7 @@ d'origine;
 d) d'autoriser les plantations de nouvelles vignes et de fixer les modalités
 de notification des reconstitutions;
 e) d'ordonner l'arrachage des vignes plantées illicitement;
+
 4
 
 910.11
@@ -210,7 +211,8 @@ de fixer les règles d'exécution des contrôles de la vendange.
 Art. 11
 Autorités et compétences – Unité administrative
 1
-Le Service exerce toutes les activités de nature administrative liées à l'exécution des tâches et des compétences attribuées à la Direction.
+Grangeneuve exerce toutes les activités de nature administrative liées à
+l'exécution des tâches et des compétences attribuées à la Direction.
 2
 Il est responsable, en particulier, de la tenue et de la mise à jour des divers
 registres, notamment du cadastre viticole, de l'application des mesures fédérales d'aide en faveur de la viticulture ainsi que de l'organisation et de la surveillance des contrôles de la vendange.
@@ -225,7 +227,7 @@ nommés par le Conseil d'Etat, dont deux représentent les associations professi
 de Cheyres/Font.
 2
 La Commission est présidée par le conseiller d'Etat ou la conseillère d'Etat
-en charge de la Direction. Le secrétariat est assuré par le Service.
+en charge de la Direction. Le secrétariat est assuré par Grangeneuve.
 3
 Les commissaires viticoles participent aux séances de la Commission avec
 voix consultative.
@@ -239,15 +241,15 @@ publiques accessoires, de même que celles qui sont fixées dans le règlement
 sur l'organisation et le fonctionnement des commissions de l'Etat, sont applicables.
 2.2
 
-Paiements directs et contributions (art. 56ss et 70ss LAgr et 7
+Paiements directs et contributions (art. 54ss et 70ss LAgr et 7
 LAgri)
 
 Art. 13
 Inscriptions et conditions
 1
 Pour bénéficier des paiements directs et des contributions prévus par le droit
-fédéral, l'exploitant ou l'exploitante doit en faire la demande au Service au
-moyen des formules ad hoc, dûment remplies et signées.
+fédéral et cantonal, l'exploitant ou l'exploitante doit en faire la demande à
+Grangeneuve au moyen des formules ad hoc, dûment remplies.
 
 5
 
@@ -255,11 +257,14 @@ moyen des formules ad hoc, dûment remplies et signées.
 
 Agriculture – R
 
-Le Service fixe les délais et modalités d'inscription pour les demandes de
+Grangeneuve fixe les délais et modalités d'inscription pour les demandes de
 paiements directs et de contributions.
 3
 Il détermine en outre, au besoin, les exigences laissées à la compétence du
 canton par le droit fédéral dans le cadre des paiements directs et des contributions.
+4
+Il octroie la participation cantonale exigée par le droit fédéral en matière de
+paiements directs et de contributions.
 2
 
 Art. 14
@@ -274,11 +279,12 @@ consultative pour la mise en réseau
 Il est institué une Commission consultative pour la mise en réseau, composée de sept membres nommés par le Conseil d'Etat et issus:
 a) des milieux de protection de la nature (deux membres);
 b) des milieux agricoles (deux membres);
-c) du Service (un membre);
+c) …
 d) du Service des forêts et de la nature (un membre);
-e) de l'IAG (un membre).
+e) de Grangeneuve (deux membres).
 2
-La Commission est présidée par le membre représentant l'IAG, qui en assure également le secrétariat.
+La Commission est présidée par un membre représentant Grangeneuve, qui
+en assure également le secrétariat.
 3
 En sa qualité d'organe consultatif, la Commission est appelée à examiner et
 à préaviser les projets de mise en réseau.
@@ -291,24 +297,27 @@ Art. 14b
 Contributions à la biodiversité (art. 73 LAgr) – Approbation des
 projets de mise en réseau
 1
-Les projets de mise en réseau font l'objet d'une approbation du Service, sur
-le préavis de la Commission.
+Les projets de mise en réseau font l'objet d'une approbation de Grangeneuve, sur le préavis de la Commission.
 2
-Le refus d'approbation peut faire l'objet d'une réclamation auprès du Service, conformément à l'article 41 LAgri.
-Art. 15
-Contributions d'estivage (art. 77 al. 3 LAgr)
-1
-Les contributions d'estivage ne sont versées qu'aux exploitants et exploitantes à titre personnel.
+Le refus d'approbation peut faire l'objet d'une réclamation, conformément à
+l'article 41 LAgri.
+
 6
 
 910.11
 
 Agriculture – R
 
+Art. 15
+1
+…
+
+Contributions d'estivage (art. 77 al. 3 LAgr)
+
 Art. 16
 Contrôles – Compétences
 1
-Le Service est responsable de l'exécution des contrôles.
+Grangeneuve est responsable de l'exécution des contrôles.
 2
 Il dispose des préposés locaux à l'agriculture et peut requérir l'appui des
 autres unités administratives de l'Etat pour assurer l'exécution de certains
@@ -325,19 +334,16 @@ Art. 17
 Art. 18
 Contrôles – Surveillance des contrôles
 1
-Le Service surveille le bon déroulement des contrôles délégués, notamment
-en procédant par sondage à des contrôles subséquents sur les exploitations.
+Grangeneuve surveille le bon déroulement des contrôles délégués, notamment en procédant par sondage à des contrôles subséquents sur les exploitations.
 Art. 19
-Décision du Service
+Décision
 1
-Le Service détermine si le requérant ou la requérante a droit aux paiements
-directs ou à la contribution requise et, le cas échéant, en fixe le montant.
+Grangeneuve détermine si le requérant ou la requérante a droit aux paiements directs ou à la contribution requise et, le cas échéant, en fixe le montant.
 2
 …
 3
 En cas de demande abusive, ou lorsque le traitement de la demande a nécessité des démarches administratives particulières, du fait notamment d'indications inexactes ou incomplètes dans les formules ad hoc, ou de retard dans le
-dépôt de celles-ci, le Service peut percevoir un émolument allant jusqu'à 500
-francs.
+dépôt de celles-ci, un émolument allant jusqu'à 500 francs peut être perçu.
 2.3
 
 Mesures d'accompagnement social (art. 78ss LAgr et 39 LAgri)
@@ -348,8 +354,8 @@ Aide aux exploitations paysannes (art. 78ss LAgr et 39 al. 2 LAgri) – Compéte
 1
 L'aide aux exploitations paysannes prévue par la législation fédérale est allouée par la Direction.
 2
-La Direction peut déléguer au Service la compétence de statuer sur ces aides
-lorsque leur montant n'excède pas 50'000 francs.
+La Direction peut déléguer à Grangeneuve la compétence de statuer sur ces
+aides lorsque leur montant n'excède pas 50'000 francs.
 
 7
 
@@ -361,28 +367,11 @@ Art. 21
 
 Aide aux exploitations paysannes (art. 78ss LAgr et 39 al. 2 LAgri) – Procédure
 1
-Les demandes d'aide sont adressées au Service, qui est chargé d'analyser
-toutes les questions en rapport avec ces aides, d'établir les faits et de formu ler, le cas échéant, une proposition de décision à la Direction.
+Les demandes d'aide sont adressées à Grangeneuve, qui est chargé d'analyser toutes les questions en rapport avec ces aides, d'établir les faits et de for muler, le cas échéant, une proposition de décision à la Direction.
 Art. 22
-
-Aide fédérale à la reconversion professionnelle des agriculteurs
-(art. 86a LAgr et OMAS)
-1
-Le Service reçoit et instruit les demandes des agriculteurs et agricultrices
-domiciliés dans le canton de Fribourg, effectue le suivi des dossiers en cours
-et communique les données utiles à l'OFAG.
-2
-Il est notamment compétent pour:
-a) recevoir les demandes d'aide et adopter le préavis du canton à l'intention de l'OFAG;
-b) procéder au versement des aides en faveur des bénéficiaires;
-c) rendre une décision de réduction ou de refus du versement ainsi que de
-remboursement des aides;
-d) requérir l'inscription de la mention au registre foncier;
-e) contrôler la cession d'exploitation durant une période de vingt ans
-comme condition pour l'octroi des aides à la reconversion professionnelle;
-f)
-le cas échéant, déduire de l'octroi des paiements directs le remboursement des aides.
 2.4
+
+…
 
 Amélioration des structures (art. 87ss LAgr)
 
@@ -394,6 +383,28 @@ Améliorations foncières, bâtiments ruraux et développement régional (art. 9
 Toutes les questions en rapport avec les projets d'améliorations foncières de
 bâtiments ruraux et de développement régional sont réglées par la législation
 sur les améliorations foncières.
+2.4.2 Crédits d'investissements (art. 105ss LAgr)
+Art. 24
+Procédure – Demande
+1
+Les demandes de crédits d'investissements sont adressées à Grangeneuve de
+manière qu'elles puissent être examinées avant la mise en chantier (travaux)
+ou l'acquisition projetée.
+2
+Grangeneuve examine si les travaux envisagés ou l'acquisition envisagée
+sont susceptibles d'être mis au bénéfice d'un crédit d'investissements. Dans
+l'affirmative, il se fait produire un dossier dont il précise le contenu.
+3
+Il informe le requérant ou la requérante si la demande de crédits d'investissements ne satisfait pas aux exigences légales.
+Art. 25
+
+Procédure – Octroi des crédits d'investissements et début des travaux ou acquisition anticipés
+1
+Il est interdit de commencer les travaux ou de faire des acquisitions avant la
+décision d'octroi des crédits d'investissements, sauf autorisation expresse de
+Grangeneuve.
+2
+Cette autorisation anticipée ne préjuge pas l'octroi des crédits d'investissements.
 
 8
 
@@ -401,35 +412,14 @@ sur les améliorations foncières.
 
 Agriculture – R
 
-2.4.2 Crédits d'investissements (art. 105ss LAgr)
-Art. 24
-Procédure – Demande
-1
-Les demandes de crédits d'investissements sont adressées au Service de manière qu'elles puissent être examinées avant la mise en chantier (travaux) ou
-l'acquisition projetée.
-2
-Le Service examine si les travaux envisagés ou l'acquisition envisagée sont
-susceptibles d'être mis au bénéfice d'un crédit d'investissements. Dans l'affirmative, il se fait produire un dossier dont il précise le contenu.
-3
-Le Service informe le requérant ou la requérante si la demande de crédits
-d'investissements ne satisfait pas aux exigences légales.
-Art. 25
-
-Procédure – Octroi des crédits d'investissements et début des travaux ou acquisition anticipés
-1
-Il est interdit de commencer les travaux ou de faire des acquisitions avant la
-décision d'octroi des crédits d'investissements, sauf autorisation expresse du
-Service.
-2
-Cette autorisation anticipée ne préjuge pas l'octroi des crédits d'investissements.
 Art. 26
 Procédure – Garanties et rang des garanties
 1
 Les crédits d'investissements sont, si possible, consentis contre des garanties
 réelles.
 2
-Le Service peut accepter que les garanties de l'Etat soient placées à un rang
-inférieur à celui d'autres créances.
+Grangeneuve peut accepter que les garanties de l'Etat soient placées à un
+rang inférieur à celui d'autres créances.
 Art. 27
 Crédits d'investissements minimaux
 1
@@ -444,22 +434,14 @@ Décision
 1
 Le Conseil d'Etat statue, conformément à l'article 3, sur l'octroi des crédits
 d'investissements dont le montant excède 500'000 francs.
-
-9
-
-910.11
-
-Agriculture – R
-
-La Direction statue sur les demandes portant sur des montants qui n'excèdent pas 500'000 francs. Elle peut déléguer au Service la compétence de
-statuer sur ces aides lorsque leur montant n'excède pas 50'000 francs.
+2
+La Direction statue sur les demandes portant sur des montants qui n'excèdent pas 500'000 francs. Elle peut déléguer à Grangeneuve la compétence
+de statuer sur ces aides lorsque leur montant n'excède pas 50'000 francs.
 3
 Si des hypothèques doivent être établies, la décision sert d'attestation pour la
 constitution de l'hypothèque au registre foncier, conformément à l'article 70
 de la loi du 10 février 2012 d'application du code civil suisse pour le canton
 de Fribourg.
-2
-
 Art. 30
 Frais de procédure (art. 112 LAgr)
 1
@@ -471,33 +453,33 @@ Dispositions communes (art. 87ss LAgr)
 Art. 31
 Limites de charge (art. 89 al. 1 let. d LAgr)
 1
-En cas de besoin, le Service se fait produire la limite de charge. Il peut reconnaître les limites de charge calculées par la Chambre fribourgeoise d'agriculture.
+En cas de besoin, Grangeneuve se fait produire la limite de charge. Il peut
+reconnaître les limites de charge calculées par la Chambre fribourgeoise
+d'agriculture.
 Art. 32
 Surveillance (art. 92 LAgr)
 1
-Le Service surveille la conformité de l'utilisation des aides versées pour
+Grangeneuve surveille la conformité de l'utilisation des aides versées pour
 l'amélioration des structures.
-2
-Dans la mesure du possible, il coordonne ses inspections avec d'autres
-contrôles sur l'exploitation, conformément à l'article 42.
-2.5
-
-Recherche et vulgarisation, encouragement de la sélection végétale
-et animale (art. 113ss LAgr)
-
-Art. 33
-Vulgarisation (art. 136 LAgr et 8 al. 2 LAgri)
-1
-Les tâches en matière de vulgarisation sont exercées par l'IAG, conformément à la loi sur l'Institut agricole de l'Etat de Fribourg, à Grangeneuve.
-
-10
+9
 
 910.11
 
 Agriculture – R
 
+Dans la mesure du possible, il coordonne ses inspections avec d'autres
+contrôles sur l'exploitation, conformément à l'article 42.
+2
+
+2.5
+
+…
+
+Art. 33
 2.6
 2.6.1
+
+…
 
 Protection des végétaux et moyens de production (art. 148ss LAgr)
 Protection des végétaux (art. 149ss LAgr)
@@ -522,37 +504,32 @@ Art. 36
 Commission de la protection des végétaux – Composition et organisation
 1
 La CPV est composée de neuf membres, dont une personne représentant:
-a)
-b)
-c)
-d)
-
-le Service de l'agriculture;
-le Service de l'environnement;
-le Service des forêts et de la nature;
-le Service de la sécurité alimentaire et des affaires vétérinaires, par le
+a) Grangeneuve;
+b) le Service de l'environnement;
+c) le Service des forêts et de la nature;
+d) le Service de la sécurité alimentaire et des affaires vétérinaires, par le
 ou la chimiste cantonal-e;
-e) l'IAG;
+e) …
 f)
 les milieux agricoles.
-2
-La présidence de la CPV est assurée par le ou la chef-fe du Service de l'agriculture.
-3
-Son secrétariat est assuré par l'IAG.
-4
-Pour le surplus, son fonctionnement et son organisation sont régis par le règlement sur l'organisation et le fonctionnement des commissions de l'Etat.
 
-11
+10
 
 910.11
 
 Agriculture – R
 
+La présidence de la CPV est assurée par la personne représentant Grangeneuve.
+3
+Son secrétariat est assuré par Grangeneuve.
+4
+Pour le surplus, son fonctionnement et son organisation sont régis par le règlement sur l'organisation et le fonctionnement des commissions de l'Etat.
+2
+
 Art. 37
-IAG
+Service phytosanitaire cantonal
 1
-L'IAG fait office de Service phytosanitaire cantonal au sens de la législation
-fédérale.
+Grangeneuve fait office de Service phytosanitaire cantonal au sens de la législation fédérale.
 2
 Il dispose notamment des attributions et compétences suivantes:
 a) il exécute les tâches qui lui sont confiées en matière de protection des
@@ -582,8 +559,7 @@ Production primaire et coordination des contrôles (art. 159a et
 1
 Les contrôles de la production primaire qui doivent être effectués sur les exploitations agricoles doivent être mis en œuvre conformément aux principes
 fixés à l'article 42.
-
-12
+11
 
 910.11
 
@@ -598,14 +574,14 @@ OTerm)
 Art. 39
 Procédure de reconnaissance
 1
-Le Service est chargé de la reconnaissance des formes d'exploitation et de
+Grangeneuve est chargé de la reconnaissance des formes d'exploitation et de
 communautés.
 2
-Les demandes sont adressées au Service, accompagnées de tous les documents requis. Elles doivent être motivées.
+Les demandes lui sont adressées, accompagnées de tous les documents requis. Elles doivent être motivées.
 Art. 40
 Vérification de la reconnaissance
 1
-Le Service vérifie périodiquement si les exploitations et les communautés
+Grangeneuve vérifie périodiquement si les exploitations et les communautés
 reconnues satisfont aux conditions posées par l'ordonnance fédérale sur la terminologie agricole et la reconnaissance des formes d'exploitation.
 2
 Il vérifie sans délai la reconnaissance des communautés d'exploitation, notamment lorsque les circonstances laissent supposer:
@@ -614,14 +590,14 @@ ou,
 b) pour les unités de production concernées, qu'une modification des rapports de propriété s'est produite depuis la reconnaissance, ou
 c) que les contrats de bail à ferme agricole existant au moment de la reconnaissance sont modifiés.
 Art. 41
-Décision du Service
+Décision
 1
-Le Service décide si les exploitations ou les communautés satisfont aux
+Grangeneuve décide si les exploitations ou les communautés satisfont aux
 conditions de reconnaissance posées par l'ordonnance fédérale sur la terminologie agricole et la reconnaissance des formes d'exploitation.
 2
 Si une exploitation ou une communauté reconnue ne satisfait plus aux
-conditions requises, le Service révoque la reconnaissance accordée formellement ou tacitement. Il fixe dans sa décision la date à laquelle la révocation
-prend effet.
+conditions requises, il révoque la reconnaissance accordée formellement ou
+tacitement. Il fixe dans sa décision la date à laquelle la révocation prend effet.
 2.7.2
 
 Exécution et coordination des contrôles (art. 181 al. 1 LAgr et 7 al. 2
@@ -630,16 +606,15 @@ LAgri)
 Art. 42
 Compétences
 1
-Le Service est chargé de l'ensemble des contrôles qui doivent être effectués
-sur les exploitations agricoles.
-13
+Grangeneuve est chargé de l'ensemble des contrôles qui doivent être effectués sur les exploitations agricoles.
+
+12
 
 910.11
 
 Agriculture – R
 
-Si des contrôles exigent la présence de spécialistes, le Service coordonne
-leurs interventions sur l'exploitation agricole. A cet effet, ces unités spécialisées informent préalablement le Service de l'intervention programmée.
+Si des contrôles exigent la présence de spécialistes, il coordonne leurs interventions sur l'exploitation agricole. A cet effet, ces unités spécialisées l'informent préalablement de l'intervention programmée.
 3
 Il en est de même lorsque les contrôles sont effectués par des organismes
 accrédités ou reconnus.
@@ -667,11 +642,9 @@ Organisation (art. 5ss LAgri)
 Art. 44
 Conseil d'Etat (art. 5 et 6 LAgri)
 1
-Les objectifs généraux de la politique agricole cantonale sont fixés en fonction du programme quadriennal de la politique agricole fédérale. Ils doivent
-être adoptés dans l'année qui suit la fixation par les Chambres fédérales de
-l'enveloppe financière quadriennale.
+Les objectifs généraux de la politique agricole cantonale sont fixés en fonction du programme de la politique agricole fédérale.
 2
-Le programme quadriennal cantonal porte en particulier sur les éléments
+Le programme quinquennal cantonal porte en particulier sur les éléments
 suivants:
 a) un rapport de situation;
 b) une synthèse de l'évolution de la politique agricole fédérale;
@@ -679,25 +652,30 @@ c) une synthèse de l'évolution de l'agriculture dans le contexte économique, 
 d) les perspectives d'évolution;
 e) les buts à atteindre, les mesures à mettre en œuvre et les moyens y rela tifs.
 3
-Les tâches mentionnées à l'alinéa 2 ci-dessus sont exécutées par l'IAG.
-
-14
-
-910.11
-
-Agriculture – R
-
+Les tâches mentionnées à l'alinéa 2 ci-dessus sont exécutées par Grangeneuve.
 Art. 45
 Commissions (art. 11 et 12 LAgri) – Commission de l'agriculture
 1
 En plus de son président ou de sa présidente, la Commission de l'agriculture
 (CAgri) est composée de dix membres, soit:
 a) cinq personnes issues des milieux de la production agricole;
-b) deux personnes issues des milieux de la transformation agricole;
-c) une personne issue des milieux de la protection de l'environnement et
+13
+
+910.11
+
+Agriculture – R
+
+b)
+c)
+d)
+e)
+
+deux personnes issues des milieux de la transformation agricole;
+une personne issue des milieux de la protection de l'environnement et
 de la nature;
-d) une personne issue des milieux de la protection des consommateurs;
-e) une personne issue des milieux de l'économie et/ou du tourisme.
+une personne issue des milieux de la protection des consommateurs;
+une personne issue des milieux de l'économie et/ou du tourisme.
+
 Art. 46
 
 Commissions (art. 11 et 12 LAgri) – Commission pour l'amélioration des structures en agriculture
@@ -717,28 +695,17 @@ en matière d'améliorations foncières.
 Art. 47
 Organisation et fonctionnement de la CAgri et de la CASA
 1
-La CAgri et la CASA se réunissent aussi souvent que le traitement des affaires l'exige, sur convocation du Service ou de la présidence.
+La CAgri et la CASA se réunissent aussi souvent que le traitement des affaires l'exige, sur convocation de Grangeneuve ou de la présidence.
 2
-Le secrétariat de la CAgri et de la CASA est assuré par le Service.
+Le secrétariat de la CAgri et de la CASA est assuré par Grangeneuve.
 3
 Pour le surplus, le fonctionnement et l'organisation de la CAgri et de la
 CASA sont régis par le règlement sur l'organisation et le fonctionnement des
 commissions de l'Etat.
-
-15
-
-910.11
-
-Agriculture – R
-
 Art. 48
-Institut agricole de l'Etat de Fribourg (art. 8 et 15 LAgri)
-1
-En plus des tâches qui lui sont confiées par la législation sur l'agriculture et
-les législations spéciales, l'IAG prête son concours à l'examen des questions
-techniques ou économiques dans les affaires qui exigent des connaissances
-particulières.
 3.2
+
+…
 
 Fonds rural (art. 16ss LAgri)
 
@@ -747,7 +714,12 @@ Exploitants et exploitantes d'entreprises agricoles – Bénéficiaires
 1
 Les prêts sont octroyés aux propriétaires d'entreprises agricoles qui les exploitent personnellement à titre principal, qu'ils agissent individuellement ou
 en communauté.
-2
+14
+
+910.11
+
+Agriculture – R
+
 Des prêts peuvent également être octroyés à des fermiers ou à des fermières
 s'ils sont au bénéfice d'un contrat de bail à ferme agricole de longue durée.
 Les conditions fixées à l'alinéa 1 doivent en outre être remplies.
@@ -755,6 +727,8 @@ Les conditions fixées à l'alinéa 1 doivent en outre être remplies.
 En zones de montagne II, III et IV, l'octroi de prêts peut être étendu aux personnes mentionnées aux alinéas 1 et 2, qui exploitent, à titre accessoire, une
 entreprise agricole qui nécessite au moins un besoin en travail de 0,75 UMOS
 (unité de main-d'œuvre standard).
+2
+
 Art. 50
 
 Exploitants et exploitantes d'entreprises agricoles – Conditions
@@ -771,13 +745,6 @@ e) la mesure à encourager par le Fonds est rationnelle, eu égard à l'évoluti
 f)
 le requérant ou la requérante donne les garanties nécessaires quant à la
 gestion de l'exploitation agricole, en particulier par sa formation et la tenue d'une comptabilité agricole.
-
-16
-
-910.11
-
-Agriculture – R
-
 Art. 51
 Subsidiarité
 1
@@ -792,8 +759,16 @@ achats de terres pour lesquels le prêt minimal est fixé à 20'000 francs.
 Le montant des prêts ne peut dépasser par projet 40 % de l'investissement
 total, après déduction des éventuelles autres aides publiques. Ce taux peut atteindre 50 % au plus pour les projets communautaires et 70 % au plus pour
 les projets réalisés en région de montagne.
-2
+
+15
+
+910.11
+
+Agriculture – R
+
 La somme maximale des prêts, y compris le solde des prêts non encore en tièrement remboursés, est fixée à 500'000 francs. Le Conseil d'Etat peut décider des exceptions.
+2
+
 Art. 53
 Autres conditions (art. 18 et 19 LAgri)
 1
@@ -807,7 +782,7 @@ Art. 54
 Fixation du taux d'intérêt (art. 16 et 19 al. 2 LAgri)
 1
 Les prêts sont accordés avec un intérêt réduit compris entre un minimum de
-1 % et un maximum de 3 %.
+0,75 % et un maximum de 3 %.
 2
 Un intérêt réduit supérieur au minimum fixé à l'alinéa 1 est perçu pour:
 a) l'achat de terres complémentaires,
@@ -815,13 +790,6 @@ b) la réalisation d'installations et d'infrastructures, ou
 c) la réalisation de projets de construction ou de rénovation d'infrastructures de mise en valeur, d'écoulement et de commercialisation des produits agricoles.
 3
 …
-
-17
-
-910.11
-
-Agriculture – R
-
 Art. 55
 Garanties et rang des garanties (art. 22 LAgri)
 1
@@ -831,18 +799,27 @@ a) la production d'une police d'assurance,
 b) un cautionnement, ou
 c) un engagement solidaire.
 2
-Le Service peut accepter que les garanties de l'Etat soient placées à un rang
-inférieur à celui d'autres créances.
+Grangeneuve peut accepter que les garanties de l'Etat soient placées à un
+rang inférieur à celui d'autres créances.
 Art. 56
 Procédure (art. 22 LAgri)
 1
-Les demandes de prêt doivent être adressées au Service.
+Les demandes de prêt doivent être adressées à Grangeneuve.
 2
 Dans le dispositif de la décision, l'autorité compétente fixe en particulier:
 a) le montant du prêt et le taux d'intérêt auquel il est soumis;
 b) la nature des garanties;
-c) les modalités d'amortissement;
-d) d'éventuelles autres conditions et charges, en particulier un éventuel
+16
+
+910.11
+
+Agriculture – R
+
+c)
+d)
+
+les modalités d'amortissement;
+d'éventuelles autres conditions et charges, en particulier un éventuel
 remboursement anticipé;
 e) les modalités de versement du prêt.
 3
@@ -858,20 +835,13 @@ Décision
 Le Conseil d'Etat statue, conformément à l'article 3, sur l'octroi des prêts
 dont le montant excède 500'000 francs.
 2
-La Direction statue sur les demandes portant sur des montants qui n'excèdent pas 500'000 francs. Elle peut déléguer au Service la compétence de
-statuer sur ces aides lorsque leur montant n'excède pas 50'000 francs.
+La Direction statue sur les demandes portant sur des montants qui n'excèdent pas 500'000 francs. Elle peut déléguer à Grangeneuve la compétence
+de statuer sur ces aides lorsque leur montant n'excède pas 50'000 francs.
 Art. 58
 Contrôle
 1
-Le Service peut procéder, pour vérifier l'affectation des prêts, à des
+Grangeneuve peut procéder, pour vérifier l'affectation des prêts, à des
 contrôles sur l'exploitation. Il les coordonne avec d'autres contrôles, conformément aux principes fixés à l'article 42.
-
-18
-
-910.11
-
-Agriculture – R
-
 Art. 59
 Remboursement
 1
@@ -884,6 +854,13 @@ Toutefois, le remboursement annuel minimal des prêts est fixé à 3000 francs
 pour les mesures individuelles et à 6000 francs pour les mesures collectives.
 4
 Les remboursements annuels des prêts sont compensés avec les contributions de la Confédération ou du canton versées à l'emprunteur ou à l'emprunteuse.
+
+17
+
+910.11
+
+Agriculture – R
+
 3.3
 
 Promotion et développement économique (art. 23ss LAgri)
@@ -910,13 +887,6 @@ liés au développement de marchés.
 3
 Les aides aux produits agricoles de proximité doivent permettre à des produits dont la commercialisation et la consommation relèvent de la culture alimentaire locale de demeurer une richesse patrimoniale essentielle pour
 l'image gastronomique et agrotouristique du canton.
-
-19
-
-910.11
-
-Agriculture – R
-
 Art. 62
 Mesures de promotion – Contributions de soutien
 1
@@ -930,8 +900,17 @@ b) des manifestations de promotion de l'élevage et des techniques de sélection
 c) des manifestations destinées à promouvoir l'écoulement des productions
 agricoles;
 d) des initiatives destinées à améliorer la qualité des produits;
-e) des projets ponctuels de recherche en relation avec la promotion des
+18
+
+910.11
+
+Agriculture – R
+
+e)
+
+des projets ponctuels de recherche en relation avec la promotion des
 produits agricoles.
+
 Art. 63
 Mesures de promotion – Manifestations événementielles
 1
@@ -957,13 +936,6 @@ constitués de différents partenaires d'une filière de production.
 2
 Les mesures de promotion peuvent être attribuées exceptionnellement à titre
 individuel, uniquement en vue de soutenir des projets novateurs ou le développement de nouveaux produits agricoles.
-
-20
-
-910.11
-
-Agriculture – R
-
 Art. 66
 
 Statut des requérants et requérantes – Complémentarité des mesures de promotion (art. 93 al. 1 let. c LAgr et 23 al. 2 LAgri)
@@ -973,11 +945,18 @@ promotion fédérales à prépondérance agricole.
 Art. 67
 Modalités procédurales – Demande
 1
-La demande est adressée au Service.
+La demande est adressée à Grangeneuve.
 2
 Elle est accompagnée d'un dossier complet justifiant les mesures de promotion requises.
 3
 En principe, elle doit être déposée au plus tard à la fin de l'année, pour l'année suivante.
+
+19
+
+910.11
+
+Agriculture – R
+
 Art. 68
 Modalités procédurales – Dossier de la demande
 1
@@ -999,7 +978,7 @@ ainsi que les études et les travaux préparatoires, par un argumentaire.
 Art. 69
 Modalités procédurales – Analyse de la demande
 1
-Le Service examine si les exigences sont remplies.
+Grangeneuve examine si les exigences sont remplies.
 2
 En tenant compte des spécificités de chacun des domaines d'intervention, il
 examine chaque projet notamment sous l'angle:
@@ -1007,16 +986,7 @@ a) de la stratégie commerciale et des objectifs de ventes;
 b) du potentiel commercial;
 c) des capacités de production;
 d) du système de commercialisation;
-21
-
-910.11
-
-Agriculture – R
-
-e)
-
-des capacités financières du requérant ou de la requérante.
-
+e) des capacités financières du requérant ou de la requérante.
 Art. 70
 Fixation du montant de l'aide
 1
@@ -1026,19 +996,24 @@ L'aide financière ne peut en principe pas excéder 50'000 francs par projet.
 Art. 71
 Octroi
 1
-Dans le cadre du programme quadriennal arrêté par le Conseil d'Etat, la Direction fixe le montant de l'aide ainsi que les modalités relatives à son octroi.
-Elle peut déléguer au Service la compétence de statuer sur ces aides lorsque
-leur montant n'excède pas 50'000 francs.
+Dans le cadre du programme quinquennal arrêté par le Conseil d'Etat, la Direction fixe le montant de l'aide ainsi que les modalités relatives à son octroi.
+Elle peut déléguer à Grangeneuve la compétence de statuer sur ces aides
+lorsque leur montant n'excède pas 50'000 francs.
+
+20
+
+910.11
+
+Agriculture – R
+
 Art. 72
 Suivi et contrôle
 1
-Le Service peut en tout temps se faire renseigner par le ou la bénéficiaire
+Grangeneuve peut en tout temps se faire renseigner par le ou la bénéficiaire
 sur l'état de réalisation du projet. A ces fins, il peut prendre part aux opérations conduisant à sa réalisation.
 2
-Au terme du projet, le ou la bénéficiaire remet au Service un rapport sur la
-réalisation du projet et des objectifs annoncés dans la demande. Le Service
-peut aussi se faire produire les documents idoines et procéder lui-même à
-cette analyse.
+Au terme du projet, le ou la bénéficiaire remet à Grangeneuve un rapport
+sur la réalisation du projet et des objectifs annoncés dans la demande. Grangeneuve peut aussi se faire produire les documents idoines et procéder luimême à cette analyse.
 Art. 73
 Réduction et/ou restitution de l'aide
 1
@@ -1056,22 +1031,13 @@ Conditions d'octroi de l'aide cantonale
 L'aide cantonale est allouée si:
 a) les conditions d'octroi des contributions d'estivage fédérales sont
 réunies;
-b) la production laitière du troupeau est transformée sur l'alpage, sous
+b)
+
+la production laitière du troupeau est transformée sur l'alpage, sous
 forme de production fromagère;
-c)
-
-la production fromagère est attestée par un organe officiel ou par une
+c) la production fromagère est attestée par un organe officiel ou par une
 interprofession dont le produit est reconnu;
-
-22
-
-910.11
-
-Agriculture – R
-
-d)
-
-l'alpage est situé entièrement dans le canton de Fribourg, dans la région
+d) l'alpage est situé entièrement dans le canton de Fribourg, dans la région
 d'estivage délimitée conformément à la législation fédérale.
 2
 Des surfaces situées en dehors de la zone délimitée selon la lettre d ci-dessus peuvent être considérées comme faisant partie de l'alpage si:
@@ -1083,21 +1049,27 @@ Volume des productions
 1
 Le volume des productions est calculé sur la base du volume déclaré à
 «TSM – Treuhand Stelle Milch».
+
+21
+
+910.11
+
+Agriculture – R
+
 Art. 76
 Renseignements et contrôles
 1
-Toute personne qui souhaite bénéficier des contributions autorise le Service
-à obtenir les renseignements nécessaires, notamment auprès des organisations
-laitières compétentes.
+Toute personne qui souhaite bénéficier des contributions autorise Grangeneuve à obtenir les renseignements nécessaires, notamment auprès des organisations laitières compétentes.
 2
-Le Service peut procéder à des contrôles sur l'exploitation, conformément à
-la procédure prévue en matière de paiements directs et de contributions.
+Grangeneuve peut procéder à des contrôles sur l'exploitation, conformément
+à la procédure prévue en matière de paiements directs et de contributions.
 Art. 77
 Procédure et octroi
 1
-La demande est adressée au Service dans le cadre de la procédure en matière de paiements directs.
+La demande est adressée à Grangeneuve dans le cadre de la procédure en
+matière de paiements directs.
 2
-La décision sur l'octroi est notifiée par le Service simultanément à la décision rendue en matière de paiements directs.
+…
 3.4.2
 
 Innovation (art. 34 LAgri)
@@ -1117,13 +1089,6 @@ de la Direction.
 5
 Le ou les projets vainqueurs sont désignés à la majorité des voix. En cas
 d'égalité, la voix de la présidence est prépondérante.
-
-23
-
-910.11
-
-Agriculture – R
-
 Art. 79
 Objet
 1
@@ -1136,6 +1101,12 @@ d) la mise en valeur de productions et de l'utilisation de matières non aliment
 e) le développement de l'espace rural.
 2
 Le prix à l'innovation est réservé à des projets qui ont été réalisés ou développés de manière prépondérante dans le canton de Fribourg.
+22
+
+910.11
+
+Agriculture – R
+
 Art. 80
 Critères d'évaluation
 1
@@ -1151,71 +1122,76 @@ un montant en espèces de 20'000 francs au total et un diplôme.
 2
 Si aucun projet ne présente un intérêt suffisant, le prix n'est pas attribué ou
 peut être réduit.
-3.4.3
-
-Méthodes et techniques culturales (art. 35ss LAgri)
-
+3.4.3 Contributions à l'utilisation efficiente des ressources naturelles et à la
+biodiversité (art. 35ss LAgri)
 Art. 82
-Méthodes culturales encouragées
-1
-Les méthodes culturales encouragées sont notamment:
-a) le semis direct;
-b) le semis en bande fraisée;
-c) le semis direct sous litière;
-d) la mise en place et le maintien de la bande herbeuse, aussi longtemps
-qu'elle ne constitue pas un élément des paiements directs de la Confédération.
 
-24
+Contributions à la réduction des risques liés aux produits phytosanitaires
+1
+Dans les limites des crédits alloués, des contributions peuvent être octroyées
+aux mesures énumérées ci-après, jusqu'à concurrence des montants forfaitaires et des taux suivants:
+a) acquisition de buses antidérive à injection d'air: 5 francs par buse, maximum deux buses par mètre de largeur de la barre du pulvérisateur;
+b)
+c)
+d)
+e)
+f)
+
+acquisition de machines de désherbage non chimique ou d'application
+sélective automatisée d'herbicides: 40 % des coûts d'acquisition, mais
+au maximum 4'000 francs par machine;
+non-recours aux herbicides sur terres ouvertes: 200 francs par hectare et
+par an;
+non-recours aux produits phytosanitaires de synthèse sur parcelles cultivées en vigne et parcelles de cultures fruitières de forme compacte:
+1'500 francs par hectare et par an;
+plantation de variétés résistantes de vignes et de cultures fruitières de
+forme compacte: 6'000 francs par hectare, à la plantation;
+bandes herbeuses sur terres ouvertes d'une largeur de 3 mètres au minimum le long de routes et des chemins ou intra-parcellaires: 2 francs par
+mètre linéaire de bande herbeuse et par an.
+
+23
 
 910.11
 
 Agriculture – R
+
+Les surfaces bénéficiant de contributions fédérales à l'agriculture biologique
+ou de contributions fédérales pour le non-recours aux herbicides ou aux fongicides représentant un risque élevé sont exclues des contributions prévues à
+l'alinéa 1 let. d.
+3
+Les surfaces bénéficiant de contributions fédérales à la biodiversité sont exclues des contributions prévues à l'alinéa 1 let. f.
+2
 
 Art. 83
-Conditions d'octroi
+Procédure
 1
-Les contributions peuvent être octroyées aux exploitants ou exploitantes
-ayant conclu avec le Service un contrat d'une durée minimale de cinq ans.
+Les demandes de contributions doivent être déposées à Grangeneuve au
+moyen des formules ad hoc, dûment remplies. Elles doivent être accompagnées des annexes requises.
 2
-Par exploitant ou exploitante, on entend toute personne définie comme tel-le
-par l'ordonnance fédérale sur la terminologie agricole et la reconnaissance
-des formes d'exploitation.
+Grangeneuve fixe les délais et les modalités pour le dépôt des demandes et
+statue sur l'octroi des contributions.
 3
-L'exploitant ou l'exploitante doit en particulier s'engager à appliquer des méthodes culturales préservant le sol agricole sur les surfaces minimales suivantes:
-a) 1 hectare de semis direct, de semis en bande fraisée et/ou de semis direct sous litière;
-b) 25 ares pour la bande herbeuse.
+…
 4
-Les contributions concernent les parcelles sises en région de plaine au sens
-de la législation fédérale et dont les exploitants ou exploitantes sont au bénéfice des paiements directs.
+…
 Art. 84
-Fixation des montants
+Contrôles
 1
-Le montant global des contributions est fixé par voie budgétaire dans le
-cadre du programme de politique agricole.
+Grangeneuve procède aux contrôles, conformément à la procédure prévue
+en matière de paiements directs et de contributions.
 2
-Le montant des contributions est fixé en fonction de l'importance des surfaces concernées et de l'impact présumé des méthodes et techniques culturales convenues.
+…
 Art. 85
-Contrôles et octroi
+Révocation de la décision et restitution de la contribution
 1
-Le Service procède aux contrôles sur l'exploitation, conformément à la procédure prévue en matière de paiements directs et de contributions.
+Grangeneuve peut révoquer la décision d'octroi, réduire le montant de la
+contribution octroyée et/ou en exiger la restitution totale ou partielle conformément aux dispositions y relatives de la loi cantonale sur les subventions.
 2
-Les contributions sont versées par le Service, en principe simultanément aux
-paiements directs.
+…
 Art. 86
-
-Révocation de la décision, résiliation du contrat et restitution de
-la contribution
-1
-Le Service peut révoquer la décision d'octroi, résilier le contrat de droit public, réduire le montant de la contribution octroyée et/ou en exiger la restitution totale ou partielle conformément aux dispositions y relatives de la loi
-cantonale sur les subventions.
-
-25
-
-910.11
-
-Agriculture – R
-
 3.4.4
+
+…
 
 Aides aux exploitations paysannes en difficulté (art. 39 LAgri et 78ss
 LAgr)
@@ -1227,7 +1203,13 @@ Les mesures financières cantonales d'aide aux exploitations paysannes en
 difficulté consistent d'abord en la participation financière cantonale au programme d'aide aux exploitations paysannes prévue par la législation fédérale,
 conformément à l'article 21 du présent règlement (art. 39 al. 2 LAgri et 78ss
 LAgr).
-2
+
+24
+
+910.11
+
+Agriculture – R
+
 Les mesures cantonales consistent en des prestations de conseil et d'accompagnement des exploitations agricoles en difficulté. Elles sont principalement
 destinées à éviter le recours à des mesures d'aide sociale au sens de la législation en la matière (art. 39 al. 1 LAgri).
 3
@@ -1235,6 +1217,8 @@ Ces mesures d'accompagnement sont destinées aux exploitations agricoles
 que le ou la chef-fe ou ses proches ne sont plus en mesure de gérer. Elles sont
 aussi destinées à soutenir les exploitants et exploitantes dont les difficultés
 sont telles qu'elles ne peuvent être surmontées par les moyens et voies usuels.
+2
+
 Art. 88
 
 Mesures cantonales d'accompagnement – Cellule d'accompagnement des exploitations agricoles en difficulté
@@ -1245,44 +1229,39 @@ difficulté (ci-après: la Cellule).
 La Cellule est composée d'un groupe de supervision hiérarchique (GSH) et
 d'un groupe de coordination opérationnelle (GCO).
 2a
-Le GSH est composé du directeur ou de la directrice de l'IAG, du ou de la
-chef-fe du Service de l'agriculture, du ou de la chef-fe du Service de l'action
-sociale et du ou de la chef-fe du Service de la sécurité alimentaire et des affaires vétérinaires.
+Le GSH est composé du directeur ou de la directrice et du ou de la chef-fe
+de la section en charge de l'agriculture de Grangeneuve, du ou de la chef-fe
+du Service de l'action sociale et du ou de la chef-fe du Service de la sécurité
+alimentaire et des affaires vétérinaires.
 2b
-Le GCO est composé d'une personne représentant l'IAG, d'une personne représentant le Service de l'agriculture, d'une personne représentant le Service
-de l'action sociale et d'une personne représentant le Service de la sécurité alimentaire et des affaires vétérinaires.
+Le GCO est composé de deux personnes représentant Grangeneuve, d'une
+personne représentant le Service de l'action sociale et d'une personne représentant le Service de la sécurité alimentaire et des affaires vétérinaires.
 3
 Pour ses activités de conseil et d'accompagnement, la Cellule peut requérir
 l'appui notamment:
 a) des services médicaux;
 b) du Service psycho-social;
 c) du service social régional concerné;
-d)
-e)
-
-…
-du Service de l'environnement;
-26
+d) …
+e) du Service de l'environnement;
+f)
+de la Police cantonale;
+g) de la justice de paix;
+h) du préfet concerné;
+i)
+de l'office des poursuites concerné et/ou
+j)
+de l'Association fribourgeoise d'entraide et de dépannage en agriculture
+(SECADA).
+4
+Grangeneuve assure la présidence et le secrétariat de la Cellule, aussi bien
+pour le GSH et que pour le GCO.
+25
 
 910.11
 
 Agriculture – R
 
-f)
-g)
-h)
-i)
-j)
-
-de la Police cantonale;
-de la justice de paix;
-du préfet concerné;
-de l'office des poursuites concerné et/ou
-de l'Association fribourgeoise d'entraide et de dépannage en agriculture
-(SECADA).
-4
-L'IAG assure la présidence et le secrétariat de la Cellule, aussi bien pour le
-GSH et que pour le GCO.
 Art. 89
 Mesures cantonales d'accompagnement – Procédure
 1
@@ -1308,13 +1287,6 @@ la Police cantonale, la justice de paix, le préfet, l'office des poursuites et/
 l'Association fribourgeoise d'entraide et de dépannage en agriculture (SECADA).
 4
 Si le plan de mesures le nécessite, la Cellule nomme un mentor afin d'ac compagner de manière étroite l'exploitation en difficulté. Le mentor et la Cellule signent une convention de collaboration.
-
-27
-
-910.11
-
-Agriculture – R
-
 Art. 90a Mesures cantonales d'accompagnement – Collaboration
 1
 La Cellule collabore avec l'Association fribourgeoise d'entraide et de dépannage en agriculture (SECADA), notamment en proposant aux exploitants et
@@ -1327,27 +1299,47 @@ tâches de dépannages d'urgence.
 Dispositions finales
 
 Art. 91
-Droit transitoire – Promotion de l'élevage
-1
-La participation cantonale exigée par le droit fédéral en matière de promotion de l'élevage (art. 141ss LAgr) est versée par le Service jusqu'à l'entrée en
-vigueur des dispositions fédérales d'application de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT).
+
+…
+
+26
+
+910.11
+
+Agriculture – R
+
 Art. 92
 
 Droit transitoire – Caisse autonome d'amortissement de la dette
-agricole et Office cantonal du crédit agricole
+agricole, Office cantonal du crédit agricole et Service de l'agriculture
 1
 L'ensemble des prêts conclus au nom de la Caisse autonome d'amortissement de la dette agricole (CADA) ou de l'Office cantonal du crédit agricole
-(OCAF) ainsi que les inscriptions faites au registre foncier en leur faveur
-avant l'entrée en vigueur du présent règlement ont l'intitulé suivant: Etat de
-Fribourg, Service de l'agriculture.
+(OCAF) ou de l'Etat de Fribourg, Service de l'agriculture, ainsi que les inscriptions faites au registre foncier en leur faveur avant l'entrée en vigueur du
+présent règlement et de la modification du 14 décembre 2021 ont l'intitulé
+suivant: Etat de Fribourg, Grangeneuve.
 2
 Les demandes d'aides financières en matière d'améliorations des structures
 et de mesures d'accompagnement social qui sont pendantes lors de l'entrée en
 vigueur du présent règlement sont soumises au nouveau droit.
-Art. 92a Droit transitoire – Prêts octroyés par le Fonds rural
+3
+Les demandes d'aides financières en matière d'améliorations des structures
+et de mesures d'accompagnement social qui sont pendantes lors de l'entrée en
+vigueur de la modification du 14 décembre 2021 sont soumises au nouveau
+droit.
+Art. 92a
+
+Droit transitoire – Modification du 11 novembre 2013 – Prêts octroyés par le Fonds rural
 1
 Les prêts octroyés par le Fonds rural avant l'entrée en vigueur de la modification du 11 novembre 2013 du présent règlement sont soumis à l'ancien
 droit jusqu'au terme du projet.
+2
+Les demandes de prêts pendantes lors de l'entrée en vigueur de cette modification sont soumises au nouveau droit.
+Art. 92b
+
+Droit transitoire – Modification du 14 décembre 2021 – Prêts octroyés par le Fonds rural
+1
+Les prêts octroyés par le Fonds rural avant l'entrée en vigueur de la présente
+modification sont soumis à l'ancien droit jusqu'au terme du projet.
 2
 Les demandes de prêts pendantes lors de l'entrée en vigueur de cette modification sont soumises au nouveau droit.
 Art. 93
@@ -1356,14 +1348,15 @@ Abrogations
 Sont abrogés:
 a) l'arrêté du 3 mai 1994 d'exécution des législations fédérale et cantonale
 instituant des mesures de politique agricole (RSF 910.21);
+b) le règlement du 28 septembre 2004 d'exécution de la loi instituant des
+préposés locaux de l'agriculture (RSF 910.31);
 
-28
+27
 
 910.11
 
 Agriculture – R
 
-b)
 c)
 d)
 e)
@@ -1371,14 +1364,11 @@ f)
 g)
 h)
 i)
-
 j)
 k)
 
 l)
 
-le règlement du 28 septembre 2004 d'exécution de la loi instituant des
-préposés locaux de l'agriculture (RSF 910.31);
 l'arrêté du 7 juillet 1998 relatif au prix à l'innovation agricole (RSF
 910.44);
 l'arrêté du 20 septembre 1993 d'application de la législation fédérale sur
@@ -1413,7 +1403,8 @@ Modifications et adaptations terminologiques de règlements, arrêtés et ordonn
 1
 L'ordonnance du 9 juillet 2002 désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat (RSF 122.0.13) est modifiée comme il suit:
 ...
-29
+
+28
 
 910.11
 
@@ -1464,7 +1455,7 @@ Modifications et adaptations terminologiques de règlements, arrêtés et ordonn
 1
 L'ordonnance du 20 août 2002 sur la protection des sols (RSF 811.11) est
 modifiée comme il suit:
-30
+29
 
 910.11
 
@@ -1506,7 +1497,7 @@ Art. 106 Entrée en vigueur
 1
 Le présent règlement entre en vigueur avec effet rétroactif au 1er mars 2007.
 
-31
+30
 
 910.11
 
@@ -1563,6 +1554,8 @@ Elément touché
 28.04.2020
 28.04.2020
 28.04.2020
+14.12.2021
+14.12.2021
 
 Acte
 Art. 10
@@ -1611,6 +1604,8 @@ Art. 90 al. 1
 Art. 90 al. 2
 Art. 90 al. 4
 Art. 90a
+Art. 2 al. 1, a)
+Art. 2 al. 1, d)
 
 Type de
 modification
@@ -1661,8 +1656,10 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 
-32
+31
 
 Entrée en
 vigueur
@@ -1713,6 +1710,8 @@ vigueur
 01.05.2020
 01.05.2020
 01.05.2020
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 2007_044
@@ -1753,6 +1752,1349 @@ Source (ROF depuis 2002)
 2020_044
 2020_044
 2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2020_044
+2021_186
+2021_186
+
+910.11
+
+Agriculture – R
+Adoption
+
+Elément touché
+
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+
+Art. 2 al. 1, i)
+Art. 2 al. 1, l)
+Art. 2 al. 1, m)
+Art. 4
+Art. 4 al. 1
+Art. 9
+Art. 9 al. 1
+Art. 11 al. 1
+Art. 12 al. 2
+Section 2.2
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 4
+Art. 14a al. 1, c)
+Art. 14a al. 1, e)
+Art. 14a al. 2
+Art. 14b al. 1
+Art. 14b al. 2
+Art. 15 al. 1
+Art. 16 al. 1
+Art. 18 al. 1
+Art. 19
+Art. 19 al. 1
+Art. 19 al. 3
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 22
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 25 al. 1
+Art. 26 al. 2
+Art. 29 al. 2
+Art. 31 al. 1
+Art. 32 al. 1
+Section 2.5
+Art. 33
+Art. 36 al. 1, a)
+Art. 36 al. 1, e)
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 37
+Art. 37 al. 1
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 40 al. 1
+Art. 41
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 42 al. 1
+Art. 42 al. 2
+
+Type de
+modification
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+
+32
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+
+910.11
+
+Agriculture – R
+Adoption
+
+Elément touché
+
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 48
+Art. 54 al. 1
+Art. 55 al. 2
+Art. 56 al. 1
+Art. 57 al. 2
+Art. 58 al. 1
+Art. 67 al. 1
+Art. 69 al. 1
+Art. 71 al. 1
+Art. 72 al. 1
+Art. 72 al. 2
+Art. 76 al. 1
+Art. 76 al. 2
+Art. 77 al. 1
+Art. 77 al. 2
+Section 3.4.3
+Art. 82
+Art. 82 al. 1
+Art. 82 al. 1, a)
+Art. 82 al. 1, b)
+Art. 82 al. 1, c)
+Art. 82 al. 1, d)
+Art. 82 al. 1, e)
+Art. 82 al. 1, f)
+Art. 82 al. 2
+Art. 82 al. 3
+Art. 83
+Art. 83 al. 1
+Art. 83 al. 2
+Art. 83 al. 3
+Art. 83 al. 4
+Art. 84
+Art. 84 al. 1
+Art. 84 al. 2
+Art. 85
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 86
+Art. 88 al. 2a
+Art. 88 al. 2b
+Art. 88 al. 4
+Art. 91
+Art. 92
+Art. 92 al. 1
+Art. 92 al. 3
+Art. 92a
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+titre modifié
+
+33
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+
+910.11
+
+Agriculture – R
+Adoption
+
+Elément touché
+
+14.12.2021
+
+Art. 92b
+
+Type de
+modification
+introduit
+
+Entrée en
+vigueur
+01.01.2022
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.03.2007
+01.07.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.10.2009
+01.10.2009
+01.01.2022
+01.10.2009
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.07.2014
+01.04.2019
+01.07.2014
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.07.2014
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+
+2021_186
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 2
+Art. 2 al. 1, a)
+Art. 2 al. 1, d)
+Art. 2 al. 1, i)
+Art. 2 al. 1, l)
+Art. 2 al. 1, m)
+Art. 4
+Art. 4 al. 1
+Art. 9
+Art. 9 al. 1
+Art. 10
+Art. 11
+Art. 11 al. 1
+Art. 12
+Art. 12 al. 2
+Section 2.2
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 13 al. 4
+Art. 14
+Art. 14 al. 1
+Art. 14a
+Art. 14a al. 1, c)
+Art. 14a al. 1, d)
+Art. 14a al. 1, e)
+Art. 14a al. 2
+Art. 14b
+Art. 14b al. 1
+Art. 14b al. 1
+Art. 14b al. 2
+Art. 15 al. 1
+Art. 16 al. 1
+Art. 17
+Art. 18 al. 1
+Art. 19
+Art. 19 al. 1
+Art. 19 al. 2
+Art. 19 al. 3
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 22
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+
+Adoption
+27.03.2007
+27.05.2014
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+05.10.2009
+05.10.2009
+14.12.2021
+05.10.2009
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+27.05.2014
+02.04.2019
+27.05.2014
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+27.05.2014
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+
+34
+
+2007_044
+2014_052
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2009_108
+2009_108
+2021_186
+2009_108
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2014_052
+2019_023
+2014_052
+2021_186
+2019_023
+2021_186
+2021_186
+2014_052
+2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2019_023
+2021_186
+2021_186
+2021_186
+2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+
+910.11
+
+Agriculture – R
+Elément touché
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 25 al. 1
+Art. 26 al. 2
+Art. 29
+Art. 29 al. 2
+Art. 31 al. 1
+Art. 32 al. 1
+Section 2.5
+Art. 33
+Art. 36
+Art. 36 al. 1, a)
+Art. 36 al. 1, c)
+Art. 36 al. 1, e)
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 37
+Art. 37
+Art. 37 al. 1
+Art. 37 al. 3
+Art. 37 al. 3, b)
+Art. 37 al. 3, c)
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 40 al. 1
+Art. 41
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 48
+Art. 52
+Art. 52 al. 1
+Art. 54
+Art. 54 al. 1
+Art. 55 al. 2
+Art. 56
+Art. 56
+Art. 56 al. 1
+Art. 57 al. 2
+Art. 58 al. 1
+Art. 67 al. 1
+Art. 69 al. 1
+Art. 71 al. 1
+Art. 72 al. 1
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+11.12.2012
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+03.12.2012
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+27.05.2014
+14.12.2021
+14.12.2021
+02.04.2019
+02.04.2019
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+11.11.2013
+28.04.2020
+11.11.2013
+14.12.2021
+14.12.2021
+11.12.2012
+11.11.2013
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+
+35
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2013
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.07.2014
+01.01.2022
+01.01.2022
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2014
+01.05.2020
+01.01.2014
+01.01.2022
+01.01.2022
+01.01.2013
+01.01.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2012_122
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2012_115
+2021_186
+2019_023
+2021_186
+2021_186
+2021_186
+2014_052
+2021_186
+2021_186
+2019_023
+2019_023
+2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2013_114
+2020_044
+2013_114
+2021_186
+2021_186
+2012_122
+2013_114
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+
+910.11
+
+Agriculture – R
+Elément touché
+Art. 72 al. 2
+Art. 76 al. 1
+Art. 76 al. 2
+Art. 77 al. 1
+Art. 77 al. 2
+Section 3.4.3
+Art. 82
+Art. 82 al. 1
+Art. 82 al. 1, a)
+Art. 82 al. 1, b)
+Art. 82 al. 1, c)
+Art. 82 al. 1, d)
+Art. 82 al. 1, e)
+Art. 82 al. 1, f)
+Art. 82 al. 2
+Art. 82 al. 3
+Art. 83
+Art. 83 al. 1
+Art. 83 al. 2
+Art. 83 al. 3
+Art. 83 al. 4
+Art. 84
+Art. 84 al. 1
+Art. 84 al. 2
+Art. 85
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 86
+Art. 87 al. 2
+Art. 87 al. 3
+Art. 88
+Art. 88
+Art. 88 al. 1
+Art. 88 al. 2
+Art. 88 al. 2a
+Art. 88 al. 2a
+Art. 88 al. 2b
+Art. 88 al. 2b
+Art. 88 al. 3
+Art. 88 al. 3, d)
+Art. 88 al. 4
+Art. 88 al. 4
+Art. 89
+Art. 89 al. 1
+Art. 89 al. 1a
+Art. 89 al. 2
+Art. 89 al. 3
+Art. 90
+Art. 90 al. 1
+Art. 90 al. 2
+Art. 90 al. 4
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+
+Adoption
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+28.04.2020
+28.04.2020
+03.12.2012
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+14.12.2021
+28.04.2020
+14.12.2021
+28.04.2020
+28.04.2020
+28.04.2020
+14.12.2021
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+28.04.2020
+
+36
+
+Entrée en
+vigueur
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.05.2020
+01.05.2020
+01.01.2013
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.01.2022
+01.05.2020
+01.01.2022
+01.05.2020
+01.05.2020
+01.05.2020
+01.01.2022
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+01.05.2020
+
+Source (ROF depuis 2002)
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2020_044
+2020_044
+2012_115
+2020_044
+2020_044
+2020_044
+2020_044
+2021_186
+2020_044
+2021_186
+2020_044
+2020_044
+2020_044
+2021_186
 2020_044
 2020_044
 2020_044
@@ -1766,252 +3108,56 @@ Source (ROF depuis 2002)
 910.11
 
 Agriculture – R
-Tableau des modifications – Par article
 Elément touché
-Acte
-Art. 2
-Art. 10
-Art. 11
-Art. 12
-Art. 14
-Art. 14 al. 1
-Art. 14a
-Art. 14a al. 1, d)
-Art. 14b
-Art. 14b al. 1
-Art. 17
-Art. 19 al. 2
-Art. 29
-Art. 36
-Art. 36 al. 1, c)
-Art. 37
-Art. 37 al. 3
-Art. 37 al. 3, b)
-Art. 37 al. 3, c)
-Art. 52
-Art. 52 al. 1
-Art. 54
-Art. 56
-Art. 56
-Art. 87 al. 2
-Art. 87 al. 3
-Art. 88
-Art. 88
-Art. 88 al. 1
-Art. 88 al. 2
-Art. 88 al. 2a
-Art. 88 al. 2b
-Art. 88 al. 3
-Art. 88 al. 3, d)
-Art. 88 al. 4
-Art. 89
-Art. 89 al. 1
-Art. 89 al. 1a
-Art. 89 al. 2
-Art. 89 al. 3
-Art. 90
-Art. 90 al. 1
-Art. 90 al. 2
-Art. 90 al. 4
 Art. 90a
+Art. 91
+Art. 92
+Art. 92 al. 1
+Art. 92 al. 3
 Art. 92a
+Art. 92a
+Art. 92b
 
 Type de
 modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
-modifié
-introduit
-modifié
 abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-abrogé
-modifié
 titre modifié
 modifié
 introduit
-modifié
-modifié
+introduit
 titre modifié
-modifié
-modifié
-introduit
-introduit
 introduit
 
 Adoption
-27.03.2007
-27.05.2014
-05.10.2009
-05.10.2009
-05.10.2009
-27.05.2014
-02.04.2019
-27.05.2014
-02.04.2019
-27.05.2014
-02.04.2019
-02.04.2019
-02.04.2019
-11.12.2012
-03.12.2012
-02.04.2019
-27.05.2014
-02.04.2019
-02.04.2019
-02.04.2019
+28.04.2020
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 11.11.2013
-28.04.2020
-11.11.2013
-11.12.2012
-11.11.2013
-28.04.2020
-28.04.2020
-03.12.2012
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-11.11.2013
+14.12.2021
+14.12.2021
 
-33
+37
 
 Entrée en
 vigueur
-01.03.2007
-01.07.2014
-01.10.2009
-01.10.2009
-01.10.2009
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2013
-01.01.2013
-01.04.2019
-01.07.2014
-01.04.2019
-01.04.2019
-01.04.2019
+01.05.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2014
-01.05.2020
-01.01.2014
-01.01.2013
-01.01.2014
-01.05.2020
-01.05.2020
-01.01.2013
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.01.2014
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
-2007_044
-2014_052
-2009_108
-2009_108
-2009_108
-2014_052
-2019_023
-2014_052
-2019_023
-2014_052
-2019_023
-2019_023
-2019_023
-2012_122
-2012_115
-2019_023
-2014_052
-2019_023
-2019_023
-2019_023
+2020_044
+2021_186
+2021_186
+2021_186
+2021_186
 2013_114
-2020_044
-2013_114
-2012_122
-2013_114
-2020_044
-2020_044
-2012_115
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2020_044
-2013_114
+2021_186
+2021_186

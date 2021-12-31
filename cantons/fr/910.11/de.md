@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/187983/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
 
 910.11
 Landwirtschaftsreglement (LandwR)
-vom 27.03.2007 (Fassung in Kraft getreten am 01.05.2020)
+vom 27.03.2007 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft
@@ -54,12 +54,11 @@ Bezeichnungen
 1
 In diesem Reglement bedeuten:
 a) GUB/GGA: Verordnung des Bundes vom 28. Mai 1997 über den
-Schutz von Ursprungsbezeichnungen und geographischen Angaben für
-landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse;
+Schutz von Ursprungsbezeichnungen und geografischen Angaben für
+landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)
 b) LandwG: Landwirtschaftsgesetz vom 3. Oktober 2006;
 c) LwG: Bundesgesetz vom 29. April 1998 über die Landwirtschaft;
-d) LIGG: Gesetz vom 23. Juni 2006 über das Landwirtschaftliche Institut
-des Kantons Freiburg;
+d) GnG: Gesetz vom 23. Juni 2006 über Grangeneuve
 e) MQV: Milchqualitätsverordnung des Bundes vom 23. November 2005;
 f)
 LBV: Verordnung des Bundes vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung)
@@ -68,13 +67,13 @@ sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)
 h) SV: Verordnung des Bundes vom 26. November 2003 über den
 Schlachtvieh und Fleischmarkt (Schlachtviehverordnung)
 i)
-SVV: Verordnung des Bundes vom 7. Dezember 1998 über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung)
+MiPV: Milchprüfungsverordnung des Bundes vom 20. Oktober 2010
 j)
 VPrP: Verordnung des Bundes vom 23. November 2005 über die Primärproduktion
 k) Direktion: die Direktion der Institutionen und der Land und Forstwirtschaft;
 l)
-Amt: das Amt für Landwirtschaft;
-m) LIG: das Landwirtschaftliche Institut des Kantons Freiburg in Grangeneuve;
+…
+m) …
 n) BLW: das Bundesamt für Landwirtschaft.
 Art. 3
 Finanzielle Befugnisse
@@ -83,16 +82,15 @@ Bei finanziellen Hilfen in Form von Darlehen oder Investitionskrediten ist
 für die Festlegung der Entscheidkompetenz die Summe der vom Kanton
 gewährten Darlehen und Investitionskredite (einschliesslich des Restbetrags
 früherer Darlehen oder Investitionskredite) massgebend.
+2
+Bei einer kombinierten Finanzhilfe (rückzahlbare Finanzhilfen und Afonds-perdu-Beiträge) werden die A-fonds-perdu-Beiträge zur Summe der
+rückzahlbaren Finanzhilfen dazugerechnet.
 
 2
 
 910.11
 
 Landwirtschaftsreglement
-
-Bei einer kombinierten Finanzhilfe (rückzahlbare Finanzhilfen und Afonds-perdu-Beiträge) werden die A-fonds-perdu-Beiträge zur Summe der
-rückzahlbaren Finanzhilfen dazugerechnet.
-2
 
 2
 
@@ -107,9 +105,9 @@ Rahmenbedingungen für Produktion und Absatz (Art. 7 ff. LwG)
 Allgemeine wirtschaftliche Bestimmungen (Art. 8 ff. LwG)
 
 Art. 4
-Qualitätssicherung (Art. 11 LwG und 12 MQV)
+Qualitätssicherung (Art. 11 LwG)
 1
-Die Aufgaben im Zusammenhang mit der Qualitätssicherung werden grundsätzlich vom LIG wahrgenommen.
+Die Aufgaben im Zusammenhang mit der Qualitätssicherung werden grundsätzlich von Grangeneuve wahrgenommen.
 2
 Die Kontrollen der Hygienevorschriften und der Auflagen im Bereich Tierschutz in den Tierhaltungen müssen mit den übrigen Kontrollen auf dem
 Betrieb gemäss den Grundsätzen nach Artikel 42 koordiniert werden.
@@ -137,13 +135,6 @@ und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete 
 2
 Sie ist insbesondere ermächtigt, dem BLW die Stellungnahme des Kantons
 zu den Eintragungsgesuchen abzugeben, eine Eintragung mit Einsprache anzufechten und die Verfahren auf gerichtlicher Ebene weiterzuführen.
-
-3
-
-910.11
-
-Landwirtschaftsreglement
-
 2.1.2
 
 Viehwirtschaft (Art. 46 ff. LwG)
@@ -154,6 +145,12 @@ Fleischmarkt (Art. 49 Abs. 2 LwG und SV) – Bezeichnung der
 öffentlichen Märkte für Rinder und Schafe
 1
 Die Direktion gibt den vom BLW beauftragten Organisationen die kantonale Stellungnahme zur Bezeichnung der öffentlichen Märkte für Tiere der Rinder- und Schafgattung für das Kalenderjahr ab.
+3
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 8
 
 Fleischmarkt (Art. 49 Abs. 2 LwG und SV) – Bundesbeiträge für
@@ -169,12 +166,10 @@ Entscheid weiter.
 Pflanzenbau (Art. 54 ff. LwG)
 
 Art. 9
-
-Ölsaaten, Körnerleguminosen und Faserpflanzen (Art. 56, 57 und
-59 LwG)
+Einzelne Kulturen (Art. 54 und 55 LwG)
 1
-Für Gesuche um Flächen- und Verarbeitungsbeiträge im Ackerbau wird das
-Verfahren für Direktzahlungen und Beiträge nach Artikel 13 ff. dieses Reglements angewendet.
+Für Gesuche um Beiträge für einzelne Kulturen und die Zulage für Getreide
+wird das Verfahren für Direktzahlungen und Beiträge nach Artikel 13 ff. dieses Reglements angewendet.
 2.1.4
 
 Weinwirtschaft (Art. 60 ff. LwG)
@@ -186,30 +181,33 @@ Die Direktion hat insbesondere die folgenden Befugnisse:
 a) Sie definiert und anerkennt die Bezeichnungen von Weinen.
 b) Sie beschliesst die allgemeinen Bedingungen für die Anerkennung und
 die Verwendung der kontrollierten Ursprungsbezeichnungen.
-c) Für die Weine mit Ursprungsbezeichnung legt sie jedes Jahr spätestens
-Ende Juli für jede Rebsorte die Mindestzuckergehalte der Traubenposten und Höchsterträge pro Flächeneinheit fest.
-d) Sie bewilligt die Pflanzung neuer Reben und legt die Einzelheiten für
-die Mitteilung der Erneuerungen fest.
-e) Sie verfügt die Beseitigung widerrechtlich angepflanzter Reben.
+c)
+d)
+e)
 f)
+g)
+
+Für die Weine mit Ursprungsbezeichnung legt sie jedes Jahr spätestens
+Ende Juli für jede Rebsorte die Mindestzuckergehalte der Traubenposten und Höchsterträge pro Flächeneinheit fest.
+Sie bewilligt die Pflanzung neuer Reben und legt die Einzelheiten für
+die Mitteilung der Erneuerungen fest.
+Sie verfügt die Beseitigung widerrechtlich angepflanzter Reben.
 Sie legt die Einzelheiten zur Führung, Verwaltung und Öffentlichkeit
 des Rebbaukatasters fest.
+Sie legt die Vorschriften für den Vollzug der Weinlesekontrollen fest.
+
+Art. 11
+Behörden und Befugnisse – Amt
+1
+Grangeneuve führt alle administrativen Tätigkeiten im Zusammenhang mit
+dem Vollzug der der Direktion übertragenen Aufgaben und Befugnisse aus.
+
 4
 
 910.11
 
 Landwirtschaftsreglement
 
-g)
-
-Sie legt die Vorschriften für den Vollzug der Weinlesekontrollen fest.
-
-Art. 11
-Behörden und Befugnisse – Amt
-1
-Das Amt führt alle administrativen Tätigkeiten im Zusammenhang mit dem
-Vollzug der der Direktion übertragenen Aufgaben und Befugnissen aus.
-2
 Es ist insbesondere verantwortlich für die Führung und die Nachführung der
 verschiedenen Register, namentlich des Rebbaukatasters, für die Ergreifung
 von eidgenössischen Hilfsmassnahmen zugunsten der Weinwirtschaft sowie
@@ -217,6 +215,8 @@ für die Organisation und die Beaufsichtigung der Weinlesekontrollen.
 3
 Es beschliesst die Deklassierung von Traubenposten gemäss Artikel 27 der
 eidgenössischen Weinverordnung vom 14. November 2007.
+2
+
 Art. 12
 Behörden und Befugnisse – Weinbaukommission
 1
@@ -224,7 +224,7 @@ Es wird eine Weinbaukommission mit 7 vom Staatsrat ernannten Mitgliedern eingese
 beiden Rebberge Vully und Cheyres/Font sind mit je 2 Mitgliedern vertreten.
 2
 Die Direktionsvorsteherin oder der Direktionsvorsteher führt den Vorsitz
-der Kommission. Das Amt besorgt das Sekretariat.
+der Kommission. Grangeneuve besorgt das Sekretariat.
 3
 Die Weinbaukommissäre nehmen mit beratender Stimme an den Sitzungen
 der Kommission teil.
@@ -236,28 +236,27 @@ Ausserdem gelten die Gesetzgebung über die Dauer der öffentlichen Nebenämter 
 Kommissionen des Staates.
 2.2
 
-Direktzahlungen und Beiträge (Art. 56 ff. und 70 ff. LwG und 7
-LandwG)
+Direktzahlungen und Beiträge (Art. 54 ff. und 70 ff. LwG und
+7 LandwG)
 
 Art. 13
 Anmeldung und Bedingungen
 1
-Um die vom Bundesrecht vorgesehenen Direktzahlungen und Beiträge zu
-erhalten, muss die Bewirtschafterin oder der Bewirtschafter mittels einem
-vollständig ausgefüllten und unterzeichneten amtlichen Formular ein Gesuch
-an das Amt stellen.
+Um die vom Bundesrecht und vom kantonalen Recht vorgesehenen Direktzahlungen und Beiträge zu erhalten, muss die Bewirtschafterin oder der Bewirtschafter mit einem vollständig ausgefüllten amtlichen Formular ein Gesuch an Grangeneuve stellen.
 2
-Das Amt legt die Fristen und die Anmeldungsmodalitäten für Direktzahlungs- und Beitragsgesuche fest.
+Grangeneuve legt die Fristen und die Anmeldungsmodalitäten für Direktzahlungs- und Beitragsgesuche fest.
+3
+Es legt gegebenenfalls die Anforderungen im Zusammenhang mit Direktzahlungen und Beiträgen, die das Bundesrecht der Zuständigkeit der Kantone
+überträgt, fest.
+4
+Es gewährt die vom Bundesrecht im Bereich Direktzahlungen und Beiträge
+vorgeschriebene kantonale Beteiligung.
 
 5
 
 910.11
 
 Landwirtschaftsreglement
-
-Es legt gegebenenfalls die Anforderungen im Zusammenhang mit Direktzahlungen und Beiträgen, die das Bundesrecht der Zuständigkeit der Kantone
-überträgt, fest.
-3
 
 Art. 14
 Biodiversitätsbeiträge (Art. 73 LwG) – Allgemein
@@ -271,12 +270,11 @@ für die Vernetzung
 Für die Vernetzung wird eine Konsultativkommission eingesetzt. Der Kommission gehören 7 vom Staatsrat ernannte Mitglieder an. Vertreten sind:
 a) die Naturschutzorganisationen (zwei Vertreter/innen);
 b) die Landwirtschaft (zwei Vertreter/innen);
-c) das Amt (ein/e Vertreter/in);
+c) …
 d) das Amt für Wald und Natur (ein/e Vertreter/in);
-e) das LIG (ein/e Verteter/in).
+e) Grangeneuve (zwei Vertreter/innen).
 2
-Die Vertreterin oder der Vertreter des LIG präsidiert die Kommission und
-führt ihr Sekretariat.
+Eine Vertreterin oder ein Vertreter von Grangeneuve präsidiert die Kommission und führt ihr Sekretariat.
 3
 Als beratendes Organ prüft und begutachtet die Kommission die Vernetzungsprojekte.
 4
@@ -286,35 +284,37 @@ Art. 14b
 
 Biodiversitätsbeiträge (Art. 73 LwG) – Genehmigung der Vernetzungsprojekte
 1
-Die Vernetzungsprojekte werden unter Einbezug des Gutachtens der Kommission vom Amt genehmigt.
+Die Vernetzungsprojekte werden unter Einbezug des Gutachtens der Kommission von Grangeneuve genehmigt.
 2
 Gegen einen ablehnenden Entscheid kann gemäss Artikel 41 LandwG Einsprache erhoben werden.
 Art. 15
-Sömmerungsbeiträge (Art. 77 Abs. 3 LwG)
 1
-Die Sömmerungsbeiträge werden nur an Selbstbewirtschafterinnen und
-Selbstbewirtschafter ausgerichtet.
+…
+
+Sömmerungsbeiträge (Art. 77 Abs. 3 LwG)
+
 Art. 16
 Kontrollen – Befugnisse
 1
-Das Amt ist für den Vollzug der Kontrollen verantwortlich.
+Grangeneuve ist für den Vollzug der Kontrollen verantwortlich.
+2
+Es verfügt dazu über örtliche Landwirtschaftsverantwortliche und kann für
+den Vollzug gewisser spezieller Kontrollen die Unterstützung anderer
+administrativer Einheiten des Staates anfordern.
+
 6
 
 910.11
 
 Landwirtschaftsreglement
 
-Es verfügt dazu über örtliche Landwirtschaftsverantwortliche und kann für
-den Vollzug gewisser spezieller Kontrollen die Unterstützung anderer
-administrativer Einheiten des Staates anfordern.
-3
 Es kann einen Teil seiner Kontrollaufgaben durch Vereinbarung an eine
 oder mehrere Organisationen übertragen, die gemäss den Anforderungen des
 Bundes akkreditiert sind oder für eine sachgemässe und unabhängige
 Kontrolle Gewähr bieten.
 4
 Artikel 42 bleibt vorbehalten.
-2
+3
 
 Art. 17
 
@@ -323,17 +323,17 @@ Art. 17
 Art. 18
 Kontrollen – Überwachung der Kontrollen
 1
-Das Amt überwacht den reibungslosen Ablauf der übertragenen Kontrollen,
-indem es namentlich in den kontrollierten Betrieben stichprobenweise Nachkontrollen durchführt.
+Grangeneuve überwacht den reibungslosen Ablauf der übertragenen
+Kontrollen, indem es namentlich in den kontrollierten Betrieben stichprobenweise Nachkontrollen durchführt.
 Art. 19
-Entscheid des Amts
+Entscheid
 1
-Das Amt entscheidet, ob die Gesuchstellerin oder der Gesuchsteller Anspruch auf eine Direktzahlung oder einen Beitrag hat, und legt gegebenenfalls den Betrag fest.
+Grangeneuve entscheidet, ob die Gesuchstellerin oder der Gesuchsteller Anspruch auf eine Direktzahlung oder einen Beitrag hat, und legt gegebenenfalls den Betrag fest.
 2
 …
 3
 Ist ein Gesuch missbräuchlich oder macht die Bearbeitung des Gesuchs besondere administrative Schritte erforderlich, namentlich weil das amtliche
-Formular ungenaue oder unvollständige Angaben enthält oder zu spät eingereicht wird, so kann das Amt eine Gebühr von bis zu 500 Franken erheben.
+Formular ungenaue oder unvollständige Angaben enthält oder zu spät eingereicht wird, so kann eine Gebühr von bis zu 500 Franken erhoben werden.
 2.3 Soziale Begleitmassnahmen (Art. 78 ff. LwG und 39 LandwG)
 Art. 20
 
@@ -342,38 +342,22 @@ Betriebshilfe (Art. 78 ff. LwG und 39 Abs. 2 LandwG) – Zuständigkeit
 Für die Gewährung der von der Bundesgesetzgebung vorgesehenen
 Betriebshilfe ist die Direktion zuständig.
 2
-Die Direktion kann die Befugnis, über Betriebshilfen zu entscheiden, dem
-Amt übertragen, wenn der Betrag nicht mehr als 50'000 Franken beträgt.
+Die Direktion kann die Befugnis, über Betriebshilfen zu entscheiden, Grangeneuve übertragen, wenn der Betrag nicht mehr als 50'000 Franken beträgt.
 Art. 21
 
 Betriebshilfe (Art. 78 ff. LwG und 39 Abs. 2 LandwG) – Verfahren
 1
-Gesuche um Betriebshilfe werden an das Amt gerichtet, das alle Fragen im
-Zusammenhang mit den Betriebshilfen abklärt, den Sachverhalt festhält und
-gegebenenfalls einen Entscheidsentwurf für die Direktion formuliert.
+Gesuche um Betriebshilfe werden an Grangeneuve gerichtet, das alle Fragen im Zusammenhang mit den Betriebshilfen abklärt, den Sachverhalt festhält und gegebenenfalls einen Entscheidentwurf für die Direktion formuliert.
+Art. 22
+
+…
+
 7
 
 910.11
 
 Landwirtschaftsreglement
 
-Art. 22
-
-Umschulungsbeihilfe des Bundes für Landwirtinnen und Landwirte (Art. 86a LwG und SBMV)
-1
-Das Amt nimmt die Gesuche der im Kanton Freiburg wohnhaften Landwirtinnen oder Landwirte entgegen und prüft sie, betreut die laufenden Dossier
-und teilt dem BLW die sachdienlichen Angaben mit.
-2
-Es ist namentlich befugt:
-a) Gesuche um Umschulungsbeihilfe entgegenzunehmen und die Stellungnahme des Kantons zuhanden des BLW zu verabschieden;
-b) die Beihilfen an die Empfänger auszuzahlen;
-c) die Kürzung oder die Verweigerung der Auszahlung sowie die Rückerstattung der Beihilfen zu verfügen;
-d) die Eintragung der Anmerkung im Grundbuch zu verlangen;
-e) zu kontrollieren, ob die Voraussetzung für die Gewährung der Umschulungsbeihilfen, d.h. die Aufgabe des landwirtschaftlichen Betriebs in
-den kommenden 20 Jahren, eingehalten wird;
-f)
-gegebenenfalls die Rückerstattung der Umschulungsbeihilfen von den
-Direktzahlungen abzuziehen.
 2.4 Strukturverbesserungen (Art. 87 ff. LwG)
 2.4.1
 
@@ -393,22 +377,13 @@ Investitionskredite (Art. 105 ff. LwG)
 Art. 24
 Verfahren – Gesuch
 1
-Gesuche um Investitionskredite müssen rechtzeitig an das Amt gerichtet
-werden, so dass sie vor Baubeginn oder dem geplanten Erwerb geprüft werden können.
+Gesuche um Investitionskredite müssen rechtzeitig an Grangeneuve gerichtet werden, so dass sie vor Baubeginn oder dem geplanten Erwerb geprüft
+werden können.
 2
-Das Amt prüft, ob für die geplanten Arbeiten oder den geplanten Erwerb ein
-Investitionskredit in Frage kommt. Wenn dies der Fall ist, lässt es ein Dossier
-erstellen und legt dessen Inhalt fest.
-
-8
-
-910.11
-
-Landwirtschaftsreglement
-
-Das Amt informiert die Gesuch stellende Person, wenn das Gesuch um Investitionskredite den gesetzlichen Anforderungen nicht genügt.
+Grangeneuve prüft, ob für die geplanten Arbeiten oder den geplanten Erwerb ein Investitionskredit in Frage kommt. Wenn dies der Fall ist, lässt es
+ein Dossier erstellen und legt dessen Inhalt fest.
 3
-
+Es informiert die Gesuch stellende Person, wenn das Gesuch um Investitionskredite den gesetzlichen Anforderungen nicht genügt.
 Art. 25
 
 Verfahren – Gewährung des Investitionskredits und vorzeitiger
@@ -416,7 +391,7 @@ Beginn der Arbeiten oder Erwerb
 1
 Es ist verboten, mit den Arbeiten zu beginnen oder den Erwerb zu tätigen,
 bevor über die Gewährung des Investitionskredits entschieden wurde, ausser
-das Amt bewilligt dies ausdrücklich.
+Grangeneuve bewilligt dies ausdrücklich.
 2
 Diese vorzeitige Bewilligung begründet keinen Anspruch auf die Gewährung der Investitionskredite.
 Art. 26
@@ -424,13 +399,19 @@ Verfahren – Garantien und Rang der Garantien
 1
 Investitionskredite sind wenn möglich gegen Realsicherheiten zu gewähren.
 2
-Das Amt kann akzeptieren, dass die Staatsgarantien im Rang hinter die der
-anderen Gläubiger zurücktreten.
+Grangeneuve kann akzeptieren, dass die Staatsgarantien im Rang hinter die
+der anderen Gläubiger zurücktreten.
 Art. 27
 Mindestbetrag für Investitionskredite
 1
 Für einzelbetriebliche Massnahmen werden keine Investitionskredite unter
 20'000 Franken und für gemeinschaftliche Massnahmen keine Investitionskredite unter 30'000 Franken gewährt.
+8
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 28
 Rückzahlungen
 1
@@ -442,7 +423,7 @@ Der Staatsrat entscheidet unter Berücksichtigung von Artikel 3 über die
 Gewährung von Investitionskrediten von über 500'000 Franken.
 2
 Die Direktion entscheidet über Gesuche um Beträge unter 500'000 Franken.
-Sie kann dem Amt die Befugnis übertragen, über Gesuche im Betrag von bis
+Sie kann Grangeneuve die Befugnis übertragen, über Gesuche im Betrag bis
 50'000 Franken zu entscheiden.
 3
 Müssen Grundpfandverschreibungen errichtet werden, so gilt der Entscheid
@@ -451,13 +432,6 @@ Art. 30
 Verfahrenskosten (Art. 112 LwG)
 1
 Es werden keine Verfahrenskosten erhoben.
-
-9
-
-910.11
-
-Landwirtschaftsreglement
-
 2.4.3
 
 Gemeinsame Bestimmungen (Art. 87 ff. LwG)
@@ -465,25 +439,31 @@ Gemeinsame Bestimmungen (Art. 87 ff. LwG)
 Art. 31
 Belastungsgrenzen (Art. 89 Abs. 1 Bst. d LwG)
 1
-Bei Bedarf lässt das Amt die Belastungsgrenze berechnen. Es kann von der
-Freiburgischen Landwirtschaftskammer berechnete Belastungsgrenzen anerkennen.
+Bei Bedarf lässt Grangeneuve die Belastungsgrenze berechnen. Es kann von
+der Freiburgischen Landwirtschaftskammer berechnete Belastungsgrenzen
+anerkennen.
 Art. 32
 Aufsicht (Art. 92 LwG)
 1
-Das Amt beaufsichtigt die zweckentsprechende Verwendung der für Strukturverbesserungen bezahlten Hilfen.
+Grangeneuve beaufsichtigt die zweckentsprechende Verwendung der für
+Strukturverbesserungen bezahlten Hilfen.
 2
 Soweit als möglich, koordiniert es die Inspektionen mit anderen Kontrollen
 auf dem Betrieb gemäss Artikel 42.
 2.5
 
-Forschung und Beratung sowie Förderung der Pflanzen und
-Tierzucht (Art. 113 ff. LwG)
+…
 
 Art. 33
-Beratung (Art. 136 LwG und 8 Abs. 2 LandwG)
-1
-Die Aufgaben im Bereich Beratung werden vom LIG gemäss dem Gesetz
-über das Landwirtschaftliche Institut des Kantons Freiburg (LIGG) wahrgenommen.
+
+…
+
+9
+
+910.11
+
+Landwirtschaftsreglement
+
 2.6
 2.6.1
 
@@ -502,13 +482,6 @@ Sie kann die Bekämpfung anderer Schädlinge, Krankheiten, Unkräuter,
 Schadorganismen und schädlicher Pflanzen obligatorisch erklären.
 3
 Sie kann ausserdem auf dem Verordnungsweg alle anderen für die Vorbeugung und Bekämpfung von Schädlingen, Krankheiten, Unkräutern, Schadorganismen und schädlichen Pflanzen nötigen Massnahmen erlassen.
-
-10
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 35
 Pflanzenschutzkommission – Befugnisse
 1
@@ -519,25 +492,32 @@ Art. 36
 Pflanzenschutzkommission – Zusammensetzung und Organisation
 1
 Die PSK setzt sich aus 9 Mitgliedern zusammen, und zwar aus einer Vertreterin oder einem Vertreter:
-a) des Amts für Landwirtschaft;
+a) von Grangeneuve;
 b) des Amts für Umwelt;
 c) des Amts für Wald und Natur;
 d) des Amts für Lebensmittelsicherheit und Veterinärwesen / Kantonschemikerin oder Kantonschemiker;
-e) des LIG;
+e) …
 f)
 der landwirtschaftlichen Kreise.
 2
-Die Vorsteherin oder der Vorsteher des Amts für Landwirtschaft hat das
-Präsidium der PSK inne.
+Die Vertreterin oder der Vertreter von Grangeneuve hat das Präsidium der
+PSK inne.
 3
-Das Sekretariat der PSK wird vom LIG geführt.
+Das Sekretariat der PSK wird von Grangeneuve geführt.
 4
 Im Übrigen richtet sich ihre Arbeitsweise und Organisation nach dem Reglement über die Organisation und die Arbeitsweise der Kommissionen des
 Staates.
+
+10
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 37
-LIG
+Kantonaler Pflanzenschutzdienst
 1
-Das LIG amtet als kantonaler Pflanzenschutzdienst im Sinne der Bundesgesetzgebung.
+Grangeneuve amtet als kantonaler Pflanzenschutzdienst im Sinne der Bundesgesetzgebung.
 2
 Es hat namentlich die folgenden Zuständigkeiten und Befugnisse:
 a) Es führt die ihm im Bereich Pflanzenschutz übertragenen Aufgaben
@@ -547,16 +527,7 @@ der Schutz- und Bekämpfungsmassnahmen gegen Krankheiten, Schädlinge und Unkrä
 c) Es arbeitet mit den betreffenden eidgenössischen und kantonalen Organen zusammen.
 d) Es koordiniert die Aktivitäten der anderen administrativen Einheiten
 der Kantonsverwaltung, sofern diese von den vorgesehenen Massnahmen betroffen sind.
-
-11
-
-910.11
-
-Landwirtschaftsreglement
-
-e)
-
-Es ergreift alle sachdienlichen, von der eidgenössischen oder kantonalen Gesetzgebung vorgeschriebenen Massnahmen zur Aufdeckung,
+e) Es ergreift alle sachdienlichen, von der eidgenössischen oder kantonalen Gesetzgebung vorgeschriebenen Massnahmen zur Aufdeckung,
 Vorbeugung oder Bekämpfung von Verseuchungen oder Infektionen.
 Es kann namentlich Umfragen, Kontrollen, Probenahmen und Beschlagnahmungen durchführen.
 3
@@ -577,6 +548,13 @@ und 181 Abs. 1 LwG und VPrP)
 1
 Bei den Kontrollen der Primärproduktion, die auf den Landwirtschaftsbetrieben durchgeführt werden müssen, müssen die Grundsätze nach Artikel 42
 berücksichtigt werden.
+
+11
+
+910.11
+
+Landwirtschaftsreglement
+
 2.7 Besondere Vollzugsaufgaben des LwG (Art. 178 LwG)
 2.7.1
 
@@ -585,41 +563,30 @@ Betriebs und Gemeinschaftsformen (Art. 29a, 29b, 30 und 30a LBV)
 Art. 39
 Anerkennungsverfahren
 1
-Das Amt ist für die Anerkennung der Betriebs- und Gemeinschaftsformen
-zuständig.
+Grangeneuve ist für die Anerkennung der Betriebs- und Gemeinschaftsformen zuständig.
 2
-Die Gesuche müssen an das Amt gerichtet werden. Sie müssen die nötigen
-Unterlagen und eine Begründung enthalten.
+Die Gesuche müssen an Grangeneuve gerichtet werden. Sie müssen die nötigen Unterlagen und eine Begründung enthalten.
 Art. 40
 Überprüfung der Anerkennung
 1
-Das Amt überprüft periodisch, ob die anerkannten Betriebe und Betriebsgemeinschaften die Voraussetzungen der Verordnung über landwirtschaftliche
-Begriffe und die Anerkennung von Betriebsformen noch erfüllen.
+Grangeneuve überprüft periodisch, ob die anerkannten Betriebe und
+Betriebsgemeinschaften die Voraussetzungen der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen noch erfüllen.
 2
 Es überprüft unverzüglich die Anerkennung von Betriebsgemeinschaften,
 namentlich wenn die Umstände vermuten lassen, dass:
 a) ein Wechsel von beteiligten Bewirtschafterinnen und Bewirtschaftern
 stattgefunden hat, oder
-12
-
-910.11
-
-Landwirtschaftsreglement
-
-b)
-c)
-
-das bei der Anerkennung bestehende Eigentum an den Produktionsstätten geändert hat, oder
-die bei der Anerkennung bestehenden landwirtschaftlichen Pachtverträge geändert wurden.
-
+b) das bei der Anerkennung bestehende Eigentum an den Produktionsstätten geändert hat, oder
+c) die bei der Anerkennung bestehenden landwirtschaftlichen Pachtverträge geändert wurden.
 Art. 41
-Entscheid des Amtes
+Entscheid
 1
-Das Amt entscheidet, ob die Betriebe und Betriebsgemeinschaften die Voraussetzungen der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen erfüllen.
+Grangeneuve entscheidet, ob die Betriebe und Betriebsgemeinschaften die
+Voraussetzungen der Verordnung über landwirtschaftliche Begriffe und die
+Anerkennung von Betriebsformen erfüllen.
 2
 Erfüllt ein Betrieb oder eine Betriebsgemeinschaft die Voraussetzungen
-nicht mehr, so widerruft das Amt die ausdrückliche oder stillschweigende
-Anerkennung. Es legt in seinem Entscheid fest, ab welchem Datum der Widerruf gilt.
+nicht mehr, so widerruft es die ausdrückliche oder stillschweigende Anerkennung. Es legt in seinem Entscheid fest, ab welchem Datum der Widerruf gilt.
 2.7.2
 
 Ausführung und Koordination der Kontrollen (Art. 181 Abs. 1 LwG
@@ -628,16 +595,23 @@ und 7 Abs. 2 LandwG)
 Art. 42
 Befugnisse
 1
-Das Amt ist für alle Kontrollen zuständig, die auf den Landwirtschaftsbetrieben durchgeführt werden müssen.
-2
+Grangeneuve ist für alle Kontrollen zuständig, die auf den Landwirtschaftsbetrieben durchgeführt werden müssen.
+
+12
+
+910.11
+
+Landwirtschaftsreglement
+
 Ist für die Kontrollen die Anwesenheit von Fachpersonen erforderlich, so
-koordiniert das Amt ihre Einsätze auf dem Landwirtschaftsbetrieb. Zu diesem
-Zweck melden die Facheinheiten die geplanten Einsätze vorgängig dem Amt.
+koordiniert es ihre Einsätze auf dem Landwirtschaftsbetrieb. Zu diesem
+Zweck melden ihm die Facheinheiten die geplanten Einsätze vorgängig.
+3
 Das gleiche gilt für Kontrollen, die von akkreditierten oder anerkannten Organisationen durchgeführt werden.
 4
 Stellen die Kontrolleurinnen oder Kontrolleure schwere Unterlassungen
 fest, so melden sie dies den Facheinheiten des Staates.
-3
+2
 
 2.7.3
 
@@ -650,13 +624,6 @@ LandwG)
 1
 Die übrigen Aufgaben und Befugnisse, die dem Kanton vom Bundesgesetz
 über die Landwirtschaft und seinen Verordnungen übertragen werden, werden in einer Verordnung der Direktion geregelt.
-
-13
-
-910.11
-
-Landwirtschaftsreglement
-
 3
 3.1
 
@@ -667,10 +634,9 @@ Art. 44
 Staatsrat (Art. 5 und 6 LandwG)
 1
 Die allgemeinen Ziele der kantonalen Agrarpolitik werden aufgrund des
-Vierjahresprogramms der Agrarpolitik des Bundes festgelegt. Sie müssen innerhalb eines Jahres nach der Festlegung des 4-Jahres-Finanzrahmens durch
-die eidgenössischen Räte verabschiedet werden.
+Programms der Agrarpolitik des Bundes festgelegt.
 2
-Das kantonale Vierjahresprogramm enthält insbesondere die folgenden Elemente:
+Das kantonale Fünfjahresprogramm enthält insbesondere die folgenden Elemente:
 a) einen Lagebericht;
 b) einen Überblick über die Entwicklung der Agrarpolitik des Bundes;
 c) einen Überblick über die Entwicklung der Landwirtschaft im Zusammenhang mit Wirtschaft, Gesellschaft und Umwelt;
@@ -678,11 +644,18 @@ d) die Entwicklungsperspektiven;
 e) die Zielsetzungen, die Massnahmen, die ergriffen werden müssen, und
 die dafür notwendigen Mittel.
 3
-Die Aufgaben nach Absatz 2 werden vom LIG ausgeführt.
+Die Aufgaben nach Absatz 2 werden von Grangeneuve ausgeführt.
+
+13
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 45
 
 Kommissionen (Art. 11 und 12 LandwG) – Landwirtschaftskommission
-
+1
 Der Landwirtschaftskommission (LandwK) gehören neben der Präsidentin
 oder dem Präsidenten 10 Mitglieder an, und zwar:
 a) 5 Vertreterinnen und Vertreter aus dem Bereich der Agrarproduktion;
@@ -691,15 +664,33 @@ c) eine Vertreterin oder ein Vertreter aus dem Bereich des Umwelt- und
 Naturschutzes;
 d) eine Vertreterin oder ein Vertreter aus dem Bereich des Konsumentenschutzes;
 e) eine Vertreterin oder ein Vertreter der Wirtschaft oder des Tourismus.
-1
-
 Art. 46
 
 Kommissionen (Art. 11 und 12 LandwG) – Kommission für die
 Strukturverbesserungen in der Landwirtschaft
-
-Die Mitglieder der Kommission für die Strukturverbesserungen in der Landwirtschaft (KSL) werden aufgrund ihrer fachlichen Kompetenzen in den Bereichen Agrarwissenschaft, Bauwesen, Wirtschaft und Finanzen ausgewählt.
 1
+Die Mitglieder der Kommission für die Strukturverbesserungen in der Landwirtschaft (KSL) werden aufgrund ihrer fachlichen Kompetenzen in den Bereichen Agrarwissenschaft, Bauwesen, Wirtschaft und Finanzen ausgewählt.
+2
+Die Präsidentin oder der Präsident der KSL wird vom Staatsrat bezeichnet.
+3
+Die KSL gibt zu den im Gesetz über die Bodenverbesserungen vorgesehenen Gesuchen um A-fonds-perdu-Beiträge sowie zu den Gesuchen um rückzahlbare Finanzhilfen eine Stellungnahme ab, wenn es sich um Beträge von
+über 150'000 Franken handelt. Bei einer kombinierten Finanzhilfe gibt die
+KSL ihre Stellungahme ab, wenn der Gesamtbetrag mehr als 250'000 Franken beträgt.
+4
+Sie nimmt ausserdem die Befugnisse wahr, die ihr von der Gesetzgebung im
+Bereich der Bodenverbesserungen übertragen werden.
+Art. 47
+Organisation und Arbeitsweise der LandwK und der KSL
+1
+Die LandwK und die KSL treten so oft zusammen, wie es die Geschäfte erfordern. Die Sitzungen werden von Grangeneuve oder vom Vorstand einberufen.
+2
+Grangeneuve führt das Sekretariat der LandwK und der KSL.
+3
+Im Übrigen richtet sich die Arbeitsweise und die Organisation der LandwK
+und der KSL nach dem Reglement über die Organisation und die Arbeitsweise der Kommissionen des Staates.
+Art. 48
+
+…
 
 14
 
@@ -707,32 +698,6 @@ Die Mitglieder der Kommission für die Strukturverbesserungen in der Landwirtsch
 
 Landwirtschaftsreglement
 
-Die Präsidentin oder der Präsident der KSL wird vom Staatsrat bezeichnet.
-Die KSL gibt zu den im Gesetz über die Bodenverbesserungen vorgesehenen Gesuchen um A-fonds-perdu-Beiträge sowie zu den Gesuchen um rückzahlbare Finanzhilfen eine Stellungnahme ab, wenn es sich um Beträge von
-über 150'000 Franken handelt. Bei einer kombinierten Finanzhilfe gibt die
-KSL ihre Stellungahme ab, wenn der Gesamtbetrag mehr als 250'000 Franken beträgt.
-4
-Sie nimmt ausserdem die Befugnisse wahr, die ihr von der Gesetzgebung im
-Bereich der Bodenverbesserungen übertragen werden.
-2
-3
-
-Art. 47
-Organisation und Arbeitsweise der LandwK und der KSL
-1
-Die LandwK und die KSL treten so oft zusammen, wie es die Geschäfte erfordern. Die Sitzungen werden vom Amt oder vom Vorstand einberufen.
-2
-Das Amt führt das Sekretariat der LandwK und der KSL.
-3
-Im Übrigen richtet sich die Arbeitsweise und die Organisation der LandwK
-und der KSL nach dem Reglement über die Organisation und die Arbeitsweise der Kommissionen des Staates.
-Art. 48
-
-Landwirtschaftliches Institut des Kantons Freiburg (Art. 8 und
-15 LandwG)
-1
-Nebst den Aufgaben, die ihm durch die Landwirtschaftsgesetzgebung und
-die Spezialgesetzgebung übertragen werden, wirkt das LIG auch bei der Prüfung technischer oder wirtschaftlicher Fragen, die besondere Kenntnisse erfordern, mit.
 3.2 Landwirtschaftsfonds (Art. 16 ff. LandwG)
 Art. 49
 
@@ -748,12 +713,6 @@ müssen zudem sinngemäss erfüllt sein.
 In den Bergzonen II, III und IV können auch die in den Absätzen 1 und 2
 genannten Personen, die einen Landwirtschaftsbetrieb nebenberuflich bewirtschaften, ein Darlehen erhalten, wenn der erforderliche Arbeitsbedarf des
 Betriebs mindestens 0,75 Standardarbeitskräfte (SAK) beträgt.
-15
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 50
 
 Bewirtschafterinnen oder Bewirtschafter eines Landwirtschaftsbetriebs – Bedingungen für die Gewährung der Darlehen
@@ -773,6 +732,12 @@ Art. 51
 Subsidiarität
 1
 Wer ein Darlehen erhalten möchte, muss zuerst die aufgrund anderer eidgenössischer oder kantonaler Gesetzesbestimmungen gewährte Hilfe beantragen. Der Fonds kann nur beansprucht werden, wenn keine oder keine ausreichenden Hilfen gewährt werden.
+15
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 52
 Mindest- und Höchstbetrag des Darlehens
 1
@@ -788,13 +753,6 @@ im Berggebiet bis zu 70 % ausmachen.
 2
 Die Summe der Darlehen, einschliesslich des Restbetrags noch nicht vollständig zurückbezahlter Darlehen, liegt bei höchstens 500'000 Franken. Der
 Staatsrat kann Ausnahmen beschliessen.
-
-16
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 53
 Weitere Bedingungen (Art. 18 und 19 LandwG)
 1
@@ -806,8 +764,8 @@ Massnahmen ergriffen wurden, bevor ein formeller Entscheid gefällt wird.
 Art. 54
 Festlegung des Zinssatzes (Art. 16 und 19 Abs. 2 LandwG)
 1
-Die Darlehen werden mit einem reduzierten Zinssatz von mindestens 1 %
-bis höchstens 3 % gewährt.
+Die Darlehen werden mit einem reduzierten Zinssatz von mindestens
+0,75 % bis höchstens 3 % gewährt.
 2
 Ein über dem Mindestzins nach Absatz 1 liegender reduzierter Zins wird erhoben für:
 a) den Kauf von zusätzlichem Boden,
@@ -823,13 +781,20 @@ Die Darlehen sind wenn möglich gegen Realsicherheiten zu gewähren. Darlehen k�
 a) einer Versicherungspolice,
 b) einer Bürgschaft oder
 c) einer solidarischen Verpflichtung.
+16
+
+910.11
+
+Landwirtschaftsreglement
+
+Grangeneuve kann akzeptieren, dass die Staatsgarantien im Rang hinter die
+der anderen Gläubiger zurücktreten.
 2
-Das Amt kann akzeptieren, dass die Staatsgarantien im Rang hinter die der
-anderen Gläubiger zurücktreten.
+
 Art. 56
 Verfahren (Art. 22 LandwG)
 1
-Die Darlehensgesuche müssen an das Amt gerichtet werden.
+Die Darlehensgesuche müssen an Grangeneuve gerichtet werden.
 2
 Im Entscheid legt die zuständige Behörde insbesondere fest:
 a) die Höhe des Darlehens und die Verzinsung;
@@ -837,12 +802,6 @@ b) die Art der Garantien;
 c) die Amortisationsmodalitäten;
 d) gegebenenfalls weitere Bedingungen und Auflagen, insbesondere eine
 allfällige vorzeitige Rückzahlung;
-17
-
-910.11
-
-Landwirtschaftsreglement
-
 e) die Einzelheiten der Auszahlung des Darlehens.
 3
 Müssen Grundpfandverschreibungen errichtet werden, so gilt der Entscheid
@@ -856,13 +815,12 @@ Der Staatsrat entscheidet unter Berücksichtigung von Artikel 3 über die
 Gewährung von Darlehen über 500'000 Franken.
 2
 Die Direktion entscheidet über Beträge unter 500'000 Franken. Sie kann
-dem Amt die Befugnis übertragen, über Beträge bis 50'000 Franken zu entscheiden.
+Grangeneuve die Befugnis übertragen, über Beträge bis 50'000 Franken zu
+entscheiden.
 Art. 58
 Kontrolle
 1
-Das Amt kann Kontrollen auf dem Betrieb vornehmen, um die Verwendung
-der Darlehen zu überprüfen. Es koordiniert diese Tätigkeiten mit anderen
-Kontrollen gemäss den Grundsätzen nach Artikel 42.
+Grangeneuve kann Kontrollen auf dem Betrieb vornehmen, um die Verwendung der Darlehen zu überprüfen. Es koordiniert diese Tätigkeiten mit anderen Kontrollen gemäss den Grundsätzen nach Artikel 42.
 Art. 59
 Rückzahlung
 1
@@ -871,13 +829,21 @@ Massnahme und unter Berücksichtigung der wirtschaftlichen Verhältnisse der
 Empfängerin oder des Empfängers festgelegt.
 2
 Die Darlehen müssen innerhalb einer Frist von höchsten 15 Jahren zurückbezahlt werden; ausnahmsweise kann diese Frist auf 20 Jahre verlängert werden.
-3
+
+17
+
+910.11
+
+Landwirtschaftsreglement
+
 Der jährliche Mindestbetrag für die Rückzahlung der Darlehen wird jedoch
 auf 3000 Franken für einzelbetriebliche Massnahmen und auf 6000 Franken
 für gemeinschaftliche Massnahmen festgelegt.
 4
 Die jährlichen Rückzahlungen der Darlehen werden mit den Beiträgen des
 Bundes oder des Kantons an den Kreditnehmer verrechnet.
+3
+
 3.3
 
 Förderung und wirtschaftliche Entwicklung (Art. 23 ff. LandwG)
@@ -888,18 +854,8 @@ Förderungsmassnahmen – Im Allgemeinen
 Die Leistungen nach Artikel 25 Abs. 1 Bst. b LandwG können in den folgenden Bereichen erbracht werden:
 a) Absatzförderung für landwirtschaftliche Erzeugnisse;
 b) Unterstützungsbeiträge;
-18
-
-910.11
-
-Landwirtschaftsreglement
-
-c)
-d)
-
-Veranstaltungen;
-Studien und vorbereitende Arbeiten.
-
+c) Veranstaltungen;
+d) Studien und vorbereitende Arbeiten.
 Art. 61
 
 Förderungsmassnahmen – Finanzhilfen für die Absatzförderung
@@ -924,17 +880,22 @@ Promotion von Projekten bei anderen Finanzierungsinstitutionen beitragen.
 2
 Sie dienen insbesondere der Unterstützung:
 a) der Bekanntheit der landwirtschaftlichen Erzeugnisse;
-b) von Veranstaltungen zur Förderung der Zucht und von Selektionstechniken;
-c) von Veranstaltungen zur Absatzförderung landwirtschaftlicher Erzeugnisse;
-d) von Initiativen zur qualitativen Verbesserung der landwirtschaftlichen
-Erzeugnisse;
-e) von punktuellen Forschungsprojekten im Zusammenhang mit der Förderung landwirtschaftlicher Erzeugnisse.
-
-19
+18
 
 910.11
 
 Landwirtschaftsreglement
+
+b)
+c)
+d)
+e)
+
+von Veranstaltungen zur Förderung der Zucht und von Selektionstechniken;
+von Veranstaltungen zur Absatzförderung landwirtschaftlicher Erzeugnisse;
+von Initiativen zur qualitativen Verbesserung der landwirtschaftlichen
+Erzeugnisse;
+von punktuellen Forschungsprojekten im Zusammenhang mit der Förderung landwirtschaftlicher Erzeugnisse.
 
 Art. 63
 Förderungsmassnahmen – Veranstaltungen
@@ -969,22 +930,22 @@ LwG und 23 Abs. 2 LandwG)
 1
 Die kantonalen Förderungsmassnahmen werden mit den in erster Linie
 landwirtschaftlichen Förderungsmassnahmen des Bundes koordiniert.
-Art. 67
-Verfahren – Gesuch
-1
-Das Gesuch wird an das Amt gerichtet.
-2
-Ein vollständiges Dossier zur Begründung der beantragten Förderungsmassnahmen muss beigelegt werden.
-3
-Grundsätzlich muss ein Gesuch für das folgende Jahr spätestens Ende Jahr
-eingereicht werden.
 
-20
+19
 
 910.11
 
 Landwirtschaftsreglement
 
+Art. 67
+Verfahren – Gesuch
+1
+Das Gesuch wird an Grangeneuve gerichtet.
+2
+Ein vollständiges Dossier zur Begründung der beantragten Förderungsmassnahmen muss beigelegt werden.
+3
+Grundsätzlich muss ein Gesuch für das folgende Jahr spätestens Ende Jahr
+eingereicht werden.
 Art. 68
 Verfahren – Gesuchsdossier
 1
@@ -1005,7 +966,7 @@ c) durch ein Argumentarium präzisiert werden, wenn es sich um Unterstützungsbe
 Art. 69
 Verfahren – Prüfung des Gesuchs
 1
-Das Amt prüft, ob die Anforderungen erfüllt sind.
+Grangeneuve prüft, ob die Anforderungen erfüllt sind.
 2
 Unter Berücksichtigung der Besonderheiten jedes Interventionsbereiches
 prüft es jedes Projekt namentlich im Hinblick auf:
@@ -1014,6 +975,13 @@ b) das Marktpotential;
 c) die Produktionskapazitäten;
 d) das Absatzverfahren;
 e) die Finanzkraft der Gesuchstellerin oder des Gesuchstellers.
+
+20
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 70
 Festlegung der Finanzhilfe
 1
@@ -1021,30 +989,22 @@ Die Finanzhilfe beträgt grundsätzlich nicht mehr als 40 % des gesamten für
 das Projekt budgetierten Betrages.
 2
 Die Finanzhilfe kann grundsätzlich 50'000 Franken pro Projekt nicht überschreiten.
-
-21
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 71
 Gewährung
 1
-Im Rahmen des vom Staatsrat beschlossenen Vierjahresprogramms legt die
+Im Rahmen des vom Staatsrat beschlossenen Fünfjahresprogramms legt die
 Direktion den Betrag für die Finanzhilfe sowie die Einzelheiten für die
-Gewährung fest. Sie kann dem Amt die Befugnis übertragen, über Gesuche
-im Betrag bis 50'000 Franken zu entscheiden.
+Gewährung fest. Sie kann Grangeneuve die Befugnis übertragen, über Gesuche im Betrag bis 50'000 Franken zu entscheiden.
 Art. 72
 Kontrolle
 1
-Das Amt kann sich jederzeit bei der Empfängerin oder dem Empfänger der
-Hilfe nach dem Stand des Projekts erkundigen. Zu diesem Zweck kann es am
-Umsetzungsprozess des Projekts mitwirken.
+Grangeneuve kann sich jederzeit bei der Empfängerin oder dem Empfänger
+der Hilfe nach dem Stand des Projekts erkundigen. Zu diesem Zweck kann es
+am Umsetzungsprozess des Projekts mitwirken.
 2
-Nach Abschluss des Projekts legt die Empfängerin oder der Empfänger dem
-Amt einen Bericht über die Verwirklichung des Projekts und der im Gesuch
-angekündigten Zielsetzungen vor. Das Amt kann auch sachdienliche Unterlagen verlangen, um diese Untersuchung selbst vorzunehmen.
+Nach Abschluss des Projekts legt die Empfängerin oder der Empfänger
+Grangeneuve einen Bericht über die Verwirklichung des Projekts und der im
+Gesuch angekündigten Zielsetzungen vor. Grangeneuve kann auch sachdienliche Unterlagen verlangen, um diese Untersuchung selbst vorzunehmen.
 Art. 73
 Kürzung oder Rückerstattung der Finanzhilfe
 1
@@ -1064,18 +1024,17 @@ b) die Milchproduktion der Herde auf der Alp verarbeitet, d.h. verkäst
 wird;
 c) die Käseproduktion von einem amtlichen Organ oder einer Branchenorganisation, deren Produkt anerkannt ist, bestätigt wird;
 d) die ganze Alp im Kanton Freiburg und dem gemäss der Bundesgesetzgebung festgelegten Sömmerungsgebiet gelegen ist.
-2
-Weiden, die ausserhalb der in Buchstabe d festgelegten Zone liegen, können
-als Teil der Alp betrachtet werden, wenn sie:
-a) Teil des Sömmerungskomplexes der Alp sind und
-b)
-
-weniger als die Hälfte der Gesamtfläche des Sömmerungsgebiets ausmachen.
-22
+21
 
 910.11
 
 Landwirtschaftsreglement
+
+Weiden, die ausserhalb der in Buchstabe d festgelegten Zone liegen, können
+als Teil der Alp betrachtet werden, wenn sie:
+a) Teil des Sömmerungskomplexes der Alp sind und
+b) weniger als die Hälfte der Gesamtfläche des Sömmerungsgebiets ausmachen.
+2
 
 Art. 75
 Produktionsvolumen
@@ -1085,18 +1044,18 @@ Milch» angegebenen Volumens berechnet.
 Art. 76
 Auskünfte und Kontrollen
 1
-Wer Beiträge erhalten möchte, ermächtigt das Amt, insbesondere bei den
-zuständigen milchwirtschaftlichen Organisationen die nötigen Auskünfte einzuholen.
+Wer Beiträge erhalten möchte, ermächtigt Grangeneuve, insbesondere bei
+den zuständigen milchwirtschaftlichen Organisationen die nötigen Auskünfte
+einzuholen.
 2
-Das Amt kann gemäss dem für Direktzahlungen und Beiträge vorgesehenen
-Verfahren Kontrollen auf dem Betrieb durchführen.
+Grangeneuve kann gemäss dem für Direktzahlungen und Beiträge vorgesehenen Verfahren Kontrollen auf dem Betrieb durchführen.
 Art. 77
 Verfahren und Gewährung
 1
-Das Gesuch wird im Rahmen des Verfahrens für die Direktzahlungen an das
-Amt gerichtet.
+Das Gesuch wird im Rahmen des Verfahrens für die Direktzahlungen an
+Grangeneuve gerichtet.
 2
-Das Amt teilt den Entscheid über die Gewährung gleichzeitig mit dem Entscheid über die Direktzahlungen mit.
+…
 3.4.2
 
 Innovation (Art. 34 LandwG)
@@ -1116,6 +1075,13 @@ Die Vorsteherin oder der Vorsteher der Direktion präsidiert die Jury.
 5
 Ausgezeichnet werden das oder die Projekte, die am meisten Stimmen erhalten. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den
 Stichentscheid.
+
+22
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 79
 Gegenstand
 1
@@ -1124,16 +1090,7 @@ a) Einrichtungen und Infrastrukturen landwirtschaftlicher Betriebe, oder
 b) die Anpassung der Betriebe an die neuen Bedingungen der Produktion,
 der Vermarktung und der Tierhaltung, oder
 c) die Verwertung von landwirtschaftlichen Erzeugnissen, oder
-
-23
-
-910.11
-
-Landwirtschaftsreglement
-
-d)
-
-die Verwertung von Erzeugnissen und die Verwendung von nicht der
+d) die Verwertung von Erzeugnissen und die Verwendung von nicht der
 Ernährung dienenden Stoffen insbesondere im Hinblick auf die Entwicklung erneuerbarer Energien, oder
 e) die Entwicklung des ländlichen Raumes.
 2
@@ -1156,23 +1113,63 @@ Ist kein Projekt genügend interessant, so kann der Preis nicht verliehen oder
 gekürzt werden.
 3.4.3
 
-Anbaumethoden und techniken (Art. 35 ff. LandwG)
+Beiträge an die effiziente Nutzung natürlicher Ressourcen und an die
+Biodiversität (Art. 35 ff. LandwG)
 
 Art. 82
-Geförderte Anbaumethoden
+Beiträge an die Reduktion der Risiken von Pflanzenschutzmitteln
 1
-Es werden namentlich die folgenden Anbaumethoden gefördert:
-a) die Direktsaat;
-b) die Streifenfrässaat;
-c) die Mulchsaat;
-d) das Anlegen und Belassen von Grasstreifen, solange sie nicht mit Direktzahlungen des Bundes abgegolten werden;
-Art. 83
-Bedingungen
-1
-Beiträge können den Bewirtschafterinnen und Bewirtschaftern gewährt werden, die mit dem Amt einen Vertrag für mindestens 5 Jahre abgeschlossen
-haben.
+Im Rahmen der gewährten Kredite können Beiträge bis zu den folgenden
+Pauschalbeträgen und Höchstsätzen an die im Folgenden aufgelisteten Massnahmen gewährt werden:
+a) Erwerb von Antidrift-Luftinjektordüsen: 5 Franken pro Düse, höchstens
+zwei Düsen pro Meter Breite des Spritzbalkens;
+
+23
+
+910.11
+
+Landwirtschaftsreglement
+
+b)
+
+Erwerb von Maschinen zur nicht-chemischen Unkrautbekämpfung oder
+zur Unkrautbekämpfung mit automatischem und selektivem Einsatz
+von Herbiziden: 40 % der Beschaffungskosten, höchstens aber 4'000
+Franken pro Maschine;
+c) Herbizidverzicht auf offenen Ackerflächen: 200 Franken pro Hektare
+und Jahr;
+d) Verzicht auf synthetische Pflanzenschutzmittel auf Rebflächen und
+Obstkulturen in geschlossenen Anlagen: 1'500 Franken pro Hektare und
+Jahr;
+e) Anpflanzung resistenter Sorten auf Rebflächen und Obstkulturen in geschlossenen Anlagen: 6'000 Franken pro Hektare, bei der Anpflanzung;
+f)
+Mindestens 3 Meter breite Grünstreifen im offenen Ackerland entlang
+von Strassen und Wegen oder Grünstreifen zwischen Parzellen: 2 Franken pro Laufmeter Grünstreifen und Jahr.
 2
-Als Bewirtschafterin oder Bewirtschafter gelten Personen, die der Definition der Bundesverordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen entsprechen.
+Flächen, für die Bundesbeiträge für biologische Landwirtschaft oder Bundesbeiträge für den Herbizidverzicht oder den Verzicht auf Fungizide mit besonderem Risikopotenzial ausgerichtet werden, sind von den Beträgen nach
+Absatz 1 Bst. d ausgenommen.
+3
+Flächen, für die Biodiversitätsbeiträge des Bundes ausgerichtet werden, sind
+von den Beträgen nach Absatz 1 Bst. f ausgenommen.
+Art. 83
+Verfahren
+1
+Die Beitragsgesuche müssen mit einem vollständig ausgefüllten amtlichen
+Formular bei Grangeneuve eingereicht werden. Sie müssen zusammen mit
+den erforderlichen Anhängen eingereicht werden.
+2
+Grangeneuve legt die Fristen und die Modalitäten für die Einreichung der
+Gesuche fest und entscheidet über die Gewährung der Beiträge.
+3
+…
+4
+…
+Art. 84
+Kontrollen
+1
+Grangeneuve nimmt gemäss dem für Direktzahlungen und Beiträge vorgesehenen Verfahren Kontrollen vor.
+2
+…
 
 24
 
@@ -1180,35 +1177,17 @@ Als Bewirtschafterin oder Bewirtschafter gelten Personen, die der Definition der
 
 Landwirtschaftsreglement
 
-Die Bewirtschafterin oder der Bewirtschafter muss sich insbesondere verpflichten, Anbaumethoden zum Schutz landwirtschaftlicher Böden auf Flächen von mindestens folgendem Ausmass anzuwenden:
-a) 1 Hektare bei Direktsaat, Streifenfrässaat und/oder Mulchsaat;
-b) 25 Aren bei Grasstreifen.
-4
-Die Beiträge werden für Parzellen im Talgebiet im Sinn der Bundesgesetzgebung gewährt, deren Bewirtschafterinnen und Bewirtschafter Anrecht auf
-Direktzahlungen haben.
-3
-
-Art. 84
-Festlegung der Beträge
-1
-Der Gesamtbetrag der Beiträge wird im Voranschlag im Rahmen der agrarpolitischen Richtlinien festgelegt.
-2
-Die Höhe der Beiträge wird aufgrund des Umfangs der betreffenden Flächen und der voraussichtlichen Auswirkungen der vereinbarten Anbaumethoden und Techniken festgelegt.
 Art. 85
-Kontrollen und Gewährung
+Widerruf des Entscheids und Rückzahlung des Beitrags
 1
-Das Amt nimmt gemäss dem für Direktzahlungen und Beiträge vorgesehenen Verfahren Kontrollen auf dem Betrieb vor.
+Grangeneuve kann gemäss den entsprechenden Bestimmungen des kantonalen Subventionsgesetzes den Entscheid über die Gewährung widerrufen, den
+gewährten Beitrag kürzen oder verlangen, dass der Beitrag ganz oder teilweise zurückerstattet wird.
 2
-Das Amt zahlt die Beiträge grundsätzlich zusammen mit den Direktzahlungen aus.
+…
 Art. 86
-
-Widerruf des Entscheids, Kündigung des Vertrags und Rückzahlung des Beitrags
-1
-Das Amt kann gemäss den entsprechenden Bestimmungen des kantonalen
-Subventionsgesetzes den Entscheid über die Gewährung des Vertrags widerrufen, den öffentlich-rechtlichen Vertrag kündigen, den gewährten Beitrag
-kürzen oder verlangen, dass der Beitrag ganz oder teilweise zurückerstattet
-wird.
 3.4.4
+
+…
 
 Betriebshilfen für Betriebe in Schwierigkeiten (Art. 39 LandwG und
 78 ff LwG)
@@ -1219,13 +1198,7 @@ Gegenstand
 Die finanziellen Massnahmen des Kantons zur Unterstützung von bäuerlichen Betrieben in Schwierigkeiten bestehen in erster Linie in der finanziellen
 Beteiligung des Kantons an dem in der Bundesgesetzgebung vorgesehenen
 Betriebshilfeprogramm für bäuerliche Betriebe in Schwierigkeiten nach Artikel 21 dieses Reglements (Art. 39 Abs. 2 LandwG und 78 ff. LwG).
-
-25
-
-910.11
-
-Landwirtschaftsreglement
-
+2
 Die kantonalen Massnahmen bestehen in der Beratung und Begleitung von
 Landwirtschaftsbetrieben in Schwierigkeiten. Sie sollen vor allem verhindern, dass auf Sozialhilfemassnahmen im Sinne der entsprechenden Gesetzgebung zurückgegriffen werden muss (Art. 39 Abs. 1 LandwG).
 3
@@ -1233,8 +1206,6 @@ Diese Begleitmassnahmen sind für Landwirtschaftsbetriebe bestimmt, deren
 Leiterin oder Leiter oder ihnen nahe stehende Personen zur Führung nicht
 mehr in der Lage sind. Sie sind auch dazu bestimmt, die Bewirtschafterinnen
 und Bewirtschafter zu unterstützen, deren Schwierigkeiten nicht mit den üblichen Mitteln und Wegen überwunden werden können.
-2
-
 Art. 88
 
 Kantonale Begleitmassnahmen – Anlaufstelle für Landwirtschaftsbetriebe in Schwierigkeiten
@@ -1244,14 +1215,20 @@ Es wird eine Anlaufstelle für Landwirtschaftsbetriebe in Schwierigkeiten
 2
 Die Anlaufstelle setzt sich aus einem Aufsichtsorgan (AO) und einer operativen Koordinationsgruppe (OKG) zusammen.
 2a
-Dem AO gehören die Direktorin oder der Direktor des LIG, die Vorsteherin
-oder der Vorsteher des Amts für Landwirtschaft, die Vorsteherin oder der
-Vorsteher des Sozialamts und die Vorsteherin oder der Vorsteher des Amts
-für Lebensmittelsicherheit und Veterinärwesen an.
-2b
-Der OKG gehören je eine Vertreterin oder ein Vertreter des LIG, des Amts
-für Landwirtschaft, des Sozialamts und des Amts für Lebensmittelsicherheit
-und Veterinärwesen an.
+Dem AO gehören die Direktorin oder der Direktor und die Leiterin oder der
+Leiter der für die Landwirtschaft zuständigen Sektion von Grangeneuve, die
+Vorsteherin oder der Vorsteher des Sozialamts und die Vorsteherin oder der
+Vorsteher des Amts für Lebensmittelsicherheit und Veterinärwesen an.
+
+25
+
+910.11
+
+Landwirtschaftsreglement
+
+Der OKG gehören zwei Vertreterinnen oder Vertreter von Grangeneuve
+und je eine Vertreterin oder ein Vertreter des Sozialamts und des Amts für
+Lebensmittelsicherheit und Veterinärwesen an.
 3
 Im Rahmen ihrer Beratung und Begleitung kann die Anlaufstelle Unterstützung anfordern insbesondere:
 a) von medizinischen Diensten;
@@ -1268,15 +1245,9 @@ vom betreffenden Betreibungsamt und/oder
 j)
 von der Freiburgischen Vereinigung für den landwirtschaftlichen
 Betriebshelferdienst (SECADA).
-
-26
-
-910.11
-
-Landwirtschaftsreglement
-
-Das LIG übernimmt das Präsidium und führt das Sekretariat der Anlaufstelle, sowohl für das AO als auch für die OKG.
 4
+Grangeneuve übernimmt das Präsidium und führt das Sekretariat der Anlaufstelle, sowohl für das AO als auch für die OKG.
+2b
 
 Art. 89
 Kantonale Begleitmassnahmen – Verfahren
@@ -1294,7 +1265,13 @@ Art. 90
 Kantonale Begleitmassnahmen – Umsetzung
 1
 Der Massnahmenplan wird mit der Unterstützung aller betroffenen Verwaltungseinheiten umgesetzt.
-2
+
+26
+
+910.11
+
+Landwirtschaftsreglement
+
 Die in der Anlaufstelle vertretenen Verwaltungseinheiten, die gegenüber einem gemeldeten Betrieb einen vollstreckbaren Entscheid zu fällen beabsichtigen, unterrichten die Anlaufstelle vorgängig über die beabsichtigte Massnahme. Dringlichkeitsverfahren bleiben vorbehalten.
 3
 Der Stab koordiniert die Einsätze der betreffenden Verwaltungseinheiten
@@ -1304,6 +1281,8 @@ Vereinigung für den landwirtschaftlichen Betriebshelferdienst (SECADA).
 Falls es für den Massnahmenplan erforderlich ist, ernennt die Anlaufstelle
 einen Mentor, der den Betrieb in Schwierigkeiten eng begleitet. Der Mentor
 und die Anlaufstelle unterzeichnen eine Zusammenarbeitsvereinbarung.
+2
+
 Art. 90a Kantonale Begleitmassnahmen – Zusammenarbeit
 1
 Die Anlaufstelle arbeitet mit der Freiburgischen Vereinigung für den landwirtschaftlichen Betriebshelferdienst (SECADA) zusammen, namentlich indem sie den Bewirtschafterinnen und Bewirtschaftern eine Unterstützung
@@ -1311,6 +1290,25 @@ durch diese Vereinigung anbietet.
 2
 Diese Vereinigung kann finanziell unterstützt werden, insbesondere für ihre
 Aufgaben in Notlagen.
+4 Schlussbestimmungen
+Art. 91
+
+…
+
+Art. 92
+
+Übergangsrecht – Autonome Landwirtschaftliche Amortisationskasse, Kantonale Zentralstelle für Agrarkredite und Amt für
+Landwirtschaft
+1
+Alle im Namen der Autonomen Landwirtschaftlichen Amortisationskasse
+(ALAK) und der Kantonalen Zentralstelle für Agrarkredite (ZAKF) und des
+Staates Freiburg, Amt für Landwirtschaft, vor Inkrafttreten dieses Reglements und der Änderung vom xxxxxx gewährten Darlehen sowie Eintragungen im Grundbuch zu ihren Gunsten tragen die folgende Überschrift: Staat
+Freiburg, Grangeneuve.
+2
+Für Finanzhilfegesuche in den Bereichen Strukturverbesserungen und soziale Begleitmassnahmen, die zum Zeitpunkt des Inkrafttretens dieses Reglements noch hängig sind, gilt das neue Recht.
+3
+Für Finanzhilfegesuche in den Bereichen Strukturverbesserungen und soziale Begleitmassnahmen, die zum Zeitpunkt des Inkrafttretens der Änderung
+vom xxxxxx noch hängig sind, gilt das neue Recht.
 
 27
 
@@ -1318,29 +1316,23 @@ Aufgaben in Notlagen.
 
 Landwirtschaftsreglement
 
-4 Schlussbestimmungen
-Art. 91
-Übergangsrecht – Zuchtförderung
-1
-Die vom Bundesgesetz vorgeschriebene kantonale Beteiligung im Bereich
-der Zuchtförderung (Art. 141 ff. LwG) wird vom Amt ausgezahlt, bis die
-Ausführungsbestimmungen des Bundes zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) in
-Kraft sind.
-Art. 92
+Art. 92a
 
-Übergangsrecht – Autonome Landwirtschaftliche Amortisationskasse und Kantonale Zentralstelle für Agrarkredite
-1
-Alle im Namen der Autonomen Landwirtschaftlichen Amortisationskasse
-(ALAK) und der Kantonalen Zentralstelle für Agrarkredite (ZAKF) vor Inkrafttreten dieses Reglements gewährten Darlehen sowie Eintragungen im
-Grundbuch zu ihren Gunsten tragen die folgende Überschrift: Staat Freiburg,
-Amt für Landwirtschaft.
-2
-Für Finanzhilfegesuche in den Bereichen Strukturverbesserungen und soziale Begleitmassnahmen, die zum Zeitpunkt des Inkrafttretens dieses Reglements noch hängig sind, gilt das neue Recht.
-Art. 92a Übergangsrecht – Darlehen aus dem Landwirtschaftsfonds
+Übergangsrecht - Änderung vom 11. November 2013 - Darlehen
+aus dem Landwirtschaftsfonds
 1
 Die vor dem Inkrafttreten der Änderung vom 11. November 2013 dieses
 Reglements gewährten Darlehen aus dem Landwirtschaftsfonds unterstehen
 bis zum Abschluss des Projekts dem bisherigen Recht.
+2
+Darlehensgesuche, die beim Inkrafttreten dieser Änderung hängig sind, unterstehen dem neuen Recht.
+Art. 92b
+
+Übergangsrecht - Änderung vom XXXXXXXXX - Darlehen aus
+dem Landwirtschaftsfonds
+1
+Die vor dem Inkrafttreten dieser Änderung gewährten Darlehen aus dem
+Landwirtschaftsfonds unterstehen bis zum Abschluss des Projekts dem bisherigen Recht.
 2
 Darlehensgesuche, die beim Inkrafttreten dieser Änderung hängig sind, unterstehen dem neuen Recht.
 Art. 93
@@ -1354,6 +1346,14 @@ b) das Ausführungsreglement vom 28. September 2004 zum Gesetz über
 die örtlichen Landwirtschaftsverantwortlichen (SGF 910.31);
 c) der Beschluss vom 7. Juli 1998 über den landwirtschaftlichen Innovationspreis (SGF 910.44);
 d) der Ausführungsbeschluss vom 20. September 1993 zur Bundesgesetzgebung über den Rebbau und die Einfuhr von Wein (SGF 912.4.11);
+e) das Reglement vom 15. September 1997 über die kontrollierten Ursprungsbezeichnungen der freiburgischen Weine (AOC-Reglement)
+(SGF 912.4.12);
+f)
+der Beschluss vom 12. Juni 2001 über die Bekämpfung des Feuerbrands
+(SGF 912.5.15);
+g) der Beschluss vom 1. März 1988 zur Vorbeugung der durch Wühlmäuse verursachten Schäden (SGF 912.5.41);
+h) der Beschluss vom 29. November 1994 über die Unterstützung des
+Nutz- und Schlachtviehabsatzes (SGF 913.0.16);
 
 28
 
@@ -1361,25 +1361,12 @@ d) der Ausführungsbeschluss vom 20. September 1993 zur Bundesgesetzgebung über
 
 Landwirtschaftsreglement
 
-e)
-
-f)
-g)
-h)
 i)
-
 j)
 k)
 
 l)
 
-das Reglement vom 15. September 1997 über die kontrollierten Ursprungsbezeichnungen der freiburgischen Weine (AOC-Reglement)
-(SGF 912.4.12);
-der Beschluss vom 12. Juni 2001 über die Bekämpfung des Feuerbrands
-(SGF 912.5.15);
-der Beschluss vom 1. März 1988 zur Vorbeugung der durch Wühlmäuse verursachten Schäden (SGF 912.5.41);
-der Beschluss vom 29. November 1994 über die Unterstützung des
-Nutz- und Schlachtviehabsatzes (SGF 913.0.16);
 das Reglement vom 26. Februar 1985 betreffend die amtliche Expertenkommission und das Oberpreisgericht für die Anerkennung und die
 Herdebuchaufnahme des Rindviehs (SGF 913.1.22);
 die Verordnung vom 30. Oktober 2006 über den kantonalen Sömmerungsbeitrag für 2006 (SGF 913.5.52);
@@ -1409,12 +1396,6 @@ Art. 96
 1
 Das Reglement vom 22. März 2005 über die amtliche Vermessung (AVR)
 (SGF 214.6.11) wird wie folgt geändert:
-29
-
-910.11
-
-Landwirtschaftsreglement
-
 ...
 Art. 97
 
@@ -1423,6 +1404,13 @@ Art. 97
 Das Subventionsreglement vom 22. August 2000 (SubR) (SGF 616.11) wird
 wie folgt geändert:
 ...
+
+29
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 98
 
 Änderungen und terminologische Anpassungen von Reglementen, Beschlüssen und Verordnungen – Raumplanung und Bau
@@ -1451,13 +1439,6 @@ Art. 101
 Die Verordnung vom 20. August 2002 über den Bodenschutz (SGF 811.11)
 wird wie folgt geändert:
 ...
-
-30
-
-910.11
-
-Landwirtschaftsreglement
-
 Art. 102
 
 Änderungen und terminologische Anpassungen von Reglementen, Beschlüssen und Verordnungen – Lagerung von Hofdünger
@@ -1471,6 +1452,12 @@ Art. 103
 1
 Das Ausführungsreglement vom 11. August 1992 zum Gesetz über die Bodenverbesserungen (SGF 917.11) wird wie folgt geändert:
 ...
+30
+
+910.11
+
+Landwirtschaftsreglement
+
 Art. 104
 
 Änderungen und terminologische Anpassungen von Reglementen, Beschlüssen und Verordnungen – Kantonsbeiträge an die
@@ -1543,6 +1530,9 @@ Beschluss
 28.04.2020
 28.04.2020
 28.04.2020
+14.12.2021
+14.12.2021
+14.12.2021
 
 Berührtes Element
 Erlass
@@ -1592,6 +1582,9 @@ Art. 90 Abs. 1
 Art. 90 Abs. 2
 Art. 90 Abs. 4
 Art. 90a
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, d)
+Art. 2 Abs. 1, i)
 
 Änderungstyp
 Grunderlass
@@ -1641,6 +1634,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 32
 
@@ -1692,6 +1688,9 @@ Inkrafttreten
 01.05.2020
 01.05.2020
 01.05.2020
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2007_044
@@ -1741,6 +1740,549 @@ Quelle (ASF seit 2002)
 2020_044
 2020_044
 2020_044
+2021_186
+2021_186
+2021_186
+
+910.11
+
+Landwirtschaftsreglement
+Beschluss
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+
+Berührtes Element
+Art. 2 Abs. 1, l)
+Art. 2 Abs. 1, m)
+Art. 4
+Art. 4 Abs. 1
+Art. 9
+Art. 9 Abs. 1
+Art. 11 Abs. 1
+Art. 12 Abs. 2
+Abschnitt 2.2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 14a Abs. 1, c)
+Art. 14a Abs. 1, e)
+Art. 14a Abs. 2
+Art. 14b Abs. 1
+Art. 14b Abs. 2
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 18 Abs. 1
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 22
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 25 Abs. 1
+Art. 26 Abs. 2
+Art. 29 Abs. 2
+Art. 31 Abs. 1
+Art. 32 Abs. 1
+Abschnitt 2.5
+Art. 33
+Art. 36 Abs. 1, a)
+Art. 36 Abs. 1, e)
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 37
+Art. 37 Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 40 Abs. 1
+Art. 41
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+
+Änderungstyp
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+33
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+
+910.11
+
+Landwirtschaftsreglement
+Beschluss
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+
+Berührtes Element
+Art. 44 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48
+Art. 54 Abs. 1
+Art. 55 Abs. 2
+Art. 56 Abs. 1
+Art. 57 Abs. 2
+Art. 58 Abs. 1
+Art. 67 Abs. 1
+Art. 69 Abs. 1
+Art. 71 Abs. 1
+Art. 72 Abs. 1
+Art. 72 Abs. 2
+Art. 76 Abs. 1
+Art. 76 Abs. 2
+Art. 77 Abs. 1
+Art. 77 Abs. 2
+Abschnitt 3.4.3
+Art. 82
+Art. 82 Abs. 1
+Art. 82 Abs. 1, a)
+Art. 82 Abs. 1, b)
+Art. 82 Abs. 1, c)
+Art. 82 Abs. 1, d)
+Art. 82 Abs. 1, e)
+Art. 82 Abs. 1, f)
+Art. 82 Abs. 2
+Art. 82 Abs. 3
+Art. 83
+Art. 83 Abs. 1
+Art. 83 Abs. 2
+Art. 83 Abs. 3
+Art. 83 Abs. 4
+Art. 84
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 85
+Art. 85 Abs. 1
+Art. 85 Abs. 2
+Art. 86
+Art. 88 Abs. 2a
+Art. 88 Abs. 2b
+Art. 88 Abs. 4
+Art. 91
+Art. 92
+Art. 92 Abs. 1
+Art. 92 Abs. 3
+Art. 92a
+Art. 92b
+
+Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+
+34
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 
 910.11
 
@@ -1749,29 +2291,563 @@ Landwirtschaftsreglement
 Berührtes Element
 Erlass
 Art. 2
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, d)
+Art. 2 Abs. 1, i)
+Art. 2 Abs. 1, l)
+Art. 2 Abs. 1, m)
+Art. 4
+Art. 4 Abs. 1
+Art. 9
+Art. 9 Abs. 1
 Art. 10
 Art. 11
+Art. 11 Abs. 1
 Art. 12
+Art. 12 Abs. 2
+Abschnitt 2.2
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 4
 Art. 14
 Art. 14 Abs. 1
 Art. 14a
+Art. 14a Abs. 1, c)
 Art. 14a Abs. 1, d)
+Art. 14a Abs. 1, e)
+Art. 14a Abs. 2
 Art. 14b
 Art. 14b Abs. 1
+Art. 14b Abs. 1
+Art. 14b Abs. 2
+Art. 15 Abs. 1
+Art. 16 Abs. 1
 Art. 17
+Art. 18 Abs. 1
+Art. 19
+Art. 19 Abs. 1
 Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 22
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 25 Abs. 1
+Art. 26 Abs. 2
 Art. 29
+Art. 29 Abs. 2
+Art. 31 Abs. 1
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+27.03.2007
+27.05.2014
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+05.10.2009
+05.10.2009
+14.12.2021
+05.10.2009
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+27.05.2014
+02.04.2019
+27.05.2014
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+27.05.2014
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+11.12.2012
+14.12.2021
+14.12.2021
+
+35
+
+Inkrafttreten
+01.03.2007
+01.07.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.10.2009
+01.10.2009
+01.01.2022
+01.10.2009
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.07.2014
+01.04.2019
+01.07.2014
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.07.2014
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2013
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2007_044
+2014_052
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2009_108
+2009_108
+2021_186
+2009_108
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2014_052
+2019_023
+2014_052
+2021_186
+2019_023
+2021_186
+2021_186
+2014_052
+2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2019_023
+2021_186
+2021_186
+2021_186
+2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2012_122
+2021_186
+2021_186
+
+910.11
+
+Landwirtschaftsreglement
+Berührtes Element
+Art. 32 Abs. 1
+Abschnitt 2.5
+Art. 33
 Art. 36
+Art. 36 Abs. 1, a)
 Art. 36 Abs. 1, c)
+Art. 36 Abs. 1, e)
+Art. 36 Abs. 2
+Art. 36 Abs. 3
 Art. 37
+Art. 37
+Art. 37 Abs. 1
 Art. 37 Abs. 3
 Art. 37 Abs. 3, b)
 Art. 37 Abs. 3, c)
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 40 Abs. 1
+Art. 41
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48
 Art. 52
 Art. 52 Abs. 1
 Art. 54
+Art. 54 Abs. 1
+Art. 55 Abs. 2
 Art. 56
 Art. 56
+Art. 56 Abs. 1
+Art. 57 Abs. 2
+Art. 58 Abs. 1
+Art. 67 Abs. 1
+Art. 69 Abs. 1
+Art. 71 Abs. 1
+Art. 72 Abs. 1
+Art. 72 Abs. 2
+Art. 76 Abs. 1
+Art. 76 Abs. 2
+Art. 77 Abs. 1
+Art. 77 Abs. 2
+Abschnitt 3.4.3
+Art. 82
+Art. 82 Abs. 1
+Art. 82 Abs. 1, a)
+
+Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+
+Beschluss
+14.12.2021
+14.12.2021
+14.12.2021
+03.12.2012
+14.12.2021
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+27.05.2014
+14.12.2021
+14.12.2021
+02.04.2019
+02.04.2019
+02.04.2019
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+11.11.2013
+28.04.2020
+11.11.2013
+14.12.2021
+14.12.2021
+11.12.2012
+11.11.2013
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+
+36
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2013
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.07.2014
+01.01.2022
+01.01.2022
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2014
+01.05.2020
+01.01.2014
+01.01.2022
+01.01.2022
+01.01.2013
+01.01.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Quelle (ASF seit 2002)
+2021_186
+2021_186
+2021_186
+2012_115
+2021_186
+2019_023
+2021_186
+2021_186
+2021_186
+2014_052
+2021_186
+2021_186
+2019_023
+2019_023
+2019_023
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2013_114
+2020_044
+2013_114
+2021_186
+2021_186
+2012_122
+2013_114
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+
+910.11
+
+Landwirtschaftsreglement
+Berührtes Element
+Art. 82 Abs. 1, b)
+Art. 82 Abs. 1, c)
+Art. 82 Abs. 1, d)
+Art. 82 Abs. 1, e)
+Art. 82 Abs. 1, f)
+Art. 82 Abs. 2
+Art. 82 Abs. 3
+Art. 83
+Art. 83 Abs. 1
+Art. 83 Abs. 2
+Art. 83 Abs. 3
+Art. 83 Abs. 4
+Art. 84
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 85
+Art. 85 Abs. 1
+Art. 85 Abs. 2
+Art. 86
 Art. 87 Abs. 2
 Art. 87 Abs. 3
 Art. 88
@@ -1779,9 +2855,12 @@ Art. 88
 Art. 88 Abs. 1
 Art. 88 Abs. 2
 Art. 88 Abs. 2a
+Art. 88 Abs. 2a
+Art. 88 Abs. 2b
 Art. 88 Abs. 2b
 Art. 88 Abs. 3
 Art. 88 Abs. 3, d)
+Art. 88 Abs. 4
 Art. 88 Abs. 4
 Art. 89
 Art. 89 Abs. 1
@@ -1793,34 +2872,34 @@ Art. 90 Abs. 1
 Art. 90 Abs. 2
 Art. 90 Abs. 4
 Art. 90a
+Art. 91
+Art. 92
+Art. 92 Abs. 1
+Art. 92 Abs. 3
 Art. 92a
+Art. 92a
+Art. 92b
 
 Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
-geändert
 eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+Titel geändert
 geändert
+aufgehoben
+Titel geändert
 geändert
-geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1828,9 +2907,12 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 Titel geändert
 geändert
@@ -1842,34 +2924,34 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
 eingefügt
 
 Beschluss
-27.03.2007
-27.05.2014
-05.10.2009
-05.10.2009
-05.10.2009
-27.05.2014
-02.04.2019
-27.05.2014
-02.04.2019
-27.05.2014
-02.04.2019
-02.04.2019
-02.04.2019
-11.12.2012
-03.12.2012
-02.04.2019
-27.05.2014
-02.04.2019
-02.04.2019
-02.04.2019
-11.11.2013
-28.04.2020
-11.11.2013
-11.12.2012
-11.11.2013
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 28.04.2020
 28.04.2020
 03.12.2012
@@ -1877,6 +2959,13 @@ Beschluss
 28.04.2020
 28.04.2020
 28.04.2020
+14.12.2021
+28.04.2020
+14.12.2021
+28.04.2020
+28.04.2020
+28.04.2020
+14.12.2021
 28.04.2020
 28.04.2020
 28.04.2020
@@ -1887,40 +2976,36 @@ Beschluss
 28.04.2020
 28.04.2020
 28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
-28.04.2020
+14.12.2021
+14.12.2021
+14.12.2021
+14.12.2021
 11.11.2013
+14.12.2021
+14.12.2021
 
-33
+37
 
 Inkrafttreten
-01.03.2007
-01.07.2014
-01.10.2009
-01.10.2009
-01.10.2009
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.07.2014
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2013
-01.01.2013
-01.04.2019
-01.07.2014
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2014
-01.05.2020
-01.01.2014
-01.01.2013
-01.01.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.05.2020
 01.05.2020
 01.01.2013
@@ -1928,6 +3013,13 @@ Inkrafttreten
 01.05.2020
 01.05.2020
 01.05.2020
+01.01.2022
+01.05.2020
+01.01.2022
+01.05.2020
+01.05.2020
+01.05.2020
+01.01.2022
 01.05.2020
 01.05.2020
 01.05.2020
@@ -1938,38 +3030,34 @@ Inkrafttreten
 01.05.2020
 01.05.2020
 01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
-01.05.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2014
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
-2007_044
-2014_052
-2009_108
-2009_108
-2009_108
-2014_052
-2019_023
-2014_052
-2019_023
-2014_052
-2019_023
-2019_023
-2019_023
-2012_122
-2012_115
-2019_023
-2014_052
-2019_023
-2019_023
-2019_023
-2013_114
-2020_044
-2013_114
-2012_122
-2013_114
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
 2020_044
 2020_044
 2012_115
@@ -1977,6 +3065,13 @@ Quelle (ASF seit 2002)
 2020_044
 2020_044
 2020_044
+2021_186
+2020_044
+2021_186
+2020_044
+2020_044
+2020_044
+2021_186
 2020_044
 2020_044
 2020_044
@@ -1987,8 +3082,10 @@ Quelle (ASF seit 2002)
 2020_044
 2020_044
 2020_044
-2020_044
-2020_044
-2020_044
-2020_044
+2021_186
+2021_186
+2021_186
+2021_186
 2013_114
+2021_186
+2021_186
