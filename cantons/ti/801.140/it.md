@@ -3,25 +3,25 @@ jurisdiction: "TI"
 number: "801.140"
 title: "Regolamento concernente le tasse previste dalla legge sulla promozione della salute e il coordinamento sanitario"
 lang: "it"
-version: "2020-02-25"
-source: "https://www.lexfind.ch/tolv/213708/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213733/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33842"
 format: "pdf"
 ---
 
 801.140
+
 Regolamento
-concernente le tasse previste dalla legge sulla promozione della salute e il
-coordinamento sanitario1
+concernente le tasse previste dalla legge sulla promozione della
+salute e il coordinamento sanitario1
 (del 16 dicembre 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati
-l’art. 94 della legge per la promozione della salute e il coordinamento sanitario del 18 aprile 1989
-(LSan);
-le disposizioni della legge federale del 23 giugno 2006 sulle professioni mediche universitarie
+visto l’art. 94 della legge per la promozione della salute e il coordinamento sanitario del 18 aprile
+1989 (LSan);
+viste le disposizioni della legge federale sulle professioni mediche universitarie del 23 giugno 2006
 (LPMed) e delle relative ordinanze;
-le disposizioni della legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici
+viste le disposizioni della legge federale sui medicamenti e i dispositivi medici del 15 dicembre 2000
 (Legge sugli agenti terapeutici, LATer) e delle relative ordinanze,
 decreta:
 Principio
@@ -35,11 +35,11 @@ giustificativo del pagamento.3
 Operatori sanitari
 Art. 2
 a) autorizzazione per l’applicazione di metodi di
-fr. 1300.–
+fr. 1'300.–
 procreazione con assistenza medica (art. 13
 LSan)
 b) libero esercizio delle professioni sanitarie con
-da fr. 600.– a fr. 1200.–
+da fr. 600.– a fr. 1'200.–
 formazione accademica (art. 54, 55 LSan; art. 34
 LPMed)
 c) libero esercizio delle altre professioni sanitarie e da fr. 400.– a fr. 600.–
@@ -47,7 +47,7 @@ dei terapisti complementari (art. 54, 55, 63 LSan)
 d) esercizio limitato o dipendente di una
 da fr. 200.– a fr. 400.–
 professione sanitaria (art. 54 lett. a), 72 LSan)
-e) nulla osta al libero esercizio di una professione da fr. 450.– a fr. 1500.–
+e) nulla osta al libero esercizio di una professione da fr. 450.– a fr. 1'500.–
 sanitaria quale prestatore di servizi
 per le professioni universitarie;
 transfrontalieri per un periodo non superiore ai da fr. 250.– a 600.– per le professioni
@@ -58,16 +58,16 @@ autorizzazioni uniche, di carattere eccezionale
 da fr. 200.– a fr. 400.–
 (in particolare art. 73 e 74 LSan)
 g) rinnovi e modifiche di autorizzazioni per
-da fr. 200.– fino all’importo per una nuova
-sostituzioni, limitazioni o estensioni di attività o autorizzazione
+da fr. 200.– fino all’importo per una
+sostituzioni, limitazioni o estensioni di attività o nuova autorizzazione
 simili
 h) esame e valutazione dei protocolli di ricerca e
-fino a fr. 7000.–
+fino a fr. 7'000.–
 dei relativi emendamenti da parte del Comitato
 etico5
 i)
 sanzioni disciplinari (richiamo, ammonimento,
-fino a fr. 3000.–
+fino a fr. 3'000.–
 revoca); (art. 59 LSan, 43 LPMed)
 + le spese per eventuali perizie
 l)
@@ -75,8 +75,7 @@ revoca di un’autorizzazione per motivi
 fino a fr. 500.–
 amministrativi
 + spese per eventuali perizie
-m) decisione in merito all’ammissione alla
-da fr. 200.– a fr. 2000.–
+
 Titolo modificato dal DE 11.7.2018; in vigore dal 1.9.2018 - BU 2018, 283.
 Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 3 Cpv. modificato dal DE 1.4.2015; in vigore dal 3.4.2015 - BU 2015, 99.
@@ -88,9 +87,7 @@ Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 1
 
 801.140
-fatturazione a carico dell’assicurazione
-obbligatoria contro le malattie ai sensi dell’art.
-55a LAMal6
+m) …6
 Strutture e servizi sanitari
 Art. 3
 a) autorizzazione d’esercizio per strutture sanitarie
@@ -119,22 +116,15 @@ controlli, visite e ispezioni che richiedono
 l’adozione di provvedimenti
 sopralluoghi a carattere informativo o di
 consulenza
-nulla osta in merito all’ammissione alla
-fatturazione a carico dell’assicurazione
-obbligatoria contro le malattie di istituti che
-dispensano cure ambulatoriali effettuate dai
-medici o medici dentisti, di organizzazioni delle
-levatrici, d’ergoterapia, di fisioterapia, di
-dietetica, di logopedia o di organizzazioni che
-dispensano cure e aiuto a domicilio8
+…8
 
-fr. 1300.–
+fr. 1'300.–
 + le spese per collaudi e ispezioni
-fr. 1300.–
+fr. 1'300.–
 + le spese per collaudi e ispezioni
-fr. 1300.–
+fr. 1'300.–
 + le spese per collaudi e ispezioni
-fr. 1300.–
+fr. 1'300.–
 + le spese per collaudi e ispezioni
 da fr. 400.–
 fino all’importo per una nuova
@@ -144,7 +134,6 @@ fino a fr. 500.–
 le spese effettive
 le spese effettive
 le spese effettive
-da fr. 500.– a fr. 2000.–
 
 Agibilità e abitabilità degli edifici di uso pubblico e collettivo
 Art. 4
@@ -163,7 +152,7 @@ e) decisioni in ambito radon
 fino a fr. 300.–
 Medicamenti e dispositivi medici
 Art. 5
-a) decisioni cantonali in applicazione della LATer e da fr. 200.– a fr. 5000.–
+a) decisioni cantonali in applicazione della LATer e da fr. 200.– a fr. 5'000.–
 delle sue ordinanze
 b) controlli, visite e ispezioni
 le spese effettive
@@ -171,42 +160,38 @@ Polizia mortuaria
 Art. 5a9
 a) autorizzazione d’esercizio per aziende di pompe fr. 600.–
 funebri
-Lett. introdotta dal R 19.2.2020; in vigore dal 25.2.2020 - BU 2020, 59.
-Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-8 Lett. introdotta dal R 19.2.2020; in vigore dal 25.2.2020 - BU 2020, 59.
-9 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-6
-7
-
-2
-
-801.140
-b)
-c)
-
-d)
-e)
-f)
-
-rinnovi e modifiche di autorizzazioni per
-da fr. 200.– fino all’importo per una nuova
-sostituzioni, limitazioni o estensioni di attività o autorizzazione + le spese per collaudi e
+b) rinnovi e modifiche di autorizzazioni per
+da fr. 200.– fino all’importo per una
+sostituzioni, limitazioni o estensioni di attività o nuova autorizzazione + le spese per
 simili
-ispezioni
-nulla osta all’esercizio per aziende di pompe
+collaudi e ispezioni
+c) nulla osta all’esercizio per aziende di pompe
 fr. 400.–
 funebri estere attive a titolo di prestatori di servizi
 transfrontalieri per un periodo non superiore ai
 90 giorni
+Lett. abrogata dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 361; precedente modifica: BU 2020,
+59.
+7 Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+8 Lett. abrogata dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 361; precedente modifica: BU 2020,
+59.
+9 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+6
+
+2
+
+801.140
+d)
+
 revoca di un’autorizzazione
-fino a fr. 500.– + spese per eventuali perizie
+
+e)
+
 autorizzazione per l’esumazione di una salma
-fr. 200. –
 nei 20 anni successivi alla sepoltura10
 autorizzazione per il trasporto di salme11
-fr. 50.– per l’autorizzazione comunale;
-da 100.– a fr. 250.– per l’autorizzazione
-cantonale
+
+f)
 
 Fotocopie e lavori di cancelleria
 Art. 6
@@ -217,10 +202,19 @@ altri lavori di cancelleria (dichiarazioni,
 attestazioni, informazioni, telefono, telefax,
 telegrammi, spese postali ecc.)
 
+fino a fr. 500.– + spese per eventuali
+perizie
+fr. 200. –
+fr. 50.– per l’autorizzazione
+comunale;
+da 100.– a fr. 250.– per
+l’autorizzazione cantonale
+
 fr. 2.– a pagina, risp. fr. 1.–
 a partire dall’11. pagina
 da fr. 1.– a fr. 500.–
-a seconda del lavoro richiesto all’autorità
+a seconda del lavoro richiesto
+all’autorità
 
 Disposizioni abrogative
 Art. 7
