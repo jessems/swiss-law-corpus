@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/188743/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/237318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18456"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 551.1
 
 Polizeigesetz (PolG)
-vom 9. November 2011 (Stand 1. Juli 2012)
+vom 9. November 2011 (Stand 1. Januar 2022)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -146,7 +146,7 @@ nicht erfüllt werden kann.
 § 15
 Kriminalpolizeiliche Aufgaben
 1 Die kriminalpolizeilichen Aufgaben umfassen die Verhütung strafbarer Handlungen, die Ermittlung von Straftaten und deren Aufklärung nach Massgabe der StPO 1)
-und des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG) 2).
+und des Gesetzes über die Zivil- und Strafrechtspflege (ZSRG)2).
 2 Diese Aufgaben werden unterteilt in Grundversorgung und Einsatz der Spezialdienste.
 § 16
 Sicherheitspolizeiliche Aufgaben
@@ -155,7 +155,7 @@ Störungen.
 § 17
 Verkehrspolizeiliche Aufgaben
 1 Die verkehrspolizeilichen Aufgaben umfassen die Aufrechterhaltung der Sicherheit
-und Ordnung im Verkehr auf den öffentlichen Strassen und auf den Gewässern so wie vorbeugende Massnahmen zur Erhöhung der Verkehrssicherheit und die Verfolgung der Verstösse gegen das Verkehrsrecht, einschliesslich des Verkehrs auf Schienen.
+und Ordnung im Verkehr auf den öffentlichen Strassen und auf den Gewässern sowie vorbeugende Massnahmen zur Erhöhung der Verkehrssicherheit und die Verfolgung der Verstösse gegen das Verkehrsrecht, einschliesslich des Verkehrs auf Schienen.
 
 4. Polizeilicher Zwang
 § 18
@@ -175,15 +175,13 @@ Wasserwerfern oder Schusswaffen.
 SR 312.0
 RB 271.1
 
-551.1
-
 PolG
 
+551.1
+
 § 19
-
 Androhung
-
-Vor dem Einsatz unmittelbaren Zwangs droht die Kantonspolizei diesen an und
+1 Vor dem Einsatz unmittelbaren Zwangs droht die Kantonspolizei diesen an und
 gibt
 1.
 der betroffenen Person Gelegenheit, sich gemäss polizeilicher Aufforderung
@@ -195,8 +193,6 @@ unbeteiligten Dritten Gelegenheit, sich zu entfernen.
 die Umstände es nicht zulassen, insbesondere wenn die Gefahr nur mit sofortigem Einsatz unmittelbaren Zwangs abgewendet werden kann oder
 2.
 es offensichtlich ist, dass der Einsatz unmittelbaren Zwangs bevorsteht.
-1
-
 § 20
 Hilfepflicht
 1 Werden Personen durch den Einsatz unmittelbaren Zwangs verletzt, leistet ihnen
@@ -279,14 +275,13 @@ Personenkontrolle
 1 Im Rahmen der sicherheitspolizeilichen Gefahrenabwehr oder wenn es zur Erfüllung ihrer Aufgaben notwendig ist, darf die Kantonspolizei eine Person anhalten, deren Identität feststellen und abklären, ob nach ihr oder nach Fahrzeugen, anderen Sachen oder Tieren, die sie bei sich hat, gefahndet wird.
 2 Die angehaltene Person ist verpflichtet, Angaben zur Person zu machen, mitgeführte Ausweis- und Bewilligungspapiere vorzuzeigen und zu diesem Zweck Behältnisse
 und Fahrzeuge zu öffnen.
-3 Die Kantonspolizei darf die Person zu einem Polizeiposten bringen, wenn die Abklärungen gemäss Absatz 1 vor Ort nicht eindeutig oder nur mit erheblichen Schwierigkeiten vorgenommen werden können oder wenn zweifelhaft ist, ob die Angaben
+3 Die Kantonspolizei darf die Person zu einem Polizeiposten bringen, wenn die Abklärungen gemäss Abs. 1 vor Ort nicht eindeutig oder nur mit erheblichen Schwierigkeiten vorgenommen werden können oder wenn zweifelhaft ist, ob die Angaben
 richtig oder die Ausweis- und Bewilligungspapiere echt sind.
 § 27
 Vorläufige Festnahme
-1 Wird eine Person wegen einer Übertretung im Sinne von Artikel 217 Absatz 3
-StPO1) vorläufig festgenommen und soll diese Person gemäss Artikel 219 Absatz 5
-StPO länger als drei Stunden festgehalten werden, ist dies durch die Pikettdienst
-leistende Führungsperson der Polizeiregion anzuordnen.
+1 Wird eine Person wegen einer Übertretung im Sinne von Art. 217 Abs. 3 StPO1)
+vorläufig festgenommen und soll diese Person gemäss Art. 219 Abs. 5 StPO länger
+als drei Stunden festgehalten werden, ist dies durch die Pikettdienst leistende Führungsperson der Polizeiregion anzuordnen.
 § 28
 Erkennungsdienstliche Massnahmen
 1 Die Kantonspolizei darf erkennungsdienstliche Massnahmen vornehmen, wenn
@@ -316,9 +311,10 @@ PolG
 
 2.
 
-die Gesamtbeurteilung der betroffenen Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie auch künftig aus sergewöhnlich schwere Straftaten begehen wird.
-3 Bei der gezielten Kontrolle können zur Erreichung der in Absatz 2 genannten
-Zwecke die Person, das von ihr benützte Fahrzeug oder die mitgeführten Sachen untersucht werden.
+die Gesamtbeurteilung der betroffenen Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie auch künftig aussergewöhnlich schwere Straftaten begehen wird.
+3 Bei der gezielten Kontrolle können zur Erreichung der in Abs. 2 genannten Zwecke
+die Person, das von ihr benützte Fahrzeug oder die mitgeführten Sachen untersucht
+werden.
 
 5.3. Polizeiliche Vorladung und Befragung
 § 30
@@ -352,25 +348,21 @@ durch Flucht entzogen hat,
 dies zur Sicherstellung einer Vor-, Zu- oder Rückführung notwendig ist oder
 6.
 dies zur Sicherung des Vollzugs einer polizeilichen Anordnung gemäss
-§ 56 Absatz 1 notwendig ist.
+§ 56 Abs. 1 notwendig ist.
 
 8
 
-551.1
-
 PolG
 
+551.1
+
 § 34
-
 Durchführung
-
-Hat die Kantonspolizei eine Person in Gewahrsam genommen, gibt sie ihr unverzüglich den Grund dafür bekannt.
+1 Hat die Kantonspolizei eine Person in Gewahrsam genommen, gibt sie ihr unverzüglich den Grund dafür bekannt.
 2 Sie gibt ihr Gelegenheit, eine Person ihres Vertrauens zu benachrichtigen, soweit
 dadurch der Zweck des polizeilichen Gewahrsams nicht gefährdet wird.
 3 Ist die Person minderjährig oder steht sie unter umfassender Beistandschaft, ist die
 gesetzliche Vertreterin oder der gesetzliche Vertreter zu benachrichtigen.
-1
-
 § 35
 Dauer und Überprüfung
 1 Der Gewahrsam dauert bis zum Wegfall seines Grundes, längstens jedoch 24 Stunden.
@@ -405,7 +397,7 @@ Erwachsenenschutzbehörde oder einer von ihnen bezeichneten Stelle zu.
 
 PolG
 
-Zuführungen im Sinne von Absatz 2 dürfen auch bei minderjährigen Personen und
+Zuführungen im Sinne von Abs. 2 dürfen auch bei minderjährigen Personen und
 Personen unter umfassender Beistandschaft erfolgen, die in Gewahrsam genommen
 worden sind.
 3
@@ -442,25 +434,23 @@ aus taktischen Gründen oder zur Lärmvermeidung.
 
 SR 741.01
 
-551.1
-
 PolG
 
+551.1
+
 § 41
-
 Informationsbeschaffung
-
-Die Kantonspolizei kann zur Erfüllung ihrer gesetzlichen Aufgaben Personen zur
+1 Die Kantonspolizei kann zur Erfüllung ihrer gesetzlichen Aufgaben Personen zur
 Informationsbeschaffung einsetzen.
 2 Diese Personen verfügen weder über hoheitliche Befugnisse noch über andere
 Sonderrechte. Namentlich dürfen sie weder Straftaten begehen noch dazu Beihilfe
 leisten oder Personen zur Begehung von Straftaten anstiften.
-1
-
 § 42
 Notsuche
 1 Die Anordnung einer Überwachung des Post- und Fernmeldeverkehrs im Rahmen
-der Suche und Rettung vermisster Personen (Notsuche) erfolgt durch das Polizeikommando.
+der Suche und Rettung vermisster Personen (Notsuche) oder der Fahndung nach verurteilten Personen erfolgt durch das Polizeikommando. *
+2 Das Zwangsmassnahmengericht ist zuständig, auf Gesuch des Polizeikommandos
+Überwachungen gemäss Abs. 1 zu genehmigen. Das Obergericht ist Beschwerdeinstanz. *
 § 43
 Verdeckte Vorermittlung
 1 Die Kantonspolizei kann zur Erkennung und Verhinderung von Straftaten eine verdeckte Vorermittlung anordnen, wenn
@@ -475,7 +465,7 @@ andere Massnahmen erfolglos geblieben sind, aussichtslos oder unverhältnismäss
 2 Für eine verdeckte Vorermittlung dürfen nur Kantonspolizistinnen und -polizisten
 eingesetzt werden. Die Kantonspolizei kann sie mit einer Legende ausstatten und ihnen auch im Falle der Befragung als Auskunftsperson, Zeugin oder Zeuge im Strafverfahren Anonymität zusichern.
 3 Der Einsatz einer verdeckten Vorermittlerin oder eines verdeckten Vorermittlers
-bedarf der Genehmigung durch das Zwangsmassnahmengericht. Das Genehmigungsverfahren richtet sich sinngemäss nach der StPO 1).
+bedarf der Genehmigung durch das Zwangsmassnahmengericht. Das Genehmigungsverfahren richtet sich sinngemäss nach der StPO1).
 4 Für tatverdachtsbezogene Ermittlungen bleiben die strafprozessualen Bestimmungen vorbehalten.
 
 1)
@@ -503,10 +493,10 @@ Einsatzkräfte wie Polizei, Feuerwehr oder Rettungskräfte behindert oder gefäh
 die Person selbst ernsthaft und unmittelbar gefährdet ist oder
 5.
 Rechte von Personen zu wahren sind.
-2 Absatz 1 gilt sinngemäss für die Fernhaltung von Tieren und Sachen.
+2 Abs. 1 gilt sinngemäss für die Fernhaltung von Tieren und Sachen.
 § 45
 Fernhaltung mit formellem Entscheid
-1 Die Kantonspolizei darf einer Person mittels Entscheid verbieten, einen bestimm ten Ort zu betreten. Sie kann das schriftliche Verbot unter Androhung der Straffolgen von Artikel 292 StGB1) für höchstens 14 Tage verfügen.
+1 Die Kantonspolizei darf einer Person mittels Entscheid verbieten, einen bestimmten Ort zu betreten. Sie kann das schriftliche Verbot unter Androhung der Straffolgen von Art. 292 StGB1) für höchstens 14 Tage verfügen.
 2 Der Entscheid legt die Dauer und den räumlichen Geltungsbereich der Massnahme
 fest.
 3 Der Entscheid kann innert fünf Tagen nach dessen Mitteilung beim Präsidium des
@@ -580,22 +570,19 @@ um zu verhindern, dass eine in Gewahrsam genommene Person sie missbräuchlich ve
 13
 
 551.1
-§ 50
 
 PolG
 
+§ 50
 Rückgabe
-
-Ist der Grund für die Sicherstellung dahingefallen, gibt die Kantonspolizei das Tier
+1 Ist der Grund für die Sicherstellung dahingefallen, gibt die Kantonspolizei das Tier
 oder die Sache zurück.
 2 Erheben mehrere Personen Anspruch darauf oder ist die Berechtigung einer Person
 aus anderen Gründen zweifelhaft, setzt ihnen die Kantonspolizei Frist zur gerichtlichen Klage an. Nach unbenutztem Ablauf dieser Frist gibt sie das Tier oder die Sache der Person zurück, bei welcher die Sicherstellung erfolgte.
 3 Die Rückgabe kann von der Zahlung der Kosten abhängig gemacht werden. Dabei
-gilt § 69 Absatz 1 Ziffer 2 sinngemäss.
+gilt § 69 Abs. 1 Ziff. 2 sinngemäss.
 4 Kann ein Tier weder zurückgegeben noch anderweitig platziert werden, ist über das
 weitere Vorgehen unter Beizug des Veterinäramtes zu entscheiden.
-1
-
 § 51
 Verwertung und Vernichtung
 1 Erhebt niemand Anspruch auf eine zurückzugebende Sache oder wird sie von der
@@ -630,7 +617,7 @@ PolG
 551.1
 
 Die Rückgabe kann von der Zahlung der Kosten abhängig gemacht werden. Dabei
-gilt § 69 Absatz 1 Ziffer 2 sinngemäss.
+gilt § 69 Abs. 1 Ziff. 2 sinngemäss.
 3 § 51 findet sinngemässe Anwendung.
 2
 
@@ -695,8 +682,8 @@ Vorgehen
 der gefährdeten Person notwendigen Anordnungen, namentlich:
 1.
 Aushändigung des Entscheides betreffend Wegweisung, Rückkehrverbot oder
-Kontaktsperre, unter Strafandrohung nach Artikel 292 StGB1) samt Hinweis
-auf § 59 und § 60;
+Kontaktsperre, unter Strafandrohung nach Art. 292 StGB1) samt Hinweis auf
+§ 59 und § 60;
 2.
 Abnahme der Wohnungsschlüssel der weggewiesenen Person;
 3.
@@ -721,22 +708,17 @@ andere Kostenträger.
 
 SR 311.0
 
-551.1
-
 PolG
 
+551.1
+
 § 59
-
 Dauer
-
-Die polizeilichen Anordnungen gelten für die Dauer von 14 Tagen.
-Beantragt die gefährdete Person innert zehn Tagen seit Erlass der polizeilichen Anordnungen zivilrechtliche Massnahmen, verlängert sich die Dauer der polizeilichen
+1 Die polizeilichen Anordnungen gelten für die Dauer von 14 Tagen.
+2 Beantragt die gefährdete Person innert zehn Tagen seit Erlass der polizeilichen Anordnungen zivilrechtliche Massnahmen, verlängert sich die Dauer der polizeilichen
 Anordnungen bis zur rechtskräftigen Erledigung des zivilrechtlichen Verfahrens.
 Die Einzelrichterin oder der Einzelrichter des Bezirksgerichts orientiert die Parteien
 und die Kantonspolizei über den Eingang des Begehrens und die Verlängerung.
-1
-2
-
 § 60
 Richterliche Überprüfung
 1 Während der Gültigkeitsdauer kann die betroffene Person die polizeilichen Anordnungen von der Einzelrichterin oder dem Einzelrichter des Bezirksgerichts überprüfen lassen. Einem solchen Gesuch kommt keine aufschiebende Wirkung zu.
@@ -766,17 +748,14 @@ SR 272
 17
 
 551.1
-§ 63
 
 PolG
 
+§ 63
 Handeln in dienstfreier Zeit
-
-Angehörige der Kantonspolizei sind auch in der dienstfreien Zeit zu dienstlichem
+1 Angehörige der Kantonspolizei sind auch in der dienstfreien Zeit zu dienstlichem
 Handeln berechtigt.
 2 Stellen Angehörige der Kantonspolizei in der dienstfreien Zeit eine schwere Straftat oder eine erhebliche Gefährdung von Rechtsgütern fest, leiten sie, soweit zumutbar, deren Ahndung beziehungsweise Beseitigung in die Wege.
-1
-
 § 64
 Bewaffnete Dienstausübung
 1 Angehörige der Kantonspolizei üben ihren Dienst in der Regel bewaffnet aus.
@@ -857,17 +836,15 @@ oder die polizeiliche Massnahme verursacht hat.
 19
 
 551.1
-§ 71
 
 PolG
 
+§ 71
 Kosten für den Assistenzdienst
-
-Gemeinden, die den Assistenzdienst im Sinne von § 3 beiziehen wollen, schliessen
+1 Gemeinden, die den Assistenzdienst im Sinne von § 3 beiziehen wollen, schliessen
 mit der Kantonspolizei eine entsprechende Leistungsvereinbarung ab.
 2 Der Regierungsrat regelt die im Assistenzdienst möglichen Aufgaben und die von
 den Gemeinden zu entrichtende Entschädigung.
-1
 
 11. Schlussbestimmungen
 § 72
@@ -900,17 +877,27 @@ PolG
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 42 Abs. 1
+§ 42 Abs. 2
 
 Beschluss
 09.11.2011
+24.03.2021
+24.03.2021
 
 Inkrafttreten
 01.07.2012
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Amtsblatt
 ABl. 46/2011
+ABl. 13/2021
+ABl. 13/2021
 
 21
