@@ -4,8 +4,8 @@ sr: "631.016"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/254"
 title: "Ordinanza del DFF del 4 aprile 2007 concernente il traffico di perfezionamento"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20120301/it/xml/fedlex-data-admin-ch-eli-cc-2007-254-20120301-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-254-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFF<br>concernente il traffico di perfezionamento
 
-del 4 aprile 2007 (Stato 1° marzo 2012)
+del 4 aprile 2007 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale delle finanze,
 
@@ -51,7 +51,7 @@ Per gli uffici doganali legittimati dalla DGD a rilasciare l’autorizzazione pe
 
 <sup>2</sup> La DGD può prevedere agevolazioni procedurali anche per le autorizzazioni da essa rilasciate.
 
-# Sezione 2: Traffico di perfezionamento attivo secondo il regime speciale<br>per prodotti e materie prime agricoli
+# Sezione 2: Traffico di perfezionamento attivo secondo il regime speciale per prodotti e materie prime agricoli
 
 ###### Art. 3[^2] Campo d’applicazione
 
@@ -73,11 +73,11 @@ Il traffico di perfezionamento attivo secondo il regime speciale per prodotti e 
 
 <sup>1</sup> Le merci di cui all’articolo 3 capoverso 1, importate nel regime di perfezionamento attivo, devono essere dichiarate per l’immissione in libera pratica. I tributi doganali sono restituiti se i prodotti perfezionati, contenenti merci di cui all’articolo 3 capoverso 1, sono dichiarati nel regime d’esportazione.
 
-<sup>2</sup> La restituzione deve essere chiesta già nella dichiarazione doganale d’esportazione. Per la restituzione occorre inoltre presentare all’Amministrazione federale delle dogane (AFD) una domanda scritta entro 13 mesi dalla prima esportazione delle merci.[^4]
+<sup>2</sup> La restituzione deve essere chiesta già nella dichiarazione doganale d’esportazione. Per la restituzione occorre inoltre presentare all’ Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^4] una domanda scritta entro 13 mesi dalla prima esportazione delle merci.[^5]
 
 <sup>3</sup> La domanda deve comprendere le esportazioni nell’intervallo da uno a 12 mesi.
 
-<sup>4</sup> Per la restituzione l’AFD può chiedere la presentazione di decisioni d’imposizione. Queste devono essere state emanate in correlazione temporale con il periodo della domanda.[^5]
+<sup>4</sup> Per la restituzione l’UDSC può chiedere la presentazione di decisioni d’imposizione. Queste devono essere state emanate in correlazione temporale con il periodo della domanda.[^6]
 
 ###### Art. 5 Ammontare della restituzione
 
@@ -96,7 +96,7 @@ Le aliquote di restituzione per i seguenti prodotti di uova si basano sull’ali
 - a. tuorli, essiccati, delle voci della tariffa doganale 0408.1110/1190: franchi 215.15 per 100 chilogrammi massa netta;
 - b. tuorli, freschi, congelati o pastorizzati, delle voci della tariffa doganale 0408.1910/1990: franchi 82.95 per 100 chilogrammi massa netta;
 - c. uova intere, essiccate, delle voci della tariffa doganale 0408.9110/9190: franchi 156.73 per 100 chilogrammi massa netta;
-- d. uova intere, fresche, congelate o pastorizzate, delle voci della tariffa doganale 0408.9910/9990: franchi 43.23 per 100 chilogrammi massa netta.[^6]
+- d. uova intere, fresche, congelate o pastorizzate, delle voci della tariffa doganale 0408.9910/9990: franchi 43.23 per 100 chilogrammi massa netta.[^7]
 
 ###### Art. 6 Basi di calcolo per la restituzione
 
@@ -110,16 +110,17 @@ Le aliquote di restituzione per i seguenti prodotti di uova si basano sull’ali
 
 ###### Art. 7 Diritto previgente: abrogazione
 
-L’ordinanza del DFF del 19 giugno 1995[^7] concernente la concessione di agevolazioni doganali sui prodotti agricoli di base nel traffico di perfezionamento attivo è abrogata.
+L’ordinanza del DFF del 19 giugno 1995[^8] concernente la concessione di agevolazioni doganali sui prodotti agricoli di base nel traffico di perfezionamento attivo è abrogata.
 
 ###### Art. 8 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
 [^1]: RS 631.01
-[^2]: Nuovo testo giusta il n. I dell'O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
+[^2]: Nuovo testo giusta il n. I dell’O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
 [^3]: RS 632.10
-[^4]: Nuovo testo giusta il n. I dell'O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
-[^5]: Nuovo testo giusta il n. I dell'O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
-[^6]: Introdotto dal n. I dell'O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
-[^7]: [RU 1995 3206, 2000 2667, 2002 411, 2004 5049,2005 1043 3553]
+[^4]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. I dell’O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
+[^6]: Nuovo testo giusta il n. I dell’O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
+[^7]: Introdotto dal n. I dell’O del DFF del 14 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 787).
+[^8]: [RU 1995 3206; 2000 2667; 2002 411; 2004 5049;2005 1043, 3553]
