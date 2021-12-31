@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.119"
 title: "Einführungsverordnung zum Bundesgesetz über die Krankenversicherung betreffend Einschränkung der Kostenübernahme bei bestimmten elektiven Eingriffen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/210933/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/229481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13768"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsverordnung
 zum Bundesgesetz über die Krankenversicherung
 betreffend Einschränkung der Kostenübernahme bei
 bestimmten elektiven Eingriffen
-vom 11. Dezember 2018 (Stand 1. Januar 2020)
+vom 11. Dezember 2018 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 32
@@ -101,10 +101,9 @@ Z13.3
 
 Extrakapsuläre Extraktion der Linse durch einfaches Aspirations- (und Irrigations-)Verfahren
 
-Z13.4
+Z13.4 *
 
-Extrakapsuläre Extraktion der Linse durch
-Fragmentations- und Aspirationsverfahren
+…
 
 Z13.41
 
@@ -119,14 +118,14 @@ Z13.43
 Mechanische Phakofragmentation und andere
 Aspiration eines Katarakts
 
-2
-
-742.119
-Kategorie CHOP 2019 Bezeichnung
 Z13.51
 
 Extrakapsuläre Extraktion der Linse durch inferioren temporalen Zugang
 
+2
+
+742.119
+Kategorie CHOP 2019 Bezeichnung
 Z13.59
 
 Sonstige extrakapsuläre Extraktion der Linse,
@@ -134,15 +133,15 @@ sonstige
 
 Z13.64
 
-Diszision einer Sekundärmembran [nach Katarakt]
+Diszision einer Sekundärmembran (nach Katarakt) *
 
 Z13.65
 
-Exzision einer Sekundärmembran [nach Katarakt]
+Exzision einer Sekundärmembran (nach Katarakt) *
 
 Z13.66
 
-Mechanische Fragmentation einer Sekundärmembran [nach Katarakt]
+Mechanische Fragmentation einer Sekundärmembran (nach Katarakt) *
 
 Z13.69
 
@@ -172,13 +171,17 @@ Z04.49.13
 
 Sonstige Dekompression oder Lösung von Adhäsionen an Nerven der Hand
 
-Z80.23.10
+Z80.23 *
 
-Diagnostische Arthroskopie des Handgelenkes
+Anthroskopie des Handgelenks
 
-Z80.23.99
+Z80.23.10 *
 
-Arthroskopie des Handgelenks, sonstige
+…
+
+Z80.23.99 *
+
+…
 
 Z80.24
 
@@ -286,18 +289,48 @@ Z80.93.99
 
 Sonstige Exzision am Handgelenk, sonstige
 
-Z80.94
+Z80.94 *
 
-Sonstige Exzision an Hand- und Fingergelenk
+…
 
 4
 
 742.119
 Kategorie CHOP 2019 Bezeichnung
+Z80.94.09 *
+
+Sonstige Exzision an Gelenken der Hand und
+der Finger, sonstige
+
 Z82.21
 
 Exzision einer Läsion an einer Sehnenscheide
 der Hand
+
+Z82.35.00 *
+
+Sonstige Fasziektomie der Hand, nicht näher
+bezeichnet
+
+Z82.35.10 *
+
+Fasziektomie der Hohlhand
+
+Z82.35.11 *
+
+Fasziektomie der Hand und Finger mit Neurolyse
+
+Z82.35.12 *
+
+Fasziektomie der Hand und Finger mit Neurolyse und Arteriolyse
+
+Z82.35.13 *
+
+Fasziektomie der Hand und Finger mit Arthrolyse
+
+Z82.35.99 *
+
+Sonstige Fasziektomie der Hand, sonstige
 
 Z86.2A.16
 
@@ -306,11 +339,21 @@ der Hand
 
 Z86.2B.16
 
-Débridement, kleinflächig, an der Hand
+Débridement ohne lokale Infiltrationsanästhesie, kleinflächig, an der Hand *
 
 Z86.2B.26
 
-Débridement, grossflächig, an der Hand
+Débridement ohne lokale Infiltrationsanästhesie, grossflächig, an der Hand *
+
+Z86.2B.36 *
+
+Débridement in lokaler Infiltrationsanästhesie,
+Regional- oder Allgemeinanästhesie, kleinflächlig, an der Hand
+
+Z86.2B.46 *
+
+Débridement in lokaler Infiltrationsanästhesie,
+Regional- oder Allgemeinanästhesie, grossflächlig, an der Hand
 
 2
 
@@ -328,13 +371,15 @@ Plastische Rekonstruktion bei Hammerzehe
 Z77.89.40
 
 Sonstige partielle Knochenresektion an Phalangen des Fusses
+5
 
+742.119
+Kategorie CHOP 2019 Bezeichnung
 Z77.99.40
+3
 
 Totale Knochenresektionen an Phalangen des
 Fusses
-
-3
 
 Osteosynthesematerialentfernungen:
 
@@ -357,17 +402,15 @@ Z78.61.01
 
 Knochenimplantatentfernung an Skapula und
 Klavikula, Draht, intramedullärer Draht,
-Schraube, Zuggurtung / Cerclage, Platte, winkelstabile Platte, Fixateur externe, BlountKlammern
+Schraube, Zuggurtung / Cerclage, Platte, winkelstabile Platte, Fixateur externe,
+(Blount-)Klammern *
 
 Z78.61.05
 
 Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum, Entfernung eines
 Knochen(teil)ersatzes an Skapula, Klavikula,
 Rippen und Sternum
-5
 
-742.119
-Kategorie CHOP 2019 Bezeichnung
 Z78.61.08
 
 Knochenimplantatentfernung an Skapula und
@@ -393,6 +436,10 @@ Knochenimplantatentfernung an Radius und
 Ulna, (intramedullärer) Draht, Schraube, Zuggurtung / Cerclage, (winkelstabile) Platte, Winkelplatte / Kondylenplatte, Marknagel, Verriegelungsnagel, Transfixationsnagel, Fixateur
 externe, Ringfixateur, (Blount-)Klammern
 
+6
+
+742.119
+Kategorie CHOP 2019 Bezeichnung
 Z78.63.05
 
 Knochenimplantatentfernung an Radius und
@@ -431,10 +478,6 @@ Z78.64.08
 Knochenimplantatentfernung an Karpalia und
 Metakarpalia, sonstiges Osteosynthesematerial
 
-6
-
-742.119
-Kategorie CHOP 2019 Bezeichnung
 Z78.64.99
 
 Knochenimplantatentfernung an Karpalia und
@@ -449,7 +492,7 @@ Z78.66.01
 
 Knochenimplantatentfernung an der Patella,
 (intramedullärer) Draht, Schraube, Zuggurtung
-/ Cerclage, Fixateur externe, (Blount-) Klammern
+/ Cerclage, Fixateur externe, (Blount-)Klammern *
 
 Z78.66.08
 
@@ -465,6 +508,10 @@ Z78.67.00
 
 Knochenimplantatentfernung an Tibia und Fibula, nicht näher bezeichnet
 
+7
+
+742.119
+Kategorie CHOP 2019 Bezeichnung
 Z78.67.01
 
 Knochenimplantatentfernung an Tibia und Fibula, (intramedullärer) Draht, Schraube, Zuggurtung / Cerclage, Fixateur externe, Ringfixateur, (Blount-)Klammern
@@ -501,10 +548,6 @@ Z78.68.00
 Knochenimplantatentfernung an Tarsalia und
 Metatarsalia, nicht näher bezeichnet
 
-7
-
-742.119
-Kategorie CHOP 2019 Bezeichnung
 Z78.68.01
 
 Knochenimplantatentfernung an Tarsalia und
@@ -533,6 +576,10 @@ Z78.69.00
 
 Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen, nicht näher bezeichnet
 
+8
+
+742.119
+Kategorie CHOP 2019 Bezeichnung
 Z78.69.11
 
 Knochenimplantatentfernung an Phalangen
@@ -568,10 +615,6 @@ Knochenimplantatentfernung an Phalangen
 des Fusses, (intramedullärer) Draht, Schraube, Zuggurtung / Cerclage, (winkelstabile)
 Platte, Fixateur externe, (Blount-)Klammern
 
-8
-
-742.119
-Kategorie CHOP 2019 Bezeichnung
 Z78.69.45
 
 Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen, Entfernung eines
@@ -585,15 +628,25 @@ des Fusses, sonstiges Osteosynthesematerial
 Z78.69.51
 
 Knochenimplantatentfernung an anderen näher bezeichneten Knochen, Draht, Zuggurtung
-/ Cerclage, Blount-Klammern
+/ Cerclage, (Blount-)Klammern *
 
 Z78.69.71
 
 Arthroskopische Entfernung von Osteosynthesematerial
 
+4
+
+Kniearthroskopien inkl. Eingriffe am Meniskus: *
+
+9
+
+742.119
+Kategorie CHOP 2019 Bezeichnung
+Z81.47.22
 § A1-3 *
 1
 
+Knorpelglättung am Kniegelenk, arthroskopisch
 Kardiologie
 
 Kardiologische Untersuchungsverfahren:
@@ -646,10 +699,7 @@ Angiokardiographie, nicht näher bezeichnet
 Z88.51
 
 Angiokardiographie der Vv. cavae
-9
 
-742.119
-Kategorie CHOP 2019 Bezeichnung
 Z88.52
 
 Angiokardiographie von Strukturen des rechten Herzens
@@ -673,6 +723,10 @@ Z88.56
 
 Koronare Arteriographie mit zwei Kathetern
 
+10
+
+742.119
+Kategorie CHOP 2019 Bezeichnung
 Z88.57
 
 Sonstige und nicht näher bezeichnete koronare Arteriographie
@@ -706,7 +760,7 @@ Z37.8A.31
 
 Implantation eines Resynchronisationsherzschrittmacher (CRT-P)
 
-Z37.8A.99
+Z37.8A.09 *
 
 Implantation eines permanenten Herzschrittmachers, sonstige
 
@@ -726,9 +780,6 @@ Perkutane transluminale Angioplastik inkl. Ballondilatation i.d.R. exkl.
 Zugang mittels einer Schleuse >6F:
 1
 
-10
-
-742.119
 Kategorie CHOP 2019 Bezeichnung
 Z39.50.00
 
@@ -748,6 +799,10 @@ Angioplastik oder Atherektomie an
 sonstigem(n) Nicht-Herzkranzgefäss(en) mit
 einfacher Ballon
 
+11
+
+742.119
+Kategorie CHOP 2019 Bezeichnung
 Z39.50.12
 
 Angioplastik oder Atherektomie an
@@ -797,6 +852,52 @@ Z64.0
 
 Zirkumzision
 
+2
+
+Umbilikalhernie: *
+
+Kategorie CHOP 2019 Bezeichnung
+Z53.40
+
+Operation einer Umbilikalhernie, nicht näher
+bezeichnet
+
+Z53.42.11
+
+Operation einer Umbilikalhernie, offen chirurgisch, ohne Implantation von Membranen oder
+Netzen
+
+Z53.49
+
+Operation einer Umbilikalhernie, sonstige
+
+3
+
+Analfistel: *
+
+Kategorie CHOP 2019
+
+Bezeichnung
+
+Z49.11
+
+Anale Fistulotomie
+
+12
+
+742.119
+Kategorie CHOP 2019
+
+Bezeichnung
+
+Z49.12
+
+Anale Fistulektomie
+
+Z49.99.10
+
+Fadendrainage von Analfisteln
+
 § A1-6 *
 1
 
@@ -804,183 +905,532 @@ Urologie
 
 Extrakorporelle Stosswellenlithotripsie (ESWL):
 
-11
-
-742.119
 Kategorie CHOP 2019 Bezeichnung
 Z98.51
-
-12
 
 Extrakorporelle Stosswellen-Lithotripsie
 [ESWL] von Niere, Ureter und / oder Blase
 
-742.119
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-11.12.2018
-
-01.01.2019
-
-Erlass
-
-Erstfassung
-
-A 2018, 2191
-
-17.12.2019
-
-01.01.2020
-
-§ A1-1
-
-totalrevidiert
-
-A 2020, 12
-
-17.12.2019
-
-01.01.2020
-
-§ A1-2
-
-totalrevidiert
-
-A 2020, 12
-
-17.12.2019
-
-01.01.2020
-
-§ A1-3
-
-totalrevidiert
-
-A 2020, 12
-
-17.12.2019
-
-01.01.2020
-
-§ A1-4
-
-totalrevidiert
-
-A 2020, 12
-
-17.12.2019
-
-01.01.2020
-
-§ A1-5
-
-totalrevidiert
-
-A 2020, 12
-
-17.12.2019
-
-01.01.2020
-
-§ A1-6
-
-totalrevidiert
-
-A 2020, 12
-
 13
 
 742.119
+Änderungstabelle - Nach Beschluss
+Beschluss Inkrafttreten Element
 
-Änderungstabelle - Nach Artikel
-Element
+Änderung
 
-Beschluss
+11.12.2018 01.01.2019
 
-Inkrafttreten
+Erlass
+
+Erstfassung A 2018, 2191
+
+17.12.2019 01.01.2020
+
+§ A1-1
+
+totalrevidiert A 2020, 12
+
+17.12.2019 01.01.2020
+
+§ A1-2
+
+totalrevidiert A 2020, 12
+
+17.12.2019 01.01.2020
+
+§ A1-3
+
+totalrevidiert A 2020, 12
+
+17.12.2019 01.01.2020
+
+§ A1-4
+
+totalrevidiert A 2020, 12
+
+17.12.2019 01.01.2020
+
+§ A1-5
+
+totalrevidiert A 2020, 12
+
+17.12.2019 01.01.2020
+
+§ A1-6
+
+totalrevidiert A 2020, 12
+
+12.04.2022 01.01.2022
+
+§ A1-1 Abs. 1, Tabelle, "Z13.4"
+
+aufgehoben 2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-1 Abs. 1, Tabelle, "Z13.64" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-1 Abs. 1, Tabelle, "Z13.65" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-1 Abs. 1, Tabelle, "Z13.66" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z80.23"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z80.23.10"
+
+aufgehoben 2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z80.23.99"
+
+aufgehoben 2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z80.94"
+
+aufgehoben 2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z80.94.09"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.00"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.10"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.11"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.12"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.13"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.99"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.16" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.26" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.36"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.46"
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 3, Tabelle, "Z78.61.01" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 3, Tabelle, "Z78.66.01" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 3, Tabelle, "Z78.69.51" / "Bezeichnung"
+
+geändert
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-2 Abs. 4
+
+eingefügt
+
+2022-015
+
+14
+
+Fundstelle
+
+742.119
+Beschluss Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
+12.04.2022 01.01.2022
+
+§ A1-3 Abs. 2, Tabelle, "Z37.8A.09"
+
+umbenannt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-5 Abs. 2
+
+eingefügt
+
+2022-015
+
+12.04.2022 01.01.2022
+
+§ A1-5 Abs. 3
+
+eingefügt
+
+2022-015
+
+15
+
+742.119
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss Inkrafttreten Änderung
+
 Erlass
 
-11.12.2018
+11.12.2018 01.01.2019
 
-01.01.2019
-
-Erstfassung
-
-A 2018, 2191
+Erstfassung A 2018, 2191
 
 § A1-1
 
-17.12.2019
+17.12.2019 01.01.2020
 
-01.01.2020
+totalrevidiert A 2020, 12
 
-totalrevidiert
+§ A1-1 Abs. 1, Tabelle, "Z13.4"
 
-A 2020, 12
+12.04.2022 01.01.2022
+
+aufgehoben 2022-015
+
+§ A1-1 Abs. 1, Tabelle, "Z13.64" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
+
+§ A1-1 Abs. 1, Tabelle, "Z13.65" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
+
+§ A1-1 Abs. 1, Tabelle, "Z13.66" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
 
 § A1-2
 
-17.12.2019
+17.12.2019 01.01.2020
 
-01.01.2020
+totalrevidiert A 2020, 12
 
-totalrevidiert
+§ A1-2 Abs. 1, Tabelle, "Z80.23"
 
-A 2020, 12
+12.04.2022 01.01.2022
+
+eingefügt
+
+§ A1-2 Abs. 1, Tabelle, "Z80.23.10"
+
+12.04.2022 01.01.2022
+
+aufgehoben 2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z80.23.99"
+
+12.04.2022 01.01.2022
+
+aufgehoben 2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z80.94"
+
+12.04.2022 01.01.2022
+
+aufgehoben 2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z80.94.09"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.00"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.10"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.11"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.12"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.13"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z82.35.99"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.16" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.26" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.36"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 1, Tabelle, "Z86.2B.46"
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-2 Abs. 3, Tabelle, "Z78.61.01" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
+
+§ A1-2 Abs. 3, Tabelle, "Z78.66.01" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
+
+§ A1-2 Abs. 3, Tabelle, "Z78.69.51" / "Bezeichnung"
+
+12.04.2022 01.01.2022
+
+geändert
+
+2022-015
+
+§ A1-2 Abs. 4
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
 
 § A1-3
 
-17.12.2019
+17.12.2019 01.01.2020
 
-01.01.2020
+totalrevidiert A 2020, 12
 
-totalrevidiert
+§ A1-3 Abs. 2, Tabelle, "Z37.8A.09"
 
-A 2020, 12
+12.04.2022 01.01.2022
+
+umbenannt
 
 § A1-4
 
-17.12.2019
+17.12.2019 01.01.2020
 
-01.01.2020
-
-totalrevidiert
-
-A 2020, 12
+totalrevidiert A 2020, 12
 
 § A1-5
 
-17.12.2019
+17.12.2019 01.01.2020
 
-01.01.2020
+totalrevidiert A 2020, 12
 
-totalrevidiert
+16
 
-A 2020, 12
+Fundstelle
+
+2022-015
+
+2022-015
+
+742.119
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-5 Abs. 2
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
+
+§ A1-5 Abs. 3
+
+12.04.2022 01.01.2022
+
+eingefügt
+
+2022-015
 
 § A1-6
 
-17.12.2019
+17.12.2019 01.01.2020
 
-01.01.2020
+totalrevidiert A 2020, 12
 
-totalrevidiert
-
-A 2020, 12
-
-14
+17
