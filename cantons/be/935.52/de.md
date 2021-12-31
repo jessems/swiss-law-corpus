@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Kantonales Geldspielgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192559/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -14,18 +14,16 @@ format: "pdf"
 935.52
 
 Kantonales Geldspielgesetz (KGSG)
-vom 10.06.2020 (Stand 01.01.2021)
+vom 10.06.2020 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 28, Artikel 32 Absatz 1, Artikel 41 Absatz 1, Artikel 85, Artikel
-107 Absatz 2, Artikel 122 Absatz 1 und Artikel 125 ff. des Bundesgesetzes vom
-29. September 2017 über Geldspiele (Geldspielgesetz, BGS)1),
+gestützt auf Artikel 28, Artikel 32 Absatz 1, Artikel 41 Absatz 1, Artikel 85, Artikel 107 Absatz 2, Artikel 122 Absatz 1 und Artikel 125 ff. des Bundesgesetzes
+vom 29. September 2017 über Geldspiele (Geldspielgesetz, BGS)1),
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Dieses Gesetz regelt im Rahmen der bundesrechtlichen Vorgaben
 a
@@ -40,14 +38,12 @@ die Mittelverwendung von Erträgen aus Geldspielen.
 2
 Es gilt nicht für die Bereiche und Tätigkeiten gemäss Artikel 1 Absatz 2 und 3
 BGS.
-Art. 2
-Begriffe
+Art. 2 Begriffe
 1
 Die Begriffe richten sich nach Artikel 3 BGS.
 
 2 Grossspiele
-Art. 3
-Grundsatz
+Art. 3 Grundsatz
 1
 Die Durchführung von Grossspielen ist im Rahmen des Bundesrechts zulässig.
 
@@ -61,8 +57,7 @@ SR 935.51
 
 2
 
-Art. 4
-Pflichten
+Art. 4 Pflichten
 1
 Die Betreiberinnen und Betreiber von Geschicklichkeitsspielautomaten sind
 verpflichtet, die Aufsichtsbehörde gemäss Artikel 12 Absatz 1 über die Anzahl
@@ -70,24 +65,20 @@ und Standorte der auf dem Kantonsgebiet aufgestellten und betriebenen Geschickli
 
 3 Kleinspiele
 3.1 Zulässigkeit
-Art. 5
-Grundsatz
+Art. 5 Grundsatz
 1
 Kleinlotterien, lokale Sportwetten und kleine Pokerturniere sind im Rahmen
 des Bundesrechts und der Vorgaben dieses Gesetzes erlaubt.
-Art. 6
-Auslagerung an Dritte
+Art. 6 Auslagerung an Dritte
 1
 Kleinspiele können von Dritten organisiert oder durchgeführt werden, wenn
 diese gemeinnützige Zwecke verfolgen.
-Art. 7
-Altersgrenze
+Art. 7 Altersgrenze
 1
 Die Altersgrenze beträgt bei kleinen Pokerturnieren 18 Jahre.
 
 3.2 Bewilligungs- und Meldepflicht
-Art. 8
-Grundsatz
+Art. 8 Grundsatz
 1
 Die Durchführung von Kleinspielen ist unter Vorbehalt von Absatz 2 bewilligungspflichtig.
 2
@@ -98,13 +89,12 @@ die Vorgaben gemäss Artikel 41 Absatz 2 und 3 BGS eingehalten werden.
 
 Sie unterliegen einer Meldepflicht.
 
-Art. 9
-Fehlender Rechtsanspruch
+Art. 9 Fehlender Rechtsanspruch
 1
 Es besteht kein Rechtsanspruch auf eine Bewilligung für die Durchführung einer Kleinlotterie, die dem Kontingent gemäss Artikel 4 der Interkantonalen Vereinbarung vom 20. Mai 2019 betreffend die gemeinsame Durchführung von
-Geldspielen (IKV 2020)1) untersteht.
+Geldspielen (IKV 2020)2) untersteht.
 
-1)
+2)
 
 BSG 945.3-1
 
@@ -112,8 +102,7 @@ BSG 945.3-1
 
 935.52
 
-Art. 10
-Bewilligungsbehörde und Meldestelle
+Art. 10 Bewilligungsbehörde und Meldestelle
 1
 Die zuständige Stelle der Sicherheitsdirektion
 a
@@ -122,14 +111,12 @@ b
 ist gemäss Artikel 32 BGS Bewilligungsbehörde für Kleinspiele,
 nimmt die Meldungen gemäss Artikel 8 Absatz 3 entgegen.
 
-Art. 11
-Verfahren
+Art. 11 Verfahren
 1
 Der Regierungsrat regelt das Bewilligungs- und Meldeverfahren durch Verordnung.
 
 3.3 Aufsicht und Kontrolle
-Art. 12
-Aufsicht
+Art. 12 Aufsicht
 1
 Die zuständige Stelle der Sicherheitsdirektion beaufsichtigt die Durchführung
 der bewilligten Kleinspiele.
@@ -140,9 +127,10 @@ Kontrolle im Bereich der Kleinspiele aus. Sie melden der zuständigen Stelle der
 Sicherheitsdirektion Feststellungen und Widerhandlungen.
 3
 
-Die Behörden gemäss Absatz 1 und 2 können den Veranstalterinnen und Veranstaltern von Kleinspielen Vorgaben machen und Massnahmen gemäss Artikel 40 Absatz 2 BGS sowie gemäss Artikel 13 ergreifen.
-Art. 13
-Kontrolle
+Die Behörden gemäss Absatz 1 und 2 können den Veranstalterinnen und
+Veranstaltern von Kleinspielen Vorgaben machen und Massnahmen gemäss
+Artikel 40 Absatz 2 BGS sowie gemäss Artikel 13 ergreifen.
+Art. 13 Kontrolle
 1
 Die Behörden gemäss Artikel 12 können, soweit es zur Erfüllung ihrer jeweiligen Aufgaben notwendig ist, jederzeit
 a
@@ -154,8 +142,7 @@ die Identität der sich in den Räumlichkeiten befindenden Personen überprüfen
 2
 Die Kontrollen sind unter den zuständigen Behörden soweit wie möglich zu
 koordinieren.
-Art. 14
-Mitwirkungspflicht
+Art. 14 Mitwirkungspflicht
 1
 Die Veranstalterinnen und Veranstalter von Kleinspielen sind verpflichtet, die
 Behörden gemäss Artikel 12 bei Kontrollen soweit zumutbar zu unterstützen.
@@ -164,8 +151,7 @@ Behörden gemäss Artikel 12 bei Kontrollen soweit zumutbar zu unterstützen.
 
 4
 
-Art. 15
-Kontingentsabtretung
+Art. 15 Kontingentsabtretung
 1
 Die Sicherheitsdirektion kann ungenutzte Kontingentsteile aus Kleinlotterien
 gemäss Artikel 4 IKV 2020 an einen anderen Vereinbarungskanton übertragen.
@@ -196,8 +182,7 @@ In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
 4 Abgaben
 4.1 Abgabepflichtige
-Art. 17
-Spielbanken
+Art. 17 Spielbanken
 1
 Der Kanton erhebt eine Abgabe auf dem Bruttospielertrag der Spielbanken
 mit Konzession B gemäss Artikel 6 Absatz 1 Buchstabe b BGS (Spielbankenabgabe).
@@ -218,8 +203,7 @@ Spielbankenkommission überträgt.
 
 935.52
 
-Art. 18
-Geschicklichkeitsspielautomaten
+Art. 18 Geschicklichkeitsspielautomaten
 1
 Die Betreiberin oder der Betreiber hat für das Aufstellen und den Betrieb von
 Geschicklichkeitsspielautomaten für jedes einzelne Gerät eine jährliche Abgabe zu entrichten.
@@ -232,8 +216,7 @@ b
 für Geräte mit Geldgewinn oder geldwerten Vorteilen 250 bis 2500 Franken,
 für Geräte mit geringem Einsatz und Sachgewinn 100 bis 1000 Franken.
 
-Art. 19
-Verhältnis zum Steuerrecht
+Art. 19 Verhältnis zum Steuerrecht
 1
 Die Besteuerung der Veranstalterinnen und Veranstalter von Kleinspielen gemäss den Bestimmungen der Steuergesetzgebung bleibt vorbehalten.
 
@@ -253,25 +236,24 @@ Gesetz nach Massgabe der für sie geltenden Gebührenvorschriften Gebühren
 erheben.
 
 4.4 Mittelverwendung
-Art. 22
-Verwendung der Abgabe auf Spielbanken
+Art. 22 Verwendung der Abgabe auf Spielbanken
 1
 Je 5 bis 20 Prozent der Spielbankenabgabe werden der Standortgemeinde
-und dem Fonds für Suchtprobleme gemäss Artikel 70 des Gesetzes vom 11.
-Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1) zugewiesen.
+und dem Fonds für Suchtprobleme gemäss Artikel 34 des Gesetzes vom 9.
+März 2021 über die sozialen Leistungsangebote (SLG)3) zugewiesen. *
 2
 
-1)
+3)
 
 Darüber hinaus besteht keine Zweckbindung bei der Mittelverwendung.
-BSG 860.1
+
+BSG 860.2
 
 935.52
 
 6
 
-Art. 23
-Verwendung der Abgaben auf Geschicklichkeitsspielautomaten
+Art. 23 Verwendung der Abgaben auf Geschicklichkeitsspielautomaten
 1
 Die Abgaben auf Geschicklichkeitsspielautomaten unterliegen keiner Zweckbindung.
 
@@ -295,21 +277,21 @@ Art. 25
 Die Bestimmungen dieses Kapitels gelten für den Lotterie- und den Sportfonds gemäss Artikel 40 Absatz 1 Buchstabe a und b.
 2
 
-Für den Kulturförderungsfonds gemäss Artikel 34 des Kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG) 1) gelten sie nur, soweit dieses Gesetz dies ausdrücklich vorsieht oder das KKFG darauf verweist.
+Für den Kulturförderungsfonds gemäss Artikel 34 des Kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG)4) gelten sie nur, soweit dieses Gesetz dies ausdrücklich vorsieht oder das KKFG darauf verweist.
 
 6.1.2 Einzelne Grundsätze
-Art. 26
-Gemeinnützigkeit
+Art. 26 Gemeinnützigkeit
 1
 Reingewinne aus Lotterien und Sportwetten sind gemäss Artikel 125 Absatz 1
 BGS für gemeinnützige Zwecke zu verwenden, namentlich in den Bereichen
-Kultur, Soziales und Sport. Sie dienen nicht der Milderung der Notlage oder Bedürftigkeit Einzelner.
+Kultur, Soziales und Sport. Sie dienen nicht der Milderung der Notlage oder
+Bedürftigkeit Einzelner.
 2
 
 Vorhaben sind gemeinnützig, wenn sie der Förderung des Gemeinwohls und
 nicht den persönlichen Interessen der Beteiligten dienen.
 
-1)
+4)
 
 BSG 423.11
 
@@ -317,8 +299,7 @@ BSG 423.11
 
 935.52
 
-Art. 27
-Kantonaler Bezug
+Art. 27 Kantonaler Bezug
 1
 Beiträge werden in der Regel nur ausgerichtet
 a
@@ -329,12 +310,11 @@ an andere Vorhaben, wenn sie für den Kanton von hoher Bedeutung sind.
 2
 Bei kantonsübergreifenden Vorhaben ist eine angemessene Beteiligung der
 anderen Kantone erforderlich.
-Art. 28
-Bezug zum Berner Jura
+Art. 28 Bezug zum Berner Jura
 1
 Beiträge, die aus dem Anteil finanziert werden, der gemäss Artikel 20 Absatz
 1 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner
-Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1) dem Bernjurassischen Rat vorbehalten ist, werden in der Regel nur ausgerichtet
+Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)5) dem Bernjurassischen Rat vorbehalten ist, werden in der Regel nur ausgerichtet
 a
 b
 
@@ -344,13 +324,11 @@ sind.
 2
 Bei kantonsübergreifenden Vorhaben ist eine angemessene Beteiligung der
 anderen Kantone erforderlich.
-Art. 29
-Politische und konfessionelle Neutralität
+Art. 29 Politische und konfessionelle Neutralität
 1
 Beitragsberechtigt sind ausschliesslich Vorhaben, die keine politischen oder
 konfessionellen Zwecke verfolgen.
-Art. 30
-Einmaligkeit der Beiträge
+Art. 30 Einmaligkeit der Beiträge
 1
 Beiträge werden für einmalige Projekte gewährt.
 2
@@ -372,12 +350,11 @@ b
 dieses oder ein anderes Gesetz dies vorsieht,
 der Regierungsrat dies durch Verordnung vorsieht.
 
-Art. 31
-Wirtschaftlichkeit und Wirksamkeit
+Art. 31 Wirtschaftlichkeit und Wirksamkeit
 1
 Die Reingewinne gemäss Artikel 125 Absatz 1 BGS sind wirtschaftlich und
 langfristig wirksam einzusetzen.
-1)
+5)
 
 BSG 102.1
 
@@ -385,8 +362,7 @@ BSG 102.1
 
 8
 
-Art. 32
-Subsidiarität
+Art. 32 Subsidiarität
 1
 Die Ausrichtung eines Beitrags erfolgt subsidiär.
 2
@@ -398,17 +374,14 @@ angemessenen Eigenleistungen abhängig gemacht.
 Ein Beitrag ist auf höchstens 40 Prozent der gemäss Geldspielgesetzgebung
 relevanten Kosten des Vorhabens beschränkt. Der Regierungsrat kann durch
 Verordnung Ausnahmen vorsehen.
-Art. 33
-Rechtsgleiche Behandlung
+Art. 33 Rechtsgleiche Behandlung
 1
 Die Gesuchstellerinnen und Gesuchsteller sind möglichst rechtsgleich zu behandeln.
-Art. 34
-Fehlender Rechtsanspruch
+Art. 34 Fehlender Rechtsanspruch
 1
 Es besteht kein Rechtsanspruch auf die Gewährung von Beiträgen aus dem
 Lotterie- und dem Sportfonds.
-Art. 35
-Form der Beitragsausrichtung
+Art. 35 Form der Beitragsausrichtung
 1
 Beiträge aus dem Lotterie- und dem Sportfonds werden ausschliesslich à
 fonds perdu geleistet.
@@ -416,12 +389,10 @@ fonds perdu geleistet.
 
 Die Gewährung von Darlehen ist nicht zulässig.
 
-Art. 36
-Mehrkosten
+Art. 36 Mehrkosten
 1
 Nachträgliche Mehrkosten werden nicht berücksichtigt.
-Art. 37
-Ausschluss öffentlich-rechtlicher Verpflichtungen
+Art. 37 Ausschluss öffentlich-rechtlicher Verpflichtungen
 1
 Die Verwendung der Reingewinne zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen ist ausgeschlossen.
 2
@@ -440,7 +411,8 @@ Art. 38
 Der Regierungsrat kann nach vorgängiger Anhörung des Bernjurassischen
 Rates durch Verordnung ergänzende Bestimmungen über die Verwendung der
 Mittel aus dem Lotterie- und dem Sportfonds erlassen und insbesondere die
-Verwendungszwecke und die Grundsätze für die Ausrichtung von Beiträgen näher umschreiben.
+Verwendungszwecke und die Grundsätze für die Ausrichtung von Beiträgen
+näher umschreiben.
 
 6.1.4 Zuständigkeit und Verantwortlichkeit
 Art. 39
@@ -454,8 +426,7 @@ sorgt für eine rechtmässige Verwendung der Mittel aus dem Lotterie- und
 dem Sportfonds.
 
 6.2 Fondspeisung
-Art. 40
-Fondsstruktur und -speisung
+Art. 40 Fondsstruktur und -speisung
 1
 Die Mittelverwendung erfolgt über die folgenden Fonds:
 a
@@ -475,8 +446,7 @@ gespeist.
 4
 
 Dem Lotterie- und dem Sportfonds dürfen keine ordentlichen Staatsmittel zugeführt werden.
-Art. 41
-Speisungshöhen
+Art. 41 Speisungshöhen
 1
 Der Sportfonds wird mit maximal 35 Prozent der pro Jahr dem Kanton zufliessenden Reingewinne gemäss Artikel 125 Absatz 1 BGS gespeist.
 2
@@ -494,14 +464,12 @@ Der Regierungsrat beschliesst jährlich über die Zuteilungen aus dem Lotteriefo
 Fonds.
 
 6.3 Zuwendungsbereiche und Abgrenzung
-Art. 42
-Verhältnis zu Kleinlotterien
+Art. 42 Verhältnis zu Kleinlotterien
 1
 Für ein Vorhaben kann nicht gleichzeitig ein Beitrag aus dem Lotterie-, dem
 Sport- oder dem Kulturförderungsfonds gewährt und eine Kleinlotterie bewilligt
 werden.
-Art. 43
-Zuwendungsbereiche des Lotteriefonds
+Art. 43 Zuwendungsbereiche des Lotteriefonds
 1
 Die Mittel des Lotteriefonds sind für folgende Bereiche zu verwenden:
 a
@@ -522,8 +490,7 @@ gemeinnützige Grossprojekte mit erheblicher Bedeutung für den Kanton,
 wiederkehrende Beiträge für Erhalt und Pflege von nationalen Baudenkmälern,
 übrige gemeinnützige Vorhaben.
 
-Art. 44
-Zuwendungsbereiche des Sportfonds
+Art. 44 Zuwendungsbereiche des Sportfonds
 1
 Die Mittel des Sportfonds sind für die Sportförderung in folgenden Bereichen
 zu verwenden:
@@ -537,8 +504,7 @@ Sportmaterial,
 Vereins- und Verbandsförderung,
 übrige Sportförderung.
 
-Art. 45
-Beitragsgrenzen
+Art. 45 Beitragsgrenzen
 1
 Der Regierungsrat kann durch Verordnung für die einzelnen Zuwendungsbereiche prozentuale und betragsmässige Beitragsgrenzen festlegen.
 
@@ -547,8 +513,7 @@ Der Regierungsrat kann durch Verordnung für die einzelnen Zuwendungsbereiche pr
 935.52
 
 6.4 Finanzrecht
-Art. 46
-Verhältnis zu anderen Erlassen
+Art. 46 Verhältnis zu anderen Erlassen
 1
 Die Vorschriften der Gesetzgebung über die Steuerung von Finanzen und
 Leistungen sind auf den Lotterie- und den Sportfonds nur soweit anwendbar,
@@ -557,8 +522,7 @@ als dieses Gesetz oder seine Ausführungsbestimmungen darauf verweisen.
 
 Gleiches gilt für die Gesetzgebung über die Staatsbeiträge.
 
-Art. 47
-Fondsverwaltung
+Art. 47 Fondsverwaltung
 1
 Die zuständige Stelle der Sicherheitsdirektion verwaltet den Lotterie- und den
 Sportfonds, unter Beachtung der Vorgabe gemäss Artikel 126 Absatz 1 BGS.
@@ -569,8 +533,7 @@ Für den Lotterie- und den Sportfonds werden insbesondere von der Kantonsrechnun
 
 Der Regierungsrat erlässt Vorschriften über die Anlage und Verwaltung des
 Lotterie- und des Sportfonds.
-Art. 48
-Beitragsvoraussetzungen
+Art. 48 Beitragsvoraussetzungen
 1
 Jeder Beitrag aus dem Lotterie- und dem Sportfonds setzt Folgendes voraus:
 a
@@ -581,17 +544,17 @@ eine Rechtsgrundlage,
 hinreichende Fondsmittel,
 einen Beschluss des finanzkompetenten Organs.
 
-Art. 49
-Finanzkompetenzen
+Art. 49 Finanzkompetenzen
 1
-Die Finanzkompetenzen richten sich nach den Vorgaben der Kantonsverfassung (KV)1) und der Gesetzgebung über die Steuerung von Finanzen und Leistungen, wenn der Regierungsrat durch Verordnung keine besonderen Finanzkompetenzen festlegt.
+Die Finanzkompetenzen richten sich nach den Vorgaben der Kantonsverfassung (KV)6) und der Gesetzgebung über die Steuerung von Finanzen und Leistungen, wenn der Regierungsrat durch Verordnung keine besonderen Finanzkompetenzen festlegt.
 2
 
 Werden für ein Vorhaben sowohl ordentliche Staatsmittel als auch Mittel aus
-den Fonds gemäss Artikel 40 Absatz 1 beansprucht, sind die Ausgaben zusammenzuzählen und der finanzkompetenten Behörde in einer einheitlichen Vorlage zu unterbreiten, wenn sich die Ausgaben im Sinne der Gesetzgebung über
-die Steuerung von Finanzen und Leistungen gegenseitig bedingen.
+den Fonds gemäss Artikel 40 Absatz 1 beansprucht, sind die Ausgaben zusammenzuzählen und der finanzkompetenten Behörde in einer einheitlichen
+Vorlage zu unterbreiten, wenn sich die Ausgaben im Sinne der Gesetzgebung
+über die Steuerung von Finanzen und Leistungen gegenseitig bedingen.
 
-1)
+6)
 
 BSG 101.1
 
@@ -599,16 +562,14 @@ BSG 101.1
 
 12
 
-Art. 50
-Verhältnis zum Sonderstatutsgesetz
+Art. 50 Verhältnis zum Sonderstatutsgesetz
 1
 Die Zuständigkeiten des Bernjurassischen Rates und des Rates für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne richten
 sich nach den Bestimmungen des SStG, soweit dieses Gesetz nichts Abweichendes vorsieht.
 2
 
 Werden im Gesuchsverfahren die Anträge der zuständigen Stelle der Sicherheitsdirektion nicht berücksichtigt, findet eine Aussprache zwischen der Sicherheitsdirektion und dem Bernjurassischen Rat statt.
-Art. 51
-Jahresrechnungen
+Art. 51 Jahresrechnungen
 1
 Der Regierungsrat unterbreitet dem Grossen Rat spätestens im Juni des folgenden Jahres die Jahresrechnungen des Lotterie- und des Sportfonds zur
 Genehmigung.
@@ -619,24 +580,22 @@ b
 c
 
 Die Jahresrechnungen enthalten
-die Einnahmen und Ausgaben des Rechnungsjahres, gegliedert nach Verwendungszwecken,
+die Einnahmen und Ausgaben des Rechnungsjahres, gegliedert nach
+Verwendungszwecken,
 die Bestände der Fonds am Anfang und am Ende des Rechnungsjahres,
 eine Aufstellung der am Ende des Rechnungsjahres zugesicherten, aber
 noch nicht ausbezahlten Beiträge, gegliedert nach Verwendungszwecken.
 
-Art. 52
-Finanzaufsicht
+Art. 52 Finanzaufsicht
 1
 Die Finanzkontrolle überprüft die Verwendung der Gelder aus dem Lotterieund dem Sportfonds nach den Vorschriften der Gesetzgebung über die Finanzaufsicht.
-Art. 53
-Gebührenfreiheit
+Art. 53 Gebührenfreiheit
 1
 Für die Behandlung von Gesuchen um Beiträge aus dem Lotterie- und dem
 Sportfonds werden keine Gebühren erhoben.
 
 6.5 Verfahren
-Art. 54
-Gesuch
+Art. 54 Gesuch
 1
 Beiträge aus dem Lotterie- und dem Sportfonds werden nur auf Gesuch hin
 gewährt.
@@ -649,13 +608,11 @@ bereits in Angriff genommen worden ist, wird nicht eingetreten. Der Regierungsra
 
 935.52
 
-Art. 55
-Mitwirkungspflicht
+Art. 55 Mitwirkungspflicht
 1
 Die Gesuchstellerinnen und Gesuchsteller sowie die Beitragsempfängerinnen
 und -empfänger haben bei Sachverhaltsabklärungen und Kontrollen der Aufsichtsbehörde mitzuwirken.
-Art. 56
-Beschlussfassung
+Art. 56 Beschlussfassung
 1
 Die Sicherheitsdirektion beschliesst über die Ablehnung von Gesuchen und
 im Rahmen ihrer Finanzkompetenz über die Bewilligung von Beiträgen.
@@ -667,20 +624,17 @@ leitet sie das Gesuch an das finanzkompetente Organ weiter.
 
 Die Zuständigkeiten des Bernjurassischen Rates und des Rates für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne gemäss
 den Bestimmungen des SStG bleiben vorbehalten.
-Art. 57
-Zusicherung von Beiträgen
+Art. 57 Zusicherung von Beiträgen
 1
 Beiträge können nur durch das finanzkompetente Organ verbindlich zugesichert werden.
 2
 
 Zusicherungen von Beiträgen sind zu befristen. Sie können mit Auflagen und
 Bedingungen verbunden werden.
-Art. 58
-Auszahlung
+Art. 58 Auszahlung
 1
 Die Auszahlung eines Beitrags erfolgt erst, wenn die Zustimmung des finanzkompetenten Organs vorliegt und die Finanzierung des Vorhabens nachweislich gesichert ist.
-Art. 59
-Rückerstattung
+Art. 59 Rückerstattung
 1
 Werden Auflagen oder Bedingungen verletzt oder subventionierte Anlagen
 zweckentfremdet, ist der Beitrag samt Zinsen dem betreffenden Fonds ganz
@@ -705,8 +659,7 @@ Beitragsempfänger anmeldet, spätestens aber zehn Jahre nach vollständig erfol
 14
 
 6.6 Wiederkehrende Beiträge
-Art. 60
-Grundsätze
+Art. 60 Grundsätze
 1
 Wiederkehrende Beiträge können aus dem Lotteriefonds für Erhalt und Pflege
 von einzelnen für den Kanton herausragenden Baudenkmälern gewährt werden.
@@ -716,8 +669,7 @@ Beitragsberechtigt sind juristische Personen mit Sitz im Kanton, die ausschliess
 3
 
 Der Hauptzweck der juristischen Person sind Erhalt und Pflege des Baudenkmals, das im Schweizerischen Inventar der Kulturgüter von nationaler und regionaler Bedeutung als von nationaler Bedeutung eingestuft ist.
-Art. 61
-Herausragende Baudenkmäler
+Art. 61 Herausragende Baudenkmäler
 1
 Die Beurteilung, ob die Baudenkmäler für den Kanton herausragend sind, erfolgt insbesondere
 a
@@ -728,21 +680,17 @@ in der öffentlichen Wahrnehmung als Wahrzeichen der Region.
 2
 Herausragende Baudenkmäler sind insbesondere Schlösser und das Berner
 Münster.
-Art. 62
-Subsidiarität
+Art. 62 Subsidiarität
 1
 Beiträge werden gewährt an die Kosten von Erhalt und Pflege der Baudenkmäler, soweit die finanzielle Notwendigkeit ausgewiesen ist.
-Art. 63
-Öffentliche Zugänglichkeit
+Art. 63 Öffentliche Zugänglichkeit
 1
 Der Zugang der Öffentlichkeit zu den Baudenkmälern muss hinreichend
 gewährleistet sein.
-Art. 64
-Begrenzung der Beitragsempfängerinnen und -empfänger
+Art. 64 Begrenzung der Beitragsempfängerinnen und -empfänger
 1
 Der Regierungsrat kann den Kreis der Beitragsempfängerinnen und -empfänger durch Verordnung begrenzen und ergänzende Kriterien für die Beitragsberechtigung festlegen.
-Art. 65
-Mittelbegrenzung
+Art. 65 Mittelbegrenzung
 1
 Pro Jahr stehen maximal zehn Prozent der dem Kanton zustehenden Reinertragsanteile gemäss Artikel 125 Absatz 1 BGS für wiederkehrende Beiträge zur
 Verfügung.
@@ -751,13 +699,11 @@ Verfügung.
 
 935.52
 
-Art. 66
-Finanzkompetenzen
+Art. 66 Finanzkompetenzen
 1
 Artikel 19 SStG kommt im Bereich der wiederkehrenden Beiträge nicht zur
 Anwendung.
-Art. 67
-Leistungsvereinbarungen
+Art. 67 Leistungsvereinbarungen
 1
 Die Sicherheitsdirektion schliesst mit den beitragsberechtigten juristischen
 Personen Leistungsvereinbarungen ab.
@@ -771,13 +717,11 @@ Leistungsperiode deutlich tiefer aus als in den Vorjahren, kann die Sicherheitsd
 kürzen.
 
 6.7 Aufsicht, Kontrolle und Information
-Art. 68
-Aufsicht
+Art. 68 Aufsicht
 1
 Die zuständige Stelle der Sicherheitsdirektion beaufsichtigt die Verwendung
 der Fondsmittel durch die Beitragsempfängerinnen und -empfänger.
-Art. 69
-Kontrolle
+Art. 69 Kontrolle
 1
 Die zuständige Stelle der Sicherheitsdirektion kann im Rahmen der Aufsicht
 und soweit es zur Erfüllung ihrer jeweiligen Aufgaben notwendig ist, jederzeit
@@ -788,15 +732,13 @@ von Gesuchstellerinnen und Gesuchstellern sowie Beitragsempfängerinnen und -emp
 Kontrollen auf den Grundstücken und in den Räumlichkeiten durchführen,
 die mit dem Vorhaben in Zusammenhang stehen.
 
-Art. 70
-Information
+Art. 70 Information
 1
 Die zuständigen Stellen der Sicherheitsdirektion und der Bildungs- und Kulturdirektion orientieren die Öffentlichkeit periodisch über die Verwendung der
 Mittel aus den Fonds gemäss Artikel 40 Absatz 1.
 
 7 Datenschutz
-Art. 71
-Datenbearbeitung
+Art. 71 Datenbearbeitung
 1
 Die zum Vollzug der eidgenössischen und der kantonalen Geldspielgesetzgebung zuständigen Behörden des Kantons und der Gemeinden dürfen Personendaten bearbeiten, soweit dies der Erfüllung ihrer Aufgaben dient.
 
@@ -810,8 +752,7 @@ Besonders schützenswerte Personendaten über Gesundheit, Massnahmen
 der sozialen Hilfe oder fürsorgerischen Betreuung, polizeiliche Ermittlungen,
 Strafverfahren und Strafen oder Massnahmen dürfen sie bearbeiten, soweit
 dies zur Erfüllung ihrer Aufgaben zwingend erforderlich ist.
-Art. 72
-Datenbekanntgabe
+Art. 72 Datenbekanntgabe
 1
 Die zum Vollzug der eidgenössischen und der kantonalen Geldspielgesetzgebung zuständigen Behörden des Kantons und der Gemeinden dürfen unter den
 Voraussetzungen gemäss Artikel 71 Personendaten, einschliesslich besonders
@@ -836,12 +777,10 @@ die Kantonspolizei,
 die zuständigen Stellen der Gemeinden,
 Private.
 
-Art. 73
-Meldungen an die Aufsichtsbehörde
+Art. 73 Meldungen an die Aufsichtsbehörde
 1
 Die Behörden von Kanton und Gemeinden lassen der Aufsichtsbehörde gemäss Artikel 12 Absatz 1 unter Vorbehalt besonderer gesetzlicher Geheimhaltungspflichten unaufgefordert Informationen betreffend Widerhandlungen gegen die Bestimmungen dieses Gesetzes zukommen.
-Art. 74
-Elektronisches Abrufverfahren
+Art. 74 Elektronisches Abrufverfahren
 1
 Die Aufsichtsbehörde gemäss Artikel 12 Absatz 1 kann der kantonalen Steuerverwaltung gemäss Artikel 71 bearbeitete Personendaten im elektronischen
 Abrufverfahren zugänglich machen, soweit die Daten für die kantonale Steuerverwaltung zur Erfüllung ihrer Aufgaben erforderlich sind.
@@ -868,8 +807,7 @@ Kollektiv- oder einer Kommanditgesellschaft begangen worden, haftet diese solida
 Rechte einer Partei zu.
 
 9 Vollzug und Rechtspflege
-Art. 76
-Ausführungsbestimmungen
+Art. 76 Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Ausführungsbestimmungen, namentlich
@@ -887,11 +825,10 @@ Er kann die Befugnis zur Regelung von Einzelheiten wie Terminen zur Gesuchseinre
 
 Er bzw. die Sicherheitsdirektion hört in Fällen gemäss Absatz 1 Buchstabe c
 und Absatz 2 vorgängig den Bernjurassischen Rat an.
-Art. 77
-Rechtspflege
+Art. 77 Rechtspflege
 1
 Für den Rechtsschutz gelten die Bestimmungen des Gesetzes vom 23. Mai
-1989 über die Verwaltungsrechtspflege (VRPG) 1), soweit dieses Gesetz keine
+1989 über die Verwaltungsrechtspflege (VRPG)7), soweit dieses Gesetz keine
 abweichende Regelung vorsieht.
 2
 
@@ -902,7 +839,7 @@ innert 30 Tagen Beschwerde bei der Sicherheitsdirektion erhoben werden.
 Beschwerden gegen Massnahmen gemäss Artikel 40 Absatz 2 Buchstabe b
 und c BGS haben keine aufschiebende Wirkung.
 
-1)
+7)
 
 BSG 155.21
 
@@ -911,8 +848,7 @@ BSG 155.21
 18
 
 10 Übergangs- und Schlussbestimmungen
-Art. 78
-Übergangsbestimmungen
+Art. 78 Übergangsbestimmungen
 1
 Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen erstinstanzlichen Gesuchsverfahren werden nach neuem Recht beurteilt.
 2
@@ -923,8 +859,7 @@ Nach bisherigem Recht beschlossene Beitragszusicherungen bleiben gültig.
 
 Die Rückerstattung von Mitteln aus dem Lotterie- und dem Sportfonds richtet
 sich nach neuem Recht.
-Art. 79
-Änderung von Erlassen
+Art. 79 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 a
@@ -934,34 +869,32 @@ d
 e
 
 Gesetz vom 13. September 2004 über das Sonderstatut des Berner Juras
-und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1),
-Kantonales Kulturförderungsgesetz vom 12. Juni 2012 (KKFG) 2),
-Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)3),
-Gesetz vom 4. November 1992 über Handel und Gewerbe (HGG)4),
-Gastgewerbegesetz vom 11. November 1993 (GGG)5).
+und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)8),
+Kantonales Kulturförderungsgesetz vom 12. Juni 2012 (KKFG)9),
+Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)10),
+Gesetz vom 4. November 1992 über Handel und Gewerbe (HGG)11),
+Gastgewerbegesetz vom 11. November 1993 (GGG)12).
 
-Art. 80
-Aufhebung eines Erlasses
+Art. 80 Aufhebung eines Erlasses
 1
 Das Lotteriegesetz vom 4. Mai 1993 (LotG; BSG 935.52) wird aufgehoben.
-Art. 81
-Inkrafttreten
+Art. 81 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2021 in Kraft.
 
 Bern, 10. Juni 2020
 
-1)
-2)
-3)
-4)
-5)
+8)
 
 BSG 102.1
 BSG 423.11
+10)
 BSG 860.1
+11)
 BSG 930.1
+12)
 BSG 935.11
+9)
 
 Im Namen des Grossen Rates
 Der Präsident: Costa
@@ -985,18 +918,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 10.06.2020
+09.03.2021
 
 Inkrafttreten
 01.01.2021
+01.01.2022
 
 Element
 Erlass
+Art. 22 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-115
+21-121
 
 21
 
@@ -1005,15 +943,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 22 Abs. 1
 
 Beschluss
 10.06.2020
+09.03.2021
 
 Inkrafttreten
 01.01.2021
+01.01.2022
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 20-115
+21-121
