@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/6299/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/725.31/versions/7426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la détention des chiens
 
 (RDCh)
 
-du 11.03.2008 (version entrée en vigueur le 01.04.2019)
+du 11.03.2008 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -179,8 +179,8 @@ Arrête:
 
 <sup>1</sup> Les émoluments suivants sont perçus:
 
-- a) autorisation de détention de chiens des races ou des types de races énumérés à l'article 8 (art. 19 al. 1 LDCh): Fr. 300 à 500
-- b) autorisation de détention de plusieurs chiens, indépendamment de leur race (art. 19 al. 2 LDCh): Fr. 80 à 250
+- a) autorisation de détention de chiens des races ou des types de races énumérés à l'article 8 (art. 19 al. 1 LDCh):
+- b) autorisation de détention de plusieurs chiens, indépendamment de leur race (art. 19 al. 2 LDCh):
 
 ## 2.3 Signalement et mesures de protection
 
@@ -355,23 +355,11 @@ Arrête:
 
 # 3a Sanctions pénales (art. 44ss LDCh)
 
-###### Art. 51a Amendes d'ordre (art. 44a LDCh)
+###### Art. 51a
 
-<sup>1</sup> Les infractions aux articles 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 de la loi du 2 novembre 2006 sur la détention des chiens ainsi qu'à l'article 49 al. 1 du présent règlement sont passibles d'une amende d'ordre au sens de l'article 44a LDCh.
+<sup>1</sup> Les infractions au présent règlement passibles d'une amende d'ordre sont définies dans la législation cantonale sur les amendes d'ordre.
 
-###### Art. 51b Montant forfaitaire des amendes d'ordre
-
-<sup>1</sup> Le montant forfaitaire des amendes d'ordre est le suivant:
-
-| N<sup>o</sup> | Infractions | Montant forfaitaire |
-|---|---|---|
-| FR 101 | Introduction d'un chien interdit dans le canton pour une durée supérieure à la limite légale et détenu de manière non conforme à la législation (sans port de la laisse et/ou sans port de la muselière) (art. 19 al. 1 / 20 al. 2 LDCh) | Fr. 300 |
-| FR 102 | Introduction d'un chien interdit dans le canton pour une durée respectant la limite légale mais détenu de manière non conforme à la législation (sans port de la laisse et/ou sans port de la muselière) (art. 19 al. 1 / 20 al. 2 LDCh) | Fr. 250 |
-| FR 103 | Introduction d'un chien interdit dans le canton pour une durée supérieure à la limite légale mais détenu de manière conforme à la législation (avec port de la laisse et de la muselière) (art. 19 al. 1 / 20 al. 2 LDCh) | Fr. 200 |
-| FR 104 | Animal hors du contrôle de son détenteur ou de sa détentrice (art. 35 al. 2 LDCh) | Fr. 100 |
-| FR 105 | Exercice de pratiques interdites (art. 36 al. 1 LDCh) | Fr. 250 |
-| FR 106 | Chien portant préjudice aux exploitations agricoles, à la nature et aux autres animaux (art. 38 al. 1 LDCh) | Fr. 150 |
-| FR 107 | Infraction aux prescriptions sur les accès autorisés sous conditions (art. 38 al. 2 LDCh / art. 49 al. 1 RDCh) | Fr. 150 |
+###### Art. 51b …
 
 # 4 Redevances (art. 45ss LDCh)
 
@@ -557,6 +545,9 @@ Arrête:
 | 31.10.2016 | Art. 5 | modifié | 01.01.2017 | 2016_135 + 2016_163 |
 | 02.04.2019 | Art. 48 al. 2 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 56 al. 1, d) | modifié | 01.04.2019 | 2019_023 |
+| 23.11.2021 | Art. 51a | titre modifié | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 51a al. 1 | modifié | 01.01.2022 | 2021_148 |
+| 23.11.2021 | Art. 51b | abrogé | 01.01.2022 | 2021_148 |
 
 # Tableau des modifications – Par article
 
@@ -606,8 +597,11 @@ Arrête:
 | Art. 49 | modifié | 19.08.2008 | 01.09.2008 | 2008_087 |
 | Section 3a | introduit | 30.06.2015 | 01.07.2015 | 2015_068 |
 | Art. 51a | introduit | 30.06.2015 | 01.07.2015 | 2015_068 |
+| Art. 51a | titre modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
+| Art. 51a al. 1 | modifié | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 51b | introduit | 30.06.2015 | 01.07.2015 | 2015_068 |
 | Art. 51b | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
+| Art. 51b | abrogé | 23.11.2021 | 01.01.2022 | 2021_148 |
 | Art. 52 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 52 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
 | Art. 56 | modifié | 31.10.2016 | 01.01.2017 | 2016_135 |
