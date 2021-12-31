@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.200"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2984/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/3615/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 23.03.2010 (Stand 01.07.2021)
+Vom 23.03.2010 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -52,13 +52,14 @@ beschliesst:
 
 ###### § 4 Schlichtungsbehörden
 
-<sup>1</sup> Schlichtungsbehörden gemäss § 3 lit. a sind
+<sup>1</sup> Schlichtungsbehörden gemäss § 3 Abs. 1 lit. a sind \*
 
 - a) die Friedensrichterinnen oder Friedensrichter, wenn nichts anderes bestimmt ist,
 - b) die Präsidentinnen oder Präsidenten der Arbeitsgerichte in Streitigkeiten gemäss § 8,
 - c) die Schlichtungsbehörden für Miete und Pacht in Streitigkeiten gemäss Art. 200 Abs. 1 ZPO,
 - d) die Schlichtungsstelle für Gleichstellungsfragen in Streitigkeiten gemäss Art. 200 Abs. 2 ZPO,
-- e) ein Mitglied des Versicherungsgerichts in Streitigkeiten gemäss Art. 7 ZPO.
+- e) \* …
+- f) \* die Präsidentinnen und Präsidenten der Familiengerichte als Kindes- und Erwachsenenschutzbehörden in Schlichtungsverfahren betreffend Streitigkeiten über Kinderbelange.
 
 ## 2.2. Bezirksgerichte
 
@@ -123,8 +124,8 @@ beschliesst:
 
 <sup>1</sup> Das Handelsgericht entscheidet als einzige kantonale Instanz über
 
-- a) Streitigkeiten gemäss Art. 5 Abs. 1 lit. a–d, g und h sowie 6 ZPO, wenn diese nicht der Einzelrichterin oder dem Einzelrichter des Handelsgerichts zugewiesen sind,
-- b) Beschwerden gemäss Art. 165 der Handelsregisterverordnung (HRegV) vom 17. Oktober 2007[^13].
+- a) \* Streitigkeiten gemäss den Art. 5 Abs. 1 lit. a–e, g und h sowie 6 ZPO, wenn diese nicht der Einzelrichterin oder dem Einzelrichter des Handelsgerichts zugewiesen sind,
+- b) \* Beschwerden gemäss Art. 942 Abs. 2 des Obligationenrechts.
 
 <sup>2</sup> Werden mehrere Personen, von denen nicht jede die Anforderung des Art. 6 Abs. 2 lit. c ZPO erfüllt, gemeinsam beklagt, so ist das Bezirksgericht zuständig, wenn es für die Klage gegen eine dieser Personen zuständig ist. \*
 
@@ -216,7 +217,7 @@ beschliesst:
 
 <sup>2</sup> Die an der Sache Beteiligten werden wenn möglich zur Aufnahme des Befunds beigezogen.
 
-<sup>3</sup> Die Betreibungsbeamtin oder der Betreibungsbeamte erhebt von der Gesuchstellerin oder dem Gesuchsteller eine Gebühr nach der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^14].
+<sup>3</sup> Die Betreibungsbeamtin oder der Betreibungsbeamte erhebt von der Gesuchstellerin oder dem Gesuchsteller eine Gebühr nach der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (GebV SchKG) vom 23. September 1996[^13].
 
 ###### § 21 Fristenlauf
 
@@ -238,20 +239,20 @@ beschliesst:
 
 ###### § 22 Unentgeltliche Rechtspflege und Nachzahlung
 
-<sup>1</sup> Über die Gewährung und den Entzug der unentgeltlichen Rechtspflege entscheidet das in der Hauptsache zuständige Gericht.
+<sup>1</sup> Über die Gewährung und den Entzug der unentgeltlichen Rechtspflege entscheidet die Instruktionsrichterin oder der Instruktionsrichter des in der Hauptsache zuständigen Gerichts. \*
 
-<sup>2</sup> Das Gericht, das erstinstanzlich in der Sache entschieden hat, ordnet die Nachzahlung an (Art. 123 ZPO).
+<sup>2</sup> Die Instruktionsrichterin oder der Instruktionsrichter des Gerichts, das erstinstanzlich in der Sache entschieden hat, ordnet die Nachzahlung an (Art. 123 ZPO). \*
 
 ###### § 23 Unentgeltliche Mediation
 
-<sup>1</sup> Über das Gesuch um unentgeltliche Mediation in kindesrechtlichen Angelegenheiten nicht vermögensrechtlicher Art (Art. 218 Abs. 2 ZPO) entscheidet das mit dem Verfahren befasste Gericht.
+<sup>1</sup> Über das Gesuch um unentgeltliche Mediation in kindesrechtlichen Angelegenheiten nicht vermögensrechtlicher Art (Art. 218 Abs. 2 ZPO) entscheidet die Instruktionsrichterin oder der Instruktionsrichter des mit dem Verfahren befassten Gerichts. \*
 
-<sup>2</sup> Das mit dem Verfahren befasste Gericht kann in anderen Angelegenheiten den Parteien auf gemeinsamen Antrag ganz oder teilweise eine unentgeltliche Mediation bewilligen, wenn
+<sup>2</sup> Die Instruktionsrichterin oder der Instruktionsrichter des mit dem Verfahren befassten Gerichts kann in anderen Angelegenheiten den Parteien auf gemeinsamen Antrag ganz oder teilweise eine unentgeltliche Mediation bewilligen, wenn \*
 
 - a) beide Parteien nicht über die erforderlichen Mittel verfügen oder eine Partei nicht über die erforderlichen Mittel verfügt und es der anderen Partei nicht zumutbar ist, die gesamten Kosten der Mediation zu übernehmen,
 - b) glaubhaft gemacht ist, dass das Verfahren durch eine Mediation ohne Urteil in der Sache erledigt werden kann,
 - c) die ohne Mediation anfallenden Parteikosten die Kosten der Mediation voraussichtlich übersteigen und
-- d) die Mediation durch eine Rechtsanwältin oder einen Rechtsanwalt erfolgt, welche beziehungsweise welcher im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit gemäss Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000[^15] geniesst.
+- d) die Mediation durch eine Rechtsanwältin oder einen Rechtsanwalt erfolgt, welche beziehungsweise welcher im kantonalen Anwaltsregister eingetragen ist oder Freizügigkeit gemäss Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000[^14] geniesst.
 
 <sup>3</sup> Das Gesuch um ganz oder teilweise unentgeltliche Mediation kann vor oder nach Eintritt der Rechtshängigkeit gestellt werden.
 
@@ -289,7 +290,7 @@ Datum der Veröffentlichung: 26. April 2010
 
 Ablauf der Referendumsfrist: 26. Juli 2010
 
-Inkrafttreten: 1. Januar 2011[^16]
+Inkrafttreten: 1. Januar 2011[^15]
 
 2010/5-07
 
@@ -333,6 +334,15 @@ Inkrafttreten: 1. Januar 2011[^16]
 | 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. e) | geändert | 2020/1-06 |
 | 17.09.2019 | 01.04.2020 | § 6 Abs. 1, lit. f) | aufgehoben | 2020/1-06 |
 | 08.12.2020 | 01.07.2021 | § 21b | eingefügt | 2021/07-03 |
+| 23.03.2021 | 01.01.2022 | § 4 Abs. 1 | geändert | 2021/12-13 |
+| 23.03.2021 | 01.01.2022 | § 4 Abs. 1, lit. e) | aufgehoben | 2021/12-13 |
+| 23.03.2021 | 01.01.2022 | § 4 Abs. 1, lit. f) | eingefügt | 2021/12-13 |
+| 23.03.2021 | 01.01.2022 | § 12 Abs. 1, lit. a) | geändert | 2021/12-13 |
+| 23.03.2021 | 01.01.2022 | § 12 Abs. 1, lit. b) | geändert | 2021/12-11 |
+| 23.03.2021 | 01.01.2022 | § 22 Abs. 1 | geändert | 2021/12-13 |
+| 23.03.2021 | 01.01.2022 | § 22 Abs. 2 | geändert | 2021/12-13 |
+| 23.03.2021 | 01.01.2022 | § 23 Abs. 1 | geändert | 2021/12-13 |
+| 23.03.2021 | 01.01.2022 | § 23 Abs. 2 | geändert | 2021/12-13 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -342,6 +352,9 @@ Inkrafttreten: 1. Januar 2011[^16]
 | § 3 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 3 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 3 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 4 Abs. 1 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-13 |
+| § 4 Abs. 1, lit. e) | 23.03.2021 | 01.01.2022 | aufgehoben | 2021/12-13 |
+| § 4 Abs. 1, lit. f) | 23.03.2021 | 01.01.2022 | eingefügt | 2021/12-13 |
 | § 5 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
@@ -357,6 +370,8 @@ Inkrafttreten: 1. Januar 2011[^16]
 | § 10 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 11 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 11 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 12 Abs. 1, lit. a) | 23.03.2021 | 01.01.2022 | geändert | 2021/12-13 |
+| § 12 Abs. 1, lit. b) | 23.03.2021 | 01.01.2022 | geändert | 2021/12-11 |
 | § 12 Abs. 2 | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-20 |
 | § 13 Abs. 1, lit. a) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-20 |
 | § 13 Abs. 1, lit. b) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-20 |
@@ -374,6 +389,10 @@ Inkrafttreten: 1. Januar 2011[^16]
 | § 19 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 21a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 21b | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 22 Abs. 1 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-13 |
+| § 22 Abs. 2 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-13 |
+| § 23 Abs. 1 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-13 |
+| § 23 Abs. 2 | 23.03.2021 | 01.01.2022 | geändert | 2021/12-13 |
 
 [^1]: SR 272
 [^2]: SR 210
@@ -387,7 +406,6 @@ Inkrafttreten: 1. Januar 2011[^16]
 [^10]: SR 0.211.230.02
 [^11]: SR 0.211.230.01
 [^12]: SR 211.222.32
-[^13]: SR 221.411
-[^14]: SR 281.35
-[^15]: SR 935.61
-[^16]: RRB vom 23. Juni 2010
+[^13]: SR 281.35
+[^14]: SR 935.61
+[^15]: RRB vom 23. Juni 2010
