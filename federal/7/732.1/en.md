@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Nuclear Energy Act of 21 March 2003 (NEA)"
 short: "NEA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2004-723-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2004-723-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Nuclear Energy Act
 
 (NEA)
 
-of 21 March 2003 (Status as of 1 January 2021)
+of 21 March 2003 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -839,7 +839,7 @@ The NSC performs the following advisory tasks on behalf of ENSI, the Department 
 
 <sup>4</sup> If necessary they may seize nuclear goods or radioactive waste and eliminate sources of threat at the cost of the owner.
 
-<sup>5</sup> They may call on the intervention of cantonal and communal police forces, as well as the investigation bodies of the customs administration. If there is evidence that offences against the provisions of this Act may have been committed, the supervisory authorities may call on the intervention of the relevant federal police authority. Border controls are the responsibility of the customs authorities.
+<sup>5</sup> They may call on the intervention of cantonal and communal police forces, as well as the investigation bodies of the Federal Office for Customs and Border Security. If there is evidence that offences against the provisions of this Act may have been committed, the supervisory authorities may call on the intervention of the relevant federal police authority. Border controls are the responsibility of the customs authorities.[^40]
 
 <sup>6</sup> The supervisory authorities shall keep detailed records of nuclear materials and radioactive waste in Swiss nuclear installations. These records shall also encompass nuclear materials and radioactive waste abroad, insofar as they are in the possession of Swiss licence holders. They shall provide information about their location, intended use, processing and storage.
 
@@ -857,7 +857,7 @@ The NSC performs the following advisory tasks on behalf of ENSI, the Department 
 
 <sup>3</sup> Manufacturing and business secrecy shall be duly observed.
 
-**Art. 74***a*[^40] Reporting on developments in nuclear technology
+**Art. 74***a*[^41] Reporting on developments in nuclear technology
 
 The Federal Council shall report regularly to the Federal Assembly on developments in nuclear technology.
 
@@ -871,7 +871,7 @@ The Federal Council shall report regularly to the Federal Assembly on developmen
 
 ## Section 7 …
 
-###### Art. 76[^41]
+###### Art. 76[^42]
 
 # Chapter 7 Securing of Financing for Decommissioning and Disposal
 
@@ -930,7 +930,7 @@ An obligation to pay additional contributions shall also apply:
 
 ###### Art. 82 Securing the financing of other disposal activities
 
-<sup>1</sup> In accordance with Article 669 of the Code of Obligations[^42], and based on the calculations of disposal costs by the Disposal Fund, owners of nuclear installations are required to establish reserves for disposal costs that arise prior to decommissioning.
+<sup>1</sup> In accordance with Article 669 of the Code of Obligations[^43], and based on the calculations of disposal costs by the Disposal Fund, owners of nuclear installations are required to establish reserves for disposal costs that arise prior to decommissioning.
 
 <sup>2</sup>
 
@@ -974,7 +974,7 @@ The cantonal authorities may collect fees from owners of nuclear installations, 
 
 <sup>2</sup> Full compensation in accordance with paragraph 1 above shall also be paid if claims are made on cantonal water rights as the result of the construction of a nuclear power plant.
 
-<sup>3</sup> If no agreement can be reached on compensation, the compensation shall be determined by the Compulsory Purchase Tribunal in accordance with Article 64 of the CPA[^43].[^44]
+<sup>3</sup> If no agreement can be reached on compensation, the compensation shall be determined by the Compulsory Purchase Tribunal in accordance with Article 64 of the CPA[^44].[^45]
 
 ###### Art. 86 Promotion of research and training of specialised personnel
 
@@ -988,7 +988,7 @@ The cantonal authorities may collect fees from owners of nuclear installations, 
 
 The Confederation may contribute to international organisations and participate in international projects connected with the peaceful use of nuclear energy, and in particular the non-proliferation of nuclear arms, safety, public health and environmental protection.
 
-# Chapter 9 Criminal Provisions[^45]
+# Chapter 9 Criminal Provisions[^46]
 
 ###### Art. 88 Failure to observe safety and security measures
 
@@ -1012,7 +1012,7 @@ Any person who wilfully commits any of the following offences shall be liable to
 
 - a. handling nuclear goods or radioactive waste without holding the necessary licence, or failing to comply with the conditions or requirements stipulated in a licence;
 - b. when applying for a licence, providing essential information that is incomplete or false, or using an application that has been completed by a third party;
-- c.[^46] failing to declare or incorrectly declaring nuclear goods or radioactive waste when importing, exporting or conveying such matter in transit;
+- c.[^47] failing to declare or incorrectly declaring nuclear goods or radioactive waste when importing, exporting or conveying such matter in transit;
 - d. actively or passively supplying, transferring or brokering nuclear goods or radioactive waste to another end-user or destination than the one named in the licence;
 - e. supplying a person with nuclear goods or radioactive waste even though it is known or has to be assumed that the person concerned will directly or indirectly pass them on unlawfully to an end-user;
 - f. participating in the financing of an illegal transaction with nuclear goods or radioactive waste, or mediating in the financing of such a transaction.
@@ -1069,7 +1069,7 @@ Any person who wilfully commits any of the following contraventions shall be lia
 
 ###### Art. 94 Offences in commercial enterprises
 
-For offences in accordance with this Act, Article 6 of the Federal Act of 22 March 1974[^47] on Administrative Criminal Law applies.
+For offences in accordance with this Act, Article 6 of the Federal Act of 22 March 1974[^48] on Administrative Criminal Law applies.
 
 ###### Art. 95 Offences committed abroad, involvement in offences committed abroad
 
@@ -1081,23 +1081,23 @@ For offences in accordance with this Act, Article 6 of the Federal Act of 22 Mar
 
 The prescriptive period for contraventions is five years. This period may not be extended by more than half as the result of interruptions.
 
-###### Art. 97[^48] Confiscation of objects
+###### Art. 97[^49] Confiscation of objects
 
-A court may order the confiscation of objects, without consideration as to the liability of a given person to prosecution, if no guarantee is provided that the objects will be used for lawful purposes. Objects thus confiscated, and any proceeds from the use or disposal thereof, shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^49] on the Division of Confiscated Assets.
+A court may order the confiscation of objects, without consideration as to the liability of a given person to prosecution, if no guarantee is provided that the objects will be used for lawful purposes. Objects thus confiscated, and any proceeds from the use or disposal thereof, shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^50] on the Division of Confiscated Assets.
 
-###### Art. 98[^50] Confiscation of assets or substitute claims
+###### Art. 98[^51] Confiscation of assets or substitute claims
 
-Any confiscated assets or substitute claims shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^51] on the Division of Confiscated Assets.
+Any confiscated assets or substitute claims shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^52] on the Division of Confiscated Assets.
 
 ###### Art. 99 Relationship to the Criminal Code
 
-Seizure of goods and assets under Articles 97 and 98 above shall also be subject to the provisions of Articles 58 and 59 of the Swiss Criminal Code[^52].
+Seizure of goods and assets under Articles 97 and 98 above shall also be subject to the provisions of Articles 58 and 59 of the Swiss Criminal Code[^53].
 
 ###### Art. 100 Jurisdiction, obligation to report to the Office of the Attorney General
 
 <sup>1</sup> The prosecution and adjudication of felonies and misdemeanours in accordance with Articles 88 to 92 above shall be subject to the jurisdiction of the Federal Criminal Court.
 
-<sup>2</sup> Contraventions in accordance with Article 93 shall be prosecuted and adjudicated by the Federal Office. These proceedings shall be subject to the provisions of the Federal Act of 22 March 1974[^53] on Administrative Criminal Law.
+<sup>2</sup> Contraventions in accordance with Article 93 shall be prosecuted and adjudicated by the Federal Office. These proceedings shall be subject to the provisions of the Federal Act of 22 March 1974[^54] on Administrative Criminal Law.
 
 <sup>3</sup> Licensing and supervisory authorities, cantonal and communal police and customs authorities are obliged to notify the Office of the Attorney General about any offences committed against this Act that may come to their attention in the course of their services and activities or in any other way.
 
@@ -1109,7 +1109,7 @@ Seizure of goods and assets under Articles 97 and 98 above shall also be subject
 
 <sup>2</sup> It may assign the specification of regulations to the Department or subordinate authorities, taking due account of the importance thereof.
 
-<sup>3</sup> The authority designated by the Federal Council shall maintain a centralised service that procures, processes and passes on data insofar as this is necessary for the enforcement of this Act, the RPA[^54], the prevention of illegal activities and the prosecution of offenders.[^55]
+<sup>3</sup> The authority designated by the Federal Council shall maintain a centralised service that procures, processes and passes on data insofar as this is necessary for the enforcement of this Act, the RPA[^55], the prevention of illegal activities and the prosecution of offenders.[^56]
 
 <sup>4</sup> The licensing and supervisory authorities shall maintain official secrecy and take all precautionary measures to prevent economic espionage.
 
@@ -1165,13 +1165,13 @@ The repeal and amendment of current legislation is regulated in the Annex.
 
 <sup>1</sup> Nuclear installations that require a general licence in accordance with the provisions of this Act, and which are already in operation, may continue to be operated without the corresponding licence as long as no changes are made that require an amendment of the general licence in accordance with Article 65 paragraph 1.
 
-<sup>1bis</sup> The granting of general licences for modifications to existing nuclear power plants is prohibited.[^56]
+<sup>1bis</sup> The granting of general licences for modifications to existing nuclear power plants is prohibited.[^57]
 
 <sup>2</sup> Owners of existing nuclear power plants are required to demonstrate within a period of ten years that arrangements for the management of radioactive waste arising from these plants is assured, if the Federal Council does not already deem this assurance to have been provided. The Federal Council may extend this deadline by five years in justified circumstances.
 
 <sup>3</sup> An operating licence for an existing nuclear power plant may be transferred to a new owner without a general licence. Article 13 paragraph 2, Article 31 paragraph 3 and Article 66 paragraph 2 apply analogously.
 
-<sup>4</sup> …[^57]
+<sup>4</sup> …[^58]
 
 ###### Art. 107 Referendum and commencement
 
@@ -1181,7 +1181,7 @@ The repeal and amendment of current legislation is regulated in the Annex.
 
 <sup>3</sup> The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 February 2005[^58]<br>with the exception of Number II/6 of the Annex: 1 January 2005[^59].
+Commencement date: 1 February 2005[^59]<br>with the exception of Number II/6 of the Annex: 1 January 2005[^60].
 
 Annex
 
@@ -1193,14 +1193,14 @@ I
 
 The following shall be repealed:
 
-- 1. Atomic Energy Act of 23 December 1959[^60]
-- 2. Federal Decree of 6 October 1978[^61] on the Atomic Energy Act
+- 1. Atomic Energy Act of 23 December 1959[^61]
+- 2. Federal Decree of 6 October 1978[^62] on the Atomic Energy Act
 
 II
 
 The following Acts shall be amended as indicated:
 
-...[^62]
+...[^63]
 
 [^1]: SR 101
 [^2]: BBl 2001 2665
@@ -1241,26 +1241,27 @@ The following Acts shall be amended as indicated:
 [^37]: Amended by Art. 25 No 2 of the FA of 22 June 2007 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2009 (AS 2007 5635; BBl 2006 8831).
 [^38]: Amended by Art. 25 No 2 of the FA of 22 June 2007 on the Swiss Federal Nuclear Safety Inspectorate, in force since 1 Jan. 2008 (AS 2007 5635; BBl 2006 8831).
 [^39]: Amended by No I of the O of 27 Nov. 2019 (Increase in the Number of Members of the Federal Nuclear Safety Commission), in force since 1 Jan. 2020 (AS 2019 4211).
-[^40]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^41]: Repealed by Annex No 70 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^42]: SR 220
-[^43]: SR 711
-[^44]: Amended by Annex No 11 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^45]: From 1 Jan. 2007, the penalties and prescriptive periods must be interpreted and/or recalculated in application of Art. 333 paras. 2–6 of the Swiss Criminal Code (SR 311.0) amended in accordance with the FA of 13 Dec. 2002 (AS 2006 3459; BBl 1999 1979).
-[^46]: Amended by Annex No 13 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^47]: SR 313.0
-[^48]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
-[^49]: SR 312.4
-[^50]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
-[^51]: SR 312.4. At present Art. 69 and 70.
-[^52]: SR 311.0
-[^53]: SR 313.0
-[^54]: SR 814.50
-[^55]: Amended by Annex No II 10 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^56]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^57]: Repealed by Annex No II 7 of the Energy Act of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^58]: O of 10 Nov. 2004 (AS 2004 5391).
-[^59]: FCD of 10 Nov. 2004.
-[^60]: [AS 1960 541, 1983 1886 Art. 36 No 2, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4]
-[^61]: [AS 1979 816, 2001 283]
-[^62]: The amendments may be consulted under AS 2004 4719.
+[^40]: Amended by No I 26 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^41]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^42]: Repealed by Annex No 70 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^43]: SR 220
+[^44]: SR 711
+[^45]: Amended by Annex No 11 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^46]: From 1 Jan. 2007, the penalties and prescriptive periods must be interpreted and/or recalculated in application of Art. 333 paras. 2–6 of the Swiss Criminal Code (SR 311.0) amended in accordance with the FA of 13 Dec. 2002 (AS 2006 3459; BBl 1999 1979).
+[^47]: Amended by Annex No 13 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^48]: SR 313.0
+[^49]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
+[^50]: SR 312.4
+[^51]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
+[^52]: SR 312.4. At present Art. 69 and 70.
+[^53]: SR 311.0
+[^54]: SR 313.0
+[^55]: SR 814.50
+[^56]: Amended by Annex No II 10 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^57]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^58]: Repealed by Annex No II 7 of the Energy Act of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^59]: O of 10 Nov. 2004 (AS 2004 5391).
+[^60]: FCD of 10 Nov. 2004.
+[^61]: [AS 1960 541, 1983 1886 Art. 36 No 2, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4]
+[^62]: [AS 1979 816, 2001 283]
+[^63]: The amendments may be consulted under AS 2004 4719.
