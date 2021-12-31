@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "520"
 title: "Bevölkerungsschutzgesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/520-061.html"
+version: "2022-01-01"
+source: "https://zh.odat.ch/cc/520-115.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23565"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,7 +32,7 @@ Das Gesetz bezweckt, in ausserordentlichen Lagen
 
 ###### § 2 Ausserordentliche Lage
 
-Eine ausserordentliche Lage liegt vor, wenn auf Grund einer Notlage oder Katastrophe die ordentlichen Abläufe und Mittel zur Bewältigung der anstehenden Aufgaben der betroffenen Gemeinschaft nicht genügen und
+Eine ausserordentliche Lage liegt vor, wenn aufgrund einer Notlage oder Katastrophe die ordentlichen Abläufe und Mittel zur Bewältigung der anstehenden Aufgaben der betroffenen Gemeinschaft nicht genügen und
 
 - a. Menschen oder Tiere stark gefährdet sind,
 - b. die Grundversorgung der Bevölkerung nicht mehr gewährleistet ist oder
@@ -42,7 +42,7 @@ Eine ausserordentliche Lage liegt vor, wenn auf Grund einer Notlage oder Katastr
 
 Partnerorganisationen im Sinne dieses Gesetzes sind:
 
-- a. Polizei: die Kantonspolizei und die kommunalen Polizeien,
+- a. [^3] Polizeibehörden: die Kantonspolizei und die kommunalen Polizeien sowie das Forensische Institut Zürich,
 - b. Feuerwehr: die Orts-, Stützpunkt-, Betriebs- und Berufsfeuerwehren sowie die Gebäudeversicherungsanstalt (Kantonale Feuerwehr),
 - c. Gesundheitswesen: die Spitäler, die Polikliniken der öffentlichen Hand, die ambulanten ärztlichen Institutionen, die frei praktizierenden Angehörigen von Berufen des Gesundheitswesens (Ärztinnen und Ärzte, Psychotherapeutinnen und Psychotherapeuten, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker), die privaten und öffentlichen Sanitätsrettungsdienste, die Spitexdienste, die frei praktizierenden Tierärztinnen und Tierärzte, das Tierspital der Universität Zürich und die privaten Tierkliniken,
 - d. technische Betriebe: die Betreiber von Einrichtungen der Energie- und Wasserversorgung, der Entsorgung, der Telematik und von Verkehrsverbindungen,
@@ -134,9 +134,11 @@ Bis zum Eintreffen der zuständigen Partnerorganisation trifft die Polizei die e
 
 Die Polizeien der Städte Zürich und Winterthur leiten in der Regel die Einsätze in ihren Städten.
 
-###### § 15 d. Feuerwehr
+###### § 15 d. Feuerwehr und Forensisches Institut Zürich
 
-Die Feuerwehr ist zuständig für die Rettung von Menschen und Tieren und leistet Hilfe bei A-, B- und C-Ereignissen.
+<sup>1</sup> Die Feuerwehr ist zuständig für die Rettung von Menschen und Tieren und leistet Hilfe bei A-, B- und C-Ereignissen.
+
+<sup>2</sup> Das Forensische Institut Zürich unterstützt die Einsatzkräfte bei Bedarf, insbesondere bei A-Ereignissen im Rahmen seiner Aufgaben im Bereich der nuklearen Forensik und bei C-Ereignissen.[^4]
 
 ###### § 16 e. Gesundheitswesen
 
@@ -236,11 +238,11 @@ In diesen Lagen gelten folgende Bestimmungen sinngemäss: §§ 3–9, 11 Abs. 1 
 
 <sup>1</sup> Wurden bei der Bewältigung einer ausserordentlichen Lage Leistungen, Eigentum oder andere Rechte von natürlichen und juristischen Personen des Privatrechts beansprucht, richtet ihnen der Kanton eine angemessene Entschädigung aus.
 
-<sup>2</sup> Für den Gebrauch, die Wertverminderung oder den Verlust von requirierten Mitteln richtet sich die Höhe der Entschädigung nach den Vorschriften des Bundes über die Requisition[^3].
+<sup>2</sup> Für den Gebrauch, die Wertverminderung oder den Verlust von requirierten Mitteln richtet sich die Höhe der Entschädigung nach den Vorschriften des Bundes über die Requisition.
 
-<sup>3</sup> Besteht keine Versicherungsdeckung, haftet der Kanton gemäss §§ 8–10 des Haftungsgesetzes vom 14. September 1969[^4] für Schäden, die einer Person während der Tätigkeit für eine Partnerorganisation anlässlich einer ausserordentlichen Lage entstanden sind.
+<sup>3</sup> Besteht keine Versicherungsdeckung, haftet der Kanton gemäss §§ 8–10 des Haftungsgesetzes vom 14. September 1969[^5] für Schäden, die einer Person während der Tätigkeit für eine Partnerorganisation anlässlich einer ausserordentlichen Lage entstanden sind.
 
-<sup>4</sup> Das Verfahren richtet sich nach dem Haftungsgesetz[^4].
+<sup>4</sup> Das Verfahren richtet sich nach dem Haftungsgesetz[^5].
 
 ###### § 27 Haftung der Verursacher
 
@@ -264,5 +266,6 @@ Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Be
 
 [^1]: OS 63, 297. Inkrafttreten: 1. Juli 2008.
 [^2]: ABl 2007, 766.
-[^3]: SR 519.7.
-[^4]: LS 170.1.
+[^3]: Fassung gemäss G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
+[^4]: Eingefügt durch G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
+[^5]: LS 170.1.
