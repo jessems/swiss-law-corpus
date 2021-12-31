@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Gas"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207340/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gebührentarif der IWB Industrielle Werke Basel betreffend Gas
 
 1)
 
-Vom 6. September 2010 (Stand 1. Juli 2021)
+Vom 6. September 2010 (Stand 1. Januar 2022)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -32,7 +32,7 @@ nicht aber für die Raumheizung einsetzen, gilt ein Kleinbezugstarif nach Massga
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem festen
 Grundpreis pro Zähler. Es gilt:
 a) 3)
-Einheitspreis = 18,60 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss
+Einheitspreis = 20,60 Rp./kWh, zuzüglich der jeweils geltenden CO 2-Abgabe gemäss
 Bundesgesetz über die Reduktion der CO 2-Emissionen (CO2-Gesetz) vom 23. Dezember
 2011;
 b) 4)
@@ -57,13 +57,13 @@ der folgenden Absätze 2 und 3. Vorbehalten bleibt die Verrechnung nach § 3.
 Der Energiepreis ist abhängig von der Jahresarbeit in Kilowattstunden. Er besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der Netzbelastung der
 angeschlossenen Apparate richtet. Es gilt: 6)
 a) 7)
-Einheitspreis 0 bis < 99'999 kWh/Jahr = 6,65 Rp./kWh, zuzüglich der jeweils geltenden
+Einheitspreis 0 bis < 99'999 kWh/Jahr = 8,65 Rp./kWh, zuzüglich der jeweils geltenden
 CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011;
 8)
 b)
 Grundpreis 0 bis < 99'999 kWh/Jahr = 11,50 Fr./kW/Jahr, im Minimum 180 Fr./Jahr;
 c) 9)
-Einheitspreis 100'000 bis 499'999 kWh/Jahr = 6,30 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom
+Einheitspreis 100'000 bis 499'999 kWh/Jahr = 8,30 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom
 23. Dezember 2011;
 10)
 d)
@@ -84,13 +84,13 @@ Jahr;
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
 Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
 Fassung vom 20. Juni 2018, in Kraft seit 1. Oktober 2018 (KB 01.09.2018. Übergangsbestimmung siehe Anhang 2)
+Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
 Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
 Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 
 1
@@ -103,8 +103,8 @@ f) 12)
 
 772.530
 
-Einheitspreis ab 500'000 kWh/Jahr = 6,00 Rp./kWh, zuzüglich der jeweils geltenden
-CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 23. Dezember 2011;
+Einheitspreis ab 500'000 kWh/Jahr = 8,00 Rp./kWh, zuzüglich der jeweils geltenden
+CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO 2-Emissionen vom 23. Dezember 2011;
 Grundpreis ab 500'000 kWh/Jahr = 17,50 Fr./kW/Jahr, im Minimum 2'160 Fr./Jahr.
 
 Der Einheitspreis reduziert sich um 0,4 Rp./kWh, falls vom Wahlrecht gemäss § 2 bis Abs. 1 lit. b) Gebrauch gemacht wird. 13)
@@ -175,7 +175,7 @@ Es wird zusätzlich eine Konzessionsgebühr gemäss § 30 Abs. 3 IWB-Gesetz erho
 19)
 20)
 
-Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
+Fassung vom 3. Dezember 2021, in Kraft seit 1. Januar 2022 (KB 15.12.2021)
 Fassung vom 11. Februar 2021, in Kraft seit 1. Juli 2021 (KB 23.06.2021)
 § 2 Abs. 3: Ziff. IV des VR-Beschlusses der IWB vom 24. 6. 2016 enthält folgende Übergangsbestimmung: Dieser Tarif sowie die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 sind beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat September 2016 folgt, anzu wenden.
 § 2bis eingefügt durch VR-Beschluss der IWB vom 1. 3. 2015 (wirksam seit 1. 4. 2015, publiziert am 9. 4. 2015). Ziff. II dieses Beschlusses ent hält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der Abrechnungsperiode, die auf den Rechnungsmonat März 2015 folgt, an zuwenden. Die Bestimmungen gemäss § 1 Abs. 3 und § 2 Abs. 3 gelten ab Beginn der Abrechnungsperiode, die auf den Rechnungsmonat April
