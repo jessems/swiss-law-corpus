@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.12"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie 2"
 lang: "de"
-version: "2021-12-08"
-source: "https://www.lexfind.ch/tolv/211063/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33641"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie 2 (Covid-19 Vo BL 2)
-Vom 18. November 2021 (Stand 8. Dezember 2021)
+Vom 18. November 2021 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -101,10 +101,11 @@ In Innenräumen aller öffentlichen und privaten Schulen sind alle Personen
 verpflichtet, eine Gesichtsmaske zu tragen.
 2
 Von der Maskenpflicht ausgenommen sind:
-a.
-Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser wenn sie eine Mehrjahrgangsklasse mit Schülerinnen und
-Schülern der 5. oder 6. Primarschule besuchen;
+a. * Schülerinnen und Schüler des Kindergartens;
 b. * …
+c.
+Personen, die nachweisen können, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Gesichtsmasken tragen können.
 4) SR 818.101.26
 5) SR 818.102.2
 
@@ -115,21 +116,17 @@ GS 2021.100
 961.12
 
 3
-c.
-
-Personen, die nachweisen können, dass sie aus besonderen Gründen,
-insbesondere medizinischen, keine Gesichtsmasken tragen können.
 3
+
 Weitere Ausnahmen können in kantonalen Schutzkonzepten geregelt werden.
 4
-Für Schülerinnen und Schüler ab der 1. Primarschulklasse gilt eine Maskenempfehlung.
+…*
 § 3abis * Maskenpflicht in Einrichtungen der Kinderbetreuung
 1
 In Innenräumen aller staatlichen und privaten Einrichtungen der Kinderbetreuung (Kindertagesstätten, schulergänzende Kinderbetreuung, Kinder- und Jugendheime) sind alle Personen verpflichtet, eine Gesichtsmaske zu tragen.
 2
 Davon ausgenommen sind:
-a.
-Kinder bis und mit 4. Primarschulklasse;
+a. * Kinder bis und mit 4. Primarschulklasse; Abs. 2bis bleibt vorbehalten;
 b.
 Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können;
@@ -141,6 +138,11 @@ gut dokumentierte Ausnahmen in Kindertagesstätten, in der schulergänzenden Kin
 e.
 Kinder und Jugendliche ab der 5. Primarschulklasse und Erwachsene bei
 Mahlzeiten, sobald sie am Sitzplatz sind.
+2bis
+In der schulnahen Tagesbetreuung sowie für Schülerinnen- und Schülergruppen in Kindertagesstätten gilt eine Maskentragpflicht ab der 1. Primarklasse. *
+2ter
+Für die Kinder der 1.–4. Primarklasse, die nicht zum Tragen einer Maske in
+der Kinderbetreuung verpflichtet sind, gilt eine Maskenempfehlung. *
 3
 Die Bildungs-, Kultur- und Sportdirektion kann weiterführende Eckwerte für
 die Schutzkonzepte der Einrichtungen der Kinderbetreuung festlegen.
@@ -161,7 +163,6 @@ Alters- und Pflegeheime;
 c. * Heime, Tages- und Werkstätten der Behindertenhilfe mit Schwerpunkt in
 der Behandlungspflege oder in der Betreuung von besonders gefährdeten
 Personen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.100
@@ -181,14 +182,41 @@ Testpflicht vorsehen. *
 3
 Die Leitung der Einrichtung bestimmt die Mitarbeitenden, welche unter die
 Testpflicht gemäss Abs. 1 fallen, und regelt die Einzelheiten.
-§ 5
-Strafbestimmung
+§ 4a *
+Testpflicht an Schulen
 1
-Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss
-Art. 83 Abs. 1 Bst. j des Epidemiengesetzes2) mit Busse bestraft.
+Die Schülerinnen und Schüler bzw. Lernenden und alle Mitarbeitenden der öffentlichen Schulen mit Ausnahme der Musikschulen, welche direkten Kontakt
+zu den Schülerinnen und Schülern haben, sind verpflichtet, sich einmal wöchentlich im Rahmen des Breiten Testens Baselland auf Sars-Cov-2 testen zu
+lassen.
+2
+Von der Testpflicht gemäss Abs. 1 ausgenommen sind Schülerinnen und
+Schüler sowie Mitarbeitende, die in den letzten 3 Monaten positiv auf eine
+Sars-Cov-2 Infektion getestet worden sind.
+3
+Die Schulleitung kann weitere Ausnahmen bewilligen.
+4
+Schülerinnen und Schüler bzw. Lernende, welche an den wöchentlichen
+Tests nicht teilnehmen, begeben sich sofort in Quarantäne, wenn bei einer Reihenuntersuchung in ihrem oder seinem Umfeld eine Infektion mit Sars-Cov-2
+festgestellt wird. Ausgenommen sind Personen, die gemäss Abs. 2 von der
+Testpflicht ausgenommen sind.
+5
+Die Quarantäne nach Abs. 4 kann nach Vorlegen eines negativen Tests aufgehoben werden.
+§ 4b *
 
+Wiederaufnahme Schulbetrieb an den Volksschulen und den
+Musikschulen nach den Weihnachtsferien 2021/22
+1
+Alle Schülerinnen und Schüler sowie Lehrpersonen der Volksschulen nehmen
+in der 1. Woche nach den Weihnachtsferien 2021/22 am ordentlichen repetitiven Test im Rahmen des Breiten Testen Baselland teil.
+2
+Der Präsenzunterricht startet nach Vorliegen des Testresultats. Bis dahin findet Fernunterricht statt.
+3
+An den Musikschulen findet in der 1. Woche Fernunterricht statt. Der Präsenzunterricht startet ab dem 10. Januar 2022.
+4
+Schülerinnen und Schüler, welche am Test der 1. Woche nach den Weihnachtsferien nicht teilnehmen, begeben sich ab dem ersten Schultag (3. Janu ar 2022) für 10 Tage in Quarantäne.
+5
+Die Quarantäne nach Abs. 4 kann nach Vorlegen eines negativen Tests aufgehoben werden.
 1) SR 818.102.2
-2) SR 818.101
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -197,6 +225,25 @@ GS 2021.100
 961.12
 
 5
+6
+
+Die Bildungs-, Kultur- und Sportdirektion regelt die Einzelheiten.
+
+§ 5
+Strafbestimmung
+1
+Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss
+Art. 83 Abs. 1 Bst. j des Epidemiengesetzes1) mit Busse bestraft.
+
+1) SR 818.101
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.100
+
+961.12
+
+6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -409,13 +456,83 @@ aufgehoben
 
 GS 2021.108
 
+14.12.2021
+
+01.01.2022
+
+§ 3a Abs. 2, lit. a.
+
+geändert
+
+GS 2021.113
+
+14.12.2021
+
+01.01.2022
+
+§ 3a Abs. 4
+
+aufgehoben
+
+GS 2021.113
+
+14.12.2021
+
+01.01.2022
+
+§ 3abis Abs. 2, lit. a.
+
+geändert
+
+GS 2021.113
+
+14.12.2021
+
+01.01.2022
+
+§ 3abis Abs. 2bis
+
+eingefügt
+
+GS 2021.113
+
+14.12.2021
+
+01.01.2022
+
+§ 3abis Abs. 2ter
+
+eingefügt
+
+GS 2021.113
+
+14.12.2021
+
+01.01.2022
+
+§ 4a
+
+eingefügt
+
+GS 2021.113
+
+14.12.2021
+
+01.01.2022
+
+§ 4b
+
+eingefügt
+
+GS 2021.113
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.100
 
 961.12
 
-6
+7
 
 Änderungstabelle - Nach Artikel
 Element
@@ -548,6 +665,16 @@ eingefügt
 
 GS 2021.103
 
+§ 3a Abs. 2, lit. a.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.113
+
 § 3a Abs. 2, lit. b.
 
 07.12.2021
@@ -558,6 +685,16 @@ aufgehoben
 
 GS 2021.108
 
+§ 3a Abs. 4
+
+14.12.2021
+
+01.01.2022
+
+aufgehoben
+
+GS 2021.113
+
 § 3abis
 
 07.12.2021
@@ -567,6 +704,36 @@ GS 2021.108
 eingefügt
 
 GS 2021.108
+
+§ 3abis Abs. 2, lit. a.
+
+14.12.2021
+
+01.01.2022
+
+geändert
+
+GS 2021.113
+
+§ 3abis Abs. 2bis
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.113
+
+§ 3abis Abs. 2ter
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.113
 
 § 3b
 
@@ -627,6 +794,26 @@ GS 2021.103
 eingefügt
 
 GS 2021.103
+
+§ 4a
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.113
+
+§ 4b
+
+14.12.2021
+
+01.01.2022
+
+eingefügt
+
+GS 2021.113
 
 * Änderungstabellen am Schluss des Erlasses
 
