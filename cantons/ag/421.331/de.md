@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2756/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/3717/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen s
 
 (V Förderung bei besonderen schulischen Bedürfnissen)
 
-Vom 28.06.2000 (Stand 01.01.2020)
+Vom 28.06.2000 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -107,7 +107,7 @@ beschliesst:
 
 ###### § 17 Kurse in heimatlicher Sprache und Kultur
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport vermittelt zwischen Schulpflegen, Konsulaten und Elternvereinigungen Kurse in heimatlicher Sprache und Kultur.
+<sup>1</sup> Das Departement Bildung, Kultur und Sport vermittelt zwischen Gemeinderäten, Konsulaten und Elternvereinigungen Kurse in heimatlicher Sprache und Kultur. \*
 
 <sup>2</sup> Die Kurse werden durch Konsulate und Elternvereinigungen organisiert und können nach Bedarf bis zu 4 Unterrichtsstunden pro Woche umfassen. Die zuständigen Stellen und Behörden fördern durch eine angemessene Stundenplangestaltung, durch allfällige Dispensationen und durch unentgeltliche Überlassung von Schulraum und Verbrauchsmaterialien die Integration dieser Kurse in die bestehende Schulorganisation. \*
 
@@ -123,9 +123,9 @@ beschliesst:
 
 ###### § 20 Förderung \*
 
-<sup>1</sup> Die Schule hat dafür zu sorgen, dass die Förderung von Schülerinnen und Schülern mit herausragenden Fähigkeiten, hohem Engagement und hoher Kreativität in erster Linie innerhalb der bestehenden Schulorganisation sichergestellt ist. \*
+<sup>1</sup> Der Gemeinderat hat dafür zu sorgen, dass die Begabungsförderung in erster Linie innerhalb der bestehenden Schulorganisation und mit den zur Verfügung stehenden Mitteln vor Ort sichergestellt ist. \*
 
-<sup>2</sup> Sie kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten. \*
+<sup>2</sup> Er kann Schülerinnen und Schülern mit besonderen Begabungen den Besuch von Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten. \*
 
 <sup>3</sup> … \*
 
@@ -187,13 +187,13 @@ beschliesst:
 
 ###### § 34b \* Zuweisung
 
-<sup>1</sup> Die Schulpflege am Herkunftsort der betreffenden Schülerin beziehungsweise des betreffenden Schülers entscheidet aufgrund folgender Unterlagen über die Zuweisung:
+<sup>1</sup> Der Gemeinderat am Herkunftsort der betreffenden Schülerin beziehungsweise des betreffenden Schülers entscheidet aufgrund folgender Unterlagen über die Zuweisung: \*
 
 - a) Gesamtbericht der Schulleitung und der Klassenlehrperson zur aktuellen Lage mit einer Liste der bisher getroffenen Massnahmen, mit den laufenden oder geplanten therapeutischen oder medizinischen Behandlungen, mit den erzielten Wirkungen und mit einer Absichtserklärung zur Wiederaufnahme;
 - b) Bericht des Schulpsychologischen Dienstes zu den Auffälligkeiten, zu den möglichen Ursachen und zum Veränderungspotential;
 - c) schriftliche Erklärung der Eltern zur Kooperationsbereitschaft und Übernahme eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule.
 
-<sup>2</sup> Sie hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen. \*
+<sup>2</sup> Er hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen. \*
 
 ###### § 34c \* Organisation
 
@@ -350,6 +350,11 @@ Pfirter
 | 20.03.2019 | 01.01.2020 | § 26 | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 26a | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 26b | eingefügt | 2019/6-01 |
+| 07.04.2021 | 01.01.2022 | § 17 Abs. 1 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 20 Abs. 1 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 20 Abs. 2 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 34b Abs. 1 | geändert | 2021/12-18 |
+| 07.04.2021 | 01.01.2022 | § 34b Abs. 2 | geändert | 2021/12-18 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -424,6 +429,7 @@ Pfirter
 | § 16 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 16 Abs. 3 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
 | § 16 Abs. 4 | 02.11.2016 | 01.08.2017 | eingefügt | 2017/5-13 |
+| § 17 Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 17 Abs. 2 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 17 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 18 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
@@ -432,7 +438,9 @@ Pfirter
 | § 19 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 20 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
 | § 20 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 20 Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 20 Abs. 2 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 20 Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 20 Abs. 3 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 21 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 22 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
@@ -462,7 +470,9 @@ Pfirter
 | Titel 6<sup>bis</sup> | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34a | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34b | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
+| § 34b Abs. 1 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 34b Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-31 |
+| § 34b Abs. 2 | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 34c | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34d | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
 | § 34e | 20.11.2013 | 01.08.2014 | eingefügt | 2014/3-07 |
