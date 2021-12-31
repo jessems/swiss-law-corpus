@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3379/show_as_json"
+version: "2022-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/3860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2019)
+vom 12.12.2000 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^3],
+gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^3],
 
 auf Antrag des Finanzdepartementes, \*
 
@@ -31,9 +31,9 @@ beschliesst:
 
 ###### § 1 Handänderung
 
-<sup>1</sup> Massgebend für die Zurechnung eines Grundstücks bei einer Handänderung ist der Zeitpunkt des tatsächlichen Übergangs von Nutzen und Schaden, sofern der Kaufvertrag vor diesem Datum abgeschlossen worden ist.
+<sup>1</sup> Massgebend für die Zurechnung eines Grundstücks bei einer Handänderung ist der Zeitpunkt des tatsächlichen Übergangs von Nutzen und Schaden, sofern der Eintrag ins Grundbuch (Tagebuch) vor diesem Datum liegt. \*
 
-<sup>2</sup> Ist der Übergang von Nutzen und Schaden auf einen vor dem Vertragsabschluss liegenden Zeitpunkt vereinbart, ist für die Zurechnung der Zeitpunkt des Kaufvertragsabschlusses massgebend.
+<sup>2</sup> Ist der Übergang von Nutzen und Schaden auf einen vor dem Grundbucheintrag (Tagebuch) liegenden Zeitpunkt vereinbart, ist für die Zurechnung der Zeitpunkt des Grundbucheintrags (Tagebuch) massgebend. \*
 
 <sup>3</sup> Für die Zurechnung von Grundstücken bei Handänderungen im Rahmen von Umstrukturierungen (§§ 26 und 75 StG) gelten die Vollzugsbestimmungen der direkten Bundessteuer sinngemäss. \*
 
@@ -83,16 +83,17 @@ beschliesst:
 
 <sup>1</sup> Leistungen, die der Arbeitgeber oder die Arbeitgeberin einer unselbständigerwerbenden Person nach deren Tod noch erbringt (Gehalt usw.), sind bei der Person, die diese Leistungen erhält, als steuerpflichtiges Einkommen zu erfassen.
 
-###### § 8a \* Geldspielgewinne
+###### § 8a \* …
 
-<sup>1</sup> Steuerfrei sind nur
+###### § 8b \* Herabsetzung des Mietwertes
 
-- a. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017[^5] (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen,
-- b. die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
-- c. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
-- d. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
+<sup>1</sup> Der steuerbare Mietwert einer Liegenschaft, die eine steuerpflichtige Person an ihrem Wohnsitz dauernd selbst bewohnt, wird auf Antrag herabgesetzt, soweit er 25 Prozent der Bruttoeinkünfte (Einkünfte vor Abzügen gemäss Steuerveranlagung) ohne den Mietwert übersteigt und bei Alleinstehenden unter 19 400 Franken (27 700 Fr. Marktmiete) sowie bei Personen, denen der Tarif gemäss § 57 Absatz 2 StG zusteht, unter 27 200 Franken (38 900 Fr. Marktmiete) liegt. Der steuerbare Mietwert beträgt mindestens 60 Prozent der mittleren Marktmiete.
 
-<sup>2</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Absatz 1b–d steuerfrei sind, werden fünf Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Absatz 1b werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken, abgezogen.
+<sup>2</sup> Die Herabsetzung des Mietwertes entfällt, sofern das steuerbare Vermögen bei Alleinstehenden 55 000 Franken und bei Personen, denen der Tarif gemäss § 57 Absatz 2 StG zusteht, 110 000 Franken übersteigt
+
+<sup>3</sup> Die Herabsetzung des Mietwertes wird jedoch auch gewährt, wenn das steuerbare Vermögen die in Absatz 2 genannten Beträge übersteigt, sofern der Steuerwert des am Wohnsitz dauernd selbstgenutzten Wohneigentums 75 Prozent des Steuerwertes aller Vermögenswerte (Aktiven vor Abzug der Schulden) gemäss Steuerveranlagung übersteigt.
+
+<sup>4</sup> Die Pauschale der Liegenschaftsunterhaltskosten wird vom herabgesetzten steuerbaren Mietwert berechnet.
 
 ###### § 9 Unterhaltsbeiträge
 
@@ -113,7 +114,7 @@ beschliesst:
 
 ###### § 11 Berufskosten
 
-<sup>1</sup> Für den Abzug der Berufskosten gelten die Bestimmungen der Verordnung über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer und der Expatriates-Verordnung[^6] sinngemäss.
+<sup>1</sup> Für den Abzug der Berufskosten gelten die Bestimmungen der Verordnung über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer und der Expatriates-Verordnung[^5] sinngemäss.
 
 <sup>2</sup> Das Finanzdepartement berücksichtigt bei der Festlegung der Pauschalansätze die Pauschalansätze der direkten Bundessteuer.
 
@@ -135,7 +136,7 @@ beschliesst:
 
 ###### § 12a \* Behinderungsbedingte Kosten
 
-<sup>1</sup> Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im Sinne des Behindertengleichstellungsgesetzes[^7] entstehen, soweit sie nicht durch Dritte getragen werden.
+<sup>1</sup> Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im Sinne des Behindertengleichstellungsgesetzes[^6] entstehen, soweit sie nicht durch Dritte getragen werden.
 
 <sup>2</sup> Das Finanzdepartement erlässt Richtlinien zu den behinderungsbedingten Kosten unter Berücksichtigung der entsprechenden Vollzugsbestimmungen des Bundesrechts.
 
@@ -207,9 +208,9 @@ beschliesst:
 
 <sup>1</sup> Ein Anspruch auf Steuerbefreiung besteht nur unter der Voraussetzung, dass Gewinn und Kapital, das den in § 70 Absatz 1e–i StG umschriebenen Zwecken gewidmet ist, auch tatsächlich bereitgestellt und bestimmungsgemäss verwendet wird.
 
-###### § 22 Beteiligungs- und Holdinggesellschaften
+###### § 22 Beteiligungsgesellschaften \*
 
-<sup>1</sup> Für die Bewertung der Beteiligungen nach § 82 Absatz 1 und § 85 Absatz 1 StG gilt § 47 StG sinngemäss.
+<sup>1</sup> Für die Bewertung der Beteiligungen nach § 82 Absatz 1 StG gilt § 47 StG sinngemäss. \*
 
 <sup>2</sup> ... \*
 
@@ -288,7 +289,7 @@ beschliesst:
 
 ###### § 32
 
-<sup>1</sup> Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^8] sinngemäss.
+<sup>1</sup> Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer[^7] sinngemäss.
 
 ## 1.6 Bezug
 
@@ -357,7 +358,7 @@ beschliesst:
 
 ###### § 42 Erlassentscheid
 
-<sup>1</sup> Bei Behandlung von Erlassgesuchen sind das Bundesgesetz über die direkte Bundessteuer (DBG)[^9] und die Verordnung des EFD über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung)[^10] sinngemäss anzuwenden. \*
+<sup>1</sup> Bei Behandlung von Erlassgesuchen sind das Bundesgesetz über die direkte Bundessteuer (DBG)[^8] und die Verordnung des EFD über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung)[^9] sinngemäss anzuwenden. \*
 
 <sup>2</sup> Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusprechen.
 
@@ -437,27 +438,27 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^11],
-- b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990[^12],
-- c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992[^13],
-- d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975[^14],
-- e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961[^15],
-- f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom 9. September 1986[^16],
-- g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[^17].
+- a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^10],
+- b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990[^11],
+- c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992[^12],
+- d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975[^13],
+- e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961[^14],
+- f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom 9. September 1986[^15],
+- g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[^16].
 
 ###### § 53 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^18] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^17] geändert:
 
-- a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^19],
-- b. Verordnung zum Stipendiengesetz vom 4. September 1992[^20],
-- c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967[^21],
-- d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908[^22],
-- e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^23],
-- f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^24],
-- g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^25],
-- h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^26],
-- i. Sozialhilfeverordnung vom 13. Juli 1990[^27].
+- a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^18],
+- b. Verordnung zum Stipendiengesetz vom 4. September 1992[^19],
+- c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967[^20],
+- d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908[^21],
+- e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^22],
+- f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^23],
+- g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^24],
+- h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^25],
+- i. Sozialhilfeverordnung vom 13. Juli 1990[^26].
 
 ## 3.2 … \*
 
@@ -477,11 +478,16 @@ G 2000 430
 |---|---|---|---|---|
 | Erlass | 12.12.2000 | 01.01.2001 | Erstfassung | G 2000 430 |
 | Ingress | 18.11.2008 | 01.01.2009 | geändert | G 2008 409 |
+| Ingress | 28.09.2021 | 01.01.2022 | geändert | G 2021-065 |
+| § 1 Abs. 1 | 28.09.2021 | 01.01.2022 | geändert | G 2021-065 |
+| § 1 Abs. 2 | 28.09.2021 | 01.01.2022 | geändert | G 2021-065 |
 | § 1 Abs. 3 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
 | § 4 Abs. 2 | 18.11.2008 | 01.01.2009 | geändert | G 2008 409 |
 | § 5 | 18.11.2008 | 01.01.2009 | aufgehoben | G 2008 409 |
 | § 7 Abs. 2 | 18.12.2018 | 01.01.2019 | geändert | G 2018-103 |
 | § 8a | 18.12.2018 | 01.01.2019 | eingefügt | G 2018-103 |
+| § 8a | 28.09.2021 | 01.01.2022 | aufgehoben | G 2021-065 |
+| § 8b | 28.09.2021 | 01.01.2022 | eingefügt | G 2021-065 |
 | § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | G 2012 321 |
 | § 10 Abs. 4 | 27.11.2012 | 01.01.2013 | geändert | G 2012 321 |
 | § 12 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
@@ -505,6 +511,8 @@ G 2000 430
 | § 20b | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
 | § 20b | 03.03.2015 | 01.01.2016 | aufgehoben | G 2015 89 |
 | § 20b Abs. 2 | 27.10.2009 | 01.01.2009 | geändert | G 2009 339 |
+| § 22 | 28.09.2021 | 01.01.2022 | Titel geändert | G 2021-065 |
+| § 22 Abs. 1 | 28.09.2021 | 01.01.2022 | geändert | G 2021-065 |
 | § 22 Abs. 2 | 27.10.2009 | 01.01.2011 | aufgehoben | G 2009 339 |
 | § 24 | 07.12.2004 | 01.01.2005 | geändert | G 2004 580 |
 | § 24 Abs. 2 | 18.11.2008 | 01.01.2009 | aufgehoben | G 2008 409 |
@@ -586,31 +594,37 @@ G 2000 430
 | 18.12.2018 | 01.01.2019 | § 14a | aufgehoben | G 2018-103 |
 | 18.12.2018 | 01.01.2019 | § 36a Abs. 1 | geändert | G 2018-103 |
 | 18.12.2018 | 01.01.2019 | § 42 Abs. 1 | geändert | G 2018-103 |
+| 28.09.2021 | 01.01.2022 | Ingress | geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 1 Abs. 2 | geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 8a | aufgehoben | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 8b | eingefügt | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 22 | Titel geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 22 Abs. 1 | geändert | G 2021-065 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
 [^3]: SRL Nr. 647
 [^4]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 25, 26, 31 und 41 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
-[^5]: SR 935.51; BBl 2017 6245
-[^6]: SR 642.118.3
-[^7]: SR 151.3
-[^8]: SR 642.113
-[^9]: SR 642.11
-[^10]: SR 642.121
-[^11]: G 1986 161 (SRL Nr. 620a)
-[^12]: G 1990 508 (SRL Nr. 620b)
-[^13]: G 1992 298 (SRL Nr. 620c)
-[^14]: G 1975 58 (SRL Nr. 621)
-[^15]: V XVI 140 (SRL Nr. 623)
-[^16]: G 1986 154 (SRL Nr. 647a)
-[^17]: V XIV 900 (SRL Nr. 661)
-[^18]: Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
-[^19]: SRL Nr. 210
-[^20]: SRL Nr. 575a
-[^21]: SRL Nr. 627
-[^22]: SRL Nr. 631
-[^23]: SRL Nr. 665
-[^24]: SRL Nr. 688
-[^25]: SRL Nr. 866a
-[^26]: SRL Nr. 875
-[^27]: SRL Nr. 892a
+[^5]: SR 642.118.3
+[^6]: SR 151.3
+[^7]: SR 642.113
+[^8]: SR 642.11
+[^9]: SR 642.121
+[^10]: G 1986 161 (SRL Nr. 620a)
+[^11]: G 1990 508 (SRL Nr. 620b)
+[^12]: G 1992 298 (SRL Nr. 620c)
+[^13]: G 1975 58 (SRL Nr. 621)
+[^14]: V XVI 140 (SRL Nr. 623)
+[^15]: G 1986 154 (SRL Nr. 647a)
+[^16]: V XIV 900 (SRL Nr. 661)
+[^17]: Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet.
+[^18]: SRL Nr. 210
+[^19]: SRL Nr. 575a
+[^20]: SRL Nr. 627
+[^21]: SRL Nr. 631
+[^22]: SRL Nr. 665
+[^23]: SRL Nr. 688
+[^24]: SRL Nr. 866a
+[^25]: SRL Nr. 875
+[^26]: SRL Nr. 892a
