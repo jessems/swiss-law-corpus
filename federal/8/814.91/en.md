@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Federal Act of 21 March 2003 on Non-Human Gene Technology (Gene Technology Act, GTA)"
 short: "GTA"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20180101/en/xml/fedlex-data-admin-ch-eli-cc-2003-705-20180101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act<br>on Non-Human Gene Technology
 
 (Gene Technology Act, GTA)
 
-of 21 March 2003 (Status as of 1 January 2018)
+of 21 March 2003 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on Articles 74 paragraph 1, 104 paragraphs 2 and 3 letter b, 118 paragraph 2 letter a and 120 paragraph 2 of the Federal Constitution[^1],[^2]<br>in implementation of the Convention of 5 June 1992[^3] on Biological Diversity and the Cartagena Protocol of 29 January 2000[^4] on Biosafety to the Convention on Biodiversity,<br>and having considered the Dispatch of the Federal Council dated 1 March 2000[^5]<br>and the Report of the Council of States’ Committee for Science, Education and Culture dated 30 April 2001[^6] [^7]
+based on Articles 74 paragraph 1, 104 paragraphs 2 and 3 letter b, 118 paragraph 2 letter a and 120 paragraph 2 of the Federal Constitution[^1],[^2] <br>in implementation of the Convention of 5 June 1992[^3] on Biological Diversity and the Cartagena Protocol of 29 January 2000[^4] on Biosafety to the Convention on Biodiversity, <br>and having considered the Dispatch of the Federal Council dated 1 March 2000[^5] <br>and the Report of the Council of States’ Committee for Science, Education and Culture dated 30 April 2001[^6],[^7]
 
 decrees:
 
@@ -175,7 +175,7 @@ The Federal Council determines the requirements and the procedure. In particular
 
 <sup>2</sup> Authorised persons must voluntarily inform the authorising authority of new findings that could lead to a re-evaluation of hazards or harm as soon as they become aware of these findings.
 
-###### Art. 14 Exceptions to the notification or authorisation requirement; <br>self-supervision
+###### Art. 14 Exceptions to the notification or authorisation requirement; self‑supervision
 
 <sup>1</sup> The Federal Council may simplify the requirement to notify or obtain authorisation or may grant exemptions if, according to the current state of knowledge or experience, a violation of the principles of Articles 6–9 can be excluded.
 
@@ -204,7 +204,7 @@ Any person putting organisms into circulation must:
 
 ###### Art. 17 Labelling
 
-<sup>1</sup> Any person putting genetically modified organisms into circulation must label them as such for the benefit of the recipient, in order to ensure freedom of choice for the consumer under Article 7 and to prevent product fraud. The labelling must contain the words “genetically modified”. The Federal Council determines the details.
+<sup>1</sup> Any person putting genetically modified organisms into circulation must label them as such for the benefit of the recipient, in order to ensure freedom of choice for the consumer under Article 7 and to prevent product fraud. The labelling must contain the words «genetically modified». The Federal Council determines the details.
 
 <sup>2</sup> The Federal Council lays down threshold values below which labelling is unnecessary for mixtures, articles and products that unintentionally contain traces of genetically modified organisms.
 
@@ -278,13 +278,13 @@ It advises:
 - a. the Federal Council on enacting regulations;
 - b. federal and cantonal authorities on enforcement. In particular, it issues statements on authorisation applications or planned research of fundamental or exemplary significance; for this purpose it may view documents, request information and consult further experts.
 
-<sup>4</sup> <sup></sup>It collaborates with other federal and cantonal committees concerned with issues of biotechnology.
+<sup>4</sup> It collaborates with other federal and cantonal committees concerned with issues of biotechnology.
 
 <sup>5</sup> It engages in public dialogue on ethical issues of biotechnology, and makes periodic reports to the Federal Council about its activities.
 
 ###### Art. 24 Duty to provide information; confidentiality
 
-<sup>1</sup> <sup></sup>Every person is obliged to provide the information required for enforcement to the authorities and if necessary to carry out or permit inquiries.
+<sup>1</sup> Every person is obliged to provide the information required for enforcement to the authorities and if necessary to carry out or permit inquiries.
 
 <sup>2</sup> The Federal Council may require registers with data about the type, quantity and evaluation of genetically modified organisms to be kept, stored and made available at the request of the authorities.
 
@@ -418,7 +418,7 @@ Any person who wilfully:
 - g.[^22] puts genetically modified organisms into circulation without labelling them as such for the recipient (Art. 17 para. 1);
 - h. violates the provisions on the labelling of products obtained from genetically modified organisms (Art. 17 para. 4);
 - i. puts genetically modified organisms into circulation and labels them as «not genetically modified» (Art. 17 para. 5);
-- j. violates special provisions on the handling of genetically modified organisms (Art. 19).
+- j. violates special provisions on the handling of genetically modified organisms (Art. 19);
 - [tab] is liable to a custodial sentence not exceeding three years or to a monetary penalty.[^23]
 
 <sup>2</sup> …[^24]
@@ -448,7 +448,9 @@ Resistance genes to antibiotics used in human and veterinary medicine may be use
 
 ###### Art. 37a[^27] Transitional period for putting genetically modified organisms into circulation
 
-No authorisations may be granted until 31 December 2021 for putting into circulation genetically modified plants and parts of plants, genetically modified seeds and other plant propagation material and genetically modified animals for agricultural, horticultural or silvicultural purposes.
+<sup>1</sup> No authorisations may be granted until 31 December 2021 for putting into circulation genetically modified plants and parts of plants, genetically modified seeds and other plant propagation material and genetically modified animals for agricultural, horticultural or silvicultural purposes.
+
+<sup>2</sup> The Federal Council shall submit draft legislation to the Federal Assembly by mid-2024 at the latest on a risk-based authorisation regime for plants, parts of plants, seeds and other plant propagation material for agricultural, horticultural or silvicultural purposes which have been cultivated using methods of new cultivation technologies, into which no transgenic genetic material has been inserted and which have a proven added value for agriculture, the environment or consumers compared with conventional cultivation methods.
 
 ###### Art. 38 Referendum and commencement
 
@@ -456,7 +458,7 @@ No authorisations may be granted until 31 December 2021 for putting into circula
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 January 2004[^28] <br>Annex No. 4 Art. 54 para. 2 second sentence: 1 August 2005[^29]<br>Annex No. 3 Art. 7*a*, 7*c* and 29 No. 1 let. a<sup>bis</sup> and a<sup>quater</sup>: 2 May 2006[^30]<br>the other articles in Annex No. 3: at a later date
+Commencement date: 1 January 2004[^28] <br>Annex No 4 Art. 54 para. 2 second sentence: 1 August 2005[^29]<br>Annex No 3 Art. 7*a*, 7*c* and 29 No 1 let. a<sup>bis</sup> and a<sup>quater</sup>: 2 May 2006[^30]<br>the other articles in Annex No 3: at a later date
 
 Annex
 
@@ -475,13 +477,13 @@ Annex
 [^7]: Amended by No I of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^8]: Inserted by No I of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^9]: SR 172.021
-[^10]: Expression in accordance with No I of the FA of 19 March 2010, in force since 1 Aug. 2010. (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the text.
+[^10]: Expression in accordance with No I of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the text.
 [^11]: SR 814.01
 [^12]: Amended by Art. 2 No 3 of the Federal Decree of 27 Sept. 2013 (Aarhus Convention), in force since 1 June 2014 (AS 2014 1021; BBl 2012 4323).
 [^13]: Inserted by No I of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 6667; BBl 2016 6521).
 [^14]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017, relates only to the French and Italian texts (AS 2016 689; BBl 2013 3729).
-[^15]: Amended by Annex No. 93 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^16]: The title of this administrative unit was modified by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (17Nov.2004(AS20044937).
+[^15]: Amended by Annex No 93 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^16]: The title of this administrative unit was modified by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 [^17]: Expression in accordance with No I of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the text.
 [^18]: SR 220
 [^19]: Amended by No I of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 6667; BBl 2016 6521).
@@ -492,8 +494,8 @@ Annex
 [^24]: Repealed by No I of the FA of 19 March 2010, with effect from 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^25]: Amended by No I of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^26]: Inserted by No I of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 6667; BBl 2016 6521).
-[^27]: Inserted by No I of the FA of 19 March 2010 AS 2010 3233; BBl 2009 5435). Amended by No I of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 6667; BBl 2016 6521).
-[^28]: Federal Council Decree of 19 Nov. 2003.
-[^29]: AS 2005 2601 2293
+[^27]: Inserted by No I of the FA of 19 March 2010 (AS 2010 3233; BBl 2009 5435). Amended by No I of the FA of 18 March 2022, in force since 1 Jan. 2022 (AS 2022 415; BBl 2021 1655).
+[^28]: FCD of 19 Nov. 2003.
+[^29]: AS 2005 2601, 2293
 [^30]: AS 2006 1425
 [^31]: The amendments may be consulted under AS 2003 4803.

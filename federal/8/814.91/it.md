@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)"
 short: "LIG"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2003-705-20180101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-it-xml-9.xml"
 format: "akn"
 ---
 
 814.91
 
-Legge federale<br>sull’ingegneria genetica nel settore non umano
+Legge federale <br>sull’ingegneria genetica nel settore non umano
 
 (Legge sull’ingegneria genetica, LIG)
 
-del 21 marzo 2003 (Stato 1° gennaio 2018) (Stato 1° gennaio 2018)
+del 21 marzo 2003 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 74 capoverso 1, 104 capoversi 2 e 3 lettera b, 118 capoverso 2<br>lettera a e 120 capoverso 2 della Costituzione federale[^1];[^2]<br>in esecuzione della Convenzione del 5 giugno 1992[^3] sulla diversità biologica<br>e del Protocollo di Cartagena del 29 gennaio 2000[^4] sulla biosicurezza relativo alla Convenzione sulla diversità biologica;<br>visto il messaggio del Consiglio federale del 1° marzo 2000[^5];<br>visto il rapporto del 30 aprile 2001[^6] della Commissione della scienza, dell’educazione e della cultura del Consiglio degli Stati,[^7]
+visti gli articoli 74 capoverso 1, 104 capoversi 2 e 3 lettera b, 118 capoverso 2 lettera a e 120 capoverso 2 della Costituzione federale[^1],[^2] <br>in esecuzione della Convenzione del 5 giugno 1992[^3] sulla diversità biologica <br>e del Protocollo di Cartagena del 29 gennaio 2000[^4] sulla biosicurezza relativo alla Convenzione sulla diversità biologica, <br>visto il messaggio del Consiglio federale del 1° marzo 2000[^5], <br>visto il rapporto del 30 aprile 2001[^6] della Commissione della scienza, dell’educazione e della cultura del Consiglio degli Stati,[^7]
 
 decreta:
 
@@ -447,9 +447,9 @@ I geni resistenti agli antibiotici impiegati nella medicina umana e veterinaria 
 
 ###### Art. 37a[^26] Periodo transitorio per la messa in commercio di organismi geneticamente modificati
 
-Fino al 31 dicembre 2021 non possono essere rilasciate autorizzazioni per la messa in commercio, per fini agricoli, orticoli o forestali, di piante e parti di piante geneticamente modificate, di sementi geneticamente modificate e di altro materiale vegetale di moltiplicazione geneticamente modificato, nonché di animali geneticamente modificati.
+<sup>1</sup> Fino al 31 dicembre 2025 non possono essere rilasciate autorizzazioni per la messa in commercio, per fini agricoli, orticoli o forestali, di piante e parti di piante geneticamente modificate, di sementi geneticamente modificate e di altro materiale vegetale di moltiplicazione geneticamente modificato, nonché di animali geneticamente modificati.
 
-###### Art. 38 Referendum ed entrata in vigore
+<sup>2</sup> Al più tardi entro la metà del 2024, il Consiglio federale sottopone all’Assemblea federale un disegno di legge volto a introdurre un regime di autorizzazione basato sui rischi applicabile a piante, parti di piante, sementi e altro materiale vegetale di moltiplicazione destinati all’impiego per fini agricoli, orticoli o forestali e ottenuti mediante nuove tecnologie di selezione senza inoculazione di materiale genetico transgenico, sempreché queste apportino per l’agricoltura, l’ambiente e i consumatori un valore aggiunto comprovato rispetto alle tecniche di selezione convenzionali.
 
 <sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
@@ -478,8 +478,8 @@ Allegato
 [^11]: RS 814.01
 [^12]: Nuovo testo giusta l’art. 2 n. 3 del DF del 27 set. 2013 (Convenzione di Aarhus), in vigore dal 1° giu. 2014 (RU 2014 1021; FF 2012 3841).
 [^13]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
-[^14]: Nuovo testo giusta il n. 33 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^15]: Nuovo testo giusta il n. 93 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^14]: Nuovo testo giusta l’all. n. 33 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^15]: Nuovo testo giusta l’all. n. 93 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764).
 [^16]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 [^17]: Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
 [^18]: Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
@@ -490,8 +490,8 @@ Allegato
 [^23]: Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 [^24]: Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 [^25]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
-[^26]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2010 3233; FF 2009 4721). Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 6667; FF 2016 5883).
+[^26]: Introdotto dal n. I della LF del 19 mar. 2010 (RU 2010 3233; FF 2009 4721). Nuovo testo giusta il n. I della LF del 18 mar. 2022, in vigore dal 1° gen. 2022 (RU 2022 415; FF 2021 1655).
 [^27]: DCF del 19 nov. 2003.
-[^28]: RU 2005 2601 2293
+[^28]: RU 2005 2601, 2293
 [^29]: RU 2006 1425
 [^30]: Le mod. possono essere consultate alla RU 2003 4803.
