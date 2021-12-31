@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Loi fédérale du 21 mars 2003 sur l'application du génie génétique au domaine non humain (Loi sur le génie génétique, LGG)"
 short: "LGG"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-705-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur l’application du génie génétique au domaine non humai
 
 (Loi sur le génie génétique, LGG)
 
-du 21 mars 2003 (Etat le 1<sup>er</sup> janvier 2018)
+du 21 mars 2003 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 74, al. 1, 104, al. 2 et 3, let. b, 118, al. 2, let. a, et 120, al. 2, de la Constitution[^1],[^2]<br>vu la Convention du 5 juin 1992 sur la diversité biologique[^3],<br>vu le Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la convention sur la diversité biologique[^4],<br>vu le message du 1<sup>er</sup> mars 2000 du Conseil fédéral[^5],<br>vu le rapport du 30 avril 2001 de la Commission de la science, de l’éducation et de la culture du Conseil des Etats[^6],[^7]
+vu les art. 74, al. 1, 104, al. 2 et 3, let. b, 118, al. 2, let. a, et 120, al. 2, de la Constitution[^1],[^2] <br>vu la Convention du 5 juin 1992 sur la diversité biologique[^3], <br>vu le Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la convention sur la diversité biologique[^4], <br>vu le message du 1<sup>er</sup> mars 2000 du Conseil fédéral[^5], <br>vu le rapport du 30 avril 2001 de la Commission de la science, de l’éducation et de la culture du Conseil des États[^6],[^7]
 
 arrête:
 
@@ -296,7 +296,7 @@ Elle conseille:
 
 <sup>2</sup> Les cantons communiquent à la Confédération les informations et les données disponibles qui sont importantes pour le monitoring environnemental.
 
-###### Art. 25 Emoluments
+###### Art. 25 Émoluments
 
 Le Conseil fédéral fixe le montant des émoluments perçus par les autorités fédérales pour l’exécution de la présente loi, et peut déterminer le cadre tarifaire des émoluments cantonaux. Il peut prévoir des dérogations.
 
@@ -418,9 +418,9 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 - i. met en circulation des organismes génétiquement modifiés en les désignant comme non génétiquement modifiés (art. 17, al. 5);
 - j. contrevient à des prescriptions spécifiques concernant l’utilisation d’organismes génétiquement modifiés (art. 19).
 
-<sup>2</sup> … [^23]
+<sup>2</sup> …[^23]
 
-<sup>3</sup> Si l’auteur de l’infraction agit par négligence, la peine est une peine pécuniaire de 180 jours-amende au plus. [^24]
+<sup>3</sup> Si l’auteur de l’infraction agit par négligence, la peine est une peine pécuniaire de 180 jours-amende au plus.[^24]
 
 ###### Art. 35a[^25] Mesures administratives
 
@@ -445,7 +445,9 @@ L’utilisation, dans le cadre de disséminations expérimentales, de gènes qui
 
 ###### Art. 37a[^26] Délai transitoire pour la mise en circulation d’organismes génétiquement modifiés
 
-Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2021 pour la mise en circulation, à des fins agricoles, horticoles ou forestières, de plantes et de parties de plantes génétiquement modifiées, de semences et d’autre matériel végétal de multiplication génétiquement modifiés, ou d’animaux génétiquement modifiés.
+<sup>1</sup> Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2025 pour la mise en circulation, à des fins agricoles, horticoles ou forestières, de plantes et de parties de plantes génétiquement modifiées, de semences et d’autre matériel végétal de multiplication génétiquement modifiés, ou d’animaux génétiquement modifiés.
+
+<sup>2</sup> Le Conseil fédéral soumet à l’Assemblée fédérale, d’ici à la fin du premier semestre 2024 au plus tard, un projet d’acte visant à instaurer un régime d’homologation fondé sur les risques applicable aux plantes, parties de plantes, semences et autre matériel végétal de multiplication destinés à être utilisés à des fins agricoles, horticoles ou forestières, obtenus au moyen des nouvelles techniques de sélection, auxquels aucun matériel génétique transgénique n’a été ajouté et qui, par rapport aux méthodes de sélection usuelles, offrent une réelle plus-value pour l’agriculture, l’environnement ou les consommateurs.
 
 ###### Art. 38 Référendum et entrée en vigueur
 
@@ -453,13 +455,7 @@ Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^27]
-
-Annexe ch. 4, art. 54 al. 2, 2<sup>e</sup> phrase: 1<sup>er</sup> août 2005[^28]
-
-Annexe ch. 3, art. 7*a*, 7*c* et 29, ch. 1, let. a<sup>bis</sup> et a<sup>quater</sup>: 2 mai 2006[^29]
-
-Les autres art.: ultérieurement
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^27]<br>Annexe ch. 4, art. 54 al. 2, 2<sup>e</sup> phrase: 1<sup>er</sup> août 2005[^28]<br>Annexe ch. 3, art. 7*a*, 7*c* et 29, ch. 1, let. a<sup>bis</sup> et a<sup>quater</sup>: 2 mai 2006[^29]<br>Les autres art.: ultérieurement
 
 Annexe
 
@@ -482,8 +478,8 @@ Annexe
 [^11]: RS 814.01
 [^12]: Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
 [^13]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
-[^14]: Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
-[^15]: Nouvelle teneur selon le ch. 93 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^14]: Nouvelle teneur selon l’annexe ch. 33 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
+[^15]: Nouvelle teneur selon l’annexe ch. 93 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197, 1069; FF 2001 4000).
 [^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^17]: Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout le texte.
 [^18]: Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
@@ -494,8 +490,8 @@ Annexe
 [^23]: Abrogé par le ch. I de la LF du 19 mars 2010, avec effet au 1er août 2010 (RO 2010 3233; FF 2009 4887).
 [^24]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
 [^25]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
-[^26]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6667; FF 2016 6301).
+[^26]: Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2022 (RO 2022 415; FF 2021 1655).
 [^27]: ACF du 19 nov. 2003
-[^28]: RO 2005 2601 2293
+[^28]: RO 2005 2601, 2293
 [^29]: RO 2006 1425
 [^30]: Les mod. peuvent être consultées au RO 2003 4803.
