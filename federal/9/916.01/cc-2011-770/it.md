@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20211201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° dicembre 2021)
+del 26 ottobre 2011 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185 <br>capoverso 3 della legge del 29 aprile 1998[^1] sull’agricoltura (LAgr); <br>visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione <br>del Governo e dell’Amministrazione; <br>visti gli articoli 15 capoverso 2 e 130 della legge del 18 marzo 2005[^3] sulle dogane; <br>visti gli articoli 4 capoverso 3 lettera c e 10 capoversi 1 e 3 della legge del <br>9 ottobre 1986[^4] sulla tariffa delle dogane,
+visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185 capoverso 3 della legge del 29 aprile 1998[^1] sull’agricoltura (LAgr);<br>visti gli articoli 15 capoverso 2 e 130 della legge del 18 marzo 2005[^2] sulle dogane;<br>visti gli articoli 4 capoverso 3 lettera c e 10 capoversi 1 e 3 della legge del <br>9 ottobre 1986[^3] sulla tariffa delle dogane,[^4]
 
 ordina:
 
@@ -329,7 +329,7 @@ L’UFAG calcola le aliquote di dazio per i prodotti di cui all’allegato 2 com
 
 <sup>3</sup> Se un’azienda di trasformazione non rispetta, per motivi qualitativi, i valori minimi di resa di cui all’articolo 30 capoverso 2, sulla differenza è percepita posticipatamente l’aliquota di dazio della voce di tariffa 1101.0059 applicabile nel momento in cui sorge l’obbligazione doganale. Se tale momento non può essere determinato, si applica l’aliquota di dazio più elevata valida nel trimestre in oggetto.
 
-<sup>4</sup> L’AFD decide in merito al versamento posticipato sulla base delle notifiche delle aziende di trasformazione o dei controlli che vi ha effettuato.
+<sup>4</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^44] decide in merito al versamento posticipato sulla base delle notifiche delle aziende di trasformazione o dei controlli che vi ha effettuato.
 
 ###### Art. 33 Riduzione del versamento posticipato
 
@@ -346,11 +346,11 @@ Le disposizioni della presente sezione si applicano:
 
 ###### Art. 35 Attribuzione delle quote del contingente doganale parziale
 
-<sup>1</sup> Le quote del contingente doganale parziale n. 07.1 sono attribuite agli aventi diritto a una quota di contingente conformemente al regolamento del 22 dicembre 1933[^44] concernente le importazioni in Svizzera dei prodotti delle zone franche.
+<sup>1</sup> Le quote del contingente doganale parziale n. 07.1 sono attribuite agli aventi diritto a una quota di contingente conformemente al regolamento del 22 dicembre 1933[^45] concernente le importazioni in Svizzera dei prodotti delle zone franche.
 
-<sup>2</sup> Il contingente doganale parziale n. 07.2 è messo all’asta in due parti; la prima, pari a 100 tonnellate, da importare durante l’intero periodo di contingentamento e la seconda, pari a 200 tonnellate, da importare durante il secondo semestre del periodo di contingentamento.
+<sup>2</sup> Il contingente doganale parziale n. 07.2 è messo all’asta.[^46]
 
-<sup>3</sup> Le quote del contingente doganale parziale n. 07.3 sono attribuite in funzione dell’ordine di entrata delle domande.[^45]
+<sup>3</sup> Le quote del contingente doganale parziale n. 07.3 sono attribuite in funzione dell’ordine di entrata delle domande.[^47]
 
 <sup>4</sup> Il contingente doganale parziale n. 07.4, pari a 100 tonnellate, è messo all’asta. Nell’ambito del contingente doganale parziale n. 07.4 il burro può essere importato soltanto in grandi recipienti con una capacità di almeno 25 chilogrammi.
 
@@ -360,7 +360,7 @@ Le disposizioni della presente sezione si applicano:
 
 <sup>7</sup> La ripartizione del contingente doganale n. 08 non è disciplinata.
 
-###### Art. 35a[^46] Importazione di merci del contingente doganale parziale n. 07.3
+###### Art. 35a[^48] Importazione di merci del contingente doganale parziale n. 07.3
 
 <sup>1</sup> Sono attribuite quote del contingente soltanto a persone munite di numero d’identificazione delle imprese (IDI).
 
@@ -370,13 +370,13 @@ Le disposizioni della presente sezione si applicano:
 
 <sup>4</sup> I prodotti importati nell’ambito del contingente doganale parziale n. 07.3 possono essere utilizzati esclusivamente per l’alimentazione umana.
 
-###### Art. 36[^47] Aumento del contingente doganale parziale n. 07.4
+###### Art. 36[^49] Aumento del contingente doganale parziale n. 07.4
 
 In caso di insufficiente approvvigionamento del mercato indigeno, l’UFAG può aumentare temporaneamente il contingente doganale parziale n. 07.4 dopo aver sentito le cerchie interessate.
 
-## Sezione 4:[^48] Importazione di patate e prodotti a base di patate
+## Sezione 4:[^50] Importazione di patate e prodotti a base di patate
 
-###### Art. 36a[^49] Contingenti doganali parziali del contingente doganale n. 14
+###### Art. 36a[^51] Contingenti doganali parziali del contingente doganale n. 14
 
 <sup>1</sup>
 
@@ -397,9 +397,8 @@ Il contingente doganale n. 14 per patate e prodotti a base di patate è suddivis
 
 Suddivide il contingente doganale parziale n. 14.4 (Prodotti a base di patate) nelle seguenti categorie di merce:
 
-- a. prodotti semilavorati per la fabbricazione di prodotti delle voci di tariffa 2103.9000 e 2104.1000;
-- b. altri prodotti semilavorati;
-- c. prodotti finiti.
+- a. prodotti semilavorati;
+- b. prodotti finiti.[^52]
 
 <sup>3</sup> L’assegnazione delle voci di tariffa alle singole categorie di merce del contingente doganale parziale n. 14.4 è disciplinata nell’allegato 1 numero 9.
 
@@ -426,9 +425,14 @@ Le quote del contingente doganale parziale n. 14.3 (Patate da tavola) sono ripar
 
 <sup>4</sup> Aumenti temporanei del contingente doganale parziale n. 14.3 (Patate da tavola) sono attribuiti in funzione delle quote di mercato degli aventi diritto.
 
-<sup>5</sup> La quota di mercato di un avente diritto a una quota di contingente è la sua quota percentuale rispetto alla somma dei quantitativi importati all’ADC e all’ADFC e delle prestazioni all’interno del Paese legittimamente fatte valere da tutti gli aventi diritto a una quota di contingente durante il periodo di calcolo secondo l’articolo 41 capoverso 2.[^50]
+<sup>5</sup> La quota di mercato di un avente diritto a una quota di contingente è la sua quota percentuale rispetto alla somma dei quantitativi importati all’ADC e all’ADFC e delle prestazioni all’interno del Paese legittimamente fatte valere da tutti gli aventi diritto a una quota di contingente durante il periodo di calcolo secondo l’articolo 41 capoverso 2.[^53]
 
-<sup>6</sup> Le quote del contingente doganale parziale n. 14.4 (Prodotti a base di patate) sono messe all’asta. Per i prodotti semilavorati di cui all’articolo 37 capoverso 2 lettera a, hanno diritto a quote del contingente doganale soltanto le persone che trasformano questi prodotti nella loro azienda.
+<sup>6</sup>
+
+Le quote del contingente doganale parziale n. 14.4 sono ripartite nel seguente modo:
+
+- a. per i prodotti semilavorati (art. 37 cpv. 2 lett. a): in funzione dell’ordine di accettazione delle dichiarazioni doganali;
+- b. per i prodotti finiti (art. 37 cpv. 2 lett. b): secondo la procedura d’asta.[^54]
 
 ###### Art. 41 Prestazione all’interno del Paese
 
@@ -442,7 +446,7 @@ Per prestazione all’interno del Paese si intende:
 
 <sup>2</sup> Per periodo di calcolo si intende il periodo fra il diciottesimo (luglio) e il settimo mese (giugno) precedenti il relativo periodo di contingentamento.
 
-###### Art. 42[^51] Domande
+###### Art. 42[^55] Domande
 
 Le domande di quote dei contingenti doganali parziali n. 14.1 (Patate da semina), n. 14.2 (Patate destinate alla valorizzazione) e n. 14.3 (Patate da tavola) devono pervenire entro l’ultimo giorno feriale di settembre precedente l’inizio del periodo di contingentamento.
 
@@ -454,13 +458,13 @@ Le domande di quote dei contingenti doganali parziali n. 14.1 (Patate da semina)
 
 ## Sezione 1: Prodotti agricoli senza contingente doganale
 
-###### Art. 44[^52] Deroghe nel traffico commerciale
+###### Art. 44[^56] Deroghe nel traffico commerciale
 
 I prodotti agricoli per i quali non esiste un contingente doganale secondo l’allegato 3 possono essere importati senza PGI fino a 20 chilogrammi lordi.
 
-###### Art. 45[^53] Deroghe nel traffico turistico
+###### Art. 45[^57] Deroghe nel traffico turistico
 
-Le merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del 18 marzo 2005[^54] sulle dogane possono essere importate senza PGI.
+Le merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del 18 marzo 2005[^58] sulle dogane possono essere importate senza PGI.
 
 ## Sezione 2: Prodotti agricoli con contingente doganale
 
@@ -477,15 +481,15 @@ Per importazioni uniche in quantità esigue e in condizioni particolari, segnata
 
 <sup>3</sup> Le importazioni di cui al capoverso 2 non sono computate sul contingente doganale da ripartire.
 
-<sup>4</sup> D’intesa con l’AFD, l’UFAG può delegare agli uffici doganali, interamente o parzialmente, la competenza di concedere permessi secondo il capoverso 2.
+<sup>4</sup> D’intesa con l’UDSC, l’UFAG può delegare agli uffici doganali, interamente o parzialmente, la competenza di concedere permessi secondo il capoverso 2.
 
-###### Art. 47[^55] Deroghe nel traffico turistico
+###### Art. 47[^59] Deroghe nel traffico turistico
 
-<sup>1</sup> I prodotti agricoli per i quali esiste un contingente doganale di cui all’allegato 3 possono essere importati senza PGI se si tratta di merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del 18 marzo 2005[^56] sulle dogane.
+<sup>1</sup> I prodotti agricoli per i quali esiste un contingente doganale di cui all’allegato 3 possono essere importati senza PGI se si tratta di merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del 18 marzo 2005[^60] sulle dogane.
 
 <sup>2</sup> Le importazioni secondo il capoverso 1 non sono computate sul contingente doganale da ripartire.
 
-###### Art. 48[^57]
+###### Art. 48[^61]
 
 # Capitolo 6: Rilevazione dei dati, tasse e provvedimenti di salvaguardia
 
@@ -495,13 +499,11 @@ Per importazioni uniche in quantità esigue e in condizioni particolari, segnata
 
 <sup>2</sup> I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
 
-###### Art. 50[^58] Obbligo di versare le tasse e aliquote delle tasse
-
-Le importazioni con PGI sottostanno al versamento di una tassa. Si applicano le aliquote delle tasse di cui all’allegato 6.
+###### Art. 50[^62]
 
 ###### Art. 51 Provvedimenti di salvaguardia
 
-<sup>1</sup> D’intesa con il Dipartimento federale delle finanze (AFD), il DEFR adotta i provvedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
+<sup>1</sup> D’intesa con il Dipartimento federale delle finanze (UDSC), il DEFR adotta i provvedimenti organizzativi necessari per un’applicazione tempestiva ed efficace delle clausole di salvaguardia previste da accordi internazionali nel settore agricolo.
 
 <sup>2</sup> Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio federale, il DEFR decide dell’applicazione.
 
@@ -515,27 +517,27 @@ Le importazioni con PGI sottostanno al versamento di una tassa. Si applicano le 
 
 <sup>1</sup> L’UFAG esegue la presente ordinanza, sempre che altre autorità non ne siano incaricate.
 
-<sup>2</sup> L’AFD esegue la presente ordinanza alla frontiera e mette a disposizione dell’UFAG i dati concernenti le quantità di prodotti agricoli importate.
+<sup>2</sup> L’UDSC esegue la presente ordinanza alla frontiera e mette a disposizione dell’UFAG i dati concernenti le quantità di prodotti agricoli importate.
 
 ###### Art. 53 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> L’ordinanza del 7 dicembre 1998[^59] sulle importazioni agricole è abrogata.
+<sup>1</sup> L’ordinanza del 7 dicembre 1998[^63] sulle importazioni agricole è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato 7.
 
-###### Art. 54[^60]
+###### Art. 54[^64]
 
-###### Art. 54a[^61]
+###### Art. 54a[^65]
 
-###### Art. 54b[^62]
+###### Art. 54b[^66]
 
-###### Art. 54c[^63]
+###### Art. 54c[^67]
 
 ###### Art. 55 Entrata in vigore e scadenza
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-<sup>2</sup> L’articolo 36[^64] ha effetto sino al 31 dicembre 2018.[^65]
+<sup>2</sup> L’articolo 36[^68] ha effetto sino al 31 dicembre 2018.[^69]
 
 Allegato 1
 
@@ -570,13 +572,13 @@ Il contingente doganale è attribuito in funzione dell’ordine di accettazione 
 
 ## 2. Disciplinamento del mercato: animali da allevamento e da reddito, nonché sperma di bovini
 
-Per l’importazione degli animali di seguito elencati e di sperma di bovini è necessario un PGI. Le deroghe sono disciplinate nell’articolo 31 dell’ordinanza del 31 ottobre 2012 sull’allevamento di animali (OAlle; RS *916.310*).
+Per l’importazione degli animali di seguito elencati è necessario un PGI. Le deroghe sono disciplinate nell’articolo 31 dell’ordinanza del 31 ottobre 2012 sull’allevamento di animali (OAlle; RS *916.310*). Per l’importazione di sperma di toro non è necessario un PGI.
 
 Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione dei contingenti doganali sono contenute nell’OAlle.
 
 - **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
-| Voce di tariffa | Aliquota di dazio**[1]**(CHF) |  | Numero di capi/dosi senza obbligo di PGI | Contingente doganale (parziale) (n.) |
+| Voce di tariffa | Aliquota di dazio<br>**[1]**(CHF) |  | Numero di capi senza obbligo di PGI | Contingente doganale (parziale) (n.) |
 |---|---|---|---|---|
 |  | per capo: |  |  |  |
 | 0102.2110 |  |  | 0 | 02 |
@@ -597,8 +599,7 @@ Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione d
 | 0104.1010 | **5.00** |  | 0 | 04.1 |
 | 0104.2010 | **3.00** |  | 0 | 04.2 |
 |  | per dose/unità di applicazione: |  |  |  |
-| 0511.1010 |  |  | 0 | 12 |
-| 0511.1090 |  |  | 0 |  |
+| 0511.1010 |  |  | PGI non necessario | 12 |
 
 ## 3. Disciplinamento del mercato: animali da macello, carni di animali delle specie bovina, equina, ovina, caprina e suina, nonché pollame
 
@@ -972,43 +973,42 @@ Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione d
 - [4–1] L’aliquota di dazio è stabilita nell’ordinanza del DEFR del 27 gennaio 2005 concernente gli elementi mobili (em) applicabili all’importazione di prodotti agricoli trasformati (RS *632.111.722.1*).
 - [4–2] Importato nei limiti del contingente doganale speciale («contingente Fontal»): CHF 50.– per 100 kg lordi.
 - [4–3] I prodotti importati nel quadro del contingente doganale parziale n. 07.3 possono essere utilizzati esclusivamente per l’alimentazione umana.
-- [4–4] Per i prodotti diversi dalla caseina acida non è necessario un PGI.
 
-| Voce di tariffa |  | Aliquota di dazio <br>per 100 kg lordi **[1]**(CHF) |  | Numero di kg lordi senza obbligo di PGI | Contingente doganale (parziale) (n.) | Informazioni complementari |
+| Voce di tariffa |  | Aliquota di dazio <br>per 100 kg lordi<br>**[1]**(CHF) |  | Numero di kg lordi <br>senza obbligo di PGI | Contingente <br>doganale <br>(parziale) (n.) | Informazioni complementari |
 |---|---|---|---|---|---|---|
 | 0401.1010 |  |  |  | 0 | 07.1 |  |
 | 0401.2010 |  |  |  | 0 | 07.1 |  |
-| 0401.4000 |  |  |  | 20 | 07.6 |  |
-| 0401.5010 |  |  |  | 20 | 07.6 |  |
-| 0401.5020 |  | **1340.00** |  | 20 | 07.6 |  |
-| 0402.1000 |  |  |  | 20 | 07.6 |  |
+| 0401.4000 |  |  |  | PGI non necessario | 07.6 |  |
+| 0401.5010 |  |  |  | PGI non necessario | 07.6 |  |
+| 0401.5020 |  | **1340.00** |  | PGI non necessario | 07.6 |  |
+| 0402.1000 |  |  |  | PGI non necessario | 07.6 |  |
 | 0402.2111 |  |  |  | 0 | 07.2 |  |
-| 0402.2120 |  | **1340.00** |  | 20 | 07.6 |  |
+| 0402.2120 |  | **1340.00** |  | PGI non necessario | 07.6 |  |
 | 0402.2911 |  |  |  | 0 | 07.2 |  |
-| 0402.2920 |  | **1340.00** |  | 20 | 07.6 |  |
-| 0402.9110 |  | **223.00** |  | 20 | 07.6 |  |
-| 0402.9120 |  | **1340.00** |  | 20 | 07.6 |  |
-| 0402.9910 |  | **223.00** |  | 20 | 07.6 |  |
-| 0402.9920 |  |  |  | 20 | 07.6 |  |
-| 0403.1020 |  | [4-1] |  | PGI non necessario | 07.6 |  |
-| 0403.1091 |  |  |  | 0 | 07.3 | [4-3] |
-| 0403.9031 |  | [4-1] |  | 20 | 07.6 |  |
-| 0403.9039 |  |  |  | 20 | 07.6 |  |
-| 0403.9041 |  | [4-1] |  | 0 | 07.3 | [4-3] |
+| 0402.2920 |  | **1340.00** |  | PGI non necessario | 07.6 |  |
+| 0402.9110 |  | **223.00** |  | PGI non necessario | 07.6 |  |
+| 0402.9120 |  | **1340.00** |  | PGI non necessario | 07.6 |  |
+| 0402.9910 |  | **223.00** |  | PGI non necessario | 07.6 |  |
+| 0402.9920 |  |  |  | PGI non necessario | 07.6 |  |
+| 0403.2011 |  |  |  | 0 | 07.3 | [4-3] |
+| 0403.2099 |  | em [4-1] |  | PGI non necessario | 07.6 |  |
+| 0403.9031 |  | em [4-1] |  | PGI non necessario | 07.6 |  |
+| 0403.9039 |  |  |  | PGI non necessario | 07.6 |  |
+| 0403.9041 |  | em [4-1] |  | 0 | 07.3 | [4-3] |
 | 0403.9051 |  |  |  | 0 | 07.3 | [4-3] |
-| 0403.9061 |  | [4-1] |  | 20 | 07.6 |  |
-| 0403.9069 |  |  |  | 20 | 07.6 |  |
-| 0403.9072 |  | [4-1] |  | 20 | 07.6 |  |
-| 0403.9079 |  | [4-1] |  | 20 | 07.6 |  |
+| 0403.9061 |  | em [4-1] |  | PGI non necessario | 07.6 |  |
+| 0403.9069 |  |  |  | PGI non necessario | 07.6 |  |
+| 0403.9072 |  | em [4-1] |  | PGI non necessario | 07.6 |  |
+| 0403.9079 |  | em [4-1] |  | PGI non necessario | 07.6 |  |
 | 0403.9091 |  | **18.00** |  | 0 | 07.3 | [4-3] |
-| 0404.1000 |  | **170.00** |  | 20 | 07.6 |  |
-| 0404.9011 |  |  |  | 20 | 07.6 |  |
-| 0404.9019 |  |  |  | 20 | 07.6 |  |
+| 0404.1000 |  | **170.00** |  | PGI non necessario | 07.6 |  |
+| 0404.9011 |  |  |  | PGI non necessario | 07.6 |  |
+| 0404.9019 |  |  |  | PGI non necessario | 07.6 |  |
 | 0404.9081 |  |  |  | 0 | 07.3 | [4-3] |
-| 0404.9099 |  |  |  | 20 | 07.6 |  |
+| 0404.9099 |  |  |  | PGI non necessario | 07.6 |  |
 | 0405.1011 |  |  |  | 0 | 07.4 |  |
 | 0405.1091 |  |  |  | 0 | 07.4 |  |
-| 0405.2011 |  | [4-1] |  | 0 | 07.3 | [4-3] |
+| 0405.2011 |  | em [4-1] |  | 0 | 07.3 | [4-3] |
 | 0405.2019 |  |  |  | 0 | 07.3 | [4-3] |
 | 0405.9010 |  |  |  | 0 | 07.4 |  |
 | 0406.1010 |  |  |  | PGI non necessario | 07.6 |  |
@@ -1037,9 +1037,9 @@ Le prescrizioni specifiche di disciplinamento del mercato come la ripartizione d
 | 0406.9060 |  |  |  | PGI non necessario | 07.6 |  |
 | 0406.9091 |  |  |  | PGI non necessario | 07.6 |  |
 | 0406.9099 |  |  |  | PGI non necessario | 07.6 |  |
-| 3501.1010 |  |  |  | 0 | 08 | [4-4] |
-| 3501.9011 |  |  |  | PGI non necessario | 08 |  |
-| 3501.9019 |  |  |  | PGI non necessario | 08 |  |
+| 3501.1010 |  | em [4-1] |  | PGI non necessario | 08 |  |
+| 3501.9011 |  | em [4-1] |  | PGI non necessario | 08 |  |
+| 3501.9019 |  | em [4-1] |  | PGI non necessario | 08 |  |
 
 ## 5. Disciplinamento del mercato: uova e prodotti di uova
 
@@ -1106,7 +1106,7 @@ Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 Per l’importazione dei prodotti di seguito elencati non è necessario un PGI. Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’ordinanza del 7 dicembre 1998 concernente l’importazione e l’esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF; RS *916.121.10*).
 
 - **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
-- [7–1] 60 000 pezzi possono essere importati all’aliquota di dazio zero nei limiti del contingente doganale n. 104 secondo l’ordinanza del 18 giugno 2008 sul libero scambio 1 (RS *632.421.0*). Il contingente doganale preferenziale è liberato a scaglioni (art. 18*a*OIEVFF) e in funzione dell’ordine di accettazione delle dichiarazioni doganali.
+- [7–1] 60 000 pezzi possono essere importati all’aliquota di dazio zero nei limiti del contingente doganale n. 104 secondo l’allegato 3 dell’ordinanza del 18 giugno 2008 sul libero scambio 1 (RS *632.421.0*). Il contingente doganale preferenziale è liberato a scaglioni (art. 18*a*OIEVFF) e in funzione dell’ordine di accettazione delle dichiarazioni doganali.
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi **[1]**(CHF) |  | Contingente doganale (n.) |
 |---|---|---|---|
@@ -1130,22 +1130,22 @@ Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 Le importazioni nel traffico turistico sono disciplinate all’articolo 47.
 
 - **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili**
-- [8-1] Nessun disciplinamento della ripartizione del contingente doganale n. 13, ogni importazione è autorizzata all’ADC (art. 26 OIAgr; art. 12 OIEVFF [RS *916.121.10*]). Il contingente doganale n. 105 secondo l’allegato 2 dell’ordinanza del 18 giugno 2008 sul libero scambio 1 (RS *632.421.0*) è attribuito in funzione dell’ordine di accettazione delle dichiarazioni doganali.
+- [8-1] Nessun disciplinamento della ripartizione del contingente doganale n. 13, ogni importazione è autorizzata all’ADC (art. 26 OIAgr; art. 12 OIEVFF [RS *916.121.10*]).
 
 | Voce di tariffa | Aliquota di dazio per 100 kg lordi **[1]** (CHF) |  | Contingente doganale (n.) [8-1] |
 |---|---|---|---|
-| 0603.1110 | **12.50** |  | 13, 105 |
+| 0603.1110 | **12.50** |  | 13 |
 | 0603.1120 | **12.50** |  |  |
-| 0603.1210 |  |  | 13, 105 |
+| 0603.1210 |  |  | 13 |
 | 0603.1220 | **25.00** |  |  |
-| 0603.1310 |  |  | 13, 105 |
+| 0603.1310 |  |  | 13 |
 | 0603.1320 | **25.00** |  |  |
-| 0603.1410 |  |  | 13, 105 |
+| 0603.1410 |  |  | 13 |
 | 0603.1420 | **25.00** |  |  |
-| 0603.1510 |  |  | 13, 105 |
+| 0603.1510 |  |  | 13 |
 | 0603.1520 | **25.00** |  |  |
-| 0603.1911 |  |  | 13, 105 |
-| 0603.1918 |  |  | 13, 105 |
+| 0603.1911 |  |  | 13 |
+| 0603.1918 |  |  | 13 |
 | 0603.1921 | **25.00** |  |  |
 | 0603.1928 | **25.00** |  |  |
 
@@ -1262,6 +1262,9 @@ Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella 
 | 0704.1020 |  |  |  | 20 | 15 |  |
 | 0704.1021 |  |  |  | 0 | 15 |  |
 | 0704.1029 |  |  |  | 20 |  |  |
+| 0704.1030 |  |  |  | 20 | 15 |  |
+| 0704.1031 |  |  |  | 0 | 15 |  |
+| 0704.1039 |  | **120.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
 | 0704.1090 |  |  |  | 20 | 15 |  |
 | 0704.1091 |  |  |  | 0 | 15 |  |
 | 0704.1099 |  | **120.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
@@ -1437,7 +1440,10 @@ Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella 
 | 0709.9120 |  |  |  | 0 | 15 |  |
 | 0709.9130 |  |  |  | 20 |  |  |
 | 0709.9200 |  |  |  | PGI non necessario | 15 | [10-4] |
-| 0709.9300 |  |  |  | PGI non necessario | 15 | [10-4] |
+| 0709.9310 |  |  |  | 20 | 15 |  |
+| 0709.9320 |  |  |  | 0 | 15 |  |
+| 0709.9330 |  | **130.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
+| 0709.9390 |  |  |  | PGI non necessario | 15 | [10-4] |
 | 0709.9911 |  |  |  | 20 | 15 |  |
 | 0709.9918 |  |  |  | 0 | 15 |  |
 | 0709.9919 |  |  |  | 20 |  |  |
@@ -1450,9 +1456,6 @@ Il gruppo delle voci di tariffa secondo l’articolo 4 OIEVFF è indicato nella 
 | 0709.9940 |  |  |  | 20 | 15 |  |
 | 0709.9941 |  |  |  | 0 | 15 |  |
 | 0709.9949 |  | **300.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
-| 0709.9950 |  |  |  | 20 | 15 |  |
-| 0709.9951 |  |  |  | 0 | 15 |  |
-| 0709.9959 |  | **130.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
 | 0709.9960 |  |  |  | 20 | 15 |  |
 | 0709.9961 |  |  |  | 0 | 15 |  |
 | 0709.9969 |  | **150.00** |  | 20 |  | **periodo d’approvvigionamento completo** |
@@ -1562,45 +1565,27 @@ Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’
 
 - **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
 
-| Voce di tariffa | Aliquota di dazio per 100 kg lordi**[1]**(CHF) |  | Numero di kg lordi senza obbligo di PGI | Contingenti doganali (n.) | Informazioni complementari |
+| Voce di tariffa | Aliquota di dazio <br>per 100 kg lordi<br>**[1]**(CHF) |  | Numero di kg lordi <br>senza obbligo di PGI | Contingente <br>doganale <br>(parziale) (n.) | Informazioni <br>complementari |
 |---|---|---|---|---|---|
-| 0808.1011 | **2.00** |  | 0 | 20 |  |
-| 0808.1019 |  |  | 20 |  |  |
-| 0808.3011 | **2.00** |  | 0 | 20 |  |
-| 0808.3019 |  |  | 20 |  |  |
+| 0808.1011 | **2.00** |  | PGI non necessario | 20 |  |
+| 0808.3011 | **2.00** |  | PGI non necessario | 20 |  |
 | 0808.4011 | **2.00** |  | PGI non necessario | 20 | [13-1] |
 | 2009.7111 |  |  | 0 | 21 |  |
-| 2009.7119 |  |  | 20 |  |  |
 | 2009.7121 |  |  | 0 | 21 |  |
-| 2009.7129 |  |  | 20 |  |  |
 | 2009.7910 |  |  | 0 | 21 |  |
-| 2009.7990 |  |  | 20 |  |  |
 | 2009.8921 |  |  | 0 | 21 |  |
-| 2009.8929 |  |  | 20 |  |  |
 | 2009.8931 |  |  | 0 | 21 |  |
-| 2009.8939 |  |  | 20 |  |  |
 | 2009.8941 |  |  | 0 | 21 |  |
-| 2009.8949 |  |  | 20 |  |  |
 | 2009.9011 |  |  | 0 | 21 |  |
-| 2009.9019 |  |  | 20 |  |  |
 | 2009.9031 |  |  | 0 | 21 |  |
-| 2009.9039 |  |  | 20 |  |  |
 | 2009.9041 |  |  | 0 | 21 |  |
-| 2009.9049 |  |  | 20 |  |  |
 | 2009.9051 |  |  | 0 | 21 |  |
-| 2009.9059 |  |  | 20 |  |  |
 | 2009.9071 |  |  | 0 | 21 |  |
-| 2009.9079 |  |  | 20 |  |  |
 | 2009.9081 |  |  | 0 | 21 |  |
-| 2009.9089 |  |  | 20 |  |  |
 | 2202.9921 |  |  | 0 | 21 |  |
-| 2202.9929 |  |  | 20 |  |  |
 | 2202.9951 |  |  | 0 | 21 |  |
-| 2202.9959 |  |  | 20 |  |  |
 | 2202.9971 |  |  | 0 | 21 |  |
-| 2202.9979 |  |  | 20 |  |  |
 | 2206.0011 |  |  | 0 | 21 |  |
-| 2206.0019 |  |  | 20 |  |  |
 
 ## 14. Disciplinamento del mercato: cereali da semina, alimenti per animali, semi oleosi e merci dalla cui trasformazione si ottengono alimenti per animali
 
@@ -1981,9 +1966,12 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 1508.1010 | Gruppo 6 | 62.00 | [14-6] |
 | 1508.9011 | Gruppo 6 | 59.00 | [14-6] |
 | 1508.9091 | Gruppo 6 | 59.00 | [14-6] |
-| 1509.1010 | Gruppo 6 | 62.00 | [14-6] |
+| 1509.2010 | Gruppo 6 | 62.00 | [14-6] |
+| 1509.3010 | Gruppo 6 | 62.00 | [14-6] |
+| 1509.4010 | Gruppo 6 | 62.00 | [14-6] |
 | 1509.9010 | Gruppo 6 | 62.00 | [14-6] |
-| 1510.0010 | Gruppo 6 | 62.00 | [14-6] |
+| 1510.1010 | Gruppo 6 | 62.00 | [14-6] |
+| 1510.9010 | Gruppo 6 | 62.00 | [14-6] |
 | 1511.1010 | Gruppo 6 | 56.00 | [14-6] |
 | 1511.9011 | Gruppo 6 | 54.00 | [14-6] |
 | 1511.9091 | Gruppo 6 | 54.00 | [14-6] |
@@ -2009,12 +1997,14 @@ La fascia di fluttuazione per i prezzi soglia e i valori indicativi d’importaz
 | 1515.3010 | Gruppo 6 | 59.00 | [14-6] |
 | 1515.5011 | Gruppo 6 | 62.00 | [14-6] |
 | 1515.5020 | Gruppo 6 | 59.00 | [14-6] |
+| 1515.6010 | Gruppo 6 | 59.00 | [14-6] |
 | 1515.9011 | Gruppo 6 | 62.00 | [14-6] |
 | 1515.9021 | Gruppo 6 | 62.00 | [14-6] |
 | 1515.9031 | Gruppo 6 | 59.00 | [14-6] |
 | 1515.9091 | Gruppo 6 | 59.00 | [14-6] |
 | 1516.1010 | Gruppo 6 | 54.00 | [14-6] |
 | 1516.2010 | Gruppo 6 | 59.00 | [14-6] |
+| 1516.3010 | Gruppo 6 | 59.00 | [14-6] |
 | 1517.1010 | Gruppo 6 | 54.00 | [14-6] |
 | 1517.9010 | Gruppo 6 | 61.00 | [14-6] |
 | 1518.0011 | Gruppo 6 | 62.00 | [14-6] |
@@ -2152,77 +2142,79 @@ Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
 
 ## 15. Disciplinamento del mercato: cereali e diversi semi e frutta per l’alimentazione umana
 
-Per l’importazione dei prodotti di seguito elencati è necessario un PGI dell’UFAG o un PGI secondo le disposizioni della LAP (RS *531*). Le importazioni dalle zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS *0.631.256.934.953*) non sottostanno all’obbligo di PGI. Ulteriori deroghe sono indicate nelle colonne 3 e 5.
+Per l’importazione dei prodotti contrassegnati con [15-2] è necessario un PGI secondo le disposizioni della LAP (RS *531*). Le importazioni di altri prodotti, incluse quelle dalle zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS *0.631.256.934.953*) non sottostanno all’obbligo di PGI.
 
 Le importazioni nel traffico turistico sono disciplinate dall’articolo 47.
 
-Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli articoli 28 a 33 per quanto concerne la ripartizione dei contingenti doganali e nell’articolo 4 o 6 per quanto concerne il calcolo delle aliquote di dazio delle voci di tariffa in questione. Per le voci di tariffa del capitolo 12 della tariffa doganale non vi sono prescrizioni specifiche.
+Prescrizioni specifiche: la ripartizione dei contingenti doganali è disciplinata agli articoli 28 a 33 e il calcolo delle aliquote di dazio delle voci di tariffa in questione è disciplinato all’articolo 4 o 6. Per le voci di tariffa del capitolo 12 della tariffa doganale non vi sono prescrizioni specifiche.
 
-- **[1]** **Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
-- [15–1] L’aliquota di dazio è stabilita secondo l’articolo 6.
-- [15–2] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
+**[1] Sono elencate le aliquote di dazio che divergono dalla tariffa generale. Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote di dazio applicabili.**
+
+[15-1] L’aliquota di dazio è stabilita secondo l’articolo 6.
+
+- [15-2] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
 
 | Voce di tariffa | Voce di tariffa per 100 kg lordi <br>**[1]**(CHF) |  | Numero di kg lordi senza obbligo di PGI | Contingente doganale (n.) | Informazioni complementari |
 |---|---|---|---|---|---|
 | 1001.1921 | **1.00** |  | [15-2] | 26 |  |
 | 1001.1929 | **30.00** |  | PGI non necessario |  |  |
-| 1001.9921 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1001.9921 | **7.60** |  | [15-4] | 27 | [15-1] |
 | 1001.9929 | **40.00** |  | PGI non necessario |  |  |
-| 1002.9021 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1002.9021 | **7.60** |  | [15-4] | 27 | [15-1] |
 | 1002.9029 | **40.00** |  | PGI non necessario |  |  |
-| 1003.9041 | Allegato 2 |  | 0 | 28 | [15-1] |
+| 1003.9041 | Allegato 2 |  | PGI non necessario | 28 | [15-1] |
 | 1003.9049 | **20.00** |  | PGI non necessario |  |  |
-| 1004.9021 | Allegato 2 |  | 0 | 28 | [15-1] |
+| 1004.9021 | Allegato 2 |  | PGI non necessario | 28 | [15-1] |
 | 1004.9029 | **20.00** |  | PGI non necessario |  |  |
-| 1005.9021 | Allegato 2 |  | 0 | 28 | [15-1] |
+| 1005.9021 | Allegato 2 |  | PGI non necessario | 28 | [15-1] |
 | 1005.9029 | **20.00** |  | PGI non necessario |  |  |
-| 1007.9021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.1021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.2921 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.4021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.5021 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1008.6031 | **14.60** |  | [15-4] | 27 | [15-1] |
+| 1007.9021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.1021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.2921 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.4021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.5021 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1008.6031 | **7.60** |  | [15-4] | 27 | [15-1] |
 | 1008.6039 | **40.00** |  | PGI non necessario |  |  |
-| 1008.9023 | **14.60** |  | [15-4] | 27 | [15-1] |
-| 1101.0043 | **55.40** |  | PGI non necessario |  | [15-1] |
-| 1101.0048 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1008.9023 | **7.60** |  | [15-4] | 27 | [15-1] |
+| 1101.0043 | **42.10** |  | PGI non necessario |  | [15-1] |
+| 1101.0048 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1102.2010 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1102.9011 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1102.9044 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1102.9011 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1102.9044 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1102.9051 | **25.60** |  | PGI non necessario |  | [15-1] |
-| 1102.9061 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1102.9061 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1103.1119 | **23.40** |  | PGI non necessario |  |  |
-| 1103.1199 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.1199 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1103.1390 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1103.1919 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.1919 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1103.1929 | Allegato 2 |  | PGI non necessario |  | [15-1] |
 | 1103.1939 | **26.10** |  | PGI non necessario |  | [15-1] |
-| 1103.1992 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1103.1999 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1103.2019 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1103.2029 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1103.2099 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1103.1992 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1103.1999 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1103.2019 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1103.2029 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1103.2099 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1104.1290 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.1919 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1104.1929 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.1992 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1104.1999 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1104.1919 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1104.1929 | **Allegato 2** |  | PGI non necessario |  | [15-1] |
+| 1104.1992 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1104.1999 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1104.2220 | Allegato 2 |  | PGI non necessario |  | [15-1] |
 | 1104.2390 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.2913 | **46.60** |  | PGI non necessario |  | [15-1] |
-| 1104.2918 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1104.2922 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1104.2913 | **36.60** |  | PGI non necessario |  | [15-1] |
+| 1104.2918 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1104.2922 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1104.2932 | Allegato 2 |  | PGI non necessario |  | [15-1] |
-| 1104.2992 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1104.2999 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1104.3089 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1107.1012 | **44.80** |  | [15-2] |  | [15-1] |
-| 1107.1092 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1107.1093 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1107.2012 | **44.80** |  | [15-2] |  | [15-1] |
-| 1107.2092 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1107.2093 | **44.80** |  | PGI non necessario |  | [15-1] |
-| 1107.2099 | **44.80** |  | PGI non necessario |  | [15-1] |
+| 1104.2992 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1104.2999 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1104.3089 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1107.1012 | **35.50** |  | [15-2] |  | [15-1] |
+| 1107.1092 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1107.1093 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1107.2012 | **35.50** |  | [15-2] |  | [15-1] |
+| 1107.2092 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1107.2093 | **35.50** |  | PGI non necessario |  | [15-1] |
+| 1107.2099 | **35.50** |  | PGI non necessario |  | [15-1] |
 | 1201.9099 | **0.10** |  | PGI non necessario |  |  |
 | 1202.4199 | **0.10** |  | PGI non necessario |  |  |
 | 1202.4299 | **0.10** |  | PGI non necessario |  |  |
@@ -2303,12 +2295,17 @@ Per l’importazione dei prodotti di seguito elencati è necessario un PGI secon
 | 1508.9019 | **168.10** |  |  |
 | 1508.9098 | **138.25** |  |  |
 | 1508.9099 | **149.10** |  |  |
-| 1509.1091 | **88.15** |  |  |
-| 1509.1099 | **134.25** |  |  |
+| 1509.2091 | **88.15** |  |  |
+| 1509.2099 | **134.25** |  |  |
+| 1509.3091 | **88.15** |  |  |
+| 1509.3099 | **134.25** |  |  |
+| 1509.4091 | **88.15** |  |  |
+| 1509.4099 | **134.25** |  |  |
 | 1509.9091 | **92.15** |  |  |
 | 1509.9099 | **138.25** |  |  |
-| 1510.0091 | **127.20** |  |  |
-| 1510.0099 | **138.25** |  |  |
+| 1510.1090 | **127.20** |  |  |
+| 1510.9091 | **127.20** |  |  |
+| 1510.9099 | **138.25** |  |  |
 | 1511.1090 | **116.05** |  |  |
 | 1511.9018 | **157.25** |  |  |
 | 1511.9019 | **168.10** |  |  |
@@ -2349,6 +2346,8 @@ Per l’importazione dei prodotti di seguito elencati è necessario un PGI secon
 | 1515.5019 | **127.20** |  |  |
 | 1515.5091 | **138.25** |  |  |
 | 1515.5099 | **149.10** |  |  |
+| 1515.6091 | **138.25** |  |  |
+| 1515.6099 | **149.10** |  |  |
 | 1515.9013 | **124.40** |  |  |
 | 1515.9018 | **138.25** |  |  |
 | 1515.9019 | **149.10** |  |  |
@@ -2364,6 +2363,8 @@ Per l’importazione dei prodotti di seguito elencati è necessario un PGI secon
 | 1516.2093 | **157.25** |  |  |
 | 1516.2097 | **175.95** |  | PGI non necessario |
 | 1516.2098 | **168.10** |  |  |
+| 1516.3093 | **157.25** |  |  |
+| 1516.3099 | **168.10** |  |  |
 | 1517.1063 | **149.15** |  |  |
 | 1517.1068 | **157.30** |  |  |
 | 1517.1073 | **130.50** |  |  |
@@ -2373,8 +2374,6 @@ Per l’importazione dei prodotti di seguito elencati è necessario un PGI secon
 | 1517.1093 | **80.80** |  |  |
 | 1517.1098 | **83.50** |  |  |
 | 1517.9020 | **1.00** |  | PGI non necessario |
-| 1517.9063 | **237.65** |  |  |
-| 1517.9068 | **236.70** |  |  |
 | 1517.9071 | **218.25** |  |  |
 | 1517.9079 | **231.30** |  |  |
 | 1517.9081 | **196.95** |  |  |
@@ -2525,11 +2524,11 @@ Allegato 2
 | 0802.2210 | 1.70 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 1.70 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 4.70 |  | 0813.5021 | 4.70 |  | 0813.5081 | 0.00 |  | 0813.5092 | 4.70 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 8.00 |  | 1001.1939 | 3.00 | * |
-| 1001.1940 | 0.30 | * | 1001.9100 | 40.00 |  | 1001.9931 | 8.00 |  | 1001.9939 | 3.00 | * |
-| 1001.9940 | 0.30 | * | 1002.1000 | 55.00 |  | 1002.9031 | 8.00 |  | 1002.9039 | 8.00 |  |
-| 1002.9040 | 0.80 |  | 1003.1000 | 51.50 |  | 1003.9020 | 1.00 | * | 1003.9030 | 0.05 | * |
-| 1003.9041 | 0.45 | * | 1003.9051 | 8.00 |  | 1003.9059 | 2.00 | * | 1003.9060 | 0.30 | * |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 8.00 |  | 1001.1939 | 1.00 | * |
+| 1001.1940 | 0.10 | * | 1001.9100 | 40.00 |  | 1001.9931 | 8.00 |  | 1001.9939 | 1.00 | * |
+| 1001.9940 | 0.10 | * | 1002.1000 | 55.00 |  | 1002.9031 | 8.00 |  | 1002.9039 | 8.00 |  |
+| 1002.9040 | 0.80 |  | 1003.1000 | 51.50 |  | 1003.9020 | 0.50 | * | 1003.9030 | 0.05 |  |
+| 1003.9041 | 0.25 | * | 1003.9051 | 8.00 |  | 1003.9059 | 1.00 | * | 1003.9060 | 0.15 | * |
 | 1004.1000 | 42.00 |  | 1004.9021 | 0.00 |  | 1004.9031 | 8.00 |  | 1004.9039 | 0.00 |  |
 | 1004.9040 | 0.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 0.75 |  | 1005.9031 | 8.00 |  |
 | 1005.9039 | 3.00 |  | 1005.9040 | 0.30 |  | 1006.1021 | 8.00 |  | 1006.1029 | 0.00 |  |
@@ -2537,21 +2536,21 @@ Allegato 2
 | 1006.4021 | 8.00 |  | 1006.4029 | 0.00 |  | 1007.9031 | 8.00 |  | 1007.9039 | 8.00 |  |
 | 1007.9040 | 0.25 |  | 1008.1031 | 8.00 |  | 1008.1039 | 4.00 |  | 1008.1040 | 0.10 |  |
 | 1008.2931 | 8.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 8.00 |  |
-| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 8.00 |  | 1008.4039 | 3.00 | * |
-| 1008.4040 | 0.10 | * | 1008.5031 | 8.00 |  | 1008.5039 | 3.00 | * | 1008.5040 | 0.10 | * |
-| 1008.6010 | 57.00 |  | 1008.6041 | 8.00 |  | 1008.6049 | 5.00 | * | 1008.6050 | 0.50 | * |
-| 1008.9035 | 8.00 |  | 1008.9037 | 3.00 | * | 1008.9040 | 0.10 | * | 1101.0051 | 10.00 | * |
-| 1101.0059 | 14.00 | * | 1102.2010 | 21.05 |  | 1102.2020 | 9.00 |  | 1102.9013 | 16.00 | * |
-| 1102.9045 | 14.00 |  | 1102.9046 | 12.00 |  | 1102.9052 | 2.70 |  | 1102.9062 | 14.00 | * |
-| 1103.1112 | 13.00 | * | 1103.1192 | 11.00 | * | 1103.1320 | 10.00 |  | 1103.1390 | 21.50 |  |
-| 1103.1912 | 17.00 |  | 1103.1922 | 16.00 | * | 1103.1929 | 20.00 |  | 1103.1932 | 0.70 |  |
-| 1103.1993 | 11.00 | * | 1103.2012 | 10.00 | * | 1103.2022 | 14.00 |  | 1103.2092 | 10.00 | * |
-| 1104.1220 | 17.00 | * | 1104.1290 | 20.00 |  | 1104.1912 | 11.00 | * | 1104.1922 | 11.00 | * |
-| 1104.1929 | 20.65 | * | 1104.1993 | 11.00 | * | 1104.2220 | 20.00 |  | 1104.2230 | 16.00 | * |
-| 1104.2320 | 7.00 | * | 1104.2390 | 22.10 |  | 1104.2912 | 11.00 | * | 1104.2923 | 1.70 |  |
-| 1104.2932 | 20.65 | * | 1104.2933 | 10.00 | * | 1104.2993 | 9.00 | * | 1104.3070 | 3.70 |  |
+| 1008.3039 | 4.00 |  | 1008.3040 | 0.10 |  | 1008.4031 | 8.00 |  | 1008.4039 | 1.00 | * |
+| 1008.4040 | 0.05 | * | 1008.5031 | 8.00 |  | 1008.5039 | 1.00 | * | 1008.5040 | 0.05 | * |
+| 1008.6010 | 57.00 |  | 1008.6041 | 8.00 |  | 1008.6049 | 5.00 |  | 1008.6050 | 0.50 |  |
+| 1008.9035 | 8.00 |  | 1008.9037 | 1.00 | * | 1008.9040 | 0.05 | * | 1101.0051 | 8.00 | * |
+| 1101.0059 | 12.00 | * | 1102.2010 | 21.05 |  | 1102.2020 | 9.00 |  | 1102.9013 | 16.00 |  |
+| 1102.9045 | 14.00 |  | 1102.9046 | 12.00 |  | 1102.9052 | 2.70 |  | 1102.9062 | 12.00 | * |
+| 1103.1112 | 11.00 | * | 1103.1192 | 9.00 | * | 1103.1320 | 10.00 |  | 1103.1390 | 21.50 |  |
+| 1103.1912 | 17.00 |  | 1103.1922 | 16.00 |  | 1103.1929 | 20.00 |  | 1103.1932 | 0.70 |  |
+| 1103.1993 | 9.00 | * | 1103.2012 | 8.00 | * | 1103.2022 | 14.00 |  | 1103.2092 | 8.00 | * |
+| 1104.1220 | 17.00 |  | 1104.1290 | 20.00 |  | 1104.1912 | 9.00 | * | 1104.1922 | 10.00 | * |
+| 1104.1929 | 20.35 | * | 1104.1993 | 9.00 | * | 1104.2220 | 20.00 |  | 1104.2230 | 16.00 |  |
+| 1104.2320 | 7.00 |  | 1104.2390 | 22.10 |  | 1104.2912 | 9.00 | * | 1104.2923 | 1.70 |  |
+| 1104.2932 | 20.35 | * | 1104.2933 | 9.00 | * | 1104.2993 | 7.00 | * | 1104.3070 | 3.70 |  |
 | 1104.3081 | 3.70 |  | 1104.3093 | 0.00 |  | 1105.1021 | 9.70 |  | 1105.2021 | 11.70 |  |
-| 1106.1010 | 0.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
+| 1106.1010 | 0.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 20.70 |  | 1107.1013 | 2.70 |  |
 | 1107.1094 | 2.70 |  | 1107.2013 | 2.70 |  | 1107.2094 | 2.70 |  | 1108.1120 | 0.00 |  |
 | 1108.1220 | 0.00 |  | 1108.1320 | 0.00 |  | 1108.1420 | 2.70 |  | 1108.1912 | 4.70 |  |
 | 1108.1992 | 4.70 |  | 1108.2020 | 5.70 |  | 1201.9010 | 0.00 |  | 1201.9021 | 0.10 |  |
@@ -2597,30 +2596,31 @@ Allegato 2
 | 1503.0010 | 0.00 |  | 1504.1091 | 0.00 |  | 1504.2010 | 0.00 |  | 1504.3010 | 0.00 |  |
 | 1505.0011 | 0.00 |  | 1505.0091 | 0.00 |  | 1506.0011 | 0.00 |  | 1506.0012 | 0.00 |  |
 | 1506.0019 | 0.00 |  | 1507.1010 | 0.00 |  | 1507.9011 | 0.00 |  | 1507.9091 | 0.00 |  |
-| 1508.1010 | 0.00 |  | 1508.9011 | 0.00 |  | 1508.9091 | 0.00 |  | 1509.1010 | 0.00 |  |
-| 1509.9010 | 0.00 |  | 1510.0010 | 0.00 |  | 1511.1010 | 0.00 |  | 1511.9011 | 0.00 |  |
-| 1511.9091 | 0.00 |  | 1512.1110 | 0.00 |  | 1512.1911 | 0.00 |  | 1512.1991 | 0.00 |  |
-| 1512.2110 | 0.00 |  | 1512.2910 | 0.00 |  | 1513.1110 | 0.00 |  | 1513.1911 | 0.00 |  |
-| 1513.1991 | 0.00 |  | 1513.2110 | 0.00 |  | 1513.2911 | 0.00 |  | 1513.2991 | 0.00 |  |
-| 1514.1110 | 0.00 |  | 1514.1910 | 0.00 |  | 1514.9110 | 0.00 |  | 1514.9910 | 0.00 |  |
-| 1515.1110 | 0.00 |  | 1515.1910 | 0.00 |  | 1515.2110 | 0.00 |  | 1515.2910 | 0.00 |  |
-| 1515.3010 | 0.00 |  | 1515.5011 | 0.00 |  | 1515.5020 | 0.00 |  | 1515.9011 | 0.00 |  |
+| 1508.1010 | 0.00 |  | 1508.9011 | 0.00 |  | 1508.9091 | 0.00 |  | 1509.2010 | 0.00 |  |
+| 1509.3010 | 0.00 |  | 1509.4010 | 0.00 |  | 1509.9010 | 0.00 |  | 1510.1010 | 0.00 |  |
+| 1510.9010 | 0.00 |  | 1511.1010 | 0.00 |  | 1511.9011 | 0.00 |  | 1511.9091 | 0.00 |  |
+| 1512.1110 | 0.00 |  | 1512.1911 | 0.00 |  | 1512.1991 | 0.00 |  | 1512.2110 | 0.00 |  |
+| 1512.2910 | 0.00 |  | 1513.1110 | 0.00 |  | 1513.1911 | 0.00 |  | 1513.1991 | 0.00 |  |
+| 1513.2110 | 0.00 |  | 1513.2911 | 0.00 |  | 1513.2991 | 0.00 |  | 1514.1110 | 0.00 |  |
+| 1514.1910 | 0.00 |  | 1514.9110 | 0.00 |  | 1514.9910 | 0.00 |  | 1515.1110 | 0.00 |  |
+| 1515.1910 | 0.00 |  | 1515.2110 | 0.00 |  | 1515.2910 | 0.00 |  | 1515.3010 | 0.00 |  |
+| 1515.5011 | 0.00 |  | 1515.5020 | 0.00 |  | 1515.6010 | 0.00 |  | 1515.9011 | 0.00 |  |
 | 1515.9021 | 0.00 |  | 1515.9031 | 0.00 |  | 1515.9091 | 0.00 |  | 1516.1010 | 0.00 |  |
-| 1516.2010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  | 1518.0011 | 0.00 |  |
-| 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  | 1702.3033 | 0.00 |  |
-| 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  | 1703.9091 | 7.00 | * |
-| 1802.0010 | 0.00 |  | 1905.9021 | 1.00 |  | 2102.1091 | 0.00 |  | 2102.2011 | 0.00 |  |
-| 2102.2021 | 0.00 |  | 2103.3011 | 9.70 |  | 2301.1011 | 0.00 |  | 2301.1019 | 0.00 |  |
-| 2301.2010 | 0.00 |  | 2302.1010 | 16.00 |  | 2302.3020 | 4.00 |  | 2302.4030 | 5.00 |  |
-| 2302.4091 | 5.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  | 2303.1012 | 0.00 |  |
-| 2303.1018 | 0.00 |  | 2303.2010 | 1.00 |  | 2303.3010 | 0.00 |  | 2304.0010 | 0.00 |  |
-| 2305.0010 | 0.00 |  | 2306.1010 | 0.70 |  | 2306.2010 | 0.00 |  | 2306.3010 | 0.00 |  |
-| 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  | 2306.6010 | 0.00 |  |
-| 2306.9011 | 12.70 |  | 2306.9021 | 0.00 |  | 2308.0020 | 3.70 |  | 2308.0030 | 0.00 |  |
-| 2308.0040 | 9.70 |  | 2308.0050 | 3.00 | * | 2308.0060 | 0.00 |  | 2309.9011 | 1.15 | * |
-| 2309.9041 | 0.00 |  | 2309.9081 | 161.70 | * | 2309.9082 | 1.15 | * | 2309.9089 | 1.15 | * |
-| 3505.1010 | 0.00 |  | 3505.2010 | 12.70 |  | 3809.1010 | 18.70 |  | 3823.1110 | 0.00 |  |
-| 3823.1210 | 4.70 |  | 3823.1910 | 0.00 |  |  |  |  |  |  |  |
+| 1516.2010 | 0.00 |  | 1516.3010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  |
+| 1518.0011 | 0.00 |  | 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  |
+| 1702.3033 | 0.00 |  | 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  |
+| 1703.9091 | 6.00 | * | 1802.0010 | 0.00 |  | 1905.9021 | 1.00 |  | 2102.1091 | 0.00 |  |
+| 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 9.70 |  | 2301.1011 | 0.00 |  |
+| 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 16.00 |  | 2302.3020 | 4.00 |  |
+| 2302.4030 | 5.00 |  | 2302.4091 | 5.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
+| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 1.00 |  | 2303.3010 | 0.00 |  |
+| 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.70 |  | 2306.2010 | 0.00 |  |
+| 2306.3010 | 0.00 |  | 2306.4110 | 0.00 |  | 2306.4910 | 0.00 |  | 2306.5010 | 0.00 |  |
+| 2306.6010 | 0.00 |  | 2306.9011 | 12.70 |  | 2306.9021 | 0.00 |  | 2308.0020 | 3.70 |  |
+| 2308.0030 | 0.00 |  | 2308.0040 | 9.70 |  | 2308.0050 | 0.00 | * | 2308.0060 | 0.00 |  |
+| 2309.9011 | 0.40 | * | 2309.9041 | 0.00 |  | 2309.9081 | 161.60 | * | 2309.9082 | 0.40 | * |
+| 2309.9089 | 0.40 | * | 3505.1010 | 0.00 |  | 3505.2010 | 12.70 |  | 3809.1010 | 18.70 |  |
+| 3823.1110 | 0.00 |  | 3823.1210 | 4.70 |  |  |  |  |  |  |  |
 | **[1]**Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio sono contrassegnate con «*». |  |  |  |  |  |  |  |  |  |  |  |
 
 Allegato 3
@@ -2711,7 +2711,7 @@ Allegato 3
 | 07.6 | Altri latticini | **[5]** |
 | 08 | Caseina | 697<br>**[5]** |
 | **[1]****In grassetto le indicazioni che divergono dalla tariffa generale.** |  |  |
-| [2] Escluse le voci 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.1010 (LF del 13 dic. 1974 su l’importazione e l’esportazione dei prodotti agricoli trasformati; RS *632.111.72*), 0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019, 0405.1099, 0405.2091, 0405.2099, 0405.9090 |  |  |
+| [2] Escluse le voci 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.2091 (LF del 13 dic. 1974 su l’importazione e l’esportazione dei prodotti agricoli trasformati; RS *632.111.72*), 0403.2029, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019, 0405.1099, 0405.2091, 0405.2099, 0405.9090 |  |  |
 | [3] In equivalenti latte: 23 360 tonnellate all’anno. |  |  |
 | [4] In equivalenti latte: 26 240 tonnellate. |  |  |
 | **[5]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
@@ -2744,15 +2744,15 @@ Allegato 3
 | Contingente<br>doganale n. | Prodotto | Volume del contingente doganale (tonnellate) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| 14 | Patate e prodotti a base di patate, di cui: | **23 750** |
-| 14.1 | Patate da semina | 4 000 |
-| 14.1.1 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 1° ottobre al 31 dicembre 2021 | **2000** |
-| 14.2 | Patate destinate alla valorizzazione | 9 250 |
-| 14.2.1 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 15 settembre al 31 dicembre 2021 | **20 000** |
-| 14.3 | Patate da tavola | 6 500 |
-| 14.3.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2021: dal 15 maggio al 30 giugno 2021 | 5 000 |
-| 14.3.2 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 1° al 31 luglio 2021 | 5 000 |
-| 14.4 | Prodotti a base di patate | 4 000 |
+| 14 | Patate e prodotti a base di patate, in equivalenti di patate, di cui: | **23 750** |
+| 14.1 | Patate da semina | **4000** |
+| 14.1.1 | Aumento temporaneo del contingente doganale parziale<br>per il 2022: dal 1° gennaio al 31 dicembre 2022 | 3000 |
+| 14.2 | Patate destinate alla valorizzazione | **9250** |
+| 14.2.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2022: dal 1° gennaio al 30 giugno 2022 | **25 000** |
+| 14.3 | Patate da tavola | **6500** |
+| 14.4 | Prodotti a base di patate, di cui: | **4000** |
+| 14.4.1 | Categoria di merce prodotti semilavorati | **1500** |
+| 14.4.2 | Categoria di merce prodotti finiti | **2500** |
 | **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non sono computate sul contingente da ripartire.** |  |  |
 
 ## 8. Disciplinamento del mercato: ortaggi o legumi freschi
@@ -2825,33 +2825,15 @@ Allegato 4
 
 | Quantitativo parziale del contingente doganale | Periodo per l’importazione all’aliquota di dazio del contingente |
 |---|---|
-| 10 000 t lorde | 5 gennaio – 31 dicembre |
-| 10 000 t lorde | 2 marzo – 31 dicembre |
+| 30 000 t lorde | 5 gennaio – 31 dicembre |
+| 20 000 t lorde | 2 marzo – 31 dicembre |
 | 10 000 t lorde | 4 maggio – 31 dicembre |
-| 10 000 t lorde | 6 luglio – 31 dicembre |
-| 15 000 t lorde | 1 settembre – 31 dicembre |
-| 15 000 t lorde | 3 novembre – 31 dicembre |
+| 5000 t lorde | 1° settembre – 31 dicembre |
+| 5000 t lorde | 3 novembre – 31 dicembre |
 
 Allegato 5
 
 Allegato 6
-
-(art. 50)
-
-# Aliquote delle tasse nel traffico merci con l’estero
-
-Per le importazioni con PGI sono riscosse le seguenti tasse amministrative:
-
-| Gruppo di merci | Tassa per lotto di merci soggetto a imposizione (CHF) |
-|---|---|
-| a. Frutta, ortaggi o legumi, compresi ortaggi o legumi congelati e piante di cipolle | <br>5.– |
-| b. Frutta da sidro e da distillazione, compresi prodotti di frutta | 5.– |
-| c. Patate, comprese patate da semina e prodotti a base di patate | 5.– |
-| d. ... |  |
-| e. Latticini (esclusi formaggio e quark) | 5.– |
-| f. Pollame, carni di pollame compresi preparati | 5.– |
-| g. Animali vivi delle specie bovina, suina, ovina, caprina<br>Sperma di bovini<br>Carni e frattaglie come pure insaccati e prodotti simili, comprese carne secca, conserve di carne ecc. | <br><br><br>5.– |
-| h. Vino bianco e rosso, nonché succo d’uva | 3.– |
 
 Allegato 7
 
@@ -2859,18 +2841,18 @@ Allegato 7
 
 # Modifica del diritto vigente
 
-...[^66]
+...[^70]
 
 [^1]: RS 910.1
-[^2]: RS 172.010
-[^3]: RS 631.0
-[^4]: RS 632.10
+[^2]: RS 631.0
+[^3]: RS 632.10
+[^4]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 696).
 [^5]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
 [^6]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
 [^7]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^8]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^9]: RS 531
-[^10]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 al 31 dic. 2021 (RU 2021 513).
+[^10]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 al 28 feb. 2022 (RU 2021 513, 679).
 [^11]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3931).
 [^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2017.
 [^13]: RS 531
@@ -2904,26 +2886,30 @@ Allegato 7
 [^41]: RS 631.01
 [^42]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
 [^43]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4545).
-[^44]: RS 0.631.256.934.953
-[^45]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^46]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^47]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
-[^48]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017, gli art. 40 cpv. 3, 4, 5 e 41 cpv. 1 lett. c entrano in vigore il 1° gen. 2018 (RU 2016 4083).
-[^49]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
-[^50]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
-[^51]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
-[^52]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
-[^53]: Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
-[^54]: RS 631.0
-[^55]: Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
-[^56]: RS 631.0
-[^57]: Abrogato dall’all. dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
-[^58]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4693).
-[^59]: [RU 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 all. n. 14 2583, 2002 1482 1789 2506 3486, 2003 529 all. n. 6 5397, 2004 3055, 2005 503 all. n. 5, 2006 867 all. n. 5 889 2507 2995 all. 4 n. II 11 4845, 2007 1469 all. 4 n. 49 2327 3417 n. III 2 4477 n. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
-[^60]: Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
-[^61]: Introdotto dal n. I dell’O del 26 ott. 2016 (RU 2016 4083). Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
-[^62]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6107). Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
-[^63]: Introdotto dal n. I 1 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
-[^64]: Questo art. ha un nuovo testo (RU 2020 5521).
-[^65]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4083).
-[^66]: Le mod. possono essere consultate alla RU 2011 5325.
+[^44]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^45]: RS 0.631.256.934.953
+[^46]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
+[^47]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^48]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^49]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
+[^50]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017, gli art. 40 cpv. 3, 4, 5 e 41 cpv. 1 lett. c entrano in vigore il 1° gen. 2018 (RU 2016 4083).
+[^51]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
+[^52]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
+[^53]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5521).
+[^54]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5521).
+[^55]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3617).
+[^56]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6107).
+[^57]: Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
+[^58]: RS 631.0
+[^59]: Nuovo testo giusta l’all. dell’O del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 979).
+[^60]: RS 631.0
+[^61]: Abrogato dall’all. dell’O del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 979).
+[^62]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 696).
+[^63]: [RU 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 all. n. 14 2583, 2002 1482 1789 2506 3486, 2003 529 all. n. 6 5397, 2004 3055, 2005 503 all. n. 5, 2006 867 all. n. 5 889 2507 2995 all. 4 n. II 11 4845, 2007 1469 all. 4 n. 49 2327 3417 n. III 2 4477 n. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265 2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
+[^64]: Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
+[^65]: Introdotto dal n. I dell’O del 26 ott. 2016 (RU 2016 4083). Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
+[^66]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6107). Abrogato dal n. I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3617).
+[^67]: Introdotto dal n. I 1 dell’O COVID-19 agricoltura del 1° apr. 2020, in vigore dal 2 apr. 2020 al 1° ott. 2020 (RU 2020 1141).
+[^68]: Questo art. ha un nuovo testo (RU 2020 5521).
+[^69]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4083).
+[^70]: Le mod. possono essere consultate alla RU 2011 5325.
