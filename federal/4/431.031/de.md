@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Verordnung vom 26. Januar 2011 über die Unternehmens-Identifikationsnummer (UIDV)"
 short: "UIDV"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2011-81-20200201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-81-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Unternehmens-Identifikationsnummer
 
 (UIDV)
 
-vom 26. Januar 2011 (Stand am 1. Februar 2020)
+vom 26. Januar 2011 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -47,7 +47,7 @@ Für die Meldung von UID-Einheiten und deren UID-Daten an das BFS sind die Regis
 - a. Handelsregister: kantonale Handelsregister, Zentralregister des Eidgenössischen Amtes für das Handelsregister;
 - b.[^5] Branchenregister: kantonale Landwirtschaftsregister, Datensammlungen von kantonalen Veterinärämtern, Datensammlungen von Kantonschemikern oder kantonalen Labors, Register des Bundesamtes für Landwirtschaft, Medizinalberuferegister (MedReg), Gesundheitsberuferegister (GesReg), Nationales Register der Gesundheitsberufe (NAREG), kantonale Anwaltsregister, kantonale Notariatsregister;
 - c. Register der AHV-Ausgleichskassen, kantonale Steuerregister, Mehrwertsteuerregister;
-- d.[^6] übrige Register: Betriebs- und Unternehmensregister des BFS, Datensammlungen der Eidgenössischen Zollverwaltung über im Import und Export registrierte Unternehmen, Zentrales Migrationsinformationssystem (ZEMIS), Register der Schweizerischen Unfallversicherungsanstalt (Suva) und der Versicherer nach Artikel 68 des Bundesgesetzes vom 20. März 1981[^7] über die Unfallversicherung, Unternehmensregister des Fürstentums Liechtenstein.
+- d.[^6] übrige Register: Betriebs- und Unternehmensregister des BFS, Datensammlungen des Bundesamts für Zoll und Grenzsicherheit[^7] über im Import und Export registrierte Unternehmen, Zentrales Migrationsinformationssystem (ZEMIS), Register der Schweizerischen Unfallversicherungsanstalt (Suva) und der Versicherer nach Artikel 68 des Bundesgesetzes vom 20. März 1981[^8] über die Unfallversicherung, Unternehmensregister des Fürstentums Liechtenstein.
 
 <sup>2</sup> Weitere UID-Stellen können UID-Einheiten melden. Ihre Meldung wird berücksichtigt, soweit nicht bereits eine Meldung aus dem Register einer UID-Stelle nach Absatz 1 vorliegt.
 
@@ -63,7 +63,7 @@ Für die Meldung von UID-Einheiten und deren UID-Daten an das BFS sind die Regis
 
 <sup>3</sup> Das BFS prüft, ob die Daten vollständig sind und ob keine Dublette vorliegt. Liegt eine Dublette vor, so meldet es den betroffenen UID-Stellen die bestehende UID.
 
-<sup>4</sup> Es kann Angaben über Mutationen in den Registern nach Artikel 3 Absatz 1 bearbeiten, soweit dies für die einwandfreie Identifizierung von UID-Einheiten erforderlich ist. Der Zugriff auf die Daten des Mehrwertsteuerregisters erfolgt mittels Abrufverfahren. Daten, die nicht in Artikel 9 aufgeführt sind, werden nicht ins UID‑Register aufgenommen.[^8]
+<sup>4</sup> Es kann Angaben über Mutationen in den Registern nach Artikel 3 Absatz 1 bearbeiten, soweit dies für die einwandfreie Identifizierung von UID-Einheiten erforderlich ist. Der Zugriff auf die Daten des Mehrwertsteuerregisters erfolgt mittels Abrufverfahren. Daten, die nicht in Artikel 9 aufgeführt sind, werden nicht ins UID‑Register aufgenommen.[^9]
 
 # 2. Abschnitt: UID und UID-Ergänzung
 
@@ -79,7 +79,7 @@ Die UID besteht aus:
 
 <sup>1</sup> Das BFS weist die UID unverzüglich der neuen UID-Einheit zu.
 
-<sup>2</sup> Das BFS oder eine von ihm bezeichnete UID-Stelle teilt der UID-Einheit die ihr zugewiesene UID mit und informiert sie über deren Bedeutung und die damit zusammenhängenden Rechte und Pflichten.[^9]
+<sup>2</sup> Das BFS oder eine von ihm bezeichnete UID-Stelle teilt der UID-Einheit die ihr zugewiesene UID mit und informiert sie über deren Bedeutung und die damit zusammenhängenden Rechte und Pflichten.[^10]
 
 ###### Art. 7 Weiterführung der UID (Art. 4 Abs. 2 UIDG)
 
@@ -113,7 +113,7 @@ Die UID-Ergänzung für das Mehrwertsteuerregister lautet:
 
 <sup>5</sup> Unter Vorbehalt spezialgesetzlicher Vorschriften ist die Verwendung der UID-Ergänzung durch die UID-Einheiten freiwillig.
 
-# 2a. Abschnitt:[^10] Einheitliche internationale Identifikationsnummer
+# 2a. Abschnitt:[^11] Einheitliche internationale Identifikationsnummer
 
 ###### Art. 8a Aufbau der einheitlichen internationalen Identifikationsnummer (Art. 2 Bst. d UIDG)
 
@@ -154,7 +154,7 @@ Als Zusatzmerkmale werden im UID-Register geführt:
 - a. Geburtsdatum, sofern es zur eindeutigen Identifikation notwendig ist;
 - b. wirtschaftliche Tätigkeit gemäss Allgemeiner Systematik der Wirtschaftszweige (NOGA);
 - c. Kategorie der UID-Einheit;
-- d.[^11]
+- d.[^12]
   die folgenden Identifikationsnummern:
   - 1. Authorised Economic Operator (AEO),
   - 2. Data Universal Numbering System (D-U-N-S-Nummer),
@@ -262,7 +262,7 @@ Das BFS erfasst, ändert oder löscht Daten von Administrativeinheiten nur auf G
 
 <sup>1</sup> Die UID-Stellen können die Kern- und Zusatzmerkmale aller UID-Einheiten einsehen.
 
-<sup>2</sup> Die UID-Stelle des Fürstentums Liechtenstein hat lediglich Zugriff auf die Daten der UID-Einheiten auf liechtensteinischem Hoheitsgebiet.[^12]
+<sup>2</sup> Die UID-Stelle des Fürstentums Liechtenstein hat lediglich Zugriff auf die Daten der UID-Einheiten auf liechtensteinischem Hoheitsgebiet.[^13]
 
 ###### Art. 20 Bekanntgabe der UID bei Sammelabfragen (Art. 11 Abs. 2 UIDG)
 
@@ -274,7 +274,7 @@ Das BFS erfasst, ändert oder löscht Daten von Administrativeinheiten nur auf G
 
 <sup>4</sup> Bei Sammelabfragen von UID durch Private werden nur UID bekannt gegeben, die öffentlich zugänglich sind.
 
-<sup>5</sup> Von Privaten wird für Sammelabfragen eine Gebühr erhoben. Diese richtet sich nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 2003[^13] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>5</sup> Von Privaten wird für Sammelabfragen eine Gebühr erhoben. Diese richtet sich nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 2003[^14] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 ###### Art. 21 Datenschutz (Art. 13 UIDG)
 
@@ -341,7 +341,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^14]
+...[^15]
 
 [^1]: SR 431.03
 [^2]: SR 192.12
@@ -349,11 +349,12 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^4]: Fassung gemäss Anhang Ziff. 1 der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4255).
 [^5]: Fassung gemäss Art. 21 der Registerverordnung GesBG vom 13. Dez. 2019, in Kraft seit 1. Febr. 2020 (AS 2020 111).
 [^6]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3675).
-[^7]: SR 832.20
-[^8]: Eingefügt durch Ziff. II 1 der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
-[^9]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6651).
-[^10]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6651).
-[^11]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3675).
-[^12]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3675).
-[^13]: SR 431.09
-[^14]: Die Änderungen können unter AS 2011 533 konsultiert werden.
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^8]: SR 832.20
+[^9]: Eingefügt durch Ziff. II 1 der V vom 8. März 2019, in Kraft seit 1. April 2019 (AS 2019 911).
+[^10]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6651).
+[^11]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6651).
+[^12]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3675).
+[^13]: Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014 (AS 2014 3675).
+[^14]: SR 431.09
+[^15]: Die Änderungen können unter AS 2011 533 konsultiert werden.
