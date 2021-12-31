@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.100"
 title: "Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83077/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/219104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16821"
 format: "pdf-layout"
 ---
@@ -91,7 +91,7 @@ Der Fürsorgebehörde der Gemeinde obliegen alle ihr durch dieses Gesetz übertr
 - a) Aufsicht über die Sozialhilfe in der Gemeinde sowie Bezeichnung der Stelle, welche Sozialhilfe gewährt;
 - b) Förderung und Koordination der öffentlichen und privaten Sozialhilfe auf Gemeindeebene;
 - c) Gewährung der wirtschaftlichen Hilfe;
-- d) Geltendmachung von familienrechtlichen Unterhalts- und Unterstützungsansprüchen sowie von Rückerstattungsansprüchen;
+- d) …
 - e) Leitung kommunaler Heime und Einrichtungen der Sozialhilfe, soweit hiefür nicht eine andere Instanz zuständig erklärt wird.
 
 ## 2. Fürsorgebehörde des Kantons
@@ -109,7 +109,7 @@ Dem zuständigen Departement obliegen:
 - a) Aufsicht über die Sozialhilfe der Gemeinden und der kantonalen Spezialdienste;
 - b) Koordination von öffentlicher und privater Sozialhilfe auf kantonaler Ebene;
 - c) Vermittlung des Verkehrs zwischen den kommunalen Fürsorgebehörden und den ausserkantonalen und ausländischen Fürsorgebehörden;
-- d) geeignete Hilfe bei der Vollstreckung der Unterhaltspflicht (Art. 290 ZGB), sofern hiefür nicht eine andere Instanz als zuständig erklärt wird;
+- d) …
 - e) Förderung der Aus- und Weiterbildung der in der Sozialhilfe tätigen Personen.
 
 ## 3. Sozialhilfe der Gemeinden
@@ -212,9 +212,7 @@ Die Heimatgemeinde ist zahlungspflichtig für:
 
 <sup>2</sup> Für das Verfahren (Unterstützungsanzeige, Abrechnung usw.) sind die Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger sinngemäss anwendbar.
 
-- 3. Familienrechtliche Unterhalts- und Unterstützungspflicht, Rückerstattung,
-
-Kürzung und Einstellung[^16]
+- 3. Familienrechtliche Unterhalts- und Unterstützungspflicht, Rückerstattung, Kürzung und Einstellung[^16]
 
 ###### § 24 Familienrechtliche Unterhalts- und Unterstützungspflicht
 
@@ -258,7 +256,7 @@ Verweigert die hilfesuchende Person trotz vorgängiger Mahnung die ihr zumutbare
 
 # IV. Heime und andere Betriebe
 
-###### §§ 28 -32[^20]
+###### §§ 28–32[^20]
 
 # V. Kostentragung
 
@@ -317,16 +315,16 @@ Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche F
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^29]
 
-[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41), vom 28. März 2007 (SEG, GS 21-124b), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14g), vom 20. Februar 2013 (GS 23-68) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 17-435 mit Änderungen vom 27. Januar 1994 (GS 18-508), vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-41), vom 28. März 2007 (SEG, GS 21-124b), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14g), vom 20. Februar 2013 (GS 23-68), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 23. Juni 2021 (Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen, GS 26-50b).
 [^2]: Angenommen in der Volksabstimmung vom 4. Dezember 1983 mit 12 026 Ja gegen 9338 Nein (Abl 1983 1061).
 [^3]: Abs. 2 in der Fassung vom 20. Februar 2013.
 [^4]: Abs. 2 in der Fassung vom 20. Februar 2013.
 [^5]: Abs. 1 in der Fassung vom 20. Februar 2013.
 [^6]: Neu eingefügt am 20. Februar 2013.
 [^7]: Fassung vom 20. Februar 2013.
-[^8]: Bst. a in der Fassung vom 20. Februar 2013.
+[^8]: Bst. a in der Fassung vom 20. Februar 2013; Bst. d aufgehoben am 23. Juni 2021.
 [^9]: Abs. 1 in der Fassung vom 20. Februar 2013.
-[^10]: Bst. a in der Fassung vom 20. Februar 2013.
+[^10]: Bst. a in der Fassung vom 20. Februar 2013; Bst. d aufgehoben am 23. Juni 2021.
 [^11]: Abs. 2 Bst. f in der Fassung vom 14. September 2011.
 [^12]: Abs. 2 neu eingefügt am 28. März 2007.
 [^13]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 20. Februar 2013.
@@ -344,5 +342,5 @@ Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die öffentliche F
 [^25]: GS 15-77, 16-144.
 [^26]: GS 15-163.
 [^27]: Aufgehoben am 20. Februar 2013.
-[^28]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^29]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2051), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 20. Februar 2013 am 1. Januar 2014 (Abl 2013 1922) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^28]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^29]: 1. Januar 1985 (GS 17-442); Änderungen vom 27. Januar 1994 am 1. Januar 1996 (GS 18-509), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2051), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 20. Februar 2013 am 1. Januar 2014 (Abl 2013 1922), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 23. Juni 2021 am 1. Januar 2022 (Abl 2021 2579) in Kraft getreten.
