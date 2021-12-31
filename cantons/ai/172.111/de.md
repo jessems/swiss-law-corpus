@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200832/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 Departemente, Amtsstellen und
 Kommissionen *
 (StKB Dep)
-vom 3. April 2001 (Stand 1. April 2021)
+vom 3. April 2001 (Stand 1. Januar 2022)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -48,8 +48,9 @@ einzureichen. *
 
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 172.111
 
@@ -186,7 +187,7 @@ Art. 4 *
 
 Departementssekretariat
 Landesbuchhaltung
-Finanzcontrolling
+Finanzkontrolle
 Amt für Informatik
 Schatzungsamt
 Steuerverwaltung
@@ -197,6 +198,7 @@ Kommissionen:
 a)
 
 b)
+c) *
 3
 
 Finanzdepartement
@@ -205,7 +207,7 @@ Amtsstellen:
 
 a)
 b)
-c)
+c) *
 d)
 e)
 f)
@@ -220,6 +222,7 @@ für landwirtschaftliche Grundstücke
 2.
 für nichtlandwirtschaftliche Grundstücke
 Informatikstrategiekommission
+Schätzungskommission für Marktwert und Bodenmehrwert
 
 Weitere Aufgaben:
 
@@ -256,7 +259,7 @@ b) *
 Aufsichtsbehörde der Ausgleichskasse
 Asylkommission
 …
-Heimkommission Torfnest
+...
 Verwaltungsrat des Gesundheitszentrums Appenzell
 Kommission für Gesundheitsförderung
 
@@ -269,7 +272,7 @@ a) *
 Departementssekretariat
 Gesundheitsamt
 Interkantonales Labor (extern)
-Kantonsarzt
+...
 Sozialamt
 Sekretariat Kindes- und Erwachsenenschutz
 
@@ -278,7 +281,7 @@ Kommissionen:
 a)
 b)
 c) *
-d)
+d) *
 e) *
 f)
 3
@@ -311,7 +314,7 @@ Amtsstellen: *
 a)
 b)
 c)
-d)
+d) *
 e)
 f) *
 2
@@ -351,9 +354,9 @@ Strassenverkehrsamt
 Kantonspolizei
 Verwaltungspolizei
 Amt für Ausländerfragen
-Amt für Militär
+Amt für Militär und Bevölkerungsschutz
 Zivilstandsamt
-Amt für Bevölkerungsschutz
+...
 …
 Gerichtskanzlei
 …
@@ -466,7 +469,6 @@ d)
 e)
 f)
 g) *
-
 6
 
 Volkswirtschaftsdepartement
@@ -498,6 +500,21 @@ Kanton Appenzell Innerrhoden
 Art. 9 *
 1
 
+Sekretariat
+Rechtsdienst
+Weibel- und Supportdienst
+Kommunikationsstelle
+Landesarchiv
+Kantonsbibliothek
+Beauftragte oder Beauftragter digitale Verwaltung
+
+Kommissionen:
+
+a)
+b) *
+c) *
+3
+
 Ratskanzlei
 
 Amtsstellen: *
@@ -508,26 +525,22 @@ c) *
 d)
 e)
 f)
+g) *
 2
 
 172.111
 
-Sekretariat
-Rechtsdienst
-Weibel- und Supportdienst
-Kommunikationsstelle
-Landesarchiv
-Kantonsbibliothek
+Schlichtungsstelle für Mietverhältnisse
+...
+...
 
-Kommissionen:
+Weitere Aufgaben: *
 
 a)
 b)
-c) *
 
-Schlichtungsstelle für Mietverhältnisse
-Stiftungsrat "Landammann Dr. Albert Broger"
-Stiftungsrat "Pro Innerrhoden" mit Museum Appenzell
+Stiftung Pro Innerrhoden
+Stiftung Landammann Dr. Albert Broger
 
 Art. 10 *
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in
@@ -540,8 +553,8 @@ Kraft.
 
 Kanton Appenzell Innerrhoden
 
-Änderungstabelle – Nach Beschluss
-Beschluss
+Änderungstabelle – Nach Beschlussdatum
+Beschlussdatum
 
 Inkrafttreten
 
@@ -866,7 +879,7 @@ geändert
 172.111
 
 Kanton Appenzell Innerrhoden
-Beschluss
+Beschlussdatum
 
 Inkrafttreten
 
@@ -1222,7 +1235,7 @@ geändert
 
 Kanton Appenzell Innerrhoden
 
-Beschluss
+Beschlussdatum
 
 Inkrafttreten
 
@@ -1252,6 +1265,106 @@ geändert
 
 2021-7
 
+28.09.2021
+
+01.01.2022
+
+Art. 4 Abs. 1, c)
+
+geändert
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 4 Abs. 2, c)
+
+eingefügt
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 5 Abs. 1, d)
+
+geändert
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 5 Abs. 2, d)
+
+geändert
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 6 Abs. 1, f)
+
+geändert
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 6 Abs. 1, h)
+
+geändert
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 9 Abs. 1, g)
+
+eingefügt
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 9 Abs. 2, b)
+
+geändert
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 9 Abs. 2, c)
+
+geändert
+
+2021-29
+
+28.09.2021
+
+01.01.2022
+
+Art. 9 Abs. 3
+
+eingefügt
+
+2021-29
+
 10
 
 172.111
@@ -1261,7 +1374,7 @@ Kanton Appenzell Innerrhoden
 Änderungstabelle – Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkrafttreten
 
@@ -1499,6 +1612,26 @@ geändert
 
 -
 
+Art. 4 Abs. 1, c)
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+2021-29
+
+Art. 4 Abs. 2, c)
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+2021-29
+
 Art. 4 Abs. 3, a)
 
 18.08.2014
@@ -1539,6 +1672,16 @@ geändert
 
 -
 
+Art. 5 Abs. 1, d)
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+2021-29
+
 Art. 5 Abs. 1, f)
 
 01.12.2015
@@ -1548,6 +1691,22 @@ Art. 5 Abs. 1, f)
 geändert
 
 -
+
+11
+
+172.111
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschlussdatum
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 5 Abs. 1, f)
 
@@ -1569,6 +1728,16 @@ aufgehoben
 
 --
 
+Art. 5 Abs. 2, d)
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+2021-29
+
 Art. 5 Abs. 2, e)
 
 05.12.2017
@@ -1578,22 +1747,6 @@ Art. 5 Abs. 2, e)
 geändert
 
 --
-
-11
-
-172.111
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 5 Abs. 3
 
@@ -1715,6 +1868,16 @@ geändert
 
 1-2019
 
+Art. 6 Abs. 1, f)
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+2021-29
+
 Art. 6 Abs. 1, h)
 
 22.01.2019
@@ -1724,6 +1887,16 @@ Art. 6 Abs. 1, h)
 geändert
 
 1-2019
+
+Art. 6 Abs. 1, h)
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+2021-29
 
 Art. 6 Abs. 1, i)
 
@@ -1875,6 +2048,21 @@ geändert
 
 2021-7
 
+12
+
+172.111
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschlussdatum
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 8 Abs. 1, i)
 
 01.09.2020
@@ -1925,6 +2113,26 @@ geändert
 
 2020-17
 
+Art. 9 Abs. 1, g)
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+2021-29
+
+Art. 9 Abs. 2, b)
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+2021-29
+
 Art. 9 Abs. 2, c)
 
 05.12.2017
@@ -1935,21 +2143,6 @@ eingefügt
 
 -
 
-12
-
-172.111
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 9 Abs. 2, c)
 
 23.06.2020
@@ -1959,6 +2152,26 @@ Art. 9 Abs. 2, c)
 geändert
 
 2020-17
+
+Art. 9 Abs. 2, c)
+
+28.09.2021
+
+01.01.2022
+
+geändert
+
+2021-29
+
+Art. 9 Abs. 3
+
+28.09.2021
+
+01.01.2022
+
+eingefügt
+
+2021-29
 
 Art. 10
 
