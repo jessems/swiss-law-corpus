@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordonnance du 15 octobre 2008 sur le Système national d’enquête (Ordonnance SNE)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20210401-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatisé de la Police judiciaire fédérale
 
 (Ordonnance JANUS)
 
-du 15 octobre 2008 (Etat le 1<sup>er</sup> avril 2021)
+du 15 octobre 2008 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -737,7 +737,7 @@ Annexe 2
 | Juge d’instruction + Ministères publics cantonaux | P | – | G | G | – | – | – | – | – | A | G | – |
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Administration fédérale des douanes** |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Office fédéral de la douane et de la sécurité des frontières****[^76]** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Domaine de commandement Opérations, cdmt Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
 | Centrales d’engagement, cdmts rég. Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
 | Planification et engagement, cdmt rég. Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
@@ -898,7 +898,7 @@ Annexe 2
 | Juge d’instruction + Ministères publics cantonaux | P | – | G | G | – | – | – | – | – | A | G | – |
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Administration fédérale des douanes** |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Office fédéral de la douane et de la sécurité des frontières** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Domaine de commandement Opérations, cdmt Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
 | Centrales d’engagement, cdmts rég. Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
 | Planification et engagement, cdmt rég. Cgfr | P | – | – | – | – | – | – | – | – | A | G | – |
@@ -1050,7 +1050,7 @@ Annexe 2
 | Juge d’instruction + Ministères publics cantonaux | P | – | G | G | – | – | A | G |
 | Surveillance de la correspondance par poste et télécommunication SCPT (CSI-DFJP) | – | – | – | – | – | – | A | – |
 | Office fédéral de la justice (OFJ), Domaine de direction Entraide judiciaire internationale | – | – | – | – | – | – | A | – |
-| **Administration fédérale des douanes** |  |  |  |  |  |  |  |  |
+| **Office fédéral de la douane et de la sécurité des frontières** |  |  |  |  |  |  |  |  |
 | Domaine de commandement Opérations, cdmt Cgfr | P | – | – | – | – | – | A | G |
 | Centrales d’engagement, cdmts rég. Cgfr | P | – | – | – | – | – | A | G |
 | Planification et engagement, cdmt rég. Cgfr | P | – | – | – | – | – | A | G |
@@ -1341,3 +1341,4 @@ Annexe 2
 [^73]: RS 120.73
 [^74]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^75]: [RO 2002 96, 2006 941, 2007 6707]
+[^76]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).

@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20210401-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2008-697-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem der Bundeskriminalpolizei
 
 (JANUS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. April 2021)
+vom 15. Oktober 2008 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -23,11 +23,13 @@ gestützt auf die Artikel 13 Absatz 1 und 15 des Bundesgesetzes vom 7. Oktober 1
 
 verordnet:
 
-# 1 1. Abschnitt: Allgemeine Bestimmungen
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-## 1........1 Art. 1Gegenstand
+###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt für das Informationssystem JANUS der Bundeskriminalpolizei nach Artikel 10, 11, 13 und 18 BPI:
+<sup>1</sup>
+
+Diese Verordnung regelt für das Informationssystem JANUS der Bundeskriminalpolizei nach Artikel 10, 11, 13 und 18 BPI:
 
 - a. die verantwortliche Behörde;
 - b. die Struktur und den Inhalt;
@@ -35,7 +37,9 @@ verordnet:
 - d. die Datenbearbeitung
 - e. den Datenschutz und die Datensicherheit;
 
-<sup>2</sup> Das JANUS setzt sich aus folgenden Subsystemen zusammen:
+<sup>2</sup>
+
+Das JANUS setzt sich aus folgenden Subsystemen zusammen:
 
 - a. System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes nach Artikel 10 BPI;
 - b. System Bundesdelikte nach Artikel 11 BPI;
@@ -43,11 +47,13 @@ verordnet:
 - d. Geschäfts- und Aktenverwaltungssystem von fedpol nach Artikel 18 BPI.
 - e.[^5] System internationale und interkantonale Polizeikooperation nach Artikel 12 BPI.
 
-## 1........1 Art. 2Zweck des JANUS und seiner Subsysteme
+###### Art. 2 Zweck des JANUS und seiner Subsysteme
 
 <sup>1</sup> Das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes dient deren Durchführung im sachlichen Zuständigkeitsbereich des Bundes.
 
-<sup>2</sup> Das System Bundesdelikte unterstützt:
+<sup>2</sup>
+
+Das System Bundesdelikte unterstützt:
 
 - a. die gesetzlichen Informations-, Koordinations- und Analyseaufgaben der Bundeskriminalpolizei;
 - b. die Durchführung von Vorermittlungen im sachlichen Zuständigkeitsbereich des Bundes;
@@ -58,9 +64,11 @@ verordnet:
 
 <sup>4</sup> Das Geschäfts- und Aktenverwaltungssystem von fedpol unterstützt die Verwaltung der Dokumente und Dossiers, die von fedpol bearbeitet werden.
 
-## 1........1 Art. 3Anwendungsbereiche
+###### Art. 3 Anwendungsbereiche
 
-<sup>1</sup> Im JANUS werden Daten bearbeitet, die im Rahmen der Aufgaben der Bundeskriminalpolizei (BKP) in ihrer Funktion als Zentralstelle nach Artikel 2 ZentG erforderlich sind:
+<sup>1</sup>
+
+Im JANUS werden Daten bearbeitet, die im Rahmen der Aufgaben der Bundeskriminalpolizei (BKP) in ihrer Funktion als Zentralstelle nach Artikel 2 ZentG erforderlich sind:
 
 - a. zur Verhinderung und Bekämpfung des illegalen Drogenhandels nach Artikel 29 des Betäubungsmittelgesetzes vom 3. Oktober 1951[^9] sowie der Artikel 9 und 10 des ZentG;
 - b. zur Erkennung und Bekämpfung des organisierten Verbrechens nach den Artikeln 7 und 8 des ZentG sowie Artikel 337 Absatz 1 des Strafgesetzbuches (StGB)[^10];
@@ -79,7 +87,7 @@ verordnet:
 
 <sup>5</sup> Die kantonalen Strafverfolgungsbehörden und die kriminalpolizeilichen Dienste der Kantone können in den Unterkategorien «Journal» und «Personen und Vorgänge» des JANUS Daten zur Bekämpfung der strafbaren Handlungen bearbeiten, für welche keine Bundesstrafgerichtsbarkeit gegeben ist und die nicht in den Anwendungsbereich der Strafprozessordnung[^20], des ZentG, des BWIS[^21] und des NDG fallen. Diese Daten werden von den Daten gemäss den Absätzen 1–4 getrennt bearbeitet. Die Bearbeitung dieser Daten richtet sich nach den kantonalen Vorschriften.[^22]
 
-## 1........1 Art. 4Verantwortliche Behörde
+###### Art. 4 Verantwortliche Behörde
 
 <sup>1</sup> Das Bundesamt für Polizei (fedpol) trägt die Verantwortung für das JANUS. Es erlässt ein Bearbeitungsreglement und bestellt einen Kontrolldienst.
 
@@ -87,9 +95,9 @@ verordnet:
 
 <sup>3</sup> Der vom Departement beauftragte Informatik-Leistungserbringer ist verantwortlich für den Betrieb des JANUS.
 
-# 2 2. Abschnitt: Struktur und Inhalt des JANUS
+# 2. Abschnitt: Struktur und Inhalt des JANUS
 
-## 2.0.......1 Art. 5Struktur des JANUS
+###### Art. 5 Struktur des JANUS
 
 Das JANUS setzt sich aus folgenden Unterkategorien zusammen:
 
@@ -104,15 +112,19 @@ Das JANUS setzt sich aus folgenden Unterkategorien zusammen:
 - i. als Text, Bild oder Ton gespeicherte Daten, die bei der Bundeskriminalpolizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren bei hängigen Strafverfahren anfallen;
 - j. als Text, Bild oder Ton gespeicherte Daten, die bei der Bundeskriminalpolizei im Rahmen von Vorermittlungen anfallen.
 
-## 2.0.......1 Art. 6Struktur der Unterkategorien «Personen und Vorgänge» und<br>«Journal»
+###### Art. 6 Struktur der Unterkategorien «Personen und Vorgänge» und<br>«Journal»
 
-<sup>1</sup> Die Unterkategorie «Personen und Vorgänge» (PV) umfasst:
+<sup>1</sup>
+
+Die Unterkategorie «Personen und Vorgänge» (PV) umfasst:
 
 - a. Stämme, mit Angaben über Personen, Organisationen oder juristische Personen;
 - b. Vorgänge, d.h. Daten über Sachverhalte, die nach kriminologischen Deliktskategorien unterschieden werden;
 - c. Subfelder, mit denen unter anderem im Text eines Vorgangs Vergleichselemente, insbesondere in Zusammenhang mit Drittpersonen, markiert und Abfragen nach diesen Vergleichselementen durchgeführt werden können. Die vollständige Liste der Subfelder ist in Anhang 1 aufgeführt.
 
-<sup>2</sup> Die Unterkategorie «Journal» (JO) umfasst:
+<sup>2</sup>
+
+Die Unterkategorie «Journal» (JO) umfasst:
 
 - a. Kopf: Daten über die Journale, welche jeweils fallbezogen geführt werden;
 - b. Details: Daten über jeden einzelnen Vorfall.
@@ -121,11 +133,13 @@ Das JANUS setzt sich aus folgenden Unterkategorien zusammen:
 
 <sup>4</sup> In den Unterkategorien «Personen und Vorgänge» und «Journal» werden die Daten, welche im Rahmen einer Vorermittlung, eines gerichtspolizeilichen Ermittlungsverfahrens nach Eröffnung durch die Untersuchungsbehörde oder aus allgemein zugänglichen Quellen erhoben worden sind, in drei entsprechend gekennzeichnete Kategorien unterteilt.
 
-## 2.0.......1 Art. 7Unterkategorie «Geschäfts- und Aktenverwaltung» (GA)
+###### Art. 7 Unterkategorie «Geschäfts- und Aktenverwaltung» (GA)
 
 <sup>1</sup> Die Unterkategorie «Geschäfts- und Aktenverwaltung» dient der Unterstützung der Verwaltung der Unterlagen und Dossiers von fedpol die sich auf Geschäfte beziehen, die natürliche und juristische Personen oder Objekte betreffen. Es kann alle Mitteilungen beinhalten, insbesondere solche, die per Telefon, elektronischer Post und Briefpost an fedpol gerichtet sind oder von ihr ausgehen.
 
-<sup>2</sup> Es erlaubt den Zugriff auf:
+<sup>2</sup>
+
+Es erlaubt den Zugriff auf:
 
 - a. spezifische, in Text- oder Bildform gespeicherte Unterlagen, die sich auf Geschäfte der Bundeskriminalpolizei beziehen;
 - b. Daten über die Übermittlung und Bearbeitung von Unterlagen und Dossiers wie auch über allfällige Recherchen die in den der Bundeskriminalpolizei zugänglichen Informationssystemen gemacht wurden;
@@ -133,11 +147,13 @@ Das JANUS setzt sich aus folgenden Unterkategorien zusammen:
 
 <sup>3</sup> Die in dieser Unterkategorie bearbeiteten Daten können nach Personen, Objekten oder Ereignissen klassifiziert werden. Sie können in anderen JANUS-Subsystemen oder Unterkategorien bearbeitet werden, wenn die spezifischen Bestimmungen zu diesen Subsystemen oder Unterkategorien es erlauben.
 
-## 2.0.......1 Art. 8Bearbeitete Daten
+###### Art. 8 Bearbeitete Daten
 
 <sup>1</sup> Zur Bekämpfung des illegalen Drogenhandels werden im JANUS nur Daten über Personen bearbeitet, die verdächtigt werden, einen derartigen Handel auszuüben, darin verwickelt oder daran beteiligt zu sein oder daraus Nutzen zu ziehen. Daten über Personen, die Drogen nur konsumieren, werden nicht registriert.
 
-<sup>2</sup> Zur Bekämpfung des organisierten Verbrechens werden Daten bearbeitet über:
+<sup>2</sup>
+
+Zur Bekämpfung des organisierten Verbrechens werden Daten bearbeitet über:
 
 - a. Organisationen, gegen die hinreichende Verdachtsgründe vorliegen, dass es sich um kriminelle Vereinigungen nach Artikel 260<sup>ter</sup> StGB[^23] handelt;
 - b. Personen, gegen die hinreichende Verdachtsgründe vorliegen, dass sie Straftaten vorbereiten, begehen oder unterstützen, bei denen die Mitwirkung einer Organisation nach Buchstabe a vermutet wird;
@@ -155,7 +171,7 @@ Das JANUS setzt sich aus folgenden Unterkategorien zusammen:
 
 <sup>8</sup> Im JANUS dürfen vorübergehend Daten über die Koordination internationaler oder interkantonaler Ermittlungen im Sinne von Artikel 2 Buchstabe b des ZentG bearbeitet werden. Diese Daten werden in einer gesonderten Datenkategorie bearbeitet. Der Kontrolldienst überprüft sie spätestens drei Jahre nach deren Erfassung und löscht sie, wenn sie nicht nach Massgabe der Absätze 1–7 bearbeitet werden können.
 
-## 2.0.......1 Art. 9Herkunft der Daten
+###### Art. 9 Herkunft der Daten
 
 Die im JANUS registrierten Daten stammen:
 
@@ -167,14 +183,18 @@ Die im JANUS registrierten Daten stammen:
 - f. von Nachprüfungen, die im Rahmen von Rechtshilfeverfahren zur Beweismittelaufnahme vorgenommen wurden;
 - g. von allgemein zugänglichen Quellen.
 
-## 2.0.......1 Art. 10Intranet JANUS und elektronische Post
+###### Art. 10 Intranet JANUS und elektronische Post
 
-<sup>1</sup> Das Intranet JANUS ist ein chiffriert betriebenes Kommunikationssystem. Es wird unabhängig von anderen Systemen betrieben. Es besteht aus:
+<sup>1</sup>
+
+Das Intranet JANUS ist ein chiffriert betriebenes Kommunikationssystem. Es wird unabhängig von anderen Systemen betrieben. Es besteht aus:
 
 - a. Intranetdiensten;
 - b. einer elektronischen Post.
 
-<sup>2</sup> Fedpol stellt das Intranet JANUS nachfolgendem Benützerkreis zur Verfügung:
+<sup>2</sup>
+
+Fedpol stellt das Intranet JANUS nachfolgendem Benützerkreis zur Verfügung:
 
 - a. den mit gerichtspolizeilichen Aufgaben betrauten Diensten des Bundes und der Kantone;
 - b. den Benutzerinnen und Benutzern des JANUS;
@@ -184,11 +204,13 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>4</sup> Die elektronische Post kann mit Ausnahme des Geschäftsinhalts des Intranet JANUS von der Bundeskriminalpolizei und anderen mit der Strafverfolgung betrauten Behörden benutzt werden, um einander Daten in sicherer Weise zu übermitteln.
 
-# 3 3. Abschnitt: Zugriffsberechtigungen
+# 3. Abschnitt: Zugriffsberechtigungen
 
-## 3.0.0......1 Art. 11Zugriff im Allgemeinen
+###### Art. 11 Zugriff im Allgemeinen
 
-<sup>1</sup> Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge notwendig ist, durch ein Abrufverfahren Zugriff (Online-Zugriff) auf das JANUS:
+<sup>1</sup>
+
+Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge notwendig ist, durch ein Abrufverfahren Zugriff (Online-Zugriff) auf das JANUS:
 
 - a.[^26] die Bundeskriminalpolizei, die Abteilung Einsatzzentrale und die Abteilung Operative Polizeikooperation bei der Hauptabteilung Internationale Polizeikooperation sowie die Sektion Polizeisysteme der Hauptabteilung Dienste;
 - b. die Bundesanwaltschaft;
@@ -211,7 +233,7 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>6</sup> Die Zugriffsberechtigungen auf die verschiedenen JANUS-Daten sind pro Benützerkategorie im Anhang 2 geregelt.
 
-## 3.0.0......1 Art. 12Zugriff auf die Unterkategorien «Personen und Vorgänge» und «Journal»
+###### Art. 12 Zugriff auf die Unterkategorien «Personen und Vorgänge» und «Journal»
 
 <sup>1</sup> In besonders gelagerten Fällen können die Stellen, welche die Daten in die Unterkategorie «Personen und Vorgänge» eingegeben haben, den Zugriff auf diese Daten einschränken, indem sie den Kreis der Personen bestimmen, die zur Bearbeitung berechtigt sind.
 
@@ -219,15 +241,15 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>3</sup> Ist ein weiterer Kanton durch das Ermittlungsverfahren betroffen, können die Bundeskriminalpolizei oder die zuständige kantonale Dienststelle der entsprechenden Behörde jenes Kantons das Online-Zugriffsrecht ebenfalls einräumen. Sie nehmen vorher mit den für das Ermittlungsverfahren zuständigen kantonalen Behörden Kontakt auf.
 
-# 4 4. Abschnitt: Datenbearbeitung
+# 4. Abschnitt: Datenbearbeitung
 
-## 4.0.0.0.....1 Art. 13Dateneingabe
+###### Art. 13 Dateneingabe
 
 <sup>1</sup> Die Bundeskriminalpolizei und die beteiligten kriminalpolizeilichen Dienste der Kantone geben die von ihnen erhobenen Daten selbst ins JANUS ein. Sie bestimmen dabei die Kategorien der Vorgänge und qualifizieren die erfassten Vorgänge als gesichert oder ungesichert anhand ihrer Herkunft, der Art der Beschaffung, ihres Inhalts und bereits vorhandener Daten.
 
 <sup>2</sup> Ausser den Daten nach Artikel 3 Absatz 5 werden bis zu ihrer Überprüfung durch den Kontrolldienst die Daten in der Unterkategorie «Personen und Vorgänge» provisorisch erfasst.[^34]
 
-## 4.0.0.0.....1 Art. 14Aktualität und Integrität der Daten
+###### Art. 14 Aktualität und Integrität der Daten
 
 <sup>1</sup> Die beteiligten kriminalpolizeilichen Dienste der Kantone erfassen im JANUS umgehend und systematisch die Informationen, zu deren Meldung sie gemäss den Artikeln 8 und 10 des ZentG verpflichtet sind.
 
@@ -235,7 +257,7 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>3</sup> Für die Erfassung verantwortlich ist der erste Benützer des JANUS, der Kenntnis entsprechender Informationen erlangt.
 
-## 4.0.0.0.....1 Art. 15Datenkontrolle
+###### Art. 15 Datenkontrolle
 
 <sup>1</sup> Der Kontrolldienst sorgt dafür, dass die im JANUS erfassten Daten, ausser den Daten im Subsystem nach Artikel 2 Absatz 3, den Bestimmungen dieser Verordnung entsprechen und dass sie technisch sowie polizeilich auswertbar sind.
 
@@ -247,26 +269,30 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>5</sup> Fedpol regelt die Einzelheiten der Datenkontrolle im Bearbeitungsreglement.
 
-## 4.0.0.0.....1 Art. 16Periodische Gesamtüberprüfung der Daten in der Unterkategorie «Personen und Vorgänge»
+###### Art. 16 Periodische Gesamtüberprüfung der Daten in der Unterkategorie «Personen und Vorgänge»
 
 <sup>1</sup> Der Kontrolldienst nimmt spätestens alle vier Jahre nach der Erfassung des ersten Eintrags eine Gesamtüberprüfung jedes Datenblocks der Unterkategorie «Personen und Vorgänge» vor.
 
-<sup>2</sup> Er prüft insbesondere:
+<sup>2</sup>
+
+Er prüft insbesondere:
 
 - a. ob die erfassten Daten jedes einzelnen Vorganges den Bestimmungen dieser Verordnung entsprechen. Er überprüft in Übereinstimmung mit Artikel 8, ob der Vorgang hinsichtlich Zuverlässigkeit und Alter noch Verdachtselemente gegen die betroffene Person liefern kann. Ist dies nicht der Fall, werden die Daten korrigiert oder gelöscht;
 - b. ob die Eintragungen in ihrer Gesamtheit pro Datenblock noch verhältnismässig und die Einträge insgesamt geeignet sind, eine Verdachtsgrundlage für weitere Abklärungen zu bilden. Sind diese Bedingungen nicht erfüllt, wird der gesamte Datenblock gelöscht.
 
 <sup>3</sup> Angaben über Drittpersonen, die seit über drei Jahren registriert sind, ohne dass für sie ein eigener Datenblock existiert, werden anlässlich der Gesamtüberprüfung anonymisiert, ausser wenn sie für ein konkretes Strafverfahren benötigt werden. Wenn solche Angaben zu Delikten im Bereich des organisierten Verbrechens in Bezug stehen, erfolgt die Anonymisierung, sofern die Daten seit über fünf Jahren registriert sind.
 
-## 4.0.0.0.....1 Art. 17Schnittstellen
+###### Art. 17 Schnittstellen
 
 <sup>1</sup> Um eine doppelte Erfassung zu vermeiden, können die Benützerinnen und Benützer in den Kantonen und beim Bund die in ihren Systemen enthaltenen Daten in das JANUS kopieren.
 
 <sup>2</sup> Fedpol regelt im Bearbeitungsreglement das Vorgehen im Einzelnen.
 
-## 4.0.0.0.....1 Art. 18Weitergabe von Daten an auskunftspflichtige Behörden
+###### Art. 18 Weitergabe von Daten an auskunftspflichtige Behörden
 
-<sup>1</sup> Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten an die folgenden, nach Artikel 4 ZentG zur Zusammenarbeit verpflichteten Behörden weitergeben:
+<sup>1</sup>
+
+Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten an die folgenden, nach Artikel 4 ZentG zur Zusammenarbeit verpflichteten Behörden weitergeben:
 
 - a. den Strafverfolgungsbehörden; insbesondere den Staatsanwaltschaften, Untersuchungsrichtern, Rechtshilfebehörden und den Organen der gerichtlichen Polizei des Bundes und der Kantone;
 - b.[^35] den Polizeistellen; insbesondere den Organen der Sicherheits- und Verwaltungspolizei des Bundes und der Kantone sowie den mit dem Vollzug des BWIS<sup>[^36]</sup> betrauten Behörden des Bundes;
@@ -276,7 +302,9 @@ Die im JANUS registrierten Daten stammen:
 - f. Behörden, die für den diplomatischen und konsularischen Verkehr zuständig sind;
 - g. anderen Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bestimmten Gütern zuständig sind.
 
-<sup>2</sup> Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Personendaten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:
+<sup>2</sup>
+
+Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Personendaten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:
 
 - a. den Behörden nach Absatz 1 Buchstabe a für deren Strafverfahren, gerichtspolizeiliche Ermittlungs- und Rechtshilfeverfahren;
 - b. den Behörden nach Absatz 1 Buchstaben b und c für deren gerichtspolizeiliche Ermittlungsverfahren sowie für die Aufgabenerfüllung nach dem BWIS;
@@ -284,9 +312,11 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>3</sup> Die Voraussetzungen der Auskunftserteilung von Behörden nach Absatz 2 ergeben sich sinngemäss aus Artikel 4 Absätze 2–4 der Verordnung vom 30. November 2001[^37] über die Wahrnehmung der kriminalpolizeilichen Aufgaben im Bundesamt für Polizei.
 
-## 4.0.0.0.....1 Art. 19Weitergabe von Daten an weitere Empfänger
+###### Art. 19 Weitergabe von Daten an weitere Empfänger
 
-<sup>1</sup> Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten folgenden weiteren Empfängern bekannt geben:
+<sup>1</sup>
+
+Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigten Auskünfte und zur Begründung ihrer Amtshilfeersuchen nötig ist, im JANUS gespeicherte Personendaten folgenden weiteren Empfängern bekannt geben:
 
 - a. den Behörden anderer Länder, welche Strafverfolgungs- und Polizeifunktionen wahrnehmen, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
 - b. den Internationalen Gerichten sowie den Internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich EUROPOL und INTERPOL), sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
@@ -302,7 +332,9 @@ Die im JANUS registrierten Daten stammen:
 - l. nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
 - m. den Aufsichtsbehörden des Bundes und der Kantone.
 
-<sup>2</sup> Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Personendaten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:
+<sup>2</sup>
+
+Darüber hinaus kann die Bundeskriminalpolizei im JANUS gespeicherte Personendaten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:
 
 - a. den Behörden anderer Länder, welche Strafverfolgungsfunktionen wahrnehmen, für deren gerichtspolizeiliche Ermittlungen, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
 - b. den Internationalen Gerichten sowie den Internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich EUROPOL und INTERPOL), für die Bearbeitung konkreter Fälle, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
@@ -315,7 +347,7 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten auf Verlangen alle Personendaten bekannt gegeben.
 
-## 4.0.0.0.....1 Art. 20Weitere Bestimmungen zur Datenweitergabe
+###### Art. 20 Weitere Bestimmungen zur Datenweitergabe
 
 <sup>1</sup> Bei der Weitergabe von Daten aus dem JANUS sind Verwertungsverbote zu beachten. Die Bundeskriminalpolizei darf Daten über Asylsuchende, anerkannte Flüchtlinge und vorläufig Aufgenommene erst nach Rücksprache mit dem zuständigen Bundesamt an ausländische Staaten weitergeben.
 
@@ -327,9 +359,11 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>5</sup> Die Weitergabe sowie Empfänger, Gegenstand und Grund des Auskunftsersuchens sind im JANUS zu registrieren.
 
-## 4.0.0.0.....1 Art. 21Bearbeitung von Daten in externen Analysesystemen
+###### Art. 21 Bearbeitung von Daten in externen Analysesystemen
 
-<sup>1</sup> Daten aus dem JANUS dürfen in ein spezielles externes Analysesystem überführt und dort zur Durchführung eines Analyseauftrages bearbeitet werden, der inhaltlich und zeitlich:
+<sup>1</sup>
+
+Daten aus dem JANUS dürfen in ein spezielles externes Analysesystem überführt und dort zur Durchführung eines Analyseauftrages bearbeitet werden, der inhaltlich und zeitlich:
 
 - a. von der Leitung der Bundeskriminalpolizei festzulegen ist; ein solcher Auftrag darf nur von dafür eigens ermächtigten Spezialisten der Bundeskriminalpolizei ausgeführt werden. Für Datenüberführungen, die den blossen Zweck der Visualisierung sprengen, ist die Zustimmung der Datenschutzberaterin oder des Datenschutzberaters des Amtes einzuholen;
 - b. von der zuständigen gerichtspolizeilichen Behörde festzulegen ist; ein solcher Auftrag darf nur von dafür eigens ermächtigten kriminalpolizeilichen Spezialisten der Kantone, nach Information der für den Datenschutz zuständigen kantonalen Behörde ausgeführt werden.
@@ -338,7 +372,7 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>3</sup> Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
-## 4.0.0.0.....1 Art. 22Aufbewahrungsdauer
+###### Art. 22 Aufbewahrungsdauer
 
 <sup>1</sup> Die Aufbewahrungsdauer für jeden im JANUS registrierten personenbezogenen Datenblock endet acht Jahre nach der Erfassung des ersten zu diesem Datenblock gehörenden Vorganges oder Details.
 
@@ -354,11 +388,11 @@ Die im JANUS registrierten Daten stammen:
 
 <sup>7</sup> Daten der Unterkategorien nach Artikel 5 Bst. i und j, die nicht mit anderen Subsystemen oder Unterkategorien verknüpft sind, werden zehn Jahre nach deren Erfassung gelöscht.
 
-## 4.0.0.0.....1 Art. 23Mitteilung der Löschung von Daten
+###### Art. 23 Mitteilung der Löschung von Daten
 
 Werden Daten im JANUS gelöscht, ausgenommen bei Daten über Drittpersonen (Art. 16 Abs. 3), so sind die erfassenden Stellen vom Kontrolldienst vorgängig darüber zu informieren.
 
-## 4.0.0.0.....1 Art. 24Archivierung
+###### Art. 24 Archivierung
 
 <sup>1</sup> Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^47] über den Datenschutz nach dem Archivierungsgesetz vom 26. Juni 1998[^48].
 
@@ -366,9 +400,9 @@ Werden Daten im JANUS gelöscht, ausgenommen bei Daten über Drittpersonen (Art.
 
 <sup>3</sup> Sie bietet dem Bundesarchiv auch die Daten und Unterlagen an, die nicht zu einem persönlichen Dossier gehören. Dieses Angebot erfolgt spätestens, nachdem der letzte dazugehörige Vorgang oder das letzte dazugehörige Detail im JANUS gelöscht worden ist.
 
-# 5 5. Abschnitt: Datenschutz und Datensicherheit
+# 5. Abschnitt: Datenschutz und Datensicherheit
 
-## 5.0.0.0.0....1 Art. 25Auskunftsrecht von betroffenen Personen
+###### Art. 25 Auskunftsrecht von betroffenen Personen
 
 Gesuche um Auskunft betreffend JANUS richten sich:
 
@@ -377,65 +411,67 @@ Gesuche um Auskunft betreffend JANUS richten sich:
 - c. nach Artikel 7 Absatz 4 BPI bei erfassten Daten nach Artikel 3 Absatz 2;
 - d. nach kantonalem Recht bei erfassten Daten nach Artikel 3 Absatz 5.
 
-## 5.0.0.0.0....1 Art. 26[^50]Datensicherheit
+###### Art. 26[^50] Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten:
 
 - a. die Verordnung vom 14. Juni 1993[^51] zum Bundesgesetz über den Datenschutz;
 - b. die Cyberrisikenverordnung vom 27. Mai 2020[^52].
 
-## 5.0.0.0.0....1 Art. 27Protokollierung
+###### Art. 27 Protokollierung
 
 <sup>1</sup> Jede Bearbeitung von Daten im JANUS ist in einem Protokoll festzuhalten. Die Protokolle werden ein Jahr lang aufbewahrt.
 
 <sup>2</sup> Das Eidgenössische Justiz- und Polizeidepartement (Departement) erlässt Weisungen über die Auswertung der Protokollierungsdaten.
 
-## 5.0.0.0.0....1 Art. 28Finanzierung
+###### Art. 28 Finanzierung
 
 <sup>1</sup> Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen zu einem zentralen Anschlusspunkt (Hauptverteiler) am Kantonshauptort.
 
-<sup>2</sup> Die Kantone übernehmen:
+<sup>2</sup>
+
+Die Kantone übernehmen:
 
 - a. die Anschaffungs- und Unterhaltskosten ihrer Geräte;
 - b. die Installations- und Betriebskosten für die Feinverteilung innerhalb der Kantone.
 
-## 5.0.0.0.0....1 Art. 29Technische Anforderungen
+###### Art. 29 Technische Anforderungen
 
 <sup>1</sup> Die von den Kantonen verwendeten Endgeräte müssen den technischen Vorschriften des Bundes entsprechen.
 
 <sup>2</sup> Fedpol regelt die Einzelheiten im Bearbeitungsreglement.
 
-# 6 5a. Abschnitt:[^53] Auswertungsplattformen
+# 5a. Abschnitt:[^53] Auswertungsplattformen
 
-## 6.0.0.0.0.0...1 Art. 29aDateneinspeisung
+###### Art. 29a Dateneinspeisung
 
 Daten werden im Auftrag der Verfahrensleitung oder von fedpol in die Auswertungsplattformen eingespeist.
 
-## 6.0.0.0.0.0...1 Art. 29bVerantwortliche Behörde
+###### Art. 29b Verantwortliche Behörde
 
 Fedpol ist für den technischen Betrieb, die Wartung und die Weiterentwicklung der Auswertungsplattformen verantwortlich.
 
-## 6.0.0.0.0.0...1 Art. 29cZweck der Auswertungsplattformen
+###### Art. 29c Zweck der Auswertungsplattformen
 
 <sup>1</sup> Die Grobauswertungsplattform dient der Aufbereitung, Auswertung und Aufbewahrung von Daten für das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes nach Artikel 10 BPI sowie der Aufbereitung und Auswertung von Informationen für das System Bundesdelikte nach Artikel 11 BPI.
 
 <sup>2</sup> Die Feinauswertungsplattform dient der detaillierten Auswertung der gemäss Absatz 1 beschafften und weitergegebenen Daten. Die Feinauswertungsplattform beinhaltet technische Spezialwerkzeuge wie Analyse- und Visualisierungshilfen sowie Filter.
 
-## 6.0.0.0.0.0...1 Art. 29dGerichtsverwertbare Nachvollziehbarkeit
+###### Art. 29d Gerichtsverwertbare Nachvollziehbarkeit
 
 Die Auswertungsplattformen müssen die gerichtsverwertbare Nachvollziehbarkeit der nach Artikel 10 BPI bearbeiteten Daten jederzeit gewährleisten.
 
-## 6.0.0.0.0.0...1 Art. 29eEinschränkung der Informatikmittel
+###### Art. 29e Einschränkung der Informatikmittel
 
 Neben den Auswertungsplattformen dürfen für die Zwecke nach Artikel 29*c* keine polizeilichen Informatikmittel eingesetzt werden.
 
-## 6.0.0.0.0.0...1 Art. 29fTechnische Architektur
+###### Art. 29f Technische Architektur
 
 <sup>1</sup> Abhängig vom Bearbeitungszweck können die auf den Auswertungsplattformen bearbeiteten Daten mit allen Systemen des polizeilichen Informationssystem-Verbundes nach Artikel 9 BPI abgeglichen und an die Systeme der Verfahrensleitung mittels Datenträger oder via elektronische Schnittstelle weitergegeben werden.
 
 <sup>2</sup> Die auf den Plattformen nach Artikel 10 BPI bearbeiteten Daten dürfen erst weitergegeben werden, wenn ein Auftrag der Verfahrensleitung vorliegt.
 
-## 6.0.0.0.0.0...1 Art. 29gOnline-Zugriffsrechte
+###### Art. 29g Online-Zugriffsrechte
 
 Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge notwendig ist, einen Online-Zugriff auf die von ihnen oder in ihrem Auftrag bearbeiteten Daten der Grob- und der Feinauswertungsplattform:
 
@@ -445,7 +481,7 @@ Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge no
 - d. die mit datenschutzrechtlichen Aufgaben betrauten Stellen von fedpol zur Erfüllung ihrer Aufgaben;
 - e. die mit technischen Aufgaben betrauten Stellen der Bundesverwaltung zur Erfüllung ihrer Aufgaben.
 
-## 6.0.0.0.0.0...1 Art. 29hDatenweitergabe im Einzelfall
+###### Art. 29h Datenweitergabe im Einzelfall
 
 <sup>1</sup> Die Verfahrensleitung entscheidet in jedem Verfahrensstand über die Fallrelevanz der nach Artikel 10 BPI bearbeiteten Daten sowie über Zeitpunkt und Umfang der Datenweitergabe in das System der verfahrensleitenden Behörden.
 
@@ -453,22 +489,26 @@ Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge no
 
 <sup>3</sup> Die BPK übergibt der Verfahrensleitung mit ihrem Schlussbericht die sichergestellten Originaldaten.
 
-<sup>4</sup> Auf den Auswertungsplattformen gespeicherte Personendaten können auf Anfrage oder spontan im Einzelfall an kantonale Behörden und an Behörden des Bundes weitergegeben werden, sofern:
+<sup>4</sup>
+
+Auf den Auswertungsplattformen gespeicherte Personendaten können auf Anfrage oder spontan im Einzelfall an kantonale Behörden und an Behörden des Bundes weitergegeben werden, sofern:
 
 - a. diese die Daten zur Erfüllung ihrer gesetzlich vorgeschriebenen Aufgaben benötigen; und
 - b. die je nach Verfahrensstand verfahrensleitende Behörde der Weitergabe der Daten zugestimmt hat.
 
-## 6.0.0.0.0.0...1 Art. 29iProtokollierung der Abfragen
+###### Art. 29i Protokollierung der Abfragen
 
 <sup>1</sup> Die Benutzung der Auswertungsplattformen ist zu protokollieren.
 
 <sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
 
-## 6.0.0.0.0.0...1 Art. 29jAufbewahrungsdauer und Datenlöschung
+###### Art. 29j Aufbewahrungsdauer und Datenlöschung
 
 <sup>1</sup> Auf den Auswertungsplattformen gespeicherte Daten für das System Bundesdelikte nach Artikel 11 BPI sind, sofern sie nicht zu den Akten in einem Straf- oder Rechtshilfeverfahren genommen wurden, nur so lange aufzubewahren, wie sie für die Erfüllung des Zwecks nach Artikel 29*c* benötigt werden.
 
-<sup>2</sup> Wurden die Daten zu den Akten eines Strafverfahrens genommen, so werden sie auf den Auswertungsplattformen gelöscht:
+<sup>2</sup>
+
+Wurden die Daten zu den Akten eines Strafverfahrens genommen, so werden sie auf den Auswertungsplattformen gelöscht:
 
 - a. mit Eingang des rechtskräftigen Urteils;
 - b. mit Einstellung des Verfahrens, soweit diese nicht in Anwendung von Artikel 319 Absatz 1 Buchstabe a oder c StPO[^57] erfolgte;
@@ -476,98 +516,106 @@ Folgende Stellen haben, soweit es zur Erfüllung ihrer gesetzlichen Aufträge no
 
 <sup>3</sup> Wurden die Daten zu den Akten eines internationalen Rechtshilfeverfahrens genommen, so werden die Daten auf den Auswertungsplattformen ohne Gegenbericht der Vollzugs- oder der Aufsichtsbehörde fünf Jahre nach Eintritt der Rechtskraft einer Schlussverfügung automatisch gelöscht. Die Aufsichts- oder die Vollzugsbehörde kann nach Rücksprache mit dem um Rechtshilfe ersuchenden Staat die Löschfrist verlängern, längstens jedoch bis zur Verfolgungsverjährung.
 
-## 6.0.0.0.0.0...1 Art. 29kAkteneinsicht
+###### Art. 29k Akteneinsicht
 
 Die Verfahrensleitung oder die Aufsichts- oder die Vollzugsbehörde erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes gemäss Artikel 10 BPI bearbeitet und aufbewahrt werden. Die Einschränkungen richten sich nach der StPO[^58].
 
-## 6.0.0.0.0.0...1 Art. 29lAuskunftsrecht
+###### Art. 29l Auskunftsrecht
 
 <sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die auf den Auswertungsplattformen für das System Bundesdelikte gemäss Artikel 11 BPI aufbereitet werden. Die Einschränkungen richten sich nach Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^59] über den Datenschutz (DSG).
 
 <sup>2</sup> Ein Recht auf Einsicht vor Ort in die Daten der Auswertungsplattformen wird aus Gründen der Informationssicherheit nicht gewährt.
 
-## 6.0.0.0.0.0...1 Art. 29mArchivierung der Daten
+###### Art. 29m Archivierung der Daten
 
 Die auf den Auswertungsplattformen nach Artikel 10 BPI bearbeiteten Daten werden, wenn sie nicht mehr benötigt werden oder bevor sie gelöscht werden müssen, dem Bundesarchiv gemäss Archivierungsgesetz vom 26. Juni 1998[^60] zur Übernahme angeboten.
 
-## 6.0.0.0.0.0...1 Art. 29nDatensicherheit
+###### Art. 29n Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten:
+<sup>1</sup>
+
+Für die Gewährleistung der Datensicherheit gelten:
 
 - a. die Verordnung vom 14. Juni 1993[^61] zum Bundesgesetz über den Datenschutz;
 - b. die Cyberrisikenverordnung vom 27. Mai 2020[^62].[^63]
 
 <sup>2</sup> Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
-# 7 5b. Abschnitt:[^64] Datenabgleichwerkzeug Terrorismus
+# 5b. Abschnitt:[^64] Datenabgleichwerkzeug Terrorismus
 
-## 7.0.0.0.0.0.0..1 Art. 29oVerantwortliche Behörde
+###### Art. 29o Verantwortliche Behörde
 
 Fedpol ist für den technischen Betrieb, die Wartung und die Weiterentwicklung des Datenabgleichwerkzeugs Terrorismus verantwortlich.
 
-## 7.0.0.0.0.0.0..1 Art. 29pZweck des Datenabgleichwerkzeugs Terrorismus
+###### Art. 29p Zweck des Datenabgleichwerkzeugs Terrorismus
 
 Das Datenabgleichwerkzeug Terrorismus dient dem Abgleich von Daten, für welche die folgenden beiden Voraussetzungen gelten:
 
 - a. Es sind Daten über Personen, von denen bekannt ist oder die in Verdacht stehen, an strafbaren Aktivitäten im Zusammenhang mit Terrorismus beteiligt zu sein.
 - b. Die Daten werden an fedpol weitergegeben werden auf der Grundlage von Artikel 351 des Strafgesetzbuchs[^65], des Staatsvertrag vom 25. Mai 1973[^66] zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen, dem Bundesgesetz vom 3. Oktober 1975[^67] zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen sowie Artikel 75*a* des Rechtshilfegesetzes vom 20. März 1981[^68].
 
-## 7.0.0.0.0.0.0..1 Art. 29qEinschränkung der Informatikmittel
+###### Art. 29q Einschränkung der Informatikmittel
 
 Neben dem Datenabgleichwerkzeug Terrorismus darf für die Zwecke nach Artikel 29*p* kein anderes Informatikmittel eingesetzt werden.
 
-## 7.0.0.0.0.0.0..1 Art. 29rVerwendung und Zugriff im Einzelfall
+###### Art. 29r Verwendung und Zugriff im Einzelfall
 
 <sup>1</sup> Das Datenabgleichwerkzeug Terrorismus wird von den zuständigen Stellen von fedpol verwendet, die für die Führung des Nationalen Zentralbüros Interpol zur Erfüllung der Aufgaben nach der Verordnung vom 21. Juni 2013[^69] über das Nationale Zentralbüro Interpol Bern zuständig sind.
 
-<sup>2</sup> Zugriff nehmen können zudem:
+<sup>2</sup>
+
+Zugriff nehmen können zudem:
 
 - a. die mit datenschutzrechtlichen Aufgaben betrauten Stellen von fedpol zur Erfüllung ihrer Aufgaben;
 - b. die mit technischen Aufgaben betrauten Stellen der Bundesverwaltung zur Erfüllung ihrer Aufgaben.
 
-## 7.0.0.0.0.0.0..1 Art. 29sDatenweitergabe im Einzelfall
+###### Art. 29s Datenweitergabe im Einzelfall
 
 <sup>1</sup> Auf dem Datenabgleichwerkzeug Terrorismus abgeglichene Daten können von fedpol in Erfüllung seiner Aufgaben als Nationales Zentralbüro Interpol an ausländische Behörden weitergegeben werden.
 
-<sup>2</sup> Auf dem Datenabgleichwerkzeug Terrorismus abgeglichene Informationen werden spontan oder auf Anfrage an folgende inländischen Behörden weitergegeben:
+<sup>2</sup>
+
+Auf dem Datenabgleichwerkzeug Terrorismus abgeglichene Informationen werden spontan oder auf Anfrage an folgende inländischen Behörden weitergegeben:
 
 - a. an die Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der StPO[^70];
 - b. an den Nachrichtendienst des Bundes, die Grenzwachtbehörden und die kantonalen Polizeibehörden, soweit sie diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
 <sup>3</sup> Die Datenweitergabe ist im System nach Artikel 12 BPI zu erfassen.
 
-## 7.0.0.0.0.0.0..1 Art. 29tProtokollierung der Abfragen
+###### Art. 29t Protokollierung der Abfragen
 
 <sup>1</sup> Die Benutzung des Datenabgleichwerkzeugs Terrorismus ist zu protokollieren.
 
 <sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
 
-## 7.0.0.0.0.0.0..1 Art. 29uDatenaktualisierung
+###### Art. 29u Datenaktualisierung
 
 Die auf dem Datenabgleichwerkzeug Terrorismus abgelegten Daten werden bei jeder Aktualisierung überschrieben.
 
-## 7.0.0.0.0.0.0..1 Art. 29vAuskunftsrecht
+###### Art. 29v Auskunftsrecht
 
 <sup>1</sup> Fedpol erteilt auf Ersuchen Auskunft über Daten, die auf dem Datenabgleichwerkzeug Terrorismus abgeglichen werden. Die Einschränkungen richten sich nach Artikel 9 DSG[^71].
 
 <sup>2</sup> Ein Recht auf Einsicht vor Ort auf die Daten des Datenabgleichwerkzeugs Terrorimus wird aus Gründen der Informationssicherheit nicht gewährt.
 
-## 7.0.0.0.0.0.0..1 Art. 29wDatensicherheit
+###### Art. 29w Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten:
+<sup>1</sup>
+
+Für die Gewährleistung der Datensicherheit gelten:
 
 - a. die Verordnung vom 14. Juni 1993[^72] zum Bundesgesetz über den Datenschutz;
 - b. die Cyberrisikenverordnung vom 27. Mai 2020[^73].[^74]
 
 <sup>2</sup> Fedpol trifft die weiteren erforderlichen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
-# 8 6. Abschnitt: Schlussbestimmungen
+# 6. Abschnitt: Schlussbestimmungen
 
-## 8.0.0.0.0.0.0.0.1 Art. 30Aufhebung bisherigen Rechts
+###### Art. 30 Aufhebung bisherigen Rechts
 
 Die JANUS-Verordnung vom 30. November 2001[^75] wird aufgehoben.
 
-## 8.0.0.0.0.0.0.0.2 Art. 31Inkrafttreten
+###### Art. 31 Inkrafttreten
 
 Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
@@ -687,7 +735,7 @@ Anhang 2
 | UR + Stawa Kantone | P | – | G | G | – | – | – | – | – | A | G | – |
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Eidgenössische Zollverwaltung** |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Bundesamt für Zoll und Grenzsicherheit****[^76]** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Kommandobereich Operationen, Kdo GWK | P | – | – | – | – | – | – | – | – | A | G | – |
 | Einsatzzentralen, Reg. Kdos GWK | P | – | – | – | – | – | – | – | – | A | G | – |
 | Planung und Einsatz, Reg Kdo GWK | P | – | – | – | – | – | – | – | – | A | G | – |
@@ -848,7 +896,7 @@ Anhang 2
 | UR + Stawa Kantone | P | – | G | G | – | – | – | – | – | A | G | – |
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | – | – | – | A | – | – |
 | Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe | – | – | – | – | – | – | – | – | A* | A | – | – |
-| **Eidgenössische Zollverwaltung** |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Bundesamt für Zoll und Grenzsicherheit** |  |  |  |  |  |  |  |  |  |  |  |  |
 | Kommandobereich Operationen, Kdo GWK | P | – | – | – | – | _– | – | – | – | A | G | – |
 | Einsatzzentralen, Reg. Kdos GWK | P | – | – | – | – | – | – | – | – | A | G | – |
 | Planung und Einsatz, Reg Kdo GWK | P | – | – | – | – | – | – | – | – | A | G | – |
@@ -1000,7 +1048,7 @@ Anhang 2
 | UR + Stawa Kantone | P | – | G | G | – | – | A | G |
 | Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD) | – | – | – | – | – | – | A | – |
 | Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe | – | – | – | – | – | – | A | – |
-| **Eidgenössische Zollverwaltung** |  |  |  |  |  |  |  |  |
+| **Bundesamt für Zoll und Grenzsicherheit** |  |  |  |  |  |  |  |  |
 | Kommandobereich Operationen, Kdo GWK | P | – | – | – | – | – | A | G |
 | Einsatzzentralen, Reg. Kdos GWK | P | – | – | – | – | – | A | G |
 | Planung und Einsatz, Reg Kdo GWK | P | – | – | – | – | – | A | G |
@@ -1290,4 +1338,5 @@ Anhang 2
 [^72]: SR 235.11
 [^73]: SR 120.73
 [^74]: Fassung gemäss Anhang Ziff. 17 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^75]: [AS 2002 96, 2006 941, 2007 6707]
+[^75]: [AS 2002 96; 2006 941; 2007 6707]
+[^76]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
