@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/6853/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Code de procédure et de juridiction administrative
 
 (CPJA)
 
-du 23.05.1991 (version entrée en vigueur le 01.01.2021)
+du 23.05.1991 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -168,6 +168,10 @@ Décrète:
 <sup>1</sup> Seules les personnes autorisées à exercer la profession d'avocat peuvent agir comme mandataires dans les affaires portées devant le Tribunal cantonal ou devant la Commission d'expropriation.
 
 <sup>2</sup> Toutefois, en matière d'assurances sociales et en matière fiscale, la représentation et l'assistance sont régies par l'article 13.
+
+###### Art. 14a Représentation et assistance – Domicile de notification
+
+<sup>1</sup> Les parties qui déposent des conclusions dans une procédure sont tenues de communiquer à l'autorité l'adresse de leur domicile ou de leur siège. Si elles sont domiciliées à l'étranger, elles doivent élire un domicile de notification en Suisse, à moins que le droit international ou l'autorité étrangère compétente n'autorise la notification directe dans l'Etat considéré.
 
 # 2 Procédure
 
@@ -352,11 +356,13 @@ Décrète:
 
 ###### Art. 38 Langue – Dérogations
 
-<sup>1</sup> Si les circonstances le justifient, notamment en cas de procédure devant une autorité cantonale, il peut être dérogé, partiellement ou totalement, aux règles énoncées aux articles 36 et 37 al. 1.
+<sup>1</sup> Si les circonstances le justifient, il peut être dérogé, partiellement ou totalement, aux règles énoncées aux articles 36 et 37 al. 1.
+
+<sup>2</sup> Auprès des autorités dont la compétence s'étend à l'ensemble du canton, les parties peuvent s'adresser oralement et par écrit dans la langue officielle de leur choix, quelle que soit la langue de la procédure.
 
 ###### Art. 39 Langue – Traduction
 
-<sup>1</sup> Dans les cas où elle n'accorde pas une dérogation, l'autorité retourne en principe les écrits d'une partie qui ne sont pas rédigés dans la langue de la procédure, en invitant leur auteur à procéder dans cette langue et en l'avertissant que, s'il ne le fait pas dans le délai fixé, elle n'entrera pas en matière.
+<sup>1</sup> En l'absence de dérogation au sens de l'article 38, l'autorité retourne en principe les écrits d'une partie qui ne sont pas rédigés dans la langue de la procédure, en invitant leur auteur à procéder dans cette langue et en l'avertissant que, s'il ne le fait pas dans le délai fixé, elle n'entrera pas en matière.
 
 <sup>2</sup> L'autorité peut aussi exiger de la partie qu'elle fournisse une traduction des pièces qui servent de moyens de preuve et qui ne sont pas rédigées dans la langue de la procédure. Si la traduction n'est pas fournie dans le délai fixé, l'autorité procède conformément à l'article 49.
 
@@ -1224,7 +1230,7 @@ Le refus doit être motivé.
 
 <sup>2</sup> Les indemnités fixées par les autorités de l'article 2 al. 1 let. a et les autorités de la juridiction administrative sont versées par le service chargé des relations avec le Pouvoir judiciaire[^1].
 
-<sup>3</sup> Si le bénéficiaire revient à meilleure fortune ou s'il est démontré que son état d'indigence n'existait pas, la collectivité publique peut exiger de lui le remboursement de ses prestations. La prétention doit être invoquée dans les dix ans dès la clôture de la procédure.
+<sup>3</sup> Si le bénéficiaire revient à meilleure fortune ou s'il est démontré que son état d'indigence n'existait pas, la collectivité publique peut exiger de lui le remboursement de ses prestations (frais de procédure non perçus, frais de représentation ou d'assistance et éventuelles autres indemnisations). La prétention doit être invoquée dans les dix ans dès la clôture de la procédure.
 
 <sup>4</sup> Le service chargé des relations avec le Pouvoir judiciaire est compétent pour demander le remboursement des indemnités fixées par les autorités de l'article 2 al. 1 let. a et les autorités de la juridiction administrative. Il reçoit à cet effet une copie du dispositif de toutes les décisions d'octroi de l'assistance judiciaire et de fixation des listes de frais des défenseurs désignés.
 
@@ -1257,6 +1263,8 @@ Le refus doit être motivé.
 <sup>1</sup> La fixation du montant des frais de procédure, de l'indemnité de partie ou de l'indemnité allouée au défenseur désigné peut faire l'objet d'une réclamation auprès de l'autorité qui a statué, lorsque seule cette partie de la décision est contestée.
 
 <sup>2</sup> Lorsque la décision sur réclamation émane d'une autorité qui ne statue pas en dernière instance cantonale, elle peut être attaquée auprès de l'autorité de recours compétente sur le fond.
+
+<sup>3</sup> Cet article ne s'applique pas en matière d'assurances sociales.
 
 # 5 Dispositions finales
 
@@ -1405,6 +1413,12 @@ BL/AGS 1991 f 242 / d 244
 | 02.11.2016 | Art. A1-6 | introduit | 01.01.2017 | 2016_138 |
 | 15.10.2020 | Art. 110a | introduit | 01.01.2021 | 2020_139 |
 | 15.10.2020 | Art. 134 al. 3 | modifié | 01.01.2021 | 2020_139 |
+| 09.09.2021 | Art. 14a | introduit | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 38 al. 1 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 38 al. 2 | introduit | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 39 al. 1 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 145b al. 3 | modifié | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 148 al. 3 | introduit | 01.01.2022 | 2021_111 |
 
 # Tableau des modifications – Par article
 
@@ -1419,6 +1433,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 14 | modifié | 12.12.2002 | 01.07.2003 | 2003_005 |
 | Art. 14 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 14a | introduit | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 20 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 21 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 21 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
@@ -1428,7 +1443,10 @@ BL/AGS 1991 f 242 / d 244
 | Art. 30 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 30 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 32 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 38 al. 1 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
+| Art. 38 al. 2 | introduit | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 39 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 39 al. 1 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 44 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 53 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 54 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
@@ -1484,8 +1502,10 @@ BL/AGS 1991 f 242 / d 244
 | Art. 145b | introduit | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 145b | modifié | 08.10.2013 | 01.01.2014 | 2013_080 |
 | Art. 145b | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 145b al. 3 | modifié | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 145c | introduit | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 147 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 148 al. 3 | introduit | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Section A1 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-1 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-2 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |

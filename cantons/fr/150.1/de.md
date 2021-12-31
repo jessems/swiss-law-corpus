@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/6853/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2021)
+vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -168,6 +168,10 @@ beschliesst:
 <sup>1</sup> Vor dem Kantonsgericht und vor der Enteignungskommission können nur die zur Ausübung des Anwaltsberufes zugelassenen Personen als Vertreter oder Beistand tätig sein.
 
 <sup>2</sup> Die Vertretung und die Verbeiständung in Sozialversicherungs- und Steuersachen richten sich nach Artikel 13.
+
+###### Art. 14a Vertretung und Verbeiständung – Zustellungsdomizil
+
+<sup>1</sup> Parteien, die in einem Verfahren Anträge einreichen, sind verpflichtet, der Behörde die Adresse ihres Wohn- oder Geschäftssitzes mitzuteilen. Wenn sich ihr Wohn- oder Geschäftssitz im Ausland befindet, müssen sie ein Zustellungsdomizil in der Schweiz wählen, es sei denn das internationale Recht oder die zuständige ausländische Behörde bewillige die direkte Zustellung im betreffenden Staat.
 
 # 2 Verfahren
 
@@ -352,11 +356,13 @@ beschliesst:
 
 ###### Art. 38 Sprache – Ausnahmen
 
-<sup>1</sup> Wenn die Umstände es rechtfertigen, insbesondere in einem Verfahren vor einer kantonalen Behörde, kann teilweise oder ganz von den Regeln der Artikel 36 und 37 Abs. 1 abgewichen werden.
+<sup>1</sup> Wenn die Umstände es rechtfertigen, kann teilweise oder ganz von den Regeln der Artikel 36 und 37 Abs. 1 abgewichen werden.
+
+<sup>2</sup> Die Parteien können sich unabhängig von der Verfahrenssprache mündlich und schriftlich in der Amtssprache ihrer Wahl an Behörden, deren Gerichtsbarkeit sich auf das ganze Kantonsgebiet erstreckt, wenden.
 
 ###### Art. 39 Sprache – Übersetzung
 
-<sup>1</sup> Gewährt die Behörde keine Ausnahme, so weist sie Eingaben einer Partei, die nicht in der Verfahrenssprache abgefasst sind, in der Regel zurück, fordert den Verfasser auf, sich dieser Sprache zu bedienen, und droht ihm an, auf die Eingabe nicht einzutreten, falls er der Aufforderung nicht innert der gesetzten Frist nachkomme.
+<sup>1</sup> Liegt keine Ausnahme im Sinne von Artikel 38 vor, so weist sie Eingaben einer Partei, die nicht in der Verfahrenssprache abgefasst sind, in der Regel zurück, fordert den Verfasser auf, sich dieser Sprache zu bedienen, und droht ihm an, auf die Eingabe nicht einzutreten, falls er der Aufforderung nicht innert der gesetzten Frist nachkomme.
 
 <sup>2</sup> Die Behörde kann von der Partei auch verlangen, eine Übersetzung der Beweisurkunden, die nicht in der Verfahrenssprache abgefasst sind, vorzulegen. Wird die Übersetzung nicht innert der gesetzten Frist eingereicht, so geht die Behörde nach Artikel 49 vor.
 
@@ -1224,7 +1230,7 @@ Die Weigerung ist zu begründen.
 
 <sup>2</sup> Die Entschädigungen, die von den Behörden nach Artikel 2 Abs. 1 Bst. a und von den Verwaltungsjustizbehörden festgesetzt worden sind, werden von dem für die Beziehungen zur richterlichen Gewalt zuständigen Amt[^1] ausgezahlt.
 
-<sup>3</sup> Gelangt der Berechtigte später zu hinreichenden Mitteln oder wird nachgewiesen, dass seine Bedürftigkeit nicht bestand, so kann das Gemeinwesen von ihm die Vergütung seiner Leistungen verlangen. Der Anspruch ist innert zehn Jahren seit Abschluss des Verfahrens geltend zu machen.
+<sup>3</sup> Gelangt der Berechtigte später zu hinreichenden Mitteln oder wird nachgewiesen, dass seine Bedürftigkeit nicht bestand, so kann das Gemeinwesen von ihm die Rückerstattung seiner Leistungen (nicht erhobene Verfahrenskosten, Kosten für Vertretung oder Verbeiständung und allfällige weitere Entschädigungen) verlangen. Der Anspruch ist innert zehn Jahren seit Abschluss des Verfahrens geltend zu machen.
 
 <sup>4</sup> Das für die Beziehungen zur richterlichen Gewalt zuständige Amt entscheidet über die Rückerstattung der Entschädigungen, die von den Behörden nach Artikel 2 Abs. 1 Bst. a und von den Verwaltungsjustizbehörden festgesetzt worden sind. Es erhält zu diesem Zweck eine Kopie aller Entscheide über die Gewährung der unentgeltlichen Rechtspflege und die Festsetzung der Kostenlisten der bezeichneten Rechtsbeistände.
 
@@ -1257,6 +1263,8 @@ Die Weigerung ist zu begründen.
 <sup>1</sup> Gegen die Festsetzung der Höhe der Verfahrenskosten, der Parteientschädigung oder der Entschädigung des zugewiesenen Rechtsbeistands ist die Einsprache an die Behörde, die entschieden hat, zulässig, sofern nur dieser Teil des Entscheides angefochten wird.
 
 <sup>2</sup> Geht der Einspracheentscheid von einer Behörde aus, die nicht als letzte kantonale Instanz entscheidet, so kann er bei der für die Hauptsache zuständigen Beschwerdeinstanz angefochten werden.
+
+<sup>3</sup> Dieser Artikel ist in Sozialversicherungssachen nicht anwendbar.
 
 # 5 Schlussbestimmungen
 
@@ -1405,6 +1413,12 @@ BL/AGS 1991 f 242 / d 244
 | 02.11.2016 | Art. A1-6 | eingefügt | 01.01.2017 | 2016_138 |
 | 15.10.2020 | Art. 110a | eingefügt | 01.01.2021 | 2020_139 |
 | 15.10.2020 | Art. 134 Abs. 3 | geändert | 01.01.2021 | 2020_139 |
+| 09.09.2021 | Art. 14a | eingefügt | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 38 Abs. 1 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 38 Abs. 2 | eingefügt | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 39 Abs. 1 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 145b Abs. 3 | geändert | 01.01.2022 | 2021_111 |
+| 09.09.2021 | Art. 148 Abs. 3 | eingefügt | 01.01.2022 | 2021_111 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1419,6 +1433,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 8 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 14 | geändert | 12.12.2002 | 01.07.2003 | 2003_005 |
 | Art. 14 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 14a | eingefügt | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 20 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 21 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 21 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
@@ -1428,7 +1443,10 @@ BL/AGS 1991 f 242 / d 244
 | Art. 30 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 30 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 32 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 38 Abs. 1 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
+| Art. 38 Abs. 2 | eingefügt | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 39 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 39 Abs. 1 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 44 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 53 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 54 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
@@ -1484,8 +1502,10 @@ BL/AGS 1991 f 242 / d 244
 | Art. 145b | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 145b | geändert | 08.10.2013 | 01.01.2014 | 2013_080 |
 | Art. 145b | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 145b Abs. 3 | geändert | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Art. 145c | eingefügt | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 147 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 148 Abs. 3 | eingefügt | 09.09.2021 | 01.01.2022 | 2021_111 |
 | Abschnitt A1 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-1 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-2 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
