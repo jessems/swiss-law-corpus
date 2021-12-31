@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordinanza del 3 luglio 2001 sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito (ORPMUE)"
 short: "ORPMUE"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2002-164-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-164-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
 832.112.5
 
-Ordinanza<br>sulla riduzione dei premi nell’assicurazione malattie<br>per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda o in Norvegia**[^1]**
+Ordinanza<br>sulla riduzione dei premi nell’assicurazione malattie<br>per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda o in Norvegia[^1]
 
 (ORPMUE)
 
-del 3 luglio 2001 (Stato 1° gennaio 2020)
+del 3 luglio 2001 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -67,15 +67,15 @@ Sono considerate reddito computabile le seguenti entrate:
 
 ###### Art. 5[^11] Corsi di conversione
 
-La sostanza netta ai sensi dell’articolo 3 capoverso 3 e il reddito computabile ai sensi dell’articolo 4 vengono convertiti in franchi svizzeri secondo il corso di conversione dell’Amministrazione federale delle dogane valido al momento della richiesta.
+La sostanza netta ai sensi dell’articolo 3 capoverso 3 e il reddito computabile ai sensi dell’articolo 4 vengono convertiti in franchi svizzeri secondo il corso di conversione dell’Ufficio federale della dogana e della sicurezza dei confini[^12] valido al momento della richiesta.
 
 ###### Art. 6 Reddito determinante
 
 <sup>1</sup> Il reddito determinante si ottiene convertendo il reddito computabile giusta l’articolo 4 secondo il potere d’acquisto nel Paese di residenza del beneficiario in funzione della differenza tra potere d’acquisto in Svizzera e potere d’acquisto nel Paese di residenza.
 
-<sup>2</sup> Il Dipartimento federale dell’interno (Dipartimento) fissa ogni anno il fattore di conversione per ciascuno degli Stati membri dell’Unione europea nonché per l’Islanda e la Norvegia basandosi sulle statistiche fornite da organizzazioni internazionali.[^12]
+<sup>2</sup> Il Dipartimento federale dell’interno (Dipartimento) fissa ogni anno il fattore di conversione per ciascuno degli Stati membri dell’Unione europea nonché per l’Islanda e la Norvegia basandosi sulle statistiche fornite da organizzazioni internazionali.[^13]
 
-###### Art. 7[^13] Premi medi
+###### Art. 7[^14] Premi medi
 
 Al fine di stabilire il diritto a una riduzione dei premi, sono determinanti i premi medi dell’assicurazione obbligatoria delle cure medico-sanitarie fissati ogni anno dal Dipartimento per ogni Stato membro dell’Unione europea, per l’Islanda e la Norvegia applicabili ai beneficiari di rendite ed i loro familiari assicurati.
 
@@ -85,7 +85,7 @@ Al fine di stabilire il diritto a una riduzione dei premi, sono determinanti i p
 
 <sup>2</sup> Tale modulo va richiesto presso l’Istituzione comune o presso le rappresentanze estere competenti.
 
-###### Art. 9[^14] Inizio e rinnovo del diritto
+###### Art. 9[^15] Inizio e rinnovo del diritto
 
 <sup>1</sup> Le richieste di riduzione di premi possono essere presentate soltanto per l’anno in corso e retroattivamente per tre mesi al massimo. Quale data della richiesta fa stato quella del timbro postale apposto sul modulo.
 
@@ -111,7 +111,7 @@ Al fine di stabilire il diritto a una riduzione dei premi, sono determinanti i p
 
 Se durante l’anno la situazione familiare o il Paese di residenza del beneficiario di una rendita sono cambiati o le sue condizioni economiche hanno subìto modifiche durature, l’Istituzione comune procede a un nuovo esame del diritto a una riduzione dei premi.
 
-###### Art. 13[^15] Estinzione del diritto a una riduzione dei premi
+###### Art. 13[^16] Estinzione del diritto a una riduzione dei premi
 
 Il diritto a una riduzione dei premi si estingue il giorno in cui non ne sono più soddisfatte le condizioni. L’Istituzione comune calcola l’importo della riduzione dei premi fino a quel giorno e lo comunica all’assicuratore e all’assicurato.
 
@@ -119,39 +119,39 @@ Il diritto a una riduzione dei premi si estingue il giorno in cui non ne sono pi
 
 <sup>1</sup> L’Istituzione comune versa all’assicuratore l’importo annuo delle riduzioni dei premi per ogni beneficiario.
 
-<sup>2</sup> Gli articoli 106*b*–106*e* dell’ordinanza del 27 giugno 1995[^16] sull’assicurazione malattie si applicano per analogia al versamento delle riduzioni dei premi.[^17]
+<sup>2</sup> Gli articoli 106*b*–106*e* dell’ordinanza del 27 giugno 1995[^17] sull’assicurazione malattie si applicano per analogia al versamento delle riduzioni dei premi.[^18]
 
 <sup>3</sup> Non vengono versati importi inferiori a 50 franchi per famiglia e per anno civile.
 
-<sup>4</sup> ...[^18]
+<sup>4</sup> ...[^19]
 
-###### Art. 15[^19] Restituzione
+###### Art. 15[^20] Restituzione
 
 In caso di estinzione del diritto a una riduzione dei premi, l’assicuratore chiede all’assicurato la differenza del premio. L’assicuratore rimborsa all’Istituzione comune la riduzione dei premi indebitamente ricevuta dall’assicurato.
 
 ###### Art. 16 Versamento dei sussidi federali
 
-<sup>1</sup> Su richiesta dell’Istituzione comune i sussidi federali necessari per la riduzione dei premi vengono versati dall’UFSP[^20] entro i limiti dei crediti stanziati.
+<sup>1</sup> Su richiesta dell’Istituzione comune i sussidi federali necessari per la riduzione dei premi vengono versati dall’UFSP[^21] entro i limiti dei crediti stanziati.
 
 <sup>2</sup> I sussidi federali non utilizzati durante l’anno in corso vanno detratti da quelli previsti per l’anno successivo.
 
 ###### Art. 17 Conteggio e controllo dell’impiego dei sussidi federali
 
-<sup>1</sup> Gli articoli 5 capoversi 1 e 2 e 6 dell’ordinanza del 7 novembre 2007[^21] concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie (ORPM) si applicano per analogia al conteggio e al controllo dell’impiego dei sussidi federali.[^22]
+<sup>1</sup> Gli articoli 5 capoversi 1 e 2 e 6 dell’ordinanza del 7 novembre 2007[^22] concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie (ORPM) si applicano per analogia al conteggio e al controllo dell’impiego dei sussidi federali.[^23]
 
-<sup>2</sup> L’apposito modulo va compilato distinguendo i dati dei singoli Stati membri dell’Unione europea, dell’Islanda e della Norvegia e dei singoli assicuratori.[^23]
+<sup>2</sup> L’apposito modulo va compilato distinguendo i dati dei singoli Stati membri dell’Unione europea, dell’Islanda e della Norvegia e dei singoli assicuratori.[^24]
 
 ###### Art. 18 Esecuzione
 
 Il Dipartimento ha la facoltà di emanare disposizioni più dettagliate in merito all’esecuzione della presente ordinanza.
 
-###### Art. 19[^24]
+###### Art. 19[^25]
 
 ###### Art. 20 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2002.
 
-# Disposizione finale della modifica del 9 novembre 2005[^25]
+# Disposizione finale della modifica del 9 novembre 2005[^26]
 
 ...
 
@@ -165,9 +165,9 @@ v = u * r(a) / r(p)
 
 - v = percentuale della liquidazione in capitale
 - a = età dell’assicurato al momento dell’attribuzione del capitale
-- p = età ordinaria che dà diritto alla rendita di vecchiaia secondo l’articolo 21 della legge federale del 20 dicembre 1946[^26] sull’assicurazione per la vecchiaia e per i superstiti
-- u = aliquota minima di conversione secondo l’articolo 14 capoverso 2 della legge federale del 25 giugno 1982[^27] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-- r = rendita annua secondo l’età di pensionamento in base alla «Tabella per la conversione di prestazioni in capitale in rendite vitalizie» del febbraio 2016 dell’Amministrazione federale delle contribuzioni[^28]
+- p = età ordinaria che dà diritto alla rendita di vecchiaia secondo l’articolo 21 della legge federale del 20 dicembre 1946[^27] sull’assicurazione per la vecchiaia e per i superstiti
+- u = aliquota minima di conversione secondo l’articolo 14 capoverso 2 della legge federale del 25 giugno 1982[^28] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+- r = rendita annua secondo l’età di pensionamento in base alla «Tabella per la conversione di prestazioni in capitale in rendite vitalizie» del febbraio 2016 dell’Amministrazione federale delle contribuzioni[^29]
 
 [^1]: Nuovo testo giusta il n. I dell’O del 22 mag. 2002, in vigore dal 1° giu. 2002 (RU 2002 1641).
 [^2]: RS 832.10
@@ -180,20 +180,21 @@ v = u * r(a) / r(p)
 [^9]: RS 831.40
 [^10]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
 [^11]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
-[^12]: Nuovo testo giusta il n. I dell’O del 22 mag. 2002, in vigore dal 1° giu. 2002 (RU 2002 1641).
+[^12]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^13]: Nuovo testo giusta il n. I dell’O del 22 mag. 2002, in vigore dal 1° giu. 2002 (RU 2002 1641).
-[^14]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^14]: Nuovo testo giusta il n. I dell’O del 22 mag. 2002, in vigore dal 1° giu. 2002 (RU 2002 1641).
 [^15]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
-[^16]: RS 832.102
-[^17]: Nuovo testo giusta il n. II 2 dell’O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
-[^18]: Abrogato dal n. II 2 dell’O del 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3527).
-[^19]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
-[^20]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-[^21]: RS 832.112.4
-[^22]: Nuovo testo giusta l’art. 9 cpv. 2 dell’O del 7 nov. 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie, in vigore dal 1° gen. 2008 (RU 2007 6071).
-[^23]: Nuovo testo giusta il n. I dell’O del 22 mag. 2002, in vigore dal 1° giu. 2002 (RU 2002 1641).
-[^24]: Abrogato dal n. IV 53 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^25]: RU 2005 6645. Abrogato dal n. I dell’O del 20 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3901).
-[^26]: RS 831.10
-[^27]: RS 831.40
-[^28]: Il documento può essere consultato all’indirizzo www.ufsp.admin.ch/rif.
+[^16]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^17]: RS 832.102
+[^18]: Nuovo testo giusta il n. II 2 dell’O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
+[^19]: Abrogato dal n. II 2 dell’O del 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3527).
+[^20]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^21]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+[^22]: RS 832.112.4
+[^23]: Nuovo testo giusta l’art. 9 cpv. 2 dell’O del 7 nov. 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie, in vigore dal 1° gen. 2008 (RU 2007 6071).
+[^24]: Nuovo testo giusta il n. I dell’O del 22 mag. 2002, in vigore dal 1° giu. 2002 (RU 2002 1641).
+[^25]: Abrogato dal n. IV 53 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^26]: RU 2005 6645. Abrogato dal n. I dell’O del 20 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3901).
+[^27]: RS 831.10
+[^28]: RS 831.40
+[^29]: Il documento può essere consultato all’indirizzo www.ufsp.admin.ch/rif.
