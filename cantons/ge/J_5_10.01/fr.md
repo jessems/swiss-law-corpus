@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208413/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/218737/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
 
-Texte en vigueur
-Dernières modifications au 31 août 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er janvier 2022
 
 Règlement d’exécution de la loi
 sur les allocations familiales
@@ -72,14 +73,13 @@ a) l'ayant droit est domicilié, avec le ou les enfants pris en considération p
 le canton de Genève, et que
 b) aucun supplément n'est versé pour le même enfant sur la base de cette autre législation cantonale, sous
 réserve d'un éventuel complément différentiel versé en application de l'article 7, alinéa 2, de la loi fédérale.
-Art. 3
-
-Droit aux allocations en cas d'empêchement de travailler (art. 10, al. 3, de la loi)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
-1 La personne qui, en raison d'une maladie, d'un accident ou d'une grossesse, a dû interrompre son activité
 
+Art. 3
+Droit aux allocations en cas d'empêchement de travailler (art. 10, al. 3, de la loi)
+1 La personne qui, en raison d'une maladie, d'un accident ou d'une grossesse, a dû interrompre son activité
 lucrative, peut toucher les allocations versées par la caisse d'allocations familiales pour personnes sans activité
 (CAFNA) pendant une durée de 720 jours suivant l'interruption de son activité. Sont déduites de cette durée les
 allocations touchées depuis le début de l'empêchement de travailler, en application de la loi fédérale sur les
@@ -131,8 +131,6 @@ Chapitre III
 
 Organisation des caisses d'allocations familiales privées
 
-Art. 5
-
 Procédure d’autorisation pour une caisse d’allocations familiales privée (art. 14, al. 1, de la
 loi)
 1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d’allocations familiales au
@@ -144,10 +142,12 @@ activité indépendante qu’elle regroupe;
 d) l’indication du nombre des salariés occupés par chaque employeur mentionné à la lettre c.
 2 Le département de la cohésion sociale (15) (ci-après : département) statue par écrit dans les 3 mois dès la
 réception de la demande complète.(2)
+Art. 5
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
+
 Art. 6
 
 Procédure d'autorisation pour une caisse d'allocations familiales privée gérée par une
@@ -216,19 +216,20 @@ caisses.
 Chapitre VI
 
 Couverture financière
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
+
 Art. 12
 Taux de contribution et taux de frais de gestion (art. 27 de la loi)
-1 Le taux de contribution s'élève à 2,45% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
-3, du présent règlement est réservé.(12)
+1 Le taux de contribution s'élève à 2,4% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
+3, du présent règlement est réservé.(18)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l'exception
 de celui de la caisse d'allocations familiales des administrations et institutions publiques (CAFAC), qui s'élève
 à 0,075% des salaires et/ou revenus soumis à cotisation AVS, de celui du service cantonal d'allocations
 familiales (SCAF), qui s'élève à 0,185% des salaires et/ou revenus soumis à cotisation AVS, et de celui de la
-caisse d'allocations familiales pour personnes sans activité (CAFNA), qui s'élève à 3,3% des prestations
-versées.(14)
+caisse d'allocations familiales pour personnes sans activité (CAFNA), qui s'élève à 4,1% des prestations
+versées.(18)
 3 Le taux de frais de gestion pour le traitement des dossiers des personnes de condition indépendante qui
 s'acquittent de la contribution minimale annuelle fixée par l'article 13, alinéa 3, du présent règlement, s'élève à
 0,12% de la somme résultant de la conversion de la contribution en revenu.
@@ -282,7 +283,7 @@ Effet suspensif (art. 38 de la loi)
 sur la partie générale du droit des assurances sociales, du 11 septembre 2002.
 2 La caisse peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la
 décision. Une telle requête doit être traitée sans délai.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
 Art. 17
@@ -306,7 +307,7 @@ a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du
-recours auprès de la chambre des assurances sociales de la Cour de justice(3).
+recours auprès de la chambre des assurances sociales de la Cour de justice (3).
 
 Chapitre VIII
 
@@ -387,7 +388,7 @@ vigueur
 15.02.2014
 01.01.2015
 01.01.2016
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familiales (RAF)
 13. n.t. : 12/2
@@ -395,17 +396,20 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 15. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 16. n.t. : 14/1e
 17. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+18. n.t. : 12/1, 12/2
 
 25.11.2015
 01.11.2017
 04.09.2018
 21.11.2018
 31.08.2021
+20.10.2021
 
 01.01.2016
 01.01.2018
 04.09.2018
 01.01.2019
 31.08.2021
+01.01.2022
 
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
