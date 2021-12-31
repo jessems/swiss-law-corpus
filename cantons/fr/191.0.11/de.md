@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/6928/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.0.11/versions/7112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg
 
 (Katholisches Kirchenstatut)
 
-vom 14.12.1996 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.12.1996 (Fassung in Kraft getreten am 01.01.2022)
 
 Die Katholiken[^1] des Kantons Freiburg, Gemeinschaft der in Jesus Christus versammelten Gläubigen, eins mit dem Diözesanbischof und dem Nachfolger Petri,
 
@@ -739,7 +739,7 @@ geben sich folgendes Kirchenstatut:
 
 <sup>1</sup> Ein Reglement legt den Schutz der Rechte von Personen fest, über die Daten bearbeitet werden.
 
-<sup>2</sup> Die kantonale Aufsichtsbehörde für Öffentlichkeit und Datenschutz wird bei der Ausarbeitung des Reglements zu Rate gezogen.
+<sup>2</sup> Die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation wird bei der Ausarbeitung des Reglements zu Rate gezogen.
 
 ###### Art. 80 Veröffentlichung der amtlichen Erlasse
 
@@ -1055,6 +1055,7 @@ BL/AGS 1997 f 158 / d 160
 | 31.08.2017 | Art. 54 | geändert | 01.01.2018 | 2018_015 |
 | 31.08.2017 | Art. 55 | geändert | 01.01.2018 | 2018_015 |
 | 13.12.2017 | Art. 42 | geändert | 01.01.1998 | 2018_015 |
+| 31.01.2022 | Art. 79 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1110,6 +1111,7 @@ BL/AGS 1997 f 158 / d 160
 | Art. 74a | eingefügt | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 75 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 79 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 79 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 82 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
 | Art. 90 | geändert | 16.06.2012 | 01.10.2013 | 2014_044 |
 
