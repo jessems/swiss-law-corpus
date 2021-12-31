@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193132/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -20,14 +20,15 @@ nach Einsichtnahme in den Antrag des Regierungsrates vom 8. Juli 1998,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1. 1 Diesem Gesetz unterstehen die an der Volksschule tätigen Geltungsbereich
+§ 1.33 1 Diesem Gesetz unterstehen die an der Volksschule tätigen Geltungsbereich
 Lehrpersonen, die im Lehrplan vorgesehene Fächer unterrichten. Sie
 werden von den Gemeinden gemäss kantonalem Recht beschäftigt.25
 2 Die Bestimmungen dieses Gesetzes gelten auch für die Schulleiterinnen und Schulleiter mit Ausnahme der §§ 3 Abs. 1–3, 6, 7 Abs. 3
 und 4, 8 Abs. 3, 11 b, 18, 19, 21 Abs. 1, 23 Abs. 3, 25–27.20
-3 §§ 24, 24 a und 24 b gelten auch für weitere Lehrpersonen, die
-eine Lehrtätigkeit im Rahmen der Volksschulgesetzgebung ausüben.18
-4 §§ 24 a und 24 b gelten für alle Lehrpersonen mit einem Lehrdiplom, das zu einer Lehrtätigkeit im Rahmen der Volksschulgesetzgebung berechtigt.18
+3 §§ 24, 24 a, 24 b und 24 c gelten auch für weitere Lehrpersonen,
+die eine Lehrtätigkeit im Rahmen der Volksschulgesetzgebung ausüben.
+4 §§ 24 a, 24 b und 24 c gelten für alle Lehrpersonen mit einem
+Lehrdiplom, das zu einer Lehrtätigkeit im Rahmen der Volksschulgesetzgebung berechtigt.
 § 1 a.27 Die Gemeinden und die für das Bildungswesen zuständige Bearbeitung
 Direktion bearbeiten Personendaten, einschliesslich besonderer Per- von Personensonendaten, soweit es für die Begründung, Durchführung und Beendi- daten
 gung eines Arbeitsverhältnisses gemäss §§ 1 und 25 notwendig ist.
@@ -40,8 +41,7 @@ Gemeinden31 aufgrund der Schülerzahlen, eines pro Schulstufe festge- Vollzeit- 
 legten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen einheiten
 in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der
 kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,7 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der
-Strukturen der Volksschule und der Lektionentafel werden bei der
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
@@ -49,6 +49,7 @@ Strukturen der Volksschule und der Lektionentafel werden bei der
 
 Lehrpersonalgesetz (LPG)
 
+Strukturen der Volksschule und der Lektionentafel werden bei der
 Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen. Die Verordnung regelt die Zuteilungsberechnung.30
 2 Die Gemeinden31 legen in einem Stellenplan die Aufteilung der
 Vollzeiteinheiten auf die Abteilungen und Klassen fest.
@@ -128,7 +129,7 @@ Einschreiten
 son aufheben. Vorbehalten bleibt § 10 Abs. 1.
 2 Sie ist befugt, anstelle der Gemeinden31 zu handeln, wenn diese
 ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 3
 
@@ -219,7 +220,7 @@ auf die Tätigkeitsbereiche gemäss §§ 18–18 c und die Präsenzzeit der Tät
 a. Grundsatz
 19 c.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 5
 
@@ -321,15 +322,16 @@ b. es das Wohl der Schule verlangt, insbesondere wenn eine Gefährdung der Schü
 2 Eine Wiederbeschäftigung kann befristet oder unbefristet erfolgen. Sie kann mit Auflagen wie Supervision, Therapie, Begutachtung
 oder Verhaltensanweisungen verbunden werden.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 7
 
 412.31
-Entzug des
-Lehrdiploms
 
 Lehrpersonalgesetz (LPG)
+
+Entzug des
+Lehrdiploms
 
 § 24 b.18 1 Die für das Bildungswesen zuständige Direktion kann
 ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine
@@ -344,7 +346,15 @@ zum Schuldienst im Kanton Zürich verweigert oder entzogen.
 5 Die Direktion meldet die Verweigerung oder den Entzug der
 Zulassung zum Schuldienst der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und jener Instanz, die das Lehrdiplom
 ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
-6 Die Direktion regelt das Administrativverfahren.
+6 . . .34
+
+Massnahmen
+während einer
+Administrativuntersuchung
+
+§ 24 c.32 Während einer Administrativuntersuchung trifft die für
+das Bildungswesen zuständige Direktion die im Interesse der Schule
+notwendigen vorsorglichen Massnahmen.
 
 III. Besondere Bestimmungen für Vikariate
 Anstellung
@@ -360,16 +370,17 @@ Beendigung
 
 § 26. 1 Bei Vikariaten endet das Arbeitsverhältnis in der Regel
 durch Ablauf der Anstellungsdauer oder Wegfall des Abordnungsgrundes.
-2 Die Vikarin oder der Vikar und die für das Bildungswesen zuständige Direktion können zudem das Arbeitsverhältnis unter Einhaltung
-einer Frist von drei Tagen kündigen. Eine Anhörung wird in der Regel
-nachträglich durchgeführt.
-3 §§ 19 und 20 des Personalgesetzes3 sind nicht anwendbar.
 
 8
 
 Lehrpersonalgesetz (LPG)
 
 412.31
+
+2 Die Vikarin oder der Vikar und die für das Bildungswesen zuständige Direktion können zudem das Arbeitsverhältnis unter Einhaltung
+einer Frist von drei Tagen kündigen. Eine Anhörung wird in der Regel
+nachträglich durchgeführt.
+3 §§ 19 und 20 des Personalgesetzes3 sind nicht anwendbar.
 
 § 27. 1 Die Verordnung5 regelt die Entlöhnung der Vikarinnen und Lohn
 Vikare.
@@ -410,22 +421,22 @@ besoldungsgesetz vom 3. Juli 1949 aufgehoben.
 OS 56, 34. In Kraft seit 1. Oktober 2000 (OS 56, 216).
 In Kraft seit 1. Februar 2000 (OS 56, 53).
 3 LS 177.10.
-4 LS 412.100.
-5 LS 412.311.
-6 SR 220.
-7 Text siehe OS 56, 39.
 2
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 9
 
 412.31
-8
+4
 
 Lehrpersonalgesetz (LPG)
 
-Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar
+LS 412.100.
+LS 412.311.
+6 SR 220.
+7 Text siehe OS 56, 39.
+8 Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar
 2005 (OS 59, 482).
 9 Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005
 (OS 59, 482).
@@ -465,11 +476,7 @@ seit 1. August 2014.
 24 Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen
 an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. August 2015.
-25 Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen
-an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
-seit 1. August 2015.
-26 Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft
-seit 1. Januar 2016.
+5
 
 10
 
@@ -477,9 +484,14 @@ Lehrpersonalgesetz (LPG)
 
 412.31
 
-27
+25
 
-Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
+Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen
+an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
+seit 1. August 2015.
+26 Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft
+seit 1. Januar 2016.
+27 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
 71, 463; ABl 2016-10-14).
 28 Eingefügt durch G vom 2. September 2013 (OS 71, 73; ABl 2011, 3764). In
@@ -490,7 +502,13 @@ Kraft seit 1. August 2017 (ABl 2015-03-27).
 seit 1. August 2018.
 31 Fassung gemäss G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In Kraft
 seit 1. Januar 2021.
+32 Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021
+(OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+33 Fassung gemäss G über die Administrativuntersuchung vom 22. Februar 2021
+(OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+34 Aufgehoben durch G über die Administrativuntersuchung vom 22. Februar
+2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 11
