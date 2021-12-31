@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Loi fédérale du 14 décembre 2001 sur la culture et la production cinématographiques (Loi sur le cinéma, LCin)"
 short: "LCin"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-283-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-283-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la culture et la production cinématographiques
 
 (Loi sur le cinéma, LCin)
 
-du 14 décembre 2001 (Etat le 1<sup>er</sup> janvier 2017)
+du 14 décembre 2001 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -48,7 +48,7 @@ Par film suisse on entend tout film:
 
 ###### Art. 3 Création cinématographique suisse
 
-La Confédération soutient le rayonnement culturel, la vitalité économique, la continuité et le potentiel de développement de la production cinématographique suisse indépendante. A cet effet, elle peut allouer des aides financières ou fournir d’autres formes de soutien pour promouvoir l’élaboration de projets, la réalisation et l’exploitation:
+La Confédération soutient le rayonnement culturel, la vitalité économique, la continuité et le potentiel de développement de la production cinématographique suisse indépendante. À cet effet, elle peut allouer des aides financières ou fournir d’autres formes de soutien pour promouvoir l’élaboration de projets, la réalisation et l’exploitation:
 
 - a. de films suisses;
 - b. de films coproduits par la Suisse et l’étranger.
@@ -106,7 +106,7 @@ La Confédération peut conclure des conventions de prestations avec les personn
 
 <sup>3</sup> La durée de validité des régimes d’encouragement est comprise entre trois et cinq ans.
 
-###### Art. 12 Evaluation
+###### Art. 12 Évaluation
 
 <sup>1</sup> Le bien-fondé et l’efficacité des régimes d’encouragement et des instruments sont évalués régulièrement.
 
@@ -118,21 +118,21 @@ La Confédération peut conclure des conventions de prestations avec les personn
 
 ###### Art. 13[^6] Formes des aides financières
 
-<sup>1</sup> Dans le cadre des crédits alloués, les aides financières sont versées sous la forme de contributions à fonds perdus, de garanties de déficit, de bonifications d’intérêts, de cautionnements, de prestations en nature ou de prêts remboursables sous condition.
+<sup>1</sup> Dans le cadre des crédits alloués, les aides financières sont versées sous la forme de contributions à fonds perdu, de garanties de déficit, de bonifications d’intérêts, de prestations en nature ou de prêts remboursables sous condition.[^7]
 
 <sup>2</sup> Un soutien peut aussi être accordé sous la forme de conseils, de recommandations, de patronages ou d’autres prestations non monétaires.
 
 ###### Art. 14 Décisions portant sur les aides financières ou d’autres formes de soutien
 
-<sup>1</sup> Les décisions portant sur les aides financières ou d’autres formes de soutien sont prises par l’office compétent[^7].
+<sup>1</sup> Les décisions portant sur les aides financières ou d’autres formes de soutien sont prises par l’office compétent[^8].
 
 <sup>2</sup> L’office compétent fait examiner par des commissions d’experts ou des experts mandatés les demandes ayant trait aux domaines dans lesquels il ne dispose pas des connaissances nécessaires.
 
-<sup>3</sup> …[^8]
+<sup>3</sup> …[^9]
 
 ###### Art. 15 Octroi et répartition des moyens
 
-<sup>1</sup> Le financement de l’encouragement du cinéma se fonde sur l’art. 27 de la loi du 11 décembre 2009 sur l’encouragement de la culture[^9].[^10]
+<sup>1</sup> Le financement de l’encouragement du cinéma se fonde sur l’art. 27 de la loi du 11 décembre 2009 sur l’encouragement de la culture[^10].[^11]
 
 <sup>2</sup> Le produit de la taxe visant à promouvoir la diversité de l’offre, les contributions d’organismes de diffusion télévisuelle ainsi que les éventuelles contributions et dons de tiers sont enregistrés dans le compte financier pour être réaffectés à l’encouragement du cinéma.
 
@@ -184,11 +184,11 @@ La diversité de l’offre est assurée dans une région donnée si, compte tenu
 
 <sup>1</sup> Les films soutenus par la Confédération doivent être disponibles dans plus d’une langue nationale.
 
-<sup>2</sup> Une entreprise ne peut exploiter un film en première projection publique dans les salles de cinéma ou à d’autres fins que si elle possède pour l’ensemble du territoire de la Suisse les droits pour toutes les versions linguistiques qui y sont exploitées.[^11]
+<sup>2</sup> Une entreprise ne peut exploiter un film en première projection publique dans les salles de cinéma ou à d’autres fins que si elle possède pour l’ensemble du territoire de la Suisse les droits pour toutes les versions linguistiques qui y sont exploitées.[^12]
 
-<sup>3</sup> L’exploitation par des diffuseurs de programmes de télévision dans des programmes au sens de l’art. 2, let. a, de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^12] fait exception.[^13]
+<sup>3</sup> L’exploitation par des diffuseurs de programmes de télévision dans des programmes au sens de l’art. 2, let. a, de la loi fédérale du 24 mars 2006 sur la radio et la télévision[^13] fait exception.[^14]
 
-###### Art. 20 Evaluation et mesures correctives
+###### Art. 20 Évaluation et mesures correctives
 
 <sup>1</sup> L’office compétent évalue périodiquement, sur la base des données visées à l’art. 24, l’impact des activités et des mesures visées à l’art. 17. Il publie les résultats de l’évaluation et donne à la branche, en particulier aux organisations ayant passé des accords au sens de l’art. 17, al. 3, la possibilité de se prononcer.
 
@@ -232,11 +232,11 @@ La diversité de l’offre est assurée dans une région donnée si, compte tenu
 
 <sup>3</sup> Les entreprises de projection des villes clés communiquent toutes les semaines – les autres, tous les mois – les titres des films projetés, les salles dans lesquelles ils ont été projetés et, pour chaque titre et chaque salle, le nombre d’entrées enregistrées.
 
-<sup>3bis</sup> Les entreprises qui exploitent des films en dehors des salles de cinéma communiquent tous les ans les résultats de l’exploitation des films par version linguistique.[^14]
+<sup>3bis</sup> Les entreprises qui exploitent des films en dehors des salles de cinéma communiquent tous les ans les résultats de l’exploitation des films par version linguistique.[^15]
 
 <sup>4</sup> Les données sont communiquées à la Confédération ou à une organisation reconnue par cette dernière.
 
-<sup>5</sup> Les données visées aux al. 2 à 3<sup>bis</sup> sont publiées périodiquement.[^15]
+<sup>5</sup> Les données visées aux al. 2 à 3<sup>bis</sup> sont publiées périodiquement.[^16]
 
 # Chapitre 4 Commissions
 
@@ -256,7 +256,7 @@ La Commission du cinéma doit en particulier être consultée:
 
 <sup>4</sup> Le DFI règle l’organisation et la procédure. Il peut instituer des comités composés de membres de la Commission du cinéma pour leur confier des tâches particulières.
 
-###### Art. 26[^16] Commissions d’experts
+###### Art. 26[^17] Commissions d’experts
 
 <sup>1</sup> Des commissions d’experts chargées d’examiner les demandes de soutien sont instituées.
 
@@ -294,17 +294,17 @@ La Commission du cinéma doit en particulier être consultée:
 
 ###### Art. 31 Poursuite pénale
 
-<sup>1</sup> La poursuite pénale et le jugement des infractions sont régis par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^17].
+<sup>1</sup> La poursuite pénale et le jugement des infractions sont régis par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^18].
 
 <sup>2</sup> L’autorité de poursuite et de jugement de la Confédération au sens de la loi fédérale sur le droit pénal administratif est le DFI.
 
 # Chapitre 6 Procédure et coopération internationale
 
-###### Art. 32[^18] Procédure et voies de droit
+###### Art. 32[^19] Procédure et voies de droit
 
 <sup>1</sup> La procédure et les voies de droit sont régies par les dispositions générales de la procédure fédérale.
 
-<sup>2</sup> …[^19]
+<sup>2</sup> …[^20]
 
 <sup>3</sup> Dans les procédures de recours contre des décisions concernant des aides financières, le grief de l’inopportunité ne peut pas être invoqué.
 
@@ -328,11 +328,11 @@ Afin de promouvoir les relations internationales dans le domaine cinématographi
 
 ###### Art. 35 Abrogation du droit en vigueur
 
-La loi fédérale du 28 septembre 1962 sur le cinéma[^20] est abrogée.
+La loi fédérale du 28 septembre 1962 sur le cinéma[^21] est abrogée.
 
 ###### Art. 36 Modification du droit en vigueur
 
-…[^21]
+…[^22]
 
 ###### Art. 37 Référendum et entrée en vigueur
 
@@ -340,27 +340,28 @@ La loi fédérale du 28 septembre 1962 sur le cinéma[^20] est abrogée.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> août 2002[^22]
+Date de l’entrée en vigueur: 1<sup>er</sup> août 2002[^23]
 
 [^1]: RS 101
 [^2]: FF 2000 5019
-[^3]: Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^3]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
 [^4]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er juil. 2016 (RO 2015 5637).
 [^5]: Nouvelle expression selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. II 3 de l’annexe à la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^7]: Office fédéral de la culture
-[^8]: Abrogé par le ch. 41 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
-[^9]: RS 442.1
-[^10]: Nouvelle teneur selon le ch. II 3 de l’annexe à la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^11]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
-[^12]: RS 784.40
-[^13]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
-[^14]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
+[^6]: Nouvelle teneur selonl’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^7]: Nouvelle teneur selon le ch. I 2 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^8]: Office fédéral de la culture
+[^9]: Abrogé par l’annexe ch. 41 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
+[^10]: RS 442.1
+[^11]: Nouvelle teneur selonl’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
+[^13]: RS 784.40
+[^14]: Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
-[^16]: Nouvelle teneur selon le ch. I 2.3 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-[^17]: RS 313.0
-[^18]: Nouvelle teneur selon le ch. 41 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
-[^19]: Abrogé par le ch. II 3 de l’annexe à la L du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^20]: [RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,1975 1801, 1987 1579, 1991 857 app. ch. 7, 1992 288 annexe ch. 18]
-[^21]: Les mod. peuvent être consultées au RO 2002 1904.
-[^22]: ACF du 3 juil. 2002
+[^16]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5637).
+[^17]: Nouvelle teneur selon le ch. I 2.3 de l’O du 9 nov. 2011 (Réexamen des commissions extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^18]: RS 313.0
+[^19]: Nouvelle teneur selon l’annexe ch. 41 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
+[^20]: Abrogé parl’annexe ch. II 3 de la L du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^21]: [RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,1975 1801, 1987 1579, 1991 857 app. ch. 7, 1992 288 annexe ch. 18]
+[^22]: Les mod. peuvent être consultées au RO 2002 1904.
+[^23]: ACF du 3 juil. 2002
