@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/183"
 title: "Verordnung vom 27. Februar 2019 zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (V-NISSG)"
 short: "V-NISSG"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20190601/de/xml/fedlex-data-admin-ch-eli-cc-2019-183-20190601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtion
 
 (V-NISSG)
 
-vom 27. Februar 2019 (Stand am 1. Juni 2019)
+vom 27. Februar 2019 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -270,9 +270,9 @@ Das BAG vollzieht den 3. Abschnitt über Veranstaltungen mit Laserstrahlung wie 
 
 <sup>2</sup> Es stellt den Vollzugsorganen von Bund und Kantonen Vollzugshilfen zur Verfügung.
 
-###### Art. 25 Aufgaben der Eidgenössischen Zollverwaltung
+###### Art. 25 Aufgaben des BAZG
 
-Die Eidgenössische Zollverwaltung vollzieht das Ein- und Durchfuhrverbot nach Artikel 23 Absatz 1.
+Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^5] vollzieht das Ein- und Durchfuhrverbot nach Artikel 23 Absatz 1.
 
 ###### Art. 26 Gebühren
 
@@ -280,7 +280,7 @@ Die Eidgenössische Zollverwaltung vollzieht das Ein- und Durchfuhrverbot nach A
 
 <sup>2</sup> Für Kontrollen, die zu keinen Beanstandungen führen, werden keine Gebühren erhoben.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^5].
+<sup>3</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^6].
 
 ###### Art. 27 Kontrollen der Vollzugsorgane und Mitwirkungspflichten
 
@@ -294,9 +294,9 @@ Die Eidgenössische Zollverwaltung vollzieht das Ein- und Durchfuhrverbot nach A
 
 ###### Art. 28 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Schall- und Laserverordnung vom 28. Februar 2007[^6] wird aufgehoben.
+<sup>1</sup> Die Schall- und Laserverordnung vom 28. Februar 2007[^7] wird aufgehoben.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^8]
 
 ###### Art. 29 Übergangsbestimmungen
 
@@ -307,9 +307,9 @@ Die Betreiberinnen und Betreiber müssen ihre Solarien:
 - a. spätestens ein Jahr nach dem Inkrafttreten dieser Verordnung nach den Bestimmungen dieser Verordnung angepasst haben und entsprechend betreiben;
 - b. spätestens bis zum 1. Januar 2022 so angepasst haben und ab diesem Zeitpunkt so betreiben, dass sie von Personen unter 18 Jahren nicht genutzt werden können.
 
-<sup>2</sup> Behandlungen nach Anhang 2 Ziffer 1 dürfen noch bis fünf Jahre nach dem Inkrafttreten dieser Verordnung ohne Sachkundenachweis gemäss Artikel 5 durchgeführt werden. Dabei richtet sich die Verwendung von Lasern der Klasse 4 und hochenergetischen gepulsten nichtkohärenten Lichtquellen, die als Medizinprodukte in Verkehr sind, nach Anhang 6 Ziffer 1 Buchstaben b und c sowie Ziffer 2 Buchstaben b und c MepV[^8], in der Fassung vom 24. März 2010[^9].
+<sup>2</sup> Behandlungen nach Anhang 2 Ziffer 1 dürfen noch bis fünf Jahre nach dem Inkrafttreten dieser Verordnung ohne Sachkundenachweis gemäss Artikel 5 durchgeführt werden. Dabei richtet sich die Verwendung von Lasern der Klasse 4 und hochenergetischen gepulsten nichtkohärenten Lichtquellen, die als Medizinprodukte in Verkehr sind, nach Anhang 6 Ziffer 1 Buchstaben b und c sowie Ziffer 2 Buchstaben b und c MepV[^9], in der Fassung vom 24. März 2010[^10].
 
-<sup>3</sup> Veranstaltungen mit Laserstrahlung dürfen noch bis 18 Monate nach dem Inkrafttreten dieser Verordnung nach der Schall- und Laserverordnung vom 28. Februar 2007[^10] durchgeführt werden.
+<sup>3</sup> Veranstaltungen mit Laserstrahlung dürfen noch bis 18 Monate nach dem Inkrafttreten dieser Verordnung nach der Schall- und Laserverordnung vom 28. Februar 2007[^11] durchgeführt werden.
 
 <sup>4</sup> Laserpointer der Klassen 1M, 2M, 3R, 3B und 4 müssen bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung fachgerecht entsorgt werden. Bis dahin ist ihr Besitz zulässig, jegliche Verwendung jedoch verboten.
 
@@ -339,7 +339,7 @@ Anhang 1
 
 Folgende Angaben müssen im Bestrahlungsplan gerätespezifisch umgesetzt werden und von Nutzerinnen und Nutzern auf den Geräten einfach einstellbar sein:
 
-| Sitzungsserie | Sitzung | Bestrahlungszeit | Bestrahlungsmenge<sup>[^11]</sup> | Wartezeit zur nächsten Behandlung | Beitrag zur maximalen Jahresdosis<sup>[^12]</sup> |
+| Sitzungsserie | Sitzung | Bestrahlungszeit | Bestrahlungsmenge<sup>[^12]</sup> | Wartezeit zur nächsten Behandlung | Beitrag zur maximalen Jahresdosis<sup>[^13]</sup> |
 |---|---|---|---|---|---|
 | 1 | 1. Sitzung bei nicht gebräunter Haut | Angabe des Betreibers | Max. 100 J/m<sup>2</sup> | 48 Stunden | Angabe des Betreibers |
 |  | 2. Sitzung bei nicht gebräunter Haut | Angabe des Betreibers mind. 10 Minuten | Max. 250 J/m<sup>2</sup> | 48 Stunden | Angabe des Betreibers |
@@ -508,7 +508,7 @@ Anhang 3
 
 - 1.2.1
   Während der planmässigen Durchführung der Veranstaltung wie auch im Fehlerfall darf die Laserstrahlung im Publikumsbereich:
-  - a. die maximal zulässige Bestrahlungsstärke (MZB) nach der Norm SN EN 60825-1:2014[^13], «Sicherheit von Lasereinrichtungen – Teil 1: Klassifizierung von Anlagen und Anforderungen», für die Hornhaut nicht überschreiten;
+  - a. die maximal zulässige Bestrahlungsstärke (MZB) nach der Norm SN EN 60825-1:2014[^14], «Sicherheit von Lasereinrichtungen – Teil 1: Klassifizierung von Anlagen und Anforderungen», für die Hornhaut nicht überschreiten;
   - b. den Wert von 0.02 x MZB für die Hornhaut nicht überschreiten, sofern nicht dafür gesorgt werden kann, dass das Publikum keine Hilfsmittel wie Ferngläser benutzt.
 - 1.2.2 Die Laserstrahlung darf nicht unkontrolliert auf reflektierende Oberflächen oder Objekte treffen.
 - 1.2.3 Die Lasereinrichtungen, Spiegel, und Targets müssen fest installiert sein und gegen Erschütterung, Vibrationen und Windeinflüsse gesichert sein.
@@ -607,7 +607,7 @@ Wer Veranstaltungen mit elektroakustisch verstärktem Schall mit einem mittleren
 
 - 2.1 die Schallemissionen soweit begrenzen, dass die Immissionen den mittleren Schallpegel von 96 dB(A) nicht übersteigen;
 - 2.2 das Publikum im Eingangsbereich der Veranstaltung deutlich sichtbar auf die mögliche Schädigung des Gehörs durch hohe Schallpegel hinweisen;
-- 2.3 dem Publikum Gehörschütze nach der Norm SN EN 352-2:2002[^14], «Gehörschützer – Allgemeine Anforderungen – Teil 2: Gehörschutzstöpsel», kostenlos anbieten;
+- 2.3 dem Publikum Gehörschütze nach der Norm SN EN 352-2:2002[^15], «Gehörschützer – Allgemeine Anforderungen – Teil 2: Gehörschutzstöpsel», kostenlos anbieten;
 - 2.4 den mittleren Schallpegel während der Veranstaltung mit einem Schallpegelmessgerät nach Ziffer 5.2 überwachen;
 - 2.5 die Messgeräte nach Ziffer 5.4 einstellen.
 
@@ -631,7 +631,7 @@ Wer Veranstaltungen mit elektroakustisch verstärktem Schall mit einem mittleren
   dem Publikum eine oder mehrere Ausgleichszonen zur Verfügung stellen:
   - a. in welcher der mittlere Schallpegel von 85 dB(A) nicht überschritten werden darf,
   - b. welche mindestens 10 Prozent der Fläche der Veranstaltung umfassen, die für den Aufenthalt des Publikums bestimmt sind,
-  - c. welche für das Publikum klar ersichtlich gekennzeichnet und während der Veranstaltung frei zugänglich sein müssen sowie, unter Beachtung der Verordnung vom 28. Oktober 2009[^15] zum Schutz vor dem Passivrauchen, einen ausreichend grossen rauchfreien Teil umfassen.
+  - c. welche für das Publikum klar ersichtlich gekennzeichnet und während der Veranstaltung frei zugänglich sein müssen sowie, unter Beachtung der Verordnung vom 28. Oktober 2009[^16] zum Schutz vor dem Passivrauchen, einen ausreichend grossen rauchfreien Teil umfassen.
 
 ## 4 Veranstaltungen ohne elektroakustisch verstärkten Schall
 
@@ -648,13 +648,13 @@ Wer Veranstaltungen mit nicht elektroakustisch verstärktem Schall mit einem mit
 - 5.1.2 Bei Messungen, die am Ermittlungsort ermittelt werden, gilt der für die Veranstaltung anwendbare Grenzwert als eingehalten, wenn der Messwert kleiner als der Grenzwert ist oder diesem entspricht.
 - 5.1.3
   Weicht der Messort vom Ermittlungsort ab, so müssen die Immissionen auf diesen umgerechnet werden. Dabei ist zu beachten:
-  - a. Die Schallpegeldifferenz zwischen dem Mess- und dem Ermittlungsort wird anhand eines definierten Breitbandsignals (Rosa Rauschen / programmsimuliertes Rauschen nach der Norm IEC‑60268-1:1985[^16], «Equipements pour systèmes électroacoustiques – Partie 1: Généralités») oder anhand einer gleichwertigen Methode berechnet.
+  - a. Die Schallpegeldifferenz zwischen dem Mess- und dem Ermittlungsort wird anhand eines definierten Breitbandsignals (Rosa Rauschen / programmsimuliertes Rauschen nach der Norm IEC‑60268-1:1985[^17], «Equipements pour systèmes électroacoustiques – Partie 1: Généralités») oder anhand einer gleichwertigen Methode berechnet.
   - b. Der Ermittlungsort und die Schallpegeldifferenz sowie die Methode sind schriftlich festzuhalten.
   - c. Bei Messungen, die nicht am Ermittlungsort ermittelt werden, gilt der für die Veranstaltung anwendbare Grenzwert als eingehalten, wenn der Messwert beim Messort zuzüglich der Schallpegeldifferenz kleiner ist als der Grenzwert oder diesem entspricht.
 
 ### 5.2 Messmittel
 
-- 5.2.1 Die Anforderungen an die Messmittel und an die Genauigkeitsklassen der Schallpegelmesser richten sich für kantonale Vollzugsorgane nach der Verordnung des EJPD vom 24. September 2010[^17] über Messmittel für die Schallmessung.
+- 5.2.1 Die Anforderungen an die Messmittel und an die Genauigkeitsklassen der Schallpegelmesser richten sich für kantonale Vollzugsorgane nach der Verordnung des EJPD vom 24. September 2010[^18] über Messmittel für die Schallmessung.
 - 5.2.2
   Die Messgeräte der Veranstalterinnen und Veranstalter müssen ermöglichen:
   - a. die Messung des A-bewerteten Schallpegels LA;
@@ -679,16 +679,17 @@ Zur Messung des Schallpegels werden die Messgeräte mit folgenden Einstellungen 
 [^2]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^3]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^4]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^5]: SR 172.041.1
-[^6]: AS 2007 1307, 2010 4489, 2012 793
-[^7]: Die Änderung kann unter AS 2019 999 konsultiert werden.
-[^8]: SR 812.213
-[^9]: AS 2004 4037, 2010 1215
-[^10]: AS 2007 1307, 2010 4489, 2012 793
-[^11]: Gewichtet nach dem Erythem-Wirkungsspektrum gemäss Norm SN EN 60335-2-27:2013, «Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-27: Besondere Anforderungen für Hautbestrahlungsgeräte mit Ultraviolett- und Infrarotstrahlung».
-[^12]: Gewichtet mit dem Wirkungsspektrum für den nicht-melanozytären Hautkrebs gemäss Norm SN EN 60335-2-27:2013, «Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-27: Besondere Anforderungen für Hautbestrahlungsgeräte mit Ultraviolett- und Infrarotstrahlung».
-[^13]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^6]: SR 172.041.1
+[^7]: AS 2007 1307; 2010 4489; 2012 793
+[^8]: Die Änderung kann unter AS 2019 999 konsultiert werden.
+[^9]: SR 812.213
+[^10]: AS 2004 4037; 2010 1215
+[^11]: AS 2007 1307; 2010 4489; 2012 793
+[^12]: Gewichtet nach dem Erythem-Wirkungsspektrum gemäss Norm SN EN 60335-2-27:2013, «Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-27: Besondere Anforderungen für Hautbestrahlungsgeräte mit Ultraviolett- und Infrarotstrahlung».
+[^13]: Gewichtet mit dem Wirkungsspektrum für den nicht-melanozytären Hautkrebs gemäss Norm SN EN 60335-2-27:2013, «Sicherheit elektrischer Geräte für den Hausgebrauch und ähnliche Zwecke – Teil 2-27: Besondere Anforderungen für Hautbestrahlungsgeräte mit Ultraviolett- und Infrarotstrahlung».
 [^14]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^15]: SR 818.311
-[^16]: Diese Norm ist nur in Französisch und Englisch erhältlich und kann bei der Electrosuisse, Luppmenstrasse 1, 8320 Fehraltorf, www.electrosuisse.ch, gegen Rechnung bezogen oder beim Bundesamt für Gesundheit, Schwarzenburgstrasse 157, 3097 Liebefeld kostenlos eingesehen werden.
-[^17]: SR 941.210.1
+[^15]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: SR 818.311
+[^17]: Diese Norm ist nur in Französisch und Englisch erhältlich und kann bei der Electrosuisse, Luppmenstrasse 1, 8320 Fehraltorf, www.electrosuisse.ch, gegen Rechnung bezogen oder beim Bundesamt für Gesundheit, Schwarzenburgstrasse 157, 3097 Liebefeld kostenlos eingesehen werden.
+[^18]: SR 941.210.1

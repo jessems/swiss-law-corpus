@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/183"
 title: "Ordinanza del 27 febbraio 2019 concernente la legge federale sulla protezione dai pericoli delle radiazioni non ionizzanti e degli stimoli sonori (O-LRNIS)"
 short: "O-LRNIS"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20190601/it/xml/fedlex-data-admin-ch-eli-cc-2019-183-20190601-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/183/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2019-183-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la legge federale sulla protezione dai pericoli delle r
 
 (O-LRNIS)
 
-del 27 febbraio 2019 (Stato 1° giugno 2019)
+del 27 febbraio 2019 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -270,9 +270,9 @@ L’UFSP esegue le disposizioni della sezione 3 concernente le manifestazioni ch
 
 <sup>2</sup> Mette a disposizione degli organi esecutivi della Confederazione e dei Cantoni aiuti all’esecuzione.
 
-###### Art. 25 Compiti dell’Amministrazione federale delle dogane
+###### Art. 25 Compiti dell’UDSC
 
-L’Amministrazione federale delle dogane esegue le disposizioni concernenti i divieti di importazione e transito di cui all’articolo 23 capoverso 1.
+L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^5] esegue le disposizioni concernenti i divieti di importazione e transito di cui all’articolo 23 capoverso 1.
 
 ###### Art. 26 Emolumenti
 
@@ -280,7 +280,7 @@ L’Amministrazione federale delle dogane esegue le disposizioni concernenti i d
 
 <sup>2</sup> Per i controlli che non danno adito a contestazioni non sono riscossi emolumenti.
 
-<sup>3</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^5] sugli emolumenti.
+<sup>3</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^6] sugli emolumenti.
 
 ###### Art. 27 Controlli degli organi di esecuzione e obblighi di collaborazione
 
@@ -294,9 +294,9 @@ L’Amministrazione federale delle dogane esegue le disposizioni concernenti i d
 
 ###### Art. 28 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 28 febbraio 2007[^6] sugli stimoli sonori e i raggi laser è abrogata.
+<sup>1</sup> L’ordinanza del 28 febbraio 2007[^7] sugli stimoli sonori e i raggi laser è abrogata.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^8]
 
 ###### Art. 29 Disposizioni transitorie
 
@@ -307,9 +307,9 @@ I gestori di solarium devono:
 - a. al più tardi un anno dopo l’entrata in vigore della presente ordinanza, aver adeguato e gestire di conseguenza i solarium secondo le prescrizioni della stessa;
 - b. al più tardi entro il 1° gennaio 2022, aver adeguato e da questa data gestire i solarium in modo che non possano essere utilizzati dalle persone di età inferiore ai 18 anni.
 
-<sup>2</sup> I trattamenti di cui all’allegato 2 numero 1 possono continuare a essere eseguiti fino a cinque anni dopo l’entrata in vigore della presente ordinanza senza la necessità di un attestato di competenza di cui all’articolo 5. Per l’utilizzo di laser della classe 4 e di sorgenti di luce pulsata non coerente ad alta intensità immessi sul mercato come dispositivi medici si applica l’allegato 6 numero 1 lettere b e c nonché numero 2 lettere b e c ODmed[^8], nella versione del 24 marzo 2010[^9].
+<sup>2</sup> I trattamenti di cui all’allegato 2 numero 1 possono continuare a essere eseguiti fino a cinque anni dopo l’entrata in vigore della presente ordinanza senza la necessità di un attestato di competenza di cui all’articolo 5. Per l’utilizzo di laser della classe 4 e di sorgenti di luce pulsata non coerente ad alta intensità immessi sul mercato come dispositivi medici si applica l’allegato 6 numero 1 lettere b e c nonché numero 2 lettere b e c ODmed[^9], nella versione del 24 marzo 2010[^10].
 
-<sup>3</sup> Le manifestazioni che prevedono l’impiego di radiazione laser possono continuare a svolgersi secondo le disposizioni dell’ordinanza del 28 febbraio 2007[^10] sugli stimoli sonori e i raggi laser fino a 18 mesi dopo l’entrata in vigore della presente ordinanza.
+<sup>3</sup> Le manifestazioni che prevedono l’impiego di radiazione laser possono continuare a svolgersi secondo le disposizioni dell’ordinanza del 28 febbraio 2007[^11] sugli stimoli sonori e i raggi laser fino a 18 mesi dopo l’entrata in vigore della presente ordinanza.
 
 <sup>4</sup> I puntatori laser delle classi 1M, 2M, 3R, 3B e 4 devono essere smaltiti in modo corretto al più tardi entro un anno dall’entrata in vigore della presente ordinanza. Fino a questa data è permesso il loro possesso ma non il loro utilizzo.
 
@@ -339,7 +339,7 @@ Allegato 1
 
 Le seguenti indicazioni devono essere attuate nel programma di esposizione specifico dell’apparecchio e gli utenti devono poterle impostare facilmente sugli apparecchi:
 
-| Serie di sedute | Seduta | Tempo di esposizione | Dose di esposizione<sup>[^11]</sup> | Periodo di attesa fino all’esposizione successiva | Contributo alla dose massima annuale<sup>[^12]</sup> |
+| Serie di sedute | Seduta | Tempo di esposizione | Dose di esposizione<sup>[^12]</sup> | Periodo di attesa fino all’esposizione successiva | Contributo alla dose massima annuale<sup>[^13]</sup> |
 |---|---|---|---|---|---|
 | 1 | 1<sup>a</sup> seduta con pelle non abbronzata | Indicazione del gestore | Max. 100 J/m<sup>2</sup> | 48 ore | Indicazione del gestore |
 |  | 2<sup>a</sup> seduta con pelle non abbronzata | Indicazione del gestore, min. 10 minuti | Max. 250 J/m<sup>2</sup> | 48 ore | Indicazione del gestore |
@@ -508,7 +508,7 @@ Allegato 3
 
 - 1.2.1
   Durante lo svolgimento secondo programma della manifestazione, così come in caso di guasto, la radiazione laser nel settore destinato al pubblico:
-  - a. non deve superare l’esposizione massima permessa (EMP) per la cornea secondo la norma SN EN 60825-1:2014[^13] «Sicurezza degli apparecchi laser – Parte 1: Classificazione delle apparecchiature e prescrizioni»,
+  - a. non deve superare l’esposizione massima permessa (EMP) per la cornea secondo la norma SN EN 60825-1:2014[^14] «Sicurezza degli apparecchi laser – Parte 1: Classificazione delle apparecchiature e prescrizioni»,
   - b. non deve superare il valore di 0,02 x EMP per la cornea, qualora non si possa impedire che il pubblico usi strumenti ottici come binocoli.
 - 1.2.2 La radiazione laser non deve colpire in modo incontrollato oggetti o superfici riflettenti.
 - 1.2.3 Gli apparecchi laser, gli specchi e i bersagli devono essere fissati in modo stabile e sicuro contro scuotimenti, vibrazioni ed effetti del vento.
@@ -607,7 +607,7 @@ Chi organizza manifestazioni con stimoli sonori amplificati per via elettroacust
 
 - 2.1 limitare le emissioni sonore in modo che le immissioni non superino il livello sonoro medio di 96 dB(A);
 - 2.2 avvisare il pubblico in modo ben visibile nel settore di ingresso che l’udito può essere danneggiato da livelli sonori elevati;
-- 2.3 offrire gratuitamente al pubblico protettori dell’udito conformi alla norma SN EN 352-2:2002[^14] «Protettori dell’udito – Requisiti generali – Parte 2: Inserti»;
+- 2.3 offrire gratuitamente al pubblico protettori dell’udito conformi alla norma SN EN 352-2:2002[^15] «Protettori dell’udito – Requisiti generali – Parte 2: Inserti»;
 - 2.4 controllare durante la manifestazione il livello sonoro medio mediante un fonometro di cui al numero 5.2;
 - 2.5 impostare i dispositivi di misurazione conformemente al numero 5.4.
 
@@ -631,7 +631,7 @@ Chi organizza manifestazioni con stimoli sonori amplificati per via elettroacust
   mettere a disposizione del pubblico una o più zone di recupero:
   - a. in cui il livello sonoro medio non può superare 85 dB(A),
   - b. che devono coprire almeno il 10 per cento della superficie della manifestazione destinata alla permanenza del pubblico,
-  - c. che devono essere contrassegnate in modo ben visibile per il pubblico ed essere liberamente accessibili durante la manifestazione, nonché, nel rispetto dell’ordinanza del 28 ottobre 2009[^15] concernente la protezione contro il fumo passivo, comprendere una parte sufficientemente grande in cui è vietato fumare.
+  - c. che devono essere contrassegnate in modo ben visibile per il pubblico ed essere liberamente accessibili durante la manifestazione, nonché, nel rispetto dell’ordinanza del 28 ottobre 2009[^16] concernente la protezione contro il fumo passivo, comprendere una parte sufficientemente grande in cui è vietato fumare.
 
 ## 4 Manifestazioni senza stimoli sonori amplificati per via elettroacustica
 
@@ -648,13 +648,13 @@ Chi organizza manifestazioni senza stimoli sonori amplificati per via elettroacu
 - 5.1.2 Per le misurazioni eseguite nel luogo di determinazione, il limite applicabile per la manifestazione è ritenuto rispettato se il valore misurato è inferiore o uguale al limite.
 - 5.1.3
   Se il luogo di misurazione è differente dal luogo di determinazione, le immissioni devono essere calcolate rispetto a quest’ultimo. Nel fare ciò, occorre considerare che:
-  - a. la differenza di livello sonoro tra il luogo di misurazione e il luogo di determinazione è stabilita mediante un segnale a banda larga definito (rumore rosa/rumore simulato da un programma conforme alla norma IEC 60268-1:1985[^16] «Equipements pour systèmes électroacoustiques – Partie 1: Généralités») o un altro metodo equivalente,
+  - a. la differenza di livello sonoro tra il luogo di misurazione e il luogo di determinazione è stabilita mediante un segnale a banda larga definito (rumore rosa/rumore simulato da un programma conforme alla norma IEC 60268-1:1985[^17] «Equipements pour systèmes électroacoustiques – Partie 1: Généralités») o un altro metodo equivalente,
   - b. il luogo di determinazione, la differenza di livello sonoro e il metodo vanno documentati per scritto,
   - c. per le misurazioni non eseguite nel luogo di determinazione, il limite applicabile per la manifestazione è ritenuto rispettato se il valore misurato, sommato alla differenza di livello sonoro, è inferiore o uguale al limite.
 
 ### 5.2 Strumenti di misurazione
 
-- 5.2.1 I requisiti relativi agli strumenti di misurazione e alle classi di precisione dei fonometri per gli organi cantonali di esecuzione sono disciplinati nell’ordinanza del DFGP del 24 settembre 2010[^17] concernente gli strumenti di misurazione del livello sonoro.
+- 5.2.1 I requisiti relativi agli strumenti di misurazione e alle classi di precisione dei fonometri per gli organi cantonali di esecuzione sono disciplinati nell’ordinanza del DFGP del 24 settembre 2010[^18] concernente gli strumenti di misurazione del livello sonoro.
 - 5.2.2
   I dispositivi di misurazione degli organizzatori devono permettere:
   - a. la misurazione del livello sonoro ponderato A, L<sub>A</sub>,
@@ -679,16 +679,17 @@ Per la misurazione del livello sonoro, i dispositivi di misurazione vanno utiliz
 [^2]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^3]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^4]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^5]: RS 172.041.1
-[^6]: [RU 2007 1307, 2010 4489 n. I 2, 2012 793]
-[^7]: La mod. può essere consultata alla RU 2019 999.
-[^8]: RS 812.213
-[^9]: RU 2004 4037, 2010 1215
-[^10]: RU 2007 1307, 2010 4489, 2012 793
-[^11]: Ponderata conformemente allo spettro ad azione eritematogena secondo la norma SN EN 60335-2-27:2013 «Sicurezza degli apparecchi elettrici d’uso domestico e similare – Parte 2–27: Norme particolari per apparecchi per il trattamento della pelle con raggi ultravioletti ed infrarossi».
-[^12]: Ponderato conformemente allo spettro ad azione cancerogena non-melanoma secondo la norma SN EN 60335-2-27:2013 «Sicurezza degli apparecchi elettrici d’uso domestico e similare – Parte 2–27: Norme particolari per apparecchi per il trattamento della pelle con raggi ultravioletti ed infrarossi».
-[^13]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo
+[^6]: RS 172.041.1
+[^7]: [RU 2007 1307, 2010 4489 n. I 2, 2012 793]
+[^8]: La mod. può essere consultata alla RU 2019 999.
+[^9]: RS 812.213
+[^10]: RU 2004 4037, 2010 1215
+[^11]: RU 2007 1307, 2010 4489, 2012 793
+[^12]: Ponderata conformemente allo spettro ad azione eritematogena secondo la norma SN EN 60335-2-27:2013 «Sicurezza degli apparecchi elettrici d’uso domestico e similare – Parte 2–27: Norme particolari per apparecchi per il trattamento della pelle con raggi ultravioletti ed infrarossi».
+[^13]: Ponderato conformemente allo spettro ad azione cancerogena non-melanoma secondo la norma SN EN 60335-2-27:2013 «Sicurezza degli apparecchi elettrici d’uso domestico e similare – Parte 2–27: Norme particolari per apparecchi per il trattamento della pelle con raggi ultravioletti ed infrarossi».
 [^14]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^15]: RS 818.311
-[^16]: La norma menzionata è disponibile solo in francese e in inglese e può essere ottenuta a pagamento presso Electrosuisse, Luppmenstrasse 1, 8320 Fehraltorf, www.electrosuisse.ch o consultata gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3097 Liebefeld.
-[^17]: RS 941.210.1
+[^15]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: RS 818.311
+[^17]: La norma menzionata è disponibile solo in francese e in inglese e può essere ottenuta a pagamento presso Electrosuisse, Luppmenstrasse 1, 8320 Fehraltorf, www.electrosuisse.ch o consultata gratuitamente presso l’Ufficio federale della sanità pubblica, Schwarzenburgstrasse 157, 3097 Liebefeld.
+[^18]: RS 941.210.1
