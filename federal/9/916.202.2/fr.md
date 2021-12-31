@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/825"
 title: "Ordonnance de l'OFEV sur les mesures phytosanitaires au profit de la forêt (OMP-OFEV)"
 short: "OMP-OFEV"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-825-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-825-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFEV <br>sur les mesures phytosanitaires au profit de la forê
 
 (OMP-OFEV)
 
-du 29 novembre 2017 (Etat le 1<sup>er</sup> janvier 2021)
+du 29 novembre 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Office fédéral de l’environnement (OFEV),
 
@@ -38,13 +38,13 @@ Les marchandises faisant l’objet d’une dérogation temporaire à l’interdi
 
 Les marchandises dont l’importation en provenance de pays tiers est soumise à des conditions reconnues comme équivalentes aux conditions spécifiques fixées à l’annexe 7 de l’ordonnance du DEFR et du DETEC du 14 novembre 2019 relative à l’ordonnance sur la santé des végétaux (OSaVé-DEFR-DETEC)[^4] sont indiquées à l’annexe 2*a*.
 
-###### Art. 3[^5] Mesures contre de nouveaux organismes nuisibles
+###### Art. 3[^5] Mesures contre les organismes de quarantaine potentiels
 
-Les mesures contre l’introduction et la propagation de nouveaux organismes nuisibles pouvant se révéler particulièrement dangereux qui ne figurent pas à l’annexe 1 OSaVé-DEFR-DETEC[^6] sont indiquées à l’annexe 3.
+Les mesures contre l’introduction et la propagation d’organismes de quarantaine potentiels sont indiquées à l’annexe 3.
 
-###### Art. 4[^7] Mesures particulières en cas de risque phytosanitaire accru
+###### Art. 4[^6] Mesures particulières en cas de risque phytosanitaire accru
 
-Les mesures particulières qui doivent être prises en cas de risque phytosanitaire accru pour éviter l’introduction et la propagation de certains organismes nuisibles visés à l’annexe 1 OSaVé-DEFR-DETEC[^8] sont indiquées à l’annexe 4.
+Les mesures particulières qui doivent être prises en cas de risque phytosanitaire accru pour éviter l’introduction et la propagation d’organismes de quarantaine visés à l’annexe 1 OSaVé-DEFR-DETEC[^7] sont indiquées à l’annexe 4.
 
 ###### Art. 5 Entrée en vigueur
 
@@ -95,7 +95,7 @@ Lorsque la présente ordonnance renvoie à des actes juridiques de l’UE qui eu
 | Directive 92/90/CEE de la Commission du 3 novembre 1992 établissant certaines obligations auxquelles sont soumis les producteurs et importateurs de végétaux, produits végétaux ou autres objets ainsi que les modalités de leur immatriculation, JO L 344 du 26.11.1992, p. 38. | Art. 76 à 82 OSaVé |
 | Directive 92/105/CEE de la Commission du 3 décembre 1992 établissant une certaine normalisation des passeports phytosanitaires à utiliser pour les mouvements de certains végétaux, produits végétaux ou autres objets à l’intérieur de la Communauté et fixant les modalités relatives à la délivrance de tels passeports phytosanitaires, ainsi que les conditions et modalités de leur remplacement, JO L 4 du 8.1.1993, p. 22. | Art. 83 à 88 OSaVé |
 | Directive 2000/29/CE du Conseil du 8 mai 2000 concernant les mesures de protection contre l’introduction dans la Communauté d’organismes nuisibles aux végétaux ou aux produits végétaux et contre leur propagation à l’intérieur de la Communauté, JO L 169 du 10.7.2000, p. 1. | OSaVé |
-| Art. 13, al. 1 | Art. 7, al. 2 et 3, OSaVé-DEFR-DETEC[^9] |
+| Art. 13, al. 1 | Art. 7, al. 2 et 3, OSaVé-DEFR-DETEC[^8] |
 | Art. 13*a*, al. 1 | Art. 43, al. 1, 46 et 49, al. 1 et 4, OSaVé |
 | Art. 13*c*, al. 1 | Art. 43, al. 2 à 4, et 64 OSaVé |
 | Directive 2004/103/CE de la Commission du 7 octobre 2004 relative aux contrôles d’identité et aux contrôles sanitaires des végétaux, produits végétaux et autres objets inscrits à l’annexe V, partie B, de la directive 2000/29/CE du Conseil, qui peuvent être effectués dans un autre lieu que le point d’entrée dans la Communauté ou dans un endroit situé à proximité, et établissant les conditions régissant ces contrôles, JO L 313 du 12.10.2004, p. 16. | Art. 47, al. 2, OSaVé |
@@ -117,15 +117,7 @@ Annexe 2
 
 # Marchandises faisant l’objet d’une dérogation temporaire à l’interdiction d’importation, conditions d’importation et durée de la levée de ladite interdiction
 
-## 1 Végétaux de Chamaecyparis Spach, Juniperus L. et Pinus L. originaires de la République de Corée et dont la croissance est inhibée naturellement ou artificiellement
-
-### 1.1 Levée temporaire de l’interdiction d’importation
-
-Les végétaux de *Chamaecyparis* Spach, *Juniperus* L. et *Pinus* L. originaires de la République de Corée, à l’exception des fruits et semences, font l’objet d’une dérogation temporaire à l’interdiction d’importation si les conditions suivantes sont remplies:
-
-- a. l’importateur dispose d’un local approprié pour la quarantaine à l’importation visée à l’annexe, ch. 10, de la décision 2002/499/CE[^10];
-- b. le fournisseur figure sur la liste des pépinières autorisées pour l’exportation vers l’Europe mise à jour annuellement par la République de Corée conformément à l’annexe, ch. 3, de la décision 2002/499/CE;
-- c. les végétaux répondent aux exigences fixées à l’annexe de la décision 2002/499/CE en plus de celles fixées à l’annexe 7, ch. 30, OSaVé-DEFR-DETEC[^11].
+## 1 …
 
 ### 1.2 Annonce d’un envoi d’importation
 
@@ -141,13 +133,13 @@ Lorsque les États membressont compétentsen vertu de la décision 2002/499/CE, 
 
 ## 2. Végétaux de Chamaecyparis Spach, Juniperus L. et Pinus L. originaires du Japon et dont la croissance est inhibée naturellement ou artificiellement
 
-### 2.1 Levée temporaire de l’interdiction d’importation
+### 2.1 Dérogation temporaire à l’interdiction d’importation
 
-Les végétaux visés à l’art. 1 du règlement d’exécution (UE) 2020/1217[^12] originaires du Japon font l’objet d’une dérogation temporaire à l’interdiction d’importation si les conditions suivantes sont remplies:
+Les végétaux visés à l’art. 1 du règlement d’exécution (UE) 2020/1217[^9] originaires du Japon font l’objet d’une dérogation temporaire à l’interdiction d’importation si les conditions suivantes sont remplies:
 
 - a. l’importateur dispose d’un local approprié pour la quarantaine à l’importation visée à l’annexe, ch. 10, du règlement d’exécution (UE) 2020/1217;
 - b. le fournisseur figure sur la liste des pépinières autorisées pour l’exportation vers l’Europe mise à jour annuellement par le Japon conformément à l’annexe, ch. 3, du règlement d’exécution (UE) 2020/1217;
-- c. les végétaux répondent aux exigences fixées à l’annexe du règlement d’exécution (UE) 2020/1217 en plus de celles fixées à l’annexe 7, ch. 30, OSaVé-DEFR-DETEC.
+- c. les végétaux répondent aux exigences fixées à l’annexe du règlement d’exécution (UE) 2020/1217 en plus de celles fixées à l’annexe 7, ch. 30, OSaVé-DEFR-DETEC[^10].
 
 ### 2.2 Annonce d’un envoi d’importation
 
@@ -171,12 +163,12 @@ Annexe 2a
 
 ### 1.1 Conditions spécifiques reconnues comme équivalentes
 
-S’agissant de l’importation de bois de frêne (*Fraxinus* L.) au sens de l’annexe 7, ch. 87, OSaVé-DEFR-DETEC[^13] originaire du Canada ou transformé au Canada, les conditions suivantes sont reconnues comme équivalentes aux conditions spécifiques fixées à l’annexe 7, ch. 87, let. a et b, OSaVé-DEFR-DETEC:
+S’agissant de l’importation de bois de frêne (*Fraxinus* L.) au sens de l’annexe 7, ch. 87, OSaVé-DEFR-DETEC[^11] originaire du Canada ou transformé au Canada, les conditions suivantes sont reconnues comme équivalentes aux conditions spécifiques fixées à l’annexe 7, ch. 87, let. a et b, OSaVé-DEFR-DETEC:
 
 - a. le bois est accompagné d’un certificat phytosanitaire délivré par le Canada, attestant qu’il est, après inspection, exempt d’organismes de quarantaine et d’organismes de quarantaine potentiels;
 - b.
   le certificat phytosanitaire doit comprendre, à la rubrique «Déclaration supplémentaire», les éléments suivants:
-  - 1. la mention «Conforme aux exigences de l’Union européenne énoncées dans le règlement d’exécution (UE) 2020/918 de la Commission»[^14],
+  - 1. la mention «Conforme aux exigences de l’Union européenne énoncées dans le règlement d’exécution (UE) 2020/918 de la Commission»[^12],
   - 2. le numéro de lot correspondant à chaque lot spécifique exporté,
   - 3. le nom de l’installation agréée au Canada;
 - c. le bois répond aux exigences fixées à l’annexe du règlement d’exécution (UE) 2020/918.
@@ -194,7 +186,7 @@ S’agissant de l’importation de bois de frêne (*Fraxinus* L.) au sens de l�
 - a. le bois est accompagné d’un certificat phytosanitaire délivré par les États-Unis d’Amérique, attestant qu’il est, après inspection, exempt d’organismes de quarantaine et d’organismes de quarantaine potentiels;
 - b.
   le certificat phytosanitaire doit comprendre, à la rubrique «Déclaration supplémentaire», les éléments suivants:
-  - 1. la mention «Conforme aux exigences de l’Union européenne énoncées dans le règlement d’exécution (UE) 2020/1002 de la Commission»[^15],
+  - 1. la mention «Conforme aux exigences de l’Union européenne énoncées dans le règlement d’exécution (UE) 2020/1002 de la Commission»[^13],
   - 2. le numéro de lot correspondant à chaque lot spécifique exporté,
   - 3. le nom de l’installation agréée aux États-Unis d’Amérique;
 - c. le bois répond aux exigences fixées à l’annexe du règlement d’exécution (UE) 2020/1002.
@@ -207,13 +199,13 @@ Annexe 3
 
 (art. 3)
 
-# Mesures contre l’introduction et la propagation de nouveaux organismes nuisibles pouvant s’avérer particulièrement dangereux qui ne figurent pas à l’annexe 1 OSaVé-DEFR-DETEC<sup>[^16]</sup>
+# Mesures contre l’introduction et la propagation d’organismes de quarantaine potentiels
 
 ## 1 Phytophthora ramorum Werres, <br>De Cock & Man in ’t Veld sp. nov.
 
 ### 1.1 Mesures contre l’introduction et la propagation
 
-Afin de prévenir l’introduction et la propagation de *Phytophthora ramorum* Werres, De Cock & Man in ’t Veld sp. nov., les art. 1 à 7 de la décision 2002/757/CE[^17] et les annexes I et II qui y sont mentionnées s’appliquent.
+Afin de prévenir l’introduction et la propagation de *Phytophthora ramorum* Werres, De Cock & Man in ’t Veld sp. nov., les art. 1 à 7 de la décision 2002/757/CE[^14] et les annexes I et II qui y sont mentionnées s’appliquent.
 
 ### 1.2 Dispositions particulières
 
@@ -235,12 +227,12 @@ Annexe 4
 
 ### 1.1 Mesures contre l’introduction et la propagation
 
-Afin de prévenir l’introduction et la propagation des organismes nuisibles visés à l’annexe 1 OSaVé-DEFR-DETEC[^18], les art. 1 à 5 de la décision d’exécution (UE) 2018/1137[^19] s’appliquent en cas de risque phytosanitaire accru lors de l’importation de marchandises emballées dans du matériel en bois en provenance de pays tiers.
+Afin de prévenir l’introduction et la propagation d’organismes de quarantaine visés à l’annexe 1 OSaVé-DEFR-DETEC[^15], les art. 1 à 4 du règlement d’exécution (UE) 2021/127[^16] s’appliquent en cas de risque phytosanitaire accru lors de l’importation de marchandises emballées dans du matériel en bois en provenance de pays tiers.
 
 ### 1.2 Dispositions particulières
 
-- 1.2.1 Lorsqu’il est question, dans la décision d’exécution (UE) 2018/1137, de matériel d’emballage en bois en provenance de Chine, cette expression correspond, dans la présente ordonnance, à du matériel d’emballage en bois en provenance des pays tiers visés à l’art. 2, let. k, OSaVé.
-- 1.2.2 Lorsque les états membres sont compétents en vertu de la décision d’exécution (UE) 2018/1137, c’est le Service phytosanitaire fédéral (SPF) qui exerce cette fonction en Suisse.
+- 1.2.1 Lorsqu’il est question, dans le règlement d’exécution (UE) 2021/127, de matériel d’emballage en bois en provenance du Bélarus, de Chine et d’Inde, cette expression correspond, dans la présente ordonnance, à du matériel d’emballage en bois en provenance des pays tiers visés à l’art. 2, let. k, OSaVé.
+- 1.2.2 Lorsque les autorités sont compétentes en vertu du règlement d’exécution (UE) 2021/127, c’est le Service phytosanitaire fédéral (SPF) qui exerce cette fonction en Suisse.
 - 1.2.3 Les marchandises visées au ch. 1.2.8 et importées dans du matériel d’emballage en bois doivent être annoncées au SPF deux jours ouvrés avant leur importation. Leur vente et leur distribution sont bloquées jusqu’à ce que le contrôle par le SPF ait établi que le matériel d’emballage en bois n’est pas contaminé et qu’il répond aux exigences définies à l’annexe 7, ch. 9 à 14, OSaVé-DEFR-DETEC.
 - 1.2.4 Les lots d’emballages doivent être entreposés avec leur scellé d’origine.
 - 1.2.5 Les marchandises emballées dans du matériel en bois doivent être entreposées de manière à ce que les lots d’emballage et leur contenu soient accessibles sans obstacle aux contrôleurs du SPF.
@@ -249,7 +241,7 @@ Afin de prévenir l’introduction et la propagation des organismes nuisibles vi
   - a. si l’importateur a annoncé l’importation des marchandises au minimum deux jours ouvrés avant leur arrivée: dès l’arrivée des marchandises sur le lieu du contrôle;
   - b. dans les autres cas: dans un délai de deux jours ouvrés suivant l’arrivée des marchandises sur le lieu du contrôle.
 - 1.2.7 Si le contrôle ne donne lieu à aucune réserve, le SPF autorise par écrit la distribution ou la vente du lot de livraison.
-- 1.2.8 Le tableau suivant remplace l’annexe I de la décision d’exécution (UE) 2018/1137:
+- 1.2.8 Le tableau suivant remplace l’annexe du règlement d’exécution (UE) 2021/127:
 
 | Code SH/numéro de tarif douanier | Désignation des marchandises |
 |---|---|
@@ -259,7 +251,7 @@ Afin de prévenir l’introduction et la propagation des organismes nuisibles vi
 | 2515 | Marbres, travertins, écaussines et autres pierres calcaires de taille ou de construction d’une densité apparente égale ou supérieure à 2,5, et albâtre, même dégrossis ou simplement débités, par sciage ou autrement, en blocs ou en plaques de forme carrée ou rectangulaire |
 | 2516 | Granit, porphyre, basalte, grès et autres pierres de taille ou de construction, même dégrossis ou simplement débités, par sciage ou autrement, en blocs ou en plaques de forme carrée ou rectangulaire |
 | 2517 | Cailloux, graviers, pierres concassées, des types généralement utilisés pour le bétonnage ou pour l’empierrement des routes, des voies ferrées ou autres ballasts, galets et silex, même traités thermiquement; macadam de laitier, de scories ou de déchets industriels similaires, même comprenant des matières indiquées dans la première partie du libellé; tarmacadam; granulés, éclats et poudres de pierres des n<sup>os</sup> 2515 ou 2516, même traités thermiquement |
-| 2518 | Dolomie, même frittée ou calcinée, y compris la dolomie dégrossie ou simplement débitée, par sciage ou autrement, en blocs ou en plaques de forme carrée ou rectangulaire; pisé de dolomie |
+| 2518 | Dolomie, même frittée ou calcinée, y compris la dolomie dégrossie ou simplement débitée, par sciage ou autrement, en blocs ou en plaques de forme carrée ou rectangulaire |
 | 2521 | Castines; pierres à chaux ou à ciment |
 | 2526 | Stéatite naturelle, même dégrossie ou simplement débitée par sciage ou autrement, en blocs ou en plaques de forme carrée ou rectangulaire; talc |
 |  | Bois, charbon de bois et ouvrages en bois |
@@ -267,12 +259,8 @@ Afin de prévenir l’introduction et la propagation des organismes nuisibles vi
 | 4415 | Caisses, caissettes, cageots, cylindres et emballages similaires, en bois; tambours (tourets) pour câbles, en bois; palettes simples, palettes-caisses et autres plateaux de chargement, en bois; rehausses de palettes en bois |
 | 4418 | Ouvrages de menuiserie et pièces de charpente pour construction, y compris les panneaux cellulaires, les panneaux assemblés pour revêtement de sol et les bardeaux («shingles» et «shakes»), en bois |
 | 4421 | Autres ouvrages en bois |
-|  | Liège et ouvrages en liège |
-| 4504 | Liège aggloméré (avec ou sans liant) et ouvrages en liège aggloméré |
 |  | Papiers et cartons; ouvrages en pâte de cellulose, en papier ou en carton |
 | 4823 | Autres papiers, cartons, ouate de cellulose et nappes de fibres de cellulose découpés à format; autres ouvrages en pâte à papier, papier, carton, ouate de cellulose ou nappes de fibres de cellulose |
-|  | Coiffures et parties de coiffures |
-| 6501 | Cloches non dressées (mises en forme) ni tournurées (mises en tournure), plateaux (disques), manchons (cylindres) même fendus dans le sens de la hauteur, en feutre, pour chapeaux |
 |  | Ouvrages en pierres, plâtre, ciment, amiante, mica ou matières analogues |
 | 6801 | Pavés, bordures de trottoirs et dalles de pavage, en pierres naturelles (autres que l’ardoise) |
 | 6802 | Pierres de taille ou de construction (autres que l’ardoise) travaillées et ouvrages en ces pierres, à l’exclusion de ceux du n<sup>o</sup> 6801; cubes, dés et articles similaires pour mosaïques, en pierres naturelles (y compris l’ardoise), même sur support; granulés, éclats et poudres de pierres naturelles (y compris l’ardoise), colorés artificiellement |
@@ -298,47 +286,27 @@ Afin de prévenir l’introduction et la propagation des organismes nuisibles vi
 | 7007 | Verre de sécurité, consistant en verres trempés ou formés de feuilles contre-collées |
 | 7008 | Vitrages isolants à parois multiples |
 | 7009 | Miroirs en verre, même encadrés, y compris les miroirs rétroviseurs |
-|  | Perles fines ou de culture, pierres gemmes ou similaires, métaux précieux, plaqués ou doublés de métaux précieux et ouvrages en ces matières; bijouterie de fantaisie; monnaies |
-| 7108 | Or (y compris l’or platiné), sous formes brutes ou mi-ouvrées, ou en poudre |
-| 7110 | Platine, sous formes brutes ou mi-ouvrées, ou en poudre |
 |  | Fonte, fer et acier |
 | 7210 | Produits laminés plats, en fer ou en aciers non alliés, d’une largeur de 600 mm ou plus, plaqués ou revêtus |
-|  | Ouvrages en fonte, fer ou acier |
-| 7303 | Tubes, tuyaux et profilés creux, en fonte |
-| 7304 | Tubes, tuyaux et profilés creux, sans soudure, en fer ou en acier |
-| 7305 | Autres tubes et tuyaux (soudés ou rivés, par exemple), de section circulaire, d’un diamètre extérieur excédant 406,4 mm, en fer ou en acier |
-| 7306 | Autres tubes, tuyaux et profilés creux (soudés, rivés, agrafés ou à bords simplement rapprochés, par exemple), en fer ou en acier |
-| 7307 | Accessoires de tuyauterie (raccords, coudes, manchons, par exemple), en fonte, fer ou acier |
-| 7313 | Ronces artificielles en fer ou en acier; torsades, barbelées ou non, en fil ou en feuillard de fer ou d’acier, des types utilisés pour les clôtures |
-| 7317 | Pointes, clous, punaises, crampons appointés, agrafes ondulées ou biseautées et articles similaires, en fonte, fer ou acier, même avec tête en autre matière, à l’exclusion de ceux avec tête en cuivre |
-| 7318 | Vis, boulons, écrous, tire-fond, crochets à pas de vis, rivets, goupilles, chevilles, clavettes, rondelles (y compris les rondelles destinées à faire ressort) et articles similaires, en fonte, fer ou acier |
 |  | Cuivre et ouvrages en cuivre |
 | 7411 | Tubes et tuyaux en cuivre |
 | 7412 | Accessoires de tuyauterie (raccords, coudes, manchons, par exemple), en cuivre |
 | 7415 | Pointes, clous, punaises, crampons appointés et articles similaires, en cuivre ou avec tige en fer ou en acier et tête en cuivre; vis, boulons, écrous, crochets à pas de vis, rivets, goupilles, chevilles, clavettes, rondelles (y compris les rondelles destinées à faire ressort) et articles similaires, en cuivre |
 |  | Aluminium et ouvrages en aluminium |
+| 7606 | Tôles et bandes en aluminium, d’une épaisseur supérieure à 0,2 mm |
 | 7608 | Tubes et tuyaux en aluminium |
 | 7609 | Accessoires de tuyauterie (raccords, coudes, manchons, par exemple), en aluminium |
-|  | Autres métaux communs; cermets; ouvrages en ces matières |
-| 8101 | Tungstène (wolfram) et ouvrages en tungstène, y compris les déchets et débris |
-| 8102 | Molybdène et ouvrages en molybdène, y compris les déchets et débris |
-|  | Outils et outillage, articles de coutellerie et couverts de table, en métaux communs; parties de ces articles, en métaux communs |
-| 8205 | Outils et outillage à main (y compris les diamants de vitriers) non dénommés ni compris ailleurs; lampes à souder et similaires; étaux, serre-joints et similaires, autres que ceux constituant des accessoires ou des parties de machines-outils ou de machines à découper par jet d’eau; enclumes; forges portatives; meules avec bâtis, à main ou à pédale |
 |  | Réacteurs nucléaires, chaudières, machines, appareils et engins mécaniques; parties de ces machines ou appareils |
 | 8407 | Moteurs à piston alternatif ou rotatif, à allumage par étincelles (moteurs à explosion) |
 | 8424 | Appareils mécaniques (même à main) à projeter, disperser ou pulvériser des matières liquides ou en poudre; extincteurs, même chargés; pistolets aérographes et appareils similaires; machines et appareils à jet de sable, à jet de vapeur et appareils à jet similaires |
 | 8465 | Machines-outils (y compris les machines à clouer, agrafer, coller ou autrement assembler) pour le travail du bois, du liège, de l’os, du caoutchouc durci, des matières plastiques dures ou matières dures similaires |
 | 8467 | Outils pneumatiques, hydrauliques ou à moteur (électrique ou non électrique) incorporé, pour emploi à la main |
-|  | Machines, appareils et matériels électriques et leurs parties; appareils d’enregistrement ou de reproduction du son, appareils d’enregistrement ou de reproduction des images et du son en télévision, et parties et accessoires de ces appareils |
-| 8544 | Fils, câbles (y compris les câbles coaxiaux) et autres conducteurs isolés pour l’électricité (même laqués ou oxydés anodiquement), munis ou non de pièces de connexion; câbles de fibres optiques, constitués de fibres gainées individuellement, même comportant des conducteurs électriques ou munis de pièces de connexion |
-|  | Voitures automobiles, tracteurs, cycles et autres véhicules terrestres, leurs parties et accessoires |
-| 8708 | Parties et accessoires des véhicules automobiles des n<sup>os</sup> 8701 à 8705 |
 
 ## 2 Anoplophora chinensis (Forster)
 
 ### 2.1 Mesures contre l’introduction et la propagation
 
-Afin de prévenir l’introduction et la propagation d’*Anoplophora chinensis*(Forster), les art. 1 à 8 de la décision d’exécution 2012/138/UE[^20] et les annexes I et II qui y sont mentionnées, ainsi que la norme internationale pour les mesures phytosanitaires (NIMP) n<sup>o</sup> 5[^21] de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) qui y est mentionnée, s’appliquent en cas de risque phytosanitaire accru.
+Afin de prévenir l’introduction et la propagation d’*Anoplophora chinensis*(Forster), les art. 1 à 8 de la décision d’exécution 2012/138/UE[^17] et les annexes I et II qui y sont mentionnées, ainsi que la norme internationale pour les mesures phytosanitaires (NIMP) n<sup>o</sup> 5[^18] de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) qui y est mentionnée, s’appliquent en cas de risque phytosanitaire accru.
 
 ### 2.2 Dispositions particulières
 
@@ -350,7 +318,7 @@ Afin de prévenir l’introduction et la propagation d’*Anoplophora chinensis*
 
 ### 3.1 Mesures contre l’introduction et la propagation
 
-Afin de prévenir l’introduction et la propagation de *Bursaphelenchus xylophilus*(Steiner et Burher), les art. 1 à 17 de la décision d’exécution 2012/535/UE[^22] et les annexes I à III qui y sont mentionnées s’appliquent en cas de risque phytosanitaire accru.
+Afin de prévenir l’introduction et la propagation de *Bursaphelenchus xylophilus*(Steiner et Burher), les art. 1 à 17 de la décision d’exécution 2012/535/UE[^19] et les annexes I à III qui y sont mentionnées s’appliquent en cas de risque phytosanitaire accru.
 
 ### 3.2 Dispositions particulières
 
@@ -362,7 +330,7 @@ Afin de prévenir l’introduction et la propagation de *Bursaphelenchus xylophi
 
 ### 4.1 Mesures contre l’introduction et la propagation
 
-- Afin de prévenir l’introduction et la propagation d’*Anoplophora glabripennis*(Motschulsky), les art. 1 à 9 de la décision d’exécution (UE) 2015/893[^23] et les annexes I à III qui y sont mentionnées s’appliquent en cas de risque phytosanitaire accru.
+- Afin de prévenir l’introduction et la propagation d’*Anoplophora glabripennis*(Motschulsky), les art. 1 à 9 de la décision d’exécution (UE) 2015/893[^20] et les annexes I à III qui y sont mentionnées s’appliquent en cas de risque phytosanitaire accru.
 
 ### 4.2 Dispositions particulières
 
@@ -400,7 +368,7 @@ Afin de prévenir l’introduction et la propagation de *Bursaphelenchus xylophi
 
 ### 5.1 Mesures contre l’introduction et la propagation
 
-Afin de prévenir l’introduction et la propagation de *Fusarium circinatum* Nirenberg & O’Donnell (anciennement *Gibberella circinata*), les art. 1 à 12 de la décision d’exécution (UE) 2019/2032[^24] s’appliquent en cas de risque phytosanitaire accru.
+Afin de prévenir l’introduction et la propagation de *Fusarium circinatum* Nirenberg & O’Donnell (anciennement *Gibberella circinata*), les art. 1 à 12 de la décision d’exécution (UE) 2019/2032[^21] s’appliquent en cas de risque phytosanitaire accru.
 
 ### 5.2 Dispositions particulières
 
@@ -415,30 +383,27 @@ En dérogation aux conditions spécifiques d’importation fixées à l’annexe
 
 ### 6.2 Durée de la dérogation aux conditions spécifiques d’importation
 
-La dérogation aux conditions spécifiques d’importation est valable pendant la durée fixée à l’art. 2 du règlement d’exécution (UE) 2020/1164[^25].
+La dérogation aux conditions spécifiques d’importation est valable pendant la durée fixée à l’art. 2 du règlement d’exécution (UE) 2020/1164[^22].
 
 [^1]: RS 916.20
 [^2]: Nouvelle teneur selon le ch. I de l’O de l’OFEV du 17 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5313).
 [^3]: Introduit par le ch. I de l’O de l’OFEV du 17 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5313).
 [^4]: RS 916.201
-[^5]: Nouvelle teneur selon le ch. I de l’O de l’OFEV du 17 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5313).
-[^6]: RS 916.201
-[^7]: Nouvelle teneur selon le ch. I de l’O de l’OFEV du 19 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4989).
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’OFEV du 30 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 833).
+[^6]: Nouvelle teneur selon le ch. I de l’O de l’OFEV du 30 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 833).
+[^7]: RS 916.201
 [^8]: RS 916.201
-[^9]: RS 916.201
-[^10]: Décision 2002/499/CE de la Commission du 26 juin 2002 autorisant des dérogations à certaines dispositions de la directive 2000/29/CE du Conseil pour les végétaux de Chamaecyparis Spach, Juniperus L. et Pinus L. originaires de la République de Corée et dont la croissance est inhibée naturellement ou artificiellement, JO L 168 du 27.6.2010, p. 53; modifiée en dernier lieu par la décision 2010/646/UE,JO L 281 du 27.10.2010, p. 98.
+[^9]: Règlement d’exécution (UE) 2020/1217 de la Commission du 25 août 2020 relatif à une dérogation au règlement d’exécution (UE) 2019/2072 en ce qui concerne l’introduction dans l’Union de végétaux dont la croissance est inhibée naturellement ou artificiellement destinés à la plantation, de Chamaecyparis Spach, de Juniperus L. et de certaines espèces de Pinus L., originaires du Japon, et abrogeant la décision 2002/887/CE, version du JO L 277 du 26.8.2020, p. 6.
+[^10]: RS 916.201
 [^11]: RS 916.201
-[^12]: Règlement d’exécution (UE) 2020/1217 de la Commission du 25 août 2020 relatif à une dérogation au règlement d’exécution (UE) 2019/2072 en ce qui concerne l’introduction dans l’Union de végétaux dont la croissance est inhibée naturellement ou artificiellement destinés à la plantation, de Chamaecyparis Spach, de Juniperus L. et de certaines espèces de Pinus L., originaires du Japon, et abrogeant la décision 2002/887/CE, version du JO L 277 du 26.8.2020, p. 6.
-[^13]: RS 916.201
-[^14]: Règlement d’exécution (UE) 2020/918 de la Commission du 1er juillet 2020 établissant une dérogation au règlement d’exécution (UE) 2019/2072 en ce qui concerne les exigences applicables à l’introduction dans l’Union de bois de frêne originaire du Canada ou transformé au Canada, version du JO L 209 du 2.7.2020, p. 14.
-[^15]: Règlement d’exécution (UE) 2020/1002 de la Commission du 9 juillet 2020 établissant une dérogation au règlement d’exécution (UE) 2019/2072 en ce qui concerne les exigences applicables à l’introduction dans l’Union de bois de frêne originaire des États-Unis ou transformé aux États-Unis, version du JO L 221 du 10.7.2020, p. 122.
-[^16]: RS 916.201
-[^17]: Décision 2002/757/CE de la Commission du 19 septembre 2002 relative à des mesures provisoires d’urgence en matière phytosanitaire visant à empêcher l’introduction et la propagation dans la Communauté de Phytophthora ramorum Werres, De Cock & Man in ’t Veld sp. nov., JO L 252 du 20.9.2002, p. 37; modifiée en dernier lieu par la décision d’exécution 2016/1967/UE, JO L 303 du 10.11.2016, p. 21.
-[^18]: RS 916.201
-[^19]: Décision d’exécution (UE) 2018/1137 de la Commission du 10 août 2018 relative à la surveillance, aux contrôles phytosanitaires et aux mesures à prendre en ce qui concerne le matériel d’emballage en bois utilisé pour le transport de marchandises en provenance de certains pays tiers, JO L 205 du 14.8.2018, p. 54.
-[^20]: Décision d’exécution 2012/138/UE de la Commission du 1er mars 2012 relative à des mesures d’urgence destinées à éviter l’introduction et la propagation d’Anoplophora chinensis (Forster) dans l’Union, JO L 64 du 3.3.2012, p. 38; modifiée en dernier lieu par la décision d’exécution 2014/356/UE, JO L 175 du 14.6.2014, p. 38.
-[^21]: La norme NIMP no 5 «Glossaire des termes phytosanitaires» (version du 29.5.2017) peut être consultée gratuitement sous www.ippc.int > Activités de base > Normes et mise en œuvre > Standard Setting > Adopted Standards > ISPM 05 Glossaire des termes phytosanitaires > Fr.
-[^22]: Décision d’exécution 2012/535/UE du 26 septembre 2012 relative aux mesures d’urgence destinées à prévenir la propagation, dans l’Union, de Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (nématode du pin), JO L 266 du 2.10.2012, p. 42; modifiée en dernier lieu par la décision d’exécution (UE) 2018/618, JO L 102 du 23.4.2018, p. 17.
-[^23]: Décision d’exécution (UE) 2015/893 de la Commission du 9 juin 2015 relative à des mesures destinées à éviter l’introduction et la propagation d’Anoplophora glabripennis (Motschulsky) dans l’Union, version du JO L 146 du 11.6.2015, p. 16.
-[^24]: Décision d’exécution (UE) 2019/2032 de la Commission du 26 novembre 2019 établissant des mesures destinées à prévenir l’introduction et la propagation dans l’Union de Fusarium circinatum Nirenberg & O’Donnell (anciennement Gibberella circinata) et abrogeant la décision 2007/433/CE, version du JO L 313 du 4.12.2019, p. 94.
-[^25]: Règlement d’exécution (UE) 2020/1164 de la Commission du 6 août 2020 prévoyant une dérogation temporaire à certaines dispositions du règlement d’exécution (UE) 2019/2072 en ce qui concerne les mesures destinées à prévenir l’introduction et la propagation dans l’Union de l’organisme nuisible Agrilus planipennis Fairmaire à partir du Canada et des États-Unis, version du JO L 258 du 7.8.2020, p. 6.
+[^12]: Règlement d’exécution (UE) 2020/918 de la Commission du 1er juillet 2020 établissant une dérogation au règlement d’exécution (UE) 2019/2072 en ce qui concerne les exigences applicables à l’introduction dans l’Union de bois de frêne originaire du Canada ou transformé au Canada, version du JO L 209 du 2.7.2020, p. 14.
+[^13]: Règlement d’exécution (UE) 2020/1002 de la Commission du 9 juillet 2020 établissant une dérogation au règlement d’exécution (UE) 2019/2072 en ce qui concerne les exigences applicables à l’introduction dans l’Union de bois de frêne originaire des États-Unis ou transformé aux États-Unis, version du JO L 221 du 10.7.2020, p. 122.
+[^14]: Décision 2002/757/CE de la Commission du 19 septembre 2002 relative à des mesures provisoires d’urgence en matière phytosanitaire visant à empêcher l’introduction et la propagation dans la Communauté de Phytophthora ramorum Werres, De Cock & Man in ’t Veld sp. nov., JO L 252 du 20.9.2002, p. 37; modifiée en dernier lieu par la décision d’exécution 2016/1967/UE, JO L 303 du 10.11.2016, p. 21.
+[^15]: RS 916.201
+[^16]: Règlement d’exécution (UE) 2021/127 de la Commission du 3 février 2021 fixant les exigences relatives à l’introduction sur le territoire de l’Union de matériaux d’emballage en bois destinés au transport de certaines marchandises originaires de certains pays tiers et aux contrôles phytosanitaires sur ces matériaux, et abrogeant la décision d’exécution (UE) 2018/1137, version du JO L 40 du 4.2.2021, p. 3.
+[^17]: Décision d’exécution 2012/138/UE de la Commission du 1er mars 2012 relative à des mesures d’urgence destinées à éviter l’introduction et la propagation d’Anoplophora chinensis (Forster) dans l’Union, JO L 64 du 3.3.2012, p. 38; modifiée en dernier lieu par la décision d’exécution 2014/356/UE, JO L 175 du 14.6.2014, p. 38.
+[^18]: La norme NIMP no 5 «Glossaire des termes phytosanitaires» (version du 29.5.2017) peut être consultée gratuitement sous www.ippc.int > Activités de base > Normes et mise en œuvre > Standard Setting > Adopted Standards > ISPM 05 Glossaire des termes phytosanitaires > Fr.
+[^19]: Décision d’exécution 2012/535/UE du 26 septembre 2012 relative aux mesures d’urgence destinées à prévenir la propagation, dans l’Union, de Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (nématode du pin), JO L 266 du 2.10.2012, p. 42; modifiée en dernier lieu par la décision d’exécution (UE) 2018/618, JO L 102 du 23.4.2018, p. 17.
+[^20]: Décision d’exécution (UE) 2015/893 de la Commission du 9 juin 2015 relative à des mesures destinées à éviter l’introduction et la propagation d’Anoplophora glabripennis (Motschulsky) dans l’Union, version du JO L 146 du 11.6.2015, p. 16.
+[^21]: Décision d’exécution (UE) 2019/2032 de la Commission du 26 novembre 2019 établissant des mesures destinées à prévenir l’introduction et la propagation dans l’Union de Fusarium circinatum Nirenberg & O’Donnell (anciennement Gibberella circinata) et abrogeant la décision 2007/433/CE, version du JO L 313 du 4.12.2019, p. 94.
+[^22]: Règlement d’exécution (UE) 2020/1164 de la Commission du 6 août 2020 prévoyant une dérogation temporaire à certaines dispositions du règlement d’exécution (UE) 2019/2072 en ce qui concerne les mesures destinées à prévenir l’introduction et la propagation dans l’Union de l’organisme nuisible Agrilus planipennis Fairmaire à partir du Canada et des États-Unis, version du JO L 258 du 7.8.2020, p. 6.
