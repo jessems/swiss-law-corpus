@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185597/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -261,11 +261,17 @@ Directeur-trice de crèche II
 
 15
 
-1.05.03
+1.05.0317)
 
 Directeur-trice de crèche III
 
-16
+17
+
+1.05.0418)
+
+Directeur-trice de crèche IV
+
+19
 
 2.
 
@@ -296,15 +302,15 @@ Collaborateur-trice administratif-ve IIb
 
 7
 
+4
+
+173.411.21
 2.01.04
 
 Collaborateur-trice administratif-ve IIc
 
 8
 
-4
-
-173.411.21
 2.01.05
 
 Collaborateur-trice administratif-ve IIIa
@@ -401,11 +407,17 @@ Expert-e fiscal-e III
 
 18
 
-2.05.01
+2.05.0117)
 
-Réviseur-se
+Réviseur-se I
 
 16
+
+2.05.0218)
+
+Réviseur-se II
+
+19
 
 2.06.01
 
@@ -419,20 +431,21 @@ Contrôleur-se officiel-le II
 
 15
 
+5
+
+173.411.21
 3.
+
+INFORMATIQUE, TECHNIQUE, ENVIRONNEMENT
+
 3.01.01
 
-INFORMATIQUE, TECHNIQUE,
-ENVIRONNEMENT
 …11)
 
 3.01.02
 
 …11)
 
-5
-
-173.411.21
 3.02.01
 
 …11)
@@ -505,11 +518,17 @@ Agent-e d’exploitation voirie II
 
 8
 
-3.08.03
+3.08.0319)
 
-Agent-e d’exploitation voirie III
+Agent-e d’exploitation voirie IIIa
 
 10
+
+3.08.1320)
+
+Agent-e d’exploitation voirie IIIb
+
+11
 
 3.08.04
 
@@ -535,6 +554,9 @@ Technicien-ne spécialisé-e I
 
 13
 
+6
+
+173.411.21
 3.11.02
 
 Technicien-ne spécialisé-e II
@@ -559,9 +581,6 @@ Dessinateur-trice II
 
 9
 
-6
-
-173.411.21
 3.13.01
 
 Surveillant-e de chantiers
@@ -676,11 +695,12 @@ Maître-esse d’enseignement et de recherche
 
 18
 
+7
+
+173.411.21
 3.26.01
 
 Préparateur-trice – conservateur-trice
-
-12
 
 4.
 
@@ -692,9 +712,6 @@ Assistant-e social-e
 
 14
 
-7
-
-173.411.21
 4.02.01
 
 Conseiller-ère en personnel
@@ -809,6 +826,11 @@ Thérapeute I
 
 13
 
+12
+
+8
+
+173.411.21
 4.12.026)
 
 Thérapeute II
@@ -829,9 +851,6 @@ Thérapeute III
 
 …7)
 
-8
-
-173.411.21
 4.13.01
 
 Coordinateur-trice de placement I
@@ -866,11 +885,11 @@ Gestionnaire en intendance
 
 JUSTICE, POLICE, SURETE
 
-5.01.01
+5.01.0119)
 
 Agent-e de détention I
 
-10
+11
 
 5.01.02
 
@@ -938,6 +957,9 @@ Officier-ère de police
 
 19
 
+9
+
+173.411.21
 5.09.01
 
 Inspecteur-trice scientifique PJ
@@ -962,9 +984,6 @@ Inspecteur-trice en cybercriminalité
 
 17
 
-9
-
-173.411.21
 5.11.01
 
 Sous-officier-ère supérieur-e PJ
@@ -1071,6 +1090,9 @@ Conseiller-ère pédagogique
 
 18
 
+10
+
+173.411.21
 6.08.01
 
 Conseiller-ère en orientation
@@ -1089,7 +1111,7 @@ Animateur-trice en santé sexuelle et reproductive
 
 13
 
-10
+11
 
 173.411.21
 
@@ -1168,7 +1190,7 @@ supplémentaire
 + 0 à 2 classes
 + 1 classe
 
-11
+12
 
 173.411.21
 
@@ -1197,6 +1219,16 @@ vigueur depuis le 1er septembre 2019
 1er janvier 2020
 16) Nouvelle teneur selon le ch. I de l'arrêté du 28 janvier 2020, en vigueur depuis le 1 er avril
 2020
+17) Nouvelle teneur selon le ch. I de l'arrêté du 24 août 2021, en vigueur depuis le 1 er janvier
+2022
+18) Introduit par le ch. I de l'arrêté du 24 août 2021, en vigueur depuis le 1er janvier 2022
+19) Nouvelle teneur selon le ch. I de l'arrêté du 14 décembre 2021, en vigueur depuis le
+1er janvier 2022
+20) Introduit par le ch. I de l'arrêté du 14 décembre 2021, en vigueur depuis le 1 er janvier 2022
 2)
 
-12
+13
+
+173.411.21
+
+14
