@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "120.015"
 title: "DÉCRET sur la prévention de la radicalisation et de l'extrémisme violent"
 lang: "fr"
-version: "2018-06-05"
-source: "https://www.lexfind.ch/tolv/211205/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24372"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 05.06.2018 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 21.12.2021
+Entrée en vigueur dès le 01.01.2022 (Actuelle)
+Document généré le : 01.01.2022
 
 DÉCRET
 120.015
@@ -125,13 +125,17 @@ l'exploitation du système d'information.
 
 Art. 8
 
-Durée de validité du décret et évaluation
+Durée de validité du décret et évaluation 1
 
 1 Le présent décret entre en vigueur dès son acceptation par le Grand Conseil.
-2 Sa validité est limitée au 30 juin 2021.
+
+1
+
+Modifié par le décret du 05.10.2021 entré en vigueur le 01.01.2022
 
 2
 
+2 Sa validité est limitée au 30 juin 2024.
 3 La politique publique de prévention mise en place au moyen du présent décret fera l'objet d'une
 
 procédure d'évaluation.
