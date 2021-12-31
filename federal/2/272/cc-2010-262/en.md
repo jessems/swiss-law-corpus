@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Swiss Civil Procedure Code of 19 December 2008 (Civil Procedure Code, CPC)"
 short: "CPC"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2010-262-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2010-262-20220101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Swiss Civil Procedure Code
 
 (Civil Procedure Code, CPC)
 
-of 19 December 2008 (Status as of 1 January 2021)
+of 19 December 2008 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -932,13 +932,13 @@ In litigation proceedings, no court costs are charged in disputes:
 - c. relating to an employment contract or the Recruitment Act of 6 October 1989[^40] up to an amount in dispute of 30,000 francs;
 - d. relating to the Participation Act of 17 December 1993[^41];
 - e. relating to insurance supplementary to the social health insurance under the Federal Act of 18 March 1994[^42] on Health Insurance;
-- f.[^43] because of violence, threats or harassment under Article 28*b* SCC[^44] or relating to electronic surveillance under Article 28*c* SCC.
+- f.[^43] because of violence, threats or harassment under Article 28*b* CC[^44] or relating to electronic monitoring under Article 28*c* CC.
 
 ###### Art. 115 Obligation to bear costs
 
 <sup>1</sup> Court costs may also be charged in cost-free proceedings to a party who proceeds in a vexatious manner or in bad faith.
 
-<sup>2</sup> In the case of litigation relating to Article 114 letter f, court costs may also be charged to the unsuccessful party if a prohibition pursuant to Article 28*b* SCC[^45] or electronic surveillance pursuant to Article 28*c* SCC is ordered against them.[^46]
+<sup>2</sup> In the case of litigation relating to Article 114 letter f, court costs may also be charged to the unsuccessful party if an injunction pursuant to Article 28*b* CC[^45] or electronic monitoring pursuant to Article 28*c* CC is ordered against them.[^46]
 
 ###### Art. 116 Exemption under cantonal law
 
@@ -1377,7 +1377,7 @@ The following persons have the right to refuse to cooperate:
 Any third party may refuse to cooperate:
 
 - a. in establishing facts that would expose him or her or a close associate as defined in Article 165 to criminal prosecution or civil liability;
-- b. to the extent that the revelation of a secret would be punishable by virtue of Article 321 SCC[^58]; auditors excepted; however, with the exception of lawyers and clerics, third parties must cooperate if they are subject to a disclosure duty or if they have been released from duty of secrecy, unless they show credibly that the interest in keeping the secret takes precedence over the interest in finding the truth;
+- b. to the extent that the revelation of a secret would be an offence by virtue of Article 321 SCC[^58]; auditors excepted; however, with the exception of lawyers and clerics, third parties must cooperate if they are subject to a disclosure duty or if they have been released from duty of secrecy, unless they show credibly that the interest in keeping the secret takes precedence over the interest in finding the truth;
 - c. in establishing facts that have been confided in him or her in his or her official capacity as public official as defined in Article 110 paragraph 3[^59] SCC or as a member of a public authority, or facts that have come to his or her attention in exercising his or her office; he or she must cooperate if he or she is subject to a disclosure duty or if he or she has been authorised to testify by his or her superior authority;
 - d.[^60] when asked to testify as an ombudsperson, marriage or family counsellor or mediator on facts that have come to his or her attention in the course of his or her activities;
 - e. when asked in his or her capacity as professional or auxiliary person engaged in the publication of information in the editorial part of a periodical to reveal the identity of the author or the content or source of his or her information.
@@ -1629,7 +1629,7 @@ Litigation shall be preceded by an attempt at conciliation before a conciliation
 Conciliation proceedings are not held:
 
 - a. in summary proceedings;
-- a<sup>bis</sup>.[^68] in proceedings on violence, threats or harassment relating to Article 28*b* SCC[^69] or on electronic surveillance relating to Article 28*c* SCC;
+- a<sup>bis</sup>.[^68] in proceedings on violence, threats or harassment pursuant to Article 28*b* CC[^69] or on electronic monitoring pursuant to Article 28*c* CC;
 - b. in proceedings on civil status;
 - b<sup>bis</sup>.[^70] in proceedings on child maintenance and other child-related issues if a parent has requested the child protection authority to intervene before the proceedings (Art. 298*b* and 298*d* CC[^71]);
 - c. in divorce proceedings;
@@ -2077,7 +2077,7 @@ If for any other reasons the proceedings end without a decision, the proceedings
 They apply regardless of the amount in dispute in the case of:[^81]
 
 - a. disputes under the Gender Equality Act of 24 March 1995[^82];
-- b.[^83] disputes concerning violence, threats or stalking under Article 28*b* SCC[^84] or concerning electronic surveillance in relation to Article 28*c* SCC;
+- b.[^83] disputes concerning violence, threats or stalking pursuant to Article 28*b* CC[^84] or concerning electronic monitoring pursuant to Article 28*c* CC;
 - c. disputes concerning the tenancy and lease of residential and business property or the lease of agricultural property if they concern the deposit of rent, protection against abusive rent, protection against termination, or the extension of the rental relationship;
 - d. disputes concerning the right of access to personal data provided by the Federal Act of 19 June 1992[^85] on Data Protection;
 - e. disputes concerning the Participation Act of 17 December 1993[^86];
@@ -3104,6 +3104,8 @@ If the decision provides for an obligation to act, refrain from acting or to tol
 - d. order a compulsory measure such as taking away a movable item or vacating immovable property; or
 - e. order performance by a third party.
 
+<sup>1bis</sup> If the decision contains an injunction under Article 28*b*CC[^158], the enforcement court may at the request of the applicant order electronic monitoring in accordance with Article 28*c* CC.[^159]
+
 <sup>2</sup> The unsuccessful party and third parties must provide the required information and tolerate the required searches.
 
 <sup>3</sup> The person entrusted with enforcement may request the assistance of the competent authorities.
@@ -3147,15 +3149,15 @@ Official records relating to any type of performance may be enforced in the same
 
 Official records are not directly enforceable if they concern performance:
 
-- a. under the Gender Equality Act of 24 March 1995[^158];
+- a. under the Gender Equality Act of 24 March 1995[^160];
 - b. arising from the tenancy and lease of residential and business property or the lease of agricultural property;
-- c. under the Participation Act of 17 December 1993[^159];
-- d. arising from employment relations or under the Recruitment Act of 6 October 1989[^160];
+- c. under the Participation Act of 17 December 1993[^161];
+- d. arising from employment relations or under the Recruitment Act of 6 October 1989[^162];
 - e. arising from consumer contracts (Art. 32).
 
 ###### Art. 349 Records relating to performance in money
 
-An enforceable record relating to performance in money is deemed to be a title setting aside an objection under Articles 80 and 81 DEBA[^161].
+An enforceable record relating to performance in money is deemed to be a title setting aside an objection under Articles 80 and 81 DEBA[^163].
 
 ###### Art. 350 Records relating to other forms of performance
 
@@ -3179,9 +3181,9 @@ The judicial review of the performance due is reserved in every case. In particu
 
 ###### Art. 353 Scope of application
 
-<sup>1</sup> The provisions of this Part apply to the proceedings before arbitral tribunals based in Switzerland, unless the provisions of the Twelfth Chapter of the PILA[^162] apply.
+<sup>1</sup> The provisions of this Part apply to the proceedings before arbitral tribunals based in Switzerland, unless the provisions of the Twelfth Chapter of the PILA[^164] apply.
 
-<sup>2</sup> The parties may exclude the application of this Part by making a declaration to this effect in the arbitration agreement or a subsequent agreement, and instead agree that the provisions of the Twelfth Chapter of the PILA apply. The declaration must be in the form specified in Article 358.[^163]
+<sup>2</sup> The parties may exclude the application of this Part by making a declaration to this effect in the arbitration agreement or a subsequent agreement, and instead agree that the provisions of the Twelfth Chapter of the PILA apply. The declaration must be in the form specified in Article 358.[^165]
 
 ###### Art. 354 Arbitrability
 
@@ -3213,9 +3215,9 @@ The canton where the arbitral tribunal is located shall designate a different co
 - a. the appointment, challenge, removal and replacement of the arbitrators;
 - b. the extension of the arbitral tribunal's term of office;
 - c. supporting the arbitral tribunal in all its procedural acts.
-- [tab] <sup>3</sup> The competent ordinary court decides in summary proceedings other than in cases under paragraph 1 letter a.[^164]
+- [tab] <sup>3</sup> The competent ordinary court decides in summary proceedings other than in cases under paragraph 1 letter a.[^166]
 
-## Title 2 Arbitration Agreement and Arbitration Clause[^165]
+## Title 2 Arbitration Agreement and Arbitration Clause[^167]
 
 ###### Art. 357 Arbitration agreement
 
@@ -3227,7 +3229,7 @@ The canton where the arbitral tribunal is located shall designate a different co
 
 <sup>1</sup> The arbitration agreement must be done in writing or in any other form allowing it to be evidenced by text.
 
-<sup>2</sup> The provisions of this Part apply by analogy to arbitration clauses in unilateral transactions or in articles of association.[^166]
+<sup>2</sup> The provisions of this Part apply by analogy to arbitration clauses in unilateral transactions or in articles of association.[^168]
 
 ###### Art. 359 Challenging the arbitral tribunal's jurisdiction
 
@@ -3308,7 +3310,7 @@ A member of the arbitral tribunal may be challenged:
 - b. if there is a ground for challenge in accordance with the rules of arbitration adopted by the parties; or
 - c. if there is reasonable doubt as to his or her independence or impartiality.
 
-<sup>2</sup> A party may challenge an arbitrator whom that party has appointed or in whose appointment that party has participated only if the grounds for the challenge came to the attention of the party concerned after the appointment despite exercising due diligence.[^167] Notice of the reason for the challenge must be given to the arbitral tribunal and the opposing party immediately.
+<sup>2</sup> A party may challenge an arbitrator whom that party has appointed or in whose appointment that party has participated only if the grounds for the challenge came to the attention of the party concerned after the appointment despite exercising due diligence. Notice of the reason for the challenge must be given to the arbitral tribunal and the opposing party immediately.
 
 ###### Art. 368 Challenging the arbitral tribunal
 
@@ -3322,9 +3324,9 @@ A member of the arbitral tribunal may be challenged:
 
 <sup>1</sup> The parties may freely agree on the challenge procedure.
 
-<sup>2</sup> Unless the parties have agreed otherwise and if the arbitration proceedings have not yet been concluded, written notice of the challenge stating the grounds must be given to the challenged member of the arbitral tribunal and the other members of the arbitral tribunal within 30 days of the date on which the challenging party becomes aware of the grounds for the challenge or could have become aware thereof had it exercised due diligence.[^168]
+<sup>2</sup> Unless the parties have agreed otherwise and if the arbitration proceedings have not yet been concluded, written notice of the challenge stating the grounds must be given to the challenged member of the arbitral tribunal and the other members of the arbitral tribunal within 30 days of the date on which the challenging party becomes aware of the grounds for the challenge or could have become aware thereof had it exercised due diligence.[^169]
 
-<sup>3</sup> The challenging party may within 30 days of filing the challenge request a decision by the body designated by the parties or, if no such body has been designated, by the state court that has jurisdiction under Article 356 paragraph 2.[^169]
+<sup>3</sup> The challenging party may within 30 days of filing the challenge request a decision by the body designated by the parties or, if no such body has been designated, by the state court that has jurisdiction under Article 356 paragraph 2.[^170]
 
 <sup>4</sup> Unless the parties have agreed otherwise, the arbitral tribunal may continue with the arbitration during the challenge procedure and make an award without excluding the challenged arbitrator.
 
@@ -3334,7 +3336,7 @@ A member of the arbitral tribunal may be challenged:
 
 <sup>1</sup> Any member of the arbitral tribunal may be removed by a written agreement of the parties.
 
-<sup>2</sup> If a member of the arbitral tribunal is unable to fulfil his or her duties within due time or with due care, unless the parties have agreed otherwise, he or she may be removed at a party's request by the body designated by the parties or, if no such body has been designated, by the ordinary court that has jurisdiction under Article 356 paragraph 2.[^170]
+<sup>2</sup> If a member of the arbitral tribunal is unable to fulfil his or her duties within due time or with due care, unless the parties have agreed otherwise, he or she may be removed at a party's request by the body designated by the parties or, if no such body has been designated, by the ordinary court that has jurisdiction under Article 356 paragraph 2.[^171]
 
 <sup>3</sup> Article 369 paragraph 5 applies to the challenge of the removal.
 
@@ -3379,7 +3381,7 @@ The parties may regulate the arbitration procedure:
 
 <sup>5</sup> Each party may act through a representative.
 
-<sup>6</sup> An objection to a breach of the rules of procedure must be filed immediately after it has been recognised or would have been recognisable had due diligence been exercised, otherwise it may not subsequently be claimed that the rules were breached.[^171]
+<sup>6</sup> An objection to a breach of the rules of procedure must be filed immediately after it has been recognised or would have been recognisable had due diligence been exercised, otherwise it may not subsequently be claimed that the rules were breached.[^172]
 
 ###### Art. 374 Interim measures, security and damages
 
@@ -3505,7 +3507,7 @@ Either party may apply to the arbitral tribunal to:
 
 <sup>2</sup> The application must be made to the arbitral tribunal within 30 days from the discovery of the error or the parts of the award that need to be explained or amended, but no later than one year from receiving notice of the award.
 
-<sup>3</sup> The application does not affect the deadlines for filing appeals. A new period for filing an appeal in relation to the corrected, explained or supplemented part of the award begins from the date on which notice of the correction, explanation or supplement is given.[^172]
+<sup>3</sup> The application does not affect the deadlines for filing appeals. A new period for filing an appeal in relation to the corrected, explained or supplemented part of the award begins from the date on which notice of the correction, explanation or supplement is given.[^173]
 
 ## Title 7 Appellate Remedies
 
@@ -3515,7 +3517,7 @@ Either party may apply to the arbitral tribunal to:
 
 <sup>1</sup> An arbitral award is subject to objection to the Federal Supreme Court.
 
-<sup>2</sup> The procedure is governed by the Federal Supreme Court Act of 17 June 2005[^173], unless otherwise provided in this Chapter.
+<sup>2</sup> The procedure is governed by the Federal Supreme Court Act of 17 June 2005[^174], unless otherwise provided in this Chapter.
 
 ###### Art. 390 Objection to the cantonal court
 
@@ -3553,7 +3555,7 @@ After hearing the parties, the appellate court may remit the award to the arbitr
 
 <sup>1</sup> If the award is not remitted to the arbitral tribunal or if it is not rectified or amended by the tribunal within the set deadline, the appellate court shall decide and, if the objection is approved, shall set aside the award.
 
-<sup>2</sup> If the award is set aside, the arbitral tribunal shall make a new award consistent with the considerations taken into account in the decision to remit the case. If the tribunal is no longer complete, Article 371 applies.[^174]
+<sup>2</sup> If the award is set aside, the arbitral tribunal shall make a new award consistent with the considerations taken into account in the decision to remit the case. If the tribunal is no longer complete, Article 371 applies.[^175]
 
 <sup>3</sup> Setting aside may be limited to certain parts of the award if the other parts do not depend on them.
 
@@ -3570,11 +3572,11 @@ A party may request the ordinary court that has jurisdiction under Article 356 p
 - a. the party subsequently discovers significant facts or decisive evidence that could not have been submitted in the earlier proceedings, excluding facts and evidence that arose after the arbitral award was made;
 - b. criminal proceedings have established that the arbitral award was influenced to the detriment of the party concerned by a felony or misdemeanour, even if no one is convicted by a criminal court; if criminal proceedings are not possible, proof may be provided in some other manner;
 - c. it is claimed that the acceptance, withdrawal or settlement of the claim is invalid;
-- d.[^175] a ground for challenge under Article 367 paragraph 1 letter c only came to light after conclusion of the arbitration proceedings despite exercising due diligence and no other legal remedy is available.
+- d.[^176] a ground for challenge under Article 367 paragraph 1 letter c only came to light after conclusion of the arbitration proceedings despite exercising due diligence and no other legal remedy is available.
 
 <sup>2</sup>
 
-The review on the grounds of a violation of the ECHR[^176] may be requested if:
+The review on the grounds of a violation of the ECHR[^177] may be requested if:
 
 - a. the European Court of Human Rights has determined in a final judgment that the ECHR or its protocols have been violated;
 - b. compensation is not an appropriate remedy for the effects of the violation; and
@@ -3626,7 +3628,7 @@ The coordination of this Code with provisions of other enactments is dealt with 
 
 ## Title 3 Transitional Provisions
 
-### Chapter 1 Transitional Provisions of 19 December 2008[^177]
+### Chapter 1 Transitional Provisions of 19 December 2008[^178]
 
 ###### Art. 404 Continued application of the previous law
 
@@ -3654,13 +3656,13 @@ The validity of an agreement on jurisdiction is governed by the law in force at 
 
 <sup>4</sup> Judicial proceedings under Article 356 that are pending on the commencement of this Code are governed by the previous law.
 
-### Chapter 2[^178] Transitional Provision to the Amendment of 28 September 2012
+### Chapter 2[^179] Transitional Provision to the Amendment of 28 September 2012
 
 ###### Art. 407a
 
 In proceedings that are pending when the Amendment of 28 September 2012 to this Code comes into force, the new law applies to procedural acts from the date on which the Amendment comes into force
 
-### Chapter 3[^179] Transitional Provision to the Amendment of 20 March 2015
+### Chapter 3[^180] Transitional Provision to the Amendment of 20 March 2015
 
 ###### Art. 407b
 
@@ -3668,7 +3670,7 @@ In proceedings that are pending when the Amendment of 28 September 2012 to this 
 
 <sup>2</sup> New prayers for relief that are filed as a result of the change in the law applicable are permitted; uncontested parts of a decision remain binding unless they are so closely materially connected with prayers for relief that have yet to be judged that it is reasonable to judge the entire matter.
 
-### Chapter 4[^180] Transitional Provision to the Amendment of 19 June 2015
+### Chapter 4[^181] Transitional Provision to the Amendment of 19 June 2015
 
 ###### Art. 407c
 
@@ -3676,7 +3678,7 @@ In proceedings that are pending when the Amendment of 28 September 2012 to this 
 
 <sup>2</sup> New prayers for relief that are filed as a result of the change in the law applicable are permitted; uncontested parts of a decision remain binding unless they are so closely materially connected with prayers for relief that have yet to be judged that it is reasonable to judge the entire matter.
 
-### Chapter 5[^181] Transitional Provision to the Amendment of 14 December 2018
+### Chapter 5[^182] Transitional Provision to the Amendment of 14 December 2018
 
 **Art. 407**d
 
@@ -3690,7 +3692,7 @@ The new law applies to proceedings pending at the date of commencement of the am
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement Date: 1 January 2011[^182]
+Commencement Date: 1 January 2011[^183]
 
 Annex 1
 
@@ -3700,13 +3702,13 @@ Annex 1
 
 ## I. Repeal of current legislation
 
-The Civil Jurisdiction Act of 24 March 2000[^183] is repealed.
+The Civil Jurisdiction Act of 24 March 2000[^184] is repealed.
 
 ## II. Amendment of current legislation
 
 The federal acts below are amended as follows:
 
-...*[^184]*
+...*[^185]*
 
 Annex 2
 
@@ -3716,21 +3718,21 @@ Annex 2
 
 ## 1. Coordination of the Civil Procedure Code with the new Nuclear Energy Public Liability Act
 
-*Irrespective of whether the Nuclear Energy Public Liability Act of 13 June 2008*[^185]*(new NEPLA) or the Civil Procedure Code of 19 December 2008 (CPC) comes into force first, on commencement of the enactment that comes into force later or if both enactments come into force on the same date, the CPC shall be amended as fo**l**lows:*
+*Irrespective of whether the Nuclear Energy Public Liability Act of 13 June 2008*[^186]*(new NEPLA) or the Civil Procedure Code of 19 December 2008 (CPC) comes into force first, on commencement of the enactment that comes into force later or if both enactments come into force on the same date, the CPC shall be amended as fo**l**lows:*
 
-Art. 5 para. 1 let. e1 Cantonal law shall designate the court that has jurisdiction as sole cantonal instance for:e. disputes under the Nuclear Energy Public Liability Act of 13 June 2008[^186];
+Art. 5 para. 1 let. e1 Cantonal law shall designate the court that has jurisdiction as sole cantonal instance for:e. disputes under the Nuclear Energy Public Liability Act of 13 June 2008[^187];
 
 Art. 38a Nuclear damage1 In the case of actions arising from nuclear incidents, the court in the canton where the incident took place has mandatory jurisdiction. 2 If there is any uncertainty as to which canton this is, the court in the canton where the nuclear installation of the liable proprietor is located has mandatory jurisdiction.3 If two or more courts have jurisdiction in accordance with these rules, the court in the canton that is most closely linked to the incident and which is most seriously affected by it has mandatory jurisdiction.
 
 ## 2. Coordination of Number 19 of Annex 1 with the new NEPLA
 
-*Irrespective of whether the new NEPLA*[^187]*or the CPC comes into force first, on commencement of the enactment that comes into force later or if both enactments come into force on the same date, Number 19 of Annex 1 of the CPC ceases to apply and the new NEPLA shall be amended in accordance with Number 20 of A**n**nex 1 of the CPC.*
+*Irrespective of whether the new NEPLA*[^188]*or the CPC comes into force first, on commencement of the enactment that comes into force later or if both enactments come into force on the same date, Number 19 of Annex 1 of the CPC ceases to apply and the new NEPLA shall be amended in accordance with Number 20 of A**n**nex 1 of the CPC.*
 
 ## 3. Coordination with the Amendment of the Civil Code (CC) of 19 December 2008 (Protection of Adults, Law of Persons and Law on Children)
 
-*Irrespective of whether the amendment of the CC of 19 December 2008*[^188]*(prote**c**tion of adults, law of persons and law on children) of the CPC comes into force first, on commencement of the enactment that comes into force later or if both enactments come into force on the same date, the CPC shall be amended as follows:*
+*Irrespective of whether the amendment of the CC of 19 December 2008*[^189]*(prote**c**tion of adults, law of persons and law on children) of the CPC comes into force first, on commencement of the enactment that comes into force later or if both enactments come into force on the same date, the CPC shall be amended as follows:*
 
-...[^189]
+...[^190]
 
 [^1]: SR 101
 [^2]: BBl 2006 7221
@@ -3889,35 +3891,36 @@ Art. 38a Nuclear damage1 In the case of actions arising from nuclear incidents, 
 [^155]: SR 291
 [^156]: Amended by Art. 3 No 1 of the FD of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^157]: SR 311.0
-[^158]: SR 151.1
-[^159]: SR 822.14
-[^160]: SR 823.11
-[^161]: SR 281.1
-[^162]: SR 291
-[^163]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^164]: Inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^158]: SR 210
+[^159]: Inserted by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 Jan. 2022 (AS 2019 2273; BBl 2017 7307).
+[^160]: SR 151.1
+[^161]: SR 822.14
+[^162]: SR 823.11
+[^163]: SR 281.1
+[^164]: SR 291
 [^165]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^166]: Inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^167]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^168]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^168]: Inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^169]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^170]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^171]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^172]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^173]: SR 173.110
-[^174]: Second sentence inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^175]: Inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^176]: SR 0.101
-[^177]: Inserted by No I 1 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^173]: Amended by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^174]: SR 173.110
+[^175]: Second sentence inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^176]: Inserted by Annex No 2 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^177]: SR 0.101
 [^178]: Inserted by No I 1 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^179]: Inserted by Annex No 2 of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^180]: Inserted by Annex No 2 of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^181]: Inserted by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 July 2020 (AS 2019 2273; BBl 2017 7307).
-[^182]: FCD of 31 March 2010.
-[^183]: [AS 2000 2355, 2004 2617 Annex No 3, 2005 5685 Annex No 14, 2006 5379 Annex No II 2]
-[^184]: The amendments may be consulted under AS 2010 1739.
-[^185]: SR 732.44; BBl 2008 5339
+[^179]: Inserted by No I 1 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^180]: Inserted by Annex No 2 of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^181]: Inserted by Annex No 2 of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^182]: Inserted by No I 2 of the FA of 14 Dec. 2018 on Improving the Protection of Persons Affected by Violence, in force since 1 July 2020 (AS 2019 2273; BBl 2017 7307).
+[^183]: FCD of 31 March 2010.
+[^184]: [AS 2000 2355, 2004 2617 Annex No 3, 2005 5685 Annex No 14, 2006 5379 Annex No II 2]
+[^185]: The amendments may be consulted under AS 2010 1739.
 [^186]: SR 732.44; BBl 2008 5339
 [^187]: SR 732.44; BBl 2008 5339
-[^188]: SR 210; BBl 2009 141
-[^189]: The amendments may be consulted under AS 2010 1739.
+[^188]: SR 732.44; BBl 2008 5339
+[^189]: SR 210; BBl 2009 141
+[^190]: The amendments may be consulted under AS 2010 1739.
