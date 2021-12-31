@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.3.1"
 title: "Gesetz über die Oberamtmänner"
 lang: "de"
-version: "2021-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.3.1/versions/6969/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.3.1/versions/6970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4918"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Oberamtmänner
 
-vom 20.11.1975 (Fassung in Kraft getreten am 01.12.2021)
+vom 20.11.1975 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1a</sup> Er tritt sein Amt am ersten Tag des Monats an, der auf seine Vereidigung folgt.
 
-<sup>2</sup> Das Sondergesetz setzt sein Gehalt und seine Pension fest.
+<sup>2</sup> Das Sondergesetz setzt sein Gehalt und seine berufliche Vorsorge fest.
 
 <sup>3</sup> Der Oberamtmann untersteht zudem und sinngemäss der Gesetzgebung über das Staatspersonal.
 
@@ -201,6 +201,7 @@ BL/AGS 1975 f 292 | d 299
 | 13.12.2017 | Art. 10a | eingefügt | 01.01.2018 | 2017_117 |
 | 13.12.2017 | Art. 11 | geändert | 01.01.2018 | 2017_117 |
 | 13.12.2017 | Art. 21 | geändert | 01.01.2018 | 2017_117 |
+| 23.03.2021 | Art. 4 Abs. 2 | geändert | 01.01.2022 | 2021_042 |
 | 07.09.2021 | Art. 4 Abs. 1 | geändert | 01.12.2021 | 2021_107 |
 | 07.09.2021 | Art. 4 Abs. 1a | eingefügt | 01.12.2021 | 2021_107 |
 
@@ -214,6 +215,7 @@ BL/AGS 1975 f 292 | d 299
 | Art. 4 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
 | Art. 4 Abs. 1 | geändert | 07.09.2021 | 01.12.2021 | 2021_107 |
 | Art. 4 Abs. 1a | eingefügt | 07.09.2021 | 01.12.2021 | 2021_107 |
+| Art. 4 Abs. 2 | geändert | 23.03.2021 | 01.01.2022 | 2021_042 |
 | Art. 5 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 13.12.2017 | 01.01.2018 | 2017_117 |
