@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058"
 title: "Ordonnance du 20 novembre 1996 sur l'imposition des véhicules automobiles (Oimpauto)"
 short: "Oimpauto"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20070501/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20070501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3058_3058_3058/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3058_3058_3058-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’imposition des véhicules automobiles
 
 (Oimpauto)
 
-du 20 novembre 1996 (Etat le 1<sup>er</sup> mai 2007)
+du 20 novembre 1996 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -136,11 +136,11 @@ Sont abrogés:
 [^1]: RS 641.51
 [^2]: RS 741.41
 [^3]: RS 631.0
-[^4]: Nouvelle teneur selon le ch. 28 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^4]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^5]: RS 631.0
-[^6]: Nouvelle teneur selon le ch. 28 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^7]: Nouvelle teneur selon le ch. 28 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^8]: [RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avr. 2007 sur les émoluments de l’Administration fédérale des douanes (RS 631.035).
-[^9]: [RO 1952 933, 1959 1690, 1974 894, 1987 2345]
+[^6]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^7]: Nouvelle teneur selon l’annexe 4 ch. 28 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^8]: [RO 1984 960, 2003 1126. RO 2007 1691 art. 6]. Voir actuellement l’O du 4 avr. 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières (RS 631.035).
+[^9]: [RO 1952 933; 1959 1690; 1974 894; 1987 2345]
 [^10]: Non publié au RO
 [^11]: Les mod. peuvent être consultées au RO 1996 3058.
