@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/2326/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.1/versions/3365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les constructions
 
 (LC)
 
-du 15.12.2016 (état 01.01.2018)
+du 15.12.2016 (état 01.01.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -59,6 +59,22 @@ ordonne:[^1]
 - i) les autres zones.
 
 <sup>3</sup> La CCC est également compétente pour les projets avec lesquels la commune se trouve en situation de conflits d'intérêts, en particulier lorsqu'elle est propriétaire du terrain ou est impliquée dans le projet par l'intermédiaire d'un autre droit réel.
+
+###### Art. 2a \* Plateforme informatique
+
+<sup>1</sup> Le canton met à disposition une plateforme informatique (ci-après: plateforme) permettant le dépôt et la gestion des dossiers de construction.
+
+<sup>2</sup> La CCC et les communes utilisent la plateforme pour la gestion des dossiers de construction. Les communes peuvent renoncer à imposer l’utilisation de celle-ci pour les dossiers relevant de leur compétence.
+
+<sup>3</sup> Les accès aux dossiers sont déterminés par l’autorité compétente au sens de l’article 2 LC.
+
+<sup>4</sup> La validation des documents déposés sur la plateforme remplace la signature individuelle. La plateforme assure l’intégrité et l’horodatage de chaque document et certifie l’identité de la personne l’ayant déposé ou validé.
+
+<sup>5</sup> Le Conseil d’Etat édicte un règlement d’accès et d’utilisation de la plateforme.
+
+<sup>6</sup> Les systèmes utilisés par les communes, les unités administratives ou les tiers permettant le dépôt de documents sur la plateforme doivent être conformes aux exigences techniques et sécuritaires fixées par le règlement.
+
+<sup>7</sup> Les dispositions en matière de protection des données sont expressément réservées.
 
 # 2 Règles de construction
 
@@ -337,7 +353,7 @@ ordonne:[^1]
 
 ###### Art. 34 Assujettissement à une autorisation de construire
 
-<sup>1</sup> Sont assujetties à une autorisation de construire la création, la transformation, l'agrandissement, la rénovation, le changement d'affectation ainsi que la démolition de tout aménagement durable créé par l'homme et ayant une incidence du point de vue de l'aménagement du territoire, de la protection de l'environnement ou de la police des constructions. L'assujettissement à autorisation de construire des installations solaires est régi par l'OC, sous réserve du droit fédéral.
+<sup>1</sup> Sont assujettis à une autorisation de construire la création, la transformation, l'agrandissement, la rénovation, le changement d'affectation ainsi que la démolition de tout aménagement durable créé par l'homme et ayant une incidence du point de vue de l'aménagement du territoire, de la protection de l'environnement ou de la police des constructions. L'assujettissement à autorisation de construire des installations utilisant des ressources énergétiques renouvelables telles que des installations solaires ou des pompes à chaleur est régi par l'OC, qui définit notamment le type d’installations concerné ainsi que les conditions qu’elles doivent remplir, sous réserve du droit fédéral.
 
 ###### Art. 35 Dispense d'autorisation de construire selon la présente loi
 
@@ -373,13 +389,27 @@ ordonne:[^1]
 
 ###### Art. 39 Demande
 
-<sup>1</sup> Le requérant engage la procédure par le dépôt d'une demande d'autorisation de construire auprès de l'autorité compétente. Cette demande est également valable pour les autres autorisations que nécessite le projet.
+<sup>1</sup> Le requérant engage la procédure par le dépôt d’une demande d’autorisation de construire sur la plateforme. Les dossiers déposés sous forme papier sont digitalisés par l’autorité compétente. \*
+
+<sup>1<sup>bis</sup></sup> Les demandes relevant de la compétence du conseil municipal d’une commune ayant renoncé à l’utilisation de la plateforme sont déposées sous forme papier auprès de celle-ci. \*
 
 <sup>2</sup> La demande doit contenir toutes les indications et tous les documents nécessaires à son examen ainsi qu'à l'examen des autres demandes d'autorisations nécessaires.
 
 <sup>3</sup> Lorsque le projet nécessite des dérogations, la demande motivée de dérogation doit être annexée à la demande d'autorisation de construire.
 
-<sup>4</sup> La demande est signée par le requérant, le propriétaire et l'auteur des plans. En présence de plusieurs propriétaires, les règles de consentement sont régies par le droit civil.
+<sup>4</sup> La demande est signée ou validée par le requérant, le propriétaire et l'auteur des plans. En présence de plusieurs propriétaires, les règles de consentement sont notamment régies par le droit civil. \*
+
+<sup>5</sup> La demande est également valable pour les autres autorisations que nécessite le projet. \*
+
+###### Art. 39a \* Consultation des organes cantonaux par les communes
+
+<sup>1</sup> Après avoir examiné la conformité du projet aux dispositions du droit des constructions dont l’application lui incombe, la commune peut transmettre le dossier au SeCC afin que ce dernier consulte les organes cantonaux concernés. La transmission du dossier est faite par le biais de la plateforme.
+
+<sup>2</sup> Les demandes d'autorisation de construire qui, en raison de prescriptions légales, nécessitent obligatoirement la consultation d'un service cantonal spécialisé, doivent être transmises au SeCC par le biais de la plateforme. Le SeCC consulte ensuite uniquement les organes cantonaux devant obligatoirement être consultés. La commune est libre de solliciter d'autres préavis des services cantonaux.
+
+<sup>3</sup> Les préavis motivés des organes cantonaux qui répondent à l’application impérative d’une législation spéciale doivent préciser les dispositions légales sur lesquelles ils se fondent.
+
+<sup>4</sup> En cas de consultation, le SeCC communique au conseil municipal, dans les 30 jours dès réception des dossiers complets, le résultat des prises de position des organes cantonaux. Si pour des raisons impératives ce délai doit être prolongé, les parties doivent être informées de cet ajournement et de ses motifs.
 
 ###### Art. 40 Auteur de plans - Qualité
 
@@ -408,7 +438,7 @@ ordonne:[^1]
 
 <sup>2</sup> La publication a lieu par insertion dans le Bulletin officiel.
 
-<sup>3</sup> Pour les travaux et les modifications de projets de peu d'importance qui ne touchent pas aux intérêts des tiers, il peut être fait abstraction de l'enquête publique. Le requérant est avisé par écrit de la renonciation à l'enquête publique.
+<sup>3</sup> Pour les travaux et les modifications de projets de peu d'importance qui ne touchent pas aux intérêts des tiers, il peut être fait abstraction de l'enquête publique. Le requérant est avisé de la renonciation à l'enquête publique. \*
 
 ###### Art. 43 Contenu de la publication
 
@@ -441,7 +471,7 @@ ordonne:[^1]
 
 <sup>1</sup> Le délai d'opposition est de 30 jours à partir de la date de la publication dans le Bulletin officiel.
 
-<sup>2</sup> Les oppositions doivent être formulées par écrit auprès de l'autorité compétente mentionnée dans la publication officielle. Elles doivent être motivées en particulier quant à la qualité pour faire opposition.
+<sup>2</sup> Les oppositions doivent être formulées par écrit auprès de l’autorité compétente mentionnée dans la publication officielle. Pour les projets relevant de la compétence d’une autorité utilisant la plateforme, les oppositions peuvent être formulées par écrit ou déposées sur la plateforme. Les oppositions doivent être motivées en particulier quant à la qualité pour faire opposition. \*
 
 <sup>3</sup> Un représentant est désigné pour les oppositions collectives; à défaut, le premier des signataires est considéré comme représentant.
 
@@ -664,6 +694,14 @@ Dans les cas de peu de gravité, l'amende peut être réduite.
 
 <sup>4</sup> Les personnes ne répondant pas aux exigences minimales posées pour les auteurs de plans disposent d'un délai de cinq ans dès l'entrée en vigueur de la présente loi pour acquérir les compétences ou les reconnaissances requises.
 
+# T2 Disposition transitoire de la modification du 11 février 2021 \*
+
+###### Art. T2-1 \*
+
+<sup>1</sup> L’échéancier d’initialisation de la plateforme est défini par le Conseil d’Etat. Le Conseil d’Etat constate pour chaque commune et pour le SeCC que la plateforme fonctionne de manière adéquate.
+
+<sup>2</sup> Durant les 6 mois suivant la constatation par le Conseil d’Etat du fonctionnement adéquat de la plateforme dans une commune ou au SeCC, les dossiers déposés sous forme papier sont digitalisés et déposés sans frais sur la plateforme par l’autorité compétente.
+
 RCV BO/Abl. 1/2017, 31/2017
 
 # Tableau des modifications par date de décision
@@ -671,11 +709,31 @@ RCV BO/Abl. 1/2017, 31/2017
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 15.12.2016 | 01.01.2018 | Acte législatif | première version | BO/Abl. 1/2017, 31/2017 |
+| 15.12.2016 | 01.01.2022 | Art. 2a | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 al. 1 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 al. 1<sup>bis</sup> | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 al. 4 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39 al. 5 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 39a | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 42 al. 3 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. 47 al. 2 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Titre T2 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| 15.12.2016 | 01.01.2022 | Art. T2-1 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.12.2016 | 01.01.2018 | première version | BO/Abl. 1/2017, 31/2017 |
+| Art. 2a | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 1 | 15.12.2016 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 1<sup>bis</sup> | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 4 | 15.12.2016 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39 al. 5 | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 39a | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 42 al. 3 | 15.12.2016 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. 47 al. 2 | 15.12.2016 | 01.01.2022 | modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Titre T2 | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
+| Art. T2-1 | 15.12.2016 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
