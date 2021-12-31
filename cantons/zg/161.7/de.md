@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.7"
 title: "Verordnung über die Kosten in der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2016-11-12"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/1572/show_as_json"
+version: "2022-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.7/versions/2284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19833"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Kosten in der Zivil- und Strafrechtspflege
 
 (Kostenverordnung Obergericht, KoV OG)
 
-Vom 15. Dezember 2011 (Stand 12. November 2016)
+Vom 15. Dezember 2011 (Stand 1. Januar 2022)
 
 Das Obergericht des Kantons Zug,
 
-gestützt auf Art. 96 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^1], Art. 424 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^2] und §§ 62 f. des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz, GOG) vom 26. August 2010[^3] sowie § 24 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 25. April 2002[^4],
+gestützt auf Art. 96 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^1], Art. 424 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^2], §§ 62 f. des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz, GOG) vom 26. August 2010[^3] sowie § 24 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (EG BGFA) vom 25. April 2002[^4] und § 5 der Einführungsverordnung zur Verordnung des Bundes über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (E-EÖBV) vom 16. November 2021{fn|BGS 223.11}}, \*
 
 beschliesst:
 
@@ -234,7 +234,7 @@ beschliesst:
 - b) Beurkundungsprüfung ohne Wiederholungen: 1’000.–;
 - c) Wiederholung der schriftlichen Prüfung pro Fach: 500.–;
 - d) Wiederholung der mündlichen Prüfung pro Sitzung: 500.–;
-- d1) \* Eintragung oder Löschung im Anwaltsregister und in der öffentlichen Liste: 300.– bis 600.–;
+- d1) \* Eintragung oder Löschung im Anwaltsregister und in der öffentlichen Liste: 100.– bis 600.–;
 - e) Erteilung der Ermächtigung zur öffentlichen Beurkundung: 300.–;
 - f) Erteilung, Verlängerung und Entzug der Substitutionsbewilligung: 200.– bis 500.–;
 - g) Ausstellen eines Disziplinarzeugnisses und andere Bescheinigungen: 50.– bis 100.–;
@@ -244,6 +244,10 @@ beschliesst:
 - k) Disziplinar- und administratives Löschungsverfahren: 200.– bis 5’000.–;
 - l) Beschwerdeverfahren: 200.– bis 5’000.–;
 - m) Wiederaufnahmeverfahren: 200.– bis 2’000.–.
+
+###### § 26<sup>bis</sup> \* Kosten für Amtshandlungen nach E-EÖBV
+
+<sup>1</sup> Für die Genehmigung des UPReg-Eintrags und dessen Löschung beläuft sich die Gebühr auf Franken 100.– bis 300.–.
 
 ###### § 27 Kosten in übrigen Verwaltungssachen
 
@@ -318,15 +322,21 @@ GS 31, 349
 | 18.12.2012 | 01.01.2013 | § 13 | Titel geändert | GS 31, 751 |
 | 18.12.2012 | 01.01.2013 | § 13 Abs. 4 | eingefügt | GS 31, 751 |
 | 07.09.2016 | 12.11.2016 | § 26 Abs. 1, d1) | eingefügt | GS 2016/039 |
+| 04.11.2021 | 01.01.2022 | Ingress | geändert | GS 2021/066 |
+| 04.11.2021 | 01.01.2022 | § 26 Abs. 1, d1) | geändert | GS 2021/066 |
+| 04.11.2021 | 01.01.2022 | § 26<sup>bis</sup> | eingefügt | GS 2021/066 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.12.2011 | 01.01.2012 | Erstfassung | GS 31, 349 |
+| Ingress | 04.11.2021 | 01.01.2022 | geändert | GS 2021/066 |
 | § 13 | 18.12.2012 | 01.01.2013 | Titel geändert | GS 31, 751 |
 | § 13 Abs. 4 | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 751 |
 | § 26 Abs. 1, d1) | 07.09.2016 | 12.11.2016 | eingefügt | GS 2016/039 |
+| § 26 Abs. 1, d1) | 04.11.2021 | 01.01.2022 | geändert | GS 2021/066 |
+| § 26<sup>bis</sup> | 04.11.2021 | 01.01.2022 | eingefügt | GS 2021/066 |
 
 [^1]: SR 272
 [^2]: SR 312
