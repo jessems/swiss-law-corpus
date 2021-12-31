@@ -4,18 +4,18 @@ sr: "812.214.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/594"
 title: "Verordnung vom 21. September 2018 über die Aufsichtsabgabe an das Schweizerische Heilmittelinstitut (Heilmittel-Aufsichtsabgabeverordnung)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/594/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-594-20190101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/594/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2018-594-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 812.214.6
 
-Verordnung<br>über die Aufsichtsabgabe an das Schweizerische <br>Heilmittelinstitut
+Verordnung <br>über die Aufsichtsabgabe an das Schweizerische Heilmittelinstitut
 
 (Heilmittel-Aufsichtsabgabeverordnung)
 
-vom 21. September 2018 (Stand am 1. Januar 2019)
+vom 21. September 2018 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 <sup>2</sup> Sie bemisst sich nach dem Fabrikabgabepreis der in der Schweiz zugelassenen Arzneimittel und Transplantatprodukte.
 
-<sup>3</sup> Der Abgabesatz beträgt 8 Promille des Fabrikabgabepreises.
+<sup>3</sup> Der Abgabesatz beträgt 6,5 Promille des Fabrikabgabepreises.[^2]
 
 ###### Art. 2 Verwendungszweck
 
@@ -92,3 +92,4 @@ Die Abgabe wird fällig:
 Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 [^1]: SR 812.21
+[^2]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 598).
