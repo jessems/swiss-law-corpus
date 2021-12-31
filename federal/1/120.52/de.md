@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH)"
 short: "VVMH"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20210401-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verordnung <br>über verwaltungspolizeiliche Massnahmen <br>des Bundesamtes für Polizei und <br>über das Informationssystem HOOGAN<br>(VVMH)**<sup>[^1]</sup>**
 
-vom 4. Dezember 2009 (Stand am 1. April 2021)
+vom 4. Dezember 2009 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -74,7 +74,7 @@ Gewalttätiges Verhalten und Gewalttätigkeiten liegen namentlich vor, wenn eine
 Als Nachweis gewalttätigen Verhaltens gelten:
 
 - a. entsprechende Gerichtsurteile oder polizeiliche Anzeigen;
-- b. glaubwürdige Aussagen oder Bildaufnahmen der Polizei, der Zollverwaltung, des Sicherheitspersonals oder der Sportverbände und ‑vereine;
+- b. glaubwürdige Aussagen oder Bildaufnahmen der Polizei, des Bundesamts für Zoll und Grenzsicherheit[^16], des Sicherheitspersonals oder der Sportverbände und ‑vereine;
 - c. Stadionverbote der Sportverbände oder ‑vereine;
 - d. Meldungen einer zuständigen ausländischen Behörde.
 
@@ -97,7 +97,7 @@ Zusätzlich melden die Kantone fedpol:
 - b. Verstösse gegen Massnahmen nach Buchstabe a;
 - c. die von ihnen festgelegten Rayons unter Beilage der entsprechenden Pläne.
 
-<sup>3</sup> Fedpol bestimmt den Massstab der Pläne nach Absatz 2 Buchstabe c.[^16]
+<sup>3</sup> Fedpol bestimmt den Massstab der Pläne nach Absatz 2 Buchstabe c.[^17]
 
 ###### Art. 7 Ausreisebeschränkung
 
@@ -127,7 +127,7 @@ Besteht gegen eine Person kein kantonales Rayonverbot wegen Gewalt anlässlich v
 
 <sup>7</sup> Zusätzlich zur Ausschreibung im automatisierten Polizeifahndungssystem (RIPOL) wird die verfügte Ausreisebeschränkung den Grenzbehörden sowie den zuständigen Zoll- und Polizeibehörden im Ausland mitgeteilt.
 
-###### Art. 7a[^17] Stadionverbot, Rayonverbot und Meldeauflage
+###### Art. 7a[^18] Stadionverbot, Rayonverbot und Meldeauflage
 
 <sup>1</sup> Fedpol kann den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, die sich anlässlich einer Sportveranstaltung innerhalb oder ausserhalb des Stadions gewalttätig verhalten haben. Die Empfehlungen erfolgen unter Angabe der notwendigen Daten nach Artikel 24*a* Absatz 3 BWIS.
 
@@ -137,7 +137,7 @@ Besteht gegen eine Person kein kantonales Rayonverbot wegen Gewalt anlässlich v
 
 ###### Art. 8 Daten
 
-<sup>1</sup> Im elektronischen Informationssystem HOOGAN werden Daten von Personen erfasst, die sich anlässlich einer Sportveranstaltung im Inland oder Ausland gewalttätig verhalten haben und gegen die eine Massnahme nach Artikel 6 Absatz 2 Buchstabe a oder eine Ausreisebeschränkung nach Artikel 7 verfügt wurde.[^18]
+<sup>1</sup> Im elektronischen Informationssystem HOOGAN werden Daten von Personen erfasst, die sich anlässlich einer Sportveranstaltung im Inland oder Ausland gewalttätig verhalten haben und gegen die eine Massnahme nach Artikel 6 Absatz 2 Buchstabe a oder eine Ausreisebeschränkung nach Artikel 7 verfügt wurde.[^19]
 
 <sup>2</sup> In HOOGAN werden zudem Sportveranstaltungen sowie damit zusammenhängende Ereignisse und die von den Kantonen bestimmten Rayons erfasst.
 
@@ -149,21 +149,21 @@ Auf HOOGAN haben die folgenden Behörden ausschliesslich zu den folgenden Zwecke
 
 - a.
   die folgenden Stellen innerhalb von fedpol:
-  - 1.[^19] die Sektion Hooliganismus: für den Betrieb von HOOGAN, das Verfügen von Ausreisebeschränkungen, für den gesetzlich vorgesehenen Informationsaustausch sowie für Analyse- und Lagebeurteilungen,
+  - 1.[^20] die Sektion Hooliganismus: für den Betrieb von HOOGAN, das Verfügen von Ausreisebeschränkungen, für den gesetzlich vorgesehenen Informationsaustausch sowie für Analyse- und Lagebeurteilungen,
   - 2. die Einsatzzentrale von fedpol: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen,
-  - 3. die oder der Datenschutz- und Informationsschutzbeauftragte von fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für HOOGAN;
+  - 3. die oder der Datenschutz- und Informationsschutzbeauftragte von <br> fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für HOOGAN;
 - b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone: für den Erlass von Rayonverboten, Meldeauflagen und Polizeigewahrsam, für die Analyse- und Lagebeurteilung und die Weitergabe von Personendaten an Organisatoren von Sportveranstaltungen in der Schweiz;
 - c. die Dienststellen der Polizeibehörden der Kantone: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen;
-- d. die Dienststellen des Grenzwachtkorps (GWK) der Eidgenössischen Zollverwaltung (EZV): zum Vollzug von Ausreisebeschränkungen und von Einreiseverboten;
+- d. die Dienststellen des Grenzwachtkorps (GWK) des BAZG: zum Vollzug von Ausreisebeschränkungen und von Einreiseverboten;
 - e. die Dienststellen der Schweizerischen Zentralstelle Hooliganismus (SZH): zur Vorprüfung der eingegangenen Meldungen über Stadionverbote und Sportveranstaltungsberichte der Organisatoren von Sportveranstaltungen sowie zur Beantragung von Ausreisebeschränkungen, Rayonverboten und Meldeauflagen.
 
-<sup>2</sup> Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden. Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen von Daten. Der Kurzzugriff ermöglicht nur das Lesen von jeweils aktiven Daten im konkreten Fall.[^20]
+<sup>2</sup> Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden. Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen von Daten. Der Kurzzugriff ermöglicht nur das Lesen von jeweils aktiven Daten im konkreten Fall.[^21]
 
 <sup>3</sup>
 
 Über den Vollzugriff verfügen:
 
-- a.[^21] die Sektion Hooliganismus;
+- a.[^22] die Sektion Hooliganismus;
 - b. die SZH;
 - c. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone und des GWK.
 
@@ -178,13 +178,13 @@ Auf HOOGAN haben die folgenden Behörden ausschliesslich zu den folgenden Zwecke
 
 <sup>5</sup> Der Kurzzugriff der Polizeibehörden der Kantone und des GWK erfolgt via Schnittstelle im Informationssystem RIPOL.
 
-<sup>6</sup> Die Datenfelder und Bearbeitungsrechte sind im Anhang aufgeführt.[^22]
+<sup>6</sup> Die Datenfelder und Bearbeitungsrechte sind im Anhang aufgeführt.[^23]
 
-<sup>7</sup> Die Behörden nach Absatz 1 stellen sicher, dass die Datenschutz- und Informatiksicherheitsbestimmungen eingehalten werden.[^23]
+<sup>7</sup> Die Behörden nach Absatz 1 stellen sicher, dass die Datenschutz- und Informatiksicherheitsbestimmungen eingehalten werden.[^24]
 
-<sup>8</sup> Die Leiterin oder der Leiter der Sektion Hooliganismus von fedpol oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über individuelle Zugriffsanträge der Behörden nach Absatz 1.[^24]
+<sup>8</sup> Die Leiterin oder der Leiter der Sektion Hooliganismus von fedpol oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über individuelle Zugriffsanträge der Behörden nach Absatz 1.[^25]
 
-<sup>9</sup> Die Verantwortung für HOOGAN liegt bei der Sektion Hooliganismus.[^25]
+<sup>9</sup> Die Verantwortung für HOOGAN liegt bei der Sektion Hooliganismus.[^26]
 
 ###### Art. 10 Verwendung und Weitergabe der Daten durch Organisatoren <br>von Sportveranstaltungen
 
@@ -225,8 +225,8 @@ Es weist den Empfänger oder die Empfängerin darauf hin, dass:
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. Artikel 20 der Verordnung vom 14. Juni 1993[^26] zum Bundesgesetz über den Datenschutz (VDSG);
-- b.[^27] die Cyberrisikenverordnung vom 27. Mai 2020[^28].
+- a. Artikel 20 der Verordnung vom 14. Juni 1993[^27] zum Bundesgesetz über den Datenschutz (VDSG);
+- b.[^28] die Cyberrisikenverordnung vom 27. Mai 2020[^29].
 
 <sup>2</sup>
 
@@ -238,7 +238,7 @@ Fedpol regelt in einem Bearbeitungsreglement:
 
 # 5. Abschnitt: ...
 
-###### Art. 14–28[^29]
+###### Art. 14–28[^30]
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -259,15 +259,15 @@ Anhang
 | R-Aktiv | = | nur Personen und untergeordnete Objekte, gegen die im Zeitpunkt der Anfrage eine Massnahme verhängt ist |  |  |  |  |  |  |  |  |  |  |
 | SH | = | Sektion Hooliganismus |  |  |  |  |  |  |  |  |  |  |
 | ISC | = | Informatik Service Center EJPD |  |  |  |  |  |  |  |  |  |  |
-| EZV | = | Eidgenössische Zollverwaltung |  |  |  |  |  |  |  |  |  |  |
+| BAZG | = | Bundesamt für Zoll und Grenzsicherheit |  |  |  |  |  |  |  |  |  |  |
 | SZH | = | Schweizerische Zentralstelle Hooliganismus |  |  |  |  |  |  |  |  |  |  |
 | E | = | Städte-Polizei |  |  |  |  |  |  |  |  |  |  |
 | F | = | Grenzstellen |  |  |  |  |  |  |  |  |  |  |
 | R | = | Kantonale Polizei |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  | **Vollzugriff auf HOOGAN im Bereich Produktion** | **Kurzzugriff auf HOOGAN via RIPOL** |  |  |  |  |  |  |  |
-|  |  |  | **Dienststelle** | fedpol SH | fedpol SH | EZV, Kantone, SZH | fedpol SH | fedpol SH, ISC | Kantone , SZH | SZH | Organisations- <br> einheiten E, F, R |  |
+|  |  |  | **Dienststelle** | fedpol SH | fedpol SH | BAZG, Kantone, SZH | fedpol SH | fedpol SH, ISC | Kantone , SZH | SZH | Organisations- <br> einheiten E, F, R |  |
 |  |  |  | **Rolle** | fedpol <br> Voranalyse − −> | fedpol Quali-<br> tätssicherung − −> | Benutzer/in − −> | Adminis-<br> trator/in − −> | technische/r Ad-<br> ministrator/in − −> | Sachbear-<br> beiter/in − −> | Sachbearbei-<br> ter/in SZH − −> | Benutzer/in<br> via RIPOL | Benutzeradminis-<br> trator/in RIPOL |
-| **Datenbereiche** | **Datenfelder** | **Bearbeitungsrecht** |  |  |  |  |  |  |  |  |  |  |
+| **Datenbe****reiche** | **Datenfelder** | **Bearbeitungsrecht** |  |  |  |  |  |  |  |  |  |  |
 | Person | Personalien, Adresse, Massnahmen, <br>Massnahmenverstösse, Personen Ereignis, Beziehung | vorerfassen | LAV | - | - | - | - | LAV | LAV | - | - |  |
 |  |  | verifizieren | - | LA | - | - | - | - | LA | - | - |  |
 |  |  | erfassen | - | LA | - | - | - | - | - | - | - |  |
@@ -301,17 +301,18 @@ Anhang
 [^13]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^14]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^15]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^16]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^17]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^18]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^17]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^18]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^19]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^20]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^21]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^22]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^23]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^24]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^25]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^26]: SR 235.11
-[^27]: Fassung gemäss Anhang Ziff. 1 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^28]: SR 120.73
-[^29]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
+[^25]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^26]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^27]: SR 235.11
+[^28]: Fassung gemäss Anhang Ziff. 1 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^29]: SR 120.73
+[^30]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
