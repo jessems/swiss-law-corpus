@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/271"
 title: "Ordinanza del 9 aprile 2008 sull'attestazione dell'origine non preferenziale delle merci (OAO)"
 short: "OAO"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20140901/it/xml/fedlex-data-admin-ch-eli-cc-2008-271-20140901-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2008-271-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’attestazione dell’origine non preferenziale delle merci
 
 (OAO)
 
-del 9 aprile 2008 (Stato 1° settembre 2014) (Stato 1° settembre 2014)
+del 9 aprile 2008 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -88,13 +88,13 @@ Gli uffici emittenti possono rilasciare prove documentali a persone e imprese ch
 - a. la merce in questione è stata fabbricata nella loro giurisdizione; e
 - b. l’ufficio competente è d’accordo.
 
-<sup>4</sup> L’Amministrazione federale delle dogane (Amministrazione delle dogane) può autorizzare altre eccezioni.
+<sup>4</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^8] può autorizzare altre eccezioni.
 
 ###### Art. 7 Informazioni sull’origine
 
-<sup>1</sup> Su richiesta scritta, l’Amministrazione delle dogane rilascia informazioni per iscritto sull’origine non preferenziale delle merci; è applicabile l’articolo 20 capoversi 2–5 della legge del 18 marzo 2005[^8] sulle dogane (LD).
+<sup>1</sup> Su richiesta scritta, l’UDSC rilascia informazioni per iscritto sull’origine non preferenziale delle merci; è applicabile l’articolo 20 capoversi 2–5 della legge del 18 marzo 2005[^9] sulle dogane (LD).
 
-<sup>2</sup> L’Amministrazione delle dogane rilascia le informazioni al più tardi entro 40 giorni dalla ricezione della documentazione necessaria per rispondere alla richiesta.[^9]
+<sup>2</sup> L’UDSC rilascia le informazioni al più tardi entro 40 giorni dalla ricezione della documentazione necessaria per rispondere alla richiesta.[^10]
 
 ###### Art. 8 Emolumenti
 
@@ -102,9 +102,9 @@ Gli uffici emittenti possono rilasciare prove documentali a persone e imprese ch
 
 <sup>2</sup> L’importo degli emolumenti degli uffici emittenti è soggetto all’approvazione del DEFR.
 
-<sup>3</sup> L’Amministrazione delle dogane percepisce emolumenti secondo l’ordinanza del 4 aprile 2007[^10] sugli emolumenti dell’Amministrazione federale delle dogane.
+<sup>3</sup> L’UDSC percepisce emolumenti secondo l’ordinanza del 4 aprile 2007[^11] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
 
-<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^11] sugli emolumenti.
+<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^12] sugli emolumenti.
 
 # Sezione 2: Criteri d’origine
 
@@ -209,7 +209,7 @@ Sul territorio interno l’origine estera della merce è da dimostrare:
 
 <sup>1</sup> La richiesta per il rilascio di una prova documentale è da inoltrare in forma cartacea o elettronica all’ufficio emittente competente.
 
-<sup>2</sup> Il richiedente deve fornire all’ufficio emittente e, eventualmente, all’Amministrazione delle dogane le informazioni necessarie, la possibilità di consultare i documenti e il libero accesso ai locali aziendali.
+<sup>2</sup> Il richiedente deve fornire all’ufficio emittente e, eventualmente, all’UDSC le informazioni necessarie, la possibilità di consultare i documenti e il libero accesso ai locali aziendali.
 
 <sup>3</sup>
 
@@ -222,7 +222,7 @@ Il DEFR stabilisce:
 
 <sup>1</sup> Gli uffici emittenti possono concludere, con persone e imprese, accordi sulla semplificazione della procedura per il rilascio di prove documentali. Il DEFR disciplina i dettagli.
 
-<sup>2</sup> Gli accordi sulla semplificazione della procedura devono essere approvati dall’Amministrazione delle dogane.
+<sup>2</sup> Gli accordi sulla semplificazione della procedura devono essere approvati dall’UDSC.
 
 ###### Art. 21 Procedura di autenticazione elettronica
 
@@ -236,15 +236,15 @@ Il DEFR stabilisce:
 
 <sup>1</sup> L’ufficio emittente verifica l’esattezza dei dati del richiedente che saranno attestati nella prova documentale.
 
-<sup>2</sup> In caso di sospetto fondato o se si accerta una violazione delle prescrizioni della presente ordinanza, l’ufficio emittente ne dà comunicazione all’Amministrazione delle dogane consegnandole i mezzi di prova.
+<sup>2</sup> In caso di sospetto fondato o se si accerta una violazione delle prescrizioni della presente ordinanza, l’ufficio emittente ne dà comunicazione all’UDSC consegnandole i mezzi di prova.
 
-<sup>3</sup> Gli organi, gli impiegati e gli incaricati dell’ufficio emittente sottostanno alle disposizioni della legge del 14 marzo 1958[^12] sulla responsabilità e sono tenuti a tutelare il segreto d’ufficio secondo l’articolo 320 del Codice penale[^13].
+<sup>3</sup> Gli organi, gli impiegati e gli incaricati dell’ufficio emittente sottostanno alle disposizioni della legge del 14 marzo 1958[^13] sulla responsabilità e sono tenuti a tutelare il segreto d’ufficio secondo l’articolo 320 del Codice penale[^14].
 
-###### Art. 23 Controlli a posteriori dell’ufficio emittente e <br>dell’Amministrazione delle dogane
+###### Art. 23 Controlli a posteriori dell’ufficio emittente e dell’UDSC
 
 <sup>1</sup> L’ufficio emittente può, in ogni tempo, controllare a posteriori i dati riportati nella domanda di attestazione o nella prova documentale e richiedere informazioni in merito all’ubicazione e alla spedizione delle merci, nonché esigere campioni.
 
-<sup>2</sup> L’Amministrazione delle dogane può, in ogni tempo, disporre controlli a posteriori da parte dell’ufficio emittente o procedere lei stessa a tali controlli.
+<sup>2</sup> L’UDSC può, in ogni tempo, disporre controlli a posteriori da parte dell’ufficio emittente o procedere lui stesso a tali controlli.
 
 <sup>3</sup> I costi dei controlli a posteriori sono a carico del richiedente.
 
@@ -266,25 +266,25 @@ Il DEFR stabilisce:
 
 <sup>2</sup> Gli uffici emittenti conservano le domande di attestazione per un minimo di cinque anni.
 
-<sup>3</sup> Per la forma della conservazione e le misure organizzative e di sicurezza valgono gli articoli 97 e 98 dell’ordinanza del 1° novembre 2006[^14] sulle dogane.
+<sup>3</sup> Per la forma della conservazione e le misure organizzative e di sicurezza valgono gli articoli 97 e 98 dell’ordinanza del 1° novembre 2006[^15] sulle dogane.
 
 # Sezione 4: Sorveglianza e controllo
 
-###### Art. 27 Competenza dell’Amministrazione delle dogane
+###### Art. 27 Competenza dell’UDSC
 
-L’Amministrazione delle dogane esercita la sorveglianza sugli uffici emittenti.
+L’UDSC esercita la sorveglianza sugli uffici emittenti.
 
 ###### Art. 28 Richiamo e revoca di prove documentali
 
 <sup>1</sup> In caso di prove documentali rilasciate a torto, l’ufficio emittente ne ordina il richiamo.
 
-<sup>2</sup> Se il richiamo resta senza esito o se la prova documentale rilasciata indebitamente non si trova più sul territorio interno, essa è revocata per decisione dell’Amministrazione delle dogane.
+<sup>2</sup> Se il richiamo resta senza esito o se la prova documentale rilasciata indebitamente non si trova più sul territorio interno, essa è revocata per decisione dell’UDSC.
 
-<sup>3</sup> Se la revoca è passata in giudicato, l’Amministrazione delle dogane può notificarla anche al destinatario della merce e alle autorità competenti del Paese destinatario.
+<sup>3</sup> Se la revoca è passata in giudicato, l’UDSC può notificarla anche al destinatario della merce e alle autorità competenti del Paese destinatario.
 
 ###### Art. 29 Provvedimenti amministrativi concernenti le dichiarazioni d’origine
 
-Indipendentemente dall’avvio di un procedimento penale, l’Amministrazione delle dogane può vietare in modo temporaneo o permanente, mediante decisione, l’istituzione di dichiarazioni d’origine a persone e imprese che hanno istituito dichiarazioni d’origine illecite.
+Indipendentemente dall’avvio di un procedimento penale, l’UDSC può vietare in modo temporaneo o permanente, mediante decisione, l’istituzione di dichiarazioni d’origine a persone e imprese che hanno istituito dichiarazioni d’origine illecite.
 
 ###### Art. 30 Misure di sorveglianza degli uffici emittenti
 
@@ -316,53 +316,53 @@ Il sistema d’informazione di un ufficio emittente può contenere i seguenti da
 - e. accordi secondo gli articoli 20 e 21 concernenti la semplificazione della procedura e l’autenticazione elettronica;
 - f. dati concernenti i movimenti finanziari relativi alla riscossione e alla gestione degli emolumenti e delle garanzie offerte in tal senso.
 
-###### Art. 32 Accesso al sistema d’informazione degli uffici emittenti ed <br>elaborazione dei dati
+###### Art. 32 Accesso al sistema d’informazione degli uffici emittenti ed elaborazione dei dati
 
 I collaboratori dell’ufficio emittente competente hanno accesso ai dati del sistema d’informazione del rispettivo ufficio e utilizzano tali dati nell’esercizio dei propri compiti.
 
-###### Art. 33 Comunicazione di dati tratti dai sistemi d’informazione degli <br>uffici emittenti
+###### Art. 33 Comunicazione di dati tratti dai sistemi d’informazione degli uffici emittenti
 
 <sup>1</sup> Gli uffici emittenti possono comunicare dati tratti dal proprio sistema d’informazione ad altri uffici emittenti per controlli a posteriori sul territorio interno.
 
 <sup>2</sup> Su richiesta, gli uffici emittenti comunicano dati tratti dal proprio sistema d’informazione alla sezione Origine e tessili, alla divisione Cause penali della direzione generale delle dogane nonché alla sezione Servizio inquirente di un circondario doganale.
 
-<sup>3</sup> La comunicazione di dati ad autorità nazionali o estere da parte dell’Amministrazione delle dogane è disciplinata dagli articoli 112 e 113 LD[^15].
+<sup>3</sup> La comunicazione di dati ad autorità nazionali o estere da parte dell’UDSC è disciplinata dagli articoli 112 e 113 LD[^16].
 
 ###### Art. 34 Conservazione e cancellazione di dati nel sistema d’informazione degli uffici emittenti
 
 I dati contenuti nei sistemi d’informazione degli uffici emittenti devono essere conservati per cinque anni almeno e cancellati o distrutti al più tardi dopo dieci anni.
 
-###### Art. 35 Protezione dei dati presso l’Amministrazione delle dogane e <br>comunicazione di dati agli uffici emittenti
+###### Art. 35 Protezione dei dati presso l’UDSC e comunicazione di dati agli uffici emittenti
 
-<sup>1</sup> Per la protezione dei dati si applicano per analogia gli articoli 110–113 LD[^16].
+<sup>1</sup> Per la protezione dei dati si applicano per analogia gli articoli 110–113 LD[^17].
 
-<sup>2</sup> Per l’adempimento dei propri compiti l’Amministrazione delle dogane può elaborare dati del sistema d’informazione degli uffici emittenti. Essa può comunicare i dati conformemente all’articolo 112 LD.
+<sup>2</sup> Per l’adempimento dei propri compiti l’UDSC può elaborare dati del sistema d’informazione degli uffici emittenti. Esso può comunicare i dati conformemente all’articolo 112 LD.
 
 ###### Art. 36 Assistenza amministrativa internazionale
 
-<sup>1</sup> Su richiesta, l’Amministrazione delle dogane può fornire assistenza amministrativa alle autorità estere nell’adempimento dei compiti concernenti le prove documentali, in particolare per la garanzia della regolare applicazione della legislazione in materia di economia esterna e in materia doganale nonché per la prevenzione, la scoperta e il perseguimento di infrazioni, sempre che questo sia previsto da un trattato internazionale.
+<sup>1</sup> Su richiesta, l’UDSC può fornire assistenza amministrativa alle autorità estere nell’adempimento dei compiti concernenti le prove documentali, in particolare per la garanzia della regolare applicazione della legislazione in materia di economia esterna e in materia doganale nonché per la prevenzione, la scoperta e il perseguimento di infrazioni, sempre che questo sia previsto da un trattato internazionale.
 
-<sup>2</sup> In mancanza di un trattato internazionale l’Amministrazione federale può, su richiesta, confermare alle autorità estere l’autenticità e la veridicità delle prove documentali rilasciate sul territorio interno.
+<sup>2</sup> In mancanza di un trattato internazionale l’UDSC può, su richiesta, confermare alle autorità estere l’autenticità e la veridicità delle prove documentali rilasciate sul territorio interno.
 
-<sup>3</sup> L’Amministrazione delle dogane può richiedere assistenza amministrativa alle autorità estere nell’ambito delle prove documentali.
+<sup>3</sup> L’UDSC può richiedere assistenza amministrativa alle autorità estere nell’ambito delle prove documentali.
 
-<sup>4</sup> L’articolo 115 capoversi 2–4 LD[^17] è applicabile per analogia.
+<sup>4</sup> L’articolo 115 capoversi 2–4 LD[^18] è applicabile per analogia.
 
-<sup>5</sup> L’ufficio emittente interessato può far capo all’Amministrazione delle dogane per un controllo a posteriori. Esso consegna all’Amministrazione delle dogane i mezzi di prova.
+<sup>5</sup> L’ufficio emittente interessato può far capo all’UDSC per un controllo a posteriori. Esso consegna all’UDSC i mezzi di prova.
 
 ###### Art. 37 Controllo a posteriori relativo alle dichiarazioni d’origine
 
-<sup>1</sup> Gli uffici emittenti possono far controllare a posteriori dall’ufficio emittente competente o dall’Amministrazione delle dogane le dichiarazioni d’origine istituite da persone o imprese con domicilio o sede al di fuori della loro giurisdizione, e che servono da documenti di riferimento per il rilascio di un certificato d’origine o di un’attestazione d’origine.
+<sup>1</sup> Gli uffici emittenti possono far controllare a posteriori dall’ufficio emittente competente o dall’UDSC le dichiarazioni d’origine istituite da persone o imprese con domicilio o sede al di fuori della loro giurisdizione, e che servono da documenti di riferimento per il rilascio di un certificato d’origine o di un’attestazione d’origine.
 
-<sup>2</sup> L’articolo 115 capoversi 2–4 LD[^18] è applicabile per analogia.
+<sup>2</sup> L’articolo 115 capoversi 2–4 LD[^19] è applicabile per analogia.
 
 # Sezione 6: Protezione giuridica
 
 ###### Art. 38
 
-<sup>1</sup> Le decisioni nel campo d’applicazione della presente ordinanza sono emanate dall’Amministrazione delle dogane.
+<sup>1</sup> Le decisioni nel campo d’applicazione della presente ordinanza sono emanate dall’UDSC.
 
-<sup>2</sup> La protezione giuridica è disciplinata dall’articolo 116 LD[^19].
+<sup>2</sup> La protezione giuridica è disciplinata dall’articolo 116 LD[^20].
 
 # Sezione 7: Disposizioni penali
 
@@ -434,15 +434,15 @@ I dati contenuti nei sistemi d’informazione degli uffici emittenti devono esse
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 5000 franchi.
 
-<sup>3</sup> È fatto salvo il rinvio a giudizio secondo gli articoli 285 o 286 del Codice penale[^20].
+<sup>3</sup> È fatto salvo il rinvio a giudizio secondo gli articoli 285 o 286 del Codice penale[^21].
 
 ###### Art. 46 Perseguimento penale
 
-<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla presente ordinanza e alla legge federale del 22 marzo 1974[^21] sul diritto penale amministrativo.
+<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla presente ordinanza e alla legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo.
 
-<sup>2</sup> L’Amministrazione delle dogane è l’autorità competente per il perseguimento e il giudizio.
+<sup>2</sup> L’UDSC è l’autorità competente per il perseguimento e il giudizio.
 
-<sup>3</sup> Per l’inchiesta, l’Amministrazione delle dogane può far capo agli uffici emittenti.
+<sup>3</sup> Per l’inchiesta, l’UDSC può far capo agli uffici emittenti.
 
 ###### Art. 47 Prescrizione del perseguimento
 
@@ -452,11 +452,11 @@ La prescrizione del perseguimento è disciplinata dall’articolo 7 capoverso 3 
 
 ###### Art. 48 Esecuzione
 
-L’Amministrazione delle dogane e gli uffici emittenti sono incaricati dell’esecuzione.
+L’UDSC e gli uffici emittenti sono incaricati dell’esecuzione.
 
 ###### Art. 49 Abrogazione del diritto previgente
 
-L’ordinanza del 4 luglio 1984[^22] sull’attestazione dell’origine è abrogata.
+L’ordinanza del 4 luglio 1984[^23] sull’attestazione dell’origine è abrogata.
 
 ###### Art. 50 Modifica del diritto vigente
 
@@ -464,7 +464,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 ###### Art. 51 Disposizione transitoria
 
-Gli accordi secondo l’articolo 20, conclusi sulla base dell’articolo 12*a* dell’ordinanza del 4 luglio 1984[^23] sull’attestazione dell’origine, rimangono validi.
+Gli accordi secondo l’articolo 20, conclusi sulla base dell’articolo 12*a* dell’ordinanza del 4 luglio 1984[^24] sull’attestazione dell’origine, rimangono validi.
 
 ###### Art. 52 Entrata in vigore
 
@@ -476,29 +476,30 @@ Allegato
 
 # Modifica del diritto vigente
 
-…[^24]
+…[^25]
 
 [^1]: RS 946.201
 [^2]: RS 0.632.20, All. 1A.11
 [^3]: RS 0.631.121.1
-[^4]: Versione del Prot. del 26 giu. 1999 di emendamento della Conv.; RS 0.631.21
+[^4]: Versione del Prot. del 26 giu. 1999 di emendamento della Conv. (RS 0.631.21).
 [^5]: RS 0.632.20, All. 1A.9
 [^6]: RS 0.632.11
-[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: RS 631.0
-[^9]: Introdotto dal n. I 7 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
-[^10]: RS 631.035
-[^11]: RS 172.041.1
-[^12]: RS 170.32
-[^13]: RS 311.0
-[^14]: RS 631.01
-[^15]: RS 631.0
+[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: RS 631.0
+[^10]: Introdotto dal n. I 7 dell’O del 6 giu. 2014 sui termini ordinatori nell’ambito di competenza dell’Amministrazione federale delle dogane, in vigore dal 1° set. 2014 (RU 2014 2051).
+[^11]: RS 631.035
+[^12]: RS 172.041.1
+[^13]: RS 170.32
+[^14]: RS 311.0
+[^15]: RS 631.01
 [^16]: RS 631.0
 [^17]: RS 631.0
 [^18]: RS 631.0
 [^19]: RS 631.0
-[^20]: RS 311.0
-[^21]: RS 313.0
-[^22]: [RU 1984 913, 1987 2675, 1993 2429, 1996 208 art. 2 lett. s, 2000 187 art. 21 n. 20, 2006 2995 all. 4 II n. 16 4705 II n. 110]
-[^23]: [RU 1984 913, 1987 2675, 1993 2429, 1996 208 art. 2 lett. s, 2000 187 art. 21 n. 20, 2006 2995 all. 4 II n. 16 4705 II n. 110]
-[^24]: Le mod. possono essere consultate alla RU 2008 1833.
+[^20]: RS 631.0
+[^21]: RS 311.0
+[^22]: RS 313.0
+[^23]: [RU 1984 913; 1987 2675; 1993 2429; 1996 208 art. 2 lett. s; 2000 187 art. 21 n. 20; 2006 2995 all. 4 II n. 16, 4705 II n. 110]
+[^24]: [RU 1984 913; 1987 2675; 1993 2429; 1996 208 art. 2 lett. s; 2000 187 art. 21 n. 20; 2006 2995 all. 4 II n. 16, 4705 II n. 110]
+[^25]: Le mod. possono essere consultate alla RU 2008 1833.
