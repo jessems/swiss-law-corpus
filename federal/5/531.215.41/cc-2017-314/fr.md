@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/314"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire de carburants et combustibles liquides"
 lang: "fr"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20190501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-314-20190501-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-314-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le stockage obligatoire de carburants et combustibles liquides
 
-du 10 mai 2017 (Etat le 1<sup>er</sup> mai 2019)
+du 10 mai 2017 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -81,7 +81,7 @@ Après avoir consulté les milieux économiques concernés, le Département féd
 
 ###### Art. 7 Coopération entre autorités
 
-L’Administration fédérale des douanes (AFD) communique à Carbura les données douanières et fiscales concernant les marchandises énumérées en annexe.
+L’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^5] communique à Carbura les données douanières et fiscales concernant les marchandises énumérées en annexe.
 
 ###### Art. 8 Contrôle
 
@@ -93,7 +93,7 @@ L’Administration fédérale des douanes (AFD) communique à Carbura les donné
 
 <sup>1</sup> Toute personne astreinte au stockage doit déclarer périodiquement à Carbura la totalité de ses stocks de marchandises mentionnées en annexe.
 
-<sup>2</sup> Toute personne astreinte au stockage en vertu de l’art. 4*a* doit informer mensuellement Carbura sur les quantités écoulées par client.[^5]
+<sup>2</sup> Toute personne astreinte au stockage en vertu de l’art. 4*a* doit informer mensuellement Carbura sur les quantités écoulées par client.[^6]
 
 <sup>3</sup> Carbura met les données relevées à la disposition de l’OFAE, de façon adéquate.
 
@@ -107,13 +107,13 @@ Dans les cas litigieux, l’OFAE établit par voie de décision, en s’appuyant
 
 ###### Art. 11 Exécution de l’ordonnance et modification de l’annexe
 
-<sup>1</sup> L’OFAE et l’AFD exécutent la présente ordonnance.
+<sup>1</sup> L’OFAE et l’OFDF exécutent la présente ordonnance.
 
 <sup>2</sup> Le DEFR peut modifier l’annexe après avoir consulté les milieux économiques concernés.
 
 ###### Art. 12 Abrogation d’un autre acte
 
-L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides[^6] est abrogée.
+L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides[^7] est abrogée.
 
 ###### Art. 13 Entrée en vigueur
 
@@ -127,14 +127,14 @@ Annexe
 
 ## 1 Carburants et combustibles liquides soumis au stockage obligatoire
 
-| Numéro du tarif douanier<sup>[^7]</sup> | Désignation de la marchandise |
+| Numéro du tarif douanier<sup>[^8]</sup> | Désignation de la marchandise |
 |---|---|
 | 2207. | Alcool éthylique, non dénaturé, avec une teneur en alcool de 80 % ou plus de son volume; alcool éthylique et eau-de-vie, dénaturés, quelle que soit leur teneur en alcool: |
 |  | – destinés à servir de carburant: |
 | ex 1000 | – – bioéthanol |
 | ex 2000 | – – bioéthanol |
 | 2707. | Huiles et autres produits provenant de la distillation des goudrons de houille à haute température; produits analogues dans lesquels les constituants aromatiques pèsent plus que les non aromatiques: |
-| [tab] | – destinés à servir de carburant: |
+|  | – destinés à servir de carburant: |
 | 1010 | – – benzol (benzène) |
 | 2010 | – – toluol (toluène) |
 | 3010 | – – xylol (xylènes) |
@@ -142,7 +142,7 @@ Annexe
 | 5010 | – – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou plus de leur volume (pertes inclues) à 250 °C, d’après la méthode ASTM D 86 |
 | 9110 | – – huiles de créosote |
 | 9910 | – – autres |
-| [tab] | – pour le chauffage: |
+|  | – pour le chauffage: |
 | ex 4090 | – – naphtalène |
 | ex 5090 | – – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou plus de leur volume (pertes inclues) à 250 °C, d’après la méthode ASTM D 86 |
 | ex 9190 | – – huiles de créosote |
@@ -151,39 +151,39 @@ Annexe
 | 0010 | – destinées à servir de carburant |
 | 0090 | – autres |
 | 2710. | Huiles de pétrole ou de minéraux bitumineux, autres que les huiles brutes; préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux, ces huiles constituant l’élément de base; déchets d’huile: |
-| [tab] | – huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux, ces huiles constituant l’élément de base, autres que celles contenant du biodiesel et autres que les déchets d’huiles: |
+|  | – huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux, ces huiles constituant l’élément de base, autres que celles contenant du biodiesel et autres que les déchets d’huiles: |
 
 | Numéro du tarif douanier | Désignation de la marchandise |
 |---|---|
-| [tab] | – – huiles légères et préparations: |
-| [tab] | – – – destinées à servir de carburant: |
+|  | – – huiles légères et préparations: |
+|  | – – – destinées à servir de carburant: |
 | 1211 | – – – – essence et ses fractions |
 | 1212 | – – – – white spirit |
 | 1219 | – – – – autres |
-| [tab] | – – – destinées à d’autres usages: |
+|  | – – – destinées à d’autres usages: |
 | ex 1291 | – – – – essence et ses fractions, pour la production de gaz et la transformation pétrochimique ainsi que pour le chauffage industriel |
 | 1292 | – – – – white spirit |
-| [tab] | – – autres: |
-| [tab] | – – – destinées à servir de carburant: |
+|  | – – autres: |
+|  | – – – destinées à servir de carburant: |
 | 1911 | – – – – pétrole |
 | 1912 | – – – – diesel |
 | 1919 | – – – – autres |
-| [tab] | – – – destinées à d’autres usages: |
+|  | – – – destinées à d’autres usages: |
 | 1991 | – – – – pétrole |
 | 1992 | – – – – huiles de chauffage (mazout) |
 | ex 1999 | – – – – gas-oil pour laver des gaz bruts; spikes de gas-oil |
-| [tab] | – huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base, contenant du biodiesel, autres que les déchets d’huiles: |
+|  | – huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base, contenant du biodiesel, autres que les déchets d’huiles: |
 | 2010 | – – destinées à servir de carburants |
 | 2090 | – – destinées à d’autres usages |
 | 2901. | Hydrocarbures acycliques: |
-| [tab] | – destinés à servir de carburant: |
-| [tab] | – – saturés: |
+|  | – destinés à servir de carburant: |
+|  | – – saturés: |
 | 1091 | – – – autres qu’à l’état gazeux |
-| [tab] | – – non saturés: |
+|  | – – non saturés: |
 | 2421 | – – – isoprène |
 | 2991 | – – – autres qu’à l’état gazeux |
 | 2902. | Hydrocarbures cycliques: |
-| [tab] | – destinés à servir de carburant: |
+|  | – destinés à servir de carburant: |
 | 1110 | – – cyclohexane |
 | 1910 | – – autres hydrocarbures cyclaniques, cycléniques ou cycloterpéniques |
 | 2010 | – – benzol (benzène) |
@@ -196,18 +196,18 @@ Annexe
 | 7010 | – – cumène |
 | 9010 | – – autres |
 | 2905. | Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés: |
-| [tab] | – destinés à servir de carburant: |
-| [tab] | – – monoalcools saturés: |
+|  | – destinés à servir de carburant: |
+|  | – – monoalcools saturés: |
 | 1110 | – – – méthanol (alcool méthylique) |
-| 1210 | – – – propane-1-ol (alcool propylique) et propane-2-ol (alcool isopropylique) |
+| 1210 | – – – propane-1-ol (alcool propylique) et propane-2-ol <br>(alcool isopropylique) |
 | 1410 | – – – autres butanols |
 | 1610 | – – – octanol (alcool octylique) et ses isomères |
 | 1920 | – – – autres |
-| [tab] | – – monoalcools non saturés: |
+|  | – – monoalcools non saturés: |
 | 2210 | – – – alcools terpéniques acycliques |
 | 2910 | – – – autres |
-| 2909. | Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, nitrés ou nitrosés: |
-| [tab] | – destinés à servir de carburant: |
+| 2909. | Éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes d’acétals et d’hémi-acétals, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés: |
+|  | – destinés à servir de carburant: |
 | 1910 | – – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés, autres que l’éther diéthylique |
 | 2010 | – – éthers cyclaniques, cycléniques, cycloterpéniques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
 | 3010 | – – éthers aromatiques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
@@ -215,7 +215,7 @@ Annexe
 | 4420 | – – autres éthers monoalkyliques de l’éthylène glycol ou du diéthylène glycol: |
 | 4910 | – – autres |
 | 5010 | – – éthers-phénols, éthers-alcools, phénols et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés: |
-| 6010 | – – peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones, et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
+| 6010 | – – peroxydes d’alcools, peroxydes d’éthers, peroxydes d’acétals <br>et d’hémi-acétals, peroxydes de cétones, et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
 | 3807. | Huiles de goudron de bois: |
 | ex 0000 | – pour le chauffage |
 | 3811. | Préparations antidétonantes, inhibiteurs d’oxydation, additifs peptisants, améliorants de viscosité, additifs anticorrosifs et autres additifs préparés, pour huiles minérales (essence comprise) ou pour autres liquides utilisés aux mêmes fins que les huiles minérales: |
@@ -240,6 +240,7 @@ Annexe
 [^2]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis 1er mai 2019 (RO 2019 1205).
 [^3]: RS 641.61
 [^4]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis 1er mai 2019 (RO 2019 1205).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis 1er mai 2019 (RO 2019 1205).
-[^6]: [RO 1983 1007, 1987 2321, 1995 4932 art. 3 ch. 5, 1996 3393 annexe ch. 3, 2001 2091 annexe ch. 6, 2006 2995 annexe 4 ch. II 4, 2011 3331 annexe 3 ch. 5, 2016 2445 annexe 3 ch. 3]
-[^7]: RS 632.10, annexe
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022. Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis 1er mai 2019 (RO 2019 1205).
+[^7]: [RO 1983 1007, 1987 2321, 1995 4932 art. 3 ch. 5, 1996 3393 annexe ch. 3, 2001 2091 annexe ch. 6, 2006 2995 annexe 4 ch. II 4, 2011 3331 annexe 3 ch. 5, 2016 2445 annexe 3 ch. 3]
+[^8]: RS 632.10, annexe

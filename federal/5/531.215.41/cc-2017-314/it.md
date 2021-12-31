@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/314"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi"
 lang: "it"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20190501/it/xml/fedlex-data-admin-ch-eli-cc-2017-314-20190501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-314-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente la costituzione di scorte obbligatorie<br>di carburanti e combustibili liquidi
 
-del 10 maggio 2017 (Stato 1° maggio 2019) (Stato 1° maggio 2019)
+del 10 maggio 2017 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -81,7 +81,7 @@ Dopo aver consultato le cerchie economiche interessate, il Dipartimento federale
 
 ###### Art. 7 Collaborazione tra le autorità
 
-L’Amministrazione federale delle dogane (AFD) comunica a Carbura i dati relativi alle tasse doganali e all’imposta sugli oli minerali concernenti le merci menzionate in allegato.
+L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^5] comunica a Carbura i dati relativi alle tasse doganali e all’imposta sugli oli minerali concernenti le merci menzionate in allegato.
 
 ###### Art. 8 Controlli
 
@@ -93,7 +93,7 @@ L’Amministrazione federale delle dogane (AFD) comunica a Carbura i dati relati
 
 <sup>1</sup> Le persone soggette all’obbligo di costituire scorte devono notificare periodicamente a Carbura il totale delle loro scorte di merci menzionate in allegato.
 
-<sup>2</sup> Le persone soggette all’obbligo di costituire scorte secondo l’articolo 4*a* devono notificare mensilmente a Carbura i quantitativi di merci per acquirente.[^5]
+<sup>2</sup> Le persone soggette all’obbligo di costituire scorte secondo l’articolo 4*a* devono notificare mensilmente a Carbura i quantitativi di merci per acquirente.[^6]
 
 <sup>3</sup> Carbura mette a disposizione dell’UFAE in maniera adeguata i dati rilevati.
 
@@ -107,13 +107,13 @@ In caso di controversie l’UFAE stabilisce mediante decisione, fondandosi sulle
 
 ###### Art. 11 Esecuzione dell’ordinanza e modifica dell’allegato
 
-<sup>1</sup> L’UFAE e l’AFD eseguono la presente ordinanza.
+<sup>1</sup> L’UFAE e l’UDSC eseguono la presente ordinanza.
 
 <sup>2</sup> Il DEFR può modificare l’allegato dopo aver consultato le cerchie economiche interessate.
 
 ###### Art. 12 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 luglio 1983[^6] concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi è abrogata.
+L’ordinanza del 6 luglio 1983[^7] concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi è abrogata.
 
 ###### Art. 13 Entrata in vigore
 
@@ -127,14 +127,14 @@ Allegato
 
 ## 1 Carburanti e combustibili liquidi che sottostanno all’obbligo di costituire scorte obbligatorie
 
-| Voce di tariffa doganale<sup>[^7]</sup> | Designazione della merce |
+| Voce di tariffa doganale<sup>[^8]</sup> | Designazione della merce |
 |---|---|
 | 2207. | Alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo: |
 |  | – destinati a essere utilizzati come carburante: |
 | ex 1000 | – – bioetanolo |
 | ex 2000 | – – bioetanolo |
 | 2707. | Oli ed altri prodotti provenienti dalla distillazione dei catrami di carbon fossile ottenuti ad alta temperatura; prodotti analoghi nei quali i costituenti aromatici predominano in peso rispetto ai costituenti non aromatici: |
-| [tab] | – destinati a essere utilizzati come carburante: |
+|  | – destinati a essere utilizzati come carburante: |
 | 1010 | – – benzolo |
 | 2010 | – – toluolo |
 | 3010 | – – xilolo |
@@ -142,7 +142,7 @@ Allegato
 | 5010 | – – altre miscele d’idrocarburi aromatici nei quali 65 % o più del loro volume (comprese le perdite) distilla a 250 °C, secondo il metodo ASTM D 86 |
 | 9110 | – – oli di creosoto |
 | 9910 | – – altri |
-| [tab] | – zu per il riscaldamento: |
+|  | – zu per il riscaldamento: |
 | ex 4090 | – – naftalene |
 | ex 5090 | – – altre miscele d’idrocarburi aromatici nei quali 65 % o più del loro volume (comprese le perdite) distilla a 250 °C, secondo il metodo ASTM D 86 |
 | ex 9190 | – – oli di creosoto |
@@ -151,39 +151,36 @@ Allegato
 | 0010 | – destinati a essere utilizzati come carburante |
 | 0090 | – altri |
 | 2710. | Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi; preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base; residui di oli: |
-
-| Voce di tariffa doganale | Designazione della merce |
-|---|---|
-| [tab] | – oli di petrolio o di minerali bituminosi diversi dagli oli greggi e preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, diversi da quelli contenenti biodiesel e diversi dai residui di oli: |
-| [tab] | – – oli leggeri e preparazioni: |
-| [tab] | – – – destinati a essere utilizzati come carburante: |
+|  | – oli di petrolio o di minerali bituminosi diversi dagli oli greggi e preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, diversi da quelli contenenti biodiesel e diversi dai residui di oli: |
+|  | – – oli leggeri e preparazioni: |
+|  | – – – destinati a essere utilizzati come carburante: |
 | 1211 | – – – – benzina e sue frazioni |
 | 1212 | – – – – white spirit |
 | 1219 | – – – – altri |
-| [tab] | – – – destinati ad altri usi: |
+|  | – – – destinati ad altri usi: |
 | ex 1291 | – – – – benzina e sue frazioni, per la produzione di gas e la trasformazione petrochimica nonché per il riscaldamento industriale |
 | 1292 | – – – – white spirit |
-| [tab] | – – altri: |
-| [tab] | – – – destinati a essere utilizzati come carburante: |
+|  | – – altri: |
+|  | – – – destinati a essere utilizzati come carburante: |
 | 1911 | – – – – petrolio |
 | 1912 | – – – – olio Diesel |
 | 1919 | – – – – altri |
-| [tab] | – – – destinati ad altri usi: |
+|  | – – – destinati ad altri usi: |
 | 1991 | – – – – petrolio |
 | 1992 | – – – – oli per il riscaldamento |
 | ex 1999 | – – – – gasolio per la lavatura di gas greggi; «spikes» di gasolio |
-| [tab] | – oli di petrolio o di minerali bituminosi diversi dagli oli greggi e preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, contenenti biodiesel, diversi dai residui di oli: |
+|  | – oli di petrolio o di minerali bituminosi diversi dagli oli greggi e preparazioni non nominate né comprese altrove, contenenti in peso 70 % o più di oli di petrolio o di minerali bituminosi e delle quali questi oli costituiscono l’elemento base, contenenti biodiesel, diversi dai residui di oli: |
 | 2010 | – – destinati a essere utilizzati come carburante |
 | 2090 | – – destinati ad altri usi |
 | 2901. | Idrocarburi aciclici: |
-| [tab] | – destinati ad essere utilizzati come carburante: |
-| [tab] | – – saturi: |
+|  | – destinati ad essere utilizzati come carburante: |
+|  | – – saturi: |
 | 1091 | – – – diversi da quelli gassosi |
-| [tab] | – – non saturi: |
+|  | – – non saturi: |
 | 2421 | – – – isoprene |
 | 2991 | – – – diversi da quelli gassosi |
 | 2902. | Idrocarburi ciclici: |
-| [tab] | – destinati ad essere utilizzati come carburante: |
+|  | – destinati ad essere utilizzati come carburante: |
 | 1110 | – – cicloesano |
 | 1910 | – – altri idrocarburi cicloparaffinici, cicloolefinici o cicloterpenici |
 | 2010 | – – benzolo |
@@ -196,18 +193,18 @@ Allegato
 | 7010 | – – cumene |
 | 9010 | – – altri |
 | 2905. | Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi: |
-| [tab] | – destinati a essere usati come carburanti: |
-| [tab] | – – monoalcoli saturi: |
+|  | – destinati a essere usati come carburanti: |
+|  | – – monoalcoli saturi: |
 | 1110 | – – – metanolo (alcole metilico) |
 | 1210 | – – – propan-1-olo (alcole propilico) e propan-2-olo (alcole isopropilico) |
 | 1410 | – – – altri butanoli |
 | 1610 | – – – ottanolo (alcole ottilico) e suoi isomeri |
 | 1920 | – – – altri |
-| [tab] | – – monoalcoli non saturi: |
+|  | – – monoalcoli non saturi: |
 | 2210 | – – – alcoli terpenici aciclici |
 | 2910 | – – – altri |
-| 2909. | Eteri, eteri-alcoli, eteri-fenoli, eteri-alcoli-fenoli, perossidi di alcoli, perossidi di eteri, perossidi di chetoni (di costituzione chimica definita o no) e loro derivati alogenati, solfonati, nitrati o nitrosi: |
-| [tab] | – destinati ad essere utilizzati come carburante: |
+| 2909. | Eteri, eteri-alcoli, eteri-fenoli, eteri-alcoli-fenoli, perossidi di alcoli, perossidi di eteri, perossidi di acetali e di emiacetali, perossidi di chetoni (di costituzione chimica definita o no) e loro derivati alogenati, solfonati, nitrati o nitrosi: |
+|  | – destinati ad essere utilizzati come carburante: |
 | 1910 | – – eteri aciclici e loro derivati alogenati, solfonati, nitrati e nitrosi, diversi dall’etere dietilico |
 | 2010 | – – eteri cicloparaffinici, cicloolefinici, cicloterpenici e loro derivati alogenati, solfonati, nitrati o nitrosi |
 | 3010 | – – eteri aromatici e loro derivati alogenati, solfonati, nitrati o nitrosi |
@@ -215,7 +212,7 @@ Allegato
 | 4420 | – – altri eteri monoalchilici dell’etilenglicole o del dietilenglicole: |
 | 4910 | – – altri |
 | 5010 | – – eteri-fenoli, eteri-alcoli-fenoli e loro derivati alogenati, solfonati, nitrati o nitrosi |
-| 6010 | – – perossidi di alcoli, perossidi di eteri, perossidi di chetoni, e loro derivati alogenati, solfonati, nitrati o nitrosi |
+| 6010 | – – perossidi di alcoli, perossidi di eteri, perossidi di acetali e di emiacetali, perossidi di chetoni, e loro derivati alogenati, solfonati, nitrati o nitrosi |
 | 3807. | Catrami di legno, oli di catrame di legno: |
 | ex 0000 | – per il riscaldamento |
 | 3811. | Preparazioni antidetonanti, inibitori di ossidazione, additivi peptizzanti, preparazioni per migliorare la viscosità, additivi contro la corrosione ed altri additivi preparati, per oli minerali (compresa la benzina) o per altri liquidi adoperati per gli stessi scopi degli oli minerali: |
@@ -240,6 +237,7 @@ Allegato
 [^2]: Introdotto dal n. I dell’O del 3 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1205).
 [^3]: RS 641.61
 [^4]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1205).
-[^5]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1205).
-[^6]: [RU 1983 1007, 1987 2321, 1995 4932 art. 3 n. 5, 1996 3393 appendice n. 3, 2001 2091 all. n. 6, 2006 2995 all. 4 n. II 4, 2011 3331 all. 3 n. 5, 2016 2445 all. 3 n. 3]
-[^7]: RS 632.10, allegato
+[^5]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022. Di detta mod. è tenuto conto in tutto il testo.
+[^6]: Nuovo testo giusta il n. I dell’O del 3 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1205).
+[^7]: [RU 1983 1007, 1987 2321, 1995 4932 art. 3 n. 5, 1996 3393 appendice n. 3, 2001 2091 all. n. 6, 2006 2995 all. 4 n. II 4, 2011 3331 all. 3 n. 5, 2016 2445 all. 3 n. 3]
+[^8]: RS 632.10, allegato

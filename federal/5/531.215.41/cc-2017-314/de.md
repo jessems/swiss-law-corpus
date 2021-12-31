@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/314"
 title: "Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen (Mineralölpflichtlagerverordnung)"
 lang: "de"
-version: "2019-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20190501/de/xml/fedlex-data-admin-ch-eli-cc-2017-314-20190501-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-314-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflichtlagerhaltung von <br>flüssigen Treib- und Brenns
 
 (Mineralölpflichtlagerverordnung)
 
-vom 10. Mai 2017 (Stand am 1. Mai 2019)
+vom 10. Mai 2017 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -83,7 +83,7 @@ Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) bes
 
 ###### Art. 7 Zusammenarbeit der Behörden
 
-Die Eidgenössische Zollverwaltung (EZV) teilt der Carbura die Zoll- und Mineralölsteuerdaten der im Anhang aufgeführten Waren mit.
+Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^5] teilt der Carbura die Zoll- und Mineralölsteuerdaten der im Anhang aufgeführten Waren mit.
 
 ###### Art. 8 Kontrolle
 
@@ -95,7 +95,7 @@ Die Eidgenössische Zollverwaltung (EZV) teilt der Carbura die Zoll- und Mineral
 
 <sup>1</sup> Lagerpflichtige müssen die Carbura periodisch über ihre gesamten Lagerbestände der im Anhang aufgeführten Waren informieren.
 
-<sup>2</sup> Lagerpflichtige nach Artikel 4*a* müssen die Carbura monatlich über die Warenmenge pro Abnehmerin oder Abnehmer informieren.[^5]
+<sup>2</sup> Lagerpflichtige nach Artikel 4*a* müssen die Carbura monatlich über die Warenmenge pro Abnehmerin oder Abnehmer informieren.[^6]
 
 <sup>3</sup> Die Carbura stellt dem BWL die erhobenen Daten in geeigneter Weise zur Verfügung.
 
@@ -109,13 +109,13 @@ Das BWL stellt in strittigen Fällen, gestützt auf die Meldung der Carbura, dur
 
 ###### Art. 11 Vollzug der Verordnung und Änderung des Anhangs
 
-<sup>1</sup> Das BWL und die EZV vollziehen diese Verordnung.
+<sup>1</sup> Das BWL und das BAZG vollziehen diese Verordnung.
 
 <sup>2</sup> Das WBF kann den Anhang nach Anhören der beteiligten Wirtschaftskreise ändern.
 
 ###### Art. 12 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. Juli 1983[^6] über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen wird aufgehoben.
+Die Verordnung vom 6. Juli 1983[^7] über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen wird aufgehoben.
 
 ###### Art. 13 Inkrafttreten
 
@@ -129,14 +129,14 @@ Anhang
 
 ## 1 Mineralölarten, die der Pflichtlagerhaltung unterstellt sind
 
-| Zolltarifnummer<sup>[^7]</sup> | Warenbezeichnung |
+| Zolltarifnummer<sup>[^8]</sup> | Warenbezeichnung |
 |---|---|
 | 2207. | Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt: |
 |  | – zur Verwendung als Treibstoff: |
 | ex 1000 | – – Bioethanol |
 | ex 2000 | – – Bioethanol |
 | 2707. | Öle und andere Erzeugnisse der Destillation des Hochtemperatur- Steinkohlenteers; ähnliche Erzeugnisse, in denen die aromatischen Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwiegen: |
-| [tab] | – zur Verwendung als Treibstoff: |
+|  | – zur Verwendung als Treibstoff: |
 | 1010 | – – Benzol |
 | 2010 | – – Toluol |
 | 3010 | – – Xylol |
@@ -144,7 +144,7 @@ Anhang
 | 5010 | – – andere aromatische Kohlenwasserstoffmischungen, bei deren Destillation nach der Methode ASTM D 86, 65 % Vol oder mehr (einschl. Verluste) bis 250 °C übergehen |
 | 9110 | – – Kreosotöle |
 | 9910 | – – andere |
-| [tab] | – zu Feuerungszwecken: |
+|  | – zu Feuerungszwecken: |
 | ex 4090 | – – Naphthalin |
 | ex 5090 | – – andere aromatische Kohlenwasserstoffmischungen, bei deren Destillation nach der Methode ASTM D 86, 65 % Vol oder mehr (einschl. Verluste) bis 250 °C übergehen |
 | ex 9190 | – – Kreosotöle |
@@ -153,36 +153,36 @@ Anhang
 | 0010 | – zur Verwendung als Treibstoff |
 | 0090 | – andere |
 | 2710. | Erdöle oder Öle aus bituminösen Mineralien, andere als rohe Öle; anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden; Ölabfälle: |
-| [tab] | – Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden, andere als solche, die Biodiesel enthalten, und andere als Abfälle: |
-| [tab] | – – Leichtöle und Zubereitungen: |
-| [tab] | – – – zur Verwendung als Treibstoff: |
+|  | – Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden, andere als solche, die Biodiesel enthalten, und andere als Abfälle: |
+|  | – – Leichtöle und Zubereitungen: |
+|  | – – – zur Verwendung als Treibstoff: |
 | 1211 | – – – – Benzin und seine Fraktionen |
 | 1212 | – – – – White Spirit |
 | 1219 | – – – – andere |
-| [tab] | – – – zu anderen Zwecken: |
+|  | – – – zu anderen Zwecken: |
 | ex 1291 | – – – – Benzin und seine Fraktionen, für die Gaserzeugung und petrochemische Umwandlung sowie zur industriellen Feuerung |
 | 1292 | – – – – White Spirit |
-| [tab] | – – andere: |
-| [tab] | – – – zur Verwendung als Treibstoff: |
+|  | – – andere: |
+|  | – – – zur Verwendung als Treibstoff: |
 | 1911 | – – – – Petroleum |
 | 1912 | – – – – Dieselöl |
 | 1919 | – – – – andere |
-| [tab] | – – – zu anderen Zwecken: |
+|  | – – – zu anderen Zwecken: |
 | 1991 | – – – – Petroleum |
 | 1992 | – – – – Heizöle zu Feuerungszwecken |
 | ex 1999 | – – – – Gasöl zum Waschen von Rohgasen; Gasölspikes |
-| [tab] | – Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden, Biodiesel enthaltend, andere als Abfälle: |
+|  | – Erdöle oder Öle aus bituminösen Mineralien (andere als rohe Öle) und anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden, Biodiesel enthaltend, andere als Abfälle: |
 | 2010 | – – zur Verwendung als Treibstoff |
 | 2090 | – – zu anderen Zwecken |
 | 2901. | Acyclische Kohlenwasserstoffe: |
-| [tab] | – zur Verwendung als Treibstoff: |
-| [tab] | – – gesättigte: |
+|  | – zur Verwendung als Treibstoff: |
+|  | – – gesättigte: |
 | 1091 | – – – andere als gasförmige |
-| [tab] | – – ungesättigte: |
+|  | – – ungesättigte: |
 | 2421 | – – – Isopren |
 | 2991 | – – – andere als gasförmige |
 | 2902. | Cyclische Kohlenwasserstoffe: |
-| [tab] | – zur Verwendung als Treibstoff: |
+|  | – zur Verwendung als Treibstoff: |
 | 1110 | – – Cyclohexan |
 | 1910 | – – andere alicyclische |
 | 2010 | – – Benzol |
@@ -195,18 +195,18 @@ Anhang
 | 7010 | – – Cumol |
 | 9010 | – – andere |
 | 2905. | Acyclische Alkohole und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |
-| [tab] | – zur Verwendung als Treibstoff: |
-| [tab] | – – gesättigte einwertige Alkohole: |
+|  | – zur Verwendung als Treibstoff: |
+|  | – – gesättigte einwertige Alkohole: |
 | 1110 | – – – Methanol (Methylalkohol) |
-| 1210 | – – – Propan-1-ol (Propylalkohol) und Propan-2-ol (Isopropylalkohol) |
+| 1210 | – – – Propan-1-ol (Propylalkohol) und Propan-2-ol <br>(Isopropylalkohol) |
 | 1410 | – – – andere Butanole |
 | 1610 | – – – Octanol (Octylalkohol) und seine Isomere |
 | 1920 | – – – andere |
-| [tab] | – – ungesättigte einwertige Alkohole: |
+|  | – – ungesättigte einwertige Alkohole: |
 | 2210 | – – – acyclische Terpenalkohole |
 | 2910 | – – – andere |
-| 2909. | Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Ketonperoxide (auch chemisch nicht einheitlich) und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |
-| [tab] | – zur Verwendung als Treibstoff: |
+| 2909. | Ether, Etheralkohole, Etherphenole, Etherphenolalkohole, Alkoholperoxide, Etherperoxide, Acetalperoxide und Halbace-talperoxide, Ketonperoxide (auch chemisch nicht einheitlich) und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate: |
+|  | – zur Verwendung als Treibstoff: |
 | 1910 | – – acyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate, andere als Diethylether |
 | 2010 | – – alicyclische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate |
 | 3010 | – – aromatische Ether und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate |
@@ -214,7 +214,7 @@ Anhang
 | 4420 | – – andere Monoalkylether des Ethylenglycols oder des Diethylenglycols |
 | 4910 | – – andere |
 | 5010 | – – Etherphenole, Etherphenolalkohole und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate |
-| 6010 | – – Alkoholperoxide, Etherperoxide, Ketonperoxide und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate |
+| 6010 | – – Alkoholperoxide, Etherperoxide, Acetalperoxide und Halbacetalperoxide, Ketonperoxide und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate |
 | 3807. | Holzteeröle: |
 | ex 0000 | – zu Feuerungszwecken |
 | 3811. | Antiklopfmittel, Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive und andere zubereitete Additive für Mineralöle (einschliesslich Treibstoffe) oder für andere zu gleichen Zwecken wie Mineralöle verwendete Flüssigkeiten: |
@@ -239,6 +239,7 @@ Anhang
 [^2]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1205).
 [^3]: SR 641.61
 [^4]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1205).
-[^5]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1205).
-[^6]: [AS 1983 1007 1180, 1987 2321, 1995 4932 Art. 3 Ziff. 5, 1996 3393 Anhang Ziff. 3, 2001 2091 Anhang Ziff. 6, 2006 2995 Anhang 4 Ziff. II 4, 2011 3331 Anhang 3 Ziff. 5, 2016 2445 Anhang 3 Ziff. 3]
-[^7]: SR 632.10 Anhang
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Fassung gemäss Ziff. I der V vom 3. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1205).
+[^7]: [AS 1983 1007, 1180; 1987 2321; 1995 4932 Art. 3 Ziff. 5; 1996 3393 Anhang Ziff. 3; 2001 2091 Anhang Ziff. 6; 2006 2995 Anhang 4 Ziff. II 4; 2011 3331 Anhang 3 Ziff. 5; 2016 2445 Anhang 3 Ziff. 3]
+[^8]: SR 632.10 Anhang
