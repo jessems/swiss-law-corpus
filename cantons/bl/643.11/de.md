@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2021-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3054/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/3746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-Vom 13.05.2003 (Stand 01.08.2021)
+Vom 13.05.2003 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -128,9 +128,9 @@ beschliesst:
 
 ###### § 9 Klassenbildung
 
-<sup>1</sup> Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien und genehmigt deren Klassenbildungspläne. \*
+<sup>1</sup> Die Hauptabteilung Mittelschulen der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (Dienststelle BMH) koordiniert die Klassenbildung der Gymnasien und genehmigt deren Klassenbildungspläne. \*
 
-<sup>2</sup> Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 2008[^2], des Vertrags vom 27. November 2001[^3] über das Regionale Gymnasium Laufental-Thierstein und des Vertrags vom 2. Juni 1998[^4] über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien. \*
+<sup>2</sup> Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 2008[^2], des Vertrags über das Regionale Gymnasium Laufental-Thierstein vom 27. November 2001[^3] und des Vertrags über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien vom 2. Juni 1998[^4]. \*
 
 - a. \* …
 - b. \* …
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>3</sup> Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. \*
 
-<sup>4</sup> Die Dienststelle Gymnasien teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung schriftlich mit. \*
+<sup>4</sup> Die Hauptabteilung Mittelschulen der Dienststelle BMH teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung schriftlich mit. \*
 
 ###### § 11 Kurse der Maturitätsschule \*
 
@@ -347,7 +347,7 @@ beschliesst:
 <sup>1</sup> Die Erziehungsberechtigten tragen mit ihren Beiträgen die Kosten für Unterrichtsmittel und Schulveranstaltungen. Dazu zählen insbesondere:
 
 - a. die Lehr- und Lernmittel in analoger und digitaler Form, Unterrichtshilfen und Schulmaterialien, inklusive elektronische Geräte wie Laptops oder Mobile Devices;
-- b. die Schulveranstaltungen in- und ausserhalb des Unterrichts.
+- b. die Schulveranstaltungen inner- und ausserhalb des Unterrichts.
 
 <sup>2</sup> Die Schulleitungskonferenz Gymnasien legt ein Kostendach für diese Beiträge sowie die Mindestanforderungen an die elektronischen Geräte fest.
 
@@ -486,7 +486,7 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. \* Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die Budgetanträge zuhanden der Dienststelle Gymnasien.
+- a. \* Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die Budgetanträge zuhanden der Hauptabteilung Mittelschulen der Dienststelle BMH.
 - b. Er legt auf Antrag der Schulleitung deren Organisation fest.
 - c. Er unterstützt die Lehrkräfte in ihrem Auftrag.
 
@@ -561,9 +561,9 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Schulordnung vom 19. März 1985[^5] für die Gymnasien;
-- b. Reglement vom 20. August 2002[^6] über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien);
-- c. Verordnung vom 5. Januar 1988[^7] über die Typenverteilung an den Gymnasien.
+- a. Schulordnung für die Gymnasien vom 19. März 1985[^5];
+- b. Reglement über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien) vom 20. August 2002[^6];
+- c. Verordnung über die Typenverteilung an den Gymnasien vom 5. Januar 1988[^7].
 
 ###### § 44a \* Übergangsbestimmung zur Änderung vom 17. Mai 2010
 
@@ -698,6 +698,9 @@ GS 34.0985
 | 29.06.2021 | 01.08.2021 | § 12a Abs. 4<sup>bis</sup> | eingefügt | GS 2021.064 |
 | 29.06.2021 | 01.08.2021 | § 12a Abs. 5 | aufgehoben | GS 2021.064 |
 | 29.06.2021 | 01.08.2021 | § 44b | eingefügt | GS 2021.064 |
+| 14.12.2021 | 01.01.2022 | § 9 Abs. 1 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 10 Abs. 4 | geändert | GS 2021.118 |
+| 14.12.2021 | 01.01.2022 | § 37 Abs. 1, Bst. a. | geändert | GS 2021.118 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -739,6 +742,7 @@ GS 34.0985
 | § 9 Abs. 1 | 14.02.2012 | 01.03.2012 | geändert | GS 37.833 |
 | § 9 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
 | § 9 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | GS 2015.098 |
+| § 9 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 9 Abs. 2 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
 | § 9 Abs. 2, Bst. a. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
 | § 9 Abs. 2, Bst. b. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
@@ -754,6 +758,7 @@ GS 34.0985
 | § 10 Abs. 2 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
 | § 10 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 10 Abs. 4 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 10 Abs. 4 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 11 | 11.05.2004 | 01.08.2004 | Titel geändert | GS 35.145 |
 | § 11 Abs. 1 | 11.05.2004 | 01.08.2004 | geändert | GS 35.145 |
 | § 12 | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.530 |
@@ -802,6 +807,7 @@ GS 34.0985
 | § 35a Abs. 3, Bst. p. | 18.06.2019 | 01.08.2019 | eingefügt | GS 2019.030 |
 | § 35b | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 37 Abs. 1, Bst. a. | 27.04.2010 | 01.08.2010 | geändert | GS 37.69 |
+| § 37 Abs. 1, Bst. a. | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 38 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
 | § 42 | 16.09.2008 | 01.11.2008 | totalrevidiert | GS 36.769 |
 | § 42 Abs. 1, Bst. d. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
