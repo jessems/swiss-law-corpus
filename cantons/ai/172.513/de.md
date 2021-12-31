@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.513"
 title: "Gebührentarif"
 lang: "de"
-version: "2020-07-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/1832/show_as_json"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.513/versions/1983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1686"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GebT)
 
-vom 17.09.2019 (Stand 01.07.2020)
+vom 17.09.2019 (Stand 01.01.2022)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -473,6 +473,11 @@ beschliesst:
 - 5. Bewilligung zum Inverkehrbringen von durch den Bundesrat als bewilligungspflichtig erklärten Medizinprodukten
 - 6. Bewilligung gestützt auf das Betäubungsmittelgesetz
 
+<sup>5</sup> Die Gebühren für den Vollzug der Krankenversicherungsgesetzgebung betragen: \*
+
+- 1. Entscheid über Zulassung von Leistungserbringenden zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+- 2. Inspektionen
+
 ###### Art. 28 Arbeitsgesetzgebung
 
 <sup>1</sup> Die Gebühren beim Vollzug des Arbeitsgesetzes (Art. 1 Vollzugsverordnung zum Arbeitsgesetz) betragen:
@@ -581,12 +586,14 @@ cGS 2019-23
 | 23.06.2020 | 01.07.2020 | Art. 35 Abs. 1 | geändert | 2020-18 |
 | 23.06.2020 | 01.07.2020 | Art. 35 Abs. 2 | geändert | 2020-18 |
 | 23.06.2020 | 01.07.2020 | Art. 35 Abs. 3 | geändert | 2020-18 |
+| 21.12.2021 | 01.01.2022 | Art. 27 Abs. 5 | eingefügt | 2021-48 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 17.09.2019 | 01.01.2020 | Erstfassung | 2019-23 |
+| Art. 27 Abs. 5 | 21.12.2021 | 01.01.2022 | eingefügt | 2021-48 |
 | Art. 35 Abs. 1 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
 | Art. 35 Abs. 2 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
 | Art. 35 Abs. 3 | 23.06.2020 | 01.07.2020 | geändert | 2020-18 |
