@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)"
 short: "FiG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2002-283-20170101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-283-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Filmproduktion und Filmkultur
 
 (Filmgesetz, FiG)
 
-vom 14. Dezember 2001 (Stand am 1. Januar 2017)
+vom 14. Dezember 2001 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -118,21 +118,21 @@ Der Bund kann mit juristischen Personen, die regelmässig Finanzhilfen beziehen,
 
 ###### Art. 13[^6] Formen der Finanzhilfen
 
-<sup>1</sup> Finanzhilfen werden im Rahmen der bewilligten Kredite als nicht rückzahlbare Geldleistungen, Defizitgarantien, Zinszuschüsse, Bürgschaften, Sachleistungen oder bedingt rückzahlbare Darlehen ausgerichtet.
+<sup>1</sup> Finanzhilfen werden im Rahmen der bewilligten Kredite als nicht rückzahlbare Geldleistungen, Defizitgarantien, Zinszuschüsse, Sachleistungen oder bedingt rückzahlbare Darlehen ausgerichtet.[^7]
 
 <sup>2</sup> Eine Unterstützung kann auch durch Beratung oder Abgabe von Empfehlungen sowie durch die Übernahme von Patronaten oder durch andere nicht geldwerte Leistungen erfolgen.
 
 ###### Art. 14 Entscheide über Finanzhilfen und andere Formen der Unterstützung
 
-<sup>1</sup> Finanzhilfen und andere Formen der Unterstützung werden vom zuständigen Bundesamt[^7] (Bundesamt) zugesprochen.
+<sup>1</sup> Finanzhilfen und andere Formen der Unterstützung werden vom zuständigen Bundesamt[^8] (Bundesamt) zugesprochen.
 
 <sup>2</sup> Wenn es dem Bundesamt an Sachkenntnis mangelt, lässt es die Gesuche durch Fachkommissionen oder beauftragte Experten oder Expertinnen begutachten.
 
-<sup>3</sup> …[^8]
+<sup>3</sup> …[^9]
 
 ###### Art. 15 Bereitstellung und Verteilung der Mittel
 
-<sup>1</sup> Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 2009<sup>[^9]</sup>.[^10]
+<sup>1</sup> Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 2009<sup>[^10]</sup>.[^11]
 
 <sup>2</sup> Einnahmen aus der Abgabe zur Förderung der Angebotsvielfalt, Beiträge von Fernsehveranstaltern sowie allfällige Leistungen und Zuwendungen Dritter werden in der Finanzrechnung vereinnahmt und zweckgebunden für die Filmförderung verwendet.
 
@@ -184,9 +184,9 @@ Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotene
 
 <sup>1</sup> Die vom Bund unterstützten Filme müssen in mehr als einer Landessprache zur Verfügung stehen.
 
-<sup>2</sup> Ein Unternehmen darf einen Filmtitel nur dann für die öffentliche Erstaufführung im Kino oder für die weitere Werknutzung verwerten, wenn es für das ganze Gebiet der Schweiz die Rechte für alle in der Schweiz zur Verwertung gelangenden Sprachversionen besitzt.[^11]
+<sup>2</sup> Ein Unternehmen darf einen Filmtitel nur dann für die öffentliche Erstaufführung im Kino oder für die weitere Werknutzung verwerten, wenn es für das ganze Gebiet der Schweiz die Rechte für alle in der Schweiz zur Verwertung gelangenden Sprachversionen besitzt.[^12]
 
-<sup>3</sup> Ausgenommen ist die Verwertung durch Fernsehveranstalter in Programmen nach Artikel 2 Buchstabe a des Bundesgesetzes vom 24. März 2006<sup>[^12]</sup> über Radio und Fernsehen.[^13]
+<sup>3</sup> Ausgenommen ist die Verwertung durch Fernsehveranstalter in Programmen nach Artikel 2 Buchstabe a des Bundesgesetzes vom 24. März 2006<sup>[^13]</sup> über Radio und Fernsehen.[^14]
 
 ###### Art. 20 Evaluation und Nachbesserung
 
@@ -232,11 +232,11 @@ Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotene
 
 <sup>3</sup> Die Vorführunternehmen in den Schlüsselstädten melden wöchentlich, die übrigen Vorführunternehmen monatlich, die vorgeführten Filmtitel, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
 
-<sup>3bis</sup> Unternehmen, die Filme für die Werknutzung ausserhalb der Kinos verwerten, melden jährlich die Verwertungsergebnisse der Filme nach Sprachversionen.[^14]
+<sup>3bis</sup> Unternehmen, die Filme für die Werknutzung ausserhalb der Kinos verwerten, melden jährlich die Verwertungsergebnisse der Filme nach Sprachversionen.[^15]
 
 <sup>4</sup> Die Meldungen erfolgen an den Bund oder an eine von ihm anerkannte Organisation.
 
-<sup>5</sup> Die Daten nach den Absätzen 2, 3 und 3<sup>bis</sup> werden periodisch veröffentlicht.[^15]
+<sup>5</sup> Die Daten nach den Absätzen 2, 3 und 3<sup>bis</sup> werden periodisch veröffentlicht.[^16]
 
 # 4. Kapitel: Kommissionen
 
@@ -256,7 +256,7 @@ Die Filmkommission ist insbesondere anzuhören:
 
 <sup>4</sup> Das EDI regelt Organisation und Verfahren. Es kann Ausschüsse der Filmkommission vorsehen und mit bestimmten Aufgaben betrauen.
 
-###### Art. 26[^16] Fachkommissionen
+###### Art. 26[^17] Fachkommissionen
 
 <sup>1</sup> Zur Begutachtung von Förderungsgesuchen werden Fachkommissionen eingesetzt.
 
@@ -294,17 +294,17 @@ Die Filmkommission ist insbesondere anzuhören:
 
 ###### Art. 31 Zuständigkeit für die Strafverfolgung
 
-<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz vom 22. März 1974[^17] über das Verwaltungsstrafrecht.
+<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz vom 22. März 1974[^18] über das Verwaltungsstrafrecht.
 
 <sup>2</sup> Verfolgende und urteilende Verwaltungsbehörde des Bundes ist das EDI.
 
 # 6. Kapitel: Verfahren und internationale Zusammenarbeit
 
-###### Art. 32[^18] Verfahren und Rechtsmittel
+###### Art. 32[^19] Verfahren und Rechtsmittel
 
 <sup>1</sup> Das Verfahren und die Rechtsmittel richten sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-<sup>2</sup> …[^19]
+<sup>2</sup> …[^20]
 
 <sup>3</sup> In Beschwerdeverfahren gegen Verfügungen über Finanzhilfen ist die Rüge der Unangemessenheit unzulässig.
 
@@ -328,13 +328,13 @@ Zur Förderung der internationalen Beziehungen auf dem Gebiet des Films kann der
 
 ###### Art. 35 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 28. September 1962[^20] über das Filmwesen wird aufgehoben.
+Das Bundesgesetz vom 28. September 1962[^21] über das Filmwesen wird aufgehoben.
 
 ###### Art. 36 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^21]
+…[^22]
 
 ###### Art. 37 Referendum und Inkrafttreten
 
@@ -342,7 +342,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 2002[^22]
+Datum des Inkrafttretens: 1. August 2002[^23]
 
 [^1]: SR 101
 [^2]: BBl 2000 5429
@@ -350,19 +350,20 @@ Datum des Inkrafttretens: 1. August 2002[^22]
 [^4]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Juli 2016 (AS 2015 5637; BBl 2015 497).
 [^5]: Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497). Die Änd. wurde im ganzen Erlass berücksichtigt.
 [^6]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^7]: Zurzeit das Bundesamt für Kultur.
-[^8]: Aufgehoben durch Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^9]: SR 442.1
-[^10]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^11]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^12]: SR 784.40
-[^13]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^7]: Fassung gemäss Ziff. I 2 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^8]: Zurzeit das Bundesamt für Kultur.
+[^9]: Aufgehoben durch Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^10]: SR 442.1
+[^11]: Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^12]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^13]: SR 784.40
 [^14]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^15]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^16]: Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-[^17]: SR 313.0
-[^18]: Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^19]: Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^20]: [AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4, 1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
-[^21]: Die Änderungen können unter AS 2002 1904 konsultiert werden.
-[^22]: BRB vom 3. Juli 2002
+[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^16]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^17]: Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+[^18]: SR 313.0
+[^19]: Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^20]: Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^21]: [AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4, 1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
+[^22]: Die Änderungen können unter AS 2002 1904 konsultiert werden.
+[^23]: BRB vom 3. Juli 2002

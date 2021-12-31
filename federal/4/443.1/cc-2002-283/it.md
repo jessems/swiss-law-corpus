@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Legge federale del 14 dicembre 2001 sulla produzione e la cultura cinematografiche (Legge sul cinema, LCin)"
 short: "LCin"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2002-283-20170101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-283-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla produzione e la cultura cinematografiche
 
 (Legge sul cinema, LCin)
 
-del 14 dicembre 2001 (Stato 1° gennaio 2017) (Stato 1° gennaio 2017)
+del 14 dicembre 2001 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -118,21 +118,21 @@ La Confederazione può concludere un contratto di prestazioni con persone giurid
 
 ###### Art. 13[^6] Forma degli aiuti finanziari
 
-<sup>1</sup> Gli aiuti finanziari sono versati, nei limiti dei crediti stanziati, in forma di contributi a fondo perso, garanzie di deficit, contributi in conto interessi, fideiussioni, prestazioni in natura o mutui rimborsabili condizionatamente.
+<sup>1</sup> Gli aiuti finanziari sono versati, nei limiti dei crediti stanziati, in forma di contributi a fondo perso, garanzie di deficit, contributi in conto interessi, prestazioni in natura o mutui rimborsabili condizionalmente.[^7]
 
 <sup>2</sup> Un sostegno può essere accordato anche in forma di consulenza o di raccomandazioni, nonché mediante l’assunzione di patronati o mediante altre prestazioni non finanziarie.
 
 ###### Art. 14 Decisioni sugli aiuti finanziari e sulle altre forme di sostegno
 
-<sup>1</sup> Le decisioni in merito all’assegnazione di aiuti finanziari e di altre forme di sostegno sono prese dall’Ufficio federale competente<sup>[^7]</sup> (Ufficio).
+<sup>1</sup> Le decisioni in merito all’assegnazione di aiuti finanziari e di altre forme di sostegno sono prese dall’Ufficio federale competente<sup>[^8]</sup> (Ufficio).
 
 <sup>2</sup> Nei settori in cui non dispone delle necessarie conoscenze tecniche, l’Ufficio fa esaminare le domande da commissioni d’esperti o da esperti incaricati.
 
-<sup>3</sup> ...[^8]
+<sup>3</sup> ...[^9]
 
 ###### Art. 15 Concessione e ripartizione dei mezzi
 
-<sup>1</sup> Il finanziamento della promozione della cinematografia è retto dall’articolo 27 della legge dell’11 dicembre 2009<sup>[^9]</sup> sulla promozione della cultura.[^10]
+<sup>1</sup> Il finanziamento della promozione della cinematografia è retto dall’articolo 27 della legge dell’11 dicembre 2009<sup>[^10]</sup> sulla promozione della cultura.[^11]
 
 <sup>2</sup> Gli introiti risultanti dalla tassa destinata alla promozione della pluralità dell’offerta, i contributi degli enti televisivi ed eventuali contributi e donazioni di terzi sono iscritti nel conto finanziario e impiegati a destinazione vincolata per la promozione della cinematografia.
 
@@ -184,9 +184,9 @@ La pluralità dell’offerta in una regione è garantita se, tenendo conto del n
 
 <sup>1</sup> I film sostenuti dalla Confederazione devono essere disponibili in più di una lingua nazionale.
 
-<sup>2</sup> Un’impresa può commercializzare un film in prima visione nelle sale o ad altri fini soltanto se possiede per tutto il territorio svizzero i diritti per tutte le versioni linguistiche commercializzate in Svizzera.[^11]
+<sup>2</sup> Un’impresa può commercializzare un film in prima visione nelle sale o ad altri fini soltanto se possiede per tutto il territorio svizzero i diritti per tutte le versioni linguistiche commercializzate in Svizzera.[^12]
 
-<sup>3</sup> È esclusa la commercializzazione da parte di emittenti televisive in programmi di cui all’articolo 2 lettera a della legge federale del 24 marzo 2006[^12] sulla radiotelevisione.[^13]
+<sup>3</sup> È esclusa la commercializzazione da parte di emittenti televisive in programmi di cui all’articolo 2 lettera a della legge federale del 24 marzo 2006[^13] sulla radiotelevisione.[^14]
 
 ###### Art. 20 Valutazione e miglioramenti
 
@@ -232,11 +232,11 @@ La pluralità dell’offerta in una regione è garantita se, tenendo conto del n
 
 <sup>3</sup> Le imprese di proiezione delle città chiave notificano settimanalmente – le altre imprese di proiezione, mensilmente – i titoli dei film proiettati, gli schermi sui quali vengono proiettati, nonché, per ogni film e per ogni schermo, il numero di ingressi realizzati.
 
-<sup>3bis</sup> Le imprese che commercializzano film ad altri fini al di fuori delle sale notificano annualmente i risultati della commercializzazione dei film suddivisi per versione linguistica.[^14]
+<sup>3bis</sup> Le imprese che commercializzano film ad altri fini al di fuori delle sale notificano annualmente i risultati della commercializzazione dei film suddivisi per versione linguistica.[^15]
 
 <sup>4</sup> Le comunicazioni sono rivolte alla Confederazione o ad un’organizzazione da lei riconosciuta.
 
-<sup>5</sup> I dati di cui ai capoversi 2, 3 e 3<sup>bis</sup> sono pubblicati periodicamente.[^15]
+<sup>5</sup> I dati di cui ai capoversi 2, 3 e 3<sup>bis</sup> sono pubblicati periodicamente.[^16]
 
 # Capitolo 4: Commissioni
 
@@ -256,7 +256,7 @@ La Commissione del cinema dev’essere consultata segnatamente in merito:
 
 <sup>4</sup> Il DFI disciplina l’organizzazione e la procedura. Può istituire comitati, composti da membri della Commissione del cinema, e affidare loro compiti particolari.
 
-###### Art. 26[^16] Commissioni di esperti
+###### Art. 26[^17] Commissioni di esperti
 
 <sup>1</sup> Sono istituite commissioni di esperti incaricate di esaminare le domande di aiuti finanziari.
 
@@ -294,17 +294,17 @@ La Commissione del cinema dev’essere consultata segnatamente in merito:
 
 ###### Art. 31 Competenza in materia penale
 
-<sup>1</sup> Il perseguimento e il giudizio dei reati sono disciplinati dalla legge federale del 22 marzo 1974<sup>[^17]</sup> sul diritto penale amministrativo.
+<sup>1</sup> Il perseguimento e il giudizio dei reati sono disciplinati dalla legge federale del 22 marzo 1974<sup>[^18]</sup> sul diritto penale amministrativo.
 
 <sup>2</sup> L’autorità amministrativa incaricata del perseguimento e del giudizio è il DFI.
 
 # Capitolo 6: Procedura e cooperazione internazionale
 
-###### Art. 32[^18] Procedura e protezione giuridica
+###### Art. 32[^19] Procedura e protezione giuridica
 
 <sup>1</sup> Le procedure e i rimedi giuridici sono retti dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-<sup>2</sup> ...[^19]
+<sup>2</sup> ...[^20]
 
 <sup>3</sup> Nelle procedure di ricorso contro le decisioni in materia di aiuti finanziari non può essere invocata l’inadeguatezza.
 
@@ -328,13 +328,13 @@ Per promuovere le relazioni internazionali nel settore cinematografico, il Consi
 
 ###### Art. 35 Diritto previgente: abrogazione
 
-La legge federale del 28 settembre 1962<sup>[^20]</sup> sulla cinematografia è abrogata.
+La legge federale del 28 settembre 1962<sup>[^21]</sup> sulla cinematografia è abrogata.
 
 ###### Art. 36 Modifica del diritto vigente
 
 I seguenti testi di legge sono modificati come segue:
 
-…[^21]
+…[^22]
 
 ###### Art. 37 Referendum ed entrata in vigore
 
@@ -342,27 +342,28 @@ I seguenti testi di legge sono modificati come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° agosto 2002[^22]
+Data dell’entrata in vigore: 1° agosto 2002[^23]
 
 [^1]: RS 101
 [^2]: FF 2000 4725
-[^3]: Nuovo testo giusta il n. 17 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^3]: Nuovo testo giusta l’all. n. 17 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 [^4]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° lug. 2016 (RU 2015 5637; FF 2015 447).
 [^5]: Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447). Di detta mod. é tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^7]: Attualmente l’Ufficio federale della cultura.
-[^8]: Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^9]: RS 442.1
-[^10]: Nuovo testo giusta n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^11]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
-[^12]: RS 784.40
-[^13]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^6]: Nuovo testo giusta l’all. n. II 3 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^7]: Nuovo testo giusta n. I 2 della LF del 19 marzo 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^8]: Attualmente l’Ufficio federale della cultura.
+[^9]: Abrogato dall’all. n. 43 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^10]: RS 442.1
+[^11]: Nuovo testo giusta l’all. n. II 3 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^12]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^13]: RS 784.40
 [^14]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
-[^15]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
-[^16]: Nuovo testo giusta il n. I 2.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-[^17]: RS 313.0
-[^18]: Nuovo testo giusta il n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^19]: Abrogata dal n. II 3 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^20]: [RU 1962 1789, 1969 784 II cpv. 1 n. 6, 1970 509, 1974 1857 all. n. 4, 1975 1801, 1987 1579, 1991 857 all. n. 7, 1992 288 all. n. 18]
-[^21]: Le mod. possono essere consultate alla RU 2002 1904.
-[^22]: DCF del 3 lug. 2002.
+[^15]: Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^16]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5637; FF 2015 447).
+[^17]: Nuovo testo giusta il n. I 2.3 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+[^18]: RS 313.0
+[^19]: Nuovo testo giusta l’all. n. 43 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^20]: Abrogata dall’all. n. II 3 della LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^21]: [RU 1962 1789, 1969 784 II cpv. 1 n. 6, 1970 509, 1974 1857 all. n. 4, 1975 1801, 1987 1579, 1991 857 all. n. 7, 1992 288 all. n. 18]
+[^22]: Le mod. possono essere consultate alla RU 2002 1904.
+[^23]: DCF del 3 lug. 2002.
