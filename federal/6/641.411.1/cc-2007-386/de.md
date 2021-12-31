@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/386"
 title: "Verordnung vom 15. Juni 2007 über die Biersteuer (Biersteuerverordnung, BStV)"
 short: "BStV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/386/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-386-20130101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/386/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-386-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
 641.411.1
 
-Verordnung <br>über die Biersteuer
+Verordnung<br>über die Biersteuer
 
 (Biersteuerverordnung, BStV)
 
-vom 15. Juni 2007 (Stand am 1. Januar 2013)
+vom 15. Juni 2007 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -36,7 +36,7 @@ verordnet:
 
 <sup>1</sup> In Ausschankräumen, die mit einem Herstellungsbetrieb örtlich verbunden sind, darf Bier nur in Gebinden angeliefert werden. Die direkte Anlieferung, namentlich über Rohrleitung oder ab Lagertank, ist grundsätzlich verboten.
 
-<sup>2</sup> Die Eidgenössische Zollverwaltung (Zollverwaltung) kann auf Antrag der Herstellerin oder des Herstellers Ausnahmen bewilligen, wenn die steuerpflichtige Biermenge zweifelsfrei ermittelt werden kann.
+<sup>2</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^2] kann auf Antrag der Herstellerin oder des Herstellers Ausnahmen bewilligen, wenn die steuerpflichtige Biermenge zweifelsfrei ermittelt werden kann.
 
 # 2. Abschnitt: Steuertarif
 
@@ -46,15 +46,15 @@ Bei Mischungen von Bier nach Artikel 3 Buchstabe b BStG wird für die Berechnung
 
 ###### Art. 4 Bemessung der steuerpflichtigen Biermenge (Art. 10 Abs. 1 BStG)
 
-<sup>1</sup> Die steuerpflichtige Biermenge bemisst sich nach dem Volumen der Massbehältnis-Flaschen gemäss der Mengenangabeverordnung vom 5. September 2012[^2] oder der auf der Fertigpackung deklarierten Nennfüllmenge; wo dies nicht möglich ist, wird sie nach dem Raumgehalt der Umschliessung bemessen.[^3]
+<sup>1</sup> Die steuerpflichtige Biermenge bemisst sich nach dem Volumen der Massbehältnis-Flaschen gemäss der Mengenangabeverordnung vom 5. September 2012[^3] oder der auf der Fertigpackung deklarierten Nennfüllmenge; wo dies nicht möglich ist, wird sie nach dem Raumgehalt der Umschliessung bemessen.[^4]
 
-<sup>2</sup> Die Zollverwaltung kann auf Antrag zulassen, dass die steuerpflichtige Biermenge auf andere Weise ermittelt wird, wenn die Erhebung der Steuer sichergestellt ist.
+<sup>2</sup> Das BAZG kann auf Antrag zulassen, dass die steuerpflichtige Biermenge auf andere Weise ermittelt wird, wenn die Erhebung der Steuer sichergestellt ist.
 
 ###### Art. 5 Verlust und Vernichtung von Bier (Art. 10 Abs. 1 BStG)
 
-<sup>1</sup> Ist unfertiges oder fertiges Bier im Herstellungsbetrieb untergegangen, so muss die Herstellerin oder der Hersteller dies unverzüglich der Zollverwaltung melden.
+<sup>1</sup> Ist unfertiges oder fertiges Bier im Herstellungsbetrieb untergegangen, so muss die Herstellerin oder der Hersteller dies unverzüglich dem BAZG melden.
 
-<sup>2</sup> Soll unfertiges oder fertiges Bier im Herstellungsbetrieb vernichtet werden, so muss die Herstellerin oder der Hersteller dies vorgängig der Zollverwaltung melden.
+<sup>2</sup> Soll unfertiges oder fertiges Bier im Herstellungsbetrieb vernichtet werden, so muss die Herstellerin oder der Hersteller dies vorgängig dem BAZG melden.
 
 ###### Art. 6 Steuerbefreiung (Art. 13 Abs. 1 BStG)
 
@@ -65,7 +65,7 @@ Bier ist nicht zu Genusszwecken bestimmt, wenn es verwendet wird:
 
 ###### Art. 7 Antrag auf steuerbefreite Verwendung (Art. 13 Abs. 1 und 2 Bst. b BStG)
 
-Für Bier, das nach Artikel 13 Absätze 1 und 2 Buchstabe b BStG von der Steuer befreit ist, muss die steuerpflichtige Person der Zollverwaltung die Steuerbefreiung vor Entstehung der Steuerforderung beantragen.
+Für Bier, das nach Artikel 13 Absätze 1 und 2 Buchstabe b BStG von der Steuer befreit ist, muss die steuerpflichtige Person dem BAZG die Steuerbefreiung vor Entstehung der Steuerforderung beantragen.
 
 ###### Art. 8 Herstellung zum steuerbefreiten Eigenkonsum (Art. 13 Abs. 2 Bst. a BStG)
 
@@ -77,9 +77,9 @@ Für Bier, das nach Artikel 13 Absätze 1 und 2 Buchstabe b BStG von der Steuer 
 
 ###### Art. 9 Steuerermässigung für im Zollgebiet hergestelltes Bier (Art. 14 Abs. 1, 4 und 5 BStG)
 
-<sup>1</sup> Nimmt eine Herstellerin oder ein Hersteller erstmals die Bierherstellung auf, so legt die Zollverwaltung die mutmassliche Jahresproduktion der vorläufigen Steuerfestsetzung zugrunde.
+<sup>1</sup> Nimmt eine Herstellerin oder ein Hersteller erstmals die Bierherstellung auf, so legt das BAZG die mutmassliche Jahresproduktion der vorläufigen Steuerfestsetzung zugrunde.
 
-<sup>2</sup> Erweist sich die vorläufige Steuerfestsetzung aufgrund der tatsächlichen Jahresproduktion als unrichtig, so setzt die Zollverwaltung die Steuer im Folgejahr endgültig fest.
+<sup>2</sup> Erweist sich die vorläufige Steuerfestsetzung aufgrund der tatsächlichen Jahresproduktion als unrichtig, so setzt das BAZG die Steuer im Folgejahr endgültig fest.
 
 <sup>3</sup> Bei Mischungen von Bier nach Artikel 3 Buchstabe b BStG wird die massgebende Biermenge nach den in der Rezeptur enthaltenen Anteilen im Zeitpunkt der Überführung des Biers in den steuerrechtlich freien Verkehr ermittelt.
 
@@ -93,7 +93,7 @@ Für Bier, das nach Artikel 13 Absätze 1 und 2 Buchstabe b BStG von der Steuer 
 
 <sup>4</sup> Der Rückerstattungsbetrag wird aufgrund der Differenz zwischen dem ordentlichen und dem ermässigten Steuersatz berechnet.
 
-###### Art. 11 Rechtliche und wirtschaftliche Unabhängigkeit<br>des Herstellungsbetriebs (Art. 14 Abs. 1 und 5 BStG)
+###### Art. 11 Rechtliche und wirtschaftliche Unabhängigkeit <br>des Herstellungsbetriebs (Art. 14 Abs. 1 und 5 BStG)
 
 <sup>1</sup>
 
@@ -116,15 +116,15 @@ In Lizenz hergestelltes Bier liegt vor, wenn ein Herstellungsbetrieb Bier nach d
 
 ###### Art. 13 Steueranmeldung (Art. 17 BStG)
 
-<sup>1</sup> Die Steueranmeldung muss der Zollverwaltung auf amtlichem Formular eingereicht werden.
+<sup>1</sup> Die Steueranmeldung muss dem BAZG auf amtlichem Formular eingereicht werden.
 
-<sup>2</sup> Auf die Verwendung des amtlichen Formulars kann mit Bewilligung der Zollverwaltung verzichtet werden, wenn die Angaben inhaltlich dem amtlichen Vordruck entsprechen.
+<sup>2</sup> Auf die Verwendung des amtlichen Formulars kann mit Bewilligung des BAZG verzichtet werden, wenn die Angaben inhaltlich dem amtlichen Vordruck entsprechen.
 
-<sup>3</sup> Unter der gleichen Voraussetzung kann die Zollverwaltung die elektronische Steueranmeldung bewilligen.
+<sup>3</sup> Unter der gleichen Voraussetzung kann das BAZG die elektronische Steueranmeldung bewilligen.
 
 ###### Art. 14 Verzicht auf die Erhebung der Steuer (Art. 18 BStG)
 
-Die Zollverwaltung kann auf die Erhebung der Steuer verzichten, wenn der Erhebungsaufwand den Steuerbetrag offensichtlich übersteigt.
+Das BAZG kann auf die Erhebung der Steuer verzichten, wenn der Erhebungsaufwand den Steuerbetrag offensichtlich übersteigt.
 
 ###### Art. 15 Rückerstattung der Steuer (Art. 20 BStG)
 
@@ -136,37 +136,37 @@ Nimmt eine Herstellerin oder ein Hersteller versteuertes Bier in den Herstellung
 
 ###### Art. 17 Höhe der Sicherheitsleistung (Art. 27 BStG)
 
-Die Zollverwaltung legt die Höhe der Sicherheitsleistung fest; sie berücksichtigt dabei die Biermenge, die vom Herstellungsbetrieb voraussichtlich in den steuerrechtlich freien Verkehr übergeführt wird.
+Das BAZG legt die Höhe der Sicherheitsleistung fest; es berücksichtigt dabei die Biermenge, die vom Herstellungsbetrieb voraussichtlich in den steuerrechtlich freien Verkehr übergeführt wird.
 
 ###### Art. 18 Pflichten der Herstellerin oder des Herstellers zur Erleichterung<br>der Steueraufsicht (Art. 28 BStG)
 
-<sup>1</sup> Die Herstellerin oder der Hersteller muss abgefülltes Bier so lagern, dass Kontrollen der Zollverwaltung uneingeschränkt möglich sind.
+<sup>1</sup> Die Herstellerin oder der Hersteller muss abgefülltes Bier so lagern, dass Kontrollen des BAZG uneingeschränkt möglich sind.
 
-<sup>2</sup> Sie oder er muss Aufzeichnungen führen über die Bewegungen von Braurohstoffen und deren Verbrauch, die Bierherstellung, die Lagerung, das abgefüllte Bier und die Abgabe von unfertigem und fertigem Bier. Die Zollverwaltung kann die Form der Aufzeichnungen vorschreiben.
+<sup>2</sup> Sie oder er muss Aufzeichnungen führen über die Bewegungen von Braurohstoffen und deren Verbrauch, die Bierherstellung, die Lagerung, das abgefüllte Bier und die Abgabe von unfertigem und fertigem Bier. Das BAZG kann die Form der Aufzeichnungen vorschreiben.
 
-<sup>3</sup> Die Herstellerin oder der Hersteller muss auf Ende des Brau- oder Kalenderjahrs die im Herstellungsbetrieb vorhandenen Bestände an Braurohstoffen sowie von unfertigem und fertigem Bier feststellen und der Zollverwaltung auf amtlichem Formular im Folgemonat melden.
+<sup>3</sup> Die Herstellerin oder der Hersteller muss auf Ende des Brau- oder Kalenderjahrs die im Herstellungsbetrieb vorhandenen Bestände an Braurohstoffen sowie von unfertigem und fertigem Bier feststellen und dem BAZG auf amtlichem Formular im Folgemonat melden.
 
-###### Art. 19 Probeentnahme durch die Zollverwaltung (Art. 28 Abs. 4 BStG)
+###### Art. 19 Probeentnahme durch das BAZG (Art. 28 Abs. 4 BStG)
 
-Die Zollverwaltung kann im Rahmen der Steueraufsicht von Getränken, die der Biersteuer unterliegen oder unterliegen können, sowie von Stoffen, die zur Herstellung solcher Waren bestimmt sind, unentgeltlich Proben zur Untersuchung entnehmen.
+Das BAZG kann im Rahmen der Steueraufsicht von Getränken, die der Biersteuer unterliegen oder unterliegen können, sowie von Stoffen, die zur Herstellung solcher Waren bestimmt sind, unentgeltlich Proben zur Untersuchung entnehmen.
 
 # 4. Abschnitt: Statistiken, Gebühren und Verzugszins
 
 ###### Art. 20 Statistiken
 
-<sup>1</sup> Die Zollverwaltung kann die Angaben über die versteuerte Biermenge zu statistischen Zwecken verwenden. Sie berücksichtigt dabei die Anforderungen des Datenschutzes.
+<sup>1</sup> Das BAZG kann die Angaben über die versteuerte Biermenge zu statistischen Zwecken verwenden. Es berücksichtigt dabei die Anforderungen des Datenschutzes.
 
-<sup>2</sup> Sie kann die Statistiken veröffentlichen.
+<sup>2</sup> Es kann die Statistiken veröffentlichen.
 
 ###### Art. 21 Gebühren
 
-Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 2007[^4] über die Gebühren der Zollverwaltung.
+Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 2007[^5] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
 
 ###### Art. 22 Ausnahmen von der Verzugszinspflicht (Art. 25 Abs. 4 und Art. 31 BStG)
 
 <sup>1</sup> Das Eidgenössische Finanzdepartement regelt, bis zu welchem Betrag kein Verzugszins erhoben wird.
 
-<sup>2</sup> Die Zollverwaltung kann auf Antrag auf die Erhebung des Verzugszinses verzichten, wenn die Zahlung die Herstellerin oder den Hersteller wirtschaftlich oder sozial erheblich belasten würde.
+<sup>2</sup> Das BAZG kann auf Antrag auf die Erhebung des Verzugszinses verzichten, wenn die Zahlung die Herstellerin oder den Hersteller wirtschaftlich oder sozial erheblich belasten würde.
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -174,16 +174,17 @@ Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 2007[^4] üb
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Vollziehungsverordnung vom 27. November 1934[^5] zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische Getränkesteuer;
-- 2. Verordnung vom 25. November 1998[^6] über den Ansatz der Biersteuer.
+- 1. Vollziehungsverordnung vom 27. November 1934[^6] zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische Getränkesteuer;
+- 2. Verordnung vom 25. November 1998[^7] über den Ansatz der Biersteuer.
 
 ###### Art. 24 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 [^1]: SR 641.411
-[^2]: SR 941.204
-[^3]: Fassung gemäss Art. 39 Ziff. 1 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
-[^4]: SR 631.035
-[^5]: [BS 6 283; AS 1974 1955, 2007 1469 Anhang 4 Ziff. 27]
-[^6]: [AS 1999 196, 2001 3381]
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^3]: SR 941.204
+[^4]: Fassung gemäss Art. 39 Ziff. 1 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
+[^5]: SR 631.035
+[^6]: [BS 6 283. AS 1974 1955; 2007 1469 Anhang 4 Ziff. 27]
+[^7]: [AS 1999 196; 2001 3381]
