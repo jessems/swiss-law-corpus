@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "it"
-version: "2021-12-31"
-source: "https://www.lexfind.ch/tolv/211245/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211714/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.450
 
 Legge sulla Cassa pensioni dei Grigioni (LCPG)
-del 23 aprile 2013 (stato 31 dicembre 2021)
+del 23 aprile 2013 (stato 1 gennaio 2022)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2), visto il messaggio del Governo del
@@ -74,73 +74,77 @@ Principi
 Per la Cassa pensioni vale il principio della capitalizzazione integrale.
 2
 Le prestazioni di vecchiaia vengono calcolate secondo il primato dei contributi. Le
-prestazioni temporanee d'invalidità e per superstiti vengono espresse in per cento
-dello stipendio assicurato.
+prestazioni temporanee d'invalidità e le prestazioni per i superstiti vengono stabilite
+quale percentuale dello stipendio assicurato. *
 Art. 6
 Datori di lavoro affiliati
 1
 Il Cantone dei Grigioni e i suoi istituti autonomi di diritto pubblico, assicurano obbligatoriamente presso la Cassa pensioni i loro collaboratori.
 2
-La Banca Cantonale Grigione, i comuni, le corporazioni di comuni e altri enti di di ritto pubblico sono considerati affiliati a titolo facoltativo.
+La Banca Cantonale Grigione, i comuni, le corporazioni di comuni e altre istituzioni che svolgono prevalentemente compiti di carattere pubblico possono essere affiliati per contratto. *
 3
-La Commissione amministrativa può ammettere come affiliati a titolo facoltativo
-istituzioni di diritto privato che assolvono prevalentemente compiti pubblici.
+…*
 4
-La Commissione amministrativa stabilisce quali lavoratori non devono venire assicurati.
+La Commissione amministrativa stabilisce quali lavoratori vengono assicurati. *
 Art. 7
 Stipendio assicurato
 1
-Viene assicurato lo stipendio annuo ridotto di una deduzione di coordinamento pari
-al 25 per cento di questo stipendio annuo. La deduzione di coordinamento ammonta
-tuttavia almeno al 125 per cento della rendita semplice minima di vecchiaia AVS annua.
+Viene assicurato lo stipendio annuo AVS ridotto di una deduzione di coordinamento. La deduzione di coordinamento ammonta al 25 per cento dello stipendio annuo
+AVS, tuttavia al massimo a sette ottavi della rendita massima di vecchiaia AVS annua. La deduzione massima viene ridotta in proporzione al grado di occupazione. La
+soglia d'entrata corrisponde allo stipendio minimo LPP. *
 2
-Lo stipendio annuo corrisponde al presunto stipendio base annuo compresa la 13a
-mensilità. Le componenti dello stipendio occasionali, le indennità sociali e le indennità variabili o temporanee non vengono assicurate.
-3
-Lo stipendio massimo assicurabile corrisponde al 75 per cento dello stipendio annuo massimo secondo la scala cantonale degli stipendi.
+Lo stipendio annuo determinante per stabilire lo stipendio assicurato corrisponde al
+presunto stipendio base annuo compresa la 13ª mensilità. Le componenti dello stipendio occasionali, le indennità sociali e le indennità variabili o temporanee non
+vengono assicurate. *
+
 2
 
 170.450
+3
+
+Lo stipendio massimo assicurabile corrisponde allo stipendio annuo massimo secondo la scala cantonale degli stipendi, al netto della deduzione di coordinamento.
+Per gli assicurati impiegati a tempo parziale, il massimo dello stipendio assicurato
+viene ridotto in proporzione al grado di occupazione. *
 Art. 8
 Contributi
 1
-I contributi di risparmio sono graduati secondo l'età e sono espressi in per cento
-dello stipendio assicurato: *
-Età LPP
+I contributi di risparmio sono graduati secondo l'età e secondo il piano standard dei
+contributi ammontano, in per cento dello stipendio assicurato, a: *
+Età
 
 Contributi di risparmio
 
 20–24
 
-7,0
+14,0 *
 
 25–29
 
-9,0
+15,0 *
 
 30–34
 
-11,0
+17,0 *
 
 35–39
 
-13,0
+19,0 *
 
 40–44
 
-15,0
+22,0 *
 
 45–49
 
-18,0
+25,0 *
 
-50–54
+50 e oltre *
 
-20,0
+27,5 *
 
-55 e oltre
+... *
 
-22,0
+…
 
 2
 
@@ -152,11 +156,10 @@ Art. 9
 Prestazioni
 1
 Le prestazioni assicurative vengono stabilite dalla Commissione amministrativa.
-Art. 10
-Garanzia dei diritti acquisiti
-1
-Gli accrediti supplementari a garanzia dei diritti acquisiti introdotti con effetto al
-1° gennaio 2001 in occasione della revisione totale dell'ordinanza sulla Cassa cantonale pensioni, vengono mantenuti.
+Art. 10 *
+
+…
+
 Art. 11
 Ulteriori piani
 1
@@ -167,7 +170,6 @@ Misure in caso di copertura insufficiente
 La Commissione amministrativa decide in merito a misure in caso di copertura insufficiente. Le misure devono essere adeguate all'entità della copertura insufficiente
 ed essere parte di una concezione globale equilibrata. Devono poter essere attuate in
 tempo utile e condurre a un'eliminazione della copertura insufficiente entro un termine adeguato.
-
 3
 
 170.450
@@ -225,23 +227,165 @@ Decisione
 23.04.2013
 12.06.2014
 26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
 
 Entrata in vigore
 01.01.2014
 01.01.2015
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+
+01.01.2022
+
+26.08.2021
+26.08.2021
+
+01.01.2022
 31.12.2021
 
 Elemento
 atto normativo
 Art. 8 cpv. 1
+Art. 5 cpv. 2
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 6 cpv. 4
+Art. 7 cpv. 1
+Art. 7 cpv. 2
+Art. 7 cpv. 3
+Art. 8 cpv. 1
+Art. 8 cpv. 1, tabella,
+"20–24" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"25–29" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"30–34" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"35–39" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"40–44" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"45–49" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella, "50
+e oltre"
+Art. 8 cpv. 1, tabella, "50
+e oltre" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"..."
+Art. 10
 Art. 12a
 
 Cambiamento
 prima versione
 modifica
-introduzione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+modifica
+
+2021-045
+
+modifica
+
+2021-045
+
+modifica
+
+2021-045
+
+modifica
+
+2021-045
+
+modifica
+
+2021-045
+
+rinominato
+
+2021-045
+
+modifica
+
+2021-045
+
+abrogazione
+
+2021-045
+
+abrogazione
+introduzione
+
+2021-045
 2021-045
 
 5
@@ -251,25 +395,167 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 5 cpv. 2
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 6 cpv. 4
+Art. 7 cpv. 1
+Art. 7 cpv. 2
+Art. 7 cpv. 3
 Art. 8 cpv. 1
+Art. 8 cpv. 1
+Art. 8 cpv. 1, tabella,
+"20–24" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"25–29" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"30–34" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"35–39" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"40–44" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"45–49" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella, "50
+e oltre"
+Art. 8 cpv. 1, tabella, "50
+e oltre" / "Contributi di
+risparmio"
+Art. 8 cpv. 1, tabella,
+"..."
+Art. 10
 Art. 12a
 
 6
 
 Decisione
 23.04.2013
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
+26.08.2021
 12.06.2014
+26.08.2021
 26.08.2021
 
 Entrata in vigore
 01.01.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2015
-31.12.2021
+01.01.2022
+01.01.2022
 
 Cambiamento
 prima versione
 modifica
-introduzione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+modifica
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+modifica
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+modifica
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+modifica
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+modifica
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+rinominato
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+modifica
+
+2021-045
+
+26.08.2021
+
+01.01.2022
+
+abrogazione
+
+2021-045
+
+26.08.2021
+26.08.2021
+
+01.01.2022
+31.12.2021
+
+abrogazione
+introduzione
+
+2021-045
 2021-045
