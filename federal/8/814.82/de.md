@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Rotterdamer Übereinkommen über das Verfahren <br>der vorheri
 
 (PIC-Verordnung, ChemPICV)
 
-vom 10. November 2004 (Stand am 1. Juni 2021)
+vom 10. November 2004 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -148,7 +148,7 @@ Innerhalb von 15 Tagen nach Eingang einer Ausfuhrmeldung nach Artikel 3 erteilt 
 - a. für jede Chemikalie nach Anhang 1, sofern die Meldung die erforderlichen Angaben enthält;
 - b. für jede Chemikalie nach Anhang 2, sofern die Ausfuhrbeschränkungen voraussichtlich eingehalten werden.
 
-<sup>2</sup> Das BAFU informiert die Eidgenössische Zollverwaltung über die Ausfuhrmeldungen nach Artikel 3 sowie die nach Absatz 1 erteilten Kennnummern.
+<sup>2</sup> Das BAFU informiert das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^27] über die Ausfuhrmeldungen nach Artikel 3 sowie die nach Absatz 1 erteilten Kennnummern.
 
 ###### Art. 9 Zusammenarbeit der Behörden
 
@@ -156,7 +156,7 @@ Innerhalb von 15 Tagen nach Eingang einer Ausfuhrmeldung nach Artikel 3 erteilt 
 
 <sup>2</sup> Die Bundesämter informieren sich laufend gegenseitig über Tatsachen und Erkenntnisse, die im Zusammenhang mit der Umsetzung der PIC-Konvention stehen.
 
-<sup>3</sup> Das BAFU kann von der Eidgenössischen Zollverwaltung die zum Vollzug dieser Verordnung erforderlichen Angaben aus den Zollanmeldungen von ein- und ausgeführten Stoffen und Zubereitungen verlangen.[^27]
+<sup>3</sup> Das BAFU kann vom BAZG die zum Vollzug dieser Verordnung erforderlichen Angaben aus den Zollanmeldungen von ein- und ausgeführten Stoffen und Zubereitungen verlangen.[^28]
 
 ###### Art. 10 Vertretung der Schweiz im Chemikalienprüfungsausschuss
 
@@ -164,15 +164,15 @@ Das BAFU bestimmt die Vertretung der Schweiz im Chemikalienprüfungsausschuss na
 
 ###### Art. 11 Notifikation von Rechtsvorschriften
 
-<sup>1</sup> Das BAFU notifiziert dem PIC-Sekretariat schriftlich Rechtsvorschriften der Schweiz, die bestimmte Stoffe verbieten oder strengen Beschränkungen unterstellen (Anhang 1).[^28]
+<sup>1</sup> Das BAFU notifiziert dem PIC-Sekretariat schriftlich Rechtsvorschriften der Schweiz, die bestimmte Stoffe verbieten oder strengen Beschränkungen unterstellen (Anhang 1).[^29]
 
 <sup>2</sup> Die Notifikation erfolgt spätestens 90 Tage, nachdem die entsprechende Rechtsvorschrift in Kraft getreten ist. Sie enthält, soweit verfügbar, auch die nach Anlage I der PIC-Konvention erforderlichen Informationen.
 
 ###### Art. 12 Ausfuhrnotifikation
 
-<sup>1</sup> Wird eine Chemikalie nach Anhang 1 an eine einführende PIC-Vertragspartei ausgeführt, so notifiziert das BAFU der von dieser Vertragspartei bezeichneten Behörde die Ausfuhr. Die Ausfuhrnotifikation muss die in Anlage V der PIC-Konvention aufgeführten Informationen enthalten.[^29]
+<sup>1</sup> Wird eine Chemikalie nach Anhang 1 an eine einführende PIC-Vertragspartei ausgeführt, so notifiziert das BAFU der von dieser Vertragspartei bezeichneten Behörde die Ausfuhr. Die Ausfuhrnotifikation muss die in Anlage V der PIC-Konvention aufgeführten Informationen enthalten.[^30]
 
-<sup>2</sup> Die Notifikation der Ausfuhr einer Chemikalie nach Anhang 1 hat jedes Kalenderjahr spätestens 15 Tage vor der ersten Ausfuhr zu erfolgen.[^30]
+<sup>2</sup> Die Notifikation der Ausfuhr einer Chemikalie nach Anhang 1 hat jedes Kalenderjahr spätestens 15 Tage vor der ersten Ausfuhr zu erfolgen.[^31]
 
 <sup>3</sup> Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BAFU die Notifikation.
 
@@ -182,7 +182,7 @@ Das BAFU bestätigt den Erhalt einer Ausfuhrnotifikation einer PIC-Vertragsparte
 
 ###### Art. 14 Einfuhrentscheid, vorläufige Antwort
 
-<sup>1</sup> Wird ein Stoff oder eine sehr gefährliche Pestizidformulierung neu in Anlage III der PIC-Konvention aufgenommen, so übermittelt das BAFU dem PIC-Sekretariat spätestens neun Monate nach Empfang des Dokuments zur Unterstützung des Entscheidungsprozesses nach Artikel 7 der PIC-Konvention den Einfuhrentscheid oder die vorläufige Antwort (für beides im Folgenden: Antwort) der Schweiz.[^31]
+<sup>1</sup> Wird ein Stoff oder eine sehr gefährliche Pestizidformulierung neu in Anlage III der PIC-Konvention aufgenommen, so übermittelt das BAFU dem PIC-Sekretariat spätestens neun Monate nach Empfang des Dokuments zur Unterstützung des Entscheidungsprozesses nach Artikel 7 der PIC-Konvention den Einfuhrentscheid oder die vorläufige Antwort (für beides im Folgenden: Antwort) der Schweiz.[^32]
 
 <sup>2</sup> Die Antwort erfolgt im Einvernehmen mit den Bundesämtern, deren Aufgabenbereiche berührt werden.
 
@@ -190,12 +190,12 @@ Das BAFU bestätigt den Erhalt einer Ausfuhrnotifikation einer PIC-Vertragsparte
 
 <sup>1</sup>
 
-Das BAFU veröffentlicht auf seiner Internetseite[^32]:
+Das BAFU veröffentlicht auf seiner Internetseite[^33]:
 
 - a. die Antworten der Schweiz (Art. 14);
-- b. halbjährlich die dem PIC-Sekretariat übermittelten Antworten der PIC-Vertragsparteien.[^33]
+- b. halbjährlich die dem PIC-Sekretariat übermittelten Antworten der PIC-Vertragsparteien.[^34]
 
-<sup>2</sup> Es führt die Liste der PIC-Vertragsparteien[^34] nach und stellt sie auf Anfrage zur Verfügung.
+<sup>2</sup> Es führt die Liste der PIC-Vertragsparteien[^35] nach und stellt sie auf Anfrage zur Verfügung.
 
 <sup>3</sup> Es passt Anhang 2 den Änderungen der Anlage III der PIC-Konvention an und bringt in Anhang 1 die entsprechenden Anmerkungen an.
 
@@ -207,7 +207,7 @@ Das BAFU veröffentlicht auf seiner Internetseite[^32]:
 
 <sup>2</sup> Es kann die ihm durch diese Verordnung zugewiesenen Aufgaben und Befugnisse ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten übertragen.
 
-###### Art. 17[^35] Vollzug durch die Zollstellen und Beizug des BAFU
+###### Art. 17[^36] Vollzug durch die Zollstellen und Beizug des BAFU
 
 <sup>1</sup> Die Zollstellen kontrollieren anhand von Stichproben oder auf Ersuchen des BAFU, ob bei der Ein- und Ausfuhr von Stoffen und Zubereitungen die Pflichten nach den Artikeln 3, 4, 5 und 7 eingehalten werden.
 
@@ -215,7 +215,7 @@ Das BAFU veröffentlicht auf seiner Internetseite[^32]:
 
 ###### Art. 18 Gebühren
 
-Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen des BAFU nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005[^36].[^37]
+Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen des BAFU nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005[^37].[^38]
 
 ###### Art. 19 Inkrafttreten
 
@@ -267,7 +267,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | Bensulid | 741-58-2 | Pestizid |
 | Bensultap | 17606-31-4 | Pestizid |
 | Benzidin und seine Salze | 92-87-5 | Industriechemikalie |
-| Benzol[^38] | 71-43-2 | Industriechemikalie |
+| Benzol[^39] | 71-43-2 | Industriechemikalie |
 | Binapacryl # | 485-31-4 | Pestizid |
 | Bioallethrin | 584-79-2 | Pestizid |
 | Bioresmethrin | 28434-01-7 | Pestizid |
@@ -524,7 +524,7 @@ Anhang 2
 | Tris(2,3-dibrompropyl)phosphat | 126-72-7 | Industriechemikalie |
 | Alle Tributylzinn-Verbindungen, <br>einschliesslich: |  | Pestizid/<br>Industriechemikalie** |
 | – Tributylzinnoxid– Tributylzinn-fluorid– Tributylzinn-methacrylat– Tributylzinn-benzoat– Tributylzinn-chlorid– Tributylzinn-linoleat– Tributylzinn-naphthenat | 56-35-9 1983-10-4 2155-70-6 4342-36-3 1461-22-9 24124-25-2 85409-17-2 |  |
-| * Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige Dokument zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document, DGD)[^39]. |  |  |
+| * Nur die CAS-Nummern der Ausgangsverbindungen sind angezeigt. Um eine Liste der entsprechenden CAS-Nummern zu erhalten, konsultieren Sie bitte das jeweilige Dokument zur Unterstützung des Entscheidungsprozesses (Decision Guidance Document, DGD)[^40]. |  |  |
 | ** Alle Tributylzinn-Verbindungen sind in der Anlage III der PIC-Konvention in der Kategorie der «Pestizide» und in der Kategorie der «Industriechemikalien» aufgeführt. Diese Chemikalien wurden zunächst aufgrund des Beschlusses Nr. RC-4/5 der Vertragsparteienkonferenz unter der Kategorie der «Pestizide» in die Anlage III aufgenommen. Diese Änderung der Anlage III trat am 1. Februar 2009 in Kraft. Mit der Änderung der Anlage III aufgrund des Beschlusses Nr. RC-8/5 der Vertragsparteienkonferenz wurden alle Tributylzinn-Verbindungen in die Kategorie der «Industriechemikalien» aufgenommen. Diese Änderung trat am 15. September 2017 in Kraft. |  |  |
 
 [^1]: SR 813.1
@@ -553,16 +553,17 @@ Anhang 2
 [^24]: Aufgehoben durch Ziff. I der V vom 22. März 2017, mit Wirkung seit 1. Mai 2017 (AS 2017 2593).
 [^25]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^26]: Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
-[^27]: Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^28]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
+[^27]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^28]: Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^29]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
 [^30]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
 [^31]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
-[^32]: www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
-[^33]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
-[^34]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter der Internetadresse www.pic.int/Countries/Statusofratifications/tabid/1072/language/en-US/Default.aspx
-[^35]: Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^36]: SR 813.153.1
-[^37]: Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
-[^38]: Ausgenommen sind Benzine, deren Gehalt an Benzol höchstens 1 Volumenprozent beträgt, zur Verwendung als Kraftstoffe in Fahrzeugen und Luftfahrzeugen.
-[^39]: Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.pic.int > The Convention > Chemicals abgerufen werden.
+[^32]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
+[^33]: www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
+[^34]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
+[^35]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter der Internetadresse www.pic.int/Countries/Statusofratifications/tabid/1072/language/en-US/Default.aspx
+[^36]: Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^37]: SR 813.153.1
+[^38]: Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+[^39]: Ausgenommen sind Benzine, deren Gehalt an Benzol höchstens 1 Volumenprozent beträgt, zur Verwendung als Kraftstoffe in Fahrzeugen und Luftfahrzeugen.
+[^40]: Die Texte dieser Dokumente können beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.pic.int > The Convention > Chemicals abgerufen werden.
