@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht)"
 short: "EDAV-Ht"
 lang: "de"
-version: "2021-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20210218/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20210218-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-755-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ein-, Durch- und Ausfuhr von Heimtieren
 
 (EDAV-Ht)
 
-vom 28. November 2014 (Stand am 18. Februar 2021)
+vom 28. November 2014 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -259,7 +259,7 @@ In den folgenden Fällen gelten für die Durchfuhr die Bestimmungen für die Ein
 
 ###### Art. 19 Vorweispflicht
 
-Bei der Ein- und Durchfuhr von Heimtieren, für die das Mitführen eines Heimtierpasses, einer Veterinärbescheinigung oder einer Bewilligung vorgeschrieben ist, hat die Halterin, der Halter oder die ermächtigte Person der Zollverwaltung den Heimtierpass, die Veterinärbescheinigung oder die Bewilligung vorzuweisen.
+Bei der Ein- und Durchfuhr von Heimtieren, für die das Mitführen eines Heimtierpasses, einer Veterinärbescheinigung oder einer Bewilligung vorgeschrieben ist, hat die Halterin, der Halter oder die ermächtigte Person dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^16] den Heimtierpass, die Veterinärbescheinigung oder die Bewilligung vorzuweisen.
 
 ###### Art. 20 Übersetzung der Dokumente
 
@@ -271,17 +271,17 @@ Der Heimtierpass oder die Veterinärbescheinigung müssen in einer Amtssprache o
 
 ###### Art. 21 Kontrolle der Höchstzahl bei der Ein- und Durchfuhr
 
-Bei der Ein- und Durchfuhr von Heimtieren kontrolliert die Zollverwaltung die Höchstzahl der mitgeführten Tiere.
+Bei der Ein- und Durchfuhr von Heimtieren kontrolliert das BAZG die Höchstzahl der mitgeführten Tiere.
 
 ###### Art. 22 Zollausschlussgebiete
 
-Bei der Einfuhr in und bei der Durchfuhr durch die Zollausschlussgebiete finden keine Kontrollen durch die Zollverwaltung statt.
+Bei der Einfuhr in und bei der Durchfuhr durch die Zollausschlussgebiete finden keine Kontrollen durch das BAZG statt.
 
 ###### Art. 23 Beizug des grenztierärztlichen Dienstes
 
-Die Zollverwaltung kann bei der Durchführung der Kontrollen bei Heimtieren, die im direkten Luftverkehr aus Drittstaaten eingeführt werden, den grenztierärztlichen Dienst beiziehen.
+Das BAZG kann bei der Durchführung der Kontrollen bei Heimtieren, die im direkten Luftverkehr aus Drittstaaten eingeführt werden, den grenztierärztlichen Dienst beiziehen.
 
-###### Art. 23a[^16] Datenbekanntgabe
+###### Art. 23a[^17] Datenbekanntgabe
 
 Transportgesellschaften, die Heimtiere transportieren, müssen den Vollzugsbehörden bei Verdacht auf Widerhandlungen gegen die Tierseuchen- oder Tierschutzgesetzgebung auf Anfrage die Daten zur betroffenen Halterin, zum betroffenen Halter oder zur ermächtigten Person herausgeben.
 
@@ -289,40 +289,40 @@ Transportgesellschaften, die Heimtiere transportieren, müssen den Vollzugsbehö
 
 ###### Art. 24 Kontrolle der Einhaltung der Ein- und Durchfuhrbestimmungen
 
-Bei der Einfuhr von Hunden, Katzen und Frettchen kontrolliert die Zollverwaltung die Einhaltung der Einfuhrbestimmungen, bei der Durchfuhr die Einhaltung der Durchfuhrbestimmungen.
+Bei der Einfuhr von Hunden, Katzen und Frettchen kontrolliert das BAZG die Einhaltung der Einfuhrbestimmungen, bei der Durchfuhr die Einhaltung der Durchfuhrbestimmungen.
 
 ###### Art. 25 Vermerk der Kontrolle
 
-Bei Hunden, Katzen und Frettchen, die aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c ein- oder durchgeführt werden, vermerkt die Zollverwaltung die Kontrolle im Heimtierpass oder in der Veterinärbescheinigung.
+Bei Hunden, Katzen und Frettchen, die aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c ein- oder durchgeführt werden, vermerkt das BAZG die Kontrolle im Heimtierpass oder in der Veterinärbescheinigung.
 
 ###### Art. 26 Meldungen
 
 <sup>1</sup>
 
-Bei Hunden, Katzen und Frettchen, die im direkten Luftverkehr aus Drittstaaten eingeführt werden, erhebt die Zollverwaltung regelmässig:
+Bei Hunden, Katzen und Frettchen, die im direkten Luftverkehr aus Drittstaaten eingeführt werden, erhebt das BAZG regelmässig:
 
 - a. die Anzahl der durchgeführten Kontrollen;
 - b. die Anzahl der beanstandeten Tiere.
 
-<sup>2</sup> Die Zollverwaltung übermittelt die erhobenen Zahlen dem BLV.
+<sup>2</sup> Das BAZG übermittelt die erhobenen Zahlen dem BLV.
 
 ## 3. Abschnitt: Zusätzliche Bestimmungen für Kontrollen bei der Ein- und Durchfuhr von Vögeln
 
-###### Art. 27[^17]
+###### Art. 27[^18]
 
-Für Vögel aus Drittstaaten ist vom grenztierärztlichen Dienst eine vollständige grenztierärztliche Kontrolle nach der Verordnung vom 18. November 2015[^18] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten durchzuführen.
+Für Vögel aus Drittstaaten ist vom grenztierärztlichen Dienst eine vollständige grenztierärztliche Kontrolle nach der Verordnung vom 18. November 2015[^19] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten durchzuführen.
 
 ## 4. Abschnitt: Massnahmen
 
-###### Art. 28 Massnahmen der Zollverwaltung
+###### Art. 28 Massnahmen des BAZG
 
-Stellt die Zollverwaltung Heimtiere fest, bei denen die Voraussetzungen für die Ein‑ oder Durchfuhr nicht erfüllt sind, so meldet sie dies der Veterinärbehörde des Kantons, auf dessen Gebiet die Kontrolle erfolgte. Bei Heimtieren aus Drittstaaten, die über einen Landesflughafen ein- oder durchgeführt werden, meldet sie dies dem grenztierärztlichen Dienst.
+Stellt das BAZG Heimtiere fest, bei denen die Voraussetzungen für die Ein‑ oder Durchfuhr nicht erfüllt sind, so meldet es dies der Veterinärbehörde des Kantons, auf dessen Gebiet die Kontrolle erfolgte. Bei Heimtieren aus Drittstaaten, die über einen Landesflughafen ein- oder durchgeführt werden, meldet es dies dem grenztierärztlichen Dienst.
 
 ###### Art. 29 Massnahmen der kantonalen Veterinärbehörde
 
 <sup>1</sup> Sind bei Heimtieren die Voraussetzungen für die Ein- oder Durchfuhr nicht erfüllt, so trifft die zuständige kantonale Veterinärbehörde die zum Schutz der Gesundheit von Mensch und Tier erforderlichen Massnahmen. Ausgenommen sind Heimtiere aus Drittstaaten, die über einen Landesflughafen ein- oder durchgeführt werden; für sie gilt Artikel 30.
 
-<sup>2</sup> Werden widerrechtlich ein- oder durchgeführte Tiere im Inland durch Private oder andere Organe als die Zollverwaltung entdeckt und gemeldet, so trifft die zuständige kantonale Veterinärbehörde die zum Schutz der Gesundheit von Mensch und Tier erforderlichen Massnahmen und benachrichtigt die Zollverwaltung.
+<sup>2</sup> Werden widerrechtlich ein- oder durchgeführte Tiere im Inland durch Private oder andere Organe als das BAZG entdeckt und gemeldet, so trifft die zuständige kantonale Veterinärbehörde die zum Schutz der Gesundheit von Mensch und Tier erforderlichen Massnahmen und benachrichtigt das BAZG.
 
 <sup>3</sup> Die Behörde kann insbesondere die Rückweisung, Beschlagnahmung oder Tötung der Tiere anordnen.
 
@@ -345,15 +345,15 @@ Die amtliche Tierärztin oder der amtliche Tierarzt des Kantons oder des grenzti
 - a. die Identität und die Herkunft von Tieren;
 - b. den Schutz der Gesundheit von Mensch und Tier.
 
-<sup>2</sup> Bei der widerrechtlichen Ein- oder Durchfuhr leitet die zuständige kantonale Strafverfolgungsbehörde oder das BLV eine Strafverfolgung ein. Liegt gleichzeitig eine Widerhandlung gegen die Zollvorschriften vor, so leitet die Zollverwaltung eine Strafverfolgung ein.
+<sup>2</sup> Bei der widerrechtlichen Ein- oder Durchfuhr leitet die zuständige kantonale Strafverfolgungsbehörde oder das BLV eine Strafverfolgung ein. Liegt gleichzeitig eine Widerhandlung gegen die Zollvorschriften vor, so leitet das BAZG eine Strafverfolgung ein.
 
-<sup>3</sup> Die Zollverwaltung eröffnet und vollstreckt auf Ersuchen des BLV oder der zuständigen kantonalen Behörden die Strafbescheide und -verfügungen wegen Widerhandlungen, die von der Zollverwaltung untersucht wurden.
+<sup>3</sup> Das BAZG eröffnet und vollstreckt auf Ersuchen des BLV oder der zuständigen kantonalen Behörden die Strafbescheide und -verfügungen wegen Widerhandlungen, die vom BAZG untersucht wurden.
 
 # 7. Kapitel: Gebühren und Übernahme von Kosten
 
 ###### Art. 32
 
-<sup>1</sup> Die Gebühren für Bewilligungen und Kontrollen des BLV richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^19]. Sie werden der Halterin, dem Halter oder der ermächtigten Person auferlegt.
+<sup>1</sup> Die Gebühren für Bewilligungen und Kontrollen des BLV richten sich nach der Gebührenverordnung BLV vom 30. Oktober 1985[^20]. Sie werden der Halterin, dem Halter oder der ermächtigten Person auferlegt.
 
 <sup>2</sup> Die Halterin, der Halter oder die ermächtigte Person muss zudem für sämtliche Kosten aufkommen, die durch Kontrollen der kantonalen Veterinärbehörden sowie durch Massnahmen entstehen, die von kantonalen Veterinärbehörden oder vom grenztierärztlichen Dienst angeordnet werden.
 
@@ -365,11 +365,11 @@ Die amtliche Tierärztin oder der amtliche Tierarzt des Kantons oder des grenzti
 
 <sup>2</sup> Der Heimtierpass ist nach den international harmonisierten Vorgaben herzustellen. Er darf nur an in der Schweiz tätige Tierärztinnen und Tierärzte mit kantonaler Berufsausübungsbewilligung abgegeben werden.
 
-<sup>3</sup> Die Gebühren für die Herstellung und den Vertrieb des Heimtierpasses richten sich nach der Gebührenverordnung Publikationen vom 23. November 2005[^20]. Sie werden den Tierärztinnen und Tierärzten auferlegt.
+<sup>3</sup> Die Gebühren für die Herstellung und den Vertrieb des Heimtierpasses richten sich nach der Gebührenverordnung Publikationen vom 23. November 2005[^21]. Sie werden den Tierärztinnen und Tierärzten auferlegt.
 
 ###### Art. 34 Ausstellung
 
-<sup>1</sup> Der schweizerische Heimtierpass darf nur von Tierärztinnen und Tierärzten mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz und von Tierärztinnen und Tierärzten mit Anstellung bei einer Person mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz ausgestellt werden. Nur sie dürfen Angaben zum Tier und zur Halterin oder zum Halter in den Heimtierpass eintragen.[^21]
+<sup>1</sup> Der schweizerische Heimtierpass darf nur von Tierärztinnen und Tierärzten mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz und von Tierärztinnen und Tierärzten mit Anstellung bei einer Person mit kantonaler Berufsausübungsbewilligung und Praxisstandort in der Schweiz ausgestellt werden. Nur sie dürfen Angaben zum Tier und zur Halterin oder zum Halter in den Heimtierpass eintragen.[^22]
 
 <sup>2</sup>
 
@@ -379,7 +379,7 @@ Bei der Ausstellung eines Heimtierpasses muss die Tierärztin oder der Tierarzt 
 - b. Name und Kontaktinformation der Halterin oder des Halters;
 - c. Nummer des abgegebenen Heimtierpasses.
 
-<sup>2bis</sup> Für Hunde müssen die Tierärztinnen und Tierärzte die Nummern der ausgestellten Heimtierpässe in der zentralen Datenbank nach Artikel 30 Absatz 2 TSG erfassen.[^22]
+<sup>2bis</sup> Für Hunde müssen die Tierärztinnen und Tierärzte die Nummern der ausgestellten Heimtierpässe in der zentralen Datenbank nach Artikel 30 Absatz 2 TSG erfassen.[^23]
 
 <sup>3</sup> Die Daten sind während dreier Jahre aufzubewahren.
 
@@ -413,7 +413,7 @@ Anhang 1
 
 # Liste der Heimtiere
 
-Es gilt Anhang I der Verordnung (EG) Nr. 576/2013[^23], der folgende Heimtiere vorsieht:
+Es gilt Anhang I der Verordnung (EG) Nr. 576/2013[^24], der folgende Heimtiere vorsieht:
 
 - 1. Hunde;
 - 2. Katzen;
@@ -521,18 +521,18 @@ Anhang 4
 - 1.1
   Technische Anforderungen:
   - 1.1.1 passiver RFID-Chip;
-  - 1.1.2 HDX-Übertragung oder FDX-B-Übertragung nach der ISO-Norm 11784:1996/Amd 2:2010[^24];
-  - 1.1.3 ablesbar mit einem Lesegerät, das der ISO-Norm 11785:1996/Cor 1:2008[^25] entspricht.
+  - 1.1.2 HDX-Übertragung oder FDX-B-Übertragung nach der ISO-Norm 11784:1996/Amd 2:2010[^25];
+  - 1.1.3 ablesbar mit einem Lesegerät, das der ISO-Norm 11785:1996/Cor 1:2008[^26] entspricht.
 - 1.2 Ist ein Tier mit einem anderen Mikrochip versehen, so muss die Halterin, der Halter oder die ermächtigte Person bei jeder Kontrolle die für das Ablesen des Mikrochips erforderlichen Mittel zur Verfügung stellen.
 
 ## 2. Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a
 
-- 2.1 Für den Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a gelten die Anforderungen nach Anhang III der Durchführungsverordnung (EU) Nr. 577/2013[^26].
+- 2.1 Für den Heimtierpass für Tiere aus Staaten nach Artikel 6 Absatz 1 Buchstabe a gelten die Anforderungen nach Anhang III der Durchführungsverordnung (EU) Nr. 577/2013[^27].
 - 2.2 In Heimtierpässen aus Staaten, die nicht der EU angehören, müssen das Emblem der EU und Angaben, die auf diese hinweisen, durch die Angaben über das betreffende Land ersetzt sein.
 
 ## 3. Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c
 
-Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c gelten die Anforderungen nach Anhang IV der Durchführungsverordnung (EU) Nr. 577/2013[^27].
+Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Artikel 6 Absatz 1 Buchstaben b und c gelten die Anforderungen nach Anhang IV der Durchführungsverordnung (EU) Nr. 577/2013[^28].
 
 ## 4. Tollwutimpfung
 
@@ -542,13 +542,13 @@ Für die Veterinärbescheinigung für Tiere aus Staaten und Territorien nach Art
   - 4.1.2 rekombinanter Wirkstoff, der das immunisierende Glykoprotein des Tollwutvirus in einem Lebendvirusvektor exprimiert.
 - 4.2
   Anforderungen an den Impfstoff bei Verabreichung:
-  - 4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom 15. Dezember 2000[^28];
+  - 4.2.1 in der Schweiz: Zulassung nach dem Heilmittelgesetz vom 15. Dezember 2000[^29];
   - 4.2.2 in einem EU-Mitgliedstaat: Genehmigung für das Inverkehrbringen nach den europäischen Vorschriften;
-  - 4.2.3 in einem Drittstaat: Einhaltung der Anforderungen nach den Kapiteln 1.1.8 und 2.1.13 des *Manuel des tests de diagnostic et des va**c**cins pour les animaux terrestres*[^29] der Weltorganisation für Tiergesundheit.
+  - 4.2.3 in einem Drittstaat: Einhaltung der Anforderungen nach den Kapiteln 1.1.8 und 2.1.13 des *Manuel des tests de diagnostic et des va**c**cins pour les animaux terrestres*[^30] der Weltorganisation für Tiergesundheit.
 
 ## 5. Erklärungen
 
-Für die Erklärungen nach den Artikeln 12 Absatz 3 Buchstabe a, 13 Absatz 4 Buchstabe a und 15 Absatz 4 Buchstabe a gelten die Anforderungen nach Anhang I der Durchführungsverordnung (EU) Nr. 577/2013[^30].
+Für die Erklärungen nach den Artikeln 12 Absatz 3 Buchstabe a, 13 Absatz 4 Buchstabe a und 15 Absatz 4 Buchstabe a gelten die Anforderungen nach Anhang I der Durchführungsverordnung (EU) Nr. 577/2013[^31].
 
 Anhang 5
 
@@ -556,7 +556,7 @@ Anhang 5
 
 # Massnahmen vor der Einfuhr von Vögeln in Bezug <br>auf die Veterinärbescheinigung
 
-Es gelten die Anforderungen nach den Anhängen II und III der Entscheidung 2007/<br>25/EG[^31].
+Es gelten die Anforderungen nach den Anhängen II und III der Entscheidung 2007/<br>25/EG[^32].
 
 Anhang 6
 
@@ -566,13 +566,13 @@ Anhang 6
 
 I
 
-Die Verordnung vom 18. April 2007[^32] über die Einfuhr von Heimtieren wird aufgehoben.
+Die Verordnung vom 18. April 2007[^33] über die Einfuhr von Heimtieren wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^33]
+…[^34]
 
 [^1]: SR 916.40
 [^2]: SR 0.916.026.81
@@ -589,21 +589,22 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^13]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
 [^14]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
 [^15]: www.blv.admin.ch > Tiere > Reisen mit Heimtieren > Hunde, Katzen und Frettchen
-[^16]: Eingefügt durch Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^17]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
-[^18]: SR 916.443.10
-[^19]: SR 916.472
-[^20]: [AS 2005 5433. AS 2014 4329 Art. 8]. Siehe heute: die Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11).
-[^21]: Fassung gemäss Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^22]: Eingefügt durch Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
-[^23]: Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates vom 12. Juni 2013 über die Verbringung von Heimtieren zu anderen als Handelszwecken und zur Aufhebung der Verordnung (EG) Nr. 998/2003, Fassung gemäss ABl. L 178 vom 28.6.2013, S. 1.
-[^24]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^17]: Eingefügt durch Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^18]: Fassung gemäss Anhang Ziff. II 4 der V vom 18. Nov. 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten, in Kraft seit 1. Jan. 2016 (AS 2015 5201).
+[^19]: SR 916.443.10
+[^20]: SR 916.472
+[^21]: [AS 2005 5433. AS 2014 4329 Art. 8]. Siehe heute: die Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11).
+[^22]: Fassung gemäss Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^23]: Eingefügt durch Ziff. II 1 der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 721).
+[^24]: Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates vom 12. Juni 2013 über die Verbringung von Heimtieren zu anderen als Handelszwecken und zur Aufhebung der Verordnung (EG) Nr. 998/2003, Fassung gemäss ABl. L 178 vom 28.6.2013, S. 1.
 [^25]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^26]: Siehe Fussnote zu Anhang 3.
+[^26]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^27]: Siehe Fussnote zu Anhang 3.
-[^28]: SR 812.21
-[^29]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne.
-[^30]: Siehe Fussnote zu Anhang 3.
-[^31]: Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur Regelung der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/2107, ABl. L 425 vom 16.12.2020, S 103.
-[^32]: [AS 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 Anhang Ziff. II 3, 2014 2243 Anhang Ziff. 4 4055]
-[^33]: Die Änderungen können unter AS 2014 4521 konsultiert werden.
+[^28]: Siehe Fussnote zu Anhang 3.
+[^29]: SR 812.21
+[^30]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne.
+[^31]: Siehe Fussnote zu Anhang 3.
+[^32]: Entscheidung 2007/25/EG der Kommission vom 22. Dez. 2006 hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch pathogene Aviäre Influenza und zur Regelung der Verbringung von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/2107, ABl. L 425 vom 16.12.2020, S 103.
+[^33]: [AS 2007 2769; 2008 4191; 2012 2865; 2013 2141, 3111 Anhang Ziff. II 3; 2014 2243 Anhang Ziff. 4, 4055]
+[^34]: Die Änderungen können unter AS 2014 4521 konsultiert werden.
