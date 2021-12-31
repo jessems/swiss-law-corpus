@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordonnance du 20 novembre 1959 sur l'assurance des véhicules (OAV)"
 short: "OAV"
 lang: "fr"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20210924/fr/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20210924-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance des véhicules
 
 (OAV)**[^1]**
 
-du 20 novembre 1959 (Etat le 24 septembre 2021)
+du 20 novembre 1959 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1511,7 +1511,7 @@ nombre des permis de circulation collectif ≤ [Bild], y étant égal au nom-bre
 - 15.4 Installations de l’entreprise:
 - Appareils et installations de montage, de contrôle et de réparation des tachygraphes.
 - 15.5 Autorisation:
-- Autorisation de l’Administration fédérale des douanes comme atelier de montage, de contrôle subséquent et de réparation des tachygraphes.
+- Autorisation de l’Office fédéral de la douane et de la sécurité des frontières[^174] comme atelier de montage, de contrôle subséquent et de réparation des tachygraphes.
 
 ## 16 Atelier spécialisé en véhicules diesel
 
@@ -1644,7 +1644,7 @@ Annexe 5
   - a. permis de circulation du véhicule à immatriculer ou rapport d’expertise (formulaire 13.20 A);
   - b. permis de circulation du véhicule à retirer de la circulation;
   - c. formulaire officiel par lequel le détenteur/la détentrice et le bénéficiaire (p. ex. l’entreprise de *leasing*) donnent leur accord écrit ou décision judicaire entrée en force concernant les rapports de propriété, si le code 178 «Changement de détenteur interdit» est inscrit dans le permis de circulation;
-  - d. attestation de conformité (art. 16, al. 2, ORPL)[^174] ou dispense de l’Administration fédérale des douanes, établie au nom du détenteur/de la détentrice (art. 15, al. 5, ORPL) pour les véhicules soumis à la RPLP[^175].
+  - d. attestation de conformité (art. 16, al. 2, ORPL)[^175] ou dispense de l’Office fédéral de la douane et de la sécurité des frontières, établie au nom du détenteur/de la détentrice (art. 15, al. 5, ORPL) pour les véhicules soumis à la RPLP[^176].
 
 | Date: |  | Signature <br> (détenteur/trice): |  |
 |---|---|---|---|
@@ -1824,5 +1824,6 @@ Annexe 5
 [^171]: RO 2011 4933
 [^172]: RS 741.51
 [^173]: RO 1987 1350
-[^174]: RS 641.811
-[^175]: Redevance sur le trafic des poids lourds
+[^174]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^175]: RS 641.811
+[^176]: Redevance sur le trafic des poids lourds

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Ordinanza del 20 novembre 1959 sull'assicurazione dei veicoli (OAV)"
 short: "OAV"
 lang: "it"
-version: "2021-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20210924/it/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20210924-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione dei veicoli
 
 (OAV)**[^1]**
 
-del 20 novembre 1959 (Stato 24 settembre 2021)
+del 20 novembre 1959 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1507,7 +1507,7 @@ Allegato 4
 - 15.4 Installazioni aziendali:
 - apparecchi e installazioni per il montaggio, il controllo e la riparazione di tachigrafi.
 - 15.5 Autorizzazione:
-- autorizzazione dell’Amministrazione federale delle dogane al montaggio, all’esame successivo e alla riparazione di tachigrafi.
+- autorizzazione dell’Ufficio federale della dogana e della sicurezza dei confini[^176] al montaggio, all’esame successivo e alla riparazione di tachigrafi.
 
 ## 16 Officina specializzata in veicoli Diesel
 
@@ -1635,7 +1635,7 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
   - a. Licenza di circolazione per il veicolo da immatricolare o Rapporto di perizia (modulo 13.20 A)
   - b. Licenza di circolazione per il veicolo che deve essere ritirato dalla circolazione
   - c. Modulo ufficiale con accordo scritto del detentore e del beneficiario (p. es. ditta di leasing) o decisione giudiziaria passata in giudicato concernente i rapporti di proprietà, se è stato iscritto il codice 178 «cambiamento di detentore non autorizzato» nella licenza di circolazione
-  - d. Per i veicoli sottoposti alla TTPCP[^176]: attestazione di conformità (art. 16 cpv. 2 OTTP[^177]) o dichiarazione di esenzione rilasciata al detentore dall’Amministrazione federale delle dogane (art. 15 cpv. 5 OTTP).
+  - d. Per i veicoli sottoposti alla TTPCP[^177]: attestazione di conformità (art. 16 cpv. 2 OTTP[^178]) o dichiarazione di esenzione rilasciata al detentore dall’Ufficio federale della dogana e della sicurezza dei confini (art. 15 cpv. 5 OTTP).
 
 | Data: |  | Firma (detentore): |  |
 |---|---|---|---|
@@ -1654,8 +1654,8 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^10]: Originario art. 3. Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
 [^11]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3839).
 [^12]: Nuova espr. giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3839). Di detta mod. è tenuto conto in tutto il presente testo.
-[^13]: Nuovo testo giusta il n. II 7 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^14]: Nuovo testo giusta il n. II 2 dell’all. all’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+[^13]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^14]: Nuovo testo giusta l’all. n. II 2 dell’O del 23 feb. 2005 concernente i veicoli della Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
 [^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^16]: Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 [^17]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
@@ -1674,7 +1674,7 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^30]: Nuovo testo giusta il n. I dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
 [^31]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
 [^32]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 249).
-[^33]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^33]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^34]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
 [^35]: Nuova espressione giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 249). Di detta mod. è tenuto conto in tutto il presente testo.
 [^36]: RS 822.222
@@ -1687,7 +1687,7 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^43]: RS 741.51
 [^44]: RS 641.811
 [^45]: Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 83).
-[^46]: Nuovo testo giusta il n. 2 dell’all. dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
+[^46]: Nuovo testo giusta l’all. n. 2 dell’O del 25 mar. 1998, in vigore dal 1° mag. 1998 (RU 1998 1188).
 [^47]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
 [^48]: Nuovo testo giusta il n. I dell’O del 14 gen. 2004, in vigore dal 1° gen. 2005 (RU 2004 649).
 [^49]: Nuovo testo giusta l’art. 29 cpv. 2 n. 4 dell’O del 29 nov. 2002 concernente il trasporto di merci su strada, in vigore dal 1° gen. 2003 (RU 2002 4212).
@@ -1712,12 +1712,12 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^68]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
 [^69]: Nuova espressione giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 249). Di detta mod. è tenuto conto in tutto il presente testo.
 [^70]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
-[^71]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425). Correzione del 24 set. 2021 (RU 2021 578).
-[^72]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425). Correzione del 24 set. 2021 (RU 2021 578).
-[^73]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^71]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425). Correzione del 24 set. 2021 (RU 2021 578).
+[^72]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425). Correzione del 24 set. 2021 (RU 2021 578).
+[^73]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^74]: Introdotta dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
 [^75]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
-[^76]: Introdotto n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^76]: Introdotto dall’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^77]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
 [^78]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
 [^79]: Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
@@ -1726,7 +1726,7 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^82]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
 [^83]: RS 641.51
 [^84]: Nuovo testo giusta il n. 4 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
-[^85]: Nuovo testo giusta il n. II 6 dell’all. 1 all’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+[^85]: Nuovo testo giusta l’all. 1 n. II 6 dell’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 [^86]: Nuovo testo giusta l’art. 152 n. 1 dell’O del 27 ott. 1976 sull’ammissione alla circolazione di persone e veicoli, in vigore dal 1° gen. 1977 (RU 1976 2423).
 [^87]: Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1383).
 [^88]: Nuovo testo giusta il n. I dell’O del 1° lug. 1992, in vigore dal 1° ago. 1992 (RU 1992 1338).
@@ -1759,8 +1759,8 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^115]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^116]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^117]: Introdotto dal n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
-[^118]: Nuovo testo giusta il n. II 7 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^119]: Nuovo testo giusta il n. II 7 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^118]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^119]: Nuovo testo giusta l’all. 4 n. II 7 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^120]: RS 174.51
 [^121]: Nuovo testo giusta il n. I dell’O del 9 dic. 2002, in vigore dal 1° feb. 2003 (RU 2003 136).
 [^122]: Introdotto dal n. I dell’O del 9 dic. 2002 (RU 2003 136). Abrogato dal n. I dell’O del 12 ott. 2012, con effetto dal 1° gen. 2012 (RU 2011 4933).
@@ -1817,5 +1817,6 @@ Targhe di controllo n.:Marca/tipo:Telaio n.:Matricola n.:
 [^173]: RU 2002 359
 [^174]: RS 741.51
 [^175]: RU 1987 1388
-[^176]: Tassa sul traffico pesante commisurata alle prestazioni
-[^177]: RS 641.811
+[^176]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^177]: Tassa sul traffico pesante commisurata alle prestazioni
+[^178]: RS 641.811
